@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Ngena",
+    "keepHeading": "Gcina umsebenzi wakho",
+    "signUpHeading": "Yenza i-akhawunti yakho",
+    "signInLead": "Wamkelekile kwakhona kwi-notebook yakho ye-glaze.",
+    "keepLead": "Gcina konke owenze ngegama elithi {name}: yongeza imeyile kunye nephasiwedi. Ihlala simahla.",
+    "signUpLead": "Simahla. Iiresiphi zakho, izinto kunye namanqaku zigcinwa zizimfihlo kwi-akhawunti yakho.",
+    "trialNote": "Sele une-akhawunti? Ukungena kuzisa konke owenze ngegama elithi {name} kuyo. Usatsha apha? <signup>Yenza i-akhawunti</signup> ukuze uyigcine kunoko.",
+    "email": "Imeyile",
+    "password": "Phasiwedi",
+    "passwordHint": "Okungenani izihlamvu ezi-8.",
+    "confirmation": "Qinisekisa iphasiwedi",
+    "keepSignedIn": "Ndigcine ngena kule divayisi",
+    "passwordMissing": "Faka iphasiwedi yakho.",
+    "createAccount": "Create account",
+    "signIn": "Sign in",
+    "haveAccount": "Sele une-akhawunti? <signin>Sign in</signin>",
+    "privacy": "Imeyile yakho nento oyigcinayo zisetyenziswa kuphela ukuqhuba i-akhawunti yakho, kwaye zigcinwa kwi-Amazon Web Services e-US. <privacy>Indlela i-Glazecalc ephatha ngayo idatha yakho</privacy>",
+    "terms": "Ngokwenza i-akhawunti, uyavuma kwi-<terms>Imigaqo yokusebenzisa</terms>.",
+    "dataNotice": "I-Glazecalc yiprojekthi yasimahla, evulekileyo, kwaye ii-akhawunti zigcinwa kwiiseva e-United States. Ungafunda izikhokelo kwaye uzame i-calculator ngaphandle kwe-akhawunti, okanye uqhube ikopi yakho. Ukuba wenze i-akhawunti apha sisigqibo sakho, kwaye iprojekthi ayamkeli uxanduva ngayo. <where>Apho i-akhawunti yakho igcinwa khona, kunye nokhetho lwakho</where>",
+    "forgot": "Ulibele iphasiwedi? Yiseta kwakhona",
+    "newHere": "Usatsha apha? <signup>Yenza i-akhawunti yasimahla</signup>",
+    "signUpFailed": "Impazamo: i-akhawunti ayikwazanga ukwenziwa.",
+    "signInFailed": "Impazamo: akukwazanga ukungena.",
+    "or": "okanye",
+    "passkeySignIn": "Ngena nge-passkey",
+    "passkeyHint": "I-passkey isebenzisa isigxina somnwe wakho, ubuso okanye ukuvala isikrini endaweni yephasiwedi. Yongeza enye kwiphepha lakho le-akhawunti."
+  },
+  "secondStep": {
+    "heading": "Ukungena ngezinyathelo ezimbini",
+    "signingInAs": "Iphasiwedi yakho ilungile. Isinyathelo esinye sokungena ngemeyile {email}.",
+    "leadCode": "Vula i-authenticator app yakho uze ufake ikhowudi ebonisa ye-Glazecalc.",
+    "leadPasskey": "Sebenzisa i-passkey yakho ukugqiba ukungena.",
+    "leadRecovery": "Faka enye yeekhowudi zokuphinda ufumane owazigcina xa wavula ukungena ngezinyathelo ezimbini. Nakunye nekhowudi isebenza kanye.",
+    "code": "Ikhowudi evela kwi-authenticator app yakho",
+    "codeHint": "Amanani {digits}. Ikhowudi entsha ibonakala nyaka ngamasekonde ama-30.",
+    "codeFormat": "Faka ikhowudi enamanani {digits} evela kwi-authenticator app yakho.",
+    "recoveryCode": "Ikhowudi yokuphinda ufumane",
+    "recoveryHint": "Ifana ne-abcde-12345.",
+    "recoveryMissing": "Faka enye yeekhowudi zakho zokuphinda ufumane.",
+    "finish": "Gqiba ukungena",
+    "usePasskey": "Sebenzisa i-passkey",
+    "noPasskeysHere": "Esi sikhangeli asikwazi ukusebenzisa ii-passkeys. Sebenzisa enye indlela ingezantsi, okanye ungene kwidivayisi enokuyisebenzisa.",
+    "useRecovery": "Sebenzisa ikhowudi yokuphinda ufumane endaweni yoko",
+    "useApp": "Sebenzisa i-authenticator app yakho endaweni yoko",
+    "startOver": "Start over",
+    "reloadNote": "Esi sinyathelo silinda imizuzu {minutes}. Ukuba ushiya okanye uphinde ulayishe leli phepha, kuya kufuneka ufake iphasiwedi yakho kwakhona.",
+    "expired": "Ukungena kuthathe ixesha elide. Nceda ufake iphasiwedi yakho kwakhona."
+  },
+  "passkey": {
+    "cancelled": "I-passkey ayisetyenziswanga: isicelo sirhoxisiwe okanye sahlulwa lixesha, okanye le divayisi ayinayo i-passkey ye-Glazecalc. Nceda uzame kwakhona, okanye usebenzise enye indlela.",
+    "registered": "Le passkey sele ikwi-akhawunti yakho.",
+    "browserFailed": "Esi sikhangeli asikwazanga ukusebenzisa le passkey. Nceda uzame kwakhona, okanye usebenzise enye indlela."
+  },
+  "forgot": {
+    "heading": "Seta kwakhona iphasiwedi yakho",
+    "checkInbox": "Jonga i-inbox yakho nefolda yespam. Ukuba akukho nto efikayo, jonga ikheli uze ucele kwakhona.",
+    "intro": "Faka imeyile yale akhawunti, siya kukuthumelela ikhonkco lokukhetha iphasiwedi entsha.",
+    "email": "Imeyile:",
+    "send": "Send reset link",
+    "back": "Back to sign in",
+    "failed": "Impazamo: imeyile yokuseta kwakhona ayikwazanga ukuthunyelwa. Nceda uzame kwakhona."
+  },
+  "reset": {
+    "heading": "Khetha iphasiwedi entsha",
+    "signIn": "Sign in",
+    "incomplete": "Eli phepha lifuna ikhonkco elivela kwimeyile yokuseta kwakhona iphasiwedi, kwaye eli likhonkco ligqitywanga.",
+    "askAgain": "Cela ikhonkco elitsha",
+    "password": "Iphasiwedi entsha:",
+    "confirmation": "Qinisekisa iphasiwedi entsha:",
+    "save": "Save new password",
+    "hint": "Okungenani izihlamvu ezi-8. Yonke idivayisi engene kule akhawunti iya kuphuma.",
+    "failed": "Impazamo: iphasiwedi ayikwazanga ukutshintshwa. Nceda uzame kwakhona.",
+    "secondStep": "Ukuba i-akhawunti yakho isebenzisa ukungena ngezinyathelo ezimbini, usaya kufuna i-authenticator app yakho, i-passkey okanye ikhowudi yokuphinda ufumane ukuze ungene."
+  },
+  "account": {
+    "trialTitle": "Your trial",
+    "trialLead": "Uvavanya i-Glazecalc ngegama elithi {name}.",
+    "keepHeading": "Gcina umsebenzi wakho",
+    "keepText": "Le trial kunye nako konke okuyo ziyasuswa ngomhla {date}. Yenza i-akhawunti yasimahla ukuze uzigcine: iiresiphi, izinto kunye namanqaku akho zihlala njengoko zinjalo, kwaye {name} ihlala iligama lakho elibonakalayo.",
+    "createAccount": "Create an account",
+    "title": "I-akhawunti yakho",
+    "signedInAs": "Ungene ngemeyile {email}.",
+    "contents": "Kule phepha",
+    "changeHeading": "Tshintsha iphasiwedi yakho",
+    "current": "Iphasiwedi yangoku",
+    "currentMissing": "Faka iphasiwedi yakho yangoku.",
+    "password": "Iphasiwedi entsha",
+    "passwordHint": "Okungenani izihlamvu ezi-8. Ezinye iidivayisi ezingene kule akhawunti ziya kuphuma.",
+    "confirmation": "Qinisekisa iphasiwedi entsha",
+    "change": "Change password",
+    "changeFailed": "Impazamo: iphasiwedi ayikwazanga ukutshintshwa. Nceda uzame kwakhona.",
+    "deleteHeading": "Cima i-akhawunti yakho",
+    "deleteText": "Oku kususa i-akhawunti yakho kunye nako konke okugcinileyo: iiresiphi, izinto, ii-additives, amanqaku, ilogi zokubhaka kunye neseluleko. Akusoze kubuyiswe.",
+    "deletePassword": "Iphasiwedi yakho, ukuqinisekisa",
+    "deletePasswordMissing": "Faka iphasiwedi yakho ukuqinisekisa.",
+    "delete": "Delete my account",
+    "deleteFailed": "Impazamo: i-akhawunti ayikwazanga ukucinywa. Nceda uzame kwakhona.",
+    "unverifiedHeading": "Qinisekisa imeyile yakho",
+    "unverifiedText": "Sithumele ikhonkco kwimeyile {email} xa wenza le akhawunti. Livule ukuze uqinisekise ukuba ikheli lelakho. De ulivule, sithumela kuyo imeyile kuphela xa uyicela, njengokuseta kwakhona iphasiwedi.",
+    "resend": "Send the link again",
+    "resendFailed": "Impazamo: ikhonkco ayikwazanga ukuthunyelwa. Nceda uzame kwakhona.",
+    "emailHeading": "Tshintsha imeyile yakho",
+    "emailText": "Sithumela ikhonkco kwikheli elitsha, kwaye imeyile yakho itshintsha xa uyivula. Sisaxela nekheli lakho langoku. Zonke iidivayisi ezingene kule akhawunti ziya kuphuma.",
+    "newEmail": "Imeyile entsha",
+    "emailPassword": "Iphasiwedi yakho, ukuqinisekisa",
+    "emailSend": "Send the link",
+    "emailFailed": "Impazamo: ikhonkco ayikwazanga ukuthunyelwa. Nceda uzame kwakhona.",
+    "signOutHeading": "Phuma kuzo zonke iindawo",
+    "signOutText": "Ikuphumisa kuzo zonke iidivayisi, nalapha ikuyo, kwaye iyeka ii-access tokens zakho kunye namakhonkco wokwabelana. Yisebenzise ukuba ulahlekelwe yidivayisi okanye ucinga ukuba omnye umntu unesingeno sakho.",
+    "signOutButton": "Sign out everywhere",
+    "signOutFailed": "Impazamo: akukwazanga ukuphuma. Nceda uzame kwakhona.",
+    "confirmStep": "Ukungena ngezinyathelo ezimbini kuvuliwe, ngoko qinisekisa ukuba ungulo: iphasiwedi yakho kunye nesinyathelo sesibini."
+  },
+  "mfa": {
+    "heading": "Ukungena ngezinyathelo ezimbini",
+    "intro": "Cela isinyathelo sesibini xa ungena, kunye nephasiwedi yakho: ikhowudi evela kwi-authenticator app, okanye i-passkey. Ngale ndlela umntu ofumana iphasiwedi yakho akasakwazi ukungena.",
+    "loadFailed": "Ukungena kwakho ngezinyathelo ezimbini akukwazanga ukulayishwa. Nceda uphinde ulayishe leli phepha.",
+    "on": "Ukungena ngezinyathelo ezimbini kuvuliwe.",
+    "onText": "Ungena ngephasiwedi yakho kunye nesinyathelo sesibini, okanye nge-passkey kuphela.",
+    "off": "Ukungena ngezinyathelo ezimbini akuvuliwanga.",
+    "badgeOn": "Ivuliwe",
+    "badgeOff": "Ivaliwe",
+    "offText": "Ukuyivula, seta i-authenticator app okanye yongeza i-passkey.",
+    "confirmEmailFirst": "Qinisekisa imeyile yakho kuqala, ngasentla. Siyisebenzisa ukukuxelela ngotshintsho kwindlela oqinisekiswa ngayo, nokukunceda ukuba ulahlekelwe yisinyathelo sakho sesibini.",
+    "appHeading": "I-authenticator app",
+    "appText": "I-app kwifowuni yakho okanye kwi-password manager yakho ibonisa ikhowudi entsha nyaka ngamasekonde ama-30, ukuze uyifake xa ungena.",
+    "addApp": "Seta i-authenticator app",
+    "removeApp": "Susa i-authenticator app",
+    "added": "Yongezwe ngomhla {date}.",
+    "lastUsed": "Yasetyenziswa ngokugqibela ngomhla {date}.",
+    "notUsed": "Ayisetyenziswanga okwangoku.",
+    "passkeysHeading": "Passkeys",
+    "passkeysText": "I-passkey ikungenisa ngesigxina somnwe wakho, ubuso okanye ukuvala isikrini, kule divayisi okanye kwifowuni yakho. Ingaba sesinyathelo sakho sesibini, okanye ikungenise yodwa, ngaphandle kwephasiwedi yakho.",
+    "noPasskeysHere": "Esi sikhangeli asikwazi ukwenza okanye ukusebenzisa ii-passkeys. Zama esinye isikhangeli okanye idivayisi.",
+    "addPasskey": "Yongeza i-passkey",
+    "removePasskey": "Susa i-passkey",
+    "rename": "Rename",
+    "remove": "Remove",
+    "renameLabel": "Igama elitsha le-“{name}”",
+    "saveName": "Gcina igama",
+    "name": "Igama le-passkey",
+    "nameHint": "Ukuze ukwazi ukwahlula ii-passkeys zakho, njenge “Laptop” okanye “Phone”.",
+    "nameCheck": "Nika i-passkey igama elinezihlamvu ezi-1 ukuya kwezi-{most}.",
+    "passkeyLimit": "Une-passkeys ezi-{most}, ezona zininzi i-akhawunti enokuba nazo. Susa enye ukuze wongeze enye.",
+    "codesTitle": "Iikhowudi zokuphinda ufumane",
+    "codesLeft": "{count, plural, one {# ikhowudi yokuphinda ufumane kwezi {total} isele.} other {# iikhowudi zokuphinda ufumane kwezi {total} zisele.}} Ukuba awukwazi ukusebenzisa i-app yakho okanye i-passkey, ikhowudi iyakungenisa. Nakunye nekhowudi isebenza kanye.",
+    "codesLow": "Yenza iikhowudi ezintsha kungekudala. Ukuba ziphela kwaye ulahlekelwe yi-app nee-passkeys zakho, awukwazi ukungena.",
+    "newCodes": "Yenza iikhowudi zokuphinda ufumane ezintsha",
+    "offHeading": "Ukuyivala",
+    "offWhat": "Ukungena ngezinyathelo ezimbini kuhlala kuvuliwe ngelixa unayo i-authenticator app okanye i-passkey. Ukususa eyokugqibela kuyayivala, kwaye emva koko:",
+    "offPassword": "Ukungena kufuna iphasiwedi yakho kuphela, ngoko nabani na okwaziyo ingangena.",
+    "offCodes": "Iikhowudi zakho zokuphinda ufumane ziyeka ukusebenza.",
+    "offSignOut": "Zonke ezinye iidivayisi ezingene kwi-akhawunti yakho ziyaphuma. Le ihlala ingene.",
+    "offEmail": "Sikuthumelela imeyile ukukwazisa ukuba ivaliwe.",
+    "offRemoveApp": "Vala ukungena ngezinyathelo ezimbini (kususwa i-app)",
+    "offRemoveAppFirst": "Susa i-app, ukuqala ukuyivala",
+    "offPasskeys": "{count, plural, =1 {Ukuyivala, susa i-passkey yakho phantsi kwe-Passkeys, ngasentla.} one {Ukuyivala, susa i-passkey yakho phantsi kwe-Passkeys, ngasentla.} other {Ukuyivala, susa ii-passkeys zakho # phantsi kwe-Passkeys, ngasentla.}}",
+    "offPasskeysToo": "{count, plural, =1 {Unayo nepasskey: yisuse phantsi kwe-Passkeys, ngasentla, kunye ne-app.} one {Unayo nepasskey: yisuse phantsi kwe-Passkeys, ngasentla, kunye ne-app.} other {Unayo nee-passkeys # : zisuse phantsi kwe-Passkeys, ngasentla, kunye ne-app.}}",
+    "addAppText": "Ukuseta i-authenticator app, qala ngokuqinisekisa ukuba ungulo.",
+    "removeAppText": "Ukususa i-authenticator app, qinisekisa ukuba ungulo.",
+    "addPasskeyText": "Thiyela i-passkey uze uqinisekise ukuba ungulo. Emva koko isikhangeli sakho sicela ukuba wenze i-passkey.",
+    "removePasskeyText": "Ukususa i-passkey “{name}”, qinisekisa ukuba ungulo.",
+    "newCodesText": "Iikhowudi ezintsha ziyathatha indawo yezindala, ezo ziyeka ukusebenza. Qinisekisa ukuba ungulo.",
+    "lastFactor": "Esi sesinyathelo sakho sesibini sokugqibela, ngoko ukungena ngezinyathelo ezimbini kuyavaleka kwaye iikhowudi zakho zokuphinda ufumane ziyeka ukusebenza.",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "password": "Iphasiwedi yakho",
+    "factorLegend": "Kwaye isinyathelo sakho sesibini",
+    "passkeyNext": "Isikhangeli sakho sicela i-passkey yakho xa uqhubeka.",
+    "passkeyReadyText": "Enkosi. Ngoku yenza i-passkey “{name}”: xa ucinezela iqhosha, isikhangeli sakho sicela isigxina somnwe wakho, ubuso okanye ukuvala isikrini, okanye ifowuni yakho. Ukuba kungasebenzi, ungazama kwakhona imizuzu {minutes} ngaphandle kokuqinisekisa kwakhona.",
+    "passkeyCreate": "Ngoku yongeza i-passkey",
+    "useApp": "Sebenzisa i-authenticator app yakho endaweni yoko",
+    "usePasskey": "Sebenzisa i-passkey endaweni yoko",
+    "useRecovery": "Sebenzisa ikhowudi yokuphinda ufumane endaweni yoko",
+    "failed": "Impazamo: utshintsho ayikwazanga ukwenziwa. Nceda uzame kwakhona.",
+    "setupHeading": "Seta i-authenticator app yakho",
+    "setupOpen": "Vula i-authenticator app yakho uze ukhethe ukongeza i-akhawunti.",
+    "setupScan": "Skena le QR code nge-app, okanye uchwethe isitshixo.",
+    "setupTap": "Cinezela iqhosha ukongeza i-Glazecalc kwi-authenticator app okanye kwi-password manager kule fowuni.",
+    "showQr": "Bonisa i-QR code, ukuze uyiseta kwenye idivayisi",
+    "setupScanOther": "Yiskene nge-authenticator app kwenye idivayisi.",
+    "qrAlt": "I-QR code yokongeza i-Glazecalc kwi-authenticator app",
+    "key": "Isitshixo",
+    "copyKey": "Copy the key",
+    "openInApp": "Yongeza kwi-authenticator app kule divayisi",
+    "clipboardNote": "Umbhalo okopiweyo ungahlala kwi-clipboard history yakho kwaye ufike kwezinye iidivayisi zakho. Uwunamathisele ngqo kwi-password manager yakho, uze ucoce i-clipboard history yakho.",
+    "setupCode": "Faka ikhowudi enamanani {digits} i-app ibonisa ngoku ye-Glazecalc",
+    "setupFinish": "Gqiba ukuseta",
+    "codesHeading": "Iikhowudi zakho zokuphinda ufumane",
+    "codesText": "Zigcine kwindawo ekhuselekileyo, njenge-password manager yakho, okanye uzishicilele uzigcine kunye namaphepha akho. Ukuba awukwazi ukusebenzisa i-app yakho okanye i-passkey, ikhowudi iyakungenisa endaweni yoko. Nakunye nekhowudi isebenza kanye. Ziboniswa ngalo mzuzu kuphela.",
+    "print": "Shicilela iikhowudi",
+    "printNote": "Nakunye nekhowudi isebenza kanye. Gcina eli phepha kwindawo ekhuselekileyo.",
+    "download": "Khuphela njenge-text file",
+    "copy": "Copy the codes",
+    "copied": "Ikopiwe.",
+    "copyFailed": "Ayikwazanga ukukopa. Nceda ukhethe umbhalo uze uwukopele.",
+    "saved": "Ndizigcinile",
+    "fileTitle": "Iikhowudi zokuphinda ufumane ze-Glazecalc zemeyile {email}",
+    "fileNote": "Nakunye nekhowudi isebenza kanye. Gcina ifayile le kwindawo ekhuselekileyo."
+  },
+  "export": {
+    "heading": "Download my data",
+    "text": "Gcina ikopi yakho yonke into eyigcinwe yi-akhawunti yakho kwifayile enye: iinkcukacha zakho, izicwangciso, izinto ozinazo, iiresiphi, izinto, ii-additives, amanqaku, ilogi zokubhaka, iseluleko kunye ne-trash. Ayibandakanyi iphasiwedi yakho. Gcina ifayile kwindawo eyimfihlo, kuba iquka konke owagcinayo.",
+    "json": "Khuphela konke (JSON)",
+    "csvText": "Okanye gcina i-spredishithi yeeresiphi zakho kuphela okanye izinto zakho kuphela, ukuze uyivule kwi-Excel, Numbers okanye Sheets.",
+    "recipes": "Recipes (CSV)",
+    "materials": "Materials (CSV)"
+  },
+  "import": {
+    "heading": "Import my data",
+    "text": "Zisa amarekhodi kwifayile yedatha ye-Glazecalc (ifayile ye-JSON evela kwi-Download my data) kule akhawunti: ivela kwenye i-akhawunti, okanye kwikopi oyigcinileyo. Ubona okuquka phambi kokuba kongezwe nto.",
+    "never": "Kuphela amarekhodi angeniswa, kwaye ukuba ukhethile, izicwangciso, amaxabiso kunye nezinto ozinazo. Akusoze i-akhawunti, imeyile yayo, iindlela zokungena, ii-access tokens, amakhonkco okwabelana, imbali okanye i-trash.",
+    "choose": "Khetha ifayile yedatha ye-Glazecalc (.json)",
+    "tooBig": "Le fayile inkulu kuneMB ye-20, obona bukhulu bukhulu bunokungeniswa ngalo ngexesha linye.",
+    "notJson": "Le fayile ayifundeki. Nceda ukhethe ifayile ye-JSON evela kwi-Download my data.",
+    "previewFailed": "Ayikwazanga ukufunda le fayile. Nceda uzame kwakhona.",
+    "previewHeading": "Yintoni equlethwe yile fayile",
+    "row": "{what}: {new} zokongeza, {identical} sele zikhona (ziyadlulwa), {similar} zinegama elifanayo nelinye lelakho",
+    "kinds": {
+      "recipes": "{count, plural, one {# recipe} other {# recipes}}",
+      "materials": "{count, plural, one {# material} other {# materials}}",
+      "additives": "{count, plural, one {# additive} other {# additives}}",
+      "firing": "{count, plural, one {# firing log} other {# firing logs}}",
+      "notes": "{count, plural, one {# notebook entry} other {# notebook entries}}",
+      "advice": "{count, plural, one {# iseluleko} other {# iziseluleko}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# into ekhankanya igama lento engekho kwifayile. Igcina i-analysis yayo, kodwa ayisadityaniswa nento.} other {# iinto ezikhankanya amagama ezinto ezingekho kwifayile. Zigcina i-analysis yazo, kodwa azisadityaniswa nazinto.}}",
+      "firingLinkDropped": "{count, plural, one {Ikhonkco # elisiya kwilogi yokubhaka engekho kwifayile liyasuswa.} other {Iikhonkco ezi-# ezisiya kwiilogi zokubhaka ezingekho kwifayile ziyasuswa.}}",
+      "noteUnlinked": "{count, plural, one {# inqaku le-notebook lijolise kwirekhodi elingekho kwifayile. Ligcinwa njengenqaku elijikeleziweyo.} other {# iinqaku le-notebook zijolise kumarekhodi angekho kwifayile. Zigcinwa njengeenqaku ezijikeleziweyo.}}",
+      "keyDropped": "{count, plural, one {# ixabiso okanye into ozinayo ibhalwe igama lento engekho kwifayile, yasuswa.} other {# amaxabiso okanye izinto ozinazo zibhala amagama ezinto ezingekho kwifayile, zasuswa.}}"
+    },
+    "similarHeading": "Igama elifanayo, umxholo ohlukileyo",
+    "similarText": "Ezi zinegama elifanayo nerekhodi osele unalo, kodwa hayi umxholo ofanayo. Khetha into ofuna ukuyenza nganye.",
+    "replaceNote": "Replace ibeka inguqulelo yefayile endaweni yeyakho. Inguqulelo yakho ihlala kwimbali yerekhodi, ukuze ukwazi ukuyibuyela kuyo.",
+    "allBoth": "Keep both for all",
+    "allSkip": "Skip all",
+    "allReplace": "Replace all",
+    "choiceBoth": "Keep both",
+    "choiceSkip": "Skip",
+    "choiceReplace": "Replace mine",
+    "yours": "Eyakho: {title}",
+    "untitled": "Ayinasihloko",
+    "chooseEach": "Nceda ukhethe into ofuna ukuyenza nerekhodi ngalinye elinegama elifanayo nelinye lelakho.",
+    "optionsHeading": "Thabatha nakwifayile",
+    "optPreferences": "{count, plural, one {# isicwangciso, endaweni yeyam} other {# izicwangciso, endaweni yeyam}}",
+    "optPrices": "{count, plural, one {# ixabiso lento; ixabiso lefayile liyanqoba ukuba nawe ulipheyo leyo nto} other {# amaxabiso ezinto; ixabiso lefayile liyanqoba ukuba nawe uziphawulile ezo zinto}}",
+    "optShelf": "{count, plural, one {# into ozinayo, yongezwe kwezakho} other {# izinto ozinazo, zongezwe kwezakho}}",
+    "overLimit": "Oku kuza kongeza amarekhodi {count}, kodwa i-akhawunti yakho inendawo yamarekhodi {room} kuphela. Nceda ususe amanye amarekhodi, okanye ushiye ezinye zale.",
+    "nothingNew": "Yonke into kule fayile sele ikhona.",
+    "import": "Import",
+    "cancel": "Choose another file",
+    "importFailed": "Ukungenisa akusebenzanga. Akukho nto engeniswayo. Nceda uzame kwakhona.",
+    "problemRow": "{kind, select, recipes {Recipe} materials {Material} additives {Additive} firing {Firing log} notes {Notebook entry} advice {Advice} other {Record}} {number} {title}: {reason}",
+    "problemNotObject": "ayisiyo irekhodi",
+    "problemMissing": "{field} ayikho",
+    "problemInvalid": "{field} ayisebenzi",
+    "doneHeading": "Ukungenisa kugqibile",
+    "doneRow": "{what}: {added} zongeziwe, {replaced} zitshintshiwe, {skipped} ziyadlulwe",
+    "undoText": "Ungarhoxisa oku kungeniswa de kube {date}. Ukurhoxisa kususa konke okungenisiweyo, kunye notshintsho kumarekhodi ayo ukususela ngoko, kwaye kubuyisela oko kutshintshiweyo.",
+    "undo": "Undo this import",
+    "undone": "Ukungenisa kurhoxisiwe.",
+    "undoFailed": "Ayikwazanga ukurhoxisa ukungenisa. Nceda uzame kwakhona.",
+    "again": "Import another file"
+  },
+  "trash": {
+    "heading": "Trash",
+    "text": "Oko ususa kwi-notebook yakho silindele kwi-Trash iintsuku ezingama-30. Ibuyisele kuyo, okanye ucime ngokupheleleyo.",
+    "open": "Open the Trash"
+  },
+  "shared": {
+    "heading": "Iiresiphi ezabelwanwayo",
+    "text": "Iiresiphi oyabelana ngazo ngekhonkco, eziyafundeka nabani na onekhonkco ngaphandle kwe-akhawunti. Ikhonkco libonakala kanye kuphela, xa lenziwa, ngoko alinakubonakala apha. Ukwabelana ngeresiphi kwakhona, yenza ikhonkco elitsha phantsi kwe-More yeresiphi.",
+    "since": "Yabelwana ukususela ngomhla {date}",
+    "notesShown": "Amanqaku ayabonakala",
+    "notesHidden": "Amanqaku awabonakali",
+    "untitled": "Iresiphi engenasihloko",
+    "stop": "Stop sharing",
+    "stopName": "Stop sharing {name}",
+    "stopped": "{name} ayisabelwa. Ikhonkco layo alisasebenzi.",
+    "stopFailed": "Oko akusebenzanga. Nceda uzame kwakhona.",
+    "fetchFailed": "Iiresiphi zakho ezabelwanwayo azikwazanga ukulayishwa. Nceda uzame kwakhona.",
+    "none": "Awabelani ngayo iresiphi."
+  },
+  "settings": {
+    "heading": "Settings",
+    "intro": "Igcinwe nge-akhawunti yakho, ngoko ihlala kuyo yonke idivayisi.",
+    "saveFailed": "Isicwangciso asikwazanga ukugcinwa. Nceda uzame kwakhona.",
+    "language": {
+      "legend": "Ulwimi",
+      "help": "Ulwimi lwe-app, izikhokelo kunye neemeyile zakho. Ukulutshintsha kuvula eli phepha ngaloo lwimi.",
+      "saved": "Igciniwe: {language}."
+    },
+    "region": {
+      "legend": "Apho usebenza khona",
+      "none": {
+        "label": "Akukhethwanga",
+        "saved": "Igciniwe: akukho mmandla okhethiweyo; okuzenzekelayo kulandela ibrawuza yakho."
+      },
+      "saved": "Igciniwe: {region}.",
+      "help": "Izinto ezithengiswa apho, kunye nokuzenzekelayo kwamanani, imihla, ubushushu kunye namakhoni, ngezantsi. De ukhethe, zilandela ulwimi lwebrawuza yakho."
+    },
+    "format": {
+      "legend": "Amanani nemihla",
+      "auto": {
+        "label": "Njengolwimi nommandla wam",
+        "saved": "Igciniwe: amanani nemihla njengoko ulwimi nommandla wakho zibhala ngayo."
+      },
+      "saved": "Igciniwe: amanani nemihla njengakwi-{language}.",
+      "help": "Indlela amanani nemihla abhalwa ngayo: 12,345.6 okanye 12.345,6, nolandelelwano losuku nenyanga."
+    },
+    "calendar": {
+      "legend": "Ikhalenda",
+      "help": "Ikhalenda imihla ebonakala ngayo. Imihla oyitayiphayo ihlala kwikhalenda yaseGregory.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "Igciniwe: imihla ibonakala kwikhalenda yaseGregory."
+      },
+      "buddhist": {
+        "label": "Thai Buddhist era",
+        "saved": "Igciniwe: imihla ibonakala kwi-Thai Buddhist era."
+      },
+      "japanese": {
+        "label": "Japanese era",
+        "saved": "Igciniwe: imihla ibonakala kwii-era zaseJapan."
+      }
+    },
+    "digits": {
+      "legend": "Amanani",
+      "help": "Amanani abonakala ngawo. Ezinye iilwimi zineezazo, njenge-Arabic, Bengali kunye neHindi, kwaye apho usuka khona ukhetha ukuba yeyiphi eyasetyenziswa. Ungatayipha amanani ngayo nayiphi na.",
+      "auto": {
+        "label": "Njengoko kuqhelekile apho usuka khona",
+        "saved": "Igciniwe: amanani njengoko kuqhelekile apho usuka khona."
+      },
+      "western": {
+        "label": "Amanani aseNtshona, 0–9",
+        "saved": "Igciniwe: amanani abonakala ngamanani 0–9."
+      },
+      "native": {
+        "label": "Amanani olwimi lwawo, apho alawo",
+        "saved": "Igciniwe: amanani abonakala ngamanani olwimi lwawo, apho alawo."
+      }
+    },
+    "decimalMark": {
+      "legend": "Typing amounts",
+      "either": {
+        "label": "Ikoma okanye ichaphaza kwiidesimali",
+        "example": "12,5 okanye 12.5",
+        "saved": "Igciniwe: amount zinokutayiphwa ngekoma okanye ngechaphaza."
+      },
+      "comma": {
+        "label": "Ikoma kwiidesimali",
+        "saved": "Igciniwe: amount zitayiphwa ngekoma kwiidesimali."
+      },
+      "point": {
+        "label": "Ichaphaza kwiidesimali",
+        "saved": "Igciniwe: amount zitayiphwa ngechaphaza kwiidesimali."
+      },
+      "help": "Nokuba yeyiphi, i-amount efana ne-1,250 ifundwa ngendlela amanani akho abhalwa ngayo ngasentla."
+    },
+    "temperature": {
+      "legend": "Ubushushu",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Igciniwe: ubushushu nge-°C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Igciniwe: ubushushu nge-°F."
+      },
+      "help": "De ukhethe, oku kulandela ummandla wakho: °F e-United States, °C kwenye indawo."
+    },
+    "cones": {
+      "legend": "Ukubhaka",
+      "orton": {
+        "label": "Amakhoni e-Orton",
+        "example": "cone 04, cone 6",
+        "saved": "Igciniwe: ukubhaka ngamakhoni e-Orton."
+      },
+      "sk": {
+        "label": "Amakhoni e-SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Igciniwe: ukubhaka ngamakhoni e-SK."
+      },
+      "temperature": {
+        "label": "Ubushushu, njengohlelo lomlawuli we-kiln",
+        "saved": "Igciniwe: ukubhaka ngobushushu."
+      },
+      "help": "De ukhethe, oku kulandela ummandla wakho: amakhoni e-Orton e-US, e-UK, e-Ireland, e-Australia nase-New Zealand, amakhoni e-SK eJapan, ubushushu kwezinye iYurophu."
+    },
+    "density": {
+      "legend": "Glaze density",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "Igciniwe: glaze density njenge-specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, ukusuka kwi-hydrometer",
+        "saved": "Igciniwe: glaze density ngedigrii zeBaumé."
+      },
+      "pint": {
+        "label": "Pint weight, ii-ounces kwi-imperial pint",
+        "saved": "Igciniwe: glaze density njenge-pint weight."
+      },
+      "help": "Indlela izikhokelo ezichaza ngayo ukuqina kwe-glaze. De ukhethe, oku kulandela ummandla wakho: degrees Baumé e-Italy nase-Japan, specific gravity kwezinye iindawo."
+    },
+    "currency": {
+      "legend": "Imali yamaxabiso",
+      "help": "Amaxabiso onika izinto, kunye nexabiso le-batch, ziyimali le. Ukuyitshintsha akuguquli amaxabiso osele ukunikile. De ukhethe, oku kulandela ummandla wakho.",
+      "saved": "Igciniwe: amaxabiso ngo-{currency}.",
+      "notConverted": "Amaxabiso agciniweyo akaguqulwanga: asele engamanani owanika wona."
+    },
+    "theme": {
+      "legend": "Ukukhanya okanye umnyama",
+      "system": {
+        "label": "Njengoko idivayisi imiselwe ngayo",
+        "saved": "Igciniwe: ukukhanya okanye umnyama njengoko kumiselwe nganye idivayisi."
+      },
+      "light": {
+        "label": "Ukukhanya",
+        "saved": "Igciniwe: ukukhanya rhoqo."
+      },
+      "dark": {
+        "label": "Umnyama",
+        "saved": "Igciniwe: umnyama rhoqo."
+      },
+      "help": "Iiresiphi ezishicilelweyo zihlala zimnyama phezu komhlophe."
+    },
+    "palette": {
+      "legend": "Imibala",
+      "saved": "Igciniwe: imibala yeqhosha nekhonkco ngu {palette}.",
+      "help": "Ee-buttons, amakhonkco kunye namatab, enekwe igama leeglaze. Nganye ilula ukuyifunda ekukhanyeni nasemnyameni."
+    },
+    "weightUnit": {
+      "legend": "Batch weights",
+      "grams": {
+        "label": "Grams",
+        "saved": "Igciniwe: ubunzima be-batch ngegrams."
+      },
+      "pounds": {
+        "label": "Pounds and ounces",
+        "saved": "Igciniwe: ubunzima be-batch ngepounds nee-ounces."
+      },
+      "help": "Kwii-batches ezishicilelweyo."
+    },
+    "gramPrecision": {
+      "legend": "Grams on printed batches",
+      "single": {
+        "label": "Ukuya kwisinye kwishumi segram",
+        "saved": "Igciniwe: iigram zibonakala ukuya kwisinye kwishumi."
+      },
+      "full": {
+        "label": "Ukuchana okupheleleyo",
+        "saved": "Igciniwe: iigram zibonakala ngokupheleleyo, ukuya kwiindawo ezi-5 zedesimali."
+      },
+      "help": "Ukuya kwisinye kwishumi, iinani ezingaphantsi kwe-10 g zisabonisa iidesimali zesibini (2.35 g), kwii-colorant kwii-test batches ezincinci."
+    },
+    "lead": {
+      "legend": "Lead",
+      "off": {
+        "label": "Vala: akusoze ungongezi lead (Pb) kwiresiphi okanye ucebise",
+        "saved": "Igciniwe: lead (Pb) akusoze iongezwe kwiresiphi okanye icetyiswe."
+      },
+      "on": {
+        "label": "Vula: izinto ezinelead (Pb) zingongezwa kwaye zicetyiswe",
+        "saved": "Igciniwe: izinto ezinelead (Pb) zingongezwa kwaye zicetyiswe."
+      },
+      "help": "Lead (Pb) iyinsumbu ukuba iphefumlelwe okanye iginywe, kwaye iqokelela emzimbeni, kwaye i-lead glaze ingakhupha into kwiyokutya nesiselo; akukho calculation enokuthi ngayo ukuba isiqwenga esibhakiweyo sitsala na. Xa kuvaliwe (Off), iiresiphi ezisele zineelead zisavulwa njengoko zazinjalo.",
+      "warning": "Sebenzisa lead (Pb) kuphela njenge-frit, akusoze njenge-raw red, white okanye yellow lead, okanye njenge-litharge. Yixube imanzi, akusoze uyifefe, yambathe i-respirator, uze ucoce ngomanzi. Gcina i-lead-glazed ware kude nokutya nesiselo ngaphandle kokuba i-laboratory leach test yesiqwenga esibhakiweyo iphumelele.",
+      "turnOn": "Turn lead on",
+      "keepOff": "Keep it off"
+    },
+    "englishTerms": {
+      "legend": "English terms",
+      "off": {
+        "label": "Vala",
+        "saved": "Igciniwe: akukho English terms."
+      },
+      "on": {
+        "label": "Bonisa isiNgesi emva kwamagama asisiseko",
+        "saved": "Igciniwe: isiNgesi sibonakala emva kwamagama asisiseko."
+      },
+      "help": "Ukufunda imithombo yesiNgesi, njenge-Digitalfire, ecaleni kwale, amagama asisiseko afumana isiNgesi kwiibrakethi."
+    },
+    "notice": {
+      "legend": "Translation notice",
+      "shown": {
+        "label": "Iyabonakala",
+        "saved": "Igciniwe: isaziso siyabonakala."
+      },
+      "hidden": {
+        "label": "Iyafihlwa",
+        "saved": "Igciniwe: isaziso sifihliwe. Umgca wesaziso uhlala kwizikhokelo zokhuseleko.",
+        "savedPlain": "Igciniwe: isaziso sifihliwe. Umgca wesaziso uhlala phezulu kwephepha ngalinye."
+      },
+      "help": "Inqaku elingaphezulu kwephepha ngalinye elithi lahunyushwa yi-AI, kunye nendlela yokucebisa utshintsho."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Qinisekisa imeyile yakho",
+    "intro": "Cinezela iqhosha ukuqinisekisa eli kheli.",
+    "confirm": "Confirm",
+    "incomplete": "Eli phepha lifuna ikhonkco elivela kwimeyile yokuqinisekisa, kwaye eli likhonkco ligqitywanga.",
+    "account": "I-akhawunti yakho",
+    "signIn": "Sign in",
+    "failed": "Impazamo: ikheli alikwazanga ukuqinisekiswa. Nceda uzame kwakhona."
+  },
+  "providers": {
+    "continueGoogle": "Continue with Google",
+    "continueGithub": "Continue with GitHub",
+    "continueMicrosoft": "Sign in with Microsoft",
+    "failed": "Ukungena akusebenzanga. Nceda uzame kwakhona.",
+    "heading": "Google, GitHub kunye ne-Microsoft",
+    "intro": "Dibanisa i-akhawunti ye-Google, GitHub okanye Microsoft ukuze ungene ngayo. I-Glazecalc igcina i-ID yayo kuphela, hayi igama, umfanekiso okanye nantoni na enye, kwaye ukungena ngezinyathelo ezimbini kusangabuza isinyathelo sesibini.",
+    "passwordless": "Le akhawunti ayinayo iphasiwedi. Ukutshintsha imeyile yakho, ukungena ngezinyathelo ezimbini okanye iindlela zokungena, okanye ukucima i-akhawunti yakho, uqinisekisa ukuba ungulo ngokungena kwakhona nge-Google, GitHub okanye Microsoft, nayiphi na oyidibanisileyo. Ungaseta nephasiwedi.",
+    "setPassword": "Ndithumelele ikhonkco lokuseta iphasiwedi",
+    "setPasswordUnlinks": "Ukuseta iphasiwedi ngekhonkco ethunyelwe ngemeyile kukwacima unxibelelwano lwe-Google, GitHub kunye ne-Microsoft. Ungazidibanisa kwakhona emva koko.",
+    "setPasswordFailed": "Ikhonkco alikwazanga ukuthunyelwa. Nceda uzame kwakhona.",
+    "confirmFirst": "Qinisekisa imeyile yakho kuqala, ngekhonkco esilithumele kuwe, ukuze udibanise i-Google, GitHub okanye Microsoft.",
+    "linkedOn": "Idityaniswe ngomhla {date}",
+    "notLinked": "Ayidityaniswanga",
+    "link": "Link {provider}",
+    "unlink": "Unlink {provider}",
+    "linkFailed": "Ayikwazanga ukudityaniswa. Nceda uzame kwakhona.",
+    "reauthIntro": "Le akhawunti ayinayo iphasiwedi, ngoko qinisekisa ukuba ungulo ngokungena kwakhona. Emva koko wenze utshintsho kwimizuzu emi-5.",
+    "reauthButton": "Sign in again with {provider}",
+    "reauthHeld": "Ungene kwakhona usebenzisa {provider}. Unokwenza utshintsho olunye ngaphandle kwephasiwedi kwimizuzu emi-5 elandelayo.",
+    "reauthFirst": "Nceda ungene kwakhona kuqala, ngenye yeqhosha ngasentla.",
+    "reauthFailed": "Ukungena kwakhona akuqalanga. Nceda uzame kwakhona."
+  },
+  "apps": {
+    "title": "Connected apps",
+    "lead": "Abancedisi, ii-scripts kunye ne-apps ezinokufikelela kumarekhodi akho. Bona nganye yenze ntoni, ibuyisele oko ithuthele kwi-Trash, kwaye uyeke xa ufuna.",
+    "listHeading": "Connected apps zakho kunye ne-access tokens",
+    "listLabel": "Connected apps kunye ne-access tokens",
+    "makeToken": "Make an access token",
+    "none": "Akukho nto edityaniswe nakwi-akhawunti yakho.",
+    "loadFailed": "Connected apps zakho azikwazanga ukulayishwa. Nceda uphinde ulayishe leli phepha uzame kwakhona.",
+    "kindToken": "Access token",
+    "kindOauth": "Connected app",
+    "clientHost": "Ikheli le-app: {host}",
+    "redirectHost": "Ikubuyisela ku: {host}",
+    "last90": "Kwiintsuku ezi-90 ezidlulileyo:",
+    "nothingDone": "Ayiguqulanga nto kwiintsuku ezi-90 ezidlulileyo.",
+    "count": {
+      "create": "{count, plural, one {# irekhodi eyenziwe} other {# amarekhodi enziwe}}",
+      "change": "{count, plural, one {# irekhodi eyitshintshiweyo} other {# amarekhodi atshintshiwe}}",
+      "trash": "{count, plural, one {# irekhodi ethuthelwe kwi-Trash} other {# amarekhodi athuthelwe kwi-Trash}}",
+      "restore": "{count, plural, one {# irekhodi ebuyiselwe} other {# amarekhodi abuyiselwe}}",
+      "undo": "{count, plural, one {# utshintsho olurhoxisiweyo} other {# iitshintsho ezirhoxisiweyo}}"
+    },
+    "action": {
+      "create": "Yenziwe",
+      "change": "Itshintshiwe",
+      "trash": "Ithuthelwe kwi-Trash:",
+      "restore": "Ibuyiselwe:",
+      "undo": "Irhoxise utshintsho kwi"
+    },
+    "show": "Show details",
+    "hide": "Hide details",
+    "showNamed": "Show details of {name}",
+    "hideNamed": "Hide details of {name}",
+    "loading": "Iyalayisha...",
+    "detailFailed": "Iinkcukacha azikwazanga ukulayishwa. Nceda uzame kwakhona.",
+    "movedHeading": "Ithuthelwe kwi-Trash",
+    "movedNone": "Akukho nto ayithuthelayo ekwi-Trash okwangoku.",
+    "putAllBack": "Put all back",
+    "activityHeading": "Yenze ntoni",
+    "activityNone": "Akukho nto kwiintsuku ezi-90 ezidlulileyo.",
+    "older": "Show older",
+    "revokeQuestion": "Rhoxisa {name}? Iyeka ukusebenza kwangoko.",
+    "revokeYes": "Yes, revoke",
+    "revokeAll": "Revoke all",
+    "revokeAllQuestion": "{count, plural, one {Rhoxisa unxibelelwano # olusasebenza?} other {Rhoxisa zonke iikhonkco ezi-# ezisasebenza?}} Ziyeka ukusebenza kwangoko.",
+    "revokeFailed": "Impazamo: ukurhoxisa akukwazanga ukwenziwa. Nceda uzame kwakhona.",
+    "restoreFailed": "Impazamo: amarekhodi akwazanga ukubuyiselwa. Nceda uzame kwakhona.",
+    "selfDescribed": "izichaza ngokwayo",
+    "selfDescribedNote": "Ibhalise ngokwayo, ngoko igama layo lelo nto ithi ngayo ngokwayo.",
+    "confirm": {
+      "heading": "Qinisekisa phambi kotshintsho",
+      "intro": "Khetha ukuba utshintsho olusuka kumncedisi, kwi-app okanye kwi-access token lulindele de uluvume apha, ungene. Akukho nto ilungiswa de uyenze loo nto.",
+      "off": "Ungambuzi konaphakade",
+      "offHint": "Utshintsho lwenziwa ngoko nangoko. Nganye igcina irekhodi njengoko yayisenjalo, ukuze ukwazi ukuyirhoxisa, kwaye oko yenziwe yi-app nganye kubonakala ngezantsi.",
+      "removals": "Buza phambi kokususa",
+      "removalsHintSite": "Ukuthutha irekhodi kwi-Trash, ukususa into kwizinto ozinazo, okanye ukususa ilogi yokubhaka kwiresiphi kulindele imvume yakho kule webhusayithi.",
+      "all": "Buza phambi kwayo yonke utshintsho",
+      "allHint": "Yonke irekhodi entsha, utshintsho, ukurhoxisa kunye nokususa kulindele imvume yakho kule webhusayithi.",
+      "how": "Utshintsho olulindelayo lunalo ikhasi lalo, umncedisi okanye i-script ikunika ikhonkco lalo. Lulinda imizuzu engama-30, emva koko akukho nto etshintshwayo. I-access token eyenziwe nge “Changes from this token need no confirmation” ayibuzwa ngonaphakade.",
+      "exempt": "Utshintsho lwayo aluyimfuneko ukuqinisekiswa.",
+      "saveFailed": "Impazamo: ukhetho lwakho aluzange lugcinwe. Nceda uzame kwakhona."
+    }
+  },
+  "connect": {
+    "title": "Dibanisa i-app kwi-akhawunti yakho",
+    "loading": "Iyalayisha...",
+    "loadFailed": "Esi sicelo sokudibanisa i-app asikwazanga ukulayishwa. Nceda uphinde ulayishe leli phepha, okanye uqale kwakhona kwi-app.",
+    "answerFailed": "Impazamo: impendulo yakho ayikwazanga ukuthunyelwa. Nceda uzame kwakhona.",
+    "toAccount": "Yiya kwi-akhawunti yakho",
+    "asking": "Le app icela ukudibana ne-akhawunti yakho ye-Glazecalc:",
+    "noName": "I-app engenagama",
+    "selfDescribed": "izichaza ngokwayo",
+    "selfDescribedNote": "Ibhalise ngokwayo, ngoko eli gama likuphela kwento ithi ngayo ngokwayo. I-Glazecalc ayiyihlolanga.",
+    "account": "Ungene ngemeyile {email}",
+    "appAddress": "Ikheli le-app",
+    "checked": "(ihlolwe yi-Glazecalc)",
+    "answerTo": "Apho impendulo yakho iya khona",
+    "ownComputer": "Ikhompyuter yakho",
+    "appOnDevice": "I-app kwidivayisi yakho evula amakhonkco {scheme}",
+    "loopbackWarning": "Le app ifumana impendulo kwikhompyuter yakho. Yivumele kuphela ukuba wena uyiqalisile ngokwakho, kule khompyuter, kwangoku nje.",
+    "loopbackWriteWarning": "Ikwacela ukutshintsha amarekhodi akho: nayiphi na inkqubo kule khompyuter ethatha impendulo ingawatshintsha ngoko.",
+    "appSchemeWarning": "Impendulo iya kuyo nayiphi na i-app kwidivayisi yakho evula amakhonkco {scheme}. Elinye ikheli alihlolwanga, ngoko linokufana nayiphi na iwebhusayithi. Yivumele kuphela ukuba uyiqalisile kwi-app oyithembileyo, kwangoku.",
+    "elsewhereWarning": "Ikheli le-app ngu {app}, kodwa impendulo yakho iya ku {answer}. Yivumele kuphela ukuba ubulindele oko.",
+    "canHeading": "Yintoni enokuyenza",
+    "canRead": "Ifunda iiresiphi zakho, i-notebook, izinto, i-shelf kunye nezicwangciso.",
+    "readOnly": "Ayikwazi ukutshintsha nto.",
+    "alsoWrite": "Yivumele ukuba itshintshe amarekhodi akho",
+    "writeWarning": "Ingadala kwaye itshintshe amarekhodi akho, kwaye iwathuthele kwi-Trash. Nganye utshintsho ligcina inguqulelo yerekhodi njengoko yayisenjalo, ukuze ukwazi ukuyirhoxisa. Ungayirhoxisa nanini na kwi-Connected apps.",
+    "privacy": "Oko i-Glazecalc igcina ngeconnected apps kuchazwe kwi-<privacy>isaziso sobumfihlo</privacy>. Ungabona kwaye urhoxise ii-apps zakho kwi-<apps>Connected apps</apps>.",
+    "allow": "Allow",
+    "deny": "Don’t allow",
+    "sending": "Impendulo yakho iyathunyelwa kwi-app..."
+  },
+  "tokens": {
+    "heading": "Access tokens",
+    "intro": "I-access token ivumela umncedisi wakho we-AI okanye i-script ukuba ifunde iiresiphi, izinto, amanqaku kunye nelogi zokubhaka kwi-akhawunti yakho, kwaye, ukuba uyakhetha, iwatshintshe. Nganye ithokheni iyeka ukusebenza ngemini oyikhethileyo, okanye kwangoko xa uyirhoxisa.",
+    "howTo": "Indlela yokudibanisa umncedisi we-AI",
+    "seeThem": "Iithokheni zakho kunye ne-connected apps, nento yenzileyo nganye, kunye ne-Revoke zisephepheni le-Connected apps.",
+    "seeThemLink": "Open Connected apps",
+    "hint": "iphela {hint}",
+    "readOnly": "Read only",
+    "readWrite": "Read and change",
+    "created": "yenziwe {date}",
+    "lastUsed": "yasetyenziswa ngokugqibela {date}",
+    "neverUsed": "akukaze isetyenziswe",
+    "expires": "iphela {date}",
+    "expiredOn": "iphelile {date}",
+    "revokedOn": "yarhoxiswa {date}",
+    "revoke": "Revoke",
+    "revokeNamed": "Revoke {name}",
+    "revokeAll": "Revoke all access tokens",
+    "revokeFailed": "Impazamo: ithokheni ayikwazanga ukurhoxiswa. Nceda uzame kwakhona.",
+    "loadFailed": "Ii-access tokens zakho azikwazanga ukulayishwa. Nceda uphinde ulayishe leli phepha uzame kwakhona.",
+    "createHeading": "Yenza ithokheni",
+    "name": "Igama",
+    "nameHint": "Into yokuyahlula ngayo, njengomncedisi okanye ikhompyuter ejoliswe kuyo.",
+    "nameCheck": "Nceda unike ithokheni igama elinezihlamvu ezi-1 ukuya kwezi-{most}.",
+    "expiry": "Iyeka ukusebenza emva kwe",
+    "days": "{count, plural, one {# imini} other {# iintsuku}}",
+    "expiryHint": "Sithumela imeyile kwiintsuku ezi-7 ngaphambi kokuba ithokheni iyeke ukusebenza.",
+    "expiryWriteHint": "{count, plural, one {Ithokheni enokutshintsha amarekhodi akho iyeka ukusebenza emva kwemini engaphezulu kwe-#.} other {Ithokheni enokutshintsha amarekhodi akho iyeka ukusebenza emva kweentsuku ezingaphezulu kwe-#.}}",
+    "confirmEmailFirst": "Ungakenzi ithokheni de uqinisekise imeyile yakho: vula ikhonkco esilithumele kwimeyile {email}. Sikuxela kweli kheli xa ithokheni yenziwe nangaphambi kokuba iyeke ukusebenza.",
+    "resend": "Thumela kwakhona ikhonkco lokuqinisekisa",
+    "scopeNote": "Ithokheni inokufunda amarekhodi akho kodwa ayinakuwatshintsha.",
+    "scope": "Yintoni enokuyenza",
+    "scopeWriteNote": "Ithokheni inokugcina amarekhodi amatsha, iwatshintshe kwaye iwathuthele kwi-Trash. Nganye utshintsho ligcina irekhodi njengoko lalinjalo, ukuze ukwazi ukulirhoxisa, kwaye into eyenziwe yithokheni ikwi-Connected apps nakwi-Download my data. Yikhetha oku kuphela kumncedisi okanye kwi-script oyithembileyo ukuba itshintshe amarekhodi akho.",
+    "confirmStep": "Ukwenza ithokheni, qinisekisa ukuba ungulo.",
+    "create": "Make the token",
+    "failed": "Impazamo: ithokheni ayikwazanga ukwenziwa. Nceda uzame kwakhona.",
+    "limit": "Une-access tokens ezisebenzayo ezi-{most}, ezona zininzi i-akhawunti enokuba nazo. Rhoxisa enye ukuze wenze enye.",
+    "newHeading": "Kopela ithokheni yakho entsha ngoku",
+    "newText": "Yeyona nto ibonakala kanye kuphela. Nabani na onayo angafunda amarekhodi akho de iyeke ukusebenza, ngoko yigcine njengephasiwedi, kwaye uyinike kumncedisi wakho okanye kwi-script yakho kuphela.",
+    "newTextWrite": "Yeyona nto ibonakala kanye kuphela. Nabani na onayo angafunda aze atshintshe amarekhodi akho de iyeke ukusebenza, ngoko yigcine njengephasiwedi, kwaye uyinike kumncedisi wakho okanye kwi-script yakho kuphela.",
+    "newLabel": "Ithokheni yakho entsha ye-access",
+    "copy": "Copy the token",
+    "copied": "Ikopiwe.",
+    "copyFailed": "Ayikwazanga ukukopa. Khetha ithokheni uze uyikopele ngokwakho.",
+    "done": "Ndiyikopele",
+    "keptHeading": "Ii-access tokens zakho zisasebenza",
+    "keptText": "{count, plural, one {Ukutshintsha iphasiwedi yakho akuyekisanga i-access token yakho. Ukuba uyitshintshile ngenxa yokuba omnye umntu unokuyazi, rhoxisa nethokheni.} other {Ukutshintsha iphasiwedi yakho akuyekisanga ii-access tokens zakho ezi-#. Ukuba uyitshintshile ngenxa yokuba omnye umntu unokuzazi, zirhoxise nazo.}}",
+    "keep": "Zigcine",
+    "signOutNote": "{count, plural, one {Iyayeka nethokheni yakho ye-access, ngonaphakade.} other {Iyayeka ii-access tokens zakho ezi-#, ngonaphakade.}}",
+    "noConfirm": "Utshintsho olwenziwe yile thokheni aluyimfuneko ukuqinisekiswa",
+    "noConfirmHint": "Ye-script oyiqhubayo ngokwakho. Ukuba ukhethe ukuqinisekisa utshintsho kwi-Connected apps, le thokheni ayisoze ibuzwe nangaxa lithile. Ungakhetha oku ngoku kuphela, xa ithokheni yenziwa."
+  },
+  "confirm": {
+    "title": "Vumela utshintsho",
+    "lead": "I-app edibene ne-akhawunti yakho icela ukwenza olu tshintsho. Akukho nto etshintshwayo de uyivume.",
+    "from": "Icelwe ngu {name}",
+    "fromToken": "i-access token",
+    "fromConnectedApp": "i-connected app",
+    "selfDescribed": "izichaza ngokwayo",
+    "selfDescribedNote": "Ibhalise ngokwayo, ngoko igama layo lelo nto ithi ngayo ngokwayo. I-Glazecalc ayiyihlolanga.",
+    "asked": "Icelwe ngomhla {date}. Ilinde de kube {time}, emva koko akukho nto etshintshwayo.",
+    "removal": "Esi sisusa into: irekhodi liya kwi-Trash, apho unokuyibuyisela kwiintsuku ezingama-30, okanye into iphuma kwizinto ozinazo.",
+    "check": "Yivume kuphela ukuba wayicela loo tshintsho. Ukuba akuwucelanga, yala, uze urhoxise i-app kwi-Connected apps.",
+    "approve": "Vuma utshintsho",
+    "decline": "Decline",
+    "titleBefore": "Ngaphambi kokuba le app iyitshintshe, yayibizwa ngokuba “{title}”.",
+    "untitled": "(akukho sihloko)",
+    "changedAgo": "{minutes, plural, =0 {Le app iyitshintshe ngaphantsi komzuzu.} one {Le app iyitshintshe kwimizuzu # edlulileyo.} other {Le app iyitshintshe kwimizuzu # edlulileyo.}}",
+    "now": "Ngoku:",
+    "after": "Emva kotshintsho:",
+    "showAll": "Show all",
+    "showLess": "Show less",
+    "othersHeading": "{count, plural, one {Kulindele # utshintsho olunye oluvela ngu {name}} other {Kulindele # ezinye zotshintsho ezivela ngu {name}}}",
+    "approveAllShown": "{count, plural, one {Vuma # utshintsho olusuka ku {name}} other {Vuma zonke # utshintsho olusuka ku {name}}}",
+    "declineAll": "{count, plural, one {Decline # change from {name}} other {Decline all # changes from {name}}}",
+    "decided": "Lo tshintsho sele luthathiwe isigqibo.",
+    "notFound": "Akukho tshintsho olulindele kweli kheli. Lusenokuba selukhe lavunywa okanye lwalahlwa, okanye lulindile ngaphezulu kwemizuzu engama-30, okanye lunawo akhawunti yomnye umntu.",
+    "signIn": "Ngena kwi-Glazecalc ngeakhawunti utshintsho lujolise kuyo, uze uvule le khonkco kwakhona.",
+    "signInLink": "Sign in",
+    "loadFailed": "Utshintsho alukwazanga ukulayishwa. Nceda uphinde ulayishe leli phepha uzame kwakhona.",
+    "failed": "Impazamo: impendulo yakho ayikwazanga ukuthunyelwa. Nceda uzame kwakhona.",
+    "apps": "Bona i-connected apps zakho"
+  }
+}
