@@ -1570,6 +1570,46 @@ const LANGUAGES = {
       ]
     }
   },
+  // Round 15a: isiXhosa, South Africa's second Nguni language after Zulu (docs/translations/xh.md; not live yet).
+  xh: {
+    language: 'isiXhosa',
+    country: 'South Africa',
+    region: 'ZA',
+    shops:
+      'lib/regions/suppliers.js lists two South African shops (Potters Supplies, Cape Pottery Supplies), which sell in English; read what the bag prints, and Xhosa sources for the few everyday words (udongo, imbiza, ukwenza iimbiza, iziko, udonga).',
+    termbank:
+      "the Xhosa headwords of the English Wiktionary and the Africa Museum's Comparative Bantu Pottery Vocabulary; PanSALB's isiXhosa National Lexicography Unit term lists (no chemistry list found yet) and the DBE Natural Sciences and Technology English and isiXhosa term list (a PDF that needs a text tool)",
+    kilns:
+      "South African school and university texts write kiln words in English: keep i-kiln and i-cone as prefixed loans; never isitofu (a stove) or iziko (a hearth) for a kiln.",
+    law: "South Africa's laws are published in English: give the Xhosa word for an idea only where the glossary gives one, otherwise show English, never added figures; who to call only as lib/regions/safety.js prints it for ZA (10177, 10111, 112; 0861 555 777). Where the English names EU law (Directive 84/500/EEC, CLP), describe it plainly, keeping the number;",
+    terms:
+      "the Xhosa headwords and term lists of isiXhosa ({TERMBANK}); IATE has no isiXhosa. For software conventions, Microsoft's and Google's isiXhosa interface, where they exist.",
+    notes: {
+      glossary: [
+        'Style sheet: docs/translations/xh.md exists already (start from it; add, do not rewrite). Every row with no source read is **show English**: keep the English word with its gloss. Xhosa has the plain notice.',
+        'Loans take their noun prefix: element names joined (ibhoron, ikhalsiyam); other loans and abbreviations with a hyphen (i-glaze, i-UMF, i-kiln). Give each loan its class.',
+        'Plural forms: CLDR xh `one` is 1 alone; 0 is `other`. Where the English `one` has no `#`, add `=1`.',
+        'Numbers: keep every figure of the English exactly (1.5, 12,500 g, 1222 °C, 20:00); the decimal point.',
+        'Lead, barium and silica warnings never softened; lead written in English as (Pb) until a native check gives a word.'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/xh.md. Show English where the page says show English.',
+        'Register: the singular u- for one reader; buttons as the English until the style sheet gives them.',
+        'Numbers: keep the English figures exactly; 1.5; 12,500 g; 1222 °C; 20:00.',
+        'Plural forms: `one` is 1 alone; 0 falls in `other`.',
+        'Never glue a prefix to a placeholder ({name}); put a noun before it.'
+      ],
+      review: [
+        'Xhosa: every term the glossary marks show English stays English; no invented Xhosa word for a term with no source.',
+        'Xhosa: udongo for clay, never ubumba (a Zulu word); isitofu and iziko never for a kiln.',
+        'Xhosa: lead in English as (Pb) in every warning; warnings not softened.'
+      ],
+      backtranslate: [
+        'Translate each Xhosa word back exactly as it reads; a word left in English stays in English in the back-translation.',
+        'Words of emphasis and obligation are translated back as strongly as they read.'
+      ]
+    }
+  },
   ig: {
     language: 'Igbo',
     country: 'Nigeria',
