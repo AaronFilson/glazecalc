@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Studio notebook",
+    "signedInAs": "Naka-sign in bilang {email}.",
+    "trying": "Sinusubukan ang Glazecalc bilang {name}. Simulan sa isang recipe.",
+    "welcomeBack": "Ipagpatuloy kung saan huminto.",
+    "welcome": {
+      "heading": "Maligayang pagdating sa Glazecalc",
+      "text": "Handa na ang notebook. Magandang unang hakbang: i-type ang glaze na madalas nang hinahalo, ang mga material at dami nito, at tingnan ang unity formula nito.",
+      "firstRecipe": "Simulan ang unang recipe",
+      "confirmHeading": "Kumpirmahin ang email",
+      "confirm": "Kumpirmahin ang email: nagpadala kami ng link sa {email}. Kailangan ito ng two-step sign-in. Maaaring ipadala ulit ito sa <account>account page</account>.",
+      "confirmText": "Nagpadala kami ng link sa {email}. Buksan ito para kumpirmahin na pagmamay-ari ang address: kailangan ito ng two-step sign-in. Maaaring ipadala ulit ito sa <account>account page</account>."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Recipes",
+        "text": "Bumuo ng glaze mula sa materials at dami, tingnan ang unity formula nito, at i-save ito."
+      },
+      "import": {
+        "title": "Pag-paste ng mga recipe",
+        "text": "I-paste ang mga recipe mula sa website, spreadsheet o notes, tingnan kung ano ang nabasa, at i-save ang mga ito."
+      },
+      "blends": {
+        "title": "Mga blend para sa test tile",
+        "text": "Paghaluin ang dalawa, tatlo o apat na recipe sa mga may numerong test tile, kasama ang titimbangin para sa bawat isa."
+      },
+      "material": {
+        "title": "Materials",
+        "text": "Magdagdag ng sariling raw materials, mula sa chemical formula o sa analysis ng supplier."
+      },
+      "additive": {
+        "title": "Additives at colorants",
+        "text": "Itago ang mga colorant at opacifier na idinadagdag sa ibabaw ng base glaze."
+      },
+      "firing": {
+        "title": "Firing logs",
+        "text": "Itala ang mga oras, temperatura at cone para sa bawat firing."
+      },
+      "notes": {
+        "title": "Notes",
+        "text": "Itago ang mga resulta ng test at anumang bagay na dapat tandaan."
+      },
+      "advice": {
+        "title": "Payo sa glaze",
+        "text": "Mga tip sa paghahalo, paglalagay ng glaze at pagpapaputok, at sariling payo."
+      },
+      "guides": {
+        "title": "Gabay",
+        "text": "Mula sa kung ano ang glaze hanggang sa pagpapaputok nito, at ang kaligtasan ng lahat sa buong proseso."
+      },
+      "trash": {
+        "title": "Trash",
+        "text": "Ibalik ang mga inalis sa nakaraang 30 araw."
+      },
+      "account": {
+        "title": "Account at settings",
+        "text": "Settings, password, two-step sign-in, at pag-download ng lahat ng nakaimbak dito."
+      }
+    },
+    "newHere": "Bago sa unity formula? Ipinaliliwanag ng <advice>advice page</advice> ang mga batayan, at sinasabi ng <about>about page</about> kung paano gumagana ang Glazecalc."
+  },
+  "firing": {
+    "title": "Firing logs",
+    "lead": "Itala ang bawat firing: mga oras, temperatura, cone, at mga tala sa kiln.",
+    "newHeading": "Bagong firing",
+    "titleLabel": "Pamagat",
+    "kiln": "Hurno",
+    "date": "Petsa",
+    "notes": "Mga tala",
+    "fieldSelect": "Mga field na itatala",
+    "addField": "Idagdag ang field",
+    "included": "Mga field sa record na ito",
+    "moveLeft": "Ilipat ang field pakaliwa",
+    "moveRight": "Ilipat ang field pakanan",
+    "removeField": "I-remove ang field",
+    "addRow": "Idagdag ang row sa firing table",
+    "addRowWhy": "Idagdag muna ang field.",
+    "recordHeading": "Pagtatala ng firing",
+    "rowActions": "Mga aksyon sa row",
+    "cell": "{field} row {row}",
+    "removeRow": "I-remove ang row",
+    "save": "I-save",
+    "storedHeading": "Mga na-save na firing",
+    "noneSaved": "Wala pa. Lalabas dito ang mga na-save na firing.",
+    "storedIn": "Napaputok sa {kiln} noong {date}.",
+    "storedOn": "Napaputok noong {date}.",
+    "storedNotes": "Mga tala: {notes}",
+    "titleMissing": "Lagyan ng pamagat ang firing.",
+    "fieldsMissing": "Idagdag ang kahit isang field na itatala, gaya ng {example}.",
+    "chooseField": "Pumili ng field na idaragdag, saka piliin ang Idagdag ang field.",
+    "fetchFailed": "May error sa pagkuha ng impormasyon tungkol sa mga firing record.",
+    "saved": "Tagumpay sa pagdaragdag ng firing record sa server.",
+    "saveFailed": "Error: nabigo ang request sa server.",
+    "recipesHeading": "Mga recipe na napaputok dito",
+    "noRecipes": "Wala pang naka-link na recipe.",
+    "recipesFailed": "Hindi makuha ang mga recipe, kaya wala pang maidudugtong ngayon.",
+    "pickRecipe": "Recipe na napaputok dito",
+    "linkRecipe": "I-link ang recipe",
+    "unlink": "I-unlink",
+    "unlinkRecipe": "I-unlink ang {title}",
+    "linkFailed": "Hindi ma-save ang link."
+  },
+  "notes": {
+    "title": "Notes",
+    "lead": "Iba pang bagay na dapat tandaan tungkol sa mga glaze.",
+    "newHeading": "Bagong note",
+    "titleLabel": "Pamagat",
+    "content": "Note",
+    "save": "I-save",
+    "mineHeading": "Mga na-save na note",
+    "noneSaved": "Wala pa. Lalabas dito ang mga na-save na note.",
+    "titleMissing": "Lagyan ng pamagat ang note.",
+    "contentMissing": "Sulatan ang note.",
+    "untitled": "Note na walang pamagat",
+    "fetchFailed": "May error sa pagkuha ng impormasyon tungkol sa mga note.",
+    "saved": "Tagumpay sa pagdaragdag ng note sa server.",
+    "saveFailed": "Error: nabigo ang request sa server."
+  },
+  "trash": {
+    "title": "Trash",
+    "lead": "Ang mga inalis (recipe, material, additive, note, firing log at payo) ay naghihintay rito nang 30 araw. Ibalik ang mga ito, o burahin nang tuluyan.",
+    "listHeading": "Nasa Trash",
+    "none": "Walang laman ang Trash.",
+    "untitled": "Walang pamagat",
+    "kinds": {
+      "recipes": "Recipe",
+      "materials": "Material",
+      "additives": "Additive",
+      "notes": "Note",
+      "firing": "Firing log",
+      "advice": "Payo",
+      "other": "Record"
+    },
+    "removedOn": "Inalis noong {date}",
+    "goesOn": "Tuluyang mabubura sa {date}",
+    "byApp": "Inalis ng konektadong app",
+    "putBack": "Ibalik",
+    "putBackName": "Ibalik ang {name}",
+    "restored": "Ibinalik ang \"{name}\" sa dating lugar nito.",
+    "restoredAlready": "Naibalik na ang \"{name}\".",
+    "restoreFailed": "Hindi maibalik ang \"{name}\". Pakisubukang muli.",
+    "deleted": "Tuluyang nabura ang \"{name}\".",
+    "empty": "I-empty ang Trash",
+    "emptyQuestion": "Burahin nang tuluyan {count, plural, one {ang # record} other {ang lahat ng # record}} sa Trash? Hindi na ito mababawi.",
+    "emptyYes": "Oo, i-empty",
+    "emptying": "Ine-empty...",
+    "emptied": "Walang laman ang Trash.",
+    "emptyFailed": "Hindi ma-empty ang Trash. Pakisubukang muli.",
+    "fetchFailed": "Hindi ma-load ang Trash. Pakisubukang muli."
+  }
+}

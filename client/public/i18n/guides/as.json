@@ -1,0 +1,270 @@
+{
+  "version": {
+    "cones": "এই গাইডটো সেটিংছত ঠিক কৰা মতে cones লৈ firing ৰ বাবে দেখুওৱা হয়।",
+    "temperature": "এই গাইডটো সেটিংছত ঠিক কৰা মতে তাপমাত্ৰাৰে firing ৰ বাবে দেখুওৱা হয়।",
+    "showTemperature": "তাপমাত্ৰাৰে firing ৰ বাবে ইয়াক দেখুৱাওক",
+    "showCones": "cones লৈ firing ৰ বাবে ইয়াক দেখুৱাওক",
+    "sk": "এই গাইডটো সেটিংছত ঠিক কৰা মতে SK cones (JIS R 8101) লৈ firing ৰ বাবে দেখুওৱা হয়।",
+    "showSk": "SK cones (JIS R 8101) লৈ firing ৰ বাবে ইয়াক দেখুৱাওক",
+    "showOrton": "Orton cones লৈ firing ৰ বাবে ইয়াক দেখুৱাওক"
+  },
+  "notTranslated": "এই গাইডটো এতিয়াও অনুবাদ কৰা হোৱা নাই, গতিকে ইয়াক ইংৰাজীত দেখুওৱা হৈছে।",
+  "sectionInEnglish": "এই অংশটো অনুবাদ কৰাৰ পিছত সলনি হৈছে, গতিকে ইয়াৰ অনুবাদ আপডেট নহোৱালৈ ইয়াক ইংৰাজীত দেখুওৱা হৈছে।",
+  "list": {
+    "title": "গাইড",
+    "lead": "নতুন potters ৰ বাবে সহজ ভাষাৰ গাইড: glaze কি হয় ৰ পৰা firing পৰ্যন্ত, আৰু এই পথত সকলোকে সুৰক্ষিত ৰখা।",
+    "note": "এই গাইডবোৰত নিৰ্মাতা, সুৰক্ষা সংস্থা আৰু অভিজ্ঞ potters-সকলে প্ৰকাশ কৰা কথাবোৰ গোটখোৱা হৈছে, প্ৰতিটোৰ শেষত উৎস দিয়া আছে। এইবোৰ এটা আৰম্ভণি বিন্দু মাত্ৰ, আপোনাৰ materials ৰ safety data sheets, আপোনাৰ kiln ৰ manual বা স্থানীয় নিয়মৰ বিকল্প নহয়।",
+    "glazingBasics": {
+      "title": "মৌলিক নীতিৰ পৰা glazing",
+      "text": "glaze কি হয়, সেয়া কেনেকৈ গলে, আৰু recipe বা বেগত পোৱা প্ৰতিটো শব্দ ব্যাখ্যা কৰা হৈছে।"
+    },
+    "makingAGlaze": {
+      "title": "glaze কেনেকৈ বনাব",
+      "text": "glaze কিনা, ৰখা, জুখা, মিশ্ৰণ কৰা আৰু sieve কৰা, তাৰ পিছত test কৰা আৰু records ৰখা।"
+    },
+    "safeMixing": {
+      "title": "সুৰক্ষিত মিশ্ৰণ আৰু ventilation",
+      "text": "dust, respirators, চাফাই কৰা, বেছি যত্ন লাগে এনে materials, আৰু kiln ৰ vent কৰা।"
+    },
+    "homeSafety": {
+      "title": "আপোনাৰ পৰিয়ালক বিষ খুৱাবলৈ নিদিব",
+      "text": "ঘৰত ল’ৰা-ছোৱালী আৰু পোহনীয়া জন্তুৰ সৈতে pottery: ৰখা, dust, kiln, আৰু কিবা গিলিলে কি কৰিব।"
+    },
+    "firing": {
+      "title": "এটা সাধাৰণ kiln ত firing",
+      "text": "cones, kiln sitters আৰু manual switches, bisque আৰু glaze firings ৰ schedules সহ।"
+    },
+    "learnWithJohnBritt": {
+      "title": "John Britt ৰ বিনামূলীয়া glaze course ৰ সৈতে শিকক",
+      "text": "YouTube ত তেওঁৰ বিনামূলীয়া ভিডিও course, এটা এটা unit কৈ, আমাৰ গাইড পঢ়াৰ আৰু Glazecalc ত চেষ্টা কৰিবলগীয়া অনুশীলনসহ। ইংৰাজীত."
+    },
+    "teachingGlazeCalculation": {
+      "title": "glaze গণনা শিকোৱা",
+      "text": "শ্ৰেণী বা অধ্যয়ন দলৰ বাবে 6 টা অধিবেশন, triaxial tiles ৰ পৰা unity formula পৰ্যন্ত, দুয়োফালৰ পৰা কৰি দেখুওৱা, ছপা কৰিবলগীয়া worksheets সহ।"
+    }
+  },
+  "more": "আন গাইড",
+  "related": {
+    "heading": "তথ্যমূলক পৃষ্ঠা",
+    "cones": {
+      "title": "cone chart",
+      "text": "Orton আৰু SK cones, °C আৰু °F ত তাপমাত্ৰাৰ সৈতে, আৰু প্ৰতিটো সংখ্যা কোনখিনিৰ পৰা আহিছে।"
+    },
+    "materials": {
+      "title": "standard materials",
+      "text": "library ৰ প্ৰতিটো material, ইয়াৰ oxide analysis, unity formula ত অৱদান আৰু বিপদ সহ।"
+    },
+    "famous": {
+      "title": "বিখ্যাত glazes",
+      "text": "বিশ্বজুৰি পৰিচিত glazes, প্ৰতিটো ইয়াৰ পৰম্পৰাগত স্থানীয় materials ৰ পৰা, unity formula আৰু আপুনি থকা ঠাইত বিক্ৰী materials ৰ পৰা এটা সংস্কৰণ সহ।"
+    }
+  },
+  "contents": "এই পৃষ্ঠাত",
+  "poison": {
+    "numbersFor": "নম্বৰ ইয়াৰ বাবে:",
+    "choose": "আপোনাৰ দেশ বা অঞ্চল বাছক",
+    "label": "{region} ৰ বাবে কাক ফোন কৰিব",
+    "caption": "{region} ৰ বাবে কাক ফোন কৰিব ({date} তাৰিখে নম্বৰ পৰীক্ষা কৰা হৈছে)",
+    "for": "বাবে",
+    "call": "ফোন কৰক",
+    "notes": "সময় আৰু টোকা",
+    "emergency": "জৰুৰীকালীন: অচেতন, উশাহ নোলাই, খিচনি",
+    "poisonAdvice": "{who, select, children {বিষ সম্পৰ্কীয় পৰামৰ্শ: {name} (কেৱল শিশুৰ বাবে)} other {বিষ সম্পৰ্কীয় পৰামৰ্শ: {name}}}",
+    "or": "বা {number}",
+    "orCall": "বা <link>{number}</link>",
+    "online": "অনলাইন: <link>{name}</link>.",
+    "poisonAdviceNone": "বিষ সম্পৰ্কীয় পৰামৰ্শ",
+    "noLine": "আমি ইয়াত কোনো public poison line নিশ্চিত কৰিব নোৱাৰিলোঁ। আপোনাৰ ডাক্তৰক ফোন কৰক, বা জৰুৰী হ’লে জৰুৰীকালীন নম্বৰত ফোন কৰক।",
+    "medicalAdvice": "চিকিৎসা পৰামৰ্শ: {name}",
+    "animals": "পশু: {name}",
+    "animalsNone": "পশু",
+    "vet": "আপোনাৰ পশু চিকিৎসকক ফোন কৰক।",
+    "checkedOn": "পৰীক্ষা কৰা হৈছে:",
+    "choosePrompt": "সেইঠাই কাক ফোন কৰিব লাগে চাবলৈ আপোনাৰ দেশ বা অঞ্চল বাছক।",
+    "ministry": "স্বাস্থ্য মন্ত্ৰণালয়ৰ পৃষ্ঠা: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz per imperial pint ({sg})"
+  },
+  "shops": {
+    "shopsIn": "দোকান ইয়াত:",
+    "label": "{region} ত থকা দোকান",
+    "caption": "{region} ত কাঁচা glaze materials বিক্ৰী কৰা কিছুমান দোকান ({date} তাৰিখে পৰীক্ষা কৰা হৈছে)",
+    "nearbyCaption": "আন ঠাইৰ দোকান, যিবোৰে {region} লৈ delivery দিয়া বুলি কয় ({date} তাৰিখে পৰীক্ষা কৰা হৈছে)",
+    "shop": "দোকান",
+    "sells": "বিক্ৰী কৰে",
+    "packs": "দেখা পোৱা pack",
+    "seen": "দেখা পোৱা materials, দোকানৰ নামেৰে",
+    "what": {
+      "materials": "কাঁচা glaze materials",
+      "frits": "frits",
+      "oxides": "oxides",
+      "stains": "stains",
+      "clays": "clay",
+      "glazes": "সাজু glazes",
+      "kilns": "kilns"
+    },
+    "none": "{region} ত কাঁচা glaze materials বিক্ৰী কৰা কোনো দোকান পোৱা নগ’ল।",
+    "unknown": "{region} ত দোকান বিচাৰিবলৈ এতিয়াও চোৱা হোৱা নাই।",
+    "choosePrompt": "সেইঠাই দোকান চাবলৈ আপোনাৰ দেশ বা অঞ্চল বাছক।"
+  },
+  "silica": {
+    "limitIn": "সীমা ইয়াত:",
+    "label": "{region} ত silica সীমা",
+    "caption": "{region} ত respirable crystalline silica ৰ কৰ্মস্থলৰ সীমা, 8 ঘণ্টাৰ গড় ({date} তাৰিখে পৰীক্ষা কৰা হৈছে)",
+    "captionControl": "{region} ত কৰ্মক্ষেত্ৰৰ বতাহত respirable crystalline silica ৰ মাপকাঠি ({date} তাৰিখে পৰীক্ষা কৰা হৈছে)",
+    "both": "Quartz আৰু cristobalite",
+    "freeSilica": "free silica",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "action level",
+    "formula": "নিয়ন্ত্ৰণ ঘনত্ব, য’ত Q হৈছে dust ত থকা free silica, শতাংশত",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "respirable quartz ৰ সীমা, য’ত Q হৈছে dust ত থকা silica (SiO₂), শতাংশত",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, সম্পূৰ্ণভাৱে quartz ৰ dust ৰ বাবে",
+    "cristobaliteAll": "Cristobalite, সম্পূৰ্ণভাৱে cristobalite ৰ dust ৰ বাবে",
+    "allFree": "সম্পূৰ্ণভাৱে free silica ৰ dust ৰ বাবে নিয়ন্ত্ৰণ ঘনত্ব",
+    "bandFromTo": "{from}% ৰ পৰা {to}% free silica (SiO₂) থকা dust",
+    "bandOverTo": "{from}% তকৈ বেছি আৰু {to}% লৈকে free silica থকা dust",
+    "bandAbove": "{from}% তকৈ বেছি free silica থকা dust",
+    "untilDate": "{date} লৈকে",
+    "fromDate": "{date} ৰ পৰা",
+    "beforeFormula": "respirable dust ৰ সীমা, য’ত Q হৈছে ইয়াত থকা crystalline silica, শতাংশত",
+    "beforeAll": "সম্পূৰ্ণভাৱে crystalline silica ৰ dust ৰ বাবে",
+    "recommended": "{abbr} ৰ পৰামৰ্শ",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "এটা বাধ্যতামূলক সীমা।",
+      "indicative": "এটা নিৰ্দেশক সীমা: এটা পথ-নিৰ্দেশক মান, আইনী উৰ্ধ্বসীমা নহয়।",
+      "assessment": "এটা মূল্যায়ন মাপকাঠি, বাধ্যতামূলক সীমা নহয়।",
+      "control": "এটা নিয়ন্ত্ৰণ ঘনত্ব (管理濃度): কৰ্মক্ষেত্ৰৰ বতাহ সেইখিনিত মাপি বিচাৰৰ মাপকাঠি, এজন ব্যক্তিয়ে কিমান নিঃশ্বাসত লয় তাৰ সীমা নহয়।"
+    },
+    "setBy": "<link>{law}</link> ৰ দ্বাৰা ঠিক কৰা।",
+    "from": "{date} ৰ পৰা ইয়াক প্ৰযোজ্য।",
+    "beforeSetBy": "সেই পৰ্যন্ত সীমা <link>{law}</link> ৰ দ্বাৰা ঠিক কৰা।",
+    "lowerThanEu": "EU ৰ বাধ্যতামূলক সীমা {value} mg/m³ তকৈ কম।",
+    "sameAsEu": "EU ৰ বাধ্যতামূলক সীমাৰ সমান।",
+    "recommendedBy": "{abbr} ({by}) এ ইয়াৰ <link>{title}</link> ত এই মান পৰামৰ্শ দিয়ে। এইটো আইন নহয়।",
+    "respirators": "ইয়াত dust masks শ্ৰেণী অনুসৰে বিক্ৰী হয়: glaze dust ৰ বাবে {everyday}, বা অধিক সুৰক্ষাৰ বাবে {higher} (<link>চৰকাৰী শ্ৰেণীসমূহ</link>)।",
+    "unknown": "{region} ত জাতীয় সীমা নিশ্চিত কৰিব পৰা নাই। EU ৰ বাধ্যতামূলক সীমা {value} mg/m³ প্ৰতিটো সদস্য ৰাষ্ট্ৰত প্ৰযোজ্য।",
+    "noData": "{region} ত সীমা এতিয়াও নিশ্চিত কৰা হোৱা নাই।",
+    "statesLabel": "{region} ৰ ৰাজ্যসমূহে ঠিক কৰা সীমা",
+    "statesCaption": "কিছুমান ৰাজ্যই quartz থকা dust ৰ বাবে ঠিক কৰা সীমা, য’ত Q হৈছে dust ত থকা quartz, শতাংশত। আমি সিহঁত কেৱল আনে প্ৰকাশ কৰা প্ৰতিলিপিত পঢ়িছোঁ, গতিকে নিশ্চিত নহয় ({date} তাৰিখে পৰীক্ষা কৰা হৈছে)।",
+    "state": "ৰাজ্য",
+    "respirableDust": "Respirable dust",
+    "totalDust": "Total dust",
+    "cutOff": "আমি পঢ়া প্ৰতিলিপিত কাটি পেলোৱা",
+    "stateSetBy": "{area}: <link>{law}</link> ৰ দ্বাৰা ঠিক কৰা।",
+    "agency": "কৰ্মক্ষেত্ৰৰ সুৰক্ষাৰ জাতীয় সংস্থা: <link>{name}</link>।",
+    "agencySilica": "ইয়াৰ <link>silica বিষয়ক পৃষ্ঠা</link>।",
+    "choosePrompt": "ইয়াৰ সীমা চাবলৈ আপোনাৰ দেশ বা অঞ্চল বাছক।"
+  },
+  "food": {
+    "rulesIn": "নিয়ম ইয়াত:",
+    "label": "{region} ত ceramic ware ৰ সীমা",
+    "caption": "{region} ত আইনী পৰীক্ষাত এটা firing কৰা টুকুৰাই কি release কৰিব পাৰে ({date} তাৰিখে পৰীক্ষা কৰা হৈছে)",
+    "article": "টুকুৰাৰ ধৰণ",
+    "lead": "Lead",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "যিবোৰ টুকুৰাত ভৰাব নোৱাৰি, বা 25 mm তকৈ গভীৰ নহয়",
+      "fillable": "ভৰাব পৰা আন টুকুৰা",
+      "cooking": "যিকোনো আকাৰৰ ৰান্ধনী পাত্ৰ, আৰু 3 L তকৈ ডাঙৰ packaging আৰু storage পাত্ৰ",
+      "rimBand": "পান কৰাৰ বাবে টুকুৰাৰ কানি: ভিতৰে আৰু বাহিৰে 2 cm ৰ band",
+      "rimArticle": "পান কৰাৰ বাবে টুকুৰাৰ কানি: উৰ্ধ্ব কিনাৰৰ বাহিৰে 20 mm ৰ band, প্ৰতিটো টুকুৰাত",
+      "flatware": "Flatware, 25 mm তকৈ গভীৰ নহয়",
+      "smallHollow": "সৰু hollowware, 1.1 L তকৈ কম, কাপ আৰু mug বাদে",
+      "cups": "কাপ আৰু mug",
+      "largeHollow": "ডাঙৰ hollowware, 1.1 L বা তাতোকৈ বেছি, jug বাদে",
+      "pitchers": "Jug",
+      "auSmall": "কাপ, mug, jug, bowl, teapot আৰু 1100 mL তকৈ কম আন tableware",
+      "auLarge": "একে, 1100 mL বা তাতোকৈ বেছি",
+      "auPlates": "Plate, saucer আৰু এনে tableware",
+      "auCooking": "ৰান্ধনী পাত্ৰ",
+      "jpFlat": "যিবোৰ টুকুৰাত ভৰাব নোৱাৰি, বা 2.5 cm তকৈ কম গভীৰ",
+      "jpSmall": "1.1 L তকৈ কম আন টুকুৰা, ৰান্ধনীৰ বাবে নহয়",
+      "jpLarge": "1.1 L ৰ পৰা 3 L তকৈ কম আন টুকুৰা, ৰান্ধনীৰ বাবে নহয়",
+      "jpStorage": "3 L বা তাতোকৈ বেছি আন টুকুৰা, ৰান্ধনীৰ বাবে নহয়",
+      "jpCooking": "ৰান্ধনী পাত্ৰ, 2.5 cm বা তাতোকৈ বেছি গভীৰ",
+      "krFlat": "যিবোৰ টুকুৰাত ভৰাব নোৱাৰি, বা 2.5 cm তকৈ কম গভীৰ",
+      "krSmall": "ভৰাব পৰা আন টুকুৰা, 1.1 L তকৈ কম",
+      "krMedium": "ভৰাব পৰা আন টুকুৰা, 1.1 L ৰ পৰা 3 L তকৈ কম",
+      "krStorage": "ভৰাব পৰা আন টুকুৰা, 3 L বা তাতোকৈ বেছি",
+      "krCooking": "ৰান্ধনী পাত্ৰ, খাদ্য গৰম কৰাৰ বাবে",
+      "twFlat": "যিবোৰ টুকুৰাত ভৰাব নোৱাৰি, বা 2.5 cm তকৈ বেছি গভীৰ নহয়",
+      "twSmall": "2.5 cm তকৈ বেছি গভীৰ টুকুৰা, 1.1 L পৰ্যন্ত",
+      "twLarge": "2.5 cm তকৈ বেছি গভীৰ টুকুৰা, 1.1 L তকৈ বেছি",
+      "myFlat": "Flatware",
+      "mySmall": "সৰু hollowware",
+      "myLarge": "ডাঙৰ hollowware",
+      "myCooking": "ৰান্ধনী পাত্ৰ",
+      "idFlat": "ভিতৰৰ গভীৰতা 25 mm তকৈ বেছি নহয় যিবোৰ টুকুৰাৰ",
+      "idSmall": "ভিতৰৰ গভীৰতা 25 mm তকৈ বেছি, 1100 mL তকৈ কম টুকুৰা",
+      "idLarge": "ভিতৰৰ গভীৰতা 25 mm তকৈ বেছি, 1100 mL বা তাতোকৈ বেছি টুকুৰা",
+      "thFlat": "গভীৰতা 25 mm তকৈ বেছি নহয় যিবোৰ টুকুৰাৰ",
+      "thSmall": "গভীৰতা 25 mm তকৈ বেছি, 1.1 L তকৈ কম টুকুৰা",
+      "thLarge": "গভীৰতা 25 mm তকৈ বেছি, 1.1 L বা তাতোকৈ বেছি টুকুৰা",
+      "thInfant": "12 মাহৰ কমৰ শিশুৰ খাদ্যৰ পাত্ৰ",
+      "thCooking": "ৰান্ধনী পাত্ৰ, ৰান্ধনীৰ তাপ সহ্য কৰিবলৈ তৈয়াৰ",
+      "vnFlat": "অগভীৰ টুকুৰা, খাদ্য ৰাখিবলৈ বা ৰান্ধিবলৈ",
+      "vnSmall": "গভীৰ টুকুৰা, খাদ্য ৰাখিবলৈ, 1100 mL তকৈ কম",
+      "vnMedium": "গভীৰ টুকুৰা, খাদ্য ৰাখিবলৈ, 1100 mL ৰ পৰা 3000 mL তকৈ কম",
+      "vnStorage": "গভীৰ টুকুৰা, খাদ্য ৰাখিবলৈ, 3000 mL বা তাতোকৈ বেছি",
+      "vnCooking": "ৰান্ধিবলৈ গভীৰ টুকুৰা",
+      "vnCups": "কাপ আৰু সৰু bowl",
+      "cnFlat": "Flat ware, 25 mm বা তাতোকৈ কম গভীৰ",
+      "cnSmall": "সৰু hollow ware, 1.1 L তকৈ কম, কাপ বাদে",
+      "cnLarge": "ডাঙৰ hollow ware, 1.1 L ৰ পৰা 3 L তকৈ কম",
+      "cnStorage": "Storage jar, 3 L বা তাতোকৈ বেছি",
+      "cnCups": "কাপ, পানী বা পানীয়ৰ বাবে",
+      "cnCooking": "ৰান্ধনী পাত্ৰ, খাদ্য গৰম কৰাৰ বাবে"
+    },
+    "judged": {
+      "average": "6 টা টুকুৰাৰ গড়",
+      "each": "6 টাৰ যিকোনো এটা",
+      "averageOf": "{count} টা টুকুৰাৰ গড়",
+      "eachOf": "{count} টাৰ যিকোনো এটা"
+    },
+    "euRules": "ইয়াত EU ৰ নিয়ম প্ৰযোজ্য।",
+    "law": "<link>{law}</link> ৰ দ্বাৰা ঠিক কৰা।",
+    "inForce": "{date} ৰ পৰা কাৰ্যকৰী।",
+    "atMost": "এটা টুকুৰা পাছ হয় যদি ই সীমাতকৈ বেছি release নকৰে: আইনে “at most” কয়।",
+    "ppm": "ইয়াত ppm হৈছে পৰীক্ষা দ্ৰৱণৰ প্ৰতি লিটাৰত মিলিগ্ৰাম (mg/L)।",
+    "unknown": "{region} ত নিয়ম এতিয়াও নিশ্চিত কৰা হোৱা নাই।",
+    "none": "{region} ত firing কৰা টুকুৰাই release কৰিব পৰা lead আৰু cadmium ৰ সীমা ঠিক কৰা কোনো আইন নাই ({date} তাৰিখে পৰীক্ষা কৰা হৈছে)।",
+    "noneSource": "উৎস: <link>{law}</link>।",
+    "choosePrompt": "ইয়াৰ নিয়ম চাবলৈ আপোনাৰ দেশ বা অঞ্চল বাছক।"
+  },
+  "equivalents": {
+    "buyingIn": "ক্ৰয় ইয়াত:",
+    "label": "{library, select, US {US ত বিক্ৰী হোৱা equivalents} UK {UK ত বিক্ৰী হোৱা equivalents} EU {EU ত বিক্ৰী হোৱা equivalents} JP {জাপানত বিক্ৰী হোৱা equivalents} other {অষ্ট্ৰেলিয়া আৰু নিউজিলেণ্ডত বিক্ৰী হোৱা equivalents}}",
+    "caption": "{library, select, US {US ত বিক্ৰী নোহোৱা materials, প্ৰতিটো ইয়াত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটোৰ সৈতে} UK {UK ত বিক্ৰী নোহোৱা materials, প্ৰতিটো ইয়াত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটোৰ সৈতে} EU {EU ত বিক্ৰী নোহোৱা materials, প্ৰতিটো ইয়াত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটোৰ সৈতে} JP {জাপানত বিক্ৰী নোহোৱা materials, প্ৰতিটো ইয়াত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটোৰ সৈতে} other {অষ্ট্ৰেলিয়া আৰু নিউজিলেণ্ডত বিক্ৰী নোহোৱা materials, প্ৰতিটো ইয়াত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটোৰ সৈতে}}",
+    "material": "recipe ত",
+    "soldIn": "বিক্ৰী হয় ইয়াত",
+    "closest": "{library, select, US {US ত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটো} UK {UK ত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটো} EU {EU ত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটো} JP {জাপানত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটো} other {অষ্ট্ৰেলিয়া আৰু নিউজিলেণ্ডত বিক্ৰী হোৱা সবাতোকৈ ওচৰৰটো}}",
+    "apart": "প্ৰতি 100 g ত {grams} g ৰে পাৰ্থক্য",
+    "noneClose": "প্ৰতি 100 g ত 15 g ৰ ভিতৰত একো নাই: ৰাসায়নিক গঠনৰ দ্বাৰা তুলনা কৰক।",
+    "loading": "library লোড কৰি আছে…",
+    "failed": "library লোড কৰিব নোৱাৰা হৈছে। পিছত আকৌ চেষ্টা কৰক।",
+    "choosePrompt": "ইয়াত কি বিক্ৰী হয় চাবলৈ আপোনাৰ দেশ বা অঞ্চল বাছক।"
+  },
+  "stull": {
+    "title": "Stull chart: unity formula ত silica বনাম alumina",
+    "regions": {
+      "unfused": "unfused",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "bright",
+      "underfired": "underfired",
+      "crazed": "crazed"
+    },
+    "keyBright": "বিন্দুযুক্ত ৰেখা: Stull ৰ glazes ক’ত আটাইতকৈ উজ্জ্বল আছিল।",
+    "keyCrazed": "হেচিং: ক’ত সিহঁতৰ crazing হৈছিল।",
+    "note": "এটা পথ-নিৰ্দেশক, ভৱিষ্যদ্বাণী নহয়। R. T. Stull (Transactions of the American Ceramic Society, 1912) এ প্ৰায় cone 11 ত firing কৰিছিল, flux দুটা 0.3 K₂O আৰু 0.7 CaO ত স্থিৰ কৰি; আন flux আৰু firing ৰ ফলত অঞ্চলবোৰ সলনি হয়, আৰু কেৱল underfired হোৱাৰ বাবে matte হোৱা glaze এটাও bright হিচাপে plot হ’ব পাৰে। অঞ্চলবোৰ Glazy যিদৰে আঁকে সেইদৰে।",
+    "inGuide": "Silica (SiO₂) আনুভূমিকভাৱে প্ৰায় 1 ৰ পৰা 7 লৈকে, আৰু alumina (Al₂O₃) উলম্বভাৱে 0 ৰ পৰা 1 লৈকে, দুয়োটা unity formula ৰ পৰা। Wedges বাওঁফালৰ পৰা বিয়পে: ওপৰৰ বাওঁফালে unfused, তাৰ পিছত matte, তাৰ পিছত semi-matte। তেওঁলোকৰ সোঁফালৰ ছাঁ নথকা অংশটো bright, আৰু ইয়াত থকা বিন্দুযুক্ত ৰেখাটো হৈছে Stull ৰ glazes ক’ত আটাইতকৈ উজ্জ্বল আছিল। Underfired তলৰ সোঁফালে, কম alumina আৰু বেছি silica সহ। হেচিং, চাৰ্টৰ তললৈ আৰু বাওঁফালে, হৈছে য’ত তেওঁৰ পৰীক্ষাবোৰ crazed হৈছিল।"
+  }
+}

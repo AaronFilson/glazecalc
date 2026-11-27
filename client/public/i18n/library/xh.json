@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Bhala ifomula ngamanani aqhelekileyo, njengo {typed}: amanani aboniswa njengezibhalo ezisezantsi, {shown}. Ukudibanisa iinxalenye zefomula, njengoko kukho ku-{joined}, khopa eli nqaku:",
+    "relatedTo": "Inxulumene nayo",
+    "notes": "Amanqaku",
+    "loi": "Ukulahlekelwa kokutsha (LOI), %",
+    "molecularWeight": "Ubunzima be-molecular befomula ekrwada (isetyenziswa kuphela xa i-LOI ingekho)",
+    "formulaHeading": "Ifomula, eyidubulweyo",
+    "oxideSelection": "I-oxide",
+    "noOxide": "akukho",
+    "addOxide": "Yongeza i-oxide kuluhlu",
+    "formulaIn": "Le fomula ikwi-",
+    "percent": "Ipesenti",
+    "molecular": "I-molecular (unity)",
+    "amount": "inani",
+    "removeOxide": "Susa",
+    "removeOxideName": "Susa {oxide} kwifomula",
+    "save": "Save",
+    "elements": "Ii-element",
+    "removeNote": "Iiresiphi ezigciniweyo zigcina ikopi yazo, ngoko azizukutshintsha.",
+    "saveFailed": "Impazamo: isicelo kwiseva asiphumelelanga."
+  },
+  "material": {
+    "title": "Materials",
+    "lead": "Izinto zakho ezikrwada, ezifakwe njengefomula yekhemikhali okanye njengohlalutyo lwe-oxide.",
+    "newHeading": "Yongeza i-material",
+    "name": "Igama",
+    "rawFormula": "Ifomula ekrwada",
+    "weightsNote": "Ii-equivalent weights kunye neziloyi ezidubulweyo ziqikelelwa ngefomula ne-LOI xa ugcina.",
+    "mineHeading": "My materials",
+    "none": "Akukho okwangoku. Izinto ozongeza apha ngezantsi zinokufakwa kwiiresiphi zakho, ecaleni kwezemgangatho.",
+    "rawFormulaColumn": "Ifomula ekrwada",
+    "standardHeading": "Standard materials",
+    "fetchFailed": "Kukho impazamo ekufumaneni ulwazi lwezinto.",
+    "standardFetchFailed": "Kukho impazamo ekufumaneni ulwazi lwezinto eziqhelekileyo.",
+    "saved": "Impumelelo. I-material yongezwe kwidatabeyisi."
+  },
+  "additive": {
+    "title": "Additives and colorants",
+    "lead": "Ii-colorants kunye ne-opacifiers zilinganiswa phezu kwe-base recipe, njengecobalt okanye i-tin oxide. Irecipe ingazishiya ngaphandle kwe-unity formula okanye iyibale kuyo.",
+    "newHeading": "Yongeza i-additive okanye i-colorant",
+    "name": "Igama",
+    "formulaAsSold": "Ifomula, njengoko ithengiswa",
+    "noChemistry": "Alinauhlalutyo lwe-oxide, njengombala wevenkile: yishiye ngaphandle kwe-unity formula",
+    "firedNote": "Faka oko ikhupha kwiglaze xa idubulwe: i-black cobalt oxide, {asSold}, ngu {fired} kunye ne-LOI: {loi}%. Irecipe ke ingayibala kwi-unity formula.",
+    "mineHeading": "My additives and colorants",
+    "none": "Akukho okwangoku. Izongezo ozongeza apha ngezantsi zinokufakwa kwiiresiphi zakho, ecaleni kwezemgangatho.",
+    "standardHeading": "Standard additives",
+    "fetchFailed": "Kukho impazamo ekufumaneni ulwazi lwezongezo.",
+    "standardFetchFailed": "Kukho impazamo ekufumaneni ulwazi lwezongezo eziqhelekileyo.",
+    "saved": "Impumelelo. I-additive yongezwe kwidatabeyisi."
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "version": {
+    "cones": "Olu khokelo lubonakala lokudubula ngee-cone, njengoko lusetiwe kwi-Settings.",
+    "temperature": "Olu khokelo lubonakala lokudubula ngobushushu, njengoko lusetiwe kwi-Settings.",
+    "showTemperature": "Lubonise ukudubula ngobushushu",
+    "showCones": "Lubonise ukudubula ngee-cone",
+    "sk": "Olu khokelo lubonakala lokudubula ngee-SK cone (JIS R 8101), njengoko lusetiwe kwi-Settings.",
+    "showSk": "Lubonise ukudubula ngee-SK cone (JIS R 8101)",
+    "showOrton": "Lubonise ukudubula ngee-Orton cone"
+  },
+  "notTranslated": "Olu khokelo alukaguqulelwa, ngoko libonakala ngesiNgesi.",
+  "sectionInEnglish": "Eli candelo litshintshe ukusukela xa laguqulelwa, ngoko libonakala ngesiNgesi de uguqulelo lwalo luhlaziywe.",
+  "list": {
+    "title": "Guides",
+    "lead": "Izikhokelo ngolwimi olucacileyo zabaqalayo bokwenza ubugcisa: ukusuka kwento iglaze ekuyo ukuya ekudubuleni, nokuhlala ukhuselekile kulo lonke uhambo.",
+    "note": "Ezi zikhokelo zidibanisa izinto ezipapashwa ngabavelisi, ngeearhente zokhuseleko kunye nabaqhelileyo abanolwazi, kwaye imithombo ikhoyo ekupheleni kwayo nayiphi na. Ziyindawo yokuqala, azingomlinganiso weeshiti zedatha zokhuseleko zezinto zakho, umanyuwali wakho we-kiln okanye imithetho yendawo.",
+    "glazingBasics": {
+      "title": "Glazing from first principles",
+      "text": "Yintoni iglaze, indlela enyibilika ngayo, kunye nalo lonke igama oliza kulifumana kwirecipe okanye kwibhegi, lichazwe."
+    },
+    "makingAGlaze": {
+      "title": "How to make a glaze",
+      "text": "Ukuthenga, ukugcina, ukulinganisa, ukuxuba nokuhluza iglaze, emva koko ukuyivavanya nokugcina amarekhodi."
+    },
+    "safeMixing": {
+      "title": "Safe mixing and ventilation",
+      "text": "Uthuli, ii-respirator, ukucoca, izinto ezifuna ingqwalasela ngakumbi, kunye nokuphefumla kwe-kiln."
+    },
+    "homeSafety": {
+      "title": "Don't poison your family",
+      "text": "Ubugcisa ekhaya nabantwana nezilwanyana: ukugcina, uthuli, i-kiln, nento yokwenza xa kuthe kwagqithwa yinto."
+    },
+    "firing": {
+      "title": "Firing a basic kiln",
+      "text": "Ii-cone, ii-kiln sitter neeswitshi zomanyuwali, neeshedyuli zokudubula kwe-bisque neglaze."
+    },
+    "learnWithJohnBritt": {
+      "title": "Learn with John Britt's free glaze course",
+      "text": "Ikhosi yakhe yevidiyo yasimahla kwi-YouTube, iyunithi nayunithi, kunye nezikhokelo zethu okufuneka uzifunde kunye nemithambo yokuzama kwi-Glazecalc. NgesiNgesi."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Teaching glaze calculation",
+      "text": "Iiseshoni ezi-6 zeklasi okanye iqela lofundo, ukusuka kwi-triaxial tiles ukuya kwi-unity formula ebalwa ngeendlela zombini, neeworksheets zokuprinta."
+    }
+  },
+  "more": "Ezinye iiguides",
+  "related": {
+    "heading": "Amaphepha esalathisi",
+    "cones": {
+      "title": "Cone chart",
+      "text": "I-Orton ne-SK cones neziqhula zazo kwi-°C nakwi-°F, kunye nokuba inani ngalinye livela phi."
+    },
+    "materials": {
+      "title": "Standard materials",
+      "text": "Yonke into kwilayibhrari ngohlalutyo lwayo lwe-oxide, igalelo kwi-unity formula kunye neengozi zayo."
+    },
+    "famous": {
+      "title": "Famous glazes",
+      "text": "Iiglaze ezaziwa kwihlabathi lonke, ngayinye ivela kwizinto zendabuko zasekhaya, ine-unity formula yayo kunye nenguqulelo evela kwizinto ezithengiswa apho ukhoyo."
+    }
+  },
+  "contents": "Kule phepha",
+  "poison": {
+    "numbersFor": "Iinombolo zelizwe",
+    "choose": "Khetha ilizwe lakho okanye ummandla wakho",
+    "label": "Ubiza ubani kwindawo {region}",
+    "caption": "Ubiza ubani kwindawo {region} (iinombolo zijongwe {date})",
+    "for": "Ngobani",
+    "call": "Biza",
+    "notes": "Iiyure namanqaku",
+    "emergency": "Ungxamiseko: akavuki, akaphefumli, iseizure",
+    "poisonAdvice": "{who, select, children {Iseleko lobuthi: {name} (kubantwana kuphela)} other {Iseleko lobuthi: {name}}}",
+    "or": "okanye {number}",
+    "orCall": "okanye <link>{number}</link>",
+    "online": "Ku-intanethi: <link>{name}</link>.",
+    "poisonAdviceNone": "Iseleko lobuthi",
+    "noLine": "Asikwazanga ukuqinisekisa umgca oluncedo wobuthi woluntu apha. Biza udokotela wakho, okanye inombolo yongxamiseko ukuba kukhawuleza.",
+    "medicalAdvice": "Iseleko lezonyango: {name}",
+    "animals": "Izilwanyana: {name}",
+    "animalsNone": "Izilwanyana",
+    "vet": "Biza ingcali yakho yezilwanyana.",
+    "checkedOn": "Ikhangelwe ngomhla:",
+    "choosePrompt": "Khetha ilizwe lakho okanye ummandla wakho ukubona ubani obizwayo apho.",
+    "ministry": "Iphepha lesebe lezempilo: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "specific gravity (SG) {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz ngepinti ye-imperial ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Iivenkile kwindawo",
+    "label": "Iivenkile kwindawo {region}",
+    "caption": "Ezinye iivenkile ezithengisa izinto zeglaze ezikrwada kwindawo {region} (zijongwe {date})",
+    "nearbyCaption": "Iivenkile kwezinye iindawo ezithi zihambisela kwindawo {region} (zijongwe {date})",
+    "shop": "Ivenkile",
+    "sells": "Ithengisa",
+    "packs": "Iipakethi ezibonwe",
+    "seen": "Izinto ezibonwe, ngamagama evenkile",
+    "what": {
+      "materials": "izinto zeglaze ezikrwada",
+      "frits": "ii-frit",
+      "oxides": "ii-oxide",
+      "stains": "ii-stain",
+      "clays": "udongwe",
+      "glazes": "iiglaze ezenziwe ngaphambili",
+      "kilns": "ii-kiln"
+    },
+    "none": "Asifumananga venkile ithengisa izinto zeglaze ezikrwada kwindawo {region}.",
+    "unknown": "Asikakhangeli iivenkile kwindawo {region}.",
+    "choosePrompt": "Khetha ilizwe lakho okanye ummandla wakho ukubona iivenkile apho."
+  },
+  "silica": {
+    "limitIn": "Umda kwindawo",
+    "label": "Umda we-silica kwindawo {region}",
+    "caption": "Umda womsebenzi we-respirable crystalline silica kwindawo {region}, umndilili weeyure ezi-8 (ujongwe {date})",
+    "captionControl": "Umlinganiso we-respirable crystalline silica emoyeni wendawo yomsebenzi kwindawo {region} (ujongwe {date})",
+    "both": "Quartz ne-cristobalite",
+    "freeSilica": "Free silica",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Inqanaba lesenzo",
+    "formula": "Umlinganiso wokugxininiswa, apho Q yisilica yasimahla kuthuli, ngepesenti",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Umda we-respirable quartz, apho Q yisilica (SiO₂) kuthuli, ngepesenti",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, kuthuli olunguquartz kuphela",
+    "cristobaliteAll": "Cristobalite, kuthuli olunguyo-cristobalite kuphela",
+    "allFree": "Umlinganiso wokugxininiswa kuthuli olunguyo wonke i-free silica",
+    "bandFromTo": "Uthuli olune-{from}% ukuya ku-{to}% free silica (SiO₂)",
+    "bandOverTo": "Uthuli olungaphezulu ko-{from}% kwaye lukhawuleza ku-{to}% free silica",
+    "bandAbove": "Uthuli olungaphezulu ko-{from}% free silica",
+    "untilDate": "Ude kube ngomhla {date}",
+    "fromDate": "Ukususela ngomhla {date}",
+    "beforeFormula": "Umda womthuli oluphefumlekayo, apho Q yiyo i-crystalline silica kuwo, ngepesenti",
+    "beforeAll": "Kuthuli olunguyo wonke i-crystalline silica",
+    "recommended": "Icetyiswa ngu-{abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Umda onyanzelisayo.",
+      "indicative": "Umda wokukhokela: ixabiso lesikhokelo, hayi uphawu lomthetho.",
+      "assessment": "Umgangatho wohlolo, hayi umda onyanzelisayo.",
+      "control": "Umlinganiso wolawulo (管理濃度): umgangatho wokugweba umoya wendawo yomsebenzi ngokulinganiswa apho, hayi umda wento umntu ngamnye ayiphefumlayo."
+    },
+    "setBy": "Ibekwe ngu-<link>{law}</link>.",
+    "from": "Isebenza ukususela ngomhla {date}.",
+    "beforeSetBy": "Kude kube lelo xesha, umda ubekwa ngu-<link>{law}</link>.",
+    "lowerThanEu": "Iphantsi kumda onyanzelisayo we-EU we-{value} mg/m³.",
+    "sameAsEu": "Ifana nomda onyanzelisayo we-EU.",
+    "recommendedBy": "I-{abbr} ({by}) icetisa eli xabiso kwi-<link>{title}</link> yayo. Ayilo umthetho.",
+    "respirators": "Iimaski zothuli apha zithengiswa ngeklasi: {everyday} kuthuli lweglaze, okanye {higher} ukhuseleko oluninzi (<link>iklasi ezisemthethweni</link>).",
+    "unknown": "Asikwazanga ukuqinisekisa umda kazwelonke kwindawo {region}. Umda onyanzelisayo we-EU we-{value} mg/m³ usebenza kuwo wonke amazwe.",
+    "noData": "Asikakuqinisekisi umda kwindawo {region}.",
+    "statesLabel": "Imida ebekwe zizifundazwe kwindawo {region}",
+    "statesCaption": "Imida ezinye iizifundazwe ezayibeka kuthuli olunequartz, apho Q ibe yi-quartz kuthuli, ngepesenti. Siyifundile kuphela kwiikopi ezipapashwe ngabanye, ngoko ayiqinisekisiwe (ijongwe {date}).",
+    "state": "Isifundazwe",
+    "respirableDust": "Uthuli oluphefumlekayo",
+    "totalDust": "Uthuli lonke",
+    "cutOff": "Inqunyiwe kwikopi esiyifundileyo",
+    "stateSetBy": "{area}: ibekwe ngu-<link>{law}</link>.",
+    "agency": "Ummiselo kazwelonke wokhuseleko emsebenzini: <link>{name}</link>.",
+    "agencySilica": "Iphepha labo <link>malunga ne-silica</link>.",
+    "choosePrompt": "Khetha ilizwe lakho okanye ummandla wakho ukubona umda wawo."
+  },
+  "food": {
+    "rulesIn": "Imithetho kwindawo",
+    "label": "Imida yeziqwenga zeceramic kwindawo {region}",
+    "caption": "Yintoni iziqwenga ezidubulweyo ezinokuyikhupha kuvavanyo olusemthethweni, kwindawo {region} (ijongwe {date})",
+    "article": "Uhlobo lwesiqwenga",
+    "lead": "Lead",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Iziqwenga ezingagcwaliswayo, okanye ezingangqinganga nge-25 mm",
+      "fillable": "Ezinye iziqwenga ezinokugcwaliswa",
+      "cooking": "Iziqwenga zokupheka zanoba yiphi na ubungakanani, kunye nezikhongozeli zokupakisha nezokugcina ezingaphezulu ko-3 L",
+      "rimBand": "Umphetho wesiqwenga sokusela: ibhendi ye-2 cm, ngaphakathi nangaphandle",
+      "rimArticle": "Umphetho wesiqwenga sokusela: ibhendi ye-20 mm ngaphandle komphetho ongaphezulu, ngesiqwenga ngasinye",
+      "flatware": "Iziqwenga ezingqinqileyo, ezingangqinganga nge-25 mm",
+      "smallHollow": "Iziqwenga ezincinci ezingqukuva, ezingaphantsi kwe-1.1 L, ngaphandle kweekomityi neemug",
+      "cups": "Iikomityi neemug",
+      "largeHollow": "Iziqwenga ezinkulu ezingqukuva, i-1.1 L okanye ngaphezulu, ngaphandle kwee-pitcher",
+      "pitchers": "Ii-pitcher",
+      "auSmall": "Iikomityi, iimug, iijagi, iibhawuli, iitipoti nezinye iitafile ezingaphantsi kwe-1100 mL",
+      "auLarge": "Okufanayo, i-1100 mL okanye ngaphezulu",
+      "auPlates": "Iipleyiti, izitya ezincinci nezinye iitafile ezifanayo",
+      "auCooking": "Iziqwenga zokupheka",
+      "jpFlat": "Iziqwenga ezingagcwaliswayo, okanye ezisezantsi nge-2.5 cm",
+      "jpSmall": "Ezinye iziqwenga ezingaphantsi kwe-1.1 L, ezingekho zokupheka",
+      "jpLarge": "Ezinye iziqwenga ezisuka kwi-1.1 L ukuya ngaphantsi kwe-3 L, ezingekho zokupheka",
+      "jpStorage": "Ezinye iziqwenga ezi-3 L okanye ngaphezulu, ezingekho zokupheka",
+      "jpCooking": "Iziqwenga zokupheka, i-2.5 cm ubunzulu okanye ngaphezulu",
+      "krFlat": "Iziqwenga ezingagcwaliswayo, okanye ezisezantsi nge-2.5 cm",
+      "krSmall": "Ezinye iziqwenga ezinokugcwaliswa, ezingaphantsi kwe-1.1 L",
+      "krMedium": "Ezinye iziqwenga ezinokugcwaliswa, ezisuka kwi-1.1 L ukuya ngaphantsi kwe-3 L",
+      "krStorage": "Ezinye iziqwenga ezinokugcwaliswa, ezi-3 L okanye ngaphezulu",
+      "krCooking": "Iziqwenga zokupheka, zokufudumeza ukutya",
+      "twFlat": "Iziqwenga ezingagcwaliswayo, okanye ezingaphezulu nge-2.5 cm",
+      "twSmall": "Iziqwenga ezinzulu ngaphezulu kwe-2.5 cm, ukuya kwi-1.1 L",
+      "twLarge": "Iziqwenga ezinzulu ngaphezulu kwe-2.5 cm, ngaphezulu kwe-1.1 L",
+      "myFlat": "Iziqwenga ezingqinqileyo",
+      "mySmall": "Iziqwenga ezincinci ezingqukuva",
+      "myLarge": "Iziqwenga ezinkulu ezingqukuva",
+      "myCooking": "Iziqwenga zokupheka",
+      "idFlat": "Iziqwenga ezingangqinganga nge-25 mm ngaphakathi",
+      "idSmall": "Iziqwenga ezinzulu ngaphezulu kwe-25 mm ngaphakathi, ezingaphantsi kwe-1100 mL",
+      "idLarge": "Iziqwenga ezinzulu ngaphezulu kwe-25 mm ngaphakathi, i-1100 mL okanye ngaphezulu",
+      "thFlat": "Iziqwenga ezingangqinganga nge-25 mm",
+      "thSmall": "Iziqwenga ezinzulu ngaphezulu kwe-25 mm, ezingaphantsi kwe-1.1 L",
+      "thLarge": "Iziqwenga ezinzulu ngaphezulu kwe-25 mm, i-1.1 L okanye ngaphezulu",
+      "thInfant": "Izikhongozeli zokutya kwabantwana abaneminyaka ukuya kwiinyanga ezili-12",
+      "thCooking": "Iziqwenga zokupheka, ezenzelwe ukumelana nobushushu bokupheka",
+      "vnFlat": "Iziqwenga ezingqinqileyo, zokubamba okanye zokupheka ukutya",
+      "vnSmall": "Iziqwenga ezinzulu zokubamba ukutya, ezingaphantsi kwe-1100 mL",
+      "vnMedium": "Iziqwenga ezinzulu zokubamba ukutya, ezisuka kwi-1100 mL ukuya ngaphantsi kwe-3000 mL",
+      "vnStorage": "Iziqwenga ezinzulu zokubamba ukutya, ezi-3000 mL okanye ngaphezulu",
+      "vnCooking": "Iziqwenga ezinzulu zokupheka",
+      "vnCups": "Iikomityi nezitya ezincinci",
+      "cnFlat": "Iziqwenga ezingqinqileyo, ezi-25 mm ubunzulu okanye ngaphantsi",
+      "cnSmall": "Iziqwenga ezincinci ezingqukuva, ezingaphantsi kwe-1.1 L, ngaphandle kweekomityi",
+      "cnLarge": "Iziqwenga ezinkulu ezingqukuva, ezisuka kwi-1.1 L ukuya ngaphantsi kwe-3 L",
+      "cnStorage": "Iibhotile zokugcina, ezi-3 L okanye ngaphezulu",
+      "cnCups": "Iikomityi, zamanzi okanye eziselo",
+      "cnCooking": "Iziqwenga zokupheka, zokufudumeza ukutya"
+    },
+    "judged": {
+      "average": "umndilili weziqwenga ezi-6",
+      "each": "nayiphi na kwezi-6",
+      "averageOf": "umndilili weziqwenga ezi-{count}",
+      "eachOf": "nayiphi na kwezi-{count}"
+    },
+    "euRules": "Imithetho ye-EU isebenza apha.",
+    "law": "Ibekwe ngu-<link>{law}</link>.",
+    "inForce": "Isebenza ukususela ngomhla {date}.",
+    "atMost": "Isiqwenga siyadlula ukuba asikhupha ngaphezu komda: umthetho uthi “at most”.",
+    "ppm": "I-ppm apha ngumiligram nge-litre yesisombululo sovavanyo (mg/L).",
+    "unknown": "Asikakuqinisekisi imithetho kwindawo {region}.",
+    "none": "Akukho mthetho kwindawo {region} omisela imida ye-lead ne-cadmium ethi isiqwenga esidubulweyo sikhuphe (ijongwe {date}).",
+    "noneSource": "Umthombo: <link>{law}</link>.",
+    "choosePrompt": "Khetha ilizwe lakho okanye ummandla wakho ukubona imithetho yawo."
+  },
+  "equivalents": {
+    "buyingIn": "Ukuthenga kwindawo",
+    "label": "{library, select, US {Ii-equivalents ezithengiswa e-US} UK {Ii-equivalents ezithengiswa e-UK} EU {Ii-equivalents ezithengiswa e-EU} JP {Ii-equivalents ezithengiswa e-Japan} other {Ii-equivalents ezithengiswa e-Australia nase-New Zealand}}",
+    "caption": "{library, select, US {Izinto ezingathengiswa e-US, ngayinye kunye nento ekufutshane kakhulu ethengiswa apho} UK {Izinto ezingathengiswa e-UK, ngayinye kunye nento ekufutshane kakhulu ethengiswa apho} EU {Izinto ezingathengiswa e-EU, ngayinye kunye nento ekufutshane kakhulu ethengiswa apho} JP {Izinto ezingathengiswa e-Japan, ngayinye kunye nento ekufutshane kakhulu ethengiswa apho} other {Izinto ezingathengiswa e-Australia nase-New Zealand, ngayinye kunye nento ekufutshane kakhulu ethengiswa apho}}",
+    "material": "Kwirecipe",
+    "soldIn": "Ithengiswa kwindawo",
+    "closest": "{library, select, US {Ekufutshane kakhulu ethengiswa e-US} UK {Ekufutshane kakhulu ethengiswa e-UK} EU {Ekufutshane kakhulu ethengiswa e-EU} JP {Ekufutshane kakhulu ethengiswa e-Japan} other {Ekufutshane kakhulu ethengiswa e-Australia nase-New Zealand}}",
+    "apart": "yahluka ngo-{grams} g nge-100 g",
+    "noneClose": "Akukho nto ingaphakathi kwe-15 g nge-100 g: thelekisa ngekhemistri.",
+    "loading": "Ilayisha i-library…",
+    "failed": "I-library ayikwazanga ukulayishwa. Zama kamva.",
+    "choosePrompt": "Khetha ilizwe lakho okanye ummandla wakho ukubona ezithengiswa apho."
+  },
+  "stull": {
+    "title": "Stull chart: silica ngokuchasene ne-alumina kwi-unity formula",
+    "regions": {
+      "unfused": "unfused",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "bright",
+      "underfired": "underfired",
+      "crazed": "crazed"
+    },
+    "keyBright": "Umgca oqhekekileyo: apho iiglaze zikaStull zazikhanya kakhulu.",
+    "keyCrazed": "Imitya: apho zaziqhekeka khona.",
+    "note": "Isikhokelo, hayi uqikelelo. R. T. Stull (Transactions of the American Ceramic Society, 1912) wadubula malunga ne-cone 11, ii-flux zakhe zimiselwe kwi-0.3 K₂O nakwi-0.7 CaO; ezinye ii-flux nezinye iindlela zokudubula ziyazitshintsha iindawo, kwaye iglaze eyi-matte kuphela kuba yadutyulwa ngaphantsi isenokubonakala ikhanya kwichart. Iindawo zifana nezo uGlazy ezizidrowa.",
+    "inGuide": "Silica (SiO₂) ngokuthe tye, ukusuka malunga ne-1 ukuya ku-7, kunye ne-alumina (Al₂O₃) ephezulu, ukusuka ku-0 ukuya ku-1, zombini zivela kwi-unity formula. Iinxalenye zingqamene zisasazeka ukusuka ngasekhohlo: unfused ngasentla ngasekhohlo, emva koko matte, emva koko semi-matte. Icandelo elingenamthunzi ngasekunene kwazo likhanyile, kwaye umgca oqhekekileyo kuwo yindawo apho iiglaze zikaStull zazikhanya kakhulu. Underfired isezantsi ngasekunene, ne-alumina encinci kunye ne-silica eninzi. Imitya, esezantsi kwechart nangasekhohlo kwayo, yindawo apho uvavanyo lwakhe lwaqhekeka khona."
+  }
+}
