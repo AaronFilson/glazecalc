@@ -1069,6 +1069,44 @@ const LANGUAGES = {
       sounds: 'ସର୍ବାଧିକ, ଅଧିକ ନୁହେଁ, ସର୍ବନିମ୍ନ'
     })
   },
+  // Assamese (round 15a, the owner's request): written for India's Assam, in its own script (Bengali-Assamese, with ৰ and ৱ),
+  // so it takes India's region and Indian law, with the Assamese texts and the Assamese-medium textbooks as its sources.
+  as: {
+    language: 'Assamese',
+    country: 'India (Assam)',
+    region: 'IN',
+    shops:
+      "lib/regions lists Indian shops that sell in English (Bhoomi Pottery, Clay Station, Sara): read their pages for the names on the bag; then look for Assamese pages of Assam's pottery tradition (the Kumar and Hira potters of the plain districts, as the Government of Assam's industries pages describe them at industriescom.assam.gov.in, and the Assamese Wikipedia's articles on craft), and the craft bodies and art colleges of Guwahati, to see which words Assamese-speaking potters use. Much Assamese text on the web is in old non-Unicode fonts: a term copied from such a page comes out garbled, so take only text that reads as Assamese letters.",
+    termbank:
+      "the Commission for Scientific and Technical Terminology's English-Assamese Learner's Glossary (cstt.education.gov.in, a lead not yet read: its status is unconfirmed), the Assam Textbook Production and Publication Corporation's Assamese-medium science textbooks (Ka-sreni to class VIII and the higher classes), the Assam State Board's texts, Hemchandra Barua's Assamese Dictionary (Hemkosh) and the Assamese Wikipedia's chemistry and craft articles",
+    kilns:
+      "Indian kiln makers' and dealers' catalogues and manuals for the electric and gas kilns sold to potters in India, the shops' kiln pages, and Assamese pottery and craft courses' pages; they give the words for kiln parts, controllers and firing steps (bisque firing, glaze firing, oxidation, reduction) as Assamese-speaking potters say them.",
+    law: "Indian law in its Assamese texts where they exist (the Gazette of India, India Code, the Official Languages Wing's Assamese versions of Union Acts, and the Assam Gazette's Assamese texts): the Occupational Safety, Health and Working Conditions Code, 2020 (s.88 leaves exposure limits to each state) and the Factories Act, 1948 it replaced, the Assam Factories Rules where published (silica limits are set by the state), the Assamese titles of BIS's IS 9473 (filtering half masks) and IS 9806 (ceramic ware in contact with food), the GHS labels in Assamese where any; the bodies: the Ministry of Health and Family Welfare, AIIMS's National Poisons Information Centre (1800 116 117), 112 (ERSS), DGFASLI, the Bureau of Indian Standards, each by its own Assamese name where its pages give one. Where the English names EU law (Directive 84/500/EEC, CLP), there is no official Assamese text: write what Indian official Assamese pages call it, or describe it plainly with the number kept;",
+    terms:
+      'the term banks and teaching texts of Assamese ({TERMBANK}); IATE has no Assamese. For software conventions (register, buttons, punctuation, loanword spelling), the Microsoft style guides for Indian languages and the Assamese help pages of Google, Apple and Microsoft, where they exist; the sources are thin, so the glossary marks each row that has none.',
+    notes: indianNotes({
+      language: 'Assamese',
+      code: 'as',
+      script: 'Bengali-Assamese',
+      board: "the CSTT's English-Assamese Learner's Glossary (if its terms can be read) and the Assamese-medium science textbooks of the Assam Textbook corporation",
+      loanwords:
+        'in Assamese letters as potters say them (গ্লেজ, ফ্ৰিট, কিল্ন, বিস্ক and the like: say which spelling the sources write), with the Assamese technical term in brackets where it differs. Keep "soluble" (দ্ৰৱণীয়?) apart from "melting" (গলন?), since a lead frit\'s low solubility must never read as a low melting point; and give "turn off" a verb that cannot read as "choose"',
+      register:
+        'আপুনি with its verb forms, never তুমি; buttons, menus and tabs as Assamese software writes them (from the Microsoft and Google style guides where Assamese is covered), headings as noun phrases; every Assamese row is a native-check row until a potter reads it',
+      spelling:
+        'Assamese letters, with ৰ (ra, U+09F0) and ৱ (wa, U+09F1) as Assamese writes them, where Bengali writes র and ও/ব; the virama (্) and the conjuncts; ড় and ঢ় written as the letter and a nukta (U+09BC), which is their NFC form; no ZWJ or ZWNJ; never text pasted from an old non-Unicode font; Latin units, formulas and trade names kept as the English writes them; the Latin full stop "." and the comma, question mark and colon as in English (the owner\'s choice for the Indian languages, not the danda ।: the owner may decide otherwise, see the style sheet)',
+      digits: 'Bengali-Assamese digits (০১২), which CLDR gives Assamese as its default',
+      lakh: 'লাখ or কোটি',
+      twelve: 'পুৱা, দুপৰীয়া, সন্ধিয়া or ৰাতি with a 12-hour figure (ৰাতি ৮ বজাত)',
+      calendars: 'the Gregorian calendar only (the app writes Gregorian dates); the Assamese (Bohag) calendar and the Shaka year are never written',
+      plural:
+        '`one` and `other` in CLDR; **`one` covers 0 as well as 1** (checked with Intl.PluralRules("as"): 0 and 1 are both one), so the `one` form must read right for 0 and keeps `#`. Where the English `one` has no `#`, give an `=1` form for exactly one',
+      suffix:
+        'Assamese joins its case endings to the word (-ত, -লৈ, -ৰ, -ৰ পৰা) and a placeholder takes none: say how to build a sentence around {name}, {region} and {count} so it reads with any value (a label form, or a word set apart)',
+      law: 'সৰ্বাধিক and অধিক নহয়? for "at most"; তাতকৈ কম? for "less than"; সৰ্বনিম্ন? for "at least" (none of these is confirmed in an Assamese legal text yet: each is marked for a native check)',
+      sounds: 'সৰ্বাধিক, অধিক নহয়, সৰ্বনিম্ন'
+    })
+  },
   // Wave I4: Nepali and Sinhala, for Nepal (NP) and Sri Lanka (LK), regions since round 8 (in English, fired by
   // temperature). Their law, poison lines and grouping are their own countries', not India's.
   ne: {
