@@ -453,6 +453,59 @@ const LANGUAGES = {
       ]
     }
   },
+  fil: {
+    language: 'Filipino',
+    country: 'Philippines',
+    region: 'PH',
+    shops:
+      "Philippine suppliers of glaze materials, kilns and clay to potters: the shops' category and product pages in Filipino and English, as printed on the bag (materials, frits, oxides, stains, clays, glazes, kilns; Tahanan Pottery's collection pages and Odangputik Pottery's clay and glaze pages, the two shops lib/regions/suppliers.js lists, and any others found), and the makers whose materials they sell. Filipino pottery words come from the shops' own pages, which mostly keep English names (frit, glaze, kiln), so write down what each shop prints.",
+    termbank:
+      "Komisyon sa Wikang Filipino's term lists and dictionary (diksiyonaryo, KWF), the Tagalog Wikipedia's ceramics articles (Seramika, Palayok), DepEd's and DOST's science texts and their Filipino or Tagalog terms for chemistry and materials, the Philippine National Standards (Bureau of Product Standards, DTI) as the Bureau's catalogue gives them, and university ceramics course material (UP, Philippine art schools and studio pages); for software conventions (register, buttons, spelling), the Filipino and English Google and Microsoft help pages.",
+    kilns:
+      "Philippine kiln builders' and dealers' catalogues and the DOST-funded kiln projects' own pages (for example the Bacolod pottery kiln grant reported by GMA News), vocational and TESDA course pages on ceramics, and the shops' kiln pages; they give the words for kiln parts, controllers and firing steps (pagpapaputok for firing; hurno and pugon for kiln).",
+    law: 'Philippine law as the official sources print it (lawphil.net, the Official Gazette, the DOLE and DOH websites): the Occupational Safety and Health Standards, DOLE (as amended, Rule 1070, Table 8a: the silica limit read in the Internet Archive copy, see lib/regions/workplace.js), the Department of Health (DOH) for the poison services and the National Poison Management and Control Center (UP-PGH, (02) 8524 1078), the 911 emergency number (DILG), and the safety data sheet rules as the DOLE and DTI print them. Where the English names EU law (Directive 84/500/EEC, CLP) there is no Filipino text: name it as the Philippine sources do, or describe it plainly with the number kept. Food-contact rules: no Philippine rule with figures was found (lib/regions/food.js), so the English says none is confirmed.',
+    terms:
+      'the Filipino and Tagalog terms (KWF, the Tagalog Wikipedia, DepEd and DOST texts) for chemistry and ceramics; the Philippine GHS and OSH texts for safety words; the Google and Microsoft Filipino help and style pages for software conventions. Where a term has no Filipino source, the English is kept (show English), since Filipino technical writing uses English terms often.',
+    notes: {
+      glossary: [
+        "Follow docs/translations/id.md and ko.md as well as fi.md and hr.md: they are the models for a language outside the EU. Terms come first from the shops' and makers' own pages (what is printed on the bag), then from Filipino Wikipedia, KWF, DepEd and DOST texts. Most ceramics words have no Filipino source read: keep the English (show English) and say so in the row's notes. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        "Style sheet: name the subsection \"EU law\" \"Law in the Philippines\"; add the subsections Script, spelling and spaces (Filipino spelling follows the KWF's Ortograpiyang Pambansa), Placeholders and names, and Choices for the owner and a native potter. Say which wording of \"at most\", \"less than\" and \"at least\" the Philippine sources use (hindi hihigit sa, mas mababa sa, hindi bababa sa), and keep them apart.",
+        'No rule may ask for figures the English lacks: no added SK or Orton equivalents, no converted units, no Buddhist-era or other-era years, no standard numbers where the English has none. The numbers check rejects every one.',
+        "Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK with the number as printed where the English has them; Seger only where the English says Seger, and the Seger formula (UMF) never names a cone. Never give an SK number for an Orton number or the reverse, nor any equivalence. Give the wording for \"one number hotter/cooler\", never higher or lower (no source read: Native check).",
+        "Specific gravity: no Filipino source read for the term; keep \"specific gravity (SG)\" in English (show English), with the English's figure. Never density in kg/m³ or a litre weight.",
+        'Plural forms: CLDR gives Filipino `one` (1, 2, 3, 5, 7, 8, 10 to 13, 15, 20 and 21, and fractions) and `other` (4, 6, 9, 14, 16, 19: Intl.PluralRules gives these). Every plural message is written `{count, plural, one {…} other {…}}`. A number takes no "mga" in front of its noun (2 materyal, not 2 mga materyal): Filipino nouns after a number do not inflect, so the two forms differ only in the figure the English gives.',
+        'Numbers: decimal point and thousands comma as English (1.5, 1,000), four-digit temperatures ungrouped (1222 °C), 5% with no space, a range 10–60%; dates as the English writes them with the month named (Oktubre 14, 2026, capitalised as Intl gives it); times as the English writes them (20:00, or 8:00 PM where the English says 8pm), never 8 ng gabi or n.g. forms the check does not know.',
+        'Affixes and placeholders: a placeholder takes no affix (no mag- or -in on {name}); put a generic noun beside it (resipe ng {name}, sa {region}). Trade names take no affix either. The linker "na" or "ng" after a name ending in a vowel or n follows the sound: write it as the grammar gives it, with the English figure first.',
+        "Pitfalls to settle: glaze vs coating/paint/enamel (show English for glaze; pahid, a coat in Tagalog Wikipedia's Seramika, is not used for glaze); frit vs flux; kiln vs oven (hurno, pugon; oven is oben); bisque vs raw (unfired); earthenware, stoneware, porcelain (show English); the material vs the oxide (silica vs silicon vs silicone); whiting vs lime; boron vs boric acid vs borax; respirator (respirador) vs ventilator (bentilador); the app's guides vs a kiln's manual: two different words (gabay for a guide, manwal for a manual; no source read: Native check).",
+        'Two-step sign-in: add the table \"2.9 Signing in\" after the last one, with the words Google and Apple use on their own Filipino help pages (link each), or show English where no Filipino page was read: two-step sign-in, authenticator app, setup key, QR code, passkey, recovery code, the code from the app, security key, sign in, sign out, account, password, trusted device. The English writes "two-step" as a word, so a digit 2 is a figure the English lacks.',
+        'Register: the formal, respectful register in Filipino software is the impersonal form or the focus verb with I-: "I-save", "I-print", "Burahin" (delete), "Kanselahin" (cancel), with "ka" or "kayo" only where a sentence must address the reader. Google and Microsoft Filipino style use the focus verb for buttons (Native check). Headings are noun phrases in sentence case; requests use "pakitingnan" or the bare verb; "huwag" for do not; "dapat" for must and "maaari" for may kept apart from "puwede" (can, informal); "mas mabuting" for should.',
+        'Placeholder sentences: when a sentence is built around {name} or {region}, take the generic noun with the English word order and keep the placeholder whole; "{region}" is the country or region in Filipino or English as the browser gives it (the Philippines is a country: say "bansa" for PH).'
+      ],
+      translate: [
+        "Style sheet and glossary: docs/translations/fil.md. Every term as it gives it; where a row says show English, keep the English word as the glossary gives it and list the sentence in your flags for the reviewer.",
+        'Cones: Orton cones are Orton wherever the English says Orton; SK cones are SK with the number as printed; Seger only where the English says Seger; the Seger formula (UMF) is never a cone. "One number hotter/cooler" as the style sheet gives it, never higher or lower.',
+        'Numbers as the style sheet gives them: decimal point, thousands comma, percent, units as the English writes them (1222 °C, 10 g), dates with the month named, times as the English writes them. A number the English writes as a word stays a word.',
+        'Plural forms: `one` and `other` only as the style sheet gives them; keep `=0` where the English has it; no "mga" before a counted noun.',
+        'Should, must and may as the style sheet gives them, kept apart; no emphasis word (never, always, absolutely) the English lacks; "must be tested" means the test is done, not passed.',
+        'The food-contact text names Directive 84/500/EEC: it has no official Filipino text, so write the EU categories plainly, so that the 3 L still applies only to packaging and storage vessels.',
+        'Japanese names in the guides and region notes are Hepburn romanization with the English gloss, never Japanese script.',
+        'Register: the impersonal or focus-verb forms of the style sheet; no "ikaw" or "ka" unless the sentence needs it; "I-save" style buttons, sentence case; no "mag-" or "-in" on a placeholder; times as the English writes them; the decimal point and the thousands comma.'
+      ],
+      review: [
+        'Filipino: "at most", "no more than" and "up to" use "hindi hihigit sa" and never "mas mababa sa" or "hindi lalampas" as a synonym for "less than"; "at least" and "or more" never the word for "more than". A slip here moves a legal limit. Check every one in the food-contact, silica and safety text.',
+        'Filipino: SK cones written "SK" as printed; Orton cones named Orton; Seger only where the English says Seger; the Seger formula never a cone; no SK number given for an Orton number or the reverse; "one number hotter/cooler", never higher or lower.',
+        'Filipino: the numbers as the style sheet writes them; a number the English writes as a word stays a word; times as the English writes them; specific gravity kept in English as the style sheet says.',
+        'Filipino: should, must and may kept apart; no emphasis the English lacks; plural messages with `one` and `other` only, no "mga" before a counted noun; placeholders without affixes.',
+        'Filipino: the impersonal or focus-verb register throughout; decimal point (1.5) and thousands comma (1,000); 1222 °C unspaced; "I-" focus verbs on buttons; no Tagalog word for glaze where the style sheet says show English.'
+      ],
+      backtranslate: [
+        "The law's word for \"at most\" means \"at most\" (the limit itself passes); the word for \"less than\" means \"less than\" (it does not). Translate each back exactly as it reads: a limit that moved from one to the other is a difference in meaning.",
+        'Words of emphasis and obligation are translated back as strongly as they read: one the English lacks is a difference in meaning.',
+        'Names of services and bodies stay in the language: compare what they refer to (DOLE, DOH, the 911 service, the National Poison Management and Control Center).',
+        'hindi hihigit sa and hindi lalampas sa mean "at most"; mas mababa sa means "less than"; dapat is "must", maaari "may", at mas mabuting "should": translate each back exactly as it reads.'
+      ]
+    }
+  },
   vi: {
     language: 'Vietnamese',
     country: 'Vietnam',
