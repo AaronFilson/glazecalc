@@ -28,7 +28,7 @@ Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), kept 
   - 53 famous-glaze messages (the famous-glaze index and pages, local materials, atmosphere names): deliberate until the languages have famous-glaze data in `data/famous-glazes/`; a gap if they go live without it.
   - 72 reference messages (cone chart and materials pages): deliberate English until a language is flagged `reference: true` in `lib/regions/languages.js` (57 languages are; none of the five is). Decide whether Round 15a sets that flag.
   - 2 `notTranslated` notices: a small gap, to translate.
-  - The 10 guide sections are the teaching-glaze-calculation guide (intro and nine sections). No file exists for it in any of the five; the docs say each language has six guides, so this is a gap to translate.
+  - The 10 guide sections were the teaching-glaze-calculation guide. It is now translated in all five languages (first pass, committed), so those 10 are no longer in English.
   - Full report: scratchpad english-audit.md.
 - **Arithmetic in the English teaching guide (needs your approval to change).** `guides/teaching-glaze-calculation/en.md`: Session 4's flux sum is 0.2848 by its own terms, not 0.2847 (rounding); Session 5's feldspar 0.319 × 536.8 is 171.3 g, not 171.4 g, and the batch adds to 378.9, not 379.0. Every translation keeps the English figures until the English is corrected. The Sindhi translator adds: Session 5's 0.3 ÷ 0.94 × 536.8 is 171.3 g (rounding), and Session 4 mentions the feldspar's magnesium as a trace that the table omits.
 
