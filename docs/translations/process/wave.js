@@ -1853,6 +1853,55 @@ const LANGUAGES = {
         'Pitfalls to settle: glaze vs coating/paint/enamel (show English for glaze); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain (show English); the material vs the oxide; whiting vs lime; respirator vs ventilator; the app\'s guides vs a kiln\'s manual: two different words (no source read: Native check).'
       ]
     }
+  },
+  // Round 15a (docs/round-15-plan.md): Kinyarwanda (Rwanda) and Shona (Zimbabwe), with the plain notice.
+  rw: {
+    language: 'Kinyarwanda',
+    country: 'Rwanda',
+    region: 'RW',
+    shops:
+      "Rwandan suppliers of glaze materials, kilns and clay to potters: lib/regions/suppliers.js lists no Rwandan shop yet (RW: none), so the shops must be found first: the studio and craft shops of Kigali and the Rwanda Handicraft shops, and any online seller of ceramics materials that ships to Rwanda. Write down what each one prints, mostly English and French names (frit, glaze, kiln; frite, émail, four).",
+    termbank:
+      "the Rwanda Language Board (Urwego rw'Ururimi, formerly the Rwanda Academy of Language and Culture) and its Kinyarwanda term lists, the Kinyarwanda Wikipedia's ceramics and chemistry articles, Rwanda Education Board's science textbooks in Kinyarwanda, and the Rwanda Standards Board's catalogue; for software conventions (register, buttons, spelling), the Kinyarwanda pages of Google and Microsoft, where they exist.",
+    kilns:
+      "kiln makers' and dealers' catalogues for electric and gas kilns sold in East Africa, the shops' kiln pages, and Rwandan vocational and university ceramics course pages; they give the words for kiln parts, controllers and firing steps. Kinyarwanda kiln words only where a Kinyarwanda source uses them.",
+    law: "Rwanda's law as its official texts print it (the Official Gazette of the Republic of Rwanda, the Ministry of Labour's occupational safety rules, the Rwanda Standards Board): the occupational silica and dust limits (see lib/regions/workplace.js: Rwanda has none, so the English says so), the Ministry of Health's emergency and ambulance numbers as lib/regions/safety.js prints them for RW. Where the English names EU law (Directive 84/500/EEC, CLP) there is no Kinyarwanda text: describe it plainly with the number kept. Food-contact rules: none confirmed for RW (lib/regions/food.js), so the English says so.",
+    terms:
+      'the Kinyarwanda term lists and textbooks ({TERMBANK}); French is the second official language and a fallback only where a Kinyarwanda source uses the French word. For software conventions, Google and Microsoft Kinyarwanda interface pages where they exist. Where a term has no Kinyarwanda source, the English is kept (show English).',
+    notes: {
+      glossary: [
+        "Follow docs/translations/xh.md and zu.md (the plain-notice African languages) as the model, with the Kinyarwanda sources kept apart from theirs. Terms come first from the Rwandan shops' printed names and Kinyarwanda texts, then the Kinyarwanda Wikipedia and the Language Board's lists. Most ceramics words have no Kinyarwanda source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Noun classes: Kinyarwanda nouns take a class prefix (umu-, aba-, ibi-, ama-, ubu-); a loan takes its prefix as the sources give it (for example, the element names), and every row names its class.',
+        "Numbers: 0 to 9 digits, decimal comma as the English's figure requires (write the decimal point as the English writes it: 1.5, 1,000), four-digit temperatures ungrouped (1222 °C), percent with no space, dates with the month named as the English writes them. No rule may ask for figures the English lacks. The numbers check rejects every one.",
+        'Plural forms: CLDR gives `one` and `other` for Kinyarwanda, as Intl.PluralRules reports (check it). Write both forms in full, with an `=1` form where `one` covers 0.',
+        'Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK as printed; Seger only where the English says Seger. "One number hotter/cooler", never higher or lower (no source read: Native check).',
+        'Specific gravity: no Kinyarwanda source read for the term; show English for "specific gravity (SG)" unless a source gives a word, with the English figure. Never density in kg/m³ or a litre weight.'
+      ]
+    }
+  },
+  sn: {
+    language: 'Shona',
+    country: 'Zimbabwe',
+    region: 'ZW',
+    shops:
+      "Zimbabwean suppliers of glaze materials, kilns and clay to potters: lib/regions/suppliers.js lists no Zimbabwean shop yet (ZW: none), so the shops must be found first: studios and craft shops in Harare and Bulawayo, and any online seller of ceramics materials that ships to Zimbabwe. Write down what each one prints, mostly English names (frit, glaze, kiln).",
+    termbank:
+      "the Zimbabwe Ministry of Primary and Secondary Education's Shona-medium science texts and term lists, the Shona Wikipedia's ceramics and chemistry articles, the Zimbabwe Language Council's (Zimbabwe National Language Policy) term lists, the Standards Association of Zimbabwe's catalogue, and the Shona dictionaries (the Shona Dictionary, Mutungamiri); for software conventions (register, buttons, spelling), the Shona pages of Google and Microsoft, where they exist.",
+    kilns:
+      "kiln makers' and dealers' catalogues for electric and gas kilns sold in southern Africa, the shops' kiln pages, and Zimbabwean vocational and university ceramics course pages; they give the words for kiln parts, controllers and firing steps. Give each word its Shona source, or show English.",
+    law: "Zimbabwe's law as its official texts print it (the Government Gazette, the Occupational Safety and Health Act and the Standards Association of Zimbabwe): the occupational silica and dust limits (see lib/regions/workplace.js: Zimbabwe has none, so the English says so), the emergency numbers lib/regions/safety.js prints for ZW. Where the English names EU law (Directive 84/500/EEC, CLP) there is no Shona text: describe it plainly with the number kept. Food-contact rules: none confirmed for ZW (lib/regions/food.js), so the English says so.",
+    terms:
+      'the Shona term lists and textbooks ({TERMBANK}); English is the official language, so the English term is kept wherever a Shona source does not give one (show English). For software conventions, Google and Microsoft Shona interface pages where they exist.',
+    notes: {
+      glossary: [
+        "Follow docs/translations/zu.md and xh.md (the plain-notice African languages) as the model, with the Shona sources kept apart from theirs. Terms come first from the Zimbabwean shops' printed names and Shona texts, then the Shona Wikipedia and the term lists. Most ceramics words have no Shona source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Noun classes: Shona nouns take class prefixes (mu-, va-, chi-, zvi-, ma-); a loan takes its prefix as the sources give it, and every row names its class.',
+        "Numbers: 0 to 9 digits, decimal point and thousands comma as the English writes them (1.5, 1,000), four-digit temperatures ungrouped (1222 °C), percent with no space, dates with the month named as the English writes them. No rule may ask for figures the English lacks. The numbers check rejects every one.",
+        'Plural forms: CLDR gives `one` and `other` for Shona, as Intl.PluralRules reports (check it). Write both forms in full, with an `=1` form where `one` covers 0.',
+        'Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK as printed; Seger only where the English says Seger. "One number hotter/cooler", never higher or lower (no source read: Native check).',
+        'Specific gravity: no Shona source read for the term; show English for "specific gravity (SG)" unless a source gives a word, with the English figure. Never density in kg/m³ or a litre weight.'
+      ]
+    }
   }
 };
 
