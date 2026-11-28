@@ -24,10 +24,12 @@ Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), kept 
 - **Safe-mixing filter wording (English).** The English says Australian P3 filters at least 99% or 99.95%, with a hedge that sources disagree. Cebuano kept the hedge. Check with a native reader.
 - **Food-contact punctuation.** "any size, and packaging and storage vessels over 3 L" needs its punctuation to make the 3 L apply only to vessels. Cebuano used a semicolon; check the others.
 - **Guide front matter and the "Download my data" label.** Cebuano has no UI text for "Download my data" yet.
-- **Remaining English.** Every language shows 125 messages and 10 guide sections still in English. An audit of what they are is in progress; see the English audit in scratchpad, to be copied here.
-
-## Verification still to do
-
+- **Remaining English (audited, same in all five languages).** The checker's 125 messages are:
+  - 53 famous-glaze messages (the famous-glaze index and pages, local materials, atmosphere names): deliberate until the languages have famous-glaze data in `data/famous-glazes/`; a gap if they go live without it.
+  - 72 reference messages (cone chart and materials pages): deliberate English until a language is flagged `reference: true` in `lib/regions/languages.js` (57 languages are; none of the five is). Decide whether Round 15a sets that flag.
+  - 2 `notTranslated` notices: a small gap, to translate.
+  - The 10 guide sections are the teaching-glaze-calculation guide (intro and nine sections). No file exists for it in any of the five; the docs say each language has six guides, so this is a gap to translate.
+  - Full report: scratchpad english-audit.md.
 - Native reading of every language, starting with the terms and the notes each translator marked "Native check".
 - A clean checker run for each language after any decision above changes a file.
 - Going live: none of the Round 15a languages is live. Each goes live one at a time after its native check, with `go-live.mjs --dry` first.
