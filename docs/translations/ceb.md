@@ -158,6 +158,7 @@ Cebuano has no grammatical gender and no case endings for nouns. "show English" 
 | mole                                         | mole                                         | Not the animal or a skin mark. No source.                                                                                       |
 | molecular weight                             | molecular weight                             | UI: "Raw molecular weight of the formula". No source.                                                                           |
 | equivalent weight, fired weight              | equivalent weight, fired weight              | UI columns "Equivalent Weight", "Fired Weight". No source.                                                                      |
+| equivalents                                  | katumbas                                     | No source. Native check.                                                                                                        |
 | melt (noun)                                  | tunaw nga glaze                              | The molten glaze in the kiln. "tunaw" is "melted". No source. Native check.                                                     |
 | thermal expansion (expansion)                | show English                                 | **show English**. UI "Expansion, ×10⁻⁶/°C" keeps the figures and units. No source.                                              |
 | stiff, fluid, runny (viscosity)              | show English                                 | "runny" also describes a thin slurry. No source.                                                                                |
@@ -254,6 +255,7 @@ Cebuano has no grammatical gender and no case endings for nouns. "show English" 
 | kiln shelf (shelf)                                                          | show English                                       | A refractory slab the ware stands on. No source.                                                                                                        |
 | element                                                                     | show English                                       | A heating coil in an electric kiln. The Materials form uses "Elements" for chemical elements. No source.                                                |
 | cone (pyrometric cone)                                                      | cone                                               | **show English** for the instrument's name. Not an ice-cream or traffic cone. Native check.                                                             |
+| cone kinds                                                                  | Mga klase sa cone                                  | No source. Native check.                                                                                                                                |
 | cone number, cone chart                                                     | cone number; cone chart                            | 022 to 42; a leading zero marks the cooler series, read "oh": cone 06 is cooler than cone 6. Never change the digits or the zero.                       |
 | self-supporting, large and small (junior) cones, bars                       | show English                                       | Cone kinds. "junior" is the old name for small. No source.                                                                                              |
 | witness cone                                                                | witness cone                                       | **show English**. No source.                                                                                                                            |
@@ -296,59 +298,62 @@ Cebuano has no grammatical gender and no case endings for nouns. "show English" 
 
 ### 2.5 Defects and glaze fit
 
-| English                     | Cebuano      | Notes                                                                                                         |
-| --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------- |
-| glaze fit (fit)             | show English | **show English**. How well glaze and body expansion match. No source.                                         |
-| defect                      | depekto      | A fault in the fired glaze. Native check.                                                                     |
-| crazing (craze)             | show English | **show English**. A network of fine cracks. No source.                                                        |
-| crackle                     | show English | Crazing made on purpose, as in raku. No source.                                                               |
-| shivering                   | show English | **show English**. Glaze flaking off rims because it is over-compressed. No source.                            |
-| crawling (crawl)            | show English | **show English**. Glaze pulling back into beads. The home-safety guide uses "crawling" for babies. No source. |
-| pinholing (pinholes)        | show English | **show English**. Small holes where gas escaped. No source.                                                   |
-| blistering (blisters)       | show English | Sharp-edged craters from bursting bubbles. No source.                                                         |
-| running (run, runny)        | show English | Glaze flowing down the pot in the firing. No source.                                                          |
-| devitrification             | show English | **show English**. Crystals growing out of the glass. No source.                                               |
-| dunting                     | show English | **show English**. Cracks from cooling or heating stress. No source.                                           |
-| leaching (leach, leachable) | show English | **show English**. Metals dissolving out of a fired glaze. Not the leech. No source.                           |
-| specks                      | show English | Dark spots from coarse particles. No source.                                                                  |
-| milky, clouding             | show English | A glaze turning cloudy. No source.                                                                            |
-| dry, chalky                 | show English | A rough, dull surface. No source.                                                                             |
-| breaks (over edges)         | show English | A glaze changing colour where it thins over edges. Not breaking apart. No source.                             |
-| flashing (flash)            | show English | Volatile copper or chrome depositing colour on nearby ware. Not a camera flash. No source.                    |
-| thermal shock               | show English | Cracking from a sudden change of temperature. No source.                                                      |
+| English                     | Cebuano                  | Notes                                                                                                         |
+| --------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| glaze fit (fit)             | show English             | **show English**. How well glaze and body expansion match. No source.                                         |
+| defect                      | depekto                  | A fault in the fired glaze. Native check.                                                                     |
+| crazing (craze)             | show English             | **show English**. A network of fine cracks. No source.                                                        |
+| crackle                     | show English             | Crazing made on purpose, as in raku. No source.                                                               |
+| shivering                   | show English             | **show English**. Glaze flaking off rims because it is over-compressed. No source.                            |
+| crawling (crawl)            | show English             | **show English**. Glaze pulling back into beads. The home-safety guide uses "crawling" for babies. No source. |
+| pinholing (pinholes)        | show English             | **show English**. Small holes where gas escaped. No source.                                                   |
+| blistering (blisters)       | show English             | Sharp-edged craters from bursting bubbles. No source.                                                         |
+| running (run, runny)        | show English             | Glaze flowing down the pot in the firing. No source.                                                          |
+| devitrification             | show English             | **show English**. Crystals growing out of the glass. No source.                                               |
+| dunting                     | show English             | **show English**. Cracks from cooling or heating stress. No source.                                           |
+| leaching (leach, leachable) | show English             | **show English**. Metals dissolving out of a fired glaze. Not the leech. No source.                           |
+| specks                      | show English             | Dark spots from coarse particles. No source.                                                                  |
+| milky, clouding             | show English             | A glaze turning cloudy. No source.                                                                            |
+| dry, chalky                 | show English             | A rough, dull surface. No source.                                                                             |
+| breaks (over edges)         | show English             | A glaze changing colour where it thins over edges. Not breaking apart. No source.                             |
+| flashing (flash)            | show English             | Volatile copper or chrome depositing colour on nearby ware. Not a camera flash. No source.                    |
+| thermal shock               | show English             | Cracking from a sudden change of temperature. No source.                                                      |
+| glaze fit and defects       | Glaze fit ug mga depekto | Heading. No source. Native check.                                                                             |
 
 ### 2.6 Making and applying glaze
 
-| English                                | Cebuano                    | Notes                                                                                                                                       |
-| -------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| batch                                  | batch                      | An amount of glaze mixed at one time; also a supplier's production run. App labels: "Scale to a batch", "Batch weight". No source.          |
-| batch recipe                           | batch recipe               | A glaze's raw materials by weight, usually adding up to 100. No source.                                                                     |
-| base (base glaze), on top              | show English               | The recipe without colorants and additives. UI "on top of the base", "% of base". No source.                                                |
-| percent, parts (parts by weight)       | porsiyento; bahin          | Ways to give amounts; only the proportions matter. UI units "% of base", "parts", "grams". Native check.                                    |
-| scale (weighing)                       | timbangan                  | A weighing instrument. A different word from scaling a recipe. Native check.                                                                |
-| tare                                   | show English               | Setting the scale to zero. No source.                                                                                                       |
-| slurry                                 | show English               | **show English**. Glaze powder mixed with water. No source.                                                                                 |
-| slake                                  | show English               | Letting powder soak in water without stirring. Not quenching thirst. No source.                                                             |
-| sieve (UK also: lawn)                  | salaan                     | A mesh screen in a frame. Native check.                                                                                                     |
-| mesh                                   | mesh                       | The fineness of a sieve or powder. Mesh numbers are never translated.                                                                       |
-| specific gravity (SG)                  | show English               | **show English**. No Cebuano word for specific gravity read. Setting option "Specific gravity"; shown as "SG 1.45". Never density in kg/m³. |
-| pint weight                            | show English               | The ounces in an imperial pint of slurry. No source.                                                                                        |
-| degrees Baumé (°Bé), hydrometer        | show English               | A density scale; the float that reads it. No source.                                                                                        |
-| density (glaze density)                | show English               | How much powder is in the slurry, given as SG, Baumé or pint weight. No source.                                                             |
-| thixotropy (thixotropic, gelled)       | show English               | **show English**. Flowing when stirred, setting when still. No source.                                                                      |
-| flocculant (flocculate)                | show English               | **show English**. An additive that gels a slurry slightly. No source.                                                                       |
-| deflocculant                           | show English               | **show English**. An additive that thins a slurry. No source.                                                                               |
-| Epsom salts                            | Epsom salts                | Magnesium sulfate, the usual flocculant. No source.                                                                                         |
-| CMC gum (gum, binder, brushing medium) | CMC gum                    | Carboxymethyl cellulose. "CMC" is kept. No source.                                                                                          |
-| suspension, settle, hard-panning       | show English               | Particles held up in the water; sinking; a hard layer at the bottom. No source.                                                             |
-| dipping, pouring, brushing, spraying   | show English               | Ways to put glaze on. "dip time", "single dip", "double dip". No source.                                                                    |
-| coat (coating)                         | coat                       | A layer of glaze on the pot. Not a garment. Native check.                                                                                   |
-| wax resist                             | show English               | **show English**. Wax painted where glaze must not go. No source.                                                                           |
-| test tile                              | show English               | **show English**. A small piece of the clay you use. No source.                                                                             |
-| line blend                             | show English               | **show English**. A row of tests stepping one ingredient. No source.                                                                        |
-| triaxial blend                         | triaxial blend             | Tests mixing three ends, on a triangle. No source.                                                                                          |
-| lot number                             | lot number                 | A sack's batch code from the supplier. No source.                                                                                           |
-| technical data sheet (TDS)             | technical data sheet (TDS) | The supplier's sheet giving a material's chemical analysis. Not the safety data sheet. No source.                                           |
+| English                                | Cebuano                      | Notes                                                                                                                                       |
+| -------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| batch                                  | batch                        | An amount of glaze mixed at one time; also a supplier's production run. App labels: "Scale to a batch", "Batch weight". No source.          |
+| batch recipe                           | batch recipe                 | A glaze's raw materials by weight, usually adding up to 100. No source.                                                                     |
+| base (base glaze), on top              | show English                 | The recipe without colorants and additives. UI "on top of the base", "% of base". No source.                                                |
+| percent, parts (parts by weight)       | porsiyento; bahin            | Ways to give amounts; only the proportions matter. UI units "% of base", "parts", "grams". Native check.                                    |
+| scale (weighing)                       | timbangan                    | A weighing instrument. A different word from scaling a recipe. Native check.                                                                |
+| tare                                   | show English                 | Setting the scale to zero. No source.                                                                                                       |
+| slurry                                 | show English                 | **show English**. Glaze powder mixed with water. No source.                                                                                 |
+| slake                                  | show English                 | Letting powder soak in water without stirring. Not quenching thirst. No source.                                                             |
+| sieve (UK also: lawn)                  | salaan                       | A mesh screen in a frame. Native check.                                                                                                     |
+| mesh                                   | mesh                         | The fineness of a sieve or powder. Mesh numbers are never translated.                                                                       |
+| specific gravity (SG)                  | show English                 | **show English**. No Cebuano word for specific gravity read. Setting option "Specific gravity"; shown as "SG 1.45". Never density in kg/m³. |
+| pint weight                            | show English                 | The ounces in an imperial pint of slurry. No source.                                                                                        |
+| degrees Baumé (°Bé), hydrometer        | show English                 | A density scale; the float that reads it. No source.                                                                                        |
+| density (glaze density)                | show English                 | How much powder is in the slurry, given as SG, Baumé or pint weight. No source.                                                             |
+| thixotropy (thixotropic, gelled)       | show English                 | **show English**. Flowing when stirred, setting when still. No source.                                                                      |
+| flocculant (flocculate)                | show English                 | **show English**. An additive that gels a slurry slightly. No source.                                                                       |
+| deflocculant                           | show English                 | **show English**. An additive that thins a slurry. No source.                                                                               |
+| Epsom salts                            | Epsom salts                  | Magnesium sulfate, the usual flocculant. No source.                                                                                         |
+| CMC gum (gum, binder, brushing medium) | CMC gum                      | Carboxymethyl cellulose. "CMC" is kept. No source.                                                                                          |
+| suspension, settle, hard-panning       | show English                 | Particles held up in the water; sinking; a hard layer at the bottom. No source.                                                             |
+| dipping, pouring, brushing, spraying   | show English                 | Ways to put glaze on. "dip time", "single dip", "double dip". No source.                                                                    |
+| coat (coating)                         | coat                         | A layer of glaze on the pot. Not a garment. Native check.                                                                                   |
+| wax resist                             | show English                 | **show English**. Wax painted where glaze must not go. No source.                                                                           |
+| test tile                              | show English                 | **show English**. A small piece of the clay you use. No source.                                                                             |
+| plaque                                 | **show English**. No source. | Kept in English. No source.                                                                                                                 |
+| pat of clay                            | **show English**. No source. | Kept in English. No source.                                                                                                                 |
+| line blend                             | show English                 | **show English**. A row of tests stepping one ingredient. No source.                                                                        |
+| triaxial blend                         | triaxial blend               | Tests mixing three ends, on a triangle. No source.                                                                                          |
+| lot number                             | lot number                   | A sack's batch code from the supplier. No source.                                                                                           |
+| technical data sheet (TDS)             | technical data sheet (TDS)   | The supplier's sheet giving a material's chemical analysis. Not the safety data sheet. No source.                                           |
 
 ### 2.7 Health and safety
 
@@ -383,6 +388,7 @@ Cebuano has no grammatical gender and no case endings for nouns. "show English" 
 | blood lead test, blood lead reference value            | show English                                                           | A blood test for lead. No source.                                                                                                           |
 | lead-free (leadless)                                   | show English                                                           | Containing no lead. Not the same as food safe. No source.                                                                                   |
 | food safe (food-safe)                                  | show English                                                           | In law: releasing less lead and cadmium than the limits. No Philippine food-contact rule confirmed (`lib/regions/food.js`). No source.      |
+| food safety                                            | Kaluwasan sa pagkaon                                                   | No source. Native check.                                                                                                                    |
 | leach test (laboratory leach test, metal release test) | show English                                                           | A laboratory acid soak of the fired piece. Standard codes are kept. No source.                                                              |
 | liner glaze                                            | show English                                                           | **show English**. A stable glaze for surfaces that touch food. No source.                                                                   |
 | contact dermatitis, barrier cream                      | show English                                                           | Red, sore, cracked skin; a cream that is not a glove. No source.                                                                            |
@@ -433,6 +439,11 @@ Cebuano has no grammatical gender and no case endings for nouns. "show English" 
 | Translation notice (About this translation, Suggest a correction, Read the English)    | show English                                     | The note at the top of translated pages. Native check.                                                                      |
 | Trash                                                                                  | Trash                                            | A page for removed records, not built yet.                                                                                  |
 | Remove (Yes, remove), Delete my account                                                | Remove (Yes, remove); Delete my account          | Taking a record out; deleting the whole account. "This can't be undone." Native check.                                      |
+| Sources                                                                                | Mga tinubdan                                     | Heading. No source. Native check.                                                                                           |
+| permanent labels                                                                       | Permanenteng label                               | No source. Native check.                                                                                                    |
+| advice                                                                                 | tambag                                           | No source. Native check.                                                                                                    |
+| passkey                                                                                | **show English**. No source.                     | Kept in English. No source.                                                                                                 |
+| two-step sign-in                                                                       | **show English**. No source.                     | Kept in English. No source.                                                                                                 |
 
 ### 2.9 Where the potter works
 

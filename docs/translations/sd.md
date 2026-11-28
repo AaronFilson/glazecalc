@@ -190,6 +190,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | oxide                                        | آڪسائيڊ                             | No source.                                                                                                     |
 | R₂O and RO                                   | R₂O ۽ RO                            | Formula kept as written. No source.                                                                            |
 | alkali, alkaline                             | الڪلي؛ الڪلائن                      | No source. Native check.                                                                                       |
+| alkaline earths                              | الڪلائن ارٿ                         | No source. Native check.                                                                                       |
 | unity molecular formula (UMF)                | يونٽي مالیڪيولر فارمولا (UMF)       | **show English**. No source. Native check.                                                                     |
 | unity                                        | يونٽي                               | No source. Native check.                                                                                       |
 | limit formula (target formula)               | حد وارو فارمولا                     | **show English**. No source. A guide, not a rule. Native check.                                                |
@@ -212,6 +213,8 @@ Every row carries either a source short name or "No source", and every row a nat
 | boron blue                                   | بورون نيرو                          | No source. Native check.                                                                                       |
 | celadon                                      | سيلڊن (celadon)                     | No source. Native check.                                                                                       |
 | tenmoku (temmoku)                            | tenmoku                             | Kept as the English name. Native check.                                                                        |
+| Stull chart                                  | Stull چارٹ                          | No source. Native check.                                                                                       |
+| plum                                         | ڄامني                               | No source. Native check.                                                                                       |
 
 ### 2.2 Materials and oxides
 
@@ -221,16 +224,22 @@ Every row carries either a source short name or "No source", and every row a nat
 | alumina (Al₂O₃)                                   | ايلومينا                                    | No source. Native check.                                                                                                                                                   |
 | boron (B₂O₃)                                      | بورون                                       | No source. Native check.                                                                                                                                                   |
 | potash (K₂O)                                      | پوٽاش                                       | **show English**. No source. Show English. Native check.                                                                                                                   |
+| potassium                                         | پوٽاشيم                                     | No source. Native check.                                                                                                                                                   |
 | soda (Na₂O)                                       | سوڊا                                        | **show English**. No source. Show English. Native check.                                                                                                                   |
+| sodium                                            | سوڊيم                                       | No source. Native check.                                                                                                                                                   |
 | lithium (Li₂O)                                    | ليٿيم                                       | No source. Native check.                                                                                                                                                   |
+| lithium carbonate                                 | ليٿيم ڪاربونيٽ                              | No source. Native check.                                                                                                                                                   |
 | calcium, lime (CaO)                               | ڪيلشيم؛ چونو                                | No source. Native check.                                                                                                                                                   |
 | magnesium, magnesia (MgO)                         | ميگنيشيم؛ ميگنيشيا                          | No source. Native check.                                                                                                                                                   |
 | barium (BaO), barium carbonate                    | بيريم؛ بيريم ڪاربونيٽ                       | No source. Native check.                                                                                                                                                   |
 | strontium (SrO)                                   | اسٽرانشيم                                   | No source. Native check.                                                                                                                                                   |
+| strontium carbonate                               | اسٽرانشيم ڪاربونيٽ                          | No source. Native check.                                                                                                                                                   |
 | zinc (ZnO), zinc oxide                            | زنڪ؛ زنڪ آڪسائيڊ                            | No source. Native check.                                                                                                                                                   |
 | lead (PbO)                                        | سيسو                                        | No source. Show English. Native check.                                                                                                                                     |
 | iron (red iron oxide, black iron oxide)           | لوهه؛ ڳاڙهو لوهه آڪسائيڊ؛ ڪارو لوهه آڪسائيڊ | No source. Native check.                                                                                                                                                   |
 | titanium, titania (TiO₂)                          | ٽائيٽينيم؛ ٽائيتانيا                        | No source. Native check.                                                                                                                                                   |
+| tin oxide                                         | ٽن آڪسائيڊ                                  | No source. Native check.                                                                                                                                                   |
+| titanium dioxide                                  | ٽائيٽينيم ڊائي آڪسائيڊ                      | No source. Native check.                                                                                                                                                   |
 | raw materials (materials)                         | خام مواد                                    | No source. Native check.                                                                                                                                                   |
 | feldspar (spar)                                   | فيلڊ اسپار                                  | **show English**. No source. Show English. Native check.                                                                                                                   |
 | potash feldspar, soda feldspar                    | پوٽاش فيلڊ اسپار؛ سوڊا فيلڊ اسپار           | No source. Native check.                                                                                                                                                   |
@@ -259,6 +268,8 @@ Every row carries either a source short name or "No source", and every row a nat
 | refractory                                        | حرارت پروف                                  | No source. Native check.                                                                                                                                                   |
 | softening point, half-sphere point (fusion, flow) | نرم ٿيڻ جو نقطو؛ اڌ گول نقطو؛ وهڻ جو نقطو   | No source. Native check.                                                                                                                                                   |
 | substitute (stand-in, replacement)                | متبادل                                      | No source. Native check.                                                                                                                                                   |
+| sulfur                                            | سلفر                                        | No source. Native check.                                                                                                                                                   |
+| silicon carbide                                   | سليڪن ڪاربائيڊ                              | No source. Native check.                                                                                                                                                   |
 
 ### 2.3 Clay, ware and firing stages
 
@@ -359,6 +370,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | breaks (over edges)         | ڪنارن تي رنگ بدلجڻ  | No source. Native check.                   |
 | flashing (flash)            | فليشنگ              | No source. Native check.                   |
 | thermal shock               | حرارتي جھٽڪو        | No source. Native check.                   |
+| ice-water test              | برف-پاڻي وارو ٽيسٽ  | No source. Native check.                   |
 
 ### 2.6 Making and applying glaze
 
@@ -370,6 +382,9 @@ Every row carries either a source short name or "No source", and every row a nat
 | percent, parts (parts by weight)       | سيڪڙو؛ حصا              | No source. Native check.                                                |
 | scale (weighing)                       | ترازو                   | No source. Native check.                                                |
 | tare                                   | صفر ڪرڻ (tare)          | No source. Native check.                                                |
+| graduated cylinder                     | ماپيندڙ سلنڈر           | No source. Native check.                                                |
+| turntable                              | گھمندڙ ٽيبل             | No source. Native check.                                                |
+| lid                                    | ڍڪڻ                     | No source. Native check.                                                |
 | slurry                                 | سلري                    | **show English**. No source. Show English. Native check.                |
 | slake                                  | ڀيجڻ                    | No source. Native check.                                                |
 | sieve (UK also: lawn)                  | ڇاڻڻي                   | No source. Native check.                                                |
@@ -388,6 +403,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | coat (coating)                         | تھ                      | No source. Native check.                                                |
 | wax resist                             | موم جي مزاحمت           | **show English**. No source. Native check.                              |
 | test tile                              | ٽيسٽ ٽائل               | **show English**. No source. Native check.                              |
+| felt pen                               | فيلٽ پين                | No source. Native check.                                                |
 | line blend                             | لائن بليند              | **show English**. No source. Native check.                              |
 | triaxial blend                         | ٽرائيڪسيل بليند         | No source. Native check.                                                |
 | lot number                             | لاٽ نمبر                | No source. Native check.                                                |
@@ -400,6 +416,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | dust                                                   | ڌوڙ                                           | No Sindh source. Native check.                                                  |
 | respirable crystalline silica (RCS)                    | سانس ۾ وڃڻ وارو ڪرسٽلائن سليڪا                | **show English**. No source. Native check.                                      |
 | crystalline silica, amorphous silica, cristobalite     | ڪرسٽلائن سليڪا؛ اڻ ڪرسٽلائن سليڪا؛ ڪرسٽوبلائٽ | No source. Native check.                                                        |
+| tridymite                                              | ٽرائڊائمائٽ                                   | No source. Native check.                                                        |
 | silicosis, COPD                                        | سليڪوسس؛ COPD                                 | No source. Native check.                                                        |
 | exposure limit, action level                           | نمائش جي حد؛ ايڪشن ليول                       | Sindh OSH Act 2017: no silica limit found. No source. Native check.             |
 | respirator                                             | تنفس جو ماسڪ                                  | Not وينٽيليٽر (ventilator). No source. Native check.                            |
@@ -416,9 +433,12 @@ Every row carries either a source short name or "No source", and every row a nat
 | metal fume fever, manganism                            | ڌاتو جي بخارات جو بخار؛ منگنيزم               | No source. Native check.                                                        |
 | safety data sheet (SDS; older: MSDS)                   | حفاظتي ڊيٽا شيٽ (SDS)                         | No source. Native check.                                                        |
 | GHS, pictogram, signal word, hazard statement          | GHS؛ تصويري نشان؛ اشاري لفظ؛ خطري جو بيان     | No source. Native check.                                                        |
+| danger                                                 | خطرو                                          | No source. Native check.                                                        |
+| warning, as a signal word                              | خبرداري                                       | No source. Native check.                                                        |
 | Not classified                                         | درجه بندي نه ٿيل                              | No source. Native check.                                                        |
 | IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC گروپ 1، 2A، 2B، 3                        | Group numbers kept. No source. Native check.                                    |
 | toxic, harmful                                         | زهريلو؛ نقصانڪار                              | No source. Native check.                                                        |
+| caustic                                                | ڪاسٽڪ                                         | No source. Native check.                                                        |
 | soluble, insoluble, slightly soluble                   | حل ٿيندڙ؛ اڻ حل؛ ٿورو حل ٿيندڙ                | No source. Native check.                                                        |
 | swallow (ingestion), breathe in (inhalation)           | نگلڻ؛ ساهه ۾ کڻڻ                              | No source. Native check.                                                        |
 | acute, chronic                                         | تيز؛ دائمي                                    | No source. Native check.                                                        |
@@ -430,6 +450,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | liner glaze                                            | لائنر گلیز                                    | **show English**. No source. Native check.                                      |
 | contact dermatitis, barrier cream                      | جلد جي سوزش؛ حفاظتي ڪريم                      | No source. Native check.                                                        |
 | infrared (IR), IR-rated welding glasses, shade 3       | انفراريڊ؛ IR عينڪ؛ شيڊ 3                      | No source. Native check.                                                        |
+| cataract                                               | موتيا                                         | No source. Native check.                                                        |
 | combustible, clearance, dedicated circuit              | ٻرندڙ؛ فاصلو؛ الڳ سرڪٽ                        | No source. Native check.                                                        |
 
 ### 2.8 The app's own words
@@ -468,19 +489,24 @@ Every row carries either a source short name or "No source", and every row a nat
 
 ### 2.9 Settings, regions and the account
 
-| English                                                                             | Sindhi                              | Notes         |
-| ----------------------------------------------------------------------------------- | ----------------------------------- | ------------- |
-| Sold in, Where you work                                                             | وڪرو ٿئي ٿو؛ توهان ڪٿي ڪم ڪندا آهيو | Native check. |
-| Typing amounts                                                                      | مقدار لکڻ                           | Native check. |
-| Firing (To Orton cones, By temperature, as a kiln controller's program)             | پچاءُ                               | Native check. |
-| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                        | گلیز گھنائي                         | Native check. |
-| Light or dark, Colors                                                               | روشن يا اونڌو؛ رنگ                  | Native check. |
-| Batch weights (Grams, Pounds and ounces), Grams on printed batches                  | بيچ جا وزن؛ ڇاپيل بيچ ۾ گرام        | Native check. |
-| Lead (Off, On, Turn lead on, Keep it off)                                           | سيسو                                | Native check. |
-| English terms (Show the English after key terms)                                    | انگريزي اصطلاح                      | Native check. |
-| Translation notice (About this translation, Suggest a correction, Read the English) | ترجمي جو نوٽيس                      | Native check. |
-| Trash                                                                               | ڪچرو                                | Native check. |
-| Remove (Yes, remove), Delete my account                                             | هٽايو؛ منهنجو اڪائونٽ ختم ڪريو      | Native check. |
+| English                                                                             | Sindhi                              | Notes                    |
+| ----------------------------------------------------------------------------------- | ----------------------------------- | ------------------------ |
+| Sold in, Where you work                                                             | وڪرو ٿئي ٿو؛ توهان ڪٿي ڪم ڪندا آهيو | Native check.            |
+| Typing amounts                                                                      | مقدار لکڻ                           | Native check.            |
+| Firing (To Orton cones, By temperature, as a kiln controller's program)             | پچاءُ                               | Native check.            |
+| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                        | گلیز گھنائي                         | Native check.            |
+| Light or dark, Colors                                                               | روشن يا اونڌو؛ رنگ                  | Native check.            |
+| Batch weights (Grams, Pounds and ounces), Grams on printed batches                  | بيچ جا وزن؛ ڇاپيل بيچ ۾ گرام        | Native check.            |
+| Lead (Off, On, Turn lead on, Keep it off)                                           | سيسو                                | Native check.            |
+| English terms (Show the English after key terms)                                    | انگريزي اصطلاح                      | Native check.            |
+| Translation notice (About this translation, Suggest a correction, Read the English) | ترجمي جو نوٽيس                      | Native check.            |
+| Trash                                                                               | ڪچرو                                | Native check.            |
+| Remove (Yes, remove), Delete my account                                             | هٽايو؛ منهنجو اڪائونٽ ختم ڪريو      | Native check.            |
+| access token                                                                        | رسائي ٽوڪن                          | No source. Native check. |
+| passkey                                                                             | پاس ڪي                              | No source. Native check. |
+| two-step sign-in                                                                    | ٻه-قدمي سائن ان                     | No source. Native check. |
+| recovery code                                                                       | بحالي ڪوڊ                           | No source. Native check. |
+| account                                                                             | اڪائونٽ                             | No source. Native check. |
 
 ## 3. Never translated
 
