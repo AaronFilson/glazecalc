@@ -134,7 +134,7 @@ The imperative singular for steps, the impersonal or zero person for explanation
 ### The app's feature names
 
 Written exactly as on the button or tab, first letter capital, without quotation marks. The app's words for Compare,
-Settings and the rest are in section 8. **NC** on all.
+Settings and the rest are in section 2.9. **NC** on all.
 
 ### EU law
 
@@ -192,6 +192,7 @@ note says "No source; English kept". Most rows are that.
 | mole                                         | mole                                         | No source; English kept.                                                                  |
 | molecular weight                             | molecular weight                             | No source; English kept.                                                                  |
 | equivalent weight, fired weight              | equivalent weight, fired weight              | No source; English kept.                                                                  |
+| equivalents                                  | ibisimbura                                   | No source; translator’s choice. NC.                                                       |
 | melt (noun)                                  | melt (noun)                                  | No source; English kept.                                                                  |
 | thermal expansion (expansion)                | thermal expansion (expansion)                | No source; English kept. Show English.                                                    |
 | stiff, fluid, runny (viscosity)              | stiff, fluid, runny (viscosity)              | No source; English kept.                                                                  |
@@ -223,6 +224,7 @@ note says "No source; English kept". Most rows are that.
 | iron (red iron oxide, black iron oxide)           | iron (red iron oxide, black iron oxide)           | No source; English kept.                            |
 | titanium, titania (TiO₂)                          | titanium, titania (TiO₂)                          | No source; English kept.                            |
 | raw materials (materials)                         | ibikoresho fatizo (raw materials)                 | No source; best term. NC.                           |
+| glaze materials                                   | ibikoresho fatizo by’ikoti                        | No source; translator’s choice. NC.                 |
 | feldspar (spar)                                   | feldspar (spar)                                   | No source; English kept. Show English.              |
 | potash feldspar, soda feldspar                    | potash feldspar, soda feldspar                    | No source; English kept.                            |
 | nepheline syenite                                 | nepheline syenite                                 | No source; English kept. Show English.              |
@@ -285,7 +287,7 @@ note says "No source; English kept". Most rows are that.
 | ------------------------------------ | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
 | electric kiln, gas kiln, manual kiln | itanura ry’amashanyarazi (electric kiln), itanura rya gaze (gas kiln), itanura y’intoki (manual kiln) | No source; itanura is a furnace or oven, kiln sense not confirmed. Kitchen oven is a different word. NC. |
 | firing, fire (verb), load            | gutwika (firing; to fire); umutwaro (load)                                                            | No source; NC.                                                                                           |
-| kiln shelf (shelf)                   | ikibaho cy’itanura (kiln shelf)                                                                       | No source. "Shelf" for materials on hand is a different word (section 8). NC.                            |
+| kiln shelf (shelf)                   | ikibaho cy’itanura (kiln shelf)                                                                       | No source. "Shelf" for materials on hand is a different word (section 2.9). NC.                          |
 | element                              | element                                                                                               | No source; English kept.                                                                                 |
 
 ### 2.5 Cones and firing
@@ -430,48 +432,62 @@ note says "No source; English kept". Most rows are that.
 
 ### 2.9 The app’s own words
 
-| English                                                                                | Kinyarwanda                                                                            | Notes                                     |
-| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------- |
-| recipe (Recipes)                                                                       | resiperi (recipe)                                                                      | No source; best term. NC.                 |
-| studio notebook (notebook)                                                             | studio notebook (notebook)                                                             | No source; English kept.                  |
-| material (Materials)                                                                   | material (Materials)                                                                   | No source; English kept.                  |
-| My materials                                                                           | My materials                                                                           | No source; English kept.                  |
-| Standard (standard materials)                                                          | Standard (standard materials)                                                          | No source; English kept.                  |
-| library                                                                                | library                                                                                | No source; English kept.                  |
-| additive (Additives)                                                                   | additive (Additives)                                                                   | No source; English kept.                  |
-| amount (Amount)                                                                        | amount (Amount)                                                                        | No source; English kept.                  |
-| Share                                                                                  | Share                                                                                  | No source; English kept.                  |
-| To percent, To parts, Scale to a batch, Scale                                          | To percent, To parts, Scale to a batch, Scale                                          | No source; English kept.                  |
-| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | No source; English kept.                  |
-| Unity formula (Unity)                                                                  | Unity formula (Unity)                                                                  | No source; English kept.                  |
-| Wildcards                                                                              | Wildcards                                                                              | No source; English kept.                  |
-| Compare                                                                                | Gereranya                                                                              | No source. NC.                            |
-| Save, Save and add next recipe, Save as a copy, Print                                  | Bika; Bika ukongereho resiperi ikurikira; Bika nk’indi kopi; Capa                      | Buttons in the imperative. No source. NC. |
-| swap (Try modern materials and compare, Undo the swap)                                 | swap (Try modern materials and compare, Undo the swap)                                 | No source; English kept.                  |
-| like for like, gram for gram, one for one, pound for pound                             | like for like, gram for gram, one for one, pound for pound                             | No source; English kept.                  |
-| Suggest amounts and compare                                                            | Suggest amounts and compare                                                            | No source; English kept.                  |
-| Replace lead (Replace lead and compare)                                                | Replace lead (Replace lead and compare)                                                | No source; English kept.                  |
-| Match with what I have (Match and compare)                                             | Match with what I have (Match and compare)                                             | No source; English kept.                  |
-| materials on hand (the shelf)                                                          | materials on hand (the shelf)                                                          | No source; English kept.                  |
-| Materials to try, Must use                                                             | Materials to try, Must use                                                             | No source; English kept.                  |
-| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | No source; English kept.                  |
-| Discontinued, Hard to get, Historical                                                  | Discontinued, Hard to get, Historical                                                  | No source; English kept.                  |
-| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | Use instead, Similar, Replaces, Also called, Made by, Hazards                          | No source; English kept.                  |
-| Kind (All kinds)                                                                       | Kind (All kinds)                                                                       | No source; English kept.                  |
-| Sold in, Where you work                                                                | Sold in, Where you work                                                                | No source; English kept.                  |
-| Firing logs (firing record)                                                            | Firing logs (firing record)                                                            | No source; English kept.                  |
-| field, row                                                                             | field, row                                                                             | No source; English kept.                  |
-| trial (Your trial, Try it now, Discard trial)                                          | trial (Your trial, Try it now, Discard trial)                                          | No source; English kept.                  |
-| Typing amounts                                                                         | Typing amounts                                                                         | No source; English kept.                  |
-| Firing (To Orton cones, By temperature, as a kiln controller's program)                | Firing (To Orton cones, By temperature, as a kiln controller's program)                | No source; English kept.                  |
-| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | No source; English kept.                  |
-| Light or dark, Colors                                                                  | Light or dark, Colors                                                                  | No source; English kept.                  |
-| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | No source; English kept.                  |
-| Lead (Off, On, Turn lead on, Keep it off)                                              | Lead (Off, On, Turn lead on, Keep it off)                                              | No source; English kept.                  |
-| English terms (Show the English after key terms)                                       | English terms (Show the English after key terms)                                       | No source; English kept.                  |
-| Translation notice (About this translation, Suggest a correction, Read the English)    | Translation notice (About this translation, Suggest a correction, Read the English)    | No source; English kept.                  |
-| Trash                                                                                  | Trash                                                                                  | No source; English kept.                  |
-| Remove (Yes, remove), Delete my account                                                | Kuraho (Yego, kuraho); Siba konti yanjye                                               | Buttons. No source. NC.                   |
+| English                                                                                | Kinyarwanda                                                                            | Notes                                       |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------- |
+| recipe (Recipes)                                                                       | resiperi (recipe)                                                                      | No source; best term. NC.                   |
+| studio notebook (notebook)                                                             | studio notebook (notebook)                                                             | No source; English kept.                    |
+| material (Materials)                                                                   | material (Materials)                                                                   | No source; English kept.                    |
+| My materials                                                                           | My materials                                                                           | No source; English kept.                    |
+| Standard (standard materials)                                                          | Standard (standard materials)                                                          | No source; English kept.                    |
+| library                                                                                | library                                                                                | No source; English kept.                    |
+| additive (Additives)                                                                   | additive (Additives)                                                                   | No source; English kept.                    |
+| amount (Amount)                                                                        | amount (Amount)                                                                        | No source; English kept.                    |
+| Share                                                                                  | Share                                                                                  | No source; English kept.                    |
+| To percent, To parts, Scale to a batch, Scale                                          | To percent, To parts, Scale to a batch, Scale                                          | No source; English kept.                    |
+| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | No source; English kept.                    |
+| Unity formula (Unity)                                                                  | Unity formula (Unity)                                                                  | No source; English kept.                    |
+| Wildcards                                                                              | Wildcards                                                                              | No source; English kept.                    |
+| Compare                                                                                | Gereranya                                                                              | No source. NC.                              |
+| Save, Save and add next recipe, Save as a copy, Print                                  | Bika; Bika ukongereho resiperi ikurikira; Bika nk’indi kopi; Capa                      | Buttons in the imperative. No source. NC.   |
+| swap (Try modern materials and compare, Undo the swap)                                 | swap (Try modern materials and compare, Undo the swap)                                 | No source; English kept.                    |
+| like for like, gram for gram, one for one, pound for pound                             | like for like, gram for gram, one for one, pound for pound                             | No source; English kept.                    |
+| Suggest amounts and compare                                                            | Suggest amounts and compare                                                            | No source; English kept.                    |
+| Replace lead (Replace lead and compare)                                                | Replace lead (Replace lead and compare)                                                | No source; English kept.                    |
+| Match with what I have (Match and compare)                                             | Match with what I have (Match and compare)                                             | No source; English kept.                    |
+| materials on hand (the shelf)                                                          | materials on hand (the shelf)                                                          | No source; English kept.                    |
+| Materials to try, Must use                                                             | Materials to try, Must use                                                             | No source; English kept.                    |
+| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | No source; English kept.                    |
+| Discontinued, Hard to get, Historical                                                  | Discontinued, Hard to get, Historical                                                  | No source; English kept.                    |
+| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | Use instead, Similar, Replaces, Also called, Made by, Hazards                          | No source; English kept.                    |
+| Kind (All kinds)                                                                       | Kind (All kinds)                                                                       | No source; English kept.                    |
+| Sold in, Where you work                                                                | Sold in, Where you work                                                                | No source; English kept.                    |
+| Firing logs (firing record)                                                            | Firing logs (firing record)                                                            | No source; English kept.                    |
+| field, row                                                                             | field, row                                                                             | No source; English kept.                    |
+| trial (Your trial, Try it now, Discard trial)                                          | trial (Your trial, Try it now, Discard trial)                                          | No source; English kept.                    |
+| Typing amounts                                                                         | Typing amounts                                                                         | No source; English kept.                    |
+| Firing (To Orton cones, By temperature, as a kiln controller's program)                | Firing (To Orton cones, By temperature, as a kiln controller's program)                | No source; English kept.                    |
+| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | No source; English kept.                    |
+| Light or dark, Colors                                                                  | Light or dark, Colors                                                                  | No source; English kept.                    |
+| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | No source; English kept.                    |
+| Lead (Off, On, Turn lead on, Keep it off)                                              | Lead (Off, On, Turn lead on, Keep it off)                                              | No source; English kept.                    |
+| English terms (Show the English after key terms)                                       | English terms (Show the English after key terms)                                       | No source; English kept.                    |
+| Translation notice (About this translation, Suggest a correction, Read the English)    | Translation notice (About this translation, Suggest a correction, Read the English)    | No source; English kept.                    |
+| Trash                                                                                  | Trash                                                                                  | No source; English kept.                    |
+| Remove (Yes, remove), Delete my account                                                | Kuraho (Yego, kuraho); Siba konti yanjye                                               | Buttons. No source. NC.                     |
+| Settings                                                                               | Igenamiterere                                                                          | App word for the settings page and tab. NC. |
+| account                                                                                | konti                                                                                  | No source; translator’s choice. NC.         |
+| notes                                                                                  | ibyanditswe                                                                            | No source; translator’s choice. NC.         |
+| studio                                                                                 | icyumba cy’ububumbyi                                                                   | No source; translator’s choice. NC.         |
+| access token                                                                           | tokeni y’uburenganzira                                                                 | No source; translator’s choice. NC.         |
+| Sign in                                                                                | Injira                                                                                 | Button. No source. NC.                      |
+| Sign out                                                                               | Sohoka                                                                                 | Button. No source. NC.                      |
+| Create account                                                                         | Fungura konti                                                                          | Button. No source. NC.                      |
+| Cancel                                                                                 | Hagarika                                                                               | Button. No source. NC.                      |
+| Delete                                                                                 | Siba                                                                                   | Button. No source. NC.                      |
+| title                                                                                  | Umutwe                                                                                 | Headings and page titles. No source. NC.    |
+| total                                                                                  | Igiteranyo                                                                             | No source; translator’s choice. NC.         |
+| version                                                                                | verisiyo                                                                               | No source; translator’s choice. NC.         |
+| add materials                                                                          | Ongeramo materials                                                                     | Button. No source. NC.                      |
 
 ## 3. Never translated
 

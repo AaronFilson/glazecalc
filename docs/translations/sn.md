@@ -514,6 +514,10 @@ and 114 appear only in a note in `lib/regions/safety.js`, not as lines, so they 
 | trial (Your trial, Try it now, Discard trial)                                          | trial (Kuedza kwako; Edza zvino; Bvisa kuedza)                                         | Fourteen days without an account. The app never says "guest". Native check. |
 | English terms (Show the English after key terms)                                       | English terms (Ratidza chirungu mushure memazwi)                                       | Native check.                                                               |
 | Translation notice (About this translation, Suggest a correction, Read the English)    | Translation notice: "Peji iri rakashandurwa neAI kubva muChirungu."                    | Native check.                                                               |
+| total                                                                                  | Yose                                                                                   | No source; translator’s choice. Native check.                               |
+| price or cost                                                                          | mutengo                                                                                | No source; translator’s choice. Native check.                               |
+| filter (as a verb)                                                                     | sefa                                                                                   | No source; translator’s choice. Native check.                               |
+| change                                                                                 | shanduko                                                                               | No source; translator’s choice. Native check.                               |
 
 ### 2.9 Settings and where the potter works
 
@@ -526,6 +530,8 @@ and 114 appear only in a note in `lib/regions/safety.js`, not as lines, so they 
 | Batch weights (Grams, Pounds and ounces), Grams on printed batches      | Batch weights (Grams; Pounds and ounces); Grams on printed batches      | Native check.                                                                          |
 | Lead (Off, On, Turn lead on, Keep it off)                               | Lead (Off; On; Turn lead on; Keep it off)                               | Native check.                                                                          |
 | Light or dark, Colors                                                   | Light or dark; Colors                                                   | Theme setting; button colours named for glazes.                                        |
+| device                                                                  | chishandiso                                                             | No source; translator’s choice. Native check.                                          |
+| offline                                                                 | pasina internet                                                         | No source; translator’s choice. Native check.                                          |
 
 ## 3. Never translated
 
