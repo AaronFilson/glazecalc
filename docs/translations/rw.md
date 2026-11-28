@@ -74,7 +74,7 @@ English Title Case. Trade names and placeholders keep their form. **NC**.
 
 ### Numbers and units
 
-- Write every figure as the English writes it: 1.5 stays 1.5, 1,000 stays 1,000, 15% stays 15%, 1222 °C stays 1222 °C
+- Figures keep their value and are written the Kinyarwanda way (CLDR): the decimal mark is a comma, so 1.5 is 1,5 and 0.176 is 0,176; a thousand is 1800 with no separator (1.800 with a dot is also CLDR's form); 15% stays 15%, 1222 °C stays 1222 °C. The numbers check reads these as the English's figures.
   (four-digit temperatures ungrouped). The numbers check keeps every figure, and the app's own formatter prints
   decimals and grouping in the reader's style. **NC** (Kinyarwanda's CLDR decimal mark is a comma; the check takes the
   figure as the English writes it).
@@ -91,10 +91,10 @@ English Title Case. Trade names and placeholders keep their form. **NC**.
 CLDR gives Kinyarwanda two categories (checked with Node: `new Intl.PluralRules('rw').resolvedOptions().pluralCategories`
 prints `[ 'one', 'other' ]`; `one` is 1 only, `other` is 0 and 2 and up).
 
-| Category | Numbers                | Example                          |
-| -------- | ---------------------- | -------------------------------- |
-| `one`    | 1                      | 1 ikintu cy’ibumba (1 clay item) |
-| `other`  | 0, 2–20, 1.5, 1,000, … | 2 ibintu, 0 ibintu               |
+| Category | Numbers               | Example                          |
+| -------- | --------------------- | -------------------------------- |
+| `one`    | 1                     | 1 ikintu cy’ibumba (1 clay item) |
+| `other`  | 0, 2–20, 1,5, 1800, … | 2 ibintu, 0 ibintu               |
 
 Write both forms in full. The noun takes its class prefix in each; the prefix changes between singular and plural by
 class (ikintu / ibintu, ibumba / amabumba). The `=0` form is not needed. **NC**: every plural example.
