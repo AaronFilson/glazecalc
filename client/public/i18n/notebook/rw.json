@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Studio notebook yawe",
+    "signedInAs": "Winjiye nka {email}.",
+    "trying": "Urageragereza Glazecalc nka {name}. Tangira na resiperi.",
+    "welcomeBack": "Komeza aho wari ugeze.",
+    "welcome": {
+      "heading": "Murakaza neza kuri Glazecalc",
+      "text": "Notebook yawe yiteguye. Intambwe nziza ya mbere: andika ikoti usanzwe uvanga, ibikoresho byaryo n’ingano zaryo, maze urebe unity formula yaryo.",
+      "firstRecipe": "Tangira resiperi yawe ya mbere",
+      "confirmHeading": "Emeza email yawe",
+      "confirm": "Emeza email yawe: twohereje ihuza kuri {email}. Kwinjira mu ntambwe ebyiri biyikeneye. <account>Urupapuro rwa konti yawe</account> rushobora kuyohereza indi nshuro.",
+      "confirmText": "Twohereje ihuza kuri {email}. Rifungure wemeze ko iyo aderesi ari iyawe: kwinjira mu ntambwe ebyiri birayikeneye. <account>Urupapuro rwa konti yawe</account> rushobora kuyohereza indi nshuro."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Resiperi",
+        "text": "Kora ikoti uvanga ibikoresho n’ingano, urebe unity formula yaryo, maze uribike."
+      },
+      "import": {
+        "title": "Shyiramo resiperi",
+        "text": "Shyiramo resiperi ziturutse ku rubuga, ku spreadsheet cyangwa mu byanditswe, urebe ibyasomwe, maze uzibike."
+      },
+      "blends": {
+        "title": "Blends ya test tiles",
+        "text": "Vanga resiperi ebyiri, eshatu cyangwa enye zawe mu test tiles zifite nimero, hamwe n’ibyo gupima kuri buri imwe."
+      },
+      "material": {
+        "title": "Materials",
+        "text": "Ongeramo ibikoresho fatizo byawe, uhereye ku formula y’imiti cyangwa ku isesengura ry’umucuruzi."
+      },
+      "additive": {
+        "title": "Additives na colorants",
+        "text": "Bika colorants na opacifiers ushyiramo hejuru y’ikoti shingiro."
+      },
+      "firing": {
+        "title": "Firing logs",
+        "text": "Andika ibihe, ubushyuhe na cones kuri buri gutwika."
+      },
+      "notes": {
+        "title": "Ibyanditswe",
+        "text": "Bika ibisubizo by’ibizamini n’ibindi byose bikwiye kwibukwa."
+      },
+      "advice": {
+        "title": "Inama ku makoti",
+        "text": "Inama ku kuvanga, gushyira ikoti no gutwika, n’inama zawe bwite."
+      },
+      "guides": {
+        "title": "Ubuyobozi",
+        "text": "Uhereye ku cyo ikoti ari cyo kugeza ku kuritwika, no kurinda buri wese umutekano mu nzira."
+      },
+      "trash": {
+        "title": "Trash",
+        "text": "Subiza ibyo wakuyeho mu minsi 30 ishize."
+      },
+      "account": {
+        "title": "Konti n’igenamiterere",
+        "text": "Igenamiterere, ijambo ryawe ry’ibanga, kwinjira mu ntambwe ebyiri, n’ukuramo ibyose ubika hano."
+      }
+    },
+    "newHere": "Ni ubwa mbere ukoresha unity formula? <advice>Urupapuro rw’inama</advice> rusobanura ibanze, naho <about>urupapuro rw’ibyerekeye</about> ruvuga uko Glazecalc ikora."
+  },
+  "firing": {
+    "title": "Firing logs",
+    "lead": "Andika buri gutwika: ibihe, ubushyuhe, cones n’inyandiko z’itanura.",
+    "newHeading": "Gutwika gushya",
+    "titleLabel": "Umutwe",
+    "kiln": "Itanura",
+    "date": "Itariki",
+    "notes": "Ibyanditswe",
+    "fieldSelect": "Ibice byo kwandika",
+    "addField": "Ongeramo igice",
+    "included": "Ibice biri muri iyi nyandiko",
+    "moveLeft": "Mura igice ibumoso",
+    "moveRight": "Mura igice iburyo",
+    "removeField": "Kuraho igice",
+    "addRow": "Ongeramo umurongo ku mbonerahamwe y’itwikwa",
+    "addRowWhy": "Banza wongereho igice.",
+    "recordHeading": "Andika itwikwa",
+    "rowActions": "Ibikorwa by’umurongo",
+    "cell": "{field} umurongo {row}",
+    "removeRow": "Kuraho umurongo",
+    "save": "Bika",
+    "storedHeading": "Amatwikwa nabitse",
+    "noneSaved": "Nta na kimwe kirahari. Amatwikwa abitswe agaragara hano.",
+    "storedIn": "Yatwikiwe mu itanura {kiln} ku {date}.",
+    "storedOn": "Yatwikiwe ku {date}.",
+    "storedNotes": "Ibyanditswe: {notes}",
+    "titleMissing": "Ha iri twikwa umutwe.",
+    "fieldsMissing": "Ongeramo nibura igice kimwe cyo kwandika, nka {example}.",
+    "chooseField": "Hitamo igice cyo kongeramo, hanyuma ukande Ongeramo igice.",
+    "fetchFailed": "Habaye ikosa mu gufata amakuru y’inyandiko z’itwikwa.",
+    "saved": "Byagenze neza: inyandiko y’itwikwa yoherejwe kuri seriveri.",
+    "saveFailed": "Ikosa: gusaba seriveri ntibyagenze.",
+    "recipesHeading": "Resiperi zatwitswe muri yo",
+    "noRecipes": "Nta resiperi zihuzwa zirahari.",
+    "recipesFailed": "Resiperi zawe ntizashoboye gufatwa, bityo nta na imwe ishobora guhuzwa ubu.",
+    "pickRecipe": "Resiperi yatwitswe muri yo",
+    "linkRecipe": "Huza resiperi",
+    "unlink": "Tandukanya",
+    "unlinkRecipe": "Tandukanya {title}",
+    "linkFailed": "Ihuza ntiribashije kubikwa."
+  },
+  "notes": {
+    "title": "Ibyanditswe",
+    "lead": "Ikindi cyose gikwiye kwibukwa ku makoti yawe.",
+    "newHeading": "Icyanditswe gishya",
+    "titleLabel": "Umutwe",
+    "content": "Icyanditswe",
+    "save": "Bika",
+    "mineHeading": "Ibyanditswe nabitse",
+    "noneSaved": "Nta na kimwe kirahari. Ibyanditswe bibitswe bigaragara hano.",
+    "titleMissing": "Ha icyanditswe umutwe.",
+    "contentMissing": "Andika icyanditswe.",
+    "untitled": "Icyanditswe kitagira umutwe",
+    "fetchFailed": "Habaye ikosa mu gufata amakuru y’ibyanditswe.",
+    "saved": "Byagenze neza: icyanditswe cyongewe kuri seriveri.",
+    "saveFailed": "Ikosa: gusaba seriveri ntibyagenze."
+  },
+  "trash": {
+    "title": "Trash",
+    "lead": "Ibyo ukuraho (resiperi, materials, additives, ibyanditswe, inyandiko z’itwikwa n’inama) bigumira hano iminsi 30. Bisubize, cyangwa ubisibe burundu.",
+    "listHeading": "Muri Trash",
+    "none": "Trash ntirimo ikintu na kimwe.",
+    "untitled": "Nta mutwe",
+    "kinds": {
+      "recipes": "Resiperi",
+      "materials": "Material",
+      "additives": "Additive",
+      "notes": "Icyanditswe",
+      "firing": "Inyandiko y’itwikwa",
+      "advice": "Inama",
+      "other": "Inyandiko"
+    },
+    "removedOn": "Yakuweho ku {date}",
+    "goesOn": "Yasibwe burundu ku {date}",
+    "byApp": "Yakuweho na porogaramu ihuje",
+    "putBack": "Subiza",
+    "putBackName": "Subiza {name}",
+    "restored": "“{name}” yashyizwe aho yari iri.",
+    "restoredAlready": "“{name}” yari yasubijwe aho yari iri.",
+    "restoreFailed": "“{name}” ntiyashoboye gusubizwa. Ongera ugerageze.",
+    "deleted": "“{name}” yasibwe burundu.",
+    "empty": "Siba ibiri muri Trash",
+    "emptyQuestion": "Gusiba burundu {count, plural, one {inyandiko # iri muri Trash} other {inyandiko # zose ziri muri Trash}}? Ibi ntibishobora gusubirwamo.",
+    "emptyYes": "Yego, siba byose",
+    "emptying": "Biri gusibwa...",
+    "emptied": "Trash ntirimo ikintu na kimwe.",
+    "emptyFailed": "Trash ntiyashoboye gusibwa. Ongera ugerageze.",
+    "fetchFailed": "Trash ntiyashoboye gupakirwa. Ongera ugerageze."
+  }
+}

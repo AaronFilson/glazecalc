@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Injira",
+    "keepHeading": "Bika akazi kawe",
+    "signUpHeading": "Fungura konti yawe",
+    "signInLead": "Murakaza neza mu gitabo cyawe cy’ikoti y’ibirahure.",
+    "keepLead": "Bika byose wakoze nka {name}: ongeraho imeri yawe n’ijambobanga. Biguma ari ubuntu.",
+    "signUpLead": "Ubuntu. Resiperi zawe, materials n’inyandiko zibikwa ku buryo ari ibanga ry’konti yawe gusa.",
+    "trialNote": "Usanzwe ufite konti? Kwinjira bizanazana ibyo wakoze nka {name}. Uri mushya hano? <signup>Fungura konti</signup> kugira ngo ubibike aho.",
+    "email": "Imeri",
+    "password": "Ijambobanga",
+    "passwordHint": "Nibura inyuguti 8.",
+    "confirmation": "Emeza ijambobanga",
+    "keepSignedIn": "Komeza unyinjire kuri iki gikoresho",
+    "passwordMissing": "Andika ijambobanga ryawe.",
+    "createAccount": "Fungura konti",
+    "signIn": "Injira",
+    "haveAccount": "Usanzwe ufite konti? <signin>Injira</signin>",
+    "privacy": "Imeri yawe n’ibyo ubika bikoreshwa gusa mu gukora konti yawe, kandi bibikwa na Amazon Web Services muri Leta zunze Ubumwe z’Amerika. <privacy>Uko Glazecalc ikoresha amakuru yawe</privacy>",
+    "terms": "Ufunguye konti, uba wemeye <terms>Amabwiriza yo gukoresha</terms>.",
+    "dataNotice": "Glazecalc ni umushinga wubusa kandi ufunguye, kandi konti zibikwa ku mbuga muri Leta zunze Ubumwe z’Amerika. Ushobora gusoma ubuyobozi no kugerageza calculator udafite konti, cyangwa ugakora kopi yawe bwite. Kuba wafungura konti hano ni icyemezo cyawe bwite, kandi umushinga nta nshingano ubifitemo. <where>Aho konti yawe ibikwa, n’amahitamo yawe</where>",
+    "forgot": "Wibagiwe ijambobanga? Risubiremo",
+    "newHere": "Uri mushya hano? <signup>Fungura konti yubusa</signup>",
+    "signUpFailed": "Ikosa: konti ntiyashoboye gufungurwa.",
+    "signInFailed": "Ikosa: ntiyashoboye kwinjira.",
+    "or": "cyangwa",
+    "passkeySignIn": "Injira ukoresheje passkey",
+    "passkeyHint": "Passkey ikoresha igikumwe cyawe, isura yawe cyangwa lock y’ecran aho kuba ijambobanga. Yongereho ku rupapuro rwa konti yawe."
+  },
+  "secondStep": {
+    "heading": "Kwinjira mu ntambwe ebyiri",
+    "signingInAs": "Ijambobanga ryawe ni ryo. Hasigaye intambwe imwe ngo winjire nka {email}.",
+    "leadCode": "Fungura porogaramu yawe ya authenticator wandike code igaragaza ya Glazecalc.",
+    "leadPasskey": "Koresha passkey yawe kugira ngo urangize kwinjira.",
+    "leadRecovery": "Andika imwe muri recovery codes wabitse igihe washyiragaho two-step sign-in. Buri code ikora rimwe gusa.",
+    "code": "Code iturutse muri porogaramu yawe ya authenticator",
+    "codeHint": "Imibare {digits}. Code nshya igaragara buri masegonda 30.",
+    "codeFormat": "Andika code y’imibare {digits} iturutse muri porogaramu yawe ya authenticator.",
+    "recoveryCode": "Recovery code",
+    "recoveryHint": "Isa na abcde-12345.",
+    "recoveryMissing": "Andika imwe muri recovery codes zawe.",
+    "finish": "Rangiza kwinjira",
+    "usePasskey": "Koresha passkey",
+    "noPasskeysHere": "Iyi browser ntishobora gukoresha passkeys. Koresha ubundi buryo buri hepfo, cyangwa winjire ku gikoresho gishobora.",
+    "useRecovery": "Koresha recovery code aho",
+    "useApp": "Koresha porogaramu yawe ya authenticator aho",
+    "startOver": "Tangira bundi bushya",
+    "reloadNote": "Iyi ntambwe itegereza iminota {minutes}. Nusohoka cyangwa wongere upakire iyi paji, uzakenera kwandika ijambobanga ryawe ubundi.",
+    "expired": "Kwinjira byatwaye igihe kirekire. Nyamuneka ongera wandike ijambobanga ryawe."
+  },
+  "passkey": {
+    "cancelled": "Passkey ntiyakoreshejwe: icyifuzo cyahagaritswe cyangwa cyarengeje igihe, cyangwa iki gikoresho nta passkey ya Glazecalc gifite. Nyamuneka ongera ugerageze, cyangwa ukoreshe ubundi buryo.",
+    "registered": "Iyi passkey isanzwe ku konti yawe.",
+    "browserFailed": "Iyi browser ntiyashoboye gukoresha passkey. Nyamuneka ongera ugerageze, cyangwa ukoreshe ubundi buryo."
+  },
+  "forgot": {
+    "heading": "Subiramo ijambobanga ryawe",
+    "checkInbox": "Reba mu gasanduku k’imeri no mu gafolide y’imyanda. Nta kintu kigeze, reba aderesi hanyuma wongere ubisabe.",
+    "intro": "Andika imeri ya konti yawe, tuzakohereza link yo guhitamo ijambobanga rishya.",
+    "email": "Imeri:",
+    "send": "Ohereza link yo gusubiramo",
+    "back": "Subira ku kwinjira",
+    "failed": "Ikosa: imeri yo gusubiramo ntiyashoboye koherezwa. Nyamuneka ongera ugerageze."
+  },
+  "reset": {
+    "heading": "Hitamo ijambobanga rishya",
+    "signIn": "Injira",
+    "incomplete": "Iyi paji ikeneye link iturutse muri imeri yo gusubiramo ijambobanga, kandi iyi ntiyuzuye.",
+    "askAgain": "Saba link nshya",
+    "password": "Ijambobanga rishya:",
+    "confirmation": "Emeza ijambobanga rishya:",
+    "save": "Bika ijambobanga rishya",
+    "hint": "Nibura inyuguti 8. Igikoresho cyose cyinjiye kuri konti kizasohorwamo.",
+    "failed": "Ikosa: ijambobanga ntiryashoboye guhinduka. Nyamuneka ongera ugerageze.",
+    "secondStep": "Niba konti yawe ikoresha two-step sign-in, uzacyenera porogaramu yawe ya authenticator, passkey cyangwa recovery code kugira ngo winjire."
+  },
+  "account": {
+    "trialTitle": "Your trial",
+    "trialLead": "Urageragereza Glazecalc nka {name}.",
+    "keepHeading": "Bika akazi kawe",
+    "keepText": "Iyi trial n’ibiyirimo byose bizakurwaho ku {date}. Fungura konti yubusa kugira ngo ubibike: resiperi zawe, materials n’inyandiko bigume uko biri, kandi {name} ikomeze kuba izina ryawe ryerekanwa.",
+    "createAccount": "Fungura konti",
+    "title": "Konti yawe",
+    "signedInAs": "Winjiye nka {email}.",
+    "contents": "Kuri iyi paji",
+    "changeHeading": "Hindura ijambobanga ryawe",
+    "current": "Ijambobanga ry’ubu",
+    "currentMissing": "Andika ijambobanga ryawe ry’ubu.",
+    "password": "Ijambobanga rishya",
+    "passwordHint": "Nibura inyuguti 8. Ibindi bikoresho byinjiye kuri iyi konti bizasohorwamo.",
+    "confirmation": "Emeza ijambobanga rishya",
+    "change": "Hindura ijambobanga",
+    "changeFailed": "Ikosa: ijambobanga ntiryashoboye guhinduka. Nyamuneka ongera ugerageze.",
+    "deleteHeading": "Siba konti yawe",
+    "deleteText": "Ibi bikuraho konti yawe n’ibyo wabitse byose: resiperi, materials, additives, inyandiko, ibitabo by’itanura n’inama. Ntibishobora gusubirwaho.",
+    "deletePassword": "Ijambobanga ryawe, kugira ngo wemeze",
+    "deletePasswordMissing": "Andika ijambobanga ryawe kugira ngo wemeze.",
+    "delete": "Siba konti yanjye",
+    "deleteFailed": "Ikosa: konti ntiyashoboye gusibwa. Nyamuneka ongera ugerageze.",
+    "unverifiedHeading": "Emeza imeri yawe",
+    "unverifiedText": "Twohereje link kuri {email} igihe wafunguraga iyi konti. Yifungure kugira ngo wemeze ko aderesi ari iyawe. Kugeza icyo gihe, tuyohereza imeri gusa igihe ubisabye, nko gusubiramo ijambobanga.",
+    "resend": "Ohereza link ubundi",
+    "resendFailed": "Ikosa: link ntiyashoboye koherezwa. Nyamuneka ongera ugerageze.",
+    "emailHeading": "Hindura imeri yawe",
+    "emailText": "Twohereza link kuri aderesi nshya, kandi imeri yawe ihinduka nuyifungura. Tunamenyesha aderesi yawe y’ubu. Igikoresho cyose cyinjiye kuri iyi konti kizasohorwamo.",
+    "newEmail": "Imeri nshya",
+    "emailPassword": "Ijambobanga ryawe, kugira ngo wemeze",
+    "emailSend": "Ohereza link",
+    "emailFailed": "Ikosa: link ntiyashoboye koherezwa. Nyamuneka ongera ugerageze.",
+    "signOutHeading": "Sohoka ahantu hose",
+    "signOutText": "Igusohora ku gikoresho cyose, harimo n’icyi, kandi ihagarika access tokens zawe n’link zawe zo gusangiza. Yikoreshe niba watakaje igikoresho cyangwa ubona ko undi muntu afite kwinjira kwawe.",
+    "signOutButton": "Sohoka ahantu hose",
+    "signOutFailed": "Ikosa: ntiyashoboye gusohora. Nyamuneka ongera ugerageze.",
+    "confirmStep": "Two-step sign-in iri ku mwanya, bityo emeza ko uri wowe: ijambobanga ryawe n’intambwe ya kabiri."
+  },
+  "mfa": {
+    "heading": "Kwinjira mu ntambwe ebyiri",
+    "intro": "Saba intambwe ya kabiri igihe winjira, usibye ijambobanga ryawe: code iturutse muri porogaramu ya authenticator, cyangwa passkey. Nuko umuntu wamenye ijambobanga ryawe ntazabasha kwinjira.",
+    "loadFailed": "Ntibishobotse gupakira two-step sign-in yawe. Nyamuneka ongera upakire paji.",
+    "on": "Two-step sign-in iri ku mwanya.",
+    "onText": "Winjira ukoresheje ijambobanga ryawe n’intambwe ya kabiri, cyangwa ukoresheje passkey yonyine.",
+    "off": "Two-step sign-in ntiri ku mwanya.",
+    "badgeOn": "Iri ku mwanya",
+    "badgeOff": "Ntiri ku mwanya",
+    "offText": "Kugira ngo uyishyireho, shyiraho porogaramu ya authenticator cyangwa wongereho passkey.",
+    "confirmEmailFirst": "Banza wemeze imeri yawe, hejuru. Tuyikoresha kugira ngo tukumenyeshe impinduka ku buryo winjiramo, no kugufasha niba utakaje intambwe yawe ya kabiri.",
+    "appHeading": "Porogaramu ya authenticator",
+    "appText": "Porogaramu iri kuri telefone yawe cyangwa mu muyobozi w’amajambobanga yawe yerekana code nshya buri masegonda 30, yo kwandika igihe winjiye.",
+    "addApp": "Shyiraho porogaramu ya authenticator",
+    "removeApp": "Kuraho porogaramu ya authenticator",
+    "added": "Yongewe ku {date}.",
+    "lastUsed": "Iheruka gukoreshwa ku {date}.",
+    "notUsed": "Ntirakoreshwa.",
+    "passkeysHeading": "Passkeys",
+    "passkeysText": "Passkey igukomeza winjire ukoresheje igikumwe cyawe, isura yawe cyangwa lock y’ecran, kuri iki gikoresho cyangwa kuri telefone yawe. Ishobora kuba intambwe yawe ya kabiri, cyangwa igakwinjiza yonyine, udakoresheje ijambobanga.",
+    "noPasskeysHere": "Iyi browser ntishobora gukora cyangwa gukoresha passkeys. Gerageza indi browser cyangwa irindi gikoresho.",
+    "addPasskey": "Ongeraho passkey",
+    "removePasskey": "Kuraho passkey",
+    "rename": "Hindura izina",
+    "remove": "Kuraho",
+    "renameLabel": "Izina rishya rya \"{name}\"",
+    "saveName": "Bika izina",
+    "name": "Izina rya passkey",
+    "nameHint": "Kugira ngo utandukanye passkeys zawe, nk’\"Laptop\" cyangwa \"Phone\".",
+    "nameCheck": "Ha passkey izina ry’inyuguti 1 kugeza kuri {most}.",
+    "passkeyLimit": "Ufite passkeys {most}, ari zo nyinshi konti ishobora kugira. Kuraho imwe kugira ngo wongereho indi.",
+    "codesTitle": "Recovery codes",
+    "codesLeft": "{count, plural, one {Recovery code # ya {total} isigaye.} other {Recovery codes # muri {total} zisigaye.}} Niba udashobora gukoresha porogaramu yawe cyangwa passkey, code ikwinjiza aho. Buri code ikora rimwe gusa.",
+    "codesLow": "Kora codes nshya vuba. Nizishira kandi ugatakaza porogaramu yawe na passkeys, ntuzashobora kwinjira.",
+    "newCodes": "Kora recovery codes nshya",
+    "offHeading": "Kuyizimya",
+    "offWhat": "Two-step sign-in ikomeza kuba ku mwanya igihe ufite porogaramu ya authenticator cyangwa passkey. Kuvanaho iya nyuma muri zo biyizimya, hanyuma:",
+    "offPassword": "Kwinjira bisaba ijambobanga ryawe gusa, bityo umuntu wese uryamenye ashobora kwinjira.",
+    "offCodes": "Recovery codes zawe zihagarara gukora.",
+    "offSignOut": "Ibindi bikoresho byose byinjiye kuri konti yawe bisohorwamo. Iki gikomeza kuba cyinjiye.",
+    "offEmail": "Tuyohereza imeri imenyesha ko yazimijwe.",
+    "offRemoveApp": "Zimya two-step sign-in (ikuraho porogaramu)",
+    "offRemoveAppFirst": "Kuraho porogaramu, kugira ngo utangire kuyizimya",
+    "offPasskeys": "{count, plural, one {Kugira ngo uyizimye, kuraho passkey yawe iri muri Passkeys, hejuru.} other {Kugira ngo uyizimye, kuraho passkeys zawe # ziri muri Passkeys, hejuru.}}",
+    "offPasskeysToo": "{count, plural, one {Ufite kandi passkey imwe: kuyikuraho muri Passkeys, hejuru, hamwe na porogaramu.} other {Ufite kandi passkeys #: zikuraho muri Passkeys, hejuru, hamwe na porogaramu.}}",
+    "addAppText": "Kugira ngo ushyireho porogaramu ya authenticator, banza wemeze ko uri wowe.",
+    "removeAppText": "Kugira ngo ukure porogaramu ya authenticator, emeza ko uri wowe.",
+    "addPasskeyText": "Shyiramo izina rya passkey hanyuma wemeze ko uri wowe. Hanyuma browser yawe iragusaba gukora passkey.",
+    "removePasskeyText": "Kugira ngo ukure passkey \"{name}\", emeza ko uri wowe.",
+    "newCodesText": "Codes nshya zisimbura izishaje, zo zizahagarara gukora. Emeza ko uri wowe.",
+    "lastFactor": "Iyi ni yo ntambwe yawe ya kabiri ya nyuma, bityo two-step sign-in izimywa kandi recovery codes zawe zihagarare gukora.",
+    "continue": "Komeza",
+    "cancel": "Hagarika",
+    "password": "Ijambobanga ryawe",
+    "factorLegend": "Hanyuma intambwe yawe ya kabiri",
+    "passkeyNext": "Browser yawe iragusaba passkey yawe igihe ukomeje.",
+    "passkeyReadyText": "Urakoze. Noneho kora passkey \"{name}\": igihe ukanze buto, browser yawe iragusaba igikumwe, isura cyangwa lock y’ecran, cyangwa telefone yawe. Nidakora, ushobora kongera kugerageza mu minota {minutes} utongeye kwemeza.",
+    "passkeyCreate": "Noneho ongeraho passkey",
+    "useApp": "Koresha porogaramu yawe ya authenticator aho",
+    "usePasskey": "Koresha passkey aho",
+    "useRecovery": "Koresha recovery code aho",
+    "failed": "Ikosa: impinduka ntiyashoboye gukorwa. Nyamuneka ongera ugerageze.",
+    "setupHeading": "Shyiraho porogaramu yawe ya authenticator",
+    "setupOpen": "Fungura porogaramu yawe ya authenticator hanyuma uhitemo kongeraho konti.",
+    "setupScan": "Scan iyi QR code ukoresheje porogaramu, cyangwa wandike urufunguzo.",
+    "setupTap": "Kanda buto yongeraho Glazecalc muri porogaramu ya authenticator cyangwa umuyobozi w’amajambobanga kuri iyi telefone.",
+    "showQr": "Erekana QR code, kugira ngo uyishyireho ku rindi gikoresho",
+    "setupScanOther": "Uyiscane ukoresheje porogaramu ya authenticator ku kindi gikoresho.",
+    "qrAlt": "QR code yo kongeraho Glazecalc muri porogaramu ya authenticator",
+    "key": "Urufunguzo",
+    "copyKey": "Kopera urufunguzo",
+    "openInApp": "Ongeraho muri porogaramu ya authenticator kuri iki gikoresho",
+    "clipboardNote": "Inyandiko yakopewe ishobora kuguma mu mateka y’akabaho kawe k’inyandiko no kugera ku bindi bikoresho byawe. Iyishyire ako kanya mu muyobozi w’amajambobanga wawe, hanyuma usibe amateka y’akabaho.",
+    "setupCode": "Andika code y’imibare {digits} porogaramu ubu igaragaza ya Glazecalc",
+    "setupFinish": "Rangiza gushyiraho",
+    "codesHeading": "Recovery codes zawe",
+    "codesText": "Zibike ahantu hizewe, nk’mu muyobozi w’amajambobanga wawe, cyangwa uzicapishe ukazibika hamwe n’impapuro zawe. Niba udashobora gukoresha porogaramu yawe cyangwa passkey, code ikwinjiza aho. Buri code ikora rimwe gusa. Zigaragara ubu gusa.",
+    "print": "Capisha codes",
+    "printNote": "Buri code ikora rimwe gusa. Bika iyi paji ahantu hizewe.",
+    "download": "Kuramo nk’idosiye y’inyandiko",
+    "copy": "Kopera codes",
+    "copied": "Yakoperwe.",
+    "copyFailed": "Ntibishobotse kukoperwa. Toranya inyandiko hanyuma uyikopere.",
+    "saved": "Nazibitse",
+    "fileTitle": "Recovery codes za Glazecalc za {email}",
+    "fileNote": "Buri code ikora rimwe gusa. Bika iyi dosiye ahantu hizewe."
+  },
+  "export": {
+    "heading": "Kuramo amakuru yanjye",
+    "text": "Bika kopi y’ibyo konti yawe ifite byose nk’idosiye imwe: amakuru yawe, igenamiterere, materials ufite mu bubiko, resiperi, materials, additives, inyandiko, ibitabo by’itanura, inama na trash. Ntirimo ijambobanga ryawe. Bika idosiye ahantu h’ibanga, kuko irimo byose wabitse.",
+    "json": "Kuramo byose (JSON)",
+    "csvText": "Cyangwa ubike impapuro z’imibare z’resiperi zawe gusa cyangwa materials zawe gusa, zo gufungurira muri Excel, Numbers cyangwa Sheets.",
+    "recipes": "Resiperi (CSV)",
+    "materials": "Materials (CSV)"
+  },
+  "import": {
+    "heading": "Tumiza amakuru yanjye",
+    "text": "Zana inyandiko zivuye muri dosiye y’amakuru ya Glazecalc (dosiye ya JSON yavuye kuri Download my data) muri iyi konti: iturutse ku yindi konti, cyangwa kopi wabitse. Urabona ibirimo mbere y’uko hagira ikongerwamo.",
+    "never": "Inyandiko gusa ni zo zitumizwa, kandi niba ubyifuza, igenamiterere, ibiciro na materials ufite mu bubiko. Ntabwo ari konti, imeri yayo, uburyo bwo kwinjira, access tokens, link zo gusangiza, amateka cyangwa trash.",
+    "choose": "Hitamo dosiye y’amakuru ya Glazecalc (.json)",
+    "tooBig": "Iyi dosiye iruta MB 20, ari yo nini itumizwa rimwe rishobora gufata.",
+    "notJson": "Iyi dosiye ntisomeka. Nyamuneka hitamo dosiye ya JSON yavuye kuri Download my data.",
+    "previewFailed": "Ntibishobotse gusoma iyi dosiye. Nyamuneka ongera ugerageze.",
+    "previewHeading": "Icyo iyi dosiye irimo",
+    "row": "{what}: {new} zo kongeramo, {identical} zisanzwe hano (zasimbutswe), {similar} zifite izina rimwe n’iryawe",
+    "kinds": {
+      "recipes": "{count, plural, one {Resiperi #} other {Resiperi #}}",
+      "materials": "{count, plural, one {Material #} other {Materials #}}",
+      "additives": "{count, plural, one {Additive #} other {Additives #}}",
+      "firing": "{count, plural, one {Firing log #} other {Firing logs #}}",
+      "notes": "{count, plural, one {Inyandiko # yo mu gitabo} other {Inyandiko # zo mu gitabo}}",
+      "advice": "{count, plural, one {Inama #} other {Inama #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {Ibikoresho # bitanga izina rya material itari muri dosiye. Ikomeza isesengura ryayo, ariko ntikiri guhuzwa na material.} other {Ibikoresho # bitanga amazina ya materials atari muri dosiye. Bikomeza isesengura ryabyo, ariko ntibikiri guhuzwa na materials.}}",
+      "firingLinkDropped": "{count, plural, one {Ihuza # rijya ku firing log itari muri dosiye ntirisigara.} other {Ihuza # rijya ku firing logs zitari muri dosiye ntirisigara.}}",
+      "noteUnlinked": "{count, plural, one {Inyandiko # yo mu gitabo ivuga ku nyandiko itari muri dosiye. Ibikwa nk’inyandiko rusange.} other {Inyandiko # zo mu gitabo zivuga ku nyandiko zitari muri dosiye. Zibikwa nk’inyandiko rusange.}}",
+      "keyDropped": "{count, plural, one {Igiciro # cyangwa material ufite mu bubiko itanga izina rya material itari muri dosiye, yasigaranywe.} other {Ibiciro # cyangwa materials ufite mu bubiko bitanga amazina ya materials atari muri dosiye, byasigaranywe.}}"
+    },
+    "similarHeading": "Izina rimwe, ibirimo bitandukanye",
+    "similarText": "Ibi bifite izina rimwe n’inyandiko usanzwe ufite, ariko ibirimo si bimwe. Hitamo icyo gukorwa kuri buri imwe.",
+    "replaceNote": "Simbuza ishyira verisiyo y’idosiye mu mwanya w’iyawe. Verisiyo yawe iguma mu mateka y’inyandiko, bityo ushobora kuyisubiramo.",
+    "allBoth": "Komeza byombi kuri byose",
+    "allSkip": "Simbuka byose",
+    "allReplace": "Simbuza byose",
+    "choiceBoth": "Komeza byombi",
+    "choiceSkip": "Simbuka",
+    "choiceReplace": "Simbuza iyanjye",
+    "yours": "Iyawe: {title}",
+    "untitled": "Ntabwo ifite umutwe",
+    "chooseEach": "Nyamuneka hitamo icyo gukorwa kuri buri nyandiko ifite izina rimwe n’iyawe.",
+    "optionsHeading": "Fata kandi mu idosiye",
+    "optPreferences": "{count, plural, one {Igenamiterere # , mu mwanya uw’iryanjye} other {Igenamiterere # , mu mwanya uw’iryanjye}}",
+    "optPrices": "{count, plural, one {Igiciro # cya material; igiciro cy’idosiye ni cyo gikoreshwa kuri material nanjye nagiciye} other {Ibiciro # bya materials; igiciro cy’idosiye ni cyo gikoreshwa kuri material nanjye nagiciye}}",
+    "optShelf": "{count, plural, one {Material # ufite mu bubiko, yongewe ku zanjye} other {Materials # ziri mu bubiko, zongewe ku zanjye}}",
+    "overLimit": "Ibi byongera inyandiko {count}, ariko konti yawe ifite umwanya wa {room} gusa. Nyamuneka kuraho zimwe, cyangwa usimbuke zimwe muri izi.",
+    "nothingNew": "Ibiri muri iyi dosiye byose bisanzwe hano.",
+    "import": "Tumiza",
+    "cancel": "Hitamo indi dosiye",
+    "importFailed": "Itumizwa ntiryakunze. Nta kintu cyatumijwe. Nyamuneka ongera ugerageze.",
+    "problemRow": "{kind, select, recipes {Resiperi} materials {Material} additives {Additive} firing {Firing log} notes {Inyandiko yo mu gitabo} advice {Inama} other {Inyandiko}} {number} {title}: {reason}",
+    "problemNotObject": "ntabwo ari inyandiko",
+    "problemMissing": "{field} ntibonetse",
+    "problemInvalid": "{field} ntabwo ari yo",
+    "doneHeading": "Itumizwa rirangiye",
+    "doneRow": "{what}: {added} yongewe, {replaced} yasimbuwe, {skipped} yasimbutswe",
+    "undoText": "Ushobora gusubiza inyuma iri tumizwa kugeza ku {date}. Gusubiza inyuma bikuraho byose yongeyeho, hamwe n’impinduka zakozwe kuri izo nyandiko nyuma yaho, kandi bisubiza ibyasimbuwe.",
+    "undo": "Subiza inyuma iri tumizwa",
+    "undone": "Itumizwa ryasubijwe inyuma.",
+    "undoFailed": "Ntibishobotse gusubiza inyuma itumizwa. Nyamuneka ongera ugerageze.",
+    "again": "Tumiza indi dosiye"
+  },
+  "trash": {
+    "heading": "Trash",
+    "text": "Ibyo ukuramo mu gitabo cyawe bitegereza muri Trash iminsi 30. Bisubize uhereyo, cyangwa ubisibe burundu.",
+    "open": "Fungura Trash"
+  },
+  "shared": {
+    "heading": "Resiperi zasangiwe",
+    "text": "Resiperi usangiza ukoresheje link, umuntu wese ufite iyo link ashobora gusoma atari muri konti. Link yerekanwa rimwe gusa, igihe ikorwa, bityo ntishobora kwerekanwa hano. Kugira ngo usangize resiperi indi nshuro, kora link nshya munsi ya More ya resiperi.",
+    "since": "Yasangiwe kuva {date}",
+    "notesShown": "Inyandiko zerekanwa",
+    "notesHidden": "Inyandiko ntizerekanwa",
+    "untitled": "Resiperi idafite umutwe",
+    "stop": "Hagarika gusangiza",
+    "stopName": "Hagarika gusangiza {name}",
+    "stopped": "{name} ntikiri gusangizwa. Link yayo ntikigira icyo ikora.",
+    "stopFailed": "Ibyo ntibyakunze. Nyamuneka ongera ugerageze.",
+    "fetchFailed": "Resiperi zawe zasangiwe ntizashoboye gupakirwa. Nyamuneka ongera ugerageze.",
+    "none": "Nta resiperi usangiza."
+  },
+  "settings": {
+    "heading": "Igenamiterere",
+    "intro": "Bibikwa hamwe na konti yawe, bityo bigumana ku gikoresho cyose.",
+    "saveFailed": "Igenamiterere ntiryashoboye kubikwa. Nyamuneka ongera ugerageze.",
+    "language": {
+      "legend": "Ururimi",
+      "help": "Ururimi rwa porogaramu, ubuyobozi n’imeri zawe. Kuruhindura bifungura iyi paji muri urwo rurimi.",
+      "saved": "Byabitswe: {language}."
+    },
+    "region": {
+      "legend": "Aho ukorera",
+      "none": {
+        "label": "Ntabwo hahiswemo",
+        "saved": "Byabitswe: nta karere kahiswemo; ibisanzwe bikurikira browser yawe."
+      },
+      "saved": "Byabitswe: {region}.",
+      "help": "Materials zigurishwa aho, n’ibisanzwe ku mibare, amatariki, ubushyuhe na cones hepfo. Kugeza uhisemo, bikurikira ururimi rwa browser yawe."
+    },
+    "format": {
+      "legend": "Imibare n’amatariki",
+      "auto": {
+        "label": "Nk’ururimi n’akarere kanjye",
+        "saved": "Byabitswe: imibare n’amatariki nk’uko ururimi n’akarere kawe bibyandika."
+      },
+      "saved": "Byabitswe: imibare n’amatariki nk’uko bimeze mu {language}.",
+      "help": "Uko imibare n’amatariki byandikwa: 12345,6 cyangwa 12,345,6, n’urutonde rw’umunsi n’ukwezi."
+    },
+    "calendar": {
+      "legend": "Kalendari",
+      "help": "Kalendari amatariki yerekanwamo. Amatariki wandika aguma muri kalendari ya Gregoriyani.",
+      "gregory": {
+        "label": "Gregoriyani",
+        "saved": "Byabitswe: amatariki yerekanwa muri kalendari ya Gregoriyani."
+      },
+      "buddhist": {
+        "label": "Igihe cya Thai Buddhist",
+        "saved": "Byabitswe: amatariki yerekanwa mu gihe cya Thai Buddhist."
+      },
+      "japanese": {
+        "label": "Igihe cy’Ubuyapani",
+        "saved": "Byabitswe: amatariki yerekanwa mu bihe by’Ubuyapani."
+      }
+    },
+    "digits": {
+      "legend": "Imibare",
+      "help": "Imibare yerekanwamo. Indimi zimwe zifite imibare yazo, nk’Icyarabu, Bengali n’Ikihindi, kandi aho uri ni cyo gihitamo izikoreshwa. Imibare ushobora kuyandika muri zombi.",
+      "auto": {
+        "label": "Nk’uko bisanzwe aho uri",
+        "saved": "Byabitswe: imibare nk’uko bisanzwe aho uri."
+      },
+      "western": {
+        "label": "Imibare y’Iburengerazuba, 0–9",
+        "saved": "Byabitswe: imibare yerekanwa ikoresheje 0–9."
+      },
+      "native": {
+        "label": "Imibare y’ururimi ubwarwo, aho rufite",
+        "saved": "Byabitswe: imibare yerekanwa mu mibare y’ururimi ubwarwo, aho rufite."
+      }
+    },
+    "decimalMark": {
+      "legend": "Kwandika ingano",
+      "either": {
+        "label": "Akitso cyangwa akadomo ku ngingo zo mu kigereranyo",
+        "example": "12,5 cyangwa 12.5",
+        "saved": "Byabitswe: ingano zishobora kwandikwa n’akitso cyangwa akadomo."
+      },
+      "comma": {
+        "label": "Akitso ku ngingo zo mu kigereranyo",
+        "saved": "Byabitswe: ingano zandikwa n’akitso ku ngingo zo mu kigereranyo."
+      },
+      "point": {
+        "label": "Akadomo ku ngingo zo mu kigereranyo",
+        "saved": "Byabitswe: ingano zandikwa n’akadomo ku ngingo zo mu kigereranyo."
+      },
+      "help": "Muri byombi, ingano nka 1250 isomwa uko imibare yawe yandikwa hejuru."
+    },
+    "temperature": {
+      "legend": "Ubushyuhe",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Byabitswe: ubushyuhe muri °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Byabitswe: ubushyuhe muri °F."
+      },
+      "help": "Kugeza uhisemo, ibi bikurikira akarere kawe: °F muri Leta zunze Ubumwe z’Amerika, °C ahandi."
+    },
+    "cones": {
+      "legend": "Gutwika",
+      "orton": {
+        "label": "Cones za Orton",
+        "example": "cone 04, cone 6",
+        "saved": "Byabitswe: gutwika ku cones za Orton."
+      },
+      "sk": {
+        "label": "Cones za SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Byabitswe: gutwika ku cones za SK."
+      },
+      "temperature": {
+        "label": "Ubushyuhe, nk’gahunda y’umugenzuzi w’itanura",
+        "saved": "Byabitswe: gutwika bikurikije ubushyuhe."
+      },
+      "help": "Kugeza uhisemo, ibi bikurikira akarere kawe: cones za Orton muri US, UK, Irilande, Ositaraliya na Nouvelle-Zélande, cones za SK mu Buyapani, ubushyuhe ahandi mu Burayi."
+    },
+    "density": {
+      "legend": "Ubucucike bw’ikoti",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "Byabitswe: ubucucike bw’ikoti nka specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, uhereye ku hydrometer",
+        "saved": "Byabitswe: ubucucike bw’ikoti muri degrees Baumé."
+      },
+      "pint": {
+        "label": "Pint weight, ounces zo muri pint y’Ubwongereza",
+        "saved": "Byabitswe: ubucucike bw’ikoti nka pint weight."
+      },
+      "help": "Uko ubuyobozi buvuga ubunini bw’ikoti. Kugeza uhisemo, ibi bikurikira akarere kawe: degrees Baumé mu Butaliyani no mu Buyapani, specific gravity ahandi."
+    },
+    "currency": {
+      "legend": "Ifaranga ry’ibiciro",
+      "help": "Ibiciro utanga kuri materials, n’icyo batch igura, biri muri iri faranga. Kuryihindura ntihindura ibiciro wari wamaze gutanga. Kugeza uhisemo, ibi bikurikira akarere kawe.",
+      "saved": "Byabitswe: ibiciro mu {currency}.",
+      "notConverted": "Ibiciro wabitse ntibihinduwe: ni imibare wari wanditse."
+    },
+    "theme": {
+      "legend": "Urumuri cyangwa umwijima",
+      "system": {
+        "label": "Nk’uko iki gikoresho cyashyizweho",
+        "saved": "Byabitswe: urumuri cyangwa umwijima nk’uko buri gikoresho cyashyizweho."
+      },
+      "light": {
+        "label": "Urumuri",
+        "saved": "Byabitswe: buri gihe urumuri."
+      },
+      "dark": {
+        "label": "Umwijima",
+        "saved": "Byabitswe: buri gihe umwijima."
+      },
+      "help": "Resiperi zacapishijwe buri gihe ni umukara ku mweru."
+    },
+    "palette": {
+      "legend": "Amabara",
+      "saved": "Byabitswe: buto na links za {palette}.",
+      "help": "Ku buto, links n’ama tab, bitiriwe amazina y’amakoti. Buri kimwe cyoroshye gusomwa mu rumuri no mu mwijima."
+    },
+    "weightUnit": {
+      "legend": "Ibiro bya batch",
+      "grams": {
+        "label": "Garama",
+        "saved": "Byabitswe: ibiro bya batch biri muri garama."
+      },
+      "pounds": {
+        "label": "Pound na ounces",
+        "saved": "Byabitswe: ibiro bya batch biri muri pound na ounces."
+      },
+      "help": "Ku batch zacapishijwe."
+    },
+    "gramPrecision": {
+      "legend": "Garama ku batch zacapishijwe",
+      "single": {
+        "label": "Kugeza ku ikhumi rya garama",
+        "saved": "Byabitswe: garama zerekanwa kugeza ku ikhumi."
+      },
+      "full": {
+        "label": "Ubuziranenge bwuzuye",
+        "saved": "Byabitswe: garama zerekanwa zuzuye, kugeza ku myanya 5 y’ikigereranyo."
+      },
+      "help": "Kugeza ku ikhumi, ingano munsi ya 10 g zikomeza kwerekana ibya ijana (2,35 g), ku colorants mu batch ntoya z’ibizamini."
+    },
+    "lead": {
+      "legend": "Isasu",
+      "off": {
+        "label": "Ntabwo: ntuzigere wongera isasu kuri resiperi cyangwa ngo usabwe",
+        "saved": "Byabitswe: isasu ntirigera ryongerwa kuri resiperi cyangwa ngo risabwe."
+      },
+      "on": {
+        "label": "Birakora: materials zirimo isasu zishobora kongerwa no gusabwa",
+        "saved": "Byabitswe: materials zirimo isasu zishobora kongerwa no gusabwa."
+      },
+      "help": "Isasu ni uburozi iyo bihumeka cyangwa bimizwe, kandi rishobora kwiyegeranya mu mubiri, kandi ikoti irimo isasu rishobora kurirekura mu biribwa n’ibinyobwa; nta calculation ishobora kumenya niba igikoresho cyatwitswe kibirimo. Iyo bizimye, resiperi zirimo isasu zisanzwe zifunguka uko zari zimeze.",
+      "warning": "Koresha isasu gusa nka frit, ntuzigere ukoresha isasu ritukura, ryera cyangwa ry’umuhondo cyangwa litharge nk’ibikoresho bitavanze. Rivange ari ritose, ntuzigere uritera, wambare masike yo guhumeka, kandi usukure ukoresheje amazi. Ibikoresho bisize isasu ubibike kure y’ibiribwa n’ibinyobwa, keretse laboratwari ya leach test y’igikoresho cyatwitswe itsinze.",
+      "turnOn": "Shyira isasu ku mwanya",
+      "keepOff": "Komeza uyizimye"
+    },
+    "englishTerms": {
+      "legend": "Amagambo y’Icyongereza",
+      "off": {
+        "label": "Ntabwo",
+        "saved": "Byabitswe: nta magambo y’Icyongereza."
+      },
+      "on": {
+        "label": "Erekana Icyongereza nyuma y’amagambo y’ingenzi",
+        "saved": "Byabitswe: Icyongereza cyerekanwa nyuma y’amagambo y’ingenzi."
+      },
+      "help": "Mu gusoma inkomoko z’Icyongereza, nka Digitalfire, iruhande rw’iyi: amagambo y’ingenzi afite Icyongereza cyayo mu nkomo."
+    },
+    "notice": {
+      "legend": "Integuza y’ubusemuzi",
+      "shown": {
+        "label": "Irerekanwa",
+        "saved": "Byabitswe: integuza iragaragara."
+      },
+      "hidden": {
+        "label": "Ntigaragara",
+        "saved": "Byabitswe: integuza ntigaragara. Umurongo umwe wayo uguma mu buyobozi bw’umutekano.",
+        "savedPlain": "Byabitswe: integuza ntigaragara. Umurongo umwe wayo uguma hejuru ya buri paji."
+      },
+      "help": "Inyandiko iri hejuru ya buri paji ivuga ko yahinduwe na AI, ifite uburyo bwo gutanga igitekerezo cyo gukosora."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Emeza imeri yawe",
+    "intro": "Kanda buto kugira ngo wemeze iyi aderesi.",
+    "confirm": "Emeza",
+    "incomplete": "Iyi paji ikeneye link iturutse muri imeri yo kwemeza, kandi iyi ntiyuzuye.",
+    "account": "Konti yawe",
+    "signIn": "Injira",
+    "failed": "Ikosa: aderesi ntiyashoboye kwemezwa. Nyamuneka ongera ugerageze."
+  },
+  "providers": {
+    "continueGoogle": "Komeza ukoresheje Google",
+    "continueGithub": "Komeza ukoresheje GitHub",
+    "continueMicrosoft": "Injira ukoresheje Microsoft",
+    "failed": "Kwinjira ntibyakunze. Nyamuneka ongera ugerageze.",
+    "heading": "Google, GitHub na Microsoft",
+    "intro": "Huza konti ya Google, GitHub cyangwa Microsoft kugira ngo winjire uyikoresheje. Glazecalc ibika gusa indangamuntu ya konti iyivuyemo, ntabwo izina, ifoto cyangwa ikindi kintu cyose, kandi two-step sign-in iracyagusaba intambwe yayo ya kabiri.",
+    "passwordless": "Iyi konti nta jambo ryayo ry’ibanga ifite. Kugira ngo uhindure imeri yawe, two-step sign-in cyangwa uburyo winjiramo, cyangwa kugira ngo usibe konti yawe, wemeza ko uri wowe ukongera ukinjira ukoresheje Google, GitHub cyangwa Microsoft, uwo wahurije. Ushobora no gushyiraho ijambobanga.",
+    "setPassword": "Ohereza link ya imeri yo gushyiraho ijambobanga",
+    "setPasswordUnlinks": "Gushyiraho ijambobanga ukoresheje link yoherejwe kuri imeri binahagarika Google, GitHub na Microsoft. Ushobora kongera kubihuza nyuma.",
+    "setPasswordFailed": "Ntibishobotse kohereza link. Nyamuneka ongera ugerageze.",
+    "confirmFirst": "Banza wemeze imeri yawe, ukoresheje link twohereje, kugira ngo uhuze Google, GitHub cyangwa Microsoft.",
+    "linkedOn": "Yahujwe ku {date}",
+    "notLinked": "Ntabwo yahujwe",
+    "link": "Huza {provider}",
+    "unlink": "Hagarika guhuza {provider}",
+    "linkFailed": "Ntibishobotse guhuza. Nyamuneka ongera ugerageze.",
+    "reauthIntro": "Iyi konti nta jambo ryayo ry’ibanga ifite, bityo emeza ko uri wowe ukongera winjire. Hanyuma kora impinduka mu minota 5.",
+    "reauthButton": "Ongera winjire ukoresheje {provider}",
+    "reauthHeld": "Wongeye kwinjira ukoresheje {provider}. Ushobora gukora impinduka imwe udakoresheje ijambobanga mu minota 5 iri imbere.",
+    "reauthFirst": "Nyamuneka banza wongere winjire, ukoresheje imwe muri buto zo hejuru.",
+    "reauthFailed": "Ntibishobotse gutangira kongera kwinjira. Nyamuneka ongera ugerageze."
+  },
+  "apps": {
+    "title": "Porogaramu zihujwe",
+    "lead": "Abafasha, scripts na porogaramu bishobora kugera ku nyandiko zawe. Reba icyo buri imwe yakoze, usubize inyuma ibyo yimuriye muri Trash, kandi uyihagarike igihe cyose ubishakiye.",
+    "listHeading": "Porogaramu zawe zihujwe n’access tokens zawe",
+    "listLabel": "Porogaramu zihujwe n’access tokens",
+    "makeToken": "Kora access token",
+    "none": "Nta kintu gihujwe na konti yawe.",
+    "loadFailed": "Porogaramu zawe zihujwe ntizashoboye gupakirwa. Nyamuneka ongera upakire paji ugerageze.",
+    "kindToken": "Access token",
+    "kindOauth": "Porogaramu ihujwe",
+    "clientHost": "Aderesi ya porogaramu: {host}",
+    "redirectHost": "Igusubiza aho: {host}",
+    "last90": "Mu minsi 90 ishize:",
+    "nothingDone": "Nta kintu yahinduye mu minsi 90 ishize.",
+    "count": {
+      "create": "{count, plural, one {Inyandiko # yakozwe} other {Inyandiko # zakozwe}}",
+      "change": "{count, plural, one {Inyandiko # yahinduwe} other {Inyandiko # zahinduwe}}",
+      "trash": "{count, plural, one {Inyandiko # yimuriwe muri Trash} other {Inyandiko # zimuriwe muri Trash}}",
+      "restore": "{count, plural, one {Inyandiko # yasubijwe} other {Inyandiko # zasubijwe}}",
+      "undo": "{count, plural, one {Impinduka # yasubijwe inyuma} other {Impinduka # zasubijwe inyuma}}"
+    },
+    "action": {
+      "create": "Yakoze",
+      "change": "Yahinduye",
+      "trash": "Yimuriye muri Trash:",
+      "restore": "Yasubije:",
+      "undo": "Yasubije inyuma impinduka kuri"
+    },
+    "show": "Erekana ibisobanuro",
+    "hide": "Hisha ibisobanuro",
+    "showNamed": "Erekana ibisobanuro bya {name}",
+    "hideNamed": "Hisha ibisobanuro bya {name}",
+    "loading": "Biri gupakirwa...",
+    "detailFailed": "Ibisobanuro ntibishobotse gupakirwa. Nyamuneka ongera ugerageze.",
+    "movedHeading": "Yimuriwe muri Trash",
+    "movedNone": "Nta na kimwe yimuye kiracyari muri Trash.",
+    "putAllBack": "Subiza byose",
+    "activityHeading": "Icyo yakoze",
+    "activityNone": "Nta kintu mu minsi 90 ishize.",
+    "older": "Erekana ishaje",
+    "revokeQuestion": "Ese uhagarika {name}? Ihagarara gukora ako kanya.",
+    "revokeYes": "Yego, hagarika",
+    "revokeAll": "Hagarika byose",
+    "revokeAllQuestion": "{count, plural, one {Ese uhagarika ihuza # rikora?} other {Ese uhagarika amahuza # yose akora?}} Azahagarara gukora ako kanya.",
+    "revokeFailed": "Ikosa: ntibishobotse guhagarika. Nyamuneka ongera ugerageze.",
+    "restoreFailed": "Ikosa: ntibishobotse gusubiza inyandiko. Nyamuneka ongera ugerageze.",
+    "selfDescribed": "yiyandikishije ubwayo",
+    "selfDescribedNote": "Yiyandikishije ubwayo, bityo izina ryayo ni ibyo ivuga kuri yo gusa.",
+    "confirm": {
+      "heading": "Emeza mbere y’impinduka",
+      "intro": "Hitamo niba impinduka iturutse ku mufasha, porogaramu cyangwa access token itegereza kugeza uyemeje hano, winjiye. Nta kintu gihinduka kugeza ubyemeje.",
+      "off": "Ntuzigere ubaza",
+      "offHint": "Impinduka zikorwa ako kanya. Buri imwe igumana inyandiko uko yari imeze, kugira ngo ushobore kuyisubiza inyuma, kandi icyo buri porogaramu yakoze kigaragara hepfo.",
+      "removals": "Baza mbere yo gukuraho",
+      "removalsHintSite": "Kwimura inyandiko muri Trash, gukura material mu materials ufite mu bubiko, cyangwa gukura firing log ku resiperi, bitegereza kwemezwa kwawe kuri uru rubuga.",
+      "all": "Baza mbere ya buri mpinduka",
+      "allHint": "Buri nyandiko nshya, impinduka, gusubiza inyuma no gukuraho bitegereza kwemezwa kwawe kuri uru rubuga.",
+      "how": "Impinduka itegereje ifite paji yayo, umufasha cyangwa script igutangira link yayo. Itegereza iminota 30, hanyuma nta kintu gihinduka. Access token yakozwe na \"Changes from this token need no confirmation\" ntibazwa na rimwe.",
+      "exempt": "Impinduka zayo ntizisaba kwemezwa.",
+      "saveFailed": "Ikosa: ntibishobotse kubika amahitamo yawe. Nyamuneka ongera ugerageze."
+    }
+  },
+  "connect": {
+    "title": "Huza porogaramu na konti yawe",
+    "loading": "Biri gupakirwa...",
+    "loadFailed": "Icyifuzo cyo guhuza iyi porogaramu ntiyashoboye gupakirwa. Nyamuneka ongera upakire paji, cyangwa utangire bundi bushya muri porogaramu.",
+    "answerFailed": "Ikosa: igisubizo cyawe ntigishobotse kohererezwa. Nyamuneka ongera ugerageze.",
+    "toAccount": "Jya kuri konti yawe",
+    "asking": "Iyi porogaramu irasaba guhuzwa na konti yawe ya Glazecalc:",
+    "noName": "Porogaramu idafite izina",
+    "selfDescribed": "yiyandikishije ubwayo",
+    "selfDescribedNote": "Yiyandikishije ubwayo, bityo iri zina ni ibyo ivuga kuri yo gusa. Glazecalc ntiyayigenzuye.",
+    "account": "Winjiye nka {email}",
+    "appAddress": "Aderesi ya porogaramu",
+    "checked": "(yagenzuwe na Glazecalc)",
+    "answerTo": "Aho igisubizo cyawe kijya",
+    "ownComputer": "Mudasobwa yawe bwite",
+    "appOnDevice": "Porogaramu iri ku gikoresho cyawe ifungura amahuza ya {scheme}",
+    "loopbackWarning": "Iyi porogaramu yakira igisubizo kuri mudasobwa yawe bwite. Yemerere gusa niba wayitangije wenyine, kuri iyi mudasobwa, akanya gashize.",
+    "loopbackWriteWarning": "Inasaba guhindura inyandiko zawe: porogaramu iyo ari yo yose kuri iyi mudasobwa ifata igisubizo yashobora guhita ihindura izo nyandiko.",
+    "appSchemeWarning": "Igisubizo kijya ku yo ari yo yose muri porogaramu ku gikoresho cyawe ifungura amahuza ya {scheme}. Igice gisigaye cy’iyo aderesi ntikigenzurwa, bityo kishobora kumera nk’urubuga urwo ari rwo rwose. Yemerere gusa niba wayitangije uturutse muri porogaramu wizeye, akanya gashize.",
+    "elsewhereWarning": "Aderesi y’iyi porogaramu ni {app}, ariko igisubizo cyawe kijya kuri {answer}. Yemerere gusa niba wari wabyiteze.",
+    "canHeading": "Icyo ishobora gukora",
+    "canRead": "Gusoma resiperi zawe, igitabo cyawe, materials, ububiko n’igenamiterere.",
+    "readOnly": "Ntishobora guhindura ikintu na kimwe.",
+    "alsoWrite": "Nanone emerera guhindura inyandiko zanjye",
+    "writeWarning": "Yashobora noneho gukora, guhindura no kwimura inyandiko zawe muri Trash. Buri mpinduka igumana verisiyo y’inyandiko uko yari imeze, bityo ushobora kuyisubiza inyuma. Ushobora kuyihagarika igihe icyo ari cyo cyose ku Porogaramu zihujwe.",
+    "privacy": "Ibyo Glazecalc ibika ku porogaramu zihujwe biri mu <privacy>integuza y’ibanga</privacy>. Ushobora kubona no guhagarika porogaramu zawe ku <apps>Porogaramu zihujwe</apps>.",
+    "allow": "Emerera",
+    "deny": "Ntiyemerwa",
+    "sending": "Igisubizo cyawe kiri koherezwa kuri porogaramu..."
+  },
+  "tokens": {
+    "heading": "Access tokens",
+    "intro": "Access token ituma umufasha wawe wa AI cyangwa script yawe isoma resiperi, materials, inyandiko n’ibitabo by’itanura biri kuri konti yawe, kandi, niba ubishaka, bikabihindura. Buri token ihagarara gukora ku munsi wahisemo, cyangwa ako kanya uyihagaritse.",
+    "howTo": "Uko wahuza umufasha wa AI",
+    "seeThem": "Token zawe n’porogaramu zihujwe, icyo buri imwe yakoze, na Revoke biri ku rupapuro rwa Porogaramu zihujwe.",
+    "seeThemLink": "Fungura Porogaramu zihujwe",
+    "hint": "irangira {hint}",
+    "readOnly": "Gusoma gusa",
+    "readWrite": "Gusoma no guhindura",
+    "created": "yakozwe {date}",
+    "lastUsed": "iheruka gukoreshwa {date}",
+    "neverUsed": "ntiyigeze ikoreshwa",
+    "expires": "irangira {date}",
+    "expiredOn": "yarangiye {date}",
+    "revokedOn": "yahagaritswe {date}",
+    "revoke": "Hagarika",
+    "revokeNamed": "Hagarika {name}",
+    "revokeAll": "Hagarika access tokens zose",
+    "revokeFailed": "Ikosa: token ntiyashoboye guhagarikwa. Nyamuneka ongera ugerageze.",
+    "loadFailed": "Access tokens zawe ntizashoboye gupakirwa. Nyamuneka ongera upakire paji ugerageze.",
+    "createHeading": "Kora token",
+    "name": "Izina",
+    "nameHint": "Ikintu cyo kuyitandukanya, nk’umufasha cyangwa mudasobwa iyikoreshwa.",
+    "nameCheck": "Nyamuneka ha token izina ry’inyuguti 1 kugeza kuri {most}.",
+    "expiry": "Ihagarara gukora nyuma ya",
+    "days": "{count, plural, one {umunsi #} other {iminsi #}}",
+    "expiryHint": "Tuyohereza imeri iminsi 7 mbere y’uko token ihagarara gukora.",
+    "expiryWriteHint": "{count, plural, one {Token ishobora guhindura inyandiko zawe ihagarara gukora nyuma y’umunsi # ntarengwa.} other {Token ishobora guhindura inyandiko zawe ihagarara gukora nyuma y’iminsi # ntarengwa.}}",
+    "confirmEmailFirst": "Mbere yo gukora token, emeza imeri yawe: fungura link twohererejwe kuri {email}. Tukubwira kuri iyo aderesi igihe token yakozwe n’mbere y’uko ihagarara gukora.",
+    "resend": "Ohereza link yo kwemeza ubundi",
+    "scopeNote": "Token ishobora gusoma inyandiko zawe ariko ntishobora kuzihindura.",
+    "scope": "Icyo ishobora gukora",
+    "scopeWriteNote": "Token nayo ishobora kubika inyandiko nshya, kuzihindura no kuzimura muri Trash. Buri mpinduka igumana inyandiko uko yari imeze, bityo ushobora kuyisubiza inyuma, kandi icyo token yakoze kiri ku Porogaramu zihujwe no muri Download my data. Hitamo ibi gusa ku mufasha cyangwa script wizeye ko yahindura inyandiko zawe.",
+    "confirmStep": "Kugira ngo ukore token, emeza ko uri wowe.",
+    "create": "Kora token",
+    "failed": "Ikosa: token ntiyashoboye gukorwa. Nyamuneka ongera ugerageze.",
+    "limit": "Ufite access tokens {most} zikora, ari zo nyinshi konti ishobora kugira. Hagarika imwe kugira ngo ukore indi.",
+    "newHeading": "Kopera token yawe nshya none",
+    "newText": "Ni ubwa mbere n’ubwa nyuma igaragara. Umuntu wese uyifite ashobora gusoma inyandiko zawe kugeza ihagaze gukora, bityo uyibike nk’ijambobanga, kandi uyihe gusa umufasha wawe cyangwa script yawe bwite.",
+    "newTextWrite": "Ni ubwa mbere n’ubwa nyuma igaragara. Umuntu wese uyifite ashobora gusoma no guhindura inyandiko zawe kugeza ihagaze gukora, bityo uyibike nk’ijambobanga, kandi uyihe gusa umufasha wawe cyangwa script yawe bwite.",
+    "newLabel": "Access token yawe nshya",
+    "copy": "Kopera token",
+    "copied": "Yakoperwe.",
+    "copyFailed": "Ntibishobotse kukoperwa. Toranya token uyikopere wenyine.",
+    "done": "Nayikopeye",
+    "keptHeading": "Access tokens zawe ziracyakora",
+    "keptText": "{count, plural, one {Guhindura ijambobanga ryawe ntibyahagaritse access token yawe. Niba waryahinduye kuko undi muntu ashobora kuryumva, hagarika na token.} other {Guhindura ijambobanga ryawe ntibyahagaritse access tokens zawe #. Niba waryahinduye kuko undi muntu ashobora kuryumva, zihagarike na zo.}}",
+    "keep": "Zikomeze",
+    "signOutNote": "{count, plural, one {Inahagarika access token yawe, burundu.} other {Inahagarika access tokens zawe #, burundu.}}",
+    "noConfirm": "Impinduka ziva kuri iyi token ntizisaba kwemezwa",
+    "noConfirmHint": "Ku script ukoresha wenyine. Niba wahisemo kwemeza impinduka ku Porogaramu zihujwe, iyi token ntiziba zisabwa kwemezwa na rimwe. Ushobora guhitamo ibi gusa ubu, igihe token ikorwa."
+  },
+  "confirm": {
+    "title": "Emeza impinduka",
+    "lead": "Porogaramu ihujwe na konti yawe irasaba gukora iyi mpinduka. Nta kintu gihinduka kugeza ubyemeje.",
+    "from": "Yasabwe na {name}",
+    "fromToken": "access token",
+    "fromConnectedApp": "porogaramu ihujwe",
+    "selfDescribed": "yiyandikishije ubwayo",
+    "selfDescribedNote": "Yiyandikishije ubwayo, bityo izina ryayo ni ibyo ivuga kuri yo gusa. Glazecalc ntiyayigenzuye.",
+    "asked": "Yasabwe ku {date}. Itegereza kugeza {time}, hanyuma nta kintu gihinduka.",
+    "removal": "Ibi bikuraho ikintu: inyandiko ijya muri Trash, aho ushobora kuyisubiza mu minsi 30, cyangwa material ivanwa ku materials ufite mu bubiko.",
+    "check": "Yemeza gusa niba wasabye iyi mpinduka. Niba utayisabye, yanga, kandi uhagarike porogaramu ku Porogaramu zihujwe.",
+    "approve": "Emeza impinduka",
+    "decline": "Yanga",
+    "titleBefore": "Mbere y’uko iyi porogaramu iyihindura, yitwaga “{title}”.",
+    "untitled": "(nta mutwe)",
+    "changedAgo": "{minutes, plural, =0 {Iyi porogaramu yayihinduye munsi y’umunota umwe ushize.} one {Iyi porogaramu yayihinduye umunota # ushize.} other {Iyi porogaramu yayihinduye iminota # ishize.}}",
+    "now": "Ubu:",
+    "after": "Nyuma y’impinduka:",
+    "showAll": "Erekana zose",
+    "showLess": "Erekana bike",
+    "othersHeading": "{count, plural, one {Hari impinduka # indi itegereje iva kuri {name}} other {Hari impinduka # zindi zitegereje ziva kuri {name}}}",
+    "approveAllShown": "{count, plural, one {Emeza impinduka imwe iva kuri {name}} other {Emeza impinduka # zose ziva kuri {name}}}",
+    "declineAll": "{count, plural, one {Anga impinduka imwe iva kuri {name}} other {Anga impinduka # zose ziva kuri {name}}}",
+    "decided": "Iyi mpinduka yamaze gufatirwa icyemezo.",
+    "notFound": "Nta mpinduka itegereje kuri iyi aderesi. Ishobora kuba yamaze kwemezwa cyangwa kwangwa, cyangwa yategereje iminota irenga 30, cyangwa ni iya indi konti.",
+    "signIn": "Injira kuri Glazecalc ukoresheje konti impinduka igenewe, hanyuma ufungure iyi link nanone.",
+    "signInLink": "Injira",
+    "loadFailed": "Impinduka ntiyashoboye gupakirwa. Nyamuneka ongera upakire paji ugerageze.",
+    "failed": "Ikosa: igisubizo cyawe ntigishobotse kohererezwa. Nyamuneka ongera ugerageze.",
+    "apps": "Reba porogaramu zawe zihujwe"
+  }
+}
