@@ -1780,6 +1780,79 @@ const LANGUAGES = {
         "Words of emphasis and obligation (ama hayk'aqpas, sapa kuti, -na-n) are translated back as strongly as they read."
       ]
     }
+  },
+  // Round 15a (docs/round-15-plan.md): Punjabi in Shahmukhi (Pakistan), Sindhi (Pakistan), Cebuano (Philippines).
+  'pa-Arab': {
+    language: 'Punjabi (Shahmukhi)',
+    country: 'Pakistan',
+    region: 'PK',
+    shops:
+      "Pakistani suppliers of glaze materials, kilns and clay to potters: the category and product pages of the shops in Punjabi and Urdu as printed on the bag (materials, frits, oxides, stains, clays, glazes, kilns), and the makers whose materials they sell. Lahore and Multan potters' studio pages and any Punjabi-language pottery pages found. lib/regions/suppliers.js lists no Pakistani shop yet, so the shops must be found first. Most shops print English names (frit, glaze, kiln), so write down what each one prints.",
+    termbank:
+      "Punjab Textbook Board and the Punjabi (Shahmukhi) science and art texts, the Punjabi Adabi Board (Lahore) and its term lists, the National Language Authority (Qaumi Zaban, Pakistan), the Pakistan Standards and Quality Control Authority, and Punjabi Wikipedia's ceramics articles; for software conventions (register, buttons, punctuation), Microsoft's and Google's Punjabi interface pages for Shahmukhi, where they exist.",
+    kilns:
+      "Pakistani and Lahore kiln makers' and dealers' catalogues and manuals for electric and gas kilns, the shops' kiln pages, and university and art-school ceramics course pages in Punjab; they give the words for kiln parts, controllers and firing steps. Keep Urdu kiln words (bhatti) only where a Punjabi source uses them.",
+    law: "Pakistan's law as its official texts print it (the Gazette of Pakistan, the Punjab OSH rules and the Punjab Occupational Safety and Health Act, the national Pakistan Standards): the Occupational Safety and Health standards for silica and dust (see lib/regions/workplace.js for the figures used), the poison centres and the emergency number lib/regions/safety.js prints for PK. Where the English names EU law (Directive 84/500/EEC, CLP) there is no Punjabi text: describe it plainly with the number kept. Food-contact rules: none confirmed for PK (lib/regions/food.js), so the English says so.",
+    terms:
+      'the Punjabi (Shahmukhi) term lists and textbooks ({TERMBANK}); Urdu science terms from the National Language Authority are a fallback only where a Punjabi source uses the Urdu word. For software conventions, Microsoft and Google interface guides for Punjabi (Shahmukhi) where they exist. Where a term has no Punjabi source, the English is kept (show English).',
+    notes: {
+      glossary: [
+        "Follow docs/translations/ur.md (Urdu, Pakistan, right to left, Nastaliq) and docs/translations/pa.md (Punjabi in Gurmukhi, India) as the models: the same Pakistani sources where they overlap, with the Shahmukhi terms kept apart from Gurmukhi's. Terms come first from what Pakistani shops print, then Punjabi (Shahmukhi) textbooks and Wikipedia, then Urdu sources a Punjabi writer would use. Most ceramics words have no Punjabi source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Script: Arabic letters as Shahmukhi writes them (the Punjabi letters ݙ, ݜ, ݨ, ݭ, ݯ and the rest of the Shahmukhi set), right to left; Latin words and figures keep their direction in running text. Say which Unicode letters the style sheet uses and which the Urdu page uses.',
+        'Digits: write 0 to 9 in the translation (the app writes each region\'s digits itself when it formats a number), as Urdu does. Intl gives pa-Arab Arabic-Indic digits by default: note that the app\'s choice is made at go-live, not here.',
+        'Plural forms: CLDR gives `one` (0 and 1, as Intl.PluralRules reports) and `other`. Write both forms; the noun after a number follows the style sheet.',
+        "Cones, specific gravity, numbers and dates, the formal register, and \"at most\", \"less than\" and \"at least\" as docs/translations/ur.md and fil.md give them: no figure the English lacks, no converted units, no added SK or Orton equivalents, density in g/cm³ only as the English gives it. The numbers check rejects every one.",
+        'Pitfalls to settle: glaze vs enamel vs varnish (show English for glaze unless a source gives a word); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain; whiting vs lime; the material vs the oxide; respirator vs ventilator; the app\'s guides vs a kiln\'s manual: two different words. Punjabi-Shahmukhi and Urdu share many words: where they differ, use the Punjabi one.'
+      ]
+    }
+  },
+  sd: {
+    language: 'Sindhi',
+    country: 'Pakistan',
+    region: 'PK',
+    shops:
+      "Pakistani suppliers of glaze materials, kilns and clay to potters, in Sindh (Karachi and Hyderabad studios, and online sellers): the category and product pages of the shops in Sindhi, Urdu or English as printed on the bag (materials, frits, oxides, stains, clays, glazes, kilns), and the makers whose materials they sell. lib/regions/suppliers.js lists no Pakistani shop yet, so the shops must be found first. Most shops print English names (frit, glaze, kiln), so write down what each one prints.",
+    termbank:
+      "the Sindhi Language Authority (Sindhi Boli Authority, Hyderabad) and its term lists and dictionaries, the Sindhi Adabi Board and its textbooks for Sindhi-medium science, the Sindhi Wikipedia's ceramics articles, and the Pakistan Standards and Quality Control Authority's catalogue; for software conventions (register, buttons, punctuation), Microsoft's and Google's Sindhi interface pages, where they exist.",
+    kilns:
+      "Pakistani kiln makers' and dealers' catalogues and manuals for electric and gas kilns sold in Sindh, the shops' kiln pages, and pottery and art-school course pages in Sindh; they give the words for kiln parts, controllers and firing steps. Keep Urdu kiln words only where a Sindhi source uses them.",
+    law: "Pakistan's law as its official texts print it (the Gazette of Pakistan, the Sindh Occupational Safety and Health Act and the Sindh Gazette, the national Pakistan Standards): the occupational standards for silica and dust (see lib/regions/workplace.js for the figures used), the poison centres and the emergency number lib/regions/safety.js prints for PK. Where the English names EU law (Directive 84/500/EEC, CLP) there is no Sindhi text: describe it plainly with the number kept. Food-contact rules: none confirmed for PK (lib/regions/food.js), so the English says so.",
+    terms:
+      'the Sindhi term lists and textbooks ({TERMBANK}); Urdu science terms are a fallback only where a Sindhi source uses the Urdu word. For software conventions, Microsoft and Google interface guides for Sindhi where they exist. Where a term has no Sindhi source, the English is kept (show English).',
+    notes: {
+      glossary: [
+        "Follow docs/translations/ur.md (Urdu, Pakistan, right to left) as the model, with the Sindhi sources kept apart from Urdu's: Sindhi has letters Urdu lacks (ڄ, ڏ, ڱ, ڳ and the rest of the Sindhi set), so say which letters the style sheet uses. Terms come first from what Sindh's shops print, then Sindhi textbooks and Wikipedia, then Urdu sources only where a Sindhi writer would use the word. Most ceramics words have no Sindhi source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Script: Arabic-based Sindhi letters, right to left; Latin words and figures keep their direction in running text.',
+        'Digits: write 0 to 9 in the translation (the app writes each region\'s digits itself when it formats a number). Intl gives sd Arabic-Indic digits by default: note that the app\'s choice is made at go-live, not here.',
+        'Plural forms: CLDR gives `one` and `other`, each in full, and the noun after a number follows the style sheet.',
+        "Cones, specific gravity, numbers and dates, the formal register, and \"at most\", \"less than\" and \"at least\" as docs/translations/ur.md and fil.md give them: no figure the English lacks, no converted units, no added SK or Orton equivalents. The numbers check rejects every one.",
+        'Pitfalls to settle: glaze vs enamel vs varnish (show English for glaze unless a source gives a word); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain; whiting vs lime; the material vs the oxide; respirator vs ventilator; the app\'s guides vs a kiln\'s manual: two different words.'
+      ]
+    }
+  },
+  ceb: {
+    language: 'Cebuano',
+    country: 'Philippines',
+    region: 'PH',
+    shops:
+      "Philippine suppliers of glaze materials, kilns and clay to potters in the Visayas and Mindanao, and the Cebu studios: the shops' category and product pages in Cebuano, Filipino or English as printed on the bag (materials, frits, oxides, stains, clays, glazes, kilns). The shops lib/regions/suppliers.js lists for the Philippines (Tahanan Pottery, Odangputik Pottery) are the first to read; then any Cebu or Visayan potters' pages. Most shops print English names (frit, glaze, kiln), so write down what each one prints.",
+    termbank:
+      "the Sugbo or Cebuano dictionaries and term lists (the Cebuano Wikipedia's ceramics and chemistry articles, the Cebuano Wikipedia's Seramika article, if present), the Komisyon sa Wikang Filipino's dictionary for shared words, DepEd's and DOST's Cebuano-medium or Visayan-medium science texts where they exist, and the Philippine National Standards as the Bureau of Product Standards catalogues them; for software conventions (register, buttons, spelling), the Cebuano pages of Google and Microsoft where they exist.",
+    kilns:
+      "Philippine kiln builders' and dealers' catalogues and the DOST kiln projects' pages, TESDA course pages on ceramics, and the shops' kiln pages; they give the words for kiln parts, controllers and firing steps. Give each word its Cebuano source, or show English; Filipino kiln words (hurno, pugon) are not Cebuano unless a Cebuano source uses them.",
+    law: "Philippine law as the official sources print it (lawphil.net, the Official Gazette, the DOLE and DOH websites): the Occupational Safety and Health Standards, DOLE (Rule 1070, Table 8a: the silica limit read in the Internet Archive copy, see lib/regions/workplace.js), the Department of Health and the National Poison Management and Control Center (UP-PGH, (02) 8524 1078), the 911 emergency number, and the safety data sheet rules as the DOLE and DTI print them. Where the English names EU law (Directive 84/500/EEC, CLP) there is no Cebuano text: name it as the Philippine sources do, or describe it plainly with the number kept. Food-contact rules: none confirmed for PH (lib/regions/food.js), so the English says so.",
+    terms:
+      'the Cebuano term lists and dictionaries ({TERMBANK}); the Filipino terms of the Filipino page (docs/translations/fil.md) are a fallback only where a Cebuano source uses the Filipino word. For software conventions, Google and Microsoft help pages in Cebuano where they exist. Where a term has no Cebuano source, the English is kept (show English), since Cebuano technical writing often uses English terms.',
+    notes: {
+      glossary: [
+        "Follow docs/translations/fil.md (Filipino, the Philippines) as the model: the same Philippine law and shops, with Cebuano's own words kept apart from Filipino's. Where a Cebuano word and its Filipino counterpart differ, use the Cebuano one and note the Filipino in the row. Terms come first from what the shops print, then Cebuano Wikipedia and Cebuano texts, then Filipino only where no Cebuano source exists and a Cebuano writer would use it. Most ceramics words have no Cebuano source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Plural forms: CLDR gives `one` and `other` for Cebuano, as Intl.PluralRules reports. Write both forms in full; a number takes no article or linker that the English lacks.',
+        'Numbers: decimal point and thousands comma as English (1.5, 1,000), four-digit temperatures ungrouped (1222 °C), percent with no space, dates with the month named as the English writes them. No rule may ask for figures the English lacks: no added SK or Orton equivalents, no converted units. The numbers check rejects every one.',
+        'Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK as printed; Seger only where the English says Seger. "One number hotter/cooler", never higher or lower (no source read: Native check).',
+        'Specific gravity: no Cebuano source read for the term; show English for "specific gravity (SG)" unless a source gives a word, with the English figure. Never density in kg/m³ or a litre weight.',
+        'Pitfalls to settle: glaze vs coating/paint/enamel (show English for glaze); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain (show English); the material vs the oxide; whiting vs lime; respirator vs ventilator; the app\'s guides vs a kiln\'s manual: two different words (no source read: Native check).'
+      ]
+    }
   }
 };
 
