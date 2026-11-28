@@ -14,7 +14,7 @@
     "notesLabel": "Mga nota",
     "notesPlaceholder": "Cone, atmosphere, unsa ang resulta sa test...",
     "materialsHeading": "Mga materyales",
-    "materialColumn": "Materyal",
+    "materialColumn": "Materyales",
     "amountColumn": "Gidaghanon",
     "shareColumn": "Share",
     "removeColumn": "Papason",
@@ -76,7 +76,7 @@
     "unitFor": "Unit para sa {name}",
     "units": {
       "percent": "% of base",
-      "parts": "parts",
+      "parts": "bahin",
       "grams": "grams"
     },
     "addAdditives": "Idugang ang colorants ug additives",
@@ -134,10 +134,10 @@
     "batchPounds": "Palihug isulat ang bug-at sa batch sa pounds, sama sa 2.5.",
     "batchGrams": "Palihug isulat ang bug-at sa batch, sa gramo.",
     "scaledPercent": "Karon sa porsiyento na: ang mga materyales mag-total og 100.",
-    "scaledParts": "Karon sa parts na: bug-os nga numero kung mahimo.",
+    "scaledParts": "Karon sa bahin na: bug-os nga numero kung mahimo.",
     "scaledGrams": "Karon sa gramo na para sa batch.",
     "scaledPounds": "Karon sa pounds na para sa batch, uban ang matag usa sa pounds ug ounces sa ilawom niini.",
-    "scaledPoundsParts": "Karon sa pounds na para sa batch, uban ang matag usa sa pounds ug ounces sa ilawom niini. Ang colorants nga naa sa gramo kaniadto karon naa na sa parts: pounds, sama sa mga materyales.",
+    "scaledPoundsParts": "Karon sa pounds na para sa batch, uban ang matag usa sa pounds ug ounces sa ilawom niini. Ang colorants nga naa sa gramo kaniadto karon naa na sa bahin: pounds, sama sa mga materyales.",
     "notANumber": "Ang gidaghanon para sa {name} dili numero (\"{amount}\"). Palihug ayohon una.",
     "savedNotice": "Na-save ang \"{title}\".",
     "undoSave": "Ibalik",
@@ -193,7 +193,7 @@
   "analysis": {
     "oldCopy": "Ang {name} gi-save sa mas daan nga bersyon sa Glazecalc, nga walay LOI, busa wala giapil. Idugang usab kini sa resipe aron maapil.",
     "noAnalysis": "Ang {name} walay oxide analysis nga magamit sa unity formula, busa wala giapil.",
-    "parts": "{amount} {count, plural, =1 {parts} one {parts} other {parts}}"
+    "parts": "{amount} {count, plural, =1 {bahin} one {bahin} other {bahin}}"
   },
   "library": {
     "which": "{noun, select, additives {Unsang additives} other {Unsang materyales}}",
@@ -231,7 +231,7 @@
     },
     "amounts": {
       "heading": "Isulod ang mga gidaghanon",
-      "text": "Gamita ang bisan unsang unit: porsiyento, parts o gramo. Ang proporsyon lamang ang importante sa kemikal. Ang share column nagpakita sa porsiyento sa matag materyales sa batch, ug ang total anaa ubos sa lista."
+      "text": "Gamita ang bisan unsang unit: porsiyento, bahin o gramo. Ang proporsyon lamang ang importante sa kemikal. Ang share column nagpakita sa porsiyento sa matag materyales sa batch, ug ang total anaa ubos sa lista."
     },
     "unity": {
       "heading": "Basaha ang unity formula",
@@ -246,7 +246,7 @@
       "heading": "Idugang ang colorants ug additives",
       "text": "Kini ibutang sa ibabaw sa base. Gitipigan sila uban sa resipe apan dili bahin sa unity formula. Pilia kung unsa ang matag gidaghanon:",
       "percent": "<b>% of base</b>: porsiyento sa total sa base, sama sa kadaghanan sa resipe: ang 2 nagpasabot og 2% red iron oxide.",
-      "parts": "<b>parts</b>: parehas nga unit sa mga materyales, sama sa 1 part sa base nga 3 flint ug 2 dolomite.",
+      "parts": "<b>bahin</b>: parehas nga unit sa mga materyales, sama sa 1 part sa base nga 3 flint ug 2 dolomite.",
       "grams": "<b>grams</b>: bug-at, sa samang batch sa mga materyales.",
       "count": "Ang pipila ka calculator nag-ihap sa colorants sa unity formula ug ang pipila dili. Tiki-i ang <b>Count colorants and additives in it</b>, ubos sa Unity formula heading, aron ihapon sila sumala sa ilang bug-at sa batch: ang ilang colorant oxides, sama sa CoO, CuO ug MnO, mosumada sa fluxes. Ibilin kini nga wala aron itandi sa calculator nga dili nag-ihap niini. Ang pagpili gitipigan uban sa resipe."
     },
@@ -255,7 +255,7 @@
       "percent": "<b>To percent</b>: ang mga materyales mag-total og 100.",
       "parts": "<b>To parts</b>: ang pinakagamay nga bug-os nga numero nga mohaum, sama sa 3 flint ug 2 dolomite; ang materyales nga dili mo-divide nga hingpit magpabilin sa eksaktong gidaghanon niini, sama sa 1.477.",
       "batch": "<b>Scale to a batch</b>: isulat ang bug-at, sama sa 500 g, aron makuha ang mga gramo nga timbangon. Uban ang bug-at sa pounds ug ounces (ubos sa Settings sa imong account page), isulat ang pounds, sama sa 12.5: mahimong pounds ang mga gidaghanon, ug ang matag usa makita sa pounds ug ounces sa ilawom niini.",
-      "text": "Ang matag gidaghanon mausab sa usa ka higayon, hangtod lima ka decimal, ug ang unity formula magpabilin nga pareho. Ang colorants sa parts o gramo mausab uban sa materyales; ang naa sa % of base magpabilin sa parehas, tungod kay ang porsiyento sa base parehas sa bisan unsang scale."
+      "text": "Ang matag gidaghanon mausab sa usa ka higayon, hangtod lima ka decimal, ug ang unity formula magpabilin nga pareho. Ang colorants sa bahin o gramo mausab uban sa materyales; ang naa sa % of base magpabilin sa parehas, tungod kay ang porsiyento sa base parehas sa bisan unsang scale."
     },
     "save": {
       "heading": "I-save",
@@ -306,7 +306,7 @@
     "notANumber": "Ang gidaghanon para sa {name} dili numero (\"{amount}\").",
     "noWeights": "Busa walay bug-at nga i-print. Ayohon una sa resipe.",
     "materials": "Mga materyales",
-    "material": "Materyal",
+    "material": "Materyales",
     "amount": "Gidaghanon",
     "share": "% of base",
     "weigh": "Timbangon",
@@ -399,7 +399,7 @@
     "noUnity": "Ang {title} walay unity formula: {problem}",
     "warning": "{title}: {warning}",
     "materialsOf": "Mga materyales sa {title}",
-    "material": "Materyal",
+    "material": "Materyales",
     "amount": "Gidaghanon",
     "share": "% of base",
     "additives": "<b>Colorants ug additives:</b> {list}"
@@ -461,7 +461,7 @@
     "whitingProbably": "Sa {percent}% lagmit mo-pinhole o mo-blister kini ug mogawas nga uga, matte o chalky.",
     "whitingTends": "Sa {percent}% kasagaran mo-pinhole o mo-blister kini ug mogawas nga uga, matte o chalky.",
     "whitingFix": "Ang calcium gikan sa frit o gikan sa wollastonite makalikay sa duha. (5% mao ang giya sa app niini; wala'y gi-publish nga limitasyon nga naghatag niini.)",
-    "fluorine": "Ang {name} mogawas ug fluorine samtang nagpaputok. Pagmaayo-a ang bentilasyon sa kiln, o gamita ang materyales nga walay fluorine puli niini.",
+    "fluorine": "Ang {name} mogawas ug fluorine samtang nagpaputok. Pagmaayo-a ang bentilasyon sa kiln, o gamita ang materyales nga walay fluorine pulli niini.",
     "clayLowWas": "Gamay ra ang raw clay niini ({clay}%); ang daan nga resipe adunay {was}%.",
     "clayLow": "Gamay ra ang raw clay niini ({clay}%).",
     "clayNoneWas": "Walay raw clay kini; ang daan nga resipe adunay {was}%.",
@@ -811,7 +811,7 @@
     "titleLabel": "Ngalan",
     "include": "I-save kini nga resipe",
     "pastedLine": "Linya {line} sumala sa gi-paste:",
-    "materialFor": "Materyal para sa “{name}”",
+    "materialFor": "Materyales para sa “{name}”",
     "chooseOption": "Pilia ang materyales…",
     "leaveOut": "Ibilin kini nga linya nga wala",
     "closest": "Labing duol",
@@ -892,7 +892,7 @@
     "print": "I-print",
     "printTitle": "Ang matag tile: {batch} sa base, ug ang dugang niini sa ibabaw.",
     "tileHeading": "Tile {number}: {shares}",
-    "materialColumn": "Materyal",
+    "materialColumn": "Materyales",
     "weightColumn": "Bug-at",
     "saveHeading": "I-save ang mga tile isip mga resipe",
     "saveHelp": "Tiki-i ang mga tile nga gusto nimo ipadayon, sa drowing sa ibabaw. Ang matag usa i-save isip resipe sa porsiyento.",
@@ -930,7 +930,7 @@
     "intro": "Ang unity (Seger) formula naghatag sa glaze isip moles sa matag oxide, gi-scale aron ang fluxes niini mototal og 1. Ania ang mga lakang, uban ang mga numero niini nga resipe; ang Glazecalc mo-kalkula sa iyang kaugalingon sa samang paagi.",
     "gramsHeading": "Kuhaa ang gidaghanon isip gramo",
     "gramsText": "Basaha ang matag gidaghanon isip gramo sa materyales. Bisan unsang gidak-on sa batch mohatag ug samang unity formula, tungod kay ang matag numero bahinon sa total sa fluxes sa katapusan.",
-    "material": "Materyal",
+    "material": "Materyales",
     "grams": "Gramo",
     "total": "Total",
     "molesHeading": "Pangitaa ang moles sa matag oxide sa matag materyales",
@@ -1018,7 +1018,7 @@
     "highCone": "Ngadto sa cone",
     "noHigh": "Walay taas nga cone",
     "notStated": "Wala gihatag",
-    "peak": "Pinakataas nga temperatura ({unit})",
+    "peak": "Peak temperature ({unit})",
     "lowTemperature": "Gikan sa ({unit})",
     "highTemperature": "Ngadto sa ({unit})",
     "rangeToggle": "Usa ka range",
@@ -1039,7 +1039,7 @@
     },
     "rate": "Rate sa katapusang oras ({unit} kada oras)",
     "hold": "Hold sa peak (minuto)",
-    "schedule": "Mga nota sa schedule",
+    "schedule": "Mga nota sa iskedyul",
     "schedulePlaceholder": "Hold 10 minuto, hinay nga pabugnaw...",
     "witness": "Gikumpirma sa witness cone",
     "foodSurface": "Para sa ibabaw nga gamiton sa pagkaon (liner)",

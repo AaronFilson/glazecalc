@@ -190,7 +190,7 @@ Ang **IARC group** usa ka klasipikasyon sa kanser: Group 1 nagpasabot og “maka
 Table: Mga materyales sa glaze nga nagkinahanglan og dugang nga pag-amping
 Label: Mga materyales nga nagkinahanglan og labing daghang pag-amping
 
-| Materyal                              | Peligro                                                                                                                                                                                                                                                                                     | Pag-amping                                                                                                                                        |
+| Materyales                            | Peligro                                                                                                                                                                                                                                                                                     | Pag-amping                                                                                                                                        |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Lead nga compounds ug lead frits      | “Highly toxic by inhalation or ingestion”; kung gipaputok ngadto sa stoneware nga temperatura, mo-vaporize ang lead.                                                                                                                                                                        | Likayi; giingon sa Digitalfire nga eksperto lang. Ipalagpot nga ang bisan unsang glaze nga dili markahan og “lead-free” o “leadless” adunay lead. |
 | Barium carbonate                      | Dili matunaw sa tubig apan matunaw sa asido sa tiyan; makaapekto sa kasing-kasing ug mga kaunoran (dili regular nga tibok sa kasing-kasing, ubos nga potassium).                                                                                                                            | Barium frit o strontium kung motugot ang resipe; respirator; lalagyan nga adunay label.                                                           |
@@ -239,7 +239,7 @@ Ang pictograms ug hazard statements gikan sa **GHS** (Globally Harmonized System
 - **“Not classified” dili pareho sa “walay kadaot”.** Ang nahuman nga glaze nga walay pictograms nagahimo gihapon og silica nga abog kung uga.
 
 > [!NOTE]
-> Kini nga giya nagtigom sa gi-publish nga tambag, apan dili kini puli sa safety data sheet sa materyales, sa manwal sa imong kiln o sa imong lokal nga lagda. Kung magkalainlain kini sa imong nabasa dinhi, sunda kadto.
+> Kini nga giya nagtigom sa gi-publish nga tambag, apan dili kini pulli sa safety data sheet sa materyales, sa manwal sa imong kiln o sa imong lokal nga lagda. Kung magkalainlain kini sa imong nabasa dinhi, sunda kadto.
 
 ## Opisyal nga giya matag rehiyon {#official-guidance}
 

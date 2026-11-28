@@ -102,11 +102,11 @@ Label: Ratio sa silica ngadto sa alumina
 
 | Ratio | Ang basa sa Glazy                                    |
 | ----: | ---------------------------------------------------- |
-| Mga 9 | Nagsugyot ug makintab nga tunaw, kung igo ang kainit |
+| Mga 9 | Nagsugyot ug gloss nga tunaw, kung igo ang kainit |
 |   5–7 | Kasagaran sa daghang lig-on nga stoneware nga glaze  |
 |   3–5 | Mahimong matte o underfired                          |
 
-Wala isulti sa Glazy kung unsang cone kini ang mga figure. Basaha kini isip hapit nga giya para sa stoneware nga glaze, mga cone 6–10. Nag-ingon ang Digitalfire nga ang ratio nga labaw sa mga 8 lagmit makintab, apan ang glaze nga adunay boron mahimong makintab sa 8 o ubos pa, ug ang low-fire nga usa bisan sa 6. Ang ratio nga 5–7 dili magtagna sa gloss o matte ra pinaagi sa kaugalingon: ang fluxes, ang boron ug ang cone tanan mo-usab sa linya. Ang Glazy nagtudlo ug kasagarang balanse sa flux alang sa stable nga glaze nga 0.2 R₂O uban ang 0.8 RO, hangtod 0.3 R₂O uban ang 0.7 RO. Ang mas daghang alkali mohimo sa tunaw nga mas likido ug mopataas sa expansion niini, ug busa sa risgo sa crazing.
+Wala isulti sa Glazy kung unsang cone kini ang mga figure. Basaha kini isip hapit nga giya para sa stoneware nga glaze, mga cone 6–10. Nag-ingon ang Digitalfire nga ang ratio nga labaw sa mga 8 lagmit gloss, apan ang glaze nga adunay boron mahimong gloss sa 8 o ubos pa, ug ang low-fire nga usa bisan sa 6. Ang ratio nga 5–7 dili magtagna sa gloss o matte ra pinaagi sa kaugalingon: ang fluxes, ang boron ug ang cone tanan mo-usab sa linya. Ang Glazy nagtudlo ug kasagarang balanse sa flux alang sa stable nga glaze nga 0.2 R₂O uban ang 0.8 RO, hangtod 0.3 R₂O uban ang 0.7 RO. Ang mas daghang alkali mohimo sa tunaw nga mas likido ug mopataas sa expansion niini, ug busa sa risgo sa crazing.
 
 ### Loss on ignition
 
@@ -129,7 +129,7 @@ Ang mas daan nga mga libro nagbuhat niini nga aritmetika pinaagi sa kamot, uban 
 
 ## Limits and the Stull chart {#stull-chart}
 
-Ang **Stull chart** usa ka mapa sa mga glaze. Duha ka axis niini, ang duha gikan sa unity formula: silica (SiO₂) sa ubos ug alumina (Al₂O₃) sa kilid. Ang matag glaze usa ka punto. Ang mapa gibahin ngadto sa mga region, sama sa matte, bright (makintab), underfired ug crazed. Ang [recipe page](/recipe) sa Glazecalc nagdrowing sa imong glaze niini.
+Ang **Stull chart** usa ka mapa sa mga glaze. Duha ka axis niini, ang duha gikan sa unity formula: silica (SiO₂) sa ubos ug alumina (Al₂O₃) sa kilid. Ang matag glaze usa ka punto. Ang mapa gibahin ngadto sa mga region, sama sa matte, bright (gloss), underfired ug crazed. Ang [recipe page](/recipe) sa Glazecalc nagdrowing sa imong glaze niini.
 
 ::stull-chart
 
@@ -205,7 +205,7 @@ Label: Kasagarang colorant
 
 Tinuod nga magkalahi ang gidaghanon sa cobalt ug chrome. Nag-ingon ang Glazy nga 0.1% nga cobalt igo na para sa asul; ang Glendale Community College naghatag ug ½–2% o ½–3% depende sa atmosphere; si Birdie Boone, sa Pottery Making Illustrated, nag-ingon ug 3% o ubos pa. Para sa chrome, nag-ingon si Boone ug ubos sa 0.5% ug ang Glendale 2–3%. Ang luwas nga pamaagi mao ang pagsugod ubos ug pagbuhat ug **line blend**: usa ka laray sa test tile nga nag-usab ug usa ka sangkap gikan sa gamay ngadto sa daghan.
 
-Ang base nga glaze nag-usab sa kolor. Ang makintab, tin-aw nga base naghatag ug labing hayag nga kolor; ang satin ug matte nga base, kasagaran mas taas ug alumina, nagpahuyang niini. Ang magnesium mopaduol sa cobalt ngadto sa purple, ang zinc mogawas nga brown ang chrome, ug ang chrome uban ang tin mohatag ug pink.
+Ang base nga glaze nag-usab sa kolor. Ang gloss, tin-aw nga base naghatag ug labing hayag nga kolor; ang satin ug matte nga base, kasagaran mas taas ug alumina, nagpahuyang niini. Ang magnesium mopaduol sa cobalt ngadto sa purple, ang zinc mogawas nga brown ang chrome, ug ang chrome uban ang tin mohatag ug pink.
 
 ### Opacifier
 
