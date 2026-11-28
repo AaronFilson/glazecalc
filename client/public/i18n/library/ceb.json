@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "I-type ang formula gamit ang yano nga numero, sama sa {typed}: ang gidaghanon makita isip subscript, {shown}. Aron ihiusa ang mga bahin sa formula, sama sa {joined}, kopyaha kini nga tuldok:",
+    "relatedTo": "Nalambigit sa",
+    "notes": "Mga nota",
+    "loi": "Loss on ignition (LOI), %",
+    "molecularWeight": "Molecular weight sa raw formula (gigamit ra kung blangko ang LOI)",
+    "formulaHeading": "Ang formula, napaputok",
+    "oxideSelection": "Oksido",
+    "noOxide": "wala",
+    "addOxide": "Idugang ang oksido sa lista",
+    "formulaIn": "Ang formula niini anaa sa",
+    "percent": "Porsiyento",
+    "molecular": "Molecular (unity)",
+    "amount": "gidaghanon",
+    "removeOxide": "Papason",
+    "removeOxideName": "Papason ang {oxide} sa formula",
+    "save": "I-save",
+    "elements": "Mga elemento",
+    "removeNote": "Ang gitipigan nga mga resipe adunay ilang kaugalingong kopya, mao nga dili kini mausab.",
+    "saveFailed": "Sayop: napakyas ang hangyo ngadto sa server."
+  },
+  "material": {
+    "title": "Mga materyales",
+    "lead": "Imong kaugalingong hilaw nga materyales, gisulod isip chemical formula o oxide analysis.",
+    "newHeading": "Idugang ug materyales",
+    "name": "Ngalan",
+    "rawFormula": "Raw formula",
+    "weightsNote": "Ang equivalent ug fired weights kuwentahon gikan sa formula ug LOI kung imong i-save.",
+    "mineHeading": "Akong materyales",
+    "none": "Wala pa. Ang mga materyales nga idugang nimo sa ubos mahimong ibutang sa imong mga resipe, kilid sa standard nga mga materyales.",
+    "rawFormulaColumn": "Raw formula",
+    "standardHeading": "Standard nga mga materyales",
+    "fetchFailed": "Naay sayop sa pagkuha sa impormasyon sa mga materyales.",
+    "standardFetchFailed": "Naay sayop sa pagkuha sa impormasyon sa standard nga mga materyales.",
+    "saved": "Malampuson. Nadugang ang materyales sa database."
+  },
+  "additive": {
+    "title": "Mga additive ug colorant",
+    "lead": "Mga colorant ug opacifier nga gisukod sa ibabaw sa base nga resipe, sama sa cobalt o tin oxide. Ang resipe mahimong ilikay sila sa unity formula o iapil sila niini.",
+    "newHeading": "Idugang ug additive o colorant",
+    "name": "Ngalan",
+    "formulaAsSold": "Formula, sumala sa gibaligya",
+    "noChemistry": "Walay oxide analysis, sama sa komersyal nga stain: ilikay kini sa unity formula",
+    "firedNote": "Isulod kung unsa kini ihatag sa glaze human mapaputok: ang itom nga cobalt oxide, {asSold}, mao ang {fired} nga adunay {loi}% nga LOI. Ang resipe unya mahimo na kini iapil sa unity formula.",
+    "mineHeading": "Akong mga additive ug colorant",
+    "none": "Wala pa. Ang mga additive nga idugang nimo sa ubos mahimong ibutang sa imong mga resipe, kilid sa standard nga mga additive.",
+    "standardHeading": "Standard nga mga additive",
+    "fetchFailed": "Naay sayop sa pagkuha sa impormasyon sa mga additive.",
+    "standardFetchFailed": "Naay sayop sa pagkuha sa impormasyon sa standard nga mga additive.",
+    "saved": "Malampuson. Nadugang ang additive sa database."
+  }
+}

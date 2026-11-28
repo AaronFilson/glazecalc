@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Mag-sign in",
+    "keepHeading": "Itipig ang trabaho",
+    "signUpHeading": "Himoa ang account",
+    "signInLead": "Maayong pagbalik sa notebook sa glaze.",
+    "keepLead": "Itipig ang tanan nga nahimo isip {name}: idugang ang email ug password. Libre gihapon.",
+    "signUpLead": "Libre. Ang mga resipe, materyales ug nota gitipigan nga pribado sa account.",
+    "trialNote": "Naa na bay account? Ang pag-sign in magdala sa nahimo isip {name} ngadto niini. Bag-o ba dinhi? <signup>Himoa ang account</signup> aron matipigan kini hinuon.",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "Labing menos 8 karakter.",
+    "confirmation": "Kumpirmahi ang password",
+    "keepSignedIn": "Pabilina ako nga naka-sign in niini nga device",
+    "passwordMissing": "Isulod ang password.",
+    "createAccount": "Himoa ang account",
+    "signIn": "Mag-sign in",
+    "haveAccount": "Naa na bay account? <signin>Mag-sign in</signin>",
+    "privacy": "Ang email ug ang gitipigan gigamit lamang aron mapadagan ang account, ug gitipigan uban sa Amazon Web Services sa US. <privacy>Giunsa pagdumala sa Glazecalc ang datos</privacy>",
+    "terms": "Pinaagi sa paghimo og account, mouyon sa <terms>Mga termino sa paggamit</terms>.",
+    "dataNotice": "Ang Glazecalc usa ka libre, open-source nga proyekto, ug ang mga account gitipigan sa mga server sa United States. Mabasa ang mga giya ug masulayan ang calculator nga walay account, o padagana ang kaugalingong kopya. Ang pagdesisyon kung maghimo og account dinhi kaugalingong desisyon sa tiggamit, ug wala modawat ang proyekto sa responsibilidad alang niini. <where>Asa gitipigan ang account, ug ang pagpili</where>",
+    "forgot": "Nakalimtan ang password? I-reset kini",
+    "newHere": "Bag-o dinhi? <signup>Himoa ang libre nga account</signup>",
+    "signUpFailed": "Sayop: dili mahimo ang account.",
+    "signInFailed": "Sayop: dili makasign in.",
+    "or": "o",
+    "passkeySignIn": "Mag-sign in gamit ang passkey",
+    "passkeyHint": "Ang passkey mogamit sa fingerprint, nawong o screen lock imbes sa password. Idugang usa sa pahina sa account."
+  },
+  "secondStep": {
+    "heading": "Two-step sign-in",
+    "signingInAs": "Sakto ang password. Usa pa ka lakang aron makasign in isip {email}.",
+    "leadCode": "Ablihi ang authenticator app ug isulod ang code nga gipakita niini para sa Glazecalc.",
+    "leadPasskey": "Gamita ang passkey aron mahuman ang pag-sign in.",
+    "leadRecovery": "Isulod ang usa sa mga recovery code nga gitipigan kung gi-on ang two-step sign-in. Matag code molihok sa makausa.",
+    "code": "Code gikan sa authenticator app",
+    "codeHint": "{digits} digit. Bag-ong code ang mopakita matag 30 segundo.",
+    "codeFormat": "Isulod ang {digits}-digit nga code gikan sa authenticator app.",
+    "recoveryCode": "Recovery code",
+    "recoveryHint": "Susama kini sa abcde-12345.",
+    "recoveryMissing": "Isulod ang usa sa mga recovery code.",
+    "finish": "Tapuson ang pag-sign in",
+    "usePasskey": "Gamita ang passkey",
+    "noPasskeysHere": "Dili magamit sa kini nga browser ang passkey. Gamita ang laing paagi sa ubos, o mag-sign in sa device nga makagamit niini.",
+    "useRecovery": "Gamita ang recovery code imbes",
+    "useApp": "Gamita ang authenticator app imbes",
+    "startOver": "Sugdi pag-usab",
+    "reloadNote": "Kini nga lakang maghulat ug {minutes} minuto. Kung mobiya o mo-reload niini nga panid, kinahanglan isulod pag-usab ang password.",
+    "expired": "Dugay kaayo ang pag-sign in. Isulod pag-usab ang password."
+  },
+  "passkey": {
+    "cancelled": "Wala gamita ang passkey: gikansela o nag-timeout ang hangyo, o walay passkey para sa Glazecalc sa kini nga device. Sulayi usab, o gamita ang laing paagi.",
+    "registered": "Naa na sa account ang kini nga passkey.",
+    "browserFailed": "Dili magamit sa kini nga browser ang passkey. Sulayi usab, o gamita ang laing paagi."
+  },
+  "forgot": {
+    "heading": "I-reset ang password",
+    "checkInbox": "Susiha ang inbox ug junk folder. Kung walay moabot, susiha ang address ug hangyoa pag-usab.",
+    "intro": "Isulod ang email sa account, ug ipadala ang link aron mapili ang bag-ong password.",
+    "email": "Email:",
+    "send": "Ipadala ang reset link",
+    "back": "Balik sa pag-sign in",
+    "failed": "Sayop: dili mapadala ang reset email. Sulayi usab."
+  },
+  "reset": {
+    "heading": "Pili ug bag-ong password",
+    "signIn": "Mag-sign in",
+    "incomplete": "Kini nga panid nanginahanglan sa link gikan sa reset password email, ug kini wala kompleto.",
+    "askAgain": "Hangyoa ang bag-ong link",
+    "password": "Bag-ong password:",
+    "confirmation": "Kumpirmahi ang bag-ong password:",
+    "save": "I-save ang bag-ong password",
+    "hint": "Labing menos 8 karakter. Ang tanang device nga naka-sign in sa account ma-sign out.",
+    "failed": "Sayop: dili mausab ang password. Sulayi usab.",
+    "secondStep": "Kung ang account naggamit og two-step sign-in, kinahanglan gihapon ang authenticator app, passkey o recovery code aron makasign in."
+  },
+  "account": {
+    "trialTitle": "Trial",
+    "trialLead": "Gisulayan ang Glazecalc isip {name}.",
+    "keepHeading": "Itipig ang trabaho",
+    "keepText": "Kini nga trial ug ang tanan nga naa niini mapapas sa {date}. Himoa ang libre nga account aron matipigan kini: ang mga resipe, materyales ug nota magpabilin sama sa karon, ug ang {name} magpabilin nga display name.",
+    "createAccount": "Himoa ang account",
+    "title": "Account",
+    "signedInAs": "Naka-sign in isip {email}.",
+    "contents": "Sa kini nga panid",
+    "changeHeading": "Usba ang password",
+    "current": "Karon nga password",
+    "currentMissing": "Isulod ang karon nga password.",
+    "password": "Bag-ong password",
+    "passwordHint": "Labing menos 8 karakter. Ang ubang device nga naka-sign in sa kini nga account mahimong ma-sign out.",
+    "confirmation": "Kumpirmahi ang bag-ong password",
+    "change": "Usba ang password",
+    "changeFailed": "Sayop: dili mausab ang password. Sulayi usab.",
+    "deleteHeading": "Delete my account",
+    "deleteText": "Mapapas niini ang account ug tanan nga gitipigan: mga resipe, materyales, additive, nota, log sa pagpaputok ug tambag. Dili kini mabawi.",
+    "deletePassword": "Password, aron kumpirmahon",
+    "deletePasswordMissing": "Isulod ang password aron kumpirmahon.",
+    "delete": "Delete my account",
+    "deleteFailed": "Sayop: dili mapapas ang account. Sulayi usab.",
+    "unverifiedHeading": "Kumpirmahi ang email",
+    "unverifiedText": "Gipadala ang link ngadto sa {email} sa pagbuhat sa kini nga account. Ablihi kini aron kumpirmahon nga kaniya ang address. Hangtod niadto, ang mail ipadala lang kung gihangyo, sama sa reset sa password.",
+    "resend": "Ipadala pag-usab ang link",
+    "resendFailed": "Sayop: dili mapadala ang link. Sulayi usab.",
+    "emailHeading": "Usba ang email",
+    "emailText": "Ang link ipadala ngadto sa bag-ong address, ug mausab ang email kung ablihan kini. Gipahibalo usab ang kasamtangang address. Ang tanang device nga naka-sign in sa kini nga account mahimong ma-sign out.",
+    "newEmail": "Bag-ong email",
+    "emailPassword": "Password, aron kumpirmahon",
+    "emailSend": "Ipadala ang link",
+    "emailFailed": "Sayop: dili mapadala ang link. Sulayi usab.",
+    "signOutHeading": "Mag-sign out sa tanan nga device",
+    "signOutText": "Ma-sign out ka sa tanang device, lakip niini nga device, ug mohunong ang mga access token ug share link. Gamita kini kung nawala ang device o kung naghunahuna nga may laing tawo nga naa ang sign-in.",
+    "signOutButton": "Mag-sign out sa tanan nga device",
+    "signOutFailed": "Sayop: dili makasign out. Sulayi usab.",
+    "confirmStep": "Naka-on ang two-step sign-in, busa kumpirmahon nga kaniya ang account: ang password ug usa ka ikaduhang lakang."
+  },
+  "mfa": {
+    "heading": "Two-step sign-in",
+    "intro": "Maghangyo og ikaduhang lakang sa pag-sign in, dugang sa password: usa ka code gikan sa authenticator app, o usa ka passkey. Busa ang bisan kinsa nga makakat-on sa password dili gihapon makasulod.",
+    "loadFailed": "Dili makarga ang two-step sign-in. I-reload ang panid.",
+    "on": "Naka-on ang two-step sign-in.",
+    "onText": "Mag-sign in gamit ang password ug usa ka ikaduhang lakang, o usa ra ka passkey.",
+    "off": "Naka-off ang two-step sign-in.",
+    "badgeOn": "Naka-on",
+    "badgeOff": "Naka-off",
+    "offText": "Aron i-on, i-set up ang authenticator app o idugang ang passkey.",
+    "confirmEmailFirst": "Kumpirmahi una ang email, sa ibabaw. Gamiton kini aron pahibalo bahin sa mga pagbag-o sa paagi sa pag-sign in, ug aron motabang kung mawala ang ikaduhang lakang.",
+    "appHeading": "Authenticator app",
+    "appText": "Ang app sa phone o sa password manager mopakita og bag-ong code matag 30 segundo, aron isulod kung mag-sign in.",
+    "addApp": "I-set up ang authenticator app",
+    "removeApp": "Papason ang authenticator app",
+    "added": "Gidugang kaniadtong {date}.",
+    "lastUsed": "Katapusang gigamit kaniadtong {date}.",
+    "notUsed": "Wala pa gigamit.",
+    "passkeysHeading": "Passkey",
+    "passkeysText": "Ang passkey mag-sign in gamit ang fingerprint, nawong o screen lock, niini nga device o sa phone. Mahimong kini ang ikaduhang lakang, o mag-sign in mag-inusara, nga walay password.",
+    "noPasskeysHere": "Dili makagama o makagamit sa passkey ang kini nga browser. Sulayi ang laing browser o device.",
+    "addPasskey": "Idugang ang passkey",
+    "removePasskey": "Papason ang passkey",
+    "rename": "Usba ang ngalan",
+    "remove": "Papason",
+    "renameLabel": "Bag-ong ngalan para sa “{name}”",
+    "saveName": "I-save ang ngalan",
+    "name": "Ngalan sa passkey",
+    "nameHint": "Aron mailhan ang mga passkey, sama sa “Laptop” o “Phone”.",
+    "nameCheck": "Hatagi ang passkey og ngalan nga 1 ngadto sa {most} karakter.",
+    "passkeyLimit": "Adunay {most} passkey, ang labing daghan nga mahimo sa account. Papason ang usa aron makadugang og lain.",
+    "codesTitle": "Recovery code",
+    "codesLeft": "{count, plural, one {# sa {total} recovery code ang nahabilin.} other {# sa {total} recovery code ang nahabilin.}} Kung dili magamit ang app o passkey, ang code ang magpasig-in imbes. Matag code molihok sa makausa.",
+    "codesLow": "Dali nga maghimo og bag-ong code. Kung maubos kini ug mawala ang app ug passkey, dili na makasign in.",
+    "newCodes": "Maghimo og bag-ong recovery code",
+    "offHeading": "Pag-off niini",
+    "offWhat": "Magpabilin nga naka-on ang two-step sign-in samtang naa ang authenticator app o passkey. Ang pagtangtang sa katapusan niini mopa-off niini, ug dayon:",
+    "offPassword": "Ang pag-sign in kinahanglan lang ang password, busa ang bisan kinsa nga makakat-on niini makasign in.",
+    "offCodes": "Mohunong sa paggana ang recovery code.",
+    "offSignOut": "Ang tanang laing device nga naka-sign in sa account ma-sign out. Kini nga device magpabilin nga naka-sign in.",
+    "offEmail": "Ang email gipadala nga napa-off na kini.",
+    "offRemoveApp": "I-off ang two-step sign-in (mapapas ang app)",
+    "offRemoveAppFirst": "Papason ang app, aron masugdan ang pag-off niini",
+    "offPasskeys": "{count, plural, =1 {Aron i-off, papason ang passkey ubos sa Passkey, sa ibabaw.} one {Aron i-off, papason ang passkey ubos sa Passkey, sa ibabaw.} other {Aron i-off, papason ang # passkey ubos sa Passkey, sa ibabaw.}}",
+    "offPasskeysToo": "{count, plural, =1 {Adunay usab passkey: papason kini ubos sa Passkey, sa ibabaw, ingon man sa app.} one {Adunay usab passkey: papason kini ubos sa Passkey, sa ibabaw, ingon man sa app.} other {Adunay usab # passkey: papason sila ubos sa Passkey, sa ibabaw, ingon man sa app.}}",
+    "addAppText": "Aron mag-set up og authenticator app, kumpirmahi una nga ang tiggamit kini.",
+    "removeAppText": "Aron mapapas ang authenticator app, kumpirmahi nga ang tiggamit kini.",
+    "addPasskeyText": "Ngalanan ang passkey ug kumpirmahi nga ang tiggamit kini. Dayon mangayo ang browser nga himoon ang passkey.",
+    "removePasskeyText": "Aron mapapas ang passkey nga “{name}”, kumpirmahi nga ang tiggamit kini.",
+    "newCodesText": "Ang bag-ong code mopuli sa daan, nga mohunong sa paggana. Kumpirmahi nga ang tiggamit kini.",
+    "lastFactor": "Kini ang katapusang ikaduhang lakang, busa mo-off ang two-step sign-in ug mohunong sa paggana ang recovery code.",
+    "continue": "Padayon",
+    "cancel": "Kanselahon",
+    "password": "Password",
+    "factorLegend": "Ug ang ikaduhang lakang",
+    "passkeyNext": "Mangayo ang browser og passkey kung magpadayon.",
+    "passkeyReadyText": "Salamat. Karon himoa ang passkey nga “{name}”: kung pindota ang buton, mangayo ang browser og fingerprint, nawong o screen lock, o ang phone. Kung dili kini molihok, sulayi pag-usab sulod sa {minutes} minuto nga dili na mo-kumpirma pag-usab.",
+    "passkeyCreate": "Karon idugang ang passkey",
+    "useApp": "Gamita ang authenticator app imbes",
+    "usePasskey": "Gamita ang passkey imbes",
+    "useRecovery": "Gamita ang recovery code imbes",
+    "failed": "Sayop: dili mahimo ang pagbag-o. Sulayi usab.",
+    "setupHeading": "I-set up ang authenticator app",
+    "setupOpen": "Ablihi ang authenticator app ug pilia ang pagdugang og account.",
+    "setupScan": "I-scan kini nga QR code gamit ang app, o i-type ang key.",
+    "setupTap": "I-tap ang buton aron idugang ang Glazecalc ngadto sa authenticator app o password manager niini nga phone.",
+    "showQr": "Ipakita ang QR code, aron i-set up sa laing device",
+    "setupScanOther": "I-scan kini gamit ang authenticator app sa laing device.",
+    "qrAlt": "QR code para sa pagdugang sa Glazecalc ngadto sa authenticator app",
+    "key": "Key",
+    "copyKey": "Kopyaha ang key",
+    "openInApp": "Idugang ngadto sa authenticator app niini nga device",
+    "clipboardNote": "Ang nakopya nga teksto mahimong magpabilin sa clipboard history ug mo-abot sa laing device. I-paste kini direkta sa password manager, dayon i-clear ang clipboard history.",
+    "setupCode": "Isulod ang {digits}-digit nga code nga karon gipakita sa app para sa Glazecalc",
+    "setupFinish": "Tapuson ang pag-set up",
+    "codesHeading": "Mga recovery code",
+    "codesText": "Tipigi kini sa luwas nga lugar, sama sa password manager, o i-print ug tipigi uban sa mga papeles. Kung dili magamit ang app o passkey, ang code ang magpasig-in imbes. Matag code molihok sa makausa. Gipakita kini karon lang.",
+    "print": "I-print ang mga code",
+    "printNote": "Matag code molihok sa makausa. Tipigi kini nga panid sa luwas nga lugar.",
+    "download": "I-download isip text file",
+    "copy": "Kopyaha ang mga code",
+    "copied": "Nakopya na.",
+    "copyFailed": "Dili makopya. Pilia ang teksto ug kopyaha kini.",
+    "saved": "Natipigan na sila",
+    "fileTitle": "Recovery code sa Glazecalc para sa {email}",
+    "fileNote": "Matag code molihok sa makausa. Tipigi kini nga file sa luwas nga lugar."
+  },
+  "export": {
+    "heading": "I-download ang akong datos",
+    "text": "Itipig ang kopya sa tanang gitipigan sa account isip usa ka file: ang mga detalye, setting, materyales nga anaa na, resipe, materyales, additive, nota, log sa pagpaputok, tambag ug trash. Wala kini maglakip sa password. Ipabilin ang file sa pribadong lugar, tungod kay naglakip kini sa tanang gitipigan.",
+    "json": "I-download ang tanan (JSON)",
+    "csvText": "O itipig ang spreadsheet sa mga resipe lang o kaugalingong materyales lang, aron maablihan sa Excel, Numbers o Sheets.",
+    "recipes": "Mga resipe (CSV)",
+    "materials": "Mga materyales (CSV)"
+  },
+  "import": {
+    "heading": "I-import ang akong datos",
+    "text": "Ibalhin ang mga rekord gikan sa Glazecalc data file (ang JSON file gikan sa I-download ang akong datos) ngadto sa kini nga account: gikan sa laing account, o kopya nga natipigan. Makita kung unsa ang sulod sa dili pa idugang ang bisan unsa.",
+    "never": "Rekord ra ang ma-import, ug kung pilion, mga setting, presyo ug materyales nga anaa na. Dili gayud ang account, email niini, sign-in method, access token, share link, history o trash.",
+    "choose": "Pilia ang Glazecalc data file (.json)",
+    "tooBig": "Mas dako pa kini sa 20 MB, ang labing dako nga mahimong i-import sa usa ka higayon.",
+    "notJson": "Dili mabasa kini nga file. Pilia ang JSON file gikan sa I-download ang akong datos.",
+    "previewFailed": "Dili mabasa kini nga file. Sulayi usab.",
+    "previewHeading": "Unsa ang sulod niini nga file",
+    "row": "{what}: {new} idugang, {identical} naa na (gilaktawan), {similar} parehas ang ngalan sa usa ka naa na sa account",
+    "kinds": {
+      "recipes": "{count, plural, one {# resipe} other {# resipe}}",
+      "materials": "{count, plural, one {# materyales} other {# materyales}}",
+      "additives": "{count, plural, one {# additive} other {# additive}}",
+      "firing": "{count, plural, one {# log sa pagpaputok} other {# log sa pagpaputok}}",
+      "notes": "{count, plural, one {# entry sa notebook} other {# entry sa notebook}}",
+      "advice": "{count, plural, one {# tambag} other {# tambag}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# sangkap nagtawag sa materyales nga wala sa file. Gitipigan niini ang analysis niini, apan dili na konektado sa materyales.} other {# sangkap nagtawag sa mga materyales nga wala sa file. Gitipigan nila ang analysis, apan dili na konektado sa materyales.}}",
+      "firingLinkDropped": "{count, plural, one {# link ngadto sa log sa pagpaputok nga wala sa file ang gilaktawan.} other {# link ngadto sa mga log sa pagpaputok nga wala sa file ang gilaktawan.}}",
+      "noteUnlinked": "{count, plural, one {# entry sa notebook may gihisgotan nga rekord nga wala sa file. Gitipigan kini isip pangkalahatang entry.} other {# entry sa notebook may gihisgotan nga mga rekord nga wala sa file. Gitipigan sila isip pangkalahatang entry.}}",
+      "keyDropped": "{count, plural, one {# presyo o materyales nga anaa na naglakip sa materyales nga wala sa file, ug gilaktawan.} other {# presyo o materyales nga anaa na naglakip sa mga materyales nga wala sa file, ug gilaktawan.}}"
+    },
+    "similarHeading": "Parehas nga ngalan, lahi nga sulod",
+    "similarText": "Kini parehas ang ngalan sa rekord nga naa na sa account, apan dili parehas ang sulod. Pilia ang buhaton para sa matag usa.",
+    "replaceNote": "Ang Ilisan nagbutang sa bersyon sa file puli sa naa na. Ang naa na nga bersyon magpabilin sa history sa rekord, aron mabalik kini.",
+    "allBoth": "Itipig pareho alang sa tanan",
+    "allSkip": "Laktawan ang tanan",
+    "allReplace": "Ilisan ang tanan",
+    "choiceBoth": "Itipig pareho",
+    "choiceSkip": "Laktawan",
+    "choiceReplace": "Ilisan ang naa na",
+    "yours": "Ang naa na: {title}",
+    "untitled": "Walay titulo",
+    "chooseEach": "Pilia ang buhaton sa matag rekord nga parehas ang ngalan sa usa ka naa na sa account.",
+    "optionsHeading": "Kuhaon usab gikan sa file",
+    "optPreferences": "{count, plural, one {# setting, puli sa naa na} other {# setting, puli sa naa na}}",
+    "optPrices": "{count, plural, one {# presyo sa materyales; ang presyo sa file ang gamiton alang sa materyales nga na-presyohan usab sa account} other {# presyo sa materyales; ang presyo sa file ang gamiton alang sa materyales nga na-presyohan usab sa account}}",
+    "optShelf": "{count, plural, one {# materyales nga anaa na, idugang sa naa na} other {# materyales nga anaa na, idugang sa naa na}}",
+    "overLimit": "Kini magdugang og {count} rekord, apan ang account adunay luna alang sa {room} pa. Papason ang pipila ka rekord, o laktawan ang pipila niini.",
+    "nothingNew": "Ang tanan sa kini nga file naa na sa account.",
+    "import": "I-import",
+    "cancel": "Pilia ang laing file",
+    "importFailed": "Dili molihok ang import. Wala gi-import bisan unsa. Sulayi usab.",
+    "problemRow": "{kind, select, recipes {Resipe} materials {Materyales} additives {Additive} firing {Log sa pagpaputok} notes {Entry sa notebook} advice {Tambag} other {Rekord}} {number} {title}: {reason}",
+    "problemNotObject": "dili rekord",
+    "problemMissing": "Nawala ang {field}",
+    "problemInvalid": "Dili balido ang {field}",
+    "doneHeading": "Nahuman ang import",
+    "doneRow": "{what}: {added} nadugang, {replaced} napulihan, {skipped} nilaktawan",
+    "undoText": "Mahimong ibalik ang kini nga import hangtod {date}. Ang pagbalik mopapas sa tanan nga gidugang niini, uban ang bisan unsang pagbag-o sa mga rekord sukad niadto, ug mobalik sa napulihan.",
+    "undo": "Ibalik kini nga import",
+    "undone": "Nabalik na ang import.",
+    "undoFailed": "Dili mabalik ang import. Sulayi usab.",
+    "again": "Mag-import og laing file"
+  },
+  "trash": {
+    "heading": "Trash",
+    "text": "Ang gikuha gikan sa notebook maghulat sa Trash sulod sa 30 adlaw. Ibalik kini gikan didto, o papason sa kanunay.",
+    "open": "Ablihi ang Trash"
+  },
+  "shared": {
+    "heading": "Gipaambit nga mga resipe",
+    "text": "Ang mga resipe nga gipaambit pinaagi sa link, nga mabasa sa bisan kinsa nga adunay link nga walay account. Ang link gipakita sa makausa ra, kung himoon kini, busa dili kini mapakita dinhi. Aron mapaambit pag-usab ang resipe, paghimo og bag-ong link ubos sa More sa resipe.",
+    "since": "Gipaambit sukad {date}",
+    "notesShown": "Gipakita ang nota",
+    "notesHidden": "Wala gipakita ang nota",
+    "untitled": "Walay titulo nga resipe",
+    "stop": "Hunongon ang pagpaambit",
+    "stopName": "Hunongon ang pagpaambit sa {name}",
+    "stopped": "Dili na gipaambit ang {name}. Dili na molihok ang link niini.",
+    "stopFailed": "Wala molihok kana. Sulayi usab.",
+    "fetchFailed": "Dili makarga ang gipaambit nga mga resipe. Sulayi usab.",
+    "none": "Walay gipaambit nga resipe."
+  },
+  "settings": {
+    "heading": "Mga setting",
+    "intro": "Gitipigan uban sa account, busa mosunod kini sa tanang device.",
+    "saveFailed": "Dili matipigan ang setting. Sulayi usab.",
+    "language": {
+      "legend": "Pinulongan",
+      "help": "Ang pinulongan sa app, sa mga giya ug sa mga email. Ang pag-usab niini mo-abli niini nga panid sa kana nga pinulongan.",
+      "saved": "Natipigan: {language}."
+    },
+    "region": {
+      "legend": "Asa magtrabaho",
+      "none": {
+        "label": "Wala mapili",
+        "saved": "Natipigan: walay rehiyon nga napili; sumala sa browser ang default."
+      },
+      "saved": "Natipigan: {region}.",
+      "help": "Ang mga materyales nga gibaligya didto, ug ang default alang sa mga numero, petsa, temperatura ug cone sa ubos. Hangtod mapili, mosunod kini sa pinulongan sa browser."
+    },
+    "format": {
+      "legend": "Mga numero ug petsa",
+      "auto": {
+        "label": "Sumala sa akong pinulongan ug rehiyon",
+        "saved": "Natipigan: mga numero ug petsa sama sa pagsulat niini sa pinulongan ug rehiyon."
+      },
+      "saved": "Natipigan: mga numero ug petsa sama sa {language}.",
+      "help": "Giunsa pagsulat ang mga numero ug petsa: 12,345.6 o 12.345,6, ug ang han-ay sa adlaw ug bulan."
+    },
+    "calendar": {
+      "legend": "Kalendaryo",
+      "help": "Ang kalendaryo nga gipakita ang mga petsa. Ang mga petsa nga i-type magpabilin sa Gregorian nga kalendaryo.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "Natipigan: ang mga petsa gipakita sa Gregorian nga kalendaryo."
+      },
+      "buddhist": {
+        "label": "Thai Buddhist era",
+        "saved": "Natipigan: ang mga petsa gipakita sa Thai Buddhist era."
+      },
+      "japanese": {
+        "label": "Japanese era",
+        "saved": "Natipigan: ang mga petsa gipakita sa Japanese era."
+      }
+    },
+    "digits": {
+      "legend": "Mga digit",
+      "help": "Ang mga digit nga gipakita sa mga numero. Ang pipila ka pinulongan naay kaugalingong digit, sama sa Arabic, Bengali ug Hindi, ug ang lugar diin nagpuyo ang nagdesisyon kung unsa ang naandan. Mahimong i-type ang mga numero sa bisan unsa niini.",
+      "auto": {
+        "label": "Sumala sa naandan sa lugar",
+        "saved": "Natipigan: mga digit sumala sa naandan sa lugar."
+      },
+      "western": {
+        "label": "Western nga digit, 0–9",
+        "saved": "Natipigan: ang mga numero gipakita gamit ang digit nga 0–9."
+      },
+      "native": {
+        "label": "Kaugalingong digit sa pinulongan, kung naa",
+        "saved": "Natipigan: ang mga numero gipakita sa kaugalingong digit sa pinulongan, kung naa niini."
+      }
+    },
+    "decimalMark": {
+      "legend": "Pag-type sa gidaghanon",
+      "either": {
+        "label": "Coma o tuldok para sa decimal",
+        "example": "12,5 o 12.5",
+        "saved": "Natipigan: mahimong i-type ang gidaghanon uban ang coma o tuldok."
+      },
+      "comma": {
+        "label": "Coma para sa decimal",
+        "saved": "Natipigan: gi-type ang gidaghanon uban ang coma para sa decimal."
+      },
+      "point": {
+        "label": "Tuldok para sa decimal",
+        "saved": "Natipigan: gi-type ang gidaghanon uban ang tuldok para sa decimal."
+      },
+      "help": "Bisan kinsa niini, ang gidaghanon sama sa 1,250 mabasa sumala sa pagsulat sa mga numero sa ibabaw."
+    },
+    "temperature": {
+      "legend": "Mga temperatura",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Natipigan: mga temperatura sa °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Natipigan: mga temperatura sa °F."
+      },
+      "help": "Hangtod mapili, mosunod kini sa rehiyon: °F sa United States, °C sa ubang lugar."
+    },
+    "cones": {
+      "legend": "Pagpaputok",
+      "orton": {
+        "label": "Orton cones",
+        "example": "cone 04, cone 6",
+        "saved": "Natipigan: pagpaputok ngadto sa Orton cones."
+      },
+      "sk": {
+        "label": "SK cones, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Natipigan: pagpaputok ngadto sa SK cones."
+      },
+      "temperature": {
+        "label": "Temperatura, sama sa programa sa kiln controller",
+        "saved": "Natipigan: pagpaputok pinaagi sa temperatura."
+      },
+      "help": "Hangtod mapili, mosunod kini sa rehiyon: Orton cones sa US, UK, Ireland, Australia ug New Zealand, SK cones sa Japan, temperatura sa nahabilin nga Europe."
+    },
+    "density": {
+      "legend": "Density sa glaze",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "Natipigan: density sa glaze isip specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, gikan sa hydrometer",
+        "saved": "Natipigan: density sa glaze sa degrees Baumé."
+      },
+      "pint": {
+        "label": "Pint weight, ang ounces sa imperial pint",
+        "saved": "Natipigan: density sa glaze isip pint weight."
+      },
+      "help": "Giunsa sa mga giya paghatag sa kakapal sa glaze. Hangtod mapili, mosunod kini sa rehiyon: degrees Baumé sa Italy ug Japan, specific gravity sa ubang lugar."
+    },
+    "currency": {
+      "legend": "Salapi para sa presyo",
+      "help": "Ang presyo sa materyales, ug kung pila ang gasto sa batch, anaa sa kini nga salapi. Ang pagbag-o niini dili mo-convert sa presyo nga nahatag na. Hangtod mapili, mosunod kini sa rehiyon.",
+      "saved": "Natipigan: mga presyo sa {currency}.",
+      "notConverted": "Ang gitipigan nga presyo wala ma-convert: mao gihapon kini nga mga numero nga gihatag."
+    },
+    "theme": {
+      "legend": "Suga o ngitngit",
+      "system": {
+        "label": "Sumala sa setting sa device",
+        "saved": "Natipigan: suga o ngitngit sumala sa setting sa matag device."
+      },
+      "light": {
+        "label": "Suga",
+        "saved": "Natipigan: kanunay suga."
+      },
+      "dark": {
+        "label": "Ngitngit",
+        "saved": "Natipigan: kanunay ngitngit."
+      },
+      "help": "Ang na-print nga resipe kanunay itom sa puti."
+    },
+    "palette": {
+      "legend": "Mga kolor",
+      "saved": "Natipigan: {palette} nga buton ug link.",
+      "help": "Para sa mga buton, link ug tab, ngalan sumala sa glaze. Matag usa dali basahon sa suga ug sa ngitngit."
+    },
+    "weightUnit": {
+      "legend": "Gibug-aton sa batch",
+      "grams": {
+        "label": "Gramo",
+        "saved": "Natipigan: ang gibug-aton sa batch sa gramo."
+      },
+      "pounds": {
+        "label": "Pounds ug ounces",
+        "saved": "Natipigan: ang gibug-aton sa batch sa pounds ug ounces."
+      },
+      "help": "Para sa na-print nga batch."
+    },
+    "gramPrecision": {
+      "legend": "Gramo sa na-print nga batch",
+      "single": {
+        "label": "Hangtod sa usa ka ikanapulo sa gramo",
+        "saved": "Natipigan: ang gramo ipakita hangtod sa ikanapulo."
+      },
+      "full": {
+        "label": "Bug-os nga precision",
+        "saved": "Natipigan: ang gramo ipakita sa bug-os, hangtod sa 5 decimal places."
+      },
+      "help": "Hangtod sa ikanapulo, ang gidaghanon ubos sa 10 g magpakita gihapon sa ikagatus (2.35 g), para sa colorant sa gamay nga test batch."
+    },
+    "lead": {
+      "legend": "Lead",
+      "off": {
+        "label": "Off: dili gayud idugang ang lead sa resipe o isugyot kini",
+        "saved": "Natipigan: dili gayud idugang o isugyot ang lead sa resipe."
+      },
+      "on": {
+        "label": "On: ang materyales nga adunay lead mahimong idugang ug isugyot",
+        "saved": "Natipigan: ang materyales nga adunay lead mahimong idugang ug isugyot."
+      },
+      "help": "Makahilo ang lead kung ginaginhawa o nilunok, ug nagtigom kini sa lawas, ug ang glaze nga adunay lead mahimong mag-release niini ngadto sa pagkaon ug imnan; walay kalkulasyon nga makasulti kung mahitabo kana sa gipaputok nga piyesa. Kung Off, ang mga resipe nga naa na'y lead mo-abli gihapon sama sa dati.",
+      "warning": "Gamita ang lead ingon frit lang, dili gayud ingon hilaw nga pula, puti o dalag nga lead o litharge. Sagola kini nga basa, dili gayud ispreyhon, magsuot og respirator ug limpyoha nga basa. Ilayo ang ware nga may lead glaze sa pagkaon ug imnan, gawas kung nakapasar na ang laboratory leach test sa gipaputok nga piyesa.",
+      "turnOn": "Turn lead on",
+      "keepOff": "Keep it off"
+    },
+    "englishTerms": {
+      "legend": "English terms",
+      "off": {
+        "label": "Off",
+        "saved": "Natipigan: walay English terms."
+      },
+      "on": {
+        "label": "Show the English after key terms",
+        "saved": "Natipigan: ang English gipakita human sa key terms."
+      },
+      "help": "Para sa pagbasa sa English nga tinubdan, sama sa Digitalfire, sa tupad niini: ang key terms makakuha og English sulod sa bracket."
+    },
+    "notice": {
+      "legend": "Translation notice",
+      "shown": {
+        "label": "Shown",
+        "saved": "Natipigan: gipakita ang notice."
+      },
+      "hidden": {
+        "label": "Hidden",
+        "saved": "Natipigan: gitago ang notice. Usa ka linya niini magpabilin sa safety guides.",
+        "savedPlain": "Natipigan: gitago ang notice. Usa ka linya niini magpabilin sa ibabaw sa matag panid."
+      },
+      "help": "Ang nota sa ibabaw sa matag panid nga nag-ingon nga gihubad kini sa AI, uban ang paagi sa pagsugyot og pagtul-id."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Kumpirmahi ang email",
+    "intro": "Pindota ang buton aron kumpirmahon kini nga address.",
+    "confirm": "Kumpirmahi",
+    "incomplete": "Kini nga panid nanginahanglan sa link gikan sa confirmation email, ug kini wala kompleto.",
+    "account": "Ang account",
+    "signIn": "Mag-sign in",
+    "failed": "Sayop: dili makumpirma ang address. Sulayi usab."
+  },
+  "providers": {
+    "continueGoogle": "Padayon gamit ang Google",
+    "continueGithub": "Padayon gamit ang GitHub",
+    "continueMicrosoft": "Mag-sign in gamit ang Microsoft",
+    "failed": "Dili molihok ang pag-sign in. Sulayi usab.",
+    "heading": "Google, GitHub ug Microsoft",
+    "intro": "I-link ang Google, GitHub o Microsoft account aron mag-sign in pinaagi niini. Ang Glazecalc magtipig lang sa id sa account gikan niini, dili gayud ang ngalan, litrato o bisan unsa pa, ug ang two-step sign-in magpabilin nga mangayo sa ikaduhang lakang niini.",
+    "passwordless": "Kini nga account walay password. Aron usbon ang email, two-step sign-in o mga paagi sa pag-sign in, o papason ang account, kumpirmahon nga ang tiggamit kini pinaagi sa pag-sign in pag-usab gamit ang Google, GitHub o Microsoft, bisan asa kini na-link. Mahimo usab magtakda og password.",
+    "setPassword": "Ipadala ang link sa email aron magtakda og password",
+    "setPasswordUnlinks": "Ang pagtakda og password pinaagi sa link sa email mo-unlink usab sa Google, GitHub ug Microsoft. Mahimong i-link pag-usab human niadto.",
+    "setPasswordFailed": "Dili mapadala ang link. Sulayi usab.",
+    "confirmFirst": "Kumpirmahi una ang email, pinaagi sa link nga gipadala, aron ma-link ang Google, GitHub o Microsoft.",
+    "linkedOn": "Na-link kaniadtong {date}",
+    "notLinked": "Wala na-link",
+    "link": "I-link ang {provider}",
+    "unlink": "I-unlink ang {provider}",
+    "linkFailed": "Dili ma-link. Sulayi usab.",
+    "reauthIntro": "Kini nga account walay password, busa kumpirmahon nga ang tiggamit kini pinaagi sa pag-sign in pag-usab. Dayon himoa ang pagbag-o sulod sa 5 minuto.",
+    "reauthButton": "Mag-sign in pag-usab gamit ang {provider}",
+    "reauthHeld": "Nakasign in pag-usab gamit ang {provider}. Makahimo og usa ka pagbag-o nga walay password sulod sa sunod nga 5 minuto.",
+    "reauthFirst": "Mag-sign in pag-usab una, gamit ang usa sa mga buton sa ibabaw.",
+    "reauthFailed": "Dili masugdan ang pag-sign in pag-usab. Sulayi usab."
+  },
+  "apps": {
+    "title": "Mga konektadong app",
+    "lead": "Ang mga assistant, script ug app nga makaabot sa mga rekord. Tan-awa unsa ang nahimo sa matag usa, ibalik ang nabalhin sa Trash, ug hunongon kini bisan kanus-a.",
+    "listHeading": "Mga konektadong app ug access token",
+    "listLabel": "Mga konektadong app ug access token",
+    "makeToken": "Paghimo og access token",
+    "none": "Walay nakonektar sa account.",
+    "loadFailed": "Dili makarga ang mga konektadong app. I-reload ang panid aron masulayan pag-usab.",
+    "kindToken": "Access token",
+    "kindOauth": "Konektadong app",
+    "clientHost": "Address sa app: {host}",
+    "redirectHost": "Mobalik ngadto sa: {host}",
+    "last90": "Sulod sa katapusang 90 adlaw:",
+    "nothingDone": "Wala kini mag-usab og bisan unsa sulod sa katapusang 90 adlaw.",
+    "count": {
+      "create": "{count, plural, one {# rekord ang nahimo} other {# rekord ang nahimo}}",
+      "change": "{count, plural, one {# rekord ang giusab} other {# rekord ang giusab}}",
+      "trash": "{count, plural, one {# rekord ang gibalhin sa Trash} other {# rekord ang gibalhin sa Trash}}",
+      "restore": "{count, plural, one {# rekord ang gibalik} other {# rekord ang gibalik}}",
+      "undo": "{count, plural, one {# pagbag-o ang gibawi} other {# pagbag-o ang gibawi}}"
+    },
+    "action": {
+      "create": "Nahimo",
+      "change": "Giusab",
+      "trash": "Gibalhin sa Trash:",
+      "restore": "Gibalik:",
+      "undo": "Gibawi ang usa ka pagbag-o sa"
+    },
+    "show": "Ipakita ang detalye",
+    "hide": "Itago ang detalye",
+    "showNamed": "Ipakita ang detalye sa {name}",
+    "hideNamed": "Itago ang detalye sa {name}",
+    "loading": "Nagkarga...",
+    "detailFailed": "Dili makarga ang detalye. Sulayi usab.",
+    "movedHeading": "Gibalhin sa Trash",
+    "movedNone": "Wala pay nabilin sa Trash gikan sa gibalhin niini.",
+    "putAllBack": "Ibalik ang tanan",
+    "activityHeading": "Unsa ang nahimo niini",
+    "activityNone": "Walay nahimo sulod sa katapusang 90 adlaw.",
+    "older": "Ipakita ang mas karaan",
+    "revokeQuestion": "Pawalaon ang {name}? Mohunong dayon kini sa paggana.",
+    "revokeYes": "Oo, pawalaon",
+    "revokeAll": "Pawalaon ang tanan",
+    "revokeAllQuestion": "{count, plural, one {Pawalaon ang # koneksyon nga naglihok pa?} other {Pawalaon ang tanang # koneksyon nga naglihok pa?}} Mohunong dayon sila sa paggana.",
+    "revokeFailed": "Sayop: dili mapawala. Sulayi usab.",
+    "restoreFailed": "Sayop: dili mabalik ang mga rekord. Sulayi usab.",
+    "selfDescribed": "self-described",
+    "selfDescribedNote": "Nagpalista kini sa kaugalingon, busa ang ngalan niini mao lamang ang giingon niini bahin sa kaugalingon.",
+    "confirm": {
+      "heading": "Kumpirmahi sa wala pa ang mga pagbag-o",
+      "intro": "Pilia kung ang pagbag-o gikan sa assistant, app o access token maghulat hangtod aprobahan kini dinhi, nga naka-sign in. Walay mausab sa gihangyo niini hangtod aprobahan kini.",
+      "off": "Dili gayud pangutan-on",
+      "offHint": "Ang mga pagbag-o gihimo dayon. Ang matag usa nagtipig sa rekord sama sa kaniadto, aron mapawala kini, ug ang nahimo sa matag app gipakita sa ubos.",
+      "removals": "Pangutan-on sa wala pa ang pagtangtang",
+      "removalsHintSite": "Ang pagbalhin sa rekord ngadto sa Trash, pagkuha sa materyales gikan sa materyales nga anaa na, o pagkuha sa log sa pagpaputok gikan sa resipe, maghulat sa approval sa website niini.",
+      "all": "Pangutan-on sa matag pagbag-o",
+      "allHint": "Ang matag bag-ong rekord, pagbag-o, pagbawi ug pagtangtang maghulat sa approval sa website niini.",
+      "how": "Ang pagbag-o nga naghulat adunay kaugalingong panid, nga gihatagan sa assistant o script og link. Maghulat kini sulod sa 30 minuto, dayon walay mausab. Ang access token nga gihimo uban ang \"Ang mga pagbag-o gikan niini nga token dili kinahanglan og kumpirmasyon\" dili gayud pangutan-on.",
+      "exempt": "Ang mga pagbag-o niini dili kinahanglan og kumpirmasyon.",
+      "saveFailed": "Sayop: dili matipigan ang pagpili. Sulayi usab."
+    }
+  },
+  "connect": {
+    "title": "Ikonekta ang app sa account",
+    "loading": "Nagkarga...",
+    "loadFailed": "Dili makarga kini nga hangyo sa pagkonekta sa app. I-reload ang panid, o sugdi pag-usab sa app.",
+    "answerFailed": "Sayop: dili maipadala ang tubag. Sulayi usab.",
+    "toAccount": "Adto sa account",
+    "asking": "Kini nga app nangayo nga magkonekta sa Glazecalc account:",
+    "noName": "Usa ka app nga walay ngalan",
+    "selfDescribed": "self-described",
+    "selfDescribedNote": "Nagpalista kini sa kaugalingon, busa kini nga ngalan mao lamang ang giingon niini bahin sa kaugalingon. Wala kini masusi sa Glazecalc.",
+    "account": "Naka-sign in isip {email}",
+    "appAddress": "Ang address sa app",
+    "checked": "(sinuri sa Glazecalc)",
+    "answerTo": "Asa moadto ang tubag",
+    "ownComputer": "Kaugalingong computer",
+    "appOnDevice": "Usa ka app sa device nga nagbukas sa {scheme} nga link",
+    "loopbackWarning": "Kini nga app makadawat sa tubag sa kaugalingong computer. Tugoti lamang kung kini gisugdan sa tiggamit mismo, niini nga computer, karon lang.",
+    "loopbackWriteWarning": "Nangayo usab kini nga usbon ang mga rekord: bisan unsang programa sa kini nga computer nga makakuha sa tubag mahimong makausab niini.",
+    "appSchemeWarning": "Ang tubag moadto sa bisan unsang app sa device nga nagbukas sa {scheme} nga link. Ang nahabilin nga address wala masusi, busa mahimong sama lang sa bisan unsang website. Tugoti lamang kung gisugdan kini gikan sa app nga salig, karon lang.",
+    "elsewhereWarning": "Ang address sa app mao ang {app}, apan ang tubag moadto sa {answer}. Tugoti lamang kung nahandum na kana.",
+    "canHeading": "Unsa ang mahimo niini",
+    "canRead": "Basahon ang mga resipe, notebook, materyales, materials on hand ug mga setting.",
+    "readOnly": "Dili kini makausab bisan unsa.",
+    "alsoWrite": "Tugoti usab nga usbon ang akong mga rekord",
+    "writeWarning": "Mahimo kini magpahimo, mausab ug mabalhin sa Trash ang mga rekord. Ang matag pagbag-o nagtipig og bersyon sa rekord sama sa kaniadto, aron mapawala kini. Mapawala kini sa bisan unsang higayon sa Mga konektadong app.",
+    "privacy": "Ang gitipigan sa Glazecalc mahitungod sa mga konektadong app anaa sa <privacy>pahibalo bahin sa privacy</privacy>. Makita ug mapawala ang mga app sa <apps>Mga konektadong app</apps>.",
+    "allow": "Tugoti",
+    "deny": "Ayaw tugoti",
+    "sending": "Ipadala ang tubag ngadto sa app..."
+  },
+  "tokens": {
+    "heading": "Access token",
+    "intro": "Ang access token nagtugot sa kaugalingong AI assistant o script nga mobasa sa mga resipe, materyales, nota ug log sa pagpaputok sa account, ug, kung pilion, usbon kini. Ang matag token mohunong sa paggana sa petsa nga gipili, o sa dihang pawalaon kini.",
+    "howTo": "Giunsa pagkonekta ang AI assistant",
+    "seeThem": "Ang mga token ug konektadong app, unsa ang nahimo sa matag usa, ug Revoke anaa sa panid nga Mga konektadong app.",
+    "seeThemLink": "Ablihi ang Mga konektadong app",
+    "hint": "matapos {hint}",
+    "readOnly": "Basa-lang",
+    "readWrite": "Basaha ug usba",
+    "created": "nahimo {date}",
+    "lastUsed": "katapusang gigamit {date}",
+    "neverUsed": "wala pa gigamit",
+    "expires": "mo-expire {date}",
+    "expiredOn": "napaso {date}",
+    "revokedOn": "gipawala {date}",
+    "revoke": "Pawala",
+    "revokeNamed": "Pawala ang {name}",
+    "revokeAll": "Pawala ang tanang access token",
+    "revokeFailed": "Sayop: dili mapawala ang token. Sulayi usab.",
+    "loadFailed": "Dili makarga ang mga access token. I-reload ang panid aron masulayan pag-usab.",
+    "createHeading": "Paghimo og token",
+    "name": "Ngalan",
+    "nameHint": "Butang nga makapalain niini, sama sa assistant o computer nga para niini.",
+    "nameCheck": "Hatagi ang token og ngalan nga 1 ngadto sa {most} karakter.",
+    "expiry": "Mohunong sa paggana human sa",
+    "days": "{count, plural, one {# adlaw} other {# adlaw}}",
+    "expiryHint": "Gipadala ang email 7 adlaw sa wala pa mohunong sa paggana ang token.",
+    "expiryWriteHint": "{count, plural, one {Ang token nga makausab sa mga rekord mohunong sa paggana human sa labing kadaghan # adlaw.} other {Ang token nga makausab sa mga rekord mohunong sa paggana human sa labing kadaghan # adlaw.}}",
+    "confirmEmailFirst": "Sa wala pa makahimo og token, kumpirmahi ang email: ablihi ang link nga gipadala ngadto sa {email}. Gipahibalo sa maong address kung kanus-a gihimo ang token ug sa wala pa kini mohunong sa paggana.",
+    "resend": "Ipadala pag-usab ang link sa kumpirmasyon",
+    "scopeNote": "Mabasa sa token ang mga rekord apan dili kini mausab.",
+    "scope": "Unsa ang mahimo niini",
+    "scopeWriteNote": "Ang token mahimo usab magtipig og bag-ong mga rekord, usbon kini ug ibalhin sa Trash. Ang matag pagbag-o nagtipig sa rekord sama sa kaniadto, aron mapawala kini, ug ang nahimo sa token anaa sa Mga konektadong app ug sa I-download ang akong datos. Pilia kini alang lamang sa assistant o script nga salig nga makausab sa mga rekord.",
+    "confirmStep": "Aron mahimo ang token, kumpirmahi nga ang tiggamit kini.",
+    "create": "Paghimo sa token",
+    "failed": "Sayop: dili mahimo ang token. Sulayi usab.",
+    "limit": "Adunay {most} access token nga naglihok, ang labing daghan nga mahimo sa account. Pawala ang usa aron makahimo og lain.",
+    "newHeading": "Kopyaha ang bag-ong token karon",
+    "newText": "Kini ang makausa lang nga pagpakita niini. Bisan kinsa nga adunay niini makabasa sa mga rekord hangtod mohunong kini sa paggana, busa ipabilin kini sama sa password, ug ihatag lang sa kaugalingong assistant o script.",
+    "newTextWrite": "Kini ang makausa lang nga pagpakita niini. Bisan kinsa nga adunay niini makabasa ug makausab sa mga rekord hangtod mohunong kini sa paggana, busa ipabilin kini sama sa password, ug ihatag lang sa kaugalingong assistant o script.",
+    "newLabel": "Ang bag-ong access token",
+    "copy": "Kopyaha ang token",
+    "copied": "Nakopya na.",
+    "copyFailed": "Dili makopya. Pilia ang token ug kopyaha kini mismo.",
+    "done": "Nakopya na",
+    "keptHeading": "Nagpadayon nga molihok ang mga access token",
+    "keptText": "{count, plural, =1 {Ang pag-usab sa password wala mopaundang sa access token. Kung giusab kini tungod kay mahimong mahibal-an sa laing tawo, pawala usab ang token.} one {Ang pag-usab sa password wala mopaundang sa access token. Kung giusab kini tungod kay mahimong mahibal-an sa laing tawo, pawala usab ang token.} other {Ang pag-usab sa password wala mopaundang sa # access token. Kung giusab kini tungod kay mahimong mahibal-an sa laing tawo, pawala usab sila.}}",
+    "keep": "Ibilin sila",
+    "signOutNote": "{count, plural, =1 {Mopaundang usab kini sa access token, sa kanunay.} one {Mopaundang usab kini sa access token, sa kanunay.} other {Mopaundang usab kini sa # access token, sa kanunay.}}",
+    "noConfirm": "Ang mga pagbag-o gikan niini nga token dili kinahanglan og kumpirmasyon",
+    "noConfirmHint": "Alang sa script nga ang tiggamit mismo magpadagan. Kung mopili og kumpirmasyon sa mga pagbag-o sa Mga konektadong app, dili gihapon pangutan-on kini nga token. Mapili lang kini karon, sa dihang himoon ang token."
+  },
+  "confirm": {
+    "title": "Aprobahan ang pagbag-o",
+    "lead": "Ang app nga konektado sa account nangayo nga himuon kini nga pagbag-o. Walay mausab hangtod aprobahan kini.",
+    "from": "Gipangayo ni {name}",
+    "fromToken": "usa ka access token",
+    "fromConnectedApp": "usa ka konektadong app",
+    "selfDescribed": "self-described",
+    "selfDescribedNote": "Nagpalista kini sa kaugalingon, busa ang ngalan niini mao lamang ang giingon niini bahin sa kaugalingon. Wala kini masusi sa Glazecalc.",
+    "asked": "Gipangayo {date}. Maghulat kini hangtod {time}, dayon walay mausab.",
+    "removal": "Kini nagpapapas og usa ka butang: ang rekord mobalhin sa Trash, diin mabalik kini sulod sa 30 adlaw, o ang materyales mogawas sa mga materyales nga anaa na.",
+    "check": "Aprobahan lamang kung gihangyo kini nga pagbag-o. Kung dili, dumilia kini, ug pawala ang app sa Mga konektadong app.",
+    "approve": "Aprobahan ang pagbag-o",
+    "decline": "Dumilia",
+    "titleBefore": "Sa wala pa usbon sa app kini, ang ngalan niini mao ang “{title}”.",
+    "untitled": "(walay titulo)",
+    "changedAgo": "{minutes, plural, =0 {Gi-usab kini sa app wala pa usa ka minuto ang milabay.} one {Gi-usab kini sa app kaniadto sa # minuto ang milabay.} other {Gi-usab kini sa app kaniadto sa # minuto ang milabay.}}",
+    "now": "Karon:",
+    "after": "Human sa pagbag-o:",
+    "showAll": "Ipakita ang tanan",
+    "showLess": "Ipakita ang gamay",
+    "othersHeading": "{count, plural, one {# dugang nga pagbag-o ang naghulat gikan sa {name}} other {# dugang nga pagbag-o ang naghulat gikan sa {name}}}",
+    "approveAllShown": "{count, plural, one {Aprobahan ang # pagbag-o gikan sa {name}} other {Aprobahan ang tanang # pagbag-o gikan sa {name}}}",
+    "declineAll": "{count, plural, one {Dumilia ang # pagbag-o gikan sa {name}} other {Dumilia ang tanang # pagbag-o gikan sa {name}}}",
+    "decided": "Nadesisyunan na kini nga pagbag-o.",
+    "notFound": "Walay pagbag-o nga naghulat sa kini nga address. Tingali naaprobahan o nadumili na kini, o naghulat na kini kapin sa 30 minuto, o para kini sa laing account.",
+    "signIn": "Mag-sign in sa Glazecalc gamit ang account nga para sa pagbag-o, dayon ablihi pag-usab kini nga link.",
+    "signInLink": "Mag-sign in",
+    "loadFailed": "Dili makarga ang pagbag-o. I-reload ang panid aron masulayan pag-usab.",
+    "failed": "Sayop: dili maipadala ang tubag. Sulayi usab.",
+    "apps": "Tan-awa ang mga konektadong app"
+  }
+}

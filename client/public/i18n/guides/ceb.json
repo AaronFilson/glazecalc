@@ -1,0 +1,270 @@
+{
+  "version": {
+    "cones": "Kini nga giya gipakita alang sa pagpaputok ngadto sa cone, sumala sa gitakda sa Settings.",
+    "temperature": "Kini nga giya gipakita alang sa pagpaputok sumala sa temperatura, sumala sa gitakda sa Settings.",
+    "showTemperature": "Ipakita kini alang sa pagpaputok sumala sa temperatura",
+    "showCones": "Ipakita kini alang sa pagpaputok ngadto sa cone",
+    "sk": "Kini nga giya gipakita alang sa pagpaputok ngadto sa SK cone (JIS R 8101), sumala sa gitakda sa Settings.",
+    "showSk": "Ipakita kini alang sa pagpaputok ngadto sa SK cone (JIS R 8101)",
+    "showOrton": "Ipakita kini alang sa pagpaputok ngadto sa Orton cone"
+  },
+  "notTranslated": "Kini nga giya wala pa hubaraa, mao nga gipakita kini sa English.",
+  "sectionInEnglish": "Kini nga seksyon nausab na human mahubad, mao nga gipakita kini sa English hangtod nga mapaayo ang hubad niini.",
+  "list": {
+    "title": "Mga giya",
+    "lead": "Yano nga mga giya para sa bag-ong mga potter: gikan sa unsa ang glaze hangtod sa pagpaputok niini, ug pagpabilin nga luwas ang tanan samtang nagtrabaho.",
+    "note": "Kini nga mga giya nagtigum sa gipatik sa mga tiggama, mga ahensya sa kaluwasan ug mga bihasang potter, uban ang mga tinubdan sa katapusan sa matag usa. Sinugdanan lamang kini, dili puli sa safety data sheet sa imong mga materyales, sa manwal sa imong kiln o sa lokal nga mga balaod.",
+    "glazingBasics": {
+      "title": "Glazing gikan sa sukaranan",
+      "text": "Unsa ang glaze, giunsa kini pagtunaw, ug ang matag pulong nga imong makit-an sa resipe o sa bag, gipatin-aw."
+    },
+    "makingAGlaze": {
+      "title": "Unsaon paghimo ug glaze",
+      "text": "Pagpalit, pagtipig, pagtimbang, paghalo ug pagsala sa glaze, unya pagsulay niini ug pagtipig sa mga rekord."
+    },
+    "safeMixing": {
+      "title": "Luwas nga pagsagol ug bentilasyon",
+      "text": "Abog, respirator, paglimpyo, ang mga materyales nga nanginahanglan ug dakong pag-amping, ug pag-vent sa kiln."
+    },
+    "homeSafety": {
+      "title": "Ayaw pagpalason sa pamilya",
+      "text": "Pagpalayok sa balay uban ang mga bata ug mananap: pagtipig, abog, ang kiln, ug unsa ang buhaton kung adunay nalunok."
+    },
+    "firing": {
+      "title": "Pagpaputok sa yano nga kiln",
+      "text": "Mga cone, kiln sitter ug manual nga switch, uban ang mga iskedyul para sa bisque ug glaze nga pagpaputok."
+    },
+    "learnWithJohnBritt": {
+      "title": "Pagkat-on uban sa libre nga glaze course ni John Britt",
+      "text": "Iyang libre nga video course sa YouTube, unit matag unit, uban ang among mga giya nga basahon ug mga ehersisyo nga sulayan sa Glazecalc. Sa English."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Pagtudlo sa pagkalkula sa glaze",
+      "text": "6 ka sesyon para sa klase o study group, gikan sa triaxial tiles hangtod sa unity formula nga gihubad sa duha ka paagi, uban ang mga worksheet nga ipatik."
+    }
+  },
+  "more": "Dugang nga mga giya",
+  "related": {
+    "heading": "Mga panid sa reperensya",
+    "cones": {
+      "title": "Cone chart",
+      "text": "Orton ug SK cone uban ang ilang temperatura sa °C ug °F, ug kung asa gikan ang matag figure."
+    },
+    "materials": {
+      "title": "Standard nga materyales",
+      "text": "Ang matag materyales sa library uban ang oxide analysis niini, kontribusyon sa unity formula ug mga peligro."
+    },
+    "famous": {
+      "title": "Famous glazes",
+      "text": "Mga glaze nga nailhan sa tibuok kalibutan, ang matag usa gikan sa tradisyonal nga lokal nga materyales, uban ang unity formula niini ug usa ka bersyon gikan sa mga materyales nga gibaligya diin ka nagpuyo."
+    }
+  },
+  "contents": "Niini nga panid",
+  "poison": {
+    "numbersFor": "Mga numero para sa",
+    "choose": "Pilia ang imong nasod o rehiyon",
+    "label": "Kinsa ang tawagan sa {region}",
+    "caption": "Kinsa ang tawagan sa {region} (mga numero gisusi {date})",
+    "for": "Para sa",
+    "call": "Tawag",
+    "notes": "Mga oras ug nota",
+    "emergency": "Emergency: walay malay, dili mginhawa, kombulsyon",
+    "poisonAdvice": "{who, select, children {Tambag sa lason: {name} (mga bata lamang)} other {Tambag sa lason: {name}}}",
+    "or": "o {number}",
+    "orCall": "o <link>{number}</link>",
+    "online": "Online: <link>{name}</link>.",
+    "poisonAdviceNone": "Tambag sa lason",
+    "noLine": "Dili namo makumpirma ang publikong linya sa lason dinhi. Tawagi ang imong doktor, o ang emergency number kung dinalian.",
+    "medicalAdvice": "Medikal nga tambag: {name}",
+    "animals": "Mga mananap: {name}",
+    "animalsNone": "Mga mananap",
+    "vet": "Tawagi ang imong beterinaryo.",
+    "checkedOn": "Gisusi niadtong:",
+    "choosePrompt": "Pilia ang imong nasod o rehiyon aron makita kinsa ang tawagan didto.",
+    "ministry": "Ang panid sa health ministry: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz kada imperial pint ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Mga shop sa",
+    "label": "Mga shop sa {region}",
+    "caption": "Pipila ka shop nga nagbaligya ug hilaw nga materyales sa glaze sa {region} (gisusi {date})",
+    "nearbyCaption": "Mga shop sa laing dapit nga nag-ingon nga mo-deliver sila ngadto sa {region} (gisusi {date})",
+    "shop": "Shop",
+    "sells": "Nagbaligya",
+    "packs": "Mga pakete nga nakita",
+    "seen": "Mga materyales nga nakita, sumala sa ngalan sa shop",
+    "what": {
+      "materials": "hilaw nga materyales sa glaze",
+      "frits": "frits",
+      "oxides": "mga oksido",
+      "stains": "stains",
+      "clays": "luwad",
+      "glazes": "andam nga glaze",
+      "kilns": "mga kiln"
+    },
+    "none": "Wala kami makakita ug shop nga nagbaligya ug hilaw nga materyales sa glaze sa {region}.",
+    "unknown": "Wala pa kami mangita ug mga shop sa {region}.",
+    "choosePrompt": "Pilia ang imong nasod o rehiyon aron makita ang mga shop didto."
+  },
+  "silica": {
+    "limitIn": "Limitasyon sa",
+    "label": "Ang limitasyon sa silica sa {region}",
+    "caption": "Ang limitasyon sa workplace alang sa respirable crystalline silica sa {region}, 8-oras nga average (gisusi {date})",
+    "captionControl": "Ang yardstick alang sa respirable crystalline silica sa hangin sa lugar sa trabaho sa {region} (gisusi {date})",
+    "both": "Kuwarts ug cristobalite",
+    "freeSilica": "Free silica",
+    "quartz": "Kuwarts",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Action level",
+    "formula": "Control concentration, diin ang Q mao ang free silica sa abog, sa %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Limitasyon para sa respirable quartz, diin ang Q mao ang silica (SiO₂) sa abog, sa %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kuwarts, para sa abog nga tibuok kuwarts",
+    "cristobaliteAll": "Cristobalite, para sa abog nga tibuok cristobalite",
+    "allFree": "Control concentration para sa abog nga tibuok free silica",
+    "bandFromTo": "Abog nga adunay {from}% hangtod {to}% nga free silica (SiO₂)",
+    "bandOverTo": "Abog nga adunay labaw sa {from}% ug hangtod {to}% nga free silica",
+    "bandAbove": "Abog nga adunay labaw sa {from}% nga free silica",
+    "untilDate": "Hangtod {date}",
+    "fromDate": "Gikan sa {date}",
+    "beforeFormula": "Limitasyon para sa respirable nga abog, diin ang Q mao ang crystalline silica niini, sa %",
+    "beforeAll": "Para sa abog nga tibuok crystalline silica",
+    "recommended": "Girekomenda sa {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Gipugos nga limitasyon.",
+      "indicative": "Giya nga limitasyon: usa ka bili sa giya, dili legal nga taas nga limitasyon.",
+      "assessment": "An assessment criterion, not a binding limit.",
+      "control": "Control concentration (管理濃度): ang yardstick sa paghukom sa hangin sa lugar sa trabaho gikan sa mga sukod didto, dili limitasyon sa kung unsa ang ginaginhawa sa usa ka tawo."
+    },
+    "setBy": "Gitakda sa <link>{law}</link>.",
+    "from": "Magamit kini gikan sa {date}.",
+    "beforeSetBy": "Hangtod niadto, ang limitasyon gitakda sa <link>{law}</link>.",
+    "lowerThanEu": "Mas ubos kaysa sa gipugos nga limitasyon sa EU nga {value} mg/m³.",
+    "sameAsEu": "Parehas sa gipugos nga limitasyon sa EU.",
+    "recommendedBy": "Ang {abbr} ({by}) nagrekomendar niini nga bili sa iyang <link>{title}</link>. Dili kini balaod.",
+    "respirators": "Ang dust mask dinhi gibaligya pinaagi sa klase: {everyday} alang sa abog sa glaze, o {higher} para sa mas dakong proteksyon (<link>ang opisyal nga mga klase</link>).",
+    "unknown": "Dili namo makumpirma ang nasudnong limitasyon sa {region}. Ang gipugos nga limitasyon sa EU nga {value} mg/m³ magamit sa matag member state.",
+    "noData": "Wala pa namo makumpirma ang limitasyon sa {region}.",
+    "statesLabel": "Mga limitasyon nga gitakda sa mga estado sa {region}",
+    "statesCaption": "Mga limitasyon nga gitakda sa pipila ka estado alang sa abog nga adunay kuwarts, diin ang Q mao ang kuwarts sa abog, sa %. Among nabasa kini sa mga kopya nga gipatik sa uban, mao nga dili kini kumpirmado (gisusi {date}).",
+    "state": "Estado",
+    "respirableDust": "Respirable nga abog",
+    "totalDust": "Kinatibuk-ang abog",
+    "cutOff": "Gi-cut off sa kopya nga among nabasa",
+    "stateSetBy": "{area}: gitakda sa <link>{law}</link>.",
+    "agency": "Ang nasudnong ahensya sa kaluwasan sa trabaho: <link>{name}</link>.",
+    "agencySilica": "Ang <link>panid niini bahin sa silica</link>.",
+    "choosePrompt": "Pilia ang imong nasod o rehiyon aron makita ang limitasyon niini."
+  },
+  "food": {
+    "rulesIn": "Mga balaod sa",
+    "label": "Mga limitasyon sa ceramic ware sa {region}",
+    "caption": "Unsa ang mahimong mogawas gikan sa napaputok nga piyesa sa legal nga test, sa {region} (gisusi {date})",
+    "article": "Klase sa piyesa",
+    "lead": "Lead",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Pieces that cannot be filled, or no deeper than 25 mm",
+      "fillable": "Other pieces that can be filled",
+      "cooking": "Cooking ware sa bisan unsang gidak-on; mga sudlanan sa pagputos ug pagtipig nga labaw sa 3 L",
+      "rimBand": "Ang ngilit sa piyesa nga gamiton sa pag-inom: usa ka 2 cm nga banda, sulod ug gawas",
+      "rimArticle": "Ang ngilit sa piyesa nga gamiton sa pag-inom: usa ka 20 mm nga banda sa gawas sa ibabaw nga ngilit, kada piyesa",
+      "flatware": "Flatware, dili labaw sa 25 mm ang giladmon",
+      "smallHollow": "Gamay nga hollowware, ubos sa 1.1 L, gawas sa kopa ug mug",
+      "cups": "Kopa ug mug",
+      "largeHollow": "Dako nga hollowware, 1.1 L o labaw pa, gawas sa pitsel",
+      "pitchers": "Pitsel",
+      "auSmall": "Kopa, mug, jug, bowl, teapot ug uban pang tableware ubos sa 1100 mL",
+      "auLarge": "Parehas, 1100 mL o labaw pa",
+      "auPlates": "Plato, saucer ug susamang tableware",
+      "auCooking": "Cooking ware",
+      "jpFlat": "Mga piyesa nga dili mapuno, o ubos sa 2.5 cm ang giladmon",
+      "jpSmall": "Ubang piyesa ubos sa 1.1 L, dili para sa pagluto",
+      "jpLarge": "Ubang piyesa gikan sa 1.1 L hangtod ubos sa 3 L, dili para sa pagluto",
+      "jpStorage": "Ubang piyesa nga 3 L o labaw pa, dili para sa pagluto",
+      "jpCooking": "Cooking ware, 2.5 cm o labaw pa ang giladmon",
+      "krFlat": "Mga piyesa nga dili mapuno, o ubos sa 2.5 cm ang giladmon",
+      "krSmall": "Ubang piyesa nga mapuno, ubos sa 1.1 L",
+      "krMedium": "Ubang piyesa nga mapuno, gikan sa 1.1 L hangtod ubos sa 3 L",
+      "krStorage": "Ubang piyesa nga mapuno, 3 L o labaw pa",
+      "krCooking": "Cooking ware, para sa pagpainit sa pagkaon",
+      "twFlat": "Mga piyesa nga dili mapuno, o dili labaw sa 2.5 cm ang giladmon",
+      "twSmall": "Mga piyesa nga labaw sa 2.5 cm ang giladmon, hangtod 1.1 L",
+      "twLarge": "Mga piyesa nga labaw sa 2.5 cm ang giladmon, labaw sa 1.1 L",
+      "myFlat": "Flatware",
+      "mySmall": "Gamay nga hollowware",
+      "myLarge": "Dako nga hollowware",
+      "myCooking": "Cooking ware",
+      "idFlat": "Mga piyesa nga dili labaw sa 25 mm ang giladmon sa sulod",
+      "idSmall": "Mga piyesa nga labaw sa 25 mm ang giladmon sa sulod, ubos sa 1100 mL",
+      "idLarge": "Mga piyesa nga labaw sa 25 mm ang giladmon sa sulod, 1100 mL o labaw pa",
+      "thFlat": "Mga piyesa nga dili labaw sa 25 mm ang giladmon",
+      "thSmall": "Mga piyesa nga labaw sa 25 mm ang giladmon, ubos sa 1.1 L",
+      "thLarge": "Mga piyesa nga labaw sa 25 mm ang giladmon, 1.1 L o labaw pa",
+      "thInfant": "Mga sudlanan para sa pagkaon sa mga bata hangtod 12 ka bulan ang edad",
+      "thCooking": "Cooking ware, gihimo aron makasukol sa kainit sa pagluto",
+      "vnFlat": "Mga mabaw nga piyesa, para sa paghupot o pagluto sa pagkaon",
+      "vnSmall": "Lawom nga mga piyesa para sa paghupot sa pagkaon, ubos sa 1100 mL",
+      "vnMedium": "Lawom nga mga piyesa para sa paghupot sa pagkaon, gikan sa 1100 mL hangtod ubos sa 3000 mL",
+      "vnStorage": "Lawom nga mga piyesa para sa paghupot sa pagkaon, 3000 mL o labaw pa",
+      "vnCooking": "Lawom nga mga piyesa para sa pagluto",
+      "vnCups": "Kopa ug gagmay nga bowl",
+      "cnFlat": "Flat ware, 25 mm o mas ubos ang giladmon",
+      "cnSmall": "Gamay nga hollow ware, ubos sa 1.1 L, gawas sa kopa",
+      "cnLarge": "Dako nga hollow ware, gikan sa 1.1 L hangtod ubos sa 3 L",
+      "cnStorage": "Storage jars, 3 L o labaw pa",
+      "cnCups": "Kopa, para sa tubig o ilimnon",
+      "cnCooking": "Cooking ware, para sa pagpainit sa pagkaon"
+    },
+    "judged": {
+      "average": "average sa 6 ka piyesa",
+      "each": "bisan kinsa sa 6",
+      "averageOf": "average sa {count} ka piyesa",
+      "eachOf": "bisan kinsa sa {count}"
+    },
+    "euRules": "Ang mga balaod sa EU magamit dinhi.",
+    "law": "Gitakda sa <link>{law}</link>.",
+    "inForce": "Magamit gikan sa {date}.",
+    "atMost": "Ang piyesa makapasar kung dili kini mogawas labaw sa limitasyon: ang balaod nagsulti og “labing dako”.",
+    "ppm": "Ang ppm dinhi mao ang milligrams kada litro sa test solution (mg/L).",
+    "unknown": "Wala pa namo makumpirma ang mga balaod sa {region}.",
+    "none": "Walay balaod sa {region} nga nagtakda ug limitasyon sa lead ug cadmium nga mahimong mogawas gikan sa napaputok nga piyesa (gisusi {date}).",
+    "noneSource": "Tinubdan: <link>{law}</link>.",
+    "choosePrompt": "Pilia ang imong nasod o rehiyon aron makita ang mga balaod niini."
+  },
+  "equivalents": {
+    "buyingIn": "Pagpalit sa",
+    "label": "{library, select, US {Katumbas nga gibaligya sa US} UK {Katumbas nga gibaligya sa UK} EU {Katumbas nga gibaligya sa EU} JP {Katumbas nga gibaligya sa Japan} other {Katumbas nga gibaligya sa Australia ug New Zealand}}",
+    "caption": "{library, select, US {Mga materyales nga dili gibaligya sa US, ang matag usa uban ang pinakaduol nga gibaligya didto} UK {Mga materyales nga dili gibaligya sa UK, ang matag usa uban ang pinakaduol nga gibaligya didto} EU {Mga materyales nga dili gibaligya sa EU, ang matag usa uban ang pinakaduol nga gibaligya didto} JP {Mga materyales nga dili gibaligya sa Japan, ang matag usa uban ang pinakaduol nga gibaligya didto} other {Mga materyales nga dili gibaligya sa Australia ug New Zealand, ang matag usa uban ang pinakaduol nga gibaligya didto}}",
+    "material": "Sa resipe",
+    "soldIn": "Gibaligya sa",
+    "closest": "{library, select, US {Pinakaduol nga gibaligya sa US} UK {Pinakaduol nga gibaligya sa UK} EU {Pinakaduol nga gibaligya sa EU} JP {Pinakaduol nga gibaligya sa Japan} other {Pinakaduol nga gibaligya sa Australia ug New Zealand}}",
+    "apart": "magkalahi ug {grams} g kada 100 g",
+    "noneClose": "Walay nahiduol sulod sa 15 g kada 100 g: itandi pinaagi sa chemistry.",
+    "loading": "Gikarga ang library…",
+    "failed": "Dili makarga ang library. Sulayi usab sa ulahi.",
+    "choosePrompt": "Pilia ang imong nasod o rehiyon aron makita kung unsa ang gibaligya didto."
+  },
+  "stull": {
+    "title": "Stull chart: silica batok sa alumina sa unity formula",
+    "regions": {
+      "unfused": "unfused",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "bright",
+      "underfired": "underfired",
+      "crazed": "crazed"
+    },
+    "keyBright": "Tuldok nga linya: diin labing matin-aw ang mga glaze ni Stull.",
+    "keyCrazed": "Hatching: diin sila nag-crazed.",
+    "note": "Usa ka giya, dili prediksyon. R. T. Stull (Transactions of the American Ceramic Society, 1912) nagpaputok sa mga cone 11 nga adunay mga flux nga gitakda sa 0.3 K₂O ug 0.7 CaO; ang laing flux ug pagpaputok magbalhin sa mga rehiyon, ug ang glaze nga matte tungod lamang kay kulang sa pagpaputok mahimo gihapon mo-plot ingon bright. Ang mga rehiyon mao sama sa gi-drowing sa Glazy.",
+    "inGuide": "Silica (SiO₂) sa kilid, gikan sa mga 1 hangtod 7, ug alumina (Al₂O₃) paitaas, gikan sa 0 hangtod 1, parehas gikan sa unity formula. Ang mga wedge nagabukas gikan sa wala: unfused sa taas-wala, unya matte, unya semi-matte. Ang wala’y landong sa tuo niini bright, ug ang tuldok nga linya niini mao ang diin labing matin-aw ang mga glaze ni Stull. Underfired anaa sa ubos-tuo, nga gamay ang alumina ug daghan ang silica. Ang hatching, ubos sa chart ug sa wala nga kilid niini, mao ang diin nag-crazed ang iyang mga test."
+  }
+}

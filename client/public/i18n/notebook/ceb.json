@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Imong studio notebook",
+    "signedInAs": "Naka-sign in isip {email}.",
+    "trying": "Nagsulay sa Glazecalc isip {name}. Sugdi sa usa ka resipe.",
+    "welcomeBack": "Padayon gikan sa diin ka mihunong.",
+    "welcome": {
+      "heading": "Welcome sa Glazecalc",
+      "text": "Andam na ang imong notebook. Usa ka maayong sugdanan: i-type ang glaze nga nahimo na nimo, ang mga materyales ug gidaghanon niini, ug tan-awa ang unity formula niini.",
+      "firstRecipe": "Sugdi ang imong unang resipe",
+      "confirmHeading": "Kumpirmaha ang imong email",
+      "confirm": "Kumpirmaha ang imong email: nagpadala kami ug link ngadto sa {email}. Gikinahanglan kini sa two-step sign-in. Ang imong <account>account page</account> makapadala niini usab.",
+      "confirmText": "Nagpadala kami ug link ngadto sa {email}. Ablihi kini aron makumpirma nga imo kini nga address: gikinahanglan kini sa two-step sign-in. Ang imong <account>account page</account> makapadala niini usab."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Mga resipe",
+        "text": "Tukora ang glaze gikan sa mga materyales ug gidaghanon, tan-awa ang unity formula niini, ug i-save kini."
+      },
+      "import": {
+        "title": "Idikit ang mga resipe",
+        "text": "Idikit ang mga resipe gikan sa website, spreadsheet o mga nota, susiha kung unsa ang nabasa, ug i-save sila."
+      },
+      "blends": {
+        "title": "Mga blend para sa test tile",
+        "text": "I-blend ang duha, tulo o upat sa imong mga resipe ngadto sa may numero nga test tile, uban ang kung unsa ang timbangon alang sa matag usa."
+      },
+      "material": {
+        "title": "Mga materyales",
+        "text": "Idugang ang imong kaugalingong raw materials, gikan sa chemical formula o analysis sa supplier."
+      },
+      "additive": {
+        "title": "Mga additive ug colorant",
+        "text": "Tipigi ang mga colorant ug opacifier nga imong idugang sa ibabaw sa base glaze."
+      },
+      "firing": {
+        "title": "Mga log sa pagpaputok",
+        "text": "Irekord ang oras, temperatura ug cone sa matag pagpaputok."
+      },
+      "notes": {
+        "title": "Mga nota",
+        "text": "Tipigi ang mga resulta sa pagsulay ug bisan unsa pang dapat tandaan."
+      },
+      "advice": {
+        "title": "Tambag sa glaze",
+        "text": "Mga tip sa paghalo, paglaglag ug pagpaputok, ug imong kaugalingong tambag."
+      },
+      "guides": {
+        "title": "Mga giya",
+        "text": "Gikan sa unsa ang glaze hangtod sa pagpaputok niini, ug pagpabilin nga luwas ang tanan samtang nagtrabaho."
+      },
+      "trash": {
+        "title": "Trash",
+        "text": "Ibalik ang imong gikuha sulod sa katapusang 30 ka adlaw."
+      },
+      "account": {
+        "title": "Account ug mga setting",
+        "text": "Mga setting, imong password, two-step sign-in, ug download sa tanan nga imong gitipigan dinhi."
+      }
+    },
+    "newHere": "Bag-o sa unity formulas? Ang <advice>panid sa tambag</advice> nagpatin-aw sa sukaranan, ug ang <about>panid bahin dinhi</about> nagsulti kung giunsa ang pagtrabaho sa Glazecalc."
+  },
+  "firing": {
+    "title": "Mga log sa pagpaputok",
+    "lead": "Irekord ang matag pagpaputok: oras, temperatura, cone ug mga nota sa kiln.",
+    "newHeading": "Bag-ong pagpaputok",
+    "titleLabel": "Titulo",
+    "kiln": "Kiln",
+    "date": "Petsa",
+    "notes": "Mga nota",
+    "fieldSelect": "Mga field nga irekord",
+    "addField": "Idugang ang field",
+    "included": "Mga field niini nga rekord",
+    "moveLeft": "Ibalhin ang field pakaliwa",
+    "moveRight": "Ibalhin ang field pakanan",
+    "removeField": "Papason ang field",
+    "addRow": "Idugang ang laray sa firing table",
+    "addRowWhy": "Idugang una ang usa ka field.",
+    "recordHeading": "Irekord ang pagpaputok",
+    "rowActions": "Mga aksyon sa laray",
+    "cell": "{field} laray {row}",
+    "removeRow": "Papason ang laray",
+    "save": "I-save",
+    "storedHeading": "Akong mga gitipigan nga pagpaputok",
+    "noneSaved": "Wala pa. Ang mga gitipigan nga pagpaputok makita dinhi.",
+    "storedIn": "Gipaputok sa {kiln} niadtong {date}.",
+    "storedOn": "Gipaputok niadtong {date}.",
+    "storedNotes": "Mga nota: {notes}",
+    "titleMissing": "Hatagi ang pagpaputok ug titulo.",
+    "fieldsMissing": "Idugang labing menos usa ka field nga irekord, sama sa {example}.",
+    "chooseField": "Pili ug field nga idugang, unya Idugang ang field.",
+    "fetchFailed": "Naay sayop sa pagkuha sa impormasyon sa mga rekord sa pagpaputok.",
+    "saved": "Malampuson ang pagdugang sa rekord sa pagpaputok ngadto sa server.",
+    "saveFailed": "Sayop: napakyas ang hangyo ngadto sa server.",
+    "recipesHeading": "Mga resipe nga gipaputok niini",
+    "noRecipes": "Wala pa malakip nga mga resipe.",
+    "recipesFailed": "Dili makuha ang imong mga resipe, mao nga walay mahimong malakip karon.",
+    "pickRecipe": "Usa ka resipe nga gipaputok niini",
+    "linkRecipe": "Ilakip ang resipe",
+    "unlink": "Tangtanga ang link",
+    "unlinkRecipe": "Tangtanga ang link sa {title}",
+    "linkFailed": "Dili matipigan ang link."
+  },
+  "notes": {
+    "title": "Mga nota",
+    "lead": "Bisan unsa pang dapat tandaan bahin sa imong mga glaze.",
+    "newHeading": "Bag-ong nota",
+    "titleLabel": "Titulo",
+    "content": "Nota",
+    "save": "I-save",
+    "mineHeading": "Akong mga gitipigan nga nota",
+    "noneSaved": "Wala pa. Ang mga gitipigan nga nota makita dinhi.",
+    "titleMissing": "Hatagi ang nota ug titulo.",
+    "contentMissing": "Isulat ang nota.",
+    "untitled": "Nota nga walay titulo",
+    "fetchFailed": "Naay sayop sa pagkuha sa impormasyon sa mga nota.",
+    "saved": "Malampuson ang pagdugang sa nota ngadto sa server.",
+    "saveFailed": "Sayop: napakyas ang hangyo ngadto sa server."
+  },
+  "trash": {
+    "title": "Trash",
+    "lead": "Ang imong gipapas (mga resipe, materyales, additive, nota, log sa pagpaputok ug tambag) maghulat dinhi sulod sa 30 ka adlaw. Ibalik kini, o papason na permanente.",
+    "listHeading": "Sa Trash",
+    "none": "Walay sulod ang Trash.",
+    "untitled": "Walay titulo",
+    "kinds": {
+      "recipes": "Resipe",
+      "materials": "Materyales",
+      "additives": "Additive",
+      "notes": "Nota",
+      "firing": "Log sa pagpaputok",
+      "advice": "Tambag",
+      "other": "Rekord"
+    },
+    "removedOn": "Gipapas niadtong {date}",
+    "goesOn": "Permanente nga papason niadtong {date}",
+    "byApp": "Gipapas sa usa ka konektadong app",
+    "putBack": "Ibalik",
+    "putBackName": "Ibalik ang {name}",
+    "restored": "Gibalik ang \"{name}\" sa dapit niini kaniadto.",
+    "restoredAlready": "Nabalik na ang \"{name}\" kanhi.",
+    "restoreFailed": "Dili mabalik ang \"{name}\". Palihug sulayi usab.",
+    "deleted": "Permanenteng gipapas ang \"{name}\".",
+    "empty": "Papason ang sulod sa Trash",
+    "emptyQuestion": "Permanenteng papason {count, plural, =1 {ang # nga rekord} one {ang tanan nga # ka rekord} other {ang tanan nga # ka rekord}} sa Trash? Dili na kini mabawi.",
+    "emptyYes": "Oo, papason",
+    "emptying": "Gipapas...",
+    "emptied": "Walay sulod ang Trash.",
+    "emptyFailed": "Dili mapapas ang sulod sa Trash. Palihug sulayi usab.",
+    "fetchFailed": "Dili makarga ang Trash. Palihug sulayi usab."
+  }
+}
