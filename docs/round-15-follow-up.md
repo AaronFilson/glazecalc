@@ -30,7 +30,7 @@ Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), kept 
   - 2 `notTranslated` notices: a small gap, to translate.
   - The 10 guide sections are the teaching-glaze-calculation guide (intro and nine sections). No file exists for it in any of the five; the docs say each language has six guides, so this is a gap to translate.
   - Full report: scratchpad english-audit.md.
-- **Arithmetic in the English teaching guide (needs your approval to change).** `guides/teaching-glaze-calculation/en.md`: Session 4's flux sum is 0.2848 by its own terms, not 0.2847 (rounding); Session 5's feldspar 0.319 × 536.8 is 171.3 g, not 171.4 g, and the batch adds to 378.9, not 379.0. Every translation keeps the English figures until the English is corrected.
+- **Arithmetic in the English teaching guide (needs your approval to change).** `guides/teaching-glaze-calculation/en.md`: Session 4's flux sum is 0.2848 by its own terms, not 0.2847 (rounding); Session 5's feldspar 0.319 × 536.8 is 171.3 g, not 171.4 g, and the batch adds to 378.9, not 379.0. Every translation keeps the English figures until the English is corrected. The Sindhi translator adds: Session 5's 0.3 ÷ 0.94 × 536.8 is 171.3 g (rounding), and Session 4 mentions the feldspar's magnesium as a trace that the table omits.
 
 ## Verification still to do
 
