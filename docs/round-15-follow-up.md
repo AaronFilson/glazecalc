@@ -35,5 +35,5 @@ Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), kept 
 ## Pilots
 
 - **Bhojpuri (bho):** sourcing check in progress.
-- **Saraiki (skr):** sourcing check in progress.
+- **Saraiki (skr): NO sourced glossary.** About 0 of ~258 terms have a Saraiki source (report: scratchpad skr-sourcing.md). Owner decisions: (a) accept Shahmukhi plus the Saraiki extension letters as the orthography (sources give 43 vs 45 letters); (b) whether a glossary can come from native-speaker or BZU Multan Saraiki department input, and if not, drop the pilot; (c) whether to approach the TEVTA Multan ceramics centres for glaze vocabulary.
 - Pilots run only if a sourced glossary can be built (docs/round-15-plan.md).
