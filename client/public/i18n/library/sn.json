@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Nyorai fomula nenhamba dzakajairwa, sekuti {typed}: manhamba anoratidzwa semasubscript, {shown}. Kubatanidza zvikamu zvefomula, sekuti {joined}, kopa dot iyi:",
+    "relatedTo": "Zvine hukama ne",
+    "notes": "Manotsi",
+    "loi": "Loss on ignition (LOI), %",
+    "molecularWeight": "Molecular weight yefomula isina kupiswa (inoshandiswa chete kana LOI isina chinyorwa)",
+    "formulaHeading": "Fomula, yakapiswa",
+    "oxideSelection": "Oxide",
+    "noOxide": "hapana",
+    "addOxide": "Wedzera oxide kurongwa",
+    "formulaIn": "Fomula iyi iri mu",
+    "percent": "Percent",
+    "molecular": "Molecular (unity)",
+    "amount": "kuwanda",
+    "removeOxide": "Bvisa",
+    "removeOxideName": "Bvisa {oxide} mufomula",
+    "save": "Chengeta",
+    "elements": "Elementi",
+    "removeNote": "Mareko akachengetwa anochengeta kopi yawo, saka haangashanduki.",
+    "saveFailed": "Kukanganisa: kukumbira kuseva hakwakabudirira."
+  },
+  "material": {
+    "title": "Zvinhu",
+    "lead": "Zvinhu zvako zvekugadzira, zvakanyorwa semafomula emakemikari kana semakuongorora emakemikari (oxide analysis).",
+    "newHeading": "Wedzera chinhu",
+    "name": "Zita",
+    "rawFormula": "Raw formula",
+    "weightsNote": "Equivalent weight nefired weight zvinoverengerwa kubva kufomula neLOI pauchachengeta.",
+    "mineHeading": "Zvinhu zvangu",
+    "none": "Hapana zvakatanga. Zvinhu zvaunowedzera pasi apa zvinogona kuenda mumareko ako, pamwe chete nezvakajairwa.",
+    "rawFormulaColumn": "Raw formula",
+    "standardHeading": "Standard materials",
+    "fetchFailed": "Pakanga pane kukanganisa pakutora ruzivo rwezvinhu.",
+    "standardFetchFailed": "Pakanga pane kukanganisa pakutora ruzivo rwezvinhu zvakajairwa.",
+    "saved": "Zvakanaka. Chinhu chawedzerwa kudatabase."
+  },
+  "additive": {
+    "title": "Additives and colorants",
+    "lead": "Colorants ne opacifiers zvinoyerwa pamusoro pe base recipe, sekuti cobalt kana tin oxide. Recipe inogona kuzvisiya kunze kwe unity formula kana kuzvisanganisa mukati mayo.",
+    "newHeading": "Wedzera additive kana colorant",
+    "name": "Zita",
+    "formulaAsSold": "Fomula, sekunotengeswa",
+    "noChemistry": "Haina kuongorora kwemakemikari (oxide analysis), sekuti stain yekutengesa: isiyai kunze kwe unity formula",
+    "firedNote": "Nyorai zvinopa glaze pashure pekupisa: black cobalt oxide, {asSold}, ndiyo {fired} ine {loi}% LOI. Recipe inogona kuzvisanganisa mu unity formula.",
+    "mineHeading": "Additives ne colorants angu",
+    "none": "Hapana zvakatanga. Additives zvaunowedzera pasi apa zvinogona kuenda mumareko ako, pamwe chete nezvakajairwa.",
+    "standardHeading": "Standard additives",
+    "fetchFailed": "Pakanga pane kukanganisa pakutora ruzivo rwe additives.",
+    "standardFetchFailed": "Pakanga pane kukanganisa pakutora ruzivo rwe standard additives.",
+    "saved": "Zvakanaka. Additive yawedzerwa kudatabase."
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "version": {
+    "cones": "Nhungamiro iyi inoratidzwa kupisa kune cone, sezvakaiswa muZvigadziriso.",
+    "temperature": "Nhungamiro iyi inoratidzwa kupisa netembiricha, sezvakaiswa muZvigadziriso.",
+    "showTemperature": "Ratidza kupisa netembiricha",
+    "showCones": "Ratidza kupisa kune cone",
+    "sk": "Nhungamiro iyi inoratidzwa kupisa kune SK cones (JIS R 8101), sezvakaiswa muZvigadziriso.",
+    "showSk": "Ratidza kupisa kune SK cones (JIS R 8101)",
+    "showOrton": "Ratidza kupisa kune Orton cones"
+  },
+  "notTranslated": "Nhungamiro iyi haina kushandurwa zvino, saka inoratidzwa muChirungu.",
+  "sectionInEnglish": "Chikamu ichi chashandukwa kubva pachakashandurwa, saka chinoratidzwa muChirungu kusvika kushandurwa kwacho kwagadziridzwa.",
+  "list": {
+    "title": "Nhungamiro",
+    "lead": "Nhungamiro dzakajeka kuvagadziri vembiya vatsva: kubva pekuti glaze ndeyei kusvika pakuipisa, nekuchengeta vose vakachengeteka panzira.",
+    "note": "Nhungamiro idzi dzakaunganidza zvakaburitswa nevagadziri vezvinhu, nemasangano ekuchengeteka, nevagadziri vane ruzivo, nemanyoro ezvakatorwa pakupera kwega kwega. Idzi ndidzo dzekutanga chete, kwete kutsiva safety data sheets (SDS) dzezvinhu zvenyu, bhuku rekushandisa rekiln yenyu, kana mitemo yenyu yepanyika.",
+    "glazingBasics": {
+      "title": "Zvakakosha pamusoro pe glaze",
+      "text": "Kuti glaze ndeyei, inonyunguduka sei, nemashoko ese unosangana nawo pareciipe kana pabhegi, akatsanangurwa."
+    },
+    "makingAGlaze": {
+      "title": "Nhungamiro: Nzira yokugadzira glaze",
+      "text": "Kutenga, kuchengeta, kuyera, kusanganisa nekusefa glaze, wobva waiedza uye wochengeta manyoro."
+    },
+    "safeMixing": {
+      "title": "Kusanganisa zvakachengeteka nemhepo",
+      "text": "Guruva, mask yekuzvidzivirira, kuchenesa, zvinhu zvinoda kutariswa zvakanyanya, nekuburitsa mhepo yekiln."
+    },
+    "homeSafety": {
+      "title": "Nhungamiro: Usaisa chepfu mumhuri yako",
+      "text": "Kushanda mbiya kumba nevana nemhuka: kuchengeta, guruva, kiln, nezvokuita kana chinhu chamedzwa."
+    },
+    "firing": {
+      "title": "Kupisa kiln yakareruka",
+      "text": "Cone, kiln sitter nemaswitch emaoko, nezvirongwa zvekupisa bisque neglaze."
+    },
+    "learnWithJohnBritt": {
+      "title": "Dzidza nekosi yemahara ye glaze yaJohn Britt",
+      "text": "Kosi yake yemahara yemavhidhiyo paYouTube, yunit neyunit, nenhungamiro dzedu dzekuverenga nemabasa ekuedza muGlazecalc. Iri muChirungu."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Kudzidzisa kuverenga kweglaze",
+      "text": "Magawo 6 ekalasi kana boka rekudzidza, kubva ku triaxial tiles kusvika ku unity formula yakaverengwa nenzira mbiri, nemapepa ekushanda anodhindwa."
+    }
+  },
+  "more": "Nhungamiro dzimwe",
+  "related": {
+    "heading": "Mapeji ereference",
+    "cones": {
+      "title": "Chati yecone",
+      "text": "Orton neSK cones netembiricha dzadzo mu°C ne°F, nekuti nhamba imwe neimwe yakabva kupi."
+    },
+    "materials": {
+      "title": "Standard materials",
+      "text": "Chinhu chimwe nechimwe muraibhurari, nekuongorora kwayo kwe oxide, mugove wacho mu unity formula, nengozi dzacho."
+    },
+    "famous": {
+      "title": "Famous glazes",
+      "text": "Maglaze anozivikanwa pasi rose, imwe neimwe kubva kuzvinhu zvayo zvechinyakare zvemunharaunda, ine unity formula yayo uye vhezheni kubva kuzvinhu zvinotengeswa panharaunda yenyu."
+    }
+  },
+  "contents": "Pepeji iyi",
+  "poison": {
+    "numbersFor": "Nhamba dzenharaunda",
+    "choose": "Sarudza nharaunda yako",
+    "label": "Ani wekufona munharaunda {region}",
+    "caption": "Ani wekufona munharaunda {region} (nhamba dzakaongororwa {date})",
+    "for": "Kune",
+    "call": "Fona",
+    "notes": "Nguva nemanotsi",
+    "emergency": "Chinetso chakakomba: munhu asingazive, asingafemi kana kurwara",
+    "poisonAdvice": "{who, select, children {Zano rechepfu: {name} (vana chete)} other {Zano rechepfu: {name}}}",
+    "or": "kana {number}",
+    "orCall": "kana <link>{number}</link>",
+    "online": "Paintaneti: <link>{name}</link>.",
+    "poisonAdviceNone": "Zano rechepfu",
+    "noLine": "Hatina kusimbiswa mutsara wepamutemo wechepfu pano. Fonai chiremba wenyu, kana nhamba yekukurumidza kana zvichikurumidza.",
+    "medicalAdvice": "Zano remuchiremba: {name}",
+    "animals": "Mhuka: {name}",
+    "animalsNone": "Mhuka",
+    "vet": "Fonai muvhethi wenyu.",
+    "checkedOn": "Yakaongororwa:",
+    "choosePrompt": "Sarudzai nharaunda yenyu kuti muone kuti ani wekufona ikoko.",
+    "ministry": "Peji yeministry yehutano: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "specific gravity (SG) {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz pa imperial pint ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Mashopu munharaunda",
+    "label": "Mashopu munharaunda {region}",
+    "caption": "Mamwe mashopu anotengesa zvinhu zvekugadzira glaze munharaunda {region} (akaongororwa {date})",
+    "nearbyCaption": "Mashopu kumwe anoti anotumira munharaunda {region} (akaongororwa {date})",
+    "shop": "Shopu",
+    "sells": "Anotengesa",
+    "packs": "Mapakeji akaonekwa",
+    "seen": "Zvinhu zvakaonekwa, nemazita emashopu",
+    "what": {
+      "materials": "zvinhu zvekugadzira glaze",
+      "frits": "frits",
+      "oxides": "oxides",
+      "stains": "stains",
+      "clays": "dongo",
+      "glazes": "maglaze akagadzirwa",
+      "kilns": "kilns"
+    },
+    "none": "Hatina kuwana shopu rinotengesa zvinhu zvekugadzira glaze munharaunda {region}.",
+    "unknown": "Hatina kutsvaga mashopu munharaunda {region} zvino.",
+    "choosePrompt": "Sarudzai nharaunda yenyu kuti muone mashopu ikoko."
+  },
+  "silica": {
+    "limitIn": "Muganhu munharaunda",
+    "label": "Muganhu wesilica munharaunda {region}",
+    "caption": "Muganhu wekushandira wa respirable crystalline silica munharaunda {region}, avhareji yemaawa 8 (yakaongororwa {date})",
+    "captionControl": "Chiyero chekudzora respirable crystalline silica mumhepo yendika yekushandira munharaunda {region} (yakaongororwa {date})",
+    "both": "Quartz necristobalite",
+    "freeSilica": "free silica",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "action level",
+    "formula": "Control concentration, apo Q ndiyo free silica mudust, muna %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Muganhu wequartz unofemwa, apo Q ndiyo silica (SiO₂) mudust, muna %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, kana guruva rose riri quartz",
+    "cristobaliteAll": "Cristobalite, kana guruva rose riri cristobalite",
+    "allFree": "Chiyero chekudzora guruva rose riri free silica",
+    "bandFromTo": "Guruva ine {from}% kusvika {to}% free silica (SiO₂)",
+    "bandOverTo": "Guruva ine zvinopfuura {from}% uye kusvika {to}% free silica",
+    "bandAbove": "Guruva ine zvinopfuura {from}% free silica",
+    "untilDate": "Kusvika {date}",
+    "fromDate": "Kubva {date}",
+    "beforeFormula": "Muganhu wekufema guruva, apo Q ndiyo crystalline silica mariri, muna %",
+    "beforeAll": "Guruva rose rine crystalline silica",
+    "recommended": "Inokurudzwa ne {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Muganhu unoshanda pamutemo.",
+      "indicative": "Muganhu wekuratidza: kukosha kwekutungamirira, kwete muganhu wemutemo.",
+      "assessment": "Chiyero chekuongorora, kwete muganhu unosunga mutemo.",
+      "control": "Control concentration (管理濃度): chiyero chekuongorora mhepo yendika yekushandira kubva pakuyerwa uko, kwete muganhu wezvinofemwa nomunhu mumwe."
+    },
+    "setBy": "Yakaiswa ne <link>{law}</link>.",
+    "from": "Inoshanda kubva {date}.",
+    "beforeSetBy": "Kusvika ipapo, muganhu wakaiswa ne <link>{law}</link>.",
+    "lowerThanEu": "Wakaderera pamuganhu unosunga mutemo weEU wa {value} mg/m³.",
+    "sameAsEu": "Wakafanana nemuganhu unosunga mutemo weEU.",
+    "recommendedBy": "{abbr} ({by}) inokurudzira kukosha uku muna <link>{title}</link> yayo. Haisi mutemo.",
+    "respirators": "Mask dzekuzvidzivirira guruva dzinotengeswa pano nemakirasi: {everyday} yeguruva reglaze, kana {higher} kuti ive nekuchengetedzwa kukuru (<link>makirasi akajairwa</link>).",
+    "unknown": "Hatina kusimbisa muganhu wenyika munharaunda {region}. Muganhu unosunga mutemo weEU wa {value} mg/m³ unoshanda munyika imwe neimwe yeEU.",
+    "noData": "Hatina kusimbisa muganhu munharaunda {region} zvino.",
+    "statesLabel": "Miganhu yakaiswa nemadunhu munharaunda {region}",
+    "statesCaption": "Miganhu yamamwe madunhu akaisa yeguruva rine quartz, apo Q ndiyo quartz mugoruva, muna %. Takaverenga chete mumakopi akabudiswa nevamwe, saka haisi kusimbiswa (yakaongororwa {date}).",
+    "state": "Dunhu",
+    "respirableDust": "Guruva rinofemwa",
+    "totalDust": "Guruva rose",
+    "cutOff": "Yakachekwa mukopi yatakaverenga",
+    "stateSetBy": "{area}: yakaiswa ne <link>{law}</link>.",
+    "agency": "Sangano renyika rekuchengetedzwa kubasa: <link>{name}</link>.",
+    "agencySilica": "Peji yayo <link>pamusoro pesilica</link>.",
+    "choosePrompt": "Sarudzai nharaunda yenyu kuti muone muganhu wayo."
+  },
+  "food": {
+    "rulesIn": "Mitemo munharaunda",
+    "label": "Miganhu yembiya dzedongo munharaunda {region}",
+    "caption": "Zvinogona kubuda pachinhu chakapiswa mukuyedzwa kwemutemo, munharaunda {region} (yakaongororwa {date})",
+    "article": "Mhando yechinhu",
+    "lead": "lead",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Zvinhu zvisingagoni kuzadzwa, kana zvisina kudzika kupfuura 25 mm",
+      "fillable": "Zvimwe zvinhu zvinogona kuzadzwa",
+      "cooking": "Midziyo yekubika yesaizi ipi zvayo, uye midziyo yekurongedza nekuchengetera yakakura kupfuura 3 L",
+      "rimBand": "Mucheto wechinhu chekunwa: bhendi re 2 cm, mukati nekunze",
+      "rimArticle": "Mucheto wechinhu chekunwa: bhendi re 20 mm kunze kwepamusoro, pachinhu chimwe nechimwe",
+      "flatware": "Flatware, isina kudzika kupfuura 25 mm",
+      "smallHollow": "Hollowware diki, pasi pe 1.1 L, kunze kwemakapu nemikombe",
+      "cups": "Makapu nemikombe",
+      "largeHollow": "Hollowware hombe, 1.1 L kana kupfuura, kunze kwemajagi",
+      "pitchers": "Majagi",
+      "auSmall": "Makapu, mikombe, majagi, mbiya, tii pot nemamwe midziyo yetafura, pasi pe 1100 mL",
+      "auLarge": "Zvakafanana, 1100 mL kana kupfuura",
+      "auPlates": "Mapuleti, masosi nemidziyo yakafanana yetafura",
+      "auCooking": "Midziyo yekubika",
+      "jpFlat": "Zvinhu zvisingagoni kuzadzwa, kana zvisina kudzika kupfuura 2.5 cm",
+      "jpSmall": "Zvimwe zvinhu pasi pe 1.1 L, zvisiri zvekubika",
+      "jpLarge": "Zvimwe zvinhu kubva pa 1.1 L kusvika pasi pe 3 L, zvisiri zvekubika",
+      "jpStorage": "Zvimwe zvinhu zve 3 L kana kupfuura, zvisiri zvekubika",
+      "jpCooking": "Midziyo yekubika, yakadzika 2.5 cm kana kupfuura",
+      "krFlat": "Zvinhu zvisingagoni kuzadzwa, kana zvisina kudzika kupfuura 2.5 cm",
+      "krSmall": "Zvimwe zvinhu zvinogona kuzadzwa, pasi pe 1.1 L",
+      "krMedium": "Zvimwe zvinhu zvinogona kuzadzwa, kubva pa 1.1 L kusvika pasi pe 3 L",
+      "krStorage": "Zvimwe zvinhu zvinogona kuzadzwa, 3 L kana kupfuura",
+      "krCooking": "Midziyo yekubika, yekupisa zvokudya",
+      "twFlat": "Zvinhu zvisingagoni kuzadzwa, kana zvisingapfuuri 2.5 cm",
+      "twSmall": "Zvinhu zvakadzika kupfuura 2.5 cm, pasi pe 1.1 L",
+      "twLarge": "Zvinhu zvakadzika kupfuura 2.5 cm, kupfuura 1.1 L",
+      "myFlat": "Flatware",
+      "mySmall": "Hollowware diki",
+      "myLarge": "Hollowware hombe",
+      "myCooking": "Midziyo yekubika",
+      "idFlat": "Zvinhu zvisina kudzika kupfuura 25 mm mukati",
+      "idSmall": "Zvinhu zvakadzika kupfuura 25 mm mukati, pasi pe 1100 mL",
+      "idLarge": "Zvinhu zvakadzika kupfuura 25 mm mukati, 1100 mL kana kupfuura",
+      "thFlat": "Zvinhu zvisina kudzika kupfuura 25 mm",
+      "thSmall": "Zvinhu zvakadzika kupfuura 25 mm, pasi pe 1.1 L",
+      "thLarge": "Zvinhu zvakadzika kupfuura 25 mm, 1.1 L kana kupfuura",
+      "thInfant": "Midziyo yezvokudya zvevana kusvika kumwedzi 12 vakura",
+      "thCooking": "Midziyo yekubika, yakagadzirwa kugadzikana mukupisa kwekubika",
+      "vnFlat": "Zvinhu zvisina kudzika, zvekuchengeta kana kubika zvokudya",
+      "vnSmall": "Zvinhu zvakadzika zvekuchengeta zvokudya, pasi pe 1100 mL",
+      "vnMedium": "Zvinhu zvakadzika zvekuchengeta zvokudya, kubva pa 1100 mL kusvika pasi pe 3000 mL",
+      "vnStorage": "Zvinhu zvakadzika zvekuchengeta zvokudya, 3000 mL kana kupfuura",
+      "vnCooking": "Zvinhu zvakadzika zvekubika",
+      "vnCups": "Makapu nemabhodhi madiki",
+      "cnFlat": "Flatware, 25 mm kana kushaya kudzika",
+      "cnSmall": "Hollowware diki, pasi pe 1.1 L, kunze kwemakapu",
+      "cnLarge": "Hollowware hombe, kubva pa 1.1 L kusvika pasi pe 3 L",
+      "cnStorage": "Mbiya dzekuchengeta, 3 L kana kupfuura",
+      "cnCups": "Makapu, emvura kana zvinwiwa",
+      "cnCooking": "Midziyo yekubika, yekupisa zvokudya"
+    },
+    "judged": {
+      "average": "avhareji yezvinhu 6",
+      "each": "chimwe chezvinhu 6",
+      "averageOf": "avhareji yezvinhu {count}",
+      "eachOf": "chimwe chezvinhu {count}"
+    },
+    "euRules": "Mitemo yeEU inoshanda pano.",
+    "law": "Yakaiswa ne <link>{law}</link>.",
+    "inForce": "Inoshanda kubva {date}.",
+    "atMost": "Chinhu chinopasa kana chisingabudisi kupfuura muganhu: mutemo unoti “zvisingapfuuri”.",
+    "ppm": "ppm pano ndiyo milligrams pa litre yemvura yekuyedza (mg/L).",
+    "unknown": "Hatina kusimbisa mitemo munharaunda {region} zvino.",
+    "none": "Hapana mutemo munharaunda {region} unoisa miganhu yelead necadmium inogona kubudiswa nechinhu chakapiswa (yakaongororwa {date}).",
+    "noneSource": "Chiteerero: <link>{law}</link>.",
+    "choosePrompt": "Sarudzai nharaunda yenyu kuti muone mitemo yayo."
+  },
+  "equivalents": {
+    "buyingIn": "Kutenga munharaunda",
+    "label": "{library, select, US {Equivalents inotengeswa muUS} UK {Equivalents inotengeswa muUK} EU {Equivalents inotengeswa muEU} JP {Equivalents inotengeswa muJapan} other {Equivalents inotengeswa muAustralia neNew Zealand}}",
+    "caption": "{library, select, US {Zvinhu zvisingatengeswi muUS, imwe neimwe nepedyo yayo inotengeswa ikoko} UK {Zvinhu zvisingatengeswi muUK, imwe neimwe nepedyo yayo inotengeswa ikoko} EU {Zvinhu zvisingatengeswi muEU, imwe neimwe nepedyo yayo inotengeswa ikoko} JP {Zvinhu zvisingatengeswi muJapan, imwe neimwe nepedyo yayo inotengeswa ikoko} other {Zvinhu zvisingatengeswi muAustralia neNew Zealand, imwe neimwe nepedyo yayo inotengeswa ikoko}}",
+    "material": "Mumareko",
+    "soldIn": "Inotengeswa muna",
+    "closest": "{library, select, US {Pedyo kwazvo inotengeswa muUS} UK {Pedyo kwazvo inotengeswa muUK} EU {Pedyo kwazvo inotengeswa muEU} JP {Pedyo kwazvo inotengeswa muJapan} other {Pedyo kwazvo inotengeswa muAustralia neNew Zealand}}",
+    "apart": "yakasiyana ne {grams} g pa 100 g",
+    "noneClose": "Hapana chakapedyo mukati me 15 g pa 100 g: enzanisa nekemisitiri.",
+    "loading": "Loading raibhurari…",
+    "failed": "Raibhurari haina kuverengwa. Edzai zvakare gare gare.",
+    "choosePrompt": "Sarudzai nharaunda yenyu kuti muone zvinotengeswa ikoko."
+  },
+  "stull": {
+    "title": "Chati yeStull: silica neAlumina mu unity formula",
+    "regions": {
+      "unfused": "unfused",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "bright",
+      "underfired": "underfired",
+      "crazed": "crazed"
+    },
+    "keyBright": "Mutsara wakatsvuka: pakanga pakapenya zvikuru maglaze aStull.",
+    "keyCrazed": "Mitsara yakasvetwa: pakanga pane crazing.",
+    "note": "Nhungamiro, kwete fungidziro. R. T. Stull (Transactions of the American Ceramic Society, 1912) akapisa anenge pa cone 11 nefluxes dzakagadziriswa paK₂O 0.3 neCaO 0.7; flux dzimwe nekupisa zvinoshandura nharembozha, uye glaze inoita matte chete nekuti yakanga isina kupiswa zvakakwana inogona kuratidzwa seyakapenya. Nharembozha dzakaita sedzaGlazy dzinodhirawa.",
+    "inGuide": "Silica (SiO₂) kurutivi, kubva pa 1 kusvika pa 7, uye alumina (Al₂O₃) kumusoro, kubva pa 0 kusvika pa 1, zvose zvichibva mu unity formula. Mavhezi anobuda kubva kuruboshwe: unfused kumusoro kwekuruboshwe, wobva matte, wobva semi-matte. Chikamu chisina mumvuri kurudyi kwawo chinopenya, uye mutsara wakatsvuka mukati mayo ndipo paakanga apenya zvikuru Stull. Underfired iri pasi kurudyi, ine alumina shoma nesilica yakawanda. Mitsara yakasvetwa, iri pasi pechati uye kurutivi rwayo rwekuruboshwe, ndipo pakanga pane crazing mavhiyo ake."
+  }
+}

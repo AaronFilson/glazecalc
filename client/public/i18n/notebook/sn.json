@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Your studio notebook",
+    "signedInAs": "Wapinda se {email}.",
+    "trying": "Uri kuedza Glazecalc se {name}. Tanga nerecipe.",
+    "welcomeBack": "Tangazve paunagara pakasiya.",
+    "welcome": {
+      "heading": "Mauya kuGlazecalc",
+      "text": "Notebook yako yagadzirira. Sarudzo yakanaka yekutanga: nyora glaze yaunoishandisa kare, zvinhu zvayo nekuwanda kwazvo, uone unity formula yayo.",
+      "firstRecipe": "Tanga recipe yako yekutanga",
+      "confirmHeading": "Kusimbisa email yenyu",
+      "confirm": "Simbisai email yenyu: takatumira link kuna {email}. Kupinda kwesitepu mbiri kunoda izvi. <account>Peji rekaunti yenyu</account> rinogona kutumazve.",
+      "confirmText": "Takatumira link kuna {email}. Ivhurai kuti musimbise kuti kero iyi yenyu: kupinda kwesitepu mbiri kunoda izvi. <account>Peji rekaunti yenyu</account> rinogona kutumazve."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Mareko",
+        "text": "Gadzirai glaze kubva kuzvinhu nekuwanda, muone unity formula yayo, muichengete."
+      },
+      "import": {
+        "title": "Isa mareko",
+        "text": "Isai mareko kubva kuwebsite, spreadsheet kana manotsi, muongorore zvakaverengwa, mochengeta."
+      },
+      "blends": {
+        "title": "Blends yetest tiles",
+        "text": "Sanganisai maviri, matatu kana mana emareko enyu kuita test tiles dzakanyorwa namanhamba, nezvinofanira kuyerwa pachena pechimwe nechimwe."
+      },
+      "material": {
+        "title": "Zvinhu",
+        "text": "Wedzerai zvinhu zvenyu zvekugadzira, zvichibva pafomula yemakemikari kana pakuongorora kwemutengesi."
+      },
+      "additive": {
+        "title": "Additives and colorants",
+        "text": "Chengetai colorants ne opacifiers zvamunowedzera pamusoro pe base glaze."
+      },
+      "firing": {
+        "title": "Mabhuku ekupisa",
+        "text": "Nyorai nguva, tembiricha nema cone ekupisa kwega kwega."
+      },
+      "notes": {
+        "title": "Manotsi",
+        "text": "Chengetai mhedzisiro yekuedza nezvimwe zvose zvinofanira kurangarirwa."
+      },
+      "advice": {
+        "title": "Zano yeglaze",
+        "text": "Mazano pakusanganisa, kuisa glaze nekupisa, nezano renyu."
+      },
+      "guides": {
+        "title": "Nhungamiro",
+        "text": "Kubva pekuti glaze ndeyei kusvika pakuipisa, nekuchengeta vose vakachengeteka panzira."
+      },
+      "trash": {
+        "title": "Trash",
+        "text": "Dzosai zvamakabvisa mumazuva 30 apfuura."
+      },
+      "account": {
+        "title": "Akaunti nezvigadziriso",
+        "text": "Zvigadziriso, password yenyu, kupinda kwesitepu mbiri, nekudhawunirodha zvose zvamunochengeta pano."
+      }
+    },
+    "newHere": "Mutsva kune unity formula? <advice>Peji rezano</advice> rinotsanangura zvakakosha, uye <about>peji rekuzivisa</about> rinotsanangura kuti Glazecalc inoshanda sei."
+  },
+  "firing": {
+    "title": "Mabhuku ekupisa",
+    "lead": "Nyorai kupisa kwega kwega: nguva, tembiricha, cone nemanotsi ekiln.",
+    "newHeading": "Kupisa kutsva",
+    "titleLabel": "Zita",
+    "kiln": "Kiln",
+    "date": "Zuva",
+    "notes": "Manotsi",
+    "fieldSelect": "Fields dzekunyora",
+    "addField": "Wedzera field",
+    "included": "Fields murekodhi uyu",
+    "moveLeft": "Fambisa field kuruboshwe",
+    "moveRight": "Fambisa field kurudyi",
+    "removeField": "Bvisa field",
+    "addRow": "Wedzera row patafura yekupisa",
+    "addRowWhy": "Wedzerai field kutanga.",
+    "recordHeading": "Nyora kupisa",
+    "rowActions": "Zviitwa pamurow",
+    "cell": "{field} row {row}",
+    "removeRow": "Bvisa row",
+    "save": "Chengeta",
+    "storedHeading": "Kupisa kwangu kwakachengetwa",
+    "noneSaved": "Hapana zvakatanga. Kupisa kwakachengetwa kunoonekwa pano.",
+    "storedIn": "Yakapiswa mu kiln {kiln} pazuva {date}.",
+    "storedOn": "Yakapiswa pazuva {date}.",
+    "storedNotes": "Manotsi: {notes}",
+    "titleMissing": "Paiwo zita kukupisa uku.",
+    "fieldsMissing": "Wedzerai field imwe kana kupfuura, sekuti {example}.",
+    "chooseField": "Sarudzai field yekuwedzera, obva mapinda Wedzera field.",
+    "fetchFailed": "Pakanga pane kukanganisa pakutora ruzivo rwemabhuku ekupisa.",
+    "saved": "Zvakanaka pakuwedzera bhuku rekupisa kuseva.",
+    "saveFailed": "Kukanganisa: kukumbira kuseva hakwakabudirira.",
+    "recipesHeading": "Mareko akapiswa mukati mayo",
+    "noRecipes": "Hapana recipe yakabatanidzwa zvino.",
+    "recipesFailed": "Mareko enyu haana kuwanikwa, saka hapana anogona kubatanidzwa zvino.",
+    "pickRecipe": "Recipe yakapiswa mariri",
+    "linkRecipe": "Batanidza recipe",
+    "unlink": "Bvisa kubatanidzwa",
+    "unlinkRecipe": "Bvisa kubatanidzwa kwa {title}",
+    "linkFailed": "Kubatanidzwa hakwakakwanisa kuchengetwa."
+  },
+  "notes": {
+    "title": "Manotsi",
+    "lead": "Chimwe chipi zvacho chinofanira kurangarirwa nezveglaze yenyu.",
+    "newHeading": "Chinyorwa chitsva",
+    "titleLabel": "Zita",
+    "content": "Chinyorwa",
+    "save": "Chengeta",
+    "mineHeading": "Manotsi angu akachengetwa",
+    "noneSaved": "Hapana zvakatanga. Manotsi akachengetwa anoonekwa pano.",
+    "titleMissing": "Paiwo zita kuchinyorwa.",
+    "contentMissing": "Nyorai chinyorwa.",
+    "untitled": "Chinyorwa chisina zita",
+    "fetchFailed": "Pakanga pane kukanganisa pakutora ruzivo rwemanotsi.",
+    "saved": "Zvakanaka pakuwedzera chinyorwa kuseva.",
+    "saveFailed": "Kukanganisa: kukumbira kuseva hakwakabudirira."
+  },
+  "trash": {
+    "title": "Trash",
+    "lead": "Zvamunobvisa (mareko, zvinhu, additives, manotsi, mabhuku ekupisa nezano) zvinomirira pano kwemazuva 30. Dzosai, kana bvisai zvachose.",
+    "listHeading": "Mukati me Trash",
+    "none": "Trash hapana chiri mukati.",
+    "untitled": "Haina zita",
+    "kinds": {
+      "recipes": "Recipe",
+      "materials": "Chinhu",
+      "additives": "Additive",
+      "notes": "Chinyorwa",
+      "firing": "Bhuku rekupisa",
+      "advice": "Zano",
+      "other": "Rekodhi"
+    },
+    "removedOn": "Yakabviswa {date}",
+    "goesOn": "Ichabviswa zvachose {date}",
+    "byApp": "Yakabviswa neapp yakabatanidzwa",
+    "putBack": "Dzosa",
+    "putBackName": "Dzosa {name}",
+    "restored": "\"{name}\" yadzoserwa pakanga iri.",
+    "restoredAlready": "\"{name}\" yakadzoserwa kare.",
+    "restoreFailed": "\"{name}\" haina kukwanisa kudzoserwa. Ndapota edzai zvakare.",
+    "deleted": "\"{name}\" yabviswa zvachose.",
+    "empty": "Tsvaira Trash",
+    "emptyQuestion": "Bvisa {count, plural, one {rekodhi # iri} other {marekodhi # ese}} muTrash zvachose? Izvi hazvigoni kudzoserwa.",
+    "emptyYes": "Ehe, tsvaira",
+    "emptying": "Emptying...",
+    "emptied": "Trash yaswera.",
+    "emptyFailed": "Trash haina kutsvairwa. Ndapota edzai zvakare.",
+    "fetchFailed": "Trash haina kuverengwa. Ndapota edzai zvakare."
+  }
+}
