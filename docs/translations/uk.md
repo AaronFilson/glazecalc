@@ -409,6 +409,13 @@ Ukraine implements EU Directive 84/500/EEC via **Наказ МОЗ Україн�
 | Translation notice (About this translation, Suggest a correction, Read the English)    | Примітка про переклад (Про цей переклад; Запропонувати виправлення; Читати англійською)       |                                          |
 | Trash                                                                                  | Кошик                                                                                         |                                          |
 | Remove (Yes, remove), Delete my account                                                | Видалити (Так, видалити); Видалити мій обліковий запис                                        |                                          |
+| Blends for test tiles (Line, Biaxial, Triaxial)                                        | Суміші для пробників (лінійний ряд, двовісний ряд, тріаксіальний ряд)                         |                                          |
+| Solve for a target (Solve, Open as a new recipe)                                       | Підібрати під ціль (Розрахувати; Відкрити як новий рецепт)                                    |                                          |
+| Stull chart (unfused, matte, semi-matte, bright, underfired, crazed)                   | Діаграма Сталла (нерозплавлена, матова, напівматова, блискуча, недопалена, з цеком)           | R. T. Stull → Р. Т. Сталл.               |
+| Limits (Limit set), Cone fit                                                           | Межі (Набір меж); Відповідність конусу                                                        |                                          |
+| Form layout (Standard, Workbench, Guided steps)                                        | Макет форми (Стандартний; Робочий стіл; Покроково)                                            |                                          |
+| Paste in recipes, Famous glazes                                                        | Вставити рецепти; Відомі глазурі                                                              |                                          |
+| Dry SG                                                                                 | суха SG (питома вага сухого порошку)                                                          |                                          |
 
 ### 2.9 Signing in
 
