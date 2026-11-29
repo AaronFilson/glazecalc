@@ -161,6 +161,10 @@ export class InboundStack extends Stack {
       }
     });
     Tags.of(this.forwarder).add(APP_TAG.key, APP_TAG.value);
+    Validations.of(this.forwarder).acknowledge({
+      id: 'AwsSolutions-L1',
+      reason: 'The app and mail forwarder run on Node 24 LTS; the Lambda runtime moves with the repo LTS upgrade.'
+    });
 
     // Step 5: SES may invoke it for this account and this rule only.
     this.forwarder.addPermission('AllowSesInbound', {
