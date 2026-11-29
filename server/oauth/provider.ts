@@ -522,8 +522,8 @@ const configuration = (mode: CimdAuthMode): Configuration => ({
     },
     clientIdMetadataDocument: {
       enabled: true,
-      // Experimental in oidc-provider: draft 02 of the Client ID Metadata Document, acknowledged.
-      ack: 'draft-02',
+      // Experimental in oidc-provider: draft 03 of the Client ID Metadata Document, acknowledged.
+      ack: 'draft-03',
       allowFetch: (_ctx, clientId) =>
         allowedClientIdUrl(clientId) &&
         countFetch({ address: current.getStore()?.address, host: new URL(clientId).host }),
