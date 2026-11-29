@@ -450,7 +450,7 @@ Iraq and Iran (`IQ`, `IR`) are not EU member states and their region data is not
 | shrinkage, water absorption                 | چوونەوەیەک؛ هەڵمژینی ئاو                                              | Teaching guide. Native check.  |
 | alkaline earths                             | زەمینە ئەلکالینییەکان                                                 | Glazing basics. Native check.  |
 | cristobalite inversion                      | گۆڕانی کریستۆباڵایت                                                   | Firing/basics. Native check.   |
-| inhalable fraction, nuisance dust           | بەشی هەناسەپێدراو (inhalable)؛ تۆزی بێزارکەر                           | Safety/records. Native check.  |
+| inhalable fraction, nuisance dust           | بەشی هەناسەپێدراو (inhalable)؛ تۆزی بێزارکەر                          | Safety/records. Native check.  |
 | sensory/respiratory sensitiser              | هەستیارکەری پێست و کۆئەندامی هەناسە                                   | Safety/records. Native check.  |
 | stannosis, skeletal fluorosis               | ستانۆزیس؛ فلۆرۆزیسی ئێسک                                              | Health hazards. Native check.  |
 | access token, connected app, pending change | کۆدی دەستگەیشتن (تۆکنی دەستگەیشتن)؛ ئەپی بەستراو؛ گۆڕانکاریی چاوەڕوان | Account/apps UI. Native check. |
