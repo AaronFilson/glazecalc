@@ -23,7 +23,7 @@
       },
       "blends": {
         "title": "Ii-blend zetiles zovavanyo",
-        "text": "Xuba ezimbini, ezintathu okanye ezine zeerecipe zakho zibe ngamaqatywa ovavanyo anamanani, kunye nento ekufuneka uyilinganise kwelinye ngalinye."
+        "text": "Xuba ezimbini, ezintathu okanye ezine zeerecipe zakho zibe zi-test tile anamanani, kunye nento ekufuneka uyilinganise kwelinye ngalinye."
       },
       "material": {
         "title": "Materials",
@@ -35,7 +35,7 @@
       },
       "firing": {
         "title": "Firing logs",
-        "text": "Rekhoda amaxesha, ubushushu kunye nee-cone kwelinye ngalinye ukudubula."
+        "text": "Rekhoda amaxesha, ubushushu kunye nee-cone kwelinye ngalinye ukutshisa."
       },
       "notes": {
         "title": "Amanqaku",
@@ -43,18 +43,18 @@
       },
       "advice": {
         "title": "Isiluleko se-glaze",
-        "text": "Iingcebiso zokuxuba, ukugcoba nokudubula, kunye nesiluleko sakho."
+        "text": "Iingcebiso zokuxuba, ukugcoba nokutshisa, kunye nesiluleko sakho."
       },
       "guides": {
         "title": "Ii-guides",
-        "text": "Ukusuka kwento iglaze ekuyo ukuya ekudubuleni, nokuhlala ukhuselekile kulo lonke uhambo."
+        "text": "Ukusuka kwento iglaze ekuyo ukuya ekutshiseni, nokuhlala ukhuselekile kulo lonke uhambo."
       },
       "trash": {
         "title": "Trash",
         "text": "Buyisela kwakhona oko wakususa kwiintsuku ezingama-30 ezidlulileyo."
       },
       "account": {
-        "title": "I-akhawunti neSettings",
+        "title": "I-akhawunti ne-Settings",
         "text": "Iisettings, iphasiwedi yakho, ukungena ngezinyathelo ezimbini, kunye nokukhutshelwa kwento yonke ogcina apha."
       }
     },
@@ -62,8 +62,8 @@
   },
   "firing": {
     "title": "Firing logs",
-    "lead": "Rekhoda ukudubula ngakunye: amaxesha, ubushushu, ii-cone kunye namanqaku e-kiln.",
-    "newHeading": "Ukudubula okutsha",
+    "lead": "Rekhoda ukutshisa ngakunye: amaxesha, ubushushu, ii-cone kunye namanqaku e-kiln.",
+    "newHeading": "Ukutshisa okutsha",
     "titleLabel": "Isihloko",
     "kiln": "I-kiln",
     "date": "Umhla",
@@ -74,28 +74,28 @@
     "moveLeft": "Hambisa i-field ngasekhohlo",
     "moveRight": "Hambisa i-field ngasekunene",
     "removeField": "Susa i-field",
-    "addRow": "Yongeza umgca kwitheyibhile yokudubula",
+    "addRow": "Yongeza umgca kwitheyibhile yokutshisa",
     "addRowWhy": "Yongeza i-field kuqala.",
-    "recordHeading": "Rekhoda ukudubula",
+    "recordHeading": "Rekhoda ukutshisa",
     "rowActions": "Izenzo zomgca",
     "cell": "{field}, umgca {row}",
     "removeRow": "Susa umgca",
     "save": "Save",
-    "storedHeading": "Ukudubula kwam okugciniweyo",
-    "noneSaved": "Akukho okwangoku. Ukudubula okugciniweyo kuvela apha.",
-    "storedIn": "Idubulwe kwi-kiln {kiln} ngomhla {date}.",
-    "storedOn": "Idubulwe ngomhla {date}.",
+    "storedHeading": "Ukutshisa kwam okugciniweyo",
+    "noneSaved": "Akukho okwangoku. Ukutshisa okugciniweyo kuvela apha.",
+    "storedIn": "Itshiswe kwi-kiln {kiln} ngomhla {date}.",
+    "storedOn": "Itshiswe ngomhla {date}.",
     "storedNotes": "Amanqaku: {notes}",
-    "titleMissing": "Nika ukudubula isihloko.",
+    "titleMissing": "Nika ukutshisa isihloko.",
     "fieldsMissing": "Yongeza ubuncinane i-field enye yokurekhoda, njengo {example}.",
     "chooseField": "Khetha i-field yokongeza, emva koko Yongeza i-field.",
-    "fetchFailed": "Kukho impazamo ekufumaneni ulwazi lwamarekhodi okudubula.",
-    "saved": "Impumelelo ekongezeni irekhodi lokudubula kwiseva.",
+    "fetchFailed": "Kukho impazamo ekufumaneni ulwazi lwamarekhodi okutshisa.",
+    "saved": "Impumelelo ekongezeni irekhodi lokutshisa kwiseva.",
     "saveFailed": "Impazamo: isicelo kwiseva asiphumelelanga.",
-    "recipesHeading": "Iirecipes ezidubulwe kulo",
+    "recipesHeading": "Iirecipes ezitshiswe kulo",
     "noRecipes": "Akukho recipe edityaniswe okwangoku.",
     "recipesFailed": "Iiresiphi zakho azikwazanga ukufunyanwa, ngoko akukho nto inokudityaniswa ngoku.",
-    "pickRecipe": "I-recipe edubulwe kulo",
+    "pickRecipe": "I-recipe etshiswe kulo",
     "linkRecipe": "Dibanisa i-recipe",
     "unlink": "Yekanisa",
     "unlinkRecipe": "Yekanisa {title}",
@@ -119,7 +119,7 @@
   },
   "trash": {
     "title": "Trash",
-    "lead": "Oko usususayo (iiresiphi, izinto, izongezo, amanqaku, iilog zokudubula kunye nesiluleko) kulindele apha iintsuku ezingama-30. Buyisela, okanye ucime ngonaphakade.",
+    "lead": "Oko usususayo (iiresiphi, izinto, izongezo, amanqaku, iilog zokutshisa kunye nesiluleko) kulindele apha iintsuku ezingama-30. Buyisela, okanye ucime ngonaphakade.",
     "listHeading": "Kwi-Trash",
     "none": "I-Trash ayinanto.",
     "untitled": "Akunasihloko",
@@ -133,20 +133,20 @@
       "other": "Irekhodi"
     },
     "removedOn": "Isusiwe ngomhla {date}",
-    "goesOn": "Icinyiwe ngonaphakade ngomhla {date}",
-    "byApp": "Isusiwe yi-app edityaniswe",
+    "goesOn": "Iya kucinywa ngonaphakade ngomhla {date}",
+    "byApp": "Isusiwe yi-app edityanisiweyo",
     "putBack": "Buyisela",
     "putBackName": "Buyisela {name}",
     "restored": "Ibuyiselwe \"{name}\" apho yayikhona.",
     "restoredAlready": "\"{name}\" yayibuyiselwe ngaphambili.",
     "restoreFailed": "\"{name}\" ayikwazanga ukubuyiselwa. Nceda uzame kwakhona.",
     "deleted": "\"{name}\" icinywe ngonaphakade.",
-    "empty": "Cwecisa i-Trash",
-    "emptyQuestion": "Cima {count, plural, one {irekhodi # elikwi-Trash} other {zonke # amarekhodi akwi-Trash}} ngonaphakade? Oku akunakuguqulwa.",
-    "emptyYes": "Ewe, cwecisa",
-    "emptying": "Iyacwecisa...",
+    "empty": "Coca i-Trash",
+    "emptyQuestion": "Cima {count, plural, one {irekhodi # elikwi-Trash} other {onke amarekhodi a-# akwi-Trash}} ngonaphakade? Oku akunakuguqulwa.",
+    "emptyYes": "Ewe, coca",
+    "emptying": "Iyacoca...",
     "emptied": "I-Trash ayinanto.",
-    "emptyFailed": "I-Trash ayikwazanga ukucwecisa. Nceda uzame kwakhona.",
+    "emptyFailed": "I-Trash ayikwazanga ukucocwa. Nceda uzame kwakhona.",
     "fetchFailed": "I-Trash ayikwazanga ukulayishwa. Nceda uzame kwakhona."
   }
 }

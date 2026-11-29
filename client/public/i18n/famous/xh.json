@@ -8,12 +8,12 @@
     "more": "Ezinye ii-glaze ziyeza: ngayinye yongezwa xa iresiphi yayo nezinto zayo zisekelwe okungenani kwimithombo emithathu efundiweyo."
   },
   "glaze": {
-    "lead": "I-glaze edumileyo ({native}): iresiphi yayo yendabuko okanye uhlalutyo, ukudubula kwayo, kunye nenguqulelo evela kwizinto ezithengiswa apho ukhoyo.",
+    "lead": "I-glaze edumileyo ({native}): iresiphi yayo yendabuko okanye uhlalutyo, ukutshisa kwayo, kunye nenguqulelo evela kwizinto ezithengiswa apho ukhoyo.",
     "aboutHeading": "Malunga ne-{name}",
     "nativeName": "Igama lendabuko",
     "origin": "Phi",
     "period": "Nini",
-    "firing": "Ukudubula",
+    "firing": "Ukutshisa",
     "cone": "i-cone {cone}",
     "historyOnly": "Imbali kuphela: le glaze yayenziwe nge-lead (Pb). Uhlalutyo lwayo luboniswa njengembali, kungekhona njengeresiphi yokuxuba. Inguqulelo engezantsi yi-glaze eyahlukileyo, engena-lead (Pb).",
     "recipeHeading": "Iresiphi yendabuko",
@@ -30,7 +30,7 @@
     "allLink": "Zonke ii-famous glazes",
     "safetyHeading": "Ukhuseleko",
     "safeMixing": "Safe mixing and ventilation",
-    "firingGuide": "Firing a kiln",
+    "firingGuide": "Firing a basic kiln",
     "makingGuide": "How to make a glaze",
     "sourcesHeading": "Imithombo",
     "link": "Vula",
@@ -43,9 +43,9 @@
     "region": "Apho uthenga khona izinto",
     "proposal": "Izinto zesiphakamiso ngokwaso",
     "pick": "Khetha…",
-    "untested": "Ibaliwe, ayikadutyulwa ukuze ihlolwe.",
-    "testFirst": "Dubula ii-test tile ngaphambi kokuba uyisebenzise kuso nasiphi na isiqwenga, uze uhlole umphezulu wokutya nge-leach test.",
-    "untestedNote": "Ibaliwe, ayikadutyulwa ukuze ihlolwe: dubula ii-test tile ngaphambi kokusebenzisa.",
+    "untested": "Ibaliwe, ayikatshiswa ukuze ihlolwe.",
+    "testFirst": "Tshisa ii-test tile ngaphambi kokuba uyisebenzise kuso nasiphi na isiqwenga, uze uhlole umphezulu wokutya nge-leach test.",
+    "untestedNote": "Ibaliwe, ayikatshiswa ukuze ihlolwe: tshisa ii-test tile ngaphambi kokusebenzisa.",
     "close": "Isondele kakhulu kwi-target formula.",
     "fair": "Isondele ngokwanelisayo kwi-target formula.",
     "poor": "Ezi zinto azikwazi ukusondela kwi-target formula.",
@@ -56,8 +56,8 @@
     "oxidation": "oxidation",
     "reduction": "reduction",
     "neutral": "neutral",
-    "wood": "ukudubula ngomlilo weenkuni",
-    "salt": "ukudubula ngetyuwa",
-    "soda": "ukudubula nge-soda"
+    "wood": "ukutshisa ngomlilo weenkuni",
+    "salt": "ukutshisa ngetyuwa",
+    "soda": "ukutshisa nge-soda"
   }
 }

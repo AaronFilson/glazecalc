@@ -91,7 +91,7 @@
     "chooseField": "Hitamo igice cyo kongeramo, hanyuma ukande Ongeramo igice.",
     "fetchFailed": "Habaye ikosa mu gufata amakuru y’inyandiko z’itwikwa.",
     "saved": "Byagenze neza: inyandiko y’itwikwa yoherejwe kuri seriveri.",
-    "saveFailed": "Ikosa: gusaba seriveri ntibyagenze.",
+    "saveFailed": "Ikosa: gusaba seriveri ntibyashobotse.",
     "recipesHeading": "Resiperi zatwitswe muri yo",
     "noRecipes": "Nta resiperi zihuzwa zirahari.",
     "recipesFailed": "Resiperi zawe ntizashoboye gufatwa, bityo nta na imwe ishobora guhuzwa ubu.",
@@ -115,7 +115,7 @@
     "untitled": "Icyanditswe kitagira umutwe",
     "fetchFailed": "Habaye ikosa mu gufata amakuru y’ibyanditswe.",
     "saved": "Byagenze neza: icyanditswe cyongewe kuri seriveri.",
-    "saveFailed": "Ikosa: gusaba seriveri ntibyagenze."
+    "saveFailed": "Ikosa: gusaba seriveri ntibyashobotse."
   },
   "trash": {
     "title": "Trash",
@@ -133,7 +133,7 @@
       "other": "Inyandiko"
     },
     "removedOn": "Yakuweho ku {date}",
-    "goesOn": "Yasibwe burundu ku {date}",
+    "goesOn": "Izasibwa burundu ku {date}",
     "byApp": "Yakuweho na porogaramu ihuje",
     "putBack": "Subiza",
     "putBackName": "Subiza {name}",

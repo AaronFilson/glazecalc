@@ -1,6 +1,6 @@
 {
   "home": {
-    "title": "Your studio notebook",
+    "title": "Studio notebook yako",
     "signedInAs": "Wapinda se {email}.",
     "trying": "Uri kuedza Glazecalc se {name}. Tanga nerecipe.",
     "welcomeBack": "Tangazve paunagara pakasiya.",
@@ -144,8 +144,8 @@
     "empty": "Tsvaira Trash",
     "emptyQuestion": "Bvisa {count, plural, one {rekodhi # iri} other {marekodhi # ese}} muTrash zvachose? Izvi hazvigoni kudzoserwa.",
     "emptyYes": "Ehe, tsvaira",
-    "emptying": "Emptying...",
-    "emptied": "Trash yaswera.",
+    "emptying": "Iri kutsvaira...",
+    "emptied": "Trash haina chinhu.",
     "emptyFailed": "Trash haina kutsvairwa. Ndapota edzai zvakare.",
     "fetchFailed": "Trash haina kuverengwa. Ndapota edzai zvakare."
   }

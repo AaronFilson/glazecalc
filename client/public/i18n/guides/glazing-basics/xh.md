@@ -1,5 +1,5 @@
 ---
-title: Ukuglaza kusukela ezisekelweni
+title: Glazing from first principles
 lead: Into i-glaze eyenziwe ngayo, indlela i-kiln eyiguqula ngayo ibe yingilazi, kunye namagama onke oza kuwahlangabezana nawo kwiresiphi, esikhwameni okanye kwishathi le-cone, achazwe.
 ---
 
@@ -246,10 +246,10 @@ Label: Iidefects zeglaze
 
 | Defect     | Ibonakala njenge                                                  | Izizathu eziqhelekileyo                                                                                                                                                                    | Izisombululo zokuqala                                                                                   |
 | ---------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
-| Crawling   | I-glaze iyabuyela emva ibe ziingqukuva, ishiye udongo olungenanto | I-bisque enothuli okanye egcobe; isigqubo esikhuluphele, esinodongo oluninzi esiqhekeke xa somileyo; i-zinc, i-zircon okanye i-tin                                                         | Cocekisa i-bisque; gqubha kancinci; yenza i-calcine inxalenye yodongo; ongeza i-binder efana ne-CMC gum |
+| Crawling   | I-glaze iyabuyela emva ibe ziingqukuva, ishiye udongo olungenanto | I-bisque enothuli okanye egcobe; isigqubo esingqingqwa, esinodongo oluninzi esiqhekeke xa somileyo; i-zinc, i-zircon okanye i-tin                                                         | Cocekisa i-bisque; gqubha kancinci; yenza i-calcine inxalenye yodongo; ongeza i-binder efana ne-CMC gum |
 | Pinholing  | Imibhobho emincinci okanye iipits                                 | Igesi evela kwi-body okanye kwi-glaze engazange ivale; i-glaze ye-underfired okanye eqinileyo                                                                                              | Gcina ubushushu obuphezulu malunga nesiqingatha seyure; gqubha kancinci; zinc okanye rutile encinci     |
 | Blistering | Iicrater ezinemida ebukhali                                       | Ngokuqhelekileyo kukutshiswa ngaphezulu; iingqubo ezinzima kakhulu; ii-volatile fluxes ngaphezulu kwe-{{2192 °F; 1200 °C}}                                                                 | Tshisa ngaphantsi; gqubha kancinci. Imiphetho ebukhali yenza izitya zokusetyenziswa zingakhuselekanga   |
-| Running    | I-glaze ibaleka ize kwi-shelf                                     | I-alumina incinci kakhulu; ikhuluphele kakhulu, njengapho izinto ezigalelwayo zidibana; iron eninzi                                                                                        | Gqubha kancinci; ongeza i-alumina; gcina i-glaze ibe phezulu kakhulu kwi-foot                           |
+| Running    | I-glaze ibaleka ize kwi-shelf                                     | I-alumina incinci kakhulu; ingqingqwa kakhulu, njengapho izinto ezigalelwayo zidibana; iron eninzi                                                                                        | Gqubha kancinci; ongeza i-alumina; gcina i-glaze ibe phezulu kakhulu kwi-foot                           |
 | Dunting    | Imiqhekeko kwisitya ngenxa yokupholisa okanye ukushisa            | Ukupholisa okukhawulezayo ngokudlula kwi-quartz inversion, {{1063 °F; 573 °C}}, okanye i-cristobalite inversion, malunga ne-{{428 °F; 220 °C}}; iindonga ezingalinganiyo; ukulingana okubi | Tshisa ngokuthe cwaka kuzo zombini, xa unyuka nxa wehla; iindonga ezilinganayo                          |
 
 ## Ukhuseleko lokutya {#food-safety}
@@ -268,11 +268,11 @@ Imida esemthethweni yahlukile ngamazwe. Itafile ibonisa ezo zisebenza apho uhlal
 
 ::food-limits
 
-E-US, izitya zobumba zokuhombisa ezibonakala zisetyenziseka ukutya ziphathwa njengezitya zokutya, ngaphandle kokuba zinelebhile eyincamathela kunye nesaziso esihlala njalo esibunjwe okanye esitshiswe phantsi kwesiseko, njengokuthi "Not for Food Use. May Poison Food", okanye zinemingxunya kwindawo yokutya. I-EU ibeka imida ye-lead ne-cadmium kwizitya zobumba kwi-Directive 84/500/EEC, kwaye i-UK igcina ezo zibalo kumthetho wayo. Isigqibo sika-2024 se-Benelux sibeka imida ephantsi kakhulu kwizitya zobumba. I-Netherlands yayisebenzisa ukususela nge-29 kaMeyi 2026: malunga ne-130 ukuya kwi-150 ncinci i-lead kwaye malunga ne-14 ukuya kwi-18 ncinci i-cadmium kunezibalo ze-EU. Izitya ezihlangabezane nemithetho endala kwaye zathengiswa okokuqala ngaphambi kowe-1 kuDisemba 2026 zingathengiswa de kuphele isitokhwe. Iilebhu zovavanyo zichaza ukuba i-Luxembourg isebenzisa ezo mida ukususela nge-29 kaMeyi 2026, nokuba iBelgium yamkela ezo mida kwisigqibo sobukumkani sika-19 kaJulayi 2026; asizifundanga ngokwethu ezi nkqubo. I-Australia ibeka imida yezitya ezivela ngaphandle; asifumananga mda usemthethweni wezitya ezenziwe e-Australia okanye e-New Zealand.
+E-US, izitya zobumba zokuhombisa ezibonakala zisetyenziseka ukutya ziphathwa njengezitya zokutya, ngaphandle kokuba zinelebhile eyincamathela kunye nesaziso esihlala njalo esibunjwe okanye esitshiswe phantsi kwesiseko, njengokuthi "Not for Food Use. May Poison Food", okanye zinemingxunya kwindawo yokutya. I-EU ibeka imida ye-lead ne-cadmium kwizitya zobumba kwi-Directive 84/500/EEC, kwaye i-UK igcina ezo zibalo kumthetho wayo. Isigqibo sika-2024 se-Benelux sibeka imida ephantsi kakhulu kwizitya zobumba. I-Netherlands yayisebenzisa ukususela nge-29 kaMeyi 2026: i-lead engaphantsi ngamaxesha amalunga ne-130 ukuya kwi-150 kunye ne-cadmium engaphantsi ngamaxesha amalunga ne-14 ukuya kwi-18 kunezibalo ze-EU. Izitya ezihlangabezane nemithetho endala kwaye zathengiswa okokuqala ngaphambi kowe-1 kuDisemba 2026 zingathengiswa de kuphele isitokhwe. Iilebhu zovavanyo zichaza ukuba i-Luxembourg isebenzisa ezo mida ukususela nge-29 kaMeyi 2026, nokuba iBelgium yamkela ezo mida kwisigqibo sobukumkani sika-19 kaJulayi 2026; asizifundanga ngokwethu ezi nkqubo. I-Australia ibeka imida yezitya ezivela ngaphandle; asifumananga mda usemthethweni wezitya ezenziwe e-Australia okanye e-New Zealand.
 
 ### Ukuvavanya
 
-I-FDA ithi izikhwama zokuvavanya ekhaya zinokubonisa i-lead ekwazi ukuleacha, kodwa izifundo zibonisa ukuba ezi zikhwama zihlala zingachanekanga kwizitya ezinglazwe: zinokubonisa i-lead engekho, kwaye zinokungayifumani i-lead eleachayo. Thatha isiphumo esibonisa i-lead njengesizathu sokuyeka ukusebenzisa isitya, kwaye isiphumo esibonisa ukuba akukho lead asingqinisi nto. Uvavanyo lwelebhu lokuleacha kwisitya esitshisiweyo (i-ASTM C738 e-US; i-EN 1388 okanye i-ISO 6486 e-Europe) yiyo impendulo yokwenyani.
+I-FDA ithi izixhobo zokuvavanya ekhaya zinokubonisa i-lead ekwazi ukuleacha, kodwa izifundo zibonisa ukuba ezi zixhobo zihlala zingachanekanga kwizitya eziglaziweyo: zinokubonisa i-lead engekho, kwaye zinokungayifumani i-lead eleachayo. Thatha isiphumo esibonisa i-lead njengesizathu sokuyeka ukusebenzisa isitya, kwaye isiphumo esibonisa ukuba akukho lead asingqinisi nto. Uvavanyo lwelebhu lokuleacha kwisitya esitshisiweyo (i-ASTM C738 e-US; i-EN 1388 okanye i-ISO 6486 e-Europe) yiyo impendulo yokwenyani.
 
 > [!WARNING]
 > "Food safe" kuthetha ukuba le glaze, kolu dongo, etshiswe kolu cone kule kiln kwaye isetyenziswe ngale ndlela, ikhupha into ngaphantsi kwemida esemthethweni. I-Glazecalc inokukunceda wakhe i-glaze ezinzileyo, kwaye i-**Replace lead** ingakha kwakhona iresiphi endala ene-lead ngaphandle kwayo, kodwa akukho calculator enokuqinisekisa isitya. Kuphela uvavanyo lwesitya etshisiweyo lunokwenza oko.
@@ -283,7 +283,7 @@ I-FDA ithi izikhwama zokuvavanya ekhaya zinokubonisa i-lead ekwazi ukuleacha, ko
 
 Impushana ye-glaze exutywe namanzi yi-**slurry**. I-**specific gravity** (**SG**) yayo ngubunzima bayo xa kuthelekiswa nevolyum efanayo yamanzi, enesi-SG engu-1.0: kukuphakama kwayo, kokukhona impushana eninzi esityeni. I-Glazy ibiza i-1.4–1.5 "indawo elungileyo yokuqala kwii-glaze ezininzi". Ukuyilinganisa, linganisa ngqo i-100 mL ye-slurry (i-Glazy icebisa i-syringe) uze wahlule nge-100: i-145 g ithetha i-SG 1.45. Ii-hydrometers azithembekanga kwii-glaze ezigelled, kwaye amanzi ayabaleka ngomphunga, ngoko hlola kwakhona ngaphambi kokuba ufake i-glaze.
 
-Iinjongo ziyahluka ngomthombo. I-Digitalfire ibeka i-dipping glazes kwi-1.40–1.50 kunye nee-brushing glazes zentengiso kwi-1.25–1.55, ngelixa i-Potclays inika i-1.71–1.81 kwi-brushing kunye ne-1.71 kwi-spraying. Icebiso lethu: tya ngomqolo we-1.45 xa i-glaze inegel encinci, landela ilebhile ye-brushing glaze, kwaye ubhale phantsi eyona nto isebenzayo.
+Iinjongo ziyahluka ngomthombo. I-Digitalfire ibeka i-dipping glazes kwi-1.40–1.50 kunye nee-brushing glazes zentengiso kwi-1.25–1.55, ngelixa i-Potclays inika i-1.71–1.81 kwi-brushing kunye ne-1.71 kwi-spraying. Icebiso lethu: jolisa malunga ne-1.45 xa i-glaze inegel encinci, landela ilebhile ye-brushing glaze, kwaye ubhale phantsi eyona nto isebenzayo.
 
 I-**flocculant** (i-Epsom salts, iviniga okanye i-calcium chloride) iqinisa ngokuncinci i-slurry, ayenze ibe **thixotropic**: ihamba xa ixutywa kwaye iqina xa ingahambi, ukuze kube "nokugquma okulinganayo, okungathonti kwe-glaze". I-**deflocculant** (i-sodium silicate okanye i-Darvan) iyincipha. [How to make a glaze](/guides/making-a-glaze) ichaza ukuxuba nokulungelelanisa.
 
@@ -299,18 +299,18 @@ Sula udaka kunye negrisi kwi-bisque kuqala ngesiponji esimanzi kancinane endawen
 > [!WARNING]
 > Fafaza kuphela kwi-spray booth enomoya, uzigqoke i-respirator elingene kakuhle. Bona [Safe mixing and ventilation](/guides/safe-mixing).
 
-Isigqubo esikhuluphele kakhulu singabangela i-crawling, i-blistering okanye ukubaleka. Imithetho yesandla yabathengisi ihamba ukusuka kubukhulu bekhadi lebhanki ukuya kubukhulu be-dime yase-US; ngokwethu malunga ne-1 mm yeglaze eyomileyo. Amaqhekeza okuvavanya ngobukhulu obambalwa yiyo indlela ethembekileyo yokuhlola. I-**Wax resist** phezu kwe-foot ibhoboza i-glaze, ukuze isitya singabambelelanga kwi-shelf, kwaye i-**kiln wash**, isigqubo esixhathisa ubushushu esihlala sinekaolin kunye ne-silica, sikhusela ii-shelves kwiidrops.
+Isigqubo esingqingqwa kakhulu singabangela i-crawling, i-blistering okanye ukubaleka. Imithetho yesandla yabathengisi ihamba ukusuka kubukhulu bekhadi lebhanki ukuya kubukhulu be-dime yase-US; ngokwethu malunga ne-1 mm yeglaze eyomileyo. Amaqhekeza okuvavanya ngobukhulu obambalwa yiyo indlela ethembekileyo yokuhlola. I-**Wax resist** phezu kwe-foot iyayigxotha i-glaze, ukuze isitya singabambelelanga kwi-shelf, kwaye i-**kiln wash**, isigqubo esixhathisa ubushushu esihlala sinekaolin kunye ne-silica, sikhusela ii-shelves kwiidrops.
 
 ## I-oxidation kunye ne-reduction {#atmosphere}
 
-Iigesi ezisekilini, i-**atmosphere** yayo, zitshintsha indlela iiglaze ezivela ngayo. I-**oxidation** ithetha ioksijini eninzi. "I-electric kilns zifana ne-oxidation firing," itsho i-Digitalfire, kwaye ii-oxidation glazes zihlala zikhanya ngakumbi kunezi-reduction, ingakumbi kumaqondo obushushu aphantsi. Kwi-oxidation, i-copper ivelisa iigreen kunye ne-turquoise, kwaye i-iron ivelisa ii-brown, ii-tan nezibomvu. I-electric kiln engancitshwa ngomoya kakuhle, ezele ziitya ezikhupha amagesi, ingasebenza ibe ngaphezulu kwe-neutral kunalo bekucingelwa; i-vent eqhagamshelwe ngqo kwi-kiln iyanceda.
+Iigesi ezisekilini, i-**atmosphere** yayo, zitshintsha indlela iiglaze ezivela ngayo. I-**oxidation** ithetha ioksijini eninzi. "I-electric kilns zifana ne-oxidation firing," itsho i-Digitalfire, kwaye ii-oxidation glazes zihlala zikhanya ngakumbi kunezi-reduction, ingakumbi kumaqondo obushushu aphantsi. Kwi-oxidation, i-copper ivelisa iigreen kunye ne-turquoise, kwaye i-iron ivelisa ii-brown, ii-tan nezibomvu. I-electric kiln engaphefumliswa kakuhle, ezele ziitya ezikhupha amagesi, ingasebenza ibe ngaphezulu kwe-neutral kunalo bekucingelwa; i-vent eqhagamshelwe ngqo kwi-kiln iyanceda.
 
 I-**reduction** iyaqinisa ngabom ioksijini, ngokuqhelekileyo kwi-gesi, kwi-wood okanye kwi-kiln ekhethekileyo. I-copper iba bomvu, kwaye i-iron iba yi-flux eqinileyo kwaye inika i-**celadon** (eluhlaza-luhlaza ukuya kuluhlaza-gray, ukusuka malunga ne-½–2% iron) kunye ne-**tenmoku** (temmoku: i-brown-black, malunga ne-5–10% iron). I-Glazy ithi i-celadons kunye ne-copper reds "zixhomekeke kwi-reduction". Nodongo luyatshintsha: kumthelekiso we-Digitalfire, udongo lwe-stoneware olutshiswe lwaba gray kwi-reduction kwaye lwaba yellowish kwi-oxidation. I-silicon carbide kwi-glaze inokwenza iindawo ezincinci zereduction nakwi-electric kiln. Ukuze i-reduction isuka kwi-cone 010 ukuya kwi-cone 3, i-Orton icebisa ii-cone zayo ezingenayo iron.
 
 > [!NOTE]
 > Lindela ukuba iresiphi ebhalelwe i-gas reduction kiln iyakuphuma ngokwahlukileyo kwi-electric kiln: i-celadon okanye i-copper red exhomekeke kwi-reduction ayiyi kubonakala ifana kwi-oxidation. Jonga ukuba iresiphi yenziwe ngaziphi i-atmosphere, kwaye ubhale phantsi eyakho, kunye ne-cone, kwi-notes yeresiphi kwi-Glazecalc.
 
-Yonke i-kiln, kuquka ezo ze-electric, ikhupha ii-fumes, ngoko yiphephise. [Safe mixing and ventilation](/guides/safe-mixing) ichaza indlela.
+Yonke i-kiln, kuquka ezo ze-electric, ikhupha ii-fumes, ngoko yiphefumlelise. [Safe mixing and ventilation](/guides/safe-mixing) ichaza indlela.
 
 ## Uluhlu lwamagama {#glossary}
 
@@ -348,7 +348,7 @@ Crawling
 : I-glaze ibuyela emva ibe ziingqukuva ekutshisweni, ishiye udongo olungenanto.
 
 Crazing
-: Imiqhekeko emincinci kwi-glaze ethi incitshiswe ngaphezu komzimba wayo; i-crackle xa ifunwa.
+: Imiqhekeko emincinci kwi-glaze eshwabana ngaphezu komzimba wayo; i-crackle xa ifunwa.
 
 Devitrification
 : Iikristali ezikhula ziphuma kwiglasi kwangethuba xa kupholisa, apho zingafunwayo.

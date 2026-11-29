@@ -181,7 +181,7 @@ Label: Unity formula
 - Silica to alumina ndi 3.45 ÷ 0.43, inenge 8: glaze yakajairika ine gloss.
 - Calcium ndiyo flux yakawanda, sezvinoitika mumaglaze mazhinji eJapan elime (石灰釉).
 
-Chati ine silica pakarepo nealumina pamusoro inoisa glaze imwe neimwe sechinhu chimwe. Matesti aSeger nechati yaStull ya1912 ndeyerudzi urwu, uye 釉性状図 inoisa tiles dzakapiswa dzekirasi pachati iyoyo. Peji yereciipe yeGlazecalc inodhirowa chati yeStull, uye glaze iyi iri munzvimbo yayo ye**bright** (gloss). Nzvimbo dzaStull dzinobva kumafluxes ake nekupisa kwake: nhungamiro, kwete fungidziro. [Grid yetiles](#tile-maps) iri pasi apa inobvumira kirasi kudhirowa chati yayo pakupisa kwayo.
+Chati ine silica yakatarisa uye alumina ichikwira inoisa glaze imwe neimwe sechinhu chimwe. Matesti aSeger nechati yaStull ya1912 ndeyerudzi urwu, uye 釉性状図 inoisa tiles dzakapiswa dzekirasi pachati iyoyo. Peji yereciipe yeGlazecalc inodhirowa chati yeStull, uye glaze iyi iri munzvimbo yayo ye**bright** (gloss). Nzvimbo dzaStull dzinobva kumafluxes ake nekupisa kwake: nhungamiro, kwete fungidziro. [Grid yetiles](#tile-maps) iri pasi apa inobvumira kirasi kudhirowa chati yayo pakupisa kwayo.
 
 ::stull-chart
 
@@ -347,7 +347,7 @@ Label: Zvikanganiso
 | Crazing      | Glaze inodzikira kupfuura dongo                             | K₂O ne Na₂O shoma; calcium, magnesia kana boron zhinji |
 | Shivering    | Glaze inodzikira zvishoma kupfuura dongo                    | K₂O ne Na₂O zhinji                                     |
 | Running      | Alumina shoma, kana yakakora zvikuru                        | Alumina zhinji; coat yakatetepa                        |
-| Crawling     | Bisque yakasvibiswa nguruva, kana coat yakakora yakatsemuka | Chenesa bisque; coat yakatetepa                        |
+| Crawling     | Bisque ine guruva, kana coat yakakora yakatsemuka | Chenesa bisque; coat yakatetepa                        |
 | Pinholes     | Bhabhuru regasi risina kuvharika                            | Kumbira pamusoro pekupisa; coat yakatetepa             |
 
 [Glaze fit nezvikanganiso](/guides/glazing-basics#fit-and-defects) inotsanangura imwe neimwe, neyeice-water test ye crazing. Musashandisa mbiya dzine crazed kana shivered kudya kana kunwa.

@@ -44,8 +44,8 @@
     "cancel": "Hagarika",
     "noMaterials": "Nta materials ziriho kugeza ubu. Ongeraho uhereye ku rutonde ruri hepfo.",
     "containsLead": "<b>Irimo isasu:</b> PbO {unity} muri unity formula ({percent}% y’ikoti ryatwitswe). Isasu rishobora gusohokera mu bikoresho byatwitswe rikajya mu biribwa n’ibinyobwa, kandi ni laboratory leach test y’igikoresho cyatwitswe gusa ishobora kwerekana niba iyi ikoti ribikora; kubara ntibishobora kubimenya. Yikoreshe gusa aho itigera ihura n’ibiribwa cyangwa ibinyobwa, cyangwa usimbuze isasu.",
-    "containsBarium": "<b>Irimo barium:</b> BaO {unity} muri unity formula. Barium ishobora gusohokera mu bikoresho byatwitswe ikajya mu biribwa n’ibinyobwa, cyane cyane ku ikoti rya matte cyangwa rya underfired. Digitalfire ivuga ngo “ikoti iyo ari yo yose ifite 0.4 BaO ryaba hejuru cyane ku bijyanye no gusohora”. Laboratory leach test y’igikoresho cyatwitswe gusa ishobora kwerekana niba iyi ikoti ribikora: gerageza ubisabe mbere yo kuyikoresha aho ihura n’ibiribwa cyangwa ibinyobwa.",
-    "containsBariumLikely": "<b>Irimo barium:</b> BaO {unity} muri unity formula. Digitalfire ivuga ngo “ikoti iyo ari yo yose ifite 0.4 BaO ryaba hejuru cyane ku bijyanye no gusohora”, bityo iyi ikoti birashoboka ko izasohora barium mu bikoresho byatwitswe ikajya mu biribwa n’ibinyobwa. Yikoreshe gusa aho itigera ihura n’ibiribwa cyangwa ibinyobwa, keretse laboratory leach test y’igikoresho cyatwitswe yerekanye ko atari ko bimeze.",
+    "containsBarium": "<b>Irimo barium:</b> BaO {unity} muri unity formula. Barium ishobora gusohokera mu bikoresho byatwitswe ikajya mu biribwa n’ibinyobwa, cyane cyane ku ikoti rya matte cyangwa rya underfired. Digitalfire ivuga ngo “ikoti iyo ari yo yose ifite 0,4 BaO ryaba hejuru cyane ku bijyanye no gusohora”. Laboratory leach test y’igikoresho cyatwitswe gusa ishobora kwerekana niba iyi ikoti ribikora: pimisha imwe mbere yo kuyikoresha aho ihura n’ibiribwa cyangwa ibinyobwa.",
+    "containsBariumLikely": "<b>Irimo barium:</b> BaO {unity} muri unity formula. Digitalfire ivuga ngo “ikoti iyo ari yo yose ifite 0,4 BaO ryaba hejuru cyane ku bijyanye no gusohora”, bityo iyi ikoti birashoboka ko izasohora barium mu bikoresho byatwitswe ikajya mu biribwa n’ibinyobwa. Yikoreshe gusa aho itigera ihura n’ibiribwa cyangwa ibinyobwa, keretse laboratory leach test y’igikoresho cyatwitswe yerekanye ko atari ko bimeze.",
     "replaceLead": "Replace lead",
     "replaceHeading": "Gusimbuza isasu",
     "firedToCone": "Watwitswe kuri cone",
@@ -131,7 +131,7 @@
     "takenOut": "Ikintu {name} cyakuwe muri resiperi.",
     "itTakenOut": "Cyakuwe muri resiperi.",
     "enterAmountsFirst": "Banza wandike amounts.",
-    "batchPounds": "Andika uburemere bwa batch mu pounds, nk’urugero 2.5.",
+    "batchPounds": "Andika uburemere bwa batch mu pounds, nk’urugero 2,5.",
     "batchGrams": "Andika uburemere bwa batch, mu grams.",
     "scaledPercent": "Ubu ni mu percent: materials zose zigera kuri 100.",
     "scaledParts": "Ubu ni mu parts: imibare yose aho bibereye.",
@@ -254,7 +254,7 @@
       "heading": "Hindura scale igihe ubikeneye",
       "percent": "<b>To percent</b>: materials zose zigera kuri 100.",
       "parts": "<b>To parts</b>: imibare yoroheje yose ibereye, nk’flint 3 na dolomite 2; material itagabanyika neza igumana amount yayo nyayo, nk’1,477.",
-      "batch": "<b>Scale to a batch</b>: andika uburemere, nk’500 g, kugira ngo ubone grams zo gupima. Ibiro bigaragara mu pounds and ounces (munsi ya Settings kuri page ya konti yawe): andika pounds, nk’12.5, amounts zibe pounds, buri imwe yerekanwe mu pounds and ounces munsi yayo.",
+      "batch": "<b>Scale to a batch</b>: andika uburemere, nk’500 g, kugira ngo ubone grams zo gupima. Ibiro bigaragara mu pounds and ounces (munsi ya Settings kuri page ya konti yawe): andika pounds, nk’12,5, amounts zibe pounds, buri imwe yerekanwe mu pounds and ounces munsi yayo.",
       "text": "Buri amount ihinduka icyarimwe, ikagera ku decimal places bitanu, kandi unity formula ntihinduka. Colorants mu parts cyangwa grams zihinduka hamwe na materials; izo mu % of base zigumaho uko zari, kuko percent ya base ingana mu scale yose."
     },
     "save": {
@@ -444,7 +444,7 @@
     "boronBlueFix": "Calcium nke, kaolin nyinshi cyangwa gukonja vuba akenshi biyikosora.",
     "alkali": "Ifite soda na potash nyinshi ({alkali}). Amabara azaba asusurutse (copper ihinduka turquoise).",
     "alkaliProbably": "Ariko birashoboka ko izagira crazing, rimwe na rimwe nyuma y’ibyumweru, kandi ifite isura itoroshye ishobora gusohora: ni nziza ku bintu by’imitako, si ku bihura n’ibiribwa.",
-    "alkaliTends": "Ariko akenshi ikunda crazing, rimwe na rimwe nyuma y’ibyumweru, kandi ifite isura yoroshye ishobora leach: ni nziza ku bintu by’imitako, si ku bihura n’ibiribwa.",
+    "alkaliTends": "Ariko akenshi ikunda crazing, rimwe na rimwe nyuma y’ibyumweru, kandi ifite isura yoroshye ishobora gusohora (leach): ni nziza ku bintu by’imitako, si ku bihura n’ibiribwa.",
     "alkaliFix": "Gusimbuza bimwe muri byo na calcium, magnesium, boron cyangwa lithium bigabanya crazing.",
     "magnesia": "Magnesia ({magnesia}) ntishonga ku cone 06-04.",
     "magnesiaProbably": "Birashoboka ko izatuma ikoti rikomera, rirushaho kuba matte na opaque, kandi rishobora gutuma rirenga (crawl).",
@@ -455,8 +455,8 @@
     "zincCopper": "Zinc ihindura ibara rya copper, akenshi rigahinduka ubururu cyangwa rirushaho kumurika aho kuba icyatsi. Gerageza mbere yo kuyishingiraho.",
     "zincLowFire": "Munsi ya cone 03 hafi, zinc ({zinc}) ntishonga cyane. Ishobora crawl cyangwa pinhole kandi igatanga isura ya matte cyangwa crystal; calcined zinc ntiyirirwa crawl cyane.",
     "barium": "Iyi irimo barium oxide (BaO) {barium} muri unity formula. Barium ni uburozi, kandi ishobora leach ivuye mu bikoresho byatwitswe ikajya mu biribwa n’ibinyobwa, cyane cyane ku ikoti rya matte cyangwa underfired.",
-    "bariumLikely": "Digitalfire ivuga ngo “ikoti iyo ari yo yose ifite 0.4 BaO ryaba hejuru cyane ku bijyanye no gusohora”: yikoreshe gusa aho itigera ihura n’ibiribwa cyangwa ibinyobwa, keretse laboratory leach test y’igikoresho cyatwitswe yerekanye ko atari ko bimeze.",
-    "bariumTends": "Laboratory leach test y’igikoresho cyatwitswe gusa ishobora kwerekana niba bibikora: gerageza ubisabe mbere yo kuyikoresha aho ihura n’ibiribwa cyangwa ibinyobwa.",
+    "bariumLikely": "Digitalfire ivuga ngo “ikoti iyo ari yo yose ifite 0,4 BaO ryaba hejuru cyane ku bijyanye no gusohora”: yikoreshe gusa aho itigera ihura n’ibiribwa cyangwa ibinyobwa, keretse laboratory leach test y’igikoresho cyatwitswe yerekanye ko atari ko bimeze.",
+    "bariumTends": "Laboratory leach test y’igikoresho cyatwitswe gusa ishobora kwerekana niba bibikora: pimisha imwe mbere yo kuyikoresha aho ihura n’ibiribwa cyangwa ibinyobwa.",
     "whiting": "Whiting ntishonga cyane kuri cone 06-04, kandi irekura umwuka iyo isenyuka.",
     "whitingProbably": "Kuri {percent}% birashoboka ko izatera pinhole cyangwa blister, ikavamo yumye, matte cyangwa ifite isura ya chalky.",
     "whitingTends": "Kuri {percent}% akenshi itera pinhole cyangwa blister, ikavamo yumye, matte cyangwa ifite isura ya chalky.",
@@ -484,7 +484,7 @@
     "expansionFallsCan": "Kuyigabanya cyane bishobora gutera shiver, igasohora uduce dukarishye ku nkombe n’ku mpande.",
     "expansionFallsTest": "Yigerageze ku ibumba ryawe.",
     "manyMaterials": "Iyi resiperi ifite {count, plural, one {# base material} other {# base materials}}. Amakoti menshi yasohotse afite 4 kugeza 6, kandi munsi ya 1 kuri 25 afite 8 cyangwa arenga; buri kimwe ni indi material ugomba kugura, kubika no gupima.",
-    "smallAmount": "{name} ni {percent}% ya batch, {percent} g mu gerageza rya 100 g: upime ku gipimo gisoma {reads} g cyangwa kirenzeho, cyangwa uyireke."
+    "smallAmount": "{name} ni {percent}% ya batch, {percent} g mu gerageza rya 100 g: upime ku gipimo gisoma {reads} g cyangwa neza kurushaho, cyangwa uyireke."
   },
   "swapReport": {
     "heading": "Uko resiperi nshya yakozwe",
@@ -563,7 +563,7 @@
     "fluxScaled": "Zizahindurwa kugira ngo zigere kuri 1.",
     "analysisSum": "Oxides zigera hamwe kuri {sum}%. Loss on ignition ntiyabazwe.",
     "pasteLabel": "Shyiramo uvuye mu yindi app",
-    "pasteHint": "Oxides n’amounts, nka SiO2 3.2 cyangwa Al2O3: 0.35, imwe cyangwa nyinshi ku murongo.",
+    "pasteHint": "Oxides n’amounts, nka SiO2 3,2 cyangwa Al2O3: 0,35, imwe cyangwa nyinshi ku murongo.",
     "pasteRead": "Uzuzemo uhereye ku nyandiko washyizemo",
     "pasteFilled": "{count, plural, one {Yuzujwe oxide # imwe.} other {Yuzujwe oxides #.}}",
     "pasteNothing": "Nta oxides zifite amounts zabonetse mu nyandiko washyizemo.",
@@ -579,7 +579,7 @@
     "percentColumn": "Percent",
     "usesHeading": "Icyo buri material ikora",
     "nearHeading": "Uko yegereye",
-    "close": "Yegereye: buri oxide iri mu rwego solver igamije, 0.02 muri unity formula cyangwa 5% ku bintu binini nka silica.",
+    "close": "Yegereye: buri oxide iri mu rwego solver igamije, 0,02 muri unity formula cyangwa 5% ku bintu binini nka silica.",
     "fair": "Biri hagati: byegereye target, ariko zimwe muri oxides ntizihura: {list}.",
     "poor": "Ntibyegereye: zimwe muri oxides ziri kure ya target, ni yo mpamvu witeze ikoti ritandukanye: {list}.",
     "cannotBeNearer": "Materials zi ntizishobora kwegera cyane.",
@@ -730,7 +730,7 @@
     "keyBright": "Umurongo w’utudomo: aho amakoti ya Stull yari asusurutse cyane.",
     "keyLimits": "Imirongo ihagaritse n’igicucu: imipaka ya silica na alumina ya {name}.",
     "keyCrazed": "Imirongo yambukiranya: aho yakoze crazing.",
-    "note": "Ni inama, si ihanurwa. R. T. Stull (Transactions of the American Ceramic Society, 1912) yatwitse hafi cone 11 hamwe na fluxes zifite 0.3 K₂O na 0.7 CaO; izindi fluxes n’andi matwikwa byimura uturere, kandi ikoti rirabagirana gusa kubera ko ryatwitswe nabi rishobora kugaragara nk’irisusurutse. Uturere dushushanyijwe nk’uko Glazy ibishushanya."
+    "note": "Ni inama, si ihanurwa. R. T. Stull (Transactions of the American Ceramic Society, 1912) yatwitse hafi cone 11 hamwe na fluxes zifite 0,3 K₂O na 0,7 CaO; izindi fluxes n’andi matwikwa byimura uturere, kandi ikoti rirabagirana gusa kubera ko ryatwitswe nabi rishobora kugaragara nk’irisusurutse. Uturere dushushanyijwe nk’uko Glazy ibishushanya."
   },
   "slurry": {
     "heading": "Specific gravity (SG) and water",
@@ -762,9 +762,9 @@
     "drySgNeeded": "Andika SG y’ibikoresho byumutse kugira ngo urebe ikoti rumutse mu ndobo n’amazi ya batch nshya.",
     "estimate": {
       "mineral": "Igereranya, {sg}, rishingiye ku bigize buri material: density yapimwe y’amabuye yayo. Uyihindure niba uzi neza.",
-      "kind": "Igereranya, {sg}: feldspar n’ibumba biremera hafi 2.6. Uyihindure niba uzi neza.",
+      "kind": "Igereranya, {sg}: feldspar n’ibumba biremera hafi 2,6. Uyihindure niba uzi neza.",
       "glass": "Igereranya, {sg}, ryabazwe uhereye ku oxides za frit (ni ibirahure). Uyihindure niba uzi neza.",
-      "mixed": "Igereranya, {sg}, rishingiye kuri buri material: density yapimwe y’amabuye yayo, hafi 2.6 kuri feldspar n’ibumba, na frit zabazwe uhereye ku oxides zazo. Uyihindure niba uzi neza.",
+      "mixed": "Igereranya, {sg}, rishingiye kuri buri material: density yapimwe y’amabuye yayo, hafi 2,6 kuri feldspar n’ibumba, na frit zabazwe uhereye ku oxides zazo. Uyihindure niba uzi neza.",
       "leftOut": "Yasigaye hanze kuko SG yazo itazwi: {names}.",
       "none": "Nta gereranya ry’iyi resiperi: SG ya {names} ntizwi. Yandike niba uzi.",
       "was": "Agaciro wanditse ni ko gakoreshwa. Igereranya ryari {sg}; siba umwanya kugira ngo rigaruke."
@@ -778,7 +778,7 @@
     "badSg": "SG igomba kuba nini kurusha 1 (iy’amazi) kandi ntoya kurusha SG y’ibikoresho byumutse, {dry}.",
     "badSgWater": "SG igomba kuba nini kurusha 1 (iy’amazi).",
     "badDry": "SG y’ibikoresho byumutse igomba kuba nini kurusha 1.",
-    "note": "Amazi apimwa ku buremere: litiro imwe iremera kilogram imwe, US gallon imwe hafi 8.3 lb. Ibarwa rifata ingano zo kongeramo, ni hafi, ntabwo ari nyakuri: ongeramo amazi gake gake, uvange, kandi wongere upime. Amakoti abiri afite SG imwe ashobora gutemba mu buryo butandukanye.",
+    "note": "Amazi apimwa ku buremere: litiro imwe iremera kilogram imwe, US gallon imwe hafi 8,3 lb. Ibarwa rifata ingano zo kongeramo, ni hafi, ntabwo ari nyakuri: ongeramo amazi gake gake, uvange, kandi wongere upime. Amakoti abiri afite SG imwe ashobora gutemba mu buryo butandukanye.",
     "saveTarget": "Bika SG {sg} nk’intego y’iyi resiperi",
     "targetSaved": "SG {sg} ni yo ntego y’iyi resiperi. Ibikwa hamwe na resiperi igihe uyibitse.",
     "targetKept": "Intego y’iyi resiperi ni SG {sg}.",
@@ -790,7 +790,7 @@
     "backToRecipes": "Subira ku resiperi zawe",
     "pasteHeading": "Shyiramo",
     "pasteLabel": "Resiperi zo gusoma",
-    "pasteHelp": "Material imwe ku murongo, hamwe na amount yayo imbere cyangwa inyuma, nk’“Custer Feldspar 25” cyangwa “EPK 20.5 %”, cyangwa inkingi zakopowe muri spreadsheet. Shyiraho “+” colorants, cyangwa uzishyire munsi y’umutwe nk’“Additions”. Tangira buri resiperi n’izina ryayo ku murongo wayo wenyine.",
+    "pasteHelp": "Material imwe ku murongo, hamwe na amount yayo imbere cyangwa inyuma, nk’“Custer Feldspar 25” cyangwa “EPK 20,5 %”, cyangwa inkingi zakopowe muri spreadsheet. Shyiraho “+” colorants, cyangwa uzishyire munsi y’umutwe nk’“Additions”. Tangira buri resiperi n’izina ryayo ku murongo wayo wenyine.",
     "read": "Soma resiperi",
     "gettingLibrary": "Ritegura materials…",
     "previewHeading": "Reba ibyasomwe",
@@ -1044,7 +1044,7 @@
     "witness": "Byemejwe na witness cone",
     "foodSurface": "Ku gikoresho cy’ibiribwa (liner)",
     "liner": {
-      "note": "Umutekano w’ibiribwa uterwa no gutwika iri koti kuri cone ryagerejwemo: ikoti ritashonze neza rishobora leach.",
+      "note": "Umutekano w’ibiribwa uterwa no gutwika iri koti kuri cone ryagerejwemo: ikoti ritashonze neza rishobora gusohora (leach).",
       "range": "Itwikwa ry’iri koti ritangwa nk’urwego, ni yo mpamvu uryigerageza ku mpera yo hasi y’urwego, aho rishonga gake kurusha.",
       "untested": "Nta cone iragaragazwa nk’iyagerejweho igerageza.",
       "test": "Leach test y’ibikoresho byawe byatwitswe gusa ni yo yerekana niba ari byiza ku biribwa."

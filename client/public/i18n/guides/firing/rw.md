@@ -10,7 +10,7 @@ lead: Uko watwika itanura ry’amashanyarazi rifite kiln sitter cyangwa switch z
 
 **Pyrometric cone** ni piramide nto kandi ndende ikozwe mu ifu isanzwe y’ibumba. Iyo imaze kwakira ubushyuhe buhagije, iroroha ikunama mu buryo bushobora gusubirwamo. Ushyira cones mu itanura iruhande rw’inkono, kandi ukareba uko zanamye.
 
-Cones zipima **heatwork**, ingaruka zihuriweho z’ubushyuhe n’igihe. Nk’uko Orton, ukora cones nyinshi muri Amerika, ibivuga, \"Cones do not measure temperature alone.\" Cone ishyushywa buhoro iranamba ku bushyuhe buke kurusha iyashyushywe vuba, kandi ikoti na yo ikora gutyo. Ni yo mpamvu Orton itanga ubushyuhe bwa buri cone ku muvuduko wagenwe w’ubushyuhe mu gice cya nyuma cya {{180 °F; 100 °C}} by’itwikwa. Cone imaze gutangira kunama, inama mu ntera ntoya, \"usually less than 40° F\" (22 °C).
+Cones zipima **heatwork**, ingaruka zihuriweho z’ubushyuhe n’igihe. Nk’uko Orton, ukora cones nyinshi muri Amerika, ibivuga, "Cones ntizipima ubushyuhe bwonyine." Cone ishyushywa buhoro iranamba ku bushyuhe buke kurusha iyashyushywe vuba, kandi ikoti na yo ikora gutyo. Ni yo mpamvu Orton itanga ubushyuhe bwa buri cone ku muvuduko wagenwe w’ubushyuhe mu gice cya nyuma cya {{180 °F; 100 °C}} by’itwikwa. Cone imaze gutangira kunama, inama mu ntera ntoya, "akenshi munsi ya 40° F" (22 °C).
 
 ### Imibare ya cone
 
@@ -39,9 +39,9 @@ Label: Hold na heatwork
 | Hafi ya 20 min | Igipimo cyo hejuru {{18 °F; 10 °C}} kirenze            |
 | 40–60 min      | Igipimo cyo hejuru {{36 °F; 20 °C}} kirenze            |
 | Hafi ya 2 h    | Igipimo cyo hejuru {{54 °F; 30 °C}} kirenze            |
-| 4–6 h          | Bihagije kugoreka cone ikagera ku mubare umwe urenzeho |
+| 4–6 h          | Bihagije kugoreka cone ikagera kuri cone imwe ishyushye kurushaho |
 
-Orton yongeraho ko hold y’amasaha 1–2 \"may be sufficient to deform the next higher cone number\".
+Orton yongeraho ko hold y’amasaha 1–2 "ishobora kuba ihagije kugira ngo cone ikurikira ishyushye kurushaho iname".
 
 Bityo hold ntiyigera iba ubuntu: nuyongeraho, tegereza ko cones zizanama kurushaho, kandi umanure igipimo cyo hejuru kugira ngo bihuze.
 
@@ -59,7 +59,7 @@ Label: Ubwoko bwa cone
 | Small (junior)  | Kiln sitter            | Iryama ku mfashanyo za sitter; inishi 15/16 (24 mm) zigaragara iyo ishyizwe ku kibaho                        |
 | Bar             | Kiln sitter            | Ifu imwe n’iya small cones, mu ishusho ya bar iringaniye                                                     |
 
-Uburebure burakomeye: itandukaniro rya ¼ inishi (6 mm) mu burebure bwa large cone \"can cause more than a half cone difference in bending\". Cones ntizisaza cyangwa ngo zibe mbi, kandi kubika mu bushuhe bwinshi nta cyo bihindura.
+Uburebure burakomeye: itandukaniro rya ¼ inishi (6 mm) mu burebure bwa large cone "rishobora gutera itandukaniro rirenze igice cya cone mu kunama". Cones ntizisaza cyangwa ngo zibe mbi, kandi kubika mu bushuhe bwinshi nta cyo bihindura.
 
 ### \"Cone 6\" bisobanura iki mu buryo bufatika
 
@@ -139,33 +139,33 @@ Probe isoma ikirere hafi y’urukuta, si inkono. Iyo itwikwa risohotse rishyushy
 
 ## Gushyiraho cone pack {#cone-pack}
 
-**Witness cone** ni cone ishyirwa ku kibaho iruhande rw’inkono, aho ihabwa ubushyuhe bumwe. Orton isobanura neza akamaro kayo: \"The only true measurement of heatwork is from a Large or Self-supporting cone placed on the shelf next to the ware.\" Kiln sitter iba hafi y’urukuta, kandi probe ya controller cyangwa pyrometer isoma ubushyuhe hafi y’urukuta; witness cone isoma aho inkono zirangwa.
+**Witness cone** ni cone ishyirwa ku kibaho iruhande rw’inkono, aho ihabwa ubushyuhe bumwe. Orton isobanura neza akamaro kayo: "Igipimo nyacyo cyonyine cya heatwork kiva kuri Large cyangwa Self-supporting cone yashyizwe ku kibaho iruhande rw’ibumba." Kiln sitter iba hafi y’urukuta, kandi probe ya controller cyangwa pyrometer isoma ubushyuhe hafi y’urukuta; witness cone isoma aho inkono zirangwa.
 
-**Cone pack** ni witness cones eshatu zishyizwe hamwe, buri imwe ifite umubare utandukanye n’undi:
+**Cone pack** ni witness cones eshatu zishyizwe hamwe, zitandukanye na cone imwe:
 
 Table: Pack y’cones eshatu
 Label: Pack y’cones eshatu
 
-| Cone   | Umubare wayo                            | Cone 04 bisque | Cone 6 ikoti | Igihe inamamo                              |
-| ------ | --------------------------------------- | -------------- | ------------ | ------------------------------------------ |
-| Guide  | Umubare umwe utashyushye kurusha intego | 05             | 5            | Ibumba riri hafi yo kugera ku rwego rwarwo |
-| Firing | Intego                                  | 04             | 6            | Itwikwa ryageze ku gihe cyiza              |
-| Guard  | Umubare umwe ushyushye kurushaho        | 03             | 7            | Itwikwa ryarenze                           |
+| Cone   | Umubare wayo                         | Cone 04 bisque | Cone 6 ikoti | Igihe inamamo                              |
+| ------ | ------------------------------------ | -------------- | ------------ | ------------------------------------------ |
+| Guide  | Cone imwe ikonje kurusha intego      | 05             | 5            | Ibumba riri hafi yo kugera ku rwego rwarwo |
+| Firing | Intego                               | 04             | 6            | Itwikwa ryageze ku gihe cyiza              |
+| Guard  | Cone imwe ishyushye kurushaho        | 03             | 7            | Itwikwa ryarenze                           |
 
 ### Self-supporting cones cyangwa plaque
 
-L&L, ukora amatanura muri Amerika, asaba self-supporting cones kuri pack \"because they are the easiest to use and provide the most consistent results\": uburebure n’umunyuguko wazo biba byubatswe.
+L&L, ukora amatanura muri Amerika, asaba self-supporting cones kuri pack "kuko zoroshye gukoresha kandi zitanga ibisubizo bihamye kurushaho": uburebure n’umunyuguko wazo biba byubatswe.
 
 Large cones zikenera **plaque** (ifatiro ryakozwe) cyangwa **agakara** k’ibumba ryoroshye kandi ritobotse, rikozwemo utuntu dukoresheje ikaramu. Shyira buri imwe ikaba yerekanwa inishi 2 (51 mm) neza, igatera 8° uvuye ku murongo ijya kuri **bending face** yayo. Kugira ngo ubone iyo face, shyira cone ku mpera yayo hasi ku buso buringaniye, uyifate ku ngingo yayo hanyuma uyirekure: igwa yerekeza kuri bending face.
 
 ### Aho gushyira pack
 
-1. Shyira pack \"deep in the kiln, yet... visible through a peephole\" (Orton), hafi y’ikigo cy’umutwaro no kure y’imiyaga (L&L). Ntukayishyire hafi ya peephole: cones zigomba kumva ubushyuhe inkono zumva.
+1. Shyira pack "imbere cyane mu itanura, ariko ... igaragara unyuze muri peephole" (Orton), hafi y’ikigo cy’umutwaro no kure y’imiyaga (L&L). Ntukayishyire hafi ya peephole: cones zigomba kumva ubushyuhe inkono zumva.
 2. Mbere yo gufunga umupfundikizo, reba mu peephole urebe ko ushobora kubona cones zose eshatu.
 3. Mu itanura rifite sitter, komeza ikibaho cya pack byibuze inishi 1 (25 mm) hejuru cyangwa munsi ya tube ya sitter, kugira ngo ikibaho gihengamye kidashobora gufunga sitter.
 4. Ku gutwika kwawe kwa mbere, shyira pack ku kibaho cyo hejuru, hagati n’icyo hasi. Igerageza rya calibration rya L&L rirakomeza: pack ebyiri za cones 07, 06 na 05 ku kibaho cyose, imwe ku nkombe indi hagati.
 
-Tegereza itandukaniro: Orton ivuga ko \"Typically, you will see at least a one cone difference from top to bottom in the kiln\", kandi ahantu hapakiwe cyane hatwikwa mu buryo bukonje. Pack utabasha kubona mu gihe cyo gutwika zitanga inyandiko nyuma.
+Tegereza itandukaniro: Orton ivuga ko "Muri rusange, uzabona nibura itandukaniro rya cone imwe kuva hejuru kugera hasi mu itanura", kandi ahantu hapakiwe cyane hatwikwa mu buryo bukonje. Pack utabasha kubona mu gihe cyo gutwika zitanga inyandiko nyuma.
 
 :::
 
@@ -179,14 +179,14 @@ Tegereza itandukaniro: Orton ivuga ko \"Typically, you will see at least a one c
 
 Tube ya porcelain igera mu itanura. Ku mpera yayo, small cone cyangwa bar iryama ku mfashanyo ebyiri z’icyuma, munsi ya **sensing rod** izunguruka nk’ikibaho cy’igiti kizunguruka. Hanze y’itanura, indi mpera ya rod ifata uburemere ku kakara gato. Iyo cone yoroshye igakunama ikagera ku 90° hafi, rod imanuka bihagije kurekura uburemere, uburemere bugwa, kandi amashanyarazi ajya ku bishyushya akazimywa.
 
-Small cones na bar \"give equivalent heat treatment\". Orton ivuga ko abatangiye benshi bahitamo bars, kuko ishusho yazo iringaniye ituma bazishyira kimwe buri gihe. Small cone irananuka, bityo aho yicaye ni ingenzi: iyo igice cyayo cyoroshye kiri munsi ya rod itanura rizima rikonje kurushaho, kandi iyo igice cyayo cyuzuye gishyushye kurushaho, impinduka ya \"as much as 1/2 cone\".
+Small cones na bar "bitanga uburambe bungana bw’ubushyuhe". Orton ivuga ko abatangiye benshi bahitamo bars, kuko ishusho yazo iringaniye ituma bazishyira kimwe buri gihe. Small cone irananuka, bityo aho yicaye ni ingenzi: iyo igice cyayo gito kiri munsi ya rod itanura rizima rikonje kurushaho, kandi iyo igice cyayo kinini kiri munsi ya rod, rishyushye kurushaho, impinduka "igera kuri 1/2 cone".
 
 ### Cone igomba kujya muri sitter
 
-Inkomoko zirasabana. Dawson, wakoze sitter, ivuga gukoresha umubare umwe n’icone yo gutwika iri ku kibaho, no kujya ku mubare umwe ushyushye kurushaho gusa iyo cone yo ku kibaho itanamye. L&L ivuga gukoresha umubare umwe ushyushye kurusha cones zo ku kibaho, kuko sitter iba hafi y’urukuta n’ibishyushya, igahabwa ubushyuhe bwinshi, kandi igahagarika itanura hakiri kare. Orton ishyiraho ihame: \"The shelf cone is the final judge of the firing process, not the Kiln-Sitter cone or bar.\"
+Inkomoko zirasabana. Dawson, wakoze sitter, ivuga gukoresha cone imwe n’iyo gutwika iri ku kibaho, no kujya kuri cone imwe ishyushye kurushaho gusa iyo cone yo ku kibaho itanamye. L&L ivuga gukoresha cone imwe ishyushye kurusha cones zo ku kibaho, kuko sitter iba hafi y’urukuta n’ibishyushya, igahabwa ubushyuhe bwinshi, kandi igahagarika itanura hakiri kare. Orton ishyiraho ihame: "Cone yo ku kibaho ni yo mucamanza wa nyuma w’itwikwa, si cone cyangwa bar ya Kiln-Sitter."
 
 > [!NOTE]
-> Intangiriro yacu: shyira small cone ifite umubare umwe n’intego yawe muri sitter, kandi pack ya cone iri ku kibaho. Iyo cone yo ku kibaho yo gutwika itanamye bihagije igihe itanura rizimywa, ku nshuro itaha shyira umubare umwe ushyushye muri sitter, cyangwa shyira igice cyuzuye cya cone munsi ya rod. Niba yanamye cyane, kora ibinyuranye.
+> Intangiriro yacu: shyira small cone ifite umubare umwe n’intego yawe muri sitter, kandi pack ya cone iri ku kibaho. Iyo cone yo ku kibaho yo gutwika itanamye bihagije igihe itanura rizimywa, ku nshuro itaha shyira cone imwe ishyushye muri sitter, cyangwa shyira igice kinini cya cone munsi ya rod. Niba yanamye cyane, kora ibinyuranye.
 
 ### Kuyishyiraho, no kugenzura mbere ya buri gutwika
 
@@ -195,12 +195,12 @@ Uburyo bwa Dawson, bukora kandi nk’igenzura mbere ya buri gutwika:
 1. Zimya switch zose. Reba ko sensing rod igenda neza, ikaba hagati muri tube kandi idakanyagiye cyangwa ngo iteye ingese. Niba igenda buhoro, Dawson ivuga gusimbuza tube assembly.
 2. Sigira agakoti gato ka **kiln wash** ikomeye yo gutwika cyane (agakoti gatuma ibyashonze bidafatira) ku cone supports no kuri rod aho ikora kuri cone. Ntugashyire wash ku cone cyangwa ku tube ya porcelain na rimwe.
 3. Shyira ibibaho n’inkono byibuze inishi 1 (25 mm) hejuru cyangwa munsi ya tube, kugira ngo hatagira ikintu gikora, kigwa cyangwa gifunga.
-4. Zamura uburemere, ukande claw ku trigger, hanyuma ushyire cone cyangwa bar iryamye ku mfashanyo kwegereye intambwe y’icyuma, nk’uko igitabo cya sitter yawe kibyerekana, buri gihe kimwe. Yisubiremo mbere yo gufunga umupfundikizo: \"AN IMPROPERLY PLACED CONE OR BAR COULD CAUSE AN OVERFIRING.\"
+4. Zamura uburemere, ukande claw ku trigger, hanyuma ushyire cone cyangwa bar iryamye ku mfashanyo kwegereye intambwe y’icyuma, nk’uko igitabo cya sitter yawe kibyerekana, buri gihe kimwe. Yisubiremo mbere yo gufunga umupfundikizo: "CONE CYANGWA BAR YASHYIZWEHO NABI ISHOBORA GUTERA GUTWIKA CYANE BIKABIJE."
 5. Shyiraho limit timer hanyuma usunike plunger kugeza ifunze. Komeza itanura ringaniye kandi umwanya uri munsi y’uburemere ube ubusa, kugira ngo uburemere bushobore kugwa.
 
 ### Limit timer
 
-Sitter nyinshi, harimo na moderi za Dawson za LT, zifite **limit timer**: isaha izimya itanura nyuma y’igihe cyagenwe, nk’inyuma \"in case the KILN-SITTER fails\". Igomba buri gihe gushyirwaho ikirenze igihe itwikwa riteganyijwe kumara. Inkomoko zishyiraho urugero ruri mu buryo butandukanye:
+Sitter nyinshi, harimo na moderi za Dawson za LT, zifite **limit timer**: isaha izimya itanura nyuma y’igihe cyagenwe, nk’ubufasha "mu gihe KILN-SITTER yananiwe". Igomba buri gihe gushyirwaho ikirenze igihe itwikwa riteganyijwe kumara. Inkomoko zishyiraho urugero ruri mu buryo butandukanye:
 
 Table: Igihe cyo gushyiraho limit timer
 Label: Igenamiterere rya limit timer
@@ -231,9 +231,9 @@ Label: Ibibazo bya kiln sitter
 Kugira ngo ugenzure igenamiterere, Dawson ikoresha **firing gauge** ifata rod aho cone yanamye neza yari kuyisiga; hagomba noneho kuba \"1/16th-inch clearance\" (hafi 1,6 mm) ku claw. Genzura buri gutwika 30. Itegeko rya Ceramics Monthly: niba itanura rizimywa hakiri kare, zamura gato trigger plate; niba rizimywa rinze, uyimanure gato. Icyo sitter ikora cyose, \"Always trust large witness cones over small sitter cones.\"
 
 > [!WARNING]
-> **Kiln sitter ntabwo ari igikoresho cy’umutekano.** Igitabo cya Dawson kivuga ko ari \"NOT intended to perform as a fail-safe shut-off device and your kiln should NOT be left unattended beyond the estimated firing time\". Ikintu gisa nk’ibyoroshye nka greenware yaguye ku rupapuro rwa tube \"might cause an over-firing\". Ba hafi wo kugenzura itanura igihe rigomba kurangira, kandi ntuzigere utwika hejuru cyangwa hafi y’ikintu gishobora gushya, nk’urubaho rw’igiti cyangwa tapi.
+> **Kiln sitter ntabwo ari igikoresho cy’umutekano.** Igitabo cya Dawson kivuga ko "ITAGENEWE gukora nk’igikoresho cyizimya bitabaye ngombwa kugenzurwa kandi itanura ryawe NTIRIKWIYE gusigwa ryonyine nyuma y’igihe giteganyijwe cyo gutwika". Ikintu gisa nk’ibyoroshye nka greenware yaguye kuri tube "gishobora gutera gutwika birenze urugero". Ba hafi wo kugenzura itanura igihe rigomba kurangira, kandi ntuzigere utwika hejuru cyangwa hafi y’ikintu gishobora gushya, nk’urubaho rw’igiti cyangwa tapi.
 
-Sitter yubakiwe gutwika \"up to and including Cone 8\". Ntishobora kugumya ubushyuhe cyangwa gukonjesha buhoro yonyine. Ariko hamwe n’imenyerezo n’ikaye y’ibyabaye, ushobora \"become the controller\", nk’uko Digitalfire ibivuga: reba cones kandi uhindure switch n’intoki.
+Sitter yubakiwe gutwika "kugeza na Cone 8 irimo". Ntishobora kugumya ubushyuhe cyangwa gukonjesha buhoro yonyine. Ariko hamwe n’imenyerezo n’ikaye y’ibyabaye, ushobora "kuba controller ubwawe", nk’uko Digitalfire ibivuga: reba cones kandi uhindure switch n’intoki.
 
 :::
 
@@ -245,7 +245,7 @@ Cones zisomwa kabiri: unyuze mu peephole mu gihe itanura ritwika, no mu ntoki za
 
 ### Mu gihe cyo gutwika
 
-**Peephole** ni umwobo muto unyura mu rukuta rw’itanura, ufunzwe n’icupa rikurwaho. Ntukarebemo utambaye igikoresho cyo kurinda amaso. Orton ivuga ko \"Welders glasses should be used to avoid possible eye injury. Sunglasses are not recommended.\" Ibirahure bya welding by’igicucu 3, bifite rating ya infrared, ni byo akenshi bisabwa; ujye ku gicucu cyijimye kurushaho niba nyuma ubona utuntu.
+**Peephole** ni umwobo muto unyura mu rukuta rw’itanura, ufunzwe n’umufuniko ukurwaho. Ntukarebemo utambaye igikoresho cyo kurinda amaso. Orton ivuga ko "Ibirahure by’abasuderi bigomba gukoreshwa kugira ngo wirinde gukomereka amaso. Ibirahure by’izuba ntibisabwa." Ibirahure bya welding by’igicucu 3, bifite rating ya infrared, ni byo akenshi bisabwa; ujye ku gicucu cyijimye kurushaho niba nyuma ubona utuntu.
 
 - **Guide cone** itangiye kunama bisobanura ko iherezo rari hafi: reba neza kuva aho.
 - Cone imaze gutangira, ifata iminota 15 kugeza 25 kugira ngo inamye (igitabo gishya cya Orton kivuga 15 kugeza 22), buhoro mbere, hanyuma vuba iyo irenze igice cy’inzira, ku isaha 3.
@@ -255,7 +255,7 @@ Ku itanura ry’intoki, peephole ni yo kimenyetso cyawe nyacyo mu gihe nyacyo, a
 
 ### Nyuma yo gutwika
 
-Orton isoma kunama nk’ikibaho cy’isaha. Cone itanamye yerekeza hejuru, ku isaha 12; cone ikora ku kibaho iri ku isaha 6. Impera ni kunama kwa 90°, ingingo ihuye n’umurenge: ni ho imibare y’imbonerahamwe ipimirwa, kandi Orton ibara cone iri hagati y’isaha 5 n’6 nk’iyatwitswe neza. Hagati y’isaha 4 n’aho ikora ku kibaho itandukaniro ni rito, \"usually 1 or 2 degrees\".
+Orton isoma kunama nk’ikibaho cy’isaha. Cone itanamye yerekeza hejuru, ku isaha 12; cone ikora ku kibaho iri ku isaha 6. Impera ni kunama kwa 90°, ingingo ihuye n’umurenge: ni ho imibare y’imbonerahamwe ipimirwa, kandi Orton ibara cone iri hagati y’isaha 5 n’6 nk’iyatwitswe neza. Hagati y’isaha 4 n’aho ikora ku kibaho itandukaniro ni rito, "akenshi dogere 1 cyangwa 2".
 
 Table: Gusoma pack ya cones nyuma yo gutwika (urugero: cones 5, 6 na 7 ku ikoti ya cone 6)
 Label: Gusoma pack ya cones
@@ -263,9 +263,9 @@ Label: Gusoma pack ya cones
 | Ibyo ubona                                                                                                                 | Bisobanura                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | Cone 5 yamanutse; cone 6 ingingo yayo iringaniye n’umurenge wayo cyangwa hasi gato; cone 7 ihagaze cyangwa iri kunama gato | Ku ntego: cone 6 yageze                                                       |
-| Cone 5 yanamye; cone 6 igice gusa, ku isaha 2 cyangwa 3, cyangwa ihagaze                                                   | Yatwitswe nabi: itwikwa ryahagaze hakiri kare                                 |
-| Cone 5 ntiyigeze yimuka cyane                                                                                              | Yatwitswe nabi cyane, nibura cone imwe cyangwa irenga                         |
-| Cones 5 na 6 zitambitse; cone 7 yanamye                                                                                    | Yatwitswe cyane: \"you have exceeded the best time-temperature relationship\" |
+| Cone 5 yanamye; cone 6 igice gusa, ku isaha 2 cyangwa 3, cyangwa ihagaze                                                   | Yatwitswe bike: itwikwa ryahagaze hakiri kare                                 |
+| Cone 5 ntiyigeze yimuka cyane                                                                                              | Yatwitswe bike cyane, nibura cone imwe cyangwa irenga                         |
+| Cones 5 na 6 zitambitse; cone 7 yanamye                                                                                    | Yatwitswe cyane: "warenze ku mibanire myiza y’igihe n’ubushyuhe"              |
 | Cones eshatu zose zasenyutse zitambitse cyangwa zashongeye ku plaque                                                       | Yatwitswe cyane cyane; genzura sitter na timer mbere yo gutwika ubundi        |
 | Cones zifite ibara ry’icyatsi, cyangwa bisque ifite ibara ry’imvi                                                          | Guhumekera nabi, cyangwa gutwika vuba cyane                                   |
 | Pack yo hejuru yanamye kurusha iyo hasi                                                                                    | Itanura ritangana; itandukaniro rya cone imwe ni risanzwe                     |
@@ -275,13 +275,13 @@ Label: Gusoma pack ya cones
 Table: Icyo guhindura ku itwikwa rikurikira
 Label: Guhindura itwikwa rikurikira
 
-| Cones zavuze                                 | Kiln sitter                                                                                                                | Controller                                                                                                                             |
-| -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Yatwitswe nabi                               | Cone imwe ishyushye muri sitter, cyangwa igice cyuzuye munsi ya rod                                                        | Koresha cone offset gutwika gato cyane, cyangwa wongereho hold ngufi (iminota hafi 20 ingana na {{18 °F; 10 °C}} y’igipimo cyo hejuru) |
-| Yatwitswe cyane                              | Cone imwe ikonje, cyangwa igice gito munsi ya rod; niba cone ya sitter yamanutse cyane kurenza 90°, manura switch settings | Koresha cone offset gutwika gato gukonje, cyangwa gabanya cyangwa ukureho hold                                                         |
-| Hejuru n’hasi bitandukanye birenze cone imwe | Hindura igishushanyo cya switch (reba Manual kilns in detail)                                                              | Upakire agace gakonje cyane kugeza hasi; kurikiza igitabo cyawe                                                                        |
+| Cones zavuze                                 | Kiln sitter                                                                                                                | Controller                                                                                                                                      |
+| -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Yatwitswe bike                               | Cone imwe ishyushye muri sitter, cyangwa igice kinini munsi ya rod                                                         | Koresha cone offset gutwika ishyushye ho gato, cyangwa wongereho hold ngufi (iminota hafi 20 ingana na {{18 °F; 10 °C}} y’igipimo cyo hejuru) |
+| Yatwitswe cyane                              | Cone imwe ikonje, cyangwa igice gito munsi ya rod; niba cone ya sitter yamanutse cyane kurenza 90°, manura switch settings | Koresha cone offset gutwika ikonje ho gato, cyangwa gabanya cyangwa ukureho hold                                                                |
+| Hejuru n’hasi bitandukanye birenze cone imwe | Hindura igishushanyo cya switch (reba Amatanura y’intoki mu buryo burambuye)                                               | Upakire agace gakonje bidakabije; kurikiza igitabo cy’amabwiriza cyawe                                                                          |
 
-**Cone offset** ni igenamiterere rya controller rizamura cyangwa rimanura ubushyuhe bwayo kuri cone kugira ngo buhuze n’icyo witness cones zerekana. Bika buri pack yatwitswe wandike uko buri cone yanamye (reba After the firing, hepfo).
+**Cone offset** ni igenamiterere rya controller rizamura cyangwa rimanura ubushyuhe bwayo kuri cone kugira ngo buhuze n’icyo witness cones zerekana. Bika buri pack yatwitswe wandike uko buri cone yanamye (reba Nyuma yo gutwika, hepfo).
 
 :::
 
@@ -292,11 +292,11 @@ Label: Guhindura itwikwa rikurikira
 SK cones ni cones za pyrometric zakozwe hakurikijwe standard y’Ubuyapani, JIS R 8101, kandi zigurishwa mu Buyapani n’abacuruzi nka Yuko Trading (有恒商事). Nk’izindi cone zose, SK cone ipima heatwork, ntabwo ari ubushyuhe gusa: iroroha ikanama iyo inkono zifashe heatwork ihagije, kandi usoma uko yanamye. Witness cones, zisoma uko cone yanamye, na hold bikora kuri yo nk’uko bikora kuri cone iyo ari yo yose. Iki gice kivuga sisitemu ya buri cone, kandi ntigihindura na rimwe umubare wa SK ngo uwuhindure umubare w’indi sisitemu: imibare y’urukurikirane rutandukanye za cones ntishobora guhanahanwa.
 
 > [!NOTE]
-> Andika buri gihe \"SK\" imbere y’umubare. Resiperi nyinshi z’Ubuyapani za kera zivuga gusa \"SK 8\" cyangwa \"SK 9\" zitavuze uwazikoze. Kyoto cones na SK cones za JIS zifite imibare imwe ariko zinama ku bushyuhe butandukanye (reba Kyoto cones, hepfo).
+> Andika buri gihe "SK" imbere y’umubare. Resiperi nyinshi z’Ubuyapani za kera zivuga gusa "SK 8" cyangwa "SK 9" zitavuze uwazikoze. Kyoto cones na SK cones za JIS zifite imibare imwe ariko zinama ku bushyuhe butandukanye (reba Kyoto cones, hepfo).
 
 ### Large cones
 
-Standard ifite ubunini bubiri. Large cones (大型コーン) \"mainly used for measuring the degree of firing\" (焼度測定), ari yo umubumbyi ashaka. Small cones (SK 26 kugeza SK 42, hejuru y’urwego) \"mainly used for refractoriness tests\" kandi ntizisobanurwa hano. Imbonerahamwe iri hepfo itanga large cones kuva SK 022 kugeza SK 20.
+Standard ifite ubunini bubiri. Large cones (大型コーン) "zikoreshwa cyane cyane mu gupima urwego rw’itwikwa" (焼度測定), ari yo umubumbyi ashaka. Small cones (SK 26 kugeza SK 42, hejuru y’urwego) "zikoreshwa cyane cyane mu gupima uburyo bwo guhangana n’ubushyuhe bwinshi" kandi ntizisobanurwa hano. Imbonerahamwe iri hepfo itanga large cones kuva SK 022 kugeza SK 20.
 
 Imibare igenda kuva SK 022, ikonje cyane, kugeza SK 20 hano. Hagati ya SK 015 na SK 6, imibare yanditswe ifite \"a\" (SK 015a, SK 6a); yandike uko yanditswe.
 
@@ -386,7 +386,7 @@ Orton self-supporting cones zigurishwa mu Buyapani mu izina rya 立つゼーゲ�
 
 ### Impamvu igice cya mbere kigenda buhoro
 
-Amazi yiyongera cyane kurenza incuro igihumbi iyo ahindutse umwuka, bityo inkono zitose zigomba kumishwa buhoro. L&L na Orton bagira inama ko \"Special care should be taken below 1500°F (815°C) to heat the body evenly\", kandi ko carbon igomba gushya mbere ya hafi {{1200 °F; 650 °C}}. Hejuru ya {{1500 °F; 816 °C}} itanura rishobora kuzamuka vuba.
+Amazi yiyongera cyane kurenza incuro igihumbi iyo ahindutse umwuka, bityo inkono zitose zigomba kumishwa buhoro. L&L na Orton bagira inama ko "Hagomba kwitonderwa by’umwihariko munsi ya 1500°F (815°C) kugira ngo umubiri ushyuhe kimwe", kandi ko carbon igomba gushya mbere ya hafi {{1200 °F; 650 °C}}. Hejuru ya {{1500 °F; 816 °C}} itanura rishobora kuzamuka vuba.
 
 Table: Ibibaho mu gihe bisque ishyuha
 Label: Ibibaho mu gihe bisque ishyuha
@@ -402,11 +402,11 @@ Label: Ibibaho mu gihe bisque ishyuha
 | Kugeza ku {{1200–1400 °F; 649–760 °C}} | Carbon karemano irashya; ibi bigomba kurangira munsi ya red heat |
 |          Hejuru ya {{1544 °F; 840 °C}} | Calcium carbonate irasenyuka                                     |
 
-**Quartz inversion** ni impinduka itunguranye mu bunini bwa silica mu ibumba ku {{1063 °F; 573 °C}}: yaguka igihe izamuka kandi igacumbagira igihe imanuka. Slow Bisque ya L&L igenda buhoro muri yo, hagati ya {{1000 °F; 538 °C}} na {{1100 °F; 593 °C}}. Digitalfire yasanze ibi \"unnecessary for bisque firings\", naho Ceramics Monthly ivuga ko bifite akamaro cyane iyo inkono zifite ubucucike zikonje. Kugenda buhoro ntibitwara byinshi, bityo icyifuzo cyacu ni ukubigumana ku nkono zikomeye.
+**Quartz inversion** ni impinduka itunguranye mu bunini bwa silica mu ibumba ku {{1063 °F; 573 °C}}: yaguka igihe izamuka kandi igacumbagira igihe imanuka. Slow Bisque ya L&L igenda buhoro muri yo, hagati ya {{1000 °F; 538 °C}} na {{1100 °F; 593 °C}}. Digitalfire yasanze ibi "bidakenewe ku matwikwa ya bisque", naho Ceramics Monthly ivuga ko bifite akamaro cyane iyo inkono zifite ubucucike zikonje. Kugenda buhoro ntibitwara byinshi, bityo icyifuzo cyacu ni ukubigumana ku nkono zikomeye.
 
 ### Candling: kumisha mu itanura
 
-**Candling** bisobanura gugumisha itanura ku bushyuhe buke, ifuniko ryegamye cyangwa vent ikora, kugeza igihe amazi ya nyuma avuye mu nkono. Inkomoko zirasabana ku bushyuhe:
+**Candling** bisobanura kugumisha itanura ku bushyuhe buke, ifuniko ryegamye cyangwa vent ikora, kugeza igihe amazi ya nyuma avuye mu nkono. Inkomoko zirasabana ku bushyuhe:
 
 Table: Ubushyuhe bwa candling
 
@@ -414,30 +414,30 @@ Table: Ubushyuhe bwa candling
 | ---------------- | ------------------------------------------------------------------------------------------------------------ |
 | Ceramics Monthly | Hafi yo kuranga; urugero, kuzamuka ku {{25 °F/h; 14 °C/h}} mu masaha 4–6                                     |
 | L&L preheat      | Gumisha ku {{150–200 °F; 66–93 °C}}                                                                          |
-| Digitalfire      | Gumisha ku {{250 °F; 121 °C}}, kuko gugumisha munsi y’ubushyuhe bwo kuranga \"does not expel all the water\" |
+| Digitalfire      | Gumisha ku {{250 °F; 121 °C}}, kuko kugumisha munsi y’ubushyuhe bwo kubira "bidakuramo amazi yose"           |
 
 > [!NOTE]
-> Intangiriro yacu: zamuka buhoro kugeza ku bushyuhe butarenze hafi {{250 °F; 121 °C}}, kandi ugumishe kugeza igihe igioo ku vent gisigaye kitarimo ibihu. Gumisha ijoro ryose ku nkono zikomeye cyangwa zitose.
+> Intangiriro yacu: zamuka buhoro kugeza ku bushyuhe butarenze hafi {{250 °F; 121 °C}}, kandi ugumishe kugeza igihe indorerwamo ku vent isigaye itarimo ibihu. Gumisha ijoro ryose ku nkono zikomeye cyangwa zitose.
 
-**Ikizamini cya mirror**: fata igioo cy’ubushyuhe bw’icyumba ku mwobo wa vent cyangwa ku cyuho gisigaye munsi y’ifuniko ryegamye. Niba gihumuka, amazi aracyava; tegereza, hanyuma ugerageze ubundi.
+**Ikizamini cy’indorerwamo**: fata indorerwamo y’ubushyuhe bw’icyumba ku mwobo wa vent cyangwa ku cyuho gisigaye munsi y’ifuniko ryegamye. Niba ihumuka, amazi aracyava; tegereza, hanyuma ugerageze ubundi.
 
-### Controller schedules
+### Gahunda za controller
 
-**Controller** ni igikoresho cy’amashanyarazi gitwika itanura binyuze muri **schedule**: urutonde rwa **segments**, buri imwe ni umuvuduko wo kuzamuka (**ramp**), ubushyuhe bwifuzwa, n’hold ibishaka. Hepfo hari presets ebyiri ziva ku bikoresho bya L&L DynaTrol na Bartlett, n’icya schedule cyasohowe na Digitalfire. \"Peak\" ni ubushyuhe bwa controller ku cone uhisemo: ku cone 04 ni {{1926 °F; 1052 °C}}, naho ku cone 06, {{1819 °F; 993 °C}}.
+**Controller** ni igikoresho cy’amashanyarazi gitwika itanura binyuze muri **schedule**: urutonde rwa **segments**, buri imwe ni umuvuduko wo kuzamuka (**ramp**), ubushyuhe bwifuzwa, n’hold ibishaka. Hepfo hari presets ebyiri ziva ku bikoresho bya L&L DynaTrol na Bartlett, n’icya schedule cyasohowe na Digitalfire. "Peak" ni ubushyuhe bwa controller ku cone uhisemo: ku cone 04 ni {{1926 °F; 1052 °C}}, naho ku cone 06, {{1819 °F; 993 °C}}.
 
 Table: Presets za bisque za L&L na Bartlett
 Label: Presets za bisque
 
-| Segment                  |                                                           Climb to |            Slow Bisque |            Fast Bisque |
-| ------------------------ | -----------------------------------------------------------------: | ---------------------: | ---------------------: |
-| 1                        |                                                 {{250 °F; 121 °C}} |   {{80 °F/h; 44 °C/h}} |  {{120 °F/h; 67 °C/h}} |
-| 2                        |                                                {{1000 °F; 538 °C}} | {{200 °F/h; 111 °C/h}} | {{300 °F/h; 167 °C/h}} |
-| 3                        |                                                {{1100 °F; 593 °C}} |  {{100 °F/h; 56 °C/h}} |  {{150 °F/h; 83 °C/h}} |
-| 4                        | {{250 °F; 139 °C}} below the peak: {{1676 °F; 913 °C}} for cone 04 | {{180 °F/h; 100 °C/h}} | {{180 °F/h; 100 °C/h}} |
-| 5                        |                                                           The peak |   {{80 °F/h; 44 °C/h}} |  {{108 °F/h; 60 °C/h}} |
-| Heating time, empty kiln |                                                                    | About 13 hours or more |     About 10–11½ hours |
+| Segment                        |                                                        Zamuka kugera ku |            Slow Bisque |            Fast Bisque |
+| ------------------------------ | ----------------------------------------------------------------------: | ---------------------: | ---------------------: |
+| 1                              |                                                      {{250 °F; 121 °C}} |   {{80 °F/h; 44 °C/h}} |  {{120 °F/h; 67 °C/h}} |
+| 2                              |                                                     {{1000 °F; 538 °C}} | {{200 °F/h; 111 °C/h}} | {{300 °F/h; 167 °C/h}} |
+| 3                              |                                                     {{1100 °F; 593 °C}} |  {{100 °F/h; 56 °C/h}} |  {{150 °F/h; 83 °C/h}} |
+| 4                              | {{250 °F; 139 °C}} munsi ya peak: {{1676 °F; 913 °C}} kuri cone 04      | {{180 °F/h; 100 °C/h}} | {{180 °F/h; 100 °C/h}} |
+| 5                              |                                                                    Peak |   {{80 °F/h; 44 °C/h}} |  {{108 °F/h; 60 °C/h}} |
+| Igihe cyo gushyushya, ubusa    |                                                                         | Hafi amasaha 13 cyangwa arenga | Hafi amasaha 10–11½ |
 
-Amasaha ya L&L ni \"for the fastest possible empty kilns\"; itanura ryuzuye rishobora gufata incuro enye kurenza, kandi hold yose wongeyeho ni heatwork yinyongera presets zidateganya. L&L isaba Slow Bisque, ifite preheat y’amasaha 2–3 cyangwa arenga, ku nkono nini cyangwa zitose, kandi iraburira ku gutwika vuba, bishobora \"can cause defects like pinholes, cracking, and insufficient burnout\".
+Amasaha ya L&L ni "ay’amatanura y’ubusa yihuta bishoboka"; itanura ryuzuye rishobora gufata incuro enye kurenza, kandi hold yose wongeyeho ni heatwork yinyongera presets zidateganya. L&L isaba Slow Bisque, ifite preheat y’amasaha 2–3 cyangwa arenga, ku nkono nini cyangwa zitose, kandi iraburira ku gutwika vuba, bishobora "gutera inenge nka pinholes, gucika, no kudashya neza kw’ibinyabuzima".
 
 Table: Bisque ya Digitalfire BQ1000, kugeza hafi ya cone 06
 Label: Digitalfire BQ1000
@@ -473,12 +473,12 @@ Itwikwa rya glaze rishonga ikoti ikaba ikirahuri kuri bisque. Ikoti nyinshi zo g
 Table: Presets za glaze za L&L na Bartlett
 Label: Presets za glaze
 
-| Segment                  |                          Climb to |             Slow Glaze |             Fast Glaze |
-| ------------------------ | --------------------------------: | ---------------------: | ---------------------: |
-| 1                        |                {{250 °F; 121 °C}} |  {{150 °F/h; 83 °C/h}} |       No separate step |
-| 2                        | {{250 °F; 139 °C}} below the peak | {{400 °F/h; 222 °C/h}} | {{570 °F/h; 317 °C/h}} |
-| 3                        |                          The peak |  {{120 °F/h; 67 °C/h}} | {{200 °F/h; 111 °C/h}} |
-| Heating time, empty kiln |                                   |      About 6½–7½ hours |        About 3–4 hours |
+| Segment                        |                  Zamuka kugera ku |             Slow Glaze |             Fast Glaze |
+| ------------------------------ | --------------------------------: | ---------------------: | ---------------------: |
+| 1                              |                {{250 °F; 121 °C}} |  {{150 °F/h; 83 °C/h}} |       Nta ntambwe yihariye |
+| 2                              | {{250 °F; 139 °C}} munsi ya peak  | {{400 °F/h; 222 °C/h}} | {{570 °F/h; 317 °C/h}} |
+| 3                              |                              Peak |  {{120 °F/h; 67 °C/h}} | {{200 °F/h; 111 °C/h}} |
+| Igihe cyo gushyushya, ubusa    |                                   |    Hafi amasaha 6½–7½ |      Hafi amasaha 3–4 |
 
 Table: Aho segments 2 na 3 zirangirira, ukurikije cone (L&L na Bartlett)
 Label: Intego za presets
@@ -489,11 +489,11 @@ Label: Intego za presets
 | 04   |  {{1676 °F; 913 °C}} | {{1926 °F; 1052 °C}} |
 | 6    | {{1982 °F; 1083 °C}} | {{2232 °F; 1222 °C}} |
 
-Slow Glaze ni yo ihitamo ryizewe kurushaho, kubera iburira rya L&L ku gutwika vuba. Niba wongeyeho hold irenze iminota 5–10 ku peak, L&L ivuga ko ugomba kumanura intego cyangwa cone offset kugira ngo bihuze, kandi ivuga ko \"Soaking at high temperatures accelerates element and thermocouple wear.\"
+Slow Glaze ni yo ihitamo ryizewe kurushaho, kubera iburira rya L&L ku gutwika vuba. Niba wongeyeho hold irenze iminota 5–10 ku peak, L&L ivuga ko ugomba kumanura intego cyangwa cone offset kugira ngo bihuze, kandi ivuga ko "Kugumisha ku bushyuhe bwinshi byihutisha gusaza kw’ibishyushya na thermocouple."
 
 ### Cone 6: drop-and-hold
 
-Ikoti zo gutwika mu bushyuhe bwo hagati zimwe zisohoka zifite **pinholes** (utuntu duto hejuru), cyangwa blisters, biterwa n’umwuka uva mu gushonga. Gahunda ya **drop-and-hold** itwika kugeza hejuru, igakonja vuba hafi {{100 °F; 56 °C}} hanyuma igafata aho. Mu magambo ya Digitalfire, \"Dropping 100°F and holding gives the melt enough viscosity to burst bubbles while still letting them heal.\"
+Ikoti zo gutwika mu bushyuhe bwo hagati zimwe zisohoka zifite **pinholes** (utuntu duto hejuru), cyangwa blisters, biterwa n’umwuka uva mu gushonga. Gahunda ya **drop-and-hold** itwika kugeza hejuru, igakonja vuba hafi {{100 °F; 56 °C}} hanyuma igafata aho. Mu magambo ya Digitalfire, "Kumanura 100°F no gufata bituma ibyashonze bigira ubukana buhagije bwo guturitsa utuyuzi ariko bikemerera kwisana."
 
 Table: Digitalfire PLC6DS, drop-and-hold ya cone 6
 Label: Digitalfire PLC6DS
@@ -505,11 +505,11 @@ Label: Digitalfire PLC6DS
 | 3        |          {{108 °F/h; 60 °C/h}} | {{2200 °F; 1204 °C}} | 10 min; birebire mu matanura manini                      |
 | 4        | Hasi ku {{900 °F/h; 500 °C/h}} | {{2100 °F; 1148 °C}} | 30 min                                                   |
 
-PLC6DS ifata hafi amasaha 9 n’iminota 36. Ku ikoti zitemba cyane, Digitalfire imanura hafi {{200 °F; 111 °C}} aho; kumanura cyane \"risks crystallization during the hold\". Peak yayo ya {{2200 °F; 1204 °C}} iri munsi ya {{2232 °F; 1222 °C}} yo ku mbonerahamwe kuri cone 6; Digitalfire ivuga ko amatanura menshi agera kuri cone 6 hafi ya {{2200 °F; 1204 °C}}. Yigenzure ukoresheje cone pack mu itanura ryawe.
+PLC6DS ifata hafi amasaha 9 n’iminota 36. Ku ikoti zitemba cyane, Digitalfire imanura hafi {{200 °F; 111 °C}} aho; kumanura cyane "bishobora gutera kwishyira hamwe kwa kristali mu gihe cyo gufata". Peak yayo ya {{2200 °F; 1204 °C}} iri munsi ya {{2232 °F; 1222 °C}} yo ku mbonerahamwe kuri cone 6; Digitalfire ivuga ko amatanura menshi agera kuri cone 6 hafi ya {{2200 °F; 1204 °C}}. Yigenzure ukoresheje cone pack mu itanura ryawe.
 
 ### Slow cooling
 
-**Slow cooling** bisobanura ko controller ikonjesha itanura ku muvuduko wagenwe aho kureka rigwa ryisanzuye. C6DHSC ya Digitalfire ni PLC6DS ikurikirwa no gukonja ku {{150 °F/h; 83 °C/h}} kuva kuri {{2100 °F; 1148 °C}} kugeza kuri {{1400 °F; 760 °C}}, hanyuma ikazima. \"improves brilliance and surface quality\" kandi ifasha ubururu bwa rutile, ariko slow cooling \"can increase matteness\" (ikoti imwe ya matte yumye) kandi ishobora kugabanya igihe relays z’itanura zimaraho. L&L nayo itanga gahunda yo gukonjesha buhoro ya cone 6:
+**Slow cooling** bisobanura ko controller ikonjesha itanura ku muvuduko wagenwe aho kureka rigwa ryisanzuye. C6DHSC ya Digitalfire ni PLC6DS ikurikirwa no gukonja ku {{150 °F/h; 83 °C/h}} kuva kuri {{2100 °F; 1148 °C}} kugeza kuri {{1400 °F; 760 °C}}, hanyuma ikazima. "Byongera urumuri n’ubwiza bw’inyuma" kandi bifasha ubururu bwa rutile, ariko slow cooling "ishobora kongera kuba matte" (ikoti imwe ya matte yumye) kandi ishobora kugabanya igihe relays z’itanura zimaraho. L&L nayo itanga gahunda yo gukonjesha buhoro ya cone 6:
 
 Table: L&L \"User 6\": gukonjesha buhoro ku ikoti za cone 6
 Label: L and L slow cool
@@ -524,9 +524,9 @@ Controller za Skutt nazo zitanga preheat na option imwe yo gukonjesha mu ntambwe
 
 ### Ku itanura ry’intoki
 
-Itanura ry’intoki ntirishobora gukurikiza izi gahunda neza, ariko gahunda ni imwe: buhoro mbere, ihamye hagati, kandi irangizwa ureba. Gahunda ya Bracker’s yo gutwika glaze ya low-fire iri munsi ya Manual kilns in detail, hepfo; ku cones zishyushye kurushaho yongeraho \"an average of 15–30 minutes per cone number\". Ukoresheje pyrometer, imenyerezo n’ikaye, ushobora kwigana hafi drop-and-hold cyangwa slow cool ukoresheje switch zimanurwa n’intoki, nk’uko Digitalfire ibivuga.
+Itanura ry’intoki ntirishobora gukurikiza izi gahunda neza, ariko gahunda ni imwe: buhoro mbere, ihamye hagati, kandi irangizwa ureba. Gahunda ya Bracker’s yo gutwika glaze ya low-fire iri munsi ya Amatanura y’intoki mu buryo burambuye, hepfo; ku cones zishyushye kurushaho yongeraho "impuzandengo y’iminota 15–30 kuri buri cone". Ukoresheje pyrometer, imenyerezo n’ikaye, ushobora kwigana hafi drop-and-hold cyangwa slow cool ukoresheje switch zimanurwa n’intoki, nk’uko Digitalfire ibivuga.
 
-## Manual kilns in detail {#manual-kilns}
+## Amatanura y’intoki mu buryo burambuye {#manual-kilns}
 
 ### Uko switch zikora
 
@@ -541,7 +541,7 @@ Label: Uburyo bwa L and L
 
 | Icyiciro                                   | Icyo gukora                                                                                                                                                                                                                                                                             |
 | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Gushyiraho                                 | Cone ya sitter ishyushye kurushaho umubare umwe kurusha cones zo ku kibaho (inama ya L&L; reba The kiln sitter). Ongeraho ifuniko \"about 4 or 5 inches\" (10–13 cm) hanyuma ukureho amacupa yose ya peephole. Shyira timer hejuru cyane bwa mbere, kandi wandike igihe itwikwa rimara. |
+| Gushyiraho                                 | Cone ya sitter ishyushye cone imwe kurusha cones zo ku kibaho (inama ya L&L; reba Kiln sitter). Egamisha ifuniko "hafi inishi 4 cyangwa 5" (10–13 cm) hanyuma ukureho imifuniko yose ya peephole. Shyira timer hejuru cyane bwa mbere, kandi wandike igihe itwikwa rimara. |
 | Low                                        | Switch zose kuri Low (1): amasaha 3 niba ibumba ryumye, amasaha 8 kugeza kuri 20 cyangwa arenga niba risa n’iritose                                                                                                                                                                     |
 | Medium                                     | Funga ifuniko. Switch ebyiri zo hejuru ziri kuri 5, switch yo hasi kuri 6.                                                                                                                                                                                                              |
 | Red heat ya mbere                          | Igihe ubonye umucyo uwo ariwo wose, funga peephole ebyiri zo hasi. Reka iyo hejuru ifunguye igihe cyose cyo gutwika.                                                                                                                                                                    |
@@ -610,9 +610,9 @@ Niba sitter izimye mbere y’uko cones zo ku kibaho zimanuka, jya kuri cone imwe
 
 ### Venting
 
-Mu ntangiriro y’itwikwa, ibumba n’ikoti birekura umwuka w’amazi n’imyuka, harimo carbon monoxide, kandi ikoti zishobora kurekura imyuka y’uburozi no mu gice cyanyuma cy’itwikwa. L&L ivuga ko gusohora iyo myuka ari \"essential\". Nta sisitemu ya vent, ibyo bisobanura gufungura ifuniko no gufungura peepholes mu byiciro bya mbere, nk’uko biri mu buryo bwavuzwe hejuru; kugenda buhoro mu gushyushya muri icyo gihe nabyo bifasha carbon gushya. Ku itanura ritagira vent, Dawson, wakoze sitter, nayo ivuga ko peephole yo hejuru igomba gusigara ifunguye igihe cyose cyo gutwika: venting \"will reduce deterioration of the kiln's metal parts and increase the life of the tube assembly\". **Downdraft vent** (vent ifite moteri ishyirwa ku itanura) ihindura ibi. Ikora akazi ko gusohora imyuka, bityo Orton ivuga ko ifuniko na peepholes bigumaho bifunze igihe cyose cyo gutwika usibye igihe ugenzura cones, na L&L ivuga ko ugomba gusigira vent ikora kandi ugafunga peepholes.
+Mu ntangiriro y’itwikwa, ibumba n’ikoti birekura umwuka w’amazi n’imyuka, harimo carbon monoxide, kandi ikoti zishobora kurekura imyuka y’uburozi no mu gice cyanyuma cy’itwikwa. L&L ivuga ko gusohora iyo myuka ari "ngombwa cyane". Nta sisitemu ya vent, ibyo bisobanura gufungura ifuniko no gufungura peepholes mu byiciro bya mbere, nk’uko biri mu buryo bwavuzwe hejuru; kugenda buhoro mu gushyushya muri icyo gihe nabyo bifasha carbon gushya. Ku itanura ritagira vent, Dawson, wakoze sitter, nayo ivuga ko peephole yo hejuru igomba gusigara ifunguye igihe cyose cyo gutwika: venting "izagabanya kwangirika kw’ibice by’icyuma by’itanura kandi yongere igihe tube assembly imara". **Downdraft vent** (vent ifite moteri ishyirwa ku itanura) ihindura ibi. Ikora akazi ko gusohora imyuka, bityo Orton ivuga ko ifuniko na peepholes bigumaho bifunze igihe cyose cyo gutwika usibye igihe ugenzura cones, na L&L ivuga ko ugomba gusigira vent ikora kandi ugafunga peepholes.
 
-Ku guhumekesha icyumba, no ku matara yo kumenya carbon monoxide, reba [Kuvanga mu buryo bwizewe no guhumeka](/guides/safe-mixing) na [Ntukagirire uburozi umuryango wawe](/guides/home-safety).
+Ku guhumekesha icyumba, no ku matara yo kumenya carbon monoxide, reba [Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing) na [Ntukagirire uburozi umuryango wawe](/guides/home-safety).
 
 ### Itanura rikiri gutwika
 
@@ -623,9 +623,9 @@ Ku guhumekesha icyumba, no ku matara yo kumenya carbon monoxide, reba [Kuvanga m
 - Komeza umwanya wo hafi y’uburemere bwa sitter usukuye kugira ngo bushobore kugwa.
 - Iyo itwikwa rirangiye, zimya switch hanyuma uzimye na breaker.
 
-## Cooling and unloading {#cooling}
+## Gukonja no gukuramo {#cooling}
 
-Gukonja ni igice cy’itwikwa. L&L na Orton bagira inama bati: \"Let the kiln cool naturally with the lid closed\", kandi \"Never introduce cool air into a hot kiln.\" Gufungura hakiri kare \"can cause cracking\", kandi silica mu nkono yoroshya vuba iyo ikonje inyuze hejuru ya {{1063 °F; 573 °C}}. Nta controller, komeza itanura rifunze \"until the temperature drops well below red heat (900°F / 482°C)\", kandi byibura amasaha 8. Ntugahatire gukonjesha itanura rikirabagirana. Amacamisha afite impande zikarishye mu nkono zatwitswe ni ikimenyetso cy’uko gukonja byihuse cyane.
+Gukonja ni igice cy’itwikwa. L&L na Orton bagira inama bati: "Reka itanura rikonje mu buryo busanzwe ifuniko rifunze", kandi "Ntikwigere winjiza umwuka ukonje mu itanura rishyushye." Gufungura hakiri kare "bishobora gutera gucika", kandi silica mu nkono yoroshya vuba iyo ikonje inyuze hejuru ya {{1063 °F; 573 °C}}. Nta controller, komeza itanura rifunze "kugeza ubushyuhe bugiye kure munsi y’umutuku (900°F / 482°C)", kandi byibura amasaha 8. Ntugahatire gukonjesha itanura rikirabagirana. Amacamisha afite impande zikarishye mu nkono zatwitswe ni ikimenyetso cy’uko gukonja byihuse cyane.
 
 ### Igihe cyo gufungura no gukuramo
 
@@ -634,7 +634,7 @@ Label: Gufungura no gukuramo
 
 | Inkomoko                                             | Inama                                                                             |
 | ---------------------------------------------------- | --------------------------------------------------------------------------------- |
-| L&L, amatanura y’intoki                              | \"Wait for it to completely cool before opening it.\"                             |
+| L&L, amatanura y’intoki                              | "Tegereza rikonje neza mbere yo kuryifungura."                                    |
 | Igitabo cya controller ya Skutt (nk’uko cyasubiwemo) | Irinde gukuramo hejuru ya {{125 °F; 52 °C}}                                       |
 | Abandi bakora (nk’uko bavuga)                        | Kugeza ku {{250 °F; 121 °C}}, inkono za glaze zikifunguzwa zikonje kurusha bisque |
 | Glazy                                                | Ntugafungure kugeza munsi ya hafi {{392 °F; 200 °C}}                              |
@@ -644,18 +644,18 @@ Label: Gufungura no gukuramo
 
 Soma witness cones ako kanya nyuma yo gufungura itanura, mbere y’uko hagira ikimurwa, kandi wandike icyo ubona igihe gishya.
 
-## After the firing {#after}
+## Nyuma yo gutwika {#after}
 
 ### Andika
 
-Andika buri itwikwa: itariki, itanura, umutwaro, gahunda cyangwa igihe switch zari ziriho, igisomwa cya timer, n’uko buri witness cone yose na sitter cone byanamye, ku kibaho ku kibaho. Bika na cones zatwitswe. Orton ivuga ko \"Comparing the results of the last 6 to 10 firings will show gradual changes occurring in the kiln, such as heating elements aging.\" Inyandiko z’itwikwa za Glazecalc [firing logs](/firing) zishobora kubika aya makuru, hamwe n’inkingi uhitamo nk’igihe, ubushyuhe, cone, ramp na hold; ibisubizo by’ikoti bishobora kujya mu [notes](/notes) zawe.
+Andika buri itwikwa: itariki, itanura, umutwaro, gahunda cyangwa igihe switch zari ziriho, igisomwa cya timer, n’uko buri witness cone yose na sitter cone byanamye, ku kibaho ku kibaho. Bika na cones zatwitswe. Orton ivuga ko "Kugereranya ibisubizo by’amatwikwa 6 kugeza ku 10 aheruka bizerekana impinduka za buhoro buhoro zibera mu itanura, nko gusaza kw’ibishyushya." Inyandiko z’itwikwa za Glazecalc [firing logs](/firing) zishobora kubika aya makuru, hamwe n’inkingi uhitamo nk’igihe, ubushyuhe, cone, ramp na hold; ibisubizo by’ikoti bishobora kujya mu [notes](/notes) zawe.
 
 :::orton
 
 ### Kwita kuri kiln sitter
 
-- Sukura cone supports \"after every firing with a small wire brush\". Niba wash cyangwa cone yashonze itava, zihindure cyangwa uzisimbuze; Dawson isaba kugumana amakuba abiri.
-- \"NEVER USE LUBRICANTS OF ANY KIND ON THE KILN-SITTER.\"
+- Sukura cone supports "nyuma ya buri gutwika ukoresheje uburoso buto bw’insinga". Niba wash cyangwa cone yashonze itava, zihindure cyangwa uzisimbuze; Dawson isaba kugumana ibice bibiri byo gusimbura.
+- "NTUKIGERE UKORESHA AMAVUTA AYOBORA CYANGWA AVURA UBWOKO BWOSE KURI KILN-SITTER."
 - Genzura pivot buri mezi 6–12, kandi usimbuze rod yanamye cyangwa yashaje.
 - Genzura igenamiterere na firing gauge buri gutwika 30.
 
@@ -663,13 +663,13 @@ Andika buri itwikwa: itariki, itanura, umutwaro, gahunda cyangwa igihe switch za
 
 ### Ibibaho na kiln wash
 
-Kiln wash irinda ibibaho ikoti itemba, kandi ituma inkono zatwitswe zishobora kuzamurwa. Shyiraho ku kibaho cyo hejuru cya buri kibaho no ku mugozi w’itanura gusa, \"about the thickness of a postcard\". Imyitozo myiza ya L&L ni ibice bitatu byoroheje, bitwikwa hagati y’ibice iyo bishobotse. Abumbyi benshi kandi bashyira inkono zifite ikoti yitemba kuri **cookie**, disiki ya bisque ifata ibitonyanga. Ni imyitozo isanzwe, nubwo nta nama y’uwakoze itanura twigeze tubona kuri yo.
+Kiln wash irinda ibibaho ikoti itemba, kandi ituma inkono zatwitswe zishobora kuzamurwa. Shyiraho ku kibaho cyo hejuru cya buri kibaho no hasi mu itanura gusa, "hafi umubyimba w’ikarita y’iposita". Imyitozo myiza ya L&L ni ibice bitatu byoroheje, bitwikwa hagati y’ibice iyo bishobotse. Abumbyi benshi kandi bashyira inkono zifite ikoti yitemba kuri **cookie**, disiki ya bisque ifata ibitonyanga. Ni imyitozo isanzwe, nubwo nta nama y’uwakoze itanura twigeze tubona kuri yo.
 
 ### Ibishyushya
 
-Ibishyushya birashaje: ikoti ya oxide iriyongera, amashanyarazi make arakora, kandi itwikwa rirasubira inyuma. Gugumisha igihe kirekire ku bushyuhe bwinshi byangiza ibishyushya na thermocouple vuba. Skutt igira inama yo gutwika ikizamini ku itanura rishya cyangwa risanwe, kugira ngo ibishyushya bibe ikoti ikingira ya oxide. Kurikiza amabwiriza y’uwakoze itanura yawe ku bijyanye no kugerageza no gusimbuza ibishyushya.
+Ibishyushya birashaje: ikoti ya oxide iriyongera, amashanyarazi make arakora, kandi itwikwa rirasubira inyuma. Kugumisha igihe kirekire ku bushyuhe bwinshi byangiza ibishyushya na thermocouple vuba. Skutt igira inama yo gutwika ikizamini ku itanura rishya cyangwa risanwe, kugira ngo ibishyushya bibe ikoti ikingira ya oxide. Kurikiza amabwiriza y’uwakoze itanura yawe ku bijyanye no kugerageza no gusimbuza ibishyushya.
 
-## Rings and bars {#rings}
+## Rings na bars {#rings}
 
 Inganda zo mu Bwongereza nazo zakoresheje izindi ngero ebyiri z’heatwork. **Bullers rings** ni disiki zoroshye zigabanuka mu gipimo cy’heatwork kandi zipimwa n’igikoresho nyuma yo gutwika. **Holdcroft bars**, kuva mu 1898, zirikanuka mu kigo zifashe ku mfashanyo ebyiri, igitekerezo cyihishe inyuma ya bar ya kiln sitter. Nta mbonerahamwe ihindura imwe muri zombi mu mibare ya cone ya Orton twabonye, bityo ubu buyobozi bukoresha cones za Orton; twiteguye gusobanura rings na bars mu verisiyo itaha.
 

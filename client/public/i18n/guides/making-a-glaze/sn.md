@@ -20,7 +20,7 @@ Kugadzira glaze kunoreva kuyera **zvinhu zvekugadzira glaze** (raw materials) zv
 - **Respirator, magirovhosi erabha, sponji nemop**.
 
 > [!WARNING]
-> **Poda yeglaze yakaoma ine njodzi yeguruva.** Crystalline silica inogona kuva 10–60% yeglaze yakaoma, uye HSE (Health and Safety Executive yeUK) inoyambira kuti guruva rayo harioneki mumwenje wakajairwa. Tora poda zvinyoronyoro kubva pakakwirira zvishoma, chengetai zvivharo zvakavharwa, nyorovesai poda pakarepo pakakwanisika, uye chenesai nemvura. Musashandisa broom zvachose. Pfekai respirator yakakodzera poda dzichiri dzakaoma (N95 kana P100 muUS, FFP2 kana FFP3 muUK neEU, P2 kana P3 muAustralia neNew Zealand). [Nhungamiro yekusanganisa zvakachengeteka](/guides/safe-mixing) inotsanangura guruva, ma respirator nekuchenesa zvakazara.
+> **Poda yeglaze yakaoma ine njodzi yeguruva.** Crystalline silica inogona kuva 10–60% yeglaze yakaoma, uye HSE (Health and Safety Executive yeUK) inoyambira kuti guruva rayo harioneki mumwenje wakajairwa. Tora poda zvinyoronyoro kubva pakakwirira zvishoma, chengetai zvivharo zvakavharwa, nyorovesai poda pakarepo pakakwanisika, uye chenesai nemvura. Musashandisa broom zvachose. Pfekai respirator yakakodzera poda dzichiri dzakaoma (N95 kana P100 muUS, FFP2 kana FFP3 muUK neEU, P2 kana P3 muAustralia neNew Zealand). [Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) inotsanangura guruva, ma respirator nekuchenesa zvakazara.
 
 ## Kutenga zvinhu {#buying-materials}
 
@@ -36,7 +36,7 @@ Sack yakajairwa ndi**50 lb (22.7 kg)** muUS uye **25 kg (55 lb)** kumwe kose, sa
 
 ### Seti yekutanga
 
-Rondedzero yakakosha yeGlazy yenzvimbo yega yega yekupisa ndiyo silica, kaolin, feldspar, whiting, zinc oxide, nedolomite kana talc. Glaze dzakawanda dzepakati pekupisa (cone 5 kusvika 6) dzinodawo boron, kazhinji kubva kufrit, iyo Glazy inoti "inoenderana uye isina kunyungudika zvakanyanya kupfuura raw borates". Seti iri pasi ndiyo fungidziro yedu, yakabva murondedzero yeGlazy nerondedzero yeforamu. [Nhungamiro yezvakakosha pamusoro peglaze](/guides/glazing-basics) inotsanangura zvinoita chinhu chega chega.
+Rondedzero yakakosha yeGlazy yenzvimbo yega yega yekupisa ndiyo silica, kaolin, feldspar, whiting, zinc oxide, nedolomite kana talc. Glaze dzakawanda dzepakati pekupisa (cone 5 kusvika 6) dzinodawo boron, kazhinji kubva kufrit, iyo Glazy inoti "inoenderana uye isina kunyungudika zvakanyanya kupfuura raw borates". Seti iri pasi ndiyo fungidziro yedu, yakabva murondedzero yeGlazy nerondedzero yeforamu. [Zvakakosha pamusoro pe glaze](/guides/glazing-basics) inotsanangura zvinoita chinhu chega chega.
 
 Table: Seti yezvinhu zvekutanga (fungidziro yedu)
 Label: Seti yekutanga
@@ -54,7 +54,7 @@ Label: Seti yekutanga
 
 ### Data sheets nesafety data sheets
 
-Kumbirai mapepa maviri echinhu chega chega. **Technical data sheet** (TDS) inopa **chemical analysis** yacho: mugove wega wega weoxide mupoda, nekuremerwa. Glazecalc inoshanda nemapepa aya, uye unogona kuwedzera chinhu kubva mukuongorora kwemutengesi paperi ye[Materials](/material). **Safety data sheet** (SDS) inotsanangura kubata poda yakasvibiswa. Chengetai SDS yega yega, uye muiverenge musati musanganisa.
+Kumbirai mapepa maviri echinhu chega chega. **Technical data sheet** (TDS) inopa **chemical analysis** yacho: mugove wega wega weoxide mupoda, nekuremerwa. Glazecalc inoshanda nemapepa aya, uye unogona kuwedzera chinhu kubva mukuongorora kwemutengesi paperi ye[Materials](/material). **Safety data sheet** (SDS) inotsanangura kubata poda isina kupiswa. Chengetai SDS yega yega, uye muiverenge musati musanganisa.
 
 Kuongororwa kwakaita sekuyerwa kwepakati, kwete zvivimbiso. Valentine Clays inonyora "MEAN VALUES. THESE DO NOT REPRESENT A SPECIFICATION" papepa rayo redata reflint, uye kuongororwa kwaGlazy kweCuster feldspar kubva mumakore akasiyana kunobva anenge 68.5% kusvika 72.4% silica. Tinokurudzira kunyora **lot number** (kodhi yebhachi) yesack yega yega mumarekodhi enyu, kuti muzive kana shanduko muglaze yamunovimba nayo yakabva kuchinhu.
 
@@ -185,7 +185,7 @@ Label: Mwero weSpecific gravity
 
 | Chinangwa | Digitalfire neGlazy                                                                                                                                              | Potclays (UK)                                     | Poindi yakachengeteka yekutanga                                         |
 | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ----------------------------------------------------------------------- |
-| Kudipa    | {{SG 1.40}} (kudipa kwemasekondi 5) kusvika {{SG 1.50}} (kudipa kwesekondi 1); maglaze akagadzirwa kumba akagadzirwa gel anoita zvakanakisisa pa{{SG 1.43–1.45}} | Akajeka {{SG 1.46–1.48}}; akasvibiswa {{SG 1.61}} | {{SG 1.45}}; dzikisa kusvika {{SG 1.43}} uye gadzira gel kana ichidonha |
+| Kudipa    | {{SG 1.40}} (kudipa kwemasekondi 5) kusvika {{SG 1.50}} (kudipa kwesekondi 1); maglaze akagadzirwa kumba akagadzirwa gel anoita zvakanakisisa pa{{SG 1.43–1.45}} | Akajeka {{SG 1.46–1.48}}; ane ruvara {{SG 1.61}} | {{SG 1.45}}; dzikisa kusvika {{SG 1.43}} uye gadzira gel kana ichidonha |
 | Kupenda   | {{SG 1.25}} (akajeka akatetepa) kusvika {{SG 1.55}} (ruvara rwakasviba)                                                                                          | {{SG 1.71–1.81}}                                  | Tevedzera chigadzirwa; shandisa CMC gum kana brushing medium            |
 | Kuspray   | Hapana nhamba; Hopper, achinyorera Ceramic Arts Network, anoti yakatetepa zvakanyanya, ine deflocculant (chinhu chinoita kuti slurry iite rumwe)                 | {{SG 1.71}}                                       | Hapana nhamba yakavimbika; spray chete mu spray booth                   |
 
@@ -232,7 +232,7 @@ Yerai slurry yose pakupedzisira, kwete mvura paunoidurura, kuti mvura inopera ka
 
 **CMC gum** (carboxymethyl cellulose) inoita kuti slurry ibatike zvakanyanya uye inonoka kuoma, uye inosiya coat yakaoma inobatika pamudziyo. Inokosha zvikuru kune maglaze ekupenda nemaglaze ane frit yakawanda. Muenzaniso weDigitalfire unosanganisa 3.75 g muslurry ye 1000 g, uye inofanira kupinda nemublender. Glaze ine CMC haingaiti gel neEpsom salts, uye nekuti vanhu vadiki vanodya gum, inogona kushanduka mubhakiti ichitanga kunhuwa.
 
-**Bentonite**, dongo rakasviba zvakanyanya, rinobatsira kubata mamwe ma particles akasvinwa. Maglaze ekudipa anowanzotarisira 15 kusvika 25% dongo risina kupiswa rekudaro. Kune recipe isina dongo rakakwana, anenge 1 kusvika 3% bentonite inobatsira; Digitalfire inoti glaze ine dongo rinopfuura 15% haifaniri kuda bentonite inopfuura 1% yeuremu hwegire rakaoma.
+**Bentonite**, dongo rakatsetseka zvikuru, rinobatsira kubata mamwe ma particles akasvinwa. Maglaze ekudipa anowanzotarisira 15 kusvika 25% dongo risina kupiswa rekudaro. Kune recipe isina dongo rakakwana, anenge 1 kusvika 3% bentonite inobatsira; Digitalfire inoti glaze ine dongo rinopfuura 15% haifaniri kuda bentonite inopfuura 1% yeuremu hwegire rakaoma.
 
 ## Test tiles ne line blends {#testing}
 
@@ -250,7 +250,7 @@ Glaze inogona kuoneka zvakasiyana pamamwe madongo kana mune imwe kiln: Clay Art 
 - matile ese mumutoro umwe wekiln
 - chiratidzo pa tile yega yega usati wapisa, nestamp, kukerwa kana underglaze pencil. Matile akapiswa anofanana, uye chiratidzo chakaitwa usati wapisa chinogara kuburikidza nekiln, saka unogona kuziva recipe yega yega tile.
 
-Tinokurudzira matile anomira akatwasuka, nekuti tile yakapfava inovanza kuti glaze inofamba kure sei, nebhendi rakagadzirwa rakasiyana kuratidza kuti glaze inopatsanura sei pamaboka, uye tsoka isina chinhu. Isai yega pamudhishi diki kana chidimbu chebisque, kana pashelufu yakapetwa kiln wash, kuti ibate madonho. Isai **witness cone**, cone diki receramic rinopfeka kana rapedza kupisa, pedyo nematile kuratidza zvaakagamuchira; [nhungamiro yekupisa](/guides/firing) inotsanangura cones. Pa tile yega yega pa ipa kodhi pfupi, uye nyora pedyo nerecipe mumarekodhi enyu. Willers, achinyorera Ceramic Arts Network, anoshandisa nhamba namavara, uye anonyora sisitimu pachayo pamberi pebhuku rekunyora.
+Tinokurudzira matile anomira akatwasuka, nekuti tile yakapfava inovanza kuti glaze inofamba kure sei, nebhendi rakagadzirwa rakasiyana kuratidza kuti glaze inopatsanura sei pamaboka, uye tsoka isina chinhu. Isai yega pamudhishi diki kana chidimbu chebisque, kana pashelufu yakapetwa kiln wash, kuti ibate madonho. Isai **witness cone**, cone diki receramic rinopfeka kana rapedza kupisa, pedyo nematile kuratidza zvaakagamuchira; [Kupisa kiln yakareruka](/guides/firing) inotsanangura cones. Pa tile yega yega pa ipa kodhi pfupi, uye nyora pedyo nerecipe mumarekodhi enyu. Willers, achinyorera Ceramic Arts Network, anoshandisa nhamba namavara, uye anonyora sisitimu pachayo pamberi pebhuku rekunyora.
 
 ### Line blends
 

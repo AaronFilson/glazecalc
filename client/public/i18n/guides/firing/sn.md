@@ -146,11 +146,11 @@ Probe inoverenga mhepo pedyo nedziro, kwete mbiya. Kana kupisa kuchibuda kwakany
 Table: Pack yecone dzitatu
 Label: Pack yecone dzitatu
 
-| Cone   | Nhamba ipi                                | Cone 04 bisque | Cone 6 glaze | Pakatsinhama                   |
-| ------ | ----------------------------------------- | -------------- | ------------ | ------------------------------ |
-| Guide  | Imwe nhamba inotonhora kupfuura chinangwa | 05             | 5            | Mbiya iri pedyo nekukura       |
-| Firing | Chinangwa                                 | 04             | 6            | Kupisa kuri panzvimbo yakanaka |
-| Guard  | Imwe nhamba inopisa kupfuura              | 03             | 7            | Kupisa kwapfuura muganhu       |
+| Cone   | Nhamba ipi                              | Cone 04 bisque | Cone 6 glaze | Pakatsinhama                   |
+| ------ | --------------------------------------- | -------------- | ------------ | ------------------------------ |
+| Guide  | Cone imwe inotonhora kupfuura chinangwa | 05             | 5            | Mbiya iri pedyo nekukura       |
+| Firing | Chinangwa                               | 04             | 6            | Kupisa kuri panzvimbo yakanaka |
+| Guard  | Cone imwe inopisa kupfuura              | 03             | 7            | Kupisa kwapfuura muganhu       |
 
 ### Self-supporting cones kana plaque
 
@@ -183,10 +183,10 @@ Cone diki nebar "dzinopa kurapwa kwakaenzana kwekupisa". Orton inotaura kuti vat
 
 ### Cone ipi inoenda musitter
 
-Masosi haapindani. Dawson, uyo akagadzira sitter, anoti shandisa nhamba imwechete sekone yekupisa pashelefu, uye kwete imwe nhamba inopisa kupfuura kana shelefu cone isina kutsinhama. L&L inoti shandisa imwe nhamba inopisa kupfuura cone dzepashelefu, nekuti sitter iri pedyo nedziro uye elements, inowana kupisa kwakawanda, uye inowanzodzima nekukurumidza. Orton inogadzira mutemo: "Cone yepashelefu ndiyo yekupedzisira kuongorora kupisa, kwete Kiln-Sitter cone kana bar."
+Masosi haapindani. Dawson, uyo akagadzira sitter, anoti shandisa cone imwechete sekone yekupisa pashelefu, uye kwete cone imwe inopisa kupfuura kana shelefu cone isina kutsinhama. L&L inoti shandisa cone imwe inopisa kupfuura cone dzepashelefu, nekuti sitter iri pedyo nedziro uye elements, inowana kupisa kwakawanda, uye inowanzodzima nekukurumidza. Orton inogadzira mutemo: "Cone yepashelefu ndiyo yekupedzisira kuongorora kupisa, kwete Kiln-Sitter cone kana bar."
 
 > [!NOTE]
-> Panzvimbo yekutanga yedu: isai cone diki yenhamba imwechete nechinangwa chenyu musitter, nepack yecone pashelefu. Kana firing cone yeshelefu isina kutsinhama kiln yadzima, muendesere imwe nhamba inopisa kupfuura musitter nguva inotevera, kana isai chikamu chakakora cone pasi perod. Kana yakatsinhama zvakanyanya, itai zvinopesana.
+> Panzvimbo yekutanga yedu: isai cone diki yecone imwechete nechinangwa chenyu musitter, nepack yecone pashelefu. Kana firing cone yeshelefu isina kutsinhama kiln yadzima, muendesere cone imwe inopisa kupfuura musitter nguva inotevera, kana isai chikamu chakakora cone pasi perod. Kana yakatsinhama zvakanyanya, itai zvinopesana.
 
 ### Kuisa uye kutarisa musati mapisa
 
@@ -245,7 +245,7 @@ Cone dzinoverengwa kaviri: kuburikidza nepeephole kiln ichipisa, uye nemaoko kan
 
 ### Panguva yekupisa
 
-**Peephole** igomo diki mudziro rekiln, rakavharwa nepuri inobviswa. Musambotarira mukati pasina kudzivirirwa kwemeso. Orton inoti "Magirazi ewewe anofanira kushandiswa kudzivirira kukuvadza meso. Magirazi ezuva haarurudzirwi." Magirazi ewelding eshade 3, akagadzirwa ye infrared, ndiwo anonyanya kurudzirwa; ita akasviba kana uchioona madoti mushure.
+**Peephole** iburi diki mudziro rekiln, rakavharwa nepuri inobviswa. Musambotarira mukati pasina kudzivirirwa kwemeso. Orton inoti "Magirazi ewelding anofanira kushandiswa kudzivirira kukuvadza meso. Magirazi ezuva haarurudzirwi." Magirazi ewelding eshade 3, akagadzirwa ye infrared, ndiwo anonyanya kurudzirwa; ita akasviba kana uchioona madoti mushure.
 
 - **Guide cone** inotanga kutsinhama kunoreva kuti kuguma kuri pedyo: tarirai zvakanyatsoita kubva pano.
 - Cone yakatanga, inotora maminitsi 15 kusvika 25 kutsinhama (bhuku rewakasvika reOrton rinoti 15 kusvika 22), zvishoma kekutanga, ipapo nekukurumidza pakupfuura hafu, pa 3 o'clock.
@@ -277,8 +277,8 @@ Label: Kugadzirisa kupisa kunotevera
 
 | Cone dzakataura                                | Kiln sitter                                                                                                                             | Controller                                                                                                               |
 | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Yakapiswa zvishoma                             | Cone imwe inopisa musitter, kana chikamu chakakora pasi perod                                                                           | Shandisai cone offset kupisa zvishoma kupfuura, kana wedzerai hold pfupi (maminitsi 20 inokwana {{18 °F; 10 °C}} yepeak) |
-| Yakapiswa zvakanyanya                          | Cone imwe inotonhora, kana chikamu chakapfava pasi perod; kana sitter cone yakadonha kupfuura 90° zvakanyanya, deredzai switch settings | Shandisai cone offset kutonhodza zvishoma, kana pfupisai kana mudzimu hold                                               |
+| Yakapiswa zvishoma                             | Cone imwe inopisa musitter, kana chikamu chakakora pasi perod                                                                           | Shandisai cone offset kupisa zvishoma zvakawedzerwa, kana wedzerai hold pfupi (maminitsi 20 inokwana {{18 °F; 10 °C}} yepeak) |
+| Yakapiswa zvakanyanya                          | Cone imwe inotonhora, kana chikamu chakapfava pasi perod; kana sitter cone yakadonha kupfuura 90° zvakanyanya, deredzai switch settings | Shandisai cone offset kutonhodza zvishoma, kana pfupisai kana bvisai hold                                                     |
 | Pamusoro nepasi zvinosiyana kupfuura cone imwe | Shandura switch pattern (ona Manual kilns in detail)                                                                                    | Isai mutoro wakatonhora zvishoma; tevererai bhuku renyu                                                                  |
 
 **Cone offset** ndiyo chigadziriso cecontroller chinofambisa tembiricha yayo yecone kumusoro kana pasi kuti ienzane nezvinoratidzwa nemawitness cone enyu. Chengetai pack yega yega yakapiswa uye nyorai kuti cone yega yega yakatsinhama sei (ona Mushure mekupisa, pasi apa).
@@ -360,7 +360,7 @@ Label: Chati yeSK
 | SK 19   |         {{2768 °F; 1520 °C}} |
 | SK 20   |         {{2786 °F; 1530 °C}} |
 
-Nhamba dzose ndedzenhoroondo (JIS): tembiricha yakatarwa nestandard yecone, sezvakadhindwa mutafura yaYuko Trading. Tafura haidhindi mwero wekupisa. Standard inopa tembiricha dzereferensi. Pamwero wenharembozha weinenge 100 °C/h, institute yemunharaunda yeKyoto yakayera Kyoto cones dzayo dzichitsinhama 47–79 °C pasi pe nhamba yeJIS yenhamba imwechete; hatina kuwana nhamba dzakadaro dzeSK cones dzeJIS. Isai witness cone muenzanise.
+Nhamba dzose ndedzenhoroondo (JIS): tembiricha yakatarwa nestandard yecone, sezvakadhindwa mutafura yaYuko Trading. Tafura haidhindi mwero wekupisa. Standard inopa tembiricha dzereferensi. Pamwero wekupisa weinenge 100 °C/h, institute yemunharaunda yeKyoto yakayera Kyoto cones dzayo dzichitsinhama 47–79 °C pasi pe nhamba yeJIS yenhamba imwechete; hatina kuwana nhamba dzakadaro dzeSK cones dzeJIS. Isai witness cone muenzanise.
 
 ### Kyoto cones
 
@@ -541,7 +541,7 @@ Label: Nzira yeL&L
 
 | Nhanho                                           | Zvaunoita                                                                                                                                                                                                                                                   |
 | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Gadzirira                                        | Sitter cone imwe nhamba inopisa kupfuura shelefu cones (zano reL&L; ona The kiln sitter). Vhara chivharo "zvinenge 4 kana 5 inches" (10–13 cm) uye bvisa mapuri ese e peephole. Isai timer yakakwira zvikuru kekutanga, uye nyorai nguva yekupisa yakatora. |
+| Gadzirira                                        | Cone yesitter iri cone imwe inopisa kupfuura shelefu cones (zano reL&L; ona Kiln sitter). Vhara chivharo "zvinenge 4 kana 5 inches" (10–13 cm) uye bvisa mapuri ese e peephole. Isai timer yakakwira zvikuru kekutanga, uye nyorai nguva yekupisa yakatora. |
 | Low                                              | Ma switch ese paLow (1): maawa 3 kana dongo riri yakaoma, maawa 8 kusvika 20 kana kupfuura kana richiita rakanyorova                                                                                                                                        |
 | Medium                                           | Vhara chivharo. Ma switch maviri ekumusoro kuenda ku5, switch yepasi kuenda ku6.                                                                                                                                                                            |
 | Red heat yekutanga                               | Kana wawona chero chiedza chitsvuku, vhara mapeephole maviri epasi. Siya rekumusoro rakavhurwa kwepupi yose yekupisa.                                                                                                                                       |
@@ -562,7 +562,7 @@ Label: Mapeteni eBracker's
 | Timer   | Mangwanani, dzoserai kuenda ku30–60 maminitsi kupfuura nguva yekupisa yakatarwa                          | 30–60 maminitsi kupfuura nguva yekupisa yakatarwa                       |
 | Low     | Ma switch ese paLow, maawa 3–4; mapuri akabviswa, chivharo chakavhurwa                                   | Ma switch ese paLow, maawa 3–4; mapuri akabviswa, chivharo chakavhurwa  |
 | Medium  | Mapuri akaiswa, chivharo chakavhara; ma switch ese paMedium, maawa 3–4                                   | Mapuri akaiswa, chivharo chakavhara; ma switch ese paMedium, maawa 3–4  |
-| High    | Zvinenge maawa 2–3, kusvikira sitter yabuda                                                              | Zvinenge maawa 3; maminitsi 15–30 kupfuura pa cone imwe nhamba yakapisa |
+| High    | Zvinenge maawa 2–3, kusvikira sitter yabuda                                                              | Zvinenge maawa 3; maminitsi 15–30 kupfuura pa cone imwe inopisa |
 
 Bracker's haitauri shelefu cone ipi sitter yebisque inoenderana nayo, saka ongororai nepack yenyu yacone. Ne downdraft vent, nhanho dzakafanana, asi vent inoshanda mukupisa uye kutonhora, uye chivharo chinoramba chakavhara. Bracker's inokurudzirawo kupinza: kwidzai switch imwe nemwe panguva imwe, anenge maminitsi 30 kubva kune imwe.
 
@@ -574,12 +574,12 @@ Label: Nguva yekuvhara
 | Sosi      | Zano                                                                                                                                                                                 |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Orton     | Vhara chivharo uye isa mapuri emapeephole paredhi rakadzikira, pakati pe {{1100 °F; 593 °C}}; rega peephole yekumusoro yakavhurwa nguva refu kana zvikanganiso zvecarbon zvikaonekwa |
-| L&L       | Vhara chivharo mushure mehatua yeLow; isa mapuri epasi pe red heat yekutanga; kana pasina vent, rega yekumusoro yakavhurwa kupisa kwose                                              |
+| L&L       | Vhara chivharo mushure menhanho yeLow; isa mapuri epasi pe red heat yekutanga; kana pasina vent, rega yekumusoro yakavhurwa kupisa kwose                                              |
 | Bracker's | Vhara chivharo uye isa mapuri emapeephole kana switch dzakaenda kuMedium                                                                                                             |
 | Dawson    | Rega peephole yekumusoro yakavhurwa kupisa kwose (pakiln huru, iyo yepasi zvakare)                                                                                                   |
 
 > [!NOTE]
-> Panzvimbo yekutanga yedu: vhara chivharo kana kioo rakabatwa pagap risingachanyoriki, uye pa dull red isai mapuri peephole yega yega kunze kwe yekumusoro, iyo inogara yakavhurwa kupisa kwose.
+> Panzvimbo yekutanga yedu: vhara chivharo kana girazi rakabatwa pagap risingachanyoriki, uye pa dull red isai mapuri peephole yega yega kunze kwe yekumusoro, iyo inogara yakavhurwa kupisa kwose.
 
 ### Kuenzanisa kumusoro nepasi
 
@@ -596,15 +596,15 @@ Label: Panzvimbo yekutanga yemanual kiln
 | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | Preheat                                  | Switch yepasi Low usiku hwose kana mbiya inogona kunge yakanyorova, kana ma switch ese Low maawa 2–3 kana yakaoma zvakanaka; chivharo chakavhurwa, mapuri akabviswa | Hapana                                                   |
 | Low                                      | Maawa 2–3                                                                                                                                                           | Zvinenge maawa 2; chivharo chakavhurwa, mapuri akabviswa |
-| Medium (zvinenge 5–6 paninfinite switch) | Maawa 2–3; vhara chivharo kana kioo rinoramba rakachena                                                                                                             | Maawa 2–3, chivharo chakavharwa                          |
+| Medium (zvinenge 5–6 paninfinite switch) | Maawa 2–3; vhara chivharo kana girazi rinoramba rakachena                                                                                                             | Maawa 2–3, chivharo chakavharwa                          |
 | High                                     | Kusvikira sitter yabuda; isai mapuri ese kunze kwe peephole yekumusoro pa dull red                                                                                  | Kusvikira sitter yabuda                                  |
 | Nguva yose inotarirwa                    | Maawa 8–12                                                                                                                                                          | Maawa 8–12                                               |
 
-Kana sitter yabuda shelefu cones dzisati dzatsinhama, muendesere cone imwe nhamba inopisa kupfuura musitter nguva inotevera, sezvinokurudzira L&L.
+Kana sitter yabuda shelefu cones dzisati dzatsinhama, muendesere cone imwe inopisa kupfuura musitter nguva inotevera, sezvinokurudzira L&L.
 
 ### Kushandisa pyrometer
 
-**Pyrometer** ngarava yekuyera tembiricha inoverengwa kubva **thermocouple**, probe yekupisa iri kudzika padziro rekiln. Inoratidza kuti kiln inokwira nekukurumidza sei, saka unogona kusarudza kholamu yakakodzera yechati yecone. Asi inoverenga pedyo nedziro, kwete pembiya, uye inoshandukashandukwa. L&L inocherechedza kuti thermocouple yerudzi K inogona kusiyana zvakanyanya kupfuura {{25 °F; 14 °C}} mushure mekupisa kwakawanda kwecone 6, "musiyano wakakura kupfuura cone imwe yakazara", apo self-supporting cone inoshanduka zvisingapfuure {{4 °F; 2 °C}}. Orton inoti pyrometer dzinofanira kugadziriswazve nenguva dzimwe, uye cone ndiyo nzira yekuzvitarisa.
+**Pyrometer** chishandiso chekuyera tembiricha inoverengwa kubva **thermocouple**, probe yekupisa iri kudzika padziro rekiln. Inoratidza kuti kiln inokwira nekukurumidza sei, saka unogona kusarudza kholamu yakakodzera yechati yecone. Asi inoverenga pedyo nedziro, kwete pembiya, uye inoshandukashandukwa. L&L inocherechedza kuti thermocouple yerudzi K inogona kusiyana zvakanyanya kupfuura {{25 °F; 14 °C}} mushure mekupisa kwakawanda kwecone 6, "musiyano wakakura kupfuura cone imwe yakazara", apo self-supporting cone inoshanduka zvisingapfuure {{4 °F; 2 °C}}. Orton inoti pyrometer dzinofanira kugadziriswazve nenguva dzimwe, uye cone ndiyo nzira yekuzvitarisa.
 
 ## Mhute, kutarisa uye kuchengeteka {#venting}
 
@@ -619,7 +619,7 @@ Kuti muvente kamuri, uye mararamu ecarbon monoxide, ona [Kusanganisa zvakachenge
 - Tarirai kuburikidza nepeephole nemagirazi eshade 3 ane IR; magirazi ezuva haana kukwana. Skutt inokurudzira kumisa mapuri nekuwisa kuti arege kubuda.
 - Garai pedyo muongorore kiln ichipisa, zvikuru pedyo nenguva yekupera yakarongwa; sitter haisi fail-safe. Pisai chete paine mukuru anenge ari mumba nekumuka kupisa kwose.
 - Musambopisa pamusoro kana pedyo nechinhu chinopisa, semuchenjere wehuni kana kapeti.
-- Chengetai makomo mabhuku ekushandisa. Nhamba dzakabudiswa dzakasiyana kubva ku12 in (30 cm) kusvika ku3 ft (91 cm); kana bhuku risina kutaura, 18 in (46 cm) kubva kumadziro uye 3 ft (91 cm) kubva kuchinhu chinopisa ndiyo nzira yakachengeteka.
+- Chengetai nzvimbo dzakachengeteka dziri mumabhuku ekushandisa. Nhamba dzakabudiswa dzakasiyana kubva ku12 in (30 cm) kusvika ku3 ft (91 cm); kana bhuku risina kutaura, 18 in (46 cm) kubva kumadziro uye 3 ft (91 cm) kubva kuchinhu chinopisa ndiyo nzira yakachengeteka.
 - Chengetai nzvimbo yakatenderedza weight yesitter yakachena kuti igone kudonha.
 - Kupisa kwapera, dzimai ma switch ese uye dzimai breaker zvakare.
 
@@ -655,7 +655,7 @@ Nyorai kupisa kwega kwega: zuva, kiln, mutoro, chirongwa kana nguva dzeswitch, k
 ### Kuchengetedza kiln sitter
 
 - Chenesai cone supports "mushure mekupisa kwega kwega nebrush diki resimbi". Kana wash kana cone yakanyungudika zvisingabude, dzembedzai kana dzitsivei; Dawson inokurudzira kuchengeta mapeya maviri.
-- "MUSASHANDISA MAPIRIKITI ESIPI PAKIVI KANA PAKIVI PEKILN-SITTER."
+- "MUSASHANDISA MAFUTA (LUBRICANTS) EPRUDZI RUPII ZVARWO PAKILN-SITTER."
 - Tarisai pivot mwedzi 6–12 ega ega, uye tsiva rod yakakonda kana yakashaya.
 - Tarisai kugadziriswa nefiring gauge mapupuriro 30 ega ega.
 
@@ -663,7 +663,7 @@ Nyorai kupisa kwega kwega: zuva, kiln, mutoro, chirongwa kana nguva dzeswitch, k
 
 ### Shelefu nekiln wash
 
-Kiln wash inodzivirira mashelefu kubva kuglaze inodonha uye inobvumira mbiya dzakapiswa kubviswa. Isai pamusoro peshelefu imwe neimwe nepasi pekiln chete, "zvinenge hukobvu hwemakadhi epositi". Best practice yeL&L ndeyekuisa makoti matatu akaonda, anopiswa pakati pekoti kana zvichibvira. Vapfuri vazhinji vanoisawo mbiya dzine glaze inoyerera pa**cookie**, disc yebisque inobata madonho. Iri ndiro zvaripo kazhinji, kunyangwe tisina kuwana zano remugadziri wekiln pazvo.
+Kiln wash inodzivirira mashelefu kubva kuglaze inodonha uye inobvumira mbiya dzakapiswa kubviswa. Isai pamusoro peshelefu imwe neimwe nepasi pekiln chete, "zvinenge hukobvu hwekadhi rekuposita (postcard)". Best practice yeL&L ndeyekuisa makoti matatu akaonda, anopiswa pakati pekoti kana zvichibvira. Vapfuri vazhinji vanoisawo mbiya dzine glaze inoyerera pa**cookie**, disc yebisque inobata madonho. Iri ndiro zvaripo kazhinji, kunyangwe tisina kuwana zano remugadziri wekiln pazvo.
 
 ### Elements
 

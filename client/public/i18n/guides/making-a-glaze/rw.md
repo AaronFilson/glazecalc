@@ -9,7 +9,7 @@ Gukora ikoti bisaba gupima **ibikoresho fatizo** (amabuye y’ubutaka yasekuwe, 
 
 ### Ibyo ukeneye
 
-- **Scale** isoma kugeza kuri 0.01 g ku bizamini n’ibikoresho bibyara amabara (colorants), n’indi nini ku ndobo za kilogarama.
+- **Scale** isoma kugeza kuri 0,01 g ku bizamini n’ibikoresho bibyara amabara (colorants), n’indi nini ku ndobo za kilogarama.
 - **Ibikoresho bifite imipfundikizo**: bito ku bikoresho byumye, n’indobo ku ikoti. Derek Au abika amakoti y’ibizamini mu bikoresho bya supu bifite imipfundikizo.
 - **Ikiyiko gisukuye kuri buri kintu**, kugira ngo ifu imwe itajya mu yindi na rimwe.
 - **Igikoresho cyo kuvanga**: umugozi wa drill ufite ikiyiko cyo kuvanga, cyangwa ku bizamini bito blender ibitswe ku ikoti gusa. Whisk irakwiye niba nta kindi ufite.
@@ -32,7 +32,7 @@ Ababumbyi bagura kubacuruzi b’ibikoresho by’ububumbyi, bagurisha ibumba, ibi
 
 ### Ingano yo kugura
 
-Isakoro isanzwe ni **50 lb (22.7 kg)** muri Amerika na **25 kg (55 lb)** ahandi, ku buryo ibyo bibiri bingana hafi. Abacuruzi benshi bagurisha kandi amapaki ya 1, 2.5 cyangwa 5 kg (hafi 2.2, 5.5 cyangwa 11 lb) yo gupima. Glazy, ububiko bwa resiperi bufunguye, bugira inama yo kugura ibikoresho ukoresha buri gihe (feldspar, silica, kaolin, whiting, na frit ya mid fire) mu masakoro yuzuye, akunze kuba 20 kugeza kuri 30% bihendutse make. Gura **colorants**, okisidi z’ibyuma n’stains bibyara ibara ry’ikoti, mu mubare muto: nyinshi zikoreshwa ziri munsi ya 5%. Urutonde rw’icyitegererezo cyo guhaha rwa Glazy rwageze hafi ku $515 kuri mid fire na $397 kuri high fire, ku biciro bya Amerika.
+Isakoro isanzwe ni **50 lb (22,7 kg)** muri Amerika na **25 kg (55 lb)** ahandi, ku buryo ibyo bibiri bingana hafi. Abacuruzi benshi bagurisha kandi amapaki ya 1, 2,5 cyangwa 5 kg (hafi 2,2, 5,5 cyangwa 11 lb) yo gupima. Glazy, ububiko bwa resiperi bufunguye, bugira inama yo kugura ibikoresho ukoresha buri gihe (feldspar, silica, kaolin, whiting, na frit ya mid fire) mu masakoro yuzuye, akunze kuba 20 kugeza kuri 30% bihendutse make. Gura **colorants**, okisidi z’ibyuma n’stains bibyara ibara ry’ikoti, mu mubare muto: nyinshi zikoreshwa ziri munsi ya 5%. Urutonde rw’icyitegererezo cyo guhaha rwa Glazy rwageze hafi ku $515 kuri mid fire na $397 kuri high fire, ku biciro bya Amerika.
 
 ### Ibikoresho by’ibanze
 
@@ -56,7 +56,7 @@ Label: Ibikoresho by’ibanze
 
 Saba inyandiko ebyiri kuri buri kintu. **technical data sheet** (TDS) itanga **chemical analysis** yacyo: umugabane wa buri okisidi mu ifu, ku biro. Glazecalc ikorera kuri ibyo, kandi ushobora kongeramo ikintu gikuwe mu isesengura ry’umucuruzi kuri [Page ya Materials](/material). **safety data sheet** (SDS) ivuga uko ifu yumye igomba gukoreshwa mu mutekano. Bika buri SDS, kandi uyisome mbere yo kuvanga.
 
-**Analyses** ni impuzandengo, si isezerano. Valentine Clays yandika ku mpapuro yayo ya flint ngo “IMPURUZANDENGO. NTIBIGARAGAZA IBISOBANURO BY’IBIPIMO” (MEAN VALUES. THESE DO NOT REPRESENT A SPECIFICATION), kandi isesengura rya Glazy rya Custer feldspar yo mu myaka itandukanye rigaragaza silica kuva hafi kuri 68.5% kugeza kuri 72.4%. Turagira inama yo kwandika **lot number** (kodi y’ikiciro) ya buri sakoro mu nyandiko zawe, kugira ngo umenye niba impinduka mu ikoti wizeraga yaturutse ku kintu cyavuyemo ikoti.
+**Analyses** ni impuzandengo, si isezerano. Valentine Clays yandika ku mpapuro yayo ya flint ngo “IMPURUZANDENGO. NTIBIGARAGAZA IBISOBANURO BY’IBIPIMO” (MEAN VALUES. THESE DO NOT REPRESENT A SPECIFICATION), kandi isesengura rya Glazy rya Custer feldspar yo mu myaka itandukanye rigaragaza silica kuva hafi kuri 68,5% kugeza kuri 72,4%. Turagira inama yo kwandika **lot number** (kodi y’ikiciro) ya buri sakoro mu nyandiko zawe, kugira ngo umenye niba impinduka mu ikoti wizeraga yaturutse ku kintu cyavuyemo ikoti.
 
 HSE y’Ubwongereza iraburira ko crystalline silica “ishobora gushyirwaho ikirango kitari cyo nka ‘amorphous silica’”. Kandi SDS ivuga ku ifu, si ku gikoresho: ntivuga na gato niba ikoti ryatwitswe ritekanye ku biribwa. Ni leach test ya laboratwari y’igikoresho cyatwitswe gusa ishobora kubigaragaza.
 
@@ -106,9 +106,9 @@ Resiperi itanga buri kintu nk’ijanisha ry’uburemere bwumye. Ibikoresho by’
 
 ### Hitamo scale ijyanye n’ingano yawe nto
 
-**Resolution** ya scale, ni intambwe yayo nto igaragara, ishyiraho umupaka w’ingano nto ushobora gupima neza. Mu kizamini cya 100 g, colorant kuri 0.5% ni 0.5 g. Scale isoma kugeza kuri 0.1 g ishobora kwibeshya kuri 0.05 g, hafi 10% yayo; ku 0.15 g, ikosa rihwanye hafi na kimwe cya gatatu. Ni imibare yacu, ariko yerekana impamvu colorants zikeneye scale isobanutse kurushaho.
+**Resolution** ya scale, ni intambwe yayo nto igaragara, ishyiraho umupaka w’ingano nto ushobora gupima neza. Mu kizamini cya 100 g, colorant kuri 0,5% ni 0,5 g. Scale isoma kugeza kuri 0,1 g ishobora kwibeshya kuri 0,05 g, hafi 10% yayo; ku 0,15 g, ikosa rihwanye hafi na kimwe cya gatatu. Ni imibare yacu, ariko yerekana impamvu colorants zikeneye scale isobanutse kurushaho.
 
-Inama ziratandukanye ku bijyanye n’uburyo scale igomba kuba isobanutse. Derek Au yasanze scale ya digitale ya 200 g ihendutse ihora ibeshya. Asaba scale ya 200 g isoma kugeza kuri 0.01 g niba ugura imwe gusa, kandi ashima triple-beam balance nziza nk’“ifite ukwizerwa kurusha scale ya digitale ihendutse”. Icyemezo gitekanye, mu buryo bwacu, ni 0.01 g ku bizamini (50 kugeza kuri 200 g) n’ibikoresho bibyara amabara, na bench scale isoma kugeza kuri 0.1 g cyangwa 1 g ku bice bya 1 kg (hafi 2 lb) cyangwa birenze. Zipimishe byombi kenshi ukoresheje uburemere bwo kugenzura (calibration weight).
+Inama ziratandukanye ku bijyanye n’uburyo scale igomba kuba isobanutse. Derek Au yasanze scale ya digitale ya 200 g ihendutse ihora ibeshya. Asaba scale ya 200 g isoma kugeza kuri 0,01 g niba ugura imwe gusa, kandi ashima triple-beam balance nziza nk’“ifite ukwizerwa kurusha scale ya digitale ihendutse”. Icyemezo gitekanye, mu buryo bwacu, ni 0,01 g ku bizamini (50 kugeza kuri 200 g) n’ibikoresho bibyara amabara, na bench scale isoma kugeza kuri 0,1 g cyangwa 1 g ku bice bya 1 kg (hafi 2 lb) cyangwa birenze. Zipimishe byombi kenshi ukoresheje uburemere bwo kugenzura (calibration weight).
 
 ### Pima mu rutonde, kandi ukanzeho buri kintu
 
@@ -123,7 +123,7 @@ Derek Au apima mu gikombe kimwe mu bifungo bitandukanye, kugira ngo ikosa rikurw
 
 ### Amazi angana gute
 
-Amasoko ntahuriza ku kintu kimwe. Derek Au atangira ikoti rikomeye, ku 50 mL z’amazi kuri 100 g y’ifu, hanyuma akongeramo nyuma. Potterycrafts itanga 65 mL kuri 100 g ku ikoti rimwe ry’ifu. UT Austin ikoresha uburemere bungana bw’amazi n’ifu, kandi igihe Digitalfire yashyiraga 20 kg z’ifu muri 20 kg z’amazi, yapimye specific gravity ya 1.46.
+Amasoko ntahuriza ku kintu kimwe. Derek Au atangira ikoti rikomeye, ku 50 mL z’amazi kuri 100 g y’ifu, hanyuma akongeramo nyuma. Potterycrafts itanga 65 mL kuri 100 g ku ikoti rimwe ry’ifu. UT Austin ikoresha uburemere bungana bw’amazi n’ifu, kandi igihe Digitalfire yashyiraga 20 kg z’ifu muri 20 kg z’amazi, yapimye specific gravity ya 1,46.
 
 Amazi yihuta kongerwa ariko akabura buhoro gukurwamo, ni yo mpamvu utangira hasi. Icyo dutekereza: tangira **hafi ya 70 kugeza 80 mL kuri 100 g** (700 kugeza 800 mL kuri kilogarama, cyangwa hafi US fl oz 11 kugeza 12 kuri pound). **Slake**, uvange kandi useke muri ubwo bunini, hanyuma wongereho amazi buhoro buhoro kugeza specific gravity ikwiye. 1 mL y’amazi ipima 1 g, ni yo mpamvu ushobora kuyipima. Niba wabikabije, reka ikoti ryicare, hanyuma ukuremo amazi asobanutse hejuru ukoresheje isiponji cyangwa uyasuke.
 
@@ -150,7 +150,7 @@ Amazi nayo aratandukana, kandi Digitalfire ivuga ko ahindura uko slurry yitwara.
 
 ### Gusekura
 
-**Sieve** ni urushundura rw’insinga (mesh) mu ruhererekane. Gusunika ikoti rinyuze muri yo ukoresheje brosi bimena ibinini bisigara nyuma yo kuvanga kandi bifata udutu twatwika tukaba specks. Umubare wa **mesh** urushaho kuba munini, urushundura rurushaho kuba ruto: 80 mesh ifite imyobo ya hafi 0.18 mm, na 100 mesh hafi 0.15 mm.
+**Sieve** ni urushundura rw’insinga (mesh) mu ruhererekane. Gusunika ikoti rinyuze muri yo ukoresheje brosi bimena ibinini bisigara nyuma yo kuvanga kandi bifata udutu twatwika tukaba specks. Umubare wa **mesh** urushaho kuba munini, urushundura rurushaho kuba ruto: 80 mesh ifite imyobo ya hafi 0,18 mm, na 100 mesh hafi 0,15 mm.
 
 Amasoko atanga mesh zitandukanye. Zakin asekura inshuro ebyiri anyuze muri 50 cyangwa 80 mesh. Derek Au akoresha 120 mesh ku makoti menshi, cyane cyane ayafite cobalt cyangwa iron: gusekura inshuro eshatu muri 80 mesh byasize iron specks mu celadon imwe, naho gusekura rimwe muri 120 mesh byarayikemuye. Agumana 60 kugeza 80 mesh ku makoti y’ivu n’andi afite ibikoresho binini. Potterycrafts, mu Bwongereza, igira inama ya 60 kugeza 80 mesh. Icyo gitekerezwa nk’ibisanzwe gitekanye:
 
@@ -165,16 +165,16 @@ Label: Mesh ya sieve
 
 ## Specific gravity {#specific-gravity}
 
-**Specific gravity** (SG) ikubwira ingano y’ifu iri muri slurry yawe. Ni uburemere bw’ingano y’ikoti bugabanyijwe n’uburemere bw’ingano imwe y’amazi. Amazi ni 1.00, kandi ikoti rifite {{SG 1.45}} ripima 145 g kuri 100 mL. Kuvanga ukurikije SG yapimwe ni cyo gitanga ubunini bumwe, n’ikoti rimwe, buri gihe. Nta bice bifite, ni yo mpamvu ari kimwe mu magarama cyangwa mu ounces.
+**Specific gravity** (SG) ikubwira ingano y’ifu iri muri slurry yawe. Ni uburemere bw’ingano y’ikoti bugabanyijwe n’uburemere bw’ingano imwe y’amazi. Amazi ni 1,00, kandi ikoti rifite {{SG 1.45}} ripima 145 g kuri 100 mL. Kuvanga ukurikije SG yapimwe ni cyo gitanga ubunini bumwe, n’ikoti rimwe, buri gihe. Nta bice bifite, ni yo mpamvu ari kimwe mu magarama cyangwa mu ounces.
 
 ### Upime ukoresheje garama 100 mL
 
 1. Vanga ikoti ku buryo nta kintu cyicaye hasi.
 2. Shyira **graduated cylinder** ya 100 mL (umuyoboro muremure upimirwaho ufite imirongo) cyangwa syringe ya 100 mL ku scale, maze uyikoreho tare.
 3. Uyuzuzemo ikoti kugeza kuri 100 mL neza, usome umurongo uri ku rwego rw’amaso.
-4. Yipime maze ugabanye amagarama kuri 100: 145 g ni SG 1.45.
+4. Yipime maze ugabanye amagarama kuri 100: 145 g ni SG 1,45.
 
-Digitalfire kandi ishyiraho ikimenyetso ku gikombe ku rwego rw’amazi ya 500 g, ikuzuza ikoti kugeza kuri icyo kimenyetso, kandi igabanya uburemere na 500; igipimo kinini kandi cyuzuye kiba cyizewe kurushaho. **Hydrometer** (igikoresho kireremba usoma aho kiri mu ikoti) ni cyo cyihuta ariko gishobora kwibeshya gusoma ku makoti akomeye cyangwa agelled. Hydrometer zo mu Bwongereza, nka iza Potclays, zisoma mu degrees Baumé (°Bé). Dukurikije imibare yacu, SG = 145 ÷ (145 − °Bé), ni ukuvuga 46 °Bé ni hafi 1.46. Ibitabo bya kera byo mu Bwongereza bitanga **pint weight**, ounces zo muri pint imwe y’ikoti: uyigabanye na 20, ku buryo 29 oz ari hafi SG 1.45 (na yo ni imibare yacu).
+Digitalfire kandi ishyiraho ikimenyetso ku gikombe ku rwego rw’amazi ya 500 g, ikuzuza ikoti kugeza kuri icyo kimenyetso, kandi igabanya uburemere na 500; igipimo kinini kandi cyuzuye kiba cyizewe kurushaho. **Hydrometer** (igikoresho kireremba usoma aho kiri mu ikoti) ni cyo cyihuta ariko gishobora kwibeshya gusoma ku makoti akomeye cyangwa agelled. Hydrometer zo mu Bwongereza, nka iza Potclays, zisoma mu degrees Baumé (°Bé). Dukurikije imibare yacu, SG = 145 ÷ (145 − °Bé), ni ukuvuga 46 °Bé ni hafi 1,46. Ibitabo bya kera byo mu Bwongereza bitanga **pint weight**, ounces zo muri pint imwe y’ikoti: uyigabanye na 20, ku buryo 29 oz ari hafi SG 1,45 (na yo ni imibare yacu).
 
 ### Icyo wakwifuza
 
@@ -193,7 +193,7 @@ Kugenzura ikoti ryo kwibiza ku jisho, AMACO yibiza isegonda 5 kandi ireba ikoti 
 
 ### Amazi ku ntego ya SG: icyo dutekereza
 
-Ameza ari hasi ni imibare yacu, si iy’isoko. Afata ko utuntu tw’ifu dufite density ya 2.6 g kuri cm³, ni icyo dufata nk’igitekerezo, si ibyapimwe. Ibumba, ibikoresho bishonga n’gelling byose bihindura ikoti nyakuri, ni yo mpamvu uyikoreshe mu gutangira, hanyuma upime. Nk’igenzura, ihanura {{SG 1.44}} ku buremere bungana bw’ifu n’amazi, hafi ya {{SG 1.46}} Digitalfire yapimye. Inerekana kandi ko 70 kugeza 80 mL kuri 100 g zikujyana hejuru ya {{SG 1.50}}, zikaba zikomeye kurusha uko ukeneye.
+Ameza ari hasi ni imibare yacu, si iy’isoko. Afata ko utuntu tw’ifu dufite density ya 2,6 g kuri cm³, ni icyo dufata nk’igitekerezo, si ibyapimwe. Ibumba, ibikoresho bishonga n’gelling byose bihindura ikoti nyakuri, ni yo mpamvu uyikoreshe mu gutangira, hanyuma upime. Nk’igenzura, ihanura {{SG 1.44}} ku buremere bungana bw’ifu n’amazi, hafi ya {{SG 1.46}} Digitalfire yapimye. Inerekana kandi ko 70 kugeza 80 mL kuri 100 g zikujyana hejuru ya {{SG 1.50}}, zikaba zikomeye kurusha uko ukeneye.
 
 Table: Amazi ku ntego ya specific gravity (icyo dutekereza)
 Label: Amazi ku ntego ya specific gravity
@@ -207,7 +207,7 @@ Label: Amazi ku ntego ya specific gravity
 
 ### Shakisha dry SG y’ikoti ryawe igihe uvanga
 
-2.6 yavuzwe hejuru ni igereranya. Igipimo cy’ikoti ryawe, density y’ifu yaryo yumye, gishobora kubarwa hakoreshejwe imibare itatu ushobora gufata igihe uvanga. Ufashijwe nayo, ushobora kubara uhereye kuri SG ingano y’ifu iri mu ndobo iyo ari yo yose y’icyo kikoti nyuma, n’amazi ya batch ikurikira. Ni imibare yacu, si iy’isoko:
+2,6 yavuzwe hejuru ni igereranya. Igipimo cy’ikoti ryawe, density y’ifu yaryo yumye, gishobora kubarwa hakoreshejwe imibare itatu ushobora gufata igihe uvanga. Ufashijwe nayo, ushobora kubara uhereye kuri SG ingano y’ifu iri mu ndobo iyo ari yo yose y’icyo kikoti nyuma, n’amazi ya batch ikurikira. Ni imibare yacu, si iy’isoko:
 
 1. Andika uburemere bw’ifu yumye iri muri batch: igiteranyo cya resiperi.
 2. Pima indobo idafite ikintu mbere yo gutangira, cyangwa wandike uburemere bwayo kuri yo.
@@ -222,15 +222,15 @@ Hanyuma:
 - **Ingano y’ifu** = ingano ya slurry − amazi (1 g y’amazi ni 1 mL).
 - **Dry SG** = uburemere bw’ifu ÷ ingano y’ifu.
 
-Urugero: 1000 g y’ifu itanga 1980 g ya slurry ku {{SG 1.45}}. Amazi ni 980 g, slurry ni 1980 ÷ 1.45 = hafi 1366 mL, ifu ifata 1366 − 980 = 386 mL, naho dry SG ni 1000 ÷ 386 = hafi 2.59.
+Urugero: 1000 g y’ifu itanga 1980 g ya slurry ku {{SG 1.45}}. Amazi ni 980 g, slurry ni 1980 ÷ 1,45 = hafi 1366 mL, ifu ifata 1366 − 980 = 386 mL, naho dry SG ni 1000 ÷ 386 = hafi 2,59.
 
-Pima slurry yose ku musozo, aho kuba amazi igihe uyasuka, kugira ngo amazi ahumira cyangwa asohoka atabarwa. Hano amakosa mato arakura: gipimo cya SG gitandukanye na 0.01 gihindura igisubizo hafi 2 kugeza 4%, byinshi ku ikoti ryoroheje. Koresha batch ya 1 kg cyangwa irenzeho, scale yizewe, na uburyo bwa cup ya 500 g twavuze hejuru kuri SG. Ibikoresho byinshi bisanzwe biri hagati ya hafi 2.5 na 2.9, ni yo mpamvu igipimo kiri kure cyane y’ibyo, mu ikoti ritarimo zircon nyinshi cyangwa isasu, birashoboka ko ari ikosa ryo gupima. Andika icyo gipimo kuri resiperi.
+Pima slurry yose ku musozo, aho kuba amazi igihe uyasuka, kugira ngo amazi ahumira cyangwa asohoka atabarwa. Hano amakosa mato arakura: gipimo cya SG gitandukanye na 0,01 gihindura igisubizo hafi 2 kugeza 4%, byinshi ku ikoti ryoroheje. Koresha batch ya 1 kg cyangwa irenzeho, scale yizewe, na uburyo bwa cup ya 500 g twavuze hejuru kuri SG. Ibikoresho byinshi bisanzwe biri hagati ya hafi 2,5 na 2,9, ni yo mpamvu igipimo kiri kure cyane y’ibyo, mu ikoti ritarimo zircon nyinshi cyangwa isasu, birashoboka ko ari ikosa ryo gupima. Andika icyo gipimo kuri resiperi.
 
 ### Epsom salts, CMC gum na bentonite
 
-**Epsom salts** bituma ikoti rigira gel gato iyo rihagaze kandi rikongera rigatemba iyo rivanzwe. Ibi byitwa **flocculating** ikoti, kandi ikoti ryitwara gutyo ni **thixotropic**: rigenda neza kurushaho, ritonyanga bike kandi ryicara bike. Digitalfire igira inama yo gutangira ku hafi 2 g kuri gallon igihe SG imaze kuba ikwiye (hafi 0.5 g kuri litiro, ni ihindura ryacu) kandi ugahindura ingano buri gihe uvanga, kuko nta resiperi ikwiye gushyiraho igipimo gihamye. Turagira inama yo kubishongesha mu mazi make ashyushye mbere. Mu rugero rwa Digitalfire, ikoti rifite {{SG 1.45}} ryatonyanga, ni ko amazi yarimanuye kuri {{SG 1.43}} na Epsom salts rikigira gel ryongera rigafatana neza, rigenda ringanya. Igenzura ryihuse: vanga, uhagarike kandi urebe. Ikoti rya gel rigenda igihe cy’amasegonda 2 cyangwa 3, hanyuma rihagarara rigasubira inyuma gato.
+**Epsom salts** bituma ikoti rigira gel gato iyo rihagaze kandi rikongera rigatemba iyo rivanzwe. Ibi byitwa **flocculating** ikoti, kandi ikoti ryitwara gutyo ni **thixotropic**: rigenda neza kurushaho, ritonyanga bike kandi ryicara bike. Digitalfire igira inama yo gutangira ku hafi 2 g kuri gallon igihe SG imaze kuba ikwiye (hafi 0,5 g kuri litiro, ni ihindura ryacu) kandi ugahindura ingano buri gihe uvanga, kuko nta resiperi ikwiye gushyiraho igipimo gihamye. Turagira inama yo kubishongesha mu mazi make ashyushye mbere. Mu rugero rwa Digitalfire, ikoti rifite {{SG 1.45}} ryatonyanga, ni ko amazi yarimanuye kuri {{SG 1.43}} na Epsom salts rikigira gel ryongera rigafatana neza, rigenda ringanya. Igenzura ryihuse: vanga, uhagarike kandi urebe. Ikoti rya gel rigenda igihe cy’amasegonda 2 cyangwa 3, hanyuma rihagarara rigasubira inyuma gato.
 
-**CMC gum** (carboxymethyl cellulose) ituma slurry irushaho gufata no gukama buhoro, kandi igasiga ikoti rikomeye rifata ku gikoresho. Ifite akamaro cyane ku makoti yo gusiga na ku makoti afite frit nyinshi. Urugero rwa Digitalfire rushyiramo 3.75 g muri 1000 g za slurry, kandi bisaba ko yinjira ikoresheje blender. Ikoti rifite CMC ntirizagira gel hamwe na Epsom salts, kandi kubera ko mikorobe zirya gum, rishobora guhinduka mu ndobo rigatangira kunuka.
+**CMC gum** (carboxymethyl cellulose) ituma slurry irushaho gufata no gukama buhoro, kandi igasiga ikoti rikomeye rifata ku gikoresho. Ifite akamaro cyane ku makoti yo gusiga na ku makoti afite frit nyinshi. Urugero rwa Digitalfire rushyiramo 3,75 g muri 1000 g za slurry, kandi bisaba ko yinjira ikoresheje blender. Ikoti rifite CMC ntirizagira gel hamwe na Epsom salts, kandi kubera ko mikorobe zirya gum, rishobora guhinduka mu ndobo rigatangira kunuka.
 
 **Bentonite**, ububumbyi bworoshye cyane, ifasha gufata utundi tw’ibindi bikoresho mu mazi (suspension). Amakoti yo kwibiza akunze kwishingira 15 kugeza kuri 25% by’ububumbyi bwa raw kuri ibyo. Ku resiperi ibuze ububumbyi, hafi 1 kugeza 3% bya bentonite birafasha; Digitalfire ivuga ko ikoti rifite ububumbyi burenze 15% ritagomba gukenera bentonite irenze 1% by’uburemere bw’ikoti ryumye.
 

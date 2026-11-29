@@ -51,7 +51,7 @@ Label: Izinto ezinyibilikayo
 | Potassium dichromate        | Umbala wekrom osetyenziswa kwii-recipe ezithile. I-safety data sheet ye-Fisher Scientific ilumkisa ukuba "Lunokubulala xa lidliwe", libangele iziwundlo esiswini, kwaye linokonakalisa izintso. Ikwalumkisa ukuba "Lunokubulala xa luphefunyiwe", linokubangela umhlaza, kwaye kukho umngcipheko "wokulimala okunokwenzeka komntwana ongekazalwa".                                                                                           | Ayikaqinisekiswa, kwaye amaphepha okhuseleko lezinto ayavumelani ngokuba inetyhefu kangakanani.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
 > [!NOTE]
-> Ezi zixa zingonakalisayo ziphuma kwiimilligram ezimbalwa ukuya kwiigram ezimbalwa. Izinto ze-glaze zithengiswa ngepound (lb) okanye ngekilogram (kg), ngoko isaka okanye ibhakethi elivulekileyo linayo ngaphezulu kakhulu kunaleyo yokonakalisa umntwana osakhula.
+> Ezi zixa zingonakalisayo zisuka kwiimilligram ezingamakhulu ambalwa ukuya kwiigram ezimbalwa. Izinto ze-glaze zithengiswa ngepound (lb) okanye ngekilogram (kg), ngoko isaka okanye ibhakethi elivulekileyo linayo ngaphezulu kakhulu kunaleyo yokonakalisa umntwana osakhula.
 
 ### Colorants kunye ne-lead
 
@@ -97,9 +97,9 @@ Isebe lezempilo laseePennsylvania libeka ingxaki ngokucacileyo: "Dust esingcolis
 ### Imithetho yendlu esicebisayo
 
 - Akukho msebenzi wodongo okanye we-glaze etafileni yasekhitshi okanye yokutyela, nokuba yimsebenzi omfutshane.
-- Cocela i-studio ngamanzi. Iphepha lokhuseleko lombumbi weyunivesithi lithi kufuneka ugweme ukusula owomileyo, usebenzise i-vacuum enefilta ye-HEPA kuphela, kwaye usule ngemop emanzini yonke imihla. Sula nezindawo ngelaphu elimanzi emva kwexesha ngalinye lokusebenza.
+- Cocela i-studio ngamanzi. Iphepha lokhuseleko lombumbi weyunivesithi lithi kufuneka ugweme ukutshayela okomileyo, usebenzise i-vacuum enefilta ye-HEPA kuphela, kwaye usule ngemop emanzini yonke imihla. Sula nezindawo ngelaphu elimanzi emva kwexesha ngalinye lokusebenza.
 - Phatha yonke i-dust yeglaze njengedust ye-lead, nokuba ziyi-lead-free iiglaze zakho. Dust enebhariyam, ikrom, ikobhalt okanye imanganese lusuka ngendlela efanayo lubuyele ekhaya.
-- Hlamba kakuhle izandla nezipikili zakho ngaphambi kokuba uthabathe umntwana, wenze ukutya okanye usikhwebule isilwanyana sasekhaya.
+- Hlamba kakuhle izandla nezipikili zakho ngaphambi kokuba uthabathe umntwana, wenze ukutya okanye uphulule isilwanyana sasekhaya.
 - Gcina abantwana kude nokudlala kwi-studio, kwaye ungavumeli ukuba ibe yindlela emfutshane eya kwiyadi okanye engadini.
 
 ### Ukukhulelwa nokuncancisa
@@ -138,14 +138,14 @@ I-Glazecalc igcina i-lead ivaliwe ngaphandle kokuba uyikhethe kwi-[Settings](/ac
 
 ### Esaziwayo
 
-I-Pet Poison Helpline ithi "I-lead inetyhefu kuzo zonke iintlobo, kodwa izilwanyana ezincinci kunye/okanye ezingondliwanga kakuhle zisengozini ephezulu yokuba zityhefeke", kunye neempawu ezifana nokugabha, ukuchitheka kwesisu, ukungatyi, ukukhubeka, ukuthotyelwa nobumfama. Ingxelo yekesi ye-veterinary ichaza inja eyatya izikhanyisi ezinguzo (sparklers) ezaziqulethe i-barium nitrate (itywala lebhariyam elinyibilikayo, hayi into ye-glaze): yaqala ngokobuthathaka obukhawulezayo, ukuqubha, kunye nentliziyo engagungxayo, yaza yaphila ngonyango lwe-veterinary. Izinyoni zimeko ekhethekileyo: ingcali yezilwanyana kwiYunivesithi yase-Illinois ichaza ukuba "Izinyoni zinenkqubo yokuphefumla enobuchule obuphezulu kakhulu, ezenza zibe sengozini ngakumbi ekuphefumleni imisi nee-aerosols."
+I-Pet Poison Helpline ithi "I-lead inetyhefu kuzo zonke iintlobo, kodwa izilwanyana ezincinci kunye/okanye ezingondliwanga kakuhle zisengozini ephezulu yokuba zityhefeke", kunye neempawu ezifana nokugabha, ukuchitheka kwesisu, ukungatyi, ukukhubeka, ukuxhuzula nobumfama. Ingxelo yekesi ye-veterinary ichaza inja eyatya izikhanyisi ezinguzo (sparklers) ezaziqulethe i-barium nitrate (ityuwa yebhariyam enyibilikayo, hayi into ye-glaze): yaqala ngokobuthathaka obukhawulezayo, ukuqubha, kunye nentliziyo engagungxayo, yaza yaphila ngonyango lwe-veterinary. Izinyoni zimeko ekhethekileyo: ingcali yezilwanyana kwiYunivesithi yase-Illinois ichaza ukuba "Izinyoni zinenkqubo yokuphefumla enobuchule obuphezulu kakhulu, ezenza zibe sengozini ngakumbi ekuphefumleni imisi nee-aerosols."
 
 ### Imithetho yengqiqo eqhelekileyo
 
 - Gcina izilwanyana zasekhaya zingekho kwi-studio, nomnyango uvaliwe.
 - Izinja ziyatya iisaka kwaye zisela kwiibhakethi. Gcina iisaka kwikhabhathi evaliweyo, kwaye ubeke isiciko kwibhakethi nganye.
 - Iikati zihamba ngaphezu kwe-dust zize zilulume kwiinyawo nakubunzuzu bazo. Cocela umgangatho ngamanzi, kwaye ugcine iikati ngaphandle kwe-studio, ukuze kungabikho nto okufuneka iikati ziyicoce.
-- Izinyoni nezilwanyana ezincinci (amasele, iguinea pigs, ii-hamster) zabelana ngomoya wasekhaya. Zigcine egumbini elikude nomnyango uvaliwe xa usebenza nezinto ezomileyo kwaye nxa i-kiln ifutha.
+- Izinyoni nezilwanyana ezincinci (imivundla, iguinea pigs, ii-hamster) zabelana ngomoya wasekhaya. Zigcine egumbini elikude nomnyango uvaliwe xa usebenza nezinto ezomileyo kwaye nxa i-kiln ifutha.
 - Iitanki zeentlanzi ziqokelela dust ehlala phantsi. Zigcine ngaphandle kwe-studio, kwaye zigqunywe.
 - Gcina ukutya kwezilwanyana zasekhaya nezitya zamanzi kude ne-studio nekiln, kwaye usebenzise izitya zorhwebo okanye ezivavanyiweyo, hayi iimvavanyo zestudio.
 
@@ -179,7 +179,7 @@ Ukufutha kukhupha imisi, ngoko khupha i-kiln ngaphandle; [Safe mixing and ventil
 
 ### Iimbonakalo kunye neliso
 
-Ukukhanya kwe-infrared, esingayiboniyo, "kuqala kwi-752°F (400°C)", kwaye i-Ceramic Arts Network ithi ukujonga kwi-kiln ngaphezulu kwaloo nqanaba kufuneka ihlale yenziwa ngokhuseleko lwamehlo. I-infrared inokonakalisa ilensi yeliso kwaye ibangele ii-cataract, kwaye ukujonga ixesha elide kunokulimaza i-retina. Iiglasi zelanga kunye neeglasi zedidymium azithinteli.
+Ukukhanya kwe-infrared, esingayiboniyo, "kuqala kwi-752 °F (400 °C)", kwaye i-Ceramic Arts Network ithi ukujonga kwi-kiln ngaphezulu kwaloo nqanaba kufuneka ihlale yenziwa ngokhuseleko lwamehlo. I-infrared inokonakalisa ilensi yeliso kwaye ibangele ii-cataract, kwaye ukujonga ixesha elide kunokulimaza i-retina. Iiglasi zelanga kunye neeglasi zedidymium azithinteli.
 
 > [!WARNING]
 > Abantwana akufanele bajonge kwi-kiln konke konke. Ipeephole ekhanyayo iyabatsala, kwaye abayi kuzigcina ngokuthembekileyo iiglasi zokhuseleko, ngoko bagcine kude xa i-kiln ishushu. Abantu abadala kufuneka bajonge ixesha elifutshane kuphela, ngee-IR-rated welding glasses. Imithombo icebisa ii-shade ukusuka kwi-1.7 ukuya kwi-5; i-shade 3 lukhetho olunengqiqo, eyimnyama ngakumbi ukuba ubona amachaphaza emva koko.
@@ -201,7 +201,7 @@ Sicebisa ukuba silifunde ilebheli ethi "food safe" kwi-glaze yorhwebo njengeqala
 
 Iilabhoratri ziyavavanya iziqwenga ezifutshiweyo ngokuntywilisa okuqhelekileyo kwi-asidi okumele imeko embi kakhulu, njenge-ASTM C738 kwi-US. Uvavanyo lwe-EU lwenye ilabhoratri lufuna iziqwenga ezine ezifanayo kwaye lithatha iintsuku ezisixhenxe zomsebenzi, ngoko yenza izipele zanto nantoni oceba ukuyivavanya.
 
-Uvavanyo lwasekhaya luyaphikisana. I-FDA ithi amaseti eswabhu yasekhaya anokubonisa i-lead enokukhutshwa, kwaye iziqwenga ezifumana isiphumo esihle akufanele zisetyenziswe ngokutya. I-Ceramics NZ ilumkisa ukuba iipenji zovavanyo lwe-lead zabathengi "azenzelwanga oko" kubumba, kwaye zinokunika iziphumo ezibonisa i-lead engekho. I-Digitalfire icebisa ukushiya icandelo lelamuni kwi-glaze ubusuku bonke njengovavanyo olungacacanga. Inkcazo elungileyo: isiphumo esihle kuvavanyo lwasekhaya sithetha ukuba uyeke ukusebenzisa leyo ziqwenga ngokutya, kwaye isiphumo esingafumananga nto asiqinisekisi nto. Kuphela ilabhoratri inokukuxelela ukuba iziqwenga zikhuselekile.
+Uvavanyo lwasekhaya luyaphikisana. I-FDA ithi amaseti eswabhu yasekhaya anokubonisa i-lead enokukhutshwa, kwaye iziqwenga ezifumana isiphumo esiyi-positive (esibonisa i-lead) akufanele zisetyenziswe ngokutya. I-Ceramics NZ ilumkisa ukuba iipenji zovavanyo lwe-lead zabathengi "azenzelwanga oko" kubumba, kwaye zinokunika iziphumo ezibonisa i-lead engekho. I-Digitalfire icebisa ukushiya icandelo lelamuni kwi-glaze ubusuku bonke njengovavanyo olungacacanga. Inkcazo elungileyo: isiphumo esiyi-positive kuvavanyo lwasekhaya sithetha ukuba uyeke ukusebenzisa leyo ziqwenga ngokutya, kwaye isiphumo esingafumananga nto asiqinisekisi nto. Kuphela ilabhoratri inokukuxelela ukuba iziqwenga zikhuselekile.
 
 ### Ware ene-crazing
 
@@ -214,13 +214,13 @@ I-**liner glaze** yi-glaze ekwicala elingaphakathi lekomityi okanye isitya, apho
 ### Imithetho yosapho esicebisayo
 
 - Iikomityi, izitya kunye neeplate zabantwana: ii-liner glaze ezivavanywe kwilabhoratri nezihlala ixesha elide kuphela, okanye izitya zorhwebo.
-- Musa ukugcina ukutya okanye isiselo esine-asidi (isiqhamo esinetyhuwa, itumato, iviniga, ijusi yeziqhamo, iwayini) kwiimbiza ezinglazwe ngento ongayivavanyisanga.
+- Musa ukugcina ukutya okanye isiselo esine-asidi (iziqhamo ze-citrus, itumato, iviniga, ijusi yeziqhamo, iwayini) kwiimbiza ezinglazwe ngento ongayivavanyisanga.
 - Musa ukusebenzisa iziqwenga ezine-crazing ngokutya.
 - Iitayile zovavanyo kunye nemivavanyo zihlala kwi-studio, akusoze zibe ekhitshini, kwibhokisi yezidlalo okanye kwisitya sesilwanyana sasekhaya.
 - Qaphela nakwezinye iimbiza zodongo. I-FDA icebisa ukuqaphela iziqwenga ezenziwe ngesandla okanye ezibonakala zingekho gqitha, izinto zakudala, iziqwenga ezonakeleyo okanye ezikhohliweyo, izinto ezifunyenwe kwimarike yezinto zesibini, nomhobe okhanyayo weorenji, obomvu okanye otyheli.
 - Ukuba umntwana usebenzise ubumba obungathembekanga kuwe, i-FDA ithi kufuneka uthethe nodokotela malunga nevavanyo legazi le-lead.
 
-Ukuze ufumane ngakumbi malunga nendlela iiglaze ezinyibilika ngayo, nesizathu sokuba ezinye zikhuphe, kunye nentsingiselo yemida, bona [Ukuglaza kusukela ezisekelweni](/guides/glazing-basics).
+Ukuze ufumane ngakumbi malunga nendlela iiglaze ezinyibilika ngayo, nesizathu sokuba ezinye zikhuphe, kunye nentsingiselo yemida, bona [Glazing from first principles](/guides/glazing-basics).
 
 ## Imithombo {#sources}
 

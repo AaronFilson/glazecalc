@@ -1,18 +1,18 @@
 {
   "version": {
-    "cones": "Olu khokelo lubonakala lokudubula ngee-cone, njengoko lusetiwe kwi-Settings.",
-    "temperature": "Olu khokelo lubonakala lokudubula ngobushushu, njengoko lusetiwe kwi-Settings.",
-    "showTemperature": "Lubonise ukudubula ngobushushu",
-    "showCones": "Lubonise ukudubula ngee-cone",
-    "sk": "Olu khokelo lubonakala lokudubula ngee-SK cone (JIS R 8101), njengoko lusetiwe kwi-Settings.",
-    "showSk": "Lubonise ukudubula ngee-SK cone (JIS R 8101)",
-    "showOrton": "Lubonise ukudubula ngee-Orton cone"
+    "cones": "Olu khokelo lubonakala lokutshisa ngee-cone, njengoko lusetiwe kwi-Settings.",
+    "temperature": "Olu khokelo lubonakala lokutshisa ngobushushu, njengoko lusetiwe kwi-Settings.",
+    "showTemperature": "Lubonise ukutshisa ngobushushu",
+    "showCones": "Lubonise ukutshisa ngee-cone",
+    "sk": "Olu khokelo lubonakala lokutshisa ngee-SK cone (JIS R 8101), njengoko lusetiwe kwi-Settings.",
+    "showSk": "Lubonise ukutshisa ngee-SK cone (JIS R 8101)",
+    "showOrton": "Lubonise ukutshisa ngee-Orton cone"
   },
   "notTranslated": "Olu khokelo alukaguqulelwa, ngoko libonakala ngesiNgesi.",
   "sectionInEnglish": "Eli candelo litshintshe ukusukela xa laguqulelwa, ngoko libonakala ngesiNgesi de uguqulelo lwalo luhlaziywe.",
   "list": {
     "title": "Guides",
-    "lead": "Izikhokelo ngolwimi olucacileyo zabaqalayo bokwenza ubugcisa: ukusuka kwento iglaze ekuyo ukuya ekudubuleni, nokuhlala ukhuselekile kulo lonke uhambo.",
+    "lead": "Izikhokelo ngolwimi olucacileyo zabaqalayo bokwenza ubugcisa: ukusuka kwento iglaze ekuyo ukuya ekutshiseni, nokuhlala ukhuselekile kulo lonke uhambo.",
     "note": "Ezi zikhokelo zidibanisa izinto ezipapashwa ngabavelisi, ngeearhente zokhuseleko kunye nabaqhelileyo abanolwazi, kwaye imithombo ikhoyo ekupheleni kwayo nayiphi na. Ziyindawo yokuqala, azingomlinganiso weeshiti zedatha zokhuseleko zezinto zakho, umanyuwali wakho we-kiln okanye imithetho yendawo.",
     "glazingBasics": {
       "title": "Glazing from first principles",
@@ -32,7 +32,7 @@
     },
     "firing": {
       "title": "Firing a basic kiln",
-      "text": "Ii-cone, ii-kiln sitter neeswitshi zomanyuwali, neeshedyuli zokudubula kwe-bisque neglaze."
+      "text": "Ii-cone, ii-kiln sitter neeswitshi zomanyuwali, neeshedyuli zokutshisa kwe-bisque neglaze."
     },
     "learnWithJohnBritt": {
       "title": "Learn with John Britt's free glaze course",
@@ -166,7 +166,7 @@
   "food": {
     "rulesIn": "Imithetho kwindawo",
     "label": "Imida yeziqwenga zeceramic kwindawo {region}",
-    "caption": "Yintoni iziqwenga ezidubulweyo ezinokuyikhupha kuvavanyo olusemthethweni, kwindawo {region} (ijongwe {date})",
+    "caption": "Yintoni iziqwenga ezitshisiweyo ezinokuyikhupha kuvavanyo olusemthethweni, kwindawo {region} (ijongwe {date})",
     "article": "Uhlobo lwesiqwenga",
     "lead": "Lead",
     "cadmium": "Cadmium",
@@ -195,7 +195,7 @@
       "krMedium": "Ezinye iziqwenga ezinokugcwaliswa, ezisuka kwi-1.1 L ukuya ngaphantsi kwe-3 L",
       "krStorage": "Ezinye iziqwenga ezinokugcwaliswa, ezi-3 L okanye ngaphezulu",
       "krCooking": "Iziqwenga zokupheka, zokufudumeza ukutya",
-      "twFlat": "Iziqwenga ezingagcwaliswayo, okanye ezingaphezulu nge-2.5 cm",
+      "twFlat": "Iziqwenga ezingagcwaliswayo, okanye ezingekho ngaphezu ko-2.5 cm ubunzulu",
       "twSmall": "Iziqwenga ezinzulu ngaphezulu kwe-2.5 cm, ukuya kwi-1.1 L",
       "twLarge": "Iziqwenga ezinzulu ngaphezulu kwe-2.5 cm, ngaphezulu kwe-1.1 L",
       "myFlat": "Iziqwenga ezingqinqileyo",
@@ -235,7 +235,7 @@
     "atMost": "Isiqwenga siyadlula ukuba asikhupha ngaphezu komda: umthetho uthi “at most”.",
     "ppm": "I-ppm apha ngumiligram nge-litre yesisombululo sovavanyo (mg/L).",
     "unknown": "Asikakuqinisekisi imithetho kwindawo {region}.",
-    "none": "Akukho mthetho kwindawo {region} omisela imida ye-lead ne-cadmium ethi isiqwenga esidubulweyo sikhuphe (ijongwe {date}).",
+    "none": "Akukho mthetho kwindawo {region} omisela imida ye-lead ne-cadmium ethi isiqwenga esitshisiweyo sikhuphe (ijongwe {date}).",
     "noneSource": "Umthombo: <link>{law}</link>.",
     "choosePrompt": "Khetha ilizwe lakho okanye ummandla wakho ukubona imithetho yawo."
   },
@@ -264,7 +264,7 @@
     },
     "keyBright": "Umgca oqhekekileyo: apho iiglaze zikaStull zazikhanya kakhulu.",
     "keyCrazed": "Imitya: apho zaziqhekeka khona.",
-    "note": "Isikhokelo, hayi uqikelelo. R. T. Stull (Transactions of the American Ceramic Society, 1912) wadubula malunga ne-cone 11, ii-flux zakhe zimiselwe kwi-0.3 K₂O nakwi-0.7 CaO; ezinye ii-flux nezinye iindlela zokudubula ziyazitshintsha iindawo, kwaye iglaze eyi-matte kuphela kuba yadutyulwa ngaphantsi isenokubonakala ikhanya kwichart. Iindawo zifana nezo uGlazy ezizidrowa.",
+    "note": "Isikhokelo, hayi uqikelelo. R. T. Stull (Transactions of the American Ceramic Society, 1912) watshisa malunga ne-cone 11, ii-flux zakhe zimiselwe kwi-0.3 K₂O nakwi-0.7 CaO; ezinye ii-flux nezinye iindlela zokutshisa ziyazitshintsha iindawo, kwaye iglaze eyi-matte kuphela kuba yatshiswa ngaphantsi isenokubonakala ikhanya kwichart. Iindawo zifana nezo uGlazy ezizidrowa.",
     "inGuide": "Silica (SiO₂) ngokuthe tye, ukusuka malunga ne-1 ukuya ku-7, kunye ne-alumina (Al₂O₃) ephezulu, ukusuka ku-0 ukuya ku-1, zombini zivela kwi-unity formula. Iinxalenye zingqamene zisasazeka ukusuka ngasekhohlo: unfused ngasentla ngasekhohlo, emva koko matte, emva koko semi-matte. Icandelo elingenamthunzi ngasekunene kwazo likhanyile, kwaye umgca oqhekekileyo kuwo yindawo apho iiglaze zikaStull zazikhanya kakhulu. Underfired isezantsi ngasekunene, ne-alumina encinci kunye ne-silica eninzi. Imitya, esezantsi kwechart nangasekhohlo kwayo, yindawo apho uvavanyo lwakhe lwaqhekeka khona."
   }
 }

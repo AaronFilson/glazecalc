@@ -44,17 +44,17 @@ Kudzivirirwa kwakawanda kunobva pamaitiro, kwete pamidziyo. Mirayiridzo yeHSE (H
 ### Rega poda kana zvichibvira
 
 - **Tenga glaze yakagadzirira kushandiswa** kana zvinobatsira basa rako. Mhinduro yekutanga yeHSE ndeyekuti "Tenga glaze yakagadzirira kushandiswa, kana zvichibvira", kana fomu rezvidimbu zvidiki kana rine slurry.
-- **Sarudza mareko akachengeteka.** HSE inokurudzira "maglaze ane crystalline silica shoma". Digitalfire inokurudzira **frit** (girazi rakagadzirwa muindasitiri rakagurwa kuita poda, rinonyungudika zvishoma kupfuura zvinhu zvakasvibiswa) panzvimbo yebarium carbonate yakasvibiswa, uye **stain** (ruvara rwedongo rwakagadzirwa) panzvimbo yemanganese, cobalt kana nickel yakawanda yeblack.
+- **Sarudza mareko akachengeteka.** HSE inokurudzira "maglaze ane crystalline silica shoma". Digitalfire inokurudzira **frit** (girazi rakagadzirwa muindasitiri rakagurwa kuita poda, rinonyungudika zvishoma kwazvo kupfuura zvinhu zvisina kupiswa (raw)) panzvimbo yebarium carbonate isina kugadziriswa (raw), uye **stain** (ruvara rwedongo rwakagadzirwa) panzvimbo yemanganese, cobalt kana nickel yakawanda yeblack.
 
 ### Kana uchishandisa poda
 
 - **Dira zvinyoro.** HSE inoti "Tsvedza/dira zvinyoro kubva mumabhegi" uye kuti urege midziyo mikuru yakadzika, kuti guruva risadonha kure.
-- **Isai zvifukidzo** nguva dzese mudziyo usiri kushandiswa, kusanganisira pakati pe scale nebhiza.
+- **Isai zvifukidzo** nguva dzese mudziyo usiri kushandiswa, kusanganisira pakati pe scale nebhakiti.
 - **Shandai kure nemhepo inobwinya.** Yerai kure nemikuva, mahwindo nenzira dzekufambira, uye regai vamwe vanhu vasapinda mukamuri.
-- **Isai poda mumvura.** Tinokurudzira kuisa mvura mubhiza kutanga uye kuwedzera poda zvinyoro, kwete kudurura mvura pachamu chakaoma. Iri ndiro tsika yakajairwa, kwete mutemo unobva mumasosi.
+- **Isai poda mumvura.** Tinokurudzira kuisa mvura mubhakiti kutanga uye kuwedzera poda zvinyoro, kwete kudurura mvura pachamu chakaoma. Iri ndiro tsika yakajairwa, kwete mutemo unobva mumasosi.
 - **Sanganisai nechinhu chekusanganisa,** kwete maoko, uye pfekai magirovhu.
 - **Rambai zvichinyorova.** Bvisai zvakadonha zvakanyorova "kuti zvisaome", uye chengetai zvidimbu zvakanyorova mumidziyo isingapinde mhepo.
-- **Tarisirai mabhegi.** Masaka anotakura guruva kunze kwawo. Mazere akasara anofanira kuvezwa zvinyoro uye kuiswa mubhegi usati wawadzika.
+- **Tarisirai mabhegi.** Masaka anotakura guruva kunze kwawo. Masaga asina chinhu anofanira kupetwa zvinyoro uye kuiswa mubhegi musati mawarasa.
 - **Chengetai poda** dzakavharwa, kubva pasi uye kure nenzvimbo dzinofambwa nevanhu.
 
 ### Kurongeka kwakanaka kwesarudzo
@@ -84,7 +84,7 @@ Mhando yakakwira inosefa chikamu chakakura chezvidimbu zvakanaka. Masosi haabvum
 
 ### Kukodzera nekuvharwa
 
-Mask inodonha inoisa guruva rinopinda kuzungurira mativi ayo, zvisinei nemhando yayo. HSE (UK Health and Safety Executive) inoyambira kuti shavhi rakasviba nendevu "zvinoita kuti zvisakwanisike kuwana kuvharwa kwakanaka".
+Mask inodonha inoisa guruva rinopinda kuzungurira mativi ayo, zvisinei nemhando yayo. HSE (UK Health and Safety Executive) inoyambira kuti ndebvu pfupi (stubble) nendevu huru "zvinoita kuti zvisakwanisike kuwana kuvharwa kwakanaka".
 
 - **Shavai pakapedzisira usati washanda.** Mirayiridzo yakasiyana pamusoro pokuti "kushava zvakanaka" inofanira kuitwa kare sei. Mugadziri weUK, achitaura HSE, anoti kushava mukati memaawa 8 kutanga basa. Mutemo wekuedza kukodzera weAustralia neNew Zealand unoda kushava usati waedzwa, "zvinonyanya kuitika mukati memaawa 12". Kushava pakapedzisira usati washanda kunosangana nemitemo yose miviri.
 - **Kana uchichengeta ndevu,** **powered respirator** (PAPR: hood kana helmet ine fan inopa mhepo yakasefwa) haidi kuvharwa kwechiso.
@@ -105,7 +105,7 @@ HSE inoti mask yekuzvidzivirira guruva "kazhinji haidikwi" panzvimbo yekuyera ne
 
 ### Zvisiri mask yekuzvidzivirira guruva
 
-- Mask dzekuoperesa, mask dzemucheka nemask dzemanyanzvi "nuisance dust" dzisina chiratidzo cheNIOSH, EN 149 kana AS/NZS 1716. Hatingavimbi nadzo neguruva reglaze.
+- Mask dzekuoperesa, mask dzemucheka nemask dzeguruva rinoshungurudza ("nuisance dust") dzisina chiratidzo cheNIOSH, EN 149 kana AS/NZS 1716. Hatingavimbi nadzo neguruva reglaze.
 - Mask yeguruva "haingakudzivirire kubva kumagasi, mhute nezvinonhuwa" (OSHA), saka haibatsiri nemhute dzekiln.
 - Chengai yenyu: OSHA inocherechedza kuti mask yakasviba kana yakashandiswa zvisirizvo "inogona kuva ngozi". Ichengetei yakachena, kure nenguo dzebasa dzine guruva.
 
@@ -115,14 +115,14 @@ Guruva rinodzika pamatanda, pamabhenji nenguo rinodzokera mumhepo nguva yega yeg
 
 ### Chenesa uchinyorova
 
-- **Mopai uye psukuta nemvura.** University of Utah inokurudzira kugeza pasi nematanda ebasa nemop yakanyorova zuva rega rega, uye HSE (UK Health and Safety Executive) inokumbira mabasa kuti ageze pakupera kwezuva rega rega. Kumba, tinokurudzira kupukuta nekumopa mushure mechikamu chega chega chekusanganisa.
-- **Usambokwenya chose chakaoma, usambosukira chakaoma kana kushandisa mhepo yakamanikidzwa.** OSHA inozvidzivirira pazvinowedzera kufemwa, uye HSE inoti usambopfuta kana kuputira guruva kubva kuganda kana kubva kunguo.
+- **Mopai uye pukutai nemvura.** University of Utah inokurudzira kugeza pasi nematanda ebasa nemop yakanyorova zuva rega rega, uye HSE (UK Health and Safety Executive) inokumbira mabasa kuti ageze pakupera kwezuva rega rega. Kumba, tinokurudzira kupukuta nekumopa mushure mechikamu chega chega chekusanganisa.
+- **Usambotsvaira zvakaoma, usambosukira nechakaoma kana kushandisa mhepo yakamanikidzwa.** OSHA inozvidzivirira pazvinowedzera kufemwa, uye HSE inoti usambopfuta kana kuputira guruva kubva kuganda kana kubva kunguo.
 - **Shandisai vacuum chete ine mashini yakagadzirwa guruva rakanaka rine ngozi:** **HEPA** muUS (firita inotora zvidimbu zvakasvika 99.97% zvine 0.3 µm), kana kuti zvichingodaro **dust Class M** muUK neEU. Kumanyika, tsvakai mhando yakaenzana. Ma vacuum ezvitoro zvakajairika nemumba haana kuongororwa nenzira iyi, uye hatingaashandise, nekuti guruva rakanaka rinogona kupinda rodzoka nekubuda kunze kwemhepo inobuda. Pfekai mask yenyu kana muchibvisa imwe.
 
 ### Nguo, chikafu namaoko
 
 - **Pfekai nguo dzeStudio chete** dzakaluka zvakanyatsoruka dzisingakandi guruva, uye dzichishamba kazhinji (Utah inokurudzira vhiki rega rega), dzakasiyana neimwe yekushamba. HSE inocherechedza kuti nguo dzine guruva dzinopa kufemwa kwakaramba kuchiitika mushure mebasa, saka tinokurudzira kushanduka usati wapinda mumba mamwe.
-- **Usadye, usanwe kana kusvuta fodya mustudio.** Sezvinoti Digitalfire, "munhu haafanire kukanganisa barium carbonate nemucheka wetafura paanenge achigadzira kofi". Nyorai zita pamudziyo wega wega.
+- **Usadye, usanwe kana kusvuta fodya mustudio.** Sezvinoti Digitalfire, "munhu haafanire kukanganisa barium carbonate neshuga yetafura paanenge achigadzira kofi". Nyorai zita pamudziyo wega wega.
 - **Sukai maoko** usati wadya, wanwa, wasvuta fodya kana washandisa chimbuzi, uye chenesai pasi pezvipfupi zvako. Shandisai mvura inodziya nesipo inopfava, kwete chinhu chinokwesha chinopisa.
 
 Kuti guruva nezvinhu zvisasvike kure nevana nemhuka, ona [Usaisa chepfu mumhuri yako](/guides/home-safety).
@@ -163,7 +163,7 @@ Zvinhu zveglaze zvinowedzera zvimwe. Mamwe metal oxides anoumba mhute, "kunyanya
 
 **Downdraft vent** ndiro diki rinoiswa pakiln. Rinobvisa mhepo shoma kubva mukamuri yekupisa, rinoiderera nemhepo yemukamuri uye rinoitumira kunze nepaipu, richibata mhute isati yasvika mukamuri. Mugadziri wekiln Skutt anoti vagadziri vese vekiln vanokurudzira imwe.
 
-- **Inoda make-up air.** EnviroVent 2 yeSkutt inotumira 140 cubic feet (anenge 4 m³) emhepo kunze pamunenyeti imwe neimwe, uye zvakawanda zvakadaro zvinofanira kudzokera mukati.
+- **Inoda make-up air.** EnviroVent 2 yeSkutt inotumira 140 cubic feet (anenge 4 m³) emhepo kunze paminiti imwe neimwe, uye zvakawanda zvakadaro zvinofanira kudzokera mukati.
 - **Inobvisa "mhute dzine ngozi chete, kwete kupisa"** (Skutt), uye inofanira kushanda zvakazvimirira pakupisa nekutonhora kwemba.
 - **Itumirai kunze nepaipu,** kure nemahwindo, mikuva nezvinopinza mhepo. Finkelnburg anokurudzira fan yesquirrel-cage (centrifugal), kwete fan yepropeller.
 - Mitemo yenzvimbo dzimwe inoda kiln vent, saka tarisai yenyu.
@@ -195,7 +195,7 @@ Label: Zvinhu zvinoda kuchengetedzwa zvakanyanya
 | Lead compounds and lead frits          | "Chepfu zvakanyanya kana zvichifemwa kana zvichimezwa"; zvakapiswa kusvika patembiricha yestoneware, lead inoita mhute.                                                                                                                                              | Regai; Digitalfire inoti vanyanzvi chete. Fungidzirai kuti glaze ipi neipi isina kunyorwa "lead-free" kana "leadless" ine lead.     |
 | Barium carbonate                       | Insoluble mumvura asi inonyungudika mumasisi emudumbu; inokanganisa moyo nemisuru (kurova kwemoyo kusina kujairika, potassium shoma).                                                                                                                                | Frit yebarium kana strontium kana recipe ichibvumira; mask yekuzvidzivirira guruva; mudziyo wakanyorwa.                             |
 | Manganese dioxide                      | Guruva kana mhute zvinogona kukonzera **manganism**, chirwere chesisitimu yemitezo chakaita seParkinson's disease, kazhinji mushure memakore 1 kusvika 3 ekufemwa. Mhute inogona kukonzera metal fume fever.                                                         | Stains dzakasviba pamapeti mashoma panzvimbo; vhenekesai kiln.                                                                      |
-| Potassium dichromate and chrome oxide  | Chromium(VI), senge mudichromate, iri IARC Group 1. Iyo kuronga iyoyo haifukidze chromium(III), senge chrome oxide.                                                                                                                                                  | Regai dichromate. Tinoona chrome oxide yakadzika zvakanyanya mungozi, asi dzikisai guruva rayo.                                     |
+| Potassium dichromate and chrome oxide  | Chromium(VI), senge mudichromate, iri IARC Group 1. Iyo kuronga iyoyo haifukidze chromium(III), senge chrome oxide.                                                                                                                                                  | Regai dichromate. Tinoona chrome oxide seine ngozi shoma zvikuru, asi dzikisai guruva rayo.                                     |
 | Cobalt                                 | Munyu wecobalt(II) unonyungudika IARC 2A; cobalt(II) oxide 2B; black Co₃O₄ Group 3. Cobalt carbonate inoronga muEU seinogona kukonzera cancer kana ichifemwa, inogona kukanganisa kuberekwa uye inofungidzirwa kukonzera kukanganisa kwemajini (H350i, H360F, H341). | Dzikisai guruva; stains dzeblack.                                                                                                   |
 | Nickel compounds                       | Mumwe wemasimbi ane cancer yakazivikanwa kana inofungidzirwa kuvanhu muUniversity of Utah.                                                                                                                                                                           | Stains panzvimbo yepamapeti akakwira.                                                                                               |
 | Cadmium and selenium, raw or in stains | Cadmium compounds ari mukati mezvinhu zvakazivikanwa kana zvinofungidzirwa kukonzera cancer kuvanhu zvaUtah.                                                                                                                                                         | "Vanyanzvi chete" (Digitalfire); verengai SDS yestain ipi neipi.                                                                    |
@@ -207,7 +207,7 @@ Label: Zvinhu zvinoda kuchengetedzwa zvakanyanya
 | Fluorspar, cryolite, lepidolite        | Inoburitsa magasi efluorine pakupisa; fluorspar inokwesha ganda zvakare.                                                                                                                                                                                             | Vhenekesai kiln kunze; magirovhu.                                                                                                   |
 | Talc                                   | IARC 2A kubva Chikunguru 2024; talc yakasvibiswa neasbestos inoverengwa seasbestos, Group 1.                                                                                                                                                                         | Talc yezvipepa (kwete fiber), isina asbestos; tarisai SDS yayo.                                                                     |
 
-Borax, boric acid, soda ash ne potash zvinonyungudika mumvura, saka tinozvitora sezvinonyanya kupinda kuburikidza nganda yakatyoka kana kumezwa kubva kumaoko asina kusukwa.
+Borax, boric acid, soda ash ne potash zvinonyungudika mumvura, saka tinozvitora sezvinonyanya kupinda kuburikidza neganda rakatsemuka kana kumezwa kubva kumaoko asina kusukwa.
 
 > [!NOTE]
 > Kana recipe ichida raw barium carbonate, manganese yakawanda, kana chinhu chipi nechipi che lead kana cadmium, tsvakai version inoshandisa frit kana stain panzvimbo yacho. Glazecalc inogona kuenzanisa kemikari yekutanga neyekutsiva; wozoedza glaze itsva.
@@ -219,12 +219,12 @@ Borax, boric acid, soda ash ne potash zvinonyungudika mumvura, saka tinozvitora 
 - **Pfekai magirovhu** emaglaze akanyorova kana akaoma; Utah inoti "anofanira kupfekwa". HSE (UK Health and Safety Executive) inotaura nitrile pakupfa. Hapana sosi yakaenzanisa zvinhu zvemagirovhu, saka tinokurudzira nitrile pamabasa ese eglaze.
 - **Mafuta ekudzivirira ganda haasi magirovhu.** HSE: "'Barrier creams' haisi 'liquid gloves'".
 - Guruva resilica nebasa rinonyorova zvese zvinokonzera **contact dermatitis** (ganda rakatsvuka, rinorwadza, rakatsemuka), uye ganda rakatsemuka rinoisa zvinhu mukati. Sukai nemvura inodziya nesipo inopfava, uye shandisai mafuta emushure mebasa.
-- **Fukidzai magutsa.** Barium compounds, semuenzaniso, hazvifungidzirwi kupinda ganda rakakwana, asi zvinogona kupinda ganda rakatyoka.
+- **Fukidzai maronda akachekwa.** Barium compounds, semuenzaniso, hazvifungidzirwi kupinda ganda rakakwana, asi zvinogona kupinda ganda rakatyoka.
 
 ### Maziso
 
-- Pfekai magirazi ekuchengetedza pakugaya zvidimbu zveglaze. Tinokurudzirawo kupfeka amo kana mudira poda.
-- **Kutarisa mukati mekiln inopisa.** Makiln anoburitsa radiation ye**infrared** (kupisa kusingaonekwi) inogona "kukonzera cataracts". Shade dzinokurudzirwa dzemagirazi eIR-rated dzinosiyana: 1.7 kusvika 3.0 (University of Utah) uye 2.0 kusvika 5.0 (University of Calgary). Shade 3 iri mukati memaviri ose; ita kuti ive nzvimbo yakasviba kana madoro achionekwa mukuona kwako.
+- Pfekai magirazi ekuchengetedza pakugaya zvidimbu zveglaze. Tinokurudzirawo kupfeka ayo kana mudira poda.
+- **Kutarisa mukati mekiln inopisa.** Makiln anoburitsa radiation ye**infrared** (kupisa kusingaonekwi) inogona "kukonzera cataracts". Shade dzinokurudzirwa dzemagirazi eIR-rated dzinosiyana: 1.7 kusvika 3.0 (University of Utah) uye 2.0 kusvika 5.0 (University of Calgary). Shade 3 iri mukati memaviri ose; ita kuti ive shade yakasviba kana mavara (spots) achionekwa mukuona kwako.
 
 ## Kuverenga safety data sheet {#safety-data-sheets}
 

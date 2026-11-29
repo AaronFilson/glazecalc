@@ -2,20 +2,20 @@
   "landing": {
     "eyebrow": "Isibali se-glaze kunye ne-studio notebook",
     "heading": "I-glaze chemistry yasimahla kwabenzi beemimbiza.",
-    "lead": "Qonda i-glaze zakho, hayi nje ukuzixuba. Faka iresiphi ubone i-unity molecular formula (UMF), i-silica to alumina ratio yayo kunye nolinganiso lwe-fluxes ngexesha linye. Gcina iiresiphi zakho, izinto, ii-colorant, amanqaku kunye nelogi zokubhaka ndawonye kwi-notebook yakho eyodwa eyimfihlo.",
+    "lead": "Qonda i-glaze zakho, hayi nje ukuzixuba. Faka iresiphi ubone i-unity molecular formula (UMF), i-silica to alumina ratio yayo kunye nolinganiso lwe-fluxes ngexesha linye. Gcina iiresiphi zakho, izinto, ii-colorant, amanqaku kunye nelogi zokutshisa ndawonye kwi-notebook yakho eyodwa eyimfihlo.",
     "trialEnded": "I-trial yakho iphelile. Qala enye, okanye yenza i-akhawunti yasimahla ukuze ugcine umsebenzi wakho.",
     "tryIt": "Try it now",
     "createAccount": "Create a free account",
     "trialFailed": "Akukwazanga ukuqalisa i-trial okwangoku. Nceda uzame kwakhona.",
     "heroNote": "Akudingeki ubhalise ukuze uyizame · Simahla kwaye ivulekile · Iiresiphi zakho zihlala zimfihlo",
-    "heroAlt": "Umgca wamaphakheji amakhoni abhakiweyo: amakhoni amhlophe kwiphakheji nganye agobe ngenxa yobushushu be-kiln.",
-    "heroCaption": "Amaphakheji amakhoni emva kokubhaka: ikhoni ngalinye liyagoba xa i-kiln isenze ubushushu obwaneleyo.",
+    "heroAlt": "Umgca wamaphakheji amakhoni atshisiweyo: amakhoni amhlophe kwiphakheji nganye agobe ngenxa yobushushu be-kiln.",
+    "heroCaption": "Amaphakheji amakhoni emva kokutshisa: ikhoni ngalinye liyagoba xa i-kiln isenze ubushushu obwaneleyo.",
     "exampleHeading": "Bona isebenza: i-celadon yakudala",
-    "exampleCaption": "I-“4321” ka-Bernard Leach, ihlala ibhakwa kwikhoni 10, ngamaqhezu ngobunzima.",
+    "exampleCaption": "I-“4321” ka-Bernard Leach, ihlala itshiswa kwikhoni 10, ngamaqhezu ngobunzima.",
     "material": "Material",
     "parts": "Parts",
     "unityHeading": "I-unity molecular formula yayo",
-    "exampleNote": "Ii-fluxes zidibana ibe ngu-1, ngoko nawaphi na ama-glaze anokuthelekiswa ngokufanelekileyo. Iwenziwa apha kwi-browser yakho ngekhowudi efanayo esetyenziswa yi-calculator.",
+    "exampleNote": "Ii-fluxes zidibana ibe ngu-1, ngoko naziiphi na ii-glaze zombini zinokuthelekiswa ngokufanelekileyo. Iwenziwa apha kwi-browser yakho ngekhowudi efanayo esetyenziswa yi-calculator.",
     "featuresHeading": "Yintoni eyenziwa yi-Glazecalc",
     "features": {
       "unity": {
@@ -24,15 +24,15 @@
       },
       "substitute": {
         "title": "Lungisa kwaye uthathe enye",
-        "text": "Into ayisathengiswa? Thelekisa iifomula ukuze ufumane enye esinyibilika ngendlela efanayo."
+        "text": "Into ayisathengiswa? Thelekisa iifomula ukuze ufumane enye enyibilika ngendlela efanayo."
       },
       "notebook": {
         "title": "I-studio notebook yakho",
-        "text": "Gcina iiresiphi, izinto zakho, ii-colorant, amanqaku kunye nelogi zokubhaka ndawonye kwindawo enye."
+        "text": "Gcina iiresiphi, izinto zakho, ii-colorant, amanqaku kunye nelogi zokutshisa ndawonye kwindawo enye."
       },
       "learn": {
         "title": "Funda ngokuqhubeka",
-        "text": "Izikhokelo ngolwimi olulula, ukusuka kwintoni i-glaze ukuya ekubhakeni ngokukhuselekileyo, zihlala ecaleni kwamanani."
+        "text": "Izikhokelo ngolwimi olulula, ukusuka kwintoni i-glaze ukuya ekutshiseni ngokukhuselekileyo, zihlala ecaleni kwamanani."
       }
     },
     "umfHeading": "Yintoni i-unity molecular formula?",
@@ -46,11 +46,11 @@
     "title": "Malunga ne-Glazecalc",
     "lead": "I-calculator ye-glaze yasimahla, evulekileyo, kunye ne-notebook yabenzi beemimbiza, abenzi bobugcisa bobumba nabafundi.",
     "whatHeading": "Yenza ntoni",
-    "what": "I-Glazecalc iguqula iresiphi ye-glaze, izinto kunye nobungakanani bento nganye oyilinganisayo, ibe yi-unity molecular formula yayo: ii-oxide i-glaze eyenziwe ngazo emva kokubhaka, ilinganiswe ukuze i-fluxes zidibane zibe nye. Oko kwenza iiresiphi zithelekiseke, kunceda ukucacisa indlela i-glaze eziphatha ngayo, kwaye kuncedo xa kufuneka itshintshwe into.",
-    "alongside": "Ngaphandle kwe-calculator igcina iiresiphi zakho, izinto zakho, ii-colorant kunye nezinye ii-additives, amanqaku kunye nelogi zokubhaka, iphepha leeseluleko ezisebenzayo <advice>iseluleko se-glaze</advice>, kunye <guides>nezikhokelo</guides> zabenzi beemimbiza abaqalayo, ukusuka kwintoni i-glaze ukuya ekubhakeni ngokukhuselekileyo.",
+    "what": "I-Glazecalc iguqula iresiphi ye-glaze, izinto kunye nobungakanani bento nganye oyilinganisayo, ibe yi-unity molecular formula yayo: ii-oxide i-glaze eyenziwe ngazo emva kokutshisa, ilinganiswe ukuze i-fluxes zidibane zibe nye. Oko kwenza iiresiphi zithelekiseke, kunceda ukucacisa indlela i-glaze eziphatha ngayo, kwaye kuncedo xa kufuneka itshintshwe into.",
+    "alongside": "Ngaphandle kwe-calculator igcina iiresiphi zakho, izinto zakho, ii-colorant kunye nezinye ii-additives, amanqaku kunye nelogi zokutshisa, iphepha leeseluleko ezisebenzayo <advice>iseluleko se-glaze</advice>, kunye <guides>nezikhokelo</guides> zabenzi beemimbiza abaqalayo, ukusuka kwintoni i-glaze ukuya ekutshiseni ngokukhuselekileyo.",
     "numbersHeading": "Indlela amanani aphuma ngayo",
     "numbers": "Izinto ngazinye zichazwa ngefomula yazo yekhemikhali okanye ngohlalutyo lwe-oxide, kunye ne-loss on ignition yazo: inxalenye etshisa ngaphandle kwe-kiln, njengecarbon dioxide kwi-whiting okanye amanzi kwi-kaolin. I-Glazecalc iguqula isixa ngasinye sibe ziimoles ze-oxide nganye, isebenzisa iimolecular weights ezijongeneyo, iyidibanise kwiresiphi yonke, kwaye ihlule ngenani lee-moles zee-flux zonke. Ii-colorant kunye nezinye ii-additives zidweliswa kwiresiphi kodwa zishiywe ngaphandle kwe-unity formula, njengoko kuqhelekile.",
-    "guide": "Iziphumo zisikhokelo, asiqinisekiso. Izinto ezikwiindawo ezahlukeneyo zihlukile kumthengisi nakwi-batch, kwaye ukubhaka kubalulekile njengekhemistri, ngoko vavanya yonke i-glaze. Ii-glaze zamaphezulu okutya kufuneka zivavanywe ukuba zikhupha izinto (leaching).",
+    "guide": "Iziphumo zisikhokelo, asiqinisekiso. Izinto ezikwiindawo ezahlukeneyo zihlukile kumthengisi nakwi-batch, kwaye ukutshisa kubalulekile njengekhemistri, ngoko vavanya yonke i-glaze. Ii-glaze zamaphezulu okutya kufuneka zivavanywe ukuba zikhupha izinto (leaching).",
     "builtHeading": "Yakhiwe njani",
     "built": "I-Glazecalc yaqala ngo-2017 yaza yakhiwa kwakhona ngo-2026. Yisicelo esincinci sewebhu esinye, kwaye <source>ikhowudi yomthombo ikwi-GitHub</source> phantsi kwe-MIT License.",
     "stackBrowser": "I-Angular 22 kwi-browser (standalone components kunye ne-signals), kunye ne-glaze chemistry kwi-library encinci eyabelwanwa.",
@@ -58,12 +58,12 @@
     "stackHosting": "Isebenza kwi-Docker kwi-Amazon Web Services, ngasemva kwe-nginx ene-HTTPS evela kwi-Let’s Encrypt.",
     "stackDeploy": "Ikhutshwa yi-GitHub Actions: imifanekiso yakhiwa kwaye ivavanywe kwitshintsho ngalinye, kwaye ukukhutshwa kungena kwi-AWS ngaphandle kweekhiye ezigcinwe.",
     "creditsHeading": "Abanikelayo",
-    "credits": "Iindawo kwi-Stull chart zivela kwi-Glazy’s reading yetshati ka-R. T. Stull ka-1912, nguDerek Au (Copyright (c) 2017 Derek Au, MIT License). <notices>Isaziso esipheleleyo</notices> sikwi-source.",
+    "credits": "Iindawo kwi-Stull chart zivela kwi-Glazy’s reading yetshati ka-R. T. Stull ka-1912, nguDerek Au (Copyright (c) 2017 Derek Au, MIT License). <notices>Isaziso esipheleleyo</notices> sikwikhowudi yomthombo.",
     "whoHeading": "Owayenzayo",
     "who": "I-Glazecalc yenziwe ngu-Aaron Filson. Ufumene ingxaki okanye une-ngcamango? <issues>Vula i-issue ku-GitHub</issues>.",
     "studio": "Umsebenzi wombumba ka-Aaron Filson wenziwa ku-<studio>Updraft Pottery Studio</studio> eTacoma, eWashington. Jonga umsebenzi, uze uyale into ukuba ikuthanda.",
     "languagesHeading": "Iilwimi",
-    "languages": "I-Glazecalc ikhona kula malwimi. Nganye ikhonkco ivula eli phepha ngaloo lwimi."
+    "languages": "I-Glazecalc ikhona kula malwimi. Ikhonkco ngalinye livula eli phepha ngolo lwimi."
   },
   "privacy": {
     "title": "Ubumfihlo",
@@ -79,13 +79,13 @@
     "storedPrices": "<b>Amaxabiso, ukuba uwanika:</b> oko uhlawula ngakumbi kwi-material nganye, ngekhilogram, kunye nemali esetyenziswa, ukuze kubalwe iindleko ze-batch. Ziidatha zebhizinisi, zigcinwe kunye ne-akhawunti yakho zodwa: azisoze zibe yinxalenye yeresiphi, ngoko akukho nto oyabelana ngayo ibonisa zona. Download my data ibandakanya zona, kwaye ukucima i-akhawunti kuzicima. Amaxabiso e-trial afudlulela kwi-akhawunti yakho kunye namarekhodi ayo, kwizinto ongazixabisanga, xa zombini zisemalini efanayo.",
     "storedEmailChange": "<b>Ukutshintsha imeyile yakho:</b> umhla ikheli lakho litshintsha ngawo ngokugqibela, ukuze isicelo sokucima ukungena ngezinyathelo ezimbini singathathwa kwikheli elitsha kwiintsuku ezingama-30 zilandelayo.",
     "storedSignIn": "<b>Ukungena ngezinyathelo ezimbini, ukuba uyivulile:</b> ukuba ivuliwe na; isitshixo i-authenticator app yakho esabelana ngaso ne-Glazecalc, sifihliwe; kwi-passkey nganye, ukhiye wayo womntu wonke (ongangeni ngawo wodwa) kunye nolwazi ifowuni yakho iwunikayo, igama owalinika lona, kunye nexesha yongezwa ngalo nosetyenziswa ngalo ngokugqibela; iikhowudi zakho zokuphinda ufumane, njenge-hash ekhiyiweyo kuphela, ukuze kungabikho mntu okwaziyo ukuzifunda; kwaye, ukuba umntu ufaka iphasiwedi yakho kodwa engagqibi isinyathelo sesibini, ixesha i-Glazecalc eyakuthumelela ngalo imeyile ngaleyo (kube kanye ngemini). Xa ungena, phakathi kwephasiwedi yakho nesinyathelo sesibini, iseva igcina inqaku lokungena imizuzu emi-5, kwaye iphepha libamba ithokheni emfutshane kwimemori yalo kuphela: akukho cookie entsha, akukho nto kwindawo yokugcina yebrawuza yakho.",
-    "storedSaved": "<b>Oko ugcinayo:</b> iiresiphi zakho, izinto, ii-additives, amanqaku, ilogi zokubhaka kunye neeseluleko, njengoko uzibhale. Kuwe kuphela ukuba ziyabonakala, ngaphandle kokuba wabelana ngeresiphi ngekhonkco.",
+    "storedSaved": "<b>Oko ugcinayo:</b> iiresiphi zakho, izinto, ii-additives, amanqaku, ilogi zokutshisa kunye neeseluleko, njengoko uzibhale. Kuwe kuphela ukuba ziyabonakala, ngaphandle kokuba wabelana ngeresiphi ngekhonkco.",
     "storedTrash": "<b>I-Trash kunye neenguqulelo zangaphambili:</b> oko ususa kuluhlu kulindele kwi-Trash, ngokupheleleyo, ukuze ukwazi ukukubuyisela; kwaye yonke into oyigcinayo kumarekhodi igcina irekhodi njengoko yayisenjalo ngaphambi koko, ukuze ukwazi ukuyisusa.",
     "storedShares": "<b>Iiresiphi oyabelana ngazo ngekhonkco, ukuba uyabelana:</b> yeyiphi iresiphi, ikhonkco layo lenziwe nini, kunye nokuba libonisa na amanqaku eresiphi, ngehash enye yekhonkco (hayi ikhonkco ngokwalo). Nabani na onekhonkco angabona iresiphi njengoko ikunjalo ngoku, ne-unity formula yayo, kunye namanqaku ukuba uwabonisile; akukho ikheli lakho le-imeyile, i-akhawunti yakho okanye amaxabiso. Iiresiphi ezabelwanwayo ziyagcinwa zingekho kwi-search engines, kwaye ikhonkco alifiki kwi-logs yeseva. Ukuthintela ukuxhaphaza, iiresiphi ezabelwanwayo ezivulwa kwi-IP address nganye ziyabalwa, kwimemori, imizuzu ezili-15. I-trial ayinakwabelana.",
     "storedTokens": "<b>Ii-access tokens kunye neeapps ezidibeneyo, ukuba uyenza okanye uvumele:</b> ngeyiphi na, igama layo, nto inokuyenza, nexesha yenziwe ngalo, yasetyenziswa ngalo ngokugqibela, iphelelwa ngalo nexesha yarhoxiswa ngalo; kwi-access token, kunye ne-hash yethokheni (hayi ithokheni ngokwayo) kunye neempawu zayo ezi-4 zokugqibela. Oko kugcinwa ngesicelo esidibeneyo kuchazwe phantsi kwe-“Connecting an AI app”, ngezantsi.",
-    "storedActivity": "<b>Oko ii-tokens kunye ne-apps zakhe:</b> umgca omnye kwirekhodi nalinye i-access token okanye i-app edibeneyo eyenzayo, eyitshintshayo, eyithuthela kwi-Trash, eyibuyisela okanye eyisusayo: ngexesha, yeyiphi ithokheni okanye i-app, yenzeni, kunye nesihloko serekhodi, sinqunyiwe. Akusoze kube kwitekisi yenqaku okanye enye into kwirekhodi. Utshintsho owenza kwiwebhusayithi aludwelisiwe. Ezi migca ziboniswa kwi-Connected apps nakwi-Download my data.",
+    "storedActivity": "<b>Oko ii-tokens kunye ne-apps zazenzileyo:</b> umgca omnye kwirekhodi nalinye i-access token okanye i-app edibeneyo eyenzayo, eyitshintshayo, eyithuthela kwi-Trash, eyibuyisela okanye eyisusayo: ngexesha, yeyiphi ithokheni okanye i-app, yenzeni, kunye nesihloko serekhodi, sinqunyiwe. Akusoze kube kwitekisi yenqaku okanye enye into kwirekhodi. Utshintsho owenza kwiwebhusayithi aludwelisiwe. Ezi migca ziboniswa kwi-Connected apps nakwi-Download my data.",
     "storedPending": "<b>Utshintsho olulindele imvume yakho, ukuba ucela ukuqinisekisa utshintsho:</b> xa i-access token okanye i-app edibeneyo icela ukutshintsha amarekhodi akho kwaye ukhethe ukuvuma loo tshintsho kuqala, utshintsho luyalinda: oluya kukwenza (oluquka nokuba yitekisi yenqaku okanye yeresiphi), yeyiphi ithokheni okanye i-app eyicelileyo, kunye nexesha. Nguwe kuphela onokuvuma, ungene. Iinkcukacha zalo ziyasuswa xa uvuma okanye ungavumi.",
-    "storedLimits": "<b>Imida yokuba kangaphi:</b> ukuyeka ukuqikelela kunye neeskripthi ezingapheliyo, kubalwa iinzame zokungena, ukubhalisa, izicelo zokuseta kwakhona kunye ne-trials ngeIP address okanye ngeakhawunti, ii-access tokens ezingasebenziyo ngeIP address, izicelo ezenziwe ngee-access tokens, ngeakhawunti (120 ngomzuzu kunye ne-5,000 ngemini), utshintsho olwenziwe ngee-access tokens, ngeakhawunti (60 ngomzuzu kunye ne-5,000 ngemini), amarekhodi ethokheni nganye ethuthelwa kwi-Trash, iiresiphi ezabelwanwayo ezivulwayo kunye neekhonkco zokwabelana ezingavulinto, ngeIP address, kunye nezicelo zezixhobo zabancedisi be-AI (MCP): 60 ngomzuzu kunye ne-2,000 ngemini ngeIP address, okanye 300 ngomzuzu kunye ne-20,000 ngemini ngeakhawunti xa kusetyenziswa i-access token, kunye nokutshintshwa okungaphezu kwe-10 okanye ukuhambelana ngomzuzu.",
+    "storedLimits": "<b>Imida yokuba kangaphi:</b> ukuyeka ukuqikelela kunye neeskripthi ezingapheliyo, kubalwa iinzame zokungena, ukubhalisa, izicelo zokuseta kwakhona kunye ne-trials ngeIP address okanye ngeakhawunti, ii-access tokens ezingasebenziyo ngeIP address, izicelo ezenziwe ngee-access tokens, ngeakhawunti (120 ngomzuzu kunye ne-5,000 ngemini), utshintsho olwenziwe ngee-access tokens, ngeakhawunti (60 ngomzuzu kunye ne-5,000 ngemini), amarekhodi ethokheni nganye ethuthelwa kwi-Trash, iiresiphi ezabelwanwayo ezivulwayo kunye neekhonkco zokwabelana ezingavulinto, ngeIP address, kunye nezicelo zezixhobo zabancedisi be-AI (MCP): 60 ngomzuzu kunye ne-2,000 ngemini ngeIP address, okanye 300 ngomzuzu kunye ne-20,000 ngemini ngeakhawunti xa kusetyenziswa i-access token, kunye nokutshintshwa okungadluli kwi-10 okanye ukuhambelana ngomzuzu.",
     "storedTrial": "<b>I-trial (“Try it now”):</b> akukho mameyile okanye phasiwedi, igama elenziwe ngokuzenzekelayo kuphela, njengo “speckled quiet kilns”. Ukuba ungena kwi-akhawunti kwisikhangeli esinye ngexesha le-trial, oko wakwenza kwi-trial kuya kuthi kufudlulele kwi-akhawunti.",
     "storedResets": "<b>Ukuseta kwakhona iphasiwedi kunye neekhonkco ze-imeyile:</b> ngubani i-akhawunti ecelileyo, nini, ikheli elithunyelwe kulo ikhonkco lokuqinisekisa ikheli, kunye ne-fingerprint yekhonkco ngalinye (hayi ikhonkco ngokwalo).",
     "storedLogs": "<b>Ii-logs:</b> iseva yewebhu irekhoda isicelo ngasinye: i-IP address yakho, ixesha, iphepha elicelwe kunye negama lesikhangeli sakho. I-app irekhoda iimpazamo kunye nephepha apho zenzeke khona, ingabikho ikheli lakho le-imeyile.",
@@ -279,7 +279,7 @@
   },
   "advice": {
     "title": "Iseluleko se-glaze",
-    "lead": "Iingcebiso ezisebenzayo zokuxuba, ukugcoba nokubhaka, kunye nayiphi na iseluleko sakho.",
+    "lead": "Iingcebiso ezisebenzayo zokuxuba, ukugcoba nokutshisa, kunye nayiphi na iseluleko sakho.",
     "signUp": "<signup>Create a free account</signup> okanye <signin>ngena</signin> ukuze ugcine iseluleko sakho.",
     "generalHeading": "Iseluleko jikelele",
     "tags": "Tags: {list}",
@@ -300,10 +300,10 @@
     "title": "Sebenzisa i-Glazecalc kumncedisi wakho we-AI",
     "lead": "Abancedisi be-AI abanjengo-Claude, GitHub Copilot, Cursor kunye ne-Gemini bangasebenzisa izibalo ze-Glazecalc ngokuthe ngqo, nge-Model Context Protocol (MCP).",
     "whatHeading": "Yintoni enokuyenza",
-    "what": "Ngaphandle kwe-akhawunti, umncedisi unokukhangela izinto kwi-library, asebenze i-unity formula yeresiphi, ayihlole ngokwemida yokubhaka kwayo, acebise izinto ezingena endaweni yezo zingasasebenzi, enze kwakhona iresiphi ngezinto oziqamba, aguqule phakathi kwamakhoni nobushushu, kwaye akhangele ancume izikhokelo. Akukho nto ayithumelayo egcinwayo; njengakuwo wonke amaphepha, ilogi yeseva yewebhu irekhoda isicelo ngasinye i-IP address yaso, ixesha kunye nekheli (hayi into ethunyelwe), iintsuku ezili-14.",
+    "what": "Ngaphandle kwe-akhawunti, umncedisi unokukhangela izinto kwi-library, asebenze i-unity formula yeresiphi, ayihlole ngokwemida yokutshisa kwayo, acebise izinto ezingena endaweni yezo zingasasebenzi, enze kwakhona iresiphi ngezinto oziqamba, aguqule phakathi kwamakhoni nobushushu, kwaye akhangele kwaye afunde izikhokelo. Akukho nto ayithumelayo egcinwayo; njengakuwo wonke amaphepha, ilogi yeseva yewebhu irekhoda isicelo ngasinye i-IP address yaso, ixesha kunye nekheli (hayi into ethunyelwe), iintsuku ezili-14.",
     "solve": "Unokuthi ayenze nayo iresiphi yeunity formula okanye uhlalutyo lwe-oxide oyinikezelayo, ukusuka kwizinto oziqamba, kwaye athi ikufikelele kangakanani, i-oxide nge-oxide. Xa i-akhawunti yakho idityanisiwe, unokusebenzisa izinto ozinazo.",
-    "mine": "Ngento yokufikelela ye-access token evela kwiphepha lakho le-<account>akhawunti</account>, unokufunda iiresiphi zakho, izinto, i-notebook, ilogi zokubhaka kunye nezinto ozinazo. Ithokheni eyenziwe ukufunda kuphela ayisoze itshintshe okanye isuse nto.",
-    "caution": "Ukuhlolwa kwemida ziziluleko ezivela kwimida epapashiweyo, njengakwi-app, hayiubungqina bokuba i-glaze ikhuselekile ukutya. Bhakela wonke ama-glaze, kwaye iiglaze zamaphezulu okutya kufuneka zivavanywe ukuba zikhupha izinto (leaching).",
+    "mine": "Ngento yokufikelela ye-access token evela kwiphepha lakho le-<account>akhawunti</account>, unokufunda iiresiphi zakho, izinto, i-notebook, ilogi zokutshisa kunye nezinto ozinazo. Ithokheni eyenziwe ukufunda kuphela ayisoze itshintshe okanye isuse nto.",
+    "caution": "Ukuhlolwa kwemida ziziluleko ezivela kwimida epapashiweyo, njengakwi-app, hayi ubungqina bokuba i-glaze ikhuselekile ukutya. Tshisa zonke ii-glaze, kwaye iiglaze zamaphezulu okutya kufuneka zivavanywe ukuba zikhupha izinto (leaching).",
     "writeHeading": "Ukuvumela ukuba itshintshe amarekhodi akho",
     "write": "I-token eyenziwe ukuba “Read and change” ivumela nomncedisi wakho ukugcina iresiphi ayisebenze kunye nawe, i-Glazecalc isebenza i-unity formula yayo, itshintshe enye yeeresiphi zakho okanye izinto, yongeze kwi-notebook yakho, ibeke izinto njengezikhoyo, kwaye ithuthele irekhodi kwi-Trash. Akusoze isuse nto ngonaphakade: into ethuthelwe kwi-Trash ingabuyiselwa kwiintsuku ezingama-30, kwaye utshintsho ngalunye ligcina irekhodi njengoko lalinjalo, ukuze ukwazi ukulisusa kwiwebhusayithi. Yonke into eyenziwe ngayo nganye ithokheni ibhalwe kwi-Connected apps nakwi-Download my data.",
     "writeSafely": "Yenza ithokheni enokutshintsha amarekhodi akho kumncedisi okanye kwi-script oyithembileyo kuphela, kwaye umcele ukuba achaze into ayotshintsha ngaphambi kokuyenza. Nika ixesha elifutshane elisebenzayo (ithokheni enjalo ihlala iintsuku ezili-90 okanye ngaphantsi), gcina ithokheni efundwayo kuphela yonke into enye, kwaye uyirhoxise xa umsebenzi uphelile. Khuphela idatha yakho kwiphepha lakho le-akhawunti kuqala ukuba ufuna ikopi njengoko ikunjalo.",
@@ -330,7 +330,7 @@
     "appsHeading": "Claude, ChatGPT kunye nezinye ii-app",
     "apps": "Yongeza i-custom connector ngekheli elingasentla. Xa i-app icela, ngena kwi-Glazecalc uze ukhethe ukuba ingenza ntoni, njengoko kuchaziwe ngasentla.",
     "dictationHeading": "Dikta amanqaku ee-studio yakho",
-    "dictation": "Faka i-Glazecalc studio notes skill kwi-AI app yakho, uze uthethe okanye ubhale njengoko usebenza. Iguqula oko ukuthethayo ibe ziiresiphi, ilogi zokubhaka, iziphumo zee-test tile kunye namanqaku, iyabuyisela kuwe ngamnye, kwaye iyigcina kwi-akhawunti yakho kuphela xa uthi ewe. Izwi lingelo lika-app yakho: i-Glazecalc ayiliva.",
+    "dictation": "Faka i-Glazecalc studio notes skill kwi-AI app yakho, uze uthethe okanye ubhale njengoko usebenza. Iguqula oko ukuthethayo ibe ziiresiphi, ilogi zokutshisa, iziphumo zee-test tile kunye namanqaku, iyabuyisela kuwe ngamnye, kwaye iyigcina kwi-akhawunti yakho kuphela xa uthi ewe. Izwi lingelo lika-app yakho: i-Glazecalc ayiliva.",
     "dictationNeeds": "Ifuna i-Glazecalc idityaniswe ne-“Also let it change my records” ikhethiwe, okanye ithokheni enokwenza “Read and change”. Ukuba ukhethe kwi-Connected apps ukuvuma utshintsho, ukugcinwa ngakunye kulinde imvume yakho apho nalo.",
     "dictationDownload": "Khuphela i-skill (ZIP)",
     "dictationClaude": "<b>Claude</b> (iwebhu nedesktop): vula code execution kwizicwangciso, emva koko kwi-Customize, Skills, khetha +, Create skill, Upload a skill, uze ukhethe i-ZIP. Yongeza i-Glazecalc njenge-connector nayo.",

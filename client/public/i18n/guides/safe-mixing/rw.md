@@ -11,7 +11,7 @@ Iyo uhumeka igihe kirekire, ushobora gutera **silicosis**, indwara y’ibihaha H
 
 Silica ntihinduka imyuka mu itanura, kandi ikoti y’ibirahure itose ntirimo icyago cyo guhumeka keretse iyo iteweho nk’umuyaga: ibitonyanga by’umuyaga bitwara silica kandi bikuma bikaba umukungugu (reba Gutera ikoti, hepfo). Igihe cyo kwitonda ni igihe materials zumye: gufungura imifuka, gupima, gushyira ifu mu mazi, no gusukura ibitonyanga, overspray n’ibyatembye igihe byamaze gukama bigahinduka umukungugu.
 
-### Exposure limits
+### Imipaka yo guhura n’umukungugu
 
 Amategeko y’akazi ashyiraho **exposure limit**: ingano nyinshi ya silica umukozi yemerewe guhumeka, ibarwa mu gihe cy’amasaha 8 y’umunsi, mu milligrams (mg) cyangwa micrograms (µg, ibice bya rihumbi bya milligram) kuri metero kibe y’umwuka.
 
@@ -44,7 +44,7 @@ Ubwirinzi bwinshi buturuka ku mico, si ku bikoresho. Inama ya HSE ku nganda z’
 ### Irinde ifu aho bishoboka
 
 - **Gura ikoti y’ibirahure{{en: glaze}} yiteguye gukoreshwa** igihe ikwiriye akazi kawe. Icyifuzo cya mbere cya HSE ni “Gura ikoti y’ibirahure yiteguye gukoreshwa, igihe bishoboka”, cyangwa mu buryo bw’udusate (granular) cyangwa slurry.
-- **Hitamo resiperi zifite umutekano kurushaho.** HSE isaba “amakoti y’ibirahure arimo crystalline silica nke”. Digitalfire isaba **frit** (ikirahure gikorerwa mu ruganda, gisekuye mu ifu, gishonga cyane ugereranyije na materials nyirizina) aho gukoresha barium carbonate nyirizina, kandi **stain** (ibara ry’igikoresho cy’ibumba rikozwe mu ruganda) aho gukoresha manganese, cobalt cyangwa nickel nyinshi ku mabara y’umukara.
+- **Hitamo resiperi zifite umutekano kurushaho.** HSE isaba “amakoti y’ibirahure arimo crystalline silica nke”. Digitalfire isaba **frit** (ikirahure gikorerwa mu ruganda, gisekuye mu ifu, gishonga gake cyane ugereranyije na materials zitaratwikwa) aho gukoresha barium carbonate nyirizina, kandi **stain** (ibara ry’igikoresho cy’ibumba rikozwe mu ruganda) aho gukoresha manganese, cobalt cyangwa nickel nyinshi ku mabara y’umukara.
 
 ### Igihe ukoresha ifu
 
@@ -155,7 +155,7 @@ HSE iburira ko gutera ikoti “rishobora gutanga ibihu birimo RCS” (respirable
 
 ### Ibyo gutwika bisohora
 
-Buri gutwika gusohora imyuka, ndetse no ku ibumba risanzwe. Amazi na carbon dioxide birasohoka, hamwe na “carbon monoxide nkeya” iva mu gutwika ibintu by’ibinyabuzima, kandi Dave Finkelnburg, wandikira Ceramics Monthly, avuga ko ibyago bya carbon monoxide ari “icyago cyihuta kurusha ibindi”. **Carbon monoxide** (CO) ni gaz yima umubiri umwuka wa oxygen, igatera umunaniro, kubabara umutwe no gucana amaso. Sulfur iri mu mabumba ya ball na stoneware itera impumuro y’amagi yaboze mu gutwika bisque, kandi imyuka ya sulfur itwika amaso, izuru n’ibihaha.
+Buri gutwika gusohora imyuka, ndetse no ku ibumba risanzwe. Amazi na carbon dioxide birasohoka, hamwe na “carbon monoxide nkeya” iva mu gutwika ibintu by’ibinyabuzima, kandi Dave Finkelnburg, wandikira Ceramics Monthly, avuga ko ibyago bya carbon monoxide ari “icyago cyihuta kurusha ibindi”. **Carbon monoxide** (CO) ni gaz yima umubiri umwuka wa oxygen, igatera umunaniro, kubabara umutwe n’isereri. Sulfur iri mu mabumba ya ball na stoneware itera impumuro y’amagi yaboze mu gutwika bisque, kandi imyuka ya sulfur itwika amaso, izuru n’ibihaha.
 
 Materials z’ikoti y’ibirahure zongeraho izindi. Bimwe mu bikoresho bya metal oxides bitanga imyuka, “cyane cyane copper, zinc, manganese”, ishobora gutera **metal fume fever**, indwara itera guhinda umushyitsi n’umuriro. Isasu ni “ryangiza cyane”, nk’uko Kaminuza ya Utah ibivuga, kuko “rihinduka umwuka ku bushyuhe buke ugereranyije”: iyo wagejeje ku bushyuhe bwa stoneware, “isasu rizahinduka umwuka”. Fluorspar, cryolite na lepidolite bitanga ibinyabutabire bya fluorine. Nta muntu uratangaza ibipimo byo mu matanura y’ubuhanga, ni yo mpamvu dusaba guhumuriza buri gutwika gukorwa.
 
@@ -175,7 +175,7 @@ Materials z’ikoti y’ibirahure zongeraho izindi. Bimwe mu bikoresho bya metal
 - Dusaba garaje, ububiko cyangwa icyumba cyagenewe itanura aho kuba icyumba cyo kubamo, kandi icyo ushobora gufunga ukagira abana n’amatungo kure yacyo, nk’uko Skutt ibigira inama.
 - **Intera zo kwirinda (clearances).** Inkomoko ntizihuje: Skutt isaba nibura 18 in (46 cm) uvuye ku rukuta urwo ari rwo rwose cyangwa ku kintu **combustible** (ikintu cyose gishobora gushya), mu gihe CIRMA, ikigo cy’ubwishingizi cya Connecticut, isaba 3 ft (0,9 m) uvuye ku kintu cyose gishobora gushya. Kurikiza igitabo cy’itanura ryawe; niba nta cyo ufite, kura 18 in ku nkuta na 3 ft ku kintu cyose gishobora gushya.
 - **Hasi.** Koresha hasi hatagurumana nka beto cyangwa amatafari y’ibumba, ntuzigere ukoresha ibiti, tapi cyangwa vinyl. Ibiti, impapuro n’ibishonga bigomba kuba kure y’itanura.
-- **Amashanyarazi.** CIRMA isaba umuzenguruko wihariye, nta nsinga zo kwagura cyangwa surge protectors, gucomoka hagati y’itwikwa, n’icyuma kizimya umuriro kiri mu ntera ya 25 ft (7,6 m).
+- **Amashanyarazi.** CIRMA isaba umuzenguruko wihariye, nta nsinga zo kwagura cyangwa surge protectors, gucomora hagati y’amatwikwa, n’icyuma kizimya umuriro kiri mu ntera ya 25 ft (7,6 m).
 - **Ubushyuhe bw’icyumba.** Skutt ivuga ko icyumba kigomba kuba munsi ya {{38 °C; 100 °F}}, bitabaye ibyo umugenzuzi ashobora kuzimya itanura. Kubera ko umuyoboro nta bushyuhe ukuraho, icyumba gito gishobora gukenera n’umuyaga. Ntugashyire imitwe ya sprinkler n’ibyuma bimenya ubushyuhe ku buryo bikora hejuru y’itanura ubwaryo.
 - **Icyuma gitanga impuruza ya carbon monoxide.** Nta tegeko twabonye risaba kimwe ku itanura ry’amashanyarazi, ariko gutwika ibinyabuzima bitanga CO, ni yo mpamvu impuruza mu cyumba cy’itanura no mu byumba bikikije ari intambwe y’ubwenge kandi itahenze (reba [Ntukagirire uburozi umuryango wawe](/guides/home-safety)).
 
@@ -193,7 +193,7 @@ Label: Materials zikeneye kwitonderwa cyane
 | Material                              | Icyago                                                                                                                                                                                                                                       | Ingamba zo kwirinda                                                                                         |
 | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Ibinyabutabire by’isasu na lead frits | “Ni uburozi bukabije iyo bihumetswe cyangwa biriwe”; iyo batwikwa ku bushyuhe bwa stoneware, isasu rihinduka umwuka.                                                                                                                       | Irinde; Digitalfire ivuga ko ari abahanga gusa. Fata ko ikoti ryose rititwa “lead-free” cyangwa “leadless” rirwo ririmo isasu. |
-| Barium carbonate                      | Ntishonga mu mazi ariko ishonga mu musemburo w’igifu; igira ingaruka ku mutima n’imitsi (guhinda k’umutima bidahuje, potassium nke).                                                                                                    | Barium frit cyangwa strontium aho resiperi yemera; respirator; ikintu gifite ikirango.                     |
+| Barium carbonate                      | Ntishonga mu mazi ariko ishonga muri aside yo mu gifu; igira ingaruka ku mutima n’imitsi (guhinda k’umutima bidahuje, potassium nke).                                                                                                    | Barium frit cyangwa strontium aho resiperi yemera; respirator; ikintu gifite ikirango.                     |
 | Manganese dioxide                     | Umukungugu cyangwa umwotsi bishobora gutera **manganism**, indwara y’imitsi nk’indwara ya Parkinson, akenshi nyuma y’imyaka 1 kugeza 3 yo guhura nabyo. Umwotsi ushobora gutera metal fume fever.                                             | Stains z’umukara ku kigero gito aho; huhumuriza itanura.                                                    |
 | Potassium dichromate na chrome oxide  | Chromium(VI), nk’iri muri dichromate, ni Itsinda rya IARC 1. Iryo shyirwa mu byiciro ntiribarirwa chromium(III), nk’iri muri chrome oxide.                                                                                                  | Irinde dichromate. Tubona chrome oxide ko iteye akaga gake cyane, ariko gumisha umukungugu wayo hasi.      |
 | Cobalt                                | Umunyu wa cobalt(II) ushonga: IARC 2A; cobalt(II) oxide 2B; Co₃O₄ y’umukara Itsinda 3. Cobalt carbonate ishyirwa mu byiciro na EU nk’ishobora gutera kanseri iyo ihumetswe, ishobora kwangiza uburumbuke kandi ikekwa gutera ihindagurika ry’ingirabuzimafatizo (H350i, H360F, H341). | Gumisha umukungugu hasi; stains ku mabara y’umukara.                                                         |
@@ -236,7 +236,7 @@ Borax, boric acid, soda ash na potash bishonga mu mazi, ni yo mpamvu tubifata nk
 Pictograms n’amagambo y’ibyago bikomoka kuri **GHS** (Globally Harmonized System), gahunda mpuzamahanga yo gushyira ibirango ku binyabutabire. Borax, urugero, ifite pictogram ya GHS08 y’ibyago ku buzima, signal word “Danger” n’amagambo y’ibyago H360FD, “ishobora kwangiza uburumbuke; ishobora kwangiza umwana uri mu nda”. Uko tubizi, SDS mu Bwongereza, EU, Ositaraliya na New Zealand zikoresha ibice 16 bimwe.
 
 - **Genzura uburyo silica iteye.** HSE iburira ko crystalline silica “ishobora kuba yanditswe nabi nk’‘amorphous silica’”.
-- **“Not classified” ntibivuze “ntacyo itwara”.** Ikoti y’ibirahure ryarangiye ritagira pictograms rirashobora kugira umukungugu wa silica iyo ryumye.
+- **“Not classified” ntibivuze “ntacyo itwara”.** Ikoti y’ibirahure ryarangiye ritagira pictograms riracyabyara umukungugu wa silica iyo ryumye.
 
 > [!NOTE]
 > Iyi buyobozi ikusanya inama zasohotse, ariko ntisimbura safety data sheet y’igikoresho, igitabo cy’itanura ryawe cyangwa amategeko y’aho utuye. Aho bitandukaniye n’ibyo wasomye hano, ujye ukurikiza ibyo bavuga.

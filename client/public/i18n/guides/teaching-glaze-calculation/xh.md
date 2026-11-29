@@ -25,11 +25,11 @@ Label: Iiseshoni ezintandathu
 
 - Iseshoni nganye ithatha malunga neeyure ezi-2. Iseshoni 4 ne-5 zifuna ii-calculator, nekhompyutha okanye ifowuni ene-Glazecalc kumbini ngamnye.
 - Imizekelo ebaliweyo isebenzisa ii-materials ezithengiswa eJapan namanani akwi-standard library ye-Glazecalc: i-福島長石 (Fukushima feldspar), i-whiting (石灰石, i-calcium carbonate), i-kaolin ne-silica (珪石). Sebenzisa uhlalutyo lomthengisi wakho apho unalo: yilongeze kwi-[Materials page](/material), kwaye amanani ayatshintsha, kodwa hayi indlela.
-- Ukudubula ku-SK 8, {{2282 °F; 1250 °C}} ngokwegama. Sebenzisa i-cone edutyulwa yiklasi yakho; [Ukutshisa nge-SK cones](/guides/firing#sk-cones) ichaza amanani e-SK.
+- Ukutshisa ku-SK 8, {{2282 °F; 1250 °C}} ngokwegama. Sebenzisa i-cone etshiswa yiklasi yakho; [Ukutshisa nge-SK cones](/guides/firing#sk-cones) ichaza amanani e-SK.
 - Ukuprinta i-worksheet okanye i-tile map, printa eli phepha kwi-browser yakho. Ukugcina ii-recipes, ii-blends namanqaku kufuna i-akhawunti yasimahla.
 
 > [!WARNING]
-> Iiseshoni 1, 3 ne-6 ngumsebenzi waselabhoratri: ukulinganisa ii-materials ezomileyo nokudubula. Ngaphambi kokuba nabani na alinganise i-material, funda [Izinto ezibaluleke ngakumbi ozenzayo rhoqo](/guides/safe-mixing#habits). Uthuli lwe-glaze eyomileyo yeyona ngozi inkulu.
+> Iiseshoni 1, 3 ne-6 ngumsebenzi waselabhoratri: ukulinganisa ii-materials ezomileyo nokutshisa. Ngaphambi kokuba nabani na alinganise i-material, funda [Izinto ezibaluleke ngakumbi ozenzayo rhoqo](/guides/safe-mixing#habits). Uthuli lwe-glaze eyomileyo yeyona ngozi inkulu.
 
 ## Iseshoni 1: Ii-materials kunye nee-triaxial tiles {#materials}
 
@@ -46,11 +46,11 @@ Label: Iiseshoni ezintandathu
 
 - Ibhegi nganye ye-福島長石, i-whiting, i-kaolin ne-silica, okanye ii-materials iklasi yakho enazo.
 - I-[triaxial tile map](#tile-maps) engezantsi, iprintiweyo, kunye nee-test tiles ezingama-21 kumfundi ngamnye kunxantathu ngamnye.
-- Ii-tiles ezidubulweyo ze-triaxial yangaphambili, ukuba unazo, ukuze zidluliselwe.
+- Ii-tiles ezitshisiweyo ze-triaxial yangaphambili, ukuba unazo, ukuze zidluliselwe.
 
 ### Umzekelo obaliweyo
 
-Uhlalutyo lwe-material nganye, oluvela kwi-library ye-Glazecalc, lunika ii-oxides ezishiywayo emva kokudubula. I-loss on ignition (LOI) yiloo nto itshayo iphele.
+Uhlalutyo lwe-material nganye, oluvela kwi-library ye-Glazecalc, lunika ii-oxides ezishiywayo emva kokutshisa. I-loss on ignition (LOI) yiloo nto itshayo iphele.
 
 Table: Ii-materials ezine kunye nento eziyizisayo (ipesenti ngobunzima, ukusuka kwi-library)
 Label: Ii-materials ezine
@@ -70,7 +70,7 @@ I-feldspar yodwa inyibilika ku-SK 8 ibe yiglasi eqinileyo; i-whiting yodwa ayiny
 
 1. Vula i-material nganye kwi-[Materials page](/material), okanye kwiphepha layo likawonkewonke, njenge-[Fukushima Feldspar](/materials/fukushima-feldspar). Qaphela ukuba ziziphi ii-oxides ezizisayo.
 2. Yenza ii-recipes ezintathu: i-福島長石 90 kunye ne-kaolin 10, i-whiting 90 kunye ne-kaolin 10, kunye ne-silica 90 kunye ne-kaolin 10. Kwi-[Blends](/blends), khetha **Triaxial (3 recipes)** kunye nemigca eyi-6: ii-tiles ezingama-21, ezifana nemephu engezantsi.
-3. Khetha i-batch ye-tile nganye uze u-**Print** oko kuza kulinganiswa. Emva kokudubula, gcina ii-tiles ozithandayo njengee-recipes ukusuka kumzobo wee-tiles.
+3. Khetha i-batch ye-tile nganye uze u-**Print** oko kuza kulinganiswa. Emva kokutshisa, gcina ii-tiles ozithandayo njengee-recipes ukusuka kumzobo wee-tiles.
 
 ### I-worksheet
 
@@ -145,7 +145,7 @@ Label: I-worksheet 2
 ### Hlolo
 
 - Zingaphi ii-grams ezinye i-mole ye-SiO₂ ezilinganisayo, kwaye oko kubalwa njani?
-- Kutheni i-20 g ye-whiting ishiya ngaphantsi kwe-20 g kwi-glaze edubulweyo?
+- Kutheni i-20 g ye-whiting ishiya ngaphantsi kwe-20 g kwi-glaze etshisiweyo?
 - Kutheni sithelekisa ii-oxides ngee-moles, kungekhona ngee-grams?
 
 ## Iseshoni 3: Ukufunda i-unity formula {#reading-the-formula}
@@ -181,11 +181,11 @@ Label: I-unity formula
 - I-silica kwi-alumina yi-3.45 ÷ 0.43, malunga ne-8: i-glossy glaze eqhelekileyo.
 - I-calcium yeyona nto ininzi kwi-flux, njengokuba kunjalo kwi-lime glazes ezininzi zaseJapan (石灰釉).
 
-Ishathi ene-silica ngokuthe tye ne-alumina ngokunyuka ibeka i-glaze nganye njengendawo. Iimvavanyo zika-Seger neshathi lika-Stull lango-1912 zilolu hlobo, kwaye i-釉性状図 idweba ii-tiles zeklasi ngokwayo ezidubulweyo kuyo. I-recipe page ye-Glazecalc izoba i-Stull chart, kwaye le glaze ihlala kwindawo yayo e-bright. Iindawo zika-Stull zivela kwii-fluxes zakhe nokudubula kwakhe: sisikhokelo, hayi uqikelelo. I-[tile grid](#tile-maps) engezantsi ivumela iklasi ukuba izobe ishathi layo ngokudubula kwayo.
+Ishathi ene-silica ngokuthe tye ne-alumina ngokunyuka ibeka i-glaze nganye njengendawo. Iimvavanyo zika-Seger neshathi lika-Stull lango-1912 zilolu hlobo, kwaye i-釉性状図 idweba ii-tiles zeklasi ngokwayo ezitshisiweyo kuyo. I-recipe page ye-Glazecalc izoba i-Stull chart, kwaye le glaze ihlala kwindawo yayo e-bright. Iindawo zika-Stull zivela kwii-fluxes zakhe nokutshisa kwakhe: sisikhokelo, hayi uqikelelo. I-[tile grid](#tile-maps) engezantsi ivumela iklasi ukuba izobe ishathi layo ngokutshisa kwayo.
 
 ::stull-chart
 
-Ukufaka umbala kwi-glaze eyenziwe ngaphambili ongayaziyo iresiphi yayo, i-Glazecalc ayikwazi ukubala ifomula yayo. Yongeza i-colorant phezu kwe-100 endaweni yoko: i-100 g ye-glaze eyomileyo kunye ne-1, 2 kunye ne-3 g ye-iron oxide, i-tile enye nganye, idutyulwe kwi-oxidation nakwi-reduction.
+Ukufaka umbala kwi-glaze eyenziwe ngaphambili ongayaziyo iresiphi yayo, i-Glazecalc ayikwazi ukubala ifomula yayo. Yongeza i-colorant phezu kwe-100 endaweni yoko: i-100 g ye-glaze eyomileyo kunye ne-1, 2 kunye ne-3 g ye-iron oxide, i-tile enye nganye, itshiswe kwi-oxidation nakwi-reduction.
 
 ### Kwi-Glazecalc
 
@@ -321,7 +321,7 @@ Label: I-worksheet 5
 ## Iseshoni 6: I-clay body kunye nee-glaze defects {#body-and-defects}
 
 > [!WARNING]
-> I-glaze edubulweyo ingakhuphela iintsimbi ekutyeni nakwiselo, kwaye ingabonakala ifanelekile ngelixa isenza oko. Ii-glaze eziphezulu kwi-barium okanye ezine-copper, kunye nayiphi na i-glaze ene-lead (Pb), zingakwazi uku-leach. Kuphela yi-laboratory leach test yembiza edubulweyo ebonisa oko ikukhuphayo; akukho kubala kunokwenza oko. Funda [Ukhuseleko lokutya](/guides/glazing-basics#food-safety) kunye ne-[Izinto ezifuna ukhathalelo oluninzi](/guides/safe-mixing#materials).
+> I-glaze etshisiweyo ingakhuphela iintsimbi ekutyeni nakwiselo, kwaye ingabonakala ifanelekile ngelixa isenza oko. Ii-glaze eziphezulu kwi-barium okanye ezine-copper, kunye nayiphi na i-glaze ene-lead (Pb), zingakwazi uku-leach. Kuphela yi-laboratory leach test yembiza etshisiweyo ebonisa oko ikukhuphayo; akukho kubala kunokwenza oko. Funda [Ukhuseleko lokutya](/guides/glazing-basics#food-safety) kunye ne-[Izinto ezifuna ukhathalelo oluninzi](/guides/safe-mixing#materials).
 
 ### Iinjongo
 
@@ -331,13 +331,13 @@ Label: I-worksheet 5
 
 ### Lungiselela
 
-- Ii-test bars ze-clay body yakho, eziphawulwe nge-100 mm ukwahlukana ngelixa zimanzi, ezidubulweyo nezingadutyulwanga.
+- Ii-test bars ze-clay body yakho, eziphawulwe nge-100 mm ukwahlukana ngelixa zimanzi, ezitshisiweyo nezingatshiswanga.
 - Ii-tiles ezinee-defects, ukuba unazo: crazing, crawling, pinholes, running.
 
 ### Umzekelo obaliweyo
 
-- **Ukushwabana (Shrinkage)**: (ubude obuphawulweyo − ubude obububulweyo) ÷ ubude obuphawulweyo × 100. Iimpawu ezahlukene nge-100 mm ezilinganisa 88 mm emva kokudubula: 12% yokushwabana.
-- **Ukufunxa amanzi (Water absorption)**: (ubunzima emva kokuntywiliselwa − ubunzima obomileyo) ÷ ubunzima obomileyo × 100. I-bar edubulweyo eyi-50.0 g elinganisa 50.6 g emva kokuntywiliselwa: 1.2%.
+- **Ukushwabana (Shrinkage)**: (ubude obuphawulweyo − ubude obububulweyo) ÷ ubude obuphawulweyo × 100. Iimpawu ezahlukene nge-100 mm ezilinganisa 88 mm emva kokutshisa: 12% yokushwabana.
+- **Ukufunxa amanzi (Water absorption)**: (ubunzima emva kokuntywiliselwa − ubunzima obomileyo) ÷ ubunzima obomileyo × 100. I-bar etshisiweyo eyi-50.0 g elinganisa 50.6 g emva kokuntywiliselwa: 1.2%.
 
 Table: Ii-defects, oonobangela kunye nesilungiso sokuqala kwi-unity formula
 Label: Ii-defects
@@ -348,7 +348,7 @@ Label: Ii-defects
 | Shivering | I-glaze ishwabana kancinci kakhulu kune-body              | K₂O ne-Na₂O eninzi                                         |
 | Running   | Alumina encinci kakhulu, okanye ingqingqwa kakhulu        | Alumina eninzi; umaleko obhityileyo                        |
 | Crawling  | I-bisque enothuli, okanye umaleko ongqingqwa oqhekekileyo | Coca i-bisque; umaleko obhityileyo                         |
-| Pinholes  | Ibhabhuli yegesi engazange iphole                         | I-hold phezulu kokudubula; umaleko obhityileyo             |
+| Pinholes  | Ibhabhuli yegesi engazange iphole                         | I-hold phezulu kokutshisa; umaleko obhityileyo             |
 
 [Glaze fit kunye ne-defects](/guides/glazing-basics#fit-and-defects) ichaza nganye, kunye ne-ice-water test ye-crazing. Musa ukusebenzisa izitya ezine-crazing okanye ezine-shivering ekutyeni okanye esiselweni.
 
@@ -379,7 +379,7 @@ Label: I-worksheet 6
 
 ### I-triaxial map: ii-glaze ezingama-42
 
-Oonxantathu ababini bee-tiles ezingama-21, ukusuka kulungelelwaniso lwe-Blends olunemigca eyi-6: i-tile 1 phezulu (feldspar), umgca osezantsi ukusuka kwi-whiting (ekhohlo) ukuya kwi-silica (ekunene). Unxantathu II ngunxantathu I one-1 g ye-red iron oxide phezu kwe-100 g nganye, ejika ibe yi-celadon (青磁) kwi-reduction. Idutyulwe kwi-oxidation nakwi-reduction, loo nto zii-tiles ezingama-84. Imilinganiselo zii-grams nge-100 g.
+Oonxantathu ababini bee-tiles ezingama-21, ukusuka kulungelelwaniso lwe-Blends olunemigca eyi-6: i-tile 1 phezulu (feldspar), umgca osezantsi ukusuka kwi-whiting (ekhohlo) ukuya kwi-silica (ekunene). Unxantathu II ngunxantathu I one-1 g ye-red iron oxide phezu kwe-100 g nganye, ejika ibe yi-celadon (青磁) kwi-reduction. Itshiswe kwi-oxidation nakwi-reduction, loo nto zii-tiles ezingama-84. Imilinganiselo zii-grams nge-100 g.
 
 Table: I-triaxial map: 福島長石, whiting ne-silica, kunye ne-10 kaolin kwi-tile nganye
 Label: I-triaxial map

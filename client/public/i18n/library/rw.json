@@ -1,6 +1,6 @@
 {
   "common": {
-    "formulaHelp": "Andika formula ukoresheje imibare isanzwe, nk’uko {typed}: imibare igaragara nk’inyuguti ziri munsi, {shown}. Kugira ngo uhuze ibice bya formula, nk’uko biri muri {joined}, kopi aka kadomo:",
+    "formulaHelp": "Andika formula ukoresheje imibare isanzwe, nk’uko {typed}: imibare igaragara nk’inyuguti ziri munsi, {shown}. Kugira ngo uhuze ibice bya formula, nk’uko biri muri {joined}, kora kopi y’aka kadomo:",
     "relatedTo": "Bifitanye isano na",
     "notes": "Ibyanditswe",
     "loi": "Loss on ignition (LOI), %",
@@ -18,11 +18,11 @@
     "save": "Bika",
     "elements": "Ibintu (elements)",
     "removeNote": "Resiperi zabitswe zifite kopi yazo bwite, ntizizahinduka.",
-    "saveFailed": "Ikosa: gusaba seriveri ntibyagenze."
+    "saveFailed": "Ikosa: gusaba seriveri ntibyashobotse."
   },
   "material": {
     "title": "Materials",
-    "lead": "Ibikoresho fatizo byawe bwite, byandikwa nk’formula y’imiti cyangwa nk’oxide analysis.",
+    "lead": "Ibikoresho fatizo byawe bwite, byandikwa nka formula y’imiti cyangwa nk’oxide analysis.",
     "newHeading": "Ongeramo material",
     "name": "Izina",
     "rawFormula": "raw formula",

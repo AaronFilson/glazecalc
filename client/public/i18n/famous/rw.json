@@ -3,12 +3,12 @@
   "index": {
     "crumb": "Amakoti azwi",
     "title": "Amakoti azwi",
-    "lead": "Amakoti azwi ku isi yose, buri kimwe gikozwe mu bikoresho gakondo byo mu gace kayo, hamwe na unity formula yacyo n’verisiyo ikozwe mu bikoresho bigurishwa aho uri.",
+    "lead": "Amakoti azwi ku isi yose, buri kimwe gikozwe mu bikoresho gakondo byo mu gace kayo, hamwe na unity formula yacyo na verisiyo ikozwe mu bikoresho bigurishwa aho uri.",
     "listHeading": "Amakoti",
     "more": "Andi makoti ari kuza: buri kimwe cyongerwaho igihe resiperi yacyo n’ibikoresho byacyo bishingiye ku masoko nibura atatu yasomwe."
   },
   "glaze": {
-    "lead": "Ikoti rizwi ({native}): resiperi yaryo gakondo cyangwa isesengura ryaryo, itwikwa ryaryo, n’verisiyo ikozwe mu bikoresho bigurishwa aho uri.",
+    "lead": "Ikoti rizwi ({native}): resiperi yaryo gakondo cyangwa isesengura ryaryo, itwikwa ryaryo, na verisiyo ikozwe mu bikoresho bigurishwa aho uri.",
     "aboutHeading": "Ibyerekeye {name}",
     "nativeName": "Izina ry’aho rikomoka",
     "origin": "Aho rikomoka",
@@ -44,7 +44,7 @@
     "proposal": "Materials bwite by’igitekerezo",
     "pick": "Hitamo…",
     "untested": "Byabazwe, ntibiratwikwa mu kigeragezo.",
-    "testFirst": "Twika test tiles mbere yo kuyikoresha ku gikoresho icyo ari cyo cyose, kandi upime aho ibiryo bikora ku leaching.",
+    "testFirst": "Twika test tiles mbere yo kuyikoresha ku gikoresho icyo ari cyo cyose, kandi upime aho ibiryo bikora ukoresheje ikizamini cyo gusohora ibyuma (leach test).",
     "untestedNote": "Byabazwe, ntibiratwikwa mu kigeragezo: twika test tiles mbere yo gukoresha.",
     "close": "Yegera cyane formula y’ikigero.",
     "fair": "Yegera buhoro formula y’ikigero.",

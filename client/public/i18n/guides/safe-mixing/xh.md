@@ -5,9 +5,9 @@ lead: Indlela yokugcina uthuli lwe-glaze kude neephaphu zakho nomsi we-kiln kude
 
 ## Ingozi enkulu: uthuli {#the-main-hazard}
 
-Ingozi enkulu yexesha elide kumsebenzi we-glaze luthuli, ngakumbi i-**respirable crystalline silica**: amasuntswana equartz okanye e-cristobalite (iifom zekristale ze-silica) amancinci ngokwaneleyo ukuba angene ngaphakathi kweephaphu. I-crystalline silica inokwenza malunga ne-10 ukuya kwi-60% yobunzima obomileyo be-glaze, kwaye uninzi lodongo (ngaphandle kwe-kaolin) kunye neefeldspar ezininzi nazo zinequartz encinci. I-Health and Safety Executive (HSE) yase-UK ithi olu luthuli "lucolekile kakhulu kwaye aluboni phantsi kokukhanya okuqhelekileyo", ngoko indawo ebonakala icocekile ayisiyo ubungqina bokuba umoya ucocekile.
+Ingozi enkulu yexesha elide kumsebenzi we-glaze luthuli, ngakumbi i-**respirable crystalline silica**: amasuntswana equartz okanye e-cristobalite (iifom zekristale ze-silica) amancinci ngokwaneleyo ukuba angene ngaphakathi kweephaphu. I-crystalline silica inokwenza malunga ne-10 ukuya kwi-60% yobunzima obomileyo be-glaze, kwaye uninzi lodongo (ngaphandle kwe-kaolin) kunye neefeldspar ezininzi nazo zinequartz ecolekileyo. I-Health and Safety Executive (HSE) yase-UK ithi olu luthuli "lucolekile kakhulu kwaye aluboni phantsi kokukhanya okuqhelekileyo", ngoko indawo ebonakala icocekile ayisiyo ubungqina bokuba umoya ucocekile.
 
-Xa uliphefumla ixesha elide, lunokubangela i-**silicosis**, isifo samaphaphu ekuthiwa yi-HSE sisifo "esibuhlungu kwaye singasoze silungiswe" nesinokubangela "ukukhubazeka okungapheliyo nokufa kwangethuba". Lunokubangela nesifo se-**COPD** (chronic obstructive pulmonary disease: ukuqhuba kwe-bronchitis kunye ne-emphysema ixesha elide), esiyandiswa ngumsi wokubhema. I-IARC, ilungu le-World Health Organization elijongene nomdlavuza, ibeka i-crystalline silica ephefumlelwayo kwi-Group 1, "ibangela umdlavuza kubantu".
+Xa uliphefumla ixesha elide, lunokubangela i-**silicosis**, isifo samaphaphu ekuthiwa yi-HSE sisifo "esinzulu nesingasenyangekiyo" nesinokubangela "ukukhubazeka okungapheliyo nokufa kwangethuba". Lunokubangela nesifo se-**COPD** (chronic obstructive pulmonary disease: ukuqhuba kwe-bronchitis kunye ne-emphysema ixesha elide), esiyandiswa ngumsi wokubhema. I-IARC, ilungu le-World Health Organization elijongene nomdlavuza, ibeka i-crystalline silica ephefumlelwayo kwi-Group 1, "ibangela umdlavuza kubantu".
 
 I-silica ayiguquki ibe ngumsi kwi-kiln, kwaye i-glaze emanzini ayisiyo ingozi yokuphefumla, ngaphandle kokuba ifafazwe: umphunga ofafazwayo uthwala i-silica kwaye uyomisa ube luthuli (bona Spraying, ngezantsi). Amaxesha okufanele uqaphele ngawo yeyokuba izinto zomile: xa uvula iisaka, xa ulinganisa, xa uxuba impuphu emanzini, kunye xa uhlamba iitrepho, i-overspray kunye nento eyoliweyo xa seziye zomile zaba luthuli kwakhona.
 
@@ -44,7 +44,7 @@ Uninzi lokhuseleko luvela kwizinto ozenzayo rhoqo, hayi kwizixhobo. Icebiso le-H
 ### Phepha impuphu apho unokwenza khona
 
 - **Thenga i-glaze exutywe sele emanzini** xa ihambelana nomsebenzi wakho. Icebiso lokuqala le-HSE ngu "Thenga i-glaze elungele ukusetyenziswa, xa kunokwenzeka", okanye ifom enamaqhuqhuqhu okanye ye-slurry.
-- **Khetha iiresiphi ezikhuselekileyo.** I-HSE icebisa "ii-glaze ezine-crystalline silica encinci". I-Digitalfire icebisa i-**frit** (iglasi eyenziwe kwifektri egayiwe yaba yimpuphu, ayisasazeki kakhulu kunezinto ezingacutshungulwanga) esikhundleni se-raw barium carbonate, kunye ne-**stain** (umbala wodongo owenziwe ngomntu) esikhundleni sezixa ezikhulu ze-manganese, cobalt okanye nickel kwimibala emnyama.
+- **Khetha iiresiphi ezikhuselekileyo.** I-HSE icebisa "ii-glaze ezine-crystalline silica encinci". I-Digitalfire icebisa i-**frit** (iglasi eyenziwe kwifektri egayiwe yaba yimpuphu, enganyibiliki kakhulu xa ithelekiswa nezinto ezikrwada (raw materials)) esikhundleni se-raw barium carbonate, kunye ne-**stain** (umbala wodongo owenziwe ngomntu) esikhundleni sezixa ezikhulu ze-manganese, cobalt okanye nickel kwimibala emnyama.
 
 ### Xa usebenzisa impuphu
 
@@ -99,7 +99,7 @@ I-HSE ithi i-respirator "ngokuqhelekileyo ayifuneki" apho ukulinganisa nokuxuba 
 
 - uvula iisaka okanye uthele impuphu;
 - ulinganise iimpuphu kwaye uzixube emanzini;
-- ukhwebule, ugcobe okanye ugaye i-glaze eyomileyo okanye i-bisque;
+- ukhuhle (scrape), ugcobe okanye ugaye i-glaze eyomileyo okanye i-bisque;
 - wenze nawuphi na umsebenzi wokucoca owomileyo, okanye ukhuphe i-vacuum;
 - fafaza i-glaze (kwi-booth: jonga ngezantsi).
 
@@ -116,7 +116,7 @@ Uthuli oluhlala phezu kwemigangatho, kwiibhenshi nakwiimpahla luphinda lubuyele 
 ### Coca ngamanzi
 
 - **Sebenzisa i-mop kwaye usule ngamanzi.** I-University of Utah icebisa ukuba imigangatho nezindawo zokusebenza zicocwe ngamanzi ngemihla yonke, kwaye i-Health and Safety Executive (HSE) yase-UK icela iindawo zokusebenza ukuba zihlanjwe ekupheleni kwemini nganye. Ekhaya, sicebisa ukusula nokucoca nge-mop emva komsebenzi wokuxuba nganye.
-- **Ungalokothi usuke womile, ungasebenzisi brashi eyomileyo okanye umoya ocinezelweyo.** I-OSHA iyazithintela ezi ndlela apho zongeza ekuvezweni, kwaye i-HSE ithi ungalokothi usule okanye uwuphepha ngomoya uthuli esikhumbeni okanye kwiimpahla.
+- **Ungalokothi utshayele womile, ungasebenzisi brashi eyomileyo okanye umoya ocinezelweyo.** I-OSHA iyazithintela ezi ndlela apho zongeza ekuvezweni, kwaye i-HSE ithi ungalokothi usule okanye uwuvuthele ngomoya uthuli esikhumbeni okanye kwiimpahla.
 - **Sebenzisa i-vacuum kuphela enoyilo oluyilelwe uthuli oluncinci olunobungozi:** i-**HEPA** e-US (ifilta ebamba ubuncinane i-99.97% wamasuntswana aneyunithi ye-0.3 µm ububanzi), okanye ubuncinane i-**dust Class M** e-UK nase-EU. Kwezinye iindawo, khangela isilinganiso esilinganayo. Ii-vacuum eziqhelekileyo zevenkile okanye zasekhaya azinakulinganiswa ngolo hlobo, ngoko asizisebenzisi, kuba uthuli oluncinci lunokudlula lukhuphe ngaphandle kwe-exhaust. Yambathe i-respirator xa ukhupha uthuli kuyo.
 
 ### Iimpahla, ukutya nezandla
@@ -142,7 +142,7 @@ Akukho mthombo onika iinani lomoya we-hood yabantu abazonwabisayo. Ngaphandle kw
 
 ### Spraying
 
-I-HSE ilumkisa ukuba ukufafaza "kunokuvelisa umphunga oqulathe i-RCS" (respirable crystalline silica), kwaye ukuba "umphunga we-glaze uyoma ngokukhawuleza ube luthuli". Zonke iimithombo esizifumeneyo zithi mayifafazwe kuphela ngaphakathi kwe-booth enemoya.
+I-HSE ilumkisa ukuba ukufafaza "kunokuvelisa umphunga oqulathe i-RCS" (respirable crystalline silica), kwaye ukuba "umphunga we-glaze uyoma ngokukhawuleza ube luthuli". Yonke imithombo esiyifumeneyo ithi makufafazwe kuphela ngaphakathi kwe-booth enemoya.
 
 - I-HSE ifuna i-enclosure enomoya okhutshwayo kwaye, "xa kunokwenzeka, i-water-backed booth", ebamba i-overspray emanzini.
 - Sebenzisa i-turntable kwi-booth, yambatha iiglavu ze-nitrile kunye ne-respirator, kwaye uhlambe i-booth kunye nefilta yayo ngaphambi kokuba i-overspray yome.
@@ -192,7 +192,7 @@ Label: Izinto ezifuna ukhathalelo oluninzi
 
 | Into                                   | Ingozi                                                                                                                                                                                                                                                                    | Ukuqaphela                                                                                                                                          |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Lead compounds and lead frits          | "Inetyhefu eninzi ngokuphefumla okanye ngokuginya"; xa ishiswa ukuya kumaqondo e-stoneware, i-lead iyaphuma ibe ngumphunga.                                                                                                                                               | Yiphephe; i-Digitalfire ithi ngabachwephesha kuphela. Cinga ukuba nayiphi na i-glaze engagqitywanga ngokuthi "lead-free" okanye "leadless" inelead. |
+| Lead compounds and lead frits          | "Inetyhefu eninzi ngokuphefumla okanye ngokuginya"; xa ishiswa ukuya kumaqondo e-stoneware, i-lead iyaphuma ibe ngumphunga.                                                                                                                                               | Yiphephe; i-Digitalfire ithi ngabachwephesha kuphela. Cinga ukuba nayiphi na i-glaze engabhalwanga ngokuthi "lead-free" okanye "leadless" inelead. |
 | Barium carbonate                       | Ayinyibiliki emanzini kodwa iyanyibilika kwi-asidi yesisu; ichaphazela intliziyo nemisipha (ukuntliziyo engalinganiyo, i-potassium ephantsi).                                                                                                                             | I-barium frit okanye i-strontium apho iresiphi ivumela; i-respirator; isikhongozeli esinelebheli.                                                   |
 | Manganese dioxide                      | Uthuli okanye umsi kunokubangela **manganism**, isifo senkqubo yemizwa efana ne-Parkinson’s disease, ngokuqhelekileyo emva kweminyaka eyi-1 ukuya kwe-3 yokuvezwa. Umsi unokubangela metal fume fever.                                                                    | Ii-stain ezimnyama ngamaxabiso asezantsi endaweni yoko; khupha i-kiln.                                                                              |
 | Potassium dichromate and chrome oxide  | I-Chromium(VI), njenge-dichromate, yi-IARC Group 1. Olo luhlu alubandakanyi i-chromium(III), njenge-chrome oxide.                                                                                                                                                         | Phephe i-dichromate. Siyiphatha i-chrome oxide njengeyingozi encinci ngakumbi, kodwa gcina uthuli lwayo luphantsi.                                  |
@@ -219,7 +219,7 @@ I-borax, i-boric acid, i-soda ash kunye ne-potash ziyanyibilika emanzini, ngoko 
 - **Yambatha iiglavu** zeglaze emanzini okanye eyomileyo; i-Utah ithi "kufuneka zambathwe". I-Health and Safety Executive (HSE) yase-UK icacisa i-nitrile yokufafaza. Akukho mthombo owathelekisa izinto zeeglavu, ngoko sicebisa i-nitrile yawo wonke umsebenzi weglaze.
 - **Ii-barrier cream azisiyo iiglavu.** I-HSE ithi: "'Barrier creams' azisiyo 'liquid gloves'".
 - Uthuli lwe-silica nomsebenzi omanzi zombini zibangela **contact dermatitis** (isikhumba esibomvu, esibuhlungu, esiqhekekileyo), kwaye isikhumba esiqhekekileyo sivumela izinto ukuba zingene. Hlamba ngamanzi afudumeleyo nesepha ethambileyo, kwaye usebenzise ikhrimu yasemva komsebenzi.
-- **Gubungela iinqatha.** Iikhompawundi ze-barium, umzekelo, azicingelwa ukuba zidlula esikhumbeni esipheleleyo, kodwa zinokudlula esiqhekekileyo.
+- **Gubungela amanxeba asikweyo.** Iikhompawundi ze-barium, umzekelo, azicingelwa ukuba zidlula esikhumbeni esipheleleyo, kodwa zinokudlula esiqhekekileyo.
 
 ### Amehlo
 

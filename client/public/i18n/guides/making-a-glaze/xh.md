@@ -36,7 +36,7 @@ Isaka elijongeneyo lingu-**50 lb (22.7 kg)** e-US kwaye ngu-**25 kg (55 lb)** kw
 
 ### Iseti yokuqala
 
-Uluhlu oluyisiseko lwe-Glazy lwanoba yiphi na ubushushu yi-silica, i-kaolin, i-feldspar, i-whiting, i-zinc oxide, kunye ne-dolomite okanye i-talc. Uninzi lwee-glaze ze-mid-fire (i-cone 5 ukuya ku-6) lufuna nobhoron, ngokuqhelekileyo ovela kwi-frit, i-Glazy ithi "ihambelana kwaye ayinyibiliki kakhulu kunee-borate ezingacutshungulwanga". Iseti engezantsi yicebiso lethu, elithathwe kuluhlu lwe-Glazy nakuluhlu lweforam. I-[Glazing basics](/guides/glazing-basics) icacisa ukuba yintoni enye nenye izinto eyenzayo.
+Uluhlu oluyisiseko lwe-Glazy lwanoba yiphi na ubushushu yi-silica, i-kaolin, i-feldspar, i-whiting, i-zinc oxide, kunye ne-dolomite okanye i-talc. Uninzi lwee-glaze ze-mid-fire (i-cone 5 ukuya ku-6) lufuna nobhoron, ngokuqhelekileyo ovela kwi-frit, i-Glazy ithi "ihambelana kwaye ayinyibiliki kakhulu kunee-borate ezingacutshungulwanga". Iseti engezantsi yicebiso lethu, elithathwe kuluhlu lwe-Glazy nakuluhlu lweforam. I-[Glazing from first principles](/guides/glazing-basics) icacisa ukuba yintoni enye nenye izinto eyenzayo.
 
 Table: Iseti yokuqala yezinto zokwakha (icebiso lethu)
 Label: Iseti yokuqala
@@ -150,7 +150,7 @@ Amanzi nawo ahluka, kwaye i-Digitalfire ithi aguqula indlela i-slurry eziphatha 
 
 ### Ukuhlunga
 
-I-**sieve** yiscreen yemesh kwifreyimu. Ukutyhala i-glaze ngebrashi ngaphezulu kwayo kwaphula amaqhuma awushiyayo ukuxuba kwaye kubambe amaqhekeka asenokudubula njenge-specks. Kuphezulu inombolo ye-**mesh**, kokukhona iscreen icocekileyo: i-mesh ye-80 inezikhala malunga ne-0.18 mm, kwaye i-mesh ye-100 malunga ne-0.15 mm.
+I-**sieve** yiscreen yemesh kwifreyimu. Ukutyhala i-glaze ngebrashi ngaphezulu kwayo kwaphula amaqhuma awushiyayo ukuxuba kwaye kubambe amaqhekeka asenokutshisa njenge-specks. Kuphezulu inombolo ye-**mesh**, kokukhona iscreen icocekileyo: i-mesh ye-80 inezikhala malunga ne-0.18 mm, kwaye i-mesh ye-100 malunga ne-0.15 mm.
 
 Imithombo icebisa iimesh ezahlukeneyo. U-Zakin uhlunga kabini nge-mesh ye-50 okanye ye-80. U-Derek Au usebenzisa i-mesh ye-120 kuninzi lweeglaze, ngokukodwa ezinecobalt okanye iron: iipasi ezintathu nge-mesh ye-80 zashiya i-iron specks kwi-celadon enye, kwaye ipasi enye nge-mesh ye-120 yayilulungisa. Ugcina i-mesh ye-60 ukuya kwi-80 kwii-ash glaze nakwezinye ezinezinto ezikhulu. I-Potterycrafts, e-UK, icebisa i-mesh ye-60 ukuya kwi-80. Ukhetho olukhuselekileyo:
 
@@ -193,7 +193,7 @@ Ukuhlola i-glaze yokucwilisa ngeliso, i-AMACO icwilisa imizuzwana emi-5 kwaye ij
 
 ### Amanzi kwi-SG ejoliswe kuyo: ucinga wethu
 
-Ithebhile engezantsi ngokubala kwethu, hayi okwamthombo. Icinga ukuba iipartikhili zempuphu zineketho ye-2.6 g nge-cm³, yinto ecingwayo, hayi into elinganisiweyo. Ubumba, izinto ezinyibilikayo kunye nokugquma zonke zitshintsha i-glaze yenyani, ngoko sebenzisa oku ukuqala, uze ulinganise. Njengokujonga, ibonisa i-{{SG 1.44}} kwiinxalenye ezilinganayo zempuphu namanzi, ikufuphi nokulinganisa kwe-Digitalfire ye-{{SG 1.46}}. Ibonisa nokuba i-70 ukuya kwi-80 mL nge-100 g iqala ingaphezulu kwe-{{SG 1.50}}, ijiyile ngaphezulu kunoko ufuna.
+Ithebhile engezantsi ngokubala kwethu, hayi okwamthombo. Icinga ukuba iipartikhili zempuphu zine-density ye-2.6 g nge-cm³, yinto ecingwayo, hayi into elinganisiweyo. Ubumba, izinto ezinyibilikayo kunye nokugquma zonke zitshintsha i-glaze yenyani, ngoko sebenzisa oku ukuqala, uze ulinganise. Njengokujonga, ibonisa i-{{SG 1.44}} kwiinxalenye ezilinganayo zempuphu namanzi, ikufuphi nokulinganisa kwe-Digitalfire ye-{{SG 1.46}}. Ibonisa nokuba i-70 ukuya kwi-80 mL nge-100 g iqala ingaphezulu kwe-{{SG 1.50}}, ijiyile ngaphezulu kunoko ufuna.
 
 Table: Amanzi kwi-specific gravity ejoliswe kuyo (ucinga wethu)
 Label: Water for a target specific gravity
@@ -207,7 +207,7 @@ Label: Water for a target specific gravity
 
 ### Fumana i-dry SG yeglaze yakho ngelixa uxuba
 
-Inani le-2.6 phezulu linyanzelo. I-dry SG yeglaze yakho, ubunzima bempuphu eyomileyo, ingabalwa ngeenombolo ezintathu oziwabo ngelixa uxuba. Ngayo, ungabala ukuba impuphu engakanani ikwibhakede nganye yeglaze leyo kamva, kunye namanzi ebhetshi elandelayo. Ukubala kwethu, hayi okomthombo:
+Inani le-2.6 phezulu liyiqikelelo. I-dry SG yeglaze yakho, ubunzima bempuphu eyomileyo, ingabalwa ngeenombolo ezintathu oziwabo ngelixa uxuba. Ngayo, ungabala ukuba impuphu engakanani ikwibhakede nganye yeglaze leyo kamva, kunye namanzi ebhetshi elandelayo. Ukubala kwethu, hayi okomthombo:
 
 1. Bhala phantsi ubunzima bempuphu eyomileyo ye-batch: isixa seresiphi.
 2. Linganisa ibhakede elingenanto ngaphambi kokuqala, okanye ubhale ubunzima bayo kuyo.
@@ -248,7 +248,7 @@ Iglaze inokubonakala yahlukile kudongo olunye okanye kwenye i-kiln. I-Clay Art C
 - into enye ngexesha
 - ukucwilisa kanye nokucwilisa kabini, ukubona i-glaze ibhityiswa kunye nokuba ityebile
 - yonke itile kwi-kiln load enye
-- uphawu kwitile nganye ngaphambi kokudubula, ngestampu, ngokugrava okanye ngepensile ye-underglaze. Iitayile ezidutyulwayo zifana, kwaye uphawu olwenziwa ngaphambi kokudubula luhlala ikiln, ngoko ungaqonda ukuba iresiphi ngayinye yitile ingaphi.
+- uphawu kwitile nganye ngaphambi kokutshisa, ngestampu, ngokugrava okanye ngepensile ye-underglaze. Iitayile ezitshiswayo zifana, kwaye uphawu olwenziwa ngaphambi kokutshisa luhlala ikiln, ngoko ungaqonda ukuba iresiphi ngayinye yitile ingaphi.
 
 Sicebisa iitile ezimi ngokuthe nkqi, kuba itile eleyo ingasimi ibonisa ukuba i-glaze iphuma kakade, ngombhalo ocaleni ukubonisa indlela i-glaze ophula ngayo kwimiphetho, kunye nonyawo olungenanto. Beka nganye kwisitya esincinci okanye kwisiqwenga se-bisque, okanye kwishelufu ehlanjululwe ngekiln-wash, ukubamba ukutsiba. Beka i-**witness cone**, ikhoniyo encinci yeseramike ethi igobe xa inobushushu obwaneleyo, kufutshane neetile ukubonisa oko zifumene; i-[Firing a basic kiln](/guides/firing) ichaza ii-cone. Nika nganye itile ikhowudi emfutshane, kwaye ubhale oko kubhaliswe kwiresiphi kwiirekhodi zakho. U-Willers, ebhala kwi-Ceramic Arts Network, usebenzisa amanani kunye neelethi, kwaye ibhala inkqubo ngokwayo kwingaphambili yenotibhuku.
 
@@ -274,14 +274,14 @@ Label: Line blend example
 | 4        |            10 mL |                   30 mL |                       3 |
 | 5        |             0 mL |                   40 mL |                       4 |
 
-Le ndlela ifuna ukubalwa ngononophelo, iziphelo ezixutywe kakuhle nze ne-SG elingeneyo, kunye ne-scale echanekileyo. U-Derek Au ukwaxuba ngobunzima endaweni yevolumu. I-**triaxial blend** yenza into efanayo ngeziphelo ezintathu, zibekwe kwinxantathu.
+Le ndlela ifuna ukubalwa ngononophelo, iziphelo ezixutywe kakuhle kunye ne-SG elingeneyo, kunye ne-scale echanekileyo. U-Derek Au ukwaxuba ngobunzima endaweni yevolumu. I-**triaxial blend** yenza into efanayo ngeziphelo ezintathu, zibekwe kwinxantathu.
 
 > [!NOTE]
 > Xa umgca ubonakala unethemba, **Save as a copy** kwi[phepha leresiphi](/recipe) iyigcina njengeresiphi yayo, kwaye ishiye eyokuqala njengoko yayiyiyo.
 
 ## Ukugcina iirekhodi {#records}
 
-U-Willers uchaza injongo kakuhle: "ulwazi olwaneleyo ukuze ukwazi ukuphinda, okanye ukuphepha, iziphumo ozifumeneyo". Bhala phantsi oceba ukukuvavanya ngaphambi kokuqala, kunye neziphumo xa ukhupha. I-Potclays yongeza ukusetyenziswa, ubukhulu, udongo kunye nokudubula okupheleleyo, kubandakanya i-ramps, i-holds kunye nokupholisa. I-**ramp** ngumlinganiso wokufudumala okanye wokupholisa, njenge-{{60 °C; 108 °F}} ngeyure, kwaye i-**hold** igcina i-kiln kwiqondo elinye lobushushu ixesha elithile. Bhala phantsi iinombolo zesaka, amanzi osebenzise kuwo kunye naso nasiphi na isithethi: utshintsho lwe-feldspar lwe-Clay Art Center lwafuna ukulungisa malunga nesiqingatha seeglaze zayo.
+U-Willers uchaza injongo kakuhle: "ulwazi olwaneleyo ukuze ukwazi ukuphinda, okanye ukuphepha, iziphumo ozifumeneyo". Bhala phantsi oceba ukukuvavanya ngaphambi kokuqala, kunye neziphumo xa ukhupha. I-Potclays yongeza ukusetyenziswa, ubukhulu, udongo kunye nokutshisa okupheleleyo, kubandakanya i-ramps, i-holds kunye nokupholisa. I-**ramp** ngumlinganiso wokufudumala okanye wokupholisa, njenge-{{60 °C; 108 °F}} ngeyure, kwaye i-**hold** igcina i-kiln kwiqondo elinye lobushushu ixesha elithile. Bhala phantsi iinombolo zesaka, amanzi osebenzise kuwo kunye naso nasiphi na isithethi: utshintsho lwe-feldspar lwe-Clay Art Center lwafuna ukulungisa malunga nesiqingatha seeglaze zayo.
 
 Table: Oko kufanele ubhale phantsi kwi-batch nganye yeglaze (isifaniso sethu)
 Label: Record template
@@ -291,11 +291,11 @@ Label: Record template
 | Iresiphi   | Iresiphi kunye nenguqulelo yayo; iimveliso kunye neenombolo zesaka; nayiphi na indawo eyenziweyo                                                                                                                                                                                                                |
 | Ukuxuba    | Umhla; ubukhulu be-batch; amanzi ongeziweyo, kunye nohlobo lwawo (ompompo, reverse osmosis okanye ahlanjululweyo); i-SG emva kokuxuba kunye ne-SG yokugqibela; ubunzima be-slurry egqityiweyo, ye-dry SG yayo; i-Epsom salts, i-CMC kunye ne-bentonite ezongeziweyo; inombolo ye-mesh kunye namaxesha okuhlunga |
 | Ukusebenza | I-clay body; i-bisque cone; ukucwilisa, ukubrasha okanye ukuthulula; ixesha lokucwilisa okanye inani leengubo; ubukhulu obomileyo                                                                                                                                                                               |
-| Ukudubula  | Ibhodi nendawo yeshelufu; uluhlu lokudubula, ne-ramps, ii-holds kunye nokupholisa; imo yomoya (oxidation okanye reduction); yintoni eyabonwa yi-witness cone, hayi kuphela into i-kiln eyayisetelwe kuyo                                                                                                        |
+| Ukutshisa  | Ibhodi nendawo yeshelufu; uluhlu lokutshisa, ne-ramps, ii-holds kunye nokupholisa; imo yomoya (oxidation okanye reduction); yintoni eyabonwa yi-witness cone, hayi kuphela into i-kiln eyayisetelwe kuyo                                                                                                        |
 | Isiphumo   | Umphezulu nombala; nasiphi na ukuqhuba, i-crazing okanye ii-pinholes; iifoto zangaphambili, zangasemva nezecala; ikhowudi yetile                                                                                                                                                                                |
 
 > [!NOTE]
-> Kwi-Glazecalc, iresiphi egciniweyo [recipe](/recipe) ibamba iresiphi ngokwayo. I-[firing log](/firing) irekhoda ukudubula ngakunye: i-kiln, umhla, amaxesha, ubushushu, ii-cone kunye neenkcukacha. I-[notes](/notes) ibamba konke okunye, njengerekhodi ye-batch engasentla kunye nento nganye itile eyibonisileyo.
+> Kwi-Glazecalc, iresiphi egciniweyo [recipe](/recipe) ibamba iresiphi ngokwayo. I-[firing log](/firing) irekhoda ukutshisa ngakunye: i-kiln, umhla, amaxesha, ubushushu, ii-cone kunye neenkcukacha. I-[notes](/notes) ibamba konke okunye, njengerekhodi ye-batch engasentla kunye nento nganye itile eyibonisileyo.
 
 ## Imithombo {#sources}
 

@@ -39,7 +39,7 @@
       "text": "Kosi yake yemahara yemavhidhiyo paYouTube, yunit neyunit, nenhungamiro dzedu dzekuverenga nemabasa ekuedza muGlazecalc. Iri muChirungu."
     },
     "teachingGlazeCalculation": {
-      "title": "Kudzidzisa kuverenga kweglaze",
+      "title": "Kudzidzisa kuverenga glaze",
       "text": "Magawo 6 ekalasi kana boka rekudzidza, kubva ku triaxial tiles kusvika ku unity formula yakaverengwa nenzira mbiri, nemapepa ekushanda anodhindwa."
     }
   },
@@ -183,7 +183,7 @@
       "pitchers": "Majagi",
       "auSmall": "Makapu, mikombe, majagi, mbiya, tii pot nemamwe midziyo yetafura, pasi pe 1100 mL",
       "auLarge": "Zvakafanana, 1100 mL kana kupfuura",
-      "auPlates": "Mapuleti, masosi nemidziyo yakafanana yetafura",
+      "auPlates": "Mapuleti, masosa (saucers) nemidziyo yakafanana yetafura",
       "auCooking": "Midziyo yekubika",
       "jpFlat": "Zvinhu zvisingagoni kuzadzwa, kana zvisina kudzika kupfuura 2.5 cm",
       "jpSmall": "Zvimwe zvinhu pasi pe 1.1 L, zvisiri zvekubika",
@@ -196,7 +196,7 @@
       "krStorage": "Zvimwe zvinhu zvinogona kuzadzwa, 3 L kana kupfuura",
       "krCooking": "Midziyo yekubika, yekupisa zvokudya",
       "twFlat": "Zvinhu zvisingagoni kuzadzwa, kana zvisingapfuuri 2.5 cm",
-      "twSmall": "Zvinhu zvakadzika kupfuura 2.5 cm, pasi pe 1.1 L",
+      "twSmall": "Zvinhu zvakadzika kupfuura 2.5 cm, kusvika pa 1.1 L",
       "twLarge": "Zvinhu zvakadzika kupfuura 2.5 cm, kupfuura 1.1 L",
       "myFlat": "Flatware",
       "mySmall": "Hollowware diki",
@@ -253,7 +253,7 @@
     "choosePrompt": "Sarudzai nharaunda yenyu kuti muone zvinotengeswa ikoko."
   },
   "stull": {
-    "title": "Chati yeStull: silica neAlumina mu unity formula",
+    "title": "Chati yeStull: silica nealumina mu unity formula",
     "regions": {
       "unfused": "unfused",
       "matte": "matte",
@@ -262,9 +262,9 @@
       "underfired": "underfired",
       "crazed": "crazed"
     },
-    "keyBright": "Mutsara wakatsvuka: pakanga pakapenya zvikuru maglaze aStull.",
-    "keyCrazed": "Mitsara yakasvetwa: pakanga pane crazing.",
-    "note": "Nhungamiro, kwete fungidziro. R. T. Stull (Transactions of the American Ceramic Society, 1912) akapisa anenge pa cone 11 nefluxes dzakagadziriswa paK₂O 0.3 neCaO 0.7; flux dzimwe nekupisa zvinoshandura nharembozha, uye glaze inoita matte chete nekuti yakanga isina kupiswa zvakakwana inogona kuratidzwa seyakapenya. Nharembozha dzakaita sedzaGlazy dzinodhirawa.",
-    "inGuide": "Silica (SiO₂) kurutivi, kubva pa 1 kusvika pa 7, uye alumina (Al₂O₃) kumusoro, kubva pa 0 kusvika pa 1, zvose zvichibva mu unity formula. Mavhezi anobuda kubva kuruboshwe: unfused kumusoro kwekuruboshwe, wobva matte, wobva semi-matte. Chikamu chisina mumvuri kurudyi kwawo chinopenya, uye mutsara wakatsvuka mukati mayo ndipo paakanga apenya zvikuru Stull. Underfired iri pasi kurudyi, ine alumina shoma nesilica yakawanda. Mitsara yakasvetwa, iri pasi pechati uye kurutivi rwayo rwekuruboshwe, ndipo pakanga pane crazing mavhiyo ake."
+    "keyBright": "Mutsara wemadotsi: pakanga pakapenya zvikuru maglaze aStull.",
+    "keyCrazed": "Mitsara yakachekwa-chekwa: pakanga pane crazing.",
+    "note": "Nhungamiro, kwete fungidziro. R. T. Stull (Transactions of the American Ceramic Society, 1912) akapisa anenge pa cone 11 nefluxes dzakagadziriswa paK₂O 0.3 neCaO 0.7; flux dzimwe nekupisa zvinoshandura nzvimbo, uye glaze inoita matte chete nekuti yakanga isina kupiswa zvakakwana inogona kuratidzwa seyakapenya. Nzvimbo dzakaita sedzaGlazy dzinodhirawa.",
+    "inGuide": "Silica (SiO₂) kurutivi, kubva pa 1 kusvika pa 7, uye alumina (Al₂O₃) kumusoro, kubva pa 0 kusvika pa 1, zvose zvichibva mu unity formula. Mavhezi anobuda kubva kuruboshwe: unfused kumusoro kwekuruboshwe, wobva matte, wobva semi-matte. Chikamu chisina mumvuri kurudyi kwawo chinopenya, uye mutsara wemadotsi mukati mayo ndipo paakanga apenya zvikuru Stull. Underfired iri pasi kurudyi, ine alumina shoma nesilica yakawanda. Mitsara yakachekwa-chekwa, iri pasi pechati uye kurutivi rwayo rwekuruboshwe, ndipo pakanga pane crazing mumiedzo yake."
   }
 }

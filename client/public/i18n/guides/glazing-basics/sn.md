@@ -34,7 +34,7 @@ Recipe inodetedza zvinhu zvekutanga, zvakadai sefeldspar, whiting nekaolin. Muki
 
 **Slip** ndidongo rakarembedzwa mumvura, rekukanda, kubatanidza kana kushongedza. **Engobe** ndiyo coat yakafanana neslip, kazhinji ine ruvara, nezvinhu zvakawanda zvisiri dongo. **Underglaze** ndiyo slip yine ruvara kana kushongedza ne oxide, kazhinji yakafukidzwa neglaze isina ruvara.
 
-Mbiya isati yapiswa ndiyo **greenware** (masosi haapindani pamusoro pokuti izita iri rinosanganisira mbiya dzose dzisati dzapiswa here kana mbiya dzakaoma chete). Sezvinoomesa inova **leather-hard**, yakaomarara asi yakanyorova zvishoma, nguva yokucheka uye yekuisa zvikwapo; ipapo **bone dry**, pasina mvura yakasununguka, yakasvibiswa zvikuru uye yakagadzirira kupiswa.
+Mbiya isati yapiswa ndiyo **greenware** (masosi haapindani pamusoro pokuti izita iri rinosanganisira mbiya dzose dzisati dzapiswa here kana mbiya dzakaoma chete). Sezvinoomesa inova **leather-hard**, yakaomarara asi yakanyorova zvishoma, nguva yokucheka uye yekuisa zvikwapo; ipapo **bone dry**, pasina mvura yakasununguka, inopwanyika nyore zvikuru uye yakagadzirira kupiswa.
 
 ### Kupisa kwaviri
 
@@ -77,12 +77,12 @@ Tembiricha dzakabudiswa dzinosiyana. Glazy inopa kupisa kwepamusoro, cone 9–11
 
 Kunze kwaNorth America, vatengesi vanowanzopa °C pane cone. Hermann Seger akagadzira cone yazvino, yakatanga kushandiswa muBerlin muna 1886, uye UK ine Staffordshire cones dzayo; nhamba dzadzo hadzifanirwe kufungidzirwa kuti dzinoenderana neOrton, uye hatina kuwana tafura yekuzvishandura. [Kupisa kiln yakareruka](/guides/firing) inotsanangura cone zvakadzama.
 
-## Kubva pamareciipe kuenda ku unity formula {#unity-formula}
+## Kubva pamarecipe kuenda ku unity formula {#unity-formula}
 
 **Batch recipe** inodetedza zvinhu zvekugadzira nekurema, kazhinji zvakayerwa kuti base iwedzere ku100. **Additives** (colorants, opacifiers nesuspenders) zvinowedzerwa pamusoro pe100, kazhinji sepesenti yebase. Kuti uone kuti glaze iri chii, vapfuri vanoshandura recipe kuva **unity molecular formula** (**UMF**, kana **Seger formula**, yakatumidzwa zita raHermann Seger, akatanga kushandisa kugadzirwa kwayo kwemakholamu matatu).
 
-Table: Kubva pamareciipe kuenda ku unity formula: mienzaniso yakaitwa yaGlazy
-Label: Kubva pamareciipe kuenda ku unity formula
+Table: Kubva pamarecipe kuenda ku unity formula: mienzaniso yakaitwa yaGlazy
+Label: Kubva pamarecipe kuenda ku unity formula
 
 | Nhanho            | Zvinoitika                                                                                                                                | Mumuenzaniso                                                                                                                    |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -171,7 +171,7 @@ Label: Zvinhu zvinowanzoshandiswa
 | Bentonite                                         | Suspension             | Dongo rakasvoda zvikuru, kazhinji 1–2%, rinodzivirira kugara pasi. Inopfuura 3% inogona kutsemura glaze pakuomesa                                                   |
 
 > [!WARNING]
-> Zvinhu zvemaglaze mapowder akasvibiswa zvikuru. Guruva resilica rinokuvadza mapapu pasina zviratidzo pakutanga, uye zvimwe zvinhu, sebarium carbonate nelithium carbonate, zvinouraya kana zvakamedzwa. Shandisai mapowder nekuchengeta, chenesai nemvura, uye pfekai respirator yakakodzera kana muchishanda pasina mvura. [Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) ne [Usaisa chepfu mumhuri yako](/guides/home-safety) zvinotsanangura nzira.
+> Zvinhu zvemaglaze mapowder akatsetseka zvikuru. Guruva resilica rinokuvadza mapapu pasina zviratidzo pakutanga, uye zvimwe zvinhu, sebarium carbonate nelithium carbonate, zvinouraya kana zvakamedzwa. Shandisai mapowder nekuchengeta, chenesai nemvura, uye pfekai respirator yakakodzera kana muchishanda pasina mvura. [Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) ne [Usaisa chepfu mumhuri yako](/guides/home-safety) zvinotsanangura nzira.
 
 ### Mazita enzvimbo
 
@@ -199,7 +199,7 @@ Label: Colorants yakajairika
 | Copper            | 1–3%                                        | Girini kana turquoise mu oxidation, tsvuku mu reduction. Inogona kuita kuti glaze ibudise zvinhu (leach)                                   |
 | Chrome            | Pasi pe 0.5% kusvika 2% (masosi haapindani) | Girini; brown kana base iine zinc, pink ne tin                                                                                             |
 | Manganese         | 2–10%                                       | Brown nemapepuru                                                                                                                           |
-| Rutile            | Zvinenge 2–5%                               | Ruvara rwakasvibiswa, rwakasiyana-siyana; rakaomarara kana matte pamusoro pe 5%                                                            |
+| Rutile            | Zvinenge 2–5%                               | Ruvara rune mavara-mavara, rwakasiyana-siyana; rakaomarara kana matte pamusoro pe 5%                                                      |
 | Commercial stains | 2–12%                                       | 2–4% ye tints, 5–8% ye tones, 10–12% yeruvara rwakasimba                                                                                   |
 
 Huwandu hwecobalt nechrome hunopikisana zvechokwadi. Glazy inoti 0.1% cobalt yakakwana bhuruu; Glendale Community College inopa ½–2% kana ½–3% zvichienderana nemhepo; Birdie Boone, muPottery Making Illustrated, anoti 3% kana kuderera. Ye chrome, Boone anoti pasi pe 0.5% naGlendale 2–3%. Nzira yakachengeteka ndeyokutanga pasi uye kuita **line blend**: mutsara wematile ekuedza, uchiwedzera chinhu chimwe kubva pashoma kusvika pakawanda.
@@ -268,14 +268,14 @@ Malimit emutemo akasiyana nenyika. Tafura iri inoratidza ayo ari munyika yako, m
 
 ::food-limits
 
-MuUS, mbiya dzemhando yekushongedza dzinoonekwa dzichibata chikafu dzinotorwa seidzo dzekudya kunze kwekunge dzine chiratidzo chinomatikidzwa uye chimwe chiziviso chakanyorwa chisingabviswi pasi pedzo, somuenzaniso "Not for Food Use. May Poison Food", kana kuti dzine gomo rinopfuura pamusoro pechikafu. EU inoisa malimit e lead ne cadmium embiya dzeceramic muDirective 84/500/EEC (mutemo weEU wembiya inobata chikafu), uye UK inochengeta mafigure akafanana mumutemo wayo. Chisarudzo chemunyika dzeBenelux cha 2024 chinoisa malimit akanyanya kuderera embiya dzeceramic. Netherlands yakaashandisa dzo kubva pa 29 May 2026: zvinenge 130 kusvika 150 kakashoma ne lead uye zvinenge 14 kusvika 18 kakashoma ne cadmium pane mafigure eEU. Mbiya dzakasangana nemitemo yekare uye dzakatanga kutengeswa pamberi pa 1 December 2026 dzinogona kutengeswa kusvika zvinhu zvapera. Ma lab ekuedza anotaura kuti Luxembourg inoshandisa malimit akafanana kubva pa 29 May 2026, uye kuti Belgium yakazvitora mu royal decree ya 19 July 2026; isu hatina kuverenga mamwe mazvo. Australia inoisa malimit embiya dzinopinzwa kubva kunze; hatina kuwana malimit ekutanga embiya dzakagadzirwa kuAustralia kana New Zealand.
+MuUS, mbiya dzemhando yekushongedza dzinoonekwa dzichibata chikafu dzinotorwa seidzo dzekudya kunze kwekunge dzine chiratidzo chinomatikidzwa uye chimwe chiziviso chakanyorwa chisingabviswi pasi pedzo, somuenzaniso "Not for Food Use. May Poison Food", kana kuti dzine buri rinopfuura pamusoro pechikafu. EU inoisa malimit e lead ne cadmium embiya dzeceramic muDirective 84/500/EEC (mutemo weEU wembiya inobata chikafu), uye UK inochengeta mafigure akafanana mumutemo wayo. Chisarudzo chemunyika dzeBenelux cha 2024 chinoisa malimit akanyanya kuderera embiya dzeceramic. Netherlands yakaashandisa dzo kubva pa 29 May 2026: zvinenge 130 kusvika 150 kakashoma ne lead uye zvinenge 14 kusvika 18 kakashoma ne cadmium pane mafigure eEU. Mbiya dzakasangana nemitemo yekare uye dzakatanga kutengeswa pamberi pa 1 December 2026 dzinogona kutengeswa kusvika zvinhu zvapera. Ma lab ekuedza anotaura kuti Luxembourg inoshandisa malimit akafanana kubva pa 29 May 2026, uye kuti Belgium yakazvitora mu royal decree ya 19 July 2026; isu hatina kuverenga mamwe mazvo. Australia inoisa malimit embiya dzinopinzwa kubva kunze; hatina kuwana malimit ekutanga embiya dzakagadzirwa kuAustralia kana New Zealand.
 
 ### Kuedza
 
 FDA inoti zvidziviro zvekumba (swab kits) zvinogona kuratidza lead inoburuka, asi zvidzidzo zvinoratidza kuti zvidziviro izvi kazhinji hazvina kururama pambiya dzine glaze: zvinogona kuratidza lead isiri ipapo, uye zvinogona kusaona lead inoburuka. Chakaitika chakanaka chinofanira kuva chikonzero chekumira kushandisa mbiya, uye chakaipa hachina kuratidza chimwe. Leach test yelabhoratari yembiya yakapiswa (ASTM C738 muUS; EN 1388 kana ISO 6486 muEurope) ndiyo mhinduro chaiyo.
 
 > [!WARNING]
-> "Food safe" inoreva kuti glaze iyi, padongo iri, yakapiswa kucone iyi mu kiln iyi uye yakaiswa nenzira iyi, inoburitsa zvishoma pane malimit emutemo. Glazecalc inogona kukubatsira kuvaka glaze yakasimba, uye **Tsiva lead** inogona kuvaka zvakare mareciipe ekare ane lead pasina lead, asi hakuna calculator inogona kusimbisa mbiya. Chete kuedza kwembiya yakapiswa ndiko kunogona.
+> "Food safe" inoreva kuti glaze iyi, padongo iri, yakapiswa kucone iyi mu kiln iyi uye yakaiswa nenzira iyi, inoburitsa zvishoma pane malimit emutemo. Glazecalc inogona kukubatsira kuvaka glaze yakasimba, uye **Tsiva lead** inogona kuvaka zvakare marecipe ekare ane lead pasina lead, asi hakuna calculator inogona kusimbisa mbiya. Chete leach test yembiya yakapiswa ndiyo inogona.
 
 ## Specific gravity nekushandisa {#application}
 

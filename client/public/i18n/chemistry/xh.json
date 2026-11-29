@@ -18,7 +18,7 @@
   "no-flux": "Irecipe ayinazo i-flux oxides, ngoko i-UMF ayichazwanga",
   "no-target": "Injongo ayinayo ioxides zokuhlosa",
   "no-materials": "Azikho izinto zokuqikelela",
-  "no-temperature": "Kufuneka ubushushu bokudubula ukuze kuseke ibhoron",
+  "no-temperature": "Kufuneka ubushushu bokutshisa ukuze kuseke ibhoron",
   "no-flux-to-rebuild": "Iglaze ayinayo i-flux yokwakha kwakhona",
   "unknown-element": "I-element engaziwayo {element} kwi-{formula}",
   "bad-formula": "Ifomula {formula} ayikwazanga ukufundwa",
@@ -26,7 +26,7 @@
   "stored-equivalent": "I-equivalent weight egciniweyo ye-material {material} ayihambelani nefomula ne-LOI yayo; kusetyenziswe ifomula ne-LOI endaweni yalo.",
   "trace-flux": "Irecipe inamanye amaxabiso e-flux oxides kuphela, ngoko i-UMF ayinantsingiselo.",
   "colorant-flux": "I-colorant oxides ({oxides}) ziyona nkoliso ye-flux, ngoko i-unity formula ilinganiswe kuzo; yithelekise kuphela neglaze ezinombala ogqithisileyo, hayi neemida zeglaze eqhelekileyo.",
-  "silica-high": "I-unity formula inesilica ye-{silica} SiO₂, ephakamileyo ngokungaqhelekanga kwiglaze: irecipe yokudubula okushushu kakhulu, inokuba inefluxi encinci, okanye ayisiyo iglaze.",
+  "silica-high": "I-unity formula inesilica ye-{silica} SiO₂, ephakamileyo ngokungaqhelekanga kwiglaze: irecipe yokutshisa okushushu kakhulu, inokuba ine-flux encinci, okanye ayisiyo iglaze.",
   "loi-molecular-weight": "I-LOI ye-material {material} ({loi}%) ayihambelani nobunzima bayo be-molecular, eninika i-{implied}%; kusetyenziswe i-LOI.",
-  "molecular-weight-low": "I-molecular weight ye-material {material} ({molecularWeight}) ingaphantsi kobunzima be-oxides ezidubulweyo ({firedWeight}), ngoko ayinika LOI: jonga ifomula kunye ne-molecular weight."
+  "molecular-weight-low": "I-molecular weight ye-material {material} ({molecularWeight}) ingaphantsi kobunzima be-oxides ezitshisiweyo ({firedWeight}), ngoko ayinika LOI: jonga ifomula kunye ne-molecular weight."
 }
