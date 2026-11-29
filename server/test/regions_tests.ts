@@ -210,7 +210,8 @@ describe('region facts', () => {
     ...['MX', 'BR', 'AR', 'CL'],
     ...['ZA', 'KE', 'GH'],
     ...['NG', 'UG', 'RW', 'ZW', 'BW', 'CI', 'CM'],
-    ...['EC', 'CO', 'CR', 'UY', 'PY', 'GT']
+    ...['EC', 'CO', 'CR', 'UY', 'PY', 'GT'],
+    ...['UA', 'IL', 'AM', 'IQ', 'IR', 'SY']
   ];
   const checkedLately = (fact: { checked: string; source?: string; url?: string }, label: string) => {
     expect(fact.source ?? fact.url, label).to.match(/^https:\/\//);
@@ -781,9 +782,14 @@ describe('Latin America and Africa, as added', () => {
   it('are, with the earlier snapshots, every region', () => {
     const earlier = regions.REGION_CODES.slice(0, regions.REGION_CODES.indexOf('VN') + 1);
     expect(earlier).to.have.length(43);
-    expect([...earlier, ...SOUTH_ASIA_MENA, ...SOUTH_ASIA_C3, ...LATAM_AFRICA_L0, ...ROUND11_REGIONS]).to.eql([
-      ...regions.REGION_CODES
-    ]);
+    expect([
+      ...earlier,
+      ...SOUTH_ASIA_MENA,
+      ...SOUTH_ASIA_C3,
+      ...LATAM_AFRICA_L0,
+      ...ROUND11_REGIONS,
+      ...ROUND15B_REGIONS
+    ]).to.eql([...regions.REGION_CODES]);
   });
 });
 
@@ -804,6 +810,25 @@ describe('round 11 regions, as added', () => {
     const hash = crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex');
     // Changed on purpose on 2026-11-28 (round 15a): Rwanda lists 'rw' and Zimbabwe lists 'sn' (not live).
     expect(hash).to.equal('112cf7ed4e0823df6f417fdfcba6164463fa71b815e965efbb5ffbdb8bf8c0a9');
+  });
+});
+
+// Round 15b's regions (docs/round-15b-regions.md, Decision 2 Option A), frozen as added on 2026-11-29.
+const ROUND15B_REGIONS = ['UA', 'IL', 'AM', 'IQ', 'IR', 'SY'];
+
+describe('round 15b regions, as added', () => {
+  it('keep their data exactly', () => {
+    const data: unknown[] = ROUND15B_REGIONS.map((code) => [
+      code,
+      regions.regionFor(code),
+      safety.SAFETY[code],
+      safety.MINISTRIES[code] ?? null,
+      workplace.WORKPLACE[code] ?? null,
+      food.FOOD[code] ?? null,
+      suppliers.SUPPLIERS[code] ?? null
+    ]);
+    const hash = crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex');
+    expect(hash).to.equal('8804718f7a6f7343a403f99192953010afc3f043c903a2e8fedabcd7250096fe');
   });
 });
 
@@ -2140,6 +2165,71 @@ describe('round 11 regions', () => {
     expect(JSON.stringify(safety.SAFETY.EC)).not.to.contain('836366');
     for (const code of ROUND11_REGIONS) {
       expect(safety.ministryFor(code) === null, code).to.equal(['GT', 'ZW', 'CI'].includes(code));
+      expect(food.foodRulesFor(code), code).to.equal(null);
+      expect(workplace.workplaceFor(code), code).to.include({ silica: null, respirators: null });
+      expect(suppliers.SUPPLIERS[code], code).to.eql({ shops: [] });
+    }
+  });
+});
+
+// Round 15b's regions (docs/round-15b-regions.md, Decision 2 Option A).
+describe('round 15b regions', () => {
+  it('give each region its defaults, languages, currency and group', () => {
+    for (const [code, name, languageList, cones, library, currency, group] of [
+      ['UA', 'Ukraine', ['uk'], 'temperature', 'EU', 'UAH', 'europe'],
+      ['IL', 'Israel', ['he', 'ar'], 'orton', 'US', 'ILS', 'asia'],
+      ['AM', 'Armenia', ['hy'], 'temperature', 'EU', 'AMD', 'asia'],
+      ['IQ', 'Iraq', ['ar', 'ckb', 'ku'], 'temperature', 'US', 'IQD', 'asia'],
+      ['IR', 'Iran', ['fa', 'ckb'], 'temperature', 'US', 'IRR', 'asia'],
+      ['SY', 'Syria', ['ar', 'ku'], 'temperature', 'US', 'SYP', 'asia']
+    ] as Array<[string, string, string[], string, string, string, string]>) {
+      expect(regions.regionFor(code), code).to.eql({
+        code,
+        name,
+        languages: languageList,
+        eu: false,
+        temperature: 'C',
+        cones,
+        density: 'sg',
+        library,
+        currency
+      });
+      expect(groups.regionGroup(code), code).to.equal(group);
+    }
+  });
+
+  it('writes each currency with the decimals Intl gives it', () => {
+    const decimals = (currency: string) =>
+      new Intl.NumberFormat('en', { style: 'currency', currency }).resolvedOptions().maximumFractionDigits;
+    for (const currency of ['IQD', 'IRR', 'SYP']) expect(decimals(currency), currency).to.equal(0);
+    for (const currency of ['UAH', 'ILS', 'AMD']) expect(decimals(currency), currency).to.equal(2);
+  });
+
+  it('writes Ukrainian, Hebrew, Armenian and Sorani Kurdish pages for their new regions while Kurmanji stays on Türkiye and Arabic on Egypt', () => {
+    const first = (language: string) => regions.REGIONS.find((r) => r.languages.includes(language))?.code;
+    expect(['uk', 'he', 'hy', 'ckb', 'ku', 'fa', 'ar'].map(first)).to.eql(['UA', 'IL', 'AM', 'IQ', 'TR', 'IR', 'EG']);
+    expect(regions.formatLocaleFor('uk', 'UA', 'auto')).to.equal('uk-UA-u-ca-gregory-nu-latn');
+    expect(regions.formatLocaleFor('he', 'IL', 'auto')).to.equal('he-IL-u-ca-gregory-nu-latn');
+    expect(regions.formatLocaleFor('hy', 'AM', 'auto')).to.equal('hy-AM-u-ca-gregory-nu-latn');
+    expect(regions.formatLocaleFor('ckb', 'IQ', 'auto')).to.equal('ckb-IQ-u-ca-gregory-nu-arab');
+    expect(regions.formatLocaleFor('fa', 'IR', 'auto')).to.equal('fa-IR-u-ca-gregory-nu-arabext');
+    expect(regions.formatLocaleFor('ar', 'SY', 'auto')).to.equal('ar-SY-u-ca-gregory-nu-arab');
+    expect(regions.FORMAT_LOCALES).to.include.members(['uk-UA', 'he-IL', 'hy-AM', 'ar-IQ', 'ar-SY', 'fa-IR']);
+  });
+
+  it('gives each emergency number and confirmed poison line, with Option A null/empty workplace, food and suppliers', () => {
+    const numbers = (code: string) => {
+      const shown = safety.shownFor(code)!;
+      return [shown.emergency.map((l) => l.number), shown.poison.map((l) => l.number)];
+    };
+    expect(numbers('UA')).to.eql([['112', '103'], []]);
+    expect(numbers('IL')).to.eql([['101'], ['04-7771900']]);
+    expect(numbers('AM')).to.eql([['911', '112', '103'], []]);
+    expect(numbers('IQ')).to.eql([['122'], []]);
+    expect(numbers('IR')).to.eql([['115'], []]);
+    expect(numbers('SY')).to.eql([['110'], []]);
+    for (const code of ROUND15B_REGIONS) {
+      expect(safety.ministryFor(code), code).to.include({ status: 'verified' });
       expect(food.foodRulesFor(code), code).to.equal(null);
       expect(workplace.workplaceFor(code), code).to.include({ silica: null, respirators: null });
       expect(suppliers.SUPPLIERS[code], code).to.eql({ shops: [] });
