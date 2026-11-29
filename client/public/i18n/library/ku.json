@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Formûlekê bi hejmarên sade binivîsin, wek {typed}: hejmar wek jêrnivîs xuya dibin, {shown}. Ji bo girêdana beşên formûlekê, wek di {joined} de, vê xalê kopî bikin:",
+    "relatedTo": "Girêdayî bi",
+    "notes": "Têbînî",
+    "loi": "Windabûna di şewitandinê de (LOI), %",
+    "molecularWeight": "Giraniya molekulî ya formûla xav (tenê dema LOI vala be tê bikaranîn)",
+    "formulaHeading": "Formûl, pêjandî",
+    "oxideSelection": "Oksîd",
+    "noOxide": "tune",
+    "addOxide": "Oksîdê li lîsteyê zêde bike",
+    "formulaIn": "Ev formûl bi vê yekîneyê ye",
+    "percent": "Ji sedî",
+    "molecular": "Molekulî (yekîtî)",
+    "amount": "mîqdar",
+    "removeOxide": "Jê bibe",
+    "removeOxideName": "{oxide} ji formûlê rake",
+    "save": "Tomar bike",
+    "elements": "Hêman",
+    "removeNote": "Reçeteyên tomarkirî kopiya xwe diparêzin, ji ber vê yekê ew nayên guhertin.",
+    "saveFailed": "Çewtî: daxwaza ji bo serverê bi ser neket."
+  },
+  "material": {
+    "title": "Madeyên xav",
+    "lead": "Madeyên xav ên we, wek formûleke kîmyewî an analîza oksîdan hatine nivîsandin.",
+    "newHeading": "Madeyekê lê zêde bike",
+    "name": "Nav",
+    "rawFormula": "Formûla xav",
+    "weightsNote": "Giraniya hevber û giraniya piştî pêjandinê dema hûn tomar bikin ji formûl û LOI têne hesabkirin.",
+    "mineHeading": "Madeyên min",
+    "none": "Hê tiştek nîne. Madeyên ku hûn li jêr lê zêde bikin dikarin li kêleka yên standard di reçeteyên we de cih bigirin.",
+    "rawFormulaColumn": "Formûla xav",
+    "standardHeading": "Madeyên standard",
+    "fetchFailed": "Di anîna agahiyên madeyan de çewtiyek çêbû.",
+    "standardFetchFailed": "Di anîna agahiyên madeyên standard de çewtiyek çêbû.",
+    "saved": "Bi serketî. Made li danegehê hat zêdekirin."
+  },
+  "additive": {
+    "title": "Lêzêde û rengdêr",
+    "lead": "Rengdêr û neşefafkerên ku li ser reçeteya bingehîn tên pîvandin, wek oksîda kobaltê an qelayê. Reçeteyek dikare wan li derveyî formula yekîtiyê bihêle an tê de bihejmêre.",
+    "newHeading": "Lêzêdeyekê an rengdêrekê lê zêde bike",
+    "name": "Nav",
+    "formulaAsSold": "Formûl, wek tê firotin",
+    "noChemistry": "Analîza wê ya oksîdan nîne, wek pîgmenteke bazirganî: wê li derveyî formula yekîtiyê bihêle",
+    "firedNote": "Tiştê ku piştî pêjandinê dide glazeyê binivîsin: oksîda kobaltê ya reş, {asSold}, bi LOI ya {loi}% piştî pêjandinê dibe {fired}. Wê hingê reçeteyek dikare wê di formula yekîtiyê de bihejmêre.",
+    "mineHeading": "Lêzêde û rengdêrên min",
+    "none": "Hê tiştek nîne. Lêzêdeyên ku hûn li jêr lê zêde bikin dikarin li kêleka yên standard di reçeteyên we de cih bigirin.",
+    "standardHeading": "Lêzêdeyên standard",
+    "fetchFailed": "Di anîna agahiyên lêzêdeyan de çewtiyek çêbû.",
+    "standardFetchFailed": "Di anîna agahiyên lêzêdeyên standard de çewtiyek çêbû.",
+    "saved": "Bi serketî. Lêzêde li danegehê hat zêdekirin."
+  }
+}

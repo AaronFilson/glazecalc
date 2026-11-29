@@ -429,6 +429,28 @@ Türkiye (`TR`) follows EU food-contact ceramic rules via **Türk Gıda Kodeksi 
 | password          | şîfre                 | Standard Kurmanji.       |
 | trusted device    | cîhaza pêbawer        | No source. Native check. |
 
+### 2.10 Newly chosen UI and technical terms (Round 15b)
+
+Added during Round 15b first-pass translation (all **No source; Native check**):
+
+| English                            | Kurmanji Kurdish                        | Notes                                              |
+| ---------------------------------- | --------------------------------------- | -------------------------------------------------- |
+| Stull chart                        | Nexşeya Stull                           | Plot of SiO₂ vs Al₂O₃.                             |
+| Solve for a target                 | Li gorî armancê çareser bike            | Recipe solver page.                                |
+| Paste in recipes                   | Reçeteyan pêve bike                     | Bulk recipe import page.                           |
+| Blends for test tiles              | Tevliheviyên ji bo plakayên ceribandinê | Line: `Xêzî`, Biaxial: `Du-eksenî`.                |
+| Limits / Limit set                 | Sînor / Koma sînoran                    | Glaze limit checks.                                |
+| Access token / Connected app       | Nîşana gihîştinê / Sepana girêdayî      | Account API / OAuth UI; Revoke: `Betal bike`.      |
+| Tin oxide (SnO₂)                   | oksîda qelayê                           | Standard Kurmanji `qelay` for tin.                 |
+| Alkaline earths                    | erdên alkalî                            | RO flux group.                                     |
+| Cristobalite inversion             | veguherîna krîstobalîtê                 | Silica phase change.                               |
+| Danger (GHS signal word)           | Metirsî                                 | Distinct from `Xeter` (Hazards) and `Hişyarî`.     |
+| Oxidiser / Caustic / Sensitiser    | oksîdker / xurîner / hesasker           | Safety hazard terms in `records/ku.json`.          |
+| Engineering controls               | kontrolên endezyariyê                   | Workplace dust/fume controls.                      |
+| Molar mass / Atomic weight         | giraniya molî / giraniya atomî          | Chemistry calculation terms.                       |
+| Shrinkage / Water absorption       | kêmbûna mezinahiyê / mijîna avê         | Fired clay body tests.                             |
+| Dry-footing                        | binî-ziwa                               | Uncoated pot foot on kiln shelf.                   |
+
 ## 3. Never translated
 
 From [terms.md](terms.md), unchanged:

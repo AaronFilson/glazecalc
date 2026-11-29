@@ -1,0 +1,10 @@
+{
+  "CHANGED": {
+    "subject": "Şîfreya we ya Glazecalc hat guhertin",
+    "text": "Şîfreya hesabê Glazecalc {account} nû hat guhertin, û hemû cîhazên ku têketî bûn derketin.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Şîfreya xwe ya Glazecalc ji nû ve saz bikin",
+    "text": "Kesekî (hêvîdar in hûn bin) xwest ku şîfreya hesabê Glazecalc {account} ji nû ve saz bike.\n\nJi bo ku hûn şîfreyeke nû hilbijêrin, vê girêdanê di nav {minutes} deqeyan de vekin:\n\n{link}\n\nGirêdan tenê carekê dixebite. Heke we ev nexwestibe, vê e-nameyê paşguh bikin; şîfreya we wek xwe dimîne.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Beşek ji vê rûpelê hê nehatiye wergerandin, ji ber vê yekê bi inglîzî tê nîşandan.",
+  "index": {
+    "crumb": "Glazeyên navdar",
+    "title": "Glazeyên navdar",
+    "lead": "Glazeyên ku li seranserê cîhanê tên nasîn, her yek ji madeyên xwe yên kevneşopî yên herêmî, bi formula yekîtiyê û guhertoyek ji madeyên ku li cihê we têne firotin.",
+    "listHeading": "Glaze",
+    "more": "Glazeyên din jî tên: her yek piştî ku reçete û madeyên wê herî kêm li ser sê çavkaniyên xwendî werin piştrastkirin tê zêdekirin."
+  },
+  "glaze": {
+    "lead": "Glazeyeke navdar ({native}): reçeteya wê ya kevneşopî an analîza wê, pêjandina wê, û guhertoyek ji madeyên ku li cihê we têne firotin.",
+    "aboutHeading": "Derbarê {name} de",
+    "nativeName": "Navê xwecihî",
+    "origin": "Li ku",
+    "period": "Kengî",
+    "firing": "Pêjandin",
+    "cone": "konî {cone}",
+    "historyOnly": "Tenê dîrokî: ev glaze bi risasê hatiye çêkirin. Analîza wê wek dîrok tê nîşandan, ne wek reçeteyek ji bo tevlihevkirinê. Guhertoya jêrîn glazeyeke cuda ye, bê risas.",
+    "recipeHeading": "Reçeteya kevneşopî",
+    "material": "Made",
+    "amount": "Mîqdar",
+    "unityHeading": "Formula yekîtiyê",
+    "analysisHeading": "Analîza dîrokî",
+    "oxide": "Oksîd",
+    "percent": "Giraniya %",
+    "useHeading": "Biceribîne",
+    "open": "Vê reçeteyê veke",
+    "openLeadFree": "Guhertoya bê-risas veke",
+    "leadFreeTitle": "Bi şêwaza {name}, bê-risas",
+    "allLink": "Hemû glazeyên navdar",
+    "safetyHeading": "Ewlehî",
+    "safeMixing": "Tevlihevkirina ewle û hewakêşan",
+    "firingGuide": "Pêjandina firinê",
+    "makingGuide": "Glazeyek çawa tê çêkirin",
+    "sourcesHeading": "Çavkanî",
+    "link": "Veke",
+    "opened": "hat xwendin {date}"
+  },
+  "local": {
+    "heading": "Bi madeyên we yên herêmî",
+    "leadFreeHeading": "Guhertoya bê-risas",
+    "intro": "Formula yekîtiyê ya reçeteya kevneşopî, ji madeyên standard ên ku li cihê ku hûn dikirin têne firotin hatiye çêkirin. Cihê kirîna xwe hilbijêrin da ku hûn bibînin.",
+    "region": "Cihê ku hûn madeyan dikirin",
+    "proposal": "Madeyên pêşniyarê bi xwe",
+    "pick": "Hilbijêre…",
+    "untested": "Hatiye hesabkirin, hê bi ceribandinê nehatiye pêjandin.",
+    "testFirst": "Berî ku hûn li ser tu firaxan bikar bînin plakayên ceribandinê bipêjin, û rûyê ji bo xwarinê ji bo derketina metalan biceribînin.",
+    "untestedNote": "Hatiye hesabkirin, hê bi ceribandinê nehatiye pêjandin: berî bikaranînê plakayên ceribandinê bipêjin.",
+    "close": "Ew pir nêzîkî formula armanc dibe.",
+    "fair": "Ew bi awayekî baş nêzîkî formula armanc dibe.",
+    "poor": "Ev made nikarin nêzîkî formula armanc bibin.",
+    "none": "Madeyên ku li wir têne firotin nikarin wê çêbikin.",
+    "choose": "Cihê ku hûn madeyan dikirin hilbijêrin da ku hûn wê bi madeyên ku li wir têne firotin bibînin."
+  },
+  "atmospheres": {
+    "oxidation": "oksîdasyon",
+    "reduction": "kêmkirin",
+    "neutral": "bêalî",
+    "wood": "pêjandina bi daran",
+    "salt": "pêjandina bi xwêyê",
+    "soda": "pêjandina bi sodayê"
+  }
+}
