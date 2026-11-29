@@ -198,12 +198,12 @@ Every row carries either a source short name or "No source", and every row a nat
 | flux balance                                 | فلڪس جو توازن                       | No source. Native check.                                                                                       |
 | oxide analysis (analysis, chemical analysis) | آڪسائيڊ جو تجزيو؛ ڪيميائي تجزيو     | No source. Native check.                                                                                       |
 | formula (raw formula, fired)                 | فارمولا؛ ڪچو فارمولا؛ پچايل فارمولا | No source. Native check.                                                                                       |
-| loss on ignition (LOI)                       | پچاءُ ۾ وزن جو نقصان                | **show English**. No source. Show English. Native check.                                                       |
+| loss on ignition (LOI)                       | پچاءُ ۾ وزن جو نقصان                 | **show English**. No source. Show English. Native check.                                                       |
 | mole                                         | مول                                 | No source. Native check.                                                                                       |
 | molecular weight                             | مالیڪيولر وزن                       | No source. Native check.                                                                                       |
 | equivalent weight, fired weight              | برابر وزن؛ پچايل وزن                | No source. Native check.                                                                                       |
 | melt (noun)                                  | پگھل (melt)                         | No source. Native check.                                                                                       |
-| thermal expansion (expansion)                | حرارتي پھيلاءُ                      | **show English**. No source. Show English. Native check.                                                       |
+| thermal expansion (expansion)                | حرارتي پھيلاءُ                       | **show English**. No source. Show English. Native check.                                                       |
 | stiff, fluid, runny (viscosity)              | سخت؛ وهندڙ؛ پتلو                    | No source. Native check.                                                                                       |
 | raw, fired                                   | ڪچو؛ پچايل                          | No source. Native check.                                                                                       |
 | gloss, satin, matte                          | چمڪندڙ؛ ساٽن؛ ماٽ                   | No source. Native check.                                                                                       |
@@ -273,80 +273,80 @@ Every row carries either a source short name or "No source", and every row a nat
 
 ### 2.3 Clay, ware and firing stages
 
-| English                         | Sindhi                            | Notes                                                                                  |
-| ------------------------------- | --------------------------------- | -------------------------------------------------------------------------------------- |
-| clay body (body)                | مٽيءَ جو جسم                      | **show English**. No source. Native check.                                             |
-| ware (pot, piece)               | برتن؛ شيءِ                        | No source. Native check.                                                               |
-| functional ware                 | ڪم ايندڙ برتن                     | No source. Native check.                                                               |
-| hollowware, flatware            | کنڊا برتن؛ چپٽا برتن              | No source. Native check.                                                               |
-| earthenware                     | مٽيءَ جا برتن                     | **show English**. No source. Native check.                                             |
-| stoneware                       | اسٽون ويئر                        | **show English**. No source. Native check.                                             |
-| porcelain                       | چيني                              | No source. Native check.                                                               |
-| vitreous, vitrification         | شيشي جهڙو؛ شيشي جهڙو ٿيڻ          | No source. Native check.                                                               |
-| porous, porosity                | ڇيدار؛ ڇيدائي                     | No source. Native check.                                                               |
-| mature, maturity                | پختو ٿيڻ؛ پختگي                   | No source. Native check.                                                               |
-| plastic, plasticity             | لچڪدار؛ لچڪ                       | No source. Native check.                                                               |
-| greenware                       | ڪچا برتن                          | **show English**. No source. Native check.                                             |
-| leather-hard                    | اڌ سُڪو                           | No source. Native check.                                                               |
-| bone dry                        | مڪمل سُڪو                         | Kashi study gives "khudoo" for the bone-dry stage, transliteration only. Native check. |
-| bisque (UK: biscuit)            | بسڪٽ (پھرين پچاءُ)                | **show English**. No source. Native check.                                             |
-| glaze firing (UK: glost firing) | گلیز پچاءُ                        | **show English**. No source. Native check.                                             |
-| once-firing (single firing)     | هڪ ڀيرو پچاءُ                     | **show English**. No source. Native check.                                             |
-| slip                            | سلپ                               | Kashi study gives "astar" for a white slip coat, transliteration only. Native check.   |
-| engobe                          | انگوب                             | No source. Native check.                                                               |
-| underglaze                      | انڊر گلیز                         | No source. Native check.                                                               |
-| foot                            | پيندو                             | No source. Native check.                                                               |
+| English                         | Sindhi                         | Notes                                                                                  |
+| ------------------------------- | ------------------------------ | -------------------------------------------------------------------------------------- |
+| clay body (body)                | مٽيءَ جو جسم                    | **show English**. No source. Native check.                                             |
+| ware (pot, piece)               | برتن؛ شيءِ                      | No source. Native check.                                                               |
+| functional ware                 | ڪم ايندڙ برتن                  | No source. Native check.                                                               |
+| hollowware, flatware            | کنڊا برتن؛ چپٽا برتن           | No source. Native check.                                                               |
+| earthenware                     | مٽيءَ جا برتن                   | **show English**. No source. Native check.                                             |
+| stoneware                       | اسٽون ويئر                     | **show English**. No source. Native check.                                             |
+| porcelain                       | چيني                           | No source. Native check.                                                               |
+| vitreous, vitrification         | شيشي جهڙو؛ شيشي جهڙو ٿيڻ       | No source. Native check.                                                               |
+| porous, porosity                | ڇيدار؛ ڇيدائي                  | No source. Native check.                                                               |
+| mature, maturity                | پختو ٿيڻ؛ پختگي                | No source. Native check.                                                               |
+| plastic, plasticity             | لچڪدار؛ لچڪ                    | No source. Native check.                                                               |
+| greenware                       | ڪچا برتن                       | **show English**. No source. Native check.                                             |
+| leather-hard                    | اڌ سُڪو                         | No source. Native check.                                                               |
+| bone dry                        | مڪمل سُڪو                       | Kashi study gives "khudoo" for the bone-dry stage, transliteration only. Native check. |
+| bisque (UK: biscuit)            | بسڪٽ (پھرين پچاءُ)              | **show English**. No source. Native check.                                             |
+| glaze firing (UK: glost firing) | گلیز پچاءُ                      | **show English**. No source. Native check.                                             |
+| once-firing (single firing)     | هڪ ڀيرو پچاءُ                   | **show English**. No source. Native check.                                             |
+| slip                            | سلپ                            | Kashi study gives "astar" for a white slip coat, transliteration only. Native check.   |
+| engobe                          | انگوب                          | No source. Native check.                                                               |
+| underglaze                      | انڊر گلیز                      | No source. Native check.                                                               |
+| foot                            | پيندو                          | No source. Native check.                                                               |
 | low fire, mid fire, high fire   | گهٽ پچاءُ؛ وچولو پچاءُ؛ وڏو پچاءُ | No source. Native check.                                                               |
-| raku                            | راڪو                              | No source. Native check.                                                               |
+| raku                            | راڪو                           | No source. Native check.                                                               |
 
 ### 2.4 Kilns, cones and firing
 
-| English                                                                     | Sindhi                                                            | Notes                                                                                                      |
-| --------------------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| electric kiln, gas kiln, manual kiln                                        | برقي ڀٽي؛ گيس ڀٽي؛ هٿ سان هلندڙ ڀٽي                               | Kiln is ڀٽي ("bhatti"), per the Kashi study (transliteration only). Native check.                          |
+| English                                                                     | Sindhi                                                           | Notes                                                                                                      |
+| --------------------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| electric kiln, gas kiln, manual kiln                                        | برقي ڀٽي؛ گيس ڀٽي؛ هٿ سان هلندڙ ڀٽي                              | Kiln is ڀٽي ("bhatti"), per the Kashi study (transliteration only). Native check.                          |
 | firing, fire (verb), load                                                   | پچاءُ؛ پچائڻ؛ لوڊ                                                 | No source. Native check.                                                                                   |
-| kiln shelf (shelf)                                                          | ڀٽي جو تختو                                                       | No source. Native check.                                                                                   |
-| element                                                                     | ھيٽنگ ايليمينٽ                                                    | No source. Native check.                                                                                   |
-| cone (pyrometric cone)                                                      | شنڪو                                                              | **show English**. No source. Native check.                                                                 |
-| cone number, cone chart                                                     | شنڪي جو نمبر؛ شنڪي جو چارٽ                                        | No source. Native check.                                                                                   |
-| self-supporting, large and small (junior) cones, bars                       | پاڻ سنڀاليندڙ شنڪا؛ وڏا ۽ ننڍا شنڪا؛ پٽيون                        | No source. Native check.                                                                                   |
-| witness cone                                                                | شاهد شنڪو                                                         | **show English**. No source. Native check.                                                                 |
-| cone pack                                                                   | شنڪن جو پيڪ                                                       | **show English**. No source. Native check.                                                                 |
+| kiln shelf (shelf)                                                          | ڀٽي جو تختو                                                      | No source. Native check.                                                                                   |
+| element                                                                     | ھيٽنگ ايليمينٽ                                                   | No source. Native check.                                                                                   |
+| cone (pyrometric cone)                                                      | شنڪو                                                             | **show English**. No source. Native check.                                                                 |
+| cone number, cone chart                                                     | شنڪي جو نمبر؛ شنڪي جو چارٽ                                       | No source. Native check.                                                                                   |
+| self-supporting, large and small (junior) cones, bars                       | پاڻ سنڀاليندڙ شنڪا؛ وڏا ۽ ننڍا شنڪا؛ پٽيون                       | No source. Native check.                                                                                   |
+| witness cone                                                                | شاهد شنڪو                                                        | **show English**. No source. Native check.                                                                 |
+| cone pack                                                                   | شنڪن جو پيڪ                                                      | **show English**. No source. Native check.                                                                 |
 | guide cone, firing cone, guard cone                                         | رهنما شنڪو؛ پچاءُ وارو شنڪو؛ حفاظتي شنڪو                          | No source. Native check.                                                                                   |
-| heatwork                                                                    | حرارتي ڪم                                                         | **show English**. No source. Native check.                                                                 |
-| heating rate (rate, climb), peak                                            | گرمائش جي رفتار؛ چوٽي                                             | No source. Native check.                                                                                   |
-| ramp                                                                        | درجو وڌائڻ جي رفتار                                               | **show English**. No source. Native check.                                                                 |
-| hold (soak)                                                                 | ساڳئي درجي تي رکڻ                                                 | **show English**. No source. Native check.                                                                 |
+| heatwork                                                                    | حرارتي ڪم                                                        | **show English**. No source. Native check.                                                                 |
+| heating rate (rate, climb), peak                                            | گرمائش جي رفتار؛ چوٽي                                            | No source. Native check.                                                                                   |
+| ramp                                                                        | درجو وڌائڻ جي رفتار                                              | **show English**. No source. Native check.                                                                 |
+| hold (soak)                                                                 | ساڳئي درجي تي رکڻ                                                | **show English**. No source. Native check.                                                                 |
 | schedule (firing schedule, program, preset, segment)                        | شيڊول؛ پچاءُ جو شيڊول                                             | No source. Native check.                                                                                   |
-| controller                                                                  | ڪنٽرولر                                                           | No source. Native check.                                                                                   |
-| cone offset (offset)                                                        | شنڪي جو آفسيٽ                                                     | No source. Native check.                                                                                   |
-| kiln sitter (Kiln-Sitter, sitter)                                           | ڀٽي سٽر                                                           | **show English**. No source. Native check.                                                                 |
+| controller                                                                  | ڪنٽرولر                                                          | No source. Native check.                                                                                   |
+| cone offset (offset)                                                        | شنڪي جو آفسيٽ                                                    | No source. Native check.                                                                                   |
+| kiln sitter (Kiln-Sitter, sitter)                                           | ڀٽي سٽر                                                          | **show English**. No source. Native check.                                                                 |
 | sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | حساس ڇڙ؛ پنجو؛ وزن؛ ٽريگر پليٽ؛ شنڪي جا سهارا؛ ٽيوب؛ پچاءُ جو گيج | No source. Native check.                                                                                   |
-| limit timer                                                                 | حد ٽائمر                                                          | No source. Native check.                                                                                   |
-| infinite switch (Off, Low, Medium, High)                                    | لامحدود سوئچ                                                      | No source. Native check.                                                                                   |
-| pyrometer, thermocouple                                                     | پائروميٽر؛ ٿرموڪپل                                                | No source. Native check.                                                                                   |
-| peephole (spy hole)                                                         | جھاتي سوراخ                                                       | No source. Native check.                                                                                   |
-| vent, downdraft vent, hood vent                                             | هوا جو نڪاس؛ هيٺ ڪڍندڙ نڪاس؛ ڇت وارو نڪاس                         | No source. Native check.                                                                                   |
-| candling (preheat)                                                          | پري هيٽ                                                           | **show English**. No source. Native check.                                                                 |
-| burnout                                                                     | ڪاربن ساڙڻ                                                        | No source. Native check.                                                                                   |
-| red heat, dull red                                                          | ڳاڙهي گرمي؛ مدھم ڳاڙهو                                            | No source. Native check.                                                                                   |
-| quartz inversion                                                            | ڪوارٽز انورشن                                                     | **show English**. No source. Native check.                                                                 |
-| oxidation                                                                   | آڪسائيڊيشن                                                        | **show English**. No source. Native check.                                                                 |
-| reduction                                                                   | ريڊڪشن                                                            | **show English**. No source. Native check.                                                                 |
-| atmosphere                                                                  | ماحول                                                             | No source. Native check.                                                                                   |
-| drop-and-hold                                                               | ڪري روڪڻ                                                          | **show English**. No source. Native check.                                                                 |
-| slow cooling (slow cool)                                                    | آهستي ٿڌو ڪرڻ                                                     | No source. Native check.                                                                                   |
-| underfired, overfired                                                       | گهٽ پچيل؛ گهڻو پچيل                                               | No source. Native check.                                                                                   |
-| kiln wash                                                                   | ڀٽي جو ڪوٽ                                                        | No source. Native check.                                                                                   |
-| stilt                                                                       | اسٽلٽ                                                             | No source. Native check.                                                                                   |
-| cookie                                                                      | ڪوڪي                                                              | No source. Native check.                                                                                   |
-| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | Seger cones؛ Staffordshire cones؛ Bullers rings؛ Holdcroft bars   | Kept in English: names of indicators. Native check.                                                        |
-| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | ڊيمپر؛ پرائمري ايئر؛ سيڪنڊري ايئر؛ برنر؛ پائلٽس؛ بلور             | No source. Native check.                                                                                   |
-| Ox Probe                                                                    | آڪسيجن پروب                                                       | No source. Native check.                                                                                   |
-| Draw Tile                                                                   | ڊرا ٽائل                                                          | No source. Native check.                                                                                   |
-| Delta, Temp Diff, Cones Top, Cones Bottom                                   | ڊيلٽا؛ درجي جو فرق؛ مٿيان شنڪا؛ هيٺيان شنڪا                       | No source. Native check.                                                                                   |
-| Salt, Soda, Sawdust                                                         | لوڻ؛ سوڊا؛ ڪاٺ جو برادو                                           | No source. Native check.                                                                                   |
-| Ring {n}                                                                    | رنگ {n}                                                           | Firing-log reading of a Bullers or Holdcroft ring, not a jewellery ring (انگوٺي). No source. Native check. |
+| limit timer                                                                 | حد ٽائمر                                                         | No source. Native check.                                                                                   |
+| infinite switch (Off, Low, Medium, High)                                    | لامحدود سوئچ                                                     | No source. Native check.                                                                                   |
+| pyrometer, thermocouple                                                     | پائروميٽر؛ ٿرموڪپل                                               | No source. Native check.                                                                                   |
+| peephole (spy hole)                                                         | جھاتي سوراخ                                                      | No source. Native check.                                                                                   |
+| vent, downdraft vent, hood vent                                             | هوا جو نڪاس؛ هيٺ ڪڍندڙ نڪاس؛ ڇت وارو نڪاس                        | No source. Native check.                                                                                   |
+| candling (preheat)                                                          | پري هيٽ                                                          | **show English**. No source. Native check.                                                                 |
+| burnout                                                                     | ڪاربن ساڙڻ                                                       | No source. Native check.                                                                                   |
+| red heat, dull red                                                          | ڳاڙهي گرمي؛ مدھم ڳاڙهو                                           | No source. Native check.                                                                                   |
+| quartz inversion                                                            | ڪوارٽز انورشن                                                    | **show English**. No source. Native check.                                                                 |
+| oxidation                                                                   | آڪسائيڊيشن                                                       | **show English**. No source. Native check.                                                                 |
+| reduction                                                                   | ريڊڪشن                                                           | **show English**. No source. Native check.                                                                 |
+| atmosphere                                                                  | ماحول                                                            | No source. Native check.                                                                                   |
+| drop-and-hold                                                               | ڪري روڪڻ                                                         | **show English**. No source. Native check.                                                                 |
+| slow cooling (slow cool)                                                    | آهستي ٿڌو ڪرڻ                                                    | No source. Native check.                                                                                   |
+| underfired, overfired                                                       | گهٽ پچيل؛ گهڻو پچيل                                              | No source. Native check.                                                                                   |
+| kiln wash                                                                   | ڀٽي جو ڪوٽ                                                       | No source. Native check.                                                                                   |
+| stilt                                                                       | اسٽلٽ                                                            | No source. Native check.                                                                                   |
+| cookie                                                                      | ڪوڪي                                                             | No source. Native check.                                                                                   |
+| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | Seger cones؛ Staffordshire cones؛ Bullers rings؛ Holdcroft bars  | Kept in English: names of indicators. Native check.                                                        |
+| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | ڊيمپر؛ پرائمري ايئر؛ سيڪنڊري ايئر؛ برنر؛ پائلٽس؛ بلور            | No source. Native check.                                                                                   |
+| Ox Probe                                                                    | آڪسيجن پروب                                                      | No source. Native check.                                                                                   |
+| Draw Tile                                                                   | ڊرا ٽائل                                                         | No source. Native check.                                                                                   |
+| Delta, Temp Diff, Cones Top, Cones Bottom                                   | ڊيلٽا؛ درجي جو فرق؛ مٿيان شنڪا؛ هيٺيان شنڪا                      | No source. Native check.                                                                                   |
+| Salt, Soda, Sawdust                                                         | لوڻ؛ سوڊا؛ ڪاٺ جو برادو                                          | No source. Native check.                                                                                   |
+| Ring {n}                                                                    | رنگ {n}                                                          | Firing-log reading of a Bullers or Holdcroft ring, not a jewellery ring (انگوٺي). No source. Native check. |
 
 ### 2.5 Defects and glaze fit
 
@@ -356,7 +356,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | defect                      | نقص                 | No source. Native check.                   |
 | crazing (craze)             | باريڪ درار          | **show English**. No source. Native check. |
 | crackle                     | ڪريڪل               | No source. Native check.                   |
-| shivering                   | ڇِرڪڻ               | **show English**. No source. Native check. |
+| shivering                   | ڇِرڪڻ                | **show English**. No source. Native check. |
 | crawling (crawl)            | پاڻ ڇڏڻ (crawling)  | **show English**. No source. Native check. |
 | pinholing (pinholes)        | ننڍا سوراخ          | **show English**. No source. Native check. |
 | blistering (blisters)       | ڦڦڙا                | No source. Native check.                   |
@@ -424,7 +424,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | half mask, powered respirator (PAPR)                   | اڌ ماسڪ؛ طاقت وارو تنفس ماسڪ                  | No source. Native check.                                                        |
 | fit test                                               | فٽ ٽيسٽ                                       | No source. Native check.                                                        |
 | HEPA vacuum (dust Class M)                             | HEPA ويڪيوم                                   | No source. Native check.                                                        |
-| wet cleaning (wet mop, wet-wipe), dry sweeping         | گيلي صفائي؛ سُڪي جهاڙو                        | No source. Native check.                                                        |
+| wet cleaning (wet mop, wet-wipe), dry sweeping         | گيلي صفائي؛ سُڪي جهاڙو                         | No source. Native check.                                                        |
 | local exhaust ventilation (LEV)                        | مقامي هوا نڪاس (LEV)                          | **show English**. No source. Native check.                                      |
 | make-up air                                            | تازي هوا                                      | No source. Native check.                                                        |
 | spray booth (water-backed booth), overspray            | اسپري بوٿ؛ اوور اسپري                         | No source. Native check.                                                        |
@@ -445,7 +445,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | poison centre (poison line, poison control)            | زهر جو مرڪز                                   | No Pakistan poison line found (lib/regions/safety.js). No source. Native check. |
 | blood lead test, blood lead reference value            | رت ۾ سيسي جو ٽيسٽ؛ حوالي جي قيمت              | No source. Native check.                                                        |
 | lead-free (leadless)                                   | سيسي کان پاڪ                                  | No source. Native check.                                                        |
-| food safe (food-safe)                                  | کاڌي لاءِ محفوظ                               | **show English**. No food-contact rule confirmed for PK. Native check.          |
+| food safe (food-safe)                                  | کاڌي لاءِ محفوظ                                | **show English**. No food-contact rule confirmed for PK. Native check.          |
 | leach test (laboratory leach test, metal release test) | ليچ ٽيسٽ                                      | Metals released, not only lead and cadmium. No source. Native check.            |
 | liner glaze                                            | لائنر گلیز                                    | **show English**. No source. Native check.                                      |
 | contact dermatitis, barrier cream                      | جلد جي سوزش؛ حفاظتي ڪريم                      | No source. Native check.                                                        |
@@ -478,12 +478,12 @@ Every row carries either a source short name or "No source", and every row a nat
 | Replace lead (Replace lead and compare)                                                | سيسو بدلايو                                                                   | Native check.                                |
 | Match with what I have (Match and compare)                                             | منهنجي مواد سان ميچ ڪريو                                                      | Native check.                                |
 | materials on hand (the shelf)                                                          | هٿ ۾ موجود مواد                                                               | Native check.                                |
-| Materials to try, Must use                                                             | آزمائش لاءِ مواد؛ لازمي استعمال                                               | Native check.                                |
+| Materials to try, Must use                                                             | آزمائش لاءِ مواد؛ لازمي استعمال                                                | Native check.                                |
 | Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | ڇڏي ڏيو؛ وڌيڪ جي اجازت؛ شامل ڪريو؛ بدران استعمال ڪريو؛ وري حساب ڪريو؛ ڇا ڏسڻو | Native check.                                |
 | Discontinued, Hard to get, Historical                                                  | بند ٿيل؛ مشڪل سان ملي؛ تاريخي                                                 | Native check.                                |
 | Use instead, Similar, Replaces, Also called, Made by, Hazards                          | بدران استعمال؛ ملندڙ؛ بدلائي ٿو؛ ٻيو نالو؛ ٺاهيندڙ؛ خطرا                      | Native check.                                |
 | Kind (All kinds)                                                                       | قسم (سڀ قسم)                                                                  | Native check.                                |
-| Firing logs (firing record)                                                            | پچاءُ جو رڪارڊ                                                                | Native check.                                |
+| Firing logs (firing record)                                                            | پچاءُ جو رڪارڊ                                                                 | Native check.                                |
 | field, row                                                                             | خانو؛ قطار                                                                    | Native check.                                |
 | trial (Your trial, Try it now, Discard trial)                                          | آزمائش                                                                        | Native check.                                |
 
@@ -493,7 +493,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | ----------------------------------------------------------------------------------- | ----------------------------------- | ------------------------ |
 | Sold in, Where you work                                                             | وڪرو ٿئي ٿو؛ توهان ڪٿي ڪم ڪندا آهيو | Native check.            |
 | Typing amounts                                                                      | مقدار لکڻ                           | Native check.            |
-| Firing (To Orton cones, By temperature, as a kiln controller's program)             | پچاءُ                               | Native check.            |
+| Firing (To Orton cones, By temperature, as a kiln controller's program)             | پچاءُ                                | Native check.            |
 | Glaze density (Specific gravity, Degrees Baumé, Pint weight)                        | گلیز گھنائي                         | Native check.            |
 | Light or dark, Colors                                                               | روشن يا اونڌو؛ رنگ                  | Native check.            |
 | Batch weights (Grams, Pounds and ounces), Grams on printed batches                  | بيچ جا وزن؛ ڇاپيل بيچ ۾ گرام        | Native check.            |

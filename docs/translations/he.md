@@ -123,7 +123,7 @@ Israel is not an EU member state; Israeli food-contact standards (**ת"י 1003**
 | -------------------------------------------- | ------------------------------------ | -------------------------------------------------------------------------------- |
 | glaze                                        | גלזורה                               | **show English**. Minerco («גלזורה»); he.wikipedia also gives זיגוג. Verb: לזגג. |
 | glass former                                 | יוצר זכוכית                          | **show English**. he.wikipedia / Minerco («יוצר זכוכית»).                        |
-| flux                                         | מתך                                  | **show English**. he.wikipedia («מַתְּךָ»).                                      |
+| flux                                         | מתך                                  | **show English**. he.wikipedia («מַתְּךָ»).                                          |
 | stabilizer                                   | מייצב                                | **show English**. Standard glaze chemistry. Native check.                        |
 | oxide                                        | תחמוצת (אוקסיד)                      | Standard Hebrew chemistry («תחמוצת»).                                            |
 | R₂O and RO                                   | R₂O ו־RO                             | Symbols never translated.                                                        |

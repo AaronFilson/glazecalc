@@ -41,16 +41,16 @@ Glazy ৰ মূল তালিকা যিকোনো তাপমাত্�
 Table: আৰম্ভণিৰ materials ৰ এটা সংগ্ৰহ (আমাৰ পৰামৰ্শ)
 Label: আৰম্ভণিৰ সংগ্ৰহ
 
-| Material                              | কি কিনিব                                                                                     |
-| ------------------------------------- | -------------------------------------------------------------------------------------------- |
-| Silica (also called flint; see below) | 325 mesh, Glazy যি সূক্ষ্ম grade glaze ৰ বাবে পছন্দ কৰে                                      |
-| Kaolin (china clay in the UK)         | US ত EPK; UK ত Grolleg বা আন china clay; নিউজিলেণ্ডত NZ kaolin                               |
-| Potash feldspar                       | আপুনি য'ত থাকে তাত এতিয়া পোৱা যিটো, যেনে US ত Mahavir                                       |
+| Material                              | কি কিনিব                                                                             |
+| ------------------------------------- | ------------------------------------------------------------------------------------ |
+| Silica (also called flint; see below) | 325 mesh, Glazy যি সূক্ষ্ম grade glaze ৰ বাবে পছন্দ কৰে                                  |
+| Kaolin (china clay in the UK)         | US ত EPK; UK ত Grolleg বা আন china clay; নিউজিলেণ্ডত NZ kaolin                        |
+| Potash feldspar                       | আপুনি য'ত থাকে তাত এতিয়া পোৱা যিটো, যেনে US ত Mahavir                                 |
 | Nepheline syenite                     | যিকোনো; Glazy ৰ মতে ইয়াৰ flux ক্ষমতা বেছি শক্তিশালী, প্ৰায়ে low আৰু mid-fire ত ব্যৱহাৰ হয় |
-| Whiting                               | যিকোনো                                                                                       |
-| Talc                                  | যিকোনো asbestos-মুক্ত grade; ইয়াৰ SDS পৰীক্ষা কৰক (Safe mixing চাওক)                        |
-| এটা boron frit, mid-fire ৰ বাবে       | Ferro 3134, 3124 বা 3195; UK ত Potterycrafts P3124 বা P3195                                  |
-| Bentonite আৰু colorant                | অল্প পৰিমাণ                                                                                  |
+| Whiting                               | যিকোনো                                                                               |
+| Talc                                  | যিকোনো asbestos-মুক্ত grade; ইয়াৰ SDS পৰীক্ষা কৰক (Safe mixing চাওক)                    |
+| এটা boron frit, mid-fire ৰ বাবে       | Ferro 3134, 3124 বা 3195; UK ত Potterycrafts P3124 বা P3195                          |
+| Bentonite আৰু colorant                 | অল্প পৰিমাণ                                                                           |
 
 ### Data sheet আৰু safety data sheet
 
@@ -157,11 +157,11 @@ Derek Au এ এটা বাটিত আলগা আলগা ৰাশিত
 Table: কোন sieve ব্যৱহাৰ কৰিব
 Label: Sieve mesh
 
-| Glaze                                   | Sieve                    |
-| --------------------------------------- | ------------------------ |
+| Glaze                                   | Sieve                   |
+| --------------------------------------- | ----------------------- |
 | বেছিভাগ glaze                           | 80 mesh ৰে দুবাৰ পাৰ কৰা |
-| cobalt বা iron ৰ দৰে colorant থকা glaze | 100 ৰ পৰা 120 mesh       |
-| Ash glaze, আৰু মোটা materials থকা আনবোৰ | 60 ৰ পৰা 80 mesh         |
+| cobalt বা iron ৰ দৰে colorant থকা glaze | 100 ৰ পৰা 120 mesh      |
+| Ash glaze, আৰু মোটা materials থকা আনবোৰ  | 60 ৰ পৰা 80 mesh        |
 
 ## Specific gravity {#specific-gravity}
 
@@ -183,11 +183,11 @@ Digitalfire এ 500 g পানীৰ স্তৰত এটা cup চিহ্
 Table: Specific gravity ৰ লক্ষ্য, য'ত সূত্ৰবোৰ মতভেদ কৰে
 Label: Specific gravity ৰ লক্ষ্য
 
-| ব্যৱহাৰ  | Digitalfire আৰু Glazy                                                                                                                                   | Potclays (UK)                               | নিৰাপদ আৰম্ভণি বিন্দু                                            |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------- |
-| Dipping  | {{SG 1.40}} (5 সেকেণ্ডৰ dip ৰ বাবে) ৰ পৰা {{SG 1.50}} (1 সেকেণ্ডৰ dip ৰ বাবে); gel কৰা, ঘৰত মিহলোৱা glaze ৰ বাবে {{SG 1.43–1.45}} সৰ্বোত্তম             | Clear {{SG 1.46–1.48}}; colored {{SG 1.61}} | {{SG 1.45}}; ধাৰা হৈ নামিলে {{SG 1.43}} লৈ পাতল কৰক আৰু gel কৰক  |
-| Brushing | {{SG 1.25}} (পাতল clear) ৰ পৰা {{SG 1.55}} (ঘন ৰঙৰ detail)                                                                                              | {{SG 1.71–1.81}}                            | উৎপাদনৰ নিৰ্দেশ মানি চলক; CMC gum বা brushing medium ব্যৱহাৰ কৰক |
-| Spraying | কোনো সংখ্যা নাই; Ceramic Arts Network ৰ বাবে লিখা Hopper এ কয় যে ইয়াক বহুত পাতল কৰিব লাগে, deflocculant ৰে (এটা additive যিয়ে slurry ক বেছি তৰল কৰে) | {{SG 1.71}}                                 | কোনো নিৰ্ভৰযোগ্য সংখ্যা নাই; কেৱল spray booth ত spray কৰক        |
+| ব্যৱহাৰ   | Digitalfire আৰু Glazy                                                                                                                               | Potclays (UK)                               | নিৰাপদ আৰম্ভণি বিন্দু                                             |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | -------------------------------------------------------------- |
+| Dipping  | {{SG 1.40}} (5 সেকেণ্ডৰ dip ৰ বাবে) ৰ পৰা {{SG 1.50}} (1 সেকেণ্ডৰ dip ৰ বাবে); gel কৰা, ঘৰত মিহলোৱা glaze ৰ বাবে {{SG 1.43–1.45}} সৰ্বোত্তম            | Clear {{SG 1.46–1.48}}; colored {{SG 1.61}} | {{SG 1.45}}; ধাৰা হৈ নামিলে {{SG 1.43}} লৈ পাতল কৰক আৰু gel কৰক |
+| Brushing | {{SG 1.25}} (পাতল clear) ৰ পৰা {{SG 1.55}} (ঘন ৰঙৰ detail)                                                                                         | {{SG 1.71–1.81}}                            | উৎপাদনৰ নিৰ্দেশ মানি চলক; CMC gum বা brushing medium ব্যৱহাৰ কৰক |
+| Spraying | কোনো সংখ্যা নাই; Ceramic Arts Network ৰ বাবে লিখা Hopper এ কয় যে ইয়াক বহুত পাতল কৰিব লাগে, deflocculant ৰে (এটা additive যিয়ে slurry ক বেছি তৰল কৰে) | {{SG 1.71}}                                 | কোনো নিৰ্ভৰযোগ্য সংখ্যা নাই; কেৱল spray booth ত spray কৰক         |
 
 চকুৰে dipping glaze পৰীক্ষা কৰিবলৈ, AMACO এ 5 সেকেণ্ডৰ বাবে dip কৰে আৰু US dime ৰ প্ৰায় সমান ঘনৰ coat বিচাৰে। Digitalfire এ 5 সেকেণ্ডৰ বাবে dip কৰা tile পৰীক্ষাৰ বাবে fire কৰে।
 
@@ -198,12 +198,12 @@ Label: Specific gravity ৰ লক্ষ্য
 Table: লক্ষ্য specific gravity ৰ বাবে পানী (আমাৰ অনুমান)
 Label: লক্ষ্য specific gravity ৰ বাবে পানী
 
-| লক্ষ্য      | প্ৰতি 100 g powder | প্ৰতি kilogram |        প্ৰতি pound |
-| ----------- | -----------------: | -------------: | -----------------: |
-| {{SG 1.40}} |      প্ৰায় 115 mL | প্ৰায় 1150 mL | প্ৰায় 18 US fl oz |
-| {{SG 1.45}} |       প্ৰায় 98 mL |  প্ৰায় 980 mL | প্ৰায় 15 US fl oz |
-| {{SG 1.50}} |       প্ৰায় 85 mL |  প্ৰায় 850 mL | প্ৰায় 13 US fl oz |
-| {{SG 1.60}} |       প্ৰায় 64 mL |  প্ৰায় 640 mL | প্ৰায় 10 US fl oz |
+| লক্ষ্য        | প্ৰতি 100 g powder | প্ৰতি kilogram |       প্ৰতি pound |
+| ----------- | ----------------: | ------------: | ---------------: |
+| {{SG 1.40}} |       প্ৰায় 115 mL |  প্ৰায় 1150 mL | প্ৰায় 18 US fl oz |
+| {{SG 1.45}} |        প্ৰায় 98 mL |   প্ৰায় 980 mL | প্ৰায় 15 US fl oz |
+| {{SG 1.50}} |        প্ৰায় 85 mL |   প্ৰায় 850 mL | প্ৰায় 13 US fl oz |
+| {{SG 1.60}} |        প্ৰায় 64 mL |   প্ৰায় 640 mL | প্ৰায় 10 US fl oz |
 
 ### মিহলোৱাৰ সময়ত আপোনাৰ নিজৰ glaze ৰ dry SG বিচাৰক
 
@@ -286,13 +286,13 @@ Willers এ লক্ষ্যটো ভালদৰে কয়: "আপুন
 Table: প্ৰতিটো glaze batch ৰ বাবে কি লিখিব (আমাৰ টেমপ্লেট)
 Label: Record টেমপ্লেট
 
-| অংশ     | কি লিখিব                                                                                                                                                                                                                            |
-| ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Recipe  | Recipe আৰু ইয়াৰ সংস্কৰণ; material ৰ brand আৰু lot number; যিকোনো substitution                                                                                                                                                      |
+| অংশ     | কি লিখিব                                                                                                                                                                                                               |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Recipe  | Recipe আৰু ইয়াৰ সংস্কৰণ; material ৰ brand আৰু lot number; যিকোনো substitution                                                                                                                                             |
 | মিহলোৱা | তাৰিখ; batch ৰ আকাৰ; যোগ কৰা পানী, আৰু ইয়াৰ প্ৰকাৰ (tap, reverse osmosis বা distilled); মিহলোৱাৰ পিছৰ SG আৰু চূড়ান্ত SG; সম্পূৰ্ণ slurry ৰ ওজন, dry SG ৰ বাবে; যোগ কৰা Epsom salts, CMC আৰু bentonite; sieve mesh আৰু পাছৰ সংখ্যা |
-| প্ৰয়োগ | Clay body; bisque cone; dipping, brushing বা pouring; dip ৰ সময় বা coat ৰ সংখ্যা; শুকনা ঘনত্ব                                                                                                                                      |
-| Firing  | Kiln আৰু শেলফৰ অৱস্থান; firing schedule, ইয়াৰ ramps, holds আৰু cooling সহিতে; atmosphere (oxidation বা reduction); witness cone এ কি দেখুৱালে, কেৱল kiln কিহলৈ সেট কৰা আছিল সেইটো নহয়                                             |
-| ফলাফল   | পৃষ্ঠ আৰু ৰং; যিকোনো running, crazing বা pinholes; সন্মুখ, পিছফাল আৰু কাষৰ photo; tile code                                                                                                                                         |
+| প্ৰয়োগ   | Clay body; bisque cone; dipping, brushing বা pouring; dip ৰ সময় বা coat ৰ সংখ্যা; শুকনা ঘনত্ব                                                                                                                             |
+| Firing  | Kiln আৰু শেলফৰ অৱস্থান; firing schedule, ইয়াৰ ramps, holds আৰু cooling সহিতে; atmosphere (oxidation বা reduction); witness cone এ কি দেখুৱালে, কেৱল kiln কিহলৈ সেট কৰা আছিল সেইটো নহয়                                      |
+| ফলাফল   | পৃষ্ঠ আৰু ৰং; যিকোনো running, crazing বা pinholes; সন্মুখ, পিছফাল আৰু কাষৰ photo; tile code                                                                                                                                  |
 
 > [!NOTE]
 > Glazecalc ত সংৰক্ষিত [recipe](/recipe) এ recipe টো নিজেই ৰাখে। [firing log](/firing) এ প্ৰতিটো firing লিখে: kiln, তাৰিখ, সময়, তাপমাত্ৰা, cone আৰু টোকা। [Notes](/notes) এ আন সকলো ৰাখে, যেনে ওপৰৰ batch record আৰু প্ৰতিটো tile এ কি দেখুৱালে।
