@@ -106,12 +106,12 @@ describe('server stack', () => {
       { ...data, UserData: 'cloud-init.yaml', IamInstanceProfile: '-', SecurityGroupIds: '-' },
       {
         ImageId: 'resolve:ssm:/aws/service/debian/release/13/latest/arm64',
-        InstanceType: 't4g.micro',
+        InstanceType: 't4g.small',
         CreditSpecification: { CpuCredits: 'standard' },
         IamInstanceProfile: '-',
         SecurityGroupIds: '-',
         MetadataOptions: { HttpTokens: 'required', HttpPutResponseHopLimit: 1, HttpEndpoint: 'enabled' },
-        BlockDeviceMappings: [{ DeviceName: '/dev/xvda', Ebs: { VolumeSize: 20, VolumeType: 'gp3', Encrypted: true } }],
+        BlockDeviceMappings: [{ DeviceName: '/dev/xvda', Ebs: { VolumeSize: 30, VolumeType: 'gp3', Encrypted: true } }],
         UserData: 'cloud-init.yaml',
         TagSpecifications: [
           {
