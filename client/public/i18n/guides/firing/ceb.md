@@ -284,6 +284,7 @@ Label: Pag-adjust sa sunod nga pagpaputok
 Ang **cone offset** usa ka setting sa controller nga nag-usab sa temperatura niini para sa usa ka cone, paitaas o paubos, aron mopareho sa gipakita sa imong witness cones. Ipabilin ang matag napaputok nga pack ug isulat kung pila ang nayuko sa matag usa (tan-awa ang Pagkahuman sa pagpaputok, ubos).
 
 :::
+
 :::sk
 
 ## Pagpaputok sa SK cone {#sk-cones}
