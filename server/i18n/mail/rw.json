@@ -3,8 +3,105 @@
     "subject": "Ijambobanga ryawe rya Glazecalc ryahinduwe",
     "text": "Ijambobanga rya konti ya Glazecalc {account} rihinduwe nonaha, kandi buri gikoresho cyari cyinjiyemo cyasohowemo.\n\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, subiramo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
+  "CHANGE_NOTICE": {
+    "subject": "Imeri nshya yasabwe kuri konti yawe ya Glazecalc",
+    "text": "Guhindura imeri byasabwe nonaha kuri konti ya Glazecalc {account}. Link yoherejwe kuri aderesi nshya, kandi impinduka ibaho gusa iyo iyo link ifunguwe.\n\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, umuntu ashobora kuba azi ijambobanga ryawe: risubiremo ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Emeza imeri yawe nshya ya Glazecalc",
+    "text": "Umuntu (twizera ko ari wowe) yasabye gukoresha {account} nk’imeri ya konti ye ya Glazecalc.\n\nKugira ngo uhindure, fungura iyi link mu masaha {hours}:\n\n{link}\n\nIyi link ikora rimwe gusa, kandi buri gikoresho cyari cyinjiyemo kizasohorwamo. Niba utabisabye, wirengagize iyi meri; nta kintu kizahinduka.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "ntuzigere ubaza. Impinduka ziva muri porogaramu no muri tokeni z’uburenganzira zikorwa ako kanya",
+    "removals": "baza mbere yo gukuraho gusa: kwimura inyandiko muri Trash, cyangwa gukura material mu materials ufite mu bubiko. Izindi mpinduka ziva muri porogaramu no muri tokeni z’uburenganzira zikorwa ako kanya"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc ubu ibaza bike mbere y’uko porogaramu zihindura inyandiko zawe",
+    "text": "Emeza mbere y’impinduka, kuri konti ya Glazecalc {account}, yashyizwe kuri: {choice}.\n\nNiba ari wowe, nta kindi ugomba gukora. Ushobora kubireba no kubihindura ku Porogaramu zihujwe kuri {page}\n\nNiba atari wowe, bisubizeho aho, uhagarike porogaramu cyangwa tokeni iyo ari yo yose utazi, kandi usubiremo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Porogaramu yahujwe na konti yawe ya Glazecalc",
+    "opening": "Porogaramu yahujwe na konti ya Glazecalc {account} ku {date} saa {time} (UTC).\n\n",
+    "named": "Porogaramu: “{name}”\n",
+    "checked": "Aderesi yayo, yagenzuwe na Glazecalc: {host}\n",
+    "selfDescribed": "Yiyandikishije ubwayo, bityo izina ryayo ni ibyo ivuga kuri yo gusa.\n",
+    "answerAt": "Yakira igisubizo kuri: {host}\n",
+    "loopback": "Yakira igisubizo kuri mudasobwa yahujwe iturutseho ({host}).\n",
+    "read": "\nIshobora gusoma resiperi, igitabo, materials, ububiko n’igenamiterere bibitse muri konti. Ntishobora guhindura ikintu na kimwe.\n\n",
+    "write": "\nIshobora gusoma resiperi, igitabo, materials, ububiko n’igenamiterere bibitse muri konti, kandi mu minsi {days} ishobora no kubihindura: gukora no guhindura inyandiko, no kuzimura muri Trash. Buri mpinduka igumana verisiyo y’inyandiko uko yari imeze, bityo ushobora kuyisubiza inyuma ku rubuga.\n\n",
+    "closing": "Niba ari wowe, nta kindi ugomba gukora. Ushobora kureba icyo ikora no kuyihagarika kuri {page}\n\nNiba atari wowe, yihagarike aho kandi usubiremo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Konti yawe ya Glazecalc yasibwe",
+    "text": "Konti ya Glazecalc {account} yasibwe, hamwe na byose byari bibitse muri yo: resiperi, materials, ibitabo by’itanura, inyandiko n’igenamiterere. Ntibishobora gusubirwaho.\n\nKopi ziri mu bubiko bw’urubuga zisibwa uko ububiko burangira, mu minsi {days}.\n\nUshobora gufungura konti nshya igihe icyo ari cyo cyose.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "porogaramu ya authenticator",
+    "passkey": "passkey “{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "Intambwe yo kwinjira yongewe kuri konti yawe ya Glazecalc",
+    "text": "Ibi byongewe nonaha kuri konti ya Glazecalc {account} nk’intambwe ya kabiri yo kwinjira: {method}.\n\nNiba ari wowe, nta kindi ugomba gukora. Bika recovery codes zawe ahantu hizewe. Niba atari wowe, umuntu ashobora kuba azi ijambobanga ryawe: risubiremo ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Two-step sign-in kuri konti yawe ya Glazecalc izimishwa",
+    "text": "Umuntu yasabye ko two-step sign-in izimishwa kuri konti ya Glazecalc {account}, kuko buri porogaramu ya authenticator, passkey na recovery code byayo byatakaye.\n\nTwo-step sign-in izimishwa ku {date} keretse wandikiye privacy@glazecalcapp.com mbere y’icyo gihe. Nyuma y’aho, konti ishobora kwinjirwamo hakoreshejwe ijambobanga ryayo ryonyine.\n\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, andikira privacy@glazecalcapp.com nonaha, kandi usubiremo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Two-step sign-in yazimijwe kuri konti yawe ya Glazecalc",
+    "text": "Two-step sign-in yazimijwe nonaha kuri konti ya Glazecalc {account}: buri porogaramu ya authenticator, passkey na recovery code byakuweho, kandi buri gikoresho cyari cyinjiyemo cyasohowemo. Kwinjira ubu bisaba ijambobanga gusa.\n\nUshobora kongera gufungura two-step sign-in ku rupapuro rwa konti yawe. Niba utabisabye, subiramo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Intambwe yo kwinjira yakuwe kuri konti yawe ya Glazecalc",
+    "text": "Ibi byakuweho nonaha kuri konti ya Glazecalc {account} nk’intambwe ya kabiri yo kwinjira: {method}. Niba yari iya nyuma, kwinjira ubu bisaba ijambobanga gusa.\n\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, subiramo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Uburyo bushya bwo kwinjira bwongewe kuri konti yawe ya Glazecalc",
+    "text": "Ubu ushobora kwinjira muri konti ya Glazecalc {account} ukoresheje {provider}.\n\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, hagarika guhuza ku rupapuro rwa konti yawe kuri {page} kandi usubiremo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Uburyo bwo kwinjira bwakuwe kuri konti yawe ya Glazecalc",
+    "text": "{provider} yahagaritswe guhuzwa na konti ya Glazecalc {account}, kandi ntishobora kongera gukoreshwa mu kuyinjiramo.\n\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, umuntu ashobora kuba yinjiye muri konti yawe: subiramo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Recovery codes nshya za konti yawe ya Glazecalc",
+    "text": "Recovery codes nshya zakozwe nonaha kuri konti ya Glazecalc {account}. Codes zishaje ntizigikora.\n\nNiba ari wowe, bika codes nshya ahantu hizewe. Niba atari wowe, subiramo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Recovery code yakoreshejwe kuri konti yawe ya Glazecalc",
+    "text": "Imwe muri recovery codes za konti ya Glazecalc {account} yakoreshejwe nonaha, bityo ntizongera gukora. Codes zidakoreshejwe zisigaye: {left}. Ushobora gukora codes nshya ku rupapuro rwa konti yawe: {page}\n\nNiba atari wowe, umuntu ashobora kuba afite ijambobanga ryawe na codes zawe: subiramo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
   "RESET": {
     "subject": "Subiramo ijambobanga ryawe rya Glazecalc",
     "text": "Umuntu (twizera ko ari wowe) yasabye gusubiramo ijambobanga rya konti ya Glazecalc {account}.\n\nKugira ngo uhitemo ijambobanga rishya, fungura iyi link mu minota {minutes}:\n\n{link}\n\nIyi link ikora rimwe gusa. Niba utabisabye, wirengagize iyi meri; ijambobanga ryawe riguma uko riri.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Ijambobanga ryawe rya Glazecalc ryahinduwe",
+    "opening": "Ijambobanga rya konti ya Glazecalc {account} risubiweho nonaha, kandi buri gikoresho cyari cyinjiyemo cyasohowemo.\n\n",
+    "stopped": "Mu gihe undi muntu yari afite ijambobanga rishaje, gusubiramo kwanahagaritse ibi:\n\n",
+    "tokens": "- Tokeni z’uburenganzira na porogaramu zihujwe zashoboraga kugera ku kazi kawe kabitse ({count}). Niba ugikeneye imwe, kora tokeni nshya ku rupapuro rwa konti yawe kuri {page}\n",
+    "providers": "- Kwinjira ukoresheje {providers}, ushobora kongera guhuza ku rupapuro rwa konti yawe kuri {page}\n",
+    "shareLinks": "- Link wari warakoze zo gusangiza resiperi. Ushobora gukora izindi nshya muri buri resiperi.\n",
+    "closing": "\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, subiramo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Umuntu yinjije ijambobanga ryawe rya Glazecalc ariko ntiyarangiza kwinjira",
+    "text": "Umuntu yinjije ijambobanga rya nyaryo rya konti ya Glazecalc {account}, ariko ntiyarangiza intambwe ya kabiri yo kwinjira. Intambwe yawe ya kabiri yamubujije kwinjira.\n\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, umuntu azi ijambobanga ryawe: rihindure ako kanya. Ushobora kurisubiramo kuri {forgot}\n\nNyuma ya codes 10 zitari zo zivuye muri porogaramu ya authenticator, codes zangwa isaha imwe; nyuma y’izindi 10, umunsi umwe; hanyuma icyumweru kimwe buri nshuro. Passkey cyangwa recovery code bikomeza gukora mu gihe codes zangwa. Gusubiramo ijambobanga ryawe ukoresheje imeri biheza uwo muntu hanze: kwinjira uko ari ko kose yatangiye kurarangira, ijambobanga azi rirahagarara gukora, kandi codes zongera gukora.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Tokeni y’uburenganzira ya konti yawe ya Glazecalc irarangira vuba",
+    "text": "Tokeni y’uburenganzira yitwa “{name}” kuri konti ya Glazecalc {account} ihagarara gukora ku {date}.\n\nNiba ukiyikoresha, kora tokeni nshya mbere y’icyo gihe kuri {page} maze uyihe umufasha wawe cyangwa script yako mu mwanya w’iyishaje. Niba utakiyikoresha, nta cyo gukora gihari.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Tokeni y’uburenganzira nshya ya konti yawe ya Glazecalc",
+    "text": "Tokeni y’uburenganzira yitwa “{name}” yakozwe nonaha kuri konti ya Glazecalc {account}. Ishobora gusoma resiperi, materials, inyandiko n’ibitabo by’itanura bibitse muri konti kugeza ku {date}.\n\nNiba ari wowe, nta kindi ugomba gukora. Ushobora kureba no guhagarika tokeni zawe kuri {page}\n\nNiba atari wowe, yihagarike aho kandi usubiremo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Tokeni y’uburenganzira nshya ishobora guhindura inyandiko zawe za Glazecalc",
+    "text": "Tokeni y’uburenganzira yitwa “{name}” yakozwe nonaha kuri konti ya Glazecalc {account}. Ishobora gusoma no guhindura resiperi, materials, inyandiko n’ibitabo by’itanura bibitse muri konti, no kubyimura muri Trash, kugeza ku {date}. Buri mpinduka ikora igumana inyandiko uko yari imeze, bityo ushobora kuyisubiza inyuma ku rubuga.\n\nNiba ari wowe, nta kindi ugomba gukora. Ushobora kureba no guhagarika tokeni zawe kuri {page}\n\nNiba atari wowe, yihagarike aho kandi usubiremo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Emeza imeri yawe ya Glazecalc",
+    "text": "Umuntu (twizera ko ari wowe) yafunguye konti ya Glazecalc akoresheje aderesi {account}.\n\nKugira ngo wemeze ko iyi aderesi ari iyawe, fungura iyi link mu masaha {hours}:\n\n{link}\n\nIyi link ikora rimwe gusa. Niba utafunguye konti, wirengagize iyi meri; nta kindi kintu uzoherezwa keretse ugisabye.\n\n-- \nGlazecalc, {app}\n"
   }
 }
