@@ -221,7 +221,9 @@
       "cnLarge": "Wadah cekung besar, dari 1,1 L sampai kurang dari 3 L",
       "cnStorage": "Stoples penyimpanan, 3 L atau lebih",
       "cnCups": "Cangkir, untuk air atau minuman",
-      "cnCooking": "Peralatan memasak, untuk memanaskan makanan"
+      "cnCooking": "Peralatan memasak, untuk memanaskan makanan",
+      "eaeuLarge": "Wadah cekung besar, 1,1 L atau lebih",
+      "eaeuStorage": "Wadah penyimpanan dalam"
     },
     "judged": {
       "average": "rata-rata 6 benda",

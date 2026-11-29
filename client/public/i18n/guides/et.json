@@ -221,7 +221,9 @@
       "cnLarge": "Suured sügavad nõud, 1,1 L kuni alla 3 L",
       "cnStorage": "Hoiuanumad, 3 L või rohkem",
       "cnCups": "Tassid vee või jookide jaoks",
-      "cnCooking": "Toiduvalmistamisnõud toidu kuumutamiseks"
+      "cnCooking": "Toiduvalmistamisnõud toidu kuumutamiseks",
+      "eaeuLarge": "Suured sügavad nõud, 1,1 L või rohkem",
+      "eaeuStorage": "Sügavad hoiunõud"
     },
     "judged": {
       "average": "6 eseme keskmine",

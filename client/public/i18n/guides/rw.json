@@ -221,7 +221,9 @@
       "cnLarge": "Ibikoresho bifunze binini (large hollow ware), kuva kuri 1,1 L kugeza munsi ya 3 L",
       "cnStorage": "Ibibindi byo kubikamo, 3 L cyangwa irenzeho",
       "cnCups": "Ibikombe by’amazi cyangwa ibinyobwa",
-      "cnCooking": "Ibikoresho byo guteka, bikoreshwa mu gushyushya ibiribwa"
+      "cnCooking": "Ibikoresho byo guteka, bikoreshwa mu gushyushya ibiribwa",
+      "eaeuLarge": "Ibikoresho bifunze binini, bifite 1,1 L cyangwa irenzeho",
+      "eaeuStorage": "Ibikoresho bifite ubujyakuzimu byo kubikamo"
     },
     "judged": {
       "average": "impuzandengo y’ibikoresho 6",

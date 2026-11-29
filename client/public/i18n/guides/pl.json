@@ -221,7 +221,9 @@
       "cnLarge": "Duże naczynia głębokie, od 1,1 L do mniej niż 3 L",
       "cnStorage": "Słoje do przechowywania, 3 L lub więcej",
       "cnCups": "Kubki do wody lub napojów",
-      "cnCooking": "Naczynia do gotowania, do podgrzewania żywności"
+      "cnCooking": "Naczynia do gotowania, do podgrzewania żywności",
+      "eaeuLarge": "Duże naczynia głębokie, 1,1 L lub więcej",
+      "eaeuStorage": "Głębokie naczynia do przechowywania"
     },
     "judged": {
       "average": "średnia z 6 sztuk",

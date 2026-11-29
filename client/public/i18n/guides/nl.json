@@ -221,7 +221,9 @@
       "cnLarge": "Grote holle voorwerpen, van 1,1 L tot minder dan 3 L",
       "cnStorage": "Voorraadpotten, 3 L of meer",
       "cnCups": "Kopjes, voor water of dranken",
-      "cnCooking": "Kookgerei, om voedsel te verhitten"
+      "cnCooking": "Kookgerei, om voedsel te verhitten",
+      "eaeuLarge": "Grote holle voorwerpen, 1,1 L of meer",
+      "eaeuStorage": "Diepe voorraadpotten"
     },
     "judged": {
       "average": "gemiddelde van 6 stuks",

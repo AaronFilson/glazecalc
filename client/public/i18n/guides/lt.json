@@ -221,7 +221,9 @@
       "cnLarge": "Dideli gilūs indai, nuo 1,1 L iki mažiau nei 3 L",
       "cnStorage": "Laikymo indai, 3 L ar didesni",
       "cnCups": "Puodeliai vandeniui ar gėrimams",
-      "cnCooking": "Indai maistui gaminti, skirti maistui kaitinti"
+      "cnCooking": "Indai maistui gaminti, skirti maistui kaitinti",
+      "eaeuLarge": "Dideli gilūs indai, 1,1 L ar didesni",
+      "eaeuStorage": "Gilūs laikymo indai"
     },
     "judged": {
       "average": "6 gaminių vidurkis",

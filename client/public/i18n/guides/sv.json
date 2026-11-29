@@ -221,7 +221,9 @@
       "cnLarge": "Stora föremål som kan fyllas, från 1,1 L till under 3 L",
       "cnStorage": "Förvaringsburkar, 3 L eller mer",
       "cnCups": "Koppar, för vatten eller drycker",
-      "cnCooking": "Kokkärl, för att värma mat"
+      "cnCooking": "Kokkärl, för att värma mat",
+      "eaeuLarge": "Stora föremål som kan fyllas, 1,1 L eller mer",
+      "eaeuStorage": "Djupa förvaringskärl"
     },
     "judged": {
       "average": "medelvärde av 6 föremål",

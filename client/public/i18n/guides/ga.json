@@ -221,7 +221,9 @@
       "cnLarge": "Earraí tolla móra, ó 1.1 L go dtí faoi bhun 3 L",
       "cnStorage": "Prócaí stórála, 3 L nó níos mó",
       "cnCups": "Cupáin, d’uisce nó do dheochanna",
-      "cnCooking": "Gréithe cócaireachta, chun bia a théamh"
+      "cnCooking": "Gréithe cócaireachta, chun bia a théamh",
+      "eaeuLarge": "Earraí tolla móra, 1.1 L nó níos mó",
+      "eaeuStorage": "Earraí stórála doimhne"
     },
     "judged": {
       "average": "meán 6 phíosa",

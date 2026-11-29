@@ -221,7 +221,9 @@
       "cnLarge": "Veľké duté predmety od 1,1 L do menej ako 3 L",
       "cnStorage": "Zásobné nádoby, 3 L a viac",
       "cnCups": "Šálky na vodu alebo nápoje",
-      "cnCooking": "Nádoby na varenie, na ohrev jedla"
+      "cnCooking": "Nádoby na varenie, na ohrev jedla",
+      "eaeuLarge": "Veľké duté predmety, 1,1 L a viac",
+      "eaeuStorage": "Hlboké predmety na skladovanie"
     },
     "judged": {
       "average": "priemer zo 6 kusov",

@@ -221,7 +221,9 @@
       "cnLarge": "Piezas huecas grandes, de 1,1 L a menos de 3 L",
       "cnStorage": "Recipientes para almacenar, de 3 L o más",
       "cnCups": "Tazas, para agua o bebidas",
-      "cnCooking": "Recipientes para cocinar, para calentar alimentos"
+      "cnCooking": "Recipientes para cocinar, para calentar alimentos",
+      "eaeuLarge": "Piezas huecas grandes, de 1,1 L o más",
+      "eaeuStorage": "Piezas hondas de almacenamiento"
     },
     "judged": {
       "average": "media de 6 piezas",

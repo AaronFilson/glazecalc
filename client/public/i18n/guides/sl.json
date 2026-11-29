@@ -221,7 +221,9 @@
       "cnLarge": "Velika votla posoda od 1,1 L do manj kot 3 L",
       "cnStorage": "Posode za shranjevanje, 3 L ali več",
       "cnCups": "Skodelice za vodo ali pijače",
-      "cnCooking": "Posoda za kuhanje, za segrevanje hrane"
+      "cnCooking": "Posoda za kuhanje, za segrevanje hrane",
+      "eaeuLarge": "Velika votla posoda, 1,1 L ali več",
+      "eaeuStorage": "Globoka posoda za shranjevanje"
     },
     "judged": {
       "average": "povprečje 6 kosov",

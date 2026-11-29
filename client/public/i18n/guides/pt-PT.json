@@ -221,7 +221,9 @@
       "cnLarge": "Peças ocas grandes, de 1,1 L a menos de 3 L",
       "cnStorage": "Recipientes de armazenamento, com 3 L ou mais",
       "cnCups": "Chávenas, para água ou bebidas",
-      "cnCooking": "Utensílios para cozinhar, para aquecer alimentos"
+      "cnCooking": "Utensílios para cozinhar, para aquecer alimentos",
+      "eaeuLarge": "Peças ocas grandes, com 1,1 L ou mais",
+      "eaeuStorage": "Peças fundas de armazenagem"
     },
     "judged": {
       "average": "média de 6 peças",

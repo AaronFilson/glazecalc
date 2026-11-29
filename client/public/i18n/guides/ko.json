@@ -221,7 +221,9 @@
       "cnLarge": "큰 오목한 그릇(1.1 L 이상 3 L 미만)",
       "cnStorage": "저장용 단지(3 L 이상)",
       "cnCups": "컵(물이나 음료용)",
-      "cnCooking": "가열조리용 기구(식품을 가열하는 것)"
+      "cnCooking": "가열조리용 기구(식품을 가열하는 것)",
+      "eaeuLarge": "큰 오목한 그릇(1.1 L 이상)",
+      "eaeuStorage": "깊은 저장 용기"
     },
     "judged": {
       "average": "6개의 평균",

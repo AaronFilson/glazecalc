@@ -221,7 +221,9 @@
       "cnLarge": "Velké duté nádobí od 1,1 L do méně než 3 L",
       "cnStorage": "Zásobní nádoby, 3 L a více",
       "cnCups": "Šálky na vodu nebo nápoje",
-      "cnCooking": "Nádobí na vaření, k ohřevu jídla"
+      "cnCooking": "Nádobí na vaření, k ohřevu jídla",
+      "eaeuLarge": "Velké duté nádobí od 1,1 L",
+      "eaeuStorage": "Hluboké skladovací nádoby"
     },
     "judged": {
       "average": "průměr ze 6 kusů",

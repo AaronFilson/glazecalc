@@ -221,7 +221,9 @@
       "cnLarge": "Vyombo vikubwa vyenye kina, kuanzia 1.1 L hadi chini ya 3 L",
       "cnStorage": "Mitungi ya kuhifadhia, 3 L au zaidi",
       "cnCups": "Vikombe, vya maji au vinywaji",
-      "cnCooking": "Vyombo vya kupikia, vya kupasha chakula joto"
+      "cnCooking": "Vyombo vya kupikia, vya kupasha chakula joto",
+      "eaeuLarge": "Vyombo vikubwa vyenye kina, 1.1 L au zaidi",
+      "eaeuStorage": "Vyombo vyenye kina kirefu vya kuhifadhia"
     },
     "judged": {
       "average": "wastani wa vipande 6",

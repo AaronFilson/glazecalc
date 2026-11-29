@@ -221,7 +221,9 @@
       "cnLarge": "Iziqwenga ezinkulu ezingqukuva, ezisuka kwi-1.1 L ukuya ngaphantsi kwe-3 L",
       "cnStorage": "Iibhotile zokugcina, ezi-3 L okanye ngaphezulu",
       "cnCups": "Iikomityi, zamanzi okanye eziselo",
-      "cnCooking": "Iziqwenga zokupheka, zokufudumeza ukutya"
+      "cnCooking": "Iziqwenga zokupheka, zokufudumeza ukutya",
+      "eaeuLarge": "Iziqwenga ezinkulu ezingqukuva, i-1.1 L okanye ngaphezulu",
+      "eaeuStorage": "Iziqwenga ezinzulu zokugcina"
     },
     "judged": {
       "average": "umndilili weziqwenga ezi-6",

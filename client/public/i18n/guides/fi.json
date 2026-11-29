@@ -221,7 +221,9 @@
       "cnLarge": "Suuret syvät astiat, vähintään 1,1 L ja alle 3 L",
       "cnStorage": "Säilytysastiat, vähintään 3 L",
       "cnCups": "Kupit vettä tai juomia varten",
-      "cnCooking": "Keittoastiat ruoan kuumentamiseen"
+      "cnCooking": "Keittoastiat ruoan kuumentamiseen",
+      "eaeuLarge": "Suuret syvät astiat, vähintään 1,1 L",
+      "eaeuStorage": "Syvät säilytysastiat"
     },
     "judged": {
       "average": "6 esineen keskiarvo",

@@ -221,7 +221,9 @@
       "cnLarge": "Veliko duboko posuđe, od 1,1 L do manje od 3 L",
       "cnStorage": "Posude za čuvanje, 3 L ili više",
       "cnCups": "Šalice, za vodu ili pića",
-      "cnCooking": "Posuđe za kuhanje, za zagrijavanje hrane"
+      "cnCooking": "Posuđe za kuhanje, za zagrijavanje hrane",
+      "eaeuLarge": "Veliko duboko posuđe, 1,1 L ili više",
+      "eaeuStorage": "Duboko posuđe za čuvanje"
     },
     "judged": {
       "average": "prosjek 6 komada",

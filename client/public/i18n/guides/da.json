@@ -221,7 +221,9 @@
       "cnLarge": "Store hulvarer fra 1,1 L til under 3 L",
       "cnStorage": "Opbevaringskrukker, 3 L eller mere",
       "cnCups": "Kopper, til vand eller drikkevarer",
-      "cnCooking": "Koge- og stegeredskaber, til opvarmning af mad"
+      "cnCooking": "Koge- og stegeredskaber, til opvarmning af mad",
+      "eaeuLarge": "Store hulvarer på 1,1 L eller mere",
+      "eaeuStorage": "Dybe opbevaringsbeholdere"
     },
     "judged": {
       "average": "gennemsnit af 6 genstande",

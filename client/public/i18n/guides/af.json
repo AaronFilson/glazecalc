@@ -221,7 +221,9 @@
       "cnLarge": "Groot holware, van 1,1 L tot minder as 3 L",
       "cnStorage": "Bergingspotte, 3 L of meer",
       "cnCups": "Koppies, vir water of drinkgoed",
-      "cnCooking": "Kookware, om kos te verhit"
+      "cnCooking": "Kookware, om kos te verhit",
+      "eaeuLarge": "Groot holware, 1,1 L of meer",
+      "eaeuStorage": "Diep bergingsware"
     },
     "judged": {
       "average": "gemiddeld van 6 stukke",
