@@ -469,10 +469,10 @@ const LANGUAGES = {
     notes: {
       glossary: [
         "Follow docs/translations/id.md and ko.md as well as fi.md and hr.md: they are the models for a language outside the EU. Terms come first from the shops' and makers' own pages (what is printed on the bag), then from Filipino Wikipedia, KWF, DepEd and DOST texts. Most ceramics words have no Filipino source read: keep the English (show English) and say so in the row's notes. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
-        "Style sheet: name the subsection \"EU law\" \"Law in the Philippines\"; add the subsections Script, spelling and spaces (Filipino spelling follows the KWF's Ortograpiyang Pambansa), Placeholders and names, and Choices for the owner and a native potter. Say which wording of \"at most\", \"less than\" and \"at least\" the Philippine sources use (hindi hihigit sa, mas mababa sa, hindi bababa sa), and keep them apart.",
+        'Style sheet: name the subsection "EU law" "Law in the Philippines"; add the subsections Script, spelling and spaces (Filipino spelling follows the KWF\'s Ortograpiyang Pambansa), Placeholders and names, and Choices for the owner and a native potter. Say which wording of "at most", "less than" and "at least" the Philippine sources use (hindi hihigit sa, mas mababa sa, hindi bababa sa), and keep them apart.',
         'No rule may ask for figures the English lacks: no added SK or Orton equivalents, no converted units, no Buddhist-era or other-era years, no standard numbers where the English has none. The numbers check rejects every one.',
-        "Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK with the number as printed where the English has them; Seger only where the English says Seger, and the Seger formula (UMF) never names a cone. Never give an SK number for an Orton number or the reverse, nor any equivalence. Give the wording for \"one number hotter/cooler\", never higher or lower (no source read: Native check).",
-        "Specific gravity: no Filipino source read for the term; keep \"specific gravity (SG)\" in English (show English), with the English's figure. Never density in kg/m³ or a litre weight.",
+        'Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK with the number as printed where the English has them; Seger only where the English says Seger, and the Seger formula (UMF) never names a cone. Never give an SK number for an Orton number or the reverse, nor any equivalence. Give the wording for "one number hotter/cooler", never higher or lower (no source read: Native check).',
+        'Specific gravity: no Filipino source read for the term; keep "specific gravity (SG)" in English (show English), with the English\'s figure. Never density in kg/m³ or a litre weight.',
         'Plural forms: CLDR gives Filipino `one` (1, 2, 3, 5, 7, 8, 10 to 13, 15, 20 and 21, and fractions) and `other` (4, 6, 9, 14, 16, 19: Intl.PluralRules gives these). Every plural message is written `{count, plural, one {…} other {…}}`. A number takes no "mga" in front of its noun (2 materyal, not 2 mga materyal): Filipino nouns after a number do not inflect, so the two forms differ only in the figure the English gives.',
         'Numbers: decimal point and thousands comma as English (1.5, 1,000), four-digit temperatures ungrouped (1222 °C), 5% with no space, a range 10–60%; dates as the English writes them with the month named (Oktubre 14, 2026, capitalised as Intl gives it); times as the English writes them (20:00, or 8:00 PM where the English says 8pm), never 8 ng gabi or n.g. forms the check does not know.',
         'Affixes and placeholders: a placeholder takes no affix (no mag- or -in on {name}); put a generic noun beside it (resipe ng {name}, sa {region}). Trade names take no affix either. The linker "na" or "ng" after a name ending in a vowel or n follows the sound: write it as the grammar gives it, with the English figure first.',
@@ -482,7 +482,7 @@ const LANGUAGES = {
         'Placeholder sentences: when a sentence is built around {name} or {region}, take the generic noun with the English word order and keep the placeholder whole; "{region}" is the country or region in Filipino or English as the browser gives it (the Philippines is a country: say "bansa" for PH).'
       ],
       translate: [
-        "Style sheet and glossary: docs/translations/fil.md. Every term as it gives it; where a row says show English, keep the English word as the glossary gives it and list the sentence in your flags for the reviewer.",
+        'Style sheet and glossary: docs/translations/fil.md. Every term as it gives it; where a row says show English, keep the English word as the glossary gives it and list the sentence in your flags for the reviewer.',
         'Cones: Orton cones are Orton wherever the English says Orton; SK cones are SK with the number as printed; Seger only where the English says Seger; the Seger formula (UMF) is never a cone. "One number hotter/cooler" as the style sheet gives it, never higher or lower.',
         'Numbers as the style sheet gives them: decimal point, thousands comma, percent, units as the English writes them (1222 °C, 10 g), dates with the month named, times as the English writes them. A number the English writes as a word stays a word.',
         'Plural forms: `one` and `other` only as the style sheet gives them; keep `=0` where the English has it; no "mga" before a counted noun.',
@@ -499,7 +499,7 @@ const LANGUAGES = {
         'Filipino: the impersonal or focus-verb register throughout; decimal point (1.5) and thousands comma (1,000); 1222 °C unspaced; "I-" focus verbs on buttons; no Tagalog word for glaze where the style sheet says show English.'
       ],
       backtranslate: [
-        "The law's word for \"at most\" means \"at most\" (the limit itself passes); the word for \"less than\" means \"less than\" (it does not). Translate each back exactly as it reads: a limit that moved from one to the other is a difference in meaning.",
+        'The law\'s word for "at most" means "at most" (the limit itself passes); the word for "less than" means "less than" (it does not). Translate each back exactly as it reads: a limit that moved from one to the other is a difference in meaning.',
         'Words of emphasis and obligation are translated back as strongly as they read: one the English lacks is a difference in meaning.',
         'Names of services and bodies stay in the language: compare what they refer to (DOLE, DOH, the 911 service, the National Poison Management and Control Center).',
         'hindi hihigit sa and hindi lalampas sa mean "at most"; mas mababa sa means "less than"; dapat is "must", maaari "may", at mas mabuting "should": translate each back exactly as it reads.'
@@ -1141,7 +1141,8 @@ const LANGUAGES = {
       language: 'Assamese',
       code: 'as',
       script: 'Bengali-Assamese',
-      board: "the CSTT's English-Assamese Learner's Glossary (if its terms can be read) and the Assamese-medium science textbooks of the Assam Textbook corporation",
+      board:
+        "the CSTT's English-Assamese Learner's Glossary (if its terms can be read) and the Assamese-medium science textbooks of the Assam Textbook corporation",
       loanwords:
         'in Assamese letters as potters say them (গ্লেজ, ফ্ৰিট, কিল্ন, বিস্ক and the like: say which spelling the sources write), with the Assamese technical term in brackets where it differs. Keep "soluble" (দ্ৰৱণীয়?) apart from "melting" (গলন?), since a lead frit\'s low solubility must never read as a low melting point; and give "turn off" a verb that cannot read as "choose"',
       register:
@@ -1151,7 +1152,8 @@ const LANGUAGES = {
       digits: 'Bengali-Assamese digits (০১২), which CLDR gives Assamese as its default',
       lakh: 'লাখ or কোটি',
       twelve: 'পুৱা, দুপৰীয়া, সন্ধিয়া or ৰাতি with a 12-hour figure (ৰাতি ৮ বজাত)',
-      calendars: 'the Gregorian calendar only (the app writes Gregorian dates); the Assamese (Bohag) calendar and the Shaka year are never written',
+      calendars:
+        'the Gregorian calendar only (the app writes Gregorian dates); the Assamese (Bohag) calendar and the Shaka year are never written',
       plural:
         '`one` and `other` in CLDR; **`one` covers 0 as well as 1** (checked with Intl.PluralRules("as"): 0 and 1 are both one), so the `one` form must read right for 0 and keeps `#`. Where the English `one` has no `#`, give an `=1` form for exactly one',
       suffix:
@@ -1618,7 +1620,7 @@ const LANGUAGES = {
     termbank:
       "the Xhosa headwords of the English Wiktionary and the Africa Museum's Comparative Bantu Pottery Vocabulary; PanSALB's isiXhosa National Lexicography Unit term lists (no chemistry list found yet) and the DBE Natural Sciences and Technology English and isiXhosa term list (a PDF that needs a text tool)",
     kilns:
-      "South African school and university texts write kiln words in English: keep i-kiln and i-cone as prefixed loans; never isitofu (a stove) or iziko (a hearth) for a kiln.",
+      'South African school and university texts write kiln words in English: keep i-kiln and i-cone as prefixed loans; never isitofu (a stove) or iziko (a hearth) for a kiln.',
     law: "South Africa's laws are published in English: give the Xhosa word for an idea only where the glossary gives one, otherwise show English, never added figures; who to call only as lib/regions/safety.js prints it for ZA (10177, 10111, 112; 0861 555 777). Where the English names EU law (Directive 84/500/EEC, CLP), describe it plainly, keeping the number;",
     terms:
       "the Xhosa headwords and term lists of isiXhosa ({TERMBANK}); IATE has no isiXhosa. For software conventions, Microsoft's and Google's isiXhosa interface, where they exist.",
@@ -1797,12 +1799,12 @@ const LANGUAGES = {
       'the Punjabi (Shahmukhi) term lists and textbooks ({TERMBANK}); Urdu science terms from the National Language Authority are a fallback only where a Punjabi source uses the Urdu word. For software conventions, Microsoft and Google interface guides for Punjabi (Shahmukhi) where they exist. Where a term has no Punjabi source, the English is kept (show English).',
     notes: {
       glossary: [
-        "Follow docs/translations/ur.md (Urdu, Pakistan, right to left, Nastaliq) and docs/translations/pa.md (Punjabi in Gurmukhi, India) as the models: the same Pakistani sources where they overlap, with the Shahmukhi terms kept apart from Gurmukhi's. Terms come first from what Pakistani shops print, then Punjabi (Shahmukhi) textbooks and Wikipedia, then Urdu sources a Punjabi writer would use. Most ceramics words have no Punjabi source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Follow docs/translations/ur.md (Urdu, Pakistan, right to left, Nastaliq) and docs/translations/pa.md (Punjabi in Gurmukhi, India) as the models: the same Pakistani sources where they overlap, with the Shahmukhi terms kept apart from Gurmukhi\'s. Terms come first from what Pakistani shops print, then Punjabi (Shahmukhi) textbooks and Wikipedia, then Urdu sources a Punjabi writer would use. Most ceramics words have no Punjabi source read: keep the English (show English) and say so. Mark rows with no source "No source" and rows for a native potter **Native check**.',
         'Script: Arabic letters as Shahmukhi writes them (the Punjabi letters ݙ, ݜ, ݨ, ݭ, ݯ and the rest of the Shahmukhi set), right to left; Latin words and figures keep their direction in running text. Say which Unicode letters the style sheet uses and which the Urdu page uses.',
-        'Digits: write 0 to 9 in the translation (the app writes each region\'s digits itself when it formats a number), as Urdu does. Intl gives pa-Arab Arabic-Indic digits by default: note that the app\'s choice is made at go-live, not here.',
+        "Digits: write 0 to 9 in the translation (the app writes each region's digits itself when it formats a number), as Urdu does. Intl gives pa-Arab Arabic-Indic digits by default: note that the app's choice is made at go-live, not here.",
         'Plural forms: CLDR gives `one` (0 and 1, as Intl.PluralRules reports) and `other`. Write both forms; the noun after a number follows the style sheet.',
-        "Cones, specific gravity, numbers and dates, the formal register, and \"at most\", \"less than\" and \"at least\" as docs/translations/ur.md and fil.md give them: no figure the English lacks, no converted units, no added SK or Orton equivalents, density in g/cm³ only as the English gives it. The numbers check rejects every one.",
-        'Pitfalls to settle: glaze vs enamel vs varnish (show English for glaze unless a source gives a word); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain; whiting vs lime; the material vs the oxide; respirator vs ventilator; the app\'s guides vs a kiln\'s manual: two different words. Punjabi-Shahmukhi and Urdu share many words: where they differ, use the Punjabi one.'
+        'Cones, specific gravity, numbers and dates, the formal register, and "at most", "less than" and "at least" as docs/translations/ur.md and fil.md give them: no figure the English lacks, no converted units, no added SK or Orton equivalents, density in g/cm³ only as the English gives it. The numbers check rejects every one.',
+        "Pitfalls to settle: glaze vs enamel vs varnish (show English for glaze unless a source gives a word); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain; whiting vs lime; the material vs the oxide; respirator vs ventilator; the app's guides vs a kiln's manual: two different words. Punjabi-Shahmukhi and Urdu share many words: where they differ, use the Punjabi one."
       ]
     }
   },
@@ -1811,7 +1813,7 @@ const LANGUAGES = {
     country: 'Pakistan',
     region: 'PK',
     shops:
-      "Pakistani suppliers of glaze materials, kilns and clay to potters, in Sindh (Karachi and Hyderabad studios, and online sellers): the category and product pages of the shops in Sindhi, Urdu or English as printed on the bag (materials, frits, oxides, stains, clays, glazes, kilns), and the makers whose materials they sell. lib/regions/suppliers.js lists no Pakistani shop yet, so the shops must be found first. Most shops print English names (frit, glaze, kiln), so write down what each one prints.",
+      'Pakistani suppliers of glaze materials, kilns and clay to potters, in Sindh (Karachi and Hyderabad studios, and online sellers): the category and product pages of the shops in Sindhi, Urdu or English as printed on the bag (materials, frits, oxides, stains, clays, glazes, kilns), and the makers whose materials they sell. lib/regions/suppliers.js lists no Pakistani shop yet, so the shops must be found first. Most shops print English names (frit, glaze, kiln), so write down what each one prints.',
     termbank:
       "the Sindhi Language Authority (Sindhi Boli Authority, Hyderabad) and its term lists and dictionaries, the Sindhi Adabi Board and its textbooks for Sindhi-medium science, the Sindhi Wikipedia's ceramics articles, and the Pakistan Standards and Quality Control Authority's catalogue; for software conventions (register, buttons, punctuation), Microsoft's and Google's Sindhi interface pages, where they exist.",
     kilns:
@@ -1821,12 +1823,12 @@ const LANGUAGES = {
       'the Sindhi term lists and textbooks ({TERMBANK}); Urdu science terms are a fallback only where a Sindhi source uses the Urdu word. For software conventions, Microsoft and Google interface guides for Sindhi where they exist. Where a term has no Sindhi source, the English is kept (show English).',
     notes: {
       glossary: [
-        "Follow docs/translations/ur.md (Urdu, Pakistan, right to left) as the model, with the Sindhi sources kept apart from Urdu's: Sindhi has letters Urdu lacks (ڄ, ڏ, ڱ, ڳ and the rest of the Sindhi set), so say which letters the style sheet uses. Terms come first from what Sindh's shops print, then Sindhi textbooks and Wikipedia, then Urdu sources only where a Sindhi writer would use the word. Most ceramics words have no Sindhi source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Follow docs/translations/ur.md (Urdu, Pakistan, right to left) as the model, with the Sindhi sources kept apart from Urdu\'s: Sindhi has letters Urdu lacks (ڄ, ڏ, ڱ, ڳ and the rest of the Sindhi set), so say which letters the style sheet uses. Terms come first from what Sindh\'s shops print, then Sindhi textbooks and Wikipedia, then Urdu sources only where a Sindhi writer would use the word. Most ceramics words have no Sindhi source read: keep the English (show English) and say so. Mark rows with no source "No source" and rows for a native potter **Native check**.',
         'Script: Arabic-based Sindhi letters, right to left; Latin words and figures keep their direction in running text.',
-        'Digits: write 0 to 9 in the translation (the app writes each region\'s digits itself when it formats a number). Intl gives sd Arabic-Indic digits by default: note that the app\'s choice is made at go-live, not here.',
+        "Digits: write 0 to 9 in the translation (the app writes each region's digits itself when it formats a number). Intl gives sd Arabic-Indic digits by default: note that the app's choice is made at go-live, not here.",
         'Plural forms: CLDR gives `one` and `other`, each in full, and the noun after a number follows the style sheet.',
-        "Cones, specific gravity, numbers and dates, the formal register, and \"at most\", \"less than\" and \"at least\" as docs/translations/ur.md and fil.md give them: no figure the English lacks, no converted units, no added SK or Orton equivalents. The numbers check rejects every one.",
-        'Pitfalls to settle: glaze vs enamel vs varnish (show English for glaze unless a source gives a word); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain; whiting vs lime; the material vs the oxide; respirator vs ventilator; the app\'s guides vs a kiln\'s manual: two different words.'
+        'Cones, specific gravity, numbers and dates, the formal register, and "at most", "less than" and "at least" as docs/translations/ur.md and fil.md give them: no figure the English lacks, no converted units, no added SK or Orton equivalents. The numbers check rejects every one.',
+        "Pitfalls to settle: glaze vs enamel vs varnish (show English for glaze unless a source gives a word); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain; whiting vs lime; the material vs the oxide; respirator vs ventilator; the app's guides vs a kiln's manual: two different words."
       ]
     }
   },
@@ -1840,17 +1842,17 @@ const LANGUAGES = {
       "the Sugbo or Cebuano dictionaries and term lists (the Cebuano Wikipedia's ceramics and chemistry articles, the Cebuano Wikipedia's Seramika article, if present), the Komisyon sa Wikang Filipino's dictionary for shared words, DepEd's and DOST's Cebuano-medium or Visayan-medium science texts where they exist, and the Philippine National Standards as the Bureau of Product Standards catalogues them; for software conventions (register, buttons, spelling), the Cebuano pages of Google and Microsoft where they exist.",
     kilns:
       "Philippine kiln builders' and dealers' catalogues and the DOST kiln projects' pages, TESDA course pages on ceramics, and the shops' kiln pages; they give the words for kiln parts, controllers and firing steps. Give each word its Cebuano source, or show English; Filipino kiln words (hurno, pugon) are not Cebuano unless a Cebuano source uses them.",
-    law: "Philippine law as the official sources print it (lawphil.net, the Official Gazette, the DOLE and DOH websites): the Occupational Safety and Health Standards, DOLE (Rule 1070, Table 8a: the silica limit read in the Internet Archive copy, see lib/regions/workplace.js), the Department of Health and the National Poison Management and Control Center (UP-PGH, (02) 8524 1078), the 911 emergency number, and the safety data sheet rules as the DOLE and DTI print them. Where the English names EU law (Directive 84/500/EEC, CLP) there is no Cebuano text: name it as the Philippine sources do, or describe it plainly with the number kept. Food-contact rules: none confirmed for PH (lib/regions/food.js), so the English says so.",
+    law: 'Philippine law as the official sources print it (lawphil.net, the Official Gazette, the DOLE and DOH websites): the Occupational Safety and Health Standards, DOLE (Rule 1070, Table 8a: the silica limit read in the Internet Archive copy, see lib/regions/workplace.js), the Department of Health and the National Poison Management and Control Center (UP-PGH, (02) 8524 1078), the 911 emergency number, and the safety data sheet rules as the DOLE and DTI print them. Where the English names EU law (Directive 84/500/EEC, CLP) there is no Cebuano text: name it as the Philippine sources do, or describe it plainly with the number kept. Food-contact rules: none confirmed for PH (lib/regions/food.js), so the English says so.',
     terms:
       'the Cebuano term lists and dictionaries ({TERMBANK}); the Filipino terms of the Filipino page (docs/translations/fil.md) are a fallback only where a Cebuano source uses the Filipino word. For software conventions, Google and Microsoft help pages in Cebuano where they exist. Where a term has no Cebuano source, the English is kept (show English), since Cebuano technical writing often uses English terms.',
     notes: {
       glossary: [
-        "Follow docs/translations/fil.md (Filipino, the Philippines) as the model: the same Philippine law and shops, with Cebuano's own words kept apart from Filipino's. Where a Cebuano word and its Filipino counterpart differ, use the Cebuano one and note the Filipino in the row. Terms come first from what the shops print, then Cebuano Wikipedia and Cebuano texts, then Filipino only where no Cebuano source exists and a Cebuano writer would use it. Most ceramics words have no Cebuano source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Follow docs/translations/fil.md (Filipino, the Philippines) as the model: the same Philippine law and shops, with Cebuano\'s own words kept apart from Filipino\'s. Where a Cebuano word and its Filipino counterpart differ, use the Cebuano one and note the Filipino in the row. Terms come first from what the shops print, then Cebuano Wikipedia and Cebuano texts, then Filipino only where no Cebuano source exists and a Cebuano writer would use it. Most ceramics words have no Cebuano source read: keep the English (show English) and say so. Mark rows with no source "No source" and rows for a native potter **Native check**.',
         'Plural forms: CLDR gives `one` and `other` for Cebuano, as Intl.PluralRules reports. Write both forms in full; a number takes no article or linker that the English lacks.',
         'Numbers: decimal point and thousands comma as English (1.5, 1,000), four-digit temperatures ungrouped (1222 °C), percent with no space, dates with the month named as the English writes them. No rule may ask for figures the English lacks: no added SK or Orton equivalents, no converted units. The numbers check rejects every one.',
         'Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK as printed; Seger only where the English says Seger. "One number hotter/cooler", never higher or lower (no source read: Native check).',
         'Specific gravity: no Cebuano source read for the term; show English for "specific gravity (SG)" unless a source gives a word, with the English figure. Never density in kg/m³ or a litre weight.',
-        'Pitfalls to settle: glaze vs coating/paint/enamel (show English for glaze); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain (show English); the material vs the oxide; whiting vs lime; respirator vs ventilator; the app\'s guides vs a kiln\'s manual: two different words (no source read: Native check).'
+        "Pitfalls to settle: glaze vs coating/paint/enamel (show English for glaze); frit vs flux; kiln vs oven; bisque vs raw; earthenware, stoneware, porcelain (show English); the material vs the oxide; whiting vs lime; respirator vs ventilator; the app's guides vs a kiln's manual: two different words (no source read: Native check)."
       ]
     }
   },
@@ -1860,7 +1862,7 @@ const LANGUAGES = {
     country: 'Rwanda',
     region: 'RW',
     shops:
-      "Rwandan suppliers of glaze materials, kilns and clay to potters: lib/regions/suppliers.js lists no Rwandan shop yet (RW: none), so the shops must be found first: the studio and craft shops of Kigali and the Rwanda Handicraft shops, and any online seller of ceramics materials that ships to Rwanda. Write down what each one prints, mostly English and French names (frit, glaze, kiln; frite, émail, four).",
+      'Rwandan suppliers of glaze materials, kilns and clay to potters: lib/regions/suppliers.js lists no Rwandan shop yet (RW: none), so the shops must be found first: the studio and craft shops of Kigali and the Rwanda Handicraft shops, and any online seller of ceramics materials that ships to Rwanda. Write down what each one prints, mostly English and French names (frit, glaze, kiln; frite, émail, four).',
     termbank:
       "the Rwanda Language Board (Urwego rw'Ururimi, formerly the Rwanda Academy of Language and Culture) and its Kinyarwanda term lists, the Kinyarwanda Wikipedia's ceramics and chemistry articles, Rwanda Education Board's science textbooks in Kinyarwanda, and the Rwanda Standards Board's catalogue; for software conventions (register, buttons, spelling), the Kinyarwanda pages of Google and Microsoft, where they exist.",
     kilns:
@@ -1870,9 +1872,9 @@ const LANGUAGES = {
       'the Kinyarwanda term lists and textbooks ({TERMBANK}); French is the second official language and a fallback only where a Kinyarwanda source uses the French word. For software conventions, Google and Microsoft Kinyarwanda interface pages where they exist. Where a term has no Kinyarwanda source, the English is kept (show English).',
     notes: {
       glossary: [
-        "Follow docs/translations/xh.md and zu.md (the plain-notice African languages) as the model, with the Kinyarwanda sources kept apart from theirs. Terms come first from the Rwandan shops' printed names and Kinyarwanda texts, then the Kinyarwanda Wikipedia and the Language Board's lists. Most ceramics words have no Kinyarwanda source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Follow docs/translations/xh.md and zu.md (the plain-notice African languages) as the model, with the Kinyarwanda sources kept apart from theirs. Terms come first from the Rwandan shops\' printed names and Kinyarwanda texts, then the Kinyarwanda Wikipedia and the Language Board\'s lists. Most ceramics words have no Kinyarwanda source read: keep the English (show English) and say so. Mark rows with no source "No source" and rows for a native potter **Native check**.',
         'Noun classes: Kinyarwanda nouns take a class prefix (umu-, aba-, ibi-, ama-, ubu-); a loan takes its prefix as the sources give it (for example, the element names), and every row names its class.',
-        "Numbers: 0 to 9 digits, decimal comma as the English's figure requires (write the decimal point as the English writes it: 1.5, 1,000), four-digit temperatures ungrouped (1222 °C), percent with no space, dates with the month named as the English writes them. No rule may ask for figures the English lacks. The numbers check rejects every one.",
+        'Numbers: 0 to 9 digits, CLDR decimal comma (1,5) and grouping dot (1.000, with four-digit temperatures ungrouped: 1222 °C), percent with no space, dates with the month named as the English writes them. No rule may ask for figures the English lacks. The numbers check rejects every one.',
         'Plural forms: CLDR gives `one` and `other` for Kinyarwanda, as Intl.PluralRules reports (check it). Write both forms in full, with an `=1` form where `one` covers 0.',
         'Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK as printed; Seger only where the English says Seger. "One number hotter/cooler", never higher or lower (no source read: Native check).',
         'Specific gravity: no Kinyarwanda source read for the term; show English for "specific gravity (SG)" unless a source gives a word, with the English figure. Never density in kg/m³ or a litre weight.'
@@ -1884,7 +1886,7 @@ const LANGUAGES = {
     country: 'Zimbabwe',
     region: 'ZW',
     shops:
-      "Zimbabwean suppliers of glaze materials, kilns and clay to potters: lib/regions/suppliers.js lists no Zimbabwean shop yet (ZW: none), so the shops must be found first: studios and craft shops in Harare and Bulawayo, and any online seller of ceramics materials that ships to Zimbabwe. Write down what each one prints, mostly English names (frit, glaze, kiln).",
+      'Zimbabwean suppliers of glaze materials, kilns and clay to potters: lib/regions/suppliers.js lists no Zimbabwean shop yet (ZW: none), so the shops must be found first: studios and craft shops in Harare and Bulawayo, and any online seller of ceramics materials that ships to Zimbabwe. Write down what each one prints, mostly English names (frit, glaze, kiln).',
     termbank:
       "the Zimbabwe Ministry of Primary and Secondary Education's Shona-medium science texts and term lists, the Shona Wikipedia's ceramics and chemistry articles, the Zimbabwe Language Council's (Zimbabwe National Language Policy) term lists, the Standards Association of Zimbabwe's catalogue, and the Shona dictionaries (the Shona Dictionary, Mutungamiri); for software conventions (register, buttons, spelling), the Shona pages of Google and Microsoft, where they exist.",
     kilns:
@@ -1894,9 +1896,9 @@ const LANGUAGES = {
       'the Shona term lists and textbooks ({TERMBANK}); English is the official language, so the English term is kept wherever a Shona source does not give one (show English). For software conventions, Google and Microsoft Shona interface pages where they exist.',
     notes: {
       glossary: [
-        "Follow docs/translations/zu.md and xh.md (the plain-notice African languages) as the model, with the Shona sources kept apart from theirs. Terms come first from the Zimbabwean shops' printed names and Shona texts, then the Shona Wikipedia and the term lists. Most ceramics words have no Shona source read: keep the English (show English) and say so. Mark rows with no source \"No source\" and rows for a native potter **Native check**.",
+        'Follow docs/translations/zu.md and xh.md (the plain-notice African languages) as the model, with the Shona sources kept apart from theirs. Terms come first from the Zimbabwean shops\' printed names and Shona texts, then the Shona Wikipedia and the term lists. Most ceramics words have no Shona source read: keep the English (show English) and say so. Mark rows with no source "No source" and rows for a native potter **Native check**.',
         'Noun classes: Shona nouns take class prefixes (mu-, va-, chi-, zvi-, ma-); a loan takes its prefix as the sources give it, and every row names its class.',
-        "Numbers: 0 to 9 digits, decimal point and thousands comma as the English writes them (1.5, 1,000), four-digit temperatures ungrouped (1222 °C), percent with no space, dates with the month named as the English writes them. No rule may ask for figures the English lacks. The numbers check rejects every one.",
+        'Numbers: 0 to 9 digits, decimal point and thousands comma as the English writes them (1.5, 1,000), four-digit temperatures ungrouped (1222 °C), percent with no space, dates with the month named as the English writes them. No rule may ask for figures the English lacks. The numbers check rejects every one.',
         'Plural forms: CLDR gives `one` and `other` for Shona, as Intl.PluralRules reports (check it). Write both forms in full, with an `=1` form where `one` covers 0.',
         'Cones: Orton cones are named Orton wherever the English says Orton; SK cones are SK as printed; Seger only where the English says Seger. "One number hotter/cooler", never higher or lower (no source read: Native check).',
         'Specific gravity: no Shona source read for the term; show English for "specific gravity (SG)" unless a source gives a word, with the English figure. Never density in kg/m³ or a litre weight.'

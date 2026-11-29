@@ -1,0 +1,10 @@
+{
+  "CHANGED": {
+    "subject": "Nausab ang imong password sa Glazecalc",
+    "text": "Bag-o lang giusab ang password alang sa Glazecalc nga account nga {account}, ug gi-sign out na ang matag device nga naka-sign in.\n\nKung ikaw kini, walay lain nga buhaton. Kung dili, i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "I-reset ang imong password sa Glazecalc",
+    "text": "May nangayo (hinaot ikaw) nga i-reset ang password alang sa Glazecalc nga account nga {account}.\n\nAron makapili og bag-ong password, ablihi kini nga link sulod sa {minutes} ka minuto:\n\n{link}\n\nKausa ra mogana ang link. Kung wala ka nangayo niini, ibaliwala kini nga email; magpabilin nga pareho ang imong password.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

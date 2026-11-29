@@ -1,0 +1,10 @@
+{
+  "CHANGED": {
+    "subject": "Password yako yeGlazecalc yashandurwa",
+    "text": "Password yeakaunti yeGlazecalc {account} ichangoshandurwa, uye mudziyo wese wanga wakapinda wabudiswa.\n\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, seta password yako zvakare nekukurumidza pa{forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Seta password yako yeGlazecalc zvakare",
+    "text": "Mumwe munhu (tinovimba ndiwe) akumbira kuseta zvakare password yeakaunti yeGlazecalc {account}.\n\nKuti usarudze password itsva, vhura link iyi mukati memaminitsi {minutes}:\n\n{link}\n\nLink iyi inoshanda kamwe chete. Kana usina kukumbira izvi, rega kuiverenga email iyi; password yako inoramba yakadaro.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

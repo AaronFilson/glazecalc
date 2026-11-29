@@ -1,0 +1,10 @@
+{
+  "CHANGED": {
+    "subject": "Ijambobanga ryawe rya Glazecalc ryahinduwe",
+    "text": "Ijambobanga rya konti ya Glazecalc {account} rihinduwe nonaha, kandi buri gikoresho cyari cyinjiyemo cyasohowemo.\n\nNiba ari wowe, nta kindi ugomba gukora. Niba atari wowe, subiramo ijambobanga ryawe ako kanya kuri {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Subiramo ijambobanga ryawe rya Glazecalc",
+    "text": "Umuntu (twizera ko ari wowe) yasabye gusubiramo ijambobanga rya konti ya Glazecalc {account}.\n\nKugira ngo uhitemo ijambobanga rishya, fungura iyi link mu minota {minutes}:\n\n{link}\n\nIyi link ikora rimwe gusa. Niba utabisabye, wirengagize iyi meri; ijambobanga ryawe riguma uko riri.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

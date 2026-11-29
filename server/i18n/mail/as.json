@@ -1,0 +1,10 @@
+{
+  "CHANGED": {
+    "subject": "আপোনাৰ Glazecalc password সলনি কৰা হ’ল",
+    "text": "Glazecalc account {account}-ৰ password এইমাত্ৰ সলনি কৰা হৈছে, আৰু sign in হৈ থকা প্ৰতিটো device-ৰ পৰা sign out কৰা হৈছে.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "আপোনাৰ Glazecalc password পুনৰ সেট কৰক",
+    "text": "কোনোবাই (আশা কৰোঁ আপুনিয়েই) Glazecalc account {account}-ৰ password পুনৰ সেট কৰিবলৈ অনুৰোধ কৰিছে.\n\nনতুন password বাছিবলৈ, {minutes} মিনিটৰ ভিতৰত এই link-টো খোলক:\n\n{link}\n\nএই link-টো এবাৰহে কাম কৰে. যদি আপুনি এয়া অনুৰোধ কৰা নাছিল, এই ই-মেইলটো উপেক্ষা কৰক; আপোনাৰ password একেই থাকিব.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

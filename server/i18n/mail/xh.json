@@ -1,0 +1,10 @@
+{
+  "CHANGED": {
+    "subject": "Iphasiwedi yakho ye-Glazecalc itshintshiwe",
+    "text": "Iphasiwedi ye-akhawunti ye-Glazecalc ethi {account} isandul’ ukutshintshwa, kwaye yonke idivayisi ebingene ikhutshiwe.\n\nUkuba bekunguwe, akukho nto yimbi omele uyenze. Ukuba bekungenguwe, seta kwakhona iphasiwedi yakho ngoko nangoko ku-{forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Seta kwakhona iphasiwedi yakho ye-Glazecalc",
+    "text": "Umntu othile (sithemba ukuba nguwe) ucele ukuseta kwakhona iphasiwedi ye-akhawunti ye-Glazecalc ethi {account}.\n\nUkukhetha iphasiwedi entsha, vula eli khonkco kwimizuzu enga-{minutes}:\n\n{link}\n\nEli khonkco lisebenza kanye. Ukuba akunguwe ocele oku, yihoye le imeyile; iphasiwedi yakho ihlala injalo.\n\n-- \nGlazecalc, {app}\n"
+  }
+}
