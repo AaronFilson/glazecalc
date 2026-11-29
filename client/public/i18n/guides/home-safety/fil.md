@@ -169,7 +169,7 @@ Inirerekomenda ng Rio Grande ang isang **dedicated circuit** (circuit na walang 
 
 ### Nasa lugar kapag natapos ang pagpapaputok
 
-Ang **kiln sitter** ay ang mekanikal na switch sa maraming manual na hurno: bumabaluktot ang isang maliit na cone sa dulo ng pagpapaputok at pinapatay ang switch. Sinasabi ng manwal nito na “HINDI nilalayong maging fail-safe na shut-off device.” Sinasabi ng Rio Grande na huwag kailanman iwanang walang nagbabantay ang hurno habang nagpapaputok, “lalo na malapit sa inaasahang oras ng pag-shut-off”. Kaya manatili sa malapit at suriin ang hurno habang nagpapaputok, lalo na sa dulo. Magpaputok lamang kapag nasa bahay at gising ang isang nasa hustong gulang sa buong pagpapaputok, suriin kung nakapatay na ito, at magtago ng ABC fire extinguisher sa silid ng hurno. Para sa paraan ng paggana ng kiln sitter, controller at schedule, tingnan ang [Pagpapaputok ng simpleng hurno](/guides/firing).
+Ang **kiln sitter** ay ang mekanikal na switch sa maraming manual na hurno: bumabaluktot ang isang maliit na cone sa dulo ng pagpapaputok at pinapatay ang switch. Sinasabi ng manwal nito na “HINDI nilalayong maging fail-safe na shut-off device.” Sinasabi ng Rio Grande na huwag kailanman iwanang walang nagbabantay ang hurno habang nagpapaputok, “lalo na malapit sa inaasahang oras ng pag-shut-off”. Kaya manatili sa malapit at suriin ang hurno habang nagpapaputok, lalo na sa dulo. Magpaputok lamang kapag nasa bahay at gising ang isang nasa hustong gulang sa buong pagpapaputok, suriin kung nakapatay na ito, at magtago ng ABC fire extinguisher sa silid ng hurno. Para sa paraan ng paggana ng kiln sitter, controller at schedule, tingnan ang [Pagpapaputok sa pangunahing hurno](/guides/firing).
 
 ### Fumes at carbon monoxide
 

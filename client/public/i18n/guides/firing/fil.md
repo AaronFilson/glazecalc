@@ -382,7 +382,7 @@ Ibinebenta sa Japan ang Orton self-supporting cones sa pangalang tatsu zēgeru (
 
 ## Pagpapaputok ng bisque {#bisque}
 
-Ang pagpapaputok{{en: firing}} ng **bisque** (biscuit sa UK) ang una, mas mababang yugto na nagpapatigas ng tuyong luwad{{en: clay}} at nagiging matigas, buhaghag na ware na handa nang lagyan ng glaze. Karaniwan itong pinapaputok sa cone 06–04, {{1828–1945 °F; 998–1063 °C}} ayon sa chart ng Orton; madalas pinapaputok ng mga potter sa UK sa humigit-kumulang {{1000 °C; 1832 °F}}, malapit sa cone 06. Dapat manatiling buhaghag ang bisque, "karaniwang higit sa 15%" (Digitalfire), para masipsip nito ang tubig mula sa glaze. Ang masyadong malambot na bisque ay nagpapakapit ng glaze nang sobrang kapal, kaya nagbi-bitak ito at nag-**crawl** (humihila pabalik sa mga pulo, na nag-iiwan ng hubad na luwad). Ang kulang sa init na bisque ay "patuloy na lumiliit sa glaze firing", na sumisira sa glaze fit. Maluwag ang pag-load: maaaring magdikit ang mga piraso, maaaring ipaputok ang mga takip na nakapatong sa sarili nilang palayok, at ang mga mangkok ay nakalagay na nakadikit sa gilid kaysa nakapasok sa isa't isa.
+Ang pagpapaputok{{en: firing}} ng **bisque** (biscuit sa UK) ang una, mas mababang yugto na nagpapatigas ng tuyong luwad{{en: clay}} at nagiging matigas, buhaghag na ware na handa nang lagyan ng glaze. Karaniwan itong pinapaputok sa cone 06–04, {{1828–1945 °F; 998–1063 °C}} ayon sa chart ng Orton; madalas pinapaputok ng mga potter sa UK sa humigit-kumulang {{1000 °C; 1832 °F}}, malapit sa cone 06. Dapat manatiling buhaghag ang bisque, "karaniwang higit sa 15%" (Digitalfire), para masipsip nito ang tubig mula sa glaze. Ang masyadong malambot na bisque ay nagpapakapit ng glaze nang sobrang kapal, kaya nagbibitak ito at nag-**crawl** (humihila pabalik sa mga pulo, na nag-iiwan ng hubad na luwad). Ang kulang sa init na bisque ay "patuloy na lumiliit sa glaze firing", na sumisira sa glaze fit. Maluwag ang pag-load: maaaring magdikit ang mga piraso, maaaring ipaputok ang mga takip na nakapatong sa sarili nilang palayok, at ang mga mangkok ay nakalagay na nakadikit sa gilid kaysa nakapasok sa isa't isa.
 
 ### Bakit mabagal ang unang bahagi
 
@@ -667,7 +667,7 @@ Pinoprotektahan ng kiln wash ang mga shelf mula sa tumutulong glaze at hinahayaa
 
 ### Elements
 
-Napupudpod ang elements: nabubuo ang layer ng oxide, bumababa ang daloy ng kuryente, at bumabagal ang mga pagpapaputok. Mas mabilis masira ang elements at thermocouple dahil sa mahahabang hold sa mataas na temperatura. Pinapayuhan ng Skutt ang test firing para sa bagong o naayos na hurno, para makabuo ang mga element ng protektibong layer ng oxide. Sundin ang tagubilin ng gumawa para sa pagsubok at pagpapalit ng elements.
+Napupudpod ang elements: nabubuo ang layer ng oxide, bumababa ang daloy ng kuryente, at bumabagal ang mga pagpapaputok. Mas mabilis masira ang elements at thermocouple dahil sa mahahabang hold sa mataas na temperatura. Pinapayuhan ng Skutt ang test firing para sa bago o naayos na hurno, para makabuo ang mga element ng protektibong layer ng oxide. Sundin ang tagubilin ng gumawa para sa pagsubok at pagpapalit ng elements.
 
 ## Rings at bars {#rings}
 

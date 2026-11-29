@@ -133,7 +133,7 @@
     "enterAmountsFirst": "Maglagay muna ng mga amount.",
     "batchPounds": "Maglagay ng timbang ng batch sa pounds, halimbawa 2.5.",
     "batchGrams": "Maglagay ng timbang ng batch, sa grams.",
-    "scaledPercent": "Ngayon ay nasa percent: ang materials ay nagdaragdag hanggang 100.",
+    "scaledPercent": "Ngayon ay nasa percent: umaabot sa 100 ang kabuuan ng materials.",
     "scaledParts": "Ngayon ay nasa parts: buong numero kung saan kasya.",
     "scaledGrams": "Ngayon ay nasa grams para sa batch.",
     "scaledPounds": "Ngayon ay nasa pounds para sa batch, na may bawat isa sa pounds at ounces sa ibaba.",
@@ -208,7 +208,7 @@
     "leadHidden": "{count, plural, one {Hindi nakalista ang # may lead: naka-off ang lead sa <settings>Settings</settings>.} other {Hindi nakalista ang # may lead: naka-off ang lead sa <settings>Settings</settings>.}}"
   },
   "tryMaterials": {
-    "intro": "Magdagdag ng anumang materials na mayroon ka o gustong isaalang-alang ng match: ginagamit nito ang mga nakatutulong, ang pinakakaunti hangga’t kaya. Lagyan ng tsek ang “Must use” para manatili ang isa.",
+    "intro": "Magdagdag ng anumang materials na mayroon ka o gustong isaalang-alang ng match: ginagamit nito ang mga nakatutulong, ang pinakakaunti hangga't maaari. Lagyan ng tsek ang “Must use” para manatili ang isa.",
     "list": "{list, select, shelf {Mga materials na nasa kamay ({count})} other {Materials to try ({count})}}",
     "mustUse": "Must use",
     "removeFrom": "{list, select, shelf {Alisin ang {name} sa mga materials na nasa kamay} other {Alisin ang {name} sa materials to try}}",
@@ -236,7 +236,7 @@
     "unity": {
       "heading": "Basahin ang unity formula",
       "text": "Nasa tabi ng recipe ito (nasa ibaba nito sa telepono) at nagbabago sa bawat amount na itina-type:",
-      "fluxes": "<b>Fluxes</b> (R₂O at RO) ay nagdaragdag hanggang 1.000; pinatutunaw nila ang glaze.",
+      "fluxes": "<b>Fluxes</b> (R₂O at RO) ay may kabuuang 1.000; pinatutunaw nila ang glaze.",
       "stabilizers": "<b>Stabilizers</b> (R₂O₃), pangunahin ang alumina, ay nagpapatatag sa tunaw para manatili ito sa palayok.",
       "glassFormers": "<b>Glass formers</b> (RO₂), pangunahin ang silica, ang bumubuo ng salamin.",
       "ratio": "Ang <b>silica to alumina ratio</b> ay nagpapahiwatig ng ibabaw: ang mas mataas na ratio ay kadalasang mas makintab, ang mas mababa ay mas matte, bagaman mahalaga rin ang mga flux at ang pagpapaputok.",
@@ -252,7 +252,7 @@
     },
     "scale": {
       "heading": "Palitan ang scale kapag kailangan",
-      "percent": "<b>To percent</b>: ang materials ay nagdaragdag hanggang 100.",
+      "percent": "<b>To percent</b>: may kabuuang 100 ang materials.",
       "parts": "<b>To parts</b>: ang pinakamaliit na buong numero na kasya, halimbawa 3 flint at 2 dolomite; ang materyal na hindi pantay ang hati ay nananatili sa eksaktong amount nito, halimbawa 1.477.",
       "batch": "<b>Scale to a batch</b>: maglagay ng timbang, halimbawa 500 g, para makuha ang grams na ititimbang. Kapag nakatakda sa pounds at ounces (sa ilalim ng Settings sa account page), maglagay ng pounds, halimbawa 12.5: ang mga amount ay magiging pounds, na bawat isa ay ipinapakita sa pounds at ounces sa ibaba.",
       "text": "Sabay-sabay nagbabago ang bawat amount, hanggang limang decimal place, at nananatiling pareho ang unity formula. Ang colorants na nasa parts o grams ay nagbabago kasabay ng materials; ang mga nasa % ng base ay nananatili, dahil pareho ang percent ng base sa anumang scale."
@@ -275,7 +275,7 @@
     "numbers": {
       "heading": "Basahin ang analysis at ang mga limitasyon",
       "analysis": "Ang <b>Analysis and limits</b>, sa ilalim ng recipe, ay nagpapakita ng moles, mole % at fired weight % ng bawat oxide, ang loss on ignition at ang kinalkulang thermal expansion, isang tinatayang halaga para maikumpara ang mga glaze.",
-      "limits": "Inihahambing ng <b>Limits</b> ang unity formula sa isang set ng limitasyon: ang stable glaze limits nina Hesselberth at Roy, maliban kung pipiliin mo ang sa Glazecalc (naka-save ang pagpili kasama ng iyong settings). Sinusuri nito ang firing band na ibinibigay ng <b>Firing</b> ng recipe: ang cone nito, o ang saklaw nito. Ang saklaw na tumatawid sa mga band, gaya ng cone 6 hanggang 10, ay nagpapakita ng checks ng parehong band sa tabi-tabi. Para suriin ang isang band lamang, piliin ito sa sariling kahon na <b>Firing</b> ng limits, na nalalampasan ang firing ng recipe at naka-save kasama ng recipe. Ang mga figure nina Hesselberth at Roy ay para sa cone 6 at cone 10, kaya sa low fire ay sinasabi nitong hindi ito naaangkop. Ang mga ito ay gabay, hindi pasado o bagsak. Sa itaas, isang linya ang naghahambing sa boron, silica at alumina ng glaze sa firing nito, ayon sa boron rule ni Katz at sa mga figure nina Hesselberth at Roy anuman ang set ng limitasyong pipiliin mo: nagbibigay ito ng tala lamang kapag sumasang-ayon silang mukhang ibang firing ang glaze, sinasabi kung hindi ito makahusga (lead, lithium, raku at katulad), at gabay ito, hindi pagsusuri.",
+      "limits": "Inihahambing ng <b>Limits</b> ang unity formula sa isang set ng limitasyon: ang stable glaze limits nina Hesselberth at Roy, maliban kung pipiliin mo ang sa Glazecalc (naka-save ang pagpili kasama ng iyong settings). Sinusuri nito ang firing band na ibinibigay ng <b>Firing</b> ng recipe: ang cone nito, o ang saklaw nito. Ang saklaw na tumatawid sa mga band, gaya ng cone 6 hanggang 10, ay nagpapakita ng checks ng parehong band sa tabi-tabi. Para suriin ang isang band lamang, piliin ito sa sariling kahon na <b>Firing</b> ng limits, na pumapalit sa firing ng recipe at naka-save kasama ng recipe. Ang mga figure nina Hesselberth at Roy ay para sa cone 6 at cone 10, kaya sa low fire ay sinasabi nitong hindi ito naaangkop. Ang mga ito ay gabay, hindi pasado o bagsak. Sa itaas, isang linya ang naghahambing sa boron, silica at alumina ng glaze sa firing nito, ayon sa boron rule ni Katz at sa mga figure nina Hesselberth at Roy anuman ang set ng limitasyong pipiliin mo: nagbibigay ito ng tala lamang kapag sumasang-ayon silang mukhang ibang firing ang glaze, sinasabi kung hindi ito makahusga (lead, lithium, raku at katulad), at gabay ito, hindi pagsusuri.",
       "stull": "Itinatala ng <b>Stull chart</b> ang silica ng glaze laban sa alumina nito, kasama ang matte, semi-matte at bright na rehiyon ni Stull at ang mga saklaw ng set ng limitasyon. Gabay ito sa ibabaw, hindi hula.",
       "slurry": "Ginagamit ng <b>Specific gravity and water</b> ang formula ni Brongniart: timbangin ang sinukat na dami ng glaze, saka makikita ang tuyong glaze sa balde, ang tubig na magdadala nito sa SG na gusto mo, o ang tubig para sa bagong batch. Sumusunod ang densidad sa itinakdang specific gravity, Baumé o pint weight mo."
     },
@@ -367,7 +367,7 @@
     "intro": "Ayon sa tala ng bawat material; ang sa standard library ay galing sa safety data sheets ng mga supplier.",
     "line": "<b>{names}:</b> {hazards}",
     "unknown": "{count, plural, =1 {Walang nakasaad na panganib para sa {list}: tingnan ang safety data sheet na kasama nito.} one {Walang nakasaad na panganib para sa {list}: tingnan ang safety data sheet na kasama nito.} other {Walang nakasaad na panganib para sa {list}: tingnan ang mga safety data sheet na kasama ng mga ito.}}",
-    "safety": "Ang tuyong glaze materials ay gumagawa ng alikabok, at dapat itong panatilihing wala sa baga, pati ang alikabok ng mga materyal na hindi nakaklase bilang mapanganib. Tingnan ang <mixing>Safe mixing and ventilation</mixing>. Kung may mga bata o alagang hayop sa paligid, tingnan din ang <home>Don’t poison your family</home>. Kung may sinasabi pang higit ang safety data sheet ng isang material, sundin ito."
+    "safety": "Ang tuyong glaze materials ay gumagawa ng alikabok, at dapat itong panatilihing wala sa baga, pati ang alikabok ng mga materyal na hindi nakaklase bilang mapanganib. Tingnan ang <mixing>Ligtas na paghahalo at bentilasyon</mixing>. Kung may mga bata o alagang hayop sa paligid, tingnan din ang <home>Huwag lasunin ang pamilya</home>. Kung may sinasabi pang higit ang safety data sheet ng isang material, sundin ito."
   },
   "compare": {
     "heading": "Ikumpara ang dalawang recipe",
@@ -377,8 +377,8 @@
     "counting": "Colorants and additives sa mga unity formula",
     "countEach": "Gaya ng sinasabi ng bawat recipe",
     "countBoth": "Bilangin sa pareho",
-    "countNeither": "Iwan sa labas ng pareho",
-    "countingDiffers": "Binibilang ng isa sa mga ito ang colorants nito sa unity formula at ang isa ay hindi. Para maikumpara ang magkakatulad, bilangin sila sa pareho o iwan sa labas ng pareho.",
+    "countNeither": "Huwag isama sa pareho",
+    "countingDiffers": "Binibilang ng isa sa mga ito ang colorants nito sa unity formula at ang isa ay hindi. Para maikumpara ang magkakatulad, bilangin sila sa pareho o huwag isama sa pareho.",
     "print": "Print",
     "back": "Bumalik sa recipe",
     "title": "{left} at {right}",
@@ -450,7 +450,7 @@
     "magnesiaProbably": "Malamang na gawing mas matigas, mas matte at mas opaque ng magnesia ang glaze, at maaari itong mag-crawl.",
     "magnesiaTends": "Madalas gawing mas matigas, mas matte at mas opaque ng magnesia ang glaze, at maaari itong mag-crawl.",
     "magnesiaNote": "Pinapahina nito ang chrome-tin na pink, bagaman nakatutulong ito laban sa crazing.",
-    "zincChrome": "Ginagawang kayumanggi ng zinc ang chrome na berde at sinisira nito ang chrome-tin na pink; sabi ni Mason, walang zinc sa mga stain na ito. Iwan sa labas ang zinc, o gumamit ng stain na ginawa para sa zinc glazes.",
+    "zincChrome": "Ginagawang kayumanggi ng zinc ang chrome na berde at sinisira nito ang chrome-tin na pink; sabi ni Mason, walang zinc sa mga stain na ito. Huwag isama ang zinc, o gumamit ng stain na ginawa para sa zinc glazes.",
     "zincIron": "Maaaring pagputikin ng zinc ang kulay ng iron. Para sa malilinis na amber at honey brown, subukan ang bersyong walang zinc.",
     "zincCopper": "Nagbabago ang kulay ng tanso dahil sa zinc, kadalasang mas asul o mas maliwanag kaysa berde. Subukan muna bago umasa rito.",
     "zincLowFire": "Sa ibaba ng humigit-kumulang cone 03, halos walang nagagawang pagtunaw ang zinc ({zinc}). Maaari itong mag-crawl o magkaroon ng pinholes at magbigay ng matte o kristal na ibabaw; mas kaunti ang crawl ng calcined zinc.",
@@ -472,9 +472,9 @@
     "clayHighTends": "Madalas itong mag-crack sa palayok at mag-crawl papunta sa hubad na mga batik sa hurno.",
     "clayHighFix": "Palitan ang bahagi nito ng calcined kaolin (mga 12% na mas magaan ayon sa timbang), at panatilihin ang mga 15-20% na raw para manatiling nakasuspinde ang glaze.",
     "soluble": "Natutunaw sa tubig ang {name}, kaya masamang materyal ito para sa glaze: sumisipsip ito sa palayok at nagbabago habang nakatayo ang glaze. Ang mga frit ay may parehong oxide nang hindi natutunaw.",
-    "boronFrit": "Karaniwan, maliit na dagdag na boron lamang ang calcium borate frit, hindi base (sabi ng isang nagbebenta, 10% sa pinakamarami). Kapag ito ang pangunahing frit, asahan ang glaze na malapot na tumatakbo, na maaaring maging maulap o asul-puti at tumubo ang mga kristal sa balde. Gumamit ng borosilicate na base frit at panatilihing maliit ang isang ito.",
+    "boronFrit": "Karaniwan, maliit na dagdag na boron lamang ang calcium borate frit, hindi base (sabi ng isang nagbebenta, 10% sa pinakamarami). Kapag ito ang pangunahing frit, asahan ang glaze na malabnaw at tumutulo, na maaaring maging maulap o asul-puti at tumubo ang mga kristal sa balde. Gumamit ng borosilicate na base frit at panatilihing maliit ang isang ito.",
     "lowExpansionFrit": "Panlunas sa crazing ang low-expansion frits, ginagamit sa humigit-kumulang 5-10%. Kapag ito ang pangunahing frit, maaaring hindi ganap na matunaw ang glaze sa cone 06-02 at maaaring mukhang mapurol; kung natutunaw ito, maaari itong mag-shiver at maghagis ng matatalas na tipak mula sa gilid.",
-    "alkaliFrit": "Kapag ito ang pangunahing flux, may matingkad na kulay ang high-alkaline frit pero malambot at malapot na glaze na nag-craze sa halos anumang luwad: mainam para sa crackle at raku, hindi para sa ibabaw na dadampian ng pagkain.",
+    "alkaliFrit": "Kapag ito ang pangunahing flux, may matingkad na kulay ang high-alkaline frit pero malambot at malabnaw na glaze na nag-craze sa halos anumang luwad: mainam para sa crackle at raku, hindi para sa ibabaw na dadampian ng pagkain.",
     "expansionRises": "Tumataas ang kinalkulang expansion nito mula {was} tungo sa {now}.",
     "expansionRisesProbably": "Kung halos bagay lang sa luwad mo ang lumang glaze, malamang na mag-craze ang bago, minsan makalipas ang ilang linggo.",
     "expansionRisesMay": "Kung halos bagay lang sa luwad mo ang lumang glaze, maaaring mag-craze ang bago, minsan makalipas ang ilang linggo.",
@@ -484,7 +484,7 @@
     "expansionFallsCan": "Ang higit pang pagbaba ay maaaring mag-shiver, na may matatalas na tipak mula sa gilid at dulo.",
     "expansionFallsTest": "Subukan ito sa sarili mong luwad.",
     "manyMaterials": "May {count, plural, one {# base material} other {# base materials}} ang recipe na ito. Karamihan sa nailathalang glaze ay may 4 hanggang 6, at mas mababa sa 1 sa 25 ang may 8 o higit pa; bawat isa ay isa pang materyal na bibilhin, itatabi at timbangin.",
-    "smallAmount": "Ang {name} ay {percent}% ng batch, ibig sabihin {percent} g sa isang 100 g test: timbangin ito sa timbangan na nagbabasa ng {reads} g o mas tumpak, o iwan ito sa labas."
+    "smallAmount": "Ang {name} ay {percent}% ng batch, ibig sabihin {percent} g sa isang 100 g test: timbangin ito sa timbangan na nagbabasa ng {reads} g o mas tumpak, o huwag itong isama."
   },
   "swapReport": {
     "heading": "Paano ginawa ang bagong recipe",
@@ -507,7 +507,7 @@
     "useInstead": "Use it instead",
     "fourAtMost": "Hanggang apat na bagong materials lamang ang ginagamit nito; kung higit pa, maaari itong lumapit nang kaunti, sa halaga ng mas maraming bibilhin at ititimbang.",
     "watchFor": "What to watch for",
-    "leftOut": "Iniwan sa labas: {list}.",
+    "leftOut": "Hindi isinama: {list}.",
     "allowAgain": "Allow them again",
     "tryOthers": "Try other materials",
     "workOutAgain": "Work it out again"
@@ -551,7 +551,7 @@
     "targetHeading": "Ang target",
     "kindLegend": "Ang target ay",
     "kinds": {
-      "unity": "Isang unity formula (moles, nagdaragdag ng 1 ang mga flux)",
+      "unity": "Isang unity formula (moles, may kabuuang 1 ang mga flux)",
       "analysis": "Isang oxide analysis (percent ayon sa timbang)"
     },
     "groups": {
@@ -559,15 +559,15 @@
       "middle": "Alumina, boron at iron",
       "glass": "Silica at iba pa"
     },
-    "fluxSum": "Nagdaragdag ng {sum} ang mga flux.",
-    "fluxScaled": "Ise-scale ang mga ito para magdagdag ng 1.",
-    "analysisSum": "Nagdaragdag ng {sum}% ang mga oxide. Hindi isinama ang loss on ignition.",
+    "fluxSum": "May kabuuang {sum} ang mga flux.",
+    "fluxScaled": "Ise-scale ang mga ito para maging 1 ang kabuuan.",
+    "analysisSum": "May kabuuang {sum}% ang mga oxide. Hindi isinama ang loss on ignition.",
     "pasteLabel": "I-paste mula sa ibang app",
     "pasteHint": "Mga oxide at amount, gaya ng SiO2 3.2 o Al2O3: 0.35, isa o ilan sa bawat linya.",
     "pasteRead": "Punan mula sa na-paste na teksto",
     "pasteFilled": "{count, plural, one {Napunan ang # oxide.} other {Napunan ang # oxide.}}",
     "pasteNothing": "Walang nakitang oxide na may amount sa na-paste na teksto.",
-    "pasteUnknown": "Hindi kilala, kaya iniwan sa labas: {list}.",
+    "pasteUnknown": "Hindi kilala, kaya hindi isinama: {list}.",
     "clear": "Burahin ang target",
     "materialsHeading": "Ang materials",
     "materialsIntro": "Ginagamit lamang ng recipe ang mga ito, ang pinakakaunti hangga’t kaya. Nagsisimula ang listahan sa iyong mga materials na nasa kamay; ang mga pagbabago rito ay para sa target na ito lamang.",
@@ -602,7 +602,7 @@
       "poor": "mahina"
     },
     "knao": "KNaO (potash at soda na magkasama)",
-    "scaledNote": "Nagdagdag ng {sum} ang mga flux ng target; in-scale ito sa 1.",
+    "scaledNote": "May kabuuang {sum} ang mga flux ng target; in-scale ito sa 1.",
     "open": "Buksan bilang bagong recipe",
     "openNote": "Bumubukas ito sa recipe page bilang bagong recipe, hindi pa naka-save.",
     "newTitle": "Nilutas para sa target",
@@ -623,7 +623,7 @@
     "unity": "Unity",
     "molePercent": "Mole %",
     "weightPercent": "Weight %, fired",
-    "moleNote": "Ang unity ay ang formula na ang mga flux ay nagdaragdag ng 1; ang mole % ay bahagi ng bawat oxide sa lahat ng molecule; ang weight % ay bahagi nito sa fired glaze ayon sa timbang.",
+    "moleNote": "Ang unity ay ang formula na ang kabuuan ng mga flux ay 1; ang mole % ay bahagi ng bawat oxide sa lahat ng molecule; ang weight % ay bahagi nito sa fired glaze ayon sa timbang.",
     "ratio": "Silica to alumina",
     "fluxBalance": "Flux balance",
     "loi": "Loss on ignition",
@@ -725,7 +725,7 @@
     "inCrazed": "Nasa lugar ito kung saan nag-craze ang mga glaze ni Stull.",
     "offChart": "Ang glaze na ito, SiO₂ {silica} at Al₂O₃ {alumina} (ratio {ratio}), ay wala sa chart.",
     "unclassified": "Ang glaze na ito, SiO₂ {silica} at Al₂O₃ {alumina} (ratio {ratio}), ay may mas kaunting alumina kaysa sa alinmang rehiyon ni Stull, kaya hindi sinasabi ng chart kung ano ang magiging ibabaw nito.",
-    "noPoint": "Walang puntong maiplo kung walang silica at alumina.",
+    "noPoint": "Walang puntong mai-plot kung walang silica at alumina.",
     "keyPoint": "Tuldok: ang glaze na ito.",
     "keyBright": "Tuldok-tuldok na linya: kung saan pinakamaliwanag ang mga glaze ni Stull.",
     "keyLimits": "Mga putol na linya at shading: ang mga saklaw ng silica at alumina ng {name}.",
@@ -765,7 +765,7 @@
       "kind": "Tantiya na {sg}: tumitimbang ng humigit-kumulang 2.6 ang mga feldspar at clay. Baguhin ito kung mas alam mo.",
       "glass": "Tantiya na {sg}, kinalkula mula sa mga oxide ng frits (salamin ang mga ito). Baguhin ito kung mas alam mo.",
       "mixed": "Tantiya na {sg}, mula sa bawat material: ang sinukat na densidad ng mineral nito, humigit-kumulang 2.6 para sa mga feldspar at clay, at ang frits ay kinalkula mula sa kanilang mga oxide. Baguhin ito kung mas alam mo.",
-      "leftOut": "Iniwan sa labas, dahil hindi alam ang SG nila: {names}.",
+      "leftOut": "Hindi isinama, dahil hindi alam ang SG nila: {names}.",
       "none": "Walang tantiya para sa recipe na ito: hindi alam ang SG ng {names}. Ilagay ito kung alam mo.",
       "was": "Ang iyong figure ang ginagamit. Ang tantiya ay {sg}; burahin ang field para bumalik dito."
     },
@@ -813,7 +813,7 @@
     "pastedLine": "Linya {line} gaya ng na-paste:",
     "materialFor": "Material para sa “{name}”",
     "chooseOption": "Pumili ng material…",
-    "leaveOut": "Iwan sa labas ang linyang ito",
+    "leaveOut": "Huwag isama ang linyang ito",
     "closest": "Pinakamalapit",
     "yourMaterials": "Iyong materials",
     "standardMaterials": "Standard materials",
@@ -822,19 +822,19 @@
     "how": {
       "alias": "Ibang pangalan para sa {name}.",
       "close": "Pinakamahusay na hula: {name}. Suriin na ito ang tinutukoy.",
-      "choose": "Ilang materials ang magkakalapit. Pumili ng isa, o iwan sa labas ang linya.",
-      "none": "Hindi nakita sa library. Pumili ng material, o iwan sa labas ang linya."
+      "choose": "Ilang materials ang magkakalapit. Pumili ng isa, o huwag isama ang linya.",
+      "none": "Hindi nakita sa library. Pumili ng material, o huwag isama ang linya."
     },
     "amountLabel": "Amount",
     "additionLabel": "Addition",
-    "baseTotal": "Nagdaragdag ng {total} ang base materials",
+    "baseTotal": "May kabuuang {total} ang base materials",
     "additionCount": "{count, plural, one {# addition} other {# addition}}",
     "noLines": "Walang materials na nabasa para sa recipe na ito.",
     "notesKept": "Itinago bilang tala ng recipe:",
     "setAside": "Hindi binasa bilang materials: {lines}",
     "problems": {
       "title": "Bigyan ng pangalan ang recipe.",
-      "choose": "{count, plural, one {Pumili ng material para sa # linya, o iwan ito sa labas.} other {Pumili ng material para sa # linya, o iwan ang mga ito sa labas.}}",
+      "choose": "{count, plural, one {Pumili ng material para sa # linya, o huwag itong isama.} other {Pumili ng material para sa # linya, o huwag isama ang mga ito.}}",
       "noAmount": "Walang amount ang linya {line}.",
       "amount": "Linya {line}: {problem}",
       "noMaterials": "Panatilihin ang kahit isang base material na may amount.",
@@ -927,7 +927,7 @@
   },
   "worked": {
     "heading": "Paano kinakalkula ang unity formula",
-    "intro": "Ang unity (Seger) formula ay nagbibigay ng glaze bilang moles ng bawat oxide, na naka-scale para magdagdag ng 1 ang mga flux nito. Narito ang mga hakbang, gamit ang mga numero ng recipe na ito; kinakalkula rin ng Glazecalc ang sarili nitong paraan.",
+    "intro": "Ang unity (Seger) formula ay nagbibigay ng glaze bilang moles ng bawat oxide, na naka-scale para maging 1 ang kabuuan ng mga flux nito. Narito ang mga hakbang, gamit ang mga numero ng recipe na ito; kinakalkula rin ng Glazecalc ang sarili nitong paraan.",
     "gramsHeading": "Kunin ang mga amount bilang grams",
     "gramsText": "Basahin ang bawat amount bilang grams ng material. Anumang laki ng batch ay nagbibigay ng parehong unity formula, dahil ang bawat numero ay hinahati sa kabuuan ng mga flux sa huli.",
     "material": "Material",
@@ -949,7 +949,7 @@
     "batchMoles": "Moles sa batch",
     "fluxSum": "Ang moles ng mga flux, pinagsama:",
     "divideHeading": "Hatiin ang bawat oxide sa kabuuan ng mga flux",
-    "divideText": "Hatiin ang moles ng bawat oxide sa {total}, ang kabuuan ng mga flux. Pagkatapos, nagdaragdag ng 1 ang mga flux, at ang bawat ibang oxide ay nasa moles bawat mole ng flux.",
+    "divideText": "Hatiin ang moles ng bawat oxide sa {total}, ang kabuuan ng mga flux. Pagkatapos, nagiging 1 ang kabuuan ng mga flux, at ang bawat ibang oxide ay nasa moles bawat mole ng flux.",
     "dividedBy": "Hinati sa",
     "unity": "Unity formula",
     "fluxesTogether": "Ang mga flux nang magkakasama",

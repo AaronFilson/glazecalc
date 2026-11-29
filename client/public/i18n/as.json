@@ -3,13 +3,13 @@
     "landing": "Glazecalc: মৃৎশিল্পীৰ বাবে বিনামূলীয়া গ্লেজ ৰসায়ন কেলকুলেটৰ",
     "advice": "গ্লেজৰ পৰামৰ্শ - Glazecalc",
     "guides": "গাইড - Glazecalc",
-    "glazingBasics": "প্ৰথম নীতিৰ পৰা গ্লেজ - Glazecalc",
-    "makingAGlaze": "কেনেকৈ গ্লেজ বনাব - Glazecalc",
+    "glazingBasics": "মৌলিক নীতিৰ পৰা glazing - Glazecalc",
+    "makingAGlaze": "কেনেকৈ glaze বনাব - Glazecalc",
     "safeMixing": "নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল - Glazecalc",
     "homeSafety": "আপোনাৰ পৰিয়ালক বিষ নিদিব - Glazecalc",
-    "firing": "এটা সাধাৰণ কিল্ন জ্বলোৱা - Glazecalc",
-    "learnWithJohnBritt": "John Britt ৰ বিনামূলীয়া গ্লেজ কোৰ্সৰ সৈতে শিকক - Glazecalc",
-    "teachingGlazeCalculation": "গ্লেজ গণনা শিক্ষাদান - Glazecalc",
+    "firing": "এটা সাধাৰণ kiln ত firing - Glazecalc",
+    "learnWithJohnBritt": "John Britt ৰ বিনামূলীয়া glaze course ৰ সৈতে শিকক - Glazecalc",
+    "teachingGlazeCalculation": "glaze গণনা শিকোৱা - Glazecalc",
     "about": "বিষয়ে - Glazecalc",
     "privacy": "গোপনীয়তা - Glazecalc",
     "terms": "ব্যৱহাৰৰ চৰ্তাবলী - Glazecalc",
@@ -76,7 +76,7 @@
     "recipeLost": "\"{title}\" ত কৰা আপোনাৰ পৰিৱৰ্তনবোৰ সংৰক্ষণ হোৱাৰ আগতে আপুনি sign out হৈ গৈছিল, সেইবাবে সেইবোৰ হেৰাই গ'ল."
   },
   "footer": {
-    "site": "সাইট",
+    "site": "ছাইট",
     "about": "বিষয়ে",
     "guides": "গাইড",
     "advice": "গ্লেজৰ পৰামৰ্শ",
@@ -177,7 +177,7 @@
       "europe": "ইউৰোপ",
       "latinAmerica": "লেটিন আমেৰিকা",
       "middleEastNorthAfrica": "মধ্যপ্ৰাচ্য আৰু উত্তৰ আফ্ৰিকা",
-      "oceania": "অষ্ট্ৰেলেছিয়া",
+      "oceania": "অ'চেনিয়া",
       "southAsia": "দক্ষিণ এছিয়া",
       "southeastAsia": "দক্ষিণ-পূব এছিয়া",
       "other": "আন"
@@ -210,7 +210,7 @@
     "materialInfoLong": "Glazecalc ৰ মানক গ্লেজ material library ত {name}: ইয়াৰ oxide বিশ্লেষণ, unity formula ৰ অংশ, loss on ignition আৰু বিপদ.",
     "famousGlazes": "বিশ্বৰ বিখ্যাত গ্লেজ: প্ৰতিটো গ্লেজৰ পৰম্পৰাগত recipe বা ঐতিহাসিক বিশ্লেষণ, ইয়াৰ unity formula, আৰু আপুনি যিখন ঠাইত আছে তাত বিক্ৰী হোৱা material ৰ পৰা এটা সংস্কৰণ.",
     "famousGlaze": "{name} ({native}) গ্লেজ: ইয়াৰ পৰম্পৰাগত recipe বা ঐতিহাসিক বিশ্লেষণ, জ্বলনি, unity formula আৰু উৎসবোৰ, আৰু আপুনি যিখন ঠাইত আছে তাত বিক্ৰী হোৱা material ৰ পৰা এটা সংস্কৰণ.",
-    "imageAlt": "Glazecalc লোগো আৰু ইয়াৰ শীৰ্ষক, মৃৎশিল্পীৰ বাবে বিনামূলীয়া গ্লেজ ৰসায়ন, জ্বলোৱা cone pack ৰ এখন ফটোৰ পাশত."
+    "imageAlt": "Glazecalc লোগো আৰু ইয়াৰ শীৰ্ষক, মৃৎশিল্পীৰ বাবে বিনামূলীয়া গ্লেজ ৰসায়ন, জ্বলোৱা cone pack ৰ এখন ফটোৰ কাষত."
   },
   "notices": {
     "dismiss": "বন্ধ কৰক",

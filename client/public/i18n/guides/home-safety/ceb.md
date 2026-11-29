@@ -6,7 +6,7 @@ lead: Unsa ang buhaton kung ang bata o mananap sa balay makalunok ug materyales 
 ## Kung adunay nalunok {#if-something-is-swallowed}
 
 > [!NOTE]
-> Kung ang bata o mananap sa balay posibleng nakalunok, nakaginhawa o natapon ug materyales sa glaze, tawagi dayon ang linya sa lason para sa rehiyon, bisan tan-awon nga maayo ra sila. Ayaw paghulat sa mga sintomas. Kung walay malay ang tawo, dili na mginhawa, lisod ginhawaan o adunay kombulsyon, tawagi una ang emergency number.
+> Kung ang bata o mananap sa balay posibleng nakalunok, nakaginhawa o natapon ug materyales sa glaze, tawagi dayon ang linya sa lason para sa rehiyon, bisan tan-awon nga maayo ra sila. Ayaw paghulat sa mga sintomas. Kung walay malay ang tawo, dili na moginhawa, lisod ginhawaan o adunay kombulsyon, tawagi una ang emergency number.
 
 Kini nga giya dili medikal nga tambag: ang sentro sa lason, doktor o beterinaryo ang magdesisyon unsa ang buhaton. Kini nga panid makatabang nga dali nga makaabot kanila, ug labing maayo, makalikay nga kinahanglan pa kini.
 
@@ -34,8 +34,8 @@ Kung moadto sa ospital, giingon sa NHS nga dad-a ang pakete o sample kung luwas 
 
 Ang mga materyales sa glaze makadaot sa pamilya sa duha ka lahi nga paagi:
 
-- Ang **acute** nga peligro (makadaot gikan sa usa ka dosis, sulod sa mga oras) mao ang paglunok sa **soluble** nga materyales, usa nga matunaw sa tubig o sa acid sa tiyan. Ang naka-lock nga pagtipig ug ang mga numero sa ibabaw ang molikay niini.
-- Ang **chronic** nga peligro (makadaot gikan sa daghang gamay nga dosis) mao ang abog, labi na ang silica ug lead, nga walay sintomas sa sinugdan ug mobiyahe ngadto sa balay pinaagi sa sinina. Ang limpyo nga batasan ang molikay niini.
+- Ang **acute** nga peligro (makadaot gikan sa usa ka dosis, sulod sa mga oras) mao ang paglunok sa **soluble** nga materyales, usa nga matunaw sa tubig o sa acid sa tiyan. Ang naka-lock nga pagtipig ug ang mga numero sa ibabaw ang mosulbad niini.
+- Ang **chronic** nga peligro (makadaot gikan sa daghang gamay nga dosis) mao ang abog, labi na ang silica ug lead, nga walay sintomas sa sinugdan ug mobiyahe ngadto sa balay pinaagi sa sinina. Ang limpyo nga batasan ang mosulbad niini.
 
 Kadaghanan sa glaze mao ang silica, kaolin ug feldspar, nga hapit dili matunaw. Gikonsidera namo sila ingon usa ka dugay nga peligro sa pagginhawa, dili usa ka emergency sa paglunok. Ang mga soluble nga materyales sa ubos mao ang unang tipigon nga naka-lock.
 
@@ -79,11 +79,11 @@ Para sa mas lawom nga pagpalit ug pagtipig sa materyales, tan-awa ang [Unsaon pa
 
 ### Basura sa glaze ug tubig sa paghugas
 
-Ayaw gyud ibubo ang glaze, o ang tubig nga gihugasan ang mga gamit sa glaze, sa lababo o sa tanaman. Gisugyot sa UK Crafts Council ang bulag nga timba ug tubig para sa paghugas sa kamot, brotsa, salaan ug mga gamit. Ipahulay kini sulod sa gabii, ibubo ang tin-aw nga tubig, unya uga ang nahulog nga glaze ug ibutang sa basurahan (mapadala kini sa landfill), ayaw gyud ibubo sa drain.
+Ayaw gyud ibubo ang glaze, o ang tubig nga gihugasan ang mga gamit sa glaze, sa lababo o sa tanaman. Gisugyot sa UK Crafts Council ang bulag nga timba ug tubig para sa paghugas sa kamot, brotsa, salaan ug mga gamit. Ipahulay kini sulod sa gabii, ibubo ang tin-aw nga tubig, unya paugha ang nahulog nga glaze ug ibutang sa basurahan (mapadala kini sa landfill), ayaw gyud ibubo sa drain.
 
 Among gisugyot ang tabon sa timba: ang sludge adunay parehas nga metal sama sa glaze, ug ang mga mananap moinom sa tubig nga nagtindog. Magkalahi ang lagda sa pagtapon sa matag lugar, mao nga susiha ang safety data sheet sa matag produkto, ug pangutana ang lokal nga konseho o kompanya sa tubig kung dili sigurado.
 
-Ang pipila ka studio nagpaputok sa uga nga sludge sa dili pa kini ipaatras. Ibutang kini sa usa ka dugang nga panaksan nga gamiton hangtod maubos: human sa pagpaputok dili na magamit usab ang panaksan. Pun-a lamang hangtod sa usa ka quarter sa panaksan, tungod kay ang sludge molanog ug molupok samtang matunaw, ug tabonan kini ug plato. Ibutang kini sa kiln-washed nga estante o dugang nga slab, aron kung molapaw. Ang pagpaputok mobag-o sa sludge ngadto sa baso, nga mas higpit nga nagkupot sa mga metal kaysa sa luag nga pulbos, mao nga mas luwas kini sa landfill. Dumalaga ang uga nga sludge sama sa uga nga glaze, gamit ang respirator ug nga walay paghimo ug abog.
+Ang pipila ka studio nagpaputok sa uga nga sludge sa dili pa kini ipaatras. Ibutang kini sa usa ka dugang nga panaksan nga gamiton hangtod maubos: human sa pagpaputok dili na magamit usab ang panaksan. Pun-a lamang hangtod sa usa ka quarter sa panaksan, tungod kay ang sludge molanog ug molupok samtang matunaw, ug tabonan kini ug plato. Ibutang kini sa kiln-washed nga estante o dugang nga slab, aron makasalo kung molapaw. Ang pagpaputok mobag-o sa sludge ngadto sa baso, nga mas higpit nga nagkupot sa mga metal kaysa sa luag nga pulbos, mao nga mas luwas kini sa landfill. Dumalaga ang uga nga sludge sama sa uga nga glaze, gamit ang respirator ug nga walay paghimo ug abog.
 
 ## Pagpugong sa abog sa studio {#keeping-dust-in-the-studio}
 
@@ -114,7 +114,7 @@ Ang lead maoy tago nga peligro. Giilista sa CDC ang “Pagsagol o pagpadapig ug 
 
 ### Ngano nga mas daghan ang nakuha sa mga bata
 
-Mas daghan ug abog sa balay ang nakuha sa mga bata kaysa sa mga hamtong. Mas daghan silag ginhawaan kon itandi sa ilang gibug-aton, ug giingon sa US EPA nga ang gagmay nga mga bata “kasagaran mas taas ang kadagaya sa paglunok ug yuta ug abog tungod sa ilang kaugalingong binuhatan sama sa paggukod ug paglapud sa kamot o butang ngadto sa baba.” Alang sa lead, mas hinungdanon ang abog nga nalunok sa bata gikan sa salog, kamot ug laruan kaysa sa iyang ginahinga.
+Mas daghan ug abog sa balay ang nakuha sa mga bata kaysa sa mga hamtong. Mas daghan silag ginhawaan kon itandi sa ilang gibug-aton, ug giingon sa US EPA nga ang gagmay nga mga bata “kasagaran mas taas ang kadagaya sa paglunok ug yuta ug abog tungod sa ilang kaugalingong binuhatan sama sa pagkamang ug pagbutang sa kamot o butang ngadto sa baba.” Alang sa lead, mas hinungdanon ang abog nga nalunok sa bata gikan sa salog, kamot ug laruan kaysa sa iyang ginahinga.
 
 ### Ang blood test ug ang numero nga 3.5
 
@@ -126,7 +126,7 @@ Ang blood lead gisukod sa µg/dL (microgram nga lead kada deciliter, usa ka ikan
 ### Among gisugyot
 
 - Gamita ang glaze nga walay lead kung mahimo. Sa balay nga adunay gamay pa nga mga bata, among gisugyot nga ayaw gyud gamita ang lead.
-- Kung nakagamit na ug **lead frits** (lead nga natunaw na sa baso ug giguol ngadto sa pulbos), o karaang glaze nga wala mahibaloi ang komposisyon, pangutana ang doktor sa bata bahin sa blood lead test.
+- Kung nakagamit na ug **lead frits** (lead nga natunaw na sa baso ug gigaling ngadto sa pulbos), o karaang glaze nga wala mahibaloi ang komposisyon, pangutana ang doktor sa bata bahin sa blood lead test.
 - Sundon ang mga lagda sa abog sa ibabaw alang sa tanang glaze, dili lamang sa mga adunay lead.
 
 Ang Glazecalc nagpalong sa lead gawas kung gipili kini sa [mga setting](/account). Kung naka-off ang lead, dili gyud kini magdugang ug lead sa resipe o magsugyot niini.
@@ -138,7 +138,7 @@ Ang Glazecalc nagpalong sa lead gawas kung gipili kini sa [mga setting](/account
 
 ### Unsa ang nahibaloan
 
-Giingon sa Pet Poison Helpline nga “Makahilo ang lead sa tanang matang sa mananap, apan ang batan-on ug/o gutom nga mga mananap labing peligro sa paglason”, nga adunay mga timaan sama sa pagsuka, pagtae, dili pagkaon, pagsuroy-suroy, kombulsyon ug pagkabuta. Usa ka case report sa beterinaryo nagsaysay sa usa ka iro nga nakalunok ug sparklers nga adunay barium nitrate (usa ka soluble nga barium salt, dili materyales sa glaze): nakaagi siya sa kalit nga kakulang sa kusog, pagtulo ug laway ug dili regular nga tibok sa kasingkasing, ug naayo siya pinaagi sa pagtambal sa beterinaryo. Ang mga langgam usa ka espesyal nga kaso: giingon sa University of Illinois nga “Ang mga langgam adunay komplikado ug taas kaayo nga epektibo nga sistema sa pagginhawa, nga naghimo kanila nga labi ka huyang sa pagginhawa sa aso ug aerosol.”
+Giingon sa Pet Poison Helpline nga “Makahilo ang lead sa tanang matang sa mananap, apan ang batan-on ug/o kulang sa nutrisyon nga mga mananap labing peligro sa paglason”, nga adunay mga timaan sama sa pagsuka, pagtae, dili pagkaon, pagkapandol, kombulsyon ug pagkabuta. Usa ka case report sa beterinaryo nagsaysay sa usa ka iro nga nakalunok ug sparklers nga adunay barium nitrate (usa ka soluble nga barium salt, dili materyales sa glaze): nakaagi siya sa kalit nga kakulang sa kusog, pagtulo ug laway ug dili regular nga tibok sa kasingkasing, ug naayo siya pinaagi sa pagtambal sa beterinaryo. Ang mga langgam usa ka espesyal nga kaso: giingon sa University of Illinois nga “Ang mga langgam adunay komplikado ug taas kaayo nga epektibo nga sistema sa pagginhawa, nga naghimo kanila nga labi ka huyang sa pagginhawa sa aso ug aerosol.”
 
 ### Mga lagda sa sentido komun
 
@@ -153,15 +153,15 @@ Kung ang mananap sa balay mahimong nakakaon o nakainom ug bisan unsa gikan sa st
 
 ## Ang kiln {#the-kiln}
 
-### Init kaayo ang gawas aron makasunog
+### Ang gawas moinit og igo aron makapaso
 
 Giingon sa risk assessment sa mga eskwelahan sa UK nga ang gawas sa kiln “mahimong moabot sa 160 °C ug posibleng mas taas pa” (mga 320 °F), ug ang giya sa kiln sa eskwelahan nagtaho nga ang mga metal nga bando mahimong moabot sa 460 °F (mga 240 °C). Ang Skutt, usa ka tiggama sa kiln, nagrekomendar ug kuwarto sa kiln nga mahimong i-lock batok sa mga bata ug mga mananap sa balay. Kung dili ma-lock ang kuwarto, ang giya sa eskwelahan nagsugyot ug babag sama sa kiln safety screen.
 
-Ang gagmay nga mga bata ug mga mananap sa balay dili makasabot sa timaan sa pasidaan. Among gisugyot nga ilayo sila sa likod sa sirado nga pultahan o babag samtang nagpaputok ug samtang nagpabugnaw ang kiln, ug magbutang ug timaan sa pasidaan alang sa uban pang tawo.
+Ang gagmay nga mga bata ug mga mananap sa balay dili makasabot sa timaan sa pasidaan. Among gisugyot nga ilayo sila sa likod sa naka-lock nga pultahan o babag samtang nagpaputok ug samtang nagpabugnaw ang kiln, ug magbutang ug timaan sa pasidaan alang sa uban pang tawo.
 
 ### Luna sa palibot niini
 
-Dili magkauyon ang mga tinubdan bahin sa layo{{en: clearance}} gikan sa mga bungbong. Giingon sa Rio Grande nga labing menos 12 inches (30 cm) gikan sa mga bungbong ug bisan unsang masunog{{en: combustible}}. Dinasig nga girekomenda sa L&L ang 18 inches (46 cm) gikan sa tanang bungbong, ug ang building code nga iyang gikutlo nagkinahanglan ug 3 feet (0.9 m) gikan sa masunog nga bungbong. Sundon ang manwal sa kiln ug ang lokal nga fire code; kung dili sigurado, itugot ang 18 inches gikan sa bisan unsang bungbong ug 3 feet gikan sa bisan unsa nga mahimong masunog. Sa garahe, ilayo pag-ayo ang mga sakyanan, gasolina ug pintura.
+Dili magkauyon ang mga tinubdan bahin sa layo{{en: clearance}} gikan sa mga bungbong. Giingon sa Rio Grande nga labing menos 12 inches (30 cm) gikan sa mga bungbong ug bisan unsang masunog{{en: combustible}}. Hugot nga girekomenda sa L&L ang 18 inches (46 cm) gikan sa tanang bungbong, ug ang building code nga iyang gikutlo nagkinahanglan ug 3 feet (0.9 m) gikan sa masunog nga bungbong. Sundon ang manwal sa kiln ug ang lokal nga fire code; kung dili sigurado, itugot ang 18 inches gikan sa bisan unsang bungbong ug 3 feet gikan sa bisan unsa nga mahimong masunog. Sa garahe, ilayo pag-ayo ang mga sakyanan, gasolina ug pintura.
 
 ### Kuryente
 
@@ -182,7 +182,7 @@ Ang **carbon monoxide** (CO) usa ka makahilong gas nga dili makita o mabaho. Ang
 Ang infrared nga suga, nga dili makita, “nagsugod sa 752°F (400°C)”, ug giingon sa Ceramic Arts Network nga ang pagtan-aw sa sulod sa kiln sobra niini kanunay kinahanglan gamit ang panangga sa mata. Ang infrared makadaot sa lente sa mata ug makapahinabo sa katarata, ug ang dugay nga pagtan-aw makasamad sa retina. Ang shades ug didymium nga salamin dili makapugong niini.
 
 > [!WARNING]
-> Ang mga bata ayaw gyud motan-aw sa sulod sa kiln, bisan sa mubo nga higayon. Ang peephole nagdani kanila, ug dili sila kasaligan nga magpabilin sa panangga nga salamin, mao nga ilayo sila samtang init pa ang kiln. Ang mga hamtong motan-aw lamang sa mubo nga higayon, gamit ang IR-rated nga welding nga salamin. Gisugyot sa mga tinubdan ang shades gikan sa 1.7 hangtod 5; ang shade 3 maayo nga pilion, ug mas itom kung adunay makita nga mga tuldok pagkahuman.
+> Ang mga bata dili gyud angay motan-aw sa sulod sa kiln. Ang peephole nagdani kanila, ug dili sila kasaligan nga magpabilin sa panangga nga salamin, mao nga ilayo sila samtang init pa ang kiln. Ang mga hamtong motan-aw lamang sa mubo nga higayon, gamit ang IR-rated nga welding nga salamin. Gisugyot sa mga tinubdan ang shades gikan sa 1.7 hangtod 5; ang shade 3 maayo nga pilion, ug mas itom kung adunay makita nga mga tuldok pagkahuman.
 
 ## Mga palayok nga hinimo sa kamot sa lamesa sa pamilya {#handmade-ware}
 
@@ -201,7 +201,7 @@ Among gisugyot nga basahon ang label nga “food safe” sa komersyal nga glaze 
 
 Ang mga laboratoryo nagsulay sa napaputok nga mga piyesa pinaagi sa standard nga acid soak nga nagrepresentar sa labing grabe nga kaso, sama sa ASTM C738 sa US. Ang EU nga test sa usa ka laboratoryo nagkinahanglan ug upat ka parehas nga piyesa ug molungtad ug pito ka adlaw nga trabaho, mao nga himoa ug dugang nga piyesa sa bisan unsa nga plano nga ipasulay.
 
-Dili magkauyon ang mga home test. Giingon sa FDA nga ang home swab kit makapakita ug leachable nga lead, ug ang piyesa nga positibo ang test dili angay gamiton alang sa pagkaon. Nagpasidaan ang Ceramics NZ nga ang consumer nga lead-test pen “wala gidisenyo alang niini nga gamit” sa seramika ug mahimong maghatag ug sayop nga positibo. Gisugyot sa Digitalfire ang pagbilin ug hiwa sa lemon sa glaze sulod sa gabii isip gamayng pagsusi. Ang luwas nga pagbasa: ang positibo nga home test nagpasabot nga hunong sa paggamit sa piyesa alang sa pagkaon, ug ang negatibo dili gayud makapamatuod og bisan unsa. Ang laboratoryo lamang ang makapahibalo nga luwas ang piyesa.
+Gidebatehan ang mga home test. Giingon sa FDA nga ang home swab kit makapakita ug leachable nga lead, ug ang piyesa nga positibo ang test dili angay gamiton alang sa pagkaon. Nagpasidaan ang Ceramics NZ nga ang consumer nga lead-test pen “wala gidisenyo alang niini nga gamit” sa seramika ug mahimong maghatag ug sayop nga positibo. Gisugyot sa Digitalfire ang pagbilin ug hiwa sa lemon sa glaze sulod sa gabii isip sukaranang pagsusi. Ang luwas nga pagbasa: ang positibo nga home test nagpasabot nga hunong sa paggamit sa piyesa alang sa pagkaon, ug ang negatibo dili gayud makapamatuod og bisan unsa. Ang laboratoryo lamang ang makapahibalo nga luwas ang piyesa.
 
 ### Crazed nga palayok
 
@@ -217,10 +217,10 @@ Ang **liner glaze** mao ang glaze sa sulod sa kopa o panaksan, diin mopuyo ang p
 - Ayaw pagtipig ug acidic nga pagkaon o ilimnon (citrus, kamatis, suka, katas sa prutas, bino) sa mga palayok nga gi-glaze ug bisan unsa nga wala pa nasulay.
 - Ayaw gamita ang crazed nga piyesa alang sa pagkaon.
 - Ang test tile ug eksperimento magpabilin sa studio, dili gyud sa kusina, kahon sa laruan o pinggan sa mananap sa balay.
-- Pag-amping usab sa ubang palayok. Gitambagan sa FDA ang pag-amping sa mga piyesa nga hinimo sa kamot o mosanong ang hitsura, mga antigo, nadaot o nagkaguba nga piyesa, mga nakit-an sa flea market, ug mga dekorasyon nga kusgan nga orange, pula o dilaw.
+- Pag-amping usab sa ubang palayok. Gitambagan sa FDA ang pag-amping sa mga piyesa nga hinimo sa kamot o dili hapsay tan-awon, mga antigo, nadaot o nagkaguba nga piyesa, mga nakit-an sa flea market, ug mga dekorasyon nga kusgan nga orange, pula o dilaw.
 - Kung ang bata migamit ug palayok nga nagduhaduha na karon, giingon sa FDA nga mangutana sa doktor bahin sa blood lead test.
 
-Para sa dugang nga impormasyon kung unsaon pagtunaw sa mga glaze, ngano nga ang uban nag-leach ug unsa ang kahulogan sa mga limitasyon, tan-awa ang [Glazing gikan sa sukaranan](/guides/glazing-basics).
+Para sa dugang nga impormasyon kung unsaon pagtunaw sa mga glaze, ngano nga ang uban nag-leach ug unsa ang kahulogan sa mga limitasyon, tan-awa ang [Glazing gikan sa sinugdanan](/guides/glazing-basics).
 
 ## Mga tinubdan {#sources}
 

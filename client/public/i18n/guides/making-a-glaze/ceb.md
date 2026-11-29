@@ -1,11 +1,11 @@
 ---
 title: Unsaon paghimo ug glaze
-lead: Unsaon pagpalit, pagtipig, pagtimbang ug paghalo ug glaze, pag-ayo sa kalunhaw niini, pagsulay niini sa imong kaugalingong luwad, ug pagsulat ug igo aron mahimo usab kini.
+lead: Unsaon pagpalit, pagtipig, pagtimbang ug paghalo ug glaze, pag-ayo sa gibag-on niini, pagsulay niini sa imong kaugalingong luwad, ug pagsulat ug igo aron mahimo usab kini.
 ---
 
 ## Sa dili pa magsugod {#before-you-start}
 
-Ang paghimo ug glaze nagpasabot sa pagtimbang sa pulbos nga **raw materials** (ginaguol nga mineral, luwad ug **frits**, nga mao ang baso nga hinimo sa pabrika ug giguol ngadto sa pulbos) gikan sa resipe, ug paghalo niini uban sa tubig aron mahimong **slurry**, usa ka baga nga likido nga pulbos nga gisuspinde sa tubig. Unya salaan kini, i-ayo ang kalunhaw niini, ug sulayan kini sa imong kaugalingong luwad sa dili pa nimo saligan sa palayok. Ang matag numero sa giya nga kini usa ka sinugdanan: ang husto nga tubig, kalunhaw ug salaan para sa imong glaze mao ang makita sa imong mga pagsulay, busa isulat kung unsa ang imong gihimo ug unsa ang makuha nimo.
+Ang paghimo ug glaze nagpasabot sa pagtimbang sa pulbos nga **raw materials** (ginaling nga mineral, luwad ug **frits**, nga mao ang baso nga hinimo sa pabrika ug gigaling ngadto sa pulbos) gikan sa resipe, ug paghalo niini uban sa tubig aron mahimong **slurry**, usa ka baga nga likido nga pulbos nga gisuspinde sa tubig. Unya salaan kini, i-ayo ang kabaga niini, ug sulayan kini sa imong kaugalingong luwad sa dili pa nimo saligan sa palayok. Ang matag numero sa giya nga kini usa ka sinugdanan: ang husto nga tubig, kabaga ug salaan para sa imong glaze mao ang makita sa imong mga pagsulay, busa isulat kung unsa ang imong gihimo ug unsa ang makuha nimo.
 
 ### Unsa ang kinahanglan nimo
 
@@ -36,7 +36,7 @@ Ang standard nga sako mao ang **50 lb (22.7 kg)** sa US ug **25 kg (55 lb)** sa 
 
 ### Set alang sa sinugdanan
 
-Ang core list sa Glazy para sa bisan unsang temperatura mao ang silica, kaolin, feldspar, whiting, zinc oxide, ug dolomite o talc. Kasagaran ang mid-fire (cone 5 hangtod 6) nga mga glaze nanginahanglan ug boron, kasagaran gikan sa frit, nga gitawag sa Glazy nga “kasaligan ug dili kaayo matunaw kaysa sa raw borates”. Ang set sa ubos mao ang among sugyot, gikuha gikan sa lista sa Glazy ug usa ka forum list. Ang [Glazing gikan sa sukaranan](/guides/glazing-basics) nagpatin-aw kung unsa ang buhat sa matag materyales.
+Ang core list sa Glazy para sa bisan unsang temperatura mao ang silica, kaolin, feldspar, whiting, zinc oxide, ug dolomite o talc. Kasagaran ang mid-fire (cone 5 hangtod 6) nga mga glaze nanginahanglan ug boron, kasagaran gikan sa frit, nga gitawag sa Glazy nga “kasaligan ug dili kaayo matunaw kaysa sa raw borates”. Ang set sa ubos mao ang among sugyot, gikuha gikan sa lista sa Glazy ug usa ka forum list. Ang [Glazing gikan sa sinugdanan](/guides/glazing-basics) nagpatin-aw kung unsa ang buhat sa matag materyales.
 
 Table: Usa ka set sa sinugdanan nga materyales (among sugyot)
 Label: Set sa pagsugod
@@ -56,7 +56,7 @@ Label: Set sa pagsugod
 
 Hangyoa ang duha ka dokumento sa matag materyales. Ang **technical data sheet** (TDS) naghatag sa **chemical analysis** niini: ang bahin sa matag oxide sa pulbos, base sa gibug-aton. Gigamit sa Glazecalc kini, ug mahimo nimong idugang ang usa ka materyales gikan sa analysis sa supplier sa [panid sa Mga materyales](/material). Ang **safety data sheet** (SDS) nagsulti kung unsaon pagdumala ang hilaw nga pulbos. Tipigi ang matag SDS, ug basaha kini sa dili pa ka magsagol.
 
-Ang mga analysis kay mga average, dili mga saad. Ang Valentine Clays nagpatik ug “MEAN VALUES. THESE DO NOT REPRESENT A SPECIFICATION” sa iyang flint data sheet, ug ang analysis sa Glazy sa Custer feldspar gikan sa lain-laing tuig mo-agi sa mga 68.5% ngadto sa 72.4% nga silica. Among gisugyot nga isulat ang **lot number** sa matag sako (ang batch code niini) sa imong mga rekord, aron mahibaloan kung ang usbong sa usa ka kasaligan nga glaze gikan ba sa materyales.
+Ang mga analysis kay mga average, dili mga saad. Ang Valentine Clays nagpatik ug “MEAN VALUES. THESE DO NOT REPRESENT A SPECIFICATION” sa iyang flint data sheet, ug ang analysis sa Glazy sa Custer feldspar gikan sa lain-laing tuig mo-agi sa mga 68.5% ngadto sa 72.4% nga silica. Among gisugyot nga isulat ang **lot number** sa matag sako (ang batch code niini) sa imong mga rekord, aron mahibaloan kung ang kausaban sa usa ka kasaligan nga glaze gikan ba sa materyales.
 
 Gipasidaan sa HSE nga ang crystalline silica “mahimong sayop nga gilabel ingon nga 'amorphous silica'”. Ug ang SDS mahitungod sa pulbos, dili sa palayok: wala kini magsulti kung food safe ba ang napaputok nga glaze. Ang leach test sa napaputok nga palayok lamang ang makapakita niana.
 
@@ -64,16 +64,16 @@ Gipasidaan sa HSE nga ang crystalline silica “mahimong sayop nga gilabel ingon
 
 Mouhon ug molabay ang mga brand name samtang misirado ang mga mina. Ang Custer feldspar, gimina sa South Dakota sulod sa kapin 75 ka tuig, nahurot sa ulahing bahin sa 2023. Sa dihang mibalhin ang Clay Art Center ngadto sa G-200 AU ug Mahavir, mga katunga sa iyang glaze ang kinahanglan i-ayo. Ang G-200 ug G-200 HP wala na usab, ug ang Laguna karon nag-import sa Mahavir, nga hapit parehas ang chemistry sa G-200.
 
-**Gerstley Borate**, usa ka natural nga boron mineral sa daghang karaang resipe, gikulang sukad nagsirado ang mina niini sa 2000, bisan tuod ang New Mexico Clay nagtaho niadtong Nobyembre 2025 nga ang Laguna nagsuplay ug “Gerstley Borate Original”. Magkalahi ang mga tinubdan bahin sa **Gillespie Borate** isip pulli. Gibaligya kini sa tiggama isip pound-for-pound. Giingon sa Berkeley Potters Studio nga “dili kini direktang pulli”, ug nakit-an sa Digitalfire nga giusab niini ang kolor sa usa ka glaze. Ang luwas nga paagi mao ang pagtandi sa duha pinaagi sa ilang oxides, unya sulayi.
+**Gerstley Borate**, usa ka natural nga boron mineral sa daghang karaang resipe, gikulang sukad nagsirado ang mina niini sa 2000, bisan tuod ang New Mexico Clay nagtaho niadtong Nobyembre 2025 nga ang Laguna nagsuplay ug “Gerstley Borate Original”. Magkalahi ang mga tinubdan bahin sa **Gillespie Borate** isip puli. Gibaligya kini sa tiggama isip pound-for-pound. Giingon sa Berkeley Potters Studio nga “dili kini direktang puli”, ug nakit-an sa Digitalfire nga giusab niini ang kolor sa usa ka glaze. Ang luwas nga paagi mao ang pagtandi sa duha pinaagi sa ilang oxides, unya sulayi.
 
-Magkalahi usab ang mga ngalan sa rehiyon. Sa North America, ang **flint**, kuwarts ug silica nagpasabot sa parehas nga ginaguol nga silica, ug giingon sa Digitalfire nga lagmit dili ka makakita ug tinuod nga flint powder gikan sa mga supplier. Sa UK, ang flint kaugalingon nga produkto: ang Valentine's kay calcined (gipainit) nga silica. Parehas nga halos putli nga silica ang duha, busa gilauman namo nga managsama sila, apan susiha ang analysis. Para sa kaolin, giingon sa Glazy nga ang one-for-one nga pulli, sama sa EPK ngadto sa china clay, “kasagaran maayo ra, labi na kung ang gidaghanon kay \<10%”.
+Magkalahi usab ang mga ngalan sa rehiyon. Sa North America, ang **flint**, kuwarts ug silica nagpasabot sa parehas nga ginaling nga silica, ug giingon sa Digitalfire nga lagmit dili ka makakita ug tinuod nga flint powder gikan sa mga supplier. Sa UK, ang flint kaugalingon nga produkto: ang Valentine's kay calcined (gipainit) nga silica. Parehas nga halos putli nga silica ang duha, busa gilauman namo nga managsama sila, apan susiha ang analysis. Para sa kaolin, giingon sa Glazy nga ang one-for-one nga puli, sama sa EPK ngadto sa china clay, “kasagaran maayo ra, labi na kung ang gidaghanon kay \<10%”.
 
 Daghang resipe naghisgot ug materyales nga gibaligya sa usa ka nasod ug dili sa lain. Ang lamesa sa ubos nagkuha sa matag materyales sa Glazecalc library nga dili gibaligya diin ka mopalit, ug nagpangita sa labing duol nga parehas nga klase nga gibaligya, base sa ilang analysis. Ang figure mao ang kalainan sa duha: ang gramo nga magkalahi ang ilang napaputok nga oxides, kada 100 g nga materyales, gidugang sa tanang oxide. Sulod sa mga 15 g, kasagaran mapulihan ang usa sa usa sa unang sulay. Ang mga ngalan nagdala sa mga kodigo sa mga tiggama ug shop, busa mahimo nimo silang hangyoon pinaagi sa ngalan.
 
 ::local-equivalents
 
 > [!NOTE]
-> Ang Glazecalc nagtandi sa mga materyales pinaagi sa ilang gidala ngadto sa napaputok nga glaze, dili pinaagi sa ngalan. Ang [resipe](/recipe) nga adunay materyales nga wala na gihimo nagpakita kung unsa ang gigamit karon. **Suggest amounts and compare** nagkalkula pag-usab sa mga gidaghanon alang sa pulli, ug **Match with what I have** naghimo pag-usab sa resipe gikan sa mga materyales nga anaa sa imong **materials on hand**. Ang duha nagtandi lamang sa napaputok nga oxides, busa sulayi una ang gamay nga batch.
+> Ang Glazecalc nagtandi sa mga materyales pinaagi sa ilang gidala ngadto sa napaputok nga glaze, dili pinaagi sa ngalan. Ang [resipe](/recipe) nga adunay materyales nga wala na gihimo nagpakita kung unsa ang gigamit karon. **Suggest amounts and compare** nagkalkula pag-usab sa mga gidaghanon alang sa puli, ug **Match with what I have** naghimo pag-usab sa resipe gikan sa mga materyales nga anaa sa imong **materials on hand**. Ang duha nagtandi lamang sa napaputok nga oxides, busa sulayi una ang gamay nga batch.
 
 ## Pagtipig sa mga materyales ug glaze {#storing}
 
@@ -83,9 +83,9 @@ Tipigi ang mga pulbos nga uga, sa mga lalagyan nga may tabon nga magpabilin nga 
 
 ### Mga glaze nga gihimo na
 
-Ang glaze sa timba kanunay nagbag-o. Ang medyo matunaw nga materyales (nepheline syenite, lithium carbonate, Gerstley Borate, colemanite, strontium carbonate, ug frits sa kinatibuk-an) nagbag-o sa paglihok niini sa paglabay sa panahon ug mahimong makatubo ug gagmay nga kristal, mas dugang kung init ang kuwarto. Ang Gerstley Borate nagpahigot sa slurry, “bisan sa gamay nga porsiyento”. Ang kayumanggi nga tubig sa ibabaw sa nahulog nga glaze mao ang natunaw nga iron: ibubo kini ug ilisan sa limpyo nga tubig. Pagkaplagan usab:
+Ang glaze sa timba kanunay nagbag-o. Ang medyo matunaw nga materyales (nepheline syenite, lithium carbonate, Gerstley Borate, colemanite, strontium carbonate, ug frits sa kinatibuk-an) nagbag-o sa paglihok niini sa paglabay sa panahon ug mahimong makatubo ug gagmay nga kristal, mas dugang kung init ang kuwarto. Ang Gerstley Borate nagpahigot sa slurry, “bisan sa gamay nga porsiyento”. Ang kayumanggi nga tubig sa ibabaw sa nahulog nga glaze mao ang natunaw nga iron: ibubo kini ug ilisan sa limpyo nga tubig. Paabota usab:
 
-- **Hard-panning**: ang glaze nga gihimo nga baga kaayo aron dili na kinahanglan ug additive kasagaran mosaka ngadto sa gahi nga layer. Ang pagpaniple ug gelling niini makatabang (tan-awa ang Specific gravity).
+- **Hard-panning**: ang glaze nga gihimo nga baga kaayo aron dili na kinahanglan ug additive kasagaran motibugol ngadto sa gahi nga layer. Ang pagpanipis ug gelling niini makatabang (tan-awa ang Specific gravity).
 - **Baho**, gikan sa mga mikrobyo nga nagkaon sa mga gum sama sa CMC. Ang baho nga glaze mahimo gihapon gamiton kung maayo kini ipahid.
 - **Pagyelo**: ilayo ang timba niini. Tunaw-a ang nayelo nga timba sa temperatura sa kuwarto, ug susiha kung adunay bitak.
 
@@ -99,7 +99,7 @@ Ilabel ang matag timba gamit ang marker nga dili tinubigan. Si Zakin, nga nagsul
 
 ### Mga porsiyento ug batch
 
-Ang resipe naghatag sa matag materyales ingon porsiyento sa uga nga gibug-aton. Ang panguna nga materyales kasagaran magdugtong ngadto sa 100, nga ang colorants kasagaran idugang sa ibabaw. Aron mahimong **batch**, ang gidaghanon nga imong i-mix sa usa ka higayon, i-multiply ang matag numero sa batch size nga gibahin sa 100. Alang sa 5000 g, ang UT Austin mag-multiply ug 50, mao nga ang materyales nga 4% mahimong 200 g.
+Ang resipe naghatag sa matag materyales ingon porsiyento sa uga nga gibug-aton. Ang panguna nga materyales kasagaran mototal ug 100, nga ang colorants kasagaran idugang sa ibabaw. Aron mahimong **batch**, ang gidaghanon nga imong i-mix sa usa ka higayon, i-multiply ang matag numero sa batch size nga gibahin sa 100. Alang sa 5000 g, ang UT Austin mag-multiply ug 50, mao nga ang materyales nga 4% mahimong 200 g.
 
 > [!NOTE]
 > Sa [panid sa resipe](/recipe), ang **Scale to a batch** naghimo sa pag-multiply: ibutang ang 500 g, pananglitan, ug ang matag gidaghanon mahimong gramo nga timbangon, o libra ug onsa kung imong pilion sa ilawom sa mga setting. Ang **I-print** makahatag ra ug batch list, nga adunay running total para sa pagtimbang ngadto sa usa ka timba ug kahon nga tik-an sa tapad sa matag materyales.
@@ -125,7 +125,7 @@ Gibutang ni Derek Au ang timbang sa usa ka bowl sa bulag nga tingpundok, aron an
 
 Magkalahi ang mga tinubdan. Si Derek Au nagsugod nga baga, sa 50 mL nga tubig kada 100 g nga pulbos, ug nagdugang pa sa ulahi. Ang Potterycrafts naghatag ug 65 mL kada 100 g para sa usa ka powder glaze. Ang UT Austin naggamit ug parehas nga gibug-aton sa tubig ug pulbos, ug sa dihang gibutang sa Digitalfire ang 20 kg nga pulbos ngadto sa 20 kg nga tubig, nasukod niini ang specific gravity nga 1.46.
 
-Dali ang pagdugang ug tubig, ug hinay kaayo kini kuhaon, busa sugdi nga ubos. Among banabana: sugdi sa **mga 70 hangtod 80 mL kada 100 g** (700 hangtod 800 mL kada kilogram, o mga 11 hangtod 12 US fl oz kada libra). Slake, halo ug salaan sa maong kalunhaw, unya idugang ang tubig gamay kada higayon hangtod nga husto ang specific gravity. Ang 1 mL nga tubig mabug-at ug 1 g, mao nga mahimo kining timbangon. Kung sobra ang nadugang, ipahulay ang glaze aron molunoy, unya tangtanga ang limpyo nga tubig sa ibabaw gamit ang espongha o ibubo kini.
+Dali ang pagdugang ug tubig, ug hinay kaayo kini kuhaon, busa sugdi nga ubos. Among banabana: sugdi sa **mga 70 hangtod 80 mL kada 100 g** (700 hangtod 800 mL kada kilogram, o mga 11 hangtod 12 US fl oz kada libra). Slake, halo ug salaan sa maong kabaga, unya idugang ang tubig gamay kada higayon hangtod nga husto ang specific gravity. Ang 1 mL nga tubig mabug-at ug 1 g, mao nga mahimo kining timbangon. Kung sobra ang nadugang, ipahulay ang glaze aron molunoy, unya tangtanga ang limpyo nga tubig sa ibabaw gamit ang espongha o ibubo kini.
 
 ### Mga gamit ug tubig
 
@@ -146,7 +146,7 @@ Magkalainlain usab ang tubig, ug giingon sa Digitalfire nga giusab niini ang pag
 7. Tabonan kini ug ipahulay magdamag, unya haloi usab ug susiha ang ilawom alang sa gahi nga layer.
 8. Sukda ang specific gravity, ug idugang ang tubig gamay kada higayon aron maabot ang imong target. Aron mahibaloan ang kaugalingong dry SG sa imong glaze, timbangi usab ang nahuman nga slurry (tan-awa sa ubos).
 9. Ilabel ang timba, ug isulat kung unsa ang imong gihimo.
-10. Hinloi nga basa: i-mop ang salog ug pun-asa ang tanang nawong, lakip ang gawas sa mga lalagyan sa materyales.
+10. Hinloi nga basa: i-mop ang salog ug pahiri ang tanang nawong, lakip ang gawas sa mga lalagyan sa materyales.
 
 ### Pagsala
 
@@ -165,7 +165,7 @@ Label: Mesh sa salaan
 
 ## Specific gravity {#specific-gravity}
 
-**Specific gravity** (SG) nagsulti kanimo kung pila ang pulbos sa imong slurry. Kini ang gibug-aton sa usa ka gidaghanon sa glaze nga gibahin sa gibug-aton sa parehas nga gidaghanon sa tubig. Ang tubig 1.00, ug ang glaze nga {{SG 1.45}} mabug-at ug 145 g kada 100 mL. Ang paghalo ngadto sa nasukod nga SG mao ang paagi aron makuha ang parehas nga kalunhaw, ug parehas nga coat, kada higayon. Wala kini unit, mao nga parehas kini sa gramo o onsa.
+**Specific gravity** (SG) nagsulti kanimo kung pila ang pulbos sa imong slurry. Kini ang gibug-aton sa usa ka gidaghanon sa glaze nga gibahin sa gibug-aton sa parehas nga gidaghanon sa tubig. Ang tubig 1.00, ug ang glaze nga {{SG 1.45}} mabug-at ug 145 g kada 100 mL. Ang paghalo ngadto sa nasukod nga SG mao ang paagi aron makuha ang parehas nga kabaga, ug parehas nga coat, kada higayon. Wala kini unit, mao nga parehas kini sa gramo o onsa.
 
 ### Sukda pinaagi sa pagtimbang sa 100 mL
 
@@ -178,15 +178,15 @@ Gimarkahan usab sa Digitalfire ang usa ka tasa sa lebel sa 500 g nga tubig, gipu
 
 ### Unsa ang tumong
 
-Magkalahi ang mga tinubdan, labi na sa brushing ug spraying, diin ang UK nga supplier nga Potclays naghatag ug mas taas nga mga figure (ang ilang kaugalingon “alang lamang sa giya”). Tratara ang matag numero isip sinugdanan. Ang core nga tambag sa Digitalfire mao ang pagpangita sa SG ug gelling nga molihok alang sa matag glaze, unya ilapos kini ug isulat.
+Magkalahi ang mga tinubdan, labi na sa brushing ug spraying, diin ang UK nga supplier nga Potclays naghatag ug mas taas nga mga figure (ang ilang kaugalingon “alang lamang sa giya”). Tratara ang matag numero isip sinugdanan. Ang core nga tambag sa Digitalfire mao ang pagpangita sa SG ug gelling nga molihok alang sa matag glaze, unya sublia kini ug isulat.
 
 Table: Mga target sa specific gravity, diin magkalahi ang mga tinubdan
 Label: Mga target sa specific gravity
 
 | Gamit    | Digitalfire ug Glazy                                                                                                                                                                  | Potclays (UK)                               | Luwas nga sinugdanan                                               |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------ |
-| Dipping  | {{SG 1.40}} (para sa 5 ka segundong dip) hangtod {{SG 1.50}} (para sa 1 ka segundong dip); ang mga glaze nga gihimo sa balay ug gelled mas maayo sa {{SG 1.43–1.45}}                  | Clear {{SG 1.46–1.48}}; colored {{SG 1.61}} | {{SG 1.45}}; paninipis hangtod {{SG 1.43}} ug i-gel kung mohagbong |
-| Brushing | {{SG 1.25}} (nipis nga clear) hangtod {{SG 1.55}} (madilim nga detalye)                                                                                                               | {{SG 1.71–1.81}}                            | Sunda ang produkto; gamita ang CMC gum o brushing medium           |
+| Dipping  | {{SG 1.40}} (para sa 5 ka segundong dip) hangtod {{SG 1.50}} (para sa 1 ka segundong dip); ang mga glaze nga gihimo sa balay ug gelled mas maayo sa {{SG 1.43–1.45}}                  | Clear {{SG 1.46–1.48}}; colored {{SG 1.61}} | {{SG 1.45}}; paninipis hangtod {{SG 1.43}} ug i-gel kung motulo    |
+| Brushing | {{SG 1.25}} (nipis nga clear) hangtod {{SG 1.55}} (baga nga de-kolor nga detalye)                                                                                                     | {{SG 1.71–1.81}}                            | Sunda ang produkto; gamita ang CMC gum o brushing medium           |
 | Spraying | Walay figure; si Hopper, nga nagsulat alang sa Ceramic Arts Network, nagsulti nga mas nipis pa, uban ang deflocculant (usa ka additive nga naghimo sa slurry nga mas dali modagayday) | {{SG 1.71}}                                 | Walay kasaligan nga numero; i-spray lamang sa spray booth          |
 
 Aron masusi ang dipping glaze pinaagi sa mata, ang AMACO nagdip sulod sa 5 ka segundos ug nagtan-aw sa coat nga mga kasagaran ka baga sa US dime. Gipaputok sa Digitalfire ang mga tile nga gidip sulod sa 5 ka segundos aron masusi.
@@ -211,7 +211,7 @@ Ang 2.6 sa ibabaw usa ka tagna. Ang kaugalingong figure sa imong glaze, ang dens
 
 1. Isulat ang gibug-aton sa uga nga pulbos sa batch: ang total sa resipe.
 2. Timbangi ang walay sulod nga timba sa dili pa magsugod, o markahan ang gibug-aton niini sa ibabaw.
-3. Haloi, salaan ug dad-a ang glaze ngadto sa SG sama sa naandan. Pilita ang tanan pinaagi sa salaan ug banlawi kini ngadto sa timba, aron walay pulbos nga mabilin.
+3. Haloi, salaan ug dad-a ang glaze ngadto sa SG sama sa naandan. Iduso ang tanan pinaagi sa salaan ug banlawi kini ngadto sa timba, aron walay pulbos nga mabilin.
 4. Timbangi ang puno nga timba ug kuhaa ang gibug-aton sa timba. Mao kana ang gibug-aton sa slurry.
 5. Sukda ang SG.
 
@@ -224,11 +224,11 @@ Unya:
 
 Pananglitan: 1000 g nga pulbos mahimong 1980 g nga slurry sa {{SG 1.45}}. Ang tubig 980 g, ang slurry 1980 ÷ 1.45 = mga 1366 mL, ang pulbos mokuha ug 1366 − 980 = 386 mL, ug ang dry SG 1000 ÷ 386 = mga 2.59.
 
-Timbangi ang tibuok slurry sa katapusan, dili ang tubig samtang ibubo, aron ang tubig nga mauga o mabuwal dili maihap. Gamay nga sayop motubo dinhi: ang SG nga layo ug 0.01 mo-usab sa tubag ug mga 2 hangtod 4%, mas dako pa alang sa mas nipis nga glaze. Gamita ang batch nga 1 kg o labaw pa, usa ka tukma nga timbangan, ug ang 500 g nga tasa nga paagi sa taas alang sa SG. Kasagaran sa mga komon nga materyales tali sa mga 2.5 ug 2.9, mao nga ang figure nga layo kaayo niana, sa glaze nga walay daghang zircon o lead, lagmit nagpasabot ug sayop sa pagsukod. Isulat ang figure sa resipe.
+Timbangi ang tibuok slurry sa katapusan, dili ang tubig samtang ibubo, aron ang tubig nga mauga o maawas dili maihap. Gamay nga sayop motubo dinhi: ang SG nga layo ug 0.01 mo-usab sa tubag ug mga 2 hangtod 4%, mas dako pa alang sa mas nipis nga glaze. Gamita ang batch nga 1 kg o labaw pa, usa ka tukma nga timbangan, ug ang 500 g nga tasa nga paagi sa taas alang sa SG. Kasagaran sa mga komon nga materyales tali sa mga 2.5 ug 2.9, mao nga ang figure nga layo kaayo niana, sa glaze nga walay daghang zircon o lead, lagmit nagpasabot ug sayop sa pagsukod. Isulat ang figure sa resipe.
 
 ### Epsom salts, CMC gum ug bentonite
 
-Ang **Epsom salts** nagpahimo sa glaze nga medyo mo-gel kung magtindog kini, ug molihok usab kung hagbongan. Gitawag kini nga **flocculating** nga glaze, ug ang glaze nga ingon niini **thixotropic**: mas parehas kini ipahid, dili kaayo modagayday, ug dili kaayo mohulog. Gisugyot sa Digitalfire ang pagsugod sa mga 2 g kada galon kung husto na ang SG (mga 0.5 g kada litro, among pag-convert) ug pag-tune sa gidaghanon matag higayon nga maghalo, tungod kay walay resipe nga angay magtakda sa dosis. Among gisugyot nga tunawon kini una sa gamay nga init nga tubig. Sa usa ka pananglitan sa Digitalfire, ang glaze sa {{SG 1.45}} modagayday, mao nga gipaubos kini sa tubig ngadto sa {{SG 1.43}}, ug ang Epsom salts mi-gel niini balik ngadto sa malumo, ug mi-apply kini nga parehas. Usa ka dali nga pagsusi: haloi, hunonga ug tan-awa. Ang gelled nga glaze mo-uswag sulod sa mga 2 o 3 segundos, unya mohunong ug mobalik gamay.
+Ang **Epsom salts** nagpahimo sa glaze nga medyo mo-gel kung magtindog kini, ug molihok usab kung haloon. Gitawag kini nga **flocculating** nga glaze, ug ang glaze nga ingon niini **thixotropic**: mas parehas kini ipahid, dili kaayo modagayday, ug dili kaayo mohulog. Gisugyot sa Digitalfire ang pagsugod sa mga 2 g kada galon kung husto na ang SG (mga 0.5 g kada litro, among pag-convert) ug pag-tune sa gidaghanon matag higayon nga maghalo, tungod kay walay resipe nga angay magtakda sa dosis. Among gisugyot nga tunawon kini una sa gamay nga init nga tubig. Sa usa ka pananglitan sa Digitalfire, ang glaze sa {{SG 1.45}} modagayday, mao nga gipaubos kini sa tubig ngadto sa {{SG 1.43}}, ug ang Epsom salts mi-gel niini balik ngadto sa malumo, ug mi-apply kini nga parehas. Usa ka dali nga pagsusi: haloi, hunonga ug tan-awa. Ang gelled nga glaze mo-uswag sulod sa mga 2 o 3 segundos, unya mohunong ug mobalik gamay.
 
 **CMC gum** (carboxymethyl cellulose) nagpahimo sa slurry nga mas dikit ug mas hinay mouga, ug nagbilin ug mas gahi nga coat nga mo-kapit sa palayok. Labing importante kini sa brushing nga glaze ug sa glaze nga taas ug frit. Ang example sa Digitalfire nagsagol ug 3.75 g ngadto sa 1000 g nga slurry, ug kinahanglan kini isulod pinaagi sa blender. Ang glaze nga adunay CMC dili mo-gel uban sa Epsom salts, ug tungod kay ang mga mikrobyo nagkaon sa gum, mahimong mausab kini sa timba ug magsugod nga mobaho.
 
@@ -254,14 +254,14 @@ Among gisugyot ang mga tile nga magtindog, tungod kay ang patag nga tile nagtago
 
 ### Line blends
 
-Ang **line blend** usa ka laray sa mga sulay nga hinay-hinay nga moingon gikan sa usa ka mix ngadto sa lain: gikan sa usa ka glaze ngadto sa ikaduha, o gikan sa usa ka base glaze ngadto sa samang glaze nga adunay dugang nga colorant. Si Derek Au, pananglitan, nagdugang ug iron oxide pinaagi sa usa ka clear base sa 1% nga mga increment. Usa ka volumetric nga paagi nga may kalabotan kang Ian Currie makatipig ug oras, tungod kay ang duha ra nga ends ang imong ihalo:
+Ang **line blend** usa ka laray sa mga sulay nga hinay-hinay nga molakaw gikan sa usa ka mix ngadto sa lain: gikan sa usa ka glaze ngadto sa ikaduha, o gikan sa usa ka base glaze ngadto sa samang glaze nga adunay dugang nga colorant. Si Derek Au, pananglitan, nagdugang ug iron oxide pinaagi sa usa ka clear base sa 1% nga mga increment. Usa ka volumetric nga paagi nga may kalabotan kang Ian Currie makatipig ug oras, tungod kay ang duha ra nga ends ang imong ihalo:
 
-1. Halhaloa ang duha ka end glaze, A ug B, isip mga batch nga parehas ug gidak-on, ug salaa ang duha.
+1. Haloi ang duha ka end glaze, A ug B, isip mga batch nga parehas ug gidak-on, ug salaa ang duha.
 2. Idugang ug tubig ngadto sa mas gamay ug volume hangtod nga parehas ang tanan nga basa nga volume.
 3. Haloi ang duha, unya kuhaa ang matag mix gamit ang syringe ngadto sa linya nga numerohan nga tasa.
 4. Haloi ang matag tasa ug i-dip ang usa ka tile.
 
-Sa among gihubad nga pananglitan, ang A mao ang 100 g nga clear base, ug ang B mao ang parehas nga adunay 4 g nga red iron oxide nga gidugang (4% nga dugang). Ang matag milliliter sa B nagdala ug parehas nga bahin sa base sama sa milliliter sa A, plus ang iron niini, mao nga ang mga tasa moingon gikan sa walay iron ngadto sa 4% sa 1% nga lakang. Ang matag end nagatag ug 100 mL ngadto sa blend, nga ang 100 g nga batch mosaklaw sumala sa among banabana.
+Sa among gihubad nga pananglitan, ang A mao ang 100 g nga clear base, ug ang B mao ang parehas nga adunay 4 g nga red iron oxide nga gidugang (4% nga dugang). Ang matag milliliter sa B nagdala ug parehas nga bahin sa base sama sa milliliter sa A, plus ang iron niini, mao nga ang mga tasa molakaw gikan sa walay iron ngadto sa 4% sa 1% nga lakang. Ang matag end naghatag ug 100 mL ngadto sa blend, nga ang 100 g nga batch mosaklaw sumala sa among banabana.
 
 Table: Usa ka lima ka lakang nga iron line blend, 40 mL kada tasa (among gihubad nga pananglitan)
 Label: Pananglitan sa line blend
@@ -281,14 +281,14 @@ Ang pamaagi nagkinahanglan ug maampingong aritmetika, maayo nga nahaloan nga end
 
 ## Pagtipig sa mga rekord {#records}
 
-Gibutang ni Willers ang tumong nga maayo: “igo nga impormasyon aron makasubli, o malikayan, ang mga resulta nga imong nadiskobrehan”. Isulat ang imong plano nga itest sa dili pa magsugod, ug ang mga resulta kung ibuksan na ang kiln. Gidugang sa Potclays ang aplikasyon, kalunhaw, clay body ug ang bug-os nga pagpaputok, lakip ang ramps, holds ug pagpabugnaw. Ang **ramp** mao ang rate sa pagpainit o pagpabugnaw, pananglitan {{60 °C; 108 °F}} kada oras, ug ang **hold** nagpabilin sa kiln sa usa ka temperatura sulod sa gitakdang oras. Isulat ang mga lot number, ang tubig nga imong gigamit ug bisan unsang pulli: ang pulli sa feldspar sa Clay Art Center nagpasabot nga giayo ang mga katunga sa iyang glaze.
+Gibutang ni Willers ang tumong nga maayo: “igo nga impormasyon aron makasubli, o malikayan, ang mga resulta nga imong nadiskobrehan”. Isulat ang imong plano nga itest sa dili pa magsugod, ug ang mga resulta kung ibuksan na ang kiln. Gidugang sa Potclays ang aplikasyon, kabaga, clay body ug ang bug-os nga pagpaputok, lakip ang ramps, holds ug pagpabugnaw. Ang **ramp** mao ang rate sa pagpainit o pagpabugnaw, pananglitan {{60 °C; 108 °F}} kada oras, ug ang **hold** nagpabilin sa kiln sa usa ka temperatura sulod sa gitakdang oras. Isulat ang mga lot number, ang tubig nga imong gigamit ug bisan unsang puli: ang puli sa feldspar sa Clay Art Center nagpasabot nga giayo ang mga katunga sa iyang glaze.
 
 Table: Unsa ang isulat matag batch sa glaze (among template)
 Label: Template sa rekord
 
 | Bahin      | Unsa ang isulat                                                                                                                                                                                                                                                                          |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Resipe     | Ang resipe ug ang bersyon niini; mga brand sa materyales ug mga lot number; bisan unsang pulli                                                                                                                                                                                           |
+| Resipe     | Ang resipe ug ang bersyon niini; mga brand sa materyales ug mga lot number; bisan unsang puli                                                                                                                                                                                            |
 | Pagsagol   | Petsa; gidak-on sa batch; tubig nga gidugang, ug ang tipo niini (gripo, reverse osmosis o distilled); SG human paghalo ug katapusang SG; ang gibug-aton sa nahuman nga slurry, para sa dry SG niini; Epsom salts, CMC ug bentonite nga gidugang; mesh sa salaan ug gidaghanon sa pagpasa |
 | Pag-apply  | Clay body; bisque cone; dipping, brushing o pouring; dip time o gidaghanon sa coats; dry thickness                                                                                                                                                                                       |
 | Pagpaputok | Kiln ug posisyon sa estante; ang firing schedule, lakip ang ramps, holds ug pagpabugnaw; atmosphere (oxidation o reduction); unsa ang gipakita sa witness cone, dili lamang unsa ang gitakda sa kiln                                                                                     |

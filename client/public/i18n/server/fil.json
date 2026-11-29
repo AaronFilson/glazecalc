@@ -34,7 +34,7 @@
   "second-step-expired": "Masyadong matagal ang pag-sign in. Mangyaring ilagay muli ang password.",
   "second-step-tries": "Masyadong maraming maling code. Mangyaring ilagay muli ang password.",
   "second-step-busy": "Sinusuri pa ang huli mong pagsubok. Mangyaring maghintay sandali at subukan ulit.",
-  "second-step-account-limit": "Masyadong maraming maling code mula sa authenticator app ang nailagay para sa account na ito, kaya tinatanggihan ang mga code nang hanggang {wait, select, hour {isang oras} day {isang araw} other {isang linggo}}. Gumagana pa rin ang passkey o recovery code. Kung hindi ito ang naglagay, may nakakaalam ng password: i-reset ito sa pamamagitan ng email mula sa sign-in page, na magtatapos din nito.",
+  "second-step-account-limit": "Masyadong maraming maling code mula sa authenticator app ang nailagay para sa account na ito, kaya tinatanggihan ang mga code nang hanggang {wait, select, hour {isang oras} day {isang araw} other {isang linggo}}. Gumagana pa rin ang passkey o recovery code. Kung hindi ikaw ang naglagay, may nakakaalam ng password: i-reset ito sa pamamagitan ng email mula sa sign-in page, na magtatapos din nito.",
   "code-needed": "Mangyaring ilagay ang 6-digit na code mula sa authenticator app.",
   "code-wrong": "Hindi tama ang code na iyon. Mangyaring tingnan ang authenticator app at subukan ulit. Kung mali ang lahat ng code, maaaring mali ang oras ng telepono: itakda ito nang awtomatiko ang petsa at oras.",
   "recovery-code-wrong": "Hindi tama ang recovery code na iyon, o nagamit na ito.",

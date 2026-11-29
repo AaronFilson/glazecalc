@@ -91,11 +91,11 @@
     "confirmation": "Kumpirmahi ang bag-ong password",
     "change": "Usba ang password",
     "changeFailed": "Sayop: dili mausab ang password. Sulayi usab.",
-    "deleteHeading": "Delete my account",
+    "deleteHeading": "Papason ang akong account",
     "deleteText": "Mapapas niini ang account ug tanan nga gitipigan: mga resipe, materyales, additive, nota, log sa pagpaputok ug tambag. Dili kini mabawi.",
     "deletePassword": "Password, aron kumpirmahon",
     "deletePasswordMissing": "Isulod ang password aron kumpirmahon.",
-    "delete": "Delete my account",
+    "delete": "Papason ang akong account",
     "deleteFailed": "Sayop: dili mapapas ang account. Sulayi usab.",
     "unverifiedHeading": "Kumpirmahi ang email",
     "unverifiedText": "Gipadala ang link ngadto sa {email} sa pagbuhat sa kini nga account. Ablihi kini aron kumpirmahon nga kaniya ang address. Hangtod niadto, ang mail ipadala lang kung gihangyo, sama sa reset sa password.",
@@ -160,7 +160,7 @@
     "offPasskeysToo": "{count, plural, =1 {Adunay usab passkey: papason kini ubos sa Passkey, sa ibabaw, ingon man sa app.} one {Adunay usab passkey: papason kini ubos sa Passkey, sa ibabaw, ingon man sa app.} other {Adunay usab # passkey: papason sila ubos sa Passkey, sa ibabaw, ingon man sa app.}}",
     "addAppText": "Aron mag-set up og authenticator app, kumpirmahi una nga ang tiggamit kini.",
     "removeAppText": "Aron mapapas ang authenticator app, kumpirmahi nga ang tiggamit kini.",
-    "addPasskeyText": "Ngalanan ang passkey ug kumpirmahi nga ang tiggamit kini. Dayon mangayo ang browser nga himoon ang passkey.",
+    "addPasskeyText": "Nganlan ang passkey ug kumpirmahi nga ang tiggamit kini. Dayon mangayo ang browser nga himoon ang passkey.",
     "removePasskeyText": "Aron mapapas ang passkey nga “{name}”, kumpirmahi nga ang tiggamit kini.",
     "newCodesText": "Ang bag-ong code mopuli sa daan, nga mohunong sa paggana. Kumpirmahi nga ang tiggamit kini.",
     "lastFactor": "Kini ang katapusang ikaduhang lakang, busa mo-off ang two-step sign-in ug mohunong sa paggana ang recovery code.",
@@ -169,7 +169,7 @@
     "password": "Password",
     "factorLegend": "Ug ang ikaduhang lakang",
     "passkeyNext": "Mangayo ang browser og passkey kung magpadayon.",
-    "passkeyReadyText": "Salamat. Karon himoa ang passkey nga “{name}”: kung pindota ang buton, mangayo ang browser og fingerprint, nawong o screen lock, o ang phone. Kung dili kini molihok, sulayi pag-usab sulod sa {minutes} minuto nga dili na mo-kumpirma pag-usab.",
+    "passkeyReadyText": "Salamat. Karon himoa ang passkey nga “{name}”: kung pindoton ang buton, mangayo ang browser og fingerprint, nawong o screen lock, o ang phone. Kung dili kini molihok, sulayi pag-usab sulod sa {minutes} minuto nga dili na mo-kumpirma pag-usab.",
     "passkeyCreate": "Karon idugang ang passkey",
     "useApp": "Gamita ang authenticator app imbes",
     "usePasskey": "Gamita ang passkey imbes",
@@ -229,7 +229,7 @@
     "warnings": {
       "lineUnlinked": "{count, plural, one {# sangkap nagtawag sa materyales nga wala sa file. Gitipigan niini ang analysis niini, apan dili na konektado sa materyales.} other {# sangkap nagtawag sa mga materyales nga wala sa file. Gitipigan nila ang analysis, apan dili na konektado sa materyales.}}",
       "firingLinkDropped": "{count, plural, one {# link ngadto sa log sa pagpaputok nga wala sa file ang gilaktawan.} other {# link ngadto sa mga log sa pagpaputok nga wala sa file ang gilaktawan.}}",
-      "noteUnlinked": "{count, plural, one {# entry sa notebook may gihisgotan nga rekord nga wala sa file. Gitipigan kini isip pangkalahatang entry.} other {# entry sa notebook may gihisgotan nga mga rekord nga wala sa file. Gitipigan sila isip pangkalahatang entry.}}",
+      "noteUnlinked": "{count, plural, one {# entry sa notebook may gihisgotan nga rekord nga wala sa file. Gitipigan kini isip kinatibuk-ang entry.} other {# entry sa notebook may gihisgotan nga mga rekord nga wala sa file. Gitipigan sila isip kinatibuk-ang entry.}}",
       "keyDropped": "{count, plural, one {# presyo o materyales nga anaa na naglakip sa materyales nga wala sa file, ug gilaktawan.} other {# presyo o materyales nga anaa na naglakip sa mga materyales nga wala sa file, ug gilaktawan.}}"
     },
     "similarHeading": "Parehas nga ngalan, lahi nga sulod",
@@ -259,7 +259,7 @@
     "problemInvalid": "Dili balido ang {field}",
     "doneHeading": "Nahuman ang import",
     "doneRow": "{what}: {added} nadugang, {replaced} napulihan, {skipped} nilaktawan",
-    "undoText": "Mahimong ibalik ang kini nga import hangtod {date}. Ang pagbalik mopapas sa tanan nga gidugang niini, uban ang bisan unsang pagbag-o sa mga rekord sukad niadto, ug mobalik sa napulihan.",
+    "undoText": "Mahimong ibalik ang kini nga import hangtod {date}. Ang pagbalik mopapas sa tanan nga gidugang niini, uban ang bisan unsang pagbag-o sa mga rekord sukad niadto, ug ibalik ang napulihan.",
     "undo": "Ibalik kini nga import",
     "undone": "Nabalik na ang import.",
     "undoFailed": "Dili mabalik ang import. Sulayi usab.",
@@ -414,14 +414,14 @@
       "notConverted": "Ang gitipigan nga presyo wala ma-convert: mao gihapon kini nga mga numero nga gihatag."
     },
     "theme": {
-      "legend": "Suga o ngitngit",
+      "legend": "Hayag o ngitngit",
       "system": {
         "label": "Sumala sa setting sa device",
-        "saved": "Natipigan: suga o ngitngit sumala sa setting sa matag device."
+        "saved": "Natipigan: hayag o ngitngit sumala sa setting sa matag device."
       },
       "light": {
-        "label": "Suga",
-        "saved": "Natipigan: kanunay suga."
+        "label": "Hayag",
+        "saved": "Natipigan: kanunay hayag."
       },
       "dark": {
         "label": "Ngitngit",
@@ -432,7 +432,7 @@
     "palette": {
       "legend": "Mga kolor",
       "saved": "Natipigan: {palette} nga buton ug link.",
-      "help": "Para sa mga buton, link ug tab, ngalan sumala sa glaze. Matag usa dali basahon sa suga ug sa ngitngit."
+      "help": "Para sa mga buton, link ug tab, ngalan sumala sa glaze. Matag usa dali basahon sa hayag ug sa ngitngit."
     },
     "weightUnit": {
       "legend": "Gibug-aton sa batch",
@@ -468,33 +468,33 @@
         "label": "On: ang materyales nga adunay lead mahimong idugang ug isugyot",
         "saved": "Natipigan: ang materyales nga adunay lead mahimong idugang ug isugyot."
       },
-      "help": "Makahilo ang lead kung ginaginhawa o nilunok, ug nagtigom kini sa lawas, ug ang glaze nga adunay lead mahimong mag-release niini ngadto sa pagkaon ug imnan; walay kalkulasyon nga makasulti kung mahitabo kana sa gipaputok nga piyesa. Kung Off, ang mga resipe nga naa na'y lead mo-abli gihapon sama sa dati.",
-      "warning": "Gamita ang lead ingon frit lang, dili gayud ingon hilaw nga pula, puti o dalag nga lead o litharge. Sagola kini nga basa, dili gayud ispreyhon, magsuot og respirator ug limpyoha nga basa. Ilayo ang ware nga may lead glaze sa pagkaon ug imnan, gawas kung nakapasar na ang laboratory leach test sa gipaputok nga piyesa.",
-      "turnOn": "Turn lead on",
-      "keepOff": "Keep it off"
+      "help": "Makahilo ang lead kung ginaginhawa o nilunok, ug nagtigom kini sa lawas, ug ang glaze nga adunay lead mahimong mag-release niini ngadto sa pagkaon ug ilimnon; walay kalkulasyon nga makasulti kung mahitabo kana sa gipaputok nga piyesa. Kung Off, ang mga resipe nga naa na'y lead mo-abli gihapon sama sa dati.",
+      "warning": "Gamita ang lead ingon frit lang, dili gayud ingon hilaw nga pula, puti o dalag nga lead o litharge. Sagola kini nga basa, dili gayud ispreyhon, magsuot og respirator ug limpyoha nga basa. Ilayo ang ware nga may lead glaze sa pagkaon ug ilimnon, gawas kung nakapasar na ang laboratory leach test sa gipaputok nga piyesa.",
+      "turnOn": "I-on ang lead",
+      "keepOff": "Ibilin nga naka-off"
     },
     "englishTerms": {
-      "legend": "English terms",
+      "legend": "Mga terminong Iningles",
       "off": {
         "label": "Off",
-        "saved": "Natipigan: walay English terms."
+        "saved": "Natipigan: walay mga terminong Iningles."
       },
       "on": {
-        "label": "Show the English after key terms",
-        "saved": "Natipigan: ang English gipakita human sa key terms."
+        "label": "Ipakita ang Iningles human sa key terms",
+        "saved": "Natipigan: ang Iningles gipakita human sa key terms."
       },
-      "help": "Para sa pagbasa sa English nga tinubdan, sama sa Digitalfire, sa tupad niini: ang key terms makakuha og English sulod sa bracket."
+      "help": "Para sa pagbasa sa Iningles nga tinubdan, sama sa Digitalfire, sa tupad niini: ang key terms makakuha og Iningles sulod sa bracket."
     },
     "notice": {
-      "legend": "Translation notice",
+      "legend": "Pahibalo sa hubad",
       "shown": {
-        "label": "Shown",
-        "saved": "Natipigan: gipakita ang notice."
+        "label": "Gipakita",
+        "saved": "Natipigan: gipakita ang pahibalo."
       },
       "hidden": {
-        "label": "Hidden",
-        "saved": "Natipigan: gitago ang notice. Usa ka linya niini magpabilin sa safety guides.",
-        "savedPlain": "Natipigan: gitago ang notice. Usa ka linya niini magpabilin sa ibabaw sa matag panid."
+        "label": "Gitago",
+        "saved": "Natipigan: gitago ang pahibalo. Usa ka linya niini magpabilin sa safety guides.",
+        "savedPlain": "Natipigan: gitago ang pahibalo. Usa ka linya niini magpabilin sa ibabaw sa matag panid."
       },
       "help": "Ang nota sa ibabaw sa matag panid nga nag-ingon nga gihubad kini sa AI, uban ang paagi sa pagsugyot og pagtul-id."
     }
@@ -605,16 +605,16 @@
     "selfDescribedNote": "Nagpalista kini sa kaugalingon, busa kini nga ngalan mao lamang ang giingon niini bahin sa kaugalingon. Wala kini masusi sa Glazecalc.",
     "account": "Naka-sign in isip {email}",
     "appAddress": "Ang address sa app",
-    "checked": "(sinuri sa Glazecalc)",
+    "checked": "(gisusi sa Glazecalc)",
     "answerTo": "Asa moadto ang tubag",
     "ownComputer": "Kaugalingong computer",
     "appOnDevice": "Usa ka app sa device nga nagbukas sa {scheme} nga link",
     "loopbackWarning": "Kini nga app makadawat sa tubag sa kaugalingong computer. Tugoti lamang kung kini gisugdan sa tiggamit mismo, niini nga computer, karon lang.",
     "loopbackWriteWarning": "Nangayo usab kini nga usbon ang mga rekord: bisan unsang programa sa kini nga computer nga makakuha sa tubag mahimong makausab niini.",
     "appSchemeWarning": "Ang tubag moadto sa bisan unsang app sa device nga nagbukas sa {scheme} nga link. Ang nahabilin nga address wala masusi, busa mahimong sama lang sa bisan unsang website. Tugoti lamang kung gisugdan kini gikan sa app nga salig, karon lang.",
-    "elsewhereWarning": "Ang address sa app mao ang {app}, apan ang tubag moadto sa {answer}. Tugoti lamang kung nahandum na kana.",
+    "elsewhereWarning": "Ang address sa app mao ang {app}, apan ang tubag moadto sa {answer}. Tugoti lamang kung gilauman kana.",
     "canHeading": "Unsa ang mahimo niini",
-    "canRead": "Basahon ang mga resipe, notebook, materyales, materials on hand ug mga setting.",
+    "canRead": "Basahon ang mga resipe, notebook, materyales, materyales nga anaa na ug mga setting.",
     "readOnly": "Dili kini makausab bisan unsa.",
     "alsoWrite": "Tugoti usab nga usbon ang akong mga rekord",
     "writeWarning": "Mahimo kini magpahimo, mausab ug mabalhin sa Trash ang mga rekord. Ang matag pagbag-o nagtipig og bersyon sa rekord sama sa kaniadto, aron mapawala kini. Mapawala kini sa bisan unsang higayon sa Mga konektadong app.",

@@ -34,12 +34,12 @@ Label: Ang unom ka sesyon
 ## Sesyon 1: Mga materyales ug triaxial nga tile {#materials}
 
 > [!WARNING]
-> Timbangi ang uga nga materyales nga hinay, limpyohi nga basa, ug isul-ob ang respirator nga husto ang pagkapahiyom samtang uga pa ang mga pulbos. Basaha una ang [Ang panguna nga peligro: abog](/guides/safe-mixing#the-main-hazard) ug [Respirators](/guides/safe-mixing#respirators).
+> Timbangi ang uga nga materyales nga hinay, limpyohi nga basa, ug isul-ob ang respirator nga husto ang pagka-fit samtang uga pa ang mga pulbos. Basaha una ang [Ang panguna nga peligro: abog](/guides/safe-mixing#the-main-hazard) ug [Respirators](/guides/safe-mixing#respirators).
 
 ### Mga tumong
 
 - Ngalana ang tulo ka trabaho sa usa ka glaze: glass former, flux ug stabilizer.
-- Ihulam ang 4 ka kasagarang materyales sumala sa mga oksido nga gihatag niini.
+- Iklasipikar ang 4 ka kasagarang materyales sumala sa mga oksido nga gihatag niini.
 - Ibutang ang triaxial blend, ug basahon ang iyang mga tile isip mapa.
 
 ### Pag-andam
@@ -96,7 +96,7 @@ Label: Worksheet 1
 
 - Basaha ang chemical formula: SiO₂, CaO, Al₂O₃, CaCO₃.
 - Kuhaa ang molar mass gikan sa atomic weights.
-- Ihimo ang gramo ngadto sa moles, ug balik.
+- Himoa ang gramo ngadto sa moles, ug balik.
 
 ### Pag-andam
 
@@ -118,12 +118,12 @@ Label: Atomic weights
 | Potasyum | K       |        39.098 |
 | Kalsyum  | Ca      |        40.078 |
 
-Ang formula nagkuwenta sa mga atomo. Ang SiO₂ usa ka silicon ug duha ka oxygen, busa ang usa ka mole niini mohaum og 28.085 + 2 × 15.999 = 60.083 g. Ang Al₂O₃ mao ang 2 × 26.982 + 3 × 15.999 = 101.961 g. Ang CaO mao ang 56.077 g, ug ang whiting, CaCO₃, mao ang 100.086 g; ang library sa Glazecalc nagpaduol niini ngadto sa 100.08.
+Ang formula nagkuwenta sa mga atomo. Ang SiO₂ usa ka silicon ug duha ka oxygen, busa ang usa ka mole niini motimbang og 28.085 + 2 × 15.999 = 60.083 g. Ang Al₂O₃ mao ang 2 × 26.982 + 3 × 15.999 = 101.961 g. Ang CaO mao ang 56.077 g, ug ang whiting, CaCO₃, mao ang 100.086 g; ang library sa Glazecalc nagpaduol niini ngadto sa 100.08.
 
 Ang **mole** usa ka ihap, sama sa usa ka dosena: parehas nga gidaghanon sa mga molekula bisan unsa pa sila. Ang moles mao ang gramo ÷ molar mass:
 
 - 25 g nga silica mao ang 25 ÷ 60.083 = 0.416 mol sa SiO₂.
-- 20 g nga whiting mao ang 20 ÷ 100.08 = 0.200 mol. Sa kiln mawala niini ang carbon dioxide (CO₂, 44.009 g/mol) ug mobilin ug 0.200 mol nga CaO, nga mohaum og 0.200 × 56.077 = 11.2 g. Kana nga pagkawala mao ang LOI niini: 43.97%.
+- 20 g nga whiting mao ang 20 ÷ 100.08 = 0.200 mol. Sa kiln mawala niini ang carbon dioxide (CO₂, 44.009 g/mol) ug mobilin ug 0.200 mol nga CaO, nga motimbang og 0.200 × 56.077 = 11.2 g. Kana nga pagkawala mao ang LOI niini: 43.97%.
 
 ### Sa Glazecalc
 
@@ -181,7 +181,7 @@ Label: Usa ka unity formula
 - Ang silica ngadto sa alumina mao ang 3.45 ÷ 0.43, mga 8: usa ka tipikal nga glossy nga glaze.
 - Ang calcium mao ang kadaghanan sa flux, sama sa kadaghanan sa mga Japanese nga lime glaze (石灰釉).
 
-Ang chart nga silica sa tapad ug alumina sa taas nagbutang sa matag glaze ingon usa ka punto. Ang mga test ni Seger ug ang 1912 nga chart ni Stull nagsunod niini nga klase, ug ang 釉性状図 nagmapa sa mga gipaputok nga tile sa klase ngadto niini. Ang panid sa resipe sa Glazecalc nagdrowing sa Stull chart, ug kining glaze naa sa maayag nga region niini. Ang mga region ni Stull gikan sa iyang kaugalingong fluxes ug pagpaputok: giya, dili tagna. Ang [tile grid](#tile-maps) sa ubos nagtugot sa usa ka klase nga mag-drowing sa kaugalingong chart sa kaugalingong pagpaputok.
+Ang chart nga silica sa tapad ug alumina sa taas nagbutang sa matag glaze ingon usa ka punto. Ang mga test ni Seger ug ang 1912 nga chart ni Stull nagsunod niini nga klase, ug ang 釉性状図 nagmapa sa mga gipaputok nga tile sa klase ngadto niini. Ang panid sa resipe sa Glazecalc nagdrowing sa Stull chart, ug kining glaze naa sa hayag nga region niini. Ang mga region ni Stull gikan sa iyang kaugalingong fluxes ug pagpaputok: giya, dili tagna. Ang [tile grid](#tile-maps) sa ubos nagtugot sa usa ka klase nga mag-drowing sa kaugalingong chart sa kaugalingong pagpaputok.
 
 ::stull-chart
 
@@ -191,7 +191,7 @@ Aron makolor ang andam nga glaze nga wala nimo mailhi ang resipe, dili mahimo sa
 
 1. Sa [panid sa resipe](/recipe), i-enter ang resipe sa ibabaw ug basaha ang **Unity formula** ug **Stull chart** niini.
 2. Usba ang silica gikan sa 25 ngadto sa 35, ug tan-awa ang punto nga mobalhin ngadto sa tuo.
-3. Para sa base nga imong resipe, himoa ang colorant nga additive ug gamita ang line blend sa [Blends](/blends) aron kini lakawon.
+3. Para sa base nga imong resipe, himoa ang colorant nga additive ug gamita ang line blend sa [Blends](/blends) aron kini i-step.
 
 ### Worksheet
 
@@ -209,7 +209,7 @@ Label: Worksheet 3
 
 - Sa unity formula, unsang column ang mo-sum og 1?
 - Unsa ang ratio sa silica ngadto sa alumina niining glaze, ug unsa ang gisugyot niini?
-- Ngano nga ang punto sa maayag nga region sa chart mahimo gihapon mohatag ug matte nga tile sa imong kiln?
+- Ngano nga ang punto sa hayag nga region sa chart mahimo gihapon mohatag ug matte nga tile sa imong kiln?
 
 ## Sesyon 4: Gikan sa resipe ngadto sa unity formula {#recipe-to-formula}
 
@@ -224,7 +224,7 @@ Label: Worksheet 3
 
 ### Pananglitan nga gihimo
 
-Ang resipe: 福島長石 45, whiting 20, EPK kaolin 10, silica 25. Kuhaa ang matag gidaghanon isip gramo. Sa matag materyales, ang gramo × porsiyento sa oksido ÷ 100 ÷ iyang molar mass mao ang iyang moles. Ang table naghatag sa panguna nga mga oksido; ang Glazecalc nagkuwenta usab sa mga gamay (ang iron ug titanium sa kaolin, ang magnesium sa feldspar).
+Ang resipe: 福島長石 45, whiting 20, EPK kaolin 10, silica 25. Kuhaa ang matag gidaghanon isip gramo. Sa matag materyales, ang gramo × porsiyento sa oksido ÷ 100 ÷ iyang molar mass mao ang iyang moles. Ang table naghatag sa panguna nga mga oksido; ang Glazecalc nagkuwenta usab sa mga trace (ang iron ug titanium sa kaolin, ang magnesium sa feldspar).
 
 Table: Moles sa matag oksido sa batch (100 g)
 Label: Moles sa batch
@@ -268,7 +268,7 @@ Label: Worksheet 4
 ### Susiha
 
 - Ngano nga bisan unsang gidak-on sa batch mohatag ug parehas nga unity formula?
-- Unsang mga oksido ang gihatag sa kaolin, ug asa niini ang labing mahinungdan dinhi?
+- Unsang mga oksido ang gihatag sa kaolin, ug asa niini ang labing hinungdanon dinhi?
 - Ngano nga ang LOI sa whiting wala iapil sa formula?
 
 ## Sesyon 5: Gikan sa unity formula ngadto sa resipe {#formula-to-recipe}
@@ -297,7 +297,7 @@ Ang batch mao ang 379.0 g. Ingon porsiyento: 福島長石 45.2, whiting 18.1, ka
 
 1. Ablihi ang [Solve for a target](/solve), pilia ang **A unity formula**, ug i-type ang target.
 2. Ubos sa **The materials**, ihatag niini ang 福島長石, whiting, EPK kaolin ug silica, ug pilia ang **Solve**.
-3. Mohatag kini ug 福島長石 44.9, whiting 18.2, kaolin 5.6 ug silica 31.3, ug usa ka table kung unsa ka duol moabot ang matag oksido. Itandi kini sa imong kuwenta pinaagi sa kamot: ang solver nagkuwenta sa tanang gamay, ug nagpangita sa labing maayo nga pagkasakto nga mahatag sa upat ka materyales.
+3. Mohatag kini ug 福島長石 44.9, whiting 18.2, kaolin 5.6 ug silica 31.3, ug usa ka table kung unsa ka duol moabot ang matag oksido. Itandi kini sa imong kuwenta pinaagi sa kamot: ang solver nagkuwenta sa tanang trace, ug nagpangita sa labing maayo nga pagkasakto nga mahatag sa upat ka materyales.
 4. **Open as a new recipe**, ug susiha kini sa panid sa resipe.
 
 ### Worksheet
@@ -321,7 +321,7 @@ Label: Worksheet 5
 ## Sesyon 6: Ang luwad ug mga depekto sa glaze {#body-and-defects}
 
 > [!WARNING]
-> Ang gipaputok nga glaze mahimong mopagawas ug mga metal ngadto sa pagkaon ug imnum, ug mahimong mosunod nga perpekto samtang nagbuhat niana. Ang mga glaze nga taas ug barium o adunay copper, ug ang bisan unsang glaze nga adunay lead, mahimong mo-leach. Ang laboratory leach test lang sa gipaputok nga palayok ang nagpakita kung unsa ang iyang gipagawas; walay kalkulasyon nga makahimo niana. Basaha ang [Kaluwasan sa pagkaon](/guides/glazing-basics#food-safety) ug [Mga materyales nga nagkinahanglan ug labing pagtagad](/guides/safe-mixing#materials).
+> Ang gipaputok nga glaze mahimong mopagawas ug mga metal ngadto sa pagkaon ug ilimnon, ug mahimong tan-awon nga perpekto samtang nagbuhat niana. Ang mga glaze nga taas ug barium o adunay copper, ug ang bisan unsang glaze nga adunay lead, mahimong mo-leach. Ang laboratory leach test lang sa gipaputok nga palayok ang nagpakita kung unsa ang iyang gipagawas; walay kalkulasyon nga makahimo niana. Basaha ang [Kaluwasan sa pagkaon](/guides/glazing-basics#food-safety) ug [Mga materyales nga nagkinahanglan ug labing pagtagad](/guides/safe-mixing#materials).
 
 ### Mga tumong
 
@@ -337,7 +337,7 @@ Label: Worksheet 5
 ### Pananglitan nga gihimo
 
 - **Pag-urong**: (gimarkahan nga gitas-on − gitas-on human paputoka) ÷ gimarkahan nga gitas-on × 100. Mga marka 100 mm ang layo nga mosukod og 88 mm human paputoka: 12% nga pag-urong.
-- **Pagsuyop sa tubig**: (gibug-aton human ibabad − uga nga gibug-aton) ÷ uga nga gibug-aton × 100. Usa ka gipaputok nga bar nga 50.0 g nga mohaum og 50.6 g human ibabad: 1.2%.
+- **Pagsuyop sa tubig**: (gibug-aton human ibabad − uga nga gibug-aton) ÷ uga nga gibug-aton × 100. Usa ka gipaputok nga bar nga 50.0 g nga motimbang og 50.6 g human ibabad: 1.2%.
 
 Table: Mga depekto, hinungdan ug unang ayo sa unity formula
 Label: Mga depekto
@@ -350,7 +350,7 @@ Label: Mga depekto
 | Crawling  | Abog nga bisque, o baga nga patong nga nag-crack  | Limpyohi ang bisque; manipis nga patong                     |
 | Pinholes  | Gas nga bubble nga wala maayo nga naayo sa ibabaw | Hold sa taas nga temperatura; manipis nga patong            |
 
-Ang [Glaze fit ug mga depekto](/guides/glazing-basics#fit-and-defects) nagpatin-aw sa matag usa, uban ang ice-water test para sa crazing. Ayaw gamita ang crazed o shivered nga palayok para sa pagkaon o imnum.
+Ang [Glaze fit ug mga depekto](/guides/glazing-basics#fit-and-defects) nagpatin-aw sa matag usa, uban ang ice-water test para sa crazing. Ayaw gamita ang crazed o shivered nga palayok para sa pagkaon o ilimnon.
 
 ::food-limits
 

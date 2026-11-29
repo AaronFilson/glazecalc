@@ -145,7 +145,7 @@
     "nameCheck": "Bigyan ng pangalan ang passkey na 1 hanggang {most} character.",
     "passkeyLimit": "May {most} passkey ka na, ang pinakamarami na kayang taglayin ng account. Mag-remove ng isa para makapagdagdag ng iba.",
     "codesTitle": "Mga recovery code",
-    "codesLeft": "{count, plural, one {# sa {total} recovery code ang natitira.} other {# sa {total} recovery code ang natitira.}} Kung hindi magamit ang app o passkey, nag-sisign in ang code sa halip. Isang beses lang gumagana ang bawat code.",
+    "codesLeft": "{count, plural, one {# sa {total} recovery code ang natitira.} other {# sa {total} recovery code ang natitira.}} Kung hindi magamit ang app o passkey, nagsa-sign in ang code sa halip. Isang beses lang gumagana ang bawat code.",
     "codesLow": "Gumawa ng bagong code sa lalong madaling panahon. Kapag naubos ang mga ito at nawala ang app at passkey, hindi makakapag-sign in.",
     "newCodes": "Gumawa ng bagong recovery code",
     "offHeading": "Pag-off nito",
@@ -163,7 +163,7 @@
     "addPasskeyText": "Pangalanan ang passkey at kumpirmahin ang pagkakakilanlan. Pagkatapos, hihingin ng browser na gumawa ng passkey.",
     "removePasskeyText": "Para alisin ang passkey na \"{name}\", kumpirmahin ang pagkakakilanlan.",
     "newCodesText": "Papalitan ng bagong code ang mga luma, na hihinto sa paggana. Kumpirmahin ang pagkakakilanlan.",
-    "lastFactor": "Ito ang huli mong ikalawang hakbang, kaya made-off ang two-step sign-in at hihinto sa paggana ang mga recovery code.",
+    "lastFactor": "Ito ang huli mong ikalawang hakbang, kaya mao-off ang two-step sign-in at hihinto sa paggana ang mga recovery code.",
     "continue": "Magpatuloy",
     "cancel": "Kanselahin",
     "password": "Password",
@@ -178,7 +178,7 @@
     "setupHeading": "Mag-set up ng authenticator app",
     "setupOpen": "Buksan ang authenticator app at piliing magdagdag ng account.",
     "setupScan": "I-scan ang QR code na ito gamit ang app, o i-type ang key.",
-    "setupTap": "Pindutin ang button para idagdag ang Glazecalc sa authenticator app o password manager sa telepono na ito.",
+    "setupTap": "Pindutin ang button para idagdag ang Glazecalc sa authenticator app o password manager sa teleponong ito.",
     "showQr": "Ipakita ang QR code, para mag-set up sa ibang device",
     "setupScanOther": "I-scan ito gamit ang authenticator app sa ibang device.",
     "qrAlt": "QR code para idagdag ang Glazecalc sa authenticator app",
@@ -329,7 +329,7 @@
     },
     "digits": {
       "legend": "Mga digit",
-      "help": "Ang mga digit na ipinapakitang numero. May sariling digit ang ilang wika, gaya ng Arabic, Bengali at Hindi, at ang lugar kung nasaan ka ang nagpapasya kung alin ang karaniwan. Maaari kang mag-type ng numero gamit ang alinman.",
+      "help": "Ang mga digit na ginagamit sa pagpapakita ng mga numero. May sariling digit ang ilang wika, gaya ng Arabic, Bengali at Hindi, at ang lugar kung nasaan ka ang nagpapasya kung alin ang karaniwan. Maaari kang mag-type ng numero gamit ang alinman.",
       "auto": {
         "label": "Ayon sa karaniwan sa lugar",
         "saved": "Na-save: mga digit ayon sa karaniwan sa lugar."

@@ -23,10 +23,10 @@
   "unknown-element": "{formula} ত অজ্ঞাত মৌল {element}",
   "bad-formula": "সূত্ৰ {formula} পাৰ্স কৰিব নোৱাৰি",
   "analysis-total": "{material} ৰ analysis ত LOI সহ মুঠ {total}%, প্ৰায় 100% আশা কৰা হৈছিল।",
-  "stored-equivalent": "{material} ৰ সংৰক্ষিত equivalent weight ই ইয়াৰ formula আৰু LOI ৰ সৈতে মিলে নাই; তাৰ সলনি formula আৰু LOI ব্যৱহাৰ কৰা হৈছে।",
+  "stored-equivalent": "{material} ৰ সংৰক্ষিত equivalent weight ই ইয়াৰ formula আৰু LOI ৰ সৈতে মিলা নাই; তাৰ সলনি formula আৰু LOI ব্যৱহাৰ কৰা হৈছে।",
   "trace-flux": "Recipe ত কেৱল flux oxide ৰ আভাস আছে, গতিকে UMF ৰ অৰ্থ নাই।",
   "colorant-flux": "Colorant oxides ({oxides}) flux ৰ অধিকাংশ, গতিকে unity formula সিহঁতৰ অনুপাতে মাপ কৰা হৈছে; ইয়াক কেৱল আন colorant বেছি থকা glazes ৰ সৈতে তুলনা কৰক, সাধাৰণ glazes ৰ সীমাৰ সৈতে নহয়।",
   "silica-high": "unity formula ত {silica} SiO₂ আছে, glaze ৰ বাবে অস্বাভাৱিকভাৱে বেছি: recipe টো অতি উচ্চ firing ৰ বাবে, flux বহুত কম, বা সেইটো glaze নহয়।",
-  "loi-molecular-weight": "{material} ৰ LOI ({loi}%) ই ইয়াৰ molecular weight ৰ সৈতে মিলে নাই, যিয়ে {implied}% দিয়ে; LOI টো ব্যৱহাৰ কৰা হৈছে।",
+  "loi-molecular-weight": "{material} ৰ LOI ({loi}%) ই ইয়াৰ molecular weight ৰ সৈতে মিলা নাই, যিয়ে {implied}% দিয়ে; LOI টো ব্যৱহাৰ কৰা হৈছে।",
   "molecular-weight-low": "{material} ৰ molecular weight ({molecularWeight}) ই ইয়াৰ fired oxides ৰ ওজন ({firedWeight}) তকৈ কম, গতিকে ইয়াৰ LOI নাই: formula আৰু molecular weight পৰীক্ষা কৰক।"
 }

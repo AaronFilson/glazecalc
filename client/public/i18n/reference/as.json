@@ -5,7 +5,7 @@
     "heading": "Standard materials",
     "lead": "Glazecalc ৰ standard library ত থকা {count} টা material, feldspar আৰু মাটিৰ পৰা frit আৰু boron উৎসসমূহলৈ, প্ৰতিটোৰে oxide analysis আৰু বিপদসমূহৰ সৈতে.",
     "intro": "Glazecalc ৰ প্ৰতিটো recipe এ এই materials ব্যৱহাৰ কৰিব পাৰে. প্ৰতিটো পৃষ্ঠাই Glazecalc এ কাম কৰা oxide analysis আৰু unity contribution, library ত নথিভুক্ত কৰা বিপদসমূহ, আৰু সংখ্যাবোৰ ক'ৰ পৰা আহিছে সেইটো দিয়ে.",
-    "careAbout": "যিকোনো glaze material হাতেৰে স্পৰ্শ কৰাৰ আগতে <mixing>সুৰক্ষিত মিশ্ৰণ আৰু ventilation</mixing> আৰু <home>আপোনাৰ পৰিয়ালক বিষ খুৱাবলৈ নিদিব</home> পঢ়ক.",
+    "careAbout": "যিকোনো glaze material হাতেৰে স্পৰ্শ কৰাৰ আগতে <mixing>নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল</mixing> আৰু <home>আপোনাৰ পৰিয়ালক বিষ নিদিব</home> পঢ়ক.",
     "own": "আপোনাৰ নিজৰ materials, আপোনাৰ account ত সংৰক্ষিত, <own>Materials page</own> ত আছে. <cones>cone chart</cones> ত cone ৰ তাপমাত্ৰা তালিকাভুক্ত কৰা আছে."
   },
   "material": {
@@ -43,7 +43,7 @@
     "hazards": "বিপদ: {hazards}",
     "noHazards": "Library ত এই material ৰ বাবে কোনো বিপদ-বিবৃতি নাই. আপোনাৰ supplier ৰ পৰা ইয়াৰ safety data sheet চাওক.",
     "hasLead": "এই material ত lead oxide (PbO) আছে.",
-    "care": "Glazecalc এ ইয়াৰ নথিত দিয়া মতে বিপদৰ শব্দবোৰ দেখুৱায়. এইটো সম্পূৰ্ণ বিপদ মূল্যায়ন নহয়, গতিকে আপোনাৰ supplier ৰ পৰা safety data sheet পঢ়ক. যিকোনো glaze material হাতেৰে স্পৰ্শ কৰাৰ আগতে <mixing>সুৰক্ষিত মিশ্ৰণ আৰু ventilation</mixing> আৰু <home>আপোনাৰ পৰিয়ালক বিষ খুৱাবলৈ নিদিব</home> পঢ়ক.",
+    "care": "Glazecalc এ ইয়াৰ নথিত দিয়া মতে বিপদৰ শব্দবোৰ দেখুৱায়. এইটো সম্পূৰ্ণ বিপদ মূল্যায়ন নহয়, গতিকে আপোনাৰ supplier ৰ পৰা safety data sheet পঢ়ক. যিকোনো glaze material হাতেৰে স্পৰ্শ কৰাৰ আগতে <mixing>নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল</mixing> আৰু <home>আপোনাৰ পৰিয়ালক বিষ নিদিব</home> পঢ়ক.",
     "useHeading": "এটা recipe ত ব্যৱহাৰ কৰক",
     "use": "glaze ৰ unity formula ত ই কি কৰে চাবলৈ Glazecalc কেলকুলেটৰত এটা recipe ত {name} যোগ কৰক.",
     "useLink": "recipe কেলকুলেটৰ খোলক",

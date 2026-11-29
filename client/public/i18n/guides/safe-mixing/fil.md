@@ -44,7 +44,7 @@ Karamihan ng proteksiyon ay nagmumula sa mga gawi, hindi sa kagamitan. Nagsisimu
 ### Iwasan ang pulbos hangga't kaya
 
 - **Bumili ng ready-mixed glaze**, isang basang glaze na nahalo na, kapag bagay ito sa gawa mo. Ang unang mungkahi ng HSE ay "Bumili ng glaze na handa nang gamitin, kapag posible", o ang anyo na granular o slurry.
-- **Pumili ng mas ligtas na recipe.** Iminumungkahi ng HSE ang "mga glaze na may mas kaunting crystalline silica". Iminumungkahi ng Digitalfire ang frit (salaming gawa sa pabrika na dinurog, na mas kaunti ang natutunaw kaysa sa hilaw na materyal) kapalit ng hilaw na barium carbonate, at ang stain (gawang-pabrikang ceramic color) kapalit ng malalaking dami ng manganese, cobalt o nickel para sa mga itim.
+- **Pumili ng mas ligtas na recipe.** Iminumungkahi ng HSE ang "mga glaze na may mas kaunting crystalline silica". Iminumungkahi ng Digitalfire ang frit (salaming gawa sa pabrika na dinurog, na higit na mas hindi natutunaw kaysa sa hilaw na materyal) kapalit ng hilaw na barium carbonate, at ang stain (gawang-pabrikang ceramic color) kapalit ng malalaking dami ng manganese, cobalt o nickel para sa mga itim.
 
 ### Kapag gagamit ng pulbos
 
@@ -155,7 +155,7 @@ Binabalaan ng HSE na ang pag-spray ay "maaaring gumawa ng mist na naglalaman ng 
 
 ### Ano ang inilalabas sa pagpapaputok
 
-Naglalabas ng fumes ang bawat pagpapaputok{{en: firing}}, kahit payak na luwad{{en: clay}}. Lumalabas ang tubig at carbon dioxide, kasama ang "kaunting carbon monoxide" mula sa nasusunog na organikong materyal, at tinatawag ni Dave Finkelnburg, sa Ceramics Monthly, na "pinakaagarang panganib" ang posibilidad ng carbon monoxide. Ang **carbon monoxide** (CO) ay gas na nagkakait ng oxygen sa katawan, na nagdudulot ng pagod, sakit ng ulo at pagkahilo. Ang asupre sa ball clay at stoneware ay nagbibigay ng amoy-bulok-na-itlog sa bisque firings, at ang sulfur fumes ay nananakit ng mata, ilong at baga.
+Naglalabas ng fumes ang bawat pagpapaputok{{en: firing}}, kahit payak na luwad{{en: clay}}. Lumalabas ang tubig at carbon dioxide, kasama ang "kaunting carbon monoxide" mula sa nasusunog na organikong materyal, at tinatawag ni Dave Finkelnburg, sa Ceramics Monthly, na "pinakaagarang panganib" ang posibilidad ng carbon monoxide. Ang **carbon monoxide** (CO) ay gas na nagkakait ng oxygen sa katawan, na nagdudulot ng pagod, sakit ng ulo at pagkahilo. Ang asupre sa ball clay at stoneware ay nagbibigay ng amoy-bulok-na-itlog sa bisque firings, at ang sulfur fumes ay nakakapaso sa mata, ilong at baga.
 
 Nagdaragdag pa ang mga materyal ng glaze. Ang ilang metal oxide ay bumubuo ng fumes, "lalo na ang copper, zinc, manganese", na maaaring magdulot ng **metal fume fever**, isang sakit na may panginginig at lagnat. Sabi ng University of Utah, ang lead ay "lalong mapanganib", dahil ito "ay sumisingaw sa medyo mababang temperatura": kapag pinaputok sa temperatura ng stoneware, "sisingaw ang lead". Naglalabas ng fluorine compounds ang fluorspar, cryolite at lepidolite. Walang naglathala ng sukat mula sa hobby kiln, kaya iminumungkahi naming i-vent ang bawat pagpapaputok.
 
@@ -179,7 +179,7 @@ Ang **hood vent** (isang canopy sa ibabaw ng hurno) ang alternatibo. Humihila it
 - **Init ng silid.** Sabi ng Skutt, panatilihing mas mababa sa {{38 °C; 100 °F}} ang silid, kung hindi ay maaaring patayin ng controller ang hurno. Dahil walang inaalis na init ang vent, maaaring kailanganin din ng maliit na silid ng bentilador. Ilayo ang sprinkler head at heat sensor sa mismong ibabaw ng hurno.
 - **CO alarm.** Wala kaming nakitang patakarang nangangailangan nito para sa electric na hurno, pero ang nasusunog na organiko ay gumagawa ng CO, kaya ang alarm sa silid ng hurno at sa mga katabing silid ay makatuwiran at murang hakbang (tingnan ang [Huwag lasunin ang pamilya](/guides/home-safety)).
 
-Malaking dami ng usok at CO ang nalilikha ng Raku; payo ng Utah na gawin ito sa labas, malayo sa air intake at bintana. Para sa mismong pagpapaputok, tingnan ang [Pagpapaputok sa basic na hurno](/guides/firing).
+Malaking dami ng usok at CO ang nalilikha ng Raku; payo ng Utah na gawin ito sa labas, malayo sa air intake at bintana. Para sa mismong pagpapaputok, tingnan ang [Pagpapaputok sa pangunahing hurno](/guides/firing).
 
 ## Mga materyal na pinakanangangailangan ng pag-iingat {#materials}
 

@@ -87,9 +87,9 @@
     "compare": "তুলনা কৰক",
     "unityHeading": "Unity formula",
     "includeAdditives": "ইয়াত Colorants and additives গণনা কৰক",
-    "unityEmpty": "unity formula চাবলৈ উপকৰণ আৰু তেওঁলোকৰ amount যোগ কৰক।",
+    "unityEmpty": "unity formula চাবলৈ উপকৰণ আৰু সিহঁতৰ amount যোগ কৰক।",
     "unityAdditivesHeading": "Colorants and additives",
-    "counted": "batch ত তেওঁলোকৰ ওজন অনুসৰি unity formula ত গণনা কৰা হয়।",
+    "counted": "batch ত সিহঁতৰ ওজন অনুসৰি unity formula ত গণনা কৰা হয়।",
     "notCounted": "base ৰ ওপৰত; unity formula ৰ অংশ নহয়।",
     "mineHeading": "মোৰ সংৰক্ষিত recipe",
     "mineCount": "{count, plural, one {(# টা recipe)} other {(# টা recipe)}}",
@@ -169,7 +169,7 @@
     "leadRebuiltCone": "cone {cone} ৰ বাবে {base} ত lead সলনি কৰা হ’ল: পুৰণি recipe ৰ silica আৰু alumina ৰখা হ’ল, lead ৰ কাম boron আৰু আন fluxes এ কৰে।",
     "leadRebuilt": "{base} ত {firing} ৰ বাবে lead সলনি কৰা হ’ল: পুৰণি recipe ৰ silica আৰু alumina ৰখা হ’ল, lead ৰ কাম boron আৰু আন fluxes এ কৰে।",
     "leadColour": "lead সলনি কৰা হ’ল: colorants ক {base} আৰু {clay} ৰ lead-free base ত, 85 to 15 অনুপাতত লৈ যোৱা হ’ল।",
-    "leadGloss": "lead ৰ gloss, clarity বা colour হুবহু নামিলে: কম উজ্জ্বলতা, আৰু ৰঙা মাটিৰ ওপৰত clouding বা crazing হ'ব পাৰে বুলি আশা কৰক। আপোনাৰ নিজৰ clay ত এটা সৰু batch test কৰক।",
+    "leadGloss": "lead ৰ gloss, clarity বা colour হুবহু নিমিলে: কম উজ্জ্বলতা, আৰু ৰঙা মাটিৰ ওপৰত clouding বা crazing হ'ব পাৰে বুলি আশা কৰক। আপোনাৰ নিজৰ clay ত এটা সৰু batch test কৰক।",
     "leadSafety": "lead নথকাৰ বাবেই খাদ্যৰ সৈতে glaze নিৰাপদ নহয়; সেয়া সম্পূৰ্ণ formula আৰু firing ৰ ওপৰত নিৰ্ভৰ কৰে।",
     "leadReplaced": "lead সলনি কৰা হ’ল।",
     "shelfSaved": "আপোনাৰ account ৰ সৈতে সংৰক্ষণ কৰা হ’ল।",
@@ -183,7 +183,7 @@
     "blends": "test tile ৰ বাবে blend",
     "solve": "লক্ষ্যৰ বাবে solve কৰক",
     "handedOpened": "\"{title}\" এটা নতুন recipe হিচাপে খোলা হ’ল, এতিয়াও সংৰক্ষণ কৰা নাই।",
-    "shelfSolve": "unity formula বা analysis লক্ষ্য হিচাপে লব বিচাৰে নেকি? <solve>লক্ষ্যৰ বাবে solve কৰক</solve>।",
+    "shelfSolve": "unity formula বা analysis লক্ষ্য হিচাপে ল'ব বিচাৰে নেকি? <solve>লক্ষ্যৰ বাবে solve কৰক</solve>।",
     "blend": "Blend",
     "blendName": "{title} ৰ পৰা blend বনাওক",
     "share": "Share",
@@ -248,7 +248,7 @@
       "percent": "<b>% of base</b>: base ৰ মুঠৰ এটা percent, বেছিভাগ recipe যেনেকৈ দিয়ে: 2 ৰ অৰ্থ 2% red iron oxide।",
       "parts": "<b>parts</b>: উপকৰণৰ দৰে একে একক, যেনে 3 flint আৰু 2 dolomite ৰ base ত 1 part।",
       "grams": "<b>grams</b>: এটা ওজন, উপকৰণৰ একে batch ত।",
-      "count": "কিছু calculator এ colorants unity formula ত গণনা কৰে আৰু কিছু নকৰে। <b>Count colorants and additives in it</b> টিক দিয়ক, Unity formula শীৰ্ষকৰ অধীনত, batch ত তেওঁলোকৰ ওজন অনুসৰি গণনা কৰিবলৈ: তেওঁলোকৰ colorant oxides, যেনে CoO, CuO আৰু MnO, তাৰ পিছত fluxes ৰ লগ লাগে। গণনা নকৰা calculator ৰ সৈতে তুলনা কৰিবলৈ ইয়াক খালী ৰাখক। বাছনি recipe ৰ সৈতে সংৰক্ষণ হয়।"
+      "count": "কিছু calculator এ colorants unity formula ত গণনা কৰে আৰু কিছু নকৰে। <b>Count colorants and additives in it</b> টিক দিয়ক, Unity formula শীৰ্ষকৰ অধীনত, batch ত সিহঁতৰ ওজন অনুসৰি গণনা কৰিবলৈ: সিহঁতৰ colorant oxides, যেনে CoO, CuO আৰু MnO, তাৰ পিছত fluxes ৰ লগ লাগে। গণনা নকৰা calculator ৰ সৈতে তুলনা কৰিবলৈ ইয়াক খালী ৰাখক। বাছনি recipe ৰ সৈতে সংৰক্ষণ হয়।"
     },
     "scale": {
       "heading": "প্ৰয়োজন হ'লে scale সলনি কৰক",
@@ -266,16 +266,16 @@
     },
     "compare": {
       "heading": "দুটা recipe তুলনা কৰক",
-      "text": "<b>Compare</b>, Save ৰ কাষত বা সংৰক্ষিত recipe ত, দুটা unity formula oxide অনুসৰি পাশাপাশি দেখুৱায়, প্ৰথমটোৰ পৰা দ্বিতীয়টোলৈ সলনি সহ। একে ধৰণৰ সৈতে তুলনা কৰিবলৈ, দুয়োটাতে বা কোনোটাতে colorants গণনা কৰক।",
+      "text": "<b>Compare</b>, Save ৰ কাষত বা সংৰক্ষিত recipe ত, দুটা unity formula oxide অনুসৰি কাষাকাষিকৈ দেখুৱায়, প্ৰথমটোৰ পৰা দ্বিতীয়টোলৈ সলনি সহ। একে ধৰণৰ সৈতে তুলনা কৰিবলৈ, দুয়োটাতে বা কোনোটাতে colorants গণনা কৰক।",
       "modern": "এটা recipe যিটোত এতিয়া আৰু নবনোৱা উপকৰণ ব্যৱহাৰ হয়, যেনে Custer Spar, সি কয় এতিয়া কি ব্যৱহাৰ হয়, আৰু সেয়া ওজন অনুসৰি gram for gram ঠাই ল’ব পাৰে নে নোৱাৰে। <b>Try modern materials and compare</b> এটা এটাকৈ বিনিময় কৰে, এটা নতুন recipe হিচাপে, আৰু পুৰণিটোৰ সৈতে তুলনা কৰে; <b>Undo the swap</b> ই আগৰ ঠাইলৈ ঘূৰাই দিয়ে। যেতিয়া বিনিময়টো like for like নহয়, <b>Suggest amounts and compare</b> য়ে unity formula ঘূৰাই আনিবলৈ amount আকৌ হিচাপ কৰে, যিমান কম সলনি কৰিব পাৰে। যদি নতুন উপকৰণে পুৰণিটোৱে দিছিল সেই কিছু ঘূৰাই আনিব নোৱাৰে, যেনে niter ৰ potash, ই সুধে কি হ’ব লাগে। ই কেৱল fired oxides মিলায়, গতিকে প্ৰথমে এটা সৰু batch test কৰক।",
       "lead": "lead থকা recipe এ সেয়া কয়। <b>Replace lead</b> এ আপুনি firing কৰা cone আৰু কোন lead-free frit ৰ base লৈ গঢ়িব লাগে সুধে, তাৰ পিছত হয় glaze পুনৰ গঢ়ে (ইয়াৰ silica আৰু alumina ৰাখি, lead ৰ কাম boron আৰু আন fluxes এ কৰি) নাইবা frit আৰু recipe ৰ নিজস্ব clay ৰ lead-free base ত 85 to 15 অনুপাতত colorants ৰাখে। Settings ৰ অধীনত আপোনাৰ account page ত lead on হ'লেহে lead থকা উপকৰণ যোগ কৰিবলৈ তালিকাভুক্ত হয়।",
       "shelf": "<b>Match with what I have</b> আপোনাৰ হাতত থকা উপকৰণৰ পৰাহে recipe আকৌ বনায়, fired oxides ৰ যিমান কাষ পায়। আপোনাৰ হাতত থকা উপকৰণৰ সূচী আপোনাৰ account ৰ সৈতে ৰখা হয়।",
-      "tries": "এইবোৰৰ প্ৰতিটোৱে <b>materials to try</b> লব পাৰে, যিকোনো আপুনি হাতত পাইছে বা বিবেচনা কৰিব বিচাৰে, আৰু এটা ৰাখিবলৈ <b>Must use</b> টিক দিয়ক। নতুন recipe এ কয় প্ৰতিটো উপকৰণে কি যোগান দিয়ে আৰু মিলাত সেয়া লাগে নে নালাগে, আৰু আন কি সহায় কৰিব, আৰু কি লক্ষ্য কৰিব। সুপাৰিছ কৰা সীমাৰ বাহিৰত, যেনে cone 6 ত বহুত boron বা cone 04 ত কেঁচা whiting, ই কয় glaze এ সম্ভৱতঃ কি কৰিব, প্ৰত্যাখ্যান নকৰে। ইয়াৰ বুটামবোৰে পুৰণিটোৰ পৰা recipe আকৌ হিচাপ কৰে: এটা উপকৰণ বাদ দিয়ক, এটা যোগ কৰক, বা সীমাৰ বাহিৰত আৰু অনুমতি দিয়ক।"
+      "tries": "এইবোৰৰ প্ৰতিটোৱে <b>materials to try</b> ল'ব পাৰে, যিকোনো আপুনি হাতত পাইছে বা বিবেচনা কৰিব বিচাৰে, আৰু এটা ৰাখিবলৈ <b>Must use</b> টিক দিয়ক। নতুন recipe এ কয় প্ৰতিটো উপকৰণে কি যোগান দিয়ে আৰু মিলাত সেয়া লাগে নে নালাগে, আৰু আন কি সহায় কৰিব, আৰু কি লক্ষ্য কৰিব। সুপাৰিছ কৰা সীমাৰ বাহিৰত, যেনে cone 6 ত বহুত boron বা cone 04 ত কেঁচা whiting, ই কয় glaze এ সম্ভৱতঃ কি কৰিব, প্ৰত্যাখ্যান নকৰে। ইয়াৰ বুটামবোৰে পুৰণিটোৰ পৰা recipe আকৌ হিচাপ কৰে: এটা উপকৰণ বাদ দিয়ক, এটা যোগ কৰক, বা সীমাৰ বাহিৰত আৰু অনুমতি দিয়ক।"
     },
     "numbers": {
       "heading": "analysis আৰু limits পঢ়ক",
       "analysis": "<b>Analysis and limits</b>, recipe ৰ তলত, প্ৰতিটো oxide ৰ moles, mole % আৰু fired weight %, loss on ignition আৰু গণনা কৰা thermal expansion দেখুৱায়, glaze তুলনা কৰিবলৈ এটা অনুমান।",
-      "limits": "<b>Limits</b> এ unity formula ক limit set ৰ সৈতে তুলনা কৰে: Hesselberth & Roy ৰ stable glaze limits, যদিহে আপুনি Glazecalc ৰ নিজস্বটো নাবাছে (বাছনি আপোনাৰ settings ৰ সৈতে সংৰক্ষণ হয়)। ই recipe ৰ <b>Firing</b> য়ে দিয়া firing band পৰীক্ষা কৰে: ইয়াৰ cone, বা ইয়াৰ range। band বোৰ ক্ৰস কৰা range, যেনে cone 6 ৰ পৰা 10, দুয়োটা band ৰ check পাশাপাশি দেখুৱায়। এটা band মাত্ৰ পৰীক্ষা কৰিবলৈ, limits ৰ নিজস্ব <b>Firing</b> বাকসত সেইটো বাছক, যিয়ে recipe ৰ firing ক বাদ দিয়ে আৰু recipe ৰ সৈতে সংৰক্ষণ হয়। Hesselberth & Roy ৰ সংখ্যাবোৰ cone 6 আৰু cone 10 ৰ বাবে, গতিকে low fire ত ই কয় সেইবোৰ প্ৰযোজ্য নহয়। এইবোৰ নিৰ্দেশনা, পাস বা ফেইল নহয়। ওপৰত এটা লাইনে glaze ৰ boron, silica আৰু alumina ক তাৰ firing ৰ সৈতে তুলনা কৰে, Katz ৰ boron rule আৰু Hesselberth & Roy ৰ সংখ্যাৰ দ্বাৰা, আপুনি যিকোনো limit set বাছক; কেৱল সিহঁতে সন্মত হ'লে যে glaze টো এটা ভিন্ন firing ৰ যেন লাগে, তেতিয়াহে টোকা দিয়ে, কেতিয়া বিচাৰ কৰিব নোৱাৰে (lead, lithium, raku আদি) সেয়া কয়, আৰু এইটো এটা পথপ্ৰদৰ্শক, পৰীক্ষা নহয়।",
+      "limits": "<b>Limits</b> এ unity formula ক limit set ৰ সৈতে তুলনা কৰে: Hesselberth & Roy ৰ stable glaze limits, যদিহে আপুনি Glazecalc ৰ নিজস্বটো নাবাছে (বাছনি আপোনাৰ settings ৰ সৈতে সংৰক্ষণ হয়)। ই recipe ৰ <b>Firing</b> য়ে দিয়া firing band পৰীক্ষা কৰে: ইয়াৰ cone, বা ইয়াৰ range। band বোৰ ক্ৰস কৰা range, যেনে cone 6 ৰ পৰা 10, দুয়োটা band ৰ check কাষাকাষিকৈ দেখুৱায়। এটা band মাত্ৰ পৰীক্ষা কৰিবলৈ, limits ৰ নিজস্ব <b>Firing</b> বাকসত সেইটো বাছক, যিয়ে recipe ৰ firing ক বাদ দিয়ে আৰু recipe ৰ সৈতে সংৰক্ষণ হয়। Hesselberth & Roy ৰ সংখ্যাবোৰ cone 6 আৰু cone 10 ৰ বাবে, গতিকে low fire ত ই কয় সেইবোৰ প্ৰযোজ্য নহয়। এইবোৰ নিৰ্দেশনা, পাস বা ফেইল নহয়। ওপৰত এটা লাইনে glaze ৰ boron, silica আৰু alumina ক তাৰ firing ৰ সৈতে তুলনা কৰে, Katz ৰ boron rule আৰু Hesselberth & Roy ৰ সংখ্যাৰ দ্বাৰা, আপুনি যিকোনো limit set বাছক; কেৱল সিহঁতে সন্মত হ'লে যে glaze টো এটা ভিন্ন firing ৰ যেন লাগে, তেতিয়াহে টোকা দিয়ে, কেতিয়া বিচাৰ কৰিব নোৱাৰে (lead, lithium, raku আদি) সেয়া কয়, আৰু এইটো এটা পথপ্ৰদৰ্শক, পৰীক্ষা নহয়।",
       "stull": "<b>Stull chart</b> এ glaze ৰ silica ক alumina ৰ বিপৰীতে আঁকে, Stull ৰ matte, semi-matte আৰু bright অঞ্চল আৰু limit set ৰ range সৈতে। এইটো পৃষ্ঠৰ এটা পথপ্ৰদৰ্শক, পূৰ্বানুমান নহয়।",
       "slurry": "<b>Specific gravity আৰু পানী</b> Brongniart ৰ সূত্ৰ ব্যৱহাৰ কৰে: মাপ কৰা আয়তনৰ glaze ওজন কৰক, তাৰ পিছত বাটিত শুকান glaze, আপুনি বিচৰা SG লৈ অনা পানী, বা এটা নতুন batch ৰ বাবে পানী চাওক। specific gravity, Baumé বা pint weight ৰ বাবে আপোনাৰ সেটিংছ অনুসৰি density।"
     },
@@ -367,7 +367,7 @@
     "intro": "প্ৰতিটো উপকৰণৰ record ত দিয়াৰ দৰে; standard library ৰ বিপদবোৰ সৰবৰাহকাৰীৰ safety data sheet ৰ পৰা।",
     "line": "<b>{names}:</b> {hazards}",
     "unknown": "{count, plural, =1 {{list} ৰ কোনো বিপদ দিয়া নাই: ইয়াৰ লগত অহা safety data sheet চাওক।} one {{list} ৰ কোনো বিপদ দিয়া নাই: ইয়াৰ লগত অহা safety data sheet চাওক।} other {{list} ৰ কোনো বিপদ দিয়া নাই: সিহঁতৰ লগত অহা safety data sheet সমূহ চাওক।}}",
-    "safety": "শুকান glaze উপকৰণে dust উৎপন্ন কৰে, আৰু ইয়াক আপোনাৰ ফুচফুছত প্ৰৱেশ কৰিবলৈ নিদিব লাগে, এনকি বিপদজনক হিচাপে শ্ৰেণীভুক্ত নহোৱা উপকৰণৰ dust ও। <mixing>Safe mixing and ventilation</mixing> চাওক। শিশু বা পোহনীয়া পশু ওচৰত থাকিলে, <home>Don't poison your family</home> ও চাওক। যদি উপকৰণৰ safety data sheet অধিক কয়, সেয়া অনুসৰণ কৰক।"
+    "safety": "শুকান glaze উপকৰণে dust উৎপন্ন কৰে, আৰু ইয়াক আপোনাৰ ফুচফুছত প্ৰৱেশ কৰিবলৈ নিদিব লাগে, আনকি বিপদজনক হিচাপে শ্ৰেণীভুক্ত নহোৱা উপকৰণৰ dust ও। <mixing>নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল</mixing> চাওক। শিশু বা পোহনীয়া পশু ওচৰত থাকিলে, <home>আপোনাৰ পৰিয়ালক বিষ নিদিব</home> ও চাওক। যদি উপকৰণৰ safety data sheet অধিক কয়, সেয়া অনুসৰণ কৰক।"
   },
   "compare": {
     "heading": "দুটা recipe তুলনা কৰক",
@@ -412,8 +412,8 @@
       "zinc": "কেঁচা zinc oxide ৰ গলাব শক্তি প্ৰায় 5% ৰ ওপৰত দ্ৰুত কমে, আৰু ই crawl কৰিব পাৰে"
     },
     "baseDoingLittle": "মিলাত কেৱল {percent}% {base} ব্যৱহাৰ হয়: এই firing ত আন উপকৰণবোৰেহে বেছিভাগ গলায়, গতিকে base frit ৰ বাছনিৰ ইয়াত সৰু গুৰুত্ব আছে।",
-    "antimony": "Antimony এ lead ৰ সৈতেহে Naples yellow দিয়ে: ইয়াৰ অবিহনে হলুদ গঠিত নহয়। আপোনাৰ cone ৰ বাবে দিয়া এটা বাণিজ্যিক yellow stain ব্যৱহাৰ কৰক।",
-    "chrome": "chrome ৰ পৰা ৰঙা, কমলা বা হলুদ lead ৰ পৰা আহে; ইয়াৰ অবিহনে chrome সেউজীয়া হয়। সেই ৰঙবোৰৰ বাবে আপোনাৰ cone ৰ বাবে দিয়া stain ব্যৱহাৰ কৰক।",
+    "antimony": "Antimony এ lead ৰ সৈতেহে Naples yellow দিয়ে: ইয়াৰ অবিহনে হালধীয়া গঠিত নহয়। আপোনাৰ cone ৰ বাবে দিয়া এটা বাণিজ্যিক yellow stain ব্যৱহাৰ কৰক।",
+    "chrome": "chrome ৰ পৰা ৰঙা, কমলা বা হালধীয়া lead ৰ পৰা আহে; ইয়াৰ অবিহনে chrome সেউজীয়া হয়। সেই ৰঙবোৰৰ বাবে আপোনাৰ cone ৰ বাবে দিয়া stain ব্যৱহাৰ কৰক।",
     "copper": "lead নথকাকৈ copper অধিক নীলা, turquoise ৰ ফালে হয়।",
     "manganese": "Manganese এ বাদামী ৰ সলনি plum বা violet হয়।",
     "iron": "lead নথকাকৈ এটা iron honey glaze কম উষ্ণ হয়, আৰু olive হ'ব পাৰে।"
@@ -445,11 +445,11 @@
     "alkali": "ইয়াত বহুত soda আৰু potash ({alkali}) আছে। ৰং উজ্জ্বল হ'ব (copper turquoise হয়)।",
     "alkaliProbably": "কিন্তু ই সম্ভৱতঃ craze হ'ব, কেতিয়াবা সপ্তাহ পিছত, আৰু এটা নৰম পৃষ্ঠ আছে যিয়ে leach কৰিব পাৰে: সজাৰ টুকুৰাৰ বাবে ভাল, খাদ্য পৃষ্ঠৰ বাবে নহয়।",
     "alkaliTends": "কিন্তু ই craze হোৱাৰ প্ৰৱণতা আছে, কেতিয়াবা সপ্তাহ পিছত, আৰু এটা নৰম পৃষ্ঠ আছে যিয়ে leach কৰিব পাৰে: সজাৰ টুকুৰাৰ বাবে ভাল, খাদ্য পৃষ্ঠৰ বাবে নহয়।",
-    "alkaliFix": "কিছু calcium, magnesium, boron বা lithium ৰ বিনিময়ত crazing কমে।",
-    "magnesia": "Magnesia ({magnesia}) cone 06-04 ত গলে নে।",
+    "alkaliFix": "ইয়াৰে কিছু অংশৰ বিনিময়ত calcium, magnesium, boron বা lithium ব্যৱহাৰ কৰিলে crazing কমে।",
+    "magnesia": "Magnesia ({magnesia}) cone 06-04 ত নগলে।",
     "magnesiaProbably": "ই সম্ভৱতঃ glaze ক বেছি শক্ত, বেছি matte আৰু opaque কৰিব, আৰু ই crawl কৰাব পাৰে।",
     "magnesiaTends": "ই glaze ক বেছি শক্ত, বেছি matte আৰু opaque কৰাৰ প্ৰৱণতা আছে, আৰু ই crawl কৰাব পাৰে।",
-    "magnesiaNote": "ই chrome-tin pink ক মান কৰে, যদিও craze ৰ বিৰুদ্ধে সহায় কৰে।",
+    "magnesiaNote": "ই chrome-tin pink ক ম্লান কৰে, যদিও craze ৰ বিৰুদ্ধে সহায় কৰে।",
     "zincChrome": "Zinc এ chrome সেউজীয়াক বাদামী কৰে আৰু chrome-tin pink নষ্ট কৰে; Mason য়ে কয় এই stain সমূহৰ সৈতে zinc নহয়। zinc বাদ দিয়ক, বা zinc glaze ৰ বাবে তৈয়াৰ stain ব্যৱহাৰ কৰক।",
     "zincIron": "Zinc এ লোহাৰ ৰং ঘোলা কৰিব পাৰে। পৰিষ্কাৰ amber বা honey বাদামী ৰ বাবে, zinc নথকা সংস্কৰণ test কৰক।",
     "zincCopper": "Zinc এ copper ৰ ৰং সলনি কৰে, প্ৰায়ে সেউজীয়াৰ পৰিৱৰ্তে অধিক নীলা বা উজ্জ্বল। ইয়াৰ ওপৰত নিৰ্ভৰ কৰাৰ আগে test কৰক।",
@@ -489,7 +489,7 @@
   "swapReport": {
     "heading": "নতুন recipe কেনেকৈ বনোৱা হ'ল",
     "close": "{aim, select, lead {ইয়াৰ fired oxides firing ৰ বাবে lead-free formula ৰ কাষ চাপে।} other {ইয়াৰ fired oxides পুৰণি recipe ৰ fired oxides ৰ কাষ চাপে।}}",
-    "asNear": "{aim, select, lead {এই উপকৰণবোৰে firing ৰ বাবে lead-free formula ৰ যিমান কাষ পায়, এইটো তাতকৈ কাষ; তুলনাই দেখুৱায় কোন oxides ভুল।} other {এই উপকৰণবোৰে পুৰণি recipe ৰ fired oxides ৰ যিমান কাষ পায়, এইটো তাতকৈ কাষ; তুলনাই দেখুৱায় কোন oxides ভুল।}}",
+    "asNear": "{aim, select, lead {এই উপকৰণবোৰে firing ৰ বাবে lead-free formula ৰ যিমান কাষ পায়, এইটো তাতকৈ কাষ; তুলনাই দেখুৱায় কোনবোৰ oxide অমিল।} other {এই উপকৰণবোৰে পুৰণি recipe ৰ fired oxides ৰ যিমান কাষ পায়, এইটো তাতকৈ কাষ; তুলনাই দেখুৱায় কোনবোৰ oxide অমিল।}}",
     "couldBeNearer": "{aim, select, lead {এই উপকৰণবোৰে firing ৰ বাবে lead-free formula ৰ আৰু কাষ চাপিব পাৰে: তলত কি সহায় কৰিব চাওক।} other {এই উপকৰণবোৰে পুৰণি recipe ৰ fired oxides ৰ আৰু কাষ চাপিব পাৰে: তলত কি সহায় কৰিব চাওক।}}",
     "use": "<b>{name}</b> {amount}: {supplies}।",
     "nearlyAsGood": "সেইটো নহোৱাকৈও মিল প্ৰায় সমান ভাল।",
@@ -580,7 +580,7 @@
     "usesHeading": "প্ৰতিটো উপকৰণে কি কৰে",
     "nearHeading": "ইয়াক কিমান কাষ পায়",
     "close": "কাষ: প্ৰতিটো oxide solver ৰ লক্ষ্যৰ ভিতৰত আছে, unity formula ত 0.02 বা silica ৰ দৰে ডাঙৰ amount ৰ 5% ৰ ভিতৰত।",
-    "fair": "ঠিকে: লক্ষ্যৰ কাষত, কিন্তু কিছু oxides ভুল: {list}।",
+    "fair": "ঠিকে: লক্ষ্যৰ কাষত, কিন্তু কিছু oxides অমিল: {list}।",
     "poor": "দুৰ্বল: কিছু oxides লক্ষ্যৰ পৰা বহু দূৰত, গতিকে এটা ভিন্ন glaze আশা কৰক: {list}।",
     "cannotBeNearer": "এই উপকৰণবোৰে ইয়াতকৈ বেছি কাষ পাব নোৱাৰে।",
     "couldBeNearer": "এই উপকৰণবোৰে কাষ পাব পাৰে: তলত কি সহায় কৰিব চাওক।",
@@ -593,7 +593,7 @@
     "verdictColumn": "কিমান কাষ",
     "verdicts": {
       "close": "কাষত",
-      "off": "ভুল",
+      "off": "অমিল",
       "far": "দূৰত"
     },
     "overall": {
@@ -676,14 +676,14 @@
     "firingFromBlock": "recipe ৰ firing ৰ পৰা ({bands})",
     "firingFromBlockText": "recipe ৰ firing ৰ পৰা: {bands}",
     "chooseAnother": "আন এটা বাছক",
-    "bothBands": "recipe ৰ firing {bands} লৈ বিস্তৃত, গতিকে প্ৰতিটো পাশাপাশি পৰীক্ষা কৰা হয়: এটা glaze দুয়োফালে কমেই একে আচৰণ কৰে।",
+    "bothBands": "recipe ৰ firing {bands} লৈ বিস্তৃত, গতিকে প্ৰতিটো কাষাকাষিকৈ পৰীক্ষা কৰা হয়: এটা glaze দুয়োফালে কমেই একে আচৰণ কৰে।",
     "fromFiring": "সংখ্যাবোৰ recipe ৰ firing ৰ বাবে: {band}। আন এটা পৰীক্ষা কৰিবলৈ ওপৰত এটা firing বাছক।"
   },
   "coneFit": {
     "cooler": "এই glaze ৰ ৰসায়ন {scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} ৰ বাবে এটা glaze তকৈ {looksLike, select, low {কম-firing} other {মধ্যম-firing}} glaze ৰ যেন অধিক লাগে।",
-    "coolerSoft": "এই glaze ৰ ৰসায়ন {scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} তকৈ কম তাপমাত্ৰাৰ firing ৰ ফালে হেলি থাকে, cone 6 ৰ কাষত, যদিও cone 6 আৰু cone 10 glaze ক ৰসায়নে কেৱল মোটামুটিভাৱে পৃথক কৰে।",
+    "coolerSoft": "এই glaze ৰ ৰসায়ন {scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} তকৈ অধিক শীতল firing ৰ ফালে হেলি থাকে, cone 6 ৰ কাষত, যদিও cone 6 আৰু cone 10 glaze ক ৰসায়নে কেৱল মোটামুটিভাৱে পৃথক কৰে।",
     "hotter": "এই glaze ৰ ৰসায়ন {scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} ৰ বাবে এটা glaze তকৈ {looksLike, select, high {উচ্চ-firing} other {মধ্যম-firing}} glaze ৰ যেন অধিক লাগে।",
-    "hotterSoft": "এই glaze ৰ ৰসায়ন {scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} তকৈ বেছি তাপমাত্ৰাৰ firing ৰ ফালে হেলি থাকে, cone 10 ৰ কাষত, যদিও cone 6 আৰু cone 10 glaze ক ৰসায়নে কেৱল মোটামুটিভাৱে পৃথক কৰে।",
+    "hotterSoft": "এই glaze ৰ ৰসায়ন {scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} তকৈ অধিক উত্তপ্ত firing ৰ ফালে হেলি থাকে, cone 10 ৰ কাষত, যদিও cone 6 আৰু cone 10 glaze ক ৰসায়নে কেৱল মোটামুটিভাৱে পৃথক কৰে।",
     "closer": "যিটো range ৰ বাবে ইয়াক দিয়া হৈছে, তাৰ ভিতৰত এই glaze ৰ ৰসায়ন {scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} ৰ প্ৰান্তৰ কাষলৈ অধিক।",
     "coolerSilica": "{scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} ত glaze ৰ সাধাৰণতে লগা তকৈ ইয়াত বেছি boron ({boron}) আছে, আৰু সাধাৰণতে থকা তকৈ কম silica ({silica}) আছে।",
     "coolerAlumina": "{scale, select, band {{band, select, low {কম firing} mid {মধ্যম firing} other {উচ্চ firing}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} ত glaze ৰ সাধাৰণতে লগা তকৈ ইয়াত বেছি boron ({boron}) আছে, আৰু কম alumina ({alumina}) আছে।",
@@ -778,7 +778,7 @@
     "badSg": "এটা SG 1 (পানীৰ) ৰ বেছি আৰু শুকান উপকৰণৰ {dry} ৰ কম হ'ব লাগে।",
     "badSgWater": "এটা SG 1 (পানীৰ) ৰ বেছি হ'ব লাগে।",
     "badDry": "শুকান উপকৰণৰ SG 1 ৰ বেছি হ'ব লাগে।",
-    "note": "পানী ওজন অনুসৰি: এটা litre ত এক kilogram ওজন, এটা US gallon প্ৰায় 8.3 lb। গণনাই যোগ কৰিবলগীয়া আয়তন ল'য়, যিটো প্ৰায় ঠিক, হুবহু নহয়: অলপ অলপকৈ পানী যোগ কৰক, নাড়ক, আৰু পুনৰ মাপক। একে SG ৰ দুটা glaze তথাপি বেলেগকৈ প্ৰবাহিত হ'ব পাৰে।",
+    "note": "পানী ওজন অনুসৰি: এটা litre ত এক kilogram ওজন, এটা US gallon প্ৰায় 8.3 lb। গণনাই যোগ কৰিবলগীয়া আয়তন লয়, যিটো প্ৰায় ঠিক, হুবহু নহয়: অলপ অলপকৈ পানী যোগ কৰক, নাড়ক, আৰু পুনৰ মাপক। একে SG ৰ দুটা glaze তথাপি বেলেগকৈ প্ৰবাহিত হ'ব পাৰে।",
     "saveTarget": "SG {sg} এই recipe ৰ লক্ষ্য হিচাপে সংৰক্ষণ কৰক",
     "targetSaved": "SG {sg} এই recipe ৰ লক্ষ্য। আপুনি সংৰক্ষণ কৰোঁতে ই recipe ৰ সৈতে ৰখা হয়।",
     "targetKept": "recipe ৰ লক্ষ্য SG {sg}।",
@@ -786,7 +786,7 @@
   },
   "import": {
     "title": "Recipe পেষ্ট কৰক",
-    "lead": "এটা website, এটা spreadsheet বা আপোনাৰ টোকাৰ পৰা recipe পেষ্ট কৰক। প্ৰতিটো শাৰী কেনেকৈ পঢ়া হ'ল আৰু কোন উপকৰণৰ বাবে ল'ওৱা হ'ল দেখিব, আৰু আপুনি কোৱাৰ আগলৈকে একো সংৰক্ষণ নহয়।",
+    "lead": "এটা website, এটা spreadsheet বা আপোনাৰ টোকাৰ পৰা recipe পেষ্ট কৰক। প্ৰতিটো শাৰী কেনেকৈ পঢ়া হ'ল আৰু কোন উপকৰণৰ বাবে লোৱা হ'ল দেখিব, আৰু আপুনি কোৱাৰ আগলৈকে একো সংৰক্ষণ নহয়।",
     "backToRecipes": "আপোনাৰ recipe লৈ ঘূৰক",
     "pasteHeading": "পেষ্ট কৰক",
     "pasteLabel": "পঢ়িবলগীয়া recipe",
@@ -795,12 +795,12 @@
     "gettingLibrary": "উপকৰণ আনি আছে…",
     "previewHeading": "কি পঢ়া হ'ল পৰীক্ষা কৰক",
     "tooLong": "{reason, select, lines {সেইটো {lines, number} শাৰীতকৈ বেছি।} other {সেইটো {chars, number} বা তাতকৈ বেছি অক্ষৰ।}} একো পঢ়া হোৱা নাই। একেবাৰে কম recipe পেষ্ট কৰক।",
-    "ambiguous": "এই paste ৰ {count, plural, =1 {এটা সংখ্যা} one {এটা সংখ্যা} other {কিছু সংখ্যা}} দুটা ধৰণে পঢ়িব পাৰি, যেনে “{example}”: {decimal, number} বা {group, number}। {count, plural, =1 {ইয়াক} one {ইয়াক} other {সিহঁতক}} কেনেকৈ পঢ়িব বাছক; আকৌ পঢ়িলে তলৰ শাৰীবোৰ সলনি হয়।",
+    "ambiguous": "এই paste ৰ {count, plural, =1 {এটা সংখ্যা} one {এটা সংখ্যা} other {কিছু সংখ্যা}} দুটা ধৰণে পঢ়িব পাৰি, যেনে “{example}”: {decimal, number} বা {group, number}। {count, plural, =1 {ইয়াক} one {ইয়াক} other {এইবোৰক}} কেনেকৈ পঢ়িব বাছক; আকৌ পঢ়িলে তলৰ শাৰীবোৰ সলনি হয়।",
     "readAsDecimal": "{example} ক {value, number} হিচাপে পঢ়ক",
     "readAsGroup": "{example} ক {value, number} হিচাপে পঢ়ক",
-    "spaced": "এই paste ৰ {count, plural, =1 {এটা সংখ্যা} one {এটা সংখ্যা} other {কিছু সংখ্যা}} দুটা ধৰণে পঢ়িব পাৰি, যেনে “{example}”: {group, number} হিচাপে, হাজাৰ আলগা কৰা এটা space সৈতে, বা {first} আৰু {last} আলগা হিচাপে। {count, plural, =1 {ইয়াক} one {ইয়াক} other {সিহঁতক}} কেনেকৈ পঢ়িব বাছক; আকৌ পঢ়িলে তলৰ শাৰীবোৰ সলনি হয়।",
-    "readSpacedApart": "{first} আৰু {last} আলগাকৈ পঢ়ক",
-    "joined": "এই paste ৰ {count, plural, =1 {এটা সংখ্যা} one {এটা সংখ্যা} other {কিছু সংখ্যা}} দুটা ধৰণে পঢ়িব পাৰি, যেনে “{example}”: এটা সংখ্যা {value, number} হিচাপে, বা দুটা column {first} আৰু {last} হিচাপে। {count, plural, =1 {ইয়াক} one {ইয়াক} other {সিহঁতক}} কেনেকৈ পঢ়িব বাছক; আকৌ পঢ়িলে তলৰ শাৰীবোৰ সলনি হয়।",
+    "spaced": "এই paste ৰ {count, plural, =1 {এটা সংখ্যা} one {এটা সংখ্যা} other {কিছু সংখ্যা}} দুটা ধৰণে পঢ়িব পাৰি, যেনে “{example}”: {group, number} হিচাপে, হাজাৰ পৃথক কৰা এটা space সৈতে, বা {first} আৰু {last} পৃথককৈ হিচাপে। {count, plural, =1 {ইয়াক} one {ইয়াক} other {এইবোৰক}} কেনেকৈ পঢ়িব বাছক; আকৌ পঢ়িলে তলৰ শাৰীবোৰ সলনি হয়।",
+    "readSpacedApart": "{first} আৰু {last} পৃথককৈ পঢ়ক",
+    "joined": "এই paste ৰ {count, plural, =1 {এটা সংখ্যা} one {এটা সংখ্যা} other {কিছু সংখ্যা}} দুটা ধৰণে পঢ়িব পাৰি, যেনে “{example}”: এটা সংখ্যা {value, number} হিচাপে, বা দুটা column {first} আৰু {last} হিচাপে। {count, plural, =1 {ইয়াক} one {ইয়াক} other {এইবোৰক}} কেনেকৈ পঢ়িব বাছক; আকৌ পঢ়িলে তলৰ শাৰীবোৰ সলনি হয়।",
     "readAsOneNumber": "{example} ক এটা সংখ্যা {value, number} হিচাপে পঢ়ক",
     "readAsColumns": "{first} আৰু {last} ক দুটা column হিচাপে পঢ়ক",
     "tooMany": "প্ৰথম {max} টা recipe দেখুওৱা হৈছে। এইবোৰ সংৰক্ষণ হ'লে বাকীবোৰ পেষ্ট কৰক।",
@@ -906,8 +906,8 @@
       "cautions": "সতৰ্কতা",
       "coneFit": "Cone fit",
       "fits": "ইয়াৰ বিৰুদ্ধে একো নাই",
-      "cooler": "কম তাপমাত্ৰাৰ যেন লাগে",
-      "hotter": "বেছি তাপমাত্ৰাৰ যেন লাগে",
+      "cooler": "অধিক শীতল যেন লাগে",
+      "hotter": "অধিক উত্তপ্ত যেন লাগে",
       "skipped": "বিচাৰ কৰা হোৱা নাই"
     },
     "chooseAll": "প্ৰতিটো tile বাছক",
@@ -960,11 +960,11 @@
   },
   "share": {
     "heading": "কেৱল পঢ়িব পৰা link শ্বেয়াৰ কৰক",
-    "what": "link থকা যিকোনো কোঁকে আপুনি ৰখা ধৰণে এই recipe চাব পাৰে, ইয়াৰ unity formula আৰু হিচাপ সহ, account নোলাগে। সিহঁতে ইয়াক সলনি কৰিব নোৱাৰে, আৰু সিহঁতে কেতিয়াও আপোনাৰ email, আপোনাৰ account বা কোনো দাম নেদেখে। Search engines এ ইয়াক তালিকাভুক্ত নকৰে।",
+    "what": "link থকা যিকোনো কোনেও আপুনি ৰখা ধৰণে এই recipe চাব পাৰে, ইয়াৰ unity formula আৰু হিচাপ সহ, account অবিহনে। সিহঁতে ইয়াক সলনি কৰিব নোৱাৰে, আৰু সিহঁতে কেতিয়াও আপোনাৰ email, আপোনাৰ account বা কোনো দাম নেদেখে। Search engines এ ইয়াক তালিকাভুক্ত নকৰে।",
     "notes": "Recipe ৰ টোকাও দেখুৱাওক",
     "make": "এটা link বনাওক",
     "makeNew": "এটা নতুন link বনাওক",
-    "makeNewNote": "এটা নতুন link এইটোৰ ঠাই লয়: পুৰণি link কাম নকৰে।",
+    "makeNewNote": "এটা নতুন link এইটোৰ ঠাই লয়: পুৰণি link এ কাম কৰা বন্ধ কৰে।",
     "stop": "শ্বেয়াৰ বন্ধ কৰক",
     "linkLabel": "Link",
     "copy": "কপি কৰক",
@@ -1051,10 +1051,10 @@
     },
     "helpSummary": "Firing ৰ বিষয়ে",
     "help": {
-      "cone": "যি cone ত আপুনি এই glaze fire কৰিছে। Cones এ heatwork (সময় আৰু তাপমাত্ৰা) মাপে, কেৱল তাপমাত্ৰা নহয়, গতিকে cone 06 এ cone 6 তকৈ বহুত কম গৰম।",
+      "cone": "যি cone ত আপুনি এই glaze fire কৰিছে। Cones এ heatwork (সময় আৰু তাপমাত্ৰা) মাপে, কেৱল তাপমাত্ৰা নহয়, গতিকে cone 06, cone 6 তকৈ বহুত বেছি শীতল।",
       "range": "যদি ই এটা range ত কাম কৰে, সৰ্বনিম্ন আৰু সৰ্বোচ্চ cone দিয়ক, আৰু আপুনি প্ৰকৃততে fire কৰা cones টিক দিয়ক: test কৰা cone প্ৰথমে দেখা যায়। এটা glaze প্ৰতিটো প্ৰান্তত বেলেগকৈ দেখা যাব পাৰে, আৰু বেলেগকৈ আচৰণ কৰিব পাৰে।",
       "convert": "Cone টো আপুনি দিয়া ধৰণেই ৰখা হয়। আন scale বা তাপমাত্ৰালৈ যিকোনো ৰূপান্তৰ আনুমানিক: এটা cone এ বেলেগ heating হাৰত বেলেগ তাপমাত্ৰাত বেঁকে, আৰু একে সংখ্যাৰ SK আৰু Orton cones একে নহয়।",
-      "move": "এটা glaze আন এটা cone লৈ সলনি কৰাৰ অৰ্থ সাধাৰণতে সেইটো পুনৰ গঢ়া, কেৱল বেছি বা কম গৰমত fire কৰা নহয়। আন এটা cone ৰ বাবে Duplicate ত দুয়োটা সংস্কৰণ ৰখা হয়।"
+      "move": "এটা glaze আন এটা cone লৈ সলনি কৰাৰ অৰ্থ সাধাৰণতে সেইটো পুনৰ গঢ়া, কেৱল অধিক গৰম বা শীতলত fire কৰা নহয়। আন এটা cone ৰ বাবে Duplicate ত দুয়োটা সংস্কৰণ ৰখা হয়।"
     },
     "temperatureProblem": "{min} ৰ পৰা {max} লৈ এটা তাপমাত্ৰা দিয়ক।",
     "rateProblem": "হাৰ প্ৰতি ঘণ্টাত ডিগ্ৰীৰ এটা পূৰ্ণসংখ্যা হিচাপে দিয়ক।",
@@ -1093,7 +1093,7 @@
     "duplicate": "আন এটা cone ৰ বাবে প্ৰতিলিপি",
     "duplicateName": "আন এটা cone ৰ বাবে {title} ৰ প্ৰতিলিপি",
     "duplicateTitle": "{title} (আন cone)",
-    "duplicateNote": "{title} ৰ এটা প্ৰতিলিপি, এতিয়াও সংৰক্ষণ কৰা নাই: Firing ত ইয়াৰ নতুন cone বাছক। glaze টো আন cone লৈ সলনি কৰাৰ অৰ্থ সাধাৰণতে ইয়াক পুনৰ গঢ়া, কেৱল বেছি বা কম গৰমত fire কৰা নহয়, গতিকে limits পৰীক্ষা কৰক আৰু test কৰক।"
+    "duplicateNote": "{title} ৰ এটা প্ৰতিলিপি, এতিয়াও সংৰক্ষণ কৰা নাই: Firing ত ইয়াৰ নতুন cone বাছক। glaze টো আন cone লৈ সলনি কৰাৰ অৰ্থ সাধাৰণতে ইয়াক পুনৰ গঢ়া, কেৱল অধিক গৰম বা শীতলত fire কৰা নহয়, গতিকে limits পৰীক্ষা কৰক আৰু test কৰক।"
   },
   "firings": {
     "heading": "Firing logs",
@@ -1109,7 +1109,7 @@
     "choose": "link কৰিবলৈ এটা firing log",
     "link": "Link",
     "fill": "এই logs য়ে নাম দিয়া cones টিক দিয়ক: {cones}",
-    "replaceAsk": "Test হিচাপে {now} টিক দিয়া হৈছে। সেইটো logs য়ে নাম দিয়া cones ৰে সলনি কৰিব, {logs}?",
+    "replaceAsk": "Test হিচাপে {now} টিক দিয়া হৈছে। সেইটো logs এ নাম দিয়া cones ৰে সলনি কৰিব নে, {logs}?",
     "replace": "সলনি কৰক",
     "keep": "যেনেকৈ আছে তেনেকৈ ৰাখক"
   },

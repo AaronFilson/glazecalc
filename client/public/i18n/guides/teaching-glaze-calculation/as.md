@@ -156,7 +156,7 @@ Label: Worksheet 2
 ### লক্ষ্যসমূহ
 
 - unity formula (ゼーゲル式, Seger formula) ৰ তিনিটা স্তম্ভ পঢ়ক: fluxes, stabilizer, glass former.
-- silica–alumina chart ত এটা glaze বিচাৰক, আৰু chart এ কি কব পাৰে আৰু কি নোৱাৰে সেয়া জানক.
+- silica–alumina chart ত এটা glaze বিচাৰক, আৰু chart এ কি ক'ব পাৰে আৰু কি নোৱাৰে সেয়া জানক.
 - সাজু glaze এটাত খোজত ৰং দিয়ক, আৰু ইয়াক নথিভুক্ত কৰক.
 
 ### প্ৰস্তুতি
@@ -357,7 +357,7 @@ Label: Defects
 ### Glazecalc ত
 
 1. [recipe পৃষ্ঠা](/recipe) ত আপোনাৰ এটা glaze ৰ বাবে **Limits** পেনেল, আৰু ইয়াৰ হিচাপ কৰা expansion পঢ়ক.
-2. recipe টো কপি কৰক, কিছু feldspar ৰ সলনি whiting সলনি কৰক, আৰু দুয়োটা **তুলনা কৰক**: expansion কোন দিশে গ'ল?
+2. recipe টো কপি কৰক, কিছু feldspar ৰ ঠাইত whiting লগাওক, আৰু দুয়োটা **তুলনা কৰক**: expansion কোন দিশে গ'ল?
 
 ### Worksheet
 
@@ -373,7 +373,7 @@ Label: Worksheet 6
 
 - কোনটো defect এনে এটা glaze ৰ পৰা হয় যি ইয়াৰ body তকৈ বেছি সংকুচিত হয়, আৰু প্ৰথম প্ৰতিকাৰ কি?
 - shivered ware খাদ্যৰ বাবে কেতিয়াও কিয় ব্যৱহাৰ কৰিব নালাগে?
-- এটা গণনাই আপোনাক কব পাৰেনে যে এটা glaze খাদ্যৰ বাবে সুৰক্ষিত? কিহে পাৰে?
+- এটা গণনাই আপোনাক ক'ব পাৰেনে যে এটা glaze খাদ্যৰ বাবে সুৰক্ষিত? কিহে পাৰে?
 
 ## প্ৰিণ্ট কৰিবলৈ tile maps {#tile-maps}
 

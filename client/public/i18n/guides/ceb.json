@@ -13,9 +13,9 @@
   "list": {
     "title": "Mga giya",
     "lead": "Yano nga mga giya para sa bag-ong mga potter: gikan sa unsa ang glaze hangtod sa pagpaputok niini, ug pagpabilin nga luwas ang tanan samtang nagtrabaho.",
-    "note": "Kini nga mga giya nagtigum sa gipatik sa mga tiggama, mga ahensya sa kaluwasan ug mga bihasang potter, uban ang mga tinubdan sa katapusan sa matag usa. Sinugdanan lamang kini, dili pulli sa safety data sheet sa imong mga materyales, sa manwal sa imong kiln o sa lokal nga mga balaod.",
+    "note": "Kini nga mga giya nagtigum sa gipatik sa mga tiggama, mga ahensya sa kaluwasan ug mga bihasang potter, uban ang mga tinubdan sa katapusan sa matag usa. Sinugdanan lamang kini, dili puli sa safety data sheet sa imong mga materyales, sa manwal sa imong kiln o sa lokal nga mga balaod.",
     "glazingBasics": {
-      "title": "Glazing gikan sa sukaranan",
+      "title": "Glazing gikan sa sinugdanan",
       "text": "Unsa ang glaze, giunsa kini pagtunaw, ug ang matag pulong nga imong makit-an sa resipe o sa bag, gipatin-aw."
     },
     "makingAGlaze": {
@@ -68,7 +68,7 @@
     "for": "Para sa",
     "call": "Tawag",
     "notes": "Mga oras ug nota",
-    "emergency": "Emergency: walay malay, dili mginhawa, kombulsyon",
+    "emergency": "Emergency: walay malay, dili moginhawa, kombulsyon",
     "poisonAdvice": "{who, select, children {Tambag sa lason: {name} (mga bata lamang)} other {Tambag sa lason: {name}}}",
     "or": "o {number}",
     "orCall": "o <link>{number}</link>",
@@ -140,7 +140,7 @@
     "kind": {
       "binding": "Gipugos nga limitasyon.",
       "indicative": "Giya nga limitasyon: usa ka bili sa giya, dili legal nga taas nga limitasyon.",
-      "assessment": "An assessment criterion, not a binding limit.",
+      "assessment": "Usa ka sukdanan sa pagtasa, dili gipugos nga limitasyon.",
       "control": "Control concentration (管理濃度): ang yardstick sa paghukom sa hangin sa lugar sa trabaho gikan sa mga sukod didto, dili limitasyon sa kung unsa ang ginaginhawa sa usa ka tawo."
     },
     "setBy": "Gitakda sa <link>{law}</link>.",
@@ -171,8 +171,8 @@
     "lead": "Lead",
     "cadmium": "Cadmium",
     "category": {
-      "flat": "Pieces that cannot be filled, or no deeper than 25 mm",
-      "fillable": "Other pieces that can be filled",
+      "flat": "Mga piyesa nga dili mapuno, o dili molapas sa 25 mm ang giladmon",
+      "fillable": "Ubang piyesa nga mapuno",
       "cooking": "Cooking ware sa bisan unsang gidak-on; mga sudlanan sa pagputos ug pagtipig nga labaw sa 3 L",
       "rimBand": "Ang ngilit sa piyesa nga gamiton sa pag-inom: usa ka 2 cm nga banda, sulod ug gawas",
       "rimArticle": "Ang ngilit sa piyesa nga gamiton sa pag-inom: usa ka 20 mm nga banda sa gawas sa ibabaw nga ngilit, kada piyesa",
@@ -232,7 +232,7 @@
     "euRules": "Ang mga balaod sa EU magamit dinhi.",
     "law": "Gitakda sa <link>{law}</link>.",
     "inForce": "Magamit gikan sa {date}.",
-    "atMost": "Ang piyesa makapasar kung dili kini mogawas labaw sa limitasyon: ang balaod nagsulti og “labing dako”.",
+    "atMost": "Ang piyesa makapasar kung dili kini mogawas labaw sa limitasyon: ang balaod nagsulti og “labing taas”.",
     "ppm": "Ang ppm dinhi mao ang milligrams kada litro sa test solution (mg/L).",
     "unknown": "Wala pa namo makumpirma ang mga balaod sa {region}.",
     "none": "Walay balaod sa {region} nga nagtakda ug limitasyon sa lead ug cadmium nga mahimong mogawas gikan sa napaputok nga piyesa (gisusi {date}).",

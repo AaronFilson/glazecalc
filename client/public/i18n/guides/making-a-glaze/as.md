@@ -20,7 +20,7 @@ Recipe ৰ পৰা **raw materials** (গুড়ি কৰা খনিজ, 
 - **এটা respirator, ৰবৰৰ গ্লভছ, এটা স্পঞ্জ আৰু এটা mop।**
 
 > [!WARNING]
-> **শুকনা glaze powder এটা ধূলিৰ বিপদ।** শুকনা glaze ৰ 10 ৰ পৰা 60% পৰ্যন্ত crystalline silica থাকিব পাৰে, আৰু UK ৰ Health and Safety Executive (HSE) এ সতৰ্ক কৰে যে ইয়াৰ ধূলি সাধাৰণ পোহৰত দেখা নাযায়। কম উচ্চতাৰ পৰা মৃদুভাৱে চামচেৰে তোলক, ঢাকনি বন্ধ ৰাখক, যিমান সোনকালে সম্ভৱ powder ভিজাওক, আৰু ভিজা অৱস্থাতে পৰিষ্কাৰ কৰক, কেতিয়াও ঝাড়ুৰে নহয়। Powder শুকনা থকাৰ সময়ত ভালদৰে লগা respirator পিন্ধক (US ত N95 বা P100, UK আৰু EU ত FFP2 বা FFP3, অষ্ট্ৰেলিয়া আৰু নিউজিলেণ্ডত P2 বা P3)। [safe mixing guide](/guides/safe-mixing) এ ধূলি, respirator আৰু পৰিষ্কাৰ কৰাৰ বিষয়ে সম্পূৰ্ণকৈ লিখিছে।
+> **শুকনা glaze powder এটা ধূলিৰ বিপদ।** শুকনা glaze ৰ 10 ৰ পৰা 60% পৰ্যন্ত crystalline silica থাকিব পাৰে, আৰু UK ৰ Health and Safety Executive (HSE) এ সতৰ্ক কৰে যে ইয়াৰ ধূলি সাধাৰণ পোহৰত দেখা নাযায়। কম উচ্চতাৰ পৰা মৃদুভাৱে চামচেৰে তোলক, ঢাকনি বন্ধ ৰাখক, যিমান সোনকালে সম্ভৱ powder ভিজাওক, আৰু ভিজা অৱস্থাতে পৰিষ্কাৰ কৰক, কেতিয়াও ঝাড়ুৰে নহয়। Powder শুকনা থকাৰ সময়ত ভালদৰে লগা respirator পিন্ধক (US ত N95 বা P100, UK আৰু EU ত FFP2 বা FFP3, অষ্ট্ৰেলিয়া আৰু নিউজিলেণ্ডত P2 বা P3)। [নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল](/guides/safe-mixing) এ ধূলি, respirator আৰু পৰিষ্কাৰ কৰাৰ বিষয়ে সম্পূৰ্ণকৈ লিখিছে।
 
 ## Materials কিনা {#buying-materials}
 
@@ -58,17 +58,17 @@ Label: আৰম্ভণিৰ সংগ্ৰহ
 
 Analysis বোৰ গড় মান, প্ৰতিশ্ৰুতি নহয়। Valentine Clays ই তেওঁলোকৰ flint data sheet ত "গড় মান। এইবোৰ specification ৰ প্ৰতিনিধিত্ব নকৰে" বুলি ছপা কৰে, আৰু Glazy ৰ Custer feldspar ৰ বিভিন্ন বছৰৰ analysis ত silica প্ৰায় 68.5% ৰ পৰা 72.4% লৈ। আমি পৰামৰ্শ দিওঁ যে প্ৰতিটো বস্তাৰ **lot number** (ইয়াৰ batch code) আপোনাৰ records ত লিখক, যাতে এটা বিশ্বাসযোগ্য glaze ৰ পৰিবৰ্তন material ৰ পৰা আহিছে নে নাই জানিব পাৰে।
 
-UK ৰ Health and Safety Executive (HSE) এ সতৰ্ক কৰে যে crystalline silica ক "ভুলভাৱে 'amorphous silica' বুলি লেবেল কৰিব পাৰি"। আৰু SDS টো powder ৰ বিষয়ে, pot ৰ নহয়: fire কৰা glaze খাদ্যৰ বাবে নিৰাপদ নে নহয় সেই বিষয়ে ই একো নক'ব। কেৱল fire কৰা pot ৰ laboratory leach test এ (pot ৰ পৰা ধাতু কিমান ওলায় সেই পৰীক্ষা) সেইটো দেখুৱাব পাৰে।
+UK ৰ Health and Safety Executive (HSE) এ সতৰ্ক কৰে যে crystalline silica ক "ভুলভাৱে 'amorphous silica' বুলি লেবেল কৰিব পাৰি"। আৰু SDS টো powder ৰ বিষয়ে, pot ৰ নহয়: fire কৰা glaze খাদ্যৰ বাবে নিৰাপদ নে নহয় সেই বিষয়ে ই একো নকয়। কেৱল fire কৰা pot ৰ laboratory leach test এ (pot ৰ পৰা ধাতু কিমান ওলায় সেই পৰীক্ষা) সেইটো দেখুৱাব পাৰে।
 
 ### নাম সলনি হয়, গতিকে chemistry চাই কিনক
 
 খনি বন্ধ হোৱাৰ লগে লগে brand নাম আহে আৰু যায়। Custer feldspar, যিটো South Dakota ত 75 বছৰতকৈ অধিক সময় ধৰি খনন কৰা হৈছিল, 2023 ৰ শেষৰ ফালে শেষ হৈ গ'ল। Clay Art Center এ G-200 AU আৰু Mahavir লৈ সলনি কৰোঁতে, সিহঁতৰ প্ৰায় আধাখিনি glaze ক সমন্বয় কৰিবলগীয়া হ'ল। G-200 আৰু G-200 HP ও শেষ হৈ গ'ল, আৰু Laguna এতিয়া Mahavir আমদানি কৰে, যাৰ chemistry G-200 ৰ কাষৰ।
 
-**Gerstley Borate**, বহুতো পুৰণি recipe ত থকা এটা প্ৰাকৃতিক boron খনিজ, ইয়াৰ খনি 2000 চনত বন্ধ হোৱাৰ পৰা দুৰ্লভ হৈ আছে, যদিও New Mexico Clay এ নৱেম্বৰ 2025 ত জনাইছিল যে Laguna এ "Gerstley Borate Original" যোগান দিছে। সূত্ৰবোৰে **Gillespie Borate** ক বদলি হিচাপে লৈ মতভেদ কৰে। ইয়াৰ প্ৰস্তুতকাৰকে ইয়াক pound-for-pound হিচাপে বিক্ৰী কৰে। Berkeley Potters Studio এ কয় যে ই "প্ৰত্যক্ষ বদলি নহয়", আৰু Digitalfire এ পায় যে ইয়ে glaze ৰ color সলনি কৰে। নিৰাপদ পথ হৈছে দুটাক ইয়াদেৰ oxides অনুসৰি তুলনা কৰা, তাৰ পিছত পৰীক্ষা কৰা।
+**Gerstley Borate**, বহুতো পুৰণি recipe ত থকা এটা প্ৰাকৃতিক boron খনিজ, ইয়াৰ খনি 2000 চনত বন্ধ হোৱাৰ পৰা দুৰ্লভ হৈ আছে, যদিও New Mexico Clay এ নৱেম্বৰ 2025 ত জনাইছিল যে Laguna এ "Gerstley Borate Original" যোগান দিছে। সূত্ৰবোৰে **Gillespie Borate** ক বদলি হিচাপে লৈ মতভেদ কৰে। ইয়াৰ প্ৰস্তুতকাৰকে ইয়াক pound-for-pound হিচাপে বিক্ৰী কৰে। Berkeley Potters Studio এ কয় যে ই "প্ৰত্যক্ষ বদলি নহয়", আৰু Digitalfire এ পায় যে ইয়ে glaze ৰ color সলনি কৰে। নিৰাপদ পথ হৈছে দুটাক সিহঁতৰ oxides অনুসৰি তুলনা কৰা, তাৰ পিছত পৰীক্ষা কৰা।
 
 অঞ্চলভেদে নামো বেলেগ। উত্তৰ আমেৰিকাত **flint**, quartz আৰু silica একে গুড়ি কৰা silica বুজায়, আৰু Digitalfire এ কয় যে supplier সকলৰ পৰা আপুনি সম্ভৱতঃ আচল flint powder নাপায়। UK ত flint ৰ নিজৰ উৎপাদন আছে: Valentine ৰটো calcined (গৰম কৰা) silica। দুয়োটা প্ৰায় বিশুদ্ধ silica, গতিকে আমি আশা কৰোঁ যে সিহঁত ওচৰা-উচৰি হ'ব, কিন্তু analysis পৰীক্ষা কৰক। Kaolin ৰ বাবে Glazy এ কয় যে এটাৰ সলনি এটা সমান পৰিমাণে বদলোৱা, যেনে china clay ৰ সলনি EPK, "প্ৰায়ে ভালদৰে কাম কৰে, বিশেষকৈ যেতিয়া পৰিমাণ \<10% হয়"।
 
-বহুতো recipe এ এটা দেশত বিক্ৰী হোৱা কিন্তু আনটোত নহোৱা materials ৰ নাম লয়। তলৰ তালিকাত Glazecalc ৰ library ৰ প্ৰতিটো material লোৱা হৈছে যিটো আপুনি য'ত কিনে সেইখনত বিক্ৰী নহয়, আৰু analysis অনুসৰি ইয়াৰ শ্ৰেণীৰ আটাইতকৈ ওচৰৰ যিটো বিক্ৰী হয় সেইটো বিচাৰি উলিওৱা হৈছে। অংকটো হৈছে দুটাৰ মাজৰ দূৰত্ব: প্ৰতি 100 g material ত, fire কৰা oxides কিমান গ্ৰাম পৃথক, সকলো oxide ৰ যোগফল। প্ৰায় 15 g ৰ ভিতৰত, এটাই প্ৰথম পৰীক্ষাত আনটোৰ ঠাই ল'ব পাৰে। নামবোৰত প্ৰস্তুতকাৰক আৰু দোকানৰ নিজৰ code থাকে, গতিকে নামেৰে সিহঁতক বিচাৰিব পাৰে।
+বহুতো recipe এ এটা দেশত বিক্ৰী হোৱা কিন্তু আনটোত নহোৱা materials ৰ নাম লয়। তলৰ তালিকাত Glazecalc ৰ library ৰ প্ৰতিটো material লোৱা হৈছে যিটো আপুনি য'ত কিনে তাত বিক্ৰী নহয়, আৰু analysis অনুসৰি ইয়াৰ শ্ৰেণীৰ আটাইতকৈ ওচৰৰ যিটো বিক্ৰী হয় সেইটো বিচাৰি উলিওৱা হৈছে। অংকটো হৈছে দুটাৰ মাজৰ দূৰত্ব: প্ৰতি 100 g material ত, fire কৰা oxides কিমান গ্ৰাম পৃথক, সকলো oxide ৰ যোগফল। প্ৰায় 15 g ৰ ভিতৰত, এটাই প্ৰথম পৰীক্ষাত আনটোৰ ঠাই ল'ব পাৰে। নামবোৰত প্ৰস্তুতকাৰক আৰু দোকানৰ নিজৰ code থাকে, গতিকে নামেৰে সিহঁতক বিচাৰিব পাৰে।
 
 ::local-equivalents
 
@@ -79,7 +79,7 @@ UK ৰ Health and Safety Executive (HSE) এ সতৰ্ক কৰে যে cr
 
 ### শুকনা materials
 
-Powder বোৰ শুকনা ৰাখক, ঢাকনি থকা container ত, যিবোৰ scoop নকৰা সময়ত বন্ধ থাকে; Glazy এ airtight container ৰ পৰামৰ্শ দিয়ে। গভীৰ bin ৰ বাবে কম container বাছক: UK ৰ Health and Safety Executive (HSE) এ লক্ষ্য কৰে যে গভীৰ bin ত মানুহ ভিতৰলৈ ঝুঁকিব লাগে, আৰু ধূলি তললৈ বেছি দূৰ পৰে। তলত mop কৰিব পৰা হ'বলৈ এটা শেলফত ৰাখক। Soda ash আৰু Cornish stone এ বতাহৰ আৰ্দ্ৰতা শোষণ কৰে। এজন forum potter এ এইবোৰক প্ৰায় {{50 °C; 122 °F}} ত baking sheet ত শুকায়, আৰু সতৰ্ক কৰে যে পাতল paint বালতি এটা শীতল garage ত ফাটিব পাৰে। আমি পৰামৰ্শ দিওঁ যে soluble materials (soda ash, borax, lithium carbonate, আৰু Gerstley Borate ৰ দৰে raw borates) airtight আৰু ঘৰৰ ভিতৰত ৰাখক।
+Powder বোৰ শুকনা ৰাখক, ঢাকনি থকা container ত, যিবোৰ scoop নকৰা সময়ত বন্ধ থাকে; Glazy এ airtight container ৰ পৰামৰ্শ দিয়ে। গভীৰ bin ৰ বাবে কম container বাছক: UK ৰ Health and Safety Executive (HSE) এ লক্ষ্য কৰে যে গভীৰ bin ত মানুহ ভিতৰলৈ হালিব লাগে, আৰু ধূলি তললৈ বেছি দূৰ পৰে। তলত mop কৰিব পৰা হ'বলৈ এটা শেলফত ৰাখক। Soda ash আৰু Cornish stone এ বতাহৰ আৰ্দ্ৰতা শোষণ কৰে। এজন forum potter এ এইবোৰক প্ৰায় {{50 °C; 122 °F}} ত baking sheet ত শুকায়, আৰু সতৰ্ক কৰে যে পাতল paint বালতি এটা শীতল garage ত ফাটিব পাৰে। আমি পৰামৰ্শ দিওঁ যে soluble materials (soda ash, borax, lithium carbonate, আৰু Gerstley Borate ৰ দৰে raw borates) airtight আৰু ঘৰৰ ভিতৰত ৰাখক।
 
 ### মিহলোৱা glaze
 
@@ -144,7 +144,7 @@ Derek Au এ এটা বাটিত আলগা আলগা ৰাশিত
 5. শুকনা ঠাই বা ঢিপ নোহোৱালৈকে মিহলাওক।
 6. এইটো দুবাৰ sieve কৰক (তলত চাওক)।
 7. ঢাকি ৰাতিটো ৰাখক, তাৰ পিছত আকৌ মিহলাওক আৰু তলত শক্ত স্তৰ আছে নে নাই পৰীক্ষা কৰক।
-8. Specific gravity মাপক, আৰু লক্ষ্যত পোঁহৰালৈকে অলপ অলপকৈ পানী যোগ কৰক। আপোনাৰ glaze ৰ নিজৰ dry SG জানিবলৈ, সম্পূৰ্ণ slurry টোও ওজন কৰক (তলত চাওক)।
+8. Specific gravity মাপক, আৰু লক্ষ্য নোপোৱালৈকে অলপ অলপকৈ পানী যোগ কৰক। আপোনাৰ glaze ৰ নিজৰ dry SG জানিবলৈ, সম্পূৰ্ণ slurry টোও ওজন কৰক (তলত চাওক)।
 9. বালতিটোত লেবেল লগাওক, আৰু কি কৰিলে লিখি ৰাখক।
 10. ভিজা অৱস্থাত পৰিষ্কাৰ কৰক: মজিয়াত mop কৰক, আৰু প্ৰতিটো পৃষ্ঠ মোছক, material container ৰ বাহিৰৰ ফালেও।
 
@@ -186,7 +186,7 @@ Label: Specific gravity ৰ লক্ষ্য
 | ব্যৱহাৰ  | Digitalfire আৰু Glazy                                                                                                                                   | Potclays (UK)                               | নিৰাপদ আৰম্ভণি বিন্দু                                           |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | --------------------------------------------------------------- |
 | Dipping  | {{SG 1.40}} (5 সেকেণ্ডৰ dip ৰ বাবে) ৰ পৰা {{SG 1.50}} (1 সেকেণ্ডৰ dip ৰ বাবে); gel কৰা, ঘৰত মিহলোৱা glaze ৰ বাবে {{SG 1.43–1.45}} সৰ্বোত্তম             | Clear {{SG 1.46–1.48}}; colored {{SG 1.61}} | {{SG 1.45}}; ধাৰা হৈ নামিলে {{SG 1.43}} লৈ পাতল কৰক আৰু gel কৰক |
-| Brushing | {{SG 1.25}} (পাতল clear) ৰ পৰা {{SG 1.55}} (ঘন ৰঙৰ detail)                                                                                              | {{SG 1.71–1.81}}                            | উৎপাদনৰ নিৰ্দেশ মানক; CMC gum বা brushing medium ব্যৱহাৰ কৰক    |
+| Brushing | {{SG 1.25}} (পাতল clear) ৰ পৰা {{SG 1.55}} (ঘন ৰঙৰ detail)                                                                                              | {{SG 1.71–1.81}}                            | উৎপাদনৰ নিৰ্দেশ মানি চলক; CMC gum বা brushing medium ব্যৱহাৰ কৰক |
 | Spraying | কোনো সংখ্যা নাই; Ceramic Arts Network ৰ বাবে লিখা Hopper এ কয় যে ইয়াক বহুত পাতল কৰিব লাগে, deflocculant ৰে (এটা additive যিয়ে slurry ক বেছি তৰল কৰে) | {{SG 1.71}}                                 | কোনো নিৰ্ভৰযোগ্য সংখ্যা নাই; কেৱল spray booth ত spray কৰক       |
 
 চকুৰে dipping glaze পৰীক্ষা কৰিবলৈ, AMACO এ 5 সেকেণ্ডৰ বাবে dip কৰে আৰু US dime ৰ প্ৰায় সমান ঘনৰ coat বিচাৰে। Digitalfire এ 5 সেকেণ্ডৰ বাবে dip কৰা tile পৰীক্ষাৰ বাবে fire কৰে।
@@ -250,7 +250,7 @@ Derek Au তিনিটা পদক্ষেপত আগবাঢ়ে: 50 �
 - প্ৰতিটো tile একেটা kiln load ত।
 - fire কৰাৰ আগতে প্ৰতিটো tile ত এটা চিহ্ন, stamp, খোদাই বা underglaze pencil ৰে। Fire কৰা tile সমান দেখা যায়, আৰু fire কৰাৰ আগৰ চিহ্ন kiln ৰ মাজেৰে টিকি থাকে, গতিকে প্ৰতিটো tile কোনটো recipe ৰ সেইটো সদায় জানিব পাৰি।
 
-আমি খাড়াকৈ থকা tile ৰ পৰামৰ্শ দিওঁ, কাৰণ সমতল tile এ glaze কিমান দূৰ চলে সেইটো লুকুৱায়; এটা textured band ৰে দেখুৱায় যে glaze ধাৰত কেনেকৈ ভাঙে, আৰু এটা খালী foot। প্ৰতিটোক এটা সৰু dish বা bisque ৰ টুকুৰাত, বা kiln-wash কৰা শেলফত ৰাখক, drip ধৰিবলৈ। **Witness cone** এটা সৰু ceramic cone, যিটো যথেষ্ট তাপ পালে বাঁকি যায়, সেইটো tile ৰ কাষত ৰাখক যাতে সিহঁতে কি পালে দেখুৱায়; [firing guide](/guides/firing) এ cone বুজাইছে। প্ৰতিটো tile ক এটা চুটি code দিয়ক, আৰু ইয়াক আপোনাৰ records ত recipe ৰ কাষত লিখক। Ceramic Arts Network ৰ বাবে লিখা Willers এ সংখ্যা আৰু আখৰ ব্যৱহাৰ কৰে, আৰু notebook ৰ আগত সেই system টো নিজে লিখে।
+আমি খাড়াকৈ থকা tile ৰ পৰামৰ্শ দিওঁ, কাৰণ সমতল tile এ glaze কিমান দূৰ চলে সেইটো লুকুৱায়; এটা textured band ৰে দেখুৱায় যে glaze ধাৰত কেনেকৈ ভাঙে, আৰু এটা খালী foot। প্ৰতিটোক এটা সৰু dish বা bisque ৰ টুকুৰাত, বা kiln-wash কৰা শেলফত ৰাখক, drip ধৰিবলৈ। **Witness cone** এটা সৰু ceramic cone, যিটো যথেষ্ট তাপ পালে বাঁকি যায়, সেইটো tile ৰ কাষত ৰাখক যাতে সিহঁতে কি পালে দেখুৱায়; [এটা সাধাৰণ kiln ত firing](/guides/firing) এ cone বুজাইছে। প্ৰতিটো tile ক এটা চুটি code দিয়ক, আৰু ইয়াক আপোনাৰ records ত recipe ৰ কাষত লিখক। Ceramic Arts Network ৰ বাবে লিখা Willers এ সংখ্যা আৰু আখৰ ব্যৱহাৰ কৰে, আৰু notebook ৰ আগত সেই system টো নিজে লিখে।
 
 ### Line blend
 
@@ -277,7 +277,7 @@ Label: Line blend ৰ উদাহৰণ
 এই পদ্ধতিত সাৱধানে অংক কৰা, সমান SG ৰ ভালদৰে মিহলোৱা প্ৰান্ত, আৰু এটা সঠিক scale লাগে। Derek Au এ আয়তনৰ সলনি ওজনেৰেও মিহলায়। **Triaxial blend** এ তিনিটা প্ৰান্তৰে একেই কাম কৰে, যিবোৰ এটা ত্ৰিভুজত সজোৱা হয়।
 
 > [!NOTE]
-> এটা পদক্ষেপ আশা জনোৱা হ'লে, [recipe page](/recipe) ত **Save as a copy** এ সেইটো নিজস্ব recipe হিচাপে ৰাখে আৰু মূলটো যেনেকৈ আছিল তেনেকৈ ৰাখে।
+> এটা পদক্ষেপ আশাপ্ৰদ হ'লে, [recipe page](/recipe) ত **Save as a copy** এ সেইটো নিজস্ব recipe হিচাপে ৰাখে আৰু মূলটো যেনেকৈ আছিল তেনেকৈ ৰাখে।
 
 ## Records ৰাখা {#records}
 

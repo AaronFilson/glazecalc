@@ -43,7 +43,7 @@
       },
       "advice": {
         "title": "Tambag sa glaze",
-        "text": "Mga tip sa paghalo, paglaglag ug pagpaputok, ug imong kaugalingong tambag."
+        "text": "Mga tip sa paghalo, pag-glaze ug pagpaputok, ug imong kaugalingong tambag."
       },
       "guides": {
         "title": "Mga giya",
@@ -71,8 +71,8 @@
     "fieldSelect": "Mga field nga irekord",
     "addField": "Idugang ang field",
     "included": "Mga field niini nga rekord",
-    "moveLeft": "Ibalhin ang field pakaliwa",
-    "moveRight": "Ibalhin ang field pakanan",
+    "moveLeft": "Ibalhin ang field pawala",
+    "moveRight": "Ibalhin ang field patoo",
     "removeField": "Papason ang field",
     "addRow": "Idugang ang laray sa firing table",
     "addRowWhy": "Idugang una ang usa ka field.",

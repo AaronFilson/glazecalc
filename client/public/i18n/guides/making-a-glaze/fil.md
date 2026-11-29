@@ -12,7 +12,7 @@ Ang paggawa ng glaze ay nangangahulugang pagtitimbang ng pulbos na **raw materia
 - **Scale** na nagbabasa hanggang 0.01 g para sa mga test at colorant, at mas malaking scale para sa mga batch na kilo ang bigat.
 - **Lalagyan na may takip**: mababa para sa tuyong materyal, at balde para sa glaze. Iniingatan ni Derek Au ang mga test glaze sa mga lalagyan ng sopas na may takip.
 - **Malinis na scoop para sa bawat materyal**, para hindi kailanman makapasok ang isang pulbos sa iba.
-- **Pangghalo**: drill na may mixing paddle, o para sa maliliit na test, blender na nakalaan lamang para sa glaze. Sapat na ang whisk kung wala kang iba.
+- **Panghalo**: drill na may mixing paddle, o para sa maliliit na test, blender na nakalaan lamang para sa glaze. Sapat na ang whisk kung wala kang iba.
 - **Sieve**, na sa UK ay tinatawag ding **lawn**: 80 mesh, at dagdag na 100 o 120 mesh para sa glaze na may colorant.
 - **Silindrong panukat na may marka na 100 mL o hiringgilya**, para sa pagsukat ng specific gravity.
 - **Etiketa, marker na lumalaban sa tubig at notebook**, o ang [Notes](/notes) at [firing logs](/firing) ng Glazecalc.
@@ -99,7 +99,7 @@ Lagyan ng etiketa ang bawat balde gamit ang marker na lumalaban sa tubig. Si Zak
 
 ### Porsiyento at batch
 
-Ibinibigay ng recipe ang bawat materyal bilang porsiyento ng tuyong timbang. Karaniwang nagdaragdag sa 100 ang mga pangunahing materyal, at kadalasang idinadagdag sa ibabaw nito ang colorant. Para gumawa ng **batch**, ang dami na ihahalo mo nang minsanan, pinaparami ang bawat numero sa laki ng batch na hinati sa 100. Para sa 5000 g, pinaparami ito ng UT Austin sa 50, kaya ang materyal na 4% ay nagiging 200 g.
+Ibinibigay ng recipe ang bawat materyal bilang porsiyento ng tuyong timbang. Karaniwang may kabuuang 100 ang mga pangunahing materyal, at kadalasang idinadagdag sa ibabaw nito ang colorant. Para gumawa ng **batch**, ang dami na ihahalo mo nang minsanan, pinaparami ang bawat numero sa laki ng batch na hinati sa 100. Para sa 5000 g, pinaparami ito ng UT Austin sa 50, kaya ang materyal na 4% ay nagiging 200 g.
 
 > [!NOTE]
 > Sa [recipe page](/recipe), ang **Scale to a batch** ang gumagawa ng pagpaparami: maglagay ng 500 g, halimbawa, at magiging gramo ang bawat dami na ititimbang, o pounds at ounces kung pipiliin mo ang mga ito sa ilalim ng Settings. Maaaring magbigay ang **Print** ng batch list lamang, na may running total para sa pagtitimbang sa iisang balde, at kahon na lagyan ng tsek sa tabi ng bawat materyal.
@@ -250,7 +250,7 @@ Maaaring magmukhang iba nang husto ang glaze sa ibang luwad{{en: clay}} o sa iba
 - bawat tile ay nasa iisang load ng hurno
 - markahan ang bawat tile bago ipaputok, gamit ang stamp, ukit o underglaze pencil. Magkakamukha ang mga napaputok na tile, at ang markang ginawa bago ang pagpapaputok{{en: firing}} ay nananatili sa hurno, kaya laging masasabi kung aling recipe ang bawat tile.
 
-Iminumungkahi naming nakatayo nang tuwid ang mga tile, dahil ang flat na tile ay nagtatago kung gaano kalayo ang itinatakbo ng glaze, na may textured na banda para makita kung paano nahahati ang glaze sa mga gilid, at may hubad na foot (walang glaze sa ilalim). Ilagay ang bawat isa sa maliit na plato o piraso ng bisque, o sa kiln-washed na shelf, para masalo ang mga tulo. Maglagay ng **witness cone**, maliit na ceramic cone na yumuyuko kapag nakatanggap na ng sapat na init, malapit sa mga tile para ipakita kung ano ang natanggap ng mga ito; ipinaliliwanag ng [Pagpapaputok sa basic na hurno](/guides/firing) ang mga cone. Bigyan ang bawat tile ng maikling code, at isulat ito katabi ng recipe sa mga tala mo. Si Willers, na sumusulat para sa Ceramic Arts Network, ay gumagamit ng numero at letra, at isinusulat mismo ang sistema sa unahan ng notebook.
+Iminumungkahi naming nakatayo nang tuwid ang mga tile, dahil ang flat na tile ay nagtatago kung gaano kalayo ang itinatakbo ng glaze, na may textured na banda para makita kung paano nahahati ang glaze sa mga gilid, at may hubad na foot (walang glaze sa ilalim). Ilagay ang bawat isa sa maliit na plato o piraso ng bisque, o sa kiln-washed na shelf, para masalo ang mga tulo. Maglagay ng **witness cone**, maliit na ceramic cone na yumuyuko kapag nakatanggap na ng sapat na init, malapit sa mga tile para ipakita kung ano ang natanggap ng mga ito; ipinaliliwanag ng [Pagpapaputok sa pangunahing hurno](/guides/firing) ang mga cone. Bigyan ang bawat tile ng maikling code, at isulat ito katabi ng recipe sa mga tala mo. Si Willers, na sumusulat para sa Ceramic Arts Network, ay gumagamit ng numero at letra, at isinusulat mismo ang sistema sa unahan ng notebook.
 
 ### Line blend
 

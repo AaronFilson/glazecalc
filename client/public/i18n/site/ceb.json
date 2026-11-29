@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Dali nga unity formula",
-        "text": "Tan-awa ang mga flux, alumina ug silica sa unity, sama sa paglandong sa mga kemista sa glaze sa pagtandi sa mga resipe, sa higayon nga maisulod ang resipe."
+        "text": "Tan-awa ang mga flux, alumina ug silica sa unity, sama sa paagi sa pagtandi sa mga kemista sa glaze sa mga resipe, sa higayon nga maisulod ang resipe."
       },
       "substitute": {
         "title": "Ayo ug pulihi",
-        "text": "Gihunong na ang materyales? Itandi ang mga formula aron makit-an ang pulli nga matunaw sa samang paagi."
+        "text": "Gihunong na ang materyales? Itandi ang mga formula aron makit-an ang puli nga matunaw sa samang paagi."
       },
       "notebook": {
         "title": "Notebook sa studio",
@@ -37,9 +37,9 @@
     },
     "umfHeading": "Unsa ang unity molecular formula?",
     "umfRecipe": "Gisulti sa resipe sa glaze kung pila ang gibug-aton sa matag materyales. Ang unity molecular formula, nga gitawag usab nga Seger formula, nagsulti kung unsa ang nahimo niining mga materyales sa kiln: pila ka molekula sa matag oxide, gi-scale aron ang mga flux magdugang ngadto sa usa.",
-    "umfGroups": "Ang mga flux nagpatunaw sa glaze, ang alumina nagpalig-on sa tunaw, ug ang silica nagporma sa salamin. Ang pagtandi sa tulo ka grupo nagpatin-aw ngano nga ang usa ka glaze gloss ug ang usa matte, o ngano nga ang usa nagdagayday samtang ang usa magpabilin, ug nagpakita kung unsaon pagpulihi ang materyales nga wala na gibaligya.",
+    "umfGroups": "Ang mga flux nagpatunaw sa glaze, ang alumina nagpalig-on sa tunaw, ug ang silica nagporma sa salamin. Ang pagtandi sa tulo ka grupo nagpatin-aw ngano nga ang usa ka glaze gloss ug ang usa matte, o ngano nga ang usa nagdagayday samtang ang usa magpabilin, ug nagpakita kung unsaon pagpuli sa materyales nga wala na gibaligya.",
     "readAdvice": "Basaha ang dugang nga tambag bahin sa glaze",
-    "closingHeading": "Andam na kung handa na.",
+    "closingHeading": "Andam na kung andam na.",
     "closingText": "Sulayi karon ang calculator, dayon himoa ang account aron matipigan ang nahimo."
   },
   "about": {
@@ -63,7 +63,7 @@
     "who": "Ang Glazecalc gihimo ni Aaron Filson. Nakakitag problema o naay ideya? <issues>Ablihi ang issue sa GitHub</issues>.",
     "studio": "Ang kamot nga palayok ni Aaron Filson anaa sa <studio>Updraft Pottery Studio</studio> sa Tacoma, Washington. Tan-awa ang mga trabaho, ug kung may piyesa nga makapukaw sa interes, pag-order niini.",
     "languagesHeading": "Mga pinulongan",
-    "languages": "Ang Glazecalc anaa sa mga pinulongan nga mao kini. Ang matag link moablik niini nga panid sa kana nga pinulongan."
+    "languages": "Ang Glazecalc anaa sa mga pinulongan nga mao kini. Ang matag link moabli niini nga panid sa kana nga pinulongan."
   },
   "privacy": {
     "title": "Privacy",
@@ -85,7 +85,7 @@
     "storedTokens": "<b>Access token ug konektadong app, kung naghimo o naghatag og approval:</b> alang sa matag usa, ang ngalan niini, unsa ang mahimo niini, ug kanus-a kini gihimo, katapusang gigamit, mo-expire ug gipawala; alang sa access token, dugang ang one-way hash sa token (dili gayud ang token mismo) ug ang katapusang 4 karakter niini. Ang gitipigan alang sa konektadong app gihulagway ubos sa “Pagkonekta sa AI app”.",
     "storedActivity": "<b>Unsa ang nahimo sa mga token ug app:</b> usa ka linya kada rekord nga gihimo, giusab, gibalhin sa Trash, gibalik o gipawala sa access token o konektadong app: kanus-a, unsang token o app, unsa ang nahimo, ug ang titulo sa rekord, gimubo. Dili gayud ang text sa nota o bisan unsa pa sa rekord. Ang mga pagbag-o nga gihimo sa website wala malista. Makita kini nga mga linya sa panid nga Mga konektadong app, ug sa I-download ang akong datos.",
     "storedPending": "<b>Mga pagbag-o nga naghulat sa approval, kung gipili ang pagkumpirmar sa mga pagbag-o:</b> kung ang access token o konektadong app mangayo nga usbon ang mga rekord ug napili nga aprobahan una kadtong mga pagbag-o, maghulat ang pagbag-o: unsa ang buhaton niini (mahimong naglakip sa text sa nota o resipe), kinsa nga token o app ang nangayo, ug kanus-a. Ang tag-iya ra, nga naka-sign in, ang makaaprobar niini. Ang mga detalye niini gipapas dayon kung aprobahan o dili-aprobahan kini.",
-    "storedLimits": "<b>Mga limitasyon sa kadaghanan:</b> aron mapugngan ang pagbuno-buno ug mga script nga dili mohunong, ang ihap sa mga pagsulay sa sign-in, sign-up, hangyo sa reset ug trial pinaagi sa IP address o account; sa access token nga dili molihok, pinaagi sa IP address; sa mga hangyo nga gihimo gamit ang access token, pinaagi sa account (120 kada minuto ug 5,000 kada adlaw); sa mga pagbag-o nga gihimo gamit ang access token, pinaagi sa account (60 kada minuto ug 5,000 kada adlaw); sa mga rekord nga gibalhin sa Trash sa matag access token, pinaagi sa token; sa gipaambit nga resipe nga giablihan ug sa share link nga walay gibukas, pinaagi sa IP address; ug sa mga hangyo ngadto sa mga tool para sa AI assistant (MCP): 60 kada minuto ug 2,000 kada adlaw pinaagi sa IP address, o 300 kada minuto ug 20,000 kada adlaw pinaagi sa account kung gigamit ang access token, uban ang labing daghan nga 10 pulli o tugma kada minuto.",
+    "storedLimits": "<b>Mga limitasyon sa kadaghanan:</b> aron mapugngan ang pagtag-an-tag-an ug mga script nga dili mohunong, ang ihap sa mga pagsulay sa sign-in, sign-up, hangyo sa reset ug trial pinaagi sa IP address o account; sa access token nga dili molihok, pinaagi sa IP address; sa mga hangyo nga gihimo gamit ang access token, pinaagi sa account (120 kada minuto ug 5,000 kada adlaw); sa mga pagbag-o nga gihimo gamit ang access token, pinaagi sa account (60 kada minuto ug 5,000 kada adlaw); sa mga rekord nga gibalhin sa Trash sa matag access token, pinaagi sa token; sa gipaambit nga resipe nga giablihan ug sa share link nga walay gibukas, pinaagi sa IP address; ug sa mga hangyo ngadto sa mga tool para sa AI assistant (MCP): 60 kada minuto ug 2,000 kada adlaw pinaagi sa IP address, o 300 kada minuto ug 20,000 kada adlaw pinaagi sa account kapag gigamit ang access token, uban ang labing taas nga 10 puli o match kada minuto.",
     "storedTrial": "<b>Trial (“Sulayi karon”):</b> walay email o password, ang gihimo lamang nga ngalan sama sa “speckled quiet kilns”. Kung mo-sign in sa account sa samang browser samtang trial, ang gihimo sa trial mobalhin ngadto sa account.",
     "storedResets": "<b>Pag-reset sa password ug email link:</b> kinsa nga account ang nangayo, kanus-a, ang address diin gipadala ang link aron kumpirmahon ang address, ug fingerprint sa matag link (dili ang link mismo).",
     "storedLogs": "<b>Log:</b> ang web server nagrekord sa matag hangyo: ang IP address, ang oras, ang panid nga gihangyo ug ang ngalan sa browser. Ang app nagrekord sa mga sayop uban sa panid diin kini nahitabo, dili gayud ang email address.",
@@ -115,7 +115,7 @@
     "choiceNoWarranty": "Ang Glazecalc gihatag ingon nga anaa, nga walay garantiya. Ang mga tig-maintain niini wala modawat sa responsibilidad o pananagutan alang sa desisyon sa paghimo og account, o sa lugar diin gitipigan ang datos.",
     "keptHeading": "Pagkahaba sa pagtipig",
     "keptAccount": "<b>Ang account ug ang gitipigan:</b> hangtod papason kini. Dili tangtangon ang mga account tungod lang kay wala gigamit.",
-    "keptTrash": "<b>Ang Trash ug nangaging bersyon:</b> ang napapas nga rekord 30 adlaw human gipapas, o hangtod papason kini sa kanunay o hawan ang Trash; ang nangaging bersyon 90 adlaw, ug ang katapusang 20 lamang sa matag rekord (ug ang bersyon sa wala pa ang mga pagbag-o sa access token) ug ang katapusang 20,000 sa tibuok account, apan dili gayud molapas sa rekord: samtang anaa sa Trash ang rekord, mawala usab ang mga bersyon niini. Mohapak kadtong duha dayon kung papason ang account.",
+    "keptTrash": "<b>Ang Trash ug nangaging bersyon:</b> ang napapas nga rekord 30 adlaw human gipapas, o hangtod papason kini sa kanunay o limpyohan ang Trash; ang nangaging bersyon 90 adlaw, ug ang katapusang 20 lamang sa matag rekord (ug ang bersyon sa wala pa ang mga pagbag-o sa access token) ug ang katapusang 20,000 sa tibuok account, apan dili gayud molapas sa rekord: samtang anaa sa Trash ang rekord, mawala usab ang mga bersyon niini. Mawala kadtong duha dayon kung papason ang account.",
     "keptShares": "<b>Mga share link:</b> hangtod mohunong sa pagpaambit sa resipe, maghimo og bag-ong link niini, ibalhin kini sa Trash o papason ang account. Ang pagbalik sa resipe gikan sa Trash dili na kini ipaambit pag-usab. Ang pag-reset sa password o pag-sign out sa tanan nagpahunong usab sa tanang link; ang pagbag-o sa password dili.",
     "keptTokens": "<b>Access token ug konektadong app:</b> ang matag usa gitipigan hangtod mo-expire, ug dayon sulod sa 30 adlaw pa (ang matag personal access token mo-expire sulod sa usa ka tuig labing kadaghan; pila ang kinabuhi sa konektadong app, anaa sa “Pagkonekta sa AI app”), o hangtod papason ang account. Ang reset sa password o “Mag-sign out sa tanan nga device” nagpahunong niini tanan sa usa ka higayon.",
     "keptActivity": "<b>Unsa ang nahimo sa mga token ug app:</b> 90 adlaw, o hangtod papason ang account.",
@@ -133,10 +133,10 @@
     "rightsIntro": "Makita, ma-correct, makuha ug mapapas ang datos. Kadaghanan niini mahimong buhaton sa <account>pahina sa account</account>:",
     "rightsExport": "<b>Tan-awa ug dal-a:</b> ang I-download ang akong datos nagtipig sa tanan sa usa ka file (JSON), lakip ang mga ngalan ug petsa sa two-step sign-in methods (dili gayud ang key o code niini), ug ang mga resipe ug materyales isip spreadsheet (CSV).",
     "rightsCorrect": "<b>Pag-correct niini:</b> usba ang mga setting ug rekord bisan kanus-a. Aron usbon ang email address, ablihi ang link nga gipadala ngadto sa bag-ong address; ang daan nga address, kung kumpirmado kini, gisultihan sa pagbag-o, ug ang tanang device gi-sign out.",
-    "rightsDelete": "<b>Papason kini:</b> ang Delete my account nagpapapas sa account ug tanan nga gitipigan dayon, ug ang “Papason ang trial” mao ang parehas alang sa trial. Ang mga kopya sa backup mawala sulod sa 30 adlaw.",
+    "rightsDelete": "<b>Papason kini:</b> ang Papason ang akong account nagpapapas sa account ug tanan nga gitipigan dayon, ug ang “Papason ang trial” mao ang parehas alang sa trial. Ang mga kopya sa backup mawala sulod sa 30 adlaw.",
     "rightsSignOut": "<b>Mag-sign out sa tanan nga device:</b> nagtapos sa mga session sa account sa matag device.",
-    "rightsAsk": "Alang sa bisan unsa pa, sama sa paghangyo nga pugngan ang paggamit sa datos samtang gitul-id ang sayop, o pagdumili sa paggamit niini, sulati ang <mail>privacy@glazecalcapp.com</mail>. Libre kini, ug makatubag sulod sa usa ka bulan. Ipakita lang nga ang account ngadto sa tiggamit ang gihangyo, pinaagi sa pag-sign in o pag-ablihi sa link nga gipadala ngadto sa address niini; dili gayud para sa ID.",
-    "rightsComplain": "Kung dili mahimut, mahimong mosumbong ngadto sa ahensya sa proteksyon sa datos: sa EU, <edpb>ang ahensya sa kaugalingong nasod</edpb>, ug sa UK, ang <ico>Information Commissioner's Office</ico>.",
+    "rightsAsk": "Alang sa bisan unsa pa, sama sa paghangyo nga pugngan ang paggamit sa datos samtang gitul-id ang sayop, o pagdumili sa paggamit niini, sulati ang <mail>privacy@glazecalcapp.com</mail>. Libre kini, ug makatubag sulod sa usa ka bulan. Ipakita lang nga ang account ngadto sa tiggamit ang gihangyo, pinaagi sa pag-sign in o pag-abli sa link nga gipadala ngadto sa address niini; dili gayud para sa ID.",
+    "rightsComplain": "Kung dili matagbaw, mahimong mosumbong ngadto sa ahensya sa proteksyon sa datos: sa EU, <edpb>ang ahensya sa kaugalingong nasod</edpb>, ug sa UK, ang <ico>Information Commissioner's Office</ico>.",
     "storageHeading": "Mga cookie ug storage sa browser",
     "storageIntro": "Ang Glazecalc nagpahimo og duha ka cookie, ang ikaduha samtang mo-sign in lang pinaagi sa Google, GitHub o Microsoft. Sa browser, nagtipig usab kini og pipila ka gamay nga bili, ang teksto sa app para magamit nga walay internet, ug, kung i-on lang, usa ka kopya sa mga rekord ug sa mga pagbag-o nga nahimo offline. Ang matag usa anaa tungod sa usa ka butang nga gihangyo: pagpabilin nga naka-sign in, pag-sign in pinaagi sa Google, GitHub o Microsoft, pagpahinumdom sa napili, o paggamit sa app nga walay internet. Wala kini mosubay ug wala kini ipaambit, busa dili kinahanglan sa balaod ang pagpangutana una, ug walay cookie banner.",
     "storageLabel": "Mga cookie ug storage sa browser",
@@ -152,7 +152,7 @@
     "keys": {
       "offlineRecords": {
         "purpose": "Kung i-on lang ang “Itipig ang akong mga rekord niini nga device” sa pahina sa account: usa ka kopya sa mga resipe, materyales, additive, pagpaputok, nota, setting ug presyo, ug ang mga pagbag-o nga nahimo offline hangtod ipadala, aron mabuksan ug mausab kini nga walay internet. <code>offlineRecords</code> nagpahibalo nga gi-on kini. Ang kopya nagpabilin niini nga browser sa kini nga device ug dili gayud ipadala bisan asa. Wala i-encrypt sa Glazecalc; gipanalipdan lamang kini sa browser, nga nagbulag sa storage sa matag site, ug sa encryption sa device, kung naa kini.",
-        "lasts": "Hangtod papason, kuhaon sa browser, o mahuman ang panahon nga gipili. Nagpabilin kini niini nga device kung isira ang browser, i-restart ang device, mag-sign out (kung pilion ang “Itipig niini nga device”) o mahuman ang session. Mapapas kini pinaagi sa pagpili sa “Papason gikan niini nga device” kung mag-sign out, pinaagi sa pag-off sa “Itipig ang akong mga rekord niini nga device”, o pinaagi sa “I-clear ang offline nga datos” sa pahina sa account. Kung pilion ang panahon ubos sa “Papason ang offline nga datos kung wala maabli ang Glazecalc sulod sa”, mapapas kini sa sunod nga pag-abli sa Glazecalc niini nga device human sa kana nga panahon; walay mapapas samtang sirado ang Glazecalc. Kung mo-sign in ang laing tawo sa samang browser, dili nila makita kini. Mahimong kuhaon kini sa browser mismo, pananglitan ang Safari human sa 7 adlaw nga walay gamit. Ang pagpapapas sa account dinhi mapapas usab kini. Kung mapapas ang account sa laing lugar, mangayo kini nga device nga i-export ang kopya o hawan kini sa sunod nga pag-abot sa Glazecalc; dili kini hawan hangtod pilion."
+        "lasts": "Hangtod papason, kuhaon sa browser, o mahuman ang panahon nga gipili. Nagpabilin kini niini nga device kung isira ang browser, i-restart ang device, mag-sign out (kung pilion ang “Itipig niini nga device”) o mahuman ang session. Mapapas kini pinaagi sa pagpili sa “Papason gikan niini nga device” kung mag-sign out, pinaagi sa pag-off sa “Itipig ang akong mga rekord niini nga device”, o pinaagi sa “I-clear ang offline nga datos” sa pahina sa account. Kung pilion ang panahon ubos sa “Papason ang offline nga datos kung wala maabli ang Glazecalc sulod sa”, mapapas kini sa sunod nga pag-abli sa Glazecalc niini nga device human sa kana nga panahon; walay mapapas samtang sirado ang Glazecalc. Kung mo-sign in ang laing tawo sa samang browser, dili nila makita kini. Mahimong kuhaon kini sa browser mismo, pananglitan ang Safari human sa 7 adlaw nga walay gamit. Ang pagpapapas sa account dinhi makapapas usab niini. Kung mapapas ang account sa laing lugar, mangayo kini nga device nga i-export ang kopya o papason kini sa sunod nga pag-abot sa Glazecalc; dili kini papason hangtod pilion."
       },
       "offlineOutbox": {
         "purpose": "Mga nota nga ang mga pagbag-o nga nahimo samtang offline naghulat sa kini nga device nga ipadala ngadto sa Glazecalc, aron mahibal-an sa app nga kinahanglan kini pangitaon. Ang mga pagbag-o mismo gitipigan sa samang IndexedDB database sa kopya sa mga rekord, ilalum sa <code>offlineRecords</code> sa ibabaw. Wala kini naglangkob sa personal nga datos.",
@@ -200,10 +200,10 @@
       },
       "recipeLayout": {
         "purpose": "Ang layout nga katapusang gipili para sa form sa resipe: standard, workbench o guided steps.",
-        "lasts": "Hangtod hawan ang storage sa browser. Walay awtomatikong mapapas: kung mobalik human sa hapit usa ka tuig, may pahibalo nga nagtanyag og buton aron hawan ang mga setting."
+        "lasts": "Hangtod limpyohan ang storage sa browser. Walay awtomatikong mapapas: kung mobalik human sa hapit usa ka tuig, may pahibalo nga nagtanyag og buton aron papason ang mga setting."
       },
       "settingsDates": {
-        "purpose": "Kanus-a katapusang giabli sa kini nga browser ang Glazecalc uban sa mga setting sa ibabaw, aron ang pagbalik human sa hapit usa ka tuig makapakita sa pahibalo nga nagtanyag og pagpapapas niini, ug unsang bersyon sa translation notice ang nasirhan. Walay personal nga datos.",
+        "purpose": "Kanus-a katapusang giabli sa kini nga browser ang Glazecalc uban sa mga setting sa ibabaw, aron ang pagbalik human sa hapit usa ka tuig makapakita sa pahibalo nga nagtanyag og pagpapapas niini, ug unsang bersyon sa pahibalo sa hubad ang nasirhan. Walay personal nga datos.",
         "lasts": "Hangtod gitipigan ang bisan unsa sa mga setting dinhi."
       },
       "token": {
@@ -219,8 +219,8 @@
         "lasts": "Hangtod isira ang tab."
       },
       "oauthCookie": {
-        "purpose": "Samtang mo-sign in lang pinaagi sa Google, GitHub o Microsoft: nagtali kini sa tubag sa provider ngadto sa browser, aron walay laing makatapos sa sign-in o makasugod niini alang sa tiggamit. Dili kini mabasa sa mga script sa panid.",
-        "lasts": "Gitakda kung pindota ang “Padayon gamit ang Google”, “Padayon gamit ang GitHub” o “Mag-sign in gamit ang Microsoft”, o kung mag-link sa pahina sa account. Mapapas kung matapos ang sign-in, o human sa 10 minuto."
+        "purpose": "Samtang mo-sign in lang pinaagi sa Google, GitHub o Microsoft: nagtali kini sa tubag sa provider ngadto sa browser, aron walang laing makatapos sa sign-in o makasugod niini alang sa tiggamit. Dili kini mabasa sa mga script sa panid.",
+        "lasts": "Gitakda kung pindoton ang “Padayon gamit ang Google”, “Padayon gamit ang GitHub” o “Mag-sign in gamit ang Microsoft”, o kung mag-link sa pahina sa account. Mapapas kung matapos ang sign-in, o human sa 10 minuto."
       }
     },
     "childrenHeading": "Mga bata",
@@ -249,15 +249,15 @@
     "yoursHeading": "Ang gitipigan",
     "yours": "Nagpabilin nga iya sa tiggamit ang gitipigan. Gitugotan sa Glazecalc nga tipigan kini, ug ipakita ngadto sa mga tawo nga gipaambitan niini, sa katuyoan lamang sa pagpadagan sa site.",
     "leaveHeading": "Pagbiya",
-    "leave": "Mahimong mohunong sa paggamit sa Glazecalc bisan kanus-a. Ang Delete my account, sa pahina sa account, nagpapapas sa account ug tanan nga naa niini.",
+    "leave": "Mahimong mohunong sa paggamit sa Glazecalc bisan kanus-a. Ang Papason ang akong account, sa pahina sa account, nagpapapas sa account ug tanan nga naa niini.",
     "fairHeading": "Ayaw guba-a ang site",
     "fairIntro": "Ang Glazecalc modagan sa gamay nga server nga gipaambit sa tanan. Pinaagi sa paggamit niini, mouyon nga dili:",
-    "fairAttack": "sulayi nga sulod sa server, sa site o sa account sa uban, o pasagdan kini. Kung makakita ug problema sa seguridad, i-report kini sumala sa <security>security policy</security>, ug ayaw sulayi kini sa datos sa uban.",
-    "fairLoad": "magpadala ngadto niini ug mas daghan nga hangyo kaysa sa kaya niini, o likayan ang mga limitasyon sa kadaghanan sa mga butang nga mahimong buhaton. Kadtong mga limitasyon nagpabilin nga molihok ang site alang sa tanan, ug mahimong mausab.",
-    "fairScrape": "kopyahon ang tibuok site pinaagi sa crawler o script. Ang tanan nga gitukod niini, ang code ug datos niini, naa na sa <source>GitHub</source>.",
+    "fairAttack": "sulayi nga sulod sa server, sa site o sa account sa uban, o pabagsakon kini. Kung makakita ug problema sa seguridad, i-report kini sumala sa <security>security policy</security>, ug ayaw sulayi kini sa datos sa uban.",
+    "fairLoad": "magpadala ngadto niini ug mas daghan nga hangyo kaysa sa kaya niini, o likayan ang mga limitasyon sa kasubsob sa pagbuhat sa mga butang. Kadtong mga limitasyon nagpabilin nga molihok ang site alang sa tanan, ug mahimong mausab.",
+    "fairScrape": "kopyahon ang tibuok site pinaagi sa crawler o script. Ang tanan nga gigamit sa pagtukod niini, ang code ug datos niini, naa na sa <source>GitHub</source>.",
     "fairAccounts": "maghimo og dugang nga account o trial aron likayan ang limitasyon, o gamiton ang account sa uban.",
     "fairMail": "gamita ang sign-up, pag-reset sa password o share link aron magpadala ngadto sa mga tawo ug email o link nga wala nila hangyoi.",
-    "fairHarm": "tipigan o ipaambit ang bisan unsa nga dili balaod o makadaot, o bisan unsa nga dili iya sa tiggamit nga ipaambit.",
+    "fairHarm": "tipigan o ipaambit ang bisan unsa nga supak sa balaod o makadaot, o bisan unsa nga dili iya sa tiggamit nga ipaambit.",
     "fairScripts": "Ang mga script ug AI assistant malipayon nga gidawat sulod sa mga termino niini. Hatagi kini og access token nga kaugalingon, aron ang mga gibuhat niini maisip nga sa tiggamit.",
     "stopHeading": "Kung dili sundon ang mga termino",
     "stop": "Aron mabuhi ang site, mahimong hinayan sa Glazecalc o dili tugotan ang mga hangyo, hunongon ang gipaambit nga link, o sirhan ang account nga naglapas niini nga mga termino o naghatag og peligro sa site. Ang pagsira sa account nagpapapas niini. Kung makatarunganon, ang tag-iya mo-email una ug magahatag og panahon sa pag-download sa datos.",
@@ -300,13 +300,13 @@
     "title": "Gamita ang Glazecalc gikan sa AI assistant",
     "lead": "Ang mga AI assistant sama sa Claude, GitHub Copilot, Cursor ug Gemini mahimong direktang mogamit sa mga kalkulasyon sa Glazecalc pinaagi sa Model Context Protocol (MCP).",
     "whatHeading": "Unsa ang mahimo niini",
-    "what": "Nga walay account, makapangita ang assistant sa mga materyales sa library, makakalkula sa unity formula sa resipe, mosusi niini batok sa limitasyon sa pagpaputok niini, magtanyag og pulli alang sa napapas nga materyales, mag-usab og resipe gikan sa mga materyales nga gihisgotan, mokonberte tali sa cone ug temperatura, ug makapangita ug makabasa sa mga giya. Walay gitipigan sa bisan unsa nga gipadala niini; sama sa tanang panid, ang log sa web server nagrekord sa IP address, oras ug address sa matag hangyo (dili kung unsa ang gipadala), sulod sa 14 adlaw.",
+    "what": "Nga walay account, makapangita ang assistant sa mga materyales sa library, makakalkula sa unity formula sa resipe, mosusi niini batok sa limitasyon sa pagpaputok niini, magtanyag og puli alang sa napapas nga materyales, mag-usab og resipe gikan sa mga materyales nga gihisgotan, mokonberte tali sa cone ug temperatura, ug makapangita ug makabasa sa mga giya. Walay gitipigan sa bisan unsa nga gipadala niini; sama sa tanang panid, ang log sa web server nagrekord sa IP address, oras ug address sa matag hangyo (dili kung unsa ang gipadala), sulod sa 14 adlaw.",
     "solve": "Mahimo usab kini maghimo og resipe alang sa unity formula o oxide analysis nga ihatag, gikan sa mga materyales nga gihisgotan, ug magsulti kung unsa ka duol kini, oxide kada oxide. Kung konektado ang account, magamit niini ang mga materyales nga anaa na.",
     "mine": "Uban ang access token gikan sa <account>pahina sa account</account>, mabasa usab niini ang kaugalingong resipe, materyales, notebook, log sa pagpaputok ug ang materyales nga anaa na. Ang token nga gihimo lamang alang sa pagbasa dili gayud mausab o mapapas bisan unsa.",
-    "caution": "Ang mga pagsusi sa limitasyon mga pasidaan gikan sa gipatik nga limitasyon, sama sa sa app, dili pamatuod nga luwas sa pagkaon ang glaze. Sulayi-pagpaputok ang matag glaze, ug kinahanglan masulayan ang mga glaze para sa ibabaw nga kontak sa pagkaon alang sa leaching.",
+    "caution": "Ang mga pagsusi sa limitasyon mga pasidaan gikan sa gipatik nga limitasyon, sama sa app, dili pamatuod nga luwas sa pagkaon ang glaze. Sulayi-pagpaputok ang matag glaze, ug kinahanglan masulayan ang mga glaze para sa ibabaw nga kontak sa pagkaon alang sa leaching.",
     "writeHeading": "Pagtugot nga usbon ang mga rekord",
-    "write": "Ang token nga gihimo sa “Basaha ug usba” nagtugot usab sa assistant nga magtipig og resipe nga gihimo niini uban sa tiggamit, uban sa Glazecalc nga nagkalkula sa unity formula niini, usba sa usa ka resipe o materyales, magdugang sa notebook, markahan ang materyales nga anaa na, ug ibalhin ang rekord sa Trash. Dili gayud kini magpapapas og bisan unsa; ang bisan unsa nga ibalhin niini sa Trash mabalik sulod sa 30 adlaw, ug ang matag pagbag-o nagtipig sa rekord sama sa kaniadto, aron mapawala kini sa website. Ang nahimo sa matag token gitipigan, sa pahina sa Mga konektadong app ug sa I-download ang akong datos.",
-    "writeSafely": "Paghimo og token nga makausab sa mga rekord alang lamang sa assistant o script nga salig, ug hangyoa kini nga isulti kung unsa ang usbon sa wala pa kini buhaton. Hatagi kini sa labing mubo nga panahon nga molihok (ang ingon nga token molungtad labing kadaghan 90 adlaw), tipigi ang token nga basa-lang alang sa tanan nga uban, ug pawala kini human mahuman ang trabaho. I-download ang datos gikan sa pahina sa account una kung gusto ang kopya sa karon nga kahimtang niini.",
+    "write": "Ang token nga gihimo sa “Basaha ug usba” nagtugot usab sa assistant nga magtipig og resipe nga gihimo niini uban sa tiggamit, uban sa Glazecalc nga nagkalkula sa unity formula niini, pag-usab sa usa ka resipe o materyales, magdugang sa notebook, markahan ang materyales nga anaa na, ug ibalhin ang rekord sa Trash. Dili gayud kini magpapapas og bisan unsa; ang bisan unsa nga ibalhin niini sa Trash mabalik sulod sa 30 adlaw, ug ang matag pagbag-o nagtipig sa rekord sama sa kaniadto, aron mabawi kini sa website. Ang nahimo sa matag token gitipigan, sa pahina sa Mga konektadong app ug sa I-download ang akong datos.",
+    "writeSafely": "Paghimo og token nga makausab sa mga rekord alang lamang sa assistant o script nga gisaligan, ug hangyoa kini nga isulti kung unsa ang usbon sa wala pa kini buhaton. Hatagi kini sa labing mubo nga panahon nga molihok (ang ingon nga token molungtad labing kadaghan 90 adlaw), tipigi ang token nga basa-lang alang sa tanan nga uban, ug kanselahon kini human mahuman ang trabaho. I-download ang datos gikan sa pahina sa account una kung gusto ang kopya sa karon nga kahimtang niini.",
     "connectHeading": "Pagkonekta sa account",
     "connectIntro": "Duha ka paagi aron maabot sa assistant ang kaugalingong rekord. Pareho kining magsugod nga basa-lang.",
     "connectSignIn": "<b>Mag-sign in gikan sa app.</b> Ang Claude, ChatGPT ug daghang ubang app nagkonekta pinaagi sa pagpadala sa tiggamit ngadto sa Glazecalc. Mag-sign in, ug ipakita sa Glazecalc kung unsang app ang nangayo, ang address niini ug asa moadto ang tubag, uban ang pasidaan kung moadto ang tubag sa kaugalingong computer. Mabasa sa app ang mga rekord; mausab lamang kini kung markahan usab ang “Tugoti usab nga usbon ang akong mga rekord”. Dayon pilia ang Tugoti o Ayaw tugoti.",
@@ -318,9 +318,9 @@
     "clientsHeading": "Pagdugang sa Glazecalc sa assistant",
     "claudeCode": "Sa terminal:",
     "claudeCodeToken": "Uban ang access token, aron mabasa usab ang kaugalingong rekord:",
-    "vscode": "Sa .vscode/mcp.json sa usa ka folder, o sa user settings. Mangayo ang VS Code sa token kausa ug ibutang kini nga tago; likyan ang headers ug inputs aron gamiton lamang ang mga tool nga wala magkinahanglan og account:",
-    "cursor": "Sa ~/.cursor/mcp.json, o sa .cursor/mcp.json sa usa ka project. Likyan ang headers aron gamiton lamang ang mga tool nga wala magkinahanglan og account:",
-    "gemini": "Sa ~/.gemini/settings.json. Likyan ang headers aron gamiton lamang ang mga tool nga wala magkinahanglan og account:",
+    "vscode": "Sa .vscode/mcp.json sa usa ka folder, o sa user settings. Mangayo ang VS Code sa token kausa ug ibutang kini nga tago; ayaw iapil ang headers ug inputs aron gamiton lamang ang mga tool nga wala magkinahanglan og account:",
+    "cursor": "Sa ~/.cursor/mcp.json, o sa .cursor/mcp.json sa usa ka project. Ayaw iapil ang headers aron gamiton lamang ang mga tool nga wala magkinahanglan og account:",
+    "gemini": "Sa ~/.gemini/settings.json. Ayaw iapil ang headers aron gamiton lamang ang mga tool nga wala magkinahanglan og account:",
     "copy": "Kopyaha",
     "copyAddress": "Kopyaha ang address",
     "copyFor": "Kopyaha ang setup para sa {client}",
@@ -330,7 +330,7 @@
     "appsHeading": "Claude, ChatGPT ug uban pang app",
     "apps": "Idugang ang custom connector gamit ang address sa ibabaw. Kung mangayo ang app, mag-sign in sa Glazecalc ug pilia kung unsa ang mahimo niini, sumala sa gihulagway sa ibabaw.",
     "dictationHeading": "Ipasulti ang mga nota sa studio",
-    "dictation": "I-install ang Glazecalc studio notes skill sa kaugalingong AI app, dayon mosulti o mag-type samtang nagtrabaho. Gihimo niini ang gisulti ngadto sa mga resipe, log sa pagpaputok, resulta sa test tile ug nota, gibasa kini pabalik, ug gitipigan lamang sa account kung moo ang tiggamit. Ang tingog kay sa app mismo: wala gayud kini madungog sa Glazecalc.",
+    "dictation": "I-install ang Glazecalc studio notes skill sa kaugalingong AI app, dayon mosulti o mag-type samtang nagtrabaho. Gihimo niini ang gisulti ngadto sa mga resipe, log sa pagpaputok, resulta sa test tile ug nota, gibasa kini pabalik, ug gitipigan lamang sa account kung mouyon ang tiggamit. Ang tingog kay sa app mismo: wala gayud kini madungog sa Glazecalc.",
     "dictationNeeds": "Kinahanglan nga konektado ang Glazecalc uban ang “Tugoti usab nga usbon ang akong mga rekord” nga minarkahan, o token nga makapa-“Basaha ug usba”. Kung napili sa Mga konektadong app nga aprobahan ang mga pagbag-o, maghulat ang matag tipig sa approval didto usab.",
     "dictationDownload": "I-download ang skill (ZIP)",
     "dictationClaude": "<b>Claude</b> (web ug desktop): i-on ang code execution sa mga setting, dayon sa Customize, Skills, pilia ang +, Create skill, Upload a skill, ug pilia ang ZIP. Idugang usab ang Glazecalc isip connector.",
@@ -339,6 +339,6 @@
     "dictationPrompt": "Sa ubang assistant, pilia ang prompt sa Glazecalc nga “Ipasulti ang mga nota sa studio”: parehas kini og mga instruksyon.",
     "stopHeading": "Pagpahunong sa access",
     "stop": "Bawion ang token sa <account>pahina sa account</account> bisan kanus-a. Mohunong ang matag token sa petsa nga gipili, ug mohunong silang tanan sa usa ka higayon kung i-reset ang password o mag-sign out sa tanan nga device.",
-    "limits": "Ang matag address mahimong maghimo og 60 hangyo kada minuto ug 2,000 kada adlaw; ang account nga naggamit og token, 300 kada minuto ug 20,000 kada adlaw. Ang pagpuli ug tugma limitado sa 10 kada minuto. Ang mga pagbag-o nga gihimo gamit ang token limitado sa 60 kada minuto ug 5,000 kada adlaw alang sa matag account, ug ang matag token makabalhin og 100 rekord kada oras ngadto sa Trash."
+    "limits": "Ang matag address mahimong maghimo og 60 hangyo kada minuto ug 2,000 kada adlaw; ang account nga naggamit og token, 300 kada minuto ug 20,000 kada adlaw. Ang mga substitution ug match limitado sa 10 kada minuto. Ang mga pagbag-o nga gihimo gamit ang token limitado sa 60 kada minuto ug 5,000 kada adlaw alang sa matag account, ug ang matag token makabalhin og 100 rekord kada oras ngadto sa Trash."
   }
 }

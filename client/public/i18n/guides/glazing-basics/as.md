@@ -9,14 +9,14 @@ lead: glaze কিহৰ পৰা বনে, kiln এ ইয়াক কেন
 
 এটা recipe ত raw materials লিখা থাকে, যেনে feldspar, whiting আৰু kaolin। kiln ত প্ৰতিটোৰ এটা অংশ gas হৈ ওলাই যায় (পানী বা carbon dioxide), আৰু বাকী অংশ হৈ পৰে **oxides**: এটা মৌলৰ oxygen ৰ সৈতে যৌগ, যেনে silica (SiO₂) বা calcium oxide (CaO)। fire কৰা glass oxides ৰে গঠিত, সেয়েহে potters-এ glaze ক সিহঁতৰ দ্বাৰাই বৰ্ণনা কৰে। প্ৰতিটো oxide ৰ তিনিটা কামৰ এটা থাকে।
 
-- **Silica** (SiO₂) হৈছে **glass former**: ই glass গঢ়ে। বিশুদ্ধ silica {{3100 °F; 1700 °C}} ৰ ওপৰত গলে, যি pottery kiln তকৈ বহুত অধিক তপত, আৰু silica বেছি থকা glaze সাধাৰণতে বেছি টেকসই হয়।
-- **Fluxes** গলনাংক এনে স্তৰলৈ কমায় যিটো kiln এ পৌঁছিব পাৰে। **alkalis**, যিবোৰ **R₂O** হিচাপে লিখা হয়, সিহঁত sodium, potassium আৰু lithium ৰ oxides (Na₂O, K₂O, Li₂O); সিহঁত cone 06 ৰ পৰা mid আৰু high fire লৈ কাম কৰে। **alkaline earths**, যিবোৰ **RO** হিচাপে লিখা হয়, সিহঁত calcium, magnesium, barium আৰু strontium ৰ oxides (CaO, MgO, BaO, SrO), zinc oxide (ZnO) ৰ সৈতে একেলগে ৰখা হয়; সিহঁত cone 5 ৰ পৰা cone 10 লৈ সৰ্বোত্তমভাৱে কাম কৰে। R ৰ অৰ্থ এই পৰিয়ালৰ যিকোনো ধাতু।
-- **Alumina** (Al₂O₃) হৈছে **stabilizer**। ই গলা পদাৰ্থটোক শক্ত কৰে যাতে ই খাড়া দেৱালত থাকে, আৰু কঠোৰতা আৰু টেকসইতা যোগ কৰে। Glazy ৰ সতৰ্কবাণী: alumina কম হ’লে "আপোনাৰ glaze চলি পৰিব পাৰে; বেছি হ’লে গলা পদাৰ্থটো matte লৈ শক্ত কৰিব পাৰে।" Alumina বেছিভাগ clay আৰু feldspar ৰ পৰা আহে।
+- **Silica** (SiO₂) হৈছে **glass former**: ই glass গঢ়ে। বিশুদ্ধ silica {{3100 °F; 1700 °C}} ৰ ওপৰত গলে, যি pottery kiln তকৈ বহুত অধিক তপত, আৰু silica বেছি থকা glaze সাধাৰণতে বেছি স্থায়ী হয়।
+- **Fluxes** গলনাংক এনে স্তৰলৈ কমায় যিটো kiln এ পাব পাৰে। **alkalis**, যিবোৰ **R₂O** হিচাপে লিখা হয়, সিহঁত sodium, potassium আৰু lithium ৰ oxides (Na₂O, K₂O, Li₂O); সিহঁত cone 06 ৰ পৰা mid আৰু high fire লৈ কাম কৰে। **alkaline earths**, যিবোৰ **RO** হিচাপে লিখা হয়, সিহঁত calcium, magnesium, barium আৰু strontium ৰ oxides (CaO, MgO, BaO, SrO), zinc oxide (ZnO) ৰ সৈতে একেলগে ৰখা হয়; সিহঁত cone 5 ৰ পৰা cone 10 লৈ সৰ্বোত্তমভাৱে কাম কৰে। R ৰ অৰ্থ এই পৰিয়ালৰ যিকোনো ধাতু।
+- **Alumina** (Al₂O₃) হৈছে **stabilizer**। ই গলা পদাৰ্থটোক শক্ত কৰে যাতে ই খাড়া দেৱালত থাকে, আৰু কঠোৰতা আৰু স্থায়িত্ব যোগ কৰে। Glazy ৰ সতৰ্কবাণী: alumina কম হ’লে "আপোনাৰ glaze চলি পৰিব পাৰে; বেছি হ’লে গলা পদাৰ্থটো matte লৈ শক্ত কৰিব পাৰে।" Alumina বেছিভাগ clay আৰু feldspar ৰ পৰা আহে।
 
 **Boron** (B₂O₃) ৰেখাটো অস্পষ্ট কৰে। ৰসায়নবিদসকলে ইয়াক glass former হিচাপে শ্ৰেণীভুক্ত কৰে, কিন্তু studio ৰ তাপমাত্ৰাত ই flux হিচাপে কাম কৰে, আৰু potters-এ ইয়াক সেই হিচাপেই ধৰে। কম আৰু মধ্যম fire ত ই এটা প্ৰধান flux: firing যিমানে শীতল, glaze ৰ সিমানে বেছি boron লাগে। cone 10 ত ইয়াৰ সাধাৰণতে প্ৰয়োজন নহয়। (Cones, যিবোৰৰ দ্বাৰা potters-এ firing ক নাম দিয়ে, সেইবোৰ তলত ব্যাখ্যা কৰা হৈছে।)
 
 > [!NOTE]
-> মনত ৰাখিবলৈ এটা উপায়: silica হৈছে glass, fluxes ই kiln ৰ পৌঁছিব পৰা তাপমাত্ৰাত গলিবলৈ দিয়ে, আৰু alumina ই ঘন কৰে যাতে ই আপুনি ৰখা ঠাইতে থাকে।
+> মনত ৰাখিবলৈ এটা উপায়: silica হৈছে glass, fluxes ই kiln এ পাব পৰা তাপমাত্ৰাত গলিবলৈ দিয়ে, আৰু alumina ই ঘন কৰে যাতে ই আপুনি ৰখা ঠাইতে থাকে।
 
 ## মাটি, coatings আৰু দুটা firing {#clay-and-firings}
 
@@ -26,7 +26,7 @@ lead: glaze কিহৰ পৰা বনে, kiln এ ইয়াক কেন
 
 - **Earthenware**: এটা কম-fire body, প্ৰায় cone 06–02, যি কম cones ত porous আৰু অধিক তাপমাত্ৰাত fire কৰিলে ঘন হয়। প্ৰায়ে ৰঙা বা buff; পানী ধৰি ৰাখিবলৈ ইয়াৰ glaze ৰ প্ৰয়োজন হয়।
 - **Stoneware**: এটা মধ্যম ৰ পৰা high fire ৰ body, প্ৰায় cone 5–10, যি vitreous বা প্ৰায় vitreous হৈ পৰে।
-- **Porcelain**: kaolin বহুল এটা সাদা body, প্ৰায়ে translucent। বেছিভাগ porcelain high fire, কিন্তু cone 6 ৰ porcelain-ও আছে।
+- **Porcelain**: kaolin বহুল এটা বগা body, প্ৰায়ে translucent। বেছিভাগ porcelain high fire, কিন্তু cone 6 ৰ porcelain-ও আছে।
 
 **Vitreous** মানে কাঁচৰ দৰে আৰু porous নহয়; **vitrification** হৈছে firing ত body ৰ তেনে হৈ পৰা। UK ৰ potters-এ প্ৰায়ে তাপমাত্ৰাৰে ৰেখা টানে: stoneware {{2192 °F; 1200 °C}} ৰ ওপৰত fire কৰা হয়, earthenware তাৰ তলত। Mid fire, cone 5–6, এই ৰেখাৰ দুয়োফালে ঠিক পৰে।
 
@@ -71,7 +71,7 @@ Label: firing ৰ পৰিসৰ
 | High fire | 9–10  | 2,300–2,345 | 1,260–1,285 | Stoneware আৰু porcelain    |
 
 > [!NOTE]
-> আপোনাৰ firing ক cone ৰে নাম দিয়ক আৰু program কৰক, আৰু তাপমাত্ৰাবোৰক আনুমানিক বুলি ধৰক। pots ৰ মাজত shelf ত এটা **witness cone**, বা তিনিটাৰ এটা **cone pack** (guide, firing আৰু guard cones), য’ে pots এ আচলতে পোৱা heatwork দেখুৱায়।
+> আপোনাৰ firing ক cone ৰে নাম দিয়ক আৰু program কৰক, আৰু তাপমাত্ৰাবোৰক আনুমানিক বুলি ধৰক। pots ৰ মাজত shelf ত এটা **witness cone**, বা তিনিটাৰ এটা **cone pack** (guide, firing আৰু guard cones), যিয়ে pots এ আচলতে পোৱা heatwork দেখুৱায়।
 
 প্ৰকাশিত তাপমাত্ৰাবোৰ বেলেগ বেলেগ। Glazy-এ high fire, cone 9–11, প্ৰায় {{2336–2390 °F; 1280–1310 °C}} বুলি দিয়ে, যি Orton ৰ fast স্তম্ভৰ সৈতে মিলে, আৰু Digitalfire-এ cone 6 প্ৰায় {{2200 °F; 1204 °C}} বুলি দিয়ে। আমাৰ পৰামৰ্শ: এই গাইডে কৰাৰ দৰে Orton ৰ medium-rate সংখ্যা ব্যৱহাৰ কৰক, cone অনুসৰি program কৰক, আৰু witness cone ই ইয়াক স্থিৰ কৰিবলৈ দিয়ক।
 
@@ -91,7 +91,7 @@ Label: Recipe ৰ পৰা unity formula লৈ
 | 3. Moles          | ওজনবোৰ **moles** হৈ পৰে, অৰ্থাৎ molecules ৰ গণনা, কাৰণ "Grams can be misleading because some oxides are heavier than others" (কিছুমান oxides আন কেইটামানতকৈ ভাৰী হোৱাৰ বাবে grams বিভ্ৰান্তিকৰ হ’ব পাৰে) | 60.1 g SiO₂ এটা mole, গতিকে 67.4 g প্ৰায় 1.12 moles                                                                           |
 | 4. Unity          | সকলো কিছু fluxes ৰ যোগফলৰে ভাগ কৰা হয়, গতিকে fluxes ৰ যোগফল 1 হয়                                                                                                                                       | Fluxes ৰ যোগফল 0.303; ভাগ কৰিলে K₂O 0.26, CaO 0.74, Al₂O₃ 0.41, SiO₂ 3.70 পোৱা যায়                                            |
 
-Glazecalc ৰ [recipe পৃষ্ঠা](/recipe) টাইপ কৰাৰ সময়ত চাৰিটা পদক্ষেপেই কৰে, আৰু ফলাফল তিনিটা স্তম্ভত দেখুৱায়: fluxes (R₂O আৰু RO) যাৰ যোগফল 1; stabilizers (R₂O₃: alumina, য’ত boron প্ৰায়ে ৰখা হয়); আৰু glass formers (RO₂: silica)। "Unification is just a scaling tool," Glazy কয়: বেলেগ materials ৰ পৰা বনোৱা কিন্তু একে unity formula থকা দুটা recipe "fire কৰাৰ পিছত প্ৰায় একে দৰে আচৰণ কৰে"। গতিকে 1 টো এটা সাধাৰণ মাপকাঠি, ওজন কৰিব লগা পৰিমাণ নহয়। Digitalfire-এ যোগ কৰে যে এই পদ্ধতি "কম তাপমাত্ৰাত ততো ভালদৰে কাম নকৰে", য’ত boron এটা সাধাৰণ flux নহয়, আৰু unity formulas "তুলনামূলক আৰু প্ৰসংগৰ মাজত সৰ্বোত্তমভাৱে চাব লাগে"। **Compare** দুটা recipe ৰ formulas ক oxide অনুসৰি পাশাপাশি সজায়।
+Glazecalc ৰ [recipe পৃষ্ঠা](/recipe) টাইপ কৰাৰ সময়ত চাৰিটা পদক্ষেপেই কৰে, আৰু ফলাফল তিনিটা স্তম্ভত দেখুৱায়: fluxes (R₂O আৰু RO) যাৰ যোগফল 1; stabilizers (R₂O₃: alumina, য’ত boron প্ৰায়ে ৰখা হয়); আৰু glass formers (RO₂: silica)। "Unification is just a scaling tool," Glazy কয়: বেলেগ materials ৰ পৰা বনোৱা কিন্তু একে unity formula থকা দুটা recipe "fire কৰাৰ পিছত প্ৰায় একে দৰে আচৰণ কৰে"। গতিকে 1 টো এটা সাধাৰণ মাপকাঠি, ওজন কৰিব লগা পৰিমাণ নহয়। Digitalfire-এ যোগ কৰে যে এই পদ্ধতি "কম তাপমাত্ৰাত ততো ভালদৰে কাম নকৰে", য’ত boron এটা সাধাৰণ flux নহয়, আৰু unity formulas "তুলনামূলক আৰু প্ৰসংগৰ মাজত সৰ্বোত্তমভাৱে চাব লাগে"। **Compare** দুটা recipe ৰ formulas ক oxide অনুসৰি কাষাকাষিকৈ সজায়।
 
 ### silica to alumina ratio
 
@@ -106,7 +106,7 @@ Label: Silica to alumina ratio
 |      5–7 | বহুতো stable stoneware glaze ৰ বৈশিষ্ট্য    |
 |      3–5 | matte বা underfired হ’ব পাৰে                |
 
-Glazy-এ এই সংখ্যাবোৰ কোন cone ৰ বাবে সেইটো কোৱা নাই। ইয়াক stoneware glaze ৰ বাবে মোটামুটি নিৰ্দেশিকা হিচাপে পঢ়ক, প্ৰায় cone 6–10। Digitalfire-এ কয় যে প্ৰায় 8 তকৈ ওপৰৰ ratio সম্ভৱতঃ glossy, কিন্তু boron থকা glaze 8 বা তাতকৈ কমতো glossy হ’ব পাৰে, আৰু low-fire এটা 6 তেও। 5–7 ৰ ratio এ নিজে নিজে gloss বা matte, কোনোটোকে অনুমান নকৰে: fluxes, boron আৰু cone সকলোৱে ৰেখাটো সলনি কৰে। Glazy-এ stable glazes ৰ বাবে এটা সাধাৰণ flux balance দিয়ে: 0.2 R₂O আৰু 0.8 RO, 0.3 R₂O আৰু 0.7 RO লৈকে। বেছি alkali-এ melt ক বেছি তৰল কৰে আৰু ইয়াৰ expansion বঢ়ায়, আৰু সেয়েহে crazing ৰ ঝুঁকিও বাঢ়ে।
+Glazy-এ এই সংখ্যাবোৰ কোন cone ৰ বাবে সেইটো কোৱা নাই। ইয়াক stoneware glaze ৰ বাবে মোটামুটি নিৰ্দেশিকা হিচাপে পঢ়ক, প্ৰায় cone 6–10। Digitalfire-এ কয় যে প্ৰায় 8 তকৈ ওপৰৰ ratio সম্ভৱতঃ glossy, কিন্তু boron থকা glaze 8 বা তাতকৈ কমতো glossy হ’ব পাৰে, আৰু low-fire এটা 6 তেও। 5–7 ৰ ratio এ নিজে নিজে gloss বা matte, কোনোটোকে অনুমান নকৰে: fluxes, boron আৰু cone সকলোৱে ৰেখাটো সলনি কৰে। Glazy-এ stable glazes ৰ বাবে এটা সাধাৰণ flux balance দিয়ে: 0.2 R₂O আৰু 0.8 RO, 0.3 R₂O আৰু 0.7 RO লৈকে। বেছি alkali-এ melt ক বেছি তৰল কৰে আৰু ইয়াৰ expansion বঢ়ায়, আৰু সেয়েহে crazing ৰ আশংকাও বাঢ়ে।
 
 ### Loss on ignition
 
@@ -145,7 +145,7 @@ R. T. Stull ই 1912 চনত প্ৰকাশ কৰা পৰীক্ষ�
 
 ### Frits
 
-**frit** হৈছে কাৰখানাত বনা glass: খনিজ গলোৱা, পানীত শীতল কৰা আৰু ঘহা। Fritting এ borax ৰ দৰে soluble materials insoluble কৰে, lead আৰু barium ৰ দৰে toxic oxides এটা স্থিৰ glass ত বান্ধি ৰাখে, raw খনিজতকৈ বেছি সুসংগত material দিয়ে, আৰু gases উলিয়াই দিয়ে, গতিকে fritted glazes "অধিক defect-মুক্ত" (Digitalfire)। Frits ৰো আগতে গলে: soda frit cone 06 ত সক্ৰিয় হয়, আনহাতে feldspar "cone 6 ত মাত্ৰ নৰম হ’বলৈ ধৰে"। সিহঁতৰ দাম বেছি, সিহঁতক ওলমি থাকিবলৈ clay লাগে (Digitalfire ৰ উদাহৰণ হৈছে 85% frit আৰু 15% clay), আৰু সিহঁত "তত্ত্বগতভাৱে insoluble, কিন্তু practice ত সিহঁত তেনে নহয়"।
+**frit** হৈছে কাৰখানাত বনা glass: খনিজ গলোৱা, পানীত শীতল কৰা আৰু গুড়ি কৰা। Fritting এ borax ৰ দৰে soluble materials insoluble কৰে, lead আৰু barium ৰ দৰে toxic oxides এটা স্থিৰ glass ত বান্ধি ৰাখে, raw খনিজতকৈ বেছি সুসংগত material দিয়ে, আৰু gases উলিয়াই দিয়ে, গতিকে fritted glazes "অধিক defect-মুক্ত" (Digitalfire)। Frits আগতেই গলে: soda frit cone 06 ত সক্ৰিয় হয়, আনহাতে feldspar "cone 6 ত মাত্ৰ নৰম হ’বলৈ ধৰে"। সিহঁতৰ দাম বেছি, সিহঁতক ওলমি থাকিবলৈ clay লাগে (Digitalfire ৰ উদাহৰণ হৈছে 85% frit আৰু 15% clay), আৰু সিহঁত "তত্ত্বগতভাৱে insoluble, কিন্তু practice ত সিহঁত তেনে নহয়"।
 
 উত্তৰ আমেৰিকাৰ frits-সমূহ নিৰ্মাতা আৰু সংখ্যা অনুসৰি চিনাক্ত হয়: Ferro Frit 3134 (Ferro এতিয়া Vibrantz) উত্তৰ আমেৰিকাত বেছিকৈ ব্যৱহৃত frits ৰ ভিতৰত এটা। UK ৰ recipes-এ প্ৰায়ে সাধাৰণ frits নাম লয়, যেনে standard borax frit।
 
@@ -156,7 +156,7 @@ Label: সাধাৰণ glaze materials
 
 | Material (other names)                            | যোগান ধৰে               | টোকা                                                                                                                                                             |
 | ------------------------------------------------- | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Silica (flint, quartz)                            | SiO₂                    | glazes ত 325 mesh ব্যৱহাৰ কৰক, অতি সূক্ষ্ম ঘহণ                                                                                                                   |
+| Silica (flint, quartz)                            | SiO₂                    | glazes ত 325 mesh ব্যৱহাৰ কৰক, অতি সূক্ষ্ম গুড়ি                                                                                                                |
 | Kaolin (UK: china clay)                           | Al₂O₃, SiO₂             | প্ৰধান alumina উৎস; glaze settle হোৱাৰ পৰা ৰখাতো সহায় কৰে                                                                                                       |
 | Ball clay                                         | Al₂O₃, SiO₂             | kaolin তকৈ বেছি plastic, বেছি iron আৰু organic matter ৰে                                                                                                         |
 | Potash feldspar, soda feldspar, nepheline syenite | K₂O, Na₂O, Al₂O₃, SiO₂  | নিজৰ alumina আৰু silica সহ fluxes। Nepheline syenite কম আৰু মধ্যম fire ৰ এটা শক্তিশালী flux। এটা পুৰণি recipe ৰ সাধাৰণ "feldspar" ই এইবোৰৰ যিকোনো এটা বুজাব পাৰে |
@@ -171,14 +171,14 @@ Label: সাধাৰণ glaze materials
 | Bentonite                                         | Suspension              | Settle হোৱা বন্ধ কৰিবলৈ অতি সূক্ষ্ম মাটি, সাধাৰণতে 1–2%। 3% তকৈ বেছি হ’লে শুকোৱাৰ সময়ত glaze ফাটিব পাৰে                                                         |
 
 > [!WARNING]
-> Glaze materials হৈছে সূক্ষ্ম পাউডাৰ। Silica dust এ প্ৰথমতে কোনো লক্ষণ নোহোৱাকৈ ফুছফুছত ক্ষতি কৰে, আৰু কিছুমান materials, যেনে barium carbonate আৰু lithium carbonate, গিলিলে বিষাক্ত। পাউডাৰ সাৱধানে চম্ভালক, ভিজা অৱস্থাত চাফা কৰক, আৰু শুকনাকৈ কাম কৰোঁতে ভালদৰে fit হোৱা respirator পিন্ধক। [সুৰক্ষিত মিশ্ৰণ আৰু ventilation](/guides/safe-mixing) আৰু [আপোনাৰ পৰিয়ালক বিষ খুৱাবলৈ নিদিব](/guides/home-safety) ত কেনেকৈ সেইটো আছে।
+> Glaze materials হৈছে সূক্ষ্ম পাউডাৰ। Silica dust এ প্ৰথমতে কোনো লক্ষণ নোহোৱাকৈ হাওঁফাওঁত ক্ষতি কৰে, আৰু কিছুমান materials, যেনে barium carbonate আৰু lithium carbonate, গিলিলে বিষাক্ত। পাউডাৰ সাৱধানে চম্ভালক, ভিজা অৱস্থাত চাফা কৰক, আৰু শুকনাকৈ কাম কৰোঁতে ভালদৰে fit হোৱা respirator পিন্ধক। [নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল](/guides/safe-mixing) আৰু [আপোনাৰ পৰিয়ালক বিষ নিদিব](/guides/home-safety) ত কেনেকৈ সেইটো আছে।
 
 ### আঞ্চলিক নাম
 
 - **Kaolin** UK ত **china clay**। Australia ত Eckalite হৈছে kaolin ৰ এটা brand।
 - **Flint** হৈছে silica ৰ এটা পুৰণি UK নাম। UK ৰ suppliers-এ এতিয়াও **calcined flint** নিজৰ product হিচাপে বিক্ৰী কৰে, গতিকে UK recipe ত "flint" এ সম্ভৱতঃ calcined flint বুজায়, আৰু আমেৰিকান recipe ত সম্ভৱতঃ ground quartz। দুয়োটা silica ৰ উৎস হিচাপে বিক্ৰী হয়; analysis পৰীক্ষা কৰক।
 - **China stone** আৰু **Cornish stone** (Cornwall stone) একে material, feldspar ৰ সৈতে সম্পৰ্কিত।
-- **Whiting** হৈছে calcium carbonate, ঘহা chalk বা limestone।
+- **Whiting** হৈছে calcium carbonate, গুড়ি কৰা chalk বা limestone।
 
 > [!NOTE]
 > material ক ইয়াৰ নামৰ দ্বাৰা নহয়, ই যোগান ধৰা oxides ৰ দ্বাৰা বিচাৰক। Glazecalc এইদৰেই কাম কৰে: আপুনি আপোনাৰ supplier ৰ analysis [materials পৃষ্ঠা](/material) ত দিব পাৰে, আৰু **Try modern materials and compare**, **Suggest amounts and compare** আৰু **Match with what I have** সকলোৱে নামৰ নহয়, fire কৰা oxides ৰে মিলায়।
@@ -187,7 +187,7 @@ Materials-ও সলনি হয়। US Geological Survey ৰ প্ৰতি
 
 ## Colorants আৰু opacifiers {#color}
 
-**colorant** হৈছে এটা metal oxide বা carbonate, যি glaze ক ৰং দিয়ে; **stain** হৈছে কাৰখানাত বনা colorant, যি কাঁচা oxides তকৈ বেছি স্থিৰ আৰু সুসংগত। Colorants সাধাৰণতে base ৰ 5% ৰ তলত, বহুতো 1% ৰ তলত, আৰু carbonate য়ে মিল থকা oxide তকৈ দুৰ্বল, কাৰণ ইয়াৰ অংশ gas হৈ ওলাই যায়। আমাৰ গণনা অনুসৰি, 100 g cobalt carbonate ত প্ৰায় 63 g cobalt oxide হয়, আৰু potters-এ কিনা 100 g copper carbonate (basic copper carbonate) ত প্ৰায় 72 g copper oxide। গতিকে oxide ৰ তুলনাত প্ৰায় 1.4 ৰ পৰা 1.6 গুণ বেছি carbonate ব্যৱহাৰ কৰক।
+**colorant** হৈছে এটা metal oxide বা carbonate, যি glaze ক ৰং দিয়ে; **stain** হৈছে কাৰখানাত বনা colorant, যি কাঁচা oxides তকৈ বেছি স্থিৰ আৰু সুসংগত। Colorants সাধাৰণতে base ৰ 5% ৰ তলত, বহুতো 1% ৰ তলত, আৰু carbonate সমতুল্য oxide তকৈ দুৰ্বল, কাৰণ ইয়াৰ অংশ gas হৈ ওলাই যায়। আমাৰ গণনা অনুসৰি, 100 g cobalt carbonate ত প্ৰায় 63 g cobalt oxide হয়, আৰু potters-এ কিনা 100 g copper carbonate (basic copper carbonate) ত প্ৰায় 72 g copper oxide। গতিকে oxide ৰ তুলনাত প্ৰায় 1.4 ৰ পৰা 1.6 গুণ বেছি carbonate ব্যৱহাৰ কৰক।
 
 Table: সাধাৰণ colorants, base ৰ শতাংশ হিচাপে
 Label: সাধাৰণ colorants
@@ -214,7 +214,7 @@ Table: Opacifiers
 
 | Opacifier                           | সাধাৰণ পৰিমাণ                  | টোকা                                                                                                                 |
 | ----------------------------------- | ------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
-| Zircon (Zircopax, Superpax, Ultrox) | সম্পূৰ্ণ opacity ৰ বাবে 10–15% | সস্তীয়া বিকল্প; brands বোৰ বিভিন্ন আকাৰত ঘহা zirconium silicate, আৰু সৰু grades বেছি শক্তিশালী                      |
+| Zircon (Zircopax, Superpax, Ultrox) | সম্পূৰ্ণ opacity ৰ বাবে 10–15% | সস্তীয়া বিকল্প; brands বোৰ বিভিন্ন আকাৰত গুড়ি কৰা zirconium silicate, আৰু সৰু grades বেছি শক্তিশালী |
 | Tin oxide                           | প্ৰায় 5–7% (আমাৰ অনুমান)      | দামী; high fire ত দুৰ্বল, আৰু Digitalfire-এ জনায় যে এটা clear cone 10 reduction glaze ত 4% য়ে কোনো opacity নিদিছিল |
 | Titanium dioxide                    | প্ৰায় 5% (আমাৰ অনুমান)        | মসৃণ, translucent opacity; প্ৰায় 5% য়ে পৃষ্ঠ সলনি কৰিব পাৰে, আৰু বহু বেছি বাৰ স্ফটিকৰ সৈতে matte পৃষ্ঠ দিয়ে       |
 
@@ -235,7 +235,7 @@ Table: Opacifiers
 
 ### Gloss আৰু matte
 
-**gloss** পৃষ্ঠ হ’ল প্ৰতিফলিত আৰু মসৃণ, **satin** ত মৃদু ঔজ্জ্বল্য থাকে, আৰু **matte** হ’ল মলিন। Gloss ৰ বাবে সম্পূৰ্ণৰূপে গলা glass লাগে। Matte ক বহুত alumina ৰ পৰা (এটা কম silica to alumina ratio), calcium, magnesium, barium বা strontium ৰ দৰে fluxes ৰ পৰা যিয়ে glaze শীতল হওঁতে সৰু স্ফটিক গঠন কৰে, বা underfiring ৰ পৰাও আহিব পাৰে।
+**gloss** পৃষ্ঠ হ’ল প্ৰতিফলিত আৰু মসৃণ, **satin** ত মৃদু ঔজ্জ্বল্য থাকে, আৰু **matte** হ’ল মলিন। Gloss ৰ বাবে সম্পূৰ্ণৰূপে গলা glass লাগে। Matte বহুত alumina ৰ পৰা (এটা কম silica to alumina ratio), calcium, magnesium, barium বা strontium ৰ দৰে fluxes ৰ পৰা যিয়ে glaze শীতল হওঁতে সৰু স্ফটিক গঠন কৰে, বা underfiring ৰ পৰাও আহিব পাৰে।
 
 ### সাধাৰণ defects
 
@@ -248,9 +248,9 @@ Label: সাধাৰণ glaze defects
 | ---------- | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | Crawling   | Glaze beads হৈ পিছুৱাই যায়, খালি মাটি ওলাই থাকে | ধূলি বা চিকুণা bisque; এটা ঘন, clay-বহুল আস্তৰণ যি শুকোৱাত ফাটিছিল; zinc, zircon বা tin                                                             | Bisque চাফা কৰক; আস্তৰণ পাতলাকৈ লগাওক; কিছু মাটি calcine কৰক; CMC gum ৰ দৰে binder যোগ কৰক  |
 | Pinholing  | সৰু ফুটা বা গাত                                  | Body বা glaze ৰ পৰা gas যিবোৰ বন্ধ নহ’ল; underfired বা শক্ত glaze                                                                                   | প্ৰায় আধা ঘণ্টা শীৰ্ষ তাপমাত্ৰাত ৰাখক; আস্তৰণ পাতলাকৈ লগাওক; কম zinc বা rutile ব্যৱহাৰ কৰক |
-| Blistering | ধাৰালো কিনাৰৰ গাত                                | সাধাৰণতে অধিক fire; অতি ঘন আস্তৰণ; প্ৰায় {{2192 °F; 1200 °C}} ৰ ওপৰৰ volatile fluxes                                                               | কম তাপমাত্ৰাত fire কৰক; আস্তৰণ পাতলাকৈ লগাওক। ধাৰালো কিনাৰে functional ware ক অসুৰক্ষিত কৰে |
+| Blistering | ধাৰালো কিনাৰৰ গাত                                | সাধাৰণতে অধিক fire; অতি ঘন আস্তৰণ; প্ৰায় {{2192 °F; 1200 °C}} ৰ ওপৰৰ volatile fluxes                                                               | অধিক শীতলকৈ fire কৰক; আস্তৰণ পাতলাকৈ লগাওক। ধাৰালো কিনাৰে functional ware ক অসুৰক্ষিত কৰে   |
 | Running    | Glaze shelf ত বৈ যায়                            | alumina বহুত কম; বহুত ঘন, যেনে pours ওভাৰলেপ হোৱা ঠাইত; বহুত iron                                                                                   | আস্তৰণ পাতলাকৈ লগাওক; alumina যোগ কৰক; glaze ক foot ৰ পৰা যথেষ্ট ওপৰত ৰাখক                  |
-| Dunting    | Pot ত শীতল বা গৰমৰ পৰা ফাটবোৰ                    | quartz inversion ৰ মাজেৰে, {{1063 °F; 573 °C}}, বা cristobalite inversion ৰ মাজেৰে, প্ৰায় {{428 °F; 220 °C}}, দ্ৰুত শীতলতা; অসমান দেৱাল; খাৰাপ fit | দুয়োটাৰ মাজেৰে ওপৰলৈ আৰু তললৈ, ধীৰে fire কৰক; সমান দেৱাল                                   |
+| Dunting    | Pot ত শীতল বা গৰমৰ পৰা ফাটবোৰ                    | quartz inversion ৰ মাজেৰে, {{1063 °F; 573 °C}}, বা cristobalite inversion ৰ মাজেৰে, প্ৰায় {{428 °F; 220 °C}}, দ্ৰুত শীতলতা; অসমান দেৱাল; বেয়া fit   | দুয়োটাৰ মাজেৰে ওপৰলৈ আৰু তললৈ, ধীৰে fire কৰক; সমান দেৱাল                                   |
 
 ## Food safety {#food-safety}
 
@@ -260,7 +260,7 @@ Label: সাধাৰণ glaze defects
 
 US, EU, UK আৰু Australia ৰ নিয়মসমূহে fire কৰা piece ৰ পৰা ওলোৱা lead আৰু cadmium সীমাবদ্ধ কৰে, glaze ত কি আছে সেয়া নহয়। "Lead-free" এটা বিপদ আঁতৰায়; ই এটা food-safety মূল্যাংকন নহয়। আন oxides-ও leach কৰে: Glazy-এ সতৰ্ক কৰে যে বেছি barium থকা glazes "leach কৰিব পাৰে আৰু সাধাৰণতে food-safe নহয়", Digitalfire-এ কয় যে copper "glaze ক leachable কৰিব পাৰে; পৰীক্ষা কৰক", আৰু Glazy-এ functional ware ৰ বাবে lead glazes ৰ পৰামৰ্শ আৰু নিদিয়ে।
 
-**liner glaze** হৈছে খাদ্য স্পৰ্শ কৰা পৃষ্ঠৰ বাবে এটা স্থিৰ, সাধাৰণতে clear বা white glaze। আমাৰ মতে, যিটোত কোনো colorant, barium, lead বা lithium নাই, যি সম্পূৰ্ণৰূপে গলে, craze নকৰে আৰু ভালদৰে টেকে, সেইটোৱেই কম-বিপদৰ বিকল্প। কম বিপদ মানে প্ৰমাণ নহয়।
+**liner glaze** হৈছে খাদ্য স্পৰ্শ কৰা পৃষ্ঠৰ বাবে এটা স্থিৰ, সাধাৰণতে clear বা white glaze। আমাৰ মতে, যিটোত কোনো colorant, barium, lead বা lithium নাই, যি সম্পূৰ্ণৰূপে গলে, craze নকৰে আৰু ভালদৰে টিকে, সেইটোৱেই কম-বিপদৰ বিকল্প। কম বিপদ মানে প্ৰমাণ নহয়।
 
 **Limit formulas** (Digitalfire য়ে **target formulas** কোৱাটো পছন্দ কৰে) এটা cone ত stable glazes ৰ বাবে সাধাৰণ unity-formula পৰিসৰ দিয়ে: Digitalfire ৰ cone 6 targets ত alumina 0.285–0.64 আৰু silica 2.4–4.7। সিহঁতে আপোনাক ভাল chemistry ৰ ফালে পথ দেখুৱায় কিন্তু একো প্ৰমাণ নকৰে; Digitalfire-এ "limit" শব্দটো এৰি চলে, কাৰণ ই পৰামৰ্শ দিয়ে যে পৰিসৰৰ ভিতৰৰ glazes "কোনোমতে নিৰাপদ"। Glazecalc ৰ recipe সলনি কৰাৰ সঁজুলিয়ে কয় যে নতুন recipe এটা সুপাৰিছ কৰা limit পাৰ হ’লে, যেনে cone 6 ত বহুত boron, আৰু glaze এ সম্ভৱতঃ কি কৰিব।
 
@@ -268,7 +268,7 @@ US, EU, UK আৰু Australia ৰ নিয়মসমূহে fire কৰা
 
 ::food-limits
 
-US ত, খাদ্যৰ বাবে ব্যৱহাৰযোগ্য যেন লগা decorative ceramic ware ক খাদ্য ware হিচাপে ধৰা হয়, যদিহে ইয়াত এটা stick-on label আৰু তলত মোলড বা fire কৰা এটা স্থায়ী notice নাথাকে, যেনে "Not for Food Use. May Poison Food", বা খাদ্য পৃষ্ঠৰ মাজেৰে এটা ফুটা নাথাকে। EU-এ Directive 84/500/EEC ত ceramic ware ৰ বাবে lead আৰু cadmium ৰ সীমা দিয়ে, আৰু UK-এ নিজৰ আইনত একে সংখ্যা ৰাখে। 2024 চনৰ Benelux দেশসমূহৰ এটা সিদ্ধান্তই ceramic ware ৰ বাবে বহুত কম সীমা দিয়ে। Netherlands-এ 29 মে 2026 ৰ পৰা সেইবোৰ প্ৰয়োগ কৰিছে: EU ৰ সংখ্যাতকৈ প্ৰায় 130 ৰ পৰা 150 গুণ কম lead আৰু প্ৰায় 14 ৰ পৰা 18 গুণ কম cadmium। পুৰণি নিয়ম মানি চলা আৰু 1 ডিচেম্বৰ 2026 ৰ আগতে প্ৰথমবাৰ বিক্ৰী হোৱা ware স্টক শেষ নোহোৱালৈকে বিক্ৰী হ’ব পাৰে। Testing labs-এ জনায় যে Luxembourg-এ 29 মে 2026 ৰ পৰা একে সীমা প্ৰয়োগ কৰে, আৰু Belgium-এ 19 জুলাই 2026 ৰ এটা royal decree ত সেইবোৰ গ্ৰহণ কৰিছে; আমি সেই texts নিজে পঢ়া নাই। Australia-এ আমদানি কৰা ware ৰ বাবে সীমা দিয়ে; Australia বা New Zealand ত বনা ware ৰ বাবে আমি কোনো সৰকাৰী সীমা পোৱা নাই।
+US ত, খাদ্যৰ বাবে ব্যৱহাৰযোগ্য যেন লগা decorative ceramic ware ক খাদ্য ware হিচাপে ধৰা হয়, যদিহে ইয়াত এটা stick-on label আৰু তলত মোলড বা fire কৰা এটা স্থায়ী notice নাথাকে, যেনে "Not for Food Use. May Poison Food", বা খাদ্য পৃষ্ঠৰ মাজেৰে এটা ফুটা নাথাকে। EU-এ Directive 84/500/EEC ত ceramic ware ৰ বাবে lead আৰু cadmium ৰ সীমা দিয়ে, আৰু UK-এ নিজৰ আইনত একে সংখ্যা ৰাখে। 2024 চনৰ Benelux দেশসমূহৰ এটা সিদ্ধান্তই ceramic ware ৰ বাবে বহুত কম সীমা দিয়ে। Netherlands-এ 29 মে 2026 ৰ পৰা সেইবোৰ প্ৰয়োগ কৰিছে: EU ৰ সংখ্যাতকৈ প্ৰায় 130 ৰ পৰা 150 গুণ কম lead আৰু প্ৰায় 14 ৰ পৰা 18 গুণ কম cadmium। পুৰণি নিয়ম মানি চলা আৰু 1 ডিচেম্বৰ 2026 ৰ আগতে প্ৰথমবাৰ বিক্ৰী হোৱা ware স্টক শেষ নোহোৱালৈকে বিক্ৰী হ’ব পাৰে। Testing labs-এ জনায় যে Luxembourg-এ 29 মে 2026 ৰ পৰা একে সীমা প্ৰয়োগ কৰে, আৰু Belgium-এ 19 জুলাই 2026 ৰ এটা royal decree ত সেইবোৰ গ্ৰহণ কৰিছে; আমি সেই texts নিজে পঢ়া নাই। Australia-এ আমদানি কৰা ware ৰ বাবে সীমা দিয়ে; Australia বা New Zealand ত বনা ware ৰ বাবে আমি কোনো চৰকাৰী সীমা পোৱা নাই।
 
 ### পৰীক্ষা
 
@@ -285,11 +285,11 @@ FDA-এ কয় ঘৰুৱা swab kit য়ে leachable lead দেখু
 
 লক্ষ্যমাত্ৰা উৎস অনুসৰি বেলেগ। Digitalfire-এ dipping glazes ক 1.40–1.50 আৰু commercial brushing glazes ক 1.25–1.55 ত ৰাখে, আনহাতে Potclays-এ brushing ৰ বাবে 1.71–1.81 আৰু spraying ৰ বাবে 1.71 দিয়ে। আমাৰ পৰামৰ্শ: glaze অলপ gelled থাকোঁতে প্ৰায় 1.45 ত dip কৰক, brushing glaze ৰ বাবে label অনুসৰণ কৰক, আৰু কি কাম কৰে লিখি ৰাখক।
 
-**flocculant** (Epsom salts, vinegar বা calcium chloride) এ slurry ক অলপ gel কৰে, ইয়াক **thixotropic** কৰে: নাড়িলে বৈ যায়, স্থিৰ থাকিলে জমি যায়, "সমানভাৱে, drip-মুক্ত glaze coverage" ৰ বাবে। এটা **deflocculant** (sodium silicate বা Darvan) এ ইয়াক পাতল কৰে। [glaze কেনেকৈ বনাব](/guides/making-a-glaze) ত মিশ্ৰণ আৰু সমন্বয় কৰাৰ কথা আছে।
+**flocculant** (Epsom salts, vinegar বা calcium chloride) এ slurry ক অলপ gel কৰে, ইয়াক **thixotropic** কৰে: নাড়িলে বৈ যায়, স্থিৰ থাকিলে জমি যায়, "সমানভাৱে, drip-মুক্ত glaze coverage" ৰ বাবে। এটা **deflocculant** (sodium silicate বা Darvan) এ ইয়াক পাতল কৰে। [কেনেকৈ glaze বনাব](/guides/making-a-glaze) ত মিশ্ৰণ আৰু সমন্বয় কৰাৰ কথা আছে।
 
 ### glaze লগোৱা
 
-প্ৰথমে bisque ৰ পৰা ধূলি আৰু চিকুণি উলিয়াওক, ধুবলৈ নহয়, অলপ ভিজা এটা স্পঞ্জেৰে; ধুলে ই পানী শোষে। compressed air ৰে ধূলি উৰুৱাব নকৰিব, নাইবা শুকনাকৈ ঘহিব নকৰিব: তেনেকৈ কৰিলে silica dust বতাহত ওলাই পৰে ([সুৰক্ষিত মিশ্ৰণ আৰু ventilation](/guides/safe-mixing#cleaning))।
+প্ৰথমে bisque ৰ পৰা ধূলি আৰু চিকুণি উলিয়াওক, ধুবলৈ নহয়, অলপ ভিজা এটা স্পঞ্জেৰে; ধুলে ই পানী শোষে। compressed air ৰে ধূলি নুৰুৱাব, বা শুকনাকৈ নুঘঁহিব: তেনেকৈ কৰিলে silica dust বতাহত ওলাই পৰে ([নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল](/guides/safe-mixing#cleaning))।
 
 - **Dipping** "সাধাৰণতে সমান ঘনত্বৰ আস্তৰণ দিয়ে" (Robin Hopper)। ডুবোৱাৰ সময়েই ঘনত্ব নিৰ্ধাৰণ কৰে: Digitalfire-এ লক্ষ্য কৰে যে commercial dipping glazes ক 5-second dip ৰ বাবে প্ৰায় 1.4 আৰু 1-second dip ৰ বাবে 1.5 ত বনোৱা হয়।
 - **Pouring** glaze "dipping ৰ বাবে ব্যৱহাৰ কৰোঁতকৈ অলপ পাতল" হ’ব লাগে; য’ত pours ওভাৰলেপ হয়, তাত আস্তৰণ দুগুণ হয় আৰু চলি পৰিব পাৰে।
@@ -297,20 +297,20 @@ FDA-এ কয় ঘৰুৱা swab kit য়ে leachable lead দেখু
 - **Spraying** এ বহুত পাতল glaze ব্যৱহাৰ কৰে, যি "কেইবাটাও পাতল আস্তৰণত, ক্ৰমে ঘনত্ব বঢ়াই" লগোৱা হয়।
 
 > [!WARNING]
-> কেৱল বায়ু চলাচল থকা spray booth ত স্প্ৰে কৰক, ভালদৰে fit হোৱা respirator পিন্ধি। চাওক [সুৰক্ষিত মিশ্ৰণ আৰু ventilation](/guides/safe-mixing)।
+> কেৱল বায়ু চলাচল থকা spray booth ত স্প্ৰে কৰক, ভালদৰে fit হোৱা respirator পিন্ধি। চাওক [নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল](/guides/safe-mixing)।
 
 বহুত ঘন আস্তৰণে crawl, blister বা run কৰিব পাৰে। Suppliers-ৰ সাধাৰণ নিয়মসমূহ এটা credit card ৰ ঘনত্বৰ পৰা US dime ৰ ঘনত্বলৈ যায়, আমাৰ অনুমানত প্ৰায় 1 mm শুকোৱা glaze; কেইবাটাও ঘনত্বত test tiles হৈছে বিশ্বাসযোগ্য পৰীক্ষা। Foot ত **wax resist** এ glaze ক প্ৰতিহত কৰে, গতিকে pot এ shelf ত লাগি নাথাকে, আৰু **kiln wash**, এটা তাপ-প্ৰতিৰোধী আস্তৰণ যি প্ৰায়ে kaolin আৰু silica ৰ, shelves ক drips ৰ পৰা ৰক্ষা কৰে।
 
 ## Oxidation আৰু reduction {#atmosphere}
 
-kiln ৰ gases, ইয়াৰ **atmosphere**, glazes কেনেকৈ ওলাই আহে সেইটো সলনি কৰে। **Oxidation** মানে প্ৰচুৰ অক্সিজেন। "Electric kilns হৈছে oxidation firing ৰ সমাৰ্থক," Digitalfire-এ কয়, আৰু oxidation glazes সাধাৰণতে reduction glazes তকৈ উজ্জ্বল হয়, বিশেষকৈ কম তাপমাত্ৰাত। Oxidation ত copper এ সেউজীয়া আৰু turquoise দিয়ে, আৰু iron এ browns, tans আৰু reds দিয়ে। গ্যাস ওলোৱা ware ৰে ভৰা খাৰাপভাৱে vent কৰা electric kiln এ উদ্দেশ্যতকৈ বেছি neutral চলিব পাৰে; kiln ৰ সৈতে প্ৰত্যক্ষভাৱে সংযুক্ত এটা vent এ সহায় কৰে।
+kiln ৰ gases, ইয়াৰ **atmosphere**, glazes কেনেকৈ ওলাই আহে সেইটো সলনি কৰে। **Oxidation** মানে প্ৰচুৰ অক্সিজেন। "Electric kilns হৈছে oxidation firing ৰ সমাৰ্থক," Digitalfire-এ কয়, আৰু oxidation glazes সাধাৰণতে reduction glazes তকৈ উজ্জ্বল হয়, বিশেষকৈ কম তাপমাত্ৰাত। Oxidation ত copper এ সেউজীয়া আৰু turquoise দিয়ে, আৰু iron এ browns, tans আৰু reds দিয়ে। গ্যাস ওলোৱা ware ৰে ভৰা বেয়াকৈ vent কৰা electric kiln এ উদ্দেশ্যতকৈ বেছি neutral চলিব পাৰে; kiln ৰ সৈতে প্ৰত্যক্ষভাৱে সংযুক্ত এটা vent এ সহায় কৰে।
 
-**Reduction** ইচ্ছাকৃতভাৱে অক্সিজেন সীমিত কৰে, সাধাৰণতে gas, কাঠ বা বিশেষ kiln ত। Copper ৰঙা হয়, আৰু iron এটা শক্তিশালী flux হৈ **celadon** (নীলা-সেউজীয়াৰ পৰা ধূসৰ-সেউজীয়ালৈ, প্ৰায় ½–2% iron ৰ পৰা) আৰু **tenmoku** (temmoku: বাদামী-কলা, প্ৰায় 5–10% iron) দিয়ে। Glazy-এ কয় celadons আৰু copper reds "reduction ৰ ওপৰত নিৰ্ভৰ কৰে"। মাটিও সলনি হয়: এটা Digitalfire তুলনাত, এটা stoneware body reduction ত ধূসৰ আৰু oxidation ত হালধীয়া-ধূসৰ হৈ fire হৈছিল। Glaze ত silicon carbide এ electric kiln ত-ও সৰু অঞ্চলত reduction সৃষ্টি কৰিব পাৰে। cone 010 ৰ পৰা cone 3 লৈ reduction ৰ বাবে, Orton এ ইয়াৰ iron-মুক্ত cones পৰামৰ্শ দিয়ে।
+**Reduction** ইচ্ছাকৃতভাৱে অক্সিজেন সীমিত কৰে, সাধাৰণতে gas, কাঠ বা বিশেষ kiln ত। Copper ৰঙা হয়, আৰু iron এটা শক্তিশালী flux হৈ **celadon** (নীলা-সেউজীয়াৰ পৰা ধূসৰ-সেউজীয়ালৈ, প্ৰায় ½–2% iron ৰ পৰা) আৰু **tenmoku** (temmoku: বাদামী-ক'লা, প্ৰায় 5–10% iron) দিয়ে। Glazy-এ কয় celadons আৰু copper reds "reduction ৰ ওপৰত নিৰ্ভৰ কৰে"। মাটিও সলনি হয়: এটা Digitalfire তুলনাত, এটা stoneware body reduction ত ধূসৰ আৰু oxidation ত হালধীয়া-ধূসৰ হৈ fire হৈছিল। Glaze ত silicon carbide এ electric kiln ত-ও সৰু অঞ্চলত reduction সৃষ্টি কৰিব পাৰে। cone 010 ৰ পৰা cone 3 লৈ reduction ৰ বাবে, Orton এ ইয়াৰ iron-মুক্ত cones পৰামৰ্শ দিয়ে।
 
 > [!NOTE]
 > gas reduction kiln ৰ বাবে লিখা recipe electric kiln ত বেলেগ ওলাব বুলি আশা কৰক: reduction ৰ ওপৰত নিৰ্ভৰশীল celadon বা copper red oxidation ত একে দেখা নাযায়। Recipe এটা কোন atmosphere ৰ বাবে বনোৱা হৈছিল পৰীক্ষা কৰক, আৰু আপোনাৰ নিজৰ atmosphere ক cone ৰ সৈতে Glazecalc ৰ recipe টোকাত লিখি ৰাখক।
 
-প্ৰতিটো kiln, electric ক সহ, ধোঁৱা ওলায়, গতিকে ইয়াক vent কৰক। [সুৰক্ষিত মিশ্ৰণ আৰু ventilation](/guides/safe-mixing) ত কেনেকৈ সেইটো আছে।
+প্ৰতিটো kiln, electric ক সহ, ধোঁৱা ওলায়, গতিকে ইয়াক vent কৰক। [নিৰাপদে মিশ্ৰণ আৰু বায়ু চলাচল](/guides/safe-mixing) ত কেনেকৈ সেইটো আছে।
 
 ## শব্দকোষ {#glossary}
 
@@ -372,7 +372,7 @@ Food safe
 : আইনত, এটা acid পৰীক্ষাত সীমাতকৈ কম lead আৰু cadmium ছাড়ে। Lead-free ৰ সমান নহয়।
 
 Frit
-: কাৰখানাত বনা glass, গলা, শীতল কৰা আৰু ঘহা, যি soluble বা toxic oxides insoluble কৰে।
+: কাৰখানাত বনা glass, গলা, শীতল কৰা আৰু গুড়ি কৰা, যি soluble বা toxic oxides insoluble কৰে।
 
 Glass former
 : glass গঢ়া oxide, সাধাৰণতে silica।
@@ -396,7 +396,7 @@ Heatwork
 : kiln ত তাপমাত্ৰা আৰু সময়ৰ সন্মিলিত প্ৰভাৱ; cones যি মাপে।
 
 Kaolin (UK: china clay)
-: এটা বিশুদ্ধ সাদা clay যি alumina আৰু silica যোগান ধৰে; glaze settle হোৱা ৰোধত সহায় কৰে। Australia ত Eckalite এটা brand।
+: এটা বিশুদ্ধ বগা clay যি alumina আৰু silica যোগান ধৰে; glaze settle হোৱা ৰোধত সহায় কৰে। Australia ত Eckalite এটা brand।
 
 Kiln wash
 : এটা তাপ-প্ৰতিৰোধী আস্তৰণ যি kiln shelves ক drips ৰ পৰা ৰক্ষা কৰে।
@@ -408,7 +408,7 @@ Limit formula (target formula)
 : এটা cone ত stable glazes ৰ বাবে সাধাৰণ unity-formula পৰিসৰ; এটা পথ-নিৰ্দেশ, গেৰেণ্টী নহয়।
 
 Line blend
-: দুটা পৰিমাণৰ মাজত এটা ingredient ক পদক্ষেপ দিয়া পৰীক্ষা। triaxial blend এ তিনিটা এটা grid ত সলনি কৰে।
+: দুটা পৰিমাণৰ মাজত এটা ingredient লাহে লাহে সলনি কৰা পৰীক্ষা। triaxial blend এ তিনিটা এটা grid ত সলনি কৰে।
 
 Liner glaze
 : খাদ্য স্পৰ্শ কৰা পৃষ্ঠৰ বাবে এটা স্থিৰ, সাধাৰণতে clear বা white glaze।
@@ -432,7 +432,7 @@ Pinholing and blistering
 : সৰু ফুটা, বা ধাৰালো কিনাৰৰ গাত, য’ত gas melt ৰ মাজেৰে ওলাই গৈছিল।
 
 Porcelain
-: এটা সাদা, kaolin-বহুল, high-fire body, প্ৰায়ে translucent।
+: এটা বগা, kaolin-বহুল, high-fire body, প্ৰায়ে translucent।
 
 R₂O and RO
 : alkali fluxes (Na₂O, K₂O, Li₂O) আৰু alkaline-earth fluxes (CaO, MgO, BaO, SrO, ZnO সৈতে)।
@@ -453,7 +453,7 @@ Specific gravity (SG)
 : এটা slurry ৰ ওজন একে আয়তনৰ পানীৰ তুলনাত।
 
 Stabilizer
-: মূলতঃ alumina, এটা oxide যি melt ক শক্ত কৰে আৰু টেকসইতা যোগ কৰে।
+: মূলতঃ alumina, এটা oxide যি melt ক শক্ত কৰে আৰু স্থায়িত্ব যোগ কৰে।
 
 Stoneware
 : এটা মধ্যম-ৰ পৰা high-fire body (প্ৰায় cone 5–10) যি vitreous বা প্ৰায় vitreous হয়।
@@ -471,7 +471,7 @@ Vitrification
 : firing ত এটা body ৰ glassy আৰু porous নহৈ পৰা।
 
 Wax resist
-: glaze ক যত যাব নালাগে তত লগোৱা মোম, সাধাৰণতে foot ত।
+: glaze ক য'ত যাব নালাগে ত'ত লগোৱা মোম, সাধাৰণতে foot ত।
 
 Whiting
 : calcium carbonate, প্ৰধান calcium flux; firing ত carbon dioxide হিচাপে প্ৰায় 44% ওজন হেৰুৱায়।

@@ -177,7 +177,7 @@ Label: Isang unity formula
 | Na₂O 0.10        |                   |                    |
 | CaO 0.72         |                   |                    |
 
-- Nagdaragdag sa 1 ang mga flux: iyon ang panuntunan ng formula. Ang bawat ibang numero ay moles para sa bawat mole ng mga flux.
+- May kabuuang 1 ang mga flux: iyon ang panuntunan ng formula. Ang bawat ibang numero ay moles para sa bawat mole ng mga flux.
 - Ang silica sa alumina ay 3.45 ÷ 0.43, mga 8: isang karaniwang makintab na glaze.
 - Ang calcium ang karamihan sa flux, gaya sa karamihan ng mga lime glaze ng Japan (石灰釉).
 
@@ -207,7 +207,7 @@ Label: Worksheet 3
 
 ### Pagsusuri
 
-- Sa isang unity formula, aling column ang nagdaragdag sa 1?
+- Sa isang unity formula, aling column ang may kabuuang 1?
 - Ano ang silica to alumina ratio ng glaze na ito, at ano ang ipinahihiwatig nito?
 - Bakit maaari pa ring magbigay ng matte na tile sa hurno mo ang isang puntong nasa bright na rehiyon ng chart?
 
@@ -237,7 +237,7 @@ Label: Moles sa batch
 | Silica   |    25 |      – |      – |      – |      – | 0.4161 |
 | Total    |   100 | 0.0518 | 0.0275 | 0.2041 | 0.1229 | 0.9820 |
 
-Nagdaragdag ang mga flux sa 0.0518 + 0.0275 + 0.2041 + 0.0014 (magnesia) = 0.2847 mol. Hatiin ang bawat total dito:
+Ang kabuuan ng mga flux ay 0.0518 + 0.0275 + 0.2041 + 0.0014 (magnesia) = 0.2847 mol. Hatiin ang bawat total dito:
 
 - K₂O 0.0518 ÷ 0.2847 = 0.18; Na₂O 0.10; CaO 0.72.
 - Al₂O₃ 0.1229 ÷ 0.2847 = 0.43.
@@ -269,7 +269,7 @@ Label: Worksheet 4
 
 - Bakit nagbibigay ng parehong unity formula ang anumang laki ng batch?
 - Aling mga oxide ang dala ng kaolin, at alin sa mga ito ang pinakamahalaga rito?
-- Bakit iniiwan sa labas ng formula ang LOI ng whiting?
+- Bakit hindi isinasama sa formula ang LOI ng whiting?
 
 ## Sesyon 5: Mula unity formula tungo sa recipe {#formula-to-recipe}
 
@@ -357,7 +357,7 @@ Ipinaliliwanag ng [Glaze fit at defects](/guides/glazing-basics#fit-and-defects)
 ### Sa Glazecalc
 
 1. Sa [recipe page](/recipe), basahin ang panel na **Limits** para sa isang glaze mo, at ang kinalkulang expansion nito.
-2. Kopyahin ang recipe, ipalit ang kaunting feldspar para sa whiting, at ikumpara ang dalawa: saang direksyon gumalaw ang expansion?
+2. Kopyahin ang recipe, ipalit ang whiting sa ilang bahagi ng feldspar, at ikumpara ang dalawa: saang direksyon gumalaw ang expansion?
 
 ### Worksheet
 

@@ -13,7 +13,7 @@ Ang silica dili mo-turn ngadto sa aso sa kiln, ug ang basa nga glaze dili peligr
 
 ### Exposure limits
 
-Ang mga lagda sa trabaho nagtakda ug **exposure limit**: ang kinadaghan nga silica nga mahimong ginahinginhig sa usa ka trabahador, gikuha ang average sulod sa 8 ka oras nga adlaw, sa milligram (mg) o microgram (µg, usa ka liplip sa milligram) matag cubic meter sa hangin.
+Ang mga lagda sa trabaho nagtakda ug **exposure limit**: ang kinadaghan nga silica nga mahimong ginahinginhig sa usa ka trabahador, gikuha ang average sulod sa 8 ka oras nga adlaw, sa milligram (mg) o microgram (µg, usa ka ikalibo sa milligram) matag cubic meter sa hangin.
 
 Table: Mga limitasyon sa trabaho para sa respirable crystalline silica (average sa 8 ka oras)
 Label: Mga limitasyon sa silica exposure
@@ -50,7 +50,7 @@ Kadaghanan sa proteksyon gikan sa batasan, dili sa kagamitan. Ang tambag sa HSE 
 
 - **Sandoka nga hinay.** Giingon sa HSE nga “ibubo o sandoka nga hinay gikan sa bag”, ug likayi ang dagko ug lawom nga lalagyan, aron mas gamay ang distansya nga mahulugan sa abog.
 - **Tabpi ang tabon** kung wala gamita ang lalagyan, lakip ang tunga sa timbangan ug sa bucket.
-- **Trabaho dayon sa gawas sa hangin nga nag-agos.** Timbangi gawas sa pultahan, bintana ug dalan, ug likayi ang uban nga tawo sa kuwarto.
+- **Magtrabaho layo sa agos sa hangin.** Magtimbang layo sa pultahan, bintana ug agianan, ug ipalayo ang ubang tawo gikan sa kuwarto.
 - **Idugang ang pulbos ngadto sa tubig.** Among gisugyot nga ibutang una ang tubig sa bucket ug hinay nga idugang ang pulbos, imbes nga ibubo ang tubig ngadto sa uga nga tapok. Kini kasagarang batasan, dili lagda gikan sa mga tinubdan.
 - **Sagola gamit ang stirrer,** dili gamit ang kamot, ug sul-oba ug guwantes.
 - **Ipabilin nga basa.** Limpyohi ang basa nga natulo “aron dili kini mouga”, ug itago ang basa nga sobra sa lalagyan nga hingpit nga nasirad (airtight).
@@ -71,7 +71,7 @@ Ang **respirator** usa ka maskara nga gi-certify nga mosala sa pino nga partikul
 
 ### Mga klase matag rehiyon
 
-Table: Mga klase sa particle respirator matag rehiyon (tinuod nga katumbas sa glaze nga abog)
+Table: Mga klase sa particle respirator matag rehiyon (banabana nga katumbas sa glaze nga abog)
 Label: Mga klase sa respirator
 
 | Rehiyon                   | Kasagarang klase | Mas taas nga klase | Pangitaa                                                                                |
@@ -80,13 +80,13 @@ Label: Mga klase sa respirator
 | UK and EU                 | FFP2             | FFP3               | EN 149 sa disposable nga maskara; EN 140 half mask nga adunay EN 143 P2 o P3 nga filter |
 | Australia and New Zealand | P2               | P3                 | AS/NZS 1716                                                                             |
 
-Ang mas taas nga klase mosala og mas dako nga bahin sa pino nga partikulo. Magkalainlain ang tinubdan kung unsa ang masala sa Australian P3 (kapin sa 99%, o kapin sa 99.95%), busa palita ang certified nga klase nga gibaligya sa imong rehiyon. Ang usa ka reusable **half mask** (nagtabon sa ilong ug baba, nga adunay mapulihang filter) nga gibutang og P100 nga filter (P3 sa gawas sa US) kasagarang pilian sa studio.
+Ang mas taas nga klase mosala og mas dako nga bahin sa pino nga partikulo. Magkalainlain ang tinubdan kung unsa ang masala sa Australian P3 (labing menos 99%, o labing menos 99.95%), busa palita ang certified nga klase nga gibaligya sa imong rehiyon. Ang usa ka reusable **half mask** (nagtabon sa ilong ug baba, nga adunay mapulihang filter) nga gibutang og P100 nga filter (P3 sa gawas sa US) kasagarang pilian sa studio.
 
 ### Pagsukot ug pagsirado
 
 Ang maskara nga nagatulo mosulod ang abog sa mga ngilit niini, bisan unsa pa ang klase niini. Nagpasidaan ang HSE nga ang bunbon ug balbas “nagahimo nga imposible ang maayong pagsirado”.
 
-- **Pagbarbero sa wala pa dayon magtrabaho.** Magkalainlain ang giya kung unsa ka bag-o kinahanglan ang “clean-shaven”. Usa ka UK maker, nga nagkutlo sa HSE, nag-ingon nga gibarbero sulod sa 8 ka oras human magsugod sa trabaho. Ang Australian ug New Zealand nga fit-test standard nagkinahanglan og barbero sa dili pa ang fit test, “sa labing maayo sulod sa 12 ka oras”. Ang pagbarbero dayon sa wala pa magtrabaho motagbo sa duha.
+- **Pagbarbero sa wala pa dayon magtrabaho.** Magkalainlain ang giya kung unsa ka bag-o kinahanglan ang “clean-shaven”. Usa ka UK maker, nga nagkutlo sa HSE, nag-ingon nga gibarbero sulod sa 8 ka oras sa dili pa magsugod sa trabaho. Ang Australian ug New Zealand nga fit-test standard nagkinahanglan og barbero sa dili pa ang fit test, “sa labing maayo sulod sa 12 ka oras”. Ang pagbarbero dayon sa wala pa magtrabaho motagbo sa duha.
 - **Kung magtipig ka og balbas,** ang luag nga **powered respirator** (PAPR: hood o helmet nga adunay fan nga naghatag og nasalaan nga hangin) dili kinahanglan og face seal.
 - **Pagpili sa husto nga gidak-on.** Ang dili maayo nga pagsukot mao ang panguna nga hinungdan sa pagtulo. Ang mga pinabuhatan naggamit og **fit test**, usa ka pagsusi nga ang piho nga maskara mosirado sa piho nga nawong. Sa balay, among gisugyot nga sundon ang mga panudlo sa maker sa pagsusi sa pagsirado matag higayon nga isul-ob kini.
 
@@ -105,9 +105,9 @@ Giingon sa HSE nga ang respirator “kasagaran dili kinahanglan” diin ang pagt
 
 ### Dili respirator ang
 
-- Surgical nga maskara, tela nga maskara ug “nuisance dust” nga maskara nga walay marka sa NIOSH, EN 149 o AS/NZS 1716. Dili among sigurohon kini batok sa abog sa glaze.
+- Surgical nga maskara, tela nga maskara ug “nuisance dust” nga maskara nga walay marka sa NIOSH, EN 149 o AS/NZS 1716. Dili kami mosalig niini batok sa abog sa glaze.
 - Ang dust respirator “dili kini makapanalipod kanimo batok sa mga gas, vapors” (OSHA), busa wala kini bisan unsa alang sa aso sa kiln.
-- Atimana ang imong kaugalingon: Ang OSHA nagmatikod nga ang hugaw o sayop nga gigamit nga respirator “mahimong maoy peligro”. Tipigi kini nga limpyo, layo sa abog nga bisti sa trabaho.
+- Atimana ang imong respirator: Ang OSHA nagmatikod nga ang hugaw o sayop nga gigamit nga respirator “mahimong maoy peligro”. Tipigi kini nga limpyo, layo sa abog nga bisti sa trabaho.
 
 ## Paglimpyo, bisti ug kamot {#cleaning}
 
@@ -117,12 +117,12 @@ Ang abog nga motuga sa salog, lamesa ug bisti mobalik sa hangin kada higayon nga
 
 - **Mop ug punas uban ang tubig.** Gisugyot sa University of Utah nga basa nga mop-an ang salog ug mga work surface kada adlaw, ug gihangyo sa HSE ang mga pinabuhatan nga hugasan sa katapusan sa matag adlaw. Sa balay, among gisugyot nga punasan ug mopan human sa matag sesyon sa pagsagol.
 - **Ayaw gyud pagsilhig nga uga, pagsipilyo nga uga o paggamit ug compressed air.** Gidili kini sa OSHA diin nagdugang kini sa pagkaladlad, ug giingon sa HSE nga ayaw gyud pagsipilyo o pagpuhot sa abog gikan sa panit o bisti.
-- **Mag-vacuum lang uban ang makina nga gihimo para sa pino nga peligrosong abog:** **HEPA** sa US (filter nga makapanghawid sa labing menos 99.97% sa mga partikulo nga 0.3 µm ang gilapdon), o labing menos **dust Class M** sa UK ug EU. Bisan asa, pangitaa ang katumbas nga rating. Ang ordinaryong shop ug household vacuum wala ma-rate sa ingon niini, ug dili among gamiton, tungod kay ang pino nga abog mahimong molabay ug mogawas sa exhaust. Sul-oba ang imong respirator sa pagbukas sa usa.
+- **Mag-vacuum lang uban ang makina nga gihimo para sa pino nga peligrosong abog:** **HEPA** sa US (filter nga makapanghawid sa labing menos 99.97% sa mga partikulo nga 0.3 µm ang gilapdon), o labing menos **dust Class M** sa UK ug EU. Bisan asa, pangitaa ang katumbas nga rating. Ang ordinaryong shop ug household vacuum wala ma-rate sa ingon niini, ug dili namo kini gamiton, tungod kay ang pino nga abog mahimong molabay ug mogawas sa exhaust. Sul-oba ang imong respirator sa paghaw-as niini.
 
 ### Bisti, pagkaon ug kamot
 
 - **Sul-oba ug bisti nga para ra sa studio** nga hinabi nga tela nga dili makabitag og abog, ug labhi kini kanunay (gisugyot sa Utah kada semana), ilain sa uban nga labahan. Giingon sa HSE nga ang hugaw nga bisti nagpadayon sa pagpaladlad kanimo human matapos ang trabaho, busa among gisugyot nga mag-usab sa wala pa moadto sa nahabilin nga balay.
-- **Ayaw gyud pagkaon, pag-inom o pagpanigarilyo sa studio.** Sama sa giingon sa Digitalfire, “ang usa dili kinahanglan malibog ang barium carbonate sa asukal sa lamesa kung maghimo og kape”. Markahi ang matag lalagyan.
+- **Ayaw gyud pagkaon, pag-inom o pagpanigarilyo sa studio.** Sama sa giingon sa Digitalfire, “ang usa dili angay malibog ang barium carbonate sa asukal sa lamesa kung maghimo og kape”. Markahi ang matag lalagyan.
 - **Hugasi ang imong mga kamot** sa dili pa mokaon, mo-inom, manigarilyo o mogamit sa kasilyas, ug limpyohi ang ilalom sa mga kuko. Gamita ang mainit nga tubig ug humok nga sabon imbes nga abrasive nga limpyo.
 
 Para sa pagpugong nga dili maabot sa mga bata ug mga binuhi ang abog ug materyales, tan-awa ang [Ayaw pagpalason sa pamilya](/guides/home-safety).
@@ -155,13 +155,13 @@ Nagpasidaan ang HSE nga ang pag-spray “makahimo og mist nga adunay RCS” (res
 
 ### Unsa ang nagagawas sa pagpaputok
 
-Ang matag pagpaputok nagpagawas og aso, bisan sa yano nga luwad. Ang tubig ug carbon dioxide mogawas, uban ang “gamay nga carbon monoxide” gikan sa pagsunog sa organikong materyales, ug si Dave Finkelnburg, nga nagsulat sa Ceramics Monthly, nagtawag sa potensyal nga carbon monoxide nga “ang labing dali nga peligro”. **Carbon monoxide** (CO) usa ka gas nga nagpahingkod sa lawas sa oxygen, nga makahinabo og kakapoy, sakit sa ulo ug pagkalibog. Ang sulfur sa ball ug stoneware nga luwad mohatag sa mga bisque firing og mabaho nga amoy sa bulok nga itlog, ug ang sulfur fumes makapaso sa mata, ilong ug baga.
+Ang matag pagpaputok nagpagawas og aso, bisan sa yano nga luwad. Ang tubig ug carbon dioxide mogawas, uban ang “gamay nga carbon monoxide” gikan sa pagsunog sa organikong materyales, ug si Dave Finkelnburg, nga nagsulat sa Ceramics Monthly, nagtawag sa potensyal nga carbon monoxide nga “ang labing dali nga peligro”. **Carbon monoxide** (CO) usa ka gas nga naghikaw sa lawas sa oxygen, nga makahinabo og kakapoy, sakit sa ulo ug pagkalibog. Ang sulfur sa ball ug stoneware nga luwad mohatag sa mga bisque firing og mabaho nga amoy sa bulok nga itlog, ug ang sulfur fumes makapaso sa mata, ilong ug baga.
 
 Ang mga materyales sa glaze nagdugang pa. Ang pipila ka metal oxide nagporma og fumes, “labi na ang copper, zinc, manganese”, nga mahimong makahinabo og **metal fume fever**, usa ka sakit nga adunay pagkalisud ug hilanat. Ang lead “labi ka peligroso”, sumala sa University of Utah, tungod kay “mo-vaporize sa medyo ubos nga temperatura”: kung gipaputok ngadto sa stoneware nga temperatura, “ang lead mo-vaporize”. Ang fluorspar, cryolite ug lepidolite nagpagawas og fluorine nga compounds. Wala pay nagpatik og sukod gikan sa hobby nga kiln, busa among gisugyot nga i-ventilate ang matag pagpaputok.
 
 ### Downdraft vent
 
-Ang **downdraft vent** usa ka gamay nga fan unit nga gibutang sa kiln. Mokuha kini og gamay nga hangin gikan sa firing chamber, hilawon kini sa hangin sa kuwarto ug idaluyon ngadto sa gawas, nga mosakmit sa aso sa dili pa kini makaabot sa kuwarto. Giingon sa kiln maker nga Skutt nga girekomenda sa tanang kiln maker ang usa.
+Ang **downdraft vent** usa ka gamay nga fan unit nga gibutang sa kiln. Mokuha kini og gamay nga hangin gikan sa firing chamber, sagolon kini sa hangin sa kuwarto ug idaluyon ngadto sa gawas, nga mosakmit sa aso sa dili pa kini makaabot sa kuwarto. Giingon sa kiln maker nga Skutt nga girekomenda sa tanang kiln maker ang usa.
 
 - **Kinahanglan kini og make-up air.** Ang EnviroVent 2 sa Skutt magpadala og 140 cubic feet (mga 4 m³) nga hangin ngadto sa gawas matag minuto, ug ang susamang kantidad kinahanglan mosulod pag-usab.
 - **Mo-kuha kini sa “peligrosong aso ra, dili init”** (Skutt), ug kinahanglan molihok nga independente sa pagpainit ug pagpabugnaw sa building.
@@ -176,7 +176,7 @@ Ang **hood vent** (usa ka canopy ibabaw sa kiln) mao ang alternatibo. Mosakmit k
 - **Layo nga espasyo.** Magkalainlain ang tinubdan: ang Skutt nagtakda og labing menos 18 in (46 cm) gikan sa bisan unsang bungbong o **combustible** nga materyales (bisan unsa nga mahimong masunog), samtang ang CIRMA, usa ka insurer sa Connecticut, nagsugyot og 3 ft (0.9 m) gikan sa bisan unsang combustible. Sunda ang manwal sa imong kiln; kung wala, ipabilin ang 18 in gikan sa mga bungbong ug 3 ft gikan sa bisan unsa nga mahimong masunog.
 - **Salog.** Gamita ang non-combustible nga salog sama sa konkreto o ceramic tile, ayaw gyud ang kahoy, karpet o vinyl. Ilayo ang kahoy, papel ug solvent gikan sa kiln.
 - **Kuryente.** Girekomenda sa CIRMA ang dedicated nga circuit, ayaw gamita ang extension cord o surge protector, tangtangi ang plug tali sa mga pagpaputok, ug usa ka fire extinguisher sulod sa 25 ft (7.6 m).
-- **Init sa kuwarto.** Giingon sa Skutt nga ipaubos ang kuwarto ngadto sa ubos sa {{38 °C; 100 °F}}, kay kung dili mapalong sa controller ang kiln. Tungod kay wala makuha sa vent ang init, ang gamay nga kuwarto mahimong magkinahanglan usab og fan. Ayaw ibutang ang sprinkler head ug heat sensor diretso sa ibabaw sa kiln.
+- **Init sa kuwarto.** Giingon sa Skutt nga ipabilin ang kuwarto ubos sa {{38 °C; 100 °F}}, kay kung dili mapalong sa controller ang kiln. Tungod kay wala makuha sa vent ang init, ang gamay nga kuwarto mahimong magkinahanglan usab og fan. Ayaw ibutang ang sprinkler head ug heat sensor diretso sa ibabaw sa kiln.
 - **Alarm sa carbon monoxide.** Wala kami makit-i nga lagda nga nagkinahanglan niini alang sa electric kiln, apan ang pagsunog sa organikong materyales naghimo og CO, busa ang alarm sa kiln room ug sa mga kuwarto nga kasikbit niini maayong, barato nga lakang (tan-awa ang [Ayaw pagpalason sa pamilya](/guides/home-safety)).
 
 Ang raku naghimo og dagkong kantidad sa aso ug CO; gitambagan sa Utah nga himoon kini sa gawas, layo sa air intake ug bintana. Alang sa pagpaputok mismo, tan-awa ang [Pagpaputok sa yano nga kiln](/guides/firing).
@@ -192,7 +192,7 @@ Label: Mga materyales nga nagkinahanglan og labing daghang pag-amping
 
 | Materyales                            | Peligro                                                                                                                                                                                                                                                                                     | Pag-amping                                                                                                                                        |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Lead nga compounds ug lead frits      | “Highly toxic by inhalation or ingestion”; kung gipaputok ngadto sa stoneware nga temperatura, mo-vaporize ang lead.                                                                                                                                                                        | Likayi; giingon sa Digitalfire nga eksperto lang. Ipalagpot nga ang bisan unsang glaze nga dili markahan og “lead-free” o “leadless” adunay lead. |
+| Lead nga compounds ug lead frits      | “Highly toxic by inhalation or ingestion”; kung gipaputok ngadto sa stoneware nga temperatura, mo-vaporize ang lead.                                                                                                                                                                        | Likayi; giingon sa Digitalfire nga para sa mga eksperto lang. Isipa nga ang bisan unsang glaze nga dili markahan og “lead-free” o “leadless” adunay lead. |
 | Barium carbonate                      | Dili matunaw sa tubig apan matunaw sa asido sa tiyan; makaapekto sa kasing-kasing ug mga kaunoran (dili regular nga tibok sa kasing-kasing, ubos nga potassium).                                                                                                                            | Barium frit o strontium kung motugot ang resipe; respirator; lalagyan nga adunay label.                                                           |
 | Manganese dioxide                     | Ang abog o aso mahimong makahinabo og **manganism**, usa ka sakit sa nervous system nga sama sa Parkinson's disease, kasagaran human sa 1 ngadto sa 3 ka tuig nga pagkaladlad. Ang aso mahimong makahinabo og metal fume fever.                                                             | Itom nga stain sa ubos nga porsiyento imbes; i-ventilate ang kiln.                                                                                |
 | Potassium dichromate ug chrome oxide  | Ang chromium(VI), sama sa dichromate, IARC Group 1. Kana nga listahan wala mosakop sa chromium(III), sama sa chrome oxide.                                                                                                                                                                  | Likayi ang dichromate. Among giisip nga mas ubos ang peligro sa chrome oxide, apan ipaubos ang abog niini.                                        |
@@ -224,11 +224,11 @@ Ang borax, boric acid, soda ash ug potash matunaw sa tubig, busa among giisip si
 ### Mata
 
 - Sul-oba ang safety glasses kung mogiling sa glazed nga piyesa. Among usab kini gisugyot kung mobubo og pulbos.
-- **Pagtan-aw diretso sa init nga kiln.** Ang mga kiln nagpagawas og **infrared** nga radiation (init nga dili nimo makita) nga “mahimong makahinabo og cataracts”. Magkalainlain ang girekomendang shade sa IR-rated nga baso: 1.7 ngadto sa 3.0 (University of Utah) ug 2.0 ngadto sa 5.0 (University of Calgary). Ang shade 3 anaa sa duha; mas ngitngit kung makita ang mga tulbok sa imong panan-aw.
+- **Pagtan-aw diretso sa init nga kiln.** Ang mga kiln nagpagawas og **infrared** nga radiation (init nga dili nimo makita) nga “mahimong makahinabo og cataracts”. Magkalainlain ang girekomendang shade sa IR-rated nga baso: 1.7 ngadto sa 3.0 (University of Utah) ug 2.0 ngadto sa 5.0 (University of Calgary). Ang shade 3 anaa sa duha; pili ug mas ngitngit kung makita ang mga tulbok sa imong panan-aw.
 
 ## Pagbasa sa safety data sheet {#safety-data-sheets}
 
-Ang **safety data sheet** (SDS; ang mas karaan nagsulat og MSDS) mao ang dokumento sa supplier bahin sa sulod, peligro ug pagdumala sa produkto. Ang matag hilaw nga materyales ug komersyal nga glaze kinahanglang adunay usa; tan-awa sa product page o pangutana ang supplier. Adunay kini 16 ka seksyon, ug duha ang labing importante:
+Ang **safety data sheet** (SDS; ang mas karaan nagsulat og MSDS) mao ang dokumento sa supplier bahin sa sulod, peligro ug pagdumala sa produkto. Ang matag hilaw nga materyales ug komersyal nga glaze angay adunay usa; tan-awa sa product page o pangutana ang supplier. Adunay kini 16 ka seksyon, ug duha ang labing importante:
 
 - **Seksyon 2, Hazard identification:** ang klasipikasyon, usa ka **signal word** sama sa “Danger”, **pictograms** (gamay nga simbolo sa pasidaan) ug hazard statements.
 - **Seksyon 8, Exposure controls and personal protection:** exposure limits, ang **engineering controls** nga gikinahanglan (bentilasyon ug extraction) ug ang proteksyon nga kagamitan nga isul-ob.
@@ -239,7 +239,7 @@ Ang pictograms ug hazard statements gikan sa **GHS** (Globally Harmonized System
 - **“Not classified” dili pareho sa “walay kadaot”.** Ang nahuman nga glaze nga walay pictograms nagahimo gihapon og silica nga abog kung uga.
 
 > [!NOTE]
-> Kini nga giya nagtigom sa gi-publish nga tambag, apan dili kini pulli sa safety data sheet sa materyales, sa manwal sa imong kiln o sa imong lokal nga lagda. Kung magkalainlain kini sa imong nabasa dinhi, sunda kadto.
+> Kini nga giya nagtigom sa gi-publish nga tambag, apan dili kini puli sa safety data sheet sa materyales, sa manwal sa imong kiln o sa imong lokal nga lagda. Kung magkalainlain kini sa imong nabasa dinhi, sunda kadto.
 
 ## Opisyal nga giya matag rehiyon {#official-guidance}
 

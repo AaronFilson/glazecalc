@@ -11,7 +11,7 @@ Naglilista ang recipe ng mga hilaw na materyal, gaya ng feldspar, whiting at kao
 
 - **Silica** (SiO₂) ang **glass former**: ito ang bumubuo ng salamin. Ang purong silica ay natutunaw sa itaas ng {{3100 °F; 1700 °C}}, mas mainit nang malaki kaysa sa hurno para sa palayok, at ang glaze na mataas sa silica ay sa pangkalahatan mas matibay.
 - **Fluxes** ang nagpapababa ng temperatura ng pagkatunaw para maabot ng hurno. Ang **alkalis**, na isinusulat na **R₂O**, ay ang mga oxide ng sodium, potassium at lithium (Na₂O, K₂O, Li₂O); gumagana ang mga ito mula cone 06 pataas, hanggang sa mid at high fire. Ang **alkaline earths**, na isinusulat na **RO**, ay ang mga oxide ng calcium, magnesium, barium at strontium (CaO, MgO, BaO, SrO), kasama ang zinc oxide (ZnO) na nakapangkat din; pinakamahusay silang gumana mula cone 5 hanggang cone 10. Ang R ay kumakatawan sa alinmang metal sa pamilyang iyon.
-- **Alumina** (Al₂O₃) ang **stabilizer**. Pinatitibay nito ang tunaw para manatili sa tuwid na pader, at nagdaragdag ng tigas at tibay. Babala ni Glazy: "maaaring tumakbo ang glaze; ang sobra ay maaaring patigasin ang tunaw bilang matte". Ang alumina ay pangunahing galing sa luwad at feldspar.
+- **Alumina** (Al₂O₃) ang **stabilizer**. Pinatitibay nito ang tunaw para manatili sa tuwid na pader, at nagdaragdag ng tigas at tibay. Babala ni Glazy: kapag sobrang kulang sa alumina, "maaaring tumakbo ang glaze; ang sobra ay maaaring patigasin ang tunaw bilang matte". Ang alumina ay pangunahing galing sa luwad at feldspar.
 
 Malabo ang hangganan ng **boron** (B₂O₃). Itinuturing ito ng mga chemist na glass former, pero sa temperatura ng studio ay kumikilos itong flux, at ganoon din ang trato dito ng mga potter. Ito ang pangunahing flux sa low at mid fire: mas malamig ang pagpapaputok, mas maraming boron ang kailangan ng glaze. Sa cone 10, karaniwang hindi na ito kailangan. (Ang cone, ang paraan ng mga potter sa pagtawag sa isang pagpapaputok, ay ipinaliwanag sa ibaba.)
 
@@ -51,7 +51,7 @@ Label: Paano binabago ng bisque ang pag-glaze
 
 Ipinapayo ng Potclays, isang supplier sa UK, ang pagpapaputok ng bisque hanggang humigit-kumulang {{1000 °C; 1832 °F}}, mga cone 06. Kapag pinagsama ang mga sanggunian, iminumungkahi namin ang cone 06–04 para sa unang bisque: {{1828–1945 °F; 998–1063 °C}} sa medium rate ng Orton.
 
-Tinutunaw ng **glaze firing** (maaaring sabihin ng mga potter sa Britanya na **glost** firing) ang glaze at, para sa stoneware, pinapa-mature din ang luwad. Ang **once-firing** ay naglalagay ng glaze sa hindi pa napapaputok na ware at pinapaputok ito nang isang beses lang. Iniulat ng Digitalfire ang isang kaso sa produksyon kung saan ang raw-glazed na ware ay nag-crawling sa mga gilid hanggang naayos ito ng bisque firing, kaya magsimula sa dalawang pagpapaputok. Ang [Pagpapaputok sa basic na hurno](/guides/firing) ay nagbibigay ng schedule para sa pareho.
+Tinutunaw ng **glaze firing** (maaaring sabihin ng mga potter sa Britanya na **glost** firing) ang glaze at, para sa stoneware, pinapa-mature din ang luwad. Ang **once-firing** ay naglalagay ng glaze sa hindi pa napapaputok na ware at pinapaputok ito nang isang beses lang. Iniulat ng Digitalfire ang isang kaso sa produksyon kung saan ang raw-glazed na ware ay nag-crawling sa mga gilid hanggang naayos ito ng bisque firing, kaya magsimula sa dalawang pagpapaputok. Ang [Pagpapaputok sa pangunahing hurno](/guides/firing) ay nagbibigay ng schedule para sa pareho.
 
 ## Cone at heatwork {#cones}
 
@@ -75,7 +75,7 @@ Label: Mga saklaw ng pagpapaputok
 
 Iba-iba ang nalalathalang temperatura. Ibinibigay ng Glazy ang high fire, cone 9–11, bilang mga {{2336–2390 °F; 1280–1310 °C}}, na tugma sa mabilis na column ng Orton, at ibinibigay ng Digitalfire ang cone 6 bilang mga {{2200 °F; 1204 °C}}. Ang payo namin: gamitin ang medium-rate na figure ng Orton, gaya ng ginagawa ng gabay na ito, i-program ayon sa cone, at hayaang ang witness cone ang magpasya.
 
-Sa labas ng North America, kadalasang nagbibigay ang mga supplier ng °C sa halip na cone. Binuo ni Hermann Seger ang modernong cone, na unang ginamit sa Berlin noong 1886, at may sariling Staffordshire cones ang UK. Hindi dapat ipalagay na tugma ang mga numero ng mga ito sa Orton, at wala kaming nakitang talahanayan ng conversion. Mas detalyadong tinatalakay ng [Pagpapaputok sa basic na hurno](/guides/firing) ang cone.
+Sa labas ng North America, kadalasang nagbibigay ang mga supplier ng °C sa halip na cone. Binuo ni Hermann Seger ang modernong cone, na unang ginamit sa Berlin noong 1886, at may sariling Staffordshire cones ang UK. Hindi dapat ipalagay na tugma ang mga numero ng mga ito sa Orton, at wala kaming nakitang talahanayan ng conversion. Mas detalyadong tinatalakay ng [Pagpapaputok sa pangunahing hurno](/guides/firing) ang cone.
 
 ## Mula sa recipe tungo sa unity formula {#unity-formula}
 
@@ -87,11 +87,11 @@ Label: Mula recipe tungo sa unity formula
 | Hakbang           | Ano ang nangyayari                                                                                                                                  | Sa halimbawa                                                                                                                                      |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1. Batch recipe   | Hilaw na materyal ayon sa timbang, inayos sa 100                                                                                                    | Feldspar 40%, at iba pa                                                                                                                           |
-| 2. Oxide analysis | Parang label ng nutrisyon: idinadaragdag ang mga oxide ng bawat materyal bilang porsiyento ng timbang, at inaalis ang mga gas                       | Ang feldspar ay 64.8% silica, kaya ang 40% nito ay nagbibigay ng 25.9% SiO₂. Ang tapos nang glaze ay 67.4% SiO₂, 12.6% Al₂O₃, 7.5% K₂O, 12.5% CaO |
+| 2. Oxide analysis | Parang label ng nutrisyon: pinagsasama ang mga oxide ng bawat materyal bilang porsiyento ng timbang, at inaalis ang mga gas                        | Ang feldspar ay 64.8% silica, kaya ang 40% nito ay nagbibigay ng 25.9% SiO₂. Ang tapos nang glaze ay 67.4% SiO₂, 12.6% Al₂O₃, 7.5% K₂O, 12.5% CaO |
 | 3. Moles          | Nagiging **moles**, bilang ng mga molekula, ang mga timbang, dahil "maaaring mapanlinlang ang gramo dahil mas mabigat ang ilang oxide kaysa sa iba" | Ang 60.1 g ng SiO₂ ay isang mole, kaya ang 67.4 g ay humigit-kumulang 1.12 moles                                                                  |
-| 4. Unity          | Hinahati ang lahat sa kabuuan ng mga flux, para ang mga flux ay magdagdag ng 1                                                                      | Ang mga flux ay 0.303 ang kabuuan; sa paghahati: K₂O 0.26, CaO 0.74, Al₂O₃ 0.41, SiO₂ 3.70                                                        |
+| 4. Unity          | Hinahati ang lahat sa kabuuan ng mga flux, para ang mga flux ay magkabuuang 1                                                                       | Ang mga flux ay 0.303 ang kabuuan; sa paghahati: K₂O 0.26, CaO 0.74, Al₂O₃ 0.41, SiO₂ 3.70                                                        |
 
-Ginagawa ng [recipe page](/recipe) ng Glazecalc ang apat na hakbang habang tina-type ang mga halaga, at ipinapakita ang resulta sa tatlong column: fluxes (R₂O at RO) na nagdaragdag ng 1; stabilizers (R₂O₃: alumina, kung saan madalas ilagay ang boron); at glass formers (RO₂: silica). "Ang unification ay isa lamang kasangkapan sa pag-scale," sabi ng Glazy: ang dalawang recipe na gawa sa magkaibang materyal pero may parehong unity formula ay "halos magkatulad ang kilos kapag napaputok na". Kaya ang 1 ay pamantayang pinagbabatayan, hindi halagang tinitimbang. Dagdag ng Digitalfire na hindi gaanong gumagana ang pamamaraan "sa mas mababang temperatura", kung saan hindi simpleng flux ang boron, at na ang mga unity formula ay "paghahambing at pinakamainam na tingnan sa konteksto". Inihahanay ng **Compare** ang formula ng dalawang recipe, isang oxide sa bawat pagkakataon.
+Ginagawa ng [recipe page](/recipe) ng Glazecalc ang apat na hakbang habang tina-type ang mga halaga, at ipinapakita ang resulta sa tatlong column: fluxes (R₂O at RO) na may kabuuang 1; stabilizers (R₂O₃: alumina, kung saan madalas ilagay ang boron); at glass formers (RO₂: silica). "Ang unification ay isa lamang kasangkapan sa pag-scale," sabi ng Glazy: ang dalawang recipe na gawa sa magkaibang materyal pero may parehong unity formula ay "halos magkatulad ang kilos kapag napaputok na". Kaya ang 1 ay pamantayang pinagbabatayan, hindi halagang tinitimbang. Dagdag ng Digitalfire na hindi gaanong gumagana ang pamamaraan "sa mas mababang temperatura", kung saan hindi simpleng flux ang boron, at na ang mga unity formula ay "paghahambing at pinakamainam na tingnan sa konteksto". Inihahanay ng **Compare** ang formula ng dalawang recipe, isang oxide sa bawat pagkakataon.
 
 ### Ang ratio ng silica sa alumina
 
@@ -106,7 +106,7 @@ Label: Silica to alumina ratio
 |     5–7 | Karaniwan sa maraming stable na stoneware glaze             |
 |     3–5 | Maaaring matte o underfired                                 |
 
-Hindi sinasabi ng Glazy kung aling cone ang para sa mga figure na ito. Basahin ang mga ito bilang magaspang na gabay para sa stoneware glaze, mga cone 6–10 tinatayang. Sabi ng Digitalfire, ang ratio na mahigit sa humigit-kumulang 8 ay malamang na makintab, pero ang glaze na may boron ay maaaring makintab sa 8 o mas mababa pa, at ang low-fire ay kahit sa 6. Ang ratio na 5–7 ay hindi mahuhulaan ang gloss o matte nang mag-isa: ginagalaw ng mga flux, ng boron at ng cone ang linya. Nagbibigay ang Glazy ng karaniwang flux balance para sa stable na glaze na 0.2 R₂O na may 0.8 RO, hanggang 0.3 R₂O na may 0.7 RO. Mas maraming alkali ang nagpapagawa sa tunaw na mas likido at nagpapataas ng expansion nito, kaya tumataas din ang panganib ng crazing.
+Hindi sinasabi ng Glazy kung aling cone ang para sa mga figure na ito. Basahin ang mga ito bilang magaspang na gabay para sa stoneware glaze, mga cone 6–10 tinatayang. Sabi ng Digitalfire, ang ratio na mahigit sa humigit-kumulang 8 ay malamang na makintab, pero ang glaze na may boron ay maaaring makintab sa 8 o mas mababa pa, at ang low-fire ay kahit sa 6. Ang ratio na 5–7 ay hindi naghuhula ng gloss o matte nang mag-isa: ginagalaw ng mga flux, ng boron at ng cone ang linya. Nagbibigay ang Glazy ng karaniwang flux balance para sa stable na glaze na 0.2 R₂O na may 0.8 RO, hanggang 0.3 R₂O na may 0.7 RO. Mas maraming alkali ang nagpapagawa sa tunaw na mas likido at nagpapataas ng expansion nito, kaya tumataas din ang panganib ng crazing.
 
 ### Loss on ignition
 
@@ -145,7 +145,7 @@ Ibang kasangkapan ang **limit formulas** para sa parehong tanong: mga saklaw ng 
 
 ### Frits
 
-Ang **frit** ay salaming gawa sa pabrika: mga mineral na tinunaw, pinalamig sa tubig at dinurog. Ginagawang hindi natutunaw ng frit ang mga materyal na natutunaw gaya ng borax, ikinakandado sa isang stable na salamin ang mga nakalalasong oxide gaya ng lead at barium, nagbibigay ng materyal na mas pare-pareho kaysa mga hilaw na mineral, at inilalabas ang mga gas, kaya ang mga frit glaze ay "mas walang defect" (Digitalfire). Natutunaw din nang maaga ang frit: ang soda frit ay aktibo sa cone 06, samantalang ang feldspar ay "nagsisimula pa lamang lumambot sa cone 6". Mas mahal ang mga ito, kailangan nila ng luwad para manatiling nakasuspinde (halimbawa ng Digitalfire ay 85% frit na may 15% luwad), at "teoretikal na hindi natutunaw, pero sa praktika, hindi naman sila".
+Ang **frit** ay salaming gawa sa pabrika: mga mineral na tinunaw, pinalamig sa tubig at dinurog. Ginagawang hindi natutunaw ng frit ang mga materyal na natutunaw gaya ng borax, ikinakandado sa isang stable na salamin ang mga nakalalasong oxide gaya ng lead at barium, nagbibigay ng materyal na mas pare-pareho kaysa mga hilaw na mineral, at inilalabas ang mga gas, kaya ang mga frit glaze ay "mas walang defect" (Digitalfire). Natutunaw din nang maaga ang frit: ang soda frit ay aktibo sa cone 06, samantalang ang feldspar ay "nagsisimula pa lamang lumambot sa cone 6". Mas mahal ang mga ito, kailangan nila ng luwad para manatiling nakasuspinde (halimbawa ng Digitalfire ay 85% frit na may 15% luwad), at "teoretikal na hindi natutunaw, pero sa praktika, natutunaw pa rin ang ilan".
 
 Ang mga frit sa North America ay kilala sa pangalan ng gumawa at numero: ang Ferro Frit 3134 (ang Ferro ay ngayon Vibrantz) ang isa sa pinakagamit na frit sa North America. Mas madalas tukuyin ng mga recipe sa UK ang mga pangkalahatang frit, gaya ng standard borax frit.
 
@@ -183,7 +183,7 @@ Label: Mga karaniwang materyal ng glaze
 > [!NOTE]
 > Hatulan ang materyal ayon sa mga oxide na ibinibigay nito, hindi ayon sa pangalan. Ganito ang gawa ng Glazecalc: maaaring ilagay ang analysis ng supplier sa [Materials page](/material), at ang **Try modern materials and compare**, **Suggest amounts and compare** at **Match with what I have** ay tumutugma lahat sa mga oxide na napaputok, hindi sa mga pangalan.
 
-Nagbabago rin ang mga materyal. Iniuulat ng US Geological Survey na ang mga minahan at planta na gumawa ng Custer feldspar, sa South Dakota, ay huminto sa operasyon noong Nobyembre 2023. Nagsara ang orihinal na minahan ng Gerstley Borate mga 1999–2000; patuloy pa ring ibinebenta ng Laguna ang produktong may ganoong pangalan, at ang Gillespie Borate ang pangunahing kapalit. Hindi nagkakasundo ang mga sanggunian kung ang Gillespie ay maaaring palit ng Gerstley Borate pound for pound (sabi ng gumawa nito at ng Potclays, oo; ang Digitalfire at iba pa, hindi), kaya ihambing ang dalawa sa Glazecalc, at pagkatapos ay subukan ang maliit na batch.
+Nagbabago rin ang mga materyal. Iniuulat ng US Geological Survey na ang mga minahan at planta na gumawa ng Custer feldspar, sa South Dakota, ay huminto sa operasyon noong Nobyembre 2023. Nagsara ang orihinal na minahan ng Gerstley Borate mga 1999–2000; patuloy pa ring ibinebenta ng Laguna ang produktong may ganoong pangalan, at ang Gillespie Borate ang pangunahing kapalit. Hindi nagkakasundo ang mga sanggunian kung ang Gillespie ay pamalit sa Gerstley Borate pound for pound (sabi ng gumawa nito at ng Potclays, oo; ang Digitalfire at iba pa, hindi), kaya ihambing ang dalawa sa Glazecalc, at pagkatapos ay subukan ang maliit na batch.
 
 ## Colorant at opacifier {#color}
 
@@ -248,7 +248,7 @@ Label: Mga karaniwang defect ng glaze
 | ---------- | ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | Crawling   | Umuurong ang glaze sa mga bead, at naiiwan ang hubad na luwad | Maalikabok o madulas na bisque; makapal na patong na mayaman sa luwad na nagbitak habang natutuyo; zinc, zircon o tin                               | Linisin ang bisque; gawing mas manipis ang patong; i-calcine ang ilan sa luwad; magdagdag ng binder gaya ng CMC gum         |
 | Pinholing  | Maliliit na butas o lubak                                     | Gas mula sa body o glaze na hindi naghilom; underfired o matigas na glaze                                                                           | Hawakan sa pinakamataas na temperatura nang mga kalahating oras; gawing mas manipis ang patong; mas kaunting zinc o rutile  |
-| Blistering | Matatalim na gilid na lubak                                   | Kadalasan sobrang pagpapaputok; napakakapal na patong; mga volatile flux na higit sa humigit-kumulang {{2192 °F; 1200 °C}}                          | Mas mababang pagpapaputok; gawing mas manipis ang patong. Ginagawang hindi ligtas ang functional ware ng matatalim na gilid |
+| Blistering | Matatalim na gilid na lubak                                   | Kadalasan sobrang pagpapaputok; napakakapal na patong; mga volatile flux na higit sa humigit-kumulang {{2192 °F; 1200 °C}}                          | Paputukan nang mas malamig; gawing mas manipis ang patong. Ginagawang hindi ligtas ang functional ware ng matatalim na gilid |
 | Running    | Dumadaloy ang glaze patungo sa shelf                          | Kulang sa alumina; sobrang kapal, gaya sa mga lugar kung saan nagsasapawan ang pagbuhos; maraming iron                                              | Gawing mas manipis ang patong; magdagdag ng alumina; panatilihing malayo sa foot ang glaze                                  |
 | Dunting    | Mga bitak sa palayok mula sa stress ng paglamig o pag-init    | Mabilis na paglamig sa quartz inversion, {{1063 °F; 573 °C}}, o cristobalite inversion, mga {{428 °F; 220 °C}}; hindi pantay na pader; mahinang fit | Dahan-dahang paputukan sa dalawang ito, pataas at pababa; pantay na pader                                                   |
 
@@ -260,7 +260,7 @@ Ang **leaching** ay pagkalusaw ng metal mula sa tapos nang glaze papunta sa pagk
 
 Nililimitahan ng mga patakaran sa US, EU, UK at Australia ang lead at cadmium na inilalabas ng tapos nang piraso, hindi ang nilalaman ng glaze. Inaalis ng "lead-free" ang isang panganib; hindi ito rating ng food safety. Nag-leach din ang ibang oxide: babala ng Glazy na ang mga glaze na mataas sa barium "ay maaaring mag-leach at sa pangkalahatan ay hindi food-safe", sabi ng Digitalfire na ang copper ay "maaaring gawing leachable ang glaze; subukan ito", at hindi na nagpapayo ang Glazy ng lead glaze para sa functional ware.
 
-Ang **liner glaze** ay matatag, kadalasang malinaw o puti, para sa mga ibabaw na dumidikit sa pagkain. Sa aming pananaw, ang isa na walang colorant, barium, lead o lithium, na ganap na natutunaw, hindi nagka-crazing at matibay ang pagkakasuot, ay ang mas mababang panganib na pagpipilian. Ang mas mababang panganib ay hindi patunay.
+Ang **liner glaze** ay matatag, kadalasang malinaw o puti, para sa mga ibabaw na dumidikit sa pagkain. Sa aming pananaw, ang isa na walang colorant, barium, lead o lithium, na ganap na natutunaw, hindi nagka-crazing at matibay sa paggamit, ay ang mas mababang panganib na pagpipilian. Ang mas mababang panganib ay hindi patunay.
 
 **Limit formulas** (mas gusto ng Digitalfire ang **target formulas**) ay nagbibigay ng karaniwang saklaw ng unity formula para sa stable na glaze sa isang cone: inilalagay ng target ng Digitalfire para sa cone 6 ang alumina sa 0.285–0.64 at ang silica sa 2.4–4.7. Gumagabay sila patungo sa maayos na chemistry, pero wala silang napapatunayan; iniiwasan ng Digitalfire ang salitang "limit" dahil nagmumungkahi itong ang mga glaze sa loob ng saklaw ay "sa paanuman ay ligtas". Nagsasabi ang mga kasangkapan ng Glazecalc sa pagbabago ng recipe kung kailan lumalampas sa inirekomendang limit ang bagong recipe, gaya ng maraming boron sa cone 6, at kung ano ang malamang gawin ng glaze.
 
@@ -315,7 +315,7 @@ Ang bawat hurno, kasama ang mga electric, ay naglalabas ng fumes, kaya bentilaha
 ## Talaan ng mga termino {#glossary}
 
 Additive
-: Kulay, opacifier o suspender na idinadagdag sa ibabaw ng 100 ng recipe.
+: Colorant, opacifier o suspender na idinadagdag sa ibabaw ng 100 ng recipe.
 
 Alumina (Al₂O₃)
 : Ang pangunahing stabilizer: pinipigilan ang pagtakbo at nagdaragdag ng tigas. Galing sa luwad at feldspar.
@@ -324,7 +324,7 @@ Ball clay
 : Plastic na luwad na may mas maraming iron at organikong bagay kaysa kaolin.
 
 Batch recipe
-: Hilaw na materyal ng isang glaze ayon sa timbang, kadalasang nagdaragdag sa 100.
+: Hilaw na materyal ng isang glaze ayon sa timbang, kadalasang may kabuuang 100.
 
 Bentonite
 : Napakapinong luwad, idinadagdag sa humigit-kumulang 1–2% para pigilan ang pagtira ng glaze. Ang higit sa 3% ay maaaring magbitak ng glaze habang natutuyo.
@@ -465,7 +465,7 @@ Underglaze
 : Kulay na slip o dekorasyon ng oxide, kadalasan sa ilalim ng malinaw na glaze.
 
 Unity molecular formula (UMF, Seger formula)
-: Mga oxide ng glaze bilang bilang ng molekula, na inayos para ang mga flux ay umabot sa 1.
+: Mga oxide ng glaze bilang dami ng molekula, na inayos para ang mga flux ay magkabuuang 1.
 
 Vitrification
 : Pagiging salamin at walang butas ng body habang pinapaputok.

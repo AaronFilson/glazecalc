@@ -6,9 +6,9 @@ lead: Unsaon pagpaputok sa electric kiln nga adunay kiln sitter o manual nga swi
 ## Cones: unsa ang gisukod niini {#cones}
 
 > [!NOTE]
-> Sunora una ang manual sa imong kiln. Kini nga giya nagtigum sa gipatik sa mga maghimo sa cone ug kiln bahin sa yano nga electric kiln; dili nito ilisan ang panudlo para sa imong modelo, ug kung magkalainlain ang duha, ang manual ang masunod.
+> Sunora una ang manual sa imong kiln. Kini nga giya nagtigom sa gipatik sa mga maghimo sa cone ug kiln bahin sa yano nga electric kiln; dili kini ilisan ang panudlo para sa imong modelo, ug kung magkalainlain ang duha, ang manual ang masunod.
 
-Ang **pyrometric cone** usa ka gamay, nipis nga piramide nga gihimo gikan sa standard nga ceramic powder. Kung nakadawat na kini ug igo nga kainit, molamoy ug mo-yuko sa usa ka giputos nga paagi nga parehas matag higayon. Ibutang ang mga cone sa kiln tupad sa mga piyesa ug basaha kung pila ang nayuko niini.
+Ang **pyrometric cone** usa ka gamay, nipis nga piramide nga gihimo gikan sa standard nga ceramic powder. Kung nakadawat na kini ug igo nga kainit, mohumok ug mo-yuko sa masubli nga paagi nga parehas matag higayon. Ibutang ang mga cone sa kiln tupad sa mga piyesa ug basaha kung pila ang nayuko niini.
 
 Ang mga cone nagsukod sa **heatwork**, ang pinagsamang epekto sa temperatura ug oras. Sumala sa Orton, ang panguna nga maghimo sa cone sa US, “Ang mga cone dili magsukod sa temperatura ra.” Ang cone nga hinay nga gipainit moyuko sa mas ubos nga temperatura kay sa usa nga dali nga gipainit, ug ang glaze nagbuhat usab sa samang paagi. Busa ang Orton naghatag sa temperatura sa matag cone para sa gisugid nga tulin sa pagpainit sa kataposang {{180 °F; 100 °C}} sa pagpaputok. Kung magsugod na molihok ang cone, moyuko kini sulod sa gamay nga range, “sagad mas ubos sa 40° F” (22 °C).
 
@@ -59,7 +59,7 @@ Label: Mga klase sa cone
 | Small (junior)  | Kiln sitter           | Ihigda sa ibabaw sa mga suporta sa sitter; 15/16 in (24 mm) ang makita kung itindog sa shelf                         |
 | Bar             | Kiln sitter           | Parehas nga powder sa gamay nga cone, sa parehas nga porma nga bar                                                   |
 
-Importante ang taas: ang ¼ in (6 mm) nga kalainan sa taas sa large cone “mahimong moresulta ug kapin sa tunga ka cone nga kalainan sa pagyuko”. Ang mga cone dili mahubog o motigulang, ug ang basa nga tipigan dili makaapekto niini.
+Importante ang taas: ang ¼ in (6 mm) nga kalainan sa taas sa large cone “mahimong moresulta ug kapin sa tunga ka cone nga kalainan sa pagyuko”. Ang mga cone dili madaot o motigulang, ug ang basa nga tipigan dili makaapekto niini.
 
 ### Unsa ang “cone 6” sa praktis
 
@@ -68,20 +68,20 @@ Ang chart nagtudlo nga ang self-supporting cone 6 mao ang {{2232 °F; 1222 °C}}
 :::orton
 
 > [!NOTE]
-> Paputoka pinaagi sa cone, dili pinaagi sa orasan o dial. Itakda ang controller pinaagi sa numero sa cone, ug paapila-an sa witness cone sa shelf ang matag pagpaputok.
+> Paputoka pinaagi sa cone, dili pinaagi sa orasan o dial. Itakda ang controller pinaagi sa numero sa cone, ug ipakumpirma sa witness cone sa shelf ang matag pagpaputok.
 
 :::
 
 :::temperature
 
 > [!NOTE]
-> Kung magpaputok pinaagi sa temperatura, ipabilin nga parehas ang katapusan sa matag pagpaputok: parehas nga kataposang tulin sa pagtaas, parehas nga peak ug parehas nga hold. Unya ang glaze nga milampos kaniadto mamalampos usab.
+> Kung magpaputok pinaagi sa temperatura, ipabilin nga parehas ang katapusan sa matag pagpaputok: parehas nga kataposang tulin sa pagtaas, parehas nga peak ug parehas nga hold. Unya ang glaze nga milampos kaniadto molampos usab.
 
 :::
 
 ## Chart sa cone {#cone-chart}
 
-Ang mga figure niini gikan sa Orton cone chart (©2001) para sa self-supporting cones; ang cones 11 hangtod 14 gikan sa mga chart nga gipatik karon sa Orton, nga nagtanyag parehas nga figure diin nag-tapad sila, ug ang cones 13 ug 14 sa °C lang (ang ilang °F dinhi kinonberte). Pilia ang column nga musunod sa tulin diin mitaas ang imong kiln sa kataposang {{180 °F; 100 °C}}. Ang tuyo nga lagda sa Orton mao ang {{270 °F/h; 150 °C/h}} nga column para sa dali nga pagpaputok, ang {{108 °F/h; 60 °C/h}} nga column para sa medium, ug ang {{27 °F/h; 15 °C/h}} nga column para sa hinay. Aron makuha ang tulin, bahina ang gidaghanon sa gitaas nga temperatura sa mga oras nga gigasto: ang kiln nga motaas ug {{900 °F; 500 °C}} sulod sa 3 ka oras nagpainit ug mga {{300 °F/h; 167 °C/h}}.
+Ang mga figure niini gikan sa Orton cone chart (©2001) para sa self-supporting cones; ang cones 11 hangtod 14 gikan sa mga chart nga gipatik karon sa Orton, nga nagtanyag parehas nga figure diin nag-tapad sila, ug ang cones 13 ug 14 sa °C lang (ang ilang °F dinhi kinonberte). Pilia ang column nga musunod sa tulin diin mitaas ang imong kiln sa kataposang {{180 °F; 100 °C}}. Ang lagda sa pagbanabana sa Orton mao ang {{270 °F/h; 150 °C/h}} nga column para sa dali nga pagpaputok, ang {{108 °F/h; 60 °C/h}} nga column para sa medium, ug ang {{27 °F/h; 15 °C/h}} nga column para sa hinay. Aron makuha ang tulin, bahina ang gidaghanon sa gitaas nga temperatura sa mga oras nga gigasto: ang kiln nga motaas ug {{900 °F; 500 °C}} sulod sa 3 ka oras nagpainit ug mga {{300 °F/h; 167 °C/h}}.
 
 Table: Orton self-supporting cones: ang temperatura diin moyuko ang matag usa, pinaagi sa tulin sa pagpainit sa kataposang {{180 °F; 100 °C}}
 Label: Chart sa Orton cone
@@ -115,7 +115,7 @@ Label: Chart sa Orton cone
 
 Ang dash nagpakita sa figure nga wala ihatag sa Orton: walay gitudlo sa chart niini sa maong tulin para sa labing bugnaw nga mga cone.
 
-Ang Orton naghimo ug cone hangtod 42 para sa high-temperature nga trabaho, apan nagpatik lang ug temperatura hangtod cone 14; para sa mas init nga cone, ang ilang chart “anaa (pangayoon)”. Ang mas daan nga Orton chart, sama sa pag-reprint niini sa mga maghimo ug kiln, nagtudlo ug large cone 15 nga {{2608 °F; 1431 °C}} sa {{270 °F/h; 150 °C/h}}, ug walay gipatik nga figure nga nakit-an para sa cone 16 o labaw pa. Lapas sa cone 14, ibutang ang witness cones ug sunoron kini, ug susiha kung ang imong kiln gi-rate para sa maong kainit.
+Ang Orton naghimo ug cone hangtod 42 para sa high-temperature nga trabaho, apan nagpatik lang ug temperatura hangtod cone 14; para sa mas init nga cone, ang ilang chart “anaa (pangayoon)”. Ang mas daan nga Orton chart, sama sa pag-reprint niini sa mga maghimo ug kiln, nagtudlo ug large cone 15 nga {{2608 °F; 1431 °C}} sa {{270 °F/h; 150 °C/h}}, ug walay gipatik nga figure nga nakit-an para sa cone 16 o labaw pa. Lapas sa cone 14, ibutang ang witness cones ug sunda kini, ug susiha kung ang imong kiln gi-rate para sa maong kainit.
 
 Ang large cones mobasa sa pipila ka degree gikan niini nga figure: ang large cone 6 sa {{108 °F/h; 60 °C/h}} mao ang {{2228 °F; 1220 °C}}. Ang gamay nga cone, ang klase nga gigamit sa kiln sitter, gilista lang sa {{540 °F/h; 300 °C/h}}, busa ang chart nagtudlo sa gamay nga cone 6 nga {{2291 °F; 1255 °C}}. Dili kana ang temperatura diin ang sitter mopapatay sa kiln. Ang trabaho sa sitter cone mao ang pagpares sa shelf cone, ug ang shelf cone ang katapusan nga desisyon.
 
@@ -162,7 +162,7 @@ Ang large cones nanginahanglan ug **plaque** (usa ka andam nga holder) o usa ka 
 
 1. Ibutang ang pack “sa lawom sa kiln, bisan pa... makita pinaagi sa peephole” (Orton), duol sa tunga sa karga ug layo sa hangin nga agos (L&L). Dili mismo sa peephole: ang mga cone kinahanglan makabati sa kainit nga gibati sa mga piyesa.
 2. Sa wala pa isirado ang tabon, tan-awa pinaagi sa peephole ug susiha kung makita nimo ang tulo ka cone.
-3. Sa kiln nga adunay sitter, ipabilin nga dili moubos sa 1 in (25 mm) ibabaw o ubos sa sitter tube ang shelf sa pack, aron ang nahiyang nga shelf dili makababag sa sitter.
+3. Sa kiln nga adunay sitter, ipabilin nga dili moubos sa 1 in (25 mm) ibabaw o ubos sa sitter tube ang shelf sa pack, aron ang nakahilig nga shelf dili makababag sa sitter.
 4. Sa imong unang mga pagpaputok, ibutang ug pack sa ibabaw, tunga ug ubos nga shelf. Ang calibration test sa L&L mas lapad pa: duha ka pack sa cones 07, 06 ug 05 sa matag shelf, usa sa ngilit ug usa sa tunga.
 
 Asahi ang mga kalainan: ang Orton nag-ingon nga “Kasagaran, makakita ka ug labing menos usa ka cone nga kalainan gikan sa ibabaw ngadto sa ubos sa kiln”, ug ang mga dapit nga hugot ang pagkakarga mas bugnaw magpaputok. Ang mga pack nga dili makit-an samtang nagpaputok maghatag gihapon ug rekord pagkahuman.
@@ -177,9 +177,9 @@ Ang **kiln sitter** usa ka mekanikal nga switch, sa gawas sa daghang yano ug daa
 
 ### Unsaon paggana niini
 
-Ang porcelain tube modunggo sa sulod sa kiln. Sa tumoy niini, ang gamay nga cone o bar nahigda sa ibabaw sa duha ka metal nga suporta, ilalom sa **sensing rod** nga mopaling sama sa seesaw. Sa gawas sa kiln, ang laing tumoy sa rod nagpataas sa usa ka timbang pinaagi sa gamay nga claw. Kung molamoy ug mo-yuko ang cone ngadto sa mga 90°, ang rod mo-ubos nga igo aron mabuhian ang timbang, moluhod ang timbang, ug mapugngan ang kuryente padulong sa elements.
+Ang porcelain tube modunggo sa sulod sa kiln. Sa tumoy niini, ang gamay nga cone o bar nahigda sa ibabaw sa duha ka metal nga suporta, ilalom sa **sensing rod** nga mopaling sama sa seesaw. Sa gawas sa kiln, ang laing tumoy sa rod nagpataas sa usa ka timbang pinaagi sa gamay nga claw. Kung mohumok ug mo-yuko ang cone ngadto sa mga 90°, ang rod mo-ubos nga igo aron mabuhian ang timbang, mahulog ang timbang, ug maputol ang kuryente padulong sa elements.
 
-Ang gamay nga cone ug ang bar “naghatag ug parehas nga heat treatment”. Gisulti sa Orton nga daghang baguhan ang mopili ug bar, tungod kay ang parehas nga porma niini nagpasayon sa pagbutang niini nga parehas kada higayon. Ang gamay nga cone nagkipot, busa importante kung asa kini nahimutang: kung ang nipis nga bahin niini ilalom sa rod, mopatay ang kiln nga mas bugnaw, ug kung ang baga nga bahin, mas init, usa ka pagbalhin nga “hangtod sa 1/2 cone”.
+Ang gamay nga cone ug ang bar “naghatag ug parehas nga heat treatment”. Gisulti sa Orton nga daghang baguhan ang mopili ug bar, tungod kay ang parehas nga porma niini nagpasayon sa pagbutang niini nga parehas kada higayon. Ang gamay nga cone nagkagamay paingon sa tumoy, busa importante kung asa kini nahimutang: kung ang nipis nga bahin niini ilalom sa rod, mopatay ang kiln nga mas bugnaw, ug kung ang baga nga bahin, mas init, usa ka pagbalhin nga “hangtod sa 1/2 cone”.
 
 ### Unsang cone ang ibutang sa sitter
 
@@ -192,11 +192,11 @@ Magkalahi ang mga tinubdan. Ang Dawson, nga naghimo sa sitter, nag-ingon nga gam
 
 Ang procedure sa Dawson, nga gamiton usab nga pagsusi sa wala pa ang matag pagpaputok:
 
-1. Ipatay ang tanang switch. Susiha nga ang sensing rod molihok nga walay pagbabag, nahimutang sa tunga sa tube ug dili baluktot ug dili kalawangon. Kung hinay ang lihok niini, nag-ingon ang Dawson nga ilisan ang tube assembly.
+1. Ipatay ang tanang switch. Susiha nga ang sensing rod molihok nga walay pagbabag, nahimutang sa tunga sa tube ug dili baluktot ug dili tayaon. Kung hinay ang lihok niini, nag-ingon ang Dawson nga ilisan ang tube assembly.
 2. Ipintal ang nipis nga patong sa high-fire **kiln wash** (usa ka patong nga nagpugong sa natunaw nga materyales nga mudikit) sa mga suporta sa cone ug sa rod diin kini mo-touch sa cone. Ayaw gayud pagbutang ug wash sa cone o sa porcelain tube.
-3. Ikarga ang mga shelf ug piyesa nga dili moubos sa 1 in (25 mm) ibabaw o ubos sa tube, aron walay mahiapil, moikyas batok niini o makababag niini.
+3. Ikarga ang mga shelf ug piyesa nga dili moubos sa 1 in (25 mm) ibabaw o ubos sa tube, aron walay mahikap, mahulog batok niini o makababag niini.
 4. Pagtaas sa timbang, pindota ang claw paubos sa trigger, ug ihigda ang cone o bar nga patag sa mga suporta batok sa metal nga lakang, sumala sa gipakita sa manual sa imong sitter, parehas kada higayon. Susiha usab kini sa wala pa isirado ang tabon: “ANG CONE O BAR NGA DILI HUSTO ANG PAGKABUTANG MAHIMONG MAKAPATUNGA SA SOBRANG PAGPAPUTOK.”
-5. Itakda ang limit timer ug idiin ang plunger hangtod mo-lock. Ipabilin nga patag ang kiln ug limpyo ang luna ilalom sa timbang, aron makahulog kini.
+5. Itakda ang limit timer ug idiin ang plunger hangtod mo-lock. Ipabilin nga patag ang kiln ug limpyo ang luna ilalom sa timbang, aron mahulog kini.
 
 ### Ang limit timer
 
@@ -224,11 +224,11 @@ Label: Mga problema sa kiln sitter
 | Makita nimo                                                     | Lagmit nga hinungdan                                                                                             | Unsa ang buhaton                                                                    |
 | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
 | Nag-trip ang sitter, kulang ang pagyuko sa firing cone sa shelf | Mas init ang sitter kay sa shelf (nahimutang duol sa dingding)                                                   | Usa ka numero nga mas init sa sitter, o ang baga nga bahin ilalom sa rod            |
-| Ang sitter cone nalamoy labaw sa 90°                            | Ang kiln mitaas og paspas sa katapusan                                                                           | Ubsa ang switch settings, aron mas hinay ang pagtaas (Dawson)                       |
-| Wala moyuko ang sitter cone, o natunaw ug nahimong bola         | Ang sitter mismo: dili husto ang pagkaangay, baluktot o kalawangon nga rod, o may nakasulod o nakasandig sa tube | Susiha ug i-adjust ang sitter pinaagi sa manual niini sa wala pa mopaputok pag-usab |
-| Mopatay una o ulahi kada higayon                                | Wala na husto ang pagkaangay, o gigunitan na nga rod                                                             | Susiha gamit ang firing gauge; ibalhin ang trigger plate                            |
+| Ang sitter cone nayuko labaw sa 90°                               | Ang kiln mitaas og paspas sa katapusan                                                                        | Ubsa ang switch settings, aron mas hinay ang pagtaas (Dawson)                       |
+| Wala moyuko ang sitter cone, o natunaw ug nahimong bola         | Ang sitter mismo: dili husto ang pagkaangay, baluktot o tayaon nga rod, o may nakasulod o nakasandig sa tube | Susiha ug i-adjust ang sitter pinaagi sa manual niini sa wala pa mopaputok pag-usab |
+| Mopatay una o ulahi kada higayon                                | Wala na husto ang pagkaangay, o nahilis na nga rod                                                           | Susiha gamit ang firing gauge; ibalhin ang trigger plate                            |
 
-Aron masusi ang pagkaangay, naggamit ang Dawson ug **firing gauge** nga magpugong sa rod diin moadto kini kung hingpit nga nayuko ang cone; unya kinahanglan adunay “1/16th-inch clearance” (mga 1.6 mm) sa claw. Susiha kini kada 30 ka pagpaputok. Ang lagda sa Ceramics Monthly: kung mopatay una ang kiln, ibutang ang trigger plate nga gamay paitaas; kung ulahi, gamay paubos. Bisan unsa pa ang buhat sa sitter, “Kanunay pagsalig sa dagkong witness cone labaw sa gamay nga sitter cone.”
+Aron masusi ang pagkaangay, naggamit ang Dawson ug **firing gauge** nga magpugong sa rod diin magpabilin kini kung hingpit nga nayuko ang cone; unya kinahanglan adunay “1/16th-inch clearance” (mga 1.6 mm) sa claw. Susiha kini kada 30 ka pagpaputok. Ang lagda sa Ceramics Monthly: kung mopatay una ang kiln, ibalhin ang trigger plate nga gamay paitaas; kung ulahi, gamay paubos. Bisan unsa pa ang buhat sa sitter, “Kanunay pagsalig sa dagkong witness cone labaw sa gamay nga sitter cone.”
 
 > [!WARNING]
 > **Ang kiln sitter dili safety device.** Nag-ingon ang manual sa Dawson nga kini “DILI gitumong nga molihok ingon usa ka fail-safe nga shut-off device, ug ang imong kiln DILI kinahanglan biyaan nga walay bantay labaw sa gilauman nga oras sa pagpaputok.” Usa ka yano nga butang sama sa greenware nga mahulog batok sa tube “mahimong makapatungha ug sobrang pagpaputok”. Pagbantay sa kiln sa higayon nga kinahanglan na kini matapos, ug ayaw gayud pagpaputok niini sa ibabaw o duol sa bisan unsang masunog, sama sa kahoy nga salog o karpet.
@@ -266,7 +266,7 @@ Label: Pagbasa sa cone pack
 | Cone 5 nayuko; cone 6 sa tunga ra, sa 2 o 3 o'clock, o tuwid                                  | Underfired: mihunong ang pagpaputok ug sayo kaayo                              |
 | Bisan ang cone 5 halos wala mogalaw                                                           | Kulang gayud (underfired), usa ka cone o labaw pa                              |
 | Cone 5 ug 6 patag; cone 7 nayuko                                                              | Overfired: “nalapasan nimo ang labing maayong relasyon sa oras ug temperatura” |
-| Tulo ka cone nalamoy ug patag o natunaw sa plaque                                             | Grabeng overfired; susiha ang sitter ug timer sa wala pa mopaputok pag-usab    |
+| Tulo ka cone nangatumba ug patag o natunaw sa plaque                                             | Grabeng overfired; susiha ang sitter ug timer sa wala pa mopaputok pag-usab    |
 | Mga cone nga mapusyaw nga berde, o abohon nga bisque                                          | Dili maayo ang bentilasyon, o paspas kaayo ang pagpaputok                      |
 | Mas daghang nayuko ang pack sa ibabaw kay sa ubos                                             | Dili parehas ang kiln; komon ang kalainan ug usa ka cone                       |
 
@@ -275,11 +275,11 @@ Label: Pagbasa sa cone pack
 Table: Unsa ang usbon sa sunod higayon
 Label: Pag-adjust sa sunod nga pagpaputok
 
-| Ang gipakita sa mga cone                     | Kiln sitter                                                                                                                                  | Controller                                                                                                                                     |
-| -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Underfired                                   | Usa ka numero nga mas init sa sitter, o ang baga nga bahin ilalom sa rod                                                                     | Gamita ang cone offset aron mas init gamay ang pagpaputok, o dugangi ug mubo nga hold (mga 20 minuto ang katumbas sa {{18 °F; 10 °C}} sa peak) |
-| Overfired                                    | Usa ka numero nga mas bugnaw, o ang nipis nga bahin ilalom sa rod; kung nalamoy ang sitter cone labaw kaayo sa 90°, ubsa ang switch settings | Gamita ang cone offset aron mas bugnaw gamay ang pagpaputok, o pamubua o tangtangi ang hold                                                    |
-| Ang ibabaw ug ubos lahi labaw sa usa ka cone | Usba ang switch pattern (tan-awa ang Manual nga kiln sa detalye)                                                                             | Karga ang mas bugnaw nga dapit nga mas gaan; sunda ang manual                                                                                  |
+| Ang gipakita sa mga cone                     | Kiln sitter                                                                                                                                | Controller                                                                                                                                     |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Underfired                                   | Usa ka numero nga mas init sa sitter, o ang baga nga bahin ilalom sa rod                                                                   | Gamita ang cone offset aron mas init gamay ang pagpaputok, o dugangi ug mubo nga hold (mga 20 minuto ang katumbas sa {{18 °F; 10 °C}} sa peak) |
+| Overfired                                    | Usa ka numero nga mas bugnaw, o ang nipis nga bahin ilalom sa rod; kung nayuko ang sitter cone labaw kaayo sa 90°, ubsa ang switch settings | Gamita ang cone offset aron mas bugnaw gamay ang pagpaputok, o pamubua o tangtangi ang hold                                                    |
+| Ang ibabaw ug ubos lahi labaw sa usa ka cone | Usba ang switch pattern (tan-awa ang Manual nga kiln sa detalye)                                                                           | Kargaha ang mas bugnaw nga dapit nga mas gaan; sunda ang manual                                                                                |
 
 Ang **cone offset** usa ka setting sa controller nga nag-usab sa temperatura niini para sa usa ka cone, paitaas o paubos, aron mopareho sa gipakita sa imong witness cones. Ipabilin ang matag napaputok nga pack ug isulat kung pila ang nayuko sa matag usa (tan-awa ang Pagkahuman sa pagpaputok, ubos).
 
@@ -288,7 +288,7 @@ Ang **cone offset** usa ka setting sa controller nga nag-usab sa temperatura nii
 
 ## Pagpaputok sa SK cone {#sk-cones}
 
-Ang SK cones mao ang pyrometric cones nga gihimo sumala sa standard sa Japan, JIS R 8101, ug gibaligya sa Japan sa mga dealer sama sa Yuko Trading (有恒商事). Sama sa bisan unsang cone, ang SK cone nagsukod sa heatwork, dili sa temperatura ra: molamoy kini ug mo-yuko kung nakadawat na ang piyesa ug igo nga kainit, ug basahon nimo kung pila ang nayuko niini. Ang witness cones, ang pagbasa kung pila ang nayuko sa cone, ug ang hold, molihok para niini sama sa bisan unsang cone. Kini nga seksyon nagngalan sa sistema sa matag cone, ug dili gayud nagkonberte sa SK nga numero ngadto sa numero sa laing sistema: ang mga numero sa lain-laing serye sa cone dili mapuli-puli.
+Ang SK cones mao ang pyrometric cones nga gihimo sumala sa standard sa Japan, JIS R 8101, ug gibaligya sa Japan sa mga dealer sama sa Yuko Trading (有恒商事). Sama sa bisan unsang cone, ang SK cone nagsukod sa heatwork, dili sa temperatura ra: mohumok kini ug mo-yuko kung nakadawat na ang piyesa ug igo nga kainit, ug basahon nimo kung pila ang nayuko niini. Ang witness cones, ang pagbasa kung pila ang nayuko sa cone, ug ang hold, molihok para niini sama sa bisan unsang cone. Kini nga seksyon nagngalan sa sistema sa matag cone, ug dili gayud nagkonberte sa SK nga numero ngadto sa numero sa laing sistema: ang mga numero sa lain-laing serye sa cone dili mapuli-puli.
 
 > [!NOTE]
 > Kanunay isulat ang “SK” sa wala pa ang numero. Daghang daan nga resipe sa Japan nagsulti lang ug “SK 8” o “SK 9” nga wala gisulti kung kang kinsa nga cone. Ang Kyoto cones ug ang SK cones sumala sa JIS nagdala sa samang numero apan mo-yuko sa lain-laing temperatura (tan-awa ang Kyoto cones, ubos).
@@ -363,7 +363,7 @@ Ang matag figure nominal (JIS): ang temperatura nga gihatag sa standard para sa 
 
 ### Kyoto cones
 
-Ang Kyoto cones (京都ゼーゲル), nga gihimo sa municipal institute sa Kyoto, wala na gihimo: nagtaho ang mga balita nga mihunong ang institute sa produksyon sa katapusan sa fiscal 2009. Parehas nga numero ang ilang gidala sa SK cones sumala sa JIS, apan mas bugnaw ang pagyuko: ang Kyoto cone moyuko sa mga temperatura sa SK cone sumala sa JIS nga duha o tulo ka numero nga mas ubos. Ang resipe gikan sa Kyoto nga nag-ingon ug “SK 8” posible nga Kyoto cone ang gitumong. Ang institute nagpatik ug tambag para sa mga magbalobalay nga mobalhin gikan sa Kyoto cones ngadto sa Orton cones, ug gipulihan ang Kyoto SK 12 sa Orton cone 10. Kana ang pagpili sa institute gikan sa kaugalingong pagsukod: gipayuko niini ang Kyoto cones ug Orton cones sa samang kiln sa 100 °C/h, ug ang Kyoto SK 12 (1290 °C) nagyuko sa samang punto diin nagyuko ang Orton 10 (1290 °C). Sa samang table, ang Kyoto SK 8 (1198 °C) nagyuko duol sa Orton 5 (1207 °C), ug ang Kyoto SK 10 (1232 °C) sa samang punto diin nagyuko ang Orton 7 (1232 °C). Gigamit sa Glazecalc kini nga table, dili ang Orton chart sa 60 °C/h, kung magpakita kini ug SK cone tupad sa Orton cone, ug nagsulti nga ang matag katugbang hapit ra.
+Ang Kyoto cones (京都ゼーゲル), nga gihimo sa municipal institute sa Kyoto, wala na gihimo: nagtaho ang mga balita nga mihunong ang institute sa produksyon sa katapusan sa fiscal 2009. Parehas nga numero ang ilang gidala sa SK cones sumala sa JIS, apan mas bugnaw ang pagyuko: ang Kyoto cone moyuko sa mga temperatura sa SK cone sumala sa JIS nga duha o tulo ka numero nga mas bugnaw. Ang resipe gikan sa Kyoto nga nag-ingon ug “SK 8” posible nga Kyoto cone ang gitumong. Ang institute nagpatik ug tambag para sa mga magbalobalay nga mobalhin gikan sa Kyoto cones ngadto sa Orton cones, ug gipulihan ang Kyoto SK 12 sa Orton cone 10. Kana ang pagpili sa institute gikan sa kaugalingong pagsukod: gipayuko niini ang Kyoto cones ug Orton cones sa samang kiln sa 100 °C/h, ug ang Kyoto SK 12 (1290 °C) nagyuko sa samang punto diin nagyuko ang Orton 10 (1290 °C). Sa samang table, ang Kyoto SK 8 (1198 °C) nagyuko duol sa Orton 5 (1207 °C), ug ang Kyoto SK 10 (1232 °C) sa samang punto diin nagyuko ang Orton 7 (1232 °C). Gigamit sa Glazecalc kini nga table, dili ang Orton chart sa 60 °C/h, kung magpakita kini ug SK cone tupad sa Orton cone, ug nagsulti nga ang matag katugbang hapit ra.
 
 ### Orton cones nga gibaligya sa Japan
 
@@ -381,7 +381,7 @@ Ang Orton self-supporting cones gibaligya sa Japan ilalom sa ngalan nga 立つ�
 
 ## Bisque firing {#bisque}
 
-Ang pagpaputok sa **bisque** (biscuit sa UK) mao ang una, mas ubos nga pagpaputok nga mo-usab sa uga nga luwad ngadto sa gahi, porous nga piyesa nga andam na sa glaze. Kasagaran kini gipaputok ngadto sa cone 06–04, {{1828–1945 °F; 998–1063 °C}} sumala sa chart sa Orton; ang mga magbalobalay sa UK kasagaran nagpaputok ngadto sa mga {{1000 °C; 1832 °F}}, duol sa cone 06. Kinahanglan nga magpabilin nga porous ang bisque, “sagad labaw sa 15%” (Digitalfire), aron makasuyop kini ug tubig gikan sa glaze. Ang bisque nga kulang kaayo sa paputok moagap ug glaze nga sobra ka baga, nga unya mo-kaatol ug **crawl** (mobalik ngadto sa mga pulo, nga mobilin sa hubo nga luwad). Ang kulang nga pagpaputok sa bisque “mopadayon sa pag-urong sa panahon sa glaze firing”, nga makadaot sa glaze fit. Mapasaylo ang pagkarga: mahimong magdapat ang mga piyesa, ang mga tabon mahimong ipaputok ibabaw sa ilang mga palayok, ug ang mga bowl gibutang rim ngadto sa rim, dili nagsulod ang usa sa usa.
+Ang pagpaputok sa **bisque** (biscuit sa UK) mao ang una, mas ubos nga pagpaputok nga mo-usab sa uga nga luwad ngadto sa gahi, porous nga piyesa nga andam na sa glaze. Kasagaran kini gipaputok ngadto sa cone 06–04, {{1828–1945 °F; 998–1063 °C}} sumala sa chart sa Orton; ang mga magbalobalay sa UK kasagaran nagpaputok ngadto sa mga {{1000 °C; 1832 °F}}, duol sa cone 06. Kinahanglan nga magpabilin nga porous ang bisque, “sagad labaw sa 15%” (Digitalfire), aron makasuyop kini ug tubig gikan sa glaze. Ang bisque nga kulang kaayo sa paputok modawat ug glaze nga sobra ka baga, nga unya mo-crack ug **crawl** (mobalik ngadto sa mga lusok, nga mobilin sa hubo nga luwad). Ang kulang nga pagpaputok sa bisque “mopadayon sa pag-urong sa panahon sa glaze firing”, nga makadaot sa glaze fit. Dili istrikto ang pagkarga: mahimong magdapat ang mga piyesa, ang mga tabon mahimong ipaputok ibabaw sa ilang mga palayok, ug ang mga bowl gibutang rim ngadto sa rim, dili nagsulod ang usa sa usa.
 
 ### Ngano hinay ang sinugdan
 
@@ -405,7 +405,7 @@ Ang **quartz inversion** mao ang kalit nga pagbag-o sa gidak-on sa silica sa luw
 
 ### Candling: pagpauga sulod sa kiln
 
-Ang **candling** nagpasabot sa pagpabilin sa kiln sa ubos nga temperatura, nga ang tabon gisangga o ang vent naga-agos, hangtod mawala ang katapusang kaumog sa piyesa. Magkalahi ang mga tinubdan bahin sa temperatura:
+Ang **candling** nagpasabot sa pagpabilin sa kiln sa ubos nga temperatura, nga ang tabon gisangga o ang vent nagdagan, hangtod mawala ang katapusang kaumog sa piyesa. Magkalahi ang mga tinubdan bahin sa temperatura:
 
 Table: Mga temperatura sa candling
 
@@ -418,7 +418,7 @@ Table: Mga temperatura sa candling
 > [!NOTE]
 > Ang sinugdanang punto dinhi: motaas hinay ngadto sa dili molabaw sa mga {{250 °F; 121 °C}}, ug ipabilin hangtod mopabilin nga limpyo ang salamin sa vent. Ipabilin sa gabii alang sa baga o basa nga piyesa.
 
-Ang **mirror test**: ibutang ang salamin nga temperatura sa kwarto duol sa lungag sa vent o sa abot ilalom sa gisangga nga tabon. Kung mo-fog kini, nagbiya pa ang tubig; hulat, unya test pag-usab.
+Ang **mirror test**: ibutang ang salamin nga temperatura sa kwarto duol sa lungag sa vent o sa gawang ilalom sa gisangga nga tabon. Kung mo-fog kini, nagbiya pa ang tubig; hulat, unya test pag-usab.
 
 ### Mga iskedyul sa controller
 
@@ -464,7 +464,7 @@ Ang glaze firing nagtunaw sa glaze ngadto sa salamin sa ibabaw sa bisque. Kasaga
 ### Pagkarga para sa glaze firing
 
 - Ang mga piyesa nga may glaze dili gayud magdapat sa usag usa o sa mga dingding: ibilin ang mga ½ in (13 mm).
-- Ayaw pasagdi nga adunay glaze ang tiil (**dry-footing**), o ibutang ang low-fire nga piyesa sa **stilts**, gagmay nga stand nga adunay mga tumoy. Ang stoneware ug porcelain dili angay motindog sa stilts, tungod kay mosulod kini sa piyesa sa maong temperatura; gamita hinoon ang high-fire kiln wash o silica sand.
+- Ayaw pasagdi nga adunay glaze ang tiil (**dry-footing**), o ibutang ang low-fire nga piyesa sa **stilts**, gagmay nga stand nga adunay mga tumoy. Ang stoneware ug porcelain dili angay motindog sa stilts, tungod kay molubong kini sa piyesa sa maong temperatura; gamita hinoon ang high-fire kiln wash o silica sand.
 - Ibilin labing menos 1 in (25 mm) tali sa ngilit sa shelf ug sa dingding o sa sitter.
 
 ### Mga iskedyul sa controller
@@ -542,10 +542,10 @@ Label: L and L procedure
 | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Pag-andam                                 | Sitter cone usa ka numero nga mas init kay sa mga shelf cone (sugyot sa L&L; tan-awa ang Ang kiln sitter). Sanggi ang tabon “mga 4 o 5 ka pulgada” (10–13 cm) ug kuhaa ang tanang peephole plug. Itakda ang timer nga taas kaayo sa unang higayon, ug itala kung pila ang gikuha sa pagpaputok. |
 | Low                                       | Tanang switch sa Low (1): 3 ka oras kung uga ang luwad, 8 hangtod 20 ka oras o labaw pa kung daw basa                                                                                                                                                                                           |
-| Medium                                    | Tabonan ang tabon. Ang duha nga ibabaw nga switch ngadto sa 5, ang ubos nga switch ngadto sa 6.                                                                                                                                                                                                 |
+| Medium                                    | Isira ang tabon. Ang duha nga ibabaw nga switch ngadto sa 5, ang ubos nga switch ngadto sa 6.                                                                                                                                                                                                 |
 | Unang red heat                            | Sa higayon nga makakita ka bisan unsang silaw, tapuni ang duha ka ubos nga peephole. Ibilin nga bukas ang ibabaw sa tibuok nga pagpaputok.                                                                                                                                                      |
 | Daghang red heat, mga {{1400 °F; 760 °C}} | Ang duha nga ubos nga switch ngadto sa High, ang ibabaw nga switch ngadto sa 9                                                                                                                                                                                                                  |
-| Katapusan                                 | Bantayi ang mga cone ug pinong i-adjust ang ibabaw ug ubos nga switch. Kung molamoy na ang mga cone, ipatay ang tanang switch ug ipatay ang breaker. Tugoti nga mabugnaw pag-ayo ang kiln sa wala pa kini abrihon.                                                                              |
+| Katapusan                                 | Bantayi ang mga cone ug pinong i-adjust ang ibabaw ug ubos nga switch. Kung moyuko na ang mga cone, ipatay ang tanang switch ug ipatay ang breaker. Tugoti nga mabugnaw pag-ayo ang kiln sa wala pa kini abrihon.                                                                               |
 
 ### Mga iskedyul sa Bracker's
 
@@ -560,25 +560,25 @@ Label: Bracker's manual schedules
 | Preheat | Sa gabii: ang ubos nga switch lang sa Low, tangtangi ang mga plug, gisangga ang tabon, timer sa labing taas | Wala                                                                          |
 | Timer   | Sa buntag, ibalik sa 30–60 ka minuto nga mas taas kay sa gilauman nga oras sa pagpaputok                    | 30–60 ka minuto nga mas taas kay sa gilauman nga oras sa pagpaputok           |
 | Low     | Tanang switch sa Low, 3–4 ka oras; tangtangi ang mga plug, gisangga ang tabon                               | Tanang switch sa Low, 3–4 ka oras; tangtangi ang mga plug, gisangga ang tabon |
-| Medium  | Ibutang ang mga plug, tabonan ang tabon; tanang switch sa Medium, 3–4 ka oras                               | Ibutang ang mga plug, tabonan ang tabon; tanang switch sa Medium, 3–4 ka oras |
+| Medium  | Ibutang ang mga plug, isira ang tabon; tanang switch sa Medium, 3–4 ka oras                                 | Ibutang ang mga plug, isira ang tabon; tanang switch sa Medium, 3–4 ka oras   |
 | High    | Mga 2–3 ka oras, hangtod mopatay ang sitter                                                                 | Mga 3 ka oras; 15–30 ka minuto pa para sa matag numero sa cone nga mas init   |
 
-Dili gisulti sa Bracker's kung unsang shelf cone ang katugbang sa ilang bisque sitter cone, busa susiha kini gamit ang imong kaugalingong cone pack. Uban ang downdraft vent, parehas ra ang mga lakang, apan ang vent mo-agos sa tibuok nga pagpaputok ug pagbugnaw, ug nagpabilin nga sarado ang tabon. Nagsugyot usab ang Bracker's ug hakbang-hakbang: itaas ang mga switch usa kada higayon, mga 30 ka minuto ang layo.
+Dili gisulti sa Bracker's kung unsang shelf cone ang katugbang sa ilang bisque sitter cone, busa susiha kini gamit ang imong kaugalingong cone pack. Uban ang downdraft vent, parehas ra ang mga lakang, apan ang vent modagan sa tibuok nga pagpaputok ug pagbugnaw, ug nagpabilin nga sarado ang tabon. Nagsugyot usab ang Bracker's ug tagsatagsa: itaas ang mga switch usa kada higayon, mga 30 ka minuto ang layo.
 
-### Kanus-a tabonan ang tabon ug tapuni ang mga peephole
+### Kanus-a isira ang tabon ug tapuni ang mga peephole
 
-Table: Kanus-a itabon: lahi ang mga tinubdan
+Table: Kanus-a isira: lahi ang mga tinubdan
 Label: When to close up
 
-| Tinubdan  | Tambag                                                                                                                                                                          |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Orton     | Tabonan ang tabon ug tapuni ang mga peephole sa dull red, mga {{1100 °F; 593 °C}}; ibilin nga mas dugay nga bukas ang ibabaw nga peephole kung makita ang mga depekto sa carbon |
-| L&L       | Tabonan ang tabon human sa Low nga yugto; tapuni ang ubos nga peephole sa unang red; kung walay vent, ibilin nga bukas ang ibabaw sa tibuok nga pagpaputok                      |
-| Bracker's | Tabonan ang tabon ug tapuni ang mga peephole kung moadto sa Medium ang mga switch                                                                                               |
-| Dawson    | Ibilin nga bukas ang ibabaw nga peephole sa tibuok nga pagpaputok (sa dagkong kiln, ang ubos usab)                                                                              |
+| Tinubdan  | Tambag                                                                                                                                                                         |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Orton     | Isira ang tabon ug tapuni ang mga peephole sa dull red, mga {{1100 °F; 593 °C}}; ibilin nga mas dugay nga bukas ang ibabaw nga peephole kung makita ang mga depekto sa carbon  |
+| L&L       | Isira ang tabon human sa Low nga yugto; tapuni ang ubos nga peephole sa unang red; kung walay vent, ibilin nga bukas ang ibabaw sa tibuok nga pagpaputok                     |
+| Bracker's | Isira ang tabon ug tapuni ang mga peephole kung moadto sa Medium ang mga switch                                                                                              |
+| Dawson    | Ibilin nga bukas ang ibabaw nga peephole sa tibuok nga pagpaputok (sa dagkong kiln, ang ubos usab)                                                                             |
 
 > [!NOTE]
-> Ang sinugdanang punto dinhi: tabonan ang tabon sa higayon nga ang salamin nga gibutang sa abot dili na mo-fog, ug sa dull red tapuni ang tanang peephole gawas sa ibabaw, nga magpabilin nga bukas sa tibuok nga pagpaputok.
+> Ang sinugdanang punto dinhi: isira ang tabon sa higayon nga ang salamin nga gibutang sa gawang dili na mo-fog, ug sa dull red tapuni ang tanang peephole gawas sa ibabaw, nga magpabilin nga bukas sa tibuok nga pagpaputok.
 
 ### Pagpaparehas sa ibabaw ug ubos
 
@@ -593,30 +593,30 @@ Label: Starting point for a manual kiln
 
 | Yugto                               | Bisque                                                                                                                                                      | Glaze                                                     |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| Preheat                             | Ubos nga switch sa Low sa gabii kung basin-on basa ang piyesa, o tanang switch sa Low 2–3 ka oras kung bone dry; gisangga ang tabon, tangtangi ang mga plug | Wala                                                      |
-| Low                                 | 2–3 ka oras                                                                                                                                                 | Mga 2 ka oras; gisangga ang tabon, tangtangi ang mga plug |
-| Medium (mga 5–6 sa infinite switch) | 2–3 ka oras; tabonan ang tabon kung dili na mo-fog ang salamin                                                                                              | 2–3 ka oras, sarado ang tabon                             |
-| High                                | Hangtod mo-trip ang sitter; tapuni ang tanan gawas sa ibabaw nga peephole sa dull red                                                                       | Hangtod mo-trip ang sitter                                |
-| Gilauman nga kinatibuk-an           | 8–12 ka oras                                                                                                                                                | 8–12 ka oras                                              |
+| Preheat                             | Ubos nga switch sa Low sa gabii kung basin basa ang piyesa, o tanang switch sa Low 2–3 ka oras kung bone dry; gisangga ang tabon, tangtangi ang mga plug | Wala                                                      |
+| Low                                 | 2–3 ka oras                                                                                                                                              | Mga 2 ka oras; gisangga ang tabon, tangtangi ang mga plug |
+| Medium (mga 5–6 sa infinite switch) | 2–3 ka oras; isira ang tabon kung dili na mo-fog ang salamin                                                                                             | 2–3 ka oras, sarado ang tabon                             |
+| High                                | Hangtod mo-trip ang sitter; tapuni ang tanan gawas sa ibabaw nga peephole sa dull red                                                                    | Hangtod mo-trip ang sitter                                |
+| Gilauman nga kinatibuk-an           | 8–12 ka oras                                                                                                                                             | 8–12 ka oras                                              |
 
-Kung mo-trip ang sitter sa wala pa molamoy ang shelf cones, sunod higayon gamita ug usa ka numero nga mas init sa sitter, sumala sa sugyot sa L&L.
+Kung mo-trip ang sitter sa wala pa moyuko ang shelf cones, sunod higayon gamita ug usa ka numero nga mas init sa sitter, sumala sa sugyot sa L&L.
 
 ### Paggamit ug pyrometer
 
-Ang **pyrometer** usa ka temperature gauge nga gibasa gikan sa **thermocouple**, usa ka heat probe nga moagi sa dingding sa kiln. Nagpakita kini kung pila ka paspas ang pagtaas sa kiln, busa mapili nimo ang husto nga column sa cone chart. Apan nagbasa kini duol sa dingding, dili sa piyesa, ug molihay. Nagtala ang L&L nga ang type K thermocouple mahimong masaby og labaw sa {{25 °F; 14 °C}} human sa daghang cone 6 nga pagpaputok, “usa ka kalainan nga mas dako pa sa usa ka tibuok nga cone”, samtang ang self-supporting cone mulihay dili labaw sa {{4 °F; 2 °C}}. Nag-ingon ang Orton nga kinahanglan i-recalibrate ang pyrometers kada higayon, ug ang mga cone mao ang paagi aron masusi kini.
+Ang **pyrometer** usa ka temperature gauge nga gibasa gikan sa **thermocouple**, usa ka heat probe nga moagi sa dingding sa kiln. Nagpakita kini kung pila ka paspas ang pagtaas sa kiln, busa mapili nimo ang husto nga column sa cone chart. Apan nagbasa kini duol sa dingding, dili sa piyesa, ug molihay. Nagtala ang L&L nga ang type K thermocouple mahimong mosayop og labaw sa {{25 °F; 14 °C}} human sa daghang cone 6 nga pagpaputok, “usa ka kalainan nga mas dako pa sa usa ka tibuok nga cone”, samtang ang self-supporting cone mulihay dili labaw sa {{4 °F; 2 °C}}. Nag-ingon ang Orton nga kinahanglan i-recalibrate ang pyrometers kada higayon, ug ang mga cone mao ang paagi aron masusi kini.
 
 ## Bentilasyon, pagtan-aw ug kaluwasan {#venting}
 
 ### Bentilasyon
 
-Sa sinugdan sa pagpaputok, ang luwad ug glaze mogawas ug water vapor ug usok, lakip ang carbon monoxide, ug ang mga glaze mahimo usab mogawas ug makahilo nga usok sa ulahi sa pagpaputok. Gitawag sa L&L nga hinungdanon kaayo ang pagbentilar niini. Kung walay vent system, nagpasabot kini nga gisangga ang tabon ug bukas ang mga peephole sa sinugdanang yugto, sama sa mga procedure sa ibabaw; ang paghinay sa pagpainit niining panahona makatabang usab sa paghawan sa carbon. Sa kiln nga walay vent, nag-ingon usab ang Dawson, nga naghimo sa sitter, nga ibilin ang ibabaw nga peephole nga bukas sa tibuok nga pagpaputok: ang bentilasyon “makapamenos sa pagkadaot sa metal nga bahin sa kiln ug makapataas sa kinabuhi sa tube assembly”. Ang **downdraft vent** (usa ka powered nga vent nga gikabit sa kiln) mausab niini. Gibuhat niini ang bentilasyon, busa nag-ingon ang Orton nga ang tabon ug mga peephole magpabilin nga sarado sa tibuok nga pagpaputok gawas kung susihon ang mga cone, ug nag-ingon ang L&L nga ipabilin nga naka-on ang vent ug tapuni ang mga peephole.
+Sa sinugdan sa pagpaputok, ang luwad ug glaze mogawas ug water vapor ug usok, lakip ang carbon monoxide, ug ang mga glaze mahimo usab mogawas ug makahilo nga usok sa ulahi sa pagpaputok. Gitawag sa L&L nga hinungdanon kaayo ang pagbentilar niini. Kung walay vent system, nagpasabot kini nga gisangga ang tabon ug bukas ang mga peephole sa sinugdanang yugto, sama sa mga procedure sa ibabaw; ang paghinay sa pagpainit niining panahona makatabang usab sa paghawan sa carbon. Sa kiln nga walay vent, nag-ingon usab ang Dawson, nga naghimo sa sitter, nga ibilin ang ibabaw nga peephole nga bukas sa tibuok nga pagpaputok: ang bentilasyon “makapamenos sa pagkadaot sa metal nga bahin sa kiln ug makapataas sa kinabuhi sa tube assembly”. Ang **downdraft vent** (usa ka powered nga vent nga gikabit sa kiln) mag-usab niini. Gibuhat niini ang bentilasyon, busa nag-ingon ang Orton nga ang tabon ug mga peephole magpabilin nga sarado sa tibuok nga pagpaputok gawas kung susihon ang mga cone, ug nag-ingon ang L&L nga ipabilin nga naka-on ang vent ug tapuni ang mga peephole.
 
 Para sa pagbentilar sa kwarto, ug sa mga carbon monoxide alarm, tan-awa ang [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) ug [Ayaw pagpalason sa pamilya](/guides/home-safety).
 
 ### Samtang nagpaputok ang kiln
 
 - Tan-awa pinaagi sa peephole gamit ra ang IR-rated nga shade 3 nga welding glasses; dili igo ang sunglasses. Nagtambag ang Skutt nga ipilipit ang mga plug sa lugar aron dili kini mahulog.
-- Magpabilin sa duol ug susiha ang kiln samtang nagpaputok, labi na duol sa gilauman nga tapusan nga oras; ang sitter dili fail-safe. Magpaputok lamang kung ang hamtong naa sa balay ug mahigmata sa tibuok nga pagpaputok.
+- Magpabilin sa duol ug susiha ang kiln samtang nagpaputok, labi na duol sa gilauman nga tapusan nga oras; ang sitter dili fail-safe. Magpaputok lamang kung ang hamtong naa sa balay ug nagmata sa tibuok nga pagpaputok.
 - Ayaw gayud pagpaputok sa ibabaw o duol sa bisan unsang masunog, sama sa kahoy nga salog o karpet.
 - Ipabilin ang mga clearance sa imong manual. Ang gipatik nga mga figure nagkalainlain gikan sa 12 in (30 cm) ngadto sa 3 ft (91 cm); kung walay gisulti ang manual, 18 in (46 cm) gikan sa mga dingding ug 3 ft (91 cm) gikan sa bisan unsang masunog mao ang labing luwas nga pilian.
 - Ipabilin nga limpyo ang luna palibot sa timbang sa sitter aron makahulog kini.
@@ -624,7 +624,7 @@ Para sa pagbentilar sa kwarto, ug sa mga carbon monoxide alarm, tan-awa ang [Luw
 
 ## Pagbugnaw ug pagkuha sa mga piyesa {#cooling}
 
-Ang pagbugnaw kabahin sa pagpaputok. Nagtambag ang L&L ug Orton: “Tugoti nga natural nga mabugnaw ang kiln nga sarado ang tabon”, ug “Ayaw gayud pagpasulod ug bugnaw nga hangin ngadto sa init nga kiln.” Ang sayo nga pag-abli “mahimong makapatungha ug pagkisa”, ug ang silica sa piyesa kalit mokontrata kung ang pagbugnaw molabaw sa {{1063 °F; 573 °C}}. Kung walay controller, ipabilin nga sarado ang kiln “hangtod mahulog pag-ayo ang temperatura ubos sa red heat (900°F / 482°C)”, ug labing menos 8 ka oras. Ayaw gayud pwersahon ang pagbugnaw sa kiln nga nagsilaw pa. Ang mga pagkisa nga matalim ang ngilit sa gipaputok nga piyesa timaan nga paspas kaayo ang pagbugnaw.
+Ang pagbugnaw kabahin sa pagpaputok. Nagtambag ang L&L ug Orton: “Tugoti nga natural nga mabugnaw ang kiln nga sarado ang tabon”, ug “Ayaw gayud pagpasulod ug bugnaw nga hangin ngadto sa init nga kiln.” Ang sayo nga pag-abli “mahimong makapatungha ug pagkisa”, ug ang silica sa piyesa kalit mokontrata kung ang pagbugnaw molabaw sa {{1063 °F; 573 °C}}. Kung walay controller, ipabilin nga sarado ang kiln “hangtod mahulog pag-ayo ang temperatura ubos sa red heat (900°F / 482°C)”, ug labing menos 8 ka oras. Ayaw gayud pwersahon ang pagbugnaw sa kiln nga nagsilaw pa. Ang mga pagkisa nga hait ang ngilit sa gipaputok nga piyesa timaan nga paspas kaayo ang pagbugnaw.
 
 ### Kanus-a iabli ug kuhaon
 
@@ -639,7 +639,7 @@ Label: Opening and unloading
 | Glazy                                          | Ayaw iabli hangtod ubos sa mga {{392 °F; 200 °C}}                                          |
 
 > [!NOTE]
-> Ang among sugyot: iabli ang tabon lamang kung ubos na sa mga {{200 °F; 93 °C}}, ug kuhaa ang mga piyesa kung ubos na sa mga {{125 °F; 52 °C}}, o kung kaya nimo nga komportable nga hawiron ang piyesa nga hubo ang kamot. Ang mga karga nga may glaze, bug-at ug glassy, mas nanginahanglan ug pailub kay sa bisque. Kung walay pyrometer, hulata hangtod hingpit nga mabugnaw ang kiln.
+> Ang among sugyot: iabli ang tabon lamang kung ubos na sa mga {{200 °F; 93 °C}}, ug kuhaa ang mga piyesa kung ubos na sa mga {{125 °F; 52 °C}}, o kung kaya nimo nga komportable nga gunitan ang piyesa nga hubo ang kamot. Ang mga karga nga may glaze, bug-at ug glassy, mas nanginahanglan ug pailub kay sa bisque. Kung walay pyrometer, hulata hangtod hingpit nga mabugnaw ang kiln.
 
 Basaha ang witness cones dayon sa higayon nga maabli ang kiln, sa wala pa mausab ang bisan unsa, ug isulat ang imong nakita samtang sariwa pa.
 
@@ -653,16 +653,16 @@ Isulat ang matag pagpaputok: ang petsa, ang kiln, ang karga, ang iskedyul o ang 
 
 ### Pag-atiman sa kiln sitter
 
-- Limpyohi ang mga suporta sa cone “human sa matag pagpaputok gamit ang gamay nga wire brush”. Kung dili mahawas ang wash o ang natunaw nga cone, ilihok ang mga suporta o ilisan kini; nagsugyot ang Dawson nga magtipig ug duha ka pares.
-- “WALAY GAYUD PAGGAMIT ug LUBRICANTS SA BISAN UNSANG KLASE SA KILN-SITTER.”
-- Susiha ang pivot kada 6–12 ka bulan, ug ilisan ang baluktot o gigunitan nga rod.
+- Limpyohi ang mga suporta sa cone “human sa matag pagpaputok gamit ang gamay nga wire brush”. Kung dili matangtang ang wash o ang natunaw nga cone, ilihok ang mga suporta o ilisan kini; nagsugyot ang Dawson nga magtipig ug duha ka pares.
+- “AYAW GAYUD PAGGAMIT ug LUBRICANTS SA BISAN UNSANG KLASE SA KILN-SITTER.”
+- Susiha ang pivot kada 6–12 ka bulan, ug ilisan ang baluktot o nahilis nga rod.
 - Susiha ang pagkaangay gamit ang firing gauge kada 30 ka pagpaputok.
 
 :::
 
 ### Mga shelf ug kiln wash
 
-Ang kiln wash nagpanalipod sa mga shelf gikan sa nagtulo nga glaze ug nagtugot nga mahawas ang gipaputok nga mga palayok. Ibutang kini sa ibabaw sa matag shelf ug sa salog sa kiln lamang, “mga sama ka kabaga sa postcard”. Ang kasarangang pamaagi sa L&L mao ang tulo ka nipis nga patong, gipaputok taliwala sa mga patong kung posible. Daghang magbalobalay usab ang nagbutang ug piyesa nga may runny nga glaze sa **cookie**, usa ka disc nga bisque nga muhawid sa mga tulo. Komon kini nga praktis, bisan walay nakit-ang tambag gikan sa maghimo sa kiln bahin niini.
+Ang kiln wash nagpanalipod sa mga shelf gikan sa nagtulo nga glaze ug nagtugot nga matangtang ang gipaputok nga mga palayok. Ibutang kini sa ibabaw sa matag shelf ug sa salog sa kiln lamang, “mga sama ka kabaga sa postcard”. Ang labing maayong pamaagi sa L&L mao ang tulo ka nipis nga patong, gipaputok taliwala sa mga patong kung posible. Daghang magbalobalay usab ang nagbutang ug piyesa nga may runny nga glaze sa **cookie**, usa ka disc nga bisque nga mosalo sa mga tulo. Komon kini nga praktis, bisan walay nakit-ang tambag gikan sa maghimo sa kiln bahin niini.
 
 ### Mga element
 
@@ -670,7 +670,7 @@ Mokadaot ang mga element: mo-ipon ang oxide layer, mas gamay ang agos sa kuryent
 
 ## Rings ug bars {#rings}
 
-Gigamit usab sa industriya sa Britanya ang duha pa ka heatwork indicator. Ang **Bullers rings** mao ang patag nga disc nga mokurtos sumala sa heatwork ug gisukod gamit ang gauge human sa pagpaputok. Ang **Holdcroft bars**, gikan sa 1898, mo-ubo sa tunga taliwala sa duha ka suporta, ang ideya nga naa sa bar sa kiln sitter. Walay nakit-ang table nga nagkonberte niini ngadto sa mga numero sa Orton cone, busa ang giya niini naggamit sa Orton cones; gaplano kami nga itapos ang rings ug bars sa umaabot nga bersyon.
+Gigamit usab sa industriya sa Britanya ang duha pa ka heatwork indicator. Ang **Bullers rings** mao ang patag nga disc nga mokunhod sumala sa heatwork ug gisukod gamit ang gauge human sa pagpaputok. Ang **Holdcroft bars**, gikan sa 1898, molubay sa tunga taliwala sa duha ka suporta, ang ideya nga naa sa bar sa kiln sitter. Walay nakit-ang table nga nagkonberte niini ngadto sa mga numero sa Orton cone, busa ang giya niini naggamit sa Orton cones; gaplano kami nga ilakip ang rings ug bars sa umaabot nga bersyon.
 
 ## Mga tinubdan {#sources}
 
