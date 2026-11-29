@@ -211,7 +211,8 @@ describe('region facts', () => {
     ...['ZA', 'KE', 'GH'],
     ...['NG', 'UG', 'RW', 'ZW', 'BW', 'CI', 'CM'],
     ...['EC', 'CO', 'CR', 'UY', 'PY', 'GT'],
-    ...['UA', 'AM', 'IQ', 'SY']
+    ...['UA', 'AM', 'IQ', 'SY'],
+    ...['RU', 'KZ', 'UZ', 'TJ', 'AF']
   ];
   const checkedLately = (fact: { checked: string; source?: string; url?: string }, label: string) => {
     expect(fact.source ?? fact.url, label).to.match(/^https:\/\//);
@@ -788,7 +789,8 @@ describe('Latin America and Africa, as added', () => {
       ...SOUTH_ASIA_C3,
       ...LATAM_AFRICA_L0,
       ...ROUND11_REGIONS,
-      ...ROUND15B_REGIONS
+      ...ROUND15B_REGIONS,
+      ...ROUND16_REGIONS
     ]).to.eql([...regions.REGION_CODES]);
   });
 });
@@ -812,6 +814,9 @@ describe('round 11 regions, as added', () => {
     expect(hash).to.equal('112cf7ed4e0823df6f417fdfcba6164463fa71b815e965efbb5ffbdb8bf8c0a9');
   });
 });
+
+// Round 16 Phase 0's regions (docs/round-16-regions.md).
+const ROUND16_REGIONS = ['RU', 'KZ', 'UZ', 'TJ', 'AF'];
 
 // Round 15b's regions (docs/round-15b-regions.md), frozen as added on 2026-11-29.
 const ROUND15B_REGIONS = ['UA', 'IL', 'AM', 'IQ', 'IR', 'SY'];
@@ -2255,6 +2260,65 @@ describe('round 15b regions', () => {
   });
 });
 
+// Round 16 Phase 0 regions (docs/round-16-regions.md).
+describe('round 16 phase 0 regions', () => {
+  it('give each region its defaults, languages, currency and group', () => {
+    for (const [code, name, languageList, currency, group] of [
+      ['RU', 'Russia', ['ru'], 'RUB', 'europe'],
+      ['KZ', 'Kazakhstan', ['kk', 'ru'], 'KZT', 'asia'],
+      ['UZ', 'Uzbekistan', ['uz', 'ru'], 'UZS', 'asia'],
+      ['TJ', 'Tajikistan', ['tg', 'ru'], 'TJS', 'asia'],
+      ['AF', 'Afghanistan', ['fa-AF', 'ps'], 'AFN', 'asia']
+    ] as Array<[string, string, string[], string, string]>) {
+      expect(regions.regionFor(code), code).to.eql({
+        code,
+        name,
+        languages: languageList,
+        eu: false,
+        temperature: 'C',
+        cones: 'temperature',
+        density: 'sg',
+        library: 'EU',
+        currency
+      });
+      expect(groups.regionGroup(code), code).to.equal(group);
+    }
+  });
+
+  it('keep FORMAT_LOCALES and DIGITS.ps aligned with Node CLDR', () => {
+    expect(regions.FORMAT_LOCALES).to.include.members(['ca-ES', 'ru-RU', 'kk-KZ', 'uz-UZ', 'tg-TJ', 'fa-AF', 'ps-AF']);
+    expect(regions.numberingSystemFor('ps-AF')).to.equal('arabext');
+    expect(regions.numberingSystemFor('fa-AF')).to.equal('arabext');
+  });
+
+  it('show verified emergency numbers, hide unverified RU poison extract, and expose secondary RU/UZ/KZ rules', () => {
+    const numbers = (code: string) => {
+      const shown = safety.shownFor(code)!;
+      return [shown.emergency.map((l) => l.number), shown.poison.map((l) => l.number)];
+    };
+    expect(numbers('RU')).to.eql([['112', '103'], []]);
+    expect(safety.SAFETY['RU']!.poison[0]).to.include({ number: '+7 (495) 628-16-87', status: 'extract' });
+    expect(numbers('KZ')).to.eql([['112', '103'], []]);
+    expect(numbers('UZ')).to.eql([['112', '103'], []]);
+    expect(numbers('TJ')).to.eql([['112', '103'], []]);
+    expect(numbers('AF')).to.eql([['119', '102'], []]);
+
+    expect(workplace.workplaceFor('RU')!.silica).to.include({ quartz: 1, kind: 'binding', status: 'secondary' });
+    expect(workplace.workplaceFor('UZ')!.silica).to.include({ quartz: 1, kind: 'binding', status: 'secondary' });
+    for (const code of ['KZ', 'TJ', 'AF']) {
+      expect(workplace.workplaceFor(code), code).to.include({ silica: null, agency: null, respirators: null });
+    }
+
+    for (const code of ['RU', 'KZ']) {
+      expect(food.foodRulesFor(code)!.rules).to.include({ status: 'secondary', checked: '2026-11-29' });
+    }
+    for (const code of ['UZ', 'TJ', 'AF']) expect(food.foodRulesFor(code), code).to.equal(null);
+    for (const code of ['RU', 'KZ', 'UZ', 'TJ', 'AF']) {
+      expect(suppliers.SUPPLIERS[code], code).to.eql({ shops: [] });
+    }
+  });
+});
+
 // The Digits setting (docs/i18n-plan.md, Digits): each country's usual digits, as CLDR has them, named in the
 // format locale so that no browser's own CLDR decides them; 0–9, or the language's own, when chosen.
 describe('digits', () => {
@@ -2352,10 +2416,10 @@ describe('digits', () => {
       new Intl.NumberFormat(locale, { style: 'percent' }).format(0.05);
     const dateIn = (locale: string) => new Intl.DateTimeFormat(locale, { dateStyle: 'medium' }).format(day);
     // As formatLocaleFor wrote them before it named the digits: a calendar named only where it was not the
-    // Gregorian, and for Thai (and Persian in CLDR, which defaults to Solar Hijri until Gregorian is named).
+    // Gregorian, and for Thai (and Persian/Pashto in CLDR, which default to Solar Hijri until Gregorian is named).
     const before = (locale: string, calendar: string) => {
       const tag = new Intl.Locale(locale);
-      return calendar !== 'gregory' || tag.language === 'th' || tag.language === 'fa'
+      return calendar !== 'gregory' || tag.language === 'th' || tag.language === 'fa' || tag.language === 'ps'
         ? tag.baseName + '-u-ca-' + calendar
         : tag.baseName;
     };

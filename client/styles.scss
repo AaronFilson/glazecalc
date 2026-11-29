@@ -137,6 +137,9 @@ $gc-script-fonts: (
   'th': "'Noto Serif Thai', 'Leelawadee UI', Thonburi, Laksaman",
   'ar': "'Segoe UI', 'Noto Naskh Arabic', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
   'ckb': "'Noto Naskh Arabic', 'Segoe UI', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
+  'fa': "'Noto Naskh Arabic', 'Segoe UI', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
+  'fa-AF': "'Noto Naskh Arabic', 'Segoe UI', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
+  'ps': "'Noto Naskh Arabic', 'Segoe UI', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
   'sd': "'Segoe UI', 'Noto Naskh Arabic', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
   'ur': "'Noto Nastaliq Served', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Segoe UI', 'Noto Naskh Arabic', 'Geeza Pro'",
   'pa-Arab':
@@ -203,7 +206,7 @@ $gc-script-langs: ();
 // Bengali and Gurmukhi hang from a headline). Per language, the text's line height and the headings': starting
 // values, to be set from each language's screenshot run (docs/i18n-plan.md, the layout gate). Nastaliq slopes
 // down each word, and its lines are the tallest of all.
-:is(:lang(ar), :lang(sd), :lang(ckb)):is(h1, h2, h3, h4) {
+:is(:lang(ar), :lang(sd), :lang(ckb), :lang(fa), :lang(fa-AF), :lang(ps)):is(h1, h2, h3, h4) {
   line-height: 1.4;
 }
 $gc-tall-scripts: (

@@ -13,6 +13,7 @@ export const GROUP_NAMES: Readonly<Record<string, string>> = {
   africa: marker('picker.groups.africa'),
   americas: marker('picker.groups.americas'),
   asia: marker('picker.groups.asia'),
+  'central-asia': marker('picker.groups.centralAsia'),
   'east-asia': marker('picker.groups.eastAsia'),
   europe: marker('picker.groups.europe'),
   'latin-america': marker('picker.groups.latinAmerica'),
