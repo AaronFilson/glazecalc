@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "El vostre quadern de taller",
+    "signedInAs": "Sessió iniciada com a {email}.",
+    "trying": "Esteu provant Glazecalc com a {name}. Comenceu amb una recepta.",
+    "welcomeBack": "Repreneu on ho vàreu deixar.",
+    "welcome": {
+      "heading": "Us donem la benvinguda a Glazecalc",
+      "text": "El vostre quadern és a punt. Un bon primer pas: introduïu un esmalt que ja prepareu, els materials i les quantitats, i vegeu-ne la fórmula de Seger.",
+      "firstRecipe": "Començar la primera recepta",
+      "confirmHeading": "Confirmar l’adreça electrònica",
+      "confirm": "Confirmeu l’adreça electrònica: hem enviat un enllaç a {email}. L’inici de sessió en dos passos el necessita. La <account>pàgina del compte</account> el pot tornar a enviar.",
+      "confirmText": "Hem enviat un enllaç a {email}. Obriu-lo per confirmar que l’adreça és vostra: l’inici de sessió en dos passos el necessita. La <account>pàgina del compte</account> el pot tornar a enviar."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Receptes",
+        "text": "Creeu un esmalt a partir de materials i quantitats, vegeu-ne la fórmula de Seger i deseu-lo."
+      },
+      "import": {
+        "title": "Enganxar receptes",
+        "text": "Enganxeu receptes d’un lloc web, full de càlcul o notes, comproveu què s’ha llegit i deseu-les."
+      },
+      "blends": {
+        "title": "Sèries per a provetes",
+        "text": "Barregeu dues, tres o quatre de les vostres receptes en provetes numerades, amb el que cal pesar per a cadascuna."
+      },
+      "material": {
+        "title": "Materials",
+        "text": "Afegiu matèries primeres pròpies, a partir d’una fórmula química o de l’anàlisi d’un proveïdor."
+      },
+      "additive": {
+        "title": "Additius i colorants",
+        "text": "Deseu els colorants i opacificants que afegiu sobre un esmalt base."
+      },
+      "firing": {
+        "title": "Registres de cocció",
+        "text": "Anoteu hores, temperatures i cons de cada cocció."
+      },
+      "notes": {
+        "title": "Notes",
+        "text": "Deseu resultats de proves i tot el que valgui la pena recordar."
+      },
+      "advice": {
+        "title": "Consells sobre esmalts",
+        "text": "Consells pràctics sobre preparació, esmaltatge i cocció, i els vostres propis consells."
+      },
+      "guides": {
+        "title": "Guies",
+        "text": "Des de què és un esmalt fins a coure’l, mantenint tothom segur pel camí."
+      },
+      "trash": {
+        "title": "Paperera",
+        "text": "Recupereu el que hàgiu suprimit en els darrers 30 dies."
+      },
+      "account": {
+        "title": "Compte i configuració",
+        "text": "Configuració, contrasenya, inici de sessió en dos passos i una baixada de tot el que deseu aquí."
+      }
+    },
+    "newHere": "Sou nou amb les fórmules de Seger? La <advice>pàgina de consells</advice> n’explica els fonaments, i la <about>pàgina Quant a</about> explica com funciona Glazecalc."
+  },
+  "firing": {
+    "title": "Registres de cocció",
+    "lead": "Anoteu cada cocció: hores, temperatures, cons i notes del forn.",
+    "newHeading": "Una cocció nova",
+    "titleLabel": "Títol",
+    "kiln": "Forn",
+    "date": "Data",
+    "notes": "Notes",
+    "fieldSelect": "Camps per registrar",
+    "addField": "Afegir el camp",
+    "included": "Camps en aquest registre",
+    "moveLeft": "Moure el camp a l’esquerra",
+    "moveRight": "Moure el camp a la dreta",
+    "removeField": "Suprimir el camp",
+    "addRow": "Afegir una fila a la taula de cocció",
+    "addRowWhy": "Afegiu primer un camp.",
+    "recordHeading": "Registrar la cocció",
+    "rowActions": "Accions de fila",
+    "cell": "{field} fila {row}",
+    "removeRow": "Suprimir la fila",
+    "save": "Desar",
+    "storedHeading": "Les meves coccions desades",
+    "noneSaved": "Encara no n’hi ha cap. Les coccions desades apareixeran aquí.",
+    "storedIn": "Cuit a {kiln} el {date}.",
+    "storedOn": "Cuit el {date}.",
+    "storedNotes": "Notes: {notes}",
+    "titleMissing": "Doneu un títol a la cocció.",
+    "fieldsMissing": "Afegiu almenys un camp per registrar, com ara {example}.",
+    "chooseField": "Trieu un camp per afegir i després premeu Afegir el camp.",
+    "fetchFailed": "Hi ha hagut un error en obtenir la informació dels registres de cocció.",
+    "saved": "El registre de cocció s’ha afegit correctament al servidor.",
+    "saveFailed": "Error: la sol·licitud al servidor ha fallat.",
+    "recipesHeading": "Receptes cuites aquí",
+    "noRecipes": "Encara no hi ha cap recepta enllaçada.",
+    "recipesFailed": "No s’han pogut obtenir les receptes, així que ara no se’n pot enllaçar cap.",
+    "pickRecipe": "Una recepta cuita aquí",
+    "linkRecipe": "Enllaçar la recepta",
+    "unlink": "Desenllaçar",
+    "unlinkRecipe": "Desenllaçar {title}",
+    "linkFailed": "No s’ha pogut desar l’enllaç."
+  },
+  "notes": {
+    "title": "Notes",
+    "lead": "Qualsevol altra cosa que valgui la pena recordar sobre els vostres esmalts.",
+    "newHeading": "Una nota nova",
+    "titleLabel": "Títol",
+    "content": "Nota",
+    "save": "Desar",
+    "mineHeading": "Les meves notes desades",
+    "noneSaved": "Encara no n’hi ha cap. Les notes desades apareixeran aquí.",
+    "titleMissing": "Doneu un títol a la nota.",
+    "contentMissing": "Escriviu la nota.",
+    "untitled": "Nota sense títol",
+    "fetchFailed": "Hi ha hagut un error en obtenir les notes.",
+    "saved": "La nota s’ha afegit correctament al servidor.",
+    "saveFailed": "Error: la sol·licitud al servidor ha fallat."
+  },
+  "trash": {
+    "title": "Paperera",
+    "lead": "Allò que suprimiu (receptes, materials, additius, notes, registres de cocció i consells) espera aquí durant 30 dies. Recupereu-ho o elimineu-ho definitivament.",
+    "listHeading": "A la Paperera",
+    "none": "La Paperera és buida.",
+    "untitled": "Sense títol",
+    "kinds": {
+      "recipes": "Recepta",
+      "materials": "Material",
+      "additives": "Additiu",
+      "notes": "Nota",
+      "firing": "Registre de cocció",
+      "advice": "Consell",
+      "other": "Registre"
+    },
+    "removedOn": "Suprimit el {date}",
+    "goesOn": "Eliminat definitivament el {date}",
+    "byApp": "Suprimit per una aplicació connectada",
+    "putBack": "Recuperar",
+    "putBackName": "Recuperar {name}",
+    "restored": "S’ha recuperat «{name}» on era.",
+    "restoredAlready": "«{name}» ja s’havia recuperat.",
+    "restoreFailed": "No s’ha pogut recuperar «{name}». Torneu-ho a provar.",
+    "deleted": "S’ha eliminat «{name}» definitivament.",
+    "empty": "Buidar la Paperera",
+    "emptyQuestion": "Voleu eliminar definitivament {count, plural, one {l’# registre} many {tots els # registres} other {tots els # registres}} de la Paperera? Això no es pot desfer.",
+    "emptyYes": "Sí, buidar-la",
+    "emptying": "S’està buidant...",
+    "emptied": "La Paperera és buida.",
+    "emptyFailed": "No s’ha pogut buidar la Paperera. Torneu-ho a provar.",
+    "fetchFailed": "No s’ha pogut carregar la Paperera. Torneu-ho a provar."
+  }
+}

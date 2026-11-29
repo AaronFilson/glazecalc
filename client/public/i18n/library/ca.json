@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Escriviu la fórmula amb números normals, com ara {typed}: els índexs es mostren com a subíndexs, {shown}. Per unir les parts d’una fórmula, com a {joined}, copieu aquest punt:",
+    "relatedTo": "Relacionat amb",
+    "notes": "Notes",
+    "loi": "Pèrdua al foc (PF), %",
+    "molecularWeight": "Pes molecular de la fórmula en cru (només es fa servir si la PF és en blanc)",
+    "formulaHeading": "La fórmula, cuita",
+    "oxideSelection": "Òxid",
+    "noOxide": "cap",
+    "addOxide": "Afegir l’òxid a la llista",
+    "formulaIn": "Aquesta fórmula és en",
+    "percent": "Percentatge",
+    "molecular": "Molecular (unitat)",
+    "amount": "quantitat",
+    "removeOxide": "Suprimir",
+    "removeOxideName": "Suprimir {oxide} de la fórmula",
+    "save": "Desar",
+    "elements": "Elements",
+    "removeNote": "Les receptes desades conserven la seva pròpia còpia, així que no canviaran.",
+    "saveFailed": "Error: la sol·licitud al servidor ha fallat."
+  },
+  "material": {
+    "title": "Materials",
+    "lead": "Les vostres pròpies matèries primeres, introduïdes com a fórmula química o anàlisi d’òxids.",
+    "newHeading": "Afegir un material",
+    "name": "Nom",
+    "rawFormula": "Fórmula en cru",
+    "weightsNote": "Els pesos equivalent i cuit es calculen a partir de la fórmula i la PF quan deseu.",
+    "mineHeading": "Els meus materials",
+    "none": "Encara no n’hi ha cap. Els materials que afegiu a sota poden anar a les vostres receptes, al costat dels estàndard.",
+    "rawFormulaColumn": "Fórmula en cru",
+    "standardHeading": "Materials estàndard",
+    "fetchFailed": "Hi ha hagut un error en obtenir la informació dels materials.",
+    "standardFetchFailed": "Hi ha hagut un error en obtenir la informació dels materials estàndard.",
+    "saved": "Fet. Material afegit a la base de dades."
+  },
+  "additive": {
+    "title": "Additius i colorants",
+    "lead": "Colorants i opacificants mesurats sobre la recepta base, com el cobalt o l’òxid d’estany. Una recepta els pot deixar fora de la fórmula de Seger o comptar-los-hi.",
+    "newHeading": "Afegir un additiu o colorant",
+    "name": "Nom",
+    "formulaAsSold": "Fórmula, tal com es ven",
+    "noChemistry": "No té anàlisi d’òxids, com un pigment comercial: deixar-lo fora de la fórmula de Seger",
+    "firedNote": "Introduïu el que aporta a l’esmalt un cop cuit: l’òxid de cobalt negre, {asSold}, és {fired} amb una PF del {loi} %. Aleshores una recepta el pot comptar dins la fórmula de Seger.",
+    "mineHeading": "Els meus additius i colorants",
+    "none": "Encara no n’hi ha cap. Els additius que afegiu a sota poden anar a les vostres receptes, al costat dels estàndard.",
+    "standardHeading": "Additius estàndard",
+    "fetchFailed": "Hi ha hagut un error en obtenir la informació dels additius.",
+    "standardFetchFailed": "Hi ha hagut un error en obtenir la informació dels additius estàndard.",
+    "saved": "Fet. Additiu afegit a la base de dades."
+  }
+}

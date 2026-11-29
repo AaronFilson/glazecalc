@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Una part d’aquesta pàgina encara no està traduïda, així que es mostra en anglès.",
+  "index": {
+    "crumb": "Esmalts famosos",
+    "title": "Esmalts famosos",
+    "lead": "Esmalts coneguts arreu del món, cadascun a partir dels seus materials locals tradicionals, amb la seva fórmula de Seger i una versió amb els materials venuts on treballeu.",
+    "listHeading": "Els esmalts",
+    "more": "N’arribaran més: cadascun s’hi afegeix un cop la seva recepta i els seus materials es basen en almenys tres fonts llegides."
+  },
+  "glaze": {
+    "lead": "Un esmalt famós ({native}): la seva recepta tradicional o anàlisi, la seva cocció i una versió amb els materials venuts on treballeu.",
+    "aboutHeading": "Sobre {name}",
+    "nativeName": "Nom original",
+    "origin": "On",
+    "period": "Quan",
+    "firing": "Cocció",
+    "cone": "con {cone}",
+    "historyOnly": "Només història: aquest esmalt es feia amb plom. La seva anàlisi es mostra com a dada històrica, no com a recepta per preparar. La versió de sota és un esmalt diferent, sense plom.",
+    "recipeHeading": "La recepta tradicional",
+    "material": "Material",
+    "amount": "Quantitat",
+    "unityHeading": "Fórmula de Seger",
+    "analysisHeading": "Anàlisi històrica",
+    "oxide": "Òxid",
+    "percent": "% en pes",
+    "useHeading": "Proveu-lo",
+    "open": "Obrir aquesta recepta",
+    "openLeadFree": "Obrir la versió sense plom",
+    "leadFreeTitle": "Estil {name}, sense plom",
+    "allLink": "Tots els esmalts famosos",
+    "safetyHeading": "Seguretat",
+    "safeMixing": "Preparació segura i ventilació",
+    "firingGuide": "Cocció en un forn",
+    "makingGuide": "Com preparar un esmalt",
+    "sourcesHeading": "Fonts",
+    "link": "Obrir",
+    "opened": "llegit el {date}"
+  },
+  "local": {
+    "heading": "Amb els vostres materials locals",
+    "leadFreeHeading": "Versió sense plom",
+    "intro": "La fórmula de Seger de la recepta tradicional, feta amb els materials estàndard que es venen on compreu. Trieu on compreu per veure-la.",
+    "region": "On compreu els materials",
+    "proposal": "Els materials propis de la proposta",
+    "pick": "Trieu…",
+    "untested": "Calculada, encara no provada al forn.",
+    "testFirst": "Coeu provetes abans de fer-la servir en cap peça, i encarregueu un assaig de cessió per a qualsevol superfície alimentària.",
+    "untestedNote": "Calculada, encara no provada al forn: coeu provetes abans de fer-la servir.",
+    "close": "S’acosta molt a la fórmula objectiu.",
+    "fair": "S’acosta força a la fórmula objectiu.",
+    "poor": "Aquests materials no es poden acostar gaire a la fórmula objectiu.",
+    "none": "Els materials que s’hi venen no la poden fer.",
+    "choose": "Trieu on compreu materials per veure-la feta amb els que s’hi venen."
+  },
+  "atmospheres": {
+    "oxidation": "oxidació",
+    "reduction": "reducció",
+    "neutral": "neutra",
+    "wood": "cocció amb llenya",
+    "salt": "cocció amb sal",
+    "soda": "cocció amb sosa"
+  }
+}
