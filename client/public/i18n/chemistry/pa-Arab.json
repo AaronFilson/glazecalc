@@ -2,14 +2,14 @@
   "unknown-compound": "فارمولے وچ نامعلوم مرکب {compound}",
   "unknown-oxide": "مٹیریل {material} وچ نامعلوم آکسائیڈ {oxide}",
   "invalid-oxide-amount": "مٹیریل {material} وچ {oxide} دی مقدار غلط اے",
-  "loi-range": "{material} دا LOI کم توں کم 0 ہووے تے 100 توں گھٹ ہووے",
-  "invalid-loi": "{material} دا LOI اک عدد ہونا چاہیدا اے",
-  "invalid-molecular-weight": "{material} دا مالیکیولر وزن اک عدد ہونا چاہیدا اے",
+  "loi-range": "{material} دا LOI کم توں کم 0 ہونا ضروری اے تے 100 توں گھٹ",
+  "invalid-loi": "{material} دا LOI اک عدد ہونا ضروری اے",
+  "invalid-molecular-weight": "{material} دا مالیکیولر وزن اک عدد ہونا ضروری اے",
   "no-oxides": "مٹیریل {material} وچ کوئی آکسائیڈ نہیں",
-  "unknown-percentmole": "مٹیریل {material} نوں اپنے آکسائیڈ فیصد یا مول وچ دینے چاہیدے نیں",
-  "no-name": "مٹیریل دا ناں ہونا چاہیدا اے",
+  "unknown-percentmole": "مٹیریل {material} نوں اپنے آکسائیڈ فیصد یا مول وچ دینے ضروری نیں",
+  "no-name": "مٹیریل دا ناں ہونا ضروری اے",
   "no-analysis": "مٹیریل {material} نوں فارمولا یا تجزیہ چاہیدا اے",
-  "recipe-shape": "ریسیپی '{ material, amount }' دی اک array ہونی چاہیدی اے یا مقداراں دا map",
+  "recipe-shape": "ریسیپی '{ material, amount }' دی اک array ہونی ضروری اے یا مقداراں دا map",
   "invalid-amount": "مٹیریل {material} دی مقدار غلط اے",
   "missing-material": "ریسیپی دی لائن وچ مٹیریل نہیں اے",
   "unknown-material": "نامعلوم مٹیریل {material}",
@@ -28,5 +28,5 @@
   "colorant-flux": "رنگ دینے والے آکسائیڈ ({oxides}) زیادہ تر فلکس نیں، اس لئی یونٹی فارمولا انہاں دے مطابق پیمانے تے ہے؛ اسنوں صرف ہور رنگ دینے والیاں بھریاں گلیزاں نال موازنہ کیتا جاوے، عام گلیزاں دی حداں نال نہیں۔",
   "silica-high": "یونٹی فارمولے وچ {silica} SiO₂ اے، جو گلیز لئی غیر معمولی طور تے زیادہ اے: ریسیپی یا تاں بہت تیز پکائی لئی اے، فلکس بہت گھٹ اے، یا ایہہ گلیز ہے ہی نہیں۔",
   "loi-molecular-weight": "{material} دا LOI ({loi}%) اس دے مالیکیولر وزن نال نہیں ملدا، جو {implied}% دیندا اے؛ LOI ورتیا گیا۔",
-  "molecular-weight-low": "{material} دا مالیکیولر وزن ({molecularWeight}) اس دے پکے ہوئے آکسائیڈاں دے وزن ({firedWeight}) توں گھٹ اے، اس لئی ایہہ LOI نہیں دیندا: فارمولا تے مالیکیولر وزن جانچو۔"
+  "molecular-weight-low": "{material} دا مالیکیولر وزن ({molecularWeight}) اس دے پکے ہوئے آکسائیڈاں دے وزن ({firedWeight}) توں گھٹ اے، اس لئی ایہہ LOI نہیں دیندا: فارمولا تے مالیکیولر وزن جانچیں۔"
 }
