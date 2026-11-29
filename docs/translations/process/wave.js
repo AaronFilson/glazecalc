@@ -1904,6 +1904,118 @@ const LANGUAGES = {
         'Specific gravity: no Shona source read for the term; show English for "specific gravity (SG)" unless a source gives a word, with the English figure. Never density in kg/m³ or a litre weight.'
       ]
     }
+  },
+  // Round 15b (docs/round-15-plan.md): Ukrainian (UA to build), Hebrew (IL to build), Armenian (AM to build),
+  // Kurmanji Kurdish (TR in app; IQ/IR/SY to build), and Sorani Kurdish (IQ/IR to build).
+  uk: {
+    language: 'Ukrainian',
+    country: 'Ukraine',
+    region: 'UA',
+    shops:
+      'Ukrainian pottery suppliers and raw-material sellers: Ceramist (ceramist.com.ua: глазурі, фрити, каоліни, пігменти, пічне обладнання), ClayLab (claylab.shop: компоненти для мас і глазурей, каолін, глазурі, ангоби), and domestic mineral producers (ДП «Шпат», AKW Ukrainian Kaolin Company); record what is printed on the bag (польовий шпат, кварц, крейда, фрита) and whether cones are sold as піроскопи or конуси Ортона.',
+    termbank:
+      'Ukrainian Wikipedia ceramics and chemistry articles (Полива, Шлікер, Фрита, Утильний випал), DSTU / ДСТУ ISO ceramic and occupational-safety standards, Ukrainian Technical University (KPI) ceramics teaching pages, and the Ukrainian Language Information Fund dictionaries (lcorp.ulif.org.ua).',
+    kilns:
+      'Ukrainian kiln dealers (Ceramist пічне обладнання, муфельні печі) and studio guides (Lihtaryk, Rezon): record terms for kiln parts, controllers, thermocouple, утильний/бісквітний випал and политий випал.',
+    law: 'Ukrainian law (zakon.rada.gov.ua, moz.gov.ua): Order of the Ministry of Health of Ukraine No. 2373 of 29.12.2022 implementing Directive 84/500/EEC on ceramic articles in contact with food (міграція свинцю та кадмію), occupational hygiene limits (ДСанПіН / ГДК for кристалічний кремнезем / силікоз), GHS / СГС safety data sheets (Паспорт безпеки, сигнальні слова Небезпека / Увага), and Ukrainian emergency numbers (103, 112) when region data for UA is built (mark unverified numbers until confirmed on official pages).',
+    terms:
+      'Ukrainian ceramics sources and term lists ({TERMBANK}); IATE has no Ukrainian. For software conventions (register, buttons, «…» guillemets, sentence case), the Microsoft Ukrainian Localization Style Guide and Google Ukrainian Help (Двоетапна перевірка).',
+    notes: {
+      glossary: [
+        'Cyrillic script, Unicode NFC. Follow Ukrainian Wikipedia, Ceramist, ClayLab, and Order No. 2373 of 29.12.2022 where attested; mark unattested rows No source and **Native check**.',
+        'Plural forms: CLDR `uk` has `one`, `few`, `many`, `other` (0 takes `many`). Write all four forms in every plural message, keeping `=0` where English has it.',
+        'Numbers: digits 0–9, decimal comma (1,5), four-digit numbers ungrouped (1222 °C), five+ digits with non-breaking space U+00A0 (12\u00a0500 g), space before units and %, 24-hour clock (20:00).',
+        'Pitfalls: полива vs глазур (glaze) vs емаль (enamel on metal) vs лак (varnish); фрита (frit) vs флюс / плавень (flux); піч (kiln) vs духовка (kitchen oven); утильний/бісквітний випал (bisque) vs сирий/невипалений (raw); питома вага (SG, ratio without units, never g/cm³ or g/L); посібник (the app guide) vs інструкція до печі (kiln manual).'
+      ]
+    }
+  },
+  he: {
+    language: 'Hebrew',
+    country: 'Israel',
+    region: 'IL',
+    shops:
+      'Israeli pottery suppliers such as Minerco (minerco.co.il, Netanya: חומרי גלם, קאולין, פלדספר, סיליקה, פריטה, גלזורות, קונוסים של אורטון) and Super Clay: record shop category names and bag labels, noting where Israeli potters use English loanwords in Hebrew script (גלזורה, פריטה, פלדספר, ביסק).',
+    termbank:
+      'Academy of the Hebrew Language (hebrew-academy.org.il) chemistry and ceramics terms, Hebrew Wikipedia (זיגוג, קדרות, קאולין, ביסקוויט), and Standards Institution of Israel (מכון התקנים, ת"י 1003 for ceramic food-contact ware); for software conventions, Microsoft Hebrew Style Guide and Google Hebrew Help (אימות דו-שלבי).',
+    kilns:
+      'Israeli kiln dealers and studio pages (כבשן קרמי, תנור קרמיקה, שריפת ביסק, שריפת זיגוג, אורטון קונוסים): check whether studio potters prefer כבשן or תנור and keep kitchen-oven senses apart.',
+    law: 'Israeli law (gov.il, osh.org.il, health.gov.il, rambam.org.il): Work Safety Regulations (Hazardous Dust) 1984 (תקנות הבטיחות בעבודה באבק מזיק, התשמ"ד-1984) for crystalline silica and silicosis (סיליקה גבישית, סיליקוזיס), Ministry of Health and Standards Institution (ת"י 1003) for lead and cadmium release (זליגת עופרת וקדמיום), and Israel National Poison Information Center at Rambam (המרכז הארצי למידע בהרעלות); do not hardcode phone numbers in UI text until IL region data is built.',
+    terms:
+      'Hebrew ceramics and standards sources ({TERMBANK}); IATE has no Hebrew. For software conventions, Google Hebrew Help and Microsoft Hebrew Localization Style Guide.',
+    notes: {
+      glossary: [
+        'Hebrew script, right to left (dir: rtl), Unicode NFC, without niqqud except where needed to disambiguate. Latin formulas, units and trade names keep LTR order.',
+        'Plural forms: CLDR `he` in Node 24 has `one`, `two`, `other` (note `2` takes `two`, `0` and `3+` take `other`). Write all three forms in every plural message.',
+        'Numbers: digits 0–9, decimal point (1.5), thousands comma (12,500 g), four-digit temperatures ungrouped (1222 °C), space before units, 24-hour clock (20:00).',
+        'Pitfalls: גלזורה vs זיגוג vs אמייל (enamel) vs לכה (varnish); פריטה (frit) vs מתך (flux); כבשן (kiln) vs תנור אפייה (kitchen oven); משקל סגולי (SG, ratio without units); מדריך (app guide) vs ספר הוראות / מדריך למשתמש של הכבשן (kiln manual).'
+      ]
+    }
+  },
+  hy: {
+    language: 'Armenian',
+    country: 'Armenia',
+    region: 'AM',
+    shops:
+      'Armenian pottery suppliers and studio pages (Yerevan ceramic workshops, local clay/mineral sellers): record any Armenian material names printed on bags (կավ, կաոլին, քվարց, դաշտային սպաթ / ֆելդսպար, ջնարակ) and note where English or Russian shop terms are used in practice.',
+    termbank:
+      'Armenian Wikipedia (Կերամիկա, Խեցեգործություն, Ջնարակ, Հախճապակի, Ճենապակի, Սիլիցիում), Armenian National Institute of Standards (SARM / ՀՍՏ), and Armenian Academy of Sciences chemistry/mineralogy dictionaries.',
+    kilns:
+      'Armenian studio and technical-school ceramics pages: թրծման վառարան / խեցեգործական վառարան (kiln), բիսկվիթային թրծում, ջնարակային թրծում; keep վառարան distinct from խոհանոցային ջեռոց (kitchen oven).',
+    law: 'Armenian legislation (arlis.am) and emergency services (911, 103, 112 in Armenia; verify on official pages before adding AM region data): occupational dust/silica rules, GHS safety data sheets, and food-contact limits where published in Armenian. Where EU directives (84/500/EEC, CLP) are named in English, describe plainly with the number kept.',
+    terms:
+      'Armenian ceramics and dictionary sources ({TERMBANK}); IATE has no Armenian. For software conventions, Microsoft and Google Armenian interfaces (Երկփուլային / երկգործոն նույնականացում); check Armenian font rendering in client/styles.scss before release.',
+    notes: {
+      glossary: [
+        'Eastern Armenian (Armenian script, U+0530–058F, Unicode NFC). Check `client/` font stacks: `client/styles.scss` currently has no Armenian entry in `$gc-script-fonts` (falls back to Lora/Georgia/system font), so note font verification before go-live.',
+        'Armenian punctuation: Armenian full stop վերջակետ (։, U+0589) ends sentences, միջակետ (․, U+058A) or comma (,) inside clauses, Armenian question mark (՞, U+055E) over the stressed vowel, «…» guillemets for quotations.',
+        'Plural forms: CLDR `hy` has `one` (covers 0, 1, and decimals < 2 such as 1.5!) and `other` (2+). Write both forms, and add `=1` wherever English `one` has no `#` so 0 and 1.5 do not show singular "1" text.',
+        'Numbers: digits 0–9, decimal comma (1,5), four-digit numbers ungrouped (1222 °C), five+ digits with U+00A0 (12\u00a0500 g), 24-hour clock (20:00).'
+      ]
+    }
+  },
+  ku: {
+    language: 'Kurmanji Kurdish',
+    country: 'Türkiye (and Iraq, Iran, Syria)',
+    region: 'TR',
+    shops:
+      'Türkiye is already in lib/regions/index.js (`TR`, see docs/translations/tr.md for Pega Seramik, Tecnodieci Shopping, Seramiksir, which sell in Turkish). Search for Kurmanji ceramics pages and studio vocabularies (seramîk, kîl, kûze, firina seramîkê, herî); where Kurmanji has no attested glaze-chemistry term, show English (with Turkish bag names noted only where helpful to potters in TR).',
+    termbank:
+      'Kurmanji Wikipedia (ku.wikipedia.org: Seramîk, Kîl, Kîmya, Sîlîkon), Enstîtuya Kurdî ya Stenbolê / Amed dictionaries (Ferhenga Kurdî-Tirkî), and Kurdish chemistry glossaries.',
+    kilns:
+      'Kurmanji craft and pottery texts: firin / firina seramîkê (kiln, kept distinct from firina nan / tendûr for cooking), pêjandin / pijandin (firing). Keep Orton cones and English kiln-controller terms where no Kurmanji source exists.',
+    law: 'In Türkiye (`TR`), national workplace silica and food-contact regulations apply (Tozla Mücadele Yönetmeliği, Türk Gıda Kodeksi 2012/30, UZEM 114, emergency 112 — see docs/translations/tr.md and lib/regions/). Describe EU directives plainly with their numbers kept.',
+    terms:
+      'Kurmanji dictionaries and Wikipedia ({TERMBANK}); IATE has no Kurdish. For software conventions, Mozilla/Google/Apple Kurmanji localisations where present (Tomar bike, Têkeve); mark unattested ceramics rows show English / No source / **Native check**.',
+    notes: {
+      glossary: [
+        'Hawar Latin alphabet (31 letters: a b c ç d e ê f g h i î j k l m n o p q r s ş t u û v w x y z), Unicode NFC; note `i` (dotted) vs `î` (circumflex), distinct from Turkish `ı`/`i`.',
+        'Plural forms: CLDR `ku` has `one` (1 only) and `other` (0, 2+, decimals). Write both forms; nouns after numerals take no plural suffix in Kurmanji (1 made, 2 made).',
+        'Numbers: digits 0–9, CLDR decimal comma (1,5), thousands dot (12.500 g), four-digit temperatures ungrouped (1222 °C), 24-hour clock (20:00).',
+        'Honest sourcing: most glaze-chemistry and safety terms have no attested Kurmanji ceramics source; mark those rows No source / show English / **Native check**.'
+      ]
+    }
+  },
+  ckb: {
+    language: 'Sorani Kurdish',
+    country: 'Iraq and Iran',
+    region: 'IQ',
+    shops:
+      'Iraqi Kurdistan (Erbil, Sulaymaniyah, Duhok) and Iranian Kurdistan pottery studios and ceramic suppliers: search Sorani ceramics articles (گڵکاری، سیرامیک، گڵەیز، فڕنی گڵکاری، سیلیکا) and record what potters and shops print (mostly Arabic, English, or Persian bag names). Mark unattested ceramics terms show English / No source / **Native check**.',
+    termbank:
+      'Sorani Wikipedia (ckb.wikipedia.org: سێرامیک، گۆزە، سیلیکا), Kurdish Academy of Language (Erîl/Hewlêr), and Kurdish-English technical/chemistry dictionaries (Ferhengî Zanstî / Ferheng.info).',
+    kilns:
+      'Sorani pottery and craft sources: فڕن / فڕنی گڵکاری (kiln, distinct from تەنوور / فڕنی نان for bread/kitchen oven), سووتاندن / پێژاندن (firing).',
+    law: 'Iraq and Iran regions (`IQ`, `IR`) are not built in lib/regions/ yet; do not hardcode unverified emergency or poison numbers. Where English names EU directives (84/500/EEC, CLP), describe plainly with the number kept.',
+    terms:
+      'Sorani Wikipedia and dictionaries ({TERMBANK}); IATE has no Kurdish. For software conventions, Apple/Google/community Sorani interfaces (پاشەکەوتکردن, چوونەژوورەوە); mark unattested rows No source / **Native check**.',
+    notes: {
+      glossary: [
+        'Sorani Arabic script (33+ letters including پ چ ژ گ ڤ ڕ ڵ ۆ ێ وو ی; note Kurdish ی U+06CC vs ى, ک U+06A9, هـ/ە U+06D5 for the vowel e vs ه U+0647 for h), right to left (dir: rtl), Unicode NFC.',
+        'Digits: translations ALWAYS write ASCII 0–9 (never Arabic-Indic ٠–٩ or Extended Arabic-Indic ۰–۹ — `checkDigits` rejects non-ASCII digits). In the app (`lib/regions/languages.js` `textDigits: true` and `lib/regions/index.js` `DIGITS.ckb`), formatted numbers and text digits display in Arabic-Indic (`arab`) by default unless the user picks Western.',
+        'Arabic-script punctuation: Arabic comma (،), Arabic semicolon (؛), Arabic question mark (؟), Latin colon (:), full stop (.) as standard in Sorani publishing (note distinction from Urdu/Sindhi `۔`).',
+        'Plural forms: CLDR `ckb` has `one` (1 only) and `other` (0, 2+, decimals). Write both forms; nouns after numerals remain singular in Sorani.'
+      ]
+    }
   }
 };
 
