@@ -3,8 +3,105 @@
     "subject": "আপোনাৰ Glazecalc password সলনি কৰা হ’ল",
     "text": "Glazecalc account {account}-ৰ password এইমাত্ৰ সলনি কৰা হৈছে, আৰু sign in হৈ থকা প্ৰতিটো device-ৰ পৰা sign out কৰা হৈছে.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
   },
+  "CHANGE_NOTICE": {
+    "subject": "আপোনাৰ Glazecalc account-ৰ বাবে নতুন ই-মেইল অনুৰোধ কৰা হৈছে",
+    "text": "Glazecalc account {account}-ত এইমাত্ৰ ই-মেইল সলনি কৰিবলৈ অনুৰোধ কৰা হৈছে. নতুন ঠিকনালৈ এটা link পঠোৱা হৈছে, আৰু সেই link-টো খোলা হ’লেহে সলনি হয়.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে কোনোবাই আপোনাৰ password জানিব পাৰে: তৎক্ষণাত {forgot}-ত গৈ ইয়াক পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Glazecalc-ৰ বাবে আপোনাৰ নতুন ই-মেইল নিশ্চিত কৰক",
+    "text": "কোনোবাই (আশা কৰোঁ আপুনিয়েই) তেওঁলোকৰ Glazecalc account-ৰ ই-মেইল হিচাপে {account} ব্যৱহাৰ কৰিবলৈ অনুৰোধ কৰিছে.\n\nসলনি কৰিবলৈ, {hours} ঘণ্টাৰ ভিতৰত এই link-টো খোলক:\n\n{link}\n\nএই link-টো এবাৰহে কাম কৰে, আৰু sign in হৈ থকা প্ৰতিটো device-ৰ পৰা sign out কৰা হ’ব. যদি আপুনি এয়া অনুৰোধ কৰা নাছিল, এই ই-মেইলটো উপেক্ষা কৰক; একো সলনি নহয়.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "কেতিয়াও নুসুধিব. App আৰু access token-ৰ পৰা অহা পৰিৱৰ্তন লগে লগে কৰা হয়",
+    "removals": "কেৱল আঁতৰোৱাৰ আগত সুধক: এটা record Trash-লৈ পঠোৱা, বা হাতত থকা material-ৰ পৰা এটা material আঁতৰোৱা. App আৰু access token-ৰ পৰা অহা আন পৰিৱৰ্তন লগে লগে কৰা হয়"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "App-এ আপোনাৰ record সলনি কৰাৰ আগতে Glazecalc-এ এতিয়া কমকৈ সোধে",
+    "text": "Glazecalc account {account}-ত পৰিৱৰ্তনৰ আগত নিশ্চিত কৰক এইমাত্ৰ এইদৰে সেট কৰা হৈছে: {choice}.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. আপুনি ইয়াক {page}-ত Connected apps-ত চাব আৰু সলনি কৰিব পাৰে\n\nযদি নহয়, তেন্তে তাত ইয়াক আগৰ দৰে কৰক, আপুনি নজনা যিকোনো app বা token বাতিল কৰক, আৰু তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "আপোনাৰ Glazecalc account-ত এটা app সংযুক্ত কৰা হৈছে",
+    "opening": "{date} তাৰিখে {time} (UTC) বজাত Glazecalc account {account}-ত এটা app সংযুক্ত কৰা হৈছে.\n\n",
+    "named": "App-টো: \"{name}\"\n",
+    "checked": "ইয়াৰ ঠিকনা, Glazecalc-এ পৰীক্ষা কৰা: {host}\n",
+    "selfDescribed": "ই নিজকে register কৰিছিল, গতিকে ইয়াৰ নাম কেৱল ই নিজৰ বিষয়ে যি কয় সেয়াই.\n",
+    "answerAt": "ই ইয়াত উত্তৰ লাভ কৰে: {host}\n",
+    "loopback": "যিটো computer-ৰ পৰা ই সংযুক্ত কৰা হৈছিল, সেই computer-ত ই উত্তৰ লাভ কৰে ({host}).\n",
+    "read": "\nই account-ত সংৰক্ষিত recipe, notebook, material, হাতত থকা material আৰু ছেটিংছ পঢ়িব পাৰে. ই একো সলনি কৰিব নোৱাৰে.\n\n",
+    "write": "\nই account-ত সংৰক্ষিত recipe, notebook, material, হাতত থকা material আৰু ছেটিংছ পঢ়িব পাৰে, আৰু {days} দিনৰ বাবে সেইবোৰ সলনিও কৰিব পাৰে: record বনাব আৰু সলনি কৰিব পাৰে, আৰু Trash-লৈ পঠাব পাৰে. প্ৰতিটো পৰিৱৰ্তনে record-টো আগৰ দৰে ৰাখে, যাতে আপুনি website-ত ইয়াক পূৰ্বাৱস্থালৈ ঘূৰাব পাৰে.\n\n",
+    "closing": "যদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. আপুনি ই কি কৰে সেয়া চাব পাৰে আৰু {page}-ত ইয়াক বাতিল কৰিব পাৰে\n\nযদি নহয়, তেন্তে তাত ইয়াক বাতিল কৰক আৰু তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "আপোনাৰ Glazecalc account মচা হ’ল",
+    "text": "Glazecalc account {account} মচা হৈছে, ইয়াত সংৰক্ষিত সকলো বস্তুসহ: recipe, material, firing log, নোট আৰু ছেটিংছ. ইয়াক পূৰ্বাৱস্থালৈ ঘূৰাব নোৱাৰি.\n\nSite-ৰ backup-ত থকা প্ৰতিলিপিসমূহ backup-বোৰৰ ম্যাদ উকলি যোৱাৰ লগে লগে মচা হয়, {days} দিনৰ ভিতৰত.\n\nআপুনি যিকোনো সময়তে নতুন account সৃষ্টি কৰিব পাৰে.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "এটা authenticator app",
+    "passkey": "\"{name}\" passkey"
+  },
+  "MFA_ADDED": {
+    "subject": "আপোনাৰ Glazecalc account-ত sign in কৰাৰ এটা পদক্ষেপ যোগ কৰা হৈছে",
+    "text": "Glazecalc account {account}-ত sign in কৰাৰ দ্বিতীয় পদক্ষেপ হিচাপে এয়া এইমাত্ৰ যোগ কৰা হৈছে: {method}.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. আপোনাৰ recovery code-বোৰ নিৰাপদ ঠাইত ৰাখক. যদি নহয়, তেন্তে কোনোবাই আপোনাৰ password জানিব পাৰে: তৎক্ষণাত {forgot}-ত গৈ ইয়াক পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "আপোনাৰ Glazecalc account-ত দুই-পদক্ষেপৰ sign-in অফ কৰা হ’ব",
+    "text": "কোনোবাই Glazecalc account {account}-ত দুই-পদক্ষেপৰ sign-in অফ কৰিবলৈ অনুৰোধ কৰিছে, কাৰণ ইয়াৰ প্ৰতিটো authenticator app, passkey আৰু recovery code হেৰাইছে.\n\nতাৰ আগতে আপুনি privacy@glazecalcapp.com-লৈ নিলিখিলে {date} তাৰিখে দুই-পদক্ষেপৰ sign-in অফ কৰা হ’ব. তাৰ পিছত, কেৱল ইয়াৰ password-ৰেই account-ত sign in কৰিব পৰা যাব.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে এতিয়াই privacy@glazecalcapp.com-লৈ লিখক, আৰু তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "আপোনাৰ Glazecalc account-ত দুই-পদক্ষেপৰ sign-in অফ কৰা হ’ল",
+    "text": "Glazecalc account {account}-ত দুই-পদক্ষেপৰ sign-in এইমাত্ৰ অফ কৰা হৈছে: প্ৰতিটো authenticator app, passkey আৰু recovery code আঁতৰোৱা হৈছে, আৰু sign in হৈ থকা প্ৰতিটো device-ৰ পৰা sign out কৰা হৈছে. এতিয়া sign in কৰিবলৈ কেৱল password লাগে.\n\nআপুনি আপোনাৰ account পৃষ্ঠাত দুই-পদক্ষেপৰ sign-in আকৌ অন কৰিব পাৰে. যদি আপুনি এয়া অনুৰোধ কৰা নাছিল, তেন্তে তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "আপোনাৰ Glazecalc account-ৰ পৰা sign in কৰাৰ এটা পদক্ষেপ আঁতৰোৱা হৈছে",
+    "text": "Glazecalc account {account}-ৰ পৰা sign in কৰাৰ দ্বিতীয় পদক্ষেপ হিচাপে এয়া এইমাত্ৰ আঁতৰোৱা হৈছে: {method}. যদি এয়া শেষটো আছিল, তেন্তে এতিয়া sign in কৰিবলৈ কেৱল password লাগে.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "আপোনাৰ Glazecalc account-ত sign in কৰাৰ এটা নতুন উপায় যোগ কৰা হৈছে",
+    "text": "আপুনি এতিয়া {provider}-ৰে Glazecalc account {account}-ত sign in কৰিব পাৰে.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে {page}-ত থকা আপোনাৰ account পৃষ্ঠাত ইয়াক বিচ্ছিন্ন কৰক আৰু তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "আপোনাৰ Glazecalc account-ৰ পৰা sign in কৰাৰ এটা উপায় আঁতৰোৱা হৈছে",
+    "text": "Glazecalc account {account}-ৰ পৰা {provider} বিচ্ছিন্ন কৰা হৈছে, আৰু ইয়াত sign in কৰিবলৈ আৰু ব্যৱহাৰ কৰিব নোৱাৰি.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে কোনোবাই আপোনাৰ account-ত sign in কৰি থাকিব পাৰে: তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "আপোনাৰ Glazecalc account-ৰ বাবে নতুন recovery code",
+    "text": "Glazecalc account {account}-ৰ বাবে এইমাত্ৰ নতুন recovery code বনোৱা হৈছে. পুৰণি code-বোৰ আৰু কাম নকৰে.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে নতুন code-বোৰ নিৰাপদ ঠাইত ৰাখক. যদি নহয়, তেন্তে তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "আপোনাৰ Glazecalc account-ত এটা recovery code ব্যৱহাৰ কৰা হৈছে",
+    "text": "Glazecalc account {account}-ৰ এটা recovery code এইমাত্ৰ ব্যৱহাৰ কৰা হৈছে, গতিকে ই আকৌ কাম নকৰে. ব্যৱহাৰ নকৰা বাকী থকা code: {left}. আপুনি আপোনাৰ account পৃষ্ঠাত নতুন code বনাব পাৰে: {page}\n\nযদি এয়া আপুনি নাছিল, তেন্তে কোনোবাৰ হাতত আপোনাৰ password আৰু আপোনাৰ code থাকিব পাৰে: তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
   "RESET": {
     "subject": "আপোনাৰ Glazecalc password পুনৰ সেট কৰক",
     "text": "কোনোবাই (আশা কৰোঁ আপুনিয়েই) Glazecalc account {account}-ৰ password পুনৰ সেট কৰিবলৈ অনুৰোধ কৰিছে.\n\nনতুন password বাছিবলৈ, {minutes} মিনিটৰ ভিতৰত এই link-টো খোলক:\n\n{link}\n\nএই link-টো এবাৰহে কাম কৰে. যদি আপুনি এয়া অনুৰোধ কৰা নাছিল, এই ই-মেইলটো উপেক্ষা কৰক; আপোনাৰ password একেই থাকিব.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "আপোনাৰ Glazecalc password সলনি কৰা হ’ল",
+    "opening": "Glazecalc account {account}-ৰ password এইমাত্ৰ পুনৰ সেট কৰা হৈছে, আৰু sign in হৈ থকা প্ৰতিটো device-ৰ পৰা sign out কৰা হৈছে.\n\n",
+    "stopped": "যদি আন কাৰোবাৰ হাতত পুৰণি password আছিল, সেয়েহে পুনৰ সেট কৰাৰ লগে লগে এইবোৰো বন্ধ কৰা হৈছে:\n\n",
+    "tokens": "- আপোনাৰ সংৰক্ষিত কামত উপনীত হ’ব পৰা access token আৰু সংযুক্ত apps ({count}). যদি আপোনাক এতিয়াও এটাৰ প্ৰয়োজন হয়, তেন্তে {page}-ত থকা আপোনাৰ account পৃষ্ঠাত এটা নতুন token বনাওক\n",
+    "providers": "- {providers}-ৰ জৰিয়তে sign in কৰা, যিটো আপুনি {page}-ত থকা আপোনাৰ account পৃষ্ঠাত আকৌ সংযুক্ত কৰিব পাৰে\n",
+    "shareLinks": "- Recipe শ্বেয়াৰ কৰিবলৈ আপুনি বনোৱা share link-বোৰ. আপুনি প্ৰতিটো recipe-ৰ পৰা নতুন link বনাব পাৰে.\n",
+    "closing": "\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "কোনোবাই আপোনাৰ Glazecalc password লিখিছিল কিন্তু sign in শেষ নকৰিলে",
+    "text": "কোনোবাই Glazecalc account {account}-ৰ শুদ্ধ password লিখিছিল, কিন্তু sign in কৰাৰ দ্বিতীয় পদক্ষেপ শেষ নকৰিলে. আপোনাৰ দ্বিতীয় পদক্ষেপে তেওঁলোকক বাহিৰত ৰাখিলে.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. যদি নহয়, তেন্তে কোনোবাই আপোনাৰ password জানে: তৎক্ষণাত ইয়াক সলনি কৰক. আপুনি {forgot}-ত গৈ ইয়াক পুনৰ সেট কৰিব পাৰে\n\nAuthenticator app-ৰ পৰা 10 টা ভুল code দিয়াৰ পিছত, এঘণ্টাৰ বাবে code অগ্ৰাহ্য কৰা হয়; তাৰ পিছত আৰু 10 টাৰ পিছত, এদিনৰ বাবে; আৰু তাৰ পিছত প্ৰতিবাৰে এসপ্তাহৰ বাবে. Code অগ্ৰাহ্য হৈ থকা অৱস্থাতো passkey বা recovery code এতিয়াও কাম কৰে. ই-মেইলৰ জৰিয়তে আপোনাৰ password পুনৰ সেট কৰিলে সেই ব্যক্তিক বাহিৰ কৰা হয়: তেওঁলোকে আৰম্ভ কৰা যিকোনো sign-in বন্ধ হয়, তেওঁলোকে জনা password কাম কৰা বন্ধ হয়, আৰু code পুনৰ কাম কৰে.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "আপোনাৰ Glazecalc account-ৰ এটা access token-ৰ ম্যাদ শীঘ্ৰেই উকলিব",
+    "text": "Glazecalc account {account}-ত থকা \"{name}\" নামৰ access token-টোৱে {date} তাৰিখে কাম কৰা বন্ধ কৰিব.\n\nযদি আপুনি এতিয়াও ইয়াক ব্যৱহাৰ কৰে, তেন্তে তাৰ আগতে {page}-ত এটা নতুন token বনাওক আৰু পুৰণিটোৰ ঠাইত আপোনাৰ assistant বা script-ক দিয়ক. যদি আপুনি আৰু ইয়াক ব্যৱহাৰ নকৰে, তেন্তে একো কৰিব নালাগে.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "আপোনাৰ Glazecalc account-ৰ বাবে এটা নতুন access token",
+    "text": "Glazecalc account {account}-ৰ বাবে \"{name}\" নামৰ এটা access token এইমাত্ৰ বনোৱা হৈছে. ই {date} তাৰিখলৈকে account-ত সংৰক্ষিত recipe, material, নোট আৰু firing log পঢ়িব পাৰে.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. আপুনি {page}-ত আপোনাৰ token-বোৰ চাব আৰু বাতিল কৰিব পাৰে\n\nযদি নহয়, তেন্তে তাত ইয়াক বাতিল কৰক আৰু তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "আপোনাৰ Glazecalc record সলনি কৰিব পৰা এটা নতুন access token",
+    "text": "Glazecalc account {account}-ৰ বাবে \"{name}\" নামৰ এটা access token এইমাত্ৰ বনোৱা হৈছে. ই {date} তাৰিখলৈকে account-ত সংৰক্ষিত recipe, material, নোট আৰু firing log পঢ়িব আৰু সলনি কৰিব পাৰে, আৰু সেইবোৰ Trash-লৈ পঠাব পাৰে. ই কৰা প্ৰতিটো পৰিৱৰ্তনে record-টো আগৰ দৰে ৰাখে, যাতে আপুনি website-ত ইয়াক পূৰ্বাৱস্থালৈ ঘূৰাব পাৰে.\n\nযদি এয়া আপুনি কৰিছিল, তেন্তে আৰু একো কৰিব নালাগে. আপুনি {page}-ত আপোনাৰ token-বোৰ চাব আৰু বাতিল কৰিব পাৰে\n\nযদি নহয়, তেন্তে তাত ইয়াক বাতিল কৰক আৰু তৎক্ষণাত {forgot}-ত গৈ আপোনাৰ password পুনৰ সেট কৰক\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Glazecalc-ৰ বাবে আপোনাৰ ই-মেইল নিশ্চিত কৰক",
+    "text": "কোনোবাই (আশা কৰোঁ আপুনিয়েই) {account} ঠিকনাটোৰে এটা Glazecalc account সৃষ্টি কৰিছে.\n\nএই ঠিকনাটো আপোনাৰ বুলি নিশ্চিত কৰিবলৈ, {hours} ঘণ্টাৰ ভিতৰত এই link-টো খোলক:\n\n{link}\n\nএই link-টো এবাৰহে কাম কৰে. যদি আপুনি account সৃষ্টি কৰা নাছিল, তেন্তে এই ই-মেইলটো উপেক্ষা কৰক; আপুনি অনুৰোধ নকৰালৈকে আপোনালৈ আন একো পঠোৱা নহয়.\n\n-- \nGlazecalc, {app}\n"
   }
 }

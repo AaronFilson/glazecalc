@@ -3,8 +3,105 @@
     "subject": "Napalitan ang iyong password sa Glazecalc",
     "text": "Kapapalit lang ng password para sa Glazecalc account na {account}, at na-sign out na ang bawat device na naka-sign in.\n\nKung ikaw ito, wala nang ibang gagawin. Kung hindi, i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
+  "CHANGE_NOTICE": {
+    "subject": "May humiling ng bagong email para sa iyong Glazecalc account",
+    "text": "May humiling lang ng pagpalit ng email para sa Glazecalc account na {account}. Nagpadala ng link sa bagong address, at mangyayari lang ang pagbabago kapag binuksan ang link na iyon.\n\nKung ikaw ito, wala nang ibang gagawin. Kung hindi, maaaring may nakakaalam ng iyong password: i-reset agad ito sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Kumpirmahin ang iyong bagong email para sa Glazecalc",
+    "text": "May humiling (sana ikaw) na gamitin ang {account} bilang email para sa kanilang Glazecalc account.\n\nPara gawin ang pagbabago, buksan ang link na ito sa loob ng {hours} oras:\n\n{link}\n\nIsang beses lang gumagana ang link, at ma-sisign out ang bawat device na naka-sign in. Kung hindi ikaw ang humiling nito, balewalain ang email na ito; walang magbabago.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "huwag magtanong kailanman. Agad na ginagawa ang mga pagbabago mula sa mga app at access token",
+    "removals": "magtanong bago mag-alis lamang: paglipat ng record sa Trash, o pag-alis ng material sa mga material na nasa kamay. Agad na ginagawa ang ibang pagbabago mula sa mga app at access token"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Mas madalang nang magtanong ang Glazecalc bago baguhin ng mga app ang iyong mga record",
+    "text": "Ang Kumpirmahin bago ang pagbabago, sa Glazecalc account na {account}, ay itinakda sa: {choice}.\n\nKung ikaw ito, wala nang ibang gagawin. Makikita at mababago mo ito sa Connected apps sa {page}\n\nKung hindi, ibalik ito roon, bawiin ang anumang app o token na hindi mo kilala, at i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "May app na ikinonekta sa iyong Glazecalc account",
+    "opening": "May app na ikinonekta sa Glazecalc account na {account} noong {date} sa oras na {time} (UTC).\n\n",
+    "named": "Ang app: \"{name}\"\n",
+    "checked": "Ang address nito, sinuri ng Glazecalc: {host}\n",
+    "selfDescribed": "Nagrehistro ito sa sarili, kaya ang pangalan nito ay ang sinasabi lamang nito tungkol sa sarili.\n",
+    "answerAt": "Natatanggap nito ang sagot sa: {host}\n",
+    "loopback": "Natatanggap nito ang sagot sa computer kung saan ito ikinonekta ({host}).\n",
+    "read": "\nMababasa nito ang mga recipe, notebook, material, mga material na nasa kamay at mga setting na naka-save sa account. Hindi ito makapagbabago ng anuman.\n\n",
+    "write": "\nMababasa nito ang mga recipe, notebook, material, mga material na nasa kamay at mga setting na naka-save sa account, at sa loob ng {days} araw ay mababago rin nito ang mga ito: makakagawa at makakapagbago ng mga record, at makakapaglipat ng mga ito sa Trash. Pinapanatili ng bawat pagbabago ang bersyon ng record gaya ng dati nito, kaya maaari mo itong bawiin sa website.\n\n",
+    "closing": "Kung ikaw ito, wala nang ibang gagawin. Makikita mo ang ginagawa nito at mababawi ito sa {page}\n\nKung hindi, bawiin ito roon at i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Nabura ang iyong Glazecalc account",
+    "text": "Nabura na ang Glazecalc account na {account}, kasama ang lahat ng naka-save dito: mga recipe, material, firing log, tala at setting. Hindi na ito mababawi.\n\nAng mga kopya sa mga backup ng site ay nabubura habang nag-e-expire ang mga backup, sa loob ng {days} araw.\n\nMaaari kang gumawa ng bagong account anumang oras.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "isang authenticator app",
+    "passkey": "ang passkey na \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "May idinagdag na hakbang sa pag-sign in sa iyong Glazecalc account",
+    "text": "Kadaragdag lang nito sa Glazecalc account na {account} bilang ikalawang hakbang sa pag-sign in: {method}.\n\nKung ikaw ito, wala nang ibang gagawin. Itago sa ligtas na lugar ang iyong mga recovery code. Kung hindi, maaaring may nakakaalam ng iyong password: i-reset agad ito sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Io-off ang two-step sign-in sa iyong Glazecalc account",
+    "text": "May humiling na i-off ang two-step sign-in sa Glazecalc account na {account}, dahil nawala ang lahat ng authenticator app, passkey at recovery code para dito.\n\nIo-off ang two-step sign-in sa {date} maliban kung sumulat ka sa privacy@glazecalcapp.com bago ang petsang iyon. Pagkatapos noon, makakapag-sign in sa account gamit lamang ang password nito.\n\nKung ikaw ito, wala nang ibang gagawin. Kung hindi, sumulat sa privacy@glazecalcapp.com ngayon, at i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Na-off ang two-step sign-in sa iyong Glazecalc account",
+    "text": "Kaka-off lang ng two-step sign-in sa Glazecalc account na {account}: inalis ang lahat ng authenticator app, passkey at recovery code, at na-sign out ang bawat device na naka-sign in. Password na lamang ang kailangan ngayon sa pag-sign in.\n\nMaaari mong i-on muli ang two-step sign-in sa iyong account page. Kung hindi ikaw ang humiling nito, i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "May inalis na hakbang sa pag-sign in sa iyong Glazecalc account",
+    "text": "Kakaalis lang nito sa Glazecalc account na {account} bilang ikalawang hakbang sa pag-sign in: {method}. Kung ito ang huli, password na lamang ang kailangan ngayon sa pag-sign in.\n\nKung ikaw ito, wala nang ibang gagawin. Kung hindi, i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "May idinagdag na bagong paraan ng pag-sign in sa iyong Glazecalc account",
+    "text": "Maaari ka nang mag-sign in sa Glazecalc account na {account} gamit ang {provider}.\n\nKung ikaw ito, wala nang ibang gagawin. Kung hindi, alisin ang koneksyon nito sa iyong account page sa {page} at i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "May inalis na paraan ng pag-sign in sa iyong Glazecalc account",
+    "text": "Inalis ang koneksyon ng {provider} sa Glazecalc account na {account}, at hindi na ito magagamit para mag-sign in dito.\n\nKung ikaw ito, wala nang ibang gagawin. Kung hindi, maaaring may naka-sign in sa iyong account: i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Mga bagong recovery code para sa iyong Glazecalc account",
+    "text": "Kagagawa lang ng mga bagong recovery code para sa Glazecalc account na {account}. Hindi na gumagana ang mga lumang code.\n\nKung ikaw ito, itago sa ligtas na lugar ang mga bagong code. Kung hindi, i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "May ginamit na recovery code sa iyong Glazecalc account",
+    "text": "Kagagamit lang ng isa sa mga recovery code para sa Glazecalc account na {account}, kaya hindi na ito gagana muli. Mga natitirang code na hindi pa nagagamit: {left}. Maaari kang gumawa ng mga bagong code sa iyong account page: {page}\n\nKung hindi ikaw ito, maaaring nasa ibang tao ang iyong password at mga code: i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
   "RESET": {
     "subject": "I-reset ang iyong password sa Glazecalc",
     "text": "May humiling (sana ikaw) na i-reset ang password para sa Glazecalc account na {account}.\n\nPara pumili ng bagong password, buksan ang link na ito sa loob ng {minutes} minuto:\n\n{link}\n\nIsang beses lang gumagana ang link. Kung hindi ikaw ang humiling nito, balewalain ang email na ito; mananatiling pareho ang iyong password.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Napalitan ang iyong password sa Glazecalc",
+    "opening": "Kare-reset lang ng password para sa Glazecalc account na {account}, at na-sign out na ang bawat device na naka-sign in.\n\n",
+    "stopped": "Kung sakaling may ibang may hawak ng lumang password, pinahinto rin ng pag-reset na ito ang mga sumusunod:\n\n",
+    "tokens": "- Ang mga access token at konektadong app na nakakaabot sa iyong naka-save na gawa ({count}). Kung kailangan mo pa ng isa, gumawa ng bagong token sa iyong account page sa {page}\n",
+    "providers": "- Pag-sign in gamit ang {providers}, na maaari mong ikonekta muli sa iyong account page sa {page}\n",
+    "shareLinks": "- Ang mga link na ginawa mo para ibahagi ang mga recipe. Maaari kang gumawa ng mga bago mula sa bawat recipe.\n",
+    "closing": "\nKung ikaw ito, wala nang ibang gagawin. Kung hindi, i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "May naglagay ng iyong Glazecalc password pero hindi tinapos ang pag-sign in",
+    "text": "May naglagay ng tamang password para sa Glazecalc account na {account}, pero hindi tinapos ang ikalawang hakbang sa pag-sign in. Napigilan sila ng iyong ikalawang hakbang.\n\nKung ikaw ito, wala nang ibang gagawin. Kung hindi, may nakakaalam ng iyong password: palitan agad ito. Maaari mo itong i-reset sa {forgot}\n\nPagkatapos ng 10 maling code mula sa authenticator app, tinatanggihan ang mga code nang isang oras; pagkatapos ng 10 pa, nang isang araw; at pagkatapos ay nang isang linggo sa bawat pagkakataon. Gumagana pa rin ang passkey o recovery code habang tinatanggihan ang mga code. Pinapatalsik ng pag-reset ng iyong password sa email ang taong iyon: matatapos ang anumang pag-sign in na sinimulan niya, titigil sa paggana ang password na alam niya, at gagana muli ang mga code.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Malapit nang mag-expire ang isang access token para sa iyong Glazecalc account",
+    "text": "Ang access token na pinangalanang \"{name}\" sa Glazecalc account na {account} ay hihinto sa paggana sa {date}.\n\nKung ginagamit mo pa ito, gumawa ng bagong token bago ang petsang iyon sa {page} at ibigay ito sa iyong assistant o script bilang kapalit ng luma. Kung hindi mo na ito ginagamit, wala nang gagawin.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Bagong access token para sa iyong Glazecalc account",
+    "text": "Kagagawa lang ng isang access token na pinangalanang \"{name}\" para sa Glazecalc account na {account}. Mababasa nito ang mga recipe, material, tala at firing log na naka-save sa account hanggang {date}.\n\nKung ikaw ito, wala nang ibang gagawin. Makikita at mababawi mo ang iyong mga token sa {page}\n\nKung hindi, bawiin ito roon at i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Bagong access token na maaaring magbago ng iyong mga record sa Glazecalc",
+    "text": "Kagagawa lang ng isang access token na pinangalanang \"{name}\" para sa Glazecalc account na {account}. Mababasa at mababago nito ang mga recipe, material, tala at firing log na naka-save sa account, at maililipat ang mga ito sa Trash, hanggang {date}. Pinapanatili ng bawat pagbabagong ginagawa nito ang record gaya ng dati nito, kaya maaari mo itong bawiin sa website.\n\nKung ikaw ito, wala nang ibang gagawin. Makikita at mababawi mo ang iyong mga token sa {page}\n\nKung hindi, bawiin ito roon at i-reset agad ang iyong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Kumpirmahin ang iyong email para sa Glazecalc",
+    "text": "May gumawa (sana ikaw) ng Glazecalc account gamit ang address na {account}.\n\nPara kumpirmahin na sa iyo ang address na ito, buksan ang link na ito sa loob ng {hours} oras:\n\n{link}\n\nIsang beses lang gumagana ang link. Kung hindi ka gumawa ng account, balewalain ang email na ito; wala nang ibang ipapadala sa iyo maliban kung hilingin mo ito.\n\n-- \nGlazecalc, {app}\n"
   }
 }
