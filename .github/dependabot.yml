@@ -62,6 +62,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      codeql:
+        patterns: ['github/codeql-action*']
 
   # Base image digests in the Dockerfile (node:24-slim) and the Compose files
   # (mongo:9.0). Major versions are moved by hand: Node only to an LTS release,
