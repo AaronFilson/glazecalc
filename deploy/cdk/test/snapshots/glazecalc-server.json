@@ -268,7 +268,7 @@
               "DeviceName": "/dev/xvda",
               "Ebs": {
                 "Encrypted": true,
-                "VolumeSize": 20,
+                "VolumeSize": 30,
                 "VolumeType": "gp3"
               }
             }
@@ -282,7 +282,7 @@
             }
           },
           "ImageId": "resolve:ssm:/aws/service/debian/release/13/latest/arm64",
-          "InstanceType": "t4g.micro",
+          "InstanceType": "t4g.small",
           "MetadataOptions": {
             "HttpEndpoint": "enabled",
             "HttpPutResponseHopLimit": 1,
