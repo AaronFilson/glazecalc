@@ -225,10 +225,7 @@ describe('message checks', () => {
     const figures = ['1.5 %', '100000 g', '1222 °C', '1234567.5 g', '20'];
     const sentences: [string, string][] = [
       // Indian digit groups: a lakh, and 12,34,567.5.
-      [
-        'hi',
-        '1222 °C तक पकाएँ, 1,00,000 g फ्रिट डालें (कुल 12,34,567.5 g), रंग 1.5% या उससे कम रखें, और 20 बजे के बाद भट्ठी खोलें।'
-      ],
+      ['hi', '1222 °C तक पकाएँ, 1,00,000 g फ्रिट डालें (कुल 12,34,567.5 g), रंग 1.5% या उससे कम रखें, और 20 बजे के बाद भट्ठी खोलें।'],
       [
         'ar',
         'اِحرق حتى 1222 °C، وأضف 100,000 g من الفريت (1,234,567.5 g في المجموع)، وأبقِ الصبغة عند 1.5% أو أقل، وافتح الفرن بعد الساعة 20.'
@@ -402,9 +399,7 @@ describe('message checks', () => {
     });
 
     it('asks nothing of a language whose "one" is only 1, or of an English with its own =0 or a # in its "one"', () => {
-      expect(compareMessage('ta', 'k', passkey, '{count, plural, one {இந்த பாஸ்கீ} other {இந்த # பாஸ்கீகள்}}')).to.eql(
-        []
-      );
+      expect(compareMessage('ta', 'k', passkey, '{count, plural, one {இந்த பாஸ்கீ} other {இந்த # பாஸ்கீகள்}}')).to.eql([]);
       // Telugu, Malayalam, Odia and Nepali: `one` is 1 alone.
       for (const [language, translated] of [
         ['te', '{count, plural, one {ఈ కీ} other {ఈ # కీలు}}'],

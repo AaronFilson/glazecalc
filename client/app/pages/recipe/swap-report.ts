@@ -120,8 +120,7 @@ const list = (names: string[]): string => listOf(names);
           <ul class="swap-uses">
             @for (help of report.couldHelp; track help.name) {
               <li>
-                <bdi>{{ help.name }}</bdi
-                >&ngsp;
+                <bdi>{{ help.name }}</bdi>&ngsp;
                 <button type="button" class="btn btn-link btn-sm swap-action" (click)="add(help.name)">
                   {{ t('recipe.swapReport.add') }}
                 </button>

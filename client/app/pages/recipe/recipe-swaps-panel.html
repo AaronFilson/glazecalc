@@ -77,8 +77,7 @@
                       (change)="swaps().chooseBringIn(short.oxide, choice.name)"
                     />
                     <label class="form-check-label" [for]="'bring-' + short.oxide + '-' + $index">
-                      <bdi>{{ choice.name }}</bdi
-                      >&ngsp;
+                      <bdi>{{ choice.name }}</bdi>&ngsp;
                       <span class="muted">{{
                         t('recipe.page.choicePercent', {
                           percent: (choice.percent | gcFixed: 0),
@@ -230,8 +229,7 @@
                   (change)="swaps().chooseLeadBase(choice.name)"
                 />
                 <label class="form-check-label" [for]="'lead-base-' + $index">
-                  <bdi>{{ choice.name }}</bdi
-                  >&ngsp;
+                  <bdi>{{ choice.name }}</bdi>&ngsp;
                   <span class="muted">{{ t('recipe.page.fritBoron', { boron: (choice.boron | gcFixed: 0) }) }}</span>
                 </label>
               </div>

@@ -806,9 +806,7 @@ describe('Sri Lanka and Nepal', () => {
     expect(rows()[0]![2]).toContain('For the police, call 100; for a fire, 101.');
     expect(rows()[0]![2]).toContain('last updated in 2012');
     expect(element.textContent).toContain('We could not confirm a public poison line here.');
-    expect(element.querySelector('a[href="https://mohp.gov.np/"]')?.textContent).toBe(
-      'स्वास्थ्य तथा खाद्य स्वच्छता मन्त्रालय'
-    );
+    expect(element.querySelector('a[href="https://mohp.gov.np/"]')?.textContent).toBe('स्वास्थ्य तथा खाद्य स्वच्छता मन्त्रालय');
   });
 
   it('say no silica limit or food rules are confirmed and no shop was found, and link the bodies for safety at work', async () => {
