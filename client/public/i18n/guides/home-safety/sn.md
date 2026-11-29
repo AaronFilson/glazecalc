@@ -1,12 +1,12 @@
 ---
-title: 'Nhungamiro: Usaisa chepfu mumhuri yako'
+title: Usaisa chepfu mumhuri yako
 lead: 'Zvokuita kana mwana kana mhuka yemumba ichimeza chinhu chekugadzira glaze, uye kuti zvinhu, guruva nekiln zvichengetwe sei kure nazvo kuti zvisaitike.'
 ---
 
 ## Kana chimwe chinhu chamezwa {#if-something-is-swallowed}
 
 > [!NOTE]
-> Kana mwana kana mhuka yemumba ichifungidzirwa kuti yakameza, yakafemerwa kana yakadurura chinhu chekugadzira glaze, fonai nhamba yenharaunda yenyu ipapo ipapo, kunyange vachiita zvakanaka. Musamirira kusvika zviratidzo zvaonekwa. Kana munhu asina kupindura, asingafemi zvakanaka, achirwira kufema kana aine kukomboka, fonai nhamba yekukurumidza kutanga.
+> Kana mwana kana mhuka yemumba ichifungidzirwa kuti yakameza, yakafemerwa kana yakadurura chinhu chekugadzira glaze, fonai chikwata chechepfu chenharaunda yenyu ipapo ipapo, kunyange vachiita zvakanaka. Musamirira kusvika zviratidzo zvaonekwa. Kana munhu asina kupindura, asingafemi zvakanaka, achirwira kufema kana aine kukomboka, fonai nhamba yekukurumidza kutanga.
 
 Nhungamiro iyi haisi zano rezvokurapa: chikwata chechepfu, chiremba kana chiremba wemhuka ndivo vanoona zvekuita. Peji iri rinokubatsira kuti uvawane nekukurumidza, uye zvirinani, kuti usazodikanwa nazvo.
 
@@ -75,7 +75,7 @@ Aya mitemo yakajairwa yekudzivirira chepfu yakaiswa kune glaze. Hapana standard 
 - Chengetai safety data sheet yechinhu chimwe nechimwe pamwe chete nacho, pamapepa kana pafoni yenyu.
 - Musachengeta chinhu chechistudio mukicheni: hapana mabhegi, mabhakiti, midziyo kana test tile.
 
-Kuti udzidze zvakadzama nezvekutenga nekuchengeta zvinhu, ona [Nhungamiro: Nzira yokugadzira glaze](/guides/making-a-glaze).
+Kuti udzidze zvakadzama nezvekutenga nekuchengeta zvinhu, ona [Nzira yokugadzira glaze](/guides/making-a-glaze).
 
 ### Glaze yakasara nemvura yekushambidza
 
@@ -106,7 +106,7 @@ Dhipatimendi rehutano rePennsylvania rinotsanangura dambudziko zvakajeka: "Guruv
 
 Tinokurudzira kuchenjera kwakawanda kana munhu ari mumba akabata pamuviri kana achiyamwisa. Vadzivisei kubva mustudio panguva yaunenge uchibata zvinhu zvakaoma, uye kana makashandisa lead, bvunzai chiremba wavo kana nyanzvi yekuberekesa kana ongororo yeropa lead inobatsira here kumhuri yose.
 
-Kuti udzore guruva panguva yebasa (masks ekuzvidzivirira guruva, nzira dzemvura nemhepo), ona [Nhungamiro: Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing).
+Kuti udzore guruva panguva yebasa (masks ekuzvidzivirira guruva, nzira dzemvura nemhepo), ona [Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing).
 
 ## Lead nevana {#lead-and-children}
 
@@ -169,11 +169,11 @@ Rio Grande inokurudzira **dedicated circuit** (imwe circuit isingasimbisi chimwe
 
 ### Vapo panguva yekupisa kunopera
 
-**kiln sitter** ndiyo switch yemakanika pamakiln emanuaru akawanda: kakoni kadiki kanokotama pakupera kwekupisa kuti kabvise switch. Bhuku rayo rinoti haisi yakagadzirirwa kushanda sechishandiso chisingakanganisi chekudzima. Rio Grande inoti musashiya kiln iri kupisa isina munhu kana kamwe, "kunyanya pedyo nenguva yekudzima inotarisirwa". Saka garai pedyo muongorore kiln panguva yekupisa, kunyanya pedyo nekupera; pisai chete kana mukuru achava kumba uye akamuka panguva yose yekupisa, tarisai kuti yadzima, uye muchengetewo chidzimisa moto cheABC mukamuri rekiln. Kuti udzidze kuti kiln sitters, controllers nemaschedule zvinoshanda sei, ona [Nhungamiro: Kupisa kiln yakareruka](/guides/firing).
+**kiln sitter** ndiyo switch yemakanika pamakiln emanuaru akawanda: kakoni kadiki kanokotama pakupera kwekupisa kuti kabvise switch. Bhuku rayo rinoti haisi yakagadzirirwa kushanda sechishandiso chisingakanganisi chekudzima. Rio Grande inoti musashiya kiln iri kupisa isina munhu kana kamwe, "kunyanya pedyo nenguva yekudzima inotarisirwa". Saka garai pedyo muongorore kiln panguva yekupisa, kunyanya pedyo nekupera; pisai chete kana mukuru achava kumba uye akamuka panguva yose yekupisa, tarisai kuti yadzima, uye muchengetewo chidzimisa moto cheABC mukamuri rekiln. Kuti udzidze kuti kiln sitters, controllers nemaschedule zvinoshanda sei, ona [Kupisa kiln yakareruka](/guides/firing).
 
 ### Mhute necarbon monoxide
 
-Kupisa kunobudisa mhute, saka kuburitsa mhepo kiln kunze; [Nhungamiro: Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) inotsanangura nzira. Kiln iri mugaraji rakabatana nemba rinoda kuburitsa mhepo kuti mhute dzisasvike mumba kuburikidza nemusuo wakabatana. Chengetai shiri mukamuri rakaita kure panguva yese kiln iri kupisa.
+Kupisa kunobudisa mhute, saka kuburitsa mhepo kiln kunze; [Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) inotsanangura nzira. Kiln iri mugaraji rakabatana nemba rinoda kuburitsa mhepo kuti mhute dzisasvike mumba kuburikidza nemusuo wakabatana. Chengetai shiri mukamuri rakaita kure panguva yese kiln iri kupisa.
 
 **Carbon monoxide** (CO) igasi rine chepfu rausingakwanisi kuona kana kunhuwa. Pepa rekuchengetedza kiln reyunivhesiti rimwe rinoda CO alarm nekiln dzegasi. Maonero anosiyana pamusoro pekiln dzemagetsi, asi kupisa zvinhu zvine organic matter (mudongo, kana zvinhu zvakadai sepepa kana wax) kunogona kugadzira CO. Tinofunga kuti CO alarm mukamuri rekiln nemakamuri akavakidzana neri nhanho inobatsira uye isina mari yakawanda kune kiln yese.
 
@@ -220,7 +220,7 @@ Maedzo emumba anopikisana. FDA inoti zvinhu zvekuswabha zvemumba zvinogona kurat
 - Chenjererai midziyo mimwe yedongo zvakare. FDA inokurudzira kuchenjera nemidziyo yakagadzirwa nemaoko kana inoita kunge isina kugadzirwa zvakanaka, midziyo yekare, midziyo yakakuvara kana yakashaiwa, zvakawanikwa kumusika wezvinhu zvekare, uye zvishongedzo zvorenji rakajeka, tsvuku kana yero.
 - Kana mwana akashandisa midziyo yedongo yamunoshaya kuvimba nayo, FDA inoti mutaure nechiremba nezve ongororo yeropa lead.
 
-Kuti udzidze zvakawanda nezvekuti glaze dzinonyungudika sei, nei dzimwe dzichibuda zvisimbi nezvinoreva muganhu, ona [Nhungamiro: Zvakakosha pamusoro pe glaze](/guides/glazing-basics).
+Kuti udzidze zvakawanda nezvekuti glaze dzinonyungudika sei, nei dzimwe dzichibuda zvisimbi nezvinoreva muganhu, ona [Zvakakosha pamusoro pe glaze](/guides/glazing-basics).
 
 ## Zvakashandiswa {#sources}
 

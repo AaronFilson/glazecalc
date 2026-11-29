@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Zvimwe zvepeji iri hazvisati zvashandurwa, saka zvinoratidzwa muChirungu.",
+  "index": {
+    "crumb": "Glaze dzakakurumbira",
+    "title": "Glaze dzakakurumbira",
+    "lead": "Maglaze anozivikanwa pasi rose, imwe neimwe kubva kuzvinhu zvayo zvechinyakare zvemunharaunda, ine unity formula yayo uye vhezheni kubva kuzvinhu zvinotengeswa munharaunda yako.",
+    "listHeading": "Maglaze",
+    "more": "Mamwe maglaze ari kuuya: imwe neimwe inowedzerwa kana recipe yayo nezvinhu zvayo zvakavakirwa pamanyoro angangoita matatu akaverengwa."
+  },
+  "glaze": {
+    "lead": "Glaze yakakurumbira ({native}): recipe yayo yechinyakare kana kuongorora kwayo, kupisa kwayo, uye vhezheni kubva kuzvinhu zvinotengeswa munharaunda yako.",
+    "aboutHeading": "Nezve {name}",
+    "nativeName": "Zita remunharaunda",
+    "origin": "Kupi",
+    "period": "Rini",
+    "firing": "Kupisa",
+    "cone": "cone {cone}",
+    "historyOnly": "Nhoroondo chete: glaze iyi yakagadzirwa nelead. Kuongorora kwayo kunoratidzwa senhoroondo, kwete serecipe yekusanganisa. Vhezheni iri pasi iglaze yakasiyana, isina lead.",
+    "recipeHeading": "Recipe yechinyakare",
+    "material": "Chinhu",
+    "amount": "Kuwanda",
+    "unityHeading": "Unity formula",
+    "analysisHeading": "Kuongorora kwenhoroondo",
+    "oxide": "Oxide",
+    "percent": "Huremu %",
+    "useHeading": "Edza",
+    "open": "Vhura recipe iyi",
+    "openLeadFree": "Vhura vhezheni isina lead",
+    "leadFreeTitle": "Mhando ye {name}, isina lead",
+    "allLink": "Maglaze ese akakurumbira",
+    "safetyHeading": "Kuchengeteka",
+    "safeMixing": "Kusanganisa zvakachengeteka nemhepo",
+    "firingGuide": "Kupisa kiln yakareruka",
+    "makingGuide": "Nzira yokugadzira glaze",
+    "sourcesHeading": "Manyoro",
+    "link": "Vhura",
+    "opened": "yakaverengwa {date}"
+  },
+  "local": {
+    "heading": "Nezvinhu zvemunharaunda yako",
+    "leadFreeHeading": "Vhezheni isina lead",
+    "intro": "Unity formula yerecipe yechinyakare, yakagadzirwa kubva kuzvinhu zvakajairwa zvinotengeswa kwaunotengera. Sarudza kwaunotengera kuti uione.",
+    "region": "Kwaunotengera zvinhu",
+    "proposal": "Zvinhu zvekudzikisira zvayo pachayo",
+    "pick": "Sarudza…",
+    "untested": "Yakaverengwa, haisati yaedzwa nekupiswa.",
+    "testFirst": "Pisai matest tile musati maishandisa pane chero mbiya, uye edzai nzvimbo yechikafu pakuleach.",
+    "untestedNote": "Yakaverengwa, haisati yaedzwa nekupiswa: pisai matest tile musati maishandisa.",
+    "close": "Inosvika pedyo neformula yechinangwa.",
+    "fair": "Inosvika zviri pakati nepakati neformula yechinangwa.",
+    "poor": "Zvinhu izvi hazvigoni kusvika pedyo neformula yechinangwa.",
+    "none": "Zvinhu zvinotengeswa ikoko hazvigoni kuigadzira.",
+    "choose": "Sarudza kwaunotengera zvinhu kuti uione yakagadzirwa kubva kuzvinotengeswa ikoko."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "neutral",
+    "wood": "kupisa nehuni",
+    "salt": "kupisa nemunyu",
+    "soda": "kupisa nesoda"
+  }
+}

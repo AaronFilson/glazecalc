@@ -169,10 +169,11 @@ These are the app's own names; each is **Native check**:
 | Don't poison your family                  | Usaisa chepfu mumhuri yako                   |
 | Learn with John Britt's free glaze course | Dzidza nekosi yemahara ye glaze yaJohn Britt |
 
-**The five guides and the kiln manual are two different words.** The guides' title word is **nhungamiro** (guide,
-guidance): every guide link, page title and list says "Nhungamiro: …", for example "Nhungamiro: Zvakakosha pamusoro pe
-glaze". A kiln's own printed **manual** is **bhuku rekushandisa** (the user's book), which the guides only quote and
-never use for themselves. Never write "bhuku" for a guide. **Native check.**
+**The five guides and the kiln manual are two different words.** The guides' word is **nhungamiro** (guide,
+guidance), used across links, page titles and lists without adding a `"Nhungamiro: "` prefix (each guide's title
+matches its `.md` front matter and `guides/sn.json` directly, for example "Zvakakosha pamusoro pe glaze"). A kiln's own
+printed **manual** is **bhuku rekushandisa** (the user's book), which the guides only quote and never use for
+themselves. Never write "bhuku" for a guide. **Native check.**
 
 ### EU law
 
@@ -473,9 +474,11 @@ and digits.
 | infrared (IR), IR-rated welding glasses, shade 3       | infrared (IR); IR-rated welding glasses; shade 3   | No source; shade kept.                                   |
 | combustible, clearance, dedicated circuit              | combustible; clearance; dedicated circuit          | No source. Native check.                                 |
 
-**Who to call.** As the region data prints for Zimbabwe: **999** for all emergencies, and no poison line. The page gives
-no poison number. Where the English says to call a poison service, the Shona says to call 999. The mobile numbers 112
-and 114 appear only in a note in `lib/regions/safety.js`, not as lines, so they are not used here. **Native check.**
+**Who to call.** The translation names only what the English and the region data print. For the record,
+`lib/regions/safety.js` prints **999** for all emergencies in Zimbabwe and no poison line (the mobile numbers 112 and
+114 appear only in a note, not as lines, so they are not used here). Where the English says to call a poison service,
+keep the English's figure-free wording (such as _mutsara wechepfu_ / _chikwata chechepfu_), never a hardcoded `999`.
+**Native check.**
 
 ### 2.8 The app's own words
 
@@ -542,7 +545,8 @@ and 114 appear only in a note in `lib/regions/safety.js`, not as lines, so they 
   positions.
 - **Mesh numbers:** 50, 60, 80, 100, 120, 200, 325 mesh, -325 mesh, "200#".
 - **Units:** °C, °F, K, °Bé, °C/h, °F/h, g, kg, mg, µg, ml/mL, L, lb, oz, fl oz, %, mm, cm, m³, mg/m³, µg/m³,
-  µg/dL, µg/mL, µm. Inches and feet take the Shona word only where the English gives the figure in brackets (see 1.5).
+  µg/dL, µg/mL, µm. Inches and feet keep English `inch` and `foot`, with the metric figure in brackets as the English
+  gives it (see 1.5).
 - **Codes and standards:** N95, P100, FFP2, FFP3, P2, P3, EN 149, EN 140, AS/NZS 1716, HEPA, Class M, ASTM C738,
   ASTM D-4236, EN 1388, ISO 6486, AS 4371, the numbers of Directives 84/500 and (EU) 2017/2398 (kept as the English gives
   them), CPG Sec. 545.450, 29 CFR 1910.1053, H-codes (H302, H360FD), GHS08, CAS numbers, IARC group numbers.
@@ -570,6 +574,7 @@ never "nyika" (country). **Native check.**
 
 ## Pitfalls for the guides
 
-- The five guides use the title word **nhungamiro** in every link, page title and list (section 1.5).
+- The five guides use **nhungamiro** as the word for guide/Guides (distinct from **bhuku rekushandisa** for a kiln's
+  manual) without adding a `"Nhungamiro: "` prefix to guide titles (section 1).
 - Quotations from a source keep their figures exactly as the English writes them (for example "40° F").
 - The teaching guide's "cookie" is kiln furniture, not food.

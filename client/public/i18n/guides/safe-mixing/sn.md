@@ -63,7 +63,7 @@ Kudzivirirwa kwakawanda kunobva pamaitiro, kwete pamidziyo. Mirayiridzo yeHSE (H
 2. Sanganisai kubva mupoda pasi pehood ine mhepo, kana kunze mumhepo isingafambi kure nevamwe vanhu; pfekai mask yekuzvidzivirira guruva pane zvese zviri zviviri.
 3. Mukati pasina hood: mask yekuzvidzivirira guruva, kudira zvinyoro, zvifukidzo zvakavharwa, uye kuchenesa kunyorova ipapo ipapo.
 
-Ino ndiyo kurongeka kwatinokurudzira, yakavakwa pamutemo weHSE wekutanga kurega poda. Kuti uyere nekusanganisa sitepe nesitepe, ona [Nhungamiro: Nzira yokugadzira glaze](/guides/making-a-glaze).
+Ino ndiyo kurongeka kwatinokurudzira, yakavakwa pamutemo weHSE wekutanga kurega poda. Kuti uyere nekusanganisa sitepe nesitepe, ona [Nzira yokugadzira glaze](/guides/making-a-glaze).
 
 ## Mask dzekuzvidzivirira guruva {#respirators}
 
@@ -125,7 +125,7 @@ Guruva rinodzika pamatanda, pamabhenji nenguo rinodzokera mumhepo nguva yega yeg
 - **Usadye, usanwe kana kusvuta fodya mustudio.** Sezvinoti Digitalfire, "munhu haafanire kukanganisa barium carbonate nemucheka wetafura paanenge achigadzira kofi". Nyorai zita pamudziyo wega wega.
 - **Sukai maoko** usati wadya, wanwa, wasvuta fodya kana washandisa chimbuzi, uye chenesai pasi pezvipfupi zvako. Shandisai mvura inodziya nesipo inopfava, kwete chinhu chinokwesha chinopisa.
 
-Kuti guruva nezvinhu zvisasvike kure nevana nemhuka, ona [Nhungamiro: Usaisa chepfu mumhuri yako](/guides/home-safety).
+Kuti guruva nezvinhu zvisasvike kure nevana nemhuka, ona [Usaisa chepfu mumhuri yako](/guides/home-safety).
 
 ## Kubuda kwemhepo nekupfa {#extraction-and-spraying}
 
@@ -177,9 +177,9 @@ Zvinhu zveglaze zvinowedzera zvimwe. Mamwe metal oxides anoumba mhute, "kunyanya
 - **Pasi.** Shandisai pasi risingapise seconcrete kana tile dzedongo, usambo ishandisa huni, carpet kana vinyl. Chengetai mapuranga, mapepa nesolvents kure nekiln.
 - **Magetsi.** CIRMA inokurudzira dedicated circuit, kusashandisa extension cords kana surge protectors, kubvisa plug pakati pekupisa, uye fire extinguisher mukati me25 ft (7.6 m).
 - **Kupisa kwemukamuri.** Skutt inoti chengetai kupisa kwemukamuri kuri pasi pe{{38 °C; 100 °F}}, kana kuti controller inogona kudzima kiln. Sezvo vent isingabvisi kupisa, kamuri diki rinogona kudawo fan zvakare. Chengetai sprinkler heads nemasensa ekupisa kuti arege kugara pamusoro pekiln.
-- **Alamu yecarbon monoxide.** Hatina kuwana mutemo unoda imwe yekiln yemagetsi, asi kupisa zvinhu zvorganic kunoita CO, saka alamu mukamuri rekiln nemamuri akabatana nawo ndiro danho rinonzwisisika uye rine mutengo diki (ona [Nhungamiro: Usaisa chepfu mumhuri yako](/guides/home-safety)).
+- **Alamu yecarbon monoxide.** Hatina kuwana mutemo unoda imwe yekiln yemagetsi, asi kupisa zvinhu zvorganic kunoita CO, saka alamu mukamuri rekiln nemamuri akabatana nawo ndiro danho rinonzwisisika uye rine mutengo diki (ona [Usaisa chepfu mumhuri yako](/guides/home-safety)).
 
-Raku inoburitsa utsi hukuru neCO; Utah inokurudzira kuiita kunze, kure nezvinopinza mhepo nemahwindo. Kana zvichitaura kupisa chaiko, ona [Nhungamiro: Kupisa kiln yakareruka](/guides/firing).
+Raku inoburitsa utsi hukuru neCO; Utah inokurudzira kuiita kunze, kure nezvinopinza mhepo nemahwindo. Kana zvichitaura kupisa chaiko, ona [Kupisa kiln yakareruka](/guides/firing).
 
 ## Zvinhu zvinoda kuchenjerwa zvakanyanya {#materials}
 

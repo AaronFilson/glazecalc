@@ -97,7 +97,7 @@ Ang departamento sa kahimsog sa Pennsylvania nagpahayag sa problema nga tin-aw: 
 ### Mga lagda sa balay nga among gisugyot
 
 - Walay luwad o glaze nga trabaho sa lamesa sa kusina o sa lamesa sa kan-anan, bisan alang sa dali nga trabaho.
-- Hinloi ang studio nga basa{{en: wet cleaning}}. Ang panid sa kaluwasan sa seramika sa unibersidad nagsulti nga likayi ang uga nga pagwalis{{en: dry sweeping}}, i-vacuum lamang gamit ang HEPA filter, ug basa-mopa adlaw-adlaw. Basa-punasi usab ang mga nawong human sa matag sesyon.
+- Hinloi ang studio nga basa{{en: wet cleaning}}. Ang panid sa kaluwasan sa seramika sa unibersidad nagsulti nga likayi ang uga nga pagsilhig{{en: dry sweeping}}, i-vacuum lamang gamit ang HEPA filter, ug basa-mopa adlaw-adlaw. Basa-punasi usab ang mga nawong human sa matag sesyon.
 - Tratuhon ang tanang abog sa glaze sama sa abog sa lead, bisan walay lead ang mga glaze nga gamit. Ang abog nga adunay barium, chrome, cobalt o manganese mobalhin usab ngadto sa balay sa samang paagi.
 - Kuskusa ang mga kamot ug kuko sa dili pa kupoton ang bata, magluto ug pagkaon, o hapuson ang mananap sa balay.
 - Ilayo ang mga bata sa pagdula sa studio, ug ayaw tugoti nga mahimong dalan padulong sa tugkaran o tanaman.

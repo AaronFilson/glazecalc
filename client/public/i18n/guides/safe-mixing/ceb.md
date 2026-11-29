@@ -116,7 +116,7 @@ Ang abog nga motuga sa salog, lamesa ug bisti mobalik sa hangin kada higayon nga
 ### Limpyo nga basa
 
 - **Mop ug punas uban ang tubig.** Gisugyot sa University of Utah nga basa nga mop-an ang salog ug mga work surface kada adlaw, ug gihangyo sa HSE ang mga pinabuhatan nga hugasan sa katapusan sa matag adlaw. Sa balay, among gisugyot nga punasan ug mopan human sa matag sesyon sa pagsagol.
-- **Ayaw gyud pagwalis nga uga, pagsipilyo nga uga o paggamit ug compressed air.** Gidili kini sa OSHA diin nagdugang kini sa pagkaladlad, ug giingon sa HSE nga ayaw gyud pagsipilyo o pagpuhot sa abog gikan sa panit o bisti.
+- **Ayaw gyud pagsilhig nga uga, pagsipilyo nga uga o paggamit ug compressed air.** Gidili kini sa OSHA diin nagdugang kini sa pagkaladlad, ug giingon sa HSE nga ayaw gyud pagsipilyo o pagpuhot sa abog gikan sa panit o bisti.
 - **Mag-vacuum lang uban ang makina nga gihimo para sa pino nga peligrosong abog:** **HEPA** sa US (filter nga makapanghawid sa labing menos 99.97% sa mga partikulo nga 0.3 µm ang gilapdon), o labing menos **dust Class M** sa UK ug EU. Bisan asa, pangitaa ang katumbas nga rating. Ang ordinaryong shop ug household vacuum wala ma-rate sa ingon niini, ug dili among gamiton, tungod kay ang pino nga abog mahimong molabay ug mogawas sa exhaust. Sul-oba ang imong respirator sa pagbukas sa usa.
 
 ### Bisti, pagkaon ug kamot

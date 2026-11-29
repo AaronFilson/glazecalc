@@ -1,5 +1,5 @@
 ---
-title: 'Nhungamiro: Nzira yokugadzira glaze'
+title: Nzira yokugadzira glaze
 lead: 'Nzira yokutenga, kuchengeta, kuyera nekusanganisa glaze, kugadzirisa kukora kwayo, kuiedza pedongo rako, uye kunyora zvakakwana kuti uigadzirezve.'
 ---
 

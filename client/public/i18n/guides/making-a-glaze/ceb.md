@@ -20,7 +20,7 @@ Ang paghimo ug glaze nagpasabot sa pagtimbang sa pulbos nga **raw materials** (g
 - **Respirator, guwantes nga goma, espongha ug mop.**
 
 > [!WARNING]
-> **Ang uga nga pulbos sa glaze usa ka peligro sa abog.** Ang crystalline silica mahimong moabot ug 10 hangtod 60% sa uga nga glaze, ug ang Health and Safety Executive (HSE) sa UK nagpasidaan nga ang abog niini dili makita sa normal nga kahayag. Pagsandok nga hinay gikan sa ubos nga kataas, ipabilin ang mga tabon, basaa dayon ang pulbos kung mahimo, ug hinloi nga basa; ayaw gyud gamita ang walis. Isul-ob ang haom nga respirator samtang uga pa ang mga pulbos (N95 o P100 sa US, FFP2 o FFP3 sa UK ug EU, P2 o P3 sa Australia ug New Zealand). Ang [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) naghisgot sa abog, respirator ug paglimpyo sa tibuok.
+> **Ang uga nga pulbos sa glaze usa ka peligro sa abog.** Ang crystalline silica mahimong moabot ug 10 hangtod 60% sa uga nga glaze, ug ang Health and Safety Executive (HSE) sa UK nagpasidaan nga ang abog niini dili makita sa normal nga kahayag. Pagsandok nga hinay gikan sa ubos nga kataas, ipabilin ang mga tabon, basaa dayon ang pulbos kung mahimo, ug hinloi nga basa; ayaw gyud gamita ang silhig. Isul-ob ang haom nga respirator samtang uga pa ang mga pulbos (N95 o P100 sa US, FFP2 o FFP3 sa UK ug EU, P2 o P3 sa Australia ug New Zealand). Ang [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) naghisgot sa abog, respirator ug paglimpyo sa tibuok.
 
 ## Pagpalit sa materyales {#buying-materials}
 

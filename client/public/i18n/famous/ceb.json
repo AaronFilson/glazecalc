@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Ang ubang bahin niini nga panid wala pa hubara, mao nga gipakita kini sa English.",
+  "index": {
+    "crumb": "Bantog nga mga glaze",
+    "title": "Bantog nga mga glaze",
+    "lead": "Mga glaze nga nailhan sa tibuok kalibutan, ang matag usa gikan sa tradisyonal nga lokal nga materyales niini, uban ang unity formula niini ug usa ka bersyon gikan sa mga materyales nga gibaligya diin ka nahimutang.",
+    "listHeading": "Ang mga glaze",
+    "more": "Dugang nga mga glaze ang umaabot: ang matag usa idugang kung ang resipe ug mga materyales niini nagsalig sa labing menos tulo ka tinubdan nga nabasa."
+  },
+  "glaze": {
+    "lead": "Usa ka bantog nga glaze ({native}): ang tradisyonal nga resipe o analysis niini, ang pagpaputok niini, ug usa ka bersyon gikan sa mga materyales nga gibaligya diin ka nahimutang.",
+    "aboutHeading": "Bahin sa {name}",
+    "nativeName": "Lokal nga ngalan",
+    "origin": "Diin",
+    "period": "Kanus-a",
+    "firing": "Pagpaputok",
+    "cone": "cone {cone}",
+    "historyOnly": "Kasaysayan lamang: kini nga glaze gihimo gamit ang lead. Ang analysis niini gipakita isip kasaysayan, dili isip resipe nga sagolon. Ang bersyon sa ubos lahi nga glaze, nga walay lead.",
+    "recipeHeading": "Ang tradisyonal nga resipe",
+    "material": "Materyales",
+    "amount": "Gidaghanon",
+    "unityHeading": "Unity formula",
+    "analysisHeading": "Historikal nga analysis",
+    "oxide": "Oksido",
+    "percent": "Weight %",
+    "useHeading": "Sulayi kini",
+    "open": "Ablihi kini nga resipe",
+    "openLeadFree": "Ablihi ang bersyon nga walay lead",
+    "leadFreeTitle": "Estilo nga {name}, walay lead",
+    "allLink": "Tanang bantog nga mga glaze",
+    "safetyHeading": "Kaluwasan",
+    "safeMixing": "Luwas nga pagsagol ug bentilasyon",
+    "firingGuide": "Pagpaputok sa yano nga kiln",
+    "makingGuide": "Unsaon paghimo ug glaze",
+    "sourcesHeading": "Mga tinubdan",
+    "link": "Ablihi",
+    "opened": "nabasa {date}"
+  },
+  "local": {
+    "heading": "Uban sa imong lokal nga materyales",
+    "leadFreeHeading": "Bersyon nga walay lead",
+    "intro": "Ang unity formula sa tradisyonal nga resipe, gihimo gikan sa standard nga mga materyales nga gibaligya diin ka mopalit. Pilia diin ka mopalit aron makita kini.",
+    "region": "Diin ka mopalit ug materyales",
+    "proposal": "Kaugalingong mga materyales sa sugyot",
+    "pick": "Pilia…",
+    "untested": "Nakalkula, wala pa ma-test fire.",
+    "testFirst": "Pagpaputok ug mga test tile sa dili pa kini gamiton sa bisan unsang palayok, ug i-test ang nawong sa pagkaon alang sa leaching.",
+    "untestedNote": "Nakalkula, wala pa ma-test fire: pagpaputok ug mga test tile sa dili pa gamiton.",
+    "close": "Duol kaayo kini sa target formula.",
+    "fair": "Medyo duol kini sa target formula.",
+    "poor": "Kini nga mga materyales dili makaduol sa target formula.",
+    "none": "Ang mga materyales nga gibaligya didto dili makahimo niini.",
+    "choose": "Pilia diin ka mopalit ug materyales aron makita kini nga gihimo gikan sa mga gibaligya didto."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "neutral",
+    "wood": "pagpaputok sa kahoy",
+    "salt": "pagpaputok sa asin",
+    "soda": "pagpaputok sa soda"
+  }
+}

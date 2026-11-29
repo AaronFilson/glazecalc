@@ -51,7 +51,7 @@ Label: Nzira bisque inoshandura glazing
 
 Potclays, mutengesi wekuUK, anotsanangura kupisa kwebisque kusvika {{1000 °C; 1832 °F}}, zvinenge cone 06. Kana tichiverenga masosi aya pamwe chete, tinokurudzira cone 06–04 kuti bisque yekutanga: {{1828–1945 °F; 998–1063 °C}} pamwero wepakati waOrton.
 
-**Glaze firing** (vapfuri veBritain vanogona kutaura **glost** firing) inonyungudutsa glaze uye, kune stoneware, inovharisa dongo zvakare. **Once-firing** inoglazera mbiya isati yapiswa uye inoipisa kamwe chete. Digitalfire inotaura nyaya yekugadzira apo mbiya yakaglazerwa isati yapiswa yakaita crawling pamaziso ayo kusvikira bisque firing yaigadzirisa, saka tangai nekupisa kwaviri. [Nhungamiro: Kupisa kiln yakareruka](/guides/firing) inopa zvirongwa zvekupisa zvose zviri zviviri.
+**Glaze firing** (vapfuri veBritain vanogona kutaura **glost** firing) inonyungudutsa glaze uye, kune stoneware, inovharisa dongo zvakare. **Once-firing** inoglazera mbiya isati yapiswa uye inoipisa kamwe chete. Digitalfire inotaura nyaya yekugadzira apo mbiya yakaglazerwa isati yapiswa yakaita crawling pamaziso ayo kusvikira bisque firing yaigadzirisa, saka tangai nekupisa kwaviri. [Kupisa kiln yakareruka](/guides/firing) inopa zvirongwa zvekupisa zvose zviri zviviri.
 
 ## Cone nemaheatwork {#cones}
 
@@ -75,7 +75,7 @@ Label: Mwero wekupisa
 
 Tembiricha dzakabudiswa dzinosiyana. Glazy inopa kupisa kwepamusoro, cone 9–11, zvinenge {{2336–2390 °F; 1280–1310 °C}}, izvo zvinoenderana nekholamu yekukurumidza yaOrton, uye Digitalfire inopa cone 6 zvinenge {{2200 °F; 1204 °C}}. Zano redu: shandisai manhamba epakati paOrton, sezvinoitwa neguide iyi, rongai nema cone, uye regai witness cone iigadzirise.
 
-Kunze kwaNorth America, vatengesi vanowanzopa °C pane cone. Hermann Seger akagadzira cone yazvino, yakatanga kushandiswa muBerlin muna 1886, uye UK ine Staffordshire cones dzayo; nhamba dzadzo hadzifanirwe kufungidzirwa kuti dzinoenderana neOrton, uye hatina kuwana tafura yekuzvishandura. [Nhungamiro: Kupisa kiln yakareruka](/guides/firing) inotsanangura cone zvakadzama.
+Kunze kwaNorth America, vatengesi vanowanzopa °C pane cone. Hermann Seger akagadzira cone yazvino, yakatanga kushandiswa muBerlin muna 1886, uye UK ine Staffordshire cones dzayo; nhamba dzadzo hadzifanirwe kufungidzirwa kuti dzinoenderana neOrton, uye hatina kuwana tafura yekuzvishandura. [Kupisa kiln yakareruka](/guides/firing) inotsanangura cone zvakadzama.
 
 ## Kubva pamareciipe kuenda ku unity formula {#unity-formula}
 
@@ -171,7 +171,7 @@ Label: Zvinhu zvinowanzoshandiswa
 | Bentonite                                         | Suspension             | Dongo rakasvoda zvikuru, kazhinji 1–2%, rinodzivirira kugara pasi. Inopfuura 3% inogona kutsemura glaze pakuomesa                                                   |
 
 > [!WARNING]
-> Zvinhu zvemaglaze mapowder akasvibiswa zvikuru. Guruva resilica rinokuvadza mapapu pasina zviratidzo pakutanga, uye zvimwe zvinhu, sebarium carbonate nelithium carbonate, zvinouraya kana zvakamedzwa. Shandisai mapowder nekuchengeta, chenesai nemvura, uye pfekai respirator yakakodzera kana muchishanda pasina mvura. [Nhungamiro: Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) ne [Nhungamiro: Usaisa chepfu mumhuri yako](/guides/home-safety) zvinotsanangura nzira.
+> Zvinhu zvemaglaze mapowder akasvibiswa zvikuru. Guruva resilica rinokuvadza mapapu pasina zviratidzo pakutanga, uye zvimwe zvinhu, sebarium carbonate nelithium carbonate, zvinouraya kana zvakamedzwa. Shandisai mapowder nekuchengeta, chenesai nemvura, uye pfekai respirator yakakodzera kana muchishanda pasina mvura. [Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) ne [Usaisa chepfu mumhuri yako](/guides/home-safety) zvinotsanangura nzira.
 
 ### Mazita enzvimbo
 
@@ -285,11 +285,11 @@ Powder yeglaze yakasanganiswa nemvura ndiyo **slurry**. Yayo **specific gravity*
 
 Zvinangwa zvinosiyana sekureva kwemasosi. Digitalfire inoisa maglaze ekudhipa pa 1.40–1.50 uye maglaze ekubrush ekutengesa pa 1.25–1.55, nepo Potclays ichipa 1.71–1.81 yekubrush uye 1.71 yekupfuta. Zano redu: dhipai pazvinenge 1.45 glaze yakagadzirwa gel zvishoma, tevererai label yeglaze yekubrush, uye nyorai zvinoshanda.
 
-**Flocculant** (Epsom salts, vinegar kana calcium chloride) inoita slurry igadzire gel zvishoma, ichiiita **thixotropic**: inoyerera kana yakavhiringidzwa uye inoomesa kana isingafambi, kuti "glaze yakaenzana isina kudonha". **Deflocculant** (sodium silicate kana Darvan) inoidzikisa. [Nhungamiro: Nzira yokugadzira glaze](/guides/making-a-glaze) inotsanangura kusanganisa nekugadzirisa.
+**Flocculant** (Epsom salts, vinegar kana calcium chloride) inoita slurry igadzire gel zvishoma, ichiiita **thixotropic**: inoyerera kana yakavhiringidzwa uye inoomesa kana isingafambi, kuti "glaze yakaenzana isina kudonha". **Deflocculant** (sodium silicate kana Darvan) inoidzikisa. [Nzira yokugadzira glaze](/guides/making-a-glaze) inotsanangura kusanganisa nekugadzirisa.
 
 ### Kuisa glaze pamusoro
 
-Chenesai guruva nemafuta pabisque kutanga nesiponji rakanyorova zvishoma, kwete nekuchenesa nemvura, nekuti rinonyorovesa. Musaubvuta guruva nemhepo yakamanikidzwa kana kuzora zvakaoma: izvo zvinoisa guruva resilica mumhepo ([Nhungamiro: Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing#cleaning)).
+Chenesai guruva nemafuta pabisque kutanga nesiponji rakanyorova zvishoma, kwete nekuchenesa nemvura, nekuti rinonyorovesa. Musaubvuta guruva nemhepo yakamanikidzwa kana kuzora zvakaoma: izvo zvinoisa guruva resilica mumhepo ([Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing#cleaning)).
 
 - **Dipping** "kazhinji inopa coat yakaenzana kukora" (Robin Hopper). Nguva yekudhipa inoisa kukora: Digitalfire inocherechedza kuti maglaze ekudhipa ekutengesa anogadzirwa pa 1.4 nekudhipa kwesekonzi 5 uye pa 1.5 nekudhipa kwesekonzi 1.
 - **Pouring**: zvakanaka kuti glaze yekudira ive "zvishoma yakaonda kupfuura paichishandiswa kudhipa"; kwamakadira zvinopindirana, coat inoita kaviri uye inogona kumhanya.
@@ -297,7 +297,7 @@ Chenesai guruva nemafuta pabisque kutanga nesiponji rakanyorova zvishoma, kwete 
 - **Spraying** inoshandisa glaze yakaonda zvakanyanya, inoiswa mu "ma coat akaonda akawanda, achiwedzera kukora pamwe chete".
 
 > [!WARNING]
-> Pfutai chete mu spray booth ine mhepo, muchipfeka respirator yakakodzera zvakanaka. Ona [Nhungamiro: Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing).
+> Pfutai chete mu spray booth ine mhepo, muchipfeka respirator yakakodzera zvakanaka. Ona [Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing).
 
 Coat yakakora zvikuru inogona kuita crawling, blister kana kumhanya. Mitemo yakajairika yevatengesi inobva pakukora kwekadhi redhibhiti kusvika kwedhaimu reUS, sekufungidzira kwedu zvinenge 1 mm yeglaze yakaoma; test tiles dzakakora dzakasiyana ndiyo nzira yakavimbika yekuongorora. **Wax resist** pasi pembiya inodzinga glaze, kuitira kuti mbiya irege kunamira pashelefu, uye **kiln wash**, coat rinodzivisa kupisa rinowanzova kaolin nesilica, rinodzivirira mashelefu kubva kumatonho.
 
@@ -310,7 +310,7 @@ Magasi ari mukiln, **atmosphere** yayo, anoshandura kuti maglaze anobuda sei. **
 > [!NOTE]
 > Tarisirai kuti recipe yakanyorwa kugasi reduction kiln ichabuda yakasiyana mu kiln yemagetsi: celadon kana copper red inotarisira reduction haichaonekwa seimwe mu oxidation. Tarisai atmosphere yakaitirwa recipe, uye nyorai yenyu, pamwe ne cone, mumanotsi erecipe muGlazecalc.
 
-Kiln yega yega, kusanganisa dzemagetsi, inobudisa mhute, saka ipai mhepo. [Nhungamiro: Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) inotsanangura nzira.
+Kiln yega yega, kusanganisa dzemagetsi, inobudisa mhute, saka ipai mhepo. [Kusanganisa zvakachengeteka nemhepo](/guides/safe-mixing) inotsanangura nzira.
 
 ## Glossary {#glossary}
 
