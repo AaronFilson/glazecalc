@@ -62,7 +62,7 @@ export const DEFAULTS: Settings = {
   region: 'us-west-2',
   domain: 'glazecalcapp.com',
   repository: 'AaronFilson/glazecalc',
-  instanceType: 't4g.micro',
+  instanceType: 't4g.small',
   launchTemplateVersion: '1',
   rootDeviceName: '/dev/xvda',
   stagingImages: false,

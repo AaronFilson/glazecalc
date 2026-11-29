@@ -194,7 +194,7 @@ export class ServerStack extends Stack {
         blockDeviceMappings: [
           {
             deviceName: settings.rootDeviceName,
-            ebs: { volumeSize: 20, volumeType: 'gp3', encrypted: true }
+            ebs: { volumeSize: 30, volumeType: 'gp3', encrypted: true }
           }
         ],
         userData: readFileSync(new URL('../../cloud-init.yaml', import.meta.url)).toString('base64'),
