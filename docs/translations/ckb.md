@@ -434,6 +434,27 @@ Iraq and Iran (`IQ`, `IR`) are not EU member states and their region data is not
 | password          | وشەی نهێنی               | Standard Sorani UI.         |
 | trusted device    | ئامێری متمانەپێکراو      | No source. Native check.    |
 
+### 2.10 Additional technical and UI terms (Round 15b)
+
+| English | Sorani Kurdish | Notes |
+| --- | --- | --- |
+| Stull chart | هێڵکاریی Stull / نەخشەی Stull | UI & guides. Native check. |
+| molar mass | بارستایی مۆلار | Chemistry. Native check. |
+| phosphorus, zirconium, antimony, fluorine | فۆسفۆر؛ زیرکۆنیۆم؛ ئەنتیمۆنی؛ فلۆرین | Elements. Native check. |
+| borosilicate, biaxial | بۆرۆسیلیکەیت؛ دووتەوەرە | Recipe/blends. Native check. |
+| pit (firing process) | چاڵ | Process label. Native check. |
+| workbench, guided steps (form layout) | مێزی کار؛ هەنگاوی ڕێنمایکراو | Recipe UI. Native check. |
+| mix ticket | پسوولەی تێکەڵکردن | Batch printout. Native check. |
+| dry-footing, wadding | وشک-بنکەکردن؛ گڵەپێچ | Firing/records. Native check. |
+| mirror test, bending face | تاقیکردنەوەی ئاوێنە؛ ڕووی چەماندنەوە | Firing guide. Native check. |
+| shrinkage, water absorption | چوونەوەیەک؛ هەڵمژینی ئاو | Teaching guide. Native check. |
+| alkaline earths | زەمینە ئەلکالینییەکان | Glazing basics. Native check. |
+| cristobalite inversion | گۆڕانی کریستۆباڵایت | Firing/basics. Native check. |
+| inhalable fraction, nuisance dust | بەشی هەڵمژراو؛ تۆزی بێزارکەر | Safety/records. Native check. |
+| sensory/respiratory sensitiser | هەستیارکەری پێست و کۆئەندامی هەناسە | Safety/records. Native check. |
+| stannosis, skeletal fluorosis | ستانۆزیس؛ فلۆرۆزیسی ئێسک | Health hazards. Native check. |
+| access token, connected app, pending change | کۆدی دەستگەیشتن (تۆکنی دەستگەیشتن)؛ ئەپی بەستراو؛ گۆڕانکاریی چاوەڕوان | Account/apps UI. Native check. |
+
 ## 3. Never translated
 
 From [terms.md](terms.md), unchanged:
