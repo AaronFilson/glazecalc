@@ -1,19 +1,19 @@
 # Round 15b Regions Research Dossier (`UA`, `IL`, `AM`, `IQ`, `IR`, `SY`)
 
-Researched and independently double-checked on **2026-11-29**. **No production files in `lib/regions/` or `safety/en.json` were modified** — adding new region prose changes English sources and awaits owner review before running `npm run i18n:sources`.
+Researched, directly HTTP-verified where accessible, and landed in `lib/regions/*` on **2026-11-29** (`owner decisions + i18n-sources`). All 6 regions are wired with `live: false` kept on their languages (`uk`, `he`, `hy`, `ku`, `ckb`; `fa` awaits Round 16).
 
-## Summary Matrix
+## Summary Matrix (Shipped in `lib/regions/*`)
 
-| Code | Name    | Languages             | Picker Group               | Currency | Default Firing | Library | Emergency                           | Poison Line                        | Silica Limit (8h TWA)                                         | Food Contact                              | Candidate Shops (needs direct site check) |
-| ---- | ------- | --------------------- | -------------------------- | -------- | -------------- | ------- | ----------------------------------- | ---------------------------------- | ------------------------------------------------------------- | ----------------------------------------- | ----------------------------------------- |
-| `UA` | Ukraine | `['uk']`              | `europe`                   | `UAH`    | `temperature`  | `EU`    | `112`, `103`, `101`, `102`          | None confirmed for public calls    | MoH Order No. 1192: `1 mg/m³` (>70% SiO₂) `secondary/extract` | MoH Order No. 2373 (Directive 84/500/EEC) | `prokeramiku.com`, `ceramist.com.ua`      |
-| `IL` | Israel  | `['he', 'ar']`        | `middle-east-north-africa` | `ILS`    | `orton`        | `US`    | `101`, `100`, `102`                 | `04-7771900` (Rambam, 24/7, free)  | 1984 Harmful Dust Regs Sch. 1: `0.1 mg/m³` respirable quartz  | SI 1003 (`חלק 1.1` / `1.2`, ISO 6486)     | `minerco.co.il` (Netanya), `hasipor.com`  |
-| `AM` | Armenia | `['hy']`              | `middle-east-north-africa` | `AMD`    | `temperature`  | `EU`    | `911`, `112`, `103`, `101`, `102`   | Muratsan Hospital `82-82` (verify) | MoH SanPiN N 2.2.5-004-10: `1 mg/m³` resp. / `3 mg/m³` total  | EAEU TR CU 021/2011 + Armenian decree     | None confirmed for raw materials          |
-| `IQ` | Iraq    | `['ar', 'ckb', 'ku']` | `middle-east-north-africa` | `IQD`    | `temperature`  | `US`    | `122`, `104`, `115` (`911` Federal) | None confirmed                     | No national silica limit confirmed                            | COSQC (IQS conformity framework; verify)  | None confirmed                            |
-| `IR` | Iran    | `['fa', 'ckb']`       | `middle-east-north-africa` | `IRR`    | `temperature`  | `US`    | `115`, `110`, `125` (`112` mobile)  | DPIC `190` / `1490` (verify hours) | `0.025 mg/m³` respirable quartz (MoHME) `secondary`           | ISIRI 3081 / 3082 (ISO 6486 alignment)    | `tooskawood.ir`, `ceramosstore.com`       |
-| `SY` | Syria   | `['ar', 'ku']`        | `middle-east-north-africa` | `SYP`    | `temperature`  | `US`    | `110`, `112`, `113`                 | None confirmed                     | No national silica limit confirmed                            | No food-contact numeric law verified      | None confirmed                            |
+| Code | Name    | Languages             | Picker Group | Currency | Default Firing | Library | Emergency                           | Poison Line                                   | Silica Limit (8h TWA)                                        | Food Contact                                | Verified Shops (`suppliers.js`)       |
+| ---- | ------- | --------------------- | ------------ | -------- | -------------- | ------- | ----------------------------------- | --------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------- | ------------------------------------- |
+| `UA` | Ukraine | `['uk']`              | `europe`     | `UAH`    | `temperature`  | `EU`    | `112`, `103` (note: `101`, `102`)   | None confirmed (`[]`)                         | Agency `dsp.gov.ua` verified; Order 1192 held (`null`)       | MoH Order No. 2373 (`84/500/EEC` verbatim)  | None (`[]`)                           |
+| `IL` | Israel  | `['he', 'ar']`        | `asia`       | `ILS`    | `orton`        | `US`    | `101` (note: `100`, `102`)          | `04-7771900` (Rambam, `24/7`, omit `"free"`)  | 1984 Harmful Dust Regs Sch. 1: `0.1 mg/m³` resp. `secondary` | Omitted (`SI 1003` paywalled)               | `Yam Group (ים גרופ)`, `Ceramiccon`   |
+| `AM` | Armenia | `['hy']`              | `asia`       | `AMD`    | `temperature`  | `EU`    | `911` (`also: 112`), `103`          | Muratsan `82-82` held as `extract`            | Agency `hlib.am` verified; SanPiN held (`arlis.am` moved)    | Omitted (`N 1211-Ն` repealed; EAEU pending) | None (`[]`)                           |
+| `IQ` | Iraq    | `['ar', 'ckb', 'ku']` | `asia`       | `IQD`    | `temperature`  | `US`    | `911`, `122` (KRG note `104`/`115`) | None confirmed (`[]`)                         | None confirmed (`{}`)                                        | None verified                               | None (`[]`)                           |
+| `IR` | Iran    | `['fa', 'ckb']`       | `asia`       | `IRR`    | `temperature`  | `EU`    | `115` (note: `110`, `125`, `112`)   | `190` DPIC (ext `3` then `2`; hours/115 note) | `0.025 mg/m³` respirable (MOHME/ACGIH) `secondary`           | Omitted (`INSO 3082` behind portal)         | `سراموس (Ceramos)` (`[0.05, 0.5, 1]`) |
+| `SY` | Syria   | `['ar', 'ku']`        | `asia`       | `SYP`    | `temperature`  | `EU`    | `110`                               | None confirmed (`[]`)                         | None confirmed (`{}`)                                        | None verified                               | None (`[]`)                           |
 
-> **Sourcing discipline applied in the verification pass:** Only official government/centre facts directly confirmed in official sources are marked `verified` below. Search-engine summaries for decrees hosted behind redirects or PDF/HTML statutes without reading the exact clause word-for-word are marked `extract` or `secondary`, and ceramic supply shops found via search are listed strictly as **candidates needing direct product-page verification** (for pack sizes in kg, exact SKU strings, and `Status`) before shipping in `lib/regions/suppliers.js`.
+> **Note:** Picker groups in `lib/regions/groups.js` use continents (`europe`, `asia`), matching `AE`, `IQ`, `JO`, and `TR`. Primary-source HTTP checks on 2026-11-29 corrected earlier draft assumptions: Rambam's old English path returned 404 (updated to the live Hebrew page and dropped `"free"` since only parking is free); Armenia's Decision `N 1211-Ն` was repealed; Israel's `SI 1003` adopts ISO `6486-2` (`2.0 / 1.0 mg/L`) rather than EU figures; Iran & Syria default to `EU` under US trade sanctions; Ukraine's Order No. 2373 was verified verbatim on `zakon.rada.gov.ua/laws/show/z0071-23/print`.
 
 ---
 
@@ -147,16 +147,13 @@ Researched and independently double-checked on **2026-11-29**. **No production f
 
 ---
 
-## Draft JS Snippets (Hold Until Owner Approval & `npm run i18n:sources`)
+## Robot-Blocked / Manual Follow-Up Checklist (Visited 2026-11-29)
 
-> **Important:** Only `UA`, `IL`, `AM`, `IQ`, `IR`, `SY` entries in `lib/regions/index.js` and `lib/regions/groups.js` require zero new `regions/en.json` prose keys if `safety.js` / `workplace.js` / `food.js` notes reuse existing English patterns or omit unverified lines. Any new regulatory note string added to `safety.js` / `workplace.js` / `food.js` MUST be reviewed against `scripts/i18n-sources.mjs` and translated across all live + Round 15 languages.
+The following official and shop URLs returned anti-bot challenges, rate limits, or timeouts during automated fetches and remain for manual browser verification if deeper statutory/shop expansion is desired later:
 
-```js
-// Candidate lib/regions/index.js entries (after owner verification of defaults):
-region('UA', 'Ukraine', ['uk'], false, { cones: 'temperature', library: 'EU', currency: 'UAH' }),
-region('IL', 'Israel', ['he', 'ar'], false, { cones: 'orton', library: 'US', currency: 'ILS' }),
-region('AM', 'Armenia', ['hy'], false, { cones: 'temperature', library: 'EU', currency: 'AMD' }),
-region('IQ', 'Iraq', ['ar', 'ckb', 'ku'], false, { cones: 'temperature', library: 'US', currency: 'IQD' }),
-region('IR', 'Iran', ['fa', 'ckb'], false, { cones: 'temperature', library: 'US', currency: 'IRR' }),
-region('SY', 'Syria', ['ar', 'ku'], false, { cones: 'temperature', library: 'US', currency: 'SYP' }),
-```
+1. **Ukraine (`UA`):** `https://dsns.gov.ua/` (403 Cloudflare) and Order No. 1192 (`https://zakon.rada.gov.ua/laws/show/z1107-24` annex table for respirable vs. total fraction `*`).
+2. **Israel (`IL`):** `https://www.gov.il/en/departments/ministry_of_health`, `https://www.gov.il/he/departments/units/safety-and-occupational-health-contacts` (403 Cloudflare), `https://minerco.co.il/` (403 Cloudflare), and `https://he.wikisource.org/wiki/...` (429 rate limit).
+3. **Armenia (`AM`):** New `arlis.am` URL for SanPiN `N 2.2.5-004-10` (old IDs shifted after the `arlis.am` portal migration) and EAEU Decision No. 299 Section 16 (`eaeunion.org`).
+4. **Iraq (`IQ`):** `https://moh.gov.iq/` and `https://moi.gov.iq/index.php?name=News&file=article&sid=7147` (JS "Secure Gateway" check).
+5. **Iran (`IR`):** `https://rcs.ir/` (403), `https://behdasht.gov.ir/`, and `https://fda.gov.ir/` (connection timeouts outside Iran); `tooskawood.ir` raw-powder links (homepage 200; indexed slugs 404).
+6. **Syria (`SY`):** `https://sana.sy/ar/?p=2386475` (timeout; `moh.gov.sy` returned 200 and verified `110`) and official `moi.gov.sy` confirmation for `112`/`113`.

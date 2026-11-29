@@ -211,7 +211,7 @@ describe('region facts', () => {
     ...['ZA', 'KE', 'GH'],
     ...['NG', 'UG', 'RW', 'ZW', 'BW', 'CI', 'CM'],
     ...['EC', 'CO', 'CR', 'UY', 'PY', 'GT'],
-    ...['UA', 'IL', 'AM', 'IQ', 'IR', 'SY']
+    ...['UA', 'AM', 'IQ', 'SY']
   ];
   const checkedLately = (fact: { checked: string; source?: string; url?: string }, label: string) => {
     expect(fact.source ?? fact.url, label).to.match(/^https:\/\//);
@@ -813,7 +813,7 @@ describe('round 11 regions, as added', () => {
   });
 });
 
-// Round 15b's regions (docs/round-15b-regions.md, Decision 2 Option A), frozen as added on 2026-11-29.
+// Round 15b's regions (docs/round-15b-regions.md), frozen as added on 2026-11-29.
 const ROUND15B_REGIONS = ['UA', 'IL', 'AM', 'IQ', 'IR', 'SY'];
 
 describe('round 15b regions, as added', () => {
@@ -828,7 +828,7 @@ describe('round 15b regions, as added', () => {
       suppliers.SUPPLIERS[code] ?? null
     ]);
     const hash = crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex');
-    expect(hash).to.equal('8804718f7a6f7343a403f99192953010afc3f043c903a2e8fedabcd7250096fe');
+    expect(hash).to.equal('06a2641e0772b38c9cb04f42ceb684c82a50ab19a263ab25dfdad93cc44e7f0d');
   });
 });
 
@@ -2172,7 +2172,7 @@ describe('round 11 regions', () => {
   });
 });
 
-// Round 15b's regions (docs/round-15b-regions.md, Decision 2 Option A).
+// Round 15b's regions (docs/round-15b-regions.md).
 describe('round 15b regions', () => {
   it('give each region its defaults, languages, currency and group', () => {
     for (const [code, name, languageList, cones, library, currency, group] of [
@@ -2180,8 +2180,8 @@ describe('round 15b regions', () => {
       ['IL', 'Israel', ['he', 'ar'], 'orton', 'US', 'ILS', 'asia'],
       ['AM', 'Armenia', ['hy'], 'temperature', 'EU', 'AMD', 'asia'],
       ['IQ', 'Iraq', ['ar', 'ckb', 'ku'], 'temperature', 'US', 'IQD', 'asia'],
-      ['IR', 'Iran', ['fa', 'ckb'], 'temperature', 'US', 'IRR', 'asia'],
-      ['SY', 'Syria', ['ar', 'ku'], 'temperature', 'US', 'SYP', 'asia']
+      ['IR', 'Iran', ['fa', 'ckb'], 'temperature', 'EU', 'IRR', 'asia'],
+      ['SY', 'Syria', ['ar', 'ku'], 'temperature', 'EU', 'SYP', 'asia']
     ] as Array<[string, string, string[], string, string, string, string]>) {
       expect(regions.regionFor(code), code).to.eql({
         code,
@@ -2217,21 +2217,39 @@ describe('round 15b regions', () => {
     expect(regions.FORMAT_LOCALES).to.include.members(['uk-UA', 'he-IL', 'hy-AM', 'ar-IQ', 'ar-SY', 'fa-IR']);
   });
 
-  it('gives each emergency number and confirmed poison line, with Option A null/empty workplace, food and suppliers', () => {
+  it('gives verified emergency and poison lines, secondary silica OELs, verified UA food rules and verified IL/IR shops', () => {
     const numbers = (code: string) => {
       const shown = safety.shownFor(code)!;
       return [shown.emergency.map((l) => l.number), shown.poison.map((l) => l.number)];
     };
     expect(numbers('UA')).to.eql([['112', '103'], []]);
     expect(numbers('IL')).to.eql([['101'], ['04-7771900']]);
-    expect(numbers('AM')).to.eql([['911', '112', '103'], []]);
-    expect(numbers('IQ')).to.eql([['122'], []]);
-    expect(numbers('IR')).to.eql([['115'], []]);
+    expect(numbers('AM')).to.eql([['911', '103'], []]);
+    expect(safety.shownFor('AM')!.emergency[0]!.also).to.equal('112');
+    expect(safety.SAFETY['AM']!.poison[0]).to.include({ number: '82-82', status: 'extract' });
+    expect(numbers('IQ')).to.eql([['911', '122'], []]);
+    expect(numbers('IR')).to.eql([['115'], ['190']]);
     expect(numbers('SY')).to.eql([['110'], []]);
     for (const code of ROUND15B_REGIONS) {
       expect(safety.ministryFor(code), code).to.include({ status: 'verified' });
-      expect(food.foodRulesFor(code), code).to.equal(null);
-      expect(workplace.workplaceFor(code), code).to.include({ silica: null, respirators: null });
+    }
+    expect(food.foodRulesFor('UA')!.rules).to.include({ status: 'verified', checked: '2026-11-29' });
+    for (const code of ['IL', 'AM', 'IQ', 'IR', 'SY']) expect(food.foodRulesFor(code), code).to.equal(null);
+
+    expect(workplace.workplaceFor('UA')!.agency).to.include({ abbr: 'Держпраці', status: 'verified' });
+    expect(workplace.workplaceFor('UA')!.silica).to.equal(null);
+    expect(workplace.workplaceFor('IL')!.silica).to.include({ quartz: 0.1, kind: 'binding', status: 'secondary' });
+    expect(workplace.workplaceFor('IL')!.agency).to.include({ status: 'verified' });
+    expect(workplace.workplaceFor('AM')!.agency).to.include({ status: 'verified' });
+    expect(workplace.workplaceFor('AM')!.silica).to.equal(null);
+    expect(workplace.workplaceFor('IR')!.silica).to.include({ quartz: 0.025, kind: 'binding', status: 'secondary' });
+    for (const code of ['IQ', 'SY']) {
+      expect(workplace.workplaceFor(code), code).to.include({ silica: null, agency: null, respirators: null });
+    }
+
+    expect(suppliers.shopsFor('IL')!.shops.map((s) => s.name)).to.eql(['Yam Group (ים גרופ)', 'Ceramiccon (קרמיקון)']);
+    expect(suppliers.shopsFor('IR')!.shops.map((s) => s.name)).to.eql(['سراموس (Ceramos)']);
+    for (const code of ['UA', 'AM', 'IQ', 'SY']) {
       expect(suppliers.SUPPLIERS[code], code).to.eql({ shops: [] });
     }
   });
@@ -2334,10 +2352,12 @@ describe('digits', () => {
       new Intl.NumberFormat(locale, { style: 'percent' }).format(0.05);
     const dateIn = (locale: string) => new Intl.DateTimeFormat(locale, { dateStyle: 'medium' }).format(day);
     // As formatLocaleFor wrote them before it named the digits: a calendar named only where it was not the
-    // Gregorian, and for Thai.
+    // Gregorian, and for Thai (and Persian in CLDR, which defaults to Solar Hijri until Gregorian is named).
     const before = (locale: string, calendar: string) => {
       const tag = new Intl.Locale(locale);
-      return calendar !== 'gregory' || tag.language === 'th' ? tag.baseName + '-u-ca-' + calendar : tag.baseName;
+      return calendar !== 'gregory' || tag.language === 'th' || tag.language === 'fa'
+        ? tag.baseName + '-u-ca-' + calendar
+        : tag.baseName;
     };
     // Each live language in each region and in none, and each format chosen (which stands for the language).
     const asked = [

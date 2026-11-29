@@ -91,10 +91,10 @@ Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), updat
 
 ## Work still to do (before / at go-live)
 
-- **Owner sign-off on English teaching guide Session 5 arithmetic (`guides/teaching-glaze-calculation/en.md`):** Decide whether to leave `379.0 g` as-is or run a scripted pass updating `379.0 g` → `378.9 g` across `en.md`, all 56 live copies, and the 8 Round 15a copies (+ 5 Round 15b copies).
+- **Translate the 17 new Round 15b `safety`/`regions` English strings:** Running `scripts/i18n-sources.mjs` added 14 new strings to `client/public/i18n/safety/en.json` and 3 new strings to `client/public/i18n/regions/en.json` for `UA`, `IL`, `AM`, `IQ`, `IR`, and `SY` (previously completed: Decision 1 Session 5 `379.0 g` → `378.9 g` fix across all 70 `teaching-glaze-calculation` files + fingerprints; Decision 2 Round 15b regions landed in `lib/regions/*`; Decision 3 Hebrew/Armenian Noto fonts added to `scripts/test-e2e-linux.Dockerfile`).
 - **Native reading (Round 15a & 15b):** Native reading of all 13 Round 15 languages, starting with the terms and notes marked "Native check".
-- **Round 15b region implementation (`docs/round-15b-regions.md`) & Docker fonts:** Review and land verified `UA`, `IL`, `AM`, `IQ`, `IR`, and `SY` entries into `lib/regions/*.js` (re-checking candidate shops directly on their sites before marking `verified`), add `fonts-noto-core` Hebrew (`NotoSerifHebrew`/`NotoSansHebrew`) and Armenian (`NotoSerifArmenian`/`NotoSansArmenian`) filters to `scripts/test-e2e-linux.Dockerfile`, and run `npm run test:client` + browser/OG tests on Linux CI / macOS 14+.
-- **Final checker & `npm run i18n:sources` / `go-live.mjs`:** Run `npm run i18n:sources` and `go-live.mjs --dry <code>`, then go live one language at a time (setting `reference: true` in `lib/regions/languages.js` when each language goes live). See `docs/round-16-prep.md` for Round 16 CLDR and glossary prep.
+- **Linux E2E & `npm run test:client`:** Run `npm run test:client`, `og-images`, and Playwright accessibility/layout checks on Linux CI or macOS 14+ (since `@angular/build`'s `sass-embedded-darwin-x64` requires macOS 14.0+).
+- **Final checker & `go-live.mjs`:** Run `npm run i18n:sources` and `go-live.mjs --dry <code>`, then go live one language at a time (setting `reference: true` in `lib/regions/languages.js` when each language goes live). See `docs/round-16-prep.md` for Round 16 CLDR and glossary prep.
 
 ## Pilots
 
