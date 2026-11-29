@@ -291,7 +291,7 @@ Cilj: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ in 4,0 SiO₂. Surovine vzem
 3. **Kaolin, za preostalo glinico.** 0,4 − 0,328 = 0,072 mol. Kaolin EPK vsebuje en mol Al₂O₃ v 272,6 g, zato 19,6 g, ki prinese tudi 0,149 SiO₂.
 4. **Kremen, za preostanek.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Mešanica ima maso 379,0 g. V odstotkih: 福島長石 45,2, kreda 18,1, kaolin 5,2, kremen 31,5. Glinenec določa razmerje med kalijem in natrijem, zato recept da 0,195 K₂O in 0,104 Na₂O: blizu cilja, ne pa natanko na njem.
+Mešanica ima maso 378,9 g. V odstotkih: 福島長石 45,2, kreda 18,1, kaolin 5,2, kremen 31,5. Glinenec določa razmerje med kalijem in natrijem, zato recept da 0,195 K₂O in 0,104 Na₂O: blizu cilja, ne pa natanko na njem.
 
 ### V aplikaciji Glazecalc
 

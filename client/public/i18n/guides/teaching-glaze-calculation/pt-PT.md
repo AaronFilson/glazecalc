@@ -291,7 +291,7 @@ O objetivo: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ e 4,0 SiO₂. Tome as 
 3. **O caulino, para o resto da alumina.** 0,4 − 0,328 = 0,072 mol. O caulino EPK contém uma mole de Al₂O₃ em 272,6 g, portanto 19,6 g, que traz também 0,149 de SiO₂.
 4. **A sílica, para o resto.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-O lote tem 379,0 g. Em percentagem: 福島長石 45,2, carbonato de cálcio 18,1, caulino 5,2, sílica 31,5. O feldspato fixa a relação entre o potássio e o sódio, por isso a receita dá 0,195 de K₂O e 0,104 de Na₂O: perto do objetivo, mas não exatamente nele.
+O lote tem 378,9 g. Em percentagem: 福島長石 45,2, carbonato de cálcio 18,1, caulino 5,2, sílica 31,5. O feldspato fixa a relação entre o potássio e o sódio, por isso a receita dá 0,195 de K₂O e 0,104 de Na₂O: perto do objetivo, mas não exatamente nele.
 
 ### No Glazecalc
 

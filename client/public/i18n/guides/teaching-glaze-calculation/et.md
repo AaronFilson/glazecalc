@@ -291,7 +291,7 @@ Siht: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ ja 4,0 SiO₂. Võtke toorai
 3. **Kaoliin, ülejäänud alumiiniumoksiidi jaoks.** 0,4 − 0,328 = 0,072 mol. 272,6 g EPK kaoliinis on üks mool alumiiniumoksiidi (Al₂O₃), seega 19,6 g; see toob kaasa ka SiO₂ 0,149.
 4. **Kvarts, ülejäänu jaoks.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Segu mass on 379,0 g. Protsentides: 福島長石 45,2, kriit 18,1, kaoliin 5,2, kvarts 31,5. Põldpagu määrab kaaliumi ja naatriumi suhte, seega annab retsept K₂O 0,195 ja Na₂O 0,104: sihile lähedal, kuid mitte täpselt sihil.
+Segu mass on 378,9 g. Protsentides: 福島長石 45,2, kriit 18,1, kaoliin 5,2, kvarts 31,5. Põldpagu määrab kaaliumi ja naatriumi suhte, seega annab retsept K₂O 0,195 ja Na₂O 0,104: sihile lähedal, kuid mitte täpselt sihil.
 
 ### Glazecalcis
 

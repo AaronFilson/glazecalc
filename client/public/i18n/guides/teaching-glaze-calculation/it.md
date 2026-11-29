@@ -291,7 +291,7 @@ L’obiettivo: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ e 4,0 SiO₂. Proce
 3. **Il caolino, per il resto dell’allumina.** 0,4 − 0,328 = 0,072 mol. Il caolino EPK contiene una mole di Al₂O₃ in 272,6 g, quindi 19,6 g, che apportano anche 0,149 di SiO₂.
 4. **La silice, per il resto.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-La pesata è di 379,0 g. In percentuale: 福島長石 45,2, carbonato di calcio 18,1, caolino 5,2, silice 31,5. Il feldspato fissa il rapporto tra potassio e sodio, quindi la ricetta dà 0,195 di K₂O e 0,104 di Na₂O: vicino all’obiettivo, ma non uguale.
+La pesata è di 378,9 g. In percentuale: 福島長石 45,2, carbonato di calcio 18,1, caolino 5,2, silice 31,5. Il feldspato fissa il rapporto tra potassio e sodio, quindi la ricetta dà 0,195 di K₂O e 0,104 di Na₂O: vicino all’obiettivo, ma non uguale.
 
 ### In Glazecalc
 

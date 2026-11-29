@@ -291,7 +291,7 @@ Intego: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ na 4,0 SiO₂. Fata ibikor
 3. **Kaolin, ya alumina isigaye.** 0,4 − 0,328 = 0,072 mol. EPK kaolin irimo mole imwe ya Al₂O₃ mu 272,6 g, bityo 19,6 g, ikanazana 0,149 SiO₂.
 4. **Silica, ibisigaye.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Batch ni 379,0 g. Mu ijanisha: 福島長石 45,2, whiting 18,1, kaolin 5,2, silica 31,5. Feldspar ishyiraho igipimo cya potash na soda, bityo resiperi itanga 0,195 K₂O na 0,104 Na₂O: hafi y’intego, ariko atari ku ntego neza.
+Batch ni 378,9 g. Mu ijanisha: 福島長石 45,2, whiting 18,1, kaolin 5,2, silica 31,5. Feldspar ishyiraho igipimo cya potash na soda, bityo resiperi itanga 0,195 K₂O na 0,104 Na₂O: hafi y’intego, ariko atari ku ntego neza.
 
 ### Muri Glazecalc
 

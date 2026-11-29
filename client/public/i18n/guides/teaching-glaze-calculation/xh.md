@@ -291,7 +291,7 @@ I-target: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ kunye ne-4.0 SiO₂. Tha
 3. **I-kaolin, kwinxalenye eseleyo ye-alumina.** 0.4 − 0.328 = 0.072 mol. I-EPK kaolin iphethe i-mole enye ye-Al₂O₃ kwi-272.6 g, ngoko 19.6 g, ekwazisa i-0.149 SiO₂.
 4. **I-silica, kwinxalenye eseleyo.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-I-batch iyi-379.0 g. Njenge-percent: i-福島長石 45.2, i-whiting 18.1, i-kaolin 5.2, i-silica 31.5. I-feldspar imisela i-ratio ye-potash kwi-soda, ngoko iresiphi inika i-0.195 K₂O ne-0.104 Na₂O: kufuphi ne-target, ayikho kuyo kanye.
+I-batch iyi-378.9 g. Njenge-percent: i-福島長石 45.2, i-whiting 18.1, i-kaolin 5.2, i-silica 31.5. I-feldspar imisela i-ratio ye-potash kwi-soda, ngoko iresiphi inika i-0.195 K₂O ne-0.104 Na₂O: kufuphi ne-target, ayikho kuyo kanye.
 
 ### Kwi-Glazecalc
 

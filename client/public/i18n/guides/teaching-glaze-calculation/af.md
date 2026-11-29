@@ -291,7 +291,7 @@ Die teiken: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ en 4,0 SiO₂. Neem di
 3. **Kaolien, vir die res van die alumina.** 0,4 − 0,328 = 0,072 mol. EPK-kaolien bevat een mol Al₂O₃ in 272,6 g, dus 19,6 g, wat ook 0,149 SiO₂ bring.
 4. **Silika, vir die res.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Die bondel is 379,0 g. As persent: 福島長石 45,2, kalksteen 18,1, kaolien 5,2, silika 31,5. Die veldspaat bepaal die verhouding van kali tot soda, so die resep gee 0,195 K₂O en 0,104 Na₂O: naby die teiken, nie daarop nie.
+Die bondel is 378,9 g. As persent: 福島長石 45,2, kalksteen 18,1, kaolien 5,2, silika 31,5. Die veldspaat bepaal die verhouding van kali tot soda, so die resep gee 0,195 K₂O en 0,104 Na₂O: naby die teiken, nie daarop nie.
 
 ### In Glazecalc
 

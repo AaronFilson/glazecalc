@@ -291,7 +291,7 @@ Målet: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ och 4,0 SiO₂. Ta råvaro
 3. **Kaolin, för resten av aluminiumoxiden.** 0,4 − 0,328 = 0,072 mol. EPK-kaolin innehåller en mol Al₂O₃ per 272,6 g, så 19,6 g, vilket också tillför 0,149 SiO₂.
 4. **Kvarts, för resten.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Satsen är 379,0 g. I procent: 福島長石 45,2, krita 18,1, kaolin 5,2, kvarts 31,5. Fältspaten bestämmer förhållandet mellan kalium och natrium, så receptet ger 0,195 K₂O och 0,104 Na₂O: nära målet, men inte exakt.
+Satsen är 378,9 g. I procent: 福島長石 45,2, krita 18,1, kaolin 5,2, kvarts 31,5. Fältspaten bestämmer förhållandet mellan kalium och natrium, så receptet ger 0,195 K₂O och 0,104 Na₂O: nära målet, men inte exakt.
 
 ### I Glazecalc
 

@@ -291,7 +291,7 @@ Okuhlosiwe: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ no-4.0 SiO₂. Thatha 
 3. **I-kaolin, ye-alumina esele.** 0.4 − 0.328 = 0.072 mol. I-kaolin ye-EPK iphethe i-mole eyodwa ye-Al₂O₃ ku-272.6 g, ngakho 19.6 g, futhi iphinde ilethe 0.149 SiO₂.
 4. **I-silica, yokusele.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-I-batch ingu-379.0 g. Njengamaphesenti: 福島長石 45.2, i-whiting 18.1, i-kaolin 5.2, i-silica 31.5. I-feldspar inquma isilinganiso se-potash ku-soda, ngakho iresiphi inikeza 0.195 K₂O no-0.104 Na₂O: eduze nokuhlosiwe, hhayi ngqo kukho.
+I-batch ingu-378.9 g. Njengamaphesenti: 福島長石 45.2, i-whiting 18.1, i-kaolin 5.2, i-silica 31.5. I-feldspar inquma isilinganiso se-potash ku-soda, ngakho iresiphi inikeza 0.195 K₂O no-0.104 Na₂O: eduze nokuhlosiwe, hhayi ngqo kukho.
 
 ### Ku-Glazecalc
 

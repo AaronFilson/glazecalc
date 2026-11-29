@@ -291,7 +291,7 @@ Chinangwa: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ ne 4.0 SiO₂. Tora zvi
 3. **Kaolin, ye alumina yakasara.** 0.4 − 0.328 = 0.072 mol. EPK kaolin ine mole imwe yeAl₂O₃ mu 272.6 g, saka 19.6 g, inounzawo 0.149 SiO₂.
 4. **Silica, yekusara.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-Batch ine 379.0 g. Mapesenti: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar inoisa ratio yepotash kusoda, saka recipe inopa 0.195 K₂O ne 0.104 Na₂O: pedyo nechinangwa, kwete pachazvo.
+Batch ine 378.9 g. Mapesenti: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar inoisa ratio yepotash kusoda, saka recipe inopa 0.195 K₂O ne 0.104 Na₂O: pedyo nechinangwa, kwete pachazvo.
 
 ### MuGlazecalc
 

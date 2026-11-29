@@ -291,7 +291,7 @@ target: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ আৰু 4.0 SiO₂. mate
 3. **Kaolin, বাকী থকা alumina ৰ বাবে.** 0.4 − 0.328 = 0.072 mol. EPK kaolin ত 272.6 g ত এটা mole Al₂O₃ থাকে, গতিকে 19.6 g, যিয়ে 0.149 SiO₂ ও আনে.
 4. **Silica, বাকী থকাৰ বাবে.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-batch হৈছে 379.0 g. percent হিচাপে: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. feldspar এ potash ৰ পৰা soda ৰ অনুপাত ঠিক কৰে, গতিকে recipe এ 0.195 K₂O আৰু 0.104 Na₂O দিয়ে: target ৰ ওচৰত, ঠিক তাত নহয়.
+batch হৈছে 378.9 g. percent হিচাপে: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. feldspar এ potash ৰ পৰা soda ৰ অনুপাত ঠিক কৰে, গতিকে recipe এ 0.195 K₂O আৰু 0.104 Na₂O দিয়ে: target ৰ ওচৰত, ঠিক তাত নহয়.
 
 ### Glazecalc ত
 

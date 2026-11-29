@@ -291,7 +291,7 @@ Armanc: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ û 4,0 SiO₂. Madeyan bi 
 3. **Kaolîn{{en: kaolin}}, ji bo alûmînaya mayî.** 0,4 − 0,328 = 0,072 mol. EPK kaolîn yek mol Al₂O₃ di 272,6 g de dihewîne, lewma 19,6 g, ku ew jî 0,149 SiO₂ tîne.
 4. **Sîlîka{{en: silica}}, ji bo ya mayî.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Koma amadekirî 379.0 g e. Wek ji sedî: 福島長石 45,2, tebeşîr 18,1, kaolîn 5,2, sîlîka 31,5. Feldspar rêjeya potas û sodayê diyar dike, lewma reçete 0,195 K₂O û 0,104 Na₂O dide: nêzîkî armancê ye, ne li ser e.
+Koma amadekirî 378.9 g e. Wek ji sedî: 福島長石 45,2, tebeşîr 18,1, kaolîn 5,2, sîlîka 31,5. Feldspar rêjeya potas û sodayê diyar dike, lewma reçete 0,195 K₂O û 0,104 Na₂O dide: nêzîkî armancê ye, ne li ser e.
 
 ### Di Glazecalc de
 

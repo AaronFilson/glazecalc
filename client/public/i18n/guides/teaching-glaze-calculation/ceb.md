@@ -291,7 +291,7 @@ Ang target: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ ug 4.0 SiO₂. Kuhaa a
 3. **Kaolin, para sa nahabilin nga alumina.** 0.4 − 0.328 = 0.072 mol. Ang EPK kaolin naglangkob sa usa ka mole sa Al₂O₃ diha sa 272.6 g, busa 19.6 g, nga naghatag usab ug 0.149 SiO₂.
 4. **Silica, para sa nahabilin.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-Ang batch mao ang 379.0 g. Ingon porsiyento: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Ang feldspar nagtakda sa ratio sa potash ngadto sa soda, busa ang resipe naghatag ug 0.195 K₂O ug 0.104 Na₂O: duol sa target, dili eksakto.
+Ang batch mao ang 378.9 g. Ingon porsiyento: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Ang feldspar nagtakda sa ratio sa potash ngadto sa soda, busa ang resipe naghatag ug 0.195 K₂O ug 0.104 Na₂O: duol sa target, dili eksakto.
 
 ### Sa Glazecalc
 

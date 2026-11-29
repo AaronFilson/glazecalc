@@ -291,7 +291,7 @@ Tikslas: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ ir 4,0 SiO₂. Žaliavas 
 3. **Kaolinas – likusiam aliuminio oksidui.** 0,4 − 0,328 = 0,072 mol. EPK kaolino 272,6 g yra 1 mol Al₂O₃, todėl reikia 19,6 g; jie suteikia ir 0,149 SiO₂.
 4. **Kvarcas – visam likusiam.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Užmaišas sveria 379,0 g. Procentais: 福島長石 45,2, kreida 18,1, kaolinas 5,2, kvarcas 31,5. Kalio ir natrio santykį nustato lauko špatas, todėl receptas duoda 0,195 K₂O ir 0,104 Na₂O: arti tikslo, bet ne tiksliai jį pataiko.
+Užmaišas sveria 378,9 g. Procentais: 福島長石 45,2, kreida 18,1, kaolinas 5,2, kvarcas 31,5. Kalio ir natrio santykį nustato lauko špatas, todėl receptas duoda 0,195 K₂O ir 0,104 Na₂O: arti tikslo, bet ne tiksliai jį pataiko.
 
 ### Programoje Glazecalc
 

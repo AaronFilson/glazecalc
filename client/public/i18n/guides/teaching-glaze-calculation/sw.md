@@ -291,7 +291,7 @@ Lengo: K₂O 0.2, Na₂O 0.1, CaO 0.7, Al₂O₃ 0.4 na SiO₂ 4.0. Chukua malig
 3. **Kaolini, kwa alumina iliyobaki.** 0.4 − 0.328 = moli 0.072. EPK kaolini ina moli moja ya Al₂O₃ katika 272.6 g, kwa hiyo 19.6 g, ambayo pia huleta SiO₂ 0.149.
 4. **Silika, kwa kilichobaki.** 4.0 − 1.865 − 0.149 = moli 1.986 × 60.083 = 119.3 g.
 
-Kundi ni 379.0 g. Kwa asilimia: 福島長石 45.2, whiting 18.1, kaolini 5.2, silika 31.5. Feldspar huamua uwiano wa potashi kwa soda, kwa hiyo kichocheo kinatoa K₂O 0.195 na Na₂O 0.104: karibu na lengo, lakini si sawasawa nalo.
+Kundi ni 378.9 g. Kwa asilimia: 福島長石 45.2, whiting 18.1, kaolini 5.2, silika 31.5. Feldspar huamua uwiano wa potashi kwa soda, kwa hiyo kichocheo kinatoa K₂O 0.195 na Na₂O 0.104: karibu na lengo, lakini si sawasawa nalo.
 
 ### Katika Glazecalc
 

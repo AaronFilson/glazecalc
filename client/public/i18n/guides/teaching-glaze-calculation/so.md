@@ -291,7 +291,7 @@ Bartilmaameedka: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ iyo 4.0 SiO₂. Q
 3. **Kaolin, alumina-ta harta awgeed.** 0.4 − 0.328 = 0.072 mol. EPK kaolin wuxuu hayaa hal mol oo Al₂O₃ ah 272.6 g gudahood, sidaa darteed 19.6 g, taas oo sidoo kale keenta 0.149 SiO₂.
 4. **Silica, inta hartay awgeed.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-Batch-ku waa 379.0 g. Boqolkiiba: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar-ku wuxuu go'aamiyaa saamiga potash-ka iyo soda-ta, sidaa darteed habku wuxuu bixiyaa 0.195 K₂O iyo 0.104 Na₂O: bartilmaameedka u dhow, laakiin ma aha isagii.
+Batch-ku waa 378.9 g. Boqolkiiba: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar-ku wuxuu go'aamiyaa saamiga potash-ka iyo soda-ta, sidaa darteed habku wuxuu bixiyaa 0.195 K₂O iyo 0.104 Na₂O: bartilmaameedka u dhow, laakiin ma aha isagii.
 
 ### Gudaha Glazecalc
 

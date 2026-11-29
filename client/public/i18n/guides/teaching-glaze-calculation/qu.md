@@ -291,7 +291,7 @@ Meta: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃, 4.0 SiO₂. Materialkunata 
 3. **Caolín, alúmina puchuqpaq.** 0.4 − 0.328 = 0.072 mol. EPK caolinqa huk mol Al₂O₃-ta 272.6 g-pi hap'in, chayrayku 19.6 g, chaywan 0.149 SiO₂ yaykun.
 4. **Sílice, puchuqpaq.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-Lote 379.0 g. Porcentajepi: 福島長石 45.2, whiting 18.1, caolín 5.2, sílice 31.5. Feldespatom potasapa sodapa tupachiyninta churan, chayrayku ruranaqa 0.195 K₂O, 0.104 Na₂O qun: metaman asuykun, ichaqa manam kikinpichu.
+Lote 378.9 g. Porcentajepi: 福島長石 45.2, whiting 18.1, caolín 5.2, sílice 31.5. Feldespatom potasapa sodapa tupachiyninta churan, chayrayku ruranaqa 0.195 K₂O, 0.104 Na₂O qun: metaman asuykun, ichaqa manam kikinpichu.
 
 ### Glazecalcpi
 

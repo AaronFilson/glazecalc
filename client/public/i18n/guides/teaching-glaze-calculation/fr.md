@@ -291,7 +291,7 @@ La cible : 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ et 4,0 SiO₂. Prenez 
 3. **Le kaolin, pour le reste de l’alumine.** 0,4 − 0,328 = 0,072 mol. Le kaolin EPK contient une mole d’Al₂O₃ dans 272,6 g, donc 19,6 g, qui apportent aussi 0,149 SiO₂.
 4. **La silice, pour le reste.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-La préparation fait 379,0 g. En pourcentages : 福島長石 45,2, carbonate de calcium 18,1, kaolin 5,2, silice 31,5. Le feldspath fixe le rapport de la potasse à la soude ; la recette donne donc 0,195 K₂O et 0,104 Na₂O : proche de la cible, mais pas exactement dessus.
+La préparation fait 378,9 g. En pourcentages : 福島長石 45,2, carbonate de calcium 18,1, kaolin 5,2, silice 31,5. Le feldspath fixe le rapport de la potasse à la soude ; la recette donne donc 0,195 K₂O et 0,104 Na₂O : proche de la cible, mais pas exactement dessus.
 
 ### Dans Glazecalc
 

@@ -291,7 +291,7 @@ Mục tiêu: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ và 4,0 SiO₂. Lấy
 3. **Cao lanh, cho phần alumina còn lại.** 0,4 − 0,328 = 0,072 mol. Cao lanh EPK chứa một mol Al₂O₃ trong 272,6 g, nên cần 19,6 g, và nó cũng đưa vào 0,149 SiO₂.
 4. **Silica, cho phần còn lại.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Mẻ nặng 379,0 g. Tính theo phần trăm: 福島長石 45,2, canxi cacbonat 18,1, cao lanh 5,2, silica 31,5. Trường thạch quyết định tỷ lệ kali so với natri, nên công thức men cho 0,195 K₂O và 0,104 Na₂O: gần với mục tiêu, nhưng không trùng khít.
+Mẻ nặng 378,9 g. Tính theo phần trăm: 福島長石 45,2, canxi cacbonat 18,1, cao lanh 5,2, silica 31,5. Trường thạch quyết định tỷ lệ kali so với natri, nên công thức men cho 0,195 K₂O và 0,104 Na₂O: gần với mục tiêu, nhưng không trùng khít.
 
 ### Trong Glazecalc
 
