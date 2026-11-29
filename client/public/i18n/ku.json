@@ -3,8 +3,8 @@
     "landing": "Glazecalc: hesabkerê belaş ê kîmyaya glazeyê ji bo kûzekaran",
     "advice": "Şîretên glazeyê - Glazecalc",
     "guides": "Rêber - Glazecalc",
-    "glazingBasics": "Bingehên glazeyê - Glazecalc",
-    "makingAGlaze": "Glazeyek çawa tê çêkirin - Glazecalc",
+    "glazingBasics": "Glazekirin ji prensîbên bingehîn - Glazecalc",
+    "makingAGlaze": "Çawa glazeyek tê çêkirin - Glazecalc",
     "safeMixing": "Tevlihevkirina ewle û hewakêşan - Glazecalc",
     "homeSafety": "Malbata xwe jehrî nekin - Glazecalc",
     "firing": "Pêjandina firineke bingehîn - Glazecalc",
@@ -383,7 +383,7 @@
     "amountNumber": "Mîqdarê wek hejmar binivîsin, wek {example}."
   },
   "fieldChecks": {
-    "several": "{count, plural, one {# qad pêwîstî bi} other {# qad pêwîstî bi}} baldarîyê heye. Ya yekem: {first}",
+    "several": "{count, plural, one {# qad pêwîstî bi} other {# qad pêwîstî bi}} baldariyê heye. Ya yekem: {first}",
     "emailMissing": "Navnîşana xwe ya e-nameyê binivîsin.",
     "emailFormat": "Navnîşaneke e-nameyê wek name@example.com binivîsin.",
     "passwordMissing": "Şîfreyeke herî kêm ji 8 tîpan hilbijêrin.",
@@ -414,6 +414,6 @@
     "stabilizers": "Sabîtker - R₂O₃",
     "glassFormers": "Çêkerên camê - RO₂",
     "wildcards": "Oksîdên din",
-    "ratio": "Rêjeya Sîlîka û Alûmînayê : {ratio}"
+    "ratio": "Rêjeya sîlîka û alûmînayê: {ratio}"
   }
 }

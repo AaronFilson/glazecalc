@@ -50,7 +50,7 @@
     "alongside": "Li kêleka hesabkerê ew reçeteyên we, madeyên we bi xwe, rengdêr û lêzêdeyên din, têbînî û tomarên pêjandinê, rûpeleke <advice>şîretên glazeyê</advice> yên pratîkî, û <guides>rêberan</guides> ji bo kûzekarên nû, ji wê ku glaze çi ye heta pêjandina wê bi ewlehî, diparêze.",
     "numbersHeading": "Hejmar çawa tên hesabkirin",
     "numbers": "Her made bi formûla xwe ya kîmyewî an bi analîza oksîdan tê ravekirin, tevî windabûna di şewitandinê de: beşa ku di firinê de dişewite, wek karbondîoksîta di tebeşîrê de an ava di kaolînê de. Glazecalc bi bikaranîna giraniyên molî yên standard her mîqdarê vediguherîne molên her oksîdê, wan li seranserê reçeteyê li hev zêde dike, û li ser tevahîya molên helîneran dabeş dike. Rengdêr û lêzêdeyên din bi reçeteyekê re tên rêzkirin lê wek asayî li derveyî formula yekîtiyê tên hiştin.",
-    "guide": "Encam rêberek in, ne garantîyek. Madeyên rastîn ji dabînkerekî bo dabînkerekî din û ji komekê bo komeke din diguherin, û pêjandin bi qasî kîmyayê girîng e, ji ber vê yekê her glazeyê biceribînin. Glazeyên ji bo rûyên xwarinê divê ji bo derketina metalan werin ceribandin.",
+    "guide": "Encam rêberek in, ne garantîyek. Madeyên rastîn ji dabînkerekî bo dabînkerekî din û ji komekê bo komeke din diguherin, û pêjandin bi qasî kîmyayê girîng e, ji ber vê yekê her glazeyê biceribînin. Glazeyên ji bo rûyên xwarinê baş e ku ji bo derketina metalan werin ceribandin.",
     "builtHeading": "Ew çawa hatiye avakirin",
     "built": "Glazecalc di 2017an de dest pê kir û di 2026an de ji nû ve hat avakirin. Ew sepaneke webê ya biçûk e, û <source>koda wê ya çavkaniyê li ser GitHub</source> di bin Lîsansa MIT de ye.",
     "stackBrowser": "Angular 22 di gerokê de (pêkhateyên serbixwe û sînyal), bi kîmyaya glazeyê di pirtûkxaneyeke hevpar a biçûk de.",
@@ -338,7 +338,7 @@
     "dictationChatGpt": "<b>ChatGPT</b>, li cihê ku plana we jêhatîbûnan pêşkêş dike: ZIPê wek jêhatîbûnekê bar bikin, û Glazecalc wek sepanekê lê zêde bikin.",
     "dictationPrompt": "Di alîkarên din de, daxwaza Glazecalc “Dictate studio notes” hilbijêrin: ew heman rêwerzan hildigire.",
     "stopHeading": "Rawestandina gihîştinê",
-    "stop": "Kengî bixwazin li ser <account>rûpela hesabê</account> xwe nîşanekê betal bikin. Her nîşan di roja ku we hilbijartî de disekine, û hemû ji wan di carekê de disekinin heke hûn şîfreya xwe ji nû ve saz bikin an li her derê derkevin.",
+    "stop": "Kengî bixwazin li ser <account>rûpela hesabê</account> ya xwe nîşanekê betal bikin. Her nîşan di roja ku we hilbijartî de disekine, û hemû ji wan di carekê de disekinin heke hûn şîfreya xwe ji nû ve saz bikin an li her derê derkevin.",
     "limits": "Her navnîşan dikare di deqeyê de 60 daxwazan û di rojê de 2.000an bike; hesabekî ku nîşanekê bikar tîne, di deqeyê de 300 û di rojê de 20.000. Cîgirkirin û lihevguncandin di deqeyê de bi 10an tên sînorkirin. Guhertinên ku bi nîşanan tên kirin ji bo her hesabî di deqeyê de bi 60 û di rojê de bi 5.000 tên sînorkirin, û her nîşan dikare di saetekê de 100 tomaran bişîne Çopê."
   }
 }

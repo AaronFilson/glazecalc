@@ -228,7 +228,7 @@ Label: Pirsgirêkên Kiln-Sitter
 | Konîya sitterê xwar nebû, an heliya û bû gogek     | Sitter bi xwe: mîhengkirina xerab, şivikeke xwarbûyî an zingarî, an tiştek di nav lûleyê de an li ber wê asê bûye | Berî ku dîsa bipêjin sitterê li gorî pirtûka bikaranînê ya wê kontrol û rast bikin |
 | Her carê zû an dereng                              | Ji mîhengê derketî, an şivikeke kevn                                                                              | Bi pîvana pêjandinê kontrol bikin; plakaya tetikê bilivînin                        |
 
-Ji bo kontrolkirina mîhengê, Dawson **pîvaneke pêjandinê** bi kar tîne ku şivikê li cihê ku konîyeke bi temamî xwarbûyî dihêle digire; hingê divê li çeng «valahiya 1/16 înç» (nêzîkî 1,6 mm) hebe. Her 30 pêjandinan wê kontrol bikin. Rêgeza Ceramics Monthly: ger firin zû bigire, plakaya tetikê hinekî ber bi jor ve bilivînin; ger dereng be, hinekî ber bi jêr ve bilivînin. Sitter çi bike bila bike, «Her tim ji konîyên biçûk ên sitterê zêdetir baweriya xwe bi konîyên şahid{{en: witness cone}} ên mezin bînin.»
+Ji bo kontrolkirina mîhengê, Dawson **pîvaneke pêjandinê** bi kar tîne ku şivikê li cihê ku konîyeke bi temamî xwarbûyî dihêle digire; hingê baş e ku li çeng «valahiya 1/16 înç» (nêzîkî 1,6 mm) hebe. Her 30 pêjandinan wê kontrol bikin. Rêgeza Ceramics Monthly: ger firin zû bigire, plakaya tetikê hinekî ber bi jor ve bilivînin; ger dereng be, hinekî ber bi jêr ve bilivînin. Sitter çi bike bila bike, «Her tim ji konîyên biçûk ên sitterê zêdetir baweriya xwe bi konîyên şahid{{en: witness cone}} ên mezin bînin.»
 
 > [!WARNING]
 > **Guhêzerê mekanîkî Kiln-Sitter ne amûreke ewlehiyê ye.** Pirtûka bikaranînê ya Dawson dibêje ew «NE ji bo wê yekê hatiye çêkirin ku wek amûreke girtinê ya bêkêmasî kar bike û firina we DIVÊ ji dema pêjandinê ya texmînkirî wêdetir bê çavdêrî neyê hiştin.» Tiştekî bi qasî ketina firaxên xav{{en: greenware}} li ber lûleyê hêsan «dikare bibe sedema zêde-pêjandinê». Dema ku divê biqede li wir bin da ku firinê kontrol bikin, û tu carî wê li ser an li nêzîkî tu tiştê şewatbar, wek zemînê darîn an xalîçeyê, nepêjin.
@@ -460,12 +460,12 @@ Firineke bi destan heman planê bi destan dişopîne: bi qapaxê vekirî û qul�
 
 ## Pêjandina glazeyê {#glaze}
 
-**Pêjandina glazeyê{{en: glaze firing}}** glazeyê{{en: glaze}} li ser bîskwîtê{{en: bisque}} dihelîne û dike cam. Piraniya glazeyên pêjandina nizm ên li bazarê ji bo konî{{en: cone}} 06 an 05 tên çêkirin (rêzeya pêjandina nizm konî 06–04 e), û piraniya glazeyên pêjandina navîn ji bo konî 5–6. Bi koma sê konîyan{{en: cone pack}} li dora wê hejmarê, heta konîya li ser etîketên glaze û heriya xwe bipêjin. Ji bo tiştê ku di hundirê glazeyê de dema dihele diqewime, li [Glazekirin ji bingehên yekem ve](/guides/glazing-basics) binêrin.
+**Pêjandina glazeyê{{en: glaze firing}}** glazeyê{{en: glaze}} li ser bîskwîtê{{en: bisque}} dihelîne û dike cam. Piraniya glazeyên pêjandina nizm ên li bazarê ji bo konî{{en: cone}} 06 an 05 tên çêkirin (rêzeya pêjandina nizm konî 06–04 e), û piraniya glazeyên pêjandina navîn ji bo konî 5–6. Bi koma sê konîyan{{en: cone pack}} li dora wê hejmarê, heta konîya li ser etîketên glaze û heriya xwe bipêjin. Ji bo tiştê ku di hundirê glazeyê de dema dihele diqewime, li [Glazekirin ji prensîbên bingehîn](/guides/glazing-basics) binêrin.
 
 ### Barkirina ji bo pêjandina glazeyê
 
 - Parçeyên glazekirî divê dest nedin hev an dîwaran: nêzîkî ½ înç (13 mm) valahî bihêlin.
-- Glazeyê ji binê firaxê dûr bihêlin (**binî-ziwa**), an firaxên pêjandina nizm li ser **sêpêçkên firinê (stilt)**, standên biçûk ên bi serên tûj, deynin. Stoneware{{en: stoneware}} û porselen divê li ser sêpêçkan neyên danîn, ku di wan germahiyan de tê de diçikilin; li şûna wê rûpûşa parastinê ya refên firinê ya germahiya bilind an qûma sîlîkayê{{en: silica}} bi kar bînin.
+- Glazeyê ji binê firaxê dûr bihêlin (**binî-ziwa**), an firaxên pêjandina nizm li ser **sêpêçkên firinê (stilt)**, standên biçûk ên bi serên tûj, deynin. Stoneware{{en: stoneware}} û porselen baş e ku li ser sêpêçkan neyên danîn, ku di wan germahiyan de tê de diçikilin; li şûna wê rûpûşa parastinê ya refên firinê ya germahiya bilind an qûma sîlîkayê{{en: silica}} bi kar bînin.
 - Herî kêm 1 înç (25 mm) di navbera keviyên refan û dîwar an sitterê de bihêlin.
 
 ### Bernameyên kontrolkerê

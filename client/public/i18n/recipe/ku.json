@@ -339,7 +339,7 @@
     "showCost": "Mesrefa komê nîşan bide",
     "showCostHelp": "Bi xwerû girtî ye, da ku bilêta ku ji kesekî re tê dayîn buhayan nîşan nede. Buhayên ku bi hesabê we re hatine parastin bi kar tîne.",
     "cost": "Mesrefa komê {cost}: {perUnit} ji bo her {unit, select, lb {poundek} other {kîlogramek}} glazeya hişk, rengdêr û lêzêde tê de ne.",
-    "costPartial": "Mesrefa madeyên bibuha {cost} e. Ji bo {list} buha nîne.",
+    "costPartial": "Mesrefa madeyên bi buha {cost} e. Ji bo {list} buha nîne.",
     "worked": "Hesabkirin: formula yekîtiyê çawa ji mîqdaran derdikeve, gav bi gav, wek rûpela xebatê"
   },
   "cost": {
@@ -351,10 +351,10 @@
     "priceOf": "Buhayê {name} ji bo her {unit, select, lb {poundekê} other {kîlogramekê}}",
     "noPrice": "Bê buha",
     "total": "Mesrefa vê komê {cost} e: {perUnit} ji bo her {unit, select, lb {poundek} other {kîlogramek}} glazeya hişk, rengdêr û lêzêde tê de ne.",
-    "partial": "Madeyên bibuha di vê komê de {cost} lê çêdibin. Ji bo tevahiya mesrefê buhayekê bidin {list}.",
+    "partial": "Madeyên bi buha di vê komê de {cost} lê çêdibin. Ji bo tevahiya mesrefê buhayekê bidin {list}.",
     "none": "Ji bo dîtina mesrefa komekê buhayê her madeyê ji bo her {unit, select, lb {poundekê} other {kîlogramekê}} binivîsin.",
     "rounding": "Her rêz ji bo nîşandanê tê dorvekirin; giştî ji mesrefên nedorvekirî tê hesabkirin, lewma dikare ji civata wan hinekî cuda be.",
-    "skipped": "{count, plural, one {# buha ji ceribandina we} other {# buha ji ceribandina we}} bi pereyekî din ê ji yê vî hesabî cuda bû, lewma nehat kopîkirin.",
+    "skipped": "{count, plural, one {# buha ji ceribandina we bi pereyekî din ê ji yê vî hesabî cuda bû, lewma nehat kopîkirin.} other {# buha ji ceribandina we bi pereyekî din ê ji yê vî hesabî cuda bûn, lewma nehatin kopîkirin.}}",
     "noBatch": "Ji bo dîtina mesrefa komekê mîqdaran û mezinahiya komê binivîsin.",
     "priceProblem": "Buhayê wek hejmareke 0 an zêdetir binivîsin, wek {example}.",
     "loading": "Buhayên we tên anîn...",
@@ -409,7 +409,7 @@
       "rawCalcium": "rêgeza vê sepanê bixwe ji bo tebeşîr û dolomîta xav di pêjandina nizm de, ku li wir ew kêm dihelin û gazê derdixin",
       "lowExpansion": "frîtên bi firehbûna nizm dermanên qelşên hûr in, bi qasî ji 5 heta 10% tên bikaranîn",
       "boronFrit": "frîta borata kalsiyûmê zêdekirineke boronê ya biçûk e, ne bingeh e",
-      "zinc": "hêza helînê ya oksîda çînkoyê ya xav li ser qasî 5% bi lez dadikeve, û dikare vekiştinê çêbike"
+      "zinc": "hêza helînê ya oksîda çînkoyê ya xav li ser qasî 5% bi lez dadikeve, û dikare vekişînê çêbike"
     },
     "baseDoingLittle": "Guncandin tenê {percent}% ji {base} bi kar tîne: di vê pêjandinê de piraniya helînê madeyên din dikin, lewma hilbijartina frîta bingehîn li vir hindik girîng e.",
     "antimony": "Antîmon tenê bi risasê re zerê Napolî dide: bêyî wê zer çênabe. Pîgmenteke zer a bazirganî ya ji bo konîya we hatî nirxandin bi kar bînin.",
@@ -449,8 +449,8 @@
     "magnesia": "Magnezya ({magnesia}) li konî 06–04 nahele.",
     "magnesiaProbably": "Îhtîmal e ku glazeyê hişktir, mattir û neşefaftir bike, û dikare bibe sedema vekişîna glazeyê.",
     "magnesiaTends": "Meyldar e ku glazeyê hişktir, mattir û neşefaftir bike, û dikare bibe sedema vekişîna glazeyê.",
-    "magnesiaNote": "Pembeyên krom-qalayê mat dike, her çend li dijî qelşên hûr alîkariyê dike.",
-    "zincChrome": "Çînko keskên kromê dike qehweyî û pembeyên krom-qalayê xera dike; Mason dibêje bi van pîgmentan re çînko neyê bikaranîn. Çînkoyê derxin, an pîgmenteke ji bo glazeyên çînkoyê hatî çêkirin bi kar bînin.",
+    "magnesiaNote": "Pembeyên krom-qelayê mat dike, her çend li dijî qelşên hûr alîkariyê dike.",
+    "zincChrome": "Çînko keskên kromê dike qehweyî û pembeyên krom-qelayê xera dike; Mason dibêje bi van pîgmentan re çînko neyê bikaranîn. Çînkoyê derxin, an pîgmenteke ji bo glazeyên çînkoyê hatî çêkirin bi kar bînin.",
     "zincIron": "Çînko dikare rengên hesinê şêlo bike. Ji bo kehrebarên paqij û qehweyiyên hingivî, guhertoyeke bê çînko biceribînin.",
     "zincCopper": "Çînko rengê sifirê diguherîne, gelek caran li şûna kesk şîntir an geştir dike. Berî ku hûn xwe bispêrin wê biceribînin.",
     "zincLowFire": "Di bin qasî konî 03 de, çînko ({zinc}) hindik dihele. Dibe ku vekişîna glazeyê an kunikên derziyê çêbike û rûyekî mat an krîstalî bide; çînkoya kalsînekirî kêmtir vedikişe.",
@@ -483,7 +483,7 @@
     "expansionFallsProbably": "Gelek nizmtir îhtîmal e ku qepax bibe û perçe bibe, bi perçeyên tûj ên ji qerax û keviyan.",
     "expansionFallsCan": "Gelek nizmtir dikare qepax bibe û perçe bibe, bi perçeyên tûj ên ji qerax û keviyan.",
     "expansionFallsTest": "Li ser heriya xwe biceribînin.",
-    "manyMaterials": "Di vê reçeteyê de {count, plural, one {# madeya bingehîn} other {# madeyên bingehîn}} hene. Piraniya glazeyên çapkirî 4 heta 6 hene, û ji 25an kêmtir ji 1ê 8 an zêdetir hene; her yek madeyeke din e ku were kirîn, hilanîn û pîvandin.",
+    "manyMaterials": "Di vê reçeteyê de {count, plural, one {# madeya bingehîn} other {# madeyên bingehîn}} hene. Piraniya glazeyên çapkirî 4 heta 6 hene, û ji her 25an ji 1ê kêmtir 8 an zêdetir tê de hene; her yek madeyeke din e ku were kirîn, hilanîn û pîvandin.",
     "smallAmount": "{name} {percent}% ji komê ye, di ceribandineke 100 g de {percent} g ye: li ser mêzîneke ku {reads} g an baştir dixwîne bipîvin, an jî derxin."
   },
   "swapReport": {
@@ -712,7 +712,7 @@
   },
   "stull": {
     "heading": "Nexşeya Stull",
-    "title": "Nexşeya Stull: di formula yekîtiyê de sîlîka li hember alûmînayê",
+    "title": "Nexşeya Stull: sîlîka li hember alûmînayê di formula yekîtiyê de",
     "regions": {
       "unfused": "neheliyayî",
       "matte": "mat",
@@ -724,12 +724,12 @@
     "at": "Ev glaze, SiO₂ {silica} û Al₂O₃ {alumina} (rêje {ratio}), di herêma {region} de ye.",
     "inCrazed": "Di wê deverê de ye ku glazeyên Stull lê qelşên hûr çêkirin.",
     "offChart": "Ev glaze, SiO₂ {silica} û Al₂O₃ {alumina} (rêje {ratio}), li derveyî nexşeyê ye.",
-    "unclassified": "Ev glaze, SiO₂ {silica} û Al₂O₃ {alumina} (rêje {ratio}), ji her herêma Stull kêmtir alûmîna heye, lewma nexşe nabêje dê rûyê wê çawa be.",
+    "unclassified": "Di vê glazeyê de, SiO₂ {silica} û Al₂O₃ {alumina} (rêje {ratio}), ji her herêma Stull kêmtir alûmîna heye, lewma nexşe nabêje dê rûyê wê çawa be.",
     "noPoint": "Bêyî herdu sîlîka û alûmînayê tu xal nîne ku were xêzkirin.",
     "keyPoint": "Xal: ev glaze.",
-    "keyBright": "Xêza xalî: li cihê ku glazeyên Stull herî biriqok bûn.",
+    "keyBright": "Xêza xalxalî: cihê ku glazeyên Stull herî biriqok bûn.",
     "keyLimits": "Xêzên birî û sîberkirin: navberên sîlîka û alûmînayê yên {name}.",
-    "keyCrazed": "Xêzkirina çargoşe: li cihê ku wan qelşên hûr çêkirin.",
+    "keyCrazed": "Xêzkirin: cihê ku wan qelşên hûr çêkirin.",
     "note": "Rêber e, ne pêşbînî ye. R. T. Stull (Transactions of the American Ceramic Society, 1912) li qasî konî 11 bi helînerên li ser 0,3 K₂O û 0,7 CaO sabîtkirî pêjand; helîner û pêjandinên din herêman diguherînin, û glazeyeke ku tenê ji ber kêm-pêjandinê mat e dîsa dikare wek biriqok xuya bike. Herêm wek ku Glazy wan xêz dike ne."
   },
   "slurry": {

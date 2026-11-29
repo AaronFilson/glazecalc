@@ -9,7 +9,7 @@ Xetereya demdirêj a sereke di karê glazeyê{{en: glaze}} de toz e, berî her t
 
 Heke bi demê re were bêhnkişandin, ew dikare bibe sedema **sîlîkozîsê**, nexweşiyeke pişikê ku HSE wê wekî “cidî û neveger” û ku dikare “bibe sedema seqetbûna mayînde û mirina zû” vedibêje. Ew dikare bibe sedema **COPD** (nexweşiya pişikê ya astengker a kronîk: bronşîta demdirêj û amfîzem) jî, ku cixarekêşan wê xirabtir dike. IARC, ajansa kanserê ya Rêxistina Tenduristiyê ya Cîhanê, sîlîkaya krîstalî ya bêhnkişandî dixe Koma 1ê, “ji bo mirovan kanserojen”.
 
-Sîlîka di firinê de nabe dû û buxar, û glazeyeke şil ne xetereya bêhnkişandinê ye heta ku neyê reşandin: mijê reşandinê sîlîkayê hildigire û hişk dibe û vediguhere tozê (binêre Reşandin, li jêr). Demên ku divê baldar bin ew in dema ku made hişk e: vekirina tûran, pîvandin, tevlihevkirina tozê nav avê, û paqijkirina dilop, reşandina zêde û bermayiyan piştî ku ew dîsa hişk bûne û bûne toz.
+Sîlîka di firinê de nabe dû û buxar, û glazeyeke şil ne xetereya bêhnkişandinê ye heta ku neyê reşandin: mijê reşandinê sîlîkayê hildigire û hişk dibe û vediguhere tozê (binêre Reşandin, li jêr). Demên baldarbûnê ew in dema ku made hişk e: vekirina tûran, pîvandin, tevlihevkirina tozê nav avê, û paqijkirina dilop, reşandina zêde û bermayiyan piştî ku ew dîsa hişk bûne û bûne toz.
 
 ### Sînorên rûbirûbûnê
 
@@ -49,19 +49,19 @@ Piraniya parastinê ji adetan tê, ne ji amûran. Şîreta sazîya HSE ji bo ato
 ### Dema ku hûn tozê bi kar tînin
 
 - **Bi nermî hilde.** HSE dibêje “Bi nermî ji tûran berdin/hildin” û ji firaxên mezin û kûr dûr bikeve, da ku toz rêyeke kêmtir bikeve.
-- **Dergûşan girtî bihêle** her gava ku firaxek ne di bikaranînê de be, di navbera mêzîn û satilê de jî.
+- **Qapaxan girtî bihêle** her gava ku firaxek ne di bikaranînê de be, di navbera mêzîn û satilê de jî.
 - **Dûrî pêlên hewayê bixebite.** Dûrî derî, pencere û rêyên derbasbûnê bipîve, û kesên din ji odeyê dûr bigire.
 - **Tozê li avê zêde bike.** Em pêşniyar dikin ku pêşî avê têxin satilê û tozê bi nermî lê zêde bikin, li şûna rijandina avê li ser komeke hişk. Ev pratîkeke hevpar e, ne qaîdeyeke ji çavkaniyan e.
 - **Bi tevderê tevbide,** ne bi destên xwe, û lepikan li xwe bike.
-- **Şil bihêle.** Rijandinên şil paqij bike “da ku hişk nebin”, û bermayiyên şil di firaxên girtî de bihêle.
+- **Şil bihêle.** Rijandinên şil paqij bike “da ku hişk nebin”, û bermayiyên şil di firaxên bêhewa de bihêle.
 - **Baldarî tûran be.** Tûr li derveyê xwe tozê hildigirin. Yên vala bi nermî bipêçe û berî avêtinê têxe kîsekî.
 - **Tozan hilîne** girtî, ji erdê bilind û dûrî cihê ku mirov lê dimeşin.
 
 ### Rêzbendiyeke maqûl a tercîhê
 
-1. Glazeya şil a amade-tevlihevkirî bikire, û tozê derbas bike.
-2. Ji tozê di bin kûpeke hewakêşanê de, an li derve di hewayeke bêba de dûrî kesên din tevlihev bike; di her du rewşan de jî maskeya nefesê{{en: respirator}} li xwe bike.
-3. Di hundir de bêyî kûpa hewakêşanê: maskeya nefesê, hildana nerm, dergûşên girtî, û paqijkirina şil a yekser.
+1. Glazeya şil a amade-tevlihevkirî bikire, û ji tozê dûr bisekine.
+2. Di bin kûpeke hewakêşanê de ji tozê tevlihev bike, an li derve di hewayeke bêba de dûrî kesên din; di her du rewşan de jî maskeya nefesê{{en: respirator}} li xwe bike.
+3. Di hundir de bêyî kûpa hewakêşanê: maskeya nefesê, hildana nerm, qapaxên girtî, û paqijkirina şil a yekser.
 
 Ev rêzbendî pêşniyara me ye, ku li ser prensîba HSE ya pêşî dûrketina ji tozê hatiye avakirin. Ji bo pîvandin û tevlihevkirina gav bi gav, binêre [Çawa glazeyek tê çêkirin](/guides/making-a-glaze).
 
@@ -80,13 +80,13 @@ Label: Polên maskeyên nefesê
 | Brîtanya û YE             | FFP2        | FFP3           | EN 149 li ser maskeyên yekcarî; nîvmaskeyên EN 140 bi fîltreyên EN 143 P2 an P3 |
 | Awistralya û Zelandaya Nû | P2          | P3             | AS/NZS 1716                                                                     |
 
-Pola bilindtir pareke mezintir a perçeyên hûr parzûn dike. Çavkanî li ser wê yekê ku P3ya Awistralyayî çiqas parzûn dike cuda ne (herî kêm 99%, an herî kêm 99,95%), lewma pola pejirandî ya ku li herêma we tê firotin bikire. **Nîvmaskeyeke** dubare bikarhatî (ku poz û dev digire, bi fîltreyên guhertî) ya bi fîltreyên P100 (li derveyî DYAyê P3) bijareyeke hevpar a atolyeyê ye.
+Pola bilindtir pareke mezintir a perçeyên hûr parzûn dike. Çavkanî li ser wê yekê ku P3ya Awistralyayî çiqas parzûn dike cuda ne (herî kêm 99%, an herî kêm 99,95%), lewma pola pejirandî ya ku li herêma we tê firotin bikire. **Nîvmaskeyeke** dubare bikarhatî (ku poz û dev digire, bi fîltreyên guhêrbar) ya bi fîltreyên P100 (li derveyî DYAyê P3) bijareyeke hevpar a atolyeyê ye.
 
 ### Guncawbûn û girtin
 
 Maskeyeke ku derz tê de hebe, pola wê çi dibe bila bibe, tozê di keviyên xwe re berdide hundir. HSE hişyarî dide ku riha kurt û rih “girtineke baş ne pêkan dikin”.
 
-- **Berî ku hûn bixebitin demek kurt rihê xwe kur bike.** Rêberî li ser wê yekê ku “kurkirina paqij” divê çiqas nû be cuda ne. Çêkerekî Brîtanî, ku HSE vediguhêze, dibêje divê di nav 8 saetên berî destpêkirina kar de hatibe kurkirin. Standarda ceribandina guncawbûnê ya Awistralya û Zelandaya Nû berî ceribandina guncawbûnê kurkirinekê dixwaze, “tercîhen di nav 12 saetan de”. Kurkirina demek kurt berî kar her duyan pêk tîne.
+- **Berî ku hûn bixebitin demek kurt rihê xwe kur bike.** Rêberî li ser wê yekê ku “kurkirina paqij” divê çiqas nû be cuda ne. Çêkerekî Brîtanî, ku xwe dispêre HSEyê, dibêje di nav 8 saetên berî destpêkirina kar de hatibe kurkirin. Standarda ceribandina guncawbûnê ya Awistralya û Zelandaya Nû berî ceribandina guncawbûnê kurkirinekê dixwaze, “tercîhen di nav 12 saetan de”. Kurkirina demek kurt berî kar her duyan pêk tîne.
 - **Heke hûn rih bihêlin,** **maskeyeke bi motor** a fireh (PAPR: serpoşek an kaskek bi fanekî ku hewaya parzûnkirî dide) hewceyî girtina li ser rûyê nake.
 - **Mezinahiya rast bistîne.** Guncawbûna xerab sedemeke sereke ya derzê ye. Cihên kar **ceribandina guncawbûna maskeyê** bi kar tînin, kontrolek ku maskeyeke diyarkirî li ser rûyekî diyarkirî digire. Li malê, em pêşniyar dikin ku her gava hûn wê li xwe dikin rênîşandanên çêker ji bo kontrolkirina girtinê bişopînin.
 
@@ -192,7 +192,7 @@ Label: Madeyên ku herî zêde baldarî dixwazin
 
 | Made                                         | Xeter                                                                                                                                                                                                                                                                                            | Tedbîr                                                                                                                                         |
 | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pêkhateyên risasê û frîtên risasê            | “Bi bêhnkişandin an daqurtandinê gelekî jehrî”; heke heta germahiyên stoneware{{en: stoneware}} were pêjandin, risas dibe buxar.                                                                                                                                                                 | Dûr bikeve; Digitalfire dibêje tenê pispor. Texmîn bike ku her glazeya ku wekî “bê-risas” an “leadless” nehatiye etîketkirin risas tê de heye. |
+| Pêkhateyên risasê û frîtên risasê            | “Bi bêhnkişandin an daqurtandinê gelekî jehrî”; heke heta germahiyên stoneware{{en: stoneware}} were pêjandin, risas dibe buxar.                                                                                                                                                                 | Dûr bikeve; Digitalfire dibêje tenê pispor. Texmîn bike ku her glazeya ku wekî “lead-free” (bê-risas) an “leadless” nehatiye etîketkirin risas tê de heye. |
 | Karbonata baryûmê                            | Di avê de nahele lê di asîda mîdeyê de dihele; bandorê li dil û masûlkeyan dike (lêdana dil a nerêkûpêk, potasyûma kêm).                                                                                                                                                                         | Frîteke baryûmê an stronsiyûm li cihê ku reçete destûrê dide; maskeya nefesê{{en: respirator}}; firaxa etîketkirî.                             |
 | Dîoksîda manganezê                           | Toz an dû û buxar dikarin bibin sedema **manganîzmê**, nexweşiyeke sîstema demarê mîna nexweşiya Parkinsonê, bi gelemperî piştî 1 heta 3 salan ji rûbirûbûnê. Dû û buxar dikarin bibin sedema tayê buxara metalan.                                                                               | Li şûna wê pîgmentên reş bi ji sediyên kêm; firinê hewa bike.                                                                                  |
 | Dîkromata potasyûmê û oksîda kromê           | Krom(VI), wekî di dîkromatê de, IARC Koma 1 e. Ew lîste krom(III), wekî di oksîda kromê de, nagire nav xwe.                                                                                                                                                                                      | Ji dîkromatê dûr bikeve. Em oksîda kromê gelekî kêmtir xeterdar dibînin, lê toza wê kêm bigire.                                                |

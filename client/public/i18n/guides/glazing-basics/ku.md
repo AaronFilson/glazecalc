@@ -405,7 +405,7 @@ LOI (windabûna di şewitandinê de; loss on ignition)
 : Giraniya ku di pêjandinê de wekî av, karbondîoksît, madeya organîk an kukurt winda dibe.
 
 Neşefafker (opacifier)
-: Madeyek, wekî zîrkon, oksîda qelayî an dîoksîda tîtanyûmê, ku glazeyê neşefaf dike.
+: Madeyek, wekî zîrkon, oksîda qelayê an dîoksîda tîtanyûmê, ku glazeyê neşefaf dike.
 
 Neşefafbûna krîstalî (devitrification)
 : Krîstalên ku zû di sarkirinê de ji camê mezin dibin, li cihê ku nayên xwestin.

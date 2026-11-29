@@ -10,7 +10,7 @@ lead: Çawa glazeyekê bikirin, hilînin, bipîvin û tevlihev bikin, tîrbûna 
 ### Tiştên ku ji we re pêwîst in
 
 - **Mêzîneke** ku ji bo ceribandin û rengdêran{{en: colorant}} heta 0,01 g dipîve, û yeke mezintir ji bo komên kîlogramî.
-- **Firaxên bi dergûş**: yên nizm ji bo madeyên hişk, satil ji bo glazeyê. Derek Au glazeyên ceribandinê di firaxên şorbeyê yên bidergûş de dihêle.
+- **Firaxên bi qapax**: yên nizm ji bo madeyên hişk, satil ji bo glazeyê. Derek Au glazeyên ceribandinê di firaxên şorbeyê yên biqapax de dihêle.
 - **Kefçiyekî paqij ji bo her madeyê**, da ku tu carî tozek nekeve nav yeke din.
 - **Amûreke tevlihevkirinê**: matqapek bi perwana tevlihevkirinê, an ji bo ceribandinên biçûk mîksereke (blender) ku tenê ji bo glazeyê tê girtin. Heke tu tiştê we yê din tune be, telê xistinê jî dibe.
 - **Bêjing**, ku li Brîtanyayê wekî sieves û **lawns** tên firotin: 80 mesh, zêdeyî 100 an 120 mesh ji bo glazeyên bi rengdêran.
@@ -20,7 +20,7 @@ lead: Çawa glazeyekê bikirin, hilînin, bipîvin û tevlihev bikin, tîrbûna 
 - **Maskeyeke nefesê, lepikên lastîkî, îsfencek û mopek.**
 
 > [!WARNING]
-> **Toza glazeyê ya hişk xetereya tozê ye.** Sîlîkaya krîstalî dikare 10 heta 60% ji giraniya hişk a glazeyekê pêk bîne, û Rêveberiya Tenduristî û Ewlehiyê ya Brîtanyayê (HSE) hişyarî dide ku toza wê di ronahiya asayî de nayê dîtin. Bi nermî ji bilindahiyeke kêm ve hilde, dergûşan girtî bihêle, çawa ku hûn dikarin tozê şil bike, û bi şilî paqij bike, tu carî bi gezikê neke. Dema ku toz hişk in maskeyeke nefesê ya guncaw li xwe bike (li DYAyê N95 an P100, li Brîtanya û YEyê FFP2 an FFP3, li Awistralya û Zelandaya Nû P2 an P3). [Rêbera tevlihevkirina ewle](/guides/safe-mixing) toz, maskeyên nefesê û paqijkirinê bi tevahî vedibêje.
+> **Toza glazeyê ya hişk xetereya tozê ye.** Sîlîkaya krîstalî dikare 10 heta 60% ji giraniya hişk a glazeyekê pêk bîne, û Rêveberiya Tenduristî û Ewlehiyê ya Brîtanyayê (HSE) hişyarî dide ku toza wê di ronahiya asayî de nayê dîtin. Bi nermî ji bilindahiyeke kêm ve hilde, qapaxan girtî bihêle, her ku zûtirîn be tozê şil bike, û bi şilî paqij bike, tu carî bi gezikê neke. Dema ku toz hişk in maskeyeke nefesê ya guncaw li xwe bike (li DYAyê N95 an P100, li Brîtanya û YEyê FFP2 an FFP3, li Awistralya û Zelandaya Nû P2 an P3). [Rêbera tevlihevkirina ewle](/guides/safe-mixing) toz, maskeyên nefesê û paqijkirinê bi tevahî vedibêje.
 
 ## Kirîna madeyan {#buying-materials}
 
@@ -79,7 +79,7 @@ Gelek reçete madeyên ku li welatekî tên firotin û li yê din nayên firotin
 
 ### Madeyên hişk
 
-Tozan hişk bihêle, di firaxên bidergûş de ku dema hûn bi kefçî hilnadin girtî dimînin; Glazy yên bêhewa pêşniyar dike. Ji bînên kûr bêtir firaxên nizm hilbijêre: HSE destnîşan dike ku bîneke kûr dihêle hûn xwe tê de bitewînin, û toz rêyeke dirêjtir dikeve. Wan li ser refekê bihêle, da ku hûn bikarin binê wan mop bikin. Sodaya kalsînekirî û kevirê Cornwall şilbûnê ji hewayê digirin. Seramîkkarekî forumê wan li ser tepsiyeke firinê li derdora {{50 °C; 122 °F}} hişk dike, û hişyarî dide ku satilên boyaxê yên tenik dikarin di garajeke cemidî de biqelişin. Em pêşniyar dikin ku madeyên helîner (sodaya kalsînekirî, boraks, karbonata lîtyûmê, û boratên xav wekî Gerstley Borate) bêhewa û di hundir de bihêlin.
+Tozan hişk bihêle, di firaxên biqapax de ku dema hûn bi kefçî hilnadin girtî dimînin; Glazy yên bêhewa pêşniyar dike. Ji bînên kûr bêtir firaxên nizm hilbijêre: HSE destnîşan dike ku bîneke kûr dihêle hûn xwe tê de bitewînin, û toz rêyeke dirêjtir dikeve. Wan li ser refekê bihêle, da ku hûn bikarin binê wan mop bikin. Sodaya kalsînekirî û kevirê Cornwall şilbûnê ji hewayê digirin. Seramîkkarekî forumê wan li ser tepsiyeke firinê li derdora {{50 °C; 122 °F}} hişk dike, û hişyarî dide ku satilên boyaxê yên tenik dikarin di garajeke cemidî de biqelişin. Em pêşniyar dikin ku madeyên helîner (sodaya kalsînekirî, boraks, karbonata lîtyûmê, û boratên xav wekî Gerstley Borate) bêhewa û di hundir de bihêlin.
 
 ### Glazeyên tevlihevkirî
 
