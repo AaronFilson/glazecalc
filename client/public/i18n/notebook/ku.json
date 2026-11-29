@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Lênûska we ya atolyeyê",
+    "signedInAs": "Wek {email} têketî ye.",
+    "trying": "Hûn Glazecalc wek {name} diceribînin. Bi reçeteyekê dest pê bikin.",
+    "welcomeBack": "Ji cihê ku we lê hiştî berdewam bikin.",
+    "welcome": {
+      "heading": "Bi xêr hatin Glazecalc",
+      "text": "Lênûska we amade ye. Gaveke yekem a baş: glazeyeke ku hûn jixwe tevlihev dikin, madeyên wê û mîqdarên wan binivîsin, û formula wê ya yekîtiyê bibînin.",
+      "firstRecipe": "Reçeteya xwe ya yekem dest pê bike",
+      "confirmHeading": "E-nameya xwe piştrast bikin",
+      "confirm": "E-nameya xwe piştrast bikin: me girêdanek ji {email} re şand. Têketina du-gavî pêwîstî pê heye. <account>Rûpela hesabê</account> we dikare dîsa bişîne.",
+      "confirmText": "Me girêdanek ji {email} re şand. Wê vekin da ku hûn piştrast bikin ku navnîşan ya we ye: têketina du-gavî pêwîstî pê heye. <account>Rûpela hesabê</account> we dikare dîsa bişîne."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Reçete",
+        "text": "Glazeyekê ji made û mîqdaran ava bikin, formula wê ya yekîtiyê bibînin, û tomar bikin."
+      },
+      "import": {
+        "title": "Reçeteyan pêve bike",
+        "text": "Reçeteyan ji malperekê, tabloyekê an têbîniyan pêve bikin, tiştê ku hat xwendin kontrol bikin, û tomar bikin."
+      },
+      "blends": {
+        "title": "Tevliheviyên ji bo plakayên ceribandinê",
+        "text": "Du, sê an çar reçeteyên xwe di nav plakayên ceribandinê yên bihejmare de tevlihev bikin, bi giraniya ku ji bo her yekê were pîvandin."
+      },
+      "material": {
+        "title": "Madeyên xav",
+        "text": "Madeyên xav ên xwe lê zêde bikin, ji formûleke kîmyewî an analîza dabînkerekî."
+      },
+      "additive": {
+        "title": "Lêzêde û rengdêr",
+        "text": "Rengdêr û neşefafkerên ku hûn li ser glazeyeke bingehîn zêde dikin biparêzin."
+      },
+      "firing": {
+        "title": "Tomarên pêjandinê",
+        "text": "Ji bo her pêjandinê dem, germahî û konîyan tomar bikin."
+      },
+      "notes": {
+        "title": "Têbînî",
+        "text": "Encamên ceribandinan û her tiştê din ê ku hêjayî bîranînê ye biparêzin."
+      },
+      "advice": {
+        "title": "Şîretên glazeyê",
+        "text": "Şîret li ser tevlihevkirin, glazekirin û pêjandinê, û şîretên we bi xwe."
+      },
+      "guides": {
+        "title": "Rêber",
+        "text": "Ji wê ku glaze çi ye heta pêjandina wê, û parastina ewlehiya her kesî li ser rê."
+      },
+      "trash": {
+        "title": "Çop",
+        "text": "Tiştên ku we di 30 rojên dawî de jê birine vegerînin."
+      },
+      "account": {
+        "title": "Hesab û mîheng",
+        "text": "Mîheng, şîfreya we, têketina du-gavî, û daxistineke hemû tiştên ku hûn li vir diparêzin."
+      }
+    },
+    "newHere": "Nû ne li ser formûlên yekîtiyê? <advice>Rûpela şîretan</advice> bingehan rave dike, û <about>rûpela derbarê</about> dibêje Glazecalc çawa dixebite."
+  },
+  "firing": {
+    "title": "Tomarên pêjandinê",
+    "lead": "Her pêjandinê tomar bikin: dem, germahî, konî û têbînîyên firinê.",
+    "newHeading": "Pêjandineke nû",
+    "titleLabel": "Sernav",
+    "kiln": "Firin",
+    "date": "Dîrok",
+    "notes": "Têbînî",
+    "fieldSelect": "Qadên tomarkirinê",
+    "addField": "Qadê zêde bike",
+    "included": "Qadên di vê tomarê de",
+    "moveLeft": "Qadê bibe çepê",
+    "moveRight": "Qadê bibe rastê",
+    "removeField": "Qadê rake",
+    "addRow": "Rêzekê li tabloya pêjandinê zêde bike",
+    "addRowWhy": "Pêşî qadekê zêde bikin.",
+    "recordHeading": "Pêjandinê tomar bike",
+    "rowActions": "Kiryarên rêzê",
+    "cell": "{field} rêz {row}",
+    "removeRow": "Rêzê rake",
+    "save": "Tomar bike",
+    "storedHeading": "Pêjandinên min ên tomarkirî",
+    "noneSaved": "Hê tiştek nîne. Pêjandinên tomarkirî li vir xuya dibin.",
+    "storedIn": "Di {kiln} de di {date} de hat pêjandin.",
+    "storedOn": "Di {date} de hat pêjandin.",
+    "storedNotes": "Têbînî: {notes}",
+    "titleMissing": "Sernavekî bidin pêjandinê.",
+    "fieldsMissing": "Herî kêm qadekê ji bo tomarkirinê zêde bikin, wek {example}.",
+    "chooseField": "Qadekê ji bo zêdekirinê hilbijêrin, paşê Qadê zêde bike.",
+    "fetchFailed": "Di anîna agahiyên tomarên pêjandinê de çewtiyek çêbû.",
+    "saved": "Tomara pêjandinê bi serketî li serverê hat zêdekirin.",
+    "saveFailed": "Çewtî: daxwaza ji bo serverê bi ser neket.",
+    "recipesHeading": "Reçeteyên tê de pêjandî",
+    "noRecipes": "Hê tu reçete nehatiye girêdan.",
+    "recipesFailed": "Reçeteyên we nehatin anîn, ji ber vê yekê niha yek jî nayê girêdan.",
+    "pickRecipe": "Reçeteyeke tê de pêjandî",
+    "linkRecipe": "Reçeteyê girêde",
+    "unlink": "Girêdanê rake",
+    "unlinkRecipe": "Girêdana {title} rake",
+    "linkFailed": "Girêdan nehat tomarkirin."
+  },
+  "notes": {
+    "title": "Têbînî",
+    "lead": "Her tiştê din ê ku hêjayî bîranînê ye derbarê glazeyên we de.",
+    "newHeading": "Têbînîyeke nû",
+    "titleLabel": "Sernav",
+    "content": "Têbînî",
+    "save": "Tomar bike",
+    "mineHeading": "Têbînîyên min ên tomarkirî",
+    "noneSaved": "Hê tiştek nîne. Têbînîyên tomarkirî li vir xuya dibin.",
+    "titleMissing": "Sernavekî bidin têbînîyê.",
+    "contentMissing": "Têbînîyê binivîsin.",
+    "untitled": "Têbînîya bêsernav",
+    "fetchFailed": "Di anîna agahiyên têbînîyan de çewtiyek çêbû.",
+    "saved": "Têbînî bi serketî li serverê hat zêdekirin.",
+    "saveFailed": "Çewtî: daxwaza ji bo serverê bi ser neket."
+  },
+  "trash": {
+    "title": "Çop",
+    "lead": "Tiştên ku hûn jê dibin (reçete, made, lêzêde, têbînî, tomarên pêjandinê û şîret) 30 rojan li vir dimînin. Wan vegerînin, an bi temamî jê bibin.",
+    "listHeading": "Di Çopê de",
+    "none": "Çop vala ye.",
+    "untitled": "Bêsernav",
+    "kinds": {
+      "recipes": "Reçete",
+      "materials": "Made",
+      "additives": "Lêzêde",
+      "notes": "Têbînî",
+      "firing": "Tomara pêjandinê",
+      "advice": "Şîret",
+      "other": "Tomar"
+    },
+    "removedOn": "Hat jêbirin {date}",
+    "goesOn": "Bi temamî tê jêbirin {date}",
+    "byApp": "Ji aliyê sepaneke girêdayî ve hat jêbirin",
+    "putBack": "Vegerîne",
+    "putBackName": "{name} vegerîne",
+    "restored": "“{name}” vegerandin cihê ku lê bû.",
+    "restoredAlready": "“{name}” berê hatibû vegerandin.",
+    "restoreFailed": "“{name}” nehat vegerandin. Ji kerema xwe dîsa biceribînin.",
+    "deleted": "“{name}” bi temamî hat jêbirin.",
+    "empty": "Çopê vala bike",
+    "emptyQuestion": "{count, plural, one {Vê # tomara} other {Hemû # tomarên}} di Çopê de bi temamî jê bibin? Ev kiryar nayê vegerandin.",
+    "emptyYes": "Erê, vala bike",
+    "emptying": "Tê valakirin...",
+    "emptied": "Çop vala ye.",
+    "emptyFailed": "Çop nehat valakirin. Ji kerema xwe dîsa biceribînin.",
+    "fetchFailed": "Çop nehat barkirin. Ji kerema xwe dîsa biceribînin."
+  }
+}

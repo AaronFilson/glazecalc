@@ -291,7 +291,7 @@ Hedef: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ ve 4,0 SiO₂. Hammaddeleri
 3. **Kaolen, alüminanın geri kalanı için.** 0,4 − 0,328 = 0,072 mol. EPK kaolenin 272,6 g’ında bir mol Al₂O₃ vardır, yani 19,6 g; bu da 0,149 SiO₂ getirir.
 4. **Silis, geri kalanı için.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Tartım 379,0 g’dır. Yüzde olarak: 福島長石 45,2, kalsit 18,1, kaolen 5,2, silis 31,5. Potasyum/sodyum oranını feldspat belirler; bu yüzden reçete 0,195 K₂O ve 0,104 Na₂O verir: hedefe yakın, tam hedefte değil.
+Tartım 378,9 g’dır. Yüzde olarak: 福島長石 45,2, kalsit 18,1, kaolen 5,2, silis 31,5. Potasyum/sodyum oranını feldspat belirler; bu yüzden reçete 0,195 K₂O ve 0,104 Na₂O verir: hedefe yakın, tam hedefte değil.
 
 ### Glazecalc’te
 

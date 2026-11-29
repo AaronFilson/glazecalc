@@ -1,0 +1,270 @@
+{
+  "version": {
+    "cones": "Iyi nyigisho yerekanwa ku gutwika ku cones, nk’uko byashyizwe mu Igenamiterere.",
+    "temperature": "Iyi nyigisho yerekanwa ku gutwika ku bushyuhe, nk’uko byashyizwe mu Igenamiterere.",
+    "showTemperature": "Yerekane ku gutwika ku bushyuhe",
+    "showCones": "Yerekane ku gutwika ku cones",
+    "sk": "Iyi nyigisho yerekanwa ku gutwika ku SK cones (JIS R 8101), nk’uko byashyizwe mu Igenamiterere.",
+    "showSk": "Yerekane ku gutwika ku SK cones (JIS R 8101)",
+    "showOrton": "Yerekane ku gutwika ku Orton cones"
+  },
+  "notTranslated": "Iyi nyigisho ntiratangira gusemurwa, ni yo mpamvu yerekanwa mu Cyongereza.",
+  "sectionInEnglish": "Iki gice cyarahindutse kuva cyasemurwa, ni yo mpamvu cyerekanwa mu Cyongereza kugeza igisemuwe cyacyo kigezweho.",
+  "list": {
+    "title": "Ubuyobozi",
+    "lead": "Ubuyobozi bworoshye ku babumbyi bashya: uhereye ku cyo ikoti ari cyo kugeza ku kuritwika, no kurinda buri wese umutekano mu nzira.",
+    "note": "Ubu buyobozi bukusanya ibyo abakora ibikoresho, ibigo by’umutekano n’ababumbyi b’inararibonye batangaza, hamwe n’inkomoko iri ku musozo wa buri gice. Ni intangiriro, si isimbura rya safety data sheets z’ibikoresho byawe, igitabo cy’itanura ryawe cyangwa amategeko y’aho utuye.",
+    "glazingBasics": {
+      "title": "Ibanze ry’ikoti y’ibirahure",
+      "text": "Ikoti ari cyo, uko rishonga, n’amagambo yose uzasanga ku resiperi cyangwa ku mufuka, asobanuwe."
+    },
+    "makingAGlaze": {
+      "title": "Ubuyobozi bwo gukora ikoti",
+      "text": "Kugura, kubika, gupima, kuvanga no gusekura ikoti, hanyuma kurigerageza no kubika inyandiko."
+    },
+    "safeMixing": {
+      "title": "Kuvanga mu mutekano n’uguhumeka",
+      "text": "Umukungugu, masike yo guhumeka, isuku, ibikoresho bisaba kwitonderwa cyane, no guhumekesha itanura."
+    },
+    "homeSafety": {
+      "title": "Ntukagirire uburozi umuryango wawe",
+      "text": "Ububumbyi mu rugo hari abana n’amatungo: kubika, umukungugu, itanura, n’icyo wakora igihe hari ikintu cyamizwe."
+    },
+    "firing": {
+      "title": "Gutwika itanura risanzwe",
+      "text": "Cones, kiln sitters n’switch z’intoki, hamwe na gahunda z’itwikwa rya bisque n’iry’ikoti (glaze firing)."
+    },
+    "learnWithJohnBritt": {
+      "title": "Iga n’amasomo ya John Britt y’ikoti ku buntu",
+      "text": "Amasomo ye y’ubuntu ya video kuri YouTube, igice ku gice, hamwe n’ubuyobozi bwacu bwo gusoma n’imyitozo yo kugerageza muri Glazecalc. Mu Cyongereza."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Kwigisha kubara ikoti y’ibirahure",
+      "text": "Amasomo 6 ku ishuri cyangwa itsinda ryo kwiga, uhereye kuri triaxial tiles kugeza kuri unity formula ibaze mu buryo bwombi, hamwe n’impapuro z’imyitozo zo gucapa."
+    }
+  },
+  "more": "Ubuyobozi bundi",
+  "related": {
+    "heading": "Impapuro z’ibisobanuro",
+    "cones": {
+      "title": "Cone chart",
+      "text": "Orton na SK cones n’ubushyuhe bwabyo muri °C na °F, n’aho buri mibare ituruka."
+    },
+    "materials": {
+      "title": "Standard materials",
+      "text": "Buri kikoresho cyo mu isomero hamwe n’isesengura ry’okisidi cyacyo, uruhare rwacyo mu unity formula n’ibyago byacyo."
+    },
+    "famous": {
+      "title": "Amakoti azwi",
+      "text": "Amakoti azwi ku isi yose, buri kimwe gikozwe mu bikoresho gakondo byo mu gace kayo, hamwe na unity formula yacyo n’verisiyo ikozwe mu bikoresho bigurishwa aho uri."
+    }
+  },
+  "contents": "Kuri iyi paji",
+  "poison": {
+    "numbersFor": "Nimero za",
+    "choose": "Hitamo igihugu cyawe cyangwa akarere kawe",
+    "label": "Uhamagara nde muri {region}",
+    "caption": "Uhamagara nde muri {region} (nimero zagenzuwe {date})",
+    "for": "Ku",
+    "call": "Hamagara",
+    "notes": "Amasaha n’inyandiko",
+    "emergency": "Ihutirwa: umuntu utakiri maso, udahumeka, afite igicuri",
+    "poisonAdvice": "{who, select, children {Inama ku burozi: {name} (abana gusa)} other {Inama ku burozi: {name}}}",
+    "or": "cyangwa {number}",
+    "orCall": "cyangwa <link>{number}</link>",
+    "online": "Kuri interineti: <link>{name}</link>.",
+    "poisonAdviceNone": "Inama ku burozi",
+    "noLine": "Ntitwashoboye kwemeza ikigo rusange cy’uburozi hano. Hamagara muganga wawe, cyangwa nimero y’ihutirwa niba bihutirwa.",
+    "medicalAdvice": "Inama z’ubuvuzi: {name}",
+    "animals": "Inyamaswa: {name}",
+    "animalsNone": "Inyamaswa",
+    "vet": "Hamagara muganga w’amatungo wawe.",
+    "checkedOn": "Yagenzuwe ku:",
+    "choosePrompt": "Hitamo igihugu cyawe cyangwa akarere kawe urebe uhamagara nde hariya.",
+    "ministry": "Urupapuro rwa minisiteri y’ubuzima: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "specific gravity {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz kuri imperial pint ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Amaduka muri",
+    "label": "Amaduka muri {region}",
+    "caption": "Amaduka amwe acuruza ibikoresho fatizo by’ikoti muri {region} (yagenzuwe {date})",
+    "nearbyCaption": "Andi maduka avuga ko yohereza muri {region} (yagenzuwe {date})",
+    "shop": "Iduka",
+    "sells": "Icyo bagurisha",
+    "packs": "Amapaki yabonetse",
+    "seen": "Ibikoresho byabonetse, mu mazina y’amaduka",
+    "what": {
+      "materials": "ibikoresho fatizo by’ikoti",
+      "frits": "frits",
+      "oxides": "okisidi",
+      "stains": "stains",
+      "clays": "ibumba",
+      "glazes": "amakoti yiteguye",
+      "kilns": "amatanura"
+    },
+    "none": "Ntitwabonye iduka rigurisha ibikoresho fatizo by’ikoti muri {region}.",
+    "unknown": "Ntitwari twarebye amaduka muri {region}.",
+    "choosePrompt": "Hitamo igihugu cyawe cyangwa akarere kawe urebe amaduka hariya."
+  },
+  "silica": {
+    "limitIn": "Umupaka muri",
+    "label": "Umupaka wa silica muri {region}",
+    "caption": "Umupaka w’akazi ku crystalline silica ihumekwa muri {region}, igipimo cy’amasaha 8 (yagenzuwe {date})",
+    "captionControl": "Igipimo cyo kugenzura crystalline silica ihumekwa mu kirere cy’aho bakorera muri {region} (yagenzuwe {date})",
+    "both": "Quartz na cristobalite",
+    "freeSilica": "Free silica",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Urwego rwo gufata ingamba",
+    "formula": "Ubucucike bwo kugenzura, aho Q ari free silica iri mu mukungugu, mu %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Umupaka wa quartz ihumekwa, aho Q ari silica (SiO₂) iri mu mukungugu, mu %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, ku mukungugu wose ari quartz",
+    "cristobaliteAll": "Cristobalite, ku mukungugu wose ari cristobalite",
+    "allFree": "Ubucucike bwo kugenzura ku mukungugu wose ari free silica",
+    "bandFromTo": "Umukungugu urimo free silica (SiO₂) kuva kuri {from}% kugeza kuri {to}%",
+    "bandOverTo": "Umukungugu urimo free silica irenze {from}% kandi igera kuri {to}%",
+    "bandAbove": "Umukungugu urimo free silica irenze {from}%",
+    "untilDate": "Kugeza ku {date}",
+    "fromDate": "Guhera ku {date}",
+    "beforeFormula": "Umupaka w’umukungugu uhumekwa, aho Q ari crystalline silica irimo, mu %",
+    "beforeAll": "Ku mukungugu wose ari crystalline silica",
+    "recommended": "Byasabwe na {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Umupaka ukurikizwa by’amategeko.",
+      "indicative": "Umupaka ngerekwaho: agaciro k’ubuyobozi, si umupaka w’amategeko.",
+      "assessment": "Igipimo cyo gusuzuma, si umupaka ukurikizwa by’amategeko.",
+      "control": "Ubucucike bwo kugenzura (管理濃度): igipimo cyo gusuzuma umwuka w’aho bakorera hakurikijwe ibipimo byafashwe aho, si umupaka w’ibyo umuntu umwe ahumeka."
+    },
+    "setBy": "Byashyizweho na <link>{law}</link>.",
+    "from": "Rikurikizwa guhera ku {date}.",
+    "beforeSetBy": "Kugeza icyo gihe, umupaka ushyirwaho na <link>{law}</link>.",
+    "lowerThanEu": "Ni munsi y’umupaka EU isaba kubahirizwa by’amategeko wa {value} mg/m³.",
+    "sameAsEu": "Ni kimwe n’umupaka EU isaba kubahirizwa by’amategeko.",
+    "recommendedBy": "{abbr} ({by}) isaba iyi ngingo muri <link>{title}</link>. Ntabwo ari itegeko.",
+    "respirators": "Udupfukamunwa tw’umukungugu hano tugurishwa hakurikijwe ibyiciro: {everyday} ku mukungugu w’ikoti, cyangwa {higher} kurushaho kurinda (<link>ibyiciro byemewe</link>).",
+    "unknown": "Ntitwashoboye kwemeza umupaka w’igihugu muri {region}. Umupaka EU isaba kubahirizwa by’amategeko wa {value} mg/m³ ukurikizwa mu gihugu cyose cy’abanyamuryango.",
+    "noData": "Ntitwemeza umupaka muri {region} kugeza ubu.",
+    "statesLabel": "Imipaka ishyirwaho n’intara muri {region}",
+    "statesCaption": "Imipaka intara zimwe zashyizeho ku mukungugu urimo quartz, aho Q ari quartz iri mu mukungugu, mu %. Twayisomye gusa mu makopi yasohowe n’abandi, ni yo mpamvu ntizemejwe (yagenzuwe {date}).",
+    "state": "Intara",
+    "respirableDust": "Umukungugu uhumekwa",
+    "totalDust": "Umukungugu wose",
+    "cutOff": "Wacagaguye mu kopi twasomye",
+    "stateSetBy": "{area}: byashyizweho na <link>{law}</link>.",
+    "agency": "Ikigo cy’igihugu gishinzwe umutekano ku kazi: <link>{name}</link>.",
+    "agencySilica": "<link>Urupapuro rwacyo ku silica</link>.",
+    "choosePrompt": "Hitamo igihugu cyawe cyangwa akarere kawe urebe umupaka wacyo."
+  },
+  "food": {
+    "rulesIn": "Amategeko muri",
+    "label": "Imipaka y’ibikoresho by’ububumbyi muri {region}",
+    "caption": "Icyo igikoresho cyatwitswe gishobora kurekura mu kizamini cyemewe n’amategeko, muri {region} (yagenzuwe {date})",
+    "article": "Ubwoko bw’igikoresho",
+    "lead": "Isasu",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Ibikoresho bidashobora kuzuzwa, cyangwa bidafite ubujyakuzimu burenze 25 mm",
+      "fillable": "Ibindi bikoresho bishobora kuzuzwa",
+      "cooking": "Ibikoresho byo guteka by’ubunini bwose; ibikoresho byo gupakira no kubikamo bifite ubunini burenze 3 L",
+      "rimBand": "Umunwa w’igikoresho cyo kunyweramo: umukandara wa 2 cm, imbere no hanze",
+      "rimArticle": "Umunwa w’igikoresho cyo kunyweramo: umukandara wa 20 mm hanze y’umupaka wo hejuru, ku gikoresho",
+      "flatware": "Ibikoresho bifunguye (flatware), bidafite ubujyakuzimu burenze 25 mm",
+      "smallHollow": "Ibikoresho bifunze bito (hollowware), bifite munsi ya 1,1 L, usibye ibikombe na mugs",
+      "cups": "Ibikombe na mugs",
+      "largeHollow": "Ibikoresho bifunze binini, bifite 1,1 L cyangwa irenzeho, usibye amajugi",
+      "pitchers": "Amajugi",
+      "auSmall": "Ibikombe, mugs, amajugi, ibibindi, ibikombe by’icyayi (teapots) n’ibindi bikoresho byo ku meza bifite munsi ya 1100 mL",
+      "auLarge": "Ibyo bimwe, bifite 1100 mL cyangwa irenzeho",
+      "auPlates": "Amasahani, amasahani mato (saucers) n’ibindi bikoresho byo ku meza bisa na yo",
+      "auCooking": "Ibikoresho byo guteka",
+      "jpFlat": "Ibikoresho bidashobora kuzuzwa, cyangwa bifite ubujyakuzimu butarenze 2,5 cm",
+      "jpSmall": "Ibindi bikoresho bifite munsi ya 1,1 L, bitari ibyo guteka",
+      "jpLarge": "Ibindi bikoresho bifite kuva kuri 1,1 L kugeza munsi ya 3 L, bitari ibyo guteka",
+      "jpStorage": "Ibindi bikoresho bifite 3 L cyangwa irenzeho, bitari ibyo guteka",
+      "jpCooking": "Ibikoresho byo guteka, bifite ubujyakuzimu bwa 2,5 cm cyangwa burenzeho",
+      "krFlat": "Ibikoresho bidashobora kuzuzwa, cyangwa bifite ubujyakuzimu butarenze 2,5 cm",
+      "krSmall": "Ibindi bikoresho bishobora kuzuzwa, bifite munsi ya 1,1 L",
+      "krMedium": "Ibindi bikoresho bishobora kuzuzwa, bifite kuva kuri 1,1 L kugeza munsi ya 3 L",
+      "krStorage": "Ibindi bikoresho bishobora kuzuzwa, bifite 3 L cyangwa irenzeho",
+      "krCooking": "Ibikoresho byo guteka, bikoreshwa mu gushyushya ibiribwa",
+      "twFlat": "Ibikoresho bidashobora kuzuzwa, cyangwa bifite ubujyakuzimu butarenze 2,5 cm",
+      "twSmall": "Ibikoresho bifite ubujyakuzimu burenze 2,5 cm, kugeza kuri 1,1 L",
+      "twLarge": "Ibikoresho bifite ubujyakuzimu burenze 2,5 cm, birenze 1,1 L",
+      "myFlat": "Ibikoresho bifunguye (flatware)",
+      "mySmall": "Ibikoresho bifunze bito (hollowware)",
+      "myLarge": "Ibikoresho bifunze binini (hollowware)",
+      "myCooking": "Ibikoresho byo guteka",
+      "idFlat": "Ibikoresho bifite ubujyakuzimu bw’imbere butarenze 25 mm",
+      "idSmall": "Ibikoresho bifite ubujyakuzimu bw’imbere burenze 25 mm, munsi ya 1100 mL",
+      "idLarge": "Ibikoresho bifite ubujyakuzimu bw’imbere burenze 25 mm, 1100 mL cyangwa irenzeho",
+      "thFlat": "Ibikoresho bifite ubujyakuzimu butarenze 25 mm",
+      "thSmall": "Ibikoresho bifite ubujyakuzimu burenze 25 mm, munsi ya 1,1 L",
+      "thLarge": "Ibikoresho bifite ubujyakuzimu burenze 25 mm, 1,1 L cyangwa irenzeho",
+      "thInfant": "Ibikoresho bibika ibiryo by’abana kugeza ku mezi 12",
+      "thCooking": "Ibikoresho byo guteka, byakozwe ku buryo byihanganira ubushyuhe bwo guteka",
+      "vnFlat": "Ibikoresho bifite ubujyakuzimu buke, bikoreshwa mu kubika cyangwa guteka ibiryo",
+      "vnSmall": "Ibikoresho bifite ubujyakuzimu bwinshi bikoreshwa mu kubika ibiryo, munsi ya 1100 mL",
+      "vnMedium": "Ibikoresho bifite ubujyakuzimu bwinshi bikoreshwa mu kubika ibiryo, kuva kuri 1100 mL kugeza munsi ya 3000 mL",
+      "vnStorage": "Ibikoresho bifite ubujyakuzimu bwinshi bikoreshwa mu kubika ibiryo, 3000 mL cyangwa irenzeho",
+      "vnCooking": "Ibikoresho bifite ubujyakuzimu bwinshi byo guteka",
+      "vnCups": "Ibikombe n’ibibindi bito",
+      "cnFlat": "Ibikoresho bifunguye (flat ware), bifite ubujyakuzimu bwa 25 mm cyangwa munsi yabwo",
+      "cnSmall": "Ibikoresho bifunze bito (small hollow ware), munsi ya 1,1 L, usibye ibikombe",
+      "cnLarge": "Ibikoresho bifunze binini (large hollow ware), kuva kuri 1,1 L kugeza munsi ya 3 L",
+      "cnStorage": "Ibibindi byo kubikamo, 3 L cyangwa irenzeho",
+      "cnCups": "Ibikombe by’amazi cyangwa ibinyobwa",
+      "cnCooking": "Ibikoresho byo guteka, bikoreshwa mu gushyushya ibiribwa"
+    },
+    "judged": {
+      "average": "impuzandengo y’ibikoresho 6",
+      "each": "buri kimwe muri 6",
+      "averageOf": "impuzandengo y’ibikoresho {count}",
+      "eachOf": "buri kimwe muri {count}"
+    },
+    "euRules": "Amategeko y’EU akurikizwa hano.",
+    "law": "Byashyizweho na <link>{law}</link>.",
+    "inForce": "Rikurikizwa guhera ku {date}.",
+    "atMost": "Igikoresho gitsinda niba ntirekura birenze umupaka: itegeko rivuga “at most”.",
+    "ppm": "ppm hano ni milligarama kuri litiro y’igisubizo cyapimwe (mg/L).",
+    "unknown": "Ntitwemeza amategeko muri {region} kugeza ubu.",
+    "none": "Nta tegeko muri {region} rishyiraho imipaka y’isasu na cadmium igikoresho cyatwitswe gishobora kurekura (yagenzuwe {date}).",
+    "noneSource": "Inkomoko: <link>{law}</link>.",
+    "choosePrompt": "Hitamo igihugu cyawe cyangwa akarere kawe urebe amategeko yacyo."
+  },
+  "equivalents": {
+    "buyingIn": "Kugura muri",
+    "label": "{library, select, US {Ibisimbura bigurishwa muri Amerika} UK {Ibisimbura bigurishwa mu Bwongereza} EU {Ibisimbura bigurishwa mu Burayi} JP {Ibisimbura bigurishwa mu Buyapani} other {Ibisimbura bigurishwa muri Ositaraliya na Nouvelle-Zélande}}",
+    "caption": "{library, select, US {Ibikoresho bitagurishwa muri Amerika, buri kimwe n’icyegereye cyacyo kigurishwa ho} UK {Ibikoresho bitagurishwa mu Bwongereza, buri kimwe n’icyegereye cyacyo kigurishwa ho} EU {Ibikoresho bitagurishwa mu Burayi, buri kimwe n’icyegereye cyacyo kigurishwa ho} JP {Ibikoresho bitagurishwa mu Buyapani, buri kimwe n’icyegereye cyacyo kigurishwa ho} other {Ibikoresho bitagurishwa muri Ositaraliya na Nouvelle-Zélande, buri kimwe n’icyegereye cyacyo kigurishwa ho}}",
+    "material": "Mu resiperi",
+    "soldIn": "Bigurishwa muri",
+    "closest": "{library, select, US {Icyegereye kigurishwa muri Amerika} UK {Icyegereye kigurishwa mu Bwongereza} EU {Icyegereye kigurishwa mu Burayi} JP {Icyegereye kigurishwa mu Buyapani} other {Icyegereye kigurishwa muri Ositaraliya na Nouvelle-Zélande}}",
+    "apart": "bitandukaniye ku {grams} g kuri 100 g",
+    "noneClose": "Nta kiri munsi ya 15 g kuri 100 g: gereranya ukurikije ubutabire.",
+    "loading": "Biri gupakira isomero…",
+    "failed": "Isomero ntiryashoboye gupakirwa. Ongera ugerageze nyuma.",
+    "choosePrompt": "Hitamo igihugu cyawe cyangwa akarere kawe urebe ibiboneka hariya."
+  },
+  "stull": {
+    "title": "Stull chart: silica ugereranyije na alumina muri unity formula",
+    "regions": {
+      "unfused": "ntibyashonze",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "bright",
+      "underfired": "underfired",
+      "crazed": "crazed"
+    },
+    "keyBright": "Umurongo w’utudomo: aho amakoti ya Stull yari yaka cyane.",
+    "keyCrazed": "Imirongo ihuye: aho amakoti yagiraga crazing.",
+    "note": "Ni ubuyobozi, si ihanura. R. T. Stull (Transactions of the American Ceramic Society, 1912) yatwikaga hafi ya cone 11 flux zifite 0,3 K₂O na 0,7 CaO bigumye; izindi flux n’izindi itwikwa bimura uturere, kandi ikoti rifite matte gusa kubera ko ryatwitswe nabi rishobora kugaragara nk’irimurika. Uturere turi uko Glazy ituyerekana.",
+    "inGuide": "Silica (SiO₂) igenda uhereye kuri hafi 1 kugeza kuri 7, naho alumina (Al₂O₃) izamuka kuva kuri 0 kugeza kuri 1, byombi bikuwe muri unity formula. Ibice bisa n’inkiko bigenda byaguka uhereye ibumoso: ntibyashonze hejuru ibumoso, hanyuma matte, hanyuma semi-matte. Igice kitarimo igicucu iburyo bwabyo ni bright, kandi umurongo w’utudomo muri cyo ni ho amakoti ya Stull yari yaka cyane. Underfired iri hasi iburyo, ifite alumina nke na silica nyinshi. Imirongo ihuye, iri hasi ku gishushanyo no ku ruhande rwacyo rw’ibumoso, ni ho ibizamini bye byagaragarijemo crazing."
+  }
+}

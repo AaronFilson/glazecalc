@@ -291,7 +291,7 @@ Målet: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ og 4,0 SiO₂. Tag råvare
 3. **Kaolin, til resten af aluminiumoxiden.** 0,4 − 0,328 = 0,072 mol. EPK-kaolin rummer ét mol Al₂O₃ i 272,6 g, så 19,6 g, som også leverer 0,149 SiO₂.
 4. **Kvarts, til resten.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Portionen er 379,0 g. Som procent: 福島長石 45,2, kridt 18,1, kaolin 5,2, kvarts 31,5. Feldspaten fastlægger forholdet mellem kalium og natrium, så opskriften giver 0,195 K₂O og 0,104 Na₂O: tæt på målet, men ikke præcis det.
+Portionen er 378,9 g. Som procent: 福島長石 45,2, kridt 18,1, kaolin 5,2, kvarts 31,5. Feldspaten fastlægger forholdet mellem kalium og natrium, så opskriften giver 0,195 K₂O og 0,104 Na₂O: tæt på målet, men ikke præcis det.
 
 ### I Glazecalc
 

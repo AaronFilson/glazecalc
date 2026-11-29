@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Igice cy’iyi paji ntiratangira gusemurwa, ni yo mpamvu cyerekanwa mu Cyongereza.",
+  "index": {
+    "crumb": "Amakoti azwi",
+    "title": "Amakoti azwi",
+    "lead": "Amakoti azwi ku isi yose, buri kimwe gikozwe mu bikoresho gakondo byo mu gace kayo, hamwe na unity formula yacyo na verisiyo ikozwe mu bikoresho bigurishwa aho uri.",
+    "listHeading": "Amakoti",
+    "more": "Andi makoti ari kuza: buri kimwe cyongerwaho igihe resiperi yacyo n’ibikoresho byacyo bishingiye ku masoko nibura atatu yasomwe."
+  },
+  "glaze": {
+    "lead": "Ikoti rizwi ({native}): resiperi yaryo gakondo cyangwa isesengura ryaryo, itwikwa ryaryo, na verisiyo ikozwe mu bikoresho bigurishwa aho uri.",
+    "aboutHeading": "Ibyerekeye {name}",
+    "nativeName": "Izina ry’aho rikomoka",
+    "origin": "Aho rikomoka",
+    "period": "Igihe",
+    "firing": "Gutwika",
+    "cone": "cone {cone}",
+    "historyOnly": "Amateka gusa: iri koti ryakozwe hakoreshejwe isasu. Isesengura ryaryo ryerekanwa nk’amateka, si nka resiperi yo kuvanga. Verisiyo iri hasi ni ikindi koti, ritagira isasu.",
+    "recipeHeading": "Resiperi gakondo",
+    "material": "Material",
+    "amount": "Ingano",
+    "unityHeading": "Unity formula",
+    "analysisHeading": "Isesengura ry’amateka",
+    "oxide": "Okisidi",
+    "percent": "Uburemere %",
+    "useHeading": "Gerageza",
+    "open": "Fungura iyi resiperi",
+    "openLeadFree": "Fungura verisiyo idafite isasu",
+    "leadFreeTitle": "Ubwoko bwa {name}, budafite isasu",
+    "allLink": "Amakoti azwi yose",
+    "safetyHeading": "Umutekano",
+    "safeMixing": "Kuvanga mu mutekano n’uguhumeka",
+    "firingGuide": "Gutwika itanura risanzwe",
+    "makingGuide": "Ubuyobozi bwo gukora ikoti",
+    "sourcesHeading": "Amasoko",
+    "link": "Fungura",
+    "opened": "yasomwe {date}"
+  },
+  "local": {
+    "heading": "Hamwe n’ibikoresho byo mu gace kawe",
+    "leadFreeHeading": "Verisiyo idafite isasu",
+    "intro": "Unity formula ya resiperi gakondo, ikozwe mu bikoresho bisanzwe bigurishwa aho ugurira. Hitamo aho ugurira kugira ngo uyibone.",
+    "region": "Aho ugurira materials",
+    "proposal": "Materials bwite by’igitekerezo",
+    "pick": "Hitamo…",
+    "untested": "Byabazwe, ntibiratwikwa mu kigeragezo.",
+    "testFirst": "Twika test tiles mbere yo kuyikoresha ku gikoresho icyo ari cyo cyose, kandi upime aho ibiryo bikora ukoresheje ikizamini cyo gusohora ibyuma (leach test).",
+    "untestedNote": "Byabazwe, ntibiratwikwa mu kigeragezo: twika test tiles mbere yo gukoresha.",
+    "close": "Yegera cyane formula y’ikigero.",
+    "fair": "Yegera buhoro formula y’ikigero.",
+    "poor": "Izi materials ntizishobora kwegera formula y’ikigero.",
+    "none": "Materials zigurishwa hariya ntizishobora kuyikora.",
+    "choose": "Hitamo aho ugurira materials kugira ngo uyibone ikozwe mu zigurishwa hariya."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "neutral",
+    "wood": "gutwika n’inkwi",
+    "salt": "gutwika n’umunyu",
+    "soda": "gutwika na soda"
+  }
+}

@@ -210,7 +210,8 @@ describe('region facts', () => {
     ...['MX', 'BR', 'AR', 'CL'],
     ...['ZA', 'KE', 'GH'],
     ...['NG', 'UG', 'RW', 'ZW', 'BW', 'CI', 'CM'],
-    ...['EC', 'CO', 'CR', 'UY', 'PY', 'GT']
+    ...['EC', 'CO', 'CR', 'UY', 'PY', 'GT'],
+    ...['UA', 'AM', 'IQ', 'SY']
   ];
   const checkedLately = (fact: { checked: string; source?: string; url?: string }, label: string) => {
     expect(fact.source ?? fact.url, label).to.match(/^https:\/\//);
@@ -458,7 +459,7 @@ describe('Türkiye', () => {
     expect(regions.regionFor('TR')).to.eql({
       code: 'TR',
       name: 'Türkiye',
-      languages: ['tr'],
+      languages: ['tr', 'ku'],
       eu: false,
       temperature: 'C',
       cones: 'temperature',
@@ -615,7 +616,8 @@ describe('regions before Korea', () => {
     // its silica and mask check dates. Again on 2026-11-05: Croatia lists Tapiker (round 15). Again on
     // 2026-11-08: Lithuania lists Keramikams.lt, Latvia Keramserviss, Croatia Artist Vito.
     // Again on 2026-11-12: Japan's library is its own, JP (the owner's decision).
-    expect(hash).to.equal('56f40e7086b67c1e251d6c0b887ddb529cc52adcec8fdeab6272224f57318bc2');
+    // Again on 2026-11-28: Türkiye lists Kurmanji Kurdish ('ku', round 15b, not live).
+    expect(hash).to.equal('a622a4396243638804b967e6441421c62f24da0121b4865c7e30b4caee6bce3c');
   });
 });
 
@@ -643,7 +645,8 @@ describe('regions before China', () => {
     // Again on 2026-10-20: Taiwan's 112 note says plainly what 112 does when a mobile has no signal.
     // Again on 2026-11-05: Croatia lists Tapiker (round 15). Again on 2026-11-08: Lithuania lists Keramikams.lt, Latvia Keramserviss, Croatia Artist Vito.
     // Again on 2026-11-12: Japan's library is its own, JP (the owner's decision).
-    expect(hash).to.equal('cecc977ccf0f5bb9bc5e2d5bec6a2ccca8a4e7036d293220e17d06846ce68249');
+    // Again on 2026-11-28: Türkiye lists 'ku' (round 15b, not live).
+    expect(hash).to.equal('ec766e658c30fe7c5005a44aeeeaa702a720bfae39896ec6cffd30e109e2f69e');
   });
 });
 
@@ -672,7 +675,8 @@ describe('regions before Vietnam', () => {
     // shops, and the Philippines' silica limit. Again on 2026-10-20: Taiwan's 112 note. Again on 2026-11-05:
     // Croatia lists Tapiker (round 15). Again on 2026-11-08: Lithuania lists Keramikams.lt, Latvia Keramserviss, Croatia Artist Vito.
     // Again on 2026-11-12: Japan's library is its own, JP (the owner's decision).
-    expect(hash).to.equal('ee7767ff4bca9fbfcd64f83358d597310a77b05d405c0be3f1e9b3b514e0efe3');
+    // Again on 2026-11-28: Türkiye lists 'ku' (round 15b) and Philippines lists 'ceb' (round 15a, not live).
+    expect(hash).to.equal('11911e64eacbea29ba4cc3044f57458a4186f1565b5cd0781c2b0c0e9c34fe3a');
   });
 });
 
@@ -699,7 +703,8 @@ describe('regions after the verification pass of 2026-10-19', () => {
     // Changed on purpose on 2026-10-20: Taiwan's 112 note, and Vietnam's silica note reworded. Again on 2026-11-05: Croatia lists Tapiker (round 15).
     // Again on 2026-11-08: Lithuania lists Keramikams.lt, Latvia Keramserviss, Croatia Artist Vito.
     // Again on 2026-11-12: Japan's library is its own, JP (the owner's decision).
-    expect(hash).to.equal('c529924f94a744de4475c6ab67543e638e9ad7e3c094c1b8092b68320945c6c9');
+    // Again on 2026-11-28: Türkiye lists 'ku' (round 15b) and Philippines lists 'ceb' (round 15a, not live).
+    expect(hash).to.equal('7af44466eb4b0380e11c3e75a10398da8c184bdf890a5b9aeefcfc12f3ed6f95');
   });
 });
 
@@ -724,8 +729,9 @@ describe('the subcontinent and the Arab world, as added', () => {
     // (CMC Vellore, JSS Mysuru, Karamsad) and the states' silica limits under its no-limit note; and India
     // lists Tamil, Marathi and Kannada after Hindi and English. Changed on purpose on 2026-10-21 again (waves I2
     // and I3's groundwork): India lists Telugu, Gujarati, Malayalam, Punjabi and Odia after Kannada. Changed on
-    // purpose on 2026-11-04 (round 14): Egypt lists Clay Supply, checked on its own site.
-    expect(hash).to.equal('cc938263d07fab08f9a97bb35b4d2669a5bb6d499565d24132df9870e199a802');
+    // purpose on 2026-11-04 (round 14): Egypt lists Clay Supply, checked on its own site. Changed on purpose
+    // on 2026-11-28 (round 15a): India lists 'as' and Pakistan lists 'pa-Arab' and 'sd' (not live).
+    expect(hash).to.equal('2b0c90b962394b90e9cc8f7f9244c8ae09e2a06f6bc17f32e659d7db1b8b4046');
   });
 });
 
@@ -769,15 +775,21 @@ describe('Latin America and Africa, as added', () => {
     const hash = crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex');
     // Changed on purpose on 2026-11-08: Brazil lists Arte Brasil Cerâmica, Argentina Cezart Cerámica,
     // Arte y Fuego and Crecer Poles, Chile La Casa del Ceramista (the owner's browsing exports).
-    expect(hash).to.equal('9f3dee13700d478834ffb6211d94e8e4cc839134c188f41b91f906ca6ff34e2c');
+    // Changed on purpose on 2026-11-28 (round 15a): South Africa lists 'xh' (not live).
+    expect(hash).to.equal('648d006f6c2370ddc09c3b1549c573f195135efbd43b119e7347e2eb1191e848');
   });
 
   it('are, with the earlier snapshots, every region', () => {
     const earlier = regions.REGION_CODES.slice(0, regions.REGION_CODES.indexOf('VN') + 1);
     expect(earlier).to.have.length(43);
-    expect([...earlier, ...SOUTH_ASIA_MENA, ...SOUTH_ASIA_C3, ...LATAM_AFRICA_L0, ...ROUND11_REGIONS]).to.eql([
-      ...regions.REGION_CODES
-    ]);
+    expect([
+      ...earlier,
+      ...SOUTH_ASIA_MENA,
+      ...SOUTH_ASIA_C3,
+      ...LATAM_AFRICA_L0,
+      ...ROUND11_REGIONS,
+      ...ROUND15B_REGIONS
+    ]).to.eql([...regions.REGION_CODES]);
   });
 });
 
@@ -796,7 +808,27 @@ describe('round 11 regions, as added', () => {
       suppliers.SUPPLIERS[code] ?? null
     ]);
     const hash = crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex');
-    expect(hash).to.equal('745468fb2347fac715f0916b714a90404d9c820d285a2a8915deb6e539ff47d1');
+    // Changed on purpose on 2026-11-28 (round 15a): Rwanda lists 'rw' and Zimbabwe lists 'sn' (not live).
+    expect(hash).to.equal('112cf7ed4e0823df6f417fdfcba6164463fa71b815e965efbb5ffbdb8bf8c0a9');
+  });
+});
+
+// Round 15b's regions (docs/round-15b-regions.md), frozen as added on 2026-11-29.
+const ROUND15B_REGIONS = ['UA', 'IL', 'AM', 'IQ', 'IR', 'SY'];
+
+describe('round 15b regions, as added', () => {
+  it('keep their data exactly', () => {
+    const data: unknown[] = ROUND15B_REGIONS.map((code) => [
+      code,
+      regions.regionFor(code),
+      safety.SAFETY[code],
+      safety.MINISTRIES[code] ?? null,
+      workplace.WORKPLACE[code] ?? null,
+      food.FOOD[code] ?? null,
+      suppliers.SUPPLIERS[code] ?? null
+    ]);
+    const hash = crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex');
+    expect(hash).to.equal('06a2641e0772b38c9cb04f42ceb684c82a50ab19a263ab25dfdad93cc44e7f0d');
   });
 });
 
@@ -1260,7 +1292,7 @@ describe('Thailand', () => {
 describe('Philippines', () => {
   it('stays in English, fires by temperature, and lists the US library', () => {
     expect(regions.regionFor('PH')).to.include({ temperature: 'C', cones: 'temperature', library: 'US' });
-    expect(regions.regionFor('PH')!.languages).to.eql(['fil', 'en']);
+    expect(regions.regionFor('PH')!.languages).to.eql(['fil', 'ceb', 'en']);
     expect(regions.formatLocaleFor('en', 'PH', 'auto')).to.equal('en-PH-u-ca-gregory-nu-latn');
   });
 
@@ -1373,8 +1405,8 @@ describe('the subcontinent and the Arab world', () => {
 
   it('fire by temperature but India, by Orton cones, in °C, with the US library and their own currencies', () => {
     const expected: Array<[string, string, string[], string, string]> = [
-      ['IN', 'India', ['hi', 'en', 'ta', 'mr', 'kn', 'te', 'gu', 'ml', 'pa', 'or'], 'orton', 'INR'],
-      ['PK', 'Pakistan', ['ur', 'en'], 'temperature', 'PKR'],
+      ['IN', 'India', ['hi', 'en', 'ta', 'mr', 'kn', 'te', 'gu', 'ml', 'pa', 'or', 'as'], 'orton', 'INR'],
+      ['PK', 'Pakistan', ['ur', 'pa-Arab', 'sd', 'en'], 'temperature', 'PKR'],
       ['BD', 'Bangladesh', ['bn'], 'temperature', 'BDT'],
       ['EG', 'Egypt', ['ar'], 'temperature', 'EGP'],
       ['AE', 'United Arab Emirates', ['ar', 'en'], 'temperature', 'AED'],
@@ -1859,7 +1891,19 @@ describe('waves I2 to I4', () => {
   });
 
   it('are written for India, Nepal and Sri Lanka, with Hindi and English first in India', () => {
-    expect(regions.regionFor('IN')!.languages).to.eql(['hi', 'en', 'ta', 'mr', 'kn', 'te', 'gu', 'ml', 'pa', 'or']);
+    expect(regions.regionFor('IN')!.languages).to.eql([
+      'hi',
+      'en',
+      'ta',
+      'mr',
+      'kn',
+      'te',
+      'gu',
+      'ml',
+      'pa',
+      'or',
+      'as'
+    ]);
     expect(regions.regionFor('NP')!.languages[0]).to.equal('ne');
     expect(regions.regionFor('LK')!.languages[0]).to.equal('si');
     for (const locale of ['te-IN', 'gu-IN', 'ml-IN', 'pa-IN', 'or-IN', 'ne-NP', 'si-LK']) {
@@ -1906,7 +1950,7 @@ describe('Latin America and Africa', () => {
       ['BR', 'Brazil', ['pt-BR'], 'orton', 'BRL', 'americas'],
       ['AR', 'Argentina', ['es-419'], 'temperature', 'ARS', 'americas'],
       ['CL', 'Chile', ['es-419'], 'temperature', 'CLP', 'americas'],
-      ['ZA', 'South Africa', ['en', 'af', 'zu'], 'orton', 'ZAR', 'africa'],
+      ['ZA', 'South Africa', ['en', 'af', 'zu', 'xh'], 'orton', 'ZAR', 'africa'],
       ['KE', 'Kenya', ['en', 'sw'], 'temperature', 'KES', 'africa'],
       ['GH', 'Ghana', ['en'], 'temperature', 'GHS', 'africa']
     ] as Array<[string, string, string[], string, string, string]>) {
@@ -2050,8 +2094,8 @@ describe('round 11 regions', () => {
       ['UY', 'Uruguay', ['es-419'], 'UYU', 'americas'],
       ['PY', 'Paraguay', ['es-419'], 'PYG', 'americas'],
       ['GT', 'Guatemala', ['es-419'], 'GTQ', 'americas'],
-      ['RW', 'Rwanda', ['en', 'fr'], 'RWF', 'africa'],
-      ['ZW', 'Zimbabwe', ['en'], 'ZWG', 'africa'],
+      ['RW', 'Rwanda', ['en', 'fr', 'rw'], 'RWF', 'africa'],
+      ['ZW', 'Zimbabwe', ['en', 'sn'], 'ZWG', 'africa'],
       ['BW', 'Botswana', ['en'], 'BWP', 'africa'],
       ['CI', "Côte d'Ivoire", ['fr'], 'XOF', 'africa'],
       ['CM', 'Cameroon', ['fr', 'en'], 'XAF', 'africa']
@@ -2123,6 +2167,89 @@ describe('round 11 regions', () => {
       expect(safety.ministryFor(code) === null, code).to.equal(['GT', 'ZW', 'CI'].includes(code));
       expect(food.foodRulesFor(code), code).to.equal(null);
       expect(workplace.workplaceFor(code), code).to.include({ silica: null, respirators: null });
+      expect(suppliers.SUPPLIERS[code], code).to.eql({ shops: [] });
+    }
+  });
+});
+
+// Round 15b's regions (docs/round-15b-regions.md).
+describe('round 15b regions', () => {
+  it('give each region its defaults, languages, currency and group', () => {
+    for (const [code, name, languageList, cones, library, currency, group] of [
+      ['UA', 'Ukraine', ['uk'], 'temperature', 'EU', 'UAH', 'europe'],
+      ['IL', 'Israel', ['he', 'ar'], 'orton', 'US', 'ILS', 'asia'],
+      ['AM', 'Armenia', ['hy'], 'temperature', 'EU', 'AMD', 'asia'],
+      ['IQ', 'Iraq', ['ar', 'ckb', 'ku'], 'temperature', 'US', 'IQD', 'asia'],
+      ['IR', 'Iran', ['fa', 'ckb'], 'temperature', 'EU', 'IRR', 'asia'],
+      ['SY', 'Syria', ['ar', 'ku'], 'temperature', 'EU', 'SYP', 'asia']
+    ] as Array<[string, string, string[], string, string, string, string]>) {
+      expect(regions.regionFor(code), code).to.eql({
+        code,
+        name,
+        languages: languageList,
+        eu: false,
+        temperature: 'C',
+        cones,
+        density: 'sg',
+        library,
+        currency
+      });
+      expect(groups.regionGroup(code), code).to.equal(group);
+    }
+  });
+
+  it('writes each currency with the decimals Intl gives it', () => {
+    const decimals = (currency: string) =>
+      new Intl.NumberFormat('en', { style: 'currency', currency }).resolvedOptions().maximumFractionDigits;
+    for (const currency of ['IQD', 'IRR', 'SYP']) expect(decimals(currency), currency).to.equal(0);
+    for (const currency of ['UAH', 'ILS', 'AMD']) expect(decimals(currency), currency).to.equal(2);
+  });
+
+  it('writes Ukrainian, Hebrew, Armenian and Sorani Kurdish pages for their new regions while Kurmanji stays on Türkiye and Arabic on Egypt', () => {
+    const first = (language: string) => regions.REGIONS.find((r) => r.languages.includes(language))?.code;
+    expect(['uk', 'he', 'hy', 'ckb', 'ku', 'fa', 'ar'].map(first)).to.eql(['UA', 'IL', 'AM', 'IQ', 'TR', 'IR', 'EG']);
+    expect(regions.formatLocaleFor('uk', 'UA', 'auto')).to.equal('uk-UA-u-ca-gregory-nu-latn');
+    expect(regions.formatLocaleFor('he', 'IL', 'auto')).to.equal('he-IL-u-ca-gregory-nu-latn');
+    expect(regions.formatLocaleFor('hy', 'AM', 'auto')).to.equal('hy-AM-u-ca-gregory-nu-latn');
+    expect(regions.formatLocaleFor('ckb', 'IQ', 'auto')).to.equal('ckb-IQ-u-ca-gregory-nu-arab');
+    expect(regions.formatLocaleFor('fa', 'IR', 'auto')).to.equal('fa-IR-u-ca-gregory-nu-arabext');
+    expect(regions.formatLocaleFor('ar', 'SY', 'auto')).to.equal('ar-SY-u-ca-gregory-nu-arab');
+    expect(regions.FORMAT_LOCALES).to.include.members(['uk-UA', 'he-IL', 'hy-AM', 'ar-IQ', 'ar-SY', 'fa-IR']);
+  });
+
+  it('gives verified emergency and poison lines, secondary silica OELs, verified UA food rules and verified IL/IR shops', () => {
+    const numbers = (code: string) => {
+      const shown = safety.shownFor(code)!;
+      return [shown.emergency.map((l) => l.number), shown.poison.map((l) => l.number)];
+    };
+    expect(numbers('UA')).to.eql([['112', '103'], []]);
+    expect(numbers('IL')).to.eql([['101'], ['04-7771900']]);
+    expect(numbers('AM')).to.eql([['911', '103'], []]);
+    expect(safety.shownFor('AM')!.emergency[0]!.also).to.equal('112');
+    expect(safety.SAFETY['AM']!.poison[0]).to.include({ number: '82-82', status: 'extract' });
+    expect(numbers('IQ')).to.eql([['911', '122'], []]);
+    expect(numbers('IR')).to.eql([['115'], ['190']]);
+    expect(numbers('SY')).to.eql([['110'], []]);
+    for (const code of ROUND15B_REGIONS) {
+      expect(safety.ministryFor(code), code).to.include({ status: 'verified' });
+    }
+    expect(food.foodRulesFor('UA')!.rules).to.include({ status: 'verified', checked: '2026-11-29' });
+    for (const code of ['IL', 'AM', 'IQ', 'IR', 'SY']) expect(food.foodRulesFor(code), code).to.equal(null);
+
+    expect(workplace.workplaceFor('UA')!.agency).to.include({ abbr: 'Держпраці', status: 'verified' });
+    expect(workplace.workplaceFor('UA')!.silica).to.equal(null);
+    expect(workplace.workplaceFor('IL')!.silica).to.include({ quartz: 0.1, kind: 'binding', status: 'secondary' });
+    expect(workplace.workplaceFor('IL')!.agency).to.include({ status: 'verified' });
+    expect(workplace.workplaceFor('AM')!.agency).to.include({ status: 'verified' });
+    expect(workplace.workplaceFor('AM')!.silica).to.equal(null);
+    expect(workplace.workplaceFor('IR')!.silica).to.include({ quartz: 0.025, kind: 'binding', status: 'secondary' });
+    for (const code of ['IQ', 'SY']) {
+      expect(workplace.workplaceFor(code), code).to.include({ silica: null, agency: null, respirators: null });
+    }
+
+    expect(suppliers.shopsFor('IL')!.shops.map((s) => s.name)).to.eql(['Yam Group (ים גרופ)', 'Ceramiccon (קרמיקון)']);
+    expect(suppliers.shopsFor('IR')!.shops.map((s) => s.name)).to.eql(['سراموس (Ceramos)']);
+    for (const code of ['UA', 'AM', 'IQ', 'SY']) {
       expect(suppliers.SUPPLIERS[code], code).to.eql({ shops: [] });
     }
   });
@@ -2225,10 +2352,12 @@ describe('digits', () => {
       new Intl.NumberFormat(locale, { style: 'percent' }).format(0.05);
     const dateIn = (locale: string) => new Intl.DateTimeFormat(locale, { dateStyle: 'medium' }).format(day);
     // As formatLocaleFor wrote them before it named the digits: a calendar named only where it was not the
-    // Gregorian, and for Thai.
+    // Gregorian, and for Thai (and Persian in CLDR, which defaults to Solar Hijri until Gregorian is named).
     const before = (locale: string, calendar: string) => {
       const tag = new Intl.Locale(locale);
-      return calendar !== 'gregory' || tag.language === 'th' ? tag.baseName + '-u-ca-' + calendar : tag.baseName;
+      return calendar !== 'gregory' || tag.language === 'th' || tag.language === 'fa'
+        ? tag.baseName + '-u-ca-' + calendar
+        : tag.baseName;
     };
     // Each live language in each region and in none, and each format chosen (which stands for the language).
     const asked = [
@@ -2248,7 +2377,7 @@ describe('digits', () => {
         expect(dateIn(locale), locale).to.equal(dateIn(before(locale, calendar)));
       }
     }
-  }).timeout(30000);
+  }).timeout(120000);
 
   it('read back every number it writes, in every format and digits', () => {
     for (const format of regions.FORMAT_LOCALES) {

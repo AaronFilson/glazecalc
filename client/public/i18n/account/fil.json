@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Mag-sign in",
+    "keepHeading": "Itago ang gawa mo",
+    "signUpHeading": "Gumawa ng account",
+    "signInLead": "Maligayang pagbabalik sa notebook ng glaze.",
+    "keepLead": "Itago ang lahat ng ginawa bilang {name}: magdagdag ng email at password. Libre pa rin ito.",
+    "signUpLead": "Libre. Nananatiling pribado sa account ang mga recipe, material at tala.",
+    "trialNote": "May account na? Ang pag-sign in ay nagdadala ng ginawa bilang {name} sa account. Bago rito? <signup>Gumawa ng account</signup> para maitago ito sa halip.",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "Hindi bababa sa 8 character.",
+    "confirmation": "Kumpirmahin ang password",
+    "keepSignedIn": "Panatilihin akong naka-sign in sa device na ito",
+    "passwordMissing": "Maglagay ng password.",
+    "createAccount": "Gumawa ng account",
+    "signIn": "Sign in",
+    "haveAccount": "May account na? <signin>Mag-sign in</signin>",
+    "privacy": "Ang email mo at ang mga sine-save ay ginagamit lamang para patakbuhin ang account, at nakaimbak sa Amazon Web Services sa US. <privacy>Paano hinahawakan ng Glazecalc ang data</privacy>",
+    "terms": "Sa paggawa ng account, sumasang-ayon ka sa <terms>Mga tuntunin ng paggamit</terms>.",
+    "dataNotice": "Libre at open-source na proyekto ang Glazecalc, at nakaimbak ang mga account sa mga server sa Estados Unidos. Maaaring basahin ang mga gabay at subukan ang calculator nang walang account, o patakbuhin ang sariling kopya. Sariling desisyon ang paggawa ng account dito, at walang pananagutang tinatanggap ang proyekto para dito. <where>Saan itinatago ang account, at ang pagpili</where>",
+    "forgot": "Nakalimutan ang password? I-reset ito",
+    "newHere": "Bago rito? <signup>Gumawa ng libreng account</signup>",
+    "signUpFailed": "Error: hindi magawa ang account.",
+    "signInFailed": "Error: hindi makapag-sign in.",
+    "or": "o",
+    "passkeySignIn": "Mag-sign in gamit ang passkey",
+    "passkeyHint": "Gumagamit ang passkey ng fingerprint, mukha o screen lock sa halip na password. Magdagdag ng isa sa account page."
+  },
+  "secondStep": {
+    "heading": "Two-step sign-in",
+    "signingInAs": "Tama ang password. Isa pang hakbang para mag-sign in bilang {email}.",
+    "leadCode": "Buksan ang authenticator app at ilagay ang code na ipinapakita nito para sa Glazecalc.",
+    "leadPasskey": "Gamitin ang passkey para tapusin ang pag-sign in.",
+    "leadRecovery": "Maglagay ng isa sa mga recovery code na na-save noong in-on ang two-step sign-in. Isang beses lang gumagana ang bawat code.",
+    "code": "Code mula sa authenticator app",
+    "codeHint": "{digits} digit. Bagong code ang lumalabas kada 30 segundo.",
+    "codeFormat": "Maglagay ng {digits}-digit na code mula sa authenticator app.",
+    "recoveryCode": "Recovery code",
+    "recoveryHint": "Ganito ang itsura: abcde-12345.",
+    "recoveryMissing": "Maglagay ng isa sa mga recovery code.",
+    "finish": "Tapusin ang pag-sign in",
+    "usePasskey": "Gumamit ng passkey",
+    "noPasskeysHere": "Hindi kayang gumamit ng passkey ng browser na ito. Gumamit ng ibang paraan sa ibaba, o mag-sign in sa device na kaya nito.",
+    "useRecovery": "Gumamit ng recovery code sa halip",
+    "useApp": "Gamitin ang authenticator app sa halip",
+    "startOver": "Magsimula muli",
+    "reloadNote": "Naghihintay ang hakbang na ito nang {minutes} minuto. Kung umalis o mag-reload sa pahinang ito, kailangang ilagay muli ang password.",
+    "expired": "Masyadong natagalan ang pag-sign in. Maglagay muli ng password."
+  },
+  "passkey": {
+    "cancelled": "Hindi ginamit ang passkey: kinansela o nag-time out ang kahilingan, o walang passkey ang device na ito para sa Glazecalc. Subukan ulit, o gumamit ng ibang paraan.",
+    "registered": "Nasa account na ang passkey na ito.",
+    "browserFailed": "Hindi magamit ng browser na ito ang passkey. Subukan ulit, o gumamit ng ibang paraan."
+  },
+  "forgot": {
+    "heading": "I-reset ang password",
+    "checkInbox": "Tingnan ang inbox at junk folder. Kung walang dumating, suriin ang address at humiling ulit.",
+    "intro": "Maglagay ng email para sa account, at magpapadala kami ng link para pumili ng bagong password.",
+    "email": "Email:",
+    "send": "Ipadala ang reset link",
+    "back": "Bumalik sa sign in",
+    "failed": "Error: hindi maipadala ang reset email. Subukan ulit."
+  },
+  "reset": {
+    "heading": "Pumili ng bagong password",
+    "signIn": "Sign in",
+    "incomplete": "Kailangan ng pahinang ito ang link mula sa email ng pag-reset ng password, at kulang ang isang ito.",
+    "askAgain": "Humiling ng bagong link",
+    "password": "Bagong password:",
+    "confirmation": "Kumpirmahin ang bagong password:",
+    "save": "I-save ang bagong password",
+    "hint": "Hindi bababa sa 8 character. Ma-sisign out ang bawat device na naka-sign in sa account.",
+    "failed": "Error: hindi mapalitan ang password. Subukan ulit.",
+    "secondStep": "Kung gumagamit ng two-step sign-in ang account, kailangan mo pa rin ang authenticator app, passkey o recovery code para mag-sign in."
+  },
+  "account": {
+    "trialTitle": "Trial",
+    "trialLead": "Sinusubukan ang Glazecalc bilang {name}.",
+    "keepHeading": "Itago ang gawa",
+    "keepText": "Mabubura ang trial na ito at ang lahat ng nasa loob nito sa {date}. Gumawa ng libreng account para itago ang mga ito: mananatili ang mga recipe, material at tala, at mananatiling display name ang {name}.",
+    "createAccount": "Gumawa ng account",
+    "title": "Account",
+    "signedInAs": "Naka-sign in bilang {email}.",
+    "contents": "Sa pahinang ito",
+    "changeHeading": "Palitan ang password",
+    "current": "Kasalukuyang password",
+    "currentMissing": "Maglagay ng kasalukuyang password.",
+    "password": "Bagong password",
+    "passwordHint": "Hindi bababa sa 8 character. Ma-sisign out ang ibang device na naka-sign in sa account na ito.",
+    "confirmation": "Kumpirmahin ang bagong password",
+    "change": "Palitan ang password",
+    "changeFailed": "Error: hindi mapalitan ang password. Subukan ulit.",
+    "deleteHeading": "Burahin ang account",
+    "deleteText": "Inaalis nito ang account at ang lahat ng sine-save: mga recipe, material, additive, tala, firing log at payo. Hindi ito mababawi.",
+    "deletePassword": "Password para kumpirmahin",
+    "deletePasswordMissing": "Maglagay ng password para kumpirmahin.",
+    "delete": "Burahin ang account",
+    "deleteFailed": "Error: hindi mabura ang account. Subukan ulit.",
+    "unverifiedHeading": "Kumpirmahin ang email",
+    "unverifiedText": "Nagpadala kami ng link sa {email} noong ginawa ang account na ito. Buksan ito para kumpirmahing sa iyo ang address. Hanggang doon, ipinapadala lamang namin dito ang mail kapag hiniling, gaya ng pag-reset ng password.",
+    "resend": "Ipadala muli ang link",
+    "resendFailed": "Error: hindi maipadala ang link. Subukan ulit.",
+    "emailHeading": "Palitan ang email",
+    "emailText": "Nagpapadala kami ng link sa bagong address, at nagbabago ang email kapag binuksan ito. Sinasabihan din namin ang kasalukuyang address. Ma-sisign out ang bawat device na naka-sign in sa account na ito.",
+    "newEmail": "Bagong email",
+    "emailPassword": "Password para kumpirmahin",
+    "emailSend": "Ipadala ang link",
+    "emailFailed": "Error: hindi maipadala ang link. Subukan ulit.",
+    "signOutHeading": "Sign out sa lahat ng lugar",
+    "signOutText": "Nagsa-sign out sa bawat device, kasama ang kasalukuyan, at humihinto ang iyong access token at mga link ng pagbabahagi. Gamitin ito kung nawala ang isang device o sa palagay mo ay may ibang may hawak ng sign-in mo.",
+    "signOutButton": "Sign out sa lahat ng lugar",
+    "signOutFailed": "Error: hindi makapag-sign out. Subukan ulit.",
+    "confirmStep": "Naka-on ang two-step sign-in, kaya kumpirmahin munang ikaw ito: ang password at ang ikalawang hakbang."
+  },
+  "mfa": {
+    "heading": "Two-step sign-in",
+    "intro": "Humingi ng ikalawang hakbang kapag nag-sign in, bukod sa password: code mula sa authenticator app, o passkey. Kaya kahit may makaalam ng password, hindi pa rin makakapasok.",
+    "loadFailed": "Hindi ma-load ang two-step sign-in. Pakireload ang pahina.",
+    "on": "Naka-on ang two-step sign-in.",
+    "onText": "Nag-sisign in ka gamit ang password at ikalawang hakbang, o gamit ang passkey lamang.",
+    "off": "Naka-off ang two-step sign-in.",
+    "badgeOn": "Naka-on",
+    "badgeOff": "Naka-off",
+    "offText": "Para i-on ito, mag-set up ng authenticator app o magdagdag ng passkey.",
+    "confirmEmailFirst": "Kumpirmahin muna ang email, sa itaas. Ginagamit namin ito para ipaalam ang mga pagbabago sa paraan ng pag-sign in, at tumulong kung mawala ang ikalawang hakbang.",
+    "appHeading": "Authenticator app",
+    "appText": "Nagpapakita ang app sa telepono o password manager ng bagong code kada 30 segundo, na ilalagay kapag nag-sign in.",
+    "addApp": "Mag-set up ng authenticator app",
+    "removeApp": "Alisin ang authenticator app",
+    "added": "Naidagdag noong {date}.",
+    "lastUsed": "Huling ginamit noong {date}.",
+    "notUsed": "Hindi pa nagagamit.",
+    "passkeysHeading": "Mga passkey",
+    "passkeysText": "Nagsa-sign in ka ng passkey gamit ang fingerprint, mukha o screen lock, sa device na ito o sa telepono. Maaari itong maging ikalawang hakbang, o mag-sign in nang mag-isa, nang walang password.",
+    "noPasskeysHere": "Hindi kayang gumawa o gumamit ng passkey ng browser na ito. Subukan ang ibang browser o device.",
+    "addPasskey": "Magdagdag ng passkey",
+    "removePasskey": "Alisin ang passkey",
+    "rename": "Palitan ang pangalan",
+    "remove": "I-remove",
+    "renameLabel": "Bagong pangalan para sa \"{name}\"",
+    "saveName": "I-save ang pangalan",
+    "name": "Pangalan para sa passkey",
+    "nameHint": "Para magkaiba ang mga passkey, gaya ng \"Laptop\" o \"Phone\".",
+    "nameCheck": "Bigyan ng pangalan ang passkey na 1 hanggang {most} character.",
+    "passkeyLimit": "May {most} passkey ka na, ang pinakamarami na kayang taglayin ng account. Mag-remove ng isa para makapagdagdag ng iba.",
+    "codesTitle": "Mga recovery code",
+    "codesLeft": "{count, plural, one {# sa {total} recovery code ang natitira.} other {# sa {total} recovery code ang natitira.}} Kung hindi magamit ang app o passkey, nagsa-sign in ang code sa halip. Isang beses lang gumagana ang bawat code.",
+    "codesLow": "Gumawa ng bagong code sa lalong madaling panahon. Kapag naubos ang mga ito at nawala ang app at passkey, hindi makakapag-sign in.",
+    "newCodes": "Gumawa ng bagong recovery code",
+    "offHeading": "Pag-off nito",
+    "offWhat": "Mananatiling naka-on ang two-step sign-in habang may authenticator app o passkey. Ang pag-alis ng huli sa kanila ay nag-o-off nito, at pagkatapos:",
+    "offPassword": "Password lamang ang kailangan sa pag-sign in, kaya sinumang makaalam nito ay makakapag-sign in.",
+    "offCodes": "Hihinto sa paggana ang mga recovery code mo.",
+    "offSignOut": "Ma-sisign out ang bawat ibang device na naka-sign in sa account mo. Mananatiling naka-sign in ang isang ito.",
+    "offEmail": "Magpapadala kami ng email na naka-off na ito.",
+    "offRemoveApp": "I-off ang two-step sign-in (inaalis ang app)",
+    "offRemoveAppFirst": "Alisin ang app para simulan ang pag-off nito",
+    "offPasskeys": "{count, plural, =1 {Para i-off ito, alisin ang passkey mo sa ilalim ng Passkeys, sa itaas.} one {Para i-off ito, alisin ang # passkey sa ilalim ng Passkeys, sa itaas.} other {Para i-off ito, alisin ang # passkey sa ilalim ng Passkeys, sa itaas.}}",
+    "offPasskeysToo": "{count, plural, =1 {May passkey ka rin: alisin ito sa ilalim ng Passkeys, sa itaas, pati ang app.} one {May # passkey ka rin: alisin ang mga ito sa ilalim ng Passkeys, sa itaas, pati ang app.} other {May # passkey ka rin: alisin ang mga ito sa ilalim ng Passkeys, sa itaas, pati ang app.}}",
+    "addAppText": "Para mag-set up ng authenticator app, kumpirmahin muna ang pagkakakilanlan.",
+    "removeAppText": "Para alisin ang authenticator app, kumpirmahin ang pagkakakilanlan.",
+    "addPasskeyText": "Pangalanan ang passkey at kumpirmahin ang pagkakakilanlan. Pagkatapos, hihingin ng browser na gumawa ng passkey.",
+    "removePasskeyText": "Para alisin ang passkey na \"{name}\", kumpirmahin ang pagkakakilanlan.",
+    "newCodesText": "Papalitan ng bagong code ang mga luma, na hihinto sa paggana. Kumpirmahin ang pagkakakilanlan.",
+    "lastFactor": "Ito ang huli mong ikalawang hakbang, kaya mao-off ang two-step sign-in at hihinto sa paggana ang mga recovery code.",
+    "continue": "Magpatuloy",
+    "cancel": "Kanselahin",
+    "password": "Password",
+    "factorLegend": "At ang ikalawang hakbang",
+    "passkeyNext": "Hihingin ng browser ang passkey mo kapag nagpatuloy.",
+    "passkeyReadyText": "Salamat. Ngayon gawin ang passkey na \"{name}\": kapag pinindot ang button, hihingin ng browser ang fingerprint, mukha o screen lock, o ang telepono. Kung hindi ito gumana, maaaring subukan ulit sa loob ng {minutes} minuto nang hindi kinukumpirma muli.",
+    "passkeyCreate": "Ngayon idagdag ang passkey",
+    "useApp": "Gamitin ang authenticator app sa halip",
+    "usePasskey": "Gumamit ng passkey sa halip",
+    "useRecovery": "Gumamit ng recovery code sa halip",
+    "failed": "Error: hindi magawa ang pagbabago. Subukan ulit.",
+    "setupHeading": "Mag-set up ng authenticator app",
+    "setupOpen": "Buksan ang authenticator app at piliing magdagdag ng account.",
+    "setupScan": "I-scan ang QR code na ito gamit ang app, o i-type ang key.",
+    "setupTap": "Pindutin ang button para idagdag ang Glazecalc sa authenticator app o password manager sa teleponong ito.",
+    "showQr": "Ipakita ang QR code, para mag-set up sa ibang device",
+    "setupScanOther": "I-scan ito gamit ang authenticator app sa ibang device.",
+    "qrAlt": "QR code para idagdag ang Glazecalc sa authenticator app",
+    "key": "Key",
+    "copyKey": "Kopyahin ang key",
+    "openInApp": "Idagdag sa authenticator app sa device na ito",
+    "clipboardNote": "Maaaring manatili ang kinopyang teksto sa clipboard history at makarating sa iba mong device. I-paste ito nang diretso sa password manager, saka burahin ang clipboard history.",
+    "setupCode": "Ilagay ang {digits}-digit na code na ipinapakita ngayon ng app para sa Glazecalc",
+    "setupFinish": "Tapusin ang pag-set up",
+    "codesHeading": "Mga recovery code",
+    "codesText": "Itago ang mga ito sa ligtas na lugar, gaya ng password manager, o i-print at itago kasama ng mga papel. Kung hindi magamit ang app o passkey, nag-sisign in ang code sa halip. Isang beses lang gumagana ang bawat code. Ipinapakita lamang ang mga ito ngayon.",
+    "print": "I-print ang mga code",
+    "printNote": "Isang beses lang gumagana ang bawat code. Itago ang pahinang ito sa ligtas na lugar.",
+    "download": "I-download bilang text file",
+    "copy": "Kopyahin ang mga code",
+    "copied": "Nakopya.",
+    "copyFailed": "Hindi makopya. Piliin ang teksto at kopyahin ito.",
+    "saved": "Na-save ko na sila",
+    "fileTitle": "Mga recovery code ng Glazecalc para sa {email}",
+    "fileNote": "Isang beses lang gumagana ang bawat code. Itago ang file sa ligtas na lugar."
+  },
+  "export": {
+    "heading": "I-download ang data",
+    "text": "I-save ang kopya ng lahat ng hawak ng account bilang isang file: ang mga detalye, setting, material na nasa kamay, recipe, material, additive, tala, firing log, payo at Trash. Hindi kasama ang password. Itago ang file sa pribadong lugar, dahil nasa loob nito ang lahat ng naka-save.",
+    "json": "I-download ang lahat (JSON)",
+    "csvText": "O mag-save ng spreadsheet ng mga recipe lamang o ng sariling material lamang, na mabubuksan sa Excel, Numbers o Sheets.",
+    "recipes": "Mga recipe (CSV)",
+    "materials": "Mga material (CSV)"
+  },
+  "import": {
+    "heading": "I-import ang data",
+    "text": "Ilipat ang mga record mula sa Glazecalc data file (ang JSON file mula sa Download my data) papunta sa account na ito: mula sa ibang account, o kopyang na-save. Nakikita mo kung ano ang laman bago magdagdag ng anuman.",
+    "never": "Mga record lamang ang i-import, at kung pipiliin, mga setting, presyo at material na nasa kamay. Hindi kailanman ang account, email nito, mga paraan ng sign-in, access token, link ng pagbabahagi, kasaysayan o Trash.",
+    "choose": "Pumili ng Glazecalc data file (.json)",
+    "tooBig": "Mas malaki sa 20 MB ang file na ito, ang pinakamalaking kayang i-import nang isang beses.",
+    "notJson": "Hindi mabasa ang file na ito. Pumili ng JSON file mula sa Download my data.",
+    "previewFailed": "Hindi mabasa ang file na ito. Subukan ulit.",
+    "previewHeading": "Ano ang laman ng file na ito",
+    "row": "{what}: {new} ang idadagdag, {identical} ang nandito na (nilaktawan), {similar} na may kaparehong pangalan sa isa sa iyo",
+    "kinds": {
+      "recipes": "{count, plural, one {# recipe} other {# recipe}}",
+      "materials": "{count, plural, one {# material} other {# material}}",
+      "additives": "{count, plural, one {# additive} other {# additive}}",
+      "firing": "{count, plural, one {# firing log} other {# firing log}}",
+      "notes": "{count, plural, one {# entry sa notebook} other {# entry sa notebook}}",
+      "advice": "{count, plural, one {# payo} other {# payo}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# sangkap ang nagbabanggit ng material na wala sa file. Itinatago nito ang analysis nito, pero hindi na ito nakakabit sa material.} other {# sangkap ang nagbabanggit ng mga material na wala sa file. Itinatago nila ang analysis nila, pero hindi na sila nakakabit sa material.}}",
+      "firingLinkDropped": "{count, plural, one {# link sa firing log na wala sa file ay inaalis.} other {# link sa mga firing log na wala sa file ay inaalis.}}",
+      "noteUnlinked": "{count, plural, one {# entry sa notebook ay tungkol sa record na wala sa file. Itinatago ito bilang pangkalahatang entry.} other {# entry sa notebook ay tungkol sa mga record na wala sa file. Itinatago ang mga ito bilang pangkalahatang entry.}}",
+      "keyDropped": "{count, plural, one {# presyo o material na nasa kamay ang nagbabanggit ng material na wala sa file, at inalis.} other {# presyo o material na nasa kamay ang nagbabanggit ng mga material na wala sa file, at inalis.}}"
+    },
+    "similarHeading": "Parehong pangalan, magkaibang laman",
+    "similarText": "Ang mga ito ay may pangalang kapareho ng record na mayroon ka na, pero hindi pareho ang laman. Pumili para sa bawat isa kung ano ang gagawin.",
+    "replaceNote": "Ang Replace ay inilalagay ang bersyon ng file kapalit ng sa iyo. Nananatili ang bersyon mo sa kasaysayan ng record, kaya maibabalik mo ito.",
+    "allBoth": "Panatilihin ang dalawa para sa lahat",
+    "allSkip": "Laktawan lahat",
+    "allReplace": "Palitan lahat",
+    "choiceBoth": "Panatilihin ang dalawa",
+    "choiceSkip": "Laktawan",
+    "choiceReplace": "Palitan ang sa akin",
+    "yours": "Sa iyo: {title}",
+    "untitled": "Walang pamagat",
+    "chooseEach": "Pumili kung ano ang gagawin sa bawat record na may kaparehong pangalan ng sa iyo.",
+    "optionsHeading": "Kunin din mula sa file",
+    "optPreferences": "{count, plural, one {# setting, kapalit ng sa akin} other {# setting, kapalit ng sa akin}}",
+    "optPrices": "{count, plural, one {# presyo ng material; mananaig ang presyo ng file para sa material na may presyo rin sa akin} other {# presyo ng material; mananaig ang presyo ng file para sa material na may presyo rin sa akin}}",
+    "optShelf": "{count, plural, one {# material na nasa kamay, idinagdag sa akin} other {# material na nasa kamay, idinagdag sa akin}}",
+    "overLimit": "Magdadagdag ito ng {count} record, pero may puwang pa ang account para sa {room} pa. Pakitanggal ang ilang record, o laktawan ang ilan sa mga ito.",
+    "nothingNew": "Nandito na ang lahat ng nasa file na ito.",
+    "import": "I-import",
+    "cancel": "Pumili ng ibang file",
+    "importFailed": "Hindi gumana ang import. Walang na-import. Subukan ulit.",
+    "problemRow": "{kind, select, recipes {Recipe} materials {Material} additives {Additive} firing {Firing log} notes {Entry sa notebook} advice {Payo} other {Record}} {number} {title}: {reason}",
+    "problemNotObject": "hindi record",
+    "problemMissing": "Kulang ang {field}",
+    "problemInvalid": "Hindi wasto ang {field}",
+    "doneHeading": "Tapos na ang import",
+    "doneRow": "{what}: {added} ang naidagdag, {replaced} ang napalitan, {skipped} ang nilaktawan",
+    "undoText": "Maaari mong bawiin ang import na ito hanggang {date}. Inaalis ng undo ang lahat ng idinagdag nito, kasama ang anumang pagbabago sa mga record na iyon mula noon, at ibinabalik ang napalitan.",
+    "undo": "Bawiin ang import na ito",
+    "undone": "Nabawi ang import.",
+    "undoFailed": "Hindi mabawi ang import. Subukan ulit.",
+    "again": "Mag-import ng ibang file"
+  },
+  "trash": {
+    "heading": "Trash",
+    "text": "Ang inalis mo sa notebook ay naghihintay sa Trash nang 30 araw. Ibalik ito mula roon, o burahin nang tuluyan.",
+    "open": "Buksan ang Trash"
+  },
+  "shared": {
+    "heading": "Mga ibinahaging recipe",
+    "text": "Ang mga recipe na ibinabahagi mo sa link, na mababasa ng sinumang may link nang walang account. Ipinapakita ang link isang beses lang, kapag ginawa ito, kaya hindi ito maipapakita rito. Para magbahagi muli ng recipe, gumawa ng bagong link sa ilalim ng More ng recipe.",
+    "since": "Ibinabahagi mula {date}",
+    "notesShown": "Ipinapakita ang mga tala",
+    "notesHidden": "Hindi ipinapakita ang mga tala",
+    "untitled": "Walang pamagat na recipe",
+    "stop": "Itigil ang pagbabahagi",
+    "stopName": "Itigil ang pagbabahagi ng {name}",
+    "stopped": "Hindi na ibinabahagi ang {name}. Hindi na gumagana ang link nito.",
+    "stopFailed": "Hindi gumana iyon. Subukan ulit.",
+    "fetchFailed": "Hindi ma-load ang mga ibinahagi mong recipe. Subukan ulit.",
+    "none": "Wala kang ibinabahaging recipe."
+  },
+  "settings": {
+    "heading": "Mga setting",
+    "intro": "Naka-save sa account, kaya nananatili ang mga ito sa bawat device.",
+    "saveFailed": "Hindi ma-save ang setting. Subukan ulit.",
+    "language": {
+      "legend": "Wika",
+      "help": "Ang wika ng app, ng mga gabay at ng mga email mo. Kapag binago ito, bubuksan ang pahinang ito sa wikang iyon.",
+      "saved": "Na-save: {language}."
+    },
+    "region": {
+      "legend": "Saan ka nagtatrabaho",
+      "none": {
+        "label": "Hindi pinili",
+        "saved": "Na-save: walang piniling rehiyon; susundin ng default ang browser."
+      },
+      "saved": "Na-save: {region}.",
+      "help": "Ang mga material na ibinebenta roon, at ang mga default para sa mga numero, petsa, temperatura at cone sa ibaba. Hanggang may pipiliin, susundin nila ang wika ng browser."
+    },
+    "format": {
+      "legend": "Mga numero at petsa",
+      "auto": {
+        "label": "Ayon sa wika at rehiyon",
+        "saved": "Na-save: mga numero at petsa ayon sa pagsusulat ng wika at rehiyon."
+      },
+      "saved": "Na-save: mga numero at petsa gaya sa {language}.",
+      "help": "Paano isinusulat ang mga numero at petsa: 12,345.6 o 12.345,6, at ang ayos ng araw at buwan."
+    },
+    "calendar": {
+      "legend": "Kalendaryo",
+      "help": "Ang kalendaryong ipinapakitaan ng mga petsa. Ang mga petsang tina-type ay nananatili sa Gregorian na kalendaryo.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "Na-save: ipinapakita ang mga petsa sa Gregorian na kalendaryo."
+      },
+      "buddhist": {
+        "label": "Panahong Budista ng Thailand",
+        "saved": "Na-save: ipinapakita ang mga petsa sa panahong Budista ng Thailand."
+      },
+      "japanese": {
+        "label": "Panahong Hapones",
+        "saved": "Na-save: ipinapakita ang mga petsa ayon sa panahong Hapones."
+      }
+    },
+    "digits": {
+      "legend": "Mga digit",
+      "help": "Ang mga digit na ginagamit sa pagpapakita ng mga numero. May sariling digit ang ilang wika, gaya ng Arabic, Bengali at Hindi, at ang lugar kung nasaan ka ang nagpapasya kung alin ang karaniwan. Maaari kang mag-type ng numero gamit ang alinman.",
+      "auto": {
+        "label": "Ayon sa karaniwan sa lugar",
+        "saved": "Na-save: mga digit ayon sa karaniwan sa lugar."
+      },
+      "western": {
+        "label": "Western na digit, 0–9",
+        "saved": "Na-save: ipinapakita ang mga numero gamit ang digit na 0–9."
+      },
+      "native": {
+        "label": "Sariling digit ng wika, kung mayroon",
+        "saved": "Na-save: ipinapakita ang mga numero gamit ang sariling digit ng wika, kung mayroon."
+      }
+    },
+    "decimalMark": {
+      "legend": "Pag-type ng halaga",
+      "either": {
+        "label": "Kuwit o tuldok para sa decimal",
+        "example": "12,5 o 12.5",
+        "saved": "Na-save: maaaring i-type ang mga halaga gamit ang kuwit o tuldok."
+      },
+      "comma": {
+        "label": "Kuwit para sa decimal",
+        "saved": "Na-save: ang mga halaga ay tina-type gamit ang kuwit para sa decimal."
+      },
+      "point": {
+        "label": "Tuldok para sa decimal",
+        "saved": "Na-save: ang mga halaga ay tina-type gamit ang tuldok para sa decimal."
+      },
+      "help": "Sa alinman sa dalawa, ang halagang gaya ng 1,250 ay binabasa ayon sa pagsusulat ng numero sa itaas."
+    },
+    "temperature": {
+      "legend": "Temperatura",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Na-save: temperatura sa °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Na-save: temperatura sa °F."
+      },
+      "help": "Hanggang may pipiliin, susundin nito ang rehiyon: °F sa Estados Unidos, °C sa iba pang lugar."
+    },
+    "cones": {
+      "legend": "Pagpapaputok",
+      "orton": {
+        "label": "Orton cone",
+        "example": "cone 04, cone 6",
+        "saved": "Na-save: pagpapaputok ayon sa Orton cone."
+      },
+      "sk": {
+        "label": "SK cone, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Na-save: pagpapaputok ayon sa SK cone."
+      },
+      "temperature": {
+        "label": "Temperatura, bilang programa ng kiln controller",
+        "saved": "Na-save: pagpapaputok ayon sa temperatura."
+      },
+      "help": "Hanggang may pipiliin, susundin nito ang rehiyon: Orton cone sa US, UK, Ireland, Australia at New Zealand, SK cone sa Japan, temperatura sa natitirang bahagi ng Europa."
+    },
+    "density": {
+      "legend": "Density ng glaze",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "Na-save: density ng glaze bilang specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, mula sa hydrometer",
+        "saved": "Na-save: density ng glaze sa degrees Baumé."
+      },
+      "pint": {
+        "label": "Pint weight, ang onsa sa isang imperial pint",
+        "saved": "Na-save: density ng glaze bilang pint weight."
+      },
+      "help": "Paano ibinibigay ng mga gabay ang kapal ng glaze. Hanggang may pipiliin, susundin nito ang rehiyon: degrees Baumé sa Italy at Japan, specific gravity sa iba pang lugar."
+    },
+    "currency": {
+      "legend": "Currency para sa mga presyo",
+      "help": "Nasa currency na ito ang mga presyong ibinibigay mo para sa mga material, at ang gastos ng isang batch. Hindi nito kinokonberte ang mga presyong naibigay mo na. Hanggang may pipiliin, susundin nito ang rehiyon.",
+      "saved": "Na-save: mga presyo sa {currency}.",
+      "notConverted": "Hindi kinonberte ang mga naka-imbak na presyo: ang mga numerong ibinigay mo pa rin ang mga ito."
+    },
+    "theme": {
+      "legend": "Light o dark",
+      "system": {
+        "label": "Ayon sa setting ng device",
+        "saved": "Na-save: light o dark ayon sa setting ng bawat device."
+      },
+      "light": {
+        "label": "Light",
+        "saved": "Na-save: laging light."
+      },
+      "dark": {
+        "label": "Dark",
+        "saved": "Na-save: laging dark."
+      },
+      "help": "Laging itim sa puti ang mga naka-print na recipe."
+    },
+    "palette": {
+      "legend": "Mga kulay",
+      "saved": "Na-save: mga button at link na {palette}.",
+      "help": "Para sa mga button, link at tab, pinangalanan ayon sa glaze. Madaling basahin ang bawat isa sa light at sa dark."
+    },
+    "weightUnit": {
+      "legend": "Timbang ng batch",
+      "grams": {
+        "label": "Gramo",
+        "saved": "Na-save: nasa gramo ang timbang ng batch."
+      },
+      "pounds": {
+        "label": "Pounds at onsa",
+        "saved": "Na-save: nasa pounds at onsa ang timbang ng batch."
+      },
+      "help": "Para sa mga naka-print na batch."
+    },
+    "gramPrecision": {
+      "legend": "Gramo sa mga naka-print na batch",
+      "single": {
+        "label": "Hanggang ikasampung bahagi ng gramo",
+        "saved": "Na-save: ipinapakita ang gramo hanggang ikasampu."
+      },
+      "full": {
+        "label": "Buong katumpakan",
+        "saved": "Na-save: ipinapakita ang gramo nang buo, hanggang 5 decimal place."
+      },
+      "help": "Hanggang ikasampu, ang halagang mas mababa sa 10 g ay nagpapakita pa rin ng ikasandaan (2.35 g), para sa mga colorant sa maliliit na test batch."
+    },
+    "lead": {
+      "legend": "Lead",
+      "off": {
+        "label": "Off: hindi kailanman idaragdag o imumungkahi ang lead sa recipe",
+        "saved": "Na-save: hindi kailanman idinaragdag o iminumungkahi ang lead sa recipe."
+      },
+      "on": {
+        "label": "On: maaaring idagdag at imungkahi ang mga material na may lead",
+        "saved": "Na-save: maaaring idagdag at imungkahi ang mga material na may lead."
+      },
+      "help": "Nakalalason ang lead kapag nalanghap o nalunok at naiipon ito sa katawan, at maaaring ilabas ito ng glaze na may lead sa pagkain at inumin; walang kalkulasyong makapagsasabi kung ginagawa ito ng isang pirasong napaputok. Kapag Off, nagbubukas pa rin nang gaya ng dati ang mga recipe na may lead na.",
+      "warning": "Gamitin ang lead bilang frit lamang, hindi kailanman bilang hilaw na red, white o yellow lead o litharge. Haluin itong basa, hindi kailanman i-spray, magsuot ng respirator at linisin nang basa. Panatilihing malayo sa pagkain at inumin ang ware na may lead na glaze, maliban kung nakapasa ang laboratory leach test ng napaputok na piraso.",
+      "turnOn": "I-on ang lead",
+      "keepOff": "Panatilihing naka-off"
+    },
+    "englishTerms": {
+      "legend": "Mga terminong Ingles",
+      "off": {
+        "label": "Off",
+        "saved": "Na-save: walang ipinapakitang terminong Ingles."
+      },
+      "on": {
+        "label": "Ipakita ang Ingles pagkatapos ng mahahalagang termino",
+        "saved": "Na-save: ipinapakita ang Ingles pagkatapos ng mahahalagang termino."
+      },
+      "help": "Para sa pagbabasa ng mga sanggunang Ingles, gaya ng Digitalfire, sa tabi nito: makakakuha ng Ingles sa loob ng bracket ang mahahalagang termino."
+    },
+    "notice": {
+      "legend": "Abiso ng pagsasalin",
+      "shown": {
+        "label": "Ipinapakita",
+        "saved": "Na-save: ipinapakita ang abiso."
+      },
+      "hidden": {
+        "label": "Nakatago",
+        "saved": "Na-save: nakatago ang abiso. Nananatili ang isang linya nito sa mga safety guide.",
+        "savedPlain": "Na-save: nakatago ang abiso. Nananatili ang isang linya nito sa itaas ng bawat pahina."
+      },
+      "help": "Ang tala sa itaas ng bawat pahina na nagsasabing isinalin ito ng AI, kasama ang paraan ng pagmumungkahi ng pagwawasto."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Kumpirmahin ang email",
+    "intro": "Pindutin ang button para kumpirmahin ang address na ito.",
+    "confirm": "Kumpirmahin",
+    "incomplete": "Kailangan ng pahinang ito ang link mula sa email ng kumpirmasyon, at kulang ang isang ito.",
+    "account": "Account",
+    "signIn": "Sign in",
+    "failed": "Error: hindi makumpirma ang address. Subukan ulit."
+  },
+  "providers": {
+    "continueGoogle": "Magpatuloy gamit ang Google",
+    "continueGithub": "Magpatuloy gamit ang GitHub",
+    "continueMicrosoft": "Mag-sign in gamit ang Microsoft",
+    "failed": "Hindi gumana ang pag-sign in. Subukan ulit.",
+    "heading": "Google, GitHub at Microsoft",
+    "intro": "Ikonekta ang account sa Google, GitHub o Microsoft para mag-sign in gamit ito. Ang id lamang ng account ang itinatago ng Glazecalc mula rito, hindi kailanman ang pangalan, larawan o anumang iba pa, at hihingin pa rin ng two-step sign-in ang ikalawang hakbang nito.",
+    "passwordless": "Walang password ang account na ito. Para baguhin ang email, two-step sign-in o ang mga paraan ng pag-sign in, o para burahin ang account, kinukumpirma mong ikaw ito sa pamamagitan ng muling pag-sign in gamit ang Google, GitHub o Microsoft, alinman ang nakakonekta mo. Maaari ka ring magtakda ng password.",
+    "setPassword": "I-email sa akin ang link para magtakda ng password",
+    "setPasswordUnlinks": "Ang pagtatakda ng password gamit ang link sa email ay nag-aalis din ng koneksyon sa Google, GitHub at Microsoft. Maaari mo silang ikonekta muli pagkatapos.",
+    "setPasswordFailed": "Hindi maipadala ang link. Subukan ulit.",
+    "confirmFirst": "Kumpirmahin muna ang email, gamit ang link na ipinadala namin, para makakonekta ang Google, GitHub o Microsoft.",
+    "linkedOn": "Nakakonekta noong {date}",
+    "notLinked": "Hindi nakakonekta",
+    "link": "Ikonekta ang {provider}",
+    "unlink": "Alisin ang koneksyon sa {provider}",
+    "linkFailed": "Hindi maikonekta. Subukan ulit.",
+    "reauthIntro": "Walang password ang account na ito, kaya kumpirmahin ang pagkakakilanlan sa pamamagitan ng muling pag-sign in. Pagkatapos, gawin ang pagbabago sa loob ng 5 minuto.",
+    "reauthButton": "Mag-sign in muli gamit ang {provider}",
+    "reauthHeld": "Muling nag-sign in gamit ang {provider}. Makakagawa ka ng isang pagbabago nang walang password sa susunod na 5 minuto.",
+    "reauthFirst": "Mag-sign in muna muli, gamit ang isa sa mga button sa itaas.",
+    "reauthFailed": "Hindi masimulan ang muling pag-sign in. Subukan ulit."
+  },
+  "apps": {
+    "title": "Mga konektadong app",
+    "lead": "Ang mga assistant, script at app na maaaring makaabot sa mga record mo. Tingnan ang ginawa ng bawat isa, ibalik ang inilipat nito sa Trash, at itigil ito anumang oras.",
+    "listHeading": "Ang mga konektadong app at access token mo",
+    "listLabel": "Mga konektadong app at access token",
+    "makeToken": "Gumawa ng access token",
+    "none": "Walang nakakonekta sa account.",
+    "loadFailed": "Hindi ma-load ang mga konektadong app. Pakireload ang pahina para subukan ulit.",
+    "kindToken": "Access token",
+    "kindOauth": "Konektadong app",
+    "clientHost": "Address ng app: {host}",
+    "redirectHost": "Ibinabalik ka sa: {host}",
+    "last90": "Sa nakaraang 90 araw:",
+    "nothingDone": "Wala itong binago sa nakaraang 90 araw.",
+    "count": {
+      "create": "{count, plural, one {# record ang nagawa} other {# record ang nagawa}}",
+      "change": "{count, plural, one {# record ang nabago} other {# record ang nabago}}",
+      "trash": "{count, plural, one {# record ang inilipat sa Trash} other {# record ang inilipat sa Trash}}",
+      "restore": "{count, plural, one {# record ang naibalik} other {# record ang naibalik}}",
+      "undo": "{count, plural, one {# pagbabago ang nabawi} other {# pagbabago ang nabawi}}"
+    },
+    "action": {
+      "create": "Ginawa",
+      "change": "Binago",
+      "trash": "Inilipat sa Trash:",
+      "restore": "Ibinalik:",
+      "undo": "Binawi ang pagbabago sa"
+    },
+    "show": "Ipakita ang detalye",
+    "hide": "Itago ang detalye",
+    "showNamed": "Ipakita ang detalye ng {name}",
+    "hideNamed": "Itago ang detalye ng {name}",
+    "loading": "Naglo-load...",
+    "detailFailed": "Hindi ma-load ang detalye. Subukan ulit.",
+    "movedHeading": "Inilipat sa Trash",
+    "movedNone": "Wala sa mga inilipat nito ang nasa Trash pa rin.",
+    "putAllBack": "Ibalik lahat",
+    "activityHeading": "Ang ginawa nito",
+    "activityNone": "Walang nangyari sa nakaraang 90 araw.",
+    "older": "Ipakita ang mas luma",
+    "revokeQuestion": "Bawiin ang {name}? Hihinto ito agad.",
+    "revokeYes": "Oo, bawiin",
+    "revokeAll": "Bawiin lahat",
+    "revokeAllQuestion": "{count, plural, one {Bawiin ang # koneksyong gumagana pa?} other {Bawiin ang lahat ng # koneksyong gumagana pa?}} Hihinto ang mga ito agad.",
+    "revokeFailed": "Error: hindi mabawi. Subukan ulit.",
+    "restoreFailed": "Error: hindi maibalik ang mga record. Subukan ulit.",
+    "selfDescribed": "nagpapangalan sa sarili",
+    "selfDescribedNote": "Nagrehistro ito sa sarili, kaya ang pangalan nito ay ang sinasabi lamang nito tungkol sa sarili.",
+    "confirm": {
+      "heading": "Kumpirmahin bago ang pagbabago",
+      "intro": "Piliin kung ang pagbabago mula sa assistant, app o access token ay maghihintay hanggang aprubahan dito, habang naka-sign in. Walang babaguhin hangga't hindi mo ito inaaprubahan.",
+      "off": "Huwag magtanong kailanman",
+      "offHint": "Agad na ginagawa ang mga pagbabago. Pinapanatili ng bawat isa ang record gaya ng dati nito, para mabawi mo, at ipinapakita sa ibaba ang ginawa ng bawat app.",
+      "removals": "Magtanong bago mag-alis",
+      "removalsHintSite": "Ang paglipat ng record sa Trash, pag-alis ng material sa mga material na nasa kamay, o pag-alis ng firing log sa recipe ay naghihintay ng approval mo sa website na ito.",
+      "all": "Magtanong bago ang bawat pagbabago",
+      "allHint": "Ang bawat bagong record, pagbabago, pagbawi at pag-alis ay naghihintay ng approval mo sa website na ito.",
+      "how": "May sariling pahina ang pagbabagong naghihintay, na binibigyan ka ng link ng assistant o script. Naghihintay ito nang 30 minuto, pagkatapos nito walang babaguhin. Hindi kailanman tinatanong ang access token na ginawa gamit ang \"Changes from this token need no confirmation\".",
+      "exempt": "Hindi kailangan ng kumpirmasyon ang mga pagbabago nito.",
+      "saveFailed": "Error: hindi ma-save ang pinili mo. Subukan ulit."
+    }
+  },
+  "connect": {
+    "title": "Ikonekta ang app sa account",
+    "loading": "Naglo-load...",
+    "loadFailed": "Hindi ma-load ang kahilingang ikonekta ang app na ito. Pakireload ang pahina, o magsimulang muli sa app.",
+    "answerFailed": "Error: hindi maipadala ang sagot. Subukan ulit.",
+    "toAccount": "Pumunta sa account",
+    "asking": "Humihiling ang app na ito na kumonekta sa Glazecalc account:",
+    "noName": "Isang app na walang pangalan",
+    "selfDescribed": "nagpapangalan sa sarili",
+    "selfDescribedNote": "Nagrehistro ito sa sarili, kaya ang pangalang ito ay ang sinasabi lamang nito tungkol sa sarili. Hindi pa ito sinusuri ng Glazecalc.",
+    "account": "Naka-sign in bilang {email}",
+    "appAddress": "Address ng app",
+    "checked": "(sinuri ng Glazecalc)",
+    "answerTo": "Saan pupunta ang sagot",
+    "ownComputer": "Sariling computer",
+    "appOnDevice": "Isang app sa device na nagbubukas ng {scheme} na link",
+    "loopbackWarning": "Tatanggapin ng app na ito ang sagot sa sarili mong computer. Payagan lamang ito kung ikaw mismo ang nagsimula nito, sa computer na ito, ngayon lang.",
+    "loopbackWriteWarning": "Humihiling din itong baguhin ang mga record mo: anumang programa sa computer na ito na kukuha ng sagot ay maaaring magbago ng mga ito.",
+    "appSchemeWarning": "Mapupunta ang sagot sa alinmang app sa device na nagbubukas ng {scheme} na link. Hindi sinusuri ang iba pang bahagi ng address, kaya maaari itong magmukhang anumang website. Payagan lamang ito kung ikaw mismo ang nagsimula nito mula sa app na pinagkakatiwalaan mo, ngayon lang.",
+    "elsewhereWarning": "Ang address ng app na ito ay {app}, pero mapupunta ang sagot sa {answer}. Payagan lamang kung inaasahan mo iyon.",
+    "canHeading": "Ano ang kaya nitong gawin",
+    "canRead": "Basahin ang mga recipe, notebook, material, mga material na nasa kamay at mga setting.",
+    "readOnly": "Hindi ito makapagbago ng anuman.",
+    "alsoWrite": "Payagan din itong baguhin ang mga record ko",
+    "writeWarning": "Makakagawa at makakapagbago ito ng mga record, at makakapaglipat ng mga ito sa Trash. Pinapanatili ng bawat pagbabago ang bersyon ng record gaya ng dati nito, kaya maaari mo itong bawiin. Maaari mo itong bawiin anumang oras sa Connected apps.",
+    "privacy": "Nakasaad sa <privacy>privacy notice</privacy> ang itinatago ng Glazecalc tungkol sa mga konektadong app. Makikita at mababawi mo ang mga app mo sa <apps>Connected apps</apps>.",
+    "allow": "Payagan",
+    "deny": "Huwag payagan",
+    "sending": "Ipinapadala ang sagot mo sa app..."
+  },
+  "tokens": {
+    "heading": "Mga access token",
+    "intro": "Pinapahintulutan ng access token ang sarili mong AI assistant o script na basahin ang mga recipe, material, tala at firing log sa account, at, kung pipiliin, baguhin ang mga ito. Hihinto sa paggana ang bawat token sa araw na pinili, o agad kapag binawi.",
+    "howTo": "Paano ikonekta ang AI assistant",
+    "seeThem": "Ang mga token at konektadong app, ang ginawa ng bawat isa, at Revoke ay nasa pahinang Connected apps.",
+    "seeThemLink": "Buksan ang Connected apps",
+    "hint": "matatapos {hint}",
+    "readOnly": "Read only",
+    "readWrite": "Read and change",
+    "created": "ginawa {date}",
+    "lastUsed": "huling ginamit {date}",
+    "neverUsed": "hindi pa nagagamit",
+    "expires": "mag-e-expire {date}",
+    "expiredOn": "nag-expire {date}",
+    "revokedOn": "binawi {date}",
+    "revoke": "Bawiin",
+    "revokeNamed": "Bawiin ang {name}",
+    "revokeAll": "Bawiin lahat ng access token",
+    "revokeFailed": "Error: hindi mabawi ang token. Subukan ulit.",
+    "loadFailed": "Hindi ma-load ang mga access token. Pakireload ang pahina para subukan ulit.",
+    "createHeading": "Gumawa ng token",
+    "name": "Pangalan",
+    "nameHint": "Isang bagay para makilala ito, gaya ng assistant o computer na para rito.",
+    "nameCheck": "Bigyan ng pangalan ang token na 1 hanggang {most} character.",
+    "expiry": "Hihinto sa paggana pagkalipas ng",
+    "days": "{count, plural, one {# araw} other {# araw}}",
+    "expiryHint": "Nagpapadala kami ng email 7 araw bago huminto sa paggana ang token.",
+    "expiryWriteHint": "{count, plural, one {Ang token na makakapagbago ng mga record ay hihinto sa paggana pagkalipas ng hanggang # araw.} other {Ang token na makakapagbago ng mga record ay hihinto sa paggana pagkalipas ng hanggang # araw.}}",
+    "confirmEmailFirst": "Bago gumawa ng token, kumpirmahin ang email: buksan ang link na ipinadala sa {email}. Sinasabihan ka namin sa address na iyon kapag may ginawang token at bago huminto ang isa.",
+    "resend": "Ipadala muli ang link ng kumpirmasyon",
+    "scopeNote": "Mababasa ng token ang mga record, pero hindi mababago ang mga ito.",
+    "scope": "Ano ang kaya nitong gawin",
+    "scopeWriteNote": "Makakapag-save din ng bagong record, makakapagbago ang token ng mga ito at makakapaglipat sa Trash. Pinapanatili ng bawat pagbabago ang record gaya ng dati nito, kaya maaari mo itong bawiin, at nakasaad sa Connected apps at sa Download my data ang ginawa ng token. Piliin lamang ito para sa assistant o script na pinagkakatiwalaan mong magbago ng mga record.",
+    "confirmStep": "Para makagawa ng token, kumpirmahin ang pagkakakilanlan.",
+    "create": "Gumawa ng token",
+    "failed": "Error: hindi magawa ang token. Subukan ulit.",
+    "limit": "May {most} access token ka na gumagana, ang pinakamarami na kayang taglayin ng account. Bawiin ang isa para makagawa ng iba.",
+    "newHeading": "Kopyahin ang bago mong token ngayon",
+    "newText": "Ito lamang ang beses na ipapakita ito. Mababasa ng sinumang may hawak nito ang mga record hanggang huminto ito sa paggana, kaya itago ito gaya ng password, at ibigay lamang sa sarili mong assistant o script.",
+    "newTextWrite": "Ito lamang ang beses na ipapakita ito. Mababasa at mababago ng sinumang may hawak nito ang mga record hanggang huminto ito sa paggana, kaya itago ito gaya ng password, at ibigay lamang sa sarili mong assistant o script.",
+    "newLabel": "Ang bago mong access token",
+    "copy": "Kopyahin ang token",
+    "copied": "Nakopya.",
+    "copyFailed": "Hindi makopya. Piliin ang token at kopyahin mo mismo.",
+    "done": "Nakopya ko na",
+    "keptHeading": "Gumagana pa rin ang mga access token mo",
+    "keptText": "{count, plural, =1 {Hindi napigilan ng pagpapalit ng password ang access token mo. Kung pinalitan mo ito dahil baka may ibang nakakaalam nito, bawiin din ang token.} one {Hindi napigilan ng pagpapalit ng password ang # access token. Kung pinalitan ito dahil baka may ibang nakakaalam nito, bawiin din ang mga ito.} other {Hindi napigilan ng pagpapalit ng password ang # access token. Kung pinalitan ito dahil baka may ibang nakakaalam nito, bawiin din ang mga ito.}}",
+    "keep": "Panatilihin ang mga ito",
+    "signOutNote": "{count, plural, =1 {Pinipigilan din nito ang access token mo, nang tuluyan.} one {Pinipigilan din nito ang # access token, nang tuluyan.} other {Pinipigilan din nito ang # access token, nang tuluyan.}}",
+    "noConfirm": "Hindi kailangan ng kumpirmasyon ang mga pagbabago mula sa token na ito",
+    "noConfirmHint": "Para sa script na pinapatakbo mo mismo. Kung pinili mong kumpirmahin ang mga pagbabago sa Connected apps, hindi pa rin tinatanong ang token na ito. Maaari mo lamang itong piliin ngayon, sa paggawa ng token."
+  },
+  "confirm": {
+    "title": "Aprubahan ang pagbabago",
+    "lead": "May app na nakakonekta sa account na humihiling na gawin ang pagbabagong ito. Walang babaguhin hangga't hindi mo ito inaaprubahan.",
+    "from": "Hiniling ni {name}",
+    "fromToken": "isang access token",
+    "fromConnectedApp": "isang konektadong app",
+    "selfDescribed": "nagpapangalan sa sarili",
+    "selfDescribedNote": "Nagrehistro ito sa sarili, kaya ang pangalan nito ay ang sinasabi lamang nito tungkol sa sarili. Hindi pa ito sinusuri ng Glazecalc.",
+    "asked": "Hiniling noong {date}. Maghihintay ito hanggang {time}, pagkatapos nito walang babaguhin.",
+    "removal": "May inaalis ito: mapupunta sa Trash ang isang record, kung saan maibabalik mo ito sa loob ng 30 araw, o maaalis ang isang material sa mga material na nasa kamay.",
+    "check": "Aprubahan lamang kung ikaw ang humiling ng pagbabagong ito. Kung hindi, tanggihan ito, at bawiin ang app sa Connected apps.",
+    "approve": "Aprubahan ang pagbabago",
+    "decline": "Tanggihan",
+    "titleBefore": "Bago binago ito ng app na ito, \"{title}\" ang tawag dito.",
+    "untitled": "(walang pamagat)",
+    "changedAgo": "{minutes, plural, =0 {Binago ito ng app na ito wala pang isang minuto ang nakalipas.} one {Binago ito ng app na ito # minuto ang nakalipas.} other {Binago ito ng app na ito # minuto ang nakalipas.}}",
+    "now": "Ngayon:",
+    "after": "Pagkatapos ng pagbabago:",
+    "showAll": "Ipakita lahat",
+    "showLess": "Ipakita nang kaunti",
+    "othersHeading": "{count, plural, one {# pang pagbabago ang naghihintay mula kay {name}} other {# pang pagbabago ang naghihintay mula kay {name}}}",
+    "approveAllShown": "{count, plural, one {Aprubahan ang # pagbabago mula kay {name}} other {Aprubahan ang lahat ng # pagbabago mula kay {name}}}",
+    "declineAll": "{count, plural, one {Tanggihan ang # pagbabago mula kay {name}} other {Tanggihan ang lahat ng # pagbabago mula kay {name}}}",
+    "decided": "Napagpasyahan na ang pagbabagong ito.",
+    "notFound": "Walang pagbabagong naghihintay sa address na ito. Maaaring naaprubahan o natanggihan na ito, o naghintay nang mahigit 30 minuto, o para ito sa ibang account.",
+    "signIn": "Mag-sign in sa Glazecalc gamit ang account na para sa pagbabago, saka buksang muli ang link na ito.",
+    "signInLink": "Sign in",
+    "loadFailed": "Hindi ma-load ang pagbabago. Pakireload ang pahina para subukan ulit.",
+    "failed": "Error: hindi maipadala ang sagot mo. Subukan ulit.",
+    "apps": "Tingnan ang mga konektadong app mo"
+  }
+}

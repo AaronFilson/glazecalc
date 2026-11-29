@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Incwadi yakho ye-studio notebook",
+    "signedInAs": "Ungene ngemvume nge-imeyile {email}.",
+    "trying": "Uzama i-Glazecalc ngegama {name}. Qala nge-recipe.",
+    "welcomeBack": "Qhubeka apho uyeke khona.",
+    "welcome": {
+      "heading": "Wamkelekile kwi-Glazecalc",
+      "text": "Incwadi yakho isilungile. Inyathelo elilungileyo lokuqala: bhala iglaze osele uyixuba, izinto zayo namanani ayo, kwaye ubone i-unity formula yayo.",
+      "firstRecipe": "Qala irecipe yakho yokuqala",
+      "confirmHeading": "Qinisekisa i-imeyile yakho",
+      "confirm": "Qinisekisa i-imeyile yakho: sithumele ikhonkco kwi-imeyile {email}. Ukungena ngezinyathelo ezimbini kuyayifuna. <account>Iphepha lakho le-akhawunti</account> linokuyithumela kwakhona.",
+      "confirmText": "Sithumele ikhonkco kwi-imeyile {email}. Livule ukuqinisekisa ukuba eli kero lakho: ukungena ngezinyathelo ezimbini kuyayifuna. <account>Iphepha lakho le-akhawunti</account> linokuyithumela kwakhona."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Recipes",
+        "text": "Yakha iglaze ngezinto namanani, bone i-unity formula yayo, kwaye uyigcine."
+      },
+      "import": {
+        "title": "Namathela ii-recipes",
+        "text": "Namathela iirecipes ezivela kwiwebhusayithi, kwi-spreadsheet okanye kumanqaku, jonga oko kufundwe, kwaye uzigcine."
+      },
+      "blends": {
+        "title": "Ii-blend zetiles zovavanyo",
+        "text": "Xuba ezimbini, ezintathu okanye ezine zeerecipe zakho zibe zi-test tile anamanani, kunye nento ekufuneka uyilinganise kwelinye ngalinye."
+      },
+      "material": {
+        "title": "Materials",
+        "text": "Yongeza izinto zakho ezikrwada, ngefomula yekhemikhali okanye ngohlalutyo lomthengisi."
+      },
+      "additive": {
+        "title": "Additives and colorants",
+        "text": "Gcina ii-colorants kunye ne-opacifiers oziyongezayo phezu kweglaze esisiseko."
+      },
+      "firing": {
+        "title": "Firing logs",
+        "text": "Rekhoda amaxesha, ubushushu kunye nee-cone kwelinye ngalinye ukutshisa."
+      },
+      "notes": {
+        "title": "Amanqaku",
+        "text": "Gcina iziphumo zovavanyo kunye nanye into enokuyikhumbula."
+      },
+      "advice": {
+        "title": "Isiluleko se-glaze",
+        "text": "Iingcebiso zokuxuba, ukugcoba nokutshisa, kunye nesiluleko sakho."
+      },
+      "guides": {
+        "title": "Ii-guides",
+        "text": "Ukusuka kwento iglaze ekuyo ukuya ekutshiseni, nokuhlala ukhuselekile kulo lonke uhambo."
+      },
+      "trash": {
+        "title": "Trash",
+        "text": "Buyisela kwakhona oko wakususa kwiintsuku ezingama-30 ezidlulileyo."
+      },
+      "account": {
+        "title": "I-akhawunti ne-Settings",
+        "text": "Iisettings, iphasiwedi yakho, ukungena ngezinyathelo ezimbini, kunye nokukhutshelwa kwento yonke ogcina apha."
+      }
+    },
+    "newHere": "Usaqala kwi-unity formulas? <advice>Iphepha lesiluleko</advice> lichaza izinto eziyisiseko, kwaye <about>iphepha malunga</about> lichaza indlela i-Glazecalc esebenza ngayo."
+  },
+  "firing": {
+    "title": "Firing logs",
+    "lead": "Rekhoda ukutshisa ngakunye: amaxesha, ubushushu, ii-cone kunye namanqaku e-kiln.",
+    "newHeading": "Ukutshisa okutsha",
+    "titleLabel": "Isihloko",
+    "kiln": "I-kiln",
+    "date": "Umhla",
+    "notes": "Amanqaku",
+    "fieldSelect": "Fields zokurekhoda",
+    "addField": "Yongeza i-field",
+    "included": "Fields kulo rekhodi",
+    "moveLeft": "Hambisa i-field ngasekhohlo",
+    "moveRight": "Hambisa i-field ngasekunene",
+    "removeField": "Susa i-field",
+    "addRow": "Yongeza umgca kwitheyibhile yokutshisa",
+    "addRowWhy": "Yongeza i-field kuqala.",
+    "recordHeading": "Rekhoda ukutshisa",
+    "rowActions": "Izenzo zomgca",
+    "cell": "{field}, umgca {row}",
+    "removeRow": "Susa umgca",
+    "save": "Save",
+    "storedHeading": "Ukutshisa kwam okugciniweyo",
+    "noneSaved": "Akukho okwangoku. Ukutshisa okugciniweyo kuvela apha.",
+    "storedIn": "Itshiswe kwi-kiln {kiln} ngomhla {date}.",
+    "storedOn": "Itshiswe ngomhla {date}.",
+    "storedNotes": "Amanqaku: {notes}",
+    "titleMissing": "Nika ukutshisa isihloko.",
+    "fieldsMissing": "Yongeza ubuncinane i-field enye yokurekhoda, njengo {example}.",
+    "chooseField": "Khetha i-field yokongeza, emva koko Yongeza i-field.",
+    "fetchFailed": "Kukho impazamo ekufumaneni ulwazi lwamarekhodi okutshisa.",
+    "saved": "Impumelelo ekongezeni irekhodi lokutshisa kwiseva.",
+    "saveFailed": "Impazamo: isicelo kwiseva asiphumelelanga.",
+    "recipesHeading": "Iirecipes ezitshiswe kulo",
+    "noRecipes": "Akukho recipe edityaniswe okwangoku.",
+    "recipesFailed": "Iiresiphi zakho azikwazanga ukufunyanwa, ngoko akukho nto inokudityaniswa ngoku.",
+    "pickRecipe": "I-recipe etshiswe kulo",
+    "linkRecipe": "Dibanisa i-recipe",
+    "unlink": "Yekanisa",
+    "unlinkRecipe": "Yekanisa {title}",
+    "linkFailed": "Ukudibanisa akugcinwanga."
+  },
+  "notes": {
+    "title": "Amanqaku",
+    "lead": "Nayiphi na enye into enokukhunjulwa malunga neeglaze zakho.",
+    "newHeading": "Inqaku elitsha",
+    "titleLabel": "Isihloko",
+    "content": "Inqaku",
+    "save": "Save",
+    "mineHeading": "Amanqaku am agciniweyo",
+    "noneSaved": "Akukho okwangoku. Amanqaku agciniweyo avela apha.",
+    "titleMissing": "Nika inqaku isihloko.",
+    "contentMissing": "Bhala inqaku.",
+    "untitled": "Inqaku elingenasihloko",
+    "fetchFailed": "Kukho impazamo ekufumaneni ulwazi lwamanqaku.",
+    "saved": "Impumelelo ekongezeni inqaku kwiseva.",
+    "saveFailed": "Impazamo: isicelo kwiseva asiphumelelanga."
+  },
+  "trash": {
+    "title": "Trash",
+    "lead": "Oko usususayo (iiresiphi, izinto, izongezo, amanqaku, iilog zokutshisa kunye nesiluleko) kulindele apha iintsuku ezingama-30. Buyisela, okanye ucime ngonaphakade.",
+    "listHeading": "Kwi-Trash",
+    "none": "I-Trash ayinanto.",
+    "untitled": "Akunasihloko",
+    "kinds": {
+      "recipes": "Recipe",
+      "materials": "Material",
+      "additives": "Additive",
+      "notes": "Note",
+      "firing": "Firing log",
+      "advice": "Advice",
+      "other": "Irekhodi"
+    },
+    "removedOn": "Isusiwe ngomhla {date}",
+    "goesOn": "Iya kucinywa ngonaphakade ngomhla {date}",
+    "byApp": "Isusiwe yi-app edityanisiweyo",
+    "putBack": "Buyisela",
+    "putBackName": "Buyisela {name}",
+    "restored": "Ibuyiselwe \"{name}\" apho yayikhona.",
+    "restoredAlready": "\"{name}\" yayibuyiselwe ngaphambili.",
+    "restoreFailed": "\"{name}\" ayikwazanga ukubuyiselwa. Nceda uzame kwakhona.",
+    "deleted": "\"{name}\" icinywe ngonaphakade.",
+    "empty": "Coca i-Trash",
+    "emptyQuestion": "Cima {count, plural, one {irekhodi # elikwi-Trash} other {onke amarekhodi a-# akwi-Trash}} ngonaphakade? Oku akunakuguqulwa.",
+    "emptyYes": "Ewe, coca",
+    "emptying": "Iyacoca...",
+    "emptied": "I-Trash ayinanto.",
+    "emptyFailed": "I-Trash ayikwazanga ukucocwa. Nceda uzame kwakhona.",
+    "fetchFailed": "I-Trash ayikwazanga ukulayishwa. Nceda uzame kwakhona."
+  }
+}

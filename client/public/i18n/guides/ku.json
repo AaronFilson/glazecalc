@@ -1,0 +1,270 @@
+{
+  "version": {
+    "cones": "Ev rêber ji bo pêjandina bi konîyan tê nîşandan, wek ku di Mîhengan de hatiye diyarkirin.",
+    "temperature": "Ev rêber ji bo pêjandina bi germahiyê tê nîşandan, wek ku di Mîhengan de hatiye diyarkirin.",
+    "showTemperature": "Ji bo pêjandina bi germahiyê nîşan bide",
+    "showCones": "Ji bo pêjandina bi konîyan nîşan bide",
+    "sk": "Ev rêber ji bo pêjandina bi konîyên SK (JIS R 8101) tê nîşandan, wek ku di Mîhengan de hatiye diyarkirin.",
+    "showSk": "Ji bo pêjandina bi konîyên SK (JIS R 8101) nîşan bide",
+    "showOrton": "Ji bo pêjandina bi konîyên Orton nîşan bide"
+  },
+  "notTranslated": "Ev rêber hê nehatiye wergerandin, ji ber vê yekê bi inglîzî tê nîşandan.",
+  "sectionInEnglish": "Ev beş ji dema hat wergerandin ve hatiye guhertin, ji ber vê yekê heta ku wergera wê were nûkirin bi inglîzî tê nîşandan.",
+  "list": {
+    "title": "Rêber",
+    "lead": "Rêberên bi zimanê sade ji bo kûzekarên nû: ji wê ku glaze çi ye heta pêjandina wê, û parastina ewlehiya her kesî li ser rê.",
+    "note": "Ev rêber tiştên ku hilberîner, saziyên ewlehiyê û kûzekarên xwedî ezmûn diweşînin berhev dikin, bi çavkaniyan li dawiya her yekê. Ew xala destpêkê ne, ne cîgirê pelên agahiyên ewlehiyê yên madeyên we, pirtûka bikaranînê ya firina we an rêzikên herêmî.",
+    "glazingBasics": {
+      "title": "Glazekirin ji prensîbên bingehîn",
+      "text": "Glaze ji çi pêk tê, çawa dihele, û her peyva ku hûn ê li ser reçeteyekê an kîsekî bibînin, şîrovekirî."
+    },
+    "makingAGlaze": {
+      "title": "Çawa glazeyek tê çêkirin",
+      "text": "Kirîn, hilanîn, pîvandin, tevlihevkirin û bêjingkirina glazeyekê, paşê ceribandina wê û girtina tomaran."
+    },
+    "safeMixing": {
+      "title": "Tevlihevkirina ewle û hewakêşan",
+      "text": "Toz, maskeyên nefesê, paqijkirin, madeyên ku herî zêde baldarîyê dixwazin, û hewakêşana firinê."
+    },
+    "homeSafety": {
+      "title": "Malbata xwe jehrî nekin",
+      "text": "Seramîk li malê bi zarok û heywanan re: hilanîn, toz, firin, û heke tiştek were daqurtandin çi bikin."
+    },
+    "firing": {
+      "title": "Pêjandina firineke bingehîn",
+      "text": "Konî, guhêzerê mekanîkî Kiln-Sitter û guhêzerên destî, bi bernameyên ji bo pêjandina bîskwîtê û glazeyê."
+    },
+    "learnWithJohnBritt": {
+      "title": "Bi qursa belaş a glazeyê ya John Britt fêr bibin",
+      "text": "Qursa wî ya vîdyoyî ya belaş li ser YouTube, beş bi beş, bi rêberên me ji bo xwendinê û rahênanên ku di Glazecalc de werin ceribandin. Bi inglîzî."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Fêrkirina hesabkirina glazeyê",
+      "text": "6 ders ji bo polekê an komeke xwendinê, ji plakayên sêgoşeyî heta formula yekîtiyê ya bi her du aliyan ve hesabkirî, bi pelên xebatê yên ji bo çapkirinê."
+    }
+  },
+  "more": "Rêberên din",
+  "related": {
+    "heading": "Rûpelên referansê",
+    "cones": {
+      "title": "Tabloya konîyan",
+      "text": "Konîyên Orton û SK bi germahiyên wan bi °C û °F, û çavkaniya her hejmarê."
+    },
+    "materials": {
+      "title": "Madeyên standard",
+      "text": "Her madeya di arşîvê de bi analîza xwe ya oksîdan, para formula yekîtiyê û xeterên xwe."
+    },
+    "famous": {
+      "title": "Glazeyên navdar",
+      "text": "Glazeyên ku li seranserê cîhanê tên nasîn, her yek ji madeyên xwe yên kevneşopî yên herêmî, bi formula xwe ya yekîtiyê û guhertoyek ji madeyên ku li cihê we têne firotin."
+    }
+  },
+  "contents": "Li ser vê rûpelê",
+  "poison": {
+    "numbersFor": "Hejmar ji bo",
+    "choose": "Welat an herêma xwe hilbijêrin",
+    "label": "Li herêma {region} telefonî kê bikin",
+    "caption": "Li herêma {region} telefonî kê bikin (hejmar di {date} de hatin kontrolkirin)",
+    "for": "Ji bo",
+    "call": "Telefon bike",
+    "notes": "Saet û têbînî",
+    "emergency": "Rewşeke lezgîn: bêhişbûn, nefesnegirtin, krîz",
+    "poisonAdvice": "{who, select, children {Şîreta jehrê: {name} (tenê ji bo zarokan)} other {Şîreta jehrê: {name}}}",
+    "or": "an {number}",
+    "orCall": "an <link>{number}</link>",
+    "online": "Serhêl: <link>{name}</link>.",
+    "poisonAdviceNone": "Şîreta jehrê",
+    "noLine": "Me nikarî li vir xeteke giştî ya jehrê piştrast bikin. Telefonî bijîşkê xwe bikin, an heke lezgîn be telefonî hejmara rewşa lezgîn bikin.",
+    "medicalAdvice": "Şîreta bijîşkî: {name}",
+    "animals": "Heywan: {name}",
+    "animalsNone": "Heywan",
+    "vet": "Telefonî veterînerê xwe bikin.",
+    "checkedOn": "Hat kontrolkirin di:",
+    "choosePrompt": "Welat an herêma xwe hilbijêrin da ku hûn bibînin li wir telefonî kê bikin.",
+    "ministry": "Rûpela wezareta tenduristiyê: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "giraniya taybet {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz di pînta împeratorî de ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Firoşgeh li",
+    "label": "Firoşgeh li herêma {region}",
+    "caption": "Hin firoşgehên ku madeyên xav ên glazeyê li herêma {region} difiroşin (hat kontrolkirin {date})",
+    "nearbyCaption": "Firoşgehên li cihên din ku dibêjin ew dişînin herêma {region} (hat kontrolkirin {date})",
+    "shop": "Firoşgeh",
+    "sells": "Difiroşe",
+    "packs": "Pakêtên dîtî",
+    "seen": "Madeyên dîtî, bi navên firoşgehê",
+    "what": {
+      "materials": "madeyên xav ên glazeyê",
+      "frits": "frît",
+      "oxides": "oksîd",
+      "stains": "pîgment",
+      "clays": "herî",
+      "glazes": "glazeyên amade",
+      "kilns": "firin"
+    },
+    "none": "Me li herêma {region} tu firoşgeheke ku madeyên xav ên glazeyê difiroşe nedît.",
+    "unknown": "Me hê li herêma {region} li firoşgehan negeriyaye.",
+    "choosePrompt": "Welat an herêma xwe hilbijêrin da ku hûn firoşgehên li wir bibînin."
+  },
+  "silica": {
+    "limitIn": "Sînor li",
+    "label": "Sînorê sîlîkayê li herêma {region}",
+    "caption": "Sînorê cihê kar ji bo sîlîkaya krîstalî ya bêhnkêş li herêma {region}, navgîniya 8-saetî (hat kontrolkirin {date})",
+    "captionControl": "Pîvana sîlîkaya krîstalî ya bêhnkêş di hewaya qadeke kar de li herêma {region} (hat kontrolkirin {date})",
+    "both": "Kwartz û krîstobalît",
+    "freeSilica": "Sîlîkaya azad",
+    "quartz": "Kwartz",
+    "cristobalite": "Krîstobalît",
+    "actionLevel": "Asta kiryarê",
+    "formula": "Konsantrasyona kontrolê, li ku Q sîlîkaya azad a di tozê de ye, bi %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Sînor ji bo kwartza bêhnkêş, li ku Q sîlîkaya (SiO₂) ya di tozê de ye, bi %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kwartz, ji bo toza ku hemû kwartz e",
+    "cristobaliteAll": "Krîstobalît, ji bo toza ku hemû krîstobalît e",
+    "allFree": "Konsantrasyona kontrolê ji bo toza ku hemû sîlîkaya azad e",
+    "bandFromTo": "Toza bi {from}% heta {to}% sîlîkaya azad (SiO₂)",
+    "bandOverTo": "Toza bi zêdetir ji {from}% û heta {to}% sîlîkaya azad",
+    "bandAbove": "Toza bi zêdetir ji {from}% sîlîkaya azad",
+    "untilDate": "Heta {date}",
+    "fromDate": "Ji {date}",
+    "beforeFormula": "Sînor ji bo toza bêhnkêş, li ku Q sîlîkaya krîstalî ya tê de ye, bi %",
+    "beforeAll": "Ji bo toza ku hemû sîlîkaya krîstalî ye",
+    "recommended": "Ji aliyê {abbr} ve tê pêşniyar kirin",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Sînorekî mecbûrî.",
+      "indicative": "Sînorekî nîşander: nirxekî rêber, ne sînorekî qanûnî.",
+      "assessment": "Krîtereke nirxandinê, ne sînorekî mecbûrî.",
+      "control": "Konsantrasyoneke kontrolê (管理濃度): pîvana nirxandina hewaya qadeke kar ji pîvandinên li wir, ne sînorek li ser tiştê ku kesek bêhn dikişîne."
+    },
+    "setBy": "Ji aliyê <link>{law}</link> ve hatiye danîn.",
+    "from": "Ji {date} ve derbasdar e.",
+    "beforeSetBy": "Heta wê demê, sînor ji aliyê <link>{law}</link> ve tê danîn.",
+    "lowerThanEu": "Ji sînorê mecbûrî yê YE ya {value} mg/m³ kêmtir e.",
+    "sameAsEu": "Wek sînorê mecbûrî yê YE ye.",
+    "recommendedBy": "{abbr} ({by}) vê nirxê di <link>{title}</link> xwe de pêşniyar dike. Ev ne qanûn e.",
+    "respirators": "Maskeyên tozê li vir li gorî polê tên firotin: {everyday} ji bo toza glazeyê, an {higher} ji bo parastina zêdetir (<link>polên fermî</link>).",
+    "unknown": "Me nikarî sînorê neteweyî li herêma {region} piştrast bikin. Sînorê mecbûrî yê YE ya {value} mg/m³ li her dewleta endam derbasdar e.",
+    "noData": "Me hê sînor li herêma {region} piştrast nekiriye.",
+    "statesLabel": "Sînorên ku ji aliyê eyaletan ve li herêma {region} hatine danîn",
+    "statesCaption": "Sînorên ku hin eyaletan ji bo toza ku kwartz tê de heye danîne, li ku Q kwartza di tozê de ye, bi %. Me ew tenê di kopiyên ku ji aliyê yên din ve hatine weşandin de xwendin, ji ber vê yekê nehatine piştrastkirin (hat kontrolkirin {date}).",
+    "state": "Eyalet",
+    "respirableDust": "Toza bêhnkêş",
+    "totalDust": "Toza giştî",
+    "cutOff": "Di kopiya ku me xwend de qut bûye",
+    "stateSetBy": "{area}: ji aliyê <link>{law}</link> ve hatiye danîn.",
+    "agency": "Saziya neteweyî ya ewlehiya li ser kar: <link>{name}</link>.",
+    "agencySilica": "<link>Rûpela wê ya li ser sîlîkayê</link>.",
+    "choosePrompt": "Welat an herêma xwe hilbijêrin da ku hûn sînorê wê bibînin."
+  },
+  "food": {
+    "rulesIn": "Rêzik li",
+    "label": "Sînorên ji bo firaxên seramîk li herêma {region}",
+    "caption": "Mîqdara ku parçeyeke pêjandî dikare di ceribandina qanûnî de derxe, li herêma {region} (hat kontrolkirin {date})",
+    "article": "Cureyê parçeyê",
+    "lead": "Risas",
+    "cadmium": "Kadmîyûm",
+    "category": {
+      "flat": "Parçeyên ku nayên tijekirin, an kûrahiya wan ji 25 mm ne zêdetir e",
+      "fillable": "Parçeyên din ên ku dikarin bên tijekirin",
+      "cooking": "Firaxên xwarinçêkirinê yên her mezinahî, û firaxên pakêtkirin û hilanînê yên ji 3 L mezintir",
+      "rimBand": "Devê parçeyekê ji bo vexwarinê: şerîteke 2 cm, ji hundir û ji derve",
+      "rimArticle": "Devê parçeyekê ji bo vexwarinê: şerîteke 20 mm li derveyî keviya jorîn, ji bo her parçeyê",
+      "flatware": "Firaxên pehn, kûrahiya wan ji 25 mm ne zêdetir e",
+      "smallHollow": "Firaxên kûr ên biçûk, ji 1,1 L kêmtir, ji bilî fîncan û qedehan",
+      "cups": "Fîncan û kûp",
+      "largeHollow": "Firaxên kûr ên mezin, 1,1 L an zêdetir, ji bilî sûrahiyan",
+      "pitchers": "Sûrahî",
+      "auSmall": "Fîncan, kûp, tûzik, kase, çaydank û firaxên din ên sifreya xwarinê yên ji 1100 mL kêmtir",
+      "auLarge": "Heman tişt, 1100 mL an zêdetir",
+      "auPlates": "Tepsî, binfîncan û firaxên sifreya xwarinê yên wekhev",
+      "auCooking": "Firaxên xwarinçêkirinê",
+      "jpFlat": "Parçeyên ku nayên tijekirin, an kûrahiya wan ji 2,5 cm kêmtir e",
+      "jpSmall": "Parçeyên din ên ji 1,1 L kêmtir, ne ji bo xwarinçêkirinê",
+      "jpLarge": "Parçeyên din ên ji 1,1 L heta bin 3 L, ne ji bo xwarinçêkirinê",
+      "jpStorage": "Parçeyên din ên 3 L an zêdetir, ne ji bo xwarinçêkirinê",
+      "jpCooking": "Firaxên xwarinçêkirinê, 2,5 cm kûr an zêdetir",
+      "krFlat": "Parçeyên ku nayên tijekirin, an kûrahiya wan ji 2,5 cm kêmtir e",
+      "krSmall": "Parçeyên din ên ku dikarin bên tijekirin, ji 1,1 L kêmtir",
+      "krMedium": "Parçeyên din ên ku dikarin bên tijekirin, ji 1,1 L heta bin 3 L",
+      "krStorage": "Parçeyên din ên ku dikarin bên tijekirin, 3 L an zêdetir",
+      "krCooking": "Firaxên xwarinçêkirinê, ji bo germkirina xwarinê",
+      "twFlat": "Parçeyên ku nayên tijekirin, an kûrahiya wan ji 2,5 cm ne zêdetir e",
+      "twSmall": "Parçeyên ji 2,5 cm kûrtir, heta 1,1 L",
+      "twLarge": "Parçeyên ji 2,5 cm kûrtir, ji 1,1 L mezintir",
+      "myFlat": "Firaxên pehn",
+      "mySmall": "Firaxên kûr ên biçûk",
+      "myLarge": "Firaxên kûr ên mezin",
+      "myCooking": "Firaxên xwarinçêkirinê",
+      "idFlat": "Parçeyên ku di hundir de ji 25 mm ne kûrtir in",
+      "idSmall": "Parçeyên ku di hundir de ji 25 mm kûrtir in, ji 1100 mL kêmtir",
+      "idLarge": "Parçeyên ku di hundir de ji 25 mm kûrtir in, 1100 mL an zêdetir",
+      "thFlat": "Parçeyên ku ji 25 mm ne kûrtir in",
+      "thSmall": "Parçeyên ji 25 mm kûrtir, ji 1,1 L kêmtir",
+      "thLarge": "Parçeyên ji 25 mm kûrtir, 1,1 L an zêdetir",
+      "thInfant": "Firaxên ji bo xwarina pitikên heta 12 mehî",
+      "thCooking": "Firaxên xwarinçêkirinê, ku ji bo berxwedana li hember germa çêkirina xwarinê hatine çêkirin",
+      "vnFlat": "Parçeyên ne kûr, ji bo danîn an çêkirina xwarinê",
+      "vnSmall": "Parçeyên kûr ên ji bo danîna xwarinê, ji 1100 mL kêmtir",
+      "vnMedium": "Parçeyên kûr ên ji bo danîna xwarinê, ji 1100 mL heta bin 3000 mL",
+      "vnStorage": "Parçeyên kûr ên ji bo danîna xwarinê, 3000 mL an zêdetir",
+      "vnCooking": "Parçeyên kûr ên ji bo xwarinçêkirinê",
+      "vnCups": "Fîncan û kaseyên biçûk",
+      "cnFlat": "Firaxên pehn, 25 mm kûr an kêmtir",
+      "cnSmall": "Firaxên kûr ên biçûk, ji 1,1 L kêmtir, ji bilî fîncanan",
+      "cnLarge": "Firaxên kûr ên mezin, ji 1,1 L heta bin 3 L",
+      "cnStorage": "Kûpên hilanînê, 3 L an zêdetir",
+      "cnCups": "Fîncan, ji bo av an vexwarinan",
+      "cnCooking": "Firaxên xwarinçêkirinê, ji bo germkirina xwarinê"
+    },
+    "judged": {
+      "average": "navgîniya 6 parçeyan",
+      "each": "her yek ji 6",
+      "averageOf": "navgîniya {count} parçeyan",
+      "eachOf": "her yek ji {count}"
+    },
+    "euRules": "Rêzikên YE li vir derbasdar in.",
+    "law": "Ji aliyê <link>{law}</link> ve hatiye danîn.",
+    "inForce": "Ji {date} ve di meriyetê de ye.",
+    "atMost": "Parçeyek derbas dibe heke ji sînor zêdetir dernexe: qanûn dibêje “herî zêde”.",
+    "ppm": "ppm li vir mîlîgram ji bo her lîtreya şileya ceribandinê ye (mg/L).",
+    "unknown": "Me hê rêzikên li herêma {region} piştrast nekirine.",
+    "none": "Li herêma {region} tu qanûnek nîne ku sînoran ji bo risas û kadmîyûma ku parçeyeke pêjandî dikare derxe deyne (hat kontrolkirin {date}).",
+    "noneSource": "Çavkanî: <link>{law}</link>.",
+    "choosePrompt": "Welat an herêma xwe hilbijêrin da ku hûn rêzikên wê bibînin."
+  },
+  "equivalents": {
+    "buyingIn": "Kirîn li",
+    "label": "{library, select, US {Hevberên ku li DYA têne firotin} UK {Hevberên ku li Keyaniya Yekbûyî têne firotin} EU {Hevberên ku li YE têne firotin} JP {Hevberên ku li Japonyayê têne firotin} other {Hevberên ku li Awistralya û Zelandaya Nû têne firotin}}",
+    "caption": "{library, select, US {Madeyên ku li DYA nayên firotin, her yek bi ya herî nêzîk a ku li wir tê firotin} UK {Madeyên ku li Keyaniya Yekbûyî nayên firotin, her yek bi ya herî nêzîk a ku li wir tê firotin} EU {Madeyên ku li YE nayên firotin, her yek bi ya herî nêzîk a ku li wir tê firotin} JP {Madeyên ku li Japonyayê nayên firotin, her yek bi ya herî nêzîk a ku li wir tê firotin} other {Madeyên ku li Awistralya û Zelandaya Nû nayên firotin, her yek bi ya herî nêzîk a ku li wir tê firotin}}",
+    "material": "Di reçeteyekê de",
+    "soldIn": "Tê firotin li",
+    "closest": "{library, select, US {Ya herî nêzîk a ku li DYA tê firotin} UK {Ya herî nêzîk a ku li Keyaniya Yekbûyî tê firotin} EU {Ya herî nêzîk a ku li YE tê firotin} JP {Ya herî nêzîk a ku li Japonyayê tê firotin} other {Ya herî nêzîk a ku li Awistralya û Zelandaya Nû tê firotin}}",
+    "apart": "bi {grams} g ji bo her 100 g cuda ye",
+    "noneClose": "Di nav 15 g ji bo her 100 g de tiştek nêzîk nîne: li gorî kîmyayê bidin ber hev.",
+    "loading": "Arşîv tê barkirin…",
+    "failed": "Arşîv nehat barkirin. Paşê dîsa biceribînin.",
+    "choosePrompt": "Welat an herêma xwe hilbijêrin da ku hûn bibînin li wir çi tê firotin."
+  },
+  "stull": {
+    "title": "Nexşeya Stull: sîlîka li hember alûmînayê di formula yekîtiyê de",
+    "regions": {
+      "unfused": "neheliyayî",
+      "matte": "mat",
+      "semi-matte": "nîv-mat",
+      "bright": "biriqok",
+      "underfired": "kêm-pêjandî",
+      "crazed": "bi qelşên hûr"
+    },
+    "keyBright": "Xêza xalxalî: cihê ku glazeyên Stull herî biriqok bûn.",
+    "keyCrazed": "Xêzkirin: cihê ku wan qelşên hûr çêkirin.",
+    "note": "Rêberek e, ne pêşbîniyek. R. T. Stull (Transactions of the American Ceramic Society, 1912) li dora konî 11 bi helînerên sabît ên 0,3 K₂O û 0,7 CaO pêjand; helîner û pêjandinên din herêman dilivînin, û glazeyeke ku tenê ji ber ku kêm-pêjandî ye mat e dikare dîsa jî wek biriqok xuya bike. Herêm wek ku Glazy wan xêz dike ne.",
+    "inGuide": "Sîlîka (SiO₂) li berahiyê, ji dora 1 heta 7, û alûmîna (Al₂O₃) ber bi jor ve, ji 0 heta 1, her du jî ji formula yekîtiyê. Şeklên sêgoşeyî ji çepê belav dibin: neheliyayî li jorê çepê, paşê mat, paşê nîv-mat. Beşa bê reng a li rastê wan biriqok e, û xêza xalxalî ya tê de cihê ku glazeyên Stull herî biriqok bûn e. Kêm-pêjandî li jêrê rastê ye, bi alûmînaya kêm û sîlîkaya zêde. Xêzkirina li jêrê nexşeyê û li aliyê çepê wê cihê ku ceribandinên wî qelşên hûr çêkirin e."
+  }
+}

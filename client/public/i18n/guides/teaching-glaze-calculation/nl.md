@@ -291,7 +291,7 @@ Het doel: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ en 4,0 SiO₂. Neem de g
 3. **Kaolien, voor de rest van het aluminiumoxide.** 0,4 − 0,328 = 0,072 mol. EPK-kaolien bevat één mol Al₂O₃ in 272,6 g, dus 19,6 g, die ook 0,149 SiO₂ inbrengt.
 4. **Kwarts, voor de rest.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Samen weegt het 379,0 g. In procenten: 福島長石 45,2, krijt 18,1, kaolien 5,2, kwarts 31,5. De veldspaat bepaalt de verhouding van kalium tot natrium, dus het recept geeft 0,195 K₂O en 0,104 Na₂O: dichtbij het doel, maar er niet op.
+Samen weegt het 378,9 g. In procenten: 福島長石 45,2, krijt 18,1, kaolien 5,2, kwarts 31,5. De veldspaat bepaalt de verhouding van kalium tot natrium, dus het recept geeft 0,195 K₂O en 0,104 Na₂O: dichtbij het doel, maar er niet op.
 
 ### In Glazecalc
 

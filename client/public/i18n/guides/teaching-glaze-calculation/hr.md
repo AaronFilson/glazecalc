@@ -291,7 +291,7 @@ Cilj: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ i 4,0 SiO₂. Sirovine uzima
 3. **Kaolin, za ostatak glinice.** 0,4 − 0,328 = 0,072 mol. EPK kaolin sadrži jedan mol Al₂O₃ u 272,6 g, pa je potrebno 19,6 g, što donosi i 0,149 SiO₂.
 4. **Kvarc, za ostatak.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Smjesa ima 379,0 g. U postocima: 福島長石 45,2, kreda 18,1, kaolin 5,2, kvarc 31,5. Feldspat određuje omjer kalija i natrija, pa recept daje 0,195 K₂O i 0,104 Na₂O: blizu cilja, ali ne točno na njemu.
+Smjesa ima 378,9 g. U postocima: 福島長石 45,2, kreda 18,1, kaolin 5,2, kvarc 31,5. Feldspat određuje omjer kalija i natrija, pa recept daje 0,195 K₂O i 0,104 Na₂O: blizu cilja, ali ne točno na njemu.
 
 ### U aplikaciji Glazecalc
 

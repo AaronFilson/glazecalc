@@ -66,7 +66,7 @@ In each path, `<code>` is your language's code. Paths are under {REPO}.
 
 ## records
 
-- `client/public/i18n/records/en.json` → `client/public/i18n/records/<code>.json` (366 messages, 86 KB): the notes
+- `client/public/i18n/records/en.json` → `client/public/i18n/records/<code>.json` (389 messages, 93 KB): the notes
   and hazards of the standard materials and additives, and the advice page's articles, keyed by a hash of their
   English. Plain text, no tags. Material, mineral, mine, company and product names stay as they are (Custer Feldspar,
   Minspar 200, Gerstley Borate, Ferro 3134, EPK); chemical formulas too. The hazards are safety text: translate them
@@ -104,3 +104,20 @@ In each path, `<code>` is your language's code. Paths are under {REPO}.
   a basic kiln": cones, kiln sitters, manual kilns, schedules. Its many `{{… °F; … °C}}` values, tables and
   `:::orton` / `:::temperature` parts stay exactly; the switch settings (Low, Medium, High) are translated as the
   glossary says. Work through it section by section.
+
+## additional files (all live languages)
+
+All live languages also translate these files (added alongside or since Round 14):
+
+- `client/public/i18n/reference/en.json` → `client/public/i18n/reference/<code>.json` (72 messages): standard
+  materials pages (`/materials`, `/materials/<slug>`) and the cone chart (`/cones`). Required for `reference: true` in
+  `lib/regions/languages.js`.
+- `client/public/i18n/famous/en.json` → `client/public/i18n/famous/<code>.json` (53 messages): the famous glazes index
+  and glaze pages (`/famous-glazes`, `/famous-glazes/<slug>`).
+- `data/famous-glazes/{iznik,oribe,shino}.json`: localized fields (`names`, `origin`, `period`, `summary`, `safety`,
+  `firing.note`, `recipe.note` / `analysis.note`, `leadFree.note`) for each published glaze, per language inside each
+  file.
+- `client/public/i18n/guides/teaching-glaze-calculation/en.md` →
+  `client/public/i18n/guides/teaching-glaze-calculation/<code>.md`: "Teaching glaze calculation", the sixth translated
+  guide. Keep all `{#section-id}` anchors, math/figures/units, code/recipe blocks, and markdown structure identical to
+  `en.md`.

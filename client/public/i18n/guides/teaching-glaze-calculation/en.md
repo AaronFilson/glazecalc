@@ -291,7 +291,7 @@ The target: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ and 4.0 SiO₂. Take t
 3. **Kaolin, for the rest of the alumina.** 0.4 − 0.328 = 0.072 mol. EPK kaolin holds one mole of Al₂O₃ in 272.6 g, so 19.6 g, which also brings 0.149 SiO₂.
 4. **Silica, for the rest.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-The batch is 379.0 g. As percent: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. The feldspar sets the ratio of potash to soda, so the recipe gives 0.195 K₂O and 0.104 Na₂O: near the target, not on it.
+The batch is 378.9 g. As percent: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. The feldspar sets the ratio of potash to soda, so the recipe gives 0.195 K₂O and 0.104 Na₂O: near the target, not on it.
 
 ### In Glazecalc
 

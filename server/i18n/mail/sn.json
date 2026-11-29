@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Password yako yeGlazecalc yashandurwa",
+    "text": "Password yeakaunti yeGlazecalc {account} ichangoshandurwa, uye mudziyo wese wanga wakapinda wabudiswa.\n\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Email itsva yakumbirwa kuakaunti yako yeGlazecalc",
+    "text": "Shanduko yeemail ichangokumbirwa paakaunti yeGlazecalc {account}. Link yakatumirwa kukero itsva, uye shanduko inoitika chete kana link iyoyo yavhurwa.\n\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, mumwe munhu angaziva password yako: isete zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Simbisa email yako itsva yeGlazecalc",
+    "text": "Mumwe munhu (tinovimba ndiwe) akumbira kushandisa {account} seemail yeakaunti yake yeGlazecalc.\n\nKuti uite shanduko, vhura link iyi mukati memaawa {hours}:\n\n{link}\n\nLink iyi inoshanda kamwe chete, uye mudziyo wese wanga wakapinda uchabudiswa. Kana usina kukumbira izvi, rega kuiverenga email iyi; hapana chichashanduka.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "usambobvunza. Shanduko dzinobva kumapurogiramu nemaaccess token dzinoitwa pakarepo",
+    "removals": "bvunza usati wabvisa chete: kuendesa rekodhi kuTrash, kana kubvisa chinhu pazvinhu zvaunazvo. Dzimwe shanduko dzinobva kumapurogiramu nemaaccess token dzinoitwa pakarepo"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc zvino inobvunza zvishoma mapurogiramu asati ashandura marekodhi ako",
+    "text": "Simbisa usati washandura, paakaunti yeGlazecalc {account}, ichangosetwa ku: {choice}.\n\nKana wanga uri iwe, hapana chimwe chekuita. Unogona kuiona nekuishandura paConnected apps pa {page}\n\nKana zvisiri izvo, idzose ipapo, dzima chero app kana token yausingazive, uye seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "App yakabatanidzwa neakaunti yako yeGlazecalc",
+    "opening": "App yakabatanidzwa neakaunti yeGlazecalc {account} pa {date} nenguva dza {time} (UTC).\n\n",
+    "named": "App yacho: “{name}”\n",
+    "checked": "Kero yayo, yakaongororwa neGlazecalc: {host}\n",
+    "selfDescribed": "Yakazvinyorera, saka zita rayo ndizvo chete zvainotaura nezvayo.\n",
+    "answerAt": "Inogamuchira mhinduro pa: {host}\n",
+    "loopback": "Inogamuchira mhinduro pakomputa yayakabatanidzwa kubva ({host}).\n",
+    "read": "\nInogona kuverenga mareko, notebook, zvinhu, shelf nezvigadziriso zvakachengetwa muakaunti. Haigoni kushandura chinhu.\n\n",
+    "write": "\nInogona kuverenga mareko, notebook, zvinhu, shelf nezvigadziriso zvakachengetwa muakaunti, uye kwemazuva {days} inogonawo kuzvishandura: kugadzira nekushandura marekodhi, uye kuaendesa kuTrash. Shanduko yega yega inochengeta vhezheni yerekodhi sezvaiva, kuti ugone kuidzosera pawebhusaiti.\n\n",
+    "closing": "Kana wanga uri iwe, hapana chimwe chekuita. Unogona kuona zvainoita nekuidzima pa {page}\n\nKana zvisiri izvo, idzime ipapo uye seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Akaunti yako yeGlazecalc yabviswa",
+    "text": "Akaunti yeGlazecalc {account} yabviswa, nezvose zvakachengetwa mairi: mareko, zvinhu, kupisa, manotsi nezvigadziriso. Hazvigoni kudzoserwa.\n\nMakopi ari mumabackup ewebhusaiti anobviswa kana mabackup apera nguva, mukati memazuva {days}.\n\nUnogona kugadzira akaunti itsva chero nguva.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "authenticator app",
+    "passkey": "passkey “{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "Sitepu yekupinda yawedzerwa kuakaunti yako yeGlazecalc",
+    "text": "Izvi zvichangowedzerwa kuakaunti yeGlazecalc {account} sesitepu yechipiri pakupinda: {method}.\n\nKana wanga uri iwe, hapana chimwe chekuita. Chengeta recovery codes dzako panzvimbo yakachengeteka. Kana zvisiri izvo, mumwe munhu angaziva password yako: isete zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Two-step sign-in paakaunti yako yeGlazecalc ichadzimwa",
+    "text": "Mumwe munhu akumbira kuti two-step sign-in idzimwe paakaunti yeGlazecalc {account}, nekuti authenticator app yega yega, passkey nerecovery code yayo zvakarasika.\n\nTwo-step sign-in ichadzimwa pa {date} kunze kwekunge wanyorera ku privacy@glazecalcapp.com izvozvo zvisati zvaitika. Pashure paizvozvo, akaunti inogona kupindwa nepassword yayo chete.\n\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, nyorera ku privacy@glazecalcapp.com izvozvi, uye seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Two-step sign-in yadzimwa paakaunti yako yeGlazecalc",
+    "text": "Two-step sign-in ichangodzimwa paakaunti yeGlazecalc {account}: authenticator app yega yega, passkey nerecovery code zvakabviswa, uye mudziyo wese wanga wakapinda wabudiswa. Kupinda zvino kunoda password chete.\n\nUnogona kuvhura two-step sign-in zvakare papeji yeakaunti yako. Kana usina kukumbira izvi, seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Sitepu yekupinda yabviswa paakaunti yako yeGlazecalc",
+    "text": "Izvi zvichangobviswa paakaunti yeGlazecalc {account} sesitepu yechipiri pakupinda: {method}. Kana yaiva yekupedzisira, kupinda zvino kunoda password chete.\n\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Nzira itsva yekupinda yawedzerwa kuakaunti yako yeGlazecalc",
+    "text": "Zvino unogona kupinda muakaunti yeGlazecalc {account} ne {provider}.\n\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, bvisa kubatanidzwa papeji yeakaunti yako pa {page} uye seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Nzira yekupinda yabviswa paakaunti yako yeGlazecalc",
+    "text": "{provider} yakabviswa pakubatanidzwa neakaunti yeGlazecalc {account}, uye haichagoni kushandiswa kupinda mairi.\n\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, mumwe munhu angave akapinda muakaunti yako: seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Recovery codes itsva dzeakaunti yako yeGlazecalc",
+    "text": "Recovery codes itsva dzichangogadzirwa dzeakaunti yeGlazecalc {account}. Makodhi ekare haachashande.\n\nKana wanga uri iwe, chengeta makodhi matsva panzvimbo yakachengeteka. Kana zvisiri izvo, seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Recovery code yakashandiswa paakaunti yako yeGlazecalc",
+    "text": "Imwe yerecovery codes dzeakaunti yeGlazecalc {account} ichangoshandiswa, saka haichashande zvakare. Makodhi asina kushandiswa asara: {left}. Unogona kugadzira makodhi matsva papeji yeakaunti yako: {page}\n\nKana wanga usiri iwe, mumwe munhu angave nepassword yako nemakodhi ako: seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Seta password yako yeGlazecalc zvakare",
+    "text": "Mumwe munhu (tinovimba ndiwe) akumbira kuseta zvakare password yeakaunti yeGlazecalc {account}.\n\nKuti usarudze password itsva, vhura link iyi mukati memaminitsi {minutes}:\n\n{link}\n\nLink iyi inoshanda kamwe chete. Kana usina kukumbira izvi, rega kuiverenga email iyi; password yako inoramba yakadaro.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Password yako yeGlazecalc yashandurwa",
+    "opening": "Password yeakaunti yeGlazecalc {account} ichangosetwa zvakare, uye mudziyo wese wanga wakapinda wabudiswa.\n\n",
+    "stopped": "Kana mumwe munhu aiva nepassword yekare, kuseta zvakare kwakamisawo izvi:\n\n",
+    "tokens": "- Maaccess token nemapurogiramu akabatana aigona kusvika kubasa rako rakachengetwa ({count}). Kana uchiri kuda imwe, gadzira token itsva papeji yeakaunti yako pa {page}\n",
+    "providers": "- Kupinda ne {providers}, zvaunogona kubatanidza zvakare papeji yeakaunti yako pa {page}\n",
+    "shareLinks": "- Malink awakagadzira ekugovana mareko. Unogona kugadzira matsva kubva kurecipe imwe neimwe.\n",
+    "closing": "\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Mumwe munhu akaisa password yako yeGlazecalc asi haana kupedzisa kupinda",
+    "text": "Mumwe munhu akaisa password chaiyo yeakaunti yeGlazecalc {account}, asi haana kupedzisa sitepu yechipiri pakupinda. Sitepu yako yechipiri yakavamisa kupinda.\n\nKana wanga uri iwe, hapana chimwe chekuita. Kana zvisiri izvo, mumwe munhu anoziva password yako: ishandure nekukurumidza. Unogona kuiseta zvakare pa {forgot}\n\nMushure memakodhi 10 asiri iwo kubva kuauthenticator app, makodhi anorambwa kweawa rimwe; mushure memamwe 10, kwezuva rimwe; uye ipapo kwevhiki imwe nguva yega yega. Passkey kana recovery code inoramba ichishanda apo makodhi ari kurambwa. Kuseta password yako zvakare neemail kunobudisa munhu iyeye kunze: kupinda kwese kwavakatanga kunopera, password yavanoziva inomira kushanda, uye makodhi anoshanda zvakare.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Access token yeakaunti yako yeGlazecalc inopera munguva pfupi",
+    "text": "Access token inonzi “{name}” paakaunti yeGlazecalc {account} inomira kushanda pa {date}.\n\nKana uchiri kuishandisa, gadzira token itsva izvozvo zvisati zvaitika pa {page} uye uipe mubatsiri wako kana script yako panzvimbo yeyekare. Kana usisashandise, hapana chekuita.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Access token itsva yeakaunti yako yeGlazecalc",
+    "text": "Access token inonzi “{name}” ichangogadzirwa yeakaunti yeGlazecalc {account}. Inogona kuverenga mareko, zvinhu, manotsi nemabhuku ekupisa akachengetwa muakaunti kusvika pa {date}.\n\nKana wanga uri iwe, hapana chimwe chekuita. Unogona kuona nekudzima matoken ako pa {page}\n\nKana zvisiri izvo, idzime ipapo uye seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Access token itsva inogona kushandura marekodhi ako eGlazecalc",
+    "text": "Access token inonzi “{name}” ichangogadzirwa yeakaunti yeGlazecalc {account}. Inogona kuverenga nekushandura mareko, zvinhu, manotsi nemabhuku ekupisa akachengetwa muakaunti, uye kuaendesa kuTrash, kusvika pa {date}. Shanduko yega yega yainoita inochengeta rekodhi sezvaiva, kuti ugone kuidzosera pawebhusaiti.\n\nKana wanga uri iwe, hapana chimwe chekuita. Unogona kuona nekudzima matoken ako pa {page}\n\nKana zvisiri izvo, idzime ipapo uye seta password yako zvakare nekukurumidza pa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Simbisa email yako yeGlazecalc",
+    "text": "Mumwe munhu (tinovimba ndiwe) akagadzira akaunti yeGlazecalc nekero {account}.\n\nKuti usimbise kuti kero iyi ndeyako, vhura link iyi mukati memaawa {hours}:\n\n{link}\n\nLink iyi inoshanda kamwe chete. Kana usina kugadzira akaunti, rega kuiverenga email iyi; hapana chimwe chichatumirwa kwauri kunze kwekunge wachikumbira.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

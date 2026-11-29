@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Têkeve",
+    "keepHeading": "Karê xwe biparêze",
+    "signUpHeading": "Hesabê xwe çêke",
+    "signInLead": "Bi xêr hatin dîsa bo lênûska xwe ya glazeyê.",
+    "keepLead": "Hemû tiştên ku we wek {name} çêkirine biparêzin: e-nameya xwe û şîfreyekê lê zêde bikin. Ew belaş dimîne.",
+    "signUpLead": "Belaş e. Reçete, made û têbînîyên we ji bo hesabê we taybet dimînin.",
+    "trialNote": "Jixwe hesabekî we heye? Têketin tiştên ku we wek {name} çêkirine tîne nav wî. Nû ne li vir? Ji bo parastina wan <signup>hesabekî çêkin</signup>.",
+    "email": "E-name",
+    "password": "Şîfre",
+    "passwordHint": "Herî kêm 8 tîp.",
+    "confirmation": "Şîfreyê piştrast bike",
+    "keepSignedIn": "Li ser vê cîhazê min têketî bihêle",
+    "passwordMissing": "Şîfreya xwe binivîsin.",
+    "createAccount": "Hesabekî çêke",
+    "signIn": "Têkeve",
+    "haveAccount": "Jixwe hesabekî we heye? <signin>Têkeve</signin>",
+    "privacy": "E-nameya we û tiştên ku hûn tomar dikin tenê ji bo birêvebirina hesabê we tên bikaranîn, û li cem Amazon Web Services li DYA tên hilanîn. <privacy>Glazecalc daneyên we çawa bi kar tîne</privacy>",
+    "terms": "Bi çêkirina hesabekî, hûn <terms>Mercên bikaranînê</terms> qebûl dikin.",
+    "dataNotice": "Glazecalc projeyeke belaş û çavkanî-vekirî ye, û hesab li ser serverên li Dewletên Yekbûyî yên Amerîkayê tên parastin. Hûn dikarin bê hesab rêberan bixwînin û hesabkerê biceribînin, an kopiya xwe bixebitînin. Gelo li vir hesabekî çêkin an na biryara we bi xwe ye, û proje tu berpirsiyariyê ji bo wê qebûl nake. <where>Hesabê we li ku tê parastin, û bijarteya we</where>",
+    "forgot": "Şîfreya xwe ji bîr kir? Ji nû ve saz bike",
+    "newHere": "Nû ne li vir? <signup>Hesabekî belaş çêke</signup>",
+    "signUpFailed": "Çewtî: hesab nehat çêkirin.",
+    "signInFailed": "Çewtî: têketin bi ser neket.",
+    "or": "an",
+    "passkeySignIn": "Bi mifteya derbasbûnê têkeve",
+    "passkeyHint": "Mifteya derbasbûnê li şûna şîfreyê şopa tiliyê, rû an kilîta ekrana we bikar tîne. Yekê li ser rûpela hesabê xwe lê zêde bikin."
+  },
+  "secondStep": {
+    "heading": "Têketina du-gavî",
+    "signingInAs": "Şîfreya we rast e. Gaveke din ji bo ku hûn wek {email} têkevin.",
+    "leadCode": "Sepana xwe ya piştrastkirinê vekin û koda ku ji bo Glazecalc nîşan dide binivîsin.",
+    "leadPasskey": "Ji bo temamkirina têketinê mifteya xwe ya derbasbûnê bikar bînin.",
+    "leadRecovery": "Yek ji kodên vegerandinê yên ku we dema têketina du-gavî vekir tomarkirî bûn binivîsin. Her kod tenê carekê dixebite.",
+    "code": "Koda ji sepana we ya piştrastkirinê",
+    "codeHint": "{digits} reqem. Her 30 çirkeyan kodeke nû xuya dibe.",
+    "codeFormat": "Koda {digits}-reqemî ya ji sepana xwe ya piştrastkirinê binivîsin.",
+    "recoveryCode": "Koda vegerandinê",
+    "recoveryHint": "Wek abcde-12345 xuya dike.",
+    "recoveryMissing": "Yek ji kodên xwe yên vegerandinê binivîsin.",
+    "finish": "Têketinê biqedîne",
+    "usePasskey": "Mifteyeke derbasbûnê bikar bîne",
+    "noPasskeysHere": "Ev gerok nikare mifteyên derbasbûnê bikar bîne. Rêyeke din li jêr bikar bînin, an li ser cîhazeke ku dikare têkevin.",
+    "useRecovery": "Li şûna wê koda vegerandinê bikar bîne",
+    "useApp": "Li şûna wê sepana xwe ya piştrastkirinê bikar bîne",
+    "startOver": "Ji nû ve dest pê bike",
+    "reloadNote": "Ev gav {minutes} deqeyan li bendê dimîne. Heke hûn ji vê rûpelê derkevin an wê ji nû ve bar bikin, divê hûn şîfreya xwe dîsa binivîsin.",
+    "expired": "Têketin pir dirêj ajot. Ji kerema xwe şîfreya xwe dîsa binivîsin."
+  },
+  "passkey": {
+    "cancelled": "Mifteya derbasbûnê nehat bikaranîn: daxwaz hat betalkirin an dema wê qediya, an li ser vê cîhazê ji bo Glazecalc mifteya derbasbûnê nîne. Ji kerema xwe dîsa biceribînin, an rêyeke din bikar bînin.",
+    "registered": "Ev mifteya derbasbûnê jixwe li ser hesabê we heye.",
+    "browserFailed": "Vê gerokê nikarî mifteya derbasbûnê bikar bîne. Ji kerema xwe dîsa biceribînin, an rêyeke din bikar bînin."
+  },
+  "forgot": {
+    "heading": "Şîfreya xwe ji nû ve saz bike",
+    "checkInbox": "Qutiya hatinê û peldanka spamê kontrol bikin. Heke tiştek negihîje, navnîşanê kontrol bikin û dîsa bixwazin.",
+    "intro": "E-nameya hesabê xwe binivîsin, û em ê girêdanekê ji we re bişînin da ku hûn şîfreyeke nû hilbijêrin.",
+    "email": "E-name:",
+    "send": "Girêdana ji nû ve sazkirinê bişîne",
+    "back": "Vegere têketinê",
+    "failed": "Çewtî: e-nameya ji nû ve sazkirinê nehat şandin. Ji kerema xwe dîsa biceribînin."
+  },
+  "reset": {
+    "heading": "Şîfreyeke nû hilbijêre",
+    "signIn": "Têkeve",
+    "incomplete": "Ev rûpel pêwîstî bi girêdana ji e-nameyeke ji nû ve sazkirina şîfreyê heye, û ev ne temam e.",
+    "askAgain": "Girêdaneke nû bixwaze",
+    "password": "Şîfreya nû:",
+    "confirmation": "Şîfreya nû piştrast bike:",
+    "save": "Şîfreya nû tomar bike",
+    "hint": "Herî kêm 8 tîp. Hemû cîhazên ku têketî vî hesabî bûn dê derkevin.",
+    "failed": "Çewtî: şîfre nehat guhertin. Ji kerema xwe dîsa biceribînin.",
+    "secondStep": "Heke hesabê we têketina du-gavî bikar tîne, ji bo têketinê hê jî pêwîstiya we bi sepana piştrastkirinê, mifteyeke derbasbûnê an kodeke vegerandinê heye."
+  },
+  "account": {
+    "trialTitle": "Ceribandina we",
+    "trialLead": "Hûn Glazecalc wek {name} diceribînin.",
+    "keepHeading": "Karê xwe biparêze",
+    "keepText": "Ev ceribandin û hemû tiştên tê de di {date} de tên rakirin. Ji bo parastina wan hesabekî belaş çêkin: reçete, made û têbînîyên we wek ku hene dimînin, û {name} navê we yê xuyabûnê dimîne.",
+    "createAccount": "Hesabekî çêke",
+    "title": "Hesabê we",
+    "signedInAs": "Wek {email} têketî ye.",
+    "contents": "Li ser vê rûpelê",
+    "changeHeading": "Şîfreya xwe biguherîne",
+    "current": "Şîfreya niha",
+    "currentMissing": "Şîfreya xwe ya niha binivîsin.",
+    "password": "Şîfreya nû",
+    "passwordHint": "Herî kêm 8 tîp. Cîhazên din ên ku têketî vî hesabî ne dê derkevin.",
+    "confirmation": "Şîfreya nû piştrast bike",
+    "change": "Şîfreyê biguherîne",
+    "changeFailed": "Çewtî: şîfre nehat guhertin. Ji kerema xwe dîsa biceribînin.",
+    "deleteHeading": "Hesabê xwe jê bibe",
+    "deleteText": "Ev hesabê we û hemû tiştên ku we tomar kirine jê dibe: reçete, made, lêzêde, têbînî, tomarên pêjandinê û şîret. Ev kiryar nayê vegerandin.",
+    "deletePassword": "Şîfreya we, ji bo piştrastkirinê",
+    "deletePasswordMissing": "Ji bo piştrastkirinê şîfreya xwe binivîsin.",
+    "delete": "Hesabê min jê bibe",
+    "deleteFailed": "Çewtî: hesab nehat jêbirin. Ji kerema xwe dîsa biceribînin.",
+    "unverifiedHeading": "E-nameya xwe piştrast bike",
+    "unverifiedText": "Dema we ev hesab çêkir me girêdanek ji {email} re şand. Wê vekin da ku hûn piştrast bikin ku navnîşan ya we ye. Heta wê demê em tenê dema hûn bixwazin e-nameyê jê re dişînin, wek ji bo ji nû ve sazkirina şîfreyê.",
+    "resend": "Girêdanê dîsa bişîne",
+    "resendFailed": "Çewtî: girêdan nehat şandin. Ji kerema xwe dîsa biceribînin.",
+    "emailHeading": "E-nameya xwe biguherîne",
+    "emailText": "Em girêdanekê ji navnîşana nû re dişînin, û dema hûn wê vekin e-nameya we tê guhertin. Em ji navnîşana we ya niha re jî dibêjin. Hemû cîhazên ku têketî vî hesabî ne dê derkevin.",
+    "newEmail": "E-nameya nû",
+    "emailPassword": "Şîfreya we, ji bo piştrastkirinê",
+    "emailSend": "Girêdanê bişîne",
+    "emailFailed": "Çewtî: girêdan nehat şandin. Ji kerema xwe dîsa biceribînin.",
+    "signOutHeading": "Li her derê derkeve",
+    "signOutText": "We li ser her cîhazê, tevî vê jî, derdixe, û nîşanên we yên gihîştinê û girêdanên we yên parvekirinê radiwestîne. Heke we cîhazek winda kiribe an hûn difikirin ku kesekî din ketiye hesabê we, vê bikar bînin.",
+    "signOutButton": "Li her derê derkeve",
+    "signOutFailed": "Çewtî: derketin bi ser neket. Ji kerema xwe dîsa biceribînin.",
+    "confirmStep": "Têketina du-gavî vekirî ye, ji ber vê yekê piştrast bikin ku ev hûn in: şîfreya we û gaveke duyemîn."
+  },
+  "mfa": {
+    "heading": "Têketina du-gavî",
+    "intro": "Dema hûn têkevin, li kêleka şîfreya xwe gaveke duyemîn bixwazin: kodeke ji sepana piştrastkirinê, an mifteyeke derbasbûnê. Wê demê kesekî ku şîfreya we fêr bibe jî nikare bikeve hundir.",
+    "loadFailed": "Têketina we ya du-gavî nehat barkirin. Ji kerema xwe rûpelê ji nû ve bar bikin.",
+    "on": "Têketina du-gavî vekirî ye.",
+    "onText": "Hûn bi şîfreya xwe û gaveke duyemîn, an tenê bi mifteyeke derbasbûnê têkevin.",
+    "off": "Têketina du-gavî girtî ye.",
+    "badgeOn": "Vekirî",
+    "badgeOff": "Girtî",
+    "offText": "Ji bo ku hûn wê vekin, sepaneke piştrastkirinê saz bikin an mifteyeke derbasbûnê lê zêde bikin.",
+    "confirmEmailFirst": "Pêşî e-nameya xwe li jor piştrast bikin. Em wê bikar tînin da ku li ser guhertinên awayê têketinê ji we re bibêjin, û heke hûn gava xwe ya duyemîn winda bikin alîkariya we bikin.",
+    "appHeading": "Sepana piştrastkirinê",
+    "appText": "Sepanek li ser telefona we an di rêveberê şîfreyan ê we de her 30 çirkeyan kodeke nû nîşan dide, da ku dema têketinê binivîsin.",
+    "addApp": "Sepaneke piştrastkirinê saz bike",
+    "removeApp": "Sepana piştrastkirinê rake",
+    "added": "Hat zêdekirin di {date} de.",
+    "lastUsed": "Herî dawî hat bikaranîn di {date} de.",
+    "notUsed": "Hê nehatiye bikaranîn.",
+    "passkeysHeading": "Mifteyên derbasbûnê",
+    "passkeysText": "Mifteyeke derbasbûnê li ser vê cîhazê an telefona we bi şopa tiliyê, rû an kilîta ekranê we têdixe hundir. Ew dikare bibe gava we ya duyemîn, an bi tena serê xwe bê şîfre we têxe hundir.",
+    "noPasskeysHere": "Ev gerok nikare mifteyên derbasbûnê çêke an bikar bîne. Gerokek an cîhazeke din biceribînin.",
+    "addPasskey": "Mifteyeke derbasbûnê lê zêde bike",
+    "removePasskey": "Mifteya derbasbûnê rake",
+    "rename": "Navê wê biguherîne",
+    "remove": "Rake",
+    "renameLabel": "Navê nû ji bo “{name}”",
+    "saveName": "Navî tomar bike",
+    "name": "Nav ji bo mifteya derbasbûnê",
+    "nameHint": "Da ku hûn mifteyên xwe yên derbasbûnê ji hev cuda bikin, wek “Laptop” an “Telefon”.",
+    "nameCheck": "Navekî ji 1 heta {most} tîpan bidin mifteya derbasbûnê.",
+    "passkeyLimit": "{most} mifteyên we yên derbasbûnê hene, ku herî zêde ya ku hesabek dikare hebe ye. Ji bo zêdekirina yeka din yekê rakin.",
+    "codesTitle": "Kodên vegerandinê",
+    "codesLeft": "{count, plural, one {# ji {total} koda vegerandinê maye.} other {# ji {total} kodên vegerandinê mane.}} Heke hûn nikaribin sepana xwe an mifteyeke derbasbûnê bikar bînin, kodek li şûna wê we têdixe hundir. Her kod tenê carekê dixebite.",
+    "codesLow": "Di demek nêzîk de kodên nû çêkin. Heke ew biqedin û hûn sepan û mifteyên xwe yên derbasbûnê winda bikin, hûn nikarin têkevin.",
+    "newCodes": "Kodên vegerandinê yên nû çêke",
+    "offHeading": "Girtina wê",
+    "offWhat": "Têketina du-gavî vekirî dimîne dema ku sepaneke we ya piştrastkirinê an mifteyeke derbasbûnê hebe. Rakirina ya dawî ji wan wê digire, û wê demê:",
+    "offPassword": "Têketin tenê pêwîstî bi şîfreya we heye, ji ber vê yekê her kesê ku wê fêr bibe dikare têkeve.",
+    "offCodes": "Kodên we yên vegerandinê êdî naxebitin.",
+    "offSignOut": "Her cîhazeke din a ku têketî hesabê we ye derdikeve. Ev têketî dimîne.",
+    "offEmail": "Em ji we re e-nameyekê dişînin ku ew hat girtin.",
+    "offRemoveApp": "Têketina du-gavî bigire (sepanê radike)",
+    "offRemoveAppFirst": "Ji bo destpêkirina girtina wê, sepanê rake",
+    "offPasskeys": "{count, plural, one {Ji bo girtina wê, mifteya xwe ya derbasbûnê ya di bin Mifteyên derbasbûnê de li jor rake.} other {Ji bo girtina wê, # mifteyên xwe yên derbasbûnê yên di bin Mifteyên derbasbûnê de li jor rake.}}",
+    "offPasskeysToo": "{count, plural, one {Her wiha mifteyeke we ya derbasbûnê jî heye: li kêleka sepanê wê jî di bin Mifteyên derbasbûnê de li jor rakin.} other {Her wiha # mifteyên we yên derbasbûnê jî hene: li kêleka sepanê wan jî di bin Mifteyên derbasbûnê de li jor rakin.}}",
+    "addAppText": "Ji bo sazkirina sepaneke piştrastkirinê, pêşî piştrast bikin ku ev hûn in.",
+    "removeAppText": "Ji bo rakirina sepana piştrastkirinê, piştrast bikin ku ev hûn in.",
+    "addPasskeyText": "Navekî bidin mifteya derbasbûnê û piştrast bikin ku ev hûn in. Paşê geroka we ji we dixwaze mifteya derbasbûnê çêkin.",
+    "removePasskeyText": "Ji bo rakirina mifteya derbasbûnê “{name}”, piştrast bikin ku ev hûn in.",
+    "newCodesText": "Kodên nû cihê yên we yên kevn digirin, yên ku êdî naxebitin. Piştrast bikin ku ev hûn in.",
+    "lastFactor": "Ev gava we ya duyemîn a dawî ye, ji ber vê yekê têketina du-gavî tê girtin û kodên we yên vegerandinê êdî naxebitin.",
+    "continue": "Berdewam bike",
+    "cancel": "Betal bike",
+    "password": "Şîfreya we",
+    "factorLegend": "Û gava we ya duyemîn",
+    "passkeyNext": "Dema hûn berdewam bikin geroka we dê mifteya we ya derbasbûnê bixwaze.",
+    "passkeyReadyText": "Spas. Niha mifteya derbasbûnê “{name}” çêkin: dema hûn pêl bişkojê bikin, geroka we dê şopa tiliyê, rû an kilîta ekrana we, an telefona we bixwaze. Heke nexebite, hûn dikarin {minutes} deqeyan bêyî piştrastkirina dîsa biceribînin.",
+    "passkeyCreate": "Niha mifteya derbasbûnê lê zêde bike",
+    "useApp": "Li şûna wê sepana xwe ya piştrastkirinê bikar bîne",
+    "usePasskey": "Li şûna wê mifteyeke derbasbûnê bikar bîne",
+    "useRecovery": "Li şûna wê koda vegerandinê bikar bîne",
+    "failed": "Çewtî: guhertin nehat çêkirin. Ji kerema xwe dîsa biceribînin.",
+    "setupHeading": "Sepana xwe ya piştrastkirinê saz bike",
+    "setupOpen": "Sepana xwe ya piştrastkirinê vekin û zêdekirina hesabekî hilbijêrin.",
+    "setupScan": "Vê koda QR bi sepanê bixwînin, an mifteyê binivîsin.",
+    "setupTap": "Ji bo zêdekirina Glazecalc li sepaneke piştrastkirinê an rêveberê şîfreyan ê li ser vê telefonê pêl bişkojê bikin.",
+    "showQr": "Koda QR nîşan bide, ji bo sazkirina li ser cîhazeke din",
+    "setupScanOther": "Wê bi sepana piştrastkirinê ya li ser cîhaza din bixwînin.",
+    "qrAlt": "Koda QR ji bo zêdekirina Glazecalc li sepaneke piştrastkirinê",
+    "key": "Mifte",
+    "copyKey": "Mifteyê kopî bike",
+    "openInApp": "Li sepaneke piştrastkirinê ya li ser vê cîhazê zêde bike",
+    "clipboardNote": "Nivîsa kopîkirî dikare di dîroka panoya we de bimîne û bigihîje cîhazên we yên din. Wê rasterast têxin rêveberê şîfreyan ê xwe, paşê dîroka panoya xwe paqij bikin.",
+    "setupCode": "Koda {digits}-reqemî ya ku sepan niha ji bo Glazecalc nîşan dide binivîsin",
+    "setupFinish": "Sazkirinê biqedîne",
+    "codesHeading": "Kodên we yên vegerandinê",
+    "codesText": "Vanan li cihekî ewle biparêzin, wek rêveberê şîfreyan ê xwe, an wan çap bikin û bi kaxezên xwe re bihêlin. Heke hûn nikaribin sepana xwe an mifteyeke derbasbûnê bikar bînin, kodek li şûna wê we têdixe hundir. Her kod carekê dixebite. Ew tenê niha tên nîşandan.",
+    "print": "Kodan çap bike",
+    "printNote": "Her kod carekê dixebite. Vê rûpelê li cihekî ewle biparêzin.",
+    "download": "Wek pelê nivîsê daxîne",
+    "copy": "Kodan kopî bike",
+    "copied": "Hat kopîkirin.",
+    "copyFailed": "Nehat kopîkirin. Ji kerema xwe nivîsê hilbijêrin û kopî bikin.",
+    "saved": "Min ew tomarkirin",
+    "fileTitle": "Kodên vegerandinê yên Glazecalc ji bo {email}",
+    "fileNote": "Her kod carekê dixebite. Vî pelî li cihekî ewle biparêzin."
+  },
+  "export": {
+    "heading": "Daneyên min daxîne",
+    "text": "Kopiyeke hemû tiştên ku hesabê we digire wek yek pel tomar bikin: hûrguliyên we, mîheng, madeyên li ber dest, reçete, made, lêzêde, têbînî, tomarên pêjandinê, şîret û çop. Şîfreya we tê de nîne. Pelî li cihekî taybet bihêlin, ji ber ku hemû tiştên we yên tomarkirî tê de ne.",
+    "json": "Hemû tiştî daxîne (JSON)",
+    "csvText": "An tabloyeke tenê reçeteyên xwe an tenê madeyên xwe tomar bikin, da ku di Excel, Numbers an Sheets de vekin.",
+    "recipes": "Reçete (CSV)",
+    "materials": "Madeyên xav (CSV)"
+  },
+  "import": {
+    "heading": "Daneyên min bîne",
+    "text": "Tomaran ji pelekî daneyên Glazecalc (pelê JSON ê ji Daneyên min daxîne) bînin nav vî hesabî: ji hesabekî din, an kopiyeke ku we tomar kiriye. Berî ku tiştek were zêdekirin hûn dibînin çi tê de heye.",
+    "never": "Tenê tomar tên anîn, û heke hûn hilbijêrin, mîheng, biha û madeyên li ber dest. Qet hesab, e-nameya wî, rêyên têketinê, nîşanên gihîştinê, girêdanên parvekirinê, dîrok an çop nayên anîn.",
+    "choose": "Pelekî daneyên Glazecalc (.json) hilbijêre",
+    "tooBig": "Ev pel ji 20 MB mezintir e, ku herî zêde ya anînek dikare bigire ye.",
+    "notJson": "Ev pel nayê xwendin. Ji kerema xwe pelê JSON ê ji Daneyên min daxîne hilbijêrin.",
+    "previewFailed": "Ev pel nehat xwendin. Ji kerema xwe dîsa biceribînin.",
+    "previewHeading": "Tiştên ku di vî pelî de hene",
+    "row": "{what}: {new} ji bo zêdekirinê, {identical} jixwe li vir in (hatin derbaskirin), {similar} bi heman navê yeka we",
+    "kinds": {
+      "recipes": "{count, plural, one {# reçete} other {# reçete}}",
+      "materials": "{count, plural, one {# made} other {# made}}",
+      "additives": "{count, plural, one {# lêzêde} other {# lêzêde}}",
+      "firing": "{count, plural, one {# tomara pêjandinê} other {# tomarên pêjandinê}}",
+      "notes": "{count, plural, one {# têbînîya lênûskê} other {# têbînîyên lênûskê}}",
+      "advice": "{count, plural, one {# şîret} other {# şîret}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# pêkhate madeyekê bi nav dike ku di pelî de nîne. Analîza xwe diparêze, lê êdî bi madeyekê ve ne girêdayî ye.} other {# pêkhate madeyan bi nav dikin ku di pelî de nînin. Analîza xwe diparêzin, lê êdî bi madeyekê ve ne girêdayî ne.}}",
+      "firingLinkDropped": "{count, plural, one {# girêdana bi tomareke pêjandinê re ku di pelî de nîne hat derxistin.} other {# girêdanên bi tomarên pêjandinê re ku di pelî de nînin hatin derxistin.}}",
+      "noteUnlinked": "{count, plural, one {# têbînîya lênûskê li ser tomarekê ye ku di pelî de nîne. Wek têbînîyeke giştî hat parastin.} other {# têbînîyên lênûskê li ser tomaran in ku di pelî de nînin. Wek têbînîyên giştî hatin parastin.}}",
+      "keyDropped": "{count, plural, one {# biha an madeya li ber dest madeyekê bi nav dike ku di pelî de nîne, û hat derxistin.} other {# biha an madeyên li ber dest madeyan bi nav dikin ku di pelî de nînin, û hatin derxistin.}}"
+    },
+    "similarHeading": "Heman nav, naveroka cuda",
+    "similarText": "Navê van wek tomareke ku jixwe li cem we heye ye, lê naverok ne heman e. Ji bo her yekê hilbijêrin ka hûn ê çi bikin.",
+    "replaceNote": "Biguhere guhertoya pelî datîne şûna ya we. Guhertoya we di dîroka tomarê de dimîne, da ku hûn karibin lê vegerin.",
+    "allBoth": "Ji bo hemûyan her duyan bihêle",
+    "allSkip": "Hemûyan derbas bike",
+    "allReplace": "Hemûyan biguherîne",
+    "choiceBoth": "Her duyan bihêle",
+    "choiceSkip": "Derbas bike",
+    "choiceReplace": "Ya min biguherîne",
+    "yours": "Ya we: {title}",
+    "untitled": "Bêsernav",
+    "chooseEach": "Ji kerema xwe ji bo her tomara ku heman navê yeka we heye hilbijêrin ka hûn ê çi bikin.",
+    "optionsHeading": "Her wiha ji pelî bigire",
+    "optPreferences": "{count, plural, one {# mîheng, li şûna ya min} other {# mîheng, li şûna yên min}}",
+    "optPrices": "{count, plural, one {# bihayê madeyê; ji bo madeyeke ku min jî biha dayê bihayê pelî bi ser dikeve} other {# bihayên madeyan; ji bo madeyeke ku min jî biha dayê bihayê pelî bi ser dikeve}}",
+    "optShelf": "{count, plural, one {# madeya li ber dest, li yên min hat zêdekirin} other {# madeyên li ber dest, li yên min hatin zêdekirin}}",
+    "overLimit": "Ev dê {count} tomaran zêde bike, lê di hesabê we de cih ji bo {room} yên din heye. Ji kerema xwe hin tomaran jê bibin, an hin ji van derbas bikin.",
+    "nothingNew": "Her tiştê di vî pelî de jixwe li vir e.",
+    "import": "Bîne",
+    "cancel": "Pelekî din hilbijêre",
+    "importFailed": "Anîn bi ser neket. Tiştek nehat anîn. Ji kerema xwe dîsa biceribînin.",
+    "problemRow": "{kind, select, recipes {Reçete} materials {Made} additives {Lêzêde} firing {Tomara pêjandinê} notes {Têbînîya lênûskê} advice {Şîret} other {Tomar}} {number} {title}: {reason}",
+    "problemNotObject": "ne tomarek e",
+    "problemMissing": "{field} kêm e",
+    "problemInvalid": "{field} ne derbasdar e",
+    "doneHeading": "Anîn qediya",
+    "doneRow": "{what}: {added} hat zêdekirin, {replaced} hat guhertin, {skipped} hat derbaskirin",
+    "undoText": "Hûn dikarin vê anînê heta {date} betal bikin. Betalkirin her tiştê ku wê zêde kiriye, tevî her guhertinên ku ji wê demê ve li wan tomaran hatine kirin, radike, û tiştê ku wê guhertiye vedigerîne.",
+    "undo": "Vê anînê betal bike",
+    "undone": "Anîn hat paşvekişandin.",
+    "undoFailed": "Anîn nehat betalkirin. Ji kerema xwe dîsa biceribînin.",
+    "again": "Pelekî din bîne"
+  },
+  "trash": {
+    "heading": "Çop",
+    "text": "Tiştên ku hûn ji lênûska xwe jê dibin 30 rojan di Çopê de dimînin. Wan ji wir vegerînin, an bi temamî jê bibin.",
+    "open": "Çopê veke"
+  },
+  "shared": {
+    "heading": "Reçeteyên parvekirî",
+    "text": "Reçeteyên ku hûn bi girêdanê parve dikin, ku her kesê xwediyê girêdanê dikare bê hesab bixwîne. Girêdan tenê carekê, dema ku tê çêkirin, tê nîşandan, ji ber vê yekê nikare li vir were nîşandan. Ji bo ku hûn reçeteyekê dîsa parve bikin, di bin Zêdetir a reçeteyê de girêdaneke nû çêkin.",
+    "since": "Ji {date} ve parvekirî ye",
+    "notesShown": "Têbînî tên nîşandan",
+    "notesHidden": "Têbînî nayên nîşandan",
+    "untitled": "Reçeteya bêsernav",
+    "stop": "Parvekirinê rawestîne",
+    "stopName": "Parvekirina {name} rawestîne",
+    "stopped": "{name} êdî ne parvekirî ye. Girêdana wê êdî naxebite.",
+    "stopFailed": "Ew bi ser neket. Ji kerema xwe dîsa biceribînin.",
+    "fetchFailed": "Reçeteyên we yên parvekirî nehatin barkirin. Ji kerema xwe dîsa biceribînin.",
+    "none": "Hûn tu reçeteyekê parve nakin."
+  },
+  "settings": {
+    "heading": "Mîheng",
+    "intro": "Bi hesabê we re tên tomarkirin, ji ber vê yekê li ser her cîhazê derbasdar in.",
+    "saveFailed": "Mîheng nehat tomarkirin. Ji kerema xwe dîsa biceribînin.",
+    "language": {
+      "legend": "Ziman",
+      "help": "Zimanê sepanê, rêberan û e-nameyên we. Guhertina wî vê rûpelê bi wî zimanî vedike.",
+      "saved": "Hat tomarkirin: {language}."
+    },
+    "region": {
+      "legend": "Li ku dixebitin",
+      "none": {
+        "label": "Nehatiye hilbijartin",
+        "saved": "Hat tomarkirin: tu herêm nehatiye hilbijartin; yên bingehîn geroka we dişopînin."
+      },
+      "saved": "Hat tomarkirin: {region}.",
+      "help": "Madeyên ku li wir têne firotin, û yên bingehîn ji bo hejmar, dîrok, germahî û konîyên li jêr. Heta ku hûn hilbijêrin, ew zimanê geroka we dişopînin."
+    },
+    "format": {
+      "legend": "Hejmar û dîrok",
+      "auto": {
+        "label": "Wek ziman û herêma min",
+        "saved": "Hat tomarkirin: hejmar û dîrok wek ku ziman û herêma we wan dinivîsin."
+      },
+      "saved": "Hat tomarkirin: hejmar û dîrok wek di {language} de.",
+      "help": "Hejmar û dîrok çawa tên nivîsandin: 12,345.6 an 12.345,6, û rêza roj û mehê."
+    },
+    "calendar": {
+      "legend": "Salname",
+      "help": "Salnameya ku dîrok tê de tên nîşandan. Dîrokên ku hûn dinivîsin di salnameya Gregoarî de dimînin.",
+      "gregory": {
+        "label": "Gregoarî",
+        "saved": "Hat tomarkirin: dîrok di salnameya Gregoarî de tên nîşandan."
+      },
+      "buddhist": {
+        "label": "Serdema Bûdîst a Taylandî",
+        "saved": "Hat tomarkirin: dîrok di serdema Bûdîst a Taylandî de tên nîşandan."
+      },
+      "japanese": {
+        "label": "Serdema Japonî",
+        "saved": "Hat tomarkirin: dîrok di serdemên Japonî de tên nîşandan."
+      }
+    },
+    "digits": {
+      "legend": "Reqem",
+      "help": "Reqemên ku hejmar pê tên nîşandan. Hin ziman xwediyê reqemên xwe ne, wek erebî, bengalî û hindî, û cihê ku hûn lê ne biryar dide kîjan asayî ne. Hûn dikarin hejmaran bi her duyan binivîsin.",
+      "auto": {
+        "label": "Wek asayî li cihê ku hûn lê ne",
+        "saved": "Hat tomarkirin: reqem wek asayî li cihê ku hûn lê ne."
+      },
+      "western": {
+        "label": "Reqemên rojavayî, 0–9",
+        "saved": "Hat tomarkirin: hejmar bi reqemên 0–9 tên nîşandan."
+      },
+      "native": {
+        "label": "Reqemên zimanî bi xwe, li cihê ku hene",
+        "saved": "Hat tomarkirin: hejmar bi reqemên zimanî bi xwe tên nîşandan, li cihê ku hene."
+      }
+    },
+    "decimalMark": {
+      "legend": "Nivîsandina mîqdaran",
+      "either": {
+        "label": "Bêhnokek an xalek ji bo dehanan",
+        "example": "12,5 an 12.5",
+        "saved": "Hat tomarkirin: mîqdar dikarin bi bêhnokekê an xalekê werin nivîsandin."
+      },
+      "comma": {
+        "label": "Bêhnokek ji bo dehanan",
+        "saved": "Hat tomarkirin: mîqdar bi bêhnokekê ji bo dehanan tên nivîsandin."
+      },
+      "point": {
+        "label": "Xalek ji bo dehanan",
+        "saved": "Hat tomarkirin: mîqdar bi xalekê ji bo dehanan tên nivîsandin."
+      },
+      "help": "Bi her duyan, mîqdareke wek 1.250 bi awayê ku hejmarên we li jor hatine nivîsandin tê xwendin."
+    },
+    "temperature": {
+      "legend": "Germahî",
+      "celsius": {
+        "label": "Selsiyûs",
+        "saved": "Hat tomarkirin: germahî bi °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenhayt",
+        "saved": "Hat tomarkirin: germahî bi °F."
+      },
+      "help": "Heta ku hûn hilbijêrin, ev herêma we dişopîne: li Dewletên Yekbûyî °F, li cihên din °C."
+    },
+    "cones": {
+      "legend": "Pêjandin",
+      "orton": {
+        "label": "Konîyên Orton",
+        "example": "konî 04, konî 6",
+        "saved": "Hat tomarkirin: pêjandin bi konîyên Orton."
+      },
+      "sk": {
+        "label": "Konîyên SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Hat tomarkirin: pêjandin bi konîyên SK."
+      },
+      "temperature": {
+        "label": "Germahî, wek bernameya kontrolkerê firinê",
+        "saved": "Hat tomarkirin: pêjandin bi germahiyê."
+      },
+      "help": "Heta ku hûn hilbijêrin, ev herêma we dişopîne: konîyên Orton li DYA, Keyaniya Yekbûyî, Îrlenda, Awistralya û Zelandaya Nû, konîyên SK li Japonyayê, germahî li mayîya Ewropayê."
+    },
+    "density": {
+      "legend": "Tîrbûna glazeyê",
+      "sg": {
+        "label": "Giraniya taybet",
+        "saved": "Hat tomarkirin: tîrbûna glazeyê wek giraniya taybet.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Pileyên Baumé, ji hîdrometreyekê",
+        "saved": "Hat tomarkirin: tîrbûna glazeyê bi pileyên Baumé."
+      },
+      "pint": {
+        "label": "Giraniya pîntê, onsên di pînteke împeratorî de",
+        "saved": "Hat tomarkirin: tîrbûna glazeyê wek giraniya pîntê."
+      },
+      "help": "Rêber tîrbûna glazeyekê çawa didin. Heta ku hûn hilbijêrin, ev herêma we dişopîne: li Îtalya û Japonyayê pileyên Baumé, li cihên din giraniya taybet."
+    },
+    "currency": {
+      "legend": "Dirav ji bo bihayan",
+      "help": "Bihayên ku hûn ji bo madeyan didin, û mesrefa komeke amadekirî, bi vî diravî ne. Guhertina wî bihayên ku we berê dane naguherîne. Heta ku hûn hilbijêrin, ev herêma we dişopîne.",
+      "saved": "Hat tomarkirin: biha bi {currency}.",
+      "notConverted": "Bihayên we yên tomarkirî nehatin guhertin: ew hê jî hejmarên ku we dane ne."
+    },
+    "theme": {
+      "legend": "Ronahî an tarî",
+      "system": {
+        "label": "Wek ku ev cîhaz hatiye sazkirin",
+        "saved": "Hat tomarkirin: ronahî an tarî wek ku her cîhaz hatiye sazkirin."
+      },
+      "light": {
+        "label": "Ronahî",
+        "saved": "Hat tomarkirin: her tim ronahî."
+      },
+      "dark": {
+        "label": "Tarî",
+        "saved": "Hat tomarkirin: her tim tarî."
+      },
+      "help": "Reçeteyên çapkirî her tim li ser spî reş in."
+    },
+    "palette": {
+      "legend": "Reng",
+      "saved": "Hat tomarkirin: bişkojk û girêdanên {palette}.",
+      "help": "Ji bo bişkojk, girêdan û tabloyan, bi navên glazeyan hatine navkirin. Her yek di ronahî û tarî de bi hêsanî tê xwendin."
+    },
+    "weightUnit": {
+      "legend": "Yekîneyên giraniya komê",
+      "grams": {
+        "label": "Gram",
+        "saved": "Hat tomarkirin: giraniya komê bi graman e."
+      },
+      "pounds": {
+        "label": "Pound û ons",
+        "saved": "Hat tomarkirin: giraniya komê bi pound û onsan e."
+      },
+      "help": "Ji bo lîsteyên çapkirî."
+    },
+    "gramPrecision": {
+      "legend": "Gram di lîsteyên çapkirî de",
+      "single": {
+        "label": "Heta dehyeka gramekê",
+        "saved": "Hat tomarkirin: gram heta dehyekê tên nîşandan."
+      },
+      "full": {
+        "label": "Rastbûna tevahî",
+        "saved": "Hat tomarkirin: gram bi tevahî, heta 5 reqemên piştî bêhnokê tên nîşandan."
+      },
+      "help": "Heta dehyekê, mîqdarên di bin 10 g de hê jî sedyekan nîşan didin (2,35 g), ji bo rengdêran di komên ceribandinê yên biçûk de."
+    },
+    "lead": {
+      "legend": "Risas",
+      "off": {
+        "label": "Girtî: qet risas li reçeteyekê neyê zêdekirin an pêşniyarkirin",
+        "saved": "Hat tomarkirin: risas qet li reçeteyekê nayê zêdekirin an pêşniyarkirin."
+      },
+      "on": {
+        "label": "Vekirî: madeyên bi risas dikarin bên zêdekirin û pêşniyarkirin",
+        "saved": "Hat tomarkirin: madeyên bi risas dikarin bên zêdekirin û pêşniyarkirin."
+      },
+      "help": "Risas ji bo bêhnkişandin an daqurtandinê jehrî ye û di laş de kom dibe, û glazeyeke bi risas dikare wê berde nav xwarin û vexwarinê; tu hesab nikare bibêje ka parçeyeke pêjandî wiha dike an na. Dema girtî be, reçeteyên ku jixwe risas tê de heye dîsa jî wek berê vedibin.",
+      "warning": "Risasê tenê wek frît bikar bînin, qet ne wek risasê sor, spî an zer ê xav an lîtarj. Bi şilî tevlihev bikin, qet nereşînin, maskeya nefesê li xwe bikin û bi şilî paqij bikin. Firaxên bi glazeya risasê ji xwarin û vexwarinê dûr bihêlin heya ku ceribandina laboratuwarê ya derketina metalan li ser parçeya pêjandî derbas nebe.",
+      "turnOn": "Risasê veke",
+      "keepOff": "Girtî bihêle"
+    },
+    "englishTerms": {
+      "legend": "Termên inglîzî",
+      "off": {
+        "label": "Girtî",
+        "saved": "Hat tomarkirin: bê termên inglîzî."
+      },
+      "on": {
+        "label": "Piştî termên sereke inglîzî nîşan bide",
+        "saved": "Hat tomarkirin: piştî termên sereke inglîzî tê nîşandan."
+      },
+      "help": "Ji bo xwendina çavkaniyên inglîzî, wek Digitalfire, li kêleka vê: piştî termên sereke inglîzîya wan di kevanê de tê."
+    },
+    "notice": {
+      "legend": "Hişyariya wergerê",
+      "shown": {
+        "label": "Nîşandayî",
+        "saved": "Hat tomarkirin: hişyarî tê nîşandan."
+      },
+      "hidden": {
+        "label": "Veşartî",
+        "saved": "Hat tomarkirin: hişyarî veşartî ye. Rêzeke wê di rêberên ewlehiyê de dimîne.",
+        "savedPlain": "Hat tomarkirin: hişyarî veşartî ye. Rêzeke wê li jorê her rûpelê dimîne."
+      },
+      "help": "Têbînîya li jorê her rûpelê ku dibêje ew ji aliyê AI ve hatiye wergerandin, bi rêyekê ji bo pêşniyarkirina rastkirinekê."
+    }
+  },
+  "confirmEmail": {
+    "heading": "E-nameya xwe piştrast bike",
+    "intro": "Ji bo piştrastkirina vê navnîşanê pêl bişkojê bikin.",
+    "confirm": "Piştrast bike",
+    "incomplete": "Ev rûpel pêwîstî bi girêdana ji e-nameyeke piştrastkirinê heye, û ev ne temam e.",
+    "account": "Hesabê we",
+    "signIn": "Têkeve",
+    "failed": "Çewtî: navnîşan nehat piştrastkirin. Ji kerema xwe dîsa biceribînin."
+  },
+  "providers": {
+    "continueGoogle": "Bi Google berdewam bike",
+    "continueGithub": "Bi GitHub berdewam bike",
+    "continueMicrosoft": "Bi Microsoft têkeve",
+    "failed": "Têketin bi ser neket. Ji kerema xwe dîsa biceribînin.",
+    "heading": "Google, GitHub û Microsoft",
+    "intro": "Hesabekî Google, GitHub an Microsoft girêdin da ku pê têkevin. Glazecalc tenê nasnameya hesabê ji wê diparêze, qet nav, wêne an tiştekî din na, û têketina du-gavî hê jî gava xwe ya duyemîn dixwaze.",
+    "passwordless": "Vî hesabî şîfreyek nîne. Ji bo guhertina e-nameya xwe, têketina du-gavî an rêyên ku hûn pê têkevin, an ji bo jêbirina hesabê xwe, hûn bi têketina dîsa bi Google, GitHub an Microsoft, kîjan ku we girêdaye, piştrast dikin ku ev hûn in. Hûn dikarin şîfreyekê jî deynin.",
+    "setPassword": "Ji bo danîna şîfreyekê girêdanekê ji min re bişîne",
+    "setPasswordUnlinks": "Danîna şîfreyekê bi girêdana e-namekirî her wiha Google, GitHub û Microsoft vedike. Hûn dikarin paşê wan dîsa girêdin.",
+    "setPasswordFailed": "Girêdan nehat şandin. Ji kerema xwe dîsa biceribînin.",
+    "confirmFirst": "Ji bo girêdana Google, GitHub an Microsoft, pêşî bi girêdana ku me ji we re şandiye e-nameya xwe piştrast bikin.",
+    "linkedOn": "Di {date} de hat girêdan",
+    "notLinked": "Ne girêdayî ye",
+    "link": "{provider} girêde",
+    "unlink": "Girêdana {provider} rake",
+    "linkFailed": "Nehat girêdan. Ji kerema xwe dîsa biceribînin.",
+    "reauthIntro": "Vî hesabî şîfreyek nîne, ji ber vê yekê bi têketina dîsa piştrast bikin ku ev hûn in. Paşê di nav 5 deqeyan de guhertinê bikin.",
+    "reauthButton": "Dîsa bi {provider} têkeve",
+    "reauthHeld": "Hûn dîsa bi {provider} têketin. Hûn dikarin di 5 deqeyên bê de guhertineke bê şîfre bikin.",
+    "reauthFirst": "Ji kerema xwe pêşî bi yek ji bişkojkên jorîn dîsa têkevin.",
+    "reauthFailed": "Têketina dîsa nehat destpêkirin. Ji kerema xwe dîsa biceribînin."
+  },
+  "apps": {
+    "title": "Sepanên girêdayî",
+    "lead": "Alîkar, skrîpt û sepanên ku dikarin bigihîjin tomarên we. Bibînin ka her yekê çi kir, tiştê ku wê şand Çopê vegerînin, û kengî bixwazin wê rawestînin.",
+    "listHeading": "Sepanên we yên girêdayî û nîşanên gihîştinê",
+    "listLabel": "Sepanên girêdayî û nîşanên gihîştinê",
+    "makeToken": "Nîşaneke gihîştinê çêke",
+    "none": "Tiştek bi hesabê we ve ne girêdayî ye.",
+    "loadFailed": "Sepanên we yên girêdayî nehatin barkirin. Ji kerema xwe ji bo ceribandina dîsa rûpelê ji nû ve bar bikin.",
+    "kindToken": "Nîşana gihîştinê",
+    "kindOauth": "Sepana girêdayî",
+    "clientHost": "Navnîşana sepanê: {host}",
+    "redirectHost": "We vedigerîne: {host}",
+    "last90": "Di 90 rojên dawî de:",
+    "nothingDone": "Di 90 rojên dawî de tiştek neguherandiye.",
+    "count": {
+      "create": "{count, plural, one {# tomar hat çêkirin} other {# tomar hatin çêkirin}}",
+      "change": "{count, plural, one {# tomar hat guhertin} other {# tomar hatin guhertin}}",
+      "trash": "{count, plural, one {# tomar hat şandin Çopê} other {# tomar hatin şandin Çopê}}",
+      "restore": "{count, plural, one {# tomar hat vegerandin} other {# tomar hatin vegerandin}}",
+      "undo": "{count, plural, one {# guhertin hat betalkirin} other {# guhertin hatin betalkirin}}"
+    },
+    "action": {
+      "create": "Hat çêkirin",
+      "change": "Hat guhertin",
+      "trash": "Hat şandin Çopê:",
+      "restore": "Hat vegerandin:",
+      "undo": "Guhertineke li ser vê hat betalkirin"
+    },
+    "show": "Hûrguliyan nîşan bide",
+    "hide": "Hûrguliyan veşêre",
+    "showNamed": "Hûrguliyên {name} nîşan bide",
+    "hideNamed": "Hûrguliyên {name} veşêre",
+    "loading": "Tê barkirin...",
+    "detailFailed": "Hûrgulî nehatin barkirin. Ji kerema xwe dîsa biceribînin.",
+    "movedHeading": "Hat şandin Çopê",
+    "movedNone": "Tiştekî ku wê şandiye hê di Çopê de nîne.",
+    "putAllBack": "Hemûyan vegerîne",
+    "activityHeading": "Çi kir",
+    "activityNone": "Di 90 rojên dawî de tiştek nîne.",
+    "older": "Yên kevntir nîşan bide",
+    "revokeQuestion": "{name} betal bikin? Ew tavilê disekine.",
+    "revokeYes": "Erê, betal bike",
+    "revokeAll": "Hemûyan betal bike",
+    "revokeAllQuestion": "{count, plural, one {Vê # girêdana ku hê dixebite betal bikin?} other {Hemû # girêdanên ku hê dixebitin betal bikin?}} Ew tavilê disekinin.",
+    "revokeFailed": "Çewtî: nehat betalkirin. Ji kerema xwe dîsa biceribînin.",
+    "restoreFailed": "Çewtî: tomar nehatin vegerandin. Ji kerema xwe dîsa biceribînin.",
+    "selfDescribed": "xwe-danasînî",
+    "selfDescribedNote": "Wê xwe bi xwe tomar kir, ji ber vê yekê navê wê tenê tiştê ku li ser xwe dibêje ye.",
+    "confirm": {
+      "heading": "Berî guhertinan piştrast bike",
+      "intro": "Hilbijêrin ka guhertineke ji alîkar, sepan an nîşaneke gihîştinê li bendê bimîne heta ku hûn wê li vir, têketî, erê bikin an na. Tiştê ku ew dixwaze nayê guhertin heta ku hûn erê nekin.",
+      "off": "Qet nepirse",
+      "offHint": "Guhertin tavilê tên çêkirin. Her yek tomarê wek berê dihêle, da ku hûn karibin betal bikin, û tiştê ku her sepanê kir li jêr tê nîşandan.",
+      "removals": "Berî jêbirinan bipirse",
+      "removalsHintSite": "Şandina tomarekê bo Çopê, derxistina madeyekê ji madeyên li ber dest, an derxistina tomareke pêjandinê ji reçeteyekê li ser vê malperê li benda erêkirina we dimîne.",
+      "all": "Berî her guhertinê bipirse",
+      "allHint": "Her tomareke nû, guhertin, betalkirin û jêbirin li ser vê malperê li benda erêkirina we dimîne.",
+      "how": "Guhertineke ku li bendê dimîne rûpela xwe heye, ya ku alîkar an skrîpt girêdana wê dide we. Ew 30 deqeyan li bendê dimîne, paşê tiştek nayê guhertin. Nîşaneke gihîştinê ya ku bi “Guhertinên ji vê nîşanê pêwîstî bi piştrastkirinê nînin” hatiye çêkirin qet nayê pirsîn.",
+      "exempt": "Guhertinên wê pêwîstî bi piştrastkirinê nînin.",
+      "saveFailed": "Çewtî: bijarteya we nehat tomarkirin. Ji kerema xwe dîsa biceribînin."
+    }
+  },
+  "connect": {
+    "title": "Sepanekê bi hesabê xwe ve girêde",
+    "loading": "Tê barkirin...",
+    "loadFailed": "Ev daxwaza girêdana sepanekê nehat barkirin. Ji kerema xwe rûpelê ji nû ve bar bikin, an di sepanê de dîsa dest pê bikin.",
+    "answerFailed": "Çewtî: bersiva we nehat şandin. Ji kerema xwe dîsa biceribînin.",
+    "toAccount": "Here hesabê xwe",
+    "asking": "Ev sepan dixwaze bi hesabê we yê Glazecalc ve girêde:",
+    "noName": "Sepaneke bênav",
+    "selfDescribed": "xwe-danasînî",
+    "selfDescribedNote": "Wê xwe bi xwe tomar kir, ji ber vê yekê ev nav tenê tiştê ku li ser xwe dibêje ye. Glazecalc ew kontrol nekiriye.",
+    "account": "Wek {email} têketî ye",
+    "appAddress": "Navnîşana sepanê",
+    "checked": "(ji aliyê Glazecalc ve hatiye kontrolkirin)",
+    "answerTo": "Bersiva we diçe ku",
+    "ownComputer": "Komputera we bi xwe",
+    "appOnDevice": "Sepaneke li ser cîhaza we ku girêdanên {scheme} vedike",
+    "loopbackWarning": "Ev sepan bersivê li ser komputera we bi xwe werdigire. Tenê destûrê bidinê heke we ev bi xwe, li ser vê komputerê, niha dest pê kiribe.",
+    "loopbackWriteWarning": "Ew her wiha dixwaze tomarên we biguherîne: her bernameyeke li ser vê komputerê ku bersivê bigire dikare wan biguherîne.",
+    "appSchemeWarning": "Bersiv diçe kîjan sepana li ser cîhaza we ku girêdanên {scheme} vedike. Mayîya wê navnîşanê nayê kontrolkirin, ji ber vê yekê dikare wek her malperekê xuya bike. Tenê destûrê bidinê heke we ev ji sepaneke ku hûn pê bawer in, niha dest pê kiribe.",
+    "elsewhereWarning": "Navnîşana vê sepanê {app} e, lê bersiva we diçe {answer}. Tenê destûrê bidinê heke we li benda wê bû.",
+    "canHeading": "Çi dikare bike",
+    "canRead": "Reçete, lênûsk, made, refik û mîhengên we bixwîne.",
+    "readOnly": "Nikare tiştekî biguherîne.",
+    "alsoWrite": "Her wiha bihêle tomarên min biguherîne",
+    "writeWarning": "Wê hingê dikare tomarên we çêke û biguherîne, û wan bişîne Çopê. Her guhertin guhertoyeke tomarê wek berê dihêle, da ku hûn karibin wê betal bikin. Hûn dikarin kengî bixwazin li ser Sepanên girêdayî wê betal bikin.",
+    "privacy": "Tiştên ku Glazecalc derbarê sepanên girêdayî de diparêze di <privacy>hişyariya nepenîyê</privacy> de ne. Hûn dikarin sepanên xwe li ser <apps>Sepanên girêdayî</apps> bibînin û betal bikin.",
+    "allow": "Destûr bide",
+    "deny": "Destûr nede",
+    "sending": "Bersiva we ji sepanê re tê şandin..."
+  },
+  "tokens": {
+    "heading": "Nîşanên gihîştinê",
+    "intro": "Nîşaneke gihîştinê dihêle alîkarê AI an skrîpta we bi xwe reçete, made, têbînî û tomarên pêjandinê yên di hesabê we de bixwîne, û heke hûn hilbijêrin, wan biguherîne. Her nîşan di roja ku hûn hilbijêrin de, an gava hûn wê betal bikin disekine.",
+    "howTo": "Alîkarekî AI çawa tê girêdan",
+    "seeThem": "Nîşan û sepanên we yên girêdayî, tiştê ku her yekê kir, û Betal bike li ser rûpela Sepanên girêdayî ne.",
+    "seeThemLink": "Sepanên girêdayî veke",
+    "hint": "bi {hint} diqede",
+    "readOnly": "Tenê xwendin",
+    "readWrite": "Xwendin û guhertin",
+    "created": "hat çêkirin {date}",
+    "lastUsed": "herî dawî hat bikaranîn {date}",
+    "neverUsed": "qet nehatiye bikaranîn",
+    "expires": "dema wê diqede {date}",
+    "expiredOn": "dema wê qediya {date}",
+    "revokedOn": "hat betalkirin {date}",
+    "revoke": "Betal bike",
+    "revokeNamed": "{name} betal bike",
+    "revokeAll": "Hemû nîşanên gihîştinê betal bike",
+    "revokeFailed": "Çewtî: nîşan nehat betalkirin. Ji kerema xwe dîsa biceribînin.",
+    "loadFailed": "Nîşanên we yên gihîştinê nehatin barkirin. Ji kerema xwe ji bo ceribandina dîsa rûpelê ji nû ve bar bikin.",
+    "createHeading": "Nîşanekê çêke",
+    "name": "Nav",
+    "nameHint": "Tiştekî ji bo cudakirinê, wek alîkar an komputera ku ji bo wê ye.",
+    "nameCheck": "Ji kerema xwe navekî ji 1 heta {most} tîpan bidin nîşanê.",
+    "expiry": "Piştî vê demê disekine",
+    "days": "{count, plural, one {# roj} other {# roj}}",
+    "expiryHint": "Em 7 rojan berî ku nîşanek bisekine ji we re e-nameyekê dişînin.",
+    "expiryWriteHint": "{count, plural, one {Nîşaneke ku dikare tomarên we biguherîne herî zêde piştî # rojekê disekine.} other {Nîşaneke ku dikare tomarên we biguherîne herî zêde piştî # rojan disekine.}}",
+    "confirmEmailFirst": "Berî ku hûn nîşanekê çêkin, e-nameya xwe piştrast bikin: girêdana ku me ji {email} re şand vekin. Em li wê navnîşanê ji we re dibêjin dema nîşanek tê çêkirin û berî ku yek bisekine.",
+    "resend": "Girêdana piştrastkirinê dîsa bişîne",
+    "scopeNote": "Nîşan dikare tomarên we bixwîne lê nikare wan biguherîne.",
+    "scope": "Çi dikare bike",
+    "scopeWriteNote": "Nîşan her wiha dikare tomarên nû tomar bike, wan biguherîne û bişîne Çopê. Her guhertin tomarê wek berê dihêle, da ku hûn karibin betal bikin, û tiştê ku nîşanê kir li ser Sepanên girêdayî û di Daneyên min daxîne de ye. Vê tenê ji bo alîkarekî an skrîpteke ku hûn pê bawer in tomarên we biguherîne hilbijêrin.",
+    "confirmStep": "Ji bo çêkirina nîşanê, piştrast bikin ku ev hûn in.",
+    "create": "Nîşanê çêke",
+    "failed": "Çewtî: nîşan nehat çêkirin. Ji kerema xwe dîsa biceribînin.",
+    "limit": "{most} nîşanên we yên gihîştinê dixebitin, ku herî zêde ya ku hesabek dikare hebe ye. Ji bo çêkirina yeka din yekê betal bikin.",
+    "newHeading": "Nîşana xwe ya nû niha kopî bike",
+    "newText": "Ev tekane car e ku ew tê nîşandan. Her kesê ku ew li cem hebe dikare heta ku bisekine tomarên we bixwîne, ji ber vê yekê wê wek şîfreyekê biparêzin, û tenê bidin alîkar an skrîpta xwe bi xwe.",
+    "newTextWrite": "Ev tekane car e ku ew tê nîşandan. Her kesê ku ew li cem hebe dikare heta ku bisekine tomarên we bixwîne û biguherîne, ji ber vê yekê wê wek şîfreyekê biparêzin, û tenê bidin alîkar an skrîpta xwe bi xwe.",
+    "newLabel": "Nîşana we ya nû ya gihîştinê",
+    "copy": "Nîşanê kopî bike",
+    "copied": "Hat kopîkirin.",
+    "copyFailed": "Nehat kopîkirin. Nîşanê hilbijêrin û bi xwe kopî bikin.",
+    "done": "Min ew kopî kir",
+    "keptHeading": "Nîşanên we yên gihîştinê hê jî dixebitin",
+    "keptText": "{count, plural, one {Guhertina şîfreya we nîşana we ya gihîştinê ranewestand. Heke we ew guhert ji ber ku dibe ku kesekî din wê bizanibe, nîşanê jî betal bikin.} other {Guhertina şîfreya we # nîşanên we yên gihîştinê ranewestandin. Heke we ew guhert ji ber ku dibe ku kesekî din wê bizanibe, wan jî betal bikin.}}",
+    "keep": "Wan bihêle",
+    "signOutNote": "{count, plural, one {Her wiha ew nîşana we ya gihîştinê bi temamî radiwestîne.} other {Her wiha ew # nîşanên we yên gihîştinê bi temamî radiwestîne.}}",
+    "noConfirm": "Guhertinên ji vê nîşanê pêwîstî bi piştrastkirinê nînin",
+    "noConfirmHint": "Ji bo skrîpteke ku hûn bi xwe dimeşînin. Heke hûn li ser Sepanên girêdayî hilbijêrin ku guhertinan piştrast bikin, ev nîşan dîsa jî qet nayê pirsîn. Hûn dikarin vê tenê niha, dema nîşan tê çêkirin, hilbijêrin."
+  },
+  "confirm": {
+    "title": "Guhertinekê erê bike",
+    "lead": "Sepaneke girêdayî hesabê we dixwaze vê guhertinê bike. Heta ku hûn erê nekin tiştek nayê guhertin.",
+    "from": "Ji aliyê {name} ve hat xwestin",
+    "fromToken": "nîşaneke gihîştinê",
+    "fromConnectedApp": "sepaneke girêdayî",
+    "selfDescribed": "xwe-danasînî",
+    "selfDescribedNote": "Wê xwe bi xwe tomar kir, ji ber vê yekê navê wê tenê tiştê ku li ser xwe dibêje ye. Glazecalc ew kontrol nekiriye.",
+    "asked": "Hat xwestin {date}. Ew heta {time} li bendê dimîne, paşê tiştek nayê guhertin.",
+    "removal": "Ev tiştekî jê dibe: tomarek diçe Çopê, li ku hûn dikarin 30 rojan wê vegerînin, an madeyek ji madeyên we yên li ber dest tê derxistin.",
+    "check": "Tenê heke we ev guhertin xwestibe wê erê bikin. Heke we nexwestibe, wê red bikin, û li ser Sepanên girêdayî sepanê betal bikin.",
+    "approve": "Guhertinê erê bike",
+    "decline": "Red bike",
+    "titleBefore": "Berî ku ev sepan wê biguherîne, navê wê “{title}” bû.",
+    "untitled": "(bêsernav)",
+    "changedAgo": "{minutes, plural, =0 {Vê sepanê kêmtir ji deqeyek berê ew guhert.} one {Vê sepanê # deqe berê ew guhert.} other {Vê sepanê # deqe berê ew guhert.}}",
+    "now": "Niha:",
+    "after": "Piştî guhertinê:",
+    "showAll": "Hemûyan nîşan bide",
+    "showLess": "Kêmtir nîşan bide",
+    "othersHeading": "{count, plural, one {# guhertineke din ji {name} li bendê ye} other {# guhertinên din ji {name} li bendê ne}}",
+    "approveAllShown": "{count, plural, one {# guhertina ji {name} erê bike} other {Hemû # guhertinên ji {name} erê bike}}",
+    "declineAll": "{count, plural, one {# guhertina ji {name} red bike} other {Hemû # guhertinên ji {name} red bike}}",
+    "decided": "Biryar li ser vê guhertinê jixwe hatiye dayîn.",
+    "notFound": "Li vê navnîşanê tu guhertin li bendê nîne. Dibe ku jixwe hatibe erêkirin an redkirin, an ji 30 deqeyan zêdetir li bendê mabe, an jî ji bo hesabekî din be.",
+    "signIn": "Bi hesabê ku guhertin ji bo wî ye têkevin Glazecalc, paşê vê girêdanê dîsa vekin.",
+    "signInLink": "Têkeve",
+    "loadFailed": "Guhertin nehat barkirin. Ji kerema xwe ji bo ceribandina dîsa rûpelê ji nû ve bar bikin.",
+    "failed": "Çewtî: bersiva we nehat şandin. Ji kerema xwe dîsa biceribînin.",
+    "apps": "Sepanên xwe yên girêdayî bibînin"
+  }
+}

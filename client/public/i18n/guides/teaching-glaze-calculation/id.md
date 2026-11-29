@@ -291,7 +291,7 @@ Targetnya: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃, dan 4,0 SiO₂. Ambil 
 3. **Kaolin, untuk sisa alumina.** 0,4 − 0,328 = 0,072 mol. EPK kaolin memuat satu mol Al₂O₃ dalam 272,6 g, jadi 19,6 g, yang juga membawa 0,149 SiO₂.
 4. **Silika, untuk sisanya.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Batch-nya 379,0 g. Dalam persen: 福島長石 45,2, whiting 18,1, kaolin 5,2, silika 31,5. Feldspar menentukan rasio kalium terhadap natrium, jadi resep ini menghasilkan 0,195 K₂O dan 0,104 Na₂O: dekat dengan target, tetapi tidak tepat.
+Batch-nya 378,9 g. Dalam persen: 福島長石 45,2, whiting 18,1, kaolin 5,2, silika 31,5. Feldspar menentukan rasio kalium terhadap natrium, jadi resep ini menghasilkan 0,195 K₂O dan 0,104 Na₂O: dekat dengan target, tetapi tidak tepat.
 
 ### Di Glazecalc
 

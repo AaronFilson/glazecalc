@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "I-type ang formula gamit ang simpleng numero, gaya ng {typed}: lalabas na subscript ang mga bilang, {shown}. Para pagdugtungin ang mga bahagi ng formula, gaya ng {joined}, kopyahin ang tuldok na ito:",
+    "relatedTo": "Kaugnay ng",
+    "notes": "Mga tala",
+    "loi": "Loss on ignition (LOI), %",
+    "molecularWeight": "Molecular weight ng raw formula (ginagamit lamang kung walang laman ang LOI)",
+    "formulaHeading": "Ang formula, pagkatapos ng pagpapaputok",
+    "oxideSelection": "Oxide",
+    "noOxide": "wala",
+    "addOxide": "Idagdag ang oxide sa listahan",
+    "formulaIn": "Nakasulat ang formulang ito sa",
+    "percent": "Porsiyento",
+    "molecular": "Molecular (unity)",
+    "amount": "amount",
+    "removeOxide": "I-remove",
+    "removeOxideName": "I-remove ang {oxide} sa formula",
+    "save": "I-save",
+    "elements": "Mga elemento",
+    "removeNote": "Ang mga na-save na recipe ay may sariling kopya, kaya hindi sila magbabago.",
+    "saveFailed": "Error: nabigo ang request sa server."
+  },
+  "material": {
+    "title": "Materials",
+    "lead": "Sariling raw materials, inilagay bilang chemical formula o oxide analysis.",
+    "newHeading": "Bagong material",
+    "name": "Pangalan",
+    "rawFormula": "Raw formula",
+    "weightsNote": "Kinakalkula ang equivalent weight at fired weight mula sa formula at LOI kapag na-save.",
+    "mineHeading": "My materials",
+    "none": "Wala pa. Ang mga material na idadagdag sa ibaba ay maaaring ilagay sa mga recipe, kasama ng mga standard.",
+    "rawFormulaColumn": "Raw formula",
+    "standardHeading": "Standard materials",
+    "fetchFailed": "May error sa pagkuha ng impormasyon tungkol sa mga material.",
+    "standardFetchFailed": "May error sa pagkuha ng impormasyon tungkol sa mga standard material.",
+    "saved": "Tagumpay. Naidagdag ang material sa database."
+  },
+  "additive": {
+    "title": "Additives at colorants",
+    "lead": "Mga colorant at opacifier na sinusukat sa ibabaw ng base recipe, gaya ng cobalt o tin oxide. Maaaring iwan ng recipe ang mga ito sa unity formula, o bilangin ang mga ito roon.",
+    "newHeading": "Bagong additive o colorant",
+    "name": "Pangalan",
+    "formulaAsSold": "Formula, gaya ng ibinebenta",
+    "noChemistry": "Walang oxide analysis, gaya ng commercial stain: iwan ito sa labas ng unity formula",
+    "firedNote": "Ilagay kung ano ang ibinibigay nito sa glaze pagkatapos mapaputok: black cobalt oxide, {asSold}, ay {fired} na may {loi}% LOI. Maaari na itong bilangin ng recipe sa unity formula.",
+    "mineHeading": "My additives and colorants",
+    "none": "Wala pa. Ang mga additive na idadagdag sa ibaba ay maaaring ilagay sa mga recipe, kasama ng mga standard.",
+    "standardHeading": "Standard additives",
+    "fetchFailed": "May error sa pagkuha ng impormasyon tungkol sa mga additive.",
+    "standardFetchFailed": "May error sa pagkuha ng impormasyon tungkol sa mga standard additive.",
+    "saved": "Tagumpay. Naidagdag ang additive sa database."
+  }
+}

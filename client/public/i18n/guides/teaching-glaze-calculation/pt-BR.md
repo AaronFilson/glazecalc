@@ -291,7 +291,7 @@ O alvo: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ e 4,0 SiO₂. Pegue as mat
 3. **O caulim, para o resto da alumina.** 0,4 − 0,328 = 0,072 mol. O caulim EPK contém um mol de Al₂O₃ em 272,6 g, então são 19,6 g, que também fornecem 0,149 de SiO₂.
 4. **A sílica, para o resto.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-A carga é de 379,0 g. Em porcentagem: 福島長石 45,2, carbonato de cálcio 18,1, caulim 5,2, sílica 31,5. O feldspato define a razão entre potássio e sódio, então a receita dá 0,195 de K₂O e 0,104 de Na₂O: perto do alvo, mas não exatamente nele.
+A carga é de 378,9 g. Em porcentagem: 福島長石 45,2, carbonato de cálcio 18,1, caulim 5,2, sílica 31,5. O feldspato define a razão entre potássio e sódio, então a receita dá 0,195 de K₂O e 0,104 de Na₂O: perto do alvo, mas não exatamente nele.
 
 ### No Glazecalc
 

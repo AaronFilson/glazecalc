@@ -291,7 +291,7 @@ Mērķis: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ un 4,0 SiO₂. Izejviela
 3. **Kaolīns – atlikušajam alumīnija oksīdam.** 0,4 − 0,328 = 0,072 mol. EPK kaolīns satur vienu molu Al₂O₃ 272,6 g, tātad 19,6 g, kas dod arī 0,149 SiO₂.
 4. **Kvarcs – pārējam.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Porcija ir 379,0 g. Procentos: 福島長石 45,2, krīts 18,1, kaolīns 5,2, kvarcs 31,5. Laukšpats nosaka kālija un nātrija attiecību, tāpēc recepte dod 0,195 K₂O un 0,104 Na₂O: tuvu mērķim, bet ne tieši tā.
+Porcija ir 378,9 g. Procentos: 福島長石 45,2, krīts 18,1, kaolīns 5,2, kvarcs 31,5. Laukšpats nosaka kālija un nātrija attiecību, tāpēc recepte dod 0,195 K₂O un 0,104 Na₂O: tuvu mērķim, bet ne tieši tā.
 
 ### Lietotnē Glazecalc
 

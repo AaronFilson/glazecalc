@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Sign in",
+    "keepHeading": "আপোনাৰ কাম ৰাখক",
+    "signUpHeading": "আপোনাৰ account সৃষ্টি কৰক",
+    "signInLead": "আপোনাৰ গ্লেজ notebook লৈ পুনৰ স্বাগতম.",
+    "keepLead": "{name} হিচাপে আপুনি বনোৱা সকলো ৰাখক: আপোনাৰ ই-মেইল আৰু এটা password যোগ কৰক. এইটো বিনামূলীয়াই থাকে.",
+    "signUpLead": "বিনামূলীয়া. আপোনাৰ recipe, material আৰু নোট আপোনাৰ account ৰ বাবে ব্যক্তিগতভাৱে ৰখা হয়.",
+    "trialNote": "ইতিমধ্যে account আছে? Sign in কৰিলে {name} হিচাপে আপুনি বনোৱা কাম তাত যায়. নতুন? সেইটো ৰাখিবলৈ <signup>account সৃষ্টি কৰক</signup>.",
+    "email": "ই-মেইল",
+    "password": "Password",
+    "passwordHint": "কমেও 8 টা আখৰ.",
+    "confirmation": "Password নিশ্চিত কৰক",
+    "keepSignedIn": "এই device ত মোক sign in হৈ থাকিবলৈ দিয়ক",
+    "passwordMissing": "আপোনাৰ password লিখক.",
+    "createAccount": "Account সৃষ্টি কৰক",
+    "signIn": "Sign in কৰক",
+    "haveAccount": "ইতিমধ্যে account আছে? <signin>Sign in কৰক</signin>",
+    "privacy": "আপোনাৰ ই-মেইল আৰু আপুনি যি সংৰক্ষণ কৰে, কেৱল আপোনাৰ account চলাবলৈ ব্যৱহাৰ কৰা হয়, আৰু আমেৰিকাত Amazon Web Services ৰ সৈতে ৰখা হয়. <privacy>Glazecalc য়ে আপোনাৰ data কেনেকৈ পৰিচালনা কৰে</privacy>",
+    "terms": "account সৃষ্টি কৰি, আপুনি <terms>ব্যৱহাৰৰ চৰ্তাবলী</terms> লৈ সন্মত হয়.",
+    "dataNotice": "Glazecalc এটা বিনামূলীয়া, open-source প্ৰকল্প, আৰু account সমূহ আমেৰিকাৰ server ত ৰখা হয়. আপুনি account অবিহনে guide পঢ়িব আৰু calculator চেষ্টা কৰিব পাৰে, বা নিজৰ প্ৰতিলিপি চলাব পাৰে. ইয়াত এটা account সৃষ্টি কৰা আপোনাৰ নিজৰ সিদ্ধান্ত, আৰু প্ৰকল্পই ইয়াৰ বাবে কোনো দায়িত্ব নলয়. <where>আপোনাৰ account ক'ত ৰখা হয়, আৰু আপোনাৰ পছন্দ</where>",
+    "forgot": "Password পাহৰিলে? ইয়াক পুনৰ সেট কৰক",
+    "newHere": "নতুন? <signup>বিনামূলীয়া account সৃষ্টি কৰক</signup>",
+    "signUpFailed": "ত্ৰুটি: account সৃষ্টি কৰিব পৰা নগ'ল.",
+    "signInFailed": "ত্ৰুটি: sign in কৰিব পৰা নগ'ল.",
+    "or": "বা",
+    "passkeySignIn": "Passkey ৰে sign in কৰক",
+    "passkeyHint": "এটা passkey এ password ৰ সলনি আপোনাৰ ফিংগাৰপ্ৰিণ্ট, মুখ বা স্ক্ৰীন লকক ব্যৱহাৰ কৰে. আপোনাৰ account page ত এটা যোগ কৰক."
+  },
+  "secondStep": {
+    "heading": "দুই-পদক্ষেপৰ sign-in",
+    "signingInAs": "আপোনাৰ password ঠিক আছে. {email} হিচাপে sign in কৰিবলৈ আৰু এটা পদক্ষেপ.",
+    "leadCode": "আপোনাৰ authenticator app খোলক আৰু Glazecalc ৰ বাবে ই দেখুওৱা code লিখক.",
+    "leadPasskey": "Sign in শেষ কৰিবলৈ আপোনাৰ passkey ব্যৱহাৰ কৰক.",
+    "leadRecovery": "দুই-পদক্ষেপৰ sign-in অন কৰোঁতে আপুনি যি recovery code সংৰক্ষণ কৰিছিল, তাৰে এটা লিখক. প্ৰতিটো code এবাৰহে কাম কৰে.",
+    "code": "আপোনাৰ authenticator app ৰ code",
+    "codeHint": "{digits} টা সংখ্যা. প্ৰতি 30 ছেকেণ্ডত এটা নতুন code দেখা যায়.",
+    "codeFormat": "আপোনাৰ authenticator app ৰ {digits} সংখ্যাৰ code লিখক.",
+    "recoveryCode": "Recovery code",
+    "recoveryHint": "এইটো abcde-12345 ৰ দৰে দেখা যায়.",
+    "recoveryMissing": "আপোনাৰ এটা recovery code লিখক.",
+    "finish": "Sign in শেষ কৰক",
+    "usePasskey": "এটা passkey ব্যৱহাৰ কৰক",
+    "noPasskeysHere": "এই browser ত passkey ব্যৱহাৰ কৰিব নোৱাৰি. তলৰ আন উপায় ব্যৱহাৰ কৰক, নহ'লে passkey ব্যৱহাৰ কৰিব পৰা device ত sign in কৰক.",
+    "useRecovery": "তাৰ সলনি এটা recovery code ব্যৱহাৰ কৰক",
+    "useApp": "তাৰ সলনি আপোনাৰ authenticator app ব্যৱহাৰ কৰক",
+    "startOver": "আৰম্ভৰ পৰা আৰম্ভ কৰক",
+    "reloadNote": "এই পদক্ষেপে {minutes} মিনিট অপেক্ষা কৰে. আপুনি এই পৃষ্ঠা এৰি গ'লে বা পুনৰ লোড কৰিলে, আপোনাক আকৌ password লিখিবলগীয়া হ'ব.",
+    "expired": "Sign in কৰাত বেছি সময় লাগিল. অনুগ্ৰহ কৰি আকৌ আপোনাৰ password লিখক."
+  },
+  "passkey": {
+    "cancelled": "Passkey ব্যৱহাৰ কৰা নহ'ল: অনুৰোধ বাতিল বা সময় উকলি গ'ল, বা এই device ত Glazecalc ৰ বাবে কোনো passkey নাই. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক, বা আন উপায় ব্যৱহাৰ কৰক.",
+    "registered": "এই passkey ইতিমধ্যে আপোনাৰ account ত আছে.",
+    "browserFailed": "এই browser এ passkey ব্যৱহাৰ কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক, বা আন উপায় ব্যৱহাৰ কৰক."
+  },
+  "forgot": {
+    "heading": "আপোনাৰ password পুনৰ সেট কৰক",
+    "checkInbox": "আপোনাৰ inbox আৰু junk folder চাওক. যদি একো নাহে, ঠিকনা পৰীক্ষা কৰি আকৌ সোধক.",
+    "intro": "আপোনাৰ account ৰ ই-মেইল লিখক, আৰু আমি এটা নতুন password বাছিবলৈ link এটা পঠাম.",
+    "email": "ই-মেইল:",
+    "send": "পুনৰ সেট link পঠাওক",
+    "back": "Sign in লৈ ঘূৰি যাওক",
+    "failed": "ত্ৰুটি: পুনৰ সেটৰ ই-মেইল পঠাব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক."
+  },
+  "reset": {
+    "heading": "নতুন password বাছক",
+    "signIn": "Sign in কৰক",
+    "incomplete": "এই পৃষ্ঠাটোৰ বাবে password পুনৰ সেট কৰাৰ ই-মেইলৰ link লাগে, আৰু এইটো অসম্পূৰ্ণ.",
+    "askAgain": "নতুন link বিচাৰক",
+    "password": "নতুন password:",
+    "confirmation": "নতুন password নিশ্চিত কৰক:",
+    "save": "নতুন password সংৰক্ষণ কৰক",
+    "hint": "কমেও 8 টা আখৰ. Account ত sign in থকা প্ৰতিটো device sign out হ'ব.",
+    "failed": "ত্ৰুটি: password সলনি কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "secondStep": "আপোনাৰ account ত দুই-পদক্ষেপৰ sign-in থাকিলে, sign in কৰিবলৈ আপোনাৰ authenticator app, passkey বা recovery code লাগিব."
+  },
+  "account": {
+    "trialTitle": "আপোনাৰ trial",
+    "trialLead": "আপুনি {name} হিচাপে Glazecalc চেষ্টা কৰি আছে.",
+    "keepHeading": "আপোনাৰ কাম ৰাখক",
+    "keepText": "এই trial আৰু ইয়াৰ ভিতৰৰ সকলো {date} তাৰিখে আঁতৰোৱা হ'ব. সেইবোৰ ৰাখিবলৈ এটা বিনামূলীয়া account সৃষ্টি কৰক: আপোনাৰ recipe, material আৰু নোট যেনে আছে তেনেই থাকে, আৰু {name} আপোনাৰ প্ৰদৰ্শন নাম হিচাপে থাকে.",
+    "createAccount": "Account সৃষ্টি কৰক",
+    "title": "আপোনাৰ account",
+    "signedInAs": "{email} হিচাপে sign in হৈ আছে.",
+    "contents": "এই পৃষ্ঠাত",
+    "changeHeading": "আপোনাৰ password সলনি কৰক",
+    "current": "বৰ্তমানৰ password",
+    "currentMissing": "আপোনাৰ বৰ্তমানৰ password লিখক.",
+    "password": "নতুন password",
+    "passwordHint": "কমেও 8 টা আখৰ. এই account ত sign in থকা আন device সমূহ sign out হ'ব.",
+    "confirmation": "নতুন password নিশ্চিত কৰক",
+    "change": "Password সলনি কৰক",
+    "changeFailed": "ত্ৰুটি: password সলনি কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "deleteHeading": "আপোনাৰ account মচক",
+    "deleteText": "এইটোৱে আপোনাৰ account আৰু আপুনি সংৰক্ষণ কৰা সকলো আঁতৰায়: recipe, material, additive, নোট, firing log আৰু পৰামৰ্শ. ইয়াক পূৰ্বাৱস্থালৈ ঘূৰাব নোৱাৰি.",
+    "deletePassword": "নিশ্চিত কৰিবলৈ আপোনাৰ password",
+    "deletePasswordMissing": "নিশ্চিত কৰিবলৈ আপোনাৰ password লিখক.",
+    "delete": "মোৰ account মচক",
+    "deleteFailed": "ত্ৰুটি: account মচিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "unverifiedHeading": "আপোনাৰ ই-মেইল নিশ্চিত কৰক",
+    "unverifiedText": "আপুনি এই account সৃষ্টি কৰোঁতে আমি {email} লৈ এটা link পঠাইছিলোঁ. ঠিকনাটো আপোনাৰ বুলি নিশ্চিত কৰিবলৈ ইয়াক খোলক. তেতিয়ালৈ, আপুনি কোৱাৰ সময়ত, যেনে password পুনৰ সেট কৰাৰ বাবে, আমি সেই ঠিকনালৈ ই-মেইল পঠাওঁ.",
+    "resend": "Link আকৌ পঠাওক",
+    "resendFailed": "ত্ৰুটি: link পঠাব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "emailHeading": "আপোনাৰ ই-মেইল সলনি কৰক",
+    "emailText": "আমি নতুন ঠিকনালৈ এটা link পঠাওঁ, আৰু আপুনি ইয়াক খুলিলে আপোনাৰ ই-মেইল সলনি হয়. আমি আপোনাৰ বৰ্তমানৰ ঠিকনালৈও জনাওঁ. এই account ত sign in থকা প্ৰতিটো device sign out হ'ব.",
+    "newEmail": "নতুন ই-মেইল",
+    "emailPassword": "নিশ্চিত কৰিবলৈ আপোনাৰ password",
+    "emailSend": "Link পঠাওক",
+    "emailFailed": "ত্ৰুটি: link পঠাব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "signOutHeading": "সকলোখিনিত sign out কৰক",
+    "signOutText": "এইটোৱে আপোনাক প্ৰতিটো device ত sign out কৰে, এইটোও ধৰি, আৰু আপোনাৰ access token আৰু share link বন্ধ কৰে. আপুনি এটা device হেৰালে বা কোনোৱে আপোনাৰ sign-in পাইছে বুলি ভাবিলে ইয়াক ব্যৱহাৰ কৰক.",
+    "signOutButton": "সকলোখিনিত sign out কৰক",
+    "signOutFailed": "ত্ৰুটি: sign out কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "confirmStep": "দুই-পদক্ষেপৰ sign-in অন আছে, গতিকে এইটো আপুনিয়ে বুলি নিশ্চিত কৰক: আপোনাৰ password আৰু এটা দ্বিতীয় পদক্ষেপ."
+  },
+  "mfa": {
+    "heading": "দুই-পদক্ষেপৰ sign-in",
+    "intro": "আপোনাৰ password ৰ লগতে sign in কৰোঁতে এটা দ্বিতীয় পদক্ষেপ বিচাৰক: authenticator app ৰ এটা code, বা এটা passkey. তেতিয়া যিজনে আপোনাৰ password জানে, তেওঁও ভিতৰলৈ যাব নোৱাৰে.",
+    "loadFailed": "আপোনাৰ দুই-পদক্ষেপৰ sign-in লোড কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি পৃষ্ঠাটো পুনৰ লোড কৰক.",
+    "on": "দুই-পদক্ষেপৰ sign-in অন আছে.",
+    "onText": "আপুনি আপোনাৰ password আৰু এটা দ্বিতীয় পদক্ষেপৰে, নাইবা কেৱল এটা passkey ৰে sign in কৰে.",
+    "off": "দুই-পদক্ষেপৰ sign-in অফ আছে.",
+    "badgeOn": "অন",
+    "badgeOff": "অফ",
+    "offText": "ইয়াক অন কৰিবলৈ, এটা authenticator app সংহতি কৰক বা এটা passkey যোগ কৰক.",
+    "confirmEmailFirst": "প্ৰথমে, ওপৰত, আপোনাৰ ই-মেইল নিশ্চিত কৰক. আমি ইয়াক আপোনাৰ sign in কৰাৰ উপায়ৰ সলনিৰ বিষয়ে জনাবলৈ, আৰু আপোনাৰ দ্বিতীয় পদক্ষেপ হেৰালে সহায় কৰিবলৈ ব্যৱহাৰ কৰোঁ.",
+    "appHeading": "Authenticator app",
+    "appText": "আপোনাৰ ফোনত বা password manager ত থকা এটা app এ প্ৰতি 30 ছেকেণ্ডত এটা নতুন code দেখায়, যিটো আপুনি sign in কৰোঁতে লিখিব লাগে.",
+    "addApp": "এটা authenticator app সংহতি কৰক",
+    "removeApp": "Authenticator app আঁতৰাওক",
+    "added": "{date} তাৰিখে যোগ কৰা.",
+    "lastUsed": "{date} তাৰিখে শেষবাৰ ব্যৱহাৰ কৰা.",
+    "notUsed": "এতিয়াও ব্যৱহাৰ কৰা নাই.",
+    "passkeysHeading": "Passkey",
+    "passkeysText": "এটা passkey এ আপোনাক আপোনাৰ ফিংগাৰপ্ৰিণ্ট, মুখ বা স্ক্ৰীন লকে sign in কৰায়, এই device ত বা আপোনাৰ ফোনত. ইয়াই আপোনাৰ দ্বিতীয় পদক্ষেপ হ'ব পাৰে, বা আপোনাৰ password অবিহনে নিজে sign in কৰাব পাৰে.",
+    "noPasskeysHere": "এই browser এ passkey বনাব বা ব্যৱহাৰ কৰিব নোৱাৰে. আন browser বা device চেষ্টা কৰক.",
+    "addPasskey": "এটা passkey যোগ কৰক",
+    "removePasskey": "Passkey আঁতৰাওক",
+    "rename": "নাম সলনি কৰক",
+    "remove": "আঁতৰাওক",
+    "renameLabel": "\"{name}\" ৰ বাবে নতুন নাম",
+    "saveName": "নাম সংৰক্ষণ কৰক",
+    "name": "Passkey ৰ নাম",
+    "nameHint": "আপোনাৰ passkey সমূহ পৃথক কৰিবলৈ, যেনে \"Laptop\" বা \"Phone\".",
+    "nameCheck": "Passkey ৰ নাম 1 ৰ পৰা {most} আখৰৰ ভিতৰত দিয়ক.",
+    "passkeyLimit": "আপোনাৰ {most} টা passkey আছে, যিটো এটা account ৰ সৰ্বাধিক. আন এটা যোগ কৰিবলৈ এটা আঁতৰাওক.",
+    "codesTitle": "Recovery code",
+    "codesLeft": "{count, plural, one {{total} টাৰ ভিতৰত # টা recovery code বাকী আছে.} other {{total} টাৰ ভিতৰত # টা recovery code বাকী আছে.}} আপুনি আপোনাৰ app বা passkey ব্যৱহাৰ কৰিব নোৱাৰিলে, এটা code ৰে আপুনি sign in কৰিব. প্ৰতিটো code এবাৰহে কাম কৰে.",
+    "codesLow": "শীঘ্ৰে নতুন code বনাওক. সেইবোৰ শেষ হ'লে আৰু আপুনি আপোনাৰ app আৰু passkey হেৰালে, আপুনি sign in কৰিব নোৱাৰিব.",
+    "newCodes": "নতুন recovery code বনাওক",
+    "offHeading": "অফ কৰা",
+    "offWhat": "আপোনাৰ এটা authenticator app বা passkey থকালৈকে দুই-পদক্ষেপৰ sign-in অন থাকে. শেষটো আঁতৰালে ই অফ হয়, আৰু তেতিয়া:",
+    "offPassword": "Sign in কৰিবলৈ কেৱল আপোনাৰ password লাগে, গতিকে যিজনে ইয়াক জানে তেওঁ sign in কৰিব পাৰে.",
+    "offCodes": "আপোনাৰ recovery code কাম কৰা বন্ধ হয়.",
+    "offSignOut": "আপোনাৰ account ত sign in থকা আন প্ৰতিটো device sign out হয়. এইটো sign in হৈ থাকে.",
+    "offEmail": "এইটো অফ কৰা হ'ল বুলি আমি আপোনাক ই-মেইল কৰোঁ.",
+    "offRemoveApp": "দুই-পদক্ষেপৰ sign-in অফ কৰক (app আঁতৰায়)",
+    "offRemoveAppFirst": "অফ কৰা আৰম্ভ কৰিবলৈ app আঁতৰাওক",
+    "offPasskeys": "{count, plural, =1 {অফ কৰিবলৈ, ওপৰত Passkey ৰ অধীনত আপোনাৰ passkey আঁতৰাওক.} one {অফ কৰিবলৈ, ওপৰত Passkey ৰ অধীনত আপোনাৰ # টা passkey আঁতৰাওক.} other {অফ কৰিবলৈ, ওপৰত Passkey ৰ অধীনত আপোনাৰ # টা passkey আঁতৰাওক.}}",
+    "offPasskeysToo": "{count, plural, =1 {আপোনাৰ এটা passkey ও আছে: app ৰ লগতে ওপৰত Passkey ৰ অধীনত ইয়াক আঁতৰাওক.} one {আপোনাৰ # টা passkey ও আছে: app ৰ লগতে ওপৰত Passkey ৰ অধীনত সেইবোৰ আঁতৰাওক.} other {আপোনাৰ # টা passkey ও আছে: app ৰ লগতে ওপৰত Passkey ৰ অধীনত সেইবোৰ আঁতৰাওক.}}",
+    "addAppText": "এটা authenticator app সংহতি কৰিবলৈ, প্ৰথমে এইটো আপুনিয়ে বুলি নিশ্চিত কৰক.",
+    "removeAppText": "Authenticator app আঁতৰাবলৈ, এইটো আপুনিয়ে বুলি নিশ্চিত কৰক.",
+    "addPasskeyText": "Passkey ৰ নাম দিয়ক আৰু নিশ্চিত কৰক যে এইটো আপুনিয়ে. তাৰ পিছত আপোনাৰ browser এ আপোনাক passkey বনাবলৈ কয়.",
+    "removePasskeyText": "\"{name}\" passkey আঁতৰাবলৈ, এইটো আপুনিয়ে বুলি নিশ্চিত কৰক.",
+    "newCodesText": "নতুন code এ আপোনাৰ পুৰণি code সলনি কৰে, যিবোৰ কাম কৰা বন্ধ হয়. এইটো আপুনিয়ে বুলি নিশ্চিত কৰক.",
+    "lastFactor": "এইটো আপোনাৰ শেষ দ্বিতীয় পদক্ষেপ, গতিকে দুই-পদক্ষেপৰ sign-in অফ হয়, আৰু আপোনাৰ recovery code কাম কৰা বন্ধ হয়.",
+    "continue": "আগবাঢ়ক",
+    "cancel": "বাতিল কৰক",
+    "password": "আপোনাৰ password",
+    "factorLegend": "আৰু আপোনাৰ দ্বিতীয় পদক্ষেপ",
+    "passkeyNext": "আপুনি আগবঢ়িলে আপোনাৰ browser এ আপোনাৰ passkey বিচাৰে.",
+    "passkeyReadyText": "ধন্যবাদ. এতিয়া passkey \"{name}\" বনাওক: বুটাম টিপিলে, আপোনাৰ browser এ আপোনাৰ ফিংগাৰপ্ৰিণ্ট, মুখ বা স্ক্ৰীন লক, বা আপোনাৰ ফোন বিচাৰে. কাম নকৰিলে, আপুনি আকৌ নিশ্চিত নকৰাকৈ {minutes} মিনিটৰ বাবে আকৌ চেষ্টা কৰিব পাৰে.",
+    "passkeyCreate": "এতিয়া passkey যোগ কৰক",
+    "useApp": "তাৰ সলনি আপোনাৰ authenticator app ব্যৱহাৰ কৰক",
+    "usePasskey": "তাৰ সলনি এটা passkey ব্যৱহাৰ কৰক",
+    "useRecovery": "তাৰ সলনি এটা recovery code ব্যৱহাৰ কৰক",
+    "failed": "ত্ৰুটি: পৰিৱৰ্তন কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "setupHeading": "আপোনাৰ authenticator app সংহতি কৰক",
+    "setupOpen": "আপোনাৰ authenticator app খোলক আৰু এটা account যোগ কৰিবলৈ বাছক.",
+    "setupScan": "এই QR code টো app ৰে স্কেন কৰক, বা key টো টাইপ কৰক.",
+    "setupTap": "এই ফোনত এটা authenticator app বা password manager ত Glazecalc যোগ কৰিবলৈ বুটাম টিপক.",
+    "showQr": "আন device ত সংহতি কৰিবলৈ QR code দেখুৱাওক",
+    "setupScanOther": "আন device ৰ authenticator app ৰে ইয়াক স্কেন কৰক.",
+    "qrAlt": "এটা authenticator app ত Glazecalc যোগ কৰাৰ QR code",
+    "key": "Key",
+    "copyKey": "Key কপি কৰক",
+    "openInApp": "এই device ৰ এটা authenticator app ত যোগ কৰক",
+    "clipboardNote": "কপি কৰা লিখনী আপোনাৰ clipboard ৰ ইতিহাসত থাকিব পাৰে আৰু আপোনাৰ আন device লৈ যাব পাৰে. ইয়াক সোজাসুজি আপোনাৰ password manager ত পেষ্ট কৰক, তাৰ পিছত আপোনাৰ clipboard ৰ ইতিহাস মচক.",
+    "setupCode": "এপে এতিয়া Glazecalc ৰ বাবে দেখুওৱা {digits} সংখ্যাৰ code লিখক",
+    "setupFinish": "সংহতি কৰা শেষ কৰক",
+    "codesHeading": "আপোনাৰ recovery code",
+    "codesText": "এইবোৰ নিৰাপদ ঠাইত ৰাখক, যেনে আপোনাৰ password manager ত, বা এইবোৰ ছাপি আপোনাৰ কাগজপত্ৰৰ লগত ৰাখক. আপুনি আপোনাৰ app বা passkey ব্যৱহাৰ কৰিব নোৱাৰিলে, এটা code ৰে আপুনি sign in কৰিব. প্ৰতিটো code এবাৰহে কাম কৰে. এইবোৰ কেৱল এতিয়াহে দেখুওৱা হয়.",
+    "print": "Code সমূহ ছাপক",
+    "printNote": "প্ৰতিটো code এবাৰহে কাম কৰে. এই পৃষ্ঠাটো নিৰাপদ ঠাইত ৰাখক.",
+    "download": "এটা text file হিচাপে ডাউনলোড কৰক",
+    "copy": "Code সমূহ কপি কৰক",
+    "copied": "কপি কৰা হৈছে.",
+    "copyFailed": "কপি কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি লিখনী বাছি কপি কৰক.",
+    "saved": "মই সেইবোৰ সংৰক্ষণ কৰিছো",
+    "fileTitle": "{email} ৰ বাবে Glazecalc recovery code",
+    "fileNote": "প্ৰতিটো code এবাৰহে কাম কৰে. এই file টো নিৰাপদ ঠাইত ৰাখক."
+  },
+  "export": {
+    "heading": "মোৰ data ডাউনলোড কৰক",
+    "text": "আপোনাৰ account ত থকা সকলো এটা file হিচাপে এটা প্ৰতিলিপি সংৰক্ষণ কৰক: আপোনাৰ বিৱৰণ, ছেটিংছ, হাতত থকা material, recipe, material, additive, নোট, firing log, পৰামৰ্শ আৰু trash. ইয়াত আপোনাৰ password নাথাকে. file টো এটা ব্যক্তিগত ঠাইত ৰাখক, কাৰণ ইয়াত আপুনি সংৰক্ষণ কৰা সকলো থাকে.",
+    "json": "সকলো ডাউনলোড কৰক (JSON)",
+    "csvText": "বা কেৱল আপোনাৰ recipe বা কেৱল আপোনাৰ নিজৰ material ৰ এটা spreadsheet সংৰক্ষণ কৰক, Excel, Numbers বা Sheets ত খুলিবলৈ.",
+    "recipes": "Recipe (CSV)",
+    "materials": "Material (CSV)"
+  },
+  "import": {
+    "heading": "মোৰ data আমদানি কৰক",
+    "text": "এটা Glazecalc data file ৰ (Download my data ৰ JSON file) ৰ পৰা records এই account লৈ আনক: আন account ৰ পৰা, বা আপুনি সংৰক্ষণ কৰা এটা প্ৰতিলিপিৰ পৰা. কিবা যোগ হোৱাৰ আগতে আপুনি ইয়াত কি আছে চাব পাৰে.",
+    "never": "কেৱল records আমদানি হয়, আৰু আপুনি বাছিলে, ছেটিংছ, মূল্য আৰু হাতত থকা material. কেতিয়াও account, ইয়াৰ ই-মেইল, sign-in পদ্ধতি, access token, share link, ইতিহাস বা trash নহয়.",
+    "choose": "এটা Glazecalc data file (.json) বাছক",
+    "tooBig": "এই file টো 20 MB তকৈ ডাঙৰ, যিটো এটা আমদানিয়ে সৰ্বাধিক ল'ব পাৰে.",
+    "notJson": "এই file টো পঢ়িব পৰা নগ'ল. অনুগ্ৰহ কৰি Download my data ৰ JSON file বাছক.",
+    "previewFailed": "এই file টো পঢ়িব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "previewHeading": "এই file টোত কি আছে",
+    "row": "{what}: {new} টা যোগ কৰিব, {identical} টা ইতিমধ্যে আছে (বাদ দিয়া হৈছে), {similar} টাৰ নাম আপোনাৰ এটাৰে একে",
+    "kinds": {
+      "recipes": "{count, plural, one {# টা recipe} other {# টা recipe}}",
+      "materials": "{count, plural, one {# টা material} other {# টা material}}",
+      "additives": "{count, plural, one {# টা additive} other {# টা additive}}",
+      "firing": "{count, plural, one {# টা firing log} other {# টা firing log}}",
+      "notes": "{count, plural, one {# টা notebook entry} other {# টা notebook entry}}",
+      "advice": "{count, plural, one {# টা পৰামৰ্শ} other {# টা পৰামৰ্শ}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# টা ingredient এটা material ৰ নাম দিয়ে যিটো file ত নাই. ই নিজৰ analysis ৰাখে, কিন্তু আৰু কোনো material ৰ সৈতে সংযুক্ত নহয়.} other {# টা ingredient ৰ নামে এনে material দিয়ে যিবোৰ file ত নাই. সিহঁতে নিজৰ analysis ৰাখে, কিন্তু আৰু কোনো material ৰ সৈতে সংযুক্ত নহয়.}}",
+      "firingLinkDropped": "{count, plural, one {file ত নথকা এটা firing log ৰ link বাদ দিয়া হৈছে.} other {file ত নথকা # টা firing log ৰ link বাদ দিয়া হৈছে.}}",
+      "noteUnlinked": "{count, plural, one {# টা notebook entry এটা record ৰ বিষয়ে যিটো file ত নাই. ইয়াক এটা সাধাৰণ entry হিচাপে ৰখা হয়.} other {# টা notebook entry ৰ বিষয়ে এনে record আছে যিবোৰ file ত নাই. সিহঁতক সাধাৰণ entry হিচাপে ৰখা হয়.}}",
+      "keyDropped": "{count, plural, one {# টা মূল্য বা হাতত থকা material এটা material ৰ নাম দিয়ে যিটো file ত নাই, আৰু বাদ দিয়া হৈছে.} other {# টা মূল্য বা হাতত থকা material এনে material ৰ নাম দিয়ে যিবোৰ file ত নাই, আৰু বাদ দিয়া হৈছে.}}"
+    },
+    "similarHeading": "একে নাম, ভিন্ন বিষয়বস্তু",
+    "similarText": "এইবোৰৰ নাম আপোনাৰ ইতিমধ্যে থকা এটা record ৰ সৈতে একে, কিন্তু বিষয়বস্তু একে নহয়. প্ৰতিটোৰ বাবে কি কৰিব বাছক.",
+    "replaceNote": "সলনি কৰক এ file ৰ সংস্কৰণটো আপোনাৰ সংস্কৰণৰ ঠাইত ৰাখে. আপোনাৰ সংস্কৰণটো record ৰ ইতিহাসত থাকে, যাতে আপুনি ইয়ালৈ ঘূৰি যাব পাৰে.",
+    "allBoth": "সকলোৰে বাবে দুয়োটা ৰাখক",
+    "allSkip": "সকলো বাদ দিয়ক",
+    "allReplace": "সকলো সলনি কৰক",
+    "choiceBoth": "দুয়োটা ৰাখক",
+    "choiceSkip": "বাদ দিয়ক",
+    "choiceReplace": "মোৰটো সলনি কৰক",
+    "yours": "আপোনাৰ: {title}",
+    "untitled": "শিৰোনামবিহীন",
+    "chooseEach": "অনুগ্ৰহ কৰি আপোনাৰ এটাৰে একে নামৰ প্ৰতিটো record ৰ বাবে কি কৰিব বাছক.",
+    "optionsHeading": "file ৰ পৰা আৰু লওক",
+    "optPreferences": "{count, plural, one {# টা ছেটিংছ, মোৰটোৰ ঠাইত} other {# টা ছেটিংছ, মোৰটোৰ ঠাইত}}",
+    "optPrices": "{count, plural, one {# টা material ৰ মূল্য; যি material ৰ মূল্যও মই দিছো, তাৰ বাবে file ৰ মূল্য জয়ী হয়} other {# টা material ৰ মূল্য; যি material ৰ মূল্যও মই দিছো, তাৰ বাবে file ৰ মূল্য জয়ী হয়}}",
+    "optShelf": "{count, plural, one {# টা hand ত থকা material, মোৰটোৰ লগত যোগ কৰা হ'ব} other {# টা hand ত থকা material, মোৰটোৰ লগত যোগ কৰা হ'ব}}",
+    "overLimit": "এইটোৱে {count} টা record যোগ কৰিব, কিন্তু আপোনাৰ account ত আৰু {room} টাৰ ঠাই আছে. অনুগ্ৰহ কৰি কিছুমান record আঁতৰাওক, নহ'লে এইবোৰৰ কিছুমান বাদ দিয়ক.",
+    "nothingNew": "এই file ৰ সকলো কিছু ইতিমধ্যে আছে.",
+    "import": "আমদানি কৰক",
+    "cancel": "আন এটা file বাছক",
+    "importFailed": "আমদানি কাম কৰা নাই. একো আমদানি কৰা হোৱা নাই. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "problemRow": "{kind, select, recipes {Recipe} materials {Material} additives {Additive} firing {Firing log} notes {Notebook entry} advice {Advice} other {Record}} {number} {title}: {reason}",
+    "problemNotObject": "এটা record নহয়",
+    "problemMissing": "{field} নাই",
+    "problemInvalid": "{field} বৈধ নহয়",
+    "doneHeading": "আমদানি সমাপ্ত",
+    "doneRow": "{what}: {added} টা যোগ কৰা, {replaced} টা সলনি কৰা, {skipped} টা বাদ দিয়া",
+    "undoText": "আপুনি {date} পৰ্যন্ত এই আমদানি পূৰ্বাৱস্থালৈ ঘূৰাব পাৰে. পূৰ্বাৱস্থা কৰিলে ই যোগ কৰা সকলো আঁতৰায়, সেই records ত পৰৱৰ্তীতে কৰা পৰিৱৰ্তনসহ, আৰু সলনি কৰা বস্তু ঘূৰাই দিয়ে.",
+    "undo": "এই আমদানি পূৰ্বাৱস্থালৈ ঘূৰাওক",
+    "undone": "আমদানিটো পূৰ্বাৱস্থালৈ ঘূৰোৱা হৈছে.",
+    "undoFailed": "আমদানি পূৰ্বাৱস্থালৈ ঘূৰাব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "again": "আন এটা file আমদানি কৰক"
+  },
+  "trash": {
+    "heading": "Trash",
+    "text": "আপুনি আপোনাৰ notebook ৰ পৰা যি আঁতৰায় সেয়া 30 দিনলৈ Trash ত থাকে. সেইঠাৰ পৰা ইয়াক ঘূৰাই আনক, নহ'লে ইয়াক স্থায়ীভাৱে মচক.",
+    "open": "Trash খোলক"
+  },
+  "shared": {
+    "heading": "শ্বেয়াৰ কৰা recipe",
+    "text": "আপুনি link ৰ জৰিয়তে শ্বেয়াৰ কৰা recipe, যিবোৰ link থকা যিকোনো কোনেও account অবিহনে পঢ়িব পাৰে. Link টো কেৱল এবাৰহে দেখুওৱা হয়, সেয়া বনোৱাৰ সময়ত, গতিকে ইয়াত দেখুওৱা নহয়. এটা recipe আকৌ শ্বেয়াৰ কৰিবলৈ, recipe ৰ More ৰ অধীনত এটা নতুন link বনাওক.",
+    "since": "{date} ৰ পৰা শ্বেয়াৰ কৰা",
+    "notesShown": "নোট দেখুওৱা হৈছে",
+    "notesHidden": "নোট দেখুওৱা হোৱা নাই",
+    "untitled": "শিৰোনামবিহীন recipe",
+    "stop": "শ্বেয়াৰ বন্ধ কৰক",
+    "stopName": "{name} শ্বেয়াৰ বন্ধ কৰক",
+    "stopped": "{name} আৰু শ্বেয়াৰ কৰা নাই. ইয়াৰ link আৰু কাম নকৰে.",
+    "stopFailed": "সেয়া কাম কৰা নাই. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "fetchFailed": "আপোনাৰ শ্বেয়াৰ কৰা recipe লোড কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "none": "আপুনি কোনো recipe শ্বেয়াৰ কৰা নাই."
+  },
+  "settings": {
+    "heading": "ছেটিংছ",
+    "intro": "আপোনাৰ account ৰ সৈতে সংৰক্ষিত, গতিকে প্ৰতিটো device ত থাকে.",
+    "saveFailed": "ছেটিংটো সংৰক্ষণ কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "language": {
+      "legend": "ভাষা",
+      "help": "app, গাইড আৰু আপোনাৰ ই-মেইলৰ ভাষা. ইয়াক সলনি কৰিলে এই পৃষ্ঠাটো সেই ভাষাত খোলে.",
+      "saved": "সংৰক্ষণ হৈছে: {language}."
+    },
+    "region": {
+      "legend": "আপুনি য'ত কাম কৰে",
+      "none": {
+        "label": "বাছা নাই",
+        "saved": "সংৰক্ষণ হৈছে: কোনো অঞ্চল বাছা নাই; সাধাৰণ ডিফল্ট আপোনাৰ browser অনুসৰি."
+      },
+      "saved": "সংৰক্ষণ হৈছে: {region}.",
+      "help": "তাত বিক্ৰী হোৱা material, আৰু তলৰ সংখ্যা, তাৰিখ, তাপমাত্ৰা আৰু cone ৰ ডিফল্ট. আপুনি বাছাৰ আগলৈকে এইবোৰ আপোনাৰ browser ৰ ভাষা অনুসৰি."
+    },
+    "format": {
+      "legend": "সংখ্যা আৰু তাৰিখ",
+      "auto": {
+        "label": "আপোনাৰ ভাষা আৰু অঞ্চল অনুসৰি",
+        "saved": "সংৰক্ষণ হৈছে: সংখ্যা আৰু তাৰিখ আপোনাৰ ভাষা আৰু অঞ্চলে যেনেকৈ লেখে সেইদৰে."
+      },
+      "saved": "সংৰক্ষণ হৈছে: সংখ্যা আৰু তাৰিখ {language} ত থকা দৰে.",
+      "help": "সংখ্যা আৰু তাৰিখ কেনেকৈ লিখা হয়: 12,345.6 বা 12.345,6, আৰু দিন আৰু মাহৰ ক্ৰম."
+    },
+    "calendar": {
+      "legend": "পঞ্জিকা",
+      "help": "কোন পঞ্জিকাত তাৰিখ দেখুওৱা হয়. আপুনি লিখা তাৰিখ গ্ৰেগৰী পঞ্জিকাতে থাকে.",
+      "gregory": {
+        "label": "গ্ৰেগৰী",
+        "saved": "সংৰক্ষণ হৈছে: তাৰিখ গ্ৰেগৰী পঞ্জিকাত দেখুওৱা হয়."
+      },
+      "buddhist": {
+        "label": "থাই বৌদ্ধ যুগ",
+        "saved": "সংৰক্ষণ হৈছে: তাৰিখ থাই বৌদ্ধ যুগত দেখুওৱা হয়."
+      },
+      "japanese": {
+        "label": "জাপানী যুগ",
+        "saved": "সংৰক্ষণ হৈছে: তাৰিখ জাপানী যুগত দেখুওৱা হয়."
+      }
+    },
+    "digits": {
+      "legend": "অংক",
+      "help": "সংখ্যাবোৰ কোন অংকত দেখুওৱা হয়. কিছুমান ভাষাৰ নিজৰ অংক আছে, যেনে আৰবী, বাংলা আৰু হিন্দী, আৰু আপুনি ক'ত আছে তাৰ ওপৰত নিৰ্ভৰ কৰে কোনটো সাধাৰণ. আপুনি দুয়োটাৰে সংখ্যা লিখিব পাৰে.",
+      "auto": {
+        "label": "আপুনি য'ত আছে তাত সাধাৰণ অনুসৰি",
+        "saved": "সংৰক্ষণ হৈছে: আপুনি য'ত আছে তাত সাধাৰণ অংক."
+      },
+      "western": {
+        "label": "পশ্চিমীয়া অংক, 0–9",
+        "saved": "সংৰক্ষণ হৈছে: সংখ্যা 0–9 অংকেৰে দেখুওৱা হয়."
+      },
+      "native": {
+        "label": "ভাষাটোৰ নিজৰ অংক, যদি তাৰ আছে",
+        "saved": "সংৰক্ষণ হৈছে: যদি ভাষাটোৰ নিজৰ অংক থাকে, সংখ্যা সেইবোৰেৰে দেখুওৱা হয়."
+      }
+    },
+    "decimalMark": {
+      "legend": "পৰিমাণ লিখা",
+      "either": {
+        "label": "দশমিকৰ বাবে এটা comma বা এটা point",
+        "example": "12,5 বা 12.5",
+        "saved": "সংৰক্ষণ হৈছে: পৰিমাণ comma বা point ৰে লিখিব পাৰি."
+      },
+      "comma": {
+        "label": "দশমিকৰ বাবে এটা comma",
+        "saved": "সংৰক্ষণ হৈছে: পৰিমাণ দশমিকৰ বাবে এটা comma ৰে লিখা হয়."
+      },
+      "point": {
+        "label": "দশমিকৰ বাবে এটা point",
+        "saved": "সংৰক্ষণ হৈছে: পৰিমাণ দশমিকৰ বাবে এটা point ৰে লিখা হয়."
+      },
+      "help": "যিকোনো এটাৰে, 1,250 ৰ দৰে এটা পৰিমাণ, ওপৰত আপোনাৰ সংখ্যা যেনেকৈ লিখা হয় সেইদৰে পঢ়া হয়."
+    },
+    "temperature": {
+      "legend": "তাপমাত্ৰা",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "সংৰক্ষণ হৈছে: তাপমাত্ৰা °C ত."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "সংৰক্ষণ হৈছে: তাপমাত্ৰা °F ত."
+      },
+      "help": "আপুনি বাছাৰ আগলৈকে, এইটো আপোনাৰ অঞ্চল অনুসৰি: আমেৰিকাত °F, আন ঠাইত °C."
+    },
+    "cones": {
+      "legend": "জ্বলনি",
+      "orton": {
+        "label": "Orton cone",
+        "example": "cone 04, cone 6",
+        "saved": "সংৰক্ষণ হৈছে: Orton cone লৈ জ্বলনি."
+      },
+      "sk": {
+        "label": "SK cone, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "সংৰক্ষণ হৈছে: SK cone লৈ জ্বলনি."
+      },
+      "temperature": {
+        "label": "তাপমাত্ৰা, কিল্ন controller ৰ programme হিচাপে",
+        "saved": "সংৰক্ষণ হৈছে: তাপমাত্ৰাৰে জ্বলনি."
+      },
+      "help": "আপুনি বাছাৰ আগলৈকে, এইটো আপোনাৰ অঞ্চল অনুসৰি: আমেৰিকা, UK, আয়াৰলেণ্ড, অষ্ট্ৰেলিয়া আৰু নিউজিলেণ্ডত Orton cone, জাপানত SK cone, বাকী ইউৰোপত তাপমাত্ৰা."
+    },
+    "density": {
+      "legend": "গ্লেজৰ ঘনত্ব",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "সংৰক্ষণ হৈছে: গ্লেজৰ ঘনত্ব specific gravity হিচাপে.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, এটা hydrometer ৰ পৰা",
+        "saved": "সংৰক্ষণ হৈছে: গ্লেজৰ ঘনত্ব degrees Baumé ত."
+      },
+      "pint": {
+        "label": "Pint weight, এটা imperial pint ৰ আউন্স",
+        "saved": "সংৰক্ষণ হৈছে: গ্লেজৰ ঘনত্ব pint weight হিচাপে."
+      },
+      "help": "গাইডে গ্লেজৰ ঘনত্ব কেনেকৈ দিয়ে. আপুনি বাছাৰ আগলৈকে, এইটো আপোনাৰ অঞ্চল অনুসৰি: ইটালী আৰু জাপানত degrees Baumé, আন ঠাইত specific gravity."
+    },
+    "currency": {
+      "legend": "মূল্যৰ মুদ্ৰা",
+      "help": "আপুনি material ৰ বাবে দিয়া মূল্য, আৰু এটা batch ৰ খৰচ, এই মুদ্ৰাত থাকে. ইয়াক সলনি কৰিলে আপুনি ইতিমধ্যে দিয়া মূল্য ৰূপান্তৰ নহয়. আপুনি বাছাৰ আগলৈকে, এইটো আপোনাৰ অঞ্চল অনুসৰি.",
+      "saved": "সংৰক্ষণ হৈছে: মূল্য {currency} ত.",
+      "notConverted": "আপোনাৰ সংৰক্ষিত মূল্য ৰূপান্তৰ কৰা হোৱা নাই: সেইবোৰ এতিয়াও আপুনি দিয়া সংখ্যা."
+    },
+    "theme": {
+      "legend": "উজ্জ্বল বা গাঢ়",
+      "system": {
+        "label": "এই device ৰ সৈতে যেনেকৈ সেট কৰা",
+        "saved": "সংৰক্ষণ হৈছে: উজ্জ্বল বা গাঢ় প্ৰতিটো device ত যেনেকৈ সেট কৰা তেনেকৈ."
+      },
+      "light": {
+        "label": "উজ্জ্বল",
+        "saved": "সংৰক্ষণ হৈছে: সদায় উজ্জ্বল."
+      },
+      "dark": {
+        "label": "গাঢ়",
+        "saved": "সংৰক্ষণ হৈছে: সদায় গাঢ়."
+      },
+      "help": "ছাপা recipe সদায় বগা পটভূমিত ক'লা হয়."
+    },
+    "palette": {
+      "legend": "ৰং",
+      "saved": "সংৰক্ষণ হৈছে: {palette} বুটাম আৰু link.",
+      "help": "বুটাম, link আৰু tab ৰ বাবে, গ্লেজৰ নামেৰে নামকৰণ কৰা. প্ৰতিটো উজ্জ্বল আৰু গাঢ় দুয়োটাতে পঢ়িবলৈ সহজ."
+    },
+    "weightUnit": {
+      "legend": "Batch ৰ ওজন",
+      "grams": {
+        "label": "গ্ৰাম",
+        "saved": "সংৰক্ষণ হৈছে: batch ৰ ওজন গ্ৰামত."
+      },
+      "pounds": {
+        "label": "পাউণ্ড আৰু আউন্স",
+        "saved": "সংৰক্ষণ হৈছে: batch ৰ ওজন পাউণ্ড আৰু আউন্সত."
+      },
+      "help": "ছপা batch ৰ বাবে."
+    },
+    "gramPrecision": {
+      "legend": "ছপা batch ত গ্ৰাম",
+      "single": {
+        "label": "এটা দশমিক গ্ৰামলৈ",
+        "saved": "সংৰক্ষণ হৈছে: গ্ৰাম এটা দশমিক পৰ্যন্ত দেখুওৱা হয়."
+      },
+      "full": {
+        "label": "সম্পূৰ্ণ নিখুঁততা",
+        "saved": "সংৰক্ষণ হৈছে: গ্ৰাম সম্পূৰ্ণকৈ, 5 টা দশমিক স্থানলৈকে দেখুওৱা হয়."
+      },
+      "help": "এটা দশমিকলৈ, 10 g ৰ কম পৰিমাণে এতিয়াও শতাংশ দেখুৱায় (2.35 g), সৰু test batch ত colorant ৰ বাবে."
+    },
+    "lead": {
+      "legend": "Lead",
+      "off": {
+        "label": "অফ: কেতিয়াও গ্লেজ recipe ত lead যোগ নকৰিব বা পৰামৰ্শ নিদিব",
+        "saved": "সংৰক্ষণ হৈছে: lead কেতিয়াও recipe ত যোগ কৰা বা পৰামৰ্শ দিয়া নহয়."
+      },
+      "on": {
+        "label": "অন: lead থকা material যোগ কৰিব আৰু পৰামৰ্শ দিব পাৰি",
+        "saved": "সংৰক্ষণ হৈছে: lead থকা material যোগ কৰিব আৰু পৰামৰ্শ দিব পাৰি."
+      },
+      "help": "Lead ধূলি হিচাপে শ্বাসত বা গিলিলে বিষাক্ত আৰু শৰীৰত জমা হয়, আৰু lead গ্লেজে ইয়াক খাদ্য আৰু পানীয়লৈ মুক্ত কৰিব পাৰে; কোনো গণনাই ক'ব নোৱাৰে যে জ্বলা বস্তু এটাই কৰে নে নকৰে. অফ থাকোঁতে, যিবোৰ recipe ত ইতিমধ্যে lead আছে সেইবোৰ আগৰ দৰেই খোল খায়.",
+      "warning": "Lead কেৱল frit হিচাপে ব্যৱহাৰ কৰক, কেতিয়াও কাঁচা ৰঙা, বগা বা হালধীয়া lead বা litharge হিচাপে নহয়. ইয়াক ভিজাই মিশ্ৰণ কৰক, কেতিয়াও স্প্ৰে নকৰিব, respirator পিন্ধক আৰু ভিজাই পৰিষ্কাৰ কৰক. Lead-গ্লেজৰ পাত্ৰ খাদ্য আৰু পানীয়ৰ পৰা আঁতৰাই ৰাখক, যদিহে জ্বলা বস্তুটোৰ laboratory leach test পাছ নকৰে.",
+      "turnOn": "Lead অন কৰক",
+      "keepOff": "অফ ৰাখক"
+    },
+    "englishTerms": {
+      "legend": "ইংৰাজী শব্দ",
+      "off": {
+        "label": "অফ",
+        "saved": "সংৰক্ষণ হৈছে: কোনো ইংৰাজী শব্দ নাই."
+      },
+      "on": {
+        "label": "মূল শব্দৰ পিছত ইংৰাজী দেখুৱাওক",
+        "saved": "সংৰক্ষণ হৈছে: মূল শব্দৰ পিছত ইংৰাজী দেখুওৱা হয়."
+      },
+      "help": "Digitalfire ৰ দৰে ইংৰাজী উৎস পঢ়াৰ বাবে, এইটোৰ কাষত: মূল শব্দবোৰৰ ইংৰাজী বন্ধনীত দিয়া হয়."
+    },
+    "notice": {
+      "legend": "অনুবাদৰ জাননী",
+      "shown": {
+        "label": "দেখুওৱা",
+        "saved": "সংৰক্ষণ হৈছে: জাননী দেখুওৱা হৈছে."
+      },
+      "hidden": {
+        "label": "লুকুওৱা",
+        "saved": "সংৰক্ষণ হৈছে: জাননী লুকুওৱা হৈছে. ইয়াৰ এটা শাৰী নিৰাপত্তা গাইডত থাকে.",
+        "savedPlain": "সংৰক্ষণ হৈছে: জাননী লুকুওৱা হৈছে. ইয়াৰ এটা শাৰী প্ৰতিটো পৃষ্ঠাৰ ওপৰত থাকে."
+      },
+      "help": "প্ৰতিটো পৃষ্ঠাৰ ওপৰৰ টোকা, যিয়ে কয় যে AI এ অনুবাদ কৰিছে, আৰু শুধৰণি পৰামৰ্শ দিয়াৰ উপায়."
+    }
+  },
+  "confirmEmail": {
+    "heading": "আপোনাৰ ই-মেইল নিশ্চিত কৰক",
+    "intro": "এই ঠিকনা নিশ্চিত কৰিবলৈ বুটাম টিপক.",
+    "confirm": "নিশ্চিত কৰক",
+    "incomplete": "এই পৃষ্ঠাটোৰ বাবে নিশ্চিতকৰণৰ ই-মেইলৰ link লাগে, আৰু এইটো অসম্পূৰ্ণ.",
+    "account": "আপোনাৰ account",
+    "signIn": "Sign in কৰক",
+    "failed": "ত্ৰুটি: ঠিকনা নিশ্চিত কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক."
+  },
+  "providers": {
+    "continueGoogle": "Google ৰে আগবাঢ়ক",
+    "continueGithub": "GitHub ৰে আগবাঢ়ক",
+    "continueMicrosoft": "Microsoft ৰে sign in কৰক",
+    "failed": "Sign in কাম কৰা নাই. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "heading": "Google, GitHub আৰু Microsoft",
+    "intro": "এটা Google, GitHub বা Microsoft account সংযোগ কৰি সেইটোৰে sign in কৰক. Glazecalc য়ে তাৰ পৰা কেৱল account ৰ id ৰাখে, কেতিয়াও নাম, ছবি বা আন কিবা নহয়, আৰু দুই-পদক্ষেপৰ sign-in এ তথাপি ইয়াৰ দ্বিতীয় পদক্ষেপ বিচাৰে.",
+    "passwordless": "এই account ত কোনো password নাই. আপোনাৰ ই-মেইল, দুই-পদক্ষেপৰ sign-in বা sign in কৰাৰ উপায় সলনি কৰিবলৈ, বা আপোনাৰ account মচিবলৈ, আপুনি সংযোগ কৰা Google, GitHub বা Microsoft ৰে আকৌ sign in কৰি আপুনিয়ে বুলি নিশ্চিত কৰে. আপুনি এটা password ও বাছিব পাৰে.",
+    "setPassword": "Password সেট কৰিবলৈ মোক এটা link ই-মেইল কৰক",
+    "setPasswordUnlinks": "ই-মেইল কৰা link ৰে এটা password সেট কৰিলে Google, GitHub আৰু Microsoft ৰ সংযোগো বিচ্ছিন্ন হয়. পিছত আপুনি সিহঁতক পুনৰ সংযোগ কৰিব পাৰে.",
+    "setPasswordFailed": "Link পঠাব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "confirmFirst": "Google, GitHub বা Microsoft সংযোগ কৰিবলৈ, প্ৰথমে আমি পঠোৱা link ৰে আপোনাৰ ই-মেইল নিশ্চিত কৰক.",
+    "linkedOn": "{date} তাৰিখে সংযুক্ত",
+    "notLinked": "সংযুক্ত নহয়",
+    "link": "{provider} সংযুক্ত কৰক",
+    "unlink": "{provider} বিচ্ছিন্ন কৰক",
+    "linkFailed": "সংযুক্ত কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "reauthIntro": "এই account ত কোনো password নাই, গতিকে আপুনিয়ে বুলি নিশ্চিত কৰিবলৈ আকৌ sign in কৰক. তাৰ পিছত 5 মিনিটৰ ভিতৰত পৰিৱৰ্তন কৰক.",
+    "reauthButton": "{provider} ৰে আকৌ sign in কৰক",
+    "reauthHeld": "আপুনি {provider} ৰে আকৌ sign in কৰিছে. আপুনি পৰৱৰ্তী 5 মিনিটত password অবিহনে এটা পৰিৱৰ্তন কৰিব পাৰে.",
+    "reauthFirst": "অনুগ্ৰহ কৰি প্ৰথমে ওপৰৰ বুটামৰ এটাৰে আকৌ sign in কৰক.",
+    "reauthFailed": "আকৌ sign in আৰম্ভ কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক."
+  },
+  "apps": {
+    "title": "সংযুক্ত apps",
+    "lead": "সহায়ক, script আৰু app সমূহ যিবোৰে আপোনাৰ record লৈ যাব পাৰে. প্ৰতিটোৱে কি কৰিছিল চাওক, Trash ত পঠোৱা বস্তু ঘূৰাই আনক, আৰু যেতিয়াই ইচ্ছা কৰে ইয়াক বন্ধ কৰক.",
+    "listHeading": "আপোনাৰ সংযুক্ত apps আৰু access token",
+    "listLabel": "সংযুক্ত apps আৰু access token",
+    "makeToken": "এটা access token বনাওক",
+    "none": "আপোনাৰ account ত একো সংযুক্ত নাই.",
+    "loadFailed": "আপোনাৰ সংযুক্ত apps লোড কৰিব পৰা নগ'ল. আকৌ চেষ্টা কৰিবলৈ অনুগ্ৰহ কৰি পৃষ্ঠাটো পুনৰ লোড কৰক.",
+    "kindToken": "Access token",
+    "kindOauth": "সংযুক্ত app",
+    "clientHost": "App ৰ ঠিকনা: {host}",
+    "redirectHost": "আপোনাক ঘূৰাই পঠায়: {host}",
+    "last90": "শেহতীয়া 90 দিনত:",
+    "nothingDone": "শেহতীয়া 90 দিনত ই একো সলনি কৰা নাই.",
+    "count": {
+      "create": "{count, plural, one {# টা record সৃষ্টি কৰা} other {# টা record সৃষ্টি কৰা}}",
+      "change": "{count, plural, one {# টা record সলনি কৰা} other {# টা record সলনি কৰা}}",
+      "trash": "{count, plural, one {# টা record Trash ত পঠোৱা} other {# টা record Trash ত পঠোৱা}}",
+      "restore": "{count, plural, one {# টা record ঘূৰাই অনা} other {# টা record ঘূৰাই অনা}}",
+      "undo": "{count, plural, one {# টা পৰিৱৰ্তন পূৰ্বাৱস্থা কৰা} other {# টা পৰিৱৰ্তন পূৰ্বাৱস্থা কৰা}}"
+    },
+    "action": {
+      "create": "সৃষ্টি কৰা",
+      "change": "সলনি কৰা",
+      "trash": "Trash ত পঠোৱা:",
+      "restore": "ঘূৰাই অনা:",
+      "undo": "পৰিৱৰ্তন পূৰ্বাৱস্থা কৰিলে"
+    },
+    "show": "বিৱৰণ দেখুৱাওক",
+    "hide": "বিৱৰণ লুকুৱাওক",
+    "showNamed": "{name} ৰ বিৱৰণ দেখুৱাওক",
+    "hideNamed": "{name} ৰ বিৱৰণ লুকুৱাওক",
+    "loading": "লোড হৈ আছে...",
+    "detailFailed": "বিৱৰণ লোড কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "movedHeading": "Trash ত পঠোৱা হৈছে",
+    "movedNone": "ই পঠোৱা কোনো বস্তু এতিয়াও Trash ত নাই.",
+    "putAllBack": "সকলো ঘূৰাই দিয়ক",
+    "activityHeading": "ই কি কৰিছিল",
+    "activityNone": "শেহতীয়া 90 দিনত একো নাই.",
+    "older": "পুৰণি দেখুৱাওক",
+    "revokeQuestion": "{name} বাতিল কৰিবনে? ই লগে লগে কাম বন্ধ কৰে.",
+    "revokeYes": "হয়, বাতিল কৰক",
+    "revokeAll": "সকলো বাতিল কৰক",
+    "revokeAllQuestion": "{count, plural, one {এতিয়াও কাম কৰা # টা সংযোগ বাতিল কৰিবনে?} other {এতিয়াও কাম কৰা সকলো # টা সংযোগ বাতিল কৰিবনে?}} সিহঁতে লগে লগে কাম বন্ধ কৰে.",
+    "revokeFailed": "ত্ৰুটি: বাতিল কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "restoreFailed": "ত্ৰুটি: record সমূহ ঘূৰাই দিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "selfDescribed": "নিজকে বৰ্ণনা কৰা",
+    "selfDescribedNote": "ই নিজকে register কৰিছিল, গতিকে ইয়াৰ নাম কেৱল ই নিজৰ বিষয়ে যি কয়.",
+    "confirm": {
+      "heading": "পৰিৱৰ্তনৰ আগত নিশ্চিত কৰক",
+      "intro": "এটা সহায়ক, app বা access token ৰ পৰিৱৰ্তন আপুনি ইয়াত sign in হৈ অনুমোদন কৰা নপৰ্যন্ত অপেক্ষা কৰিব নে নাই বাছক. আপুনি অনুমোদন নকৰালৈকে ই বিচৰা একো সলনি কৰা নহয়.",
+      "off": "কেতিয়াও নুসুধিব",
+      "offHint": "পৰিৱৰ্তন লগে লগে কৰা হয়. প্ৰতিটোৱে record টো আগৰ দৰে ৰাখে, যাতে আপুনি ইয়াক পূৰ্বাৱস্থালৈ ঘূৰাব পাৰে, আৰু প্ৰতিটো app এ কি কৰিছিল সেয়া তলত দেখুওৱা হয়.",
+      "removals": "আঁতৰোৱাৰ আগত সুধক",
+      "removalsHintSite": "Record টো Trash ত পঠোৱা, আপোনাৰ হাতত থকা material ৰ পৰা material আঁতৰোৱা, বা recipe ৰ পৰা firing log আঁতৰোৱা, এই website ত আপোনাৰ অনুমোদনৰ বাবে অপেক্ষা কৰে.",
+      "all": "প্ৰতিটো পৰিৱৰ্তনৰ আগত সুধক",
+      "allHint": "প্ৰতিটো নতুন record, পৰিৱৰ্তন, পূৰ্বাৱস্থা আৰু আঁতৰোৱা, এই website ত আপোনাৰ অনুমোদনৰ বাবে অপেক্ষা কৰে.",
+      "how": "এটা অপেক্ষা কৰা পৰিৱৰ্তনৰ নিজৰ পৃষ্ঠা থাকে, যাৰ link সহায়ক বা script এ আপোনাক দিয়ে. ই 30 মিনিট অপেক্ষা কৰে, তাৰ পিছত একো সলনি নহয়. \"Changes from this token need no confirmation\" ৰে বনোৱা access token ক কেতিয়াও সুধা নহয়.",
+      "exempt": "ইয়াৰ পৰিৱৰ্তনবোৰৰ বাবে নিশ্চিতকৰণৰ প্ৰয়োজন নাই.",
+      "saveFailed": "ত্ৰুটি: আপোনাৰ বাছনি সংৰক্ষণ কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক."
+    }
+  },
+  "connect": {
+    "title": "আপোনাৰ account ত এটা app সংযোগ কৰক",
+    "loading": "লোড হৈ আছে...",
+    "loadFailed": "এটা app সংযোগ কৰাৰ এই অনুৰোধটো লোড কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি পৃষ্ঠাটো পুনৰ লোড কৰক, নহ'লে app ত আকৌ আৰম্ভ কৰক.",
+    "answerFailed": "ত্ৰুটি: আপোনাৰ উত্তৰ পঠাব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "toAccount": "আপোনাৰ account লৈ যাওক",
+    "asking": "এই app এ আপোনাৰ Glazecalc account ৰ সৈতে সংযোগ কৰিবলৈ সুধিছে:",
+    "noName": "নাম নথকা এটা app",
+    "selfDescribed": "নিজকে বৰ্ণনা কৰা",
+    "selfDescribedNote": "ই নিজকে register কৰিছিল, গতিকে এই নামটো কেৱল ই নিজৰ বিষয়ে যি কয়. Glazecalc য়ে ইয়াক পৰীক্ষা কৰা নাই.",
+    "account": "{email} হিচাপে sign in হৈ আছে",
+    "appAddress": "App ৰ ঠিকনা",
+    "checked": "(Glazecalc য়ে পৰীক্ষা কৰা)",
+    "answerTo": "আপোনাৰ উত্তৰ ক'ত যায়",
+    "ownComputer": "আপোনাৰ নিজৰ computer",
+    "appOnDevice": "আপোনাৰ device ৰ এটা app যিয়ে {scheme} link খোলে",
+    "loopbackWarning": "এই app এ আপোনাৰ নিজৰ computer ত উত্তৰ পায়. কেৱল তেতিয়াহে অনুমতি দিয়ক যদি আপুনি নিজে, এই computer ত, এতিয়াই এইটো আৰম্ভ কৰিছে.",
+    "loopbackWriteWarning": "ইয়ে আপোনাৰ record সলনিও কৰিবলৈ সুধে: এই computer ৰ যিকোনো program এ উত্তৰটো ধৰিলে তাৰ দ্বাৰা সেইবোৰ সলনি কৰিব পাৰে.",
+    "appSchemeWarning": "উত্তৰটো আপোনাৰ device ত {scheme} link খোলা যিকোনো app লৈ যায়. সেই ঠিকনাৰ বাকী অংশ পৰীক্ষা কৰা নহয়, গতিকে ইয়াক যিকোনো website ৰ দৰে দেখা যাব পাৰে. কেৱল তেতিয়াহে অনুমতি দিয়ক যদি আপুনি এতিয়াই বিশ্বাস কৰা এটা app ৰ পৰা আৰম্ভ কৰিছে.",
+    "elsewhereWarning": "এই app ৰ ঠিকনা {app}, কিন্তু আপোনাৰ উত্তৰ {answer} লৈ যায়. আপুনি তেনে আশা কৰিলেহে অনুমতি দিয়ক.",
+    "canHeading": "ই কি কৰিব পাৰে",
+    "canRead": "আপোনাৰ recipe, notebook, material, হাতত থকা বস্তু আৰু ছেটিংছ পঢ়ক.",
+    "readOnly": "ই একো সলনি কৰিব নোৱাৰে.",
+    "alsoWrite": "আপোনাৰ record সলনি কৰিবলৈ ইয়াক অনুমতি দিয়ক",
+    "writeWarning": "তেতিয়া ই আপোনাৰ record বনাব আৰু সলনি কৰিব পাৰে, আৰু সেইবোৰ Trash ত পঠাব পাৰে. প্ৰতিটো পৰিৱৰ্তনে record ৰ এটা সংস্কৰণ আগৰ দৰে ৰাখে, যাতে আপুনি ইয়াক পূৰ্বাৱস্থালৈ ঘূৰাব পাৰে. আপুনি যিকোনো সময়তে Connected apps ত ইয়াক বাতিল কৰিব পাৰে.",
+    "privacy": "Glazecalc য়ে সংযুক্ত apps ৰ বিষয়ে কি ৰাখে সেয়া <privacy>গোপনীয়তা জাননীত</privacy> আছে. আপুনি আপোনাৰ apps <apps>Connected apps</apps> ত চাব আৰু বাতিল কৰিব পাৰে.",
+    "allow": "অনুমতি দিয়ক",
+    "deny": "অনুমতি নিদিব",
+    "sending": "আপোনাৰ উত্তৰ app লৈ পঠোৱা হৈছে..."
+  },
+  "tokens": {
+    "heading": "Access token",
+    "intro": "এটা access token এ আপোনাৰ নিজৰ AI assistant বা script ক আপোনাৰ account ৰ recipe, material, নোট আৰু firing log পঢ়িবলৈ দিয়ে, আৰু আপুনি বাছিলে সেইবোৰ সলনি কৰিবলৈও. প্ৰতিটো token আপুনি বাছা দিনটোত, বা আপুনি বাতিল কৰাৰ লগে লগে কাম বন্ধ কৰে.",
+    "howTo": "এটা AI assistant কেনেকৈ সংযোগ কৰিব",
+    "seeThem": "আপোনাৰ token আৰু সংযুক্ত app, প্ৰতিটোৱে কি কৰিছিল, আৰু বাতিল কৰা Connected apps পৃষ্ঠাত আছে.",
+    "seeThemLink": "Connected apps খোলক",
+    "hint": "{hint} ৰে শেষ হয়",
+    "readOnly": "কেৱল পঢ়িব",
+    "readWrite": "পঢ়ক আৰু সলনি কৰক",
+    "created": "{date} তাৰিখে বনোৱা",
+    "lastUsed": "{date} তাৰিখে শেষবাৰ ব্যৱহাৰ কৰা",
+    "neverUsed": "কেতিয়াও ব্যৱহাৰ কৰা নাই",
+    "expires": "{date} তাৰিখে শেষ হ'ব",
+    "expiredOn": "{date} তাৰিখে শেষ হৈছে",
+    "revokedOn": "{date} তাৰিখে বাতিল কৰা",
+    "revoke": "বাতিল কৰক",
+    "revokeNamed": "{name} বাতিল কৰক",
+    "revokeAll": "সকলো access token বাতিল কৰক",
+    "revokeFailed": "ত্ৰুটি: token বাতিল কৰিব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "loadFailed": "আপোনাৰ access token লোড কৰিব পৰা নগ'ল. আকৌ চেষ্টা কৰিবলৈ অনুগ্ৰহ কৰি পৃষ্ঠাটো পুনৰ লোড কৰক.",
+    "createHeading": "এটা token বনাওক",
+    "name": "নাম",
+    "nameHint": "এটা নাম যাৰ দ্বাৰা ইয়াক পৃথক কৰা যায়, যেনে যি assistant বা computer ৰ বাবে ইয়াক বনোৱা হৈছে.",
+    "nameCheck": "অনুগ্ৰহ কৰি token টোক 1 ৰ পৰা {most} আখৰৰ এটা নাম দিয়ক.",
+    "expiry": "ইয়াৰ পিছত কাম বন্ধ হ'ব",
+    "days": "{count, plural, one {# দিন} other {# দিন}}",
+    "expiryHint": "Token কাম বন্ধ হোৱাৰ 7 দিন আগতে আমি আপোনাক ই-মেইল কৰোঁ.",
+    "expiryWriteHint": "{count, plural, one {যিটো token এ আপোনাৰ record সলনি কৰিব পাৰে, সেইটো সৰ্বাধিক # দিনৰ পিছত কাম বন্ধ কৰে.} other {যিটো token এ আপোনাৰ record সলনি কৰিব পাৰে, সেইটো সৰ্বাধিক # দিনৰ পিছত কাম বন্ধ কৰে.}}",
+    "confirmEmailFirst": "Token বনাৰ আগতে, আপোনাৰ ই-মেইল নিশ্চিত কৰক: {email} লৈ পঠোৱা link খোলক. Token বনালে আৰু কাম বন্ধ হোৱাৰ আগতে আমি সেই ঠিকনাত আপোনাক জনাওঁ.",
+    "resend": "নিশ্চিতকৰণৰ link আকৌ পঠাওক",
+    "scopeNote": "Token টোৱে আপোনাৰ record পঢ়িব পাৰে, কিন্তু সলনি কৰিব নোৱাৰে.",
+    "scope": "ই কি কৰিব পাৰে",
+    "scopeWriteNote": "Token টোৱে নতুন record ও সংৰক্ষণ, সলনি আৰু Trash ত পঠাব পাৰে. প্ৰতিটো পৰিৱৰ্তনে record টো আগৰ দৰে ৰাখে, যাতে আপুনি ইয়াক পূৰ্বাৱস্থালৈ ঘূৰাব পাৰে, আৰু token টোৱে কি কৰিছিল সেয়া Connected apps ত আৰু Download my data ত আছে. কেৱল আপুনি আপোনাৰ record সলনি কৰিবলৈ বিশ্বাস কৰা এটা assistant বা script ৰ বাবে এইটো বাছক.",
+    "confirmStep": "Token বনাবলৈ, এইটো আপুনিয়ে বুলি নিশ্চিত কৰক.",
+    "create": "Token বনাওক",
+    "failed": "ত্ৰুটি: token বনাব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "limit": "আপোনাৰ {most} টা access token কাম কৰি আছে, যিটো এটা account ৰ সৰ্বাধিক. আন এটা বনাবলৈ এটা বাতিল কৰক.",
+    "newHeading": "এতিয়াই আপোনাৰ নতুন token কপি কৰক",
+    "newText": "এইটোৱেই একমাত্ৰ সময় যেতিয়া ইয়াক দেখুওৱা হয়. যিয়ে ইয়াক পায়, সি কাম বন্ধ নোহোৱালৈকে আপোনাৰ record পঢ়িব পাৰে, গতিকে ইয়াক password ৰ দৰে ৰাখক, আৰু কেৱল আপোনাৰ নিজৰ assistant বা script ক দিয়ক.",
+    "newTextWrite": "এইটোৱেই একমাত্ৰ সময় যেতিয়া ইয়াক দেখুওৱা হয়. যিয়ে ইয়াক পায়, সি কাম বন্ধ নোহোৱালৈকে আপোনাৰ record পঢ়িব আৰু সলনি কৰিব পাৰে, গতিকে ইয়াক password ৰ দৰে ৰাখক, আৰু কেৱল আপোনাৰ নিজৰ assistant বা script ক দিয়ক.",
+    "newLabel": "আপোনাৰ নতুন access token",
+    "copy": "Token কপি কৰক",
+    "copied": "কপি কৰা হৈছে.",
+    "copyFailed": "কপি কৰিব পৰা নগ'ল. Token টো বাছি নিজে কপি কৰক.",
+    "done": "মই ইয়াক কপি কৰিলো",
+    "keptHeading": "আপোনাৰ access token এতিয়াও কাম কৰে",
+    "keptText": "{count, plural, =1 {আপোনাৰ password সলনি কৰিলে আপোনাৰ access token বন্ধ হোৱা নাই. যদি কোনোৱে ইয়াক জানে বুলি ভাবি সলনি কৰিছিল, তেন্তে token টোও বাতিল কৰক.} one {আপোনাৰ password সলনি কৰিলে আপোনাৰ # টা access token বন্ধ হোৱা নাই. যদি কোনোৱে ইয়াক জানে বুলি ভাবি সলনি কৰিছিল, তেন্তে token টোও বাতিল কৰক.} other {আপোনাৰ password সলনি কৰিলে আপোনাৰ # টা access token বন্ধ হোৱা নাই. যদি কোনোৱে ইয়াক জানে বুলি ভাবি সলনি কৰিছিল, তেন্তে সেইবোৰও বাতিল কৰক.}}",
+    "keep": "সেইবোৰ ৰাখক",
+    "signOutNote": "{count, plural, =1 {ইয়ে আপোনাৰ access token ও স্থায়ীভাৱে বন্ধ কৰে.} one {ইয়ে আপোনাৰ # টা access token ও স্থায়ীভাৱে বন্ধ কৰে.} other {ইয়ে আপোনাৰ # টা access token ও স্থায়ীভাৱে বন্ধ কৰে.}}",
+    "noConfirm": "এই token ৰ পৰিৱৰ্তনবোৰৰ বাবে নিশ্চিতকৰণৰ প্ৰয়োজন নাই",
+    "noConfirmHint": "আপুনি নিজে চলোৱা এটা script ৰ বাবে. আপুনি Connected apps ত পৰিৱৰ্তন নিশ্চিত কৰিবলৈ বাছিলেও, এই token টো কেতিয়াও সুধা নহয়. token বনোৱাৰ সময়তহে আপুনি এইটো এতিয়াই বাছিব পাৰে."
+  },
+  "confirm": {
+    "title": "এটা পৰিৱৰ্তন অনুমোদন কৰক",
+    "lead": "আপোনাৰ account ৰ সৈতে সংযুক্ত এটা app এই পৰিৱৰ্তন কৰিবলৈ সুধিছে. আপুনি অনুমোদন নকৰালৈকে একো সলনি নহয়.",
+    "from": "{name} ৰ দ্বাৰা সুধা",
+    "fromToken": "এটা access token",
+    "fromConnectedApp": "এটা সংযুক্ত app",
+    "selfDescribed": "নিজকে বৰ্ণনা কৰা",
+    "selfDescribedNote": "ই নিজকে register কৰিছিল, গতিকে ইয়াৰ নাম কেৱল ই নিজৰ বিষয়ে যি কয়. Glazecalc য়ে ইয়াক পৰীক্ষা কৰা নাই.",
+    "asked": "{date} তাৰিখে সুধিছিল. ই {time} পৰ্যন্ত অপেক্ষা কৰে, তাৰ পিছত একো সলনি নহয়.",
+    "removal": "এইটোৱে কিবা আঁতৰায়: এটা record Trash ত যায়, য'ত আপুনি ইয়াক 30 দিন ঘূৰাই আনিব পাৰে, বা এটা material আপোনাৰ হাতত থকা material ৰ পৰা আঁতৰে.",
+    "check": "আপুনি এই পৰিৱৰ্তন বিচাৰিছিল, তেতিয়াহে ইয়াক অনুমোদন কৰক. আপুনি নিবিচাৰিলে, ইয়াক প্ৰত্যাখ্যান কৰক, আৰু Connected apps ত app টো বাতিল কৰক.",
+    "approve": "পৰিৱৰ্তনটো অনুমোদন কৰক",
+    "decline": "প্ৰত্যাখ্যান কৰক",
+    "titleBefore": "এই app এ ইয়াক সলনি কৰাৰ আগতে, ইয়াৰ নাম আছিল “{title}”.",
+    "untitled": "(কোনো শিৰোনাম নাই)",
+    "changedAgo": "{minutes, plural, =0 {এই app এ এক মিনিটতকৈ কম সময় আগতে ইয়াক সলনি কৰিছিল.} one {এই app এ # মিনিট আগতে ইয়াক সলনি কৰিছিল.} other {এই app এ # মিনিট আগতে ইয়াক সলনি কৰিছিল.}}",
+    "now": "এতিয়া:",
+    "after": "পৰিৱৰ্তনৰ পিছত:",
+    "showAll": "সকলো দেখুৱাওক",
+    "showLess": "কম দেখুৱাওক",
+    "othersHeading": "{count, plural, one {{name} ৰ পৰা আৰু # টা পৰিৱৰ্তন অপেক্ষাত আছে} other {{name} ৰ পৰা আৰু # টা পৰিৱৰ্তন অপেক্ষাত আছে}}",
+    "approveAllShown": "{count, plural, one {{name} ৰ # টা পৰিৱৰ্তন সকলো অনুমোদন কৰক} other {{name} ৰ # টা পৰিৱৰ্তন সকলো অনুমোদন কৰক}}",
+    "declineAll": "{count, plural, one {{name} ৰ # টা পৰিৱৰ্তন সকলো প্ৰত্যাখ্যান কৰক} other {{name} ৰ # টা পৰিৱৰ্তন সকলো প্ৰত্যাখ্যান কৰক}}",
+    "decided": "এই পৰিৱৰ্তনৰ সিদ্ধান্ত ইতিমধ্যে লোৱা হৈছে.",
+    "notFound": "এই ঠিকনাত কোনো পৰিৱৰ্তন অপেক্ষাত নাই. ইয়াক ইতিমধ্যে অনুমোদন বা প্ৰত্যাখ্যান কৰা হ'ব পাৰে, বা ই 30 মিনিটতকৈ বেছি অপেক্ষা কৰিছে, বা ই আন account ৰ বাবে.",
+    "signIn": "পৰিৱৰ্তনটো যাৰ বাবে, সেই account ৰে Glazecalc ত sign in কৰক, তাৰ পিছত এই link টো আকৌ খোলক.",
+    "signInLink": "Sign in কৰক",
+    "loadFailed": "পৰিৱৰ্তনটো লোড কৰিব পৰা নগ'ল. আকৌ চেষ্টা কৰিবলৈ অনুগ্ৰহ কৰি পৃষ্ঠাটো পুনৰ লোড কৰক.",
+    "failed": "ত্ৰুটি: আপোনাৰ উত্তৰ পঠাব পৰা নগ'ল. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
+    "apps": "আপোনাৰ সংযুক্ত apps চাওক"
+  }
+}

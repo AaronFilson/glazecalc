@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Nausab ang imong password sa Glazecalc",
+    "text": "Bag-o lang giusab ang password alang sa Glazecalc nga account nga {account}, ug gi-sign out na ang matag device nga naka-sign in.\n\nKung ikaw kini, walay lain nga buhaton. Kung dili, i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "May nangayo og bag-ong email para sa imong Glazecalc nga account",
+    "text": "Bag-o lang gipangayo ang pag-usab sa email alang sa Glazecalc nga account nga {account}. Gipadala ang link ngadto sa bag-ong address, ug mahitabo lang ang pagbag-o kung ablihan kana nga link.\n\nKung ikaw kini, walay lain nga buhaton. Kung dili, mahimong may nakahibalo sa imong password: i-reset dayon kini sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Kumpirmahi ang imong bag-ong email para sa Glazecalc",
+    "text": "May nangayo (hinaot ikaw) nga gamiton ang {account} isip email para sa ilang Glazecalc nga account.\n\nAron himoon ang pagbag-o, ablihi kini nga link sulod sa {hours} ka oras:\n\n{link}\n\nKausa ra mogana ang link, ug ang matag device nga naka-sign in ma-sign out. Kung wala ka nangayo niini, ibaliwala kini nga email; walay mausab.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "dili gayud pangutan-on. Ang mga pagbag-o gikan sa mga app ug access token gihimo dayon",
+    "removals": "pangutan-on sa wala pa ang pagtangtang lamang: pagbalhin sa rekord ngadto sa Trash, o pagkuha sa materyales gikan sa materyales nga anaa na. Ang ubang mga pagbag-o gikan sa mga app ug access token gihimo dayon"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Mas panagsa na mangutana ang Glazecalc sa dili pa usbon sa mga app ang imong mga rekord",
+    "text": "Ang Kumpirmahi sa wala pa ang mga pagbag-o, sa Glazecalc nga account nga {account}, bag-o lang gitakda ngadto sa: {choice}.\n\nKung ikaw kini, walay lain nga buhaton. Makita ug mausab kini sa Mga konektadong app sa {page}\n\nKung dili, ibalik kini didto, pawala ang bisan unsang app o token nga wala mailhi, ug i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "May app nga nakonektar sa imong Glazecalc nga account",
+    "opening": "May app nga nakonektar sa Glazecalc nga account nga {account} kaniadtong {date} sa {time} (UTC).\n\n",
+    "named": "Ang app: “{name}”\n",
+    "checked": "Ang address niini, gisusi sa Glazecalc: {host}\n",
+    "selfDescribed": "Nagpalista kini sa kaugalingon, busa ang ngalan niini mao lamang ang giingon niini bahin sa kaugalingon.\n",
+    "answerAt": "Madawat niini ang tubag sa: {host}\n",
+    "loopback": "Madawat niini ang tubag sa computer diin kini gikonektar ({host}).\n",
+    "read": "\nMabasa niini ang mga resipe, notebook, materyales, materyales nga anaa na ug mga setting nga gitipigan sa account. Dili kini makausab bisan unsa.\n\n",
+    "write": "\nMabasa niini ang mga resipe, notebook, materyales, materyales nga anaa na ug mga setting nga gitipigan sa account, ug sulod sa {days} adlaw mahimo usab niini usbon sila: maghimo ug mag-usab sa mga rekord, ug ibalhin sila sa Trash. Ang matag pagbag-o nagtipig og bersyon sa rekord sama sa kaniadto, aron mapawala kini sa website.\n\n",
+    "closing": "Kung ikaw kini, walay lain nga buhaton. Makita kung unsa ang gihimo niini ug mapawala kini sa {page}\n\nKung dili, pawala kini didto ug i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Napapas ang imong Glazecalc nga account",
+    "text": "Napapas na ang Glazecalc nga account nga {account}, uban ang tanan nga gitipigan niini: mga resipe, materyales, mga log sa pagpaputok, mga nota ug mga setting. Dili na kini mabawi.\n\nAng mga kopya sa mga backup sa site mapapas samtang mo-expire ang mga backup, sulod sa {days} adlaw.\n\nMakahimo og bag-ong account bisan kanus-a.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "usa ka authenticator app",
+    "passkey": "ang passkey nga “{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "May gidugang nga lakang sa pag-sign in sa imong Glazecalc nga account",
+    "text": "Bag-o lang kini gidugang sa Glazecalc nga account nga {account} isip ikaduhang lakang sa pag-sign in: {method}.\n\nKung ikaw kini, walay lain nga buhaton. Tipigi sa luwas nga lugar ang imong mga recovery code. Kung dili, mahimong may nakahibalo sa imong password: i-reset dayon kini sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "I-off ang two-step sign-in sa imong Glazecalc nga account",
+    "text": "May nangayo nga i-off ang two-step sign-in sa Glazecalc nga account nga {account}, tungod kay nawala ang matag authenticator app, passkey ug recovery code alang niini.\n\nI-off ang two-step sign-in sa {date} gawas kung mosulat ka sa privacy@glazecalcapp.com sa wala pa kana. Human niadto, makasign in sa account gamit ang password niini lamang.\n\nKung ikaw kini, walay lain nga buhaton. Kung dili, sulat sa privacy@glazecalcapp.com karon, ug i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Na-off ang two-step sign-in sa imong Glazecalc nga account",
+    "text": "Bag-o lang gi-off ang two-step sign-in sa Glazecalc nga account nga {account}: gipapas ang matag authenticator app, passkey ug recovery code, ug gi-sign out ang matag device nga naka-sign in. Ang pag-sign in karon nagkinahanglan na lang sa password.\n\nMahimong i-on pag-usab ang two-step sign-in sa panid sa imong account. Kung wala ka nangayo niini, i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "May gipapas nga lakang sa pag-sign in sa imong Glazecalc nga account",
+    "text": "Bag-o lang kini gipapas gikan sa Glazecalc nga account nga {account} isip ikaduhang lakang sa pag-sign in: {method}. Kung kini ang katapusan, ang pag-sign in karon nagkinahanglan na lang sa password.\n\nKung ikaw kini, walay lain nga buhaton. Kung dili, i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "May gidugang nga bag-ong paagi sa pag-sign in sa imong Glazecalc nga account",
+    "text": "Mahimo ka na mag-sign in sa Glazecalc nga account nga {account} gamit ang {provider}.\n\nKung ikaw kini, walay lain nga buhaton. Kung dili, i-unlink kini sa panid sa imong account sa {page} ug i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "May gipapas nga paagi sa pag-sign in sa imong Glazecalc nga account",
+    "text": "Gi-unlink ang {provider} gikan sa Glazecalc nga account nga {account}, ug dili na kini magamit sa pag-sign in niini.\n\nKung ikaw kini, walay lain nga buhaton. Kung dili, mahimong may naka-sign in sa imong account: i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Mga bag-ong recovery code para sa imong Glazecalc nga account",
+    "text": "Bag-o lang gihimo ang mga bag-ong recovery code para sa Glazecalc nga account nga {account}. Dili na molihok ang daang mga code.\n\nKung ikaw kini, tipigi sa luwas nga lugar ang bag-ong mga code. Kung dili, i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "May gigamit nga recovery code sa imong Glazecalc nga account",
+    "text": "Bag-o lang gigamit ang usa sa mga recovery code para sa Glazecalc nga account nga {account}, busa dili na kini molihok pag-usab. Wala pa magamit nga nahabilin: {left}. Makahimo og bag-ong mga code sa panid sa imong account: {page}\n\nKung dili ikaw kini, mahimong naa sa laing tawo ang imong password ug mga code: i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "I-reset ang imong password sa Glazecalc",
+    "text": "May nangayo (hinaot ikaw) nga i-reset ang password alang sa Glazecalc nga account nga {account}.\n\nAron makapili og bag-ong password, ablihi kini nga link sulod sa {minutes} ka minuto:\n\n{link}\n\nKausa ra mogana ang link. Kung wala ka nangayo niini, ibaliwala kini nga email; magpabilin nga pareho ang imong password.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Nausab ang imong password sa Glazecalc",
+    "opening": "Bag-o lang gi-reset ang password alang sa Glazecalc nga account nga {account}, ug gi-sign out na ang matag device nga naka-sign in.\n\n",
+    "stopped": "Kung ugaling may laing tawo nga nakahibalo sa daang password, gipaundang usab sa pag-reset kini nga mga butang:\n\n",
+    "tokens": "- Ang mga access token ug konektadong app nga makaabot sa gitipigan nga trabaho ({count}). Kung gikinahanglan pa ang usa, paghimo og bag-ong token sa panid sa imong account sa {page}\n",
+    "providers": "- Pag-sign in gamit ang {providers}, nga mahimong i-link pag-usab sa panid sa imong account sa {page}\n",
+    "shareLinks": "- Ang mga share link nga gihimo aron ipaambit ang mga resipe. Makahimo og bag-o gikan sa matag resipe.\n",
+    "closing": "\nKung ikaw kini, walay lain nga buhaton. Kung dili, i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "May misulod sa imong Glazecalc password apan wala mahuman ang pag-sign in",
+    "text": "May misulod sa saktong password para sa Glazecalc nga account nga {account}, apan wala mahuman ang ikaduhang lakang sa pag-sign in. Gipugngan sila sa imong ikaduhang lakang.\n\nKung ikaw kini, walay lain nga buhaton. Kung dili, may nakahibalo sa imong password: usba dayon kini. Mahimo nimo kining i-reset sa {forgot}\n\nHuman sa 10 sayop nga code gikan sa authenticator app, balibaran ang mga code sulod sa usa ka oras; human sa 10 pa, sulod sa usa ka adlaw; ug dayon sulod sa usa ka semana matag higayon. Ang passkey o recovery code molihok gihapon samtang gibalibaran ang mga code. Ang pag-reset sa imong password pinaagi sa email mopagawas nianang tawhana: mohunong ang bisan unsang pag-sign in nga iyang gisugdan, mohunong sa paggana ang password nga iyang nahibal-an, ug molihok pag-usab ang mga code.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Hapit na mo-expire ang usa ka access token para sa imong Glazecalc nga account",
+    "text": "Ang access token nga ginganlan og “{name}” sa Glazecalc nga account nga {account} mohunong sa paggana sa {date}.\n\nKung gigamit pa kini, paghimo og bag-ong token sa wala pa kana sa {page} ug ihatag kini sa imong assistant o script puli sa daan. Kung wala na kini gigamit, walay buhaton.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Usa ka bag-ong access token para sa imong Glazecalc nga account",
+    "text": "Bag-o lang gihimo ang access token nga ginganlan og “{name}” para sa Glazecalc nga account nga {account}. Mabasa niini ang mga resipe, materyales, nota ug log sa pagpaputok nga gitipigan sa account hangtod {date}.\n\nKung ikaw kini, walay lain nga buhaton. Makita ug mapawala ang imong mga token sa {page}\n\nKung dili, pawala kini didto ug i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Usa ka bag-ong access token nga makausab sa imong mga rekord sa Glazecalc",
+    "text": "Bag-o lang gihimo ang access token nga ginganlan og “{name}” para sa Glazecalc nga account nga {account}. Mabasa ug mausab niini ang mga resipe, materyales, nota ug log sa pagpaputok nga gitipigan sa account, ug mabalhin sila sa Trash, hangtod {date}. Ang matag pagbag-o nga himoon niini nagtipig sa rekord sama sa kaniadto, aron mapawala kini sa website.\n\nKung ikaw kini, walay lain nga buhaton. Makita ug mapawala ang imong mga token sa {page}\n\nKung dili, pawala kini didto ug i-reset dayon ang imong password sa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Kumpirmahi ang imong email para sa Glazecalc",
+    "text": "May naghimo (hinaot ikaw) og Glazecalc nga account gamit ang address nga {account}.\n\nAron makumpirma nga imo kini nga address, ablihi kini nga link sulod sa {hours} ka oras:\n\n{link}\n\nKausa ra mogana ang link. Kung wala ka maghimo og account, ibaliwala kini nga email; walay lain nga ipadala kanimo gawas kung pangayoon kini.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

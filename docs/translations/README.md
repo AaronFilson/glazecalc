@@ -59,9 +59,10 @@ Messages are [ICU MessageFormat](https://formatjs.github.io/docs/core-concepts/i
 - **Numbers keep their digits** and are written the language's way: `1,5` for 1.5 in most languages here (Irish and Maltese write `1.5`, as English does: the check takes each language's decimal mark from CLDR), thousands
   with the language's separator or none (`1222 °C`). A number in the English is a number in the translation, never a
   word, and the same unit follows it. A unit symbol keeps its symbol: 100 g stays `100 g`, never `100 Gramm`. Inches
-  and feet are the exception: write the language's word for them (Zoll, pouces, pollici, cale, polegadas, pulgadas;
-  Fuß, pieds, piedi, stopy, pés, pies), the same in every file, with the metric figure in brackets as the English gives
-  it.
+  and feet are the exception: write the language's attested measurement word or established loanword (Zoll, pouces,
+  pollici, cale, polegadas, pulgadas; Fuß, pieds, piedi, stopy, pés, pies), the same in every file, with the metric
+  figure in brackets as the English gives it, or keep English `inch`/`inches` and `foot`/`feet` where no distinct
+  measurement word is attested in sources (as `vi.md`, `ig.md`, and `sn.md` do).
 - **Formal address**, as each style sheet says: Sie, vous, usted, Lei. Polish and Portuguese use the forms their style
   sheet gives. Buttons and menu items follow the language's software conventions (often the infinitive).
 - **Safety text says exactly what the English says**, no softer and no stronger: "may contain some fine quartz"

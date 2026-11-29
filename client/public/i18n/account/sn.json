@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Pinda",
+    "keepHeading": "Kuchengeta basa rako",
+    "signUpHeading": "Gadzira akaunti yako",
+    "signInLead": "Mauya zvakare kunotebhuku renyu reglaze.",
+    "keepLead": "Chengetai zvose zvamakagadzira se {name}: wedzerai email yenyu nepassword. Zvinoramba zvakasununguka.",
+    "signUpLead": "Mahara. Mareko, zvinhu nemanotsi ako zvinoramba zvakavanzika kuakaunti yako.",
+    "trialNote": "Une akaunti yakare? Kupinda kunoisa muakaunti zvawakagadzira se {name}. Mutsva kuno? <signup>Gadzira akaunti</signup> kuti uchengete izvi.",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "Zvinhu zvosachepera 8.",
+    "confirmation": "Simbisa password",
+    "keepSignedIn": "Ndirambei ndakapinda pachishandiso chino",
+    "passwordMissing": "Nyorai password yenyu.",
+    "createAccount": "Gadzira akaunti",
+    "signIn": "Pinda",
+    "haveAccount": "Une akaunti yakare? <signin>Pinda</signin>",
+    "privacy": "Email yako nezvaunochengeta zvinoshandiswa chete kushanda akaunti yako, uye zvinochengetwa neAmazon Web Services muUS. <privacy>Glazecalc inobata sei data yako</privacy>",
+    "terms": "Nekugadzira akaunti, unobvumirana ne<terms>Mitemo yekushandisa</terms>.",
+    "dataNotice": "Glazecalc ibasa remahara, risingaite zvebhizinesi, uye akaunti dzinochengetwa pamaserver muUnited States. Unogona kuverenga nhungamiro uye kuedza kalkuleta pasina akaunti, kana kumhanyisa kopi yako. Kugadzira akaunti pano ndosarudzo yako, uye ibasa harizvitori mhosva. <where>Akaunti yako inochengetwa kupi, uye sarudzo yako</where>",
+    "forgot": "Wakakanganwa password yako? Iseta zvakare",
+    "newHere": "Mutsva kuno? <signup>Gadzira akaunti yemahara</signup>",
+    "signUpFailed": "Kukanganisa: akaunti haina kugadzirwa.",
+    "signInFailed": "Kukanganisa: hazvina kukwanisa kupinda.",
+    "or": "kana",
+    "passkeySignIn": "Pinda nepasskey",
+    "passkeyHint": "Passkey inoshandisa chigunwe, chiso kana kiyi yeskrini panzvimbo yepassword. Wedzerai imwe paperedzo yeakaunti yenyu."
+  },
+  "secondStep": {
+    "heading": "Kupinda kwesitepu mbiri",
+    "signingInAs": "Password yako yakanyatsoita. Sitepu imwe chete kuti upinde se {email}.",
+    "leadCode": "Vhurai authenticator app yenyu muise kodhi yairatidza yeGlazecalc.",
+    "leadPasskey": "Shandisai passkey yenyu kupedzisa kupinda.",
+    "leadRecovery": "Nyorai imwe yerecovery codes makachengeta paakaiswa two-step sign-in. Kodhi yega yega inoshanda kamwe chete.",
+    "code": "Kodhi kubva ku authenticator app yako",
+    "codeHint": "Manhamba {digits}. Kodhi nyowani inoonekwa masekonzi 30 ega ega.",
+    "codeFormat": "Nyorai kodhi ine manhamba {digits} kubva ku authenticator app yenyu.",
+    "recoveryCode": "Recovery code",
+    "recoveryHint": "Inoita sekudai abcde-12345.",
+    "recoveryMissing": "Nyorai imwe yerecovery codes dzenyu.",
+    "finish": "Pedzisa kupinda",
+    "usePasskey": "Shandisa passkey",
+    "noPasskeysHere": "Bhurawuzi iyi haigoni kushandisa passkeys. Shandisai imwe nzira pasi apa, kana pindai pamudziyo unogona.",
+    "useRecovery": "Shandisa recovery code panzvimbo",
+    "useApp": "Shandisa authenticator app yako panzvimbo",
+    "startOver": "Tanga zvakare",
+    "reloadNote": "Sitepu iyi inomirira maminitsi {minutes}. Kana ukabuda kana kusvitsazve peji iyi, uchada kunyora password yako zvakare.",
+    "expired": "Kupinda kwatora nguva yakareba. Nyorai password yenyu zvakare."
+  },
+  "passkey": {
+    "cancelled": "Passkey haina kushandiswa: chikumbiro chakamiswa kana nguva yapera, kana mudziyo uyu hauna passkey yeGlazecalc. Ndapota edzai zvakare, kana shandisai imwe nzira.",
+    "registered": "Passkey iyi yakatoitwa muakaunti yako.",
+    "browserFailed": "Bhurawuzi iyi yakashaya kushandisa passkey. Ndapota edzai zvakare, kana shandisai imwe nzira."
+  },
+  "forgot": {
+    "heading": "Seta password yako zvakare",
+    "checkInbox": "Tarisai inbox yenyu nefolda yejunk. Kana pasina chasvika, tarisai kero uye mukumbirezve.",
+    "intro": "Nyorai email yeakaunti yenyu, uye tichakutumirai link yekusarudza password itsva.",
+    "email": "Email:",
+    "send": "Tumira link yekuseta zvakare",
+    "back": "Dzokera kupinda",
+    "failed": "Kukanganisa: email yekuseta zvakare haina kutumwa. Ndapota edzai zvakare."
+  },
+  "reset": {
+    "heading": "Sarudza password itsva",
+    "signIn": "Pinda",
+    "incomplete": "Peji iyi inoda link kubva ku email yekuseta password zvakare, uye iyi haina kukwana.",
+    "askAgain": "Kumbirai link itsva",
+    "password": "Password itsva:",
+    "confirmation": "Simbisa password itsva:",
+    "save": "Chengeta password itsva",
+    "hint": "Zvinhu zvosachepera 8. Midziyo yese yakapinda muakaunti iyi ichabuda.",
+    "failed": "Kukanganisa: password haina kushandurwa. Ndapota edzai zvakare.",
+    "secondStep": "Kana akaunti yako ichishandisa two-step sign-in, uchiri kuda authenticator app yako, passkey kana recovery code kuti upinde."
+  },
+  "account": {
+    "trialTitle": "Kuedza kwako",
+    "trialLead": "Uri kuedza Glazecalc se {name}.",
+    "keepHeading": "Kuchengeta basa rako",
+    "keepText": "Kuedza uku nezvose zviri mukati mayo zvinobviswa pa {date}. Gadzira akaunti yemahara kuti uzvichengete: mareko, zvinhu nemanotsi ako zvinoramba sezvazviri, uye {name} inoramba izita rinoonekwa.",
+    "createAccount": "Gadzira akaunti",
+    "title": "Akaunti yako",
+    "signedInAs": "Wapinda se {email}.",
+    "contents": "Papeji iyi",
+    "changeHeading": "Shandura password yako",
+    "current": "Password yazvino",
+    "currentMissing": "Nyorai password yenyu yazvino.",
+    "password": "Password itsva",
+    "passwordHint": "Zvinhu zvosachepera 8. Midziyo imwe yakapinda muakaunti iyi ichabuda.",
+    "confirmation": "Simbisa password itsva",
+    "change": "Shandura password",
+    "changeFailed": "Kukanganisa: password haina kushandurwa. Ndapota edzai zvakare.",
+    "deleteHeading": "Bvisa akaunti yako",
+    "deleteText": "Izvi zvinobvisa akaunti yako nezvose zvawakachengeta: mareko, zvinhu, additives, manotsi, mabhuku ekupisa nezano. Hazvigoni kudzoserwa.",
+    "deletePassword": "Password yako, kusimbisa",
+    "deletePasswordMissing": "Nyorai password yenyu kusimbisa.",
+    "delete": "Bvisa akaunti yangu",
+    "deleteFailed": "Kukanganisa: akaunti haina kubviswa. Ndapota edzai zvakare.",
+    "unverifiedHeading": "Simbisa email yako",
+    "unverifiedText": "Takatumira link ku {email} paakagadzirwa akaunti iyi. Ivhurai kuti musimbise kuti kero ndeyenyu. Kusvikira ipapo tinotumira mail kwayo chete kana mukakumbira, somuenzaniso kuseta password zvakare.",
+    "resend": "Tumirazve link",
+    "resendFailed": "Kukanganisa: link haina kutumwa. Ndapota edzai zvakare.",
+    "emailHeading": "Shandura email yako",
+    "emailText": "Tinotumira link kukero itsva, uye email yako inoshanduka paunoivhura. Tinoudzawo kero yako yazvino. Midziyo yese yakapinda muakaunti iyi ichabuda.",
+    "newEmail": "Email itsva",
+    "emailPassword": "Password yako, kusimbisa",
+    "emailSend": "Tumira link",
+    "emailFailed": "Kukanganisa: link haina kutumwa. Ndapota edzai zvakare.",
+    "signOutHeading": "Buda pose",
+    "signOutText": "Inokubudisa pamidziyo yose, kusanganisa iyi, uye inomisa access tokens dzako nemalink egovaniso. Shandisai kana mwasvinura midziyo kana muchifunga kuti mumwe munhu ane kupinda kwenyu.",
+    "signOutButton": "Buda pose",
+    "signOutFailed": "Kukanganisa: hazvina kukwanisa kubuda. Ndapota edzai zvakare.",
+    "confirmStep": "Two-step sign-in iri pamusoro, saka simbisa kuti ndiwe: password yako nesitepu yechipiri."
+  },
+  "mfa": {
+    "heading": "Kupinda kwesitepu mbiri",
+    "intro": "Kumbira sitepu yechipiri paunenge uchipinda, pamwe nepassword yako: kodhi kubva ku authenticator app, kana passkey. Ipapo munhu anodzidza password yako haangagoni kupinda.",
+    "loadFailed": "Hazvina kukwanisa kuisa two-step sign-in yako. Ndapota svitsazve peji.",
+    "on": "Two-step sign-in iri on.",
+    "onText": "Unopinda nepassword yako nesitepu yechipiri, kana nepasskey chete.",
+    "off": "Two-step sign-in haisi on.",
+    "badgeOn": "On",
+    "badgeOff": "Off",
+    "offText": "Kuti uiite, seta authenticator app kana wedzera passkey.",
+    "confirmEmailFirst": "Simbisa email yako kutanga, pamusoro apa. Tinoishandisa kukuudza shanduko dzekupinda kwako, uye kubatsira kana wasvinura sitepu yako yechipiri.",
+    "appHeading": "Authenticator app",
+    "appText": "App paphone yako kana mu password manager yako inoratidza kodhi nyowani masekonzi 30 ega ega, yekunyora paunopinda.",
+    "addApp": "Seta authenticator app",
+    "removeApp": "Bvisa authenticator app",
+    "added": "Yawedzerwa pa {date}.",
+    "lastUsed": "Yakashandiswa kupedzisira pa {date}.",
+    "notUsed": "Haisati yashandiswa.",
+    "passkeysHeading": "Passkeys",
+    "passkeysText": "Passkey inokupinda nechigunwe, chiso kana kiyi yeskrini, pamudziyo uyu kana pafoni yako. Inogona kuva sitepu yako yechipiri, kana kukupinda yega, pasina password yako.",
+    "noPasskeysHere": "Bhurawuzi iyi haigoni kugadzira kana kushandisa passkeys. Edzai bhurawuzi kana mudziyo mumwe.",
+    "addPasskey": "Wedzera passkey",
+    "removePasskey": "Bvisa passkey",
+    "rename": "Shandura zita",
+    "remove": "Bvisa",
+    "renameLabel": "Zita itsva re \"{name}\"",
+    "saveName": "Chengeta zita",
+    "name": "Zita repasskey",
+    "nameHint": "Kuti uzvisiyanise, semuenzaniso \"Laptop\" kana \"Phone\".",
+    "nameCheck": "Ipai passkey zita rine mavara 1 kusvika {most}.",
+    "passkeyLimit": "Une passkeys {most}, zvakanyanya zvinogona kuva muakaunti. Bvisa imwe kuti uwedzere imwe.",
+    "codesTitle": "Recovery codes",
+    "codesLeft": "{count, plural, one {# ye{total} recovery codes yakasara.} other {# dze{total} recovery codes dzakasara.}} Kana usingakwanise kushandisa app yako kana passkey, kodhi inokupinda panzvimbo. Kodhi yega yega inoshanda kamwe chete.",
+    "codesLow": "Gadzirai makodhi matsva masikati. Kana akapera uye mukarasikirwa neapp nepasskeys, hamugoni kupinda.",
+    "newCodes": "Gadzira recovery codes itsva",
+    "offHeading": "Kuidzima",
+    "offWhat": "Two-step sign-in inoramba on kana uine authenticator app kana passkey. Kubvisa yekupedzisira kunoidzima, uye ipapo:",
+    "offPassword": "Kupinda kunoda password chete, saka munhu wese anoidzidza anogona kupinda.",
+    "offCodes": "Recovery codes dzenyu dzinomira kushanda.",
+    "offSignOut": "Midziyo mimwe yose yakapinda muakaunti yako ichabuda. Iyi inoramba yakapinda.",
+    "offEmail": "Tinokutumira email yekuti yaidzimwa.",
+    "offRemoveApp": "Dzima two-step sign-in (inobvisa app)",
+    "offRemoveAppFirst": "Bvisa app, kuti utange kuidzima",
+    "offPasskeys": "{count, plural, one {Kuti uidzime, bvisa passkey yako pasi pePasskeys, pamusoro apa.} other {Kuti uidzime, bvisa passkeys dzako # pasi pePasskeys, pamusoro apa.}}",
+    "offPasskeysToo": "{count, plural, one {Unewo passkey: ibvise pasi pePasskeys, pamusoro apa, pamwe neapp.} other {Unewo passkeys #: dzibvise pasi pePasskeys, pamusoro apa, pamwe neapp.}}",
+    "addAppText": "Kuseta authenticator app, kutanga simbisa kuti ndiwe.",
+    "removeAppText": "Kubvisa authenticator app, simbisa kuti ndiwe.",
+    "addPasskeyText": "Ita passkey zita uye simbisa kuti ndiwe. Ipapo bhurawuzi yako inokumbira kuti uigadzire.",
+    "removePasskeyText": "Kubvisa passkey \"{name}\", simbisa kuti ndiwe.",
+    "newCodesText": "Makodhi matsva anotsiva akare, anomira kushanda. Simbisa kuti ndiwe.",
+    "lastFactor": "Iyi ndiyo sitepu yako yekupedzisira yechipiri, saka two-step sign-in inodzima uye recovery codes dzako dzinomira kushanda.",
+    "continue": "Enderera",
+    "cancel": "Kanzura",
+    "password": "Password yako",
+    "factorLegend": "Uye sitepu yako yechipiri",
+    "passkeyNext": "Bhurawuzi yako inokumbira passkey yako paunoenderera.",
+    "passkeyReadyText": "Tatenda. Zvino gadzira passkey \"{name}\": paunodzvanya batani, bhurawuzi yako inokumbira chigunwe, chiso kana kiyi yeskrini, kana foni yako. Kana zvisina kushanda, unogona kuedzazve kwemaminitsi {minutes} pasina kusimbisa zvakare.",
+    "passkeyCreate": "Zvino wedzera passkey",
+    "useApp": "Shandisa authenticator app yako panzvimbo",
+    "usePasskey": "Shandisa passkey panzvimbo",
+    "useRecovery": "Shandisa recovery code panzvimbo",
+    "failed": "Kukanganisa: shanduko haina kuitwa. Ndapota edzai zvakare.",
+    "setupHeading": "Seta authenticator app yako",
+    "setupOpen": "Vhurai authenticator app yenyu musarudze kuwedzera akaunti.",
+    "setupScan": "Scanai iyi QR code neapp, kana nyorai kiyi.",
+    "setupTap": "Dzvanyai batani kuwedzera Glazecalc kune authenticator app kana password manager pafoni iyi.",
+    "showQr": "Ratidza QR code, kuseta pamudziyo mumwe",
+    "setupScanOther": "Scanai ne authenticator app pamudziyo mumwe.",
+    "qrAlt": "QR code yekuwedzera Glazecalc kune authenticator app",
+    "key": "Kiyi",
+    "copyKey": "Kopa kiyi",
+    "openInApp": "Wedzera kune authenticator app pamudziyo uyu",
+    "clipboardNote": "Mavara akakopwa anogona kugara mu clipboard history yenyu uye kusvika kumidziyo yenyu mimwe. Ipinzirai pakananga mu password manager yenyu, wobva wabvisa clipboard history yenyu.",
+    "setupCode": "Nyorai kodhi ine manhamba {digits} iyo app inoratidza zvino yeGlazecalc",
+    "setupFinish": "Pedzisa kuseta",
+    "codesHeading": "Recovery codes dzako",
+    "codesText": "Dzichengetai nzvimbo yakachengeteka, sepassword manager yenyu, kana dzidhindai muzichengete nemapepa enyu. Kana musingakwanise kushandisa app yenyu kana passkey, kodhi inokupinda panzvimbo. Kodhi yega yega inoshanda kamwe chete. Dzinoratidzwa izvozvi chete.",
+    "print": "Dhinda makodhi",
+    "printNote": "Kodhi yega yega inoshanda kamwe chete. Chengetai peji iyi nzvimbo yakachengeteka.",
+    "download": "Dhawunirodha sefaira remavara",
+    "copy": "Kopa makodhi",
+    "copied": "Yakopwa.",
+    "copyFailed": "Hazvina kukwanisa kukopa. Sarudzai mavara muzvikopere.",
+    "saved": "Ndachengeta",
+    "fileTitle": "Recovery codes dzeGlazecalc dze {email}",
+    "fileNote": "Kodhi yega yega inoshanda kamwe chete. Chengetai faira iri nzvimbo yakachengeteka."
+  },
+  "export": {
+    "heading": "Dhawunirodha data yangu",
+    "text": "Chengetai kopi yezvose zvakachengetwa neakaunti yenyu mufaira rimwe: ruzivo renyu, zvigadziriso, zvinhu zvamuri nazvo, mareko, zvinhu, additives, manotsi, mabhuku ekupisa, zano uye trash. Haisanganisi password yenyu. Chengetai faira munzvimbo yakavanzika, nekuti rine zvose zvamakachengeta.",
+    "json": "Dhawunirodha zvose (JSON)",
+    "csvText": "Kana chengetai spreadsheet yemareko enyu chete kana zvinhu zvenyu chete, kuti muvhure muExcel, Numbers kana Sheets.",
+    "recipes": "Mareko (CSV)",
+    "materials": "Zvinhu (CSV)"
+  },
+  "import": {
+    "heading": "Isa data yangu",
+    "text": "Rekodhi kubva kufaira reGlazecalc (JSON faira rinobva kuDhawunirodha data yangu) rinogona kuunzwa muakaunti ino: kubva kumumwe akaunti, kana kopi yawakachengeta. Munoona zvarinenge riine musati zvawedzerwa.",
+    "never": "Rekodhi chete ndizvo zvinounzwa, uye kana mukasarudza, zvigadziriso, mitengo nezvinhu zvamuri nazvo. Kwete akaunti, email yayo, nzira dzekupinda, access tokens, malink egovaniso, nhoroondo kana trash.",
+    "choose": "Sarudzai faira reGlazecalc data (.json)",
+    "tooBig": "Faira iri rakakura kupfuura 20 MB, rakanyanya rimwe import rinogona kutora.",
+    "notJson": "Faira iri harina kuverengeka. Ndapota sarudzai faira reJSON kubva kuDhawunirodha data yangu.",
+    "previewFailed": "Hazvina kukwanisa kuverenga faira iri. Ndapota edzai zvakare.",
+    "previewHeading": "Faira iri rine chiyi",
+    "row": "{what}: {new} zvekuwedzera, {identical} zviripo kare (zvakasiyiwa), {similar} zvine zita rakafanana neimwe yako",
+    "kinds": {
+      "recipes": "{count, plural, one {# recipe} other {# mareko}}",
+      "materials": "{count, plural, one {# chinhu} other {# zvinhu}}",
+      "additives": "{count, plural, one {# additive} other {# additives}}",
+      "firing": "{count, plural, one {# bhuku rekupisa} other {# mabhuku ekupisa}}",
+      "notes": "{count, plural, one {# chinyorwa chenotebhuku} other {# zvinyorwa zvenotebhuku}}",
+      "advice": "{count, plural, one {# zano} other {# mazano}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# chinhu chemureciipe chinotaura chinhu chisiri mufaira. Chinochengeta kuongorora kwacho, asi hachichisisina kubatanidzwa nechinhu.} other {# zvinhu zvemureciipe zvinotaura zvinhu zvisiri mufaira. Zvinochengeta kuongorora kwazvo, asi hazvichisisina kubatanidzwa nechinhu.}}",
+      "firingLinkDropped": "{count, plural, one {# link yebhuku rekupisa risiri mufaira rinosiyiwa.} other {# link dzemabhuku ekupisa dzisiri mufaira dzinosiyiwa.}}",
+      "noteUnlinked": "{count, plural, one {# chinyorwa chenotebhuku chiri pamusoro perekodhi isiri mufaira. Chinochengetwa sechinyorwa chakajairika.} other {# zvinyorwa zvenotebhuku zviri pamusoro perekodhi dzisiri mufaira. Zvinochengetwa sezvinyorwa zvakajairika.}}",
+      "keyDropped": "{count, plural, one {# mutengo kana chinhu chiri mushelf chinotaura chinhu chisiri mufaira, chakasiyiwa.} other {# mitengo kana zvinhu zviri mushelf zvinotaura zvinhu zvisiri mufaira, zvakasiyiwa.}}"
+    },
+    "similarHeading": "Zita rimwe chete, zvinhu zvakasiyana",
+    "similarText": "Aya ane zita rakafanana nerekodhi yamakatoita, asi zvisiri zvinhu zvakafanana. Sarudzai zvichaitwa kune imwe nimwe.",
+    "replaceNote": "Replace inoisa vhezheni yefaira panzvimbo yenyu. Vhezheni yenyu inoramba munhoroondo yerekodhi, kuti muidzokere kwayo.",
+    "allBoth": "Chengeta ese ese",
+    "allSkip": "Regedza ese",
+    "allReplace": "Tsiva ese",
+    "choiceBoth": "Chengeta ese",
+    "choiceSkip": "Regedza",
+    "choiceReplace": "Tsiva dzangu",
+    "yours": "Yako: {title}",
+    "untitled": "Hapana musoro",
+    "chooseEach": "Ndapota sarudzai zvichaitwa kune rekodhi imwe neimwe ine zita rakafanana neimwe yenyu.",
+    "optionsHeading": "Tora zvimwe kubva mufaira",
+    "optPreferences": "{count, plural, one {# chigadziriso, panzvimbo yangu} other {# zvigadziriso, panzvimbo yangu}}",
+    "optPrices": "{count, plural, one {# mutengo wechinhu; mutengo wefaira unotanga kana ini ndakatoisawo mutengo wechinhu ichocho} other {# mitengo yezvinhu; mutengo wefaira unotanga kana ini ndakatoisawo mutengo wechinhu ichocho}}",
+    "optShelf": "{count, plural, one {# chinhu chandinacho, chinowedzerwa kuchangu} other {# zvinhu zvandinazvo, zvinowedzerwa kuzvangu}}",
+    "overLimit": "Izvi zvinowedzera marekodhi {count}, asi akaunti yenyu ine nzvimbo yemamwe {room} chete. Ndapota bvisai marekodhi, kana regedzai mamwe ezviri pano.",
+    "nothingNew": "Zvese zviri mufaira iri zviripo kare.",
+    "import": "Isa",
+    "cancel": "Sarudza imwe faira",
+    "importFailed": "Import haina kushanda. Hakuna chakaiswa. Ndapota edzai zvakare.",
+    "problemRow": "{kind, select, recipes {Recipe} materials {Chinhu} additives {Additive} firing {Bhuku rekupisa} notes {Chinyorwa chenotebhuku} advice {Zano} other {Rekodhi}} {number} {title}: {reason}",
+    "problemNotObject": "haisi rekodhi",
+    "problemMissing": "{field} hapana",
+    "problemInvalid": "{field} hairi chaizvo",
+    "doneHeading": "Import yapedzwa",
+    "doneRow": "{what}: {added} yawedzerwa, {replaced} yatsiviwa, {skipped} yasiyiwa",
+    "undoText": "Unogona kudzosa import iyi kusvika pa {date}. Kudzosa kunobvisa zvose zvaiwedzera, nezvashanduka pamarekodhi iwayo kubva ipapo, uye kudzosera zvakatsiviwa.",
+    "undo": "Dzosa import iyi",
+    "undone": "Import yadzoserwa.",
+    "undoFailed": "Hazvina kukwanisa kudzosa import. Ndapota edzai zvakare.",
+    "again": "Isa imwe faira"
+  },
+  "trash": {
+    "heading": "Trash",
+    "text": "Zvaunobvisa mubhuku renyu notebook zvinomirira muTrash mazuva 30. Dzoserai ipapo, kana muzvibvise zvachose.",
+    "open": "Vhura Trash"
+  },
+  "shared": {
+    "heading": "Mareko akagovaniswa",
+    "text": "Mareko amunogovana nelink, anogona kuverengwa nemunhu wese ane link pasina akaunti. Link inoratidzwa kamwe chete, paunoigadzira, saka haigoni kuratidzwa pano. Kuti mugovanzve recipe, gadzirai link nyowani pasi pe More yerecipe.",
+    "since": "Yakagovaniswa kubva pa {date}",
+    "notesShown": "Manotsi akaratidzwa",
+    "notesHidden": "Manotsi haana kuratidzwa",
+    "untitled": "Recipe isina musoro",
+    "stop": "Misa kugovana",
+    "stopName": "Misa kugovana {name}",
+    "stopped": "{name} haisisina kugovaniswa. Link yayo haisisi kushanda.",
+    "stopFailed": "Izvo hazvina kushanda. Ndapota edzai zvakare.",
+    "fetchFailed": "Mareko amunogovana hazvina kuwanikwa. Ndapota edzai zvakare.",
+    "none": "Hamugovani recipe ipi neipi."
+  },
+  "settings": {
+    "heading": "Zvigadziriso",
+    "intro": "Zvinochengetwa neakaunti yako, saka zvinoramba zvakasvika pamudziyo wese.",
+    "saveFailed": "Chigadziriso hachina kuchengetwa. Ndapota edzai zvakare.",
+    "language": {
+      "legend": "Mutauro",
+      "help": "Mutauro weapp, nhungamiro nemaemail ako. Kushandura kunovhura peji iyi mumutauro uwowo.",
+      "saved": "Yachengetwa: {language}."
+    },
+    "region": {
+      "legend": "Pawakashandira",
+      "none": {
+        "label": "Haina kusarudzwa",
+        "saved": "Yachengetwa: hapana nharaunda yasarudzwa; zvakasarudzwa zvinotevera bhurawuzi yako."
+      },
+      "saved": "Yachengetwa: {region}.",
+      "help": "Zvinhu zvinotengeswa ikoko, uye zvakasarudzwa zvenhamba, mazuva, tembiricha necone zviri pasi apa. Kusvikira wasarudza, zvinotevera mutauro webhurawuzi yako."
+    },
+    "format": {
+      "legend": "Nhamba nemazuva",
+      "auto": {
+        "label": "Sezvinoita mutauro wangu nenharaunda yangu",
+        "saved": "Yachengetwa: nhamba nemazuva sezvinonyorwa nemutauro wako nenharaunda yako."
+      },
+      "saved": "Yachengetwa: nhamba nemazuva sezvinonyorwa muna {language}.",
+      "help": "Nhamba nemazuva zvinonyorwa sei: 12,345.6 kana 12.345,6, nerongwa rezuva nemwedzi."
+    },
+    "calendar": {
+      "legend": "Karenda",
+      "help": "Mazuva ekarenda anoratidzwa. Mazuva unonyora anoramba mukarenda yeGregorian.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "Yachengetwa: mazuva anoratidzwa mukarenda yeGregorian."
+      },
+      "buddhist": {
+        "label": "Thai Buddhist era",
+        "saved": "Yachengetwa: mazuva anoratidzwa muThai Buddhist era."
+      },
+      "japanese": {
+        "label": "Japanese era",
+        "saved": "Yachengetwa: mazuva anoratidzwa muJapanese eras."
+      }
+    },
+    "digits": {
+      "legend": "Manhamba",
+      "help": "Manhamba anoratidzwa nawo. Mimwe mitauro ine yayo, akadai seArabic, Bengali neHindi, uye pauri zvinosarudza zvinowanzo shandiswa. Unogona kunyora manhamba nemanzwi ese.",
+      "auto": {
+        "label": "Sezvinowanzo ita pauri",
+        "saved": "Yachengetwa: manhamba sezvinowanzo ita pauri."
+      },
+      "western": {
+        "label": "Manhamba eWestern, 0–9",
+        "saved": "Yachengetwa: manhamba anoratidzwa ne 0–9."
+      },
+      "native": {
+        "label": "Manhamba emutauro wacho, kana ukaiva nawo",
+        "saved": "Yachengetwa: manhamba anoratidzwa nemanhamba emutauro wacho, kana uchiwaiva nawo."
+      }
+    },
+    "decimalMark": {
+      "legend": "Kunyora huwandu",
+      "either": {
+        "label": "Koma kana doti pazvikamu",
+        "example": "12,5 kana 12.5",
+        "saved": "Yachengetwa: huwandu hunogona kunyorwa nekoma kana nedoti."
+      },
+      "comma": {
+        "label": "Koma pazvikamu",
+        "saved": "Yachengetwa: huwandu hunonyorwa nekoma pazvikamu."
+      },
+      "point": {
+        "label": "Doti pazvikamu",
+        "saved": "Yachengetwa: huwandu hunonyorwa nedoti pazvikamu."
+      },
+      "help": "Nezve chero ipi, huwandu hwakadai se 1,250 rinoverengwa sezvinonyorwa nhamba dzenyu pamusoro apa."
+    },
+    "temperature": {
+      "legend": "Tembiricha",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Yachengetwa: tembiricha mu °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Yachengetwa: tembiricha mu °F."
+      },
+      "help": "Kusvikira wasarudza, zvinotevera nharaunda yako: °F muUnited States, °C kumwe kose."
+    },
+    "cones": {
+      "legend": "Kupisa",
+      "orton": {
+        "label": "Orton cones",
+        "example": "cone 04, cone 6",
+        "saved": "Yachengetwa: kupisa kune Orton cones."
+      },
+      "sk": {
+        "label": "SK cones, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Yachengetwa: kupisa kune SK cones."
+      },
+      "temperature": {
+        "label": "Tembiricha, sechirongwa cheprogiramu yekiln controller",
+        "saved": "Yachengetwa: kupisa netembiricha."
+      },
+      "help": "Kusvikira wasarudza, zvinotevera nharaunda yako: Orton cones muUS, UK, Ireland, Australia neNew Zealand, SK cones muJapan, tembiricha kumwe kuEurope."
+    },
+    "density": {
+      "legend": "Kukora kweglaze",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "Yachengetwa: kukora kweglaze sespecific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, kubva ku hydrometer",
+        "saved": "Yachengetwa: kukora kweglaze mu degrees Baumé."
+      },
+      "pint": {
+        "label": "Pint weight, maounzi emu imperial pint",
+        "saved": "Yachengetwa: kukora kweglaze sepint weight."
+      },
+      "help": "Nhungamiro dzinopa kukora kweglaze sei. Kusvikira wasarudza, zvinotevera nharaunda yako: degrees Baumé muItaly neJapan, specific gravity kumwe kose."
+    },
+    "currency": {
+      "legend": "Mari yemitengo",
+      "help": "Mitengo yaunoisa yezvinhu, nezvinoita batch, iri mumari iyi. Kushandura hakushandure mitengo yawakatoisa. Kusvikira wasarudza, zvinotevera nharaunda yako.",
+      "saved": "Yachengetwa: mitengo mu {currency}.",
+      "notConverted": "Mitengo yakachengetwa haina kushandurwa: iri nhamba dzawakaisa."
+    },
+    "theme": {
+      "legend": "Chiedza kana rima",
+      "system": {
+        "label": "Sezvakagadzirwa pamudziyo uyu",
+        "saved": "Yachengetwa: chiedza kana rima sezvakagadzirwa pamudziyo wega wega."
+      },
+      "light": {
+        "label": "Chiedza",
+        "saved": "Yachengetwa: chiedza nguva dzose."
+      },
+      "dark": {
+        "label": "Rima",
+        "saved": "Yachengetwa: rima nguva dzose."
+      },
+      "help": "Mareko akadhindwa ari dema pachena nguva dzose."
+    },
+    "palette": {
+      "legend": "Mavara",
+      "saved": "Yachengetwa: mabatani nelinks {palette}.",
+      "help": "Mabatani, links nemabhuku, akatumidzwa nemavara eglaze. Imwe nimwe inoverengeka mumuchiedza nemurima."
+    },
+    "weightUnit": {
+      "legend": "Mirema yebatch",
+      "grams": {
+        "label": "Grams",
+        "saved": "Yachengetwa: mirema yebatch iri mu grams."
+      },
+      "pounds": {
+        "label": "Pounds neounces",
+        "saved": "Yachengetwa: mirema yebatch iri mu pounds neounces."
+      },
+      "help": "Ye batch dzakadhindwa."
+    },
+    "gramPrecision": {
+      "legend": "Grams pamabatch akadhindwa",
+      "single": {
+        "label": "Kusvika pachikamu chimwe muzvikamu gumi chegram",
+        "saved": "Yachengetwa: grams dzinoratidzwa kusvika pachikamu chimwe muzvikamu gumi."
+      },
+      "full": {
+        "label": "Kurongeka kwakazara",
+        "saved": "Yachengetwa: grams dzinoratidzwa zvizere, kusvika pazvikamu 5."
+      },
+      "help": "Kusvika pachikamu chimwe muzvikamu gumi, huwandu hwakazasvika 10 g hunoramba huratidza zvikamu zvemazana (2.35 g), zvecolorants mumabatch madiki ekuedza."
+    },
+    "lead": {
+      "legend": "Lead",
+      "off": {
+        "label": "Off: hapana lead inowedzerwa mureciipe kana kuratidzwa",
+        "saved": "Yachengetwa: lead haimbowedzerwi murecipe kana kurayirwa."
+      },
+      "on": {
+        "label": "On: zvinhu zvine lead zvinogona kuwedzerwa uye kuratidzwa",
+        "saved": "Yachengetwa: zvinhu zvine lead zvinogona kuwedzerwa uye kuratidzwa."
+      },
+      "help": "Lead ine chepfu kana ichifemerwa kana kumezwa uye inowungana mumuviri, uye glaze ine lead inogona kuibudisa mukudya nezvinwiwa; hakuna calculation inogona kuudza kana chinhu chakapiswa chichiita izvozvo. Off, mareko ane lead akatovapo anoramba achivhurika sezvaiva.",
+      "warning": "Shandisai lead chete sefrit, musamboshandisa lead tsvuku (red lead), chena kana yero isina kugadziriswa (raw) kana litharge. Isanganisai yakanyorova, musaifafaira, pfekai mask yekuzvidzivirira guruva uye chenesai nemvura. Chengetai midziyo yeglaze ine lead kure nechikafu nezvinwiwa kunze kwekunge leach test yelabhoratari yechinhu chakapiswa yapfuura.",
+      "turnOn": "Vhura lead",
+      "keepOff": "Ramba yakavharwa"
+    },
+    "englishTerms": {
+      "legend": "Mazwi echirungu",
+      "off": {
+        "label": "Off",
+        "saved": "Yachengetwa: hapana mazwi echirungu."
+      },
+      "on": {
+        "label": "Ratidza chirungu mushure memazwi akakosha",
+        "saved": "Yachengetwa: chirungu chinoratidzwa mushure memazwi akakosha."
+      },
+      "help": "Kuverenga masosi echirungu, akadai seDigitalfire, parutivi rweapp iyi: mazwi akakosha anowana chirungu chawo mumabhureketi."
+    },
+    "notice": {
+      "legend": "Chiziviso chekushandurwa",
+      "shown": {
+        "label": "Chinoratidzwa",
+        "saved": "Yachengetwa: chiziviso chinoratidzwa."
+      },
+      "hidden": {
+        "label": "Chakavharwa",
+        "saved": "Yachengetwa: chiziviso chakavharwa. Mutsara wacho unoramba mumanhungamiro ezvakachengeteka.",
+        "savedPlain": "Yachengetwa: chiziviso chakavharwa. Mutsara wacho unoramba pamusoro pepeji yega yega."
+      },
+      "help": "Mashoko pamusoro pepeji yega yega anoti yashandurwa neAI, nenzira yekuita chikumbiro chekugadzirisa."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Simbisa email yako",
+    "intro": "Dzvanyai batani kusimbisa kero iyi.",
+    "confirm": "Simbisa",
+    "incomplete": "Peji iyi inoda link kubva kuemail yokusimbisa, uye iyi haina kukwana.",
+    "account": "Akaunti yako",
+    "signIn": "Pinda",
+    "failed": "Kukanganisa: kero haina kusimbiswa. Ndapota edzai zvakare."
+  },
+  "providers": {
+    "continueGoogle": "Enderera neGoogle",
+    "continueGithub": "Enderera neGitHub",
+    "continueMicrosoft": "Pinda neMicrosoft",
+    "failed": "Kupinda hakuna kushanda. Ndapota edzai zvakare.",
+    "heading": "Google, GitHub neMicrosoft",
+    "intro": "Batanidzai akaunti yeGoogle, GitHub kana Microsoft kuti mupinde nayo. Glazecalc inochengeta ID yeakaunti iyoyo chete, kwete zita rayo, pikicha kana chimwe chinhu, uye two-step sign-in inoramba ichibvunza sitepu yayo yechipiri.",
+    "passwordless": "Akaunti iyi haina password. Kushandura email yako, two-step sign-in kana nzira dzekupinda, kana kubvisa akaunti yako, unosimbisa kuti ndiwe nekupinda zvakare neGoogle, GitHub kana Microsoft, chero yaunenge wabatanidza. Unogonawo kuseta password.",
+    "setPassword": "Nditumirei link ye email kuseta password",
+    "setPasswordUnlinks": "Kuseta password nelink yemuemail kunobvisawo kubatanidzwa kweGoogle, GitHub neMicrosoft. Unogona kuzvibatanidza zvakare gare gare.",
+    "setPasswordFailed": "Link haina kutumwa. Ndapota edzai zvakare.",
+    "confirmFirst": "Simbisai email yenyu kutanga, nelink yatakakutumirai, kuti mubatanidze Google, GitHub kana Microsoft.",
+    "linkedOn": "Yabatanidzwa pa {date}",
+    "notLinked": "Haina kubatanidzwa",
+    "link": "Batanidza {provider}",
+    "unlink": "Bvisa {provider}",
+    "linkFailed": "Hazvina kukwanisa kubatanidza. Ndapota edzai zvakare.",
+    "reauthIntro": "Akaunti iyi haina password, saka simbisai kuti ndimi nekupinda zvakare. Ipapo itai shanduko mukati memaminitsi 5.",
+    "reauthButton": "Pinda zvakare ne {provider}",
+    "reauthHeld": "Wapinda zvakare ne {provider}. Unogona kuita shanduko imwe pasina password mumaminitsi 5 anotevera.",
+    "reauthFirst": "Ndapota pindai zvakare kutanga, neimwe yemabatani pamusoro apa.",
+    "reauthFailed": "Hazvina kukwanisa kutanga kupinda zvakare. Ndapota edzai zvakare."
+  },
+  "apps": {
+    "title": "Mapurogiramu akabatana",
+    "lead": "Mabatsiri, scripts nemapurogiramu anogona kusvika kumarekodhi enyu. Onai zvakaitwa neimwe nemuimwe, dzoserai zvakaendeswa kuTrash, uye mumise kana muchida.",
+    "listHeading": "Mapurogiramu akabatana nemaaccess token enyu",
+    "listLabel": "Mapurogiramu akabatana nemaaccess token",
+    "makeToken": "Gadzira access token",
+    "none": "Hapana chakabatanidzwa neakaunti yenyu.",
+    "loadFailed": "Mapurogiramu akabatana haana kuwanikwa. Ndapota tangazve peji kuedza zvakare.",
+    "kindToken": "Access token",
+    "kindOauth": "Connected app",
+    "clientHost": "Kero yeapp: {host}",
+    "redirectHost": "Inodzosera ku: {host}",
+    "last90": "Mumazuva 90 apfuura:",
+    "nothingDone": "Haina chakashandura mumazuva 90 apfuura.",
+    "count": {
+      "create": "{count, plural, one {# rekodhi yagadzirwa} other {# marekodhi akagadzirwa}}",
+      "change": "{count, plural, one {# rekodhi yashandurwa} other {# marekodhi akashandurwa}}",
+      "trash": "{count, plural, one {# rekodhi yaendeswa kuTrash} other {# marekodhi akaendeswa kuTrash}}",
+      "restore": "{count, plural, one {# rekodhi yadzoserwa} other {# marekodhi akadzoserwa}}",
+      "undo": "{count, plural, one {# shanduko yadzoswa} other {# shanduko dzakadzoswa}}"
+    },
+    "action": {
+      "create": "Yagadzirwa",
+      "change": "Yashandurwa",
+      "trash": "Yaendeswa kuTrash:",
+      "restore": "Yadzoserwa:",
+      "undo": "Yadzosa shanduko kune"
+    },
+    "show": "Ratidza zvakadzama",
+    "hide": "Vanza zvakadzama",
+    "showNamed": "Ratidza zvakadzama: {name}",
+    "hideNamed": "Vanza zvakadzama: {name}",
+    "loading": "Loading...",
+    "detailFailed": "Zvakadzama hazvina kuwanikwa. Ndapota edzai zvakare.",
+    "movedHeading": "Yaendeswa kuTrash",
+    "movedNone": "Hapana chakaendeswa chichiri muTrash.",
+    "putAllBack": "Dzosera ese",
+    "activityHeading": "Yaiita chiyi",
+    "activityNone": "Hapana mumazuva 90 apfuura.",
+    "older": "Ratidza zvakare kare",
+    "revokeQuestion": "Kudzima {name}? Inomira kushanda pakarepo.",
+    "revokeYes": "Ehe, dzima",
+    "revokeAll": "Dzima ese",
+    "revokeAllQuestion": "{count, plural, one {Dzima kubatana # kunoramba kushanda?} other {Dzima kubatana # ese kunoramba kushanda?}} Dzinomira kushanda pakarepo.",
+    "revokeFailed": "Kukanganisa: hazvina kukwanisa kudzima. Ndapota edzai zvakare.",
+    "restoreFailed": "Kukanganisa: marekodhi haana kudzoserwa. Ndapota edzai zvakare.",
+    "selfDescribed": "inozvitsanangura",
+    "selfDescribedNote": "Yakazvinyorera, saka zita rayo ndizvo chete zvinotaura nezvayo.",
+    "confirm": {
+      "heading": "Simbisa usati washandura",
+      "intro": "Sarudzai kana shanduko kubva kumubatsiri, app kana access token ichimirira kusvika muchiibvumidza pano, mapinda. Hapana chinobvunzwa chinoshandurwa kusvika muchibvumidza.",
+      "off": "Usambobvunza",
+      "offHint": "Shanduko dzinoitwa pakarepo. Imwe neimwe inochengeta rekodhi sezvaiva, kuti muidzose, uye zvakaitwa neapp yega yega zvinoratidzwa pazasi.",
+      "removals": "Bvunza usati wabvisa",
+      "removalsHintSite": "Kuendesa rekodhi kuTrash, kubvisa chinhu pazvinhu zvandinazvo, kana kubvisa bhuku rekupisa pamurecipe zvinomirira kubvumidzwa kwenyu pawebhusaiti ino.",
+      "all": "Bvunza usati washandura chimwe chose",
+      "allHint": "Rekodhi itsva yega yega, shanduko, kudzosa uye kubvisa zvinomirira kubvumidzwa kwenyu pawebhusaiti ino.",
+      "how": "Shanduko inomirira ine peji yayo, iyo mubatsiri kana script inokupai link yayo. Inomirira maminitsi 30, ipapo hapana chinoshandurwa. Access token yakagadzirwa ne\"Changes from this token need no confirmation\" haibvunzwi.",
+      "exempt": "Shanduko dzayo hadzidi kusimbiswa.",
+      "saveFailed": "Kukanganisa: sarudzo yenyu haina kuchengetwa. Ndapota edzai zvakare."
+    }
+  },
+  "connect": {
+    "title": "Batanidza app neakaunti yako",
+    "loading": "Loading...",
+    "loadFailed": "Chikumbiro ichi chekubatanidza app hachina kuwanikwa. Ndapota svitsazve peji, kana tangazve mu app.",
+    "answerFailed": "Kukanganisa: mhinduro yenyu haina kutumwa. Ndapota edzai zvakare.",
+    "toAccount": "Enda kuakaunti yako",
+    "asking": "App iyi inokumbira kubatana neakaunti yako yeGlazecalc:",
+    "noName": "App isina zita",
+    "selfDescribed": "inozvitsanangura",
+    "selfDescribedNote": "Yakazvinyorera, saka zita iri ndizvo chete zvinotaura nezvayo. Glazecalc haina kuiongorora.",
+    "account": "Wapinda se {email}",
+    "appAddress": "Kero yeapp",
+    "checked": "(yakaongororwa neGlazecalc)",
+    "answerTo": "Kwainoenda mhinduro yako",
+    "ownComputer": "Komputa yako",
+    "appOnDevice": "App pamudziyo wako inovhura links dze {scheme}",
+    "loopbackWarning": "App iyi inogamuchira mhinduro pakomputa yako. Ibvumidzei chete kana imi makatanga izvi pachenyu, pakomputa iyi, zvino zvino.",
+    "loopbackWriteWarning": "Inokumbirawo kushandura marekodhi enyu: chero chirongwa pakomputa iyi chinotora mhinduro chingazvishandura ipapo.",
+    "appSchemeWarning": "Mhinduro inoenda kune ipi neipi app pamudziyo wenyu inovhura links dze {scheme}. Kero yakasara haina kuongororwa, saka inogona kuoneka sewebhusaiti ipi neipi. Ibvumidzai chete kana makatanga izvi kubva kuapp yamunovimba nayo, zvino zvino.",
+    "elsewhereWarning": "Kero yeapp iyi ndeye {app}, asi mhinduro yenyu inoenda ku {answer}. Ibvumidzai chete kana makatarisira izvozvo.",
+    "canHeading": "Zvinogona kuitwa",
+    "canRead": "Verenga mareko enyu, notebook, zvinhu, shelf nezvigadziriso.",
+    "readOnly": "Haigoni kushandura chinhu chipi zvipi.",
+    "alsoWrite": "Uyezve ibvumidze kushandura marekodhi angu",
+    "writeWarning": "Ipapo inogona kugadzira nekushandura marekodhi enyu, uye kuaendesa kuTrash. Shanduko yega yega inochengeta vhezheni yerekodhi sezvaiva, kuti muidzose. Munogona kuidzima nguva ipi neipi paConnected apps.",
+    "privacy": "Zvinochengetwa neGlazecalc nezve mapurogiramu akabatana zviri mu<privacy>chiziviso chekuvanzika</privacy>. Unogona kuona nekudzima mapurogiramu ako pa<apps>Connected apps</apps>.",
+    "allow": "Bvumidza",
+    "deny": "Usabvumidze",
+    "sending": "Iri kutumira mhinduro yako kuapp..."
+  },
+  "tokens": {
+    "heading": "Access tokens",
+    "intro": "Access token inobvumidza mubatsiri wenyu weAI kana script kuverenga mareko, zvinhu, manotsi nemabhuku ekupisa muakaunti yenyu, uye, kana mukasarudza, kuashandura. Token yega yega inomira kushanda pazuva rawasarudza, kana pakangotanga kuidzima.",
+    "howTo": "Kubatanidza mubatsiri weAI sei",
+    "seeThem": "Token dzenyu nemapurogiramu akabatana, zvakaitwa nega nega, uye Revoke zviri paConnected apps.",
+    "seeThemLink": "Vhura Connected apps",
+    "hint": "inopera {hint}",
+    "readOnly": "Kuverenga chete",
+    "readWrite": "Kuverenga nekushandura",
+    "created": "yagadzirwa {date}",
+    "lastUsed": "yashandiswa kupedzisira {date}",
+    "neverUsed": "haisati yashandiswa",
+    "expires": "inopera {date}",
+    "expiredOn": "yapera {date}",
+    "revokedOn": "yadzimwa {date}",
+    "revoke": "Dzima",
+    "revokeNamed": "Dzima {name}",
+    "revokeAll": "Dzima access tokens dzese",
+    "revokeFailed": "Kukanganisa: token haina kudzimwa. Ndapota edzai zvakare.",
+    "loadFailed": "Access tokens dzenyu hadzina kuwanikwa. Ndapota svitsazve peji kuedza zvakare.",
+    "createHeading": "Gadzira token",
+    "name": "Zita",
+    "nameHint": "Chinhu chekuisiyanisa nacho, sekumubatsiri kana komputa iyo yavanarairo.",
+    "nameCheck": "Ipai token zita rine mavara 1 kusvika {most}.",
+    "expiry": "Inomira kushanda mushure me",
+    "days": "{count, plural, one {# zuva} other {# mazuva}}",
+    "expiryHint": "Tinokutumira email mazuva 7 token isati yamira kushanda.",
+    "expiryWriteHint": "{count, plural, one {Token inogona kushandura marekodhi ako inomira kushanda mushure mezuva # kana pasi pazvo.} other {Token inogona kushandura marekodhi ako inomira kushanda mushure memazuva asingapfuuri #.}}",
+    "confirmEmailFirst": "Musati mazogadzira token, simbisai email yenyu: vhurai link yakatumirwa ku {email}. Tinoudza kero iyoyo token painogadzirwa uye isati yamira kushanda.",
+    "resend": "Tumirazve link yokusimbisa",
+    "scopeNote": "Token inogona kuverenga marekodhi ako asi kwete kuashandura.",
+    "scope": "Zvinogona kuitwa",
+    "scopeWriteNote": "Token inogonawo kuchengeta marekodhi matsva, kuashandura uye kuaendesa kuTrash. Shanduko yega yega inochengeta rekodhi sezvaiva, kuti muidzose, uye zvakaitwa netoken zviri paConnected apps uye mu Dhawunirodha data yangu. Sarudzai izvi chete kumubatsiri kana script yamunovimba nayo kushandura marekodhi enyu.",
+    "confirmStep": "Kuti ugadzire token, simbisa kuti ndiwe.",
+    "create": "Gadzira token",
+    "failed": "Kukanganisa: token haina kugadzirwa. Ndapota edzai zvakare.",
+    "limit": "Une access tokens {most} dzinoshanda, zvakanyanya zvinogona kuva muakaunti. Dzima imwe kuti ugadzire imwe.",
+    "newHeading": "Kopai token yenyu itsva izvozvi",
+    "newText": "Iyi ndiyo nguva chete inoratidzwa. Ani zvake anoiva nayo anogona kuverenga marekodhi enyu kusvikira yamira kushanda, saka ichengeteke sepassword, muipe chete mubatsiri wenyu kana script yenyu.",
+    "newTextWrite": "Iyi ndiyo nguva chete inoratidzwa. Ani zvake anoiva nayo anogona kuverenga nekushandura marekodhi enyu kusvikira yamira kushanda, saka ichengeteke sepassword, muipe chete mubatsiri wenyu kana script yenyu.",
+    "newLabel": "Access token yako itsva",
+    "copy": "Kopa token",
+    "copied": "Yakopwa.",
+    "copyFailed": "Hazvina kukwanisa kukopa. Sarudzai token muikopere imi.",
+    "done": "Ndakaikopa",
+    "keptHeading": "Access tokens dzako dzichiri kushanda",
+    "keptText": "{count, plural, one {Kushandura password yako hakuna kumisa access token yako. Kana wakaishandura nekuda kwekuti mumwe munhu anogona kuiziva, dzima token zvakare.} other {Kushandura password yako hakuna kumisa access tokens # dzako. Kana wakadzishandura nekuda kwekuti mumwe munhu anogona kudziziva, dzimai dzazvo zvakare.}}",
+    "keep": "Dzichengete",
+    "signOutNote": "{count, plural, one {Inomisawo access token yako zvachose.} other {Inomisawo access tokens # dzako zvachose.}}",
+    "noConfirm": "Shanduko kubva kutoken iyi hadzidi kusimbiswa",
+    "noConfirmHint": "Yescript yaunomhanyisa wega. Kana wasarudza kusimbisa shanduko paConnected apps, token iyi haibvunzwi. Unogona kusarudza izvi izvozvi chete, paunenge uchigadzira token."
+  },
+  "confirm": {
+    "title": "Bvumidza shanduko",
+    "lead": "App yakabatana neakaunti yako inokumbira kuita shanduko iyi. Hapana chinoshandurwa kusvika wachibvumidza.",
+    "from": "Inokumbirwa ne {name}",
+    "fromToken": "access token",
+    "fromConnectedApp": "connected app",
+    "selfDescribed": "inozvitsanangura",
+    "selfDescribedNote": "Yakazvinyorera, saka zita rayo ndizvo chete zvinotaura nezvayo. Glazecalc haina kuiongorora.",
+    "asked": "Yakakumbirwa {date}. Inomirira kusvika {time}, ipapo hapana chinoshandurwa.",
+    "removal": "Izvi zvinobvisa chinhu: rekodhi inoenda kuTrash, uko iwe unogona kudzosera mumazuva 30, kana chinhu chinobviswa pazvinhu zvawanacho.",
+    "check": "Ibvumidze chete kana wakakumbira shanduko iyi. Kana usina kukumbira, irambe, uye dzima app paConnected apps.",
+    "approve": "Bvumidza shanduko",
+    "decline": "Ramba",
+    "titleBefore": "App iyi isati yashandura, yainzi “{title}”.",
+    "untitled": "(hapana musoro)",
+    "changedAgo": "{minutes, plural, =0 {App iyi yashandura masekondi mashoma apfuura.} one {App iyi yashandura miniti # yapfuura.} other {App iyi yashandura maminitsi # apfuura.}}",
+    "now": "Zvino:",
+    "after": "Mushure meshanduko:",
+    "showAll": "Ratidza zvese",
+    "showLess": "Ratidza zvishoma",
+    "othersHeading": "{count, plural, one {Imwe # shanduko inomirira kubva kuna {name}} other {Dzimwe # shanduko dzinomirira kubva kuna {name}}}",
+    "approveAllShown": "{count, plural, one {Bvumidza shanduko # kubva kuna {name}} other {Bvumidza shanduko # dzose kubva kuna {name}}}",
+    "declineAll": "{count, plural, one {Ramba shanduko # kubva kuna {name}} other {Ramba shanduko # dzose kubva kuna {name}}}",
+    "decided": "Shanduko iyi yanga yasarudzwa.",
+    "notFound": "Hapana shanduko inomirira pakero iyi. Ingadai yakabvumidzwa kana kurambwa, kana yakamirira maminitsi anopfuura 30, kana iri yeimwe akaunti.",
+    "signIn": "Pinda muGlazecalc neakaunti iyo shanduko yakanangirwa, wobva wavhura link iyi zvakare.",
+    "signInLink": "Pinda",
+    "loadFailed": "Shanduko haina kuwanikwa. Ndapota svitsazve peji kuedza zvakare.",
+    "failed": "Kukanganisa: mhinduro yako haina kutumwa. Ndapota edzai zvakare.",
+    "apps": "Ona mapurogiramu ako akabatana"
+  }
+}

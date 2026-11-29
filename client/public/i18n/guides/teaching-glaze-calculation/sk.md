@@ -291,7 +291,7 @@ Cieľ: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ a 4,0 SiO₂. Suroviny vezm
 3. **Kaolín, na zvyšok oxidu hlinitého.** 0,4 − 0,328 = 0,072 mol. Kaolín EPK obsahuje jeden mól Al₂O₃ v 272,6 g, takže 19,6 g, ktoré prinesú aj 0,149 SiO₂.
 4. **Kremeň, na zvyšok.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Dávka váži 379,0 g. V percentách: 福島長石 45,2, krieda 18,1, kaolín 5,2, kremeň 31,5. Pomer draslíka a sodíka určuje živec, takže recept dá 0,195 K₂O a 0,104 Na₂O: blízko cieľa, nie presne na ňom.
+Dávka váži 378,9 g. V percentách: 福島長石 45,2, krieda 18,1, kaolín 5,2, kremeň 31,5. Pomer draslíka a sodíka určuje živec, takže recept dá 0,195 K₂O a 0,104 Na₂O: blízko cieľa, nie presne na ňom.
 
 ### V aplikácii Glazecalc
 

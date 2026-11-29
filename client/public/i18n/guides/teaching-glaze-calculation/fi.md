@@ -291,7 +291,7 @@ Tavoite: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ ja 4,0 SiO₂. Ota raaka-
 3. **Kaoliini{{en: kaolin}}, loput alumiinioksidista.** 0,4 − 0,328 = 0,072 mol. EPK-kaoliinia 272,6 g sisältää yhden moolin Al₂O₃, joten tarvitaan 19,6 g, ja se tuo mukanaan myös SiO₂ 0,149.
 4. **Kvartsi{{en: silica}}, loput.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Erä on 379,0 g. Prosentteina: 福島長石 45,2, liitu 18,1, kaoliini 5,2, kvartsi 31,5. Maasälpä määrää kaliumin ja natriumin suhteen, joten resepti antaa K₂O 0,195 ja Na₂O 0,104: lähellä tavoitetta, mutta ei sama.
+Erä on 378,9 g. Prosentteina: 福島長石 45,2, liitu 18,1, kaoliini 5,2, kvartsi 31,5. Maasälpä määrää kaliumin ja natriumin suhteen, joten resepti antaa K₂O 0,195 ja Na₂O 0,104: lähellä tavoitetta, mutta ei sama.
 
 ### Glazecalcissa
 

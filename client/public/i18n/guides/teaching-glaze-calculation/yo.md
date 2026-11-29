@@ -291,7 +291,7 @@ Label: Ìwé iṣẹ́ 4
 3. **Kaolin, fún alumina tí ó kù.** 0.4 − 0.328 = 0.072 mol. EPK kaolin ní mole Al₂O₃ kan nínú 272.6 g, nítorí náà 19.6 g, tí ó tún ń mú 0.149 SiO₂ wá.
 4. **Silica, fún ìyókù.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-Batch náà jẹ́ 379.0 g. Ní ìdá ọgọ́rùn-ún: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar ni ó ń pinnu ìpín potash sí soda, nítorí náà ìlànà náà fún ni 0.195 K₂O àti 0.104 Na₂O: ó sún mọ́ àfojúsùn, kò dé e gẹ́lẹ́.
+Batch náà jẹ́ 378.9 g. Ní ìdá ọgọ́rùn-ún: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar ni ó ń pinnu ìpín potash sí soda, nítorí náà ìlànà náà fún ni 0.195 K₂O àti 0.104 Na₂O: ó sún mọ́ àfojúsùn, kò dé e gẹ́lẹ́.
 
 ### Nínú Glazecalc
 

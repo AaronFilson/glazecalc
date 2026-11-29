@@ -291,7 +291,7 @@ A célérték: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ és 4,0 SiO₂. Veg
 3. **Kaolin, a maradék timföldre.** 0,4 − 0,328 = 0,072 mol. Az EPK kaolin 272,6 g-ban tartalmaz egy mól Al₂O₃-t, tehát 19,6 g kell, amely 0,149 SiO₂-t is behoz.
 4. **Kvarcliszt, a maradékra.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Az adag 379,0 g. Százalékban: 福島長石 45,2, mészkőliszt 18,1, kaolin 5,2, kvarcliszt 31,5. A földpát szabja meg a kálium és a nátrium arányát, így a recept 0,195 K₂O-t és 0,104 Na₂O-t ad: közel a célhoz, de nem pontosan rajta.
+Az adag 378,9 g. Százalékban: 福島長石 45,2, mészkőliszt 18,1, kaolin 5,2, kvarcliszt 31,5. A földpát szabja meg a kálium és a nátrium arányát, így a recept 0,195 K₂O-t és 0,104 Na₂O-t ad: közel a célhoz, de nem pontosan rajta.
 
 ### A Glazecalc használata
 

@@ -291,7 +291,7 @@ Cel: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ i 4,0 SiO₂. Surowce bierze 
 3. **Kaolin, dla reszty tlenku glinu.** 0,4 − 0,328 = 0,072 mol. Kaolin EPK zawiera jeden mol Al₂O₃ w 272,6 g, więc potrzeba 19,6 g, które wnoszą też 0,149 SiO₂.
 4. **Krzemionka, dla reszty.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Porcja waży 379,0 g. W procentach: 福島長石 45,2, kreda 18,1, kaolin 5,2, krzemionka 31,5. Skaleń ustala stosunek potasu do sodu, więc receptura daje 0,195 K₂O i 0,104 Na₂O: blisko celu, ale nie dokładnie w cel.
+Porcja waży 378,9 g. W procentach: 福島長石 45,2, kreda 18,1, kaolin 5,2, krzemionka 31,5. Skaleń ustala stosunek potasu do sodu, więc receptura daje 0,195 K₂O i 0,104 Na₂O: blisko celu, ale nie dokładnie w cel.
 
 ### W aplikacji Glazecalc
 

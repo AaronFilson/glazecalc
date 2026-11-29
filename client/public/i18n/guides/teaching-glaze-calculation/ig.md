@@ -291,7 +291,7 @@ Ebumnuche: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ na 4.0 SiO₂. Were ihe
 3. **Kaolin, maka alumina fọdụrụ.** 0.4 − 0.328 = 0.072 mol. EPK kaolin nwere otu mole nke Al₂O₃ n'ime 272.6 g, ya mere 19.6 g, nke na-eweta kwa SiO₂ 0.149.
 4. **Silica, maka ihe fọdụrụ.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-Batch bụ 379.0 g. Dịka pasentị: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar na-edozi nha potash na soda, ya mere usoro ahụ na-enye K₂O 0.195 na Na₂O 0.104: dị nso n'ebumnuche, ọ bụghị n'ime ya kpọmkwem.
+Batch bụ 378.9 g. Dịka pasentị: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar na-edozi nha potash na soda, ya mere usoro ahụ na-enye K₂O 0.195 na Na₂O 0.104: dị nso n'ebumnuche, ọ bụghị n'ime ya kpọmkwem.
 
 ### Na Glazecalc
 

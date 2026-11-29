@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "আপোনাৰ studio notebook",
+    "signedInAs": "{email} হিচাপে প্ৰৱেশ কৰা হৈছে।",
+    "trying": "{name} হিচাপে Glazecalc চেষ্টা কৰা হৈছে। এটা recipe ৰে আৰম্ভ কৰক।",
+    "welcomeBack": "যিখিনিত এৰি থৈছিল, সেইখিনিৰ পৰা আগবাঢ়ক।",
+    "welcome": {
+      "heading": "Glazecalc লৈ স্বাগতম",
+      "text": "আপোনাৰ notebook সাজু হৈ আছে। এটা ভাল আৰম্ভণি: আপুনি ইতিমধ্যে মিশ্ৰণ কৰা এটা glaze, তাৰ materials আৰু পৰিমাণ টাইপ কৰক, আৰু তাৰ unity formula চাওক।",
+      "firstRecipe": "আপোনাৰ প্ৰথম recipe আৰম্ভ কৰক",
+      "confirmHeading": "আপোনাৰ email নিশ্চিত কৰক",
+      "confirm": "আপোনাৰ email নিশ্চিত কৰক: আমি {email} লৈ এটা link পঠিয়াইছোঁ। Two-step sign-in ৰ বাবে এইটো লাগে। আপোনাৰ <account>account পৃষ্ঠা</account> ৰ পৰা সেইটো আকৌ পঠাব পাৰে।",
+      "confirmText": "আমি {email} লৈ এটা link পঠিয়াইছোঁ। ঠিকনাটো আপোনাৰ বুলি নিশ্চিত কৰিবলৈ ইয়াক খোলক: Two-step sign-in ৰ বাবে এইটো লাগে। আপোনাৰ <account>account পৃষ্ঠা</account> ৰ পৰা সেইটো আকৌ পঠাব পাৰে।"
+    },
+    "sections": {
+      "recipe": {
+        "title": "Recipes",
+        "text": "materials আৰু পৰিমাণৰ পৰা এটা glaze গঢ়ক, ইয়াৰ unity formula চাওক, আৰু ইয়াক সংৰক্ষণ কৰক।"
+      },
+      "import": {
+        "title": "recipes পেষ্ট কৰক",
+        "text": "এটা website, spreadsheet বা টোকাৰ পৰা recipes পেষ্ট কৰক, কি পঢ়া হৈছে পৰীক্ষা কৰক, আৰু সেইবোৰ সংৰক্ষণ কৰক।"
+      },
+      "blends": {
+        "title": "test tiles ৰ বাবে blends",
+        "text": "আপোনাৰ দুটা, তিনিটা বা চাৰিটা recipe মিশ্ৰণ কৰি সংখ্যাযুক্ত test tiles বনাওক, প্ৰতিটোৰ বাবে কি জুখিব লাগে, সেইটো দেখুৱাই।"
+      },
+      "material": {
+        "title": "Materials",
+        "text": "নিজৰ কাঁচা materials যোগ কৰক, chemical formula বা supplier’s analysis ৰ পৰা।"
+      },
+      "additive": {
+        "title": "additives আৰু colorants",
+        "text": "base glaze ৰ ওপৰত আপুনি যোগ কৰা colorants আৰু opacifiers ৰাখক।"
+      },
+      "firing": {
+        "title": "firing logs",
+        "text": "প্ৰতিটো firing ৰ সময়, তাপমাত্ৰা আৰু cones লিখি ৰাখক।"
+      },
+      "notes": {
+        "title": "টোকা",
+        "text": "test ৰ ফলাফল আৰু মনত ৰখাৰ যোগ্য আন যিকোনো কথা ৰাখক।"
+      },
+      "advice": {
+        "title": "glaze পৰামৰ্শ",
+        "text": "মিশ্ৰণ, glazing আৰু firing ৰ টিপছ, আৰু আপোনাৰ নিজৰ পৰামৰ্শ।"
+      },
+      "guides": {
+        "title": "গাইড",
+        "text": "glaze কি হয় ৰ পৰা firing পৰ্যন্ত, আৰু এই পথত সকলোকে সুৰক্ষিত ৰখাৰ কথা।"
+      },
+      "trash": {
+        "title": "Trash",
+        "text": "গত 30 দিনত আঁতৰোৱা বস্তুবোৰ আকৌ ঠাইত ৰাখক।"
+      },
+      "account": {
+        "title": "account আৰু settings",
+        "text": "Settings, আপোনাৰ password, two-step sign-in, আৰু ইয়াত ৰখা সকলো কিছুৰ download।"
+      }
+    },
+    "newHere": "unity formulas ত নতুন? <advice>পৰামৰ্শৰ পৃষ্ঠা</advice> ত মৌলিক কথাবোৰ ব্যাখ্যা কৰা হৈছে, আৰু <about>বিষয়ক পৃষ্ঠা</about> ত Glazecalc কেনেকৈ কাম কৰে সেইটো কোৱা হৈছে।"
+  },
+  "firing": {
+    "title": "firing logs",
+    "lead": "প্ৰতিটো firing লিখি ৰাখক: সময়, তাপমাত্ৰা, cones আৰু kiln ৰ টোকা।",
+    "newHeading": "এটা নতুন firing",
+    "titleLabel": "শিৰোনাম",
+    "kiln": "kiln",
+    "date": "তাৰিখ",
+    "notes": "টোকা",
+    "fieldSelect": "লিখি ৰখাৰ fields",
+    "addField": "field টো যোগ কৰক",
+    "included": "এই record ৰ fields",
+    "moveLeft": "field টো বাওঁফালে নিয়াওক",
+    "moveRight": "field টো সোঁফালে নিয়াওক",
+    "removeField": "field টো আঁতৰাওক",
+    "addRow": "firing table ত এটা row যোগ কৰক",
+    "addRowWhy": "প্ৰথমে এটা field যোগ কৰক।",
+    "recordHeading": "firing লিখি ৰাখক",
+    "rowActions": "row ৰ কাম",
+    "cell": "{field} row {row}",
+    "removeRow": "row আঁতৰাওক",
+    "save": "সংৰক্ষণ কৰক",
+    "storedHeading": "মোৰ সংৰক্ষিত firings",
+    "noneSaved": "এতিয়ালৈ একো নাই। সংৰক্ষিত firings ইয়াত দেখা যায়।",
+    "storedIn": "{date} তাৰিখে {kiln} ত firing কৰা হৈছে।",
+    "storedOn": "{date} তাৰিখে firing কৰা হৈছে।",
+    "storedNotes": "টোকা: {notes}",
+    "titleMissing": "firing টোৰ এটা শিৰোনাম দিয়ক।",
+    "fieldsMissing": "অতিকমে এটা field লিখি ৰাখিবলৈ যোগ কৰক, যেনে {example}।",
+    "chooseField": "যোগ কৰিবলৈ এটা field বাছক, তাৰ পিছত field টো যোগ কৰক।",
+    "fetchFailed": "firing records ৰ তথ্য আনোতে ত্ৰুটি হৈছে।",
+    "saved": "সফল: firing record টো চাৰ্ভাৰত যোগ কৰা হৈছে।",
+    "saveFailed": "ত্ৰুটি: চাৰ্ভাৰলৈ অনুৰোধ বিফল হৈছে।",
+    "recipesHeading": "ইয়াত firing কৰা recipes",
+    "noRecipes": "এতিয়ালৈ কোনো recipe সংযুক্ত কৰা হোৱা নাই।",
+    "recipesFailed": "আপোনাৰ recipes আনিব নোৱাৰা হৈছে, গতিকে এতিয়া একোৱেই সংযুক্ত কৰিব নোৱাৰি।",
+    "pickRecipe": "ইয়াত firing কৰা এটা recipe",
+    "linkRecipe": "recipe টো সংযুক্ত কৰক",
+    "unlink": "সংযোগ আঁতৰাওক",
+    "unlinkRecipe": "{title} ৰ সংযোগ আঁতৰাওক",
+    "linkFailed": "সংযোগ সংৰক্ষণ কৰিব পৰা নহ’ল।"
+  },
+  "notes": {
+    "title": "টোকা",
+    "lead": "আপোনাৰ glazes ৰ বিষয়ে মনত ৰখাৰ যোগ্য আন যিকোনো কথা।",
+    "newHeading": "এটা নতুন টোকা",
+    "titleLabel": "শিৰোনাম",
+    "content": "টোকা",
+    "save": "সংৰক্ষণ কৰক",
+    "mineHeading": "মোৰ সংৰক্ষিত টোকা",
+    "noneSaved": "এতিয়ালৈ একো নাই। সংৰক্ষিত টোকা ইয়াত দেখা যায়।",
+    "titleMissing": "টোকাটোৰ এটা শিৰোনাম দিয়ক।",
+    "contentMissing": "টোকাটো লিখক।",
+    "untitled": "শিৰোনামহীন টোকা",
+    "fetchFailed": "টোকাৰ তথ্য আনোতে ত্ৰুটি হৈছে।",
+    "saved": "সফল: টোকাটো চাৰ্ভাৰত যোগ কৰা হৈছে।",
+    "saveFailed": "ত্ৰুটি: চাৰ্ভাৰলৈ অনুৰোধ বিফল হৈছে।"
+  },
+  "trash": {
+    "title": "Trash",
+    "lead": "আপুনি আঁতৰোৱা (recipes, materials, additives, টোকা, firing logs আৰু পৰামৰ্শ) সেইবোৰ ইয়াত 30 দিন ৰৈ থাকে। সেইবোৰ ঘূৰাই ৰাখক, বা স্থায়ীভাৱে মচক।",
+    "listHeading": "Trash ত",
+    "none": "Trash খালী।",
+    "untitled": "শিৰোনামহীন",
+    "kinds": {
+      "recipes": "recipe",
+      "materials": "material",
+      "additives": "additive",
+      "notes": "টোকা",
+      "firing": "firing log",
+      "advice": "পৰামৰ্শ",
+      "other": "record"
+    },
+    "removedOn": "{date} তাৰিখে আঁতৰোৱা হৈছে",
+    "goesOn": "{date} তাৰিখে স্থায়ীভাৱে মচা হ’ব",
+    "byApp": "সংযুক্ত app এটাই আঁতৰাইছে",
+    "putBack": "ঘূৰাই ৰাখক",
+    "putBackName": "{name} ঘূৰাই ৰাখক",
+    "restored": "\"{name}\" আগৰ ঠাইতে ঘূৰাই ৰখা হৈছে।",
+    "restoredAlready": "\"{name}\" ইতিমধ্যে ঘূৰাই ৰখা হৈছে।",
+    "restoreFailed": "\"{name}\" ঘূৰাই ৰখিব নোৱাৰা হৈছে। আকৌ চেষ্টা কৰক।",
+    "deleted": "\"{name}\" স্থায়ীভাৱে মচা হৈছে।",
+    "empty": "Trash খালী কৰক",
+    "emptyQuestion": "{count, plural, one {Trash ত থকা # টা record স্থায়ীভাৱে মচিবনে?} other {Trash ত থকা সকলো # টা record স্থায়ীভাৱে মচিবনে?}} এইটো ঘূৰাই আনিব নোৱাৰি।",
+    "emptyYes": "হয়, খালী কৰক",
+    "emptying": "খালী কৰি আছে...",
+    "emptied": "Trash খালী।",
+    "emptyFailed": "Trash খালী কৰিব নোৱাৰা হৈছে। আকৌ চেষ্টা কৰক।",
+    "fetchFailed": "Trash লোড কৰিব নোৱাৰা হৈছে। আকৌ চেষ্টা কৰক।"
+  }
+}

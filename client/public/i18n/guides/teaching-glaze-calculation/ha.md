@@ -291,7 +291,7 @@ Manufar: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ da 4.0 SiO₂. Ku ɗauki 
 3. **Kaolin, don sauran alumina.** 0.4 − 0.328 = 0.072 mol. EPK kaolin yana ɗauke da mole ɗaya na Al₂O₃ a cikin 272.6 g, don haka 19.6 g, wanda kuma yake kawo 0.149 SiO₂.
 4. **Silica, don sauran.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-Batch ɗin shi ne 379.0 g. A kashi: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar shi ne yake kayyade rabon potash zuwa soda, don haka girke-girken yana ba da 0.195 K₂O da 0.104 Na₂O: kusa da manufar, ba daidai da ita ba.
+Batch ɗin shi ne 378.9 g. A kashi: 福島長石 45.2, whiting 18.1, kaolin 5.2, silica 31.5. Feldspar shi ne yake kayyade rabon potash zuwa soda, don haka girke-girken yana ba da 0.195 K₂O da 0.104 Na₂O: kusa da manufar, ba daidai da ita ba.
 
 ### A Glazecalc
 

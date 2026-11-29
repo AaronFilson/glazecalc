@@ -291,7 +291,7 @@ Il-mira: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ u 4.0 SiO₂. Ħu l-mater
 3. **Il-kawlina{{en: kaolin}}, għall-bqija tal-alumina.** 0.4 − 0.328 = 0.072 mol. Il-kawlina EPK fiha mol wieħed ta’ Al₂O₃ f’272.6 g, għalhekk 19.6 g, li jġib ukoll 0.149 SiO₂.
 4. **Is-silika{{en: silica}}, għall-bqija.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-It-taħlita hija 379.0 g. Bħala perċentwal: 福島長石 45.2, karbonat tal-kalċju 18.1, kawlina 5.2, silika 31.5. Il-feldspar jiffissa l-proporzjon tal-potassju mas-sodju, għalhekk ir-riċetta tagħti 0.195 K₂O u 0.104 Na₂O: qrib il-mira, mhux eżatt fuqha.
+It-taħlita hija 378.9 g. Bħala perċentwal: 福島長石 45.2, karbonat tal-kalċju 18.1, kawlina 5.2, silika 31.5. Il-feldspar jiffissa l-proporzjon tal-potassju mas-sodju, għalhekk ir-riċetta tagħti 0.195 K₂O u 0.104 Na₂O: qrib il-mira, mhux eżatt fuqha.
 
 ### F’Glazecalc
 

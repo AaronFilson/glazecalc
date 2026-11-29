@@ -291,7 +291,7 @@ An sprioc: 0.2 K₂O, 0.1 Na₂O, 0.7 CaO, 0.4 Al₂O₃ agus 4.0 SiO₂. Glac n
 3. **Caoilín{{en: kaolin}}, don chuid eile den alúmana.** 0.4 − 0.328 = 0.072 mol. Tá mól amháin Al₂O₃ i 272.6 g de chaoilín EPK, mar sin 19.6 g, a thugann 0.149 SiO₂ leis freisin.
 4. **Silice{{en: silica}}, don chuid eile.** 4.0 − 1.865 − 0.149 = 1.986 mol × 60.083 = 119.3 g.
 
-Is é 379.0 g an bhaisc. Mar chéatadán: 福島長石 45.2, bánlí 18.1, caoilín 5.2, silice 31.5. Socraíonn an iathchloch an cóimheas idir potais agus sóid, mar sin tugann an t-oideas 0.195 K₂O agus 0.104 Na₂O: gar don sprioc, ach ní díreach uirthi.
+Is é 378.9 g an bhaisc. Mar chéatadán: 福島長石 45.2, bánlí 18.1, caoilín 5.2, silice 31.5. Socraíonn an iathchloch an cóimheas idir potais agus sóid, mar sin tugann an t-oideas 0.195 K₂O agus 0.104 Na₂O: gar don sprioc, ach ní díreach uirthi.
 
 ### San aip Glazecalc
 

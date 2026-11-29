@@ -291,7 +291,7 @@ Das Ziel: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ und 4,0 SiO₂. Nehmen S
 3. **Kaolin, für die übrige Tonerde.** 0,4 − 0,328 = 0,072 mol. EPK Kaolin enthält ein Mol Al₂O₃ in 272,6 g, also 19,6 g, die außerdem 0,149 SiO₂ einbringen.
 4. **Quarzmehl, für den Rest.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Der Ansatz wiegt 379,0 g. In Prozent: 福島長石 45,2, Kreide 18,1, Kaolin 5,2, Quarzmehl 31,5. Der Feldspat legt das Verhältnis von Kali zu Natrium fest, das Rezept ergibt also 0,195 K₂O und 0,104 Na₂O: nah am Ziel, aber nicht darauf.
+Der Ansatz wiegt 378,9 g. In Prozent: 福島長石 45,2, Kreide 18,1, Kaolin 5,2, Quarzmehl 31,5. Der Feldspat legt das Verhältnis von Kali zu Natrium fest, das Rezept ergibt also 0,195 K₂O und 0,104 Na₂O: nah am Ziel, aber nicht darauf.
 
 ### In Glazecalc
 

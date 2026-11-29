@@ -291,7 +291,7 @@ El objetivo: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ y 4,0 SiO₂. Tome lo
 3. **El caolín, para el resto de la alúmina.** 0,4 − 0,328 = 0,072 mol. El caolín EPK contiene un mol de Al₂O₃ en 272,6 g, así que son 19,6 g, que aportan además 0,149 de SiO₂.
 4. **La sílice, para el resto.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-La tanda pesa 379,0 g. En porcentaje: 福島長石 45,2, carbonato cálcico 18,1, caolín 5,2, sílice 31,5. El feldespato fija la proporción entre potasio y sodio, así que la receta da 0,195 de K₂O y 0,104 de Na₂O: cerca del objetivo, pero no exactamente.
+La tanda pesa 378,9 g. En porcentaje: 福島長石 45,2, carbonato cálcico 18,1, caolín 5,2, sílice 31,5. El feldespato fija la proporción entre potasio y sodio, así que la receta da 0,195 de K₂O y 0,104 de Na₂O: cerca del objetivo, pero no exactamente.
 
 ### En Glazecalc
 

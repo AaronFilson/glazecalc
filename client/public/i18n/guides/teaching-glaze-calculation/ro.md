@@ -291,7 +291,7 @@ Label: Fișa de lucru 4
 3. **Caolinul, pentru restul aluminei.** 0,4 − 0,328 = 0,072 mol. Caolinul EPK conține un mol de Al₂O₃ în 272,6 g, deci 19,6 g, care aduc și 0,149 SiO₂.
 4. **Silicea, pentru rest.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 
-Cantitatea de preparat este 379,0 g. În procente: 福島長石 45,2, carbonat de calciu 18,1, caolin 5,2, silice 31,5. Feldspatul fixează raportul dintre potasiu și sodiu, deci rețeta dă 0,195 K₂O și 0,104 Na₂O: aproape de țintă, dar nu exact.
+Cantitatea de preparat este 378,9 g. În procente: 福島長石 45,2, carbonat de calciu 18,1, caolin 5,2, silice 31,5. Feldspatul fixează raportul dintre potasiu și sodiu, deci rețeta dă 0,195 K₂O și 0,104 Na₂O: aproape de țintă, dar nu exact.
 
 ### În Glazecalc
 
