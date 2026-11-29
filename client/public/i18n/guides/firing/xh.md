@@ -146,10 +146,10 @@ I-**cone pack** ngii-witness cones ezintathu ezibekwe ndawonye, zahlukene nge-co
 Table: Ipakethi yee-cone ezintathu
 Label: Ipakethi yee-cone ezintathu
 
-| Cone   | Yeyiphi inani                     | Cone 04 bisque | Cone 6 glaze | Xa ibhukuqa                                |
-| ------ | --------------------------------- | -------------- | ------------ | ------------------------------------------ |
+| Cone   | Yeyiphi inani                   | Cone 04 bisque | Cone 6 glaze | Xa ibhukuqa                                |
+| ------ | ------------------------------- | -------------- | ------------ | ------------------------------------------ |
 | Guide  | one cone cooler than the target | 05             | 5            | I-ware isondele ku-mature                  |
-| Firing | Injongo                           | 04             | 6            | Ukutshiswa kufikile kwindawo efanelekileyo |
+| Firing | Injongo                         | 04             | 6            | Ukutshiswa kufikile kwindawo efanelekileyo |
 | Guard  | one cone hotter                 | 03             | 7            | Ukutshiswa sekudlulile                     |
 
 ### Self-supporting cones okanye i-plaque
@@ -275,11 +275,11 @@ Label: Ukufunda i-cone pack
 Table: Okufanele utshintshe ngexesha elilandelayo
 Label: Ukulungisa ukutshiswa okulandelayo
 
-| Ii-cone zithi                                           | Kiln sitter                                                                                                                             | Controller                                                                                                                                      |
-| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Under-fired                               | One cone hotter kwi-sitter, okanye icala elikhulu phantsi kwe-rod                                                                       | Sebenzisa i-cone offset ukutshisa ngokushushu kancinci, okanye yongeza i-hold emfutshane (malunga ne-20 imizuzu ixabisa i-{{18 °F; 10 °C}} yepeak) |
-| Over-fired                                | One cone cooler, okanye icala elincinci phantsi kwe-rod; ukuba i-sitter cone yehle kakhulu ngaphaya kwe-90°, yehlisa izetingi zeswitshi | Sebenzisa i-cone offset ukutshisa ngokupholileyo kancinci, okanye futshanisa okanye susa i-hold                                                       |
-| Ezi-phezulu nezisezantsi zahluka ngaphezu kwe-cone enye | Tshintsha indlela yeeswitshi (bona "Iikiln zesandla ngokweenkcukacha")                                                                  | Layisha indawo epholileyo ngokukhanyayo; landela umyalelo wakho                                                                                 |
+| Ii-cone zithi                                           | Kiln sitter                                                                                                                             | Controller                                                                                                                                         |
+| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Under-fired                                             | One cone hotter kwi-sitter, okanye icala elikhulu phantsi kwe-rod                                                                       | Sebenzisa i-cone offset ukutshisa ngokushushu kancinci, okanye yongeza i-hold emfutshane (malunga ne-20 imizuzu ixabisa i-{{18 °F; 10 °C}} yepeak) |
+| Over-fired                                              | One cone cooler, okanye icala elincinci phantsi kwe-rod; ukuba i-sitter cone yehle kakhulu ngaphaya kwe-90°, yehlisa izetingi zeswitshi | Sebenzisa i-cone offset ukutshisa ngokupholileyo kancinci, okanye futshanisa okanye susa i-hold                                                    |
+| Ezi-phezulu nezisezantsi zahluka ngaphezu kwe-cone enye | Tshintsha indlela yeeswitshi (bona "Iikiln zesandla ngokweenkcukacha")                                                                  | Layisha indawo epholileyo ngokukhanyayo; landela umyalelo wakho                                                                                    |
 
 I-**cone offset** sisetingi se-controller esihambisa ubushushu bayo be-cone phezulu okanye phantsi ukuze bulingane nento ezibonisa ii-witness cones zakho. Gcina yonke ipack etshisiweyo kwaye ubhale ukuba nganye ibhukuqe njani (bona "Emva kokutshiswa", ngezantsi).
 
@@ -539,14 +539,14 @@ Inkqubo ecetyiswa yi-L&L yeekiln ezinamaswitshi amathathu, i-sitter kwaye engena
 Table: Inkqubo yokutshisa ngesandla ye-L&L
 Label: Inkqubo ye-L&L
 
-| Inqanaba                                        | Okufanele wenze                                                                                                                                                                                                                                                            |
-| ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Inqanaba                                        | Okufanele wenze                                                                                                                                                                                                                                                          |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Ukulungiselela                                  | I-sitter cone one cone hotter kunee-shelf cones (icebiso le-L&L; bona I-kiln sitter). Xhasa isiciko "malunga ne-4 okanye ne-5 intshi" (10–13 cm) kwaye susa zonke iiplagi zepeephole. Misela i-timer phezulu kakhulu ngokuqala, kwaye ubhale ixesha elithatha ukutshisa. |
-| Low                                             | Zonke iiswitshi kwi-Low (1): iiyure ze-3 ukuba udongo luomileyo, iiyure ze-8 ukuya kwe-20 okanye ngaphezulu ukuba lubonakala lumanzi                                                                                                                                       |
-| Medium                                          | Vala isiciko. Iiswitshi ezimbini ezingaphezulu zibe ngu-5, iswitshi yasezantsi ibe ngu-6.                                                                                                                                                                                  |
-| First red heat                                  | Kuthi nje xa ubona nayiphi na ukukhanya, faka iiplagi kwiimingxunya ezimbini zasezantsi. Shiya eyasezulu ivulekile kutshiso lonke.                                                                                                                                         |
-| Red heat ininzi, malunga ne-{{1400 °F; 760 °C}} | Ii-switch ezimbini zasezantsi zibe ngu-High, iswitshi yasezulu ibe ngu-9                                                                                                                                                                                                   |
-| Isiphelo                                        | Jonga ii-cone uze uhlengahlengise iiswitshi zasezulu nezasezantsi. Xa ii-cone ziwela phantsi, cima zonke iiswitshi kwaye ucime i-breaker. Vumela i-kiln ipholile ngokupheleleyo ngaphambi kokuyivula.                                                                      |
+| Low                                             | Zonke iiswitshi kwi-Low (1): iiyure ze-3 ukuba udongo luomileyo, iiyure ze-8 ukuya kwe-20 okanye ngaphezulu ukuba lubonakala lumanzi                                                                                                                                     |
+| Medium                                          | Vala isiciko. Iiswitshi ezimbini ezingaphezulu zibe ngu-5, iswitshi yasezantsi ibe ngu-6.                                                                                                                                                                                |
+| First red heat                                  | Kuthi nje xa ubona nayiphi na ukukhanya, faka iiplagi kwiimingxunya ezimbini zasezantsi. Shiya eyasezulu ivulekile kutshiso lonke.                                                                                                                                       |
+| Red heat ininzi, malunga ne-{{1400 °F; 760 °C}} | Ii-switch ezimbini zasezantsi zibe ngu-High, iswitshi yasezulu ibe ngu-9                                                                                                                                                                                                 |
+| Isiphelo                                        | Jonga ii-cone uze uhlengahlengise iiswitshi zasezulu nezasezantsi. Xa ii-cone ziwela phantsi, cima zonke iiswitshi kwaye ucime i-breaker. Vumela i-kiln ipholile ngokupheleleyo ngaphambi kokuyivula.                                                                    |
 
 ### Ishedyuli ye-Bracker's
 

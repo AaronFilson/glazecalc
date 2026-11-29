@@ -221,10 +221,10 @@ Human sa matag pagpaputok, basaha ang sitter cone tupad sa mga shelf cone.
 Table: Pagbasa sa sitter human sa pagpaputok
 Label: Mga problema sa kiln sitter
 
-| Makita nimo                                                     | Lagmit nga hinungdan                                                                                             | Unsa ang buhaton                                                                    |
-| --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Nag-trip ang sitter, kulang ang pagyuko sa firing cone sa shelf | Mas init ang sitter kay sa shelf (nahimutang duol sa dingding)                                                   | Usa ka numero nga mas init sa sitter, o ang baga nga bahin ilalom sa rod            |
-| Ang sitter cone nayuko labaw sa 90°                               | Ang kiln mitaas og paspas sa katapusan                                                                        | Ubsa ang switch settings, aron mas hinay ang pagtaas (Dawson)                       |
+| Makita nimo                                                     | Lagmit nga hinungdan                                                                                         | Unsa ang buhaton                                                                    |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| Nag-trip ang sitter, kulang ang pagyuko sa firing cone sa shelf | Mas init ang sitter kay sa shelf (nahimutang duol sa dingding)                                               | Usa ka numero nga mas init sa sitter, o ang baga nga bahin ilalom sa rod            |
+| Ang sitter cone nayuko labaw sa 90°                             | Ang kiln mitaas og paspas sa katapusan                                                                       | Ubsa ang switch settings, aron mas hinay ang pagtaas (Dawson)                       |
 | Wala moyuko ang sitter cone, o natunaw ug nahimong bola         | Ang sitter mismo: dili husto ang pagkaangay, baluktot o tayaon nga rod, o may nakasulod o nakasandig sa tube | Susiha ug i-adjust ang sitter pinaagi sa manual niini sa wala pa mopaputok pag-usab |
 | Mopatay una o ulahi kada higayon                                | Wala na husto ang pagkaangay, o nahilis na nga rod                                                           | Susiha gamit ang firing gauge; ibalhin ang trigger plate                            |
 
@@ -266,7 +266,7 @@ Label: Pagbasa sa cone pack
 | Cone 5 nayuko; cone 6 sa tunga ra, sa 2 o 3 o'clock, o tuwid                                  | Underfired: mihunong ang pagpaputok ug sayo kaayo                              |
 | Bisan ang cone 5 halos wala mogalaw                                                           | Kulang gayud (underfired), usa ka cone o labaw pa                              |
 | Cone 5 ug 6 patag; cone 7 nayuko                                                              | Overfired: “nalapasan nimo ang labing maayong relasyon sa oras ug temperatura” |
-| Tulo ka cone nangatumba ug patag o natunaw sa plaque                                             | Grabeng overfired; susiha ang sitter ug timer sa wala pa mopaputok pag-usab    |
+| Tulo ka cone nangatumba ug patag o natunaw sa plaque                                          | Grabeng overfired; susiha ang sitter ug timer sa wala pa mopaputok pag-usab    |
 | Mga cone nga mapusyaw nga berde, o abohon nga bisque                                          | Dili maayo ang bentilasyon, o paspas kaayo ang pagpaputok                      |
 | Mas daghang nayuko ang pack sa ibabaw kay sa ubos                                             | Dili parehas ang kiln; komon ang kalainan ug usa ka cone                       |
 
@@ -275,11 +275,11 @@ Label: Pagbasa sa cone pack
 Table: Unsa ang usbon sa sunod higayon
 Label: Pag-adjust sa sunod nga pagpaputok
 
-| Ang gipakita sa mga cone                     | Kiln sitter                                                                                                                                | Controller                                                                                                                                     |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Underfired                                   | Usa ka numero nga mas init sa sitter, o ang baga nga bahin ilalom sa rod                                                                   | Gamita ang cone offset aron mas init gamay ang pagpaputok, o dugangi ug mubo nga hold (mga 20 minuto ang katumbas sa {{18 °F; 10 °C}} sa peak) |
+| Ang gipakita sa mga cone                     | Kiln sitter                                                                                                                                 | Controller                                                                                                                                     |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Underfired                                   | Usa ka numero nga mas init sa sitter, o ang baga nga bahin ilalom sa rod                                                                    | Gamita ang cone offset aron mas init gamay ang pagpaputok, o dugangi ug mubo nga hold (mga 20 minuto ang katumbas sa {{18 °F; 10 °C}} sa peak) |
 | Overfired                                    | Usa ka numero nga mas bugnaw, o ang nipis nga bahin ilalom sa rod; kung nayuko ang sitter cone labaw kaayo sa 90°, ubsa ang switch settings | Gamita ang cone offset aron mas bugnaw gamay ang pagpaputok, o pamubua o tangtangi ang hold                                                    |
-| Ang ibabaw ug ubos lahi labaw sa usa ka cone | Usba ang switch pattern (tan-awa ang Manual nga kiln sa detalye)                                                                           | Kargaha ang mas bugnaw nga dapit nga mas gaan; sunda ang manual                                                                                |
+| Ang ibabaw ug ubos lahi labaw sa usa ka cone | Usba ang switch pattern (tan-awa ang Manual nga kiln sa detalye)                                                                            | Kargaha ang mas bugnaw nga dapit nga mas gaan; sunda ang manual                                                                                |
 
 Ang **cone offset** usa ka setting sa controller nga nag-usab sa temperatura niini para sa usa ka cone, paitaas o paubos, aron mopareho sa gipakita sa imong witness cones. Ipabilin ang matag napaputok nga pack ug isulat kung pila ang nayuko sa matag usa (tan-awa ang Pagkahuman sa pagpaputok, ubos).
 
@@ -542,7 +542,7 @@ Label: L and L procedure
 | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Pag-andam                                 | Sitter cone usa ka numero nga mas init kay sa mga shelf cone (sugyot sa L&L; tan-awa ang Ang kiln sitter). Sanggi ang tabon “mga 4 o 5 ka pulgada” (10–13 cm) ug kuhaa ang tanang peephole plug. Itakda ang timer nga taas kaayo sa unang higayon, ug itala kung pila ang gikuha sa pagpaputok. |
 | Low                                       | Tanang switch sa Low (1): 3 ka oras kung uga ang luwad, 8 hangtod 20 ka oras o labaw pa kung daw basa                                                                                                                                                                                           |
-| Medium                                    | Isira ang tabon. Ang duha nga ibabaw nga switch ngadto sa 5, ang ubos nga switch ngadto sa 6.                                                                                                                                                                                                 |
+| Medium                                    | Isira ang tabon. Ang duha nga ibabaw nga switch ngadto sa 5, ang ubos nga switch ngadto sa 6.                                                                                                                                                                                                   |
 | Unang red heat                            | Sa higayon nga makakita ka bisan unsang silaw, tapuni ang duha ka ubos nga peephole. Ibilin nga bukas ang ibabaw sa tibuok nga pagpaputok.                                                                                                                                                      |
 | Daghang red heat, mga {{1400 °F; 760 °C}} | Ang duha nga ubos nga switch ngadto sa High, ang ibabaw nga switch ngadto sa 9                                                                                                                                                                                                                  |
 | Katapusan                                 | Bantayi ang mga cone ug pinong i-adjust ang ibabaw ug ubos nga switch. Kung moyuko na ang mga cone, ipatay ang tanang switch ug ipatay ang breaker. Tugoti nga mabugnaw pag-ayo ang kiln sa wala pa kini abrihon.                                                                               |
@@ -570,12 +570,12 @@ Dili gisulti sa Bracker's kung unsang shelf cone ang katugbang sa ilang bisque s
 Table: Kanus-a isira: lahi ang mga tinubdan
 Label: When to close up
 
-| Tinubdan  | Tambag                                                                                                                                                                         |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Orton     | Isira ang tabon ug tapuni ang mga peephole sa dull red, mga {{1100 °F; 593 °C}}; ibilin nga mas dugay nga bukas ang ibabaw nga peephole kung makita ang mga depekto sa carbon  |
-| L&L       | Isira ang tabon human sa Low nga yugto; tapuni ang ubos nga peephole sa unang red; kung walay vent, ibilin nga bukas ang ibabaw sa tibuok nga pagpaputok                     |
-| Bracker's | Isira ang tabon ug tapuni ang mga peephole kung moadto sa Medium ang mga switch                                                                                              |
-| Dawson    | Ibilin nga bukas ang ibabaw nga peephole sa tibuok nga pagpaputok (sa dagkong kiln, ang ubos usab)                                                                             |
+| Tinubdan  | Tambag                                                                                                                                                                        |
+| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Orton     | Isira ang tabon ug tapuni ang mga peephole sa dull red, mga {{1100 °F; 593 °C}}; ibilin nga mas dugay nga bukas ang ibabaw nga peephole kung makita ang mga depekto sa carbon |
+| L&L       | Isira ang tabon human sa Low nga yugto; tapuni ang ubos nga peephole sa unang red; kung walay vent, ibilin nga bukas ang ibabaw sa tibuok nga pagpaputok                      |
+| Bracker's | Isira ang tabon ug tapuni ang mga peephole kung moadto sa Medium ang mga switch                                                                                               |
+| Dawson    | Ibilin nga bukas ang ibabaw nga peephole sa tibuok nga pagpaputok (sa dagkong kiln, ang ubos usab)                                                                            |
 
 > [!NOTE]
 > Ang sinugdanang punto dinhi: isira ang tabon sa higayon nga ang salamin nga gibutang sa gawang dili na mo-fog, ug sa dull red tapuni ang tanang peephole gawas sa ibabaw, nga magpabilin nga bukas sa tibuok nga pagpaputok.
@@ -591,8 +591,8 @@ Kung ang imong kiln walay gikasama nga instruksyon, ang table sa ubos sinugdanan
 Table: Among sinugdanang punto para sa manual nga kiln (usa ka estimate, dili gipatik nga iskedyul)
 Label: Starting point for a manual kiln
 
-| Yugto                               | Bisque                                                                                                                                                      | Glaze                                                     |
-| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| Yugto                               | Bisque                                                                                                                                                   | Glaze                                                     |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
 | Preheat                             | Ubos nga switch sa Low sa gabii kung basin basa ang piyesa, o tanang switch sa Low 2–3 ka oras kung bone dry; gisangga ang tabon, tangtangi ang mga plug | Wala                                                      |
 | Low                                 | 2–3 ka oras                                                                                                                                              | Mga 2 ka oras; gisangga ang tabon, tangtangi ang mga plug |
 | Medium (mga 5–6 sa infinite switch) | 2–3 ka oras; isira ang tabon kung dili na mo-fog ang salamin                                                                                             | 2–3 ka oras, sarado ang tabon                             |

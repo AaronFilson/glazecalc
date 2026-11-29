@@ -60,12 +60,12 @@ Sentence case everywhere (first word and proper names capitalised; no English Ti
 
 CLDR (`Intl.PluralRules('uk')`) gives Ukrainian four cardinal categories: `one`, `few`, `many`, `other`.
 
-| Category | Numbers                                       | Masculine (рецепт) | Feminine (сировина / глазур) | Neuter (рішення / випробування) |
-| -------- | --------------------------------------------- | ------------------ | ---------------------------- | ------------------------------- |
-| `one`    | 1, 21, 31, 101 … (not 11)                     | 1 рецепт           | 1 сировина                   | 1 випробування                  |
-| `few`    | 2–4, 22–24, 102–104 … (not 12–14)             | 2 рецепти          | 2 сировини                   | 2 випробування                  |
-| `many`   | 0, 5–20, 25–30, 11–14, 111 …                  | 5 рецептів         | 5 сировин / матеріалів       | 5 випробувань                   |
-| `other`  | fractions (1,5; 0,5)                          | 1,5 рецепта        | 1,5 грама                    | 1,5 випробування                |
+| Category | Numbers                           | Masculine (рецепт) | Feminine (сировина / глазур) | Neuter (рішення / випробування) |
+| -------- | --------------------------------- | ------------------ | ---------------------------- | ------------------------------- |
+| `one`    | 1, 21, 31, 101 … (not 11)         | 1 рецепт           | 1 сировина                   | 1 випробування                  |
+| `few`    | 2–4, 22–24, 102–104 … (not 12–14) | 2 рецепти          | 2 сировини                   | 2 випробування                  |
+| `many`   | 0, 5–20, 25–30, 11–14, 111 …      | 5 рецептів         | 5 сировин / матеріалів       | 5 випробувань                   |
+| `other`  | fractions (1,5; 0,5)              | 1,5 рецепта        | 1,5 грама                    | 1,5 випробування                |
 
 Write all four forms (`one`, `few`, `many`, `other`) in every plural ICU message, keeping `=0 {…}` where English has it. After `one` use nominative singular; after `few` nominative plural (genitive singular in some constructions); after `many` genitive plural; after `other` (decimals) genitive singular.
 
@@ -103,7 +103,7 @@ Ukraine implements EU Directive 84/500/EEC via **Наказ МОЗ Україн�
 - **Frit vs flux**: **фрита** (pre-melted factory glass, Ceramist/uk.wikipedia) vs **флюс** or **плавень** (flux oxide). Never mix them.
 - **Kiln vs oven**: **піч** / **керамічна піч** / **муфельна піч** (kiln) vs **духовка** (kitchen oven).
 - **Bisque vs raw**: **утильний випал** / **бісквітний випал** (uk.wikipedia, Studio guides: bisque) vs **сирий** / **невипалений** (raw). Note **бісквіт** in everyday Ukrainian also means sponge cake, so write «утиль (бісквіт)» or «бісквітний випал» in full.
-- **Earthenware, faience, stoneware, porcelain, china clay**: **фаянс** / **теракота** / **низькотемпературна кераміка** (earthenware — note *фаянс* is tin-glazed/porous white ware), **кам’яна маса** (stoneware, **Native check**), **порцеляна** / **фарфор** (porcelain). "China clay" is **каолін** (порцелянова глина), never «Китай».
+- **Earthenware, faience, stoneware, porcelain, china clay**: **фаянс** / **теракота** / **низькотемпературна кераміка** (earthenware — note _фаянс_ is tin-glazed/porous white ware), **кам’яна маса** (stoneware, **Native check**), **порцеляна** / **фарфор** (porcelain). "China clay" is **каолін** (порцелянова глина), never «Китай».
 - **Whiting vs lime**: **крейда** (calcium carbonate, CaCO₃) vs **вапно** (lime, CaO / Ca(OH)₂).
 - **Material vs oxide vs silicon/silicone**: **кремнезем** / **діоксид кремнію** (silica, SiO₂; raw material: **кварц**), **кремній** (element silicon, Si), **силікон** (silicone rubber).
 - **Respirator vs ventilator**: **респіратор** (filtering mask) vs **апарат ШВЛ** (hospital ventilator) / **вентилятор** (fan).
@@ -114,318 +114,318 @@ Ukraine implements EU Directive 84/500/EEC via **Наказ МОЗ Україн�
 
 ### 2.1 Glaze and its chemistry
 
-| English                                      | Ukrainian                                              | Notes                                                                                                      |
-| -------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
-| glaze                                        | глазур                                                 | **show English**. Ceramist, ClayLab; uk.wikipedia also gives полива. Verb: глазурувати / поливати.         |
-| glass former                                 | склоутворювач                                          | **show English**. No source; standard silicate chemistry term. Native check.                               |
-| flux                                         | флюс (плавень)                                         | **show English**. Ceramist / studio usage («флюс»). Native check.                                          |
-| stabilizer                                   | стабілізатор                                           | **show English**. General silicate chemistry. Native check.                                                |
-| oxide                                        | оксид                                                  | uk.wikipedia («оксиди металів»).                                                                           |
-| R₂O and RO                                   | R₂O та RO                                              | Symbols never translated.                                                                                  |
-| alkali, alkaline                             | луг; лужний                                            | Standard Ukrainian chemistry (not pH sense here: R₂O oxides).                                              |
-| unity molecular formula (UMF)                | формула Зегера (UMF)                                   | **show English**. Studio guides («формула Зегера»). Native check.                                          |
-| unity                                        | унітарність                                            | No source; scaling fluxes to 1. Native check.                                                              |
-| limit formula (target formula)               | гранична формула (цільова формула)                     | **show English**. No source; not a legal limit. Native check.                                              |
-| silica to alumina ratio                      | співвідношення кремнезему до глинозему                 | **show English**. No source. Native check.                                                                 |
-| flux balance                                 | баланс флюсів                                          | No source. Native check.                                                                                   |
-| oxide analysis (analysis, chemical analysis) | оксидний аналіз (хімічний аналіз)                      | No source. Native check.                                                                                   |
-| formula (raw formula, fired)                 | формула (сира формула, випалена формула)               | No source. Native check.                                                                                   |
-| loss on ignition (LOI)                       | втрати при прожарюванні (ВПП / LOI)                    | **show English**. Standard Ukrainian analytical chemistry («втрати при прожарюванні»). Native check.        |
-| mole                                         | моль                                                   | Standard SI unit.                                                                                          |
-| molecular weight                             | молекулярна маса                                       | Standard chemistry term.                                                                                   |
-| equivalent weight, fired weight              | еквівалентна маса; маса після випалу                   | No source. Native check.                                                                                   |
-| melt (noun)                                  | розплав                                                | Standard silicate chemistry.                                                                               |
-| thermal expansion (expansion)                | теплове розширення (КТР)                               | **show English**. Studio guides («коефіцієнт температурного розширення»).                                  |
-| stiff, fluid, runny (viscosity)              | в’язкий; текучий; рідкий (в’язкість)                   | No source. Native check.                                                                                   |
-| raw, fired                                   | сирий (невипалений); випалений                         | uk.wikipedia («сира» полива, «випалений»).                                                                 |
-| gloss, satin, matte                          | глянцевий; сатиновий; матовий                          | Ceramist / ClayLab glaze finishes.                                                                         |
-| opaque, transparent, translucent, clear      | непрозорий (глухий); прозорий; напівпрозорий; безбарвний | Ceramist («прозора глазур», «глуха»).                                                                      |
-| stable, durable                              | стійкий; довговічний                                   | No source. Native check.                                                                                   |
-| crystals, crystalline                        | кристали; кристалічний                                 | СГС («кристалічний»); crystal glaze: кристалічна глазур.                                                   |
-| boron blue                                   | «боровий блакитний»                                    | No source. Keep quotes. Native check.                                                                      |
-| celadon                                      | селадон                                                | Established pottery term.                                                                                  |
-| tenmoku (temmoku)                            | тенмоку                                                | Japanese loanword. Native check.                                                                           |
+| English                                      | Ukrainian                                                | Notes                                                                                                |
+| -------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| glaze                                        | глазур                                                   | **show English**. Ceramist, ClayLab; uk.wikipedia also gives полива. Verb: глазурувати / поливати.   |
+| glass former                                 | склоутворювач                                            | **show English**. No source; standard silicate chemistry term. Native check.                         |
+| flux                                         | флюс (плавень)                                           | **show English**. Ceramist / studio usage («флюс»). Native check.                                    |
+| stabilizer                                   | стабілізатор                                             | **show English**. General silicate chemistry. Native check.                                          |
+| oxide                                        | оксид                                                    | uk.wikipedia («оксиди металів»).                                                                     |
+| R₂O and RO                                   | R₂O та RO                                                | Symbols never translated.                                                                            |
+| alkali, alkaline                             | луг; лужний                                              | Standard Ukrainian chemistry (not pH sense here: R₂O oxides).                                        |
+| unity molecular formula (UMF)                | формула Зегера (UMF)                                     | **show English**. Studio guides («формула Зегера»). Native check.                                    |
+| unity                                        | унітарність                                              | No source; scaling fluxes to 1. Native check.                                                        |
+| limit formula (target formula)               | гранична формула (цільова формула)                       | **show English**. No source; not a legal limit. Native check.                                        |
+| silica to alumina ratio                      | співвідношення кремнезему до глинозему                   | **show English**. No source. Native check.                                                           |
+| flux balance                                 | баланс флюсів                                            | No source. Native check.                                                                             |
+| oxide analysis (analysis, chemical analysis) | оксидний аналіз (хімічний аналіз)                        | No source. Native check.                                                                             |
+| formula (raw formula, fired)                 | формула (сира формула, випалена формула)                 | No source. Native check.                                                                             |
+| loss on ignition (LOI)                       | втрати при прожарюванні (ВПП / LOI)                      | **show English**. Standard Ukrainian analytical chemistry («втрати при прожарюванні»). Native check. |
+| mole                                         | моль                                                     | Standard SI unit.                                                                                    |
+| molecular weight                             | молекулярна маса                                         | Standard chemistry term.                                                                             |
+| equivalent weight, fired weight              | еквівалентна маса; маса після випалу                     | No source. Native check.                                                                             |
+| melt (noun)                                  | розплав                                                  | Standard silicate chemistry.                                                                         |
+| thermal expansion (expansion)                | теплове розширення (КТР)                                 | **show English**. Studio guides («коефіцієнт температурного розширення»).                            |
+| stiff, fluid, runny (viscosity)              | в’язкий; текучий; рідкий (в’язкість)                     | No source. Native check.                                                                             |
+| raw, fired                                   | сирий (невипалений); випалений                           | uk.wikipedia («сира» полива, «випалений»).                                                           |
+| gloss, satin, matte                          | глянцевий; сатиновий; матовий                            | Ceramist / ClayLab glaze finishes.                                                                   |
+| opaque, transparent, translucent, clear      | непрозорий (глухий); прозорий; напівпрозорий; безбарвний | Ceramist («прозора глазур», «глуха»).                                                                |
+| stable, durable                              | стійкий; довговічний                                     | No source. Native check.                                                                             |
+| crystals, crystalline                        | кристали; кристалічний                                   | СГС («кристалічний»); crystal glaze: кристалічна глазур.                                             |
+| boron blue                                   | «боровий блакитний»                                      | No source. Keep quotes. Native check.                                                                |
+| celadon                                      | селадон                                                  | Established pottery term.                                                                            |
+| tenmoku (temmoku)                            | тенмоку                                                  | Japanese loanword. Native check.                                                                     |
 
 ### 2.2 Materials and oxides
 
-| English                                           | Ukrainian                                                           | Notes                                                             |
-| ------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| silica (SiO₂)                                     | кремнезем (діоксид кремнію, SiO₂)                                   | **show English**. СГС («діоксид кремнію»). Not кремній/силікон.   |
-| alumina (Al₂O₃)                                   | глинозем (оксид алюмінію, Al₂O₃)                                    | Standard Ukrainian chemistry/ceramics.                            |
-| boron (B₂O₃)                                      | бор (оксид бору, B₂O₃)                                              | uk.wikipedia («бор»).                                             |
-| potash (K₂O)                                      | оксид калію (K₂O)                                                   | **show English**. Avoid «поташ» alone (potassium carbonate K₂CO₃).|
-| soda (Na₂O)                                       | оксид натрію (Na₂O)                                                 | **show English**. Avoid «сода» alone (soda ash Na₂CO₃).           |
-| lithium (Li₂O)                                    | оксид літію (літій, Li₂O)                                           | Standard chemistry.                                               |
-| calcium, lime (CaO)                               | кальцій; оксид кальцію (CaO)                                        | Avoid «вапно» where CaO in UMF is meant.                          |
-| magnesium, magnesia (MgO)                         | магній; магнезія (оксид магнію, MgO)                                | Standard chemistry.                                               |
-| barium (BaO), barium carbonate                    | барій (BaO); карбонат барію                                         | Standard chemistry.                                               |
-| strontium (SrO)                                   | стронцій (SrO)                                                      | Standard chemistry.                                               |
-| zinc (ZnO), zinc oxide                            | цинк (ZnO); оксид цинку                                             | Standard chemistry.                                               |
-| lead (PbO)                                        | свинець (PbO)                                                       | МОЗ № 2373 («свинець»).                                           |
-| iron (red iron oxide, black iron oxide)           | залізо (червоний оксид заліза, чорний оксид заліза)                 | Standard chemistry.                                               |
-| titanium, titania (TiO₂)                          | титан; діоксид титану (TiO₂)                                        | Standard chemistry.                                               |
-| raw materials (materials)                         | сировина (матеріали)                                                | Ceramist / ClayLab («сировина», «матеріали»).                     |
-| feldspar (spar)                                   | польовий шпат                                                       | **show English**. Ceramist / uk.wikipedia («польовий шпат»).      |
-| potash feldspar, soda feldspar                    | калієвий польовий шпат; натрієвий польовий шпат                     | ДП «Шпат» («калієві та натрієві польові шпати»).                  |
-| nepheline syenite                                 | нефеліновий сієніт                                                  | **show English**. Standard mineralogy. Native check.              |
-| Cornish stone (Cornwall stone, china stone)       | корнуольський камінь                                                | No source. Native check.                                          |
-| kaolin (UK: china clay)                           | каолін                                                              | **show English**. Ceramist, ClayLab («каолін»).                   |
-| calcined                                          | кальцинований (прожарений)                                          | No source. Native check.                                          |
-| ball clay                                         | кулькова глина (ball clay)                                          | **show English**. No Ukrainian bag source read. Native check.     |
-| bentonite                                         | бентоніт                                                            | Standard mineral name.                                            |
-| slip clay                                         | шлікерна глина (природно-плавка глина)                              | No source. Native check.                                          |
-| whiting                                           | крейда (карбонат кальцію)                                           | **show English**. Not вапно (lime). Native check.                 |
-| dolomite, talc                                    | доломіт; тальк                                                      | Standard mineral names.                                           |
-| wollastonite                                      | воластоніт                                                          | Standard mineral name.                                            |
-| flint                                             | кремінь                                                             | **show English**. No source; explain US ground quartz vs UK flint.|
-| quartz (free quartz, free silica)                 | кварц (вільний кварц, вільний кремнезем)                            | СГС («вільний кристалічний діоксид кремнію»); uk.wikipedia.       |
-| frit                                              | фрита                                                               | **show English**. Ceramist, uk.wikipedia («фрита»).               |
-| raw borates (borax, colemanite, ulexite)          | сирі борати (бура, колеманіт, улексит)                              | Standard mineral names. Native check.                             |
-| soda ash, bone ash, wood ash                      | кальцинована сода; кістковий попіл; деревний попіл                  | No source. Native check.                                          |
-| colorant                                          | барвник (пігментний оксид)                                          | **show English**. No source; Ceramist has «пігменти». Native check.|
-| stain                                             | пігмент (готовий керамічний пігмент)                                | **show English**. Ceramist («пігменти»). Native check.            |
-| cobalt, copper, chrome, manganese, nickel         | кобальт; мідь; хром; марганець; нікель                              | Standard element names.                                           |
-| rutile                                            | рутил                                                               | Standard mineral name.                                            |
-| opacifier                                         | глушник (опацифікатор)                                              | No source. Native check.                                          |
-| zircon                                            | циркон (силікат цирконію)                                           | Standard mineral name.                                            |
-| suspender                                         | суспендувальна добавка (стабілізатор суспензії)                     | No source. Native check.                                          |
-| refractory                                        | вогнетривкий                                                        | Standard ceramics/metallurgy term.                                |
-| softening point, half-sphere point (fusion, flow) | температура розм’якшення; точка півсфери (плавлення, розтікання)    | No source. Native check.                                          |
-| substitute (stand-in, replacement)                | замінник                                                            | No source.                                                        |
+| English                                           | Ukrainian                                                        | Notes                                                               |
+| ------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------- |
+| silica (SiO₂)                                     | кремнезем (діоксид кремнію, SiO₂)                                | **show English**. СГС («діоксид кремнію»). Not кремній/силікон.     |
+| alumina (Al₂O₃)                                   | глинозем (оксид алюмінію, Al₂O₃)                                 | Standard Ukrainian chemistry/ceramics.                              |
+| boron (B₂O₃)                                      | бор (оксид бору, B₂O₃)                                           | uk.wikipedia («бор»).                                               |
+| potash (K₂O)                                      | оксид калію (K₂O)                                                | **show English**. Avoid «поташ» alone (potassium carbonate K₂CO₃).  |
+| soda (Na₂O)                                       | оксид натрію (Na₂O)                                              | **show English**. Avoid «сода» alone (soda ash Na₂CO₃).             |
+| lithium (Li₂O)                                    | оксид літію (літій, Li₂O)                                        | Standard chemistry.                                                 |
+| calcium, lime (CaO)                               | кальцій; оксид кальцію (CaO)                                     | Avoid «вапно» where CaO in UMF is meant.                            |
+| magnesium, magnesia (MgO)                         | магній; магнезія (оксид магнію, MgO)                             | Standard chemistry.                                                 |
+| barium (BaO), barium carbonate                    | барій (BaO); карбонат барію                                      | Standard chemistry.                                                 |
+| strontium (SrO)                                   | стронцій (SrO)                                                   | Standard chemistry.                                                 |
+| zinc (ZnO), zinc oxide                            | цинк (ZnO); оксид цинку                                          | Standard chemistry.                                                 |
+| lead (PbO)                                        | свинець (PbO)                                                    | МОЗ № 2373 («свинець»).                                             |
+| iron (red iron oxide, black iron oxide)           | залізо (червоний оксид заліза, чорний оксид заліза)              | Standard chemistry.                                                 |
+| titanium, titania (TiO₂)                          | титан; діоксид титану (TiO₂)                                     | Standard chemistry.                                                 |
+| raw materials (materials)                         | сировина (матеріали)                                             | Ceramist / ClayLab («сировина», «матеріали»).                       |
+| feldspar (spar)                                   | польовий шпат                                                    | **show English**. Ceramist / uk.wikipedia («польовий шпат»).        |
+| potash feldspar, soda feldspar                    | калієвий польовий шпат; натрієвий польовий шпат                  | ДП «Шпат» («калієві та натрієві польові шпати»).                    |
+| nepheline syenite                                 | нефеліновий сієніт                                               | **show English**. Standard mineralogy. Native check.                |
+| Cornish stone (Cornwall stone, china stone)       | корнуольський камінь                                             | No source. Native check.                                            |
+| kaolin (UK: china clay)                           | каолін                                                           | **show English**. Ceramist, ClayLab («каолін»).                     |
+| calcined                                          | кальцинований (прожарений)                                       | No source. Native check.                                            |
+| ball clay                                         | кулькова глина (ball clay)                                       | **show English**. No Ukrainian bag source read. Native check.       |
+| bentonite                                         | бентоніт                                                         | Standard mineral name.                                              |
+| slip clay                                         | шлікерна глина (природно-плавка глина)                           | No source. Native check.                                            |
+| whiting                                           | крейда (карбонат кальцію)                                        | **show English**. Not вапно (lime). Native check.                   |
+| dolomite, talc                                    | доломіт; тальк                                                   | Standard mineral names.                                             |
+| wollastonite                                      | воластоніт                                                       | Standard mineral name.                                              |
+| flint                                             | кремінь                                                          | **show English**. No source; explain US ground quartz vs UK flint.  |
+| quartz (free quartz, free silica)                 | кварц (вільний кварц, вільний кремнезем)                         | СГС («вільний кристалічний діоксид кремнію»); uk.wikipedia.         |
+| frit                                              | фрита                                                            | **show English**. Ceramist, uk.wikipedia («фрита»).                 |
+| raw borates (borax, colemanite, ulexite)          | сирі борати (бура, колеманіт, улексит)                           | Standard mineral names. Native check.                               |
+| soda ash, bone ash, wood ash                      | кальцинована сода; кістковий попіл; деревний попіл               | No source. Native check.                                            |
+| colorant                                          | барвник (пігментний оксид)                                       | **show English**. No source; Ceramist has «пігменти». Native check. |
+| stain                                             | пігмент (готовий керамічний пігмент)                             | **show English**. Ceramist («пігменти»). Native check.              |
+| cobalt, copper, chrome, manganese, nickel         | кобальт; мідь; хром; марганець; нікель                           | Standard element names.                                             |
+| rutile                                            | рутил                                                            | Standard mineral name.                                              |
+| opacifier                                         | глушник (опацифікатор)                                           | No source. Native check.                                            |
+| zircon                                            | циркон (силікат цирконію)                                        | Standard mineral name.                                              |
+| suspender                                         | суспендувальна добавка (стабілізатор суспензії)                  | No source. Native check.                                            |
+| refractory                                        | вогнетривкий                                                     | Standard ceramics/metallurgy term.                                  |
+| softening point, half-sphere point (fusion, flow) | температура розм’якшення; точка півсфери (плавлення, розтікання) | No source. Native check.                                            |
+| substitute (stand-in, replacement)                | замінник                                                         | No source.                                                          |
 
 ### 2.3 Clay, ware and firing stages
 
-| English                         | Ukrainian                                             | Notes                                                             |
-| --------------------------------- | ----------------------------------------------------- | ----------------------------------------------------------------- |
-| clay body (body)                | керамічна маса (черепок)                              | **show English**. ClayLab («керамічні маси»).                     |
-| ware (pot, piece)               | вироби (посудина, виріб)                              | МОЗ № 2373 («вироби з кераміки»).                                 |
-| functional ware                 | ужитковий посуд (побутова кераміка)                   | No source. Native check.                                          |
-| hollowware, flatware            | порожнистий посуд; плоский посуд                      | No source. Native check.                                          |
-| earthenware                     | фаянс / низькотемпературна кераміка                   | **show English**. No source settling both. Native check.          |
-| stoneware                       | кам’яна маса (високотемпературна кераміка)            | **show English**. No source. Native check.                        |
-| porcelain                       | порцеляна (фарфор)                                    | uk.wikipedia («порцеляна»).                                       |
-| vitreous, vitrification         | склоподібний; спікання (склування)                    | No source. Native check.                                          |
-| porous, porosity                | пористий; пористість                                  | Studio guides («пористий черепок»).                               |
-| mature, maturity                | спілість (готовність маси/глазурі)                    | No source. Native check.                                          |
-| plastic, plasticity             | пластичний; пластичність                              | ClayLab / ceramics texts («пластичність»).                        |
-| greenware                       | сирець (невипалені вироби)                            | **show English**. No source. Native check.                        |
-| leather-hard                    | шкіряно-твердий (напівсухий)                          | No source. Native check.                                          |
-| bone dry                        | повністю сухий (повітряно-сухий)                      | No source. Native check.                                          |
-| bisque (UK: biscuit)            | утильний випал (бісквіт)                              | **show English**. uk.wikipedia («утильний випал»), Studio guides. |
-| glaze firing (UK: glost firing) | политий випал (глазурний випал)                       | **show English**. uk.wikipedia («политий випал»).                 |
-| once-firing (single firing)     | одноразовий випал                                     | **show English**. No source. Native check.                        |
-| slip                            | шлікер                                                | uk.wikipedia («Шлікер»).                                          |
-| engobe                          | ангоб                                                 | ClayLab («ангоби»).                                               |
-| underglaze                      | підглазурна фарба                                     | Standard pottery term. Native check.                              |
-| foot                            | денце (ніжка виробу)                                  | No source. Native check.                                          |
-| low fire, mid fire, high fire   | низький випал; середній випал; високий випал          | No source. Native check.                                          |
-| raku                            | раку                                                  | Japanese loanword.                                                |
+| English                         | Ukrainian                                    | Notes                                                             |
+| ------------------------------- | -------------------------------------------- | ----------------------------------------------------------------- |
+| clay body (body)                | керамічна маса (черепок)                     | **show English**. ClayLab («керамічні маси»).                     |
+| ware (pot, piece)               | вироби (посудина, виріб)                     | МОЗ № 2373 («вироби з кераміки»).                                 |
+| functional ware                 | ужитковий посуд (побутова кераміка)          | No source. Native check.                                          |
+| hollowware, flatware            | порожнистий посуд; плоский посуд             | No source. Native check.                                          |
+| earthenware                     | фаянс / низькотемпературна кераміка          | **show English**. No source settling both. Native check.          |
+| stoneware                       | кам’яна маса (високотемпературна кераміка)   | **show English**. No source. Native check.                        |
+| porcelain                       | порцеляна (фарфор)                           | uk.wikipedia («порцеляна»).                                       |
+| vitreous, vitrification         | склоподібний; спікання (склування)           | No source. Native check.                                          |
+| porous, porosity                | пористий; пористість                         | Studio guides («пористий черепок»).                               |
+| mature, maturity                | спілість (готовність маси/глазурі)           | No source. Native check.                                          |
+| plastic, plasticity             | пластичний; пластичність                     | ClayLab / ceramics texts («пластичність»).                        |
+| greenware                       | сирець (невипалені вироби)                   | **show English**. No source. Native check.                        |
+| leather-hard                    | шкіряно-твердий (напівсухий)                 | No source. Native check.                                          |
+| bone dry                        | повністю сухий (повітряно-сухий)             | No source. Native check.                                          |
+| bisque (UK: biscuit)            | утильний випал (бісквіт)                     | **show English**. uk.wikipedia («утильний випал»), Studio guides. |
+| glaze firing (UK: glost firing) | политий випал (глазурний випал)              | **show English**. uk.wikipedia («политий випал»).                 |
+| once-firing (single firing)     | одноразовий випал                            | **show English**. No source. Native check.                        |
+| slip                            | шлікер                                       | uk.wikipedia («Шлікер»).                                          |
+| engobe                          | ангоб                                        | ClayLab («ангоби»).                                               |
+| underglaze                      | підглазурна фарба                            | Standard pottery term. Native check.                              |
+| foot                            | денце (ніжка виробу)                         | No source. Native check.                                          |
+| low fire, mid fire, high fire   | низький випал; середній випал; високий випал | No source. Native check.                                          |
+| raku                            | раку                                         | Japanese loanword.                                                |
 
 ### 2.4 Kilns, cones and firing
 
-| English                                                                     | Ukrainian                                                                                   | Notes                                                         |
-| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| electric kiln, gas kiln, manual kiln                                        | електрична піч; газова піч; піч із ручним керуванням                                        | Ceramist («пічне обладнання»). Not духовка.                   |
-| firing, fire (verb), load                                                   | випал; випалювати; завантаження                                                             | uk.wikipedia («випал»).                                       |
-| kiln shelf (shelf)                                                          | полиця для печі (лещадка)                                                                   | No source. Native check.                                      |
-| element                                                                     | нагрівальний елемент (спіраль)                                                              | No source.                                                    |
-| cone (pyrometric cone)                                                      | пірометричний конус (піроскоп)                                                              | **show English**. Ceramist / studio usage.                    |
-| cone number, cone chart                                                     | номер конуса; таблиця конусів                                                               | No source. Native check.                                      |
-| self-supporting, large and small (junior) cones, bars                       | самоопорні конуси; великі й малі конуси; стрижні                                            | No source. Native check.                                      |
-| witness cone                                                                | контрольний конус (конус-свідок)                                                            | **show English**. No source. Native check.                    |
-| cone pack                                                                   | набір із трьох конусів (пакет конусів)                                                      | **show English**. No source. Native check.                    |
-| guide cone, firing cone, guard cone                                         | попереджувальний конус; робочий конус; запобіжний конус                                     | No source. Native check.                                      |
-| heatwork                                                                    | теплова робота                                                                              | **show English**. Studio guides («теплове коло» / робота).    |
-| heating rate (rate, climb), peak                                            | швидкість нагрівання; пікова температура                                                    | No source.                                                    |
-| ramp                                                                        | етап нагрівання/охолодження (рампа)                                                         | **show English**. No source. Native check.                    |
-| hold (soak)                                                                 | витримка                                                                                    | **show English**. Studio guides («витримка»).                 |
-| schedule (firing schedule, program, preset, segment)                        | графік випалу (програма, шаблон, сегмент)                                                   | No source. Native check.                                      |
-| controller                                                                  | контролер (програматор)                                                                     | No source.                                                    |
-| cone offset (offset)                                                        | зсув конуса (корекція температури)                                                          | No source. Native check.                                      |
-| kiln sitter (Kiln-Sitter, sitter)                                           | механічний вимикач Kiln-Sitter                                                              | **show English**. No source. Native check.                    |
-| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | вимірювальний стрижень; фіксатор; важок; пускова пластина; опори конуса; трубка; калібр     | No source. Native check.                                      |
-| limit timer                                                                 | обмежувальний таймер                                                                        | No source.                                                    |
-| infinite switch (Off, Low, Medium, High)                                    | плавний регулятор потужності (Off, Low, Medium, High)                                       | No source. Native check.                                      |
-| pyrometer, thermocouple                                                     | пірометр; термопара                                                                         | Ceramist («термопари»).                                       |
-| peephole (spy hole)                                                         | оглядове віконце                                                                            | Studio guides («оглядове вікно»).                             |
-| vent, downdraft vent, hood vent                                             | витяжка для печі; нижня витяжка; витяжний зонт                                              | No source. Native check.                                      |
-| candling (preheat)                                                          | попереднє просушування (прогрів)                                                            | **show English**. No source. Native check.                    |
-| burnout                                                                     | вигоряння органіки                                                                          | No source. Native check.                                      |
-| red heat, dull red                                                          | червоне розжарювання; темно-червоний                                                        | No source. Native check.                                      |
-| quartz inversion                                                            | кварцова інверсія                                                                           | **show English**. No source. Native check.                    |
-| oxidation                                                                   | окиснювальний випал (окиснення)                                                             | **show English**. No source. Native check.                    |
-| reduction                                                                   | відновлювальний випал (відновлення)                                                         | **show English**. No source. Native check.                    |
-| atmosphere                                                                  | атмосфера в печі                                                                            | No source.                                                    |
-| drop-and-hold                                                               | зниження з витримкою (drop-and-hold)                                                        | **show English**. No source. Native check.                    |
-| slow cooling (slow cool)                                                    | повільне охолодження                                                                        | No source.                                                    |
-| underfired, overfired                                                       | недопалений; перепалений                                                                    | Standard pottery terms. Native check.                         |
-| kiln wash                                                                   | захисна обмазка для полиць                                                                  | No source. Native check.                                      |
-| stilt                                                                       | підставка-триніжок                                                                          | No source. Native check.                                      |
-| cookie                                                                      | підкладка з утилю (піддончик)                                                               | No source. Not печиво. Native check.                          |
-| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | конуси Зегера; стаффордширські конуси; кільця Буллерса; стрижні Голдкрофта                  | Keep proper names. Native check.                              |
-| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | шибер; первинне повітря; вторинне повітря; пальник; запальники; повітродувка                | Firing-log labels. No source. Native check.                   |
-| Ox Probe                                                                    | датчик кисню (Ox Probe)                                                                     | Firing-log label. No source. Native check.                    |
-| Draw Tile                                                                   | контрольна плитка                                                                           | Firing-log label. No source. Native check.                    |
-| Delta, Temp Diff, Cones Top, Cones Bottom                                   | дельта; різниця температур; верхні конуси; нижні конуси                                     | Firing-log labels. No source. Native check.                   |
-| Salt, Soda, Sawdust                                                         | сіль; сода; тирса                                                                           | Salt/soda/sawdust firing labels.                              |
-| Ring {n}                                                                    | Кільце {n}                                                                                  | Pyrometric Bullers/Holdcroft ring reading, not jewellery.     |
+| English                                                                     | Ukrainian                                                                               | Notes                                                      |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| electric kiln, gas kiln, manual kiln                                        | електрична піч; газова піч; піч із ручним керуванням                                    | Ceramist («пічне обладнання»). Not духовка.                |
+| firing, fire (verb), load                                                   | випал; випалювати; завантаження                                                         | uk.wikipedia («випал»).                                    |
+| kiln shelf (shelf)                                                          | полиця для печі (лещадка)                                                               | No source. Native check.                                   |
+| element                                                                     | нагрівальний елемент (спіраль)                                                          | No source.                                                 |
+| cone (pyrometric cone)                                                      | пірометричний конус (піроскоп)                                                          | **show English**. Ceramist / studio usage.                 |
+| cone number, cone chart                                                     | номер конуса; таблиця конусів                                                           | No source. Native check.                                   |
+| self-supporting, large and small (junior) cones, bars                       | самоопорні конуси; великі й малі конуси; стрижні                                        | No source. Native check.                                   |
+| witness cone                                                                | контрольний конус (конус-свідок)                                                        | **show English**. No source. Native check.                 |
+| cone pack                                                                   | набір із трьох конусів (пакет конусів)                                                  | **show English**. No source. Native check.                 |
+| guide cone, firing cone, guard cone                                         | попереджувальний конус; робочий конус; запобіжний конус                                 | No source. Native check.                                   |
+| heatwork                                                                    | теплова робота                                                                          | **show English**. Studio guides («теплове коло» / робота). |
+| heating rate (rate, climb), peak                                            | швидкість нагрівання; пікова температура                                                | No source.                                                 |
+| ramp                                                                        | етап нагрівання/охолодження (рампа)                                                     | **show English**. No source. Native check.                 |
+| hold (soak)                                                                 | витримка                                                                                | **show English**. Studio guides («витримка»).              |
+| schedule (firing schedule, program, preset, segment)                        | графік випалу (програма, шаблон, сегмент)                                               | No source. Native check.                                   |
+| controller                                                                  | контролер (програматор)                                                                 | No source.                                                 |
+| cone offset (offset)                                                        | зсув конуса (корекція температури)                                                      | No source. Native check.                                   |
+| kiln sitter (Kiln-Sitter, sitter)                                           | механічний вимикач Kiln-Sitter                                                          | **show English**. No source. Native check.                 |
+| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | вимірювальний стрижень; фіксатор; важок; пускова пластина; опори конуса; трубка; калібр | No source. Native check.                                   |
+| limit timer                                                                 | обмежувальний таймер                                                                    | No source.                                                 |
+| infinite switch (Off, Low, Medium, High)                                    | плавний регулятор потужності (Off, Low, Medium, High)                                   | No source. Native check.                                   |
+| pyrometer, thermocouple                                                     | пірометр; термопара                                                                     | Ceramist («термопари»).                                    |
+| peephole (spy hole)                                                         | оглядове віконце                                                                        | Studio guides («оглядове вікно»).                          |
+| vent, downdraft vent, hood vent                                             | витяжка для печі; нижня витяжка; витяжний зонт                                          | No source. Native check.                                   |
+| candling (preheat)                                                          | попереднє просушування (прогрів)                                                        | **show English**. No source. Native check.                 |
+| burnout                                                                     | вигоряння органіки                                                                      | No source. Native check.                                   |
+| red heat, dull red                                                          | червоне розжарювання; темно-червоний                                                    | No source. Native check.                                   |
+| quartz inversion                                                            | кварцова інверсія                                                                       | **show English**. No source. Native check.                 |
+| oxidation                                                                   | окиснювальний випал (окиснення)                                                         | **show English**. No source. Native check.                 |
+| reduction                                                                   | відновлювальний випал (відновлення)                                                     | **show English**. No source. Native check.                 |
+| atmosphere                                                                  | атмосфера в печі                                                                        | No source.                                                 |
+| drop-and-hold                                                               | зниження з витримкою (drop-and-hold)                                                    | **show English**. No source. Native check.                 |
+| slow cooling (slow cool)                                                    | повільне охолодження                                                                    | No source.                                                 |
+| underfired, overfired                                                       | недопалений; перепалений                                                                | Standard pottery terms. Native check.                      |
+| kiln wash                                                                   | захисна обмазка для полиць                                                              | No source. Native check.                                   |
+| stilt                                                                       | підставка-триніжок                                                                      | No source. Native check.                                   |
+| cookie                                                                      | підкладка з утилю (піддончик)                                                           | No source. Not печиво. Native check.                       |
+| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | конуси Зегера; стаффордширські конуси; кільця Буллерса; стрижні Голдкрофта              | Keep proper names. Native check.                           |
+| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | шибер; первинне повітря; вторинне повітря; пальник; запальники; повітродувка            | Firing-log labels. No source. Native check.                |
+| Ox Probe                                                                    | датчик кисню (Ox Probe)                                                                 | Firing-log label. No source. Native check.                 |
+| Draw Tile                                                                   | контрольна плитка                                                                       | Firing-log label. No source. Native check.                 |
+| Delta, Temp Diff, Cones Top, Cones Bottom                                   | дельта; різниця температур; верхні конуси; нижні конуси                                 | Firing-log labels. No source. Native check.                |
+| Salt, Soda, Sawdust                                                         | сіль; сода; тирса                                                                       | Salt/soda/sawdust firing labels.                           |
+| Ring {n}                                                                    | Кільце {n}                                                                              | Pyrometric Bullers/Holdcroft ring reading, not jewellery.  |
 
 ### 2.5 Defects and glaze fit
 
-| English                     | Ukrainian                                   | Notes                                                       |
-| --------------------------- | ------------------------------------------- | ----------------------------------------------------------- |
-| glaze fit (fit)             | узгодженість глазурі з масою                | **show English**. No source. Native check.                  |
-| defect                      | дефект                                      | Standard term.                                              |
-| crazing (craze)             | цек                                         | **show English**. Studio guides («цек глазурі»).            |
-| crackle                     | кракле                                      | Studio guides («ефект кракле»).                             |
-| shivering                   | відшарування (лущення)                      | **show English**. No source. Native check.                  |
-| crawling (crawl)            | збирання (відповзання глазурі)              | **show English**. No source. Native check.                  |
-| pinholing (pinholes)        | наколи (дірочки)                            | **show English**. No source. Native check.                  |
-| blistering (blisters)       | пухирі (бульбашки)                          | No source. Native check.                                    |
-| running (run, runny)        | стікання (патьоки)                          | No source. Native check.                                    |
-| devitrification             | розсклування (девітрифікація)               | **show English**. Standard glass chemistry. Native check.   |
-| dunting                     | термічне розтріскування (холодний бій)      | **show English**. No source. Native check.                  |
-| leaching (leach, leachable) | вилуговування (міграція металів)            | **show English**. МОЗ № 2373 («міграція»).                  |
-| specks                      | цятки (вкраплення)                          | No source.                                                  |
-| milky, clouding             | молочний; помутніння                        | No source.                                                  |
-| dry, chalky                 | сухий; крейдяний                            | No source.                                                  |
-| breaks (over edges)         | витончення кольору на гранях                | No source. Native check.                                    |
-| flashing (flash)            | перенесення кольору випарами (флешинг)      | **Native check**. No source.                                |
-| thermal shock               | термічний удар                              | Standard physics/ceramics.                                  |
+| English                     | Ukrainian                              | Notes                                                     |
+| --------------------------- | -------------------------------------- | --------------------------------------------------------- |
+| glaze fit (fit)             | узгодженість глазурі з масою           | **show English**. No source. Native check.                |
+| defect                      | дефект                                 | Standard term.                                            |
+| crazing (craze)             | цек                                    | **show English**. Studio guides («цек глазурі»).          |
+| crackle                     | кракле                                 | Studio guides («ефект кракле»).                           |
+| shivering                   | відшарування (лущення)                 | **show English**. No source. Native check.                |
+| crawling (crawl)            | збирання (відповзання глазурі)         | **show English**. No source. Native check.                |
+| pinholing (pinholes)        | наколи (дірочки)                       | **show English**. No source. Native check.                |
+| blistering (blisters)       | пухирі (бульбашки)                     | No source. Native check.                                  |
+| running (run, runny)        | стікання (патьоки)                     | No source. Native check.                                  |
+| devitrification             | розсклування (девітрифікація)          | **show English**. Standard glass chemistry. Native check. |
+| dunting                     | термічне розтріскування (холодний бій) | **show English**. No source. Native check.                |
+| leaching (leach, leachable) | вилуговування (міграція металів)       | **show English**. МОЗ № 2373 («міграція»).                |
+| specks                      | цятки (вкраплення)                     | No source.                                                |
+| milky, clouding             | молочний; помутніння                   | No source.                                                |
+| dry, chalky                 | сухий; крейдяний                       | No source.                                                |
+| breaks (over edges)         | витончення кольору на гранях           | No source. Native check.                                  |
+| flashing (flash)            | перенесення кольору випарами (флешинг) | **Native check**. No source.                              |
+| thermal shock               | термічний удар                         | Standard physics/ceramics.                                |
 
 ### 2.6 Making and applying glaze
 
-| English                                | Ukrainian                                          | Notes                                                                    |
-| -------------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------------ |
-| batch                                  | заміс (партія)                                     | No source. Native check.                                                 |
-| batch recipe                           | рецепт замісу (ваговий рецепт)                     | No source. Native check.                                                 |
-| base (base glaze), on top              | базова глазур (основа); поверх основи              | No source. Native check.                                                 |
-| percent, parts (parts by weight)       | відсоток; масові частки                            | Standard chemistry.                                                      |
-| scale (weighing)                       | ваги                                               | Not масштаб (rescaling).                                                 |
-| tare                                   | тарування (обнулення тари)                         | Standard lab usage.                                                      |
-| slurry                                 | суспензія (шлікер глазурі)                         | **show English**. uk.wikipedia («полив’яний шлікер»).                    |
-| slake                                  | замочувати (розмочувати без перемішування)         | No source. Native check.                                                 |
-| sieve (UK also: lawn)                  | сито                                               | Standard term.                                                           |
-| mesh                                   | меш (mesh)                                         | Mesh numbers never translated.                                           |
-| specific gravity (SG)                  | питома вага (SG)                                   | **show English**. Studio guides («питома вага»). Ratio, never kg/m³.     |
-| pint weight                            | вага пінти (імперської пінти)                      | Historical UK unit; 568 ml.                                              |
-| degrees Baumé (°Bé), hydrometer        | градуси Боме (°Bé); ареометр                       | Studio guides («ареометр»).                                              |
-| density (glaze density)                | густина глазурі                                    | Studio guides («густина шлікера»).                                       |
-| thixotropy (thixotropic, gelled)       | тиксотропія (тиксотропний, желеподібний)           | **show English**. Standard rheology.                                     |
-| flocculant (flocculate)                | флокулянт (коагулянт)                              | **show English**. Standard chemistry.                                    |
-| deflocculant                           | дефлокулянт (розріджувач)                          | **show English**. Standard chemistry.                                    |
-| Epsom salts                            | англійська сіль (сульфат магнію)                   | Standard chemical name.                                                  |
-| CMC gum (gum, binder, brushing medium) | КМЦ-клей (карбоксиметилцелюлоза, зв’язувач)        | Keep CMC / КМЦ. Native check.                                            |
-| suspension, settle, hard-panning       | суспензія; осідання; злежування на дні             | No source. Native check.                                                 |
-| dipping, pouring, brushing, spraying   | занурення; поливання; нанесення пензлем; розпилення| No source. Native check.                                                 |
-| coat (coating)                         | шар (покриття)                                     | No source.                                                               |
-| wax resist                             | восковий резерваж                                  | **show English**. No source. Native check.                               |
-| test tile                              | пробник (тестова плитка)                           | **show English**. No source. Native check.                               |
-| line blend                             | лінійний ряд проб                                  | **show English**. No source. Native check.                               |
-| triaxial blend                         | трикомпонентна діаграма проб (тріаксіальний ряд)   | No source. Native check.                                                 |
-| lot number                             | номер партії                                       | Standard supplier term.                                                  |
-| technical data sheet (TDS)             | технічний паспорт (TDS)                            | Not паспорт безпеки (SDS).                                               |
+| English                                | Ukrainian                                           | Notes                                                                |
+| -------------------------------------- | --------------------------------------------------- | -------------------------------------------------------------------- |
+| batch                                  | заміс (партія)                                      | No source. Native check.                                             |
+| batch recipe                           | рецепт замісу (ваговий рецепт)                      | No source. Native check.                                             |
+| base (base glaze), on top              | базова глазур (основа); поверх основи               | No source. Native check.                                             |
+| percent, parts (parts by weight)       | відсоток; масові частки                             | Standard chemistry.                                                  |
+| scale (weighing)                       | ваги                                                | Not масштаб (rescaling).                                             |
+| tare                                   | тарування (обнулення тари)                          | Standard lab usage.                                                  |
+| slurry                                 | суспензія (шлікер глазурі)                          | **show English**. uk.wikipedia («полив’яний шлікер»).                |
+| slake                                  | замочувати (розмочувати без перемішування)          | No source. Native check.                                             |
+| sieve (UK also: lawn)                  | сито                                                | Standard term.                                                       |
+| mesh                                   | меш (mesh)                                          | Mesh numbers never translated.                                       |
+| specific gravity (SG)                  | питома вага (SG)                                    | **show English**. Studio guides («питома вага»). Ratio, never kg/m³. |
+| pint weight                            | вага пінти (імперської пінти)                       | Historical UK unit; 568 ml.                                          |
+| degrees Baumé (°Bé), hydrometer        | градуси Боме (°Bé); ареометр                        | Studio guides («ареометр»).                                          |
+| density (glaze density)                | густина глазурі                                     | Studio guides («густина шлікера»).                                   |
+| thixotropy (thixotropic, gelled)       | тиксотропія (тиксотропний, желеподібний)            | **show English**. Standard rheology.                                 |
+| flocculant (flocculate)                | флокулянт (коагулянт)                               | **show English**. Standard chemistry.                                |
+| deflocculant                           | дефлокулянт (розріджувач)                           | **show English**. Standard chemistry.                                |
+| Epsom salts                            | англійська сіль (сульфат магнію)                    | Standard chemical name.                                              |
+| CMC gum (gum, binder, brushing medium) | КМЦ-клей (карбоксиметилцелюлоза, зв’язувач)         | Keep CMC / КМЦ. Native check.                                        |
+| suspension, settle, hard-panning       | суспензія; осідання; злежування на дні              | No source. Native check.                                             |
+| dipping, pouring, brushing, spraying   | занурення; поливання; нанесення пензлем; розпилення | No source. Native check.                                             |
+| coat (coating)                         | шар (покриття)                                      | No source.                                                           |
+| wax resist                             | восковий резерваж                                   | **show English**. No source. Native check.                           |
+| test tile                              | пробник (тестова плитка)                            | **show English**. No source. Native check.                           |
+| line blend                             | лінійний ряд проб                                   | **show English**. No source. Native check.                           |
+| triaxial blend                         | трикомпонентна діаграма проб (тріаксіальний ряд)    | No source. Native check.                                             |
+| lot number                             | номер партії                                        | Standard supplier term.                                              |
+| technical data sheet (TDS)             | технічний паспорт (TDS)                             | Not паспорт безпеки (SDS).                                           |
 
 ### 2.7 Health and safety
 
-| English                                                | Ukrainian                                                    | Notes                                                               |
-| ------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------------- |
-| dust                                                   | пил                                                          | СГС («пил»).                                                        |
-| respirable crystalline silica (RCS)                    | респірабельний кристалічний кремнезем (RCS)                  | **show English**. СГС («кристалічний кремнезем»). Native check.     |
-| crystalline silica, amorphous silica, cristobalite     | кристалічний кремнезем; аморфний кремнезем; кристобаліт      | СГС.                                                                |
-| silicosis, COPD                                        | силікоз; ХОЗЛ                                                | СГС («силікоз»); ХОЗЛ is official Ukrainian medical abbr. for COPD. |
-| exposure limit, action level                           | гранично допустима концентрація (ГДК); пороговий рівень дій  | СГС / ДСанПіН («ГДК»). Native check.                                |
-| respirator                                             | респіратор                                                   | СГС («протипиловий респіратор»). Not вентилятор.                    |
-| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                                | Never translated.                                                   |
-| half mask, powered respirator (PAPR)                   | напівмаска; респіратор із примусовою подачею повітря (PAPR)  | No source. Native check.                                            |
-| fit test                                               | перевірка щільності прилягання                               | No source. Native check.                                            |
-| HEPA vacuum (dust Class M)                             | пилосос із HEPA-фільтром (клас пилу M)                       | Keep HEPA and Class M.                                              |
-| wet cleaning (wet mop, wet-wipe), dry sweeping         | вологе прибирання; сухе підмітання                           | Standard occupational safety.                                       |
-| local exhaust ventilation (LEV)                        | місцева витяжна вентиляція                                   | **show English**. СГС («витяжна вентиляція»).                       |
-| make-up air                                            | припливне повітря                                            | Standard HVAC term.                                                 |
-| spray booth (water-backed booth), overspray            | фарбувальна камера (камера з водяною завісою); туман від розпилення | No source. Native check.                                    |
-| fumes (kiln fumes)                                     | випари та гази з печі                                        | СГС («дим/газ»).                                                    |
-| carbon monoxide (CO), CO alarm                         | чадний газ (CO); датчик чадного газу                         | Standard Ukrainian term.                                            |
-| metal fume fever, manganism                            | ливарна лихоманка; манганізм                                 | Standard occupational medicine. Native check.                       |
-| safety data sheet (SDS; older: MSDS)                   | паспорт безпеки (SDS)                                        | СГС («Паспорт безпеки»).                                            |
-| GHS, pictogram, signal word, hazard statement          | СГС (GHS); піктограма небезпеки; сигнальне слово; фраза небезпеки | СГС («СГС», «Сигнальне слово», «Фрази небезпеки»).            |
-| Not classified                                         | Не класифікується                                            | СГС.                                                                |
-| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | Група 1, 2A, 2B, 3 МАІР (канцерогенний)                      | СГС («МАІР», «Група 1»).                                            |
-| toxic, harmful                                         | токсичний; шкідливий                                         | Distinct GHS levels.                                                |
-| soluble, insoluble, slightly soluble                   | розчинний; нерозчинний; слабкорозчинний                      | Standard chemistry.                                                 |
-| swallow (ingestion), breathe in (inhalation)           | проковтування; вдихання                                      | СГС («у разі вдихання»).                                            |
-| acute, chronic                                         | гострий; хронічний                                           | Standard medical terms.                                             |
-| poison centre (poison line, poison control)            | токсикологічний центр (лінія допомоги при отруєннях)         | No UA poison line verified yet; keep emergency service wording.     |
-| blood lead test, blood lead reference value            | аналіз крові на свинець; референтне значення рівня свинцю в крові | No source. Native check.                                       |
-| lead-free (leadless)                                   | безсвинцевий                                                 | Standard term.                                                      |
-| food safe (food-safe)                                  | безпечний для контакту з харчовими продуктами                | **show English**. МОЗ № 2373 («для контакту з харчовими продуктами»). |
-| leach test (laboratory leach test, metal release test) | лабораторне випробування на міграцію металів                 | Covers all metals released, not only Pb/Cd. МОЗ № 2373.             |
-| liner glaze                                            | внутрішня захисна глазур                                     | **show English**. No source. Native check.                          |
-| contact dermatitis, barrier cream                      | контактний дерматит; захисний крем                           | Standard medical terms.                                             |
-| infrared (IR), IR-rated welding glasses, shade 3       | інфрачервоне випромінювання (ІЧ); зварювальні окуляри з захистом від ІЧ, ступінь 3 | Standard safety term. Native check.         |
-| combustible, clearance, dedicated circuit              | горючий; безпечна відстань; окрема лінія живлення            | Standard fire/electrical safety.                                    |
+| English                                                | Ukrainian                                                                          | Notes                                                                 |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| dust                                                   | пил                                                                                | СГС («пил»).                                                          |
+| respirable crystalline silica (RCS)                    | респірабельний кристалічний кремнезем (RCS)                                        | **show English**. СГС («кристалічний кремнезем»). Native check.       |
+| crystalline silica, amorphous silica, cristobalite     | кристалічний кремнезем; аморфний кремнезем; кристобаліт                            | СГС.                                                                  |
+| silicosis, COPD                                        | силікоз; ХОЗЛ                                                                      | СГС («силікоз»); ХОЗЛ is official Ukrainian medical abbr. for COPD.   |
+| exposure limit, action level                           | гранично допустима концентрація (ГДК); пороговий рівень дій                        | СГС / ДСанПіН («ГДК»). Native check.                                  |
+| respirator                                             | респіратор                                                                         | СГС («протипиловий респіратор»). Not вентилятор.                      |
+| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                                                      | Never translated.                                                     |
+| half mask, powered respirator (PAPR)                   | напівмаска; респіратор із примусовою подачею повітря (PAPR)                        | No source. Native check.                                              |
+| fit test                                               | перевірка щільності прилягання                                                     | No source. Native check.                                              |
+| HEPA vacuum (dust Class M)                             | пилосос із HEPA-фільтром (клас пилу M)                                             | Keep HEPA and Class M.                                                |
+| wet cleaning (wet mop, wet-wipe), dry sweeping         | вологе прибирання; сухе підмітання                                                 | Standard occupational safety.                                         |
+| local exhaust ventilation (LEV)                        | місцева витяжна вентиляція                                                         | **show English**. СГС («витяжна вентиляція»).                         |
+| make-up air                                            | припливне повітря                                                                  | Standard HVAC term.                                                   |
+| spray booth (water-backed booth), overspray            | фарбувальна камера (камера з водяною завісою); туман від розпилення                | No source. Native check.                                              |
+| fumes (kiln fumes)                                     | випари та гази з печі                                                              | СГС («дим/газ»).                                                      |
+| carbon monoxide (CO), CO alarm                         | чадний газ (CO); датчик чадного газу                                               | Standard Ukrainian term.                                              |
+| metal fume fever, manganism                            | ливарна лихоманка; манганізм                                                       | Standard occupational medicine. Native check.                         |
+| safety data sheet (SDS; older: MSDS)                   | паспорт безпеки (SDS)                                                              | СГС («Паспорт безпеки»).                                              |
+| GHS, pictogram, signal word, hazard statement          | СГС (GHS); піктограма небезпеки; сигнальне слово; фраза небезпеки                  | СГС («СГС», «Сигнальне слово», «Фрази небезпеки»).                    |
+| Not classified                                         | Не класифікується                                                                  | СГС.                                                                  |
+| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | Група 1, 2A, 2B, 3 МАІР (канцерогенний)                                            | СГС («МАІР», «Група 1»).                                              |
+| toxic, harmful                                         | токсичний; шкідливий                                                               | Distinct GHS levels.                                                  |
+| soluble, insoluble, slightly soluble                   | розчинний; нерозчинний; слабкорозчинний                                            | Standard chemistry.                                                   |
+| swallow (ingestion), breathe in (inhalation)           | проковтування; вдихання                                                            | СГС («у разі вдихання»).                                              |
+| acute, chronic                                         | гострий; хронічний                                                                 | Standard medical terms.                                               |
+| poison centre (poison line, poison control)            | токсикологічний центр (лінія допомоги при отруєннях)                               | No UA poison line verified yet; keep emergency service wording.       |
+| blood lead test, blood lead reference value            | аналіз крові на свинець; референтне значення рівня свинцю в крові                  | No source. Native check.                                              |
+| lead-free (leadless)                                   | безсвинцевий                                                                       | Standard term.                                                        |
+| food safe (food-safe)                                  | безпечний для контакту з харчовими продуктами                                      | **show English**. МОЗ № 2373 («для контакту з харчовими продуктами»). |
+| leach test (laboratory leach test, metal release test) | лабораторне випробування на міграцію металів                                       | Covers all metals released, not only Pb/Cd. МОЗ № 2373.               |
+| liner glaze                                            | внутрішня захисна глазур                                                           | **show English**. No source. Native check.                            |
+| contact dermatitis, barrier cream                      | контактний дерматит; захисний крем                                                 | Standard medical terms.                                               |
+| infrared (IR), IR-rated welding glasses, shade 3       | інфрачервоне випромінювання (ІЧ); зварювальні окуляри з захистом від ІЧ, ступінь 3 | Standard safety term. Native check.                                   |
+| combustible, clearance, dedicated circuit              | горючий; безпечна відстань; окрема лінія живлення                                  | Standard fire/electrical safety.                                      |
 
 ### 2.8 The app's own words
 
-| English                                                                                | Ukrainian                                                                                           | Notes                                    |
-| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| recipe (Recipes)                                                                       | рецепт (Рецепти)                                                                                    | Main record.                             |
-| studio notebook (notebook)                                                             | робочий зошит майстерні (зошит)                                                                     | No source. Native check.                 |
-| material (Materials)                                                                   | матеріал (Матеріали)                                                                                |                                          |
-| My materials                                                                           | Мої матеріали                                                                                       |                                          |
-| Standard (standard materials)                                                          | Стандартні (стандартні матеріали)                                                                   |                                          |
-| library                                                                                | бібліотека матеріалів                                                                               | Not a book library; built-in list.       |
-| additive (Additives)                                                                   | добавка (Добавки)                                                                                   |                                          |
-| amount (Amount)                                                                        | кількість (Кількість)                                                                               |                                          |
-| Share                                                                                  | Частка                                                                                              | % of batch, not sharing with users.      |
-| To percent, To parts, Scale to a batch, Scale                                          | У відсотки; У частки; Масштабувати під заміс; Масштабувати                                          |                                          |
-| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | Розмір замісу; список для зважування; Зважити в; Зважити; Зважено; Проміжний підсумок; Разом       | Native check.                            |
-| Unity formula (Unity)                                                                  | Формула Зегера (Унітарна формула)                                                                   |                                          |
-| Wildcards                                                                              | Інші оксиди                                                                                         | Colorants/opacifiers column, not jokers. |
-| Compare                                                                                | Порівняти                                                                                           |                                          |
-| Save, Save and add next recipe, Save as a copy, Print                                  | Зберегти; Зберегти й додати наступний рецепт; Зберегти як копію; Друкувати                          | MS («Зберегти»).                         |
-| swap (Try modern materials and compare, Undo the swap)                                 | заміна (Спробувати сучасні матеріали й порівняти; Скасувати заміну)                                 |                                          |
-| like for like, gram for gram, one for one, pound for pound                             | один до одного; грам на грам; фунт на фунт                                                          |                                          |
-| Suggest amounts and compare                                                            | Підібрати кількості й порівняти                                                                     |                                          |
-| Replace lead (Replace lead and compare)                                                | Замінити свинець (Замінити свинець і порівняти)                                                     |                                          |
-| Match with what I have (Match and compare)                                             | Скласти з наявного (Підібрати з наявного й порівняти)                                               |                                          |
-| materials on hand (the shelf)                                                          | матеріали в наявності (полиця)                                                                      | Figurative shelf, not kiln shelf.        |
-| Materials to try, Must use                                                             | Матеріали для підбору; Обов’язково використати                                                      |                                          |
-| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | Вилучити; Дозволити більше; Додати; Використати натомість; Перерахувати; На що звернути увагу       |                                          |
-| Discontinued, Hard to get, Historical                                                  | Знято з виробництва; Важко знайти; Історичний                                                       |                                          |
-| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | Використовувати натомість; Подібний; Замінює; Також відомий як; Виробник; Небезпеки                 |                                          |
-| Kind (All kinds)                                                                       | Тип (Усі типи)                                                                                      |                                          |
-| Sold in, Where you work                                                                | Де продається; Де ви працюєте                                                                       |                                          |
-| Firing logs (firing record)                                                            | Журнали випалу (запис випалу)                                                                       |                                          |
-| field, row                                                                             | поле; рядок                                                                                         | Data field/row.                          |
-| trial (Your trial, Try it now, Discard trial)                                          | пробний режим (Ваш пробний доступ; Спробувати зараз; Скасувати пробний доступ)                      |                                          |
-| Typing amounts                                                                         | Введення чисел                                                                                      |                                          |
-| Firing (To Orton cones, By temperature, as a kiln controller's program)                | Випал (За конусами Orton; За температурою, як у програмі контролера)                                |                                          |
-| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | Густина глазурі (Питома вага; Градуси Боме; Вага пінти)                                             |                                          |
-| Light or dark, Colors                                                                  | Світла чи темна тема; Кольори                                                                       |                                          |
-| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | Одиниці маси замісу (Грами; Фунти й унції); Грами у друкованих списках                              |                                          |
-| Lead (Off, On, Turn lead on, Keep it off)                                              | Свинець (Вимкнено; Увімкнено; Увімкнути свинець; Залишити вимкненим)                                |                                          |
-| English terms (Show the English after key terms)                                       | Англійські терміни (Показувати англійський термін після ключових понять)                            |                                          |
-| Translation notice (About this translation, Suggest a correction, Read the English)    | Примітка про переклад (Про цей переклад; Запропонувати виправлення; Читати англійською)             |                                          |
-| Trash                                                                                  | Кошик                                                                                               |                                          |
-| Remove (Yes, remove), Delete my account                                                | Видалити (Так, видалити); Видалити мій обліковий запис                                              |                                          |
+| English                                                                                | Ukrainian                                                                                     | Notes                                    |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| recipe (Recipes)                                                                       | рецепт (Рецепти)                                                                              | Main record.                             |
+| studio notebook (notebook)                                                             | робочий зошит майстерні (зошит)                                                               | No source. Native check.                 |
+| material (Materials)                                                                   | матеріал (Матеріали)                                                                          |                                          |
+| My materials                                                                           | Мої матеріали                                                                                 |                                          |
+| Standard (standard materials)                                                          | Стандартні (стандартні матеріали)                                                             |                                          |
+| library                                                                                | бібліотека матеріалів                                                                         | Not a book library; built-in list.       |
+| additive (Additives)                                                                   | добавка (Добавки)                                                                             |                                          |
+| amount (Amount)                                                                        | кількість (Кількість)                                                                         |                                          |
+| Share                                                                                  | Частка                                                                                        | % of batch, not sharing with users.      |
+| To percent, To parts, Scale to a batch, Scale                                          | У відсотки; У частки; Масштабувати під заміс; Масштабувати                                    |                                          |
+| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | Розмір замісу; список для зважування; Зважити в; Зважити; Зважено; Проміжний підсумок; Разом  | Native check.                            |
+| Unity formula (Unity)                                                                  | Формула Зегера (Унітарна формула)                                                             |                                          |
+| Wildcards                                                                              | Інші оксиди                                                                                   | Colorants/opacifiers column, not jokers. |
+| Compare                                                                                | Порівняти                                                                                     |                                          |
+| Save, Save and add next recipe, Save as a copy, Print                                  | Зберегти; Зберегти й додати наступний рецепт; Зберегти як копію; Друкувати                    | MS («Зберегти»).                         |
+| swap (Try modern materials and compare, Undo the swap)                                 | заміна (Спробувати сучасні матеріали й порівняти; Скасувати заміну)                           |                                          |
+| like for like, gram for gram, one for one, pound for pound                             | один до одного; грам на грам; фунт на фунт                                                    |                                          |
+| Suggest amounts and compare                                                            | Підібрати кількості й порівняти                                                               |                                          |
+| Replace lead (Replace lead and compare)                                                | Замінити свинець (Замінити свинець і порівняти)                                               |                                          |
+| Match with what I have (Match and compare)                                             | Скласти з наявного (Підібрати з наявного й порівняти)                                         |                                          |
+| materials on hand (the shelf)                                                          | матеріали в наявності (полиця)                                                                | Figurative shelf, not kiln shelf.        |
+| Materials to try, Must use                                                             | Матеріали для підбору; Обов’язково використати                                                |                                          |
+| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | Вилучити; Дозволити більше; Додати; Використати натомість; Перерахувати; На що звернути увагу |                                          |
+| Discontinued, Hard to get, Historical                                                  | Знято з виробництва; Важко знайти; Історичний                                                 |                                          |
+| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | Використовувати натомість; Подібний; Замінює; Також відомий як; Виробник; Небезпеки           |                                          |
+| Kind (All kinds)                                                                       | Тип (Усі типи)                                                                                |                                          |
+| Sold in, Where you work                                                                | Де продається; Де ви працюєте                                                                 |                                          |
+| Firing logs (firing record)                                                            | Журнали випалу (запис випалу)                                                                 |                                          |
+| field, row                                                                             | поле; рядок                                                                                   | Data field/row.                          |
+| trial (Your trial, Try it now, Discard trial)                                          | пробний режим (Ваш пробний доступ; Спробувати зараз; Скасувати пробний доступ)                |                                          |
+| Typing amounts                                                                         | Введення чисел                                                                                |                                          |
+| Firing (To Orton cones, By temperature, as a kiln controller's program)                | Випал (За конусами Orton; За температурою, як у програмі контролера)                          |                                          |
+| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | Густина глазурі (Питома вага; Градуси Боме; Вага пінти)                                       |                                          |
+| Light or dark, Colors                                                                  | Світла чи темна тема; Кольори                                                                 |                                          |
+| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | Одиниці маси замісу (Грами; Фунти й унції); Грами у друкованих списках                        |                                          |
+| Lead (Off, On, Turn lead on, Keep it off)                                              | Свинець (Вимкнено; Увімкнено; Увімкнути свинець; Залишити вимкненим)                          |                                          |
+| English terms (Show the English after key terms)                                       | Англійські терміни (Показувати англійський термін після ключових понять)                      |                                          |
+| Translation notice (About this translation, Suggest a correction, Read the English)    | Примітка про переклад (Про цей переклад; Запропонувати виправлення; Читати англійською)       |                                          |
+| Trash                                                                                  | Кошик                                                                                         |                                          |
+| Remove (Yes, remove), Delete my account                                                | Видалити (Так, видалити); Видалити мій обліковий запис                                        |                                          |
 
 ### 2.9 Signing in
 
-| English          | Ukrainian                      | Notes                              |
-| ---------------- | ------------------------------ | ---------------------------------- |
-| two-step sign-in | двоетапна перевірка            | Google («Двоетапна перевірка»), MS.|
-| authenticator app| додаток-автентифікатор         | Google («Google Authenticator»).   |
-| setup key        | ключ налаштування              | No source. Native check.           |
-| QR code          | QR-код                         | Standard Ukrainian software term.  |
-| passkey          | ключ доступу (passkey)         | Google / Apple Ukrainian.          |
-| recovery code    | резервний код                  | Google («резервні коди»).          |
-| security key     | ключ безпеки                   | Google («ключ безпеки»).           |
-| sign in          | увійти                         | MS («Увійти»).                     |
-| sign out         | вийти                          | MS («Вийти»).                      |
-| account          | обліковий запис                | MS / Google («обліковий запис»).   |
-| password         | пароль                         | MS / Google.                       |
-| trusted device   | довірений пристрій             | Google / Apple Ukrainian.          |
+| English           | Ukrainian              | Notes                               |
+| ----------------- | ---------------------- | ----------------------------------- |
+| two-step sign-in  | двоетапна перевірка    | Google («Двоетапна перевірка»), MS. |
+| authenticator app | додаток-автентифікатор | Google («Google Authenticator»).    |
+| setup key         | ключ налаштування      | No source. Native check.            |
+| QR code           | QR-код                 | Standard Ukrainian software term.   |
+| passkey           | ключ доступу (passkey) | Google / Apple Ukrainian.           |
+| recovery code     | резервний код          | Google («резервні коди»).           |
+| security key      | ключ безпеки           | Google («ключ безпеки»).            |
+| sign in           | увійти                 | MS («Увійти»).                      |
+| sign out          | вийти                  | MS («Вийти»).                       |
+| account           | обліковий запис        | MS / Google («обліковий запис»).    |
+| password          | пароль                 | MS / Google.                        |
+| trusted device    | довірений пристрій     | Google / Apple Ukrainian.           |
 
 ## 3. Never translated
 

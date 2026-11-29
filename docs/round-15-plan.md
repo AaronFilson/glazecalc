@@ -53,5 +53,11 @@ Not separate translations: Arabic dialects (Modern Standard Arabic covers them),
 - [x] Add the 15a languages to `docs/translations/process/wave.js` (shops, termbank, kilns, law, terms, poison and other research fields, per language).
 - [x] Add each to `lib/regions/languages.js` (live: false), `lib/regions/groups.js`, and the region's language list where its country is in the app (`as` in `IN`, `xh` in `ZA`, `fil`/`ceb` in `PH`, `pa-Arab`/`sd` in `PK`, `rw` in `RW`, `sn` in `ZW`).
 - [x] Generate glossary prompts (`make-glossary-prompts.js`) and write each style sheet from sourced terms.
-- [ ] Translate, review, make consistent, back-translate, then go live one language at a time.
+- [ ] Translate, review, make consistent, back-translate, then go live one language at a time (all 8 Round 15a languages translated, reviewed, and safety back-translated; waiting on native reading and go-live).
 - [x] Pilot sourcing check for Bhojpuri and Saraiki (both deferred — no sourced ceramics/chemistry glossaries online; see `docs/round-15-follow-up.md#pilots`).
+
+## Checklist: 15b, first part
+
+- [x] Add the 15b languages (`uk`, `he`, `hy`, `ku`, `ckb`) to `docs/translations/process/wave.js`, `lib/regions/languages.js` (`live: false`), `lib/regions/groups.js`, and `'ku'` to `TR` in `lib/regions/index.js`.
+- [x] Write initial style sheets (`docs/translations/{uk,he,hy,ku,ckb}.md`) from sourced terms.
+- [ ] Translate, review, make consistent, back-translate, build region data (`UA`, `IL`, `AM`, `IQ`/`IR`/`SY`), and go live one language at a time.

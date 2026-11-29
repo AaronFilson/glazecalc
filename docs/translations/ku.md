@@ -46,7 +46,7 @@ Sentence case everywhere (first word and proper names capitalised; no English Ti
 - **Comma, question mark, colon**: `,` `?` `:` (no space before them; one space after).
 - **Quotation marks**: `«…»` or `“…”` consistently (keep quotes around `"boron blue"` / `“şînê boronê”`). Never wrap UI button names in quotes unnecessarily.
 - **Apostrophe**: typographic `’` only in foreign names if needed; Kurmanji words do not use apostrophes. Write straight `''` only where README requires (before `{`, `}` or `#`, and in `safety`, `regions`, `records`).
-- **Dashes and ranges**: en dash `–` without spaces between figures (`1222–1240 °C`, `konî 06–04`, `1–3%`); spaced en dash ` – ` inside sentences.
+- **Dashes and ranges**: en dash `–` without spaces between figures (`1222–1240 °C`, `konî 06–04`, `1–3%`); spaced en dash `–` inside sentences.
 - **Oblique case, ezafe, and placeholders**: in Kurmanji, nouns take oblique endings (`-ê`, `-î`, `-an`) and ezafe linkers (`-a`, `-ê`, `-ên`). Never attach an oblique or ezafe suffix directly to `{name}`, `{region}`, `{count}`, or a trade name (`{name}-ê` is forbidden). Put an inflected generic noun before the placeholder or trade name: `reçeteya {name}`, `ji bo herêma {region}`, `frîta Ferro 3134`. Never call `{region}` a country (`welat`): always say **herêm** (Hong Kong is a region, not a country).
 
 ### Numbers and units
@@ -101,7 +101,7 @@ Türkiye (`TR`) follows EU food-contact ceramic rules via **Türk Gıda Kodeksi 
 
 ### Pitfalls
 
-- **Glaze vs enamel vs varnish**: no attested Kurmanji glaze word was found in `ku.wikipedia`; use the English loanword **glaze** (**show English**; **No source; Native check** vs Arabic-derived *mîna* / *cîla*). Never **emay** (enamel on metal) or **vernîk** (varnish).
+- **Glaze vs enamel vs varnish**: no attested Kurmanji glaze word was found in `ku.wikipedia`; use the English loanword **glaze** (**show English**; **No source; Native check** vs Arabic-derived _mîna_ / _cîla_). Never **emay** (enamel on metal) or **vernîk** (varnish).
 - **Frit vs flux**: **frît (frit)** (factory glass) vs **helîner (flux)** (melting oxide). Both **No source; Native check**.
 - **Kiln vs oven**: **firin / firina seramîkê** (kiln, attested in Kurmanji craft overview) vs **firina nan / tendûr / firina metbexê** (kitchen/bread oven).
 - **Bisque vs raw**: **pêjandina bîskwîtê (bisque)** (**show English**) vs **xav / nepêjandî** (raw, unfired).
@@ -116,318 +116,318 @@ Türkiye (`TR`) follows EU food-contact ceramic rules via **Türk Gıda Kodeksi 
 
 ### 2.1 Glaze and its chemistry
 
-| English                                      | Kurmanji Kurdish                                  | Notes                                                          |
-| -------------------------------------------- | ------------------------------------------------- | -------------------------------------------------------------- |
-| glaze                                        | glaze (rûpûşa camî)                              | **show English**. No source. Native check.                     |
-| glass former                                 | çêkerê camê (glass former)                        | **show English**. No source. Native check.                     |
-| flux                                         | helîner (flux)                                    | **show English**. No source. Native check.                     |
-| stabilizer                                   | sabîtker (stabilizer)                             | **show English**. No source. Native check.                     |
-| oxide                                        | oksîd                                             | ku.wikipedia / craft overview («oksîdên hesin»).               |
-| R₂O and RO                                   | R₂O û RO                                          | Symbols never translated.                                      |
-| alkali, alkaline                             | alkalî; alkalîn                                   | No source. Native check.                                       |
-| unity molecular formula (UMF)                | formula yekîtiyê (UMF / formula Seger)            | **show English**. No source. Native check.                     |
-| unity                                        | yekîtî                                            | No source. Native check.                                       |
-| limit formula (target formula)               | formula sînor (formula armanc)                    | **show English**. No source; not a legal limit. Native check.  |
-| silica to alumina ratio                      | rêjeya sîlîka û alûmînayê                         | **show English**. No source. Native check.                     |
-| flux balance                                 | hevsengiya helîneran                              | No source. Native check.                                       |
-| oxide analysis (analysis, chemical analysis) | analîza oksîdan (analîza kîmyewî)                 | No source. Native check.                                       |
-| formula (raw formula, fired)                 | formûl (formûla xav, formûla pêjandî)             | No source. Native check.                                       |
-| loss on ignition (LOI)                       | windabûna di şewitandinê de (LOI)                 | **show English**. No source. Native check.                     |
-| mole                                         | mol                                               | Standard SI unit.                                              |
-| molecular weight                             | giraniya molekulî                                 | No source. Native check.                                       |
-| equivalent weight, fired weight              | giraniya hevber; giraniya piştî pêjandinê         | No source. Native check.                                       |
-| melt (noun)                                  | heliyayî (helîn)                                  | No source. Native check.                                       |
-| thermal expansion (expansion)                | firehbûna termal (firehbûn)                       | **show English**. No source. Native check.                     |
-| stiff, fluid, runny (viscosity)              | hişk; herikbar; ron (vîskozîte)                   | No source. Native check.                                       |
-| raw, fired                                   | xav; pêjandî                                      | No source. Native check.                                       |
-| gloss, satin, matte                          | biriqok; satîn; mat                               | No source. Native check.                                       |
-| opaque, transparent, translucent, clear      | neşefaf; şefaf; nîvşefaf; bêreng û şefaf          | No source. Native check.                                       |
-| stable, durable                              | sabît; berxwedêr                                  | ku.wikipedia («berxwedêr»).                                    |
-| crystals, crystalline                        | krîstal; krîstalî                                 | No source. Native check.                                       |
-| boron blue                                   | “şînê boronê”                                     | Keep quotes. No source. Native check.                          |
-| celadon                                      | seladon (celadon)                                 | No source. Native check.                                       |
-| tenmoku (temmoku)                            | tenmoku                                           | Japanese loanword.                                             |
+| English                                      | Kurmanji Kurdish                          | Notes                                                         |
+| -------------------------------------------- | ----------------------------------------- | ------------------------------------------------------------- |
+| glaze                                        | glaze (rûpûşa camî)                       | **show English**. No source. Native check.                    |
+| glass former                                 | çêkerê camê (glass former)                | **show English**. No source. Native check.                    |
+| flux                                         | helîner (flux)                            | **show English**. No source. Native check.                    |
+| stabilizer                                   | sabîtker (stabilizer)                     | **show English**. No source. Native check.                    |
+| oxide                                        | oksîd                                     | ku.wikipedia / craft overview («oksîdên hesin»).              |
+| R₂O and RO                                   | R₂O û RO                                  | Symbols never translated.                                     |
+| alkali, alkaline                             | alkalî; alkalîn                           | No source. Native check.                                      |
+| unity molecular formula (UMF)                | formula yekîtiyê (UMF / formula Seger)    | **show English**. No source. Native check.                    |
+| unity                                        | yekîtî                                    | No source. Native check.                                      |
+| limit formula (target formula)               | formula sînor (formula armanc)            | **show English**. No source; not a legal limit. Native check. |
+| silica to alumina ratio                      | rêjeya sîlîka û alûmînayê                 | **show English**. No source. Native check.                    |
+| flux balance                                 | hevsengiya helîneran                      | No source. Native check.                                      |
+| oxide analysis (analysis, chemical analysis) | analîza oksîdan (analîza kîmyewî)         | No source. Native check.                                      |
+| formula (raw formula, fired)                 | formûl (formûla xav, formûla pêjandî)     | No source. Native check.                                      |
+| loss on ignition (LOI)                       | windabûna di şewitandinê de (LOI)         | **show English**. No source. Native check.                    |
+| mole                                         | mol                                       | Standard SI unit.                                             |
+| molecular weight                             | giraniya molekulî                         | No source. Native check.                                      |
+| equivalent weight, fired weight              | giraniya hevber; giraniya piştî pêjandinê | No source. Native check.                                      |
+| melt (noun)                                  | heliyayî (helîn)                          | No source. Native check.                                      |
+| thermal expansion (expansion)                | firehbûna termal (firehbûn)               | **show English**. No source. Native check.                    |
+| stiff, fluid, runny (viscosity)              | hişk; herikbar; ron (vîskozîte)           | No source. Native check.                                      |
+| raw, fired                                   | xav; pêjandî                              | No source. Native check.                                      |
+| gloss, satin, matte                          | biriqok; satîn; mat                       | No source. Native check.                                      |
+| opaque, transparent, translucent, clear      | neşefaf; şefaf; nîvşefaf; bêreng û şefaf  | No source. Native check.                                      |
+| stable, durable                              | sabît; berxwedêr                          | ku.wikipedia («berxwedêr»).                                   |
+| crystals, crystalline                        | krîstal; krîstalî                         | No source. Native check.                                      |
+| boron blue                                   | “şînê boronê”                             | Keep quotes. No source. Native check.                         |
+| celadon                                      | seladon (celadon)                         | No source. Native check.                                      |
+| tenmoku (temmoku)                            | tenmoku                                   | Japanese loanword.                                            |
 
 ### 2.2 Materials and oxides
 
-| English                                           | Kurmanji Kurdish                                          | Notes                                                      |
-| ------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- |
-| silica (SiO₂)                                     | sîlîka (SiO₂)                                             | **show English**. ku.wikipedia («silîka»). Not sîlîkon.    |
-| alumina (Al₂O₃)                                   | alûmîna (Al₂O₃)                                           | No source. Native check.                                   |
-| boron (B₂O₃)                                      | boron (B₂O₃)                                              | No source. Native check.                                   |
-| potash (K₂O)                                      | potas (oksîda potasyûmê, K₂O)                             | **show English**. No source. Native check.                 |
-| soda (Na₂O)                                       | soda (oksîda sodyûmê, Na₂O)                               | **show English**. No source. Native check.                 |
-| lithium (Li₂O)                                    | lîtyûm (Li₂O)                                             | No source. Native check.                                   |
-| calcium, lime (CaO)                               | kalsiyûm; oksîda kalsiyûmê (CaO)                          | Avoid «kils» alone for CaO. Native check.                  |
-| magnesium, magnesia (MgO)                         | magnezyûm; magnezya (MgO)                                 | No source. Native check.                                   |
-| barium (BaO), barium carbonate                    | baryûm (BaO); karbonata baryûmê                           | No source. Native check.                                   |
-| strontium (SrO)                                   | stronsiyûm (SrO)                                          | No source. Native check.                                   |
-| zinc (ZnO), zinc oxide                            | çînko (ZnO); oksîda çînkoyê                               | No source. Native check.                                   |
-| lead (PbO)                                        | risas (qurşûn, PbO)                                       | No source. Keep (PbO). Native check.                       |
-| iron (red iron oxide, black iron oxide)           | hesin (oksîda hesinê sor, oksîda hesinê reş)              | Craft overview («oksîdên hesin»).                          |
-| titanium, titania (TiO₂)                          | tîtanyûm; oksîda tîtanyûmê (TiO₂)                         | No source. Native check.                                   |
-| raw materials (materials)                         | madeyên xav (made)                                        | No source. Native check.                                   |
-| feldspar (spar)                                   | feldspar                                                  | **show English**. No source. Native check.                 |
-| potash feldspar, soda feldspar                    | feldspara potasyûmê; feldspara sodyûmê                    | No source. Native check.                                   |
-| nepheline syenite                                 | nefelîn siyenît                                           | **show English**. No source. Native check.                 |
-| Cornish stone (Cornwall stone, china stone)       | kevirê Cornwall (Cornish stone)                           | No source. Native check.                                   |
-| kaolin (UK: china clay)                           | kaolîn (herîya spî)                                       | **show English**. No source. Native check.                 |
-| calcined                                          | kalsînekirî (pêjandî)                                     | No source. Native check.                                   |
-| ball clay                                         | ball clay (herîya plastîk)                                | **show English**. No source. Native check.                 |
-| bentonite                                         | bentonît                                                  | No source. Native check.                                   |
-| slip clay                                         | herîya slipê (slip clay)                                  | No source. Native check.                                   |
-| whiting                                           | tebeşîr (karbonata kalsiyûmê, whiting)                    | **show English**. No source. Not kils. Native check.       |
-| dolomite, talc                                    | dolomît; talk                                             | No source. Native check.                                   |
-| wollastonite                                      | wolastonît                                                | No source. Native check.                                   |
-| flint                                             | kevirê çaxmaq (flint)                                     | **show English**. No source. Native check.                 |
-| quartz (free quartz, free silica)                 | kwartz (kwartza azad, sîlîkaya azad)                      | No source. Native check.                                   |
-| frit                                              | frît (frit)                                               | **show English**. No source. Native check.                 |
-| raw borates (borax, colemanite, ulexite)          | boratên xav (boraks, kolemanît, ûleksît)                  | No source. Native check.                                   |
-| soda ash, bone ash, wood ash                      | sodaya kalsînekirî; xweliya hestiyan; xweliya daran       | No source. Native check.                                   |
-| colorant                                          | rengdêr (colorant)                                        | **show English**. No source. Native check.                 |
-| stain                                             | pîgment (stain)                                           | **show English**. No source. Native check.                 |
-| cobalt, copper, chrome, manganese, nickel         | kobalt; sifir (mis); krom; manganez; nîkel                | No source. Native check.                                   |
-| rutile                                            | rûtîl                                                     | No source. Native check.                                   |
-| opacifier                                         | neşefafker (opacifier)                                    | No source. Native check.                                   |
-| zircon                                            | zîrkon                                                    | No source. Native check.                                   |
-| suspender                                         | madeya ragirtinê (suspender)                              | No source. Native check.                                   |
-| refractory                                        | berxwedêrê germê                                          | No source. Native check.                                   |
-| softening point, half-sphere point (fusion, flow) | xala nermbûnê; xala nîvkureyê (helîn, herikîn)            | No source. Native check.                                   |
-| substitute (stand-in, replacement)                | cîgir (alternatîf)                                        | No source.                                                 |
+| English                                           | Kurmanji Kurdish                                    | Notes                                                   |
+| ------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------- |
+| silica (SiO₂)                                     | sîlîka (SiO₂)                                       | **show English**. ku.wikipedia («silîka»). Not sîlîkon. |
+| alumina (Al₂O₃)                                   | alûmîna (Al₂O₃)                                     | No source. Native check.                                |
+| boron (B₂O₃)                                      | boron (B₂O₃)                                        | No source. Native check.                                |
+| potash (K₂O)                                      | potas (oksîda potasyûmê, K₂O)                       | **show English**. No source. Native check.              |
+| soda (Na₂O)                                       | soda (oksîda sodyûmê, Na₂O)                         | **show English**. No source. Native check.              |
+| lithium (Li₂O)                                    | lîtyûm (Li₂O)                                       | No source. Native check.                                |
+| calcium, lime (CaO)                               | kalsiyûm; oksîda kalsiyûmê (CaO)                    | Avoid «kils» alone for CaO. Native check.               |
+| magnesium, magnesia (MgO)                         | magnezyûm; magnezya (MgO)                           | No source. Native check.                                |
+| barium (BaO), barium carbonate                    | baryûm (BaO); karbonata baryûmê                     | No source. Native check.                                |
+| strontium (SrO)                                   | stronsiyûm (SrO)                                    | No source. Native check.                                |
+| zinc (ZnO), zinc oxide                            | çînko (ZnO); oksîda çînkoyê                         | No source. Native check.                                |
+| lead (PbO)                                        | risas (qurşûn, PbO)                                 | No source. Keep (PbO). Native check.                    |
+| iron (red iron oxide, black iron oxide)           | hesin (oksîda hesinê sor, oksîda hesinê reş)        | Craft overview («oksîdên hesin»).                       |
+| titanium, titania (TiO₂)                          | tîtanyûm; oksîda tîtanyûmê (TiO₂)                   | No source. Native check.                                |
+| raw materials (materials)                         | madeyên xav (made)                                  | No source. Native check.                                |
+| feldspar (spar)                                   | feldspar                                            | **show English**. No source. Native check.              |
+| potash feldspar, soda feldspar                    | feldspara potasyûmê; feldspara sodyûmê              | No source. Native check.                                |
+| nepheline syenite                                 | nefelîn siyenît                                     | **show English**. No source. Native check.              |
+| Cornish stone (Cornwall stone, china stone)       | kevirê Cornwall (Cornish stone)                     | No source. Native check.                                |
+| kaolin (UK: china clay)                           | kaolîn (herîya spî)                                 | **show English**. No source. Native check.              |
+| calcined                                          | kalsînekirî (pêjandî)                               | No source. Native check.                                |
+| ball clay                                         | ball clay (herîya plastîk)                          | **show English**. No source. Native check.              |
+| bentonite                                         | bentonît                                            | No source. Native check.                                |
+| slip clay                                         | herîya slipê (slip clay)                            | No source. Native check.                                |
+| whiting                                           | tebeşîr (karbonata kalsiyûmê, whiting)              | **show English**. No source. Not kils. Native check.    |
+| dolomite, talc                                    | dolomît; talk                                       | No source. Native check.                                |
+| wollastonite                                      | wolastonît                                          | No source. Native check.                                |
+| flint                                             | kevirê çaxmaq (flint)                               | **show English**. No source. Native check.              |
+| quartz (free quartz, free silica)                 | kwartz (kwartza azad, sîlîkaya azad)                | No source. Native check.                                |
+| frit                                              | frît (frit)                                         | **show English**. No source. Native check.              |
+| raw borates (borax, colemanite, ulexite)          | boratên xav (boraks, kolemanît, ûleksît)            | No source. Native check.                                |
+| soda ash, bone ash, wood ash                      | sodaya kalsînekirî; xweliya hestiyan; xweliya daran | No source. Native check.                                |
+| colorant                                          | rengdêr (colorant)                                  | **show English**. No source. Native check.              |
+| stain                                             | pîgment (stain)                                     | **show English**. No source. Native check.              |
+| cobalt, copper, chrome, manganese, nickel         | kobalt; sifir (mis); krom; manganez; nîkel          | No source. Native check.                                |
+| rutile                                            | rûtîl                                               | No source. Native check.                                |
+| opacifier                                         | neşefafker (opacifier)                              | No source. Native check.                                |
+| zircon                                            | zîrkon                                              | No source. Native check.                                |
+| suspender                                         | madeya ragirtinê (suspender)                        | No source. Native check.                                |
+| refractory                                        | berxwedêrê germê                                    | No source. Native check.                                |
+| softening point, half-sphere point (fusion, flow) | xala nermbûnê; xala nîvkureyê (helîn, herikîn)      | No source. Native check.                                |
+| substitute (stand-in, replacement)                | cîgir (alternatîf)                                  | No source.                                              |
 
 ### 2.3 Clay, ware and firing stages
 
-| English                         | Kurmanji Kurdish                                  | Notes                                                 |
-| --------------------------------- | ------------------------------------------------- | ----------------------------------------------------- |
-| clay body (body)                | laşê heriyê (clay body)                           | **show English**. No source. Native check.            |
-| ware (pot, piece)               | firaxên heriyê (kûze, parçe)                      | ku.wikipedia («kûze»).                                |
-| functional ware                 | firaxên bikaranînê (firaxên xwarinê)              | No source. Native check.                              |
-| hollowware, flatware            | firaxên kûr; firaxên pehn                         | No source. Native check.                              |
-| earthenware                     | firaxên heriyê (earthenware)                      | **show English**. No source. Native check.            |
-| stoneware                       | stoneware (seramîka kevirîn)                      | **show English**. No source. Native check.            |
-| porcelain                       | porselen (fexfûr)                                 | ku.wikipedia («fexfûr», «Porselen»).                  |
-| vitreous, vitrification         | wek camê; camîbûn                                 | No source. Native check.                              |
-| porous, porosity                | kunikdar; kunikdarî                               | No source. Native check.                              |
-| mature, maturity                | gihîştî; gihîştin                                 | No source. Native check.                              |
-| plastic, plasticity             | nerm û şiklgir; şiklgirî                          | Craft overview («nerm e û şikl digire»).              |
-| greenware                       | firaxên xav (nepêjandî)                           | **show English**. No source. Native check.            |
-| leather-hard                    | nîvhişk (mîna çerm)                               | No source. Native check.                              |
-| bone dry                        | bi temamî hişk                                    | No source. Native check.                              |
-| bisque (UK: biscuit)            | bîskwît (pêjandina yekem, bisque)                 | **show English**. No source. Native check.            |
-| glaze firing (UK: glost firing) | pêjandina glazeyê (glaze firing)                  | **show English**. No source. Native check.            |
-| once-firing (single firing)     | pêjandina yekcarî                                 | **show English**. No source. Native check.            |
-| slip                            | heriya avî (slip)                                 | No source. Native check.                              |
-| engobe                          | engob                                             | No source. Native check.                              |
-| underglaze                      | rengê bin-glazeyê (underglaze)                    | No source. Native check.                              |
-| foot                            | binê firaxê (ling)                                | No source. Native check.                              |
-| low fire, mid fire, high fire   | pêjandina nizm; pêjandina navîn; pêjandina bilind | No source. Native check.                              |
-| raku                            | rakû                                              | Japanese loanword.                                    |
+| English                         | Kurmanji Kurdish                                  | Notes                                      |
+| ------------------------------- | ------------------------------------------------- | ------------------------------------------ |
+| clay body (body)                | laşê heriyê (clay body)                           | **show English**. No source. Native check. |
+| ware (pot, piece)               | firaxên heriyê (kûze, parçe)                      | ku.wikipedia («kûze»).                     |
+| functional ware                 | firaxên bikaranînê (firaxên xwarinê)              | No source. Native check.                   |
+| hollowware, flatware            | firaxên kûr; firaxên pehn                         | No source. Native check.                   |
+| earthenware                     | firaxên heriyê (earthenware)                      | **show English**. No source. Native check. |
+| stoneware                       | stoneware (seramîka kevirîn)                      | **show English**. No source. Native check. |
+| porcelain                       | porselen (fexfûr)                                 | ku.wikipedia («fexfûr», «Porselen»).       |
+| vitreous, vitrification         | wek camê; camîbûn                                 | No source. Native check.                   |
+| porous, porosity                | kunikdar; kunikdarî                               | No source. Native check.                   |
+| mature, maturity                | gihîştî; gihîştin                                 | No source. Native check.                   |
+| plastic, plasticity             | nerm û şiklgir; şiklgirî                          | Craft overview («nerm e û şikl digire»).   |
+| greenware                       | firaxên xav (nepêjandî)                           | **show English**. No source. Native check. |
+| leather-hard                    | nîvhişk (mîna çerm)                               | No source. Native check.                   |
+| bone dry                        | bi temamî hişk                                    | No source. Native check.                   |
+| bisque (UK: biscuit)            | bîskwît (pêjandina yekem, bisque)                 | **show English**. No source. Native check. |
+| glaze firing (UK: glost firing) | pêjandina glazeyê (glaze firing)                  | **show English**. No source. Native check. |
+| once-firing (single firing)     | pêjandina yekcarî                                 | **show English**. No source. Native check. |
+| slip                            | heriya avî (slip)                                 | No source. Native check.                   |
+| engobe                          | engob                                             | No source. Native check.                   |
+| underglaze                      | rengê bin-glazeyê (underglaze)                    | No source. Native check.                   |
+| foot                            | binê firaxê (ling)                                | No source. Native check.                   |
+| low fire, mid fire, high fire   | pêjandina nizm; pêjandina navîn; pêjandina bilind | No source. Native check.                   |
+| raku                            | rakû                                              | Japanese loanword.                         |
 
 ### 2.4 Kilns, cones and firing
 
-| English                                                                     | Kurmanji Kurdish                                                                         | Notes                                               |
-| --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | --------------------------------------------------- |
-| electric kiln, gas kiln, manual kiln                                        | firina elektrîkê; firina gazê; firina bi destan                                          | Craft overview («Firina seramîkê»). Not firina nan. |
-| firing, fire (verb), load                                                   | pêjandin; pêjandin (fîêl); barkirin                                                      | Craft overview («pêjandin»).                        |
-| kiln shelf (shelf)                                                          | refa firinê                                                                              | No source. Native check.                            |
-| element                                                                     | têla germkirinê                                                                          | No source. Native check.                            |
-| cone (pyrometric cone)                                                      | konîya pîrometrîk (konî)                                                                 | **show English**. No source. Native check.          |
-| cone number, cone chart                                                     | hejmara konîyê; tabloya konîyan                                                          | No source. Native check.                            |
+| English                                                                     | Kurmanji Kurdish                                                                        | Notes                                               |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| electric kiln, gas kiln, manual kiln                                        | firina elektrîkê; firina gazê; firina bi destan                                         | Craft overview («Firina seramîkê»). Not firina nan. |
+| firing, fire (verb), load                                                   | pêjandin; pêjandin (fîêl); barkirin                                                     | Craft overview («pêjandin»).                        |
+| kiln shelf (shelf)                                                          | refa firinê                                                                             | No source. Native check.                            |
+| element                                                                     | têla germkirinê                                                                         | No source. Native check.                            |
+| cone (pyrometric cone)                                                      | konîya pîrometrîk (konî)                                                                | **show English**. No source. Native check.          |
+| cone number, cone chart                                                     | hejmara konîyê; tabloya konîyan                                                         | No source. Native check.                            |
 | self-supporting, large and small (junior) cones, bars                       | konîyên xweragir; konîyên mezin û biçûk; şivik                                          | No source. Native check.                            |
-| witness cone                                                                | konîya şahid (witness cone)                                                              | **show English**. No source. Native check.          |
-| cone pack                                                                   | koma sê konîyan (cone pack)                                                              | **show English**. No source. Native check.          |
-| guide cone, firing cone, guard cone                                         | konîya rêber; konîya pêjandinê; konîya parêzger                                          | No source. Native check.                            |
-| heatwork                                                                    | karê germahiyê (heatwork)                                                                | **show English**. No source. Native check.          |
-| heating rate (rate, climb), peak                                            | leza germkirinê; germahiya herî bilind                                                   | No source. Native check.                            |
-| ramp                                                                        | gava germkirinê (ramp)                                                                   | **show English**. No source. Native check.          |
-| hold (soak)                                                                 | rawestandin li ser germahiyê (hold)                                                       | **show English**. No source. Native check.          |
-| schedule (firing schedule, program, preset, segment)                        | bernameya pêjandinê (bername, mîhengê amade, beş)                                        | No source. Native check.                            |
-| controller                                                                  | kontrolker                                                                               | No source. Native check.                            |
-| cone offset (offset)                                                        | guherandina konîyê (offset)                                                              | No source. Native check.                            |
-| kiln sitter (Kiln-Sitter, sitter)                                           | guhêzerê mekanîkî Kiln-Sitter                                                            | **show English**. No source. Native check.          |
-| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | şivika hestiyar; çeng; giranî; plakaya tetikê; piştgirên konîyê; lûle; pîvana pêjandinê  | No source. Native check.                            |
-| limit timer                                                                 | demjimêra sînor                                                                          | No source. Native check.                            |
-| infinite switch (Off, Low, Medium, High)                                    | guhêzerê bêdawî (Off, Low, Medium, High)                                                 | No source. Native check.                            |
-| pyrometer, thermocouple                                                     | pîrometre; termokupl                                                                     | No source. Native check.                            |
-| peephole (spy hole)                                                         | qula nihêrînê                                                                            | No source. Native check.                            |
-| vent, downdraft vent, hood vent                                             | hewayên firinê; kişandina jêrîn; dûkêş                                                   | No source. Native check.                            |
-| candling (preheat)                                                          | pêşgermkirina hêdî (preheat)                                                             | **show English**. No source. Native check.          |
-| burnout                                                                     | şewitandina madeyên organîk                                                              | No source. Native check.                            |
-| red heat, dull red                                                          | sorbûna germê; sorê tarî                                                                 | No source. Native check.                            |
-| quartz inversion                                                            | veguherîna kwartzê (quartz inversion)                                                    | **show English**. No source. Native check.          |
-| oxidation                                                                   | oksîdasyon                                                                               | **show English**. No source. Native check.          |
-| reduction                                                                   | kêmkirin (reduction)                                                                     | **show English**. No source. Native check.          |
-| atmosphere                                                                  | atmosfera firinê                                                                         | No source. Native check.                            |
-| drop-and-hold                                                               | daxistin û rawestandin (drop-and-hold)                                                   | **show English**. No source. Native check.          |
-| slow cooling (slow cool)                                                    | sarkirina hêdî                                                                           | No source. Native check.                            |
-| underfired, overfired                                                       | kêm-pêjandî; zêde-pêjandî                                                                | No source. Native check.                            |
-| kiln wash                                                                   | rûpûşa parastinê ya refên firinê                                                         | No source. Native check.                            |
-| stilt                                                                       | sêpêçka firinê (stilt)                                                                   | No source. Native check.                            |
-| cookie                                                                      | binîka heriyê ya parastinê                                                               | No source. Not biskwît. Native check.               |
-| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | konîyên Seger; konîyên Staffordshire; xelekên Bullers; şivikên Holdcroft                 | Keep proper names. Native check.                    |
-| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | derîçeya dûyê; hewaya seretayî; hewaya duyemîn; agirxane; agirên piçûk; hewa-fûrker      | Firing-log labels. No source. Native check.         |
-| Ox Probe                                                                    | pîvana oksîjenê (Ox Probe)                                                               | Firing-log label. No source. Native check.          |
-| Draw Tile                                                                   | plakaya ceribandinê ya kişandinê                                                         | Firing-log label. No source. Native check.          |
-| Delta, Temp Diff, Cones Top, Cones Bottom                                   | delta; cudahiya germahiyê; konîyên jorîn; konîyên jêrîn                                  | Firing-log labels. No source. Native check.         |
-| Salt, Soda, Sawdust                                                         | xwê; soda; hûrê daran                                                                    | Salt/soda/sawdust labels.                           |
-| Ring {n}                                                                    | Xelek {n}                                                                                | Pyrometric ring reading, not jewellery (gustîlk).   |
+| witness cone                                                                | konîya şahid (witness cone)                                                             | **show English**. No source. Native check.          |
+| cone pack                                                                   | koma sê konîyan (cone pack)                                                             | **show English**. No source. Native check.          |
+| guide cone, firing cone, guard cone                                         | konîya rêber; konîya pêjandinê; konîya parêzger                                         | No source. Native check.                            |
+| heatwork                                                                    | karê germahiyê (heatwork)                                                               | **show English**. No source. Native check.          |
+| heating rate (rate, climb), peak                                            | leza germkirinê; germahiya herî bilind                                                  | No source. Native check.                            |
+| ramp                                                                        | gava germkirinê (ramp)                                                                  | **show English**. No source. Native check.          |
+| hold (soak)                                                                 | rawestandin li ser germahiyê (hold)                                                     | **show English**. No source. Native check.          |
+| schedule (firing schedule, program, preset, segment)                        | bernameya pêjandinê (bername, mîhengê amade, beş)                                       | No source. Native check.                            |
+| controller                                                                  | kontrolker                                                                              | No source. Native check.                            |
+| cone offset (offset)                                                        | guherandina konîyê (offset)                                                             | No source. Native check.                            |
+| kiln sitter (Kiln-Sitter, sitter)                                           | guhêzerê mekanîkî Kiln-Sitter                                                           | **show English**. No source. Native check.          |
+| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | şivika hestiyar; çeng; giranî; plakaya tetikê; piştgirên konîyê; lûle; pîvana pêjandinê | No source. Native check.                            |
+| limit timer                                                                 | demjimêra sînor                                                                         | No source. Native check.                            |
+| infinite switch (Off, Low, Medium, High)                                    | guhêzerê bêdawî (Off, Low, Medium, High)                                                | No source. Native check.                            |
+| pyrometer, thermocouple                                                     | pîrometre; termokupl                                                                    | No source. Native check.                            |
+| peephole (spy hole)                                                         | qula nihêrînê                                                                           | No source. Native check.                            |
+| vent, downdraft vent, hood vent                                             | hewayên firinê; kişandina jêrîn; dûkêş                                                  | No source. Native check.                            |
+| candling (preheat)                                                          | pêşgermkirina hêdî (preheat)                                                            | **show English**. No source. Native check.          |
+| burnout                                                                     | şewitandina madeyên organîk                                                             | No source. Native check.                            |
+| red heat, dull red                                                          | sorbûna germê; sorê tarî                                                                | No source. Native check.                            |
+| quartz inversion                                                            | veguherîna kwartzê (quartz inversion)                                                   | **show English**. No source. Native check.          |
+| oxidation                                                                   | oksîdasyon                                                                              | **show English**. No source. Native check.          |
+| reduction                                                                   | kêmkirin (reduction)                                                                    | **show English**. No source. Native check.          |
+| atmosphere                                                                  | atmosfera firinê                                                                        | No source. Native check.                            |
+| drop-and-hold                                                               | daxistin û rawestandin (drop-and-hold)                                                  | **show English**. No source. Native check.          |
+| slow cooling (slow cool)                                                    | sarkirina hêdî                                                                          | No source. Native check.                            |
+| underfired, overfired                                                       | kêm-pêjandî; zêde-pêjandî                                                               | No source. Native check.                            |
+| kiln wash                                                                   | rûpûşa parastinê ya refên firinê                                                        | No source. Native check.                            |
+| stilt                                                                       | sêpêçka firinê (stilt)                                                                  | No source. Native check.                            |
+| cookie                                                                      | binîka heriyê ya parastinê                                                              | No source. Not biskwît. Native check.               |
+| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | konîyên Seger; konîyên Staffordshire; xelekên Bullers; şivikên Holdcroft                | Keep proper names. Native check.                    |
+| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | derîçeya dûyê; hewaya seretayî; hewaya duyemîn; agirxane; agirên piçûk; hewa-fûrker     | Firing-log labels. No source. Native check.         |
+| Ox Probe                                                                    | pîvana oksîjenê (Ox Probe)                                                              | Firing-log label. No source. Native check.          |
+| Draw Tile                                                                   | plakaya ceribandinê ya kişandinê                                                        | Firing-log label. No source. Native check.          |
+| Delta, Temp Diff, Cones Top, Cones Bottom                                   | delta; cudahiya germahiyê; konîyên jorîn; konîyên jêrîn                                 | Firing-log labels. No source. Native check.         |
+| Salt, Soda, Sawdust                                                         | xwê; soda; hûrê daran                                                                   | Salt/soda/sawdust labels.                           |
+| Ring {n}                                                                    | Xelek {n}                                                                               | Pyrometric ring reading, not jewellery (gustîlk).   |
 
 ### 2.5 Defects and glaze fit
 
-| English                     | Kurmanji Kurdish                         | Notes                                      |
-| --------------------------- | ---------------------------------------- | ------------------------------------------ |
-| glaze fit (fit)             | lihevkirina glaze û heriyê               | **show English**. No source. Native check. |
-| defect                      | kêmasiya pêjandinê (kêmasî)              | No source. Native check.                   |
-| crazing (craze)             | qelşên hûr (crazing)                     | **show English**. No source. Native check. |
-| crackle                     | qelşên xemilî (crackle)                  | No source. Native check.                   |
-| shivering                   | qepaxbûn û perçebûn (shivering)          | **show English**. No source. Native check. |
-| crawling (crawl)            | vekişîna glazeyê (crawling)              | **show English**. No source. Native check. |
-| pinholing (pinholes)        | kunikên derziyê (pinholes)               | **show English**. No source. Native check. |
-| blistering (blisters)       | bilbilok (peqik)                         | No source. Native check.                   |
-| running (run, runny)        | herikîna jêr                             | No source. Native check.                   |
-| devitrification             | neşefafbûna krîstalî (devitrification)   | **show English**. No source. Native check. |
-| dunting                     | şikestina germahiyê (dunting)            | **show English**. No source. Native check. |
-| leaching (leach, leachable) | derketina metalan (leaching)             | **show English**. No source. Native check. |
-| specks                      | deqên hûr                                | No source. Native check.                   |
-| milky, clouding             | şîrî; mijbûn                             | No source. Native check.                   |
-| dry, chalky                 | hişk; mîna tebeşîrê                      | No source. Native check.                   |
-| breaks (over edges)         | guherîna rengî li ser keviyan            | No source. Native check.                   |
-| flashing (flash)            | rengdayîna bi buxarê (flashing)          | No source. Native check.                   |
-| thermal shock               | şoka termal                              | No source. Native check.                   |
+| English                     | Kurmanji Kurdish                       | Notes                                      |
+| --------------------------- | -------------------------------------- | ------------------------------------------ |
+| glaze fit (fit)             | lihevkirina glaze û heriyê             | **show English**. No source. Native check. |
+| defect                      | kêmasiya pêjandinê (kêmasî)            | No source. Native check.                   |
+| crazing (craze)             | qelşên hûr (crazing)                   | **show English**. No source. Native check. |
+| crackle                     | qelşên xemilî (crackle)                | No source. Native check.                   |
+| shivering                   | qepaxbûn û perçebûn (shivering)        | **show English**. No source. Native check. |
+| crawling (crawl)            | vekişîna glazeyê (crawling)            | **show English**. No source. Native check. |
+| pinholing (pinholes)        | kunikên derziyê (pinholes)             | **show English**. No source. Native check. |
+| blistering (blisters)       | bilbilok (peqik)                       | No source. Native check.                   |
+| running (run, runny)        | herikîna jêr                           | No source. Native check.                   |
+| devitrification             | neşefafbûna krîstalî (devitrification) | **show English**. No source. Native check. |
+| dunting                     | şikestina germahiyê (dunting)          | **show English**. No source. Native check. |
+| leaching (leach, leachable) | derketina metalan (leaching)           | **show English**. No source. Native check. |
+| specks                      | deqên hûr                              | No source. Native check.                   |
+| milky, clouding             | şîrî; mijbûn                           | No source. Native check.                   |
+| dry, chalky                 | hişk; mîna tebeşîrê                    | No source. Native check.                   |
+| breaks (over edges)         | guherîna rengî li ser keviyan          | No source. Native check.                   |
+| flashing (flash)            | rengdayîna bi buxarê (flashing)        | No source. Native check.                   |
+| thermal shock               | şoka termal                            | No source. Native check.                   |
 
 ### 2.6 Making and applying glaze
 
-| English                                | Kurmanji Kurdish                                  | Notes                                                 |
-| -------------------------------------- | ------------------------------------------------- | ----------------------------------------------------- |
-| batch                                  | komeke amadekirî (batch)                          | No source. Native check.                              |
-| batch recipe                           | reçeteya giraniyê                                 | No source. Native check.                              |
-| base (base glaze), on top              | glazeya bingehîn (bingeh); li ser bingehê         | No source. Native check.                              |
-| percent, parts (parts by weight)       | ji sedî; beş (li gorî giraniyê)                   | No source. Native check.                              |
-| scale (weighing)                       | mêzîn (terazû)                                    | Not pîvandina mezinahiyê (rescaling).                 |
-| tare                                   | sifirkirina firaqê (tare)                         | No source. Native check.                              |
-| slurry                                 | şileyîya glazeyê (slurry)                         | **show English**. No source. Native check.            |
-| slake                                  | di avê de nermkirin (bê tevdan)                   | No source. Native check.                              |
-| sieve (UK also: lawn)                  | bêjing (moxil)                                    | No source. Native check.                              |
-| mesh                                   | meş (mesh)                                        | Mesh numbers never translated.                        |
-| specific gravity (SG)                  | giraniya taybet (SG)                              | **show English**. Dimensionless ratio, never kg/m³.   |
-| pint weight                            | giraniya pîntê (pînta împeratorî)                 | Historical UK unit; 568 ml.                           |
-| degrees Baumé (°Bé), hydrometer        | pileyên Baumé (°Bé); hîdrometre                   | No source. Native check.                              |
-| density (glaze density)                | tîrbûna glazeyê                                   | No source. Native check.                              |
-| thixotropy (thixotropic, gelled)       | tîksotropî (tîksotropîk, jelî)                    | **show English**. No source. Native check.            |
-| flocculant (flocculate)                | flokûlant (madeya tîrkirinê)                      | **show English**. No source. Native check.            |
-| deflocculant                           | deflokûlant (madeya ronkirinê)                    | **show English**. No source. Native check.            |
-| Epsom salts                            | xwêya Epsom (sulfata magnezyûmê)                  | No source. Native check.                              |
-| CMC gum (gum, binder, brushing medium) | benîştê CMC (CMC, girêder)                        | Keep CMC. Native check.                               |
-| suspension, settle, hard-panning       | ragirtina di avê de; rûniştin; hişkbûna li binî   | No source. Native check.                              |
-| dipping, pouring, brushing, spraying   | noqkirin; rijandin; bi firçeyê lêdan; reşandin    | No source. Native check.                              |
-| coat (coating)                         | qat (rûpûş)                                       | No source. Native check.                              |
-| wax resist                             | parastina bi şemayê (wax resist)                  | **show English**. No source. Native check.            |
-| test tile                              | plakaya ceribandinê (test tile)                   | **show English**. No source. Native check.            |
-| line blend                             | rêza ceribandina xêzî                             | **show English**. No source. Native check.            |
-| triaxial blend                         | tevliheviya sêgoşeyî (triaxial blend)             | No source. Native check.                              |
-| lot number                             | hejmara komê (Lot)                                | No source. Native check.                              |
-| technical data sheet (TDS)             | pelê agahiyên teknîkî (TDS)                       | Distinct from pelê ewlehiyê (SDS).                    |
+| English                                | Kurmanji Kurdish                                | Notes                                               |
+| -------------------------------------- | ----------------------------------------------- | --------------------------------------------------- |
+| batch                                  | komeke amadekirî (batch)                        | No source. Native check.                            |
+| batch recipe                           | reçeteya giraniyê                               | No source. Native check.                            |
+| base (base glaze), on top              | glazeya bingehîn (bingeh); li ser bingehê       | No source. Native check.                            |
+| percent, parts (parts by weight)       | ji sedî; beş (li gorî giraniyê)                 | No source. Native check.                            |
+| scale (weighing)                       | mêzîn (terazû)                                  | Not pîvandina mezinahiyê (rescaling).               |
+| tare                                   | sifirkirina firaqê (tare)                       | No source. Native check.                            |
+| slurry                                 | şileyîya glazeyê (slurry)                       | **show English**. No source. Native check.          |
+| slake                                  | di avê de nermkirin (bê tevdan)                 | No source. Native check.                            |
+| sieve (UK also: lawn)                  | bêjing (moxil)                                  | No source. Native check.                            |
+| mesh                                   | meş (mesh)                                      | Mesh numbers never translated.                      |
+| specific gravity (SG)                  | giraniya taybet (SG)                            | **show English**. Dimensionless ratio, never kg/m³. |
+| pint weight                            | giraniya pîntê (pînta împeratorî)               | Historical UK unit; 568 ml.                         |
+| degrees Baumé (°Bé), hydrometer        | pileyên Baumé (°Bé); hîdrometre                 | No source. Native check.                            |
+| density (glaze density)                | tîrbûna glazeyê                                 | No source. Native check.                            |
+| thixotropy (thixotropic, gelled)       | tîksotropî (tîksotropîk, jelî)                  | **show English**. No source. Native check.          |
+| flocculant (flocculate)                | flokûlant (madeya tîrkirinê)                    | **show English**. No source. Native check.          |
+| deflocculant                           | deflokûlant (madeya ronkirinê)                  | **show English**. No source. Native check.          |
+| Epsom salts                            | xwêya Epsom (sulfata magnezyûmê)                | No source. Native check.                            |
+| CMC gum (gum, binder, brushing medium) | benîştê CMC (CMC, girêder)                      | Keep CMC. Native check.                             |
+| suspension, settle, hard-panning       | ragirtina di avê de; rûniştin; hişkbûna li binî | No source. Native check.                            |
+| dipping, pouring, brushing, spraying   | noqkirin; rijandin; bi firçeyê lêdan; reşandin  | No source. Native check.                            |
+| coat (coating)                         | qat (rûpûş)                                     | No source. Native check.                            |
+| wax resist                             | parastina bi şemayê (wax resist)                | **show English**. No source. Native check.          |
+| test tile                              | plakaya ceribandinê (test tile)                 | **show English**. No source. Native check.          |
+| line blend                             | rêza ceribandina xêzî                           | **show English**. No source. Native check.          |
+| triaxial blend                         | tevliheviya sêgoşeyî (triaxial blend)           | No source. Native check.                            |
+| lot number                             | hejmara komê (Lot)                              | No source. Native check.                            |
+| technical data sheet (TDS)             | pelê agahiyên teknîkî (TDS)                     | Distinct from pelê ewlehiyê (SDS).                  |
 
 ### 2.7 Health and safety
 
-| English                                                | Kurmanji Kurdish                                          | Notes                                                         |
-| ------------------------------------------------------ | --------------------------------------------------------- | ------------------------------------------------------------- |
-| dust                                                   | toz                                                       | Standard Kurmanji word.                                       |
-| respirable crystalline silica (RCS)                    | sîlîkaya krîstalî ya bêhnkêş (RCS)                       | **show English**. No source. Native check.                    |
-| crystalline silica, amorphous silica, cristobalite     | sîlîkaya krîstalî; sîlîkaya amorf; krîstobalît            | No source. Native check.                                      |
-| silicosis, COPD                                        | sîlîkozîs; COPD                                           | Keep COPD. No source. Native check.                           |
-| exposure limit, action level                           | sînorê rûbirûbûnê; asta kiryarê                           | No source. Native check.                                      |
-| respirator                                             | maskeya nefesê (respirator)                               | Not amûra bêhnstandinê ya nexweşxaneyê. Native check.         |
-| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                             | Never translated.                                             |
-| half mask, powered respirator (PAPR)                   | nîvmaske; maskeya bi motor (PAPR)                         | No source. Native check.                                      |
-| fit test                                               | ceribandina guncawbûna maskeyê                            | No source. Native check.                                      |
-| HEPA vacuum (dust Class M)                             | gêzika elektrîkê ya HEPA (pola tozê Class M)              | Keep HEPA and Class M.                                        |
-| wet cleaning (wet mop, wet-wipe), dry sweeping         | paqijkirina şil; maltina hişk                             | No source. Native check.                                      |
-| local exhaust ventilation (LEV)                        | hewakêşana herêmî (LEV)                                   | **show English**. No source. Native check.                    |
-| make-up air                                            | hewaya teze ya şûngir                                     | No source. Native check.                                      |
-| spray booth (water-backed booth), overspray            | kabîna reşandinê; reşandina zêde                          | No source. Native check.                                      |
-| fumes (kiln fumes)                                     | dû û buxarên firinê                                       | No source. Native check.                                      |
-| carbon monoxide (CO), CO alarm                         | karbon monoksît (CO); alarma CO                           | Standard chemistry.                                           |
-| metal fume fever, manganism                            | tayê buxara metalan; manganîzm                            | No source. Native check.                                      |
-| safety data sheet (SDS; older: MSDS)                   | pelê agahiyên ewlehiyê (SDS)                              | No source. Native check.                                      |
-| GHS, pictogram, signal word, hazard statement          | GHS; nîşana xeterê; peyva hişyariyê; daxuyaniya xeterê    | No source. Native check.                                      |
-| Not classified                                         | Nehatiye dabeşkirin                                       | No source. Native check.                                      |
-| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC Koma 1, 2A, 2B, 3 (kanserojen)                       | Keep IARC and group numbers.                                  |
-| toxic, harmful                                         | jehrî; zirardar                                           | Keep hazard levels distinct.                                  |
-| soluble, insoluble, slightly soluble                   | dihele; nahele; hinekî dihele                             | No source. Native check.                                      |
-| swallow (ingestion), breathe in (inhalation)           | daqurtandin; bêhnkişandin                                 | No source. Native check.                                      |
-| acute, chronic                                         | tûj (akût); kronîk                                        | No source. Native check.                                      |
-| poison centre (poison line, poison control)            | navenda jehrê (xeta şêwirmendiya jehrê)                   | `TR` UZEM 114 in `lib/regions/safety.js`.                     |
-| blood lead test, blood lead reference value            | ceribandina risasê di xwînê de; nirxa referansê ya risasê | No source. Native check.                                      |
-| lead-free (leadless)                                   | bê-risas (bê qûrşûn)                                      | No source. Native check.                                      |
-| food safe (food-safe)                                  | ji bo têkiliya bi xwarinê re ewle ye (food-safe)          | **show English**. No source. Native check.                    |
-| leach test (laboratory leach test, metal release test) | ceribandina laboratuwarê ya derketina metalan             | Covers all metals released, not only Pb/Cd.                   |
-| liner glaze                                            | glazeya hundirîn a parêzger                               | **show English**. No source. Native check.                    |
-| contact dermatitis, barrier cream                      | iltîhaba çerm ji têkiliyê; krema parêzger                 | No source. Native check.                                      |
-| infrared (IR), IR-rated welding glasses, shade 3       | tîrêjên înfrasor (IR); berçavkên parêzger ên IR, pîvan 3  | No source. Native check.                                      |
-| combustible, clearance, dedicated circuit              | şewatbar; dûrahiya ewle; xeta elektrîkê ya taybet         | No source. Native check.                                      |
+| English                                                | Kurmanji Kurdish                                          | Notes                                                 |
+| ------------------------------------------------------ | --------------------------------------------------------- | ----------------------------------------------------- |
+| dust                                                   | toz                                                       | Standard Kurmanji word.                               |
+| respirable crystalline silica (RCS)                    | sîlîkaya krîstalî ya bêhnkêş (RCS)                        | **show English**. No source. Native check.            |
+| crystalline silica, amorphous silica, cristobalite     | sîlîkaya krîstalî; sîlîkaya amorf; krîstobalît            | No source. Native check.                              |
+| silicosis, COPD                                        | sîlîkozîs; COPD                                           | Keep COPD. No source. Native check.                   |
+| exposure limit, action level                           | sînorê rûbirûbûnê; asta kiryarê                           | No source. Native check.                              |
+| respirator                                             | maskeya nefesê (respirator)                               | Not amûra bêhnstandinê ya nexweşxaneyê. Native check. |
+| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                             | Never translated.                                     |
+| half mask, powered respirator (PAPR)                   | nîvmaske; maskeya bi motor (PAPR)                         | No source. Native check.                              |
+| fit test                                               | ceribandina guncawbûna maskeyê                            | No source. Native check.                              |
+| HEPA vacuum (dust Class M)                             | gêzika elektrîkê ya HEPA (pola tozê Class M)              | Keep HEPA and Class M.                                |
+| wet cleaning (wet mop, wet-wipe), dry sweeping         | paqijkirina şil; maltina hişk                             | No source. Native check.                              |
+| local exhaust ventilation (LEV)                        | hewakêşana herêmî (LEV)                                   | **show English**. No source. Native check.            |
+| make-up air                                            | hewaya teze ya şûngir                                     | No source. Native check.                              |
+| spray booth (water-backed booth), overspray            | kabîna reşandinê; reşandina zêde                          | No source. Native check.                              |
+| fumes (kiln fumes)                                     | dû û buxarên firinê                                       | No source. Native check.                              |
+| carbon monoxide (CO), CO alarm                         | karbon monoksît (CO); alarma CO                           | Standard chemistry.                                   |
+| metal fume fever, manganism                            | tayê buxara metalan; manganîzm                            | No source. Native check.                              |
+| safety data sheet (SDS; older: MSDS)                   | pelê agahiyên ewlehiyê (SDS)                              | No source. Native check.                              |
+| GHS, pictogram, signal word, hazard statement          | GHS; nîşana xeterê; peyva hişyariyê; daxuyaniya xeterê    | No source. Native check.                              |
+| Not classified                                         | Nehatiye dabeşkirin                                       | No source. Native check.                              |
+| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC Koma 1, 2A, 2B, 3 (kanserojen)                       | Keep IARC and group numbers.                          |
+| toxic, harmful                                         | jehrî; zirardar                                           | Keep hazard levels distinct.                          |
+| soluble, insoluble, slightly soluble                   | dihele; nahele; hinekî dihele                             | No source. Native check.                              |
+| swallow (ingestion), breathe in (inhalation)           | daqurtandin; bêhnkişandin                                 | No source. Native check.                              |
+| acute, chronic                                         | tûj (akût); kronîk                                        | No source. Native check.                              |
+| poison centre (poison line, poison control)            | navenda jehrê (xeta şêwirmendiya jehrê)                   | `TR` UZEM 114 in `lib/regions/safety.js`.             |
+| blood lead test, blood lead reference value            | ceribandina risasê di xwînê de; nirxa referansê ya risasê | No source. Native check.                              |
+| lead-free (leadless)                                   | bê-risas (bê qûrşûn)                                      | No source. Native check.                              |
+| food safe (food-safe)                                  | ji bo têkiliya bi xwarinê re ewle ye (food-safe)          | **show English**. No source. Native check.            |
+| leach test (laboratory leach test, metal release test) | ceribandina laboratuwarê ya derketina metalan             | Covers all metals released, not only Pb/Cd.           |
+| liner glaze                                            | glazeya hundirîn a parêzger                               | **show English**. No source. Native check.            |
+| contact dermatitis, barrier cream                      | iltîhaba çerm ji têkiliyê; krema parêzger                 | No source. Native check.                              |
+| infrared (IR), IR-rated welding glasses, shade 3       | tîrêjên înfrasor (IR); berçavkên parêzger ên IR, pîvan 3  | No source. Native check.                              |
+| combustible, clearance, dedicated circuit              | şewatbar; dûrahiya ewle; xeta elektrîkê ya taybet         | No source. Native check.                              |
 
 ### 2.8 The app's own words
 
-| English                                                                                | Kurmanji Kurdish                                                                           | Notes                                       |
-| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| recipe (Recipes)                                                                       | reçete (Reçete)                                                                            | Native check.                               |
-| studio notebook (notebook)                                                             | lênûska atolyeyê (lênûsk)                                                                  | No source. Native check.                    |
-| material (Materials)                                                                   | made (Madeyên xav)                                                                         |                                             |
-| My materials                                                                           | Madeyên min                                                                                |                                             |
-| Standard (standard materials)                                                          | Standard (madeyên standard)                                                                |                                             |
-| library                                                                                | arşîva madeyan                                                                             | Built-in list, not pirtûkxane (book library).|
-| additive (Additives)                                                                   | lêzêde (Lêzêde)                                                                            |                                             |
-| amount (Amount)                                                                        | mîqdar (Mîqdar)                                                                            |                                             |
-| Share                                                                                  | Par                                                                                        | % of batch, not sharing with others.        |
-| To percent, To parts, Scale to a batch, Scale                                          | Bibe ji sedî; Bibe beş; Li gorî komê mezin/biçûk bike; Pîvan biguherîne                    |                                             |
-| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | Mezinahiya komê; lîsteya giraniyê; Giraniyê têxe; Bipîve; Hat pîvandin; Koma berdewam; Tevî | Native check.                               |
-| Unity formula (Unity)                                                                  | Formula yekîtiyê (Yekîtî)                                                                  |                                             |
-| Wildcards                                                                              | Oksîdên din                                                                                | Colorants/opacifiers column.                |
-| Compare                                                                                | Bide ber hev                                                                               |                                             |
-| Save, Save and add next recipe, Save as a copy, Print                                  | Tomar bike; Tomar bike û reçeteya din lê zêde bike; Wek kopî tomar bike; Çap bike          | Kurmanji UI («Tomar bike»).                 |
-| swap (Try modern materials and compare, Undo the swap)                                 | guhertin (Madeyên nûjen biceribîne û bide ber hev; Guhertinê betal bike)                   |                                             |
-| like for like, gram for gram, one for one, pound for pound                             | yek bi yek; gram bi gram; pound bi pound                                                   |                                             |
-| Suggest amounts and compare                                                            | Mîqdaran pêşniyar bike û bide ber hev                                                      |                                             |
-| Replace lead (Replace lead and compare)                                                | Risasê biguherîne (Risasê biguherîne û bide ber hev)                                       |                                             |
-| Match with what I have (Match and compare)                                             | Li gorî ya li cem min biguncîne (Biguncîne û bide ber hev)                                 |                                             |
-| materials on hand (the shelf)                                                          | madeyên li ber dest (refik)                                                                | Figurative shelf, not kiln shelf.           |
-| Materials to try, Must use                                                             | Madeyên ji bo ceribandinê; Divê bikar bîne                                                 |                                             |
-| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | Derxe; Zêdetir destûr bide; Lê zêde bike; Li şûna wê bikar bîne; Dîsa hesab bike; Li çi binêre |                                         |
-| Discontinued, Hard to get, Historical                                                  | Hilberîn rawestiyaye; Zêde nayê dîtin; Dîrokî                                              |                                             |
-| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | Li şûna wê bikar bîne; Wekhev; Cîgir e ji bo; Her wiha tê gotin; Hilberîner; Xeter         |                                             |
-| Kind (All kinds)                                                                       | Cure (Hemû cure)                                                                           |                                             |
-| Sold in, Where you work                                                                | Tê firotin li; Li ku dixebitin                                                              |                                             |
-| Firing logs (firing record)                                                            | Tomarên pêjandinê (tomara pêjandinê)                                                       |                                             |
-| field, row                                                                             | qad; rêz                                                                                   |                                             |
-| trial (Your trial, Try it now, Discard trial)                                          | ceribandin (Ceribandina we; Niha biceribîne; Ceribandinê jê bibe)                          |                                             |
-| Typing amounts                                                                         | Nivîsandina mîqdaran                                                                       |                                             |
-| Firing (To Orton cones, By temperature, as a kiln controller's program)                | Pêjandin (Bi konîyên Orton; Bi germahiyê, wek bernameya kontrolkerê firinê)                |                                             |
-| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | Tîrbûna glazeyê (Giraniya taybet; Pileyên Baumé; Giraniya pîntê)                           |                                             |
-| Light or dark, Colors                                                                  | Ronahî an tarî; Reng                                                                       |                                             |
-| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | Yekîneyên giraniya komê (Gram; Pound û ons); Gram di lîsteyên çapkirî de                   |                                             |
-| Lead (Off, On, Turn lead on, Keep it off)                                              | Risas (Girtî; Vekirî; Risasê veke; Girtî bihêle)                                           |                                             |
-| English terms (Show the English after key terms)                                       | Termên inglîzî (Piştî termên sereke inglîzî nîşan bide)                                    |                                             |
-| Translation notice (About this translation, Suggest a correction, Read the English)    | Hişyariya wergerê (Derbarê vê wergerê de; Rastkirinekê pêşniyar bike; Bi inglîzî bixwîne)  |                                             |
-| Trash                                                                                  | Çop                                                                                        |                                             |
-| Remove (Yes, remove), Delete my account                                                | Jê bibe (Erê, jê bibe); Hesabê min jê bibe                                                 |                                             |
+| English                                                                                | Kurmanji Kurdish                                                                               | Notes                                         |
+| -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| recipe (Recipes)                                                                       | reçete (Reçete)                                                                                | Native check.                                 |
+| studio notebook (notebook)                                                             | lênûska atolyeyê (lênûsk)                                                                      | No source. Native check.                      |
+| material (Materials)                                                                   | made (Madeyên xav)                                                                             |                                               |
+| My materials                                                                           | Madeyên min                                                                                    |                                               |
+| Standard (standard materials)                                                          | Standard (madeyên standard)                                                                    |                                               |
+| library                                                                                | arşîva madeyan                                                                                 | Built-in list, not pirtûkxane (book library). |
+| additive (Additives)                                                                   | lêzêde (Lêzêde)                                                                                |                                               |
+| amount (Amount)                                                                        | mîqdar (Mîqdar)                                                                                |                                               |
+| Share                                                                                  | Par                                                                                            | % of batch, not sharing with others.          |
+| To percent, To parts, Scale to a batch, Scale                                          | Bibe ji sedî; Bibe beş; Li gorî komê mezin/biçûk bike; Pîvan biguherîne                        |                                               |
+| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | Mezinahiya komê; lîsteya giraniyê; Giraniyê têxe; Bipîve; Hat pîvandin; Koma berdewam; Tevî    | Native check.                                 |
+| Unity formula (Unity)                                                                  | Formula yekîtiyê (Yekîtî)                                                                      |                                               |
+| Wildcards                                                                              | Oksîdên din                                                                                    | Colorants/opacifiers column.                  |
+| Compare                                                                                | Bide ber hev                                                                                   |                                               |
+| Save, Save and add next recipe, Save as a copy, Print                                  | Tomar bike; Tomar bike û reçeteya din lê zêde bike; Wek kopî tomar bike; Çap bike              | Kurmanji UI («Tomar bike»).                   |
+| swap (Try modern materials and compare, Undo the swap)                                 | guhertin (Madeyên nûjen biceribîne û bide ber hev; Guhertinê betal bike)                       |                                               |
+| like for like, gram for gram, one for one, pound for pound                             | yek bi yek; gram bi gram; pound bi pound                                                       |                                               |
+| Suggest amounts and compare                                                            | Mîqdaran pêşniyar bike û bide ber hev                                                          |                                               |
+| Replace lead (Replace lead and compare)                                                | Risasê biguherîne (Risasê biguherîne û bide ber hev)                                           |                                               |
+| Match with what I have (Match and compare)                                             | Li gorî ya li cem min biguncîne (Biguncîne û bide ber hev)                                     |                                               |
+| materials on hand (the shelf)                                                          | madeyên li ber dest (refik)                                                                    | Figurative shelf, not kiln shelf.             |
+| Materials to try, Must use                                                             | Madeyên ji bo ceribandinê; Divê bikar bîne                                                     |                                               |
+| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | Derxe; Zêdetir destûr bide; Lê zêde bike; Li şûna wê bikar bîne; Dîsa hesab bike; Li çi binêre |                                               |
+| Discontinued, Hard to get, Historical                                                  | Hilberîn rawestiyaye; Zêde nayê dîtin; Dîrokî                                                  |                                               |
+| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | Li şûna wê bikar bîne; Wekhev; Cîgir e ji bo; Her wiha tê gotin; Hilberîner; Xeter             |                                               |
+| Kind (All kinds)                                                                       | Cure (Hemû cure)                                                                               |                                               |
+| Sold in, Where you work                                                                | Tê firotin li; Li ku dixebitin                                                                 |                                               |
+| Firing logs (firing record)                                                            | Tomarên pêjandinê (tomara pêjandinê)                                                           |                                               |
+| field, row                                                                             | qad; rêz                                                                                       |                                               |
+| trial (Your trial, Try it now, Discard trial)                                          | ceribandin (Ceribandina we; Niha biceribîne; Ceribandinê jê bibe)                              |                                               |
+| Typing amounts                                                                         | Nivîsandina mîqdaran                                                                           |                                               |
+| Firing (To Orton cones, By temperature, as a kiln controller's program)                | Pêjandin (Bi konîyên Orton; Bi germahiyê, wek bernameya kontrolkerê firinê)                    |                                               |
+| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | Tîrbûna glazeyê (Giraniya taybet; Pileyên Baumé; Giraniya pîntê)                               |                                               |
+| Light or dark, Colors                                                                  | Ronahî an tarî; Reng                                                                           |                                               |
+| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | Yekîneyên giraniya komê (Gram; Pound û ons); Gram di lîsteyên çapkirî de                       |                                               |
+| Lead (Off, On, Turn lead on, Keep it off)                                              | Risas (Girtî; Vekirî; Risasê veke; Girtî bihêle)                                               |                                               |
+| English terms (Show the English after key terms)                                       | Termên inglîzî (Piştî termên sereke inglîzî nîşan bide)                                        |                                               |
+| Translation notice (About this translation, Suggest a correction, Read the English)    | Hişyariya wergerê (Derbarê vê wergerê de; Rastkirinekê pêşniyar bike; Bi inglîzî bixwîne)      |                                               |
+| Trash                                                                                  | Çop                                                                                            |                                               |
+| Remove (Yes, remove), Delete my account                                                | Jê bibe (Erê, jê bibe); Hesabê min jê bibe                                                     |                                               |
 
 ### 2.9 Signing in
 
-| English          | Kurmanji Kurdish        | Notes                               |
-| ---------------- | ----------------------- | ----------------------------------- |
-| two-step sign-in | têketina du-gavî        | No source. Native check.            |
-| authenticator app| sepana piştrastkirinê   | No source. Native check.            |
-| setup key        | mifteya sazkirinê       | No source. Native check.            |
-| QR code          | koda QR                 | Standard UI.                        |
-| passkey          | mifteya derbasbûnê      | No source. Native check.            |
-| recovery code    | koda vegerandinê        | No source. Native check.            |
-| security key     | mifteya ewlehiyê        | No source. Native check.            |
-| sign in          | têkeve                  | Kurmanji UI («Têkeve»).             |
-| sign out         | derkeve                 | Kurmanji UI.                        |
-| account          | hesab                   | Standard Kurmanji.                  |
-| password         | şîfre                   | Standard Kurmanji.                  |
-| trusted device   | cîhaza pêbawer          | No source. Native check.            |
+| English           | Kurmanji Kurdish      | Notes                    |
+| ----------------- | --------------------- | ------------------------ |
+| two-step sign-in  | têketina du-gavî      | No source. Native check. |
+| authenticator app | sepana piştrastkirinê | No source. Native check. |
+| setup key         | mifteya sazkirinê     | No source. Native check. |
+| QR code           | koda QR               | Standard UI.             |
+| passkey           | mifteya derbasbûnê    | No source. Native check. |
+| recovery code     | koda vegerandinê      | No source. Native check. |
+| security key      | mifteya ewlehiyê      | No source. Native check. |
+| sign in           | têkeve                | Kurmanji UI («Têkeve»).  |
+| sign out          | derkeve               | Kurmanji UI.             |
+| account           | hesab                 | Standard Kurmanji.       |
+| password          | şîfre                 | Standard Kurmanji.       |
+| trusted device    | cîhaza pêbawer        | No source. Native check. |
 
 ## 3. Never translated
 

@@ -100,11 +100,11 @@ Ang labing mapuslanon nga usa ka numero mao ang **ratio sa silica ngadto sa alum
 Table: Unsa ang gisugyot sa ratio sa silica ngadto sa alumina (Glazy)
 Label: Ratio sa silica ngadto sa alumina
 
-| Ratio | Ang basa sa Glazy                                    |
-| ----: | ---------------------------------------------------- |
-| Mga 9 | Nagsugyot ug gloss nga tunaw, kung igo ang kainit |
-|   5–7 | Kasagaran sa daghang lig-on nga stoneware nga glaze  |
-|   3–5 | Mahimong matte o underfired                          |
+| Ratio | Ang basa sa Glazy                                   |
+| ----: | --------------------------------------------------- |
+| Mga 9 | Nagsugyot ug gloss nga tunaw, kung igo ang kainit   |
+|   5–7 | Kasagaran sa daghang lig-on nga stoneware nga glaze |
+|   3–5 | Mahimong matte o underfired                         |
 
 Wala isulti sa Glazy kung unsang cone kini ang mga figure. Basaha kini isip hapit nga giya para sa stoneware nga glaze, mga cone 6–10. Nag-ingon ang Digitalfire nga ang ratio nga labaw sa mga 8 lagmit gloss, apan ang glaze nga adunay boron mahimong gloss sa 8 o ubos pa, ug ang low-fire nga usa bisan sa 6. Ang ratio nga 5–7 dili magtagna sa gloss o matte ra pinaagi sa kaugalingon: ang fluxes, ang boron ug ang cone tanan mo-usab sa linya. Ang Glazy nagtudlo ug kasagarang balanse sa flux alang sa stable nga glaze nga 0.2 R₂O uban ang 0.8 RO, hangtod 0.3 R₂O uban ang 0.7 RO. Ang mas daghang alkali mohimo sa tunaw nga mas likido ug mopataas sa expansion niini, ug busa sa risgo sa crazing.
 
@@ -118,10 +118,10 @@ Label: Loss on ignition
 | Materyales                            | Kasagarang LOI                                                                                |
 | ------------------------------------- | --------------------------------------------------------------------------------------------- |
 | Whiting (calcium carbonate), dolomite | Labaw sa 40%, kasagaran carbon dioxide: ang 100 g sa calcium carbonate magpagawas ug mga 44 g |
-| Lithium carbonate                     | Mga 60%                                                                                    |
-| Barium carbonate, Gerstley Borate     | Labaw sa 20%                                                                               |
-| Kaolin                                | Mga 12–14%, kasagaran tubig nga nakagapos sa iyang mga kristal                             |
-| Feldspar                              | Ubos sa 1%                                                                                 |
+| Lithium carbonate                     | Mga 60%                                                                                       |
+| Barium carbonate, Gerstley Borate     | Labaw sa 20%                                                                                  |
+| Kaolin                                | Mga 12–14%, kasagaran tubig nga nakagapos sa iyang mga kristal                                |
+| Feldspar                              | Ubos sa 1%                                                                                    |
 
 Ang gas nga mogawas human magsugod matunaw ang glaze kinahanglan nga moagi sa tunaw ug mo-bubble, nga, sumala sa Digitalfire, mohatag ug “bubbles, blisters, pinholes, crawling”. Sa usa ka test sa Digitalfire, ang talc padayon nga nagbuga ug gas hangtod mga {{1650 °F; 899 °C}}. Ang **frit**, **calcined** nga materyales (gipainit daan aron mawala ang ilang gas) ug ang mga kausaban sa pagpaputok makatabang tanan.
 

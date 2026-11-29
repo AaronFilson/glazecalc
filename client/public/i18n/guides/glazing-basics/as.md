@@ -156,7 +156,7 @@ Label: সাধাৰণ glaze materials
 
 | Material (other names)                            | যোগান ধৰে               | টোকা                                                                                                                                                             |
 | ------------------------------------------------- | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Silica (flint, quartz)                            | SiO₂                    | glazes ত 325 mesh ব্যৱহাৰ কৰক, অতি সূক্ষ্ম গুড়ি                                                                                                                |
+| Silica (flint, quartz)                            | SiO₂                    | glazes ত 325 mesh ব্যৱহাৰ কৰক, অতি সূক্ষ্ম গুড়ি                                                                                                                 |
 | Kaolin (UK: china clay)                           | Al₂O₃, SiO₂             | প্ৰধান alumina উৎস; glaze settle হোৱাৰ পৰা ৰখাতো সহায় কৰে                                                                                                       |
 | Ball clay                                         | Al₂O₃, SiO₂             | kaolin তকৈ বেছি plastic, বেছি iron আৰু organic matter ৰে                                                                                                         |
 | Potash feldspar, soda feldspar, nepheline syenite | K₂O, Na₂O, Al₂O₃, SiO₂  | নিজৰ alumina আৰু silica সহ fluxes। Nepheline syenite কম আৰু মধ্যম fire ৰ এটা শক্তিশালী flux। এটা পুৰণি recipe ৰ সাধাৰণ "feldspar" ই এইবোৰৰ যিকোনো এটা বুজাব পাৰে |
@@ -214,7 +214,7 @@ Table: Opacifiers
 
 | Opacifier                           | সাধাৰণ পৰিমাণ                  | টোকা                                                                                                                 |
 | ----------------------------------- | ------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
-| Zircon (Zircopax, Superpax, Ultrox) | সম্পূৰ্ণ opacity ৰ বাবে 10–15% | সস্তীয়া বিকল্প; brands বোৰ বিভিন্ন আকাৰত গুড়ি কৰা zirconium silicate, আৰু সৰু grades বেছি শক্তিশালী |
+| Zircon (Zircopax, Superpax, Ultrox) | সম্পূৰ্ণ opacity ৰ বাবে 10–15% | সস্তীয়া বিকল্প; brands বোৰ বিভিন্ন আকাৰত গুড়ি কৰা zirconium silicate, আৰু সৰু grades বেছি শক্তিশালী                |
 | Tin oxide                           | প্ৰায় 5–7% (আমাৰ অনুমান)      | দামী; high fire ত দুৰ্বল, আৰু Digitalfire-এ জনায় যে এটা clear cone 10 reduction glaze ত 4% য়ে কোনো opacity নিদিছিল |
 | Titanium dioxide                    | প্ৰায় 5% (আমাৰ অনুমান)        | মসৃণ, translucent opacity; প্ৰায় 5% য়ে পৃষ্ঠ সলনি কৰিব পাৰে, আৰু বহু বেছি বাৰ স্ফটিকৰ সৈতে matte পৃষ্ঠ দিয়ে       |
 
@@ -250,7 +250,7 @@ Label: সাধাৰণ glaze defects
 | Pinholing  | সৰু ফুটা বা গাত                                  | Body বা glaze ৰ পৰা gas যিবোৰ বন্ধ নহ’ল; underfired বা শক্ত glaze                                                                                   | প্ৰায় আধা ঘণ্টা শীৰ্ষ তাপমাত্ৰাত ৰাখক; আস্তৰণ পাতলাকৈ লগাওক; কম zinc বা rutile ব্যৱহাৰ কৰক |
 | Blistering | ধাৰালো কিনাৰৰ গাত                                | সাধাৰণতে অধিক fire; অতি ঘন আস্তৰণ; প্ৰায় {{2192 °F; 1200 °C}} ৰ ওপৰৰ volatile fluxes                                                               | অধিক শীতলকৈ fire কৰক; আস্তৰণ পাতলাকৈ লগাওক। ধাৰালো কিনাৰে functional ware ক অসুৰক্ষিত কৰে   |
 | Running    | Glaze shelf ত বৈ যায়                            | alumina বহুত কম; বহুত ঘন, যেনে pours ওভাৰলেপ হোৱা ঠাইত; বহুত iron                                                                                   | আস্তৰণ পাতলাকৈ লগাওক; alumina যোগ কৰক; glaze ক foot ৰ পৰা যথেষ্ট ওপৰত ৰাখক                  |
-| Dunting    | Pot ত শীতল বা গৰমৰ পৰা ফাটবোৰ                    | quartz inversion ৰ মাজেৰে, {{1063 °F; 573 °C}}, বা cristobalite inversion ৰ মাজেৰে, প্ৰায় {{428 °F; 220 °C}}, দ্ৰুত শীতলতা; অসমান দেৱাল; বেয়া fit   | দুয়োটাৰ মাজেৰে ওপৰলৈ আৰু তললৈ, ধীৰে fire কৰক; সমান দেৱাল                                   |
+| Dunting    | Pot ত শীতল বা গৰমৰ পৰা ফাটবোৰ                    | quartz inversion ৰ মাজেৰে, {{1063 °F; 573 °C}}, বা cristobalite inversion ৰ মাজেৰে, প্ৰায় {{428 °F; 220 °C}}, দ্ৰুত শীতলতা; অসমান দেৱাল; বেয়া fit | দুয়োটাৰ মাজেৰে ওপৰলৈ আৰু তললৈ, ধীৰে fire কৰক; সমান দেৱাল                                   |
 
 ## Food safety {#food-safety}
 

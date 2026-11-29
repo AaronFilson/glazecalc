@@ -199,7 +199,7 @@ Label: Colorants yakajairika
 | Copper            | 1–3%                                        | Girini kana turquoise mu oxidation, tsvuku mu reduction. Inogona kuita kuti glaze ibudise zvinhu (leach)                                   |
 | Chrome            | Pasi pe 0.5% kusvika 2% (masosi haapindani) | Girini; brown kana base iine zinc, pink ne tin                                                                                             |
 | Manganese         | 2–10%                                       | Brown nemapepuru                                                                                                                           |
-| Rutile            | Zvinenge 2–5%                               | Ruvara rune mavara-mavara, rwakasiyana-siyana; rakaomarara kana matte pamusoro pe 5%                                                      |
+| Rutile            | Zvinenge 2–5%                               | Ruvara rune mavara-mavara, rwakasiyana-siyana; rakaomarara kana matte pamusoro pe 5%                                                       |
 | Commercial stains | 2–12%                                       | 2–4% ye tints, 5–8% ye tones, 10–12% yeruvara rwakasimba                                                                                   |
 
 Huwandu hwecobalt nechrome hunopikisana zvechokwadi. Glazy inoti 0.1% cobalt yakakwana bhuruu; Glendale Community College inopa ½–2% kana ½–3% zvichienderana nemhepo; Birdie Boone, muPottery Making Illustrated, anoti 3% kana kuderera. Ye chrome, Boone anoti pasi pe 0.5% naGlendale 2–3%. Nzira yakachengeteka ndeyokutanga pasi uye kuita **line blend**: mutsara wematile ekuedza, uchiwedzera chinhu chimwe kubva pashoma kusvika pakawanda.

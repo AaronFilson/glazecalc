@@ -50,7 +50,7 @@ Sorani Kurdish Arabic script has no uppercase/lowercase distinction. Embedded La
 - **Sentence end**: full stop `.` (no space before it; standard in Sorani publishing, distinct from Urdu/Sindhi `۔`).
 - **Arabic-script punctuation**: Arabic comma **`،`** (U+060C), Arabic semicolon **`؛`** (U+061B), Arabic question mark **`؟`** (U+061F); Latin colon `:` in labels and ratios.
 - **Quotation marks**: `«…»` or `“…”` consistently (keep quotes around `«شینی بۆرۆن»` for `"boron blue"`). Never wrap UI button names in quotes unnecessarily.
-- **Dashes and ranges**: en dash `–` without spaces between figures (`1222–1240 °C`, `قوچەک 06–04`, `1–3%`); spaced en dash ` – ` inside sentences.
+- **Dashes and ranges**: en dash `–` without spaces between figures (`1222–1240 °C`, `قوچەک 06–04`, `1–3%`); spaced en dash `–` inside sentences.
 - **Apostrophes**: none in Sorani text; write straight `''` only where README requires (before `{`, `}` or `#`, and in `safety`, `regions`, `records`).
 - **Ezafe (`-ی`, `-ە`) and suffixes with placeholders**: never attach Kurdish suffixes or prepositions directly onto `{name}`, `{region}`, `{count}`, or trade names (`{name}ەکە` or `لە{name}` is forbidden). Place a generic Sorani noun before the placeholder or trade name: `ڕێچەتەی {name}`, `بۆ هەرێمی {region}`, `فریتی Ferro 3134`. Never call `{region}` a country (`وڵات`): always say **هەرێم** (Hong Kong is a region, not a country).
 
@@ -68,10 +68,10 @@ Sorani Kurdish Arabic script has no uppercase/lowercase distinction. Embedded La
 
 CLDR in Node 24 (`Intl.PluralRules('ckb')`) gives Sorani two cardinal categories: `one` and `other`.
 
-| Category | Numbers            | Example                     |
-| -------- | ------------------ | --------------------------- |
-| `one`    | 1                  | 1 ماددە، 1 ڕێچەتە           |
-| `other`  | 0, 2+, 1.5, 1000 … | 0 ماددە، 2 ماددە، 5 ڕێچەتە  |
+| Category | Numbers            | Example                    |
+| -------- | ------------------ | -------------------------- |
+| `one`    | 1                  | 1 ماددە، 1 ڕێچەتە          |
+| `other`  | 0, 2+, 1.5, 1000 … | 0 ماددە، 2 ماددە، 5 ڕێچەتە |
 
 In Sorani, a noun after a cardinal number stays in the **singular** (`1 ماددە`, `2 ماددە`, `5 ماددە`; never add `-ان` / `-ەکان` after a number). Write both `one` and `other` in every ICU plural message, keeping `=0 {…}` where English has it:
 `{count, plural, one {# ماددە} other {# ماددە}}`.
@@ -121,318 +121,318 @@ Iraq and Iran (`IQ`, `IR`) are not EU member states and their region data is not
 
 ### 2.1 Glaze and its chemistry
 
-| English                                      | Sorani Kurdish                                  | Notes                                                         |
-| -------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------- |
-| glaze                                        | گڵەیز (شووشەبەند)                              | **show English**. Sorani craft («گڵەیز»). Native check.       |
-| glass former                                 | دروستکەری شووشە (glass former)                  | **show English**. No source. Native check.                    |
-| flux                                         | توانەوەدەر (flux)                               | **show English**. No source. Native check.                    |
-| stabilizer                                   | جێگیرکەر (stabilizer)                           | **show English**. No source. Native check.                    |
-| oxide                                        | ئۆکساید                                         | Standard Kurdish chemistry. Native check.                     |
-| R₂O and RO                                   | R₂O و RO                                        | Symbols never translated.                                     |
-| alkali, alkaline                             | ئەلکالی؛ ئەلکالینی                              | No source. Native check.                                      |
-| unity molecular formula (UMF)                | فۆرمولای یەکێتی (UMF / سێگەر)                   | **show English**. No source. Native check.                    |
-| unity                                        | یەکێتی                                          | No source. Native check.                                      |
-| limit formula (target formula)               | فۆرمولای سنوور (فۆرمولای ئامانج)                | **show English**. No source; not a legal limit. Native check. |
-| silica to alumina ratio                      | ڕێژەی سیلیکا بۆ ئەلومینا                        | **show English**. No source. Native check.                    |
-| flux balance                                 | هاوسەنگیی توانەوەدەرەکان                        | No source. Native check.                                      |
-| oxide analysis (analysis, chemical analysis) | شیکاریی ئۆکسایدەکان (شیکاریی کیمیایی)           | No source. Native check.                                      |
-| formula (raw formula, fired)                 | فۆرمولا (فۆرمولای خاو، فۆرمولای سووتاو)         | No source. Native check.                                      |
-| loss on ignition (LOI)                       | ونبوون لە سووتاندندا (LOI)                      | **show English**. No source. Native check.                    |
-| mole                                         | مۆڵ                                             | Standard SI unit.                                             |
-| molecular weight                             | کێشی مۆلیکیولی                                  | No source. Native check.                                      |
-| equivalent weight, fired weight              | کێشی هاوتا؛ کێشی دوای سووتاندن                  | No source. Native check.                                      |
-| melt (noun)                                  | تواوە                                           | No source. Native check.                                      |
-| thermal expansion (expansion)                | کشانی گەرمی (thermal expansion)                 | **show English**. No source. Native check.                    |
-| stiff, fluid, runny (viscosity)              | خەست؛ ڕەوان؛ شل (لێکچوون / ویسکۆزیتی)          | No source. Native check.                                      |
-| raw, fired                                   | خاو؛ سووتاو                                     | Sorani craft («خاو»).                                         |
-| gloss, satin, matte                          | بریقەدار؛ ساتن؛ مات (بێ بریقە)                  | No source. Native check.                                      |
-| opaque, transparent, translucent, clear      | لێڵ (ناڕوون)؛ ڕوون؛ نیمچەڕوون؛ ڕوونی بێ ڕەنگ    | No source. Native check.                                      |
-| stable, durable                              | جێگیر؛ بەردەوام (خۆڕاگر)                        | No source. Native check.                                      |
-| crystals, crystalline                        | کریستاڵ؛ کریستاڵی                               | No source. Native check.                                      |
-| boron blue                                   | «شینی بۆرۆن»                                    | Keep quotes. No source. Native check.                         |
-| celadon                                      | سێلادۆن (celadon)                               | No source. Native check.                                      |
-| tenmoku (temmoku)                            | tenmoku                                         | Kept as Japanese loanword.                                    |
+| English                                      | Sorani Kurdish                               | Notes                                                         |
+| -------------------------------------------- | -------------------------------------------- | ------------------------------------------------------------- |
+| glaze                                        | گڵەیز (شووشەبەند)                            | **show English**. Sorani craft («گڵەیز»). Native check.       |
+| glass former                                 | دروستکەری شووشە (glass former)               | **show English**. No source. Native check.                    |
+| flux                                         | توانەوەدەر (flux)                            | **show English**. No source. Native check.                    |
+| stabilizer                                   | جێگیرکەر (stabilizer)                        | **show English**. No source. Native check.                    |
+| oxide                                        | ئۆکساید                                      | Standard Kurdish chemistry. Native check.                     |
+| R₂O and RO                                   | R₂O و RO                                     | Symbols never translated.                                     |
+| alkali, alkaline                             | ئەلکالی؛ ئەلکالینی                           | No source. Native check.                                      |
+| unity molecular formula (UMF)                | فۆرمولای یەکێتی (UMF / سێگەر)                | **show English**. No source. Native check.                    |
+| unity                                        | یەکێتی                                       | No source. Native check.                                      |
+| limit formula (target formula)               | فۆرمولای سنوور (فۆرمولای ئامانج)             | **show English**. No source; not a legal limit. Native check. |
+| silica to alumina ratio                      | ڕێژەی سیلیکا بۆ ئەلومینا                     | **show English**. No source. Native check.                    |
+| flux balance                                 | هاوسەنگیی توانەوەدەرەکان                     | No source. Native check.                                      |
+| oxide analysis (analysis, chemical analysis) | شیکاریی ئۆکسایدەکان (شیکاریی کیمیایی)        | No source. Native check.                                      |
+| formula (raw formula, fired)                 | فۆرمولا (فۆرمولای خاو، فۆرمولای سووتاو)      | No source. Native check.                                      |
+| loss on ignition (LOI)                       | ونبوون لە سووتاندندا (LOI)                   | **show English**. No source. Native check.                    |
+| mole                                         | مۆڵ                                          | Standard SI unit.                                             |
+| molecular weight                             | کێشی مۆلیکیولی                               | No source. Native check.                                      |
+| equivalent weight, fired weight              | کێشی هاوتا؛ کێشی دوای سووتاندن               | No source. Native check.                                      |
+| melt (noun)                                  | تواوە                                        | No source. Native check.                                      |
+| thermal expansion (expansion)                | کشانی گەرمی (thermal expansion)              | **show English**. No source. Native check.                    |
+| stiff, fluid, runny (viscosity)              | خەست؛ ڕەوان؛ شل (لێکچوون / ویسکۆزیتی)        | No source. Native check.                                      |
+| raw, fired                                   | خاو؛ سووتاو                                  | Sorani craft («خاو»).                                         |
+| gloss, satin, matte                          | بریقەدار؛ ساتن؛ مات (بێ بریقە)               | No source. Native check.                                      |
+| opaque, transparent, translucent, clear      | لێڵ (ناڕوون)؛ ڕوون؛ نیمچەڕوون؛ ڕوونی بێ ڕەنگ | No source. Native check.                                      |
+| stable, durable                              | جێگیر؛ بەردەوام (خۆڕاگر)                     | No source. Native check.                                      |
+| crystals, crystalline                        | کریستاڵ؛ کریستاڵی                            | No source. Native check.                                      |
+| boron blue                                   | «شینی بۆرۆن»                                 | Keep quotes. No source. Native check.                         |
+| celadon                                      | سێلادۆن (celadon)                            | No source. Native check.                                      |
+| tenmoku (temmoku)                            | tenmoku                                      | Kept as Japanese loanword.                                    |
 
 ### 2.2 Materials and oxides
 
-| English                                           | Sorani Kurdish                                    | Notes                                                  |
-| ------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------ |
-| silica (SiO₂)                                     | سیلیکا (SiO₂)                                     | **show English**. ckb.wikipedia («سیلیکا»).            |
-| alumina (Al₂O₃)                                   | ئەلومینا (Al₂O₃)                                  | No source. Native check.                               |
-| boron (B₂O₃)                                      | بۆرۆن (B₂O₃)                                      | No source. Native check.                               |
-| potash (K₂O)                                      | پۆتاش (ئۆکسایدی پۆتاسیۆم، K₂O)                    | **show English**. No source. Native check.             |
-| soda (Na₂O)                                       | سۆدا (ئۆکسایدی سۆدیۆم، Na₂O)                      | **show English**. No source. Native check.             |
-| lithium (Li₂O)                                    | لیسیۆم (Li₂O)                                     | No source. Native check.                               |
-| calcium, lime (CaO)                               | کالیسیۆم؛ ئۆکسایدی کالیسیۆم (CaO)                 | Avoid «قسڵ» alone for CaO. Native check.               |
-| magnesium, magnesia (MgO)                         | مەگنیسیۆم؛ مەگنیزیا (MgO)                         | No source. Native check.                               |
-| barium (BaO), barium carbonate                    | باریۆم (BaO)؛ باریۆم کاربۆنەیت                    | No source. Native check.                               |
-| strontium (SrO)                                   | سترۆنشیۆم (SrO)                                   | No source. Native check.                               |
-| zinc (ZnO), zinc oxide                            | زینک (ZnO)؛ ئۆکسایدی زینک                        | No source. Native check.                               |
-| lead (PbO)                                        | قوڕقوشم (PbO)                                     | Keep (PbO). No source. Native check.                   |
-| iron (red iron oxide, black iron oxide)           | ئاسن (ئۆکسایدی ئاسنی سوور، ئۆکسایدی ئاسنی ڕەش)    | No source. Native check.                               |
-| titanium, titania (TiO₂)                          | تیتانیۆم؛ تیتانیا (TiO₂)                          | No source. Native check.                               |
-| raw materials (materials)                         | ماددە خاوەکان (ماددەکان)                          | No source. Native check.                               |
-| feldspar (spar)                                   | فێلدسپار                                          | **show English**. No source. Native check.             |
-| potash feldspar, soda feldspar                    | فێلدسپاری پۆتاسیۆم؛ فێلدسپاری سۆدیۆم              | No source. Native check.                               |
-| nepheline syenite                                 | نێفێلین سایەنایت                                  | **show English**. No source. Native check.             |
-| Cornish stone (Cornwall stone, china stone)       | بەردی کۆرنواڵ (Cornish stone)                     | No source. Native check.                               |
-| kaolin (UK: china clay)                           | کاۆلین (گڵی سپی)                                  | **show English**. No source. Native check.             |
-| calcined                                          | برژاو (کالسینەکراو)                               | No source. Native check.                               |
-| ball clay                                         | بۆڵ کلەی (ball clay)                              | **show English**. No source. Native check.             |
-| bentonite                                         | بێنتۆنایت                                         | No source. Native check.                               |
-| slip clay                                         | گڵی سلیپ (slip clay)                              | No source. Native check.                               |
-| whiting                                           | کالیسیۆم کاربۆنەیت / تەباشیر (whiting)            | **show English**. No source. Not قسڵ. Native check.    |
-| dolomite, talc                                    | دۆلۆمایت؛ تالک                                    | No source. Native check.                               |
-| wollastonite                                      | وۆلاستۆنایت                                       | No source. Native check.                               |
-| flint                                             | بەردەئەستێ (flint)                                | **show English**. No source. Native check.             |
-| quartz (free quartz, free silica)                 | کوارتز (کوارتزی ئازاد، سیلیکای ئازاد)             | No source. Native check.                               |
-| frit                                              | فریت (frit)                                       | **show English**. No source. Native check.             |
-| raw borates (borax, colemanite, ulexite)          | بۆرەیتە خاوەکان (بۆراکس، کۆلێمانایت، یولێکسایت)   | No source. Native check.                               |
-| soda ash, bone ash, wood ash                      | سۆدەی کاربۆنەیت؛ خۆڵەمێشی ئێسک؛ خۆڵەمێشی دار      | No source. Native check.                               |
-| colorant                                          | ڕەنگدەر (colorant)                                | **show English**. No source. Native check.             |
-| stain                                             | پیگمێنت (stain)                                   | **show English**. No source. Native check.             |
-| cobalt, copper, chrome, manganese, nickel         | کۆباڵت؛ مس؛ کرۆم؛ مەنگەنیز؛ نیکڵ                  | Standard element names. Native check.                  |
-| rutile                                            | ڕوتایل                                            | No source. Native check.                               |
-| opacifier                                         | لێڵکەر (opacifier)                                | No source. Native check.                               |
-| zircon                                            | زیرکۆن                                            | No source. Native check.                               |
-| suspender                                         | ماددەی ڕاگر (suspender)                           | No source. Native check.                               |
-| refractory                                        | بەرگەگری گەرمی                                    | No source. Native check.                               |
-| softening point, half-sphere point (fusion, flow) | خاڵی نەرمبوون؛ خاڵی نیوگۆ (توانەوە، ڕۆیشتن)       | No source. Native check.                               |
-| substitute (stand-in, replacement)                | جێگرەوە                                           | Standard term.                                         |
+| English                                           | Sorani Kurdish                                  | Notes                                               |
+| ------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------- |
+| silica (SiO₂)                                     | سیلیکا (SiO₂)                                   | **show English**. ckb.wikipedia («سیلیکا»).         |
+| alumina (Al₂O₃)                                   | ئەلومینا (Al₂O₃)                                | No source. Native check.                            |
+| boron (B₂O₃)                                      | بۆرۆن (B₂O₃)                                    | No source. Native check.                            |
+| potash (K₂O)                                      | پۆتاش (ئۆکسایدی پۆتاسیۆم، K₂O)                  | **show English**. No source. Native check.          |
+| soda (Na₂O)                                       | سۆدا (ئۆکسایدی سۆدیۆم، Na₂O)                    | **show English**. No source. Native check.          |
+| lithium (Li₂O)                                    | لیسیۆم (Li₂O)                                   | No source. Native check.                            |
+| calcium, lime (CaO)                               | کالیسیۆم؛ ئۆکسایدی کالیسیۆم (CaO)               | Avoid «قسڵ» alone for CaO. Native check.            |
+| magnesium, magnesia (MgO)                         | مەگنیسیۆم؛ مەگنیزیا (MgO)                       | No source. Native check.                            |
+| barium (BaO), barium carbonate                    | باریۆم (BaO)؛ باریۆم کاربۆنەیت                  | No source. Native check.                            |
+| strontium (SrO)                                   | سترۆنشیۆم (SrO)                                 | No source. Native check.                            |
+| zinc (ZnO), zinc oxide                            | زینک (ZnO)؛ ئۆکسایدی زینک                       | No source. Native check.                            |
+| lead (PbO)                                        | قوڕقوشم (PbO)                                   | Keep (PbO). No source. Native check.                |
+| iron (red iron oxide, black iron oxide)           | ئاسن (ئۆکسایدی ئاسنی سوور، ئۆکسایدی ئاسنی ڕەش)  | No source. Native check.                            |
+| titanium, titania (TiO₂)                          | تیتانیۆم؛ تیتانیا (TiO₂)                        | No source. Native check.                            |
+| raw materials (materials)                         | ماددە خاوەکان (ماددەکان)                        | No source. Native check.                            |
+| feldspar (spar)                                   | فێلدسپار                                        | **show English**. No source. Native check.          |
+| potash feldspar, soda feldspar                    | فێلدسپاری پۆتاسیۆم؛ فێلدسپاری سۆدیۆم            | No source. Native check.                            |
+| nepheline syenite                                 | نێفێلین سایەنایت                                | **show English**. No source. Native check.          |
+| Cornish stone (Cornwall stone, china stone)       | بەردی کۆرنواڵ (Cornish stone)                   | No source. Native check.                            |
+| kaolin (UK: china clay)                           | کاۆلین (گڵی سپی)                                | **show English**. No source. Native check.          |
+| calcined                                          | برژاو (کالسینەکراو)                             | No source. Native check.                            |
+| ball clay                                         | بۆڵ کلەی (ball clay)                            | **show English**. No source. Native check.          |
+| bentonite                                         | بێنتۆنایت                                       | No source. Native check.                            |
+| slip clay                                         | گڵی سلیپ (slip clay)                            | No source. Native check.                            |
+| whiting                                           | کالیسیۆم کاربۆنەیت / تەباشیر (whiting)          | **show English**. No source. Not قسڵ. Native check. |
+| dolomite, talc                                    | دۆلۆمایت؛ تالک                                  | No source. Native check.                            |
+| wollastonite                                      | وۆلاستۆنایت                                     | No source. Native check.                            |
+| flint                                             | بەردەئەستێ (flint)                              | **show English**. No source. Native check.          |
+| quartz (free quartz, free silica)                 | کوارتز (کوارتزی ئازاد، سیلیکای ئازاد)           | No source. Native check.                            |
+| frit                                              | فریت (frit)                                     | **show English**. No source. Native check.          |
+| raw borates (borax, colemanite, ulexite)          | بۆرەیتە خاوەکان (بۆراکس، کۆلێمانایت، یولێکسایت) | No source. Native check.                            |
+| soda ash, bone ash, wood ash                      | سۆدەی کاربۆنەیت؛ خۆڵەمێشی ئێسک؛ خۆڵەمێشی دار    | No source. Native check.                            |
+| colorant                                          | ڕەنگدەر (colorant)                              | **show English**. No source. Native check.          |
+| stain                                             | پیگمێنت (stain)                                 | **show English**. No source. Native check.          |
+| cobalt, copper, chrome, manganese, nickel         | کۆباڵت؛ مس؛ کرۆم؛ مەنگەنیز؛ نیکڵ                | Standard element names. Native check.               |
+| rutile                                            | ڕوتایل                                          | No source. Native check.                            |
+| opacifier                                         | لێڵکەر (opacifier)                              | No source. Native check.                            |
+| zircon                                            | زیرکۆن                                          | No source. Native check.                            |
+| suspender                                         | ماددەی ڕاگر (suspender)                         | No source. Native check.                            |
+| refractory                                        | بەرگەگری گەرمی                                  | No source. Native check.                            |
+| softening point, half-sphere point (fusion, flow) | خاڵی نەرمبوون؛ خاڵی نیوگۆ (توانەوە، ڕۆیشتن)     | No source. Native check.                            |
+| substitute (stand-in, replacement)                | جێگرەوە                                         | Standard term.                                      |
 
 ### 2.3 Clay, ware and firing stages
 
-| English                         | Sorani Kurdish                                    | Notes                                                  |
-| --------------------------------- | ------------------------------------------------- | ------------------------------------------------------ |
-| clay body (body)                | تێکەڵەی گڵ (لاشەی گڵ)                            | **show English**. No source. Native check.             |
-| ware (pot, piece)               | قاپوقاچاغی گڵین (گۆزە، پارچە)                     | ckb.wikipedia («گۆزە»); Sorani summary («قاپوقاچاغ»).  |
-| functional ware                 | قاپوقاچاغی بەکارهێنان                             | No source. Native check.                               |
-| hollowware, flatware            | قاپی قووڵ؛ قاپی تەخت                              | No source. Native check.                               |
-| earthenware                     | گڵینەی کەم-گەرمی (earthenware)                    | **show English**. No source. Native check.             |
-| stoneware                       | ستۆنوێر (stoneware)                               | **show English**. No source. Native check.             |
-| porcelain                       | فەخفوری (پۆرسەلین)                                | ferheng.info («فەخفوری»).                              |
-| vitreous, vitrification         | شووشەیی؛ شووشەبوون                                | No source. Native check.                               |
-| porous, porosity                | کونیلەدار؛ کونیلەداری                             | No source. Native check.                               |
-| mature, maturity                | پێگەیشتن (گەیشتنە پلەی پێویست)                    | No source. Native check.                               |
-| plastic, plasticity             | نەرم و شێوەگر؛ شێوەگری                            | No source. Native check.                               |
-| greenware                       | گڵینەی خاو (نەسووتێنراو)                          | **show English**. No source. Native check.             |
-| leather-hard                    | نیمچەوشک (چەرم-ڕەق)                               | No source. Native check.                               |
-| bone dry                        | بەتەواوی وشک                                      | No source. Native check.                               |
-| bisque (UK: biscuit)            | بیسک (سووتاندنی یەکەم، bisque)                    | **show English**. No source. Native check.             |
-| glaze firing (UK: glost firing) | سووتاندنی گڵەیز (glaze firing)                    | **show English**. No source. Native check.             |
-| once-firing (single firing)     | سووتاندنی یەکجاری                                 | **show English**. No source. Native check.             |
-| slip                            | قوڕی شل (slip)                                    | No source. Native check.                               |
-| engobe                          | ئەنگۆب                                            | No source. Native check.                               |
-| underglaze                      | ڕەنگی ژێرگڵەیز (underglaze)                      | No source. Native check.                               |
-| foot                            | بنکەی قاپ (پێ)                                    | No source. Native check.                               |
-| low fire, mid fire, high fire   | سووتاندنی کەم؛ سووتاندنی ناوەند؛ سووتاندنی بەرز   | No source. Native check.                               |
-| raku                            | ڕاکو                                              | Japanese loanword.                                     |
+| English                         | Sorani Kurdish                                  | Notes                                                 |
+| ------------------------------- | ----------------------------------------------- | ----------------------------------------------------- |
+| clay body (body)                | تێکەڵەی گڵ (لاشەی گڵ)                           | **show English**. No source. Native check.            |
+| ware (pot, piece)               | قاپوقاچاغی گڵین (گۆزە، پارچە)                   | ckb.wikipedia («گۆزە»); Sorani summary («قاپوقاچاغ»). |
+| functional ware                 | قاپوقاچاغی بەکارهێنان                           | No source. Native check.                              |
+| hollowware, flatware            | قاپی قووڵ؛ قاپی تەخت                            | No source. Native check.                              |
+| earthenware                     | گڵینەی کەم-گەرمی (earthenware)                  | **show English**. No source. Native check.            |
+| stoneware                       | ستۆنوێر (stoneware)                             | **show English**. No source. Native check.            |
+| porcelain                       | فەخفوری (پۆرسەلین)                              | ferheng.info («فەخفوری»).                             |
+| vitreous, vitrification         | شووشەیی؛ شووشەبوون                              | No source. Native check.                              |
+| porous, porosity                | کونیلەدار؛ کونیلەداری                           | No source. Native check.                              |
+| mature, maturity                | پێگەیشتن (گەیشتنە پلەی پێویست)                  | No source. Native check.                              |
+| plastic, plasticity             | نەرم و شێوەگر؛ شێوەگری                          | No source. Native check.                              |
+| greenware                       | گڵینەی خاو (نەسووتێنراو)                        | **show English**. No source. Native check.            |
+| leather-hard                    | نیمچەوشک (چەرم-ڕەق)                             | No source. Native check.                              |
+| bone dry                        | بەتەواوی وشک                                    | No source. Native check.                              |
+| bisque (UK: biscuit)            | بیسک (سووتاندنی یەکەم، bisque)                  | **show English**. No source. Native check.            |
+| glaze firing (UK: glost firing) | سووتاندنی گڵەیز (glaze firing)                  | **show English**. No source. Native check.            |
+| once-firing (single firing)     | سووتاندنی یەکجاری                               | **show English**. No source. Native check.            |
+| slip                            | قوڕی شل (slip)                                  | No source. Native check.                              |
+| engobe                          | ئەنگۆب                                          | No source. Native check.                              |
+| underglaze                      | ڕەنگی ژێرگڵەیز (underglaze)                     | No source. Native check.                              |
+| foot                            | بنکەی قاپ (پێ)                                  | No source. Native check.                              |
+| low fire, mid fire, high fire   | سووتاندنی کەم؛ سووتاندنی ناوەند؛ سووتاندنی بەرز | No source. Native check.                              |
+| raku                            | ڕاکو                                            | Japanese loanword.                                    |
 
 ### 2.4 Kilns, cones and firing
 
-| English                                                                     | Sorani Kurdish                                                                | Notes                                              |
-| --------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------- |
-| electric kiln, gas kiln, manual kiln                                        | فڕنی کارەبایی؛ فڕنی گاز؛ فڕنی دەستی                                           | Sorani craft («فڕنی گڵکاری»). Not تەنوور.          |
-| firing, fire (verb), load                                                   | سووتاندن؛ سووتاندن (کردار)؛ بارکردن                                           | Sorani craft («سووتاندن»).                         |
-| kiln shelf (shelf)                                                          | ڕەفەی فڕن                                                                     | No source. Native check.                           |
-| element                                                                     | هیتەری فڕن (تەلی گەرمکەرەوە)                                                  | No source. Native check.                           |
-| cone (pyrometric cone)                                                      | قوچەکی پیرۆمەتری (قوچەک)                                                      | **show English**. No source. Native check.         |
-| cone number, cone chart                                                     | ژمارەی قوچەک؛ خشتەی قوچەکەکان                                                 | No source. Native check.                           |
-| self-supporting, large and small (junior) cones, bars                       | قوچەکی خۆڕاگر؛ قوچەکی گەورە و بچووک؛ شیشەکان                                 | No source. Native check.                           |
-| witness cone                                                                | قوچەکی شایەت (witness cone)                                                   | **show English**. No source. Native check.         |
-| cone pack                                                                   | کۆمەڵەی سێ قوچەک (cone pack)                                                  | **show English**. No source. Native check.         |
-| guide cone, firing cone, guard cone                                         | قوچەکی ڕێنیشاندەر؛ قوچەکی سووتاندن؛ قوچەکی پارێزەر                           | No source. Native check.                           |
-| heatwork                                                                    | کاری گەرمی (heatwork)                                                         | **show English**. No source. Native check.         |
-| heating rate (rate, climb), peak                                            | خێرایی گەرمبوون؛ بەرزترین پلەی گەرمی                                          | No source. Native check.                           |
-| ramp                                                                        | هەنگاوی گەرمبوون (ramp)                                                       | **show English**. No source. Native check.         |
-| hold (soak)                                                                 | ڕاگرتن لەسەر پلەی گەرمی (hold)                                                | **show English**. No source. Native check.         |
-| schedule (firing schedule, program, preset, segment)                        | خشتەی سووتاندن (بەرنامە، بەرنامەی ئامادە، بەش)                                | No source. Native check.                           |
-| controller                                                                  | کۆنترۆڵکەر                                                                    | No source. Native check.                           |
-| cone offset (offset)                                                        | گۆڕینی قوچەک (offset)                                                         | No source. Native check.                           |
-| kiln sitter (Kiln-Sitter, sitter)                                           | کوژێنەرەوەی میکانیکی Kiln-Sitter                                              | **show English**. No source. Native check.         |
-| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | شیشی هەستەوەر؛ چنگ؛ قورسایی؛ پلێتی کارپێکەر؛ ڕاگری قوچەک؛ بۆری؛ پێوەری سووتاندن | No source. Native check.                         |
-| limit timer                                                                 | کاتژمێری سنوور                                                                | No source. Native check.                           |
-| infinite switch (Off, Low, Medium, High)                                    | سویچی بێسنوور (Off, Low, Medium, High)                                        | No source. Native check.                           |
-| pyrometer, thermocouple                                                     | پیرۆمەتر؛ سێرمۆکەپڵ                                                           | No source. Native check.                           |
-| peephole (spy hole)                                                         | کونی سەیرکردن                                                                 | No source. Native check.                           |
-| vent, downdraft vent, hood vent                                             | هەواکێشی فڕن؛ هەواکێشی خوارەوە؛ هەواکێشی سەرەوە                               | No source. Native check.                           |
-| candling (preheat)                                                          | پێشگەرمکردنی هێواش (preheat)                                                  | **show English**. No source. Native check.         |
-| burnout                                                                     | سووتاندنی ماددە ئەندامییەکان                                                  | No source. Native check.                           |
-| red heat, dull red                                                          | سووربوونەوەی گەرم؛ سووری تاریک                                                | No source. Native check.                           |
-| quartz inversion                                                            | گۆڕانی کوارتز (quartz inversion)                                              | **show English**. No source. Native check.         |
-| oxidation                                                                   | ئۆکسیداسیۆن (oxidation)                                                       | **show English**. No source. Native check.         |
-| reduction                                                                   | کەمکردنەوەی ئۆکسجین (reduction)                                               | **show English**. No source. Native check.         |
-| atmosphere                                                                  | کەشی ناو فڕن                                                                  | No source. Native check.                           |
-| drop-and-hold                                                               | دابەزاندن و ڕاگرتن (drop-and-hold)                                            | **show English**. No source. Native check.         |
-| slow cooling (slow cool)                                                    | ساردبوونەوەی هێواش                                                            | No source. Native check.                           |
-| underfired, overfired                                                       | کەم-سووتاو؛ زێدە-سووتاو                                                       | No source. Native check.                           |
-| kiln wash                                                                   | ڕووپۆشی پارێزەری ڕەفەی فڕن                                                    | No source. Native check.                           |
-| stilt                                                                       | سێپایەی فڕن (stilt)                                                           | No source. Native check.                           |
-| cookie                                                                      | ژێرە گڵینەی پارێزەر                                                           | No source. Not پسکیت. Native check.                |
-| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | قوچەکەکانی Seger؛ قوچەکەکانی Staffordshire؛ ئەڵقەکانی Bullers؛ شیشەکانی Holdcroft | Keep proper names. Native check.                 |
-| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | دەرچەی دووکەڵ؛ هەوای سەرەتایی؛ هەوای لاوەکی؛ سەرەئاگر؛ ئاگری سەرەکی؛ هەواپێدەر | Firing-log labels. No source. Native check.        |
-| Ox Probe                                                                    | هەستەوەری ئۆکسجین (Ox Probe)                                                  | Firing-log label. No source. Native check.         |
-| Draw Tile                                                                   | پلێتی تاقیکردنەوەی دەرکێشان                                                   | Firing-log label. No source. Native check.         |
-| Delta, Temp Diff, Cones Top, Cones Bottom                                   | دێلتا؛ جیاوازیی پلەی گەرمی؛ قوچەکەکانی سەرەوە؛ قوچەکەکانی خوارەوە             | Firing-log labels. No source. Native check.        |
-| Salt, Soda, Sawdust                                                         | خوێ؛ سۆدە؛ وردەی دار                                                          | Salt/soda/sawdust labels.                          |
-| Ring {n}                                                                    | ئەڵقە {n}                                                                     | Pyrometric ring reading, not jewellery (ئەنگوستیلە).|
+| English                                                                     | Sorani Kurdish                                                                    | Notes                                                |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| electric kiln, gas kiln, manual kiln                                        | فڕنی کارەبایی؛ فڕنی گاز؛ فڕنی دەستی                                               | Sorani craft («فڕنی گڵکاری»). Not تەنوور.            |
+| firing, fire (verb), load                                                   | سووتاندن؛ سووتاندن (کردار)؛ بارکردن                                               | Sorani craft («سووتاندن»).                           |
+| kiln shelf (shelf)                                                          | ڕەفەی فڕن                                                                         | No source. Native check.                             |
+| element                                                                     | هیتەری فڕن (تەلی گەرمکەرەوە)                                                      | No source. Native check.                             |
+| cone (pyrometric cone)                                                      | قوچەکی پیرۆمەتری (قوچەک)                                                          | **show English**. No source. Native check.           |
+| cone number, cone chart                                                     | ژمارەی قوچەک؛ خشتەی قوچەکەکان                                                     | No source. Native check.                             |
+| self-supporting, large and small (junior) cones, bars                       | قوچەکی خۆڕاگر؛ قوچەکی گەورە و بچووک؛ شیشەکان                                      | No source. Native check.                             |
+| witness cone                                                                | قوچەکی شایەت (witness cone)                                                       | **show English**. No source. Native check.           |
+| cone pack                                                                   | کۆمەڵەی سێ قوچەک (cone pack)                                                      | **show English**. No source. Native check.           |
+| guide cone, firing cone, guard cone                                         | قوچەکی ڕێنیشاندەر؛ قوچەکی سووتاندن؛ قوچەکی پارێزەر                                | No source. Native check.                             |
+| heatwork                                                                    | کاری گەرمی (heatwork)                                                             | **show English**. No source. Native check.           |
+| heating rate (rate, climb), peak                                            | خێرایی گەرمبوون؛ بەرزترین پلەی گەرمی                                              | No source. Native check.                             |
+| ramp                                                                        | هەنگاوی گەرمبوون (ramp)                                                           | **show English**. No source. Native check.           |
+| hold (soak)                                                                 | ڕاگرتن لەسەر پلەی گەرمی (hold)                                                    | **show English**. No source. Native check.           |
+| schedule (firing schedule, program, preset, segment)                        | خشتەی سووتاندن (بەرنامە، بەرنامەی ئامادە، بەش)                                    | No source. Native check.                             |
+| controller                                                                  | کۆنترۆڵکەر                                                                        | No source. Native check.                             |
+| cone offset (offset)                                                        | گۆڕینی قوچەک (offset)                                                             | No source. Native check.                             |
+| kiln sitter (Kiln-Sitter, sitter)                                           | کوژێنەرەوەی میکانیکی Kiln-Sitter                                                  | **show English**. No source. Native check.           |
+| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | شیشی هەستەوەر؛ چنگ؛ قورسایی؛ پلێتی کارپێکەر؛ ڕاگری قوچەک؛ بۆری؛ پێوەری سووتاندن   | No source. Native check.                             |
+| limit timer                                                                 | کاتژمێری سنوور                                                                    | No source. Native check.                             |
+| infinite switch (Off, Low, Medium, High)                                    | سویچی بێسنوور (Off, Low, Medium, High)                                            | No source. Native check.                             |
+| pyrometer, thermocouple                                                     | پیرۆمەتر؛ سێرمۆکەپڵ                                                               | No source. Native check.                             |
+| peephole (spy hole)                                                         | کونی سەیرکردن                                                                     | No source. Native check.                             |
+| vent, downdraft vent, hood vent                                             | هەواکێشی فڕن؛ هەواکێشی خوارەوە؛ هەواکێشی سەرەوە                                   | No source. Native check.                             |
+| candling (preheat)                                                          | پێشگەرمکردنی هێواش (preheat)                                                      | **show English**. No source. Native check.           |
+| burnout                                                                     | سووتاندنی ماددە ئەندامییەکان                                                      | No source. Native check.                             |
+| red heat, dull red                                                          | سووربوونەوەی گەرم؛ سووری تاریک                                                    | No source. Native check.                             |
+| quartz inversion                                                            | گۆڕانی کوارتز (quartz inversion)                                                  | **show English**. No source. Native check.           |
+| oxidation                                                                   | ئۆکسیداسیۆن (oxidation)                                                           | **show English**. No source. Native check.           |
+| reduction                                                                   | کەمکردنەوەی ئۆکسجین (reduction)                                                   | **show English**. No source. Native check.           |
+| atmosphere                                                                  | کەشی ناو فڕن                                                                      | No source. Native check.                             |
+| drop-and-hold                                                               | دابەزاندن و ڕاگرتن (drop-and-hold)                                                | **show English**. No source. Native check.           |
+| slow cooling (slow cool)                                                    | ساردبوونەوەی هێواش                                                                | No source. Native check.                             |
+| underfired, overfired                                                       | کەم-سووتاو؛ زێدە-سووتاو                                                           | No source. Native check.                             |
+| kiln wash                                                                   | ڕووپۆشی پارێزەری ڕەفەی فڕن                                                        | No source. Native check.                             |
+| stilt                                                                       | سێپایەی فڕن (stilt)                                                               | No source. Native check.                             |
+| cookie                                                                      | ژێرە گڵینەی پارێزەر                                                               | No source. Not پسکیت. Native check.                  |
+| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | قوچەکەکانی Seger؛ قوچەکەکانی Staffordshire؛ ئەڵقەکانی Bullers؛ شیشەکانی Holdcroft | Keep proper names. Native check.                     |
+| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | دەرچەی دووکەڵ؛ هەوای سەرەتایی؛ هەوای لاوەکی؛ سەرەئاگر؛ ئاگری سەرەکی؛ هەواپێدەر    | Firing-log labels. No source. Native check.          |
+| Ox Probe                                                                    | هەستەوەری ئۆکسجین (Ox Probe)                                                      | Firing-log label. No source. Native check.           |
+| Draw Tile                                                                   | پلێتی تاقیکردنەوەی دەرکێشان                                                       | Firing-log label. No source. Native check.           |
+| Delta, Temp Diff, Cones Top, Cones Bottom                                   | دێلتا؛ جیاوازیی پلەی گەرمی؛ قوچەکەکانی سەرەوە؛ قوچەکەکانی خوارەوە                 | Firing-log labels. No source. Native check.          |
+| Salt, Soda, Sawdust                                                         | خوێ؛ سۆدە؛ وردەی دار                                                              | Salt/soda/sawdust labels.                            |
+| Ring {n}                                                                    | ئەڵقە {n}                                                                         | Pyrometric ring reading, not jewellery (ئەنگوستیلە). |
 
 ### 2.5 Defects and glaze fit
 
-| English                     | Sorani Kurdish                              | Notes                                      |
-| --------------------------- | ------------------------------------------- | ------------------------------------------ |
-| glaze fit (fit)             | گونجانی گڵەیز لەگەڵ گڵ                     | **show English**. No source. Native check. |
-| defect                      | کەموكوڕی                                    | Standard term.                             |
-| crazing (craze)             | قڵیشی ورد (crazing)                         | **show English**. No source. Native check. |
-| crackle                     | قڵیشی نەخشدار (crackle)                     | No source. Native check.                   |
-| shivering                   | هەڵوەرین و لێبوونەوە (shivering)            | **show English**. No source. Native check. |
-| crawling (crawl)            | کشانەوە و کۆبوونەوەی گڵەیز (crawling)       | **show English**. No source. Native check. |
-| pinholing (pinholes)        | کونی ورد وەک دەرزی (pinholes)               | **show English**. No source. Native check. |
-| blistering (blisters)       | بڵق                                         | No source. Native check.                   |
-| running (run, runny)        | شۆڕبوونەوە                                  | No source. Native check.                   |
-| devitrification             | کریستاڵبوونی ناخوازراو (devitrification)    | **show English**. No source. Native check. |
-| dunting                     | شکان بەهۆی گەرمی/ساردی (dunting)            | **show English**. No source. Native check. |
-| leaching (leach, leachable) | دەرچوونی کانزاکان (leaching)                | **show English**. No source. Native check. |
-| specks                      | خاڵی ورد                                    | No source. Native check.                   |
-| milky, clouding             | شیری؛ لێڵبوون                               | No source. Native check.                   |
-| dry, chalky                 | وشک؛ تەباشیرئاسا                            | No source. Native check.                   |
-| breaks (over edges)         | گۆڕانی ڕەنگ لەسەر لێوارەکان                 | No source. Native check.                   |
-| flashing (flash)            | ڕەنگدان بە هەڵم (flashing)                  | No source. Native check.                   |
-| thermal shock               | شۆکی گەرمی                                  | No source. Native check.                   |
+| English                     | Sorani Kurdish                           | Notes                                      |
+| --------------------------- | ---------------------------------------- | ------------------------------------------ |
+| glaze fit (fit)             | گونجانی گڵەیز لەگەڵ گڵ                   | **show English**. No source. Native check. |
+| defect                      | کەموكوڕی                                 | Standard term.                             |
+| crazing (craze)             | قڵیشی ورد (crazing)                      | **show English**. No source. Native check. |
+| crackle                     | قڵیشی نەخشدار (crackle)                  | No source. Native check.                   |
+| shivering                   | هەڵوەرین و لێبوونەوە (shivering)         | **show English**. No source. Native check. |
+| crawling (crawl)            | کشانەوە و کۆبوونەوەی گڵەیز (crawling)    | **show English**. No source. Native check. |
+| pinholing (pinholes)        | کونی ورد وەک دەرزی (pinholes)            | **show English**. No source. Native check. |
+| blistering (blisters)       | بڵق                                      | No source. Native check.                   |
+| running (run, runny)        | شۆڕبوونەوە                               | No source. Native check.                   |
+| devitrification             | کریستاڵبوونی ناخوازراو (devitrification) | **show English**. No source. Native check. |
+| dunting                     | شکان بەهۆی گەرمی/ساردی (dunting)         | **show English**. No source. Native check. |
+| leaching (leach, leachable) | دەرچوونی کانزاکان (leaching)             | **show English**. No source. Native check. |
+| specks                      | خاڵی ورد                                 | No source. Native check.                   |
+| milky, clouding             | شیری؛ لێڵبوون                            | No source. Native check.                   |
+| dry, chalky                 | وشک؛ تەباشیرئاسا                         | No source. Native check.                   |
+| breaks (over edges)         | گۆڕانی ڕەنگ لەسەر لێوارەکان              | No source. Native check.                   |
+| flashing (flash)            | ڕەنگدان بە هەڵم (flashing)               | No source. Native check.                   |
+| thermal shock               | شۆکی گەرمی                               | No source. Native check.                   |
 
 ### 2.6 Making and applying glaze
 
-| English                                | Sorani Kurdish                               | Notes                                                |
-| -------------------------------------- | -------------------------------------------- | ---------------------------------------------------- |
-| batch                                  | کۆمەڵە (بڕی ئامادەکراو)                     | No source. Native check.                             |
-| batch recipe                           | ڕێچەتەی کێش                                  | No source. Native check.                             |
-| base (base glaze), on top              | گڵەیزی بنەڕەت (بنەڕەت)؛ لەسەر بنەڕەت       | No source. Native check.                             |
-| percent, parts (parts by weight)       | لە سەدا؛ بەش (بەپێی کێش)                     | Standard terms.                                      |
-| scale (weighing)                       | تەرازوو                                      | Not گۆڕینی قەبارە (rescaling).                       |
-| tare                                   | سفرکردنی دەفر (tare)                         | No source. Native check.                             |
-| slurry                                 | شلەی گڵەیز (slurry)                          | **show English**. No source. Native check.           |
-| slake                                  | خووساندن لە ئاودا (بێ تێکدان)                | No source. Native check.                             |
-| sieve (UK also: lawn)                  | بێژنگ                                       | Standard term.                                       |
-| mesh                                   | مێش (mesh)                                   | Mesh numbers never translated.                       |
-| specific gravity (SG)                  | کێشی تایبەتی (SG)                            | **show English**. Dimensionless ratio, never kg/m³.  |
-| pint weight                            | کێشی پاینت (پاینتی ئیمپراتۆری)               | Historical UK unit; 568 ml.                          |
-| degrees Baumé (°Bé), hydrometer        | پلەکانی Baumé (°Bé)؛ هایدرۆمەتر              | No source. Native check.                             |
-| density (glaze density)                | چڕیی گڵەیز                                  | No source. Native check.                             |
-| thixotropy (thixotropic, gelled)       | سیکسۆترۆپی (thixotropic، جێڵی)              | **show English**. No source. Native check.           |
-| flocculant (flocculate)                | فلۆکیولانت (خەستکەرەوە)                      | **show English**. No source. Native check.           |
-| deflocculant                           | دێفلۆکیولانت (شلکەرەوە)                      | **show English**. No source. Native check.           |
-| Epsom salts                            | خوێی ئێپسۆم (مەگنیسیۆم سەلفەیت)              | No source. Native check.                             |
-| CMC gum (gum, binder, brushing medium) | کەتیرەی CMC (CMC، لکێنەر)                    | Keep CMC. Native check.                              |
-| suspension, settle, hard-panning       | هەڵواسراوی لە ئاودا؛ نیشتن؛ ڕەقبوون لە بنەوە | No source. Native check.                             |
-| dipping, pouring, brushing, spraying   | نوقمکردن؛ ڕژاندن؛ فڵچەلێدان؛ پرژاندن         | No source. Native check.                             |
-| coat (coating)                         | چین (ڕووپۆش)                                 | Sorani craft («چین»).                                |
-| wax resist                             | پاراستن بە مۆم (wax resist)                  | **show English**. No source. Native check.           |
-| test tile                              | پلێتی تاقیکردنەوە (test tile)                | **show English**. No source. Native check.           |
-| line blend                             | زنجیرە تاقیکردنەوەی هێڵی                     | **show English**. No source. Native check.           |
-| triaxial blend                         | تاقیکردنەوەی سێگۆشەیی (triaxial blend)       | No source. Native check.                             |
-| lot number                             | ژمارەی کۆمەڵە (Lot)                          | No source. Native check.                             |
-| technical data sheet (TDS)             | پەڕەی زانیاریی تەکنیکی (TDS)                 | Distinct from پەڕەی سەلامەتی (SDS).                  |
+| English                                | Sorani Kurdish                               | Notes                                               |
+| -------------------------------------- | -------------------------------------------- | --------------------------------------------------- |
+| batch                                  | کۆمەڵە (بڕی ئامادەکراو)                      | No source. Native check.                            |
+| batch recipe                           | ڕێچەتەی کێش                                  | No source. Native check.                            |
+| base (base glaze), on top              | گڵەیزی بنەڕەت (بنەڕەت)؛ لەسەر بنەڕەت         | No source. Native check.                            |
+| percent, parts (parts by weight)       | لە سەدا؛ بەش (بەپێی کێش)                     | Standard terms.                                     |
+| scale (weighing)                       | تەرازوو                                      | Not گۆڕینی قەبارە (rescaling).                      |
+| tare                                   | سفرکردنی دەفر (tare)                         | No source. Native check.                            |
+| slurry                                 | شلەی گڵەیز (slurry)                          | **show English**. No source. Native check.          |
+| slake                                  | خووساندن لە ئاودا (بێ تێکدان)                | No source. Native check.                            |
+| sieve (UK also: lawn)                  | بێژنگ                                        | Standard term.                                      |
+| mesh                                   | مێش (mesh)                                   | Mesh numbers never translated.                      |
+| specific gravity (SG)                  | کێشی تایبەتی (SG)                            | **show English**. Dimensionless ratio, never kg/m³. |
+| pint weight                            | کێشی پاینت (پاینتی ئیمپراتۆری)               | Historical UK unit; 568 ml.                         |
+| degrees Baumé (°Bé), hydrometer        | پلەکانی Baumé (°Bé)؛ هایدرۆمەتر              | No source. Native check.                            |
+| density (glaze density)                | چڕیی گڵەیز                                   | No source. Native check.                            |
+| thixotropy (thixotropic, gelled)       | سیکسۆترۆپی (thixotropic، جێڵی)               | **show English**. No source. Native check.          |
+| flocculant (flocculate)                | فلۆکیولانت (خەستکەرەوە)                      | **show English**. No source. Native check.          |
+| deflocculant                           | دێفلۆکیولانت (شلکەرەوە)                      | **show English**. No source. Native check.          |
+| Epsom salts                            | خوێی ئێپسۆم (مەگنیسیۆم سەلفەیت)              | No source. Native check.                            |
+| CMC gum (gum, binder, brushing medium) | کەتیرەی CMC (CMC، لکێنەر)                    | Keep CMC. Native check.                             |
+| suspension, settle, hard-panning       | هەڵواسراوی لە ئاودا؛ نیشتن؛ ڕەقبوون لە بنەوە | No source. Native check.                            |
+| dipping, pouring, brushing, spraying   | نوقمکردن؛ ڕژاندن؛ فڵچەلێدان؛ پرژاندن         | No source. Native check.                            |
+| coat (coating)                         | چین (ڕووپۆش)                                 | Sorani craft («چین»).                               |
+| wax resist                             | پاراستن بە مۆم (wax resist)                  | **show English**. No source. Native check.          |
+| test tile                              | پلێتی تاقیکردنەوە (test tile)                | **show English**. No source. Native check.          |
+| line blend                             | زنجیرە تاقیکردنەوەی هێڵی                     | **show English**. No source. Native check.          |
+| triaxial blend                         | تاقیکردنەوەی سێگۆشەیی (triaxial blend)       | No source. Native check.                            |
+| lot number                             | ژمارەی کۆمەڵە (Lot)                          | No source. Native check.                            |
+| technical data sheet (TDS)             | پەڕەی زانیاریی تەکنیکی (TDS)                 | Distinct from پەڕەی سەلامەتی (SDS).                 |
 
 ### 2.7 Health and safety
 
-| English                                                | Sorani Kurdish                                      | Notes                                               |
-| ------------------------------------------------------ | --------------------------------------------------- | --------------------------------------------------- |
-| dust                                                   | تۆز                                                 | Standard Sorani word.                               |
-| respirable crystalline silica (RCS)                    | سیلیکای کریستاڵیی هەڵمژراو (RCS)                    | **show English**. No source. Native check.          |
-| crystalline silica, amorphous silica, cristobalite     | سیلیکای کریستاڵی؛ سیلیکای نامۆرف؛ کریستۆباڵایت      | No source. Native check.                            |
-| silicosis, COPD                                        | سیلیکۆزیس؛ COPD                                    | Keep COPD. No source. Native check.                 |
-| exposure limit, action level                           | سنووری بەرکەوتن؛ ئاستی کردار                        | No source. Native check.                            |
-| respirator                                             | دەمامکی هەناسەدان (respirator)                      | Not ئامێری هەناسەدانی نەخۆشخانە. Native check.      |
-| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                       | Never translated.                                   |
-| half mask, powered respirator (PAPR)                   | نیودەمامک؛ دەمامکی ماتۆڕدار (PAPR)                  | No source. Native check.                            |
-| fit test                                               | تاقیکردنەوەی گونجاویی دەمامک                        | No source. Native check.                            |
-| HEPA vacuum (dust Class M)                             | گسکی کارەبایی HEPA (پۆلی تۆز Class M)               | Keep HEPA and Class M.                              |
-| wet cleaning (wet mop, wet-wipe), dry sweeping         | پاککردنەوەی تەڕ؛ گسکدانی وشک                        | No source. Native check.                            |
-| local exhaust ventilation (LEV)                        | هەواکێشانی ناوخۆیی (LEV)                            | **show English**. No source. Native check.          |
-| make-up air                                            | هەوای تازەی جێگرەوە                                | No source. Native check.                            |
-| spray booth (water-backed booth), overspray            | ژوورۆچکەی پرژاندن؛ پرژەی زیادە                     | No source. Native check.                            |
-| fumes (kiln fumes)                                     | دووکەڵ و هەڵمی فڕن                                  | No source. Native check.                            |
-| carbon monoxide (CO), CO alarm                         | یەکئۆکسایدی کاربۆن (CO)؛ زەنگی CO                   | No source. Native check.                            |
-| metal fume fever, manganism                            | تای هەڵمی کانزا؛ ژەهراویبوون بە مەنگەنیز            | No source. Native check.                            |
-| safety data sheet (SDS; older: MSDS)                   | پەڕەی زانیاریی سەلامەتی (SDS)                       | No source. Native check.                            |
-| GHS, pictogram, signal word, hazard statement          | GHS؛ نیشانەی مەترسی؛ وشەی ئاگادارکردنەوە؛ ڕاگەیاندنی مەترسی | No source. Native check.                    |
-| Not classified                                         | پۆلێن نەکراوە                                       | No source. Native check.                            |
-| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC گرووپی 1, 2A, 2B, 3 (شێرپەنجەدەر)             | Keep IARC and group numbers.                        |
-| toxic, harmful                                         | ژەهراوی؛ زیانبەخش                                   | Keep hazard levels distinct.                        |
-| soluble, insoluble, slightly soluble                   | تواوە؛ نەتواوە؛ کەم تواوە                           | No source. Native check.                            |
-| swallow (ingestion), breathe in (inhalation)           | قووتدان؛ هەڵمژین                                    | No source. Native check.                            |
-| acute, chronic                                         | توند (کوتوپڕ)؛ درێژخایەن                            | No source. Native check.                            |
-| poison centre (poison line, poison control)            | سەنتەری ژەهر (هێڵی ژەهر)                            | No IQ/IR poison line built yet; keep generic text.  |
-| blood lead test, blood lead reference value            | پشکنینی قوڕقوشم لە خوێندا؛ بەهای سەرچاوەی قوڕقوشم   | No source. Native check.                            |
-| lead-free (leadless)                                   | بێ قوڕقوشم                                          | No source. Native check.                            |
-| food safe (food-safe)                                  | سەلامەت بۆ بەرکەوتن لەگەڵ خواردن (food-safe)        | **show English**. No source. Native check.          |
-| leach test (laboratory leach test, metal release test) | تاقیکردنەوەی تاقیگەیی بۆ دەرچوونی کانزاکان          | Covers all metals released, not only Pb/Cd.         |
-| liner glaze                                            | گڵەیزی ناوەوەی پارێزەر                              | **show English**. No source. Native check.          |
-| contact dermatitis, barrier cream                      | هەوکردنی پێست لە بەرکەوتن؛ کرێمی پارێزەر            | No source. Native check.                            |
-| infrared (IR), IR-rated welding glasses, shade 3       | تیشکی ژێرسوور (IR)؛ چاویلکەی پارێزەری IR، پلە 3     | No source. Native check.                            |
-| combustible, clearance, dedicated circuit              | گڕگرتوو؛ دووریی سەلامەت؛ هێڵی کارەبایی تایبەت      | No source. Native check.                            |
+| English                                                | Sorani Kurdish                                              | Notes                                              |
+| ------------------------------------------------------ | ----------------------------------------------------------- | -------------------------------------------------- |
+| dust                                                   | تۆز                                                         | Standard Sorani word.                              |
+| respirable crystalline silica (RCS)                    | سیلیکای کریستاڵیی هەڵمژراو (RCS)                            | **show English**. No source. Native check.         |
+| crystalline silica, amorphous silica, cristobalite     | سیلیکای کریستاڵی؛ سیلیکای نامۆرف؛ کریستۆباڵایت              | No source. Native check.                           |
+| silicosis, COPD                                        | سیلیکۆزیس؛ COPD                                             | Keep COPD. No source. Native check.                |
+| exposure limit, action level                           | سنووری بەرکەوتن؛ ئاستی کردار                                | No source. Native check.                           |
+| respirator                                             | دەمامکی هەناسەدان (respirator)                              | Not ئامێری هەناسەدانی نەخۆشخانە. Native check.     |
+| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                               | Never translated.                                  |
+| half mask, powered respirator (PAPR)                   | نیودەمامک؛ دەمامکی ماتۆڕدار (PAPR)                          | No source. Native check.                           |
+| fit test                                               | تاقیکردنەوەی گونجاویی دەمامک                                | No source. Native check.                           |
+| HEPA vacuum (dust Class M)                             | گسکی کارەبایی HEPA (پۆلی تۆز Class M)                       | Keep HEPA and Class M.                             |
+| wet cleaning (wet mop, wet-wipe), dry sweeping         | پاککردنەوەی تەڕ؛ گسکدانی وشک                                | No source. Native check.                           |
+| local exhaust ventilation (LEV)                        | هەواکێشانی ناوخۆیی (LEV)                                    | **show English**. No source. Native check.         |
+| make-up air                                            | هەوای تازەی جێگرەوە                                         | No source. Native check.                           |
+| spray booth (water-backed booth), overspray            | ژوورۆچکەی پرژاندن؛ پرژەی زیادە                              | No source. Native check.                           |
+| fumes (kiln fumes)                                     | دووکەڵ و هەڵمی فڕن                                          | No source. Native check.                           |
+| carbon monoxide (CO), CO alarm                         | یەکئۆکسایدی کاربۆن (CO)؛ زەنگی CO                           | No source. Native check.                           |
+| metal fume fever, manganism                            | تای هەڵمی کانزا؛ ژەهراویبوون بە مەنگەنیز                    | No source. Native check.                           |
+| safety data sheet (SDS; older: MSDS)                   | پەڕەی زانیاریی سەلامەتی (SDS)                               | No source. Native check.                           |
+| GHS, pictogram, signal word, hazard statement          | GHS؛ نیشانەی مەترسی؛ وشەی ئاگادارکردنەوە؛ ڕاگەیاندنی مەترسی | No source. Native check.                           |
+| Not classified                                         | پۆلێن نەکراوە                                               | No source. Native check.                           |
+| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC گرووپی 1, 2A, 2B, 3 (شێرپەنجەدەر)                      | Keep IARC and group numbers.                       |
+| toxic, harmful                                         | ژەهراوی؛ زیانبەخش                                           | Keep hazard levels distinct.                       |
+| soluble, insoluble, slightly soluble                   | تواوە؛ نەتواوە؛ کەم تواوە                                   | No source. Native check.                           |
+| swallow (ingestion), breathe in (inhalation)           | قووتدان؛ هەڵمژین                                            | No source. Native check.                           |
+| acute, chronic                                         | توند (کوتوپڕ)؛ درێژخایەن                                    | No source. Native check.                           |
+| poison centre (poison line, poison control)            | سەنتەری ژەهر (هێڵی ژەهر)                                    | No IQ/IR poison line built yet; keep generic text. |
+| blood lead test, blood lead reference value            | پشکنینی قوڕقوشم لە خوێندا؛ بەهای سەرچاوەی قوڕقوشم           | No source. Native check.                           |
+| lead-free (leadless)                                   | بێ قوڕقوشم                                                  | No source. Native check.                           |
+| food safe (food-safe)                                  | سەلامەت بۆ بەرکەوتن لەگەڵ خواردن (food-safe)                | **show English**. No source. Native check.         |
+| leach test (laboratory leach test, metal release test) | تاقیکردنەوەی تاقیگەیی بۆ دەرچوونی کانزاکان                  | Covers all metals released, not only Pb/Cd.        |
+| liner glaze                                            | گڵەیزی ناوەوەی پارێزەر                                      | **show English**. No source. Native check.         |
+| contact dermatitis, barrier cream                      | هەوکردنی پێست لە بەرکەوتن؛ کرێمی پارێزەر                    | No source. Native check.                           |
+| infrared (IR), IR-rated welding glasses, shade 3       | تیشکی ژێرسوور (IR)؛ چاویلکەی پارێزەری IR، پلە 3             | No source. Native check.                           |
+| combustible, clearance, dedicated circuit              | گڕگرتوو؛ دووریی سەلامەت؛ هێڵی کارەبایی تایبەت               | No source. Native check.                           |
 
 ### 2.8 The app's own words
 
-| English                                                                                | Sorani Kurdish                                                                       | Notes                                       |
-| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------- |
-| recipe (Recipes)                                                                       | ڕێچەتە (ڕێچەتەکان)                                                                   | No source. Native check.                    |
-| studio notebook (notebook)                                                             | دەفتەری ستۆدیۆ (دەفتەر)                                                              | No source. Native check.                    |
-| material (Materials)                                                                   | ماددە (ماددە خاوەکان)                                                               |                                             |
-| My materials                                                                           | ماددەکانی من                                                                         |                                             |
-| Standard (standard materials)                                                          | ستاندارد (ماددە ستانداردەکان)                                                        |                                             |
-| library                                                                                | ئەرشیفی ماددەکان                                                                     | Built-in list, not کتێبخانە (book library). |
-| additive (Additives)                                                                   | زیادکراو (زیادکراوەکان)                                                              |                                             |
-| amount (Amount)                                                                        | بڕ (بڕ)                                                                              |                                             |
-| Share                                                                                  | پشک                                                                                  | % of batch, not sharing with others.        |
-| To percent, To parts, Scale to a batch, Scale                                          | گۆڕین بۆ لەسەدا؛ گۆڕین بۆ بەش؛ گونجاندن بۆ کۆمەڵە؛ گۆڕینی قەبارە                     |                                             |
-| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | قەبارەی کۆمەڵە؛ لیستی کێشان؛ کێشانە ناو؛ کێشان؛ کێشراو؛ کۆی بەردەوام؛ هەمووی پێکەوە  | Native check.                               |
-| Unity formula (Unity)                                                                  | فۆرمولای یەکێتی (یەکێتی)                                                             |                                             |
-| Wildcards                                                                              | ئۆکسایدەکانی تر                                                                      | Colorants/opacifiers column.                |
-| Compare                                                                                | بەراوردکردن                                                                          |                                             |
-| Save, Save and add next recipe, Save as a copy, Print                                  | پاشەکەوتکردن؛ پاشەکەوتکردن و زیادکردنی ڕێچەتەی دواتر؛ پاشەکەوتکردن وەک کۆپی؛ چاپکردن | Sorani UI («پاشەکەوتکردن»).                 |
-| swap (Try modern materials and compare, Undo the swap)                                 | گۆڕین (ماددە نوێیەکان تاقی بکەرەوە و بەراورد بکە؛ پاشگەزبوونەوە لە گۆڕین)            |                                             |
-| like for like, gram for gram, one for one, pound for pound                             | یەک بە یەک؛ گرام بە گرام؛ پاوەند بە پاوەند                                          |                                             |
-| Suggest amounts and compare                                                            | پێشنیارکردنی بڕەکان و بەراوردکردن                                                    |                                             |
-| Replace lead (Replace lead and compare)                                                | گۆڕینی قوڕقوشم (گۆڕینی قوڕقوشم و بەراوردکردن)                                        |                                             |
-| Match with what I have (Match and compare)                                             | گونجاندن لەگەڵ ئەوەی هەمە (گونجاندن و بەراوردکردن)                                   |                                             |
-| materials on hand (the shelf)                                                          | ماددە بەردەستەکان (ڕەفە)                                                             | Figurative shelf, not kiln shelf.           |
-| Materials to try, Must use                                                             | ماددەکان بۆ تاقیکردنەوە؛ پێویستە بەکاربهێنرێت                                       |                                             |
-| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | لابردن؛ ڕێگەدان بە زیاتر؛ زیادکردن؛ بەکارهێنان لە جیاتی؛ هەژمارکردنەوە؛ سەرنجی چی بدەن |                                           |
-| Discontinued, Hard to get, Historical                                                  | وەستاوە؛ بە زەحمەت دەست دەکەوێت؛ مێژوویی                                             |                                             |
-| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | بەکارهێنان لە جیاتی؛ هاوشێوە؛ جێگرەوەیە بۆ؛ هەروەها پێی دەوترێت؛ دروستکەر؛ مەترسییەکان |                                            |
-| Kind (All kinds)                                                                       | جۆر (هەموو جۆرەکان)                                                                  |                                             |
-| Sold in, Where you work                                                                | دەفرۆشرێت لە؛ لە کوێ کار دەکەن                                                        |                                             |
-| Firing logs (firing record)                                                            | تۆمارەکانی سووتاندن (تۆماری سووتاندن)                                                |                                             |
-| field, row                                                                             | خانە؛ ڕیز                                                                            |                                             |
-| trial (Your trial, Try it now, Discard trial)                                          | تاقیکردنەوە (تاقیکردنەوەکەت؛ ئێستا تاقی بکەرەوە؛ لابردنی تاقیکردنەوە)                |                                             |
-| Typing amounts                                                                         | نووسینی بڕەکان                                                                       |                                             |
-| Firing (To Orton cones, By temperature, as a kiln controller's program)                | سووتاندن (بە قوچەکی Orton؛ بە پلەی گەرمی، وەک بەرنامەی کۆنترۆڵکەری فڕن)              |                                             |
-| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | چڕیی گڵەیز (کێشی تایبەتی؛ پلەکانی Baumé؛ کێشی پاینت)                                |                                             |
-| Light or dark, Colors                                                                  | ڕووناک یان تاریک؛ ڕەنگەکان                                                           |                                             |
-| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | یەکەکانی کێشی کۆمەڵە (گرام؛ پاوەند و ئۆنس)؛ گرام لە لیستە چاپکراوەکاندا              |                                             |
-| Lead (Off, On, Turn lead on, Keep it off)                                              | قوڕقوشم (داخراو؛ کراوە؛ کردنەوەی قوڕقوشم؛ بە داخراوی هێشتنەوە)                       |                                             |
-| English terms (Show the English after key terms)                                       | زاراوە ئینگلیزییەکان (نیشاندانی ئینگلیزی لە دوای زاراوە سەرەکییەکان)                 |                                             |
-| Translation notice (About this translation, Suggest a correction, Read the English)    | ئاگاداریی وەرگێڕان (دەربارەی ئەم وەرگێڕانە؛ پێشنیارکردنی ڕاستکردنەوە؛ خوێندنەوە بە ئینگلیزی) |                                      |
-| Trash                                                                                  | سەبەتەی زبڵ                                                                          |                                             |
-| Remove (Yes, remove), Delete my account                                                | سڕینەوە (بەڵێ، بسڕێتەوە)؛ سڕینەوەی هەژمارەکەم                                       |                                             |
+| English                                                                                | Sorani Kurdish                                                                               | Notes                                       |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| recipe (Recipes)                                                                       | ڕێچەتە (ڕێچەتەکان)                                                                           | No source. Native check.                    |
+| studio notebook (notebook)                                                             | دەفتەری ستۆدیۆ (دەفتەر)                                                                      | No source. Native check.                    |
+| material (Materials)                                                                   | ماددە (ماددە خاوەکان)                                                                        |                                             |
+| My materials                                                                           | ماددەکانی من                                                                                 |                                             |
+| Standard (standard materials)                                                          | ستاندارد (ماددە ستانداردەکان)                                                                |                                             |
+| library                                                                                | ئەرشیفی ماددەکان                                                                             | Built-in list, not کتێبخانە (book library). |
+| additive (Additives)                                                                   | زیادکراو (زیادکراوەکان)                                                                      |                                             |
+| amount (Amount)                                                                        | بڕ (بڕ)                                                                                      |                                             |
+| Share                                                                                  | پشک                                                                                          | % of batch, not sharing with others.        |
+| To percent, To parts, Scale to a batch, Scale                                          | گۆڕین بۆ لەسەدا؛ گۆڕین بۆ بەش؛ گونجاندن بۆ کۆمەڵە؛ گۆڕینی قەبارە                             |                                             |
+| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | قەبارەی کۆمەڵە؛ لیستی کێشان؛ کێشانە ناو؛ کێشان؛ کێشراو؛ کۆی بەردەوام؛ هەمووی پێکەوە          | Native check.                               |
+| Unity formula (Unity)                                                                  | فۆرمولای یەکێتی (یەکێتی)                                                                     |                                             |
+| Wildcards                                                                              | ئۆکسایدەکانی تر                                                                              | Colorants/opacifiers column.                |
+| Compare                                                                                | بەراوردکردن                                                                                  |                                             |
+| Save, Save and add next recipe, Save as a copy, Print                                  | پاشەکەوتکردن؛ پاشەکەوتکردن و زیادکردنی ڕێچەتەی دواتر؛ پاشەکەوتکردن وەک کۆپی؛ چاپکردن         | Sorani UI («پاشەکەوتکردن»).                 |
+| swap (Try modern materials and compare, Undo the swap)                                 | گۆڕین (ماددە نوێیەکان تاقی بکەرەوە و بەراورد بکە؛ پاشگەزبوونەوە لە گۆڕین)                    |                                             |
+| like for like, gram for gram, one for one, pound for pound                             | یەک بە یەک؛ گرام بە گرام؛ پاوەند بە پاوەند                                                   |                                             |
+| Suggest amounts and compare                                                            | پێشنیارکردنی بڕەکان و بەراوردکردن                                                            |                                             |
+| Replace lead (Replace lead and compare)                                                | گۆڕینی قوڕقوشم (گۆڕینی قوڕقوشم و بەراوردکردن)                                                |                                             |
+| Match with what I have (Match and compare)                                             | گونجاندن لەگەڵ ئەوەی هەمە (گونجاندن و بەراوردکردن)                                           |                                             |
+| materials on hand (the shelf)                                                          | ماددە بەردەستەکان (ڕەفە)                                                                     | Figurative shelf, not kiln shelf.           |
+| Materials to try, Must use                                                             | ماددەکان بۆ تاقیکردنەوە؛ پێویستە بەکاربهێنرێت                                                |                                             |
+| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | لابردن؛ ڕێگەدان بە زیاتر؛ زیادکردن؛ بەکارهێنان لە جیاتی؛ هەژمارکردنەوە؛ سەرنجی چی بدەن       |                                             |
+| Discontinued, Hard to get, Historical                                                  | وەستاوە؛ بە زەحمەت دەست دەکەوێت؛ مێژوویی                                                     |                                             |
+| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | بەکارهێنان لە جیاتی؛ هاوشێوە؛ جێگرەوەیە بۆ؛ هەروەها پێی دەوترێت؛ دروستکەر؛ مەترسییەکان       |                                             |
+| Kind (All kinds)                                                                       | جۆر (هەموو جۆرەکان)                                                                          |                                             |
+| Sold in, Where you work                                                                | دەفرۆشرێت لە؛ لە کوێ کار دەکەن                                                               |                                             |
+| Firing logs (firing record)                                                            | تۆمارەکانی سووتاندن (تۆماری سووتاندن)                                                        |                                             |
+| field, row                                                                             | خانە؛ ڕیز                                                                                    |                                             |
+| trial (Your trial, Try it now, Discard trial)                                          | تاقیکردنەوە (تاقیکردنەوەکەت؛ ئێستا تاقی بکەرەوە؛ لابردنی تاقیکردنەوە)                        |                                             |
+| Typing amounts                                                                         | نووسینی بڕەکان                                                                               |                                             |
+| Firing (To Orton cones, By temperature, as a kiln controller's program)                | سووتاندن (بە قوچەکی Orton؛ بە پلەی گەرمی، وەک بەرنامەی کۆنترۆڵکەری فڕن)                      |                                             |
+| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | چڕیی گڵەیز (کێشی تایبەتی؛ پلەکانی Baumé؛ کێشی پاینت)                                         |                                             |
+| Light or dark, Colors                                                                  | ڕووناک یان تاریک؛ ڕەنگەکان                                                                   |                                             |
+| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | یەکەکانی کێشی کۆمەڵە (گرام؛ پاوەند و ئۆنس)؛ گرام لە لیستە چاپکراوەکاندا                      |                                             |
+| Lead (Off, On, Turn lead on, Keep it off)                                              | قوڕقوشم (داخراو؛ کراوە؛ کردنەوەی قوڕقوشم؛ بە داخراوی هێشتنەوە)                               |                                             |
+| English terms (Show the English after key terms)                                       | زاراوە ئینگلیزییەکان (نیشاندانی ئینگلیزی لە دوای زاراوە سەرەکییەکان)                         |                                             |
+| Translation notice (About this translation, Suggest a correction, Read the English)    | ئاگاداریی وەرگێڕان (دەربارەی ئەم وەرگێڕانە؛ پێشنیارکردنی ڕاستکردنەوە؛ خوێندنەوە بە ئینگلیزی) |                                             |
+| Trash                                                                                  | سەبەتەی زبڵ                                                                                  |                                             |
+| Remove (Yes, remove), Delete my account                                                | سڕینەوە (بەڵێ، بسڕێتەوە)؛ سڕینەوەی هەژمارەکەم                                                |                                             |
 
 ### 2.9 Signing in
 
-| English          | Sorani Kurdish           | Notes                                |
-| ---------------- | ------------------------ | ------------------------------------ |
-| two-step sign-in | چوونەژوورەوەی دوو-هەنگاو | No source. Native check.             |
-| authenticator app| ئەپی دڵنیاکەرەوە         | No source. Native check.             |
-| setup key        | کلیلی ڕێکخستن           | No source. Native check.             |
-| QR code          | کۆدی QR                  | Standard UI.                         |
-| passkey          | کلیلی تێپەڕبوون          | No source. Native check.             |
-| recovery code    | کۆدی گەڕاندنەوە          | No source. Native check.             |
-| security key     | کلیلی ئاسایش             | No source. Native check.             |
-| sign in          | چوونەژوورەوە             | Sorani UI («چوونەژوورەوە»).          |
-| sign out         | چوونەدەرەوە              | Sorani UI.                           |
-| account          | هەژمار                   | Standard Sorani UI.                  |
-| password         | وشەی نهێنی               | Standard Sorani UI.                  |
-| trusted device   | ئامێری متمانەپێکراو      | No source. Native check.             |
+| English           | Sorani Kurdish           | Notes                       |
+| ----------------- | ------------------------ | --------------------------- |
+| two-step sign-in  | چوونەژوورەوەی دوو-هەنگاو | No source. Native check.    |
+| authenticator app | ئەپی دڵنیاکەرەوە         | No source. Native check.    |
+| setup key         | کلیلی ڕێکخستن            | No source. Native check.    |
+| QR code           | کۆدی QR                  | Standard UI.                |
+| passkey           | کلیلی تێپەڕبوون          | No source. Native check.    |
+| recovery code     | کۆدی گەڕاندنەوە          | No source. Native check.    |
+| security key      | کلیلی ئاسایش             | No source. Native check.    |
+| sign in           | چوونەژوورەوە             | Sorani UI («چوونەژوورەوە»). |
+| sign out          | چوونەدەرەوە              | Sorani UI.                  |
+| account           | هەژمار                   | Standard Sorani UI.         |
+| password          | وشەی نهێنی               | Standard Sorani UI.         |
+| trusted device    | ئامێری متمانەپێکراو      | No source. Native check.    |
 
 ## 3. Never translated
 

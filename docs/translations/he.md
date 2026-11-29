@@ -5,7 +5,7 @@ For translating Glazecalc into Hebrew (`he`), in standard modern Hebrew (עבר�
 Main sources, cited below by short name (all read 2026-11-28 via search summaries unless noted):
 
 - **Minerco**: מינרקו (Minerco, Netanya), [minerco.co.il](https://www.minerco.co.il/): חומרי גלם, קאולין, פלדספר, סיליקה, פריטה, גלזורה, שריפת ביסק, חימר, אבנית (Stoneware), פורצלן, קונוס אורטון.
-- **he.wikipedia**: Hebrew Wikipedia articles [קרמיקה](https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%9E%D7%99%D7%A7%D7%94), [זיגוג (קרמיקה)](https://he.wikipedia.org/wiki/%D7%96%D7%99%D7%92%D7%95%D7%92_(%D7%A7%D7%A8%D7%9E%D7%99%D7%A7%D7%94)), [קאוליניט](https://he.wikipedia.org/wiki/%D7%A7%D7%90%D7%95%D7%9C%D7%99%D7%A0%D7%99%D7%98), [ביסקוויט (קרמיקה)](https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%A1%D7%A7%D7%95%D7%95%D7%99%D7%98_(%D7%A7%D7%A8%D7%9E%D7%99%D7%A7%D7%94)): גלזורה / זיגוג, חרסית סינית, שריפת ביסקוויט, פצלת השדה, מתך, כבשן.
+- **he.wikipedia**: Hebrew Wikipedia articles [קרמיקה](https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%9E%D7%99%D7%A7%D7%94), [זיגוג (קרמיקה)](<https://he.wikipedia.org/wiki/%D7%96%D7%99%D7%92%D7%95%D7%92_(%D7%A7%D7%A8%D7%9E%D7%99%D7%A7%D7%94)>), [קאוליניט](https://he.wikipedia.org/wiki/%D7%A7%D7%90%D7%95%D7%9C%D7%99%D7%A0%D7%99%D7%98), [ביסקוויט (קרמיקה)](<https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%A1%D7%A7%D7%95%D7%95%D7%99%D7%98_(%D7%A7%D7%A8%D7%9E%D7%99%D7%A7%D7%94)>): גלזורה / זיגוג, חרסית סינית, שריפת ביסקוויט, פצלת השדה, מתך, כבשן.
 - **OSH 1984**: תקנות הבטיחות בעבודה (גהות תעסוקתית ובריאות הציבור והעובדים באבק מזיק), התשמ"ד-1984 ([gov.il](https://www.gov.il/), [osh.org.il](https://www.osh.org.il/)): סיליקה גבישית, סיליקוזיס, אבק מזיק, מערכות יניקה מקומית, מסכות נשימה.
 - **SII / ת"י 1003**: מכון התקנים הישראלי ומשרד הבריאות ([sii.org.il](https://www.sii.org.il/), [health.gov.il](https://www.health.gov.il/), [hermonlabs.co.il](https://www.hermonlabs.co.il/)): זליגת עופרת וקדמיום מכלים הבאים במגע עם מזון, סדרת ת"י 1003.
 - **Rambam**: המרכז הארצי למידע בהרעלות, הקריה הרפואית רמב"ם ([rambam.org.il](https://www.rambam.org.il/)).
@@ -48,7 +48,7 @@ Hebrew has no uppercase/lowercase distinction. Embedded Latin names, trade names
 - **Comma, question mark, colon**: `,` `?` `:` (no space before them; one space after).
 - **Quotation marks**: `"`…`"` or `״`…`״` (use typographic `“…”` or standard straight `"…"` consistently — in Hebrew prose `"…"` is standard; keep quotes around `"כחול בורון"` for `"boron blue"`). Never wrap UI button names in quotes unnecessarily.
 - **Apostrophe / geresh**: use `׳` (geresh) or typographic `’` where Hebrew spelling needs one; write straight `''` only where README requires (before `{`, `}` or `#`, and in `safety`, `regions`, `records`).
-- **Dashes and ranges**: en dash `–` without spaces between figures («1222–1240 °C», «קונוסים 06–04», «1–3%»); spaced en dash ` – ` inside sentences.
+- **Dashes and ranges**: en dash `–` without spaces between figures («1222–1240 °C», «קונוסים 06–04», «1–3%»); spaced en dash `–` inside sentences.
 - **Prefixes and placeholders**: Hebrew prepositional prefixes (`ב־`, `ל־`, `מ־`, `ה־`, `ו־`) must **never** be glued directly onto placeholders (`ב{name}` is hard to read with RTL/LTR boundaries and variable values). Always place a generic Hebrew noun before the placeholder: «במתכון {name}», «עבור האזור {region}», «פריטה Ferro 3134». Never call `{region}` a country («מדינה»): always say **אזור** (Hong Kong is a region, not a country).
 
 ### Numbers and units
@@ -119,318 +119,318 @@ Israel is not an EU member state; Israeli food-contact standards (**ת"י 1003**
 
 ### 2.1 Glaze and its chemistry
 
-| English                                      | Hebrew                                  | Notes                                                                                             |
-| -------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| glaze                                        | גלזורה                                  | **show English**. Minerco («גלזורה»); he.wikipedia also gives זיגוג. Verb: לזגג.                  |
-| glass former                                 | יוצר זכוכית                             | **show English**. he.wikipedia / Minerco («יוצר זכוכית»).                                         |
-| flux                                         | מתך                                     | **show English**. he.wikipedia («מַתְּךָ»).                                                        |
-| stabilizer                                   | מייצב                                   | **show English**. Standard glaze chemistry. Native check.                                         |
-| oxide                                        | תחמוצת (אוקסיד)                         | Standard Hebrew chemistry («תחמוצת»).                                                             |
-| R₂O and RO                                   | R₂O ו־RO                                | Symbols never translated.                                                                         |
-| alkali, alkaline                             | אלקלי; אלקליני                          | Standard chemistry (R₂O fluxes).                                                                  |
-| unity molecular formula (UMF)                | נוסחת יוניטי (UMF) / נוסחת זגר          | **show English**. No source. Native check.                                                        |
-| unity                                        | יוניטי (אחדות)                          | No source. Native check.                                                                          |
-| limit formula (target formula)               | נוסחת גבול (נוסחת יעד)                  | **show English**. No source; not a legal limit. Native check.                                     |
-| silica to alumina ratio                      | יחס סיליקה לאלומינה                     | **show English**. No source. Native check.                                                        |
-| flux balance                                 | איזון מתכים                             | No source. Native check.                                                                          |
-| oxide analysis (analysis, chemical analysis) | אנליזת תחמוצות (אנליזה כימית)           | No source. Native check.                                                                          |
-| formula (raw formula, fired)                 | נוסחה (נוסחה גולמית, נוסחה שרופה)       | No source. Native check.                                                                          |
-| loss on ignition (LOI)                       | הפסד בשריפה (LOI)                       | **show English**. No source. Native check.                                                        |
-| mole                                         | מול                                     | Standard chemistry unit.                                                                          |
-| molecular weight                             | משקל מולקולרי                           | Standard chemistry term.                                                                          |
-| equivalent weight, fired weight              | משקל אקוויוולנטי; משקל לאחר שריפה       | No source. Native check.                                                                          |
-| melt (noun)                                  | נתך (תמיסה מותכת)                       | No source. Native check.                                                                          |
-| thermal expansion (expansion)                | התפשטות תרמית                           | **show English**. Standard physics/ceramics.                                                      |
-| stiff, fluid, runny (viscosity)              | צמיג; זורם; נוזלי (צמיגות)              | No source. Native check.                                                                          |
-| raw, fired                                   | גולמי (לא שרוף); שרוף                   | Standard pottery terms.                                                                           |
-| gloss, satin, matte                          | מבריק; סאטן; מט                         | Standard glaze surfaces.                                                                          |
-| opaque, transparent, translucent, clear      | אטום; שקוף; שקוף למחצה; שקוף חסר צבע    | Standard glaze optics.                                                                            |
-| stable, durable                              | יציב; עמיד                              | Standard terms.                                                                                   |
-| crystals, crystalline                        | גבישים; גבישי                           | OSH 1984 («גבישית»).                                                                             |
-| boron blue                                   | "כחול בורון"                            | Keep quotes. No source. Native check.                                                             |
-| celadon                                      | סלדון                                   | Established glaze name.                                                                           |
-| tenmoku (temmoku)                            | טנמוקו                                  | Japanese loanword. Native check.                                                                  |
+| English                                      | Hebrew                               | Notes                                                                            |
+| -------------------------------------------- | ------------------------------------ | -------------------------------------------------------------------------------- |
+| glaze                                        | גלזורה                               | **show English**. Minerco («גלזורה»); he.wikipedia also gives זיגוג. Verb: לזגג. |
+| glass former                                 | יוצר זכוכית                          | **show English**. he.wikipedia / Minerco («יוצר זכוכית»).                        |
+| flux                                         | מתך                                  | **show English**. he.wikipedia («מַתְּךָ»).                                      |
+| stabilizer                                   | מייצב                                | **show English**. Standard glaze chemistry. Native check.                        |
+| oxide                                        | תחמוצת (אוקסיד)                      | Standard Hebrew chemistry («תחמוצת»).                                            |
+| R₂O and RO                                   | R₂O ו־RO                             | Symbols never translated.                                                        |
+| alkali, alkaline                             | אלקלי; אלקליני                       | Standard chemistry (R₂O fluxes).                                                 |
+| unity molecular formula (UMF)                | נוסחת יוניטי (UMF) / נוסחת זגר       | **show English**. No source. Native check.                                       |
+| unity                                        | יוניטי (אחדות)                       | No source. Native check.                                                         |
+| limit formula (target formula)               | נוסחת גבול (נוסחת יעד)               | **show English**. No source; not a legal limit. Native check.                    |
+| silica to alumina ratio                      | יחס סיליקה לאלומינה                  | **show English**. No source. Native check.                                       |
+| flux balance                                 | איזון מתכים                          | No source. Native check.                                                         |
+| oxide analysis (analysis, chemical analysis) | אנליזת תחמוצות (אנליזה כימית)        | No source. Native check.                                                         |
+| formula (raw formula, fired)                 | נוסחה (נוסחה גולמית, נוסחה שרופה)    | No source. Native check.                                                         |
+| loss on ignition (LOI)                       | הפסד בשריפה (LOI)                    | **show English**. No source. Native check.                                       |
+| mole                                         | מול                                  | Standard chemistry unit.                                                         |
+| molecular weight                             | משקל מולקולרי                        | Standard chemistry term.                                                         |
+| equivalent weight, fired weight              | משקל אקוויוולנטי; משקל לאחר שריפה    | No source. Native check.                                                         |
+| melt (noun)                                  | נתך (תמיסה מותכת)                    | No source. Native check.                                                         |
+| thermal expansion (expansion)                | התפשטות תרמית                        | **show English**. Standard physics/ceramics.                                     |
+| stiff, fluid, runny (viscosity)              | צמיג; זורם; נוזלי (צמיגות)           | No source. Native check.                                                         |
+| raw, fired                                   | גולמי (לא שרוף); שרוף                | Standard pottery terms.                                                          |
+| gloss, satin, matte                          | מבריק; סאטן; מט                      | Standard glaze surfaces.                                                         |
+| opaque, transparent, translucent, clear      | אטום; שקוף; שקוף למחצה; שקוף חסר צבע | Standard glaze optics.                                                           |
+| stable, durable                              | יציב; עמיד                           | Standard terms.                                                                  |
+| crystals, crystalline                        | גבישים; גבישי                        | OSH 1984 («גבישית»).                                                             |
+| boron blue                                   | "כחול בורון"                         | Keep quotes. No source. Native check.                                            |
+| celadon                                      | סלדון                                | Established glaze name.                                                          |
+| tenmoku (temmoku)                            | טנמוקו                               | Japanese loanword. Native check.                                                 |
 
 ### 2.2 Materials and oxides
 
-| English                                           | Hebrew                                               | Notes                                                            |
-| ------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------------------- |
-| silica (SiO₂)                                     | סיליקה (צורן דו-חמצני, SiO₂)                         | **show English**. Minerco, OSH 1984. Not צורן (Si) or סיליקון.   |
-| alumina (Al₂O₃)                                   | אלומינה (תחמוצת אלומיניום, Al₂O₃)                    | Standard ceramics term.                                          |
-| boron (B₂O₃)                                      | בורון (תחמוצת בורון, B₂O₃)                           | Standard ceramics term.                                          |
-| potash (K₂O)                                      | אשלג (תחמוצת אשלגן, K₂O)                             | **show English**. Keep K₂O clear vs potassium carbonate.         |
-| soda (Na₂O)                                       | סודה (תחמוצת נתרן, Na₂O)                             | **show English**. Keep Na₂O clear vs soda ash.                   |
-| lithium (Li₂O)                                    | ליתיום (תחמוצת ליתיום, Li₂O)                         | Standard chemistry.                                              |
-| calcium, lime (CaO)                               | סידן; תחמוצת סידן (CaO)                              | Avoid «סיד» alone where CaO oxide is meant.                      |
-| magnesium, magnesia (MgO)                         | מגנזיום; מגנזיה (תחמוצת מגנזיום, MgO)                | Standard chemistry.                                              |
-| barium (BaO), barium carbonate                    | בריום (BaO); בריום קרבונט                            | Standard chemistry.                                              |
-| strontium (SrO)                                   | סטרונציום (SrO)                                      | Standard chemistry.                                              |
-| zinc (ZnO), zinc oxide                            | אבץ (ZnO); תחמוצת אבץ                                | Standard chemistry.                                              |
-| lead (PbO)                                        | עופרת (PbO)                                          | ת"י 1003 («עופרת»).                                              |
-| iron (red iron oxide, black iron oxide)           | ברזל (תחמוצת ברזל אדומה, תחמוצת ברזל שחורה)          | Standard chemistry.                                              |
-| titanium, titania (TiO₂)                          | טיטניום; טיטניה (טיטניום דו-חמצני, TiO₂)             | Standard chemistry.                                              |
-| raw materials (materials)                         | חומרי גלם (חומרים)                                   | Minerco («חומרי גלם»).                                           |
-| feldspar (spar)                                   | פלדספר (פצלת השדה)                                   | **show English**. Minerco («פלדספר»); he.wikipedia («פצלת השדה»).|
-| potash feldspar, soda feldspar                    | פלדספר אשלגני; פלדספר נתרני                          | No source. Native check.                                         |
-| nepheline syenite                                 | נפלין סיאניט                                         | **show English**. Standard mineralogy. Native check.             |
-| Cornish stone (Cornwall stone, china stone)       | אבן קורנוול                                          | No source. Native check.                                         |
-| kaolin (UK: china clay)                           | קאולין (חרסית סינית)                                 | **show English**. Minerco («קאולין»), he.wikipedia.              |
-| calcined                                          | שרוף מראש (קלציני)                                   | No source. Native check.                                         |
-| ball clay                                         | בול קליי (Ball Clay)                                 | **show English**. No Hebrew bag source read. Native check.       |
-| bentonite                                         | בנטוניט                                              | Standard mineral name.                                           |
-| slip clay                                         | חרסית סליפ (חימר זיגוג טבעי)                         | No source. Native check.                                         |
-| whiting                                           | ווייטינג (גיר טחון, פחמת הסידן)                      | **show English**. No source. Not סיד. Native check.              |
-| dolomite, talc                                    | דולומיט; טלק                                         | Standard mineral names.                                          |
-| wollastonite                                      | וולסטוניט                                            | Standard mineral name.                                           |
-| flint                                             | צור (פלנט)                                           | **show English**. No source. Native check.                       |
-| quartz (free quartz, free silica)                 | קוורץ (קוורץ חופשי, סיליקה חופשית)                   | OSH 1984 / Minerco («קוורץ»).                                    |
-| frit                                              | פריטה                                                | **show English**. Minerco («פריטה»).                             |
-| raw borates (borax, colemanite, ulexite)          | בוראטים גולמיים (בוראקס, קולמניט, אולקסיט)           | No source. Native check.                                         |
-| soda ash, bone ash, wood ash                      | אפר סודה (נתרן פחמתי); אפר עצמות; אפר עץ             | No source. Native check.                                         |
-| colorant                                          | חומר צביעה (תחמוצת צביעה)                            | **show English**. No source. Native check.                       |
-| stain                                             | פיגמנט קראמי (סטיין)                                 | **show English**. No source. Native check.                       |
-| cobalt, copper, chrome, manganese, nickel         | קובלט; נחושת; כרום; מנגן; ניקל                       | Standard element names.                                          |
-| rutile                                            | רוטיל                                                | Standard mineral name.                                           |
-| opacifier                                         | חומר מאטים (מעכיר)                                   | No source. Native check.                                         |
-| zircon                                            | זירקון (סיליקט זירקוניום)                            | Standard mineral name.                                           |
-| suspender                                         | חומר תרחיף (משהה שקיעה)                              | No source. Native check.                                         |
-| refractory                                        | חסין אש (עמיד לחום)                                  | Standard ceramics term.                                          |
-| softening point, half-sphere point (fusion, flow) | נקודת ריכוך; נקודת חצי-כדור (התכה, זרימה)            | No source. Native check.                                         |
-| substitute (stand-in, replacement)                | תחליף                                                | Standard term.                                                   |
+| English                                           | Hebrew                                      | Notes                                                             |
+| ------------------------------------------------- | ------------------------------------------- | ----------------------------------------------------------------- |
+| silica (SiO₂)                                     | סיליקה (צורן דו-חמצני, SiO₂)                | **show English**. Minerco, OSH 1984. Not צורן (Si) or סיליקון.    |
+| alumina (Al₂O₃)                                   | אלומינה (תחמוצת אלומיניום, Al₂O₃)           | Standard ceramics term.                                           |
+| boron (B₂O₃)                                      | בורון (תחמוצת בורון, B₂O₃)                  | Standard ceramics term.                                           |
+| potash (K₂O)                                      | אשלג (תחמוצת אשלגן, K₂O)                    | **show English**. Keep K₂O clear vs potassium carbonate.          |
+| soda (Na₂O)                                       | סודה (תחמוצת נתרן, Na₂O)                    | **show English**. Keep Na₂O clear vs soda ash.                    |
+| lithium (Li₂O)                                    | ליתיום (תחמוצת ליתיום, Li₂O)                | Standard chemistry.                                               |
+| calcium, lime (CaO)                               | סידן; תחמוצת סידן (CaO)                     | Avoid «סיד» alone where CaO oxide is meant.                       |
+| magnesium, magnesia (MgO)                         | מגנזיום; מגנזיה (תחמוצת מגנזיום, MgO)       | Standard chemistry.                                               |
+| barium (BaO), barium carbonate                    | בריום (BaO); בריום קרבונט                   | Standard chemistry.                                               |
+| strontium (SrO)                                   | סטרונציום (SrO)                             | Standard chemistry.                                               |
+| zinc (ZnO), zinc oxide                            | אבץ (ZnO); תחמוצת אבץ                       | Standard chemistry.                                               |
+| lead (PbO)                                        | עופרת (PbO)                                 | ת"י 1003 («עופרת»).                                               |
+| iron (red iron oxide, black iron oxide)           | ברזל (תחמוצת ברזל אדומה, תחמוצת ברזל שחורה) | Standard chemistry.                                               |
+| titanium, titania (TiO₂)                          | טיטניום; טיטניה (טיטניום דו-חמצני, TiO₂)    | Standard chemistry.                                               |
+| raw materials (materials)                         | חומרי גלם (חומרים)                          | Minerco («חומרי גלם»).                                            |
+| feldspar (spar)                                   | פלדספר (פצלת השדה)                          | **show English**. Minerco («פלדספר»); he.wikipedia («פצלת השדה»). |
+| potash feldspar, soda feldspar                    | פלדספר אשלגני; פלדספר נתרני                 | No source. Native check.                                          |
+| nepheline syenite                                 | נפלין סיאניט                                | **show English**. Standard mineralogy. Native check.              |
+| Cornish stone (Cornwall stone, china stone)       | אבן קורנוול                                 | No source. Native check.                                          |
+| kaolin (UK: china clay)                           | קאולין (חרסית סינית)                        | **show English**. Minerco («קאולין»), he.wikipedia.               |
+| calcined                                          | שרוף מראש (קלציני)                          | No source. Native check.                                          |
+| ball clay                                         | בול קליי (Ball Clay)                        | **show English**. No Hebrew bag source read. Native check.        |
+| bentonite                                         | בנטוניט                                     | Standard mineral name.                                            |
+| slip clay                                         | חרסית סליפ (חימר זיגוג טבעי)                | No source. Native check.                                          |
+| whiting                                           | ווייטינג (גיר טחון, פחמת הסידן)             | **show English**. No source. Not סיד. Native check.               |
+| dolomite, talc                                    | דולומיט; טלק                                | Standard mineral names.                                           |
+| wollastonite                                      | וולסטוניט                                   | Standard mineral name.                                            |
+| flint                                             | צור (פלנט)                                  | **show English**. No source. Native check.                        |
+| quartz (free quartz, free silica)                 | קוורץ (קוורץ חופשי, סיליקה חופשית)          | OSH 1984 / Minerco («קוורץ»).                                     |
+| frit                                              | פריטה                                       | **show English**. Minerco («פריטה»).                              |
+| raw borates (borax, colemanite, ulexite)          | בוראטים גולמיים (בוראקס, קולמניט, אולקסיט)  | No source. Native check.                                          |
+| soda ash, bone ash, wood ash                      | אפר סודה (נתרן פחמתי); אפר עצמות; אפר עץ    | No source. Native check.                                          |
+| colorant                                          | חומר צביעה (תחמוצת צביעה)                   | **show English**. No source. Native check.                        |
+| stain                                             | פיגמנט קראמי (סטיין)                        | **show English**. No source. Native check.                        |
+| cobalt, copper, chrome, manganese, nickel         | קובלט; נחושת; כרום; מנגן; ניקל              | Standard element names.                                           |
+| rutile                                            | רוטיל                                       | Standard mineral name.                                            |
+| opacifier                                         | חומר מאטים (מעכיר)                          | No source. Native check.                                          |
+| zircon                                            | זירקון (סיליקט זירקוניום)                   | Standard mineral name.                                            |
+| suspender                                         | חומר תרחיף (משהה שקיעה)                     | No source. Native check.                                          |
+| refractory                                        | חסין אש (עמיד לחום)                         | Standard ceramics term.                                           |
+| softening point, half-sphere point (fusion, flow) | נקודת ריכוך; נקודת חצי-כדור (התכה, זרימה)   | No source. Native check.                                          |
+| substitute (stand-in, replacement)                | תחליף                                       | Standard term.                                                    |
 
 ### 2.3 Clay, ware and firing stages
 
-| English                         | Hebrew                                | Notes                                                 |
-| --------------------------------- | ------------------------------------- | ----------------------------------------------------- |
-| clay body (body)                | גוף החימר (גוף הכלי)                  | **show English**. Minerco («גופי חימר»).              |
-| ware (pot, piece)               | כלים (כלי)                            | ת"י 1003 («כלי חרס»).                                 |
-| functional ware                 | כלים שימושיים                         | Standard studio term.                                 |
-| hollowware, flatware            | כלים חלולים; כלים שטוחים              | No source. Native check.                              |
-| earthenware                     | חרס (אדמית)                           | **show English**. Minerco («אדמית»).                  |
-| stoneware                       | אבנית (Stoneware)                     | **show English**. Minerco («אבנית Stoneware»).        |
-| porcelain                       | פורצלן (חרסינה)                       | Minerco («פורצלן»).                                   |
-| vitreous, vitrification         | זגוגי; זיגוג עצמי של החימר (ויטריפיקציה) | No source. Native check.                           |
-| porous, porosity                | נקבובי; נקבוביות                      | he.wikipedia («נקבובי»).                              |
-| mature, maturity                | בשלות (הבשלת החימר/הגלזורה)           | No source. Native check.                              |
-| plastic, plasticity             | גמיש (פלסטי); פלסטיות                 | he.wikipedia («פלסטי»).                               |
-| greenware                       | כלים ירוקים (כלים לפני שריפה)         | **show English**. No source. Native check.            |
-| leather-hard                    | יבש כעור (קשה כעור)                   | No source. Native check.                              |
-| bone dry                        | יבש לחלוטין (יבש כעצם)                | No source. Native check.                              |
-| bisque (UK: biscuit)            | ביסק (שריפת ביסק / ביסקוויט)          | **show English**. Minerco («ביסק»); he.wikipedia.     |
-| glaze firing (UK: glost firing) | שריפת גלזורה (שריפת זיגוג)            | **show English**. he.wikipedia («שרפת הזיגוג»).       |
-| once-firing (single firing)     | שריפה חד-פעמית                        | **show English**. No source. Native check.            |
-| slip                            | סליפ (חימר נוזלי)                     | No source. Native check.                              |
-| engobe                          | אנגוב                                 | Standard pottery term.                                |
-| underglaze                      | צבעי תת-גלזורה (אנדרגלייז)            | No source. Native check.                              |
-| foot                            | תחתית הכלי (רגל)                      | No source. Native check.                              |
-| low fire, mid fire, high fire   | שריפה נמוכה; שריפה בינונית; שריפה גבוהה | Standard studio terms.                              |
-| raku                            | ראקו                                  | Japanese loanword.                                    |
+| English                         | Hebrew                                   | Notes                                             |
+| ------------------------------- | ---------------------------------------- | ------------------------------------------------- |
+| clay body (body)                | גוף החימר (גוף הכלי)                     | **show English**. Minerco («גופי חימר»).          |
+| ware (pot, piece)               | כלים (כלי)                               | ת"י 1003 («כלי חרס»).                             |
+| functional ware                 | כלים שימושיים                            | Standard studio term.                             |
+| hollowware, flatware            | כלים חלולים; כלים שטוחים                 | No source. Native check.                          |
+| earthenware                     | חרס (אדמית)                              | **show English**. Minerco («אדמית»).              |
+| stoneware                       | אבנית (Stoneware)                        | **show English**. Minerco («אבנית Stoneware»).    |
+| porcelain                       | פורצלן (חרסינה)                          | Minerco («פורצלן»).                               |
+| vitreous, vitrification         | זגוגי; זיגוג עצמי של החימר (ויטריפיקציה) | No source. Native check.                          |
+| porous, porosity                | נקבובי; נקבוביות                         | he.wikipedia («נקבובי»).                          |
+| mature, maturity                | בשלות (הבשלת החימר/הגלזורה)              | No source. Native check.                          |
+| plastic, plasticity             | גמיש (פלסטי); פלסטיות                    | he.wikipedia («פלסטי»).                           |
+| greenware                       | כלים ירוקים (כלים לפני שריפה)            | **show English**. No source. Native check.        |
+| leather-hard                    | יבש כעור (קשה כעור)                      | No source. Native check.                          |
+| bone dry                        | יבש לחלוטין (יבש כעצם)                   | No source. Native check.                          |
+| bisque (UK: biscuit)            | ביסק (שריפת ביסק / ביסקוויט)             | **show English**. Minerco («ביסק»); he.wikipedia. |
+| glaze firing (UK: glost firing) | שריפת גלזורה (שריפת זיגוג)               | **show English**. he.wikipedia («שרפת הזיגוג»).   |
+| once-firing (single firing)     | שריפה חד-פעמית                           | **show English**. No source. Native check.        |
+| slip                            | סליפ (חימר נוזלי)                        | No source. Native check.                          |
+| engobe                          | אנגוב                                    | Standard pottery term.                            |
+| underglaze                      | צבעי תת-גלזורה (אנדרגלייז)               | No source. Native check.                          |
+| foot                            | תחתית הכלי (רגל)                         | No source. Native check.                          |
+| low fire, mid fire, high fire   | שריפה נמוכה; שריפה בינונית; שריפה גבוהה  | Standard studio terms.                            |
+| raku                            | ראקו                                     | Japanese loanword.                                |
 
 ### 2.4 Kilns, cones and firing
 
-| English                                                                     | Hebrew                                                                | Notes                                                     |
-| --------------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------- |
-| electric kiln, gas kiln, manual kiln                                        | כבשן חשמלי; כבשן גז; כבשן ידני                                        | he.wikipedia («כבשן»). Not תנור אפייה.                    |
-| firing, fire (verb), load                                                   | שריפה; לשרוף; טעינת הכבשן                                             | Minerco / he.wikipedia («שריפה» / «שרפה»).                |
-| kiln shelf (shelf)                                                          | מדף כבשן                                                              | Standard studio term.                                     |
-| element                                                                     | גוף חימום                                                             | Standard electrical term.                                 |
-| cone (pyrometric cone)                                                      | קונוס פירומטרי (קונוס)                                                | **show English**. Minerco («קונוס אורטון»).               |
-| cone number, cone chart                                                     | מספר קונוס; טבלת קונוסים                                              | Standard terms.                                           |
-| self-supporting, large and small (junior) cones, bars                       | קונוסים עומדים עצמאית; קונוסים גדולים וקטנים; מוטות                  | No source. Native check.                                  |
-| witness cone                                                                | קונוס עד                                                              | **show English**. No source. Native check.                |
-| cone pack                                                                   | שלישיית קונוסים (סט קונוסים)                                          | **show English**. No source. Native check.                |
-| guide cone, firing cone, guard cone                                         | קונוס מוביל; קונוס מטרה; קונוס הגנה                                   | No source. Native check.                                  |
-| heatwork                                                                    | עבודת חום (חום מצטבר)                                                 | **show English**. No source. Native check.                |
-| heating rate (rate, climb), peak                                            | קצב חימום; טמפרטורת שיא                                               | Standard terms.                                           |
-| ramp                                                                        | שיפוע חימום (Ramp)                                                    | **show English**. No source. Native check.                |
-| hold (soak)                                                                 | השהיה (Hold)                                                          | **show English**. No source. Native check.                |
-| schedule (firing schedule, program, preset, segment)                        | תוכנית שריפה (תוכנית, קביעה מראש, שלב)                                | No source. Native check.                                  |
-| controller                                                                  | בקר                                                                   | Standard studio term.                                     |
-| cone offset (offset)                                                        | היסט קונוס (Offset)                                                   | No source. Native check.                                  |
-| kiln sitter (Kiln-Sitter, sitter)                                           | מפסק מכני Kiln-Sitter                                                 | **show English**. No source. Native check.                |
-| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | מוט חישה; תפס; משקולת; לוחית הדק; תומכי קונוס; צינור; מד כיול        | No source. Native check.                                  |
-| limit timer                                                                 | טיימר הגבלה                                                           | Standard term.                                            |
-| infinite switch (Off, Low, Medium, High)                                    | מתג רציף (Off, Low, Medium, High)                                     | No source. Native check.                                  |
-| pyrometer, thermocouple                                                     | פירומטר; צמד תרמי (תרמוקפל)                                           | Standard terms.                                           |
-| peephole (spy hole)                                                         | חריר הצצה                                                             | Standard term.                                            |
-| vent, downdraft vent, hood vent                                             | מערכת יניקה לכבשן; יניקה תחתית; קולט אדים                            | No source. Native check.                                  |
-| candling (preheat)                                                          | חימום מוקדם איטי (ייבוש מקדים)                                        | **show English**. No source. Native check.                |
-| burnout                                                                     | שריפת חומרים אורגניים                                                 | No source. Native check.                                  |
-| red heat, dull red                                                          | להט אדום; אדום עמום                                                   | No source. Native check.                                  |
-| quartz inversion                                                            | היפוך קוורץ                                                           | **show English**. No source. Native check.                |
-| oxidation                                                                   | חמצון                                                                 | **show English**. Standard chemistry.                     |
-| reduction                                                                   | חיזור                                                                 | **show English**. Standard chemistry.                     |
-| atmosphere                                                                  | אטמוספירת הכבשן                                                       | Standard studio term.                                     |
-| drop-and-hold                                                               | ירידה והשהיה (drop-and-hold)                                          | **show English**. No source. Native check.                |
-| slow cooling (slow cool)                                                    | קירור איטי                                                            | Standard term.                                            |
-| underfired, overfired                                                       | שרוף בחסר; שרוף ביתר                                                  | No source. Native check.                                  |
-| kiln wash                                                                   | ציפוי הגנה למדפים (Kiln wash)                                         | No source. Native check.                                  |
-| stilt                                                                       | תלת-רגל (סטילט)                                                       | No source. Native check.                                  |
-| cookie                                                                      | תחתית ביסק (דיסקית הגנה)                                              | No source. Not עוגייה. Native check.                      |
-| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | קונוסי זגר (Seger); קונוסי סטפורדשייר; טבעות בולרס; מוטות הולדקרופט   | Keep proper names. Native check.                          |
-| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | מדף אוויר (דמפר); אוויר ראשוני; אוויר משני; מבער; להבת תמיד; מפוח     | Firing-log labels. No source. Native check.               |
-| Ox Probe                                                                    | חיישן חמצן (Ox Probe)                                                 | Firing-log label. No source. Native check.                |
-| Draw Tile                                                                   | אריח בדיקה נשלף                                                       | Firing-log label. No source. Native check.                |
-| Delta, Temp Diff, Cones Top, Cones Bottom                                   | דלתא; הפרש טמפרטורות; קונוסים עליונים; קונוסים תחתונים                | Firing-log labels. No source. Native check.               |
-| Salt, Soda, Sawdust                                                         | מלח; סודה; נסורת                                                      | Salt/soda/sawdust firing labels.                          |
-| Ring {n}                                                                    | טבעת {n}                                                              | Pyrometric ring reading, not jewellery.                   |
+| English                                                                     | Hebrew                                                              | Notes                                       |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------- |
+| electric kiln, gas kiln, manual kiln                                        | כבשן חשמלי; כבשן גז; כבשן ידני                                      | he.wikipedia («כבשן»). Not תנור אפייה.      |
+| firing, fire (verb), load                                                   | שריפה; לשרוף; טעינת הכבשן                                           | Minerco / he.wikipedia («שריפה» / «שרפה»).  |
+| kiln shelf (shelf)                                                          | מדף כבשן                                                            | Standard studio term.                       |
+| element                                                                     | גוף חימום                                                           | Standard electrical term.                   |
+| cone (pyrometric cone)                                                      | קונוס פירומטרי (קונוס)                                              | **show English**. Minerco («קונוס אורטון»). |
+| cone number, cone chart                                                     | מספר קונוס; טבלת קונוסים                                            | Standard terms.                             |
+| self-supporting, large and small (junior) cones, bars                       | קונוסים עומדים עצמאית; קונוסים גדולים וקטנים; מוטות                 | No source. Native check.                    |
+| witness cone                                                                | קונוס עד                                                            | **show English**. No source. Native check.  |
+| cone pack                                                                   | שלישיית קונוסים (סט קונוסים)                                        | **show English**. No source. Native check.  |
+| guide cone, firing cone, guard cone                                         | קונוס מוביל; קונוס מטרה; קונוס הגנה                                 | No source. Native check.                    |
+| heatwork                                                                    | עבודת חום (חום מצטבר)                                               | **show English**. No source. Native check.  |
+| heating rate (rate, climb), peak                                            | קצב חימום; טמפרטורת שיא                                             | Standard terms.                             |
+| ramp                                                                        | שיפוע חימום (Ramp)                                                  | **show English**. No source. Native check.  |
+| hold (soak)                                                                 | השהיה (Hold)                                                        | **show English**. No source. Native check.  |
+| schedule (firing schedule, program, preset, segment)                        | תוכנית שריפה (תוכנית, קביעה מראש, שלב)                              | No source. Native check.                    |
+| controller                                                                  | בקר                                                                 | Standard studio term.                       |
+| cone offset (offset)                                                        | היסט קונוס (Offset)                                                 | No source. Native check.                    |
+| kiln sitter (Kiln-Sitter, sitter)                                           | מפסק מכני Kiln-Sitter                                               | **show English**. No source. Native check.  |
+| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | מוט חישה; תפס; משקולת; לוחית הדק; תומכי קונוס; צינור; מד כיול       | No source. Native check.                    |
+| limit timer                                                                 | טיימר הגבלה                                                         | Standard term.                              |
+| infinite switch (Off, Low, Medium, High)                                    | מתג רציף (Off, Low, Medium, High)                                   | No source. Native check.                    |
+| pyrometer, thermocouple                                                     | פירומטר; צמד תרמי (תרמוקפל)                                         | Standard terms.                             |
+| peephole (spy hole)                                                         | חריר הצצה                                                           | Standard term.                              |
+| vent, downdraft vent, hood vent                                             | מערכת יניקה לכבשן; יניקה תחתית; קולט אדים                           | No source. Native check.                    |
+| candling (preheat)                                                          | חימום מוקדם איטי (ייבוש מקדים)                                      | **show English**. No source. Native check.  |
+| burnout                                                                     | שריפת חומרים אורגניים                                               | No source. Native check.                    |
+| red heat, dull red                                                          | להט אדום; אדום עמום                                                 | No source. Native check.                    |
+| quartz inversion                                                            | היפוך קוורץ                                                         | **show English**. No source. Native check.  |
+| oxidation                                                                   | חמצון                                                               | **show English**. Standard chemistry.       |
+| reduction                                                                   | חיזור                                                               | **show English**. Standard chemistry.       |
+| atmosphere                                                                  | אטמוספירת הכבשן                                                     | Standard studio term.                       |
+| drop-and-hold                                                               | ירידה והשהיה (drop-and-hold)                                        | **show English**. No source. Native check.  |
+| slow cooling (slow cool)                                                    | קירור איטי                                                          | Standard term.                              |
+| underfired, overfired                                                       | שרוף בחסר; שרוף ביתר                                                | No source. Native check.                    |
+| kiln wash                                                                   | ציפוי הגנה למדפים (Kiln wash)                                       | No source. Native check.                    |
+| stilt                                                                       | תלת-רגל (סטילט)                                                     | No source. Native check.                    |
+| cookie                                                                      | תחתית ביסק (דיסקית הגנה)                                            | No source. Not עוגייה. Native check.        |
+| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | קונוסי זגר (Seger); קונוסי סטפורדשייר; טבעות בולרס; מוטות הולדקרופט | Keep proper names. Native check.            |
+| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | מדף אוויר (דמפר); אוויר ראשוני; אוויר משני; מבער; להבת תמיד; מפוח   | Firing-log labels. No source. Native check. |
+| Ox Probe                                                                    | חיישן חמצן (Ox Probe)                                               | Firing-log label. No source. Native check.  |
+| Draw Tile                                                                   | אריח בדיקה נשלף                                                     | Firing-log label. No source. Native check.  |
+| Delta, Temp Diff, Cones Top, Cones Bottom                                   | דלתא; הפרש טמפרטורות; קונוסים עליונים; קונוסים תחתונים              | Firing-log labels. No source. Native check. |
+| Salt, Soda, Sawdust                                                         | מלח; סודה; נסורת                                                    | Salt/soda/sawdust firing labels.            |
+| Ring {n}                                                                    | טבעת {n}                                                            | Pyrometric ring reading, not jewellery.     |
 
 ### 2.5 Defects and glaze fit
 
-| English                     | Hebrew                              | Notes                                      |
-| --------------------------- | ----------------------------------- | ------------------------------------------ |
-| glaze fit (fit)             | התאמת גלזורה לגוף הכלי              | **show English**. No source. Native check. |
-| defect                      | פגם                                 | Standard term.                             |
-| crazing (craze)             | סדקי גלזורה (קרייזינג)              | **show English**. No source. Native check. |
-| crackle                     | קרקל                                | Standard studio term.                      |
-| shivering                   | התבקעות והתקלפות (Shivering)        | **show English**. No source. Native check. |
-| crawling (crawl)            | התכווצות והיפרדות (Crawling)        | **show English**. No source. Native check. |
-| pinholing (pinholes)        | חרירים (Pinholes)                   | **show English**. No source. Native check. |
-| blistering (blisters)       | שלפוחיות (בועות)                    | No source. Native check.                   |
-| running (run, runny)        | נזילה                               | No source. Native check.                   |
-| devitrification             | איבוד שקיפות (התגבשות, Devitrification)| **show English**. No source. Native check. |
-| dunting                     | סדיקת קירור/חימום (Dunting)         | **show English**. No source. Native check. |
-| leaching (leach, leachable) | זליגת מתכות (דליפה)                 | **show English**. SII / OSH («זליגה»).     |
-| specks                      | נקודות (כתמים זעירים)               | No source.                                 |
-| milky, clouding             | חלבי; עכירות                        | Standard terms.                            |
-| dry, chalky                 | יבש; גירי                           | Standard terms.                            |
-| breaks (over edges)         | שינוי גוון בקצוות (שובר צבע)        | No source. Native check.                   |
-| flashing (flash)            | העברת אדים וצבע (Flashing)          | No source. Native check.                   |
-| thermal shock               | הלם תרמי                            | Standard physics/ceramics term.            |
+| English                     | Hebrew                                  | Notes                                      |
+| --------------------------- | --------------------------------------- | ------------------------------------------ |
+| glaze fit (fit)             | התאמת גלזורה לגוף הכלי                  | **show English**. No source. Native check. |
+| defect                      | פגם                                     | Standard term.                             |
+| crazing (craze)             | סדקי גלזורה (קרייזינג)                  | **show English**. No source. Native check. |
+| crackle                     | קרקל                                    | Standard studio term.                      |
+| shivering                   | התבקעות והתקלפות (Shivering)            | **show English**. No source. Native check. |
+| crawling (crawl)            | התכווצות והיפרדות (Crawling)            | **show English**. No source. Native check. |
+| pinholing (pinholes)        | חרירים (Pinholes)                       | **show English**. No source. Native check. |
+| blistering (blisters)       | שלפוחיות (בועות)                        | No source. Native check.                   |
+| running (run, runny)        | נזילה                                   | No source. Native check.                   |
+| devitrification             | איבוד שקיפות (התגבשות, Devitrification) | **show English**. No source. Native check. |
+| dunting                     | סדיקת קירור/חימום (Dunting)             | **show English**. No source. Native check. |
+| leaching (leach, leachable) | זליגת מתכות (דליפה)                     | **show English**. SII / OSH («זליגה»).     |
+| specks                      | נקודות (כתמים זעירים)                   | No source.                                 |
+| milky, clouding             | חלבי; עכירות                            | Standard terms.                            |
+| dry, chalky                 | יבש; גירי                               | Standard terms.                            |
+| breaks (over edges)         | שינוי גוון בקצוות (שובר צבע)            | No source. Native check.                   |
+| flashing (flash)            | העברת אדים וצבע (Flashing)              | No source. Native check.                   |
+| thermal shock               | הלם תרמי                                | Standard physics/ceramics term.            |
 
 ### 2.6 Making and applying glaze
 
-| English                                | Hebrew                                               | Notes                                                               |
-| -------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------------- |
-| batch                                  | אצווה (מנת ערבוב)                                   | No source. Native check.                                            |
-| batch recipe                           | מתכון משקלי (מתכון אצווה)                            | No source. Native check.                                            |
-| base (base glaze), on top              | גלזורת בסיס (בסיס); כתוספת מעל הבסיס                 | No source. Native check.                                            |
-| percent, parts (parts by weight)       | אחוז; חלקים (לפי משקל)                               | Standard terms.                                                     |
-| scale (weighing)                       | מאזניים (משקל)                                       | Not קנה מידה (rescaling).                                           |
-| tare                                   | איפוס משקל (טרה)                                     | Standard lab term.                                                  |
-| slurry                                 | תרחיף גלזורה (סלרי)                                  | **show English**. No source. Native check.                          |
-| slake                                  | השריה במים (ללא ערבוב)                               | No source. Native check.                                            |
-| sieve (UK also: lawn)                  | נפה                                                  | Standard term.                                                      |
-| mesh                                   | מש (mesh)                                            | Mesh numbers never translated.                                      |
-| specific gravity (SG)                  | משקל סגולי (SG)                                      | **show English**. Dimensionless ratio, never kg/m³.                 |
-| pint weight                            | משקל פיינט (פיינט אימפריאלי)                         | Historical UK unit; 568 ml.                                         |
-| degrees Baumé (°Bé), hydrometer        | מעלות בומה (°Bé); הידרומטר                           | Standard physics/lab terms.                                         |
-| density (glaze density)                | צפיפות הגלזורה                                       | Standard term.                                                      |
-| thixotropy (thixotropic, gelled)       | תיקסוטרופיה (תיקסוטרופי, ג׳לי)                       | **show English**. Standard rheology.                                |
-| flocculant (flocculate)                | פלוקולנט (חומר מקריש)                                | **show English**. Standard chemistry.                               |
-| deflocculant                           | דפלוקולנט (מדלל תרחיף)                               | **show English**. Standard chemistry.                               |
-| Epsom salts                            | מלח אנגלי (מגנזיום סולפט)                            | Standard chemical name.                                             |
-| CMC gum (gum, binder, brushing medium) | דבק CMC (תאית קרבוקסימתילית, מקשר)                   | Keep CMC. Native check.                                             |
-| suspension, settle, hard-panning       | תרחיף; שקיעה; התקשות בתחתית                          | No source. Native check.                                            |
-| dipping, pouring, brushing, spraying   | טבילה; מזיגה; הברשה; התזה                            | Minerco («התזה», «מריחה»).                                          |
-| coat (coating)                         | שכבה (ציפוי)                                         | Minerco («שכבת ציפוי»).                                             |
-| wax resist                             | דחיית שעווה (שעוות מיסוך)                            | **show English**. No source. Native check.                          |
-| test tile                              | אריח ניסיון (טסטר)                                   | **show English**. No source. Native check.                          |
-| line blend                             | סדרת ניסויים ליניארית                                | **show English**. No source. Native check.                          |
-| triaxial blend                         | סדרת ניסויים משולשת                                  | No source. Native check.                                            |
-| lot number                             | מספר אצווה (Lot)                                     | Standard supplier term.                                             |
-| technical data sheet (TDS)             | דף נתונים טכני (TDS)                                 | Distinct from דף בטיחות (SDS).                                      |
+| English                                | Hebrew                               | Notes                                               |
+| -------------------------------------- | ------------------------------------ | --------------------------------------------------- |
+| batch                                  | אצווה (מנת ערבוב)                    | No source. Native check.                            |
+| batch recipe                           | מתכון משקלי (מתכון אצווה)            | No source. Native check.                            |
+| base (base glaze), on top              | גלזורת בסיס (בסיס); כתוספת מעל הבסיס | No source. Native check.                            |
+| percent, parts (parts by weight)       | אחוז; חלקים (לפי משקל)               | Standard terms.                                     |
+| scale (weighing)                       | מאזניים (משקל)                       | Not קנה מידה (rescaling).                           |
+| tare                                   | איפוס משקל (טרה)                     | Standard lab term.                                  |
+| slurry                                 | תרחיף גלזורה (סלרי)                  | **show English**. No source. Native check.          |
+| slake                                  | השריה במים (ללא ערבוב)               | No source. Native check.                            |
+| sieve (UK also: lawn)                  | נפה                                  | Standard term.                                      |
+| mesh                                   | מש (mesh)                            | Mesh numbers never translated.                      |
+| specific gravity (SG)                  | משקל סגולי (SG)                      | **show English**. Dimensionless ratio, never kg/m³. |
+| pint weight                            | משקל פיינט (פיינט אימפריאלי)         | Historical UK unit; 568 ml.                         |
+| degrees Baumé (°Bé), hydrometer        | מעלות בומה (°Bé); הידרומטר           | Standard physics/lab terms.                         |
+| density (glaze density)                | צפיפות הגלזורה                       | Standard term.                                      |
+| thixotropy (thixotropic, gelled)       | תיקסוטרופיה (תיקסוטרופי, ג׳לי)       | **show English**. Standard rheology.                |
+| flocculant (flocculate)                | פלוקולנט (חומר מקריש)                | **show English**. Standard chemistry.               |
+| deflocculant                           | דפלוקולנט (מדלל תרחיף)               | **show English**. Standard chemistry.               |
+| Epsom salts                            | מלח אנגלי (מגנזיום סולפט)            | Standard chemical name.                             |
+| CMC gum (gum, binder, brushing medium) | דבק CMC (תאית קרבוקסימתילית, מקשר)   | Keep CMC. Native check.                             |
+| suspension, settle, hard-panning       | תרחיף; שקיעה; התקשות בתחתית          | No source. Native check.                            |
+| dipping, pouring, brushing, spraying   | טבילה; מזיגה; הברשה; התזה            | Minerco («התזה», «מריחה»).                          |
+| coat (coating)                         | שכבה (ציפוי)                         | Minerco («שכבת ציפוי»).                             |
+| wax resist                             | דחיית שעווה (שעוות מיסוך)            | **show English**. No source. Native check.          |
+| test tile                              | אריח ניסיון (טסטר)                   | **show English**. No source. Native check.          |
+| line blend                             | סדרת ניסויים ליניארית                | **show English**. No source. Native check.          |
+| triaxial blend                         | סדרת ניסויים משולשת                  | No source. Native check.                            |
+| lot number                             | מספר אצווה (Lot)                     | Standard supplier term.                             |
+| technical data sheet (TDS)             | דף נתונים טכני (TDS)                 | Distinct from דף בטיחות (SDS).                      |
 
 ### 2.7 Health and safety
 
-| English                                                | Hebrew                                                                  | Notes                                                               |
-| ------------------------------------------------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| dust                                                   | אבק                                                                     | OSH 1984 («אבק מזיק»).                                              |
-| respirable crystalline silica (RCS)                    | סיליקה גבישית נשימה (RCS)                                               | **show English**. OSH 1984 («סיליקה גבישית»). Native check.         |
-| crystalline silica, amorphous silica, cristobalite     | סיליקה גבישית; סיליקה אמורפית; קריסטובליט                               | OSH 1984.                                                           |
-| silicosis, COPD                                        | סיליקוזיס; מחלת ריאות חסימתית כרונית (COPD)                             | OSH 1984 («סיליקוזיס»).                                            |
-| exposure limit, action level                           | ערך חשיפה מרבי מותר; רמת פעולה                                          | OSH 1984 («ערכי החשיפה המרביים המותרים»).                           |
-| respirator                                             | מסכת נשימה (נשמית תקנית)                                                | OSH 1984 («מסכות נשימה»). Not מנשם (ventilator).                    |
-| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                                           | Never translated.                                                   |
-| half mask, powered respirator (PAPR)                   | חצי מסכה; מסכה ממונעת (PAPR)                                            | No source. Native check.                                            |
-| fit test                                               | בדיקת אטימות (Fit test)                                                 | No source. Native check.                                            |
-| HEPA vacuum (dust Class M)                             | שואב אבק עם מסנן HEPA (דרגה Class M)                                    | Keep HEPA and Class M.                                              |
-| wet cleaning (wet mop, wet-wipe), dry sweeping         | ניקוי רטוב; טאטוא יבש                                                   | OSH 1984 («עבודה רטובה»).                                           |
-| local exhaust ventilation (LEV)                        | מערכת יניקה מקומית                                                      | **show English**. OSH 1984 («מערכות יניקה מקומית»).                 |
-| make-up air                                            | אוויר משלים (אוויר חלופי)                                               | Standard HVAC term.                                                 |
-| spray booth (water-backed booth), overspray            | תא התזה (תא עם מסך מים); עודף התזה                                      | No source. Native check.                                            |
-| fumes (kiln fumes)                                     | אדים וגזים (אדי כבשן)                                                   | Standard safety term.                                               |
-| carbon monoxide (CO), CO alarm                         | פחמן חד-חמצני (CO); גלאי פחמן חד-חמצני                                  | Standard term.                                                      |
-| metal fume fever, manganism                            | קדחת אדי מתכת; הרעלת מנגן (מנגניזם)                                     | Standard medical terms. Native check.                               |
-| safety data sheet (SDS; older: MSDS)                   | גיליון בטיחות (דף בטיחות, SDS)                                          | Standard Israeli regulatory term («דף בטיחות»).                     |
-| GHS, pictogram, signal word, hazard statement          | GHS; סמל סכנה; מילת אזהרה; הצהרת סיכון                                  | No source. Native check.                                            |
-| Not classified                                         | לא מסווג                                                                | Standard GHS wording.                                               |
-| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC קבוצה 1, 2A, 2B, 3 (מסרטן)                                        | Keep IARC and group numbers.                                        |
-| toxic, harmful                                         | רעיל; מזיק                                                              | Keep hazard levels distinct.                                        |
-| soluble, insoluble, slightly soluble                   | מסיס; בלתי מסיס; מסיס מעט                                               | Minerco («מסיסים»).                                                 |
-| swallow (ingestion), breathe in (inhalation)           | בליעה; שאיפה                                                            | OSH 1984 («שאיפה»).                                                 |
-| acute, chronic                                         | חריף (אקוטי); כרוני                                                     | Standard medical terms.                                             |
-| poison centre (poison line, poison control)            | מרכז ההרעלות (המרכז הארצי למידע בהרעלות)                                | Rambam («המרכז הארצי למידע בהרעלות»); no hardcoded phone yet.       |
-| blood lead test, blood lead reference value            | בדיקת עופרת בדם; ערך ייחוס לעופרת בדם                                   | Standard medical terms.                                             |
-| lead-free (leadless)                                   | נטול עופרת (ללא עופרת)                                                  | Standard term.                                                      |
-| food safe (food-safe)                                  | בטוח למגע עם מזון                                                       | **show English**. SII / ת"י 1003 («מגע עם מזון»).                   |
-| leach test (laboratory leach test, metal release test) | בדיקת מעבדה לזליגת מתכות                                                | Covers all metals released, not only Pb/Cd.                         |
-| liner glaze                                            | גלזורה פנימית למזון                                                     | **show English**. No source. Native check.                          |
-| contact dermatitis, barrier cream                      | דלקת עור ממגע; קרם הגנה לעור                                            | Standard medical terms.                                             |
-| infrared (IR), IR-rated welding glasses, shade 3       | קרינה תת-אדומה (IR); משקפי ריתוך מסנני IR, דרגה 3                       | Standard safety terms. Native check.                                |
-| combustible, clearance, dedicated circuit              | דליק; מרווח בטיחות; מעגל חשמלי ייעודי                                   | Standard fire/electrical safety.                                    |
+| English                                                | Hebrew                                            | Notes                                                         |
+| ------------------------------------------------------ | ------------------------------------------------- | ------------------------------------------------------------- |
+| dust                                                   | אבק                                               | OSH 1984 («אבק מזיק»).                                        |
+| respirable crystalline silica (RCS)                    | סיליקה גבישית נשימה (RCS)                         | **show English**. OSH 1984 («סיליקה גבישית»). Native check.   |
+| crystalline silica, amorphous silica, cristobalite     | סיליקה גבישית; סיליקה אמורפית; קריסטובליט         | OSH 1984.                                                     |
+| silicosis, COPD                                        | סיליקוזיס; מחלת ריאות חסימתית כרונית (COPD)       | OSH 1984 («סיליקוזיס»).                                       |
+| exposure limit, action level                           | ערך חשיפה מרבי מותר; רמת פעולה                    | OSH 1984 («ערכי החשיפה המרביים המותרים»).                     |
+| respirator                                             | מסכת נשימה (נשמית תקנית)                          | OSH 1984 («מסכות נשימה»). Not מנשם (ventilator).              |
+| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                     | Never translated.                                             |
+| half mask, powered respirator (PAPR)                   | חצי מסכה; מסכה ממונעת (PAPR)                      | No source. Native check.                                      |
+| fit test                                               | בדיקת אטימות (Fit test)                           | No source. Native check.                                      |
+| HEPA vacuum (dust Class M)                             | שואב אבק עם מסנן HEPA (דרגה Class M)              | Keep HEPA and Class M.                                        |
+| wet cleaning (wet mop, wet-wipe), dry sweeping         | ניקוי רטוב; טאטוא יבש                             | OSH 1984 («עבודה רטובה»).                                     |
+| local exhaust ventilation (LEV)                        | מערכת יניקה מקומית                                | **show English**. OSH 1984 («מערכות יניקה מקומית»).           |
+| make-up air                                            | אוויר משלים (אוויר חלופי)                         | Standard HVAC term.                                           |
+| spray booth (water-backed booth), overspray            | תא התזה (תא עם מסך מים); עודף התזה                | No source. Native check.                                      |
+| fumes (kiln fumes)                                     | אדים וגזים (אדי כבשן)                             | Standard safety term.                                         |
+| carbon monoxide (CO), CO alarm                         | פחמן חד-חמצני (CO); גלאי פחמן חד-חמצני            | Standard term.                                                |
+| metal fume fever, manganism                            | קדחת אדי מתכת; הרעלת מנגן (מנגניזם)               | Standard medical terms. Native check.                         |
+| safety data sheet (SDS; older: MSDS)                   | גיליון בטיחות (דף בטיחות, SDS)                    | Standard Israeli regulatory term («דף בטיחות»).               |
+| GHS, pictogram, signal word, hazard statement          | GHS; סמל סכנה; מילת אזהרה; הצהרת סיכון            | No source. Native check.                                      |
+| Not classified                                         | לא מסווג                                          | Standard GHS wording.                                         |
+| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC קבוצה 1, 2A, 2B, 3 (מסרטן)                   | Keep IARC and group numbers.                                  |
+| toxic, harmful                                         | רעיל; מזיק                                        | Keep hazard levels distinct.                                  |
+| soluble, insoluble, slightly soluble                   | מסיס; בלתי מסיס; מסיס מעט                         | Minerco («מסיסים»).                                           |
+| swallow (ingestion), breathe in (inhalation)           | בליעה; שאיפה                                      | OSH 1984 («שאיפה»).                                           |
+| acute, chronic                                         | חריף (אקוטי); כרוני                               | Standard medical terms.                                       |
+| poison centre (poison line, poison control)            | מרכז ההרעלות (המרכז הארצי למידע בהרעלות)          | Rambam («המרכז הארצי למידע בהרעלות»); no hardcoded phone yet. |
+| blood lead test, blood lead reference value            | בדיקת עופרת בדם; ערך ייחוס לעופרת בדם             | Standard medical terms.                                       |
+| lead-free (leadless)                                   | נטול עופרת (ללא עופרת)                            | Standard term.                                                |
+| food safe (food-safe)                                  | בטוח למגע עם מזון                                 | **show English**. SII / ת"י 1003 («מגע עם מזון»).             |
+| leach test (laboratory leach test, metal release test) | בדיקת מעבדה לזליגת מתכות                          | Covers all metals released, not only Pb/Cd.                   |
+| liner glaze                                            | גלזורה פנימית למזון                               | **show English**. No source. Native check.                    |
+| contact dermatitis, barrier cream                      | דלקת עור ממגע; קרם הגנה לעור                      | Standard medical terms.                                       |
+| infrared (IR), IR-rated welding glasses, shade 3       | קרינה תת-אדומה (IR); משקפי ריתוך מסנני IR, דרגה 3 | Standard safety terms. Native check.                          |
+| combustible, clearance, dedicated circuit              | דליק; מרווח בטיחות; מעגל חשמלי ייעודי             | Standard fire/electrical safety.                              |
 
 ### 2.8 The app's own words
 
-| English                                                                                | Hebrew                                                                                             | Notes                                      |
-| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| recipe (Recipes)                                                                       | מתכון (מתכונים)                                                                                    | Minerco («מתכונים לגלזורות»).              |
-| studio notebook (notebook)                                                             | מחברת הסטודיו (מחברת)                                                                              | No source. Native check.                   |
-| material (Materials)                                                                   | חומר גלם (חומרי גלם)                                                                               |                                            |
-| My materials                                                                           | החומרים שלי                                                                                        |                                            |
-| Standard (standard materials)                                                          | תקניים (חומרים תקניים)                                                                             |                                            |
-| library                                                                                | מאגר החומרים                                                                                       | Built-in list, not ספרייה (book library).  |
-| additive (Additives)                                                                   | תוסף (תוספים)                                                                                      |                                            |
-| amount (Amount)                                                                        | כמות                                                                                               |                                            |
-| Share                                                                                  | חלק יחסי                                                                                           | % of batch, not sharing with others.       |
-| To percent, To parts, Scale to a batch, Scale                                          | לאחוזים; לחלקים; התאמה לגודל אצווה; שינוי קנה מידה                                                |                                            |
-| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | גודל אצווה; רשימת שקילה; שקילה לתוך; לשקול; נשקל; סכום מצטבר; סך הכול                              | Native check.                              |
-| Unity formula (Unity)                                                                  | נוסחת יוניטי (יוניטי)                                                                              |                                            |
-| Wildcards                                                                              | תחמוצות נוספות                                                                                     | Colorants/opacifiers column.               |
-| Compare                                                                                | השוואה                                                                                             |                                            |
-| Save, Save and add next recipe, Save as a copy, Print                                  | שמירה; שמירה והוספת מתכון נוסף; שמירה כעותק; הדפסה                                                 |                                            |
-| swap (Try modern materials and compare, Undo the swap)                                 | החלפה (לנסות חומרים זמינים היום ולהשוות; ביטול ההחלפה)                                            |                                            |
-| like for like, gram for gram, one for one, pound for pound                             | אחד לאחד; גרם לגרם; פאונד לפאונד                                                                  |                                            |
-| Suggest amounts and compare                                                            | הצעת כמויות והשוואה                                                                                |                                            |
-| Replace lead (Replace lead and compare)                                                | החלפת עופרת (החלפת עופרת והשוואה)                                                                  |                                            |
-| Match with what I have (Match and compare)                                             | התאמה למה שיש ברשותי (התאמה והשוואה)                                                               |                                            |
-| materials on hand (the shelf)                                                          | חומרים במלאי (המדף)                                                                                | Figurative shelf, not kiln shelf.          |
-| Materials to try, Must use                                                             | חומרים לניסיון; חובה לכלול                                                                         |                                            |
-| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | להוציא; לאפשר יותר; להוסיף; להשתמש במקום; לחשב מחדש; למה לשים לב                                   |                                            |
-| Discontinued, Hard to get, Historical                                                  | הופסק ייצורו; קשה להשגה; היסטורי                                                                   |                                            |
-| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | שימוש חלופי; דומה; מחליף את; נקרא גם; יצרן; סיכונים                                                |                                            |
-| Kind (All kinds)                                                                       | סוג (כל הסוגים)                                                                                    |                                            |
-| Sold in, Where you work                                                                | נמכר ב־; איפה אתם עובדים                                                                           |                                            |
-| Firing logs (firing record)                                                            | יומני שריפה (רישום שריפה)                                                                          |                                            |
-| field, row                                                                             | שדה; שורה                                                                                          |                                            |
-| trial (Your trial, Try it now, Discard trial)                                          | גרסת ניסיון (תקופת הניסיון שלכם; נסו עכשיו; מחיקת גרסת הניסיון)                                    |                                            |
-| Typing amounts                                                                         | הזנת כמויות                                                                                        |                                            |
-| Firing (To Orton cones, By temperature, as a kiln controller's program)                | שריפה (לפי קונוסי Orton; לפי טמפרטורה, כתוכנית בקר כבשן)                                           |                                            |
-| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | צפיפות הגלזורה (משקל סגולי; מעלות בומה; משקל פיינט)                                                |                                            |
-| Light or dark, Colors                                                                  | מצב בהיר או כהה; צבעים                                                                             |                                            |
-| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | יחידות משקל לאצווה (גרמים; פאונד ואונקיות); גרמים ברשימות מודפסות                                  |                                            |
-| Lead (Off, On, Turn lead on, Keep it off)                                              | עופרת (כבוי; מופעל; הפעלת עופרת; השארת העופרת כבויה)                                               |                                            |
-| English terms (Show the English after key terms)                                       | מונחים באנגלית (הצגת המונח באנגלית אחרי מונחי מפתח)                                                |                                            |
-| Translation notice (About this translation, Suggest a correction, Read the English)    | הודעה על התרגום (על תרגום זה; הצעת תיקון; קריאה באנגלית)                                           |                                            |
-| Trash                                                                                  | אשפה                                                                                               |                                            |
-| Remove (Yes, remove), Delete my account                                                | הסרה (כן, להסיר); מחיקת החשבון שלי                                                                 |                                            |
+| English                                                                                | Hebrew                                                                | Notes                                     |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------- |
+| recipe (Recipes)                                                                       | מתכון (מתכונים)                                                       | Minerco («מתכונים לגלזורות»).             |
+| studio notebook (notebook)                                                             | מחברת הסטודיו (מחברת)                                                 | No source. Native check.                  |
+| material (Materials)                                                                   | חומר גלם (חומרי גלם)                                                  |                                           |
+| My materials                                                                           | החומרים שלי                                                           |                                           |
+| Standard (standard materials)                                                          | תקניים (חומרים תקניים)                                                |                                           |
+| library                                                                                | מאגר החומרים                                                          | Built-in list, not ספרייה (book library). |
+| additive (Additives)                                                                   | תוסף (תוספים)                                                         |                                           |
+| amount (Amount)                                                                        | כמות                                                                  |                                           |
+| Share                                                                                  | חלק יחסי                                                              | % of batch, not sharing with others.      |
+| To percent, To parts, Scale to a batch, Scale                                          | לאחוזים; לחלקים; התאמה לגודל אצווה; שינוי קנה מידה                    |                                           |
+| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | גודל אצווה; רשימת שקילה; שקילה לתוך; לשקול; נשקל; סכום מצטבר; סך הכול | Native check.                             |
+| Unity formula (Unity)                                                                  | נוסחת יוניטי (יוניטי)                                                 |                                           |
+| Wildcards                                                                              | תחמוצות נוספות                                                        | Colorants/opacifiers column.              |
+| Compare                                                                                | השוואה                                                                |                                           |
+| Save, Save and add next recipe, Save as a copy, Print                                  | שמירה; שמירה והוספת מתכון נוסף; שמירה כעותק; הדפסה                    |                                           |
+| swap (Try modern materials and compare, Undo the swap)                                 | החלפה (לנסות חומרים זמינים היום ולהשוות; ביטול ההחלפה)                |                                           |
+| like for like, gram for gram, one for one, pound for pound                             | אחד לאחד; גרם לגרם; פאונד לפאונד                                      |                                           |
+| Suggest amounts and compare                                                            | הצעת כמויות והשוואה                                                   |                                           |
+| Replace lead (Replace lead and compare)                                                | החלפת עופרת (החלפת עופרת והשוואה)                                     |                                           |
+| Match with what I have (Match and compare)                                             | התאמה למה שיש ברשותי (התאמה והשוואה)                                  |                                           |
+| materials on hand (the shelf)                                                          | חומרים במלאי (המדף)                                                   | Figurative shelf, not kiln shelf.         |
+| Materials to try, Must use                                                             | חומרים לניסיון; חובה לכלול                                            |                                           |
+| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | להוציא; לאפשר יותר; להוסיף; להשתמש במקום; לחשב מחדש; למה לשים לב      |                                           |
+| Discontinued, Hard to get, Historical                                                  | הופסק ייצורו; קשה להשגה; היסטורי                                      |                                           |
+| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | שימוש חלופי; דומה; מחליף את; נקרא גם; יצרן; סיכונים                   |                                           |
+| Kind (All kinds)                                                                       | סוג (כל הסוגים)                                                       |                                           |
+| Sold in, Where you work                                                                | נמכר ב־; איפה אתם עובדים                                              |                                           |
+| Firing logs (firing record)                                                            | יומני שריפה (רישום שריפה)                                             |                                           |
+| field, row                                                                             | שדה; שורה                                                             |                                           |
+| trial (Your trial, Try it now, Discard trial)                                          | גרסת ניסיון (תקופת הניסיון שלכם; נסו עכשיו; מחיקת גרסת הניסיון)       |                                           |
+| Typing amounts                                                                         | הזנת כמויות                                                           |                                           |
+| Firing (To Orton cones, By temperature, as a kiln controller's program)                | שריפה (לפי קונוסי Orton; לפי טמפרטורה, כתוכנית בקר כבשן)              |                                           |
+| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | צפיפות הגלזורה (משקל סגולי; מעלות בומה; משקל פיינט)                   |                                           |
+| Light or dark, Colors                                                                  | מצב בהיר או כהה; צבעים                                                |                                           |
+| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | יחידות משקל לאצווה (גרמים; פאונד ואונקיות); גרמים ברשימות מודפסות     |                                           |
+| Lead (Off, On, Turn lead on, Keep it off)                                              | עופרת (כבוי; מופעל; הפעלת עופרת; השארת העופרת כבויה)                  |                                           |
+| English terms (Show the English after key terms)                                       | מונחים באנגלית (הצגת המונח באנגלית אחרי מונחי מפתח)                   |                                           |
+| Translation notice (About this translation, Suggest a correction, Read the English)    | הודעה על התרגום (על תרגום זה; הצעת תיקון; קריאה באנגלית)              |                                           |
+| Trash                                                                                  | אשפה                                                                  |                                           |
+| Remove (Yes, remove), Delete my account                                                | הסרה (כן, להסיר); מחיקת החשבון שלי                                    |                                           |
 
 ### 2.9 Signing in
 
-| English          | Hebrew                  | Notes                                    |
-| ---------------- | ----------------------- | ---------------------------------------- |
-| two-step sign-in | אימות דו-שלבי           | Google («אימות דו-שלבי»).                |
-| authenticator app| אפליקציית אימות         | Standard Hebrew UI.                      |
-| setup key        | מפתח הגדרה              | No source. Native check.                 |
-| QR code          | קוד QR                  | Standard Hebrew UI.                      |
-| passkey          | מפתח גישה               | Google («מפתח גישה»).                    |
-| recovery code    | קוד שחזור               | Standard Hebrew UI.                      |
-| security key     | מפתח אבטחה              | Standard Hebrew UI.                      |
-| sign in          | כניסה                   | Standard Hebrew UI («כניסה» / «התחברות»).|
-| sign out         | יציאה                   | Standard Hebrew UI.                      |
-| account          | חשבון                   | Google («חשבון»).                        |
-| password         | סיסמה                   | Google («סיסמה»).                        |
-| trusted device   | מכשיר מהימן             | Apple / Google Hebrew.                   |
+| English           | Hebrew          | Notes                                     |
+| ----------------- | --------------- | ----------------------------------------- |
+| two-step sign-in  | אימות דו-שלבי   | Google («אימות דו-שלבי»).                 |
+| authenticator app | אפליקציית אימות | Standard Hebrew UI.                       |
+| setup key         | מפתח הגדרה      | No source. Native check.                  |
+| QR code           | קוד QR          | Standard Hebrew UI.                       |
+| passkey           | מפתח גישה       | Google («מפתח גישה»).                     |
+| recovery code     | קוד שחזור       | Standard Hebrew UI.                       |
+| security key      | מפתח אבטחה      | Standard Hebrew UI.                       |
+| sign in           | כניסה           | Standard Hebrew UI («כניסה» / «התחברות»). |
+| sign out          | יציאה           | Standard Hebrew UI.                       |
+| account           | חשבון           | Google («חשבון»).                         |
+| password          | סיסמה           | Google («סיסמה»).                         |
+| trusted device    | מכשיר מהימן     | Apple / Google Hebrew.                    |
 
 ## 3. Never translated
 

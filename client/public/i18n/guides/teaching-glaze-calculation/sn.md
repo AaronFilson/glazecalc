@@ -342,13 +342,13 @@ Label: Pepa rekushanda 5
 Table: Zvikanganiso, zvakonzeresa nekugadziriswa kutanga mu unity formula
 Label: Zvikanganiso
 
-| Chikanganiso | Chinowanzokonzera                                           | Kugadziriswa kutanga kunoedzwa                         |
-| ------------ | ----------------------------------------------------------- | ------------------------------------------------------ |
-| Crazing      | Glaze inodzikira kupfuura dongo                             | K₂O ne Na₂O shoma; calcium, magnesia kana boron zhinji |
-| Shivering    | Glaze inodzikira zvishoma kupfuura dongo                    | K₂O ne Na₂O zhinji                                     |
-| Running      | Alumina shoma, kana yakakora zvikuru                        | Alumina zhinji; coat yakatetepa                        |
+| Chikanganiso | Chinowanzokonzera                                 | Kugadziriswa kutanga kunoedzwa                         |
+| ------------ | ------------------------------------------------- | ------------------------------------------------------ |
+| Crazing      | Glaze inodzikira kupfuura dongo                   | K₂O ne Na₂O shoma; calcium, magnesia kana boron zhinji |
+| Shivering    | Glaze inodzikira zvishoma kupfuura dongo          | K₂O ne Na₂O zhinji                                     |
+| Running      | Alumina shoma, kana yakakora zvikuru              | Alumina zhinji; coat yakatetepa                        |
 | Crawling     | Bisque ine guruva, kana coat yakakora yakatsemuka | Chenesa bisque; coat yakatetepa                        |
-| Pinholes     | Bhabhuru regasi risina kuvharika                            | Kumbira pamusoro pekupisa; coat yakatetepa             |
+| Pinholes     | Bhabhuru regasi risina kuvharika                  | Kumbira pamusoro pekupisa; coat yakatetepa             |
 
 [Glaze fit nezvikanganiso](/guides/glazing-basics#fit-and-defects) inotsanangura imwe neimwe, neyeice-water test ye crazing. Musashandisa mbiya dzine crazed kana shivered kudya kana kunwa.
 

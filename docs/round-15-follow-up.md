@@ -80,13 +80,15 @@ Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), updat
 - **Food-contact punctuation (`guides/<code>.json`):** Updated `food.category.cooking` with semicolon separation across all 8 Round 15a languages so `"over 3 L"` attaches only to packaging and storage vessels.
 - **`fil`, `xh`, `as` completion:** Added `as` to `IN` and `xh` to `ZA` in `lib/regions/index.js`, translated `guides/teaching-glaze-calculation/{fil,xh,as}.md`, and aligned terms/style sheets.
 - **`reference`, `famous`, `data/famous-glazes`, and `server/i18n/mail`:** Translated all 72 `reference` keys, 53 `famous` keys, `data/famous-glazes/{iznik,oribe,shino}.json`, and `server/i18n/mail/*.json` for all 8 Round 15a languages (`reference: true` still waits for each language's go-live).
+- **Round 15a blind safety back-translation & independent second-pass review (2026-11-28):** Completed across all 8 Round 15a languages (`fil`, `ceb`, `as`, `pa-Arab`, `sd`, `xh`, `rw`, `sn`) — 0 `i18n-check` problems and 0 remaining English messages/sections.
+- **Round 15b setup & style sheets (2026-11-28):** Registered `uk`, `he`, `hy`, `ku`, and `ckb` (`live: false`) in `lib/regions/languages.js`, `lib/regions/groups.js`, `lib/regions/index.js` (`ku` in `TR`; `ckb` in `DIGITS`), and `docs/translations/process/wave.js`, and wrote initial 258-row style sheets (`docs/translations/{uk,he,hy,ku,ckb}.md`); added `sd` CLDR digits to `lib/regions/index.js` (`DIGITS`).
 
 ## Work still to do (before / at go-live)
 
 - **Owner sign-off on English teaching guide Session 5 arithmetic (`guides/teaching-glaze-calculation/en.md`):** Decide whether to leave `379.0 g` as-is or run a scripted pass updating `379.0 g` → `378.9 g` across `en.md`, all 56 live copies, and the 8 Round 15a copies.
-- **Glossary rows added by translators (`6c0f1aa0`):** Re-check during consistency review that none was missed.
-- **Review, back-translation & native reading:** Consistency review, back-translation, and native reading of every Round 15a language, starting with the terms and the notes each translator marked "Native check".
-- **Final checker & `npm run i18n:sources` / `go-live.mjs`:** Run `npm run i18n:sources` and `go-live.mjs --dry <code>` then go live one language at a time (remembering to set `reference: true` in `lib/regions/languages.js` when each language goes live).
+- **Native reading (Round 15a):** Native reading of all 8 Round 15a languages, starting with the terms and notes marked "Native check".
+- **Final checker & `npm run i18n:sources` / `go-live.mjs` (Round 15a):** Run `npm run i18n:sources` and `go-live.mjs --dry <code>`, then go live one language at a time (setting `reference: true` in `lib/regions/languages.js` when each language goes live).
+- **Round 15b translations & region builds:** First-pass translations, review, back-translation, `data/famous-glazes/*.json`, `server/i18n/mail/*.json`, Armenian (`hy`) font check in `client/styles.scss`, and region builds (`UA`, `IL`, `AM`, etc.).
 
 ## Pilots
 

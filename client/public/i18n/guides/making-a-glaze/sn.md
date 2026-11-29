@@ -183,11 +183,11 @@ Masosi anopikisana, kunyanya pamusoro pekupenda nekuspray, uko supplier weUK Pot
 Table: Mwero weSpecific gravity, apo masosi anopikisana
 Label: Mwero weSpecific gravity
 
-| Chinangwa | Digitalfire neGlazy                                                                                                                                              | Potclays (UK)                                     | Poindi yakachengeteka yekutanga                                         |
-| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ----------------------------------------------------------------------- |
+| Chinangwa | Digitalfire neGlazy                                                                                                                                              | Potclays (UK)                                    | Poindi yakachengeteka yekutanga                                         |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------------------- |
 | Kudipa    | {{SG 1.40}} (kudipa kwemasekondi 5) kusvika {{SG 1.50}} (kudipa kwesekondi 1); maglaze akagadzirwa kumba akagadzirwa gel anoita zvakanakisisa pa{{SG 1.43–1.45}} | Akajeka {{SG 1.46–1.48}}; ane ruvara {{SG 1.61}} | {{SG 1.45}}; dzikisa kusvika {{SG 1.43}} uye gadzira gel kana ichidonha |
-| Kupenda   | {{SG 1.25}} (akajeka akatetepa) kusvika {{SG 1.55}} (ruvara rwakasviba)                                                                                          | {{SG 1.71–1.81}}                                  | Tevedzera chigadzirwa; shandisa CMC gum kana brushing medium            |
-| Kuspray   | Hapana nhamba; Hopper, achinyorera Ceramic Arts Network, anoti yakatetepa zvakanyanya, ine deflocculant (chinhu chinoita kuti slurry iite rumwe)                 | {{SG 1.71}}                                       | Hapana nhamba yakavimbika; spray chete mu spray booth                   |
+| Kupenda   | {{SG 1.25}} (akajeka akatetepa) kusvika {{SG 1.55}} (ruvara rwakasviba)                                                                                          | {{SG 1.71–1.81}}                                 | Tevedzera chigadzirwa; shandisa CMC gum kana brushing medium            |
+| Kuspray   | Hapana nhamba; Hopper, achinyorera Ceramic Arts Network, anoti yakatetepa zvakanyanya, ine deflocculant (chinhu chinoita kuti slurry iite rumwe)                 | {{SG 1.71}}                                      | Hapana nhamba yakavimbika; spray chete mu spray booth                   |
 
 Kuti uongorore glaze yekudipa nemeso, AMACO inodipa kwemasekondi 5 uye inotsvaka layer yakakora sedhaimu rekuUS. Digitalfire inopisa matile akadipwa kwemasekondi 5 kuti aongorore.
 

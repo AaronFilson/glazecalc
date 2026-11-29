@@ -34,11 +34,11 @@ Abagurisha mu Bwongereza, mu Burayi, muri Ositaraliya na Nouvelle-Zélande akens
 Table: Icyo hold ku gipimo cyo hejuru ingana na cyo
 Label: Hold na heatwork
 
-| Hold           | Hafi ingana na heatwork ya                             |
-| -------------- | ------------------------------------------------------ |
-| Hafi ya 20 min | Igipimo cyo hejuru {{18 °F; 10 °C}} kirenze            |
-| 40–60 min      | Igipimo cyo hejuru {{36 °F; 20 °C}} kirenze            |
-| Hafi ya 2 h    | Igipimo cyo hejuru {{54 °F; 30 °C}} kirenze            |
+| Hold           | Hafi ingana na heatwork ya                                        |
+| -------------- | ----------------------------------------------------------------- |
+| Hafi ya 20 min | Igipimo cyo hejuru {{18 °F; 10 °C}} kirenze                       |
+| 40–60 min      | Igipimo cyo hejuru {{36 °F; 20 °C}} kirenze                       |
+| Hafi ya 2 h    | Igipimo cyo hejuru {{54 °F; 30 °C}} kirenze                       |
 | 4–6 h          | Bihagije kugoreka cone ikagera kuri cone imwe ishyushye kurushaho |
 
 Orton yongeraho ko hold y’amasaha 1–2 "ishobora kuba ihagije kugira ngo cone ikurikira ishyushye kurushaho iname".
@@ -146,11 +146,11 @@ Probe isoma ikirere hafi y’urukuta, si inkono. Iyo itwikwa risohotse rishyushy
 Table: Pack y’cones eshatu
 Label: Pack y’cones eshatu
 
-| Cone   | Umubare wayo                         | Cone 04 bisque | Cone 6 ikoti | Igihe inamamo                              |
-| ------ | ------------------------------------ | -------------- | ------------ | ------------------------------------------ |
-| Guide  | Cone imwe ikonje kurusha intego      | 05             | 5            | Ibumba riri hafi yo kugera ku rwego rwarwo |
-| Firing | Intego                               | 04             | 6            | Itwikwa ryageze ku gihe cyiza              |
-| Guard  | Cone imwe ishyushye kurushaho        | 03             | 7            | Itwikwa ryarenze                           |
+| Cone   | Umubare wayo                    | Cone 04 bisque | Cone 6 ikoti | Igihe inamamo                              |
+| ------ | ------------------------------- | -------------- | ------------ | ------------------------------------------ |
+| Guide  | Cone imwe ikonje kurusha intego | 05             | 5            | Ibumba riri hafi yo kugera ku rwego rwarwo |
+| Firing | Intego                          | 04             | 6            | Itwikwa ryageze ku gihe cyiza              |
+| Guard  | Cone imwe ishyushye kurushaho   | 03             | 7            | Itwikwa ryarenze                           |
 
 ### Self-supporting cones cyangwa plaque
 
@@ -260,26 +260,26 @@ Orton isoma kunama nk’ikibaho cy’isaha. Cone itanamye yerekeza hejuru, ku is
 Table: Gusoma pack ya cones nyuma yo gutwika (urugero: cones 5, 6 na 7 ku ikoti ya cone 6)
 Label: Gusoma pack ya cones
 
-| Ibyo ubona                                                                                                                 | Bisobanura                                                                    |
-| -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| Cone 5 yamanutse; cone 6 ingingo yayo iringaniye n’umurenge wayo cyangwa hasi gato; cone 7 ihagaze cyangwa iri kunama gato | Ku ntego: cone 6 yageze                                                       |
-| Cone 5 yanamye; cone 6 igice gusa, ku isaha 2 cyangwa 3, cyangwa ihagaze                                                   | Yatwitswe bike: itwikwa ryahagaze hakiri kare                                 |
-| Cone 5 ntiyigeze yimuka cyane                                                                                              | Yatwitswe bike cyane, nibura cone imwe cyangwa irenga                         |
-| Cones 5 na 6 zitambitse; cone 7 yanamye                                                                                    | Yatwitswe cyane: "warenze ku mibanire myiza y’igihe n’ubushyuhe"              |
-| Cones eshatu zose zasenyutse zitambitse cyangwa zashongeye ku plaque                                                       | Yatwitswe cyane cyane; genzura sitter na timer mbere yo gutwika ubundi        |
-| Cones zifite ibara ry’icyatsi, cyangwa bisque ifite ibara ry’imvi                                                          | Guhumekera nabi, cyangwa gutwika vuba cyane                                   |
-| Pack yo hejuru yanamye kurusha iyo hasi                                                                                    | Itanura ritangana; itandukaniro rya cone imwe ni risanzwe                     |
+| Ibyo ubona                                                                                                                 | Bisobanura                                                             |
+| -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Cone 5 yamanutse; cone 6 ingingo yayo iringaniye n’umurenge wayo cyangwa hasi gato; cone 7 ihagaze cyangwa iri kunama gato | Ku ntego: cone 6 yageze                                                |
+| Cone 5 yanamye; cone 6 igice gusa, ku isaha 2 cyangwa 3, cyangwa ihagaze                                                   | Yatwitswe bike: itwikwa ryahagaze hakiri kare                          |
+| Cone 5 ntiyigeze yimuka cyane                                                                                              | Yatwitswe bike cyane, nibura cone imwe cyangwa irenga                  |
+| Cones 5 na 6 zitambitse; cone 7 yanamye                                                                                    | Yatwitswe cyane: "warenze ku mibanire myiza y’igihe n’ubushyuhe"       |
+| Cones eshatu zose zasenyutse zitambitse cyangwa zashongeye ku plaque                                                       | Yatwitswe cyane cyane; genzura sitter na timer mbere yo gutwika ubundi |
+| Cones zifite ibara ry’icyatsi, cyangwa bisque ifite ibara ry’imvi                                                          | Guhumekera nabi, cyangwa gutwika vuba cyane                            |
+| Pack yo hejuru yanamye kurusha iyo hasi                                                                                    | Itanura ritangana; itandukaniro rya cone imwe ni risanzwe              |
 
 ### Guhindura ku nshuro itaha
 
 Table: Icyo guhindura ku itwikwa rikurikira
 Label: Guhindura itwikwa rikurikira
 
-| Cones zavuze                                 | Kiln sitter                                                                                                                | Controller                                                                                                                                      |
-| -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cones zavuze                                 | Kiln sitter                                                                                                                | Controller                                                                                                                                    |
+| -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | Yatwitswe bike                               | Cone imwe ishyushye muri sitter, cyangwa igice kinini munsi ya rod                                                         | Koresha cone offset gutwika ishyushye ho gato, cyangwa wongereho hold ngufi (iminota hafi 20 ingana na {{18 °F; 10 °C}} y’igipimo cyo hejuru) |
-| Yatwitswe cyane                              | Cone imwe ikonje, cyangwa igice gito munsi ya rod; niba cone ya sitter yamanutse cyane kurenza 90°, manura switch settings | Koresha cone offset gutwika ikonje ho gato, cyangwa gabanya cyangwa ukureho hold                                                                |
-| Hejuru n’hasi bitandukanye birenze cone imwe | Hindura igishushanyo cya switch (reba Amatanura y’intoki mu buryo burambuye)                                               | Upakire agace gakonje bidakabije; kurikiza igitabo cy’amabwiriza cyawe                                                                          |
+| Yatwitswe cyane                              | Cone imwe ikonje, cyangwa igice gito munsi ya rod; niba cone ya sitter yamanutse cyane kurenza 90°, manura switch settings | Koresha cone offset gutwika ikonje ho gato, cyangwa gabanya cyangwa ukureho hold                                                              |
+| Hejuru n’hasi bitandukanye birenze cone imwe | Hindura igishushanyo cya switch (reba Amatanura y’intoki mu buryo burambuye)                                               | Upakire agace gakonje bidakabije; kurikiza igitabo cy’amabwiriza cyawe                                                                        |
 
 **Cone offset** ni igenamiterere rya controller rizamura cyangwa rimanura ubushyuhe bwayo kuri cone kugira ngo buhuze n’icyo witness cones zerekana. Bika buri pack yatwitswe wandike uko buri cone yanamye (reba Nyuma yo gutwika, hepfo).
 
@@ -410,11 +410,11 @@ Label: Ibibaho mu gihe bisque ishyuha
 
 Table: Ubushyuhe bwa candling
 
-| Inkomoko         | Candling                                                                                                     |
-| ---------------- | ------------------------------------------------------------------------------------------------------------ |
-| Ceramics Monthly | Hafi yo kuranga; urugero, kuzamuka ku {{25 °F/h; 14 °C/h}} mu masaha 4–6                                     |
-| L&L preheat      | Gumisha ku {{150–200 °F; 66–93 °C}}                                                                          |
-| Digitalfire      | Gumisha ku {{250 °F; 121 °C}}, kuko kugumisha munsi y’ubushyuhe bwo kubira "bidakuramo amazi yose"           |
+| Inkomoko         | Candling                                                                                           |
+| ---------------- | -------------------------------------------------------------------------------------------------- |
+| Ceramics Monthly | Hafi yo kuranga; urugero, kuzamuka ku {{25 °F/h; 14 °C/h}} mu masaha 4–6                           |
+| L&L preheat      | Gumisha ku {{150–200 °F; 66–93 °C}}                                                                |
+| Digitalfire      | Gumisha ku {{250 °F; 121 °C}}, kuko kugumisha munsi y’ubushyuhe bwo kubira "bidakuramo amazi yose" |
 
 > [!NOTE]
 > Intangiriro yacu: zamuka buhoro kugeza ku bushyuhe butarenze hafi {{250 °F; 121 °C}}, kandi ugumishe kugeza igihe indorerwamo ku vent isigaye itarimo ibihu. Gumisha ijoro ryose ku nkono zikomeye cyangwa zitose.
@@ -428,14 +428,14 @@ Table: Ubushyuhe bwa candling
 Table: Presets za bisque za L&L na Bartlett
 Label: Presets za bisque
 
-| Segment                        |                                                        Zamuka kugera ku |            Slow Bisque |            Fast Bisque |
-| ------------------------------ | ----------------------------------------------------------------------: | ---------------------: | ---------------------: |
-| 1                              |                                                      {{250 °F; 121 °C}} |   {{80 °F/h; 44 °C/h}} |  {{120 °F/h; 67 °C/h}} |
-| 2                              |                                                     {{1000 °F; 538 °C}} | {{200 °F/h; 111 °C/h}} | {{300 °F/h; 167 °C/h}} |
-| 3                              |                                                     {{1100 °F; 593 °C}} |  {{100 °F/h; 56 °C/h}} |  {{150 °F/h; 83 °C/h}} |
-| 4                              | {{250 °F; 139 °C}} munsi ya peak: {{1676 °F; 913 °C}} kuri cone 04      | {{180 °F/h; 100 °C/h}} | {{180 °F/h; 100 °C/h}} |
-| 5                              |                                                                    Peak |   {{80 °F/h; 44 °C/h}} |  {{108 °F/h; 60 °C/h}} |
-| Igihe cyo gushyushya, ubusa    |                                                                         | Hafi amasaha 13 cyangwa arenga | Hafi amasaha 10–11½ |
+| Segment                     |                                                   Zamuka kugera ku |                    Slow Bisque |            Fast Bisque |
+| --------------------------- | -----------------------------------------------------------------: | -----------------------------: | ---------------------: |
+| 1                           |                                                 {{250 °F; 121 °C}} |           {{80 °F/h; 44 °C/h}} |  {{120 °F/h; 67 °C/h}} |
+| 2                           |                                                {{1000 °F; 538 °C}} |         {{200 °F/h; 111 °C/h}} | {{300 °F/h; 167 °C/h}} |
+| 3                           |                                                {{1100 °F; 593 °C}} |          {{100 °F/h; 56 °C/h}} |  {{150 °F/h; 83 °C/h}} |
+| 4                           | {{250 °F; 139 °C}} munsi ya peak: {{1676 °F; 913 °C}} kuri cone 04 |         {{180 °F/h; 100 °C/h}} | {{180 °F/h; 100 °C/h}} |
+| 5                           |                                                               Peak |           {{80 °F/h; 44 °C/h}} |  {{108 °F/h; 60 °C/h}} |
+| Igihe cyo gushyushya, ubusa |                                                                    | Hafi amasaha 13 cyangwa arenga |    Hafi amasaha 10–11½ |
 
 Amasaha ya L&L ni "ay’amatanura y’ubusa yihuta bishoboka"; itanura ryuzuye rishobora gufata incuro enye kurenza, kandi hold yose wongeyeho ni heatwork yinyongera presets zidateganya. L&L isaba Slow Bisque, ifite preheat y’amasaha 2–3 cyangwa arenga, ku nkono nini cyangwa zitose, kandi iraburira ku gutwika vuba, bishobora "gutera inenge nka pinholes, gucika, no kudashya neza kw’ibinyabuzima".
 
@@ -473,12 +473,12 @@ Itwikwa rya glaze rishonga ikoti ikaba ikirahuri kuri bisque. Ikoti nyinshi zo g
 Table: Presets za glaze za L&L na Bartlett
 Label: Presets za glaze
 
-| Segment                        |                  Zamuka kugera ku |             Slow Glaze |             Fast Glaze |
-| ------------------------------ | --------------------------------: | ---------------------: | ---------------------: |
-| 1                              |                {{250 °F; 121 °C}} |  {{150 °F/h; 83 °C/h}} |       Nta ntambwe yihariye |
-| 2                              | {{250 °F; 139 °C}} munsi ya peak  | {{400 °F/h; 222 °C/h}} | {{570 °F/h; 317 °C/h}} |
-| 3                              |                              Peak |  {{120 °F/h; 67 °C/h}} | {{200 °F/h; 111 °C/h}} |
-| Igihe cyo gushyushya, ubusa    |                                   |    Hafi amasaha 6½–7½ |      Hafi amasaha 3–4 |
+| Segment                     |                 Zamuka kugera ku |             Slow Glaze |             Fast Glaze |
+| --------------------------- | -------------------------------: | ---------------------: | ---------------------: |
+| 1                           |               {{250 °F; 121 °C}} |  {{150 °F/h; 83 °C/h}} |   Nta ntambwe yihariye |
+| 2                           | {{250 °F; 139 °C}} munsi ya peak | {{400 °F/h; 222 °C/h}} | {{570 °F/h; 317 °C/h}} |
+| 3                           |                             Peak |  {{120 °F/h; 67 °C/h}} | {{200 °F/h; 111 °C/h}} |
+| Igihe cyo gushyushya, ubusa |                                  |     Hafi amasaha 6½–7½ |       Hafi amasaha 3–4 |
 
 Table: Aho segments 2 na 3 zirangirira, ukurikije cone (L&L na Bartlett)
 Label: Intego za presets
@@ -539,14 +539,14 @@ Uburyo L&L isaba ku itanura rifite switch eshatu, sitter kandi nta vent:
 Table: Uburyo bwa L&L bwo gutwika mu ntoki
 Label: Uburyo bwa L and L
 
-| Icyiciro                                   | Icyo gukora                                                                                                                                                                                                                                                                             |
-| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Icyiciro                                   | Icyo gukora                                                                                                                                                                                                                                                                |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Gushyiraho                                 | Cone ya sitter ishyushye cone imwe kurusha cones zo ku kibaho (inama ya L&L; reba Kiln sitter). Egamisha ifuniko "hafi inishi 4 cyangwa 5" (10–13 cm) hanyuma ukureho imifuniko yose ya peephole. Shyira timer hejuru cyane bwa mbere, kandi wandike igihe itwikwa rimara. |
-| Low                                        | Switch zose kuri Low (1): amasaha 3 niba ibumba ryumye, amasaha 8 kugeza kuri 20 cyangwa arenga niba risa n’iritose                                                                                                                                                                     |
-| Medium                                     | Funga ifuniko. Switch ebyiri zo hejuru ziri kuri 5, switch yo hasi kuri 6.                                                                                                                                                                                                              |
-| Red heat ya mbere                          | Igihe ubonye umucyo uwo ariwo wose, funga peephole ebyiri zo hasi. Reka iyo hejuru ifunguye igihe cyose cyo gutwika.                                                                                                                                                                    |
-| Red heat ihagije, hafi {{1400 °F; 760 °C}} | Switch ebyiri zo hasi kuri High, switch yo hejuru kuri 9                                                                                                                                                                                                                                |
-| Iherezo                                    | Reba cones kandi uhindure switch zo hejuru n’izo hasi buhoro. Cones zigihe zirasenyuka, zimya switch zose kandi uzimye breaker. Reka itanura rikonje neza mbere yo kuryifungura.                                                                                                        |
+| Low                                        | Switch zose kuri Low (1): amasaha 3 niba ibumba ryumye, amasaha 8 kugeza kuri 20 cyangwa arenga niba risa n’iritose                                                                                                                                                        |
+| Medium                                     | Funga ifuniko. Switch ebyiri zo hejuru ziri kuri 5, switch yo hasi kuri 6.                                                                                                                                                                                                 |
+| Red heat ya mbere                          | Igihe ubonye umucyo uwo ariwo wose, funga peephole ebyiri zo hasi. Reka iyo hejuru ifunguye igihe cyose cyo gutwika.                                                                                                                                                       |
+| Red heat ihagije, hafi {{1400 °F; 760 °C}} | Switch ebyiri zo hasi kuri High, switch yo hejuru kuri 9                                                                                                                                                                                                                   |
+| Iherezo                                    | Reba cones kandi uhindure switch zo hejuru n’izo hasi buhoro. Cones zigihe zirasenyuka, zimya switch zose kandi uzimye breaker. Reka itanura rikonje neza mbere yo kuryifungura.                                                                                           |
 
 ### Gahunda za Bracker’s
 

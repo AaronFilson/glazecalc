@@ -275,11 +275,11 @@ Label: Kuverenga pack yecone
 Table: Chinoshanduka rinotevera
 Label: Kugadzirisa kupisa kunotevera
 
-| Cone dzakataura                                | Kiln sitter                                                                                                                             | Controller                                                                                                               |
-| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Cone dzakataura                                | Kiln sitter                                                                                                                             | Controller                                                                                                                    |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | Yakapiswa zvishoma                             | Cone imwe inopisa musitter, kana chikamu chakakora pasi perod                                                                           | Shandisai cone offset kupisa zvishoma zvakawedzerwa, kana wedzerai hold pfupi (maminitsi 20 inokwana {{18 °F; 10 °C}} yepeak) |
 | Yakapiswa zvakanyanya                          | Cone imwe inotonhora, kana chikamu chakapfava pasi perod; kana sitter cone yakadonha kupfuura 90° zvakanyanya, deredzai switch settings | Shandisai cone offset kutonhodza zvishoma, kana pfupisai kana bvisai hold                                                     |
-| Pamusoro nepasi zvinosiyana kupfuura cone imwe | Shandura switch pattern (ona Manual kilns in detail)                                                                                    | Isai mutoro wakatonhora zvishoma; tevererai bhuku renyu                                                                  |
+| Pamusoro nepasi zvinosiyana kupfuura cone imwe | Shandura switch pattern (ona Manual kilns in detail)                                                                                    | Isai mutoro wakatonhora zvishoma; tevererai bhuku renyu                                                                       |
 
 **Cone offset** ndiyo chigadziriso cecontroller chinofambisa tembiricha yayo yecone kumusoro kana pasi kuti ienzane nezvinoratidzwa nemawitness cone enyu. Chengetai pack yega yega yakapiswa uye nyorai kuti cone yega yega yakatsinhama sei (ona Mushure mekupisa, pasi apa).
 
@@ -555,14 +555,14 @@ Bracker's Good Earth Clays, mutengesi wedongo weUS, anoibudisa iyi yemanual kiln
 Table: Mapeteni eBracker's emanual kiln
 Label: Mapeteni eBracker's
 
-| Nhanho  | Bisque                                                                                                   | Low-fire glaze                                                          |
-| ------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Sitter  | Small cone 03                                                                                            | Small cone yeglaze                                                      |
-| Preheat | Usiku hwose: switch yepasi chete paLow, mapuri akabviswa, chivharo chakavhurwa, timer pakukwirira kukuru | Hapana                                                                  |
-| Timer   | Mangwanani, dzoserai kuenda ku30–60 maminitsi kupfuura nguva yekupisa yakatarwa                          | 30–60 maminitsi kupfuura nguva yekupisa yakatarwa                       |
-| Low     | Ma switch ese paLow, maawa 3–4; mapuri akabviswa, chivharo chakavhurwa                                   | Ma switch ese paLow, maawa 3–4; mapuri akabviswa, chivharo chakavhurwa  |
-| Medium  | Mapuri akaiswa, chivharo chakavhara; ma switch ese paMedium, maawa 3–4                                   | Mapuri akaiswa, chivharo chakavhara; ma switch ese paMedium, maawa 3–4  |
-| High    | Zvinenge maawa 2–3, kusvikira sitter yabuda                                                              | Zvinenge maawa 3; maminitsi 15–30 kupfuura pa cone imwe inopisa |
+| Nhanho  | Bisque                                                                                                   | Low-fire glaze                                                         |
+| ------- | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Sitter  | Small cone 03                                                                                            | Small cone yeglaze                                                     |
+| Preheat | Usiku hwose: switch yepasi chete paLow, mapuri akabviswa, chivharo chakavhurwa, timer pakukwirira kukuru | Hapana                                                                 |
+| Timer   | Mangwanani, dzoserai kuenda ku30–60 maminitsi kupfuura nguva yekupisa yakatarwa                          | 30–60 maminitsi kupfuura nguva yekupisa yakatarwa                      |
+| Low     | Ma switch ese paLow, maawa 3–4; mapuri akabviswa, chivharo chakavhurwa                                   | Ma switch ese paLow, maawa 3–4; mapuri akabviswa, chivharo chakavhurwa |
+| Medium  | Mapuri akaiswa, chivharo chakavhara; ma switch ese paMedium, maawa 3–4                                   | Mapuri akaiswa, chivharo chakavhara; ma switch ese paMedium, maawa 3–4 |
+| High    | Zvinenge maawa 2–3, kusvikira sitter yabuda                                                              | Zvinenge maawa 3; maminitsi 15–30 kupfuura pa cone imwe inopisa        |
 
 Bracker's haitauri shelefu cone ipi sitter yebisque inoenderana nayo, saka ongororai nepack yenyu yacone. Ne downdraft vent, nhanho dzakafanana, asi vent inoshanda mukupisa uye kutonhora, uye chivharo chinoramba chakavhara. Bracker's inokurudzirawo kupinza: kwidzai switch imwe nemwe panguva imwe, anenge maminitsi 30 kubva kune imwe.
 
@@ -574,7 +574,7 @@ Label: Nguva yekuvhara
 | Sosi      | Zano                                                                                                                                                                                 |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Orton     | Vhara chivharo uye isa mapuri emapeephole paredhi rakadzikira, pakati pe {{1100 °F; 593 °C}}; rega peephole yekumusoro yakavhurwa nguva refu kana zvikanganiso zvecarbon zvikaonekwa |
-| L&L       | Vhara chivharo mushure menhanho yeLow; isa mapuri epasi pe red heat yekutanga; kana pasina vent, rega yekumusoro yakavhurwa kupisa kwose                                              |
+| L&L       | Vhara chivharo mushure menhanho yeLow; isa mapuri epasi pe red heat yekutanga; kana pasina vent, rega yekumusoro yakavhurwa kupisa kwose                                             |
 | Bracker's | Vhara chivharo uye isa mapuri emapeephole kana switch dzakaenda kuMedium                                                                                                             |
 | Dawson    | Rega peephole yekumusoro yakavhurwa kupisa kwose (pakiln huru, iyo yepasi zvakare)                                                                                                   |
 
@@ -596,7 +596,7 @@ Label: Panzvimbo yekutanga yemanual kiln
 | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | Preheat                                  | Switch yepasi Low usiku hwose kana mbiya inogona kunge yakanyorova, kana ma switch ese Low maawa 2–3 kana yakaoma zvakanaka; chivharo chakavhurwa, mapuri akabviswa | Hapana                                                   |
 | Low                                      | Maawa 2–3                                                                                                                                                           | Zvinenge maawa 2; chivharo chakavhurwa, mapuri akabviswa |
-| Medium (zvinenge 5–6 paninfinite switch) | Maawa 2–3; vhara chivharo kana girazi rinoramba rakachena                                                                                                             | Maawa 2–3, chivharo chakavharwa                          |
+| Medium (zvinenge 5–6 paninfinite switch) | Maawa 2–3; vhara chivharo kana girazi rinoramba rakachena                                                                                                           | Maawa 2–3, chivharo chakavharwa                          |
 | High                                     | Kusvikira sitter yabuda; isai mapuri ese kunze kwe peephole yekumusoro pa dull red                                                                                  | Kusvikira sitter yabuda                                  |
 | Nguva yose inotarirwa                    | Maawa 8–12                                                                                                                                                          | Maawa 8–12                                               |
 

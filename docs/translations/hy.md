@@ -63,12 +63,13 @@ Sentence case everywhere (first word and proper names capitalised; no English Ti
 
 CLDR in Node 24 (`Intl.PluralRules('hy')`) gives Armenian two cardinal categories: `one` and `other`. **Critical rule**: in CLDR `hy`, `one` covers **`0`, `1`, and decimal numbers less than `2`** (`0`, `0.1`, `0.5`, `1`, `1.5` all select `one`; `2`, `2.5`, `5` select `other`).
 
-| Category | Numbers                    | Example                       |
-| -------- | -------------------------- | ----------------------------- |
-| `one`    | 0, 1, 0.5, 1.5 … (`i = 0, 1`) | 0 նյութ, 1 նյութ, 1,5 նյութ   |
-| `other`  | 2, 5, 21, 2,5, 100 …       | 2 նյութ, 5 նյութ, 21 նյութ    |
+| Category | Numbers                       | Example                     |
+| -------- | ----------------------------- | --------------------------- |
+| `one`    | 0, 1, 0.5, 1.5 … (`i = 0, 1`) | 0 նյութ, 1 նյութ, 1,5 նյութ |
+| `other`  | 2, 5, 21, 2,5, 100 …          | 2 նյութ, 5 նյութ, 21 նյութ  |
 
 In Armenian, a noun directly after a numeral stays in the **singular** (`1 նյութ`, `2 նյութ`, `5 նյութ`), and `one` covers `0` and `1.5`! Therefore:
+
 - Always keep `#` in `one` (`{count, plural, one {# նյութ} other {# նյութ}}`).
 - Wherever English `one` has **no `#`** (e.g. `"1 material left"` or `"One change"`), add **`=1 {…}`** in Armenian alongside `one {# …}` and `other {# …}` so `0` and `1.5` never display singular-only text! Keep `=0 {…}` where English has it.
 
@@ -117,318 +118,318 @@ Armenia is not an EU member state; `AM` region data is not yet built. Where Engl
 
 ### 2.1 Glaze and its chemistry
 
-| English                                      | Armenian                                         | Notes                                                                    |
-| -------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------ |
-| glaze                                        | ջնարակ                                           | **show English**. hy.wikipedia («Ջնարակ»). Verb: ջնարակել.               |
-| glass former                                 | ապակեձևիչ                                        | **show English**. Armenian pottery summary («ապակեձևիչներից»).          |
-| flux                                         | հալանյութ                                        | **show English**. Armenian pottery summary («հալանյութ (flux)»).         |
-| stabilizer                                   | կայունացուցիչ                                    | **show English**. No source. Native check.                               |
-| oxide                                        | օքսիդ                                            | hy.wikipedia / summary («օքսիդներ»).                                     |
-| R₂O and RO                                   | R₂O և RO                                         | Symbols never translated.                                                |
-| alkali, alkaline                             | ալկալի; ալկալային                                | Standard chemistry (R₂O oxides).                                         |
-| unity molecular formula (UMF)                | Զեգերի բանաձև (UMF)                              | **show English**. No source. Native check.                               |
-| unity                                        | միավորային բանաձև (միավոր)                       | No source. Native check.                                                 |
-| limit formula (target formula)               | սահմանային բանաձև (նպատակային բանաձև)            | **show English**. No source; not a legal limit. Native check.            |
+| English                                      | Armenian                                                  | Notes                                                            |
+| -------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------------- |
+| glaze                                        | ջնարակ                                                    | **show English**. hy.wikipedia («Ջնարակ»). Verb: ջնարակել.       |
+| glass former                                 | ապակեձևիչ                                                 | **show English**. Armenian pottery summary («ապակեձևիչներից»).   |
+| flux                                         | հալանյութ                                                 | **show English**. Armenian pottery summary («հալանյութ (flux)»). |
+| stabilizer                                   | կայունացուցիչ                                             | **show English**. No source. Native check.                       |
+| oxide                                        | օքսիդ                                                     | hy.wikipedia / summary («օքսիդներ»).                             |
+| R₂O and RO                                   | R₂O և RO                                                  | Symbols never translated.                                        |
+| alkali, alkaline                             | ալկալի; ալկալային                                         | Standard chemistry (R₂O oxides).                                 |
+| unity molecular formula (UMF)                | Զեգերի բանաձև (UMF)                                       | **show English**. No source. Native check.                       |
+| unity                                        | միավորային բանաձև (միավոր)                                | No source. Native check.                                         |
+| limit formula (target formula)               | սահմանային բանաձև (նպատակային բանաձև)                     | **show English**. No source; not a legal limit. Native check.    |
 | silica to alumina ratio                      | սիլիցիումի երկօքսիդի և ալյումինի օքսիդի հարաբերակցություն | **show English**. No source. Native check.                       |
-| flux balance                                 | հալանյութերի հավասարակշռություն                  | No source. Native check.                                                 |
-| oxide analysis (analysis, chemical analysis) | օքսիդային վերլուծություն (քիմիական վերլուծություն)| No source. Native check.                                                 |
-| formula (raw formula, fired)                 | բանաձև (հում բանաձև, թրծված բանաձև)              | No source. Native check.                                                 |
-| loss on ignition (LOI)                       | կորուստ շիկացման ժամանակ (LOI)                   | **show English**. No source. Native check.                               |
-| mole                                         | մոլ                                              | Standard chemistry unit.                                                 |
-| molecular weight                             | մոլեկուլային զանգված                             | Standard chemistry term.                                                 |
-| equivalent weight, fired weight              | համարժեք զանգված; զանգված թրծումից հետո          | No source. Native check.                                                 |
-| melt (noun)                                  | հալույթ                                          | No source. Native check.                                                 |
-| thermal expansion (expansion)                | ջերմային ընդարձակում                             | **show English**. Standard physics term.                                 |
-| stiff, fluid, runny (viscosity)              | թանձր; հոսուն; ջրիկ (մածուցիկություն)             | No source. Native check.                                                 |
-| raw, fired                                   | հում (չթրծված); թրծված                           | hy.wikipedia («թրծելիս»).                                                |
-| gloss, satin, matte                          | փայլուն; սատինային; անփայլ (մատ)                 | No source. Native check.                                                 |
-| opaque, transparent, translucent, clear      | անթափանց; թափանցիկ; կիսաթափանցիկ; անգույն թափանցիկ| hy.wikipedia («թափանցիկ կամ անթափանց», «լուսաթափանց»).                    |
-| stable, durable                              | կայուն; դիմացկուն                                | hy.wikipedia («կայունություն»).                                          |
-| crystals, crystalline                        | բյուրեղներ; բյուրեղային                          | Armenian pottery summary («բյուրեղային»).                                |
-| boron blue                                   | «բորային երկնագույն»                             | Keep quotes. No source. Native check.                                    |
-| celadon                                      | սելադոն                                          | Established pottery term. Native check.                                  |
-| tenmoku (temmoku)                            | տենմոկու                                         | Japanese loanword. Native check.                                         |
+| flux balance                                 | հալանյութերի հավասարակշռություն                           | No source. Native check.                                         |
+| oxide analysis (analysis, chemical analysis) | օքսիդային վերլուծություն (քիմիական վերլուծություն)        | No source. Native check.                                         |
+| formula (raw formula, fired)                 | բանաձև (հում բանաձև, թրծված բանաձև)                       | No source. Native check.                                         |
+| loss on ignition (LOI)                       | կորուստ շիկացման ժամանակ (LOI)                            | **show English**. No source. Native check.                       |
+| mole                                         | մոլ                                                       | Standard chemistry unit.                                         |
+| molecular weight                             | մոլեկուլային զանգված                                      | Standard chemistry term.                                         |
+| equivalent weight, fired weight              | համարժեք զանգված; զանգված թրծումից հետո                   | No source. Native check.                                         |
+| melt (noun)                                  | հալույթ                                                   | No source. Native check.                                         |
+| thermal expansion (expansion)                | ջերմային ընդարձակում                                      | **show English**. Standard physics term.                         |
+| stiff, fluid, runny (viscosity)              | թանձր; հոսուն; ջրիկ (մածուցիկություն)                     | No source. Native check.                                         |
+| raw, fired                                   | հում (չթրծված); թրծված                                    | hy.wikipedia («թրծելիս»).                                        |
+| gloss, satin, matte                          | փայլուն; սատինային; անփայլ (մատ)                          | No source. Native check.                                         |
+| opaque, transparent, translucent, clear      | անթափանց; թափանցիկ; կիսաթափանցիկ; անգույն թափանցիկ        | hy.wikipedia («թափանցիկ կամ անթափանց», «լուսաթափանց»).           |
+| stable, durable                              | կայուն; դիմացկուն                                         | hy.wikipedia («կայունություն»).                                  |
+| crystals, crystalline                        | բյուրեղներ; բյուրեղային                                   | Armenian pottery summary («բյուրեղային»).                        |
+| boron blue                                   | «բորային երկնագույն»                                      | Keep quotes. No source. Native check.                            |
+| celadon                                      | սելադոն                                                   | Established pottery term. Native check.                          |
+| tenmoku (temmoku)                            | տենմոկու                                                  | Japanese loanword. Native check.                                 |
 
 ### 2.2 Materials and oxides
 
-| English                                           | Armenian                                                      | Notes                                                               |
-| ------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------- |
-| silica (SiO₂)                                     | սիլիցիումի երկօքսիդ (սիլիկահող, SiO₂)                         | **show English**. hy.wikipedia («սիլիցիումի երկօքսիդ», «սիլիկահող»).|
-| alumina (Al₂O₃)                                   | ալյումինի օքսիդ (կավահող, Al₂O₃)                              | No source. Native check.                                            |
-| boron (B₂O₃)                                      | բորի օքսիդ (բոր, B₂O₃)                                        | Standard chemistry.                                                 |
-| potash (K₂O)                                      | կալիումի օքսիդ (պոտաշ, K₂O)                                   | **show English**. Distinguish K₂O from K₂CO₃. Native check.         |
-| soda (Na₂O)                                       | նատրիումի օքսիդ (սոդա, Na₂O)                                  | **show English**. Distinguish Na₂O from Na₂CO₃. Native check.       |
-| lithium (Li₂O)                                    | լիթիումի օքսիդ (լիթիում, Li₂O)                                | Standard chemistry.                                                 |
-| calcium, lime (CaO)                               | կալցիում; կալցիումի օքսիդ (CaO)                              | Avoid «կիր» alone for CaO in UMF.                                   |
-| magnesium, magnesia (MgO)                         | մագնեզիում; մագնեզիումի օքսիդ (MgO)                           | Standard chemistry.                                                 |
-| barium (BaO), barium carbonate                    | բարիում (BaO); բարիումի կարբոնատ                              | Armenian pottery summary («բարիում»).                               |
-| strontium (SrO)                                   | ստրոնցիում (SrO)                                              | Standard chemistry.                                                 |
-| zinc (ZnO), zinc oxide                            | ցինկ (ZnO); ցինկի օքսիդ                                       | Standard chemistry.                                                 |
-| lead (PbO)                                        | կապար (PbO)                                                   | Armenian pottery summary («կապար»).                                 |
-| iron (red iron oxide, black iron oxide)           | երկաթ (երկաթի կարմիր օքսիդ, երկաթի սև օքսիդ)                  | Armenian pottery summary («երկաթ»).                                 |
-| titanium, titania (TiO₂)                          | տիտան; տիտանի երկօքսիդ (TiO₂)                                | Standard chemistry.                                                 |
-| raw materials (materials)                         | հումք (նյութեր)                                               | hy.wikipedia («հումք»).                                             |
-| feldspar (spar)                                   | դաշտային սպաթ (ֆելդսպար)                                      | **show English**. hy.wikipedia («դաշտային սպաթ»); summary.          |
-| potash feldspar, soda feldspar                    | կալիումական դաշտային սպաթ; նատրիումական դաշտային սպաթ          | No source. Native check.                                            |
-| nepheline syenite                                 | նեֆելինային սիենիտ                                            | **show English**. No source. Native check.                          |
-| Cornish stone (Cornwall stone, china stone)       | կոռնուոլյան քար                                               | No source. Native check.                                            |
-| kaolin (UK: china clay)                           | կաոլին (ճենապակյա կավ)                                        | **show English**. hy.wikipedia («կաոլին»), summary.                |
-| calcined                                          | կալցինացված (շիկացված)                                        | No source. Native check.                                            |
-| ball clay                                         | գնդակավոր կավ (ball clay)                                     | **show English**. No source. Native check.                          |
-| bentonite                                         | բենտոնիտ                                                      | Standard mineral name.                                              |
-| slip clay                                         | ինքնահալվող կավ (շլիքերային կավ)                              | No source. Native check.                                            |
-| whiting                                           | կավիճ (կալցիումի կարբոնատ)                                    | **show English**. Armenian pottery summary («կավիճ»). Not կիր.      |
-| dolomite, talc                                    | դոլոմիտ; տալկ                                                 | Standard mineral names.                                             |
-| wollastonite                                      | վոլաստոնիտ                                                    | Standard mineral name.                                              |
-| flint                                             | կայծքար (flint)                                               | **show English**. No source. Native check.                          |
-| quartz (free quartz, free silica)                 | քվարց (ազատ քվարց, ազատ սիլիկահող)                            | hy.wikipedia («քվարց»); summary («ազատ սիլիկոնի երկօքսիդ»).         |
-| frit                                              | ֆրիտա                                                         | **show English**. No source. Native check.                          |
-| raw borates (borax, colemanite, ulexite)          | հում բորատներ (բորաքս, կոլեմանիտ, ուլեքսիտ)                   | No source. Native check.                                            |
-| soda ash, bone ash, wood ash                      | կալցինացված սոդա; ոսկրամոխիր; փայտամոխիր                       | No source. Native check.                                            |
-| colorant                                          | գունանյութ                                                    | **show English**. Armenian pottery summary («գունանյութեր»).        |
-| stain                                             | կերամիկական պիգմենտ (stain)                                   | **show English**. No source. Native check.                          |
-| cobalt, copper, chrome, manganese, nickel         | կոբալտ; պղինձ; քրոմ; մանգան; նիկել                            | Armenian pottery summary («պղինձ, կոբալտ»).                         |
-| rutile                                            | ռուտիլ                                                        | Standard mineral name.                                              |
-| opacifier                                         | պղտորիչ (անթափանցեցնող հավելանյութ)                           | No source. Native check.                                            |
-| zircon                                            | ցիրկոն (ցիրկոնիումի սիլիկատ)                                  | Standard mineral name.                                              |
-| suspender                                         | կախույթ պահող հավելանյութ                                     | No source. Native check.                                            |
-| refractory                                        | հրակայուն                                                     | Armenian pottery summary («հրակայունություն»).                      |
-| softening point, half-sphere point (fusion, flow) | փափկեցման կետ; կիսագնդի կետ (հալում, հոսում)                  | No source. Native check.                                            |
-| substitute (stand-in, replacement)                | փոխարինող նյութ                                               | No source.                                                          |
+| English                                           | Armenian                                              | Notes                                                                |
+| ------------------------------------------------- | ----------------------------------------------------- | -------------------------------------------------------------------- |
+| silica (SiO₂)                                     | սիլիցիումի երկօքսիդ (սիլիկահող, SiO₂)                 | **show English**. hy.wikipedia («սիլիցիումի երկօքսիդ», «սիլիկահող»). |
+| alumina (Al₂O₃)                                   | ալյումինի օքսիդ (կավահող, Al₂O₃)                      | No source. Native check.                                             |
+| boron (B₂O₃)                                      | բորի օքսիդ (բոր, B₂O₃)                                | Standard chemistry.                                                  |
+| potash (K₂O)                                      | կալիումի օքսիդ (պոտաշ, K₂O)                           | **show English**. Distinguish K₂O from K₂CO₃. Native check.          |
+| soda (Na₂O)                                       | նատրիումի օքսիդ (սոդա, Na₂O)                          | **show English**. Distinguish Na₂O from Na₂CO₃. Native check.        |
+| lithium (Li₂O)                                    | լիթիումի օքսիդ (լիթիում, Li₂O)                        | Standard chemistry.                                                  |
+| calcium, lime (CaO)                               | կալցիում; կալցիումի օքսիդ (CaO)                       | Avoid «կիր» alone for CaO in UMF.                                    |
+| magnesium, magnesia (MgO)                         | մագնեզիում; մագնեզիումի օքսիդ (MgO)                   | Standard chemistry.                                                  |
+| barium (BaO), barium carbonate                    | բարիում (BaO); բարիումի կարբոնատ                      | Armenian pottery summary («բարիում»).                                |
+| strontium (SrO)                                   | ստրոնցիում (SrO)                                      | Standard chemistry.                                                  |
+| zinc (ZnO), zinc oxide                            | ցինկ (ZnO); ցինկի օքսիդ                               | Standard chemistry.                                                  |
+| lead (PbO)                                        | կապար (PbO)                                           | Armenian pottery summary («կապար»).                                  |
+| iron (red iron oxide, black iron oxide)           | երկաթ (երկաթի կարմիր օքսիդ, երկաթի սև օքսիդ)          | Armenian pottery summary («երկաթ»).                                  |
+| titanium, titania (TiO₂)                          | տիտան; տիտանի երկօքսիդ (TiO₂)                         | Standard chemistry.                                                  |
+| raw materials (materials)                         | հումք (նյութեր)                                       | hy.wikipedia («հումք»).                                              |
+| feldspar (spar)                                   | դաշտային սպաթ (ֆելդսպար)                              | **show English**. hy.wikipedia («դաշտային սպաթ»); summary.           |
+| potash feldspar, soda feldspar                    | կալիումական դաշտային սպաթ; նատրիումական դաշտային սպաթ | No source. Native check.                                             |
+| nepheline syenite                                 | նեֆելինային սիենիտ                                    | **show English**. No source. Native check.                           |
+| Cornish stone (Cornwall stone, china stone)       | կոռնուոլյան քար                                       | No source. Native check.                                             |
+| kaolin (UK: china clay)                           | կաոլին (ճենապակյա կավ)                                | **show English**. hy.wikipedia («կաոլին»), summary.                  |
+| calcined                                          | կալցինացված (շիկացված)                                | No source. Native check.                                             |
+| ball clay                                         | գնդակավոր կավ (ball clay)                             | **show English**. No source. Native check.                           |
+| bentonite                                         | բենտոնիտ                                              | Standard mineral name.                                               |
+| slip clay                                         | ինքնահալվող կավ (շլիքերային կավ)                      | No source. Native check.                                             |
+| whiting                                           | կավիճ (կալցիումի կարբոնատ)                            | **show English**. Armenian pottery summary («կավիճ»). Not կիր.       |
+| dolomite, talc                                    | դոլոմիտ; տալկ                                         | Standard mineral names.                                              |
+| wollastonite                                      | վոլաստոնիտ                                            | Standard mineral name.                                               |
+| flint                                             | կայծքար (flint)                                       | **show English**. No source. Native check.                           |
+| quartz (free quartz, free silica)                 | քվարց (ազատ քվարց, ազատ սիլիկահող)                    | hy.wikipedia («քվարց»); summary («ազատ սիլիկոնի երկօքսիդ»).          |
+| frit                                              | ֆրիտա                                                 | **show English**. No source. Native check.                           |
+| raw borates (borax, colemanite, ulexite)          | հում բորատներ (բորաքս, կոլեմանիտ, ուլեքսիտ)           | No source. Native check.                                             |
+| soda ash, bone ash, wood ash                      | կալցինացված սոդա; ոսկրամոխիր; փայտամոխիր              | No source. Native check.                                             |
+| colorant                                          | գունանյութ                                            | **show English**. Armenian pottery summary («գունանյութեր»).         |
+| stain                                             | կերամիկական պիգմենտ (stain)                           | **show English**. No source. Native check.                           |
+| cobalt, copper, chrome, manganese, nickel         | կոբալտ; պղինձ; քրոմ; մանգան; նիկել                    | Armenian pottery summary («պղինձ, կոբալտ»).                          |
+| rutile                                            | ռուտիլ                                                | Standard mineral name.                                               |
+| opacifier                                         | պղտորիչ (անթափանցեցնող հավելանյութ)                   | No source. Native check.                                             |
+| zircon                                            | ցիրկոն (ցիրկոնիումի սիլիկատ)                          | Standard mineral name.                                               |
+| suspender                                         | կախույթ պահող հավելանյութ                             | No source. Native check.                                             |
+| refractory                                        | հրակայուն                                             | Armenian pottery summary («հրակայունություն»).                       |
+| softening point, half-sphere point (fusion, flow) | փափկեցման կետ; կիսագնդի կետ (հալում, հոսում)          | No source. Native check.                                             |
+| substitute (stand-in, replacement)                | փոխարինող նյութ                                       | No source.                                                           |
 
 ### 2.3 Clay, ware and firing stages
 
-| English                         | Armenian                                        | Notes                                                 |
-| --------------------------------- | ----------------------------------------------- | ----------------------------------------------------- |
-| clay body (body)                | կավային զանգված (թրծազանգված)                   | **show English**. hy.wikipedia («թրծազանգված»).       |
-| ware (pot, piece)               | խեցեղեն (կավե իր, անոթ)                         | hy.wikipedia («խեցեղեն», «կերամիկական իրեր»).         |
-| functional ware                 | կիրառական սպասք (ամանեղեն)                       | hy.wikipedia («ամանեղեն»).                            |
-| hollowware, flatware            | խոր սպասք; հարթ սպասք                           | No source. Native check.                              |
-| earthenware                     | հախճապակի (ցածր թրծման կավ)                     | **show English**. hy.wikipedia («Հախճապակի»).         |
-| stoneware                       | քարախեցի (stoneware)                            | **show English**. No source. Native check.            |
-| porcelain                       | ճենապակի                                        | hy.wikipedia («Ճենապակի»).                            |
-| vitreous, vitrification         | ապակենման; թրծաապակեցում                        | hy.wikipedia («ապակենման»).                           |
-| porous, porosity                | ծակոտկեն; ծակոտկենություն                       | Armenian pottery summary («ծակոտկենությունը»).        |
-| mature, maturity                | հասունացում (թրծման պատրաստի վիճակ)             | No source. Native check.                              |
-| plastic, plasticity             | պլաստիկ; պլաստիկություն                         | Armenian pottery summary («պլաստիկությամբ»).          |
-| greenware                       | չթրծված իր (հում իր)                            | **show English**. No source. Native check.            |
-| leather-hard                    | կաշվեպինդ (կիսաչոր)                             | No source. Native check.                              |
-| bone dry                        | լիովին չոր                                      | No source. Native check.                              |
-| bisque (UK: biscuit)            | բիսկվիթային թրծում (առաջնային թրծում)           | **show English**. Armenian pottery summary.           |
-| glaze firing (UK: glost firing) | ջնարակային թրծում                               | **show English**. Armenian pottery summary.           |
-| once-firing (single firing)     | միանվագ թրծում                                  | **show English**. No source. Native check.            |
-| slip                            | շլիքեր (կավաջուր)                               | No source. Native check.                              |
-| engobe                          | անգոբ                                           | Standard pottery term. Native check.                  |
-| underglaze                      | ենթաջնարակային ներկ                             | No source. Native check.                              |
-| foot                            | հատակի եզր (ոտիկ)                               | No source. Native check.                              |
-| low fire, mid fire, high fire   | ցածր ջերմաստիճանային, միջին և բարձր թրծում      | No source. Native check.                              |
-| raku                            | ռակու                                           | Japanese loanword.                                    |
+| English                         | Armenian                                   | Notes                                           |
+| ------------------------------- | ------------------------------------------ | ----------------------------------------------- |
+| clay body (body)                | կավային զանգված (թրծազանգված)              | **show English**. hy.wikipedia («թրծազանգված»). |
+| ware (pot, piece)               | խեցեղեն (կավե իր, անոթ)                    | hy.wikipedia («խեցեղեն», «կերամիկական իրեր»).   |
+| functional ware                 | կիրառական սպասք (ամանեղեն)                 | hy.wikipedia («ամանեղեն»).                      |
+| hollowware, flatware            | խոր սպասք; հարթ սպասք                      | No source. Native check.                        |
+| earthenware                     | հախճապակի (ցածր թրծման կավ)                | **show English**. hy.wikipedia («Հախճապակի»).   |
+| stoneware                       | քարախեցի (stoneware)                       | **show English**. No source. Native check.      |
+| porcelain                       | ճենապակի                                   | hy.wikipedia («Ճենապակի»).                      |
+| vitreous, vitrification         | ապակենման; թրծաապակեցում                   | hy.wikipedia («ապակենման»).                     |
+| porous, porosity                | ծակոտկեն; ծակոտկենություն                  | Armenian pottery summary («ծակոտկենությունը»).  |
+| mature, maturity                | հասունացում (թրծման պատրաստի վիճակ)        | No source. Native check.                        |
+| plastic, plasticity             | պլաստիկ; պլաստիկություն                    | Armenian pottery summary («պլաստիկությամբ»).    |
+| greenware                       | չթրծված իր (հում իր)                       | **show English**. No source. Native check.      |
+| leather-hard                    | կաշվեպինդ (կիսաչոր)                        | No source. Native check.                        |
+| bone dry                        | լիովին չոր                                 | No source. Native check.                        |
+| bisque (UK: biscuit)            | բիսկվիթային թրծում (առաջնային թրծում)      | **show English**. Armenian pottery summary.     |
+| glaze firing (UK: glost firing) | ջնարակային թրծում                          | **show English**. Armenian pottery summary.     |
+| once-firing (single firing)     | միանվագ թրծում                             | **show English**. No source. Native check.      |
+| slip                            | շլիքեր (կավաջուր)                          | No source. Native check.                        |
+| engobe                          | անգոբ                                      | Standard pottery term. Native check.            |
+| underglaze                      | ենթաջնարակային ներկ                        | No source. Native check.                        |
+| foot                            | հատակի եզր (ոտիկ)                          | No source. Native check.                        |
+| low fire, mid fire, high fire   | ցածր ջերմաստիճանային, միջին և բարձր թրծում | No source. Native check.                        |
+| raku                            | ռակու                                      | Japanese loanword.                              |
 
 ### 2.4 Kilns, cones and firing
 
-| English                                                                     | Armenian                                                                              | Notes                                                    |
-| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| electric kiln, gas kiln, manual kiln                                        | էլեկտրական վառարան; գազային վառարան; ձեռքի կառավարմամբ վառարան                        | Armenian pottery summary («վառարան»). Not ջեռոց.         |
-| firing, fire (verb), load                                                   | թրծում; թրծել; բեռնում                                                                | hy.wikipedia («թրծում»).                                 |
-| kiln shelf (shelf)                                                          | վառարանի դարակ                                                                        | No source. Native check.                                 |
-| element                                                                     | տաքացման տարր (պարույր)                                                               | No source. Native check.                                 |
-| cone (pyrometric cone)                                                      | պիրոմետրիկ կոնուս (կոնուս)                                                            | **show English**. No source. Native check.               |
-| cone number, cone chart                                                     | կոնուսի համար; կոնուսների աղյուսակ                                                    | No source. Native check.                                 |
-| self-supporting, large and small (junior) cones, bars                       | ինքնահեն կոնուսներ; մեծ և փոքր կոնուսներ; ձողեր                                       | No source. Native check.                                 |
-| witness cone                                                                | հսկիչ կոնուս                                                                          | **show English**. No source. Native check.               |
-| cone pack                                                                   | երեք կոնուսների հավաքածու                                                             | **show English**. No source. Native check.               |
-| guide cone, firing cone, guard cone                                         | նախազգուշացնող կոնուս; թիրախային կոնուս; պաշտպանիչ կոնուս                             | No source. Native check.                                 |
-| heatwork                                                                    | ջերմային աշխատանք                                                                     | **show English**. No source. Native check.               |
-| heating rate (rate, climb), peak                                            | տաքացման արագություն; առավելագույն ջերմաստիճան                                        | No source.                                               |
-| ramp                                                                        | տաքացման/սառեցման հատված (ramp)                                                       | **show English**. No source. Native check.               |
-| hold (soak)                                                                 | պահում (հնեցում ջերմաստիճանում)                                                       | **show English**. No source. Native check.               |
-| schedule (firing schedule, program, preset, segment)                        | թրծման գրաֆիկ (ծրագիր, նախադրված ծրագիր, հատված)                                      | No source. Native check.                                 |
-| controller                                                                  | կարգավորիչ (կոնտրոլեր)                                                                 | No source. Native check.                                 |
-| cone offset (offset)                                                        | կոնուսի շեղում (ճշգրտում)                                                             | No source. Native check.                                 |
-| kiln sitter (Kiln-Sitter, sitter)                                           | մեխանիկական անջատիչ Kiln-Sitter                                                       | **show English**. No source. Native check.               |
-| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | զգայուն ձող; սեղմիչ; ծանրոց; արձակման թիթեղ; կոնուսի հենարաններ; խողովակ; չափիչ        | No source. Native check.                                 |
-| limit timer                                                                 | սահմանափակող ժամաչափ                                                                  | No source.                                               |
-| infinite switch (Off, Low, Medium, High)                                    | անաստիճան անջատիչ (Off, Low, Medium, High)                                            | No source. Native check.                                 |
-| pyrometer, thermocouple                                                     | պիրոմետր; ջերմազույգ                                                                   | Standard physics terms.                                  |
-| peephole (spy hole)                                                         | դիտանցք                                                                               | No source. Native check.                                 |
-| vent, downdraft vent, hood vent                                             | վառարանի օդափոխություն; ստորին արտածծում; վերին արտածծիչ                               | No source. Native check.                                 |
-| candling (preheat)                                                          | նախնական չորացում (նախատաքացում)                                                      | **show English**. No source. Native check.               |
-| burnout                                                                     | օրգանական նյութերի այրում                                                             | No source. Native check.                                 |
-| red heat, dull red                                                          | կարմիր շիկացում; մուգ կարմիր                                                          | No source. Native check.                                 |
-| quartz inversion                                                            | քվարցային ինվերսիա                                                                    | **show English**. No source. Native check.               |
-| oxidation                                                                   | օքսիդացում (օքսիդացնող միջավայր)                                                      | **show English**. Standard chemistry.                    |
-| reduction                                                                   | վերականգնում (վերականգնող միջավայր)                                                   | **show English**. Standard chemistry.                    |
-| atmosphere                                                                  | վառարանի մթնոլորտ                                                                     | No source. Native check.                                 |
-| drop-and-hold                                                               | իջեցում և պահում (drop-and-hold)                                                      | **show English**. No source. Native check.               |
-| slow cooling (slow cool)                                                    | դանդաղ սառեցում                                                                       | hy.wikipedia («սառեցման»).                               |
-| underfired, overfired                                                       | թերթրծված; գերթրծված                                                                  | No source. Native check.                                 |
-| kiln wash                                                                   | դարակների պաշտպանիչ ծածկույթ                                                          | No source. Native check.                                 |
-| stilt                                                                       | եռոտանի հենակ                                                                         | No source. Native check.                                 |
-| cookie                                                                      | թրծված կավե տակդիր                                                                    | No source. Not թխվածքաբլիթ. Native check.                |
-| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | Զեգերի կոնուսներ; Ստաֆորդշիրի կոնուսներ; Բուլերսի օղակներ; Հոլդկրոֆտի ձողեր           | Keep proper names. Native check.                         |
-| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | կափույր; առաջնային օդ; երկրորդային օդ; այրիչ; բոցավառիչներ; օդամղիչ                   | Firing-log labels. No source. Native check.              |
-| Ox Probe                                                                    | թթվածնի տվիչ (Ox Probe)                                                               | Firing-log label. No source. Native check.               |
-| Draw Tile                                                                   | հանվող փորձնական սալիկ                                                                | Firing-log label. No source. Native check.               |
-| Delta, Temp Diff, Cones Top, Cones Bottom                                   | դելտա; ջերմաստիճանների տարբերություն; վերին կոնուսներ; ստորին կոնուսներ                | Firing-log labels. No source. Native check.              |
-| Salt, Soda, Sawdust                                                         | աղ; սոդա; թեփ                                                                         | Salt/soda/sawdust labels.                                |
-| Ring {n}                                                                    | Օղակ {n}                                                                              | Pyrometric ring reading, not jewellery ring (մատանի).    |
+| English                                                                     | Armenian                                                                        | Notes                                                 |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| electric kiln, gas kiln, manual kiln                                        | էլեկտրական վառարան; գազային վառարան; ձեռքի կառավարմամբ վառարան                  | Armenian pottery summary («վառարան»). Not ջեռոց.      |
+| firing, fire (verb), load                                                   | թրծում; թրծել; բեռնում                                                          | hy.wikipedia («թրծում»).                              |
+| kiln shelf (shelf)                                                          | վառարանի դարակ                                                                  | No source. Native check.                              |
+| element                                                                     | տաքացման տարր (պարույր)                                                         | No source. Native check.                              |
+| cone (pyrometric cone)                                                      | պիրոմետրիկ կոնուս (կոնուս)                                                      | **show English**. No source. Native check.            |
+| cone number, cone chart                                                     | կոնուսի համար; կոնուսների աղյուսակ                                              | No source. Native check.                              |
+| self-supporting, large and small (junior) cones, bars                       | ինքնահեն կոնուսներ; մեծ և փոքր կոնուսներ; ձողեր                                 | No source. Native check.                              |
+| witness cone                                                                | հսկիչ կոնուս                                                                    | **show English**. No source. Native check.            |
+| cone pack                                                                   | երեք կոնուսների հավաքածու                                                       | **show English**. No source. Native check.            |
+| guide cone, firing cone, guard cone                                         | նախազգուշացնող կոնուս; թիրախային կոնուս; պաշտպանիչ կոնուս                       | No source. Native check.                              |
+| heatwork                                                                    | ջերմային աշխատանք                                                               | **show English**. No source. Native check.            |
+| heating rate (rate, climb), peak                                            | տաքացման արագություն; առավելագույն ջերմաստիճան                                  | No source.                                            |
+| ramp                                                                        | տաքացման/սառեցման հատված (ramp)                                                 | **show English**. No source. Native check.            |
+| hold (soak)                                                                 | պահում (հնեցում ջերմաստիճանում)                                                 | **show English**. No source. Native check.            |
+| schedule (firing schedule, program, preset, segment)                        | թրծման գրաֆիկ (ծրագիր, նախադրված ծրագիր, հատված)                                | No source. Native check.                              |
+| controller                                                                  | կարգավորիչ (կոնտրոլեր)                                                          | No source. Native check.                              |
+| cone offset (offset)                                                        | կոնուսի շեղում (ճշգրտում)                                                       | No source. Native check.                              |
+| kiln sitter (Kiln-Sitter, sitter)                                           | մեխանիկական անջատիչ Kiln-Sitter                                                 | **show English**. No source. Native check.            |
+| sensing rod, claw, weight, trigger plate, cone supports, tube, firing gauge | զգայուն ձող; սեղմիչ; ծանրոց; արձակման թիթեղ; կոնուսի հենարաններ; խողովակ; չափիչ | No source. Native check.                              |
+| limit timer                                                                 | սահմանափակող ժամաչափ                                                            | No source.                                            |
+| infinite switch (Off, Low, Medium, High)                                    | անաստիճան անջատիչ (Off, Low, Medium, High)                                      | No source. Native check.                              |
+| pyrometer, thermocouple                                                     | պիրոմետր; ջերմազույգ                                                            | Standard physics terms.                               |
+| peephole (spy hole)                                                         | դիտանցք                                                                         | No source. Native check.                              |
+| vent, downdraft vent, hood vent                                             | վառարանի օդափոխություն; ստորին արտածծում; վերին արտածծիչ                        | No source. Native check.                              |
+| candling (preheat)                                                          | նախնական չորացում (նախատաքացում)                                                | **show English**. No source. Native check.            |
+| burnout                                                                     | օրգանական նյութերի այրում                                                       | No source. Native check.                              |
+| red heat, dull red                                                          | կարմիր շիկացում; մուգ կարմիր                                                    | No source. Native check.                              |
+| quartz inversion                                                            | քվարցային ինվերսիա                                                              | **show English**. No source. Native check.            |
+| oxidation                                                                   | օքսիդացում (օքսիդացնող միջավայր)                                                | **show English**. Standard chemistry.                 |
+| reduction                                                                   | վերականգնում (վերականգնող միջավայր)                                             | **show English**. Standard chemistry.                 |
+| atmosphere                                                                  | վառարանի մթնոլորտ                                                               | No source. Native check.                              |
+| drop-and-hold                                                               | իջեցում և պահում (drop-and-hold)                                                | **show English**. No source. Native check.            |
+| slow cooling (slow cool)                                                    | դանդաղ սառեցում                                                                 | hy.wikipedia («սառեցման»).                            |
+| underfired, overfired                                                       | թերթրծված; գերթրծված                                                            | No source. Native check.                              |
+| kiln wash                                                                   | դարակների պաշտպանիչ ծածկույթ                                                    | No source. Native check.                              |
+| stilt                                                                       | եռոտանի հենակ                                                                   | No source. Native check.                              |
+| cookie                                                                      | թրծված կավե տակդիր                                                              | No source. Not թխվածքաբլիթ. Native check.             |
+| Seger cones, Staffordshire cones, Bullers rings, Holdcroft bars             | Զեգերի կոնուսներ; Ստաֆորդշիրի կոնուսներ; Բուլերսի օղակներ; Հոլդկրոֆտի ձողեր     | Keep proper names. Native check.                      |
+| Damper, Primary Air, Secondary Air, Burner, Pilots, Blower                  | կափույր; առաջնային օդ; երկրորդային օդ; այրիչ; բոցավառիչներ; օդամղիչ             | Firing-log labels. No source. Native check.           |
+| Ox Probe                                                                    | թթվածնի տվիչ (Ox Probe)                                                         | Firing-log label. No source. Native check.            |
+| Draw Tile                                                                   | հանվող փորձնական սալիկ                                                          | Firing-log label. No source. Native check.            |
+| Delta, Temp Diff, Cones Top, Cones Bottom                                   | դելտա; ջերմաստիճանների տարբերություն; վերին կոնուսներ; ստորին կոնուսներ         | Firing-log labels. No source. Native check.           |
+| Salt, Soda, Sawdust                                                         | աղ; սոդա; թեփ                                                                   | Salt/soda/sawdust labels.                             |
+| Ring {n}                                                                    | Օղակ {n}                                                                        | Pyrometric ring reading, not jewellery ring (մատանի). |
 
 ### 2.5 Defects and glaze fit
 
-| English                     | Armenian                                         | Notes                                      |
-| --------------------------- | ------------------------------------------------ | ------------------------------------------ |
-| glaze fit (fit)             | ջնարակի և կավի համապատասխանություն               | **show English**. No source. Native check. |
-| defect                      | թերություն (արատ)                                | Standard term.                             |
-| crazing (craze)             | մազանոթային ճաքերի ցանց (ցեկ)                    | **show English**. No source. Native check. |
-| crackle                     | կրակլե                                           | Standard decorative term. Native check.    |
-| shivering                   | շերտազատում և ճաքճքում (shivering)               | **show English**. No source. Native check. |
-| crawling (crawl)            | հավաքում և մերկացում (crawling)                  | **show English**. No source. Native check. |
-| pinholing (pinholes)        | մանր ծակոտիներ (ասեղնածակեր)                     | **show English**. No source. Native check. |
-| blistering (blisters)       | փուչիկներ (բշտիկներ)                             | No source. Native check.                   |
-| running (run, runny)        | հոսում                                           | No source. Native check.                   |
-| devitrification             | ապաապակեցում (բյուրեղացում)                      | **show English**. No source. Native check. |
-| dunting                     | ջերմային ճաքում (dunting)                        | **show English**. No source. Native check. |
-| leaching (leach, leachable) | մետաղների լուծազատում (լվացում)                  | **show English**. No source. Native check. |
-| specks                      | մանր բծեր (կետեր)                                | No source.                                 |
-| milky, clouding             | կաթնագույն; պղտորում                             | Standard terms.                            |
-| dry, chalky                 | չոր; կավճանման                                   | Standard terms.                            |
-| breaks (over edges)         | գույնի փոփոխություն եզրերին                      | No source. Native check.                   |
-| flashing (flash)            | գոլորշիներով գունափոխում (flashing)              | No source. Native check.                   |
-| thermal shock               | ջերմային հարված                                  | Standard physics term.                     |
+| English                     | Armenian                            | Notes                                      |
+| --------------------------- | ----------------------------------- | ------------------------------------------ |
+| glaze fit (fit)             | ջնարակի և կավի համապատասխանություն  | **show English**. No source. Native check. |
+| defect                      | թերություն (արատ)                   | Standard term.                             |
+| crazing (craze)             | մազանոթային ճաքերի ցանց (ցեկ)       | **show English**. No source. Native check. |
+| crackle                     | կրակլե                              | Standard decorative term. Native check.    |
+| shivering                   | շերտազատում և ճաքճքում (shivering)  | **show English**. No source. Native check. |
+| crawling (crawl)            | հավաքում և մերկացում (crawling)     | **show English**. No source. Native check. |
+| pinholing (pinholes)        | մանր ծակոտիներ (ասեղնածակեր)        | **show English**. No source. Native check. |
+| blistering (blisters)       | փուչիկներ (բշտիկներ)                | No source. Native check.                   |
+| running (run, runny)        | հոսում                              | No source. Native check.                   |
+| devitrification             | ապաապակեցում (բյուրեղացում)         | **show English**. No source. Native check. |
+| dunting                     | ջերմային ճաքում (dunting)           | **show English**. No source. Native check. |
+| leaching (leach, leachable) | մետաղների լուծազատում (լվացում)     | **show English**. No source. Native check. |
+| specks                      | մանր բծեր (կետեր)                   | No source.                                 |
+| milky, clouding             | կաթնագույն; պղտորում                | Standard terms.                            |
+| dry, chalky                 | չոր; կավճանման                      | Standard terms.                            |
+| breaks (over edges)         | գույնի փոփոխություն եզրերին         | No source. Native check.                   |
+| flashing (flash)            | գոլորշիներով գունափոխում (flashing) | No source. Native check.                   |
+| thermal shock               | ջերմային հարված                     | Standard physics term.                     |
 
 ### 2.6 Making and applying glaze
 
-| English                                | Armenian                                            | Notes                                                  |
-| -------------------------------------- | --------------------------------------------------- | ------------------------------------------------------ |
-| batch                                  | խմբաքանակ (պատրաստվող չափաբաժին)                    | No source. Native check.                               |
-| batch recipe                           | կշռային բաղադրատոմս                                 | No source. Native check.                               |
-| base (base glaze), on top              | հիմնական ջնարակ (հիմք); հիմքի վրայից                | No source. Native check.                               |
-| percent, parts (parts by weight)       | տոկոս; մասեր (ըստ քաշի)                             | Standard terms.                                        |
-| scale (weighing)                       | կշեռք                                               | Not մասշտաբ (rescaling).                               |
-| tare                                   | տարայի զրոյացում                                    | Standard lab term.                                     |
-| slurry                                 | ջրային կախույթ (ջնարակի լուծույթ)                   | **show English**. No source. Native check.             |
-| slake                                  | թրջել (առանց խառնելու թողնել ջրում)                 | No source. Native check.                               |
-| sieve (UK also: lawn)                  | մաղ                                                 | Standard term.                                         |
-| mesh                                   | մեշ (mesh)                                          | Mesh numbers never translated.                         |
-| specific gravity (SG)                  | տեսակարար կշիռ (SG)                                 | **show English**. Dimensionless ratio, never kg/m³.    |
-| pint weight                            | պինտայի քաշ (բրիտանական պինտա)                      | Historical UK unit; 568 ml.                            |
-| degrees Baumé (°Bé), hydrometer        | Բոմեի աստիճաններ (°Bé); արեոմետր                    | Standard physics terms.                                |
-| density (glaze density)                | ջնարակի խտություն                                   | Standard term.                                         |
-| thixotropy (thixotropic, gelled)       | թիքսոտրոպիա (թիքսոտրոպ, դոնդողանման)                | **show English**. Standard rheology. Native check.     |
-| flocculant (flocculate)                | ֆլոկուլյանտ (մակարդիչ)                              | **show English**. Standard chemistry. Native check.    |
-| deflocculant                           | դեֆլոկուլյանտ (հեղուկացնող հավելանյութ)             | **show English**. Standard chemistry. Native check.    |
-| Epsom salts                            | մագնեզիումի սուլֆատ (անգլիական աղ)                  | Standard chemical name.                                |
-| CMC gum (gum, binder, brushing medium) | ԿՄՑ սոսինձ (CMC, կապակցող նյութ)                    | Keep CMC. Native check.                                |
-| suspension, settle, hard-panning       | կախույթ; նստվածք; հատակում կարծր նստել              | No source. Native check.                               |
-| dipping, pouring, brushing, spraying   | ընկղմում; լցնում; վրձնով քսում; փոշեցրում           | No source. Native check.                               |
-| coat (coating)                         | շերտ (ծածկույթ)                                     | hy.wikipedia («շերտ»).                                 |
-| wax resist                             | մոմային պաշտպանիչ շերտ (մոմապատում)                 | **show English**. No source. Native check.             |
-| test tile                              | փորձնական սալիկ                                     | **show English**. No source. Native check.             |
-| line blend                             | գծային փորձաշար                                     | **show English**. No source. Native check.             |
-| triaxial blend                         | եռակողմ փորձաշար                                    | No source. Native check.                               |
-| lot number                             | խմբաքանակի համար                                    | Standard term.                                         |
-| technical data sheet (TDS)             | տեխնիկական տվյալների թերթիկ (TDS)                   | Distinct from անվտանգության անձնագիր (SDS).            |
+| English                                | Armenian                                  | Notes                                               |
+| -------------------------------------- | ----------------------------------------- | --------------------------------------------------- |
+| batch                                  | խմբաքանակ (պատրաստվող չափաբաժին)          | No source. Native check.                            |
+| batch recipe                           | կշռային բաղադրատոմս                       | No source. Native check.                            |
+| base (base glaze), on top              | հիմնական ջնարակ (հիմք); հիմքի վրայից      | No source. Native check.                            |
+| percent, parts (parts by weight)       | տոկոս; մասեր (ըստ քաշի)                   | Standard terms.                                     |
+| scale (weighing)                       | կշեռք                                     | Not մասշտաբ (rescaling).                            |
+| tare                                   | տարայի զրոյացում                          | Standard lab term.                                  |
+| slurry                                 | ջրային կախույթ (ջնարակի լուծույթ)         | **show English**. No source. Native check.          |
+| slake                                  | թրջել (առանց խառնելու թողնել ջրում)       | No source. Native check.                            |
+| sieve (UK also: lawn)                  | մաղ                                       | Standard term.                                      |
+| mesh                                   | մեշ (mesh)                                | Mesh numbers never translated.                      |
+| specific gravity (SG)                  | տեսակարար կշիռ (SG)                       | **show English**. Dimensionless ratio, never kg/m³. |
+| pint weight                            | պինտայի քաշ (բրիտանական պինտա)            | Historical UK unit; 568 ml.                         |
+| degrees Baumé (°Bé), hydrometer        | Բոմեի աստիճաններ (°Bé); արեոմետր          | Standard physics terms.                             |
+| density (glaze density)                | ջնարակի խտություն                         | Standard term.                                      |
+| thixotropy (thixotropic, gelled)       | թիքսոտրոպիա (թիքսոտրոպ, դոնդողանման)      | **show English**. Standard rheology. Native check.  |
+| flocculant (flocculate)                | ֆլոկուլյանտ (մակարդիչ)                    | **show English**. Standard chemistry. Native check. |
+| deflocculant                           | դեֆլոկուլյանտ (հեղուկացնող հավելանյութ)   | **show English**. Standard chemistry. Native check. |
+| Epsom salts                            | մագնեզիումի սուլֆատ (անգլիական աղ)        | Standard chemical name.                             |
+| CMC gum (gum, binder, brushing medium) | ԿՄՑ սոսինձ (CMC, կապակցող նյութ)          | Keep CMC. Native check.                             |
+| suspension, settle, hard-panning       | կախույթ; նստվածք; հատակում կարծր նստել    | No source. Native check.                            |
+| dipping, pouring, brushing, spraying   | ընկղմում; լցնում; վրձնով քսում; փոշեցրում | No source. Native check.                            |
+| coat (coating)                         | շերտ (ծածկույթ)                           | hy.wikipedia («շերտ»).                              |
+| wax resist                             | մոմային պաշտպանիչ շերտ (մոմապատում)       | **show English**. No source. Native check.          |
+| test tile                              | փորձնական սալիկ                           | **show English**. No source. Native check.          |
+| line blend                             | գծային փորձաշար                           | **show English**. No source. Native check.          |
+| triaxial blend                         | եռակողմ փորձաշար                          | No source. Native check.                            |
+| lot number                             | խմբաքանակի համար                          | Standard term.                                      |
+| technical data sheet (TDS)             | տեխնիկական տվյալների թերթիկ (TDS)         | Distinct from անվտանգության անձնագիր (SDS).         |
 
 ### 2.7 Health and safety
 
-| English                                                | Armenian                                                                  | Notes                                                          |
-| ------------------------------------------------------ | ------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| dust                                                   | փոշի                                                                      | Armenian pottery summary («փոշին»).                            |
-| respirable crystalline silica (RCS)                    | ներշնչվող բյուրեղային սիլիցիումի երկօքսիդ (RCS)                          | **show English**. Summary («բյուրեղային սիլիցիումի փոշի»).     |
-| crystalline silica, amorphous silica, cristobalite     | բյուրեղային սիլիկահող; ամորֆ սիլիկահող; կրիստոբալիտ                       | Standard mineralogy. Native check.                             |
-| silicosis, COPD                                        | սիլիկոզ; թոքերի քրոնիկ օբստրուկտիվ հիվանդություն (ԹՔՕՀ / COPD)            | Armenian pottery summary («Սիլիկոզ»).                          |
-| exposure limit, action level                           | սահմանային թույլատրելի կոնցենտրացիա (ՍԹԿ); գործողության շեմ               | Standard occupational health. Native check.                    |
-| respirator                                             | շնչառական դիմակ (ռեսպիրատոր)                                              | Armenian pottery summary («շնչառական դիմակներ»).               |
-| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                                             | Never translated.                                              |
-| half mask, powered respirator (PAPR)                   | կիսադիմակ; օդամղիչով շնչառական դիմակ (PAPR)                               | No source. Native check.                                       |
-| fit test                                               | դիմակի հարմարեցման (հերմետիկության) ստուգում                              | No source. Native check.                                       |
-| HEPA vacuum (dust Class M)                             | HEPA զտիչով փոշեկուլ (փոշու դաս Class M)                                  | Keep HEPA and Class M.                                         |
-| wet cleaning (wet mop, wet-wipe), dry sweeping         | խոնավ մաքրում; չոր ավլում                                                 | Armenian pottery summary («խոնավ եղանակով մաքրել»).            |
-| local exhaust ventilation (LEV)                        | տեղային արտածծող օդափոխություն                                            | **show English**. No source. Native check.                     |
-| make-up air                                            | ներհոսող թարմ օդ                                                          | Standard HVAC term.                                            |
-| spray booth (water-backed booth), overspray            | փոշեցրման խցիկ (ջրային վարագույրով); ավելորդ փոշեցրում                    | No source. Native check.                                       |
-| fumes (kiln fumes)                                     | գոլորշիներ և գազեր (վառարանի գազեր)                                       | Armenian pottery summary («գոլորշիներից»).                     |
-| carbon monoxide (CO), CO alarm                         | շմոլ գազ (CO); շմոլ գազի տվիչ                                             | Standard Armenian term.                                        |
-| metal fume fever, manganism                            | մետաղական գոլորշիների տենդ; մանգանիզմ                                     | Standard medical terms. Native check.                          |
-| safety data sheet (SDS; older: MSDS)                   | անվտանգության տվյալների թերթիկ (անվտանգության անձնագիր, SDS)              | Standard term. Native check.                                   |
-| GHS, pictogram, signal word, hazard statement          | GHS; վտանգի նշան; ազդանշանային բառ; վտանգի հայտարարություն                | No source. Native check.                                       |
-| Not classified                                         | Չի դասակարգվում                                                           | Standard GHS wording.                                          |
-| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC խումբ 1, 2A, 2B, 3 (քաղցկեղածին)                                     | Keep IARC and group numbers.                                   |
-| toxic, harmful                                         | թունավոր; վնասակար                                                        | Keep hazard levels distinct.                                   |
-| soluble, insoluble, slightly soluble                   | լուծելի; անլուծելի; թույլ լուծելի                                         | Standard chemistry.                                            |
-| swallow (ingestion), breathe in (inhalation)           | կուլ տալ; ներշնչել                                                        | Armenian pottery summary («շնչելիս»).                          |
-| acute, chronic                                         | սուր; քրոնիկ                                                             | Armenian pottery summary («քրոնիկական»).                       |
-| poison centre (poison line, poison control)            | թունավորումների կենտրոն (թունավորումների օգնության գիծ)                  | No AM poison centre verified yet; keep generic wording.        |
-| blood lead test, blood lead reference value            | արյան մեջ կապարի ստուգում; արյան մեջ կապարի հղումային արժեք              | No source. Native check.                                       |
-| lead-free (leadless)                                   | առանց կապարի (անկապար)                                                    | Standard term.                                                 |
-| food safe (food-safe)                                  | անվտանգ սննդի հետ շփման համար                                             | **show English**. Armenian pottery summary («սննդի հետ շփվելիս»).|
-| leach test (laboratory leach test, metal release test) | մետաղների լուծազատման լաբորատոր փորձարկում                                | Covers all metals released, not only Pb/Cd.                    |
-| liner glaze                                            | ներքին պաշտպանիչ ջնարակ                                                   | **show English**. No source. Native check.                     |
-| contact dermatitis, barrier cream                      | կոնտակտային դերմատիտ; պաշտպանիչ քսուք                                     | Standard medical terms.                                        |
-| infrared (IR), IR-rated welding glasses, shade 3       | ինֆրակարմիր ճառագայթում (IR); IR զտիչով եռակցման ակնոց, աստիճան 3          | Standard safety terms. Native check.                           |
-| combustible, clearance, dedicated circuit              | դյուրավառ (այրվող); անվտանգ հեռավորություն; առանձին էլեկտրական գիծ       | Standard safety terms.                                         |
+| English                                                | Armenian                                                           | Notes                                                             |
+| ------------------------------------------------------ | ------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| dust                                                   | փոշի                                                               | Armenian pottery summary («փոշին»).                               |
+| respirable crystalline silica (RCS)                    | ներշնչվող բյուրեղային սիլիցիումի երկօքսիդ (RCS)                    | **show English**. Summary («բյուրեղային սիլիցիումի փոշի»).        |
+| crystalline silica, amorphous silica, cristobalite     | բյուրեղային սիլիկահող; ամորֆ սիլիկահող; կրիստոբալիտ                | Standard mineralogy. Native check.                                |
+| silicosis, COPD                                        | սիլիկոզ; թոքերի քրոնիկ օբստրուկտիվ հիվանդություն (ԹՔՕՀ / COPD)     | Armenian pottery summary («Սիլիկոզ»).                             |
+| exposure limit, action level                           | սահմանային թույլատրելի կոնցենտրացիա (ՍԹԿ); գործողության շեմ        | Standard occupational health. Native check.                       |
+| respirator                                             | շնչառական դիմակ (ռեսպիրատոր)                                       | Armenian pottery summary («շնչառական դիմակներ»).                  |
+| N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                                      | Never translated.                                                 |
+| half mask, powered respirator (PAPR)                   | կիսադիմակ; օդամղիչով շնչառական դիմակ (PAPR)                        | No source. Native check.                                          |
+| fit test                                               | դիմակի հարմարեցման (հերմետիկության) ստուգում                       | No source. Native check.                                          |
+| HEPA vacuum (dust Class M)                             | HEPA զտիչով փոշեկուլ (փոշու դաս Class M)                           | Keep HEPA and Class M.                                            |
+| wet cleaning (wet mop, wet-wipe), dry sweeping         | խոնավ մաքրում; չոր ավլում                                          | Armenian pottery summary («խոնավ եղանակով մաքրել»).               |
+| local exhaust ventilation (LEV)                        | տեղային արտածծող օդափոխություն                                     | **show English**. No source. Native check.                        |
+| make-up air                                            | ներհոսող թարմ օդ                                                   | Standard HVAC term.                                               |
+| spray booth (water-backed booth), overspray            | փոշեցրման խցիկ (ջրային վարագույրով); ավելորդ փոշեցրում             | No source. Native check.                                          |
+| fumes (kiln fumes)                                     | գոլորշիներ և գազեր (վառարանի գազեր)                                | Armenian pottery summary («գոլորշիներից»).                        |
+| carbon monoxide (CO), CO alarm                         | շմոլ գազ (CO); շմոլ գազի տվիչ                                      | Standard Armenian term.                                           |
+| metal fume fever, manganism                            | մետաղական գոլորշիների տենդ; մանգանիզմ                              | Standard medical terms. Native check.                             |
+| safety data sheet (SDS; older: MSDS)                   | անվտանգության տվյալների թերթիկ (անվտանգության անձնագիր, SDS)       | Standard term. Native check.                                      |
+| GHS, pictogram, signal word, hazard statement          | GHS; վտանգի նշան; ազդանշանային բառ; վտանգի հայտարարություն         | No source. Native check.                                          |
+| Not classified                                         | Չի դասակարգվում                                                    | Standard GHS wording.                                             |
+| IARC Group 1, 2A, 2B, 3 (carcinogenic)                 | IARC խումբ 1, 2A, 2B, 3 (քաղցկեղածին)                              | Keep IARC and group numbers.                                      |
+| toxic, harmful                                         | թունավոր; վնասակար                                                 | Keep hazard levels distinct.                                      |
+| soluble, insoluble, slightly soluble                   | լուծելի; անլուծելի; թույլ լուծելի                                  | Standard chemistry.                                               |
+| swallow (ingestion), breathe in (inhalation)           | կուլ տալ; ներշնչել                                                 | Armenian pottery summary («շնչելիս»).                             |
+| acute, chronic                                         | սուր; քրոնիկ                                                       | Armenian pottery summary («քրոնիկական»).                          |
+| poison centre (poison line, poison control)            | թունավորումների կենտրոն (թունավորումների օգնության գիծ)            | No AM poison centre verified yet; keep generic wording.           |
+| blood lead test, blood lead reference value            | արյան մեջ կապարի ստուգում; արյան մեջ կապարի հղումային արժեք        | No source. Native check.                                          |
+| lead-free (leadless)                                   | առանց կապարի (անկապար)                                             | Standard term.                                                    |
+| food safe (food-safe)                                  | անվտանգ սննդի հետ շփման համար                                      | **show English**. Armenian pottery summary («սննդի հետ շփվելիս»). |
+| leach test (laboratory leach test, metal release test) | մետաղների լուծազատման լաբորատոր փորձարկում                         | Covers all metals released, not only Pb/Cd.                       |
+| liner glaze                                            | ներքին պաշտպանիչ ջնարակ                                            | **show English**. No source. Native check.                        |
+| contact dermatitis, barrier cream                      | կոնտակտային դերմատիտ; պաշտպանիչ քսուք                              | Standard medical terms.                                           |
+| infrared (IR), IR-rated welding glasses, shade 3       | ինֆրակարմիր ճառագայթում (IR); IR զտիչով եռակցման ակնոց, աստիճան 3  | Standard safety terms. Native check.                              |
+| combustible, clearance, dedicated circuit              | դյուրավառ (այրվող); անվտանգ հեռավորություն; առանձին էլեկտրական գիծ | Standard safety terms.                                            |
 
 ### 2.8 The app's own words
 
-| English                                                                                | Armenian                                                                                            | Notes                                      |
-| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| recipe (Recipes)                                                                       | բաղադրատոմս (Բաղադրատոմսեր)                                                                         | Standard term.                             |
-| studio notebook (notebook)                                                             | արհեստանոցի տետր (տետր)                                                                             | No source. Native check.                   |
-| material (Materials)                                                                   | նյութ (Նյութեր)                                                                                     |                                            |
-| My materials                                                                           | Իմ նյութերը                                                                                         |                                            |
-| Standard (standard materials)                                                          | Ստանդարտ (ստանդարտ նյութեր)                                                                         |                                            |
-| library                                                                                | նյութերի շտեմարան                                                                                   | Built-in list, not գրադարան (book library).|
-| additive (Additives)                                                                   | հավելանյութ (Հավելանյութեր)                                                                         |                                            |
-| amount (Amount)                                                                        | քանակ (Քանակ)                                                                                       |                                            |
-| Share                                                                                  | Բաժին                                                                                               | % of batch, not sharing with others.       |
-| To percent, To parts, Scale to a batch, Scale                                          | Տոկոսների վերածել; Մասերի վերածել; Հաշվել ըստ խմբաքանակի; Մասշտաբավորել                             |                                            |
-| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | Խմբաքանակի չափ; կշռման ցանկ; Կշռել՝; Կշռել; Կշռված; Աճող հանրագումար; Ընդամենը                      | Native check.                              |
-| Unity formula (Unity)                                                                  | Զեգերի բանաձև (Միավոր)                                                                              |                                            |
-| Wildcards                                                                              | Այլ օքսիդներ                                                                                        | Colorants/opacifiers column.               |
-| Compare                                                                                | Համեմատել                                                                                           |                                            |
-| Save, Save and add next recipe, Save as a copy, Print                                  | Պահպանել; Պահպանել և ավելացնել հաջորդը; Պահպանել որպես պատճեն; Տպել                                 |                                            |
-| swap (Try modern materials and compare, Undo the swap)                                 | փոխարինում (Փորձել ժամանակակից նյութեր և համեմատել; Հետարկել փոխարինումը)                           |                                            |
-| like for like, gram for gram, one for one, pound for pound                             | մեկը մեկի դիմաց; գրամ առ գրամ; ֆունտ առ ֆունտ                                                       |                                            |
-| Suggest amounts and compare                                                            | Առաջարկել քանակներ և համեմատել                                                                      |                                            |
-| Replace lead (Replace lead and compare)                                                | Փոխարինել կապարը (Փոխարինել կապարը և համեմատել)                                                     |                                            |
-| Match with what I have (Match and compare)                                             | Հարմարեցնել եղածին (Համապատասխանեցնել և համեմատել)                                                  |                                            |
-| materials on hand (the shelf)                                                          | առկա նյութեր (դարակ)                                                                                | Figurative shelf, not kiln shelf.          |
-| Materials to try, Must use                                                             | Նյութեր՝ փորձարկման համար; Պարտադիր օգտագործել                                                      |                                            |
-| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | Հանել; Թույլատրել ավելի; Ավելացնել; Օգտագործել փոխարենը; Վերահաշվարկել; Ինչին ուշադրություն դարձնել |                                            |
-| Discontinued, Hard to get, Historical                                                  | Արտադրությունից հանված; Դժվար գտնելի; Պատմական                                                     |                                            |
-| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | Օգտագործել փոխարենը; Նման; Փոխարինում է; Նաև կոչվում է; Արտադրող; Վտանգներ                          |                                            |
-| Kind (All kinds)                                                                       | Տեսակ (Բոլոր տեսակները)                                                                             |                                            |
-| Sold in, Where you work                                                                | Վաճառվում է; Որտեղ եք աշխատում                                                                     |                                            |
-| Firing logs (firing record)                                                            | Թրծման մատյաններ (թրծման գրանցում)                                                                  |                                            |
-| field, row                                                                             | դաշտ; տող                                                                                           |                                            |
-| trial (Your trial, Try it now, Discard trial)                                          | փորձնական օգտագործում (Ձեր փորձնական շրջանը; Փորձել հիմա; Հեռացնել փորձնական տվյալները)            |                                            |
-| Typing amounts                                                                         | Թվերի մուտքագրում                                                                                   |                                            |
-| Firing (To Orton cones, By temperature, as a kiln controller's program)                | Թրծում (Orton կոնուսներով; Ըստ ջերմաստիճանի՝ որպես կարգավորիչի ծրագիր)                              |                                            |
-| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | Ջնարակի խտություն (Տեսակարար կշիռ; Բոմեի աստիճաններ; Պինտայի քաշ)                                   |                                            |
-| Light or dark, Colors                                                                  | Լուսավոր կամ մուգ; Գույներ                                                                          |                                            |
-| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | Խմբաքանակի կշռի միավորներ (Գրամներ; Ֆունտ և ունցիա); Գրամներ տպվող ցանկում                          |                                            |
-| Lead (Off, On, Turn lead on, Keep it off)                                              | Կապար (Անջատված; Միացված; Միացնել կապարը; Պահել անջատված)                                           |                                            |
-| English terms (Show the English after key terms)                                       | Անգլերեն եզրույթներ (Ցույց տալ անգլերենը հիմնական եզրույթներից հետո)                                |                                            |
-| Translation notice (About this translation, Suggest a correction, Read the English)    | Թարգմանության ծանուցում (Այս թարգմանության մասին; Առաջարկել ուղղում; Կարդալ անգլերեն)               |                                            |
-| Trash                                                                                  | Աղբաման                                                                                             |                                            |
-| Remove (Yes, remove), Delete my account                                                | Հեռացնել (Այո, հեռացնել); Ջնջել իմ հաշիվը                                                           |                                            |
+| English                                                                                | Armenian                                                                                            | Notes                                       |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| recipe (Recipes)                                                                       | բաղադրատոմս (Բաղադրատոմսեր)                                                                         | Standard term.                              |
+| studio notebook (notebook)                                                             | արհեստանոցի տետր (տետր)                                                                             | No source. Native check.                    |
+| material (Materials)                                                                   | նյութ (Նյութեր)                                                                                     |                                             |
+| My materials                                                                           | Իմ նյութերը                                                                                         |                                             |
+| Standard (standard materials)                                                          | Ստանդարտ (ստանդարտ նյութեր)                                                                         |                                             |
+| library                                                                                | նյութերի շտեմարան                                                                                   | Built-in list, not գրադարան (book library). |
+| additive (Additives)                                                                   | հավելանյութ (Հավելանյութեր)                                                                         |                                             |
+| amount (Amount)                                                                        | քանակ (Քանակ)                                                                                       |                                             |
+| Share                                                                                  | Բաժին                                                                                               | % of batch, not sharing with others.        |
+| To percent, To parts, Scale to a batch, Scale                                          | Տոկոսների վերածել; Մասերի վերածել; Հաշվել ըստ խմբաքանակի; Մասշտաբավորել                             |                                             |
+| Batch size, batch list, Weigh in, Weigh, Weighed, Running total, All together          | Խմբաքանակի չափ; կշռման ցանկ; Կշռել՝; Կշռել; Կշռված; Աճող հանրագումար; Ընդամենը                      | Native check.                               |
+| Unity formula (Unity)                                                                  | Զեգերի բանաձև (Միավոր)                                                                              |                                             |
+| Wildcards                                                                              | Այլ օքսիդներ                                                                                        | Colorants/opacifiers column.                |
+| Compare                                                                                | Համեմատել                                                                                           |                                             |
+| Save, Save and add next recipe, Save as a copy, Print                                  | Պահպանել; Պահպանել և ավելացնել հաջորդը; Պահպանել որպես պատճեն; Տպել                                 |                                             |
+| swap (Try modern materials and compare, Undo the swap)                                 | փոխարինում (Փորձել ժամանակակից նյութեր և համեմատել; Հետարկել փոխարինումը)                           |                                             |
+| like for like, gram for gram, one for one, pound for pound                             | մեկը մեկի դիմաց; գրամ առ գրամ; ֆունտ առ ֆունտ                                                       |                                             |
+| Suggest amounts and compare                                                            | Առաջարկել քանակներ և համեմատել                                                                      |                                             |
+| Replace lead (Replace lead and compare)                                                | Փոխարինել կապարը (Փոխարինել կապարը և համեմատել)                                                     |                                             |
+| Match with what I have (Match and compare)                                             | Հարմարեցնել եղածին (Համապատասխանեցնել և համեմատել)                                                  |                                             |
+| materials on hand (the shelf)                                                          | առկա նյութեր (դարակ)                                                                                | Figurative shelf, not kiln shelf.           |
+| Materials to try, Must use                                                             | Նյութեր՝ փորձարկման համար; Պարտադիր օգտագործել                                                      |                                             |
+| Leave it out, Allow more, Add it, Use it instead, Work it out again, What to watch for | Հանել; Թույլատրել ավելի; Ավելացնել; Օգտագործել փոխարենը; Վերահաշվարկել; Ինչին ուշադրություն դարձնել |                                             |
+| Discontinued, Hard to get, Historical                                                  | Արտադրությունից հանված; Դժվար գտնելի; Պատմական                                                      |                                             |
+| Use instead, Similar, Replaces, Also called, Made by, Hazards                          | Օգտագործել փոխարենը; Նման; Փոխարինում է; Նաև կոչվում է; Արտադրող; Վտանգներ                          |                                             |
+| Kind (All kinds)                                                                       | Տեսակ (Բոլոր տեսակները)                                                                             |                                             |
+| Sold in, Where you work                                                                | Վաճառվում է; Որտեղ եք աշխատում                                                                      |                                             |
+| Firing logs (firing record)                                                            | Թրծման մատյաններ (թրծման գրանցում)                                                                  |                                             |
+| field, row                                                                             | դաշտ; տող                                                                                           |                                             |
+| trial (Your trial, Try it now, Discard trial)                                          | փորձնական օգտագործում (Ձեր փորձնական շրջանը; Փորձել հիմա; Հեռացնել փորձնական տվյալները)             |                                             |
+| Typing amounts                                                                         | Թվերի մուտքագրում                                                                                   |                                             |
+| Firing (To Orton cones, By temperature, as a kiln controller's program)                | Թրծում (Orton կոնուսներով; Ըստ ջերմաստիճանի՝ որպես կարգավորիչի ծրագիր)                              |                                             |
+| Glaze density (Specific gravity, Degrees Baumé, Pint weight)                           | Ջնարակի խտություն (Տեսակարար կշիռ; Բոմեի աստիճաններ; Պինտայի քաշ)                                   |                                             |
+| Light or dark, Colors                                                                  | Լուսավոր կամ մուգ; Գույներ                                                                          |                                             |
+| Batch weights (Grams, Pounds and ounces), Grams on printed batches                     | Խմբաքանակի կշռի միավորներ (Գրամներ; Ֆունտ և ունցիա); Գրամներ տպվող ցանկում                          |                                             |
+| Lead (Off, On, Turn lead on, Keep it off)                                              | Կապար (Անջատված; Միացված; Միացնել կապարը; Պահել անջատված)                                           |                                             |
+| English terms (Show the English after key terms)                                       | Անգլերեն եզրույթներ (Ցույց տալ անգլերենը հիմնական եզրույթներից հետո)                                |                                             |
+| Translation notice (About this translation, Suggest a correction, Read the English)    | Թարգմանության ծանուցում (Այս թարգմանության մասին; Առաջարկել ուղղում; Կարդալ անգլերեն)               |                                             |
+| Trash                                                                                  | Աղբաման                                                                                             |                                             |
+| Remove (Yes, remove), Delete my account                                                | Հեռացնել (Այո, հեռացնել); Ջնջել իմ հաշիվը                                                           |                                             |
 
 ### 2.9 Signing in
 
-| English          | Armenian                       | Notes                                   |
-| ---------------- | ------------------------------ | --------------------------------------- |
-| two-step sign-in | երկփուլային նույնականացում     | Microsoft («Երկփուլային նույնականացում»).|
-| authenticator app| նույնականացման հավելված        | Standard Armenian UI. Native check.     |
-| setup key        | կարգավորման բանալի             | No source. Native check.                |
-| QR code          | QR կոդ                         | Standard UI.                            |
-| passkey          | մուտքի բանալի (passkey)        | No source. Native check.                |
-| recovery code    | վերականգնման կոդ               | Standard UI.                            |
-| security key     | անվտանգության բանալի           | Standard UI.                            |
-| sign in          | մուտք գործել                   | Standard Armenian UI.                   |
-| sign out         | դուրս գալ                      | Standard Armenian UI.                   |
-| account          | հաշիվ                          | Standard Armenian UI.                   |
-| password         | գաղտնաբառ                      | Standard Armenian UI.                   |
-| trusted device   | վստահելի սարք                  | Standard Armenian UI.                   |
+| English           | Armenian                   | Notes                                     |
+| ----------------- | -------------------------- | ----------------------------------------- |
+| two-step sign-in  | երկփուլային նույնականացում | Microsoft («Երկփուլային նույնականացում»). |
+| authenticator app | նույնականացման հավելված    | Standard Armenian UI. Native check.       |
+| setup key         | կարգավորման բանալի         | No source. Native check.                  |
+| QR code           | QR կոդ                     | Standard UI.                              |
+| passkey           | մուտքի բանալի (passkey)    | No source. Native check.                  |
+| recovery code     | վերականգնման կոդ           | Standard UI.                              |
+| security key      | անվտանգության բանալի       | Standard UI.                              |
+| sign in           | մուտք գործել               | Standard Armenian UI.                     |
+| sign out          | դուրս գալ                  | Standard Armenian UI.                     |
+| account           | հաշիվ                      | Standard Armenian UI.                     |
+| password          | գաղտնաբառ                  | Standard Armenian UI.                     |
+| trusted device    | վստահելի սարք              | Standard Armenian UI.                     |
 
 ## 3. Never translated
 
