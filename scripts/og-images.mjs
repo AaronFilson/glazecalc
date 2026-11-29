@@ -37,10 +37,13 @@ const MAX_BYTES = 150 * 1024;
  * sets its headings ($gc-tall-scripts; Nastaliq, Thai and Arabic); 1.25 for the rest.
  */
 const LINE_HEIGHTS = {
-  ...Object.fromEntries(['hi', 'bn', 'mr', 'ne', 'pa', 'gu'].map((code) => [code, 1.45])),
+  ...Object.fromEntries(['hi', 'bn', 'as', 'mr', 'ne', 'pa', 'gu'].map((code) => [code, 1.45])),
   ...Object.fromEntries(['ta', 'ml', 'te', 'kn', 'or', 'si'].map((code) => [code, 1.5])),
   am: 1.4,
   ar: 1.4,
+  ckb: 1.4,
+  'pa-Arab': 1.8,
+  sd: 1.4,
   th: 1.4,
   ur: 1.8
 };
