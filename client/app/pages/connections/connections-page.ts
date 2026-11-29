@@ -118,8 +118,7 @@ interface Detail {
                 <div class="connection-head">
                   <div class="connection-name">
                     <h3 class="h5 connection-title">
-                      <bdi>{{ row.name }}</bdi
-                      >&ngsp;
+                      <bdi>{{ row.name }}</bdi>&ngsp;
                       @if (row.selfDescribed) {
                         <span class="badge-self">{{ t('account.apps.selfDescribed') }}</span>
                       }

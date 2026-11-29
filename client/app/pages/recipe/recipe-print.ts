@@ -393,8 +393,7 @@ const UNITS: ReadonlyArray<{ value: WeightUnit; label: string }> = [
               @for (line of printed.materials; track $index) {
                 <tr>
                   <th scope="row">
-                    <bdi>{{ line.name }}</bdi
-                    >&ngsp;
+                    <bdi>{{ line.name }}</bdi>&ngsp;
                     @if (line.formula) {
                       <span class="print-formula" translate="no">{{ line.formula }}</span>
                     }

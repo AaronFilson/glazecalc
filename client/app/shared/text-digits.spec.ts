@@ -31,9 +31,7 @@ describe("a Bengali page's figures", () => {
     const beng = (text: string) => withTextDigits(text, 'beng');
     expect(beng('1222 °C তাপমাত্রায় 3টি টাইল, 10–60%।')).toBe('১২২২ °C তাপমাত্রায় ৩টি টাইল, ১০–৬০%।');
     expect(beng('জরুরি নম্বর 999, সময় 20:00, 14 অক্টোবর 2026।')).toBe('জরুরি নম্বর ৯৯৯, সময় ২০:০০, ১৪ অক্টোবর ২০২৬।');
-    expect(beng('Orton শঙ্কু 06, আপেক্ষিক গুরুত্ব 1.45 (1,234.5)')).toBe(
-      'Orton শঙ্কু ০৬, আপেক্ষিক গুরুত্ব ১.৪৫ (১,২৩৪.৫)'
-    );
+    expect(beng('Orton শঙ্কু 06, আপেক্ষিক গুরুত্ব 1.45 (1,234.5)')).toBe('Orton শঙ্কু ০৬, আপেক্ষিক গুরুত্ব ১.৪৫ (১,২৩৪.৫)');
     // Formulas and codes touching a Latin letter, and a name's or a standard's number after its Latin word.
     expect(beng('Al2O3, K2O ও 6SiO2; H361fd, FFP2, N95; SK 6a; 84/500/EEC।')).toBe(
       'Al2O3, K2O ও 6SiO2; H361fd, FFP2, N95; SK 6a; 84/500/EEC।'

@@ -98,8 +98,7 @@ const FIRST_SHOWN = 25;
           @for (record of listed(); track record._id ?? record.name) {
             <tr [class.not-current]="record.status && record.status !== 'current'">
               <td class="standard-name">
-                <bdi>{{ record.name }}</bdi
-                >&ngsp;
+                <bdi>{{ record.name }}</bdi>&ngsp;
                 @if (statusText(record); as status) {
                   <span class="status-badge">{{ status }}</span>
                 }

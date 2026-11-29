@@ -391,8 +391,7 @@ interface Result {
           <ul class="solve-uses">
             @for (help of r.solved.report.couldHelp; track help.name) {
               <li>
-                <bdi>{{ help.name }}</bdi
-                >&ngsp;
+                <bdi>{{ help.name }}</bdi>&ngsp;
                 <button type="button" class="btn btn-link btn-sm" (click)="mustUse(help.name)">
                   {{ t('recipe.swapReport.add') }}
                 </button>

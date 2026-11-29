@@ -182,8 +182,7 @@ import { SecondStep } from './second-step';
             </p>
           } @else {
             <p class="auth-links">
-              <a routerLink="/forgot">{{ t('account.auth.forgot') }}</a
-              ><br />
+              <a routerLink="/forgot">{{ t('account.auth.forgot') }}</a><br />
               <gc-rich [text]="t('account.auth.newHere')" [links]="{ signup: otherPage('/signup') }" />
             </p>
           }

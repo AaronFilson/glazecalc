@@ -166,8 +166,7 @@ type View = 'recipe' | 'worked';
                 @for (line of printed.materials; track $index) {
                   <tr>
                     <th scope="row">
-                      <bdi>{{ line.name }}</bdi
-                      >&ngsp;
+                      <bdi>{{ line.name }}</bdi>&ngsp;
                       @if (line.formula) {
                         <span class="shared-formula" translate="no">{{ line.formula }}</span>
                       }

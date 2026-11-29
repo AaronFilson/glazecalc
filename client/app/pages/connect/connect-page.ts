@@ -89,8 +89,7 @@ export const ALLOW_AFTER_MS = new InjectionToken<number>('ALLOW_AFTER_MS', {
         <p class="small muted">{{ t('account.connect.asking') }}</p>
         <h2 id="connect-app" class="app-name">
           @if (r.client.name) {
-            <bdi>{{ r.client.name }}</bdi
-            >&ngsp;
+            <bdi>{{ r.client.name }}</bdi>&ngsp;
           } @else {
             {{ t('account.connect.noName') }}
           }
