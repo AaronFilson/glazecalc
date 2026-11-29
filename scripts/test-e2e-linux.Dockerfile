@@ -23,8 +23,9 @@ RUN ln -sf ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
 # ja-XC show their letters and not empty boxes. The image has only a Japanese
 # sans (IPAGothic) and a Thai sans (Loma). Likewise Noto Naskh Arabic, Noto Sans
 # Arabic, and Noto Sans for each of India's scripts and Sinhala (Devanagari, Bengali,
-# Tamil, Kannada, Telugu, Gujarati, Malayalam, Gurmukhi, Oriya, Sinhala), for the
-# pseudo-locales ar-XD, hi-XE, ta-XF, kn-XG and ml-XH and the languages to come: only
+# Tamil, Kannada, Telugu, Gujarati, Malayalam, Gurmukhi, Oriya, Sinhala), and Noto
+# Serif and Sans for Hebrew and Armenian, for the pseudo-locales ar-XD, hi-XE,
+# ta-XF, kn-XG and ml-XH and the languages to come: only
 # those of fonts-noto-core's hundreds of fonts are kept, since with all of them
 # Chromium looks through every one for each sign Lora lacks, and the accessibility
 # checks ran out of time. A new script's font is one more name in the list below, as
@@ -32,6 +33,6 @@ RUN ln -sf ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
 RUN apt-get update \
   && apt-get install -y --no-install-recommends fonts-noto-cjk fonts-tlwg-laksaman-otf fonts-noto-core \
   && dpkg -L fonts-noto-core | grep -E '\.(ttf|otf)$' \
-    | grep -vE '/Noto(NaskhArabic|SansArabic|SansDevanagari|SansBengali|SansTamil|SansKannada|SansTelugu|SansGujarati|SansMalayalam|SansGurmukhi|SansOriya|SansSinhala)[-[]' | xargs rm -f \
+    | grep -vE '/Noto(NaskhArabic|SansArabic|SansDevanagari|SansBengali|SansTamil|SansKannada|SansTelugu|SansGujarati|SansMalayalam|SansGurmukhi|SansOriya|SansSinhala|SerifHebrew|SansHebrew|SerifArmenian|SansArmenian)[-[]' | xargs rm -f \
   && fc-cache -f \
   && rm -rf /var/lib/apt/lists/*
