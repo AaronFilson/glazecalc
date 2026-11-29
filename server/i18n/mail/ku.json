@@ -3,8 +3,105 @@
     "subject": "Şîfreya we ya Glazecalc hat guhertin",
     "text": "Şîfreya hesabê Glazecalc {account} nû hat guhertin, û hemû cîhazên ku têketî bûn derketin.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
   },
+  "CHANGE_NOTICE": {
+    "subject": "Ji bo hesabê we yê Glazecalc e-nameyeke nû hat xwestin",
+    "text": "Li ser hesabê Glazecalc {account} nû guhertina e-nameyê hat xwestin. Girêdanek ji navnîşana nû re hat şandin, û guhertin tenê dema ku ew girêdan were vekirin pêk tê.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, dibe ku kesek şîfreya we bizanibe: tavilê wê li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "E-nameya xwe ya nû ji bo Glazecalc piştrast bikin",
+    "text": "Kesekî (hêvîdar in hûn bin) xwest ku {account} wek e-nameya hesabê xwe yê Glazecalc bikar bîne.\n\nJi bo ku guhertinê pêk bînin, vê girêdanê di nav {hours} saetan de vekin:\n\n{link}\n\nGirêdan tenê carekê dixebite, û hemû cîhazên ku têketî bûn dê derkevin. Heke we ev nexwestibe, vê e-nameyê paşguh bikin; tiştek nayê guhertin.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "qet nepirse. Guhertinên ji sepan û nîşanên gihîştinê tavilê tên çêkirin",
+    "removals": "tenê berî jêbirinan bipirse: şandina tomarekê bo Çopê, an derxistina madeyekê ji madeyên li ber dest. Guhertinên din ên ji sepan û nîşanên gihîştinê tavilê tên çêkirin"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc niha berî ku sepan tomarên we biguherînin kêmtir dipirse",
+    "text": "Mîhenga «Berî guhertinan piştrast bike» ya li ser hesabê Glazecalc {account} nû hat danîn ser: {choice}.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Hûn dikarin wê li ser Sepanên girêdayî li {page} bibînin û biguherînin\n\nHeke ne hûn bûn, li wir vegerînin ser ya berê, her sepan an nîşana ku hûn nas nakin betal bikin, û tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Sepanek bi hesabê we yê Glazecalc ve hat girêdan",
+    "opening": "Sepanek di {date} de di saet {time} (UTC) de bi hesabê Glazecalc {account} ve hat girêdan.\n\n",
+    "named": "Sepan: “{name}”\n",
+    "checked": "Navnîşana wê, ku ji aliyê Glazecalc ve hatiye kontrolkirin: {host}\n",
+    "selfDescribed": "Wê xwe bi xwe tomar kir, ji ber vê yekê navê wê tenê tiştê ku li ser xwe dibêje ye.\n",
+    "answerAt": "Ew bersivê li vê navnîşanê werdigire: {host}\n",
+    "loopback": "Ew bersivê li ser komputera ku jê hatiye girêdan ({host}) werdigire.\n",
+    "read": "\nEw dikare reçete, lênûsk, made, refik û mîhengên ku di hesabê de hatine tomarkirin bixwîne. Ew nikare tiştekî biguherîne.\n\n",
+    "write": "\nEw dikare reçete, lênûsk, made, refik û mîhengên ku di hesabê de hatine tomarkirin bixwîne, û ji bo {days} rojan dikare wan biguherîne jî: tomaran çêke û biguherîne, û wan bişîne Çopê. Her guhertin guhertoyeke tomarê wek berê dihêle, da ku hûn karibin li ser malperê wê betal bikin.\n\n",
+    "closing": "Heke ev hûn bûn, tiştekî din nemaye ku bikin. Hûn dikarin bibînin ka ew çi dike û wê li {page} betal bikin\n\nHeke ne hûn bûn, wê li wir betal bikin û tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Hesabê we yê Glazecalc hat jêbirin",
+    "text": "Hesabê Glazecalc {account} tevî hemû tiştên ku tê de hatibûn tomarkirin hat jêbirin: reçete, made, pêjandin, têbînî û mîheng. Ev kiryar nayê vegerandin.\n\nKopiyên di kopiyên hilanînê yên malperê de dema ku dema wan biqede, di nav {days} rojan de tên jêbirin.\n\nHûn dikarin her dem hesabekî nû çêkin.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "sepaneke piştrastkirinê",
+    "passkey": "mifteya derbasbûnê “{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "Gaveke têketinê li hesabê we yê Glazecalc hat zêdekirin",
+    "text": "Ev wek gaveke duyemîn ji bo têketinê li hesabê Glazecalc {account} nû hat zêdekirin: {method}.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Kodên xwe yên vegerandinê li cihekî ewle biparêzin. Heke ne hûn bûn, dibe ku kesek şîfreya we bizanibe: tavilê wê li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Têketina du-gavî ya li ser hesabê we yê Glazecalc dê were girtin",
+    "text": "Kesekî xwest ku têketina du-gavî ya li ser hesabê Glazecalc {account} were girtin, ji ber ku hemû sepanên piştrastkirinê, mifteyên derbasbûnê û kodên vegerandinê yên ji bo wî winda bûne.\n\nTêketina du-gavî dê di {date} de were girtin heya ku hûn berî wê demê ji privacy@glazecalcapp.com re nenivîsin. Piştî wê, têketina hesabî tenê bi şîfreya wî dikare pêk were.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, niha ji privacy@glazecalcapp.com re binivîsin, û tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Têketina du-gavî ya li ser hesabê we yê Glazecalc hat girtin",
+    "text": "Têketina du-gavî ya li ser hesabê Glazecalc {account} nû hat girtin: hemû sepanên piştrastkirinê, mifteyên derbasbûnê û kodên vegerandinê hatin rakirin, û hemû cîhazên ku têketî bûn derketin. Têketin niha tenê pêwîstî bi şîfreyê heye.\n\nHûn dikarin li ser rûpela hesabê xwe têketina du-gavî dîsa vekin. Heke we ev nexwestibe, tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Gaveke têketinê ji hesabê we yê Glazecalc hat rakirin",
+    "text": "Ev wek gaveke duyemîn ji bo têketinê ji hesabê Glazecalc {account} nû hat rakirin: {method}. Heke ew ya dawî bû, têketin niha tenê pêwîstî bi şîfreyê heye.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Rêyeke nû ya têketinê li hesabê we yê Glazecalc hat zêdekirin",
+    "text": "Hûn niha dikarin bi {provider} têkevin hesabê Glazecalc {account}.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, li ser rûpela hesabê xwe ya li {page} girêdana wê rakin û tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Rêyeke têketinê ji hesabê we yê Glazecalc hat rakirin",
+    "text": "Girêdana {provider} ji hesabê Glazecalc {account} hat rakirin, û êdî nikare ji bo têketina wî were bikaranîn.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, dibe ku kesek têketî hesabê we be: tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Kodên vegerandinê yên nû ji bo hesabê we yê Glazecalc",
+    "text": "Ji bo hesabê Glazecalc {account} nû kodên vegerandinê yên nû hatin çêkirin. Kodên kevn êdî naxebitin.\n\nHeke ev hûn bûn, kodên nû li cihekî ewle biparêzin. Heke ne hûn bûn, tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Li ser hesabê we yê Glazecalc kodeke vegerandinê hat bikaranîn",
+    "text": "Yek ji kodên vegerandinê yên hesabê Glazecalc {account} nû hat bikaranîn, ji ber vê yekê ew êdî careke din naxebite. Kodên nehatine bikaranîn ên mayî: {left}. Hûn dikarin li ser rûpela hesabê xwe kodên nû çêkin: {page}\n\nHeke ev ne hûn bûn, dibe ku şîfre û kodên we li cem kesekî hebin: tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
   "RESET": {
     "subject": "Şîfreya xwe ya Glazecalc ji nû ve saz bikin",
     "text": "Kesekî (hêvîdar in hûn bin) xwest ku şîfreya hesabê Glazecalc {account} ji nû ve saz bike.\n\nJi bo ku hûn şîfreyeke nû hilbijêrin, vê girêdanê di nav {minutes} deqeyan de vekin:\n\n{link}\n\nGirêdan tenê carekê dixebite. Heke we ev nexwestibe, vê e-nameyê paşguh bikin; şîfreya we wek xwe dimîne.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Şîfreya we ya Glazecalc hat guhertin",
+    "opening": "Şîfreya hesabê Glazecalc {account} nû ji nû ve hat sazkirin, û hemû cîhazên ku têketî bûn derketin.\n\n",
+    "stopped": "Heke kesekî din xwediyê şîfreya kevn bûya, ji nû ve sazkirinê ev jî rawestandin:\n\n",
+    "tokens": "- Nîşanên gihîştinê û sepanên girêdayî yên ku dikarîn bigihîjin karê we yê tomarkirî ({count}). Heke hûn hê jî hewcedarê yekê bin, li ser rûpela hesabê xwe ya li {page} nîşaneke nû çêkin\n",
+    "providers": "- Têketina bi {providers}, ku hûn dikarin li ser rûpela hesabê xwe ya li {page} dîsa girêdin\n",
+    "shareLinks": "- Girêdanên ku we ji bo parvekirina reçeteyan çêkiribûn. Hûn dikarin ji her reçeteyê yên nû çêkin.\n",
+    "closing": "\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Kesekî şîfreya we ya Glazecalc nivîsî lê têketin temam nekir",
+    "text": "Kesekî şîfreya rast a hesabê Glazecalc {account} nivîsî, lê gava duyemîn a têketinê temam nekir. Gava we ya duyemîn rê neda wî.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Heke ne hûn bûn, kesek şîfreya we dizane: tavilê wê biguherînin. Hûn dikarin wê li ser {forgot} ji nû ve saz bikin\n\nPiştî 10 kodên çewt ên ji sepana piştrastkirinê, kod saetekê tên redkirin; piştî 10 yên din, rojekê; û paşê her carê hefteyekê. Dema kod tên redkirin mifteya derbasbûnê an koda vegerandinê hê jî dixebite. Ji nû ve sazkirina şîfreya we bi e-nameyê wî kesî li derve dihêle: her têketina ku wî dest pê kiriye diqede, şîfreya ku ew dizane êdî naxebite, û kod dîsa dixebitin.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Dema nîşaneke gihîştinê ya hesabê we yê Glazecalc di demek nêzîk de diqede",
+    "text": "Nîşana gihîştinê ya bi navê “{name}” ya li ser hesabê Glazecalc {account} di {date} de disekine.\n\nHeke hûn hê jî wê bikar tînin, berî wê demê li {page} nîşaneke nû çêkin û li şûna ya kevn bidin alîkar an skrîpta xwe. Heke hûn êdî wê bikar naynin, tiştek nemaye ku bikin.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Nîşaneke gihîştinê ya nû ji bo hesabê we yê Glazecalc",
+    "text": "Nîşaneke gihîştinê ya bi navê “{name}” ji bo hesabê Glazecalc {account} nû hat çêkirin. Ew dikare reçete, made, têbînî û tomarên pêjandinê yên di hesabê de tomarkirî heta {date} bixwîne.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Hûn dikarin nîşanên xwe li {page} bibînin û betal bikin\n\nHeke ne hûn bûn, li wir betal bikin û tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Nîşaneke gihîştinê ya nû ku dikare tomarên we yên Glazecalc biguherîne",
+    "text": "Nîşaneke gihîştinê ya bi navê “{name}” ji bo hesabê Glazecalc {account} nû hat çêkirin. Ew dikare reçete, made, têbînî û tomarên pêjandinê yên di hesabê de tomarkirî heta {date} bixwîne û biguherîne, û wan bişîne Çopê. Her guhertina ku dike tomarê wek berê dihêle, da ku hûn karibin li ser malperê wê betal bikin.\n\nHeke ev hûn bûn, tiştekî din nemaye ku bikin. Hûn dikarin nîşanên xwe li {page} bibînin û betal bikin\n\nHeke ne hûn bûn, li wir betal bikin û tavilê şîfreya xwe li ser {forgot} ji nû ve saz bikin\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "E-nameya xwe ji bo Glazecalc piştrast bikin",
+    "text": "Kesekî (hêvîdar in hûn bin) bi navnîşana {account} hesabekî Glazecalc çêkir.\n\nJi bo ku hûn piştrast bikin ev navnîşan ya we ye, vê girêdanê di nav {hours} saetan de vekin:\n\n{link}\n\nGirêdan tenê carekê dixebite. Heke we hesabek çênekiribe, vê e-nameyê paşguh bikin; heya ku hûn nexwazin tiştekî din ji we re nayê şandin.\n\n-- \nGlazecalc, {app}\n"
   }
 }
