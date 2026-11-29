@@ -432,6 +432,26 @@ Israel is not an EU member state; Israeli food-contact standards (**ת"י 1003**
 | password          | סיסמה           | Google («סיסמה»).                         |
 | trusted device    | מכשיר מהימן     | Apple / Google Hebrew.                    |
 
+### 2.10 Newly chosen technical and UI terms (Round 15b)
+
+| English                 | Hebrew                          | Notes                                 |
+| ----------------------- | ------------------------------- | ------------------------------------- |
+| Stull chart             | תרשים Stull                     | Used across UI and guides.            |
+| Blends (for test tiles) | סדרות ניסויים (לאריחי ניסיון)   | Aligns with §2.6 סדרת ניסויים.        |
+| biaxial blend           | סדרת ניסויים דו-צירית           | 4-corner test tile grid.              |
+| Solve for a target      | פתרון לפי יעד                   | Target-solving UI and guide link.     |
+| limit set               | קבוצת גבולות                    | Hesselberth & Roy / Glazecalc limits. |
+| cone fit                | התאמת קונוס                     | Chemistry / firing-band check.        |
+| molar mass              | מסה מולרית                      | Standard chemistry term.              |
+| cristobalite inversion  | היפוך קריסטובליט                | Aligns with §2.4 היפוך קוורץ.         |
+| cooking ware            | כלי בישול                       | Food-contact regulations.             |
+| inhalable fraction      | המקטע הנשאף                     | Occupational dust limits.             |
+| filtering half mask     | חצי מסכת סינון                  | EN 149 respirator term.               |
+| didymium glasses        | משקפי דידימיום                  | Kiln viewing eye protection.          |
+| access token            | אסימון גישה                     | Account / API UI.                     |
+| connected app           | אפליקציה מחוברת                 | Account / OAuth UI.                   |
+| pending change          | שינוי הממתין לאישור             | Approval flow UI.                     |
+
 ## 3. Never translated
 
 From [terms.md](terms.md), unchanged:
