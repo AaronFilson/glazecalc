@@ -51,7 +51,7 @@ Not separate translations: Arabic dialects (Modern Standard Arabic covers them),
 ## Checklist: 15a, first part
 
 - [x] Add the 15a languages to `docs/translations/process/wave.js` (shops, termbank, kilns, law, terms, poison and other research fields, per language).
-- [ ] Add each to `lib/regions/languages.js` (live: false), `lib/regions/groups.js`, and the region's language list where its country is in the app.
+- [x] Add each to `lib/regions/languages.js` (live: false), `lib/regions/groups.js`, and the region's language list where its country is in the app (`as` in `IN`, `xh` in `ZA`, `fil`/`ceb` in `PH`, `pa-Arab`/`sd` in `PK`, `rw` in `RW`, `sn` in `ZW`).
 - [x] Generate glossary prompts (`make-glossary-prompts.js`) and write each style sheet from sourced terms.
 - [ ] Translate, review, make consistent, back-translate, then go live one language at a time.
 - [x] Pilot sourcing check for Bhojpuri and Saraiki (both deferred — no sourced ceramics/chemistry glossaries online; see `docs/round-15-follow-up.md#pilots`).

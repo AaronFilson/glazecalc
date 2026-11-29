@@ -1,6 +1,6 @@
 # Round 15: follow-up
 
-Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), updated 2026-11-28 with codebase, CLDR, lexicographical and primary-source research on the open decisions. Nothing in this file is live; no Round 15a language is live yet.
+Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), updated 2026-11-28 after the Round 15a follow-up swarm. Nothing in this file is live; no Round 15a language is live yet. All 8 Round 15a languages (`fil`, `xh`, `as`, `pa-Arab`, `sd`, `ceb`, `rw`, `sn`) now have `teaching-glaze-calculation`, `reference`, `famous`, `data/famous-glazes/{iznik,oribe,shino}.json`, `server/i18n/mail/*.json`, and `IN`/`ZA`/`PH`/`PK`/`RW`/`ZW` region entries complete.
 
 ## Decisions the owner needs to make (researched, with recommendations)
 
@@ -72,23 +72,21 @@ Open items from the Round 15a translation work (2026-11-27 to 2026-11-28), updat
     - **2 `notTranslated` notices**: small gap, to translate.
   - _Recommendation:_ **Yes — translate `reference/<code>.json` (72 messages) and set `reference: true` when each Round 15a language goes live**, translate `famous/<code>.json` + `data/famous-glazes/*.json` (53 messages) and the 2 `notTranslated` keys so Round 15a matches the 56 live languages, and update `docs/translations/process/chunks.md` (including the `389` records count) so the remaining Round 15 languages include them from the start.
 
-## Work still to do (no decision needed)
+## Work completed in the Round 15a follow-up pass (2026-11-28)
 
-- **Style sheets for the Kinyarwanda "Settings" row.** Fix any stale section cross-reference in `rw.md` (Settings is in §2.9).
-- **Glossary rows added by the translators.** Committed in `6c0f1aa0` for Kinyarwanda and Shona as well as Punjabi, Sindhi and Cebuano; re-check during consistency review that none was missed.
-- **Records count.** The briefs (`docs/translations/process/chunks.md`) said 366 record entries; the files have 389 (the English has 389). Update `chunks.md`.
-- **Tridymite (`regions/pa-Arab.json`) and Potclays specific gravity (verified against sources).**
-  - _DOLE 48-hour week:_ Verified — under Philippine Labor Code Art. 83 and DOLE OSHS Rule 1070.02, normal working hours are 8 hours/day × 6 days = **48 hours/week**, which is why the Philippine silica note states "The Standards count a working week of 48 hours." In `regions/pa-Arab.json` line 15, fix three wording slips in the next pass: typo `اڈھا` → `ادھا` (half), `قیمت` (monetary price) → `قدر` (numerical value, as in `ur.json`), and ambiguous `گندے نیں` → `شمار کردے نیں` (count).
-  - _Potclays SG 1.71–1.81:_ Verified against Potclays' Glaze Hydrometer instructions (`potclays.co.uk`): clear dipping/pouring 46–47 °Bé (~1.46–1.48 SG), coloured dipping ~55 °Bé (~1.61 SG), spraying 60 °Bé (**~1.71 SG**), brushing 60–65 °Bé (**~1.71–1.81 SG**, high-solids powdered glazes with gum binder, which the English intentionally contrasts with Digitalfire's 1.25–1.55 for commercial brush-on glazes). Figure is accurate as written.
-- **Safe-mixing filter wording (English, verified against AS/NZS 1716 & 1715).** Under AS/NZS 1716, a P3 filter element filters **at least 99.95%** (<0.05% penetration), whereas EN 149 FFP3 disposable respirators filter 99% (and under AS/NZS 1715 a P3 filter on a half-facepiece is rated only to P2 system protection, APF 10, requiring a full facepiece for APF 100 — why secondary summaries differ). The English hedge in `safe-mixing/en.md` line 83 is accurate, and Cebuano's translation is faithful.
-- **Food-contact punctuation.** "Cooking ware of any size, and packaging and storage vessels over 3 L" needs punctuation so "over 3 L" applies only to vessels. Cebuano used a semicolon; check the other four languages during review.
-- **Guide front matter and the "Download my data" label (Cebuano).** Verified that both `account/ceb.json` (line 204) and `site/ceb.json` (lines 78, 134, 265, 308) already translate `"Download my data"` consistently as `"I-download ang akong datos"`; add the row to `ceb.md` §2.8 so future passes keep it.
+- **Shona (`sn`), Cebuano (`ceb`), Sindhi (`sd`), Kinyarwanda (`rw`), Punjabi Shahmukhi (`pa-Arab`):** Applied the researched style-sheet and translation fixes (`sn.md` figure-free poison line + `inch`/`foot` + no `"Nhungamiro: "` prefix; `home-safety/sn.md` poison sense restored; `"Nhungamiro: "` removed across Shona files; `ceb.md` + `ceb` files `pagwalis` → `panilhig`/`pagsilhig` and `8pm`/`Download my data` documented; `sd.md` free silica row updated; `rw.md` §2.9 cross-reference verified and `wave.js` `rw` decimal comma rule fixed; `pa-Arab.md` & `regions/pa-Arab.json` wording slips fixed).
+- **Inches and feet (`docs/translations/README.md`):** Updated to the unified rule allowing kept English `inch`/`foot` where no distinct measurement word is attested (`vi.md`, `ig.md`, `sn.md`).
+- **Records count & additional files (`docs/translations/process/chunks.md`):** Updated `records` count from `366` to `389` and documented `reference/<code>.json`, `famous/<code>.json`, `data/famous-glazes/*.json`, and `guides/teaching-glaze-calculation/<code>.md`.
+- **Food-contact punctuation (`guides/<code>.json`):** Updated `food.category.cooking` with semicolon separation across all 8 Round 15a languages so `"over 3 L"` attaches only to packaging and storage vessels.
+- **`fil`, `xh`, `as` completion:** Added `as` to `IN` and `xh` to `ZA` in `lib/regions/index.js`, translated `guides/teaching-glaze-calculation/{fil,xh,as}.md`, and aligned terms/style sheets.
+- **`reference`, `famous`, `data/famous-glazes`, and `server/i18n/mail`:** Translated all 72 `reference` keys, 53 `famous` keys, `data/famous-glazes/{iznik,oribe,shino}.json`, and `server/i18n/mail/*.json` for all 8 Round 15a languages (`reference: true` still waits for each language's go-live).
 
-## Verification still to do
+## Work still to do (before / at go-live)
 
-- Native reading of every language, starting with the terms and the notes each translator marked "Native check".
-- A clean checker run for each language after any decision above changes a file (all five currently pass `node scripts/i18n-check.mjs --language <code>` with 0 problems).
-- Going live: none of the Round 15a languages is live. Each goes live one at a time after its native check, with `go-live.mjs --dry` first.
+- **Owner sign-off on English teaching guide Session 5 arithmetic (`guides/teaching-glaze-calculation/en.md`):** Decide whether to leave `379.0 g` as-is or run a scripted pass updating `379.0 g` → `378.9 g` across `en.md`, all 56 live copies, and the 8 Round 15a copies.
+- **Glossary rows added by translators (`6c0f1aa0`):** Re-check during consistency review that none was missed.
+- **Review, back-translation & native reading:** Consistency review, back-translation, and native reading of every Round 15a language, starting with the terms and the notes each translator marked "Native check".
+- **Final checker & `npm run i18n:sources` / `go-live.mjs`:** Run `npm run i18n:sources` and `go-live.mjs --dry <code>` then go live one language at a time (remembering to set `reference: true` in `lib/regions/languages.js` when each language goes live).
 
 ## Pilots
 
