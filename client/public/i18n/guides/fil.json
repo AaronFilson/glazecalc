@@ -173,7 +173,7 @@
     "category": {
       "flat": "Mga piyesang hindi mapupunuan, o hindi mas malalim sa 25 mm",
       "fillable": "Iba pang piyesang mapupunuan",
-      "cooking": "Cooking ware ng anumang laki, at mga packaging at storage vessel na higit sa 3 L",
+      "cooking": "Cooking ware ng anumang laki; mga packaging at storage vessel na higit sa 3 L",
       "rimBand": "Ang gilid ng piyesang pang-inom: banda na 2 cm, sa loob at labas",
       "rimArticle": "Ang gilid ng piyesang pang-inom: banda na 20 mm sa labas ng itaas na gilid, bawat piyesa",
       "flatware": "Flatware, hindi mas malalim sa 25 mm",

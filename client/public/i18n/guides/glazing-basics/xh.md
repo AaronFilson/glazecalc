@@ -137,7 +137,7 @@ U-R. T. Stull wenza ishathi ngeevavanyo awazipapashayo ngo-1912. Wazitshisa malu
 
 Iglaze yakho mhlawumbi yahluke. I-boron, ezinye ii-flux kunye ne-cone ezisezantsi zonke ziguqula iindawo. Ngo-2025 inqaku le-Ceramics Monthly lavavanya i-glaze ye-cone 6 eyenziwe ngee-flux ze-borate kwaye yayinetyuwa yensimbi eninzi. Ishathi layibeka njengecrazed, matte kunye ne-underfired. Ngokwenene yayincibilike ngokupheleleyo, i-satin kwaye ingaqhekekanga. Ababhali bathi iiglaze ezinee-borates azibekwa kakuhle kwishathi. Ngoko zisebenzise iindawo njengesikhokelo, hayi njengesiprofeto.
 
-I-**crazed** yindawo apho iivavanyo zikaStull zaqhekeka khona, kubumba lwakhe. Ayixeleli ukuba i-glaze yakho ihambelana njani nodongo lwakho. I-crazing ixhomekeke kokwandiswa kobushushu kwe-glaze nodongo zombini. Inani lokwandiswa le-Glazecalc linceda ukuthelekelisa iiglaze, kwaye uvavanyo lokwenyani lugqiba: uvavanyo lwamanzi eqhwa kwi-[Glaze fit kunye ne-defects](/guides/glazing-basics#fit-and-defects).
+I-**crazed** yindawo apho iivavanyo zikaStull zaqhekeka khona, kudongo lwakhe. Ayixeleli ukuba i-glaze yakho ihambelana njani nodongo lwakho. I-crazing ixhomekeke kokwandiswa kobushushu kwe-glaze nodongo zombini. Inani lokwandiswa le-Glazecalc linceda ukuthelekelisa iiglaze, kwaye uvavanyo lokwenyani lugqiba: uvavanyo lwamanzi eqhwa kwi-[Glaze fit kunye ne-defects](/guides/glazing-basics#fit-and-defects).
 
 I-**Limit formulas** zisixhobo esahlukileyo kulo mbuzo ufanayo: uluhlu lwe-silica, i-alumina kunye ne-flux zee-glaze ezizinzileyo kwi-cone. [Food safety](/guides/glazing-basics#food-safety) iyichaza, kunye nokuba kutheni zingaqinisekisi nto ngokwazo.
 

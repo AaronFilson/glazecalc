@@ -1,0 +1,63 @@
+{
+  "notTranslated": "এই পৃষ্ঠাটোৰ কিছু অংশ এতিয়াও অনুবাদ কৰা হোৱা নাই, গতিকে ইয়াক ইংৰাজীত দেখুওৱা হৈছে.",
+  "index": {
+    "crumb": "বিখ্যাত glazes",
+    "title": "বিখ্যাত glazes",
+    "lead": "বিশ্বজুৰি পৰিচিত glazes, প্ৰতিটো ইয়াৰ পৰম্পৰাগত স্থানীয় materials ৰ পৰা, ইয়াৰ unity formula আৰু আপুনি থকা ঠাইত বিক্ৰী হোৱা materials ৰ পৰা বনোৱা এটা সংস্কৰণৰ সৈতে.",
+    "listHeading": "glazes",
+    "more": "অধিক glazes আহি আছে: প্ৰতিটো ইয়াৰ recipe আৰু materials পঢ়া অন্ততঃ তিনিটা উৎসৰ ওপৰত নিৰ্ভৰ কৰিলে যোগ কৰা হয়."
+  },
+  "glaze": {
+    "lead": "এটা বিখ্যাত glaze ({native}): ইয়াৰ পৰম্পৰাগত recipe বা analysis, ইয়াৰ firing, আৰু আপুনি থকা ঠাইত বিক্ৰী হোৱা materials ৰ পৰা এটা সংস্কৰণ.",
+    "aboutHeading": "{name} ৰ বিষয়ে",
+    "nativeName": "থলুৱা নাম",
+    "origin": "ক'ত",
+    "period": "কেতিয়া",
+    "firing": "Firing",
+    "cone": "cone {cone}",
+    "historyOnly": "কেৱল ইতিহাস: এই glaze lead ৰ সৈতে বনোৱা হৈছিল. ইয়াৰ analysis ইতিহাস হিচাপে দেখুওৱা হৈছে, মিহলোৱাৰ recipe হিচাপে নহয়. তলৰ সংস্কৰণটো এটা বেলেগ glaze, lead নোহোৱা.",
+    "recipeHeading": "পৰম্পৰাগত recipe",
+    "material": "Material",
+    "amount": "Amount",
+    "unityHeading": "Unity formula",
+    "analysisHeading": "ঐতিহাসিক analysis",
+    "oxide": "Oxide",
+    "percent": "Weight %",
+    "useHeading": "চেষ্টা কৰক",
+    "open": "এই recipe খোলক",
+    "openLeadFree": "lead-free সংস্কৰণ খোলক",
+    "leadFreeTitle": "{name} শৈলীৰ, lead-free",
+    "allLink": "সকলো বিখ্যাত glazes",
+    "safetyHeading": "সুৰক্ষা",
+    "safeMixing": "সুৰক্ষিত মিশ্ৰণ আৰু ventilation",
+    "firingGuide": "এটা kiln ত firing",
+    "makingGuide": "glaze কেনেকৈ বনাব",
+    "sourcesHeading": "উৎসসমূহ",
+    "link": "খোলক",
+    "opened": "{date} তাৰিখে পঢ়া হৈছে"
+  },
+  "local": {
+    "heading": "আপোনাৰ স্থানীয় materials ৰ সৈতে",
+    "leadFreeHeading": "Lead-free সংস্কৰণ",
+    "intro": "পৰম্পৰাগত recipe ৰ unity formula, আপুনি য'ৰ পৰা কিনে তাত বিক্ৰী হোৱা standard materials ৰ পৰা বনোৱা. চাবলৈ আপুনি ক'ৰ পৰা কিনে বাছক.",
+    "region": "আপুনি ক'ৰ পৰা materials কিনে",
+    "proposal": "প্ৰস্তাৱটোৰ নিজা materials",
+    "pick": "বাছক…",
+    "untested": "হিচাপ কৰা হৈছে, এতিয়াও test-fire কৰা হোৱা নাই.",
+    "testFirst": "যিকোনো ware ত ব্যৱহাৰ কৰাৰ আগতে test tiles fire কৰক, আৰু খাদ্যৰ পৃষ্ঠ leaching ৰ বাবে পৰীক্ষা কৰক.",
+    "untestedNote": "হিচাপ কৰা হৈছে, এতিয়াও test-fire কৰা হোৱা নাই: ব্যৱহাৰৰ আগতে test tiles fire কৰক.",
+    "close": "এইটো target formula ৰ ওচৰ চাপে.",
+    "fair": "এইটো target formula ৰ মোটামুটি ওচৰ চাপে.",
+    "poor": "এই materials এ target formula ৰ ওচৰ চাপিব নোৱাৰে.",
+    "none": "তাত বিক্ৰী হোৱা materials এ ইয়াক বনাব নোৱাৰে.",
+    "choose": "তাত বিক্ৰী হোৱা materials ৰ পৰা বনোৱা চাবলৈ আপুনি ক'ৰ পৰা materials কিনে বাছক."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "neutral",
+    "wood": "wood firing",
+    "salt": "salt firing",
+    "soda": "soda firing"
+  }
+}

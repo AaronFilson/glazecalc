@@ -1,11 +1,11 @@
 ---
 title: How to make a glaze
-lead: Indlela yokuthenga, ukugcina, ukukala nokuxuba i-glaze, ukulungisa ukujiya kwayo, ukuyihlola kubumba lwakho, nokubhala phantsi okwaneleyo ukuze uyenze kwakhona.
+lead: Indlela yokuthenga, ukugcina, ukukala nokuxuba i-glaze, ukulungisa ukujiya kwayo, ukuyihlola kudongo lwakho, nokubhala phantsi okwaneleyo ukuze uyenze kwakhona.
 ---
 
 ## Ngaphambi kokuqala {#before-you-start}
 
-Ukwenza i-glaze kuthetha ukukala **raw materials** eziyimpuphu (amaminerali, ubumba kunye ne-**frit**, eyiglasi eyenziwa kwifektri iphinde igalelwe impuphu) ukusuka kwiresiphi, uze uzixube namanzi zibe yi-**slurry**, uketshezi olujiyileyo lwempuphu ephethwe ngamanzi. Emva koko uyihlunga, ulungise ukujiya kwayo, kwaye uyihlole kubumba lwakho ngaphambi kokuyithemba kwimbiza. Zonke izinombolo kulo mhlahlandlela ziyinqaku lokuqala: amanzi, ukujiya kunye ne-sieve elifanele i-glaze yakho ziziphumo zovavanyo lwakho, ngoko bhala phantsi oyenzayo kunye nento oyifumanayo.
+Ukwenza i-glaze kuthetha ukukala **raw materials** eziyimpuphu (amaminerali, udongo kunye ne-**frit**, eyiglasi eyenziwa kwifektri iphinde igalelwe impuphu) ukusuka kwiresiphi, uze uzixube namanzi zibe yi-**slurry**, uketshezi olujiyileyo lwempuphu ephethwe ngamanzi. Emva koko uyihlunga, ulungise ukujiya kwayo, kwaye uyihlole kudongo lwakho ngaphambi kokuyithemba kwimbiza. Zonke izinombolo kulo mhlahlandlela ziyinqaku lokuqala: amanzi, ukujiya kunye ne-sieve elifanele i-glaze yakho ziziphumo zovavanyo lwakho, ngoko bhala phantsi oyenzayo kunye nento oyifumanayo.
 
 ### Into oyidingayo
 
@@ -16,7 +16,7 @@ Ukwenza i-glaze kuthetha ukukala **raw materials** eziyimpuphu (amaminerali, ubu
 - **I-sieve**, ethengiswa e-UK njenge-sieve kunye ne-**lawn**: i-mesh ye-80, kunye ne-mesh ye-100 okanye ye-120 kwii-glaze ezinee-colorants.
 - **I-graduated cylinder okanye isyringe ye-100 mL**, yokulinganisa i-specific gravity.
 - **Amaleyibhile, ipeni elingangeni manzi kunye nenkwenkwezi yokubhala**, okanye [notes](/notes) kunye [firing logs](/firing) zeGlazecalc.
-- **Ii-test tile** ezenziwe ngobumba oza kuyigalaza.
+- **Ii-test tile** ezenziwe ngodongo oza kuluglaza.
 - **I-respirator, iiglavu zerabha, isponji kunye ne-mop.**
 
 > [!WARNING]
@@ -26,7 +26,7 @@ Ukwenza i-glaze kuthetha ukukala **raw materials** eziyimpuphu (amaminerali, ubu
 
 ### Apho uthenga khona
 
-Ababumbi bathenga kubathengisi be-ceramics, abathengisa ubumba, izinto zokwakha i-glaze kunye nezixhobo. Ithebhile ibonisa ezinye ezizweni lakho, nganye ihlolwe kwiwebhusayithi yevenkile ngokwayo, kwaye ungakhetha elinye ilizwe okanye ingingqi ukubona iivenkile zalapho. Isitokhwe siyatshintsha, ngoko hlola ngaphambi kokuodola. Abavelisi abakhulu abafana no-Sibelco no-Imerys bathengisela ushishino; ababumbi bathenga izinto zabo kwiivenkile ezinjengezi. Iwebhusayithi yesalathisi se-ceramics i-Digitalfire igcina uluhlu lwezitolo zabathengisi kwezinye iindawo.
+Ababumbi bathenga kubathengisi be-ceramics, abathengisa udongo, izinto zokwakha i-glaze kunye nezixhobo. Ithebhile ibonisa ezinye ezizweni lakho, nganye ihlolwe kwiwebhusayithi yevenkile ngokwayo, kwaye ungakhetha elinye ilizwe okanye ingingqi ukubona iivenkile zalapho. Isitokhwe siyatshintsha, ngoko hlola ngaphambi kokuodola. Abavelisi abakhulu abafana no-Sibelco no-Imerys bathengisela ushishino; ababumbi bathenga izinto zabo kwiivenkile ezinjengezi. Iwebhusayithi yesalathisi se-ceramics i-Digitalfire igcina uluhlu lwezitolo zabathengisi kwezinye iindawo.
 
 ::shops
 
@@ -232,7 +232,7 @@ Ii-**Epsom salts** zenza i-glaze ibe nge-gel encinci xa imile kwaye ibuye ihambe
 
 I-**CMC gum** (carboxymethyl cellulose) yenza i-slurry ibambelele kwaye ome ngokucothileyo, yaye ishiye ingubo eqinileyo ebambelela kwibhodi. Iyabaluleka kakhulu kwiiglaze zokubrasha nakwiiglaze eziphezulu kwi-frit. Umzekelo weDigitalfire uxuba i-3.75 g kwi-1000 g ye-slurry, kwaye kufuneka ingeniswe ngeblender. I-glaze enoCMC ayiyi kugel nge-Epsom salts, kwaye kuba iintsholongwane zitya i-gum, inokutshintsha kwibhakede yiqale ukuba nevumba.
 
-I-**Bentonite**, ubumba obuncinci kakhulu, inceda ukubamba ezinye iipartikhili zisahlukile. Iiglaze zokucwilisa zihlala zixhomekeke kwi-15 ukuya kwi-25% wobumba obungaqhotyoshelwanga ukuze zenzeke oko. Kwiresiphi enobumba obuncinci, malunga ne-1 ukuya kwi-3% ye-bentonite iyancedisa; i-Digitalfire ithi iglaze enobumba obungaphezu kwe-15% akufuneki ibe ne-bentonite ngaphezu kwe-1% yobunzima beglaze eyomileyo.
+I-**Bentonite**, udongo oluncinci kakhulu, inceda ukubamba ezinye iipartikhili zisahlukile. Iiglaze zokucwilisa zihlala zixhomekeke kwi-15 ukuya kwi-25% yodongo olungaqhotyoshelwanga ukuze zenzeke oko. Kwiresiphi enodongo oluncinci, malunga ne-1 ukuya kwi-3% ye-bentonite iyancedisa; i-Digitalfire ithi iglaze enodongo olungaphezu kwe-15% akufuneki ibe ne-bentonite ngaphezu kwe-1% yobunzima beglaze eyomileyo.
 
 ## Iitest tile nee-line blend {#testing}
 
@@ -240,11 +240,11 @@ I-**Bentonite**, ubumba obuncinci kakhulu, inceda ukubamba ezinye iipartikhili z
 
 U-Derek Au usebenza ngeenyathelo ezintathu: i-test ye-50 okanye 100 g, i-trial ye-1 ukuya kwi-2 kg ukuba iyasebenza, emva koko i-studio batch ye-5 ukuya kwi-10 kg. Ngokuqikelela kwethu, i-test ye-100 g ye-{{SG 1.45}} yenza malunga ne-135 mL (malunga ne-4½ US fl oz) ye-slurry, ekwanele ukucwilisa iitayile ezimbalwa ezincinci kwikomityi emxinwa.
 
-### Ovavanya ngobumba lwakho
+### Vavanya kudongo lwakho
 
-Iglaze inokubonakala yahlukile kubumba elinye okanye kwenye ikiln. I-Clay Art Center yavavanya nganye yeglaze zayo ezenziwe ngokutsha kwiindidi ezine zobumba, kwi-cone 6 nakwi-cone 10. Isikhokelo sabaqalayo sovavanyo lweglaze sase-Potclays sicebisa:
+Iglaze inokubonakala yahlukile kudongo olunye okanye kwenye i-kiln. I-Clay Art Center yavavanya nganye yeglaze zayo ezenziwe ngokutsha kwiindidi ezine zodongo, kwi-cone 6 nakwi-cone 10. Isikhokelo sabaqalayo sovavanyo lweglaze sase-Potclays sicebisa:
 
-- ii-test tile ezi-6 ukuya kwezi-10 (iziqwenga ezincinci zokuzama i-glaze) zobumba oza kulusebenzisa ngokwenyani, kubhalwe ukuba zi-bisque okanye zomile kakhulu
+- ii-test tile ezi-6 ukuya kwezi-10 (iziqwenga ezincinci zokuzama i-glaze) zodongo oza kulusebenzisa ngokwenyani, kubhalwe ukuba zi-bisque okanye zomile kakhulu
 - into enye ngexesha
 - ukucwilisa kanye nokucwilisa kabini, ukubona i-glaze ibhityiswa kunye nokuba ityebile
 - yonke itile kwi-kiln load enye
@@ -281,7 +281,7 @@ Le ndlela ifuna ukubalwa ngononophelo, iziphelo ezixutywe kakuhle nze ne-SG elin
 
 ## Ukugcina iirekhodi {#records}
 
-U-Willers uchaza injongo kakuhle: "ulwazi olwaneleyo ukuze ukwazi ukuphinda, okanye ukuphepha, iziphumo ozifumeneyo". Bhala phantsi oceba ukukuvavanya ngaphambi kokuqala, kunye neziphumo xa ukhupha. I-Potclays yongeza ukusetyenziswa, ubukhulu, ubumba kunye nokudubula okupheleleyo, kubandakanya i-ramps, i-holds kunye nokupholisa. I-**ramp** ngumlinganiso wokufudumala okanye wokupholisa, njenge-{{60 °C; 108 °F}} ngeyure, kwaye i-**hold** igcina i-kiln kwiqondo elinye lobushushu ixesha elithile. Bhala phantsi iinombolo zesaka, amanzi osebenzise kuwo kunye naso nasiphi na isithethi: utshintsho lwe-feldspar lwe-Clay Art Center lwafuna ukulungisa malunga nesiqingatha seeglaze zayo.
+U-Willers uchaza injongo kakuhle: "ulwazi olwaneleyo ukuze ukwazi ukuphinda, okanye ukuphepha, iziphumo ozifumeneyo". Bhala phantsi oceba ukukuvavanya ngaphambi kokuqala, kunye neziphumo xa ukhupha. I-Potclays yongeza ukusetyenziswa, ubukhulu, udongo kunye nokudubula okupheleleyo, kubandakanya i-ramps, i-holds kunye nokupholisa. I-**ramp** ngumlinganiso wokufudumala okanye wokupholisa, njenge-{{60 °C; 108 °F}} ngeyure, kwaye i-**hold** igcina i-kiln kwiqondo elinye lobushushu ixesha elithile. Bhala phantsi iinombolo zesaka, amanzi osebenzise kuwo kunye naso nasiphi na isithethi: utshintsho lwe-feldspar lwe-Clay Art Center lwafuna ukulungisa malunga nesiqingatha seeglaze zayo.
 
 Table: Oko kufanele ubhale phantsi kwi-batch nganye yeglaze (isifaniso sethu)
 Label: Record template
@@ -290,7 +290,7 @@ Label: Record template
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Iresiphi   | Iresiphi kunye nenguqulelo yayo; iimveliso kunye neenombolo zesaka; nayiphi na indawo eyenziweyo                                                                                                                                                                                                                |
 | Ukuxuba    | Umhla; ubukhulu be-batch; amanzi ongeziweyo, kunye nohlobo lwawo (ompompo, reverse osmosis okanye ahlanjululweyo); i-SG emva kokuxuba kunye ne-SG yokugqibela; ubunzima be-slurry egqityiweyo, ye-dry SG yayo; i-Epsom salts, i-CMC kunye ne-bentonite ezongeziweyo; inombolo ye-mesh kunye namaxesha okuhlunga |
-| Ukusebenza | Umzimba webumba; i-bisque cone; ukucwilisa, ukubrasha okanye ukuthulula; ixesha lokucwilisa okanye inani leengubo; ubukhulu obomileyo                                                                                                                                                                           |
+| Ukusebenza | I-clay body; i-bisque cone; ukucwilisa, ukubrasha okanye ukuthulula; ixesha lokucwilisa okanye inani leengubo; ubukhulu obomileyo                                                                                                                                                                               |
 | Ukudubula  | Ibhodi nendawo yeshelufu; uluhlu lokudubula, ne-ramps, ii-holds kunye nokupholisa; imo yomoya (oxidation okanye reduction); yintoni eyabonwa yi-witness cone, hayi kuphela into i-kiln eyayisetelwe kuyo                                                                                                        |
 | Isiphumo   | Umphezulu nombala; nasiphi na ukuqhuba, i-crazing okanye ii-pinholes; iifoto zangaphambili, zangasemva nezecala; ikhowudi yetile                                                                                                                                                                                |
 
