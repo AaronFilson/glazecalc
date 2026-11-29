@@ -282,7 +282,7 @@ Iraq and Iran (`IQ`, `IR`) are not EU member states and their region data is not
 | English                     | Sorani Kurdish                           | Notes                                      |
 | --------------------------- | ---------------------------------------- | ------------------------------------------ |
 | glaze fit (fit)             | گونجانی گڵەیز لەگەڵ گڵ                   | **show English**. No source. Native check. |
-| defect                      | کەموكوڕی                                 | Standard term.                             |
+| defect                      | کەموکوڕی                                 | Standard term.                             |
 | crazing (craze)             | قڵیشی ورد (crazing)                      | **show English**. No source. Native check. |
 | crackle                     | قڵیشی نەخشدار (crackle)                  | No source. Native check.                   |
 | shivering                   | هەڵوەرین و لێبوونەوە (shivering)         | **show English**. No source. Native check. |
@@ -436,23 +436,23 @@ Iraq and Iran (`IQ`, `IR`) are not EU member states and their region data is not
 
 ### 2.10 Additional technical and UI terms (Round 15b)
 
-| English | Sorani Kurdish | Notes |
-| --- | --- | --- |
-| Stull chart | هێڵکاریی Stull / نەخشەی Stull | UI & guides. Native check. |
-| molar mass | بارستایی مۆلار | Chemistry. Native check. |
-| phosphorus, zirconium, antimony, fluorine | فۆسفۆر؛ زیرکۆنیۆم؛ ئەنتیمۆنی؛ فلۆرین | Elements. Native check. |
-| borosilicate, biaxial | بۆرۆسیلیکەیت؛ دووتەوەرە | Recipe/blends. Native check. |
-| pit (firing process) | چاڵ | Process label. Native check. |
-| workbench, guided steps (form layout) | مێزی کار؛ هەنگاوی ڕێنمایکراو | Recipe UI. Native check. |
-| mix ticket | پسوولەی تێکەڵکردن | Batch printout. Native check. |
-| dry-footing, wadding | وشک-بنکەکردن؛ گڵەپێچ | Firing/records. Native check. |
-| mirror test, bending face | تاقیکردنەوەی ئاوێنە؛ ڕووی چەماندنەوە | Firing guide. Native check. |
-| shrinkage, water absorption | چوونەوەیەک؛ هەڵمژینی ئاو | Teaching guide. Native check. |
-| alkaline earths | زەمینە ئەلکالینییەکان | Glazing basics. Native check. |
-| cristobalite inversion | گۆڕانی کریستۆباڵایت | Firing/basics. Native check. |
-| inhalable fraction, nuisance dust | بەشی هەڵمژراو؛ تۆزی بێزارکەر | Safety/records. Native check. |
-| sensory/respiratory sensitiser | هەستیارکەری پێست و کۆئەندامی هەناسە | Safety/records. Native check. |
-| stannosis, skeletal fluorosis | ستانۆزیس؛ فلۆرۆزیسی ئێسک | Health hazards. Native check. |
+| English                                     | Sorani Kurdish                                                        | Notes                          |
+| ------------------------------------------- | --------------------------------------------------------------------- | ------------------------------ |
+| Stull chart                                 | هێڵکاریی Stull / نەخشەی Stull                                         | UI & guides. Native check.     |
+| molar mass                                  | بارستایی مۆلار                                                        | Chemistry. Native check.       |
+| phosphorus, zirconium, antimony, fluorine   | فۆسفۆر؛ زیرکۆنیۆم؛ ئەنتیمۆنی؛ فلۆرین                                  | Elements. Native check.        |
+| borosilicate, biaxial                       | بۆرۆسیلیکەیت؛ دووتەوەرە                                               | Recipe/blends. Native check.   |
+| pit (firing process)                        | چاڵ                                                                   | Process label. Native check.   |
+| workbench, guided steps (form layout)       | مێزی کار؛ هەنگاوی ڕێنمایکراو                                          | Recipe UI. Native check.       |
+| mix ticket                                  | پسوولەی تێکەڵکردن                                                     | Batch printout. Native check.  |
+| dry-footing, wadding                        | وشک-بنکەکردن؛ گڵەپێچ                                                  | Firing/records. Native check.  |
+| mirror test, bending face                   | تاقیکردنەوەی ئاوێنە؛ ڕووی چەماندنەوە                                  | Firing guide. Native check.    |
+| shrinkage, water absorption                 | چوونەوەیەک؛ هەڵمژینی ئاو                                              | Teaching guide. Native check.  |
+| alkaline earths                             | زەمینە ئەلکالینییەکان                                                 | Glazing basics. Native check.  |
+| cristobalite inversion                      | گۆڕانی کریستۆباڵایت                                                   | Firing/basics. Native check.   |
+| inhalable fraction, nuisance dust           | بەشی هەڵمژراو؛ تۆزی بێزارکەر                                          | Safety/records. Native check.  |
+| sensory/respiratory sensitiser              | هەستیارکەری پێست و کۆئەندامی هەناسە                                   | Safety/records. Native check.  |
+| stannosis, skeletal fluorosis               | ستانۆزیس؛ فلۆرۆزیسی ئێسک                                              | Health hazards. Native check.  |
 | access token, connected app, pending change | کۆدی دەستگەیشتن (تۆکنی دەستگەیشتن)؛ ئەپی بەستراو؛ گۆڕانکاریی چاوەڕوان | Account/apps UI. Native check. |
 
 ## 3. Never translated

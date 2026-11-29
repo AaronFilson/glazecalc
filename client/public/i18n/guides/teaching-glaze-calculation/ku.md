@@ -12,14 +12,14 @@ Rêza rûniştinan li pey komeke xwendinê ya weşandî diçe: 陶磁器釉薬�
 Table: Şeş rûniştin
 Label: Şeş rûniştin
 
-| Rûniştin | Mijar                                                                        | Di Glazecalc de                       |
-| -------- | ---------------------------------------------------------------------------- | ------------------------------------- |
-| 1        | Madeyên xav, karên wan, plakeyên sêgoşeyî                                    | Madeyên xav, Tevlihevî (sêgoşeyî)     |
-| 2        | Kîmya: element, formûl, mol                                                  | Rûpela madeyekê                       |
-| 3        | Xwendina formula yekîtiyê{{en: unity formula}} (formula Seger), tabloya sîlîka–alûmînayê | Rûpela reçeteyê, nexşeya Stull        |
-| 4        | Ji reçeteyê ber bi formula yekîtiyê ve                                       | Formula yekîtiyê çawa tê hesabkirin   |
-| 5        | Ji formula yekîtiyê ber bi reçeteyê ve                                       | Li gorî armancê çareser bike          |
-| 6        | Laşê heriyê{{en: clay body}} û kêmasiyên glazeyê                             | Sînor, Bide ber hev                   |
+| Rûniştin | Mijar                                                                                    | Di Glazecalc de                     |
+| -------- | ---------------------------------------------------------------------------------------- | ----------------------------------- |
+| 1        | Madeyên xav, karên wan, plakeyên sêgoşeyî                                                | Madeyên xav, Tevlihevî (sêgoşeyî)   |
+| 2        | Kîmya: element, formûl, mol                                                              | Rûpela madeyekê                     |
+| 3        | Xwendina formula yekîtiyê{{en: unity formula}} (formula Seger), tabloya sîlîka–alûmînayê | Rûpela reçeteyê, nexşeya Stull      |
+| 4        | Ji reçeteyê ber bi formula yekîtiyê ve                                                   | Formula yekîtiyê çawa tê hesabkirin |
+| 5        | Ji formula yekîtiyê ber bi reçeteyê ve                                                   | Li gorî armancê çareser bike        |
+| 6        | Laşê heriyê{{en: clay body}} û kêmasiyên glazeyê                                         | Sînor, Bide ber hev                 |
 
 ### Çawa tê bikaranîn
 
@@ -55,12 +55,12 @@ Analîza her madeyê, ji arşîva madeyan a Glazecalc, oksîdên ku piştî pêj
 Table: Çar madeyên xav û tiştê ku tînin (ji sedî li gorî giraniyê, ji arşîva madeyan)
 Label: Çar madeyên xav
 
-| Made                 | SiO₂ | Al₂O₃ |   K₂O | Na₂O |   CaO |   LOI | Karê wê                                     |
-| -------------------- | ---: | ----: | ----: | ---: | ----: | ----: | ------------------------------------------- |
-| 福島長石 (feldspar)  | 65,4 | 19,53 | 10,76 | 3,77 |  0,49 |  0,18 | Helîner, bi alûmîna û sîlîkaya xwe ve      |
-| Tebeşîr (石灰石)     |    – |     – |     – |    – | 56,03 | 43,97 | Helîner (kalsiyûm)                          |
-| EPK Kaolîn           | 45,7 |  37,4 |  0,33 | 0,06 |  0,18 |  13,9 | Sabîtker: çavkaniya sereke ya alûmînayê     |
-| Sîlîka (珪石)        |  100 |     – |     – |    – |     – |     – | Çêkerê camê                                 |
+| Made                | SiO₂ | Al₂O₃ |   K₂O | Na₂O |   CaO |   LOI | Karê wê                                 |
+| ------------------- | ---: | ----: | ----: | ---: | ----: | ----: | --------------------------------------- |
+| 福島長石 (feldspar) | 65,4 | 19,53 | 10,76 | 3,77 |  0,49 |  0,18 | Helîner, bi alûmîna û sîlîkaya xwe ve   |
+| Tebeşîr (石灰石)    |    – |     – |     – |    – | 56,03 | 43,97 | Helîner (kalsiyûm)                      |
+| EPK Kaolîn          | 45,7 |  37,4 |  0,33 | 0,06 |  0,18 |  13,9 | Sabîtker: çavkaniya sereke ya alûmînayê |
+| Sîlîka (珪石)       |  100 |     – |     – |    – |     – |     – | Çêkerê camê                             |
 
 Feldspar{{en: feldspar}} bi tenê di SK 8 de dihele û dibe cameke hişk; tebeşîr bi tenê nahele; sîlîka bi tenê nahele. Dema tên tevlihevkirin, ji her yekê bi tenê gelekî çêtir dihelin. Tevliheviyeke sêgoşeyî nîşan dide ku li ku derê: nexşeya plakeyan a li jêr her sêyan bi gavên ~20% (18 ji 90) bi 10% kaolîn di her plakeyekê de diguhere.
 
@@ -199,11 +199,11 @@ Table: Kaxezê xebatê 3: rengdêrek di glazeyeke amade de
 Label: Kaxezê xebatê 3
 
 | Plake | Rengdêr (g ji bo 100 g) | Oksîdasyon: çawa xuya dike | Kêmkirin: çawa xuya dike |
-| ----- | ---------------------- | -------------------------- | ------------------------ |
-| 1     | 0                      |                            |                          |
-| 2     | 1                      |                            |                          |
-| 3     | 2                      |                            |                          |
-| 4     | 3                      |                            |                          |
+| ----- | ----------------------- | -------------------------- | ------------------------ |
+| 1     | 0                       |                            |                          |
+| 2     | 1                       |                            |                          |
+| 3     | 2                       |                            |                          |
+| 4     | 3                       |                            |                          |
 
 ### Kontrol
 
@@ -256,14 +256,14 @@ Ew formûla rûniştina 3yê ye.
 Table: Kaxezê xebatê 4: ji reçeteyê ber bi formula yekîtiyê ve
 Label: Kaxezê xebatê 4
 
-| Made       | Gram | K₂O | Na₂O | CaO | Al₂O₃ | SiO₂ |
-| ---------- | ---- | --- | ---- | --- | ----- | ---- |
-|            |      |     |      |     |       |      |
-|            |      |     |      |     |       |      |
-|            |      |     |      |     |       |      |
-|            |      |     |      |     |       |      |
-| Tevî       |      |     |      |     |       |      |
-| ÷ helîner  |      |     |      |     |       |      |
+| Made      | Gram | K₂O | Na₂O | CaO | Al₂O₃ | SiO₂ |
+| --------- | ---- | --- | ---- | --- | ----- | ---- |
+|           |      |     |      |     |       |      |
+|           |      |     |      |     |       |      |
+|           |      |     |      |     |       |      |
+|           |      |     |      |     |       |      |
+| Tevî      |      |     |      |     |       |      |
+| ÷ helîner |      |     |      |     |       |      |
 
 ### Kontrol
 
@@ -306,11 +306,11 @@ Table: Kaxezê xebatê 5: ji armancê ber bi reçeteyê ve
 Label: Kaxezê xebatê 5
 
 | Gav | Made | Ji bo kîjan oksîdî | Molên pêwîst | Gram | Her wiha tîne |
-| --- | ---- | ----------------- | ------------ | ---- | ------------- |
-| 1   |      |                   |              |      |               |
-| 2   |      |                   |              |      |               |
-| 3   |      |                   |              |      |               |
-| 4   |      |                   |              |      |               |
+| --- | ---- | ------------------ | ------------ | ---- | ------------- |
+| 1   |      |                    |              |      |               |
+| 2   |      |                    |              |      |               |
+| 3   |      |                    |              |      |               |
+| 4   |      |                    |              |      |               |
 
 ### Kontrol
 
@@ -342,13 +342,13 @@ Label: Kaxezê xebatê 5
 Table: Kêmasî, sedem û çareseriya yekem di formula yekîtiyê de
 Label: Kêmasî
 
-| Kêmasî                           | Sedema asayî                                      | Çareseriya yekem a ji bo ceribandinê               |
-| -------------------------------- | ------------------------------------------------- | -------------------------------------------------- |
-| Qelşên hûr                       | Glaze ji laşê heriyê zêdetir kêm dibe             | K₂O û Na₂O kêmtir; kalsiyûm, magnezya an boron zêdetir |
-| Qepaxbûn û perçebûn{{en: shivering}} | Glaze ji laşê heriyê gelekî kêmtir kêm dibe       | K₂O û Na₂O zêdetir                                 |
-| Herikîna jêr                     | Alûmîna pir kêm, an pir stûr                      | Alûmîna zêdetir; qateke teniktir                   |
-| Vekişîna glazeyê                 | Bîskwîta{{en: bisque}} bi toz, an qateke stûr a qelişî | Bîskwîtê paqij bikin; qateke teniktir             |
-| Kunikên derziyê                  | Bilbiloka gazê ya ku xwe negirt                   | Rawestandin{{en: hold}} li ser germahiya herî bilind; qateke teniktir |
+| Kêmasî                               | Sedema asayî                                           | Çareseriya yekem a ji bo ceribandinê                                  |
+| ------------------------------------ | ------------------------------------------------------ | --------------------------------------------------------------------- |
+| Qelşên hûr                           | Glaze ji laşê heriyê zêdetir kêm dibe                  | K₂O û Na₂O kêmtir; kalsiyûm, magnezya an boron zêdetir                |
+| Qepaxbûn û perçebûn{{en: shivering}} | Glaze ji laşê heriyê gelekî kêmtir kêm dibe            | K₂O û Na₂O zêdetir                                                    |
+| Herikîna jêr                         | Alûmîna pir kêm, an pir stûr                           | Alûmîna zêdetir; qateke teniktir                                      |
+| Vekişîna glazeyê                     | Bîskwîta{{en: bisque}} bi toz, an qateke stûr a qelişî | Bîskwîtê paqij bikin; qateke teniktir                                 |
+| Kunikên derziyê                      | Bilbiloka gazê ya ku xwe negirt                        | Rawestandin{{en: hold}} li ser germahiya herî bilind; qateke teniktir |
 
 [Lihevkirina glaze û heriyê û kêmasî](/guides/glazing-basics#fit-and-defects) her yekê rave dike, tevî ceribandina ava cemedê ji bo qelşên hûr. Firaxên bi qelşên hûr an bi qepaxbûn û perçebûnê ji bo xwarin an vexwarinê bi kar neynin.
 

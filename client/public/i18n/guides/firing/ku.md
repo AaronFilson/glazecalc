@@ -19,11 +19,11 @@ Hejmarên konîyan ji 022, ya herî sar, heta 42 diçin. Sifireke pêşîn rêze
 Table: Rêzeyên pêjandinê yên hevpar, ji bo konîyên xweragir li {{108 °F/h; 60 °C/h}}
 Label: Rêzeyên pêjandinê
 
-| Rêze             | Konî  |                      Germahî | Bikaranîna tîpîk                                       |
-| ---------------- | ----- | ---------------------------: | ------------------------------------------------------ |
+| Rêze             | Konî  |                        Germahî | Bikaranîna tîpîk                                                  |
+| ---------------- | ----- | -----------------------------: | ----------------------------------------------------------------- |
 | Pêjandina nizm   | 06–04 |  {{1828–1945 °F; 998–1063 °C}} | Glazeyên firaxên heriyê{{en: earthenware}}; bîskwît{{en: bisque}} |
-| Pêjandina navîn  | 5–6   | {{2167–2232 °F; 1186–1222 °C}} | Stoneware{{en: stoneware}} û porselena firina elektrîkê |
-| Pêjandina bilind | 9–10  | {{2300–2345 °F; 1260–1285 °C}} | Bi piranî stoneware û porselena bi firina gazê pêjandî |
+| Pêjandina navîn  | 5–6   | {{2167–2232 °F; 1186–1222 °C}} | Stoneware{{en: stoneware}} û porselena firina elektrîkê           |
+| Pêjandina bilind | 9–10  | {{2300–2345 °F; 1260–1285 °C}} | Bi piranî stoneware û porselena bi firina gazê pêjandî            |
 
 Dabînkerên li Brîtanya, Ewropa, Awistralya û Zelandaya Nû pir caran li şûna konîyê germahiyê bi °C didin: konîya herî nêzîk di tabloya li jêr de bibînin û wê bi konîyeke şahid{{en: witness cone}} piştrast bikin. Konîyên Seger û konîyên Staffordshire, rêzeyên kevn ên Ewropayê, divê neyê texmînkirin ku heman hejmarên Orton parve dikin, lewma ev rêber konîyên Orton bi kar tîne.
 
@@ -34,12 +34,12 @@ Dabînkerên li Brîtanya, Ewropa, Awistralya û Zelandaya Nû pir caran li şû
 Table: Rawestandineke li lûtkeyê bi qasî çi ye
 Label: Rawestandin û karê germahiyê
 
-| Rawestandin      | Bi qasî heman karê germahiyê wek               |
-| ---------------- | ---------------------------------------------- |
-| Nêzîkî 20 xulek  | Germahiyeke {{18 °F; 10 °C}} germtir           |
-| 40–60 xulek      | Germahiyeke {{36 °F; 20 °C}} germtir           |
-| Nêzîkî 2 saet    | Germahiyeke {{54 °F; 30 °C}} germtir           |
-| 4–6 saet         | Têr e ku konîyeke du hejmaran germtir xwar bike |
+| Rawestandin     | Bi qasî heman karê germahiyê wek                |
+| --------------- | ----------------------------------------------- |
+| Nêzîkî 20 xulek | Germahiyeke {{18 °F; 10 °C}} germtir            |
+| 40–60 xulek     | Germahiyeke {{36 °F; 20 °C}} germtir            |
+| Nêzîkî 2 saet   | Germahiyeke {{54 °F; 30 °C}} germtir            |
+| 4–6 saet        | Têr e ku konîyeke du hejmaran germtir xwar bike |
 
 Orton lê zêde dike ku rawestandineke 1–2 saetan «dibe ku bes be ji bo ku hejmara konîya din a germtir xwar bike».
 
@@ -52,12 +52,12 @@ Orton çar cureyan çêdike. Du li ser refê disekinin da ku nîşan bidin ka fi
 Table: Çar cureyên konîyên Orton
 Label: Cureyên konîyan
 
-| Cure            | Ji bo çi tê bikaranîn       | Çawa disekine                                                                                   |
-| --------------- | --------------------------- | ----------------------------------------------------------------------------------------------- |
-| Xweragir        | Konîya şahid li ser refê    | Bingeheke çêkirî bilindahiyê, 1¾ înç (44 mm), û xwarbûna 8° diyar dike; pêdivî bi girtikê nîne |
-| Mezin           | Konîya şahid li ser refê    | Di plakayekê an perçeyekî heriyê de tê danîn ku tam 2 înç (51 mm) xuya bike, 8° ji tîkî xwar   |
-| Biçûk (junior)  | Kiln-Sitter                 | Li ser piştgirên sitterê dirêj dibe; ger li ser refekê were danîn 15/16 înç (24 mm) xuya dike  |
-| Şivik           | Kiln-Sitter                 | Heman toz wek konîyên biçûk, di şiklê şivikeke yeksan de                                        |
+| Cure           | Ji bo çi tê bikaranîn    | Çawa disekine                                                                                  |
+| -------------- | ------------------------ | ---------------------------------------------------------------------------------------------- |
+| Xweragir       | Konîya şahid li ser refê | Bingeheke çêkirî bilindahiyê, 1¾ înç (44 mm), û xwarbûna 8° diyar dike; pêdivî bi girtikê nîne |
+| Mezin          | Konîya şahid li ser refê | Di plakayekê an perçeyekî heriyê de tê danîn ku tam 2 înç (51 mm) xuya bike, 8° ji tîkî xwar   |
+| Biçûk (junior) | Kiln-Sitter              | Li ser piştgirên sitterê dirêj dibe; ger li ser refekê were danîn 15/16 înç (24 mm) xuya dike  |
+| Şivik          | Kiln-Sitter              | Heman toz wek konîyên biçûk, di şiklê şivikeke yeksan de                                       |
 
 Bilindahî girîng e: cudahiyeke ¼ înç (6 mm) di bilindahiya konîyeke mezin de «dikare bibe sedema cudahiyeke ji nîv konî zêdetir di xwarbûnê de». Konî xera nabin û kevn nabin, û hilanîna di cihê şil de bandorê li wan nake.
 
@@ -87,31 +87,31 @@ Table: Konîyên xweragir ên Orton: germahiya ku her yek tê de xwar dibe, li g
 Label: Tabloya konîyên Orton
 
 | Konî | Hêdî, {{27 °F/h; 15 °C/h}} | Navîn, {{108 °F/h; 60 °C/h}} | Bilez, {{270 °F/h; 150 °C/h}} |
-| ---- | -------------------------: | ----------------------------: | ----------------------------: |
-| 022  |                          – |           {{1087 °F; 586 °C}} |           {{1094 °F; 590 °C}} |
-| 018  |        {{1267 °F; 686 °C}} |           {{1319 °F; 715 °C}} |           {{1353 °F; 734 °C}} |
-| 015  |        {{1382 °F; 750 °C}} |           {{1456 °F; 791 °C}} |           {{1504 °F; 818 °C}} |
-| 010  |        {{1636 °F; 891 °C}} |           {{1657 °F; 903 °C}} |           {{1679 °F; 915 °C}} |
-| 08   |        {{1692 °F; 922 °C}} |           {{1728 °F; 942 °C}} |           {{1753 °F; 956 °C}} |
-| 07   |        {{1764 °F; 962 °C}} |           {{1789 °F; 976 °C}} |           {{1809 °F; 987 °C}} |
-| 06   |        {{1798 °F; 981 °C}} |           {{1828 °F; 998 °C}} |          {{1855 °F; 1013 °C}} |
-| 05   |       {{1870 °F; 1021 °C}} |          {{1888 °F; 1031 °C}} |          {{1911 °F; 1044 °C}} |
-| 04   |       {{1915 °F; 1046 °C}} |          {{1945 °F; 1063 °C}} |          {{1971 °F; 1077 °C}} |
-| 03   |       {{1960 °F; 1071 °C}} |          {{1987 °F; 1086 °C}} |          {{2019 °F; 1104 °C}} |
-| 02   |       {{1972 °F; 1078 °C}} |          {{2016 °F; 1102 °C}} |          {{2052 °F; 1122 °C}} |
-| 01   |       {{1999 °F; 1093 °C}} |          {{2046 °F; 1119 °C}} |          {{2080 °F; 1138 °C}} |
-| 1    |       {{2028 °F; 1109 °C}} |          {{2079 °F; 1137 °C}} |          {{2109 °F; 1154 °C}} |
-| 4    |       {{2086 °F; 1141 °C}} |          {{2124 °F; 1162 °C}} |          {{2161 °F; 1183 °C}} |
-| 5    |       {{2118 °F; 1159 °C}} |          {{2167 °F; 1186 °C}} |          {{2205 °F; 1207 °C}} |
-| 6    |       {{2165 °F; 1185 °C}} |          {{2232 °F; 1222 °C}} |          {{2269 °F; 1243 °C}} |
-| 7    |       {{2194 °F; 1201 °C}} |          {{2262 °F; 1239 °C}} |          {{2295 °F; 1257 °C}} |
-| 8    |       {{2212 °F; 1211 °C}} |          {{2280 °F; 1249 °C}} |          {{2320 °F; 1271 °C}} |
-| 9    |       {{2235 °F; 1224 °C}} |          {{2300 °F; 1260 °C}} |          {{2336 °F; 1280 °C}} |
-| 10   |       {{2284 °F; 1251 °C}} |          {{2345 °F; 1285 °C}} |          {{2381 °F; 1305 °C}} |
-| 11   |       {{2322 °F; 1272 °C}} |          {{2361 °F; 1294 °C}} |          {{2399 °F; 1315 °C}} |
-| 12   |       {{2345 °F; 1285 °C}} |          {{2383 °F; 1306 °C}} |          {{2419 °F; 1326 °C}} |
-| 13   |       {{2390 °F; 1310 °C}} |          {{2428 °F; 1331 °C}} |          {{2458 °F; 1348 °C}} |
-| 14   |       {{2464 °F; 1351 °C}} |          {{2489 °F; 1365 °C}} |          {{2523 °F; 1384 °C}} |
+| ---- | -------------------------: | ---------------------------: | ----------------------------: |
+| 022  |                          – |          {{1087 °F; 586 °C}} |           {{1094 °F; 590 °C}} |
+| 018  |        {{1267 °F; 686 °C}} |          {{1319 °F; 715 °C}} |           {{1353 °F; 734 °C}} |
+| 015  |        {{1382 °F; 750 °C}} |          {{1456 °F; 791 °C}} |           {{1504 °F; 818 °C}} |
+| 010  |        {{1636 °F; 891 °C}} |          {{1657 °F; 903 °C}} |           {{1679 °F; 915 °C}} |
+| 08   |        {{1692 °F; 922 °C}} |          {{1728 °F; 942 °C}} |           {{1753 °F; 956 °C}} |
+| 07   |        {{1764 °F; 962 °C}} |          {{1789 °F; 976 °C}} |           {{1809 °F; 987 °C}} |
+| 06   |        {{1798 °F; 981 °C}} |          {{1828 °F; 998 °C}} |          {{1855 °F; 1013 °C}} |
+| 05   |       {{1870 °F; 1021 °C}} |         {{1888 °F; 1031 °C}} |          {{1911 °F; 1044 °C}} |
+| 04   |       {{1915 °F; 1046 °C}} |         {{1945 °F; 1063 °C}} |          {{1971 °F; 1077 °C}} |
+| 03   |       {{1960 °F; 1071 °C}} |         {{1987 °F; 1086 °C}} |          {{2019 °F; 1104 °C}} |
+| 02   |       {{1972 °F; 1078 °C}} |         {{2016 °F; 1102 °C}} |          {{2052 °F; 1122 °C}} |
+| 01   |       {{1999 °F; 1093 °C}} |         {{2046 °F; 1119 °C}} |          {{2080 °F; 1138 °C}} |
+| 1    |       {{2028 °F; 1109 °C}} |         {{2079 °F; 1137 °C}} |          {{2109 °F; 1154 °C}} |
+| 4    |       {{2086 °F; 1141 °C}} |         {{2124 °F; 1162 °C}} |          {{2161 °F; 1183 °C}} |
+| 5    |       {{2118 °F; 1159 °C}} |         {{2167 °F; 1186 °C}} |          {{2205 °F; 1207 °C}} |
+| 6    |       {{2165 °F; 1185 °C}} |         {{2232 °F; 1222 °C}} |          {{2269 °F; 1243 °C}} |
+| 7    |       {{2194 °F; 1201 °C}} |         {{2262 °F; 1239 °C}} |          {{2295 °F; 1257 °C}} |
+| 8    |       {{2212 °F; 1211 °C}} |         {{2280 °F; 1249 °C}} |          {{2320 °F; 1271 °C}} |
+| 9    |       {{2235 °F; 1224 °C}} |         {{2300 °F; 1260 °C}} |          {{2336 °F; 1280 °C}} |
+| 10   |       {{2284 °F; 1251 °C}} |         {{2345 °F; 1285 °C}} |          {{2381 °F; 1305 °C}} |
+| 11   |       {{2322 °F; 1272 °C}} |         {{2361 °F; 1294 °C}} |          {{2399 °F; 1315 °C}} |
+| 12   |       {{2345 °F; 1285 °C}} |         {{2383 °F; 1306 °C}} |          {{2419 °F; 1326 °C}} |
+| 13   |       {{2390 °F; 1310 °C}} |         {{2428 °F; 1331 °C}} |          {{2458 °F; 1348 °C}} |
+| 14   |       {{2464 °F; 1351 °C}} |         {{2489 °F; 1365 °C}} |          {{2523 °F; 1384 °C}} |
 
 Xêzek hejmareke ku Orton nade nîşan dide: di tabloya wê de bi wê lezê ji bo konîyên herî sar tu hejmar nîne.
 
@@ -146,11 +146,11 @@ Sondaj hewaya li nêzîkî dîwar dixwîne, ne firaxên heriyê. Ger pêjandin j
 Table: Koma sê konîyan
 Label: Koma sê konîyan
 
-| Konî     | Kîjan hejmar                        | Bîskwîta konî 04 | Glazeya konî 6 | Dema ku xwar dibe                    |
-| -------- | ----------------------------------- | ---------------- | -------------- | ------------------------------------ |
-| Rêber    | Hejmarekê sartir ji armancê         | 05               | 5              | Firaxên heriyê nêzîkî gihîştinê ne  |
-| Pêjandin | Armanc                              | 04               | 6              | Pêjandin di xala rast de ye          |
-| Parêzger | Hejmarekê germtir                   | 03               | 7              | Pêjandin pir dûr çûye                |
+| Konî     | Kîjan hejmar                | Bîskwîta konî 04 | Glazeya konî 6 | Dema ku xwar dibe                  |
+| -------- | --------------------------- | ---------------- | -------------- | ---------------------------------- |
+| Rêber    | Hejmarekê sartir ji armancê | 05               | 5              | Firaxên heriyê nêzîkî gihîştinê ne |
+| Pêjandin | Armanc                      | 04               | 6              | Pêjandin di xala rast de ye        |
+| Parêzger | Hejmarekê germtir           | 03               | 7              | Pêjandin pir dûr çûye              |
 
 ### Konîyên xweragir an plakayek
 
@@ -205,11 +205,11 @@ Gelek sitter, tevî modelên LT yên Dawson, xwedî **demjimêra sînor** in: sa
 Table: Demjimêra sînor çiqas dirêj were mîhengkirin
 Label: Mîhengên demjimêra sînor
 
-| Çavkanî   | Mîheng                                                                                                                            |
-| --------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Çavkanî   | Mîheng                                                                                                                                            |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Dawson    | ½ saetê ji dema pêjandinê ya tê payîn dirêjtir heta ku hûn firinê nas bikin, piştre ¼ saetê dirêjtir; tu carî ji 20 saetan zêdetir nemîheng bikin |
-| L&L       | Cara yekem pir bilind, dema ku pêjandin digire binivîsin; piştî wê, nêzîkî 1 saetê dirêjtir                                       |
-| Bracker's | 30 xulek heta 1 saetê ji dema pêjandinê dirêjtir                                                                                  |
+| L&L       | Cara yekem pir bilind, dema ku pêjandin digire binivîsin; piştî wê, nêzîkî 1 saetê dirêjtir                                                       |
+| Bracker's | 30 xulek heta 1 saetê ji dema pêjandinê dirêjtir                                                                                                  |
 
 > [!NOTE]
 > Xala me ya destpêkê: cara yekem comerd (di nav 20 saetên nîşankerê de), piştre ½ heta 1 saetê ji dema ku we tomar kiriye dirêjtir. Demjimêr her wiha ji we re dibêje ka pêjandinê çiqas girt: li ser 7 mîhengkirî û li 1 qediyayî tê wateya 6 saetan.
@@ -221,12 +221,12 @@ Piştî her pêjandinê, konîya sitterê li kêleka konîyên refê bixwînin.
 Table: Xwendina sitterê piştî pêjandinê
 Label: Pirsgirêkên Kiln-Sitter
 
-| Tiştê ku hûn dibînin                               | Sedema muhtemel                                                                                                | Çi bikin                                                           |
-| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| Sitter girt, konîya pêjandinê ya refê kêm-xwarbûyî | Sitter ji refê germtir xebitî (ew li nêzîkî dîwar rûdine)                                                      | Konîyekê germtir di sitterê de, an beşa stûrtir di bin şivikê de   |
-| Konîya sitterê gelekî ji 90° derbas bû û daket     | Firin li nêzîkî dawiyê pir zû bilind bû                                                                        | Mîhengên bişkokan daxin, da ku bilindbûn hêdîtir be (Dawson)       |
+| Tiştê ku hûn dibînin                               | Sedema muhtemel                                                                                                   | Çi bikin                                                                           |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Sitter girt, konîya pêjandinê ya refê kêm-xwarbûyî | Sitter ji refê germtir xebitî (ew li nêzîkî dîwar rûdine)                                                         | Konîyekê germtir di sitterê de, an beşa stûrtir di bin şivikê de                   |
+| Konîya sitterê gelekî ji 90° derbas bû û daket     | Firin li nêzîkî dawiyê pir zû bilind bû                                                                           | Mîhengên bişkokan daxin, da ku bilindbûn hêdîtir be (Dawson)                       |
 | Konîya sitterê xwar nebû, an heliya û bû gogek     | Sitter bi xwe: mîhengkirina xerab, şivikeke xwarbûyî an zingarî, an tiştek di nav lûleyê de an li ber wê asê bûye | Berî ku dîsa bipêjin sitterê li gorî pirtûka bikaranînê ya wê kontrol û rast bikin |
-| Her carê zû an dereng                              | Ji mîhengê derketî, an şivikeke kevn                                                                           | Bi pîvana pêjandinê kontrol bikin; plakaya tetikê bilivînin        |
+| Her carê zû an dereng                              | Ji mîhengê derketî, an şivikeke kevn                                                                              | Bi pîvana pêjandinê kontrol bikin; plakaya tetikê bilivînin                        |
 
 Ji bo kontrolkirina mîhengê, Dawson **pîvaneke pêjandinê** bi kar tîne ku şivikê li cihê ku konîyeke bi temamî xwarbûyî dihêle digire; hingê divê li çeng «valahiya 1/16 înç» (nêzîkî 1,6 mm) hebe. Her 30 pêjandinan wê kontrol bikin. Rêgeza Ceramics Monthly: ger firin zû bigire, plakaya tetikê hinekî ber bi jor ve bilivînin; ger dereng be, hinekî ber bi jêr ve bilivînin. Sitter çi bike bila bike, «Her tim ji konîyên biçûk ên sitterê zêdetir baweriya xwe bi konîyên şahid{{en: witness cone}} ên mezin bînin.»
 
@@ -260,26 +260,26 @@ Orton xwarbûnê wek rûyê saetekê dixwîne. Konîyeke nexwarbûyî ber bi jor
 Table: Xwendina koma sê konîyan piştî pêjandinê (mînak: konîyên 5, 6 û 7 ji bo glazeyeke konî 6)
 Label: Xwendina koma sê konîyan
 
-| Tiştê ku hûn dibînin                                                                | Çi tê wateyê                                                         |
-| ----------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| Konî 5 ketî; serê konî 6 bi bingeha xwe re hember an hinekî nizmtir; konî 7 tîk an tenê xwarbûyî | Li ser armancê: gihîştiye konî 6                                     |
-| Konî 5 xwarbûyî; konî 6 tenê nîvçî, li saet 2 an 3, an tîk                          | Kêm-pêjandî: pêjandin pir zû rawestiya                               |
-| Heta konî 5 jî hema hema neliviye                                                  | Gelekî kêm-pêjandî, bi konîyekê an zêdetir                           |
-| Konîyên 5 û 6 pehn bûne; konî 7 xwarbûyî                                            | Zêde-pêjandî: «we têkiliya herî baş a dem-germahiyê derbas kiriye»  |
-| Her sê daketine pehn an heliyane ser plakayê                                        | Bi giranî zêde-pêjandî; berî pêjandina din sitter û demjimêrê kontrol bikin |
-| Konîyên keskî, an bîskwîta{{en: bisque}} gewr                                        | Hewakêşana xerab, an pêjandina pir bilez                            |
-| Koma jorîn ji ya jêrîn zêdetir xwar bûye                                            | Firineke neyeksan; cudahiya yek konîyê asayî ye                      |
+| Tiştê ku hûn dibînin                                                                             | Çi tê wateyê                                                                |
+| ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- |
+| Konî 5 ketî; serê konî 6 bi bingeha xwe re hember an hinekî nizmtir; konî 7 tîk an tenê xwarbûyî | Li ser armancê: gihîştiye konî 6                                            |
+| Konî 5 xwarbûyî; konî 6 tenê nîvçî, li saet 2 an 3, an tîk                                       | Kêm-pêjandî: pêjandin pir zû rawestiya                                      |
+| Heta konî 5 jî hema hema neliviye                                                                | Gelekî kêm-pêjandî, bi konîyekê an zêdetir                                  |
+| Konîyên 5 û 6 pehn bûne; konî 7 xwarbûyî                                                         | Zêde-pêjandî: «we têkiliya herî baş a dem-germahiyê derbas kiriye»          |
+| Her sê daketine pehn an heliyane ser plakayê                                                     | Bi giranî zêde-pêjandî; berî pêjandina din sitter û demjimêrê kontrol bikin |
+| Konîyên keskî, an bîskwîta{{en: bisque}} gewr                                                    | Hewakêşana xerab, an pêjandina pir bilez                                    |
+| Koma jorîn ji ya jêrîn zêdetir xwar bûye                                                         | Firineke neyeksan; cudahiya yek konîyê asayî ye                             |
 
 ### Guherandina cara din
 
 Table: Cara din çi were guherandin
 Label: Guherandina pêjandina din
 
-| Konîyan got                              | Kiln-Sitter                                                                                                              | Kontrolker                                                                                                                         |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
-| Kêm-pêjandî                              | Konîyekê germtir di sitterê de, an beşa stûrtir di bin şivikê de                                                         | Guherandina konîyê bi kar bînin da ku hinekî germtir bipêjin, an rawestandineke{{en: hold}} kurt lê zêde bikin (nêzîkî 20 xulek bi qasî {{18 °F; 10 °C}} lûtke ye) |
-| Zêde-pêjandî                             | Konîyekê sartir, an beşa ziravtir di bin şivikê de; ger konîya sitterê gelekî ji 90° derbas bû û daket, mîhengên bişkokan daxin | Guherandina konîyê bi kar bînin da ku hinekî sartir bipêjin, an rawestandinê kurt bikin an rakin                                    |
-| Jor û jêr ji konîyekê zêdetir cuda ne    | Şêwaza bişkokan biguherînin (li jêr Firinên bi destan bi hûrgulî binêrin)                                                | Cihê sartir siviktir bar bikin; pirtûka bikaranînê ya xwe bişopînin                                                                |
+| Konîyan got                           | Kiln-Sitter                                                                                                                     | Kontrolker                                                                                                                                                         |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Kêm-pêjandî                           | Konîyekê germtir di sitterê de, an beşa stûrtir di bin şivikê de                                                                | Guherandina konîyê bi kar bînin da ku hinekî germtir bipêjin, an rawestandineke{{en: hold}} kurt lê zêde bikin (nêzîkî 20 xulek bi qasî {{18 °F; 10 °C}} lûtke ye) |
+| Zêde-pêjandî                          | Konîyekê sartir, an beşa ziravtir di bin şivikê de; ger konîya sitterê gelekî ji 90° derbas bû û daket, mîhengên bişkokan daxin | Guherandina konîyê bi kar bînin da ku hinekî sartir bipêjin, an rawestandinê kurt bikin an rakin                                                                   |
+| Jor û jêr ji konîyekê zêdetir cuda ne | Şêwaza bişkokan biguherînin (li jêr Firinên bi destan bi hûrgulî binêrin)                                                       | Cihê sartir siviktir bar bikin; pirtûka bikaranînê ya xwe bişopînin                                                                                                |
 
 **Guherandina konîyê** mîhengeke kontrolker e ku germahiya wê ji bo konîyekê ber bi jor an jêr ve dilivîne da ku bi tiştê ku konîyên we yên şahid{{en: witness cone}} nîşan didin re li hev bike. Her koma pêjandî biparêzin û binivîsin ka her yek çawa xwar bûye (li jêr Piştî pêjandinê binêrin).
 
@@ -391,16 +391,16 @@ Av dema ku dibe buxar ji hezar qatî zêdetir fireh dibe, lewma divê firaxên �
 Table: Dema ku bîskwît germ dibe çi diqewime
 Label: Di bîskwîtê de çi diqewime
 
-|                              Germahî | Çi diqewime                                                          |
-| -----------------------------------: | -------------------------------------------------------------------- |
-|           {{300–500 °F; 149–260 °C}} | Girêder dişewitin û diçin                                            |
-|             Nêzîkî {{450 °F; 232 °C}} | Madeyên organîk dest bi şewitandinê dikin                            |
-|             Heta {{700 °F; 371 °C}}  | Av heta ku ji vê germahiyê derbas bibe ji heriyê derdikeve           |
-|          {{842–1022 °F; 450–550 °C}} | Ava bi awayekî kîmyewî girêdayî ji heriyê derdikeve                  |
-|                  {{1063 °F; 573 °C}} | Veguherîna kwartzê: sîlîkaya{{en: silica}} di heriyê de ji nişka ve fireh dibe |
-|            Li ser {{1112 °F; 600 °C}} | Kukurt dişewite û derdikeve                                          |
-| Heta {{1200–1400 °F; 649–760 °C}}    | Karbona xwezayî dişewite û diçe; divê ev berî sorbûna germê biqede  |
-|            Li ser {{1544 °F; 840 °C}} | Karbonata kalsiyûmê hildiweşe                                        |
+|                           Germahî | Çi diqewime                                                                    |
+| --------------------------------: | ------------------------------------------------------------------------------ |
+|        {{300–500 °F; 149–260 °C}} | Girêder dişewitin û diçin                                                      |
+|         Nêzîkî {{450 °F; 232 °C}} | Madeyên organîk dest bi şewitandinê dikin                                      |
+|           Heta {{700 °F; 371 °C}} | Av heta ku ji vê germahiyê derbas bibe ji heriyê derdikeve                     |
+|       {{842–1022 °F; 450–550 °C}} | Ava bi awayekî kîmyewî girêdayî ji heriyê derdikeve                            |
+|               {{1063 °F; 573 °C}} | Veguherîna kwartzê: sîlîkaya{{en: silica}} di heriyê de ji nişka ve fireh dibe |
+|        Li ser {{1112 °F; 600 °C}} | Kukurt dişewite û derdikeve                                                    |
+| Heta {{1200–1400 °F; 649–760 °C}} | Karbona xwezayî dişewite û diçe; divê ev berî sorbûna germê biqede             |
+|        Li ser {{1544 °F; 840 °C}} | Karbonata kalsiyûmê hildiweşe                                                  |
 
 **Veguherîna kwartzê{{en: quartz inversion}}** guherîna ji nişka ve ya mezinahiya sîlîkayê di heriyê de li {{1063 °F; 573 °C}} e: di dema bilindbûnê de fireh dibe û di dema daketinê de kêm dibe. Slow Bisque ya L&L di navbera {{1000 °F; 538 °C}} û {{1100 °F; 593 °C}} de tê re hêdî dibe. Digitalfire ev yek «ji bo pêjandinên bîskwîtê nehewce» dît, û Ceramics Monthly dibêje ew bi piranî dema sarkirina firaxên tîj girîng e. Hêdîkirin hindik lêçûn e, lewma pêşniyara me ew e ku hûn wê ji bo parçeyên stûr bihêlin.
 
@@ -410,11 +410,11 @@ Label: Di bîskwîtê de çi diqewime
 
 Table: Germahiyên pêşgermkirina hêdî
 
-| Çavkanî          | Pêşgermkirina hêdî                                                                          |
-| ---------------- | ------------------------------------------------------------------------------------------- |
-| Ceramics Monthly | Hema berî kelînê; wek mînak, bilindbûn bi leza {{25 °F/h; 14 °C/h}} ji bo 4–6 saetan        |
-| Pêşgermkirina L&L | Rawestandin{{en: hold}} li {{150–200 °F; 66–93 °C}}                                         |
-| Digitalfire      | Rawestandin li {{250 °F; 121 °C}}, ji ber ku rawestandina di bin kelînê de «hemû avê dernaxe» |
+| Çavkanî           | Pêşgermkirina hêdî                                                                            |
+| ----------------- | --------------------------------------------------------------------------------------------- |
+| Ceramics Monthly  | Hema berî kelînê; wek mînak, bilindbûn bi leza {{25 °F/h; 14 °C/h}} ji bo 4–6 saetan          |
+| Pêşgermkirina L&L | Rawestandin{{en: hold}} li {{150–200 °F; 66–93 °C}}                                           |
+| Digitalfire       | Rawestandin li {{250 °F; 121 °C}}, ji ber ku rawestandina di bin kelînê de «hemû avê dernaxe» |
 
 > [!NOTE]
 > Xala me ya destpêkê: hêdî bilind bibin heta ne zêdetirî nêzîkî {{250 °F; 121 °C}}, û rawestin heta ku neynika li ber qula hewayê paqij bimîne. Ji bo firaxên stûr an şil tevahiya şevê rawestin.
@@ -428,25 +428,25 @@ Table: Germahiyên pêşgermkirina hêdî
 Table: Mîhengên amade yên bîskwîtê yên L&L û Bartlett
 Label: Mîhengên amade yên bîskwîtê
 
-| Beş                          |                                             Bilind bibe heta |            Slow Bisque |            Fast Bisque |
-| ---------------------------- | -----------------------------------------------------------: | ---------------------: | ---------------------: |
-| 1                            |                                           {{250 °F; 121 °C}} |   {{80 °F/h; 44 °C/h}} |  {{120 °F/h; 67 °C/h}} |
-| 2                            |                                          {{1000 °F; 538 °C}} | {{200 °F/h; 111 °C/h}} | {{300 °F/h; 167 °C/h}} |
-| 3                            |                                          {{1100 °F; 593 °C}} |  {{100 °F/h; 56 °C/h}} |  {{150 °F/h; 83 °C/h}} |
-| 4                            | {{250 °F; 139 °C}} di bin lûtkeyê de: {{1676 °F; 913 °C}} ji bo konî 04 | {{180 °F/h; 100 °C/h}} | {{180 °F/h; 100 °C/h}} |
-| 5                            |                                                      Lûtke   |   {{80 °F/h; 44 °C/h}} |  {{108 °F/h; 60 °C/h}} |
-| Dema germkirinê, firina vala |                                                              | Nêzîkî 13 saet an zêdetir |    Nêzîkî 10–11½ saet |
+| Beş                          |                                                        Bilind bibe heta |               Slow Bisque |            Fast Bisque |
+| ---------------------------- | ----------------------------------------------------------------------: | ------------------------: | ---------------------: |
+| 1                            |                                                      {{250 °F; 121 °C}} |      {{80 °F/h; 44 °C/h}} |  {{120 °F/h; 67 °C/h}} |
+| 2                            |                                                     {{1000 °F; 538 °C}} |    {{200 °F/h; 111 °C/h}} | {{300 °F/h; 167 °C/h}} |
+| 3                            |                                                     {{1100 °F; 593 °C}} |     {{100 °F/h; 56 °C/h}} |  {{150 °F/h; 83 °C/h}} |
+| 4                            | {{250 °F; 139 °C}} di bin lûtkeyê de: {{1676 °F; 913 °C}} ji bo konî 04 |    {{180 °F/h; 100 °C/h}} | {{180 °F/h; 100 °C/h}} |
+| 5                            |                                                                   Lûtke |      {{80 °F/h; 44 °C/h}} |  {{108 °F/h; 60 °C/h}} |
+| Dema germkirinê, firina vala |                                                                         | Nêzîkî 13 saet an zêdetir |     Nêzîkî 10–11½ saet |
 
 Demên L&L «ji bo firinên vala yên herî bilez ên mumkin» in; firineke barkirî dikare heta çar qatan dirêjtir bigire, û her rawestandina ku hûn lê zêde dikin karê germahiyê{{en: heatwork}} yê zêde ye ku mîhengên amade hesab nakin. L&L Slow Bisque, bi pêşgermkirineke 2–3 saet an dirêjtir, ji bo parçeyên mezin an şil pêşniyar dike, û li dijî pêjandina bilez hişyariyê dide, ku «dikare bibe sedema kêmasiyan wek kunikên derziyê{{en: pinholes}}, qelşbûn û şewitandina nebes a madeyên organîk».
 
 Table: Bîskwîta BQ1000 a Digitalfire, heta nêzîkî konî 06
 Label: Digitalfire BQ1000
 
-| Gav |                   Lez |               Armanc | Rawestandin                                        |
-| --- | --------------------: | -------------------: | -------------------------------------------------- |
-| 1   | {{306 °F/h; 170 °C/h}} |   {{248 °F; 120 °C}} | 60 xulek; heta 10 saetan ji bo firaxên giran       |
-| 2   | {{306 °F/h; 170 °C/h}} |  {{1733 °F; 945 °C}} | Tune                                               |
-| 3   |  {{108 °F/h; 60 °C/h}} | {{1832 °F; 1000 °C}} | 15 xulek                                           |
+| Gav |                    Lez |               Armanc | Rawestandin                                  |
+| --- | ---------------------: | -------------------: | -------------------------------------------- |
+| 1   | {{306 °F/h; 170 °C/h}} |   {{248 °F; 120 °C}} | 60 xulek; heta 10 saetan ji bo firaxên giran |
+| 2   | {{306 °F/h; 170 °C/h}} |  {{1733 °F; 945 °C}} | Tune                                         |
+| 3   |  {{108 °F/h; 60 °C/h}} | {{1832 °F; 1000 °C}} | 15 xulek                                     |
 
 BQ1000 nêzîkî 7 saet û 44 xulekan digire. Nivîskarê wê heta {{500 °F/h; 278 °C/h}} ji bo firaxên tenik û hişk baş dibîne, û gava dawîn hêdî dike da ku germahiyê di nav barê de yeksan bike.
 
@@ -473,21 +473,21 @@ Firineke bi destan heman planê bi destan dişopîne: bi qapaxê vekirî û qul�
 Table: Mîhengên amade yên glazeyê yên L&L û Bartlett
 Label: Mîhengên amade yên glazeyê
 
-| Beş                          |                              Bilind bibe heta |             Slow Glaze |             Fast Glaze |
-| ---------------------------- | --------------------------------------------: | ---------------------: | ---------------------: |
-| 1                            |                            {{250 °F; 121 °C}} |  {{150 °F/h; 83 °C/h}} |       Gava cuda nîne   |
-| 2                            |            {{250 °F; 139 °C}} di bin lûtkeyê de | {{400 °F/h; 222 °C/h}} | {{570 °F/h; 317 °C/h}} |
-| 3                            |                                       Lûtke   |  {{120 °F/h; 67 °C/h}} | {{200 °F/h; 111 °C/h}} |
-| Dema germkirinê, firina vala |                                               |      Nêzîkî 6½–7½ saet |        Nêzîkî 3–4 saet |
+| Beş                          |                     Bilind bibe heta |             Slow Glaze |             Fast Glaze |
+| ---------------------------- | -----------------------------------: | ---------------------: | ---------------------: |
+| 1                            |                   {{250 °F; 121 °C}} |  {{150 °F/h; 83 °C/h}} |         Gava cuda nîne |
+| 2                            | {{250 °F; 139 °C}} di bin lûtkeyê de | {{400 °F/h; 222 °C/h}} | {{570 °F/h; 317 °C/h}} |
+| 3                            |                                Lûtke |  {{120 °F/h; 67 °C/h}} | {{200 °F/h; 111 °C/h}} |
+| Dema germkirinê, firina vala |                                      |      Nêzîkî 6½–7½ saet |        Nêzîkî 3–4 saet |
 
 Table: Cihê ku beşên 2 û 3 lê diqedin, li gorî konîyê (L&L û Bartlett)
 Label: Armancên mîhengên amade
 
-| Konî |        Beşa 2 diqede |                 Lûtke |
-| ---- | -------------------: | --------------------: |
-| 06   |  {{1569 °F; 854 °C}} |   {{1819 °F; 993 °C}} |
-| 04   |  {{1676 °F; 913 °C}} |  {{1926 °F; 1052 °C}} |
-| 6    | {{1982 °F; 1083 °C}} |  {{2232 °F; 1222 °C}} |
+| Konî |        Beşa 2 diqede |                Lûtke |
+| ---- | -------------------: | -------------------: |
+| 06   |  {{1569 °F; 854 °C}} |  {{1819 °F; 993 °C}} |
+| 04   |  {{1676 °F; 913 °C}} | {{1926 °F; 1052 °C}} |
+| 6    | {{1982 °F; 1083 °C}} | {{2232 °F; 1222 °C}} |
 
 Slow Glaze vebijarka destpêkê ya ewletir e, li gorî hişyariya L&L ya derbarê pêjandina bilez de. Ger hûn li lûtkeyê rawestandineke{{en: hold}} ji 5–10 xulekan dirêjtir lê zêde bikin, L&L dibêje armancê an guherandina konîyê (offset) li gorî wê daxin, û destnîşan dike ku «Rawestandina di germahiyên bilind de xurana têlên germkirinê û termokuplê leztir dike.»
 
@@ -498,12 +498,12 @@ Glazeyên pêjandina navîn carinan bi **kunikên derziyê{{en: pinholes}}** (ku
 Table: Digitalfire PLC6DS, daxistin û rawestandina konî 6
 Label: Digitalfire PLC6DS
 
-| Gav |                            Lez |               Armanc | Rawestandin                                          |
-| --- | -----------------------------: | -------------------: | ---------------------------------------------------- |
-| 1   |          {{108 °F/h; 60 °C/h}} |   {{250 °F; 121 °C}} | 60 xulek                                             |
-| 2   |         {{350 °F/h; 194 °C/h}} | {{2100 °F; 1148 °C}} | Vebijarkî 30 xulek, ji bo paqijkirina ewrên bilbilokan |
-| 3   |          {{108 °F/h; 60 °C/h}} | {{2200 °F; 1204 °C}} | 10 xulek; di firinên mezin de dirêjtir               |
-| 4   | Daxistin bi {{900 °F/h; 500 °C/h}} | {{2100 °F; 1148 °C}} | 30 xulek                                             |
+| Gav |                                Lez |               Armanc | Rawestandin                                            |
+| --- | ---------------------------------: | -------------------: | ------------------------------------------------------ |
+| 1   |              {{108 °F/h; 60 °C/h}} |   {{250 °F; 121 °C}} | 60 xulek                                               |
+| 2   |             {{350 °F/h; 194 °C/h}} | {{2100 °F; 1148 °C}} | Vebijarkî 30 xulek, ji bo paqijkirina ewrên bilbilokan |
+| 3   |              {{108 °F/h; 60 °C/h}} | {{2200 °F; 1204 °C}} | 10 xulek; di firinên mezin de dirêjtir                 |
+| 4   | Daxistin bi {{900 °F/h; 500 °C/h}} | {{2100 °F; 1148 °C}} | 30 xulek                                               |
 
 PLC6DS nêzîkî 9 saet û 36 xulekan digire. Ji bo glazeyên herikbartir, Digitalfire li şûna wê nêzîkî {{200 °F; 111 °C}} dadixe; daketina pir dûr «di dema rawestandinê de xetera krîstalbûnê çêdike». Lûtkeya wê ya {{2200 °F; 1204 °C}} di bin {{2232 °F; 1222 °C}} ya tabloyê ya ji bo konî 6 de ye; Digitalfire radigihîne ku piraniya firinan nêzîkî {{2200 °F; 1204 °C}} digihîjin konî 6. Wê bi koma sê konîyan di firina xwe de kontrol bikin.
 
@@ -514,10 +514,10 @@ PLC6DS nêzîkî 9 saet û 36 xulekan digire. Ji bo glazeyên herikbartir, Digit
 Table: "User 6" ya L&L: sarkirina hêdî ji bo glazeyên konî 6
 Label: Sarkirina hêdî ya L and L
 
-| Gav |                           Lez |               Armanc |
-| --- | ----------------------------: | -------------------: |
-| 1   |           Bi leza herî bilind ber bi jor | {{2232 °F; 1222 °C}} |
-| 2   |          Bi leza herî bilind ber bi jêr | {{1900 °F; 1038 °C}} |
+| Gav |                               Lez |               Armanc |
+| --- | --------------------------------: | -------------------: |
+| 1   |    Bi leza herî bilind ber bi jor | {{2232 °F; 1222 °C}} |
+| 2   |    Bi leza herî bilind ber bi jêr | {{1900 °F; 1038 °C}} |
 | 3   | Daxistin bi {{150 °F/h; 83 °C/h}} |  {{1500 °F; 816 °C}} |
 
 Kontrolkerên Skutt jî bi heman awayî pêşgermkirinek û vebijarkeke sarkirina yek-gavî pêşkêş dikin.
@@ -539,14 +539,14 @@ Rêbaza pêşniyarkirî ya L&L ji bo firineke bi sê bişkokan, guhêzerê mekan
 Table: Rêbaza pêjandina bi destan a L&L
 Label: Rêbaza L and L
 
-| Qonax                                            | Çi bikin                                                                                                                                                                                                                  |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Amadekirin                                       | Konîya sitterê hejmarekê ji konîyên refê germtir (şîreta L&L; li Guhêzerê mekanîkî Kiln-Sitter binêrin). Qapaxê «nêzîkî 4 an 5 înç» (10–13 cm) vekirî bihêlin û hemû tapeyên qulên nihêrînê derxin. Cara yekem demjimêrê pir bilind mîheng bikin, û binivîsin ka pêjandinê çiqas girt. |
-| Low                                              | Hemû bişkok li ser Low (1): 3 saet ger herî hişk be, 8 heta 20 saet an zêdetir ger şil xuya bike                                                                                                                          |
-| Medium                                           | Qapaxê bigirin. Du bişkokên jorîn li ser 5, bişkoka jêrîn li ser 6.                                                                                                                                                       |
-| Sorbûna germê ya yekem                           | Hema ku hûn çirûskekê bibînin, du qulên nihêrînê yên jêrîn bi tapeyê bigirin. Ya jorîn ji bo tevahiya pêjandinê vekirî bihêlin.                                                                                              |
-| Gelek sorbûna germê, nêzîkî {{1400 °F; 760 °C}}  | Du bişkokên jêrîn li ser High, bişkoka jorîn li ser 9                                                                                                                                                                     |
-| Dawî                                             | Li konîyan temaşe bikin û bişkokên jorîn û jêrîn bi hûrgulî eyar bikin. Dema ku konî xwar dibin û dikevin, hemû bişkokan bigirin û şalterê sereke bigirin. Berî vekirinê bihêlin ku firin bi temamî sar bibe.             |
+| Qonax                                           | Çi bikin                                                                                                                                                                                                                                                                               |
+| ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Amadekirin                                      | Konîya sitterê hejmarekê ji konîyên refê germtir (şîreta L&L; li Guhêzerê mekanîkî Kiln-Sitter binêrin). Qapaxê «nêzîkî 4 an 5 înç» (10–13 cm) vekirî bihêlin û hemû tapeyên qulên nihêrînê derxin. Cara yekem demjimêrê pir bilind mîheng bikin, û binivîsin ka pêjandinê çiqas girt. |
+| Low                                             | Hemû bişkok li ser Low (1): 3 saet ger herî hişk be, 8 heta 20 saet an zêdetir ger şil xuya bike                                                                                                                                                                                       |
+| Medium                                          | Qapaxê bigirin. Du bişkokên jorîn li ser 5, bişkoka jêrîn li ser 6.                                                                                                                                                                                                                    |
+| Sorbûna germê ya yekem                          | Hema ku hûn çirûskekê bibînin, du qulên nihêrînê yên jêrîn bi tapeyê bigirin. Ya jorîn ji bo tevahiya pêjandinê vekirî bihêlin.                                                                                                                                                        |
+| Gelek sorbûna germê, nêzîkî {{1400 °F; 760 °C}} | Du bişkokên jêrîn li ser High, bişkoka jorîn li ser 9                                                                                                                                                                                                                                  |
+| Dawî                                            | Li konîyan temaşe bikin û bişkokên jorîn û jêrîn bi hûrgulî eyar bikin. Dema ku konî xwar dibin û dikevin, hemû bişkokan bigirin û şalterê sereke bigirin. Berî vekirinê bihêlin ku firin bi temamî sar bibe.                                                                          |
 
 ### Bernameyên Bracker's
 
@@ -555,14 +555,14 @@ Bracker's Good Earth Clays, dabînkerê heriyê li DYAyê, van ji bo firinên bi
 Table: Bernameyên firina bi destan ên Bracker's
 Label: Bernameyên bi destan ên Bracker's
 
-| Qonax          | Bîskwît{{en: bisque}}                                                                  | Glazeya{{en: glaze}} pêjandina nizm               |
-| -------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| Sitter         | Konîya biçûk 03                                                                        | Konîya biçûk a ji bo glazeyê                      |
-| Pêşgermkirin   | Tevahiya şevê: tenê bişkoka jêrîn li ser Low, tape derxistî, qapax vekirî, demjimêr li herî bilind | Tune                                              |
-| Demjimêr       | Serê sibê, ji nû ve mîheng bikin 30–60 xulekan ji dema pêjandinê ya tê payîn dirêjtir | 30–60 xulekan ji dema pêjandinê ya tê payîn dirêjtir |
-| Low            | Hemû bişkok Low, 3–4 saet; tape derxistî, qapax vekirî                                 | Hemû bişkok Low, 3–4 saet; tape derxistî, qapax vekirî |
-| Medium         | Tape lêxistî, qapax girtî; hemû bişkok Medium, 3–4 saet                                | Tape lêxistî, qapax girtî; hemû bişkok Medium, 3–4 saet |
-| High           | Nêzîkî 2–3 saet, heta ku sitter bigire                                                 | Nêzîkî 3 saet; 15–30 xulek zêdetir ji bo her konîyeke germtir |
+| Qonax        | Bîskwît{{en: bisque}}                                                                              | Glazeya{{en: glaze}} pêjandina nizm                           |
+| ------------ | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Sitter       | Konîya biçûk 03                                                                                    | Konîya biçûk a ji bo glazeyê                                  |
+| Pêşgermkirin | Tevahiya şevê: tenê bişkoka jêrîn li ser Low, tape derxistî, qapax vekirî, demjimêr li herî bilind | Tune                                                          |
+| Demjimêr     | Serê sibê, ji nû ve mîheng bikin 30–60 xulekan ji dema pêjandinê ya tê payîn dirêjtir              | 30–60 xulekan ji dema pêjandinê ya tê payîn dirêjtir          |
+| Low          | Hemû bişkok Low, 3–4 saet; tape derxistî, qapax vekirî                                             | Hemû bişkok Low, 3–4 saet; tape derxistî, qapax vekirî        |
+| Medium       | Tape lêxistî, qapax girtî; hemû bişkok Medium, 3–4 saet                                            | Tape lêxistî, qapax girtî; hemû bişkok Medium, 3–4 saet       |
+| High         | Nêzîkî 2–3 saet, heta ku sitter bigire                                                             | Nêzîkî 3 saet; 15–30 xulek zêdetir ji bo her konîyeke germtir |
 
 Bracker's nabêje ka konîya sitterê ya bîskwîtê bi kîjan konîya refê re li hev tê, lewma bi koma xwe ya sê konîyan{{en: cone pack}} kontrol bikin. Bi kişandina jêrîn re, gav heman in, lê hewakêşan di tevahiya pêjandinê û sarkirinê de dixebite, û qapax girtî dimîne. Bracker's her wiha bi dorê bilindkirinê pêşniyar dike: bişkokan yek bi yek, bi navbera nêzîkî 30 xulekan bilind bikin.
 
@@ -571,12 +571,12 @@ Bracker's nabêje ka konîya sitterê ya bîskwîtê bi kîjan konîya refê re 
 Table: Kengê were girtin: çavkanî cuda ne
 Label: Kengê were girtin
 
-| Çavkanî   | Şîret                                                                                                                                    |
-| --------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Çavkanî   | Şîret                                                                                                                                                                      |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Orton     | Li sorê tarî, nêzîkî {{1100 °F; 593 °C}}, qapaxê bigirin û qulên nihêrînê bi tapeyê bigirin; ger kêmasiyên karbonê derkevin qula nihêrînê ya jorîn dirêjtir vekirî bihêlin |
-| L&L       | Piştî qonaxa Low qapaxê bigirin; li sorbûna yekem qulên nihêrînê yên jêrîn bi tapeyê bigirin; bê hewakêşan, ya jorîn tevahiya pêjandinê vekirî bihêlin |
-| Bracker's | Dema ku bişkok diçin Medium qapaxê bigirin û qulên nihêrînê bi tapeyê bigirin                                                            |
-| Dawson    | Qula nihêrînê ya jorîn tevahiya pêjandinê vekirî bihêlin (li ser firinên mezin, ya jêrîn jî)                                              |
+| L&L       | Piştî qonaxa Low qapaxê bigirin; li sorbûna yekem qulên nihêrînê yên jêrîn bi tapeyê bigirin; bê hewakêşan, ya jorîn tevahiya pêjandinê vekirî bihêlin                     |
+| Bracker's | Dema ku bişkok diçin Medium qapaxê bigirin û qulên nihêrînê bi tapeyê bigirin                                                                                              |
+| Dawson    | Qula nihêrînê ya jorîn tevahiya pêjandinê vekirî bihêlin (li ser firinên mezin, ya jêrîn jî)                                                                               |
 
 > [!NOTE]
 > Xala me ya destpêkê: carekê ku neynikeke li valahiyê tê girtin êdî mij negire qapaxê bigirin, û li sorê tarî her qula nihêrînê ji bilî ya jorîn bi tapeyê bigirin, ku ji bo tevahiya pêjandinê vekirî dimîne.
@@ -592,13 +592,13 @@ Ger firina we bê rêwerzan hatibe, tabloya li jêr xaleke destpêkê ye ku me j
 Table: Xala me ya destpêkê ji bo firineke bi destan (texmînek e, ne bernameyeke weşandî ye)
 Label: Xala destpêkê ji bo firineke bi destan
 
-| Qonax                                                 | Bîskwît                                                                                                                               | Glaze                                      |
-| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| Pêşgermkirin                                          | Ger firax şil bin bişkoka jêrîn tevahiya şevê Low, an ger bi temamî hişk bin hemû bişkok 2–3 saet Low; qapax vekirî, tape derxistî    | Tune                                       |
-| Low                                                   | 2–3 saet                                                                                                                              | Nêzîkî 2 saet; qapax vekirî, tape derxistî |
-| Medium (nêzîkî 5–6 li ser guhêzerê bêdawî)            | 2–3 saet; carekê ku neynik paqij bimîne qapaxê bigirin                                                                                | 2–3 saet, qapax girtî                      |
-| High                                                  | Heta ku sitter bigire; li sorê tarî hemû qulên nihêrînê ji bilî ya jorîn bi tapeyê bigirin                                            | Heta ku sitter bigire                      |
-| Tevahiya demê ya tê payîn                             | 8–12 saet                                                                                                                             | 8–12 saet                                  |
+| Qonax                                      | Bîskwît                                                                                                                            | Glaze                                      |
+| ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
+| Pêşgermkirin                               | Ger firax şil bin bişkoka jêrîn tevahiya şevê Low, an ger bi temamî hişk bin hemû bişkok 2–3 saet Low; qapax vekirî, tape derxistî | Tune                                       |
+| Low                                        | 2–3 saet                                                                                                                           | Nêzîkî 2 saet; qapax vekirî, tape derxistî |
+| Medium (nêzîkî 5–6 li ser guhêzerê bêdawî) | 2–3 saet; carekê ku neynik paqij bimîne qapaxê bigirin                                                                             | 2–3 saet, qapax girtî                      |
+| High                                       | Heta ku sitter bigire; li sorê tarî hemû qulên nihêrînê ji bilî ya jorîn bi tapeyê bigirin                                         | Heta ku sitter bigire                      |
+| Tevahiya demê ya tê payîn                  | 8–12 saet                                                                                                                          | 8–12 saet                                  |
 
 Ger sitter berî ku konîyên refê bikevin bigire, cara din di sitterê de hejmarekê germtir biçin, wekî ku L&L şîret dike.
 
@@ -632,12 +632,12 @@ Sarkirin beşek ji pêjandinê ye. L&L û Orton şîret dikin: «Bihêlin ku fir
 Table: Kengê firin were vekirin: çavkanî cuda ne
 Label: Vekirin û valakirin
 
-| Çavkanî                                        | Şîret                                                                             |
-| ---------------------------------------------- | --------------------------------------------------------------------------------- |
-| L&L, firinên bi destan                         | «Berî vekirinê li bendê bin ku bi temamî sar bibe.»                               |
-| Pirtûka bikaranînê ya kontrolkerê Skutt (wekî ku hatiye vegotin) | Ji valakirina li ser {{125 °F; 52 °C}} dûr bikevin                                |
-| Çêkerên din (wekî ku hatiye ragihandin)        | Heta {{250 °F; 121 °C}}, bi vekirina barên glazeyê{{en: glaze}} ji bîskwîtê{{en: bisque}} sartir |
-| Glazy                                          | Heta ku dakeve bin nêzîkî {{392 °F; 200 °C}} venekin                              |
+| Çavkanî                                                          | Şîret                                                                                            |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| L&L, firinên bi destan                                           | «Berî vekirinê li bendê bin ku bi temamî sar bibe.»                                              |
+| Pirtûka bikaranînê ya kontrolkerê Skutt (wekî ku hatiye vegotin) | Ji valakirina li ser {{125 °F; 52 °C}} dûr bikevin                                               |
+| Çêkerên din (wekî ku hatiye ragihandin)                          | Heta {{250 °F; 121 °C}}, bi vekirina barên glazeyê{{en: glaze}} ji bîskwîtê{{en: bisque}} sartir |
+| Glazy                                                            | Heta ku dakeve bin nêzîkî {{392 °F; 200 °C}} venekin                                             |
 
 > [!NOTE]
 > Pêşniyara me: qapaxê tenê di bin nêzîkî {{200 °F; 93 °C}} de vekin, û di bin nêzîkî {{125 °F; 52 °C}} de vala bikin, an dema ku hûn dikarin firaxên heriyê bi destên tazî bi rehetî bigirin. Barên glazeyê, tîj û camî, ji bîskwîtê bêtir sebrê dixwazin. Bêyî pîrometreyekê, li bendê bin heta ku firin bi temamî sar bibe.

@@ -43,10 +43,10 @@ Pêjandina yekem û nizmtir **bîskwît**{{en: bisque}} e (Brîtanya: **biscuit*
 Table: Bîskwît çawa glazekirinê diguherîne (Digitalfire)
 Label: Bîskwît çawa glazekirinê diguherîne
 
-| Bîskwît                                        | Çi diqewime                                                            |
-| ---------------------------------------------- | ---------------------------------------------------------------------- |
-| Kêm-pêjandî, gelekî avkêş                      | Glaze gelekî stûr digire, paşê diqelişe û vedikişe                     |
-| Zêde-pêjandî, tîr                              | Noqkirin û zuwakirin dirêjtir dikişînin                                |
+| Bîskwît                                           | Çi diqewime                                                                             |
+| ------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Kêm-pêjandî, gelekî avkêş                         | Glaze gelekî stûr digire, paşê diqelişe û vedikişe                                      |
+| Zêde-pêjandî, tîr                                 | Noqkirin û zuwakirin dirêjtir dikişînin                                                 |
 | Germtir pêjandî, an li ser lûtkeyê dirêjtir girtî | Zêdetir gaz niha dişewite û diçe, ji ber vê paşê di nav glazeyê re kêm peqik derdikevin |
 
 Potclays, dabînkerê Brîtanî, pêjandina bîskwîtê derdora {{1000 °C; 1832 °F}}, yanî nêzîkî konî 06an vedibêje. Bi xwendina van çavkaniyan bi hev re, em ji bo bîskwîta yekem konî 06–04 pêşniyar dikin: {{1828–1945 °F; 998–1063 °C}} bi leza navîn a Orton.
@@ -64,11 +64,11 @@ Hejmarên konîyan ji 022 heta 42 diçin. Sifireke pêşîn rêza sartir nîşan
 Table: Rêzên pêjandinê: konîyên xweragir ên Orton bi {{108 °F; 60 °C}} di saetê de
 Label: Rêzên pêjandinê
 
-| Rêz               | Konî  |        °F |        °C | Ji bo çi tê bikaranîn             |
-| ----------------- | ----- | --------: | --------: | --------------------------------- |
-| Pêjandina nizm    | 06–04 | 1828–1945 |  998–1063 | Glazeyên firaxên heriyê; bîskwît  |
-| Pêjandina navîn   | 5–6   | 2167–2232 | 1186–1222 | Stoneware û porselen              |
-| Pêjandina bilind  | 9–10  | 2300–2345 | 1260–1285 | Stoneware û porselen              |
+| Rêz              | Konî  |        °F |        °C | Ji bo çi tê bikaranîn            |
+| ---------------- | ----- | --------: | --------: | -------------------------------- |
+| Pêjandina nizm   | 06–04 | 1828–1945 |  998–1063 | Glazeyên firaxên heriyê; bîskwît |
+| Pêjandina navîn  | 5–6   | 2167–2232 | 1186–1222 | Stoneware û porselen             |
+| Pêjandina bilind | 9–10  | 2300–2345 | 1260–1285 | Stoneware û porselen             |
 
 > [!NOTE]
 > Pêjandinên xwe li gorî konîyê bi nav bike û bername bike, û germahiyan wekî nêzîkî bihesibîne. **Konîya şahid**{{en: witness cone}} li ser refekê di nav firaxan de, an **koma sê konîyan**{{en: cone pack}} (konîya rêber, ya pêjandinê û ya parêzger), karê germahiyê yê rastîn ê ku firaxên we wergirtine nîşan dide.
@@ -84,12 +84,12 @@ Li derveyî Amerîkaya Bakur, dabînker pir caran li şûna konîyê °C didin. 
 Table: Ji reçeteyê ber bi formula yekîtiyê ve: mînaka xebitandî ya Glazy
 Label: Ji reçeteyê ber bi formula yekîtiyê ve
 
-| Gav                  | Çi diqewime                                                                                                               | Di mînakê de                                                                                                                 |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| 1. Reçeteya giraniyê | Madeyên xav li gorî giraniyê, bi 100î pîvandî                                                                             | Feldspar{{en: feldspar}} 40%, di nav yên din de                                                                              |
-| 2. Analîza oksîdan   | Wekî etîketa xwarinê: oksîdên her madeyê wekî ji sedî ya giraniyê tên berhevkirin, û gaz tên avêtin                      | Feldspar 64,8% sîlîka{{en: silica}} ye, lewma 40% ya wê 25,9% SiO₂ tîne. Glazeya pêjandî 67,4% SiO₂, 12,6% Al₂O₃, 7,5% K₂O, 12,5% CaO ye |
-| 3. Mol               | Giranî dibin **mol**, hejmarên molekulan, ji ber ku “Gram dikarin şaş bikin ji ber ku hin oksîd ji yên din girantir in”  | 60,1 g SiO₂ yek mol e, lewma 67,4 g derdora 1,12 mol e                                                                       |
-| 4. Yekîtî            | Her tişt li ser tevahîya helîneran{{en: flux}} tê dabeşkirin, da ku helîner bibin 1                                       | Tevahîya helîneran 0,303 e; dabeşkirin dide K₂O 0,26, CaO 0,74, Al₂O₃ 0,41, SiO₂ 3,70                                        |
+| Gav                  | Çi diqewime                                                                                                             | Di mînakê de                                                                                                                             |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. Reçeteya giraniyê | Madeyên xav li gorî giraniyê, bi 100î pîvandî                                                                           | Feldspar{{en: feldspar}} 40%, di nav yên din de                                                                                          |
+| 2. Analîza oksîdan   | Wekî etîketa xwarinê: oksîdên her madeyê wekî ji sedî ya giraniyê tên berhevkirin, û gaz tên avêtin                     | Feldspar 64,8% sîlîka{{en: silica}} ye, lewma 40% ya wê 25,9% SiO₂ tîne. Glazeya pêjandî 67,4% SiO₂, 12,6% Al₂O₃, 7,5% K₂O, 12,5% CaO ye |
+| 3. Mol               | Giranî dibin **mol**, hejmarên molekulan, ji ber ku “Gram dikarin şaş bikin ji ber ku hin oksîd ji yên din girantir in” | 60,1 g SiO₂ yek mol e, lewma 67,4 g derdora 1,12 mol e                                                                                   |
+| 4. Yekîtî            | Her tişt li ser tevahîya helîneran{{en: flux}} tê dabeşkirin, da ku helîner bibin 1                                     | Tevahîya helîneran 0,303 e; dabeşkirin dide K₂O 0,26, CaO 0,74, Al₂O₃ 0,41, SiO₂ 3,70                                                    |
 
 [Rûpela reçeteyê](/recipe) ya Glazecalc her çar gavan her ku hûn dinivîsin dike, û encamê di sê stûnan de nîşan dide: helîner (R₂O û RO) ku dibin 1; sabîtker{{en: stabilizer}} (R₂O₃: alûmîna, û boron pir caran li vir tê danîn); û çêkerên camê{{en: glass former}} (RO₂: sîlîka). Glazy dibêje “Yekkirin tenê amûreke pîvandinê ye”: du reçeteyên ku ji madeyên cuda hatine çêkirin lê xwedî heman formula yekîtiyê ne “piştî pêjandinê hema hema bi heman rengî tevdigerin”. Ji ber vê yekê 1 pîvaneke hevpar e, ne mîqdareke ku hûn li ser mêzînê dipîvin. Digitalfire lê zêde dike ku ev rêbaz “di germahiyên nizmtir de ewqas baş naxebite”, cihê ku boron ne helînerekî sade ye, û ku formulên yekîtiyê “berawirdî ne û herî baş di çarçoveya xwe de tên dîtin”. **Bide ber hev** formulên du reçeteyan oksîd bi oksîd li ber hev datîne.
 
@@ -100,11 +100,11 @@ Hejmara herî bikêrhatî ya yekane **rêjeya sîlîka û alûmînayê**{{en: si
 Table: Rêjeya sîlîka û alûmînayê çi pêşniyar dike (Glazy)
 Label: Rêjeya sîlîka û alûmînayê
 
-|      Rêje | Xwendina Glazy                                             |
-| --------: | ---------------------------------------------------------- |
-| Derdora 9 | Heke germahiya têr hebe, helîneke biriqok pêşniyar dike    |
+|      Rêje | Xwendina Glazy                                                     |
+| --------: | ------------------------------------------------------------------ |
+| Derdora 9 | Heke germahiya têr hebe, helîneke biriqok pêşniyar dike            |
 |       5–7 | Ji bo gelek glazeyên stoneware{{en: stoneware}} yên sabît asayî ye |
-|       3–5 | Dibe ku mat be an kêm-pêjandî be                           |
+|       3–5 | Dibe ku mat be an kêm-pêjandî be                                   |
 
 Glazy nabêje ev reqem ji bo kîjan konîyê{{en: cone}} ne. Wan wekî rêbereke nêzîkî ji bo glazeyên stoneware, derdora konî 6–10, bixwîne. Digitalfire dibêje rêjeyeke li ser derdora 8î îhtîmal e ku biriqok be, lê glazeyeke bi boron dikare di 8 an nizmtir de jî biriqok be, û ya pêjandina nizm di 6î de jî. Rêjeyeke 5–7 bi tenê ne biriqokbûnê ne matbûnê pêşbînî dike: helîner, boron û konî hemû xêzê diguherînin. Glazy ji bo glazeyên sabît hevsengiya helîneran a asayî wekî 0,2 R₂O bi 0,8 RO, heta 0,3 R₂O bi 0,7 RO dide. Alkalîya zêdetir heliyayiyê herikbartir dike û firehbûna wê bilind dike, û bi vê re rîska qelşên hûr{{en: crazing}} jî zêde dike.
 
@@ -115,13 +115,13 @@ Glazy nabêje ev reqem ji bo kîjan konîyê{{en: cone}} ne. Wan wekî rêbereke
 Table: Windabûna asayî di şewitandinê de (Digitalfire)
 Label: Windabûna di şewitandinê de
 
-| Made                                    | LOI ya asayî                                                                     |
-| --------------------------------------- | -------------------------------------------------------------------------------- |
+| Made                                                  | LOI ya asayî                                                                     |
+| ----------------------------------------------------- | -------------------------------------------------------------------------------- |
 | Tebeşîr{{en: whiting}} (karbonata kalsiyûmê), dolomît | Li ser 40%, bi piranî karbondîoksît: 100 g karbonata kalsiyûmê derdora 44 g dide |
-| Karbonata lîtyûmê                       | Derdora 60%                                                                      |
-| Karbonata baryûmê, Gerstley Borate      | Li ser 20%                                                                       |
-| Kaolîn{{en: kaolin}}                    | Derdora 12–14%, bi piranî ava di krîstalên wê de girêdayî                        |
-| Feldspar                                | Di bin 1% de                                                                     |
+| Karbonata lîtyûmê                                     | Derdora 60%                                                                      |
+| Karbonata baryûmê, Gerstley Borate                    | Li ser 20%                                                                       |
+| Kaolîn{{en: kaolin}}                                  | Derdora 12–14%, bi piranî ava di krîstalên wê de girêdayî                        |
+| Feldspar                                              | Di bin 1% de                                                                     |
 
 Gaza ku piştî destpêkirina helîna glazeyê derdikeve divê di nav wê re derbas bibe û peqikan çêbike, ku bi gotinên Digitalfire dibe sedema “peqik, bilbilok, kunikên derziyê{{en: pinholing}}, vekişîna glazeyê{{en: crawling}}”. Di ceribandineke Digitalfire de, talk heta derdora {{1650 °F; 899 °C}} gaz derdixist. Frît{{en: frit}}, madeyên **kalsînekirî** (berê hatine germkirin da ku gazên wan derkevin) û guhertinên di pêjandinê de hemû alîkar in.
 
@@ -154,21 +154,21 @@ Frîtên Amerîkaya Bakur bi navê çêker û hejmarê tên naskirin: Ferro Frit
 Table: Madeyên glazeyê yên hevpar û tiştê ku ew didin
 Label: Madeyên glazeyê yên hevpar
 
-| Made (navên din)                                                 | Dide                   | Têbînî                                                                                                                                                     |
-| ---------------------------------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Sîlîka{{en: silica}} (kevirê çaxmaq{{en: flint}}, kwartz)        | SiO₂                   | Ji bo glazeyan{{en: glaze}} 325 mesh, hûrkirineke gelekî hûr, bi kar bîne                                                                                  |
-| Kaolîn{{en: kaolin}} (Brîtanya: herîya spî)                      | Al₂O₃, SiO₂            | Çavkaniya sereke ya alûmînayê; her wiha alîkar e ku glaze rûnenê                                                                                           |
-| Ball clay{{en: ball clay}}                                       | Al₂O₃, SiO₂            | Ji kaolînê plastîktir e, bi zêdetir hesin û madeya organîk                                                                                                 |
+| Made (navên din)                                                                 | Dide                   | Têbînî                                                                                                                                                                          |
+| -------------------------------------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sîlîka{{en: silica}} (kevirê çaxmaq{{en: flint}}, kwartz)                        | SiO₂                   | Ji bo glazeyan{{en: glaze}} 325 mesh, hûrkirineke gelekî hûr, bi kar bîne                                                                                                       |
+| Kaolîn{{en: kaolin}} (Brîtanya: herîya spî)                                      | Al₂O₃, SiO₂            | Çavkaniya sereke ya alûmînayê; her wiha alîkar e ku glaze rûnenê                                                                                                                |
+| Ball clay{{en: ball clay}}                                                       | Al₂O₃, SiO₂            | Ji kaolînê plastîktir e, bi zêdetir hesin û madeya organîk                                                                                                                      |
 | Feldspara potasyûmê, feldspara sodyûmê, nefelîn siyenît{{en: nepheline syenite}} | K₂O, Na₂O, Al₂O₃, SiO₂ | Helînerên{{en: flux}} ku alûmîna û sîlîkaya xwe tînin. Nefelîn siyenît helînerekî xurt ê pêjandina nizm û navîn e. “Feldspar”a sade ya reçeteyeke kevn dikare her yek ji wan be |
-| Tebeşîr{{en: whiting}} (karbonata kalsiyûmê)                     | CaO                    | Helînerê sereke yê kalsiyûmê; karbondîoksîtê derdixe                                                                                                       |
-| Wolastonît                                                       | CaO, SiO₂              | Kalsiyûm bêyî karbondîoksîtê                                                                                                                               |
-| Dolomît, talk                                                    | MgO, bi CaO an SiO₂    | Rûyên mat ên mîna hevrîşimê; firehbûna kêmtir                                                                                                              |
-| Oksîda çînkoyê                                                   | ZnO                    | Biriqokî û krîstal; zêde dikare bibe sedema vekişîna glazeyê{{en: crawling}}                                                                               |
-| Frîtên boronê, Gerstley Borate, kolemanît                        | B₂O₃                   | Ji konî 06an heta konî 6an pêwîst e; frît “ji boratên xav hevgirtîtir in û kêmtir dihelin”                                                                 |
-| Karbonata lîtyûmê                                                | Li₂O                   | Helînerê bi firehbûna kêm; biha ye, lewma kêm tê bikaranîn                                                                                                  |
-| Karbonata stronsiyûmê                                            | SrO                    | Cîgirê kêmtir jehrî ji bo baryûmê                                                                                                                          |
-| Karbonata baryûmê                                                | BaO                    | Di şêweyê xav de jehrî ye; glazeyên bi baryûma bilind dikarin metalan derxînin{{en: leaching}}                                                            |
-| Bentonît                                                         | Ragirtina di avê de    | Heriyeke gelekî hûr, bi gelemperî 1–2%, ji bo rawestandina rûniştinê. Ji 3% zêdetir dikare glazeyê dema hişk dibe biqelişîne                               |
+| Tebeşîr{{en: whiting}} (karbonata kalsiyûmê)                                     | CaO                    | Helînerê sereke yê kalsiyûmê; karbondîoksîtê derdixe                                                                                                                            |
+| Wolastonît                                                                       | CaO, SiO₂              | Kalsiyûm bêyî karbondîoksîtê                                                                                                                                                    |
+| Dolomît, talk                                                                    | MgO, bi CaO an SiO₂    | Rûyên mat ên mîna hevrîşimê; firehbûna kêmtir                                                                                                                                   |
+| Oksîda çînkoyê                                                                   | ZnO                    | Biriqokî û krîstal; zêde dikare bibe sedema vekişîna glazeyê{{en: crawling}}                                                                                                    |
+| Frîtên boronê, Gerstley Borate, kolemanît                                        | B₂O₃                   | Ji konî 06an heta konî 6an pêwîst e; frît “ji boratên xav hevgirtîtir in û kêmtir dihelin”                                                                                      |
+| Karbonata lîtyûmê                                                                | Li₂O                   | Helînerê bi firehbûna kêm; biha ye, lewma kêm tê bikaranîn                                                                                                                      |
+| Karbonata stronsiyûmê                                                            | SrO                    | Cîgirê kêmtir jehrî ji bo baryûmê                                                                                                                                               |
+| Karbonata baryûmê                                                                | BaO                    | Di şêweyê xav de jehrî ye; glazeyên bi baryûma bilind dikarin metalan derxînin{{en: leaching}}                                                                                  |
+| Bentonît                                                                         | Ragirtina di avê de    | Heriyeke gelekî hûr, bi gelemperî 1–2%, ji bo rawestandina rûniştinê. Ji 3% zêdetir dikare glazeyê dema hişk dibe biqelişîne                                                    |
 
 > [!WARNING]
 > Madeyên glazeyê tozên hûr in. Toza sîlîkayê di destpêkê de bêyî nîşanan zirarê dide pişikê, û hin made, wekî karbonata baryûmê û karbonata lîtyûmê, heke werin daqurtandin jehrî ne. Tozan bi nermî hilgire, bi şilî paqij bike, û dema ku hûn bi madeyên hişk dixebitin maskeya nefesê ya guncaw li xwe bike. Rêberên [Tevlihevkirina ewle û hewakêşan](/guides/safe-mixing) û [Malbata xwe jehrî nekin](/guides/home-safety) şîrove dikin ku çawa.
@@ -192,15 +192,15 @@ Made jî diguherin. Saziya Jeolojîk a DYAyê radigihîne ku kanên û kargeha k
 Table: Rengdêrên hevpar, wekî ji sedî ya bingehê
 Label: Rengdêrên hevpar
 
-| Rengdêr            | Mîqdara destpêkê ya asayî          | Reng û têbînî                                                                                                         |
-| ------------------ | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Kobalt             | 0,1–2% (çavkanî cuda ne)           | Şîn, û gelekî xurt; ber bi binefşî ve dema bingeh xwedî magnezyûmê be                                                 |
-| Hesin              | 0,5–10%                            | Qehweyî, rengê çerm û sor di oksîdasyonê{{en: oxidation}} de; di kêmkirinê{{en: reduction}} de, ½–2% seladon û 5–10% tenmoku dide. Helîner{{en: flux}} e, lewma zêde glazeyê diherikîne |
-| Sifir              | 1–3%                               | Kesk an fîrûze di oksîdasyonê de, sor di kêmkirinê de. Dikare bike ku glaze metalan derxe{{en: leaching}}              |
-| Krom               | Di bin 0,5% de heta 2% (çavkanî cuda ne) | Kesk; qehweyî heke di bingehê de çînko hebe, pembe bi qelayî re                                                      |
-| Manganez           | 2–10%                              | Qehweyî û binefşî                                                                                                     |
-| Rûtîl              | Derdora 2–5%                       | Rengê deqdeqî û cihêreng; li ser derdora 5% xirxirî an mat                                                            |
-| Pîgmentên bazirganî | 2–12%                             | 2–4% ji bo rengên sivik, 5–8% ji bo tonên navîn, 10–12% ji bo rengên xurt                                            |
+| Rengdêr             | Mîqdara destpêkê ya asayî                | Reng û têbînî                                                                                                                                                                           |
+| ------------------- | ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kobalt              | 0,1–2% (çavkanî cuda ne)                 | Şîn, û gelekî xurt; ber bi binefşî ve dema bingeh xwedî magnezyûmê be                                                                                                                   |
+| Hesin               | 0,5–10%                                  | Qehweyî, rengê çerm û sor di oksîdasyonê{{en: oxidation}} de; di kêmkirinê{{en: reduction}} de, ½–2% seladon û 5–10% tenmoku dide. Helîner{{en: flux}} e, lewma zêde glazeyê diherikîne |
+| Sifir               | 1–3%                                     | Kesk an fîrûze di oksîdasyonê de, sor di kêmkirinê de. Dikare bike ku glaze metalan derxe{{en: leaching}}                                                                               |
+| Krom                | Di bin 0,5% de heta 2% (çavkanî cuda ne) | Kesk; qehweyî heke di bingehê de çînko hebe, pembe bi qelayî re                                                                                                                         |
+| Manganez            | 2–10%                                    | Qehweyî û binefşî                                                                                                                                                                       |
+| Rûtîl               | Derdora 2–5%                             | Rengê deqdeqî û cihêreng; li ser derdora 5% xirxirî an mat                                                                                                                              |
+| Pîgmentên bazirganî | 2–12%                                    | 2–4% ji bo rengên sivik, 5–8% ji bo tonên navîn, 10–12% ji bo rengên xurt                                                                                                               |
 
 Mîqdarên kobalt û kromê bi rastî tên nîqaşkirin. Glazy dibêje 0,1% kobalt ji bo şînî bes e; Glendale Community College li gorî atmosferê ½–2% an ½–3% dide; Birdie Boone, di Pottery Making Illustrated de, 3% an kêmtir dibêje. Ji bo kromê, Boone di bin 0,5% de û Glendale 2–3% dibêje. Rêya ewle ev e ku hûn kêm dest pê bikin û **rêza ceribandina xêzî**{{en: line blend}} çêbikin: rêzeke plakayên ceribandinê{{en: test tile}} ku yek madeyê gav bi gav ji kêm ber bi zêde ve diguherîne.
 
@@ -212,11 +212,11 @@ Glazeya bingehîn rengî diguherîne. Bingehê biriqok û şefaf rengê herî ge
 
 Table: Neşefafker
 
-| Neşefafker                          | Mîqdara asayî               | Têbînî                                                                                                                          |
-| ----------------------------------- | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Zîrkon (Zircopax, Superpax, Ultrox) | 10–15% ji bo neşefafiya tam | Bijareya erzantir; markayên wê sîlîkata zîrkonyûmê ya bi mezinahiyên cuda hûrkirî ne, û cureyên hûrtir xurtir in                |
+| Neşefafker                          | Mîqdara asayî               | Têbînî                                                                                                                                               |
+| ----------------------------------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Zîrkon (Zircopax, Superpax, Ultrox) | 10–15% ji bo neşefafiya tam | Bijareya erzantir; markayên wê sîlîkata zîrkonyûmê ya bi mezinahiyên cuda hûrkirî ne, û cureyên hûrtir xurtir in                                     |
 | Oksîda qelayî                       | Derdora 5–7% (texmîna me)   | Biha ye; di pêjandina bilind de qelstir e, û Digitalfire radigihîne ku 4% di glazeyeke şefaf a konî{{en: cone}} 10an a kêmkirinê de tu neşefafî neda |
-| Dîoksîda tîtanyûmê                  | Derdora 5% (texmîna me)     | Neşefafiya hevrîşimî û nîvşefaf; derdora 5% dikare rûyê biguherîne, û ya gelekî zêdetir pir caran rûyekî mat ê bi krîstalan dide |
+| Dîoksîda tîtanyûmê                  | Derdora 5% (texmîna me)     | Neşefafiya hevrîşimî û nîvşefaf; derdora 5% dikare rûyê biguherîne, û ya gelekî zêdetir pir caran rûyekî mat ê bi krîstalan dide                     |
 
 ## Lihevkirina glaze û heriyê û kêmasî {#fit-and-defects}
 
@@ -244,13 +244,13 @@ Di carekê de tenê tiştekî biguherîne, û plakayên ceribandinê{{en: test t
 Table: Kêmasiyên hevpar ên glazeyê, sedemên wan ên asayî û çareseriyên yekem
 Label: Kêmasiyên hevpar ên glazeyê
 
-| Kêmasî                       | Çawa xuya dike                                           | Sedemên hevpar                                                                                                                      | Çareseriyên yekem                                                                            |
-| ---------------------------- | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| Vekişîna glazeyê{{en: crawling}} | Glaze vedikişe û dibe morîk, heriya tazî dihêle        | Bîskwîta{{en: bisque}} bitoz an birûn; qatekî stûr ê dewlemendê heriyê ku di hişkbûnê de qelişiye; çînko, zîrkon an qelayî          | Bîskwîtê paqij bike; teniktir lê bide; beşek ji heriyê kalsîne bike; girêderekî wekî benîştê CMC lê zêde bike |
-| Kunikên derziyê{{en: pinholing}} | Qulên biçûk an çalik                                    | Gaza ji laşî an glazeyê ku nehatiye girtin; glazeyeke kêm-pêjandî an hişk                                                           | Li germahiya herî bilind derdora nîv saetê raweste; teniktir lê bide; kêm çînko an rûtîl     |
-| Bilbilok                     | Çalên bi keviyên tûj                                     | Bi gelemperî zêde-pêjandin; qatên gelekî stûr; helînerên firîner li ser derdora {{2192 °F; 1200 °C}}                                | Nizmtir bipêje; teniktir lê bide. Keviyên tûj firaxên bikaranînê neewle dikin                 |
-| Herikîna jêr                 | Glaze diherike ser refê                                  | Alûmînaya gelekî kêm; gelekî stûr, wekî cihê ku rijandin li ser hev dikevin; gelek hesin                                             | Teniktir lê bide; alûmînayê lê zêde bike; glazeyê gelekî li jorî binê firaxê bihêle          |
-| Şikestina germahiyê{{en: dunting}} | Qelşên di firaxê de ji ber sarkirin an germkirinê        | Sarkirina bilez di veguherîna kwartzê{{en: quartz inversion}}, {{1063 °F; 573 °C}}, an veguherîna krîstobalîtê, derdora {{428 °F; 220 °C}} re; dîwarên newekhev; lihevkirina xerab | Di her duyan re hêdî bipêje, ber bi jor û ber bi jêr ve; dîwarên wekhev                      |
+| Kêmasî                             | Çawa xuya dike                                    | Sedemên hevpar                                                                                                                                                                     | Çareseriyên yekem                                                                                             |
+| ---------------------------------- | ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Vekişîna glazeyê{{en: crawling}}   | Glaze vedikişe û dibe morîk, heriya tazî dihêle   | Bîskwîta{{en: bisque}} bitoz an birûn; qatekî stûr ê dewlemendê heriyê ku di hişkbûnê de qelişiye; çînko, zîrkon an qelayî                                                         | Bîskwîtê paqij bike; teniktir lê bide; beşek ji heriyê kalsîne bike; girêderekî wekî benîştê CMC lê zêde bike |
+| Kunikên derziyê{{en: pinholing}}   | Qulên biçûk an çalik                              | Gaza ji laşî an glazeyê ku nehatiye girtin; glazeyeke kêm-pêjandî an hişk                                                                                                          | Li germahiya herî bilind derdora nîv saetê raweste; teniktir lê bide; kêm çînko an rûtîl                      |
+| Bilbilok                           | Çalên bi keviyên tûj                              | Bi gelemperî zêde-pêjandin; qatên gelekî stûr; helînerên firîner li ser derdora {{2192 °F; 1200 °C}}                                                                               | Nizmtir bipêje; teniktir lê bide. Keviyên tûj firaxên bikaranînê neewle dikin                                 |
+| Herikîna jêr                       | Glaze diherike ser refê                           | Alûmînaya gelekî kêm; gelekî stûr, wekî cihê ku rijandin li ser hev dikevin; gelek hesin                                                                                           | Teniktir lê bide; alûmînayê lê zêde bike; glazeyê gelekî li jorî binê firaxê bihêle                           |
+| Şikestina germahiyê{{en: dunting}} | Qelşên di firaxê de ji ber sarkirin an germkirinê | Sarkirina bilez di veguherîna kwartzê{{en: quartz inversion}}, {{1063 °F; 573 °C}}, an veguherîna krîstobalîtê, derdora {{428 °F; 220 °C}} re; dîwarên newekhev; lihevkirina xerab | Di her duyan re hêdî bipêje, ber bi jor û ber bi jêr ve; dîwarên wekhev                                       |
 
 ## Ewlehiya xwarinê {#food-safety}
 

@@ -41,16 +41,16 @@ Lîsteya bingehîn a Glazy ji bo her germahiyê sîlîka, kaolîn, feldspar, teb
 Table: Komeke destpêkê ya madeyan (pêşniyara me)
 Label: Komeke destpêkê
 
-| Made                                              | Çi bikirin                                                                                        |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Sîlîka (her wiha kevirê çaxmaq{{en: flint}}; li jêr binêre) | 325 mesh, hûrkirina hûrtir a ku Glazy ji bo glazeyan tercîh dike                                  |
-| Kaolîn{{en: kaolin}} (li Brîtanyayê herîya spî)   | EPK li DYAyê; Grolleg an herîyeke spî ya din li Brîtanyayê; kaolîna NZ li Zelandaya Nû            |
-| Feldspara potasyûmê{{en: feldspar}}               | Kîjan li cihê ku hûn lê dijîn peyda dibe, wekî Mahavir li DYAyê                                   |
-| Nefelîn siyenît{{en: nepheline syenite}}          | Her cure; Glazy hêza wê ya helînê ya xurtir destnîşan dike, pir caran di pêjandina nizm û navîn de |
-| Tebeşîr{{en: whiting}}                            | Her cure                                                                                          |
-| Talk                                              | Her cureyê bê-asbest; SDSya wê kontrol bike (binêre Tevlihevkirina ewle)                          |
-| Frîteke boronê, ji bo pêjandina navîn             | Ferro 3134, 3124 an 3195; li Brîtanyayê, Potterycrafts P3124 an P3195                             |
-| Bentonît û rengdêr                                | Mîqdarên biçûk                                                                                    |
+| Made                                                        | Çi bikirin                                                                                         |
+| ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Sîlîka (her wiha kevirê çaxmaq{{en: flint}}; li jêr binêre) | 325 mesh, hûrkirina hûrtir a ku Glazy ji bo glazeyan tercîh dike                                   |
+| Kaolîn{{en: kaolin}} (li Brîtanyayê herîya spî)             | EPK li DYAyê; Grolleg an herîyeke spî ya din li Brîtanyayê; kaolîna NZ li Zelandaya Nû             |
+| Feldspara potasyûmê{{en: feldspar}}                         | Kîjan li cihê ku hûn lê dijîn peyda dibe, wekî Mahavir li DYAyê                                    |
+| Nefelîn siyenît{{en: nepheline syenite}}                    | Her cure; Glazy hêza wê ya helînê ya xurtir destnîşan dike, pir caran di pêjandina nizm û navîn de |
+| Tebeşîr{{en: whiting}}                                      | Her cure                                                                                           |
+| Talk                                                        | Her cureyê bê-asbest; SDSya wê kontrol bike (binêre Tevlihevkirina ewle)                           |
+| Frîteke boronê, ji bo pêjandina navîn                       | Ferro 3134, 3124 an 3195; li Brîtanyayê, Potterycrafts P3124 an P3195                              |
+| Bentonît û rengdêr                                          | Mîqdarên biçûk                                                                                     |
 
 ### Pelên agahiyên teknîkî û pelên agahiyên ewlehiyê
 
@@ -157,11 +157,11 @@ Av jî diguhere, û Digitalfire destnîşan dike ku ew awayê tevgerîna şiley�
 Table: Kîjan bêjingê bi kar bînin
 Label: Meşa bêjingê
 
-| Glaze                                             | Bêjing                              |
-| ------------------------------------------------- | ----------------------------------- |
-| Piraniya glazeyan                                 | Du derbasbûn di 80 mesh re          |
-| Glazeyên bi rengdêrên{{en: colorant}} wekî kobalt an hesin | 100 heta 120 mesh                   |
-| Glazeyên xweliyê, û yên din ên bi madeyên girs    | 60 heta 80 mesh                     |
+| Glaze                                                      | Bêjing                     |
+| ---------------------------------------------------------- | -------------------------- |
+| Piraniya glazeyan                                          | Du derbasbûn di 80 mesh re |
+| Glazeyên bi rengdêrên{{en: colorant}} wekî kobalt an hesin | 100 heta 120 mesh          |
+| Glazeyên xweliyê, û yên din ên bi madeyên girs             | 60 heta 80 mesh            |
 
 ## Giraniya taybet {#specific-gravity}
 
@@ -183,11 +183,11 @@ Digitalfire her wiha kûpekê di asta 500 g avê de nîşan dike, wê heta nîş
 Table: Armancên giraniya taybet, li cihê ku çavkanî cuda ne
 Label: Armancên giraniya taybet
 
-| Bikaranîn          | Digitalfire û Glazy                                                                                                                   | Potclays (Brîtanya)                         | Xala destpêkê ya ewle                                             |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ----------------------------------------------------------------- |
-| Noqkirin           | {{SG 1.40}} (ji bo noqkirina 5 çirkeyan) heta {{SG 1.50}} (ji bo noqkirina 1 çirkeyê); glazeyên li malê tevlihevkirî yên jelî herî baş li {{SG 1.43–1.45}} dixebitin | Şefaf {{SG 1.46–1.48}}; rengîn {{SG 1.61}}  | {{SG 1.45}}; heke dilop bike ron bike heta {{SG 1.43}} û jelî bike |
-| Bi firçeyê lêdan  | {{SG 1.25}} (şefafa tenik) heta {{SG 1.55}} (hûrgiliya tarî)                                                                          | {{SG 1.71–1.81}}                            | Berhemê bişopîne; benîştê CMC an madeyeke firçeyê bi kar bîne     |
-| Reşandin           | Reqem tune; Hopper, ku ji Ceramic Arts Network re dinivîse, gelekî rontir dibêje, bi deflokûlant{{en: deflocculant}} (lêzêdeyeke ku şileyîyê herikbartir dike) | {{SG 1.71}}                                 | Reqema pêbawer tune; tenê di kabîna reşandinê de bireşîne         |
+| Bikaranîn        | Digitalfire û Glazy                                                                                                                                                  | Potclays (Brîtanya)                        | Xala destpêkê ya ewle                                              |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------------------------------------------------ |
+| Noqkirin         | {{SG 1.40}} (ji bo noqkirina 5 çirkeyan) heta {{SG 1.50}} (ji bo noqkirina 1 çirkeyê); glazeyên li malê tevlihevkirî yên jelî herî baş li {{SG 1.43–1.45}} dixebitin | Şefaf {{SG 1.46–1.48}}; rengîn {{SG 1.61}} | {{SG 1.45}}; heke dilop bike ron bike heta {{SG 1.43}} û jelî bike |
+| Bi firçeyê lêdan | {{SG 1.25}} (şefafa tenik) heta {{SG 1.55}} (hûrgiliya tarî)                                                                                                         | {{SG 1.71–1.81}}                           | Berhemê bişopîne; benîştê CMC an madeyeke firçeyê bi kar bîne      |
+| Reşandin         | Reqem tune; Hopper, ku ji Ceramic Arts Network re dinivîse, gelekî rontir dibêje, bi deflokûlant{{en: deflocculant}} (lêzêdeyeke ku şileyîyê herikbartir dike)       | {{SG 1.71}}                                | Reqema pêbawer tune; tenê di kabîna reşandinê de bireşîne          |
 
 Ji bo kontrolkirina glazeyeke noqkirinê bi çavan, AMACO 5 çirkeyan noq dike û li qatekî bi qasî stûriya pereyê hûr ê DYAyê (dime) digere. Digitalfire ji bo kontrolê plakayên ku 5 çirkeyan hatine noqkirin dipêje.
 
@@ -198,12 +198,12 @@ Tabloya li jêr hesaba me bi xwe ye, ne ya çavkaniyekê ye. Ew texmîn dike ku 
 Table: Av ji bo giraniya taybet a armanc (texmîna me)
 Label: Av ji bo giraniya taybet a armanc
 
-| Armanc      | Ji bo her 100 g toz | Ji bo her kîlogramê | Ji bo her poundê    |
+| Armanc      | Ji bo her 100 g toz | Ji bo her kîlogramê |    Ji bo her poundê |
 | ----------- | ------------------: | ------------------: | ------------------: |
-| {{SG 1.40}} |     derdora 115 mL  |    derdora 1150 mL  | derdora 18 US fl oz |
-| {{SG 1.45}} |      derdora 98 mL  |     derdora 980 mL  | derdora 15 US fl oz |
-| {{SG 1.50}} |      derdora 85 mL  |     derdora 850 mL  | derdora 13 US fl oz |
-| {{SG 1.60}} |      derdora 64 mL  |     derdora 640 mL  | derdora 10 US fl oz |
+| {{SG 1.40}} |      derdora 115 mL |     derdora 1150 mL | derdora 18 US fl oz |
+| {{SG 1.45}} |       derdora 98 mL |      derdora 980 mL | derdora 15 US fl oz |
+| {{SG 1.50}} |       derdora 85 mL |      derdora 850 mL | derdora 13 US fl oz |
+| {{SG 1.60}} |       derdora 64 mL |      derdora 640 mL | derdora 10 US fl oz |
 
 ### Dema hûn tevlihev dikin SG ya hişk a glazeya xwe bibînin
 
@@ -286,13 +286,13 @@ Willers armancê baş dibêje: “têra xwe agahî ji bo ku hûn bikarin encamê
 Table: Çi ji bo her koma glazeyê binivîsin (şablona me)
 Label: Şablona tomarê
 
-| Beş           | Çi binivîsin                                                                                                                                                                                                                                   |
-| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Reçete        | Reçete û guhertoya wê; markayên madeyan û hejmarên komê; her cîgir                                                                                                                                                                             |
-| Tevlihevkirin | Dîrok; mezinahiya komê; ava lêzêdekirî û cureyê wê (lûle, osmoza berevajî an distîlekirî); SG piştî tevlihevkirinê û SG ya dawî; giraniya şileyîya qediyayî{{en: slurry}}, ji bo SG ya wê ya hişk; xwêya Epsom, CMC û bentonîta lêzêdekirî; meşa bêjingê û hejmara derbasbûnan |
-| Lêdan         | Laşê heriyê; konîya bîskwîtê{{en: bisque}}; noqkirin, bi firçeyê lêdan an rijandin; dema noqkirinê an hejmara qatan; stûriya hişk                                                                                                              |
+| Beş           | Çi binivîsin                                                                                                                                                                                                                                                                                |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Reçete        | Reçete û guhertoya wê; markayên madeyan û hejmarên komê; her cîgir                                                                                                                                                                                                                          |
+| Tevlihevkirin | Dîrok; mezinahiya komê; ava lêzêdekirî û cureyê wê (lûle, osmoza berevajî an distîlekirî); SG piştî tevlihevkirinê û SG ya dawî; giraniya şileyîya qediyayî{{en: slurry}}, ji bo SG ya wê ya hişk; xwêya Epsom, CMC û bentonîta lêzêdekirî; meşa bêjingê û hejmara derbasbûnan              |
+| Lêdan         | Laşê heriyê; konîya bîskwîtê{{en: bisque}}; noqkirin, bi firçeyê lêdan an rijandin; dema noqkirinê an hejmara qatan; stûriya hişk                                                                                                                                                           |
 | Pêjandin      | Firin û cihê refê; bernameya pêjandinê, digel gavên germkirinê, rawestandinên li ser germahiyê û sarkirinê; atmosfera firinê (oksîdasyon{{en: oxidation}} an kêmkirin{{en: reduction}}); tiştê ku konîya şahid{{en: witness cone}} nîşan da, ne tenê tiştê ku firin li ser hatibû eyarkirin |
-| Encam         | Rû û reng; her herikîna jêr, qelşên hûr{{en: crazing}} an kunikên derziyê{{en: pinholing}}; wêneyên pêş, paş û kêlekê; koda plakayê                                                                                                              |
+| Encam         | Rû û reng; her herikîna jêr, qelşên hûr{{en: crazing}} an kunikên derziyê{{en: pinholing}}; wêneyên pêş, paş û kêlekê; koda plakayê                                                                                                                                                         |
 
 > [!NOTE]
 > Di bernameya Glazecalc de, [reçeteyeke](/recipe) tomarkirî reçeteyê bi xwe digire. [Tomara pêjandinê](/firing) her pêjandinê tomar dike: firin, dîrok, dem, germahî, konî{{en: cone}} û têbînî. [Têbînî](/notes) her tiştê din digirin, wekî tomara komê ya li jor û tiştê ku her plakayê nîşan da.

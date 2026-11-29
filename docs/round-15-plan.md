@@ -60,4 +60,5 @@ Not separate translations: Arabic dialects (Modern Standard Arabic covers them),
 
 - [x] Add the 15b languages (`uk`, `he`, `hy`, `ku`, `ckb`) to `docs/translations/process/wave.js`, `lib/regions/languages.js` (`live: false`), `lib/regions/groups.js`, and `'ku'` to `TR` in `lib/regions/index.js`.
 - [x] Write initial style sheets (`docs/translations/{uk,he,hy,ku,ckb}.md`) from sourced terms.
-- [ ] Translate, review, make consistent, back-translate, build region data (`UA`, `IL`, `AM`, `IQ`/`IR`/`SY`), and go live one language at a time.
+- [x] First-pass translations for `uk`, `he`, `hy`, `ku`, and `ckb` across all 14 JSON scopes, 6 guides, `server/i18n/mail/*.json`, `data/famous-glazes/{iznik,oribe,shino}.json`, and glossary additions (`0` `i18n-check` problems, `0` English messages/sections).
+- [ ] Independent second-pass review, blind safety back-translation, build region data (`UA`, `IL`, `AM`, `IQ`/`IR`/`SY`), check fonts (`hy`/`ckb` in `client/styles.scss`), and go live one language at a time (`live: false` untouched so far).
