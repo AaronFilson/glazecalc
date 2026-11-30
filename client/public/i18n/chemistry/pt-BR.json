@@ -19,5 +19,11 @@
   "bad-formula": "Não foi possível interpretar a fórmula {formula}",
   "analysis-total": "A análise de {material} soma {total}% incluindo a PF; o esperado é cerca de 100%.",
   "stored-equivalent": "O peso equivalente guardado de {material} não corresponde à sua fórmula e PF; foram usadas a fórmula e a PF.",
-  "trace-flux": "A receita contém só traços de óxidos fundentes, então a UMF não tem significado."
+  "trace-flux": "A receita contém só traços de óxidos fundentes, então a UMF não tem significado.",
+  "body-expansion-quartz": "A expansão ({expansion} × 10⁻⁶/°C) conta cada óxido como vidro. Uma massa cerâmica mantém parte da sílica como quartzo e pode formar cristobalita, que se expandem muito mais, de modo que sua expansão real é maior: compare massas com ela, mas teste o ajuste do esmalte.",
+  "body-unclassified-materials": "Matérias-primas não classificadas ({materials}) contam como não plásticas até receberem uma classe de material.",
+  "body-porcelain-low-silica": "Porcelanas com menos de cerca de {min}% de sílica adicionada ({silica}%) tendem a gretar esmaltes; teste o ajuste do esmalte.",
+  "body-drying-shrinkage-high": "A retração na secagem ({shrinkage}%) está acima de {max}%, onde aumenta o risco de rachaduras e empenamento.",
+  "body-casting-plastic-range": "A proporção de argila plástica ({plastic}%) está fora da faixa usual de {low}–{high}% para barbotina de fundição.",
+  "body-casting-bentonite-high": "O plastificante expansivo ({plasticizer}%) excede {max}%, o que pode tornar a barbotina de fundição tixotrópica e lenta para escorrer."
 }

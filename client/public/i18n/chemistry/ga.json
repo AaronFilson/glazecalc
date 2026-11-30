@@ -19,5 +19,11 @@
   "bad-formula": "Níorbh fhéidir an fhoirmle {formula} a pharsáil",
   "analysis-total": "Is ionann iomlán anailís an ábhair {material} agus {total}%, LOI san áireamh; bhíothas ag súil le thart ar 100%.",
   "stored-equivalent": "Ní réitíonn an meáchan coibhéiseach stóráilte don ábhar {material} lena fhoirmle agus lena LOI; baineadh úsáid as an bhfoirmle agus as an LOI ina ionad.",
-  "trace-flux": "Níl ach rianta d’ocsaídí floscacha san oideas, mar sin níl brí leis an bhfoirmle Seger (UMF)."
+  "trace-flux": "Níl ach rianta d’ocsaídí floscacha san oideas, mar sin níl brí leis an bhfoirmle Seger (UMF).",
+  "body-expansion-quartz": "Áirítear gach ocsaíd mar ghloine san fhorbairt ({expansion} × 10⁻⁶/°C). Coinníonn cré-ábhar cuid dá shilice mar ghrianchloch, agus d’fhéadfadh críostabailít fás ann, a fhorbraíonn i bhfad níos mó, mar sin tá a fhíorfhorbairt níos airde: cuir cré-ábhair i gcomparáid leis, ach déan tástáil ar oiriúint ghlónra.",
+  "body-unclassified-materials": "Áirítear ábhair neamhaicmithe ({materials}) mar ábhair neamhphlaisteacha go dtí go dtugtar aicme ábhair dóibh.",
+  "body-porcelain-low-silica": "Is minic a bhíonn claonadh ag poirceallán a bhfuil níos lú ná thart ar {min}% silice breise ({silica}%) ann glónraí a shnáithlíonrú; déan tástáil ar oiriúint ghlónra.",
+  "body-drying-shrinkage-high": "Tá crapadh triomaithe ({shrinkage}%) os cionn {max}%, áit a méadaíonn an baol scoilteanna agus camtha.",
+  "body-casting-plastic-range": "Tá sciar na cré plaistí ({plastic}%) lasmuigh den fhuinneog ghnáth {low}–{high}% do shliopa teilgin.",
+  "body-casting-bentonite-high": "Sáraíonn an plaisteachóir ata ({plasticizer}%) {max}%, rud a d’fhéadfadh sliopa teilgin a dhéanamh ticsatrópach agus mall ag draenáil."
 }

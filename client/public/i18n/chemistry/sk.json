@@ -19,5 +19,11 @@
   "bad-formula": "Vzorec {formula} sa nepodarilo spracovať",
   "analysis-total": "Chemické zloženie suroviny {material} dáva spolu so stratou žíhaním {total} %; očakáva sa približne 100 %.",
   "stored-equivalent": "Uložená ekvivalentová hmotnosť suroviny {material} nezodpovedá jej vzorcu a strate žíhaním; namiesto nej sa použil vzorec a strata žíhaním.",
-  "trace-flux": "Recept obsahuje len stopy oxidov tavív, preto Segerov vzorec (UMF) nemá zmysel."
+  "trace-flux": "Recept obsahuje len stopy oxidov tavív, preto Segerov vzorec (UMF) nemá zmysel.",
+  "body-expansion-quartz": "Tepelná rozťažnosť ({expansion} × 10⁻⁶/°C) počíta každý oxid ako sklo. Keramická hmota si časť oxidu kremičitého zachováva ako kremeň a môže v nej vznikať kristobalit, ktoré sa rozťahujú oveľa viac, takže jej skutočná rozťažnosť je vyššia: porovnávajte ňou hmoty medzi sebou, ale zladenie glazúry s črepom vyskúšajte.",
+  "body-unclassified-materials": "Nezaradené suroviny ({materials}) sa počítajú ako neplastické, kým im nepriradíte triedu suroviny.",
+  "body-porcelain-low-silica": "Porcelány s menej než približne {min} % pridaného oxidu kremičitého ({silica} %) mávajú sklon k trhlinkovaniu glazúr; zladenie glazúry s črepom vyskúšajte.",
+  "body-drying-shrinkage-high": "Zmraštenie pri sušení ({shrinkage} %) presahuje {max} %, kde rastie riziko praskania a krivenia.",
+  "body-casting-plastic-range": "Podiel plastického ílu ({plastic} %) je mimo obvyklého rozpätia {low}–{high} % pre liacu hmotu.",
+  "body-casting-bentonite-high": "Napučiavajúce plastifikujúce činidlo ({plasticizer} %) presahuje {max} %, čo môže spôsobiť tixotropiu liacej hmoty a jej pomalé odlievanie."
 }

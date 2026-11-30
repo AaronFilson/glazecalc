@@ -19,5 +19,11 @@
   "bad-formula": "Die Formel {formula} konnte nicht gelesen werden",
   "analysis-total": "Die Analyse von {material} ergibt zusammen {total} % einschließlich Glühverlust; erwartet sind etwa 100 %.",
   "stored-equivalent": "Das gespeicherte Äquivalentgewicht von {material} passt nicht zu seiner Formel und seinem Glühverlust; stattdessen wurden die Formel und der Glühverlust verwendet.",
-  "trace-flux": "Das Rezept enthält nur Spuren von Flussmitteloxiden, daher ist die Segerformel (UMF) nicht aussagekräftig."
+  "trace-flux": "Das Rezept enthält nur Spuren von Flussmitteloxiden, daher ist die Segerformel (UMF) nicht aussagekräftig.",
+  "body-expansion-quartz": "Die Ausdehnung ({expansion} × 10⁻⁶/°C) rechnet jedes Oxid als Glas. Eine Tonmasse behält einen Teil ihrer Kieselsäure als Quarz und kann Cristobalit bilden, die sich weit stärker ausdehnen, sodass ihre tatsächliche Ausdehnung höher ist: vergleichen Sie Massen damit, aber testen Sie den Glasursitz.",
+  "body-unclassified-materials": "Nicht klassifizierte Rohstoffe ({materials}) zählen als unplastisch, bis ihnen eine Rohstoffklasse zugewiesen wird.",
+  "body-porcelain-low-silica": "Porzellane mit weniger als etwa {min} % zugesetzter Kieselsäure ({silica} %) neigen zu Haarrissen in Glasuren; testen Sie den Glasursitz.",
+  "body-drying-shrinkage-high": "Die Trockenschwindung ({shrinkage} %) liegt über {max} %, wo das Risiko von Rissen und Verzug steigt.",
+  "body-casting-plastic-range": "Der Anteil an plastischem Ton ({plastic} %) liegt außerhalb des üblichen Fensters von {low}–{high} % für Gießschlicker.",
+  "body-casting-bentonite-high": "Quellender Plastifizierer ({plasticizer} %) übersteigt {max} %, was einen Gießschlicker thixotrop und träge beim Ausgießen machen kann."
 }

@@ -19,5 +19,11 @@
   "bad-formula": "Formül çözümlenemedi: {formula}",
   "analysis-total": "{material} adlı hammaddenin analizi, kızdırma kaybı dahil toplam %{total}; yaklaşık %100 bekleniyordu.",
   "stored-equivalent": "{material} adlı hammaddenin kayıtlı eşdeğer ağırlığı, formülü ve kızdırma kaybıyla uyuşmuyor; bunun yerine formül ve kızdırma kaybı kullanıldı.",
-  "trace-flux": "Reçetede ergitici oksitlerden yalnızca eser miktarda var, bu yüzden Seger formülü (UMF) anlamlı değil."
+  "trace-flux": "Reçetede ergitici oksitlerden yalnızca eser miktarda var, bu yüzden Seger formülü (UMF) anlamlı değil.",
+  "body-expansion-quartz": "Genleşme değeri ({expansion} × 10⁻⁶/°C) her oksidi cam olarak hesaplar. Bir bünye silikasının bir kısmını kuvars olarak korur ve çok daha fazla genleşen kristobalit oluşturabilir; bu yüzden gerçek genleşmesi daha yüksektir: bünyeleri bununla karşılaştırın, ancak sır-bünye uyumunu test edin.",
+  "body-unclassified-materials": "Sınıflandırılmamış hammaddeler ({materials}) bir hammadde sınıfı verilene kadar plastik olmayan olarak sayılır.",
+  "body-porcelain-low-silica": "Yaklaşık %{min}’den az ilave silika (%{silica}) içeren porselenlerde sır çatlağı eğilimi görülür; sır-bünye uyumunu test edin.",
+  "body-drying-shrinkage-high": "Kurutma küçülmesi (%{shrinkage}), çatlama ve çarpılma riskinin arttığı %{max} sınırının üzerindedir.",
+  "body-casting-plastic-range": "Plastik kil oranı (%{plastic}), döküm çamuru için alışılmış %{low}–{high} aralığının dışındadır.",
+  "body-casting-bentonite-high": "Şişen plastikleştirici (%{plasticizer}) %{max} değerini aşıyor; bu durum döküm çamurunu tiksotropik yapabilir ve boşalmasını yavaşlatabilir."
 }

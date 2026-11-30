@@ -19,5 +19,11 @@
   "bad-formula": "Kon nie formule {formula} ontleed nie",
   "analysis-total": "Ontleding van {material} gee 'n totaal van {total}% met LOI ingesluit; ongeveer 100% is verwag.",
   "stored-equivalent": "Die gestoorde ekwivalente gewig van {material} stem nie met sy formule en LOI ooreen nie; die formule en LOI is eerder gebruik.",
-  "trace-flux": "Resep bevat net spore van vloeimiddeloksiede, so die UMF is nie betekenisvol nie."
+  "trace-flux": "Resep bevat net spore van vloeimiddeloksiede, so die UMF is nie betekenisvol nie.",
+  "body-expansion-quartz": "Die uitsetting ({expansion} × 10⁻⁶/°C) tel elke oksied as glas. 'n Kleiliggaam behou van sy silika as kwarts en kan kristobaliet vorm, wat baie meer uitsit, sodat die werklike uitsetting hoër is: vergelyk kleiliggame daarmee, maar toets glasuurpassing.",
+  "body-unclassified-materials": "Ongeklassifiseerde grondstowwe ({materials}) tel as nie-plasties totdat 'n grondstofklas toegewys is.",
+  "body-porcelain-low-silica": "Porselein met minder as omtrent {min}% bygevoegde silika ({silica}%) is geneig om haarlynbarsies in glasure te veroorsaak; toets glasuurpassing.",
+  "body-drying-shrinkage-high": "Droogkrimping ({shrinkage}%) is bo {max}%, waar die risiko van krake en kromtrekking styg.",
+  "body-casting-plastic-range": "Die aandeel plastiese klei ({plastic}%) is buite die gewone {low}–{high}%-venster vir gietklei (slip).",
+  "body-casting-bentonite-high": "Die swel-plastiseerder ({plasticizer}%) oorskry {max}%, wat 'n gietklei tiksotroop en stadig om te dreineer kan maak."
 }

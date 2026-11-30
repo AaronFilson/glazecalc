@@ -28,5 +28,11 @@
   "colorant-flux": "Rəngləndirici oksidlər ({oxides}) əridicinin əsas hissəsini təşkil edir, buna görə vahid formul onlara görə miqyaslanıb; onu yalnız digər rəngləndirici ilə zəngin şirlərlə müqayisə edin, adi şirlər üçün hədlərlə deyil.",
   "silica-high": "Vahid formulda şir üçün qeyri-adi dərəcədə yüksək olan {silica} SiO₂ var: resept çox yüksək bişirmə üçündür, əridicisi çox azdır və ya şir deyil.",
   "loi-molecular-weight": "{material} xammalının LOI dəyəri ({loi}%) onun {implied}% verən molekulyar çəkisinə uyğun gəlmir; LOI istifadə edildi.",
-  "molecular-weight-low": "{material} xammalının molekulyar çəkisi ({molecularWeight}) onun bişmiş oksidlərinin çəkisindən ({firedWeight}) azdır, buna görə LOI vermir: formulu və molekulyar çəkini yoxlayın."
+  "molecular-weight-low": "{material} xammalının molekulyar çəkisi ({molecularWeight}) onun bişmiş oksidlərinin çəkisindən ({firedWeight}) azdır, buna görə LOI vermir: formulu və molekulyar çəkini yoxlayın.",
+  "body-expansion-quartz": "Genişlənmə ({expansion} × 10⁻⁶/°C) hər bir oksidi şüşə kimi hesablayır. Keramika kütləsi silisium dioksidinin bir hissəsini kvars kimi saxlayır və daha çox genişlənən kristobalit əmələ gətirə bilər, buna görə onun faktiki genişlənməsi daha yüksəkdir: kütlələri bununla müqayisə edin, lakin şir uyğunluğunu sınaqdan keçirin.",
+  "body-unclassified-materials": "Təsnif edilməmiş xammallar ({materials}) xammal sinfi təyin olunana qədər qeyri-plastik hesab olunur.",
+  "body-porcelain-low-silica": "Təxminən {min}%-dən az əlavə edilmiş silisium dioksidi ({silica}%) olan çinilərdə şirlərdə krazinq yaranmağa meyillilik olur; şir uyğunluğunu sınaqdan keçirin.",
+  "body-drying-shrinkage-high": "Quruma yığışması ({shrinkage}%) {max}% həddindən yuxarıdır; burada çatlama və əyilmə riski artır.",
+  "body-casting-plastic-range": "Plastik gil payı ({plastic}%) adi {low}–{high}% tökmə şlikeri aralığından kənardadır.",
+  "body-casting-bentonite-high": "Şişən plastikləşdirici ({plasticizer}%) {max}% həddini aşır, bu da tökmə şlikerini tiksotropik və boşalması ləng hala gətirə bilər."
 }

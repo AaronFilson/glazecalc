@@ -19,5 +19,11 @@
   "bad-formula": "Formlen {formula} kunne ikke fortolkes",
   "analysis-total": "Analysen af {material} giver i alt {total} % inklusive glødetab; der forventes omkring 100 %.",
   "stored-equivalent": "Den gemte ækvivalentvægt for {material} passer ikke med formlen og glødetabet; formlen og glødetabet blev brugt i stedet.",
-  "trace-flux": "Opskriften indeholder kun spor af flusmiddeloxider, så Seger-formlen (UMF) giver ikke mening."
+  "trace-flux": "Opskriften indeholder kun spor af flusmiddeloxider, så Seger-formlen (UMF) giver ikke mening.",
+  "body-expansion-quartz": "Udvidelsen ({expansion} × 10⁻⁶/°C) regner hvert oxid som glas. En lermasse bevarer noget af sin silica som kvarts og kan danne cristobalit, som udvider sig langt mere, så den virkelige udvidelse er højere: sammenlign lermasser med den, men test glasurtilpasningen.",
+  "body-unclassified-materials": "Ikke-klassificerede råvarer ({materials}) tæller som ikke-plastiske, indtil de får tildelt en materialeklasse.",
+  "body-porcelain-low-silica": "Porcelæn med mindre end ca. {min} % tilsat silica ({silica} %) har tendens til at give krakeleringer i glasurer; test glasurtilpasningen.",
+  "body-drying-shrinkage-high": "Tørresvindet ({shrinkage} %) er over {max} %, hvor risikoen for revner og skævhed stiger.",
+  "body-casting-plastic-range": "Andelen af plastisk ler ({plastic} %) ligger uden for det sædvanlige vindue på {low}–{high} % for støbeler.",
+  "body-casting-bentonite-high": "Kvældende blødgører ({plasticizer} %) overstiger {max} %, hvilket kan gøre et støbeler tiksotropisk og langsomt at tømme."
 }
