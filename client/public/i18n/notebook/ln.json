@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Kaye na yo ya atelie",
+    "signedInAs": "Okɔti lokola {email}.",
+    "trying": "Ozali komeka Glazecalc lokola {name}. Banda na recette mɔkɔ.",
+    "welcomeBack": "Koba esika otikaki.",
+    "welcome": {
+      "heading": "Boyei malamu na Glazecalc",
+      "text": "Kaye na yo ebongi. Ebandeli malamu: koma émail oyo osangisaka kala, biloko mpe mituya na yango, mpe tala formule unitaire na yango.",
+      "firstRecipe": "Banda recette na yo ya liboso",
+      "confirmHeading": "Ndimisa e-mail na yo",
+      "confirm": "Ndimisa e-mail na yo: totindaki lien na {email}. Kokɔta ya ba-etapes mibale esɛngaka yango. <account>Lokasa ya compte na yo</account> ekoki kotinda yango lisusu.",
+      "confirmText": "Totindaki lien na {email}. Fungola yango mpo na kondimisa ete adɛlɛsi ezali ya yo: kokɔta ya ba-etapes mibale esɛngaka yango. <account>Lokasa ya compte na yo</account> ekoki kotinda yango lisusu."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Ba-recettes",
+        "text": "Tonga émail uta na biloko mpe mituya, tala formule unitaire na yango, mpe bomba yango."
+      },
+      "import": {
+        "title": "Kopia ba-recettes",
+        "text": "Kopia ba-recettes uta na site web, tableau to ba-notes, tala oyo etangamaki, mpe bomba yango."
+      },
+      "blends": {
+        "title": "Bosangisi mpo na ba-tuiles ya momekano",
+        "text": "Sangisa ba-recettes na yo mibale, misato to minei na kati ya ba-tuiles ya momekano oyo ezali na nimero, elongo na oyo osengeli komeka na kilo mpo na mɔkɔ na mɔkɔ."
+      },
+      "material": {
+        "title": "Biloko ya émail",
+        "text": "Bakisa biloko na yo moko ya ebandeli, uta na formule chimique to analyse ya motɛki."
+      },
+      "additive": {
+        "title": "Babakisi mpe ba-colorants",
+        "text": "Bomba ba-colorants mpe ba-opacifiants oyo obakisaka likolo ya émail ya base."
+      },
+      "firing": {
+        "title": "Mikanda ya kotumba",
+        "text": "Koma ngonga, mɔlunge mpe ba-cônes mpo na kotumba mɔkɔ na mɔkɔ."
+      },
+      "notes": {
+        "title": "Ba-notes",
+        "text": "Bomba matomba ya bamekano mpe eloko mosusu nyɔnsɔ oyo esengeli komikundola."
+      },
+      "advice": {
+        "title": "Toli mpo na émail",
+        "text": "Mayele ya kosangisa, kotya émail mpe kotumba, mpe toli na yo moko."
+      },
+      "guides": {
+        "title": "Babuku ya kolakisa",
+        "text": "Uta na nini ezali émail tee na kotumba yango, mpe kobatela bato nyɔnsɔ na nzela."
+      },
+      "trash": {
+        "title": "Corbeille",
+        "text": "Zongisa oyo olongolaki na mikolo 30 oyo eleki."
+      },
+      "account": {
+        "title": "Compte mpe ba-paramètres",
+        "text": "Ba-paramètres, mot de passe na yo, kokɔta ya ba-etapes mibale, mpe kokitisa nyɔnsɔ oyo obombi awa."
+      }
+    },
+    "newHere": "Ozali sika na ba-formules unitaires? <advice>Lokasa ya toli</advice> elimbolaka makambo ya ebandeli, mpe <about>lokasa ya etali</about> elobaka ndenge Glazecalc esalaka."
+  },
+  "firing": {
+    "title": "Mikanda ya kotumba",
+    "lead": "Koma kotumba mɔkɔ na mɔkɔ: ngonga, mɔlunge, ba-cônes mpe ba-notes ya four.",
+    "newHeading": "Kotumba ya sika",
+    "titleLabel": "Moto ya likambo",
+    "kiln": "Four",
+    "date": "Mokolo",
+    "notes": "Ba-notes",
+    "fieldSelect": "Biteni ya kokoma",
+    "addField": "Bakisa eteni",
+    "included": "Biteni na kati ya mokanda oyo",
+    "moveLeft": "Lɛkisa eteni na lobɔkɔ ya mwasi",
+    "moveRight": "Lɛkisa eteni na lobɔkɔ ya mobali",
+    "removeField": "Longola eteni",
+    "addRow": "Bakisa molongo na tablo ya kotumba",
+    "addRowWhy": "Bakisa eteni liboso.",
+    "recordHeading": "Koma kotumba",
+    "rowActions": "Misala ya molongo",
+    "cell": "{field} molongo {row}",
+    "removeRow": "Longola molongo",
+    "save": "Bomba",
+    "storedHeading": "Kotumba na ngai oyo ebombami",
+    "noneSaved": "Eloko mɔkɔ te naino. Kotumba oyo ebombami ebimaka awa.",
+    "storedIn": "Etumbami na {kiln} mokolo ya {date}.",
+    "storedOn": "Etumbami mokolo ya {date}.",
+    "storedNotes": "Ba-notes: {notes}",
+    "titleMissing": "Pesa moto ya likambo mpo na kotumba.",
+    "fieldsMissing": "Bakisa ata eteni mɔkɔ ya kokoma, lokola {example}.",
+    "chooseField": "Pona eteni ya kobakisa, na nsima Bakisa eteni.",
+    "fetchFailed": "Libunga esalemaki ntango ya kozwa makambo ya mikanda ya kotumba.",
+    "saved": "Elongi na kobakisa mokanda ya kotumba na serveur.",
+    "saveFailed": "Libunga: bosɛngi na serveur elongi te.",
+    "recipesHeading": "Ba-recettes oyo etumbami na kati",
+    "noRecipes": "Recette mɔkɔ te ekangisami naino.",
+    "recipesFailed": "Ba-recettes na yo ekokaki kozwama te, yango wana mɔkɔ te ekoki kokangisama sikoyo.",
+    "pickRecipe": "Recette oyo etumbami na kati",
+    "linkRecipe": "Kangisa recette",
+    "unlink": "Longola bokangisi",
+    "unlinkRecipe": "Longola bokangisi ya {title}",
+    "linkFailed": "Bokangisi ekokaki kobombama te."
+  },
+  "notes": {
+    "title": "Ba-notes",
+    "lead": "Eloko mosusu nyɔnsɔ oyo esengeli komikundola mpo na ba-émaux na yo.",
+    "newHeading": "Note ya sika",
+    "titleLabel": "Moto ya likambo",
+    "content": "Note",
+    "save": "Bomba",
+    "mineHeading": "Ba-notes na ngai oyo ebombami",
+    "noneSaved": "Eloko mɔkɔ te naino. Ba-notes oyo ebombami ebimaka awa.",
+    "titleMissing": "Pesa moto ya likambo mpo na note.",
+    "contentMissing": "Koma note.",
+    "untitled": "Note ezangi moto ya likambo",
+    "fetchFailed": "Libunga esalemaki ntango ya kozwa makambo ya ba-notes.",
+    "saved": "Elongi na kobakisa note na serveur.",
+    "saveFailed": "Libunga: bosɛngi na serveur elongi te."
+  },
+  "trash": {
+    "title": "Corbeille",
+    "lead": "Oyo olongolaka (ba-recettes, biloko, babakisi, ba-notes, mikanda ya kotumba mpe toli) ezelaka awa mikolo 30. Zongisa yango, to limwisa yango mpo na libela.",
+    "listHeading": "Na kati ya Corbeille",
+    "none": "Corbeille ezali mpamba.",
+    "untitled": "Ezangi moto ya likambo",
+    "kinds": {
+      "recipes": "Recette",
+      "materials": "Eloko",
+      "additives": "Mobakisi",
+      "notes": "Note",
+      "firing": "Mokanda ya kotumba",
+      "advice": "Toli",
+      "other": "Likomi"
+    },
+    "removedOn": "Elongolami {date}",
+    "goesOn": "Ekoki kolimwisama mpo na libela {date}",
+    "byApp": "Elongolami na app oyo ekangisami",
+    "putBack": "Zongisa",
+    "putBackName": "Zongisa {name}",
+    "restored": "\"{name}\" ezongisami esika ezalaki.",
+    "restoredAlready": "\"{name}\" ezongisamaki kala.",
+    "restoreFailed": "\"{name}\" ekokaki kozongisama te. Meka lisusu.",
+    "deleted": "\"{name}\" elimwisami mpo na libela.",
+    "empty": "Bimisa nyɔnsɔ na Corbeille",
+    "emptyQuestion": "Kolimwisa mpo na libela {count, plural, one {likomi #} other {makomi nyɔnsɔ #}} na kati ya Corbeille? Oyo ekoki kozongisama te.",
+    "emptyYes": "Iyo, bimisa yango nyɔnsɔ",
+    "emptying": "Ezali kobimisa...",
+    "emptied": "Corbeille ezali mpamba.",
+    "emptyFailed": "Corbeille ekokaki kobimisama te. Meka lisusu.",
+    "fetchFailed": "Corbeille ekokaki kofungwama te. Meka lisusu."
+  }
+}

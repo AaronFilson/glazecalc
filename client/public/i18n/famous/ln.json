@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Eteni mosusu ya lokasa oyo ebongolami naino te, yango wana elakisami na Angelezɛ.",
+  "index": {
+    "crumb": "Ba-émaux eyebani mingi",
+    "title": "Ba-émaux eyebani mingi",
+    "lead": "Ba-émaux oyo eyebani na mokili mobimba, mɔkɔ na mɔkɔ uta na biloko na yango ya bonkɔkɔ ya mboka, elongo na formule unitaire na yango mpe lolenge ya kosala yango na biloko oyo etɛkamaka esika ozali.",
+    "listHeading": "Ba-émaux",
+    "more": "Ba-émaux mosusu ezali koya: mɔkɔ na mɔkɔ ebakisamaka soki recette mpe biloko na yango esimbi na mikanda ata misato oyo etangamaki."
+  },
+  "glaze": {
+    "lead": "Émail mɔkɔ oyo eyebani mingi ({native}): recette to analyse na yango ya bonkɔkɔ, ndenge na yango ya kotumba, mpe lolenge ya kosala yango na biloko oyo etɛkamaka esika ozali.",
+    "aboutHeading": "Etali {name}",
+    "nativeName": "Kombo ya mboka",
+    "origin": "Esika",
+    "period": "Ntango",
+    "firing": "Kotumba",
+    "cone": "cône {cone}",
+    "historyOnly": "Mpo na lisolo kaka: émail oyo esalamaki na mbodi (lead, Pb). Analyse na yango elakisami lokola lisolo ya kala, kasi te lokola recette ya kosangisa. Lolenge awa na nse ezali émail mosusu, oyo ezangi mbodi.",
+    "recipeHeading": "Recette ya bonkɔkɔ",
+    "material": "Eloko",
+    "amount": "Motuya",
+    "unityHeading": "Formule unitaire",
+    "analysisHeading": "Analyse ya kala",
+    "oxide": "Oxyde",
+    "percent": "Kilo %",
+    "useHeading": "Meka yango",
+    "open": "Fungola recette oyo",
+    "openLeadFree": "Fungola lolenge oyo ezangi mbodi",
+    "leadFreeTitle": "Lolenge ya {name}, ezangi mbodi",
+    "allLink": "Ba-émaux nyɔnsɔ eyebani mingi",
+    "safetyHeading": "Bobateli",
+    "safeMixing": "Kosangisa na bokɛngi mpe mopepe ya malamu",
+    "firingGuide": "Kotumba na four",
+    "makingGuide": "Ndenge ya kosala émail",
+    "sourcesHeading": "Bisika makambo euti",
+    "link": "Fungola",
+    "opened": "etangami {date}"
+  },
+  "local": {
+    "heading": "Na biloko ya mboka na yo",
+    "leadFreeHeading": "Lolenge oyo ezangi mbodi",
+    "intro": "Formule unitaire ya recette ya bonkɔkɔ, esalami uta na biloko ya standard oyo etɛkamaka esika osombaka. Pona esika osombaka mpo na komona yango.",
+    "region": "Esika osombaka biloko",
+    "proposal": "Biloko ya likanisi yango moko",
+    "pick": "Pona…",
+    "untested": "Etangami na mituya, etumbami naino na momekano te.",
+    "testFirst": "Tumba ba-tuiles ya momekano liboso ya kosalela yango na mbɛki nyɔnsɔ, mpe meka esika ya bilei mpo na lixiviation.",
+    "untestedNote": "Etangami na mituya, etumbami naino te: tumba ba-tuiles ya momekano liboso ya kosalela.",
+    "close": "Ebɛlɛmi pene na formule cible.",
+    "fair": "Ebɛlɛmi mwa moke na formule cible.",
+    "poor": "Biloko oyo ekoki kobɛlɛma pene na formule cible te.",
+    "none": "Biloko oyo etɛkamaka kuna ekoki kosala yango te.",
+    "choose": "Pona esika osombaka biloko mpo na komona yango esalami na oyo etɛkamaka kuna."
+  },
+  "atmospheres": {
+    "oxidation": "oxydation",
+    "reduction": "réduction",
+    "neutral": "neutre",
+    "wood": "kotumba na nkoni",
+    "salt": "kotumba na mungwa",
+    "soda": "kotumba na soude"
+  }
+}

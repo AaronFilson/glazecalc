@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Seenaa",
+    "keepHeading": "Hojii keessan eeggadhaa",
+    "signUpHeading": "Herrega keessan uumaa",
+    "signInLead": "Baga gara yaadannoo glaze keessanii nagaan deebitan.",
+    "keepLead": "Waan akka {name} tiin hojjettan hunda eeggadhaa: imeelii keessanii fi jecha darbii dabalaa. Bilisa ta’ee itti fufa.",
+    "signUpLead": "Bilisa. Qophiiwwan, meeshaalee fi yaadannoowwan keessan herrega keessanitti dhuunfaan eegamu.",
+    "trialNote": "Duraanuu herrega qabduu? Seenuun waan akka {name} tiin hojjettan gara isaatti fida. Asitti haaraa dhaa? Bakka isaa eeggachuuf <signup>herrega tokko uumaa</signup>.",
+    "email": "Imeelii",
+    "password": "Jecha darbii",
+    "passwordHint": "Yoo xiqqaate arfii 8.",
+    "confirmation": "Jecha darbii mirkaneessaa",
+    "keepSignedIn": "Meeshaa kana irratti akkan seenee turu godhi",
+    "passwordMissing": "Jecha darbii keessan galchaa.",
+    "createAccount": "Herrega uumaa",
+    "signIn": "Seenaa",
+    "haveAccount": "Duraanuu herrega qabduu? <signin>Seenaa</signin>",
+    "privacy": "Imeeliin keessanii fi wanti olkaa’tan herrega keessan geggeessuuf qofa fayyadamamu, akkasumas Amazon Web Services biratti US keessatti kuufamu. <privacy>Akkaataa Glazecalc daataa keessan itti qabu</privacy>",
+    "terms": "Herrega uumuudhaan, <terms>Haalawwan itti fayyadamaa</terms> ni fudhattu.",
+    "dataNotice": "Glazecalc pirojektii bilisaa fi madda banaadha, herregoonnis server Yunaayitid Isteetis jiran irra eegamu. Herrega malee qajeelfamoota dubbisuu fi herregaa yaaluu, ykn garagalcha keessan ofii hojjechiisuu dandeessu. Asitti herrega uumuun murtii keessan ofiiti, pirojektichis itti gaafatamummaa hin fudhatu. <where>Bakka herregni keessan itti eegamuu fi filannoo keessan</where>",
+    "forgot": "Jecha darbii irraanfattanii? Haaromsaa",
+    "newHere": "Asitti haaraa dhaa? <signup>Herrega bilisaa uumaa</signup>",
+    "signUpFailed": "Dogoggora: herrega uumuun hin danda’amne.",
+    "signInFailed": "Dogoggora: seenuun hin danda’amne.",
+    "or": "ykn",
+    "passkeySignIn": "Furtuu darbiitiin (passkey) seenaa",
+    "passkeyHint": "Furtuun darbii bakka jecha darbii ashaaraa qubaa, fuula ykn cufaa iskiriinii keessanii fayyadama. Fuula herrega keessanii irratti tokko dabalaa."
+  },
+  "secondStep": {
+    "heading": "Seensa tarkaanfii lamaa",
+    "signingInAs": "Jechi darbii keessan sirriidha. Akka {email} tiin seenuuf tarkaanfii tokko hafe.",
+    "leadCode": "Appii mirkaneessaa keessan banaatii koodii inni Glazecalc tiif agarsiisu galchaa.",
+    "leadPasskey": "Seenuu xumuruuf furtuu darbii (passkey) keessan fayyadamaa.",
+    "leadRecovery": "Koodiiwwan deebii yeroo seensa tarkaanfii lamaa bantan olkaa’tan keessaa tokko galchaa. Tokkoon tokkoon koodii al tokko hojjeta.",
+    "code": "Koodii appii mirkaneessaa keessan irraa",
+    "codeHint": "Dijiitii {digits}. Sekondii 30 hundatti koodiin haaraan mul’ata.",
+    "codeFormat": "Appii mirkaneessaa keessan irraa koodii dijiitii {digits} galchaa.",
+    "recoveryCode": "Koodii deebii",
+    "recoveryHint": "Akka abcde-12345 fakkaata.",
+    "recoveryMissing": "Koodiiwwan deebii keessan keessaa tokko galchaa.",
+    "finish": "Seenuu xumuraa",
+    "usePasskey": "Furtuu darbii (passkey) fayyadamaa",
+    "noPasskeysHere": "Biraawuzariin kun furtuu darbii fayyadamuu hin danda’u. Gadiitti karaa biraa fayyadamaa, ykn meeshaa danda’u irratti seenaa.",
+    "useRecovery": "Bakka isaa koodii deebii fayyadamaa",
+    "useApp": "Bakka isaa appii mirkaneessaa keessan fayyadamaa",
+    "startOver": "Irra deebi’aa jalqabaa",
+    "reloadNote": "Tarkaanfiin kun daqiiqaa {minutes} eega. Yoo fuula kana irraa baatan ykn irra deebi’aa fe’an, irra deebi’aa jecha darbii keessan galchuu qabdu.",
+    "expired": "Seenuun yeroo dheeraa fudhateera. Maaloo jecha darbii keessan irra deebi’aa galchaa."
+  },
+  "passkey": {
+    "cancelled": "Furtuun darbii hin fayyadamamne: gaaffichi dhiifameera ykn yeroon isaa darbeera, ykn meeshaan kun Glazecalc tiif furtuu darbii hin qabu. Maaloo irra deebi’aa yaalaa, ykn karaa biraa fayyadamaa.",
+    "registered": "Furtuun darbii kun duraanuu herrega keessan irra jira.",
+    "browserFailed": "Biraawuzariin kun furtuu darbii fayyadamuu hin dandeenye. Maaloo irra deebi’aa yaalaa, ykn karaa biraa fayyadamaa."
+  },
+  "forgot": {
+    "heading": "Jecha darbii keessan haaromsaa",
+    "checkInbox": "Saanduqaa fi kuusaa spam keessan ilaalaa. Yoo homtuu hin dhufne, teessoo mirkaneessaatii irra deebi’aa gaafadhaa.",
+    "intro": "Imeelii herrega keessanii galchaa, nutis jecha darbii haaraa filachuuf geessituu isiniif ergina.",
+    "email": "Imeelii:",
+    "send": "Geessituu haaromsaa ergaa",
+    "back": "Gara seensaatti deebi’aa",
+    "failed": "Dogoggora: imeelii haaromsaa erguun hin danda’amne. Maaloo irra deebi’aa yaalaa."
+  },
+  "reset": {
+    "heading": "Jecha darbii haaraa filadhaa",
+    "signIn": "Seenaa",
+    "incomplete": "Fuulli kun geessituu imeelii haaromsa jecha darbii irraa dhufu barbaada, kun immoo guutuu miti.",
+    "askAgain": "Geessituu haaraa gaafadhaa",
+    "password": "Jecha darbii haaraa:",
+    "confirmation": "Jecha darbii haaraa mirkaneessaa:",
+    "save": "Jecha darbii haaraa olkaa’aa",
+    "hint": "Yoo xiqqaate arfii 8. Meeshaan gara herregichaatti seene hundi ni baha.",
+    "failed": "Dogoggora: jecha darbii jijjiiruun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "secondStep": "Herregni keessan seensa tarkaanfii lamaa yoo fayyadame, seenuuf ammayyuu appii mirkaneessaa, furtuu darbii ykn koodii deebii ni barbaaddu."
+  },
+  "account": {
+    "trialTitle": "Yaalii keessan",
+    "trialLead": "Akka {name} tiin Glazecalc yaalaa jirtu.",
+    "keepHeading": "Hojii keessan eeggadhaa",
+    "keepText": "Yaaliin kunii fi wanti isa keessa jiru hundi guyyaa {date} ni balleessamu. Isaan eeggachuuf herrega bilisaa uumaa: qophiiwwan, meeshaalee fi yaadannoowwan keessan akkuma jiranitti turu, {name} immoo maqaa mul’atu keessan ta’ee tura.",
+    "createAccount": "Herrega uumaa",
+    "title": "Herrega keessan",
+    "signedInAs": "Akka {email} tiin seentaniittu.",
+    "contents": "Fuula kana irratti",
+    "changeHeading": "Jecha darbii keessan jijjiiraa",
+    "current": "Jecha darbii ammaa",
+    "currentMissing": "Jecha darbii keessan ammaa galchaa.",
+    "password": "Jecha darbii haaraa",
+    "passwordHint": "Yoo xiqqaate arfii 8. Meeshaaleen biroo herrega kana keessa seenan ni bahu.",
+    "confirmation": "Jecha darbii haaraa mirkaneessaa",
+    "change": "Jecha darbii jijjiiraa",
+    "changeFailed": "Dogoggora: jecha darbii jijjiiruun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "deleteHeading": "Herrega keessan haqaa",
+    "deleteText": "Kun herrega keessanii fi waan olkaa’tan hunda ni balleessa: qophiiwwan, meeshaalee, dabalattoota, yaadannoo, galmee gubinsaa fi gorsa. Kun deebi’uu hin danda’u.",
+    "deletePassword": "Jecha darbii keessan, mirkaneessuuf",
+    "deletePasswordMissing": "Mirkaneessuuf jecha darbii keessan galchaa.",
+    "delete": "Herrega koo haqaa",
+    "deleteFailed": "Dogoggora: herregicha haquun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "unverifiedHeading": "Imeelii keessan mirkaneessaa",
+    "unverifiedText": "Yeroo herrega kana uumtan geessituu gara {email} ergineerra. Teessoon kun keessan ta’uu mirkaneessuuf isa banaa. Hanga sanaatti yeroo isin gaafattan qofa, kan akka haaromsa jecha darbii, imeelii itti ergina.",
+    "resend": "Geessituu irra deebi’aa ergaa",
+    "resendFailed": "Dogoggora: geessituu erguun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "emailHeading": "Imeelii keessan jijjiiraa",
+    "emailText": "Gara teessoo haaraatti geessituu ergina, yeroo bantan imeeliin keessan ni jijjiirama. Teessoo ammaa keessanittis ni himna. Meeshaan gara herrega kanaatti seene hundi ni baha.",
+    "newEmail": "Imeelii haaraa",
+    "emailPassword": "Jecha darbii keessan, mirkaneessuuf",
+    "emailSend": "Geessituu ergaa",
+    "emailFailed": "Dogoggora: geessituu erguun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "signOutHeading": "Bakka hundatti ba’aa",
+    "signOutText": "Meeshaa hunda irratti isin baasa, kana dabalatee, akkasumas tokeniiwwan seensaa fi geessituu qooduu keessan ni dhaaba. Yoo meeshaa gattan ykn namni biraan seensa keessan qaba jettanii yaaddan itti fayyadamaa.",
+    "signOutButton": "Bakka hundatti ba’aa",
+    "signOutFailed": "Dogoggora: bahuun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "confirmStep": "Seensi tarkaanfii lamaa banaadha, kanaaf isin ta’uu keessan mirkaneessaa: jecha darbii keessanii fi tarkaanfii lammaffaa."
+  },
+  "mfa": {
+    "heading": "Seensa tarkaanfii lamaa",
+    "intro": "Yeroo seentan jecha darbii keessan dabalatee tarkaanfii lammaffaa gaafadhaa: koodii appii mirkaneessaa irraa, ykn furtuu darbii (passkey). Sana booda namni jecha darbii keessan bare iyyuu seenuu hin danda’u.",
+    "loadFailed": "Seensa tarkaanfii lamaa keessan fe’uun hin danda’amne. Maaloo fuulicha irra deebi’aa fe’aa.",
+    "on": "Seensi tarkaanfii lamaa banaadha.",
+    "onText": "Jecha darbii fi tarkaanfii lammaffaa keessaniin, ykn furtuu darbii qofaan seentu.",
+    "off": "Seensi tarkaanfii lamaa cufaadha.",
+    "badgeOn": "Banaa",
+    "badgeOff": "Cufaa",
+    "offText": "Isa banuuf, appii mirkaneessaa qindeessaa ykn furtuu darbii dabalaa.",
+    "confirmEmailFirst": "Dura oliitti imeelii keessan mirkaneessaa. Jijjiirama akkaataa seensaa keessanii isinitti himuuf, akkasumas yoo tarkaanfii lammaffaa gattan isin gargaaruuf isa fayyadamna.",
+    "appHeading": "Appii mirkaneessaa",
+    "appText": "Appiin bilbila keessan irra ykn bulchaa jecha darbii keessan keessa jiru sekondii 30 hundatti koodii haaraa agarsiisa, yeroo seentan galchuuf.",
+    "addApp": "Appii mirkaneessaa qindeessaa",
+    "removeApp": "Appii mirkaneessaa balleessaa",
+    "added": "Guyyaa {date} dabalame.",
+    "lastUsed": "Dhuma irratti guyyaa {date} fayyadamame.",
+    "notUsed": "Ammayyuu hin fayyadamamne.",
+    "passkeysHeading": "Furtuuwwan darbii (Passkeys)",
+    "passkeysText": "Furtuun darbii meeshaa kana ykn bilbila keessan irratti ashaaraa qubaa, fuula ykn cufaa iskiriinii keessaniin isin seensisa. Tarkaanfii lammaffaa keessan ta’uu, ykn jecha darbii keessan malee ofumaan isin seensisuu danda’a.",
+    "noPasskeysHere": "Biraawuzariin kun furtuu darbii uumuu ykn fayyadamuu hin danda’u. Biraawuzarii ykn meeshaa biraa yaalaa.",
+    "addPasskey": "Furtuu darbii dabalaa",
+    "removePasskey": "Furtuu darbii balleessaa",
+    "rename": "Maqaa jijjiiraa",
+    "remove": "Balleessaa",
+    "renameLabel": "Maqaa haaraa “{name}” tiif",
+    "saveName": "Maqaa olkaa’aa",
+    "name": "Maqaa furtuu darbiitiif",
+    "nameHint": "Akka furtuuwwan darbii keessan adda baastan, fakkeenyaaf “Laptop” ykn “Phone”.",
+    "nameCheck": "Furtuu darbiitiif maqaa arfii 1 hanga {most} qabu kennaa.",
+    "passkeyLimit": "Furtuuwwan darbii {most} qabdu, kunis isa ol’aanaa herregni tokko qabaachuu danda’uudha. Kan biraa dabaluuf tokko balleessaa.",
+    "codesTitle": "Koodiiwwan deebii",
+    "codesLeft": "{count, plural, one {Koodii deebii {total} keessaa # hafeera.} other {Koodiiwwan deebii {total} keessaa # hafaniiru.}} Appii keessan ykn furtuu darbii fayyadamuu yoo hin dandeenye, bakka isaa koodiin isin seensisa. Tokkoon tokkoon koodii al tokko hojjeta.",
+    "codesLow": "Dhihootti koodiiwwan haaraa uumaa. Yoo dhumanii fi appii fi furtuuwwan darbii keessan gattan, seenuu hin dandeessan.",
+    "newCodes": "Koodiiwwan deebii haaraa uumaa",
+    "offHeading": "Isa cufuu",
+    "offWhat": "Yeroo appii mirkaneessaa ykn furtuu darbii qabdan seensi tarkaanfii lamaa banaa ta’ee tura. Isa dhumaa isaanii balleessuun isa cufa, sana booda:",
+    "offPassword": "Seenuun jecha darbii keessan qofa barbaada, kanaaf namni isa bare kamiyyuu seenuu danda’a.",
+    "offCodes": "Koodiiwwan deebii keessan hojjechuu dhaabu.",
+    "offSignOut": "Meeshaan biraan gara herrega keessaniitti seene hundi ni baha. Kun seenee tura.",
+    "offEmail": "Akka cufame imeeliin isinitti himna.",
+    "offRemoveApp": "Seensa tarkaanfii lamaa cufaa (appicha balleessa)",
+    "offRemoveAppFirst": "Cufuu jalqabuuf appicha balleessaa",
+    "offPasskeys": "{count, plural, one {Cufuuf, oliitti Furtuuwwan darbii jalatti furtuu darbii keessan balleessaa.} other {Cufuuf, oliitti Furtuuwwan darbii jalatti furtuuwwan darbii keessan # balleessaa.}}",
+    "offPasskeysToo": "{count, plural, one {Furtuu darbii tokko illee qabdu: appichaa wajjin oliitti Furtuuwwan darbii jalatti balleessaa.} other {Furtuuwwan darbii # illee qabdu: appichaa wajjin oliitti Furtuuwwan darbii jalatti balleessaa.}}",
+    "addAppText": "Appii mirkaneessaa qindeessuuf, dura isin ta’uu keessan mirkaneessaa.",
+    "removeAppText": "Appii mirkaneessaa balleessuuf, isin ta’uu keessan mirkaneessaa.",
+    "addPasskeyText": "Furtuu darbiitiif maqaa kennaatii isin ta’uu keessan mirkaneessaa. Sana booda biraawuzariin keessan furtuu darbii akka uumtan isin gaafata.",
+    "removePasskeyText": "Furtuu darbii “{name}” balleessuuf, isin ta’uu keessan mirkaneessaa.",
+    "newCodesText": "Koodiiwwan haaraan kanneen moofaa keessan bakka bu’u, isaanis hojjechuu dhaabu. Isin ta’uu keessan mirkaneessaa.",
+    "lastFactor": "Kun tarkaanfii lammaffaa keessan dhumaa waan ta’eef, seensi tarkaanfii lamaa ni cufama koodiiwwan deebii keessanis hojjechuu dhaabu.",
+    "continue": "Itti fufaa",
+    "cancel": "Dhiisaa",
+    "password": "Jecha darbii keessan",
+    "factorLegend": "Akkasumas tarkaanfii lammaffaa keessan",
+    "passkeyNext": "Yeroo itti fuftan biraawuzariin keessan furtuu darbii keessan gaafata.",
+    "passkeyReadyText": "Galatoomaa. Amma furtuu darbii “{name}” uumaa: yeroo qabduu tuqan, biraawuzariin keessan ashaaraa qubaa, fuula ykn cufaa iskiriinii keessan, ykn bilbila keessan gaafata. Yoo hin hojjenne, irra deebi’aa osoo hin mirkaneessin daqiiqaa {minutes}f irra deebi’aa yaaluu dandeessu.",
+    "passkeyCreate": "Amma furtuu darbii dabalaa",
+    "useApp": "Bakka isaa appii mirkaneessaa keessan fayyadamaa",
+    "usePasskey": "Bakka isaa furtuu darbii fayyadamaa",
+    "useRecovery": "Bakka isaa koodii deebii fayyadamaa",
+    "failed": "Dogoggora: jijjiirama gochuun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "setupHeading": "Appii mirkaneessaa keessan qindeessaa",
+    "setupOpen": "Appii mirkaneessaa keessan banaatii herrega dabaluu filadhaa.",
+    "setupScan": "Koodii QR kana appiidhaan dubbisaa, ykn furtuu sana barreessaa.",
+    "setupTap": "Bilbila kana irratti Glazecalc gara appii mirkaneessaa ykn bulchaa jecha darbiitti dabaluuf qabduu tuqaa.",
+    "showQr": "Meeshaa biraa irratti qindeessuuf, koodii QR agarsiisaa",
+    "setupScanOther": "Meeshaa biraa irra jiru irratti appii mirkaneessaatiin dubbisaa.",
+    "qrAlt": "Koodii QR Glazecalc gara appii mirkaneessaatti dabaluuf",
+    "key": "Furtuu",
+    "copyKey": "Furtuu garagalchaa",
+    "openInApp": "Meeshaa kana irratti appii mirkaneessaatti dabalaa",
+    "clipboardNote": "Barreeffamni garagalchame seenaa clipboard keessanii keessa turuu fi meeshaalee keessan biroo bira ga’uu danda’a. Kallattiin gara bulchaa jecha darbii keessaniitti maxxansaati, sana booda seenaa clipboard keessanii qulqulleessaa.",
+    "setupCode": "Koodii dijiitii {digits} appiin amma Glazecalc tiif agarsiisu galchaa",
+    "setupFinish": "Qindeessuu xumuraa",
+    "codesHeading": "Koodiiwwan deebii keessan",
+    "codesText": "Kana bakka nageenya qabu kaa’aa, kan akka bulchaa jecha darbii keessanii, ykn maxxansaati waraqaa keessan wajjin kaa’aa. Appii keessan ykn furtuu darbii fayyadamuu yoo hin dandeenye, bakka isaa koodiin isin seensisa. Tokkoon tokkoon koodii al tokko hojjeta. Amma qofa mul’atu.",
+    "print": "Koodiiwwan maxxansaa",
+    "printNote": "Tokkoon tokkoon koodii al tokko hojjeta. Fuula kana bakka nageenya qabu kaa’aa.",
+    "download": "Akka faayila barreeffamaatti buufadhaa",
+    "copy": "Koodiiwwan garagalchaa",
+    "copied": "Garagalchameera.",
+    "copyFailed": "Garagalchuun hin danda’amne. Maaloo barreeffamicha filadhaatii garagalchaa.",
+    "saved": "Isaan olkaa’eera",
+    "fileTitle": "Koodiiwwan deebii Glazecalc kan {email}",
+    "fileNote": "Tokkoon tokkoon koodii al tokko hojjeta. Faayila kana bakka nageenya qabu kaa’aa."
+  },
+  "export": {
+    "heading": "Daataa koo buufadhaa",
+    "text": "Waan herregni keessan qabate hunda garagalcha isaa akka faayila tokkootti olkaa’aa: bal’ina keessan, qindaa’inoota, meeshaalee harka keessan jiran, qophiiwwan, meeshaalee, dabalattoota, yaadannoo, galmee gubinsaa, gorsa fi kuusaa kosii. Jecha darbii keessan hin dabalatu. Faayilicha bakka dhuunfaa kaa’aa, sababni isaas waan olkaa’tan hunda qabata.",
+    "json": "Hunda buufadhaa (JSON)",
+    "csvText": "Ykn Excel, Numbers ykn Sheets keessatti banuuf gabatee qophiiwwan keessanii qofa ykn meeshaalee keessan qofa olkaa’aa.",
+    "recipes": "Qophiiwwan (CSV)",
+    "materials": "Meeshaalee (CSV)"
+  },
+  "import": {
+    "heading": "Daataa koo galchaa",
+    "text": "Galmeewwan faayila daataa Glazecalc irraa (faayila JSON kan Daataa koo buufadhaa irraa) gara herrega kanaatti fidaa: herrega biraa irraa, ykn garagalcha olkaa’tan irraa. Osoo homtuu hin dabalamin dura waan inni qabatu argitu.",
+    "never": "Galmeewwan qofatu galfama, akkasumas yoo filattan qindaa’inoota, gatiiwwanii fi meeshaalee harka keessan jiran. Gonkumaa herrega, imeelii isaa, karaalee seensaa, tokeniiwwan seensaa, geessituuwwan qooduu, seenaa ykn kuusaa kosii miti.",
+    "choose": "Faayila daataa Glazecalc filadhaa (.json)",
+    "tooBig": "Faayilli kun 20 MB ol guddaadha, kunis isa ol’aanaa galchuun tokko fudhachuu danda’uudha.",
+    "notJson": "Faayilli kun dubbifamuu hin danda’u. Maaloo Daataa koo buufadhaa irraa faayila JSON filadhaa.",
+    "previewFailed": "Faayila kana dubbisuun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "previewHeading": "Waan faayilli kun qabatu",
+    "row": "{what}: {new} kan dabalamu, {identical} duraanuu as jira (irra darbame), {similar} maqaa keessan keessaa tokko waliin walfakkaatu",
+    "kinds": {
+      "recipes": "{count, plural, one {qophii #} other {qophiiwwan #}}",
+      "materials": "{count, plural, one {meeshaa #} other {meeshaalee #}}",
+      "additives": "{count, plural, one {dabalataa #} other {dabalattoota #}}",
+      "firing": "{count, plural, one {galmee gubinsaa #} other {galmeewwan gubinsaa #}}",
+      "notes": "{count, plural, one {yaadannoo #} other {yaadannoowwan #}}",
+      "advice": "{count, plural, one {gorsa #} other {gorsaawwan #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {Qabeenyi # meeshaa faayilicha keessa hin jirre maqaa dhaha. Qorannoo isaa ni eeggata, garuu kana booda meeshaa wajjin hin walqabsiifamne.} other {Qabeenyaawwan # meeshaalee faayilicha keessa hin jirre maqaa dhahu. Qorannoo isaanii ni eeggatu, garuu kana booda meeshaalee wajjin hin walqabsiifamne.}}",
+      "firingLinkDropped": "{count, plural, one {Geessituun # gara galmee gubinsaa faayilicha keessa hin jirretti jiru dhiifameera.} other {Geessituuwwan # gara galmeewwan gubinsaa faayilicha keessa hin jirretti jiran dhiifamaniiru.}}",
+      "noteUnlinked": "{count, plural, one {Yaadannoon # waa’ee galmee faayilicha keessa hin jirreeti. Akka yaadannoo waliigalaatti eegameera.} other {Yaadannoowwan # waa’ee galmeewwan faayilicha keessa hin jirreeti. Akka yaadannoo waliigalaatti eegamaniiru.}}",
+      "keyDropped": "{count, plural, one {Gatiin ykn meeshaan harka jiru # meeshaa faayilicha keessa hin jirre maqaa dhaha, kanaaf dhiifameera.} other {Gatiiwwan ykn meeshaaleen harka jiran # meeshaalee faayilicha keessa hin jirre maqaa dhahu, kanaaf dhiifamaniiru.}}"
+    },
+    "similarHeading": "Maqaa tokko, qabiyyee adda addaa",
+    "similarText": "Kanneen kun maqaa galmee duraanuu qabdan tokkoo waliin tokkuma qabu, garuu qabiyyee tokko miti. Tokkoon tokkoon isaaniitiif maal akka godhamu filadhaa.",
+    "replaceNote": "Bakka buusuun gosa faayilichaa bakka kan keessanii kaa’a. Gosti keessan seenaa galmichaa keessa tura, kanaaf gara isaatti deebi’uu dandeessu.",
+    "allBoth": "Hundaafuu lachuu kaa’aa",
+    "allSkip": "Hunda irra darbaa",
+    "allReplace": "Hunda bakka buusaa",
+    "choiceBoth": "Lachuu kaa’aa",
+    "choiceSkip": "Irra darbaa",
+    "choiceReplace": "Kan koo bakka buusaa",
+    "yours": "Kan keessan: {title}",
+    "untitled": "Mata duree hin qabne",
+    "chooseEach": "Maaloo galmeewwan maqaa keessan keessaa tokkoo wajjin wal fakkaatu qaban tokkoon tokkoon isaaniitiif maal akka godhamu filadhaa.",
+    "optionsHeading": "Faayilicha irraas fudhaa",
+    "optPreferences": "{count, plural, one {Qindaa’ina #, bakka kan koo} other {Qindaa’inoota #, bakka kan koo}}",
+    "optPrices": "{count, plural, one {Gatii meeshaa #; meeshaa anis gatii itti kenneef gatiin faayilichaa ni moo’a} other {Gatiiwwan meeshaa #; meeshaalee anis gatii itti kenneef gatiin faayilichaa ni moo’a}}",
+    "optShelf": "{count, plural, one {Meeshaa harka jiru #, gara kan kootti dabalame} other {Meeshaalee harka jiran #, gara kan kootti dabalaman}}",
+    "overLimit": "Kun galmeewwan {count} ni dabala ture, garuu herregni keessan dabalata {room} qofaaf iddoo qaba. Maaloo galmeewwan muraasa balleessaa, ykn kanneen keessaa muraasa irra darbaa.",
+    "nothingNew": "Wanti faayila kana keessa jiru hundi duraanuu as jira.",
+    "import": "Galchaa",
+    "cancel": "Faayila biraa filadhaa",
+    "importFailed": "Galchuun hin hojjenne. Homtuu hin galfamne. Maaloo irra deebi’aa yaalaa.",
+    "problemRow": "{kind, select, recipes {Qophii} materials {Meeshaa} additives {Dabalataa} firing {Galmee gubinsaa} notes {Yaadannoo} advice {Gorsa} other {Galmee}} {number} {title}: {reason}",
+    "problemNotObject": "galmee miti",
+    "problemMissing": "{field} dhibameera",
+    "problemInvalid": "{field} sirrii miti",
+    "doneHeading": "Galchuun xumurameera",
+    "doneRow": "{what}: {added} dabalame, {replaced} bakka bu’e, {skipped} irra darbame",
+    "undoText": "Hanga guyyaa {date} tti galchuu kana duubatti deebisuu dandeessu. Duubatti deebisuun waan inni dabale hunda, jijjiirama sana booda galmeewwan sana irratti hojjetame waliin ni balleessa, waan bakka buuses bakka isaatti deebisa.",
+    "undo": "Galchuu kana duubatti deebisaa",
+    "undone": "Galchuun duubatti deebi’eera.",
+    "undoFailed": "Galchuu duubatti deebisuun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "again": "Faayila biraa galchaa"
+  },
+  "trash": {
+    "heading": "Kuusaa kosii",
+    "text": "Waan yaadannoo keessan irraa balleessitan guyyoota 30f Kuusaa kosii keessa eega. Achii bakka isaatti deebisaa, ykn dhaabbataan haqaa.",
+    "open": "Kuusaa kosii banaa"
+  },
+  "shared": {
+    "heading": "Qophiiwwan qoodaman",
+    "text": "Qophiiwwan isin geessituudhaan qooddan, kan namni geessituu qabu kamiyyuu herrega malee dubbisuu danda’u. Geessituun al tokko qofa, yeroo uumamutti mul’ata, kanaaf asitti agarsiifamuu hin danda’u. Qophii tokko irra deebi’anii qooduuf, qophicha jalaa Dabalata jalatti geessituu haaraa uumaa.",
+    "since": "Guyyaa {date} irraa eegalee qoodame",
+    "notesShown": "Yaadannoon mul’ateera",
+    "notesHidden": "Yaadannoon hin mul’anne",
+    "untitled": "Qophii mata duree hin qabne",
+    "stop": "Qooduu dhaabaa",
+    "stopName": "Qooduu {name} dhaabaa",
+    "stopped": "{name} kana booda hin qoodamu. Geessituun isaa kana booda hin hojjetu.",
+    "stopFailed": "Sun hin hojjenne. Maaloo irra deebi’aa yaalaa.",
+    "fetchFailed": "Qophiiwwan qoodaman keessan fe’amuu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
+    "none": "Qophii tokko illee qoodaa hin jirtan."
+  },
+  "settings": {
+    "heading": "Qindaa’inoota",
+    "intro": "Herrega keessan wajjin olkaa’amu, kanaaf meeshaa hunda irratti eegamu.",
+    "saveFailed": "Qindaa’inni olkaa’amuu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
+    "language": {
+      "legend": "Afaan",
+      "help": "Afaan appichaa, qajeelfamootaa fi imeeliiwwan keessanii. Isa jijjiiruun fuula kana afaan sanaan bana.",
+      "saved": "Olkaa’ameera: {language}."
+    },
+    "region": {
+      "legend": "Bakka itti hojjettan",
+      "none": {
+        "label": "Hin filatamne",
+        "saved": "Olkaa’ameera: naannoon hin filatamne; qindaa’inoonni bu’uuraa biraawuzarii keessan hordofu."
+      },
+      "saved": "Olkaa’ameera: {region}.",
+      "help": "Meeshaalee achi gurguraman, fi qindaa’inoota bu’uuraa gadii kan lakkoofsota, guyyaawwan, hoo’aa fi cones. Hanga filattanitti, afaan biraawuzarii keessanii hordofu."
+    },
+    "format": {
+      "legend": "Lakkoofsotaa fi guyyaawwan",
+      "auto": {
+        "label": "Akka afaanii fi naannoo kootti",
+        "saved": "Olkaa’ameera: lakkoofsotaa fi guyyaawwan akka afaanii fi naannoon keessan barreessanitti."
+      },
+      "saved": "Olkaa’ameera: lakkoofsotaa fi guyyaawwan akka {language} keessatti.",
+      "help": "Akkaataa lakkoofsotaa fi guyyaawwan itti barreeffaman: 12,345.6 ykn 12.345,6, fi tartiiba guyyaa fi ji’aa."
+    },
+    "calendar": {
+      "legend": "Kaalaandarii",
+      "help": "Kaalaandarii guyyaawwan keessatti mul’atan. Guyyaawwan isin barreessitan kaalaandarii Girigooriyaanii keessa turu.",
+      "gregory": {
+        "label": "Girigooriyaanii",
+        "saved": "Olkaa’ameera: guyyaawwan kaalaandarii Girigooriyaanii keessatti mul’atu."
+      },
+      "buddhist": {
+        "label": "Bara Buudistii Taayilaand",
+        "saved": "Olkaa’ameera: guyyaawwan bara Buudistii Taayilaand keessatti mul’atu."
+      },
+      "japanese": {
+        "label": "Bara Jaappaan",
+        "saved": "Olkaa’ameera: guyyaawwan baroota Jaappaan keessatti mul’atu."
+      }
+    },
+    "digits": {
+      "legend": "Lakkoofsota (Digits)",
+      "help": "Lakkoofsota ittiin mul’atan. Afaanonni tokko tokko kan ofii isaanii qabu, kan akka Arabiffaa, Beengaalii fi Hindii, bakki isin jirtanis kamtu akka baratame murteessa. Lakkoofsa kaminiyyuu barreessuu dandeessu.",
+      "auto": {
+        "label": "Akka bakka isin jirtanitti baratameetti",
+        "saved": "Olkaa’ameera: lakkoofsonni akka bakka isin jirtanitti baratameetti."
+      },
+      "western": {
+        "label": "Lakkoofsota Dhihaa, 0–9",
+        "saved": "Olkaa’ameera: lakkoofsonni dijiitii 0–9 dhaan mul’atu."
+      },
+      "native": {
+        "label": "Lakkoofsota afaanichaa ofii isaa, bakka inni qabutti",
+        "saved": "Olkaa’ameera: lakkoofsonni lakkoofsota afaanichaa ofii isaatiin mul’atu, bakka inni qabutti."
+      }
+    },
+    "decimalMark": {
+      "legend": "Hammamtaa barreessuu",
+      "either": {
+        "label": "Desimaalaaf qoodduu ykn tuqaa",
+        "example": "12,5 ykn 12.5",
+        "saved": "Olkaa’ameera: hammamtaan qoodduu ykn tuqaadhaan barreeffamuu danda’a."
+      },
+      "comma": {
+        "label": "Desimaalaaf qoodduu",
+        "saved": "Olkaa’ameera: hammamtaan desimaalaaf qoodduudhaan barreeffama."
+      },
+      "point": {
+        "label": "Desimaalaaf tuqaa",
+        "saved": "Olkaa’ameera: hammamtaan desimaalaaf tuqaadhaan barreeffama."
+      },
+      "help": "Lachuunuu waliin, hammamtaan akka 1,250 akkaataa lakkoofsonni keessan oliitti barreeffamaniin dubbifama."
+    },
+    "temperature": {
+      "legend": "Hoo’a",
+      "celsius": {
+        "label": "Seelsiyasii",
+        "saved": "Olkaa’ameera: hoo’a °C dhaan."
+      },
+      "fahrenheit": {
+        "label": "Faareenhaayitii",
+        "saved": "Olkaa’ameera: hoo’a °F dhaan."
+      },
+      "help": "Hanga filattanitti, kun naannoo keessan hordofa: Yunaayitid Isteetis keessatti °F, bakka birootti °C."
+    },
+    "cones": {
+      "legend": "Gubinsa",
+      "orton": {
+        "label": "Orton cones",
+        "example": "cone 04, cone 6",
+        "saved": "Olkaa’ameera: gara Orton cones gubuu."
+      },
+      "sk": {
+        "label": "SK cones, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Olkaa’ameera: gara SK cones gubuu."
+      },
+      "temperature": {
+        "label": "Hoo’a, akka sagantaa to’ataa kiln",
+        "saved": "Olkaa’ameera: hoo’aan gubuu."
+      },
+      "help": "Hanga filattanitti, kun naannoo keessan hordofa: US, UK, Ayerlaand, Awustiraaliyaa fi Niiw Ziilaand keessatti Orton cones, Jaappaan keessatti SK cones, Awurooppaa hafe keessatti hoo’a."
+    },
+    "density": {
+      "legend": "Rukkoo glaze (Glaze density)",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "Olkaa’ameera: rukkoo glaze akka specific gravitytti.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Digirii Baumé, haayidiromeetira irraa",
+        "saved": "Olkaa’ameera: rukkoo glaze digirii Baumé dhaan."
+      },
+      "pint": {
+        "label": "Ulfaatina paayintii, aawunsii paayintii impaayerii tokko keessaa",
+        "saved": "Olkaa’ameera: rukkoo glaze akka ulfaatina paayintiitti."
+      },
+      "help": "Akkaataa qajeelfamoonni furdina glaze itti kennan. Hanga filattanitti, kun naannoo keessan hordofa: Xaaliyaanii fi Jaappaan keessatti digirii Baumé, bakka birootti specific gravity."
+    },
+    "currency": {
+      "legend": "Maallaqa gatiiwwaniif",
+      "help": "Gatiin isin meeshaaleef kennitan, fi wanni batch tokko baasu, maallaqa kanaan. Isa jijjiiruun gatiiwwan duraan kennitan hin jijjiiru. Hanga filattanitti, kun naannoo keessan hordofa.",
+      "saved": "Olkaa’ameera: gatiiwwan {currency} dhaan.",
+      "notConverted": "Gatiin keessan olkaa’ame hin jijjiiramne: ammayyuu lakkoofsota isin kennitaniidha."
+    },
+    "theme": {
+      "legend": "Ifaa ykn dukkana",
+      "system": {
+        "label": "Akka meeshaan kun qindaa’etti",
+        "saved": "Olkaa’ameera: ifaa ykn dukkana akka meeshaan tokkoon tokkoon isaa qindaa’etti."
+      },
+      "light": {
+        "label": "Ifaa",
+        "saved": "Olkaa’ameera: yeroo hunda ifaa."
+      },
+      "dark": {
+        "label": "Dukkana",
+        "saved": "Olkaa’ameera: yeroo hunda dukkana."
+      },
+      "help": "Qophiiwwan maxxanfaman yeroo hunda adii irratti gurraacha."
+    },
+    "palette": {
+      "legend": "Halluuwwan",
+      "saved": "Olkaa’ameera: qabduuwwanii fi geessituuwwan {palette}.",
+      "help": "Qabduuwwan, geessituuwwanii fi caasaawwaniif, glaze tiin moggaafaman. Tokkoon tokkoon isaanii ifaa fi dukkana keessatti dubbisuuf salphaadha."
+    },
+    "weightUnit": {
+      "legend": "Ulfaatina batch",
+      "grams": {
+        "label": "Giraama",
+        "saved": "Olkaa’ameera: ulfaatinni batch giraama keessa jira."
+      },
+      "pounds": {
+        "label": "Paawundii fi aawunsii",
+        "saved": "Olkaa’ameera: ulfaatinni batch paawundii fi aawunsii keessa jira."
+      },
+      "help": "Batchwwan maxxanfamaniif."
+    },
+    "gramPrecision": {
+      "legend": "Giraama batchwwan maxxanfaman irratti",
+      "single": {
+        "label": "Hanga tokko kurnaffaa giraamaatti",
+        "saved": "Olkaa’ameera: giraamni hanga tokko kurnaffaatti mul’ata."
+      },
+      "full": {
+        "label": "Sirrummaa guutuu",
+        "saved": "Olkaa’ameera: giraamni guutuutti, hanga bakka desimaalaa 5tti mul’ata."
+      },
+      "help": "Hanga tokko kurnaffaatti, hammamtaan 10 g gadi ta’an ammayyuu dhibbaffaa (2.35 g) agarsiisu, halluu kennitoota batch qorannoo xixiqqaa keessa jiraniif."
+    },
+    "lead": {
+      "legend": "Lead (Pb)",
+      "off": {
+        "label": "Cufaa: gonkumaa lead (Pb) qophiitti hin dabalin ykn hin yaadin",
+        "saved": "Olkaa’ameera: lead (Pb) gonkumaa qophiitti hin dabalamu ykn hin yaadamu."
+      },
+      "on": {
+        "label": "Banaa: meeshaaleen lead (Pb) qaban dabalamuu fi yaadamuu danda’u",
+        "saved": "Olkaa’ameera: meeshaaleen lead (Pb) qaban dabalamuu fi yaadamuu danda’u."
+      },
+      "help": "Lead (Pb) hafuuraan fudhachuun ykn liqimsuun summaa’aadha qaama keessattis walitti kuufama, akkasumas glaze lead (Pb) qabu gara nyaataa fi dhugaatiitti isa gadi lakkisuu danda’a; herregni tokko illee mi’i gubame tokko kana gochuu fi dhiisuu isaa himuu hin danda’u. Yeroo cufamu, qophiiwwan duraanuu lead (Pb) qaban akkuma turanitti banamu.",
+      "warning": "Lead (Pb) akka frit qofaatti fayyadamaa malee gonkumaa akka lead diimaa, adii ykn keelloo dheedhii ykn litharge tti miti. Jiidhaan makaa, gonkumaa hin biifinaa, haguuggii fuulaa hafuuraa (respirator) uffadhaatii jiidhaan qulqulleessaa. Mi’a glaze lead (Pb) qabu nyaataa fi dhugaatii irraa fageessaa yoo qorannoon ba’uu albuudotaa (leach test) laaboraatoorii kan mi’a gubame sanaa darbe malee.",
+      "turnOn": "Lead (Pb) banaa",
+      "keepOff": "Cufaa kaa’aa"
+    },
+    "englishTerms": {
+      "legend": "Jechoota Ingiliffaa",
+      "off": {
+        "label": "Cufaa",
+        "saved": "Olkaa’ameera: jechoonni Ingiliffaa hin jiran."
+      },
+      "on": {
+        "label": "Jechoota ijoo booda Ingiliffa agarsiisi",
+        "saved": "Olkaa’ameera: jechoota ijoo booda Ingiliffi ni mul’ata."
+      },
+      "help": "Maddoota Ingiliffaa, kan akka Digitalfire, kana biratti dubbisuuf: jechoonni ijoon Ingiliffa isaanii hammattuu keessatti argatu."
+    },
+    "notice": {
+      "legend": "Beeksisa hiikkaa",
+      "shown": {
+        "label": "Mul’ata",
+        "saved": "Olkaa’ameera: beeksisni ni mul’ata."
+      },
+      "hidden": {
+        "label": "Dhokata",
+        "saved": "Olkaa’ameera: beeksisni dhokateera. Sararri isaa tokko qajeelfamoota nageenyaa keessa tura.",
+        "savedPlain": "Olkaa’ameera: beeksisni dhokateera. Sararri isaa tokko gubbaa tokkoon tokkoon fuulaa irra tura."
+      },
+      "help": "Yaadannoo gubbaa tokkoon tokkoon fuulaa irra jiru kan AI dhaan akka hiikame himu, karaa sirreeffama itti yaada kennanis waliin."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Imeelii keessan mirkaneessaa",
+    "intro": "Teessoo kana mirkaneessuuf qabduu tuqaa.",
+    "confirm": "Mirkaneessaa",
+    "incomplete": "Fuulli kun geessituu imeelii mirkaneessaa irraa dhufu barbaada, kun immoo guutuu miti.",
+    "account": "Herrega keessan",
+    "signIn": "Seenaa",
+    "failed": "Dogoggora: teessoo mirkaneessuun hin danda’amne. Maaloo irra deebi’aa yaalaa."
+  },
+  "providers": {
+    "continueGoogle": "Google waliin itti fufaa",
+    "continueGithub": "GitHub waliin itti fufaa",
+    "continueMicrosoft": "Microsoft tiin seenaa",
+    "failed": "Seenuun hin hojjenne. Maaloo irra deebi’aa yaalaa.",
+    "heading": "Google, GitHub fi Microsoft",
+    "intro": "Isaan seenuuf herrega Google, GitHub ykn Microsoft walqabsiisaa. Glazecalc irraa id herregichaa qofa qabata malee gonkumaa maqaa isaa, suuraa isaa ykn waan biraa kamiyyuu miti, akkasumas seensi tarkaanfii lamaa ammayyuu tarkaanfii lammaffaa isaa ni gaafata.",
+    "passwordless": "Herregni kun jecha darbii hin qabu. Imeelii keessan, seensa tarkaanfii lamaa ykn karaalee ittiin seentan jijjiiruuf, ykn herrega keessan haquuf, Google, GitHub ykn Microsoft, isa walqabsiiftan kamiinuu irra deebi’aa seenuudhaan isin ta’uu keessan mirkaneessitu. Jecha darbii kaa’uus dandeessu.",
+    "setPassword": "Jecha darbii kaa’uuf geessituu imeeliin naaf ergaa",
+    "setPasswordUnlinks": "Geessituu imeeliin ergameen jecha darbii kaa’uun Google, GitHub fi Microsoft illee adda baasa. Booda irra deebi’aa walqabsiisuu dandeessu.",
+    "setPasswordFailed": "Geessituu erguun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "confirmFirst": "Google, GitHub ykn Microsoft walqabsiisuuf, dura geessituu nuti isiniif ergineen imeelii keessan mirkaneessaa.",
+    "linkedOn": "Guyyaa {date} walqabsiifame",
+    "notLinked": "Hin walqabsiifamne",
+    "link": "{provider} walqabsiisaa",
+    "unlink": "{provider} adda baasaa",
+    "linkFailed": "Walqabsiisuun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "reauthIntro": "Herregni kun jecha darbii hin qabu, kanaaf irra deebi’aa seenuudhaan isin ta’uu keessan mirkaneessaa. Sana booda daqiiqaa 5 keessatti jijjiiramicha godhaa.",
+    "reauthButton": "{provider} tiin irra deebi’aa seenaa",
+    "reauthHeld": "{provider} tiin irra deebi’aa seentaniittu. Daqiiqaa 5 itti aanan keessatti jecha darbii malee jijjiirama tokko gochuu dandeessu.",
+    "reauthFirst": "Maaloo dura qabduuwwan olii keessaa tokkoon irra deebi’aa seenaa.",
+    "reauthFailed": "Irra deebi’aa seenuu jalqabuun hin danda’amne. Maaloo irra deebi’aa yaalaa."
+  },
+  "apps": {
+    "title": "Appiiwwan walqabatan",
+    "lead": "Gargaartota, iskiriiptotaa fi appiiwwan galmeewwan keessan bira ga’uu danda’an. Tokkoon tokkoon isaanii maal akka hojjetan ilaalaa, waan isaan gara Kuusaa kosiitti geessan bakka isaatti deebisaa, akkasumas yeroo barbaaddanitti dhaabaa.",
+    "listHeading": "Appiiwwan walqabatanii fi tokeniiwwan seensaa keessan",
+    "listLabel": "Appiiwwan walqabatanii fi tokeniiwwan seensaa",
+    "makeToken": "Tokenii seensaa uumaa",
+    "none": "Homtuu herrega keessan wajjin wal hin qabsiifamne.",
+    "loadFailed": "Appiiwwan walqabatan keessan fe’amuu hin dandeenye. Maaloo irra deebi’aa yaaluuf fuulicha irra deebi’aa fe’aa.",
+    "kindToken": "Tokenii seensaa",
+    "kindOauth": "Appii walqabate",
+    "clientHost": "Teessoo appii: {host}",
+    "redirectHost": "Gara kanaatti isin deebisa: {host}",
+    "last90": "Guyyoota 90 darban keessatti:",
+    "nothingDone": "Guyyoota 90 darban keessatti homaa hin jijjiirre.",
+    "count": {
+      "create": "{count, plural, one {galmee # hojjetame} other {galmeewwan # hojjetaman}}",
+      "change": "{count, plural, one {galmee # jijjiirame} other {galmeewwan # jijjiiraman}}",
+      "trash": "{count, plural, one {galmee # gara Kuusaa kosiitti geeffame} other {galmeewwan # gara Kuusaa kosiitti geeffaman}}",
+      "restore": "{count, plural, one {galmee # bakka isaatti deebi’e} other {galmeewwan # bakka isaaniitti deebi’an}}",
+      "undo": "{count, plural, one {jijjiirama # duubatti deebi’e} other {jijjiiramoonni # duubatti deebi’an}}"
+    },
+    "action": {
+      "create": "Hojjetame",
+      "change": "Jijjiirame",
+      "trash": "Gara Kuusaa kosiitti geeffame:",
+      "restore": "Bakka isaatti deebi’e:",
+      "undo": "Jijjiirama kana irratti hojjetame duubatti deebise:"
+    },
+    "show": "Bal’ina agarsiisaa",
+    "hide": "Bal’ina dhoksaa",
+    "showNamed": "Bal’ina {name} agarsiisaa",
+    "hideNamed": "Bal’ina {name} dhoksaa",
+    "loading": "Fe’aa jira...",
+    "detailFailed": "Bal’ina fe’uun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "movedHeading": "Gara Kuusaa kosiitti geeffaman",
+    "movedNone": "Wanti inni geesse tokko illee ammayyuu Kuusaa kosii keessa hin jiru.",
+    "putAllBack": "Hunda bakka isaaniitti deebisaa",
+    "activityHeading": "Waan inni hojjete",
+    "activityNone": "Guyyoota 90 darban keessatti homtuu hin jiru.",
+    "older": "Kanneen moofaa agarsiisaa",
+    "revokeQuestion": "{name} haquu? Yeruma sana hojjechuu dhaaba.",
+    "revokeYes": "Eeyyee, haqaa",
+    "revokeAll": "Hunda haqaa",
+    "revokeAllQuestion": "{count, plural, one {Walqabsiisa # ammayyuu hojjetu haquu?} other {Walqabsiisota # hunda ammayyuu hojjetan haquu?}} Yeruma sana hojjechuu dhaabu.",
+    "revokeFailed": "Dogoggora: haquun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "restoreFailed": "Dogoggora: galmeewwan bakka isaaniitti deebisuun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "selfDescribed": "kan of ibsu",
+    "selfDescribedNote": "Ofumaan of galmeesse, kanaaf maqaan isaa waan inni waa’ee ofii isaa jedhu qofadha.",
+    "confirm": {
+      "heading": "Jijjiiramoota dura mirkaneessaa",
+      "intro": "Jijjiiramni gargaaraa, appii ykn tokenii seensaa irraa dhufu hanga isin asitti, seenanii, hayyamtanitti eeguu fi dhiisuu isaa filadhaa. Hanga isin hayyamtanitti wanti inni gaafatu tokko illee hin jijjiiramu.",
+      "off": "Gonkumaa hin gaafatin",
+      "offHint": "Jijjiiramoonni yeruma sana hojjetamu. Tokkoon tokkoon isaanii galmichaa akkuma turetti eega, kanaaf duubatti deebisuu dandeessu, wanti tokkoon tokkoon appii hojjetes gadiitti mul’ata.",
+      "removals": "Balleessuu dura gaafadhaa",
+      "removalsHintSite": "Galmee gara Kuusaa kosiitti geessuun, meeshaa tokko meeshaalee harka keessan jiran irraa kaasuun, ykn galmee gubinsaa qophii irraa kaasuun marsariitii kana irratti hayyama keessan eega.",
+      "all": "Jijjiirama hunda dura gaafadhaa",
+      "allHint": "Galmeen haaraan, jijjiiramni, duubatti deebisuun fi balleessuun hundi marsariitii kana irratti hayyama keessan eega.",
+      "how": "Jijjiiramni eegu fuula mataa isaa qaba, kan gargaaraan ykn iskiriippiin geessituu isaa isiniif kennu. Daqiiqaa 30 eega, sana booda homtuu hin jijjiiramu. Tokeniin seensaa “Jijjiiramoonni tokenii kana irraa dhufan mirkaneessaa hin barbaadan” jedhuun hojjetame gonkumaa hin gaafatamu.",
+      "exempt": "Jijjiiramoonni isaa mirkaneessaa hin barbaadan.",
+      "saveFailed": "Dogoggora: filannoon keessan olkaa’amuu hin dandeenye. Maaloo irra deebi’aa yaalaa."
+    }
+  },
+  "connect": {
+    "title": "Appii gara herrega keessaniitti walqabsiisaa",
+    "loading": "Fe’aa jira...",
+    "loadFailed": "Gaaffiin appii walqabsiisuu kun fe’amuu hin dandeenye. Maaloo fuulicha irra deebi’aa fe’aa, ykn appii keessatti irra deebi’aa jalqabaa.",
+    "answerFailed": "Dogoggora: deebiin keessan ergamuu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
+    "toAccount": "Gara herrega keessanii deemaa",
+    "asking": "Appiin kun gara herrega Glazecalc keessaniitti walqabachuu gaafachaa jira:",
+    "noName": "Appii maqaa hin qabne",
+    "selfDescribed": "kan of ibsu",
+    "selfDescribedNote": "Ofumaan of galmeesse, kanaaf maqaan kun waan inni waa’ee ofii isaa jedhu qofadha. Glazecalc isa hin mirkaneessine.",
+    "account": "Akka {email} tiin seentaniittu",
+    "appAddress": "Teessoo appii",
+    "checked": "(Glazecalc tiin mirkanaa’e)",
+    "answerTo": "Bakka deebiin keessan deemu",
+    "ownComputer": "Kompiitara keessan ofii",
+    "appOnDevice": "Appii meeshaa keessan irraa kan geessituuwwan {scheme} banu",
+    "loopbackWarning": "Appiin kun deebii kompiitara keessan ofii irratti argata. Yoo kana ofii keessanii, kompiitara kana irratti, amma qofa jalqabdan hayyamaa.",
+    "loopbackWriteWarning": "Galmeewwan keessan jijjiiruus ni gaafata: sagantaan kompiitara kana irraa deebicha fudhatu kamiyyuu sana booda isaan jijjiiruu danda’a.",
+    "appSchemeWarning": "Deebiin gara appii meeshaa keessan irraa geessituuwwan {scheme} banu kamiyyuutti deema. Teessoon hafe hin mirkanaa’u, kanaaf akka marsariitii kamiyyuu fakkaachuu danda’a. Yoo kana appii amantan irraa amma qofa jalqabdan hayyamaa.",
+    "elsewhereWarning": "Teessoon appii kanaa {app}, garuu deebiin keessan gara {answer} deema. Yoo kana eegdan qofa hayyamaa.",
+    "canHeading": "Waan inni gochuu danda’u",
+    "canRead": "Qophiiwwan, yaadannoo, meeshaalee, meeshaalee harka jiranii fi qindaa’inoota keessan dubbisuu.",
+    "readOnly": "Homaa jijjiiruu hin danda’u.",
+    "alsoWrite": "Galmeewwan koo akka jijjiirus hayyami",
+    "writeWarning": "Sana booda galmeewwan keessan uumuu fi jijjiiruu, akkasumas gara Kuusaa kosiitti geessuu danda’a. Tokkoon tokkoon jijjiiramaa gosa galmichaa akkuma turetti eega, kanaaf duubatti deebisuu dandeessu. Yeroo kamiyyuu Appiiwwan walqabatan irratti haquu dandeessu.",
+    "privacy": "Wanti Glazecalc waa’ee appiiwwan walqabatanii eegu <privacy>beeksisa dhuunfaa</privacy> keessa jira. Appiiwwan keessan <apps>Appiiwwan walqabatan</apps> irratti ilaaluu fi haquu dandeessu.",
+    "allow": "Hayyamaa",
+    "deny": "Hin hayyamin",
+    "sending": "Deebii keessan gara appiitti ergaa jira..."
+  },
+  "tokens": {
+    "heading": "Tokeniiwwan seensaa",
+    "intro": "Tokeniin seensaa gargaaraan AI ykn iskiriippiin keessan ofii qophiiwwan, meeshaalee, yaadannoo fi galmee gubinsaa herrega keessan keessa jiran akka dubbisu, akkasumas yoo filattan akka jijjiiru hayyama. Tokkoon tokkoon tokenii guyyaa isin filattanitti, ykn akkuma haqtaniin hojjechuu dhaaba.",
+    "howTo": "Akkaataa gargaaraa AI itti walqabsiisan",
+    "seeThem": "Tokeniiwwanii fi appiiwwan walqabatan keessan, tokkoon tokkoon isaanii maal akka hojjetan, fi Haquun fuula Appiiwwan walqabatan irra jiru.",
+    "seeThemLink": "Appiiwwan walqabatan banaa",
+    "hint": "kan {hint} tiin xumuramu",
+    "readOnly": "Dubbisuu qofa",
+    "readWrite": "Dubbisuu fi jijjiiruu",
+    "created": "kan hojjetame {date}",
+    "lastUsed": "dhuma irratti kan fayyadamame {date}",
+    "neverUsed": "gonkumaa hin fayyadamamne",
+    "expires": "yeroon isaa kan darbu {date}",
+    "expiredOn": "yeroon isaa kan darbe {date}",
+    "revokedOn": "kan haqame {date}",
+    "revoke": "Haqaa",
+    "revokeNamed": "{name} haqaa",
+    "revokeAll": "Tokeniiwwan seensaa hunda haqaa",
+    "revokeFailed": "Dogoggora: tokenicha haquun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "loadFailed": "Tokeniiwwan seensaa keessan fe’amuu hin dandeenye. Maaloo irra deebi’aa yaaluuf fuulicha irra deebi’aa fe’aa.",
+    "createHeading": "Tokenii uumaa",
+    "name": "Maqaa",
+    "nameHint": "Waan ittiin adda baastan, kan akka gargaaraa ykn kompiitara inni ta’eef.",
+    "nameCheck": "Maaloo tokeniif maqaa arfii 1 hanga {most} qabu kennaa.",
+    "expiry": "Kan booda hojjechuu dhaabu",
+    "days": "{count, plural, one {guyyaa #} other {guyyoota #}}",
+    "expiryHint": "Tokeniin tokko hojjechuu dhaabuu guyyoota 7 dura imeelii isiniif ergina.",
+    "expiryWriteHint": "{count, plural, one {Tokeniin galmeewwan keessan jijjiiruu danda’u yoo baay’ate guyyaa # booda hojjechuu dhaaba.} other {Tokeniin galmeewwan keessan jijjiiruu danda’u yoo baay’ate guyyoota # booda hojjechuu dhaaba.}}",
+    "confirmEmailFirst": "Tokenii uumuu keessan dura, imeelii keessan mirkaneessaa: geessituu gara {email} ergine banaa. Yeroo tokeniin hojjetamuu fi osoo tokko hojjechuu hin dhaabin dura teessoo sana irratti isinitti himna.",
+    "resend": "Geessituu mirkaneessaa irra deebi’aa ergaa",
+    "scopeNote": "Tokeniin galmeewwan keessan dubbisuu danda’a malee jijjiiruu hin danda’u.",
+    "scope": "Waan inni gochuu danda’u",
+    "scopeWriteNote": "Tokeniin galmeewwan haaraa olkaa’uu, isaan jijjiiruu fi gara Kuusaa kosiitti geessuus ni danda’a. Tokkoon tokkoon jijjiiramaa galmichaa akkuma turetti eega, kanaaf duubatti deebisuu dandeessu, wanti tokeniin hojjetes Appiiwwan walqabatanii fi Daataa koo buufadhaa keessa jira. Kana gargaaraa ykn iskiriippii galmeewwan keessan akka jijjiiru amantan qofaaf filadhaa.",
+    "confirmStep": "Tokenicha uumuuf, isin ta’uu keessan mirkaneessaa.",
+    "create": "Tokenicha uumaa",
+    "failed": "Dogoggora: tokenicha uumuun hin danda’amne. Maaloo irra deebi’aa yaalaa.",
+    "limit": "Tokeniiwwan seensaa hojjetan {most} qabdu, kunis isa ol’aanaa herregni tokko qabaachuu danda’uudha. Kan biraa uumuuf tokko haqaa.",
+    "newHeading": "Amma tokenii keessan haaraa garagalchaa",
+    "newText": "Yeroo mul’atu kana qofa. Namni isa qabu kamiyyuu hanga inni hojjechuu dhaabutti galmeewwan keessan dubbisuu danda’a, kanaaf akka jecha darbiitti eegaatii gargaaraa ykn iskiriippii keessan ofii qofaaf kennaa.",
+    "newTextWrite": "Yeroo mul’atu kana qofa. Namni isa qabu kamiyyuu hanga inni hojjechuu dhaabutti galmeewwan keessan dubbisuu fi jijjiiruu danda’a, kanaaf akka jecha darbiitti eegaatii gargaaraa ykn iskiriippii keessan ofii qofaaf kennaa.",
+    "newLabel": "Tokenii seensaa keessan haaraa",
+    "copy": "Tokenicha garagalchaa",
+    "copied": "Garagalchameera.",
+    "copyFailed": "Garagalchuun hin danda’amne. Tokenicha filadhaatii ofii keessanii garagalchaa.",
+    "done": "Garagalcheera",
+    "keptHeading": "Tokeniiwwan seensaa keessan ammayyuu ni hojjetu",
+    "keptText": "{count, plural, one {Jecha darbii keessan jijjiiruun tokenii seensaa keessan hin dhaabne. Yoo namni biraan beekuu mala jettanii jijjiirtan ta’e, tokenichas haqaa.} other {Jecha darbii keessan jijjiiruun tokeniiwwan seensaa keessan # hin dhaabne. Yoo namni biraan beekuu mala jettanii jijjiirtan ta’e, isaaniinis haqaa.}}",
+    "keep": "Kaa’aa",
+    "signOutNote": "{count, plural, one {Tokenii seensaa keessanis dhaabbataan ni dhaaba.} other {Tokeniiwwan seensaa keessan # s dhaabbataan ni dhaaba.}}",
+    "noConfirm": "Jijjiiramoonni tokenii kana irraa dhufan mirkaneessaa hin barbaadan",
+    "noConfirmHint": "Iskiriippii ofii keessanii hojjechiistaniif. Yoo Appiiwwan walqabatan irratti jijjiiramoota mirkaneessuu filattan, tokeniin kun ammayyuu gonkumaa hin gaafatamu. Kana filachuu kan dandeessan amma qofa, yeroo tokeniin hojjetamudha."
+  },
+  "confirm": {
+    "title": "Jijjiirama hayyamaa",
+    "lead": "Appiin herrega keessan wajjin walqabate jijjiirama kana gochuu gaafata. Hanga isin hayyamtanitti homtuu hin jijjiiramu.",
+    "from": "Kan gaafatame {name} tiin",
+    "fromToken": "tokenii seensaa",
+    "fromConnectedApp": "appii walqabate",
+    "selfDescribed": "kan of ibsu",
+    "selfDescribedNote": "Ofumaan of galmeesse, kanaaf maqaan isaa waan inni waa’ee ofii isaa jedhu qofadha. Glazecalc isa hin mirkaneessine.",
+    "asked": "Gaafatame {date}. Hanga {time} eega, sana booda homtuu hin jijjiiramu.",
+    "removal": "Kun wanta tokko ni balleessa: galmeen tokko gara Kuusaa kosiitti deema, bakka guyyoota 30f bakka isaatti deebisuu dandeessanitti, ykn meeshaan tokko meeshaalee harka keessan jiran irraa baha.",
+    "check": "Yoo jijjiirama kana gaafattan qofa hayyamaa. Yoo hin gaafanne ta’e, didaa, akkasumas Appiiwwan walqabatan irratti appicha haqaa.",
+    "approve": "Jijjiirama hayyamaa",
+    "decline": "Didaa",
+    "titleBefore": "Appiin kun isa jijjiiruu dura, “{title}” jedhamee waamama ture.",
+    "untitled": "(mata duree hin qabne)",
+    "changedAgo": "{minutes, plural, =0 {Appiin kun daqiiqaa tokko gadi dura isa jijjiire.} one {Appiin kun daqiiqaa # dura isa jijjiire.} other {Appiin kun daqiiqaa # dura isa jijjiire.}}",
+    "now": "Amma:",
+    "after": "Jijjiiramicha booda:",
+    "showAll": "Hunda agarsiisaa",
+    "showLess": "Xiqqoo agarsiisaa",
+    "othersHeading": "{count, plural, one {Jijjiiramni dabalataa # {name} irraa eegaa jira} other {Jijjiiramoonni dabalataa # {name} irraa eegaa jiru}}",
+    "approveAllShown": "{count, plural, one {Jijjiirama # {name} irraa dhufe hayyamaa} other {Jijjiiramoota # hunda {name} irraa dhufan hayyamaa}}",
+    "declineAll": "{count, plural, one {Jijjiirama # {name} irraa dhufe didaa} other {Jijjiiramoota # hunda {name} irraa dhufan didaa}}",
+    "decided": "Jijjiiramni kun duraanuu murtaa’eera.",
+    "notFound": "Teessoo kana irratti jijjiiramni eegaa jiru hin jiru. Duraanuu hayyamamee ykn didamee ta’uu danda’a, ykn daqiiqaa 30 ol eege, ykn herrega biraatiifi.",
+    "signIn": "Herrega jijjiiramichi ta’eef waliin gara Glazecalc seenaatii, sana booda geessituu kana irra deebi’aa banaa.",
+    "signInLink": "Seenaa",
+    "loadFailed": "Jijjiiramichi fe’amuu hin dandeenye. Maaloo irra deebi’aa yaaluuf fuulicha irra deebi’aa fe’aa.",
+    "failed": "Dogoggora: deebiin keessan ergamuu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
+    "apps": "Appiiwwan walqabatan keessan ilaalaa"
+  }
+}

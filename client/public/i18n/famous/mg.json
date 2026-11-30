@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Mbola tsy nadika ny ampahany amin’ity pejy ity, ka aseho amin’ny teny anglisy.",
+  "index": {
+    "crumb": "Émail malaza",
+    "title": "Émail malaza",
+    "lead": "Émail malaza eran-tany, samy avy amin’ny akorany nentim-paharazana teo an-toerana, miaraka amin’ny raikipohy UMF-ny, ary kinova avy amin’ny akora amidy eo amin’ny faritra misy anao.",
+    "listHeading": "Ireo émail",
+    "more": "Mbola hisy émail hafa ho avy: ampiana ny tsirairay rehefa miorina amin’ny loharano telo farafahakeliny novakiana ny recetteny sy ny akorany."
+  },
+  "glaze": {
+    "lead": "Émail malaza ({native}): ny recette nentim-paharazana na ny famakafakana azy, ny fandoroana azy, ary kinova avy amin’ny akora amidy eo amin’ny faritra misy anao.",
+    "aboutHeading": "Momba ny {name}",
+    "nativeName": "Anarana teo an-toerana",
+    "origin": "Taiza",
+    "period": "Oviana",
+    "firing": "Fandoroana",
+    "cone": "kôna {cone}",
+    "historyOnly": "Tantara ihany: natao tamin’ny firaka (Pb) ity émail ity. Aseho ho tantara ny famakafakana azy, fa tsy recette hafangaro. Émail hafa tsy misy firaka (Pb) ny kinova etsy ambany.",
+    "recipeHeading": "Ny recette nentim-paharazana",
+    "material": "Akora",
+    "amount": "Habetsahana",
+    "unityHeading": "Raikipohy UMF",
+    "analysisHeading": "Famakafakana ara-tantara",
+    "oxide": "Ôksida",
+    "percent": "Isan-jaton’ny lanja %",
+    "useHeading": "Andramo",
+    "open": "Sokafy ity recette ity",
+    "openLeadFree": "Sokafy ny kinova tsy misy firaka (Pb)",
+    "leadFreeTitle": "Fomba {name}, tsy misy firaka",
+    "allLink": "Émail malaza rehetra",
+    "safetyHeading": "Fiarovana",
+    "safeMixing": "Fampifangaroana azo antoka sy fampidirana rivotra",
+    "firingGuide": "Fandoroana lafaoro tsotra",
+    "makingGuide": "Fomba fanamboarana émail",
+    "sourcesHeading": "Loharano",
+    "link": "Sokafy",
+    "opened": "novakiana {date}"
+  },
+  "local": {
+    "heading": "Miaraka amin’ny akora eo amin’ny faritra misy anao",
+    "leadFreeHeading": "Kinova tsy misy firaka (Pb)",
+    "intro": "Ny raikipohy UMF an’ny recette nentim-paharazana, natao tamin’ny akora mahazatra amidy any amin’izay ividiananao. Safidio izay ividiananao mba hahitana azy.",
+    "region": "Ny toerana ividiananao akora",
+    "proposal": "Ny akora ao amin’ny tolo-kevitra ihany",
+    "pick": "Safidio…",
+    "untested": "Nokajiana, mbola tsy nandramana nodorana.",
+    "testFirst": "Andramo amin’ny taila fitsapana alohan’ny hampiasana azy amin’ny vilany sy bakoly, ary tsapao raha misy fahalefahana metaly ny faritra mikasika sakafo.",
+    "untestedNote": "Nokajiana, mbola tsy nandramana nodorana: andramo amin’ny taila fitsapana aloha vao ampiasaina.",
+    "close": "Manakaiky ny raikipohy kendrena izy.",
+    "fair": "Antonony ny fanatonany ny raikipohy kendrena.",
+    "poor": "Tsy mahavita manakaiky ny raikipohy kendrena ireo akora ireo.",
+    "none": "Tsy mahavita azy ny akora amidy any.",
+    "choose": "Safidio ny toerana ividiananao akora mba hahitana azy natao tamin’izay amidy any."
+  },
+  "atmospheres": {
+    "oxidation": "ôksidasiona",
+    "reduction": "réduction (fampihenana ôksizenina)",
+    "neutral": "tsy miandany",
+    "wood": "fandoroana hazo",
+    "salt": "fandoroana sira",
+    "soda": "fandoroana soda"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Yaadannoo istuudiyoo keessanii",
+    "signedInAs": "Akka {email} tiin seentaniittu.",
+    "trying": "Akka {name} tiin Glazecalc yaalaa jirtu. Qophiidhaan jalqabaa.",
+    "welcomeBack": "Bakka irraa dhaabbattan irraa itti fufaa.",
+    "welcome": {
+      "heading": "Baga gara Glazecalc nagaan dhuftan",
+      "text": "Yaadannoon keessan qophaa’aadha. Tarkaanfii jalqabaa gaariin: glaze kanaan dura maktan tokko, meeshaalee isaa fi hammamtaa isaa barreessaatii foormulaa unity isaa ilaalaa.",
+      "firstRecipe": "Qophii keessan jalqabaa eegalaa",
+      "confirmHeading": "Imeelii keessan mirkaneessaa",
+      "confirm": "Imeelii keessan mirkaneessaa: geessituu gara {email} ergineerra. Seensa tarkaanfii lamaa ni barbaachisa. <account>Fuulli herrega keessanii</account> irra deebi’ee erguu danda’a.",
+      "confirmText": "Geessituu gara {email} ergineerra. Teessoon keessan ta’uu mirkaneessuuf banaa: seensa tarkaanfii lamaa ni barbaachisa. <account>Fuulli herrega keessanii</account> irra deebi’ee erguu danda’a."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Qophiiwwan",
+        "text": "Meeshaalee fi hammamtaa irraa glaze ijaaraa, foormulaa unity isaa ilaalaa, akkasumas olkaa’aa."
+      },
+      "import": {
+        "title": "Qophiiwwan maxxansaa",
+        "text": "Marsariitii, gabatee ykn yaadannoo irraa qophiiwwan maxxansaa, waan dubbifame mirkaneessaatii olkaa’aa."
+      },
+      "blends": {
+        "title": "Makuu test tile tiif",
+        "text": "Qophiiwwan keessan lama, sadii ykn afur gara test tile lakkaa’amaniitti makaa, tokkoon tokkoon isaanii maaltu akka miizaanamu waliin."
+      },
+      "material": {
+        "title": "Meeshaalee",
+        "text": "Foormulaa keemikaalaa ykn qorannoo dhiyeessaa irraa meeshaalee dheedhii keessan ofii dabalaa."
+      },
+      "additive": {
+        "title": "Dabalattootaa fi halluu kennitoota",
+        "text": "Halluu kennitootaa fi opacifier glaze bu’uuraa irratti dabaltan olkaa’aa."
+      },
+      "firing": {
+        "title": "Galmee gubinsaa",
+        "text": "Yeroo, hoo’aa fi cone tokkoon tokkoon gubinsaa galmeessaa."
+      },
+      "notes": {
+        "title": "Yaadannoo",
+        "text": "Bu’aa qorannoo fi waan yaadachuun barbaachisu kamiyyuu olkaa’aa."
+      },
+      "advice": {
+        "title": "Gorsa glaze",
+        "text": "Gorsa makuu, glaze gochuu fi gubuu, akkasumas gorsa keessan ofii."
+      },
+      "guides": {
+        "title": "Qajeelfamoota",
+        "text": "Glaze jechuun maal akka ta’e irraa kaasee hanga gubuutti, karaa irrattis nama hunda nageenyaan eeguu."
+      },
+      "trash": {
+        "title": "Kuusaa kosii",
+        "text": "Waan guyyoota 30 darban keessatti balleessitan bakka isaatti deebisaa."
+      },
+      "account": {
+        "title": "Herregaa fi qindaa’inoota",
+        "text": "Qindaa’inoota, jecha darbii keessan, seensa tarkaanfii lamaa, fi waan asitti olkaa’tan hunda buufachuu."
+      }
+    },
+    "newHere": "Foormulaa unity tiif haaraa dhaa? <advice>Fuulli gorsaa</advice> bu’uuraawwan ni ibsa, <about>fuulli waa’ee</about> immoo Glazecalc akkamitti akka hojjetu ni hima."
+  },
+  "firing": {
+    "title": "Galmee gubinsaa",
+    "lead": "Tokkoon tokkoon gubinsaa galmeessaa: yeroo, hoo’a, cone fi yaadannoo kiln.",
+    "newHeading": "Gubinsa haaraa",
+    "titleLabel": "Mata duree",
+    "kiln": "Kiln",
+    "date": "Guyyaa",
+    "notes": "Yaadannoo",
+    "fieldSelect": "Dirreewwan galmeeffaman",
+    "addField": "Dirree dabalaa",
+    "included": "Dirreewwan galmee kana keessaa",
+    "moveLeft": "Dirree gara bitaatti siqsaa",
+    "moveRight": "Dirree gara mirgaatti siqsaa",
+    "removeField": "Dirree balleessaa",
+    "addRow": "Gabatee gubinsaatti tarree dabalaa",
+    "addRowWhy": "Dura dirree tokko dabalaa.",
+    "recordHeading": "Gubinsa galmeessaa",
+    "rowActions": "Gochaalee tarree",
+    "cell": "{field} tarree {row}",
+    "removeRow": "Tarree balleessaa",
+    "save": "Olkaa’aa",
+    "storedHeading": "Gubinsawwan koo olkaa’aman",
+    "noneSaved": "Ammayyuu hin jiru. Gubinsawwan olkaa’aman asitti mul’atu.",
+    "storedIn": "Kiln {kiln} keessatti guyyaa {date} gubame.",
+    "storedOn": "Guyyaa {date} gubame.",
+    "storedNotes": "Yaadannoo: {notes}",
+    "titleMissing": "Gubinsichaaf mata duree kennaa.",
+    "fieldsMissing": "Dirree galmeeffamu yoo xiqqaate tokko dabalaa, fakkeenyaaf {example}.",
+    "chooseField": "Dirree dabalamu filadhaatii, sana booda Dirree dabalaa tuqaa.",
+    "fetchFailed": "Odeeffannoo galmee gubinsaa fiduu irratti dogoggorri uumameera.",
+    "saved": "Galmeen gubinsaa gara server milkaa’inaan dabalameera.",
+    "saveFailed": "Dogoggora: gaaffiin gara server deemuu hin milkoofne.",
+    "recipesHeading": "Qophiiwwan isa keessatti gubaman",
+    "noRecipes": "Ammayyuu qophiin walqabsiifame hin jiru.",
+    "recipesFailed": "Qophiiwwan keessan fidamuun hin danda’amne, kanaaf amma tokko illee walqabsiisuun hin danda’amu.",
+    "pickRecipe": "Qophii isa keessatti gubame",
+    "linkRecipe": "Qophii walqabsiisaa",
+    "unlink": "Adda baasaa",
+    "unlinkRecipe": "Qophii {title} adda baasaa",
+    "linkFailed": "Walqabsiisuun olkaa’amuu hin dandeenye."
+  },
+  "notes": {
+    "title": "Yaadannoo",
+    "lead": "Waa’ee glaze keessanii wanti yaadachuun barbaachisu kan biraa kamiyyuu.",
+    "newHeading": "Yaadannoo haaraa",
+    "titleLabel": "Mata duree",
+    "content": "Yaadannoo",
+    "save": "Olkaa’aa",
+    "mineHeading": "Yaadannoowwan koo olkaa’aman",
+    "noneSaved": "Ammayyuu hin jiru. Yaadannoowwan olkaa’aman asitti mul’atu.",
+    "titleMissing": "Yaadannichaaf mata duree kennaa.",
+    "contentMissing": "Yaadannicha barreessaa.",
+    "untitled": "Yaadannoo mata duree hin qabne",
+    "fetchFailed": "Odeeffannoo yaadannoo fiduu irratti dogoggorri uumameera.",
+    "saved": "Yaadannoon gara server milkaa’inaan dabalameera.",
+    "saveFailed": "Dogoggora: gaaffiin gara server deemuu hin milkoofne."
+  },
+  "trash": {
+    "title": "Kuusaa kosii",
+    "lead": "Waan balleessitan (qophiiwwan, meeshaalee, dabalattoota, yaadannoo, galmee gubinsaa fi gorsa) guyyoota 30f asitti eega. Bakka isaatti deebisaa, ykn dhaabbataan haqaa.",
+    "listHeading": "Kuusaa kosii keessa",
+    "none": "Kuusaan kosii duwwaadha.",
+    "untitled": "Mata duree hin qabne",
+    "kinds": {
+      "recipes": "Qophii",
+      "materials": "Meeshaa",
+      "additives": "Dabalataa",
+      "notes": "Yaadannoo",
+      "firing": "Galmee gubinsaa",
+      "advice": "Gorsa",
+      "other": "Galmee"
+    },
+    "removedOn": "Balleessame {date}",
+    "goesOn": "Dhaabbataan haqama {date}",
+    "byApp": "Appii walqabateen balleessame",
+    "putBack": "Bakka isaatti deebisaa",
+    "putBackName": "Waan {name} jedhu bakka isaatti deebisaa",
+    "restored": "“{name}” bakka dura turetti deebi’eera.",
+    "restoredAlready": "“{name}” duraanuu bakka isaatti deebi’eera.",
+    "restoreFailed": "“{name}” bakka isaatti deebi’uu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
+    "deleted": "“{name}” dhaabbataan haqameera.",
+    "empty": "Kuusaa kosii duwwaa godhaa",
+    "emptyQuestion": "{count, plural, one {Galmee #} other {Galmeewwan # hunda}} kuusaa kosii keessa jiru dhaabbataan haquu? Kun deebi’uu hin danda’u.",
+    "emptyYes": "Eeyyee, duwwaa godhaa",
+    "emptying": "Duwwaa godhaa jira...",
+    "emptied": "Kuusaan kosii duwwaadha.",
+    "emptyFailed": "Kuusaan kosii duwwaa ta’uu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
+    "fetchFailed": "Kuusaan kosii fe’amuu hin dandeenye. Maaloo irra deebi’aa yaalaa."
+  }
+}

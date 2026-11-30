@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Qajeelfamni kun akka Qindaa’inoota keessatti kaa’ametti gara cones gubuuf agarsiifama.",
+    "temperature": "Qajeelfamni kun akka Qindaa’inoota keessatti kaa’ametti hoo’aan gubuuf agarsiifama.",
+    "showTemperature": "Hoo’aan gubuuf agarsiisi",
+    "showCones": "Gara cones gubuuf agarsiisi",
+    "sk": "Qajeelfamni kun akka Qindaa’inoota keessatti kaa’ametti gara SK cones (JIS R 8101) gubuuf agarsiifama.",
+    "showSk": "Gara SK cones (JIS R 8101) gubuuf agarsiisi",
+    "showOrton": "Gara Orton cones gubuuf agarsiisi"
+  },
+  "notTranslated": "Qajeelfamni kun ammayyuu hin hiikamne, kanaaf Ingiliffaan mul’ata.",
+  "sectionInEnglish": "Kutaan kun erga hiikamee booda jijjiirameera, kanaaf hanga hiikkaan isaa haaromfamutti Ingiliffaan mul’ata.",
+  "list": {
+    "title": "Qajeelfamoota",
+    "lead": "Qajeelfamoota afaan salphaa oogeeyyii suphee haaraaf: glaze jechuun maal akka ta’e irraa kaasee hanga gubuutti, akkasumas karaa irratti nama hunda nageenyaan eeguu.",
+    "note": "Qajeelfamoonni kun waan oomishtoonni, dhaabbileen nageenyaa fi oogeeyyiin suphee muuxannoo qaban maxxansan walitti qabu, maddi isaanii dhuma tokkoon tokkoon isaanii irratti argama. Isaan bakka jalqabaati malee waraqaa odeeffannoo nageenyaa (SDS) meeshaalee keessanii, qajeelfama kiln keessanii ykn seera naannoo bakka hin bu’an.",
+    "glazingBasics": {
+      "title": "Bu’uuraawwan glaze",
+      "text": "Glaze jechuun maal akka ta’e, akkamitti akka baquu fi jechi qophii ykn kiishaa irratti isin quunnamu hundi ibsameera."
+    },
+    "makingAGlaze": {
+      "title": "Akkaataa glaze itti qopheessan",
+      "text": "Glaze bituu, kuusuu, miizaanuu, makuu fi gingilchuu, sana booda qorachuu fi galmee qabachuu."
+    },
+    "safeMixing": {
+      "title": "Makuu nageenya qabuu fi qilleensa naannessuu",
+      "text": "Awwaara, haguuggii fuulaa hafuuraa (respirator), qulqulleessuu, meeshaalee of eeggannoo guddaa barbaadan, fi qilleensa kiln baasuu."
+    },
+    "homeSafety": {
+      "title": "Maatii keessan hin summessinaa",
+      "text": "Hojii suphee manaa daa’immanii fi bineensota manaa waliin: kuusaa, awwaara, kiln, fi yoo wanti tokko liqimfame maal akka godhamu."
+    },
+    "firing": {
+      "title": "Kiln bu’uuraa gubuu",
+      "text": "Cones, kiln sitter fi iswiichii harkaa, sagantaawwan gubinsa bisque fi glaze waliin."
+    },
+    "learnWithJohnBritt": {
+      "title": "Koorsii glaze bilisaa John Britt waliin baradhaa",
+      "text": "Koorsii viidiyoo bilisaa isaa YouTube irratti, kutaa kutaan, qajeelfamoota keenya dubbifamanii fi shaakala Glazecalc keessatti yaalaman waliin. Ingiliffaan."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Herrega glaze barsiisuu",
+      "text": "Kutaalee barumsaa 6 daree ykn garee qo’annaaf, test tile triaxial irraa hanga foormulaa unity kallattii lamaan hojjetamuutti, waraqaa hojii maxxanfamu waliin."
+    }
+  },
+  "more": "Qajeelfamoota dabalataa",
+  "related": {
+    "heading": "Fuulota wabii",
+    "cones": {
+      "title": "Gabatee cone",
+      "text": "Orton fi SK cones hoo’a isaanii °C fi °F dhaan, fi lakkoofsonni eessaa akka dhufan."
+    },
+    "materials": {
+      "title": "Meeshaalee idilee",
+      "text": "Meeshaa tokkoon tokkoon isaa kuusaa keessaa qorannoo oksaayidii, gumaacha foormulaa unity fi balaawwan isaa waliin."
+    },
+    "famous": {
+      "title": "Glaze beekamoo",
+      "text": "Glaze addunyaa irratti beekaman, tokkoon tokkoon isaanii meeshaalee naannoo aadaa irraa, foormulaa unity isaa fi gosa meeshaalee bakka isin jirtanitti gurguraman irraa hojjetaman waliin."
+    }
+  },
+  "contents": "Fuula kana irratti",
+  "poison": {
+    "numbersFor": "Lakkoofsota kan",
+    "choose": "Biyya ykn naannoo keessan filadhaa",
+    "label": "Naannoo {region} keessatti eenyutti bilbiluu qabdu",
+    "caption": "Naannoo {region} keessatti eenyutti bilbiluu qabdu (lakkoofsonni kan mirkanaa’an {date})",
+    "for": "Kan",
+    "call": "Bilbilaa",
+    "notes": "Sa’aatii fi yaadannoo",
+    "emergency": "Balaa tasaa: of wallaaluu, hafuura baafachuu dadhabuu, gaggabdoo",
+    "poisonAdvice": "{who, select, children {Gorsa summaa: {name} (daa’imman qofaaf)} other {Gorsa summaa: {name}}}",
+    "or": "ykn {number}",
+    "orCall": "ykn <link>{number}</link>",
+    "online": "Toora interneetii irratti: <link>{name}</link>.",
+    "poisonAdviceNone": "Gorsa summaa",
+    "noLine": "Asitti sarara bilbilaa summaa uummataa mirkaneessuu hin dandeenye. Doktora keessanitti bilbilaa, ykn yoo ariifachiisaa ta’e lakkoofsa balaa tasaatti bilbilaa.",
+    "medicalAdvice": "Gorsa yaalaa: {name}",
+    "animals": "Bineensota: {name}",
+    "animalsNone": "Bineensota",
+    "vet": "Ogeessa yaala bineensotaa keessaniitti bilbilaa.",
+    "checkedOn": "Kan mirkanaa’e:",
+    "choosePrompt": "Achitti eenyutti akka bilbiltan ilaaluuf biyya ykn naannoo keessan filadhaa.",
+    "ministry": "Fuula ministeera fayyaa: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz paayintii impaayerii tokkotti ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Dukkaanonni keessa jiran",
+    "label": "Dukkaanonni naannoo {region} keessaa",
+    "caption": "Dukkaanota tokko tokko kan meeshaalee glaze dheedhii naannoo {region} keessatti gurguran (kan mirkanaa’e {date})",
+    "nearbyCaption": "Dukkaanota bakka biraa kan gara naannoo {region} ergina jedhan (kan mirkanaa’e {date})",
+    "shop": "Dukkaana",
+    "sells": "Kan gurguru",
+    "packs": "Paakii argame",
+    "seen": "Meeshaalee argaman, maqaa dukkaanichaatiin",
+    "what": {
+      "materials": "meeshaalee glaze dheedhii",
+      "frits": "frits",
+      "oxides": "oksaayidoota",
+      "stains": "stains",
+      "clays": "suphee",
+      "glazes": "glaze qophaa’oo",
+      "kilns": "kilns"
+    },
+    "none": "Naannoo {region} keessatti dukkaana meeshaalee glaze dheedhii gurguru hin arganne.",
+    "unknown": "Ammayyuu naannoo {region} keessa dukkaanota hin barbaanne.",
+    "choosePrompt": "Achitti dukkaanota ilaaluuf biyya ykn naannoo keessan filadhaa."
+  },
+  "silica": {
+    "limitIn": "Daangaa keessa jiru",
+    "label": "Daangaa silica naannoo {region} keessaa",
+    "caption": "Daangaa bakka hojii kan silica kiristaalaa hafuuraan seenuu naannoo {region} keessaa, giddugaleessa sa’aatii 8 (kan mirkanaa’e {date})",
+    "captionControl": "Safartuu silica kiristaalaa hafuuraan seenuu qilleensa bakka hojii naannoo {region} keessaa (kan mirkanaa’e {date})",
+    "both": "Quartz fi cristobalite",
+    "freeSilica": "Free silica",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Sadarkaa tarkaanfii",
+    "formula": "Cuuffata to’annoo, bakka Q free silica awwaaricha keessa jiru ta’eetti, % dhaan",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Daangaa quartz hafuuraan seenuu, bakka Q silica (SiO₂) awwaaricha keessa jiru ta’eetti, % dhaan",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, awwaara guutuun isaa quartz ta’eef",
+    "cristobaliteAll": "Cristobalite, awwaara guutuun isaa cristobalite ta’eef",
+    "allFree": "Cuuffata to’annoo awwaara guutuun isaa free silica ta’eef",
+    "bandFromTo": "Awwaara free silica (SiO₂) {from}% hanga {to}% qabu",
+    "bandOverTo": "Awwaara free silica {from}% ol fi hanga {to}% qabu",
+    "bandAbove": "Awwaara free silica {from}% ol qabu",
+    "untilDate": "Hanga {date}",
+    "fromDate": "Irraa eegalee {date}",
+    "beforeFormula": "Daangaa awwaara hafuuraan seenuu, bakka Q silica kiristaalaa isa keessaa ta’eetti, % dhaan",
+    "beforeAll": "Awwaara guutuun isaa silica kiristaalaa ta’eef",
+    "recommended": "Kan gorfame {abbr} tiin",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Daangaa dirqisiisaa.",
+      "indicative": "Daangaa agarsiisaa: gatii qajeelfamaa malee daangaa seeraa miti.",
+      "assessment": "Ulaagaa madaallii malee daangaa dirqisiisaa miti.",
+      "control": "Cuuffata to’annoo (管理濃度): safartuu qilleensa bakka hojii safartuuwwan achii irraa ittiin madaalan malee daangaa namni tokko hafuuraan fudhatuu miti."
+    },
+    "setBy": "Kan kaa’ame <link>{law}</link> tiin.",
+    "from": "Guyyaa {date} irraa eegalee hojiirra oola.",
+    "beforeSetBy": "Hanga sanaatti, daangaan kan kaa’amu <link>{law}</link> tiin.",
+    "lowerThanEu": "Daangaa dirqisiisaa EU {value} mg/m³ irraa gadi.",
+    "sameAsEu": "Daangaa dirqisiisaa EU wajjin tokkuma.",
+    "recommendedBy": "{abbr} ({by}) gatii kana <link>{title}</link> isaa keessatti ni gorsa. Seera miti.",
+    "respirators": "Haguuggiin awwaaraa asitti gareedhaan gurguramu: awwaara glaze tiif {everyday}, ykn eegumsa dabalataaf {higher} (<link>gareewwan seeraa</link>).",
+    "unknown": "Naannoo {region} keessatti daangaa biyyaalessaa mirkaneessuu hin dandeenye. Daangaan dirqisiisaan EU {value} mg/m³ biyya miseensa hundatti hojiirra oola.",
+    "noData": "Ammayyuu naannoo {region} keessatti daangaa hin mirkaneessine.",
+    "statesLabel": "Daangaawwan naannoo {region} keessatti naannoleedhaan kaa’aman",
+    "statesCaption": "Daangaawwan naannoleen tokko tokko awwaara quartz qabuuf kaa’an, bakka Q quartz awwaaricha keessa jiru ta’eetti, % dhaan. Garagalcha namoota birootiin maxxanfaman keessatti qofa dubbifne, kanaaf hin mirkanoofne (kan mirkanaa’e {date}).",
+    "state": "Naannoo",
+    "respirableDust": "Awwaara hafuuraan seenu",
+    "totalDust": "Awwaara waliigalaa",
+    "cutOff": "Garagalcha nuti dubbifne keessatti citeera",
+    "stateSetBy": "{area}: kan kaa’ame <link>{law}</link> tiin.",
+    "agency": "Dhaabbata biyyaalessaa nageenya hojiif: <link>{name}</link>.",
+    "agencySilica": "<link>Fuula isaa kan waa’ee silica</link>.",
+    "choosePrompt": "Daangaa isaa ilaaluuf biyya ykn naannoo keessan filadhaa."
+  },
+  "food": {
+    "rulesIn": "Seerota keessa jiran",
+    "label": "Daangaawwan mi’a suphee naannoo {region} keessaa",
+    "caption": "Waan mi’i gubame tokko qorannoo seeraa keessatti gadi lakkisuu danda’u, naannoo {region} keessatti (kan mirkanaa’e {date})",
+    "article": "Gosa mi’aa",
+    "lead": "Lead (Pb)",
+    "cadmium": "Cadmium (Cd)",
+    "category": {
+      "flat": "Meeshaalee guutamuu hin dandeenye, ykn gad-fageenya 25 mm caalaa hin qabne",
+      "fillable": "Meeshaalee biroo kan guutamuu danda’an",
+      "cooking": "Mi’a bilcheessaa guddina kamiyyuu, fi qodaawwan saamsaa fi kuusaa 3 L ol ta’an",
+      "rimBand": "Qarqara mi’a irraa dhugamu: qabattoo 2 cm, keessaa fi alaan",
+      "rimArticle": "Qarqara mi’a irraa dhugamu: qabattoo 20 mm alaan qarqara olii, mi’a tokkotti",
+      "flatware": "Mi’a diriiraa, gad-fageenya 25 mm caalaa hin qabne",
+      "smallHollow": "Mi’a gad-fagoo xiqqaa, 1.1 L gadi, kubbaayyaa fi maagii irraa kan hafe",
+      "cups": "Kubbaayyaa fi maagii",
+      "largeHollow": "Mi’a gad-fagoo guddaa, 1.1 L ykn isaa ol, hubboo irraa kan hafe",
+      "pitchers": "Hubboo",
+      "auSmall": "Kubbaayyaa, maagii, joogii, saanii fi mi’a maaddii biroo 1100 mL gadi",
+      "auLarge": "Isuma sana, 1100 mL ykn isaa ol",
+      "auPlates": "Saanii diriiraa, saanii bunaa fi mi’a maaddii walfakkaatu",
+      "auCooking": "Mi’a bilcheessaa",
+      "jpFlat": "Meeshaalee guutamuu hin dandeenye, ykn gad-fageenya 2.5 cm gadi",
+      "jpSmall": "Meeshaalee biroo 1.1 L gadi, bilcheessuuf kan hin taane",
+      "jpLarge": "Meeshaalee biroo 1.1 L irraa hanga 3 L gadi, bilcheessuuf kan hin taane",
+      "jpStorage": "Meeshaalee biroo 3 L ykn isaa ol, bilcheessuuf kan hin taane",
+      "jpCooking": "Mi’a bilcheessaa, gad-fageenya 2.5 cm ykn isaa ol",
+      "krFlat": "Meeshaalee guutamuu hin dandeenye, ykn gad-fageenya 2.5 cm gadi",
+      "krSmall": "Meeshaalee biroo kan guutamuu danda’an, 1.1 L gadi",
+      "krMedium": "Meeshaalee biroo kan guutamuu danda’an, 1.1 L irraa hanga 3 L gadi",
+      "krStorage": "Meeshaalee biroo kan guutamuu danda’an, 3 L ykn isaa ol",
+      "krCooking": "Mi’a bilcheessaa, nyaata hoo’isuuf",
+      "twFlat": "Meeshaalee guutamuu hin dandeenye, ykn gad-fageenya 2.5 cm caalaa hin qabne",
+      "twSmall": "Meeshaalee gad-fageenya 2.5 cm ol qaban, hanga 1.1 L",
+      "twLarge": "Meeshaalee gad-fageenya 2.5 cm ol qaban, 1.1 L ol",
+      "myFlat": "Mi’a diriiraa",
+      "mySmall": "Mi’a gad-fagoo xiqqaa",
+      "myLarge": "Mi’a gad-fagoo guddaa",
+      "myCooking": "Mi’a bilcheessaa",
+      "idFlat": "Meeshaalee keessaan gad-fageenya 25 mm caalaa hin qabne",
+      "idSmall": "Meeshaalee keessaan gad-fageenya 25 mm ol qaban, 1100 mL gadi",
+      "idLarge": "Meeshaalee keessaan gad-fageenya 25 mm ol qaban, 1100 mL ykn isaa ol",
+      "thFlat": "Meeshaalee gad-fageenya 25 mm caalaa hin qabne",
+      "thSmall": "Meeshaalee gad-fageenya 25 mm ol qaban, 1.1 L gadi",
+      "thLarge": "Meeshaalee gad-fageenya 25 mm ol qaban, 1.1 L ykn isaa ol",
+      "thInfant": "Qodaawwan nyaata daa’imman hanga ji’a 12 qabaniif",
+      "thCooking": "Mi’a bilcheessaa, hoo’a bilcheessuu dandamachuuf hojjetame",
+      "vnFlat": "Meeshaalee gad-fagoo hin taane, nyaata qabachuuf ykn bilcheessuuf",
+      "vnSmall": "Meeshaalee gad-fagoo nyaata qabachuuf, 1100 mL gadi",
+      "vnMedium": "Meeshaalee gad-fagoo nyaata qabachuuf, 1100 mL irraa hanga 3000 mL gadi",
+      "vnStorage": "Meeshaalee gad-fagoo nyaata qabachuuf, 3000 mL ykn isaa ol",
+      "vnCooking": "Meeshaalee gad-fagoo bilcheessuuf",
+      "vnCups": "Kubbaayyaa fi saanii xixiqqaa",
+      "cnFlat": "Mi’a diriiraa, gad-fageenya 25 mm ykn isaa gadi",
+      "cnSmall": "Mi’a gad-fagoo xiqqaa, 1.1 L gadi, kubbaayyaa irraa kan hafe",
+      "cnLarge": "Mi’a gad-fagoo guddaa, 1.1 L irraa hanga 3 L gadi",
+      "cnStorage": "Hubboo kuusaa, 3 L ykn isaa ol",
+      "cnCups": "Kubbaayyaa, bishaan ykn dhugaatiif",
+      "cnCooking": "Mi’a bilcheessaa, nyaata hoo’isuuf",
+      "eaeuLarge": "Mi’a gad-fagoo guddaa, 1.1 L ykn isaa ol",
+      "eaeuStorage": "Mi’a kuusaa gad-fagoo"
+    },
+    "judged": {
+      "average": "giddugaleessa meeshaalee 6",
+      "each": "6 keessaa kamiyyuu tokko",
+      "averageOf": "giddugaleessa meeshaalee {count}",
+      "eachOf": "{count} keessaa kamiyyuu tokko"
+    },
+    "euRules": "Seeronni EU asitti hojiirra oolu.",
+    "law": "Kan kaa’ame <link>{law}</link> tiin.",
+    "inForce": "Guyyaa {date} irraa eegalee hojiirra oola.",
+    "atMost": "Mi’i tokko yoo daangaa caalaa miti gadi lakkise ni darba: seerri “yoo baay’ate” jedha.",
+    "ppm": "ppm asitti milligiraama liitira furmaata qorannoo tokkotti (mg/L) jechuudha.",
+    "unknown": "Ammayyuu naannoo {region} keessatti seerota hin mirkaneessine.",
+    "none": "Naannoo {region} keessatti seerri hamma lead (Pb) fi cadmium mi’i gubame tokko gadi lakkisuu danda’uuf daangaa kaa’u hin jiru (kan mirkanaa’e {date}).",
+    "noneSource": "Madda: <link>{law}</link>.",
+    "choosePrompt": "Seerota isaa ilaaluuf biyya ykn naannoo keessan filadhaa."
+  },
+  "equivalents": {
+    "buyingIn": "Bakka itti bitamu",
+    "label": "{library, select, US {Walgitoota US keessatti gurguraman} UK {Walgitoota UK keessatti gurguraman} EU {Walgitoota EU keessatti gurguraman} JP {Walgitoota Jaappaan keessatti gurguraman} other {Walgitoota Awustiraaliyaa fi Niiw Ziilaand keessatti gurguraman}}",
+    "caption": "{library, select, US {Meeshaalee US keessatti hin gurguramne, tokkoon tokkoon isaanii kan achi gurguramu isa dhihoo waliin} UK {Meeshaalee UK keessatti hin gurguramne, tokkoon tokkoon isaanii kan achi gurguramu isa dhihoo waliin} EU {Meeshaalee EU keessatti hin gurguramne, tokkoon tokkoon isaanii kan achi gurguramu isa dhihoo waliin} JP {Meeshaalee Jaappaan keessatti hin gurguramne, tokkoon tokkoon isaanii kan achi gurguramu isa dhihoo waliin} other {Meeshaalee Awustiraaliyaa fi Niiw Ziilaand keessatti hin gurguramne, tokkoon tokkoon isaanii kan achi gurguramu isa dhihoo waliin}}",
+    "material": "Qophii keessatti",
+    "soldIn": "Bakka gurguramu",
+    "closest": "{library, select, US {Isa dhihoo US keessatti gurguramu} UK {Isa dhihoo UK keessatti gurguramu} EU {Isa dhihoo EU keessatti gurguramu} JP {Isa dhihoo Jaappaan keessatti gurguramu} other {Isa dhihoo Awustiraaliyaa fi Niiw Ziilaand keessatti gurguramu}}",
+    "apart": "100 g keessatti {grams} g tiin adda",
+    "noneClose": "100 g keessatti 15 g keessaa homtuu hin jiru: keemistiriidhaan walbira qabaa.",
+    "loading": "Kuusaa fe’aa jira…",
+    "failed": "Kuusaan fe’amuu hin dandeenye. Booda irra deebi’aa yaalaa.",
+    "choosePrompt": "Achitti maaltu akka gurguramu ilaaluuf biyya ykn naannoo keessan filadhaa."
+  },
+  "stull": {
+    "title": "Gabatee Stull: foormulaa unity keessatti silica fi alumina walbira qabuu",
+    "regions": {
+      "unfused": "hin baqne (unfused)",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "calaqqisaa (bright)",
+      "underfired": "hir’inaan gubame (underfired)",
+      "crazed": "crazed"
+    },
+    "keyBright": "Sarara tuqaa: bakka glaze Stull irra caalaa calaqqisaa itti ture.",
+    "keyCrazed": "Sarara qaxxaamuraa: bakka isaan itti crazed ta’an.",
+    "note": "Qajeelfama malee raaga miti. R. T. Stull (Transactions of the American Ceramic Society, 1912) flux 0.3 K₂O fi 0.7 CaO irratti dhaabee gara cone 11tti gube; flux fi gubinsi biroon naannoowwan ni sochoosu, akkasumas glaze sababa hir’inaan gubamuu qofaaf matte ta’e ammayyuu akka calaqqisaatti mul’achuu danda’a. Naannoowwan akka Glazy kaasuttidha.",
+    "inGuide": "Silica (SiO₂) dalga, gara 1 hanga 7, fi alumina (Al₂O₃) ol, 0 hanga 1, lachuu foormulaa unity irraa. Bitaan rog-sadeewwan ni babal’atu: gubbaa bitaatti hin baqne, sana booda matte, sana booda semi-matte. Kutaan hin dibamne gara mirga isaanii jiru calaqqisaa dha, sararri tuqaa isa keessa jiru immoo bakka glaze Stull irra caalaa calaqqisaa itti tureedha. Hir’inaan gubame jala mirgaa irra jira, alumina xiqqaa fi silica baay’ee waliin. Sararri qaxxaamuraa, gabaticha gadi fi gama bitaa irra jiru, bakka qorannoon isaa itti crazed ta’eedha."
+  }
+}

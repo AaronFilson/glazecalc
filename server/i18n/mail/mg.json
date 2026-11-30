@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Voaova ny tenimiafinao Glazecalc",
+    "text": "Vao novana ny tenimiafina ho an’ny kaonty Glazecalc {account}, ary navoaka ny fitaovana rehetra tafiditra tao.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Raha tsy izany dia avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Nisy nangataka mailaka vaovao ho an’ny kaontinao Glazecalc",
+    "text": "Vao nisy fangatahana fanovana mailaka tao amin’ny kaonty Glazecalc {account}. Nalefa tany amin’ny adiresy vaovao ny rohy, ary tsy miova izany raha tsy sokafana io rohy io.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Raha tsy izany dia mety misy mahafantatra ny tenimiafinao: avereno avy hatrany ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Hamarino ny mailaka vaovaonao ho an’ny Glazecalc",
+    "text": "Nisy olona (antenaina fa ianao) nangataka hampiasa ny {account} ho mailaka ho an’ny kaonty Glazecalc-ny.\n\nMba hanaovana ny fanovana, sokafy ao anatin’ny {hours} ora ity rohy ity:\n\n{link}\n\nIndray mandeha ihany no miasa ny rohy, ary havoaka ny fitaovana rehetra tafiditra tao. Raha tsy nangataka izany ianao dia aza miraharaha ity mailaka ity; tsy hisy zavatra hiova.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "tsy manontany mihitsy. Atao avy hatrany ny fanovana avy amin’ny rindranasa sy access token",
+    "removals": "manontany alohan’ny fanesorana ihany: fandefasana firaketana any amin’ny Fako, na fanesorana akora ao amin’ny akora ananana. Atao avy hatrany ny fanovana hafa avy amin’ny rindranasa sy access token"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Vitsy kokoa ny fanontanian’ny Glazecalc alohan’ny hanovan’ny rindranasa ny firaketanao",
+    "text": "Ny Fanamarinana alohan’ny fanovana, tao amin’ny kaonty Glazecalc {account}, dia vao napetraka ho: {choice}.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Azonao jerena sy ovana ao amin’ny Rindranasa mifandray izany ao amin’ny {page}\n\nRaha tsy izany dia avereno ao izany, foano izay rindranasa na token tsy fantatrao, ary avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Nisy rindranasa nampifandraisina tamin’ny kaontinao Glazecalc",
+    "opening": "Nisy rindranasa nampifandraisina tamin’ny kaonty Glazecalc {account} tamin’ny {date} tamin’ny {time} (UTC).\n\n",
+    "named": "Ny rindranasa: \"{name}\"\n",
+    "checked": "Ny adiresiny, nohamarinin’ny Glazecalc: {host}\n",
+    "selfDescribed": "Nisoratra anarana tenany izy, ka ny lazainy momba ny tenany ihany ny anarany.\n",
+    "answerAt": "Mandray ny valiny ao amin’ny: {host}\n",
+    "loopback": "Mandray ny valiny eo amin’ny solosaina nampifandraisana azy ({host}).\n",
+    "read": "\nMahavaky ny recette, kahie, akora, talantalana ary fandrindrana voatahiry ao amin’ny kaonty izy. Tsy mahazo manova na inona na inona izy.\n\n",
+    "write": "\nMahavaky ny recette, kahie, akora, talantalana ary fandrindrana voatahiry ao amin’ny kaonty izy, ary mandritra ny {days} andro dia mahazo manova azy ireo koa: mamorona sy manova firaketana, ary mandefa azy any amin’ny Fako. Ny fanovana tsirairay dia mitahiry kinova teo alohan’ny firaketana, ka azonao averina ao amin’ny tranonkala.\n\n",
+    "closing": "Raha ianao izany dia tsy misy zavatra hafa hatao. Azonao jerena izay ataony ary foanana izany ao amin’ny {page}\n\nRaha tsy izany dia foano ao izany ary avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Voafafa ny kaontinao Glazecalc",
+    "text": "Voafafa ny kaonty Glazecalc {account}, miaraka amin’ny zavatra rehetra voatahiry tao: recette, akora, fandoroana, naoty ary fandrindrana. Tsy azo averina intsony izany.\n\nFafana ny dika mitovy ao amin’ny tahiry fiarovana an’ny tranonkala rehefa tapitra ny fe-potoanan’ny tahiry, ao anatin’ny {days} andro.\n\nAfaka mamorona kaonty vaovao ianao amin’ny fotoana rehetra.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "rindranasa fanamarinana",
+    "passkey": "ny passkey \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "Nisy dingana fidirana nampiana tao amin’ny kaontinao Glazecalc",
+    "text": "Vao nampiana tao amin’ny kaonty Glazecalc {account} ho dingana faharoa amin’ny fidirana ity: {method}.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Tehirizo amin’ny toerana azo antoka ny kaody famerenanao. Raha tsy izany dia mety misy mahafantatra ny tenimiafinao: avereno avy hatrany ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Hajanona ny fidirana dingana roa ao amin’ny kaontinao Glazecalc",
+    "text": "Nisy nangataka ny hanajanona ny fidirana dingana roa tao amin’ny kaonty Glazecalc {account}, satria very daholo ny rindranasa fanamarinana, passkey ary kaody famerenana ho azy.\n\nHajanona amin’ny {date} ny fidirana dingana roa raha tsy manoratra any amin’ny privacy@glazecalcapp.com ianao alohan’izay. Aorian’izay dia azo idirana amin’ny tenimiafina irery ny kaonty.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Raha tsy izany dia manorata any amin’ny privacy@glazecalcapp.com izao, ary avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Najanona ny fidirana dingana roa tao amin’ny kaontinao Glazecalc",
+    "text": "Vao najanona ny fidirana dingana roa tao amin’ny kaonty Glazecalc {account}: nesorina daholo ny rindranasa fanamarinana, passkey ary kaody famerenana, ary navoaka ny fitaovana rehetra tafiditra tao. Ny tenimiafina irery ihany izao no ilaina amin’ny fidirana.\n\nAzonao alefa indray ao amin’ny pejin’ny kaontinao ny fidirana dingana roa. Raha tsy nangataka izany ianao dia avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Nisy dingana fidirana nesorina tao amin’ny kaontinao Glazecalc",
+    "text": "Vao nesorina tao amin’ny kaonty Glazecalc {account} ho dingana faharoa amin’ny fidirana ity: {method}. Raha io no farany dia ny tenimiafina irery ihany no ilaina amin’ny fidirana izao.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Raha tsy izany dia avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Nisy fomba fidirana vaovao nampiana tao amin’ny kaontinao Glazecalc",
+    "text": "Afaka miditra amin’ny kaonty Glazecalc {account} amin’ny {provider} ianao izao.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Raha tsy izany dia esory ny fifandraisany ao amin’ny pejin’ny kaontinao ao amin’ny {page} ary avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Nisy fomba fidirana nesorina tao amin’ny kaontinao Glazecalc",
+    "text": "Nesorina tamin’ny kaonty Glazecalc {account} ny {provider}, ka tsy azo ampiasaina hidirana ao intsony.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Raha tsy izany dia mety misy tafiditra ao amin’ny kaontinao: avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Kaody famerenana vaovao ho an’ny kaontinao Glazecalc",
+    "text": "Vao natao ny kaody famerenana vaovao ho an’ny kaonty Glazecalc {account}. Tsy miasa intsony ireo kaody taloha.\n\nRaha ianao izany dia tehirizo amin’ny toerana azo antoka ireo kaody vaovao. Raha tsy izany dia avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Nisy kaody famerenana nampiasaina tao amin’ny kaontinao Glazecalc",
+    "text": "Vao nampiasaina ny iray tamin’ny kaody famerenana ho an’ny kaonty Glazecalc {account}, ka tsy hiasa intsony izy. Kaody tsy nampiasaina sisa: {left}. Afaka manamboatra kaody vaovao ianao ao amin’ny pejin’ny kaontinao: {page}\n\nRaha tsy ianao izany dia mety misy manana ny tenimiafinao sy ny kaodinao: avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Avereno ny tenimiafinao Glazecalc",
+    "text": "Nisy olona (antenaina fa ianao) nangataka hamerina ny tenimiafina ho an’ny kaonty Glazecalc {account}.\n\nMba hisafidianana tenimiafina vaovao, sokafy ao anatin’ny {minutes} minitra ity rohy ity:\n\n{link}\n\nIndray mandeha ihany no miasa ny rohy. Raha tsy nangataka izany ianao dia aza miraharaha ity mailaka ity; tsy miova ny tenimiafinao.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Voaova ny tenimiafinao Glazecalc",
+    "opening": "Vao naverina ny tenimiafina ho an’ny kaonty Glazecalc {account}, ary navoaka ny fitaovana rehetra tafiditra tao.\n\n",
+    "stopped": "Raha sanatria nisy olon-kafa nanana ny tenimiafina taloha dia najanon’ny famerenana koa ireto:\n\n",
+    "tokens": "- Ny access token sy rindranasa mifandray afaka nahatratra ny asanao voatahiry ({count}). Raha mbola mila iray ianao dia manamboara token vaovao ao amin’ny pejin’ny kaontinao ao amin’ny {page}\n",
+    "providers": "- Fidirana amin’ny {providers}, izay azonao ampifandraisina indray ao amin’ny pejin’ny kaontinao ao amin’ny {page}\n",
+    "shareLinks": "- Ny rohy nataonao hizarana recette. Afaka manamboatra vaovao avy amin’ny recette tsirairay ianao.\n",
+    "closing": "\nRaha ianao izany dia tsy misy zavatra hafa hatao. Raha tsy izany dia avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Nisy nampiditra ny tenimiafinao Glazecalc nefa tsy nahavita niditra",
+    "text": "Nisy nampiditra ny tenimiafina marina ho an’ny kaonty Glazecalc {account}, nefa tsy nahavita ny dingana faharoa amin’ny fidirana. Nihazona azy ireo tany ivelany ny dingana faharoanao.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Raha tsy izany dia misy mahafantatra ny tenimiafinao: ovay avy hatrany izany. Azonao averina ao amin’ny {forgot}\n\nRehefa misy kaody diso 10 avy amin’ny rindranasa fanamarinana dia lavina mandritra ny adiny iray ny kaody; aorian’ny 10 hafa, mandritra ny iray andro; ary avy eo mandritra ny herinandro isaky ny mandeha. Mbola miasa ny passkey na kaody famerenana raha lavina ny kaody. Manidy izany olona izany ny famerenana ny tenimiafinao amin’ny mailaka: tapitra izay fidirana natombony, tsy miasa intsony ny tenimiafina fantany, ary miverina miasa ny kaody.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Ho tapitra tsy ho ela ny access token ho an’ny kaontinao Glazecalc",
+    "text": "Ny access token antsoina hoe \"{name}\" ao amin’ny kaonty Glazecalc {account} dia mijanona tsy miasa amin’ny {date}.\n\nRaha mbola mampiasa azy ianao dia manamboara token vaovao alohan’izay ao amin’ny {page} ary omeo ny mpanampinao na ny script-nao solon’ilay taloha. Raha tsy mampiasa azy intsony ianao dia tsy misy zavatra hatao.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Access token vaovao ho an’ny kaontinao Glazecalc",
+    "text": "Vao natao ho an’ny kaonty Glazecalc {account} ny access token antsoina hoe \"{name}\". Mahavaky ny recette, akora, naoty ary firaketana fandoroana voatahiry ao amin’ny kaonty izy hatramin’ny {date}.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Azonao jerena sy foanana ny token-nao ao amin’ny {page}\n\nRaha tsy izany dia foano ao izany ary avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Access token vaovao afaka manova ny firaketanao Glazecalc",
+    "text": "Vao natao ho an’ny kaonty Glazecalc {account} ny access token antsoina hoe \"{name}\". Mahavaky sy manova ny recette, akora, naoty ary firaketana fandoroana voatahiry ao amin’ny kaonty izy, ary mandefa azy any amin’ny Fako, hatramin’ny {date}. Ny fanovana tsirairay ataony dia mitahiry ny firaketana araka ny teo aloha, ka azonao averina ao amin’ny tranonkala.\n\nRaha ianao izany dia tsy misy zavatra hafa hatao. Azonao jerena sy foanana ny token-nao ao amin’ny {page}\n\nRaha tsy izany dia foano ao izany ary avereno avy hatrany ny tenimiafinao ao amin’ny {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Hamarino ny mailakao ho an’ny Glazecalc",
+    "text": "Nisy olona (antenaina fa ianao) namorona kaonty Glazecalc tamin’ny adiresy {account}.\n\nMba hanamarinana fa anao ity adiresy ity, sokafy ao anatin’ny {hours} ora ity rohy ity:\n\n{link}\n\nIndray mandeha ihany no miasa ny rohy. Raha tsy namorona kaonty ianao dia aza miraharaha ity mailaka ity; tsy hisy zavatra hafa halefa aminao raha tsy mangataka ianao.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

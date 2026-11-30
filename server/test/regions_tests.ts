@@ -2476,6 +2476,19 @@ describe('round 17 wave 17a languages', () => {
   });
 });
 
+// Round 17 Wave 17b languages (docs/round-17-plan.md): Oromo, Lingala, and Malagasy, kept not live yet.
+describe('round 17 wave 17b languages', () => {
+  it('register om, ln and mg as not live, with plainNotice and Africa picker group', () => {
+    for (const code of ['om', 'ln', 'mg']) {
+      const lang = languages.languageFor(code);
+      expect(lang, code).to.include({ code, live: false, dir: 'ltr', plainNotice: true });
+      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(Boolean(lang?.textDigits), code).to.equal(false);
+      expect(groups.languageGroup(code), code).to.equal('africa');
+    }
+  });
+});
+
 // The Digits setting (docs/i18n-plan.md, Digits): each country's usual digits, as CLDR has them, named in the
 // format locale so that no browser's own CLDR decides them; 0–9, or the language's own, when chosen.
 describe('digits', () => {
