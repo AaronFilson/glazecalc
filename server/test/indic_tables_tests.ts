@@ -45,8 +45,8 @@ describe('the letters of Hausa, Igbo and Yoruba that Lora lacks (waves L3 and L4
         const code = char.codePointAt(0)!;
         return code >= parseInt(from, 16) && code <= parseInt(to ?? from, 16);
       });
-    // ɓ ɗ ƙ ƴ and their capitals (Hausa), ṅ (Igbo), ṣ and ḿ (Yoruba); not ẹ ọ ị ụ, which Lora has.
-    for (const char of 'ɓɗƙƴƁƊƘƳṅṄṣṢḿḾ') expect(covered(char), char).to.equal(true);
+    // ɓ ɗ ƙ ƴ and their capitals (Hausa), ṅ (Igbo), ṣ and ḿ (Yoruba), plus Ɔ Ɛ Ɲ (Fula, Bambara, Akan); not ẹ ọ ị ụ, which Lora has.
+    for (const char of 'ɓɗƙƴƁƊƘƳṅṄṣṢḿḾƆƐƝɔɛɲ') expect(covered(char), char).to.equal(true);
     for (const char of 'ẹọịụaé') expect(covered(char), char).to.equal(false);
     expect(styles).to.match(/--gc-font:\s*'Noto Serif Sub', 'Lora Variable', 'Noto Serif Fill'/);
   });
@@ -70,10 +70,12 @@ describe('the Indian languages’ font and line-height tables', () => {
       'noto-nastaliq-urdu-wght-normal.woff2',
       'noto-sans-ethiopic-wght-normal.woff2'
     ]);
-    // The Ethiopic file is named only in Amharic's stack, last, after the systems' own Ethiopic fonts.
+    // The Ethiopic file is named only in Amharic's and Tigrinya's stacks, last, after the systems' own Ethiopic fonts.
     const amharic = fonts.split('\n').find((l) => l.trim().startsWith("'am':"));
-    expect(amharic).to.match(/^\s*'am': "Ebrima, .*'Noto Sans Ethiopic Served'"$/);
-    expect(styles.split("'Noto Sans Ethiopic Served'").length).to.equal(3);
+    expect(amharic).to.match(/^\s*'am': "Ebrima, .*'Noto Sans Ethiopic Served'",?$/);
+    const tigrinya = fonts.split('\n').find((l) => l.trim().startsWith("'ti':"));
+    expect(tigrinya).to.match(/^\s*'ti': "Ebrima, .*'Noto Sans Ethiopic Served'",?$/);
+    expect(styles.split("'Noto Sans Ethiopic Served'").length).to.equal(4);
   });
 
   it('give every one a line height for its text and its headings, taller the more its marks reach', () => {
