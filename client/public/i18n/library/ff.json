@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Winndu formule e limooje laaɓtuɗe, hono {typed}: limooje ɗee kollirtee ko e les, {shown}. Ngam jokkondirde pecce formule, hono no e {joined}, ñemmbintin ndee toɓɓere:",
+    "relatedTo": "Jokkondirii e",
+    "notes": "Binndi",
+    "loi": "Perte au feu (LOI), %",
+    "molecularWeight": "Teddeendi mole formule kecco (kuutoraa tan so LOI ina mehi)",
+    "formulaHeading": "Formule oo, caggal wulde",
+    "oxideSelection": "Oxyde",
+    "noOxide": "alaa",
+    "addOxide": "Ɓeydu oxyde oo e doggol ngol",
+    "formulaIn": "Oo formule woni ko e",
+    "percent": "Pourcent",
+    "molecular": "Moléculaire (unité)",
+    "amount": "keewal",
+    "removeOxide": "Ittu",
+    "removeOxideName": "Ittu {oxide} e formule oo",
+    "save": "Mooftu",
+    "elements": "Elements",
+    "removeNote": "Resooji mooftaaɗi ina njogii kopye mum en, ko noon ɗi waylotaako.",
+    "saveFailed": "Juumre: naamnal feewde e serveur oo ronkii."
+  },
+  "material": {
+    "title": "Kuutorɗe",
+    "lead": "Kuutorɗe maa keccuɗe, naatnaaɗe hono formule chimique walla analyse oxydes.",
+    "newHeading": "Ɓeydu kuutorgal",
+    "name": "Innde",
+    "rawFormula": "Formule kecco",
+    "weightsNote": "Teddeendi équivalent e teddeendi caggal wulde ina kiisee gila e formule oo e LOI oo so a mooftii.",
+    "mineHeading": "Kuutorɗe am",
+    "none": "Alaa taw. Kuutorɗe ɓeyduɗaa les ɗee ina mbaawi naatde e resooji maa, sara ɗeen standard.",
+    "rawFormulaColumn": "Formule kecco",
+    "standardHeading": "Kuutorɗe standard",
+    "fetchFailed": "Waɗii juumre e heɓde humpito kuutorɗe ɗee.",
+    "standardFetchFailed": "Waɗii juumre e heɓde humpito kuutorɗe standard ɗee.",
+    "saved": "Moƴƴii. Kuutorgal ɓeydaama e dokke oo."
+  },
+  "additive": {
+    "title": "Ɓeyditte e colorants",
+    "lead": "Colorants e opacifiants peesaaɗi dow resoo tuugnorde oo, hono cobalt walla oxyde d’étain. Resoo ina waawi woppude ɗum en yaasi formule unitaire oo walla hiisaade ɗum en e mum.",
+    "newHeading": "Ɓeydu ɓeydittaare walla colorant",
+    "name": "Innde",
+    "formulaAsSold": "Formule, no yeeyirtee",
+    "noChemistry": "O alaa analyse oxydes, hono stain yeeyeteeɗo: woppu mo yaasi formule unitaire oo",
+    "firedNote": "Naatnu ko o rokkata émail oo so wulaama: oxyde de cobalt ɓaleejo, {asSold}, ko {fired} e LOI mo {loi}%. Resoo ina waawi ndeen hiisaade mo e formule unitaire oo.",
+    "mineHeading": "Ɓeyditte am e colorants",
+    "none": "Alaa taw. Ɓeyditte ɓeyduɗaa les ɗee ina mbaawi naatde e resooji maa, sara ɗeen standard.",
+    "standardHeading": "Ɓeyditte standard",
+    "fetchFailed": "Waɗii juumre e heɓde humpito ɓeyditte ɗee.",
+    "standardFetchFailed": "Waɗii juumre e heɓde humpito ɓeyditte standard ɗee.",
+    "saved": "Moƴƴii. Ɓeydittaare ɓeydaama e dokke oo."
+  }
+}

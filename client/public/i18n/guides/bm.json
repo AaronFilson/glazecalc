@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Nin ɲɛminɛsɛbɛn jiralen bɛ jɛnili ye conew fɛ, i n’a fɔ a labɛnna Labɛncogow la cogo min na.",
+    "temperature": "Nin ɲɛminɛsɛbɛn jiralen bɛ jɛnili ye funteni fɛ, i n’a fɔ a labɛnna Labɛncogow la cogo min na.",
+    "showTemperature": "A jira jɛnili ye funteni fɛ",
+    "showCones": "A jira jɛnili ye conew fɛ",
+    "sk": "Nin ɲɛminɛsɛbɛn jiralen bɛ jɛnili ye SK conew fɛ (JIS R 8101), i n’a fɔ a labɛnna Labɛncogow la cogo min na.",
+    "showSk": "A jira jɛnili ye SK conew fɛ (JIS R 8101)",
+    "showOrton": "A jira jɛnili ye Orton conew fɛ"
+  },
+  "notTranslated": "Nin ɲɛminɛsɛbɛn ma bayɛlɛma fɔlɔ, o la a bɛ jira Angilɛkan na.",
+  "sectionInEnglish": "Nin yɔrɔ falenna kabini a bayɛlɛmana, o la a bɛ jira Angilɛkan na fo a bayɛlɛmali ka kɛ kura ye.",
+  "list": {
+    "title": "Ɲɛminɛsɛbɛnw",
+    "lead": "Ɲɛminɛsɛbɛn gansanw dagadila kuraw ye: ka ta glaze ye mun ye la fo k’a jɛni, ani ka mɔgɔ bɛɛ lakana sira la.",
+    "note": "Nin ɲɛminɛsɛbɛnw bɛ fɛn lajɛ dilanbagaw, lafiya tɔnw ani dagadila kɔrɔw bɛ minnu bɔ kɛnɛ kan, ni sɛbɛn bolow ye kelen-kelen bɛɛ laban na. U ye daminɛyɔrɔ ye, u tɛ bila i ka baarakɛminɛnw lafiya kunnafonisɛbɛnw (SDS), i ka kiln ɲɛminɛsɛbɛn walima sigiyɔrɔ sariyaw nɔ na.",
+    "glazingBasics": {
+      "title": "Glaze baarakɛcogo juw",
+      "text": "Glaze ye mun ye, a bɛ yelen cogo di, ani daɲɛ bɛɛ i bɛna min kunbɛn glaze kɛcogo walima bɔrɔ kan, kɔrɔfɔlen."
+    },
+    "makingAGlaze": {
+      "title": "Glaze bɛ dilan cogo di",
+      "text": "Glaze sanni, a marali, a pɛsɛli, a ɲagamili n’a sɛnsɛnni, o kɔ a kɔrɔbɔli ani sɛbɛn marali."
+    },
+    "safeMixing": {
+      "title": "Ɲagami kɛcogo lafiyalen ni fiɲɛdilali",
+      "text": "Buguri, ninakilimasikiw, saniyali, baarakɛminɛn minnu mako bɛ jantoli ba la, ani kiln fiɲɛbɔli."
+    },
+    "homeSafety": {
+      "title": "I kana i ka denbaya baga",
+      "text": "Bɔgɔbaara so kɔnɔ ni denw ni baganw ye: marali, buguri, kiln, ani mun bɛ kɛ ni fɛn dɔ kununna."
+    },
+    "firing": {
+      "title": "Kiln jɛnili baara fɔlɔ",
+      "text": "Conew, kiln sitterw ani bolona-butɔnw, ni jɛnili labɛnw ye bisque ni glaze jɛniliw ye."
+    },
+    "learnWithJohnBritt": {
+      "title": "Kalan kɛ ni John Britt ka glaze kalan fu ye",
+      "text": "A ka wideyo kalan fu YouTube kan, yɔrɔ-yɔrɔ, ni an ka ɲɛminɛsɛbɛnw kalanni ni baaraw ye ka kɔrɔbɔ Glazecalc kɔnɔ. Angilɛkan na."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Glaze jatebɔ kalanni",
+      "text": "Kalan waati 6 kalansira walima kalan-jɛkulu ye, ka ta kɔrɔbɔli bɔgɔkuruw saba-saba la fo unity fɔrimili baara fan fila bɛɛ, ni baara-sɛbɛnw ye ka bɔ sɛbɛn kan."
+    }
+  },
+  "more": "Ɲɛminɛsɛbɛn wɛrɛw",
+  "related": {
+    "heading": "Sɛgɛsɛgɛli ɲɛw",
+    "cones": {
+      "title": "Cone kariti",
+      "text": "Orton ni SK conew n’u funteniw °C ni °F la, ani jate bɛɛ bɔyɔrɔ."
+    },
+    "materials": {
+      "title": "Baarakɛminɛn gansanw",
+      "text": "Baarakɛminɛn kelen-kelen bɛɛ marayɔrɔ kɔnɔ n’a ka oxide sɛgɛsɛgɛli, unity fɔrimili dɛmɛ n’a ka faratiw."
+    },
+    "famous": {
+      "title": "Glaze tɔgɔbɔlenw",
+      "text": "Glaze minnu dɔnnen bɛ diɲɛ fan bɛɛ, kelen-kelen bɛɛ bɛ bɔ a sigiyɔrɔ baarakɛminɛn kɔrɔw la, n’a ka unity fɔrimili ye ani sigicogo dɔ ka bɔ baarakɛminɛnw na minnu bɛ feere i ka yɔrɔ la."
+    }
+  },
+  "contents": "Nin ɲɛ kan",
+  "poison": {
+    "numbersFor": "Nimɛrow minnu ye",
+    "choose": "I ka jamana walima mara sugandi",
+    "label": "Ka jɔn wele {region} kɔnɔ",
+    "caption": "Ka jɔn wele {region} kɔnɔ (nimɛrow sɛgɛsɛgɛra {date})",
+    "for": "Kun",
+    "call": "Wele",
+    "notes": "Lɛrɛw ni kɔrɔsili sɛbɛnw",
+    "emergency": "Kɔrɔtɔko: hakili tununnen, ninakili jɔlen, kirikiri",
+    "poisonAdvice": "{who, select, children {Baga laadilikan: {name} (denmisɛnw dɔrɔn)} other {Baga laadilikan: {name}}}",
+    "or": "walima {number}",
+    "orCall": "walima <link>{number}</link>",
+    "online": "Ɛntɛrinɛti kan: <link>{name}</link>.",
+    "poisonAdviceNone": "Baga laadilikan",
+    "noLine": "An ma se ka jama baga-telefɔni sɛmɛntiya yan. I ka dɔgɔtɔrɔ wele, walima kɔrɔtɔko nimɛro ni a kɔrɔtɔlen don.",
+    "medicalAdvice": "Dɔgɔtɔrɔya laadilikan: {name}",
+    "animals": "Baganw: {name}",
+    "animalsNone": "Baganw",
+    "vet": "I ka bagan-dɔgɔtɔrɔ wele.",
+    "checkedOn": "A sɛgɛsɛgɛra:",
+    "choosePrompt": "I ka jamana walima mara sugandi walasa ka ye jɔn bɛ wele yen.",
+    "ministry": "Kɛnɛya minisiteri ɲɛ: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz pinti imperiyali kelen kɔnɔ ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Butikiw minnu bɛ",
+    "label": "Butikiw {region} kɔnɔ",
+    "caption": "Butiki dɔw minnu bɛ glaze baarakɛminɛn kɛnɛw feere {region} kɔnɔ (a sɛgɛsɛgɛra {date})",
+    "nearbyCaption": "Butikiw yɔrɔ wɛrɛ minnu b’a fɔ u bɛ ci {region} kɔnɔ (a sɛgɛsɛgɛra {date})",
+    "shop": "Butiki",
+    "sells": "A bɛ feere",
+    "packs": "Bɔrɔ yelenw",
+    "seen": "Baarakɛminɛn yelenw, butiki tɔgɔw fɛ",
+    "what": {
+      "materials": "glaze baarakɛminɛn kɛnɛw",
+      "frits": "fritiw",
+      "oxides": "oxidew",
+      "stains": "kulɛri labɛnnenw",
+      "clays": "bɔgɔ",
+      "glazes": "glaze labɛnnenw",
+      "kilns": "kilnw"
+    },
+    "none": "An ma butiki si sɔrɔ min bɛ glaze baarakɛminɛn kɛnɛw feere {region} kɔnɔ.",
+    "unknown": "An ma butikiw ɲini {region} kɔnɔ fɔlɔ.",
+    "choosePrompt": "I ka jamana walima mara sugandi walasa ka butikiw ye yen."
+  },
+  "silica": {
+    "limitIn": "Dan hakɛ min bɛ",
+    "label": "Silica dan hakɛ {region} kɔnɔ",
+    "caption": "Baarakɛyɔrɔ dan hakɛ silica kirisitalɛn min bɛ don fɔgɔfɔgɔ la {region} kɔnɔ, lɛrɛ 8 cɛmancɛ (a sɛgɛsɛgɛra {date})",
+    "captionControl": "Suma-minɛn silica kirisitalɛn min bɛ don fɔgɔfɔgɔ la baarakɛyɔrɔ fiɲɛ kɔnɔ {region} kɔnɔ (a sɛgɛsɛgɛra {date})",
+    "both": "Quartz ni cristobalite",
+    "freeSilica": "Silica hɔrɔn",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Baara-daminɛ hakɛ",
+    "formula": "Kɔnɔrɔ-kɔlɔsili hakɛ, Q ye silica hɔrɔn ye buguri kɔnɔ, % la",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Dan hakɛ quartz min bɛ don fɔgɔfɔgɔ la, Q ye silica (SiO₂) ye buguri kɔnɔ, % la",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, buguri ye min bɛɛ ye quartz ye",
+    "cristobaliteAll": "Cristobalite, buguri ye min bɛɛ ye cristobalite ye",
+    "allFree": "Kɔnɔrɔ-kɔlɔsili hakɛ buguri ye min bɛɛ ye silica hɔrɔn ye",
+    "bandFromTo": "Buguri ni silica hɔrɔn (SiO₂) {from}% fo {to}% b’a kɔnɔ",
+    "bandOverTo": "Buguri ni silica hɔrɔn tɛmɛnen {from}% kan fo {to}% b’a kɔnɔ",
+    "bandAbove": "Buguri ni silica hɔrɔn tɛmɛnen {from}% kan b’a kɔnɔ",
+    "untilDate": "Fo {date}",
+    "fromDate": "Ka ta {date}",
+    "beforeFormula": "Dan hakɛ buguri ye min bɛ don fɔgɔfɔgɔ la, Q ye silica kirisitalɛn ye a kɔnɔ, % la",
+    "beforeAll": "Buguri ye min bɛɛ ye silica kirisitalɛn ye",
+    "recommended": "A laadili kɛra {abbr} fɛ",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Dan hakɛ wajibiyalen.",
+      "indicative": "Dan hakɛ jiralen: ɲɛminɛ hakɛ don, sariya danba tɛ.",
+      "assessment": "Sɛgɛsɛgɛli sariya don, dan hakɛ wajibiyalen tɛ.",
+      "control": "Kɔnɔrɔ-kɔlɔsili hakɛ (管理濃度): suma-minɛn baarakɛyɔrɔ fiɲɛ sɛgɛsɛgɛli ye ka bɔ sumaniw na yen, dan hakɛ tɛ mɔgɔ kelen bɛ ninakili min na."
+    },
+    "setBy": "A sigira <link>{law}</link> fɛ.",
+    "from": "A bɛ baara kɛ ka ta {date}.",
+    "beforeSetBy": "Fo o waati, dan hakɛ sigilen bɛ <link>{law}</link> fɛ.",
+    "lowerThanEu": "A ka dɔgɔ EU ka dan hakɛ wajibiyalen {value} mg/m³ ye.",
+    "sameAsEu": "A ni EU ka dan hakɛ wajibiyalen ye kelen ye.",
+    "recommendedBy": "{abbr} ({by}) bɛ nin hakɛ laadili k’a ka <link>{title}</link> kɔnɔ. Sariya tɛ.",
+    "respirators": "Buguri masikiw bɛ feere yan suguw fɛ: {everyday} glaze buguri ye, walima {higher} lakana caman ye (<link>sugu sɛbɛw</link>).",
+    "unknown": "An ma se ka jamana dan hakɛ sɛmɛntiya {region} kɔnɔ. EU ka dan hakɛ wajibiyalen {value} mg/m³ bɛ baara kɛ tɔn-jamana bɛɛ kɔnɔ.",
+    "noData": "An ma dan hakɛ sɛmɛntiya {region} kɔnɔ fɔlɔ.",
+    "statesLabel": "Dan hakɛw sigilen maraw fɛ {region} kɔnɔ",
+    "statesCaption": "Dan hakɛ minnu maraw dɔw ye u sigi buguri ye ni quartz b’a kɔnɔ, Q ye quartz ye buguri kɔnɔ, % la. An y’u kalan kɔpiw dɔrɔn na minnu bɔra mɔgɔ wɛrɛw fɛ, o la u ma sɛmɛntiya (a sɛgɛsɛgɛra {date}).",
+    "state": "Mara",
+    "respirableDust": "Buguri min bɛ don fɔgɔfɔgɔ la",
+    "totalDust": "Buguri bɛɛ lajɛlen",
+    "cutOff": "A tigɛra kɔpi kɔnɔ an ye min kalan",
+    "stateSetBy": "{area}: a sigira <link>{law}</link> fɛ.",
+    "agency": "Baara lafiya jamana tɔn: <link>{name}</link>.",
+    "agencySilica": "A ka <link>ɲɛ silica kan</link>.",
+    "choosePrompt": "I ka jamana walima mara sugandi walasa k’a ka dan hakɛ ye."
+  },
+  "food": {
+    "rulesIn": "Sariyaw minnu bɛ",
+    "label": "Bɔgɔminɛnw dan hakɛw {region} kɔnɔ",
+    "caption": "Minɛn jɛnilen bɛ se ka mun bɔ sariya kɔrɔbɔli la, {region} kɔnɔ (a sɛgɛsɛgɛra {date})",
+    "article": "Minɛn sugu",
+    "lead": "Lead (Pb)",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Minɛn minnu tɛ se ka fa, walima minnu dunya tɛ tɛmɛ 25 mm kan",
+      "fillable": "Minɛn tɔw minnu bɛ se ka fa",
+      "cooking": "Tobili minɛn bonya o bonya, ani marali minɛnw minnu tɛmɛna 3 L kan",
+      "rimBand": "Minɛn da min bɛ minni kɛ: bandi 2 cm, kɔnɔna ni kɛnɛma",
+      "rimArticle": "Minɛn da min bɛ minni kɛ: bandi 20 mm sanfɛ da kɛnɛma, minɛn kelen-kelen bɛɛ la",
+      "flatware": "Minɛn pɛrɛnpɛrɛnnenw, minnu dunya tɛ tɛmɛ 25 mm kan",
+      "smallHollow": "Minɛn dunman misɛnniw, minnu ka dɔgɔ 1.1 L ye, kɔpuw ni mugiw kɔ",
+      "cups": "Kɔpuw ni mugiw",
+      "largeHollow": "Minɛn dunman bonbaw, 1.1 L walima ka tɛmɛ o kan, tasaw kɔ",
+      "pitchers": "Tasaw",
+      "auSmall": "Kɔpuw, mugiw, tasaw, bolow, te-dagaw ani tabali minɛn tɔw minnu ka dɔgɔ 1100 mL ye",
+      "auLarge": "O kelen, 1100 mL walima ka tɛmɛ o kan",
+      "auPlates": "Asiyɛtiw, kɔpu-dugumataw ani tabali minɛn sugu kelenw",
+      "auCooking": "Tobili minɛnw",
+      "jpFlat": "Minɛn minnu tɛ se ka fa, walima minnu dunya ka dɔgɔ 2.5 cm ye",
+      "jpSmall": "Minɛn tɔw minnu ka dɔgɔ 1.1 L ye, tobili ta tɛ",
+      "jpLarge": "Minɛn tɔw ka ta 1.1 L fo ka dɔgɔya 3 L ye, tobili ta tɛ",
+      "jpStorage": "Minɛn tɔw 3 L walima ka tɛmɛ o kan, tobili ta tɛ",
+      "jpCooking": "Tobili minɛnw, dunya 2.5 cm walima ka tɛmɛ o kan",
+      "krFlat": "Minɛn minnu tɛ se ka fa, walima minnu dunya ka dɔgɔ 2.5 cm ye",
+      "krSmall": "Minɛn tɔw minnu bɛ se ka fa, ka dɔgɔ 1.1 L ye",
+      "krMedium": "Minɛn tɔw minnu bɛ se ka fa, ka ta 1.1 L fo ka dɔgɔya 3 L ye",
+      "krStorage": "Minɛn tɔw minnu bɛ se ka fa, 3 L walima ka tɛmɛ o kan",
+      "krCooking": "Tobili minɛnw, dumuni wuli kama",
+      "twFlat": "Minɛn minnu tɛ se ka fa, walima minnu dunya tɛ tɛmɛ 2.5 cm kan",
+      "twSmall": "Minɛn minnu dunya tɛmɛna 2.5 cm kan, fo 1.1 L",
+      "twLarge": "Minɛn minnu dunya tɛmɛna 2.5 cm kan, tɛmɛnen 1.1 L kan",
+      "myFlat": "Minɛn pɛrɛnpɛrɛnnenw",
+      "mySmall": "Minɛn dunman misɛnniw",
+      "myLarge": "Minɛn dunman bonbaw",
+      "myCooking": "Tobili minɛnw",
+      "idFlat": "Minɛn minnu dunya kɔnɔna tɛ tɛmɛ 25 mm kan",
+      "idSmall": "Minɛn minnu dunya kɔnɔna tɛmɛna 25 mm kan, ka dɔgɔ 1100 mL ye",
+      "idLarge": "Minɛn minnu dunya kɔnɔna tɛmɛna 25 mm kan, 1100 mL walima ka tɛmɛ o kan",
+      "thFlat": "Minɛn minnu dunya tɛ tɛmɛ 25 mm kan",
+      "thSmall": "Minɛn minnu dunya tɛmɛna 25 mm kan, ka dɔgɔ 1.1 L ye",
+      "thLarge": "Minɛn minnu dunya tɛmɛna 25 mm kan, 1.1 L walima ka tɛmɛ o kan",
+      "thInfant": "Maralanw denmisɛn fitiniw dumuni ye fo kalo 12",
+      "thCooking": "Tobili minɛnw, minnu dilannen bɛ ka tobili funteni muɲu",
+      "vnFlat": "Minɛn dunya-dɔgɔw, dumuni mara walima tobili ye",
+      "vnSmall": "Minɛn dunmanw dumuni mara ye, ka dɔgɔ 1100 mL ye",
+      "vnMedium": "Minɛn dunmanw dumuni mara ye, ka ta 1100 mL fo ka dɔgɔya 3000 mL ye",
+      "vnStorage": "Minɛn dunmanw dumuni mara ye, 3000 mL walima ka tɛmɛ o kan",
+      "vnCooking": "Minɛn dunmanw tobili ye",
+      "vnCups": "Kɔpuw ni bolo fitiniw",
+      "cnFlat": "Minɛn pɛrɛnpɛrɛnnenw, dunya 25 mm walima ka dɔgɔya o ye",
+      "cnSmall": "Minɛn dunman misɛnniw, ka dɔgɔ 1.1 L ye, kɔpuw kɔ",
+      "cnLarge": "Minɛn dunman bonbaw, ka ta 1.1 L fo ka dɔgɔya 3 L ye",
+      "cnStorage": "Marali dagaw, 3 L walima ka tɛmɛ o kan",
+      "cnCups": "Kɔpuw, ji walima minniw ye",
+      "cnCooking": "Tobili minɛnw, dumuni wuli kama",
+      "eaeuLarge": "Minɛn dunman bonbaw, 1.1 L walima ka tɛmɛ o kan",
+      "eaeuStorage": "Marali minɛn dunmanw"
+    },
+    "judged": {
+      "average": "minɛn 6 cɛmancɛ",
+      "each": "minɛn 6 kelen-kelen o kelen",
+      "averageOf": "minɛn {count} cɛmancɛ",
+      "eachOf": "{count} kelen-kelen o kelen"
+    },
+    "euRules": "EU ka sariyaw bɛ baara kɛ yan.",
+    "law": "A sigira <link>{law}</link> fɛ.",
+    "inForce": "A bɛ baara kɛ ka ta {date}.",
+    "atMost": "Minɛn bɛ tɛmɛ ni a ma tɛmɛ dan hakɛ kan: sariya b’a fɔ “a hakɛ danba”.",
+    "ppm": "ppm yan ye miligaramu ye kɔrɔbɔli ji litiri kelen kɔnɔ (mg/L).",
+    "unknown": "An ma sariyaw sɛmɛntiya {region} kɔnɔ fɔlɔ.",
+    "none": "Sariya tɛ {region} kɔnɔ min bɛ dan hakɛ sigi lead (Pb) ni cadmium na minɛn jɛnilen bɛ se ka min bɔ (a sɛgɛsɛgɛra {date}).",
+    "noneSource": "Sɛbɛn bolo: <link>{law}</link>.",
+    "choosePrompt": "I ka jamana walima mara sugandi walasa k’a ka sariyaw ye."
+  },
+  "equivalents": {
+    "buyingIn": "Sanni yɔrɔ",
+    "label": "{library, select, US {Minɛn sugu kelenw minnu bɛ feere US} UK {Minɛn sugu kelenw minnu bɛ feere UK} EU {Minɛn sugu kelenw minnu bɛ feere EU} JP {Minɛn sugu kelenw minnu bɛ feere Zapɔn} other {Minɛn sugu kelenw minnu bɛ feere Ositali ni Nuwɛlɛ Zelandi}}",
+    "caption": "{library, select, US {Baarakɛminɛnw minnu tɛ feere US, kelen-kelen bɛɛ ni a surunyaba min bɛ feere yen} UK {Baarakɛminɛnw minnu tɛ feere UK, kelen-kelen bɛɛ ni a surunyaba min bɛ feere yen} EU {Baarakɛminɛnw minnu tɛ feere EU, kelen-kelen bɛɛ ni a surunyaba min bɛ feere yen} JP {Baarakɛminɛnw minnu tɛ feere Zapɔn, kelen-kelen bɛɛ ni a surunyaba min bɛ feere yen} other {Baarakɛminɛnw minnu tɛ feere Ositali ni Nuwɛlɛ Zelandi, kelen-kelen bɛɛ ni a surunyaba min bɛ feere yen}}",
+    "material": "Glaze kɛcogo kɔnɔ",
+    "soldIn": "A bɛ feere",
+    "closest": "{library, select, US {A surunyaba min bɛ feere US} UK {A surunyaba min bɛ feere UK} EU {A surunyaba min bɛ feere EU} JP {A surunyaba min bɛ feere Zapɔn} other {A surunyaba min bɛ feere Ositali ni Nuwɛlɛ Zelandi}}",
+    "apart": "a danfara ye {grams} g ye 100 g kelen-kelen bɛɛ la",
+    "noneClose": "Foyi tɛ 15 g kɔnɔ 100 g kelen-kelen bɛɛ la: simi fɛ u suma.",
+    "loading": "Marayɔrɔ bɛ don…",
+    "failed": "Marayɔrɔ ma se ka don. A lajɛ kokura kɔfɛ.",
+    "choosePrompt": "I ka jamana walima mara sugandi walasa k’a ye mun bɛ feere yen."
+  },
+  "stull": {
+    "title": "Stull kariti: silica alumina kunbɛnni unity fɔrimili kɔnɔ",
+    "regions": {
+      "unfused": "yelenbali",
+      "matte": "manamanabali (matte)",
+      "semi-matte": "manamana-dɔɔnin (semi-matte)",
+      "bright": "manamanalen",
+      "underfired": "jɛni-dɛsɛlen",
+      "crazed": "fara-misɛnnilen"
+    },
+    "keyBright": "Pɛɛn-sira: Stull ka glazew tun manamanalen bɛɛ yɔrɔ min na.",
+    "keyCrazed": "Sira-tigɛlenw: u fara misɛnniw kɛra yɔrɔ min na.",
+    "note": "Ɲɛminɛlan don, kiriyɛli tɛ. R. T. Stull (Transactions of the American Ceramic Society, 1912) ye jɛnili kɛ cone 11 ɲɔgɔn la ni fluxw sigilen bɛ 0.3 K₂O ani 0.7 CaO la; flux wɛrɛw ni jɛnili wɛrɛw bɛ yɔrɔw ladon, ani glaze min manamanabali don dɔrɔn barisa a ma jɛni ka bɔ a la, o bɛ se ka jira i n’a fɔ manamanalen halibi. Yɔrɔw bɛ i n’a fɔ Glazy b’u ja cogo min na.",
+    "inGuide": "Silica (SiO₂) ka taa kɛrɛ fɛ, ka ta 1 fo 7 ɲɔgɔn, ani alumina (Al₂O₃) ka yɛlɛ san fɛ, ka ta 0 fo 1, u fila bɛɛ ka bɔ unity fɔrimili la. Yɔrɔw bɛ wuli ka bɔ numan fɛ: yelenbali sanfɛ numan fɛ, o kɔ manamanabali (matte), o kɔ manamana-dɔɔnin (semi-matte). Yɔrɔ jɛlen min b’u kinin fɛ, o ye manamanalen ye, ani pɛɛn-sira min b’a kɔnɔ, o ye Stull ka glazew tun manamanalen bɛɛ yɔrɔ min na. Jɛni-dɛsɛlen bɛ duguma kinin fɛ, ni alumina dɔgɔman ni silica camanba ye. Sira-tigɛlenw, kariti duguma ani a numan kɛrɛ fɛ, o ye a kɔrɔbɔliw fara misɛnniw kɛra yɔrɔ min na."
+  }
+}

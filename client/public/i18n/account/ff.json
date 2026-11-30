@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Naat",
+    "keepHeading": "Mooftu golle maa",
+    "signUpHeading": "Waɗ konte maa",
+    "signInLead": "A jaɓɓaama kadi e kaye maa émail.",
+    "keepLead": "Mooftu kala ko mbaɗɗaa hono {name}: ɓeydu e-mail maa e finnde. Ina heddoo alaa njoɓdi.",
+    "signUpLead": "Alaa njoɓdi. Resooji maa, kuutorɗe maa e binndi maa ina mooftee e suturo e konte maa.",
+    "trialNote": "Aɗa jogii konte kaba? Naatde ina adda ko mbaɗɗaa hono {name} heen. Aɗa hesɗi ɗoo? <signup>Waɗ konte</signup> ngam mooftude ɗum e nokku mum.",
+    "email": "E-mail",
+    "password": "Finnde",
+    "passwordHint": "Ko famɗi fof alkule 8.",
+    "confirmation": "Teeŋtin finnde",
+    "keepSignedIn": "Mooftu mi naatɗo e ndee kaɓirgal",
+    "passwordMissing": "Naatnu finnde maa.",
+    "createAccount": "Waɗ konte",
+    "signIn": "Naat",
+    "haveAccount": "Aɗa jogii konte kaba? <signin>Naat</signin>",
+    "privacy": "E-mail maa e ko mooftataa kuutortee ko ngam gollinde konte maa tan, kadi ina mooftee to Amazon Web Services e US. <privacy>No Glazecalc jogortoo dokke maa</privacy>",
+    "terms": "E waɗde konte, a jaɓii <terms>Sarɗiiji kuutoragol</terms>.",
+    "dataNotice": "Glazecalc ko eɓɓoore nde alaa njoɓdi, udditiinde, kadi konte ina mooftee e serveurs e Dowlaaji Dentuɗi. Aɗa waawi janngude defte janngirɗe ɗee e ƴeewtaade kuutorɗo hiisa oo tawa alaa konte, walla gollinde kopye maa. Waɗde konte ɗoo walla alaa ko pellital maa, kadi eɓɓoore ndee jaɓataa hay hakkille gooto ngam mum. <where>Hol to konte maa mooftaa, e suɓngo maa</where>",
+    "forgot": "A yejjitii finnde maa? Waylu nde",
+    "newHere": "Aɗa hesɗi ɗoo? <signup>Waɗ konte ɗe ngalaa njoɓdi</signup>",
+    "signUpFailed": "Juumre: waawaano waɗde konte ɗee.",
+    "signInFailed": "Juumre: waawaano naatde.",
+    "or": "walla",
+    "passkeySignIn": "Naat e passkey",
+    "passkeyHint": "Passkey ina huutoroo maande hondu maa, yeeso maa walla uddirgal ecran maa e nokku finnde. Ɓeydu gootel e hello konte maa."
+  },
+  "secondStep": {
+    "heading": "Naatgol daawe ɗiɗi",
+    "signingInAs": "Finnde maa ina moƴƴi. Daawal gootal kadi ngam naatde hono {email}.",
+    "leadCode": "Uddit app maa teeŋtinoowo ndeen naatnaa kod mo o hollirta ngam Glazecalc.",
+    "leadPasskey": "Huutoro passkey maa ngam timminde naatgol ngol.",
+    "leadRecovery": "Naatnu gooto e koode ruttirde ɗe mooftuɗaa tuma nde huɓɓuɗaa naatgol daawe ɗiɗi. Kala kod gollata ko laawol gootol tan.",
+    "code": "Kod ummoriiɗo e app maa teeŋtinoowo",
+    "codeHint": "{digits} limooje. Kod keso ina yaltina kala leƴƴanɗe 30.",
+    "codeFormat": "Naatnu kod limooje {digits} ummoriiɗo e app maa teeŋtinoowo.",
+    "recoveryCode": "Kod ruttirde",
+    "recoveryHint": "Ina nanndi e abcde-12345.",
+    "recoveryMissing": "Naatnu gooto e koode maa ruttirde.",
+    "finish": "Timmin naatgol",
+    "usePasskey": "Huutoro passkey",
+    "noPasskeysHere": "Ndee navigateur waawaa huutoraade passkeys. Huutoro feere woɗnde les ɗoo, walla naat e kaɓirgal baawngal.",
+    "useRecovery": "Huutoro kod ruttirde e nokku mum",
+    "useApp": "Huutoro app maa teeŋtinoowo e nokku mum",
+    "startOver": "Fuɗɗo kadi",
+    "reloadNote": "Ngal daawal ina sabboo hojomaaji {minutes}. So a yaltii walla loowtuɗaa ndee hello, maa soklu naatnude finnde maa kadi.",
+    "expired": "Naatgol ngol ɓooyii no feewi. Tiiɗno naatnu finnde maa kadi."
+  },
+  "passkey": {
+    "cancelled": "Passkey oo huutoraaka: naamnal ngal haaytaama walla waktuuji mum timmii, walla ndee kaɓirgal alaa passkey ngam Glazecalc. Tiiɗno eto kadi, walla huutoro feere woɗnde.",
+    "registered": "Oo passkey woni ko e konte maa kaba.",
+    "browserFailed": "Ndee navigateur waawaano huutoraade passkey oo. Tiiɗno eto kadi, walla huutoro feere woɗnde."
+  },
+  "forgot": {
+    "heading": "Waylu finnde maa",
+    "checkInbox": "Ƴeewto boowaat maa e dossier spam. So hay huunde araani, ƴeewto ñiiɓirde ndee ndeen naamnoɗaa kadi.",
+    "intro": "Naatnu e-mail konte maa, ndeen min nelda maa jokkorde ngam suɓaade finnde hesere.",
+    "email": "E-mail:",
+    "send": "Neldu jokkorde waylude",
+    "back": "Rutto e naatgol",
+    "failed": "Juumre: waawaano neldude e-mail waylude oo. Tiiɗno eto kadi."
+  },
+  "reset": {
+    "heading": "Suɓo finnde hesere",
+    "signIn": "Naat",
+    "incomplete": "Ndee hello ina sokli jokkorde ummoriinde e e-mail waylude finnde, kadi ndee timmaani.",
+    "askAgain": "Naamno jokkorde hesere",
+    "password": "Finnde hesere:",
+    "confirmation": "Teeŋtin finnde hesere:",
+    "save": "Mooftu finnde hesere",
+    "hint": "Ko famɗi fof alkule 8. Kala kaɓirgal naatnoongal e konte oo maa yaltine.",
+    "failed": "Juumre: waawaano waylude finnde ndee. Tiiɗno eto kadi.",
+    "secondStep": "So konte maa ina kuutoroo naatgol daawe ɗiɗi, aɗa sokla haa jooni app maa teeŋtinoowo, passkey walla kod ruttirde ngam naatde."
+  },
+  "account": {
+    "trialTitle": "Ƴeewndo maa",
+    "trialLead": "Aɗa woni e ƴeewtaade Glazecalc hono {name}.",
+    "keepHeading": "Mooftu golle maa",
+    "keepText": "Ndee ƴeewndo e kala ko woni heen ittetee ko ñalnde {date}. Waɗ konte ɗe ngalaa njoɓdi ngam mooftude ɗi: resooji maa, kuutorɗe maa e binndi maa ina keddoo no ngoni nii, kadi {name} ina heddoo innde maa hollirnde.",
+    "createAccount": "Waɗ konte",
+    "title": "Konte maa",
+    "signedInAs": "A naatii hono {email}.",
+    "contents": "E ndee hello",
+    "changeHeading": "Waylu finnde maa",
+    "current": "Finnde jooni ndee",
+    "currentMissing": "Naatnu finnde maa jooni ndee.",
+    "password": "Finnde hesere",
+    "passwordHint": "Ko famɗi fof alkule 8. Kaɓirɗe goɗɗe naatnooɗe e ndee konte maa njaltine.",
+    "confirmation": "Teeŋtin finnde hesere",
+    "change": "Waylu finnde",
+    "changeFailed": "Juumre: waawaano waylude finnde ndee. Tiiɗno eto kadi.",
+    "deleteHeading": "Momtu konte maa",
+    "deleteText": "Ɗum ina itta konte maa e kala ko mooftuɗaa: resooji, kuutorɗe, ɓeyditte, binndi, binndi wulde e wasiyaaji. Waawaa ruttaade.",
+    "deletePassword": "Finnde maa, ngam teeŋtinde",
+    "deletePasswordMissing": "Naatnu finnde maa ngam teeŋtinde.",
+    "delete": "Momtu konte am",
+    "deleteFailed": "Juumre: waawaano momtude konte ɗee. Tiiɗno eto kadi.",
+    "unverifiedHeading": "Teeŋtin e-mail maa",
+    "unverifiedText": "Min neldii jokkorde to {email} tuma nde mbaɗɗaa ndee konte. Uddit nde ngam teeŋtinde ñiiɓirde ndee ko maa. Haa ndeen min neldata heen e-mail ko so a naamniima tan, hono waylude finnde.",
+    "resend": "Neldu jokkorde ndee kadi",
+    "resendFailed": "Juumre: waawaano neldude jokkorde ndee. Tiiɗno eto kadi.",
+    "emailHeading": "Waylu e-mail maa",
+    "emailText": "Min neldata jokkorde ko to ñiiɓirde hesere ndee, kadi e-mail maa waylotoo ko so a udditii nde. Min kaalata kadi ñiiɓirde maa jooni ndee. Kala kaɓirgal naatnoongal e ndee konte maa yaltine.",
+    "newEmail": "E-mail keso",
+    "emailPassword": "Finnde maa, ngam teeŋtinde",
+    "emailSend": "Neldu jokkorde ndee",
+    "emailFailed": "Juumre: waawaano neldude jokkorde ndee. Tiiɗno eto kadi.",
+    "signOutHeading": "Yaltu kala nokku",
+    "signOutText": "Ina yaltina ma e kala kaɓirgal, ndee jeyaa heen, kadi ina dartina jetons maa d’accès e jokkorɗe maa renndo. Huutoro ɗum so a majjii kaɓirgal walla aɗa miijoo neɗɗo goɗɗo ina jogii naatgol maa.",
+    "signOutButton": "Yaltu kala nokku",
+    "signOutFailed": "Juumre: waawaano yaltude. Tiiɗno eto kadi.",
+    "confirmStep": "Naatgol daawe ɗiɗi ina huɓɓaa, ko noon teeŋtin ko aan woni heen: finnde maa e daawal ɗiɗaɓal."
+  },
+  "mfa": {
+    "heading": "Naatgol daawe ɗiɗi",
+    "intro": "Naamno daawal ɗiɗaɓal so a naatata, kam e finnde maa: kod ummoriiɗo e app teeŋtinoowo, walla passkey. Ndeen neɗɗo annduɗo finnde maa waawaa naatde haa jooni.",
+    "loadFailed": "Waawaano loowde naatgol maa daawe ɗiɗi. Tiiɗno loowtu hello ndee.",
+    "on": "Naatgol daawe ɗiɗi ina huɓɓaa.",
+    "onText": "A naatata ko e finnde maa e daawal ɗiɗaɓal, walla e passkey e hoore mum.",
+    "off": "Naatgol daawe ɗiɗi ina ñifaa.",
+    "badgeOn": "Huɓɓii",
+    "badgeOff": "Ñifii",
+    "offText": "Ngam huɓɓude ngol, teeltu app teeŋtinoowo walla ɓeydu passkey.",
+    "confirmEmailFirst": "Teeŋtin e-mail maa ko adii, dow. Min kuutortoo mo ko ngam haalde ma baylite no naatirtaa, e wallude ma so a majjii daawal maa ɗiɗaɓal.",
+    "appHeading": "App teeŋtinoowo",
+    "appText": "App e telefon maa walla e toppitiiɗo finndeeji maa ina hollira kod keso kala leƴƴanɗe 30, ngam naatnude so a naatata.",
+    "addApp": "Teeltu app teeŋtinoowo",
+    "removeApp": "Ittu app teeŋtinoowo oo",
+    "added": "Ɓeydaama ñalnde {date}.",
+    "lastUsed": "Huutoraama cakkitiiɗo ñalnde {date}.",
+    "notUsed": "Huutoraaka taw.",
+    "passkeysHeading": "Passkeys",
+    "passkeysText": "Passkey ina naatna ma e maande hondu maa, yeeso maa walla uddirgal ecran maa, e ndee kaɓirgal walla telefon maa. O waawi wonde daawal maa ɗiɗaɓal, walla naatde e hoore mum, tawa alaa finnde maa.",
+    "noPasskeysHere": "Ndee navigateur waawaa waɗde walla huutoraade passkeys. Eto navigateur walla kaɓirgal goɗngal.",
+    "addPasskey": "Ɓeydu passkey",
+    "removePasskey": "Ittu passkey oo",
+    "rename": "Waylu innde",
+    "remove": "Ittu",
+    "renameLabel": "Innde hesere ngam \"{name}\"",
+    "saveName": "Mooftu innde ndee",
+    "name": "Innde ngam passkey oo",
+    "nameHint": "Ngam mbaawaa seerndude passkeys maa, hono \"Ordinateur\" walla \"Telefon\".",
+    "nameCheck": "Rokku passkey oo innde alkule 1 haa {most}.",
+    "passkeyLimit": "Aɗa jogii {most} passkeys, ko ɓuri mawnude ko konte waawi jogaade. Ittu gootel ngam ɓeydude goɗɗo.",
+    "codesTitle": "Koode ruttirde",
+    "codesLeft": "{count, plural, one {# e koode ruttirde {total} heddii.} other {# e koode ruttirde {total} keddii.}} So a waawaa huutoraade app maa walla passkey, kod ina naatna ma e nokku mum. Kala kod gollata ko laawol gootol tan.",
+    "codesLow": "Waɗ koode kese ko yaawi. So ɗe ngasii kadi a majjii app maa e passkeys maa, a waawaa naatde.",
+    "newCodes": "Waɗ koode ruttirde kese",
+    "offHeading": "Ñifde ngol",
+    "offWhat": "Naatgol daawe ɗiɗi ina heddoo huɓɓaande tuma nde njogiɗaa app teeŋtinoowo walla passkey. Ittude cakkitiiɗo e majji ina ñifa ngol, ndeen:",
+    "offPassword": "Naatde ina sokli finnde maa tan, ko noon kala annduɗo nde ina waawi naatde.",
+    "offCodes": "Koode maa ruttirde ina ndara gollude.",
+    "offSignOut": "Kala kaɓirgal goɗngal naatnoongal e konte maa ina yaltinee. Ndee ina heddoo naatɗo.",
+    "offEmail": "Min neldata ma e-mail wonde ngol ñifaama.",
+    "offRemoveApp": "Ñif naatgol daawe ɗiɗi (ina itta app oo)",
+    "offRemoveAppFirst": "Ittu app oo, ngam fuɗɗaade ñifde ngol",
+    "offPasskeys": "{count, plural, =1 {Ngam ñifde ngol, ittu passkey maa les Passkeys, dow.} one {Ngam ñifde ngol, ittu passkeys maa # les Passkeys, dow.} other {Ngam ñifde ngol, ittu passkeys maa # les Passkeys, dow.}}",
+    "offPasskeysToo": "{count, plural, =1 {Aɗa jogii passkey kadi: ittu mo les Passkeys, dow, kam e app oo.} one {Aɗa jogii passkeys # kadi: ittu ɗum en les Passkeys, dow, kam e app oo.} other {Aɗa jogii passkeys # kadi: ittu ɗum en les Passkeys, dow, kam e app oo.}}",
+    "addAppText": "Ngam teeltude app teeŋtinoowo, teeŋtin ko aan woni heen ko adii.",
+    "removeAppText": "Ngam ittude app teeŋtinoowo oo, teeŋtin ko aan woni heen.",
+    "addPasskeyText": "Innit passkey oo ndeen teeŋtinaa ko aan woni heen. Ndeen navigateur maa ina naamnoo ma waɗde passkey oo.",
+    "removePasskeyText": "Ngam ittude passkey \"{name}\", teeŋtin ko aan woni heen.",
+    "newCodesText": "Koode kese ina lomtoo ɓooyɗe maa, darotooɗe gollude. Teeŋtin ko aan woni heen.",
+    "lastFactor": "Ɗum ko daawal maa ɗiɗaɓal cakkitiingal, ko noon naatgol daawe ɗiɗi ina ñifa kadi koode maa ruttirde ina ndara gollude.",
+    "continue": "Jokku",
+    "cancel": "Haaytu",
+    "password": "Finnde maa",
+    "factorLegend": "E daawal maa ɗiɗaɓal",
+    "passkeyNext": "Navigateur maa ina naamnoo passkey maa so a jokkii.",
+    "passkeyReadyText": "A jaaraama. Jooni waɗ passkey \"{name}\": so a ɓiɗɗii butoŋ oo, navigateur maa ina naamnoo maande hondu maa, yeeso maa walla uddirgal ecran maa, walla telefon maa. So gollaani, aɗa waawi etaade kadi fotde hojomaaji {minutes} tawa a teeŋtinaani kadi.",
+    "passkeyCreate": "Jooni ɓeydu passkey oo",
+    "useApp": "Huutoro app maa teeŋtinoowo e nokku mum",
+    "usePasskey": "Huutoro passkey e nokku mum",
+    "useRecovery": "Huutoro kod ruttirde e nokku mum",
+    "failed": "Juumre: waawaano waɗde waylo ngoo. Tiiɗno eto kadi.",
+    "setupHeading": "Teeltu app maa teeŋtinoowo",
+    "setupOpen": "Uddit app maa teeŋtinoowo ndeen suɓoɗaa ɓeydude konte.",
+    "setupScan": "Skannu oo kod QR e app oo, walla winndu kod oo.",
+    "setupTap": "Meem butoŋ oo ngam ɓeydude Glazecalc e app teeŋtinoowo walla toppitiiɗo finndeeji e oo telefon.",
+    "showQr": "Hollit kod QR oo, ngam teeltude mo e kaɓirgal goɗngal",
+    "setupScanOther": "Skannu mo e app teeŋtinoowo gonɗo e kaɓirgal goɗngal ngal.",
+    "qrAlt": "Kod QR ngam ɓeydude Glazecalc e app teeŋtinoowo",
+    "key": "Kod",
+    "copyKey": "Ñemmbintin kod oo",
+    "openInApp": "Ɓeydu e app teeŋtinoowo e ndee kaɓirgal",
+    "clipboardNote": "Binndol ñemmbintinaangol ina waawi heddaade e daartol ñemmbintingol maa kadi yettoo kaɓirɗe maa goɗɗe. Ñemmbintin ɗum dartiiɗo e toppitiiɗo finndeeji maa, ndeen momtu daartol ñemmbintingol maa.",
+    "setupCode": "Naatnu kod limooje {digits} mo app oo hollirta jooni ngam Glazecalc",
+    "setupFinish": "Timmin teeltugol",
+    "codesHeading": "Koode maa ruttirde",
+    "codesText": "Mooftu ɗee e nokku hisɗo, hono toppitiiɗo finndeeji maa, walla muul ɗe ndeen mooftaa ɗe e kaayitaaji maa. So a waawaa huutoraade app maa walla passkey, kod ina naatna ma e nokku mum. Kala kod gollata ko laawol gootol tan. Ɗe kollirtee ko jooni tan.",
+    "print": "Muul koode ɗee",
+    "printNote": "Kala kod gollata ko laawol gootol tan. Mooftu ndee hello e nokku hisɗo.",
+    "download": "Jippin hono fiise binndol",
+    "copy": "Ñemmbintin koode ɗee",
+    "copied": "Ñemmbintinaama.",
+    "copyFailed": "Waawaano ñemmbintinde. Tiiɗno suɓo binndol ngol ndeen ñemmbintinaa ngol.",
+    "saved": "Mi mooftii ɗe",
+    "fileTitle": "Koode ruttirde Glazecalc ngam {email}",
+    "fileNote": "Kala kod gollata ko laawol gootol tan. Mooftu oo fiise e nokku hisɗo."
+  },
+  "export": {
+    "heading": "Jippin dokke am",
+    "text": "Mooftu kopye kala ko konte maa jogii hono fiise gooto: cariiɗe maa, teelte maa, kuutorɗe maa gonɗe e junngo, resooji, kuutorɗe, ɓeyditte, binndi, binndi wulde, wasiyaaji e corbeille. Finnde maa jeyaaka heen. Mooftu fiise oo e nokku suturo, sabu ina jogii kala ko mooftuɗaa.",
+    "json": "Jippin kala huunde (JSON)",
+    "csvText": "Walla mooftu tablo hiisa resooji maa tan walla kuutorɗe maa tan, ngam udditde e Excel, Numbers walla Sheets.",
+    "recipes": "Resooji (CSV)",
+    "materials": "Kuutorɗe (CSV)"
+  },
+  "import": {
+    "heading": "Naatnu dokke am",
+    "text": "Addu binndi gila e fiise dokke Glazecalc (fiise JSON ummoriiɗo e Jippin dokke am) e ndee konte: gila e konte goɗɗe, walla kopye mo mooftuɗaa. Aɗa yiya ko o jogii ko adii nde hay huunde ɓeydetee.",
+    "never": "Ko binndi tan naatnetee, kadi so a suɓiima, teelte, cogguuli e kuutorɗe gonɗe e junngo. Haa abada konte oo, e-mail mum, laabi naatgol mum, jetons d’accès mum, jokkorɗe renndo mum, daartol mum walla corbeille mum.",
+    "choose": "Suɓo fiise dokke Glazecalc (.json)",
+    "tooBig": "Oo fiise ina ɓuri 20 MB, ko ɓuri mawnude ko naatgol gootol waawi ɓamde.",
+    "notJson": "Oo fiise waawaa janngude. Tiiɗno suɓo fiise JSON ummoriiɗo e Jippin dokke am.",
+    "previewFailed": "Waawaano janngude oo fiise. Tiiɗno eto kadi.",
+    "previewHeading": "Ko oo fiise jogii",
+    "row": "{what}: {new} ngam ɓeydude, {identical} woni ɗoo kaba (diwaama), {similar} jogiiɗo innde wootere e gootel e maa",
+    "kinds": {
+      "recipes": "{count, plural, one {# resoo} other {# resooji}}",
+      "materials": "{count, plural, one {# kuutorgal} other {# kuutorɗe}}",
+      "additives": "{count, plural, one {# ɓeydittaare} other {# ɓeyditte}}",
+      "firing": "{count, plural, one {# binndol wulde} other {# binndi wulde}}",
+      "notes": "{count, plural, one {# binndol kaye} other {# binndi kaye}}",
+      "advice": "{count, plural, one {# wasiya} other {# wasiyaaji}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# kuutorgal ina innita kuutorgal ngal alaa e fiise oo. Ina moofta analyse mum, kono jokkondiraani kadi e kuutorgal.} other {# kuutorɗe ina innita kuutorɗe ɗe ngalaa e fiise oo. Ina moofta analyse mum en, kono njokkondiraani kadi e kuutorgal.}}",
+      "firingLinkDropped": "{count, plural, one {# jokkorde feewde e binndol wulde ngol alaa e fiise oo woppaama.} other {# jokkorɗe feewde e binndi wulde ɗi ngalaa e fiise oo ngoppaama.}}",
+      "noteUnlinked": "{count, plural, one {# binndol kaye ina haala binndol ngol alaa e fiise oo. Ina mooftee hono binndol kuuɓtodinngol.} other {# binndi kaye ina kaala binndi ɗi ngalaa e fiise oo. Ina mooftee hono binndi kuuɓtodinɗi.}}",
+      "keyDropped": "{count, plural, one {# coggu walla kuutorgal e junngo ina innita kuutorgal ngal alaa e fiise oo, kadi woppaama.} other {# cogguuli walla kuutorɗe e junngo ina innita kuutorɗe ɗe ngalaa e fiise oo, kadi ngoppaama.}}"
+    },
+    "similarHeading": "Innde wootere, loowdi ceertundi",
+    "similarText": "Ɗii ina njogii innde wootere e binndol ngol njogiɗaa kaba, kono wonaa loowdi gooti. Suɓo ngam kala gootel ko foti waɗeede.",
+    "replaceNote": "Lomtin ina waɗa mbaadi fiise oo e nokku maa. Mbaadi maa ina heddoo e daartol binndol ngol, ngam mbaawaa ruttaade heen.",
+    "allBoth": "Mooftu ɗiɗi fof ngam fof",
+    "allSkip": "Diw fof",
+    "allReplace": "Lomtin fof",
+    "choiceBoth": "Mooftu ɗiɗi fof",
+    "choiceSkip": "Diw",
+    "choiceReplace": "Lomtin ko woni e am",
+    "yours": "Ko maa: {title}",
+    "untitled": "Alaa tiitoonde",
+    "chooseEach": "Tiiɗno suɓo ko foti waɗeede e kala binndol jogingol innde wootere e gootel e maa.",
+    "optionsHeading": "Ɓam kadi e fiise oo",
+    "optPreferences": "{count, plural, one {# teeltol, e nokku am} other {# teelte, e nokku am}}",
+    "optPrices": "{count, plural, one {# coggu kuutorgal; coggu fiise oo ina jaaloo ngam kuutorgal ngal mbaɗ-mi coggu kadi} other {# cogguuli kuutorɗe; coggu fiise oo ina jaaloo ngam kuutorgal ngal mbaɗ-mi coggu kadi}}",
+    "optShelf": "{count, plural, one {# kuutorgal e junngo, ɓeydaama e ko woni e am} other {# kuutorɗe e junngo, ɓeydaama e ko woni e am}}",
+    "overLimit": "Ɗum maa ɓeydu {count} binndi, kono konte maa ina jogii nokku ngam {room} goɗɗi. Tiiɗno ittu binndi seeɗa, walla diw won e ɗii.",
+    "nothingNew": "Kala huunde e oo fiise woni ko ɗoo kaba.",
+    "import": "Naatnu",
+    "cancel": "Suɓo fiise goɗɗo",
+    "importFailed": "Naatgol ngol gollaani. Hay huunde naatnaaka. Tiiɗno eto kadi.",
+    "problemRow": "{kind, select, recipes {Resoo} materials {Kuutorgal} additives {Ɓeydittaare} firing {Binndol wulde} notes {Binndol kaye} advice {Wasiya} other {Binndol}} {number} {title}: {reason}",
+    "problemNotObject": "wonaa binndol",
+    "problemMissing": "{field} ina ŋakki",
+    "problemInvalid": "{field} moƴƴaani",
+    "doneHeading": "Naatgol gasii",
+    "doneRow": "{what}: {added} ɓeydaama, {replaced} lomtinaama, {skipped} diwaama",
+    "undoText": "Aɗa waawi ruttitde ngol naatgol haa ñalnde {date}. Ruttit ina itta kala ko o ɓeydi, kam e kala baylite baɗaaɗe e ɗeen binndi gila ndeen, kadi ina ruttina ko o lomtini.",
+    "undo": "Ruttit ngol naatgol",
+    "undone": "Naatgol ngol ruttinaama.",
+    "undoFailed": "Waawaano ruttitde naatgol ngol. Tiiɗno eto kadi.",
+    "again": "Naatnu fiise goɗɗo"
+  },
+  "trash": {
+    "heading": "Corbeille",
+    "text": "Ko ittuɗaa e kaye maa ina sabboo e Corbeille balɗe 30. Ruttin ɗum gila toon, walla momtu ɗum haa abada.",
+    "open": "Uddit Corbeille"
+  },
+  "shared": {
+    "heading": "Resooji renndaaɗi",
+    "text": "Resooji ɗi renndintaa e jokkorde, ɗi kala jogiiɗo jokkorde ndee waawi janngude tawa alaa konte. Jokkorde hollirtee ko laawol gootol tan, tuma nde waɗaa, ko noon waawaa hollireede ɗoo. Ngam renndinde resoo kadi, waɗ jokkorde hesere les Goɗɗum resoo oo.",
+    "since": "Renndaama gila {date}",
+    "notesShown": "Binndi ina kolliree",
+    "notesHidden": "Binndi kolliraaka",
+    "untitled": "Resoo mo alaa tiitoonde",
+    "stop": "Dartin renndinde",
+    "stopName": "Dartin renndinde {name}",
+    "stopped": "{name} renndinaaka kadi. Jokkorde mum gollataa kadi.",
+    "stopFailed": "Ɗum gollaani. Tiiɗno eto kadi.",
+    "fetchFailed": "Resooji maa renndaaɗi mbaawaano looweede. Tiiɗno eto kadi.",
+    "none": "A renndinaani hay resoo gooto."
+  },
+  "settings": {
+    "heading": "Teelte",
+    "intro": "Mooftaaɗe e konte maa, ko noon ɗe njogoroo e kala kaɓirgal.",
+    "saveFailed": "Teeltol ngol waawaano moofteede. Tiiɗno eto kadi.",
+    "language": {
+      "legend": "Ɗemngal",
+      "help": "Ɗemngal app oo, defte janngirɗe ɗee e e-mailuuji maa. Waylude ngal ina uddita ndee hello e ngal ɗemngal.",
+      "saved": "Mooftaama: {language}."
+    },
+    "region": {
+      "legend": "Ɗo gollotooɗaa",
+      "none": {
+        "label": "Suɓaaka",
+        "saved": "Mooftaama: hay diiwaan suɓaaka; teelte tuugnorɗe ina ndewa e navigateur maa."
+      },
+      "saved": "Mooftaama: {region}.",
+      "help": "Kuutorɗe jeeyaaɗe toon, e teelte tuugnorɗe ngam limooje, ñalɗi, nguleeki e cônes les ɗoo. Haa nde cuɓiɗaa, ɗe ndewata ko e ɗemngal navigateur maa."
+    },
+    "format": {
+      "legend": "Limooje e ñalɗi",
+      "auto": {
+        "label": "Hono ɗemngal am e diiwaan am",
+        "saved": "Mooftaama: limooje e ñalɗi no ɗemngal maa e diiwaan maa mbinndirta ɗum en nii."
+      },
+      "saved": "Mooftaama: limooje e ñalɗi hono e {language}.",
+      "help": "No limooje e ñalɗi mbinndirtee: 12,345.6 walla 12.345,6, e doggol ñalawma e lewru."
+    },
+    "calendar": {
+      "legend": "Limlebbi",
+      "help": "Limlebbi ɗo ñalɗi kollirtee. Ñalɗi ɗi mbinndattaa ina keddoo e limlebbi Grégorien.",
+      "gregory": {
+        "label": "Grégorien",
+        "saved": "Mooftaama: ñalɗi ina kolliree e limlebbi Grégorien."
+      },
+      "buddhist": {
+        "label": "Jamanu Budisma Taylannde",
+        "saved": "Mooftaama: ñalɗi ina kolliree e jamanu Budisma Taylannde."
+      },
+      "japanese": {
+        "label": "Jamanu Japon",
+        "saved": "Mooftaama: ñalɗi ina kolliree e jamanuuji Japon."
+      }
+    },
+    "digits": {
+      "legend": "Limooje",
+      "help": "Limooje ɗe limooje kollirtee heen. Won ɗemɗe ina njogii ɗe mum en, hono Arab, Bengali e Hindi, kadi ɗo ngonɗaa ina fellita ɗe ngoni e aada. Aɗa waawi winndude limooje e kala gootel.",
+      "auto": {
+        "label": "No woorunoo ɗo ngonɗaa",
+        "saved": "Mooftaama: limooje no woorunoo ɗo ngonɗaa."
+      },
+      "western": {
+        "label": "Limooje hirnaange, 0–9",
+        "saved": "Mooftaama: limooje ina kolliree e limooje 0–9."
+      },
+      "native": {
+        "label": "Limooje ɗemngal ngal e hoore mum, ɗo ngal jogii ɗe",
+        "saved": "Mooftaama: limooje ina kolliree e limooje ɗemngal ngal e hoore mum, ɗo ngal jogii ɗe."
+      }
+    },
+    "decimalMark": {
+      "legend": "Winndude keewe",
+      "either": {
+        "label": "Wirgul walla toɓɓere ngam décimales",
+        "example": "12,5 walla 12.5",
+        "saved": "Mooftaama: keewe ina mbaawi winndireede e wirgul walla toɓɓere."
+      },
+      "comma": {
+        "label": "Wirgul ngam décimales",
+        "saved": "Mooftaama: keewe ina mbinndiree e wirgul ngam décimales."
+      },
+      "point": {
+        "label": "Toɓɓere ngam décimales",
+        "saved": "Mooftaama: keewe ina mbinndiree e toɓɓere ngam décimales."
+      },
+      "help": "E ɗiɗi fof, keewal hono 1 250 ina janngee no limooje maa mbinndiraa dow nii."
+    },
+    "temperature": {
+      "legend": "Nguleeki",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Mooftaama: nguleeki e °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Mooftaama: nguleeki e °F."
+      },
+      "help": "Haa nde cuɓiɗaa, ɗum ina rewa e diiwaan maa: °F e Dowlaaji Dentuɗi, °C nokkuuji goɗɗi."
+    },
+    "cones": {
+      "legend": "Wulde",
+      "orton": {
+        "label": "Cônes Orton",
+        "example": "cône 04, cône 6",
+        "saved": "Mooftaama: wulde haa cônes Orton."
+      },
+      "sk": {
+        "label": "Cônes SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Mooftaama: wulde haa cônes SK."
+      },
+      "temperature": {
+        "label": "Nguleeki, hono porogaraam programmateur four",
+        "saved": "Mooftaama: wulde e nguleeki."
+      },
+      "help": "Haa nde cuɓiɗaa, ɗum ina rewa e diiwaan maa: cônes Orton e US, UK, Irlannde, Ostarali e Nuwel Selannde, cônes SK e Japon, nguleeki e Orop heddiiɗo."
+    },
+    "density": {
+      "legend": "Tekkeendi émail",
+      "sg": {
+        "label": "Densité spécifique",
+        "saved": "Mooftaama: tekkeendi émail hono densité spécifique.",
+        "example": "SG 1,45"
+      },
+      "baume": {
+        "label": "Degrés Baumé, gila e hydromètre",
+        "saved": "Mooftaama: tekkeendi émail e degrés Baumé."
+      },
+      "pint": {
+        "label": "Pint weight, onces e pint impérial gooto",
+        "saved": "Mooftaama: tekkeendi émail hono pint weight."
+      },
+      "help": "No defte janngirɗe ɗee ndokkirta tekkeendi émail. Haa nde cuɓiɗaa, ɗum ina rewa e diiwaan maa: degrés Baumé e Itali e Japon, densité spécifique nokkuuji goɗɗi."
+    },
+    "currency": {
+      "legend": "Kaalis ngam cogguuli",
+      "help": "Cogguuli ɗi ndokkataa ngam kuutorɗe, e ko lot yoɓata, woni ko e oo kaalis. Waylude mo waylataa cogguuli ɗi ndokkuɗaa kaba. Haa nde cuɓiɗaa, ɗum ina rewa e diiwaan maa.",
+      "saved": "Mooftaama: cogguuli e {currency}.",
+      "notConverted": "Cogguuli maa mooftaaɗi mbaylaaka: ina keddii ko limooje ɗe ndokkuɗaa."
+    },
+    "theme": {
+      "legend": "Laaɓɗo walla niɓɓo",
+      "system": {
+        "label": "No ndee kaɓirgal teeltiraa",
+        "saved": "Mooftaama: laaɓɗo walla niɓɓo no kala kaɓirgal teeltiraa."
+      },
+      "light": {
+        "label": "Laaɓɗo",
+        "saved": "Mooftaama: laaɓɗo sahaa fof."
+      },
+      "dark": {
+        "label": "Niɓɓo",
+        "saved": "Mooftaama: niɓɓo sahaa fof."
+      },
+      "help": "Resooji muulaaɗi ko ɓaleejo dow daneejo sahaa fof."
+    },
+    "palette": {
+      "legend": "Nooneeji",
+      "saved": "Mooftaama: butoŋaaji e jokkorɗe {palette}.",
+      "help": "Ngam butoŋaaji, jokkorɗe e tabs, inniraaɗe émaux. Kala gootel ina weeɓi janngude e laaɓɗo e e niɓɓo."
+    },
+    "weightUnit": {
+      "legend": "Teddeendi batch",
+      "grams": {
+        "label": "Garaamuuji",
+        "saved": "Mooftaama: teddeendi batch ko e garaamuuji."
+      },
+      "pounds": {
+        "label": "Livres e onces",
+        "saved": "Mooftaama: teddeendi batch ko e livres e onces."
+      },
+      "help": "Ngam lots muulaaɗi."
+    },
+    "gramPrecision": {
+      "legend": "Garaamuuji e lots muulaaɗi",
+      "single": {
+        "label": "Haa sappoɓal garaam",
+        "saved": "Mooftaama: garaamuuji ina kolliree haa sappoɓal."
+      },
+      "full": {
+        "label": "Laaɓal timmungal",
+        "saved": "Mooftaama: garaamuuji ina kolliree haa timmi, haa limooje 5 caggal wirgul."
+      },
+      "help": "Haa sappoɓal, keewe les 10 g ina kolliree teemedereɓe haa jooni (2,35 g), ngam colorants e lots ƴeewndo pamari."
+    },
+    "lead": {
+      "legend": "Plomb",
+      "off": {
+        "label": "Ñifii: woto ɓeydu plomb e resoo walla wasiyo ɗum haa abada",
+        "saved": "Mooftaama: plomb ɓeydetaake e resoo walla wasiyetaake haa abada."
+      },
+      "on": {
+        "label": "Huɓɓii: kuutorɗe jogiiɗe plomb ina mbaawi ɓeydeede e wasiyeede",
+        "saved": "Mooftaama: kuutorɗe jogiiɗe plomb ina mbaawi ɓeydeede e wasiyeede."
+      },
+      "help": "Plomb ina waɗi tooke so foofaama walla moɗaama kadi ina mooɓoo e ɓanndu nduu, kadi émail plomb ina waawi yaltinde mo e ñaamdu e njaram; hay hiisa gooto waawaa haalde so huunde wulaande ina waɗa ɗum. So ñifii, resooji jogiiɗi plomb kaba ina udditoo haa jooni no ngonnoo nii.",
+      "warning": "Huutoro plomb tan hono fritte, haa abada hono plomb boɗeejo, daneejo walla oolo kecco walla litharge. Jill ɗum e ndiyam, woto fiƴƴu ɗum haa abada, ɓoorno masque respiratoire kadi laaɓnu e ndiyam. Daɗndu kaɓirɗe waɗaaɗe émail plomb e ñaamdu e njaram so wonaa ƴeewndo lixiviation e laboratuwaar huunde wulaande ndee rewii.",
+      "turnOn": "Huɓɓu plomb",
+      "keepOff": "Woppu mo ñifɗo"
+    },
+    "englishTerms": {
+      "legend": "Konnguɗi Engele",
+      "off": {
+        "label": "Ñifii",
+        "saved": "Mooftaama: alaa konnguɗi Engele."
+      },
+      "on": {
+        "label": "Hollit Engele oo caggal konnguɗi teeŋtuɗi",
+        "saved": "Mooftaama: Engele oo ina holliree caggal konnguɗi teeŋtuɗi."
+      },
+      "help": "Ngam janngude iwdiiji Engele, hono Digitalfire, sara ndee: konnguɗi teeŋtuɗi ina keɓa Engele mum en e nder kureeji."
+    },
+    "notice": {
+      "legend": "Tinndinoore firo",
+      "shown": {
+        "label": "Holliraaɗo",
+        "saved": "Mooftaama: tinndinoore ndee ina holliree."
+      },
+      "hidden": {
+        "label": "Suuɗaaɗo",
+        "saved": "Mooftaama: tinndinoore ndee ina suuɗaa. Gorol maggol ina heddoo e defte janngirɗe kisal ɗee.",
+        "savedPlain": "Mooftaama: tinndinoore ndee ina suuɗaa. Gorol maggol ina heddoo dow kala hello."
+      },
+      "help": "Binndol wonngol dow kala hello wiyooɓe ngol firaama e ballal AI, kam e feere wasiyaade feewnugol."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Teeŋtin e-mail maa",
+    "intro": "Ɓiɗɗu butoŋ oo ngam teeŋtinde ndee ñiiɓirde.",
+    "confirm": "Teeŋtin",
+    "incomplete": "Ndee hello ina sokli jokkorde ummoriinde e e-mail teeŋtingol, kadi ndee timmaani.",
+    "account": "Konte maa",
+    "signIn": "Naat",
+    "failed": "Juumre: waawaano teeŋtinde ñiiɓirde ndee. Tiiɗno eto kadi."
+  },
+  "providers": {
+    "continueGoogle": "Jokku e Google",
+    "continueGithub": "Jokku e GitHub",
+    "continueMicrosoft": "Naat e Microsoft",
+    "failed": "Naatgol ngol gollaani. Tiiɗno eto kadi.",
+    "heading": "Google, GitHub e Microsoft",
+    "intro": "Jokkondir konte Google, GitHub walla Microsoft ngam naatde heen. Glazecalc ina moofta id konte oo tan gila heen, haa abada innde mum, natal mum walla hay huunde woɗnde, kadi naatgol daawe ɗiɗi ina naamnoo daawal mum ɗiɗaɓal haa jooni.",
+    "passwordless": "Ndee konte alaa finnde. Ngam waylude e-mail maa, naatgol daawe ɗiɗi walla laabi naatirtaa, walla momtude konte maa, a teeŋtinta ko aan woni heen ko e naatde kadi e Google, GitHub walla Microsoft, mo jokkondirɗaa heen fof. Aɗa waawi kadi waɗde finnde.",
+    "setPassword": "Neldu am jokkorde ngam waɗde finnde",
+    "setPasswordUnlinks": "Waɗde finnde e jokkorde neldaande e e-mail ina itta kadi jokkondiral Google, GitHub e Microsoft. Aɗa waawi jokkondirde ɗi kadi caggal ɗuum.",
+    "setPasswordFailed": "Waawaano neldude jokkorde ndee. Tiiɗno eto kadi.",
+    "confirmFirst": "Teeŋtin e-mail maa ko adii, e jokkorde nde min neldunoo maa, ngam jokkondirde Google, GitHub walla Microsoft.",
+    "linkedOn": "Jokkondiraama ñalnde {date}",
+    "notLinked": "Jokkondiraaka",
+    "link": "Jokkondir {provider}",
+    "unlink": "Ittu jokkondiral {provider}",
+    "linkFailed": "Waawaano jokkondirde ɗum. Tiiɗno eto kadi.",
+    "reauthIntro": "Ndee konte alaa finnde, ko noon teeŋtin ko aan woni heen e naatde kadi. Ndeen waɗ waylo ngoo nder hojomaaji 5.",
+    "reauthButton": "Naat kadi e {provider}",
+    "reauthHeld": "A naatii kadi e {provider}. Aɗa waawi waɗde waylo gooto tawa alaa finnde e hojomaaji 5 garooji ɗii.",
+    "reauthFirst": "Tiiɗno naat kadi ko adii, e gooto e butoŋaaji dow ɗii.",
+    "reauthFailed": "Waawaano fuɗɗaade naatde kadi. Tiiɗno eto kadi."
+  },
+  "apps": {
+    "title": "Apps jokkondirɗe",
+    "lead": "Wallooɓe, scripts e apps baawɗe yettaade binndi maa. Yiy ko kala gooto waɗi, ruttin ko o neldi to Corbeille, kadi dartinaa mo kala sahaa mo njiɗɗaa.",
+    "listHeading": "Apps maa jokkondirɗe e jetons d’accès",
+    "listLabel": "Apps jokkondirɗe e jetons d’accès",
+    "makeToken": "Waɗ jeton d’accès",
+    "none": "Hay huunde jokkondiraaka e konte maa.",
+    "loadFailed": "Apps maa jokkondirɗe mbaawaano looweede. Tiiɗno loowtu hello ndee ngam etaade kadi.",
+    "kindToken": "Jeton d’accès",
+    "kindOauth": "App jokkondirɗo",
+    "clientHost": "Ñiiɓirde app oo: {host}",
+    "redirectHost": "Ina nelda ma caggal to: {host}",
+    "last90": "E balɗe 90 cakkitiiɗe ɗee:",
+    "nothingDone": "Waylaani hay huunde e balɗe 90 cakkitiiɗe ɗee.",
+    "count": {
+      "create": "{count, plural, one {# binndol waɗaa} other {# binndi mbaɗaa}}",
+      "change": "{count, plural, one {# binndol waylaa} other {# binndi mbaylaa}}",
+      "trash": "{count, plural, one {# binndol neldaa to Corbeille} other {# binndi neldaa to Corbeille}}",
+      "restore": "{count, plural, one {# binndol ruttinaa} other {# binndi ruttinaa}}",
+      "undo": "{count, plural, one {# baylital ruttitaa} other {# baylite ruttitaa}}"
+    },
+    "action": {
+      "create": "Waɗii",
+      "change": "Waylii",
+      "trash": "Neldii to Corbeille:",
+      "restore": "Ruttinii:",
+      "undo": "Ruttitii waylo e"
+    },
+    "show": "Hollit cariiɗe",
+    "hide": "Suuɗ cariiɗe",
+    "showNamed": "Hollit cariiɗe {name}",
+    "hideNamed": "Suuɗ cariiɗe {name}",
+    "loading": "Ina loowa...",
+    "detailFailed": "Waawaano loowde cariiɗe ɗee. Tiiɗno eto kadi.",
+    "movedHeading": "Neldaaɗe to Corbeille",
+    "movedNone": "Hay huunde nde o neldi woni ko e Corbeille haa jooni.",
+    "putAllBack": "Ruttin fof",
+    "activityHeading": "Ko o waɗi",
+    "activityNone": "Hay huunde e balɗe 90 cakkitiiɗe ɗee.",
+    "older": "Hollit ɓooyɗe",
+    "revokeQuestion": "Ittu {name}? Ina dara gollude e oon sahaa.",
+    "revokeYes": "Eey, ittu",
+    "revokeAll": "Ittu fof",
+    "revokeAllQuestion": "{count, plural, one {Ittu # jokkondiral gollungal haa jooni?} other {Ittu # jokkorɗe golluɗe haa jooni fof?}} Ɗe ndartaaki gollude e oon sahaa.",
+    "revokeFailed": "Juumre: waawaano ittude. Tiiɗno eto kadi.",
+    "restoreFailed": "Juumre: waawaano ruttinde binndi ɗii. Tiiɗno eto kadi.",
+    "selfDescribed": "winnditiiɗo e hoore mum",
+    "selfDescribedNote": "Winnditii ko e hoore mum, ko noon innde mum woniri tan ko haali e hoore mum.",
+    "confirm": {
+      "heading": "Teeŋtin ko adii baylite",
+      "intro": "Suɓo so baylital ummoriingal e ballo, app walla jeton d’accès ina sabboo haa nde jaɓɗaa ngal ɗoo, tawa a naatii. Hay huunde nde o naamnii waylotaako haa nde mbaɗɗaa noon.",
+      "off": "Woto naamno haa abada",
+      "offHint": "Baylite mbaɗetee ko e oon sahaa. Kala gootel ina moofta binndol ngol no ngol waynoo ko adii, ngam mbaawaa ruttitde ngal, kadi ko kala app waɗi ina holliree les ɗoo.",
+      "removals": "Naamno ko adii ittugol",
+      "removalsHintSite": "Neldude binndol to Corbeille, ittude kuutorgal e kuutorɗe ɗe njogiɗaa e junngo, walla ittude binndol wulde e resoo ina sabboo jaɓgol maa e ndee lowre.",
+      "all": "Naamno ko adii kala baylital",
+      "allHint": "Kala binndol kesol, baylital, ruttitgol e ittugol ina sabboo jaɓgol maa e ndee lowre.",
+      "how": "Baylital cabbiingal ina jogii hello mum, ngo ballo oo walla script oo rokkata ma jokkorde mum. Ina sabboo hojomaaji 30, ndeen hay huunde waylaaka. Jeton d’accès baɗaaɗo e “Baylite ummoriiɗe e oo jeton coklaani teeŋtingol” naamnetaake haa abada.",
+      "exempt": "Baylite mum coklaani teeŋtingol.",
+      "saveFailed": "Juumre: waawaano mooftude suɓngo maa. Tiiɗno eto kadi."
+    }
+  },
+  "connect": {
+    "title": "Jokkondir app e konte maa",
+    "loading": "Ina loowa...",
+    "loadFailed": "Ngal naamnal jokkondirde app waawaano looweede. Tiiɗno loowtu hello ndee, walla fuɗɗo kadi e app oo.",
+    "answerFailed": "Juumre: jaabawol maa waawaano neldeede. Tiiɗno eto kadi.",
+    "toAccount": "Yah to konte maa",
+    "asking": "Oo app ina naamnoo jokkondirde e konte maa Glazecalc:",
+    "noName": "App mo alaa innde",
+    "selfDescribed": "winnditiiɗo e hoore mum",
+    "selfDescribedNote": "Winnditii ko e hoore mum, ko noon ndee innde woniri tan ko haali e hoore mum. Glazecalc ƴeewtaani nde.",
+    "account": "A naatii hono {email}",
+    "appAddress": "Ñiiɓirde app oo",
+    "checked": "(ƴeewtaama e Glazecalc)",
+    "answerTo": "Hol to jaabawol maa yahata",
+    "ownComputer": "Ordinateer maa e hoore maa",
+    "appOnDevice": "App e kaɓirgal maa udditoowo jokkorɗe {scheme}",
+    "loopbackWarning": "Oo app ina heɓa jaabawol ngol e ordinateer maa e hoore maa. Yamir mo tan so a fuɗɗiima ɗum e hoore maa, e oo ordinateer, jooni.",
+    "loopbackWriteWarning": "Ina naamnoo kadi waylude binndi maa: kala porogaraam e oo ordinateer ɓamoowo jaabawol ngol ina waawi ndeen waylude ɗi.",
+    "appSchemeWarning": "Jaabawol ngol yahata ko to kala app e kaɓirgal maa udditoowo jokkorɗe {scheme}. Heddii e ndeen ñiiɓirde ƴeewtaaka, ko noon ina waawi nanndude e kala lowre web. Yamir ɗum tan so a fuɗɗiima ɗum gila e app mo kooliɗaa, jooni.",
+    "elsewhereWarning": "Ñiiɓirde oo app ko {app}, kono jaabawol maa yahata ko to {answer}. Yamir ɗum tan so aɗa sabbinoo ɗum.",
+    "canHeading": "Ko o waawi waɗde",
+    "canRead": "Janngude resooji maa, kaye maa, kuutorɗe maa, kuutorɗe e junngo e teelte maa.",
+    "readOnly": "Waawaa waylude hay huunde.",
+    "alsoWrite": "Woppu mo kadi wayla binndi am",
+    "writeWarning": "Ndeen o waawi waɗde e waylude binndi maa, e neldude ɗi to Corbeille. Kala waylo ina moofta mbaadi binndol ngol no ngol waynoo ko adii, ngam mbaawaa ruttitde ngol. Aɗa waawi ittude mo kala sahaa e Apps jokkondirɗe.",
+    "privacy": "Ko Glazecalc mooftata baɗte apps jokkondirɗe woni ko e <privacy>tinndinoore suturo</privacy>. Aɗa waawi yiyde e ittude apps maa e <apps>Apps jokkondirɗe</apps>.",
+    "allow": "Yamir",
+    "deny": "Woto yamir",
+    "sending": "Ina nelda jaabawol maa to app oo..."
+  },
+  "tokens": {
+    "heading": "Jetons d’accès",
+    "intro": "Jeton d’accès ina woppa ballo maa AI walla script maa jannga resooji, kuutorɗe, binndi e binndi wulde e konte maa, kadi, so a suɓiima, wayla ɗi. Kala jeton ina dara gollude ñalawma mo cuɓiɗaa oo, walla nde ittuɗaa mo tan.",
+    "howTo": "No jokkondirtee ballo AI",
+    "seeThem": "Jetons maa e apps maa jokkondirɗe, ko kala gooto waɗi, e Ittu ngonii ko e hello Apps jokkondirɗe.",
+    "seeThemLink": "Uddit Apps jokkondirɗe",
+    "hint": "gastirde {hint}",
+    "readOnly": "Janngude tan",
+    "readWrite": "Janngude e waylude",
+    "created": "waɗaa {date}",
+    "lastUsed": "huutoraa cakkitiiɗo {date}",
+    "neverUsed": "huutoraaka haa abada",
+    "expires": "gasta {date}",
+    "expiredOn": "gasii {date}",
+    "revokedOn": "ittaa {date}",
+    "revoke": "Ittu",
+    "revokeNamed": "Ittu {name}",
+    "revokeAll": "Ittu jetons d’accès fof",
+    "revokeFailed": "Juumre: waawaano ittude jeton oo. Tiiɗno eto kadi.",
+    "loadFailed": "Jetons maa d’accès mbaawaano looweede. Tiiɗno loowtu hello ndee ngam etaade kadi.",
+    "createHeading": "Waɗ jeton",
+    "name": "Innde",
+    "nameHint": "Huunde ngam seerndude mo, hono ballo oo walla ordinateer mo woni ngam mum.",
+    "nameCheck": "Tiiɗno rokku jeton oo innde alkule 1 haa {most}.",
+    "expiry": "Darat gollude caggal",
+    "days": "{count, plural, one {# ñalawma} other {# balɗe}}",
+    "expiryHint": "Min neldate maa e-mail balɗe 7 ko adii nde jeton dara gollude.",
+    "expiryWriteHint": "{count, plural, one {Jeton baawɗo waylude binndi maa dartotoo gollude ko caggal ko ɓuraani # ñalawma.} other {Jeton baawɗo waylude binndi maa dartotoo gollude ko caggal ko ɓuraani # balɗe.}}",
+    "confirmEmailFirst": "Ko adii nde mbaawaa waɗde jeton, teeŋtin e-mail maa: uddit jokkorde nde min neldi to {email}. Min kaalata ma e ndeen ñiiɓirde so jeton waɗaama e ko adii nde gooto dara gollude.",
+    "resend": "Neldu jokkorde teeŋtingol ndee kadi",
+    "scopeNote": "Jeton oo ina waawi janngude binndi maa kono waawaa waylude ɗi.",
+    "scope": "Ko o waawi waɗde",
+    "scopeWriteNote": "Jeton oo ina waawi kadi mooftude binndi kesi, waylude ɗi e neldude ɗi to Corbeille. Kala waylo ina moofta binndol ngol no ngol waynoo ko adii, ngam mbaawaa ruttitde ngol, kadi ko jeton oo waɗi woni ko e Apps jokkondirɗe e e Jippin dokke am. Suɓo ɗum tan ngam ballo walla script mo kooliɗaa ngam waylude binndi maa.",
+    "confirmStep": "Ngam waɗde jeton oo, teeŋtin ko aan woni heen.",
+    "create": "Waɗ jeton oo",
+    "failed": "Juumre: waawaano waɗde jeton oo. Tiiɗno eto kadi.",
+    "limit": "Aɗa jogii {most} jetons d’accès golluɗi, ko ɓuri mawnude ko konte waawi jogaade. Ittu gooto ngam waɗde goɗɗo.",
+    "newHeading": "Ñemmbintin jeton maa keso jooni",
+    "newText": "Ɗum ko laawol gootol tan o hollirtee. Kala jogiiɗo mo ina waawi janngude binndi maa haa nde o dara gollude, ko noon mooftu mo hono finnde, kadi rokkaa mo tan ballo maa walla script maa e hoore maa.",
+    "newTextWrite": "Ɗum ko laawol gootol tan o hollirtee. Kala jogiiɗo mo ina waawi janngude e waylude binndi maa haa nde o dara gollude, ko noon mooftu mo hono finnde, kadi rokkaa mo tan ballo maa walla script maa e hoore maa.",
+    "newLabel": "Jeton maa d’accès keso",
+    "copy": "Ñemmbintin jeton oo",
+    "copied": "Ñemmbintinaama.",
+    "copyFailed": "Waawaano ñemmbintinde. Suɓo jeton oo ndeen ñemmbintinaa mo e hoore maa.",
+    "done": "Mi ñemmbintinii mo",
+    "keptHeading": "Jetons maa d’accès ina ngolla haa jooni",
+    "keptText": "{count, plural, =1 {Waylude finnde maa dartinaani jeton maa d’accès. So a waylii nde sabu neɗɗo goɗɗo ina waawi anndude nde, ittu jeton oo kadi.} one {Waylude finnde maa dartinaani jetons maa d’accès #. So a waylii nde sabu neɗɗo goɗɗo ina waawi anndude nde, ittu ɗum en kadi.} other {Waylude finnde maa dartinaani jetons maa d’accès #. So a waylii nde sabu neɗɗo goɗɗo ina waawi anndude nde, ittu ɗum en kadi.}}",
+    "keep": "Mooftu ɗi",
+    "signOutNote": "{count, plural, =1 {Ina dartina kadi jeton maa d’accès, haa abada.} one {Ina dartina kadi jetons maa d’accès #, haa abada.} other {Ina dartina kadi jetons maa d’accès #, haa abada.}}",
+    "noConfirm": "Baylite ummoriiɗe e oo jeton coklaani teeŋtingol",
+    "noConfirmHint": "Ngam script mo gollintaa e hoore maa. So a suɓiima teeŋtinde baylite e Apps jokkondirɗe, oo jeton naamnetaake haa abada kadi. Aɗa waawi suɓaade ɗum jooni tan, tuma nde jeton oo waɗaa."
+  },
+  "confirm": {
+    "title": "Jaɓ waylo",
+    "lead": "App jokkondirɗo e konte maa ina naamnoo waɗde ngal waylo. Hay huunde waylotaako haa nde jaɓɗaa ngal.",
+    "from": "Naamnaaɗo e {name}",
+    "fromToken": "jeton d’accès",
+    "fromConnectedApp": "app jokkondirɗo",
+    "selfDescribed": "winnditiiɗo e hoore mum",
+    "selfDescribedNote": "Winnditii ko e hoore mum, ko noon innde mum woniri tan ko haali e hoore mum. Glazecalc ƴeewtaani nde.",
+    "asked": "Naamnaa ñalnde {date}. Ina sabboo haa {time}, ndeen hay huunde waylaaka.",
+    "removal": "Ɗum ina itta huunde: binndol ina yaha to Corbeille, ɗo mbaawaa ruttinde ɗum fotde balɗe 30, walla kuutorgal ina itta e kuutorɗe ɗe njogiɗaa e junngo.",
+    "check": "Jaɓ ngal tan so a naamniima ngal waylo. So a naamnaaki, salo ngal, ndeen ittuɗaa app oo e Apps jokkondirɗe.",
+    "approve": "Jaɓ waylo ngoo",
+    "decline": "Salo",
+    "titleBefore": "Ko adii nde oo app wayla ɗum, ina wiyetee “{title}”.",
+    "untitled": "(alaa tiitoonde)",
+    "changedAgo": "{minutes, plural, =0 {Oo app wayli ɗum ko waɗi ko famɗi e hojom gooto.} one {Oo app wayli ɗum ko waɗi # hojom.} other {Oo app wayli ɗum ko waɗi # hojomaaji.}}",
+    "now": "Jooni:",
+    "after": "Caggal waylo ngoo:",
+    "showAll": "Hollit fof",
+    "showLess": "Hollit ko famɗi",
+    "othersHeading": "{count, plural, one {# baylital goɗngal ina sabbii ummoraade e {name}} other {# baylite goɗɗe ina cabbii ummoraade e {name}}}",
+    "approveAllShown": "{count, plural, one {Jaɓ # baylital fof ummoraade e {name}} other {Jaɓ # baylite fof ummoraade e {name}}}",
+    "declineAll": "{count, plural, one {Salo # baylital fof ummoraade e {name}} other {Salo # baylite fof ummoraade e {name}}}",
+    "decided": "Ngal waylo fellitaama kaba.",
+    "notFound": "Alaa waylo sabbii e ndee ñiiɓirde. Ngo waawi ko tawa ngo jaɓaama walla ngo salaama kaba, walla ngo sabbiima ko ɓuri hojomaaji 30, walla ngo woni ko ngam konte goɗɗe.",
+    "signIn": "Naat e Glazecalc e konte ɗe waylo ngoo woni ngam mum, ndeen udditaa ndee jokkorde kadi.",
+    "signInLink": "Naat",
+    "loadFailed": "Waylo ngoo waawaano looweede. Tiiɗno loowtu hello ndee ngam etaade kadi.",
+    "failed": "Juumre: jaabawol maa waawaano neldeede. Tiiɗno eto kadi.",
+    "apps": "Yiy apps maa jokkondirɗe"
+  }
+}
