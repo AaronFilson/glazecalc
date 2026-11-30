@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Hyni",
+    "keepHeading": "Ruani punën tuaj",
+    "signUpHeading": "Krijoni llogarinë tuaj",
+    "signInLead": "Mirë se u kthyet te fletorja juaj e glazurave.",
+    "keepLead": "Ruani gjithçka që krijuat si {name}: shtoni emailin tuaj dhe një fjalëkalim. Mbetet falas.",
+    "signUpLead": "Falas. Recetat, materialet dhe shënimet tuaja mbahen private në llogarinë tuaj.",
+    "trialNote": "Keni tashmë një llogari? Hyrja sjell në të atë që krijuat si {name}. Jeni të rinj këtu? <signup>Krijoni një llogari</signup> për ta mbajtur në vend të kësaj.",
+    "email": "Emaili",
+    "password": "Fjalëkalimi",
+    "passwordHint": "Të paktën 8 karaktere.",
+    "confirmation": "Konfirmoni fjalëkalimin",
+    "keepSignedIn": "Më mbani të identifikuar në këtë pajisje",
+    "passwordMissing": "Jepni fjalëkalimin tuaj.",
+    "createAccount": "Krijoni llogari",
+    "signIn": "Hyni",
+    "haveAccount": "Keni tashmë një llogari? <signin>Hyni</signin>",
+    "privacy": "Emaili juaj dhe ajo që ruani përdoren vetëm për të mbajtur llogarinë tuaj dhe ruhen te Amazon Web Services në SHBA. <privacy>Si i trajton Glazecalc të dhënat tuaja</privacy>",
+    "terms": "Duke krijuar një llogari, pranoni <terms>Kushtet e përdorimit</terms>.",
+    "dataNotice": "Glazecalc është një projekt falas me kod të hapur dhe llogaritë mbahen në serverë në Shtetet e Bashkuara. Mund t’i lexoni udhëzuesit dhe ta provoni llogaritësin pa llogari, ose të vini në punë kopjen tuaj. Vendimi për të krijuar një llogari këtu është i juaji dhe projekti nuk mban përgjegjësi për të. <where>Ku mbahet llogaria juaj dhe zgjedhja juaj</where>",
+    "forgot": "Keni harruar fjalëkalimin? Rivendoseni",
+    "newHere": "Jeni të rinj këtu? <signup>Krijoni llogari falas</signup>",
+    "signUpFailed": "Gabim: llogaria nuk mund të krijohej.",
+    "signInFailed": "Gabim: identifikimi nuk u krye dot.",
+    "or": "ose",
+    "passkeySignIn": "Hyni me një çelës hyrjeje",
+    "passkeyHint": "Një çelës hyrjeje përdor gjurmën e gishtit, fytyrën ose kyçjen e ekranit në vend të fjalëkalimit. Shtoni një në faqen e llogarisë suaj."
+  },
+  "secondStep": {
+    "heading": "Identifikimi me dy hapa",
+    "signingInAs": "Fjalëkalimi juaj është i saktë. Edhe një hap për t’u identifikuar si {email}.",
+    "leadCode": "Hapni aplikacionin tuaj të vërtetimit dhe jepni kodin që shfaq për Glazecalc.",
+    "leadPasskey": "Përdorni çelësin tuaj të hyrjes për të përfunduar identifikimin.",
+    "leadRecovery": "Jepni një nga kodet e rikuperimit që ruajtët kur aktivizuat identifikimin me dy hapa. Secili kod funksionon një herë.",
+    "code": "Kodi nga aplikacioni juaj i vërtetimit",
+    "codeHint": "{digits} shifra. Një kod i ri shfaqet çdo 30 sekonda.",
+    "codeFormat": "Jepni kodin {digits}-shifror nga aplikacioni juaj i vërtetimit.",
+    "recoveryCode": "Kodi i rikuperimit",
+    "recoveryHint": "Duket si abcde-12345.",
+    "recoveryMissing": "Jepni një nga kodet tuaja të rikuperimit.",
+    "finish": "Përfundoni identifikimin",
+    "usePasskey": "Përdorni një çelës hyrjeje",
+    "noPasskeysHere": "Ky shfletues nuk mund të përdorë çelësa hyrjeje. Përdorni një mënyrë tjetër më poshtë, ose hyni në një pajisje që mundet.",
+    "useRecovery": "Përdorni një kod rikuperimi në vend të kësaj",
+    "useApp": "Përdorni aplikacionin tuaj të vërtetimit në vend të kësaj",
+    "startOver": "Filloni nga e para",
+    "reloadNote": "Ky hap pret {minutes} minuta. Nëse largoheni ose ringarkoni këtë faqe, do t’ju duhet ta jepni fjalëkalimin përsëri.",
+    "expired": "Identifikimi zgjati shumë. Ju lutemi jepni fjalëkalimin tuaj përsëri."
+  },
+  "passkey": {
+    "cancelled": "Çelësi i hyrjes nuk u përdor: kërkesa u anulua ose skadoi, ose kjo pajisje nuk ka çelës hyrjeje për Glazecalc. Ju lutemi provoni përsëri, ose përdorni një mënyrë tjetër.",
+    "registered": "Ky çelës hyrjeje është tashmë në llogarinë tuaj.",
+    "browserFailed": "Ky shfletues nuk mundi ta përdorte çelësin e hyrjes. Ju lutemi provoni përsëri, ose përdorni një mënyrë tjetër."
+  },
+  "forgot": {
+    "heading": "Rivendosni fjalëkalimin",
+    "checkInbox": "Kontrolloni kutinë hyrëse dhe dosjen e mesazheve të padëshiruara. Nëse nuk arrin asgjë, kontrolloni adresën dhe kërkoni përsëri.",
+    "intro": "Jepni emailin për llogarinë tuaj dhe ne do t’ju dërgojmë një lidhje për të zgjedhur një fjalëkalim të ri.",
+    "email": "Emaili:",
+    "send": "Dërgoni lidhjen e rivendosjes",
+    "back": "Kthehuni te hyrja",
+    "failed": "Gabim: emaili i rivendosjes nuk mund të dërgohej. Ju lutemi provoni përsëri."
+  },
+  "reset": {
+    "heading": "Zgjidhni një fjalëkalim të ri",
+    "signIn": "Hyni",
+    "incomplete": "Kjo faqe ka nevojë për lidhjen nga një email rivendosjeje fjalëkalimi dhe kjo është e paplotë.",
+    "askAgain": "Kërkoni një lidhje të re",
+    "password": "Fjalëkalimi i ri:",
+    "confirmation": "Konfirmoni fjalëkalimin e ri:",
+    "save": "Ruani fjalëkalimin e ri",
+    "hint": "Të paktën 8 karaktere. Çdo pajisje e identifikuar në llogari do të çidentifikohet.",
+    "failed": "Gabim: fjalëkalimi nuk mund të ndryshohej. Ju lutemi provoni përsëri.",
+    "secondStep": "Nëse llogaria juaj përdor identifikimin me dy hapa, do t’ju duhet ende aplikacioni i vërtetimit, një çelës hyrjeje ose një kod rikuperimi për t’u identifikuar."
+  },
+  "account": {
+    "trialTitle": "Prova juaj",
+    "trialLead": "Po provoni Glazecalc si {name}.",
+    "keepHeading": "Ruani punën tuaj",
+    "keepText": "Kjo provë dhe gjithçka në të hiqen më {date}. Krijoni një llogari falas për t’i mbajtur: recetat, materialet dhe shënimet tuaja mbeten ashtu siç janë dhe {name} mbetet emri juaj i shfaqur.",
+    "createAccount": "Krijoni llogari",
+    "title": "Llogaria juaj",
+    "signedInAs": "Identifikuar si {email}.",
+    "contents": "Në këtë faqe",
+    "changeHeading": "Ndryshoni fjalëkalimin",
+    "current": "Fjalëkalimi aktual",
+    "currentMissing": "Jepni fjalëkalimin tuaj aktual.",
+    "password": "Fjalëkalimi i ri",
+    "passwordHint": "Të paktën 8 karaktere. Pajisjet e tjera të identifikuara në këtë llogari do të çidentifikohen.",
+    "confirmation": "Konfirmoni fjalëkalimin e ri",
+    "change": "Ndryshoni fjalëkalimin",
+    "changeFailed": "Gabim: fjalëkalimi nuk mund të ndryshohej. Ju lutemi provoni përsëri.",
+    "deleteHeading": "Fshini llogarinë tuaj",
+    "deleteText": "Kjo heq llogarinë tuaj dhe gjithçka që ruajtët: receta, materiale, shtesa, shënime, regjistra pjekjeje dhe këshilla. Ky veprim nuk mund të zhbëhet.",
+    "deletePassword": "Fjalëkalimi juaj, për ta konfirmuar",
+    "deletePasswordMissing": "Jepni fjalëkalimin tuaj për ta konfirmuar.",
+    "delete": "Fshini llogarinë time",
+    "deleteFailed": "Gabim: llogaria nuk mund të fshihej. Ju lutemi provoni përsëri.",
+    "unverifiedHeading": "Konfirmoni emailin tuaj",
+    "unverifiedText": "Dërguam një lidhje te {email} kur krijuat këtë llogari. Hapeni për të konfirmuar se adresa është juaja. Deri atëherë dërgojmë postë në të vetëm kur e kërkoni, si për rivendosje fjalëkalimi.",
+    "resend": "Dërgojeni lidhjen përsëri",
+    "resendFailed": "Gabim: lidhja nuk mund të dërgohej. Ju lutemi provoni përsëri.",
+    "emailHeading": "Ndryshoni emailin tuaj",
+    "emailText": "Dërgojmë një lidhje në adresën e re dhe emaili juaj ndryshon kur ta hapni. Gjithashtu njoftojmë adresën tuaj aktuale. Çdo pajisje e identifikuar në këtë llogari do të çidentifikohet.",
+    "newEmail": "Emaili i ri",
+    "emailPassword": "Fjalëkalimi juaj, për ta konfirmuar",
+    "emailSend": "Dërgoni lidhjen",
+    "emailFailed": "Gabim: lidhja nuk mund të dërgohej. Ju lutemi provoni përsëri.",
+    "signOutHeading": "Dilni kudo",
+    "signOutText": "Ju çidentifikon në çdo pajisje, përfshirë këtë, dhe ndalon çelësat tuaj të qasjes dhe lidhjet tuaja të ndarjes. Përdoreni nëse keni humbur një pajisje ose mendoni se dikush tjetër ka hyrjen tuaj.",
+    "signOutButton": "Dilni kudo",
+    "signOutFailed": "Gabim: dalja nuk u krye dot. Ju lutemi provoni përsëri.",
+    "confirmStep": "Identifikimi me dy hapa është aktiv, prandaj konfirmoni që jeni ju: fjalëkalimi juaj dhe një hap i dytë."
+  },
+  "mfa": {
+    "heading": "Identifikimi me dy hapa",
+    "intro": "Kërkoni një hap të dytë kur hyni, krahas fjalëkalimit: një kod nga një aplikacion vërtetimi ose një çelës hyrjeje. Atëherë dikush që mëson fjalëkalimin tuaj prapë nuk mund të hyjë.",
+    "loadFailed": "Identifikimi juaj me dy hapa nuk mund të ngarkohej. Ju lutemi ringarkoni faqen.",
+    "on": "Identifikimi me dy hapa është aktiv.",
+    "onText": "Hyni me fjalëkalimin tuaj dhe një hap të dytë, ose vetëm me një çelës hyrjeje.",
+    "off": "Identifikimi me dy hapa është joaktiv.",
+    "badgeOn": "Aktiv",
+    "badgeOff": "Joaktiv",
+    "offText": "Për ta aktivizuar, konfiguroni një aplikacion vërtetimi ose shtoni një çelës hyrjeje.",
+    "confirmEmailFirst": "Konfirmoni emailin tuaj më parë, më sipër. E përdorim për t’ju njoftuar rreth ndryshimeve të mënyrës së hyrjes dhe për t’ju ndihmuar nëse humbni hapin e dytë.",
+    "appHeading": "Aplikacioni i vërtetimit",
+    "appText": "Një aplikacion në telefonin tuaj ose në menaxhuesin tuaj të fjalëkalimeve shfaq një kod të ri çdo 30 sekonda, për ta futur kur hyni.",
+    "addApp": "Konfiguroni një aplikacion vërtetimi",
+    "removeApp": "Hiqni aplikacionin e vërtetimit",
+    "added": "Shtuar më {date}.",
+    "lastUsed": "Përdorur së fundmi më {date}.",
+    "notUsed": "Ende i papërdorur.",
+    "passkeysHeading": "Çelësat e hyrjes",
+    "passkeysText": "Një çelës hyrjeje ju identifikon me gjurmën e gishtit, fytyrën ose kyçjen e ekranit, në këtë pajisje ose në telefonin tuaj. Mund të jetë hapi juaj i dytë, ose t’ju identifikojë më vete, pa fjalëkalim.",
+    "noPasskeysHere": "Ky shfletues nuk mund të krijojë ose të përdorë çelësa hyrjeje. Provoni një shfletues ose pajisje tjetër.",
+    "addPasskey": "Shtoni një çelës hyrjeje",
+    "removePasskey": "Hiqni çelësin e hyrjes",
+    "rename": "Riemërtoni",
+    "remove": "Hiqni",
+    "renameLabel": "Emri i ri për “{name}”",
+    "saveName": "Ruani emrin",
+    "name": "Emri për çelësin e hyrjes",
+    "nameHint": "Që t’i dalloni çelësat tuaj të hyrjes, si p.sh. “Laptop” ose “Telefon”.",
+    "nameCheck": "Jepini çelësit të hyrjes një emër prej 1 deri në {most} karaktere.",
+    "passkeyLimit": "Keni {most} çelësa hyrjeje, maksimumi që mund të ketë një llogari. Hiqni një për të shtuar një tjetër.",
+    "codesTitle": "Kodet e rikuperimit",
+    "codesLeft": "{count, plural, one {# nga {total} kode rikuperimi i mbetur.} other {# nga {total} kode rikuperimi të mbetura.}} Nëse nuk mund ta përdorni aplikacionin ose një çelës hyrjeje, një kod ju identifikon në vend të tyre. Secili kod funksionon një herë.",
+    "codesLow": "Krijoni kode të reja së shpejti. Nëse mbarojnë dhe humbni aplikacionin e çelësat e hyrjes, nuk mund të identifikoheni.",
+    "newCodes": "Krijoni kode të reja rikuperimi",
+    "offHeading": "Çaktivizimi",
+    "offWhat": "Identifikimi me dy hapa mbetet aktiv sa kohë keni një aplikacion vërtetimi ose një çelës hyrjeje. Heqja e të fundit prej tyre e çaktivizon atë, dhe pastaj:",
+    "offPassword": "Identifikimi kërkon vetëm fjalëkalimin tuaj, kështu që kushdo që e mëson mund të identifikohet.",
+    "offCodes": "Kodet tuaja të rikuperimit pushojnë së funksionuari.",
+    "offSignOut": "Çdo pajisje tjetër e identifikuar në llogarinë tuaj çidentifikohet. Kjo mbetet e identifikuar.",
+    "offEmail": "Ju dërgojmë email që u çaktivizua.",
+    "offRemoveApp": "Çaktivizoni identifikimin me dy hapa (heq aplikacionin)",
+    "offRemoveAppFirst": "Hiqni aplikacionin, për të filluar çaktivizimin",
+    "offPasskeys": "{count, plural, one {Për ta çaktivizuar, hiqni çelësin tuaj të hyrjes te Çelësat e hyrjes, më sipër.} other {Për ta çaktivizuar, hiqni # çelësat tuaj të hyrjes te Çelësat e hyrjes, më sipër.}}",
+    "offPasskeysToo": "{count, plural, one {Keni gjithashtu një çelës hyrjeje: hiqeni te Çelësat e hyrjes, më sipër, si dhe aplikacionin.} other {Keni gjithashtu # çelësa hyrjeje: hiqini te Çelësat e hyrjes, më sipër, si dhe aplikacionin.}}",
+    "addAppText": "Për të konfiguruar një aplikacion vërtetimi, konfirmoni më parë se jeni ju.",
+    "removeAppText": "Për të hequr aplikacionin e vërtetimit, konfirmoni se jeni ju.",
+    "addPasskeyText": "Emërtoni çelësin e hyrjes dhe konfirmoni se jeni ju. Pastaj shfletuesi juaj ju kërkon të krijoni çelësin e hyrjes.",
+    "removePasskeyText": "Për të hequr çelësin e hyrjes “{name}”, konfirmoni se jeni ju.",
+    "newCodesText": "Kodet e reja zëvendësojnë të vjetrat, të cilat pushojnë së funksionuari. Konfirmoni se jeni ju.",
+    "lastFactor": "Ky është hapi juaj i fundit i dytë, kështu që identifikimi me dy hapa çaktivizohet dhe kodet e rikuperimit pushojnë së funksionuari.",
+    "continue": "Vazhdoni",
+    "cancel": "Anuloni",
+    "password": "Fjalëkalimi juaj",
+    "factorLegend": "Dhe hapi juaj i dytë",
+    "passkeyNext": "Shfletuesi juaj kërkon çelësin e hyrjes kur të vazhdoni.",
+    "passkeyReadyText": "Faleminderit. Tani krijoni çelësin e hyrjes “{name}”: kur të shtypni butonin, shfletuesi juaj kërkon gjurmën e gishtit, fytyrën ose kyçjen e ekranit, ose telefonin tuaj. Nëse nuk funksionon, mund të provoni përsëri për {minutes} minuta pa konfirmuar përsëri.",
+    "passkeyCreate": "Tani shtoni çelësin e hyrjes",
+    "useApp": "Përdorni aplikacionin tuaj të vërtetimit në vend të kësaj",
+    "usePasskey": "Përdorni një çelës hyrjeje në vend të kësaj",
+    "useRecovery": "Përdorni një kod rikuperimi në vend të kësaj",
+    "failed": "Gabim: ndryshimi nuk mund të kryhej. Ju lutemi provoni përsëri.",
+    "setupHeading": "Konfiguroni aplikacionin tuaj të vërtetimit",
+    "setupOpen": "Hapni aplikacionin tuaj të vërtetimit dhe zgjidhni të shtoni një llogari.",
+    "setupScan": "Skanoni këtë kod QR me aplikacionin, ose shkruani çelësin.",
+    "setupTap": "Prekni butonin për ta shtuar Glazecalc në një aplikacion vërtetimi ose menaxhues fjalëkalimesh në këtë telefon.",
+    "showQr": "Shfaqni kodin QR, për ta konfiguruar në një pajisje tjetër",
+    "setupScanOther": "Skanojeni me aplikacionin e vërtetimit në pajisjen tjetër.",
+    "qrAlt": "Kod QR për shtimin e Glazecalc në një aplikacion vërtetimi",
+    "key": "Çelësi",
+    "copyKey": "Kopjoni çelësin",
+    "openInApp": "Shtoni në një aplikacion vërtetimi në këtë pajisje",
+    "clipboardNote": "Teksti i kopjuar mund të mbetet në historikun e kujtesës së përkohshme dhe të arrijë te pajisjet tuaja të tjera. Ngjiteni drejtpërdrejt në menaxhuesin tuaj të fjalëkalimeve, pastaj pastroni historikun e kujtesës së përkohshme.",
+    "setupCode": "Jepni kodin {digits}-shifror që aplikacioni shfaq tani për Glazecalc",
+    "setupFinish": "Përfundoni konfigurimin",
+    "codesHeading": "Kodet tuaja të rikuperimit",
+    "codesText": "Mbajini këto në një vend të sigurt, si menaxhuesi juaj i fjalëkalimeve, ose printojini dhe mbajini me dokumentet tuaja. Nëse nuk mund ta përdorni aplikacionin ose një çelës hyrjeje, një kod ju identifikon në vend të tyre. Secili kod funksionon një herë. Ato shfaqen vetëm tani.",
+    "print": "Printoni kodet",
+    "printNote": "Secili kod funksionon një herë. Mbajeni këtë faqe në një vend të sigurt.",
+    "download": "Shkarkoni si skedar teksti",
+    "copy": "Kopjoni kodet",
+    "copied": "U kopjua.",
+    "copyFailed": "Nuk mund të kopjohej. Ju lutemi zgjidhni tekstin dhe kopjojeni.",
+    "saved": "I kam ruajtur",
+    "fileTitle": "Kodet e rikuperimit të Glazecalc për {email}",
+    "fileNote": "Secili kod funksionon një herë. Mbajeni këtë skedar në një vend të sigurt."
+  },
+  "export": {
+    "heading": "Shkarkoni të dhënat e mia",
+    "text": "Ruani një kopje të gjithçkaje që mban llogaria juaj si një skedar i vetëm: detajet tuaja, cilësimet, materialet që keni në dorë, recetat, materialet, shtesat, shënimet, regjistrat e pjekjes, këshillat dhe koshin. Nuk përfshin fjalëkalimin tuaj. Mbajeni skedarin në një vend privat, sepse përmban gjithçka që ruajtët.",
+    "json": "Shkarkoni gjithçka (JSON)",
+    "csvText": "Ose ruani një tabelë vetëm me recetat tuaja ose vetëm me materialet tuaja, për ta hapur në Excel, Numbers ose Sheets.",
+    "recipes": "Receta (CSV)",
+    "materials": "Materiale (CSV)"
+  },
+  "import": {
+    "heading": "Importoni të dhënat e mia",
+    "text": "Sillni regjistrime nga një skedar të dhënash i Glazecalc (skedari JSON nga Shkarkoni të dhënat e mia) në këtë llogari: nga një llogari tjetër ose një kopje që ruajtët. Shihni çfarë përmban para se të shtohet ndonjë gjë.",
+    "never": "Importohen vetëm regjistrimet dhe, nëse zgjidhni, cilësimet, çmimet dhe materialet që keni në dorë. Kurrë llogaria, emaili i saj, mënyrat e hyrjes, çelësat e qasjes, lidhjet e ndarjes, historiku ose koshi.",
+    "choose": "Zgjidhni një skedar të dhënash Glazecalc (.json)",
+    "tooBig": "Ky skedar është më i madh se 20 MB, maksimumi që mund të marrë një importim.",
+    "notJson": "Ky skedar nuk mund të lexohet. Ju lutemi zgjidhni skedarin JSON nga Shkarkoni të dhënat e mia.",
+    "previewFailed": "Ky skedar nuk mund të lexohej. Ju lutemi provoni përsëri.",
+    "previewHeading": "Çfarë përmban ky skedar",
+    "row": "{what}: {new} për t’u shtuar, {identical} tashmë këtu (anashkaluar), {similar} me të njëjtin emër si një nga tuajat",
+    "kinds": {
+      "recipes": "{count, plural, one {# recetë} other {# receta}}",
+      "materials": "{count, plural, one {# material} other {# materiale}}",
+      "additives": "{count, plural, one {# shtesë} other {# shtesa}}",
+      "firing": "{count, plural, one {# regjistër pjekjeje} other {# regjistra pjekjeje}}",
+      "notes": "{count, plural, one {# shënim fletoreje} other {# shënime fletoreje}}",
+      "advice": "{count, plural, one {# këshillë} other {# këshilla}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# përbërës emërton një material që nuk është në skedar. Ai ruan analizën e tij, por nuk është më i lidhur me një material.} other {# përbërës emërtojnë materiale që nuk janë në skedar. Ato ruajnë analizën e tyre, por nuk janë më të lidhura me një material.}}",
+      "firingLinkDropped": "{count, plural, one {# lidhje me një regjistër pjekjeje që nuk është në skedar lihet jashtë.} other {# lidhje me regjistra pjekjeje që nuk janë në skedar lihen jashtë.}}",
+      "noteUnlinked": "{count, plural, one {# shënim fletoreje lidhet me një regjistrim që nuk është në skedar. Ruhet si shënim i përgjithshëm.} other {# shënime fletoreje lidhen me regjistrime që nuk janë në skedar. Ruhen si shënime të përgjithshme.}}",
+      "keyDropped": "{count, plural, one {# çmim ose material në dorë emërton një material që nuk është në skedar dhe u la jashtë.} other {# çmime ose materiale në dorë emërtojnë materiale që nuk janë në skedar dhe u lanë jashtë.}}"
+    },
+    "similarHeading": "I njëjti emër, përmbajtje e ndryshme",
+    "similarText": "Këto kanë të njëjtin emër si një regjistrim që tashmë keni, por jo të njëjtën përmbajtje. Zgjidhni për secilin çfarë të bëni.",
+    "replaceNote": "Zëvendësoni vendos versionin e skedarit në vend të tuajit. Versioni juaj mbetet në historikun e regjistrimit, kështu që mund të ktheheni tek ai.",
+    "allBoth": "Mbajini të dyja për të gjitha",
+    "allSkip": "Anashkaloni të gjitha",
+    "allReplace": "Zëvendësoni të gjitha",
+    "choiceBoth": "Mbajini të dyja",
+    "choiceSkip": "Anashkaloni",
+    "choiceReplace": "Zëvendësoni timen",
+    "yours": "E juaja: {title}",
+    "untitled": "Pa titull",
+    "chooseEach": "Ju lutemi zgjidhni çfarë të bëni me secilin regjistrim që ka të njëjtin emër si një nga tuajat.",
+    "optionsHeading": "Merrni gjithashtu nga skedari",
+    "optPreferences": "{count, plural, one {# cilësim, në vend të timit} other {# cilësime, në vend të mijave}}",
+    "optPrices": "{count, plural, one {# çmim materiali; çmimi i skedarit fiton për një material të cilin e kam vlerësuar edhe unë} other {# çmime materialesh; çmimi i skedarit fiton për një material të cilin e kam vlerësuar edhe unë}}",
+    "optShelf": "{count, plural, one {# material në dorë, shtuar te të mijat} other {# materiale në dorë, shtuar te të mijat}}",
+    "overLimit": "Kjo do të shtonte {count} regjistrime, por llogaria juaj ka vend për {room} të tjera. Ju lutemi hiqni disa regjistrime ose anashkaloni disa nga këto.",
+    "nothingNew": "Gjithçka në këtë skedar është tashmë këtu.",
+    "import": "Importoni",
+    "cancel": "Zgjidhni një skedar tjetër",
+    "importFailed": "Importimi nuk funksionoi. Asgjë nuk u importua. Ju lutemi provoni përsëri.",
+    "problemRow": "{kind, select, recipes {Recetë} materials {Material} additives {Shtesë} firing {Regjistër pjekjeje} notes {Shënim fletoreje} advice {Këshillë} other {Regjistrim}} {number} {title}: {reason}",
+    "problemNotObject": "nuk është regjistrim",
+    "problemMissing": "{field} mungon",
+    "problemInvalid": "{field} nuk është i vlefshëm",
+    "doneHeading": "Importimi përfundoi",
+    "doneRow": "{what}: {added} të shtuara, {replaced} të zëvendësuara, {skipped} të anashkaluara",
+    "undoText": "Mund ta zhbëni këtë importim deri më {date}. Zhbërja heq gjithçka që shtoi, bashkë me çdo ndryshim të bërë te ato regjistrime që atëherë, dhe kthen prapa atë që zëvendësoi.",
+    "undo": "Zhbëni këtë importim",
+    "undone": "Importimi u mor prapa.",
+    "undoFailed": "Importimi nuk mund të zhbëhej. Ju lutemi provoni përsëri.",
+    "again": "Importoni një skedar tjetër"
+  },
+  "trash": {
+    "heading": "Koshi",
+    "text": "Ajo që hiqni nga fletorja juaj pret në Kosh për 30 ditë. Kthejeni prapa prej andej ose fshijeni përgjithmonë.",
+    "open": "Hapni Koshin"
+  },
+  "shared": {
+    "heading": "Receta të ndara",
+    "text": "Recetat që ndani me lidhje, të cilat kushdo që ka lidhjen mund t’i lexojë pa llogari. Një lidhje shfaqet vetëm një herë, kur krijohet, prandaj nuk mund të shfaqet këtu. Për të ndarë një recetë përsëri, krijoni një lidhje të re te Më shumë e recetës.",
+    "since": "Ndarë që më {date}",
+    "notesShown": "Shënimet të shfaqura",
+    "notesHidden": "Shënimet të fshehura",
+    "untitled": "Recetë pa titull",
+    "stop": "Ndaloni ndarjen",
+    "stopName": "Ndaloni ndarjen e {name}",
+    "stopped": "{name} nuk ndahet më. Lidhja e saj nuk funksionon më.",
+    "stopFailed": "Kjo nuk funksionoi. Ju lutemi provoni përsëri.",
+    "fetchFailed": "Recetat tuaja të ndara nuk mund të ngarkoheshin. Ju lutemi provoni përsëri.",
+    "none": "Nuk po ndani asnjë recetë."
+  },
+  "settings": {
+    "heading": "Cilësime",
+    "intro": "Ruhen me llogarinë tuaj, kështu që vlejnë në çdo pajisje.",
+    "saveFailed": "Cilësimi nuk mund të ruhej. Ju lutemi provoni përsëri.",
+    "language": {
+      "legend": "Gjuha",
+      "help": "Gjuha e aplikacionit, udhëzuesve dhe emaileve tuaja. Ndryshimi i saj e hap këtë faqe në atë gjuhë.",
+      "saved": "U ruajt: {language}."
+    },
+    "region": {
+      "legend": "Ku punoni",
+      "none": {
+        "label": "Pa zgjedhur",
+        "saved": "U ruajt: asnjë rajon i zgjedhur; parazgjedhjet ndjekin shfletuesin tuaj."
+      },
+      "saved": "U ruajt: {region}.",
+      "help": "Materialet që shiten atje dhe parazgjedhjet për numrat, datat, temperaturat dhe konet më poshtë. Derisa të zgjidhni, ato ndjekin gjuhën e shfletuesit tuaj."
+    },
+    "format": {
+      "legend": "Numrat dhe datat",
+      "auto": {
+        "label": "Si gjuha dhe rajoni im",
+        "saved": "U ruajt: numrat dhe datat siç i shkruan gjuha dhe rajoni juaj."
+      },
+      "saved": "U ruajt: numrat dhe datat si në {language}.",
+      "help": "Si shkruhen numrat dhe datat: 12,345.6 ose 12.345,6, dhe renditja e ditës dhe muajit."
+    },
+    "calendar": {
+      "legend": "Kalendari",
+      "help": "Kalendari në të cilin shfaqen datat. Datat që shkruani mbeten në kalendarin gregorian.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "U ruajt: datat shfaqen në kalendarin gregorian."
+      },
+      "buddhist": {
+        "label": "Epoka budiste tajlandeze",
+        "saved": "U ruajt: datat shfaqen në epokën budiste tajlandeze."
+      },
+      "japanese": {
+        "label": "Epoka japoneze",
+        "saved": "U ruajt: datat shfaqen në epokat japoneze."
+      }
+    },
+    "digits": {
+      "legend": "Shifrat",
+      "help": "Shifrat me të cilat shfaqen numrat. Disa gjuhë kanë shifrat e tyre, si arabishtja, bengalishtja dhe hindishtja, dhe vendi ku jeni vendos cilat janë të zakonshme. Mund t’i shkruani numrat me cilëndo.",
+      "auto": {
+        "label": "Si zakonisht aty ku jeni",
+        "saved": "U ruajt: shifrat si zakonisht aty ku jeni."
+      },
+      "western": {
+        "label": "Shifrat perëndimore, 0–9",
+        "saved": "U ruajt: numrat shfaqen me shifrat 0–9."
+      },
+      "native": {
+        "label": "Shifrat e vetë gjuhës, aty ku i ka",
+        "saved": "U ruajt: numrat shfaqen me shifrat e vetë gjuhës, aty ku i ka."
+      }
+    },
+    "decimalMark": {
+      "legend": "Shkrimi i sasive",
+      "either": {
+        "label": "Presje ose pikë për numrat dhjetorë",
+        "example": "12,5 ose 12.5",
+        "saved": "U ruajt: sasitë mund të shkruhen me presje ose me pikë."
+      },
+      "comma": {
+        "label": "Presje për numrat dhjetorë",
+        "saved": "U ruajt: sasitë shkruhen me presje për numrat dhjetorë."
+      },
+      "point": {
+        "label": "Pikë për numrat dhjetorë",
+        "saved": "U ruajt: sasitë shkruhen me pikë për numrat dhjetorë."
+      },
+      "help": "Me cilëndo, një sasi si 1 250 lexohet ashtu siç shkruhen numrat tuaj më sipër."
+    },
+    "temperature": {
+      "legend": "Temperaturat",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "U ruajt: temperaturat në °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "U ruajt: temperaturat në °F."
+      },
+      "help": "Derisa të zgjidhni, kjo ndjek rajonin tuaj: °F në Shtetet e Bashkuara, °C gjetkë."
+    },
+    "cones": {
+      "legend": "Pjekja",
+      "orton": {
+        "label": "Konet Orton",
+        "example": "kon 04, kon 6",
+        "saved": "U ruajt: pjekja me konet Orton."
+      },
+      "sk": {
+        "label": "Konet SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "U ruajt: pjekja me konet SK."
+      },
+      "temperature": {
+        "label": "Temperatura, si program i kontrolluesit të furrës",
+        "saved": "U ruajt: pjekja sipas temperaturës."
+      },
+      "help": "Derisa të zgjidhni, kjo ndjek rajonin tuaj: konet Orton në SHBA, Mbretërinë e Bashkuar, Irlandë, Australi dhe Zelandën e Re, konet SK në Japoni, temperaturën në pjesën tjetër të Evropës."
+    },
+    "density": {
+      "legend": "Dendësia e glazurës",
+      "sg": {
+        "label": "Pesha specifike",
+        "saved": "U ruajt: dendësia e glazurës si peshë specifike.",
+        "example": "SG 1,45"
+      },
+      "baume": {
+        "label": "Gradë Baumé, nga një hidrometër",
+        "saved": "U ruajt: dendësia e glazurës në gradë Baumé."
+      },
+      "pint": {
+        "label": "Pesha në pintë, ons për pintë perandorake",
+        "saved": "U ruajt: dendësia e glazurës si peshë në pintë."
+      },
+      "help": "Mënyra si udhëzuesit japin trashësinë e një glazure. Derisa të zgjidhni, kjo ndjek rajonin tuaj: gradë Baumé në Itali dhe Japoni, peshë specifike gjetkë."
+    },
+    "currency": {
+      "legend": "Monedha për çmimet",
+      "help": "Çmimet që jepni për materialet dhe kostoja e një përzierjeje janë në këtë monedhë. Ndryshimi i saj nuk konverton çmimet që keni dhënë tashmë. Derisa të zgjidhni, kjo ndjek rajonin tuaj.",
+      "saved": "U ruajt: çmimet në {currency}.",
+      "notConverted": "Çmimet tuaja të ruajtura nuk u konvertuan: ato janë ende numrat që dhatë."
+    },
+    "theme": {
+      "legend": "E çelët ose e errët",
+      "system": {
+        "label": "Siç është vendosur kjo pajisje",
+        "saved": "U ruajt: e çelët ose e errët siç është vendosur çdo pajisje."
+      },
+      "light": {
+        "label": "E çelët",
+        "saved": "U ruajt: gjithmonë e çelët."
+      },
+      "dark": {
+        "label": "E errët",
+        "saved": "U ruajt: gjithmonë e errët."
+      },
+      "help": "Recetat e printuara janë gjithmonë e zezë mbi të bardhë."
+    },
+    "palette": {
+      "legend": "Ngjyrat",
+      "saved": "U ruajt: butonat dhe lidhjet {palette}.",
+      "help": "Për butona, lidhje dhe skeda, të emërtuara sipas glazurave. Secila lexohet lehtë si në të çelët ashtu edhe në të errët."
+    },
+    "weightUnit": {
+      "legend": "Peshat e përzierjeve",
+      "grams": {
+        "label": "Gramë",
+        "saved": "U ruajt: peshat e përzierjeve janë në gramë."
+      },
+      "pounds": {
+        "label": "Paund dhe ons",
+        "saved": "U ruajt: peshat e përzierjeve janë në paund dhe ons."
+      },
+      "help": "Për përzierjet e printuara."
+    },
+    "gramPrecision": {
+      "legend": "Gramët në përzierjet e printuara",
+      "single": {
+        "label": "Deri në të dhjetën e gramit",
+        "saved": "U ruajt: gramët shfaqen deri në të dhjetën."
+      },
+      "full": {
+        "label": "Saktësi e plotë",
+        "saved": "U ruajt: gramët shfaqen plotësisht, me 5 shifra pas presjes."
+      },
+      "help": "Deri në të dhjetën, sasitë nën 10 g shfaqin ende të qindtat (2,35 g), për ngjyruesit në përzierje të vogla prove."
+    },
+    "lead": {
+      "legend": "Plumbi",
+      "off": {
+        "label": "Joaktiv: mos shtoni ose sugjeroni kurrë plumb në një recetë",
+        "saved": "U ruajt: plumbi nuk shtohet ose sugjerohet kurrë në një recetë."
+      },
+      "on": {
+        "label": "Aktiv: materialet me plumb mund të shtohen dhe sugjerohen",
+        "saved": "U ruajt: materialet me plumb mund të shtohen dhe sugjerohen."
+      },
+      "help": "Plumbi është helmues kur thithet ose gëlltitet dhe grumbullohet në trup, dhe një glazurë me plumb mund ta çlirojë atë në ushqim dhe pije; asnjë llogaritje nuk mund të tregojë nëse e bën një copë e pjekur. Kur është joaktiv, recetat që tashmë kanë plumb hapen prapë siç ishin.",
+      "warning": "Përdorni plumbin vetëm si fritë, kurrë si plumb të kuq, të bardhë ose të verdhë të papërpunuar ose litargjir. Përzieni të lagësht, mos e spërkatni kurrë, vishni respirator dhe pastroni me ujë. Mbajini enët e glazuruara me plumb larg ushqimit dhe pijeve, përveç nëse një test laboratorik i çlirimit të metaleve në copën e pjekur ka kaluar.",
+      "turnOn": "Aktivizoni plumbin",
+      "keepOff": "Mbajeni joaktiv"
+    },
+    "englishTerms": {
+      "legend": "Termat në anglisht",
+      "off": {
+        "label": "Joaktiv",
+        "saved": "U ruajt: pa terma në anglisht."
+      },
+      "on": {
+        "label": "Shfaqni anglishten pas termave kryesorë",
+        "saved": "U ruajt: anglishtja shfaqet pas termave kryesorë."
+      },
+      "help": "Për leximin e burimeve në anglisht, si Digitalfire, krahas këtij: termat kryesorë marrin anglishten e tyre në kllapa."
+    },
+    "notice": {
+      "legend": "Njoftimi i përkthimit",
+      "shown": {
+        "label": "I shfaqur",
+        "saved": "U ruajt: njoftimi shfaqet."
+      },
+      "hidden": {
+        "label": "I fshehur",
+        "saved": "U ruajt: njoftimi është i fshehur. Një rresht i tij mbetet në udhëzuesit e sigurisë.",
+        "savedPlain": "U ruajt: njoftimi është i fshehur. Një rresht i tij mbetet në krye të secilës faqe."
+      },
+      "help": "Shënimi në krye të secilës faqe që thotë se u përkthye nga IA, me një mënyrë për të sugjeruar një korrigjim."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Konfirmoni emailin tuaj",
+    "intro": "Shtypni butonin për të konfirmuar këtë adresë.",
+    "confirm": "Konfirmoni",
+    "incomplete": "Kjo faqe ka nevojë për lidhjen nga një email konfirmimi dhe kjo është e paplotë.",
+    "account": "Llogaria juaj",
+    "signIn": "Hyni",
+    "failed": "Gabim: adresa nuk mund të konfirmohej. Ju lutemi provoni përsëri."
+  },
+  "providers": {
+    "continueGoogle": "Vazhdoni me Google",
+    "continueGithub": "Vazhdoni me GitHub",
+    "continueMicrosoft": "Hyni me Microsoft",
+    "failed": "Identifikimi nuk funksionoi. Ju lutemi provoni përsëri.",
+    "heading": "Google, GitHub dhe Microsoft",
+    "intro": "Lidhni një llogari Google, GitHub ose Microsoft për t’u identifikuar me të. Glazecalc ruan vetëm ID-në e llogarisë prej saj, kurrë emrin, fotografinë ose asgjë tjetër, dhe identifikimi me dy hapa kërkon ende hapin e dytë.",
+    "passwordless": "Kjo llogari nuk ka fjalëkalim. Për të ndryshuar emailin tuaj, identifikimin me dy hapa ose mënyrat e hyrjes, ose për të fshirë llogarinë tuaj, konfirmoni se jeni ju duke u identifikuar përsëri me Google, GitHub ose Microsoft, cilëndo që lidhët. Mund të vendosni edhe një fjalëkalim.",
+    "setPassword": "Më dërgoni me email një lidhje për të vendosur fjalëkalim",
+    "setPasswordUnlinks": "Vendosja e një fjalëkalimi me lidhjen e dërguar me email shkëput gjithashtu Google, GitHub dhe Microsoft. Mund t’i lidhni përsëri më pas.",
+    "setPasswordFailed": "Lidhja nuk mund të dërgohej. Ju lutemi provoni përsëri.",
+    "confirmFirst": "Konfirmoni emailin tuaj më parë, me lidhjen që ju dërguam, për të lidhur Google, GitHub ose Microsoft.",
+    "linkedOn": "Lidhur më {date}",
+    "notLinked": "E palidhur",
+    "link": "Lidhni {provider}",
+    "unlink": "Shkëputni {provider}",
+    "linkFailed": "Nuk mund të lidhej. Ju lutemi provoni përsëri.",
+    "reauthIntro": "Kjo llogari nuk ka fjalëkalim, prandaj konfirmoni se jeni ju duke u identifikuar përsëri. Pastaj bëni ndryshimin brenda 5 minutash.",
+    "reauthButton": "Hyni përsëri me {provider}",
+    "reauthHeld": "U identifikuat përsëri me {provider}. Mund të bëni një ndryshim pa fjalëkalim në 5 minutat e ardhshme.",
+    "reauthFirst": "Ju lutemi hyni përsëri më parë, me një nga butonat më sipër.",
+    "reauthFailed": "Identifikimi i sërishëm nuk mund të niste. Ju lutemi provoni përsëri."
+  },
+  "apps": {
+    "title": "Aplikacionet e lidhura",
+    "lead": "Asistentët, skriptet dhe aplikacionet që mund të arrijnë regjistrimet tuaja. Shihni çfarë bëri secili, ktheni prapa atë që zhvendosi në Kosh dhe ndalojeni kurdo që dëshironi.",
+    "listHeading": "Aplikacionet tuaja të lidhura dhe çelësat e qasjes",
+    "listLabel": "Aplikacionet e lidhura dhe çelësat e qasjes",
+    "makeToken": "Krijoni një çelës qasjeje",
+    "none": "Asgjë nuk është e lidhur me llogarinë tuaj.",
+    "loadFailed": "Aplikacionet tuaja të lidhura nuk mund të ngarkoheshin. Ju lutemi ringarkoni faqen për të provuar përsëri.",
+    "kindToken": "Çelës qasjeje",
+    "kindOauth": "Aplikacion i lidhur",
+    "clientHost": "Adresa e aplikacionit: {host}",
+    "redirectHost": "Ju kthen prapa te: {host}",
+    "last90": "Në 90 ditët e fundit:",
+    "nothingDone": "Nuk ka ndryshuar asgjë në 90 ditët e fundit.",
+    "count": {
+      "create": "{count, plural, one {# regjistrim i krijuar} other {# regjistrime të krijuara}}",
+      "change": "{count, plural, one {# regjistrim i ndryshuar} other {# regjistrime të ndryshuara}}",
+      "trash": "{count, plural, one {# regjistrim i zhvendosur në Kosh} other {# regjistrime të zhvendosura në Kosh}}",
+      "restore": "{count, plural, one {# regjistrim i kthyer prapa} other {# regjistrime të kthyera prapa}}",
+      "undo": "{count, plural, one {# ndryshim i zhbërë} other {# ndryshime të zhbëra}}"
+    },
+    "action": {
+      "create": "Krijoi",
+      "change": "Ndryshoi",
+      "trash": "Zhvendosi në Kosh:",
+      "restore": "Ktheu prapa:",
+      "undo": "Zhbëu një ndryshim te"
+    },
+    "show": "Shfaqni detajet",
+    "hide": "Fshihni detajet",
+    "showNamed": "Shfaqni detajet e {name}",
+    "hideNamed": "Fshihni detajet e {name}",
+    "loading": "Duke u ngarkuar...",
+    "detailFailed": "Detajet nuk mund të ngarkoheshin. Ju lutemi provoni përsëri.",
+    "movedHeading": "Zhvendosur në Kosh",
+    "movedNone": "Asgjë që zhvendosi nuk është ende në Kosh.",
+    "putAllBack": "Ktheni të gjitha prapa",
+    "activityHeading": "Çfarë bëri",
+    "activityNone": "Asgjë në 90 ditët e fundit.",
+    "older": "Shfaqni më të vjetrat",
+    "revokeQuestion": "Të revokohet {name}? Pushon së punuari menjëherë.",
+    "revokeYes": "Po, revokojeni",
+    "revokeAll": "Revokoni të gjitha",
+    "revokeAllQuestion": "{count, plural, one {Të revokohet # lidhja që punon ende?} other {Të revokohen të gjitha # lidhjet që punojnë ende?}} Ato pushojnë së punuari menjëherë.",
+    "revokeFailed": "Gabim: nuk mund të revokohej. Ju lutemi provoni përsëri.",
+    "restoreFailed": "Gabim: regjistrimet nuk mund të ktheheshin prapa. Ju lutemi provoni përsëri.",
+    "selfDescribed": "i vetëpërshkruar",
+    "selfDescribedNote": "Ai u regjistrua vetë, kështu që emri i tij është vetëm ajo që thotë për veten.",
+    "confirm": {
+      "heading": "Konfirmoni para ndryshimeve",
+      "intro": "Zgjidhni nëse një ndryshim nga një asistent, aplikacion ose çelës qasjeje pret derisa ta miratoni këtu, të identifikuar. Asgjë që kërkon nuk ndryshohet derisa ta miratoni.",
+      "off": "Mos pyet kurrë",
+      "offHint": "Ndryshimet bëhen menjëherë. Secili ruan regjistrimin ashtu siç ishte, kështu që mund ta zhbëni, dhe ajo që bëri secili aplikacion shfaqet më poshtë.",
+      "removals": "Pyet para heqjeve",
+      "removalsHintSite": "Zhvendosja e një regjistrimi në Kosh, heqja e një materiali nga materialet që keni në dorë ose heqja e një regjistri pjekjeje nga një recetë pret miratimin tuaj në këtë uebsajt.",
+      "all": "Pyet para çdo ndryshimi",
+      "allHint": "Çdo regjistrim i ri, ndryshim, zhbërje dhe heqje pret miratimin tuaj në këtë uebsajt.",
+      "how": "Një ndryshim që pret ka faqen e tij, për të cilën asistenti ose skripti ju jep një lidhje. Pret 30 minuta, pastaj asgjë nuk ndryshohet. Një çelës qasjeje i krijuar me “Ndryshimet nga ky çelës nuk kanë nevojë për konfirmim” nuk pyetet kurrë.",
+      "exempt": "Ndryshimet e tij nuk kanë nevojë për konfirmim.",
+      "saveFailed": "Gabim: zgjedhja juaj nuk mund të ruhej. Ju lutemi provoni përsëri."
+    }
+  },
+  "connect": {
+    "title": "Lidhni një aplikacion me llogarinë tuaj",
+    "loading": "Duke u ngarkuar...",
+    "loadFailed": "Kjo kërkesë për të lidhur një aplikacion nuk mund të ngarkohej. Ju lutemi ringarkoni faqen ose filloni përsëri në aplikacion.",
+    "answerFailed": "Gabim: përgjigjja juaj nuk mund të dërgohej. Ju lutemi provoni përsëri.",
+    "toAccount": "Shkoni te llogaria juaj",
+    "asking": "Ky aplikacion po kërkon të lidhet me llogarinë tuaj në Glazecalc:",
+    "noName": "Një aplikacion pa emër",
+    "selfDescribed": "i vetëpërshkruar",
+    "selfDescribedNote": "Ai u regjistrua vetë, kështu që ky emër është vetëm ajo që thotë për veten. Glazecalc nuk e ka kontrolluar.",
+    "account": "Identifikuar si {email}",
+    "appAddress": "Adresa e aplikacionit",
+    "checked": "(kontrolluar nga Glazecalc)",
+    "answerTo": "Ku shkon përgjigjja juaj",
+    "ownComputer": "Kompjuteri juaj",
+    "appOnDevice": "Një aplikacion në pajisjen tuaj që hap lidhjet {scheme}",
+    "loopbackWarning": "Ky aplikacion e merr përgjigjen në kompjuterin tuaj. Lejojeni vetëm nëse e nisët vetë këtë, në këtë kompjuter, pak çaste më parë.",
+    "loopbackWriteWarning": "Ai kërkon gjithashtu të ndryshojë regjistrimet tuaja: çdo program në këtë kompjuter që kap përgjigjen mund t’i ndryshojë ato.",
+    "appSchemeWarning": "Përgjigjja shkon te cilido aplikacion në pajisjen tuaj që hap lidhjet {scheme}. Pjesa tjetër e asaj adrese nuk kontrollohet, kështu që mund të duket si çdo uebsajt. Lejojeni vetëm nëse e nisët këtë nga një aplikacion të cilin e besoni, pak çaste më parë.",
+    "elsewhereWarning": "Adresa e këtij aplikacioni është {app}, por përgjigjja juaj shkon te {answer}. Lejojeni vetëm nëse e prisnit këtë.",
+    "canHeading": "Çfarë mund të bëjë",
+    "canRead": "Të lexojë recetat, fletoren, materialet, raftin dhe cilësimet tuaja.",
+    "readOnly": "Nuk mund të ndryshojë asgjë.",
+    "alsoWrite": "Lejojeni gjithashtu të ndryshojë regjistrimet e mia",
+    "writeWarning": "Atëherë mund të krijojë dhe të ndryshojë regjistrimet tuaja, dhe t’i zhvendosë në Kosh. Çdo ndryshim ruan një version të regjistrimit ashtu siç ishte, kështu që mund ta zhbëni. Mund ta revokoni në çdo kohë te Aplikacionet e lidhura.",
+    "privacy": "Çfarë ruan Glazecalc për aplikacionet e lidhura gjendet te <privacy>njoftimi i privatësisë</privacy>. Mund t’i shihni dhe t’i revokoni aplikacionet tuaja te <apps>Aplikacionet e lidhura</apps>.",
+    "allow": "Lejoni",
+    "deny": "Mos e lejoni",
+    "sending": "Duke dërguar përgjigjen tuaj te aplikacioni..."
+  },
+  "tokens": {
+    "heading": "Çelësat e qasjes",
+    "intro": "Një çelës qasjeje i lejon asistentit ose skriptit tuaj të IA-së të lexojë recetat, materialet, shënimet dhe regjistrat e pjekjes në llogarinë tuaj dhe, nëse zgjidhni, t’i ndryshojë ato. Secili çelës pushon së punuari ditën që zgjidhni ose sapo ta revokoni.",
+    "howTo": "Si të lidhni një asistent IA",
+    "seeThem": "Çelësat tuaj dhe aplikacionet e lidhura, çfarë bëri secili dhe Revokoni gjenden në faqen Aplikacionet e lidhura.",
+    "seeThemLink": "Hapni Aplikacionet e lidhura",
+    "hint": "mbaron me {hint}",
+    "readOnly": "Vetëm lexim",
+    "readWrite": "Lexim dhe ndryshim",
+    "created": "krijuar më {date}",
+    "lastUsed": "përdorur së fundmi më {date}",
+    "neverUsed": "i papërdorur kurrë",
+    "expires": "skadon më {date}",
+    "expiredOn": "skadoi më {date}",
+    "revokedOn": "revokuar më {date}",
+    "revoke": "Revokoni",
+    "revokeNamed": "Revokoni {name}",
+    "revokeAll": "Revokoni të gjithë çelësat e qasjes",
+    "revokeFailed": "Gabim: çelësi nuk mund të revokohej. Ju lutemi provoni përsëri.",
+    "loadFailed": "Çelësat tuaj të qasjes nuk mund të ngarkoheshin. Ju lutemi ringarkoni faqen për të provuar përsëri.",
+    "createHeading": "Krijoni një çelës",
+    "name": "Emri",
+    "nameHint": "Diçka për ta dalluar, si asistenti ose kompjuteri për të cilin është.",
+    "nameCheck": "Ju lutemi jepini çelësit një emër prej 1 deri në {most} karaktere.",
+    "expiry": "Pushon së punuari pas",
+    "days": "{count, plural, one {# ditë} other {# ditësh}}",
+    "expiryHint": "Ju dërgojmë email 7 ditë para se një çelës të pushojë së punuari.",
+    "expiryWriteHint": "{count, plural, one {Një çelës që mund të ndryshojë regjistrimet tuaja pushon së punuari pas më së shumti # dite.} other {Një çelës që mund të ndryshojë regjistrimet tuaja pushon së punuari pas më së shumti # ditësh.}}",
+    "confirmEmailFirst": "Para se të mund të krijoni një çelës, konfirmoni emailin tuaj: hapni lidhjen që dërguam te {email}. Ju njoftojmë në atë adresë kur krijohet një çelës dhe para se të pushojë së punuari.",
+    "resend": "Dërgojeni lidhjen e konfirmimit përsëri",
+    "scopeNote": "Çelësi mund të lexojë regjistrimet tuaja, por jo t’i ndryshojë.",
+    "scope": "Çfarë mund të bëjë",
+    "scopeWriteNote": "Çelësi mund gjithashtu të ruajë regjistrime të reja, t’i ndryshojë dhe t’i zhvendosë në Kosh. Çdo ndryshim ruan regjistrimin ashtu siç ishte, kështu që mund ta zhbëni, dhe ajo që bëri çelësi gjendet te Aplikacionet e lidhura dhe te Shkarkoni të dhënat e mia. Zgjidheni këtë vetëm për një asistent ose skript të cilit i besoni t’ju ndryshojë regjistrimet.",
+    "confirmStep": "Për të krijuar çelësin, konfirmoni se jeni ju.",
+    "create": "Krijoni çelësin",
+    "failed": "Gabim: çelësi nuk mund të krijohej. Ju lutemi provoni përsëri.",
+    "limit": "Keni {most} çelësa qasjeje aktivë, maksimumi që mund të ketë një llogari. Revokoni një për të krijuar një tjetër.",
+    "newHeading": "Kopjoni çelësin tuaj të ri tani",
+    "newText": "Kjo është e vetmja herë që shfaqet. Kushdo që e ka mund t’i lexojë regjistrimet tuaja derisa të pushojë së punuari, prandaj ruajeni si një fjalëkalim dhe jepjani vetëm asistentit ose skriptit tuaj.",
+    "newTextWrite": "Kjo është e vetmja herë që shfaqet. Kushdo që e ka mund t’i lexojë dhe t’i ndryshojë regjistrimet tuaja derisa të pushojë së punuari, prandaj ruajeni si një fjalëkalim dhe jepjani vetëm asistentit ose skriptit tuaj.",
+    "newLabel": "Çelësi juaj i ri i qasjes",
+    "copy": "Kopjoni çelësin",
+    "copied": "U kopjua.",
+    "copyFailed": "Nuk mund të kopjohej. Zgjidhni çelësin dhe kopjojeni vetë.",
+    "done": "E kam kopjuar",
+    "keptHeading": "Çelësat tuaj të qasjes punojnë ende",
+    "keptText": "{count, plural, one {Ndryshimi i fjalëkalimit nuk e ndaloi çelësin tuaj të qasjes. Nëse e ndryshuat sepse dikush tjetër mund ta dijë, revokoni edhe çelësin.} other {Ndryshimi i fjalëkalimit nuk i ndaloi # çelësat tuaj të qasjes. Nëse e ndryshuat sepse dikush tjetër mund ta dijë, revokoni edhe ata.}}",
+    "keep": "Mbajini",
+    "signOutNote": "{count, plural, one {Ai ndalon gjithashtu çelësin tuaj të qasjes, përgjithmonë.} other {Ai ndalon gjithashtu # çelësat tuaj të qasjes, përgjithmonë.}}",
+    "noConfirm": "Ndryshimet nga ky çelës nuk kanë nevojë për konfirmim",
+    "noConfirmHint": "Për një skript që e vini në punë vetë. Edhe nëse zgjidhni të konfirmoni ndryshimet te Aplikacionet e lidhura, ky çelës nuk pyetet kurrë. Këtë mund ta zgjidhni vetëm tani, kur krijohet çelësi."
+  },
+  "confirm": {
+    "title": "Miratoni një ndryshim",
+    "lead": "Një aplikacion i lidhur me llogarinë tuaj kërkon të bëjë këtë ndryshim. Asgjë nuk ndryshohet derisa ta miratoni.",
+    "from": "Kërkuar nga {name}",
+    "fromToken": "një çelës qasjeje",
+    "fromConnectedApp": "një aplikacion i lidhur",
+    "selfDescribed": "i vetëpërshkruar",
+    "selfDescribedNote": "Ai u regjistrua vetë, kështu që emri i tij është vetëm ajo që thotë për veten. Glazecalc nuk e ka kontrolluar.",
+    "asked": "Kërkuar më {date}. Pret deri në {time}, pastaj asgjë nuk ndryshohet.",
+    "removal": "Ky veprim heq diçka: një regjistrim shkon në Kosh, ku mund ta ktheni prapa për 30 ditë, ose një material hiqet nga materialet që keni në dorë.",
+    "check": "Miratojeni vetëm nëse e kërkuat ju këtë ndryshim. Nëse jo, refuzojeni dhe revokoni aplikacionin te Aplikacionet e lidhura.",
+    "approve": "Miratoni ndryshimin",
+    "decline": "Refuzoni",
+    "titleBefore": "Para se ta ndryshonte ky aplikacion, quhej “{title}”.",
+    "untitled": "(pa titull)",
+    "changedAgo": "{minutes, plural, =0 {Ky aplikacion e ndryshoi më pak se një minutë më parë.} one {Ky aplikacion e ndryshoi # minutë më parë.} other {Ky aplikacion e ndryshoi # minuta më parë.}}",
+    "now": "Tani:",
+    "after": "Pas ndryshimit:",
+    "showAll": "Shfaqni të gjitha",
+    "showLess": "Shfaqni më pak",
+    "othersHeading": "{count, plural, one {Edhe # ndryshim tjetër po pret nga {name}} other {Edhe # ndryshime të tjera po presin nga {name}}}",
+    "approveAllShown": "{count, plural, one {Miratoni # ndryshim nga {name}} other {Miratoni të gjitha # ndryshimet nga {name}}}",
+    "declineAll": "{count, plural, one {Refuzoni # ndryshim nga {name}} other {Refuzoni të gjitha # ndryshimet nga {name}}}",
+    "decided": "Për këtë ndryshim është vendosur tashmë.",
+    "notFound": "Nuk ka asnjë ndryshim në pritje në këtë adresë. Mund të jetë miratuar ose refuzuar tashmë, ose ka pritur më shumë se 30 minuta, ose është për një llogari tjetër.",
+    "signIn": "Hyni në Glazecalc me llogarinë për të cilën është ndryshimi, pastaj hapni përsëri këtë lidhje.",
+    "signInLink": "Hyni",
+    "loadFailed": "Ndryshimi nuk mund të ngarkohej. Ju lutemi ringarkoni faqen për të provuar përsëri.",
+    "failed": "Gabim: përgjigjja juaj nuk mund të dërgohej. Ju lutemi provoni përsëri.",
+    "apps": "Shihni aplikacionet tuaja të lidhura"
+  }
+}

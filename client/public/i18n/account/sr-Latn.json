@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Prijava",
+    "keepHeading": "Sačuvajte svoj rad",
+    "signUpHeading": "Napravite nalog",
+    "signInLead": "Dobro došli nazad u svoju svesku za glazure.",
+    "keepLead": "Sačuvajte sve što ste napravili kao {name}: dodajte svoj imejl i lozinku. Ostaje besplatno.",
+    "signUpLead": "Besplatno. Vaši recepti, sirovine i beleške čuvaju se privatno na vašem nalogu.",
+    "trialNote": "Već imate nalog? Prijava prenosi ono što ste napravili kao {name} u njega. Novi ste ovde? <signup>Napravite nalog</signup> da biste to sačuvali umesto toga.",
+    "email": "Imejl",
+    "password": "Lozinka",
+    "passwordHint": "Najmanje 8 karaktera.",
+    "confirmation": "Potvrdi lozinku",
+    "keepSignedIn": "Zadrži me prijavljenim na ovom uređaju",
+    "passwordMissing": "Unesite lozinku.",
+    "createAccount": "Napravi nalog",
+    "signIn": "Prijavi se",
+    "haveAccount": "Već imate nalog? <signin>Prijavite se</signin>",
+    "privacy": "Vaš imejl i ono što sačuvate koriste se isključivo za rad vašeg naloga i čuvaju se kod servisa Amazon Web Services u SAD. <privacy>Kako Glazecalc postupa sa vašim podacima</privacy>",
+    "terms": "Pravljenjem naloga pristajete na <terms>Uslove korišćenja</terms>.",
+    "dataNotice": "Glazecalc je besplatan projekat otvorenog koda i nalozi se čuvaju na serverima u Sjedinjenim Državama. Vodiče možete čitati i kalkulator isprobati bez naloga, ili pokrenuti sopstvenu kopiju. Da li ćete ovde napraviti nalog vaša je sopstvena odluka i projekat ne prihvata nikakvu odgovornost za to. <where>Gde se čuva vaš nalog i vaš izbor</where>",
+    "forgot": "Zaboravili ste lozinku? Resetujte je",
+    "newHere": "Novi ste ovde? <signup>Napravite besplatan nalog</signup>",
+    "signUpFailed": "Greška: nalog nije mogao biti napravljen.",
+    "signInFailed": "Greška: prijava nije uspela.",
+    "or": "ili",
+    "passkeySignIn": "Prijavite se pristupnim ključem",
+    "passkeyHint": "Pristupni ključ koristi vaš otisak prsta, lice ili zaključavanje ekrana umesto lozinke. Dodajte jedan na stranici svog naloga."
+  },
+  "secondStep": {
+    "heading": "Prijava u dva koraka",
+    "signingInAs": "Vaša lozinka je tačna. Još jedan korak za prijavu kao {email}.",
+    "leadCode": "Otvorite svoju aplikaciju za potvrdu identiteta i unesite kod koji prikazuje za Glazecalc.",
+    "leadPasskey": "Upotrebite svoj pristupni ključ da biste dovršili prijavu.",
+    "leadRecovery": "Unesite jedan od kodova za oporavak koje ste sačuvali kada ste uključili prijavu u dva koraka. Svaki kod radi jednom.",
+    "code": "Kod iz aplikacije za potvrdu identiteta",
+    "codeHint": "{digits} cifara. Novi kod se prikazuje svakih 30 sekundi.",
+    "codeFormat": "Unesite {digits}-cifreni kod iz aplikacije za potvrdu identiteta.",
+    "recoveryCode": "Kod za oporavak",
+    "recoveryHint": "Izgleda kao abcde-12345.",
+    "recoveryMissing": "Unesite jedan od svojih kodova za oporavak.",
+    "finish": "Dovrši prijavu",
+    "usePasskey": "Upotrebi pristupni ključ",
+    "noPasskeysHere": "Ovaj pregledač ne može da koristi pristupne ključeve. Upotrebite drugi način ispod ili se prijavite na uređaju koji može.",
+    "useRecovery": "Upotrebi kod za oporavak umesto toga",
+    "useApp": "Upotrebi aplikaciju za potvrdu identiteta umesto toga",
+    "startOver": "Počni ponovo",
+    "reloadNote": "Ovaj korak čeka {minutes} minuta. Ako napustite ili ponovo učitate ovu stranicu, moraćete ponovo da unesete lozinku.",
+    "expired": "Prijava je trajala predugo. Unesite lozinku ponovo."
+  },
+  "passkey": {
+    "cancelled": "Pristupni ključ nije iskorišćen: zahtev je otkazan ili je istekao, ili ovaj uređaj nema pristupni ključ za Glazecalc. Pokušajte ponovo ili upotrebite drugi način.",
+    "registered": "Ovaj pristupni ključ je već na vašem nalogu.",
+    "browserFailed": "Ovaj pregledač nije mogao da upotrebi pristupni ključ. Pokušajte ponovo ili upotrebite drugi način."
+  },
+  "forgot": {
+    "heading": "Resetujte lozinku",
+    "checkInbox": "Proverite prijemno sanduče i fasciklu sa neželjenom poštom. Ako ništa ne stigne, proverite adresu i zatražite ponovo.",
+    "intro": "Unesite imejl za svoj nalog i poslaćemo vam vezu za izbor nove lozinke.",
+    "email": "Imejl:",
+    "send": "Pošalji vezu za resetovanje",
+    "back": "Nazad na prijavu",
+    "failed": "Greška: imejl za resetovanje nije mogao biti poslat. Pokušajte ponovo."
+  },
+  "reset": {
+    "heading": "Izaberite novu lozinku",
+    "signIn": "Prijavi se",
+    "incomplete": "Ovoj stranici je potrebna veza iz imejla za resetovanje lozinke, a ova je nepotpuna.",
+    "askAgain": "Zatraži novu vezu",
+    "password": "Nova lozinka:",
+    "confirmation": "Potvrdi novu lozinku:",
+    "save": "Sačuvaj novu lozinku",
+    "hint": "Najmanje 8 karaktera. Svaki uređaj prijavljen na nalog biće odjavljen.",
+    "failed": "Greška: lozinka nije mogla biti promenjena. Pokušajte ponovo.",
+    "secondStep": "Ako vaš nalog koristi prijavu u dva koraka, i dalje će vam trebati aplikacija za potvrdu identiteta, pristupni ključ ili kod za oporavak za prijavu."
+  },
+  "account": {
+    "trialTitle": "Vaše probno korišćenje",
+    "trialLead": "Isprobavate Glazecalc kao {name}.",
+    "keepHeading": "Sačuvajte svoj rad",
+    "keepText": "Ovo probno korišćenje i sve u njemu uklanjaju se dana {date}. Napravite besplatan nalog da biste ih sačuvali: vaši recepti, sirovine i beleške ostaju onakvi kakvi jesu, a {name} ostaje vaše prikazano ime.",
+    "createAccount": "Napravi nalog",
+    "title": "Vaš nalog",
+    "signedInAs": "Prijavljeni ste kao {email}.",
+    "contents": "Na ovoj stranici",
+    "changeHeading": "Promenite lozinku",
+    "current": "Trenutna lozinka",
+    "currentMissing": "Unesite svoju trenutnu lozinku.",
+    "password": "Nova lozinka",
+    "passwordHint": "Najmanje 8 karaktera. Ostali uređaji prijavljeni na ovaj nalog biće odjavljeni.",
+    "confirmation": "Potvrdi novu lozinku",
+    "change": "Promeni lozinku",
+    "changeFailed": "Greška: lozinka nije mogla biti promenjena. Pokušajte ponovo.",
+    "deleteHeading": "Obrišite nalog",
+    "deleteText": "Ovim se uklanja vaš nalog i sve što ste sačuvali: recepti, sirovine, dodaci, beleške, zapisnici pečenja i saveti. To se ne može poništiti.",
+    "deletePassword": "Vaša lozinka, za potvrdu",
+    "deletePasswordMissing": "Unesite lozinku za potvrdu.",
+    "delete": "Obriši moj nalog",
+    "deleteFailed": "Greška: nalog nije mogao biti obrisan. Pokušajte ponovo.",
+    "unverifiedHeading": "Potvrdite svoj imejl",
+    "unverifiedText": "Poslali smo vezu na {email} kada ste napravili ovaj nalog. Otvorite je da biste potvrdili da je adresa vaša. Do tada šaljemo poštu na nju samo kada zatražite, kao što je resetovanje lozinke.",
+    "resend": "Pošalji vezu ponovo",
+    "resendFailed": "Greška: veza nije mogla biti poslata. Pokušajte ponovo.",
+    "emailHeading": "Promenite imejl",
+    "emailText": "Šaljemo vezu na novu adresu, i vaš imejl se menja kada je otvorite. Takođe obaveštavamo vašu trenutnu adresu. Svaki uređaj prijavljen na ovaj nalog biće odjavljen.",
+    "newEmail": "Novi imejl",
+    "emailPassword": "Vaša lozinka, za potvrdu",
+    "emailSend": "Pošalji vezu",
+    "emailFailed": "Greška: veza nije mogla biti poslata. Pokušajte ponovo.",
+    "signOutHeading": "Odjavite se svuda",
+    "signOutText": "Odjavljuje vas na svakom uređaju, uključujući ovaj, i gasi vaše tokene za pristup i veze za deljenje. Upotrebite ovo ako ste izgubili uređaj ili mislite da neko drugi ima vašu prijavu.",
+    "signOutButton": "Odjavi se svuda",
+    "signOutFailed": "Greška: odjava nije uspela. Pokušajte ponovo.",
+    "confirmStep": "Prijava u dva koraka je uključena, pa potvrdite da ste to vi: vaša lozinka i drugi korak."
+  },
+  "mfa": {
+    "heading": "Prijava u dva koraka",
+    "intro": "Tražite drugi korak pri prijavi, pored lozinke: kod iz aplikacije za potvrdu identiteta ili pristupni ključ. Tada neko ko sazna vašu lozinku ipak ne može ući.",
+    "loadFailed": "Vaša prijava u dva koraka nije mogla biti učitana. Ponovo učitajte stranicu.",
+    "on": "Prijava u dva koraka je uključena.",
+    "onText": "Prijavljujete se lozinkom i drugim korakom, ili samo pristupnim ključem.",
+    "off": "Prijava u dva koraka je isključena.",
+    "badgeOn": "Uključeno",
+    "badgeOff": "Isključeno",
+    "offText": "Da biste je uključili, podesite aplikaciju za potvrdu identiteta ili dodajte pristupni ključ.",
+    "confirmEmailFirst": "Prvo potvrdite svoj imejl, iznad. Koristimo ga da vas obavestimo o izmenama načina prijave i da pomognemo ako izgubite drugi korak.",
+    "appHeading": "Aplikacija za potvrdu identiteta",
+    "appText": "Aplikacija na vašem telefonu ili u menadžeru lozinki prikazuje novi kod svakih 30 sekundi, koji unosite pri prijavi.",
+    "addApp": "Podesi aplikaciju za potvrdu identiteta",
+    "removeApp": "Ukloni aplikaciju za potvrdu identiteta",
+    "added": "Dodato dana {date}.",
+    "lastUsed": "Poslednji put korišćeno dana {date}.",
+    "notUsed": "Još nije korišćeno.",
+    "passkeysHeading": "Pristupni ključevi",
+    "passkeysText": "Pristupni ključ vas prijavljuje otiskom prsta, licem ili zaključavanjem ekrana, na ovom uređaju ili vašem telefonu. Može biti vaš drugi korak ili vas prijaviti samostalno, bez lozinke.",
+    "noPasskeysHere": "Ovaj pregledač ne može da pravi niti koristi pristupne ključeve. Pokušajte u drugom pregledaču ili na drugom uređaju.",
+    "addPasskey": "Dodaj pristupni ključ",
+    "removePasskey": "Ukloni pristupni ključ",
+    "rename": "Preimenuj",
+    "remove": "Ukloni",
+    "renameLabel": "Novi naziv za „{name}”",
+    "saveName": "Sačuvaj naziv",
+    "name": "Naziv pristupnog ključa",
+    "nameHint": "Da biste razlikovali svoje pristupne ključeve, kao što su „Laptop” ili „Telefon”.",
+    "nameCheck": "Dajte pristupnom ključu naziv od 1 do {most} karaktera.",
+    "passkeyLimit": "Imate {most} pristupnih ključeva, najviše što nalog može da ima. Uklonite jedan da biste dodali drugi.",
+    "codesTitle": "Kodovi za oporavak",
+    "codesLeft": "{count, plural, one {Preostao je # od {total} kodova za oporavak.} few {Preostala su # od {total} kodova za oporavak.} other {Preostalo je # od {total} kodova za oporavak.}} Ako ne možete da koristite svoju aplikaciju ili pristupni ključ, kod vas prijavljuje umesto toga. Svaki kod radi jednom.",
+    "codesLow": "Uskoro napravite nove kodove. Ako ih potrošite i izgubite svoju aplikaciju i pristupne ključeve, ne možete se prijaviti.",
+    "newCodes": "Napravi nove kodove za oporavak",
+    "offHeading": "Isključivanje",
+    "offWhat": "Prijava u dva koraka ostaje uključena dok god imate aplikaciju za potvrdu identiteta ili pristupni ključ. Uklanjanje poslednjeg od njih je isključuje, i tada:",
+    "offPassword": "Prijava zahteva samo vašu lozinku, pa svako ko je sazna može da se prijavi.",
+    "offCodes": "Vaši kodovi za oporavak prestaju da rade.",
+    "offSignOut": "Svaki drugi uređaj prijavljen na vaš nalog biva odjavljen. Ovaj ostaje prijavljen.",
+    "offEmail": "Šaljemo vam imejl da je isključena.",
+    "offRemoveApp": "Isključi prijavu u dva koraka (uklanja aplikaciju)",
+    "offRemoveAppFirst": "Uklonite aplikaciju da biste započeli isključivanje",
+    "offPasskeys": "{count, plural, one {Da biste je isključili, uklonite svoj pristupni ključ pod Pristupni ključevi, iznad.} few {Da biste je isključili, uklonite svoja # pristupna ključa pod Pristupni ključevi, iznad.} other {Da biste je isključili, uklonite svojih # pristupnih ključeva pod Pristupni ključevi, iznad.}}",
+    "offPasskeysToo": "{count, plural, one {Imate i pristupni ključ: uklonite ga pod Pristupni ključevi, iznad, kao i aplikaciju.} few {Imate i # pristupna ključa: uklonite ih pod Pristupni ključevi, iznad, kao i aplikaciju.} other {Imate i # pristupnih ključeva: uklonite ih pod Pristupni ključevi, iznad, kao i aplikaciju.}}",
+    "addAppText": "Da biste podesili aplikaciju za potvrdu identiteta, prvo potvrdite da ste to vi.",
+    "removeAppText": "Da biste uklonili aplikaciju za potvrdu identiteta, potvrdite da ste to vi.",
+    "addPasskeyText": "Imenujte pristupni ključ i potvrdite da ste to vi. Zatim vaš pregledač traži da napravite pristupni ključ.",
+    "removePasskeyText": "Da biste uklonili pristupni ključ „{name}”, potvrdite da ste to vi.",
+    "newCodesText": "Novi kodovi zamenjuju vaše stare, koji prestaju da rade. Potvrdite da ste to vi.",
+    "lastFactor": "Ovo je vaš poslednji drugi korak, pa se prijava u dva koraka isključuje i vaši kodovi za oporavak prestaju da rade.",
+    "continue": "Nastavi",
+    "cancel": "Otkaži",
+    "password": "Vaša lozinka",
+    "factorLegend": "I vaš drugi korak",
+    "passkeyNext": "Vaš pregledač traži vaš pristupni ključ kada nastavite.",
+    "passkeyReadyText": "Hvala. Sada napravite pristupni ključ „{name}”: kada pritisnete dugme, vaš pregledač traži vaš otisak prsta, lice ili zaključavanje ekrana, ili vaš telefon. Ako ne uspe, možete pokušavati ponovo {minutes} minuta bez ponovne potvrde.",
+    "passkeyCreate": "Sada dodaj pristupni ključ",
+    "useApp": "Upotrebi aplikaciju za potvrdu identiteta umesto toga",
+    "usePasskey": "Upotrebi pristupni ključ umesto toga",
+    "useRecovery": "Upotrebi kod za oporavak umesto toga",
+    "failed": "Greška: izmena nije mogla biti napravljena. Pokušajte ponovo.",
+    "setupHeading": "Podesite aplikaciju za potvrdu identiteta",
+    "setupOpen": "Otvorite svoju aplikaciju za potvrdu identiteta i izaberite dodavanje naloga.",
+    "setupScan": "Skenirajte ovaj QR kod aplikacijom ili unesite ključ.",
+    "setupTap": "Dodirnite dugme da biste dodali Glazecalc u aplikaciju za potvrdu identiteta ili menadžer lozinki na ovom telefonu.",
+    "showQr": "Prikaži QR kod, za podešavanje na drugom uređaju",
+    "setupScanOther": "Skenirajte ga aplikacijom za potvrdu identiteta na drugom uređaju.",
+    "qrAlt": "QR kod za dodavanje aplikacije Glazecalc u aplikaciju za potvrdu identiteta",
+    "key": "Ključ",
+    "copyKey": "Kopiraj ključ",
+    "openInApp": "Dodaj u aplikaciju za potvrdu identiteta na ovom uređaju",
+    "clipboardNote": "Kopirani tekst može ostati u istoriji vašeg privremenog skladišta i stići na vaše druge uređaje. Nalepite ga pravo u svoj menadžer lozinki, zatim obrišite istoriju privremenog skladišta.",
+    "setupCode": "Unesite {digits}-cifreni kod koji aplikacija sada prikazuje za Glazecalc",
+    "setupFinish": "Dovrši podešavanje",
+    "codesHeading": "Vaši kodovi za oporavak",
+    "codesText": "Čuvajte ih negde na bezbednom, kao što je vaš menadžer lozinki, ili ih odštampajte i držite uz svoja dokumenta. Ako ne možete da koristite svoju aplikaciju ili pristupni ključ, kod vas prijavljuje umesto toga. Svaki kod radi jednom. Prikazuju se samo sada.",
+    "print": "Štampaj kodove",
+    "printNote": "Svaki kod radi jednom. Čuvajte ovu stranicu negde na bezbednom.",
+    "download": "Preuzmi kao tekstualnu datoteku",
+    "copy": "Kopiraj kodove",
+    "copied": "Kopirano.",
+    "copyFailed": "Kopiranje nije uspelo. Označite tekst i kopirajte ga.",
+    "saved": "Sačuvao sam ih",
+    "fileTitle": "Glazecalc kodovi za oporavak za {email}",
+    "fileNote": "Svaki kod radi jednom. Čuvajte ovu datoteku negde na bezbednom."
+  },
+  "export": {
+    "heading": "Preuzmi moje podatke",
+    "text": "Sačuvajte kopiju svega što vaš nalog čuva kao jednu datoteku: vaše podatke, podešavanja, sirovine na zalihi, recepte, sirovine, dodatke, beleške, zapisnike pečenja, savete i korpu za otpatke. Ne uključuje vašu lozinku. Čuvajte datoteku na privatnom mestu, jer sadrži sve što ste sačuvali.",
+    "json": "Preuzmi sve (JSON)",
+    "csvText": "Ili sačuvajte tabelu samo svojih recepata ili samo svojih sirovina, za otvaranje u programima Excel, Numbers ili Sheets.",
+    "recipes": "Recepti (CSV)",
+    "materials": "Sirovine (CSV)"
+  },
+  "import": {
+    "heading": "Uvezi moje podatke",
+    "text": "Prenesite zapise iz Glazecalc datoteke podataka (JSON datoteke iz opcije Preuzmi moje podatke) na ovaj nalog: sa drugog naloga ili iz kopije koju ste sačuvali. Vidite šta sadrži pre nego što bilo šta bude dodato.",
+    "never": "Uvoze se samo zapisi i, ako izaberete, podešavanja, cene i sirovine na zalihi. Nikad nalog, njegov imejl, načini prijave, tokeni za pristup, veze za deljenje, istorija ili korpa za otpatke.",
+    "choose": "Izaberite Glazecalc datoteku podataka (.json)",
+    "tooBig": "Ova datoteka je veća od 20 MB, što je najviše koliko jedan uvoz može da primi.",
+    "notJson": "Ova datoteka ne može biti pročitana. Izaberite JSON datoteku iz opcije Preuzmi moje podatke.",
+    "previewFailed": "Ova datoteka nije mogla biti pročitana. Pokušajte ponovo.",
+    "previewHeading": "Šta ova datoteka sadrži",
+    "row": "{what}: {new} za dodavanje, {identical} već ovde (preskočeno), {similar} sa istim nazivom kao jedan od vaših",
+    "kinds": {
+      "recipes": "{count, plural, one {# recept} few {# recepta} other {# recepata}}",
+      "materials": "{count, plural, one {# sirovina} few {# sirovine} other {# sirovina}}",
+      "additives": "{count, plural, one {# dodatak} few {# dodatka} other {# dodataka}}",
+      "firing": "{count, plural, one {# zapisnik pečenja} few {# zapisnika pečenja} other {# zapisnika pečenja}}",
+      "notes": "{count, plural, one {# zapis u svesci} few {# zapisa u svesci} other {# zapisa u svesci}}",
+      "advice": "{count, plural, one {# savet} few {# saveta} other {# saveta}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# sastojak imenuje sirovinu koja nije u datoteci. Zadržava svoju analizu, ali više nije povezan sa sirovinom.} few {# sastojka imenuju sirovine koje nisu u datoteci. Zadržavaju svoju analizu, ali više nisu povezani sa sirovinom.} other {# sastojaka imenuje sirovine koje nisu u datoteci. Zadržavaju svoju analizu, ali više nisu povezani sa sirovinom.}}",
+      "firingLinkDropped": "{count, plural, one {# veza ka zapisniku pečenja koji nije u datoteci je izostavljena.} few {# veze ka zapisnicima pečenja koji nisu u datoteci su izostavljene.} other {# veza ka zapisnicima pečenja koji nisu u datoteci je izostavljeno.}}",
+      "noteUnlinked": "{count, plural, one {# zapis u svesci odnosi se na zapis koji nije u datoteci. Sačuvan je kao opšti zapis.} few {# zapisa u svesci odnose se na zapise koji nisu u datoteci. Sačuvani su kao opšti zapisi.} other {# zapisa u svesci odnosi se na zapise koji nisu u datoteci. Sačuvano je kao opšti zapisi.}}",
+      "keyDropped": "{count, plural, one {# cena ili sirovina na zalihi imenuje sirovinu koja nije u datoteci i izostavljena je.} few {# cene ili sirovine na zalihi imenuju sirovine koje nisu u datoteci i izostavljene su.} other {# cena ili sirovina na zalihi imenuje sirovine koje nisu u datoteci i izostavljeno je.}}"
+    },
+    "similarHeading": "Isti naziv, različit sadržaj",
+    "similarText": "Ovi imaju isti naziv kao zapis koji već imate, ali ne i isti sadržaj. Izaberite za svaki šta treba uraditi.",
+    "replaceNote": "Zameni stavlja verziju iz datoteke na mesto vaše. Vaša verzija ostaje u istoriji zapisa, tako da možete da se vratite na nju.",
+    "allBoth": "Zadrži oba za sve",
+    "allSkip": "Preskoči sve",
+    "allReplace": "Zameni sve",
+    "choiceBoth": "Zadrži oba",
+    "choiceSkip": "Preskoči",
+    "choiceReplace": "Zameni moje",
+    "yours": "Vaše: {title}",
+    "untitled": "Bez naziva",
+    "chooseEach": "Izaberite šta da se uradi sa svakim zapisom koji ima isti naziv kao jedan od vaših.",
+    "optionsHeading": "Takođe preuzmi iz datoteke",
+    "optPreferences": "{count, plural, one {# podešavanje, umesto mog} few {# podešavanja, umesto mojih} other {# podešavanja, umesto mojih}}",
+    "optPrices": "{count, plural, one {# cena sirovine; cena iz datoteke pobeđuje za sirovinu kojoj sam i ja odredio cenu} few {# cene sirovina; cena iz datoteke pobeđuje za sirovinu kojoj sam i ja odredio cenu} other {# cena sirovina; cena iz datoteke pobeđuje za sirovinu kojoj sam i ja odredio cenu}}",
+    "optShelf": "{count, plural, one {# sirovina na zalihi, dodata mojima} few {# sirovine na zalihi, dodate mojima} other {# sirovina na zalihi, dodato mojima}}",
+    "overLimit": "Ovo bi dodalo {count} zapisa, ali vaš nalog ima mesta za još {room}. Uklonite neke zapise ili preskočite neke od ovih.",
+    "nothingNew": "Sve iz ove datoteke je već ovde.",
+    "import": "Uvezi",
+    "cancel": "Izaberi drugu datoteku",
+    "importFailed": "Uvoz nije uspeo. Ništa nije uvezeno. Pokušajte ponovo.",
+    "problemRow": "{kind, select, recipes {Recept} materials {Sirovina} additives {Dodatak} firing {Zapisnik pečenja} notes {Zapis u svesci} advice {Savet} other {Zapis}} {number} {title}: {reason}",
+    "problemNotObject": "nije zapis",
+    "problemMissing": "nedostaje {field}",
+    "problemInvalid": "{field} nije ispravno",
+    "doneHeading": "Uvoz završen",
+    "doneRow": "{what}: {added} dodato, {replaced} zamenjeno, {skipped} preskočeno",
+    "undoText": "Ovaj uvoz možete poništiti do {date}. Poništavanje uklanja sve što je dodao, sa svim izmenama napravljenim na tim zapisima od tada, i vraća ono što je zamenio.",
+    "undo": "Poništi ovaj uvoz",
+    "undone": "Uvoz je poništen.",
+    "undoFailed": "Uvoz nije mogao biti poništen. Pokušajte ponovo.",
+    "again": "Uvezi drugu datoteku"
+  },
+  "trash": {
+    "heading": "Korpa za otpatke",
+    "text": "Ono što uklonite iz svoje sveske čeka u Korpi za otpatke 30 dana. Vratite to odatle ili obrišite zauvek.",
+    "open": "Otvori Korpu za otpatke"
+  },
+  "shared": {
+    "heading": "Podeljeni recepti",
+    "text": "Recepti koje delite putem veze, koje svako ko ima vezu može pročitati bez naloga. Veza se prikazuje samo jednom, kada se napravi, pa se ne može prikazati ovde. Da biste ponovo podelili recept, napravite novu vezu pod opcijom Više u receptu.",
+    "since": "Deli se od {date}",
+    "notesShown": "Beleške prikazane",
+    "notesHidden": "Beleške nisu prikazane",
+    "untitled": "Recept bez naziva",
+    "stop": "Prekini deljenje",
+    "stopName": "Prekini deljenje za {name}",
+    "stopped": "{name} više nije podeljen. Njegova veza više ne radi.",
+    "stopFailed": "To nije uspelo. Pokušajte ponovo.",
+    "fetchFailed": "Vaši podeljeni recepti nisu mogli biti učitani. Pokušajte ponovo.",
+    "none": "Ne delite nijedan recept."
+  },
+  "settings": {
+    "heading": "Podešavanja",
+    "intro": "Sačuvano uz vaš nalog, tako da važi na svakom uređaju.",
+    "saveFailed": "Podešavanje nije moglo biti sačuvano. Pokušajte ponovo.",
+    "language": {
+      "legend": "Jezik",
+      "help": "Jezik aplikacije, vodiča i vaših imejlova. Promena jezika otvara ovu stranicu na tom jeziku.",
+      "saved": "Sačuvano: {language}."
+    },
+    "region": {
+      "legend": "Gde radite",
+      "none": {
+        "label": "Nije izabrano",
+        "saved": "Sačuvano: nije izabran region; podrazumevane vrednosti prate vaš pregledač."
+      },
+      "saved": "Sačuvano: {region}.",
+      "help": "Sirovine koje se tamo prodaju, i podrazumevane vrednosti za brojeve, datume, temperature i kupe ispod. Dok ne izaberete, prate jezik vašeg pregledača."
+    },
+    "format": {
+      "legend": "Brojevi i datumi",
+      "auto": {
+        "label": "Kao moj jezik i region",
+        "saved": "Sačuvano: brojevi i datumi onako kako ih pišu vaš jezik i region."
+      },
+      "saved": "Sačuvano: brojevi i datumi kao za {language}.",
+      "help": "Kako se pišu brojevi i datumi: 12,345.6 ili 12.345,6, i redosled dana i meseca."
+    },
+    "calendar": {
+      "legend": "Kalendar",
+      "help": "Kalendar u kom se prikazuju datumi. Datumi koje unosite ostaju u gregorijanskom kalendaru.",
+      "gregory": {
+        "label": "Gregorijanski",
+        "saved": "Sačuvano: datumi se prikazuju u gregorijanskom kalendaru."
+      },
+      "buddhist": {
+        "label": "Tajlandska budistička era",
+        "saved": "Sačuvano: datumi se prikazuju u tajlandskoj budističkoj eri."
+      },
+      "japanese": {
+        "label": "Japanska era",
+        "saved": "Sačuvano: datumi se prikazuju u japanskim erama."
+      }
+    },
+    "digits": {
+      "legend": "Cifre",
+      "help": "Cifre kojima se prikazuju brojevi. Neki jezici imaju sopstvene, kao što su arapski, bengalski i hindi, a to gde se nalazite određuje koje su uobičajene. Brojeve možete unositi bilo kojima.",
+      "auto": {
+        "label": "Kako je uobičajeno tamo gde se nalazite",
+        "saved": "Sačuvano: cifre kao što je uobičajeno tamo gde se nalazite."
+      },
+      "western": {
+        "label": "Zapadne cifre, 0–9",
+        "saved": "Sačuvano: brojevi se prikazuju ciframa 0–9."
+      },
+      "native": {
+        "label": "Sopstvene cifre jezika, tamo gde ih ima",
+        "saved": "Sačuvano: brojevi se prikazuju sopstvenim ciframa jezika, tamo gde ih ima."
+      }
+    },
+    "decimalMark": {
+      "legend": "Unos količina",
+      "either": {
+        "label": "Zarez ili tačka za decimale",
+        "example": "12,5 ili 12.5",
+        "saved": "Sačuvano: količine se mogu unositi sa zarezom ili tačkom."
+      },
+      "comma": {
+        "label": "Zarez za decimale",
+        "saved": "Sačuvano: količine se unose sa zarezom za decimale."
+      },
+      "point": {
+        "label": "Tačka za decimale",
+        "saved": "Sačuvano: količine se unose sa tačkom za decimale."
+      },
+      "help": "Sa bilo kojim, količina kao što je 1.250 čita se onako kako su vaši brojevi napisani iznad."
+    },
+    "temperature": {
+      "legend": "Temperature",
+      "celsius": {
+        "label": "Celzijus",
+        "saved": "Sačuvano: temperature u °C."
+      },
+      "fahrenheit": {
+        "label": "Farenhajt",
+        "saved": "Sačuvano: temperature u °F."
+      },
+      "help": "Dok ne izaberete, ovo prati vaš region: °F u Sjedinjenim Državama, °C drugde."
+    },
+    "cones": {
+      "legend": "Pečenje",
+      "orton": {
+        "label": "Ortonove kupe",
+        "example": "kupa 04, kupa 6",
+        "saved": "Sačuvano: pečenje na Ortonove kupe."
+      },
+      "sk": {
+        "label": "SK kupe, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Sačuvano: pečenje na SK kupe."
+      },
+      "temperature": {
+        "label": "Temperatura, kao program regulatora peći",
+        "saved": "Sačuvano: pečenje po temperaturi."
+      },
+      "help": "Dok ne izaberete, ovo prati vaš region: Ortonove kupe u SAD, Ujedinjenom Kraljevstvu, Irskoj, Australiji i na Novom Zelandu, SK kupe u Japanu, temperatura u ostatku Evrope."
+    },
+    "density": {
+      "legend": "Gustoća glazure",
+      "sg": {
+        "label": "Relativna gustoća",
+        "saved": "Sačuvano: gustoća glazure kao relativna gustoća.",
+        "example": "rel. gustoća 1,45"
+      },
+      "baume": {
+        "label": "Stepeni Baumé, sa areometra",
+        "saved": "Sačuvano: gustoća glazure u stepenima Baumé."
+      },
+      "pint": {
+        "label": "Masa pinte, unce u britanskoj pinti",
+        "saved": "Sačuvano: gustoća glazure kao masa pinte."
+      },
+      "help": "Kako vodiči navode gustoću glazure. Dok ne izaberete, ovo prati vaš region: stepeni Baumé u Italiji i Japanu, relativna gustoća drugde."
+    },
+    "currency": {
+      "legend": "Valuta za cene",
+      "help": "Cene koje navedete za sirovine, i koliko košta smesa, izražene su u ovoj valuti. Promena valute ne preračunava cene koje ste već uneli. Dok ne izaberete, ovo prati vaš region.",
+      "saved": "Sačuvano: cene u {currency}.",
+      "notConverted": "Vaše sačuvane cene nisu preračunate: to su i dalje brojevi koje ste uneli."
+    },
+    "theme": {
+      "legend": "Svetlo ili tamno",
+      "system": {
+        "label": "Kako je ovaj uređaj podešen",
+        "saved": "Sačuvano: svetlo ili tamno kako je svaki uređaj podešen."
+      },
+      "light": {
+        "label": "Svetlo",
+        "saved": "Sačuvano: uvek svetlo."
+      },
+      "dark": {
+        "label": "Tamno",
+        "saved": "Sačuvano: uvek tamno."
+      },
+      "help": "Odštampani recepti su uvek crni na belom."
+    },
+    "palette": {
+      "legend": "Boje",
+      "saved": "Sačuvano: dugmad i veze u boji {palette}.",
+      "help": "Za dugmad, veze i kartice, nazvane po glazurama. Svaka se lako čita na svetloj i na tamnoj pozadini."
+    },
+    "weightUnit": {
+      "legend": "Mase za vaganje",
+      "grams": {
+        "label": "Grami",
+        "saved": "Sačuvano: mase za vaganje su u gramima."
+      },
+      "pounds": {
+        "label": "Funte i unce",
+        "saved": "Sačuvano: mase za vaganje su u funtama i uncama."
+      },
+      "help": "Za odštampane smese."
+    },
+    "gramPrecision": {
+      "legend": "Grami na odštampanim smesama",
+      "single": {
+        "label": "Na desetinku grama",
+        "saved": "Sačuvano: grami se prikazuju na desetinku."
+      },
+      "full": {
+        "label": "Puna preciznost",
+        "saved": "Sačuvano: grami se prikazuju u celosti, do 5 decimalnih mesta."
+      },
+      "help": "Na desetinku, količine ispod 10 g i dalje prikazuju stotinke (2,35 g), za bojila u malim probnim smesama."
+    },
+    "lead": {
+      "legend": "Olovo",
+      "off": {
+        "label": "Isključeno: nikad ne dodaj olovo u recept niti ga predlaži",
+        "saved": "Sačuvano: olovo se nikad ne dodaje u recept niti se predlaže."
+      },
+      "on": {
+        "label": "Uključeno: sirovine sa olovom mogu biti dodate i predložene",
+        "saved": "Sačuvano: sirovine sa olovom mogu biti dodate i predložene."
+      },
+      "help": "Olovo je otrovno pri udisanju ili gutanju i nakuplja se u telu, a olovna glazura može da ga otpusti u hranu i piće; nijedan proračun ne može reći da li pečeni predmet to čini. Kada je isključeno, recepti koji već sadrže olovo i dalje se otvaraju takvi kakvi jesu.",
+      "warning": "Koristite olovo samo kao fritu, nikad kao sirovi minijum, olovno belilo, žuto olovo ili gleđ. Mešajte ga mokro, nikad ga ne prskajte, nosite zaštitnu masku i čistite mokrim putem. Držite posuđe sa olovnom glazurom dalje od hrane i pića osim ako laboratorijsko ispitivanje otpuštanja metala iz pečenog predmeta nije prošlo.",
+      "turnOn": "Uključi olovo",
+      "keepOff": "Ostavi isključeno"
+    },
+    "englishTerms": {
+      "legend": "Engleski nazivi",
+      "off": {
+        "label": "Isključeno",
+        "saved": "Sačuvano: bez engleskih naziva."
+      },
+      "on": {
+        "label": "Prikaži engleski naziv iza ključnih pojmova",
+        "saved": "Sačuvano: engleski naziv se prikazuje iza ključnih pojmova."
+      },
+      "help": "Za čitanje engleskih izvora, kao što je Digitalfire, uz ovaj: ključni pojmovi dobijaju svoj engleski naziv u zagradama."
+    },
+    "notice": {
+      "legend": "Obaveštenje o prevodu",
+      "shown": {
+        "label": "Prikazano",
+        "saved": "Sačuvano: obaveštenje je prikazano."
+      },
+      "hidden": {
+        "label": "Skriveno",
+        "saved": "Sačuvano: obaveštenje je skriveno. Jedan njegov red ostaje u vodičima za bezbednost.",
+        "savedPlain": "Sačuvano: obaveštenje je skriveno. Jedan njegov red ostaje na vrhu svake stranice."
+      },
+      "help": "Napomena na vrhu svake stranice koja kaže da ju je prevela veštačka inteligencija, sa načinom da predložite ispravku."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Potvrdite svoj imejl",
+    "intro": "Pritisnite dugme da biste potvrdili ovu adresu.",
+    "confirm": "Potvrdi",
+    "incomplete": "Ovoj stranici je potrebna veza iz imejla za potvrdu, a ova je nepotpuna.",
+    "account": "Vaš nalog",
+    "signIn": "Prijavi se",
+    "failed": "Greška: adresa nije mogla biti potvrđena. Pokušajte ponovo."
+  },
+  "providers": {
+    "continueGoogle": "Nastavi pomoću Google-a",
+    "continueGithub": "Nastavi pomoću GitHub-a",
+    "continueMicrosoft": "Prijavi se pomoću Microsoft-a",
+    "failed": "Prijava nije uspela. Pokušajte ponovo.",
+    "heading": "Google, GitHub i Microsoft",
+    "intro": "Povežite Google, GitHub ili Microsoft nalog da biste se prijavljivali njime. Glazecalc čuva samo ID naloga od njega, nikad njegovo ime, sliku ili bilo šta drugo, a prijava u dva koraka i dalje traži svoj drugi korak.",
+    "passwordless": "Ovaj nalog nema lozinku. Da biste promenili imejl, prijavu u dva koraka ili načine prijave, ili obrisali nalog, potvrđujete da ste to vi ponovnom prijavom pomoću Google-a, GitHub-a ili Microsoft-a, kog god ste povezali. Možete i postaviti lozinku.",
+    "setPassword": "Pošalji mi imejlom vezu za postavljanje lozinke",
+    "setPasswordUnlinks": "Postavljanje lozinke pomoću veze poslate imejlom takođe prekida vezu sa Google-om, GitHub-om i Microsoft-om. Posle toga ih možete ponovo povezati.",
+    "setPasswordFailed": "Veza nije mogla biti poslata. Pokušajte ponovo.",
+    "confirmFirst": "Prvo potvrdite svoj imejl pomoću veze koju smo vam poslali, da biste povezali Google, GitHub ili Microsoft.",
+    "linkedOn": "Povezano dana {date}",
+    "notLinked": "Nije povezano",
+    "link": "Poveži {provider}",
+    "unlink": "Prekini vezu sa {provider}",
+    "linkFailed": "Povezivanje nije uspelo. Pokušajte ponovo.",
+    "reauthIntro": "Ovaj nalog nema lozinku, pa potvrdite da ste to vi ponovnom prijavom. Zatim napravite izmenu u roku od 5 minuta.",
+    "reauthButton": "Prijavi se ponovo pomoću {provider}",
+    "reauthHeld": "Ponovo ste se prijavili pomoću {provider}. U narednih 5 minuta možete napraviti jednu izmenu bez lozinke.",
+    "reauthFirst": "Prvo se ponovo prijavite pomoću jednog od dugmadi iznad.",
+    "reauthFailed": "Ponovna prijava nije mogla biti pokrenuta. Pokušajte ponovo."
+  },
+  "apps": {
+    "title": "Povezane aplikacije",
+    "lead": "Asistenti, skripte i aplikacije koje mogu pristupiti vašim zapisima. Pogledajte šta je svaka uradila, vratite ono što je premestila u Korpu za otpatke i zaustavite je kad god želite.",
+    "listHeading": "Vaše povezane aplikacije i tokeni za pristup",
+    "listLabel": "Povezane aplikacije i tokeni za pristup",
+    "makeToken": "Napravi token za pristup",
+    "none": "Ništa nije povezano sa vašim nalogom.",
+    "loadFailed": "Vaše povezane aplikacije nisu mogle biti učitane. Ponovo učitajte stranicu da biste pokušali ponovo.",
+    "kindToken": "Token za pristup",
+    "kindOauth": "Povezana aplikacija",
+    "clientHost": "Adresa aplikacije: {host}",
+    "redirectHost": "Vraća vas na: {host}",
+    "last90": "U poslednjih 90 dana:",
+    "nothingDone": "Ništa nije promenila u poslednjih 90 dana.",
+    "count": {
+      "create": "{count, plural, one {# zapis napravljen} few {# zapisa napravljena} other {# zapisa napravljeno}}",
+      "change": "{count, plural, one {# zapis izmenjen} few {# zapisa izmenjena} other {# zapisa izmenjeno}}",
+      "trash": "{count, plural, one {# zapis premešten u Korpu za otpatke} few {# zapisa premeštena u Korpu za otpatke} other {# zapisa premešteno u Korpu za otpatke}}",
+      "restore": "{count, plural, one {# zapis vraćen} few {# zapisa vraćena} other {# zapisa vraćeno}}",
+      "undo": "{count, plural, one {# izmena poništena} few {# izmene poništene} other {# izmena poništeno}}"
+    },
+    "action": {
+      "create": "Napravljeno",
+      "change": "Izmenjeno",
+      "trash": "Premešteno u Korpu za otpatke:",
+      "restore": "Vraćeno:",
+      "undo": "Poništena izmena za"
+    },
+    "show": "Prikaži detalje",
+    "hide": "Sakrij detalje",
+    "showNamed": "Prikaži detalje za {name}",
+    "hideNamed": "Sakrij detalje za {name}",
+    "loading": "Učitavanje...",
+    "detailFailed": "Detalji nisu mogli biti učitani. Pokušajte ponovo.",
+    "movedHeading": "Premešteno u Korpu za otpatke",
+    "movedNone": "Ništa što je premestila više nije u Korpi za otpatke.",
+    "putAllBack": "Vrati sve",
+    "activityHeading": "Šta je uradila",
+    "activityNone": "Ništa u poslednjih 90 dana.",
+    "older": "Prikaži starije",
+    "revokeQuestion": "Opozvati {name}? Odmah prestaje da radi.",
+    "revokeYes": "Da, opozovi",
+    "revokeAll": "Opozovi sve",
+    "revokeAllQuestion": "{count, plural, one {Opozvati # vezu koja još radi?} few {Opozvati sve # veze koje još rade?} other {Opozvati svih # veza koje još rade?}} Odmah prestaju da rade.",
+    "revokeFailed": "Greška: opoziv nije uspeo. Pokušajte ponovo.",
+    "restoreFailed": "Greška: zapisi nisu mogli biti vraćeni. Pokušajte ponovo.",
+    "selfDescribed": "samoopisana",
+    "selfDescribedNote": "Sama se registrovala, pa je njen naziv samo ono što kaže o sebi.",
+    "confirm": {
+      "heading": "Potvrdi pre izmena",
+      "intro": "Izaberite da li izmena od asistenta, aplikacije ili tokena za pristup čeka dok je ne odobrite ovde, dok ste prijavljeni. Ništa što zatraži ne menja se dok to ne uradite.",
+      "off": "Nikad ne pitaj",
+      "offHint": "Izmene se prave odmah. Svaka čuva zapis onakav kakav je bio, tako da je možete poništiti, a šta je svaka aplikacija uradila prikazuje se ispod.",
+      "removals": "Pitaj pre uklanjanja",
+      "removalsHintSite": "Premeštanje zapisa u Korpu za otpatke, uklanjanje sirovine sa zalihe ili uklanjanje zapisnika pečenja sa recepta čeka vaše odobrenje na ovom veb-sajtu.",
+      "all": "Pitaj pre svake izmene",
+      "allHint": "Svaki novi zapis, izmena, poništavanje i uklanjanje čeka vaše odobrenje na ovom veb-sajtu.",
+      "how": "Izmena koja čeka ima sopstvenu stranicu, za koju vam asistent ili skripta daje vezu. Čeka 30 minuta, zatim se ništa ne menja. Token za pristup napravljen sa opcijom „Izmene sa ovog tokena ne zahtevaju potvrdu” nikad se ne pita.",
+      "exempt": "Njegove izmene ne zahtevaju potvrdu.",
+      "saveFailed": "Greška: vaš izbor nije mogao biti sačuvan. Pokušajte ponovo."
+    }
+  },
+  "connect": {
+    "title": "Poveži aplikaciju sa svojim nalogom",
+    "loading": "Učitavanje...",
+    "loadFailed": "Ovaj zahtev za povezivanje aplikacije nije mogao biti učitan. Ponovo učitajte stranicu ili počnite ponovo u aplikaciji.",
+    "answerFailed": "Greška: vaš odgovor nije mogao biti poslat. Pokušajte ponovo.",
+    "toAccount": "Idi na svoj nalog",
+    "asking": "Ova aplikacija traži da se poveže sa vašim Glazecalc nalogom:",
+    "noName": "Aplikacija bez naziva",
+    "selfDescribed": "samoopisana",
+    "selfDescribedNote": "Sama se registrovala, pa je ovaj naziv samo ono što kaže o sebi. Glazecalc ga nije proverio.",
+    "account": "Prijavljeni ste kao {email}",
+    "appAddress": "Adresa aplikacije",
+    "checked": "(proverio Glazecalc)",
+    "answerTo": "Kuda ide vaš odgovor",
+    "ownComputer": "Vaš sopstveni računar",
+    "appOnDevice": "Aplikacija na vašem uređaju koja otvara {scheme} veze",
+    "loopbackWarning": "Ova aplikacija prima odgovor na vašem sopstvenom računaru. Dozvolite samo ako ste ovo sami pokrenuli, na ovom računaru, upravo sada.",
+    "loopbackWriteWarning": "Takođe traži da menja vaše zapise: svaki program na ovom računaru koji presretne odgovor mogao bi tada da ih menja.",
+    "appSchemeWarning": "Odgovor ide kojoj god aplikaciji na vašem uređaju koja otvara {scheme} veze. Ostatak te adrese se ne proverava, pa može izgledati kao bilo koji veb-sajt. Dozvolite samo ako ste ovo pokrenuli iz aplikacije kojoj verujete, upravo sada.",
+    "elsewhereWarning": "Adresa ove aplikacije je {app}, ali vaš odgovor ide na {answer}. Dozvolite samo ako ste to očekivali.",
+    "canHeading": "Šta može da radi",
+    "canRead": "Čita vaše recepte, svesku, sirovine, zalihu i podešavanja.",
+    "readOnly": "Ne može ništa da menja.",
+    "alsoWrite": "Dozvoli joj i da menja moje zapise",
+    "writeWarning": "Tada bi mogla da pravi i menja vaše zapise, i da ih premešta u Korpu za otpatke. Svaka izmena čuva verziju zapisa onakvu kakva je bila, tako da je možete poništiti. Možete je opozvati u bilo kom trenutku na stranici Povezane aplikacije.",
+    "privacy": "Ono što Glazecalc čuva o povezanim aplikacijama nalazi se u <privacy>obaveštenju o privatnosti</privacy>. Svoje aplikacije možete videti i opozvati na <apps>Povezane aplikacije</apps>.",
+    "allow": "Dozvoli",
+    "deny": "Ne dozvoli",
+    "sending": "Slanje vašeg odgovora aplikaciji..."
+  },
+  "tokens": {
+    "heading": "Tokeni za pristup",
+    "intro": "Token za pristup omogućava vašem AI asistentu ili skripti da čita recepte, sirovine, beleške i zapisnike pečenja na vašem nalogu i, ako izaberete, da ih menja. Svaki token prestaje da radi na dan koji izaberete, ili čim ga opozovete.",
+    "howTo": "Kako povezati AI asistenta",
+    "seeThem": "Vaši tokeni i povezane aplikacije, šta je svaka uradila i opcija Opozovi nalaze se na stranici Povezane aplikacije.",
+    "seeThemLink": "Otvori Povezane aplikacije",
+    "hint": "završava se na {hint}",
+    "readOnly": "Samo čitanje",
+    "readWrite": "Čitanje i izmene",
+    "created": "napravljen {date}",
+    "lastUsed": "poslednji put korišćen {date}",
+    "neverUsed": "nikad korišćen",
+    "expires": "ističe {date}",
+    "expiredOn": "istekao {date}",
+    "revokedOn": "opozvan {date}",
+    "revoke": "Opozovi",
+    "revokeNamed": "Opozovi {name}",
+    "revokeAll": "Opozovi sve tokene za pristup",
+    "revokeFailed": "Greška: token nije mogao biti opozvan. Pokušajte ponovo.",
+    "loadFailed": "Vaši tokeni za pristup nisu mogli biti učitani. Ponovo učitajte stranicu da biste pokušali ponovo.",
+    "createHeading": "Napravi token",
+    "name": "Naziv",
+    "nameHint": "Nešto po čemu ćete ga prepoznati, kao što je asistent ili računar za koji je namenjen.",
+    "nameCheck": "Dajte tokenu naziv od 1 do {most} karaktera.",
+    "expiry": "Prestaje da radi posle",
+    "days": "{count, plural, one {# dan} few {# dana} other {# dana}}",
+    "expiryHint": "Šaljemo vam imejl 7 dana pre nego što token prestane da radi.",
+    "expiryWriteHint": "{count, plural, one {Token koji može da menja vaše zapise prestaje da radi najkasnije posle # dana.} few {Token koji može da menja vaše zapise prestaje da radi najkasnije posle # dana.} other {Token koji može da menja vaše zapise prestaje da radi najkasnije posle # dana.}}",
+    "confirmEmailFirst": "Pre nego što možete da napravite token, potvrdite svoj imejl: otvorite vezu koju smo poslali na {email}. Obaveštavamo vas na toj adresi kada se napravi token i pre nego što prestane da radi.",
+    "resend": "Pošalji vezu za potvrdu ponovo",
+    "scopeNote": "Token može da čita vaše zapise, ali ne i da ih menja.",
+    "scope": "Šta može da radi",
+    "scopeWriteNote": "Token može i da čuva nove zapise, da ih menja i premešta u Korpu za otpatke. Svaka izmena čuva zapis onakav kakav je bio, tako da je možete poništiti, a ono što je token uradio nalazi se na stranici Povezane aplikacije i u opciji Preuzmi moje podatke. Izaberite ovo samo za asistenta ili skriptu kojoj verujete da menja vaše zapise.",
+    "confirmStep": "Da biste napravili token, potvrdite da ste to vi.",
+    "create": "Napravi token",
+    "failed": "Greška: token nije mogao biti napravljen. Pokušajte ponovo.",
+    "limit": "Imate {most} aktivnih tokena za pristup, najviše što nalog može da ima. Opozovite jedan da biste napravili drugi.",
+    "newHeading": "Kopirajte svoj novi token sada",
+    "newText": "Ovo je jedini put kada se prikazuje. Svako ko ga ima može da čita vaše zapise dok ne prestane da radi, zato ga čuvajte kao lozinku i dajte ga samo svom asistentu ili skripti.",
+    "newTextWrite": "Ovo je jedini put kada se prikazuje. Svako ko ga ima može da čita i menja vaše zapise dok ne prestane da radi, zato ga čuvajte kao lozinku i dajte ga samo svom asistentu ili skripti.",
+    "newLabel": "Vaš novi token za pristup",
+    "copy": "Kopiraj token",
+    "copied": "Kopirano.",
+    "copyFailed": "Kopiranje nije uspelo. Označite token i kopirajte ga sami.",
+    "done": "Kopirao sam ga",
+    "keptHeading": "Vaši tokeni za pristup i dalje rade",
+    "keptText": "{count, plural, one {Promena lozinke nije zaustavila vaš token za pristup. Ako ste je promenili zato što je možda neko drugi zna, opozovite i token.} few {Promena lozinke nije zaustavila vaša # tokena za pristup. Ako ste je promenili zato što je možda neko drugi zna, opozovite i njih.} other {Promena lozinke nije zaustavila vaših # tokena za pristup. Ako ste je promenili zato što je možda neko drugi zna, opozovite i njih.}}",
+    "keep": "Zadrži ih",
+    "signOutNote": "{count, plural, one {Takođe zauvek gasi vaš token za pristup.} few {Takođe zauvek gasi vaša # tokena za pristup.} other {Takođe zauvek gasi vaših # tokena za pristup.}}",
+    "noConfirm": "Izmene sa ovog tokena ne zahtevaju potvrdu",
+    "noConfirmHint": "Za skriptu koju sami pokrećete. Ako izaberete potvrđivanje izmena na stranici Povezane aplikacije, ovaj token se i dalje nikad ne pita. Ovo možete izabrati samo sada, kada se token pravi."
+  },
+  "confirm": {
+    "title": "Odobrite izmenu",
+    "lead": "Aplikacija povezana sa vašim nalogom traži da napravi ovu izmenu. Ništa se ne menja dok je ne odobrite.",
+    "from": "Zatražio {name}",
+    "fromToken": "token za pristup",
+    "fromConnectedApp": "povezana aplikacija",
+    "selfDescribed": "samoopisana",
+    "selfDescribedNote": "Sama se registrovala, pa je njen naziv samo ono što kaže o sebi. Glazecalc ga nije proverio.",
+    "asked": "Zatraženo {date}. Čeka do {time}, zatim se ništa ne menja.",
+    "removal": "Ovim se nešto uklanja: zapis ide u Korpu za otpatke, odakle ga možete vratiti 30 dana, ili sirovina silazi sa sirovina na zalihi.",
+    "check": "Odobrite samo ako ste vi zatražili ovu izmenu. Ako niste, odbijte je i opozovite aplikaciju na stranici Povezane aplikacije.",
+    "approve": "Odobri izmenu",
+    "decline": "Odbij",
+    "titleBefore": "Pre nego što ju je ova aplikacija izmenila, zvala se „{title}”.",
+    "untitled": "(bez naslova)",
+    "changedAgo": "{minutes, plural, =0 {Ova aplikacija ju je izmenila pre manje od jednog minuta.} one {Ova aplikacija ju je izmenila pre # minut.} few {Ova aplikacija ju je izmenila pre # minuta.} other {Ova aplikacija ju je izmenila pre # minuta.}}",
+    "now": "Sada:",
+    "after": "Posle izmene:",
+    "showAll": "Prikaži sve",
+    "showLess": "Prikaži manje",
+    "othersHeading": "{count, plural, one {Još # izmena čeka od {name}} few {Još # izmene čekaju od {name}} other {Još # izmena čeka od {name}}}",
+    "approveAllShown": "{count, plural, one {Odobri # izmenu od {name}} few {Odobri sve # izmene od {name}} other {Odobri svih # izmena od {name}}}",
+    "declineAll": "{count, plural, one {Odbij # izmenu od {name}} few {Odbij sve # izmene od {name}} other {Odbij svih # izmena od {name}}}",
+    "decided": "O ovoj izmeni je već odlučeno.",
+    "notFound": "Na ovoj adresi ne čeka nijedna izmena. Možda je već odobrena ili odbijena, ili je čekala duže od 30 minuta, ili je za drugi nalog.",
+    "signIn": "Prijavite se na Glazecalc nalogom za koji je izmena namenjena, zatim ponovo otvorite ovu vezu.",
+    "signInLink": "Prijavi se",
+    "loadFailed": "Izmena nije mogla biti učitana. Ponovo učitajte stranicu da biste pokušali ponovo.",
+    "failed": "Greška: vaš odgovor nije mogao biti poslat. Pokušajte ponovo.",
+    "apps": "Pogledajte svoje povezane aplikacije"
+  }
+}

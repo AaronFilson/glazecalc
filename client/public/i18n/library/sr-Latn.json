@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Unesite formulu običnim brojevima, kao što je {typed}: indeksi se prikazuju u donjem indeksu, {shown}. Da biste spojili delove formule, kao u {joined}, kopirajte ovu tačku:",
+    "relatedTo": "Povezano sa",
+    "notes": "Napomene",
+    "loi": "Gubitak žarenjem (LOI), %",
+    "molecularWeight": "Molekulska masa sirove formule (koristi se samo ako je LOI prazan)",
+    "formulaHeading": "Formula, nakon pečenja",
+    "oxideSelection": "Oksid",
+    "noOxide": "nema",
+    "addOxide": "Dodaj oksid na listu",
+    "formulaIn": "Ova formula je u",
+    "percent": "Procentima",
+    "molecular": "Molovima (jedinična)",
+    "amount": "količina",
+    "removeOxide": "Ukloni",
+    "removeOxideName": "Ukloni {oxide} iz formule",
+    "save": "Sačuvaj",
+    "elements": "Elementi",
+    "removeNote": "Sačuvani recepti čuvaju sopstvenu kopiju, pa se neće promeniti.",
+    "saveFailed": "Greška: zahtev ka serveru nije uspeo."
+  },
+  "material": {
+    "title": "Sirovine",
+    "lead": "Vaše sopstvene sirovine, unete kao hemijska formula ili oksidna analiza.",
+    "newHeading": "Dodaj sirovinu",
+    "name": "Naziv",
+    "rawFormula": "Sirova formula",
+    "weightsNote": "Ekvivalentna masa i masa nakon pečenja izračunavaju se iz formule i gubitka žarenjem kada sačuvate.",
+    "mineHeading": "Moje sirovine",
+    "none": "Još nema nijedne. Sirovine koje dodate ispod mogu ići u vaše recepte, pored standardnih.",
+    "rawFormulaColumn": "Sirova formula",
+    "standardHeading": "Standardne sirovine",
+    "fetchFailed": "Došlo je do greške pri preuzimanju podataka o sirovinama.",
+    "standardFetchFailed": "Došlo je do greške pri preuzimanju podataka o standardnim sirovinama.",
+    "saved": "Uspešno. Sirovina je dodata u bazu podataka."
+  },
+  "additive": {
+    "title": "Dodaci i bojila",
+    "lead": "Bojila i sredstva za zamućenje koja se mere povrh osnovnog recepta, kao što su oksid kobalta ili oksid kalaja. Recept može da ih izostavi iz Segerove formule ili da ih uračuna u nju.",
+    "newHeading": "Dodaj dodatak ili bojilo",
+    "name": "Naziv",
+    "formulaAsSold": "Formula, kako se prodaje",
+    "noChemistry": "Nema oksidnu analizu, kao što je komercijalni keramički pigment: izostavi iz Segerove formule",
+    "firedNote": "Unesite ono što daje glazuri nakon pečenja: crni oksid kobalta, {asSold}, jeste {fired} sa {loi}% gubitka žarenjem (LOI). Recept ga zatim može uračunati u Segerovu formulu.",
+    "mineHeading": "Moji dodaci i bojila",
+    "none": "Još nema nijednog. Dodaci koje dodate ispod mogu ići u vaše recepte, pored standardnih.",
+    "standardHeading": "Standardni dodaci",
+    "fetchFailed": "Došlo je do greške pri preuzimanju podataka o dodacima.",
+    "standardFetchFailed": "Došlo je do greške pri preuzimanju podataka o standardnim dodacima.",
+    "saved": "Uspešno. Dodatak je dodat u bazu podataka."
+  }
+}

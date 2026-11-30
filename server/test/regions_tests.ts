@@ -2590,6 +2590,31 @@ describe('round 18 phase 0 regions', () => {
   });
 });
 
+// Round 18 Wave 18a languages (docs/round-18-plan.md): Serbian Cyrillic & Latin, Albanian, and Haitian Creole, kept not live yet.
+describe('round 18 wave 18a languages', () => {
+  it('register sr, sr-Latn, sq and ht as not live, with plainNotice, groups and Serbian script tag matching', () => {
+    for (const code of ['sr', 'sr-Latn', 'sq', 'ht']) {
+      const lang = languages.languageFor(code);
+      expect(lang, code).to.include({ code, live: false, dir: 'ltr' });
+      expect(Boolean(lang?.reference), code).to.equal(false);
+    }
+    expect(Boolean(languages.languageFor('sr')?.plainNotice)).to.equal(false);
+    expect(Boolean(languages.languageFor('sr-Latn')?.plainNotice)).to.equal(false);
+    expect(languages.languageFor('sq')).to.include({ plainNotice: true });
+    expect(languages.languageFor('ht')).to.include({ plainNotice: true });
+
+    expect(groups.languageGroup('sr')).to.equal('europe');
+    expect(groups.languageGroup('sr-Latn')).to.equal('europe');
+    expect(groups.languageGroup('sq')).to.equal('europe');
+    expect(groups.languageGroup('ht')).to.equal('latin-america');
+
+    expect(languages.languageOfTag('sr-RS', ['sr', 'sr-Latn'])).to.equal('sr');
+    expect(languages.languageOfTag('sr-Cyrl', ['sr', 'sr-Latn'])).to.equal('sr');
+    expect(languages.languageOfTag('sr-Latn-RS', ['sr', 'sr-Latn'])).to.equal('sr-Latn');
+    expect(languages.languageOfTag('sr-ME', ['sr', 'sr-Latn'])).to.equal('sr-Latn');
+  });
+});
+
 // The Digits setting (docs/i18n-plan.md, Digits): each country's usual digits, as CLDR has them, named in the
 // format locale so that no browser's own CLDR decides them; 0–9, or the language's own, when chosen.
 describe('digits', () => {

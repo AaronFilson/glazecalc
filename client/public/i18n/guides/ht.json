@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Gid sa a montre pou kwit ak kòn, jan sa fikse nan Paramèt yo.",
+    "temperature": "Gid sa a montre pou kwit pa tanperati, jan sa fikse nan Paramèt yo.",
+    "showTemperature": "Montre li pou kwit pa tanperati",
+    "showCones": "Montre li pou kwit ak kòn",
+    "sk": "Gid sa a montre pou kwit ak kòn SK (JIS R 8101), jan sa fikse nan Paramèt yo.",
+    "showSk": "Montre li pou kwit ak kòn SK (JIS R 8101)",
+    "showOrton": "Montre li pou kwit ak kòn Orton"
+  },
+  "notTranslated": "Gid sa a poko tradui, kidonk li parèt an Anglè.",
+  "sectionInEnglish": "Seksyon sa a te chanje depi li te tradui, kidonk li parèt an Anglè jiskaske tradiksyon li mete ajou.",
+  "list": {
+    "title": "Gid",
+    "lead": "Gid nan langaj senp pou nouvo potye: depi kisa yon emay ye rive nan kwit li, ak kijan pou kenbe tout moun an sekirite pandan wout la.",
+    "note": "Gid sa yo rasanble sa fabrikan, ajans sekirite ak potye ki gen eksperyans pibliye, ak sous yo nan fen chak gid. Yo se yon pwen depa, pa yon ranplasman pou fich done sekirite materyèl ou yo, manyèl fou seramik ou oswa règ lokal yo.",
+    "glazingBasics": {
+      "title": "Prensip debaz emay seramik",
+      "text": "Kisa yon emay ye, kijan li fonn, ak chak mo ou ap rankontre sou yon resèt oswa yon sak, eksplike klè."
+    },
+    "makingAGlaze": {
+      "title": "Kijan pou fè yon emay",
+      "text": "Achte, sere, peze, melanje ak tamize yon emay, epi teste li ak kenbe dosye."
+    },
+    "safeMixing": {
+      "title": "Melanje ak sekirite epi vantilasyon",
+      "text": "Pousyè, respiratè, netwayaj, materyèl ki bezwen plis prekosyon, ak vantilasyon fou seramik la."
+    },
+    "homeSafety": {
+      "title": "Pa anpwazonnen fanmi ou",
+      "text": "Potri lakay ak timoun ak bèt: depo, pousyè, fou a, ak kisa pou fè si yon bagay vale."
+    },
+    "firing": {
+      "title": "Kwit yon fou seramik debaz",
+      "text": "Kòn, aparèy kontwòl mekanik fou ak bouton manyèl, ak pwogram pou kwison biskwit ak emay."
+    },
+    "learnWithJohnBritt": {
+      "title": "Aprann ak kou emay gratis John Britt la",
+      "text": "Kou videyo gratis li sou YouTube, inite pa inite, ak gid nou yo pou li ak egzèsis pou eseye nan Glazecalc. An Anglè."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Anseye kalkil emay",
+      "text": "6 sesyon pou yon klas oswa gwoup etid, soti nan echantiyon triyaksyal rive nan fòmil inite a travay nan tou de sans yo, ak fèy egzèsis pou enprime."
+    }
+  },
+  "more": "Plis gid",
+  "related": {
+    "heading": "Paj referans",
+    "cones": {
+      "title": "Tablo kòn",
+      "text": "Kòn Orton ak SK ak tanperati yo an °C ak °F, ak kote chak chif soti."
+    },
+    "materials": {
+      "title": "Materyèl estanda",
+      "text": "Chak materyèl nan bibliyotèk la ak analiz oksid li, kontribisyon fòmil inite li ak danje li yo."
+    },
+    "famous": {
+      "title": "Emay selèb",
+      "text": "Emay ki koni toupatou nan mond lan, chak fèt ak materyèl lokal tradisyonèl li yo, ak fòmil inite li ak yon vèsyon ak materyèl ki vann kote ou ye a."
+    }
+  },
+  "contents": "Sou paj sa a",
+  "poison": {
+    "numbersFor": "Nimewo pou",
+    "choose": "Chwazi peyi oswa rejyon ou",
+    "label": "Kiyès pou rele nan {region}",
+    "caption": "Kiyès pou rele nan {region} (nimewo verifye {date})",
+    "for": "Pou",
+    "call": "Rele",
+    "notes": "Orè ak nòt",
+    "emergency": "Yon ijans: san konesans, pa ka respire, kriz",
+    "poisonAdvice": "{who, select, children {Konsèy pou pwazon: {name} (timoun sèlman)} other {Konsèy pou pwazon: {name}}}",
+    "or": "oswa {number}",
+    "orCall": "oswa <link>{number}</link>",
+    "online": "Sou entènèt: <link>{name}</link>.",
+    "poisonAdviceNone": "Konsèy pou pwazon",
+    "noLine": "Nou pa t kapab konfime yon liy piblik pou pwazon isit la. Rele doktè ou, oswa nimewo ijans lan si li ijan.",
+    "medicalAdvice": "Konsèy medikal: {name}",
+    "animals": "Bèt: {name}",
+    "animalsNone": "Bèt",
+    "vet": "Rele veterinè ou.",
+    "checkedOn": "Verifye nan dat:",
+    "choosePrompt": "Chwazi peyi oswa rejyon ou pou wè kiyès pou rele la.",
+    "ministry": "Paj ministè sante a: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz pa pent enperyal ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Boutik nan",
+    "label": "Boutik nan {region}",
+    "caption": "Kèk boutik k ap vann matyè premyè emay nan {region} (verifye {date})",
+    "nearbyCaption": "Boutik lòt kote ki di yo livre nan {region} (verifye {date})",
+    "shop": "Boutik",
+    "sells": "Vann",
+    "packs": "Sak ki wè",
+    "seen": "Materyèl ki wè, sou non boutik la",
+    "what": {
+      "materials": "matyè premyè emay",
+      "frits": "frit",
+      "oxides": "oksid",
+      "stains": "pigman seramik",
+      "clays": "ajil",
+      "glazes": "emay tou pare",
+      "kilns": "fou seramik"
+    },
+    "none": "Nou pa jwenn okenn boutik k ap vann matyè premyè emay nan {region}.",
+    "unknown": "Nou poko chèche boutik nan {region}.",
+    "choosePrompt": "Chwazi peyi oswa rejyon ou pou wè boutik ki gen la."
+  },
+  "silica": {
+    "limitIn": "Limit nan",
+    "label": "Limit silis la nan {region}",
+    "caption": "Limit nan travay pou silis kristalin ki ka antre nan poumon nan {region}, yon mwayèn sou 8 èdtan (verifye {date})",
+    "captionControl": "Referans pou silis kristalin ki ka antre nan poumon nan lè yon zòn travay nan {region} (verifye {date})",
+    "both": "Kwatz ak kristobalit",
+    "freeSilica": "Silis lib",
+    "quartz": "Kwatz",
+    "cristobalite": "Kristobalit",
+    "actionLevel": "Nivo aksyon",
+    "formula": "Konsantrasyon kontwòl, kote Q se silis lib nan pousyè a, an %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Limit pou kwatz ki ka antre nan poumon, kote Q se silis (SiO₂) nan pousyè a, an %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kwatz, pou pousyè ki se tout kwatz",
+    "cristobaliteAll": "Kristobalit, pou pousyè ki se tout kristobalit",
+    "allFree": "Konsantrasyon kontwòl pou pousyè ki se tout silis lib",
+    "bandFromTo": "Pousyè ki gen {from}% rive {to}% silis lib (SiO₂)",
+    "bandOverTo": "Pousyè ki gen plis pase {from}% epi jiska {to}% silis lib",
+    "bandAbove": "Pousyè ki gen plis pase {from}% silis lib",
+    "untilDate": "Jiska {date}",
+    "fromDate": "Depi {date}",
+    "beforeFormula": "Limit pou pousyè ki ka antre nan poumon, kote Q se silis kristalin ladan l, an %",
+    "beforeAll": "Pou pousyè ki se tout silis kristalin",
+    "recommended": "Rekòmande pa {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Yon limit obligatwa.",
+      "indicative": "Yon limit endikatif: yon valè gid, pa yon plafon legal.",
+      "assessment": "Yon kritè evalyasyon, pa yon limit obligatwa.",
+      "control": "Yon konsantrasyon kontwòl (管理濃度): referans pou jije lè yon zòn travay soti nan mezi ki fèt la, pa yon limit sou sa yon sèl moun respire."
+    },
+    "setBy": "Fikse pa <link>{law}</link>.",
+    "from": "Li aplike depi {date}.",
+    "beforeSetBy": "Jiskaske lè sa a, limit la fikse pa <link>{law}</link>.",
+    "lowerThanEu": "Pi ba pase limit obligatwa EU a ki se {value} mg/m³.",
+    "sameAsEu": "Menm ak limit obligatwa EU a.",
+    "recommendedBy": "{abbr} ({by}) rekòmande valè sa a nan <link>{title}</link> li a. Li pa yon lwa.",
+    "respirators": "Mask pousyè isit la vann pa klas: {everyday} pou pousyè emay, oswa {higher} pou plis pwoteksyon (<link>klas ofisyèl yo</link>).",
+    "unknown": "Nou pa t kapab konfime limit nasyonal la nan {region}. Limit obligatwa EU a ki se {value} mg/m³ aplike nan chak eta manm.",
+    "noData": "Nou poko konfime limit la nan {region}.",
+    "statesLabel": "Limit ki fikse pa eta nan {region}",
+    "statesCaption": "Limit kèk eta fikse pou pousyè ki gen kwatz, kote Q se kwatz nan pousyè a, an %. Nou li yo sèlman nan kopi lòt moun pibliye, kidonk yo pa konfime (verifye {date}).",
+    "state": "Eta",
+    "respirableDust": "Pousyè ki ka antre nan poumon",
+    "totalDust": "Tout pousyè",
+    "cutOff": "Koupe nan kopi nou te li a",
+    "stateSetBy": "{area}: fikse pa <link>{law}</link>.",
+    "agency": "Òganis nasyonal pou sekirite nan travay: <link>{name}</link>.",
+    "agencySilica": "<link>Paj li sou silis</link>.",
+    "choosePrompt": "Chwazi peyi oswa rejyon ou pou wè limit li."
+  },
+  "food": {
+    "rulesIn": "Règ nan",
+    "label": "Limit pou pyès seramik nan {region}",
+    "caption": "Sa yon pyès kwit ka degaje nan tès legal la, nan {region} (verifye {date})",
+    "article": "Kalite pyès",
+    "lead": "Plon",
+    "cadmium": "Kadmyòm",
+    "category": {
+      "flat": "Pyès ki pa ka ranpli, oswa ki pa pi fon pase 25 mm",
+      "fillable": "Lòt pyès ki ka ranpli",
+      "cooking": "Istansil pou kwit manje nenpòt gwosè, ak resipyan anbalaj ak depo ki depase 3 L",
+      "rimBand": "Bò yon pyès pou bwè ladan l: yon bann 2 cm, andedan ak deyò",
+      "rimArticle": "Bò yon pyès pou bwè ladan l: yon bann 20 mm deyò bò anwo a, pa pyès",
+      "flatware": "Pyès plat, pa pi fon pase 25 mm",
+      "smallHollow": "Ti pyès fon, anba 1.1 L, lòt pase tas ak gòd",
+      "cups": "Tas ak gòd",
+      "largeHollow": "Gwo pyès fon, 1.1 L oswa plis, lòt pase krich",
+      "pitchers": "Krich",
+      "auSmall": "Tas, gòd, krich, bòl, teyè ak lòt veso tab anba 1100 mL",
+      "auLarge": "Menm bagay yo, 1100 mL oswa plis",
+      "auPlates": "Asyèt, soukoup ak veso tab sanblab",
+      "auCooking": "Istansil pou kwit manje",
+      "jpFlat": "Pyès ki pa ka ranpli, oswa ki gen mwens pase 2.5 cm pwofondè",
+      "jpSmall": "Lòt pyès anba 1.1 L, ki pa pou kwit manje",
+      "jpLarge": "Lòt pyès soti nan 1.1 L pou rive anba 3 L, ki pa pou kwit manje",
+      "jpStorage": "Lòt pyès 3 L oswa plis, ki pa pou kwit manje",
+      "jpCooking": "Istansil pou kwit manje, 2.5 cm pwofondè oswa plis",
+      "krFlat": "Pyès ki pa ka ranpli, oswa ki gen mwens pase 2.5 cm pwofondè",
+      "krSmall": "Lòt pyès ki ka ranpli, anba 1.1 L",
+      "krMedium": "Lòt pyès ki ka ranpli, soti nan 1.1 L pou rive anba 3 L",
+      "krStorage": "Lòt pyès ki ka ranpli, 3 L oswa plis",
+      "krCooking": "Istansil pou kwit manje, pou chofe manje",
+      "twFlat": "Pyès ki pa ka ranpli, oswa ki pa plis pase 2.5 cm pwofondè",
+      "twSmall": "Pyès ki gen plis pase 2.5 cm pwofondè, jiska 1.1 L",
+      "twLarge": "Pyès ki gen plis pase 2.5 cm pwofondè, plis pase 1.1 L",
+      "myFlat": "Pyès plat",
+      "mySmall": "Ti pyès fon",
+      "myLarge": "Gwo pyès fon",
+      "myCooking": "Istansil pou kwit manje",
+      "idFlat": "Pyès ki pa gen plis pase 25 mm pwofondè andedan",
+      "idSmall": "Pyès ki gen plis pase 25 mm pwofondè andedan, anba 1100 mL",
+      "idLarge": "Pyès ki gen plis pase 25 mm pwofondè andedan, 1100 mL oswa plis",
+      "thFlat": "Pyès ki pa gen plis pase 25 mm pwofondè",
+      "thSmall": "Pyès ki gen plis pase 25 mm pwofondè, anba 1.1 L",
+      "thLarge": "Pyès ki gen plis pase 25 mm pwofondè, 1.1 L oswa plis",
+      "thInfant": "Resipyan pou manje tibebe ki gen jiska 12 mwa",
+      "thCooking": "Istansil pou kwit manje, ki fèt pou sipòte chalè kwit",
+      "vnFlat": "Pyès ki pa fon, pou kenbe oswa kwit manje",
+      "vnSmall": "Pyès fon pou kenbe manje, anba 1100 mL",
+      "vnMedium": "Pyès fon pou kenbe manje, soti nan 1100 mL pou rive anba 3000 mL",
+      "vnStorage": "Pyès fon pou kenbe manje, 3000 mL oswa plis",
+      "vnCooking": "Pyès fon pou kwit manje",
+      "vnCups": "Tas ak ti bòl",
+      "cnFlat": "Pyès plat, 25 mm pwofondè oswa mwens",
+      "cnSmall": "Ti pyès fon, anba 1.1 L, lòt pase tas",
+      "cnLarge": "Gwo pyès fon, soti nan 1.1 L pou rive anba 3 L",
+      "cnStorage": "Bokal depo, 3 L oswa plis",
+      "cnCups": "Tas, pou dlo oswa bwason",
+      "cnCooking": "Istansil pou kwit manje, pou chofe manje",
+      "eaeuLarge": "Gwo pyès fon, 1.1 L oswa plis",
+      "eaeuStorage": "Veso depo fon"
+    },
+    "judged": {
+      "average": "mwayèn 6 pyès",
+      "each": "nenpòt youn nan 6",
+      "averageOf": "mwayèn {count} pyès",
+      "eachOf": "nenpòt youn nan {count}"
+    },
+    "euRules": "Règ EU yo aplike isit la.",
+    "law": "Fikse pa <link>{law}</link>.",
+    "inForce": "An vigè depi {date}.",
+    "atMost": "Yon pyès pase si li pa degaje plis pase limit la: lwa a di “nan maksimòm”.",
+    "ppm": "ppm isit la vle di miligram pa lit solisyon tès la (mg/L).",
+    "unknown": "Nou poko konfime règ yo nan {region}.",
+    "none": "Pa gen okenn lwa nan {region} ki fikse limit pou plon ak kadmyòm yon pyès kwit ka degaje (verifye {date}).",
+    "noneSource": "Sous: <link>{law}</link>.",
+    "choosePrompt": "Chwazi peyi oswa rejyon ou pou wè règ li yo."
+  },
+  "equivalents": {
+    "buyingIn": "Achte nan",
+    "label": "{library, select, US {Ekivalan ki vann nan US} UK {Ekivalan ki vann nan UK} EU {Ekivalan ki vann nan EU} JP {Ekivalan ki vann nan Japon} other {Ekivalan ki vann nan Ostrali ak Nouvèl Zelann}}",
+    "caption": "{library, select, US {Materyèl ki pa vann nan US, chak ak sa ki pi pwòch la ki vann la} UK {Materyèl ki pa vann nan UK, chak ak sa ki pi pwòch la ki vann la} EU {Materyèl ki pa vann nan EU, chak ak sa ki pi pwòch la ki vann la} JP {Materyèl ki pa vann nan Japon, chak ak sa ki pi pwòch la ki vann la} other {Materyèl ki pa vann nan Ostrali ak Nouvèl Zelann, chak ak sa ki pi pwòch la ki vann la}}",
+    "material": "Nan yon resèt",
+    "soldIn": "Vann nan",
+    "closest": "{library, select, US {Pi pwòch ki vann nan US} UK {Pi pwòch ki vann nan UK} EU {Pi pwòch ki vann nan EU} JP {Pi pwòch ki vann nan Japon} other {Pi pwòch ki vann nan Ostrali ak Nouvèl Zelann}}",
+    "apart": "diferan de {grams} g pa 100 g",
+    "noneClose": "Anyen nan espas 15 g pa 100 g: konpare pa chimi.",
+    "loading": "Ap chaje bibliyotèk la…",
+    "failed": "Bibliyotèk la pa t kapab chaje. Eseye ankò pita.",
+    "choosePrompt": "Chwazi peyi oswa rejyon ou pou wè sa ki vann la."
+  },
+  "stull": {
+    "title": "Grafik Stull: silis kont alimin nan fòmil inite a",
+    "regions": {
+      "unfused": "pa fonn",
+      "matte": "mat",
+      "semi-matte": "semi-mat",
+      "bright": "briyan",
+      "underfired": "pa ase kwit",
+      "crazed": "fann fen"
+    },
+    "keyBright": "Liy pwentye: kote emay Stull yo te pi briyan.",
+    "keyCrazed": "Achire: kote yo te fann fen.",
+    "note": "Yon gid, pa yon prediksyon. R. T. Stull (Transactions of the American Ceramic Society, 1912) te kwit nan anviwon kòn 11 ak fondan yo fikse a 0.3 K₂O ak 0.7 CaO; lòt fondan ak kwison deplase zòn yo, epi yon emay ki mat sèlman paske li pa ase kwit ka toujou plase kòm briyan. Zòn yo se jan Glazecalc trase yo, dapre Glazy.",
+    "inGuide": "Silis (SiO₂) sou kote, soti nan anviwon 1 pou rive 7, ak alimin (Al₂O₃) anwo, soti nan 0 pou rive 1, tou de soti nan fòmil inite a. Kwen yo louvri soti agòch: pa fonn anwo agòch, apre sa mat, apre sa semi-mat. Pati ki pa gen lonbraj adwat yo a se briyan, epi liy pwentye ladan l lan se kote emay Stull yo te pi briyan. Pa ase kwit anba adwat, ak ti kras alimin ak anpil silis. Achire yo, ba sou grafik la ak sou bò gòch li, se kote tès li yo te fann fen."
+  }
+}
