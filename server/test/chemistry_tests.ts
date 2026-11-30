@@ -727,7 +727,11 @@ describe('glaze chemistry', () => {
         'Crocus martis',
         'Bentonit 57 (Carl Jäger / Bodmer Ton 507)',
         'Bentonita (Prodesco)',
-        'Bentonite Trubond (Miles, Queensland)'
+        'Bentonite Trubond (Miles, Queensland)',
+        'Darvan 7',
+        'Darvan 811',
+        'Sodium Silicate',
+        'Lignosulfonate (Additive A)'
       ];
       for (const additive of additives.filter((a) => a.region?.length)) {
         expect(named, additive.name + ' is sold everywhere').to.include(additive.name);

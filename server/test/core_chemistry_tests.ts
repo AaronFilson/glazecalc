@@ -5,7 +5,7 @@
 import { expect } from 'chai';
 import type { Host } from '../../lib/core/index.ts';
 import * as chemistry from '../../lib/core/chemistry/index.ts';
-import { OXIDES, CONES, LIMITS, STULL, DENSITIES, EXPANSION, POLICY } from '../../lib/catalog/index.ts';
+import { OXIDES, CONES, LIMITS, STULL, DENSITIES, EXPANSION, BODIES, POLICY } from '../../lib/catalog/index.ts';
 
 const HOST: Host = {
   oxides: OXIDES,
@@ -14,6 +14,7 @@ const HOST: Host = {
   stull: STULL,
   densities: DENSITIES,
   expansion: EXPANSION,
+  bodies: BODIES,
   policy: POLICY
 };
 
