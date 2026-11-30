@@ -2456,6 +2456,26 @@ describe('round 17 phase 0 regions', () => {
   });
 });
 
+// Round 17 Wave 17a languages (docs/round-17-plan.md): Azerbaijani, Burmese, and Khmer, kept not live yet.
+describe('round 17 wave 17a languages', () => {
+  it('register az, my and km as not live, with plainNotice, textDigits and picker groups', () => {
+    for (const code of ['az', 'my', 'km']) {
+      const lang = languages.languageFor(code);
+      expect(lang, code).to.include({ code, live: false, dir: 'ltr' });
+      expect(Boolean(lang?.reference), code).to.equal(false);
+    }
+    expect(Boolean(languages.languageFor('az')?.plainNotice)).to.equal(false);
+    expect(Boolean(languages.languageFor('az')?.textDigits)).to.equal(false);
+    expect(languages.languageFor('my')).to.include({ plainNotice: true, textDigits: true });
+    expect(languages.languageFor('km')).to.include({ plainNotice: true });
+    expect(Boolean(languages.languageFor('km')?.textDigits)).to.equal(false);
+
+    expect(groups.languageGroup('az')).to.equal('central-asia');
+    expect(groups.languageGroup('my')).to.equal('southeast-asia');
+    expect(groups.languageGroup('km')).to.equal('southeast-asia');
+  });
+});
+
 // The Digits setting (docs/i18n-plan.md, Digits): each country's usual digits, as CLDR has them, named in the
 // format locale so that no browser's own CLDR decides them; 0–9, or the language's own, when chosen.
 describe('digits', () => {

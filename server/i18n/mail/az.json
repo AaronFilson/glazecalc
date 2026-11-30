@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Glazecalc parolunuz dəyişdirildi",
+    "text": "{account} Glazecalc hesabının parolu indicə dəyişdirildi və daxil olmuş bütün cihazlardan çıxış edildi.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Siz deyilsinizsə, parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Glazecalc hesabınız üçün yeni e-poçt istənilib",
+    "text": "{account} Glazecalc hesabında indicə e-poçt dəyişikliyi istənilib. Yeni ünvana keçid göndərilib və dəyişiklik yalnız həmin keçid açıldıqda baş verir.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Siz deyilsinizsə, kimsə parolunuzu bilə bilər: onu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Glazecalc üçün yeni e-poçtunuzu təsdiqləyin",
+    "text": "Kimsə (ümid edirik siz) Glazecalc hesabı üçün e-poçt kimi {account} ünvanından istifadə etməyi istəyib.\n\nDəyişikliyi etmək üçün bu keçidi {hours} saat ərzində açın:\n\n{link}\n\nKeçid bir dəfə işləyir və daxil olmuş bütün cihazlardan çıxış ediləcək. Bunu siz istəməmisinizsə, bu e-poçtu nəzərə almayın; heç nə dəyişməyəcək.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "heç vaxt soruşma. Tətbiqlərdən və giriş tokenlərindən gələn dəyişikliklər dərhal edilir",
+    "removals": "yalnız silmələrdən əvvəl soruş: qeydi Zibil qutusuna köçürmək və ya xammalı əldə olan xammallardan çıxarmaq. Tətbiqlərdən və giriş tokenlərindən gələn digər dəyişikliklər dərhal edilir"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc indi tətbiqlər qeydlərinizi dəyişməzdən əvvəl daha az soruşur",
+    "text": "{account} Glazecalc hesabında dəyişikliklərdən əvvəl təsdiq parametri indicə belə təyin edilib: {choice}.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Onu Qoşulmuş tətbiqlər bölməsində {page} ünvanında görə və dəyişə bilərsiniz\n\nSiz deyilsinizsə, orada geri qaytarın, tanımadığınız hər hansı tətbiqi və ya tokeni ləğv edin və parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Glazecalc hesabınıza bir tətbiq qoşuldu",
+    "opening": "{date} tarixində saat {time} (UTC) radələrində {account} Glazecalc hesabına bir tətbiq qoşuldu.\n\n",
+    "named": "Tətbiq: \"{name}\"\n",
+    "checked": "Glazecalc tərəfindən yoxlanılan ünvanı: {host}\n",
+    "selfDescribed": "O özünü qeydiyyatdan keçirib, buna görə adı yalnız özü haqqında dediyidir.\n",
+    "answerAt": "Cavabı aldığı ünvan: {host}\n",
+    "loopback": "Cavabı qoşulduğu kompüterdə alır ({host}).\n",
+    "read": "\nHesabda saxlanılan reseptləri, dəftəri, xammalları, rəfi və parametrləri oxuya bilər. Heç nəyi dəyişə bilməz.\n\n",
+    "write": "\nHesabda saxlanılan reseptləri, dəftəri, xammalları, rəfi və parametrləri oxuya bilər və {days} gün ərzində onları dəyişə də bilər: qeydlər yarada, dəyişə və Zibil qutusuna köçürə bilər. Hər dəyişiklik qeydin əvvəlki versiyasını saxlayır, buna görə veb-saytda onu geri ala bilərsiniz.\n\n",
+    "closing": "Bunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Onun nə etdiyini {page} ünvanında görə və ləğv edə bilərsiniz\n\nSiz deyilsinizsə, orada ləğv edin və parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Glazecalc hesabınız silindi",
+    "text": "{account} Glazecalc hesabı onda saxlanılan hər şeylə birlikdə silindi: reseptlər, xammallar, bişirmələr, qeydlər və parametrlər. Bunu geri qaytarmaq olmur.\n\nSaytın ehtiyat nüsxələrindəki surətlər {days} gün ərzində ehtiyat nüsxələrin müddəti bitdikcə silinir.\n\nİstənilən vaxt yeni hesab yarada bilərsiniz.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "autentifikator tətbiqi",
+    "passkey": "\"{name}\" giriş açarı (passkey)"
+  },
+  "MFA_ADDED": {
+    "subject": "Glazecalc hesabınıza giriş addımı əlavə edildi",
+    "text": "{account} Glazecalc hesabına daxil olmaq üçün ikinci addım kimi indicə bu əlavə edildi: {method}.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Bərpa kodlarınızı təhlükəsiz yerdə saxlayın. Siz deyilsinizsə, kimsə parolunuzu bilə bilər: onu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Glazecalc hesabınızda iki addımlı giriş söndürüləcək",
+    "text": "Kimsə {account} Glazecalc hesabı üçün hər bir autentifikator tətbiqi, giriş açarı və bərpa kodu itirildiyi üçün iki addımlı girişin söndürülməsini istəyib.\n\n{date} tarixindən əvvəl privacy@glazecalcapp.com ünvanına yazmasanız, iki addımlı giriş həmin tarixdə söndürüləcək. Bundan sonra hesaba yalnız parol ilə daxil olmaq mümkün olacaq.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Siz deyilsinizsə, indi privacy@glazecalcapp.com ünvanına yazın və parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Glazecalc hesabınızda iki addımlı giriş söndürüldü",
+    "text": "{account} Glazecalc hesabında iki addımlı giriş indicə söndürüldü: bütün autentifikator tətbiqləri, giriş açarları və bərpa kodları silindi, daxil olmuş bütün cihazlardan çıxış edildi. İndi daxil olmaq üçün yalnız parol lazımdır.\n\nHesab səhifənizdə iki addımlı girişi yenidən aça bilərsiniz. Bunu siz istəməmisinizsə, parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Glazecalc hesabınızdan giriş addımı silindi",
+    "text": "{account} Glazecalc hesabından daxil olmaq üçün ikinci addım kimi bu indicə silindi: {method}. Əgər bu sonuncusu idisə, indi daxil olmaq üçün yalnız parol lazımdır.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Siz deyilsinizsə, parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Glazecalc hesabınıza yeni giriş üsulu əlavə edildi",
+    "text": "İndi {account} Glazecalc hesabına {provider} ilə daxil ola bilərsiniz.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Siz deyilsinizsə, {page} ünvanındakı hesab səhifənizdə onun əlaqəsini kəsin və parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Glazecalc hesabınızdan bir giriş üsulu silindi",
+    "text": "{provider} hesabı {account} Glazecalc hesabından ayrıldı və artıq ona daxil olmaq üçün istifadə edilə bilməz.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Siz deyilsinizsə, kimsə hesabınıza daxil olmuş ola bilər: parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Glazecalc hesabınız üçün yeni bərpa kodları",
+    "text": "{account} Glazecalc hesabı üçün indicə yeni bərpa kodları yaradıldı. Köhnə kodlar artıq işləmir.\n\nBunu siz etmisinizsə, yeni kodları təhlükəsiz yerdə saxlayın. Siz deyilsinizsə, parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Glazecalc hesabınızda bərpa kodu istifadə edildi",
+    "text": "{account} Glazecalc hesabı üçün bərpa kodlarından biri indicə istifadə edildi, buna görə bir daha işləməyəcək. Qalan istifadə olunmamış kodlar: {left}. Hesab səhifənizdə yeni kodlar yarada bilərsiniz: {page}\n\nBunu siz etməmisinizsə, kimsə parolunuzu və kodlarınızı əldə etmiş ola bilər: parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Glazecalc parolunuzu sıfırlayın",
+    "text": "Kimsə (ümid edirik siz) {account} Glazecalc hesabının parolunu sıfırlamağı istəyib.\n\nYeni parol seçmək üçün bu keçidi {minutes} dəqiqə ərzində açın:\n\n{link}\n\nKeçid bir dəfə işləyir. Bunu siz istəməmisinizsə, bu e-poçtu nəzərə almayın; parolunuz eyni qalır.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Glazecalc parolunuz dəyişdirildi",
+    "opening": "{account} Glazecalc hesabının parolu indicə sıfırlandı və daxil olmuş bütün cihazlardan çıxış edildi.\n\n",
+    "stopped": "Köhnə parolun başqa birində olması ehtimalına qarşı sıfırlama bunları da dayandırdı:\n\n",
+    "tokens": "- Saxlanılan işlərinizə çata bilən giriş tokenləri və qoşulmuş tətbiqlər ({count}). Hələ də birinə ehtiyacınız varsa, {page} ünvanındakı hesab səhifənizdə yeni token yaradın\n",
+    "providers": "- {providers} ilə giriş — onu {page} ünvanındakı hesab səhifənizdə yenidən əlaqələndirə bilərsiniz\n",
+    "shareLinks": "- Reseptləri paylaşmaq üçün yaratdığınız keçidlər. Hər reseptdən yenilərini yarada bilərsiniz.\n",
+    "closing": "\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Siz deyilsinizsə, parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Kimsə Glazecalc parolunuzu daxil etdi, lakin girişi tamamlamadı",
+    "text": "Kimsə {account} Glazecalc hesabı üçün düzgün parolu daxil etdi, lakin girişin ikinci addımını tamamlamadı. İkinci addımınız onları kənarda saxladı.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Siz deyilsinizsə, kimsə parolunuzu bilir: onu dərhal dəyişin. Onu {forgot} ünvanında sıfırlaya bilərsiniz\n\nAutentifikator tətbiqindən 10 yanlış koddan sonra kodlar bir saatlığa rədd edilir; daha 10 yanlış koddan sonra bir günlüyə; daha sonra isə hər dəfə bir həftəliyə. Kodlar rədd edildiyi müddətdə giriş açarı (passkey) və ya bərpa kodu yenə də işləyir. Parolunuzu e-poçtla sıfırlamaq həmin şəxsi kənarda saxlayır: başladığı bütün girişlər bitir, bildiyi parol işləməyi dayandırır və kodlar yenidən işləyir.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Glazecalc hesabınız üçün bir giriş tokeninin müddəti tezliklə bitir",
+    "text": "{account} Glazecalc hesabındakı \"{name}\" adlı giriş tokeni {date} tarixində işləməyi dayandırır.\n\nOnu hələ də istifadə edirsinizsə, həmin tarixdən əvvəl {page} ünvanında yeni token yaradın və köhnəsinin əvəzinə köməkçinizə və ya skriptinizə verin. Artıq istifadə etmirsinizsə, heç nə etməyə ehtiyac yoxdur.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Glazecalc hesabınız üçün yeni giriş tokeni",
+    "text": "{account} Glazecalc hesabı üçün indicə \"{name}\" adlı giriş tokeni yaradıldı. O, {date} tarixinə qədər hesabda saxlanılan reseptləri, xammalları, qeydləri və bişirmə jurnallarını oxuya bilər.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Tokenlərinizi {page} ünvanında görə və ləğv edə bilərsiniz\n\nSiz deyilsinizsə, orada ləğv edin və parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Glazecalc qeydlərinizi dəyişə bilən yeni giriş tokeni",
+    "text": "{account} Glazecalc hesabı üçün indicə \"{name}\" adlı giriş tokeni yaradıldı. O, {date} tarixinə qədər hesabda saxlanılan reseptləri, xammalları, qeydləri və bişirmə jurnallarını oxuya, dəyişə və Zibil qutusuna köçürə bilər. Etdiyi hər dəyişiklik qeydin əvvəlki versiyasını saxlayır, buna görə veb-saytda onu geri ala bilərsiniz.\n\nBunu siz etmisinizsə, başqa heç nə etməyə ehtiyac yoxdur. Tokenlərinizi {page} ünvanında görə və ləğv edə bilərsiniz\n\nSiz deyilsinizsə, orada ləğv edin və parolunuzu dərhal {forgot} ünvanında sıfırlayın\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Glazecalc üçün e-poçtunuzu təsdiqləyin",
+    "text": "Kimsə (ümid edirik siz) {account} ünvanı ilə Glazecalc hesabı yaradıb.\n\nBu ünvanın sizə aid olduğunu təsdiqləmək üçün bu keçidi {hours} saat ərzində açın:\n\n{link}\n\nKeçid bir dəfə işləyir. Siz hesab yaratmamısınızsa, bu e-poçtu nəzərə almayın; siz istəmədikcə sizə başqa heç nə göndərilməyəcək.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

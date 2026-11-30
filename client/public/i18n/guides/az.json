@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Bu bələdçi Parametrlərdə təyin edildiyi kimi konuslara görə bişirmə üçün göstərilir.",
+    "temperature": "Bu bələdçi Parametrlərdə təyin edildiyi kimi temperatur üzrə bişirmə üçün göstərilir.",
+    "showTemperature": "Temperatur üzrə bişirmə üçün göstər",
+    "showCones": "Konuslara görə bişirmə üçün göstər",
+    "sk": "Bu bələdçi Parametrlərdə təyin edildiyi kimi SK konuslarına (JIS R 8101) görə bişirmə üçün göstərilir.",
+    "showSk": "SK konuslarına (JIS R 8101) görə bişirmə üçün göstər",
+    "showOrton": "Orton konuslarına görə bişirmə üçün göstər"
+  },
+  "notTranslated": "Bu bələdçi hələ tərcümə edilməyib, buna görə ingilis dilində göstərilir.",
+  "sectionInEnglish": "Bu bölmə tərcümə edildikdən sonra dəyişib, buna görə tərcüməsi yenilənənə qədər ingilis dilində göstərilir.",
+  "list": {
+    "title": "Bələdçilər",
+    "lead": "Yeni dulusçular üçün sadə dildə bələdçilər: şirin nə olduğundan onu bişirməyə və bu yolda hər kəsi təhlükəsiz saxlamağa qədər.",
+    "note": "Bu bələdçilər istehsalçıların, təhlükəsizlik qurumlarının və təcrübəli dulusçuların dərc etdiyi məlumatları toplayır; mənbələr hər birinin sonunda göstərilib. Bunlar başlanğıc nöqtəsidir, xammallarınızın təhlükəsizlik məlumat vərəqlərini, kürənizin təlimatını və ya yerli qaydaları əvəz etmir.",
+    "glazingBasics": {
+      "title": "Şirləmənin əsas prinsipləri",
+      "text": "Şirin nə olduğu, necə əridiyi və reseptdə və ya kisə üzərində qarşılaşacağınız hər bir sözün izahı."
+    },
+    "makingAGlaze": {
+      "title": "Şir necə hazırlanır",
+      "text": "Şirin alınması, saxlanması, çəkilməsi, qarışdırılması və ələnməsi, sonra sınaqdan keçirilməsi və qeydlərin aparılması."
+    },
+    "safeMixing": {
+      "title": "Təhlükəsiz qarışdırma və ventilyasiya",
+      "text": "Toz, respiratorlar, təmizlik, ən çox diqqət tələb edən xammallar və kürənin ventilyasiyası."
+    },
+    "homeSafety": {
+      "title": "Ailənizi zəhərləməyin",
+      "text": "Uşaqlar və ev heyvanları olan evdə keramika: saxlama, toz, kürə və nə isə udularsa nə etməli."
+    },
+    "firing": {
+      "title": "Sadə kürədə bişirmə",
+      "text": "Konuslar, Kiln-Sitter və əl açarları, biskvit və şirli bişirmə qrafikləri ilə."
+    },
+    "learnWithJohnBritt": {
+      "title": "Con Brittin pulsuz şir kursu ilə öyrənin",
+      "text": "Onun YouTube-dakı pulsuz video kursu, bölmə-bölmə, oxumaq üçün bələdçilərimiz və Glazecalc-da sınamaq üçün tapşırıqlarla. İngilis dilində."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Şir hesablamasının tədrisi",
+      "text": "Sinif və ya öyrənmə qrupu üçün 6 dərs — üçkomponentli lövhələrdən hər iki tərəfə hesablanan vahid formuluna qədər, çap üçün iş vərəqləri ilə."
+    }
+  },
+  "more": "Daha çox bələdçi",
+  "related": {
+    "heading": "İstinad səhifələri",
+    "cones": {
+      "title": "Konus cədvəli",
+      "text": "°C və °F ilə temperaturları və hər rəqəmin haradan gəldiyi ilə Orton və SK konusları."
+    },
+    "materials": {
+      "title": "Standart xammallar",
+      "text": "Kitabxanadakı hər xammal — oksid analizi, vahid formula töhfəsi və təhlükələri ilə."
+    },
+    "famous": {
+      "title": "Məşhur şirlər",
+      "text": "Dünyada tanınan şirlər — hər biri ənənəvi yerli xammallarından, vahid formulu və işlədiyiniz bölgədə satılan xammallardan hazırlanmış variantı ilə."
+    }
+  },
+  "contents": "Bu səhifədə",
+  "poison": {
+    "numbersFor": "Nömrələr bölgə üzrə:",
+    "choose": "Bölgənizi seçin",
+    "label": "{region} bölgəsində kimə zəng etməli",
+    "caption": "{region} bölgəsində kimə zəng etməli (nömrələr yoxlanılıb: {date})",
+    "for": "Nə üçün",
+    "call": "Zəng edin",
+    "notes": "Saatlar və qeydlər",
+    "emergency": "Təcili hal: huşunu itirib, nəfəs almır, qıcolma var",
+    "poisonAdvice": "{who, select, children {Zəhərlənmə üzrə məsləhət: {name} (yalnız uşaqlar)} other {Zəhərlənmə üzrə məsləhət: {name}}}",
+    "or": "və ya {number}",
+    "orCall": "və ya <link>{number}</link>",
+    "online": "Onlayn: <link>{name}</link>.",
+    "poisonAdviceNone": "Zəhərlənmə üzrə məsləhət",
+    "noLine": "Burada ictimai zəhərlənmə qaynar xəttini təsdiqləyə bilmədik. Həkiminizə və ya təcili haldırsa təcili yardım nömrəsinə zəng edin.",
+    "medicalAdvice": "Tibbi məsləhət: {name}",
+    "animals": "Heyvanlar: {name}",
+    "animalsNone": "Heyvanlar",
+    "vet": "Baytarınıza zəng edin.",
+    "checkedOn": "Yoxlanılma tarixi:",
+    "choosePrompt": "Orada kimə zəng edəcəyinizi görmək üçün bölgənizi seçin.",
+    "ministry": "Səhiyyə nazirliyinin səhifəsi: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "imperiya pinti üzrə {value} oz ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Mağazaların yerləşdiyi bölgə:",
+    "label": "{region} bölgəsindəki mağazalar",
+    "caption": "{region} bölgəsində xammal satan bəzi mağazalar (yoxlanılıb: {date})",
+    "nearbyCaption": "{region} bölgəsinə çatdırılma etdiyini bildirən digər bölgə mağazaları (yoxlanılıb: {date})",
+    "shop": "Mağaza",
+    "sells": "Satır",
+    "packs": "Görülən qablaşdırmalar",
+    "seen": "Mağazanın adları ilə görülən xammallar",
+    "what": {
+      "materials": "şir xammalları",
+      "frits": "frittalar",
+      "oxides": "oksidlər",
+      "stains": "piqmentlər",
+      "clays": "gil",
+      "glazes": "hazır şirlər",
+      "kilns": "kürələr"
+    },
+    "none": "{region} bölgəsində şir xammalı satan mağaza tapmadıq.",
+    "unknown": "{region} bölgəsində mağazalar üçün hələ axtarış aparmamışıq.",
+    "choosePrompt": "Oradakı mağazaları görmək üçün bölgənizi seçin."
+  },
+  "silica": {
+    "limitIn": "Hədd bölgə üzrə:",
+    "label": "{region} bölgəsində silisium dioksid həddi",
+    "caption": "{region} bölgəsində nəfəs yollarına daxil olan kristallik silisium dioksid üçün iş yeri həddi, 8 saatlıq ortalama (yoxlanılıb: {date})",
+    "captionControl": "{region} bölgəsində iş sahəsinin havasında nəfəs yollarına daxil olan kristallik silisium dioksid üçün ölçü meyarı (yoxlanılıb: {date})",
+    "both": "Kvars və kristobalit",
+    "freeSilica": "Sərbəst silisium dioksid",
+    "quartz": "Kvars",
+    "cristobalite": "Kristobalit",
+    "actionLevel": "Tədbir səviyyəsi",
+    "formula": "Nəzarət konsentrasiyası, burada Q tozdakı sərbəst silisium dioksiddir, %-lə",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Nəfəs yollarına daxil olan kvars üçün hədd, burada Q tozdakı silisium dioksiddir (SiO₂), %-lə",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kvars, tamamı kvars olan toz üçün",
+    "cristobaliteAll": "Kristobalit, tamamı kristobalit olan toz üçün",
+    "allFree": "Tamamı sərbəst silisium dioksid olan toz üçün nəzarət konsentrasiyası",
+    "bandFromTo": "{from}%-dən {to}%-ə qədər sərbəst silisium dioksid (SiO₂) olan toz",
+    "bandOverTo": "{from}%-dən çox və {to}%-ə qədər sərbəst silisium dioksid olan toz",
+    "bandAbove": "{from}%-dən çox sərbəst silisium dioksid olan toz",
+    "untilDate": "{date} tarixinə qədər",
+    "fromDate": "{date} tarixindən",
+    "beforeFormula": "Nəfəs yollarına daxil olan toz üçün hədd, burada Q tərkibindəki kristallik silisium dioksiddir, %-lə",
+    "beforeAll": "Tamamı kristallik silisium dioksid olan toz üçün",
+    "recommended": "{abbr} tərəfindən tövsiyə olunur",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Məcburi hədd.",
+      "indicative": "Göstərici hədd: hüquqi üst sərhəd deyil, istiqamətverici dəyərdir.",
+      "assessment": "Qiymətləndirmə meyarı, məcburi hədd deyil.",
+      "control": "Nəzarət konsentrasiyası (管理濃度): bir şəxsin nəfəs aldığına qoyulan hədd deyil, iş sahəsinin havasını ölçmələr əsasında qiymətləndirmək üçün meyardır."
+    },
+    "setBy": "<link>{law}</link> ilə müəyyən edilib.",
+    "from": "{date} tarixindən tətbiq olunur.",
+    "beforeSetBy": "O vaxta qədər hədd <link>{law}</link> ilə müəyyən edilir.",
+    "lowerThanEu": "Aİ-nin {value} mg/m³ məcburi həddindən aşağıdır.",
+    "sameAsEu": "Aİ-nin məcburi həddi ilə eynidir.",
+    "recommendedBy": "{abbr} ({by}) bu dəyəri öz <link>{title}</link> sənədində tövsiyə edir. Bu, qanun deyil.",
+    "respirators": "Burada toz maskaları sinfə görə satılır: şir tozu üçün {everyday} və ya daha yüksək qoruma üçün {higher} (<link>rəsmi siniflər</link>).",
+    "unknown": "{region} bölgəsində milli həddi təsdiqləyə bilmədik. Hər bir üzv dövlətdə Aİ-nin {value} mg/m³ məcburi həddi tətbiq olunur.",
+    "noData": "{region} bölgəsindəki həddi hələ təsdiqləməmişik.",
+    "statesLabel": "{region} bölgəsində ştatlar tərəfindən müəyyən edilmiş hədlər",
+    "statesCaption": "Bəzi ştatların tərkibində kvars olan toz üçün müəyyən etdiyi hədlər (Q tozdakı kvarsdır, %-lə). Bunları yalnız başqalarının dərc etdiyi surətlərdə oxuduğumuz üçün təsdiqlənməyib (yoxlanılıb: {date}).",
+    "state": "Ştat",
+    "respirableDust": "Nəfəsalınan toz",
+    "totalDust": "Ümumi toz",
+    "cutOff": "Oxuduğumuz surətdə kəsilib",
+    "stateSetBy": "{area}: <link>{law}</link> ilə müəyyən edilib.",
+    "agency": "İş yerində təhlükəsizlik üzrə milli qurum: <link>{name}</link>.",
+    "agencySilica": "Onun <link>silisium dioksid səhifəsi</link>.",
+    "choosePrompt": "Həddini görmək üçün bölgənizi seçin."
+  },
+  "food": {
+    "rulesIn": "Qaydalar bölgə üzrə:",
+    "label": "{region} bölgəsində keramika məmulatları üçün hədlər",
+    "caption": "{region} bölgəsində bişmiş məmulatın qanuni sınaqda buraxa biləcəyi miqdar (yoxlanılıb: {date})",
+    "article": "Məmulatın növü",
+    "lead": "Qurğuşun",
+    "cadmium": "Kadmium",
+    "category": {
+      "flat": "Doldurula bilməyən və ya dərinliyi 25 mm-dən çox olmayan məmulatlar",
+      "fillable": "Doldurula bilən digər məmulatlar",
+      "cooking": "İstənilən ölçüdə bişirmə qabları və 3 L-dən böyük qablaşdırma və saxlama qabları",
+      "rimBand": "İçmək üçün məmulatın kənarı: içəridən və xaricdən 2 cm zolaq",
+      "rimArticle": "İçmək üçün məmulatın kənarı: üst qırağın xaricində 20 mm zolaq, hər məmulat üzrə",
+      "flatware": "Dayaz qablar, dərinliyi 25 mm-dən çox olmayan",
+      "smallHollow": "Kiçik dərin qablar, 1,1 L-dən az, fincan və bardaqlar istisna olmaqla",
+      "cups": "Fincanlar və bardaqlar",
+      "largeHollow": "Böyük dərin qablar, 1,1 L və ya daha çox, dolçalar istisna olmaqla",
+      "pitchers": "Dolçalar",
+      "auSmall": "1100 mL-dən az olan fincanlar, bardaqlar, dolçalar, kasalar, çaydanlar və digər süfrə qabları",
+      "auLarge": "Eynisi, 1100 mL və ya daha çox",
+      "auPlates": "Boşqablar, nəlbəkilər və oxşar süfrə qabları",
+      "auCooking": "Bişirmə qabları",
+      "jpFlat": "Doldurula bilməyən və ya dərinliyi 2,5 cm-dən az olan məmulatlar",
+      "jpSmall": "1,1 L-dən az olan, bişirmə üçün olmayan digər məmulatlar",
+      "jpLarge": "1,1 L-dən 3 L-dən aza qədər, bişirmə üçün olmayan digər məmulatlar",
+      "jpStorage": "3 L və ya daha çox olan, bişirmə üçün olmayan digər məmulatlar",
+      "jpCooking": "Bişirmə qabları, dərinliyi 2,5 cm və ya daha çox",
+      "krFlat": "Doldurula bilməyən və ya dərinliyi 2,5 cm-dən az olan məmulatlar",
+      "krSmall": "1,1 L-dən az olan doldurula bilən digər məmulatlar",
+      "krMedium": "1,1 L-dən 3 L-dən aza qədər doldurula bilən digər məmulatlar",
+      "krStorage": "3 L və ya daha çox olan doldurula bilən digər məmulatlar",
+      "krCooking": "Bişirmə qabları, qidanı qızdırmaq üçün",
+      "twFlat": "Doldurula bilməyən və ya dərinliyi 2,5 cm-dən çox olmayan məmulatlar",
+      "twSmall": "Dərinliyi 2,5 cm-dən çox, 1,1 L-ə qədər olan məmulatlar",
+      "twLarge": "Dərinliyi 2,5 cm-dən çox, 1,1 L-dən artıq olan məmulatlar",
+      "myFlat": "Dayaz qablar",
+      "mySmall": "Kiçik dərin qablar",
+      "myLarge": "Böyük dərin qablar",
+      "myCooking": "Bişirmə qabları",
+      "idFlat": "Daxili dərinliyi 25 mm-dən çox olmayan məmulatlar",
+      "idSmall": "Daxili dərinliyi 25 mm-dən çox, 1100 mL-dən az olan məmulatlar",
+      "idLarge": "Daxili dərinliyi 25 mm-dən çox, 1100 mL və ya daha çox olan məmulatlar",
+      "thFlat": "Dərinliyi 25 mm-dən çox olmayan məmulatlar",
+      "thSmall": "Dərinliyi 25 mm-dən çox, 1,1 L-dən az olan məmulatlar",
+      "thLarge": "Dərinliyi 25 mm-dən çox, 1,1 L və ya daha çox olan məmulatlar",
+      "thInfant": "12 aya qədər körpələrin qidası üçün qablar",
+      "thCooking": "Bişirmə istiliyinə davam gətirmək üçün hazırlanmış bişirmə qabları",
+      "vnFlat": "Qida saxlamaq və ya bişirmək üçün dayaz məmulatlar",
+      "vnSmall": "1100 mL-dən az olan qida saxlamaq üçün dərin məmulatlar",
+      "vnMedium": "1100 mL-dən 3000 mL-dən aza qədər qida saxlamaq üçün dərin məmulatlar",
+      "vnStorage": "3000 mL və ya daha çox olan qida saxlamaq üçün dərin məmulatlar",
+      "vnCooking": "Bişirmək üçün dərin məmulatlar",
+      "vnCups": "Fincanlar və kiçik kasalar",
+      "cnFlat": "Dayaz qablar, dərinliyi 25 mm və ya daha az",
+      "cnSmall": "Kiçik dərin qablar, 1,1 L-dən az, fincanlar istisna olmaqla",
+      "cnLarge": "Böyük dərin qablar, 1,1 L-dən 3 L-dən aza qədər",
+      "cnStorage": "Saxlama küpləri, 3 L və ya daha çox",
+      "cnCups": "Fincanlar, su və ya içkilər üçün",
+      "cnCooking": "Bişirmə qabları, qidanı qızdırmaq üçün",
+      "eaeuLarge": "Böyük dərin qablar, 1,1 L və ya daha çox",
+      "eaeuStorage": "Dərin saxlama qabları"
+    },
+    "judged": {
+      "average": "6 məmulatın ortalaması",
+      "each": "6-dan hər hansı biri",
+      "averageOf": "{count} məmulatın ortalaması",
+      "eachOf": "{count} məmulatdan hər hansı biri"
+    },
+    "euRules": "Burada Aİ qaydaları tətbiq olunur.",
+    "law": "<link>{law}</link> ilə müəyyən edilib.",
+    "inForce": "{date} tarixindən qüvvədədir.",
+    "atMost": "Məmulat həddən artıq buraxmırsa sınaqdan keçir: qanun “ən çoxu” deyir.",
+    "ppm": "Burada ppm sınaq məhlulunun litri üzrə milliqramdır (mg/L).",
+    "unknown": "{region} bölgəsindəki qaydaları hələ təsdiqləməmişik.",
+    "none": "{region} bölgəsində bişmiş məmulatın buraxa biləcəyi qurğuşun və kadmium üçün hədlər qoyan qanun yoxdur (yoxlanılıb: {date}).",
+    "noneSource": "Mənbə: <link>{law}</link>.",
+    "choosePrompt": "Qaydalarını görmək üçün bölgənizi seçin."
+  },
+  "equivalents": {
+    "buyingIn": "Alış bölgəsi:",
+    "label": "{library, select, US {ABŞ-da satılan ekvivalentlər} UK {Böyük Britaniyada satılan ekvivalentlər} EU {Aİ-də satılan ekvivalentlər} JP {Yaponiyada satılan ekvivalentlər} other {Avstraliya və Yeni Zelandiyada satılan ekvivalentlər}}",
+    "caption": "{library, select, US {ABŞ-da satılmayan xammallar, hər biri orada satılan ən yaxın ekvivalenti ilə} UK {Böyük Britaniyada satılmayan xammallar, hər biri orada satılan ən yaxın ekvivalenti ilə} EU {Aİ-də satılmayan xammallar, hər biri orada satılan ən yaxın ekvivalenti ilə} JP {Yaponiyada satılmayan xammallar, hər biri orada satılan ən yaxın ekvivalenti ilə} other {Avstraliya və Yeni Zelandiyada satılmayan xammallar, hər biri orada satılan ən yaxın ekvivalenti ilə}}",
+    "material": "Reseptdə",
+    "soldIn": "Satıldığı bölgə",
+    "closest": "{library, select, US {ABŞ-da satılan ən yaxın} UK {Böyük Britaniyada satılan ən yaxın} EU {Aİ-də satılan ən yaxın} JP {Yaponiyada satılan ən yaxın} other {Avstraliya və Yeni Zelandiyada satılan ən yaxın}}",
+    "apart": "100 g-da {grams} g fərqlənir",
+    "noneClose": "100 g-da 15 g daxilində heç nə yoxdur: kimyəvi tərkibə görə müqayisə edin.",
+    "loading": "Kitabxana yüklənir…",
+    "failed": "Kitabxananı yükləmək mümkün olmadı. Daha sonra yenidən cəhd edin.",
+    "choosePrompt": "Orada nəyin satıldığını görmək üçün bölgənizi seçin."
+  },
+  "stull": {
+    "title": "Stull diaqramı: vahid formulda silisium dioksid alüminium oksidə qarşı",
+    "regions": {
+      "unfused": "əriməmiş",
+      "matte": "mat",
+      "semi-matte": "yarımmat",
+      "bright": "parlaq",
+      "underfired": "az bişmiş",
+      "crazed": "çatlı"
+    },
+    "keyBright": "Nöqtəli xətt: Stullun şirlərinin ən parlaq olduğu yer.",
+    "keyCrazed": "Ştrixləmə: çatların yarandığı yer.",
+    "note": "Proqnoz deyil, bələdçidir. R. T. Stull (Transactions of the American Ceramic Society, 1912) təxminən 11 nömrəli konusda 0,3 K₂O və 0,7 CaO sabit əridicilərlə bişirmişdi; digər əridicilər və bişirmələr sahələri dəyişdirir və yalnız az bişdiyi üçün mat olan şir yenə də parlaq kimi düşə bilər. Sahələr Glazy-nin çəkdiyi kimidir.",
+    "inGuide": "Üfüqi oxda təxminən 1-dən 7-yə qədər silisium dioksid (SiO₂) və şaquli oxda 0-dan 1-ə qədər alüminium oksid (Al₂O₃), hər ikisi vahid formuldan. Soldan pazlar açılır: yuxarı solda əriməmiş, sonra mat, sonra yarımmat. Onların sağındakı rənglənməmiş hissə parlaqdır və oradakı nöqtəli xətt Stullun şirlərinin ən parlaq olduğu yerdir. Aşağı sağda az alüminium oksid və çox silisium dioksid ilə az bişmiş sahə yerləşir. Diaqramın aşağısındakı və sol kənarındakı ştrixləmə onun sınaqlarının çatladığı yerdir."
+  }
+}

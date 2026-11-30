@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Daxil ol",
+    "keepHeading": "İşinizi saxlayın",
+    "signUpHeading": "Hesabınızı yaradın",
+    "signInLead": "Şir dəftərinizə xoş gəlmisiniz.",
+    "keepLead": "{name} kimi yaratdığınız hər şeyi saxlayın: e-poçtunuzu və parol əlavə edin. Pulsuz olaraq qalır.",
+    "signUpLead": "Pulsuzdur. Reseptləriniz, xammallarınız və qeydləriniz hesabınızda məxfi saxlanılır.",
+    "trialNote": "Artıq hesabınız var? Daxil olmaq {name} kimi yaratdıqlarınızı ora gətirir. Burada yenisiniz? Əvəzində onu saxlamaq üçün <signup>hesab yaradın</signup>.",
+    "email": "E-poçt",
+    "password": "Parol",
+    "passwordHint": "Ən azı 8 simvol.",
+    "confirmation": "Parolu təsdiqlə",
+    "keepSignedIn": "Bu cihazda daxil olmuş vəziyyətdə saxla",
+    "passwordMissing": "Parolunuzu daxil edin.",
+    "createAccount": "Hesab yarat",
+    "signIn": "Daxil ol",
+    "haveAccount": "Artıq hesabınız var? <signin>Daxil olun</signin>",
+    "privacy": "E-poçtunuz və yadda saxladıqlarınız yalnız hesabınızı idarə etmək üçün istifadə olunur və ABŞ-da Amazon Web Services-də saxlanılır. <privacy>Glazecalc məlumatlarınızı necə idarə edir</privacy>",
+    "terms": "Hesab yaratmaqla <terms>İstifadə şərtləri</terms> ilə razılaşırsınız.",
+    "dataNotice": "Glazecalc pulsuz, açıq mənbəli layihədir və hesablar ABŞ-dakı serverlərdə saxlanılır. Hesab olmadan bələdçiləri oxuya və kalkulyatoru sınaya, yaxud öz surətinizi işlədə bilərsiniz. Burada hesab yaradıb-yaratmamaq öz qərarınızdır və layihə bunun üçün heç bir məsuliyyət daşımır. <where>Hesabınızın saxlandığı yer və seçiminiz</where>",
+    "forgot": "Parolu unutmusunuz? Sıfırlayın",
+    "newHere": "Burada yenisiniz? <signup>Pulsuz hesab yaradın</signup>",
+    "signUpFailed": "Xəta: hesabı yaratmaq mümkün olmadı.",
+    "signInFailed": "Xəta: daxil olmaq mümkün olmadı.",
+    "or": "və ya",
+    "passkeySignIn": "Giriş açarı (passkey) ilə daxil ol",
+    "passkeyHint": "Giriş açarı parol əvəzinə barmaq izinizdən, üzünüzdən və ya ekran kilidinizdən istifadə edir. Hesab səhifənizdə birini əlavə edin."
+  },
+  "secondStep": {
+    "heading": "İki addımlı giriş",
+    "signingInAs": "Parolunuz doğrudur. {email} olaraq daxil olmaq üçün bir addım qalıb.",
+    "leadCode": "Autentifikator tətbiqinizi açın və Glazecalc üçün göstərdiyi kodu daxil edin.",
+    "leadPasskey": "Girişi tamamlamaq üçün giriş açarınızdan istifadə edin.",
+    "leadRecovery": "İki addımlı girişi açdığınız zaman yadda saxladığınız bərpa kodlarından birini daxil edin. Hər kod bir dəfə işləyir.",
+    "code": "Autentifikator tətbiqinizdən kod",
+    "codeHint": "{digits} rəqəm. Hər 30 saniyədən bir yeni kod göstərilir.",
+    "codeFormat": "Autentifikator tətbiqinizdən {digits} rəqəmli kodu daxil edin.",
+    "recoveryCode": "Bərpa kodu",
+    "recoveryHint": "abcde-12345 kimi görünür.",
+    "recoveryMissing": "Bərpa kodlarınızdan birini daxil edin.",
+    "finish": "Girişi tamamla",
+    "usePasskey": "Giriş açarından (passkey) istifadə et",
+    "noPasskeysHere": "Bu brauzer giriş açarlarından istifadə edə bilmir. Aşağıdakı başqa üsuldan istifadə edin və ya istifadə edə bilən cihazda daxil olun.",
+    "useRecovery": "Əvəzində bərpa kodundan istifadə et",
+    "useApp": "Əvəzində autentifikator tətbiqinizdən istifadə et",
+    "startOver": "Yenidən başla",
+    "reloadNote": "Bu addım {minutes} dəqiqə gözləyir. Bu səhifədən çıxsanız və ya onu yenidən yükləsəniz, parolunuzu yenidən daxil etməli olacaqsınız.",
+    "expired": "Daxil olmaq çox uzun çəkdi. Zəhmət olmasa, parolunuzu yenidən daxil edin."
+  },
+  "passkey": {
+    "cancelled": "Giriş açarı istifadə edilmədi: sorğu ləğv edildi və ya vaxtı bitdi, yaxud bu cihazda Glazecalc üçün giriş açarı yoxdur. Zəhmət olmasa, yenidən cəhd edin və ya başqa üsuldan istifadə edin.",
+    "registered": "Bu giriş açarı artıq hesabınızdadır.",
+    "browserFailed": "Bu brauzer giriş açarından istifadə edə bilmədi. Zəhmət olmasa, yenidən cəhd edin və ya başqa üsuldan istifadə edin."
+  },
+  "forgot": {
+    "heading": "Parolunuzu sıfırlayın",
+    "checkInbox": "Gələnlər və spam qovluqlarınızı yoxlayın. Heç nə gəlməzsə, ünvanı yoxlayın və yenidən istəyin.",
+    "intro": "Hesabınızın e-poçtunu daxil edin və yeni parol seçmək üçün sizə keçid göndərəcəyik.",
+    "email": "E-poçt:",
+    "send": "Sıfırlama keçidi göndər",
+    "back": "Girişə qayıt",
+    "failed": "Xəta: sıfırlama e-poçtunu göndərmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin."
+  },
+  "reset": {
+    "heading": "Yeni parol seçin",
+    "signIn": "Daxil ol",
+    "incomplete": "Bu səhifəyə parol sıfırlama e-poçtundakı keçid lazımdır və bu keçid natamamdır.",
+    "askAgain": "Yeni keçid istə",
+    "password": "Yeni parol:",
+    "confirmation": "Yeni parolu təsdiqlə:",
+    "save": "Yeni parolu yadda saxla",
+    "hint": "Ən azı 8 simvol. Hesaba daxil olmuş bütün cihazlardan çıxış ediləcək.",
+    "failed": "Xəta: parolu dəyişmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "secondStep": "Hesabınız iki addımlı girişdən istifadə edirsə, daxil olmaq üçün yenə də autentifikator tətbiqinizə, giriş açarına və ya bərpa koduna ehtiyacınız olacaq."
+  },
+  "account": {
+    "trialTitle": "Sınaq hesabınız",
+    "trialLead": "Glazecalc-ı {name} kimi sınayırsınız.",
+    "keepHeading": "İşinizi saxlayın",
+    "keepText": "Bu sınaq və onda olan hər şey {date} tarixində silinir. Onları saxlamaq üçün pulsuz hesab yaradın: reseptləriniz, xammallarınız və qeydləriniz olduğu kimi qalır və {name} sizin görünən adınız olaraq qalır.",
+    "createAccount": "Hesab yarat",
+    "title": "Hesabınız",
+    "signedInAs": "{email} olaraq daxil olmusunuz.",
+    "contents": "Bu səhifədə",
+    "changeHeading": "Parolunuzu dəyişin",
+    "current": "Cari parol",
+    "currentMissing": "Cari parolunuzu daxil edin.",
+    "password": "Yeni parol",
+    "passwordHint": "Ən azı 8 simvol. Bu hesaba daxil olmuş digər cihazlardan çıxış ediləcək.",
+    "confirmation": "Yeni parolu təsdiqlə",
+    "change": "Parolu dəyiş",
+    "changeFailed": "Xəta: parolu dəyişmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "deleteHeading": "Hesabınızı silin",
+    "deleteText": "Bu, hesabınızı və yadda saxladığınız hər şeyi silir: reseptlər, xammallar, əlavələr, qeydlər, bişirmə jurnalları və məsləhətlər. Bunu geri qaytarmaq olmur.",
+    "deletePassword": "Təsdiqləmək üçün parolunuz",
+    "deletePasswordMissing": "Təsdiqləmək üçün parolunuzu daxil edin.",
+    "delete": "Hesabımı sil",
+    "deleteFailed": "Xəta: hesabı silmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "unverifiedHeading": "E-poçtunuzu təsdiqləyin",
+    "unverifiedText": "Bu hesabı yaratdığınız zaman {email} ünvanına keçid göndərdik. Ünvanın sizə aid olduğunu təsdiqləmək üçün onu açın. O vaxta qədər ora yalnız siz istədikdə, məsələn parol sıfırlanması üçün məktub göndəririk.",
+    "resend": "Keçidi yenidən göndər",
+    "resendFailed": "Xəta: keçidi göndərmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "emailHeading": "E-poçtunuzu dəyişin",
+    "emailText": "Yeni ünvana keçid göndəririk və onu açdığınız zaman e-poçtunuz dəyişir. Hazırkı ünvanınıza da xəbər veririk. Bu hesaba daxil olmuş bütün cihazlardan çıxış ediləcək.",
+    "newEmail": "Yeni e-poçt",
+    "emailPassword": "Təsdiqləmək üçün parolunuz",
+    "emailSend": "Keçidi göndər",
+    "emailFailed": "Xəta: keçidi göndərmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "signOutHeading": "Hər yerdən çıxış",
+    "signOutText": "Bu cihaz da daxil olmaqla bütün cihazlardan sizi çıxarır və giriş tokenlərinizi və paylaşma keçidlərinizi dayandırır. Cihaz itirmisinizsə və ya başqasının girişinizə sahib olduğunu düşünürsünüzsə, bundan istifadə edin.",
+    "signOutButton": "Hər yerdən çıxış",
+    "signOutFailed": "Xəta: çıxış etmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "confirmStep": "İki addımlı giriş açıqdır, ona görə bunun siz olduğunuzu təsdiqləyin: parolunuz və ikinci addım."
+  },
+  "mfa": {
+    "heading": "İki addımlı giriş",
+    "intro": "Daxil olarkən parolunuzla yanaşı ikinci addım da istəyin: autentifikator tətbiqindən kod və ya giriş açarı. Onda parolunuzu öyrənən kimsə yenə də daxil ola bilməz.",
+    "loadFailed": "İki addımlı girişinizi yükləmək mümkün olmadı. Zəhmət olmasa, səhifəni yenidən yükləyin.",
+    "on": "İki addımlı giriş açıqdır.",
+    "onText": "Parolunuz və ikinci addımla, yaxud yalnız giriş açarı ilə daxil olursunuz.",
+    "off": "İki addımlı giriş bağlıdır.",
+    "badgeOn": "Açıq",
+    "badgeOff": "Bağlı",
+    "offText": "Onu açmaq üçün autentifikator tətbiqi quraşdırın və ya giriş açarı əlavə edin.",
+    "confirmEmailFirst": "Əvvəlcə yuxarıda e-poçtunuzu təsdiqləyin. Onu giriş üsulunuzdakı dəyişikliklər barədə sizə xəbər vermək və ikinci addımınızı itirsəniz kömək etmək üçün istifadə edirik.",
+    "appHeading": "Autentifikator tətbiqi",
+    "appText": "Telefonunuzdakı və ya parol menecerinizdəki tətbiq daxil olarkən yazmaq üçün hər 30 saniyədən bir yeni kod göstərir.",
+    "addApp": "Autentifikator tətbiqi quraşdır",
+    "removeApp": "Autentifikator tətbiqini sil",
+    "added": "Əlavə edilib: {date}.",
+    "lastUsed": "Son istifadə: {date}.",
+    "notUsed": "Hələ istifadə edilməyib.",
+    "passkeysHeading": "Giriş açarları (passkey)",
+    "passkeysText": "Giriş açarı bu cihazda və ya telefonunuzda barmaq iziniz, üzünüz və ya ekran kilidinizlə sizi daxil edir. O, ikinci addımınız ola bilər və ya parolsuz təkbaşına sizi daxil edə bilər.",
+    "noPasskeysHere": "Bu brauzer giriş açarları yarada və ya istifadə edə bilmir. Başqa brauzer və ya cihaz sınayın.",
+    "addPasskey": "Giriş açarı əlavə et",
+    "removePasskey": "Giriş açarını sil",
+    "rename": "Adını dəyiş",
+    "remove": "Sil",
+    "renameLabel": "\"{name}\" üçün yeni ad",
+    "saveName": "Adı yadda saxla",
+    "name": "Giriş açarının adı",
+    "nameHint": "Giriş açarlarınızı ayıra bilmək üçün, məsələn \"Noutbuk\" və ya \"Telefon\".",
+    "nameCheck": "Giriş açarına 1-dən {most} simvola qədər ad verin.",
+    "passkeyLimit": "Sizdə {most} giriş açarı var — bir hesabın sahib ola biləcəyi maksimum say. Başqasını əlavə etmək üçün birini silin.",
+    "codesTitle": "Bərpa kodları",
+    "codesLeft": "{count, plural, one {{total} bərpa kodundan # qalıb.} other {{total} bərpa kodundan # qalıb.}} Tətbiqinizdən və ya giriş açarından istifadə edə bilmirsinizsə, əvəzində bir kod sizi daxil edir. Hər kod bir dəfə işləyir.",
+    "codesLow": "Tezliklə yeni kodlar yaradın. Onlar tükənsə və tətbiqinizi və giriş açarlarınızı itirsəniz, daxil ola bilməyəcəksiniz.",
+    "newCodes": "Yeni bərpa kodları yarat",
+    "offHeading": "Söndürülməsi",
+    "offWhat": "Autentifikator tətbiqiniz və ya giriş açarınız olduğu müddətdə iki addımlı giriş açıq qalır. Onların sonuncusunu silmək onu söndürür və onda:",
+    "offPassword": "Daxil olmaq üçün yalnız parolunuz tələb olunur, buna görə onu öyrənən hər kəs daxil ola bilər.",
+    "offCodes": "Bərpa kodlarınız işləməyi dayandırır.",
+    "offSignOut": "Hesabınıza daxil olmuş bütün digər cihazlardan çıxış edilir. Bu cihaz daxil olmuş qalır.",
+    "offEmail": "Onun söndürüldüyü barədə sizə e-poçt göndəririk.",
+    "offRemoveApp": "İki addımlı girişi söndür (tətbiqi silir)",
+    "offRemoveAppFirst": "Söndürməyə başlamaq üçün tətbiqi silin",
+    "offPasskeys": "{count, plural, one {Onu söndürmək üçün yuxarıdakı Giriş açarları bölməsindən giriş açarınızı silin.} other {Onu söndürmək üçün yuxarıdakı Giriş açarları bölməsindən # giriş açarınızı silin.}}",
+    "offPasskeysToo": "{count, plural, one {Sizin həmçinin bir giriş açarınız var: tətbiqlə yanaşı yuxarıdakı Giriş açarları bölməsindən onu da silin.} other {Sizin həmçinin # giriş açarınız var: tətbiqlə yanaşı yuxarıdakı Giriş açarları bölməsindən onları da silin.}}",
+    "addAppText": "Autentifikator tətbiqi quraşdırmaq üçün əvvəlcə bunun siz olduğunuzu təsdiqləyin.",
+    "removeAppText": "Autentifikator tətbiqini silmək üçün bunun siz olduğunuzu təsdiqləyin.",
+    "addPasskeyText": "Giriş açarına ad verin və bunun siz olduğunuzu təsdiqləyin. Sonra brauzeriniz sizdən giriş açarını yaratmağınızı istəyəcək.",
+    "removePasskeyText": "\"{name}\" giriş açarını silmək üçün bunun siz olduğunuzu təsdiqləyin.",
+    "newCodesText": "Yeni kodlar köhnələrinizi əvəz edir və köhnələr işləməyi dayandırır. Bunun siz olduğunuzu təsdiqləyin.",
+    "lastFactor": "Bu sizin sonuncu ikinci addımınızdır, buna görə iki addımlı giriş sönür və bərpa kodlarınız işləməyi dayandırır.",
+    "continue": "Davam et",
+    "cancel": "Ləğv et",
+    "password": "Parolunuz",
+    "factorLegend": "Və ikinci addımınız",
+    "passkeyNext": "Davam etdiyiniz zaman brauzeriniz giriş açarınızı istəyəcək.",
+    "passkeyReadyText": "Təşəkkür edirik. İndi \"{name}\" giriş açarını yaradın: düyməni basdığınız zaman brauzeriniz barmaq izinizi, üzünüzü və ya ekran kilidinizi, yaxud telefonunuzu istəyəcək. İşləməzsə, yenidən təsdiqləmədən {minutes} dəqiqə ərzində yenidən cəhd edə bilərsiniz.",
+    "passkeyCreate": "İndi giriş açarını əlavə et",
+    "useApp": "Əvəzində autentifikator tətbiqinizdən istifadə et",
+    "usePasskey": "Əvəzində giriş açarından istifadə et",
+    "useRecovery": "Əvəzində bərpa kodundan istifadə et",
+    "failed": "Xəta: dəyişikliyi etmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "setupHeading": "Autentifikator tətbiqinizi quraşdırın",
+    "setupOpen": "Autentifikator tətbiqinizi açın və hesab əlavə etməyi seçin.",
+    "setupScan": "Bu QR-kodu tətbiqlə skan edin və ya açarı yazın.",
+    "setupTap": "Glazecalc-ı bu telefondakı autentifikator tətbiqinə və ya parol menecerinə əlavə etmək üçün düyməyə toxunun.",
+    "showQr": "Başqa cihazda quraşdırmaq üçün QR-kodu göstər",
+    "setupScanOther": "Onu digər cihazdakı autentifikator tətbiqi ilə skan edin.",
+    "qrAlt": "Glazecalc-ı autentifikator tətbiqinə əlavə etmək üçün QR-kod",
+    "key": "Açar",
+    "copyKey": "Açarı kopyala",
+    "openInApp": "Bu cihazdakı autentifikator tətbiqinə əlavə et",
+    "clipboardNote": "Kopyalanmış mətn mübadilə buferi tarixçənizdə qala və digər cihazlarınıza gedə bilər. Onu birbaşa parol menecerinizə yapışdırın, sonra mübadilə buferi tarixçənizi təmizləyin.",
+    "setupCode": "Tətbiqin indi Glazecalc üçün göstərdiyi {digits} rəqəmli kodu daxil edin",
+    "setupFinish": "Quraşdırmanı tamamla",
+    "codesHeading": "Bərpa kodlarınız",
+    "codesText": "Bunları parol meneceriniz kimi təhlükəsiz bir yerdə saxlayın, yaxud çap edib sənədlərinizin yanında qoruyun. Tətbiqinizdən və ya giriş açarından istifadə edə bilmirsinizsə, əvəzində bir kod sizi daxil edir. Hər kod bir dəfə işləyir. Onlar yalnız indi göstərilir.",
+    "print": "Kodları çap et",
+    "printNote": "Hər kod bir dəfə işləyir. Bu səhifəni təhlükəsiz yerdə saxlayın.",
+    "download": "Mətn faylı kimi yüklə",
+    "copy": "Kodları kopyala",
+    "copied": "Kopyalandı.",
+    "copyFailed": "Kopyalamaq mümkün olmadı. Zəhmət olmasa, mətni seçib kopyalayın.",
+    "saved": "Onları yadda saxladım",
+    "fileTitle": "{email} üçün Glazecalc bərpa kodları",
+    "fileNote": "Hər kod bir dəfə işləyir. Bu faylı təhlükəsiz yerdə saxlayın."
+  },
+  "export": {
+    "heading": "Məlumatlarımı yüklə",
+    "text": "Hesabınızın saxladığı hər şeyin surətini bir fayl kimi yadda saxlayın: məlumatlarınız, parametrlər, əldə olan xammallar, reseptlər, xammallar, əlavələr, qeydlər, bişirmə jurnalları, məsləhətlər və zibil qutusu. Buraya parolunuz daxil deyil. Faylı məxfi bir yerdə saxlayın, çünki yadda saxladığınız hər şey oradadır.",
+    "json": "Hər şeyi yüklə (JSON)",
+    "csvText": "Yaxud Excel, Numbers və ya Sheets-də açmaq üçün yalnız reseptlərinizin və ya yalnız öz xammallarınızın cədvəlini yadda saxlayın.",
+    "recipes": "Reseptlər (CSV)",
+    "materials": "Xammallar (CSV)"
+  },
+  "import": {
+    "heading": "Məlumatlarımı idxal et",
+    "text": "Glazecalc məlumat faylından (Məlumatlarımı yüklə bölməsindən olan JSON faylı) qeydləri bu hesaba gətirin: başqa hesabdan və ya yadda saxladığınız surətdən. Heç nə əlavə edilməzdən əvvəl onun nə saxladığını görürsünüz.",
+    "never": "Yalnız qeydlər və seçsəniz parametrlər, qiymətlər və əldə olan xammallar idxal olunur. Hesab, onun e-poçtu, giriş üsulları, giriş tokenləri, paylaşma keçidləri, tarixçə və ya zibil qutusu heç vaxt idxal edilmir.",
+    "choose": "Glazecalc məlumat faylı seçin (.json)",
+    "tooBig": "Bu fayl bir idxalın qəbul edə biləcəyi maksimum 20 MB həddindən böyükdür.",
+    "notJson": "Bu faylı oxumaq mümkün deyil. Zəhmət olmasa, Məlumatlarımı yüklə bölməsindən JSON faylını seçin.",
+    "previewFailed": "Bu faylı oxumaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "previewHeading": "Bu faylda nə var",
+    "row": "{what}: əlavə olunacaq {new}, artıq buradadır {identical} (ötürülüb), sizinkilərdən biri ilə eyni adda {similar}",
+    "kinds": {
+      "recipes": "{count, plural, one {# resept} other {# resept}}",
+      "materials": "{count, plural, one {# xammal} other {# xammal}}",
+      "additives": "{count, plural, one {# əlavə} other {# əlavə}}",
+      "firing": "{count, plural, one {# bişirmə jurnalı} other {# bişirmə jurnalı}}",
+      "notes": "{count, plural, one {# dəftər qeydi} other {# dəftər qeydi}}",
+      "advice": "{count, plural, one {# məsləhət} other {# məsləhət}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# inqrediyent faylda olmayan xammalı adlandırır. Analizini saxlayır, lakin artıq xammalla əlaqəli deyil.} other {# inqrediyent faylda olmayan xammalları adlandırır. Analizlərini saxlayırlar, lakin artıq xammalla əlaqəli deyillər.}}",
+      "firingLinkDropped": "{count, plural, one {Faylda olmayan bişirmə jurnalına # keçid buraxılıb.} other {Faylda olmayan bişirmə jurnallarına # keçid buraxılıb.}}",
+      "noteUnlinked": "{count, plural, one {# dəftər qeydi faylda olmayan qeyd haqqındadır. Ümumi qeyd kimi saxlanılır.} other {# dəftər qeydi faylda olmayan qeydlər haqqındadır. Ümumi qeydlər kimi saxlanılır.}}",
+      "keyDropped": "{count, plural, one {# qiymət və ya əldə olan xammal faylda olmayan bir xammalı adlandırır və buraxıldı.} other {# qiymət və ya əldə olan xammal faylda olmayan xammalları adlandırır və buraxıldı.}}"
+    },
+    "similarHeading": "Eyni ad, fərqli məzmun",
+    "similarText": "Bunların adı sizdə artıq olan qeydlə eynidir, lakin məzmunu eyni deyil. Hər biri üçün nə ediləcəyini seçin.",
+    "replaceNote": "Əvəz et sizinkinin yerinə fayldakı versiyanı qoyur. Sizin versiyanız qeydin tarixçəsində qalır, ona görə ona geri qayıda bilərsiniz.",
+    "allBoth": "Hamısı üçün hər ikisini saxla",
+    "allSkip": "Hamısını ötür",
+    "allReplace": "Hamısını əvəz et",
+    "choiceBoth": "Hər ikisini saxla",
+    "choiceSkip": "Ötür",
+    "choiceReplace": "Mənimkini əvəz et",
+    "yours": "Sizinki: {title}",
+    "untitled": "Başlıqsız",
+    "chooseEach": "Zəhmət olmasa, sizinkilərdən biri ilə eyni adda olan hər qeydlə nə ediləcəyini seçin.",
+    "optionsHeading": "Fayldan bunları da götür",
+    "optPreferences": "{count, plural, one {Mənimkinin əvəzinə # parametr} other {Mənimkilərin əvəzinə # parametr}}",
+    "optPrices": "{count, plural, one {# xammal qiyməti; mənim də qiymət verdiyim xammal üçün faylın qiyməti üstün gəlir} other {# xammal qiyməti; mənim də qiymət verdiyim xammallar üçün faylın qiyməti üstün gəlir}}",
+    "optShelf": "{count, plural, one {Əldə olan # xammal, mənimkinə əlavə olunur} other {Əldə olan # xammal, mənimkinə əlavə olunur}}",
+    "overLimit": "Bu, {count} qeyd əlavə edəcəkdi, lakin hesabınızda daha {room} qeyd üçün yer var. Zəhmət olmasa, bəzi qeydləri silin və ya bunlardan bəzilərini ötürün.",
+    "nothingNew": "Bu fayldakı hər şey artıq buradadır.",
+    "import": "İdxal et",
+    "cancel": "Başqa fayl seç",
+    "importFailed": "İdxal işləmədi. Heç nə idxal edilmədi. Zəhmət olmasa, yenidən cəhd edin.",
+    "problemRow": "{kind, select, recipes {Resept} materials {Xammal} additives {Əlavə} firing {Bişirmə jurnalı} notes {Dəftər qeydi} advice {Məsləhət} other {Qeyd}} {number} {title}: {reason}",
+    "problemNotObject": "qeyd deyil",
+    "problemMissing": "{field} çatışmır",
+    "problemInvalid": "{field} etibarsızdır",
+    "doneHeading": "İdxal tamamlandı",
+    "doneRow": "{what}: {added} əlavə edildi, {replaced} əvəz edildi, {skipped} ötürüldü",
+    "undoText": "Bu idxalı {date} tarixinə qədər geri ala bilərsiniz. Geri almaq onun əlavə etdiyi hər şeyi, o vaxtdan həmin qeydlərə edilən bütün dəyişikliklərlə birlikdə silir və əvəz etdiklərini geri qaytarır.",
+    "undo": "Bu idxalı geri al",
+    "undone": "İdxal geri alındı.",
+    "undoFailed": "İdxalı geri almaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "again": "Başqa fayl idxal et"
+  },
+  "trash": {
+    "heading": "Zibil qutusu",
+    "text": "Dəftərinizdən sildikləriniz 30 gün Zibil qutusunda gözləyir. Oradan geri qaytarın və ya həmişəlik silin.",
+    "open": "Zibil qutusunu aç"
+  },
+  "shared": {
+    "heading": "Paylaşılmış reseptlər",
+    "text": "Keçidlə paylaşdığınız reseptlər — keçidə sahib olan hər kəs onları hesab olmadan oxuya bilər. Keçid yalnız yaradıldıqda bir dəfə göstərilir, buna görə burada göstərilə bilmir. Resepti yenidən paylaşmaq üçün reseptin Daha çox bölməsində yeni keçid yaradın.",
+    "since": "Paylaşılma tarixi: {date}",
+    "notesShown": "Qeydlər göstərilir",
+    "notesHidden": "Qeydlər göstərilmir",
+    "untitled": "Başlıqsız resept",
+    "stop": "Paylaşımı dayandır",
+    "stopName": "{name} paylaşımını dayandır",
+    "stopped": "{name} artıq paylaşılmır. Onun keçidi artıq işləmir.",
+    "stopFailed": "Alınmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "fetchFailed": "Paylaşılmış reseptlərinizi yükləmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "none": "Heç bir resept paylaşmırsınız."
+  },
+  "settings": {
+    "heading": "Parametrlər",
+    "intro": "Hesabınızla yadda saxlanılır, buna görə bütün cihazlarda qüvvədə qalır.",
+    "saveFailed": "Parametri yadda saxlamaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "language": {
+      "legend": "Dil",
+      "help": "Tətbiqin, bələdçilərin və e-poçtlarınızın dili. Onu dəyişmək bu səhifəni həmin dildə açır.",
+      "saved": "Yadda saxlanıldı: {language}."
+    },
+    "region": {
+      "legend": "İşlədiyiniz bölgə",
+      "none": {
+        "label": "Seçilməyib",
+        "saved": "Yadda saxlanıldı: bölgə seçilməyib; ilkin dəyərlər brauzerinizi izləyir."
+      },
+      "saved": "Yadda saxlanıldı: {region}.",
+      "help": "Orada satılan xammallar və aşağıdakı rəqəmlər, tarixlər, temperaturlar və konuslar üçün ilkin seçimlər. Siz seçənə qədər onlar brauzerinizin dilini izləyir."
+    },
+    "format": {
+      "legend": "Rəqəmlər və tarixlər",
+      "auto": {
+        "label": "Dilimə və bölgəmə uyğun",
+        "saved": "Yadda saxlanıldı: rəqəmlər və tarixlər dilinizin və bölgənizin yazdığı kimi."
+      },
+      "saved": "Yadda saxlanıldı: rəqəmlər və tarixlər {language} dilindəki kimi.",
+      "help": "Rəqəm və tarixlərin necə yazıldığı: 12,345.6 və ya 12.345,6, və gün ilə ayın sırası."
+    },
+    "calendar": {
+      "legend": "Təqvim",
+      "help": "Tarixlərin göstərildiyi təqvim. Yazdığınız tarixlər Qriqorian təqvimində qalır.",
+      "gregory": {
+        "label": "Qriqorian",
+        "saved": "Yadda saxlanıldı: tarixlər Qriqorian təqvimində göstərilir."
+      },
+      "buddhist": {
+        "label": "Tayland Buddist erası",
+        "saved": "Yadda saxlanıldı: tarixlər Tayland Buddist erasında göstərilir."
+      },
+      "japanese": {
+        "label": "Yapon erası",
+        "saved": "Yadda saxlanıldı: tarixlər Yapon eralarında göstərilir."
+      }
+    },
+    "digits": {
+      "legend": "Rəqəmlər",
+      "help": "Ədədlərin göstərildiyi rəqəmlər. Bəzi dillərin ərəb, benqal və hind kimi öz rəqəmləri var və olduğunuz yer hansının adi olduğunu müəyyən edir. İstənilən biri ilə rəqəm yaza bilərsiniz.",
+      "auto": {
+        "label": "Olduğunuz yerdə adət olunduğu kimi",
+        "saved": "Yadda saxlanıldı: rəqəmlər olduğunuz yerdə adət olunduğu kimi."
+      },
+      "western": {
+        "label": "Qərb rəqəmləri, 0–9",
+        "saved": "Yadda saxlanıldı: ədədlər 0–9 rəqəmləri ilə göstərilir."
+      },
+      "native": {
+        "label": "Varsa, dilin öz rəqəmləri",
+        "saved": "Yadda saxlanıldı: varsa, ədədlər dilin öz rəqəmləri ilə göstərilir."
+      }
+    },
+    "decimalMark": {
+      "legend": "Miqdarların yazılması",
+      "either": {
+        "label": "Onluqlar üçün vergül və ya nöqtə",
+        "example": "12,5 və ya 12.5",
+        "saved": "Yadda saxlanıldı: miqdarlar vergül və ya nöqtə ilə yazıla bilər."
+      },
+      "comma": {
+        "label": "Onluqlar üçün vergül",
+        "saved": "Yadda saxlanıldı: miqdarlar onluqlar üçün vergüllə yazılır."
+      },
+      "point": {
+        "label": "Onluqlar üçün nöqtə",
+        "saved": "Yadda saxlanıldı: miqdarlar onluqlar üçün nöqtə ilə yazılır."
+      },
+      "help": "Hər ikisi seçildikdə 1.250 kimi miqdar yuxarıda rəqəmlərinizin yazıldığı kimi oxunur."
+    },
+    "temperature": {
+      "legend": "Temperaturlar",
+      "celsius": {
+        "label": "Selsi",
+        "saved": "Yadda saxlanıldı: temperaturlar °C ilə."
+      },
+      "fahrenheit": {
+        "label": "Farenheyt",
+        "saved": "Yadda saxlanıldı: temperaturlar °F ilə."
+      },
+      "help": "Siz seçənə qədər bu, bölgənizi izləyir: ABŞ-da °F, digər yerlərdə °C."
+    },
+    "cones": {
+      "legend": "Bişirmə",
+      "orton": {
+        "label": "Orton konusları",
+        "example": "konus 04, konus 6",
+        "saved": "Yadda saxlanıldı: Orton konuslarına görə bişirmə."
+      },
+      "sk": {
+        "label": "SK konusları, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Yadda saxlanıldı: SK konuslarına görə bişirmə."
+      },
+      "temperature": {
+        "label": "Temperatur, kürə kontrollerinin proqramı kimi",
+        "saved": "Yadda saxlanıldı: temperatur üzrə bişirmə."
+      },
+      "help": "Siz seçənə qədər bu, bölgənizi izləyir: ABŞ, Böyük Britaniya, İrlandiya, Avstraliya və Yeni Zelandiyada Orton konusları, Yaponiyada SK konusları, Avropanın qalan hissəsində temperatur."
+    },
+    "density": {
+      "legend": "Şir sıxlığı",
+      "sg": {
+        "label": "Xüsusi çəki",
+        "saved": "Yadda saxlanıldı: şir sıxlığı xüsusi çəki kimi.",
+        "example": "SG 1,45"
+      },
+      "baume": {
+        "label": "Areometrdən Bome dərəcəsi",
+        "saved": "Yadda saxlanıldı: şir sıxlığı Bome dərəcəsi ilə."
+      },
+      "pint": {
+        "label": "Pint çəkisi, imperiya pintində unsiya",
+        "saved": "Yadda saxlanıldı: şir sıxlığı pint çəkisi kimi."
+      },
+      "help": "Bələdçilərin şirin qatılığını necə verdiyi. Siz seçənə qədər bu, bölgənizi izləyir: İtaliya və Yaponiyada Bome dərəcəsi, digər yerlərdə xüsusi çəki."
+    },
+    "currency": {
+      "legend": "Qiymətlər üçün valyuta",
+      "help": "Xammallar üçün verdiyiniz qiymətlər və qarışığın dəyəri bu valyutadadır. Onu dəyişmək artıq verdiyiniz qiymətləri çevirmir. Siz seçənə qədər bu, bölgənizi izləyir.",
+      "saved": "Yadda saxlanıldı: qiymətlər {currency} ilə.",
+      "notConverted": "Saxlanılan qiymətləriniz çevrilmədi: onlar hələ də verdiyiniz rəqəmlərdir."
+    },
+    "theme": {
+      "legend": "Açıq və ya tünd",
+      "system": {
+        "label": "Bu cihazın qurulduğu kimi",
+        "saved": "Yadda saxlanıldı: hər cihazın qurulduğu kimi açıq və ya tünd."
+      },
+      "light": {
+        "label": "Açıq",
+        "saved": "Yadda saxlanıldı: həmişə açıq."
+      },
+      "dark": {
+        "label": "Tünd",
+        "saved": "Yadda saxlanıldı: həmişə tünd."
+      },
+      "help": "Çap edilən reseptlər həmişə ağ üzərində qara olur."
+    },
+    "palette": {
+      "legend": "Rənglər",
+      "saved": "Yadda saxlanıldı: {palette} düymə və keçidləri.",
+      "help": "Şirlərin adını daşıyan düymələr, keçidlər və vərəqlər üçün. Hər biri həm açıq, həm də tünd rejimdə rahat oxunur."
+    },
+    "weightUnit": {
+      "legend": "Qarışıq çəkiləri",
+      "grams": {
+        "label": "Qram",
+        "saved": "Yadda saxlanıldı: qarışıq çəkiləri qramladır."
+      },
+      "pounds": {
+        "label": "Funt və unsiya",
+        "saved": "Yadda saxlanıldı: qarışıq çəkiləri funt və unsiyadadır."
+      },
+      "help": "Çap edilən qarışıqlar üçün."
+    },
+    "gramPrecision": {
+      "legend": "Çap olunan siyahılarda qram",
+      "single": {
+        "label": "Qramın onda birinə qədər",
+        "saved": "Yadda saxlanıldı: qramlar onda birə qədər göstərilir."
+      },
+      "full": {
+        "label": "Tam dəqiqlik",
+        "saved": "Yadda saxlanıldı: qramlar tam, 5 onluq rəqəmə qədər göstərilir."
+      },
+      "help": "Onda birə qədər seçildikdə, kiçik sınaq qarışıqlarındakı rəngləndiricilər üçün 10 g-dan kiçik miqdarlar yenə də yüzdəbirləri (2,35 g) göstərir."
+    },
+    "lead": {
+      "legend": "Qurğuşun",
+      "off": {
+        "label": "Bağlı: heç vaxt reseptə qurğuşun əlavə etmə və ya təklif etmə",
+        "saved": "Yadda saxlanıldı: qurğuşun heç vaxt reseptə əlavə edilmir və ya təklif edilmir."
+      },
+      "on": {
+        "label": "Açıq: qurğuşunlu xammallar əlavə edilə və təklif edilə bilər",
+        "saved": "Yadda saxlanıldı: qurğuşunlu xammallar əlavə edilə və təklif edilə bilər."
+      },
+      "help": "Qurğuşun nəfəs alındıqda və ya udulduqda zəhərlidir və bədəndə toplanır, qurğuşunlu şir isə onu qida və içkiyə buraxa bilər; heç bir hesablama bişmiş məmulatın bunu edib-etmədiyini deyə bilməz. Bağlı olduqda, artıq qurğuşunu olan reseptlər əvvəlki kimi açılır.",
+      "warning": "Qurğuşunu yalnız fritta şəklində istifadə edin, heç vaxt xam qırmızı, ağ və ya sarı qurğuşun və ya qurğuşun oksidi (qlet) kimi deyil. Yaş qarışdırın, heç vaxt püskürtməyin, respirator taxın və yaş təmizləyin. Bişmiş məmulatın laboratoriya miqrasiya sınağından keçdiyi təsdiqlənmədikcə qurğuşunla şirlənmiş qabları qida və içkidən uzaq saxlayın.",
+      "turnOn": "Qurğuşunu aç",
+      "keepOff": "Bağlı saxla"
+    },
+    "englishTerms": {
+      "legend": "İngilis terminləri",
+      "off": {
+        "label": "Bağlı",
+        "saved": "Yadda saxlanıldı: ingilis terminləri yoxdur."
+      },
+      "on": {
+        "label": "Əsas terminlərdən sonra ingiliscəsini göstər",
+        "saved": "Yadda saxlanıldı: əsas terminlərdən sonra ingiliscəsi göstərilir."
+      },
+      "help": "Bunun yanında Digitalfire kimi ingilisdilli mənbələri oxumaq üçün: əsas terminlərin yanında mötərizədə ingiliscəsi verilir."
+    },
+    "notice": {
+      "legend": "Tərcümə haqqında qeyd",
+      "shown": {
+        "label": "Göstərilir",
+        "saved": "Yadda saxlanıldı: qeyd göstərilir."
+      },
+      "hidden": {
+        "label": "Gizli",
+        "saved": "Yadda saxlanıldı: qeyd gizlədilib. Bir sətri təhlükəsizlik bələdçilərində qalır.",
+        "savedPlain": "Yadda saxlanıldı: qeyd gizlədilib. Bir sətri hər səhifənin yuxarısında qalır."
+      },
+      "help": "Hər səhifənin yuxarısında onun AI tərəfindən tərcümə edildiyini bildirən və düzəliş təklif etmək imkanı verən qeyd."
+    }
+  },
+  "confirmEmail": {
+    "heading": "E-poçtunuzu təsdiqləyin",
+    "intro": "Bu ünvanı təsdiqləmək üçün düyməni basın.",
+    "confirm": "Təsdiqlə",
+    "incomplete": "Bu səhifəyə təsdiq e-poçtundakı keçid lazımdır və bu keçid natamamdır.",
+    "account": "Hesabınız",
+    "signIn": "Daxil ol",
+    "failed": "Xəta: ünvanı təsdiqləmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin."
+  },
+  "providers": {
+    "continueGoogle": "Google ilə davam et",
+    "continueGithub": "GitHub ilə davam et",
+    "continueMicrosoft": "Microsoft ilə daxil ol",
+    "failed": "Daxil olmaq alınmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "heading": "Google, GitHub və Microsoft",
+    "intro": "Onunla daxil olmaq üçün Google, GitHub və ya Microsoft hesabı əlaqələndirin. Glazecalc ondan yalnız hesabın ID-sini saxlayır — heç vaxt adını, şəklini və ya başqa heç nəyi yox — və iki addımlı giriş yenə də öz ikinci addımını istəyir.",
+    "passwordless": "Bu hesabın parolu yoxdur. E-poçtunuzu, iki addımlı girişi və ya giriş üsullarınızı dəyişmək, yaxud hesabınızı silmək üçün bağladığınız Google, GitHub və ya Microsoft ilə yenidən daxil olaraq bunun siz olduğunuzu təsdiqləyirsiniz. Həmçinin parol da təyin edə bilərsiniz.",
+    "setPassword": "Parol təyin etmək üçün mənə keçid göndər",
+    "setPasswordUnlinks": "E-poçtla göndərilən keçidlə parol təyin etmək Google, GitHub və Microsoft əlaqəsini də kəsir. Sonra onları yenidən əlaqələndirə bilərsiniz.",
+    "setPasswordFailed": "Keçidi göndərmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "confirmFirst": "Google, GitHub və ya Microsoft-u əlaqələndirmək üçün əvvəlcə sizə göndərdiyimiz keçidlə e-poçtunuzu təsdiqləyin.",
+    "linkedOn": "Əlaqələndirilib: {date}",
+    "notLinked": "Əlaqələndirilməyib",
+    "link": "{provider} əlaqələndir",
+    "unlink": "{provider} əlaqəsini kəs",
+    "linkFailed": "Əlaqələndirmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "reauthIntro": "Bu hesabın parolu yoxdur, ona görə yenidən daxil olaraq bunun siz olduğunuzu təsdiqləyin. Sonra 5 dəqiqə ərzində dəyişikliyi edin.",
+    "reauthButton": "{provider} ilə yenidən daxil ol",
+    "reauthHeld": "{provider} ilə yenidən daxil oldunuz. Növbəti 5 dəqiqə ərzində parolsuz bir dəyişiklik edə bilərsiniz.",
+    "reauthFirst": "Zəhmət olmasa, əvvəlcə yuxarıdakı düymələrdən biri ilə yenidən daxil olun.",
+    "reauthFailed": "Yenidən daxil olmağa başlamaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin."
+  },
+  "apps": {
+    "title": "Qoşulmuş tətbiqlər",
+    "lead": "Qeydlərinizə çata bilən köməkçilər, skriptlər və tətbiqlər. Hər birinin nə etdiyini görün, Zibil qutusuna köçürdüklərini geri qaytarın və istədiyiniz zaman onu dayandırın.",
+    "listHeading": "Qoşulmuş tətbiqləriniz və giriş tokenləriniz",
+    "listLabel": "Qoşulmuş tətbiqlər və giriş tokenləri",
+    "makeToken": "Giriş tokeni yarat",
+    "none": "Hesabınıza heç nə qoşulmayıb.",
+    "loadFailed": "Qoşulmuş tətbiqlərinizi yükləmək mümkün olmadı. Yenidən cəhd etmək üçün səhifəni yenidən yükləyin.",
+    "kindToken": "Giriş tokeni",
+    "kindOauth": "Qoşulmuş tətbiq",
+    "clientHost": "Tətbiqin ünvanı: {host}",
+    "redirectHost": "Sizi qaytardığı ünvan: {host}",
+    "last90": "Son 90 gündə:",
+    "nothingDone": "Son 90 gündə heç nəyi dəyişməyib.",
+    "count": {
+      "create": "{count, plural, one {# qeyd yaradıldı} other {# qeyd yaradıldı}}",
+      "change": "{count, plural, one {# qeyd dəyişdirildi} other {# qeyd dəyişdirildi}}",
+      "trash": "{count, plural, one {# qeyd Zibil qutusuna köçürüldü} other {# qeyd Zibil qutusuna köçürüldü}}",
+      "restore": "{count, plural, one {# qeyd geri qaytarıldı} other {# qeyd geri qaytarıldı}}",
+      "undo": "{count, plural, one {# dəyişiklik geri alındı} other {# dəyişiklik geri alındı}}"
+    },
+    "action": {
+      "create": "Yaratdı",
+      "change": "Dəyişdi",
+      "trash": "Zibil qutusuna köçürdü:",
+      "restore": "Geri qaytardı:",
+      "undo": "Dəyişikliyi geri aldı:"
+    },
+    "show": "Təfərrüatları göstər",
+    "hide": "Təfərrüatları gizlət",
+    "showNamed": "{name} təfərrüatlarını göstər",
+    "hideNamed": "{name} təfərrüatlarını gizlət",
+    "loading": "Yüklənir...",
+    "detailFailed": "Təfərrüatları yükləmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "movedHeading": "Zibil qutusuna köçürülənlər",
+    "movedNone": "Köçürdüklərindən heç biri artıq Zibil qutusunda deyil.",
+    "putAllBack": "Hamısını geri qaytar",
+    "activityHeading": "Nə etdi",
+    "activityNone": "Son 90 gündə heç nə yoxdur.",
+    "older": "Daha köhnələri göstər",
+    "revokeQuestion": "{name} ləğv edilsin? Dərhal işləməyi dayandırır.",
+    "revokeYes": "Bəli, ləğv et",
+    "revokeAll": "Hamısını ləğv et",
+    "revokeAllQuestion": "{count, plural, one {Hələ işləyən # qoşulma ləğv edilsin?} other {Hələ işləyən bütün # qoşulma ləğv edilsin?}} Onlar dərhal işləməyi dayandırır.",
+    "revokeFailed": "Xəta: ləğv etmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "restoreFailed": "Xəta: qeydləri geri qaytarmaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "selfDescribed": "özünü təsvir edən",
+    "selfDescribedNote": "O özünü qeydiyyatdan keçirib, buna görə adı yalnız özü haqqında dediyidir.",
+    "confirm": {
+      "heading": "Dəyişikliklərdən əvvəl təsdiqlə",
+      "intro": "Köməkçidən, tətbiqdən və ya giriş tokenindən gələn dəyişikliyin siz burada, daxil olmuş halda təsdiqləyənə qədər gözləyib-gözləməyəcəyini seçin. Siz təsdiqləyənə qədər istədiyi heç nə dəyişdirilmir.",
+      "off": "Heç vaxt soruşma",
+      "offHint": "Dəyişikliklər dərhal edilir. Hər biri qeydin əvvəlki versiyasını saxlayır ki, geri ala biləsiniz, və hər tətbiqin nə etdiyi aşağıda göstərilir.",
+      "removals": "Silmələrdən əvvəl soruş",
+      "removalsHintSite": "Qeydi Zibil qutusuna köçürmək, xammalı əldə olan xammallardan çıxarmaq və ya bişirmə jurnalını reseptdən ayırmaq bu veb-saytda sizin təsdiqinizi gözləyir.",
+      "all": "Hər dəyişiklikdən əvvəl soruş",
+      "allHint": "Hər yeni qeyd, dəyişiklik, geri alma və silmə bu veb-saytda sizin təsdiqinizi gözləyir.",
+      "how": "Gözləyən dəyişikliyin öz səhifəsi olur və köməkçi və ya skript sizə onun keçidini verir. O, 30 dəqiqə gözləyir, sonra heç nə dəyişdirilmir. \"Bu tokendən gələn dəyişikliklər təsdiq tələb etmir\" seçimi ilə yaradılmış giriş tokenindən heç vaxt soruşulmur.",
+      "exempt": "Onun dəyişiklikləri təsdiq tələb etmir.",
+      "saveFailed": "Xəta: seçiminizi yadda saxlamaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin."
+    }
+  },
+  "connect": {
+    "title": "Hesabınıza tətbiq qoşun",
+    "loading": "Yüklənir...",
+    "loadFailed": "Tətbiq qoşmaq üçün bu sorğunu yükləmək mümkün olmadı. Səhifəni yenidən yükləyin və ya tətbiqdə yenidən başlayın.",
+    "answerFailed": "Xəta: cavabınızı göndərmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "toAccount": "Hesabınıza keçin",
+    "asking": "Bu tətbiq Glazecalc hesabınıza qoşulmaq istəyir:",
+    "noName": "Adsız tətbiq",
+    "selfDescribed": "özünü təsvir edən",
+    "selfDescribedNote": "O özünü qeydiyyatdan keçirib, buna görə bu ad yalnız özü haqqında dediyidir. Glazecalc onu yoxlamayıb.",
+    "account": "{email} olaraq daxil olmusunuz",
+    "appAddress": "Tətbiqin ünvanı",
+    "checked": "(Glazecalc tərəfindən yoxlanılıb)",
+    "answerTo": "Cavabınızın getdiyi yer",
+    "ownComputer": "Öz kompüteriniz",
+    "appOnDevice": "Cihazınızda {scheme} keçidlərini açan tətbiq",
+    "loopbackWarning": "Bu tətbiq cavabı öz kompüterinizdə alır. Yalnız bunu bu kompüterdə, indicə özünüz başlatmısınızsa icazə verin.",
+    "loopbackWriteWarning": "O həmçinin qeydlərinizi dəyişməyi də istəyir: bu kompüterdə cavabı tutan istənilən proqram onda onları dəyişə bilər.",
+    "appSchemeWarning": "Cavab cihazınızda {scheme} keçidlərini açan tətbiqə gedir. Həmin ünvanın qalan hissəsi yoxlanılmır, ona görə istənilən veb-sayta bənzəyə bilər. Yalnız bunu indicə güvəndiyiniz tətbiqdən başlatmısınızsa icazə verin.",
+    "elsewhereWarning": "Bu tətbiqin ünvanı {app} ünvanıdır, lakin cavabınız {answer} ünvanına gedir. Yalnız bunu gözləyirdinizsə icazə verin.",
+    "canHeading": "Nə edə bilər",
+    "canRead": "Reseptlərinizi, dəftərinizi, xammallarınızı, rəfinizi və parametrlərinizi oxuya bilər.",
+    "readOnly": "Heç nəyi dəyişə bilməz.",
+    "alsoWrite": "Qeydlərimi dəyişməsinə də icazə ver",
+    "writeWarning": "Onda qeydlərinizi yarada, dəyişə və Zibil qutusuna köçürə bilər. Hər dəyişiklik qeydin əvvəlki versiyasını saxlayır ki, geri ala biləsiniz. İstənilən vaxt Qoşulmuş tətbiqlər bölməsində onu ləğv edə bilərsiniz.",
+    "privacy": "Glazecalc-ın qoşulmuş tətbiqlər haqqında saxladıqları <privacy>məxfilik bildirişindədir</privacy>. Tətbiqlərinizi <apps>Qoşulmuş tətbiqlər</apps> səhifəsində görə və ləğv edə bilərsiniz.",
+    "allow": "İcazə ver",
+    "deny": "İcazə vermə",
+    "sending": "Cavabınız tətbiqə göndərilir..."
+  },
+  "tokens": {
+    "heading": "Giriş tokenləri",
+    "intro": "Giriş tokeni öz AI köməkçinizə və ya skriptinizə hesabınızdakı reseptləri, xammalları, qeydləri və bişirmə jurnallarını oxumağa və seçsəniz, onları dəyişməyə imkan verir. Hər token seçdiyiniz gündə və ya onu ləğv etdiyiniz anda işləməyi dayandırır.",
+    "howTo": "AI köməkçisini necə qoşmalı",
+    "seeThem": "Tokenləriniz və qoşulmuş tətbiqləriniz, hər birinin nə etdiyi və Ləğv et düyməsi Qoşulmuş tətbiqlər səhifəsindədir.",
+    "seeThemLink": "Qoşulmuş tətbiqləri aç",
+    "hint": "sonu: {hint}",
+    "readOnly": "Yalnız oxumaq",
+    "readWrite": "Oxumaq və dəyişmək",
+    "created": "yaradılıb: {date}",
+    "lastUsed": "son istifadə: {date}",
+    "neverUsed": "heç vaxt istifadə edilməyib",
+    "expires": "bitir: {date}",
+    "expiredOn": "bitib: {date}",
+    "revokedOn": "ləğv edilib: {date}",
+    "revoke": "Ləğv et",
+    "revokeNamed": "{name} tokenini ləğv et",
+    "revokeAll": "Bütün giriş tokenlərini ləğv et",
+    "revokeFailed": "Xəta: tokeni ləğv etmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "loadFailed": "Giriş tokenlərinizi yükləmək mümkün olmadı. Yenidən cəhd etmək üçün səhifəni yenidən yükləyin.",
+    "createHeading": "Token yarat",
+    "name": "Ad",
+    "nameHint": "Onu fərqləndirmək üçün bir ad, məsələn aid olduğu köməkçi və ya kompüter.",
+    "nameCheck": "Zəhmət olmasa, tokenə 1-dən {most} simvola qədər ad verin.",
+    "expiry": "İşləməyi dayandırır",
+    "days": "{count, plural, one {# gün} other {# gün}}",
+    "expiryHint": "Tokenin işləməyi dayandırmasından 7 gün əvvəl sizə e-poçt göndəririk.",
+    "expiryWriteHint": "{count, plural, one {Qeydlərinizi dəyişə bilən token ən çoxu # gündən sonra işləməyi dayandırır.} other {Qeydlərinizi dəyişə bilən token ən çoxu # gündən sonra işləməyi dayandırır.}}",
+    "confirmEmailFirst": "Token yaratmazdan əvvəl e-poçtunuzu təsdiqləyin: {email} ünvanına göndərdiyimiz keçidi açın. Token yaradıldıqda və işləməyi dayandırmazdan əvvəl həmin ünvanda sizə xəbər veririk.",
+    "resend": "Təsdiq keçidini yenidən göndər",
+    "scopeNote": "Token qeydlərinizi oxuya bilər, lakin dəyişə bilməz.",
+    "scope": "Nə edə bilər",
+    "scopeWriteNote": "Token həmçinin yeni qeydlər yadda saxlaya, onları dəyişə və Zibil qutusuna köçürə bilər. Hər dəyişiklik qeydin əvvəlki versiyasını saxlayır ki, geri ala biləsiniz, və tokenin nə etdiyi Qoşulmuş tətbiqlərdə və Məlumatlarımı yüklədə görünür. Bunu yalnız qeydlərinizi dəyişməsinə güvəndiyiniz köməkçi və ya skript üçün seçin.",
+    "confirmStep": "Tokeni yaratmaq üçün bunun siz olduğunuzu təsdiqləyin.",
+    "create": "Token yarat",
+    "failed": "Xəta: tokeni yaratmaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "limit": "Sizdə {most} işləyən giriş tokeni var — bir hesabın sahib ola biləcəyi maksimum say. Başqasını yaratmaq üçün birini ləğv edin.",
+    "newHeading": "Yeni tokeninizi indi kopyalayın",
+    "newText": "Bu, onun göstərildiyi yeganə vaxtdır. Ona sahib olan hər kəs işləməyi dayandırana qədər qeydlərinizi oxuya bilər, ona görə onu parol kimi qoruyun və yalnız öz köməkçinizə və ya skriptinizə verin.",
+    "newTextWrite": "Bu, onun göstərildiyi yeganə vaxtdır. Ona sahib olan hər kəs işləməyi dayandırana qədər qeydlərinizi oxuya və dəyişə bilər, ona görə onu parol kimi qoruyun və yalnız öz köməkçinizə və ya skriptinizə verin.",
+    "newLabel": "Yeni giriş tokeniniz",
+    "copy": "Tokeni kopyala",
+    "copied": "Kopyalandı.",
+    "copyFailed": "Kopyalamaq mümkün olmadı. Tokeni seçib özünüz kopyalayın.",
+    "done": "Kopyaladım",
+    "keptHeading": "Giriş tokenləriniz hələ də işləyir",
+    "keptText": "{count, plural, one {Parolunuzu dəyişmək giriş tokeninizi dayandırmadı. Başqasının onu bilə biləcəyinə görə dəyişmisinizsə, tokeni də ləğv edin.} other {Parolunuzu dəyişmək # giriş tokeninizi dayandırmadı. Başqasının onları bilə biləcəyinə görə dəyişmisinizsə, tokenləri də ləğv edin.}}",
+    "keep": "Onları saxla",
+    "signOutNote": "{count, plural, one {Bu həmçinin giriş tokeninizi həmişəlik dayandırır.} other {Bu həmçinin # giriş tokeninizi həmişəlik dayandırır.}}",
+    "noConfirm": "Bu tokendən gələn dəyişikliklər təsdiq tələb etmir",
+    "noConfirmHint": "Özünüz işlətdiyiniz skript üçün. Qoşulmuş tətbiqlərdə dəyişiklikləri təsdiqləməyi seçsəniz belə, bu tokendən heç vaxt soruşulmur. Bunu yalnız indi, token yaradılarkən seçə bilərsiniz."
+  },
+  "confirm": {
+    "title": "Dəyişikliyi təsdiqlə",
+    "lead": "Hesabınıza qoşulmuş tətbiq bu dəyişikliyi etməyi istəyir. Siz təsdiqləyənə qədər heç nə dəyişdirilmir.",
+    "from": "İstəyən: {name}",
+    "fromToken": "giriş tokeni",
+    "fromConnectedApp": "qoşulmuş tətbiq",
+    "selfDescribed": "özünü təsvir edən",
+    "selfDescribedNote": "O özünü qeydiyyatdan keçirib, buna görə adı yalnız özü haqqında dediyidir. Glazecalc onu yoxlamayıb.",
+    "asked": "İstənilib: {date}. {time} vaxtına qədər gözləyir, sonra heç nə dəyişdirilmir.",
+    "removal": "Bu nəsə silir: qeyd 30 gün ərzində geri qaytara biləcəyiniz Zibil qutusuna gedir və ya xammal əldə olan xammallardan çıxarılır.",
+    "check": "Yalnız bu dəyişikliyi siz istəmisinizsə təsdiqləyin. İstəməmisinizsə, rədd edin və Qoşulmuş tətbiqlər bölməsində tətbiqi ləğv edin.",
+    "approve": "Dəyişikliyi təsdiqlə",
+    "decline": "Rədd et",
+    "titleBefore": "Bu tətbiq onu dəyişməzdən əvvəl adı “{title}” idi.",
+    "untitled": "(başlıqsız)",
+    "changedAgo": "{minutes, plural, =0 {Bu tətbiq onu bir dəqiqədən az əvvəl dəyişib.} one {Bu tətbiq onu # dəqiqə əvvəl dəyişib.} other {Bu tətbiq onu # dəqiqə əvvəl dəyişib.}}",
+    "now": "İndi:",
+    "after": "Dəyişiklikdən sonra:",
+    "showAll": "Hamısını göstər",
+    "showLess": "Daha az göstər",
+    "othersHeading": "{name} tərəfindən daha {count, plural, one {# dəyişiklik gözləyir} other {# dəyişiklik gözləyir}}",
+    "approveAllShown": "{count, plural, one {{name} tərəfindən olan # dəyişikliyi təsdiqlə} other {{name} tərəfindən olan bütün # dəyişikliyi təsdiqlə}}",
+    "declineAll": "{count, plural, one {{name} tərəfindən olan # dəyişikliyi rədd et} other {{name} tərəfindən olan bütün # dəyişikliyi rədd et}}",
+    "decided": "Bu dəyişiklik artıq qərarlaşdırılıb.",
+    "notFound": "Bu ünvanda gözləyən dəyişiklik yoxdur. Artıq təsdiqlənmiş və ya rədd edilmiş, 30 dəqiqədən çox gözləmiş və ya başqa hesab üçün ola bilər.",
+    "signIn": "Dəyişikliyin aid olduğu hesabla Glazecalc-a daxil olun, sonra bu keçidi yenidən açın.",
+    "signInLink": "Daxil ol",
+    "loadFailed": "Dəyişikliyi yükləmək mümkün olmadı. Yenidən cəhd etmək üçün səhifəni yenidən yükləyin.",
+    "failed": "Xəta: cavabınızı göndərmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "apps": "Qoşulmuş tətbiqlərinizə baxın"
+  }
+}
