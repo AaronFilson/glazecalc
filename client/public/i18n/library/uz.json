@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Formulani oddiy raqamlar bilan kiriting, masalan {typed}: sonlar pastki indeksda koʻrinadi — {shown}. Formula qismlarini {joined} kabi birlashtirish uchun ushbu nuqtadan nusxa oling:",
+    "relatedTo": "Bogʻliq",
+    "notes": "Izohlar",
+    "loi": "Qizdirishdagi yoʻqotish (LOI), %",
+    "molecularWeight": "Xom formulaning molekulyar ogʻirligi (faqat LOI boʻsh boʻlsa ishlatiladi)",
+    "formulaHeading": "Formula, pishirilgan",
+    "oxideSelection": "Oksid",
+    "noOxide": "yoʻq",
+    "addOxide": "Oksidni roʻyxatga qoʻshish",
+    "formulaIn": "Bu formula oʻlchov birligi",
+    "percent": "Foiz",
+    "molecular": "Molekulyar (unitar)",
+    "amount": "miqdor",
+    "removeOxide": "Oʻchirish",
+    "removeOxideName": "{oxide} oksidini formuladan oʻchirish",
+    "save": "Saqlash",
+    "elements": "Elementlar",
+    "removeNote": "Saqlangan retseptlar oʻz nusxasini saqlab qoladi, shuning uchun ular oʻzgarmaydi.",
+    "saveFailed": "Xato: serverga soʻrov yuborish amalga oshmadi."
+  },
+  "material": {
+    "title": "Materiallar",
+    "lead": "Kimyoviy formula yoki oksid tahlili sifatida kiritilgan shaxsiy xomashyo materiallaringiz.",
+    "newHeading": "Material qoʻshish",
+    "name": "Nomi",
+    "rawFormula": "Xom formula",
+    "weightsNote": "Saqlaganingizda ekvivalent va pishirilgandan keyingi ogʻirliklar formula hamda LOI asosida hisoblanadi.",
+    "mineHeading": "Mening materiallarim",
+    "none": "Hozircha yoʻq. Quyida qoʻshgan materiallaringiz standart materiallar qatorida retseptlaringizga kiritilishi mumkin.",
+    "rawFormulaColumn": "Xom formula",
+    "standardHeading": "Standart materiallar",
+    "fetchFailed": "Materiallar ma’lumotini olishda xato yuz berdi.",
+    "standardFetchFailed": "Standart materiallar ma’lumotini olishda xato yuz berdi.",
+    "saved": "Muvaffaqiyatli. Material ma’lumotlar bazasiga qoʻshildi."
+  },
+  "additive": {
+    "title": "Qoʻshimchalar va boʻyovchi moddalar",
+    "lead": "Asosiy retsept ustiga qoʻshiladigan boʻyovchi moddalar va xiralashtiruvchilar, masalan kobalt yoki qalay oksidi. Retseptda ularni Seger formulasidan chiqarib qoʻyish yoki hisobga olish mumkin.",
+    "newHeading": "Qoʻshimcha yoki boʻyovchi modda qoʻshish",
+    "name": "Nomi",
+    "formulaAsSold": "Sotuvdagi formulasi",
+    "noChemistry": "Oksid tahlili yoʻq, masalan tayyor sanoat pigmenti: Seger formulasidan chiqarib tashlash",
+    "firedNote": "Pishirilgandan keyin sirga nima berishini kiriting: qora kobalt oksidi ({asSold}) pishirilganda {loi}% LOI bilan {fired} beradi. Shunda retsept uni Seger formulasida hisobga olishi mumkin.",
+    "mineHeading": "Mening qoʻshimchalarim va boʻyovchi moddalarim",
+    "none": "Hozircha yoʻq. Quyida qoʻshgan qoʻshimchalaringiz standart qoʻshimchalar qatorida retseptlaringizga kiritilishi mumkin.",
+    "standardHeading": "Standart qoʻshimchalar",
+    "fetchFailed": "Qoʻshimchalar ma’lumotini olishda xato yuz berdi.",
+    "standardFetchFailed": "Standart qoʻshimchalar ma’lumotini olishda xato yuz berdi.",
+    "saved": "Muvaffaqiyatli. Qoʻshimcha ma’lumotlar bazasiga qoʻshildi."
+  }
+}

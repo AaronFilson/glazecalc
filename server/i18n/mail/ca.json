@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "S’ha canviat la vostra contrasenya de Glazecalc",
+    "text": "S’acaba de canviar la contrasenya del compte de Glazecalc {account}, i s’ha tancat la sessió a tots els dispositius on era iniciada.\n\nSi heu estat vós, no cal fer res més. Si no, restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "S’ha demanat una adreça electrònica nova per al vostre compte de Glazecalc",
+    "text": "S’acaba de demanar un canvi d’adreça electrònica al compte de Glazecalc {account}. S’ha enviat un enllaç a l’adreça nova, i el canvi només es fa quan s’obre aquest enllaç.\n\nSi heu estat vós, no cal fer res més. Si no, algú pot saber la vostra contrasenya: restabliu-la immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Confirmeu la vostra adreça electrònica nova per a Glazecalc",
+    "text": "Algú (esperem que vós) ha demanat fer servir {account} com a adreça electrònica del seu compte de Glazecalc.\n\nPer fer el canvi, obriu aquest enllaç abans de {hours} hores:\n\n{link}\n\nL’enllaç funciona una sola vegada, i es tancarà la sessió a tots els dispositius on era iniciada. Si no ho heu demanat, ignoreu aquest correu; no canviarà res.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "no preguntar mai. Els canvis d’aplicacions i testimonis d’accés es fan immediatament",
+    "removals": "preguntar només abans de supressions: moure un registre a la Paperera o treure un material dels materials disponibles. La resta de canvis d’aplicacions i testimonis d’accés es fan immediatament"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc ara pregunta menys abans que les aplicacions modifiquin els vostres registres",
+    "text": "Confirmar abans dels canvis, al compte de Glazecalc {account}, s’acaba de configurar com a: {choice}.\n\nSi heu estat vós, no cal fer res més. Ho podeu veure i canviar a Aplicacions connectades a {page}\n\nSi no, torneu-ho a configurar allà, revoqueu qualsevol aplicació o testimoni que no conegueu i restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "S’ha connectat una aplicació al vostre compte de Glazecalc",
+    "opening": "S’ha connectat una aplicació al compte de Glazecalc {account} el {date} a les {time} (UTC).\n\n",
+    "named": "L’aplicació: «{name}»\n",
+    "checked": "La seva adreça, comprovada per Glazecalc: {host}\n",
+    "selfDescribed": "S’ha registrat ella mateixa, així que el seu nom és només el que diu d’ella mateixa.\n",
+    "answerAt": "Rep la resposta a: {host}\n",
+    "loopback": "Rep la resposta a l’ordinador des d’on s’ha connectat ({host}).\n",
+    "read": "\nPot llegir les receptes, el quadern, els materials, els disponibles i la configuració desats al compte. No pot modificar res.\n\n",
+    "write": "\nPot llegir les receptes, el quadern, els materials, els disponibles i la configuració desats al compte, i durant {days} dies també els pot modificar: crear i modificar registres, i moure’ls a la Paperera. Cada canvi conserva una versió del registre tal com era, així que el podeu desfer al lloc web.\n\n",
+    "closing": "Si heu estat vós, no cal fer res més. Podeu veure què fa i revocar-la a {page}\n\nSi no, revoqueu-la allà i restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "S’ha eliminat el vostre compte de Glazecalc",
+    "text": "El compte de Glazecalc {account} s’ha eliminat, amb tot el que hi havia desat: receptes, materials, coccions, notes i configuració. No es pot desfer.\n\nLes còpies a les còpies de seguretat del lloc s’eliminen a mesura que caduquen, abans de {days} dies.\n\nPodeu crear un compte nou en qualsevol moment.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "una aplicació d’autenticació",
+    "passkey": "la clau d’accés «{name}»"
+  },
+  "MFA_ADDED": {
+    "subject": "S’ha afegit un pas d’inici de sessió al vostre compte de Glazecalc",
+    "text": "S’acaba d’afegir al compte de Glazecalc {account} com a segon pas per iniciar sessió: {method}.\n\nSi heu estat vós, no cal fer res més. Deseu els vostres codis de recuperació en un lloc segur. Si no, algú pot saber la vostra contrasenya: restabliu-la immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Es desactivarà l’inici de sessió en dos passos al vostre compte de Glazecalc",
+    "text": "Algú ha demanat desactivar l’inici de sessió en dos passos al compte de Glazecalc {account}, perquè s’havien perdut totes les aplicacions d’autenticació, claus d’accés i codis de recuperació.\n\nL’inici de sessió en dos passos es desactivarà el {date} tret que escriviu a privacy@glazecalcapp.com abans d’aquesta data. Després d’això, es podrà iniciar sessió al compte només amb la contrasenya.\n\nSi heu estat vós, no cal fer res més. Si no, escriviu ara a privacy@glazecalcapp.com i restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "S’ha desactivat l’inici de sessió en dos passos al vostre compte de Glazecalc",
+    "text": "S’acaba de desactivar l’inici de sessió en dos passos al compte de Glazecalc {account}: s’han suprimit totes les aplicacions d’autenticació, claus d’accés i codis de recuperació, i s’ha tancat la sessió a tots els dispositius on era iniciada. Ara per iniciar sessió només cal la contrasenya.\n\nPodeu tornar a activar l’inici de sessió en dos passos a la pàgina del compte. Si no ho heu demanat, restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "S’ha suprimit un pas d’inici de sessió del vostre compte de Glazecalc",
+    "text": "S’acaba de suprimir del compte de Glazecalc {account} com a segon pas per iniciar sessió: {method}. Si era el darrer, ara per iniciar sessió només cal la contrasenya.\n\nSi heu estat vós, no cal fer res més. Si no, restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "S’ha afegit una nova forma d’iniciar sessió al vostre compte de Glazecalc",
+    "text": "Ara podeu iniciar sessió al compte de Glazecalc {account} amb {provider}.\n\nSi heu estat vós, no cal fer res més. Si no, desenllaceu-ho a la pàgina del compte a {page} i restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "S’ha suprimit una forma d’iniciar sessió del vostre compte de Glazecalc",
+    "text": "S’ha desenllaçat {provider} del compte de Glazecalc {account}, i ja no es pot fer servir per iniciar-hi sessió.\n\nSi heu estat vós, no cal fer res més. Si no, algú pot tenir la sessió iniciada al vostre compte: restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Codis de recuperació nous per al vostre compte de Glazecalc",
+    "text": "S’acaben de crear codis de recuperació nous per al compte de Glazecalc {account}. Els codis anteriors ja no funcionen.\n\nSi heu estat vós, deseu els codis nous en un lloc segur. Si no, restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "S’ha fet servir un codi de recuperació al vostre compte de Glazecalc",
+    "text": "S’acaba de fer servir un dels codis de recuperació del compte de Glazecalc {account}, així que no tornarà a funcionar. Codis sense fer servir que queden: {left}. Podeu crear codis nous a la pàgina del compte: {page}\n\nSi no heu estat vós, algú pot tenir la vostra contrasenya i els codis: restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Restabliu la vostra contrasenya de Glazecalc",
+    "text": "Algú (esperem que vós) ha demanat restablir la contrasenya del compte de Glazecalc {account}.\n\nPer triar una contrasenya nova, obriu aquest enllaç abans de {minutes} minuts:\n\n{link}\n\nL’enllaç funciona una sola vegada. Si no ho heu demanat, ignoreu aquest correu; la vostra contrasenya continua igual.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "S’ha canviat la vostra contrasenya de Glazecalc",
+    "opening": "S’acaba de restablir la contrasenya del compte de Glazecalc {account}, i s’ha tancat la sessió a tots els dispositius on era iniciada.\n\n",
+    "stopped": "Per si algú altre tenia la contrasenya antiga, el restabliment també ha aturat això:\n\n",
+    "tokens": "- Els testimonis d’accés i les aplicacions connectades que podien accedir a la vostra feina desada ({count}). Si encara en necessiteu un, creeu un testimoni nou a la pàgina del compte a {page}\n",
+    "providers": "- Iniciar sessió amb {providers}, que podeu tornar a enllaçar a la pàgina del compte a {page}\n",
+    "shareLinks": "- Els enllaços que havíeu creat per compartir receptes. En podeu crear de nous des de cada recepta.\n",
+    "closing": "\nSi heu estat vós, no cal fer res més. Si no, restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Algú ha introduït la vostra contrasenya de Glazecalc però no ha acabat d’iniciar sessió",
+    "text": "Algú ha introduït la contrasenya correcta del compte de Glazecalc {account}, però no ha acabat el segon pas de l’inici de sessió. El vostre segon pas l’ha aturat.\n\nSi heu estat vós, no cal fer res més. Si no, algú sap la vostra contrasenya: canvieu-la immediatament. La podeu restablir a {forgot}\n\nDesprés de 10 codis incorrectes d’una aplicació d’autenticació, es rebutgen els codis durant una hora; després de 10 més, durant un dia; i després durant una setmana cada vegada. Una clau d’accés o un codi de recuperació continuen funcionant mentre es rebutgen els codis. Restablir la contrasenya per correu deixa fora aquesta persona: s’acaba qualsevol inici de sessió que hagi començat, la contrasenya que sap deixa de funcionar i els codis tornen a funcionar.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Un testimoni d’accés per al vostre compte de Glazecalc caduca aviat",
+    "text": "El testimoni d’accés anomenat «{name}» al compte de Glazecalc {account} deixa de funcionar el {date}.\n\nSi encara el feu servir, creeu un testimoni nou abans d’aleshores a {page} i doneu-lo al vostre assistent o script en lloc de l’antic. Si ja no el feu servir, no cal fer res.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Un testimoni d’accés nou per al vostre compte de Glazecalc",
+    "text": "S’acaba de crear un testimoni d’accés anomenat «{name}» per al compte de Glazecalc {account}. Pot llegir les receptes, els materials, les notes i els registres de cocció desats al compte fins al {date}.\n\nSi heu estat vós, no cal fer res més. Podeu veure i revocar els vostres testimonis a {page}\n\nSi no, revoqueu-lo allà i restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Un testimoni d’accés nou que pot modificar els vostres registres de Glazecalc",
+    "text": "S’acaba de crear un testimoni d’accés anomenat «{name}» per al compte de Glazecalc {account}. Pot llegir i modificar les receptes, els materials, les notes i els registres de cocció desats al compte, i moure’ls a la Paperera, fins al {date}. Cada canvi que fa conserva el registre tal com era, així que el podeu desfer al lloc web.\n\nSi heu estat vós, no cal fer res més. Podeu veure i revocar els vostres testimonis a {page}\n\nSi no, revoqueu-lo allà i restabliu la contrasenya immediatament a {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Confirmeu la vostra adreça electrònica per a Glazecalc",
+    "text": "Algú (esperem que vós) ha creat un compte de Glazecalc amb l’adreça {account}.\n\nPer confirmar que aquesta adreça és vostra, obriu aquest enllaç abans de {hours} hores:\n\n{link}\n\nL’enllaç funciona una sola vegada. Si no heu creat cap compte, ignoreu aquest correu; no se us enviarà res més tret que ho demaneu.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Glazecalc parolingiz oʻzgartirildi",
+    "text": "{account} Glazecalc hisobi uchun parol hozirgina oʻzgartirildi va hisobga kirilgan barcha qurilmalardan chiqildi.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Agar siz boʻlmasangiz, parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Glazecalc hisobingiz uchun yangi elektron pochta soʻraldi",
+    "text": "{account} Glazecalc hisobida elektron pochtani oʻzgartirish soʻraldi. Yangi manzilga havola yuborildi va oʻzgarish faqat oʻsha havola ochilganda amalga oshadi.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Agar siz boʻlmasangiz, kimdir parolingizni bilishi mumkin: uni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Glazecalc uchun yangi elektron pochtangizni tasdiqlang",
+    "text": "Kimdir (umid qilamizki, siz) {account} manzilidan oʻzining Glazecalc hisobi uchun elektron pochta sifatida foydalanishni soʻradi.\n\nOʻzgartirishni amalga oshirish uchun ushbu havolani {hours} soat ichida oching:\n\n{link}\n\nHavola bir marta ishlaydi va hisobga kirilgan barcha qurilmalardan chiqiladi. Agar buni siz soʻramagan boʻlsangiz, ushbu xatni e’tiborsiz qoldiring; hech narsa oʻzgarmaydi.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "hech qachon soʻramaslik. Ilovalar va kirish tokenlari orqali kiritilgan oʻzgarishlar darhol bajariladi",
+    "removals": "faqat oʻchirishlardan oldin soʻrash: yozuvni Savatga oʻtkazish yoki materialni qoʻldagi materiallardan olib tashlash. Ilovalar va kirish tokenlari orqali boshqa oʻzgarishlar darhol bajariladi"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc endi ilovalar yozuvlaringizni oʻzgartirishidan oldin kamroq soʻraydi",
+    "text": "{account} Glazecalc hisobida «Oʻzgarishlardan oldin tasdiqlash» sozlamasi hozirgina quyidagicha belgilandi: {choice}.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Uni {page} sahifasidagi «Ulangan ilovalar» boʻlimida koʻrishingiz va oʻzgartirishingiz mumkin.\n\nAgar siz boʻlmasangiz, uni oʻsha yerda avvalgi holatiga qaytaring, oʻzingiz bilmagan har qanday ilova yoki tokenni bekor qiling va parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Glazecalc hisobingizga ilova ulandi",
+    "opening": "{account} Glazecalc hisobiga {date} kuni soat {time} (UTC) da ilova ulandi.\n\n",
+    "named": "Ilova: \"{name}\"\n",
+    "checked": "Glazecalc tomonidan tekshirilgan manzili: {host}\n",
+    "selfDescribed": "U oʻzini oʻzi roʻyxatdan oʻtkazgan, shuning uchun uning nomi faqat oʻzi haqida aytgan ma’lumotidir.\n",
+    "answerAt": "U javobni quyidagi manzilda oladi: {host}\n",
+    "loopback": "U javobni ulangan kompyuterning oʻzida oladi ({host}).\n",
+    "read": "\nU hisobda saqlangan retseptlar, daftar, materiallar, javon va sozlamalarni oʻqiy oladi. Hech narsani oʻzgartira olmaydi.\n\n",
+    "write": "\nU hisobda saqlangan retseptlar, daftar, materiallar, javon va sozlamalarni oʻqiy oladi hamda {days} kun davomida ularni oʻzgartira oladi: yozuvlar yaratishi, oʻzgartirishi va ularni Savatga oʻtkazishi mumkin. Har bir oʻzgarish yozuvning avvalgi nusxasini saqlab qoladi, shuning uchun uni veb-saytda ortga qaytarishingiz mumkin.\n\n",
+    "closing": "Agar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. U nima qila olishini koʻrishingiz va ulanishni {page} sahifasida bekor qilishingiz mumkin.\n\nAgar siz boʻlmasangiz, uni oʻsha yerda bekor qiling va parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Glazecalc hisobingiz oʻchirildi",
+    "text": "{account} Glazecalc hisobi unda saqlangan barcha narsalar — retseptlar, materiallar, pishirishlar, qaydlar va sozlamalar bilan birga oʻchirildi. Buni ortga qaytarib boʻlmaydi.\n\nSayt zaxira nusxalaridagi nusxalar zaxira nusxalarining muddati tugashi bilan {days} kun ichida oʻchiriladi.\n\nIstalgan vaqtda yangi hisob ochishingiz mumkin.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "autentifikator ilovasi",
+    "passkey": "\"{name}\" kirish kaliti (passkey)"
+  },
+  "MFA_ADDED": {
+    "subject": "Glazecalc hisobingizga kirish bosqichi qoʻshildi",
+    "text": "{account} Glazecalc hisobiga kirishda ikkinchi bosqich sifatida hozirgina quyidagi usul qoʻshildi: {method}.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Tiklash kodlaringizni xavfsiz joyda saqlang. Agar siz boʻlmasangiz, kimdir parolingizni bilishi mumkin: uni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Glazecalc hisobingizdagi ikki bosqichli kirish oʻchiriladi",
+    "text": "Kimdir {account} Glazecalc hisobi uchun barcha autentifikator ilovalari, kirish kalitlari va tiklash kodlari yoʻqolgani sababli ikki bosqichli kirishni oʻchirishni soʻradi.\n\nAgar {date} sanasidan oldin privacy@glazecalcapp.com manziliga yozmasangiz, ikki bosqichli kirish oʻchiriladi. Shundan keyin hisobga faqat parolning oʻzi bilan kirish mumkin boʻladi.\n\nAgar buni siz soʻragan boʻlsangiz, boshqa hech narsa qilish shart emas. Agar siz boʻlmasangiz, hoziroq privacy@glazecalcapp.com manziliga yozing va parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Glazecalc hisobingizdagi ikki bosqichli kirish oʻchirildi",
+    "text": "{account} Glazecalc hisobidagi ikki bosqichli kirish hozirgina oʻchirildi: barcha autentifikator ilovalari, kirish kalitlari va tiklash kodlari olib tashlandi hamda hisobga kirilgan barcha qurilmalardan chiqildi. Endi kirish uchun faqat parol talab qilinadi.\n\nHisob sahifangizda ikki bosqichli kirishni yana yoqishingiz mumkin. Agar buni siz soʻramagan boʻlsangiz, parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Glazecalc hisobingizdan kirish bosqichi olib tashlandi",
+    "text": "{account} Glazecalc hisobidan kirishda ikkinchi bosqich sifatida ishlatilgan usul hozirgina olib tashlandi: {method}. Agar u oxirgisi boʻlgan boʻlsa, endi kirish uchun faqat parol kerak boʻladi.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Agar siz boʻlmasangiz, parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Glazecalc hisobingizga yangi kirish usuli qoʻshildi",
+    "text": "Endi {account} Glazecalc hisobiga {provider} orqali kirishingiz mumkin.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Agar siz boʻlmasangiz, {page} manzilidagi hisob sahifangizda uni uzing va parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Glazecalc hisobingizdan kirish usuli olib tashlandi",
+    "text": "{provider} {account} Glazecalc hisobidan uzildi va endi unga kirish uchun ishlatib boʻlmaydi.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Agar siz boʻlmasangiz, kimdir hisobingizga kirgan boʻlishi mumkin: parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Glazecalc hisobingiz uchun yangi tiklash kodlari",
+    "text": "{account} Glazecalc hisobi uchun hozirgina yangi tiklash kodlari yaratildi. Eski kodlar endi ishlamaydi.\n\nAgar buni siz qilgan boʻlsangiz, yangi kodlarni xavfsiz joyda saqlang. Agar siz boʻlmasangiz, parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Glazecalc hisobingizda tiklash kodi ishlatildi",
+    "text": "{account} Glazecalc hisobi uchun tiklash kodlaridan biri hozirgina ishlatildi, shuning uchun u boshqa ishlamaydi. Qolgan ishlatilmagan kodlar: {left}. Yangi kodlarni hisob sahifangizda yaratishingiz mumkin: {page}\n\nAgar buni siz qilmagan boʻlsangiz, kimdir parolingiz va kodlaringizga ega boʻlishi mumkin: parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Glazecalc parolingizni tiklash",
+    "text": "Kimdir (umid qilamizki, siz) {account} Glazecalc hisobi parolini tiklashni soʻradi.\n\nYangi parol tanlash uchun ushbu havolani {minutes} daqiqa ichida oching:\n\n{link}\n\nHavola bir marta ishlaydi. Agar buni siz soʻramagan boʻlsangiz, ushbu xatni e’tiborsiz qoldiring; parolingiz oʻzgarishsiz qoladi.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Glazecalc parolingiz oʻzgartirildi",
+    "opening": "{account} Glazecalc hisobi paroli hozirgina tiklandi va hisobga kirilgan barcha qurilmalardan chiqildi.\n\n",
+    "stopped": "Agar eski parol boshqa birovda boʻlgan boʻlsa, tiklash quyidagilarni ham toʻxtatdi:\n\n",
+    "tokens": "- Saqlangan ishlaringizga kira oladigan kirish tokenlari va ulangan ilovalar ({count}). Agar birortasi hali ham kerak boʻlsa, {page} manzilidagi hisob sahifangizda yangi token yarating.\n",
+    "providers": "- {providers} orqali kirish; ularni {page} manzilidagi hisob sahifangizda qayta ulashingiz mumkin.\n",
+    "shareLinks": "- Retseptlarni ulashish uchun yaratgan havolalaringiz. Har bir retseptdan yangilarini yaratishingiz mumkin.\n",
+    "closing": "\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Agar siz boʻlmasangiz, parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Kimdir Glazecalc parolingizni kiritdi, lekin kirishni yakunlamadi",
+    "text": "Kimdir {account} Glazecalc hisobi uchun toʻgʻri parolni kiritdi, biroq kirishning ikkinchi bosqichini yakunlamadi. Ikkinchi bosqich ularni ichkariga kiritmadi.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Agar siz boʻlmasangiz, kimdir parolingizni biladi: uni darhol oʻzgartiring. Uni {forgot} sahifasida tiklashingiz mumkin.\n\nAutentifikator ilovasidan 10 marta notoʻgʻri kod kiritilgach, kodlar bir soatga rad etiladi; yana 10 martadan keyin bir kunga; shundan keyin har safar bir haftaga. Kodlar rad etilganda ham kirish kaliti (passkey) yoki tiklash kodi ishlayveradi. Parolni elektron pochta orqali tiklash oʻsha shaxsning yoʻlini yopadi: u boshlagan har qanday kirish tugaydi, u biladigan parol ishlamay qoladi va kodlar yana ishlay boshlaydi.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Glazecalc hisobingiz uchun kirish tokenining muddati tez orada tugaydi",
+    "text": "{account} Glazecalc hisobidagi \"{name}\" nomli kirish tokeni {date} kuni ishlashdan toʻxtaydi.\n\nAgar undan hali ham foydalanayotgan boʻlsangiz, oʻsha sanagacha {page} sahifasida yangi token yarating va yordamchingiz yoki skriptingizga eskisining oʻrniga bering. Agar endi foydalanmasangiz, hech narsa qilish shart emas.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Glazecalc hisobingiz uchun yangi kirish tokeni",
+    "text": "{account} Glazecalc hisobi uchun hozirgina \"{name}\" nomli kirish tokeni yaratildi. U {date} sanasigacha hisobda saqlangan retseptlar, materiallar, qaydlar va pishirish jurnallarini oʻqiy oladi.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Tokenlaringizni {page} sahifasida koʻrishingiz va bekor qilishingiz mumkin.\n\nAgar siz boʻlmasangiz, uni oʻsha yerda bekor qiling va parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Glazecalc yozuvlaringizni oʻzgartira oladigan yangi kirish tokeni",
+    "text": "{account} Glazecalc hisobi uchun hozirgina \"{name}\" nomli kirish tokeni yaratildi. U {date} sanasigacha hisobda saqlangan retseptlar, materiallar, qaydlar va pishirish jurnallarini oʻqishi, oʻzgartirishi va ularni Savatga oʻtkazishi mumkin. U kiritgan har bir oʻzgarish yozuvning avvalgi nusxasini saqlab qoladi, shuning uchun uni veb-saytda ortga qaytarishingiz mumkin.\n\nAgar buni siz qilgan boʻlsangiz, boshqa hech narsa qilish shart emas. Tokenlaringizni {page} sahifasida koʻrishingiz va bekor qilishingiz mumkin.\n\nAgar siz boʻlmasangiz, uni oʻsha yerda bekor qiling va parolingizni darhol {forgot} sahifasida tiklang.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Glazecalc uchun elektron pochtangizni tasdiqlang",
+    "text": "Kimdir (umid qilamizki, siz) {account} manzili bilan Glazecalc hisobi ochdi.\n\nBu manzil sizniki ekanligini tasdiqlash uchun ushbu havolani {hours} soat ichida oching:\n\n{link}\n\nHavola bir marta ishlaydi. Agar hisob ochmagan boʻlsangiz, ushbu xatni e’tiborsiz qoldiring; oʻzingiz soʻramasangiz, sizga boshqa xabar yuborilmaydi.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

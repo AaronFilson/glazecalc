@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Iniciar sessió",
+    "keepHeading": "Conservar la vostra feina",
+    "signUpHeading": "Crear el vostre compte",
+    "signInLead": "Us donem la benvinguda de nou al vostre quadern d’esmalts.",
+    "keepLead": "Conserveu tot el que heu fet com a {name}: afegiu la vostra adreça electrònica i una contrasenya. Continua essent gratuït.",
+    "signUpLead": "Gratuït. Les vostres receptes, materials i notes es guarden en privat al vostre compte.",
+    "trialNote": "Ja teniu compte? En iniciar sessió hi transferiu tot el que heu fet com a {name}. Sou nou aquí? <signup>Creeu un compte</signup> per conservar-ho.",
+    "email": "Adreça electrònica",
+    "password": "Contrasenya",
+    "passwordHint": "Almenys 8 caràcters.",
+    "confirmation": "Confirmar la contrasenya",
+    "keepSignedIn": "Mantén la sessió iniciada en aquest dispositiu",
+    "passwordMissing": "Introduïu la contrasenya.",
+    "createAccount": "Crear compte",
+    "signIn": "Iniciar sessió",
+    "haveAccount": "Ja teniu compte? <signin>Inicieu sessió</signin>",
+    "privacy": "La vostra adreça electrònica i el que deseu es fan servir només per fer funcionar el vostre compte, i s’emmagatzemen amb Amazon Web Services als Estats Units. <privacy>Com tracta Glazecalc les vostres dades</privacy>",
+    "terms": "En crear un compte, accepteu les <terms>Condicions d’ús</terms>.",
+    "dataNotice": "Glazecalc és un projecte gratuït i de codi obert, i els comptes es guarden en servidors als Estats Units. Podeu llegir les guies i provar la calculadora sense compte, o executar la vostra pròpia còpia. Decidir si creeu un compte aquí és cosa vostra, i el projecte no n’accepta cap responsabilitat. <where>On es guarda el vostre compte i la vostra elecció</where>",
+    "forgot": "Heu oblidat la contrasenya? Restabliu-la",
+    "newHere": "Sou nou aquí? <signup>Creeu un compte gratuït</signup>",
+    "signUpFailed": "Error: no s’ha pogut crear el compte.",
+    "signInFailed": "Error: no s’ha pogut iniciar sessió.",
+    "or": "o",
+    "passkeySignIn": "Iniciar sessió amb clau d’accés",
+    "passkeyHint": "Una clau d’accés fa servir l’empremta, la cara o el bloqueig de pantalla en lloc d’una contrasenya. Afegiu-ne una a la pàgina del compte."
+  },
+  "secondStep": {
+    "heading": "Inici de sessió en dos passos",
+    "signingInAs": "La contrasenya és correcta. Un pas més per iniciar sessió com a {email}.",
+    "leadCode": "Obriu la vostra aplicació d’autenticació i introduïu el codi que mostra per a Glazecalc.",
+    "leadPasskey": "Feu servir la vostra clau d’accés per acabar d’iniciar sessió.",
+    "leadRecovery": "Introduïu un dels codis de recuperació que vàreu desar en activar l’inici de sessió en dos passos. Cada codi serveix una vegada.",
+    "code": "Codi de l’aplicació d’autenticació",
+    "codeHint": "{digits} dígits. Es mostra un codi nou cada 30 segons.",
+    "codeFormat": "Introduïu el codi de {digits} dígits de l’aplicació d’autenticació.",
+    "recoveryCode": "Codi de recuperació",
+    "recoveryHint": "Té un aspecte semblant a abcde-12345.",
+    "recoveryMissing": "Introduïu un dels vostres codis de recuperació.",
+    "finish": "Acabar d’iniciar sessió",
+    "usePasskey": "Fer servir una clau d’accés",
+    "noPasskeysHere": "Aquest navegador no pot fer servir claus d’accés. Feu servir un altre mètode a sota, o inicieu sessió en un dispositiu que sí que pugui.",
+    "useRecovery": "Fer servir un codi de recuperació",
+    "useApp": "Fer servir l’aplicació d’autenticació",
+    "startOver": "Tornar a començar",
+    "reloadNote": "Aquest pas espera {minutes} minuts. Si sortiu o torneu a carregar aquesta pàgina, haureu de tornar a introduir la contrasenya.",
+    "expired": "L’inici de sessió ha trigat massa. Torneu a introduir la contrasenya."
+  },
+  "passkey": {
+    "cancelled": "No s’ha fet servir la clau d’accés: s’ha cancel·lat o caducat la sol·licitud, o aquest dispositiu no té cap clau d’accés per a Glazecalc. Torneu-ho a provar o feu servir un altre mètode.",
+    "registered": "Aquesta clau d’accés ja és al vostre compte.",
+    "browserFailed": "Aquest navegador no ha pogut fer servir la clau d’accés. Torneu-ho a provar o feu servir un altre mètode."
+  },
+  "forgot": {
+    "heading": "Restablir la contrasenya",
+    "checkInbox": "Comproveu la safata d’entrada i la carpeta de correu brossa. Si no arriba res, comproveu l’adreça i torneu-ho a demanar.",
+    "intro": "Introduïu l’adreça electrònica del vostre compte i us enviarem un enllaç per triar una contrasenya nova.",
+    "email": "Adreça electrònica:",
+    "send": "Enviar enllaç de restabliment",
+    "back": "Tornar a l’inici de sessió",
+    "failed": "Error: no s’ha pogut enviar el correu de restabliment. Torneu-ho a provar."
+  },
+  "reset": {
+    "heading": "Triar una contrasenya nova",
+    "signIn": "Iniciar sessió",
+    "incomplete": "Aquesta pàgina necessita l’enllaç d’un correu de restabliment de contrasenya, i aquest és incomplet.",
+    "askAgain": "Demanar un enllaç nou",
+    "password": "Contrasenya nova:",
+    "confirmation": "Confirmar la contrasenya nova:",
+    "save": "Desar la contrasenya nova",
+    "hint": "Almenys 8 caràcters. Es tancarà la sessió a tots els dispositius connectats al compte.",
+    "failed": "Error: no s’ha pogut canviar la contrasenya. Torneu-ho a provar.",
+    "secondStep": "Si el vostre compte fa servir l’inici de sessió en dos passos, continuareu necessitant l’aplicació d’autenticació, una clau d’accés o un codi de recuperació per iniciar sessió."
+  },
+  "account": {
+    "trialTitle": "El vostre període de prova",
+    "trialLead": "Esteu provant Glazecalc com a {name}.",
+    "keepHeading": "Conservar la vostra feina",
+    "keepText": "Aquesta prova i tot el que conté s’eliminaran el {date}. Creeu un compte gratuït per conservar-ho: les receptes, els materials i les notes es mantindran tal com són, i {name} continuarà essent el vostre nom visible.",
+    "createAccount": "Crear un compte",
+    "title": "El vostre compte",
+    "signedInAs": "Sessió iniciada com a {email}.",
+    "contents": "En aquesta pàgina",
+    "changeHeading": "Canviar la contrasenya",
+    "current": "Contrasenya actual",
+    "currentMissing": "Introduïu la contrasenya actual.",
+    "password": "Contrasenya nova",
+    "passwordHint": "Almenys 8 caràcters. Es tancarà la sessió als altres dispositius connectats a aquest compte.",
+    "confirmation": "Confirmar la contrasenya nova",
+    "change": "Canviar la contrasenya",
+    "changeFailed": "Error: no s’ha pogut canviar la contrasenya. Torneu-ho a provar.",
+    "deleteHeading": "Eliminar el vostre compte",
+    "deleteText": "Això elimina el vostre compte i tot el que hi heu desat: receptes, materials, additius, notes, registres de cocció i consells. Això no es pot desfer.",
+    "deletePassword": "La vostra contrasenya, per confirmar",
+    "deletePasswordMissing": "Introduïu la contrasenya per confirmar.",
+    "delete": "Eliminar el meu compte",
+    "deleteFailed": "Error: no s’ha pogut eliminar el compte. Torneu-ho a provar.",
+    "unverifiedHeading": "Confirmar l’adreça electrònica",
+    "unverifiedText": "Vàrem enviar un enllaç a {email} quan vàreu crear aquest compte. Obriu-lo per confirmar que l’adreça és vostra. Fins aleshores només hi enviem correu quan ho demaneu, com per a un restabliment de contrasenya.",
+    "resend": "Tornar a enviar l’enllaç",
+    "resendFailed": "Error: no s’ha pogut enviar l’enllaç. Torneu-ho a provar.",
+    "emailHeading": "Canviar l’adreça electrònica",
+    "emailText": "Enviem un enllaç a l’adreça nova, i la vostra adreça canvia quan l’obriu. També n’avisem l’adreça actual. Es tancarà la sessió a tots els dispositius connectats a aquest compte.",
+    "newEmail": "Adreça electrònica nova",
+    "emailPassword": "La vostra contrasenya, per confirmar",
+    "emailSend": "Enviar l’enllaç",
+    "emailFailed": "Error: no s’ha pogut enviar l’enllaç. Torneu-ho a provar.",
+    "signOutHeading": "Tancar la sessió a tot arreu",
+    "signOutText": "Tanca la sessió a tots els dispositius, aquest inclòs, i atura els testimonis d’accés i els enllaços compartits. Feu-ho servir si heu perdut un dispositiu o creieu que algú altre té el vostre accés.",
+    "signOutButton": "Tancar la sessió a tot arreu",
+    "signOutFailed": "Error: no s’ha pogut tancar la sessió. Torneu-ho a provar.",
+    "confirmStep": "L’inici de sessió en dos passos és activat, així que confirmeu que sou vós: la contrasenya i un segon pas."
+  },
+  "mfa": {
+    "heading": "Inici de sessió en dos passos",
+    "intro": "Demaneu un segon pas en iniciar sessió, a més de la contrasenya: un codi d’una aplicació d’autenticació o una clau d’accés. Així, algú que sàpiga la vostra contrasenya tampoc no podrà entrar-hi.",
+    "loadFailed": "No s’ha pogut carregar l’inici de sessió en dos passos. Torneu a carregar la pàgina.",
+    "on": "L’inici de sessió en dos passos és activat.",
+    "onText": "Inicieu sessió amb la contrasenya i un segon pas, o només amb una clau d’accés.",
+    "off": "L’inici de sessió en dos passos és desactivat.",
+    "badgeOn": "Activat",
+    "badgeOff": "Desactivat",
+    "offText": "Per activar-lo, configureu una aplicació d’autenticació o afegiu una clau d’accés.",
+    "confirmEmailFirst": "Confirmeu primer l’adreça electrònica, a dalt. La fem servir per avisar-vos de canvis en com inicieu sessió i per ajudar-vos si perdeu el segon pas.",
+    "appHeading": "Aplicació d’autenticació",
+    "appText": "Una aplicació al telèfon o al gestor de contrasenyes mostra un codi nou cada 30 segons, per introduir-lo en iniciar sessió.",
+    "addApp": "Configurar una aplicació d’autenticació",
+    "removeApp": "Suprimir l’aplicació d’autenticació",
+    "added": "Afegida el {date}.",
+    "lastUsed": "Últim ús el {date}.",
+    "notUsed": "Encara no s’ha fet servir.",
+    "passkeysHeading": "Claus d’accés",
+    "passkeysText": "Una clau d’accés inicia la sessió amb l’empremta, la cara o el bloqueig de pantalla, en aquest dispositiu o al telèfon. Pot ser el segon pas, o iniciar sessió per si sola, sense contrasenya.",
+    "noPasskeysHere": "Aquest navegador no pot crear ni fer servir claus d’accés. Proveu un altre navegador o dispositiu.",
+    "addPasskey": "Afegir una clau d’accés",
+    "removePasskey": "Suprimir la clau d’accés",
+    "rename": "Canviar el nom",
+    "remove": "Suprimir",
+    "renameLabel": "Nom nou per a «{name}»",
+    "saveName": "Desar el nom",
+    "name": "Nom per a la clau d’accés",
+    "nameHint": "Per poder distingir les claus d’accés, com ara «Portàtil» o «Telèfon».",
+    "nameCheck": "Doneu a la clau d’accés un nom d’1 a {most} caràcters.",
+    "passkeyLimit": "Teniu {most} claus d’accés, el màxim que pot tenir un compte. Suprimiu-ne una per afegir-ne una altra.",
+    "codesTitle": "Codis de recuperació",
+    "codesLeft": "{count, plural, one {Queda # de {total} codis de recuperació.} many {Queden # de {total} codis de recuperació.} other {Queden # de {total} codis de recuperació.}} Si no podeu fer servir l’aplicació ni una clau d’accés, un codi us permet iniciar sessió. Cada codi serveix una vegada.",
+    "codesLow": "Genereu codis nous aviat. Si s’esgoten i perdeu l’aplicació i les claus d’accés, no podreu iniciar sessió.",
+    "newCodes": "Generar codis de recuperació nous",
+    "offHeading": "Desactivar-lo",
+    "offWhat": "L’inici de sessió en dos passos continua activat mentre tingueu una aplicació d’autenticació o una clau d’accés. Si suprimiu l’última es desactiva, i aleshores:",
+    "offPassword": "Per iniciar sessió només caldrà la contrasenya, de manera que qualsevol persona que la sàpiga podrà entrar-hi.",
+    "offCodes": "Els vostres codis de recuperació deixen de funcionar.",
+    "offSignOut": "Es tanca la sessió a tots els altres dispositius connectats al compte. Aquest manté la sessió iniciada.",
+    "offEmail": "Us enviem un correu per informar que s’ha desactivat.",
+    "offRemoveApp": "Desactivar l’inici de sessió en dos passos (suprimeix l’aplicació)",
+    "offRemoveAppFirst": "Suprimir l’aplicació per començar a desactivar-lo",
+    "offPasskeys": "{count, plural, one {Per desactivar-lo, suprimiu la clau d’accés a Claus d’accés, a dalt.} many {Per desactivar-lo, suprimiu els # de claus d’accés a Claus d’accés, a dalt.} other {Per desactivar-lo, suprimiu les # claus d’accés a Claus d’accés, a dalt.}}",
+    "offPasskeysToo": "{count, plural, one {També teniu una clau d’accés: suprimiu-la a Claus d’accés, a dalt, juntament amb l’aplicació.} many {També teniu # de claus d’accés: suprimiu-les a Claus d’accés, a dalt, juntament amb l’aplicació.} other {També teniu # claus d’accés: suprimiu-les a Claus d’accés, a dalt, juntament amb l’aplicació.}}",
+    "addAppText": "Per configurar una aplicació d’autenticació, confirmeu primer que sou vós.",
+    "removeAppText": "Per suprimir l’aplicació d’autenticació, confirmeu que sou vós.",
+    "addPasskeyText": "Poseu nom a la clau d’accés i confirmeu que sou vós. Després el navegador us demanarà crear la clau d’accés.",
+    "removePasskeyText": "Per suprimir la clau d’accés «{name}», confirmeu que sou vós.",
+    "newCodesText": "Els codis nous substitueixen els anteriors, que deixen de funcionar. Confirmeu que sou vós.",
+    "lastFactor": "Aquest és el darrer segon pas, així que l’inici de sessió en dos passos es desactiva i els codis de recuperació deixen de funcionar.",
+    "continue": "Continuar",
+    "cancel": "Cancel·lar",
+    "password": "La vostra contrasenya",
+    "factorLegend": "I el vostre segon pas",
+    "passkeyNext": "El navegador us demanarà la clau d’accés quan continueu.",
+    "passkeyReadyText": "Gràcies. Ara creeu la clau d’accés «{name}»: quan premeu el botó, el navegador us demanarà l’empremta, la cara o el bloqueig de pantalla, o el telèfon. Si no funciona, ho podeu tornar a provar durant {minutes} minuts sense haver de tornar a confirmar.",
+    "passkeyCreate": "Afegir ara la clau d’accés",
+    "useApp": "Fer servir l’aplicació d’autenticació",
+    "usePasskey": "Fer servir una clau d’accés",
+    "useRecovery": "Fer servir un codi de recuperació",
+    "failed": "Error: no s’ha pogut fer el canvi. Torneu-ho a provar.",
+    "setupHeading": "Configurar l’aplicació d’autenticació",
+    "setupOpen": "Obriu l’aplicació d’autenticació i trieu afegir un compte.",
+    "setupScan": "Escanegeu aquest codi QR amb l’aplicació, o introduïu la clau.",
+    "setupTap": "Premeu el botó per afegir Glazecalc a una aplicació d’autenticació o gestor de contrasenyes d’aquest telèfon.",
+    "showQr": "Mostrar el codi QR per configurar-ho en un altre dispositiu",
+    "setupScanOther": "Escanegeu-lo amb l’aplicació d’autenticació de l’altre dispositiu.",
+    "qrAlt": "Codi QR per afegir Glazecalc a una aplicació d’autenticació",
+    "key": "Clau",
+    "copyKey": "Copiar la clau",
+    "openInApp": "Afegir a una aplicació d’autenticació d’aquest dispositiu",
+    "clipboardNote": "El text copiat pot quedar a l’historial del porta-retalls i arribar als vostres altres dispositius. Enganxeu-lo directament al gestor de contrasenyes i netegeu després l’historial del porta-retalls.",
+    "setupCode": "Introduïu el codi de {digits} dígits que l’aplicació mostra ara per a Glazecalc",
+    "setupFinish": "Acabar la configuració",
+    "codesHeading": "Els vostres codis de recuperació",
+    "codesText": "Deseu-los en un lloc segur, com ara el gestor de contrasenyes, o imprimiu-los i guardeu-los amb els vostres papers. Si no podeu fer servir l’aplicació ni una clau d’accés, un codi us permet iniciar sessió. Cada codi serveix una vegada. Només es mostren ara.",
+    "print": "Imprimir els codis",
+    "printNote": "Cada codi serveix una vegada. Deseu aquesta pàgina en un lloc segur.",
+    "download": "Baixar com a fitxer de text",
+    "copy": "Copiar els codis",
+    "copied": "Copiat.",
+    "copyFailed": "No s’han pogut copiar. Seleccioneu el text i copieu-lo.",
+    "saved": "Ja els he desat",
+    "fileTitle": "Codis de recuperació de Glazecalc per a {email}",
+    "fileNote": "Cada codi serveix una vegada. Deseu aquest fitxer en un lloc segur."
+  },
+  "export": {
+    "heading": "Baixar les meves dades",
+    "text": "Deseu una còpia de tot el que conté el vostre compte en un sol fitxer: les dades, la configuració, els materials disponibles, les receptes, els materials, els additius, les notes, els registres de cocció, els consells i la paperera. No inclou la contrasenya. Deseu el fitxer en un lloc privat, perquè conté tot el que heu desat.",
+    "json": "Baixar-ho tot (JSON)",
+    "csvText": "O deseu un full de càlcul només amb les receptes o només amb els vostres materials, per obrir-lo amb Excel, Numbers o Sheets.",
+    "recipes": "Receptes (CSV)",
+    "materials": "Materials (CSV)"
+  },
+  "import": {
+    "heading": "Importar les meves dades",
+    "text": "Porteu registres d’un fitxer de dades de Glazecalc (el fitxer JSON de Baixar les meves dades) cap a aquest compte: d’un altre compte o d’una còpia que vàreu desar. Veureu què conté abans que s’afegeixi res.",
+    "never": "Només s’importen registres i, si ho trieu, la configuració, els preus i els materials disponibles. Mai el compte, la seva adreça electrònica, els mètodes d’inici de sessió, els testimonis d’accés, els enllaços compartits, l’historial ni la paperera.",
+    "choose": "Triar un fitxer de dades de Glazecalc (.json)",
+    "tooBig": "Aquest fitxer supera els 20 MB, el màxim que admet una importació.",
+    "notJson": "No es pot llegir aquest fitxer. Trieu el fitxer JSON de Baixar les meves dades.",
+    "previewFailed": "No s’ha pogut llegir aquest fitxer. Torneu-ho a provar.",
+    "previewHeading": "Què conté aquest fitxer",
+    "row": "{what}: {new} per afegir, {identical} ja presents (omesos), {similar} amb el mateix nom que un dels vostres",
+    "kinds": {
+      "recipes": "{count, plural, one {# recepta} many {# de receptes} other {# receptes}}",
+      "materials": "{count, plural, one {# material} many {# de materials} other {# materials}}",
+      "additives": "{count, plural, one {# additiu} many {# d’additius} other {# additius}}",
+      "firing": "{count, plural, one {# registre de cocció} many {# de registres de cocció} other {# registres de cocció}}",
+      "notes": "{count, plural, one {# entrada del quadern} many {# d’entrades del quadern} other {# entrades del quadern}}",
+      "advice": "{count, plural, one {# consell} many {# de consells} other {# consells}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# ingredient anomena un material que no és al fitxer. Conserva la seva anàlisi, però deixa d’estar enllaçat a un material.} many {# d’ingredients anomenen materials que no són al fitxer. Conserven la seva anàlisi, però deixen d’estar enllaçats a un material.} other {# ingredients anomenen materials que no són al fitxer. Conserven la seva anàlisi, però deixen d’estar enllaçats a un material.}}",
+      "firingLinkDropped": "{count, plural, one {S’omet # enllaç a un registre de cocció que no és al fitxer.} many {S’ometen # d’enllaços a registres de cocció que no són al fitxer.} other {S’ometen # enllaços a registres de cocció que no són al fitxer.}}",
+      "noteUnlinked": "{count, plural, one {# entrada del quadern fa referència a un registre que no és al fitxer. Es conserva com a entrada general.} many {# d’entrades del quadern fan referència a registres que no són al fitxer. Es conserven com a entrades generals.} other {# entrades del quadern fan referència a registres que no són al fitxer. Es conserven com a entrades generals.}}",
+      "keyDropped": "{count, plural, one {# preu o material disponible anomena un material que no és al fitxer i s’ha omès.} many {# de preus o materials disponibles anomenen materials que no són al fitxer i s’han omès.} other {# preus o materials disponibles anomenen materials que no són al fitxer i s’han omès.}}"
+    },
+    "similarHeading": "Mateix nom, contingut diferent",
+    "similarText": "Aquests tenen el mateix nom que un registre que ja teniu, però no el mateix contingut. Trieu per a cadascun què cal fer.",
+    "replaceNote": "Substituir posa la versió del fitxer en lloc de la vostra. La vostra versió resta a l’historial del registre, així que hi podeu tornar.",
+    "allBoth": "Mantenir tots dos en tots",
+    "allSkip": "Ometre tots",
+    "allReplace": "Substituir tots",
+    "choiceBoth": "Mantenir tots dos",
+    "choiceSkip": "Ometre",
+    "choiceReplace": "Substituir el meu",
+    "yours": "El vostre: {title}",
+    "untitled": "Sense títol",
+    "chooseEach": "Trieu què fer amb cada registre que té el mateix nom que un dels vostres.",
+    "optionsHeading": "Agafar també del fitxer",
+    "optPreferences": "{count, plural, one {# ajust, en lloc del meu} many {# d’ajustos, en lloc dels meus} other {# ajustos, en lloc dels meus}}",
+    "optPrices": "{count, plural, one {# preu de material; preval el preu del fitxer per a un material que jo també he posat a preu} many {# de preus de materials; preval el preu del fitxer per als materials que jo també he posat a preu} other {# preus de materials; preval el preu del fitxer per als materials que jo també he posat a preu}}",
+    "optShelf": "{count, plural, one {# material disponible, afegit als meus} many {# de materials disponibles, afegits als meus} other {# materials disponibles, afegits als meus}}",
+    "overLimit": "Això afegiria {count} registres, però el vostre compte només té espai per a {room} més. Suprimiu alguns registres o ometeu-ne alguns d’aquests.",
+    "nothingNew": "Tot el que hi ha en aquest fitxer ja és aquí.",
+    "import": "Importar",
+    "cancel": "Triar un altre fitxer",
+    "importFailed": "La importació no ha funcionat. No s’ha importat res. Torneu-ho a provar.",
+    "problemRow": "{kind, select, recipes {Recepta} materials {Material} additives {Additiu} firing {Registre de cocció} notes {Entrada del quadern} advice {Consell} other {Registre}} {number} {title}: {reason}",
+    "problemNotObject": "no és un registre",
+    "problemMissing": "manca {field}",
+    "problemInvalid": "{field} no és vàlid",
+    "doneHeading": "Importació acabada",
+    "doneRow": "{what}: {added} afegits, {replaced} substituïts, {skipped} omesos",
+    "undoText": "Podeu desfer aquesta importació fins al {date}. Desfer elimina tot el que ha afegit, amb qualsevol canvi fet des d’aleshores en aquests registres, i torna a posar el que ha substituït.",
+    "undo": "Desfer aquesta importació",
+    "undone": "S’ha desfet la importació.",
+    "undoFailed": "No s’ha pogut desfer la importació. Torneu-ho a provar.",
+    "again": "Importar un altre fitxer"
+  },
+  "trash": {
+    "heading": "Paperera",
+    "text": "Allò que suprimiu del quadern espera a la Paperera durant 30 dies. Recupereu-ho des d’allà o elimineu-ho definitivament.",
+    "open": "Obrir la Paperera"
+  },
+  "shared": {
+    "heading": "Receptes compartides",
+    "text": "Les receptes que compartiu per enllaç, que qualsevol persona amb l’enllaç pot llegir sense compte. Cada enllaç es mostra només una vegada, quan es crea, així que no es pot mostrar aquí. Per tornar a compartir una recepta, creeu un enllaç nou a Més de la recepta.",
+    "since": "Compartida des del {date}",
+    "notesShown": "Notes mostrades",
+    "notesHidden": "Notes ocultes",
+    "untitled": "Recepta sense títol",
+    "stop": "Deixar de compartir",
+    "stopName": "Deixar de compartir {name}",
+    "stopped": "{name} ja no es comparteix. El seu enllaç ja no funciona.",
+    "stopFailed": "Això no ha funcionat. Torneu-ho a provar.",
+    "fetchFailed": "No s’han pogut carregar les receptes compartides. Torneu-ho a provar.",
+    "none": "No esteu compartint cap recepta."
+  },
+  "settings": {
+    "heading": "Configuració",
+    "intro": "Desada amb el vostre compte, perquè es mantingui a tots els dispositius.",
+    "saveFailed": "No s’ha pogut desar l’ajust. Torneu-ho a provar.",
+    "language": {
+      "legend": "Llengua",
+      "help": "La llengua de l’aplicació, les guies i els vostres correus. En canviar-la s’obre aquesta pàgina en aquella llengua.",
+      "saved": "Desat: {language}."
+    },
+    "region": {
+      "legend": "On treballeu",
+      "none": {
+        "label": "Sense triar",
+        "saved": "Desat: cap regió triada; els valors predeterminats segueixen el navegador."
+      },
+      "saved": "Desat: {region}.",
+      "help": "Els materials que s’hi venen, i els valors predeterminats per a números, dates, temperatures i cons a sota. Mentre no trieu, segueixen la llengua del navegador."
+    },
+    "format": {
+      "legend": "Números i dates",
+      "auto": {
+        "label": "Segons la meva llengua i regió",
+        "saved": "Desat: números i dates tal com els escriuen la vostra llengua i regió."
+      },
+      "saved": "Desat: números i dates com a {language}.",
+      "help": "Com s’escriuen els números i les dates: 12,345.6 o 12.345,6, i l’ordre del dia i del mes."
+    },
+    "calendar": {
+      "legend": "Calendari",
+      "help": "El calendari amb què es mostren les dates. Les dates que introduïu romanen al calendari gregorià.",
+      "gregory": {
+        "label": "Gregorià",
+        "saved": "Desat: les dates es mostren al calendari gregorià."
+      },
+      "buddhist": {
+        "label": "Era budista tailandesa",
+        "saved": "Desat: les dates es mostren en l’era budista tailandesa."
+      },
+      "japanese": {
+        "label": "Era japonesa",
+        "saved": "Desat: les dates es mostren en eres japoneses."
+      }
+    },
+    "digits": {
+      "legend": "Dígits",
+      "help": "Els dígits amb què es mostren els números. Algunes llengües en tenen de propis, com l’àrab, el bengalí i l’hindi, i el lloc on sou decideix quins són habituals. Podeu escriure números amb qualsevol dels dos.",
+      "auto": {
+        "label": "Com és habitual on sou",
+        "saved": "Desat: dígits com és habitual on sou."
+      },
+      "western": {
+        "label": "Dígits occidentals, 0–9",
+        "saved": "Desat: els números es mostren amb els dígits 0–9."
+      },
+      "native": {
+        "label": "Els dígits propis de la llengua, quan en té",
+        "saved": "Desat: els números es mostren amb els dígits propis de la llengua, quan en té."
+      }
+    },
+    "decimalMark": {
+      "legend": "Escriptura de quantitats",
+      "either": {
+        "label": "Una coma o un punt per als decimals",
+        "example": "12,5 o 12.5",
+        "saved": "Desat: les quantitats es poden escriure amb una coma o un punt."
+      },
+      "comma": {
+        "label": "Una coma per als decimals",
+        "saved": "Desat: les quantitats s’escriuen amb una coma per als decimals."
+      },
+      "point": {
+        "label": "Un punt per als decimals",
+        "saved": "Desat: les quantitats s’escriuen amb un punt per als decimals."
+      },
+      "help": "Amb qualsevol dels dos, una quantitat com 1.250 es llegeix segons com s’escriguin els números a dalt."
+    },
+    "temperature": {
+      "legend": "Temperatures",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Desat: temperatures en °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Desat: temperatures en °F."
+      },
+      "help": "Mentre no trieu, segueix la vostra regió: °F als Estats Units, °C a la resta."
+    },
+    "cones": {
+      "legend": "Cocció",
+      "orton": {
+        "label": "Cons Orton",
+        "example": "con 04, con 6",
+        "saved": "Desat: cocció per cons Orton."
+      },
+      "sk": {
+        "label": "Cons SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Desat: cocció per cons SK."
+      },
+      "temperature": {
+        "label": "Temperatura, com el programa d’un programador de forn",
+        "saved": "Desat: cocció per temperatura."
+      },
+      "help": "Mentre no trieu, segueix la vostra regió: cons Orton als EUA, Regne Unit, Irlanda, Austràlia i Nova Zelanda; cons SK al Japó; temperatura a la resta d’Europa."
+    },
+    "density": {
+      "legend": "Densitat de l’esmalt",
+      "sg": {
+        "label": "Densitat relativa",
+        "saved": "Desat: densitat de l’esmalt com a densitat relativa.",
+        "example": "SG 1,45"
+      },
+      "baume": {
+        "label": "Graus Baumé, amb un densímetre",
+        "saved": "Desat: densitat de l’esmalt en graus Baumé."
+      },
+      "pint": {
+        "label": "Pes per pinta, les unces en una pinta imperial",
+        "saved": "Desat: densitat de l’esmalt com a pes per pinta."
+      },
+      "help": "Com indiquen les guies el gruix d’un esmalt. Mentre no trieu, segueix la vostra regió: graus Baumé a Itàlia i al Japó, densitat relativa a la resta."
+    },
+    "currency": {
+      "legend": "Moneda per als preus",
+      "help": "Els preus que doneu per als materials, i el cost d’una tanda, són en aquesta moneda. Canviar-la no converteix els preus que ja hàgiu donat. Mentre no trieu, segueix la vostra regió.",
+      "saved": "Desat: preus en {currency}.",
+      "notConverted": "Els preus desats no s’han convertit: continuen essent els números que vàreu introduir."
+    },
+    "theme": {
+      "legend": "Clar o fosc",
+      "system": {
+        "label": "Segons estigui configurat aquest dispositiu",
+        "saved": "Desat: clar o fosc segons estigui configurat cada dispositiu."
+      },
+      "light": {
+        "label": "Clar",
+        "saved": "Desat: sempre clar."
+      },
+      "dark": {
+        "label": "Fosc",
+        "saved": "Desat: sempre fosc."
+      },
+      "help": "Les receptes impreses són sempre negre sobre blanc."
+    },
+    "palette": {
+      "legend": "Colors",
+      "saved": "Desat: botons i enllaços {palette}.",
+      "help": "Per a botons, enllaços i pestanyes, amb noms d’esmalts. Tots són fàcils de llegir en clar i en fosc."
+    },
+    "weightUnit": {
+      "legend": "Pesos de la tanda",
+      "grams": {
+        "label": "Grams",
+        "saved": "Desat: els pesos de la tanda són en grams."
+      },
+      "pounds": {
+        "label": "Lliures i unces",
+        "saved": "Desat: els pesos de la tanda són en lliures i unces."
+      },
+      "help": "Per a les tandes impreses."
+    },
+    "gramPrecision": {
+      "legend": "Grams a les tandes impreses",
+      "single": {
+        "label": "Fins a una dècima de gram",
+        "saved": "Desat: els grams es mostren fins a una dècima."
+      },
+      "full": {
+        "label": "Precisió completa",
+        "saved": "Desat: els grams es mostren complets, fins a 5 decimals."
+      },
+      "help": "Fins a una dècima, les quantitats menors de 10 g continuen mostrant centèsimes (2,35 g), per als colorants en tandes de prova petites."
+    },
+    "lead": {
+      "legend": "Plom",
+      "off": {
+        "label": "Desactivat: no afegir mai plom a una recepta ni suggerir-ne",
+        "saved": "Desat: no s’afegeix mai plom a una recepta ni se’n suggereix."
+      },
+      "on": {
+        "label": "Activat: es poden afegir i suggerir materials amb plom",
+        "saved": "Desat: es poden afegir i suggerir materials amb plom."
+      },
+      "help": "El plom és tòxic si es respira o s’empassa i s’acumula al cos, i un esmalt amb plom el pot cedir a aliments i begudes; cap càlcul no pot dir si una peça cuita ho fa. Desactivat, les receptes que ja tenen plom continuen obrint-se tal com eren.",
+      "warning": "Feu servir plom només en forma de frita, mai en cru com a mini, albayalde o litargiri. Barregeu-lo en humit, no el polvoritzeu mai, porteu mascareta autofiltrant i netegeu en humit. Manteniu les peces esmaltades amb plom lluny d’aliments i begudes tret que hagin superat un assaig de cessió en laboratori sobre la peça cuita.",
+      "turnOn": "Activar el plom",
+      "keepOff": "Mantenir-lo desactivat"
+    },
+    "englishTerms": {
+      "legend": "Termes en anglès",
+      "off": {
+        "label": "Desactivat",
+        "saved": "Desat: sense termes en anglès."
+      },
+      "on": {
+        "label": "Mostrar l’anglès després dels termes clau",
+        "saved": "Desat: es mostra l’anglès després dels termes clau."
+      },
+      "help": "Per llegir fonts en anglès, com Digitalfire, al costat d’aquesta: els termes clau porten l’anglès entre parèntesis."
+    },
+    "notice": {
+      "legend": "Avís de traducció",
+      "shown": {
+        "label": "Mostrat",
+        "saved": "Desat: es mostra l’avís."
+      },
+      "hidden": {
+        "label": "Ocult",
+        "saved": "Desat: l’avís és ocult. Se’n manté una línia a les guies de seguretat.",
+        "savedPlain": "Desat: l’avís és ocult. Se’n manté una línia a la part superior de cada pàgina."
+      },
+      "help": "La nota a la part superior de cada pàgina que indica que ha estat traduïda per IA, amb una manera de suggerir una correcció."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Confirmar l’adreça electrònica",
+    "intro": "Premeu el botó per confirmar aquesta adreça.",
+    "confirm": "Confirmar",
+    "incomplete": "Aquesta pàgina necessita l’enllaç d’un correu de confirmació, i aquest és incomplet.",
+    "account": "El vostre compte",
+    "signIn": "Iniciar sessió",
+    "failed": "Error: no s’ha pogut confirmar l’adreça. Torneu-ho a provar."
+  },
+  "providers": {
+    "continueGoogle": "Continuar amb Google",
+    "continueGithub": "Continuar amb GitHub",
+    "continueMicrosoft": "Iniciar sessió amb Microsoft",
+    "failed": "L’inici de sessió no ha funcionat. Torneu-ho a provar.",
+    "heading": "Google, GitHub i Microsoft",
+    "intro": "Enllaceu un compte de Google, GitHub o Microsoft per iniciar-hi sessió. Glazecalc només en conserva l’identificador del compte, mai el nom, la foto ni res més, i l’inici de sessió en dos passos continua demanant el segon pas.",
+    "passwordless": "Aquest compte no té contrasenya. Per canviar l’adreça electrònica, l’inici de sessió en dos passos o les formes d’iniciar sessió, o per eliminar el compte, confirmeu que sou vós tornant a iniciar sessió amb Google, GitHub o Microsoft, el que hàgiu enllaçat. També podeu establir una contrasenya.",
+    "setPassword": "Enviar-me un enllaç per establir una contrasenya",
+    "setPasswordUnlinks": "Establir una contrasenya amb l’enllaç enviat també desenllaça Google, GitHub i Microsoft. Els podeu tornar a enllaçar després.",
+    "setPasswordFailed": "No s’ha pogut enviar l’enllaç. Torneu-ho a provar.",
+    "confirmFirst": "Confirmeu primer la vostra adreça electrònica, amb l’enllaç que us vàrem enviar, per enllaçar Google, GitHub o Microsoft.",
+    "linkedOn": "Enllaçat el {date}",
+    "notLinked": "No enllaçat",
+    "link": "Enllaçar {provider}",
+    "unlink": "Desenllaçar {provider}",
+    "linkFailed": "No s’ha pogut enllaçar. Torneu-ho a provar.",
+    "reauthIntro": "Aquest compte no té contrasenya, així que confirmeu que sou vós tornant a iniciar sessió. Després feu el canvi abans de 5 minuts.",
+    "reauthButton": "Tornar a iniciar sessió amb {provider}",
+    "reauthHeld": "Heu tornat a iniciar sessió amb {provider}. Podeu fer un canvi sense contrasenya durant els pròxims 5 minuts.",
+    "reauthFirst": "Torneu a iniciar sessió primer, amb un dels botons de dalt.",
+    "reauthFailed": "No s’ha pogut començar a tornar a iniciar sessió. Torneu-ho a provar."
+  },
+  "apps": {
+    "title": "Aplicacions connectades",
+    "lead": "Els assistents, scripts i aplicacions que poden accedir als vostres registres. Vegeu què ha fet cadascun, recupereu el que hagi mogut a la Paperera i atureu-lo quan vulgueu.",
+    "listHeading": "Les vostres aplicacions connectades i testimonis d’accés",
+    "listLabel": "Aplicacions connectades i testimonis d’accés",
+    "makeToken": "Crear un testimoni d’accés",
+    "none": "No hi ha res connectat al vostre compte.",
+    "loadFailed": "No s’han pogut carregar les aplicacions connectades. Torneu a carregar la pàgina per provar-ho de nou.",
+    "kindToken": "Testimoni d’accés",
+    "kindOauth": "Aplicació connectada",
+    "clientHost": "Adreça de l’aplicació: {host}",
+    "redirectHost": "Us retorna a: {host}",
+    "last90": "En els darrers 90 dies:",
+    "nothingDone": "No ha canviat res en els darrers 90 dies.",
+    "count": {
+      "create": "{count, plural, one {# registre creat} many {# de registres creats} other {# registres creats}}",
+      "change": "{count, plural, one {# registre modificat} many {# de registres modificats} other {# registres modificats}}",
+      "trash": "{count, plural, one {# registre mogut a la Paperera} many {# de registres moguts a la Paperera} other {# registres moguts a la Paperera}}",
+      "restore": "{count, plural, one {# registre recuperat} many {# de registres recuperats} other {# registres recuperats}}",
+      "undo": "{count, plural, one {# canvi desfet} many {# de canvis desfets} other {# canvis desfets}}"
+    },
+    "action": {
+      "create": "Creat",
+      "change": "Modificat",
+      "trash": "Mogut a la Paperera:",
+      "restore": "Recuperat:",
+      "undo": "S’ha desfet un canvi a"
+    },
+    "show": "Mostrar detalls",
+    "hide": "Amagar detalls",
+    "showNamed": "Mostrar detalls de {name}",
+    "hideNamed": "Amagar detalls de {name}",
+    "loading": "S’està carregant...",
+    "detailFailed": "No s’han pogut carregar els detalls. Torneu-ho a provar.",
+    "movedHeading": "Mogut a la Paperera",
+    "movedNone": "Res del que va moure no continua a la Paperera.",
+    "putAllBack": "Recuperar-ho tot",
+    "activityHeading": "Què ha fet",
+    "activityNone": "Res en els darrers 90 dies.",
+    "older": "Mostrar anteriors",
+    "revokeQuestion": "Voleu revocar {name}? Deixa de funcionar immediatament.",
+    "revokeYes": "Sí, revocar",
+    "revokeAll": "Revocar-ho tot",
+    "revokeAllQuestion": "{count, plural, one {Voleu revocar l’# connexió que encara funciona?} many {Voleu revocar totes les # connexions que encara funcionen?} other {Voleu revocar totes les # connexions que encara funcionen?}} Deixen de funcionar immediatament.",
+    "revokeFailed": "Error: no s’ha pogut revocar. Torneu-ho a provar.",
+    "restoreFailed": "Error: no s’han pogut recuperar els registres. Torneu-ho a provar.",
+    "selfDescribed": "autodescrita",
+    "selfDescribedNote": "S’ha registrat ella mateixa, així que el seu nom és només el que diu d’ella mateixa.",
+    "confirm": {
+      "heading": "Confirmar abans dels canvis",
+      "intro": "Trieu si un canvi d’un assistent, aplicació o testimoni d’accés espera fins que l’aproveu aquí, amb sessió iniciada. Res del que demani no canvia fins que ho feu.",
+      "off": "No preguntar mai",
+      "offHint": "Els canvis es fan immediatament. Cadascun conserva el registre tal com era, així que el podeu desfer, i a sota es mostra el que ha fet cada aplicació.",
+      "removals": "Preguntar abans de supressions",
+      "removalsHintSite": "Moure un registre a la Paperera, treure un material dels materials disponibles o treure un registre de cocció d’una recepta espera la vostra aprovació en aquest lloc web.",
+      "all": "Preguntar abans de cada canvi",
+      "allHint": "Cada registre nou, canvi, desfeta i supressió espera la vostra aprovació en aquest lloc web.",
+      "how": "Un canvi que espera té una pàgina pròpia, a la qual l’assistent o l’script us dona un enllaç. Espera 30 minuts i després no es canvia res. Un testimoni d’accés creat amb «Els canvis d’aquest testimoni no necessiten confirmació» no ho pregunta mai.",
+      "exempt": "Els seus canvis no necessiten confirmació.",
+      "saveFailed": "Error: no s’ha pogut desar la vostra elecció. Torneu-ho a provar."
+    }
+  },
+  "connect": {
+    "title": "Connectar una aplicació al compte",
+    "loading": "S’està carregant...",
+    "loadFailed": "No s’ha pogut carregar aquesta sol·licitud per connectar una aplicació. Torneu a carregar la pàgina o torneu a començar des de l’aplicació.",
+    "answerFailed": "Error: no s’ha pogut enviar la resposta. Torneu-ho a provar.",
+    "toAccount": "Anar al vostre compte",
+    "asking": "Aquesta aplicació demana connectar-se al vostre compte de Glazecalc:",
+    "noName": "Una aplicació sense nom",
+    "selfDescribed": "autodescrita",
+    "selfDescribedNote": "S’ha registrat ella mateixa, així que aquest nom és només el que diu d’ella mateixa. Glazecalc no l’ha comprovat.",
+    "account": "Sessió iniciada com a {email}",
+    "appAddress": "L’adreça de l’aplicació",
+    "checked": "(comprovada per Glazecalc)",
+    "answerTo": "On va la vostra resposta",
+    "ownComputer": "El vostre propi ordinador",
+    "appOnDevice": "Una aplicació al vostre dispositiu que obre enllaços {scheme}",
+    "loopbackWarning": "Aquesta aplicació rep la resposta al vostre ordinador. Permeteu-ho només si ho heu iniciat vós mateix, en aquest ordinador, ara mateix.",
+    "loopbackWriteWarning": "També demana modificar els vostres registres: qualsevol programa d’aquest ordinador que reculli la resposta els podria modificar.",
+    "appSchemeWarning": "La resposta va a l’aplicació del vostre dispositiu que obri enllaços {scheme}. La resta d’aquesta adreça no es comprova, així que es pot assemblar a qualsevol lloc web. Permeteu-ho només si ho heu iniciat des d’una aplicació de confiança, ara mateix.",
+    "elsewhereWarning": "L’adreça d’aquesta aplicació és {app}, però la vostra resposta va a {answer}. Permeteu-ho només si us ho esperàveu.",
+    "canHeading": "Què pot fer",
+    "canRead": "Llegir les vostres receptes, el quadern, els materials, els disponibles i la configuració.",
+    "readOnly": "No pot modificar res.",
+    "alsoWrite": "Deixar-li també modificar els meus registres",
+    "writeWarning": "Aleshores podria crear i modificar els vostres registres i moure’ls a la Paperera. Cada canvi conserva una versió del registre tal com era, així que el podeu desfer. La podeu revocar en qualsevol moment a Aplicacions connectades.",
+    "privacy": "Allò que Glazecalc conserva sobre les aplicacions connectades és a l’<privacy>avís de privadesa</privacy>. Podeu veure i revocar les aplicacions a <apps>Aplicacions connectades</apps>.",
+    "allow": "Permetre",
+    "deny": "No permetre",
+    "sending": "S’està enviant la resposta a l’aplicació..."
+  },
+  "tokens": {
+    "heading": "Testimonis d’accés",
+    "intro": "Un testimoni d’accés permet al vostre assistent d’IA o script llegir les receptes, els materials, les notes i els registres de cocció del vostre compte i, si ho trieu, modificar-los. Cada testimoni deixa de funcionar el dia que trieu, o tan bon punt el revoqueu.",
+    "howTo": "Com connectar un assistent d’IA",
+    "seeThem": "Els vostres testimonis i aplicacions connectades, què ha fet cadascun i Revocar són a la pàgina Aplicacions connectades.",
+    "seeThemLink": "Obrir Aplicacions connectades",
+    "hint": "acaba en {hint}",
+    "readOnly": "Només lectura",
+    "readWrite": "Lectura i modificació",
+    "created": "creat el {date}",
+    "lastUsed": "últim ús el {date}",
+    "neverUsed": "no s’ha fet servir mai",
+    "expires": "caduca el {date}",
+    "expiredOn": "caducat el {date}",
+    "revokedOn": "revocat el {date}",
+    "revoke": "Revocar",
+    "revokeNamed": "Revocar {name}",
+    "revokeAll": "Revocar tots els testimonis d’accés",
+    "revokeFailed": "Error: no s’ha pogut revocar el testimoni. Torneu-ho a provar.",
+    "loadFailed": "No s’han pogut carregar els testimonis d’accés. Torneu a carregar la pàgina per provar-ho de nou.",
+    "createHeading": "Crear un testimoni",
+    "name": "Nom",
+    "nameHint": "Quelcom per distingir-lo, com ara l’assistent o l’ordinador per al qual és.",
+    "nameCheck": "Doneu al testimoni un nom d’1 a {most} caràcters.",
+    "expiry": "Deixa de funcionar al cap de",
+    "days": "{count, plural, one {# dia} many {# de dies} other {# dies}}",
+    "expiryHint": "Us enviem un correu 7 dies abans que un testimoni deixi de funcionar.",
+    "expiryWriteHint": "{count, plural, one {Un testimoni que pot modificar els vostres registres deixa de funcionar com a màxim al cap d’# dia.} many {Un testimoni que pot modificar els vostres registres deixa de funcionar com a màxim al cap de # de dies.} other {Un testimoni que pot modificar els vostres registres deixa de funcionar com a màxim al cap de # dies.}}",
+    "confirmEmailFirst": "Abans de poder crear un testimoni, confirmeu l’adreça electrònica: obriu l’enllaç que vàrem enviar a {email}. Us avisem a aquesta adreça quan es crea un testimoni i abans que deixi de funcionar.",
+    "resend": "Tornar a enviar l’enllaç de confirmació",
+    "scopeNote": "El testimoni pot llegir els vostres registres però no modificar-los.",
+    "scope": "Què pot fer",
+    "scopeWriteNote": "El testimoni també pot desar registres nous, modificar-los i moure’ls a la Paperera. Cada canvi conserva el registre tal com era, així que el podeu desfer, i el que ha fet el testimoni apareix a Aplicacions connectades i a Baixar les meves dades. Trieu això només per a un assistent o script en qui confieu per modificar els vostres registres.",
+    "confirmStep": "Per crear el testimoni, confirmeu que sou vós.",
+    "create": "Crear el testimoni",
+    "failed": "Error: no s’ha pogut crear el testimoni. Torneu-ho a provar.",
+    "limit": "Teniu {most} testimonis d’accés actius, el màxim que pot tenir un compte. Revoqueu-ne un per crear-ne un altre.",
+    "newHeading": "Copieu ara el testimoni nou",
+    "newText": "És l’única vegada que es mostra. Qualsevol persona que el tingui pot llegir els vostres registres fins que deixi de funcionar, així que guardeu-lo com una contrasenya i doneu-lo només al vostre assistent o script.",
+    "newTextWrite": "És l’única vegada que es mostra. Qualsevol persona que el tingui pot llegir i modificar els vostres registres fins que deixi de funcionar, així que guardeu-lo com una contrasenya i doneu-lo només al vostre assistent o script.",
+    "newLabel": "El vostre testimoni d’accés nou",
+    "copy": "Copiar el testimoni",
+    "copied": "Copiat.",
+    "copyFailed": "No s’ha pogut copiar. Seleccioneu el testimoni i copieu-lo manualment.",
+    "done": "Ja l’he copiat",
+    "keptHeading": "Els vostres testimonis d’accés continuen funcionant",
+    "keptText": "{count, plural, one {Canviar la contrasenya no ha aturat el vostre testimoni d’accés. Si l’heu canviada perquè algú altre la podia saber, revoqueu també el testimoni.} many {Canviar la contrasenya no ha aturat els vostres # testimonis d’accés. Si l’heu canviada perquè algú altre la podia saber, revoqueu-los també.} other {Canviar la contrasenya no ha aturat els vostres # testimonis d’accés. Si l’heu canviada perquè algú altre la podia saber, revoqueu-los també.}}",
+    "keep": "Mantenir-los",
+    "signOutNote": "{count, plural, one {També atura el vostre testimoni d’accés, definitivament.} many {També atura tots els vostres # testimonis d’accés, definitivament.} other {També atura tots els vostres # testimonis d’accés, definitivament.}}",
+    "noConfirm": "Els canvis d’aquest testimoni no necessiten confirmació",
+    "noConfirmHint": "Per a un script que executeu vós mateix. Si trieu confirmar els canvis a Aplicacions connectades, a aquest testimoni tampoc no se li demanarà mai. Només ho podeu triar ara, en crear el testimoni."
+  },
+  "confirm": {
+    "title": "Aprovar un canvi",
+    "lead": "Una aplicació connectada al vostre compte demana fer aquest canvi. No es canvia res fins que l’aproveu.",
+    "from": "Demanat per {name}",
+    "fromToken": "un testimoni d’accés",
+    "fromConnectedApp": "una aplicació connectada",
+    "selfDescribed": "autodescrita",
+    "selfDescribedNote": "S’ha registrat ella mateixa, així que el seu nom és només el que diu d’ella mateixa. Glazecalc no l’ha comprovat.",
+    "asked": "Demanat el {date}. Espera fins a les {time}, i després no es canvia res.",
+    "removal": "Això suprimeix quelcom: un registre va a la Paperera, on el podeu recuperar durant 30 dies, o un material surt dels materials disponibles.",
+    "check": "Aproveu-ho només si vós heu demanat aquest canvi. Si no ho heu fet, rebutgeu-lo i revoqueu l’aplicació a Aplicacions connectades.",
+    "approve": "Aprovar el canvi",
+    "decline": "Rebutjar",
+    "titleBefore": "Abans que aquesta aplicació el modifiqués, es deia «{title}».",
+    "untitled": "(sense títol)",
+    "changedAgo": "{minutes, plural, =0 {Aquesta aplicació el va modificar fa menys d’un minut.} one {Aquesta aplicació el va modificar fa # minut.} many {Aquesta aplicació el va modificar fa # de minuts.} other {Aquesta aplicació el va modificar fa # minuts.}}",
+    "now": "Ara:",
+    "after": "Després del canvi:",
+    "showAll": "Mostrar-ho tot",
+    "showLess": "Mostrar-ne menys",
+    "othersHeading": "{count, plural, one {Hi ha # canvi més esperant de {name}} many {Hi ha # de canvis més esperant de {name}} other {Hi ha # canvis més esperant de {name}}}",
+    "approveAllShown": "{count, plural, one {Aprovar # canvi de {name}} many {Aprovar tots els # canvis de {name}} other {Aprovar tots els # canvis de {name}}}",
+    "declineAll": "{count, plural, one {Rebutjar # canvi de {name}} many {Rebutjar tots els # canvis de {name}} other {Rebutjar tots els # canvis de {name}}}",
+    "decided": "Aquest canvi ja s’havia decidit.",
+    "notFound": "No hi ha cap canvi esperant en aquesta adreça. Pot ser que ja s’hagi aprovat o rebutjat, que hagi esperat més de 30 minuts o que sigui per a un altre compte.",
+    "signIn": "Inicieu sessió a Glazecalc amb el compte al qual va adreçat el canvi i torneu a obrir aquest enllaç.",
+    "signInLink": "Iniciar sessió",
+    "loadFailed": "No s’ha pogut carregar el canvi. Torneu a carregar la pàgina per provar-ho de nou.",
+    "failed": "Error: no s’ha pogut enviar la resposta. Torneu-ho a provar.",
+    "apps": "Veure les aplicacions connectades"
+  }
+}

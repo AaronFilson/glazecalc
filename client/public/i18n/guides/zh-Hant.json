@@ -221,7 +221,9 @@
       "cnLarge": "大型深器（容量 1.1 L 以上、未滿 3 L）",
       "cnStorage": "貯存罐（容量 3 L 以上）",
       "cnCups": "杯類（用於盛水或飲料）",
-      "cnCooking": "烹調器具（用於加熱食物）"
+      "cnCooking": "烹調器具（用於加熱食物）",
+      "eaeuLarge": "大型深器（容量 1.1 L 以上）",
+      "eaeuStorage": "深型儲存容器"
     },
     "judged": {
       "average": "6 件的平均值",

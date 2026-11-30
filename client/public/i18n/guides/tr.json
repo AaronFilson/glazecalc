@@ -221,7 +221,9 @@
       "cnLarge": "Büyük çukur kaplar, 1,1 L ve üzeri, 3 L’den az",
       "cnStorage": "Saklama kavanozları, 3 L veya daha fazla",
       "cnCups": "Fincanlar, su veya içecek için",
-      "cnCooking": "Yiyecek ısıtmak için pişirme kapları"
+      "cnCooking": "Yiyecek ısıtmak için pişirme kapları",
+      "eaeuLarge": "Büyük çukur kaplar, 1,1 L veya daha fazla",
+      "eaeuStorage": "Derin saklama kapları"
     },
     "judged": {
       "average": "6 parçanın ortalaması",

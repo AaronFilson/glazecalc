@@ -221,7 +221,9 @@
       "cnLarge": "Izitsha ezinkulu ezijulile, kusukela ku-1.1 L kuya ngaphansi kuka-3 L",
       "cnStorage": "Izimbiza zokugcina, ezingu-3 L noma ngaphezulu",
       "cnCups": "Izinkomishi, zamanzi noma iziphuzo",
-      "cnCooking": "Izitsha zokupheka, zokushisisa ukudla"
+      "cnCooking": "Izitsha zokupheka, zokushisisa ukudla",
+      "eaeuLarge": "Izitsha ezinkulu ezijulile, ezingu-1.1 L noma ngaphezulu",
+      "eaeuStorage": "Izitsha ezijulile zokugcina"
     },
     "judged": {
       "average": "isilinganiso sezitsha ezingu-6",

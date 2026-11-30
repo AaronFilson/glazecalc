@@ -221,7 +221,9 @@
       "cnLarge": "Nagy öblösáru, legalább 1,1 L, de 3 L alatt",
       "cnStorage": "Tárolóedények, legalább 3 L",
       "cnCups": "Csészék vízhez vagy italokhoz",
-      "cnCooking": "Főzőedények, ételek melegítésére"
+      "cnCooking": "Főzőedények, ételek melegítésére",
+      "eaeuLarge": "Nagy öblösáru, legalább 1,1 L",
+      "eaeuStorage": "Mély tárolóedények"
     },
     "judged": {
       "average": "6 darab átlaga",

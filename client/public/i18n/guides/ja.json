@@ -221,7 +221,9 @@
       "cnLarge": "大型の深物（1.1 L以上3 L未満）",
       "cnStorage": "貯蔵容器（3 L以上）",
       "cnCups": "カップ（水や飲み物用）",
-      "cnCooking": "加熱調理用器具（食品を加熱するもの）"
+      "cnCooking": "加熱調理用器具（食品を加熱するもの）",
+      "eaeuLarge": "大型の深物（1.1 L以上）",
+      "eaeuStorage": "深い保存容器"
     },
     "judged": {
       "average": "6個の平均",

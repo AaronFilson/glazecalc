@@ -221,7 +221,9 @@
       "cnLarge": "Oggetti cavi grandi, da 1,1 L a meno di 3 L",
       "cnStorage": "Contenitori per conservare, da 3 L in su",
       "cnCups": "Tazze, per acqua o bevande",
-      "cnCooking": "Recipienti da cottura, per scaldare i cibi"
+      "cnCooking": "Recipienti da cottura, per scaldare i cibi",
+      "eaeuLarge": "Oggetti cavi grandi, 1,1 L o più",
+      "eaeuStorage": "Recipienti profondi per la conservazione"
     },
     "judged": {
       "average": "media di 6 pezzi",

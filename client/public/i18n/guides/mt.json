@@ -221,7 +221,9 @@
       "cnLarge": "Oġġetti fondi kbar, minn 1.1 L sa inqas minn 3 L",
       "cnStorage": "Vażetti tal-ħażna, 3 L jew aktar",
       "cnCups": "Tazzi, għall-ilma jew għax-xorb",
-      "cnCooking": "Oġġetti tat-tisjir, biex jisħnu l-ikel"
+      "cnCooking": "Oġġetti tat-tisjir, biex jisħnu l-ikel",
+      "eaeuLarge": "Oġġetti fondi kbar, 1.1 L jew aktar",
+      "eaeuStorage": "Reċipjenti fondi tal-ħażna"
     },
     "judged": {
       "average": "medja ta’ 6 biċċiet",

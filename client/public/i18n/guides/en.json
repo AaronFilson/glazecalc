@@ -221,7 +221,9 @@
       "cnLarge": "Large hollow ware, from 1.1 L to under 3 L",
       "cnStorage": "Storage jars, 3 L or more",
       "cnCups": "Cups, for water or drinks",
-      "cnCooking": "Cooking ware, for heating food"
+      "cnCooking": "Cooking ware, for heating food",
+      "eaeuLarge": "Large hollowware, 1.1 L or more",
+      "eaeuStorage": "Deep storage ware"
     },
     "judged": {
       "average": "average of 6 pieces",

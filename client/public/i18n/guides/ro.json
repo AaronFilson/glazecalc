@@ -221,7 +221,9 @@
       "cnLarge": "Obiecte mari care pot fi umplute, de la 1,1 L până la sub 3 L",
       "cnStorage": "Borcane pentru păstrare, de 3 L sau mai mult",
       "cnCups": "Cești, pentru apă sau băuturi",
-      "cnCooking": "Vase de gătit, pentru încălzirea alimentelor"
+      "cnCooking": "Vase de gătit, pentru încălzirea alimentelor",
+      "eaeuLarge": "Obiecte mari care pot fi umplute, de 1,1 L sau mai mult",
+      "eaeuStorage": "Obiecte adânci pentru depozitare"
     },
     "judged": {
       "average": "media a 6 obiecte",

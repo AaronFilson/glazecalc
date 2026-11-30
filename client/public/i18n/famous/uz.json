@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Bu sahifaning bir qismi hali tarjima qilinmagan, shuning uchun ingliz tilida koʻrsatilmoqda.",
+  "index": {
+    "crumb": "Mashhur sirlar",
+    "title": "Mashhur sirlar",
+    "lead": "Butun dunyoga mashhur sirlar — har biri an’anaviy mahalliy materiallari, Seger formulasi (UMF) va sizning hududingizda sotiladigan materiallardan tayyorlangan varianti bilan.",
+    "listHeading": "Sirlar",
+    "more": "Yana koʻplab sirlar qoʻshilmoqda: har bir sir retsepti va materiallari kamida uchta oʻqilgan manbaga tayanganidan keyingina kiritiladi."
+  },
+  "glaze": {
+    "lead": "Mashhur sir ({native}): uning an’anaviy retsepti yoki tahlili, pishirilishi va sizning hududingizda sotiladigan materiallardan tayyorlangan varianti.",
+    "aboutHeading": "{name} haqida",
+    "nativeName": "Asl nomi",
+    "origin": "Qayerdan",
+    "period": "Qachon",
+    "firing": "Pishirish",
+    "cone": "konus {cone}",
+    "historyOnly": "Faqat tarix uchun: bu sir qoʻrgʻoshin bilan tayyorlangan. Uning tahlili aralashtirish uchun retsept sifatida emas, tarixiy ma’lumot sifatida koʻrsatilgan. Quyidagi variant esa qoʻrgʻoshinsiz boshqa sirdir.",
+    "recipeHeading": "An’anaviy retsept",
+    "material": "Material",
+    "amount": "Miqdor",
+    "unityHeading": "Seger formulasi (UMF)",
+    "analysisHeading": "Tarixiy tahlil",
+    "oxide": "Oksid",
+    "percent": "Ogʻirlik %",
+    "useHeading": "Sinab koʻring",
+    "open": "Bu retseptni ochish",
+    "openLeadFree": "Qoʻrgʻoshinsiz variantini ochish",
+    "leadFreeTitle": "{name} uslubi, qoʻrgʻoshinsiz",
+    "allLink": "Barcha mashhur sirlar",
+    "safetyHeading": "Xavfsizlik",
+    "safeMixing": "Xavfsiz aralashtirish va shamollatish",
+    "firingGuide": "Xumdonni pishirish",
+    "makingGuide": "Sir tayyorlash usuli",
+    "sourcesHeading": "Manbalar",
+    "link": "Ochish",
+    "opened": "oʻqilgan sana: {date}"
+  },
+  "local": {
+    "heading": "Mahalliy materiallaringiz bilan",
+    "leadFreeHeading": "Qoʻrgʻoshinsiz variant",
+    "intro": "An’anaviy retseptning Seger formulasi — siz xarid qiladigan hududda sotiladigan standart materiallardan tuzilgan. Uni koʻrish uchun qayerdan xarid qilishingizni tanlang.",
+    "region": "Materiallarni qayerdan olasiz",
+    "proposal": "Taklifning oʻz materiallari",
+    "pick": "Tanlash…",
+    "untested": "Hisoblab chiqilgan, hali sinovdan oʻtkazilmagan.",
+    "testFirst": "Buyumlarda ishlatishdan oldin sinov plitkalarini pishiring va oziq-ovqatga tegadigan yuzani metallarning erib chiqishiga tekshiring.",
+    "untestedNote": "Hisoblab chiqilgan, hali sinovdan oʻtkazilmagan: ishlatishdan oldin sinov plitkalarini pishiring.",
+    "close": "Maqsadli formulaga juda yaqin keladi.",
+    "fair": "Maqsadli formulaga ancha yaqin keladi.",
+    "poor": "Bu materiallar maqsadli formulaga yaqinlasha olmaydi.",
+    "none": "U yerda sotiladigan materiallar bilan uni tayyorlab boʻlmaydi.",
+    "choose": "U yerda sotiladigan materiallardan tayyorlangan variantini koʻrish uchun qayerdan xarid qilishingizni tanlang."
+  },
+  "atmospheres": {
+    "oxidation": "oksidlanish",
+    "reduction": "tiklanish",
+    "neutral": "neytral",
+    "wood": "oʻtinli pishirish",
+    "salt": "tuzli pishirish",
+    "soda": "sodali pishirish"
+  }
+}

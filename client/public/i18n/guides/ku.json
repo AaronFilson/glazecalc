@@ -221,7 +221,9 @@
       "cnLarge": "Firaxên kûr ên mezin, ji 1,1 L heta bin 3 L",
       "cnStorage": "Kûpên hilanînê, 3 L an zêdetir",
       "cnCups": "Fîncan, ji bo av an vexwarinan",
-      "cnCooking": "Firaxên xwarinçêkirinê, ji bo germkirina xwarinê"
+      "cnCooking": "Firaxên xwarinçêkirinê, ji bo germkirina xwarinê",
+      "eaeuLarge": "Firaxên kûr ên mezin, 1,1 L an zêdetir",
+      "eaeuStorage": "Firaxên hilanînê yên kûr"
     },
     "judged": {
       "average": "navgîniya 6 parçeyan",

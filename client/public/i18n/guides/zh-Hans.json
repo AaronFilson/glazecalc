@@ -221,7 +221,9 @@
       "cnLarge": "大空心制品，容量 1.1 L 及以上、小于 3 L",
       "cnStorage": "贮存罐，容量 3 L 及以上",
       "cnCups": "杯类，用于盛水或饮料",
-      "cnCooking": "烹饪器皿，用于加热食物"
+      "cnCooking": "烹饪器皿，用于加热食物",
+      "eaeuLarge": "大空心制品，容量 1.1 L 及以上",
+      "eaeuStorage": "深型储存容器"
     },
     "judged": {
       "average": "6 件的平均值",

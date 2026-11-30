@@ -221,7 +221,9 @@
       "cnLarge": "Peças fundas grandes, de 1,1 L a menos de 3 L",
       "cnStorage": "Potes de armazenamento, de 3 L ou mais",
       "cnCups": "Xícaras, para água ou bebidas",
-      "cnCooking": "Utensílios de cozinha, para aquecer alimentos"
+      "cnCooking": "Utensílios de cozinha, para aquecer alimentos",
+      "eaeuLarge": "Peças fundas grandes, com 1,1 L ou mais",
+      "eaeuStorage": "Peças fundas de armazenamento"
     },
     "judged": {
       "average": "média de 6 peças",

@@ -60,7 +60,9 @@ const CATEGORY: Record<string, string> = {
   cnLarge: marker('guides.food.category.cnLarge'),
   cnStorage: marker('guides.food.category.cnStorage'),
   cnCups: marker('guides.food.category.cnCups'),
-  cnCooking: marker('guides.food.category.cnCooking')
+  cnCooking: marker('guides.food.category.cnCooking'),
+  eaeuLarge: marker('guides.food.category.eaeuLarge'),
+  eaeuStorage: marker('guides.food.category.eaeuStorage')
 };
 /** How a sample is judged. */
 const JUDGED: Record<NonNullable<FoodLimit['judged']>, string> = {

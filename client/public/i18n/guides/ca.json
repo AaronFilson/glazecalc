@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Aquesta guia es mostra per a cocció per cons, segons el que s’ha triat a Configuració.",
+    "temperature": "Aquesta guia es mostra per a cocció per temperatura, segons el que s’ha triat a Configuració.",
+    "showTemperature": "Mostrar-la per a cocció per temperatura",
+    "showCones": "Mostrar-la per a cocció per cons",
+    "sk": "Aquesta guia es mostra per a cocció per cons SK (JIS R 8101), segons el que s’ha triat a Configuració.",
+    "showSk": "Mostrar-la per a cocció per cons SK (JIS R 8101)",
+    "showOrton": "Mostrar-la per a cocció per cons Orton"
+  },
+  "notTranslated": "Aquesta guia encara no està traduïda, així que es mostra en anglès.",
+  "sectionInEnglish": "Aquesta secció ha canviat d’ençà que es va traduir, així que es mostra en anglès fins que se n’actualitzi la traducció.",
+  "list": {
+    "title": "Guies",
+    "lead": "Guies en llenguatge planer per a ceramistes que comencen: des de què és un esmalt fins a coure’l, mantenint tothom segur pel camí.",
+    "note": "Aquestes guies recullen el que publiquen fabricants, organismes de seguretat i ceramistes experimentats, amb les fonts al final de cadascuna. Són un punt de partida, no substitueixen les fitxes de dades de seguretat dels materials, el manual del forn ni les normes locals.",
+    "glazingBasics": {
+      "title": "L’esmaltatge des dels principis bàsics",
+      "text": "Què és un esmalt, com fon i cada paraula que trobareu en una recepta o en un sac, explicada."
+    },
+    "makingAGlaze": {
+      "title": "Com fer un esmalt",
+      "text": "Comprar, desar, pesar, barrejar i tamisar un esmalt; després, provar-lo i portar-ne un registre."
+    },
+    "safeMixing": {
+      "title": "Barreja segura i ventilació",
+      "text": "La pols, les mascaretes autofiltrants, la neteja, els materials que exigeixen més cura i la ventilació del forn."
+    },
+    "homeSafety": {
+      "title": "No intoxiqueu la vostra família",
+      "text": "Ceràmica a casa amb infants i animals domèstics: emmagatzematge, pols, el forn i què fer si algú s’empassa alguna cosa."
+    },
+    "firing": {
+      "title": "Coure en un forn bàsic",
+      "text": "Cons, interruptors de con i reguladors manuals, amb programes per a coccions de bescuit i d’esmalt."
+    },
+    "learnWithJohnBritt": {
+      "title": "Apreneu amb el curs gratuït d’esmalts de John Britt",
+      "text": "El seu curs gratuït en vídeo a YouTube, unitat per unitat, amb les nostres guies per llegir i exercicis per provar a Glazecalc. En anglès."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Ensenyar el càlcul d’esmalts",
+      "text": "6 sessions per a una classe o grup d’estudi, des de provetes triaxials fins a la fórmula de Seger calculada en tots dos sentits, amb fulls de treball per imprimir."
+    }
+  },
+  "more": "Més guies",
+  "related": {
+    "heading": "Pàgines de referència",
+    "cones": {
+      "title": "Taula de cons",
+      "text": "Cons Orton i SK amb les temperatures en °C i °F, i d’on prové cada xifra."
+    },
+    "materials": {
+      "title": "Materials estàndard",
+      "text": "Cada material de la biblioteca amb la seva anàlisi d’òxids, aportació a la fórmula de Seger i perills."
+    },
+    "famous": {
+      "title": "Esmalts famosos",
+      "text": "Esmalts coneguts arreu del món, cadascun a partir dels seus materials locals tradicionals, amb la seva fórmula de Seger i una versió amb els materials venuts on treballeu."
+    }
+  },
+  "contents": "En aquesta pàgina",
+  "poison": {
+    "numbersFor": "Telèfons per a",
+    "choose": "Trieu el vostre país o regió",
+    "label": "A qui trucar a {region}",
+    "caption": "A qui trucar a {region} (telèfons comprovats el {date})",
+    "for": "Per a",
+    "call": "Trucar a",
+    "notes": "Horaris i notes",
+    "emergency": "Una emergència: inconscient, no respira, convulsions",
+    "poisonAdvice": "{who, select, children {Consell toxicològic: {name} (només infants)} other {Consell toxicològic: {name}}}",
+    "or": "o {number}",
+    "orCall": "o <link>{number}</link>",
+    "online": "En línia: <link>{name}</link>.",
+    "poisonAdviceNone": "Consell toxicològic",
+    "noLine": "No hem pogut confirmar aquí una línia pública d’informació toxicològica. Truqueu al vostre metge, o al telèfon d’emergències si és urgent.",
+    "medicalAdvice": "Consell mèdic: {name}",
+    "animals": "Animals: {name}",
+    "animalsNone": "Animals",
+    "vet": "Truqueu al vostre veterinari.",
+    "checkedOn": "Comprovat el:",
+    "choosePrompt": "Trieu el vostre país o regió per veure a qui trucar-hi.",
+    "ministry": "La pàgina del ministeri de sanitat: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz per pinta imperial ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Botigues a",
+    "label": "Botigues a {region}",
+    "caption": "Algunes botigues que venen matèries primeres per a esmalts a {region} (comprovat el {date})",
+    "nearbyCaption": "Botigues d’altres llocs que indiquen que envien a {region} (comprovat el {date})",
+    "shop": "Botiga",
+    "sells": "Ven",
+    "packs": "Formats vistos",
+    "seen": "Materials vistos, pels noms de la botiga",
+    "what": {
+      "materials": "matèries primeres per a esmalts",
+      "frits": "frites",
+      "oxides": "òxids",
+      "stains": "pigments",
+      "clays": "argiles",
+      "glazes": "esmalts ja preparats",
+      "kilns": "forns"
+    },
+    "none": "No hem trobat cap botiga que vengui matèries primeres per a esmalts a {region}.",
+    "unknown": "Encara no hem cercat botigues a {region}.",
+    "choosePrompt": "Trieu el vostre país o regió per veure-hi botigues."
+  },
+  "silica": {
+    "limitIn": "Límit a",
+    "label": "El límit de sílice a {region}",
+    "caption": "El límit laboral per a la sílice cristal·lina respirable a {region}, mitjana de 8 hores (comprovat el {date})",
+    "captionControl": "El criteri de referència per a la sílice cristal·lina respirable a l’aire d’una zona de treball a {region} (comprovat el {date})",
+    "both": "Quars i cristobalita",
+    "freeSilica": "Sílice lliure",
+    "quartz": "Quars",
+    "cristobalite": "Cristobalita",
+    "actionLevel": "Nivell d’acció",
+    "formula": "Concentració de control, on Q és la sílice lliure en la pols, en %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Límit per al quars respirable, on Q és la sílice (SiO₂) en la pols, en %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quars, per a pols que és tota de quars",
+    "cristobaliteAll": "Cristobalita, per a pols que és tota de cristobalita",
+    "allFree": "Concentració de control per a pols que és tota de sílice lliure",
+    "bandFromTo": "Pols amb {from} % a {to} % de sílice lliure (SiO₂)",
+    "bandOverTo": "Pols amb més del {from} % i fins al {to} % de sílice lliure",
+    "bandAbove": "Pols amb més del {from} % de sílice lliure",
+    "untilDate": "Fins al {date}",
+    "fromDate": "A partir del {date}",
+    "beforeFormula": "Límit per a la pols respirable, on Q és la sílice cristal·lina que conté, en %",
+    "beforeAll": "Per a pols que és tota de sílice cristal·lina",
+    "recommended": "Recomanat per {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Un límit vinculant.",
+      "indicative": "Un límit indicatiu: un valor orientatiu, no un màxim legal.",
+      "assessment": "Un criteri d’avaluació, no un límit vinculant.",
+      "control": "Una concentració de control (管理濃度): el criteri per avaluar l’aire d’una zona de treball a partir de mesures preses allà, no un límit sobre el que respira una persona."
+    },
+    "setBy": "Establert per <link>{law}</link>.",
+    "from": "S’aplica a partir del {date}.",
+    "beforeSetBy": "Fins aleshores, el límit el fixa <link>{law}</link>.",
+    "lowerThanEu": "Més baix que el límit vinculant de la UE de {value} mg/m³.",
+    "sameAsEu": "Igual que el límit vinculant de la UE.",
+    "recommendedBy": "{abbr} ({by}) recomana aquest valor al seu <link>{title}</link>. No és llei.",
+    "respirators": "Les mascaretes contra la pols es venen aquí per classe: {everyday} per a pols d’esmalt, o {higher} per a més protecció (<link>les classes oficials</link>).",
+    "unknown": "No hem pogut confirmar el límit nacional a {region}. El límit vinculant de la UE de {value} mg/m³ s’aplica a tots els estats membres.",
+    "noData": "Encara no hem confirmat el límit a {region}.",
+    "statesLabel": "Límits establerts pels estats a {region}",
+    "statesCaption": "Límits que alguns estats han establert per a pols que conté quars, on Q és el quars en la pols, en %. Els hem llegit només en còpies publicades per tercers, així que no són confirmats (comprovat el {date}).",
+    "state": "Estat",
+    "respirableDust": "Pols respirable",
+    "totalDust": "Pols total",
+    "cutOff": "Tallat a la còpia que hem llegit",
+    "stateSetBy": "{area}: establert per <link>{law}</link>.",
+    "agency": "L’organisme nacional de seguretat en el treball: <link>{name}</link>.",
+    "agencySilica": "La seva <link>pàgina sobre sílice</link>.",
+    "choosePrompt": "Trieu el vostre país o regió per veure’n el límit."
+  },
+  "food": {
+    "rulesIn": "Normes a",
+    "label": "Límits per a peces ceràmiques a {region}",
+    "caption": "Allò que una peça cuita pot cedir en l’assaig legal, a {region} (comprovat el {date})",
+    "article": "Tipus de peça",
+    "lead": "Plom",
+    "cadmium": "Cadmi",
+    "category": {
+      "flat": "Peces que no es poden omplir, o de no més de 25 mm de fondària",
+      "fillable": "Altres peces que es poden omplir",
+      "cooking": "Recipients per cuinar de qualsevol mida, i envasos i recipients d’emmagatzematge de més de 3 L",
+      "rimBand": "La vora d’un recipient per beure: una franja de 2 cm, per dins i per fora",
+      "rimArticle": "La vora d’un recipient per beure: una franja de 20 mm per fora de la vora superior, per peça",
+      "flatware": "Peces planes, de no més de 25 mm de fondària",
+      "smallHollow": "Peces buides petites, de menys d’1,1 L, tret de tasses i gots",
+      "cups": "Tasses i gots",
+      "largeHollow": "Peces buides grans, d’1,1 L o més, tret de gerres",
+      "pitchers": "Gerres",
+      "auSmall": "Tasses, gots, gerres, bols, teteres i altra vaixella de menys de 1100 mL",
+      "auLarge": "El mateix, de 1100 mL o més",
+      "auPlates": "Plats, platets i vaixella similar",
+      "auCooking": "Recipients per cuinar",
+      "jpFlat": "Peces que no es poden omplir, o de menys de 2,5 cm de fondària",
+      "jpSmall": "Altres peces de menys d’1,1 L, no per cuinar",
+      "jpLarge": "Altres peces d’1,1 L a menys de 3 L, no per cuinar",
+      "jpStorage": "Altres peces de 3 L o més, no per cuinar",
+      "jpCooking": "Recipients per cuinar, de 2,5 cm de fondària o més",
+      "krFlat": "Peces que no es poden omplir, o de menys de 2,5 cm de fondària",
+      "krSmall": "Altres peces que es poden omplir, de menys d’1,1 L",
+      "krMedium": "Altres peces que es poden omplir, d’1,1 L a menys de 3 L",
+      "krStorage": "Altres peces que es poden omplir, de 3 L o més",
+      "krCooking": "Recipients per cuinar, per escalfar aliments",
+      "twFlat": "Peces que no es poden omplir, o de no més de 2,5 cm de fondària",
+      "twSmall": "Peces de més de 2,5 cm de fondària, fins a 1,1 L",
+      "twLarge": "Peces de més de 2,5 cm de fondària, de més d’1,1 L",
+      "myFlat": "Peces planes",
+      "mySmall": "Peces buides petites",
+      "myLarge": "Peces buides grans",
+      "myCooking": "Recipients per cuinar",
+      "idFlat": "Peces de no més de 25 mm de fondària interior",
+      "idSmall": "Peces de més de 25 mm de fondària interior, de menys de 1100 mL",
+      "idLarge": "Peces de més de 25 mm de fondària interior, de 1100 mL o més",
+      "thFlat": "Peces de no més de 25 mm de fondària",
+      "thSmall": "Peces de més de 25 mm de fondària, de menys d’1,1 L",
+      "thLarge": "Peces de més de 25 mm de fondària, d’1,1 L o més",
+      "thInfant": "Recipients per a aliments de nadons de fins a 12 mesos",
+      "thCooking": "Recipients per cuinar, fets per resistir la calor de la cocció",
+      "vnFlat": "Peces poc fondes, per contenir o cuinar aliments",
+      "vnSmall": "Peces fondes per contenir aliments, de menys de 1100 mL",
+      "vnMedium": "Peces fondes per contenir aliments, de 1100 mL a menys de 3000 mL",
+      "vnStorage": "Peces fondes per contenir aliments, de 3000 mL o més",
+      "vnCooking": "Peces fondes per cuinar",
+      "vnCups": "Tasses i bols petits",
+      "cnFlat": "Peces planes, de 25 mm de fondària o menys",
+      "cnSmall": "Peces buides petites, de menys d’1,1 L, tret de tasses",
+      "cnLarge": "Peces buides grans, d’1,1 L a menys de 3 L",
+      "cnStorage": "Pots d’emmagatzematge, de 3 L o més",
+      "cnCups": "Tasses i gots, per a aigua o begudes",
+      "cnCooking": "Recipients per cuinar, per escalfar aliments",
+      "eaeuLarge": "Peces buides grans, d’1,1 L o més",
+      "eaeuStorage": "Peces fondes d’emmagatzematge"
+    },
+    "judged": {
+      "average": "mitjana de 6 peces",
+      "each": "qualsevol de 6 peces",
+      "averageOf": "mitjana de {count} peces",
+      "eachOf": "qualsevol de {count} peces"
+    },
+    "euRules": "Aquí s’apliquen les normes de la UE.",
+    "law": "Establert per <link>{law}</link>.",
+    "inForce": "En vigor des del {date}.",
+    "atMost": "Una peça supera l’assaig si cedeix com a màxim el límit: la llei diu «com a màxim».",
+    "ppm": "ppm aquí és mil·ligrams per litre de la solució d’assaig (mg/L).",
+    "unknown": "Encara no hem confirmat les normes a {region}.",
+    "none": "No hi ha cap llei a {region} que fixi límits per al plom i el cadmi que pot cedir una peça cuita (comprovat el {date}).",
+    "noneSource": "Font: <link>{law}</link>.",
+    "choosePrompt": "Trieu el vostre país o regió per veure’n les normes."
+  },
+  "equivalents": {
+    "buyingIn": "Compres a",
+    "label": "{library, select, US {Equivalents venuts als EUA} UK {Equivalents venuts al Regne Unit} EU {Equivalents venuts a la UE} JP {Equivalents venuts al Japó} other {Equivalents venuts a Austràlia i Nova Zelanda}}",
+    "caption": "{library, select, US {Materials no venuts als EUA, cadascun amb el més proper que s’hi ven} UK {Materials no venuts al Regne Unit, cadascun amb el més proper que s’hi ven} EU {Materials no venuts a la UE, cadascun amb el més proper que s’hi ven} JP {Materials no venuts al Japó, cadascun amb el més proper que s’hi ven} other {Materials no venuts a Austràlia i Nova Zelanda, cadascun amb el més proper que s’hi ven}}",
+    "material": "En una recepta",
+    "soldIn": "Es ven a",
+    "closest": "{library, select, US {Més proper venut als EUA} UK {Més proper venut al Regne Unit} EU {Més proper venut a la UE} JP {Més proper venut al Japó} other {Més proper venut a Austràlia i Nova Zelanda}}",
+    "apart": "difereix en {grams} g per cada 100 g",
+    "noneClose": "Res dins de 15 g per cada 100 g: compareu per química.",
+    "loading": "S’està carregant la biblioteca…",
+    "failed": "No s’ha pogut carregar la biblioteca. Torneu-ho a provar més tard.",
+    "choosePrompt": "Trieu el vostre país o regió per veure què s’hi ven."
+  },
+  "stull": {
+    "title": "Gràfic de Stull: sílice respecte a alúmina a la fórmula de Seger",
+    "regions": {
+      "unfused": "sense fondre",
+      "matte": "mat",
+      "semi-matte": "semimat",
+      "bright": "brillant",
+      "underfired": "poc cuit",
+      "crazed": "clivellat"
+    },
+    "keyBright": "Línia de punts: on els esmalts de Stull eren més brillants.",
+    "keyCrazed": "Ratllat: on es van clivellar.",
+    "note": "És una guia, no una predicció. R. T. Stull (Transactions of the American Ceramic Society, 1912) va coure aproximadament a con 11 amb els fondents fixos a 0,3 K₂O i 0,7 CaO; altres fondents i coccions mouen les regions, i un esmalt que només és mat perquè s’ha cuit poc encara pot caure dins brillant. Les regions són tal com les dibuixa Glazy.",
+    "inGuide": "Sílice (SiO₂) en horitzontal, d’1 a 7 aproximadament, i alúmina (Al₂O₃) en vertical, de 0 a 1, totes dues de la fórmula de Seger. Des de l’esquerra s’obren falques en ventall: sense fondre a dalt a l’esquerra, després mat i després semimat. La zona sense ombrejar a la dreta és brillant, i la línia de punts que hi ha dins és on els esmalts de Stull eren més brillants. Poc cuit és a baix a la dreta, amb poca alúmina i molta sílice. El ratllat, a baix del gràfic i al costat esquerre, és on les seves proves es van clivellar."
+  }
+}

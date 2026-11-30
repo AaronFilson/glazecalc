@@ -221,7 +221,9 @@
       "cnLarge": "Lieli dobi trauki, no 1,1 L līdz mazāk par 3 L",
       "cnStorage": "Uzglabāšanas trauki, 3 L vai vairāk",
       "cnCups": "Tases ūdenim vai dzērieniem",
-      "cnCooking": "Ēdiena gatavošanas piederumi, ēdiena sildīšanai"
+      "cnCooking": "Ēdiena gatavošanas piederumi, ēdiena sildīšanai",
+      "eaeuLarge": "Lieli dobi trauki, 1,1 L vai vairāk",
+      "eaeuStorage": "Dziļi uzglabāšanas trauki"
     },
     "judged": {
       "average": "6 izstrādājumu vidējais",

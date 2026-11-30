@@ -221,7 +221,9 @@
       "cnLarge": "Große Hohlware, von 1,1 L bis unter 3 L",
       "cnStorage": "Vorratsgefäße, 3 L oder mehr",
       "cnCups": "Tassen, für Wasser oder Getränke",
-      "cnCooking": "Kochgeschirr zum Erhitzen von Speisen"
+      "cnCooking": "Kochgeschirr zum Erhitzen von Speisen",
+      "eaeuLarge": "Große Hohlware ab 1,1 L",
+      "eaeuStorage": "Tiefe Vorratsware"
     },
     "judged": {
       "average": "Mittelwert aus 6 Stücken",

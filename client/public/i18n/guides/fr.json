@@ -221,7 +221,9 @@
       "cnLarge": "Grands objets creux, de 1,1 L à moins de 3 L",
       "cnStorage": "Récipients de conservation, 3 L ou plus",
       "cnCups": "Tasses, pour l’eau ou les boissons",
-      "cnCooking": "Ustensiles de cuisson, pour chauffer des aliments"
+      "cnCooking": "Ustensiles de cuisson, pour chauffer des aliments",
+      "eaeuLarge": "Grands objets creux, 1,1 L ou plus",
+      "eaeuStorage": "Récipients de stockage profonds"
     },
     "judged": {
       "average": "moyenne de 6 pièces",

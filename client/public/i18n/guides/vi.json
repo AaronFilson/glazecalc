@@ -221,7 +221,9 @@
       "cnLarge": "Đồ lòng sâu lớn, từ 1,1 L đến dưới 3 L",
       "cnStorage": "Hũ lưu trữ, từ 3 L trở lên",
       "cnCups": "Cốc, để đựng nước hoặc đồ uống",
-      "cnCooking": "Dụng cụ nấu, để đun nóng thực phẩm"
+      "cnCooking": "Dụng cụ nấu, để đun nóng thực phẩm",
+      "eaeuLarge": "Đồ lòng sâu lớn, từ 1,1 L trở lên",
+      "eaeuStorage": "Đồ đựng sâu để lưu trữ"
     },
     "judged": {
       "average": "trung bình của 6 sản phẩm",

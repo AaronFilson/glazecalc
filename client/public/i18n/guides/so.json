@@ -221,7 +221,9 @@
       "cnLarge": "Weelal godan oo waaweyn, 1.1 L ilaa ka yar 3 L",
       "cnStorage": "Weelasha kaydinta, 3 L ama ka badan",
       "cnCups": "Koobab, biyo ama cabbitaan loogu talagalay",
-      "cnCooking": "Weelasha wax lagu karsado, cuntada lagu kululeeyo"
+      "cnCooking": "Weelasha wax lagu karsado, cuntada lagu kululeeyo",
+      "eaeuLarge": "Weelal godan oo waaweyn, 1.1 L ama ka badan",
+      "eaeuStorage": "Alaabta kaydinta ee qoto dheer"
     },
     "judged": {
       "average": "celceliska 6 gabal",
