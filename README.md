@@ -439,4 +439,19 @@ are rate limited per client address; behind a reverse proxy the app trusts one h
 - [Case study](docs/case-study.md): reviving a 2017 app.
 - Found a problem or have an idea? [Open an issue](https://github.com/AaronFilson/glazecalc/issues).
 
+## Related pottery projects
+
+Part of an open-source ceramics toolset built alongside [Updraft Pottery Studio](https://updraftpotterystudio.com) by Aaron Filson:
+
+- **Studio & Pots:** [Updraft Pottery Studio](https://updraftpotterystudio.com) ([repo](https://github.com/AaronFilson/updraftwebsite)): live ceramics storefront in Tacoma, WA with static gallery pages and stock-aware Square checkout
+- **Glaze & Clay Chemistry:**
+  - [`glazecalc-core`](https://github.com/AaronFilson/glazecalc-core): pure, stateless glaze and clay-body chemistry library powering Glazecalc and Glaze Vault
+  - [`glazecalc-catalog`](https://github.com/AaronFilson/glazecalc-catalog): verified oxide, Orton/SK cone, limit formula, density, expansion, and material tables
+  - [`glaze-vault`](https://github.com/AaronFilson/glaze-vault): encrypted offline desktop and mobile recipe vault built on Glazecalc's chemistry engine
+  - [Ceramic Material Assay](https://github.com/AaronFilson/detective-ceramic-ingredient-tailor): estimates oxide compositions and UMF for wild clays, rocks, and wood ash for Glazecalc and Glaze Vault
+- **Kiln Engineering:**
+  - [`kilndesigner`](https://github.com/AaronFilson/kilndesigner): kiln heat loss, burner and element sizing, masonry arch checks, and buildable 3D/PDF/DXF plans
+  - [`kilnscrub`](https://github.com/AaronFilson/kilnscrub): exhaust scrubber designer, CAD/BOM build-packet exporter, and controller for wood, gas, soda, and salt kilns
+- **Community Studio Ops:** [`studiomanager`](https://github.com/AaronFilson/studiomanager): operations platform for community pottery studios covering pieces, kiln queues, firing fees, ledger, and glaze books
+
 Glazecalc is open source under the [MIT License](LICENSE).
