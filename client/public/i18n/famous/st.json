@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Karolo e nngwe ya leqephe lena ha e so fetolelwe, ka jwalo e bontshwa ka Senyesemane.",
+  "index": {
+    "crumb": "Di-glaze tse tummeng",
+    "title": "Di-glaze tse tummeng",
+    "lead": "Di-glaze tse tsejwang lefatsheng ka bophara, e nngwe le e nngwe e tswa metswakong ya yona ya setso ya sebakeng seo, le unity formula ya yona mmoho le mofuta o tswang metswakong e rekiswang moo o leng teng.",
+    "listHeading": "Di-glaze",
+    "more": "Di-glaze tse ding di a tla: e nngwe le e nngwe e eketswa hang ha recipe le metswako ya yona di itshetlehile hodima mehlodi e bonyane e meraro e badilweng."
+  },
+  "glaze": {
+    "lead": "Glaze e tummeng ({native}): recipe ya yona ya setso kapa tshekatsheko (analysis), ho tjheswa ha yona, le mofuta o tswang metswakong e rekiswang moo o leng teng.",
+    "aboutHeading": "Ka {name}",
+    "nativeName": "Lebitso la lehae",
+    "origin": "Hokae",
+    "period": "Neng",
+    "firing": "Ho tjhesa",
+    "cone": "cone {cone}",
+    "historyOnly": "Nalane feela: glaze ena e ne e entswe ka loto (lead, Pb). Tshekatsheko ya yona e bontshwa jwaloka nalane, eseng jwaloka recipe e ka tswakwang. Mofuta o ka tlase ke glaze e fapaneng, e se nang loto (Pb).",
+    "recipeHeading": "Recipe ya setso",
+    "material": "Motswako",
+    "amount": "Bongata",
+    "unityHeading": "Unity formula",
+    "analysisHeading": "Tshekatsheko ya nalane",
+    "oxide": "Oxide",
+    "percent": "Boima %",
+    "useHeading": "E leke",
+    "open": "Bula recipe ena",
+    "openLeadFree": "Bula mofuta o se nang loto (Pb)",
+    "leadFreeTitle": "Setaele sa {name}, se se nang loto (Pb)",
+    "allLink": "Di-glaze tsohle tse tummeng",
+    "safetyHeading": "Polokeho",
+    "safeMixing": "Ho tswaka ka polokeho le ho ntsha moya",
+    "firingGuide": "Ho tjhesa kiln",
+    "makingGuide": "Mokgwa wa ho etsa glaze",
+    "sourcesHeading": "Mehlodi",
+    "link": "Bula",
+    "opened": "e badilwe {date}"
+  },
+  "local": {
+    "heading": "Ka metswako ya heno",
+    "leadFreeHeading": "Mofuta o se nang loto (Pb)",
+    "intro": "Unity formula ya recipe ya setso, e entsweng ka metswako e tlwaelehileng e rekiswang moo o rekang teng. Kgetha moo o rekang ho e bona.",
+    "region": "Moo o rekang metswako",
+    "proposal": "Metswako ya tlhahiso ka boyona",
+    "pick": "Kgetha…",
+    "untested": "E badilwe, ha e so lekwe ka ho tjheswa.",
+    "testFirst": "Tjhesa di-test tile pele o e sebedisa dipitseng dife kapa dife, mme o leke bokahodimo ba dijo bakeng sa ho qhibidiha ha tshepe (leaching).",
+    "untestedNote": "E badilwe, ha e so lekwe ka ho tjheswa: tjhesa di-test tile pele o e sebedisa.",
+    "close": "E atamela haufi le target formula.",
+    "fair": "E atamela ka mokgwa o mahareng ho target formula.",
+    "poor": "Metswako ena ha e kgone ho atamela haufi le target formula.",
+    "none": "Metswako e rekiswang moo ha e kgone ho e etsa.",
+    "choose": "Kgetha moo o rekang metswako ho bona e entswe ka e rekiswang moo."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "neutral",
+    "wood": "ho tjhesa ka patsi",
+    "salt": "ho tjhesa ka letswai",
+    "soda": "ho tjhesa ka soda"
+  }
+}

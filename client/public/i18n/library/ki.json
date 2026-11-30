@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Andĩka fomula na namba cia kawaida, ta {typed}: ũtari wonagio ta ndemwa nini cia rungu, {shown}. Kũnyitithania icunjĩ cia fomula, ta thĩinĩ wa {joined}, kopi kabũti gaka:",
+    "relatedTo": "Ĩhutanĩtie na",
+    "notes": "Mandĩko",
+    "loi": "Kũraũka kwa ũritũ mwaki-inĩ (LOI), %",
+    "molecularWeight": "Ũritũ wa molekiũli wa fomula mbithi (ũhũthĩragwo o angĩkorwo LOI nĩ njerũ)",
+    "formulaHeading": "Fomula, thutha wa gũcina",
+    "oxideSelection": "Oxide",
+    "noOxide": "gũtirĩ",
+    "addOxide": "Ongerera oxide mũtaratara-inĩ",
+    "formulaIn": "Fomula ĩno ĩrĩ thĩinĩ wa",
+    "percent": "Peresendi",
+    "molecular": "Molekiũli (ũmwe)",
+    "amount": "gĩthimi",
+    "removeOxide": "Eheria",
+    "removeOxideName": "Eheria {oxide} kuuma fomula-inĩ",
+    "save": "Iga",
+    "elements": "Element",
+    "removeNote": "Recipe iria ciigĩtwo nĩciigaga kopi yacio mwene, kwoguo itikagarũrũka.",
+    "saveFailed": "Ihĩtia: ihoya rĩa kũrĩ server rĩatĩrĩka."
+  },
+  "material": {
+    "title": "Indo cia mũthingi",
+    "lead": "Indo ciaku mwene cia mũthingi, ciĩkĩrĩtwo ta fomula ya kemikali kana ũthuthuria wa oxide.",
+    "newHeading": "Ongerera kĩndũ",
+    "name": "Rĩĩtwa",
+    "rawFormula": "Fomula mbithi",
+    "weightsNote": "Ũritũ wa ũigananĩria na ũritũ thutha wa gũcina itaragwo kuuma fomula-inĩ na LOI rĩrĩa waiga.",
+    "mineHeading": "Indo ciakwa",
+    "none": "Gũtirĩ o rĩu. Indo iria wongerera haha rungu no ithiĩ recipe-inĩ ciaku, hakuhĩ na iria cia gĩthimi.",
+    "rawFormulaColumn": "Fomula mbithi",
+    "standardHeading": "Indo cia gĩthimi",
+    "fetchFailed": "Kwagĩire na ihĩtia rĩa kũgĩa ũhoro wa indo.",
+    "standardFetchFailed": "Kwagĩire na ihĩtia rĩa kũgĩa ũhoro wa indo cia gĩthimi.",
+    "saved": "Nĩkũhooteka. Kĩndũ nĩkĩongerereirwo thĩinĩ wa database."
+  },
+  "additive": {
+    "title": "Indo cia kuongerera na cia rangi",
+    "lead": "Indo cia rangi na ihingĩri ũtheri ithimagwo igũrũ rĩa recipe ya mũthingi, ta cobalt kana tin oxide. Recipe no ĩciige nja wa fomula ya ũmwe kana ĩcitarĩre thĩinĩ wayo.",
+    "newHeading": "Ongerera kĩndũ gĩa kuongerera kana kĩa rangi",
+    "name": "Rĩĩtwa",
+    "formulaAsSold": "Fomula, ta ũrĩa kĩendagio",
+    "noChemistry": "Gĩtirĩ na ũthuthuria wa oxide, ta stain ya ndũka: kĩtige nja wa fomula ya ũmwe",
+    "firedNote": "Andĩka kĩrĩa kĩheaga glaze rĩrĩa yacinwo: cobalt oxide njirũ, {asSold}, nĩ {fired} na {loi}% LOI. Recipe no ĩcoke ĩmĩtarĩre fomula-inĩ ya ũmwe.",
+    "mineHeading": "Indo ciakwa cia kuongerera na cia rangi",
+    "none": "Gũtirĩ o rĩu. Indo cia kuongerera iria wongerera haha rungu no ithiĩ recipe-inĩ ciaku, hakuhĩ na iria cia gĩthimi.",
+    "standardHeading": "Indo cia kuongerera cia gĩthimi",
+    "fetchFailed": "Kwagĩire na ihĩtia rĩa kũgĩa ũhoro wa indo cia kuongerera.",
+    "standardFetchFailed": "Kwagĩire na ihĩtia rĩa kũgĩa ũhoro wa indo cia kuongerera cia gĩthimi.",
+    "saved": "Nĩkũhooteka. Kĩndũ gĩa kuongerera nĩkĩongerereirwo thĩinĩ wa database."
+  }
+}

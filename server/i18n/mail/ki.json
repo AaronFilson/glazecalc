@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Kiugo gĩaku gĩa thiri kĩa Glazecalc nĩkĩagarũrwo",
+    "text": "Kiugo gĩa thiri kĩa akaunti ya Glazecalc {account} nĩkĩagarũrwo o rĩu, na o kĩndũ kĩrĩa kĩarĩ gĩtonyete nĩkĩaoima.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Angĩkorwo tiguo, cokia kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Email njerũ nĩyahoyirwo harĩ akaunti yaku ya Glazecalc",
+    "text": "Ũgarũrũku wa email nĩwahoyirwo o rĩu akaunti-inĩ ya Glazecalc {account}. Kĩnyitĩrĩri gĩatũmirwo email-inĩ njerũ, na ũgarũrũku ũhaanĩkaga o rĩrĩa kĩnyitĩrĩri kĩu kĩahingũrwo.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Angĩkorwo tiguo, mũndũ no akorwo oĩ kiugo gĩaku gĩa thiri: gĩcokie o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Ĩtĩkĩria email yaku njerũ harĩ Glazecalc",
+    "text": "Mũndũ (twĩhokete nĩ we) nĩahoyire kũhũthĩra {account} ta email ya akaunti yake ya Glazecalc.\n\nNĩguo wĩke ũgarũrũku ũcio, hingũra kĩnyitĩrĩri gĩkĩ thĩinĩ wa mathaa {hours}:\n\n{link}\n\nKĩnyitĩrĩri kĩrutaga wĩra rita rĩmwe, na o kĩndũ kĩrĩa kĩarĩ gĩtonyete nĩgĩkoima. Angĩkorwo ndwahoyire ũndũ ũyũ, tiga email ĩno; gũtirĩ kĩndũ gĩkagarũrũka.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "ndũkanoorie. Mogarũrũku kuuma kũrĩ app na token cia gũtonya mekagwo o rĩmwe",
+    "removals": "ũria mbere ya kweheria tu: gũtwara rekodi Gĩtara-inĩ kĩa gĩko, kana kũruta kĩndũ kuuma indo-inĩ iria ũrĩ nacio. Mogarũrũku mangĩ kuuma kũrĩ app na token cia gũtonya mekagwo o rĩmwe"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc rĩu ĩũragia hanini makĩria mbere ya app kũgarũra rekodi ciaku",
+    "text": "Ĩtĩkĩria mbere ya mogarũrũku, akaunti-inĩ ya Glazecalc {account}, nĩyabangirwo o rĩu harĩ: {choice}.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. No wone na ũgarũre ũndũ ũyũ thĩinĩ wa App iria ciunganĩtio harĩ {page}\n\nAngĩkorwo tiguo, gĩcokie kuo, tigithia app kana token o yothe ũtoĩ, na ũcokie kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "App nĩyaunganirio na akaunti yaku ya Glazecalc",
+    "opening": "App nĩyaunganirio na akaunti ya Glazecalc {account} mũthenya wa {date} thaa {time} (UTC).\n\n",
+    "named": "App: \"{name}\"\n",
+    "checked": "Address yayo, ĩrorĩtwo nĩ Glazecalc: {host}\n",
+    "selfDescribed": "Yeandĩkĩire yo nyene, kwoguo rĩĩtwa rĩayo nĩ o kĩrĩa yugaga igũrũ rĩayo yo nyene.\n",
+    "answerAt": "Yamũkagĩra icokio thĩinĩ wa: {host}\n",
+    "loopback": "Yamũkagĩra icokio kompyuta-inĩ ĩrĩa yaunganirio kuuma ({host}).\n",
+    "read": "\nNo ĩthome recipe, ibuku, indo, indo iria ũrĩ nacio na mĩbango ĩrĩa ĩigĩtwo akaunti-inĩ. Ndĩngĩgarũra kĩndũ o na kĩmwe.\n\n",
+    "write": "\nNo ĩthome recipe, ibuku, indo, indo iria ũrĩ nacio na mĩbango ĩrĩa ĩigĩtwo akaunti-inĩ, na kwa matukũ {days} ningĩ no ĩcigarũre: ĩthondeke na ĩgarũre rekodi, na ĩcitware Gĩtara-inĩ kĩa gĩko. O ũgarũrũku ũigaga mũũmbĩre wa rekodi ta ũrĩa yarĩ, nĩguo ũcokie na thutha website-inĩ.\n\n",
+    "closing": "Angĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. No wone kĩrĩa ĩkaga na ũmĩtigithie thĩinĩ wa {page}\n\nAngĩkorwo tiguo, mĩtigithie kuo na ũcokie kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Akaunti yaku ya Glazecalc nĩyahuurirwo",
+    "text": "Akaunti ya Glazecalc {account} nĩyahuurirwo, hamwe na kĩrĩa giothe kĩarĩ kĩigĩtwo thĩinĩ wayo: recipe, indo, gũcina, mandĩko na mĩbango. Ndĩngĩcokeka na thutha.\n\nKopi iria irĩ backup-inĩ cia website ihuuragwo rĩrĩa backup ciathira ihinda, thĩinĩ wa matukũ {days}.\n\nNo ũthondeke akaunti njerũ ihinda o rĩothe.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "app ya authenticator",
+    "passkey": "passkey \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "Ikinya rĩa gũtonya nĩrĩongerereirwo akaunti-inĩ yaku ya Glazecalc",
+    "text": "Kĩno nĩkĩongerereirwo o rĩu akaunti-inĩ ya Glazecalc {account} ta ikinya rĩa kerĩ rĩa gũtonya: {method}.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Iga koodi ciaku cia gũcokia handũ he na ũgitĩri. Angĩkorwo tiguo, mũndũ no akorwo oĩ kiugo gĩaku gĩa thiri: gĩcokie o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Gũtonya kwa makinya merĩ akaunti-inĩ yaku ya Glazecalc nĩgũkahingwo",
+    "text": "Mũndũ nĩahoyire gũtonya kwa makinya merĩ kũhingwo akaunti-inĩ ya Glazecalc {account}, tondũ o app ya authenticator, passkey na koodi ya gũcokia yayo nĩyorire.\n\nGũtonya kwa makinya merĩ gũkahingwo mũthenya wa {date} tiga wandĩkĩra privacy@glazecalcapp.com mbere ya hĩndĩ ĩyo. Thutha wa ũguo, akaunti no ĩtonywo na kiugo gĩayo gĩa thiri gĩ wiki.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Angĩkorwo tiguo, andĩkĩra privacy@glazecalcapp.com rĩu, na ũcokie kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Gũtonya kwa makinya merĩ nĩgwahingirwo akaunti-inĩ yaku ya Glazecalc",
+    "text": "Gũtonya kwa makinya merĩ nĩgwahingirwo o rĩu akaunti-inĩ ya Glazecalc {account}: o app ya authenticator, passkey na koodi ya gũcokia nĩyeheririo, na o kĩndũ kĩrĩa kĩarĩ gĩtonyete nĩkĩaoima. Gũtonya rĩu kũbataraga o kiugo gĩa thiri tu.\n\nNo ũhingũre gũtonya kwa makinya merĩ rĩngĩ karatacĩ-inĩ ka akaunti yaku. Angĩkorwo ndwahoyire ũndũ ũyũ, cokia kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Ikinya rĩa gũtonya nĩrĩeheririo kuuma akaunti-inĩ yaku ya Glazecalc",
+    "text": "Kĩno nĩkĩeheririo o rĩu kuuma akaunti-inĩ ya Glazecalc {account} ta ikinya rĩa kerĩ rĩa gũtonya: {method}. Angĩkorwo nĩrĩo rĩarĩ rĩa mũthia, gũtonya rĩu kũbataraga o kiugo gĩa thiri tu.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Angĩkorwo tiguo, cokia kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Njĩra njerũ ya gũtonya nĩyongerereirwo akaunti-inĩ yaku ya Glazecalc",
+    "text": "Rĩu no ũtonye akaunti-inĩ ya Glazecalc {account} na {provider}.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Angĩkorwo tiguo, tiga kũmĩnyitithania karatacĩ-inĩ ka akaunti yaku thĩinĩ wa {page} na ũcokie kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Njĩra ya gũtonya nĩyeheririo kuuma akaunti-inĩ yaku ya Glazecalc",
+    "text": "{provider} nĩyatigirwo kũnyitithanio na akaunti ya Glazecalc {account}, na ndĩngĩhũthĩrwo gũtonya thĩinĩ wayo rĩngĩ.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Angĩkorwo tiguo, mũndũ no akorwo atonyete akaunti-inĩ yaku: cokia kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Koodi njerũ cia gũcokia harĩ akaunti yaku ya Glazecalc",
+    "text": "Koodi njerũ cia gũcokia nĩciathondekirwo o rĩu harĩ akaunti ya Glazecalc {account}. Koodi cia tene itikũruta wĩra rĩngĩ.\n\nAngĩkorwo ũyũ warĩ we, iga koodi njerũ handũ he na ũgitĩri. Angĩkorwo tiguo, cokia kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Koodi ya gũcokia nĩyahũthĩrirwo akaunti-inĩ yaku ya Glazecalc",
+    "text": "Ĩmwe ya koodi cia gũcokia cia akaunti ya Glazecalc {account} nĩyahũthĩrirwo o rĩu, kwoguo ndĩkũruta wĩra rĩngĩ. Koodi itarĩ ciahũthĩrwo itigari: {left}. No ũthondeke koodi njerũ karatacĩ-inĩ ka akaunti yaku: {page}\n\nAngĩkorwo ũyũ ndwarĩ we, mũndũ no akorwo arĩ na kiugo gĩaku gĩa thiri na koodi ciaku: cokia kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Cokia kiugo gĩaku gĩa thiri kĩa Glazecalc",
+    "text": "Mũndũ (twĩhokete nĩ we) nĩahoyire gũcokia kiugo gĩa thiri kĩa akaunti ya Glazecalc {account}.\n\nNĩguo ũthũũre kiugo kĩerũ gĩa thiri, hingũra kĩnyitĩrĩri gĩkĩ thĩinĩ wa ndagĩka {minutes}:\n\n{link}\n\nKĩnyitĩrĩri kĩrutaga wĩra rita rĩmwe. Angĩkorwo ndwahoyire ũndũ ũyũ, tiga email ĩno; kiugo gĩaku gĩa thiri gĩikaraga o ũrĩa kĩrĩ.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Kiugo gĩaku gĩa thiri kĩa Glazecalc nĩkĩagarũrwo",
+    "opening": "Kiugo gĩa thiri kĩa akaunti ya Glazecalc {account} nĩgĩacokirio o rĩu, na o kĩndũ kĩrĩa kĩarĩ gĩtonyete nĩkĩaoima.\n\n",
+    "stopped": "Angĩkorwo mũndũ ũngĩ aarĩ na kiugo gĩa thiri gĩa tene, gũcokia ningĩ nĩkwarũgamirie ici:\n\n",
+    "tokens": "- Token cia gũtonya na app iria ciunganĩtio iria cingĩakinyĩrire wĩra waku ũrĩa ũigĩtwo ({count}). Angĩkorwo no ũrabatara ĩmwe, thondeka token njerũ karatacĩ-inĩ ka akaunti yaku thĩinĩ wa {page}\n",
+    "providers": "- Gũtonya na {providers}, ũrĩa ũngĩnyitithania rĩngĩ karatacĩ-inĩ ka akaunti yaku thĩinĩ wa {page}\n",
+    "shareLinks": "- Inyitĩrĩri iria wathondekete cia kũgayana recipe. No ũthondeke njerũ kuuma o recipe-inĩ.\n",
+    "closing": "\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Angĩkorwo tiguo, cokia kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Mũndũ nĩandĩkire kiugo gĩaku gĩa thiri kĩa Glazecalc no ndaarĩkia gũtonya",
+    "text": "Mũndũ nĩandĩkire kiugo gĩa thiri kĩrĩa kĩagĩrĩru kĩa akaunti ya Glazecalc {account}, no ndaarĩkia ikinya rĩa kerĩ rĩa gũtonya. Ikinya rĩaku rĩa kerĩ nĩrĩamũgirĩrĩirie nja.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. Angĩkorwo tiguo, mũndũ nĩoĩ kiugo gĩaku gĩa thiri: kĩgarũre o rĩmwe. No ũgĩcokie thĩinĩ wa {forgot}\n\nThutha wa koodi 10 ihĩtanĩtio kuuma app-inĩ ya authenticator, koodi nĩireganagwo kwa ithaa rĩmwe; thutha wa ingĩ 10, kwa mũthenya ũmwe; na ũcoke kwa kiumia kĩmwe o rita. Passkey kana koodi ya gũcokia no ĩrutaga wĩra rĩrĩa koodi ireganĩtwo. Gũcokia kiugo gĩaku gĩa thiri na email nĩkũhingagĩra mũndũ ũcio nja: gũtonya o guothe mambĩrĩirie gũgathira, kiugo gĩa thiri kĩrĩa moĩ gĩgatiga kũruta wĩra, na koodi igacoka kũruta wĩra rĩngĩ.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Token ya gũtonya ya akaunti yaku ya Glazecalc ĩrathira ihinda ica ikuhĩ",
+    "text": "Token ya gũtonya ĩĩtagwo \"{name}\" akaunti-inĩ ya Glazecalc {account} ĩtigaga kũruta wĩra mũthenya wa {date}.\n\nAngĩkorwo no ũmĩhũthagĩra, thondeka token njerũ mbere ya hĩndĩ ĩyo thĩinĩ wa {page} na ũmĩhe mũteithia waku kana script ithenya rĩa ĩyo ya tene. Angĩkorwo ndũmĩhũthagĩra rĩngĩ, gũtirĩ kĩndũ gĩa gwĩka.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Token njerũ ya gũtonya ya akaunti yaku ya Glazecalc",
+    "text": "Token ya gũtonya ĩĩtagwo \"{name}\" nĩyathondekirwo o rĩu harĩ akaunti ya Glazecalc {account}. No ĩthome recipe, indo, mandĩko na rekodi cia gũcina iria ciigĩtwo akaunti-inĩ nginya {date}.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. No wone na ũtigithie token ciaku thĩinĩ wa {page}\n\nAngĩkorwo tiguo, mĩtigithie kuo na ũcokie kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Token njerũ ya gũtonya ĩrĩa ĩngĩgarũra rekodi ciaku cia Glazecalc",
+    "text": "Token ya gũtonya ĩĩtagwo \"{name}\" nĩyathondekirwo o rĩu harĩ akaunti ya Glazecalc {account}. No ĩthome na ĩgarũre recipe, indo, mandĩko na rekodi cia gũcina iria ciigĩtwo akaunti-inĩ, na ĩcitware Gĩtara-inĩ kĩa gĩko, nginya {date}. O ũgarũrũku ĩkaga ũigaga rekodi ta ũrĩa yarĩ, nĩguo ũcokie na thutha website-inĩ.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. No wone na ũtigithie token ciaku thĩinĩ wa {page}\n\nAngĩkorwo tiguo, mĩtigithie kuo na ũcokie kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Ĩtĩkĩria email yaku harĩ Glazecalc",
+    "text": "Mũndũ (twĩhokete nĩ we) nĩathondekire akaunti ya Glazecalc na email {account}.\n\nNĩguo wĩtĩkĩrie atĩ email ĩno nĩ yaku, hingũra kĩnyitĩrĩri gĩkĩ thĩinĩ wa mathaa {hours}:\n\n{link}\n\nKĩnyitĩrĩri kĩrutaga wĩra rita rĩmwe. Angĩkorwo ndwathondekire akaunti, tiga email ĩno; gũtirĩ kĩndũ kĩngĩ gĩgatũmwo kũrĩ we tiga wahoya.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

@@ -2628,6 +2628,19 @@ describe('round 18 wave 18b languages', () => {
   });
 });
 
+// Round 18 Wave 18c languages (docs/round-18-plan.md): Tigrinya, Luganda, Southern Sotho, and Kikuyu, kept not live yet.
+describe('round 18 wave 18c languages', () => {
+  it('register ti, lg, st and ki as not live, with plainNotice and Africa picker group', () => {
+    for (const code of ['ti', 'lg', 'st', 'ki']) {
+      const lang = languages.languageFor(code);
+      expect(lang, code).to.include({ code, live: false, dir: 'ltr', plainNotice: true });
+      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(Boolean(lang?.textDigits), code).to.equal(false);
+      expect(groups.languageGroup(code), code).to.equal('africa');
+    }
+  });
+});
+
 // The Digits setting (docs/i18n-plan.md, Digits): each country's usual digits, as CLDR has them, named in the
 // format locale so that no browser's own CLDR decides them; 0–9, or the language's own, when chosen.
 describe('digits', () => {

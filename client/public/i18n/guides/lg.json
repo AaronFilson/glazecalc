@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Ekiragirira kino kiragibwa ku lw’okwokya ne cones, nga bwe kyateekebwa mu Nteekateeka.",
+    "temperature": "Ekiragirira kino kiragibwa ku lw’okwokya okusinziira ku bbugumu, nga bwe kyateekebwa mu Nteekateeka.",
+    "showTemperature": "Kirage ku lw’okwokya okusinziira ku bbugumu",
+    "showCones": "Kirage ku lw’okwokya ne cones",
+    "sk": "Ekiragirira kino kiragibwa ku lw’okwokya ne SK cones (JIS R 8101), nga bwe kyateekebwa mu Nteekateeka.",
+    "showSk": "Kirage ku lw’okwokya ne SK cones (JIS R 8101)",
+    "showOrton": "Kirage ku lw’okwokya ne Orton cones"
+  },
+  "notTranslated": "Ekiragirira kino tekinnaba kuvvuunulwa, kale kiragibwa mu Lungereza.",
+  "sectionInEnglish": "Ekitundu kino kyakyuka okuva lwe kyavvuunulwa, kale kiragibwa mu Lungereza okutuusa ng’okuvvuunula kwakyo kuzze ku mutindo.",
+  "list": {
+    "title": "Ebiragirira",
+    "lead": "Ebiragirira eby’olulimi olwangu eri ababumbi abapya: okuva ku glaze kye kiri okutuuka ku kugyokya, n’okukuuma buli omu mu bukuumi mu kkubo.",
+    "note": "Ebiragirira bino bikuŋŋaanya abakola ebikozesebwa, ebitongole by’obukuumi n’ababumbi abalina obumanyirivu bye bafulumya, n’ensonda ku nkomerero ya buli kimu. Biri ntandikwa, so si kudda mu kifo ky’empapula z’obukuumi (SDS) z’ebikozesebwa byo, ekitabo ky’ekyoto kyo oba amateeka g’omu kitundu kyo.",
+    "glazingBasics": {
+      "title": "Okukola glaze okuva ku ntandikwa",
+      "text": "Glaze kye kiri, engeri gy’esaanuukamu, na buli kigambo ky’ojja okusanga ku nkola ya glaze oba ku nsawo, kinnyonnyolwa."
+    },
+    "makingAGlaze": {
+      "title": "Engeri y’okukolamu glaze",
+      "text": "Okugula, okukuuma, okupima, okutabula n’okusengejja glaze, oluvannyuma okugigezesa n’okukuuma ebiwandiiko."
+    },
+    "safeMixing": {
+      "title": "Okutabula mu bukuumi n’okuyingiza empewo",
+      "text": "Enfuufu, respirators, okuyonja, ebikozesebwa ebyetaaga okwegendereza ennyo, n’okufulumya omukka mu kyoto."
+    },
+    "homeSafety": {
+      "title": "Towa maka go butwa",
+      "text": "Obubumbi awaka n’abaana n’ebisolo by’awaka: okutereka, enfuufu, ekyoto, ne ky’okola singa ekintu kimiribwa."
+    },
+    "firing": {
+      "title": "Okwokya ekyoto eky’omu musingi",
+      "text": "Cones, kiln sitters n’ebisumuluzo eby’emikono, n’enteekateeka z’okwokya bisque ne glaze."
+    },
+    "learnWithJohnBritt": {
+      "title": "Yiga n’essomo lya glaze ery’obwereere erya John Britt",
+      "text": "Essomo lye erya vidiyo ery’obwereere ku YouTube, ekitundu ku kitundu, wamu n’ebiragirira byaffe eby’okusoma n’okugezesa mu Glazecalc. Mu Lungereza."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Okusomesa okubala glaze",
+      "text": "Emisomo 6 egy’ekibiina oba ekibinja ky’abayizi, okuva ku bukate bwa triaxial okutuuka ku fomula y’obumu ng’ebaliddwa mu makubo gombi, n’empapula z’okukuba mu kyapa."
+    }
+  },
+  "more": "Ebiragirira ebirala",
+  "related": {
+    "heading": "Empapula z’okujulizaako",
+    "cones": {
+      "title": "Olukalala lwa cone",
+      "text": "Orton ne SK cones n’ebbugumu lyazo mu °C ne °F, n’ensonda ya buli muwendo."
+    },
+    "materials": {
+      "title": "Ebikozesebwa ebya bulijjo",
+      "text": "Buli kikozesebwa mu tterekero n’okwekenneenya kwakyo okwa okisayidi, omugabo gw’enfomula y’obumu n’obulabe bwakyo."
+    },
+    "famous": {
+      "title": "Glaze ezimanyiddwa ennyo",
+      "text": "Glaze ezimanyiddwa okwetooloola ensi yonna, buli emu okuva mu bikozesebwa byayo eby’ennono eby’omu kitundu, n’enfomula yaayo ey’obumu n’engeri endala okuva mu bikozesebwa ebitundibwa gy’oli."
+    }
+  },
+  "contents": "Ku lupapula luno",
+  "poison": {
+    "numbersFor": "Ennamba za",
+    "choose": "Londa eggwanga lyo oba ekitundu",
+    "label": "Ani gw’okubira mu {region}",
+    "caption": "Ani gw’okubira mu {region} (ennamba zakeberebwa {date})",
+    "for": "Ku lwa",
+    "call": "Kubira",
+    "notes": "Essaawa n’ebiwandiiko",
+    "emergency": "Akabasa ak’amangu: tazirina magezi, tassa, oba okwesika",
+    "poisonAdvice": "{who, select, children {Amagezi ku butwa: {name} (abaana bokka)} other {Amagezi ku butwa: {name}}}",
+    "or": "oba {number}",
+    "orCall": "oba <link>{number}</link>",
+    "online": "Ku yintaneeti: <link>{name}</link>.",
+    "poisonAdviceNone": "Amagezi ku butwa",
+    "noLine": "Tetwasobodde kukakasa layini ya lwatu ey’obutwa wano. Kubira omusawo wo, oba ennamba y’akabasa ak’amangu bw’eba eya mangu.",
+    "medicalAdvice": "Amagezi g’obusawo: {name}",
+    "animals": "Ebisolo: {name}",
+    "animalsNone": "Ebisolo",
+    "vet": "Kubira omusawo w’ebisolo.",
+    "checkedOn": "Kyakeberebwa nga:",
+    "choosePrompt": "Londa eggwanga lyo oba ekitundu okulaba ani gw’okubira eyo.",
+    "ministry": "Olupapula lwa minisitule y’ebyobulamu: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz buli imperial pint ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Amaduuka mu",
+    "label": "Amaduuka mu {region}",
+    "caption": "Amaduuka agamu agatunda ebikozesebwa ebibisi ebya glaze mu {region} (gakeberebwa {date})",
+    "nearbyCaption": "Amaduuka awalala agagamba nti gaweereza mu {region} (gakeberebwa {date})",
+    "shop": "Edduuka",
+    "sells": "Litunda",
+    "packs": "Ebisibo ebyalabiddwa",
+    "seen": "Ebikozesebwa ebyalabiddwa, mu mannya g’edduuka",
+    "what": {
+      "materials": "ebikozesebwa ebibisi ebya glaze",
+      "frits": "frits",
+      "oxides": "oxides",
+      "stains": "stains",
+      "clays": "ebbumba",
+      "glazes": "glaze ezimaze okutabulwa",
+      "kilns": "ebyoto"
+    },
+    "none": "Tetwafunye dduuka litunda bikozesebwa bibisi bya glaze mu {region}.",
+    "unknown": "Tetunnaba kunoonyereza maduuka mu {region}.",
+    "choosePrompt": "Londa eggwanga lyo oba ekitundu okulaba amaduuka agali eyo."
+  },
+  "silica": {
+    "limitIn": "Ekkomo mu",
+    "label": "Ekkomo lya silica mu {region}",
+    "caption": "Ekkomo mu kifo ky’omulimu erya respirable crystalline silica mu {region}, ekigero kya ssaawa 8 (kyakeberebwa {date})",
+    "captionControl": "Ekipimo kya respirable crystalline silica mu mpewo y’ekifo ky’omulimu mu {region} (kyakeberebwa {date})",
+    "both": "Quartz ne cristobalite",
+    "freeSilica": "Free silica",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Omutendera gw’okukolako",
+    "formula": "Obuwendo obufugibwa, nga Q ye free silica eri mu nfuufu, mu %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Ekkomo lya respirable quartz, nga Q ye silica (SiO₂) eri mu nfuufu, mu %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, ku nfuufu yonna eri quartz",
+    "cristobaliteAll": "Cristobalite, ku nfuufu yonna eri cristobalite",
+    "allFree": "Obuwendo obufugibwa ku nfuufu yonna eri free silica",
+    "bandFromTo": "Enfuufu erimu {from}% okutuuka ku {to}% eya free silica (SiO₂)",
+    "bandOverTo": "Enfuufu erimu okusinga {from}% n’okutuuka ku {to}% eya free silica",
+    "bandAbove": "Enfuufu erimu okusinga {from}% eya free silica",
+    "untilDate": "Okutuusa {date}",
+    "fromDate": "Okuva {date}",
+    "beforeFormula": "Ekkomo ly’enfuufu essibwa, nga Q ye crystalline silica egirimu, mu %",
+    "beforeAll": "Ku nfuufu yonna eri crystalline silica",
+    "recommended": "Kisembebwa {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Ekkomo erikakatibwa.",
+      "indicative": "Ekkomo ery’okulaga obulazi: omuwendo ogulagirira, so si kkomo lya tteeka.",
+      "assessment": "Ekipimo ky’okwekenneenya, so si kkomo erikakatibwa.",
+      "control": "Obuwendo obufugibwa (管理濃度): ekipimo ky’okusalawo ku mpewo y’ekifo ky’omulimu okuva mu bipimo ebyo, so si kkomo ku muntu omu ky’assa."
+    },
+    "setBy": "Kyateekebwa <link>{law}</link>.",
+    "from": "Kikola okuva nga {date}.",
+    "beforeSetBy": "Okutuusa olwo, ekkomo kiteekebwa <link>{law}</link>.",
+    "lowerThanEu": "Kiri wansi w’ekkomo lya EU erikakatibwa erya {value} mg/m³.",
+    "sameAsEu": "Kye kimu n’ekkomo lya EU erikakatibwa.",
+    "recommendedBy": "{abbr} ({by}) esemba omuwendo guno mu <link>{title}</link>. Si tteeka.",
+    "respirators": "Obukookolo bw’enfuufu wano butundibwa mu mitendera: {everyday} ku nfuufu ya glaze, oba {higher} ku bukuumi obusingawo (<link>emitendera emitongole</link>).",
+    "unknown": "Tetwasobodde kukakasa kkomo ly’eggwanga mu {region}. Ekkomo lya EU erikakatibwa erya {value} mg/m³ likola mu buli nsi emmemba.",
+    "noData": "Tetunnaba kukakasa kkomo mu {region}.",
+    "statesLabel": "Ebikomo ebiteekeddwa amasaza mu {region}",
+    "statesCaption": "Ebikomo amasaza agamu ge gateeka ku nfuufu erimu quartz, nga Q ye quartz eri mu nfuufu, mu %. Twabisoma mu kkopi ezaafulumizibwa abalala zokka, kale tebikakasiddwa (byakeberebwa {date}).",
+    "state": "Essaza",
+    "respirableDust": "Enfuufu essibwa",
+    "totalDust": "Enfuufu yonna awamu",
+    "cutOff": "Kisaliddwako mu kkopi gye twasoma",
+    "stateSetBy": "{area}: kyateekebwa <link>{law}</link>.",
+    "agency": "Ekitongole ky’eggwanga eky’obukuumi ku mulimu: <link>{name}</link>.",
+    "agencySilica": "<link>Olupapula lwakyo olwa silica</link>.",
+    "choosePrompt": "Londa eggwanga lyo oba ekitundu okulaba ekkomo lyakyo."
+  },
+  "food": {
+    "rulesIn": "Amateeka mu",
+    "label": "Ebikomo by’ebibumbe mu {region}",
+    "caption": "Ekibumbe ekyokeddwa kye kiyinza okufulumya mu kugezesebwa kw’amateeka, mu {region} (kyakeberebwa {date})",
+    "article": "Ekika ky’ekibumbe",
+    "lead": "Lead (Pb)",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Ebibumbe ebitayinza kujjuzibwa, oba ebitakka wansi okusinga 25 mm",
+      "fillable": "Ebibumbe ebirala ebiyinza okujjuzibwa",
+      "cooking": "Ebibumbe by’okufumbiramu ebya buli bunene, n’eby’okusibiramu n’okuterekeramu ebisinga 3 L",
+      "rimBand": "Omugo gw’ekibumbe eky’okunyweramu: akaliba ka 2 cm, munda ne bweru",
+      "rimArticle": "Omugo gw’ekibumbe eky’okunyweramu: akaliba ka 20 mm bweru ku mutwe gw’omugo, buli kibumbe",
+      "flatware": "Amasowaani (flatware), agatakka wansi okusinga 25 mm",
+      "smallHollow": "Ebikopo n’amabaakuli amatono, wansi wa 1.1 L, okuggyako ebikopo by’okunywa",
+      "cups": "Ebikopo by’okunywa",
+      "largeHollow": "Ebikopo n’amabaakuli amanene, 1.1 L oba okusingawo, okuggyako ebibya by’okufukamu",
+      "pitchers": "Ebibya by’okufukamu (pitchers)",
+      "auSmall": "Ebikopo, ebibya, amabaakuli, obulobo bwa caayi n’ebibumbe by’oku mmeeza ebirala wansi wa 1100 mL",
+      "auLarge": "Ebyo bye bimu, 1100 mL oba okusingawo",
+      "auPlates": "Amasowaani, obusowaani obw’ebikopo n’ebifaanagana",
+      "auCooking": "Ebibumbe by’okufumbiramu",
+      "jpFlat": "Ebibumbe ebitayinza kujjuzibwa, oba ebitakka wansi wa 2.5 cm obugulumivu",
+      "jpSmall": "Ebibumbe ebirala wansi wa 1.1 L, si bya kufumbiramu",
+      "jpLarge": "Ebibumbe ebirala okuva ku 1.1 L okutuuka wansi wa 3 L, si bya kufumbiramu",
+      "jpStorage": "Ebibumbe ebirala ebya 3 L oba okusingawo, si bya kufumbiramu",
+      "jpCooking": "Ebibumbe by’okufumbiramu, 2.5 cm obugulumivu oba okusingawo",
+      "krFlat": "Ebibumbe ebitayinza kujjuzibwa, oba ebitakka wansi wa 2.5 cm obugulumivu",
+      "krSmall": "Ebibumbe ebirala ebiyinza okujjuzibwa, wansi wa 1.1 L",
+      "krMedium": "Ebibumbe ebirala ebiyinza okujjuzibwa, okuva ku 1.1 L okutuuka wansi wa 3 L",
+      "krStorage": "Ebibumbe ebirala ebiyinza okujjuzibwa, 3 L oba okusingawo",
+      "krCooking": "Ebibumbe by’okufumbiramu, eby’okubugumya emmere",
+      "twFlat": "Ebibumbe ebitayinza kujjuzibwa, oba ebitayisa 2.5 cm obugulumivu",
+      "twSmall": "Ebibumbe ebisukka 2.5 cm obugulumivu, okutuuka ku 1.1 L",
+      "twLarge": "Ebibumbe ebisukka 2.5 cm obugulumivu, okusinga 1.1 L",
+      "myFlat": "Amasowaani (flatware)",
+      "mySmall": "Ebikopo n’amabaakuli amatono",
+      "myLarge": "Ebikopo n’amabaakuli amanene",
+      "myCooking": "Ebibumbe by’okufumbiramu",
+      "idFlat": "Ebibumbe ebitayisa 25 mm obugulumivu munda",
+      "idSmall": "Ebibumbe ebisukka 25 mm obugulumivu munda, wansi wa 1100 mL",
+      "idLarge": "Ebibumbe ebisukka 25 mm obugulumivu munda, 1100 mL oba okusingawo",
+      "thFlat": "Ebibumbe ebitayisa 25 mm obugulumivu",
+      "thSmall": "Ebibumbe ebisukka 25 mm obugulumivu, wansi wa 1.1 L",
+      "thLarge": "Ebibumbe ebisukka 25 mm obugulumivu, 1.1 L oba okusingawo",
+      "thInfant": "Ebikopo n’ebiterekero by’emmere y’abaana abato okutuuka ku myezi 12",
+      "thCooking": "Ebibumbe by’okufumbiramu, ebikoleddwa okugumira ebbugumu ly’okufumba",
+      "vnFlat": "Ebibumbe ebitono obugulumivu, eby’okuteekamu oba okufumbiramu emmere",
+      "vnSmall": "Ebibumbe ebiwanvu eby’okuteekamu emmere, wansi wa 1100 mL",
+      "vnMedium": "Ebibumbe ebiwanvu eby’okuteekamu emmere, okuva ku 1100 mL okutuuka wansi wa 3000 mL",
+      "vnStorage": "Ebibumbe ebiwanvu eby’okuteekamu emmere, 3000 mL oba okusingawo",
+      "vnCooking": "Ebibumbe ebiwanvu eby’okufumbiramu",
+      "vnCups": "Ebikopo n’amabaakuli amatono",
+      "cnFlat": "Amasowaani (flat ware), 25 mm obugulumivu oba wansi",
+      "cnSmall": "Ebikopo n’amabaakuli amatono, wansi wa 1.1 L, okuggyako ebikopo",
+      "cnLarge": "Ebikopo n’amabaakuli amanene, okuva ku 1.1 L okutuuka wansi wa 3 L",
+      "cnStorage": "Ensuwa z’okuterekeramu, 3 L oba okusingawo",
+      "cnCups": "Ebikopo, eby’amazzi oba eby’okunywa",
+      "cnCooking": "Ebibumbe by’okufumbiramu, eby’okubugumya emmere",
+      "eaeuLarge": "Ebikopo n’amabaakuli amanene, 1.1 L oba okusingawo",
+      "eaeuStorage": "Ebibumbe ebiwanvu eby’okuterekeramu"
+    },
+    "judged": {
+      "average": "ekigero ky’ebibumbe 6",
+      "each": "ekimu kyonna ku 6",
+      "averageOf": "ekigero ky’ebibumbe {count}",
+      "eachOf": "ekimu kyonna ku {count}"
+    },
+    "euRules": "Amateeka ga EU gakola wano.",
+    "law": "Kyateekebwa <link>{law}</link>.",
+    "inForce": "Kikola okuva nga {date}.",
+    "atMost": "Ekibumbe kiyita singa tekifulumya okusinga ekkomo: etteeka ligamba “ekitasinga”.",
+    "ppm": "ppm wano ze milligrams buli liita y’ekitabule ekigezesebwa (mg/L).",
+    "unknown": "Tetunnaba kukakasa mateeka mu {region}.",
+    "none": "Tewali tteeka mu {region} eriteekawo ebikomo ku lead (Pb) ne cadmium ekibumbe ekyokeddwa bye kiyinza okufulumya (kyakeberebwa {date}).",
+    "noneSource": "Ensonda: <link>{law}</link>.",
+    "choosePrompt": "Londa eggwanga lyo oba ekitundu okulaba amateeka gaakyo."
+  },
+  "equivalents": {
+    "buyingIn": "Ogula mu",
+    "label": "{library, select, US {Ebikwatagana ebitundibwa mu US} UK {Ebikwatagana ebitundibwa mu UK} EU {Ebikwatagana ebitundibwa mu EU} JP {Ebikwatagana ebitundibwa mu Japan} other {Ebikwatagana ebitundibwa mu Australia ne New Zealand}}",
+    "caption": "{library, select, US {Ebikozesebwa ebitatundibwa mu US, buli kimu n’ekisinga okusemberera ekitundibwa eyo} UK {Ebikozesebwa ebitatundibwa mu UK, buli kimu n’ekisinga okusemberera ekitundibwa eyo} EU {Ebikozesebwa ebitatundibwa mu EU, buli kimu n’ekisinga okusemberera ekitundibwa eyo} JP {Ebikozesebwa ebitatundibwa mu Japan, buli kimu n’ekisinga okusemberera ekitundibwa eyo} other {Ebikozesebwa ebitatundibwa mu Australia ne New Zealand, buli kimu n’ekisinga okusemberera ekitundibwa eyo}}",
+    "material": "Mu nkola ya glaze",
+    "soldIn": "Kitundibwa mu",
+    "closest": "{library, select, US {Ekisinga okusemberera ekitundibwa mu US} UK {Ekisinga okusemberera ekitundibwa mu UK} EU {Ekisinga okusemberera ekitundibwa mu EU} JP {Ekisinga okusemberera ekitundibwa mu Japan} other {Ekisinga okusemberera ekitundibwa mu Australia ne New Zealand}}",
+    "apart": "kyawukana ne {grams} g buli 100 g",
+    "noneClose": "Tewali munda wa 15 g buli 100 g: geraageranya mu bukemiko.",
+    "loading": "Kitikka etterekero…",
+    "failed": "Etterekero teryasobodde kutikkibwa. Gezaako nate oluvannyuma.",
+    "choosePrompt": "Londa eggwanga lyo oba ekitundu okulaba ekitundibwa eyo."
+  },
+  "stull": {
+    "title": "Olukalala lwa Stull: silica ku alumina mu fomula y’obumu",
+    "regions": {
+      "unfused": "teyasaanuuse",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "emasaamasa",
+      "underfired": "teyayokeddwa kimala",
+      "crazed": "erimu obwatika (crazed)"
+    },
+    "keyBright": "Olunyiriri lw’obukatonnyeze: glaze za Stull we zaasinga okumasamasa.",
+    "keyCrazed": "Ennyiriri ezisazeeko: we zaatika.",
+    "note": "Kino kiragirira, so si kulagula. R. T. Stull (Transactions of the American Ceramic Society, 1912) yayokya ku cone 11 nga fluxes zinywezeddwa ku 0.3 K₂O ne 0.7 CaO; fluxes endala n’okwokya okulala bisindika ebitundu, era glaze eri matte olw’okuba teyayokeddwa kimala esobola okweyoleka ng’emasaamasa. Ebitundu biri nga Glazy bw’abikuba.",
+    "inGuide": "Silica (SiO₂) okusala, okuva kumpi ku 1 okutuuka ku 7, ne alumina (Al₂O₃) okudda waggulu, okuva ku 0 okutuuka ku 1, byombi okuva mu fomula y’obumu. Ebitundu byanjuluzibwa okuva ku kkono: teyasaanuuse waggulu ku kkono, oluvannyuma matte, oluvannyuma semi-matte. Ekitundu ekitaasiigiddwa ku ddyo waabyo kye kimasaamasa, era olunyiriri lw’obukatonnyeze munda mwakyo we glaze za Stull zaasinga okumasamasa. Teyayokeddwa kimala eri wansi ku ddyo, nga erina alumina ntono ne silica mungi. Ennyiriri ezisazeeko, wansi ku lukalala ne ku lubalama lwayo olwa kkono, we bigezesebwa bye byatika."
+  }
+}
