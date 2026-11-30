@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Ustaxona daftaringiz",
+    "signedInAs": "{email} sifatida kirilgan.",
+    "trying": "Glazecalc dan {name} sifatida sinov rejimida foydalanmoqdasiz. Retseptdan boshlang.",
+    "welcomeBack": "Toʻxtagan joyingizdan davom eting.",
+    "welcome": {
+      "heading": "Glazecalc ga xush kelibsiz",
+      "text": "Daftaringiz tayyor. Yaxshi birinchi qadam: oʻzingiz allaqachon aralashtiradigan sirni, uning materiallari va miqdorlarini kiriting va Seger formulasini (UMF) koʻring.",
+      "firstRecipe": "Birinchi retseptni boshlash",
+      "confirmHeading": "Elektron pochtangizni tasdiqlang",
+      "confirm": "Elektron pochtangizni tasdiqlang: {email} manziliga havola yubordik. Ikki bosqichli kirish uchun u kerak boʻladi. <account>Hisob sahifangiz</account> orqali uni qayta yuborish mumkin.",
+      "confirmText": "{email} manziliga havola yubordik. Manzil sizniki ekanini tasdiqlash uchun uni oching: ikki bosqichli kirish uchun u kerak boʻladi. <account>Hisob sahifangiz</account> orqali uni qayta yuborish mumkin."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Retseptlar",
+        "text": "Materiallar va miqdorlardan sir tuzing, uning Seger formulasini koʻring va saqlang."
+      },
+      "import": {
+        "title": "Retseptlarni joylashtirish",
+        "text": "Veb-sayt, jadval yoki qaydlaringizdan retseptlarni joylashtiring, qanday oʻqilganini tekshiring va saqlang."
+      },
+      "blends": {
+        "title": "Sinov plitkalari uchun aralashmalar",
+        "text": "Ikki, uch yoki toʻrtta retseptingizni raqamlangan sinov plitkalariga aralashtiring — har biri uchun nimadan qancha tortish kerakligi bilan."
+      },
+      "material": {
+        "title": "Materiallar",
+        "text": "Kimyoviy formula yoki yetkazib beruvchining tahlili asosida oʻz xomashyo materiallaringizni qoʻshing."
+      },
+      "additive": {
+        "title": "Qoʻshimchalar va boʻyovchi moddalar",
+        "text": "Asosiy sir ustiga qoʻshiladigan boʻyovchi moddalar va xiralashtiruvchilarni saqlab boring."
+      },
+      "firing": {
+        "title": "Pishirish jurnallari",
+        "text": "Har bir pishirish uchun vaqt, harorat va konuslarni yozib boring."
+      },
+      "notes": {
+        "title": "Qaydlar",
+        "text": "Sinov natijalari va eslab qolishga arziydigan boshqa barcha narsalarni saqlang."
+      },
+      "advice": {
+        "title": "Sir boʻyicha maslahatlar",
+        "text": "Aralashtirish, sirlash va pishirish boʻyicha tavsiyalar hamda shaxsiy maslahatlaringiz."
+      },
+      "guides": {
+        "title": "Qoʻllanmalar",
+        "text": "Sir nimaligidan tortib uni pishirishgacha va shu jarayonda barchani xavfsiz saqlashgacha."
+      },
+      "trash": {
+        "title": "Savat",
+        "text": "Oxirgi 30 kun ichida oʻchirgan narsalaringizni joyiga qaytaring."
+      },
+      "account": {
+        "title": "Hisob va sozlamalar",
+        "text": "Sozlamalar, parolingiz, ikki bosqichli kirish va bu yerda saqlagan barcha narsangizni yuklab olish."
+      }
+    },
+    "newHere": "Seger formulalari bilan endi tanishyapsizmi? <advice>Maslahatlar sahifasi</advice> asoslarni tushuntiradi, <about>Dastur haqida sahifasi</about> esa Glazecalc qanday ishlashini bayon qiladi."
+  },
+  "firing": {
+    "title": "Pishirish jurnallari",
+    "lead": "Har bir pishirishni yozib boring: vaqtlar, haroratlar, konuslar va xumdon qaydlari.",
+    "newHeading": "Yangi pishirish",
+    "titleLabel": "Sarlavha",
+    "kiln": "Xumdon",
+    "date": "Sana",
+    "notes": "Izohlar",
+    "fieldSelect": "Yozib boriladigan maydonlar",
+    "addField": "Maydonni qoʻshish",
+    "included": "Ushbu yozuvdagi maydonlar",
+    "moveLeft": "Maydonni chapga surish",
+    "moveRight": "Maydonni oʻngga surish",
+    "removeField": "Maydonni oʻchirish",
+    "addRow": "Pishirish jadvaliga qator qoʻshish",
+    "addRowWhy": "Avval maydon qoʻshing.",
+    "recordHeading": "Pishirishni yozish",
+    "rowActions": "Qator amallari",
+    "cell": "{field}, {row}-qator",
+    "removeRow": "Qatorni oʻchirish",
+    "save": "Saqlash",
+    "storedHeading": "Mening saqlangan pishirishlarim",
+    "noneSaved": "Hozircha yoʻq. Saqlangan pishirishlar shu yerda koʻrinadi.",
+    "storedIn": "{kiln} xumdonida {date} kuni pishirilgan.",
+    "storedOn": "{date} kuni pishirilgan.",
+    "storedNotes": "Izohlar: {notes}",
+    "titleMissing": "Pishirishga sarlavha bering.",
+    "fieldsMissing": "Yozib borish uchun kamida bitta maydon qoʻshing, masalan {example}.",
+    "chooseField": "Qoʻshish uchun maydonni tanlang, soʻng «Maydonni qoʻshish» tugmasini bosing.",
+    "fetchFailed": "Pishirish yozuvlari ma’lumotini olishda xato yuz berdi.",
+    "saved": "Pishirish yozuvi serverga muvaffaqiyatli qoʻshildi.",
+    "saveFailed": "Xato: serverga soʻrov yuborish amalga oshmadi.",
+    "recipesHeading": "Unda pishirilgan retseptlar",
+    "noRecipes": "Hali retseptlar bogʻlanmagan.",
+    "recipesFailed": "Retseptlaringizni yuklab boʻlmadi, shuning uchun hozir hech birini bogʻlab boʻlmaydi.",
+    "pickRecipe": "Unda pishirilgan retsept",
+    "linkRecipe": "Retseptni bogʻlash",
+    "unlink": "Uzish",
+    "unlinkRecipe": "{title} retseptini uzish",
+    "linkFailed": "Bogʻlanishni saqlab boʻlmadi."
+  },
+  "notes": {
+    "title": "Qaydlar",
+    "lead": "Sirlaringiz haqida eslab qolishga arziydigan boshqa barcha narsalar.",
+    "newHeading": "Yangi qayd",
+    "titleLabel": "Sarlavha",
+    "content": "Qayd",
+    "save": "Saqlash",
+    "mineHeading": "Mening saqlangan qaydlarim",
+    "noneSaved": "Hozircha yoʻq. Saqlangan qaydlar shu yerda koʻrinadi.",
+    "titleMissing": "Qaydga sarlavha bering.",
+    "contentMissing": "Qaydni yozing.",
+    "untitled": "Sarlavhasiz qayd",
+    "fetchFailed": "Qaydlar ma’lumotini olishda xato yuz berdi.",
+    "saved": "Qayd serverga muvaffaqiyatli qoʻshildi.",
+    "saveFailed": "Xato: serverga soʻrov yuborish amalga oshmadi."
+  },
+  "trash": {
+    "title": "Savat",
+    "lead": "Siz oʻchirgan narsalar (retseptlar, materiallar, qoʻshimchalar, qaydlar, pishirish jurnallari va maslahatlar) bu yerda 30 kun kutadi. Ularni joyiga qaytaring yoki butunlay oʻchiring.",
+    "listHeading": "Savatda",
+    "none": "Savat boʻsh.",
+    "untitled": "Sarlavhasiz",
+    "kinds": {
+      "recipes": "Retsept",
+      "materials": "Material",
+      "additives": "Qoʻshimcha",
+      "notes": "Qayd",
+      "firing": "Pishirish jurnali",
+      "advice": "Maslahat",
+      "other": "Yozuv"
+    },
+    "removedOn": "Oʻchirilgan sana: {date}",
+    "goesOn": "Butunlay oʻchiriladigan sana: {date}",
+    "byApp": "Ulangan ilova tomonidan oʻchirilgan",
+    "putBack": "Joyiga qaytarish",
+    "putBackName": "{name} yozuvini joyiga qaytarish",
+    "restored": "\"{name}\" avvalgi joyiga qaytarildi.",
+    "restoredAlready": "\"{name}\" allaqachon joyiga qaytarilgan edi.",
+    "restoreFailed": "\"{name}\" yozuvini joyiga qaytarib boʻlmadi. Qaytadan urinib koʻring.",
+    "deleted": "\"{name}\" butunlay oʻchirildi.",
+    "empty": "Savatni boʻshatish",
+    "emptyQuestion": "{count, plural, one {Savatdagi # ta yozuv} other {Savatdagi barcha # ta yozuv}} butunlay oʻchirilsinmi? Buni ortga qaytarib boʻlmaydi.",
+    "emptyYes": "Ha, boʻshatish",
+    "emptying": "Boʻshatilmoqda...",
+    "emptied": "Savat boʻsh.",
+    "emptyFailed": "Savatni boʻshatib boʻlmadi. Qaytadan urinib koʻring.",
+    "fetchFailed": "Savatni yuklab boʻlmadi. Qaytadan urinib koʻring."
+  }
+}

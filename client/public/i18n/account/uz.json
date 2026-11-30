@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Kirish",
+    "keepHeading": "Ishlaringizni saqlab qoling",
+    "signUpHeading": "Hisob ochish",
+    "signInLead": "Sir daftaringizga xush kelibsiz.",
+    "keepLead": "{name} sifatida yaratgan hamma narsangizni saqlab qoling: elektron pochtangiz va parol qoʻshing. Bu bepul boʻlib qoladi.",
+    "signUpLead": "Bepul. Retseptlaringiz, materiallaringiz va qaydlaringiz hisobingizda maxfiy saqlanadi.",
+    "trialNote": "Allaqachon hisobingiz bormi? Kirish {name} sifatida yaratganlaringizni oʻsha hisobga olib kiradi. Bu yerda yangimisiz? Oʻrniga saqlab qolish uchun <signup>hisob oching</signup>.",
+    "email": "Elektron pochta",
+    "password": "Parol",
+    "passwordHint": "Kamida 8 ta belgi.",
+    "confirmation": "Parolni tasdiqlang",
+    "keepSignedIn": "Ushbu qurilmada tizimda qolish",
+    "passwordMissing": "Parolingizni kiriting.",
+    "createAccount": "Hisob ochish",
+    "signIn": "Kirish",
+    "haveAccount": "Allaqachon hisobingiz bormi? <signin>Kirish</signin>",
+    "privacy": "Elektron pochtangiz va saqlaganlaringiz faqat hisobingizni yuritish uchun ishlatiladi va AQSHdagi Amazon Web Services da saqlanadi. <privacy>Glazecalc ma’lumotlaringizni qanday boshqaradi</privacy>",
+    "terms": "Hisob ochish orqali siz <terms>Foydalanish shartlariga</terms> rozilik bildirasiz.",
+    "dataNotice": "Glazecalc bepul, ochiq kodli loyiha boʻlib, hisoblar AQSHdagi serverlarda saqlanadi. Hisobsiz ham qoʻllanmalarni oʻqishingiz va kalkulyatorni sinab koʻrishingiz yoki oʻzingizning nusxangizni ishga tushirishingiz mumkin. Bu yerda hisob ochish yoki ochmaslik — oʻzingizning qaroringiz va loyiha buning uchun javobgarlikni zimmasiga olmaydi. <where>Hisobingiz qayerda saqlanadi va sizning tanlovingiz</where>",
+    "forgot": "Parolingizni unutdingizmi? Uni tiklang",
+    "newHere": "Bu yerda yangimisiz? <signup>Bepul hisob ochish</signup>",
+    "signUpFailed": "Xato: hisobni ochib boʻlmadi.",
+    "signInFailed": "Xato: kirib boʻlmadi.",
+    "or": "yoki",
+    "passkeySignIn": "Kirish kaliti (passkey) bilan kirish",
+    "passkeyHint": "Kirish kaliti parol oʻrniga barmoq izi, yuz yoki ekran qulfidan foydalanadi. Hisob sahifangizda bittasini qoʻshing."
+  },
+  "secondStep": {
+    "heading": "Ikki bosqichli kirish",
+    "signingInAs": "Parolingiz toʻgʻri. {email} sifatida kirish uchun yana bir bosqich.",
+    "leadCode": "Autentifikator ilovangizni oching va u Glazecalc uchun koʻrsatadigan kodni kiriting.",
+    "leadPasskey": "Kirishni yakunlash uchun kirish kalitingizdan (passkey) foydalaning.",
+    "leadRecovery": "Ikki bosqichli kirishni yoqqaningizda saqlab qoʻygan tiklash kodlaridan birini kiriting. Har bir kod bir marta ishlaydi.",
+    "code": "Autentifikator ilovangizdagi kod",
+    "codeHint": "{digits} ta raqam. Har 30 soniyada yangi kod koʻrinadi.",
+    "codeFormat": "Autentifikator ilovangizdan {digits} xonali kodni kiriting.",
+    "recoveryCode": "Tiklash kodi",
+    "recoveryHint": "U abcde-12345 koʻrinishida boʻladi.",
+    "recoveryMissing": "Tiklash kodlaringizdan birini kiriting.",
+    "finish": "Kirishni yakunlash",
+    "usePasskey": "Kirish kalitidan foydalanish",
+    "noPasskeysHere": "Bu brauzer kirish kalitlaridan foydalana olmaydi. Quyidagi boshqa usuldan foydalaning yoki ishlaydigan qurilmada kiring.",
+    "useRecovery": "Oʻrniga tiklash kodidan foydalanish",
+    "useApp": "Oʻrniga autentifikator ilovangizdan foydalanish",
+    "startOver": "Boshidan boshlash",
+    "reloadNote": "Bu bosqich {minutes} daqiqa kutadi. Agar sahifadan chiqsangiz yoki uni qayta yuklasangiz, parolingizni qaytadan kiritishingiz kerak boʻladi.",
+    "expired": "Kirish juda uzoq davom etdi. Parolingizni qaytadan kiriting."
+  },
+  "passkey": {
+    "cancelled": "Kirish kaliti ishlatilmadi: soʻrov bekor qilindi yoki vaqti tugadi, yoxud bu qurilmada Glazecalc uchun kirish kaliti yoʻq. Qaytadan urinib koʻring yoki boshqa usuldan foydalaning.",
+    "registered": "Bu kirish kaliti hisobingizda allaqachon mavjud.",
+    "browserFailed": "Bu brauzer kirish kalitidan foydalana olmadi. Qaytadan urinib koʻring yoki boshqa usuldan foydalaning."
+  },
+  "forgot": {
+    "heading": "Parolingizni tiklash",
+    "checkInbox": "Kirish qutingizni va spam jildini tekshiring. Hech narsa kelmasa, manzilni tekshiring va qaytadan soʻrang.",
+    "intro": "Hisobingiz uchun elektron pochtani kiriting, biz sizga yangi parol tanlash uchun havola yuboramiz.",
+    "email": "Elektron pochta:",
+    "send": "Tiklash havolasini yuborish",
+    "back": "Kirishga qaytish",
+    "failed": "Xato: tiklash xatini yuborib boʻlmadi. Qaytadan urinib koʻring."
+  },
+  "reset": {
+    "heading": "Yangi parol tanlash",
+    "signIn": "Kirish",
+    "incomplete": "Bu sahifaga parolni tiklash xatidagi havola kerak, bu esa toʻliq emas.",
+    "askAgain": "Yangi havola soʻrash",
+    "password": "Yangi parol:",
+    "confirmation": "Yangi parolni tasdiqlang:",
+    "save": "Yangi parolni saqlash",
+    "hint": "Kamida 8 ta belgi. Hisobga kirilgan barcha qurilmalardan chiqiladi.",
+    "failed": "Xato: parolni oʻzgartirib boʻlmadi. Qaytadan urinib koʻring.",
+    "secondStep": "Agar hisobingizda ikki bosqichli kirish yoqilgan boʻlsa, kirish uchun baribir autentifikator ilovangiz, kirish kaliti yoki tiklash kodi kerak boʻladi."
+  },
+  "account": {
+    "trialTitle": "Sizning sinov rejangiz",
+    "trialLead": "Siz Glazecalc dan {name} sifatida sinov rejimida foydalanmoqdasiz.",
+    "keepHeading": "Ishlaringizni saqlab qoling",
+    "keepText": "Ushbu sinov rejimi va undagi barcha narsa {date} kuni oʻchiriladi. Ularni saqlab qolish uchun bepul hisob oching: retseptlaringiz, materiallaringiz va qaydlaringiz oʻz holicha qoladi hamda {name} koʻrsatiladigan nomingiz boʻlib qoladi.",
+    "createAccount": "Hisob ochish",
+    "title": "Hisobingiz",
+    "signedInAs": "{email} sifatida kirilgan.",
+    "contents": "Ushbu sahifada",
+    "changeHeading": "Parolingizni oʻzgartirish",
+    "current": "Hozirgi parol",
+    "currentMissing": "Hozirgi parolingizni kiriting.",
+    "password": "Yangi parol",
+    "passwordHint": "Kamida 8 ta belgi. Ushbu hisobga kirilgan boshqa qurilmalardan chiqiladi.",
+    "confirmation": "Yangi parolni tasdiqlang",
+    "change": "Parolni oʻzgartirish",
+    "changeFailed": "Xato: parolni oʻzgartirib boʻlmadi. Qaytadan urinib koʻring.",
+    "deleteHeading": "Hisobingizni oʻchirish",
+    "deleteText": "Bu hisobingizni va saqlagan barcha narsangizni — retseptlar, materiallar, qoʻshimchalar, qaydlar, pishirish jurnallari va maslahatlarni oʻchiradi. Buni ortga qaytarib boʻlmaydi.",
+    "deletePassword": "Tasdiqlash uchun parolingiz",
+    "deletePasswordMissing": "Tasdiqlash uchun parolingizni kiriting.",
+    "delete": "Hisobimni oʻchirish",
+    "deleteFailed": "Xato: hisobni oʻchirib boʻlmadi. Qaytadan urinib koʻring.",
+    "unverifiedHeading": "Elektron pochtangizni tasdiqlang",
+    "unverifiedText": "Ushbu hisobni ochganingizda {email} manziliga havola yuborgan edik. Manzil sizniki ekanini tasdiqlash uchun uni oching. Ungacha unga faqat siz soʻraganingizda, masalan parolni tiklash uchun xat yuboramiz.",
+    "resend": "Havolani qayta yuborish",
+    "resendFailed": "Xato: havolani yuborib boʻlmadi. Qaytadan urinib koʻring.",
+    "emailHeading": "Elektron pochtangizni oʻzgartirish",
+    "emailText": "Biz yangi manzilga havola yuboramiz va uni ochganingizda elektron pochtangiz oʻzgaradi. Hozirgi manzilingizga ham xabar beramiz. Ushbu hisobga kirilgan barcha qurilmalardan chiqiladi.",
+    "newEmail": "Yangi elektron pochta",
+    "emailPassword": "Tasdiqlash uchun parolingiz",
+    "emailSend": "Havolani yuborish",
+    "emailFailed": "Xato: havolani yuborib boʻlmadi. Qaytadan urinib koʻring.",
+    "signOutHeading": "Barcha joydan chiqish",
+    "signOutText": "Barcha qurilmalardan, jumladan ushbusidan ham chiqaradi hamda kirish tokenlaringiz va ulashish havolalaringizni toʻxtatadi. Qurilmangizni yoʻqotgan boʻlsangiz yoki hisobingizga boshqa birov kirgan deb oʻylasangiz, shundan foydalaning.",
+    "signOutButton": "Barcha joydan chiqish",
+    "signOutFailed": "Xato: chiqib boʻlmadi. Qaytadan urinib koʻring.",
+    "confirmStep": "Ikki bosqichli kirish yoqilgan, shuning uchun bu siz ekaningizni tasdiqlang: parolingiz va ikkinchi bosqich."
+  },
+  "mfa": {
+    "heading": "Ikki bosqichli kirish",
+    "intro": "Kirishda parolingiz bilan birga ikkinchi bosqichni ham soʻrang: autentifikator ilovasidan kod yoki kirish kaliti (passkey). Shunda parolingizni bilib olgan odam ham baribir kira olmaydi.",
+    "loadFailed": "Ikki bosqichli kirishni yuklab boʻlmadi. Sahifani qayta yuklang.",
+    "on": "Ikki bosqichli kirish yoqilgan.",
+    "onText": "Siz parolingiz va ikkinchi bosqich bilan yoki faqat kirish kaliti bilan kirasiz.",
+    "off": "Ikki bosqichli kirish oʻchirilgan.",
+    "badgeOn": "Yoqilgan",
+    "badgeOff": "Oʻchirilgan",
+    "offText": "Uni yoqish uchun autentifikator ilovasini sozlang yoki kirish kaliti qoʻshing.",
+    "confirmEmailFirst": "Avval yuqorida elektron pochtangizni tasdiqlang. Biz undan kirish usulingizdagi oʻzgarishlar haqida xabar berish va ikkinchi bosqichingizni yoʻqotib qoʻysangiz yordam berish uchun foydalanamiz.",
+    "appHeading": "Autentifikator ilovasi",
+    "appText": "Telefoningizdagi yoki parol menejeringizdagi ilova har 30 soniyada kirish paytida kiritish uchun yangi kod koʻrsatadi.",
+    "addApp": "Autentifikator ilovasini sozlash",
+    "removeApp": "Autentifikator ilovasini olib tashlash",
+    "added": "{date} kuni qoʻshilgan.",
+    "lastUsed": "Oxirgi marta {date} kuni ishlatilgan.",
+    "notUsed": "Hali ishlatilmagan.",
+    "passkeysHeading": "Kirish kalitlari (passkeys)",
+    "passkeysText": "Kirish kaliti ushbu qurilmada yoki telefoningizda barmoq izi, yuz yoki ekran qulfi bilan kiritadi. U ikkinchi bosqichingiz boʻlishi yoki parolsiz oʻzi mustaqil kiritishi mumkin.",
+    "noPasskeysHere": "Bu brauzer kirish kalitlarini yarata olmaydi yoki ishlata olmaydi. Boshqa brauzer yoki qurilmani sinab koʻring.",
+    "addPasskey": "Kirish kaliti qoʻshish",
+    "removePasskey": "Kirish kalitini olib tashlash",
+    "rename": "Nomini oʻzgartirish",
+    "remove": "Olib tashlash",
+    "renameLabel": "\"{name}\" uchun yangi nom",
+    "saveName": "Nomni saqlash",
+    "name": "Kirish kaliti uchun nom",
+    "nameHint": "Kirish kalitlaringizni bir-biridan ajrata olishingiz uchun, masalan \"Noutbuk\" yoki \"Telefon\".",
+    "nameCheck": "Kirish kalitiga 1 dan {most} tagacha belgidan iborat nom bering.",
+    "passkeyLimit": "Sizda {most} ta kirish kaliti bor, bu bitta hisob ega boʻlishi mumkin boʻlgan eng koʻp miqdor. Boshqasini qoʻshish uchun bittasini olib tashlang.",
+    "codesTitle": "Tiklash kodlari",
+    "codesLeft": "{count, plural, one {{total} ta tiklash kodidan # tasi qoldi.} other {{total} ta tiklash kodidan # tasi qoldi.}} Agar ilovangiz yoki kirish kalitidan foydalana olmasangiz, oʻrniga kod orqali kirasiz. Har bir kod bir marta ishlaydi.",
+    "codesLow": "Tez orada yangi kodlar yarating. Agar ular tugasa va ilovangiz hamda kirish kalitlaringizni yoʻqotsangiz, kira olmaysiz.",
+    "newCodes": "Yangi tiklash kodlarini yaratish",
+    "offHeading": "Uni oʻchirish",
+    "offWhat": "Sizda autentifikator ilovasi yoki kirish kaliti bor ekan, ikki bosqichli kirish yoqilgan holda qoladi. Ularning oxirgisini olib tashlash uni oʻchiradi va shunda:",
+    "offPassword": "Kirish uchun faqat parolingiz kerak boʻladi, shuning uchun uni bilgan har kim kira oladi.",
+    "offCodes": "Tiklash kodlaringiz ishlashdan toʻxtaydi.",
+    "offSignOut": "Hisobingizga kirilgan boshqa har bir qurilmadan chiqiladi. Ushbu qurilma tizimda qoladi.",
+    "offEmail": "Biz sizga uning oʻchirilgani haqida elektron xat yuboramiz.",
+    "offRemoveApp": "Ikki bosqichli kirishni oʻchirish (ilovani olib tashlaydi)",
+    "offRemoveAppFirst": "Oʻchirishni boshlash uchun ilovani olib tashlang",
+    "offPasskeys": "{count, plural, one {Uni oʻchirish uchun yuqoridagi «Kirish kalitlari» boʻlimidan kirish kalitingizni olib tashlang.} other {Uni oʻchirish uchun yuqoridagi «Kirish kalitlari» boʻlimidan # ta kirish kalitingizni olib tashlang.}}",
+    "offPasskeysToo": "{count, plural, one {Sizda kirish kaliti ham bor: ilova bilan birga uni ham yuqoridagi «Kirish kalitlari» boʻlimidan olib tashlang.} other {Sizda # ta kirish kaliti ham bor: ilova bilan birga ularni ham yuqoridagi «Kirish kalitlari» boʻlimidan olib tashlang.}}",
+    "addAppText": "Autentifikator ilovasini sozlash uchun avval bu siz ekaningizni tasdiqlang.",
+    "removeAppText": "Autentifikator ilovasini olib tashlash uchun bu siz ekaningizni tasdiqlang.",
+    "addPasskeyText": "Kirish kalitiga nom bering va bu siz ekaningizni tasdiqlang. Soʻng brauzeringiz sizdan kirish kalitini yaratishni soʻraydi.",
+    "removePasskeyText": "\"{name}\" kirish kalitini olib tashlash uchun bu siz ekaningizni tasdiqlang.",
+    "newCodesText": "Yangi kodlar eskilarining oʻrnini bosadi va eskilari ishlashdan toʻxtaydi. Bu siz ekaningizni tasdiqlang.",
+    "lastFactor": "Bu sizning oxirgi ikkinchi bosqichingiz, shuning uchun ikki bosqichli kirish oʻchiriladi va tiklash kodlaringiz ishlashdan toʻxtaydi.",
+    "continue": "Davom etish",
+    "cancel": "Bekor qilish",
+    "password": "Parolingiz",
+    "factorLegend": "Va ikkinchi bosqichingiz",
+    "passkeyNext": "Davom etganingizda brauzeringiz kirish kalitingizni soʻraydi.",
+    "passkeyReadyText": "Rahmat. Endi \"{name}\" kirish kalitini yarating: tugmani bosganingizda brauzeringiz barmoq izi, yuz, ekran qulfi yoki telefoningizni soʻraydi. Agar ishlamasa, qayta tasdiqlamasdan {minutes} daqiqa davomida yana urinib koʻrishingiz mumkin.",
+    "passkeyCreate": "Endi kirish kalitini qoʻshish",
+    "useApp": "Oʻrniga autentifikator ilovangizdan foydalanish",
+    "usePasskey": "Oʻrniga kirish kalitidan foydalanish",
+    "useRecovery": "Oʻrniga tiklash kodidan foydalanish",
+    "failed": "Xato: oʻzgarishni amalga oshirib boʻlmadi. Qaytadan urinib koʻring.",
+    "setupHeading": "Autentifikator ilovangizni sozlang",
+    "setupOpen": "Autentifikator ilovangizni oching va hisob qoʻshishni tanlang.",
+    "setupScan": "Ilova bilan ushbu QR-kodni skanerlang yoki kalitni qoʻlda kiriting.",
+    "setupTap": "Ushbu telefondagi autentifikator ilovasi yoki parol menejeriga Glazecalc ni qoʻshish uchun tugmani bosing.",
+    "showQr": "Boshqa qurilmada sozlash uchun QR-kodni koʻrsatish",
+    "setupScanOther": "Uni boshqa qurilmadagi autentifikator ilovasi bilan skanerlang.",
+    "qrAlt": "Glazecalc ni autentifikator ilovasiga qoʻshish uchun QR-kod",
+    "key": "Kalit",
+    "copyKey": "Kalitdan nusxa olish",
+    "openInApp": "Ushbu qurilmadagi autentifikator ilovasiga qoʻshish",
+    "clipboardNote": "Nusxalangan matn almashuv buferi tarixida qolib, boshqa qurilmalaringizga yetib borishi mumkin. Uni toʻgʻridan-toʻgʻri parol menejeringizga joylashtiring, soʻng almashuv buferi tarixini tozalang.",
+    "setupCode": "Ilova hozir Glazecalc uchun koʻrsatayotgan {digits} xonali kodni kiriting",
+    "setupFinish": "Sozlashni yakunlash",
+    "codesHeading": "Tiklash kodlaringiz",
+    "codesText": "Bularni parol menejeringiz kabi xavfsiz joyda saqlang yoki chop etib qogʻozlaringiz bilan birga tuting. Agar ilovangiz yoki kirish kalitidan foydalana olmasangiz, oʻrniga kod orqali kirasiz. Har bir kod bir marta ishlaydi. Ular faqat hozir koʻrsatiladi.",
+    "print": "Kodlarni chop etish",
+    "printNote": "Har bir kod bir marta ishlaydi. Bu sahifani xavfsiz joyda saqlang.",
+    "download": "Matnli fayl sifatida yuklab olish",
+    "copy": "Kodlardan nusxa olish",
+    "copied": "Nusxa olindi.",
+    "copyFailed": "Nusxa olib boʻlmadi. Matnni belgilang va nusxa oling.",
+    "saved": "Men ularni saqladim",
+    "fileTitle": "{email} uchun Glazecalc tiklash kodlari",
+    "fileNote": "Har bir kod bir marta ishlaydi. Bu faylni xavfsiz joyda saqlang."
+  },
+  "export": {
+    "heading": "Ma’lumotlarimni yuklab olish",
+    "text": "Hisobingizdagi barcha narsaning nusxasini bitta faylga saqlang: tafsilotlaringiz, sozlamalaringiz, qoʻldagi materiallaringiz, retseptlaringiz, materiallaringiz, qoʻshimchalaringiz, qaydlaringiz, pishirish jurnallaringiz, maslahatlaringiz va savatingiz. Unga parolingiz kirmaydi. Faylda siz saqlagan hamma narsa borligi uchun uni maxfiy joyda saqlang.",
+    "json": "Hammasini yuklab olish (JSON)",
+    "csvText": "Yoki Excel, Numbers yoxud Sheets da ochish uchun faqat retseptlaringiz yoki faqat shaxsiy materiallaringiz jadvalini saqlang.",
+    "recipes": "Retseptlar (CSV)",
+    "materials": "Materiallar (CSV)"
+  },
+  "import": {
+    "heading": "Ma’lumotlarimni import qilish",
+    "text": "Glazecalc ma’lumotlar faylidan («Ma’lumotlarimni yuklab olish»dan olingan JSON fayl) yozuvlarni ushbu hisobga olib kiring: boshqa hisobdan yoki oʻzingiz saqlagan nusxadan. Biror narsa qoʻshilishidan oldin uning ichida nimalar borligini koʻrasiz.",
+    "never": "Faqat yozuvlar va — agar tanlasangiz — sozlamalar, narxlar hamda qoʻldagi materiallar import qilinadi. Hech qachon hisob, uning elektron pochtasi, kirish usullari, kirish tokenlari, ulashish havolalari, tarixi yoki savati import qilinmaydi.",
+    "choose": "Glazecalc ma’lumotlar faylini (.json) tanlang",
+    "tooBig": "Bu fayl 20 MB dan katta, bitta import esa koʻpi bilan shuncha qabul qiladi.",
+    "notJson": "Bu faylni oʻqib boʻlmadi. «Ma’lumotlarimni yuklab olish»dan olingan JSON faylni tanlang.",
+    "previewFailed": "Bu faylni oʻqib boʻlmadi. Qaytadan urinib koʻring.",
+    "previewHeading": "Bu faylda nimalar bor",
+    "row": "{what}: qoʻshiladigan — {new}, bu yerda allaqachon bor (oʻtkazib yuborildi) — {identical}, siznikidan biri bilan bir xil nomli — {similar}",
+    "kinds": {
+      "recipes": "{count, plural, one {# ta retsept} other {# ta retsept}}",
+      "materials": "{count, plural, one {# ta material} other {# ta material}}",
+      "additives": "{count, plural, one {# ta qoʻshimcha} other {# ta qoʻshimcha}}",
+      "firing": "{count, plural, one {# ta pishirish jurnali} other {# ta pishirish jurnali}}",
+      "notes": "{count, plural, one {# ta daftar qaydi} other {# ta daftar qaydi}}",
+      "advice": "{count, plural, one {# ta maslahat} other {# ta maslahat}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# ta tarkibiy qism faylda yoʻq materialni koʻrsatmoqda. U oʻz tahlilini saqlab qoladi, lekin endi materialga bogʻlanmagan.} other {# ta tarkibiy qism faylda yoʻq materiallarni koʻrsatmoqda. Ular oʻz tahlilini saqlab qoladi, lekin endi materialga bogʻlanmagan.}}",
+      "firingLinkDropped": "{count, plural, one {Faylda yoʻq pishirish jurnaliga # ta bogʻlanish qoldirildi.} other {Faylda yoʻq pishirish jurnallariga # ta bogʻlanish qoldirildi.}}",
+      "noteUnlinked": "{count, plural, one {# ta daftar qaydi faylda yoʻq yozuv haqida. U umumiy qayd sifatida saqlanadi.} other {# ta daftar qaydi faylda yoʻq yozuvlar haqida. Ular umumiy qaydlar sifatida saqlanadi.}}",
+      "keyDropped": "{count, plural, one {# ta narx yoki qoʻldagi material faylda yoʻq materialni koʻrsatmoqda va qoldirildi.} other {# ta narx yoki qoʻldagi material faylda yoʻq materiallarni koʻrsatmoqda va qoldirildi.}}"
+    },
+    "similarHeading": "Nomi bir xil, mazmuni boshqacha",
+    "similarText": "Bular sizda allaqachon bor yozuv bilan bir xil nomga ega, lekin mazmuni bir xil emas. Har biri bilan nima qilishni tanlang.",
+    "replaceNote": "«Almashtirish» siznikining oʻrniga fayldagi versiyani qoʻyadi. Sizning versiyangiz yozuv tarixida qoladi, shuning uchun unga qaytishingiz mumkin.",
+    "allBoth": "Barchasi uchun ikkalasini ham qoldirish",
+    "allSkip": "Barchasini oʻtkazib yuborish",
+    "allReplace": "Barchasini almashtirish",
+    "choiceBoth": "Ikkalasini ham qoldirish",
+    "choiceSkip": "Oʻtkazib yuborish",
+    "choiceReplace": "Menikini almashtirish",
+    "yours": "Sizniki: {title}",
+    "untitled": "Sarlavhasiz",
+    "chooseEach": "Siznikidan biri bilan bir xil nomga ega har bir yozuv bilan nima qilishni tanlang.",
+    "optionsHeading": "Shuningdek fayldan olish",
+    "optPreferences": "{count, plural, one {# ta sozlama, menikining oʻrniga} other {# ta sozlama, menikining oʻrniga}}",
+    "optPrices": "{count, plural, one {# ta material narxi; men ham narx kiritgan material uchun fayldagi narx ustun turadi} other {# ta material narxi; men ham narx kiritgan material uchun fayldagi narx ustun turadi}}",
+    "optShelf": "{count, plural, one {# ta qoʻldagi material, menikiga qoʻshiladi} other {# ta qoʻldagi material, menikiga qoʻshiladi}}",
+    "overLimit": "Bu {count} ta yozuv qoʻshardi, lekin hisobingizda yana {room} ta uchun joy bor. Ayrim yozuvlarni oʻchiring yoki bulardan ba’zilarini oʻtkazib yuboring.",
+    "nothingNew": "Ushbu fayldagi hamma narsa bu yerda allaqachon bor.",
+    "import": "Import qilish",
+    "cancel": "Boshqa fayl tanlash",
+    "importFailed": "Import amalga oshmadi. Hech narsa import qilinmadi. Qaytadan urinib koʻring.",
+    "problemRow": "{kind, select, recipes {Retsept} materials {Material} additives {Qoʻshimcha} firing {Pishirish jurnali} notes {Daftar qaydi} advice {Maslahat} other {Yozuv}} {number} {title}: {reason}",
+    "problemNotObject": "yozuv emas",
+    "problemMissing": "{field} yetishmayapti",
+    "problemInvalid": "{field} yaroqli emas",
+    "doneHeading": "Import yakunlandi",
+    "doneRow": "{what}: {added} ta qoʻshildi, {replaced} ta almashtirildi, {skipped} ta oʻtkazib yuborildi",
+    "undoText": "Ushbu importni {date} sanasigacha ortga qaytarishingiz mumkin. Ortga qaytarish u qoʻshgan hamma narsani, shundan beri oʻsha yozuvlarga kiritilgan oʻzgarishlar bilan birga oʻchiradi va almashtirganlarini joyiga qaytaradi.",
+    "undo": "Ushbu importni ortga qaytarish",
+    "undone": "Import ortga qaytarildi.",
+    "undoFailed": "Importni ortga qaytarib boʻlmadi. Qaytadan urinib koʻring.",
+    "again": "Boshqa faylni import qilish"
+  },
+  "trash": {
+    "heading": "Savat",
+    "text": "Daftaringizdan oʻchirgan narsangiz 30 kun davomida Savatda kutadi. Uni u yerdan joyiga qaytaring yoki butunlay oʻchiring.",
+    "open": "Savatni ochish"
+  },
+  "shared": {
+    "heading": "Ulashilgan retseptlar",
+    "text": "Havola orqali ulashgan retseptlaringiz — havolaga ega boʻlgan har kim ularni hisobsiz oʻqishi mumkin. Havola faqat yaratilgan paytda bir marta koʻrsatiladi, shuning uchun uni bu yerda koʻrsatib boʻlmaydi. Retseptni qayta ulashish uchun retseptning «Batafsil» boʻlimida yangi havola yarating.",
+    "since": "{date} dan beri ulashilgan",
+    "notesShown": "Qaydlar koʻrsatilgan",
+    "notesHidden": "Qaydlar koʻrsatilmagan",
+    "untitled": "Sarlavhasiz retsept",
+    "stop": "Ulashishni toʻxtatish",
+    "stopName": "{name} retseptini ulashishni toʻxtatish",
+    "stopped": "{name} endi ulashilmayapti. Uning havolasi endi ishlamaydi.",
+    "stopFailed": "Amalga oshmadi. Qaytadan urinib koʻring.",
+    "fetchFailed": "Ulashilgan retseptlaringizni yuklab boʻlmadi. Qaytadan urinib koʻring.",
+    "none": "Siz birorta ham retseptni ulashmayapsiz."
+  },
+  "settings": {
+    "heading": "Sozlamalar",
+    "intro": "Hisobingiz bilan birga saqlanadi, shuning uchun har bir qurilmada amal qiladi.",
+    "saveFailed": "Sozlamani saqlab boʻlmadi. Qaytadan urinib koʻring.",
+    "language": {
+      "legend": "Til",
+      "help": "Ilova, qoʻllanmalar va elektron xatlaringiz tili. Uni oʻzgartirish ushbu sahifani oʻsha tilda ochadi.",
+      "saved": "Saqlandi: {language}."
+    },
+    "region": {
+      "legend": "Ishlash hududingiz",
+      "none": {
+        "label": "Tanlanmagan",
+        "saved": "Saqlandi: hudud tanlanmagan; standart qiymatlar brauzeringizga qarab olinadi."
+      },
+      "saved": "Saqlandi: {region}.",
+      "help": "U yerda sotiladigan materiallar hamda quyidagi sonlar, sanalar, haroratlar va konuslar uchun standart sozlamalar. Siz tanlamaguningizcha ular brauzeringiz tiliga ergashadi."
+    },
+    "format": {
+      "legend": "Sonlar va sanalar",
+      "auto": {
+        "label": "Tilim va hududimga mos",
+        "saved": "Saqlandi: sonlar va sanalar tilingiz hamda hududingiz yozishicha."
+      },
+      "saved": "Saqlandi: sonlar va sanalar {language} tilidagidek.",
+      "help": "Sonlar va sanalar qanday yozilishi: 12,345.6 yoki 12.345,6 hamda kun va oy tartibi."
+    },
+    "calendar": {
+      "legend": "Taqvim",
+      "help": "Sanalar koʻrsatiladigan taqvim. Siz kiritadigan sanalar Grigorian taqvimida qoladi.",
+      "gregory": {
+        "label": "Grigorian",
+        "saved": "Saqlandi: sanalar Grigorian taqvimida koʻrsatiladi."
+      },
+      "buddhist": {
+        "label": "Tailand buddist erasi",
+        "saved": "Saqlandi: sanalar Tailand buddist erasida koʻrsatiladi."
+      },
+      "japanese": {
+        "label": "Yapon erasi",
+        "saved": "Saqlandi: sanalar yapon eralarida koʻrsatiladi."
+      }
+    },
+    "digits": {
+      "legend": "Raqamlar",
+      "help": "Sonlar koʻrsatiladigan raqamlar. Ba’zi tillarning oʻz raqamlari bor, masalan arab, bengal va hind tillarida; odatda qaysi biri ishlatilishini turgan joyingiz hal qiladi. Sonlarni ikkala koʻrinishda ham kiritishingiz mumkin.",
+      "auto": {
+        "label": "Hududingizda odatdagidek",
+        "saved": "Saqlandi: hududingizda odatiy raqamlar."
+      },
+      "western": {
+        "label": "Gʻarb raqamlari, 0–9",
+        "saved": "Saqlandi: sonlar 0–9 raqamlari bilan koʻrsatiladi."
+      },
+      "native": {
+        "label": "Tilning oʻz raqamlari, agar mavjud boʻlsa",
+        "saved": "Saqlandi: sonlar tilning oʻz raqamlarida (mavjud boʻlsa) koʻrsatiladi."
+      }
+    },
+    "decimalMark": {
+      "legend": "Sonlarni kiritish",
+      "either": {
+        "label": "Oʻnlik kasrlar uchun vergul yoki nuqta",
+        "example": "12,5 yoki 12.5",
+        "saved": "Saqlandi: miqdorlarni vergul yoki nuqta bilan kiritish mumkin."
+      },
+      "comma": {
+        "label": "Oʻnlik kasrlar uchun vergul",
+        "saved": "Saqlandi: miqdorlar oʻnlik kasrlar uchun vergul bilan kiritiladi."
+      },
+      "point": {
+        "label": "Oʻnlik kasrlar uchun nuqta",
+        "saved": "Saqlandi: miqdorlar oʻnlik kasrlar uchun nuqta bilan kiritiladi."
+      },
+      "help": "Ikkalasidan biri tanlanganda, masalan 1.250 kabi miqdor yuqorida sonlaringiz qanday yozilishiga qarab oʻqiladi."
+    },
+    "temperature": {
+      "legend": "Haroratlar",
+      "celsius": {
+        "label": "Selsiy",
+        "saved": "Saqlandi: haroratlar °C da."
+      },
+      "fahrenheit": {
+        "label": "Farengeyt",
+        "saved": "Saqlandi: haroratlar °F da."
+      },
+      "help": "Siz tanlamaguningizcha bu hududingizga ergashadi: AQSHda °F, boshqa joylarda °C."
+    },
+    "cones": {
+      "legend": "Pishirish",
+      "orton": {
+        "label": "Orton konuslari",
+        "example": "konus 04, konus 6",
+        "saved": "Saqlandi: Orton konuslari boʻyicha pishirish."
+      },
+      "sk": {
+        "label": "SK konuslari, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Saqlandi: SK konuslari boʻyicha pishirish."
+      },
+      "temperature": {
+        "label": "Harorat, xumdon kontrolleri dasturidek",
+        "saved": "Saqlandi: harorat boʻyicha pishirish."
+      },
+      "help": "Siz tanlamaguningizcha bu hududingizga ergashadi: AQSH, Buyuk Britaniya, Irlandiya, Avstraliya va Yangi Zelandiyada Orton konuslari, Yaponiyada SK konuslari, Yevropaning qolgan qismida harorat."
+    },
+    "density": {
+      "legend": "Sir zichligi",
+      "sg": {
+        "label": "Solishtirma ogʻirlik",
+        "saved": "Saqlandi: sir zichligi solishtirma ogʻirlik sifatida.",
+        "example": "SG 1,45"
+      },
+      "baume": {
+        "label": "Bome gradusi, areometrdan",
+        "saved": "Saqlandi: sir zichligi Bome graduslarida."
+      },
+      "pint": {
+        "label": "Pinta ogʻirligi, imperiya pintasidagi unsiyalar",
+        "saved": "Saqlandi: sir zichligi pinta ogʻirligi sifatida."
+      },
+      "help": "Qoʻllanmalar sirning quyuqligini qanday berishi. Siz tanlamaguningizcha bu hududingizga ergashadi: Italiya va Yaponiyada Bome gradusi, boshqa joylarda solishtirma ogʻirlik."
+    },
+    "currency": {
+      "legend": "Narxlar uchun valyuta",
+      "help": "Materiallar uchun kiritadigan narxlaringiz va qorishma narxi shu valyutada boʻladi. Uni oʻzgartirish siz allaqachon kiritgan narxlarni konvertatsiya qilmaydi. Siz tanlamaguningizcha bu hududingizga ergashadi.",
+      "saved": "Saqlandi: narxlar {currency} valyutasida.",
+      "notConverted": "Saqlangan narxlaringiz konvertatsiya qilinmadi: ular hali ham siz kiritgan raqamlardir."
+    },
+    "theme": {
+      "legend": "Yorugʻ yoki qorongʻi",
+      "system": {
+        "label": "Ushbu qurilma sozlanganidek",
+        "saved": "Saqlandi: har bir qurilma sozlanganidek yorugʻ yoki qorongʻi."
+      },
+      "light": {
+        "label": "Yorugʻ",
+        "saved": "Saqlandi: doimo yorugʻ."
+      },
+      "dark": {
+        "label": "Qorongʻi",
+        "saved": "Saqlandi: doimo qorongʻi."
+      },
+      "help": "Chop etilgan retseptlar doimo oq fonda qora rangda boʻladi."
+    },
+    "palette": {
+      "legend": "Ranglar",
+      "saved": "Saqlandi: {palette} tugmalar va havolalar.",
+      "help": "Tugmalar, havolalar va yorliqlar uchun, sirlar nomi bilan atalgan. Har biri yorugʻda ham, qorongʻida ham oʻqish uchun qulay."
+    },
+    "weightUnit": {
+      "legend": "Qorishma ogʻirliklari",
+      "grams": {
+        "label": "Gramm",
+        "saved": "Saqlandi: qorishma ogʻirliklari grammda."
+      },
+      "pounds": {
+        "label": "Funt va unsiya",
+        "saved": "Saqlandi: qorishma ogʻirliklari funt va unsiyada."
+      },
+      "help": "Chop etilgan qorishmalar uchun."
+    },
+    "gramPrecision": {
+      "legend": "Chop etilgan qorishmalarda gramm",
+      "single": {
+        "label": "Grammning oʻndan birigacha",
+        "saved": "Saqlandi: grammlar oʻndan birigacha koʻrsatiladi."
+      },
+      "full": {
+        "label": "Toʻliq aniqlik",
+        "saved": "Saqlandi: grammlar toʻliq, verguldan keyin 5 xonagacha koʻrsatiladi."
+      },
+      "help": "Oʻndan birigacha rejimida kichik sinov qorishmalaridagi boʻyovchi moddalar uchun 10 g dan kichik miqdorlar baribir yuzdan birigacha (2,35 g) koʻrsatiladi."
+    },
+    "lead": {
+      "legend": "Qoʻrgʻoshin",
+      "off": {
+        "label": "Oʻchirilgan: retseptga hech qachon qoʻrgʻoshin qoʻshmaslik yoki taklif qilmaslik",
+        "saved": "Saqlandi: retseptga hech qachon qoʻrgʻoshin qoʻshilmaydi va taklif qilinmaydi."
+      },
+      "on": {
+        "label": "Yoqilgan: tarkibida qoʻrgʻoshin bor materiallarni qoʻshish va taklif qilish mumkin",
+        "saved": "Saqlandi: tarkibida qoʻrgʻoshin bor materiallarni qoʻshish va taklif qilish mumkin."
+      },
+      "help": "Qoʻrgʻoshinni nafas bilan yutish yoki yutib yuborish zaharli boʻlib, u tanada toʻplanadi va qoʻrgʻoshinli sir uni oziq-ovqat va ichimliklarga chiqarishi mumkin; hech qanday hisob-kitob pishirilgan buyum shunday qilish-qilmasligini ayta olmaydi. Oʻchirilgan holatda ham tarkibida allaqachon qoʻrgʻoshin bor retseptlar avvalgidek ochilaveradi.",
+      "warning": "Qoʻrgʻoshindan faqat fritta koʻrinishida foydalaning, hech qachon xom qizil, oq yoki sariq qoʻrgʻoshin yoxud surik sifatida ishlatmang. Uni nam holda aralashtiring, hech qachon purkamang, respirator taqing va nam tozalang. Pishirilgan buyumning laboratoriya erib chiqish sinovidan oʻtgani tasdiqlanmaguncha qoʻrgʻoshinli sirlangan idishlarni oziq-ovqat va ichimliklardan uzoq tuting.",
+      "turnOn": "Qoʻrgʻoshinni yoqish",
+      "keepOff": "Oʻchirib qoʻyish"
+    },
+    "englishTerms": {
+      "legend": "Inglizcha atamalar",
+      "off": {
+        "label": "Oʻchirilgan",
+        "saved": "Saqlandi: inglizcha atamalar yoʻq."
+      },
+      "on": {
+        "label": "Asosiy atamalardan keyin inglizchasini koʻrsatish",
+        "saved": "Saqlandi: asosiy atamalardan keyin inglizchasi koʻrsatiladi."
+      },
+      "help": "Digitalfire kabi inglizcha manbalarni shu bilan yonma-yon oʻqish uchun: asosiy atamalarning inglizchasi qavs ichida beriladi."
+    },
+    "notice": {
+      "legend": "Tarjima haqida eslatma",
+      "shown": {
+        "label": "Koʻrsatilgan",
+        "saved": "Saqlandi: eslatma koʻrsatiladi."
+      },
+      "hidden": {
+        "label": "Yashirilgan",
+        "saved": "Saqlandi: eslatma yashirilgan. Uning bir satri xavfsizlik qoʻllanmalarida qoladi.",
+        "savedPlain": "Saqlandi: eslatma yashirilgan. Uning bir satri har bir sahifa yuqorisida qoladi."
+      },
+      "help": "Har bir sahifa yuqorisida uning sun’iy intellekt tomonidan tarjima qilinganini bildiruvchi va tuzatish taklif qilish imkonini beruvchi eslatma."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Elektron pochtangizni tasdiqlang",
+    "intro": "Ushbu manzilni tasdiqlash uchun tugmani bosing.",
+    "confirm": "Tasdiqlash",
+    "incomplete": "Bu sahifaga tasdiqlash xatidagi havola kerak, bu esa toʻliq emas.",
+    "account": "Hisobingiz",
+    "signIn": "Kirish",
+    "failed": "Xato: manzilni tasdiqlab boʻlmadi. Qaytadan urinib koʻring."
+  },
+  "providers": {
+    "continueGoogle": "Google bilan davom etish",
+    "continueGithub": "GitHub bilan davom etish",
+    "continueMicrosoft": "Microsoft bilan kirish",
+    "failed": "Kirib boʻlmadi. Qaytadan urinib koʻring.",
+    "heading": "Google, GitHub va Microsoft",
+    "intro": "U orqali kirish uchun Google, GitHub yoki Microsoft hisobini ulang. Glazecalc undan faqat hisobning id raqamini saqlaydi — hech qachon ismingiz, rasmingiz yoki boshqa hech narsani emas, va ikki bosqichli kirish baribir oʻzining ikkinchi bosqichini soʻraydi.",
+    "passwordless": "Bu hisobning paroli yoʻq. Elektron pochtangizni, ikki bosqichli kirishni yoki kirish usullarini oʻzgartirish yoxud hisobingizni oʻchirish uchun siz ulagan Google, GitHub yoki Microsoft bilan qaytadan kirib bu siz ekaningizni tasdiqlaysiz. Shuningdek parol oʻrnatishingiz ham mumkin.",
+    "setPassword": "Parol oʻrnatish uchun menga havola yuboring",
+    "setPasswordUnlinks": "Elektron pochta orqali yuborilgan havola bilan parol oʻrnatish Google, GitHub va Microsoft ni ham uzadi. Keyinroq ularni qayta ulashingiz mumkin.",
+    "setPasswordFailed": "Havolani yuborib boʻlmadi. Qaytadan urinib koʻring.",
+    "confirmFirst": "Google, GitHub yoki Microsoft ni ulash uchun avval biz yuborgan havola bilan elektron pochtangizni tasdiqlang.",
+    "linkedOn": "{date} kuni ulangan",
+    "notLinked": "Ulanmagan",
+    "link": "{provider} ni ulash",
+    "unlink": "{provider} ni uzish",
+    "linkFailed": "Ulab boʻlmadi. Qaytadan urinib koʻring.",
+    "reauthIntro": "Bu hisobning paroli yoʻq, shuning uchun qaytadan kirib bu siz ekaningizni tasdiqlang. Soʻng 5 daqiqa ichida oʻzgarishni kiriting.",
+    "reauthButton": "{provider} bilan qaytadan kirish",
+    "reauthHeld": "Siz {provider} bilan qaytadan kirdingiz. Keyingi 5 daqiqa ichida parolsiz bitta oʻzgarish kiritishingiz mumkin.",
+    "reauthFirst": "Avval yuqoridagi tugmalardan biri bilan qaytadan kiring.",
+    "reauthFailed": "Qaytadan kirishni boshlab boʻlmadi. Qaytadan urinib koʻring."
+  },
+  "apps": {
+    "title": "Ulangan ilovalar",
+    "lead": "Yozuvlaringizga kira oladigan yordamchilar, skriptlar va ilovalar. Har biri nima qilganini koʻring, Savatga oʻtkazganlarini joyiga qaytaring va xohlagan paytingizda toʻxtating.",
+    "listHeading": "Ulangan ilovalaringiz va kirish tokenlaringiz",
+    "listLabel": "Ulangan ilovalar va kirish tokenlari",
+    "makeToken": "Kirish tokeni yaratish",
+    "none": "Hisobingizga hech narsa ulanmagan.",
+    "loadFailed": "Ulangan ilovalaringizni yuklab boʻlmadi. Qaytadan urinish uchun sahifani qayta yuklang.",
+    "kindToken": "Kirish tokeni",
+    "kindOauth": "Ulangan ilova",
+    "clientHost": "Ilova manzili: {host}",
+    "redirectHost": "Sizni qaytarib yuboradi: {host}",
+    "last90": "Oxirgi 90 kun ichida:",
+    "nothingDone": "Oxirgi 90 kun ichida hech narsani oʻzgartirmadi.",
+    "count": {
+      "create": "{count, plural, one {# ta yozuv yaratildi} other {# ta yozuv yaratildi}}",
+      "change": "{count, plural, one {# ta yozuv oʻzgartirildi} other {# ta yozuv oʻzgartirildi}}",
+      "trash": "{count, plural, one {# ta yozuv Savatga oʻtkazildi} other {# ta yozuv Savatga oʻtkazildi}}",
+      "restore": "{count, plural, one {# ta yozuv joyiga qaytarildi} other {# ta yozuv joyiga qaytarildi}}",
+      "undo": "{count, plural, one {# ta oʻzgarish ortga qaytarildi} other {# ta oʻzgarish ortga qaytarildi}}"
+    },
+    "action": {
+      "create": "Yaratdi",
+      "change": "Oʻzgartirdi",
+      "trash": "Savatga oʻtkazdi:",
+      "restore": "Joyiga qaytardi:",
+      "undo": "Oʻzgarishni ortga qaytardi:"
+    },
+    "show": "Tafsilotlarni koʻrsatish",
+    "hide": "Tafsilotlarni yashirish",
+    "showNamed": "{name} tafsilotlarini koʻrsatish",
+    "hideNamed": "{name} tafsilotlarini yashirish",
+    "loading": "Yuklanmoqda...",
+    "detailFailed": "Tafsilotlarni yuklab boʻlmadi. Qaytadan urinib koʻring.",
+    "movedHeading": "Savatga oʻtkazilgan",
+    "movedNone": "U koʻchirgan narsalardan hech biri hali Savatda emas.",
+    "putAllBack": "Barchasini joyiga qaytarish",
+    "activityHeading": "Nima qildi",
+    "activityNone": "Oxirgi 90 kun ichida hech narsa yoʻq.",
+    "older": "Eskiroqlarini koʻrsatish",
+    "revokeQuestion": "{name} bekor qilinsinmi? U darhol ishlashdan toʻxtaydi.",
+    "revokeYes": "Ha, bekor qilish",
+    "revokeAll": "Barchasini bekor qilish",
+    "revokeAllQuestion": "{count, plural, one {Hali ishlayotgan # ta ulanish bekor qilinsinmi?} other {Hali ishlayotgan barcha # ta ulanish bekor qilinsinmi?}} Ular darhol ishlashdan toʻxtaydi.",
+    "revokeFailed": "Xato: bekor qilib boʻlmadi. Qaytadan urinib koʻring.",
+    "restoreFailed": "Xato: yozuvlarni joyiga qaytarib boʻlmadi. Qaytadan urinib koʻring.",
+    "selfDescribed": "oʻzi tavsiflagan",
+    "selfDescribedNote": "U oʻzini oʻzi roʻyxatdan oʻtkazgan, shuning uchun uning nomi faqat oʻzi haqida aytgan ma’lumotidir.",
+    "confirm": {
+      "heading": "Oʻzgarishlardan oldin tasdiqlash",
+      "intro": "Yordamchi, ilova yoki kirish tokenidan kelgan oʻzgarish siz uni shu yerda hisobga kirgan holda tasdiqlamaguningizcha kutishini yoki kutmasligini tanlang. Siz tasdiqlamaguningizcha u soʻragan hech narsa oʻzgartirilmaydi.",
+      "off": "Hech qachon soʻramaslik",
+      "offHint": "Oʻzgarishlar darhol kiritiladi. Har biri yozuvning avvalgi nusxasini saqlab qoladi, shuning uchun uni ortga qaytarishingiz mumkin va har bir ilova nima qilgani quyida koʻrsatiladi.",
+      "removals": "Oʻchirishlardan oldin soʻrash",
+      "removalsHintSite": "Yozuvni Savatga oʻtkazish, materialni qoʻldagi materiallardan olib tashlash yoki pishirish jurnalini retseptdan uzish ushbu veb-saytda sizning tasdiqlashingizni kutadi.",
+      "all": "Har bir oʻzgarishdan oldin soʻrash",
+      "allHint": "Har bir yangi yozuv, oʻzgarish, ortga qaytarish va oʻchirish ushbu veb-saytda sizning tasdiqlashingizni kutadi.",
+      "how": "Kutayotgan oʻzgarishning oʻz sahifasi boʻladi, uning havolasini yordamchi yoki skript sizga beradi. U 30 daqiqa kutadi, soʻng hech narsa oʻzgartirilmaydi. «Ushbu tokendan kiritilgan oʻzgarishlar tasdiqlashni talab qilmaydi» bilan yaratilgan kirish tokenidan hech qachon soʻralmaydi.",
+      "exempt": "Uning oʻzgarishlari tasdiqlashni talab qilmaydi.",
+      "saveFailed": "Xato: tanlovingizni saqlab boʻlmadi. Qaytadan urinib koʻring."
+    }
+  },
+  "connect": {
+    "title": "Ilovani hisobingizga ulash",
+    "loading": "Yuklanmoqda...",
+    "loadFailed": "Ilovani ulash boʻyicha ushbu soʻrovni yuklab boʻlmadi. Sahifani qayta yuklang yoki ilovada qaytadan boshlang.",
+    "answerFailed": "Xato: javobingizni yuborib boʻlmadi. Qaytadan urinib koʻring.",
+    "toAccount": "Hisobingizga oʻtish",
+    "asking": "Ushbu ilova Glazecalc hisobingizga ulanishni soʻramoqda:",
+    "noName": "Nomsiz ilova",
+    "selfDescribed": "oʻzi tavsiflagan",
+    "selfDescribedNote": "U oʻzini oʻzi roʻyxatdan oʻtkazgan, shuning uchun bu nom faqat oʻzi haqida aytgan ma’lumotidir. Glazecalc uni tekshirmagan.",
+    "account": "{email} sifatida kirilgan",
+    "appAddress": "Ilovaning manzili",
+    "checked": "(Glazecalc tomonidan tekshirilgan)",
+    "answerTo": "Javobingiz qayerga ketadi",
+    "ownComputer": "Oʻz kompyuteringiz",
+    "appOnDevice": "Qurilmangizdagi {scheme} havolalarini ochadigan ilova",
+    "loopbackWarning": "Bu ilova javobni oʻz kompyuteringizda oladi. Buni faqat hozirgina ushbu kompyuterda oʻzingiz boshlagan boʻlsangizgina ruxsat bering.",
+    "loopbackWriteWarning": "U shuningdek yozuvlaringizni oʻzgartirishni ham soʻramoqda: shunda ushbu kompyuterda javobni ilib olgan har qanday dastur ularni oʻzgartira oladi.",
+    "appSchemeWarning": "Javob qurilmangizdagi {scheme} havolalarini ochadigan istalgan ilovaga ketadi. Oʻsha manzilning qolgan qismi tekshirilmaydi, shuning uchun u har qanday veb-saytga oʻxshab koʻrinishi mumkin. Buni faqat hozirgina oʻzingiz ishongan ilovadan boshlagan boʻlsangizgina ruxsat bering.",
+    "elsewhereWarning": "Bu ilovaning manzili {app}, lekin javobingiz {answer} manziliga ketmoqda. Buni faqat shuni kutgan boʻlsangizgina ruxsat bering.",
+    "canHeading": "U nima qila oladi",
+    "canRead": "Retseptlaringiz, daftaringiz, materiallaringiz, javoningiz va sozlamalaringizni oʻqish.",
+    "readOnly": "U hech narsani oʻzgartira olmaydi.",
+    "alsoWrite": "Yozuvlarimni ham oʻzgartirishga ruxsat berish",
+    "writeWarning": "Shunda u yozuvlaringizni yaratishi, oʻzgartirishi va Savatga oʻtkazishi mumkin boʻladi. Har bir oʻzgarish yozuvning avvalgi versiyasini saqlab qoladi, shuning uchun uni ortga qaytarishingiz mumkin. Istalgan vaqtda «Ulangan ilovalar»da uni bekor qilishingiz mumkin.",
+    "privacy": "Glazecalc ulangan ilovalar haqida nimalarni saqlashi <privacy>maxfiylik bildirishnomasida</privacy> koʻrsatilgan. Ilovalaringizni <apps>Ulangan ilovalar</apps> sahifasida koʻrishingiz va bekor qilishingiz mumkin.",
+    "allow": "Ruxsat berish",
+    "deny": "Ruxsat bermaslik",
+    "sending": "Javobingiz ilovaga yuborilmoqda..."
+  },
+  "tokens": {
+    "heading": "Kirish tokenlari",
+    "intro": "Kirish tokeni shaxsiy SI yordamchingiz yoki skriptingizga hisobingizdagi retseptlar, materiallar, qaydlar va pishirish jurnallarini oʻqish hamda — agar tanlasangiz — ularni oʻzgartirish imkonini beradi. Har bir token siz tanlagan kunda yoki uni bekor qilishingiz bilanoq ishlashdan toʻxtaydi.",
+    "howTo": "SI yordamchisini qanday ulash mumkin",
+    "seeThem": "Tokenlaringiz va ulangan ilovalaringiz, har biri nima qilgani va «Bekor qilish» tugmasi «Ulangan ilovalar» sahifasida joylashgan.",
+    "seeThemLink": "Ulangan ilovalarni ochish",
+    "hint": "oxiri {hint}",
+    "readOnly": "Faqat oʻqish",
+    "readWrite": "Oʻqish va oʻzgartirish",
+    "created": "yaratilgan: {date}",
+    "lastUsed": "oxirgi ishlatilgan: {date}",
+    "neverUsed": "hech qachon ishlatilmagan",
+    "expires": "tugaydi: {date}",
+    "expiredOn": "muddati tugagan: {date}",
+    "revokedOn": "bekor qilingan: {date}",
+    "revoke": "Bekor qilish",
+    "revokeNamed": "{name} tokenini bekor qilish",
+    "revokeAll": "Barcha kirish tokenlarini bekor qilish",
+    "revokeFailed": "Xato: tokenni bekor qilib boʻlmadi. Qaytadan urinib koʻring.",
+    "loadFailed": "Kirish tokenlaringizni yuklab boʻlmadi. Qaytadan urinish uchun sahifani qayta yuklang.",
+    "createHeading": "Token yaratish",
+    "name": "Nomi",
+    "nameHint": "Uni ajratib turuvchi biror nom, masalan u moʻljallangan yordamchi yoki kompyuter nomi.",
+    "nameCheck": "Token uchun 1 dan {most} tagacha belgidan iborat nom bering.",
+    "expiry": "Qancha vaqtdan keyin toʻxtaydi",
+    "days": "{count, plural, one {# kun} other {# kun}}",
+    "expiryHint": "Token ishlashdan toʻxtashidan 7 kun oldin sizga elektron xat yuboramiz.",
+    "expiryWriteHint": "{count, plural, one {Yozuvlaringizni oʻzgartira oladigan token koʻpi bilan # kundan keyin ishlashdan toʻxtaydi.} other {Yozuvlaringizni oʻzgartira oladigan token koʻpi bilan # kundan keyin ishlashdan toʻxtaydi.}}",
+    "confirmEmailFirst": "Token yaratishdan oldin elektron pochtangizni tasdiqlang: biz {email} manziliga yuborgan havolani oching. Token yaratilganda va birortasi toʻxtashidan oldin sizga shu manzil orqali xabar beramiz.",
+    "resend": "Tasdiqlash havolasini qayta yuborish",
+    "scopeNote": "Token yozuvlaringizni oʻqiy oladi, lekin oʻzgartira olmaydi.",
+    "scope": "U nima qila oladi",
+    "scopeWriteNote": "Token shuningdek yangi yozuvlarni saqlashi, ularni oʻzgartirishi va Savatga oʻtkazishi mumkin. Har bir oʻzgarish yozuvning avvalgi nusxasini saqlab qoladi, shuning uchun uni ortga qaytarishingiz mumkin va token nima qilgani «Ulangan ilovalar»da hamda «Ma’lumotlarimni yuklab olish»da koʻrinadi. Buni faqat yozuvlaringizni oʻzgartirishda oʻzingiz ishongan yordamchi yoki skript uchun tanlang.",
+    "confirmStep": "Token yaratish uchun bu siz ekaningizni tasdiqlang.",
+    "create": "Token yaratish",
+    "failed": "Xato: token yaratib boʻlmadi. Qaytadan urinib koʻring.",
+    "limit": "Sizda {most} ta ishlayotgan kirish tokeni bor, bu bitta hisob ega boʻlishi mumkin boʻlgan eng koʻp miqdor. Boshqasini yaratish uchun bittasini bekor qiling.",
+    "newHeading": "Yangi tokeningizdan hozir nusxa oling",
+    "newText": "U faqat shu safar koʻrsatiladi. Unga ega boʻlgan har kim u ishlashdan toʻxtagunicha yozuvlaringizni oʻqiy oladi, shuning uchun uni parol kabi saqlang va faqat oʻzingizning yordamchingiz yoki skriptingizga bering.",
+    "newTextWrite": "U faqat shu safar koʻrsatiladi. Unga ega boʻlgan har kim u ishlashdan toʻxtagunicha yozuvlaringizni oʻqiy va oʻzgartira oladi, shuning uchun uni parol kabi saqlang va faqat oʻzingizning yordamchingiz yoki skriptingizga bering.",
+    "newLabel": "Yangi kirish tokeningiz",
+    "copy": "Tokendan nusxa olish",
+    "copied": "Nusxa olindi.",
+    "copyFailed": "Nusxa olib boʻlmadi. Tokenni belgilab, oʻzingiz nusxa oling.",
+    "done": "Men undan nusxa oldim",
+    "keptHeading": "Kirish tokenlaringiz hali ham ishlamoqda",
+    "keptText": "{count, plural, one {Parolingizni oʻzgartirish kirish tokeningizni toʻxtatmadi. Agar uni boshqa birov bilib qolgan boʻlishi mumkinligi uchun oʻzgartirgan boʻlsangiz, tokenni ham bekor qiling.} other {Parolingizni oʻzgartirish # ta kirish tokeningizni toʻxtatmadi. Agar uni boshqa birov bilib qolgan boʻlishi mumkinligi uchun oʻzgartirgan boʻlsangiz, ularni ham bekor qiling.}}",
+    "keep": "Ularni qoldirish",
+    "signOutNote": "{count, plural, one {U shuningdek kirish tokeningizni butunlay toʻxtatadi.} other {U shuningdek # ta kirish tokeningizni butunlay toʻxtatadi.}}",
+    "noConfirm": "Ushbu tokendan kiritilgan oʻzgarishlar tasdiqlashni talab qilmaydi",
+    "noConfirmHint": "Oʻzingiz ishga tushiradigan skript uchun. Agar «Ulangan ilovalar»da oʻzgarishlarni tasdiqlashni tanlasangiz ham, ushbu tokendan hech qachon soʻralmaydi. Buni faqat hozir, token yaratilayotganda tanlashingiz mumkin."
+  },
+  "confirm": {
+    "title": "Oʻzgarishni tasdiqlash",
+    "lead": "Hisobingizga ulangan ilova ushbu oʻzgarishni kiritishni soʻramoqda. Siz tasdiqlamaguningizcha hech narsa oʻzgartirilmaydi.",
+    "from": "{name} tomonidan soʻralgan",
+    "fromToken": "kirish tokeni",
+    "fromConnectedApp": "ulangan ilova",
+    "selfDescribed": "oʻzi tavsiflagan",
+    "selfDescribedNote": "U oʻzini oʻzi roʻyxatdan oʻtkazgan, shuning uchun uning nomi faqat oʻzi haqida aytgan ma’lumotidir. Glazecalc uni tekshirmagan.",
+    "asked": "Soʻralgan sana: {date}. U {time} gacha kutadi, soʻng hech narsa oʻzgartirilmaydi.",
+    "removal": "Bu biror narsani oʻchiradi: yozuv 30 kun davomida qaytarib olishingiz mumkin boʻlgan Savatga ketadi yoki material qoʻldagi materiallaringizdan olib tashlanadi.",
+    "check": "Faqat ushbu oʻzgarishni oʻzingiz soʻragan boʻlsangizgina tasdiqlang. Agar siz boʻlmasangiz, uni rad eting va «Ulangan ilovalar»da ilovani bekor qiling.",
+    "approve": "Oʻzgarishni tasdiqlash",
+    "decline": "Rad etish",
+    "titleBefore": "Ushbu ilova uni oʻzgartirishidan oldin u “{title}” deb nomlangan edi.",
+    "untitled": "(sarlavhasiz)",
+    "changedAgo": "{minutes, plural, =0 {Bu ilova uni bir daqiqadan kamroq vaqt oldin oʻzgartirgan.} one {Bu ilova uni # daqiqa oldin oʻzgartirgan.} other {Bu ilova uni # daqiqa oldin oʻzgartirgan.}}",
+    "now": "Hozir:",
+    "after": "Oʻzgarishdan keyin:",
+    "showAll": "Barchasini koʻrsatish",
+    "showLess": "Kamroq koʻrsatish",
+    "othersHeading": "{count, plural, one {{name} dan yana # ta oʻzgarish kutmoqda} other {{name} dan yana # ta oʻzgarish kutmoqda}}",
+    "approveAllShown": "{count, plural, one {{name} dan # ta oʻzgarishni tasdiqlash} other {{name} dan barcha # ta oʻzgarishni tasdiqlash}}",
+    "declineAll": "{count, plural, one {{name} dan # ta oʻzgarishni rad etish} other {{name} dan barcha # ta oʻzgarishni rad etish}}",
+    "decided": "Ushbu oʻzgarish boʻyicha allaqachon qaror qilingan.",
+    "notFound": "Ushbu manzilda kutayotgan oʻzgarish yoʻq. U allaqachon tasdiqlangan yoki rad etilgan, 30 daqiqadan koʻproq kutgan yoxud boshqa hisob uchun boʻlishi mumkin.",
+    "signIn": "Oʻzgarish moʻljallangan hisob bilan Glazecalc ga kiring, soʻng ushbu havolani qayta oching.",
+    "signInLink": "Kirish",
+    "loadFailed": "Oʻzgarishni yuklab boʻlmadi. Qaytadan urinish uchun sahifani qayta yuklang.",
+    "failed": "Xato: javobingizni yuborib boʻlmadi. Qaytadan urinib koʻring.",
+    "apps": "Ulangan ilovalaringizni koʻrish"
+  }
+}

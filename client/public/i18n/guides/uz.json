@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Bu qoʻllanma Sozlamalarda belgilanganidek konuslar boʻyicha pishirish uchun koʻrsatilmoqda.",
+    "temperature": "Bu qoʻllanma Sozlamalarda belgilanganidek harorat boʻyicha pishirish uchun koʻrsatilmoqda.",
+    "showTemperature": "Harorat boʻyicha pishirish uchun koʻrsatish",
+    "showCones": "Konuslar boʻyicha pishirish uchun koʻrsatish",
+    "sk": "Bu qoʻllanma Sozlamalarda belgilanganidek SK konuslari (JIS R 8101) boʻyicha pishirish uchun koʻrsatilmoqda.",
+    "showSk": "SK konuslari (JIS R 8101) boʻyicha koʻrsatish",
+    "showOrton": "Orton konuslari boʻyicha koʻrsatish"
+  },
+  "notTranslated": "Bu qoʻllanma hali tarjima qilinmagan, shuning uchun ingliz tilida koʻrsatilmoqda.",
+  "sectionInEnglish": "Bu boʻlim tarjima qilinganidan beri oʻzgargan, shuning uchun tarjimasi yangilanguncha ingliz tilida koʻrsatilmoqda.",
+  "list": {
+    "title": "Qoʻllanmalar",
+    "lead": "Yangi kulollar uchun sodda tildagi qoʻllanmalar: sir nimaligidan tortib uni pishirishgacha va shu jarayonda barchani xavfsiz saqlashgacha.",
+    "note": "Bu qoʻllanmalarda ishlab chiqaruvchilar, xavfsizlik idoralari va tajribali kulollar e’lon qilgan ma’lumotlar jamlangan, har birining oxirida manbalari keltirilgan. Ular boshlangʻich yoʻriqnomadir, materiallaringizning xavfsizlik pasportlari, xumdoningiz yoʻriqnomasi yoki mahalliy qoidalar oʻrnini bosmaydi.",
+    "glazingBasics": {
+      "title": "Sirlash asoslari: birlamchi tamoyillar",
+      "text": "Sir nima, u qanday eriydi va retsept yoki qopda uchraydigan har bir atamaning izohi."
+    },
+    "makingAGlaze": {
+      "title": "Sirni qanday tayyorlash kerak",
+      "text": "Sirni sotib olish, saqlash, tortish, aralashtirish va elakdan oʻtkazish, soʻng uni sinash va yozuvlar yuritish."
+    },
+    "safeMixing": {
+      "title": "Xavfsiz aralashtirish va shamollatish",
+      "text": "Chang, respiratorlar, tozalash, eng koʻp ehtiyotkorlik talab qiladigan materiallar va xumdonni shamollatish."
+    },
+    "homeSafety": {
+      "title": "Oilangizni zaharlamang",
+      "text": "Bolalar va uy hayvonlari bor uyda kulolchilik: saqlash, chang, xumdon va biror narsa yutib yuborilsa nima qilish kerak."
+    },
+    "firing": {
+      "title": "Oddiy xumdonni pishirish",
+      "text": "Konuslar, mexanik oʻchirgichlar va qoʻlda boshqariladigan kalitlar, biskvit va sirli pishirish jadvallari bilan."
+    },
+    "learnWithJohnBritt": {
+      "title": "John Brittning bepul sir kursi bilan oʻrganish",
+      "text": "Uning YouTube dagi bepul video kursi, boʻlimma-boʻlim, oʻqish uchun qoʻllanmalarimiz va Glazecalc da sinash uchun mashqlar bilan. Ingliz tilida."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Sir hisob-kitobini oʻrgatish",
+      "text": "Dars yoki oʻquv guruhi uchun 6 ta mashgʻulot — uch oʻqli sinov plitkalaridan tortib Seger formulasini ikki tomonga hisoblashgacha, chop etiladigan ish varaqalari bilan."
+    }
+  },
+  "more": "Yana qoʻllanmalar",
+  "related": {
+    "heading": "Ma’lumotnoma sahifalari",
+    "cones": {
+      "title": "Konuslar jadvali",
+      "text": "Orton va SK konuslari, ularning °C va °F dagi haroratlari hamda har bir raqamning manbasi."
+    },
+    "materials": {
+      "title": "Standart materiallar",
+      "text": "Kutubxonadagi har bir material oʻz oksid tahlili, Seger formulasidagi ulushi va xavflari bilan."
+    },
+    "famous": {
+      "title": "Mashhur sirlar",
+      "text": "Butun dunyoga mashhur sirlar — har biri an’anaviy mahalliy materiallari, Seger formulasi va sizning hududingizda sotiladigan materiallardan tayyorlangan varianti bilan."
+    }
+  },
+  "contents": "Ushbu sahifada",
+  "poison": {
+    "numbersFor": "Raqamlar hududi:",
+    "choose": "Mamlakat yoki hududingizni tanlang",
+    "label": "{region} hududida kimga qoʻngʻiroq qilish kerak",
+    "caption": "{region} hududida kimga qoʻngʻiroq qilish kerak (raqamlar tekshirilgan: {date})",
+    "for": "Nima uchun",
+    "call": "Qoʻngʻiroq qiling",
+    "notes": "Ish vaqti va izohlar",
+    "emergency": "Favqulodda holat: hushsiz, nafas olmayapti, tutqanoq tutyapti",
+    "poisonAdvice": "{who, select, children {Zaharlanish boʻyicha maslahat: {name} (faqat bolalar uchun)} other {Zaharlanish boʻyicha maslahat: {name}}}",
+    "or": "yoki {number}",
+    "orCall": "yoki <link>{number}</link>",
+    "online": "Onlayn: <link>{name}</link>.",
+    "poisonAdviceNone": "Zaharlanish boʻyicha maslahat",
+    "noLine": "Bu yerda ommaviy zaharlanish liniyasini tasdiqlay olmadik. Shifokoringizga yoki ahvol shoshilinch boʻlsa favqulodda yordam raqamiga qoʻngʻiroq qiling.",
+    "medicalAdvice": "Tibbiy maslahat: {name}",
+    "animals": "Hayvonlar: {name}",
+    "animalsNone": "Hayvonlar",
+    "vet": "Veterinaringizga qoʻngʻiroq qiling.",
+    "checkedOn": "Tekshirilgan sana:",
+    "choosePrompt": "U yerdagi telefon raqamlarini koʻrish uchun mamlakat yoki hududingizni tanlang.",
+    "ministry": "Sogʻliqni saqlash vazirligi sahifasi: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz/imperiya pintasi ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Doʻkonlar hududi:",
+    "label": "{region} hududidagi doʻkonlar",
+    "caption": "{region} hududida sir uchun xomashyo materiallar sotadigan ayrim doʻkonlar (tekshirilgan: {date})",
+    "nearbyCaption": "{region} hududiga yetkazib berishini bildirgan boshqa joylardagi doʻkonlar (tekshirilgan: {date})",
+    "shop": "Doʻkon",
+    "sells": "Sotadigan mahsulotlari",
+    "packs": "Koʻrilgan qadoqlar",
+    "seen": "Doʻkon nomlari boʻyicha koʻrilgan materiallar",
+    "what": {
+      "materials": "sir uchun xomashyo materiallar",
+      "frits": "frittalar",
+      "oxides": "oksidlar",
+      "stains": "pigmentlar",
+      "clays": "loy",
+      "glazes": "tayyor sirlar",
+      "kilns": "xumdonlar"
+    },
+    "none": "{region} hududida sir uchun xomashyo materiallar sotadigan doʻkon topilmadi.",
+    "unknown": "{region} hududidagi doʻkonlarni hali qidirmadik.",
+    "choosePrompt": "U yerdagi doʻkonlarni koʻrish uchun mamlakat yoki hududingizni tanlang."
+  },
+  "silica": {
+    "limitIn": "Chegara hududi:",
+    "label": "{region} hududidagi kremnezem chegarasi",
+    "caption": "{region} hududida nafas olinadigan kristall kremniy dioksidi uchun ish joyi chegarasi, 8 soatlik oʻrtacha (tekshirilgan: {date})",
+    "captionControl": "{region} hududida ish zonasi havosidagi nafas olinadigan kristall kremniy dioksidi me’yori (tekshirilgan: {date})",
+    "both": "Kvars va kristobalit",
+    "freeSilica": "Erkin kremniy dioksidi",
+    "quartz": "Kvars",
+    "cristobalite": "Kristobalit",
+    "actionLevel": "Chora koʻrish darajasi",
+    "formula": "Nazorat konsentratsiyasi, bunda Q — changdagi erkin kremniy dioksidi miqdori, % da",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Nafas olinadigan kvars chegarasi, bunda Q — changdagi kremniy dioksidi (SiO₂) miqdori, % da",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kvars, butunlay kvarsdan iborat chang uchun",
+    "cristobaliteAll": "Kristobalit, butunlay kristobalitdan iborat chang uchun",
+    "allFree": "Butunlay erkin kremniy dioksididan iborat chang uchun nazorat konsentratsiyasi",
+    "bandFromTo": "{from}% dan {to}% gacha erkin kremniy dioksidi (SiO₂) boʻlgan chang",
+    "bandOverTo": "{from}% dan ortiq va {to}% gacha erkin kremniy dioksidi boʻlgan chang",
+    "bandAbove": "{from}% dan ortiq erkin kremniy dioksidi boʻlgan chang",
+    "untilDate": "{date} gacha",
+    "fromDate": "{date} dan boshlab",
+    "beforeFormula": "Nafas olinadigan chang chegarasi, bunda Q — undagi kristall kremniy dioksidi, % da",
+    "beforeAll": "Butunlay kristall kremniy dioksididan iborat chang uchun",
+    "recommended": "{abbr} tomonidan tavsiya etilgan",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Majburiy chegara.",
+      "indicative": "Tavsiyaviy chegara: qonuniy cheklov emas, moʻljal qiymati.",
+      "assessment": "Baholash mezoni, majburiy chegara emas.",
+      "control": "Nazorat konsentratsiyasi (管理濃度): bir kishi nafas oladigan havo chegarasi emas, balki ish joyidagi havo oʻlchovlari asosida uni baholash mezoni."
+    },
+    "setBy": "<link>{law}</link> bilan belgilangan.",
+    "from": "{date} dan kuchga kiradi.",
+    "beforeSetBy": "Ungacha chegara <link>{law}</link> bilan belgilanadi.",
+    "lowerThanEu": "Yevropa Ittifoqining {value} mg/m³ majburiy chegarasidan past.",
+    "sameAsEu": "Yevropa Ittifoqining majburiy chegarasi bilan bir xil.",
+    "recommendedBy": "{abbr} ({by}) ushbu qiymatni oʻzining <link>{title}</link> hujjatida tavsiya qiladi. Bu qonun emas.",
+    "respirators": "Bu yerda chang niqoblari sinflar boʻyicha sotiladi: sir changi uchun {everyday} yoki yuqoriroq himoya uchun {higher} (<link>rasmiy sinflar</link>).",
+    "unknown": "{region} hududidagi milliy chegarani tasdiqlay olmadik. Har bir a’zo davlatda Yevropa Ittifoqining {value} mg/m³ majburiy chegarasi amal qiladi.",
+    "noData": "{region} hududidagi chegarani hali tasdiqlamadik.",
+    "statesLabel": "{region} hududidagi shtatlar belgilagan chegaralar",
+    "statesCaption": "Kvars saqlovchi chang uchun ayrim shtatlar belgilagan chegaralar, bunda Q — changdagi kvars miqdori, % da. Biz ularni faqat boshqalar nashr etgan nusxalarda oʻqiganmiz, shuning uchun ular tasdiqlanmagan (tekshirilgan: {date}).",
+    "state": "Shtat",
+    "respirableDust": "Nafas olinadigan chang",
+    "totalDust": "Umumiy chang",
+    "cutOff": "Biz oʻqigan nusxada qirqilib qolgan",
+    "stateSetBy": "{area}: <link>{law}</link> bilan belgilangan.",
+    "agency": "Mehnat xavfsizligi boʻyicha milliy organ: <link>{name}</link>.",
+    "agencySilica": "Uning <link>kremnezem haqidagi sahifasi</link>.",
+    "choosePrompt": "U yerdagi chegarani koʻrish uchun mamlakat yoki hududingizni tanlang."
+  },
+  "food": {
+    "rulesIn": "Qoidalar hududi:",
+    "label": "{region} hududida sopol buyumlar uchun chegaralar",
+    "caption": "{region} hududida qonuniy sinovda pishirilgan buyum chiqarishi mumkin boʻlgan eng yuqori miqdor (tekshirilgan: {date})",
+    "article": "Buyum turi",
+    "lead": "Qoʻrgʻoshin",
+    "cadmium": "Kadmiy",
+    "category": {
+      "flat": "Toʻldirib boʻlmaydigan yoki chuqurligi 25 mm dan oshmaydigan buyumlar",
+      "fillable": "Toʻldirish mumkin boʻlgan boshqa buyumlar",
+      "cooking": "Har qanday oʻlchamdagi pishirish idishlari hamda 3 L dan katta qadoqlash va saqlash idishlari",
+      "rimBand": "Ichishga moʻljallangan idish cheti: ichki va tashqi tomondan 2 cm chiziq",
+      "rimArticle": "Ichishga moʻljallangan idish cheti: yuqori qirraning tashqi tomonidan 20 mm chiziq, har bir buyum uchun",
+      "flatware": "Chuqurligi 25 mm dan oshmaydigan yassi idishlar",
+      "smallHollow": "Finjon va krujkalardan tashqari, 1,1 L dan kichik chuqur idishlar",
+      "cups": "Finjonlar va krujkalar",
+      "largeHollow": "Koʻzalardan tashqari, 1,1 L yoki undan katta chuqur idishlar",
+      "pitchers": "Koʻzalar",
+      "auSmall": "1100 mL dan kichik finjonlar, krujkalar, koʻzalar, kosalar, choynaklar va boshqa oshxona idishlari",
+      "auLarge": "Xuddi shular, 1100 mL yoki undan katta",
+      "auPlates": "Tarelka, likopcha va shunga oʻxshash oshxona idishlari",
+      "auCooking": "Pishirish idishlari",
+      "jpFlat": "Toʻldirib boʻlmaydigan yoki chuqurligi 2,5 cm dan kam buyumlar",
+      "jpSmall": "Pishirish uchun boʻlmagan, 1,1 L dan kichik boshqa buyumlar",
+      "jpLarge": "Pishirish uchun boʻlmagan, 1,1 L dan 3 L gacha boshqa buyumlar",
+      "jpStorage": "Pishirish uchun boʻlmagan, 3 L yoki undan katta boshqa buyumlar",
+      "jpCooking": "Chuqurligi 2,5 cm yoki undan ortiq pishirish idishlari",
+      "krFlat": "Toʻldirib boʻlmaydigan yoki chuqurligi 2,5 cm dan kam buyumlar",
+      "krSmall": "Toʻldirish mumkin boʻlgan, 1,1 L dan kichik boshqa buyumlar",
+      "krMedium": "Toʻldirish mumkin boʻlgan, 1,1 L dan 3 L gacha boshqa buyumlar",
+      "krStorage": "Toʻldirish mumkin boʻlgan, 3 L yoki undan katta boshqa buyumlar",
+      "krCooking": "Taom isitish uchun moʻljallangan pishirish idishlari",
+      "twFlat": "Toʻldirib boʻlmaydigan yoki chuqurligi 2,5 cm dan oshmaydigan buyumlar",
+      "twSmall": "Chuqurligi 2,5 cm dan ortiq, 1,1 L gacha boʻlgan buyumlar",
+      "twLarge": "Chuqurligi 2,5 cm dan ortiq, 1,1 L dan katta buyumlar",
+      "myFlat": "Yassi idishlar",
+      "mySmall": "Kichik chuqur idishlar",
+      "myLarge": "Katta chuqur idishlar",
+      "myCooking": "Pishirish idishlari",
+      "idFlat": "Ichki chuqurligi 25 mm dan oshmaydigan buyumlar",
+      "idSmall": "Ichki chuqurligi 25 mm dan ortiq, 1100 mL dan kichik buyumlar",
+      "idLarge": "Ichki chuqurligi 25 mm dan ortiq, 1100 mL yoki undan katta buyumlar",
+      "thFlat": "Chuqurligi 25 mm dan oshmaydigan buyumlar",
+      "thSmall": "Chuqurligi 25 mm dan ortiq, 1,1 L dan kichik buyumlar",
+      "thLarge": "Chuqurligi 25 mm dan ortiq, 1,1 L yoki undan katta buyumlar",
+      "thInfant": "12 oylikkacha boʻlgan chaqaloqlar ovqati uchun idishlar",
+      "thCooking": "Pishirish issiqligiga chidamli qilib yasalgan pishirish idishlari",
+      "vnFlat": "Ovqat solish yoki pishirish uchun moʻljallangan sayoz buyumlar",
+      "vnSmall": "Ovqat solish uchun 1100 mL dan kichik chuqur buyumlar",
+      "vnMedium": "Ovqat solish uchun 1100 mL dan 3000 mL gacha chuqur buyumlar",
+      "vnStorage": "Ovqat solish uchun 3000 mL yoki undan katta chuqur buyumlar",
+      "vnCooking": "Pishirish uchun chuqur buyumlar",
+      "vnCups": "Finjonlar va kichik kosalar",
+      "cnFlat": "Chuqurligi 25 mm yoki undan kam yassi idishlar",
+      "cnSmall": "Finjonlardan tashqari, 1,1 L dan kichik chuqur idishlar",
+      "cnLarge": "1,1 L dan 3 L gacha boʻlgan katta chuqur idishlar",
+      "cnStorage": "3 L yoki undan katta saqlash xumlari",
+      "cnCups": "Suv yoki ichimliklar uchun finjonlar",
+      "cnCooking": "Taom isitish uchun moʻljallangan pishirish idishlari",
+      "eaeuLarge": "1,1 L yoki undan katta chuqur idishlar",
+      "eaeuStorage": "Chuqur saqlash idishlari"
+    },
+    "judged": {
+      "average": "6 ta buyumning oʻrtachasi",
+      "each": "6 tasidan istalgan biri",
+      "averageOf": "{count} ta buyumning oʻrtachasi",
+      "eachOf": "{count} tasidan istalgan biri"
+    },
+    "euRules": "Bu yerda Yevropa Ittifoqi qoidalari amal qiladi.",
+    "law": "<link>{law}</link> bilan belgilangan.",
+    "inForce": "{date} dan kuchda.",
+    "atMost": "Agar buyum chegaradan koʻp modda chiqarmasa, sinovdan oʻtadi: qonunda «koʻpi bilan» deyilgan.",
+    "ppm": "Bu yerda ppm sinov eritmasining bir litridagi milligrammdir (mg/L).",
+    "unknown": "{region} hududidagi qoidalarni hali tasdiqlamadik.",
+    "none": "{region} hududida pishirilgan buyum chiqarishi mumkin boʻlgan qoʻrgʻoshin va kadmiy chegaralarini belgilovchi qonun yoʻq (tekshirilgan: {date}).",
+    "noneSource": "Manba: <link>{law}</link>.",
+    "choosePrompt": "U yerdagi qoidalarni koʻrish uchun mamlakat yoki hududingizni tanlang."
+  },
+  "equivalents": {
+    "buyingIn": "Xarid hududi:",
+    "label": "{library, select, US {AQSHda sotiladigan oʻrinbosarlar} UK {Buyuk Britaniyada sotiladigan oʻrinbosarlar} EU {Yevropa Ittifoqida sotiladigan oʻrinbosarlar} JP {Yaponiyada sotiladigan oʻrinbosarlar} other {Avstraliya va Yangi Zelandiyada sotiladigan oʻrinbosarlar}}",
+    "caption": "{library, select, US {AQSHda sotilmaydigan materiallar va ularning u yerda sotiladigan eng yaqin oʻrinbosarlari} UK {Buyuk Britaniyada sotilmaydigan materiallar va ularning u yerda sotiladigan eng yaqin oʻrinbosarlari} EU {Yevropa Ittifoqida sotilmaydigan materiallar va ularning u yerda sotiladigan eng yaqin oʻrinbosarlari} JP {Yaponiyada sotilmaydigan materiallar va ularning u yerda sotiladigan eng yaqin oʻrinbosarlari} other {Avstraliya va Yangi Zelandiyada sotilmaydigan materiallar va ularning u yerda sotiladigan eng yaqin oʻrinbosarlari}}",
+    "material": "Retseptda",
+    "soldIn": "Sotiladigan joy",
+    "closest": "{library, select, US {AQSHda sotiladigan eng yaqin variant} UK {Buyuk Britaniyada sotiladigan eng yaqin variant} EU {Yevropa Ittifoqida sotiladigan eng yaqin variant} JP {Yaponiyada sotiladigan eng yaqin variant} other {Avstraliya va Yangi Zelandiyada sotiladigan eng yaqin variant}}",
+    "apart": "100 g ga {grams} g farq qiladi",
+    "noneClose": "100 g ga 15 g oraligʻida hech narsa yoʻq: kimyosi boʻyicha taqqoslang.",
+    "loading": "Kutubxona yuklanmoqda…",
+    "failed": "Kutubxonani yuklab boʻlmadi. Keyinroq qaytadan urinib koʻring.",
+    "choosePrompt": "U yerda nimalar sotilishini koʻrish uchun mamlakat yoki hududingizni tanlang."
+  },
+  "stull": {
+    "title": "Stull diagrammasi: Seger formulasida kremnezemning glinozemga nisbati",
+    "regions": {
+      "unfused": "erimagan",
+      "matte": "mat",
+      "semi-matte": "yarim mat",
+      "bright": "yaltiroq",
+      "underfired": "chala pishgan",
+      "crazed": "yoriqli"
+    },
+    "keyBright": "Nuqtali chiziq: Stull sirlari eng yaltiroq chiqqan joy.",
+    "keyCrazed": "Shtrixlash: yoriqlar paydo boʻlgan joy.",
+    "note": "Bu bashorat emas, moʻljaldir. R. T. Stull (Transactions of the American Ceramic Society, 1912) flyuslarni 0,3 K₂O va 0,7 CaO ga qat’iy belgilab taxminan konus 11 da pishirgan; boshqa flyuslar va pishirish rejimlarida sohalar siljiydi va faqat chala pishgani uchungina mat boʻlib chiqqan sir ham baribir yaltiroq sohada koʻrinishi mumkin. Sohalar Glazy chizganidek berilgan.",
+    "inGuide": "Gorizontal oʻq boʻylab kremnezem (SiO₂) taxminan 1 dan 7 gacha, vertikal oʻq boʻylab glinozem (Al₂O₃) 0 dan 1 gacha — ikkalasi ham Seger formulasidan olingan. Chap tomondan ponasimon sohalar yoyiladi: yuqori chapda erimagan, keyin mat, keyin yarim mat. Ularning oʻng tomonidagi boʻyalmagan qism — yaltiroq soha boʻlib, uning ichidagi nuqtali chiziq Stull sirlari eng yaltiroq chiqqan chiziqdir. Pastki oʻng burchakda — glinozemi kam va kremnezemi koʻp qismda chala pishgan soha joylashgan. Diagrammaning pastida va chap chetida joylashgan shtrixlangan qism uning sinovlarida yoriqlar paydo boʻlgan sohadir."
+  }
+}

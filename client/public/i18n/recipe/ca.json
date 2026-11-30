@@ -367,7 +367,7 @@
     "intro": "Tal com els indica el registre de cada material; els de la biblioteca estàndard provenen de les fitxes de dades de seguretat dels proveïdors.",
     "line": "<b>{names}:</b> {hazards}",
     "unknown": "{count, plural, one {No s’indiquen perills per a {list}: consulteu la fitxa de dades de seguretat que l’acompanya.} many {No s’indiquen perills per a {list}: consulteu les fitxes de dades de seguretat que els acompanyen.} other {No s’indiquen perills per a {list}: consulteu les fitxes de dades de seguretat que els acompanyen.}}",
-    "safety": "Els materials secs d’esmalt fan pols, i l’heu de mantenir fora dels pulmons, fins i tot la pols de materials no classificats com a perillosos. Vegeu <mixing>Preparació segura i ventilació</mixing>. Si hi ha infants o animals domèstics a prop, vegeu també <home>No enverineu la vostra família</home>. Quan la fitxa de dades de seguretat d’un material digui més, seguiu-la."
+    "safety": "Els materials secs d’esmalt fan pols, i l’heu de mantenir fora dels pulmons, fins i tot la pols de materials no classificats com a perillosos. Vegeu <mixing>Barreja segura i ventilació</mixing>. Si hi ha infants o animals domèstics a prop, vegeu també <home>No intoxiqueu la vostra família</home>. Quan la fitxa de dades de seguretat d’un material digui més, seguiu-la."
   },
   "compare": {
     "heading": "Comparar dues receptes",

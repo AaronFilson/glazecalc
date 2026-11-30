@@ -2348,6 +2348,30 @@ describe('round 16 wave 16a languages', () => {
   });
 });
 
+// Round 16 Wave 16b languages (docs/round-16-plan.md): Dari, Pashto, Tajik, Uzbek, and Kazakh, kept not live yet.
+describe('round 16 wave 16b languages', () => {
+  it('register fa-AF, ps, tg, uz and kk as not live, with right-to-left, group and Dari/Persian tag matching', () => {
+    for (const code of ['fa-AF', 'ps', 'tg', 'uz', 'kk']) {
+      const lang = languages.languageFor(code);
+      expect(lang, code).to.include({ code, live: false });
+      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(groups.languageGroup(code), code).to.equal('central-asia');
+    }
+    for (const code of ['fa-AF', 'ps']) {
+      expect(languages.languageFor(code), code).to.include({ dir: 'rtl', textDigits: true });
+    }
+    for (const code of ['tg', 'uz', 'kk']) {
+      expect(languages.languageFor(code), code).to.include({ dir: 'ltr' });
+      expect(Boolean(languages.languageFor(code)?.textDigits), code).to.equal(false);
+    }
+
+    expect(languages.languageOfTag('fa-AF', ['fa', 'fa-AF'])).to.equal('fa-AF');
+    expect(languages.languageOfTag('fa', ['fa', 'fa-AF'])).to.equal('fa');
+    expect(languages.languageOfTag('fa-IR', ['fa', 'fa-AF'])).to.equal('fa');
+    expect(languages.languageOfTag('fa-TJ', ['fa', 'fa-AF'])).to.equal('fa');
+  });
+});
+
 // The Digits setting (docs/i18n-plan.md, Digits): each country's usual digits, as CLDR has them, named in the
 // format locale so that no browser's own CLDR decides them; 0–9, or the language's own, when chosen.
 describe('digits', () => {
