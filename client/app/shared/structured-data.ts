@@ -8,7 +8,13 @@ import { pathIn } from '../i18n/language';
 export const SITE = 'https://glazecalcapp.com';
 
 /** Who makes Glazecalc (site.about.who), linked to the About page. */
-export const AUTHOR = { '@type': 'Person', name: 'Aaron Filson', url: SITE + '/about' } as const;
+export const AUTHOR = {
+  '@type': 'Person',
+  '@id': 'https://updraftpotterystudio.com/about.html#aaron',
+  name: 'Aaron Filson',
+  url: SITE + '/about',
+  sameAs: ['https://updraftpotterystudio.com/about.html', 'https://github.com/AaronFilson']
+} as const;
 
 /** A page title without its trailing " - Glazecalc" or " – Glazecalc" brand suffix. */
 export const withoutBrand = (title: string): string => title.replace(/ [-–] Glazecalc$/, '');
