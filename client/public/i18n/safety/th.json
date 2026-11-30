@@ -218,5 +218,21 @@
   "unified-rescue-and-crisis-hotline-committee-vt31vl": "สายด่วนกู้ภัยและภาวะวิกฤตรวม (คณะกรรมการสถานการณ์ฉุกเฉินและการป้องกันภัยฝ่ายพลเรือน) จากโทรศัพท์บ้าน อาจยังใช้รหัสเดิมแบบ 2 หลักได้ (01 ดับเพลิง 02 ตำรวจ 03 รถพยาบาล)",
   "emergency-medical-service-03-from-landlines-1afyxx3": "บริการการแพทย์ฉุกเฉิน (03 จากโทรศัพท์บ้าน; และยังมี 101/01 ดับเพลิง และ 102/02 ตำรวจ)",
   "ministry-of-interior-police-and-emergency-wyqj6m": "สายด่วนตำรวจและเหตุฉุกเฉินของกระทรวงมหาดไทย นอกจากนี้ยังมี 101 (ดับเพลิง); ความครอบคลุมในแต่ละภูมิภาคและการส่งสัญญาณโทรคมนาคมแตกต่างกันไป",
-  "medical-emergency-and-ambulance-line-primarily-b3hydp": "สายด่วนเหตุฉุกเฉินทางการแพทย์และรถพยาบาล (หลักๆ ในกรุงคาบูล; ความครอบคลุมแตกต่างกันในแต่ละจังหวัด)"
+  "medical-emergency-and-ambulance-line-primarily-b3hydp": "สายด่วนเหตุฉุกเฉินทางการแพทย์และรถพยาบาล (หลักๆ ในกรุงคาบูล; ความครอบคลุมแตกต่างกันในแต่ละจังหวัด)",
+  "police-1lqrcpn": "ตำรวจ",
+  "ethiopian-federal-police-emergency-line-sv8jqs": "สายด่วนฉุกเฉินของตำรวจสหพันธ์เอธิโอเปีย",
+  "fire-448v09": "ดับเพลิง",
+  "fire-and-disaster-risk-management-commission-gfp3s4": "สายด่วนโทรฟรี 24 ชั่วโมง 7 วันต่อสัปดาห์ของคณะกรรมการดับเพลิงและการจัดการความเสี่ยงภัยพิบัติ",
+  "ethiopian-red-cross-society-24-7-o0644b": "สายด่วนรถพยาบาลโทรฟรี 24 ชั่วโมง 7 วันต่อสัปดาห์ของสภากาชาดเอธิโอเปีย",
+  "police-emergency-line-17-from-landlines-1isx2db": "สายด่วนฉุกเฉินของตำรวจ (จากโทรศัพท์บ้านโทร 17 สำหรับ Gendarmerie nationale โทร 119 ความครอบคลุมและวิธีการโทรอาจแตกต่างกันนอกเมืองใหญ่)",
+  "fire-and-emergency-line-18-from-1ifo83a": "สายด่วนดับเพลิงและเหตุฉุกเฉิน (จากโทรศัพท์บ้านโทร 18 สมุดรายชื่อท้องถิ่นยังระบุ 124 สำหรับดับเพลิง และ 118 สำหรับรถพยาบาล SAMU)",
+  "police-nationale-congolaise-in-kinshasa-coverage-1clovgo": "Police Nationale Congolaise ในกรุงกินชาซา (ความครอบคลุมนอกกรุงกินชาซามีจำกัด ไม่มีหมายเลขเหตุฉุกเฉินทางการแพทย์ทั่วไป)",
+  "fire-service-in-kinshasa-sapeurs-pompiers-peojox": "หน่วยดับเพลิงในกรุงกินชาซา (Sapeurs-Pompiers)",
+  "emergency-medical-and-ambulance-line-153bsby": "สายด่วนเหตุฉุกเฉินทางการแพทย์และรถพยาบาล",
+  "myanmar-fire-services-department-17gpj3o": "กรมบริการดับเพลิงเมียนมา",
+  "police-emergency-line-bu9i7e": "สายด่วนฉุกเฉินของตำรวจ",
+  "emergency-medical-and-ambulance-line-also-h0q8i4": "สายด่วนเหตุฉุกเฉินทางการแพทย์และรถพยาบาล (นอกจากนี้ยังโทร 115 สำหรับสายด่วนกระทรวงสาธารณสุขได้)",
+  "fire-service-emergency-line-kyyp9b": "สายด่วนฉุกเฉินของหน่วยดับเพลิง",
+  "around-the-clock-pdu65p": "ตลอดเวลา",
+  "unified-emergency-hotline-of-the-ministry-eq0cau": "สายด่วนฉุกเฉินรวมของกระทรวงสถานการณ์ฉุกเฉิน (นอกจากนี้ยังมี 101 ดับเพลิง 102 ตำรวจ 104 ก๊าซ)"
 }

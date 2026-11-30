@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Koma formule na mituya ya pɛtɛɛ, lokola {typed}: mituya elakisami na nse, {shown}. Mpo na kosangisa biteni ya formule, lokola na {joined}, kopia point oyo:",
+    "relatedTo": "Etali",
+    "notes": "Ba-notes",
+    "loi": "Perte au feu (LOI), %",
+    "molecularWeight": "Kilo ya mole ya formule ya mibeso (esalelamaka kaka soki LOI ezali mpamba)",
+    "formulaHeading": "Formule, nsima ya kotumba",
+    "oxideSelection": "Oxyde",
+    "noOxide": "eloko te",
+    "addOxide": "Bakisa oxyde na liste",
+    "formulaIn": "Formule oyo ezali na",
+    "percent": "Pourcentage",
+    "molecular": "Moléculaire (bomɔkɔ)",
+    "amount": "motuya",
+    "removeOxide": "Longola",
+    "removeOxideName": "Longola {oxide} na formule",
+    "save": "Bomba",
+    "elements": "Ba-éléments",
+    "removeNote": "Ba-recettes oyo ebombami ezali na kopi na yango moko, yango wana ekobongwana te.",
+    "saveFailed": "Libunga: bosɛngi na serveur elongi te."
+  },
+  "material": {
+    "title": "Biloko ya émail",
+    "lead": "Biloko na yo moko ya ebandeli, bikɔtisami lokola formule chimique to analyse ya ba-oxydes.",
+    "newHeading": "Bakisa eloko",
+    "name": "Kombo",
+    "rawFormula": "Formule ya mibeso",
+    "weightsNote": "Kilo ya équivalent mpe kilo nsima ya kotumba etangamaka uta na formule mpe LOI ntango obombi.",
+    "mineHeading": "Biloko na ngai",
+    "none": "Eloko mɔkɔ te naino. Biloko oyo obakisi awa na nse ekoki kokɔta na ba-recettes na yo, pembeni ya oyo ya standard.",
+    "rawFormulaColumn": "Formule ya mibeso",
+    "standardHeading": "Biloko ya standard",
+    "fetchFailed": "Libunga esalemaki ntango ya kozwa makambo ya biloko.",
+    "standardFetchFailed": "Libunga esalemaki ntango ya kozwa makambo ya biloko ya standard.",
+    "saved": "Elongi. Eloko ebakisami na base ya données."
+  },
+  "additive": {
+    "title": "Babakisi mpe ba-colorants",
+    "lead": "Ba-colorants mpe ba-opacifiants oyo emekamaka likolo ya recette ya base, lokola cobalt to oxyde d’étain. Recette ekoki kotika yango libanda ya formule unitaire to kotanga yango na kati.",
+    "newHeading": "Bakisa mobakisi to colorant",
+    "name": "Kombo",
+    "formulaAsSold": "Formule, ndenge etɛkamaka",
+    "noChemistry": "Ezali na analyse ya ba-oxydes te, lokola stain ya commerce: tika yango libanda ya formule unitaire",
+    "firedNote": "Kɔtisa oyo epesaka émail nsima ya kotumba: oxyde de cobalt ya moindo, {asSold}, ezali {fired} na LOI ya {loi}%. Recette ekoki bongo kotanga yango na formule unitaire.",
+    "mineHeading": "Babakisi mpe ba-colorants na ngai",
+    "none": "Eloko mɔkɔ te naino. Babakisi oyo obakisi awa na nse ekoki kokɔta na ba-recettes na yo, pembeni ya oyo ya standard.",
+    "standardHeading": "Babakisi ya standard",
+    "fetchFailed": "Libunga esalemaki ntango ya kozwa makambo ya babakisi.",
+    "standardFetchFailed": "Libunga esalemaki ntango ya kozwa makambo ya babakisi ya standard.",
+    "saved": "Elongi. Mobakisi abakisami na base ya données."
+  }
+}

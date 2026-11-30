@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Formulu {typed} kimi adi rəqəmlərlə yazın: saylar indeks kimi göstərilir — {shown}. Formulun hissələrini {joined} kimi birləşdirmək üçün bu nöqtəni kopyalayın:",
+    "relatedTo": "Əlaqəlidir",
+    "notes": "Qeydlər",
+    "loi": "Közərtmə itkisi (LOI), %",
+    "molecularWeight": "Xam formulun molekulyar çəkisi (yalnız LOI boş olduqda istifadə olunur)",
+    "formulaHeading": "Bişmiş formul",
+    "oxideSelection": "Oksid",
+    "noOxide": "yoxdur",
+    "addOxide": "Oksidi siyahıya əlavə et",
+    "formulaIn": "Bu formulun ifadəsi",
+    "percent": "Faiz",
+    "molecular": "Molekulyar (vahid)",
+    "amount": "miqdar",
+    "removeOxide": "Sil",
+    "removeOxideName": "{oxide} oksidini formuldan sil",
+    "save": "Yadda saxla",
+    "elements": "Elementlər",
+    "removeNote": "Saxlanılmış reseptlər öz surətini qoruyur, ona görə dəyişməyəcəklər.",
+    "saveFailed": "Xəta: serverə sorğu uğursuz oldu."
+  },
+  "material": {
+    "title": "Xammallar",
+    "lead": "Kimyəvi formul və ya oksid analizi kimi daxil edilən öz xammallarınız.",
+    "newHeading": "Xammal əlavə et",
+    "name": "Ad",
+    "rawFormula": "Xam formul",
+    "weightsNote": "Saxladığınız zaman ekvivalent və bişmiş çəkilər formuldan və LOI-dən hesablanır.",
+    "mineHeading": "Xammallarım",
+    "none": "Hələ yoxdur. Aşağıda əlavə etdiyiniz xammallar standart xammalların yanında reseptlərinizə daxil edilə bilər.",
+    "rawFormulaColumn": "Xam formul",
+    "standardHeading": "Standart xammallar",
+    "fetchFailed": "Xammal məlumatlarını əldə edərkən xəta baş verdi.",
+    "standardFetchFailed": "Standart xammal məlumatlarını əldə edərkən xəta baş verdi.",
+    "saved": "Uğurlu. Xammal verilənlər bazasına əlavə edildi."
+  },
+  "additive": {
+    "title": "Əlavələr və rəngləndiricilər",
+    "lead": "Kobalt və ya qalay oksidi kimi əsas reseptin üzərinə ölçülən rəngləndiricilər və tutqunlaşdırıcılar. Resept onları vahid formuldan kənarda saxlaya və ya ona daxil edə bilər.",
+    "newHeading": "Əlavə və ya rəngləndirici əlavə et",
+    "name": "Ad",
+    "formulaAsSold": "Satıldığı kimi formul",
+    "noChemistry": "Oksid analizi yoxdur, məsələn sənaye piqmenti: vahid formuldan kənarda saxla",
+    "firedNote": "Bişdikdən sonra şirə nə verdiyini daxil edin: qara kobalt oksidi ({asSold}) {loi}% LOI ilə {fired} olur. Resept onu vahid formulda saya bilər.",
+    "mineHeading": "Əlavələrim və rəngləndiricilərim",
+    "none": "Hələ yoxdur. Aşağıda əlavə etdiyiniz əlavələr standartların yanında reseptlərinizə daxil edilə bilər.",
+    "standardHeading": "Standart əlavələr",
+    "fetchFailed": "Əlavə məlumatlarını əldə edərkən xəta baş verdi.",
+    "standardFetchFailed": "Standart əlavə məlumatlarını əldə edərkən xəta baş verdi.",
+    "saved": "Uğurlu. Əlavə verilənlər bazasına əlavə edildi."
+  }
+}

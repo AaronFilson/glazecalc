@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Aseho ho an’ny fandoroana amin’ny kôna ity torolalana ity, araka ny voafaritra ao amin’ny Fandrindrana.",
+    "temperature": "Aseho ho an’ny fandoroana amin’ny hafanana ity torolalana ity, araka ny voafaritra ao amin’ny Fandrindrana.",
+    "showTemperature": "Asehoy ho an’ny fandoroana amin’ny hafanana",
+    "showCones": "Asehoy ho an’ny fandoroana amin’ny kôna",
+    "sk": "Aseho ho an’ny fandoroana amin’ny kôna SK (JIS R 8101) ity torolalana ity, araka ny voafaritra ao amin’ny Fandrindrana.",
+    "showSk": "Asehoy ho an’ny fandoroana amin’ny kôna SK (JIS R 8101)",
+    "showOrton": "Asehoy ho an’ny fandoroana amin’ny kôna Orton"
+  },
+  "notTranslated": "Mbola tsy nadika ity torolalana ity, ka aseho amin’ny teny anglisy.",
+  "sectionInEnglish": "Niova ity fizarana ity hatramin’ny nandikana azy, ka aseho amin’ny teny anglisy mandra-panavaoana ny fandikan-teny.",
+  "list": {
+    "title": "Torolalana",
+    "lead": "Torolalana amin’ny teny tsotra ho an’ny mpanefy tanimanga vaovao: manomboka amin’ny atao hoe émail ka hatramin’ny fandoroana azy, sy ny fitandroana ny fiarovana ny rehetra.",
+    "note": "Ireo torolalana ireo dia manangona izay navoakan’ny mpanamboatra, ny masoivoho momba ny fiarovana ary ny mpanefy tanimanga za-draharaha, miaraka amin’ny loharano eo amin’ny faran’ny tsirairay. Fanombohana izy ireo, fa tsy manolo ny taratasy fanazavana ara-piarovana (SDS) an’ny akoranao, ny boky torolalan’ny lafaoronao na ny lalàna eo an-toerana.",
+    "glazingBasics": {
+      "title": "Fototry ny fanaovana émail",
+      "text": "Inona ny émail, ny fomba fitsonihany, ary ny teny rehetra hitanao eo amin’ny recette na kitapo, hazavaina."
+    },
+    "makingAGlaze": {
+      "title": "Fomba fanamboarana émail",
+      "text": "Fividianana, fitahirizana, fandanjana, fampifangaroana ary fanivanana émail, avy eo fitsapana azy sy fitahirizana firaketana."
+    },
+    "safeMixing": {
+      "title": "Fampifangaroana azo antoka sy fampidirana rivotra",
+      "text": "Vovoka, saron-tava fiarovana rivotra (respirator), fanadiovana, ny akora mila fitandremana indrindra, ary fampivoahana ny setroky ny lafaoro."
+    },
+    "homeSafety": {
+      "title": "Aza manome poizina ny fianakavianao",
+      "text": "Fanaovana vilany sy bakoly ao an-trano misy ankizy sy biby fiompy: fitahirizana, vovoka, ny lafaoro, ary izay hatao raha misy zavatra voatelina."
+    },
+    "firing": {
+      "title": "Fandoroana lafaoro tsotra",
+      "text": "Kôna, kiln sitter ary bokotra tanana, miaraka amin’ny fandaharam-potoana fandoroana voalohany sy fandoroana émail."
+    },
+    "learnWithJohnBritt": {
+      "title": "Mianara amin’ny fiofanana émail maimaim-poana nataon’i John Britt",
+      "text": "Ny fiofanany maimaim-poana amin’ny lahatsary ao amin’ny YouTube, isaky ny toko, miaraka amin’ny torolalanay vakiana sy fampiharana andramana ao amin’ny Glazecalc. Amin’ny teny anglisy."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Fampianarana kajy émail",
+      "text": "Fampianarana 6 ho an’ny kilasy na vondrona mpianatra, manomboka amin’ny taila telolafy ka hatramin’ny raikipohy UMF kajiana amin’ny lafiny roa, misy taratasy fiasana hatonta."
+    }
+  },
+  "more": "Torolalana hafa",
+  "related": {
+    "heading": "Pejy fanondroana",
+    "cones": {
+      "title": "Tabilao kôna",
+      "text": "Kôna Orton sy SK miaraka amin’ny hafanany amin’ny °C sy °F, ary ny loharano niavian’ny isa tsirairay."
+    },
+    "materials": {
+      "title": "Akora mahazatra",
+      "text": "Ny akora tsirairay ao amin’ny tahiry miaraka amin’ny famakafakana ôksida, ny anjara biriky amin’ny raikipohy UMF ary ny loza."
+    },
+    "famous": {
+      "title": "Émail malaza",
+      "text": "Émail fantatra eran-tany, samy avy amin’ny akorany nentim-paharazana teo an-toerana, miaraka amin’ny raikipohy UMF-ny ary kinova avy amin’ny akora amidy eo amin’ny faritra misy anao."
+    }
+  },
+  "contents": "Ato amin’ity pejy ity",
+  "poison": {
+    "numbersFor": "Laharana ho an’ny",
+    "choose": "Safidio ny firenenao na faritra misy anao",
+    "label": "Iza no antsoina ao {region}",
+    "caption": "Iza no antsoina ao {region} (laharana nohamarinina {date})",
+    "for": "Ho an’ny",
+    "call": "Antsoy",
+    "notes": "Ora sy naoty",
+    "emergency": "Vonjy taitra: tsy mahatsiaro tena, tsy miaina, mifanintona",
+    "poisonAdvice": "{who, select, children {Torohevitra momba ny poizina: {name} (ankizy ihany)} other {Torohevitra momba ny poizina: {name}}}",
+    "or": "na {number}",
+    "orCall": "na <link>{number}</link>",
+    "online": "An-tserasera: <link>{name}</link>.",
+    "poisonAdviceNone": "Torohevitra momba ny poizina",
+    "noLine": "Tsy nahita laharana fanampiana momba ny poizina ho an’ny besinimaro izahay teto. Antsoy ny dokoteranao, na ny laharan’ny vonjy taitra raha maika.",
+    "medicalAdvice": "Torohevitra ara-pitsaboana: {name}",
+    "animals": "Biby: {name}",
+    "animalsNone": "Biby",
+    "vet": "Antsoy ny dokoteram-biby.",
+    "checkedOn": "Nohamarinina tamin’ny:",
+    "choosePrompt": "Safidio ny firenenao na faritra misy anao mba hahitana izay antsoina any.",
+    "ministry": "Pejin’ny ministeran’ny fahasalamana: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz isaky ny pint imperial ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Fivarotana ao",
+    "label": "Fivarotana ao {region}",
+    "caption": "Fivarotana sasany mivarotra akora fototra ho an’ny émail ao {region} (nohamarinina {date})",
+    "nearbyCaption": "Fivarotana any an-kafa milaza fa manatitra any {region} (nohamarinina {date})",
+    "shop": "Fivarotana",
+    "sells": "Mivarotra",
+    "packs": "Fonosana hita",
+    "seen": "Akora hita, araka ny anaran’ny fivarotana",
+    "what": {
+      "materials": "akora fototra ho an’ny émail",
+      "frits": "fritte",
+      "oxides": "ôksida",
+      "stains": "pigment seramika (stains)",
+      "clays": "tanimanga",
+      "glazes": "émail efa vonona",
+      "kilns": "lafaoro"
+    },
+    "none": "Tsy nahita fivarotana mivarotra akora fototra ho an’ny émail izahay ao {region}.",
+    "unknown": "Mbola tsy nitady fivarotana izahay ao {region}.",
+    "choosePrompt": "Safidio ny firenenao na faritra misy anao mba hahitana ny fivarotana any."
+  },
+  "silica": {
+    "limitIn": "Fetra ao",
+    "label": "Ny fetran’ny silice ao {region}",
+    "caption": "Ny fetra any amin’ny toeram-piasana ho an’ny silice kristalinina azo fohina ao {region}, salan’isa 8 ora (nohamarinina {date})",
+    "captionControl": "Ny mari-pandrefesana ho an’ny silice kristalinina azo fohina ao amin’ny rivotry ny toeram-piasana ao {region} (nohamarinina {date})",
+    "both": "Quartz sy cristobalite",
+    "freeSilica": "Silice malalaka",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Ambaratonga mila fepetra",
+    "formula": "Fatra fanaraha-maso, izay Q ny silice malalaka ao amin’ny vovoka, amin’ny %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Fetra ho an’ny quartz azo fohina, izay Q ny silice (SiO₂) ao amin’ny vovoka, amin’ny %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, ho an’ny vovoka izay quartz manontolo",
+    "cristobaliteAll": "Cristobalite, ho an’ny vovoka izay cristobalite manontolo",
+    "allFree": "Fatra fanaraha-maso ho an’ny vovoka izay silice malalaka manontolo",
+    "bandFromTo": "Vovoka misy {from}% hatramin’ny {to}% silice malalaka (SiO₂)",
+    "bandOverTo": "Vovoka misy mihoatra ny {from}% hatramin’ny {to}% silice malalaka",
+    "bandAbove": "Vovoka misy mihoatra ny {from}% silice malalaka",
+    "untilDate": "Hatramin’ny {date}",
+    "fromDate": "Manomboka ny {date}",
+    "beforeFormula": "Fetra ho an’ny vovoka azo fohina, izay Q ny silice kristalinina ao anatiny, amin’ny %",
+    "beforeAll": "Ho an’ny vovoka izay silice kristalinina manontolo",
+    "recommended": "Tolokevitry ny {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Fetra tsy maintsy arahina araka ny lalàna.",
+      "indicative": "Fetra fanoroana: sanda torolalana, fa tsy fetra ara-dalàna.",
+      "assessment": "Mari-pitsarana fanombanana, fa tsy fetra ara-dalàna.",
+      "control": "Fatra fanaraha-maso (管理濃度): mari-pandrefesana hitsarana ny rivotry ny toeram-piasana avy amin’ny fandrefesana ao, fa tsy fetran’izay fohin’ny olona iray."
+    },
+    "setBy": "Napetraky ny <link>{law}</link>.",
+    "from": "Manan-kery manomboka ny {date} izany.",
+    "beforeSetBy": "Mandra-pahatongan’izany, ny fetra dia napetraky ny <link>{law}</link>.",
+    "lowerThanEu": "Ambany noho ny fetra tsy maintsy arahin’ny UE izay {value} mg/m³.",
+    "sameAsEu": "Mitovy amin’ny fetra tsy maintsy arahin’ny UE.",
+    "recommendedBy": "Ny {abbr} ({by}) dia manoro ity sanda ity ao amin’ny <link>{title}</link>. Tsy lalàna izany.",
+    "respirators": "Amidy araka ny sokajy ny saron-tava fiarovana vovoka eto: {everyday} ho an’ny vovoka émail, na {higher} ho an’ny fiarovana ambony kokoa (<link>ireo sokajy ofisialy</link>).",
+    "unknown": "Tsy afaka nanamarina ny fetra nasionaly ao {region} izahay. Ny fetra tsy maintsy arahin’ny UE izay {value} mg/m³ dia mihatra any amin’ny firenena mpikambana rehetra.",
+    "noData": "Mbola tsy nanamarina ny fetra ao {region} izahay.",
+    "statesLabel": "Fetra napetraky ny fanjakana ao {region}",
+    "statesCaption": "Fetra napetraky ny fanjakana sasany ho an’ny vovoka misy quartz, izay Q ny quartz ao amin’ny vovoka, amin’ny %. Tamin’ny dika mitovy navoakan’ny hafa ihany no namakianay azy, ka tsy voamarina (nohamarinina {date}).",
+    "state": "Fanjakana",
+    "respirableDust": "Vovoka azo fohina",
+    "totalDust": "Vovoka manontolo",
+    "cutOff": "Tapaka tao amin’ny dika mitovy novakianay",
+    "stateSetBy": "{area}: napetraky ny <link>{law}</link>.",
+    "agency": "Ny sampandraharaha nasionaly momba ny fiarovana any am-piasana: <link>{name}</link>.",
+    "agencySilica": "Ny <link>pejiny momba ny silice</link>.",
+    "choosePrompt": "Safidio ny firenenao na faritra misy anao mba hahitana ny fetrany."
+  },
+  "food": {
+    "rulesIn": "Fitsipika ao",
+    "label": "Fetra ho an’ny vilany sy bakoly ao {region}",
+    "caption": "Izay azon’ny zavatra voadoro avoaka amin’ny fitsapana ara-dalàna, ao {region} (nohamarinina {date})",
+    "article": "Karazan’ny zavatra",
+    "lead": "Firaka (Pb)",
+    "cadmium": "Kadmiôma (Cd)",
+    "category": {
+      "flat": "Zavatra tsy azo fenoina, na tsy lalina mihoatra ny 25 mm",
+      "fillable": "Zavatra hafa azo fenoina",
+      "cooking": "Fitaovana fandrahoana na inona na inona habeny, ary fitoeram-panangonana sy fitahirizana mihoatra ny 3 L",
+      "rimBand": "Ny molotry ny zavatra fisotroana: fehy 2 cm, ao anatiny sy ivelany",
+      "rimArticle": "Ny molotry ny zavatra fisotroana: fehy 20 mm eo ivelan’ny sisiny ambony, isaky ny zavatra",
+      "flatware": "Lovia fisaka, tsy lalina mihoatra ny 25 mm",
+      "smallHollow": "Fitoerana lalina kely, latsaky ny 1.1 L, ankoatra ny kaopy sy mug",
+      "cups": "Kaopy sy mug",
+      "largeHollow": "Fitoerana lalina lehibe, 1.1 L na mihoatra, ankoatra ny siny fandrosoana",
+      "pitchers": "Siny fandrosoana",
+      "auSmall": "Kaopy, mug, siny, vilia baolina, tsinay dite ary kojakoja fihinana latsaky ny 1100 mL",
+      "auLarge": "Toy izany koa, 1100 mL na mihoatra",
+      "auPlates": "Lovia fisaka, lovia kely ary kojakoja fihinana mitovy aminy",
+      "auCooking": "Fitaovana fandrahoana",
+      "jpFlat": "Zavatra tsy azo fenoina, na latsaky ny 2.5 cm ny halalin’ny atiny",
+      "jpSmall": "Zavatra hafa latsaky ny 1.1 L, tsy natao handrahoana",
+      "jpLarge": "Zavatra hafa manomboka amin’ny 1.1 L ka latsaky ny 3 L, tsy natao handrahoana",
+      "jpStorage": "Zavatra hafa 3 L na mihoatra, tsy natao handrahoana",
+      "jpCooking": "Fitaovana fandrahoana, lalina 2.5 cm na mihoatra",
+      "krFlat": "Zavatra tsy azo fenoina, na latsaky ny 2.5 cm ny halaliny",
+      "krSmall": "Zavatra hafa azo fenoina, latsaky ny 1.1 L",
+      "krMedium": "Zavatra hafa azo fenoina, manomboka amin’ny 1.1 L ka latsaky ny 3 L",
+      "krStorage": "Zavatra hafa azo fenoina, 3 L na mihoatra",
+      "krCooking": "Fitaovana fandrahoana, hanafanana sakafo",
+      "twFlat": "Zavatra tsy azo fenoina, na tsy mihoatra ny 2.5 cm ny halaliny",
+      "twSmall": "Zavatra lalina mihoatra ny 2.5 cm, hatramin’ny 1.1 L",
+      "twLarge": "Zavatra lalina mihoatra ny 2.5 cm, mihoatra ny 1.1 L",
+      "myFlat": "Lovia fisaka",
+      "mySmall": "Fitoerana lalina kely",
+      "myLarge": "Fitoerana lalina lehibe",
+      "myCooking": "Fitaovana fandrahoana",
+      "idFlat": "Zavatra tsy mihoatra ny 25 mm ny halalin’ny atiny",
+      "idSmall": "Zavatra lalina mihoatra ny 25 mm ny atiny, latsaky ny 1100 mL",
+      "idLarge": "Zavatra lalina mihoatra ny 25 mm ny atiny, 1100 mL na mihoatra",
+      "thFlat": "Zavatra tsy mihoatra ny 25 mm ny halaliny",
+      "thSmall": "Zavatra lalina mihoatra ny 25 mm, latsaky ny 1.1 L",
+      "thLarge": "Zavatra lalina mihoatra ny 25 mm, 1.1 L na mihoatra",
+      "thInfant": "Fitoeran-tsakafo ho an’ny zazakely hatramin’ny 12 volana",
+      "thCooking": "Fitaovana fandrahoana, natao hahatanty ny hafanan’ny fandrahoana",
+      "vnFlat": "Zavatra marivo, hitahirizana na handrahoana sakafo",
+      "vnSmall": "Zavatra lalina hitahirizana sakafo, latsaky ny 1100 mL",
+      "vnMedium": "Zavatra lalina hitahirizana sakafo, manomboka amin’ny 1100 mL ka latsaky ny 3000 mL",
+      "vnStorage": "Zavatra lalina hitahirizana sakafo, 3000 mL na mihoatra",
+      "vnCooking": "Zavatra lalina handrahoana",
+      "vnCups": "Kaopy sy vilia baolina kely",
+      "cnFlat": "Lovia fisaka, lalina 25 mm na latsaka",
+      "cnSmall": "Fitoerana lalina kely, latsaky ny 1.1 L, ankoatra ny kaopy",
+      "cnLarge": "Fitoerana lalina lehibe, manomboka amin’ny 1.1 L ka latsaky ny 3 L",
+      "cnStorage": "Siny fitahirizana, 3 L na mihoatra",
+      "cnCups": "Kaopy, ho an’ny rano na zava-pisotro",
+      "cnCooking": "Fitaovana fandrahoana, hanafanana sakafo",
+      "eaeuLarge": "Fitoerana lalina lehibe, 1.1 L na mihoatra",
+      "eaeuStorage": "Fitaovana fitahirizana lalina"
+    },
+    "judged": {
+      "average": "salan’isan’ny zavatra 6",
+      "each": "na iray amin’ireo 6 aza",
+      "averageOf": "salan’isan’ny zavatra {count}",
+      "eachOf": "na iray amin’ireo {count} aza"
+    },
+    "euRules": "Mihatra eto ny fitsipiky ny UE.",
+    "law": "Napetraky ny <link>{law}</link>.",
+    "inForce": "Manan-kery manomboka ny {date}.",
+    "atMost": "Mandalo ny fitsapana ny zavatra iray raha tsy mamoaka mihoatra ny fetra: milaza hoe \"raha be indrindra\" ny lalàna.",
+    "ppm": "Ny ppm eto dia miligrama isaky ny litatry ny rano fitsapana (mg/L).",
+    "unknown": "Mbola tsy nanamarina ny fitsipika ao {region} izahay.",
+    "none": "Tsy misy lalàna ao {region} mametraka fetra ho an’ny firaka sy kadmiôma azon’ny zavatra voadoro avoaka (nohamarinina {date}).",
+    "noneSource": "Loharano: <link>{law}</link>.",
+    "choosePrompt": "Safidio ny firenenao na faritra misy anao mba hahitana ny fitsipika any."
+  },
+  "equivalents": {
+    "buyingIn": "Mividy ao amin’ny",
+    "label": "{library, select, US {Solony amidy ao Etazonia} UK {Solony amidy ao amin’ny Fanjakana Mitambatra} EU {Solony amidy ao amin’ny Vondrona Eoropeanina} JP {Solony amidy ao Japana} other {Solony amidy ao Aostralia sy Nouvelle-Zélande}}",
+    "caption": "{library, select, US {Akora tsy amidy ao Etazonia, samy miaraka amin’izay akaiky indrindra amidy any} UK {Akora tsy amidy ao amin’ny Fanjakana Mitambatra, samy miaraka amin’izay akaiky indrindra amidy any} EU {Akora tsy amidy ao amin’ny Vondrona Eoropeanina, samy miaraka amin’izay akaiky indrindra amidy any} JP {Akora tsy amidy ao Japana, samy miaraka amin’izay akaiky indrindra amidy any} other {Akora tsy amidy ao Aostralia sy Nouvelle-Zélande, samy miaraka amin’izay akaiky indrindra amidy any}}",
+    "material": "Ao amin’ny recette",
+    "soldIn": "Amidy ao amin’ny",
+    "closest": "{library, select, US {Akaiky indrindra amidy ao Etazonia} UK {Akaiky indrindra amidy ao amin’ny Fanjakana Mitambatra} EU {Akaiky indrindra amidy ao amin’ny Vondrona Eoropeanina} JP {Akaiky indrindra amidy ao Japana} other {Akaiky indrindra amidy ao Aostralia sy Nouvelle-Zélande}}",
+    "apart": "misy elanelana {grams} g isaky ny 100 g",
+    "noneClose": "Tsy misy ao anatin’ny 15 g isaky ny 100 g: ampitahao amin’ny simia.",
+    "loading": "Maka ny tahiry…",
+    "failed": "Tsy azo nosokafana ny tahiry. Andramo indray any aoriana.",
+    "choosePrompt": "Safidio ny firenenao na faritra misy anao mba hahitana izay amidy any."
+  },
+  "stull": {
+    "title": "Tabilao Stull: silice manoloana ny alumine ao amin’ny raikipohy UMF",
+    "regions": {
+      "unfused": "tsy nitsonika",
+      "matte": "mat",
+      "semi-matte": "somary mat",
+      "bright": "mangirana",
+      "underfired": "tsy ampy hafanana",
+      "crazed": "vakivaky madinika (crazed)"
+    },
+    "keyBright": "Tsipika mitetebo: toerana nangirana indrindra ny émail-n’i Stull.",
+    "keyCrazed": "Tsipika mifampiditra: toerana nahitana vakivaky madinika.",
+    "note": "Torolalana fa tsy faminaniana. R. T. Stull (Transactions of the American Ceramic Society, 1912) dia nandoro teo amin’ny kôna 11 teo ho eo niaraka tamin’ny mpampiempo raikitra amin’ny 0.3 K₂O sy 0.7 CaO; manova ireo faritra ny mpampiempo sy fandoroana hafa, ary ny émail mat satria tsy ampy hafanana ihany dia mbola mety hiseho ao amin’ny faritra mangirana. Ny faritra dia araka ny fanaovan’ny Glazy azy.",
+    "inGuide": "Silice (SiO₂) mitsivalana, manomboka eo amin’ny 1 ka hatramin’ny 7, ary alumine (Al₂O₃) mitsangana, manomboka amin’ny 0 ka hatramin’ny 1, samy avy amin’ny raikipohy UMF. Mivelatra avy eo ankavia ny fizarana: tsy nitsonika eo ambony havia, avy eo mat, avy eo somary mat. Ny faritra tsy misy aloka eo ankavanany dia mangirana, ary ny tsipika mitetebo ao anatiny no toerana nangirana indrindra ny émail-n’i Stull. Ny tsy ampy hafanana dia eo ambany havanana, misy alumine kely sy silice betsaka. Ny tsipika mifampiditra, ambany eo amin’ny tabilao sy eo amin’ny sisiny havia, dia toerana nahitana vakivaky madinika tamin’ny fitsapany."
+  }
+}

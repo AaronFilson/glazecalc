@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Mot de passe na yo ya Glazecalc ebongwanaki",
+    "text": "Mot de passe ya compte Glazecalc {account} ebongwanaki sikoyo, mpe aparɛyi nyɔnsɔ oyo ekɔtaki ebimisami.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "E-mail ya sika esɛngamaki mpo na compte na yo ya Glazecalc",
+    "text": "Bobongoli ya e-mail esɛngamaki sikoyo na compte Glazecalc {account}. Lien mɔkɔ etindamaki na adɛlɛsi ya sika, mpe mbongwana esalemaka kaka ntango lien wana efungwami.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, moto mosusu akoki koyeba mot de passe na yo: zongisa yango ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Ndimisa e-mail na yo ya sika mpo na Glazecalc",
+    "text": "Moto mɔkɔ (tolikyi ezali yo) asɛngaki kosalela {account} lokola e-mail mpo na compte na ye ya Glazecalc.\n\nMpo na kosala mbongwana yango, fungola lien oyo na kati ya ngonga {hours}:\n\n{link}\n\nLien esalaka mbala mɔkɔ, mpe aparɛyi nyɔnsɔ oyo ekɔtaki ekobimisama. Soki osɛngaki oyo te, tika e-mail oyo; eloko mɔkɔ ekobongwana te.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "kotuna ata mbala mɔkɔ te. Mbongwana uta na ba-apps mpe ba-jetons d’accès esalemaka mbala mɔkɔ",
+    "removals": "kotuna kaka liboso ya kolongola: kokende na makomi na Corbeille, to kolongola eloko na biloko oyo ozali na yango na mabɔkɔ. Mbongwana mosusu uta na ba-apps mpe ba-jetons d’accès esalemaka mbala mɔkɔ"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc etunaka sikoyo moke liboso ba-apps ebongola makomi na yo",
+    "text": "Ndimisa liboso ya mbongwana, na compte Glazecalc {account}, etyamaki sikoyo na: {choice}.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Okoki komona mpe kobongola yango na Ba-apps oyo ekangisami na {page}\n\nSoki te, zongisa yango kuna, longola app to jeton nyɔnsɔ oyo oyebi te, mpe zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "App mɔkɔ ekangisamaki na compte na yo ya Glazecalc",
+    "opening": "App mɔkɔ ekangisamaki na compte Glazecalc {account} mokolo ya {date} na ngonga {time} (UTC).\n\n",
+    "named": "App: \"{name}\"\n",
+    "checked": "Adɛlɛsi na yango, etalami na Glazecalc: {host}\n",
+    "selfDescribed": "Emikomaki yango moko, yango wana kombo na yango ezali kaka oyo elobi mpo na yango moko.\n",
+    "answerAt": "Ezwaka eyano na: {host}\n",
+    "loopback": "Ezwaka eyano na ordinatɛrɛ esika ekangisamaki uta ({host}).\n",
+    "read": "\nEkoki kotanga ba-recettes, kaye, biloko, biloko na mabɔkɔ mpe ba-paramètres oyo ebombami na compte. Ekoki kobongola eloko mɔkɔ te.\n\n",
+    "write": "\nEkoki kotanga ba-recettes, kaye, biloko, biloko na mabɔkɔ mpe ba-paramètres oyo ebombami na compte, mpe mpo na mikolo {days} ekoki mpe kobongola yango: kosala mpe kobongola makomi, mpe komema yango na Corbeille. Mbongwana mɔkɔ na mɔkɔ ebombaka lolenge ya kala ya likomi yango, mpo okoka kozongisa yango na site.\n\n",
+    "closing": "Soki ezalaki yo, eloko mosusu ya kosala ezali te. Okoki komona oyo esalaka mpe kolongola yango na {page}\n\nSoki te, longola yango kuna mpe zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Compte na yo ya Glazecalc elimwisamaki",
+    "text": "Compte Glazecalc {account} elimwisamaki, elongo na nyɔnsɔ oyo ebombamaki na kati: ba-recettes, biloko, makomi ya kotumba, ba-notes mpe ba-paramètres. Ekoki kozongisama te.\n\nBa-kopi na kati ya ba-sauvegardes ya site elimwisamaka ntango ba-sauvegardes yango esili ntango, na kati ya mikolo {days}.\n\nOkoki kosala compte ya sika ntango nyɔnsɔ.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "app ya bosemboli (authenticator)",
+    "passkey": "passkey \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "Etape ya kokɔta ebakisamaki na compte na yo ya Glazecalc",
+    "text": "Oyo ebakisamaki sikoyo na compte Glazecalc {account} lokola etape ya mibale mpo na kokɔta: {method}.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Bomba ba-codes na yo ya kozongisa na esika ya malamu. Soki te, moto mosusu akoki koyeba mot de passe na yo: zongisa yango ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Kokɔta ya ba-etapes mibale na compte na yo ya Glazecalc ekokangama",
+    "text": "Moto mɔkɔ asɛngaki ete kokɔta ya ba-etapes mibale ekangama na compte Glazecalc {account}, mpamba te app ya bosemboli, passkey mpe code ya kozongisa nyɔnsɔ mpo na yango ebungaki.\n\nKokɔta ya ba-etapes mibale ekokangama mokolo ya {date} soki okomeli privacy@glazecalcapp.com liboso ya mokolo wana te. Nsima na yango, compte ekoki kokɔtama kaka na mot de passe na yango.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, komela privacy@glazecalcapp.com sikoyo, mpe zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Kokɔta ya ba-etapes mibale ekangamaki na compte na yo ya Glazecalc",
+    "text": "Kokɔta ya ba-etapes mibale ekangamaki sikoyo na compte Glazecalc {account}: app ya bosemboli, passkey mpe code ya kozongisa nyɔnsɔ elongolamaki, mpe aparɛyi nyɔnsɔ oyo ekɔtaki ebimisami. Kokɔta esɛngaka sikoyo kaka mot de passe.\n\nOkoki kofungola lisusu kokɔta ya ba-etapes mibale na lokasa ya compte na yo. Soki osɛngaki oyo te, zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Etape ya kokɔta elongolamaki na compte na yo ya Glazecalc",
+    "text": "Oyo elongolamaki sikoyo na compte Glazecalc {account} lokola etape ya mibale mpo na kokɔta: {method}. Soki ezalaki ya nsuka, kokɔta esɛngaka sikoyo kaka mot de passe.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Nzela ya sika ya kokɔta ebakisamaki na compte na yo ya Glazecalc",
+    "text": "Okoki sikoyo kokɔta na compte Glazecalc {account} na {provider}.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, longola bokangisi na yango na lokasa ya compte na yo na {page} mpe zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Nzela ya kokɔta elongolamaki na compte na yo ya Glazecalc",
+    "text": "{provider} elongolamaki na compte Glazecalc {account}, mpe ekoki lisusu kosalelama te mpo na kokɔta na yango.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, moto mosusu akoki kozala kokɔta na compte na yo: zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Ba-codes ya kozongisa ya sika mpo na compte na yo ya Glazecalc",
+    "text": "Ba-codes ya kozongisa ya sika esalamaki sikoyo mpo na compte Glazecalc {account}. Ba-codes ya kala esalaka lisusu te.\n\nSoki ezalaki yo, bomba ba-codes ya sika na esika ya malamu. Soki te, zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Code ya kozongisa esalelamaki na compte na yo ya Glazecalc",
+    "text": "Mɔkɔ ya ba-codes ya kozongisa mpo na compte Glazecalc {account} esalelamaki sikoyo, yango wana ekosala lisusu te. Ba-codes oyo esalelami naino te etikali: {left}. Okoki kosala ba-codes ya sika na lokasa ya compte na yo: {page}\n\nSoki ezalaki yo te, moto mosusu akoki kozala na mot de passe mpe ba-codes na yo: zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Zongisa mot de passe na yo ya Glazecalc ya sika",
+    "text": "Moto mɔkɔ (tolikyi ezali yo) asɛngaki kozongisa mot de passe ya sika mpo na compte Glazecalc {account}.\n\nMpo na kopona mot de passe ya sika, fungola lien oyo na kati ya miniti {minutes}:\n\n{link}\n\nLien esalaka mbala mɔkɔ. Soki osɛngaki oyo te, tika e-mail oyo; mot de passe na yo ekotikala ndenge mɔkɔ.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Mot de passe na yo ya Glazecalc ebongwanaki",
+    "opening": "Mot de passe ya compte Glazecalc {account} ezongisamaki ya sika sikoyo, mpe aparɛyi nyɔnsɔ oyo ekɔtaki ebimisami.\n\n",
+    "stopped": "Soki ntango mosusu moto mosusu azalaki na mot de passe ya kala, bozongisi yango ekangaki mpe oyo:\n\n",
+    "tokens": "- Ba-jetons d’accès mpe ba-apps oyo ekangisami oyo ekokaki kokóma na mosala na yo ebombami ({count}). Soki ozali naino na mposa ya mɔkɔ, sala jeton ya sika na lokasa ya compte na yo na {page}\n",
+    "providers": "- Kokɔta na {providers}, oyo okoki kokangisa lisusu na lokasa ya compte na yo na {page}\n",
+    "shareLinks": "- Ba-liens oyo osalaki mpo na kokabola ba-recettes. Okoki kosala ya sika uta na recette mɔkɔ na mɔkɔ.\n",
+    "closing": "\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Moto mɔkɔ akɔtisaki mot de passe na yo ya Glazecalc kasi asilisaki kokɔta te",
+    "text": "Moto mɔkɔ akɔtisaki mot de passe ya solo mpo na compte Glazecalc {account}, kasi asilisaki etape ya mibale ya kokɔta te. Etape na yo ya mibale ekangaki ye libanda.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, moto mosusu ayebi mot de passe na yo: bongola yango mbala mɔkɔ. Okoki kozongisa yango ya sika na {forgot}\n\nNsima ya ba-codes ya mabe 10 uta na app ya bosemboli, ba-codes eboyamaka mpo na ngonga mɔkɔ; nsima ya 10 mosusu, mpo na mokolo mɔkɔ; mpe bongo mpo na pɔsɔ mɔkɔ mbala mɔkɔ na mɔkɔ. Passkey to code ya kozongisa ekobaka kosala ntango ba-codes eboyami. Kozongisa mot de passe na yo ya sika na e-mail ekangaka moto wana libanda: kokɔta nyɔnsɔ oyo abandaki esilaka, mot de passe oyo ayebi etikaka kosala, mpe ba-codes ebandaka kosala lisusu.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Jeton d’accès mɔkɔ mpo na compte na yo ya Glazecalc ekosila ntango mosika te",
+    "text": "Jeton d’accès na kombo ya \"{name}\" na compte Glazecalc {account} ekotika kosala mokolo ya {date}.\n\nSoki ozali naino kosalela yango, sala jeton ya sika liboso ya mokolo wana na {page} mpe pesa yango na mosungi to script na yo na esika ya oyo ya kala. Soki ozali kosalela yango lisusu te, eloko ya kosala ezali te.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Jeton d’accès ya sika mpo na compte na yo ya Glazecalc",
+    "text": "Jeton d’accès na kombo ya \"{name}\" esalamaki sikoyo mpo na compte Glazecalc {account}. Ekoki kotanga ba-recettes, biloko, ba-notes mpe makomi ya kotumba oyo ebombami na compte tee na {date}.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Okoki komona mpe kolongola ba-jetons na yo na {page}\n\nSoki te, longola yango kuna mpe zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Jeton d’accès ya sika oyo ekoki kobongola makomi na yo ya Glazecalc",
+    "text": "Jeton d’accès na kombo ya \"{name}\" esalamaki sikoyo mpo na compte Glazecalc {account}. Ekoki kotanga mpe kobongola ba-recettes, biloko, ba-notes mpe makomi ya kotumba oyo ebombami na compte, mpe komema yango na Corbeille, tee na {date}. Mbongwana mɔkɔ na mɔkɔ oyo esali ebombaka likomi ndenge ezalaki, mpo okoka kozongisa yango na site.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Okoki komona mpe kolongola ba-jetons na yo na {page}\n\nSoki te, longola yango kuna mpe zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Ndimisa e-mail na yo mpo na Glazecalc",
+    "text": "Moto mɔkɔ (tolikyi ezali yo) asalaki compte ya Glazecalc na adɛlɛsi {account}.\n\nMpo na kondimisa ete adɛlɛsi oyo ezali ya yo, fungola lien oyo na kati ya ngonga {hours}:\n\n{link}\n\nLien esalaka mbala mɔkɔ. Soki osalaki compte te, tika e-mail oyo; eloko mosusu te ekotindamela yo soki osɛngi yango te.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

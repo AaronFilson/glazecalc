@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Buku oyo elakisami mpo na kotumba na ba-cônes, ndenge etyami na Paramètres.",
+    "temperature": "Buku oyo elakisami mpo na kotumba na mɔlunge, ndenge etyami na Paramètres.",
+    "showTemperature": "Lakisa yango mpo na kotumba na mɔlunge",
+    "showCones": "Lakisa yango mpo na kotumba na ba-cônes",
+    "sk": "Buku oyo elakisami mpo na kotumba na ba-cônes SK (JIS R 8101), ndenge etyami na Paramètres.",
+    "showSk": "Lakisa yango mpo na kotumba na ba-cônes SK (JIS R 8101)",
+    "showOrton": "Lakisa yango mpo na kotumba na ba-cônes Orton"
+  },
+  "notTranslated": "Buku oyo ebongolami naino te, yango wana elakisami na Angelezɛ.",
+  "sectionInEnglish": "Eteni oyo ebongwanaki uta ebongolamaki, yango wana elakisami na Angelezɛ tee ntango libongoli na yango ekobongisama.",
+  "list": {
+    "title": "Babuku ya kolakisa",
+    "lead": "Babuku ya maloba ya pɛtɛɛ mpo na basali-mbɛki ya sika: uta na nini ezali émail tee na kotumba yango, mpe kobatela bato nyɔnsɔ na nzela.",
+    "note": "Babuku oyo esangisaka oyo basali, ba-agences ya bobateli mpe basali-mbɛki ya mayele babimisaka, elongo na bisika euti na nsuka ya mɔkɔ na mɔkɔ. Ezali ebandeli, kasi ekoki te kokitana mikanda ya bobateli (SDS) ya biloko na yo, buku ya four na yo to mibeko ya mboka na yo.",
+    "glazingBasics": {
+      "title": "Makambo ya ebandeli ya émail",
+      "text": "Oyo émail esalami na yango, ndenge enyangwaka, mpe liloba nyɔnsɔ okokutana na yango na recette to na saki, elimbolami."
+    },
+    "makingAGlaze": {
+      "title": "Ndenge ya kosala émail",
+      "text": "Kosomba, kobomba, komeka na kilo, kosangisa mpe koyungula émail, na nsima komeka yango mpe kobomba makomi."
+    },
+    "safeMixing": {
+      "title": "Kosangisa na bokɛngi mpe mopepe ya malamu",
+      "text": "Putulu, ba-masques respiratoires, bopɛtɔ, biloko oyo esɛngi bokɛngi mingi, mpe kobimisa milinga ya four."
+    },
+    "homeSafety": {
+      "title": "Kopesa libota na yo ngɛngɛ te",
+      "text": "Mosala ya mbɛki na ndako elongo na bana mpe banyama: bobombi, putulu, four, mpe nini kosala soki eloko emelami."
+    },
+    "firing": {
+      "title": "Kotumba na four ya pɛtɛɛ",
+      "text": "Ba-cônes, ba-kiln sitters mpe ba-interrupteurs ya mabɔkɔ, elongo na manaka mpo na kotumba biscuit mpe émail."
+    },
+    "learnWithJohnBritt": {
+      "title": "Yekola na mateya ya ofele ya émail ya John Britt",
+      "text": "Mateya na ye ya video ya ofele na YouTube, eteni na eteni, elongo na babuku na biso ya kotanga mpe misala ya komeka na Glazecalc. Na Angelezɛ."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Koteya kotanga mituya ya émail",
+      "text": "Bikelasi 6 mpo na kelasi to lisanga ya boyekoli, uta na ba-tuiles triaxiales tee na formule unitaire oyo esalemi na banzela nyɔnsɔ mibale, elongo na nkasa ya mosala ya konyata."
+    }
+  },
+  "more": "Babuku mosusu",
+  "related": {
+    "heading": "Nkasa ya bokokanisi",
+    "cones": {
+      "title": "Tablo ya ba-cônes",
+      "text": "Ba-cônes Orton mpe SK elongo na mɔlunge na yango na °C mpe °F, mpe esika motuya mɔkɔ na mɔkɔ euti."
+    },
+    "materials": {
+      "title": "Biloko ya standard",
+      "text": "Eloko mɔkɔ na mɔkɔ na kati ya bibliotɛkɛ elongo na analyse ya ba-oxydes, lisungi na formule unitaire mpe makama na yango."
+    },
+    "famous": {
+      "title": "Ba-émaux eyebani mingi",
+      "text": "Ba-émaux oyo eyebani na mokili mobimba, mɔkɔ na mɔkɔ uta na biloko na yango ya bonkɔkɔ ya mboka, elongo na formule unitaire na yango mpe lolenge ya kosala yango na biloko oyo etɛkamaka esika ozali."
+    }
+  },
+  "contents": "Na lokasa oyo",
+  "poison": {
+    "numbersFor": "Ba-nimeros mpo na",
+    "choose": "Pona mboka to etuka na yo",
+    "label": "Nani ya kobenga na {region}",
+    "caption": "Nani ya kobenga na {region} (ba-nimeros etalami {date})",
+    "for": "Mpo na",
+    "call": "Benga",
+    "notes": "Bangonga mpe ba-notes",
+    "emergency": "Likambo ya mbangu: azali komiyeba te, azali kopema te, azali koningana makasi",
+    "poisonAdvice": "{who, select, children {Toli mpo na ngɛngɛ: {name} (kaka mpo na bana)} other {Toli mpo na ngɛngɛ: {name}}}",
+    "or": "to {number}",
+    "orCall": "to <link>{number}</link>",
+    "online": "Na internet: <link>{name}</link>.",
+    "poisonAdviceNone": "Toli mpo na ngɛngɛ",
+    "noLine": "Tokokaki kondimisa linya ya bato nyɔnsɔ mpo na ngɛngɛ awa te. Benga monganga na yo, to nimero ya makambo ya mbangu soki ezali mbangu.",
+    "medicalAdvice": "Toli ya monganga: {name}",
+    "animals": "Banyama: {name}",
+    "animalsNone": "Banyama",
+    "vet": "Benga monganga na yo ya banyama.",
+    "checkedOn": "Etalami mokolo ya:",
+    "choosePrompt": "Pona mboka to etuka na yo mpo na komona nani ya kobenga kuna.",
+    "ministry": "Lokasa ya ministère ya bokolongono: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz na pinte impériale mɔkɔ ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Bamagazini na",
+    "label": "Bamagazini na {region}",
+    "caption": "Bamagazini mosusu oyo etɛkaka biloko ya ebandeli ya émail na {region} (etalami {date})",
+    "nearbyCaption": "Bamagazini na bisika mosusu oyo elobaka etindaka na {region} (etalami {date})",
+    "shop": "Magazini",
+    "sells": "Etɛkaka",
+    "packs": "Basaki emonani",
+    "seen": "Biloko emonani, na bankombo ya magazini",
+    "what": {
+      "materials": "biloko ya ebandeli ya émail",
+      "frits": "ba-frittes",
+      "oxides": "ba-oxydes",
+      "stains": "ba-stains",
+      "clays": "mabele ya lima",
+      "glazes": "ba-émaux oyo esilaki kosalama",
+      "kilns": "ba-fours"
+    },
+    "none": "Tomonaki magazini mɔkɔ te oyo etɛkaka biloko ya ebandeli ya émail na {region}.",
+    "unknown": "Toluki naino bamagazini na {region} te.",
+    "choosePrompt": "Pona mboka to etuka na yo mpo na komona bamagazini kuna."
+  },
+  "silica": {
+    "limitIn": "Ndelo na",
+    "label": "Ndelo ya silice na {region}",
+    "caption": "Ndelo na esika ya mosala mpo na silice cristalline respirable na {region}, katikati ya ngonga 8 (etalami {date})",
+    "captionControl": "Emekeli mpo na silice cristalline respirable na mopepe ya esika ya mosala na {region} (etalami {date})",
+    "both": "Quartz mpe cristobalite",
+    "freeSilica": "Silice libre",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Eteni ya kosala eloko",
+    "formula": "Motuya ya bokɛngɛli, esika Q ezali silice libre na kati ya putulu, na %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Ndelo mpo na quartz respirable, esika Q ezali silice (SiO₂) na kati ya putulu, na %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, mpo na putulu oyo ezali nyɔnsɔ quartz",
+    "cristobaliteAll": "Cristobalite, mpo na putulu oyo ezali nyɔnsɔ cristobalite",
+    "allFree": "Motuya ya bokɛngɛli mpo na putulu oyo ezali nyɔnsɔ silice libre",
+    "bandFromTo": "Putulu oyo ezali na {from}% tee na {to}% ya silice libre (SiO₂)",
+    "bandOverTo": "Putulu oyo eleki {from}% mpe tee na {to}% ya silice libre",
+    "bandAbove": "Putulu oyo eleki {from}% ya silice libre",
+    "untilDate": "Tee na {date}",
+    "fromDate": "Uta {date}",
+    "beforeFormula": "Ndelo mpo na putulu oyo epɛmamaka, esika Q ezali silice cristalline na kati na yango, na %",
+    "beforeAll": "Mpo na putulu oyo ezali nyɔnsɔ silice cristalline",
+    "recommended": "Epesamaki toli na {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Ndelo ya makasi ya mobeko.",
+      "indicative": "Ndelo ya kolakisa: motuya ya litambwisi, kasi ndelo ya makasi ya mobeko te.",
+      "assessment": "Mobeko ya bomeki, kasi ndelo ya makasi ya mobeko te.",
+      "control": "Motuya ya bokɛngɛli (管理濃度): emekeli mpo na kosambisa mopepe ya esika ya mosala uta na bamekano kuna, kasi te ndelo ya oyo moto mɔkɔ apɛmaka."
+    },
+    "setBy": "Etyami na <link>{law}</link>.",
+    "from": "Esalelamaka uta {date}.",
+    "beforeSetBy": "Tee ntango wana, ndelo etyami na <link>{law}</link>.",
+    "lowerThanEu": "Na nse ya ndelo ya makasi ya UE ya {value} mg/m³.",
+    "sameAsEu": "Ndenge mɔkɔ na ndelo ya makasi ya UE.",
+    "recommendedBy": "{abbr} ({by}) epesaka toli ya motuya oyo na kati ya <link>{title}</link> na yango. Ezali mobeko te.",
+    "respirators": "Ba-masques ya putulu awa etɛkamaka na classe: {everyday} mpo na putulu ya émail, to {higher} mpo na bobateli mingi (<link>ba-classes ya leta</link>).",
+    "unknown": "Tokokaki kondimisa ndelo ya ekolo na {region} te. Ndelo ya makasi ya UE ya {value} mg/m³ esalelamaka na ekolo mɔkɔ na mɔkɔ oyo ezali na kati.",
+    "noData": "Tondimisi naino ndelo na {region} te.",
+    "statesLabel": "Ba-ndelo oyo etyami na bituka na {region}",
+    "statesCaption": "Ba-ndelo oyo bituka mosusu etye mpo na putulu oyo ezali na quartz, esika Q ezali quartz na kati ya putulu, na %. Totangaki yango kaka na ba-kopi oyo ebimisami na bato mosusu, yango wana endimami te (etalami {date}).",
+    "state": "Etuka",
+    "respirableDust": "Putulu oyo epɛmamaka",
+    "totalDust": "Putulu mobimba",
+    "cutOff": "Ekatanaki na kopi oyo totangaki",
+    "stateSetBy": "{area}: etyami na <link>{law}</link>.",
+    "agency": "Ebongiseli ya ekolo mpo na bobateli na mosala: <link>{name}</link>.",
+    "agencySilica": "<link>Lokasa na yango likolo ya silice</link>.",
+    "choosePrompt": "Pona mboka to etuka na yo mpo na komona ndelo na yango."
+  },
+  "food": {
+    "rulesIn": "Mibeko na",
+    "label": "Ba-ndelo mpo na mbɛki ya céramique na {region}",
+    "caption": "Oyo eloko oyo etumbami ekoki kobimisa na kati ya momekano ya mobeko, na {region} (etalami {date})",
+    "article": "Lolenge ya eloko",
+    "lead": "Mbodi (lead)",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Biloko oyo ekoki kotondisama te, to mozindo eleka 25 mm te",
+      "fillable": "Biloko mosusu oyo ekoki kotondisama",
+      "cooking": "Mbɛki ya kolamba ya bonene nyɔnsɔ, mpe bisika ya kokanga mpe kobomba oyo eleki 3 L",
+      "rimBand": "Monɔkɔ ya eloko mpo na komela: eteni ya 2 cm, na kati mpe na libanda",
+      "rimArticle": "Monɔkɔ ya eloko mpo na komela: eteni ya 20 mm na libanda ya nsɔngɛ ya likolo, mpo na eloko mɔkɔ",
+      "flatware": "Saani, mozindo eleka 25 mm te",
+      "smallHollow": "Mbɛki ya mozindo ya mike, na nse ya 1,1 L, longola bakɔpɔ mpe ba-mugs",
+      "cups": "Bakɔpɔ mpe ba-mugs",
+      "largeHollow": "Mbɛki ya mozindo ya minene, 1,1 L to koleka, longola ba-carafes",
+      "pitchers": "Ba-carafes",
+      "auSmall": "Bakɔpɔ, ba-mugs, ba-carafes, ba-bols, ba-théières mpe ba-saani mosusu na nse ya 1100 mL",
+      "auLarge": "Ndenge mɔkɔ, 1100 mL to koleka",
+      "auPlates": "Ba-saani, ba-sous-tasses mpe ba-saani ya ndenge wana",
+      "auCooking": "Mbɛki ya kolamba",
+      "jpFlat": "Biloko oyo ekoki kotondisama te, to mozindo na nse ya 2,5 cm",
+      "jpSmall": "Biloko mosusu na nse ya 1,1 L, mpo na kolamba te",
+      "jpLarge": "Biloko mosusu uta 1,1 L tee na nse ya 3 L, mpo na kolamba te",
+      "jpStorage": "Biloko mosusu ya 3 L to koleka, mpo na kolamba te",
+      "jpCooking": "Mbɛki ya kolamba, mozindo 2,5 cm to koleka",
+      "krFlat": "Biloko oyo ekoki kotondisama te, to mozindo na nse ya 2,5 cm",
+      "krSmall": "Biloko mosusu oyo ekoki kotondisama, na nse ya 1,1 L",
+      "krMedium": "Biloko mosusu oyo ekoki kotondisama, uta 1,1 L tee na nse ya 3 L",
+      "krStorage": "Biloko mosusu oyo ekoki kotondisama, 3 L to koleka",
+      "krCooking": "Mbɛki ya kolamba, mpo na koyokisa bilei mɔlunge",
+      "twFlat": "Biloko oyo ekoki kotondisama te, to mozindo eleka 2,5 cm te",
+      "twSmall": "Biloko oyo mozindo eleki 2,5 cm, tee na 1,1 L",
+      "twLarge": "Biloko oyo mozindo eleki 2,5 cm, koleka 1,1 L",
+      "myFlat": "Saani ya papata",
+      "mySmall": "Mbɛki ya mozindo ya mike",
+      "myLarge": "Mbɛki ya mozindo ya minene",
+      "myCooking": "Mbɛki ya kolamba",
+      "idFlat": "Biloko oyo mozindo na kati eleka 25 mm te",
+      "idSmall": "Biloko oyo mozindo na kati eleki 25 mm, na nse ya 1100 mL",
+      "idLarge": "Biloko oyo mozindo na kati eleki 25 mm, 1100 mL to koleka",
+      "thFlat": "Biloko oyo mozindo eleka 25 mm te",
+      "thSmall": "Biloko oyo mozindo eleki 25 mm, na nse ya 1,1 L",
+      "thLarge": "Biloko oyo mozindo eleki 25 mm, 1,1 L to koleka",
+      "thInfant": "Bisika mpo na bilei ya bana mike tee na sanza 12",
+      "thCooking": "Mbɛki ya kolamba, esalami mpo na kokanga mɔtɔ ya kolamba",
+      "vnFlat": "Biloko ya mozindo te, mpo na kokanga to kolamba bilei",
+      "vnSmall": "Biloko ya mozindo mpo na kokanga bilei, na nse ya 1100 mL",
+      "vnMedium": "Biloko ya mozindo mpo na kokanga bilei, uta 1100 mL tee na nse ya 3000 mL",
+      "vnStorage": "Biloko ya mozindo mpo na kokanga bilei, 3000 mL to koleka",
+      "vnCooking": "Biloko ya mozindo mpo na kolamba",
+      "vnCups": "Bakɔpɔ mpe ba-bols ya mike",
+      "cnFlat": "Saani ya papata, mozindo 25 mm to na nse",
+      "cnSmall": "Mbɛki ya mozindo ya mike, na nse ya 1,1 L, longola bakɔpɔ",
+      "cnLarge": "Mbɛki ya mozindo ya minene, uta 1,1 L tee na nse ya 3 L",
+      "cnStorage": "Ba-jarres ya kobomba, 3 L to koleka",
+      "cnCups": "Bakɔpɔ, mpo na mai to masanga",
+      "cnCooking": "Mbɛki ya kolamba, mpo na koyokisa bilei mɔlunge",
+      "eaeuLarge": "Mbɛki ya mozindo ya minene, 1,1 L to koleka",
+      "eaeuStorage": "Mbɛki ya mozindo ya kobomba"
+    },
+    "judged": {
+      "average": "katikati ya biloko 6",
+      "each": "mɔkɔ nyɔnsɔ na kati ya 6",
+      "averageOf": "katikati ya biloko {count}",
+      "eachOf": "mɔkɔ nyɔnsɔ na kati ya {count}"
+    },
+    "euRules": "Mibeko ya UE esalelamaka awa.",
+    "law": "Etyami na <link>{law}</link>.",
+    "inForce": "Esalelamaka uta {date}.",
+    "atMost": "Eloko elekaka soki ebimisi koleka ndelo te: mobeko elobi « koleka te ».",
+    "ppm": "ppm awa ezali milligrammes na litre mɔkɔ ya mai ya momekano (mg/L).",
+    "unknown": "Tondimisi naino mibeko na {region} te.",
+    "none": "Mobeko mɔkɔ te na {region} etyaka ba-ndelo mpo na mbodi (lead) mpe cadmium oyo eloko oyo etumbami ekoki kobimisa (etalami {date}).",
+    "noneSource": "Esika euti: <link>{law}</link>.",
+    "choosePrompt": "Pona mboka to etuka na yo mpo na komona mibeko na yango."
+  },
+  "equivalents": {
+    "buyingIn": "Kosomba na",
+    "label": "{library, select, US {Biloko oyo ekokani etɛkamaka na États-Unis} UK {Biloko oyo ekokani etɛkamaka na Royaume-Uni} EU {Biloko oyo ekokani etɛkamaka na UE} JP {Biloko oyo ekokani etɛkamaka na Japon} other {Biloko oyo ekokani etɛkamaka na Australie mpe Nouvelle-Zélande}}",
+    "caption": "{library, select, US {Biloko oyo etɛkamaka na États-Unis te, mɔkɔ na mɔkɔ elongo na oyo ebɛlɛmi mingi oyo etɛkamaka kuna} UK {Biloko oyo etɛkamaka na Royaume-Uni te, mɔkɔ na mɔkɔ elongo na oyo ebɛlɛmi mingi oyo etɛkamaka kuna} EU {Biloko oyo etɛkamaka na UE te, mɔkɔ na mɔkɔ elongo na oyo ebɛlɛmi mingi oyo etɛkamaka kuna} JP {Biloko oyo etɛkamaka na Japon te, mɔkɔ na mɔkɔ elongo na oyo ebɛlɛmi mingi oyo etɛkamaka kuna} other {Biloko oyo etɛkamaka na Australie mpe Nouvelle-Zélande te, mɔkɔ na mɔkɔ elongo na oyo ebɛlɛmi mingi oyo etɛkamaka kuna}}",
+    "material": "Na recette",
+    "soldIn": "Etɛkamaka na",
+    "closest": "{library, select, US {Oyo ebɛlɛmi mingi etɛkamaka na États-Unis} UK {Oyo ebɛlɛmi mingi etɛkamaka na Royaume-Uni} EU {Oyo ebɛlɛmi mingi etɛkamaka na UE} JP {Oyo ebɛlɛmi mingi etɛkamaka na Japon} other {Oyo ebɛlɛmi mingi etɛkamaka na Australie mpe Nouvelle-Zélande}}",
+    "apart": "ekeseni na {grams} g na 100 g",
+    "noneClose": "Eloko mɔkɔ te na kati ya 15 g na 100 g: kokanisa na chimie.",
+    "loading": "Ezali kofungola bibliotɛkɛ…",
+    "failed": "Bibliotɛkɛ ekokaki kofungwama te. Meka lisusu na nsima.",
+    "choosePrompt": "Pona mboka to etuka na yo mpo na komona oyo etɛkamaka kuna."
+  },
+  "stull": {
+    "title": "Tablo ya Stull: silice mpe alumine na kati ya formule unitaire",
+    "regions": {
+      "unfused": "enyangwi te",
+      "matte": "mat",
+      "semi-matte": "semi-mat",
+      "bright": "engɛngi",
+      "underfired": "etumbami malamu te",
+      "crazed": "tressaillé"
+    },
+    "keyBright": "Molongo ya ba-points: esika ba-émaux ya Stull engɛngaki mingi.",
+    "keyCrazed": "Mikɔlɔtɔ ya kokatisa: esika esalaki tressaillage.",
+    "note": "Litambwisi, kasi esakoli te. R. T. Stull (Transactions of the American Ceramic Society, 1912) atumbaki pene na cône 11 na ba-fondants ekangami na 0,3 K₂O mpe 0,7 CaO; ba-fondants mosusu mpe botumbi mosusu epusaka bisika, mpe émail oyo ezali mat kaka mpo etumbami malamu te ekoki kaka komonana lokola engɛngi na tablo. Bisika ezali ndenge Glazy eyemaka yango.",
+    "inGuide": "Silice (SiO₂) na bolai, uta pene na 1 tee na 7, mpe alumine (Al₂O₃) na likolo, uta 0 tee na 1, nyɔnsɔ mibale uta na formule unitaire. Bitika epanzani uta na lobɔkɔ ya mwasi: enyangwi te na likolo ya lobɔkɔ ya mwasi, na nsima mat, na nsima semi-mat. Eteni oyo ezangi elili na lobɔkɔ ya mobali ezali engɛngi, mpe molongo ya ba-points na kati ezali esika ba-émaux ya Stull engɛngaki mingi. Etumbami malamu te ezali na nse ya lobɔkɔ ya mobali, na alumine moke mpe silice mingi. Mikɔlɔtɔ ya kokatisa, na nse ya tablo mpe na ngambo na yango ya lobɔkɔ ya mwasi, ezali esika bamekano na ye esalaki tressaillage."
+  }
+}

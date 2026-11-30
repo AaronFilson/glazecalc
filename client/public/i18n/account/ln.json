@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Kota",
+    "keepHeading": "Bomba mosala na yo",
+    "signUpHeading": "Fungola compte na yo",
+    "signInLead": "Boyei malamu lisusu na kaye na yo ya émail.",
+    "keepLead": "Bomba nyɔnsɔ oyo osali lokola {name}: bakisa e-mail na yo mpe mot de passe mɔkɔ. Etikalaka ofele.",
+    "signUpLead": "Ofele. Ba-recettes, biloko mpe ba-notes na yo ebombamaka ya sekele na compte na yo.",
+    "trialNote": "Ozali na compte kala? Kokɔta ememaka oyo osali lokola {name} na kati na yango. Ozali sika awa? <signup>Fungola compte</signup> mpo na kobomba yango na esika na yango.",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "passwordHint": "Ata balɛtɛlɛ 8.",
+    "confirmation": "Ndimisa mot de passe",
+    "keepSignedIn": "Bomba ngai kokɔta na aparɛyi oyo",
+    "passwordMissing": "Kɔtisa mot de passe na yo.",
+    "createAccount": "Fungola compte",
+    "signIn": "Kota",
+    "haveAccount": "Ozali na compte kala? <signin>Kota</signin>",
+    "privacy": "E-mail na yo mpe oyo obombi esalelamaka kaka mpo na kotambwisa compte na yo, mpe ebombami epai ya Amazon Web Services na États-Unis. <privacy>Ndenge Glazecalc esimbaka ba-données na yo</privacy>",
+    "terms": "Na kofungolaka compte, ondimi <terms>Mibeko ya kosalela</terms>.",
+    "dataNotice": "Glazecalc ezali mosala ya ofele, ya polele, mpe ba-comptes ebombamaka na ba-serveurs na États-Unis. Okoki kotanga babuku ya kolakisa mpe komeka etangeli kozanga compte, to kotambwisa kopi na yo moko. Soki okofungola compte awa ezali mokano na yo moko, mpe mosala endimaka mokumba mɔkɔ te mpo na yango. <where>Esika compte na yo ebombami, mpe boponi na yo</where>",
+    "forgot": "Obosani mot de passe na yo? Zongisa yango ya sika",
+    "newHere": "Ozali sika awa? <signup>Fungola compte ya ofele</signup>",
+    "signUpFailed": "Libunga: ekokaki kofungola compte te.",
+    "signInFailed": "Libunga: ekokaki kokɔta te.",
+    "or": "to",
+    "passkeySignIn": "Kota na passkey",
+    "passkeyHint": "Passkey esalelaka elembo ya mosapi, elongi to ekangeli ya ecran na yo na esika ya mot de passe. Bakisa mɔkɔ na lokasa ya compte na yo."
+  },
+  "secondStep": {
+    "heading": "Kokɔta ya ba-etapes mibale",
+    "signingInAs": "Mot de passe na yo ezali malamu. Etape mɔkɔ mosusu mpo na kokɔta lokola {email}.",
+    "leadCode": "Fungola app na yo ya bosemboli mpe kɔtisa code oyo elakisi mpo na Glazecalc.",
+    "leadPasskey": "Salela passkey na yo mpo na kosilisa kokɔta.",
+    "leadRecovery": "Kɔtisa mɔkɔ ya ba-codes ya kozongisa oyo obombaki ntango ofungolaki kokɔta ya ba-etapes mibale. Code mɔkɔ na mɔkɔ esalaka mbala mɔkɔ.",
+    "code": "Code uta na app na yo ya bosemboli",
+    "codeHint": "Mituya {digits}. Code ya sika ebimaka ba-secondes 30 nyɔnsɔ.",
+    "codeFormat": "Kɔtisa code ya mituya {digits} uta na app na yo ya bosemboli.",
+    "recoveryCode": "Code ya kozongisa",
+    "recoveryHint": "Emonanaka lokola abcde-12345.",
+    "recoveryMissing": "Kɔtisa mɔkɔ ya ba-codes na yo ya kozongisa.",
+    "finish": "Silisa kokɔta",
+    "usePasskey": "Salela passkey",
+    "noPasskeysHere": "Navigateur oyo ekoki kosalela ba-passkeys te. Salela nzela mosusu awa na nse, to kota na aparɛyi oyo ekoki.",
+    "useRecovery": "Salela code ya kozongisa na esika na yango",
+    "useApp": "Salela app na yo ya bosemboli na esika na yango",
+    "startOver": "Banda lisusu",
+    "reloadNote": "Etape oyo ezelaka miniti {minutes}. Soki otiki to ofungoli lisusu lokasa oyo, ekosɛnga okɔtisa lisusu mot de passe na yo.",
+    "expired": "Kokɔta ezwaki ntango mingi. Kɔtisa lisusu mot de passe na yo."
+  },
+  "passkey": {
+    "cancelled": "Passkey esalelamaki te: bosɛngi eboyamaki to esilaki ntango, to aparɛyi oyo ezali na passkey mpo na Glazecalc te. Meka lisusu, to salela nzela mosusu.",
+    "registered": "Passkey oyo ezali kala na compte na yo.",
+    "browserFailed": "Navigateur oyo ekokaki kosalela passkey te. Meka lisusu, to salela nzela mosusu."
+  },
+  "forgot": {
+    "heading": "Zongisa mot de passe na yo ya sika",
+    "checkInbox": "Tala boîte na yo mpe dossier ya bosɔtɔ (spam). Soki eloko ekómi te, tala adɛlɛsi mpe sɛnga lisusu.",
+    "intro": "Kɔtisa e-mail mpo na compte na yo, mpe tokotindela yo lien mpo na kopona mot de passe ya sika.",
+    "email": "E-mail:",
+    "send": "Tinda lien ya kozongisa",
+    "back": "Zonga na kokɔta",
+    "failed": "Libunga: ekokaki kotinda e-mail ya kozongisa te. Meka lisusu."
+  },
+  "reset": {
+    "heading": "Pona mot de passe ya sika",
+    "signIn": "Kota",
+    "incomplete": "Lokasa oyo esɛngaka lien uta na e-mail ya kozongisa mot de passe, mpe oyo ezali mobimba te.",
+    "askAgain": "Sɛnga lien ya sika",
+    "password": "Mot de passe ya sika:",
+    "confirmation": "Ndimisa mot de passe ya sika:",
+    "save": "Bomba mot de passe ya sika",
+    "hint": "Ata balɛtɛlɛ 8. Aparɛyi nyɔnsɔ oyo ekɔtaki na compte ekobimisama.",
+    "failed": "Libunga: ekokaki kobongola mot de passe te. Meka lisusu.",
+    "secondStep": "Soki compte na yo esalelaka kokɔta ya ba-etapes mibale, okozala naino na mposa ya app na yo ya bosemboli, passkey to code ya kozongisa mpo na kokɔta."
+  },
+  "account": {
+    "trialTitle": "Momekano na yo",
+    "trialLead": "Ozali komeka Glazecalc lokola {name}.",
+    "keepHeading": "Bomba mosala na yo",
+    "keepText": "Momekano oyo mpe nyɔnsɔ na kati na yango elongolamaka mokolo ya {date}. Fungola compte ya ofele mpo na kobomba yango: ba-recettes, biloko mpe ba-notes na yo etikalaka ndenge ezali, mpe {name} etikalaka kombo na yo ya kolakisa.",
+    "createAccount": "Fungola compte",
+    "title": "Compte na yo",
+    "signedInAs": "Okɔti lokola {email}.",
+    "contents": "Na lokasa oyo",
+    "changeHeading": "Bongola mot de passe na yo",
+    "current": "Mot de passe ya sikoyo",
+    "currentMissing": "Kɔtisa mot de passe na yo ya sikoyo.",
+    "password": "Mot de passe ya sika",
+    "passwordHint": "Ata balɛtɛlɛ 8. Ba-aparɛyi mosusu oyo ekɔtaki na compte oyo ekobimisama.",
+    "confirmation": "Ndimisa mot de passe ya sika",
+    "change": "Bongola mot de passe",
+    "changeFailed": "Libunga: ekokaki kobongola mot de passe te. Meka lisusu.",
+    "deleteHeading": "Limwisa compte na yo",
+    "deleteText": "Oyo elongolaka compte na yo mpe nyɔnsɔ oyo obombaki: ba-recettes, biloko, babakisi, ba-notes, mikanda ya kotumba mpe toli. Ekoki kozongisama te.",
+    "deletePassword": "Mot de passe na yo, mpo na kondimisa",
+    "deletePasswordMissing": "Kɔtisa mot de passe na yo mpo na kondimisa.",
+    "delete": "Limwisa compte na ngai",
+    "deleteFailed": "Libunga: ekokaki kolimwisa compte te. Meka lisusu.",
+    "unverifiedHeading": "Ndimisa e-mail na yo",
+    "unverifiedText": "Totindaki lien na {email} ntango osalaki compte oyo. Fungola yango mpo na kondimisa ete adɛlɛsi ezali ya yo. Tee ntango wana totindaka mokanda kuna kaka ntango osɛngi, lokola kozongisa mot de passe.",
+    "resend": "Tinda lien lisusu",
+    "resendFailed": "Libunga: ekokaki kotinda lien te. Meka lisusu.",
+    "emailHeading": "Bongola e-mail na yo",
+    "emailText": "Totindaka lien na adɛlɛsi ya sika, mpe e-mail na yo ebongwanaka ntango ofungoli yango. Toyebisaka mpe adɛlɛsi na yo ya sikoyo. Aparɛyi nyɔnsɔ oyo ekɔtaki na compte oyo ekobimisama.",
+    "newEmail": "E-mail ya sika",
+    "emailPassword": "Mot de passe na yo, mpo na kondimisa",
+    "emailSend": "Tinda lien",
+    "emailFailed": "Libunga: ekokaki kotinda lien te. Meka lisusu.",
+    "signOutHeading": "Bima bisika nyɔnsɔ",
+    "signOutText": "Ebimisaka yo na aparɛyi nyɔnsɔ, oyo mpe na kati, mpe esukisaka ba-jetons d’accès na yo mpe ba-liens na yo ya kokabola. Salela yango soki obungisi aparɛyi to okanisi moto mosusu azali na kokɔta na yo.",
+    "signOutButton": "Bima bisika nyɔnsɔ",
+    "signOutFailed": "Libunga: ekokaki kobima te. Meka lisusu.",
+    "confirmStep": "Kokɔta ya ba-etapes mibale efungwami, yango wana ndimisa ete ezali yo: mot de passe na yo mpe etape ya mibale."
+  },
+  "mfa": {
+    "heading": "Kokɔta ya ba-etapes mibale",
+    "intro": "Sɛnga etape ya mibale ntango okɔti, elongo na mot de passe na yo: code uta na app ya bosemboli, to passkey. Bongo moto oyo ayekoli mot de passe na yo akoki kaka kokɔta te.",
+    "loadFailed": "Kokɔta na yo ya ba-etapes mibale ekokaki kofungwama te. Fungola lisusu lokasa.",
+    "on": "Kokɔta ya ba-etapes mibale efungwami.",
+    "onText": "Okɔtaka na mot de passe na yo mpe etape ya mibale, to na passkey yango moko.",
+    "off": "Kokɔta ya ba-etapes mibale ekangami.",
+    "badgeOn": "Efungwami",
+    "badgeOff": "Ekangami",
+    "offText": "Mpo na kofungola yango, tya app ya bosemboli to bakisa passkey.",
+    "confirmEmailFirst": "Ndimisa liboso e-mail na yo, awa na likolo. Tosalelaka yango mpo na koyebisa yo mbongwana ya ndenge okɔtaka, mpe mpo na kosalisa soki obungisi etape na yo ya mibale.",
+    "appHeading": "App ya bosemboli",
+    "appText": "App na telefone na yo to na mokɛngɛli na yo ya ba-mots de passe elakisaka code ya sika ba-secondes 30 nyɔnsɔ, mpo na kokɔtisa ntango okɔti.",
+    "addApp": "Tya app ya bosemboli",
+    "removeApp": "Longola app ya bosemboli",
+    "added": "Ebakisamaki mokolo ya {date}.",
+    "lastUsed": "Esalelamaki na nsuka mokolo ya {date}.",
+    "notUsed": "Esalelami naino te.",
+    "passkeysHeading": "Ba-passkeys",
+    "passkeysText": "Passkey ekɔtisaka yo na elembo ya mosapi, elongi to ekangeli ya ecran na yo, na aparɛyi oyo to na telefone na yo. Ekoki kozala etape na yo ya mibale, to kokɔtisa yo yango moko, kozanga mot de passe na yo.",
+    "noPasskeysHere": "Navigateur oyo ekoki kosala to kosalela ba-passkeys te. Meka navigateur to aparɛyi mosusu.",
+    "addPasskey": "Bakisa passkey",
+    "removePasskey": "Longola passkey",
+    "rename": "Pesa kombo mosusu",
+    "remove": "Longola",
+    "renameLabel": "Kombo ya sika mpo na \"{name}\"",
+    "saveName": "Bomba kombo",
+    "name": "Kombo mpo na passkey",
+    "nameHint": "Mpo okoka kokesenisa ba-passkeys na yo, lokola \"Ordinatɛrɛ\" to \"Telefone\".",
+    "nameCheck": "Pesa passkey kombo ya balɛtɛlɛ 1 tee na {most}.",
+    "passkeyLimit": "Ozali na ba-passkeys {most}, mingi koleka oyo compte ekoki kozala na yango. Longola mɔkɔ mpo na kobakisa mosusu.",
+    "codesTitle": "Ba-codes ya kozongisa",
+    "codesLeft": "{count, plural, one {Code ya kozongisa # na kati ya {total} etikali.} other {Ba-codes ya kozongisa # na kati ya {total} etikali.}} Soki okoki kosalela app na yo to passkey te, code ekɔtisaka yo na esika na yango. Code mɔkɔ na mɔkɔ esalaka mbala mɔkɔ.",
+    "codesLow": "Sala ba-codes ya sika noki. Soki esili mpe obungisi app mpe ba-passkeys na yo, okoki kokɔta te.",
+    "newCodes": "Sala ba-codes ya kozongisa ya sika",
+    "offHeading": "Kokanga yango",
+    "offWhat": "Kokɔta ya ba-etapes mibale etikalaka efungwami wana ozali na app ya bosemboli to passkey. Kolongola ya nsuka na yango ekangaka yango, mpe na nsima:",
+    "offPassword": "Kokɔta esɛngaka kaka mot de passe na yo, yango wana moto nyɔnsɔ oyo ayekoli yango akoki kokɔta.",
+    "offCodes": "Ba-codes na yo ya kozongisa etikaka kosala.",
+    "offSignOut": "Aparɛyi mosusu nyɔnsɔ oyo ekɔtaki na compte na yo ebimisamaka. Oyo etikalaka kokɔta.",
+    "offEmail": "Totindelaka yo e-mail ete ekangamaki.",
+    "offRemoveApp": "Kanga kokɔta ya ba-etapes mibale (elongolaka app)",
+    "offRemoveAppFirst": "Longola app, mpo na kobanda kokanga yango",
+    "offPasskeys": "{count, plural, =1 {Mpo na kokanga yango, longola passkey na yo na nse ya Ba-passkeys, awa na likolo.} one {Mpo na kokanga yango, longola ba-passkeys # na yo na nse ya Ba-passkeys, awa na likolo.} other {Mpo na kokanga yango, longola ba-passkeys # na yo na nse ya Ba-passkeys, awa na likolo.}}",
+    "offPasskeysToo": "{count, plural, =1 {Ozali mpe na passkey mɔkɔ: longola yango na nse ya Ba-passkeys, awa na likolo, elongo na app.} one {Ozali mpe na ba-passkeys #: longola yango na nse ya Ba-passkeys, awa na likolo, elongo na app.} other {Ozali mpe na ba-passkeys #: longola yango na nse ya Ba-passkeys, awa na likolo, elongo na app.}}",
+    "addAppText": "Mpo na kotya app ya bosemboli, ndimisa liboso ete ezali yo.",
+    "removeAppText": "Mpo na kolongola app ya bosemboli, ndimisa ete ezali yo.",
+    "addPasskeyText": "Pesa passkey kombo mpe ndimisa ete ezali yo. Na nsima navigateur na yo esɛngaka yo osala passkey.",
+    "removePasskeyText": "Mpo na kolongola passkey \"{name}\", ndimisa ete ezali yo.",
+    "newCodesText": "Ba-codes ya sika ekitanaka oyo ya kala, oyo etikaka kosala. Ndimisa ete ezali yo.",
+    "lastFactor": "Oyo ezali etape na yo ya mibale ya nsuka, yango wana kokɔta ya ba-etapes mibale ekangamaka mpe ba-codes na yo ya kozongisa etikaka kosala.",
+    "continue": "Koba",
+    "cancel": "Tika",
+    "password": "Mot de passe na yo",
+    "factorLegend": "Mpe etape na yo ya mibale",
+    "passkeyNext": "Navigateur na yo esɛngaka passkey na yo ntango okobi.",
+    "passkeyReadyText": "Matɔndi. Sikoyo sala passkey \"{name}\": ntango obɛti butɔ, navigateur na yo esɛngaka elembo ya mosapi, elongi to ekangeli ya ecran na yo, to telefone na yo. Soki esali te, okoki komeka lisusu mpo na miniti {minutes} kozanga kondimisa lisusu.",
+    "passkeyCreate": "Sikoyo bakisa passkey",
+    "useApp": "Salela app na yo ya bosemboli na esika na yango",
+    "usePasskey": "Salela passkey na esika na yango",
+    "useRecovery": "Salela code ya kozongisa na esika na yango",
+    "failed": "Libunga: ekokaki kosala mbongwana te. Meka lisusu.",
+    "setupHeading": "Tya app na yo ya bosemboli",
+    "setupOpen": "Fungola app na yo ya bosemboli mpe pona kobakisa compte.",
+    "setupScan": "Skana code QR oyo na app, to koma fungola.",
+    "setupTap": "Bɛta butɔ mpo na kobakisa Glazecalc na app ya bosemboli to mokɛngɛli ya ba-mots de passe na telefone oyo.",
+    "showQr": "Lakisa code QR, mpo na kotya yango na aparɛyi mosusu",
+    "setupScanOther": "Skana yango na app ya bosemboli na aparɛyi mosusu.",
+    "qrAlt": "Code QR mpo na kobakisa Glazecalc na app ya bosemboli",
+    "key": "Fungola",
+    "copyKey": "Kopia fungola",
+    "openInApp": "Bakisa na app ya bosemboli na aparɛyi oyo",
+    "clipboardNote": "Makomi oyo ekopiami ekoki kotikala na lisolo ya presse-papiers na yo mpe kokóma na ba-aparɛyi na yo mosusu. Kopia yango mbala mɔkɔ na kati ya mokɛngɛli na yo ya ba-mots de passe, na nsima pɛtɔla lisolo ya presse-papiers na yo.",
+    "setupCode": "Kɔtisa code ya mituya {digits} oyo app elakisi sikoyo mpo na Glazecalc",
+    "setupFinish": "Silisa kotya",
+    "codesHeading": "Ba-codes na yo ya kozongisa",
+    "codesText": "Bomba oyo na esika ya malamu, lokola mokɛngɛli na yo ya ba-mots de passe, to nyata yango mpe bomba yango elongo na mikanda na yo. Soki okoki kosalela app na yo to passkey te, code ekɔtisaka yo na esika na yango. Code mɔkɔ na mɔkɔ esalaka mbala mɔkɔ. Elakisami kaka sikoyo.",
+    "print": "Nyata ba-codes",
+    "printNote": "Code mɔkɔ na mɔkɔ esalaka mbala mɔkɔ. Bomba lokasa oyo na esika ya malamu.",
+    "download": "Kitisa lokola fisyɛ ya makomi",
+    "copy": "Kopia ba-codes",
+    "copied": "Ekopiami.",
+    "copyFailed": "Ekokaki kokopia te. Pona makomi mpe kopia yango.",
+    "saved": "Nabombi yango",
+    "fileTitle": "Ba-codes ya kozongisa ya Glazecalc mpo na {email}",
+    "fileNote": "Code mɔkɔ na mɔkɔ esalaka mbala mɔkɔ. Bomba fisyɛ oyo na esika ya malamu."
+  },
+  "export": {
+    "heading": "Kitisa ba-données na ngai",
+    "text": "Bomba kopi ya nyɔnsɔ oyo compte na yo ekangaka lokola fisyɛ mɔkɔ: makambo na yo, ba-paramètres, biloko na mabɔkɔ, ba-recettes, biloko, babakisi, ba-notes, mikanda ya kotumba, toli mpe corbeille. Ekɔtisaka mot de passe na yo te. Bomba fisyɛ na esika ya sekele, mpamba te ekangaka nyɔnsɔ oyo obombaki.",
+    "json": "Kitisa nyɔnsɔ (JSON)",
+    "csvText": "To bomba tableau ya ba-recettes na yo kaka to biloko na yo moko kaka, mpo na kofungola na Excel, Numbers to Sheets.",
+    "recipes": "Ba-recettes (CSV)",
+    "materials": "Biloko (CSV)"
+  },
+  "import": {
+    "heading": "Kɔtisa ba-données na ngai",
+    "text": "Mema makomi uta na fisyɛ ya ba-données ya Glazecalc (fisyɛ ya JSON uta na Kitisa ba-données na ngai) na kati ya compte oyo: uta na compte mosusu, to kopi oyo obombaki. Omonaka oyo ekangaka liboso eloko mɔkɔ ebakisama.",
+    "never": "Kaka makomi ekɔtisamaka, mpe soki oponi, ba-paramètres, ntalo mpe biloko na mabɔkɔ. Ata mbala mɔkɔ te compte, e-mail na yango, mayele ya kokɔta, ba-jetons d’accès, ba-liens ya kokabola, lisolo to corbeille.",
+    "choose": "Pona fisyɛ ya ba-données ya Glazecalc (.json)",
+    "tooBig": "Fisyɛ oyo eleki 20 MB, monene eleka oyo bokɔtisi mɔkɔ ekoki kozwa.",
+    "notJson": "Fisyɛ oyo ekoki kotangama te. Pona fisyɛ ya JSON uta na Kitisa ba-données na ngai.",
+    "previewFailed": "Ekokaki kotanga fisyɛ oyo te. Meka lisusu.",
+    "previewHeading": "Oyo fisyɛ oyo ekangaka",
+    "row": "{what}: {new} ya kobakisa, {identical} ezali awa kala (elekami), {similar} na kombo mɔkɔ lokola mɔkɔ ya yo",
+    "kinds": {
+      "recipes": "{count, plural, one {recette #} other {ba-recettes #}}",
+      "materials": "{count, plural, one {eloko #} other {biloko #}}",
+      "additives": "{count, plural, one {mobakisi #} other {babakisi #}}",
+      "firing": "{count, plural, one {mokanda ya kotumba #} other {mikanda ya kotumba #}}",
+      "notes": "{count, plural, one {likomi ya kaye #} other {makomi ya kaye #}}",
+      "advice": "{count, plural, one {toli #} other {ba-toli #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {Eloko ya recette # etangi eloko oyo ezali na kati ya fisyɛ te. Ebombaka analyse na yango, kasi ekangisami lisusu na eloko te.} other {Biloko ya recette # etangi biloko oyo ezali na kati ya fisyɛ te. Ebombaka analyse na yango, kasi ekangisami lisusu na biloko te.}}",
+      "firingLinkDropped": "{count, plural, one {Bokangisi # na mokanda ya kotumba oyo ezali na kati ya fisyɛ te etikalaki libanda.} other {Makangisi # na mikanda ya kotumba oyo ezali na kati ya fisyɛ te etikalaki libanda.}}",
+      "noteUnlinked": "{count, plural, one {Likomi ya kaye # ezali mpo na likomi oyo ezali na kati ya fisyɛ te. Ebombami lokola likomi ya mobimba.} other {Makomi ya kaye # ezali mpo na makomi oyo ezali na kati ya fisyɛ te. Ebombami lokola makomi ya mobimba.}}",
+      "keyDropped": "{count, plural, one {Ntalo to eloko na mabɔkɔ # etangi eloko oyo ezali na kati ya fisyɛ te, mpe etikalaki libanda.} other {Bantalo to biloko na mabɔkɔ # etangi biloko oyo ezali na kati ya fisyɛ te, mpe etikalaki libanda.}}"
+    },
+    "similarHeading": "Kombo mɔkɔ, makambo ekeseni",
+    "similarText": "Oyo ezali na kombo mɔkɔ na likomi oyo ozali na yango kala, kasi makambo mɔkɔ te. Pona mpo na mɔkɔ na mɔkɔ nini ya kosala.",
+    "replaceNote": "Kitana etyaka lolenge ya fisyɛ na esika ya oyo ya yo. Lolenge na yo etikalaka na lisolo ya likomi, mpo okoka kozonga na yango.",
+    "allBoth": "Bomba nyɔnsɔ mibale mpo na nyɔnsɔ",
+    "allSkip": "Leka nyɔnsɔ",
+    "allReplace": "Kitana nyɔnsɔ",
+    "choiceBoth": "Bomba nyɔnsɔ mibale",
+    "choiceSkip": "Leka",
+    "choiceReplace": "Kitana oyo ya ngai",
+    "yours": "Oyo ya yo: {title}",
+    "untitled": "Ezangi moto ya likambo",
+    "chooseEach": "Pona nini ya kosala na likomi mɔkɔ na mɔkɔ oyo ezali na kombo mɔkɔ na mɔkɔ ya yo.",
+    "optionsHeading": "Zwa mpe uta na fisyɛ",
+    "optPreferences": "{count, plural, one {paramètre #, na esika ya oyo ya ngai} other {ba-paramètres #, na esika ya oyo ya ngai}}",
+    "optPrices": "{count, plural, one {ntalo ya eloko #; ntalo ya fisyɛ elongaka mpo na eloko oyo napesi mpe ntalo} other {bantalo ya biloko #; ntalo ya fisyɛ elongaka mpo na eloko oyo napesi mpe ntalo}}",
+    "optShelf": "{count, plural, one {eloko na mabɔkɔ #, ebakisami na oyo ya ngai} other {biloko na mabɔkɔ #, ebakisami na oyo ya ngai}}",
+    "overLimit": "Oyo elingaki kobakisa makomi {count}, kasi compte na yo ezali na esika mpo na {room} mosusu. Longola makomi ndambo, to leka ndambo ya oyo.",
+    "nothingNew": "Nyɔnsɔ na kati ya fisyɛ oyo ezali awa kala.",
+    "import": "Kɔtisa",
+    "cancel": "Pona fisyɛ mosusu",
+    "importFailed": "Bokɔtisi elongi te. Eloko mɔkɔ ekɔtisamaki te. Meka lisusu.",
+    "problemRow": "{kind, select, recipes {Recette} materials {Eloko} additives {Mobakisi} firing {Mokanda ya kotumba} notes {Likomi ya kaye} advice {Toli} other {Likomi}} {number} {title}: {reason}",
+    "problemNotObject": "ezali likomi te",
+    "problemMissing": "{field} ezangi",
+    "problemInvalid": "{field} ezali malamu te",
+    "doneHeading": "Bokɔtisi esili",
+    "doneRow": "{what}: {added} ebakisami, {replaced} ekitani, {skipped} elekami",
+    "undoText": "Okoki kozongisa bokɔtisi oyo tee mokolo ya {date}. Zongisa elongolaka nyɔnsɔ oyo ebakisaki, elongo na mbongwana nyɔnsɔ oyo esalami na makomi wana uta ntango wana, mpe ezongisaka oyo ekitanaki.",
+    "undo": "Zongisa bokɔtisi oyo",
+    "undone": "Bokɔtisi ezongisami.",
+    "undoFailed": "Ekokaki kozongisa bokɔtisi te. Meka lisusu.",
+    "again": "Kɔtisa fisyɛ mosusu"
+  },
+  "trash": {
+    "heading": "Corbeille",
+    "text": "Oyo olongoli na kaye na yo ezelaka na Corbeille mikolo 30. Zongisa yango uta kuna, to limwisa yango mpo na libela.",
+    "open": "Fungola Corbeille"
+  },
+  "shared": {
+    "heading": "Ba-recettes oyo ekabolami",
+    "text": "Ba-recettes oyo okaboli na lien, oyo moto nyɔnsɔ oyo asimbi lien akoki kotanga kozanga compte. Lien elakisamaka kaka mbala mɔkɔ, ntango esalami, yango wana ekoki kolakisama awa te. Mpo na kokabola recette lisusu, sala lien ya sika na nse ya Mosusu ya recette.",
+    "since": "Ekabolami uta {date}",
+    "notesShown": "Ba-notes elakisami",
+    "notesHidden": "Ba-notes elakisami te",
+    "untitled": "Recette ezangi moto ya likambo",
+    "stop": "Tika kokabola",
+    "stopName": "Tika kokabola {name}",
+    "stopped": "{name} ekabolami lisusu te. Lien na yango esalaka lisusu te.",
+    "stopFailed": "Yango esalaki te. Meka lisusu.",
+    "fetchFailed": "Ba-recettes na yo oyo ekabolami ekokaki kofungwama te. Meka lisusu.",
+    "none": "Ozali kokabola recette mɔkɔ te."
+  },
+  "settings": {
+    "heading": "Ba-paramètres",
+    "intro": "Ebombami na compte na yo, yango wana esimbaka na aparɛyi nyɔnsɔ.",
+    "saveFailed": "Paramètre ekokaki kobombama te. Meka lisusu.",
+    "language": {
+      "legend": "Monoko",
+      "help": "Monoko ya app, babuku ya kolakisa mpe ba-e-mails na yo. Kobongola yango efungolaka lokasa oyo na monoko wana.",
+      "saved": "Ebombami: {language}."
+    },
+    "region": {
+      "legend": "Esika osalaka",
+      "none": {
+        "label": "Eponami te",
+        "saved": "Ebombami: etuka mɔkɔ te eponami; ba-paramètres ya liboso elandaka navigateur na yo."
+      },
+      "saved": "Ebombami: {region}.",
+      "help": "Biloko oyo etɛkamaka kuna, mpe ba-paramètres ya liboso mpo na mituya, mikolo, mɔlunge mpe ba-cônes awa na nse. Tee ntango oponi, elandaka monoko ya navigateur na yo."
+    },
+    "format": {
+      "legend": "Mituya mpe mikolo",
+      "auto": {
+        "label": "Lokola monoko mpe etuka na ngai",
+        "saved": "Ebombami: mituya mpe mikolo ndenge monoko mpe etuka na yo ekomaka yango."
+      },
+      "saved": "Ebombami: mituya mpe mikolo lokola na {language}.",
+      "help": "Ndenge mituya mpe mikolo ekomamaka: 12,345.6 to 12.345,6, mpe molongo ya mokolo mpe sanza."
+    },
+    "calendar": {
+      "legend": "Manaka",
+      "help": "Manaka oyo mikolo elakisamaka na kati. Mikolo oyo okomi etikalaka na manaka ya Grégorien.",
+      "gregory": {
+        "label": "Grégorien",
+        "saved": "Ebombami: mikolo elakisamaka na manaka ya Grégorien."
+      },
+      "buddhist": {
+        "label": "Ntango ya Bouddha ya Thaïlande",
+        "saved": "Ebombami: mikolo elakisamaka na ntango ya Bouddha ya Thaïlande."
+      },
+      "japanese": {
+        "label": "Ntango ya Japon",
+        "saved": "Ebombami: mikolo elakisamaka na ba-ntango ya Japon."
+      }
+    },
+    "digits": {
+      "legend": "Mituya",
+      "help": "Mituya oyo banimero elakisamaka na kati. Minoko mosusu ezalaka na oyo ya yango moko, lokola Arabe, Bengali mpe Hindi, mpe esika ozali ekataka nini ezali ya momeseno. Okoki kokoma mituya na nyɔnsɔ mibale.",
+      "auto": {
+        "label": "Ndenge ya momeseno esika ozali",
+        "saved": "Ebombami: mituya ndenge ya momeseno esika ozali."
+      },
+      "western": {
+        "label": "Mituya ya Mpoto, 0–9",
+        "saved": "Ebombami: banimero elakisamaka na mituya 0–9."
+      },
+      "native": {
+        "label": "Mituya ya monoko yango moko, esika ezali na yango",
+        "saved": "Ebombami: banimero elakisamaka na mituya ya monoko yango moko, esika ezali na yango."
+      }
+    },
+    "decimalMark": {
+      "legend": "Kokoma mituya",
+      "either": {
+        "label": "Virgule to point mpo na ba-décimales",
+        "example": "12,5 to 12.5",
+        "saved": "Ebombami: mituya ekoki kokomama na virgule to point."
+      },
+      "comma": {
+        "label": "Virgule mpo na ba-décimales",
+        "saved": "Ebombami: mituya ekomamaka na virgule mpo na ba-décimales."
+      },
+      "point": {
+        "label": "Point mpo na ba-décimales",
+        "saved": "Ebombami: mituya ekomamaka na point mpo na ba-décimales."
+      },
+      "help": "Na nyɔnsɔ mibale, motuya lokola 1.250 etangamaka ndenge mituya na yo ekomami awa na likolo."
+    },
+    "temperature": {
+      "legend": "Mɔlunge",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Ebombami: mɔlunge na °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Ebombami: mɔlunge na °F."
+      },
+      "help": "Tee ntango oponi, oyo elandaka etuka na yo: °F na États-Unis, °C na bisika mosusu."
+    },
+    "cones": {
+      "legend": "Kotumba",
+      "orton": {
+        "label": "Ba-cônes Orton",
+        "example": "cône 04, cône 6",
+        "saved": "Ebombami: kotumba tee na ba-cônes Orton."
+      },
+      "sk": {
+        "label": "Ba-cônes SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Ebombami: kotumba tee na ba-cônes SK."
+      },
+      "temperature": {
+        "label": "Mɔlunge, lokola programme ya programmateur ya four",
+        "saved": "Ebombami: kotumba na mɔlunge."
+      },
+      "help": "Tee ntango oponi, oyo elandaka etuka na yo: ba-cônes Orton na États-Unis, Royaume-Uni, Irlande, Australie mpe Nouvelle-Zélande, ba-cônes SK na Japon, mɔlunge na Mpoto mosusu."
+    },
+    "density": {
+      "legend": "Bozito ya émail",
+      "sg": {
+        "label": "Densité spécifique",
+        "saved": "Ebombami: bozito ya émail lokola densité spécifique.",
+        "example": "SG 1,45"
+      },
+      "baume": {
+        "label": "Degrés Baumé, uta na hydromètre",
+        "saved": "Ebombami: bozito ya émail na degrés Baumé."
+      },
+      "pint": {
+        "label": "Pint weight, ba-onces na pinte impériale mɔkɔ",
+        "saved": "Ebombami: bozito ya émail lokola pint weight."
+      },
+      "help": "Ndenge babuku ya kolakisa epesaka bozito ya émail. Tee ntango oponi, oyo elandaka etuka na yo: degrés Baumé na Italie mpe Japon, densité spécifique na bisika mosusu."
+    },
+    "currency": {
+      "legend": "Mbongo mpo na ntalo",
+      "help": "Ntalo oyo opesaka mpo na biloko, mpe ntalo ya batch, ezali na mbongo oyo. Kobongola yango ebongolaka te ntalo oyo opesaki kala. Tee ntango oponi, oyo elandaka etuka na yo.",
+      "saved": "Ebombami: ntalo na {currency}.",
+      "notConverted": "Ntalo na yo oyo ebombami ebongolamaki te: ezali kaka mituya oyo opesaki."
+    },
+    "theme": {
+      "legend": "Pole to molili",
+      "system": {
+        "label": "Ndenge aparɛyi oyo etyami",
+        "saved": "Ebombami: pole to molili ndenge aparɛyi mɔkɔ na mɔkɔ etyami."
+      },
+      "light": {
+        "label": "Pole",
+        "saved": "Ebombami: ntango nyɔnsɔ pole."
+      },
+      "dark": {
+        "label": "Molili",
+        "saved": "Ebombami: ntango nyɔnsɔ molili."
+      },
+      "help": "Ba-recettes oyo enyatami ezalaka ntango nyɔnsɔ moindo likolo ya mpɛmbɛ."
+    },
+    "palette": {
+      "legend": "Ba-langi",
+      "saved": "Ebombami: ba-butons mpe ba-liens ya {palette}.",
+      "help": "Mpo na ba-butons, ba-liens mpe ba-onglets, epesami kombo ya ba-émaux. Mɔkɔ na mɔkɔ ezali pɛtɛɛ kotanga na pole mpe na molili."
+    },
+    "weightUnit": {
+      "legend": "Kilo ya batch",
+      "grams": {
+        "label": "Ba-grammes",
+        "saved": "Ebombami: kilo ya batch ezali na ba-grammes."
+      },
+      "pounds": {
+        "label": "Ba-livres mpe ba-onces",
+        "saved": "Ebombami: kilo ya batch ezali na ba-livres mpe ba-onces."
+      },
+      "help": "Mpo na ba-batches oyo enyatami."
+    },
+    "gramPrecision": {
+      "legend": "Ba-grammes na ba-batches oyo enyatami",
+      "single": {
+        "label": "Tee na ya zomi ya gramme",
+        "saved": "Ebombami: ba-grammes elakisamaka tee na ya zomi."
+      },
+      "full": {
+        "label": "Bosolo mobimba",
+        "saved": "Ebombami: ba-grammes elakisamaka mobimba, tee na bisika 5 nsima ya virgule."
+      },
+      "help": "Tee na ya zomi, mituya na nse ya 10 g elakisamaka kaka tee na ya nkama (2,35 g), mpo na ba-colorants na ba-batches ya momekano ya mike."
+    },
+    "lead": {
+      "legend": "Mbodi (lead, Pb)",
+      "off": {
+        "label": "Ekangami: bakisa mbodi na recette to sɛngisa yango ata mbala mɔkɔ te",
+        "saved": "Ebombami: mbodi ebakisami na recette to esɛngisami ata mbala mɔkɔ te."
+      },
+      "on": {
+        "label": "Efungwami: biloko oyo ezali na mbodi ekoki kobakisama mpe kosɛngisama",
+        "saved": "Ebombami: biloko oyo ezali na mbodi ekoki kobakisama mpe kosɛngisama."
+      },
+      "help": "Mbodi ezali ngɛngɛ soki epɛmami to emelami mpe eyanganaka na nzoto, mpe émail ya mbodi ekoki kobimisa yango na bilei mpe masanga; botangi mɔkɔ te ekoki koloba soki eloko oyo etumbami esalaka bongo. Ntango ekangami, ba-recettes oyo ezali na mbodi kala efungwamaka kaka ndenge ezalaki.",
+      "warning": "Salela mbodi kaka lokola fritte, ata mbala mɔkɔ te lokola mbodi ya motane, ya mpɛmbɛ to ya jaune ya mibeso to litharge. Sangisa yango na mai, kopupola yango ata mbala mɔkɔ te, lata masque respiratoire mpe pɛtɔla na mai. Batela mbɛki oyo etyami émail ya mbodi mosika na bilei mpe masanga longola soki momekano ya lixiviation na laboratoire ya eloko oyo etumbami eleki malamu.",
+      "turnOn": "Fungola mbodi",
+      "keepOff": "Bomba yango ekangama"
+    },
+    "englishTerms": {
+      "legend": "Maloba ya Angelezɛ",
+      "off": {
+        "label": "Ekangami",
+        "saved": "Ebombami: maloba ya Angelezɛ te."
+      },
+      "on": {
+        "label": "Lakisa Angelezɛ nsima ya maloba ya ntina",
+        "saved": "Ebombami: Angelezɛ elakisami nsima ya maloba ya ntina."
+      },
+      "help": "Mpo na kotanga bisika euti na Angelezɛ, lokola Digitalfire, pembeni ya oyo: maloba ya ntina ezwaka Angelezɛ na yango na ba-parenthèses."
+    },
+    "notice": {
+      "legend": "Liyebisi ya libongoli",
+      "shown": {
+        "label": "Elakisami",
+        "saved": "Ebombami: liyebisi elakisami."
+      },
+      "hidden": {
+        "label": "Ebombami",
+        "saved": "Ebombami: liyebisi ebombami. Molongo mɔkɔ na yango etikalaka na babuku ya bobateli.",
+        "savedPlain": "Ebombami: liyebisi ebombami. Molongo mɔkɔ na yango etikalaka na likolo ya lokasa mɔkɔ na mɔkɔ."
+      },
+      "help": "Likebisi na likolo ya lokasa mɔkɔ na mɔkɔ oyo elobaka ebongolamaki na AI, elongo na nzela ya kosɛnga bobongisi."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Ndimisa e-mail na yo",
+    "intro": "Bɛta butɔ mpo na kondimisa adɛlɛsi oyo.",
+    "confirm": "Ndimisa",
+    "incomplete": "Lokasa oyo esɛngaka lien uta na e-mail ya kondimisa, mpe oyo ezali mobimba te.",
+    "account": "Compte na yo",
+    "signIn": "Kota",
+    "failed": "Libunga: ekokaki kondimisa adɛlɛsi te. Meka lisusu."
+  },
+  "providers": {
+    "continueGoogle": "Koba na Google",
+    "continueGithub": "Koba na GitHub",
+    "continueMicrosoft": "Kota na Microsoft",
+    "failed": "Kokɔta elongi te. Meka lisusu.",
+    "heading": "Google, GitHub mpe Microsoft",
+    "intro": "Kangisa compte ya Google, GitHub to Microsoft mpo na kokɔta na yango. Glazecalc ebombaka kaka id ya compte uta na yango, ata mbala mɔkɔ te kombo, fɔtɔ to eloko mosusu, mpe kokɔta ya ba-etapes mibale esɛngaka kaka etape na yango ya mibale.",
+    "passwordless": "Compte oyo ezali na mot de passe te. Mpo na kobongola e-mail na yo, kokɔta ya ba-etapes mibale to banzela oyo okɔtaka, to kolimwisa compte na yo, ondimisaka ete ezali yo na kokɔtaka lisusu na Google, GitHub to Microsoft, oyo okangisaki. Okoki mpe kotya mot de passe.",
+    "setPassword": "Tindela ngai lien na e-mail mpo na kotya mot de passe",
+    "setPasswordUnlinks": "Kotya mot de passe na lien oyo etindami na e-mail elongolaka mpe bokangisi ya Google, GitHub mpe Microsoft. Okoki kokangisa yango lisusu nsima.",
+    "setPasswordFailed": "Ekokaki kotinda lien te. Meka lisusu.",
+    "confirmFirst": "Ndimisa liboso e-mail na yo, na lien oyo totindaki yo, mpo na kokangisa Google, GitHub to Microsoft.",
+    "linkedOn": "Ekangisami mokolo ya {date}",
+    "notLinked": "Ekangisami te",
+    "link": "Kangisa {provider}",
+    "unlink": "Longola bokangisi ya {provider}",
+    "linkFailed": "Ekokaki kokangisa yango te. Meka lisusu.",
+    "reauthIntro": "Compte oyo ezali na mot de passe te, yango wana ndimisa ete ezali yo na kokɔtaka lisusu. Na nsima sala mbongwana na kati ya miniti 5.",
+    "reauthButton": "Kota lisusu na {provider}",
+    "reauthHeld": "Okɔtaki lisusu na {provider}. Okoki kosala mbongwana mɔkɔ kozanga mot de passe na kati ya miniti 5 oyo elandi.",
+    "reauthFirst": "Kota liboso lisusu, na mɔkɔ ya ba-butons awa na likolo.",
+    "reauthFailed": "Ekokaki kobanda kokɔta lisusu te. Meka lisusu."
+  },
+  "apps": {
+    "title": "Ba-apps oyo ekangisami",
+    "lead": "Basungi, ba-scripts mpe ba-apps oyo ekoki kokóma na makomi na yo. Tala oyo mɔkɔ na mɔkɔ esalaki, zongisa oyo ememaki na Corbeille, mpe sukisa yango ntango nyɔnsɔ olingi.",
+    "listHeading": "Ba-apps na yo oyo ekangisami mpe ba-jetons d’accès",
+    "listLabel": "Ba-apps oyo ekangisami mpe ba-jetons d’accès",
+    "makeToken": "Sala jeton d’accès",
+    "none": "Eloko mɔkɔ te ekangisami na compte na yo.",
+    "loadFailed": "Ba-apps na yo oyo ekangisami ekokaki kofungwama te. Fungola lisusu lokasa mpo na komeka lisusu.",
+    "kindToken": "Jeton d’accès",
+    "kindOauth": "App oyo ekangisami",
+    "clientHost": "Adɛlɛsi ya app: {host}",
+    "redirectHost": "Ezongisaka yo na: {host}",
+    "last90": "Na mikolo 90 oyo eleki:",
+    "nothingDone": "Ebongoli eloko mɔkɔ te na mikolo 90 oyo eleki.",
+    "count": {
+      "create": "{count, plural, one {likomi # esalami} other {makomi # esalami}}",
+      "change": "{count, plural, one {likomi # ebongwani} other {makomi # ebongwani}}",
+      "trash": "{count, plural, one {likomi # ememami na Corbeille} other {makomi # ememami na Corbeille}}",
+      "restore": "{count, plural, one {likomi # ezongisami} other {makomi # ezongisami}}",
+      "undo": "{count, plural, one {mbongwana # ezongisami} other {mbongwana # ezongisami}}"
+    },
+    "action": {
+      "create": "Esalaki",
+      "change": "Ebongolaki",
+      "trash": "Ememaki na Corbeille:",
+      "restore": "Ezongisaki:",
+      "undo": "Ezongisaki mbongwana na"
+    },
+    "show": "Lakisa makambo",
+    "hide": "Bomba makambo",
+    "showNamed": "Lakisa makambo ya {name}",
+    "hideNamed": "Bomba makambo ya {name}",
+    "loading": "Ezali kofungwama...",
+    "detailFailed": "Makambo ekokaki kofungwama te. Meka lisusu.",
+    "movedHeading": "Ememami na Corbeille",
+    "movedNone": "Eloko mɔkɔ te oyo ememaki ezali naino na Corbeille.",
+    "putAllBack": "Zongisa nyɔnsɔ",
+    "activityHeading": "Oyo esalaki",
+    "activityNone": "Eloko mɔkɔ te na mikolo 90 oyo eleki.",
+    "older": "Lakisa ya kala koleka",
+    "revokeQuestion": "Kolongola {name}? Etikaka kosala mbala mɔkɔ.",
+    "revokeYes": "Iyo, longola",
+    "revokeAll": "Longola nyɔnsɔ",
+    "revokeAllQuestion": "{count, plural, one {Kolongola bokangisi # oyo ezali naino kosala?} other {Kolongola makangisi nyɔnsɔ # oyo ezali naino kosala?}} Etikaka kosala mbala mɔkɔ.",
+    "revokeFailed": "Libunga: ekokaki kolongola te. Meka lisusu.",
+    "restoreFailed": "Libunga: ekokaki kozongisa makomi te. Meka lisusu.",
+    "selfDescribed": "emikomaki yango moko",
+    "selfDescribedNote": "Emikomaki yango moko, yango wana kombo na yango ezali kaka oyo elobi mpo na yango moko.",
+    "confirm": {
+      "heading": "Ndimisa liboso ya mbongwana",
+      "intro": "Pona soki mbongwana uta na mosungi, app to jeton d’accès ezelaka tee ntango ondimi yango awa, ntango okɔti. Eloko mɔkɔ te oyo esɛngi ebongwanaka tee ntango osali bongo.",
+      "off": "Kotuna ata mbala mɔkɔ te",
+      "offHint": "Mbongwana esalemaka mbala mɔkɔ. Mɔkɔ na mɔkɔ ebombaka likomi ndenge ezalaki, mpo okoka kozongisa yango, mpe oyo app mɔkɔ na mɔkɔ esalaki elakisami awa na nse.",
+      "removals": "Kotuna liboso ya bolongoli",
+      "removalsHintSite": "Komema likomi na Corbeille, kolongola eloko na biloko oyo ozali na yango na mabɔkɔ, to kolongola mokanda ya kotumba na recette ezelaka ndingisa na yo na site web oyo.",
+      "all": "Kotuna liboso ya mbongwana nyɔnsɔ",
+      "allHint": "Likomi nyɔnsɔ ya sika, mbongwana, kozongisa mpe bolongoli ezelaka ndingisa na yo na site web oyo.",
+      "how": "Mbongwana oyo ezali kozela ezalaka na lokasa na yango moko, oyo mosungi to script epesaka yo lien na yango. Ezelaka miniti 30, na nsima eloko mɔkɔ ebongwanaka te. Jeton d’accès oyo esalami na \"Mbongwana uta na jeton oyo esɛngaka kondimisa te\" etunamaka ata mbala mɔkɔ te.",
+      "exempt": "Mbongwana na yango esɛngaka kondimisa te.",
+      "saveFailed": "Libunga: boponi na yo ekokaki kobombama te. Meka lisusu."
+    }
+  },
+  "connect": {
+    "title": "Kangisa app na compte na yo",
+    "loading": "Ezali kofungwama...",
+    "loadFailed": "Bosɛngi oyo ya kokangisa app ekokaki kofungwama te. Fungola lisusu lokasa, to banda lisusu na kati ya app.",
+    "answerFailed": "Libunga: eyano na yo ekokaki kotindama te. Meka lisusu.",
+    "toAccount": "Kende na compte na yo",
+    "asking": "App oyo ezali kosɛnga kokangisama na compte na yo ya Glazecalc:",
+    "noName": "App ezangi kombo",
+    "selfDescribed": "emikomaki yango moko",
+    "selfDescribedNote": "Emikomaki yango moko, yango wana kombo oyo ezali kaka oyo elobi mpo na yango moko. Glazecalc etali yango te.",
+    "account": "Okɔti lokola {email}",
+    "appAddress": "Adɛlɛsi ya app",
+    "checked": "(etalami na Glazecalc)",
+    "answerTo": "Esika eyano na yo ekendaka",
+    "ownComputer": "Ordinatɛrɛ na yo moko",
+    "appOnDevice": "App mɔkɔ na aparɛyi na yo oyo efungolaka ba-liens {scheme}",
+    "loopbackWarning": "App oyo ezwaka eyano na ordinatɛrɛ na yo moko. Pesa yango nzela kaka soki obandaki oyo yo moko, na ordinatɛrɛ oyo, sikoyo.",
+    "loopbackWriteWarning": "Esɛngaka mpe kobongola makomi na yo: programme nyɔnsɔ na ordinatɛrɛ oyo oyo elokɔtaka eyano ekoki bongo kobongola yango.",
+    "appSchemeWarning": "Eyano ekendaka na app nyɔnsɔ na aparɛyi na yo oyo efungolaka ba-liens {scheme}. Eteni mosusu ya adɛlɛsi wana etalamaka te, yango wana ekoki komonana lokola site web nyɔnsɔ. Pesa yango nzela kaka soki obandaki oyo uta na app oyo otyelaka motema, sikoyo.",
+    "elsewhereWarning": "Adɛlɛsi ya app oyo ezali {app}, kasi eyano na yo ekendaka na {answer}. Pesa yango nzela kaka soki ozalaki kozela bongo.",
+    "canHeading": "Oyo ekoki kosala",
+    "canRead": "Kotanga ba-recettes, kaye, biloko, biloko na mabɔkɔ mpe ba-paramètres na yo.",
+    "readOnly": "Ekoki kobongola eloko mɔkɔ te.",
+    "alsoWrite": "Tika mpe yango ebongola makomi na ngai",
+    "writeWarning": "Ekoki bongo kokela mpe kobongola makomi na yo, mpe komema yango na Corbeille. Mbongwana mɔkɔ na mɔkɔ ebombaka lolenge ya likomi ndenge ezalaki, mpo okoka kozongisa yango. Okoki kolongola yango ntango nyɔnsɔ na Ba-apps oyo ekangisami.",
+    "privacy": "Oyo Glazecalc ebombaka mpo na ba-apps oyo ekangisami ezali na <privacy>liyebisi ya bobombi</privacy>. Okoki komona mpe kolongola ba-apps na yo na <apps>Ba-apps oyo ekangisami</apps>.",
+    "allow": "Pesa nzela",
+    "deny": "Pesa nzela te",
+    "sending": "Ezali kotinda eyano na yo na app..."
+  },
+  "tokens": {
+    "heading": "Ba-jetons d’accès",
+    "intro": "Jeton d’accès epesaka mosungi na yo moko ya AI to script nzela ya kotanga ba-recettes, biloko, ba-notes mpe mikanda ya kotumba na compte na yo, mpe, soki oponi, kobongola yango. Jeton mɔkɔ na mɔkɔ etikaka kosala mokolo oyo oponi, to mbala mɔkɔ ntango olongoli yango.",
+    "howTo": "Ndenge ya kokangisa mosungi ya AI",
+    "seeThem": "Ba-jetons mpe ba-apps na yo oyo ekangisami, oyo mɔkɔ na mɔkɔ esalaki, mpe Longola ezali na lokasa ya Ba-apps oyo ekangisami.",
+    "seeThemLink": "Fungola Ba-apps oyo ekangisami",
+    "hint": "ezali kosuka na {hint}",
+    "readOnly": "Kotanga kaka",
+    "readWrite": "Kotanga mpe kobongola",
+    "created": "esalami {date}",
+    "lastUsed": "esalelamaki na nsuka {date}",
+    "neverUsed": "esalelami ata mbala mɔkɔ te",
+    "expires": "esili ntango {date}",
+    "expiredOn": "esili ntango {date}",
+    "revokedOn": "elongolami {date}",
+    "revoke": "Longola",
+    "revokeNamed": "Longola {name}",
+    "revokeAll": "Longola ba-jetons d’accès nyɔnsɔ",
+    "revokeFailed": "Libunga: ekokaki kolongola jeton te. Meka lisusu.",
+    "loadFailed": "Ba-jetons d’accès na yo ekokaki kofungwama te. Fungola lisusu lokasa mpo na komeka lisusu.",
+    "createHeading": "Sala jeton",
+    "name": "Kombo",
+    "nameHint": "Eloko ya kokesenisa yango na yango, lokola mosungi to ordinatɛrɛ oyo ezali mpo na yango.",
+    "nameCheck": "Pesa jeton kombo ya balɛtɛlɛ 1 tee na {most}.",
+    "expiry": "Etikaka kosala nsima ya",
+    "days": "{count, plural, one {mokolo #} other {mikolo #}}",
+    "expiryHint": "Totindelaka yo e-mail mikolo 7 liboso jeton etika kosala.",
+    "expiryWriteHint": "{count, plural, one {Jeton oyo ekoki kobongola makomi na yo etikaka kosala nsima ya eleka mokolo # te.} other {Jeton oyo ekoki kobongola makomi na yo etikaka kosala nsima ya eleka mikolo # te.}}",
+    "confirmEmailFirst": "Liboso okoka kosala jeton, ndimisa e-mail na yo: fungola lien oyo totindaki na {email}. Toyebisaka yo na adɛlɛsi wana ntango jeton esalami mpe liboso mɔkɔ etika kosala.",
+    "resend": "Tinda lien ya kondimisa lisusu",
+    "scopeNote": "Jeton ekoki kotanga makomi na yo kasi ekoki kobongola yango te.",
+    "scope": "Oyo ekoki kosala",
+    "scopeWriteNote": "Jeton ekoki mpe kobomba makomi ya sika, kobongola yango mpe komema yango na Corbeille. Mbongwana mɔkɔ na mɔkɔ ebombaka likomi ndenge ezalaki, mpo okoka kozongisa yango, mpe oyo jeton esalaki ezali na Ba-apps oyo ekangisami mpe na Kitisa ba-données na ngai. Pona oyo kaka mpo na mosungi to script oyo otyelaka motema mpo na kobongola makomi na yo.",
+    "confirmStep": "Mpo na kosala jeton, ndimisa ete ezali yo.",
+    "create": "Sala jeton",
+    "failed": "Libunga: ekokaki kosala jeton te. Meka lisusu.",
+    "limit": "Ozali na ba-jetons d’accès {most} oyo ezali kosala, mingi koleka oyo compte ekoki kozala na yango. Longola mɔkɔ mpo na kosala mosusu.",
+    "newHeading": "Kopia jeton na yo ya sika sikoyo",
+    "newText": "Oyo ezali mbala mɔkɔ kaka oyo elakisami. Moto nyɔnsɔ oyo azali na yango akoki kotanga makomi na yo tee ntango etiki kosala, yango wana bomba yango lokola mot de passe, mpe pesa yango kaka na mosungi to script na yo moko.",
+    "newTextWrite": "Oyo ezali mbala mɔkɔ kaka oyo elakisami. Moto nyɔnsɔ oyo azali na yango akoki kotanga mpe kobongola makomi na yo tee ntango etiki kosala, yango wana bomba yango lokola mot de passe, mpe pesa yango kaka na mosungi to script na yo moko.",
+    "newLabel": "Jeton d’accès na yo ya sika",
+    "copy": "Kopia jeton",
+    "copied": "Ekopiami.",
+    "copyFailed": "Ekokaki kokopia te. Pona jeton mpe kopia yango yo moko.",
+    "done": "Nakopii yango",
+    "keptHeading": "Ba-jetons d’accès na yo ezali naino kosala",
+    "keptText": "{count, plural, =1 {Kobongola mot de passe na yo esukisaki jeton d’accès na yo te. Soki obongolaki yango mpamba te moto mosusu akoki koyeba yango, longola mpe jeton yango.} one {Kobongola mot de passe na yo esukisaki ba-jetons d’accès # na yo te. Soki obongolaki yango mpamba te moto mosusu akoki koyeba yango, longola mpe yango.} other {Kobongola mot de passe na yo esukisaki ba-jetons d’accès # na yo te. Soki obongolaki yango mpamba te moto mosusu akoki koyeba yango, longola mpe yango.}}",
+    "keep": "Bomba yango",
+    "signOutNote": "{count, plural, =1 {Esukisaka mpe jeton d’accès na yo, mpo na libela.} one {Esukisaka mpe ba-jetons d’accès # na yo, mpo na libela.} other {Esukisaka mpe ba-jetons d’accès # na yo, mpo na libela.}}",
+    "noConfirm": "Mbongwana uta na jeton oyo esɛngaka kondimisa te",
+    "noConfirmHint": "Mpo na script oyo otambwisaka yo moko. Soki oponi kondimisa mbongwana na Ba-apps oyo ekangisami, jeton oyo etunamaka kaka ata mbala mɔkɔ te. Okoki kopona oyo kaka sikoyo, ntango jeton esalami."
+  },
+  "confirm": {
+    "title": "Ndimisa mbongwana",
+    "lead": "App mɔkɔ oyo ekangisami na compte na yo esɛngi kosala mbongwana oyo. Eloko mɔkɔ ebongwanaka te tee ntango ondimi yango.",
+    "from": "Esɛngami na {name}",
+    "fromToken": "jeton d’accès mɔkɔ",
+    "fromConnectedApp": "app oyo ekangisami",
+    "selfDescribed": "emikomaki yango moko",
+    "selfDescribedNote": "Emikomaki yango moko, yango wana kombo na yango ezali kaka oyo elobi mpo na yango moko. Glazecalc etali yango te.",
+    "asked": "Esɛngami {date}. Ezelaka tee {time}, na nsima eloko mɔkɔ ebongwanaka te.",
+    "removal": "Oyo elongolaka eloko: likomi ekendaka na Corbeille, esika okoki kozongisa yango mpo na mikolo 30, to eloko elongwaka na biloko oyo ozali na yango na mabɔkɔ.",
+    "check": "Ndimisa yango kaka soki osɛngaki mbongwana oyo. Soki osɛngaki yango te, boya yango, mpe longola app na Ba-apps oyo ekangisami.",
+    "approve": "Ndimisa mbongwana",
+    "decline": "Boya",
+    "titleBefore": "Liboso app oyo ebongola yango, ezalaki kobengama “{title}”.",
+    "untitled": "(ezangi moto ya likambo)",
+    "changedAgo": "{minutes, plural, =0 {App oyo ebongolaki yango eleki naino miniti mɔkɔ te.} one {App oyo ebongolaki yango eleki miniti #.} other {App oyo ebongolaki yango eleki miniti #.}}",
+    "now": "Sikoyo:",
+    "after": "Nsima ya mbongwana:",
+    "showAll": "Lakisa nyɔnsɔ",
+    "showLess": "Lakisa moke",
+    "othersHeading": "{count, plural, one {Mbongwana # mosusu ezali kozela uta na {name}} other {Mbongwana # mosusu ezali kozela uta na {name}}}",
+    "approveAllShown": "{count, plural, one {Ndimisa mbongwana # nyɔnsɔ uta na {name}} other {Ndimisa mbongwana # nyɔnsɔ uta na {name}}}",
+    "declineAll": "{count, plural, one {Boya mbongwana # nyɔnsɔ uta na {name}} other {Boya mbongwana # nyɔnsɔ uta na {name}}}",
+    "decided": "Mbongwana oyo ezwaki mokano kala.",
+    "notFound": "Mbongwana mɔkɔ te ezali kozela na adɛlɛsi oyo. Ekoki kozala endimamaki to eboyamaki kala, to ezelaki koleka miniti 30, to ezali mpo na compte mosusu.",
+    "signIn": "Kota na Glazecalc na compte oyo mbongwana ezali mpo na yango, na nsima fungola lien oyo lisusu.",
+    "signInLink": "Kota",
+    "loadFailed": "Mbongwana ekokaki kofungwama te. Fungola lisusu lokasa mpo na komeka lisusu.",
+    "failed": "Libunga: eyano na yo ekokaki kotindama te. Meka lisusu.",
+    "apps": "Tala ba-apps na yo oyo ekangisami"
+  }
+}

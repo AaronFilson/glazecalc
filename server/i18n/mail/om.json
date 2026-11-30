@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Jechi darbii Glazecalc keessanii jijjiirameera",
+    "text": "Jechi darbii herrega Glazecalc {account} amma jijjiirameera, meeshaan itti seenee ture hundis baafameera.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Yoo isin hin taane, yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Herrega Glazecalc keessaniif imeeliin haaraan gaafatameera",
+    "text": "Herrega Glazecalc {account} irratti jijjiiramni imeelii amma gaafatameera. Geessituun gara teessoo haaraatti ergameera, jijjiiramichis kan ta’u yeroo geessituun sun banamu qofa.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Yoo isin hin taane, namni biraan jecha darbii keessan beekuu mala: yeruma sana {forgot} irratti haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Glazecalc tiif imeelii keessan haaraa mirkaneessaa",
+    "text": "Namni tokko (abdiin isin ta’uu keessani) herrega Glazecalc isaanii tiif {account} akka imeeliitti fayyadamuu gaafateera.\n\nJijjiirama kana gochuuf, sa’aatii {hours} keessatti geessituu kana banaa:\n\n{link}\n\nGeessituun kun al tokko hojjeta, meeshaan itti seenee ture hundis ni baha. Yoo kana hin gaafanne ta’e, imeelii kana dhiisaa; homtuu hin jijjiiramu.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "gonkumaa hin gaafatin. Jijjiiramoonni appiiwwanii fi tokeniiwwan seensaa irraa dhufan yeruma sana hojjetamu",
+    "removals": "balleessuu dura qofa gaafadhaa: galmee tokko gara Kuusaa kosiitti geessuu, ykn meeshaa tokko meeshaalee harka keessan jiran irraa kaasuu. Jijjiiramoonni biroon appiiwwanii fi tokeniiwwan seensaa irraa dhufan yeruma sana hojjetamu"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc amma osoo appiiwwan galmeewwan keessan hin jijjiirin dura xiqqoo gaafata",
+    "text": "Jijjiiramoota dura mirkaneessaa, herrega Glazecalc {account} irratti, amma gara kanaatti qindaa’eera: {choice}.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Appiiwwan walqabatan irratti {page} keessatti isa ilaaluu fi jijjiiruu dandeessu\n\nYoo isin hin taane, achitti duubatti deebisaa, appii ykn tokenii hin beekne kamiyyuu haqaa, akkasumas yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Appiin tokko gara herrega Glazecalc keessaniitti walqabsiifameera",
+    "opening": "Appiin tokko guyyaa {date} sa’aatii {time} (UTC) irratti gara herrega Glazecalc {account}tti walqabsiifameera.\n\n",
+    "named": "Appicha: “{name}”\n",
+    "checked": "Teessoo isaa, Glazecalc tiin kan mirkanaa’e: {host}\n",
+    "selfDescribed": "Ofumaan of galmeesse, kanaaf maqaan isaa waan inni waa’ee ofii isaa jedhu qofadha.\n",
+    "answerAt": "Deebicha bakka kanaatti fudhata: {host}\n",
+    "loopback": "Deebicha kompiitara irraa walqabsiifame irratti fudhata ({host}).\n",
+    "read": "\nQophiiwwan, yaadannoo, meeshaalee, meeshaalee harka jiranii fi qindaa’inoota herregicha keessatti olkaa’aman dubbisuu danda’a. Homaa jijjiiruu hin danda’u.\n\n",
+    "write": "\nQophiiwwan, yaadannoo, meeshaalee, meeshaalee harka jiranii fi qindaa’inoota herregicha keessatti olkaa’aman dubbisuu, akkasumas guyyoota {days}f isaan jijjiiruus ni danda’a: galmeewwan uumuu fi jijjiiruu, akkasumas gara Kuusaa kosiitti geessuu. Tokkoon tokkoon jijjiiramaa gosa galmichaa akkuma turetti eega, kanaaf marsariitii irratti duubatti deebisuu dandeessu.\n\n",
+    "closing": "Yoo kun isin ta’e, wanti biraa godhamu hin jiru. Maal akka hojjetu ilaaluu fi {page} irratti haquu dandeessu\n\nYoo isin hin taane, achitti haqaatii yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Herregni Glazecalc keessanii haqameera",
+    "text": "Herregni Glazecalc {account} wanta isa keessatti olkaa’ame hunda waliin haqameera: qophiiwwan, meeshaalee, gubinsawwan, yaadannoo fi qindaa’inoota. Deebi’uu hin danda’u.\n\nGaragalchi kuusaa eeggannoo marsariitichaa keessa jiran guyyoota {days} keessatti akkuma yeroon kuusaa eeggannoo dhumuun haqamu.\n\nYeroo kamiyyuu herrega haaraa uumuu dandeessu.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "appii mirkaneessaa",
+    "passkey": "furtuu darbii “{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "Tarkaanfiin seensaa gara herrega Glazecalc keessaniitti dabalameera",
+    "text": "Kun amma akka tarkaanfii lammaffaa seenuutti gara herrega Glazecalc {account}tti dabalameera: {method}.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Koodiiwwan deebii keessan bakka nageenya qabu kaa’aa. Yoo isin hin taane, namni biraan jecha darbii keessan beekuu mala: yeruma sana {forgot} irratti haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Seensi tarkaanfii lamaa herrega Glazecalc keessanii ni cufama",
+    "text": "Namni tokko herrega Glazecalc {account} irratti seensi tarkaanfii lamaa akka cufamu gaafateera, sababni isaas appiin mirkaneessaa, furtuun darbii fi koodiin deebii isaaf ta’u hundi badeera.\n\nSeensi tarkaanfii lamaa guyyaa {date} ni cufama yoo isin sana dura gara privacy@glazecalcapp.com barreessitan malee. Sana booda, herregicha jecha darbii isaa qofaan seenuun ni danda’ama.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Yoo isin hin taane, amma gara privacy@glazecalcapp.com barreessaatii, yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Seensi tarkaanfii lamaa herrega Glazecalc keessanii cufameera",
+    "text": "Seensi tarkaanfii lamaa herrega Glazecalc {account} irratti amma cufameera: appiin mirkaneessaa, furtuun darbii fi koodiin deebii hundi balleessameera, meeshaan itti seenee ture hundis baafameera. Seenuun amma jecha darbii qofa barbaada.\n\nFuula herrega keessanii irratti irra deebi’aa seensa tarkaanfii lamaa banuu dandeessu. Yoo kana hin gaafanne ta’e, yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Tarkaanfiin seensaa herrega Glazecalc keessanii irraa balleessameera",
+    "text": "Kun amma akka tarkaanfii lammaffaa seenuutti herrega Glazecalc {account} irraa balleessameera: {method}. Yoo isa dhumaa ta’e, seenuun amma jecha darbii qofa barbaada.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Yoo isin hin taane, yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Karaan haaraan seenuu gara herrega Glazecalc keessaniitti dabalameera",
+    "text": "Amma {provider} tiin gara herrega Glazecalc {account}tti seenuu dandeessu.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Yoo isin hin taane, fuula herrega keessanii {page} irratti adda baasaatii yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Karaan seenuu herrega Glazecalc keessanii irraa balleessameera",
+    "text": "{provider} herrega Glazecalc {account} irraa adda baafameera, kana boodas itti seenuuf fayyadamamuu hin danda’u.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Yoo isin hin taane, namni biraan herrega keessanitti seenee ta’uu mala: yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Koodiiwwan deebii haaraa herrega Glazecalc keessaniif",
+    "text": "Herrega Glazecalc {account} tiif koodiiwwan deebii haaraan amma hojjetamaniiru. Koodiiwwan moofaan kana booda hin hojjetan.\n\nYoo kun isin ta’e, koodiiwwan haaraa bakka nageenya qabu kaa’aa. Yoo isin hin taane, yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Koodiin deebii herrega Glazecalc keessan irratti fayyadamameera",
+    "text": "Koodiiwwan deebii herrega Glazecalc {account} keessaa tokko amma fayyadamameera, kanaaf irra deebi’ee hin hojjetu. Koodiiwwan hin fayyadamamin hafan: {left}. Fuula herrega keessanii irratti koodiiwwan haaraa uumuu dandeessu: {page}\n\nYoo kun isin hin taane, namni biraan jecha darbii fi koodiiwwan keessan qabaachuu mala: yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Jecha darbii Glazecalc keessan haaromsaa",
+    "text": "Namni tokko (abdiin isin ta’uu keessani) herrega Glazecalc {account} tiif jecha darbii haaromsuu gaafateera.\n\nJecha darbii haaraa filachuuf, daqiiqaa {minutes} keessatti geessituu kana banaa:\n\n{link}\n\nGeessituun kun al tokko hojjeta. Yoo kana hin gaafanne ta’e, imeelii kana dhiisaa; jechi darbii keessan akkuma jirutti tura.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Jechi darbii Glazecalc keessanii jijjiirameera",
+    "opening": "Jechi darbii herrega Glazecalc {account} amma haaromfameera, meeshaan itti seenee ture hundis baafameera.\n\n",
+    "stopped": "Akkaataa namni biraan jecha darbii moofaa qabaachuu malutti, haaromsichi kanneenis dhaabeera:\n\n",
+    "tokens": "- Tokeniiwwan seensaatii fi appiiwwan walqabatan kan hojii keessan olkaa’ame bira ga’uu danda’an ({count}). Yoo ammayyuu tokko barbaaddan, fuula herrega keessanii {page} irratti tokenii haaraa uumaa\n",
+    "providers": "- {providers} tiin seenuu, kan fuula herrega keessanii {page} irratti irra deebi’aa walqabsiisuu dandeessan\n",
+    "shareLinks": "- Geessituuwwan qophiiwwan qooduuf uumtan. Tokkoon tokkoon qophii irraa kanneen haaraa uumuu dandeessu.\n",
+    "closing": "\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Yoo isin hin taane, yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Namni tokko jecha darbii Glazecalc keessan galcheera garuu seenuu hin xumurre",
+    "text": "Namni tokko herrega Glazecalc {account} tiif jecha darbii sirrii galcheera, garuu tarkaanfii lammaffaa seenuu hin xumurre. Tarkaanfiin lammaffaan keessan isaan alatti hanbise.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Yoo isin hin taane, namni biraan jecha darbii keessan beeka: yeruma sana jijjiiraa. {forgot} irratti haaromsuu dandeessu\n\nKoodiiwwan dogoggoraa 10 appii mirkaneessaa irraa booda, koodiiwwan sa’aatii tokkoof hin fudhataman; 10 dabalataa booda, guyyaa tokkoof; sana booda yeroo hunda torban tokkoof. Furtuun darbii (passkey) ykn koodiin deebii yeroo koodiiwwan didamanitti ammayyuu ni hojjeta. Imeeliidhaan jecha darbii keessan haaromsuun nama sana alatti cufa: seensi isaan jalqaban kamiyyuu ni xumurama, jechi darbii isaan beekan hojjechuu dhaaba, koodiiwwanis irra deebi’anii hojjetu.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Tokeniin seensaa herrega Glazecalc keessanii dhihootti yeroon isaa darba",
+    "text": "Tokeniin seensaa “{name}” jedhamu herrega Glazecalc {account} irra jiru guyyaa {date} hojjechuu dhaaba.\n\nYoo ammayyuu itti fayyadamtu ta’e, sana dura {page} irratti tokenii haaraa uumaatii bakka isa moofaa gargaaraa ykn iskiriippii keessaniif kennaa. Yoo kana booda itti hin fayyadamne ta’e, wanti godhamu hin jiru.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Tokenii seensaa haaraa herrega Glazecalc keessaniif",
+    "text": "Tokeniin seensaa “{name}” jedhamu herrega Glazecalc {account} tiif amma hojjetameera. Hanga guyyaa {date} tti qophiiwwan, meeshaalee, yaadannoo fi galmee gubinsaa herregicha keessatti olkaa’aman dubbisuu danda’a.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Tokeniiwwan keessan {page} irratti ilaaluu fi haquu dandeessu\n\nYoo isin hin taane, achitti haqaatii yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Tokenii seensaa haaraa galmeewwan Glazecalc keessan jijjiiruu danda’u",
+    "text": "Tokeniin seensaa “{name}” jedhamu herrega Glazecalc {account} tiif amma hojjetameera. Hanga guyyaa {date} tti qophiiwwan, meeshaalee, yaadannoo fi galmee gubinsaa herregicha keessatti olkaa’aman dubbisuu fi jijjiiruu, akkasumas gara Kuusaa kosiitti geessuu danda’a. Tokkoon tokkoon jijjiirama inni godhu galmichaa akkuma turetti eega, kanaaf marsariitii irratti duubatti deebisuu dandeessu.\n\nYoo kun isin ta’e, wanti biraa godhamu hin jiru. Tokeniiwwan keessan {page} irratti ilaaluu fi haquu dandeessu\n\nYoo isin hin taane, achitti haqaatii yeruma sana {forgot} irratti jecha darbii keessan haaromsaa\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Glazecalc tiif imeelii keessan mirkaneessaa",
+    "text": "Namni tokko (abdiin isin ta’uu keessani) teessoo {account} tiin herrega Glazecalc uumeera.\n\nTeessoon kun keessan ta’uu mirkaneessuuf, sa’aatii {hours} keessatti geessituu kana banaa:\n\n{link}\n\nGeessituun kun al tokko hojjeta. Yoo herrega hin uumne ta’e, imeelii kana dhiisaa; yoo isin gaafattan malee wanti biraan tokko illee isiniif hin ergamu.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

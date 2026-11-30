@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Manorata raikipohy amin’ny isa tsotra, toy ny {typed}: aseho ambany soratra ny isa, {shown}. Mba hampifandraisana ireo ampahan’ny raikipohy, toy ny amin’ny {joined}, adikao ity teboka ity:",
+    "relatedTo": "Mifandray amin’ny",
+    "notes": "Naoty",
+    "loi": "Fahaverezana amin’ny fandoroana (LOI), %",
+    "molecularWeight": "Lanjan’ny môly an’ny raikipohy manta (tsy ampiasaina raha tsy banga ny LOI)",
+    "formulaHeading": "Ny raikipohy, aorian’ny fandoroana",
+    "oxideSelection": "Ôksida",
+    "noOxide": "tsy misy",
+    "addOxide": "Ampio ao amin’ny lisitra ny ôksida",
+    "formulaIn": "Ity raikipohy ity dia amin’ny",
+    "percent": "Isan-jato",
+    "molecular": "Môly (unity)",
+    "amount": "habetsahana",
+    "removeOxide": "Esory",
+    "removeOxideName": "Esory ny {oxide} amin’ny raikipohy",
+    "save": "Tehirizo",
+    "elements": "Singa simika",
+    "removeNote": "Mitazona ny dika mitoviny avy ny recette voatahiry, ka tsy hiova izy ireo.",
+    "saveFailed": "Hadisoana: tsy nahomby ny fangatahana tamin’ny mpizara."
+  },
+  "material": {
+    "title": "Akora",
+    "lead": "Ny akora fototrao manokana, ampidirina ho raikipohy simika na famakafakana ôksida.",
+    "newHeading": "Hanampy akora",
+    "name": "Anarana",
+    "rawFormula": "Raikipohy manta",
+    "weightsNote": "Kajiana avy amin’ny raikipohy sy ny LOI ny lanja mitovy sy ny lanja aorian’ny fandoroana rehefa mitahiry ianao.",
+    "mineHeading": "Ny akorako",
+    "none": "Mbola tsy misy. Ny akora ampianao eto ambany dia azo ampiasaina amin’ny recettenao, eo anilan’ny akora mahazatra.",
+    "rawFormulaColumn": "Raikipohy manta",
+    "standardHeading": "Akora mahazatra",
+    "fetchFailed": "Nisy hadisoana tamin’ny fakana ny mombamomba ny akora.",
+    "standardFetchFailed": "Nisy hadisoana tamin’ny fakana ny mombamomba ny akora mahazatra.",
+    "saved": "Vita. Voaray tao amin’ny tahiry ny akora."
+  },
+  "additive": {
+    "title": "Fanampiny sy mpandoko",
+    "lead": "Mpandoko sy mpanamaizina refesina ambonin’ny recette fototra, toy ny kôbalta na ôksidan’ny firapotsy. Azon’ny recette atao ny mamela azy ireo ivelan’ny raikipohy UMF na manisa azy ao anatiny.",
+    "newHeading": "Hanampy fanampiny na mpandoko",
+    "name": "Anarana",
+    "formulaAsSold": "Raikipohy, araka izay amidy",
+    "noChemistry": "Tsy misy famakafakana ôksida izy, toy ny pigment seramika (stain) ara-barotra: avelao ivelan’ny raikipohy UMF",
+    "firedNote": "Ampidiro izay omeny ny émail rehefa nodorana: ny ôksidan’ny kôbalta mainty, {asSold}, dia {fired} miaraka amin’ny LOI {loi}%. Azon’ny recette isaina ao amin’ny raikipohy UMF izany avy eo.",
+    "mineHeading": "Ny fanampiko sy mpandoko",
+    "none": "Mbola tsy misy. Ny fanampiny ampianao eto ambany dia azo ampiasaina amin’ny recettenao, eo anilan’ny mahazatra.",
+    "standardHeading": "Fanampiny mahazatra",
+    "fetchFailed": "Nisy hadisoana tamin’ny fakana ny mombamomba ny fanampiny.",
+    "standardFetchFailed": "Nisy hadisoana tamin’ny fakana ny mombamomba ny fanampiny mahazatra.",
+    "saved": "Vita. Voaray tao amin’ny tahiry ny fanampiny."
+  }
+}

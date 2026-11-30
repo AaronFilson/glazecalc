@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Foormulaa lakkoofsa idileedhaan barreessaa, fakkeenyaaf {typed}: lakkoofsonni akka subscript ta’anii {shown} mul’atu. Kutaalee foormulaa walitti qabsiisuuf, akka {joined} keessatti, tuqaa kana garagalchaa:",
+    "relatedTo": "Kan walqabatu",
+    "notes": "Yaadannoo",
+    "loi": "Hir’ina ulfaatinaa gubinsaan (LOI), %",
+    "molecularWeight": "Ulfaatina molakiyuulaa foormulaa dheedhii (yoo LOI duwwaa ta’e qofa fayyadama)",
+    "formulaHeading": "Foormulaa, gubamee booda",
+    "oxideSelection": "Oksaayidii",
+    "noOxide": "hin jiru",
+    "addOxide": "Oksaayidii tarree keessatti dabalaa",
+    "formulaIn": "Foormulaan kun",
+    "percent": "Dhibbeentaa",
+    "molecular": "Molakiyuulaa (unity)",
+    "amount": "hammamtaa",
+    "removeOxide": "Balleessaa",
+    "removeOxideName": "Oksaayidii {oxide} foormulaa keessaa balleessaa",
+    "save": "Olkaa’aa",
+    "elements": "Elementoota",
+    "removeNote": "Qophiiwwan olkaa’aman garagalcha ofii isaanii ni eeggatu, kanaaf hin jijjiiraman.",
+    "saveFailed": "Dogoggora: gaaffiin gara server deemuu hin milkoofne."
+  },
+  "material": {
+    "title": "Meeshaalee",
+    "lead": "Meeshaalee dheedhii keessan ofii, akka foormulaa keemikaalaatti ykn qorannoo oksaayidiitti galfaman.",
+    "newHeading": "Meeshaa dabalaa",
+    "name": "Maqaa",
+    "rawFormula": "Foormulaa dheedhii",
+    "weightsNote": "Yeroo olkaa’tan ulfaatinni walgituu fi ulfaatinni gubame foormulaa fi LOI irraa herregamu.",
+    "mineHeading": "Meeshaalee koo",
+    "none": "Ammayyuu hin jiru. Meeshaaleen gadiitti dabaltan qophii keessan keessa, kanneen idilee bira seenuu danda’u.",
+    "rawFormulaColumn": "Foormulaa dheedhii",
+    "standardHeading": "Meeshaalee idilee",
+    "fetchFailed": "Odeeffannoo meeshaalee fiduu irratti dogoggorri uumameera.",
+    "standardFetchFailed": "Odeeffannoo meeshaalee idilee fiduu irratti dogoggorri uumameera.",
+    "saved": "Milkaa’eera. Meeshaan kuusaa keessatti dabalameera."
+  },
+  "additive": {
+    "title": "Dabalattootaa fi halluu kennitoota",
+    "lead": "Halluu kennitootaa fi opacifier kanneen qophii bu’uuraa irratti safaraman, kan akka cobalt ykn tin oxide. Qophiin tokko foormulaa unity keessaa isaan dhiisuu ykn itti lakkaa’uu danda’a.",
+    "newHeading": "Dabalataa ykn halluu kennituu dabalaa",
+    "name": "Maqaa",
+    "formulaAsSold": "Foormulaa, akka gurguramuutti",
+    "noChemistry": "Qorannoo oksaayidii hin qabu, fakkeenyaaf stain daldalaa: foormulaa unity keessaa dhiisaa",
+    "firedNote": "Erga gubamee booda glaze tiif maal akka kennu galchaa: cobalt oxide gurraachi, {asSold}, LOI {loi}% waliin {fired} ta’a. Sana booda qophiin foormulaa unity keessatti isa lakkaa’uu danda’a.",
+    "mineHeading": "Dabalattootaa fi halluu kennitoota koo",
+    "none": "Ammayyuu hin jiru. Dabalattoonni gadiitti dabaltan qophii keessan keessa, kanneen idilee bira seenuu danda’u.",
+    "standardHeading": "Dabalattoota idilee",
+    "fetchFailed": "Odeeffannoo dabalattootaa fiduu irratti dogoggorri uumameera.",
+    "standardFetchFailed": "Odeeffannoo dabalattoota idilee fiduu irratti dogoggorri uumameera.",
+    "saved": "Milkaa’eera. Dabalataan kuusaa keessatti dabalameera."
+  }
+}

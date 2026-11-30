@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Kutaan fuula kanaa tokko tokko ammayyuu hin hiikamne, kanaaf Ingiliffaan mul’ata.",
+  "index": {
+    "crumb": "Glaze beekamoo",
+    "title": "Glaze beekamoo",
+    "lead": "Glaze addunyaa irratti beekaman, tokkoon tokkoon isaanii meeshaalee naannoo aadaa irraa hojjetaman, foormulaa unity isaa fi gosoota meeshaalee bakka isin jirtanitti gurguraman irraa qophaa’an waliin.",
+    "listHeading": "Glazewwan",
+    "more": "Glazewwan dabalataa ni dhufu: tokkoon tokkoon isaanii erga qophii fi meeshaaleen isaanii yoo xiqqaate madda sadii dubbifaman irratti hundaa’anii mirkanaa’anii dabalamu."
+  },
+  "glaze": {
+    "lead": "Glaze beekamaa ({native}): qophii aadaa ykn qorannoo isaa, gubinsa isaa, fi gosa meeshaalee bakka isin jirtanitti gurguraman irraa hojjetame.",
+    "aboutHeading": "Waa’ee {name}",
+    "nativeName": "Maqaa naannoo",
+    "origin": "Bakka",
+    "period": "Yeroo",
+    "firing": "Gubinsa",
+    "cone": "cone {cone}",
+    "historyOnly": "Seenaa qofaaf: glaze kun lead (Pb) waliin hojjetame. Qorannoon isaa akka seenaatti mul’ata malee akka qophii makamuutti miti. Gosti gadii glaze biraa, lead irraa bilisa ta’eedha.",
+    "recipeHeading": "Qophii aadaa",
+    "material": "Meeshaa",
+    "amount": "Hammamtaa",
+    "unityHeading": "Foormulaa unity",
+    "analysisHeading": "Qorannoo seenaa",
+    "oxide": "Oksaayidii",
+    "percent": "Ulfaatina %",
+    "useHeading": "Yaalaa",
+    "open": "Qophii kana banaa",
+    "openLeadFree": "Gosa lead irraa bilisaa banaa",
+    "leadFreeTitle": "Akkaataa {name}, lead irraa bilisaa",
+    "allLink": "Glaze beekamoo hunda",
+    "safetyHeading": "Nageenya",
+    "safeMixing": "Makuu nageenya qabuu fi qilleensa naannessuu",
+    "firingGuide": "Kiln gubuu",
+    "makingGuide": "Akkaataa glaze itti qopheessan",
+    "sourcesHeading": "Maddoota",
+    "link": "Banaa",
+    "opened": "dubbifame {date}"
+  },
+  "local": {
+    "heading": "Meeshaalee naannoo keessanii waliin",
+    "leadFreeHeading": "Gosa lead irraa bilisaa",
+    "intro": "Foormulaa unity qophii aadaa, meeshaalee idilee bakka isin bittanitti gurguraman irraa hojjetame. Ilaaluuf bakka bittan filadhaa.",
+    "region": "Bakka meeshaalee itti bittan",
+    "proposal": "Meeshaalee yaada dhiyaatee ofii isaa",
+    "pick": "Filadhaa…",
+    "untested": "Herregameera, ammayyuu gubamee hin yaalamne.",
+    "testFirst": "Mi’a suphee kam irratti iyyuu fayyadamuu keessan dura test tile gubaa, akkasumas fuula nyaataa ba’uu albuudotaaf (leaching) qoradhaa.",
+    "untestedNote": "Herregameera, ammayyuu gubamee hin yaalamne: fayyadamuu dura test tile gubaa.",
+    "close": "Foormulaa galmaatti dhihoo ta’ee dhufa.",
+    "fair": "Foormulaa galmaatti hamma tokko dhihoo ta’ee dhufa.",
+    "poor": "Meeshaaleen kun foormulaa galmaatti dhiyaachuu hin danda’an.",
+    "none": "Meeshaaleen achi gurguraman kana hojjechuu hin danda’an.",
+    "choose": "Meeshaalee achi gurguraman irraa akkamitti akka hojjetamu ilaaluuf bakka bittan filadhaa."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "neutral",
+    "wood": "gubinsa mukaa",
+    "salt": "gubinsa soogiddaa",
+    "soda": "gubinsa soda"
+  }
+}

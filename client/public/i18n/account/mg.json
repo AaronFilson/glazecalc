@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Midira",
+    "keepHeading": "Tehirizo ny asanao",
+    "signUpHeading": "Mamorona ny kaontinao",
+    "signInLead": "Tongasoa indray ato amin’ny kahien’ny émail-nao.",
+    "keepLead": "Tehirizo izay rehetra nataonao amin’ny anarana {name}: ampio ny mailakao sy tenimiafina. Mijanona ho maimaim-poana izany.",
+    "signUpLead": "Maimaim-poana. Tehirizina ho mitokana ao amin’ny kaontinao ny recettenao, ny akoranao ary ny naotinao.",
+    "trialNote": "Efa manana kaonty ve ianao? Ny fidirana dia mitondra izay nataonao amin’ny anarana {name} ao anatiny. Vaovao eto? <signup>Mamorona kaonty</signup> mba hitahirizana azy kosa.",
+    "email": "Mailaka",
+    "password": "Tenimiafina",
+    "passwordHint": "Tarehintsoratra 8 farafahakeliny.",
+    "confirmation": "Hamarino ny tenimiafina",
+    "keepSignedIn": "Tazony aho ho tafiditra eto amin’ity fitaovana ity",
+    "passwordMissing": "Ampidiro ny tenimiafinao.",
+    "createAccount": "Mamorona kaonty",
+    "signIn": "Midira",
+    "haveAccount": "Efa manana kaonty ve ianao? <signin>Midira</signin>",
+    "privacy": "Ny mailakao sy izay tehirizinao dia ampiasaina hampandehanana ny kaontinao ihany, ary tehirizina ao amin’ny Amazon Web Services any Etazonia. <privacy>Ny fomba fitantanan’ny Glazecalc ny angonao</privacy>",
+    "terms": "Amin’ny famoronana kaonty dia manaiky ny <terms>Fepetra fampiasana</terms> ianao.",
+    "dataNotice": "Tetikasa maimaim-poana sy misokatra ny Glazecalc, ary tehirizina eo amin’ny mpizara any Etazonia ny kaonty. Azonao vakiana ny torolalana sy andramana ny kajy tsy mila kaonty, na ampandehano ny dika mitovinao manokana. Anjaranao manokana ny manapa-kevitra raha hamorona kaonty eto, ary tsy mandray andraikitra amin’izany ny tetikasa. <where>Aiza no itahirizana ny kaontinao, sy ny safidinao</where>",
+    "forgot": "Hadino ny tenimiafinao? Avereno izy",
+    "newHere": "Vaovao eto? <signup>Mamorona kaonty maimaim-poana</signup>",
+    "signUpFailed": "Hadisoana: tsy afaka namorona ny kaonty.",
+    "signInFailed": "Hadisoana: tsy tafiditra.",
+    "or": "na",
+    "passkeySignIn": "Midira amin’ny passkey",
+    "passkeyHint": "Mampiasa ny dian-tananao, endrikao na hidin’ny efijery ny passkey fa tsy tenimiafina. Manampia iray ao amin’ny pejin’ny kaontinao."
+  },
+  "secondStep": {
+    "heading": "Fidirana dingana roa",
+    "signingInAs": "Marina ny tenimiafinao. Dingana iray sisa mba hidirana amin’ny anarana {email}.",
+    "leadCode": "Sokafy ny rindranasa fanamarinanao ary ampidiro ny kaody aseho ho an’ny Glazecalc.",
+    "leadPasskey": "Ampiasao ny passkey-nao hamitana ny fidirana.",
+    "leadRecovery": "Ampidiro ny iray amin’ny kaody famerenana notahirizinao fony ianao nandefa ny fidirana dingana roa. Indray mandeha ihany no miasa ny kaody tsirairay.",
+    "code": "Kaody avy amin’ny rindranasa fanamarinanao",
+    "codeHint": "Isa {digits}. Misy kaody vaovao miseho isaky ny 30 segondra.",
+    "codeFormat": "Ampidiro ny kaody misy isa {digits} avy amin’ny rindranasa fanamarinanao.",
+    "recoveryCode": "Kaody famerenana",
+    "recoveryHint": "Tahaka ny abcde-12345 izy.",
+    "recoveryMissing": "Ampidiro ny iray amin’ny kaody famerenanao.",
+    "finish": "Vitao ny fidirana",
+    "usePasskey": "Ampiasao ny passkey",
+    "noPasskeysHere": "Tsy mahay mampiasa passkey ity mpitety ity. Mampiasà fomba hafa eto ambany, na midira amin’ny fitaovana mahay.",
+    "useRecovery": "Ampiasao kosa ny kaody famerenana",
+    "useApp": "Ampiasao kosa ny rindranasa fanamarinanao",
+    "startOver": "Atombohy hatrany am-boalohany",
+    "reloadNote": "Miandry {minutes} minitra ity dingana ity. Raha miala na mamerina manokatra ity pejy ity ianao dia mila mampiditra indray ny tenimiafinao.",
+    "expired": "Naharitra ela loatra ny fidirana. Ampidiro indray ny tenimiafinao azafady."
+  },
+  "passkey": {
+    "cancelled": "Tsy nampiasaina ny passkey: nofoanana na tapitra ny fotoana fangatahana, na tsy manana passkey ho an’ny Glazecalc ity fitaovana ity. Andramo indray azafady, na mampiasà fomba hafa.",
+    "registered": "Efa ao amin’ny kaontinao ity passkey ity.",
+    "browserFailed": "Tsy nahay nampiasa ity passkey ity ity mpitety ity. Andramo indray azafady, na mampiasà fomba hafa."
+  },
+  "forgot": {
+    "heading": "Avereno ny tenimiafinao",
+    "checkInbox": "Jereo ny boaty fandraisanao sy ny lahatahiry spam. Raha tsy misy tonga, hamarino ny adiresy ary mangataha indray.",
+    "intro": "Ampidiro ny mailaka ho an’ny kaontinao, ary handefasanay rohy hisafidianana tenimiafina vaovao ianao.",
+    "email": "Mailaka:",
+    "send": "Alefaso ny rohy famerenana",
+    "back": "Miverena amin’ny fidirana",
+    "failed": "Hadisoana: tsy afaka nandefa ny mailaka famerenana. Andramo indray azafady."
+  },
+  "reset": {
+    "heading": "Misafidiana tenimiafina vaovao",
+    "signIn": "Midira",
+    "incomplete": "Mila ny rohy avy amin’ny mailaka famerenana tenimiafina ity pejy ity, ary tsy feno ity iray ity.",
+    "askAgain": "Mangataha rohy vaovao",
+    "password": "Tenimiafina vaovao:",
+    "confirmation": "Hamarino ny tenimiafina vaovao:",
+    "save": "Tehirizo ny tenimiafina vaovao",
+    "hint": "Tarehintsoratra 8 farafahakeliny. Havoaka ny fitaovana rehetra tafiditra tao amin’ny kaonty.",
+    "failed": "Hadisoana: tsy afaka nanova ny tenimiafina. Andramo indray azafady.",
+    "secondStep": "Raha mampiasa fidirana dingana roa ny kaontinao dia mbola mila ny rindranasa fanamarinanao, passkey na kaody famerenana ianao hidirana."
+  },
+  "account": {
+    "trialTitle": "Ny fitsapanao",
+    "trialLead": "Manandrana ny Glazecalc amin’ny anarana {name} ianao.",
+    "keepHeading": "Tehirizo ny asanao",
+    "keepText": "Fafana amin’ny {date} ity fitsapana ity sy izay rehetra ao anatiny. Mamorona kaonty maimaim-poana hitahirizana azy ireo: mijanona araka ny nisy azy ny recettenao, akoranao ary naotinao, ary mijanona ho anarana asehono ny {name}.",
+    "createAccount": "Mamorona kaonty",
+    "title": "Ny kaontinao",
+    "signedInAs": "Miditra amin’ny anarana {email}.",
+    "contents": "Ato amin’ity pejy ity",
+    "changeHeading": "Ovay ny tenimiafinao",
+    "current": "Tenimiafina ankehitriny",
+    "currentMissing": "Ampidiro ny tenimiafinao ankehitriny.",
+    "password": "Tenimiafina vaovao",
+    "passwordHint": "Tarehintsoratra 8 farafahakeliny. Havoaka ny fitaovana hafa tafiditra tao amin’ity kaonty ity.",
+    "confirmation": "Hamarino ny tenimiafina vaovao",
+    "change": "Ovay ny tenimiafina",
+    "changeFailed": "Hadisoana: tsy afaka nanova ny tenimiafina. Andramo indray azafady.",
+    "deleteHeading": "Fafao ny kaontinao",
+    "deleteText": "Manaisotra ny kaontinao sy izay rehetra notahirizinao izany: recette, akora, fanampiny, naoty, firaketana fandoroana ary torohevitra. Tsy azo averina intsony izany.",
+    "deletePassword": "Ny tenimiafinao, hanamarinana",
+    "deletePasswordMissing": "Ampidiro ny tenimiafinao hanamarinana.",
+    "delete": "Fafao ny kaontiko",
+    "deleteFailed": "Hadisoana: tsy afaka namafa ny kaonty. Andramo indray azafady.",
+    "unverifiedHeading": "Hamarino ny mailakao",
+    "unverifiedText": "Nandefa rohy tany amin’ny {email} izahay fony ianao namorona ity kaonty ity. Sokafy mba hanamarinana fa anao io adiresy io. Mandra-pahatongan’izany dia tsy mandefa mailaka any izahay raha tsy mangataka ianao, toy ny famerenana tenimiafina.",
+    "resend": "Alefaso indray ny rohy",
+    "resendFailed": "Hadisoana: tsy afaka nandefa ny rohy. Andramo indray azafady.",
+    "emailHeading": "Ovay ny mailakao",
+    "emailText": "Mandefa rohy any amin’ny adiresy vaovao izahay, ary miova ny mailakao rehefa manokatra azy ianao. Ampandrenesinay koa ny adiresinao ankehitriny. Havoaka ny fitaovana rehetra tafiditra tao amin’ity kaonty ity.",
+    "newEmail": "Mailaka vaovao",
+    "emailPassword": "Ny tenimiafinao, hanamarinana",
+    "emailSend": "Alefaso ny rohy",
+    "emailFailed": "Hadisoana: tsy afaka nandefa ny rohy. Andramo indray azafady.",
+    "signOutHeading": "Mivoaha amin’ny toerana rehetra",
+    "signOutText": "Mamoaka anao avy amin’ny fitaovana rehetra, tafiditra ity iray ity, ary mampitsahatra ny access token-nao sy ny rohy fizaranao. Ampiasao raha very fitaovana ianao na mieritreritra fa misy olon-kafa manana ny fidiranao.",
+    "signOutButton": "Mivoaha amin’ny toerana rehetra",
+    "signOutFailed": "Hadisoana: tsy afaka nivoaka. Andramo indray azafady.",
+    "confirmStep": "Mandeha ny fidirana dingana roa, ka hamarino fa ianao io: ny tenimiafinao sy dingana faharoa."
+  },
+  "mfa": {
+    "heading": "Fidirana dingana roa",
+    "intro": "Mangataha dingana faharoa rehefa miditra ianao, ankoatra ny tenimiafinao: kaody avy amin’ny rindranasa fanamarinana, na passkey. Amin’izay dia mbola tsy afaka miditra ny olona mahafantatra ny tenimiafinao.",
+    "loadFailed": "Tsy azo nosokafana ny fidirana dingana roa. Avereno sokafana ny pejy azafady.",
+    "on": "Mandeha ny fidirana dingana roa.",
+    "onText": "Miditra amin’ny tenimiafinao sy dingana faharoa ianao, na amin’ny passkey irery.",
+    "off": "Maty ny fidirana dingana roa.",
+    "badgeOn": "Mandeha",
+    "badgeOff": "Maty",
+    "offText": "Mba handefasana azy, apetraho ny rindranasa fanamarinana na ampio passkey.",
+    "confirmEmailFirst": "Hamarino aloha ny mailakao, etsy ambony. Ampiasainay izany hilazana aminao ny fanovana ny fomba fidiranao, sy hanampiana raha very ny dingana faharoanao.",
+    "appHeading": "Rindranasa fanamarinana",
+    "appText": "Ny rindranasa eo amin’ny findainao na ao amin’ny mpitantana tenimiafinao dia mampiseho kaody vaovao isaky ny 30 segondra, ampidirina rehefa miditra ianao.",
+    "addApp": "Apetraho ny rindranasa fanamarinana",
+    "removeApp": "Esory ny rindranasa fanamarinana",
+    "added": "Nampiana tamin’ny {date}.",
+    "lastUsed": "Nampiasaina farany tamin’ny {date}.",
+    "notUsed": "Mbola tsy nampiasaina.",
+    "passkeysHeading": "Passkey",
+    "passkeysText": "Mampiditra anao amin’ny dian-tananao, endrikao na hidin’ny efijery ny passkey iray, eo amin’ity fitaovana ity na eo amin’ny findainao. Afaka ho dingana faharoanao izy, na hampiditra anao irery, tsy mila tenimiafinao.",
+    "noPasskeysHere": "Tsy mahay manamboatra na mampiasa passkey ity mpitety ity. Andramo mpitety na fitaovana hafa.",
+    "addPasskey": "Ampio passkey",
+    "removePasskey": "Esory ny passkey",
+    "rename": "Ovao anarana",
+    "remove": "Esory",
+    "renameLabel": "Anarana vaovao ho an’ny \"{name}\"",
+    "saveName": "Tehirizo ny anarana",
+    "name": "Anarana ho an’ny passkey",
+    "nameHint": "Mba hahafahanao manavaka ny passkey-nao, toy ny \"Solosaina\" na \"Finday\".",
+    "nameCheck": "Omeo anarana misy tarehintsoratra 1 hatramin’ny {most} ny passkey.",
+    "passkeyLimit": "Manana passkey {most} ianao, izay betsaka indrindra azon’ny kaonty iray ananana. Esory ny iray hanampiana hafa.",
+    "codesTitle": "Kaody famerenana",
+    "codesLeft": "{count, plural, one {Kaody famerenana # amin’ny {total} sisa.} other {Kaody famerenana # amin’ny {total} sisa.}} Raha tsy afaka mampiasa ny rindranasanao na passkey ianao, dia midira amin’ny kaody iray. Indray mandeha ihany no miasa ny kaody tsirairay.",
+    "codesLow": "Manaova kaody vaovao tsy ho ela. Raha lany izy ireo ary very ny rindranasanao sy ny passkey-nao, dia tsy afaka miditra ianao.",
+    "newCodes": "Manaova kaody famerenana vaovao",
+    "offHeading": "Fanajanona azy",
+    "offWhat": "Mijanona mandeha ny fidirana dingana roa raha mbola manana rindranasa fanamarinana na passkey ianao. Ny fanesorana ny farany amin’izy ireo no manajanona azy, ary avy eo:",
+    "offPassword": "Ny tenimiafinao irery ihany no ilaina amin’ny fidirana, ka afaka miditra izay mahafantatra azy.",
+    "offCodes": "Mijanona tsy miasa ny kaody famerenanao.",
+    "offSignOut": "Avoaka ny fitaovana hafa rehetra tafiditra ao amin’ny kaontinao. Mijanona tafiditra ity iray ity.",
+    "offEmail": "Handefasanay mailaka ianao fa najanona izy.",
+    "offRemoveApp": "Ajanony ny fidirana dingana roa (manaisotra ny rindranasa)",
+    "offRemoveAppFirst": "Esory ny rindranasa, mba hanombohana manajanona azy",
+    "offPasskeys": "{count, plural, =1 {Mba hanajanona azy, esory ny passkey-nao ao amin’ny Passkey, etsy ambony.} one {Mba hanajanona azy, esory ny passkey # ao amin’ny Passkey, etsy ambony.} other {Mba hanajanona azy, esory ny passkey-nao # ao amin’ny Passkey, etsy ambony.}}",
+    "offPasskeysToo": "{count, plural, =1 {Manana passkey iray koa ianao: esory ao amin’ny Passkey, etsy ambony, miaraka amin’ny rindranasa.} one {Manana passkey # koa ianao: esory ao amin’ny Passkey, etsy ambony, miaraka amin’ny rindranasa.} other {Manana passkey # koa ianao: esory ao amin’ny Passkey, etsy ambony, miaraka amin’ny rindranasa.}}",
+    "addAppText": "Mba hametrahana rindranasa fanamarinana, hamarino aloha fa ianao io.",
+    "removeAppText": "Mba hanesorana ny rindranasa fanamarinana, hamarino fa ianao io.",
+    "addPasskeyText": "Omeo anarana ny passkey ary hamarino fa ianao io. Avy eo hangataka anao hanao ny passkey ny mpitety anao.",
+    "removePasskeyText": "Mba hanesorana ny passkey \"{name}\", hamarino fa ianao io.",
+    "newCodesText": "Manolo ny taloha ireo kaody vaovao, ka tsy miasa intsony ireo taloha. Hamarino fa ianao io.",
+    "lastFactor": "Ity no dingana faharoanao farany, ka mijanona ny fidirana dingana roa ary tsy miasa intsony ny kaody famerenanao.",
+    "continue": "Tohizo",
+    "cancel": "Aoka ihany",
+    "password": "Ny tenimiafinao",
+    "factorLegend": "Ary ny dingana faharoanao",
+    "passkeyNext": "Hangataka ny passkey-nao ny mpitety anao rehefa manohy ianao.",
+    "passkeyReadyText": "Misaotra. Izao ataovy ny passkey \"{name}\": rehefa manindry ny bokotra ianao, hangataka ny dian-tananao, endrikao na hidin’ny efijery, na ny findainao, ny mpitety anao. Raha tsy mandeha izany dia afaka manandrana indray mandritra ny {minutes} minitra ianao tsy mila manamarina indray.",
+    "passkeyCreate": "Ampio izao ny passkey",
+    "useApp": "Ampiasao kosa ny rindranasa fanamarinanao",
+    "usePasskey": "Ampiasao kosa ny passkey",
+    "useRecovery": "Ampiasao kosa ny kaody famerenana",
+    "failed": "Hadisoana: tsy afaka nanao ny fanovana. Andramo indray azafady.",
+    "setupHeading": "Apetraho ny rindranasa fanamarinanao",
+    "setupOpen": "Sokafy ny rindranasa fanamarinanao ary safidio ny hanampy kaonty.",
+    "setupScan": "Karohy amin’ny rindranasa ity kaody QR ity, na soraty ny fanalahidy.",
+    "setupTap": "Tsindrio ny bokotra hanampiana ny Glazecalc ao amin’ny rindranasa fanamarinana na mpitantana tenimiafina eto amin’ity finday ity.",
+    "showQr": "Asehoy ny kaody QR, mba hametrahana azy amin’ny fitaovana hafa",
+    "setupScanOther": "Karohy izy amin’ny rindranasa fanamarinana eo amin’ilay fitaovana hafa.",
+    "qrAlt": "Kaody QR hanampiana ny Glazecalc ao amin’ny rindranasa fanamarinana",
+    "key": "Fanalahidy",
+    "copyKey": "Adikao ny fanalahidy",
+    "openInApp": "Ampio ao amin’ny rindranasa fanamarinana eto amin’ity fitaovana ity",
+    "clipboardNote": "Mety hijanona ao amin’ny tantaran’ny clipboard-nao ny soratra nadika ary ho tonga any amin’ny fitaovanao hafa. Apetaho mivantana ao amin’ny mpitantana tenimiafinao izy, avy eo diovy ny tantaran’ny clipboard-nao.",
+    "setupCode": "Ampidiro ny kaody misy isa {digits} asehon’ny rindranasa izao ho an’ny Glazecalc",
+    "setupFinish": "Vitao ny fametrahana",
+    "codesHeading": "Ny kaody famerenanao",
+    "codesText": "Tehirizo amin’ny toerana azo antoka ireo, toy ny mpitantana tenimiafinao, na atontao ary tehirizo miaraka amin’ny taratasinao. Raha tsy afaka mampiasa ny rindranasanao na passkey ianao, dia midira amin’ny kaody iray. Indray mandeha ihany no miasa ny kaody tsirairay. Izao ihany no aseho izy ireo.",
+    "print": "Atontao ny kaody",
+    "printNote": "Indray mandeha ihany no miasa ny kaody tsirairay. Tehirizo amin’ny toerana azo antoka ity pejy ity.",
+    "download": "Ampidino ho rakitra soratra",
+    "copy": "Adikao ny kaody",
+    "copied": "Voadika.",
+    "copyFailed": "Tsy voadika. Safidio ny soratra ary adikao.",
+    "saved": "Efa notahiriziko izy ireo",
+    "fileTitle": "Kaody famerenana Glazecalc ho an’ny {email}",
+    "fileNote": "Indray mandeha ihany no miasa ny kaody tsirairay. Tehirizo amin’ny toerana azo antoka ity rakitra ity."
+  },
+  "export": {
+    "heading": "Ampidino ny angonako",
+    "text": "Tehirizo ho rakitra iray ny dika mitovy amin’izay rehetra ao amin’ny kaontinao: ny mombamomba anao, fandrindrana, akora ananana, recette, akora, fanampiny, naoty, firaketana fandoroana, torohevitra ary fako. Tsy tafiditra ao ny tenimiafinao. Tehirizo amin’ny toerana mitokana ilay rakitra, satria mirakitra izay rehetra notahirizinao izy.",
+    "json": "Ampidino ny zava-drehetra (JSON)",
+    "csvText": "Na tehirizo ho tabilao ny recettenao ihany na ny akoranao manokana ihany, mba hosokafana ao amin’ny Excel, Numbers na Sheets.",
+    "recipes": "Recette (CSV)",
+    "materials": "Akora (CSV)"
+  },
+  "import": {
+    "heading": "Ampidiro ny angonako",
+    "text": "Ampidiro ato amin’ity kaonty ity ny firaketana avy amin’ny rakitra angona Glazecalc (ny rakitra JSON avy amin’ny Ampidino ny angonako): avy amin’ny kaonty hafa, na dika mitovy notahirizinao. Hitanao izay ao anatiny alohan’ny hampiana na inona na inona.",
+    "never": "Ny firaketana ihany no ampidirina, ary raha safidinao, ny fandrindrana, vidiny ary akora ananana. Tsy mihitsy ny kaonty, ny mailakany, fomba fidirany, access token, rohy fizarana, tantara na fako.",
+    "choose": "Misafidiana rakitra angona Glazecalc (.json)",
+    "tooBig": "Lehibe mihoatra ny 20 MB ity rakitra ity, izay fetra ambony indrindra amin’ny fampidirana iray.",
+    "notJson": "Tsy azo vakiana ity rakitra ity. Safidio ny rakitra JSON avy amin’ny Ampidino ny angonako azafady.",
+    "previewFailed": "Tsy voavaky ity rakitra ity. Andramo indray azafady.",
+    "previewHeading": "Izay ao anatin’ity rakitra ity",
+    "row": "{what}: {new} hampiana, {identical} efa eto (nodinganina), {similar} mitovy anarana amin’ny iray amin’ny anao",
+    "kinds": {
+      "recipes": "{count, plural, one {recette #} other {recette #}}",
+      "materials": "{count, plural, one {akora #} other {akora #}}",
+      "additives": "{count, plural, one {fanampiny #} other {fanampiny #}}",
+      "firing": "{count, plural, one {firaketana fandoroana #} other {firaketana fandoroana #}}",
+      "notes": "{count, plural, one {naoty #} other {naoty #}}",
+      "advice": "{count, plural, one {torohevitra #} other {torohevitra #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {Singa # no manonona akora tsy ao anatin’ilay rakitra. Mitazona ny famakafakana azy izy, saingy tsy mifandray amin’ny akora intsony.} other {Singa # no manonona akora tsy ao anatin’ilay rakitra. Mitazona ny famakafakana azy izy ireo, saingy tsy mifandray amin’ny akora intsony.}}",
+      "firingLinkDropped": "{count, plural, one {Rohy # mankany amin’ny firaketana fandoroana tsy ao anatin’ilay rakitra no navela.} other {Rohy # mankany amin’ny firaketana fandoroana tsy ao anatin’ilay rakitra no navela.}}",
+      "noteUnlinked": "{count, plural, one {Naoty # no momba ny firaketana tsy ao anatin’ilay rakitra. Tehirizina ho naoty ankapobeny izy.} other {Naoty # no momba ny firaketana tsy ao anatin’ilay rakitra. Tehirizina ho naoty ankapobeny izy ireo.}}",
+      "keyDropped": "{count, plural, one {Vidiny na akora ananana # no manonona akora tsy ao anatin’ilay rakitra, ka navela.} other {Vidiny na akora ananana # no manonona akora tsy ao anatin’ilay rakitra, ka navela.}}"
+    },
+    "similarHeading": "Mitovy anarana, tsy mitovy votoatiny",
+    "similarText": "Mitovy anarana amin’ny firaketana efa anananao ireo, nefa tsy mitovy votoatiny. Safidio izay hatao amin’ny tsirairay.",
+    "replaceNote": "Ny Soloina dia mametraka ny kinovan’ilay rakitra ho solon’ny anao. Mijanona ao amin’ny tantaran’ny firaketana ny kinovanao, ka azonao iverenana.",
+    "allBoth": "Tazony izy roa ho an’ny rehetra",
+    "allSkip": "Dingano daholo",
+    "allReplace": "Soloy daholo",
+    "choiceBoth": "Tazony izy roa",
+    "choiceSkip": "Dingano",
+    "choiceReplace": "Soloy ny ahy",
+    "yours": "Ny anao: {title}",
+    "untitled": "Tsy misy lohateny",
+    "chooseEach": "Safidio azafady izay hatao amin’ny firaketana tsirairay mitovy anarana amin’ny iray amin’ny anao.",
+    "optionsHeading": "Alaina avy amin’ilay rakitra koa",
+    "optPreferences": "{count, plural, one {fandrindrana #, ho solon’ny ahy} other {fandrindrana #, ho solon’ny ahy}}",
+    "optPrices": "{count, plural, one {vidin’akora #; ny vidin’ilay rakitra no mandresy ho an’ny akora efa nomeko vidiny koa} other {vidin’akora #; ny vidin’ilay rakitra no mandresy ho an’ny akora efa nomeko vidiny koa}}",
+    "optShelf": "{count, plural, one {akora ananana #, nampiana tamin’ny ahy} other {akora ananana #, nampiana tamin’ny ahy}}",
+    "overLimit": "Hanampy firaketana {count} ity, nefa {room} sisa ny toerana ao amin’ny kaontinao. Esory ny firaketana sasany azafady, na dingano ny sasany amin’ireto.",
+    "nothingNew": "Efa eto daholo ny zava-drehetra ato amin’ity rakitra ity.",
+    "import": "Ampidiro",
+    "cancel": "Misafidiana rakitra hafa",
+    "importFailed": "Tsy nandeha ny fampidirana. Tsy nisy zavatra nampidirina. Andramo indray azafady.",
+    "problemRow": "{kind, select, recipes {Recette} materials {Akora} additives {Fanampiny} firing {Firaketana fandoroana} notes {Naoty} advice {Torohevitra} other {Firaketana}} {number} {title}: {reason}",
+    "problemNotObject": "tsy firaketana",
+    "problemMissing": "tsy ampy ny {field}",
+    "problemInvalid": "tsy mety ny {field}",
+    "doneHeading": "Vita ny fampidirana",
+    "doneRow": "{what}: {added} nampiana, {replaced} nosoloina, {skipped} nodinganina",
+    "undoText": "Azonao averina ity fampidirana ity hatramin’ny {date}. Ny Avereno dia manaisotra izay rehetra nampiany, miaraka amin’izay fanovana natao tamin’ireo firaketana ireo hatramin’izay, ary mamerina izay nosoloiny.",
+    "undo": "Avereno ity fampidirana ity",
+    "undone": "Nesorina ilay fampidirana.",
+    "undoFailed": "Tsy voaverina ilay fampidirana. Andramo indray azafady.",
+    "again": "Ampidiro rakitra hafa"
+  },
+  "trash": {
+    "heading": "Fako",
+    "text": "Miandry ao amin’ny Fako mandritra ny 30 andro izay esorinao avy ao amin’ny kahienao. Avereno avy ao izy, na fafao tanteraka.",
+    "open": "Sokafy ny Fako"
+  },
+  "shared": {
+    "heading": "Recette nozaraina",
+    "text": "Ny recette zarainao amin’ny alalan’ny rohy, izay azon’ny rehetra mitazona ilay rohy vakiana tsy mila kaonty. Indray mandeha ihany no aseho ny rohy, rehefa noforonina, ka tsy azo aseho eto. Raha hizara recette indray dia manaova rohy vaovao eo ambanin’ny Hafa amin’ilay recette.",
+    "since": "Nozaraina hatramin’ny {date}",
+    "notesShown": "Aseho ny naoty",
+    "notesHidden": "Tsy aseho ny naoty",
+    "untitled": "Recette tsy misy lohateny",
+    "stop": "Atsaharo ny fizarana",
+    "stopName": "Atsaharo ny fizarana ny {name}",
+    "stopped": "Tsy zaraina intsony ny {name}. Tsy miasa intsony ny rohiny.",
+    "stopFailed": "Tsy nandeha izany. Andramo indray azafady.",
+    "fetchFailed": "Tsy azo nosokafana ny recettenao nozaraina. Andramo indray azafady.",
+    "none": "Tsy mizara recette na iray aza ianao."
+  },
+  "settings": {
+    "heading": "Fandrindrana",
+    "intro": "Voatahiry miaraka amin’ny kaontinao, ka mitoetra amin’ny fitaovana rehetra.",
+    "saveFailed": "Tsy voatahiry ilay fandrindrana. Andramo indray azafady.",
+    "language": {
+      "legend": "Fiteny",
+      "help": "Ny fitenin’ny rindranasa, ny torolalana ary ny mailakao. Manokatra ity pejy ity amin’izany fiteny izany ny fanovana azy.",
+      "saved": "Voatahiry: {language}."
+    },
+    "region": {
+      "legend": "Toerana iasanao",
+      "none": {
+        "label": "Tsy nofidina",
+        "saved": "Voatahiry: tsy misy faritra nofidina; manaraka ny mpitety anao ny safidy fototra."
+      },
+      "saved": "Voatahiry: {region}.",
+      "help": "Ny akora amidy any, ary ny safidy fototra ho an’ny isa, daty, hafanana ary kôna eto ambany. Mandra-pisafidiananao dia manaraka ny fitenin’ny mpitety anao izy ireo."
+    },
+    "format": {
+      "legend": "Isa sy daty",
+      "auto": {
+        "label": "Araka ny fiteniko sy ny faritra misy ahy",
+        "saved": "Voatahiry: isa sy daty araka ny fanoratan’ny fiteninao sy ny faritra misy anao."
+      },
+      "saved": "Voatahiry: isa sy daty araka ny any {language}.",
+      "help": "Ny fomba fanoratra isa sy daty: 12,345.6 na 12.345,6, sy ny filahatry ny andro sy ny volana."
+    },
+    "calendar": {
+      "legend": "Kalandrie",
+      "help": "Ny kalandrie anehoana ny daty. Mijanona amin’ny kalandrie gregoriana ny daty soratanao.",
+      "gregory": {
+        "label": "Gregoriana",
+        "saved": "Voatahiry: aseho amin’ny kalandrie gregoriana ny daty."
+      },
+      "buddhist": {
+        "label": "Vanim-potoana bodista thai",
+        "saved": "Voatahiry: aseho amin’ny vanim-potoana bodista thai ny daty."
+      },
+      "japanese": {
+        "label": "Vanim-potoana japoney",
+        "saved": "Voatahiry: aseho amin’ny vanim-potoana japoney ny daty."
+      }
+    },
+    "digits": {
+      "legend": "Tarehimarika",
+      "help": "Ny tarehimarika anehoana ny isa. Manana ny azy manokana ny fiteny sasany, toy ny arabo, bengali ary hindi, ary ny toerana misy anao no manapaka izay mahazatra. Afaka manoratra isa amin’ny iray amin’izy roa ianao.",
+      "auto": {
+        "label": "Araka ny mahazatra eo amin’ny toerana misy anao",
+        "saved": "Voatahiry: tarehimarika araka ny mahazatra eo amin’ny toerana misy anao."
+      },
+      "western": {
+        "label": "Tarehimarika tandrefana, 0–9",
+        "saved": "Voatahiry: aseho amin’ny tarehimarika 0–9 ny isa."
+      },
+      "native": {
+        "label": "Tarehimariky ny fiteny manokana, raha manana izy",
+        "saved": "Voatahiry: aseho amin’ny tarehimariky ny fiteny manokana ny isa, raha manana izy."
+      }
+    },
+    "decimalMark": {
+      "legend": "Fanoratana habetsahana",
+      "either": {
+        "label": "Faingo na teboka ho an’ny desimaly",
+        "example": "12,5 or 12.5",
+        "saved": "Voatahiry: azo soratana amin’ny faingo na teboka ny habetsahana."
+      },
+      "comma": {
+        "label": "Faingo ho an’ny desimaly",
+        "saved": "Voatahiry: soratana amin’ny faingo ho an’ny desimaly ny habetsahana."
+      },
+      "point": {
+        "label": "Teboka ho an’ny desimaly",
+        "saved": "Voatahiry: soratana amin’ny teboka ho an’ny desimaly ny habetsahana."
+      },
+      "help": "Raha na iray na iray, ny habetsahana toy ny 1,250 dia vakiana araka ny fomba fanoratra ny isanao etsy ambony."
+    },
+    "temperature": {
+      "legend": "Hafanana",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Voatahiry: hafanana amin’ny °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Voatahiry: hafanana amin’ny °F."
+      },
+      "help": "Mandra-pisafidiananao, manaraka ny faritra misy anao izany: °F any Etazonia, °C any an-kafa."
+    },
+    "cones": {
+      "legend": "Fandoroana",
+      "orton": {
+        "label": "Kôna Orton",
+        "example": "kôna 04, kôna 6",
+        "saved": "Voatahiry: fandoroana amin’ny kôna Orton."
+      },
+      "sk": {
+        "label": "Kôna SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Voatahiry: fandoroana amin’ny kôna SK."
+      },
+      "temperature": {
+        "label": "Hafanana, toy ny fandaharan’ny mpanara-maso lafaoro",
+        "saved": "Voatahiry: fandoroana amin’ny hafanana."
+      },
+      "help": "Mandra-pisafidiananao, manaraka ny faritra misy anao izany: kôna Orton any Etazonia, Fanjakana Mitambatra, Irlandy, Aostralia ary Nouvelle-Zélande, kôna SK any Japana, hafanana any amin’ny sisa amin’i Eoropa."
+    },
+    "density": {
+      "legend": "Hakitroky ny émail",
+      "sg": {
+        "label": "Hakitroka manokana (SG)",
+        "saved": "Voatahiry: hakitroky ny émail ho hakitroka manokana (SG).",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degre Baumé, avy amin’ny hydromètre",
+        "saved": "Voatahiry: hakitroky ny émail amin’ny degre Baumé."
+      },
+      "pint": {
+        "label": "Lanjan’ny pint, ny onsia ao amin’ny pint imperial iray",
+        "saved": "Voatahiry: hakitroky ny émail ho lanjan’ny pint."
+      },
+      "help": "Ny fomba anomezan’ny torolalana ny hatevin’ny émail. Mandra-pisafidiananao, manaraka ny faritra misy anao izany: degre Baumé any Italia sy Japana, hakitroka manokana (SG) any an-kafa."
+    },
+    "currency": {
+      "legend": "Vola ho an’ny vidiny",
+      "help": "Amin’ity vola ity ny vidiny omenao ho an’ny akora, sy ny vidin’ny andiany iray. Tsy mamadika ny vidiny efa nomenao ny fanovana azy. Mandra-pisafidiananao dia manaraka ny faritra misy anao izany.",
+      "saved": "Voatahiry: vidiny amin’ny {currency}.",
+      "notConverted": "Tsy novana ny vidinao voatahiry: mbola ireo isa nomenao ihany izy ireo."
+    },
+    "theme": {
+      "legend": "Mazava na maizina",
+      "system": {
+        "label": "Araka ny fandrindran’ity fitaovana ity",
+        "saved": "Voatahiry: mazava na maizina araka ny fandrindran’ny fitaovana tsirairay."
+      },
+      "light": {
+        "label": "Mazava",
+        "saved": "Voatahiry: mazava foana."
+      },
+      "dark": {
+        "label": "Maizina",
+        "saved": "Voatahiry: maizina foana."
+      },
+      "help": "Mainty eo ambony fotsy foana ny recette atonta."
+    },
+    "palette": {
+      "legend": "Loko",
+      "saved": "Voatahiry: bokotra sy rohy {palette}.",
+      "help": "Ho an’ny bokotra, rohy ary tabilao, mitondra ny anaran’ny émail. Mora vakiana amin’ny mazava sy amin’ny maizina ny tsirairay."
+    },
+    "weightUnit": {
+      "legend": "Lanjan’ny andiany",
+      "grams": {
+        "label": "Grama",
+        "saved": "Voatahiry: amin’ny grama ny lanjan’ny andiany."
+      },
+      "pounds": {
+        "label": "Livatra sy onsia",
+        "saved": "Voatahiry: amin’ny livatra sy onsia ny lanjan’ny andiany."
+      },
+      "help": "Ho an’ny andiany atonta."
+    },
+    "gramPrecision": {
+      "legend": "Grama amin’ny andiany atonta",
+      "single": {
+        "label": "Hatramin’ny ampahafolon’ny grama",
+        "saved": "Voatahiry: aseho hatramin’ny ampahafolony ny grama."
+      },
+      "full": {
+        "label": "Fahamarinana feno",
+        "saved": "Voatahiry: aseho feno ny grama, hatramin’ny desimaly 5."
+      },
+      "help": "Amin’ny ampahafolony, mbola mampiseho ampahazato (2.35 g) ny habetsahana latsaky ny 10 g, ho an’ny mpandoko ao amin’ny andiany fitsapana kely."
+    },
+    "lead": {
+      "legend": "Firaka (Pb)",
+      "off": {
+        "label": "Maty: tsy manampy na manolotra firaka (Pb) amin’ny recette mihitsy",
+        "saved": "Voatahiry: tsy ampiana na atolotra amin’ny recette mihitsy ny firaka (Pb)."
+      },
+      "on": {
+        "label": "Mandeha: azo ampiana sy atolotra ny akora misy firaka (Pb)",
+        "saved": "Voatahiry: azo ampiana sy atolotra ny akora misy firaka (Pb)."
+      },
+      "help": "Misy poizina ny firaka (Pb) raha fohina na atelina ary miangona ao amin’ny vatana, ary afaka mamoaka azy ho ao amin’ny sakafo sy zava-pisotro ny émail misy firaka; tsy misy kajy mahay milaza raha manao izany ny zavatra voadoro iray. Rehefa maty izy dia mbola misokatra araka ny nisy azy ihany ny recette efa misy firaka.",
+      "warning": "Aza mampiasa firaka (Pb) afa-tsy amin’ny endrika fritte, fa tsy manta toy ny firaka mena, fotsy na mavo na litharge mihitsy. Afangaroy mando izy, aza atifitra mihitsy, manaova saron-tava fiarovana rivotra (respirator) ary diovy mando. Tazony lavitra ny sakafo sy zava-pisotro ny vilany sy bakoly misy émail firaka raha tsy nandalo fitsapana fahalefahana metaly tao amin’ny laboratoara ilay zavatra voadoro.",
+      "turnOn": "Alefaso ny firaka",
+      "keepOff": "Tazony maty izy"
+    },
+    "englishTerms": {
+      "legend": "Teny anglisy",
+      "off": {
+        "label": "Maty",
+        "saved": "Voatahiry: tsy misy teny anglisy."
+      },
+      "on": {
+        "label": "Asehoy ny teny anglisy aorian’ny teny fototra",
+        "saved": "Voatahiry: aseho ny teny anglisy aorian’ny teny fototra."
+      },
+      "help": "Ho an’ny famakiana loharano anglisy, toy ny Digitalfire, eo anilan’ity iray ity: mahazo ny teny anglisiny ao anaty fonon-teny ny teny fototra."
+    },
+    "notice": {
+      "legend": "Filazana fandikan-teny",
+      "shown": {
+        "label": "Aseho",
+        "saved": "Voatahiry: aseho ny filazana."
+      },
+      "hidden": {
+        "label": "Miafina",
+        "saved": "Voatahiry: nafenina ny filazana. Mijanona ao amin’ny torolalana fiarovana ny andalana iray aminy.",
+        "savedPlain": "Voatahiry: nafenina ny filazana. Mijanona eo an-tampon’ny pejy tsirairay ny andalana iray aminy."
+      },
+      "help": "Ny naoty eo an-tampon’ny pejy tsirairay milaza fa nadika tamin’ny AI izany, miaraka amin’ny fomba hanolorana fanitsiana."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Hamarino ny mailakao",
+    "intro": "Tsindrio ny bokotra mba hanamarinana ity adiresy ity.",
+    "confirm": "Hamarino",
+    "incomplete": "Mila ny rohy avy amin’ny mailaka fanamarinana ity pejy ity, ary tsy feno ity iray ity.",
+    "account": "Ny kaontinao",
+    "signIn": "Midira",
+    "failed": "Hadisoana: tsy voamarina ilay adiresy. Andramo indray azafady."
+  },
+  "providers": {
+    "continueGoogle": "Tohizo amin’ny Google",
+    "continueGithub": "Tohizo amin’ny GitHub",
+    "continueMicrosoft": "Midira amin’ny Microsoft",
+    "failed": "Tsy nandeha ny fidirana. Andramo indray azafady.",
+    "heading": "Google, GitHub sy Microsoft",
+    "intro": "Ampifandraiso ny kaonty Google, GitHub na Microsoft mba hidirana aminy. Ny id-n’ny kaonty avy any ihany no tehirizin’ny Glazecalc, tsy mihitsy ny anarany, sariny na zavatra hafa, ary mbola mangataka ny dingana faharoany ny fidirana dingana roa.",
+    "passwordless": "Tsy manana tenimiafina ity kaonty ity. Mba hanovana ny mailakao, fidirana dingana roa na ny fomba fidiranao, na hamafana ny kaontinao, dia hamarino fa ianao io amin’ny fidirana indray amin’ny Google, GitHub na Microsoft, izay nampifandraisinao. Azonao atao koa ny mametraka tenimiafina.",
+    "setPassword": "Alefaso amiko amin’ny mailaka ny rohy hametrahana tenimiafina",
+    "setPasswordUnlinks": "Ny fametrahana tenimiafina amin’ny rohy nalefa tamin’ny mailaka dia manaisotra ny fifandraisana amin’ny Google, GitHub sy Microsoft koa. Azonao ampifandraisina indray izy ireo avy eo.",
+    "setPasswordFailed": "Tsy afaka nandefa ny rohy. Andramo indray azafady.",
+    "confirmFirst": "Hamarino aloha ny mailakao, amin’ny alalan’ny rohy nalefanay taminao, mba hampifandraisana ny Google, GitHub na Microsoft.",
+    "linkedOn": "Nampifandraisina tamin’ny {date}",
+    "notLinked": "Tsy mifandray",
+    "link": "Ampifandraiso amin’ny {provider}",
+    "unlink": "Esory ny fifandraisana amin’ny {provider}",
+    "linkFailed": "Tsy afaka nampifandray azy. Andramo indray azafady.",
+    "reauthIntro": "Tsy manana tenimiafina ity kaonty ity, ka hamarino fa ianao io amin’ny fidirana indray. Avy eo ataovy ao anatin’ny 5 minitra ny fanovana.",
+    "reauthButton": "Midira indray amin’ny {provider}",
+    "reauthHeld": "Niditra indray tamin’ny {provider} ianao. Afaka manao fanovana iray tsy mila tenimiafina ao anatin’ny 5 minitra manaraka ianao.",
+    "reauthFirst": "Midira indray aloha azafady, amin’ny iray amin’ireo bokotra etsy ambony.",
+    "reauthFailed": "Tsy afaka nanomboka fidirana indray. Andramo indray azafady."
+  },
+  "apps": {
+    "title": "Rindranasa mifandray",
+    "lead": "Ny mpanampy, script ary rindranasa afaka mahatratra ny firaketanao. Jereo izay nataon’ny tsirairay, avereno izay nalefany any amin’ny Fako, ary atsaharo izy amin’izay tianao.",
+    "listHeading": "Ny rindranasanao mifandray sy access token",
+    "listLabel": "Rindranasa mifandray sy access token",
+    "makeToken": "Manaova access token",
+    "none": "Tsy misy zavatra mifandray amin’ny kaontinao.",
+    "loadFailed": "Tsy azo nosokafana ny rindranasanao mifandray. Avereno sokafana ny pejy mba hanandrana indray azafady.",
+    "kindToken": "Access token",
+    "kindOauth": "Rindranasa mifandray",
+    "clientHost": "Adiresin’ny rindranasa: {host}",
+    "redirectHost": "Mamerina anao any amin’ny: {host}",
+    "last90": "Tao anatin’ny 90 andro farany:",
+    "nothingDone": "Tsy nanova na inona na inona izy tao anatin’ny 90 andro farany.",
+    "count": {
+      "create": "{count, plural, one {firaketana # natao} other {firaketana # natao}}",
+      "change": "{count, plural, one {firaketana # novana} other {firaketana # novana}}",
+      "trash": "{count, plural, one {firaketana # nalefa any amin’ny Fako} other {firaketana # nalefa any amin’ny Fako}}",
+      "restore": "{count, plural, one {firaketana # naverina} other {firaketana # naverina}}",
+      "undo": "{count, plural, one {fanovana # nofoanana} other {fanovana # nofoanana}}"
+    },
+    "action": {
+      "create": "Nanao",
+      "change": "Nanova",
+      "trash": "Nandefa tany amin’ny Fako:",
+      "restore": "Namerina:",
+      "undo": "Nanafoana fanovana tamin’ny"
+    },
+    "show": "Asehoy ny antsipiriany",
+    "hide": "Afeno ny antsipiriany",
+    "showNamed": "Asehoy ny antsipirian’ny {name}",
+    "hideNamed": "Afeno ny antsipirian’ny {name}",
+    "loading": "Maka...",
+    "detailFailed": "Tsy azo nosokafana ny antsipiriany. Andramo indray azafady.",
+    "movedHeading": "Nalefa any amin’ny Fako",
+    "movedNone": "Tsy misy zavatra nalefany mbola ao amin’ny Fako.",
+    "putAllBack": "Avereno daholo",
+    "activityHeading": "Izay nataony",
+    "activityNone": "Tsy misy tao anatin’ny 90 andro farany.",
+    "older": "Asehoy ny taloha kokoa",
+    "revokeQuestion": "Foanana ve ny {name}? Mijanona tsy miasa avy hatrany izy.",
+    "revokeYes": "Eny, foano",
+    "revokeAll": "Foano daholo",
+    "revokeAllQuestion": "{count, plural, one {Foanana ve ny fifandraisana # mbola miasa?} other {Foanana daholo ve ny fifandraisana # mbola miasa?}} Mijanona tsy miasa avy hatrany izy ireo.",
+    "revokeFailed": "Hadisoana: tsy afaka nanafoana. Andramo indray azafady.",
+    "restoreFailed": "Hadisoana: tsy tafaverina ireo firaketana. Andramo indray azafady.",
+    "selfDescribed": "milaza ny tenany",
+    "selfDescribedNote": "Nisoratra anarana tenany izy, ka ny lazainy momba ny tenany ihany ny anarany.",
+    "confirm": {
+      "heading": "Hamarino alohan’ny fanovana",
+      "intro": "Safidio raha miandry mandra-panekeo azy eto, rehefa tafiditra, ny fanovana avy amin’ny mpanampy, rindranasa na access token. Tsy misy zavatra ovana amin’izay angatahiny raha tsy manao izany ianao.",
+      "off": "Aza manontany mihitsy",
+      "offHint": "Atao avy hatrany ny fanovana. Mitahiry ny firaketana araka ny teo aloha ny tsirairay, ka azonao averina, ary aseho eto ambany izay nataon’ny rindranasa tsirairay.",
+      "removals": "Manontania alohan’ny fanesorana",
+      "removalsHintSite": "Ny fandefasana firaketana any amin’ny Fako, fanesorana akora amin’ny akora anananao, na fanesorana firaketana fandoroana amin’ny recette iray dia miandry ny fankatoavanao eto amin’ity tranonkala ity.",
+      "all": "Manontania alohan’ny fanovana rehetra",
+      "allHint": "Ny firaketana vaovao, fanovana, famerenana ary fanesorana rehetra dia miandry ny fankatoavanao eto amin’ity tranonkala ity.",
+      "how": "Manana ny pejiny manokana ny fanovana miandry, izay omen’ny mpanampy na script rohy aminao. Miandry 30 minitra izy, avy eo tsy misy zavatra ovana. Ny access token natao niaraka tamin’ny \"Tsy mila fanamarinana ny fanovana avy amin’ity token ity\" dia tsy anontaniana mihitsy.",
+      "exempt": "Tsy mila fanamarinana ny fanovany.",
+      "saveFailed": "Hadisoana: tsy voatahiry ny safidinao. Andramo indray azafady."
+    }
+  },
+  "connect": {
+    "title": "Mampifandray rindranasa amin’ny kaontinao",
+    "loading": "Maka...",
+    "loadFailed": "Tsy azo nosokafana ity fangatahana hampifandray rindranasa ity. Avereno sokafana ny pejy azafady, na atombohy indray ao amin’ny rindranasa.",
+    "answerFailed": "Hadisoana: tsy nalefa ny valinao. Andramo indray azafady.",
+    "toAccount": "Mankany amin’ny kaontinao",
+    "asking": "Mangataka hifandray amin’ny kaontinao Glazecalc ity rindranasa ity:",
+    "noName": "Rindranasa tsy misy anarana",
+    "selfDescribed": "milaza ny tenany",
+    "selfDescribedNote": "Nisoratra anarana tenany izy, ka ny lazainy momba ny tenany ihany ity anarana ity. Tsy nanamarina azy ny Glazecalc.",
+    "account": "Miditra amin’ny anarana {email}",
+    "appAddress": "Ny adiresin’ny rindranasa",
+    "checked": "(nohamarinin’ny Glazecalc)",
+    "answerTo": "Aiza no alehan’ny valinao",
+    "ownComputer": "Ny solosainao manokana",
+    "appOnDevice": "Rindranasa ao amin’ny fitaovanao manokatra rohy {scheme}",
+    "loopbackWarning": "Mandray ny valiny eo amin’ny solosainao manokana ity rindranasa ity. Aza avela izy raha tsy ianao mihitsy no nanomboka izany, eo amin’ity solosaina ity, vao teo.",
+    "loopbackWriteWarning": "Mangataka hanova ny firaketanao koa izy: izay programa eo amin’ity solosaina ity mandray ny valiny dia afaka manova azy ireo avy eo.",
+    "appSchemeWarning": "Mankany amin’izay rindranasa ao amin’ny fitaovanao manokatra rohy {scheme} ny valiny. Tsy voamarina ny sisa amin’izany adiresy izany, ka mety hitovy amin’ny tranonkala na inona na inona. Aza avela izy raha tsy nanomboka izany avy amin’ny rindranasa itokisanao ianao, vao teo.",
+    "elsewhereWarning": "Ny adiresin’ity rindranasa ity dia {app}, nefa mankany amin’ny {answer} ny valinao. Aza avela izy raha tsy nanantena izany ianao.",
+    "canHeading": "Izay azony atao",
+    "canRead": "Mamaky ny recettenao, kahienao, akoranao, talantalana ary fandrindranao.",
+    "readOnly": "Tsy mahazo manova na inona na inona izy.",
+    "alsoWrite": "Avelao koa izy hanova ny firaketako",
+    "writeWarning": "Afaka mamorona sy manova ny firaketanao izy avy eo, ary mandefa azy any amin’ny Fako. Mitahiry kinova teo alohan’ny firaketana ny fanovana tsirairay, ka azonao averina. Azonao foanana amin’ny fotoana rehetra ao amin’ny Rindranasa mifandray izany.",
+    "privacy": "Ao amin’ny <privacy>filazana momba ny tsiambaratelo</privacy> izay tehirizin’ny Glazecalc momba ny rindranasa mifandray. Azonao jerena sy foanana ao amin’ny <apps>Rindranasa mifandray</apps> ny rindranasanao.",
+    "allow": "Avelao",
+    "deny": "Aza avela",
+    "sending": "Mandefa ny valinao any amin’ny rindranasa..."
+  },
+  "tokens": {
+    "heading": "Access token",
+    "intro": "Ny access token dia mamela ny mpanampy AI na script-nao manokana hamaky ny recette, akora, naoty ary firaketana fandoroana ao amin’ny kaontinao, ary, raha safidinao, hanova azy ireo. Mijanona tsy miasa ny token tsirairay amin’ny andro nosafidinao, na raha vao foananao izy.",
+    "howTo": "Ny fomba fampifandraisana mpanampy AI",
+    "seeThem": "Ao amin’ny pejy Rindranasa mifandray ny token-nao sy ny rindranasanao mifandray, izay nataon’ny tsirairay, ary ny Foano.",
+    "seeThemLink": "Sokafy ny Rindranasa mifandray",
+    "hint": "miafara amin’ny {hint}",
+    "readOnly": "Mamaky fotsiny",
+    "readWrite": "Mamaky sy manova",
+    "created": "natao {date}",
+    "lastUsed": "nampiasaina farany {date}",
+    "neverUsed": "mbola tsy nampiasaina",
+    "expires": "tapitra {date}",
+    "expiredOn": "tapitra tamin’ny {date}",
+    "revokedOn": "nofoanana tamin’ny {date}",
+    "revoke": "Foano",
+    "revokeNamed": "Foano ny {name}",
+    "revokeAll": "Foano ny access token rehetra",
+    "revokeFailed": "Hadisoana: tsy voafoana ilay token. Andramo indray azafady.",
+    "loadFailed": "Tsy azo nosokafana ny access token-nao. Avereno sokafana ny pejy mba hanandrana indray azafady.",
+    "createHeading": "Manaova token",
+    "name": "Anarana",
+    "nameHint": "Zavatra hanavahana azy, toy ny mpanampy na solosaina natao ho azy.",
+    "nameCheck": "Omeo anarana misy tarehintsoratra 1 hatramin’ny {most} ny token azafady.",
+    "expiry": "Mijanona tsy miasa aorian’ny",
+    "days": "{count, plural, one {# andro} other {# andro}}",
+    "expiryHint": "Mandefa mailaka aminao izahay 7 andro alohan’ny hijanonan’ny token tsy hiasa.",
+    "expiryWriteHint": "{count, plural, one {Ny token afaka manova ny firaketanao dia mijanona tsy miasa aorian’ny # andro raha be indrindra.} other {Ny token afaka manova ny firaketanao dia mijanona tsy miasa aorian’ny # andro raha be indrindra.}}",
+    "confirmEmailFirst": "Alohan’ny ahafahanao manao token, hamarino ny mailakao: sokafy ny rohy nalefanay tany amin’ny {email}. Lazainay aminao ao amin’izany adiresy izany rehefa misy token natao sy alohan’ny hijanonan’ny iray tsy hiasa.",
+    "resend": "Alefaso indray ny rohy fanamarinana",
+    "scopeNote": "Mahavaky ny firaketanao ny token fa tsy afaka manova azy ireo.",
+    "scope": "Izay azony atao",
+    "scopeWriteNote": "Afaka mitahiry firaketana vaovao, manova azy ireo ary mandefa azy any amin’ny Fako koa ny token. Ny fanovana tsirairay dia mitahiry ny firaketana araka ny teo aloha, ka azonao averina, ary ao amin’ny Rindranasa mifandray sy ao amin’ny Ampidino ny angonako izay nataon’ilay token. Safidio ity ho an’ny mpanampy na script itokisanao hanova ny firaketanao ihany.",
+    "confirmStep": "Mba hanaovana ny token, hamarino fa ianao io.",
+    "create": "Ataovy ny token",
+    "failed": "Hadisoana: tsy afaka nanao ny token. Andramo indray azafady.",
+    "limit": "Manana access token {most} miasa ianao, izay betsaka indrindra azon’ny kaonty iray ananana. Foano ny iray hanaovana hafa.",
+    "newHeading": "Adikao izao ny token vaovaonao",
+    "newText": "Izao ihany no aseho izy. Izay rehetra manana azy dia mahavaky ny firaketanao mandra-pijanonany tsy hiasa, ka tehirizo toy ny tenimiafina izy, ary omeo ny mpanampinao na script-nao manokana ihany.",
+    "newTextWrite": "Izao ihany no aseho izy. Izay rehetra manana azy dia mahavaky sy manova ny firaketanao mandra-pijanonany tsy hiasa, ka tehirizo toy ny tenimiafina izy, ary omeo ny mpanampinao na script-nao manokana ihany.",
+    "newLabel": "Ny access token vaovaonao",
+    "copy": "Adikao ny token",
+    "copied": "Voadika.",
+    "copyFailed": "Tsy voadika. Safidio ny token ary adikao samirery.",
+    "done": "Efa nadikako izy",
+    "keptHeading": "Mbola miasa ny access token-nao",
+    "keptText": "{count, plural, =1 {Tsy nanajanona ny access token-nao ny fanovana ny tenimiafinao. Raha novanao izany satria mety misy olon-kafa mahafantatra azy, dia foano koa ny token.} one {Tsy nanajanona ny access token # ny fanovana ny tenimiafinao. Raha novanao izany satria mety misy olon-kafa mahafantatra azy, dia foano koa izy.} other {Tsy nanajanona ireo access token # ny fanovana ny tenimiafinao. Raha novanao izany satria mety misy olon-kafa mahafantatra azy, dia foano koa izy ireo.}}",
+    "keep": "Tazony izy ireo",
+    "signOutNote": "{count, plural, =1 {Manajanona tanteraka ny access token-nao koa izany.} one {Manajanona tanteraka ny access token # koa izany.} other {Manajanona tanteraka ireo access token # koa izany.}}",
+    "noConfirm": "Tsy mila fanamarinana ny fanovana avy amin’ity token ity",
+    "noConfirmHint": "Ho an’ny script ampandehaninao samirery. Raha nisafidy ny hanamarina fanovana ao amin’ny Rindranasa mifandray ianao, dia mbola tsy anontaniana mihitsy ity token ity. Izao ihany no ahafahanao misafidy izany, rehefa atao ny token."
+  },
+  "confirm": {
+    "title": "Ekeo ny fanovana",
+    "lead": "Mangataka hanao ity fanovana ity ny rindranasa mifandray amin’ny kaontinao. Tsy misy zavatra ovana raha tsy manaiky ianao.",
+    "from": "Nangatahin’ny {name}",
+    "fromToken": "access token",
+    "fromConnectedApp": "rindranasa mifandray",
+    "selfDescribed": "milaza ny tenany",
+    "selfDescribedNote": "Nisoratra anarana tenany izy, ka ny lazainy momba ny tenany ihany ny anarany. Tsy nanamarina azy ny Glazecalc.",
+    "asked": "Nangatahina tamin’ny {date}. Miandry hatramin’ny {time} izy, avy eo tsy misy zavatra ovana.",
+    "removal": "Manaisotra zavatra ity: mandeha any amin’ny Fako ny firaketana iray, izay azonao averina mandritra ny 30 andro, na esorina amin’ny akora anananao ny akora iray.",
+    "check": "Aza ekena izany raha tsy ianao no nangataka ity fanovana ity. Raha tsy ianao dia tsipaho izany, ary foano ao amin’ny Rindranasa mifandray ilay rindranasa.",
+    "approve": "Ekeo ny fanovana",
+    "decline": "Tsipaho",
+    "titleBefore": "Talohan’ny nanovan’ity rindranasa ity azy dia nantsoina hoe “{title}” izy.",
+    "untitled": "(tsy misy lohateny)",
+    "changedAgo": "{minutes, plural, =0 {Nanova azy latsaky ny iray minitra lasa izay ity rindranasa ity.} one {Nanova azy # minitra lasa izay ity rindranasa ity.} other {Nanova azy # minitra lasa izay ity rindranasa ity.}}",
+    "now": "Ankehitriny:",
+    "after": "Aorian’ny fanovana:",
+    "showAll": "Asehoy daholo",
+    "showLess": "Asehoy kely kokoa",
+    "othersHeading": "{count, plural, one {Mbola misy fanovana # miandry avy amin’ny {name}} other {Mbola misy fanovana # miandry avy amin’ny {name}}}",
+    "approveAllShown": "{count, plural, one {Ekeo ny fanovana # avy amin’ny {name}} other {Ekeo daholo ny fanovana # avy amin’ny {name}}}",
+    "declineAll": "{count, plural, one {Tsipaho ny fanovana # avy amin’ny {name}} other {Tsipaho daholo ny fanovana # avy amin’ny {name}}}",
+    "decided": "Efa tapaka taloha ity fanovana ity.",
+    "notFound": "Tsy misy fanovana miandry eo amin’ity adiresy ity. Mety efa nekena na notsipahina taloha izy, na niandry mihoatra ny 30 minitra, na ho an’ny kaonty hafa.",
+    "signIn": "Midira ao amin’ny Glazecalc amin’ny kaonty an’ny fanovana, avy eo sokafy indray ity rohy ity.",
+    "signInLink": "Midira",
+    "loadFailed": "Tsy azo nosokafana ny fanovana. Avereno sokafana ny pejy mba hanandrana indray azafady.",
+    "failed": "Hadisoana: tsy nalefa ny valinao. Andramo indray azafady.",
+    "apps": "Jereo ny rindranasanao mifandray"
+  }
+}

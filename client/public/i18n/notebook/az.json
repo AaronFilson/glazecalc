@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Emalatxana dəftəriniz",
+    "signedInAs": "{email} olaraq daxil olmusunuz.",
+    "trying": "Glazecalc-ı {name} kimi sınayırsınız. Reseptlə başlayın.",
+    "welcomeBack": "Qaldığınız yerdən davam edin.",
+    "welcome": {
+      "heading": "Glazecalc-a xoş gəlmisiniz",
+      "text": "Dəftəriniz hazırdır. Yaxşı bir ilk addım: artıq qarışdırdığınız bir şiri, onun xammallarını və miqdarlarını daxil edin və vahid formulunu görün.",
+      "firstRecipe": "İlk reseptinizə başlayın",
+      "confirmHeading": "E-poçtunuzu təsdiqləyin",
+      "confirm": "E-poçtunuzu təsdiqləyin: {email} ünvanına keçid göndərdik. İki addımlı giriş üçün bu tələb olunur. <account>Hesab səhifənizdən</account> onu yenidən göndərə bilərsiniz.",
+      "confirmText": "{email} ünvanına keçid göndərdik. Ünvanın sizə aid olduğunu təsdiqləmək üçün onu açın: iki addımlı giriş üçün bu tələb olunur. <account>Hesab səhifənizdən</account> onu yenidən göndərə bilərsiniz."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Reseptlər",
+        "text": "Xammallardan və miqdarlardan şir yaradın, vahid formulunu görün və yadda saxlayın."
+      },
+      "import": {
+        "title": "Reseptləri yapışdır",
+        "text": "Veb-saytdan, cədvəldən və ya qeydlərdən reseptləri yapışdırın, necə oxunduğunu yoxlayın və yadda saxlayın."
+      },
+      "blends": {
+        "title": "Sınaq lövhələri üçün qarışıqlar",
+        "text": "İki, üç və ya dörd reseptinizi hər biri üçün çəkiləcək miqdarlarla nömrələnmiş sınaq lövhələrinə qarışdırın."
+      },
+      "material": {
+        "title": "Xammallar",
+        "text": "Kimyəvi formuldan və ya təchizatçının analizindən öz xammallarınızı əlavə edin."
+      },
+      "additive": {
+        "title": "Əlavələr və rəngləndiricilər",
+        "text": "Əsas şirin üzərinə əlavə etdiyiniz rəngləndiriciləri və tutqunlaşdırıcıları saxlayın."
+      },
+      "firing": {
+        "title": "Bişirmə jurnalları",
+        "text": "Hər bişirmə üçün vaxtları, temperaturları və konusları qeyd edin."
+      },
+      "notes": {
+        "title": "Qeydlər",
+        "text": "Sınaq nəticələrini və yadda saxlamağa dəyər hər şeyi qoruyun."
+      },
+      "advice": {
+        "title": "Şir məsləhətləri",
+        "text": "Qarışdırma, şirləmə və bişirmə üzrə məsləhətlər və öz məsləhətləriniz."
+      },
+      "guides": {
+        "title": "Bələdçilər",
+        "text": "Şirin nə olduğundan onu bişirməyə və bu yolda hər kəsi təhlükəsiz saxlamağa qədər."
+      },
+      "trash": {
+        "title": "Zibil qutusu",
+        "text": "Son 30 gün ərzində sildiklərinizi geri qaytarın."
+      },
+      "account": {
+        "title": "Hesab və parametrlər",
+        "text": "Parametrlər, parolunuz, iki addımlı giriş və burada saxladığınız hər şeyin yüklənməsi."
+      }
+    },
+    "newHere": "Vahid formullarda yenisiniz? <advice>Məsləhətlər səhifəsi</advice> əsasları izah edir, <about>Haqqında səhifəsi</about> isə Glazecalc-ın necə işlədiyini göstərir."
+  },
+  "firing": {
+    "title": "Bişirmə jurnalları",
+    "lead": "Hər bişirməni qeyd edin: vaxtlar, temperaturlar, konuslar və kürə qeydləri.",
+    "newHeading": "Yeni bişirmə",
+    "titleLabel": "Başlıq",
+    "kiln": "Kürə",
+    "date": "Tarix",
+    "notes": "Qeydlər",
+    "fieldSelect": "Qeyd ediləcək sahələr",
+    "addField": "Sahəni əlavə et",
+    "included": "Bu qeyddəki sahələr",
+    "moveLeft": "Sahəni sola köçür",
+    "moveRight": "Sahəni sağa köçür",
+    "removeField": "Sahəni sil",
+    "addRow": "Bişirmə cədvəlinə sətir əlavə et",
+    "addRowWhy": "Əvvəlcə sahə əlavə edin.",
+    "recordHeading": "Bişirməni qeyd et",
+    "rowActions": "Sətir əməliyyatları",
+    "cell": "{field}, sətir {row}",
+    "removeRow": "Sətri sil",
+    "save": "Yadda saxla",
+    "storedHeading": "Saxlanılmış bişirmələrim",
+    "noneSaved": "Hələ yoxdur. Saxlanılmış bişirmələr burada görünür.",
+    "storedIn": "{kiln} kürəsində {date} tarixində bişirilib.",
+    "storedOn": "{date} tarixində bişirilib.",
+    "storedNotes": "Qeydlər: {notes}",
+    "titleMissing": "Bişirməyə başlıq verin.",
+    "fieldsMissing": "Qeyd etmək üçün ən azı bir sahə əlavə edin, məsələn {example}.",
+    "chooseField": "Əlavə etmək üçün sahə seçin, sonra Sahəni əlavə et düyməsini basın.",
+    "fetchFailed": "Bişirmə qeydləri haqqında məlumat alınarkən xəta baş verdi.",
+    "saved": "Bişirmə qeydi serverə uğurla əlavə edildi.",
+    "saveFailed": "Xəta: serverə sorğu uğursuz oldu.",
+    "recipesHeading": "Burada bişirilən reseptlər",
+    "noRecipes": "Hələ heç bir resept əlaqələndirilməyib.",
+    "recipesFailed": "Reseptlərinizi gətirmək mümkün olmadı, buna görə indi əlaqələndirmək olmur.",
+    "pickRecipe": "Burada bişirilən resept",
+    "linkRecipe": "Resepti əlaqələndir",
+    "unlink": "Əlaqəni kəs",
+    "unlinkRecipe": "{title} əlaqəsini kəs",
+    "linkFailed": "Əlaqəni yadda saxlamaq mümkün olmadı."
+  },
+  "notes": {
+    "title": "Qeydlər",
+    "lead": "Şirləriniz haqqında yadda saxlamağa dəyər digər məlumatlar.",
+    "newHeading": "Yeni qeyd",
+    "titleLabel": "Başlıq",
+    "content": "Qeyd",
+    "save": "Yadda saxla",
+    "mineHeading": "Saxlanılmış qeydlərim",
+    "noneSaved": "Hələ yoxdur. Saxlanılmış qeydlər burada görünür.",
+    "titleMissing": "Qeydə başlıq verin.",
+    "contentMissing": "Qeydi yazın.",
+    "untitled": "Başlıqsız qeyd",
+    "fetchFailed": "Qeydlər haqqında məlumat alınarkən xəta baş verdi.",
+    "saved": "Qeyd serverə uğurla əlavə edildi.",
+    "saveFailed": "Xəta: serverə sorğu uğursuz oldu."
+  },
+  "trash": {
+    "title": "Zibil qutusu",
+    "lead": "Sildikləriniz (reseptlər, xammallar, əlavələr, qeydlər, bişirmə jurnalları və məsləhətlər) burada 30 gün qalır. Geri qaytarın və ya həmişəlik silin.",
+    "listHeading": "Zibil qutusunda",
+    "none": "Zibil qutusu boşdur.",
+    "untitled": "Başlıqsız",
+    "kinds": {
+      "recipes": "Resept",
+      "materials": "Xammal",
+      "additives": "Əlavə",
+      "notes": "Qeyd",
+      "firing": "Bişirmə jurnalı",
+      "advice": "Məsləhət",
+      "other": "Qeyd"
+    },
+    "removedOn": "Silinib: {date}",
+    "goesOn": "Həmişəlik silinəcək: {date}",
+    "byApp": "Qoşulmuş tətbiq tərəfindən silinib",
+    "putBack": "Geri qaytar",
+    "putBackName": "{name} qeydini geri qaytar",
+    "restored": "\"{name}\" əvvəlki yerinə qaytarıldı.",
+    "restoredAlready": "\"{name}\" artıq geri qaytarılıb.",
+    "restoreFailed": "\"{name}\" geri qaytarıla bilmədi. Zəhmət olmasa, yenidən cəhd edin.",
+    "deleted": "\"{name}\" həmişəlik silindi.",
+    "empty": "Zibil qutusunu boşalt",
+    "emptyQuestion": "Zibil qutusundakı {count, plural, one {# qeydi} other {bütün # qeydi}} həmişəlik silmək istəyirsiniz? Bu əməliyyatı geri qaytarmaq olmur.",
+    "emptyYes": "Bəli, boşalt",
+    "emptying": "Boşaldılır...",
+    "emptied": "Zibil qutusu boşdur.",
+    "emptyFailed": "Zibil qutusunu boşaltmaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "fetchFailed": "Zibil qutusunu yükləmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin."
+  }
+}

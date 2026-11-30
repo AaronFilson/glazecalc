@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Bu səhifənin bir hissəsi hələ tərcümə edilməyib, buna görə ingilis dilində göstərilir.",
+  "index": {
+    "crumb": "Məşhur şirlər",
+    "title": "Məşhur şirlər",
+    "lead": "Dünyada tanınan şirlər — hər biri ənənəvi yerli xammallarından, vahid formulu və işlədiyiniz bölgədə satılan xammallardan hazırlanmış variantı ilə.",
+    "listHeading": "Şirlər",
+    "more": "Daha çox şir əlavə olunacaq: hər bir resept və onun xammalları oxunmuş ən azı üç mənbəyə əsaslandıqdan sonra əlavə edilir."
+  },
+  "glaze": {
+    "lead": "Məşhur şir ({native}): ənənəvi resepti və ya analizi, bişirilməsi və işlədiyiniz bölgədə satılan xammallardan hazırlanmış variantı.",
+    "aboutHeading": "{name} haqqında",
+    "nativeName": "Yerli adı",
+    "origin": "Haradan",
+    "period": "Nə vaxt",
+    "firing": "Bişirmə",
+    "cone": "konus {cone}",
+    "historyOnly": "Yalnız tarixi məlumat: bu şir qurğuşunla hazırlanmışdır. Onun analizi qarışdırmaq üçün resept kimi deyil, tarix kimi göstərilir. Aşağıdakı variant qurğuşunsuz başqa bir şirdir.",
+    "recipeHeading": "Ənənəvi resept",
+    "material": "Xammal",
+    "amount": "Miqdar",
+    "unityHeading": "Vahid formul",
+    "analysisHeading": "Tarixi analiz",
+    "oxide": "Oksid",
+    "percent": "Çəki %",
+    "useHeading": "Sınayın",
+    "open": "Bu resepti açın",
+    "openLeadFree": "Qurğuşunsuz variantı açın",
+    "leadFreeTitle": "{name} üslubu, qurğuşunsuz",
+    "allLink": "Bütün məşhur şirlər",
+    "safetyHeading": "Təhlükəsizlik",
+    "safeMixing": "Təhlükəsiz qarışdırma və ventilyasiya",
+    "firingGuide": "Sadə kürədə bişirmə",
+    "makingGuide": "Şir necə hazırlanır",
+    "sourcesHeading": "Mənbələr",
+    "link": "Aç",
+    "opened": "oxundu {date}"
+  },
+  "local": {
+    "heading": "Yerli xammallarınızla",
+    "leadFreeHeading": "Qurğuşunsuz variant",
+    "intro": "Xammal aldığınız bölgədə satılan standart xammallardan hazırlanmış ənənəvi reseptin vahid formulu. Onu görmək üçün xammal aldığınız bölgəni seçin.",
+    "region": "Xammal aldığınız bölgə",
+    "proposal": "Təklifin öz xammalları",
+    "pick": "Seçin…",
+    "untested": "Hesablanıb, hələ sınaq bişirməsi aparılmayıb.",
+    "testFirst": "Hər hansı qabda istifadə etməzdən əvvəl sınaq lövhələrini bişirin və qida səthini miqrasiyaya görə sınaqdan keçirin.",
+    "untestedNote": "Hesablanıb, hələ sınaq bişirməsi aparılmayıb: istifadədən əvvəl sınaq lövhələrini bişirin.",
+    "close": "Hədəf formuluna çox yaxınlaşır.",
+    "fair": "Hədəf formuluna kifayət qədər yaxınlaşır.",
+    "poor": "Bu xammallar hədəf formuluna yaxınlaşa bilmir.",
+    "none": "Orada satılan xammallar onu hazırlaya bilmir.",
+    "choose": "Orada satılan xammallardan hazırlandığını görmək üçün xammal aldığınız bölgəni seçin."
+  },
+  "atmospheres": {
+    "oxidation": "oksidləşmə",
+    "reduction": "reduksiya",
+    "neutral": "neytral",
+    "wood": "odunla bişirmə",
+    "salt": "duzla bişirmə",
+    "soda": "soda ilə bişirmə"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Ny kahien’ny atrikasanao",
+    "signedInAs": "Miditra amin’ny anarana {email}.",
+    "trying": "Manandrana ny Glazecalc amin’ny anarana {name}. Manomboha amin’ny recette iray.",
+    "welcomeBack": "Tohizo teo amin’ny toerana nijanona.",
+    "welcome": {
+      "heading": "Tongasoa eto amin’ny Glazecalc",
+      "text": "Vonona ny kahienao. Dingana voalohany tsara: ampidiro émail iray efa afangaroy, ny akorany sy ny habetsahany, ary jereo ny raikipohy UMF-ny.",
+      "firstRecipe": "Atombohy ny recettenao voalohany",
+      "confirmHeading": "Hamarino ny mailakao",
+      "confirm": "Hamarino ny mailakao: nandefa rohy tany amin’ny {email} izahay. Mila izany ny fidirana dingana roa. Afaka mandefa azy indray ny <account>pejin’ny kaontinao</account>.",
+      "confirmText": "Nandefa rohy tany amin’ny {email} izahay. Sokafy mba hanamarinana fa anao ny adiresy: mila izany ny fidirana dingana roa. Afaka mandefa azy indray ny <account>pejin’ny kaontinao</account>."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Recette",
+        "text": "Amboary ny émail avy amin’ny akora sy ny habetsahany, jereo ny raikipohy UMF-ny, ary tehirizo."
+      },
+      "import": {
+        "title": "Apetaho ny recette",
+        "text": "Apetaho ny recette avy amin’ny tranonkala, tabilao na naoty, hamarino izay voavaky, ary tehirizo."
+      },
+      "blends": {
+        "title": "Fifangaroana ho an’ny taila fitsapana",
+        "text": "Afangaroy ho taila fitsapana misy laharana ny recette roa, telo na efatra, miaraka amin’izay holanjaina isaky ny tsirairay."
+      },
+      "material": {
+        "title": "Akora",
+        "text": "Manampia akora fototra avy aminao manokana, avy amin’ny raikipohy simika na famakafakana avy amin’ny mpamatsy."
+      },
+      "additive": {
+        "title": "Fanampiny sy mpandoko",
+        "text": "Tehirizo ireo mpandoko sy mpanamaizina ampianao ambonin’ny émail fototra."
+      },
+      "firing": {
+        "title": "Firaketana fandoroana",
+        "text": "Raketo ny ora, hafanana ary kôna ho an’ny fandoroana tsirairay."
+      },
+      "notes": {
+        "title": "Naoty",
+        "text": "Tehirizo ny valin’ny fitsapana sy ny zavatra hafa mendrika hotadidiana."
+      },
+      "advice": {
+        "title": "Torohevitra momba ny émail",
+        "text": "Torohevitra momba ny fampifangaroana, fanaovana émail ary fandoroana, sy ny torohevitrao manokana."
+      },
+      "guides": {
+        "title": "Torolalana",
+        "text": "Manomboka amin’ny atao hoe émail ka hatramin’ny fandoroana azy, ary ny fitandroana ny fiarovana ny rehetra."
+      },
+      "trash": {
+        "title": "Fako",
+        "text": "Avereno izay nesorinao tao anatin’ny 30 andro farany."
+      },
+      "account": {
+        "title": "Kaonty sy fandrindrana",
+        "text": "Fandrindrana, ny tenimiafinao, fidirana dingana roa, ary fampidinana izay rehetra tehirizinao eto."
+      }
+    },
+    "newHere": "Vaovao amin’ny raikipohy UMF? Ny <advice>pejy torohevitra</advice> dia manazava ny fototra, ary ny <about>pejy momba</about> dia milaza ny fomba fiasan’ny Glazecalc."
+  },
+  "firing": {
+    "title": "Firaketana fandoroana",
+    "lead": "Raketo ny fandoroana tsirairay: ora, hafanana, kôna ary naotin’ny lafaoro.",
+    "newHeading": "Fandoroana vaovao",
+    "titleLabel": "Lohateny",
+    "kiln": "Lafaoro",
+    "date": "Daty",
+    "notes": "Naoty",
+    "fieldSelect": "Saha horaketina",
+    "addField": "Ampio ilay saha",
+    "included": "Saha ao amin’ity firaketana ity",
+    "moveLeft": "Afindrao miankavia ny saha",
+    "moveRight": "Afindrao miankavanana ny saha",
+    "removeField": "Esory ilay saha",
+    "addRow": "Manampia andalana amin’ny tabilao fandoroana",
+    "addRowWhy": "Manampia saha aloha.",
+    "recordHeading": "Raketo ny fandoroana",
+    "rowActions": "Hetsika amin’ny andalana",
+    "cell": "{field} andalana {row}",
+    "removeRow": "Esory ny andalana",
+    "save": "Tehirizo",
+    "storedHeading": "Ny fandoroako voatahiry",
+    "noneSaved": "Mbola tsy misy. Miseho eto ny fandoroana voatahiry.",
+    "storedIn": "Nodorana tao amin’ny {kiln} tamin’ny {date}.",
+    "storedOn": "Nodorana tamin’ny {date}.",
+    "storedNotes": "Naoty: {notes}",
+    "titleMissing": "Omeo lohateny ny fandoroana.",
+    "fieldsMissing": "Manampia saha iray farafahakeliny horaketina, toy ny {example}.",
+    "chooseField": "Misafidiana saha hampiana, avy eo Ampio ilay saha.",
+    "fetchFailed": "Nisy hadisoana tamin’ny fakana ny mombamomba ny firaketana fandoroana.",
+    "saved": "Voaray tao amin’ny mpizara ny firaketana fandoroana.",
+    "saveFailed": "Hadisoana: tsy nahomby ny fangatahana tamin’ny mpizara.",
+    "recipesHeading": "Recette nodorana tao anatiny",
+    "noRecipes": "Mbola tsy misy recette nampifandraisina.",
+    "recipesFailed": "Tsy azo nalaina ny recettenao, ka tsy misy azo ampifandraisina izao.",
+    "pickRecipe": "Recette iray nodorana tao anatiny",
+    "linkRecipe": "Ampifandraiso ny recette",
+    "unlink": "Esory ny fifandraisana",
+    "unlinkRecipe": "Esory ny fifandraisana amin’ny {title}",
+    "linkFailed": "Tsy voatahiry ny fifandraisana."
+  },
+  "notes": {
+    "title": "Naoty",
+    "lead": "Zavatra hafa mendrika hotadidiana momba ny émail-nao.",
+    "newHeading": "Naoty vaovao",
+    "titleLabel": "Lohateny",
+    "content": "Naoty",
+    "save": "Tehirizo",
+    "mineHeading": "Ny naotiko voatahiry",
+    "noneSaved": "Mbola tsy misy. Miseho eto ny naoty voatahiry.",
+    "titleMissing": "Omeo lohateny ny naoty.",
+    "contentMissing": "Soraty ny naoty.",
+    "untitled": "Naoty tsy misy lohateny",
+    "fetchFailed": "Nisy hadisoana tamin’ny fakana ny mombamomba ny naoty.",
+    "saved": "Voaray tao amin’ny mpizara ny naoty.",
+    "saveFailed": "Hadisoana: tsy nahomby ny fangatahana tamin’ny mpizara."
+  },
+  "trash": {
+    "title": "Fako",
+    "lead": "Miandry eto mandritra ny 30 andro izay nesorinao (recette, akora, fanampiny, naoty, firaketana fandoroana ary torohevitra). Avereno izy ireo, na fafao tanteraka.",
+    "listHeading": "Ao amin’ny Fako",
+    "none": "Foana ny Fako.",
+    "untitled": "Tsy misy lohateny",
+    "kinds": {
+      "recipes": "Recette",
+      "materials": "Akora",
+      "additives": "Fanampiny",
+      "notes": "Naoty",
+      "firing": "Firaketana fandoroana",
+      "advice": "Torohevitra",
+      "other": "Firaketana"
+    },
+    "removedOn": "Nesorina {date}",
+    "goesOn": "Hofafana tanteraka {date}",
+    "byApp": "Nesorin’ny rindranasa mifandray",
+    "putBack": "Avereno",
+    "putBackName": "Avereno ny {name}",
+    "restored": "Naverina tamin’ny toerany ny \"{name}\".",
+    "restoredAlready": "Efa naverina taloha ny \"{name}\".",
+    "restoreFailed": "Tsy tafaverina ny \"{name}\". Andramo indray azafady.",
+    "deleted": "Voafafa tanteraka ny \"{name}\".",
+    "empty": "Diovy ny Fako",
+    "emptyQuestion": "Hofafana tanteraka ve ny {count, plural, one {firaketana #} other {firaketana # rehetra}} ao amin’ny Fako? Tsy azo averina intsony izany.",
+    "emptyYes": "Eny, diovy izy",
+    "emptying": "Manadio...",
+    "emptied": "Foana ny Fako.",
+    "emptyFailed": "Tsy voadio ny Fako. Andramo indray azafady.",
+    "fetchFailed": "Tsy azo nosokafana ny Fako. Andramo indray azafady."
+  }
+}

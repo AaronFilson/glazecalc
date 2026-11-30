@@ -42,7 +42,12 @@ const LINE_HEIGHTS = {
   am: 1.4,
   ar: 1.4,
   ckb: 1.4,
+  fa: 1.4,
+  'fa-AF': 1.4,
+  km: 1.5,
+  my: 1.45,
   'pa-Arab': 1.8,
+  ps: 1.4,
   sd: 1.4,
   th: 1.4,
   ur: 1.8
