@@ -135,6 +135,8 @@ $gc-script-fonts: (
   'zh-Hant': "'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC'",
   'ko': "'Noto Serif KR', 'Noto Serif CJK KR', AppleMyungjo",
   'th': "'Noto Serif Thai', 'Leelawadee UI', Thonburi, Laksaman",
+  'my': "'Noto Serif Myanmar', 'Myanmar Text', 'Noto Sans Myanmar', Padauk",
+  'km': "'Noto Serif Khmer', 'Khmer OS Siemreap', 'Leelawadee UI', 'Noto Sans Khmer', DaunPenh",
   'ar': "'Segoe UI', 'Noto Naskh Arabic', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
   'ckb': "'Noto Naskh Arabic', 'Segoe UI', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
   'fa': "'Noto Naskh Arabic', 'Segoe UI', 'Geeza Pro', 'Noto Sans Arabic', Tahoma",
@@ -225,12 +227,14 @@ $gc-tall-scripts: (
   'si': 1.85 1.5,
   // Ethiopic's syllables carry their vowel as a stroke or ring on the letter, above the line and at its foot,
   // without stacking: a little taller than Latin. Starting values, for the am-XI screenshot run to set.
-  'am': 1.65 1.4
+  'am': 1.65 1.4,
+  // Burmese and Khmer stack subjoined consonants and vowel signs above and below the base letter.
+  'my': 1.7 1.45,
+  'km': 1.75 1.5
 );
-// Tamil, Malayalam, Telugu, Kannada, Odia and Sinhala write long words, with no spaces inside them (agglutinated
-// endings, wide letters): a word wider than a phone breaks at a letter, and may shrink a column of a grid or a flex
-// row, instead of making the page scroll sideways. The pseudo-locales ta-XF, kn-XG and ml-XH test it at 320 px.
-:root:is(:lang(ta), :lang(ml), :lang(te), :lang(kn), :lang(or), :lang(si)) {
+// Tamil, Malayalam, Telugu, Kannada, Odia, Sinhala, Burmese and Khmer write long words or unspaced clauses:
+// a word or phrase wider than a phone breaks cleanly instead of making the page scroll sideways.
+:root:is(:lang(ta), :lang(ml), :lang(te), :lang(kn), :lang(or), :lang(si), :lang(my), :lang(km)) {
   overflow-wrap: anywhere;
 }
 @each $lang, $heights in $gc-tall-scripts {
