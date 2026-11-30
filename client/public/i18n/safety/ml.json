@@ -218,5 +218,21 @@
   "unified-rescue-and-crisis-hotline-committee-vt31vl": "ഏകീകൃത രക്ഷാപ്രവർത്തന, പ്രതിസന്ധി ഹോട്ട്‌ലൈൻ (അടിയന്തര സാഹചര്യങ്ങളുടെയും സിവിൽ ഡിഫൻസിന്റെയും സമിതി). ലാൻഡ്‌ലൈനുകളിൽ നിന്ന് പഴയ 2-അക്ക കോഡുകൾ (01 അഗ്നിശമന സേന, 02 പോലീസ്, 03 ആംബുലൻസ്) ഇപ്പോഴും ബാധകമായേക്കാം.",
   "emergency-medical-service-03-from-landlines-1afyxx3": "അടിയന്തര വൈദ്യ സേവനം (ലാൻഡ്‌ലൈനുകളിൽ നിന്ന് 03; കൂടാതെ 101/01 അഗ്നിശമന സേനയും 102/02 പോലീസും).",
   "ministry-of-interior-police-and-emergency-wyqj6m": "ആഭ്യന്തര മന്ത്രാലയത്തിന്റെ പോലീസ്, അടിയന്തര ഹോട്ട്‌ലൈൻ. കൂടാതെ 101 (അഗ്നിശമന സേന); പ്രാദേശിക പരിധിയും ടെലികോം റൂട്ടിങ്ങും വ്യത്യാസപ്പെടുന്നു.",
-  "medical-emergency-and-ambulance-line-primarily-b3hydp": "വൈദ്യ അടിയന്തര, ആംബുലൻസ് ലൈൻ (പ്രധാനമായും കാബൂൾ; പ്രവിശ്യ അനുസരിച്ച് പരിധി വ്യത്യാസപ്പെടുന്നു)."
+  "medical-emergency-and-ambulance-line-primarily-b3hydp": "വൈദ്യ അടിയന്തര, ആംബുലൻസ് ലൈൻ (പ്രധാനമായും കാബൂൾ; പ്രവിശ്യ അനുസരിച്ച് പരിധി വ്യത്യാസപ്പെടുന്നു).",
+  "police-1lqrcpn": "പോലീസ്",
+  "ethiopian-federal-police-emergency-line-sv8jqs": "എത്യോപ്യൻ ഫെഡറൽ പോലീസ് അടിയന്തര ലൈൻ.",
+  "fire-448v09": "അഗ്നിശമന സേന",
+  "fire-and-disaster-risk-management-commission-gfp3s4": "അഗ്നിശമന, ദുരന്ത അപകടസാധ്യതാ നിർവഹണ കമ്മീഷന്റെ 24/7 സൗജന്യ കോൾ ലൈൻ.",
+  "ethiopian-red-cross-society-24-7-o0644b": "എത്യോപ്യൻ റെഡ് ക്രോസ് സൊസൈറ്റിയുടെ 24/7 സൗജന്യ കോൾ ആംബുലൻസ് ലൈൻ.",
+  "police-emergency-line-17-from-landlines-1isx2db": "പോലീസ് അടിയന്തര ലൈൻ (ലാൻഡ്‌ലൈനുകളിൽ നിന്ന് 17; Gendarmerie nationale-ന് 119; പ്രധാന നഗരങ്ങൾക്ക് പുറത്ത് പരിധിയും ഡയലിങ്ങും വ്യത്യാസപ്പെടുന്നു).",
+  "fire-and-emergency-line-18-from-1ifo83a": "അഗ്നിശമന, അടിയന്തര ലൈൻ (ലാൻഡ്‌ലൈനുകളിൽ നിന്ന് 18; പ്രാദേശിക ഡയറക്ടറികൾ അഗ്നിശമനത്തിന് 124-ഉം SAMU ആംബുലൻസിന് 118-ഉം രേഖപ്പെടുത്തുന്നു).",
+  "police-nationale-congolaise-in-kinshasa-coverage-1clovgo": "കിൻഷാസയിലെ Police Nationale Congolaise (കിൻഷാസയ്ക്ക് പുറത്ത് പരിധി കുറവാണ്; പൊതു അടിയന്തര വൈദ്യ നമ്പർ ഇല്ല).",
+  "fire-service-in-kinshasa-sapeurs-pompiers-peojox": "കിൻഷാസയിലെ അഗ്നിശമന സേവനം (Sapeurs-Pompiers).",
+  "emergency-medical-and-ambulance-line-153bsby": "അടിയന്തര വൈദ്യ, ആംബുലൻസ് ലൈൻ.",
+  "myanmar-fire-services-department-17gpj3o": "മ്യാൻമർ അഗ്നിശമന സേവന വകുപ്പ്.",
+  "police-emergency-line-bu9i7e": "പോലീസ് അടിയന്തര ലൈൻ.",
+  "emergency-medical-and-ambulance-line-also-h0q8i4": "അടിയന്തര വൈദ്യ, ആംബുലൻസ് ലൈൻ (ആരോഗ്യ മന്ത്രാലയത്തിന്റെ ഹോട്ട്‌ലൈനിനായി 115-ഉം).",
+  "fire-service-emergency-line-kyyp9b": "അഗ്നിശമന സേവന അടിയന്തര ലൈൻ.",
+  "around-the-clock-pdu65p": "മുഴുവൻ സമയവും",
+  "unified-emergency-hotline-of-the-ministry-eq0cau": "അടിയന്തര സാഹചര്യ മന്ത്രാലയത്തിന്റെ ഏകീകൃത അടിയന്തര ഹോട്ട്‌ലൈൻ (കൂടാതെ 101 അഗ്നിശമന സേന, 102 പോലീസ്, 104 ഗ്യാസ്)."
 }
