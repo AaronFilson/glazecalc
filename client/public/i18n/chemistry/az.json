@@ -28,5 +28,11 @@
   "colorant-flux": "Rəngləndirici oksidlər ({oxides}) əridicinin əsas hissəsini təşkil edir, buna görə vahid formul onlara görə miqyaslanıb; onu yalnız digər rəngləndirici ilə zəngin şirlərlə müqayisə edin, adi şirlər üçün hədlərlə deyil.",
   "silica-high": "Vahid formulda şir üçün qeyri-adi dərəcədə yüksək olan {silica} SiO₂ var: resept çox yüksək bişirmə üçündür, əridicisi çox azdır və ya şir deyil.",
   "loi-molecular-weight": "{material} xammalının LOI dəyəri ({loi}%) onun {implied}% verən molekulyar çəkisinə uyğun gəlmir; LOI istifadə edildi.",
-  "molecular-weight-low": "{material} xammalının molekulyar çəkisi ({molecularWeight}) onun bişmiş oksidlərinin çəkisindən ({firedWeight}) azdır, buna görə LOI vermir: formulu və molekulyar çəkini yoxlayın."
+  "molecular-weight-low": "{material} xammalının molekulyar çəkisi ({molecularWeight}) onun bişmiş oksidlərinin çəkisindən ({firedWeight}) azdır, buna görə LOI vermir: formulu və molekulyar çəkini yoxlayın.",
+  "body-expansion-quartz": "Genişlənmə ({expansion} × 10⁻⁶/°C) hər oksidi şüşə kimi hesablayır. Gil kütləsi silisium dioksidin bir hissəsini kvars kimi saxlayır və daha çox genişlənən kristobalit əmələ gətirə bilər, buna görə onun real genişlənməsi daha yüksəkdir: kütlələri bununla müqayisə edin, lakin şir və gil uyğunluğunu sınaqdan keçirin.",
+  "body-unclassified-materials": "Təsnif olunmamış xammallar ({materials}) xammal sinfi verilənə qədər plastik olmayan kimi hesablanır.",
+  "body-porcelain-low-silica": "Təxminən {min}% miqdarından az əlavə edilmiş silisium dioksidi ({silica}%) olan çinilər şirlərdə xırda çatlar yaratmağa meyillidir; şir və gil uyğunluğunu sınaqdan keçirin.",
+  "body-drying-shrinkage-high": "Quruma büzüşməsi ({shrinkage}%) {max}% həddindən yuxarıdır, burada çatlama və əyilmə riski artır.",
+  "body-casting-plastic-range": "Plastik gil payı ({plastic}%) adi {low}–{high}% tökmə şlikeri aralığından kənardadır.",
+  "body-casting-bentonite-high": "Şişən plastikləşdirici ({plasticizer}%) {max}% həddini aşır, bu da tökmə şlikerini tiksotrop və süzülməsi yavaş edə bilər."
 }

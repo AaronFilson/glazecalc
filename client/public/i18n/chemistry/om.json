@@ -28,5 +28,11 @@
   "colorant-flux": "Oksaayidoonni halluu kennan ({oxides}) irra caalaa flux waan ta’aniif, foormulaan unity isaan irratti hundaa’ee safarama; qophiiwwan halluun itti baay’atu biroo qofa waliin walbira qabaa, daangaa glaze idilee waliin miti.",
   "silica-high": "Foormulaan unity SiO₂ {silica} qaba, glaze tiif baay’ee ol’aanaadha: qophiin gubinsa baay’ee hoo’aa tiif ta’uu danda’a, flux xiqqaa qaba, ykn glaze miti.",
   "loi-molecular-weight": "LOI meeshaa {material} ({loi}%) ulfaatina molakiyuulaa isaa, kan {implied}% kennu wajjin wal hin simu; LOI tu fayyadamame.",
-  "molecular-weight-low": "Ulfaatinni molakiyuulaa meeshaa {material} ({molecularWeight}) ulfaatina oksaayidoota gubaman ({firedWeight}) irraa gadi waan ta’eef LOI hin kennu: foormulaa fi ulfaatina molakiyuulaa mirkaneeffadhaa."
+  "molecular-weight-low": "Ulfaatinni molakiyuulaa meeshaa {material} ({molecularWeight}) ulfaatina oksaayidoota gubaman ({firedWeight}) irraa gadi waan ta’eef LOI hin kennu: foormulaa fi ulfaatina molakiyuulaa mirkaneeffadhaa.",
+  "body-expansion-quartz": "Babal’inni hoo’aa ({expansion} × 10⁻⁶/°C) oksaayidii hundumaa akka fuulleetti lakkaa’a. Qaamni suphee silica isaa keessaa muraasa akka quartzitti eeggata, akkasumas cristobalite, kan baay’ee caalaatti babal’atan, guddisuu danda’a; kanaaf babal’inni isaa dhugaan ol’aanaadha: qaamolee suphee isaan walbira qabaa, garuu walsimannaa glaze qoradhaa.",
+  "body-unclassified-materials": "Meeshaaleen hin ramadamne ({materials}) hanga ramaddiin meeshaa kennamuufitti akka hin bocaamneetti lakkaa’amu.",
+  "body-porcelain-low-silica": "Porcelain silica dabalame gara {min}% gadi ({silica}%) qaban glaze irratti crazing fiduuf ni deemu; walsimannaa glaze qoradhaa.",
+  "body-drying-shrinkage-high": "Shuntuuruun goginsaa ({shrinkage}%) {max}% irraa ol jira, bakka carraan dhoohuu fi jallachuu dabaluutti.",
+  "body-casting-plastic-range": "Qoodni suphee bocaamuu ({plastic}%) daangaa idilee {low}–{high}% kan slip dhangala’aa (casting slip) alatti argama.",
+  "body-casting-bentonite-high": "Plasticizer dhiita’u ({plasticizer}%) {max}% ni caala, kunis slip dhangala’aa (casting slip) thixotropic gochuu fi dhangala’uun isaa akka suuta jedhu taasisuu danda’a."
 }

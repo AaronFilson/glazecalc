@@ -28,5 +28,11 @@
   "colorant-flux": "Colorant oxides ({oxides}) ndidzo dzakawanda dzeflux, saka unity formula yakaenzaniswa nadzo; iyi ingoenzaniswa nemamwe maglaze ane colorant akawanda chete, kwete nemiganhu yemaglaze akajairwa.",
   "silica-high": "Unity formula ine {silica} SiO₂, yakakwira zvisingajairwi kuglaze: recipe iyi yekupisa kwakanyanya kwazvo, ine flux shoma, kana haisi glaze.",
   "loi-molecular-weight": "LOI yechinhu {material} ({loi}%) haibatani nemolecular weight yayo, inopa {implied}%; LOI yakashandiswa.",
-  "molecular-weight-low": "Molecular weight yechinhu {material} ({molecularWeight}) iri shoma pane uremu hwe oxides dzayo dzakapiswa ({firedWeight}), saka haipe LOI: tarisa fomula nemolecular weight."
+  "molecular-weight-low": "Molecular weight yechinhu {material} ({molecularWeight}) iri shoma pane uremu hwe oxides dzayo dzakapiswa ({firedWeight}), saka haipe LOI: tarisa fomula nemolecular weight.",
+  "body-expansion-quartz": "Expansion ({expansion} × 10⁻⁶/°C) inoverenga oxide yoga yoga segirazi. Dongo rinochengeta imwe silica yaro sequartz, uye rinogona kuita cristobalite, izvo zvinowedzera zvakanyanya kupfuura ipapo, saka expansion yaro chaiyo yakakwirira: enzanisa dongo nazvo, asi edza glaze fit.",
+  "body-unclassified-materials": "Zvinhu zvisina kuiswa muchikwata ({materials}) zvinoverengwa sezvisiri plastic kudzamara zvapiwa chikwata chechinhu.",
+  "body-porcelain-low-silica": "Porcelain ine silica yakawedzerwa iri pasi peinenge {min}% ({silica}%) inowanzoita kuti glaze ive necrazing; edza glaze fit.",
+  "body-drying-shrinkage-high": "Kudzikira kwekuoma ({shrinkage}%) kwapfuura {max}%, uko njodzi yekutsemuka nekukombama inokwira.",
+  "body-casting-plastic-range": "Chikamu chedongo rine plasticity ({plastic}%) chiri kunze kwemuganhu wakajairwa wa {low}–{high}% wecasting slip.",
+  "body-casting-bentonite-high": "Plasticizer inozvimba ({plasticizer}%) inopfuura {max}%, izvo zvinogona kuita kuti casting slip ive thixotropic uye inonoke kubuda."
 }

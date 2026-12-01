@@ -28,5 +28,11 @@
   "colorant-flux": "Oksidi koloran yi ({oxides}) ñoo ëpp ci flux bi, kon formil bu benn bi xayma nañu ko ci ñoom; méngale ko ak yeneen emay yu bare koloran rekk, du ak dig yi ngir emay yu ñu xam.",
   "silica-high": "Formil bu benn bi am na {silica} SiO₂, lu kawe lool ngir ab emay: rëset bi ngir lakk bu tàng lool la, fluxam dafa néew lool, walla du ab emay.",
   "loi-molecular-weight": "LOI bu {material} ({loi}%) méngoowul ak diisaayu molekiléeram, bi joxe {implied}%; LOI bi lañu jëfandikoo.",
-  "molecular-weight-low": "Diisaayu molekiléer bu {material} ({molecularWeight}) dafa gëna suufe diisaayu oksidam yi ginnaaw lakk ({firedWeight}), kon joxewul benn LOI: seetal formil bi ak diisaayu molekiléer bi."
+  "molecular-weight-low": "Diisaayu molekiléer bu {material} ({molecularWeight}) dafa gëna suufe diisaayu oksidam yi ginnaaw lakk ({firedWeight}), kon joxewul benn LOI: seetal formil bi ak diisaayu molekiléer bi.",
+  "body-expansion-quartz": "Yaatuwaay bi ({expansion} × 10⁻⁶/°C) dafay xayma oksid bu nekk niki weer. Yaramu ban dafay téye lenn ci silisam niki kwarts, te mëna sos kristobalit, yu gëna yaatu lool, kon yaatuwaayam bu dëgg moo gëna kawe: méngaleel yarami ban yi ci loolu, waaye nattul méngoo emay ak ban.",
+  "body-unclassified-materials": "Jumtukaay yi ñu séddalegul ({materials}) dañu leen di xayma niki lu mëna dëppul (non-plastic) ba keroog ñu jox leen ab xeetu jumtukaay.",
+  "body-porcelain-low-silica": "Porselen yi am lu yees lu tollook {min}% silis bu ñu yokk ({silica}%) dañuy faral di indil xar yu sew ci emay yi; nattul méngoo emay ak ban.",
+  "body-drying-shrinkage-high": "Wàññiku ci wow gi ({shrinkage}%) dafa weesu {max}%, fa njàqare xar ak dëng di yokkoo.",
+  "body-casting-plastic-range": "Wallu ban bu mëna dëpp ({plastic}%) dafa génn ci diggante bi ñu baaxoo {low}–{high}% ngir njaxase ban bu ñuy tuur ci muul (casting-slip).",
+  "body-casting-bentonite-high": "Plastifiyan buy màgg ({plasticizer}%) dafa weesu {max}%, loolu mëna def njaxase ban bu ñuy tuur ci muul mu nekk tiksotropik te yeex a tuuru."
 }

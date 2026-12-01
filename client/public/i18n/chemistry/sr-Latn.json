@@ -28,5 +28,11 @@
   "colorant-flux": "Oksidi bojila ({oxides}) čine najveći deo topitelja, pa je Segerova formula svedena na njih; poredite je samo sa drugim glazurama bogatim bojilima, a ne sa granicama za obične glazure.",
   "silica-high": "Segerova formula ima {silica} SiO₂, što je neuobičajeno visoko za glazuru: recept je za veoma visoku temperaturu pečenja, ima premalo topitelja ili nije glazura.",
   "loi-molecular-weight": "Gubitak žarenjem sirovine {material} ({loi}%) ne odgovara njenoj molekulskoj masi, koja daje {implied}%; korišćen je gubitak žarenjem.",
-  "molecular-weight-low": "Molekulska masa sirovine {material} ({molecularWeight}) manja je od mase njenih pečenih oksida ({firedWeight}), pa ne daje gubitak žarenjem: proverite formulu i molekulsku masu."
+  "molecular-weight-low": "Molekulska masa sirovine {material} ({molecularWeight}) manja je od mase njenih pečenih oksida ({firedWeight}), pa ne daje gubitak žarenjem: proverite formulu i molekulsku masu.",
+  "body-expansion-quartz": "Širenje ({expansion} × 10⁻⁶/°C) računa svaki oksid kao staklo. Keramička masa deo svog silicijum-dioksida zadržava kao kvarc, a može da stvori i kristobalit, koji se šire mnogo više, pa je njeno stvarno širenje veće: poredite mase prema tom broju, ali ispitajte usklađenost glazure.",
+  "body-unclassified-materials": "Neklasifikovane sirovine ({materials}) računaju se kao neplastične dok im se ne dodeli klasa sirovine.",
+  "body-porcelain-low-silica": "Porcelanske mase sa manje od oko {min}% dodatog silicijum-dioksida ({silica}%) sklone su da izazovu pucanje glazure; ispitajte usklađenost glazure.",
+  "body-drying-shrinkage-high": "Skupljanje pri sušenju ({shrinkage}%) iznad je {max}%, gde raste rizik od pucanja i vitoperenja.",
+  "body-casting-plastic-range": "Udeo plastične gline ({plastic}%) je izvan uobičajenog opsega {low}–{high}% za masu za livenje.",
+  "body-casting-bentonite-high": "Bubreći plastifikator ({plasticizer}%) prelazi {max}%, što masu za livenje može učiniti tiksotropnom i sporom za izlivanje."
 }

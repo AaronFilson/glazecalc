@@ -28,5 +28,11 @@
   "colorant-flux": "Boʻyovchi oksidlar ({oxides}) flyusning asosiy qismini tashkil qiladi, shuning uchun unitar formula ularga nisbatan hisoblangan; uni oddiy sirlar chegaralari bilan emas, faqat boʻyovchiga boy boshqa sirlar bilan taqqoslang.",
   "silica-high": "Unitar formulada SiO₂ miqdori {silica}, bu sir uchun gʻayritabiiy darajada yuqori: retsept juda yuqori haroratda pishirishga moʻljallangan, flyusi juda kam yoki sir emas.",
   "loi-molecular-weight": "{material} materialining LOI koʻrsatkichi ({loi}%) uning molekulyar ogʻirligiga mos kelmaydi (u {implied}% ni beradi); LOI qiymati ishlatildi.",
-  "molecular-weight-low": "{material} materialining molekulyar ogʻirligi ({molecularWeight}) uning pishirilgan oksidlari ogʻirligidan ({firedWeight}) kichik, shuning uchun LOI chiqmaydi: formula va molekulyar ogʻirlikni tekshiring."
+  "molecular-weight-low": "{material} materialining molekulyar ogʻirligi ({molecularWeight}) uning pishirilgan oksidlari ogʻirligidan ({firedWeight}) kichik, shuning uchun LOI chiqmaydi: formula va molekulyar ogʻirlikni tekshiring.",
+  "body-expansion-quartz": "Kengayish ({expansion} × 10⁻⁶/°C) har bir oksidni shisha sifatida hisoblaydi. Loy massasi kremnezemining bir qismini kvars holida saqlab qoladi va ancha koʻproq kengayadigan kristobalit hosil qilishi mumkin, shuning uchun uning haqiqiy kengayishi yuqoriroq boʻladi: loy massalarini shunga qarab taqqoslang, ammo sir va loyning mosligini sinab koʻring.",
+  "body-unclassified-materials": "Tasniflanmagan materiallar ({materials}) material sinfi berilmaguncha plastik boʻlmagan deb hisoblanadi.",
+  "body-porcelain-low-silica": "Taxminan {min}% dan kam qoʻshilgan kremnezemga ({silica}%) ega chinnilar sirlarda mayda yoriqlar toʻrini hosil qilishga moyil; sir va loyning mosligini sinab koʻring.",
+  "body-drying-shrinkage-high": "Quritishdagi qisqarish ({shrinkage}%) {max}% dan yuqori boʻlib, bu yerda yorilish va qiyshayish xavfi ortadi.",
+  "body-casting-plastic-range": "Plastik loy ulushi ({plastic}%) quyish shlikeri uchun odatiy {low}–{high}% oraligʻidan tashqarida.",
+  "body-casting-bentonite-high": "Boʻkuvchi plastifikator ({plasticizer}%) {max}% dan oshadi, bu esa quyish shlikerini tiksotrop qilib qoʻyishi va sekin toʻkilishiga olib kelishi mumkin."
 }

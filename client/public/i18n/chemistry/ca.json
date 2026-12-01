@@ -28,5 +28,11 @@
   "colorant-flux": "Els òxids colorants ({oxides}) formen la major part del fondent, així que la fórmula de Seger s’escala sobre ells; compareu-la només amb altres esmalts rics en colorants, no amb límits per a esmalts comuns.",
   "silica-high": "La fórmula de Seger té {silica} de SiO₂, inusualment alt per a un esmalt: la recepta és per a una cocció molt alta, té massa poc fondent o no és un esmalt.",
   "loi-molecular-weight": "La PF de {material} ({loi} %) no coincideix amb el seu pes molecular, que dona {implied} %; s’ha fet servir la PF.",
-  "molecular-weight-low": "El pes molecular de {material} ({molecularWeight}) és inferior al que pesen els seus òxids cuits ({firedWeight}), així que no dona cap PF: comproveu la fórmula i el pes molecular."
+  "molecular-weight-low": "El pes molecular de {material} ({molecularWeight}) és inferior al que pesen els seus òxids cuits ({firedWeight}), així que no dona cap PF: comproveu la fórmula i el pes molecular.",
+  "body-expansion-quartz": "La dilatació ({expansion} × 10⁻⁶/°C) compta cada òxid com a vidre. Una pasta conserva part de la seva sílice com a quars i pot formar cristobalita, que es dilaten molt més, de manera que la seva dilatació real és més alta: compareu pastes amb aquest valor, però comproveu l’acoblament esmalt-pasta.",
+  "body-unclassified-materials": "Els materials sense classificar ({materials}) compten com a no plàstics fins que se’ls assigni una classe de material.",
+  "body-porcelain-low-silica": "Les porcellanes amb menys d’aproximadament un {min} % de sílice afegida ({silica} %) tendeixen a clivellar els esmalts; comproveu l’acoblament esmalt-pasta.",
+  "body-drying-shrinkage-high": "La contracció d’assecat ({shrinkage} %) supera el {max} %, on augmenta el risc d’esquerdes i deformacions.",
+  "body-casting-plastic-range": "La proporció d’argila plàstica ({plastic} %) queda fora de l’interval habitual del {low}–{high} % per a barbotina de colada.",
+  "body-casting-bentonite-high": "El plastificant expansiu ({plasticizer} %) supera el {max} %, cosa que pot fer que una barbotina de colada sigui tixotròpica i trigui a buidar-se."
 }

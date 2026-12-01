@@ -28,5 +28,11 @@
   "colorant-flux": "Ang mga colorant oxide ({oxides}) ang karamihan ng flux, kaya naka-scale sa mga ito ang unity formula; ikumpara lang ito sa iba pang glaze na maraming colorant, hindi sa mga limit ng karaniwang glaze.",
   "silica-high": "Ang unity formula ay may {silica} SiO₂, hindi karaniwang mataas para sa glaze: ang recipe ay para sa napakataas na pagpapaputok, kulang sa flux, o hindi talaga glaze.",
   "loi-molecular-weight": "Hindi tugma ang LOI ng {material} ({loi}%) sa molecular weight nito, na nagbibigay ng {implied}%; ang LOI ang ginamit.",
-  "molecular-weight-low": "Mas mababa ang molecular weight ng {material} ({molecularWeight}) kaysa sa bigat ng mga oxide nito pagkatapos mapaputok ({firedWeight}), kaya walang ibinibigay na LOI: suriin ang formula at ang molecular weight."
+  "molecular-weight-low": "Mas mababa ang molecular weight ng {material} ({molecularWeight}) kaysa sa bigat ng mga oxide nito pagkatapos mapaputok ({firedWeight}), kaya walang ibinibigay na LOI: suriin ang formula at ang molecular weight.",
+  "body-expansion-quartz": "Ibinibilang ng expansion ({expansion} × 10⁻⁶/°C) ang bawat oxide bilang glass. Pinananatili ng isang body ang bahagi ng silica nito bilang quartz, at maaaring magkaroon ng cristobalite, na mas malaki ang paglawak, kaya mas mataas ang tunay nitong expansion: ikumpara ang mga body gamit ito, pero subukan ang glaze fit.",
+  "body-unclassified-materials": "Ang mga hindi nakauri na material ({materials}) ay ibinibilang na non-plastic hanggang sa bigyan ng material class.",
+  "body-porcelain-low-silica": "Ang mga porcelain na may mas mababa sa mga {min}% na idinagdag na silica ({silica}%) ay may tendensiyang magpa-craze ng mga glaze; subukan ang glaze fit.",
+  "body-drying-shrinkage-high": "Ang drying shrinkage ({shrinkage}%) ay higit sa {max}%, kung saan tumataas ang panganib ng pagbibitak at pagbaluktot.",
+  "body-casting-plastic-range": "Ang bahagi ng plastic clay ({plastic}%) ay nasa labas ng karaniwang saklaw na {low}–{high}% para sa casting slip.",
+  "body-casting-bentonite-high": "Ang namamagang plasticizer ({plasticizer}%) ay lumalampas sa {max}%, na maaaring gawing thixotropic ang casting slip at pabagalin ang pagtulo nito."
 }

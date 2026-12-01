@@ -28,5 +28,11 @@
   "colorant-flux": "Okisayidi eziteeka langi ({oxides}) ze zisinga okukola flux, kale fomula y’obumu epimibwa ku zo; gigeraageranye na glaze endala ezirimu ebiteeka langi bingi zokka, so si na bikomo bya glaze eza bulijjo.",
   "silica-high": "Fomula y’obumu erina {silica} SiO₂, ekiri waggulu nnyo ku glaze: enkola eno ya muliro oguli waggulu nnyo, erina flux ntono nnyo, oba si glaze.",
   "loi-molecular-weight": "LOI ya {material} ({loi}%) tekwatagana na buzito bwa molekyu bwayo, obuwa {implied}%; LOI ye yakozeseddwa.",
-  "molecular-weight-low": "Obuzito bwa molekyu bwa {material} ({molecularWeight}) bukka wansi w’obuzito bwa okisayidi zaakyo ezookeddwa ({firedWeight}), kale tebuwa LOI: kebera fomula n’obuzito bwa molekyu."
+  "molecular-weight-low": "Obuzito bwa molekyu bwa {material} ({molecularWeight}) bukka wansi w’obuzito bwa okisayidi zaakyo ezookeddwa ({firedWeight}), kale tebuwa LOI: kebera fomula n’obuzito bwa molekyu.",
+  "body-expansion-quartz": "Okugaziwa ({expansion} × 10⁻⁶/°C) kubala buli okisayidi ng’endabirwamu. Ebbumba ly’ekibumbe likuuma silica waalyo omu nga quartz, era liyinza okukula cristobalite, ebigaziwa nnyo okusingawo, kale okugaziwa kwalyo okutuufu kuli waggulu: geraageranya ebibumbe nakwo, naye gezesa okukwatagana kwa glaze n’ebbumba.",
+  "body-unclassified-materials": "Ebikozesebwa ebitali mu kika ({materials}) bibalibwa ng’ebitagonvu okutuusa nga biweereddwa ekika ky’ekikozesebwa.",
+  "body-porcelain-low-silica": "Porcelain ezirimu silica omugatte ali wansi wa {min}% ({silica}%) zitera okuleeta crazing ku glaze; gezesa okukwatagana kwa glaze n’ebbumba.",
+  "body-drying-shrinkage-high": "Okukendeera ng’ekala ({shrinkage}%) kuli waggulu wa {max}%, awalinnya akabi k’okwatika n’okukyama.",
+  "body-casting-plastic-range": "Omugabo gw’ebbumba eggonvu ({plastic}%) guli wabweru w’ekipimo ekya bulijjo ekya {low}–{high}% eky’ebbumba erifukibwa (casting slip).",
+  "body-casting-bentonite-high": "Ekigonza ekizimba ({plasticizer}%) kisukka ku {max}%, ekiyinza okufuula ebbumba erifukibwa (casting slip) okuba thixotropic ne lirwa okufuluma."
 }

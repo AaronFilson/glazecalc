@@ -1,6 +1,6 @@
 import { Location, NgTemplateOutlet } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
-import { Router, RouterLink } from '@angular/router';
+import { Router } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { ORTON, SK } from '../../../../lib/cones';
@@ -153,7 +153,7 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
  */
 @Component({
   selector: 'gc-cones-page',
-  imports: [Breadcrumb, NgTemplateOutlet, PageHeader, RichText, RouterLink, StructuredData, TranslocoDirective],
+  imports: [Breadcrumb, NgTemplateOutlet, PageHeader, RichText, StructuredData, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <gc-structured-data [data]="structured()" />
     <gc-breadcrumb [crumbs]="crumbs()" />
