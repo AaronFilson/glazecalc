@@ -206,4 +206,13 @@ describe('IndexNow', () => {
       `Not sent: ${SITE}/sitemap.xml answered 502.`
     );
   });
+
+  it('checks out submodules in the deploy workflow indexnow job (lib/pages.js reads lib/catalog)', () => {
+    const workflow = fs.readFileSync(
+      path.join(import.meta.dirname, '..', '..', '.github', 'workflows', 'deploy.yml'),
+      'utf8'
+    );
+    const indexnowJob = workflow.slice(workflow.indexOf('\n  indexnow:\n'));
+    expect(indexnowJob).to.match(/submodules:\s*true/);
+  });
 });
