@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Buka ya hao ya studio",
+    "signedInAs": "O kene jwaloka {email}.",
+    "trying": "O leka Glazecalc jwaloka {name}. Qala ka recipe.",
+    "welcomeBack": "Tswela pele moo o emeng teng.",
+    "welcome": {
+      "heading": "Rea o amohela ho Glazecalc",
+      "text": "Buka ya hao e lokile. Mohato o motle wa pele: tlanya glaze eo o seng o e tswaka, metswako ya yona le bongata, mme o bone unity formula ya yona.",
+      "firstRecipe": "Qala recipe ya hao ya pele",
+      "confirmHeading": "Netefatsa imeile ya hao",
+      "confirm": "Netefatsa imeile ya hao: re rometse sehokelo ho {email}. Ho kena ka mehato e mmedi ho a se hloka. <account>Leqephe la akhaonto</account> ya hao le ka se romela hape.",
+      "confirmText": "Re rometse sehokelo ho {email}. Se bule ho netefatsa hore aterese ke ya hao: ho kena ka mehato e mmedi ho a se hloka. <account>Leqephe la akhaonto</account> ya hao le ka se romela hape."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Di-recipe",
+        "text": "Aha glaze ho tswa ho metswako le bongata, bona unity formula ya yona, mme o e boloke."
+      },
+      "import": {
+        "title": "Kopitsa di-recipe ka hare",
+        "text": "Kopitsa di-recipe ho tswa webosaeteng, spreadsheet kapa dintlheng, lekola se badilweng, mme o di boloke."
+      },
+      "blends": {
+        "title": "Metswako bakeng sa di-test tile",
+        "text": "Kopanya tse pedi, tse tharo kapa tse nne tsa di-recipe tsa hao ho ba di-test tile tse nang le dinomoro, ka seo o tshwanelang ho se lekanya bakeng sa e nngwe le e nngwe."
+      },
+      "material": {
+        "title": "Metswako",
+        "text": "Kenya metswako ya hao ka bowena, ho tswa ho chemical formula kapa tshekatsheko ya morekisi."
+      },
+      "additive": {
+        "title": "Dintho tse eketswang le mebala",
+        "text": "Boloka mebala le di-opacifier tseo o di eketsang hodima base glaze."
+      },
+      "firing": {
+        "title": "Direkoto tsa ho tjhesa",
+        "text": "Rekota dinako, motjheso le di-cone bakeng sa ho tjhesa ho hong le ho hong."
+      },
+      "notes": {
+        "title": "Dintlha",
+        "text": "Boloka diphetho tsa diteko le eng kapa eng e nngwe e lokelang ho hopolwa."
+      },
+      "advice": {
+        "title": "Dikeletso tsa glaze",
+        "text": "Malebela a ho tswaka, ho kenya glaze le ho tjhesa, le dikeletso tsa hao ka bowena."
+      },
+      "guides": {
+        "title": "Ditataiso",
+        "text": "Ho tloha ho hore na glaze ke eng ho isa ho ho e tjhesa, le ho boloka bohle ba sireletsehile tseleng."
+      },
+      "trash": {
+        "title": "Tse lahlilweng",
+        "text": "Kgutlisa seo o se tlositseng matsatsing a 30 a fetileng."
+      },
+      "account": {
+        "title": "Akhaonto le ditlhophiso",
+        "text": "Ditlhophiso, phasewete ya hao, ho kena ka mehato e mmedi, le ho khoasolla tsohle tseo o di bolokileng mona."
+      }
+    },
+    "newHere": "O motjha ho di-unity formula? <advice>Leqephe la dikeletso</advice> le hlalosa metheo, mme <about>leqephe la ka ha rona</about> le hlalosa kamoo Glazecalc e sebetsang kateng."
+  },
+  "firing": {
+    "title": "Direkoto tsa ho tjhesa",
+    "lead": "Rekota ho tjhesa ho hong le ho hong: dinako, motjheso, di-cone le dintlha tsa kiln.",
+    "newHeading": "Ho tjhesa ho hotjha",
+    "titleLabel": "Sehlooho",
+    "kiln": "Kiln",
+    "date": "Letsatsi",
+    "notes": "Dintlha",
+    "fieldSelect": "Dikgalo tse rekotwang",
+    "addField": "Kenya sekgalo",
+    "included": "Dikgalo rekotong ena",
+    "moveLeft": "Sutisetsa sekgalo ho le letshehadi",
+    "moveRight": "Sutisetsa sekgalo ho le letona",
+    "removeField": "Tlosa sekgalo",
+    "addRow": "Kenya mola tafoleng ya ho tjhesa",
+    "addRowWhy": "Kenya sekgalo pele.",
+    "recordHeading": "Rekota ho tjhesa",
+    "rowActions": "Diketso tsa mola",
+    "cell": "{field} mola {row}",
+    "removeRow": "Tlosa mola",
+    "save": "Boloka",
+    "storedHeading": "Ho tjhesa ha ka ho bolokilweng",
+    "noneSaved": "Ha ho letho hajoale. Ho tjhesa ho bolokilweng ho hlaha mona.",
+    "storedIn": "E tjhesitswe ka hara {kiln} ka {date}.",
+    "storedOn": "E tjhesitswe ka {date}.",
+    "storedNotes": "Dintlha: {notes}",
+    "titleMissing": "Fa ho tjhesa sehlooho.",
+    "fieldsMissing": "Kenya bonyane sekgalo se le seng se rekotwang, jwaloka {example}.",
+    "chooseField": "Kgetha sekgalo seo o se eketsang, ebe o tobetsa Kenya sekgalo.",
+    "fetchFailed": "Ho bile le phoso ha ho fumanwa tlhahisoleseding ya direkoto tsa ho tjhesa.",
+    "saved": "Katleho ya ho kenya rekoto ya ho tjhesa ho seva.",
+    "saveFailed": "Phoso: kopo ho seva e hlolehile.",
+    "recipesHeading": "Di-recipe tse tjhesitsweng ho yona",
+    "noRecipes": "Ha ho di-recipe tse hokahantsweng hajoale.",
+    "recipesFailed": "Di-recipe tsa hao ha di a ka tsa fumanwa, ka jwalo ha ho le e nngwe e ka hokahangwang hona jwale.",
+    "pickRecipe": "Recipe e tjhesitsweng ho yona",
+    "linkRecipe": "Hokahanya recipe",
+    "unlink": "Tlosa kgokahano",
+    "unlinkRecipe": "Tlosa kgokahano ya {title}",
+    "linkFailed": "Kgokahano ha ya ka ya kgona ho bolokwa."
+  },
+  "notes": {
+    "title": "Dintlha",
+    "lead": "Eng kapa eng e nngwe e lokelang ho hopolwa ka di-glaze tsa hao.",
+    "newHeading": "Ntlha e ntjha",
+    "titleLabel": "Sehlooho",
+    "content": "Ntlha",
+    "save": "Boloka",
+    "mineHeading": "Dintlha tsa ka tse bolokilweng",
+    "noneSaved": "Ha ho letho hajoale. Dintlha tse bolokilweng di hlaha mona.",
+    "titleMissing": "Fa ntlha sehlooho.",
+    "contentMissing": "Ngola ntlha.",
+    "untitled": "Ntlha e se nang sehlooho",
+    "fetchFailed": "Ho bile le phoso ha ho fumanwa tlhahisoleseding ya dintlha.",
+    "saved": "Katleho ya ho kenya ntlha ho seva.",
+    "saveFailed": "Phoso: kopo ho seva e hlolehile."
+  },
+  "trash": {
+    "title": "Tse lahlilweng",
+    "lead": "Seo o se tlosang (di-recipe, metswako, dintho tse eketswang, dintlha, direkoto tsa ho tjhesa le dikeletso) se emela mona matsatsi a 30. Se kgutlise, kapa o se hlakole ka ho sa feleng.",
+    "listHeading": "Ka hara Tse lahlilweng",
+    "none": "Tse lahlilweng ha di na letho.",
+    "untitled": "Ha e na sehlooho",
+    "kinds": {
+      "recipes": "Recipe",
+      "materials": "Motswako",
+      "additives": "Ntho e eketswang",
+      "notes": "Ntlha",
+      "firing": "Rekoto ya ho tjhesa",
+      "advice": "Keletso",
+      "other": "Rekoto"
+    },
+    "removedOn": "E tlositswe {date}",
+    "goesOn": "E hlakolwa ka ho sa feleng {date}",
+    "byApp": "E tlositswe ke app e hokahantsweng",
+    "putBack": "Kgutlisa",
+    "putBackName": "Kgutlisa {name}",
+    "restored": "\"{name}\" e kgutlisitswe moo e neng e le teng.",
+    "restoredAlready": "\"{name}\" e se e kgutlisitswe.",
+    "restoreFailed": "\"{name}\" ha ya kgona ho kgutliswa. Ka kopo leka hape.",
+    "deleted": "\"{name}\" e hlakotswe ka ho sa feleng.",
+    "empty": "Tlosa tsohle ho Tse lahlilweng",
+    "emptyQuestion": "O batla ho hlakola {count, plural, one {rekoto e #} other {direkoto tsohle tse #}} ho Tse lahlilweng ka ho sa feleng? Sena se ke ke sa etsollwa.",
+    "emptyYes": "Ee, di tlose tsohle",
+    "emptying": "E ntse e tlosa tsohle...",
+    "emptied": "Tse lahlilweng ha di na letho.",
+    "emptyFailed": "Tse lahlilweng ha di a ka tsa tloswa tsohle. Ka kopo leka hape.",
+    "fetchFailed": "Tse lahlilweng ha di a ka tsa laelwa. Ka kopo leka hape."
+  }
+}

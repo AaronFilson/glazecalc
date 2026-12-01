@@ -19,5 +19,11 @@
   "bad-formula": "Vzorec {formula} se nepodařilo zpracovat",
   "analysis-total": "Rozbor suroviny {material} dává dohromady {total} % včetně ztráty žíháním; očekává se přibližně 100 %.",
   "stored-equivalent": "Uložená ekvivalentní hmotnost suroviny {material} neodpovídá jejímu vzorci a ztrátě žíháním; místo ní se použily vzorec a ztráta žíháním.",
-  "trace-flux": "Recept obsahuje jen stopy oxidů taviv, takže Segerův vzorec (UMF) nemá vypovídací hodnotu."
+  "trace-flux": "Recept obsahuje jen stopy oxidů taviv, takže Segerův vzorec (UMF) nemá vypovídací hodnotu.",
+  "body-expansion-quartz": "Roztažnost ({expansion} × 10⁻⁶/°C) počítá každý oxid jako sklo. Střep si ponechává část oxidu křemičitého jako křemen a může v něm vznikat cristobalit, které se roztahují mnohem více, takže jeho skutečná roztažnost je vyšší: porovnávejte s ní střepy, ale sladění glazury se střepem vyzkoušejte.",
+  "body-unclassified-materials": "Nezařazené suroviny ({materials}) se počítají jako neplastické, dokud jim není přiřazena třída suroviny.",
+  "body-porcelain-low-silica": "Porcelány s méně než přibližně {min} % přidaného oxidu křemičitého ({silica} %) mají sklon k trhlinkování glazury; vyzkoušejte sladění glazury se střepem.",
+  "body-drying-shrinkage-high": "Smrštění při sušení ({shrinkage} %) je nad {max} %, kde roste riziko praskání a borcení.",
+  "body-casting-plastic-range": "Podíl plastické hlíny ({plastic} %) je mimo obvyklé rozmezí {low}–{high} % pro licí šlikr.",
+  "body-casting-bentonite-high": "Bobtnající plastifikátor ({plasticizer} %) přesahuje {max} %, což může učinit licí šlikr tixotropním a zpomalit jeho vylévání."
 }

@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Wandiika fomula ne namba eza bulijjo, nga {typed}: omuwendo gulagibwa wansi w’ennukuta, {shown}. Okugatta ebitundu bya fomula, nga mu {joined}, koppa akatonnyeze kano:",
+    "relatedTo": "Ekikwatagana ne",
+    "notes": "Ebiwandiiko",
+    "loi": "Okukendeera mu kwokya (LOI), %",
+    "molecularWeight": "Obuzito bwa molekyu obwa fomula embisi (bukozesebwa nga LOI njereere)",
+    "formulaHeading": "Fomula, eyokeddwa",
+    "oxideSelection": "Okisayidi",
+    "noOxide": "tewali",
+    "addOxide": "Ggatta okisayidi ku lukalala",
+    "formulaIn": "Fomula eno eri mu",
+    "percent": "Ebitundu ku kikumi (%)",
+    "molecular": "Eya molekyu (obumu)",
+    "amount": "omuwendo",
+    "removeOxide": "Ggyawo",
+    "removeOxideName": "Ggyawo {oxide} mu fomula",
+    "save": "Tereka",
+    "elements": "Ebintu by’obukemiko",
+    "removeNote": "Enkola za glaze eziterekeddwa zikuuma kkopi yazo, kale tezijja kukyuka.",
+    "saveFailed": "Ensobi: okusaba ku server kulemye."
+  },
+  "material": {
+    "title": "Ebikozesebwa",
+    "lead": "Ebikozesebwa byo ebibisi, ebiyingiziddwa nga fomula y’obukemiko oba okwekenneenya kwa okisayidi.",
+    "newHeading": "Ggattako ekikozesebwa",
+    "name": "Erinnya",
+    "rawFormula": "Fomula embisi",
+    "weightsNote": "Obuzito obwenkanankana n’obwokeddwa bubalibwa okuva mu fomula ne LOI bw’otereka.",
+    "mineHeading": "Ebikozesebwa byange",
+    "none": "Tewali byonna n’akamu kati. Ebikozesebwa by’ogattako wansi bisobola okugenda mu nkola zo, wabbali w’ebya bulijjo.",
+    "rawFormulaColumn": "Fomula embisi",
+    "standardHeading": "Ebikozesebwa ebya bulijjo",
+    "fetchFailed": "Wabuzeewo ensobi mu kufuna ebikwata ku bikozesebwa.",
+    "standardFetchFailed": "Wabuzeewo ensobi mu kufuna ebikwata ku bikozesebwa ebya bulijjo.",
+    "saved": "Kituukiridde. Ekikozesebwa kigattiddwa mu tterekero."
+  },
+  "additive": {
+    "title": "Ebyongerwamu n’ebiteeka langi",
+    "lead": "Ebiteeka langi n’ebizibikira okulabika ebipimibwa waggulu w’enkola enkulu, nga cobalt oba tin oxide. Enkola esobola okubireka bweru w’enfomula y’obumu oba okubibaliramu.",
+    "newHeading": "Ggattako ekyongerwamu oba ekiteeka langi",
+    "name": "Erinnya",
+    "formulaAsSold": "Fomula, nga bwe kitundibwa",
+    "noChemistry": "Tekirina kwekenneenya kwa okisayidi, nga stain ey’amakolero: kireke bweru w’enfomula y’obumu",
+    "firedNote": "Yingiza kye kiwa glaze ng’emaze okwokebwa: black cobalt oxide, {asSold}, eba {fired} nga erina LOI ya {loi}%. Enkola esobola okukibalira mu fomula y’obumu.",
+    "mineHeading": "Ebyongerwamu byange n’ebiteeka langi",
+    "none": "Tewali byonna n’akamu kati. Ebyongerwamu by’ogattako wansi bisobola okugenda mu nkola zo, wabbali w’ebya bulijjo.",
+    "standardHeading": "Ebyongerwamu ebya bulijjo",
+    "fetchFailed": "Wabuzeewo ensobi mu kufuna ebikwata ku byongerwamu.",
+    "standardFetchFailed": "Wabuzeewo ensobi mu kufuna ebikwata ku byongerwamu ebya bulijjo.",
+    "saved": "Kituukiridde. Ekyongerwamu kigattiddwa mu tterekero."
+  }
+}

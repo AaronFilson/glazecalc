@@ -19,5 +19,11 @@
   "bad-formula": "Nepavyko atpažinti formulės {formula}",
   "analysis-total": "Žaliavos {material} analizės suma su LOI yra {total} %; tikėtasi maždaug 100 %.",
   "stored-equivalent": "Įrašyta žaliavos {material} ekvivalentinė masė neatitinka jos formulės ir LOI; vietoj jos panaudotos formulė ir LOI.",
-  "trace-flux": "Recepte yra tik fliusų oksidų pėdsakų, todėl Segerio formulė (UMF) neturi prasmės."
+  "trace-flux": "Recepte yra tik fliusų oksidų pėdsakų, todėl Segerio formulė (UMF) neturi prasmės.",
+  "body-expansion-quartz": "Plėtimasis ({expansion} × 10⁻⁶/°C) skaičiuoja kiekvieną oksidą kaip stiklą. Molio masė dalį savo silicio dioksido išlaiko kaip kvarcą ir gali sudaryti kristobalitą, kurie plečiasi gerokai labiau, todėl jos tikrasis plėtimasis yra didesnis: palyginkite molio mases pagal šią vertę, bet išbandykite glazūros ir šukės suderinamumą.",
+  "body-unclassified-materials": "Nepriskirtos medžiagos ({materials}) skaičiuojamos kaip neplastiškos, kol joms nepriskiriama medžiagos klasė.",
+  "body-porcelain-low-silica": "Porcelianai, kuriuose pridėto silicio dioksido ({silica} %) yra mažiau nei maždaug {min} %, linkę sukelti glazūros trūkinėjimą; išbandykite glazūros ir šukės suderinamumą.",
+  "body-drying-shrinkage-high": "Džiovinimo susitraukimas ({shrinkage} %) viršija {max} %, kur padidėja įtrūkimų ir deformacijos rizika.",
+  "body-casting-plastic-range": "Plastiško molio dalis ({plastic} %) nepatenka į įprastą {low}–{high} % liejimo šlikerio ribą.",
+  "body-casting-bentonite-high": "Brinkstantis plastifikatorius ({plasticizer} %) viršija {max} %, todėl liejimo šlikeris gali tapti tiksotropiškas ir lėtai nuvarvėti."
 }

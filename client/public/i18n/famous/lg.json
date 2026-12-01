@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Ekitundu ky’olupapula luno tekinnaba kuvvuunulwa, kale kiragibwa mu Lungereza.",
+  "index": {
+    "crumb": "Glaze ezimanyiddwa ennyo",
+    "title": "Glaze ezimanyiddwa ennyo",
+    "lead": "Glaze ezimanyiddwa okwetooloola ensi yonna, buli emu okuva mu bikozesebwa byayo eby’ennono eby’omu kitundu, n’enfomula yaayo ey’obumu n’engeri endala okuva mu bikozesebwa ebitundibwa gy’oli.",
+    "listHeading": "Glaze",
+    "more": "Glaze endala zijja: buli emu egattibwako ng’enkola yaayo n’ebikozesebwa byayo byesigamye ku nsonda ezitasukka wansi wa ssatu ezaasomeddwa."
+  },
+  "glaze": {
+    "lead": "Glaze emanyiddwa ennyo ({native}): enkola yaayo ey’ennono oba okwekenneenya kwayo, okwokya kwayo, n’engeri endala okuva mu bikozesebwa ebitundibwa gy’oli.",
+    "aboutHeading": "Ebikwata ku {name}",
+    "nativeName": "Erinnya ly’omu kitundu",
+    "origin": "Gye yava",
+    "period": "Ekiseera",
+    "firing": "Okwokya",
+    "cone": "cone {cone}",
+    "historyOnly": "Byafaayo byokka: glaze eno yakolebwanga ne lead (Pb). Okwekenneenya kwayo kulagibwa ng’ebyafaayo, so si ng’enkola ey’okutabula. Engeri eno wansi ya glaze ya njawulo, etaliimu lead (Pb).",
+    "recipeHeading": "Enkola ey’ennono",
+    "material": "Ekikozesebwa",
+    "amount": "Omuwendo",
+    "unityHeading": "Fomula y’obumu",
+    "analysisHeading": "Okwekenneenya kw’ebyafaayo",
+    "oxide": "Okisayidi",
+    "percent": "Obuzito %",
+    "useHeading": "Gigezese",
+    "open": "Ggulawo enkola eno",
+    "openLeadFree": "Ggulawo engeri etaliimu lead",
+    "leadFreeTitle": "Omutindo gwa {name}, ogutaliimu lead",
+    "allLink": "Glaze zonna ezimanyiddwa ennyo",
+    "safetyHeading": "Obukuumi",
+    "safeMixing": "Okutabula mu bukuumi n’okuyingiza empewo",
+    "firingGuide": "Okwokya ekyoto",
+    "makingGuide": "Engeri y’okukolamu glaze",
+    "sourcesHeading": "Ensonda",
+    "link": "Ggulawo",
+    "opened": "yasomeddwa {date}"
+  },
+  "local": {
+    "heading": "N’ebikozesebwa by’omu kitundu kyo",
+    "leadFreeHeading": "Engeri etaliimu lead",
+    "intro": "Fomula y’obumu ey’enkola ey’ennono, ng’ekoleddwa okuva mu bikozesebwa ebya bulijjo ebitundibwa gy’ogula. Londa gy’ogulira okugiraba.",
+    "region": "Gy’ogulira ebikozesebwa",
+    "proposal": "Ebikozesebwa by’ekiteeso kyennyini",
+    "pick": "Londa…",
+    "untested": "Ebaliddwa, tennayokebwa kugezesebwa.",
+    "testFirst": "Yokya obukate bw’okugezesa nga tonnagikozesa ku kibumbe kyonna, era gezesa ekitundu ekikwata ku mmere okulaba oba tekifulumya byuma (leaching).",
+    "untestedNote": "Ebaliddwa, tennayokebwa kugezesebwa: yokya obukate bw’okugezesa nga tonnagikozesa.",
+    "close": "Esemberedde nnyo fomula eyoolekeddwa.",
+    "fair": "Esembereddeko ku fomula eyoolekeddwa.",
+    "poor": "Ebikozesebwa bino tebisobola kusemberera fomula eyoolekeddwa.",
+    "none": "Ebikozesebwa ebitundibwa eyo tebisobola kugikola.",
+    "choose": "Londa gy’ogulira ebikozesebwa okugiraba ng’ekoleddwa okuva mu bitundibwa eyo."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "neutral",
+    "wood": "okwokya n’enku",
+    "salt": "okwokya n’omunnyo",
+    "soda": "okwokya ne soda"
+  }
+}

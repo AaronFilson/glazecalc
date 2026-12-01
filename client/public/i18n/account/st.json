@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Kena",
+    "keepHeading": "Boloka mosebetsi wa hao",
+    "signUpHeading": "Etsa akhaonto ya hao",
+    "signInLead": "Rea o amohela hape bukeng ya hao ya glaze.",
+    "keepLead": "Boloka tsohle tseo o di entseng jwaloka {name}: kenya imeile ya hao le phasewete. E dula e le mahala.",
+    "signUpLead": "Mahala. Di-recipe tsa hao, metswako le dintlha di bolokwa e le lekunutu akhaontong ya hao.",
+    "trialNote": "O se o na le akhaonto? Ho kena ho tlisa seo o se entseng jwaloka {name} ho yona. O motjha mona? <signup>Etsa akhaonto</signup> ho se boloka sebakeng sa hoo.",
+    "email": "Imeile",
+    "password": "Phasewete",
+    "passwordHint": "Bonyane ditlhaku tse 8.",
+    "confirmation": "Netefatsa phasewete",
+    "keepSignedIn": "Mpoloke ke kene sesebedisweng sena",
+    "passwordMissing": "Kenya phasewete ya hao.",
+    "createAccount": "Etsa akhaonto",
+    "signIn": "Kena",
+    "haveAccount": "O se o na le akhaonto? <signin>Kena</signin>",
+    "privacy": "Imeile ya hao le seo o se bolokang di sebediswa feela ho tsamaisa akhaonto ya hao, mme di bolokwa le Amazon Web Services ho US. <privacy>Kamoo Glazecalc e sebetsanang le dintlha tsa hao</privacy>",
+    "terms": "Ka ho etsa akhaonto, o dumela ho <terms>Melao ya tshebediso</terms>.",
+    "dataNotice": "Glazecalc ke projeke ya mahala, e bulehileng, mme diakhaonto di bolokwa hodima diseva ho United States. O ka bala ditataiso mme wa leka sebadi ntle le akhaonto, kapa wa tsamaisa kopi ya hao ka bowena. Hore na o etsa akhaonto mona ke qeto ya hao ka bowena, mme projeke ha e nke boikarabelo bakeng sa yona. <where>Moo akhaonto ya hao e bolokwang teng, le kgetho ya hao</where>",
+    "forgot": "O lebetse phasewete ya hao? E sete botjha",
+    "newHere": "O motjha mona? <signup>Etsa akhaonto ya mahala</signup>",
+    "signUpFailed": "Phoso: ha ya kgona ho etsa akhaonto.",
+    "signInFailed": "Phoso: ha ya kgona ho kena.",
+    "or": "kapa",
+    "passkeySignIn": "Kena ka passkey",
+    "passkeyHint": "Passkey e sebedisa kgatiso ya monwana wa hao, sefahleho kapa notlolo ya skrine sebakeng sa phasewete. Kenya e le nngwe leqepheng la akhaonto ya hao."
+  },
+  "secondStep": {
+    "heading": "Ho kena ka mehato e mmedi",
+    "signingInAs": "Phasewete ya hao e nepahetse. Mohato o mong hape ho kena jwaloka {email}.",
+    "leadCode": "Bula authenticator app ya hao mme o kenye khoutu eo e e bontshang bakeng sa Glazecalc.",
+    "leadPasskey": "Sebedisa passkey ya hao ho qetela ho kena.",
+    "leadRecovery": "Kenya e nngwe ya dikhoutu tsa pholoso tseo o di bolokileng ha o ne o bulela ho kena ka mehato e mmedi. Khoutu e nngwe le e nngwe e sebetsa hang.",
+    "code": "Khoutu ho tswa ho authenticator app ya hao",
+    "codeHint": "Dinomoro tse {digits}. Khoutu e ntjha e hlaha metsotswana e meng le e meng e 30.",
+    "codeFormat": "Kenya khoutu ya dinomoro tse {digits} ho tswa ho authenticator app ya hao.",
+    "recoveryCode": "Khoutu ya pholoso",
+    "recoveryHint": "E shebahala jwaloka abcde-12345.",
+    "recoveryMissing": "Kenya e nngwe ya dikhoutu tsa hao tsa pholoso.",
+    "finish": "Qetela ho kena",
+    "usePasskey": "Sebedisa passkey",
+    "noPasskeysHere": "Sebatli sena se ke ke sa sebedisa di-passkey. Sebedisa tsela e nngwe ka tlase, kapa o kene sesebedisweng se kgonang.",
+    "useRecovery": "Sebedisa khoutu ya pholoso sebakeng sa yona",
+    "useApp": "Sebedisa authenticator app ya hao sebakeng sa yona",
+    "startOver": "Qala botjha",
+    "reloadNote": "Mohato ona o ema metsotso e {minutes}. Haeba o tlohela kapa o laela leqephe lena botjha, o tla hloka ho kenya phasewete ya hao hape.",
+    "expired": "Ho kena ho nkile nako e telele haholo. Ka kopo kenya phasewete ya hao hape."
+  },
+  "passkey": {
+    "cancelled": "Passkey ha ya ka ya sebediswa: kopo e khansetswe kapa e feletswe ke nako, kapa sesebediswa sena ha se na passkey bakeng sa Glazecalc. Ka kopo leka hape, kapa sebedisa tsela e nngwe.",
+    "registered": "Passkey ena e se e le akhaontong ya hao.",
+    "browserFailed": "Sebatli sena ha se a kgona ho sebedisa passkey. Ka kopo leka hape, kapa sebedisa tsela e nngwe."
+  },
+  "forgot": {
+    "heading": "Seta phasewete ya hao botjha",
+    "checkInbox": "Lekola inbox ya hao le foldara ya junk. Haeba ha ho letho le fihlang, lekola aterese mme o kope hape.",
+    "intro": "Kenya imeile ya akhaonto ya hao, mme re tla o romela sehokelo sa ho kgetha phasewete e ntjha.",
+    "email": "Imeile:",
+    "send": "Romela sehokelo sa ho seta botjha",
+    "back": "Kgutlela ho kena",
+    "failed": "Phoso: ha ya kgona ho romela imeile ya ho seta botjha. Ka kopo leka hape."
+  },
+  "reset": {
+    "heading": "Kgetha phasewete e ntjha",
+    "signIn": "Kena",
+    "incomplete": "Leqephe lena le hloka sehokelo ho tswa imeileng ya ho seta phasewete botjha, mme lena ha le a fella.",
+    "askAgain": "Kopa sehokelo se setjha",
+    "password": "Phasewete e ntjha:",
+    "confirmation": "Netefatsa phasewete e ntjha:",
+    "save": "Boloka phasewete e ntjha",
+    "hint": "Bonyane ditlhaku tse 8. Sesebediswa se seng le se seng se keneng akhaontong se tla ntshwa.",
+    "failed": "Phoso: ha ya kgona ho fetola phasewete. Ka kopo leka hape.",
+    "secondStep": "Haeba akhaonto ya hao e sebedisa ho kena ka mehato e mmedi, o tla ntse o hloka authenticator app ya hao, passkey kapa khoutu ya pholoso ho kena."
+  },
+  "account": {
+    "trialTitle": "Teko ya hao",
+    "trialLead": "O leka Glazecalc jwaloka {name}.",
+    "keepHeading": "Boloka mosebetsi wa hao",
+    "keepText": "Teko ena le tsohle tse ka hare ho yona di tloswa ka {date}. Etsa akhaonto ya mahala ho di boloka: di-recipe tsa hao, metswako le dintlha di dula jwaloka ha di le, mme {name} e dula e le lebitso la hao le bontshwang.",
+    "createAccount": "Etsa akhaonto",
+    "title": "Akhaonto ya hao",
+    "signedInAs": "O kene jwaloka {email}.",
+    "contents": "Leqepheng lena",
+    "changeHeading": "Fetola phasewete ya hao",
+    "current": "Phasewete ya hona jwale",
+    "currentMissing": "Kenya phasewete ya hao ya hona jwale.",
+    "password": "Phasewete e ntjha",
+    "passwordHint": "Bonyane ditlhaku tse 8. Disebediswa tse ding tse keneng akhaontong ena di tla ntshwa.",
+    "confirmation": "Netefatsa phasewete e ntjha",
+    "change": "Fetola phasewete",
+    "changeFailed": "Phoso: ha ya kgona ho fetola phasewete. Ka kopo leka hape.",
+    "deleteHeading": "Hlakola akhaonto ya hao",
+    "deleteText": "Sena se tlosa akhaonto ya hao le tsohle tseo o di bolokileng: di-recipe, metswako, dintho tse eketswang, dintlha, direkoto tsa ho tjhesa le dikeletso. Se ke ke sa etsollwa.",
+    "deletePassword": "Phasewete ya hao, ho netefatsa",
+    "deletePasswordMissing": "Kenya phasewete ya hao ho netefatsa.",
+    "delete": "Hlakola akhaonto ya ka",
+    "deleteFailed": "Phoso: ha ya kgona ho hlakola akhaonto. Ka kopo leka hape.",
+    "unverifiedHeading": "Netefatsa imeile ya hao",
+    "unverifiedText": "Re rometse sehokelo ho {email} ha o ne o etsa akhaonto ena. Se bule ho netefatsa hore aterese ke ya hao. Ho fihlela ka nako eo re romela poso ho yona feela ha o kopa, jwaloka ho seta phasewete botjha.",
+    "resend": "Romela sehokelo hape",
+    "resendFailed": "Phoso: ha ya kgona ho romela sehokelo. Ka kopo leka hape.",
+    "emailHeading": "Fetola imeile ya hao",
+    "emailText": "Re romela sehokelo atereseng e ntjha, mme imeile ya hao e fetoha ha o se bula. Re boetse re bolella aterese ya hao ya hona jwale. Sesebediswa se seng le se seng se keneng akhaontong ena se tla ntshwa.",
+    "newEmail": "Imeile e ntjha",
+    "emailPassword": "Phasewete ya hao, ho netefatsa",
+    "emailSend": "Romela sehokelo",
+    "emailFailed": "Phoso: ha ya kgona ho romela sehokelo. Ka kopo leka hape.",
+    "signOutHeading": "Tswa hohle",
+    "signOutText": "E o ntsha sesebedisweng se seng le se seng, sena se kenyeleditswe, mme e emisa di-access token tsa hao le dihokelo tsa hao tsa ho arolelana. E sebedise haeba o lahlehetswe ke sesebediswa kapa o nahana hore motho e mong o na le ho kena ha hao.",
+    "signOutButton": "Tswa hohle",
+    "signOutFailed": "Phoso: ha ya kgona ho tswa. Ka kopo leka hape.",
+    "confirmStep": "Ho kena ka mehato e mmedi ho buletswe, ka jwalo netefatsa hore ke wena: phasewete ya hao le mohato wa bobedi."
+  },
+  "mfa": {
+    "heading": "Ho kena ka mehato e mmedi",
+    "intro": "Kopa mohato wa bobedi ha o kena, hammoho le phasewete ya hao: khoutu e tswang ho authenticator app, kapa passkey. Ka nako eo motho ya ithutang phasewete ya hao o ntse a ke ke a kena.",
+    "loadFailed": "Ha ya kgona ho laela ho kena ha hao ka mehato e mmedi. Ka kopo laela leqephe botjha.",
+    "on": "Ho kena ka mehato e mmedi ho buletswe.",
+    "onText": "O kena ka phasewete ya hao le mohato wa bobedi, kapa ka passkey feela.",
+    "off": "Ho kena ka mehato e mmedi ho timilwe.",
+    "badgeOn": "E buletswe",
+    "badgeOff": "E timilwe",
+    "offText": "Ho e bulela, seta authenticator app kapa o kenye passkey.",
+    "confirmEmailFirst": "Netefatsa imeile ya hao pele, ka hodimo. Re e sebedisa ho o bolella ka diphetoho mokgweng wa hao wa ho kena, le ho thusa haeba o lahlehelwa ke mohato wa hao wa bobedi.",
+    "appHeading": "Authenticator app",
+    "appText": "App fonong ya hao kapa ho password manager ya hao e bontsha khoutu e ntjha metsotswana e meng le e meng e 30, ho e kenya ha o kena.",
+    "addApp": "Seta authenticator app",
+    "removeApp": "Tlosa authenticator app",
+    "added": "E kentswe ka {date}.",
+    "lastUsed": "E sebedisitswe la ho qetela ka {date}.",
+    "notUsed": "Ha e so sebediswe.",
+    "passkeysHeading": "Di-passkey",
+    "passkeysText": "Passkey e o kenya ka kgatiso ya monwana wa hao, sefahleho kapa notlolo ya skrine, sesebedisweng sena kapa fonong ya hao. E ka ba mohato wa hao wa bobedi, kapa ya o kenya ka boyona, ntle le phasewete ya hao.",
+    "noPasskeysHere": "Sebatli sena se ke ke sa etsa kapa sa sebedisa di-passkey. Leka sebatli se seng kapa sesebediswa se seng.",
+    "addPasskey": "Kenya passkey",
+    "removePasskey": "Tlosa passkey",
+    "rename": "Fana ka lebitso le letjha",
+    "remove": "Tlosa",
+    "renameLabel": "Lebitso le letjha bakeng sa \"{name}\"",
+    "saveName": "Boloka lebitso",
+    "name": "Lebitso la passkey",
+    "nameHint": "Hore o kgone ho kgetholla di-passkey tsa hao, jwaloka \"Laptop\" kapa \"Fono\".",
+    "nameCheck": "Fa passkey lebitso la ditlhaku tse 1 ho isa ho tse {most}.",
+    "passkeyLimit": "O na le di-passkey tse {most}, e leng palo e kgolo ka ho fetisisa eo akhaonto e ka bang le yona. Tlosa e le nngwe ho kenya e nngwe.",
+    "codesTitle": "Dikhoutu tsa pholoso",
+    "codesLeft": "{count, plural, one {Khoutu e # ya tse {total} tsa pholoso e setse.} other {Dikhoutu tse # tsa tse {total} tsa pholoso di setse.}} Haeba o sa kgone ho sebedisa app ya hao kapa passkey, khoutu e o kenya sebakeng sa yona. Khoutu e nngwe le e nngwe e sebetsa hang.",
+    "codesLow": "Etsa dikhoutu tse ntjha haufinyane. Haeba di fela mme o lahlehelwa ke app ya hao le di-passkey, o ke ke wa kgona ho kena.",
+    "newCodes": "Etsa dikhoutu tse ntjha tsa pholoso",
+    "offHeading": "Ho e tima",
+    "offWhat": "Ho kena ka mehato e mmedi ho dula ho buletswe ha o ntse o na le authenticator app kapa passkey. Ho tlosa ya ho qetela ho a ho tima, mme ka morao:",
+    "offPassword": "Ho kena ho hloka phasewete ya hao feela, ka jwalo mang kapa mang ya ithutang yona a ka kena.",
+    "offCodes": "Dikhoutu tsa hao tsa pholoso di emisa ho sebetsa.",
+    "offSignOut": "Sesebediswa se seng le se seng se seng se keneng akhaontong ya hao se a ntshwa. Sena se dula se kene.",
+    "offEmail": "Re o romela imeile hore e timilwe.",
+    "offRemoveApp": "Tima ho kena ka mehato e mmedi (ho tlosa app)",
+    "offRemoveAppFirst": "Tlosa app, ho qala ho ho tima",
+    "offPasskeys": "{count, plural, one {Ho ho tima, tlosa passkey ya hao tlasa Di-passkey, ka hodimo.} other {Ho ho tima, tlosa di-passkey tsa hao tse # tlasa Di-passkey, ka hodimo.}}",
+    "offPasskeysToo": "{count, plural, one {O boetse o na le passkey: e tlose tlasa Di-passkey, ka hodimo, hammoho le app.} other {O boetse o na le di-passkey tse #: di tlose tlasa Di-passkey, ka hodimo, hammoho le app.}}",
+    "addAppText": "Ho seta authenticator app, pele netefatsa hore ke wena.",
+    "removeAppText": "Ho tlosa authenticator app, netefatsa hore ke wena.",
+    "addPasskeyText": "Rea passkey lebitso mme o netefatse hore ke wena. Ebe sebatli sa hao se o kopa ho etsa passkey.",
+    "removePasskeyText": "Ho tlosa passkey \"{name}\", netefatsa hore ke wena.",
+    "newCodesText": "Dikhoutu tse ntjha di nkela tsa hao tsa kgale sebaka, tse emisang ho sebetsa. Netefatsa hore ke wena.",
+    "lastFactor": "Ona ke mohato wa hao wa ho qetela wa bobedi, ka jwalo ho kena ka mehato e mmedi ho a timiwa mme dikhoutu tsa hao tsa pholoso di emisa ho sebetsa.",
+    "continue": "Tswela pele",
+    "cancel": "Khansela",
+    "password": "Phasewete ya hao",
+    "factorLegend": "Le mohato wa hao wa bobedi",
+    "passkeyNext": "Sebatli sa hao se kopa passkey ya hao ha o tswela pele.",
+    "passkeyReadyText": "Kea leboha. Jwale etsa passkey \"{name}\": ha o tobetsa konopo, sebatli sa hao se kopa kgatiso ya monwana wa hao, sefahleho kapa notlolo ya skrine, kapa fono ya hao. Haeba ha e sebetse, o ka leka hape metsotso e {minutes} ntle le ho netefatsa hape.",
+    "passkeyCreate": "Jwale kenya passkey",
+    "useApp": "Sebedisa authenticator app ya hao sebakeng sa yona",
+    "usePasskey": "Sebedisa passkey sebakeng sa yona",
+    "useRecovery": "Sebedisa khoutu ya pholoso sebakeng sa yona",
+    "failed": "Phoso: ha ya kgona ho etsa phetoho. Ka kopo leka hape.",
+    "setupHeading": "Seta authenticator app ya hao",
+    "setupOpen": "Bula authenticator app ya hao mme o kgethe ho kenya akhaonto.",
+    "setupScan": "Sekena khoutu ena ya QR ka app, kapa o tlanye senotlolo.",
+    "setupTap": "Tobetsa konopo ho kenya Glazecalc ho authenticator app kapa password manager fonong ena.",
+    "showQr": "Bontsha khoutu ya QR, ho e seta sesebedisweng se seng",
+    "setupScanOther": "E sekene ka authenticator app sesebedisweng se seng.",
+    "qrAlt": "Khoutu ya QR ya ho kenya Glazecalc ho authenticator app",
+    "key": "Senotlolo",
+    "copyKey": "Kopitsa senotlolo",
+    "openInApp": "Kenya ho authenticator app sesebedisweng sena",
+    "clipboardNote": "Mongolo o kopiditsweng o ka dula nalaneng ya hao ya clipboard mme wa fihla disebedisweng tsa hao tse ding. O kopise ka kotloloho ho password manager ya hao, ebe o hlakola nalane ya hao ya clipboard.",
+    "setupCode": "Kenya khoutu ya dinomoro tse {digits} eo app e e bontshang hona jwale bakeng sa Glazecalc",
+    "setupFinish": "Qetela ho seta",
+    "codesHeading": "Dikhoutu tsa hao tsa pholoso",
+    "codesText": "Boloka tsena sebakeng se sireletsehileng, jwaloka ho password manager ya hao, kapa o di printe mme o di boloke le dipampiri tsa hao. Haeba o sa kgone ho sebedisa app ya hao kapa passkey, khoutu e o kenya sebakeng sa yona. Khoutu e nngwe le e nngwe e sebetsa hang. Di bontshwa hona jwale feela.",
+    "print": "Printa dikhoutu",
+    "printNote": "Khoutu e nngwe le e nngwe e sebetsa hang. Boloka leqephe lena sebakeng se sireletsehileng.",
+    "download": "Khoasolla e le faele ya mongolo",
+    "copy": "Kopitsa dikhoutu",
+    "copied": "E kopiditswe.",
+    "copyFailed": "Ha ya kgona ho kopitsa. Ka kopo kgetha mongolo mme o o kopitse.",
+    "saved": "Ke di bolokile",
+    "fileTitle": "Dikhoutu tsa pholoso tsa Glazecalc bakeng sa {email}",
+    "fileNote": "Khoutu e nngwe le e nngwe e sebetsa hang. Boloka faele ena sebakeng se sireletsehileng."
+  },
+  "export": {
+    "heading": "Khoasolla dintlha tsa ka",
+    "text": "Boloka kopi ya tsohle tseo akhaonto ya hao e di tshwereng e le faele e le nngwe: dintlha tsa hao, ditlhophiso, metswako e teng matsohong, di-recipe, metswako, dintho tse eketswang, dintlha, direkoto tsa ho tjhesa, dikeletso le tse lahlilweng. Ha e kenyeletse phasewete ya hao. Boloka faele sebakeng sa lekunutu, hobane e tshwere tsohle tseo o di bolokileng.",
+    "json": "Khoasolla tsohle (JSON)",
+    "csvText": "Kapa boloka spreadsheet ya di-recipe tsa hao feela kapa metswako ya hao feela, ho e bula ho Excel, Numbers kapa Sheets.",
+    "recipes": "Di-recipe (CSV)",
+    "materials": "Metswako (CSV)"
+  },
+  "import": {
+    "heading": "Kenya dintlha tsa ka",
+    "text": "Tlisa direkoto ho tswa faeleng ya dintlha tsa Glazecalc (faele ya JSON ho tswa ho Khoasolla dintlha tsa ka) akhaontong ena: ho tswa akhaontong e nngwe, kapa kopi eo o e bolokileng. O bona seo e se tshwereng pele ho eketswa letho.",
+    "never": "Ke direkoto feela tse kenngwang, mme haeba o kgetha, ditlhophiso, ditheko le metswako e teng matsohong. Le ka mohla akhaonto, imeile ya yona, mekgwa ya ho kena, di-access token, dihokelo tsa ho arolelana, nalane kapa tse lahlilweng.",
+    "choose": "Kgetha faele ya dintlha tsa Glazecalc (.json)",
+    "tooBig": "Faele ena e kgolo ho feta 20 MB, e leng boholo boo ho kenya ho le hong ho ka bo nkang.",
+    "notJson": "Faele ena e ke ke ya balwa. Ka kopo kgetha faele ya JSON ho tswa ho Khoasolla dintlha tsa ka.",
+    "previewFailed": "Ha ya kgona ho bala faele ena. Ka kopo leka hape.",
+    "previewHeading": "Seo faele ena e se tshwereng",
+    "row": "{what}: {new} tse tla eketswa, {identical} di se di le mona (di tlotswe), {similar} tse nang le lebitso le tshwanang le la e nngwe ya tsa hao",
+    "kinds": {
+      "recipes": "{count, plural, one {recipe e #} other {di-recipe tse #}}",
+      "materials": "{count, plural, one {motswako o #} other {metswako e #}}",
+      "additives": "{count, plural, one {ntho e eketswang e #} other {dintho tse eketswang tse #}}",
+      "firing": "{count, plural, one {rekoto ya ho tjhesa e #} other {direkoto tsa ho tjhesa tse #}}",
+      "notes": "{count, plural, one {ntlha ya buka e #} other {dintlha tsa buka tse #}}",
+      "advice": "{count, plural, one {keletso e #} other {dikeletso tse #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {Motswako o # o bolela motswako o se nang ho ba faeleng. O boloka tshekatsheko ya wona, empa ha o sa hokahantswe le motswako.} other {Metswako e # e bolela metswako e se nang ho ba faeleng. E boloka ditshekatsheko tsa yona, empa ha e sa hokahantswe le motswako.}}",
+      "firingLinkDropped": "{count, plural, one {Sehokelo se # ho rekoto ya ho tjhesa e se nang ho ba faeleng se siilwe ka ntle.} other {Dihokelo tse # ho direkoto tsa ho tjhesa tse se nang ho ba faeleng di siilwe ka ntle.}}",
+      "noteUnlinked": "{count, plural, one {Ntlha ya buka e # e bua ka rekoto e se nang ho ba faeleng. E bolokwa e le ntlha e akaretsang.} other {Dintlha tsa buka tse # di bua ka direkoto tse se nang ho ba faeleng. Di bolokwa e le dintlha tse akaretsang.}}",
+      "keyDropped": "{count, plural, one {Theko e # kapa motswako o teng matsohong o bolela motswako o se nang ho ba faeleng, mme o siilwe ka ntle.} other {Ditheko tse # kapa metswako e teng matsohong e bolela metswako e se nang ho ba faeleng, mme e siilwe ka ntle.}}"
+    },
+    "similarHeading": "Lebitso le tshwanang, dikahare tse fapaneng",
+    "similarText": "Tsena di na le lebitso le tshwanang le la rekoto eo o seng o e na le yona, empa dikahare ha di tshwane. Kgetha bakeng sa e nngwe le e nngwe seo o se etsang.",
+    "replaceNote": "Nkela sebaka e beha mofuta wa faele sebakeng sa ya hao. Mofuta wa hao o dula nalaneng ya rekoto, hore o kgone ho kgutlela ho wona.",
+    "allBoth": "Boloka ka bobedi bakeng sa tsohle",
+    "allSkip": "Tlola tsohle",
+    "allReplace": "Nkela tsohle sebaka",
+    "choiceBoth": "Boloka ka bobedi",
+    "choiceSkip": "Tlola",
+    "choiceReplace": "Nkela ya ka sebaka",
+    "yours": "Ya hao: {title}",
+    "untitled": "Ha e na sehlooho",
+    "chooseEach": "Ka kopo kgetha seo o se etsang ka rekoto e nngwe le e nngwe e nang le lebitso le tshwanang le la e nngwe ya tsa hao.",
+    "optionsHeading": "Hape nka ho tswa faeleng",
+    "optPreferences": "{count, plural, one {tlhophiso e #, sebakeng sa ya ka} other {ditlhophiso tse #, sebakeng sa tsa ka}}",
+    "optPrices": "{count, plural, one {theko ya motswako e #; theko ya faele e a hlola bakeng sa motswako oo ke seng ke o behetse theko le nna} other {ditheko tsa metswako tse #; theko ya faele e a hlola bakeng sa motswako oo ke seng ke o behetse theko le nna}}",
+    "optShelf": "{count, plural, one {motswako o # o teng matsohong, o ekeditsweng ho wa ka} other {metswako e # e teng matsohong, e ekeditsweng ho ya ka}}",
+    "overLimit": "Sena se ne se tla eketsa direkoto tse {count}, empa akhaonto ya hao e na le sebaka sa tse {room} tse ding. Ka kopo tlosa direkoto tse ding, kapa o tlole tse ding tsa tsena.",
+    "nothingNew": "Tsohle tse faeleng ena di se di le mona.",
+    "import": "Kenya",
+    "cancel": "Kgetha faele e nngwe",
+    "importFailed": "Ho kenya ha ho a sebetsa. Ha ho letho le kentsweng. Ka kopo leka hape.",
+    "problemRow": "{kind, select, recipes {Recipe} materials {Motswako} additives {Ntho e eketswang} firing {Rekoto ya ho tjhesa} notes {Ntlha ya buka} advice {Keletso} other {Rekoto}} {number} {title}: {reason}",
+    "problemNotObject": "ha se rekoto",
+    "problemMissing": "{field} e a haella",
+    "problemInvalid": "{field} ha e sebetse",
+    "doneHeading": "Ho kenya ho fedile",
+    "doneRow": "{what}: {added} di ekeditswe, {replaced} di nkelwe sebaka, {skipped} di tlotswe",
+    "undoText": "O ka etsolla ho kenya hona ho fihlela ka {date}. Etsolla e tlosa tsohle tseo e di ekeditseng, mmoho le diphetoho tsohle tse entsweng direkotong tseo ho tloha ka nako eo, mme e kgutlisa tseo e di nketseng sebaka.",
+    "undo": "Etsolla ho kenya hona",
+    "undone": "Ho kenya ho kgutlisitswe morao.",
+    "undoFailed": "Ha ya kgona ho etsolla ho kenya. Ka kopo leka hape.",
+    "again": "Kenya faele e nngwe"
+  },
+  "trash": {
+    "heading": "Tse lahlilweng",
+    "text": "Seo o se tlosang bukeng ya hao se emela ho Tse lahlilweng matsatsi a 30. Se kgutlise ho tswa moo, kapa o se hlakole ka ho sa feleng.",
+    "open": "Bula Tse lahlilweng"
+  },
+  "shared": {
+    "heading": "Di-recipe tse arolelanwang",
+    "text": "Di-recipe tseo o di arolelanang ka sehokelo, tseo mang kapa mang ya tshwereng sehokelo a ka di balang ntle le akhaonto. Sehokelo se bontshwa hang feela, ha se etswa, ka jwalo se ke ke sa bontshwa mona. Ho arolelana recipe hape, etsa sehokelo se setjha tlasa Tse ding tsa recipe.",
+    "since": "E arolelanwe ho tloha ka {date}",
+    "notesShown": "Dintlha di bontshwa",
+    "notesHidden": "Dintlha ha di bontshwe",
+    "untitled": "Recipe e se nang sehlooho",
+    "stop": "Emisa ho arolelana",
+    "stopName": "Emisa ho arolelana {name}",
+    "stopped": "{name} ha e sa arolelanwa. Sehokelo sa yona ha se sa sebetsa.",
+    "stopFailed": "Seo ha se a sebetsa. Ka kopo leka hape.",
+    "fetchFailed": "Di-recipe tsa hao tse arolelanwang ha di a kgona ho laelwa. Ka kopo leka hape.",
+    "none": "Ha o arolelane recipe efe kapa efe."
+  },
+  "settings": {
+    "heading": "Ditlhophiso",
+    "intro": "Di bolokwa le akhaonto ya hao, ka jwalo di dula di sebetsa sesebedisweng se seng le se seng.",
+    "saveFailed": "Tlhophiso ha ya kgona ho bolokwa. Ka kopo leka hape.",
+    "language": {
+      "legend": "Puo",
+      "help": "Puo ya app, ditataiso le diimeile tsa hao. Ho e fetola ho bula leqephe lena ka puo eo.",
+      "saved": "E bolokilwe: {language}."
+    },
+    "region": {
+      "legend": "Moo o sebetsang",
+      "none": {
+        "label": "Ha ya kgethwa",
+        "saved": "E bolokilwe: ha ho setereke se kgethilweng; tsa motheo di latela sebatli sa hao."
+      },
+      "saved": "E bolokilwe: {region}.",
+      "help": "Metswako e rekiswang moo, le tsa motheo bakeng sa dinomoro, matsatsi, motjheso le di-cone ka tlase. Ho fihlela o kgetha, di latela puo ya sebatli sa hao."
+    },
+    "format": {
+      "legend": "Dinomoro le matsatsi",
+      "auto": {
+        "label": "Jwaloka puo le setereke sa ka",
+        "saved": "E bolokilwe: dinomoro le matsatsi jwaloka ha puo le setereke sa hao di di ngola."
+      },
+      "saved": "E bolokilwe: dinomoro le matsatsi jwaloka ho {language}.",
+      "help": "Kamoo dinomoro le matsatsi di ngolwang kateng: 12,345.6 kapa 12.345,6, le tatelano ya letsatsi le kgwedi."
+    },
+    "calendar": {
+      "legend": "Khalendara",
+      "help": "Khalendara eo matsatsi a bontshwang ho yona. Matsatsi ao o a tlanyang a dula khalendareng ya Gregorian.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "E bolokilwe: matsatsi a bontshwa khalendareng ya Gregorian."
+      },
+      "buddhist": {
+        "label": "Mehla ya Mabuddha a Thailand",
+        "saved": "E bolokilwe: matsatsi a bontshwa mehleng ya Mabuddha a Thailand."
+      },
+      "japanese": {
+        "label": "Mehla ya Japane",
+        "saved": "E bolokilwe: matsatsi a bontshwa mehleng ya Japane."
+      }
+    },
+    "digits": {
+      "legend": "Dinomoro",
+      "help": "Dinomoro tseo dipalo di bontshwang ka tsona. Dipuo tse ding di na le tsa tsona, jwaloka Searabia, Sebengali le Sehindi, mme moo o leng teng ho etsa qeto ya hore na ke dife tse tlwaelehileng. O ka tlanya dinomoro ka efe kapa efe.",
+      "auto": {
+        "label": "Jwaloka ha ho tlwaelehile moo o leng teng",
+        "saved": "E bolokilwe: dinomoro jwaloka ha ho tlwaelehile moo o leng teng."
+      },
+      "western": {
+        "label": "Dinomoro tsa Bophirimela, 0–9",
+        "saved": "E bolokilwe: dipalo di bontshwa ka dinomoro 0–9."
+      },
+      "native": {
+        "label": "Dinomoro tsa puo ka boyona, moo e nang le tsona",
+        "saved": "E bolokilwe: dipalo di bontshwa ka dinomoro tsa puo ka boyona, moo e nang le tsona."
+      }
+    },
+    "decimalMark": {
+      "legend": "Ho tlanya bongata",
+      "either": {
+        "label": "Feelwana kapa letheba bakeng sa di-decimal",
+        "example": "12,5 kapa 12.5",
+        "saved": "E bolokilwe: bongata bo ka tlanngwa ka feelwana kapa letheba."
+      },
+      "comma": {
+        "label": "Feelwana bakeng sa di-decimal",
+        "saved": "E bolokilwe: bongata bo tlanngwa ka feelwana bakeng sa di-decimal."
+      },
+      "point": {
+        "label": "Letheba bakeng sa di-decimal",
+        "saved": "E bolokilwe: bongata bo tlanngwa ka letheba bakeng sa di-decimal."
+      },
+      "help": "Ka efe kapa efe, bongata bo jwaloka 1,250 bo balwa ka mokgwa oo dinomoro tsa hao di ngolwang ka wona ka hodimo."
+    },
+    "temperature": {
+      "legend": "Motjheso",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "E bolokilwe: motjheso ka °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "E bolokilwe: motjheso ka °F."
+      },
+      "help": "Ho fihlela o kgetha, sena se latela setereke sa heno: °F ho United States, °C dibakeng tse ding."
+    },
+    "cones": {
+      "legend": "Ho tjhesa",
+      "orton": {
+        "label": "Di-cone tsa Orton",
+        "example": "cone 04, cone 6",
+        "saved": "E bolokilwe: ho tjhesa ho ya ho di-cone tsa Orton."
+      },
+      "sk": {
+        "label": "Di-cone tsa SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "E bolokilwe: ho tjhesa ho ya ho di-cone tsa SK."
+      },
+      "temperature": {
+        "label": "Motjheso, jwaloka lenaneo la controller ya kiln",
+        "saved": "E bolokilwe: ho tjhesa ka motjheso."
+      },
+      "help": "Ho fihlela o kgetha, sena se latela setereke sa heno: di-cone tsa Orton ho US, UK, Ireland, Australia le New Zealand, di-cone tsa SK ho Japane, motjheso karolong e setseng ya Yuropa."
+    },
+    "density": {
+      "legend": "Glaze density",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "E bolokilwe: glaze density jwaloka specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, ho tswa ho hydrometer",
+        "saved": "E bolokilwe: glaze density ka degrees Baumé."
+      },
+      "pint": {
+        "label": "Pint weight, di-ounce ka imperial pint",
+        "saved": "E bolokilwe: glaze density jwaloka pint weight."
+      },
+      "help": "Kamoo ditataiso di fanang ka botenya ba glaze. Ho fihlela o kgetha, sena se latela setereke sa heno: degrees Baumé ho Italy le Japane, specific gravity dibakeng tse ding."
+    },
+    "currency": {
+      "legend": "Tjhelete bakeng sa ditheko",
+      "help": "Ditheko tseo o di fanang bakeng sa metswako, le seo batch e se bitsang, di ka tjhelete ena. Ho e fetola ha ho fetole ditheko tseo o seng o di file. Ho fihlela o kgetha, sena se latela setereke sa heno.",
+      "saved": "E bolokilwe: ditheko ka {currency}.",
+      "notConverted": "Ditheko tsa hao tse bolokilweng ha di a fetolwa: e ntse e le dinomoro tseo o di fileng."
+    },
+    "theme": {
+      "legend": "E kganyang kapa e lefifi",
+      "system": {
+        "label": "Jwaloka ha sesebediswa sena se setilwe",
+        "saved": "E bolokilwe: e kganyang kapa e lefifi jwaloka ha sesebediswa se seng le se seng se setilwe."
+      },
+      "light": {
+        "label": "E kganyang",
+        "saved": "E bolokilwe: e kganyang kamehla."
+      },
+      "dark": {
+        "label": "E lefifi",
+        "saved": "E bolokilwe: e lefifi kamehla."
+      },
+      "help": "Di-recipe tse printilweng di ntsho hodima bosweu kamehla."
+    },
+    "palette": {
+      "legend": "Mebala",
+      "saved": "E bolokilwe: dikonopo le dihokelo tsa {palette}.",
+      "help": "Bakeng sa dikonopo, dihokelo le di-tab, tse rehelletsweng ka di-glaze. E nngwe le e nngwe e bonolo ho e bala ka lesedi le ka lefifi."
+    },
+    "weightUnit": {
+      "legend": "Boima ba batch",
+      "grams": {
+        "label": "Digrama",
+        "saved": "E bolokilwe: boima ba batch bo ka digrama."
+      },
+      "pounds": {
+        "label": "Diponto le di-ounce",
+        "saved": "E bolokilwe: boima ba batch bo ka diponto le di-ounce."
+      },
+      "help": "Bakeng sa di-batch tse printilweng."
+    },
+    "gramPrecision": {
+      "legend": "Digrama hodima di-batch tse printilweng",
+      "single": {
+        "label": "Ho fihla ho karolo ya leshome ya grama",
+        "saved": "E bolokilwe: digrama di bontsha ho fihla ho karolo ya leshome."
+      },
+      "full": {
+        "label": "Nepahalo e feletseng",
+        "saved": "E bolokilwe: digrama di bontsha ka botlalo, ho isa ho dibaka tse 5 tsa decimal."
+      },
+      "help": "Ho fihla ho karolo ya leshome, bongata bo ka tlase ho 10 g bo ntse bo bontsha dikarolo tsa lekgolo (2.35 g), bakeng sa mebala ho di-batch tse nyenyane tsa teko."
+    },
+    "lead": {
+      "legend": "Loto (Pb)",
+      "off": {
+        "label": "E timilwe: le ka mohla o se ke wa eketsa loto (Pb) ho recipe kapa wa e sisinya",
+        "saved": "E bolokilwe: loto (Pb) ha e eketswe ho recipe kapa ha e sisinywe le ka mohla."
+      },
+      "on": {
+        "label": "E buletswe: metswako e nang le loto (Pb) e ka eketswa mme ya sisinywa",
+        "saved": "E bolokilwe: metswako e nang le loto (Pb) e ka eketswa mme ya sisinywa."
+      },
+      "help": "Loto (lead, Pb) e na le tjhefo ho e hema kapa ho e metsa mme e bokellana mmeleng, mme glaze ya loto (Pb) e ka e lokolla dijong le dinong; ha ho palo e ka bolelang hore na pitsa e tjhesitsweng e a etsa. Ha e timilwe, di-recipe tse seng di na le loto (Pb) di ntse di buleha jwaloka ha di ne di le.",
+      "warning": "Sebedisa loto (Pb) feela e le frit, le ka mohla eseng e le red, white kapa yellow lead e tala kapa litharge. E tswake e le metsi, le ka mohla o se ke wa e fafatsa, rwala respirator mme o hlwekise ka metsi. Boloka dipitsa tse nang le glaze ya loto (Pb) di le hole le dijo le dino ntle le haeba teko ya laboratori ya ho qhibidiha ha tshepe (leach test) ya pitsa e tjhesitsweng e pasitse.",
+      "turnOn": "Bulela loto (Pb)",
+      "keepOff": "E boloke e timilwe"
+    },
+    "englishTerms": {
+      "legend": "Mantswe a Senyesemane",
+      "off": {
+        "label": "E timilwe",
+        "saved": "E bolokilwe: ha ho mantswe a Senyesemane."
+      },
+      "on": {
+        "label": "Bontsha Senyesemane ka morao ho mantswe a bohlokwa",
+        "saved": "E bolokilwe: Senyesemane se bontshwa ka morao ho mantswe a bohlokwa."
+      },
+      "help": "Bakeng sa ho bala mehlodi ya Senyesemane, jwaloka Digitalfire, pela ona: mantswe a bohlokwa a fumana Senyesemane sa ona ka masakaneng."
+    },
+    "notice": {
+      "legend": "Tsebiso ya phetolelo",
+      "shown": {
+        "label": "E bontshwa",
+        "saved": "E bolokilwe: tsebiso e a bontshwa."
+      },
+      "hidden": {
+        "label": "E patilwe",
+        "saved": "E bolokilwe: tsebiso e patilwe. Mola wa yona o dula ditataisong tsa polokeho.",
+        "savedPlain": "E bolokilwe: tsebiso e patilwe. Mola wa yona o dula ka hodimo leqepheng le leng le le leng."
+      },
+      "help": "Ntlha e ka hodimo leqepheng le leng le le leng e reng le fetoletswe ke AI, ka tsela ya ho sisinya tokiso."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Netefatsa imeile ya hao",
+    "intro": "Tobetsa konopo ho netefatsa aterese ena.",
+    "confirm": "Netefatsa",
+    "incomplete": "Leqephe lena le hloka sehokelo ho tswa imeileng ya netefatso, mme lena ha le a fella.",
+    "account": "Akhaonto ya hao",
+    "signIn": "Kena",
+    "failed": "Phoso: ha ya kgona ho netefatsa aterese. Ka kopo leka hape."
+  },
+  "providers": {
+    "continueGoogle": "Tswela pele ka Google",
+    "continueGithub": "Tswela pele ka GitHub",
+    "continueMicrosoft": "Kena ka Microsoft",
+    "failed": "Ho kena ha ho a ka ha sebetsa. Ka kopo leka hape.",
+    "heading": "Google, GitHub le Microsoft",
+    "intro": "Hokahanya akhaonto ya Google, GitHub kapa Microsoft ho kena ka yona. Glazecalc e boloka id ya akhaonto feela ho tswa ho yona, le ka mohla eseng lebitso la yona, setshwantsho kapa eng kapa eng e nngwe, mme ho kena ka mehato e mmedi ho ntse ho kopa mohato wa hona wa bobedi.",
+    "passwordless": "Akhaonto ena ha e na phasewete. Ho fetola imeile ya hao, ho kena ka mehato e mmedi kapa mekgwa eo o kenang ka yona, kapa ho hlakola akhaonto ya hao, o netefatsa hore ke wena ka ho kena hape ka Google, GitHub kapa Microsoft, efe kapa efe eo o e hokahantseng. O ka boela wa seta phasewete.",
+    "setPassword": "Nthomelle sehokelo ka imeile ho seta phasewete",
+    "setPasswordUnlinks": "Ho seta phasewete ka sehokelo se rometsweng ka imeile ho boetse ho tlosa kgokahano ya Google, GitHub le Microsoft. O ka di hokahanya hape ka morao.",
+    "setPasswordFailed": "Ha ya kgona ho romela sehokelo. Ka kopo leka hape.",
+    "confirmFirst": "Netefatsa imeile ya hao pele, ka sehokelo seo re o rometseng sona, ho hokahanya Google, GitHub kapa Microsoft.",
+    "linkedOn": "E hokahantswe ka {date}",
+    "notLinked": "Ha ya hokahangwa",
+    "link": "Hokahanya {provider}",
+    "unlink": "Tlosa kgokahano ya {provider}",
+    "linkFailed": "Ha ya kgona ho e hokahanya. Ka kopo leka hape.",
+    "reauthIntro": "Akhaonto ena ha e na phasewete, ka jwalo netefatsa hore ke wena ka ho kena hape. Ebe o etsa phetoho ka hara metsotso e 5.",
+    "reauthButton": "Kena hape ka {provider}",
+    "reauthHeld": "O kene hape ka {provider}. O ka etsa phetoho e le nngwe ntle le phasewete metsotsong e 5 e tlang.",
+    "reauthFirst": "Ka kopo kena hape pele, ka e nngwe ya dikonopo tse ka hodimo.",
+    "reauthFailed": "Ha ya kgona ho qala ho kena hape. Ka kopo leka hape."
+  },
+  "apps": {
+    "title": "Di-app tse hokahantsweng",
+    "lead": "Bathusi, di-script le di-app tse ka fihlellang direkoto tsa hao. Bona seo e nngwe le e nngwe e se entseng, kgutlisa seo e se isitseng ho Tse lahlilweng, mme o e emise neng kapa neng ha o rata.",
+    "listHeading": "Di-app tsa hao tse hokahantsweng le di-access token",
+    "listLabel": "Di-app tse hokahantsweng le di-access token",
+    "makeToken": "Etsa access token",
+    "none": "Ha ho letho le hokahantsweng le akhaonto ya hao.",
+    "loadFailed": "Di-app tsa hao tse hokahantsweng ha di a kgona ho laelwa. Ka kopo laela leqephe botjha ho leka hape.",
+    "kindToken": "Access token",
+    "kindOauth": "App e hokahantsweng",
+    "clientHost": "Aterese ya app: {host}",
+    "redirectHost": "E o kgutlisetsa ho: {host}",
+    "last90": "Matsatsing a 90 a fetileng:",
+    "nothingDone": "Ha ya ka ya fetola letho matsatsing a 90 a fetileng.",
+    "count": {
+      "create": "{count, plural, one {rekoto e # e entswe} other {direkoto tse # di entswe}}",
+      "change": "{count, plural, one {rekoto e # e fetotswe} other {direkoto tse # di fetotswe}}",
+      "trash": "{count, plural, one {rekoto e # e isitswe ho Tse lahlilweng} other {direkoto tse # di isitswe ho Tse lahlilweng}}",
+      "restore": "{count, plural, one {rekoto e # e kgutlisitswe} other {direkoto tse # di kgutlisitswe}}",
+      "undo": "{count, plural, one {phetoho e # e etsolotswe} other {diphetoho tse # di etsolotswe}}"
+    },
+    "action": {
+      "create": "E entswe",
+      "change": "E fetotswe",
+      "trash": "E isitswe ho Tse lahlilweng:",
+      "restore": "E kgutlisitswe:",
+      "undo": "E etsolotse phetoho ho"
+    },
+    "show": "Bontsha dintlha ka botlalo",
+    "hide": "Pata dintlha",
+    "showNamed": "Bontsha dintlha tsa {name}",
+    "hideNamed": "Pata dintlha tsa {name}",
+    "loading": "E ntse e laela...",
+    "detailFailed": "Ha ya kgona ho laela dintlha. Ka kopo leka hape.",
+    "movedHeading": "E isitswe ho Tse lahlilweng",
+    "movedNone": "Ha ho letho leo e le sutisitseng le ntse le le ho Tse lahlilweng.",
+    "putAllBack": "Kgutlisa tsohle",
+    "activityHeading": "Seo e se entseng",
+    "activityNone": "Ha ho letho matsatsing a 90 a fetileng.",
+    "older": "Bontsha tsa kgale",
+    "revokeQuestion": "Hlakola {name}? E emisa ho sebetsa hang-hang.",
+    "revokeYes": "Ee, hlakola",
+    "revokeAll": "Hlakola tsohle",
+    "revokeAllQuestion": "{count, plural, one {Hlakola kgokahano e # e ntseng e sebetsa?} other {Hlakola dikgokahano tsohle tse # tse ntseng di sebetsa?}} Di emisa ho sebetsa hang-hang.",
+    "revokeFailed": "Phoso: ha ya kgona ho hlakola. Ka kopo leka hape.",
+    "restoreFailed": "Phoso: ha ya kgona ho kgutlisa direkoto. Ka kopo leka hape.",
+    "selfDescribed": "e itlhalosang ka boyona",
+    "selfDescribedNote": "E ingodisitse ka boyona, ka jwalo lebitso la yona ke feela seo e se buang ka boyona.",
+    "confirm": {
+      "heading": "Netefatsa pele ho diphetoho",
+      "intro": "Kgetha hore na phetoho e tswang ho mothusi, app kapa access token e emela ho fihlela o e dumella mona, o kene. Ha ho letho leo e le kopang le fetolwang ho fihlela o etsa jwalo.",
+      "off": "O se ke wa botsa le ka mohla",
+      "offHint": "Diphetoho di etswa hang-hang. E nngwe le e nngwe e boloka rekoto jwaloka ha e ne e le, hore o kgone ho e etsolla, mme seo app e nngwe le e nngwe e se entseng se bontshwa ka tlase.",
+      "removals": "Botsa pele ho ho tlosa",
+      "removalsHintSite": "Ho isa rekoto ho Tse lahlilweng, ho tlosa motswako metswakong eo o nang le yona matsohong, kapa ho tlosa rekoto ya ho tjhesa ho recipe ho emela tumello ya hao webosaeteng ena.",
+      "all": "Botsa pele ho phetoho e nngwe le e nngwe",
+      "allHint": "Rekoto e nngwe le e nngwe e ntjha, phetoho, ho etsolla le ho tlosa di emela tumello ya hao webosaeteng ena.",
+      "how": "Phetoho e emeng e na le leqephe la yona, leo mothusi kapa script e o fang sehokelo sa lona. E ema metsotso e 30, ebe ha ho letho le fetolwang. Access token e entsweng ka \"Diphetoho ho tswa ho token ena ha di hloke netefatso\" ha e botjwe le ka mohla.",
+      "exempt": "Diphetoho tsa yona ha di hloke netefatso.",
+      "saveFailed": "Phoso: ha ya kgona ho boloka kgetho ya hao. Ka kopo leka hape."
+    }
+  },
+  "connect": {
+    "title": "Hokahanya app akhaontong ya hao",
+    "loading": "E ntse e laela...",
+    "loadFailed": "Kopo ena ya ho hokahanya app ha ya ka ya laelwa. Ka kopo laela leqephe botjha, kapa qala hape ka hara app.",
+    "answerFailed": "Phoso: karabo ya hao ha ya ka ya romelwa. Ka kopo leka hape.",
+    "toAccount": "Eya akhaontong ya hao",
+    "asking": "App ena e kopa ho hokahana le akhaonto ya hao ya Glazecalc:",
+    "noName": "App e se nang lebitso",
+    "selfDescribed": "e itlhalosang ka boyona",
+    "selfDescribedNote": "E ingodisitse ka boyona, ka jwalo lebitso lena ke feela seo e se buang ka boyona. Glazecalc ha ya ka ya le lekola.",
+    "account": "O kene jwaloka {email}",
+    "appAddress": "Aterese ya app",
+    "checked": "(e lekilwe ke Glazecalc)",
+    "answerTo": "Moo karabo ya hao e yang teng",
+    "ownComputer": "Khomphutha ya hao ka bowena",
+    "appOnDevice": "App sesebedisweng sa hao e bulang dihokelo tsa {scheme}",
+    "loopbackWarning": "App ena e fumana karabo khomphutheng ya hao ka bowena. E dumelle feela haeba o qadile sena ka bowena, khomphutheng ena, hona jwale.",
+    "loopbackWriteWarning": "E boetse e kopa ho fetola direkoto tsa hao: lenaneo lefe kapa lefe khomphutheng ena le nkang karabo le ka di fetola ka nako eo.",
+    "appSchemeWarning": "Karabo e ya app efe kapa efe sesebedisweng sa hao e bulang dihokelo tsa {scheme}. Karolo e setseng ya aterese eo ha ya lekolwa, ka jwalo e ka shebahala jwaloka webosaete efe kapa efe. E dumelle feela haeba o qadile sena ho tswa ho app eo o e tshepang, hona jwale.",
+    "elsewhereWarning": "Aterese ya app ena ke {app}, empa karabo ya hao e ya ho {answer}. E dumelle feela haeba o ne o lebeletse hoo.",
+    "canHeading": "Seo e ka se etsang",
+    "canRead": "Ho bala di-recipe tsa hao, buka, metswako, shelofo le ditlhophiso.",
+    "readOnly": "E ke ke ya fetola letho.",
+    "alsoWrite": "Hape e dumelle ho fetola direkoto tsa ka",
+    "writeWarning": "E ne e tla kgona ho etsa le ho fetola direkoto tsa hao, le ho di isa ho Tse lahlilweng. Phetoho e nngwe le e nngwe e boloka mofuta wa rekoto jwaloka ha e ne e le, hore o kgone ho e etsolla. O ka e hlakola neng kapa neng ho Di-app tse hokahantsweng.",
+    "privacy": "Seo Glazecalc e se bolokang ka di-app tse hokahantsweng se ka hara <privacy>tsebiso ya lekunutu</privacy>. O ka bona le ho hlakola di-app tsa hao ho <apps>Di-app tse hokahantsweng</apps>.",
+    "allow": "Dumella",
+    "deny": "O se ke wa dumella",
+    "sending": "E ntse e romela karabo ya hao ho app..."
+  },
+  "tokens": {
+    "heading": "Di-access token",
+    "intro": "Access token e dumella mothusi wa hao wa AI kapa script ho bala di-recipe, metswako, dintlha le direkoto tsa ho tjhesa tse akhaontong ya hao, mme, haeba o kgetha, ho di fetola. Token e nngwe le e nngwe e emisa ho sebetsa letsatsing leo o le kgethang, kapa hang ha o e hlakola.",
+    "howTo": "Mokgwa wa ho hokahanya mothusi wa AI",
+    "seeThem": "Di-token tsa hao le di-app tse hokahantsweng, seo e nngwe le e nngwe e se entseng, le Hlakola di leqepheng la Di-app tse hokahantsweng.",
+    "seeThemLink": "Bula Di-app tse hokahantsweng",
+    "hint": "e fellang ka {hint}",
+    "readOnly": "Ho bala feela",
+    "readWrite": "Ho bala le ho fetola",
+    "created": "e entswe {date}",
+    "lastUsed": "e sebedisitswe la ho qetela {date}",
+    "neverUsed": "ha e so sebediswe",
+    "expires": "e felloa ke nako {date}",
+    "expiredOn": "e feletswe ke nako {date}",
+    "revokedOn": "e hlakotswe {date}",
+    "revoke": "Hlakola",
+    "revokeNamed": "Hlakola {name}",
+    "revokeAll": "Hlakola di-access token tsohle",
+    "revokeFailed": "Phoso: ha ya kgona ho hlakola token. Ka kopo leka hape.",
+    "loadFailed": "Di-access token tsa hao ha di a kgona ho laelwa. Ka kopo laela leqephe botjha ho leka hape.",
+    "createHeading": "Etsa token",
+    "name": "Lebitso",
+    "nameHint": "Ntho ya ho e kgetholla ka yona, jwaloka mothusi kapa khomphutha eo e leng ya yona.",
+    "nameCheck": "Ka kopo fa token lebitso la ditlhaku tse 1 ho isa ho tse {most}.",
+    "expiry": "E emisa ho sebetsa ka morao ho",
+    "days": "{count, plural, one {letsatsi le #} other {matsatsi a #}}",
+    "expiryHint": "Re o romela imeile matsatsi a 7 pele token e emisa ho sebetsa.",
+    "expiryWriteHint": "{count, plural, one {Token e ka fetolang direkoto tsa hao e emisa ho sebetsa ka morao ho boholo ba letsatsi le #.} other {Token e ka fetolang direkoto tsa hao e emisa ho sebetsa ka morao ho boholo ba matsatsi a #.}}",
+    "confirmEmailFirst": "Pele o ka etsa token, netefatsa imeile ya hao: bula sehokelo seo re se rometseng ho {email}. Re o bolella atereseng eo ha token e etswa le pele e nngwe e emisa ho sebetsa.",
+    "resend": "Romela sehokelo sa netefatso hape",
+    "scopeNote": "Token e ka bala direkoto tsa hao empa e ke ke ya di fetola.",
+    "scope": "Seo e ka se etsang",
+    "scopeWriteNote": "Token e ka boela ya boloka direkoto tse ntjha, ya di fetola mme ya di isa ho Tse lahlilweng. Phetoho e nngwe le e nngwe e boloka rekoto jwaloka ha e ne e le, hore o kgone ho e etsolla, mme seo token e se entseng se ho Di-app tse hokahantsweng le ho Khoasolla dintlha tsa ka. Kgetha sena feela bakeng sa mothusi kapa script eo o e tshepang ho fetola direkoto tsa hao.",
+    "confirmStep": "Ho etsa token, netefatsa hore ke wena.",
+    "create": "Etsa token",
+    "failed": "Phoso: ha ya kgona ho etsa token. Ka kopo leka hape.",
+    "limit": "O na le di-access token tse {most} tse sebetsang, e leng palo e kgolo ka ho fetisisa eo akhaonto e ka bang le yona. Hlakola e le nngwe ho etsa e nngwe.",
+    "newHeading": "Kopitsa token ya hao e ntjha hona jwale",
+    "newText": "Lena ke lekgetlo le le leng feela leo e bontshwang ka lona. Mang kapa mang ya nang le yona a ka bala direkoto tsa hao ho fihlela e emisa ho sebetsa, ka jwalo e boloke jwaloka phasewete, mme o e fe feela mothusi kapa script ya hao ka bowena.",
+    "newTextWrite": "Lena ke lekgetlo le le leng feela leo e bontshwang ka lona. Mang kapa mang ya nang le yona a ka bala le ho fetola direkoto tsa hao ho fihlela e emisa ho sebetsa, ka jwalo e boloke jwaloka phasewete, mme o e fe feela mothusi kapa script ya hao ka bowena.",
+    "newLabel": "Access token ya hao e ntjha",
+    "copy": "Kopitsa token",
+    "copied": "E kopiditswe.",
+    "copyFailed": "Ha ya kgona ho kopitsa. Kgetha token mme o e kopitse ka bowena.",
+    "done": "Ke e kopiditse",
+    "keptHeading": "Di-access token tsa hao di ntse di sebetsa",
+    "keptText": "{count, plural, one {Ho fetola phasewete ya hao ha ho a ka ha emisa access token ya hao. Haeba o e fetotse hobane motho e mong a ka be a e tseba, hlakola token le yona.} other {Ho fetola phasewete ya hao ha ho a ka ha emisa di-access token tsa hao tse #. Haeba o e fetotse hobane motho e mong a ka be a e tseba, di hlakole le tsona.}}",
+    "keep": "Di boloke",
+    "signOutNote": "{count, plural, one {E boetse e emisa access token ya hao, ka ho sa feleng.} other {E boetse e emisa di-access token tsa hao tse #, ka ho sa feleng.}}",
+    "noConfirm": "Diphetoho ho tswa ho token ena ha di hloke netefatso",
+    "noConfirmHint": "Bakeng sa script eo o e tsamaisang ka bowena. Haeba o kgetha ho netefatsa diphetoho ho Di-app tse hokahantsweng, token ena ha e botjwe le ka mohla. O ka kgetha sena hona jwale feela, ha token e etswa."
+  },
+  "confirm": {
+    "title": "Dumella phetoho",
+    "lead": "App e hokahantsweng le akhaonto ya hao e kopa ho etsa phetoho ena. Ha ho letho le fetolwang ho fihlela o e dumella.",
+    "from": "E kopilwe ke {name}",
+    "fromToken": "access token",
+    "fromConnectedApp": "app e hokahantsweng",
+    "selfDescribed": "e itlhalosang ka boyona",
+    "selfDescribedNote": "E ingodisitse ka boyona, ka jwalo lebitso la yona ke feela seo e se buang ka boyona. Glazecalc ha ya ka ya le lekola.",
+    "asked": "E kopilwe ka {date}. E ema ho fihlela ka {time}, ebe ha ho letho le fetolwang.",
+    "removal": "Sena se tlosa ho hong: rekoto e ya ho Tse lahlilweng, moo o ka e kgutlisang matsatsi a 30, kapa motswako o tswa metswakong eo o nang le yona matsohong.",
+    "check": "E dumelle feela haeba o kopile phetoho ena. Haeba o sa etsa jwalo, e hane, mme o hlakole app ho Di-app tse hokahantsweng.",
+    "approve": "Dumella phetoho",
+    "decline": "Hana",
+    "titleBefore": "Pele app ena e e fetola, e ne e bitswa “{title}”.",
+    "untitled": "(ha ho sehlooho)",
+    "changedAgo": "{minutes, plural, =0 {App ena e e fetotse ka tlase ho motsotso o fetileng.} one {App ena e e fetotse motsotso o # o fetileng.} other {App ena e e fetotse metsotso e # e fetileng.}}",
+    "now": "Hona jwale:",
+    "after": "Ka morao ho phetoho:",
+    "showAll": "Bontsha tsohle",
+    "showLess": "Bontsha hanyenyane",
+    "othersHeading": "{count, plural, one {Phetoho e # e nngwe e emetse ho tswa ho {name}} other {Diphetoho tse # tse ding di emetse ho tswa ho {name}}}",
+    "approveAllShown": "{count, plural, one {Dumella phetoho e # ho tswa ho {name}} other {Dumella diphetoho tsohle tse # ho tswa ho {name}}}",
+    "declineAll": "{count, plural, one {Hana phetoho e # ho tswa ho {name}} other {Hana diphetoho tsohle tse # ho tswa ho {name}}}",
+    "decided": "Phetoho ena e se e ahlotswe.",
+    "notFound": "Ha ho phetoho e emeng atereseng ena. E ka be e se e dumelletswe kapa e hanwe, kapa e emetse ho feta metsotso e 30, kapa ke ya akhaonto e nngwe.",
+    "signIn": "Kena ho Glazecalc ka akhaonto eo phetoho e leng ya yona, ebe o bula sehokelo sena hape.",
+    "signInLink": "Kena",
+    "loadFailed": "Phetoho ha ya ka ya laelwa. Ka kopo laela leqephe botjha ho leka hape.",
+    "failed": "Phoso: karabo ya hao ha ya ka ya romelwa. Ka kopo leka hape.",
+    "apps": "Bona di-app tsa hao tse hokahantsweng"
+  }
+}

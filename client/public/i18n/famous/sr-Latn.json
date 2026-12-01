@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Deo ove stranice još nije preveden, pa je prikazan na engleskom.",
+  "index": {
+    "crumb": "Čuvene glazure",
+    "title": "Čuvene glazure",
+    "lead": "Glazure poznate širom sveta, svaka od svojih tradicionalnih lokalnih sirovina, sa svojom Segerovom formulom i verzijom od sirovina koje se prodaju tamo gde se nalazite.",
+    "listHeading": "Glazure",
+    "more": "Dolazi još glazura: svaka se dodaje tek kada se njen recept i sirovine oslanjaju na najmanje tri pročitana izvora."
+  },
+  "glaze": {
+    "lead": "Čuvena glazura ({native}): njen tradicionalni recept ili analiza, njeno pečenje i verzija od sirovina koje se prodaju tamo gde se nalazite.",
+    "aboutHeading": "O glazuri {name}",
+    "nativeName": "Izvorni naziv",
+    "origin": "Gde",
+    "period": "Kada",
+    "firing": "Pečenje",
+    "cone": "kupa {cone}",
+    "historyOnly": "Samo za istoriju: ova glazura je pravljena sa olovom. Njena analiza je prikazana kao istorijski podatak, a ne kao recept za mešanje. Verzija ispod je drugačija glazura, bez olova.",
+    "recipeHeading": "Tradicionalni recept",
+    "material": "Sirovina",
+    "amount": "Količina",
+    "unityHeading": "Segerova formula",
+    "analysisHeading": "Istorijska analiza",
+    "oxide": "Oksid",
+    "percent": "Maseni %",
+    "useHeading": "Isprobajte je",
+    "open": "Otvori ovaj recept",
+    "openLeadFree": "Otvori bezolovnu verziju",
+    "leadFreeTitle": "Stil {name}, bez olova",
+    "allLink": "Sve čuvene glazure",
+    "safetyHeading": "Bezbednost",
+    "safeMixing": "Bezbedno mešanje i ventilacija",
+    "firingGuide": "Pečenje u peći",
+    "makingGuide": "Kako napraviti glazuru",
+    "sourcesHeading": "Izvori",
+    "link": "Otvori",
+    "opened": "pročitano {date}"
+  },
+  "local": {
+    "heading": "Sa vašim lokalnim sirovinama",
+    "leadFreeHeading": "Bezolovna verzija",
+    "intro": "Segerova formula tradicionalnog recepta, napravljena od standardnih sirovina koje se prodaju tamo gde kupujete. Izaberite gde kupujete da biste je videli.",
+    "region": "Gde kupujete sirovine",
+    "proposal": "Sirovine iz samog predloga",
+    "pick": "Izaberite…",
+    "untested": "Izračunato, još nije probno pečeno.",
+    "testFirst": "Ispecite probne pločice pre nego što je upotrebite na bilo kom predmetu i testirajte površinu za hranu na otpuštanje metala.",
+    "untestedNote": "Izračunato, još nije probno pečeno: ispecite probne pločice pre upotrebe.",
+    "close": "Veoma je blizu ciljne formule.",
+    "fair": "Prilično je blizu ciljne formule.",
+    "poor": "Ove sirovine ne mogu dovoljno da se približe ciljnoj formuli.",
+    "none": "Sirovine koje se tamo prodaju ne mogu da je naprave.",
+    "choose": "Izaberite gde kupujete sirovine da biste je videli napravljenu od onih koje se tamo prodaju."
+  },
+  "atmospheres": {
+    "oxidation": "oksidacija",
+    "reduction": "redukcija",
+    "neutral": "neutralna",
+    "wood": "pečenje na drva",
+    "salt": "pečenje sa solju",
+    "soda": "pečenje sa sodom"
+  }
+}

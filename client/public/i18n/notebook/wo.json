@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Sa karmatu istuudiyoo",
+    "signedInAs": "Dugg nga ni {email}.",
+    "trying": "Yaa ngi nattu Glazecalc ni {name}. Tàmbali ak ab rëset.",
+    "welcomeBack": "Jëlaat fa nga bàyyiwoon.",
+    "welcome": {
+      "heading": "Dalal jàmm ci Glazecalc",
+      "text": "Sa karmat pare na. Jéego bu baax bu njëkk: bindal ab emay bi ngay jaxase ba noppi, jumtukaayam yi ak dayoo yi, te gis formil bu bennam.",
+      "firstRecipe": "Tàmbali sa rëset bu njëkk",
+      "confirmHeading": "Wóoral sa imeel",
+      "confirm": "Wóoral sa imeel: yónnee nañu ab lëkkalekaay ci {email}. Dugg ci ñaari jéego dafa ko soxla. Sa <account>xëtu kont</account> mën na yónneewaat ko.",
+      "confirmText": "Yónnee nañu ab lëkkalekaay ci {email}. Ubbi ko ngir wóoral ne màkkaan bi sa bos la: dugg ci ñaari jéego dafa ko soxla. Sa <account>xëtu kont</account> mën na yónneewaat ko."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Rëset yi",
+        "text": "Tabax ab emay jóge ci jumtukaay yi ak dayoo yi, gis formil bu bennam, te denc ko."
+      },
+      "import": {
+        "title": "Taf rëset yi",
+        "text": "Taf rëset yi jóge ci dalu enternet, taabal walla karmat, seet li ñu jàng, te denc leen."
+      },
+      "blends": {
+        "title": "Njaxase ngir tuwóo nattu yi",
+        "text": "Jaxase ñaar, ñett walla ñeent ci sa rëset yi ci tuwóo nattu yu am nimero, ak li nga war a peese ngir kenn ku nekk."
+      },
+      "material": {
+        "title": "Jumtukaay yi",
+        "text": "Yokk jumtukaay yu bees yu sa bopp, jóge ci formil simik walla xooltu jaaykat."
+      },
+      "additive": {
+        "title": "Yokk yi ak koloran yi",
+        "text": "Téye koloran yi ak lëndëmalkat yi ngay yokk ci kow ab baasu emay."
+      },
+      "firing": {
+        "title": "Karmatu lakk",
+        "text": "Bind waxtu yi, tàngoor yi ak cone yi ngir lakk bu nekk."
+      },
+      "notes": {
+        "title": "Karmat yi",
+        "text": "Téye njàngati nattu yi ak lépp leneen lu jaadoo fàttaliku."
+      },
+      "advice": {
+        "title": "Ndigalu emay",
+        "text": "Xalaat ci jaxase, def emay ak lakk, ak sa ndigalu bopp."
+      },
+      "guides": {
+        "title": "Tërëliin yi",
+        "text": "Jóge ci lan mooy emay ba ci lakk ko, ak sàmm ñépp ci karange ci yoon wi."
+      },
+      "trash": {
+        "title": "Mbalit",
+        "text": "Delloo li nga dindi ci 30 fan yi weesu."
+      },
+      "account": {
+        "title": "Kont ak tëraliin",
+        "text": "Tëraliin yi, sa baatu jàll, dugg ci ñaari jéego, ak wàcce lépp li nga téye fii."
+      }
+    },
+    "newHere": "Bees nga ci formil bu benn? <advice>Xëtu ndigal bi</advice> dafay leerale njëlbéen yi, te <about>xëtu ci mbirum bi</about> dafay wax naka la Glazecalc di doxee."
+  },
+  "firing": {
+    "title": "Karmatu lakk",
+    "lead": "Bind lakk bu nekk: waxtu yi, tàngoor yi, cone yi ak karmati fuur.",
+    "newHeading": "Lakk bu bees",
+    "titleLabel": "Tur",
+    "kiln": "Fuur",
+    "date": "Bis",
+    "notes": "Karmat",
+    "fieldSelect": "Tool yi ñu war a bind",
+    "addField": "Yokk tool bi",
+    "included": "Tool yi ci karmat bii",
+    "moveLeft": "Toxal tool bi càmmooñ",
+    "moveRight": "Toxal tool bi ndijoor",
+    "removeField": "Dindi tool bi",
+    "addRow": "Yokk rëdd ci taabalu lakk bi",
+    "addRowWhy": "Yokk ab tool njëkk.",
+    "recordHeading": "Bind lakk gi",
+    "rowActions": "Jëfi rëdd bi",
+    "cell": "{field} rëdd {row}",
+    "removeRow": "Dindi rëdd bi",
+    "save": "Denc",
+    "storedHeading": "Sama lakk yi dencu",
+    "noneSaved": "Dara agul. Lakk yi dencu dañuy feeñ fii.",
+    "storedIn": "Lakk nañu ko ci {kiln} ci {date}.",
+    "storedOn": "Lakk nañu ko ci {date}.",
+    "storedNotes": "Karmat: {notes}",
+    "titleMissing": "Joxal lakk gi ab tur.",
+    "fieldsMissing": "Yokkal bu néewul benn tool ngir bind, mel ni {example}.",
+    "chooseField": "Tànnal ab tool ngir yokk, te bësal Yokk tool bi.",
+    "fetchFailed": "Am na njumte ci jël xibaari karmati lakk yi.",
+    "saved": "Jàll na ci yokk karmatu lakk bi ci serweer bi.",
+    "saveFailed": "Njumte: laaj bi jëm ci serweer bi doxul.",
+    "recipesHeading": "Rëset yi lakk ci biir",
+    "noRecipes": "Benn rëset lëkkaloowul agul.",
+    "recipesFailed": "Sa rëset yi mënuñu jëlu, kon benn mënul lëkkaleku léegi.",
+    "pickRecipe": "Ab rëset bu lakk ci biir",
+    "linkRecipe": "Lëkkale rëset bi",
+    "unlink": "Dindi lëkkale",
+    "unlinkRecipe": "Dindi lëkkale {title}",
+    "linkFailed": "Lëkkale bi mënul dencu."
+  },
+  "notes": {
+    "title": "Karmat yi",
+    "lead": "Lépp leneen lu jaadoo fàttaliku ci sa emay yi.",
+    "newHeading": "Karmat bu bees",
+    "titleLabel": "Tur",
+    "content": "Karmat",
+    "save": "Denc",
+    "mineHeading": "Sama karmat yi dencu",
+    "noneSaved": "Dara agul. Karmat yi dencu dañuy feeñ fii.",
+    "titleMissing": "Joxal karmat bi ab tur.",
+    "contentMissing": "Bindal karmat bi.",
+    "untitled": "Karmat bu amul tur",
+    "fetchFailed": "Am na njumte ci jël xibaari karmat yi.",
+    "saved": "Jàll na ci yokk karmat bi ci serweer bi.",
+    "saveFailed": "Njumte: laaj bi jëm ci serweer bi doxul."
+  },
+  "trash": {
+    "title": "Mbalit",
+    "lead": "Li nga dindi (rëset yi, jumtukaay yi, yokk yi, karmat yi, karmatu lakk yi ak ndigal yi) mi ngi xaar fii diirub 30 fan. Delloo ko, walla far ko ba fàww.",
+    "listHeading": "Ci biir Mbalit mi",
+    "none": "Mbalit mi dafa wéet.",
+    "untitled": "Amul tur",
+    "kinds": {
+      "recipes": "Rëset",
+      "materials": "Jumtukaay",
+      "additives": "Yokk",
+      "notes": "Karmat",
+      "firing": "Karmatu lakk",
+      "advice": "Ndigal",
+      "other": "Karmat"
+    },
+    "removedOn": "Dindiku na {date}",
+    "goesOn": "Faru na ba fàww {date}",
+    "byApp": "Dindi na ko ab aplikasioŋ bu lëkkalook",
+    "putBack": "Delloo",
+    "putBackName": "Delloo {name}",
+    "restored": "Delloo nañu “{name}” fa mu nekkoon.",
+    "restoredAlready": "“{name}” delloo nañu ko ba noppi.",
+    "restoreFailed": "“{name}” mënul delloo. Jéemaatal.",
+    "deleted": "Far nañu “{name}” ba fàww.",
+    "empty": "Setal Mbalit mi",
+    "emptyQuestion": "Far {count, plural, other {# karmat yépp}} yi nekk ci Mbalit mi ba fàww? Lii mëneesu koo delloo.",
+    "emptyYes": "Waaw, setal ko",
+    "emptying": "Mi ngi setal...",
+    "emptied": "Mbalit mi dafa wéet.",
+    "emptyFailed": "Mbalit mi mënul setu. Jéemaatal.",
+    "fetchFailed": "Mbalit mi mënul yebu. Jéemaatal."
+  }
+}

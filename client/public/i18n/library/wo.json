@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Bindal ab formil ak lim yu weex, mel ni {typed}: lim yi dañuy wone ni suuf-bind, {shown}. Ngir lëkkale xaaji ab formil, ni ci {joined}, kopi tomb bii:",
+    "relatedTo": "Lëkkalook",
+    "notes": "Karmat",
+    "loi": "Ñàkk ci lakk gi (LOI), %",
+    "molecularWeight": "Diisaayu molekiléer bu formil bu bees bi (jëfandikoowu su LOI wéetee rekk)",
+    "formulaHeading": "Formil bi, ginnaaw lakk",
+    "oxideSelection": "Oksid",
+    "noOxide": "dara",
+    "addOxide": "Yokk oksid bi ci lim bi",
+    "formulaIn": "Formil bii mi ngi ci",
+    "percent": "Pursaŋ",
+    "molecular": "Molekiléer (benn)",
+    "amount": "dayoo",
+    "removeOxide": "Dindi",
+    "removeOxideName": "Dindi {oxide} ci formil bi",
+    "save": "Denc",
+    "elements": "Mbàtt yi",
+    "removeNote": "Rëset yi dencu dañuy téye seen sotti bopp, kon duñu soppiku.",
+    "saveFailed": "Njumte: laaj bi jëm ci serweer bi doxul."
+  },
+  "material": {
+    "title": "Jumtukaay yi",
+    "lead": "Sa jumtukaay yu bees yu sa bopp, duggalu ni formil simik walla xooltu oksid.",
+    "newHeading": "Yokk ab jumtukaay",
+    "name": "Tur",
+    "rawFormula": "Formil bu bees",
+    "weightsNote": "Diisaay bu yam ak diisaay ginnaaw lakk dañuy xayma jóge ci formil bi ak LOI boo dencee.",
+    "mineHeading": "Sama jumtukaay yi",
+    "none": "Dara agul. Jumtukaay yi ngay yokk ci suuf mën nañu dem ci sa rëset yi, ci wetu yi ñu xam.",
+    "rawFormulaColumn": "Formil bu bees",
+    "standardHeading": "Jumtukaay yu ñu xam",
+    "fetchFailed": "Am na njumte ci jël xibaari jumtukaay yi.",
+    "standardFetchFailed": "Am na njumte ci jël xibaari jumtukaay yu ñu xam yi.",
+    "saved": "Jàll na. Jumtukaay bi yokku na ci dencukaay bi."
+  },
+  "additive": {
+    "title": "Yokk yi ak koloran yi",
+    "lead": "Koloran yi ak lëndëmalkat yi ñu natt ci kow baasu rëset bi, mel ni kobalt walla oksidu etañ. Ab rëset mën na génne leen ci formil bu benn walla lim leen ci biir.",
+    "newHeading": "Yokk ab yokk walla koloran",
+    "name": "Tur",
+    "formulaAsSold": "Formil, ni ñu koy jaayee",
+    "noChemistry": "Amul benn xooltu oksid, mel ni pigman seramik bu yaxantu: génne ko ci formil bu benn",
+    "firedNote": "Duggalal li muy jox emay bi ginnaaw lakk: oksidu kobalt bu ñuul, {asSold}, mooy {fired} ak {loi}% LOI. Ab rëset mën na lim ko booba ci formil bu benn.",
+    "mineHeading": "Sama yokk yi ak koloran yi",
+    "none": "Dara agul. Yokk yi ngay yokk ci suuf mën nañu dem ci sa rëset yi, ci wetu yi ñu xam.",
+    "standardHeading": "Yokk yu ñu xam",
+    "fetchFailed": "Am na njumte ci jël xibaari yokk yi.",
+    "standardFetchFailed": "Am na njumte ci jël xibaari yokk yu ñu xam yi.",
+    "saved": "Jàll na. Yokk bi yokku na ci dencukaay bi."
+  }
+}

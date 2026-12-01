@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Ekigambo kyo eky’ekyama ekya Glazecalc kyakyusiddwa",
+    "text": "Ekigambo eky’ekyama eky’akawunti ya Glazecalc {account} kikyusiddwa kati, era buli kyuma ekibadde kiyingidde kiggyiddwaamu.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Bwe kitaba ggwe, ddamu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Emeyiru empya yasabiddwa ku kawunti yo eya Glazecalc",
+    "text": "Okukyusa emeyiru kwasabiddwa kati ku kawunti ya Glazecalc {account}. Olugatta lwasindikiddwa ku ndagiriro empya, era enkyukakyuka ebaawo olugatta olwo bwe luggulwawo lwokka.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Bwe kitaba ggwe, omuntu ayinza okuba ng’amanyi ekigambo kyo eky’ekyama: kiddemu okukitegeka amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Kakasa emeyiru yo empya eya Glazecalc",
+    "text": "Omuntu (tusuubira ggwe) yasabye okukozesa {account} ng’emeyiru y’akawunti ye eya Glazecalc.\n\nOkukola enkyukakyuka, ggulawo olugatta luno mu ssaawa {hours}:\n\n{link}\n\nOlugatta luno lukola omulundi gumu, era buli kyuma ekibadde kiyingidde kijja kuggyibwamu. Bw’oba tewasabye kino, buusa amaaso emeyiru eno; tewali kijja kukyuka.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "tobuuza n’akatono. Enkyukakyuka okuva mu pulogulaamu n’obubonero bw’okuyingira zikolebwa amangu ago",
+    "removals": "buuza nga tonnaggyawo byokka: okutwala ekiwandiiko mu Bisuulibwamu, oba okuggya ekikozesebwa ku bikozesebwa ebiriko. Enkyukakyuka endala okuva mu pulogulaamu n’obubonero bw’okuyingira zikolebwa amangu ago"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc kati ebuuza kitono nga pulogulaamu tezinnakyusa biwandiiko byo",
+    "text": "Kakasa nga tonnakyusa, ku kawunti ya Glazecalc {account}, kyateekeddwa kati ku: {choice}.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Osobola okukiraba n’okukikyusa ku Pulogulaamu ezikwataganyiziddwa ku {page}\n\nBwe kitaba ggwe, kizzeeyo eyo, sazaamu pulogulaamu oba akabonero konna kw’otomanyi, era oddemu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Pulogulaamu yagattibwa ku kawunti yo eya Glazecalc",
+    "opening": "Pulogulaamu yagattibwa ku kawunti ya Glazecalc {account} ku {date} ku ssaawa {time} (UTC).\n\n",
+    "named": "Pulogulaamu: \"{name}\"\n",
+    "checked": "Endagiriro yaayo, ekebereddwa Glazecalc: {host}\n",
+    "selfDescribed": "Yewandiika ku bwayo, noolwekyo erinnya lyayo lye lyo lyokka ly’eyogera ku yo.\n",
+    "answerAt": "Efuna okuddibwamu ku: {host}\n",
+    "loopback": "Efuna okuddibwamu ku kompyuta gye yayungirwako ({host}).\n",
+    "read": "\nEsomako enkola, ekitabo ky’ebiwandiiko, ebikozesebwa, olubaawo n’entegeka ebiterekeddwa mu kawunti. Tesobola kukyusa kintu kyonna.\n\n",
+    "write": "\nEsomako enkola, ekitabo ky’ebiwandiiko, ebikozesebwa, olubaawo n’entegeka ebiterekeddwa mu kawunti, era okumala ennaku {days} esobola n’okubikyusa: okukola n’okukyusa ebiwandiiko, n’okubitwala mu Bisuulibwamu. Buli nkyukakyuka ekuuma ekika ky’ekiwandiiko nga bwe kyali, osobole okukiddizaako ku mukutu.\n\n",
+    "closing": "Singa kino kyabadde ggwe, tewali kirala kya kukola. Osobola okulaba ky’ekola n’okugisazaamu ku {page}\n\nBwe kitaba ggwe, gisazeemu eyo era oddemu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Akawunti yo eya Glazecalc yasanguliddwa",
+    "text": "Akawunti ya Glazecalc {account} esanguliddwa, ne buli kimu ekibadde kiterekeddwamu: enkola, ebikozesebwa, okwokya, ebiwandiiko n’entegeka. Tekisobola kuddizibwawo.\n\nKkopi eziri mu materekero g’omukutu zisangulwa ng’amaterekero ago gagwako, mu nnaku {days}.\n\nOsobola okukola akawunti empya ekiseera kyonna.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "pulogulaamu ekakasa okuyingira",
+    "passkey": "ekisumuluzo kya passkey \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "Omutendera gw’okuyingira gwayongerwa ku kawunti yo eya Glazecalc",
+    "text": "Kino kyayongeddwako kati ku kawunti ya Glazecalc {account} ng’omutendera ogw’okubiri ogw’okuyingira: {method}.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Kuuma koodi zo ez’okuddamu okufuna akawunti mu kifo ekinywevu. Bwe kitaba ggwe, omuntu ayinza okuba ng’amanyi ekigambo kyo eky’ekyama: kiddemu okukitegeka amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Okuyingira okw’emitendera ebiri ku kawunti yo eya Glazecalc kujja kuggibwako",
+    "text": "Omuntu yasabye okuyingira okw’emitendera ebiri okuggibwako ku kawunti ya Glazecalc {account}, kubanga buli pulogulaamu ekakasa okuyingira, passkey ne koodi y’okuddamu okufuna akawunti ezaayo byonna byabula.\n\nOkuyingira okw’emitendera ebiri kujja kuggibwako ku {date} okuggyako ng’owandiikira privacy@glazecalcapp.com nga olunaku olwo terunnatuuka. Oluvannyuma lw’ekyo, akawunti esobola okuyingirwamu n’ekigambo kyayo eky’ekyama kyokka.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Bwe kitaba ggwe, wandiikira privacy@glazecalcapp.com kati, era oddemu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Okuyingira okw’emitendera ebiri kwaggibwako ku kawunti yo eya Glazecalc",
+    "text": "Okuyingira okw’emitendera ebiri kwaggiddwako kati ku kawunti ya Glazecalc {account}: buli pulogulaamu ekakasa okuyingira, passkey ne koodi y’okuddamu okufuna akawunti byaggyibwaamu, era buli kyuma ekibadde kiyingidde kiggyiddwaamu. Okuyingira kati kwetaaga ekigambo eky’ekyama kyokka.\n\nOsobola okuzzaako okuyingira okw’emitendera ebiri nate ku lupapula lw’akawunti yo. Bw’oba tewasabye kino, ddamu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Omutendera gw’okuyingira gwaggibwa ku kawunti yo eya Glazecalc",
+    "text": "Kino kyaggiddwaako kati ku kawunti ya Glazecalc {account} ng’omutendera ogw’okubiri ogw’okuyingira: {method}. Bwe guba nga gwe gwali gusembayo, okuyingira kati kwetaaga ekigambo eky’ekyama kyokka.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Bwe kitaba ggwe, ddamu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Engeri empya ey’okuyingira yayongerwa ku kawunti yo eya Glazecalc",
+    "text": "Kati osobola okuyingira mu kawunti ya Glazecalc {account} ne {provider}.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Bwe kitaba ggwe, gikutululeko ku lupapula lw’akawunti yo ku {page} era oddemu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Engeri y’okuyingira yaggibwa ku kawunti yo eya Glazecalc",
+    "text": "{provider} yakutululwa ku kawunti ya Glazecalc {account}, era tekyasobola kukozesebwa okuyingiramu.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Bwe kitaba ggwe, omuntu ayinza okuba ng’ayingidde mu kawunti yo: ddamu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Koodi empya ez’okuddamu okufuna akawunti yo eya Glazecalc",
+    "text": "Koodi empya ez’okuddamu okufuna akawunti zaakoleddwa kati ku kawunti ya Glazecalc {account}. Koodi enkadde tezikyakola.\n\nSinga kino kyabadde ggwe, kuuma koodi empya mu kifo ekinywevu. Bwe kitaba ggwe, ddamu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Koodi y’okuddamu okufuna akawunti yakozesebwa ku kawunti yo eya Glazecalc",
+    "text": "Emu ku koodi ez’okuddamu okufuna akawunti ya Glazecalc {account} yakozesebwa kati, noolwekyo tejja kuddamu kukola. Koodi ezitannakozesebwa ezisigadde: {left}. Osobola okukola koodi empya ku lupapula lw’akawunti yo: {page}\n\nSinga kino tekyabadde ggwe, omuntu ayinza okuba ng’alina ekigambo kyo eky’ekyama ne koodi zo: ddamu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Ddamu otegeke ekigambo kyo eky’ekyama ekya Glazecalc",
+    "text": "Omuntu (tusuubira ggwe) yasabye okuddamu okutegeka ekigambo eky’ekyama eky’akawunti ya Glazecalc {account}.\n\nOkulonda ekigambo eky’ekyama ekipya, ggulawo olugatta luno mu ddakiika {minutes}:\n\n{link}\n\nOlugatta luno lukola omulundi gumu. Bw’oba tewasabye kino, buusa amaaso emeyiru eno; ekigambo kyo eky’ekyama kisigala kye kimu.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Ekigambo kyo eky’ekyama ekya Glazecalc kyakyusiddwa",
+    "opening": "Ekigambo eky’ekyama eky’akawunti ya Glazecalc {account} kyaddiddwamu okutegekebwa kati, era buli kyuma ekibadde kiyingidde kiggyiddwaamu.\n\n",
+    "stopped": "Singa omuntu omulala yalina ekigambo eky’ekyama ekikadde, okuddamu okutegeka kwaziyiza ne bino:\n\n",
+    "tokens": "- Obubonero bw’okuyingira ne pulogulaamu ezikwataganyiziddwa ebyali bisobola okutuuka ku mirimu gyo egiterekeddwa ({count}). Bw’oba okyetaaga kimu, kola akabonero akapya ku lupapula lw’akawunti yo ku {page}\n",
+    "providers": "- Okuyingira ne {providers}, gy’osobola okugatta nate ku lupapula lw’akawunti yo ku {page}\n",
+    "shareLinks": "- Enjunga ze wali okoze okugabana enkola. Osobola okukola empya okuva ku buli nkola.\n",
+    "closing": "\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Bwe kitaba ggwe, ddamu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Omuntu yayingiza ekigambo kyo eky’ekyama ekya Glazecalc naye teyamaliriza kuyingira",
+    "text": "Omuntu yayingiza ekigambo eky’ekyama ekituufu eky’akawunti ya Glazecalc {account}, naye teyamaliriza mutendera ogw’okubiri ogw’okuyingira. Omutendera gwo ogw’okubiri gwamuziyiza okutuuka munda.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Bwe kitaba ggwe, omuntu amanyi ekigambo kyo eky’ekyama: kikyuse amangu ddala. Osobola okukiddamu okukitegeka ku {forgot}\n\nOluvannyuma lwa koodi enkyamu 10 okuva mu pulogulaamu ekakasa okuyingira, koodi zigaanibwa okumala ssaawa emu; oluvannyuma lwa endala 10, okumala olunaku lumu; n’oluvannyuma okumala wiiki emu buli mulundi. Passkey oba koodi y’okuddamu okufuna akawunti esigala ng’ekola nga koodi zigaanibwa. Okuddamu okutegeka ekigambo kyo eky’ekyama okuyita mu meyiru kusiba omuntu oyo ebweru: okuyingira kwonna kw’atandise kuggwaawo, ekigambo eky’ekyama ky’amanyi kirekera awo okukola, ne koodi ziddamu okukola.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Akabonero k’okuyingira ak’akawunti yo eya Glazecalc kanaatera okuggwaako",
+    "text": "Akabonero k’okuyingira akayitibwa \"{name}\" ku kawunti ya Glazecalc {account} kalekera awo okukola ku {date}.\n\nBw’oba okyakakozesa, kola akabonero akapya nga olunaku olwo terunnatuuka ku {page} okakiwe omuyambi wo oba script yo mu kifo ky’akakadde. Bw’oba tokyakakozesa, tewali kya kukola.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Akabonero k’okuyingira akapya ku kawunti yo eya Glazecalc",
+    "text": "Akabonero k’okuyingira akayitibwa \"{name}\" kaakoleddwa kati ku kawunti ya Glazecalc {account}. Kasobola okusoma enkola, ebikozesebwa, ebiwandiiko n’ebiwandiiko by’okwokya ebiterekeddwa mu kawunti okutuuka ku {date}.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Osobola okulaba n’okusazaamu obubonero bwo ku {page}\n\nBwe kitaba ggwe, kasazeemu eyo era oddemu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Akabonero k’okuyingira akapya akasobola okukyusa ebiwandiiko byo ebya Glazecalc",
+    "text": "Akabonero k’okuyingira akayitibwa \"{name}\" kaakoleddwa kati ku kawunti ya Glazecalc {account}. Kasobola okusoma n’okukyusa enkola, ebikozesebwa, ebiwandiiko n’ebiwandiiko by’okwokya ebiterekeddwa mu kawunti, n’okubitwala mu Bisuulibwamu, okutuuka ku {date}. Buli nkyukakyuka ke kakola ekuuma ekiwandiiko nga bwe kyali, osobole okukiddizaako ku mukutu.\n\nSinga kino kyabadde ggwe, tewali kirala kya kukola. Osobola okulaba n’okusazaamu obubonero bwo ku {page}\n\nBwe kitaba ggwe, kasazeemu eyo era oddemu otegeke ekigambo kyo eky’ekyama amangu ddala ku {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Kakasa emeyiru yo eya Glazecalc",
+    "text": "Omuntu (tusuubira ggwe) yakola akawunti ya Glazecalc n’endagiriro {account}.\n\nOkukakasa nti endagiriro eno yiyo, ggulawo olugatta luno mu ssaawa {hours}:\n\n{link}\n\nOlugatta luno lukola omulundi gumu. Bw’oba tewakola kawunti, buusa amaaso emeyiru eno; tewali kirala kijja kukusindikirwa okuggyako ng’okisabye.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

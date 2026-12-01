@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Konekte",
+    "keepHeading": "Kenbe travay ou",
+    "signUpHeading": "Kreye kont ou",
+    "signInLead": "Byenvini ankò nan kaye emay ou a.",
+    "keepLead": "Kenbe tout sa ou te fè kòm {name}: ajoute imèl ou ak yon modpas. Li rete gratis.",
+    "signUpLead": "Gratis. Resèt ou yo, materyèl ou yo ak nòt ou yo rete prive nan kont ou.",
+    "trialNote": "Ou deja gen yon kont? Konekte pou pote sa ou te fè kòm {name} ladan l. Nouvo isit la? <signup>Kreye yon kont</signup> pou kenbe li nan plas li.",
+    "email": "Imèl",
+    "password": "Modpas",
+    "passwordHint": "Omwen 8 karaktè.",
+    "confirmation": "Konfime modpas la",
+    "keepSignedIn": "Kenbe m konekte sou aparèy sa a",
+    "passwordMissing": "Antre modpas ou.",
+    "createAccount": "Kreye kont",
+    "signIn": "Konekte",
+    "haveAccount": "Ou deja gen yon kont? <signin>Konekte</signin>",
+    "privacy": "Imèl ou ak sa ou anrejistre yo itilize sèlman pou fè kont ou fonksyone, epi yo estoke ak Amazon Web Services nan Etazini. <privacy>Kijan Glazecalc jere done ou yo</privacy>",
+    "terms": "Lè ou kreye yon kont, ou dakò ak <terms>Kondisyon itilizasyon yo</terms>.",
+    "dataNotice": "Glazecalc se yon pwojè gratis epi kòd ouvè, epi kont yo konsève sou sèvè nan Etazini. Ou ka li gid yo epi eseye kalkilatè a san yon kont, oswa fè pwòp kopi pa ou fonksyone. Desizyon pou kreye yon kont isit la se pwòp desizyon ou, epi pwojè a pa aksepte okenn responsabilite pou sa. <where>Kote kont ou a konsève, ak chwa ou</where>",
+    "forgot": "Ou bliye modpas ou? Reyinisyalize li",
+    "newHere": "Nouvo isit la? <signup>Kreye yon kont gratis</signup>",
+    "signUpFailed": "Erè: pa t kapab kreye kont lan.",
+    "signInFailed": "Erè: pa t kapab konekte.",
+    "or": "oswa",
+    "passkeySignIn": "Konekte ak yon kle aksè",
+    "passkeyHint": "Yon kle aksè itilize anprent dwèt ou, figi ou oswa kadna ekran ou nan plas yon modpas. Ajoute youn sou paj kont ou a."
+  },
+  "secondStep": {
+    "heading": "Koneksyon an de etap",
+    "signingInAs": "Modpas ou a bon. Yon lòt etap ankò pou konekte kòm {email}.",
+    "leadCode": "Ouvri aplikasyon otantifikasyon ou a epi antre kòd li montre pou Glazecalc la.",
+    "leadPasskey": "Sèvi ak kle aksè ou a pou fini konekte.",
+    "leadRecovery": "Antre youn nan kòd rekiperasyon ou te anrejistre lè ou te aktive koneksyon an de etap la. Chak kòd mache yon sèl fwa.",
+    "code": "Kòd ki soti nan aplikasyon otantifikasyon ou a",
+    "codeHint": "{digits} chif. Yon nouvo kòd parèt chak 30 segonn.",
+    "codeFormat": "Antre kòd {digits} chif ki soti nan aplikasyon otantifikasyon ou a.",
+    "recoveryCode": "Kòd rekiperasyon",
+    "recoveryHint": "Li sanble ak abcde-12345.",
+    "recoveryMissing": "Antre youn nan kòd rekiperasyon ou yo.",
+    "finish": "Fini konekte",
+    "usePasskey": "Sèvi ak yon kle aksè",
+    "noPasskeysHere": "Navigatè sa a pa ka itilize kle aksè. Sèvi ak yon lòt fason anba a, oswa konekte sou yon aparèy ki kapab.",
+    "useRecovery": "Sèvi ak yon kòd rekiperasyon nan plas li",
+    "useApp": "Sèvi ak aplikasyon otantifikasyon ou a nan plas li",
+    "startOver": "Rekòmanse",
+    "reloadNote": "Etap sa a tann {minutes} minit. Si ou kite oswa rechaje paj sa a, ou ap bezwen antre modpas ou ankò.",
+    "expired": "Koneksyon an te pran twòp tan. Tanpri antre modpas ou ankò."
+  },
+  "passkey": {
+    "cancelled": "Kle aksè a pa t itilize: demann lan te anile oswa tan an te fini, oswa aparèy sa a pa gen okenn kle aksè pou Glazecalc. Tanpri eseye ankò, oswa sèvi ak yon lòt fason.",
+    "registered": "Kle aksè sa a deja sou kont ou.",
+    "browserFailed": "Navigatè sa a pa t kapab itilize kle aksè a. Tanpri eseye ankò, oswa sèvi ak yon lòt fason."
+  },
+  "forgot": {
+    "heading": "Reyinisyalize modpas ou",
+    "checkInbox": "Verifye bwat resepsyon ou ak dosye endezirab ou. Si anyen pa rive, verifye adrès la epi mande ankò.",
+    "intro": "Antre imèl pou kont ou a, epi nou ap voye yon lyen ba ou pou chwazi yon nouvo modpas.",
+    "email": "Imèl:",
+    "send": "Voye lyen reyinisyalizasyon an",
+    "back": "Retounen nan koneksyon",
+    "failed": "Erè: pa t kapab voye imèl reyinisyalizasyon an. Tanpri eseye ankò."
+  },
+  "reset": {
+    "heading": "Chwazi yon nouvo modpas",
+    "signIn": "Konekte",
+    "incomplete": "Paj sa a bezwen lyen ki soti nan yon imèl reyinisyalizasyon modpas, epi sa a pa konplè.",
+    "askAgain": "Mande yon nouvo lyen",
+    "password": "Nouvo modpas:",
+    "confirmation": "Konfime nouvo modpas la:",
+    "save": "Anrejistre nouvo modpas la",
+    "hint": "Omwen 8 karaktè. Chak aparèy ki konekte nan kont lan pral dekonekte.",
+    "failed": "Erè: pa t kapab chanje modpas la. Tanpri eseye ankò.",
+    "secondStep": "Si kont ou itilize koneksyon an de etap, ou ap toujou bezwen aplikasyon otantifikasyon ou, yon kle aksè oswa yon kòd rekiperasyon pou konekte."
+  },
+  "account": {
+    "trialTitle": "Esè ou",
+    "trialLead": "Ou ap eseye Glazecalc kòm {name}.",
+    "keepHeading": "Kenbe travay ou",
+    "keepText": "Esè sa a ak tout sa ki ladan l ap retire nan dat {date}. Kreye yon kont gratis pou kenbe yo: resèt ou yo, materyèl ou yo ak nòt ou yo rete egzakteman jan yo ye a, epi {name} rete non afichaj ou.",
+    "createAccount": "Kreye yon kont",
+    "title": "Kont ou",
+    "signedInAs": "Konekte kòm {email}.",
+    "contents": "Sou paj sa a",
+    "changeHeading": "Chanje modpas ou",
+    "current": "Modpas aktyèl",
+    "currentMissing": "Antre modpas aktyèl ou.",
+    "password": "Nouvo modpas",
+    "passwordHint": "Omwen 8 karaktè. Lòt aparèy ki konekte nan kont sa a pral dekonekte.",
+    "confirmation": "Konfime nouvo modpas la",
+    "change": "Chanje modpas",
+    "changeFailed": "Erè: pa t kapab chanje modpas la. Tanpri eseye ankò.",
+    "deleteHeading": "Efase kont ou",
+    "deleteText": "Sa retire kont ou ak tout sa ou te anrejistre: resèt, materyèl, aditif, nòt, rejis kwison ak konsèy. Ou p ap ka defèt sa.",
+    "deletePassword": "Modpas ou, pou konfime",
+    "deletePasswordMissing": "Antre modpas ou pou konfime.",
+    "delete": "Efase kont mwen",
+    "deleteFailed": "Erè: pa t kapab efase kont lan. Tanpri eseye ankò.",
+    "unverifiedHeading": "Konfime imèl ou",
+    "unverifiedText": "Nou te voye yon lyen nan {email} lè ou te kreye kont sa a. Ouvri li pou konfime ke adrès la se pou ou. Jiskaske lè sa a nou voye imèl ba li sèlman lè ou mande, tankou yon reyinisyalizasyon modpas.",
+    "resend": "Voye lyen an ankò",
+    "resendFailed": "Erè: pa t kapab voye lyen an. Tanpri eseye ankò.",
+    "emailHeading": "Chanje imèl ou",
+    "emailText": "Nou voye yon lyen nan nouvo adrès la, epi imèl ou chanje lè ou ouvri li. Nou di adrès aktyèl ou a tou. Chak aparèy ki konekte nan kont sa a pral dekonekte.",
+    "newEmail": "Nouvo imèl",
+    "emailPassword": "Modpas ou, pou konfime",
+    "emailSend": "Voye lyen an",
+    "emailFailed": "Erè: pa t kapab voye lyen an. Tanpri eseye ankò.",
+    "signOutHeading": "Dekonekte toupatou",
+    "signOutText": "Dekonekte ou sou chak aparèy, sa a enkli, epi kanpe jeton aksè ou yo ak lyen pataj ou yo. Sèvi ak li si ou te pèdi yon aparèy oswa si ou panse yon lòt moun gen koneksyon ou.",
+    "signOutButton": "Dekonekte toupatou",
+    "signOutFailed": "Erè: pa t kapab dekonekte. Tanpri eseye ankò.",
+    "confirmStep": "Koneksyon an de etap aktive, kidonk konfime se ou menm: modpas ou ak yon dezyèm etap."
+  },
+  "mfa": {
+    "heading": "Koneksyon an de etap",
+    "intro": "Mande yon dezyèm etap lè ou konekte, anplis modpas ou: yon kòd ki soti nan yon aplikasyon otantifikasyon, oswa yon kle aksè. Konsa yon moun ki aprann modpas ou toujou pa ka antre.",
+    "loadFailed": "Pa t kapab chaje koneksyon an de etap ou a. Tanpri rechaje paj la.",
+    "on": "Koneksyon an de etap aktive.",
+    "onText": "Ou konekte ak modpas ou ak yon dezyèm etap, oswa ak yon kle aksè poukont li.",
+    "off": "Koneksyon an de etap dezaktive.",
+    "badgeOn": "Aktive",
+    "badgeOff": "Dezaktive",
+    "offText": "Pou aktive li, konfigire yon aplikasyon otantifikasyon oswa ajoute yon kle aksè.",
+    "confirmEmailFirst": "Konfime imèl ou dabò, anwo a. Nou itilize li pou di ou sou chanjman nan fason ou konekte, ak pou ede ou si ou pèdi dezyèm etap ou a.",
+    "appHeading": "Aplikasyon otantifikasyon",
+    "appText": "Yon aplikasyon sou telefòn ou oswa nan jesyonè modpas ou montre yon nouvo kòd chak 30 segonn, pou antre lè ou konekte.",
+    "addApp": "Konfigire yon aplikasyon otantifikasyon",
+    "removeApp": "Retire aplikasyon otantifikasyon an",
+    "added": "Ajoute nan dat {date}.",
+    "lastUsed": "Dènye fwa itilize nan dat {date}.",
+    "notUsed": "Poko itilize.",
+    "passkeysHeading": "Kle aksè",
+    "passkeysText": "Yon kle aksè konekte ou ak anprent dwèt ou, figi ou oswa kadna ekran ou, sou aparèy sa a oswa telefòn ou. Li ka dezyèm etap ou, oswa li ka konekte ou poukont li, san modpas ou.",
+    "noPasskeysHere": "Navigatè sa a pa ka fè oswa itilize kle aksè. Eseye yon lòt navigatè oswa aparèy.",
+    "addPasskey": "Ajoute yon kle aksè",
+    "removePasskey": "Retire kle aksè a",
+    "rename": "Chanje non",
+    "remove": "Retire",
+    "renameLabel": "Nouvo non pou \"{name}\"",
+    "saveName": "Anrejistre non an",
+    "name": "Non pou kle aksè a",
+    "nameHint": "Pou ou ka rekonèt kle aksè ou yo, tankou \"Òdinatè pòtab\" oswa \"Telefòn\".",
+    "nameCheck": "Bay kle aksè a yon non ki gen 1 pou rive {most} karaktè.",
+    "passkeyLimit": "Ou gen {most} kle aksè, maksimòm yon kont ka genyen. Retire youn pou ajoute yon lòt.",
+    "codesTitle": "Kòd rekiperasyon",
+    "codesLeft": "{count, plural, one {# sou {total} kòd rekiperasyon ki rete.} other {# sou {total} kòd rekiperasyon ki rete.}} Si ou pa ka itilize aplikasyon ou oswa yon kle aksè, yon kòd konekte ou nan plas li. Chak kòd mache yon sèl fwa.",
+    "codesLow": "Fè nouvo kòd byento. Si yo fini epi ou pèdi aplikasyon ou ak kle aksè ou yo, ou p ap ka konekte.",
+    "newCodes": "Fè nouvo kòd rekiperasyon",
+    "offHeading": "Dezaktive li",
+    "offWhat": "Koneksyon an de etap rete aktive toutotan ou gen yon aplikasyon otantifikasyon oswa yon kle aksè. Retire dènye ladan yo dezaktive li, epi lè sa a:",
+    "offPassword": "Konekte bezwen modpas ou sèlman, kidonk nenpòt moun ki aprann li ka konekte.",
+    "offCodes": "Kòd rekiperasyon ou yo sispann mache.",
+    "offSignOut": "Chak lòt aparèy ki konekte nan kont ou dekonekte. Sa a rete konekte.",
+    "offEmail": "Nou voye yon imèl ba ou pou di ke li te dezaktive.",
+    "offRemoveApp": "Dezaktive koneksyon an de etap (retire aplikasyon an)",
+    "offRemoveAppFirst": "Retire aplikasyon an, pou kòmanse dezaktive li",
+    "offPasskeys": "{count, plural, one {Pou dezaktive li, retire kle aksè ou anba Kle aksè, anwo a.} other {Pou dezaktive li, retire # kle aksè ou yo anba Kle aksè, anwo a.}}",
+    "offPasskeysToo": "{count, plural, one {Ou gen yon kle aksè tou: retire li anba Kle aksè, anwo a, epitou aplikasyon an.} other {Ou gen # kle aksè tou: retire yo anba Kle aksè, anwo a, epitou aplikasyon an.}}",
+    "addAppText": "Pou konfigire yon aplikasyon otantifikasyon, konfime se ou menm dabò.",
+    "removeAppText": "Pou retire aplikasyon otantifikasyon an, konfime se ou menm.",
+    "addPasskeyText": "Bay kle aksè a yon non epi konfime se ou menm. Apre sa navigatè ou mande ou pou fè kle aksè a.",
+    "removePasskeyText": "Pou retire kle aksè \"{name}\" la, konfime se ou menm.",
+    "newCodesText": "Nouvo kòd yo ranplase ansyen yo, ki sispann mache. Konfime se ou menm.",
+    "lastFactor": "Sa a se dènye dezyèm etap ou a, kidonk koneksyon an de etap dezaktive epi kòd rekiperasyon ou yo sispann mache.",
+    "continue": "Kontinye",
+    "cancel": "Anile",
+    "password": "Modpas ou",
+    "factorLegend": "Ak dezyèm etap ou",
+    "passkeyNext": "Navigatè ou mande kle aksè ou lè ou kontinye.",
+    "passkeyReadyText": "Mèsi. Kounye a fè kle aksè \"{name}\" la: lè ou peze bouton an, navigatè ou mande anprent dwèt ou, figi ou oswa kadna ekran ou, oswa telefòn ou. Si li pa mache, ou ka eseye ankò pandan {minutes} minit san ou pa konfime ankò.",
+    "passkeyCreate": "Ajoute kle aksè a kounye a",
+    "useApp": "Sèvi ak aplikasyon otantifikasyon ou a nan plas li",
+    "usePasskey": "Sèvi ak yon kle aksè nan plas li",
+    "useRecovery": "Sèvi ak yon kòd rekiperasyon nan plas li",
+    "failed": "Erè: pa t kapab fè chanjman an. Tanpri eseye ankò.",
+    "setupHeading": "Konfigire aplikasyon otantifikasyon ou a",
+    "setupOpen": "Ouvri aplikasyon otantifikasyon ou a epi chwazi pou ajoute yon kont.",
+    "setupScan": "Eskane kòd QR sa a ak aplikasyon an, oswa tape kle a.",
+    "setupTap": "Tape bouton an pou ajoute Glazecalc nan yon aplikasyon otantifikasyon oswa jesyonè modpas sou telefòn sa a.",
+    "showQr": "Montre kòd QR la, pou konfigire li sou yon lòt aparèy",
+    "setupScanOther": "Eskane li ak aplikasyon otantifikasyon an sou lòt aparèy la.",
+    "qrAlt": "Kòd QR pou ajoute Glazecalc nan yon aplikasyon otantifikasyon",
+    "key": "Kle",
+    "copyKey": "Kopye kle a",
+    "openInApp": "Ajoute nan yon aplikasyon otantifikasyon sou aparèy sa a",
+    "clipboardNote": "Tèks ki kopye a ka rete nan istorik papye kopye ou epi rive sou lòt aparèy ou yo. Kole li dirèkteman nan jesyonè modpas ou, epi efase istorik papye kopye ou.",
+    "setupCode": "Antre kòd {digits} chif aplikasyon an montre kounye a pou Glazecalc",
+    "setupFinish": "Fini konfigirasyon an",
+    "codesHeading": "Kòd rekiperasyon ou yo",
+    "codesText": "Kenbe sa yo yon kote ki an sekirite, tankou jesyonè modpas ou, oswa enprime yo epi kenbe yo ak papye ou yo. Si ou pa ka itilize aplikasyon ou oswa yon kle aksè, yon kòd konekte ou nan plas li. Chak kòd mache yon sèl fwa. Yo montre sèlman kounye a.",
+    "print": "Enprime kòd yo",
+    "printNote": "Chak kòd mache yon sèl fwa. Kenbe paj sa a yon kote ki an sekirite.",
+    "download": "Telechaje kòm yon fichye tèks",
+    "copy": "Kopye kòd yo",
+    "copied": "Kopye.",
+    "copyFailed": "Pa t kapab kopye. Tanpri chwazi tèks la epi kopye li.",
+    "saved": "Mwen anrejistre yo",
+    "fileTitle": "Kòd rekiperasyon Glazecalc pou {email}",
+    "fileNote": "Chak kòd mache yon sèl fwa. Kenbe fichye sa a yon kote ki an sekirite."
+  },
+  "export": {
+    "heading": "Telechaje done mwen yo",
+    "text": "Anrejistre yon kopi tout sa kont ou kenbe kòm yon sèl fichye: detay ou yo, paramèt, materyèl sou lamen, resèt, materyèl, aditif, nòt, rejis kwison, konsèy ak kòbèy. Li pa gen modpas ou ladan l. Kenbe fichye a yon kote ki prive, paske li gen tout sa ou te anrejistre.",
+    "json": "Telechaje tout bagay (JSON)",
+    "csvText": "Oswa anrejistre yon tablo ki gen sèlman resèt ou yo oswa sèlman pwòp materyèl ou yo, pou ouvri nan Excel, Numbers oswa Sheets.",
+    "recipes": "Resèt (CSV)",
+    "materials": "Materyèl (CSV)"
+  },
+  "import": {
+    "heading": "Enpòte done mwen yo",
+    "text": "Pote dosye ki soti nan yon fichye done Glazecalc (fichye JSON ki soti nan Telechaje done mwen yo) nan kont sa a: soti nan yon lòt kont, oswa yon kopi ou te anrejistre. Ou wè sa li genyen anvan anyen ajoute.",
+    "never": "Se sèlman dosye yo ki enpòte, epi si ou chwazi, paramèt, pri ak materyèl sou lamen. Jamè kont lan, imèl li, metòd koneksyon li yo, jeton aksè, lyen pataj, istorik oswa kòbèy.",
+    "choose": "Chwazi yon fichye done Glazecalc (.json)",
+    "tooBig": "Fichye sa a pi gwo pase 20 MB, maksimòm yon sèl enpòtasyon ka pran.",
+    "notJson": "Fichye sa a pa ka li. Tanpri chwazi fichye JSON ki soti nan Telechaje done mwen yo.",
+    "previewFailed": "Pa t kapab li fichye sa a. Tanpri eseye ankò.",
+    "previewHeading": "Sa fichye sa a genyen",
+    "row": "{what}: {new} pou ajoute, {identical} deja isit la (sote), {similar} ak menm non ak youn nan pa ou yo",
+    "kinds": {
+      "recipes": "{count, plural, one {# resèt} other {# resèt}}",
+      "materials": "{count, plural, one {# materyèl} other {# materyèl}}",
+      "additives": "{count, plural, one {# aditif} other {# aditif}}",
+      "firing": "{count, plural, one {# rejis kwison} other {# rejis kwison}}",
+      "notes": "{count, plural, one {# antre kaye} other {# antre kaye}}",
+      "advice": "{count, plural, one {# konsèy} other {# konsèy}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# engredyan site yon materyèl ki pa nan fichye a. Li kenbe analiz li, men li pa lye ak yon materyèl ankò.} other {# engredyan site materyèl ki pa nan fichye a. Yo kenbe analiz yo, men yo pa lye ak yon materyèl ankò.}}",
+      "firingLinkDropped": "{count, plural, one {# lyen pou yon rejis kwison ki pa nan fichye a kite deyò.} other {# lyen pou rejis kwison ki pa nan fichye a kite deyò.}}",
+      "noteUnlinked": "{count, plural, one {# antre kaye pale de yon dosye ki pa nan fichye a. Li konsève kòm yon antre jeneral.} other {# antre kaye pale de dosye ki pa nan fichye a. Yo konsève kòm antre jeneral.}}",
+      "keyDropped": "{count, plural, one {# pri oswa materyèl sou lamen site yon materyèl ki pa nan fichye a, epi li te kite deyò.} other {# pri oswa materyèl sou lamen site materyèl ki pa nan fichye a, epi yo te kite deyò.}}"
+    },
+    "similarHeading": "Menm non, kontni diferan",
+    "similarText": "Sa yo gen menm non ak yon dosye ou deja genyen, men pa menm kontni an. Chwazi pou chak youn sa pou fè.",
+    "replaceNote": "Ranplase mete vèsyon fichye a nan plas pa ou a. Vèsyon pa ou a rete nan istorik dosye a, pou ou ka retounen sou li.",
+    "allBoth": "Kenbe tou de pou tout",
+    "allSkip": "Sote tout",
+    "allReplace": "Ranplase tout",
+    "choiceBoth": "Kenbe tou de",
+    "choiceSkip": "Sote",
+    "choiceReplace": "Ranplase pa m nan",
+    "yours": "Pa ou: {title}",
+    "untitled": "San tit",
+    "chooseEach": "Tanpri chwazi sa pou fè ak chak dosye ki gen menm non ak youn nan pa ou yo.",
+    "optionsHeading": "Pran nan fichye a tou",
+    "optPreferences": "{count, plural, one {# paramèt, nan plas pa m nan} other {# paramèt, nan plas pa m nan}}",
+    "optPrices": "{count, plural, one {# pri materyèl; pri fichye a genyen pou yon materyèl mwen te bay pri tou} other {# pri materyèl; pri fichye a genyen pou materyèl mwen te bay pri tou}}",
+    "optShelf": "{count, plural, one {# materyèl sou lamen, ajoute nan pa m nan} other {# materyèl sou lamen, ajoute nan pa m nan}}",
+    "overLimit": "Sa ta ajoute {count} dosye, men kont ou gen plas pou {room} ankò. Tanpri retire kèk dosye, oswa sote kèk nan sa yo.",
+    "nothingNew": "Tout sa ki nan fichye sa a deja isit la.",
+    "import": "Enpòte",
+    "cancel": "Chwazi yon lòt fichye",
+    "importFailed": "Enpòtasyon an pa t mache. Anyen pa t enpòte. Tanpri eseye ankò.",
+    "problemRow": "{kind, select, recipes {Resèt} materials {Materyèl} additives {Aditif} firing {Rejis kwison} notes {Antre kaye} advice {Konsèy} other {Dosye}} {number} {title}: {reason}",
+    "problemNotObject": "pa yon dosye",
+    "problemMissing": "{field} manke",
+    "problemInvalid": "{field} pa valab",
+    "doneHeading": "Enpòtasyon an fini",
+    "doneRow": "{what}: {added} ajoute, {replaced} ranplase, {skipped} sote",
+    "undoText": "Ou ka defèt enpòtasyon sa a jiska {date}. Defèt retire tout sa li te ajoute, ak nenpòt chanjman ki fèt sou dosye sa yo depi lè a, epi mete tounen sa li te ranplase.",
+    "undo": "Defèt enpòtasyon sa a",
+    "undone": "Enpòtasyon an te anile.",
+    "undoFailed": "Pa t kapab defèt enpòtasyon an. Tanpri eseye ankò.",
+    "again": "Enpòte yon lòt fichye"
+  },
+  "trash": {
+    "heading": "Kòbèy",
+    "text": "Sa ou retire nan kaye ou a ap tann nan Kòbèy la pandan 30 jou. Mete li tounen soti la, oswa efase li pou toutbon.",
+    "open": "Ouvri Kòbèy la"
+  },
+  "shared": {
+    "heading": "Resèt pataje",
+    "text": "Resèt ou pataje pa lyen yo, ke nenpòt moun ki gen lyen an ka li san yon kont. Yon lyen montre yon sèl fwa, lè li fèt, kidonk li pa ka montre isit la. Pou pataje yon resèt ankò, fè yon nouvo lyen anba Plis nan resèt la.",
+    "since": "Pataje depi {date}",
+    "notesShown": "Nòt montre",
+    "notesHidden": "Nòt pa montre",
+    "untitled": "Resèt san tit",
+    "stop": "Sispann pataje",
+    "stopName": "Sispann pataje {name}",
+    "stopped": "{name} pa pataje ankò. Lyen li a pa mache ankò.",
+    "stopFailed": "Sa pa t mache. Tanpri eseye ankò.",
+    "fetchFailed": "Resèt pataje ou yo pa t kapab chaje. Tanpri eseye ankò.",
+    "none": "Ou pa ap pataje okenn resèt."
+  },
+  "settings": {
+    "heading": "Paramèt",
+    "intro": "Anrejistre ak kont ou, pou yo rete menm jan an sou chak aparèy.",
+    "saveFailed": "Paramèt la pa t kapab anrejistre. Tanpri eseye ankò.",
+    "language": {
+      "legend": "Lang",
+      "help": "Lang aplikasyon an, gid yo ak imèl ou yo. Chanje li ouvri paj sa a nan lang sa a.",
+      "saved": "Anrejistre: {language}."
+    },
+    "region": {
+      "legend": "Kote ou travay",
+      "none": {
+        "label": "Pa chwazi",
+        "saved": "Anrejistre: okenn rejyon pa chwazi; paramèt pa defo yo swiv navigatè ou."
+      },
+      "saved": "Anrejistre: {region}.",
+      "help": "Materyèl ki vann la yo, ak paramèt pa defo pou nimewo, dat, tanperati ak kòn anba a. Jiskaske ou chwazi, yo swiv lang navigatè ou."
+    },
+    "format": {
+      "legend": "Nimewo ak dat",
+      "auto": {
+        "label": "Jan lang mwen ak rejyon mwen ekri yo",
+        "saved": "Anrejistre: nimewo ak dat jan lang ou ak rejyon ou ekri yo."
+      },
+      "saved": "Anrejistre: nimewo ak dat tankou nan {language}.",
+      "help": "Kijan nimewo ak dat yo ekri: 12,345.6 oswa 12.345,6, ak lòd jou ak mwa."
+    },
+    "calendar": {
+      "legend": "Kalandriye",
+      "help": "Kalandriye kote dat yo montre. Dat ou tape yo rete nan kalandriye gregoryen an.",
+      "gregory": {
+        "label": "Gregoryen",
+        "saved": "Anrejistre: dat yo montre nan kalandriye gregoryen an."
+      },
+      "buddhist": {
+        "label": "Epòk boudis taylandè",
+        "saved": "Anrejistre: dat yo montre nan epòk boudis taylandè a."
+      },
+      "japanese": {
+        "label": "Epòk japonè",
+        "saved": "Anrejistre: dat yo montre nan epòk japonè yo."
+      }
+    },
+    "digits": {
+      "legend": "Chif",
+      "help": "Chif kote nimewo yo montre. Kèk lang gen pwòp chif pa yo, tankou Arab, Bengali ak Hindi, epi kote ou ye a deside kilès ki abitye. Ou ka tape nimewo ak nenpòt kilès.",
+      "auto": {
+        "label": "Jan sa abitye kote ou ye a",
+        "saved": "Anrejistre: chif jan sa abitye kote ou ye a."
+      },
+      "western": {
+        "label": "Chif oksidantal, 0–9",
+        "saved": "Anrejistre: nimewo yo montre ak chif 0–9."
+      },
+      "native": {
+        "label": "Pwòp chif lang nan, kote li genyen yo",
+        "saved": "Anrejistre: nimewo yo montre nan pwòp chif lang nan, kote li genyen yo."
+      }
+    },
+    "decimalMark": {
+      "legend": "Tape kantite yo",
+      "either": {
+        "label": "Yon vigil oswa yon pwen pou desimal yo",
+        "example": "12,5 oswa 12.5",
+        "saved": "Anrejistre: kantite yo ka tape ak yon vigil oswa yon pwen."
+      },
+      "comma": {
+        "label": "Yon vigil pou desimal yo",
+        "saved": "Anrejistre: kantite yo tape ak yon vigil pou desimal yo."
+      },
+      "point": {
+        "label": "Yon pwen pou desimal yo",
+        "saved": "Anrejistre: kantite yo tape ak yon pwen pou desimal yo."
+      },
+      "help": "Ak nenpòt kilès, yon kantite tankou 1,250 li jan nimewo ou yo ekri anwo a."
+    },
+    "temperature": {
+      "legend": "Tanperati",
+      "celsius": {
+        "label": "Sèlsiyis",
+        "saved": "Anrejistre: tanperati an °C."
+      },
+      "fahrenheit": {
+        "label": "Farennayt",
+        "saved": "Anrejistre: tanperati an °F."
+      },
+      "help": "Jiskaske ou chwazi, sa swiv rejyon ou: °F nan Etazini, °C lòt kote."
+    },
+    "cones": {
+      "legend": "Kwison",
+      "orton": {
+        "label": "Kòn Orton",
+        "example": "kòn 04, kòn 6",
+        "saved": "Anrejistre: kwit ak kòn Orton."
+      },
+      "sk": {
+        "label": "Kòn SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Anrejistre: kwit ak kòn SK."
+      },
+      "temperature": {
+        "label": "Tanperati, kòm pwogram yon kontwolè fou seramik",
+        "saved": "Anrejistre: kwit pa tanperati."
+      },
+      "help": "Jiskaske ou chwazi, sa swiv rejyon ou: kòn Orton nan US, UK, Ilann, Ostrali ak Nouvèl Zelann, kòn SK nan Japon, tanperati nan rès Ewòp la."
+    },
+    "density": {
+      "legend": "Dansite emay",
+      "sg": {
+        "label": "Dansite espesifik",
+        "saved": "Anrejistre: dansite emay kòm dansite espesifik.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degre Baumé, soti nan yon idwomèt",
+        "saved": "Anrejistre: dansite emay an degre Baumé."
+      },
+      "pint": {
+        "label": "Pwa pent, ons ki nan yon pent enperyal",
+        "saved": "Anrejistre: dansite emay kòm pwa pent."
+      },
+      "help": "Kijan gid yo bay epesè yon emay. Jiskaske ou chwazi, sa swiv rejyon ou: degre Baumé nan Itali ak Japon, dansite espesifik lòt kote."
+    },
+    "currency": {
+      "legend": "Lajan pou pri yo",
+      "help": "Pri ou bay pou materyèl yo, ak sa yon lo koute, nan lajan sa a. Chanje li pa konvèti pri ou te deja bay yo. Jiskaske ou chwazi, sa swiv rejyon ou.",
+      "saved": "Anrejistre: pri an {currency}.",
+      "notConverted": "Pri anrejistre ou yo pa t konvèti: yo toujou menm nimewo ou te bay yo."
+    },
+    "theme": {
+      "legend": "Klè oswa fonse",
+      "system": {
+        "label": "Jan aparèy sa a fikse",
+        "saved": "Anrejistre: klè oswa fonse jan chak aparèy fikse."
+      },
+      "light": {
+        "label": "Klè",
+        "saved": "Anrejistre: toujou klè."
+      },
+      "dark": {
+        "label": "Fonse",
+        "saved": "Anrejistre: toujou fonse."
+      },
+      "help": "Resèt enprime yo toujou nwa sou blan."
+    },
+    "palette": {
+      "legend": "Koulè",
+      "saved": "Anrejistre: bouton ak lyen {palette}.",
+      "help": "Pou bouton, lyen ak onglet, ki pote non emay. Chak fasil pou li an klè ak an fonse."
+    },
+    "weightUnit": {
+      "legend": "Pwa lo yo",
+      "grams": {
+        "label": "Gram",
+        "saved": "Anrejistre: pwa lo yo an gram."
+      },
+      "pounds": {
+        "label": "Liv ak ons",
+        "saved": "Anrejistre: pwa lo yo an liv ak ons."
+      },
+      "help": "Pou lo ki enprime yo."
+    },
+    "gramPrecision": {
+      "legend": "Gram sou lo ki enprime yo",
+      "single": {
+        "label": "Jiska yon dizyèm gram",
+        "saved": "Anrejistre: gram yo montre jiska yon dizyèm."
+      },
+      "full": {
+        "label": "Presizyon konplè",
+        "saved": "Anrejistre: gram yo montre nèt, jiska 5 chif apre pwen an."
+      },
+      "help": "Jiska yon dizyèm, kantite anba 10 g yo toujou montre santyèm (2.35 g), pou koloran nan ti lo tès yo."
+    },
+    "lead": {
+      "legend": "Plon",
+      "off": {
+        "label": "Dezaktive: pa janm ajoute plon nan yon resèt oswa sijere li",
+        "saved": "Anrejistre: plon pa janm ajoute nan yon resèt oswa sijere."
+      },
+      "on": {
+        "label": "Aktive: materyèl ak plon ka ajoute ak sijere",
+        "saved": "Anrejistre: materyèl ak plon ka ajoute ak sijere."
+      },
+      "help": "Plon (Pb) se yon pwazon lè ou respire li oswa vale li epi li akimile nan kò a, epi yon emay ak plon ka degaje li nan manje ak bwason; okenn kalkil pa ka di si yon pyès kwit fè sa. Lè li dezaktive, resèt ki deja gen plon toujou ouvri jan yo te ye a.",
+      "warning": "Sèvi ak plon (Pb) sèlman kòm yon frit, jamè kòm plon wouj, blan oswa jòn kri oswa litaj. Melanje li mouye, pa janm flite li, mete yon respiratè epi netwaye mouye. Kenbe pyès ki gen emay ak plon lwen manje ak bwason sof si yon tès degajman nan laboratwa sou pyès kwit la te pase.",
+      "turnOn": "Aktive plon",
+      "keepOff": "Kenbe li dezaktive"
+    },
+    "englishTerms": {
+      "legend": "Tèm Anglè yo",
+      "off": {
+        "label": "Dezaktive",
+        "saved": "Anrejistre: pa gen tèm Anglè."
+      },
+      "on": {
+        "label": "Montre Anglè a apre tèm kle yo",
+        "saved": "Anrejistre: Anglè a montre apre tèm kle yo."
+      },
+      "help": "Pou li sous Anglè, tankou Digitalfire, bò kote sa a: tèm kle yo jwenn Anglè yo ant parantèz."
+    },
+    "notice": {
+      "legend": "Avi tradiksyon",
+      "shown": {
+        "label": "Montre",
+        "saved": "Anrejistre: avi a montre."
+      },
+      "hidden": {
+        "label": "Kache",
+        "saved": "Anrejistre: avi a kache. Yon liy ladan l rete nan gid sekirite yo.",
+        "savedPlain": "Anrejistre: avi a kache. Yon liy ladan l rete anlè chak paj."
+      },
+      "help": "Nòt ki anlè chak paj la k ap di li te tradui pa IA, ak yon fason pou sijere yon koreksyon."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Konfime imèl ou",
+    "intro": "Peze bouton an pou konfime adrès sa a.",
+    "confirm": "Konfime",
+    "incomplete": "Paj sa a bezwen lyen ki soti nan yon imèl konfimasyon, epi sa a pa konplè.",
+    "account": "Kont ou",
+    "signIn": "Konekte",
+    "failed": "Erè: pa t kapab konfime adrès la. Tanpri eseye ankò."
+  },
+  "providers": {
+    "continueGoogle": "Kontinye ak Google",
+    "continueGithub": "Kontinye ak GitHub",
+    "continueMicrosoft": "Konekte ak Microsoft",
+    "failed": "Koneksyon an pa t mache. Tanpri eseye ankò.",
+    "heading": "Google, GitHub ak Microsoft",
+    "intro": "Lye yon kont Google, GitHub oswa Microsoft pou konekte avèk li. Glazecalc kenbe sèlman idantifyan kont lan soti ladan l, jamè non li, foto li oswa anyen ankò, epi koneksyon an de etap toujou mande dezyèm etap li a.",
+    "passwordless": "Kont sa a pa gen modpas. Pou chanje imèl ou, koneksyon an de etap oswa fason ou konekte yo, oswa pou efase kont ou, ou konfime se ou menm nan rekonekte ak Google, GitHub oswa Microsoft, nenpòt sa ou te lye a. Ou ka fikse yon modpas tou.",
+    "setPassword": "Voye yon lyen ban mwen pa imèl pou fikse yon modpas",
+    "setPasswordUnlinks": "Fikse yon modpas ak lyen ki voye pa imèl la dekonekte Google, GitHub ak Microsoft tou. Ou ka lye yo ankò apre sa.",
+    "setPasswordFailed": "Pa t kapab voye lyen an. Tanpri eseye ankò.",
+    "confirmFirst": "Konfime imèl ou dabò, ak lyen nou te voye ba ou a, pou lye Google, GitHub oswa Microsoft.",
+    "linkedOn": "Lye nan dat {date}",
+    "notLinked": "Pa lye",
+    "link": "Lye {provider}",
+    "unlink": "Dekonekte {provider}",
+    "linkFailed": "Pa t kapab lye li. Tanpri eseye ankò.",
+    "reauthIntro": "Kont sa a pa gen modpas, kidonk konfime se ou menm nan konekte ankò. Epi fè chanjman an nan espas 5 minit.",
+    "reauthButton": "Konekte ankò ak {provider}",
+    "reauthHeld": "Ou te konekte ankò ak {provider}. Ou ka fè yon chanjman san modpas nan pwochen 5 minit yo.",
+    "reauthFirst": "Tanpri konekte ankò dabò, ak youn nan bouton ki anwo yo.",
+    "reauthFailed": "Pa t kapab kòmanse konekte ankò. Tanpri eseye ankò."
+  },
+  "apps": {
+    "title": "Aplikasyon ki konekte",
+    "lead": "Asistan yo, eskrip yo ak aplikasyon yo ki ka rive nan dosye ou yo. Wè sa chak te fè, mete tounen sa li te deplase nan Kòbèy la, epi kanpe li nenpòt lè ou vle.",
+    "listHeading": "Aplikasyon ki konekte ak jeton aksè ou yo",
+    "listLabel": "Aplikasyon ki konekte ak jeton aksè",
+    "makeToken": "Fè yon jeton aksè",
+    "none": "Anyen pa konekte ak kont ou.",
+    "loadFailed": "Aplikasyon ki konekte ou yo pa t kapab chaje. Tanpri rechaje paj la pou eseye ankò.",
+    "kindToken": "Jeton aksè",
+    "kindOauth": "Aplikasyon ki konekte",
+    "clientHost": "Adrès aplikasyon an: {host}",
+    "redirectHost": "Voye ou tounen nan: {host}",
+    "last90": "Nan dènye 90 jou yo:",
+    "nothingDone": "Li pa chanje anyen nan dènye 90 jou yo.",
+    "count": {
+      "create": "{count, plural, one {# dosye fèt} other {# dosye fèt}}",
+      "change": "{count, plural, one {# dosye chanje} other {# dosye chanje}}",
+      "trash": "{count, plural, one {# dosye deplase nan Kòbèy la} other {# dosye deplase nan Kòbèy la}}",
+      "restore": "{count, plural, one {# dosye retounen} other {# dosye retounen}}",
+      "undo": "{count, plural, one {# chanjman defèt} other {# chanjman defèt}}"
+    },
+    "action": {
+      "create": "Te fè",
+      "change": "Te chanje",
+      "trash": "Te deplase nan Kòbèy la:",
+      "restore": "Te mete tounen:",
+      "undo": "Te defèt yon chanjman nan"
+    },
+    "show": "Montre detay",
+    "hide": "Kache detay",
+    "showNamed": "Montre detay pou {name}",
+    "hideNamed": "Kache detay pou {name}",
+    "loading": "Ap chaje...",
+    "detailFailed": "Pa t kapab chaje detay yo. Tanpri eseye ankò.",
+    "movedHeading": "Deplase nan Kòbèy la",
+    "movedNone": "Anyen li te deplase pa toujou nan Kòbèy la.",
+    "putAllBack": "Mete tout tounen",
+    "activityHeading": "Sa li te fè",
+    "activityNone": "Anyen nan dènye 90 jou yo.",
+    "older": "Montre sa ki pi ansyen yo",
+    "revokeQuestion": "Revoke {name}? Li sispann mache tousuit.",
+    "revokeYes": "Wi, revoke",
+    "revokeAll": "Revoke tout",
+    "revokeAllQuestion": "{count, plural, one {Revoke # koneksyon ki toujou ap mache a?} other {Revoke tout # koneksyon ki toujou ap mache yo?}} Yo sispann mache tousuit.",
+    "revokeFailed": "Erè: pa t kapab revoke. Tanpri eseye ankò.",
+    "restoreFailed": "Erè: pa t kapab mete dosye yo tounen. Tanpri eseye ankò.",
+    "selfDescribed": "dekri tèt li",
+    "selfDescribedNote": "Li te anrejistre tèt li, kidonk non li se sèlman sa li di sou tèt li.",
+    "confirm": {
+      "heading": "Konfime anvan chanjman yo",
+      "intro": "Chwazi si yon chanjman ki soti nan yon asistan, aplikasyon oswa jeton aksè tann jiskaske ou apwouve li isit la, lè ou konekte. Anyen li mande pa chanje jiskaske ou fè sa.",
+      "off": "Pa janm mande",
+      "offHint": "Chanjman yo fèt tousuit. Chak kenbe dosye a jan li te ye a, pou ou ka defèt li, epi sa chak aplikasyon te fè montre anba a.",
+      "removals": "Mande anvan retire",
+      "removalsHintSite": "Deplase yon dosye nan Kòbèy la, retire yon materyèl nan materyèl ou genyen sou lamen yo, oswa retire yon rejis kwison nan yon resèt tann apwobasyon ou sou sit entènèt sa a.",
+      "all": "Mande anvan chak chanjman",
+      "allHint": "Chak nouvo dosye, chanjman, defèt ak retire tann apwobasyon ou sou sit entènèt sa a.",
+      "how": "Yon chanjman k ap tann gen pwòp paj pa li, ke asistan an oswa eskrip la ba ou yon lyen pou li. Li tann 30 minit, epi anyen pa chanje. Yon jeton aksè ki fèt ak \"Chanjman ki soti nan jeton sa a pa bezwen konfimasyon\" pa janm mande.",
+      "exempt": "Chanjman li yo pa bezwen konfimasyon.",
+      "saveFailed": "Erè: pa t kapab anrejistre chwa ou. Tanpri eseye ankò."
+    }
+  },
+  "connect": {
+    "title": "Konekte yon aplikasyon ak kont ou",
+    "loading": "Ap chaje...",
+    "loadFailed": "Demann sa a pou konekte yon aplikasyon pa t kapab chaje. Tanpri rechaje paj la, oswa rekòmanse nan aplikasyon an.",
+    "answerFailed": "Erè: repons ou a pa t kapab voye. Tanpri eseye ankò.",
+    "toAccount": "Ale nan kont ou",
+    "asking": "Aplikasyon sa a ap mande pou konekte ak kont Glazecalc ou a:",
+    "noName": "Yon aplikasyon san non",
+    "selfDescribed": "dekri tèt li",
+    "selfDescribedNote": "Li te anrejistre tèt li, kidonk non sa a se sèlman sa li di sou tèt li. Glazecalc pa t verifye li.",
+    "account": "Konekte kòm {email}",
+    "appAddress": "Adrès aplikasyon an",
+    "checked": "(verifye pa Glazecalc)",
+    "answerTo": "Kote repons ou a ale",
+    "ownComputer": "Pwòp òdinatè pa ou",
+    "appOnDevice": "Yon aplikasyon sou aparèy ou ki ouvri lyen {scheme}",
+    "loopbackWarning": "Aplikasyon sa a resevwa repons lan sou pwòp òdinatè pa ou. Pèmèt li sèlman si ou te kòmanse sa ou menm, sou òdinatè sa a, kounye a menm.",
+    "loopbackWriteWarning": "Li mande pou chanje dosye ou yo tou: nenpòt pwogram sou òdinatè sa a ki ranmase repons lan ta ka chanje yo lè sa a.",
+    "appSchemeWarning": "Repons lan ale nan nenpòt aplikasyon sou aparèy ou ki ouvri lyen {scheme}. Rès adrès sa a pa verifye, kidonk li ka sanble ak nenpòt sit entènèt. Pèmèt li sèlman si ou te kòmanse sa depi nan yon aplikasyon ou fè konfyans, kounye a menm.",
+    "elsewhereWarning": "Adrès aplikasyon sa a se {app}, men repons ou a ale nan {answer}. Pèmèt li sèlman si ou te atann sa.",
+    "canHeading": "Sa li ka fè",
+    "canRead": "Li resèt ou yo, kaye, materyèl, materyèl sou lamen ak paramèt.",
+    "readOnly": "Li pa ka chanje anyen.",
+    "alsoWrite": "Kite li chanje dosye mwen yo tou",
+    "writeWarning": "Lè sa a li ta ka kreye ak chanje dosye ou yo, epi deplase yo nan Kòbèy la. Chak chanjman kenbe yon vèsyon dosye a jan li te ye a, pou ou ka defèt li. Ou ka revoke li nenpòt ki lè sou Aplikasyon ki konekte.",
+    "privacy": "Sa Glazecalc kenbe sou aplikasyon ki konekte yo nan <privacy>avi konfidansyalite a</privacy>. Ou ka wè ak revoke aplikasyon ou yo sou <apps>Aplikasyon ki konekte</apps>.",
+    "allow": "Pèmèt",
+    "deny": "Pa pèmèt",
+    "sending": "Ap voye repons ou a nan aplikasyon an..."
+  },
+  "tokens": {
+    "heading": "Jeton aksè",
+    "intro": "Yon jeton aksè kite pwòp asistan IA ou oswa eskrip ou li resèt, materyèl, nòt ak rejis kwison nan kont ou, epi, si ou chwazi, chanje yo. Chak jeton sispann mache nan jou ou chwazi a, oswa kou ou revoke li.",
+    "howTo": "Kijan pou konekte yon asistan IA",
+    "seeThem": "Jeton ou yo ak aplikasyon ki konekte yo, sa chak te fè, ak Revoke sou paj Aplikasyon ki konekte a.",
+    "seeThemLink": "Ouvri Aplikasyon ki konekte",
+    "hint": "ki fini ak {hint}",
+    "readOnly": "Lekti sèlman",
+    "readWrite": "Li ak chanje",
+    "created": "fèt {date}",
+    "lastUsed": "dènye itilize {date}",
+    "neverUsed": "jamè itilize",
+    "expires": "ekspire {date}",
+    "expiredOn": "te ekspire {date}",
+    "revokedOn": "revoke {date}",
+    "revoke": "Revoke",
+    "revokeNamed": "Revoke {name}",
+    "revokeAll": "Revoke tout jeton aksè yo",
+    "revokeFailed": "Erè: pa t kapab revoke jeton an. Tanpri eseye ankò.",
+    "loadFailed": "Jeton aksè ou yo pa t kapab chaje. Tanpri rechaje paj la pou eseye ankò.",
+    "createHeading": "Fè yon jeton",
+    "name": "Non",
+    "nameHint": "Yon bagay pou rekonèt li, tankou asistan oswa òdinatè kote li ye a.",
+    "nameCheck": "Tanpri bay jeton an yon non ki gen 1 pou rive {most} karaktè.",
+    "expiry": "Sispann mache apre",
+    "days": "{count, plural, one {# jou} other {# jou}}",
+    "expiryHint": "Nou voye yon imèl ba ou 7 jou anvan yon jeton sispann mache.",
+    "expiryWriteHint": "{count, plural, one {Yon jeton ki ka chanje dosye ou yo sispann mache apre nan maksimòm # jou.} other {Yon jeton ki ka chanje dosye ou yo sispann mache apre nan maksimòm # jou.}}",
+    "confirmEmailFirst": "Anvan ou ka fè yon jeton, konfime imèl ou: ouvri lyen nou te voye nan {email}. Nou di ou nan adrès sa a lè yon jeton fèt ak anvan youn sispann mache.",
+    "resend": "Voye lyen konfimasyon an ankò",
+    "scopeNote": "Jeton an ka li dosye ou yo men li pa ka chanje yo.",
+    "scope": "Sa li ka fè",
+    "scopeWriteNote": "Jeton an ka anrejistre nouvo dosye tou, chanje yo epi deplase yo nan Kòbèy la. Chak chanjman kenbe dosye a jan li te ye a, pou ou ka defèt li, epi sa jeton an te fè sou Aplikasyon ki konekte ak nan Telechaje done mwen yo. Chwazi sa sèlman pou yon asistan oswa eskrip ou fè konfyans pou chanje dosye ou yo.",
+    "confirmStep": "Pou fè jeton an, konfime se ou menm.",
+    "create": "Fè jeton an",
+    "failed": "Erè: pa t kapab fè jeton an. Tanpri eseye ankò.",
+    "limit": "Ou gen {most} jeton aksè k ap mache, maksimòm yon kont ka genyen. Revoke youn pou fè yon lòt.",
+    "newHeading": "Kopye nouvo jeton ou a kounye a",
+    "newText": "Sa a se sèl fwa li montre. Nenpòt moun ki genyen li ka li dosye ou yo jiskaske li sispann mache, kidonk kenbe li tankou yon modpas, epi bay li sèlman bay pwòp asistan ou oswa eskrip ou.",
+    "newTextWrite": "Sa a se sèl fwa li montre. Nenpòt moun ki genyen li ka li ak chanje dosye ou yo jiskaske li sispann mache, kidonk kenbe li tankou yon modpas, epi bay li sèlman bay pwòp asistan ou oswa eskrip ou.",
+    "newLabel": "Nouvo jeton aksè ou",
+    "copy": "Kopye jeton an",
+    "copied": "Kopye.",
+    "copyFailed": "Pa t kapab kopye. Chwazi jeton an epi kopye li ou menm.",
+    "done": "Mwen kopye li",
+    "keptHeading": "Jeton aksè ou yo toujou ap mache",
+    "keptText": "{count, plural, one {Chanje modpas ou pa t kanpe jeton aksè ou a. Si ou te chanje li paske yon lòt moun te gendwa konnen li, revoke jeton an tou.} other {Chanje modpas ou pa t kanpe # jeton aksè ou yo. Si ou te chanje li paske yon lòt moun te gendwa konnen li, revoke yo tou.}}",
+    "keep": "Kenbe yo",
+    "signOutNote": "{count, plural, one {Li kanpe jeton aksè ou a tou, pou toutbon.} other {Li kanpe # jeton aksè ou yo tou, pou toutbon.}}",
+    "noConfirm": "Chanjman ki soti nan jeton sa a pa bezwen konfimasyon",
+    "noConfirmHint": "Pou yon eskrip ou fè mache ou menm. Si ou chwazi pou konfime chanjman sou Aplikasyon ki konekte, jeton sa a toujou pa janm mande. Ou ka chwazi sa sèlman kounye a, lè jeton an ap fèt."
+  },
+  "confirm": {
+    "title": "Apwouve yon chanjman",
+    "lead": "Yon aplikasyon ki konekte ak kont ou mande pou fè chanjman sa a. Anyen pa chanje jiskaske ou apwouve li.",
+    "from": "Mande pa {name}",
+    "fromToken": "yon jeton aksè",
+    "fromConnectedApp": "yon aplikasyon ki konekte",
+    "selfDescribed": "dekri tèt li",
+    "selfDescribedNote": "Li te anrejistre tèt li, kidonk non li se sèlman sa li di sou tèt li. Glazecalc pa t verifye li.",
+    "asked": "Mande {date}. Li tann jiska {time}, epi anyen pa chanje.",
+    "removal": "Sa retire yon bagay: yon dosye ale nan Kòbèy la, kote ou ka mete li tounen pandan 30 jou, oswa yon materyèl soti nan materyèl ou genyen sou lamen yo.",
+    "check": "Apwouve li sèlman si ou te mande chanjman sa a. Si ou pa t fè sa, refize li, epi revoke aplikasyon an sou Aplikasyon ki konekte.",
+    "approve": "Apwouve chanjman an",
+    "decline": "Refize",
+    "titleBefore": "Anvan aplikasyon sa a te chanje li, li te rele “{title}”.",
+    "untitled": "(san tit)",
+    "changedAgo": "{minutes, plural, =0 {Aplikasyon sa a te chanje li mwens pase yon minit de sa.} one {Aplikasyon sa a te chanje li # minit de sa.} other {Aplikasyon sa a te chanje li # minit de sa.}}",
+    "now": "Kounye a:",
+    "after": "Apre chanjman an:",
+    "showAll": "Montre tout",
+    "showLess": "Montre mwens",
+    "othersHeading": "{count, plural, one {# lòt chanjman ap tann soti nan {name}} other {# lòt chanjman ap tann soti nan {name}}}",
+    "approveAllShown": "{count, plural, one {Apwouve # chanjman ki soti nan {name}} other {Apwouve tout # chanjman ki soti nan {name}}}",
+    "declineAll": "{count, plural, one {Refize # chanjman ki soti nan {name}} other {Refize tout # chanjman ki soti nan {name}}}",
+    "decided": "Chanjman sa a te deja deside.",
+    "notFound": "Pa gen okenn chanjman k ap tann nan adrès sa a. Li te gendwa deja apwouve oswa refize, oswa li te tann plis pase 30 minit, oswa li se pou yon lòt kont.",
+    "signIn": "Konekte nan Glazecalc ak kont chanjman an ye pou li a, epi ouvri lyen sa a ankò.",
+    "signInLink": "Konekte",
+    "loadFailed": "Chanjman an pa t kapab chaje. Tanpri rechaje paj la pou eseye ankò.",
+    "failed": "Erè: pa t kapab voye repons ou a. Tanpri eseye ankò.",
+    "apps": "Wè aplikasyon ki konekte ou yo"
+  }
+}

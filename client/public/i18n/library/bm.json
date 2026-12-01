@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Fɔrimili sɛbɛn ni jate gansanw ye, i n’a fɔ {typed}: jatew bɛ jira i n’a fɔ sɛbɛnni dugumata, {shown}. Walasa ka fɔrimili yɔrɔw nɔrɔ ɲɔgɔn na, i n’a fɔ {joined}, nin pɛɛn kɔpi:",
+    "relatedTo": "Kun bɛ ni min ye",
+    "notes": "Kɔrɔsili sɛbɛnw",
+    "loi": "Girinya bɔlen jɛnili la (LOI), %",
+    "molecularWeight": "Fɔrimili kɛnɛ mole girinya (a bɛ kɛ dɔrɔn ni LOI lankolon don)",
+    "formulaHeading": "Fɔrimili, jɛnilen",
+    "oxideSelection": "Oxide",
+    "noOxide": "foyi",
+    "addOxide": "Oxide fara lisiti kan",
+    "formulaIn": "Nin fɔrimili bɛ",
+    "percent": "Kɛmɛsarada (percent)",
+    "molecular": "Mole (unity)",
+    "amount": "hakɛ",
+    "removeOxide": "A bɔ",
+    "removeOxideName": "{oxide} bɔ fɔrimili kɔnɔ",
+    "save": "A mara",
+    "elements": "Fɛnw",
+    "removeNote": "Glaze kɛcogo maralenw b’u yɛrɛ kɔpi mara, o la u tɛna falen.",
+    "saveFailed": "Fili: ɲinini ma se ka kɛ sɛrivɛri ma."
+  },
+  "material": {
+    "title": "Baarakɛminɛnw",
+    "lead": "I yɛrɛ baarakɛminɛn kɛnɛw, minnu donna i n’a fɔ simi fɔrimili walima oxide sɛgɛsɛgɛli.",
+    "newHeading": "Baarakɛminɛn dɔ fara a kan",
+    "name": "Tɔgɔ",
+    "rawFormula": "Fɔrimili kɛnɛ",
+    "weightsNote": "Girinya suma ni girinya jɛnilen bɛ jatebɔ ka bɔ fɔrimili ni LOI la ni i y’a mara.",
+    "mineHeading": "N ka baarakɛminɛnw",
+    "none": "Foyi tɛ fɔlɔ. Baarakɛminɛn minnu i b’u fara duguma, olu bɛ se ka don i ka glaze kɛcogow kɔnɔ, gansanw kɛrɛ fɛ.",
+    "rawFormulaColumn": "Fɔrimili kɛnɛ",
+    "standardHeading": "Baarakɛminɛn gansanw",
+    "fetchFailed": "Fili kɛra baarakɛminɛnw kunnafoniw sɔrɔli la.",
+    "standardFetchFailed": "Fili kɛra baarakɛminɛn gansanw kunnafoniw sɔrɔli la.",
+    "saved": "A ɲɛna. Baarakɛminɛn farala kunnafonimara kan."
+  },
+  "additive": {
+    "title": "Fɛn faralenw ni kulɛridilaw",
+    "lead": "Kulɛridilaw ni opacifierw minnu bɛ sumana kɛcogo ju san fɛ, i n’a fɔ cobalt walima tin oxide. Glaze kɛcogo bɛ se k’u to kɛnɛma unity fɔrimili la walima k’u jate a kɔnɔ.",
+    "newHeading": "Fɛn faralen walima kulɛridila dɔ fara a kan",
+    "name": "Tɔgɔ",
+    "formulaAsSold": "Fɔrimili, i n’a fɔ a bɛ feere cogo min na",
+    "noChemistry": "Oxide sɛgɛsɛgɛli t’a la, i n’a fɔ izini kulɛri labɛnnen: a to kɛnɛma unity fɔrimili la",
+    "firedNote": "A bɛ min di glaze ma jɛnili kɔ, o sɛbɛn: cobalt oxide finman, {asSold}, ye {fired} ye ni {loi}% LOI ye. Glaze kɛcogo bɛ se k’a jate unity fɔrimili kɔnɔ o kɔ.",
+    "mineHeading": "N ka fɛn faralenw ni kulɛridilaw",
+    "none": "Foyi tɛ fɔlɔ. Fɛn faralen minnu i b’u fara duguma, olu bɛ se ka don i ka glaze kɛcogow kɔnɔ, gansanw kɛrɛ fɛ.",
+    "standardHeading": "Fɛn faralen gansanw",
+    "fetchFailed": "Fili kɛra fɛn faralenw kunnafoniw sɔrɔli la.",
+    "standardFetchFailed": "Fili kɛra fɛn faralen gansanw kunnafoniw sɔrɔli la.",
+    "saved": "A ɲɛna. Fɛn faralen farala kunnafonimara kan."
+  }
+}

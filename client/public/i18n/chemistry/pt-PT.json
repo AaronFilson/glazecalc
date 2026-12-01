@@ -19,5 +19,11 @@
   "bad-formula": "Não foi possível interpretar a fórmula {formula}",
   "analysis-total": "A análise de {material} soma {total}%, incluindo a PF; esperava-se cerca de 100%.",
   "stored-equivalent": "O peso equivalente guardado de {material} não corresponde à sua fórmula e PF; em vez dele, foram usadas a fórmula e a PF.",
-  "trace-flux": "A receita contém apenas vestígios de óxidos fundentes, por isso a fórmula de Seger (UMF) não é significativa."
+  "trace-flux": "A receita contém apenas vestígios de óxidos fundentes, por isso a fórmula de Seger (UMF) não é significativa.",
+  "body-expansion-quartz": "A dilatação ({expansion} × 10⁻⁶/°C) conta cada óxido como vidro. Uma pasta cerâmica mantém parte da sua sílica como quartzo e pode formar cristobalite, que dilatam muito mais, pelo que a sua dilatação real é superior: compare pastas com ela, mas teste o ajuste do vidrado.",
+  "body-unclassified-materials": "As matérias-primas não classificadas ({materials}) contam como não plásticas até lhes ser atribuída uma classe de matéria-prima.",
+  "body-porcelain-low-silica": "Porcelanas com menos de cerca de {min}% de sílica adicionada ({silica}%) têm tendência a fendilhar os vidrados; teste o ajuste do vidrado.",
+  "body-drying-shrinkage-high": "A retração na secagem ({shrinkage}%) é superior a {max}%, onde aumenta o risco de fendas e empenamento.",
+  "body-casting-plastic-range": "A proporção de argila plástica ({plastic}%) está fora da janela habitual de {low}–{high}% para barbotina de enchimento.",
+  "body-casting-bentonite-high": "O plastificante expansivo ({plasticizer}%) excede {max}%, o que pode tornar a barbotina de enchimento tixotrópica e lenta a escorrer."
 }

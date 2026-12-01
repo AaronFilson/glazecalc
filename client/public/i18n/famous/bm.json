@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Nin ɲɛ fan dɔw ma bayɛlɛma fɔlɔ, o la u bɛ jira Angilɛkan na.",
+  "index": {
+    "crumb": "Glaze tɔgɔbɔlenw",
+    "title": "Glaze tɔgɔbɔlenw",
+    "lead": "Glaze minnu dɔnnen bɛ diɲɛ fan bɛɛ, u kelen-kelen bɛɛ bɛ bɔ a sigiyɔrɔ baarakɛminɛn kɔrɔw la, ni a ka unity fɔrimili ye ani sigicogo dɔ ka bɔ baarakɛminɛnw na minnu bɛ feere i ka yɔrɔ la.",
+    "listHeading": "Glazew",
+    "more": "Glaze wɛrɛw bɛ na: kelen-kelen bɛɛ bɛ fara a kan ni a kɛcogo n’a baarakɛminɛnw sigilen bɛ sɛbɛn saba kalanlenw kan a dɔgɔyalenba la."
+  },
+  "glaze": {
+    "lead": "Glaze tɔgɔbɔlen dɔ ({native}): a kɛcogo kɔrɔ walima a sɛgɛsɛgɛli, a jɛnili, ani sigicogo dɔ ka bɔ baarakɛminɛnw na minnu bɛ feere i ka yɔrɔ la.",
+    "aboutHeading": "{name} ko la",
+    "nativeName": "Sigiyɔrɔ tɔgɔ",
+    "origin": "Yɔrɔ",
+    "period": "Waati",
+    "firing": "Jɛnili",
+    "cone": "cone {cone}",
+    "historyOnly": "Tariku dɔrɔn: nin glaze dilanna ni lead (Pb) ye. A sɛgɛsɛgɛli jiralen bɛ i n’a fɔ tariku, a tɛ i n’a fɔ kɛcogo min bɛ ɲagami. Sigicogo min bɛ duguma, o ye glaze wɛrɛ ye, lead (Pb) tɛ min na.",
+    "recipeHeading": "Kɛcogo kɔrɔ",
+    "material": "Baarakɛminɛn",
+    "amount": "Hakɛ",
+    "unityHeading": "Unity fɔrimili",
+    "analysisHeading": "Tariku sɛgɛsɛgɛli",
+    "oxide": "Oxide",
+    "percent": "Girinya %",
+    "useHeading": "A kɔrɔbɔ",
+    "open": "Nin kɛcogo dayɛlɛn",
+    "openLeadFree": "Sigicogo lead-ntan dayɛlɛn",
+    "leadFreeTitle": "{name} sugu, lead-ntan",
+    "allLink": "Glaze tɔgɔbɔlen bɛɛ",
+    "safetyHeading": "Lafiya",
+    "safeMixing": "Ɲagami kɛcogo lafiyalen ni fiɲɛdilali",
+    "firingGuide": "Kiln jɛnili",
+    "makingGuide": "Glaze bɛ dilan cogo di",
+    "sourcesHeading": "Sɛbɛn bolow",
+    "link": "Dayɛlɛn",
+    "opened": "kalanna {date}"
+  },
+  "local": {
+    "heading": "Ni i ka sigiyɔrɔ baarakɛminɛnw ye",
+    "leadFreeHeading": "Sigicogo lead-ntan",
+    "intro": "Kɛcogo kɔrɔ ka unity fɔrimili, min dilanna baarakɛminɛn gansanw na minnu bɛ feere i ka sannikɛyɔrɔ la. Yɔrɔ sugandi i bɛ sanni kɛ min na walasa k’a ye.",
+    "region": "I bɛ baarakɛminɛnw san yɔrɔ min na",
+    "proposal": "Laɲini yɛrɛ baarakɛminɛnw",
+    "pick": "Sugandi…",
+    "untested": "Jatebɔlen, a ma kɔrɔbɔ jɛnili la fɔlɔ.",
+    "testFirst": "Kɔrɔbɔli bɔgɔkuruw jɛni sani i k’a kɛ bɔgɔminɛn o bɔgɔminɛn kan, ani dumuni da yɔrɔ sɛgɛsɛgɛ nɛgɛ bɔli ji la (leaching) ko la.",
+    "untestedNote": "Jatebɔlen, a ma kɔrɔbɔ jɛnili la fɔlɔ: kɔrɔbɔli bɔgɔkuruw jɛni sani baara.",
+    "close": "A bɛ surunya laɲini fɔrimili la.",
+    "fair": "A bɛ surunya laɲini fɔrimili la dɔɔnin.",
+    "poor": "Nin baarakɛminɛnw tɛ se ka surunya laɲini fɔrimili la.",
+    "none": "Baarakɛminɛn minnu bɛ feere yen, olu tɛ se k’a dilan.",
+    "choose": "Yɔrɔ sugandi i bɛ baarakɛminɛnw san min na walasa k’a ye a dilannen bɛ minnu na minnu bɛ feere yen."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "cɛmancɛ",
+    "wood": "yiri jɛnili",
+    "salt": "kɔgɔ jɛnili",
+    "soda": "soda jɛnili"
+  }
+}

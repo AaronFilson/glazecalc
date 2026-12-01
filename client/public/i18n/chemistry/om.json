@@ -28,5 +28,11 @@
   "colorant-flux": "Oksaayidoonni halluu kennan ({oxides}) irra caalaa flux waan ta’aniif, foormulaan unity isaan irratti hundaa’ee safarama; qophiiwwan halluun itti baay’atu biroo qofa waliin walbira qabaa, daangaa glaze idilee waliin miti.",
   "silica-high": "Foormulaan unity SiO₂ {silica} qaba, glaze tiif baay’ee ol’aanaadha: qophiin gubinsa baay’ee hoo’aa tiif ta’uu danda’a, flux xiqqaa qaba, ykn glaze miti.",
   "loi-molecular-weight": "LOI meeshaa {material} ({loi}%) ulfaatina molakiyuulaa isaa, kan {implied}% kennu wajjin wal hin simu; LOI tu fayyadamame.",
-  "molecular-weight-low": "Ulfaatinni molakiyuulaa meeshaa {material} ({molecularWeight}) ulfaatina oksaayidoota gubaman ({firedWeight}) irraa gadi waan ta’eef LOI hin kennu: foormulaa fi ulfaatina molakiyuulaa mirkaneeffadhaa."
+  "molecular-weight-low": "Ulfaatinni molakiyuulaa meeshaa {material} ({molecularWeight}) ulfaatina oksaayidoota gubaman ({firedWeight}) irraa gadi waan ta’eef LOI hin kennu: foormulaa fi ulfaatina molakiyuulaa mirkaneeffadhaa.",
+  "body-expansion-quartz": "Babal’inni hoo’aa ({expansion} × 10⁻⁶/°C) oksaayidii hunda akka fuulleetti lakkaa’a. Qaamni suphee silica isaa keessaa tokko tokko akka quartz tti qabata, akkasumas cristobalite kan baay’ee caalaatti babal’atu guddisuu danda’a, kanaaf babal’inni isaa inni dhugaa ol’aanaadha: qaama suphee isaan walbira qabaa, garuu walsimannaa glaze qoraa.",
+  "body-unclassified-materials": "Meeshaaleen hin ramadamne ({materials}) hanga gosti meeshaa kennamuufitti akka hin bocaamneetti (non-plastic) lakkaa’amu.",
+  "body-porcelain-low-silica": "Porcelain silica dabalataa gara {min}% gadi qabu ({silica}%) glaze irratti crazing uumuu baay’ata; walsimannaa glaze qoraa.",
+  "body-drying-shrinkage-high": "Shuntuuruun goguu ({shrinkage}%) {max}% ol yoo ta’u, bakka sanatti carraan dhoohinsaa fi micciiramuu ni dabala.",
+  "body-casting-plastic-range": "Qoodni suphee bocaamu ({plastic}%) daangaa slip dhangala’aa idilee {low}–{high}% tiin ala jira.",
+  "body-casting-bentonite-high": "Laaffisaan dhiita’u ({plasticizer}%) {max}% caala, kunis slip dhangala’aa thixotropic gochuu fi dhangala’uun isaa akka turu gochuu danda’a."
 }

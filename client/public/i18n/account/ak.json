@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Kɔ mu",
+    "keepHeading": "Kora w’adwuma",
+    "signUpHeading": "Bue w’akawnt",
+    "signInLead": "Akwaaba bio ba wo glaze nwoma mu.",
+    "keepLead": "Kora biribiara a woyɛeɛ sɛ {name}: fa w’email ne password ka ho. Ɛkɔ so yɛ kwa.",
+    "signUpLead": "Ɛyɛ kwa. Wɔkora wo recipe ahodoɔ, nneɛma ne nsɛm wɔ kokoam ma w’akawnt.",
+    "trialNote": "Wowɔ akawnt dada? Sɛ wokɔ mu a, deɛ woyɛeɛ sɛ {name} bɛba mu. Woyɛ foforɔ wɔ ha? <signup>Bue akawnt</signup> na kora no mmom.",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "Anyɛ yie koraa no atwerɛdeɛ 8.",
+    "confirmation": "Si password so dua",
+    "keepSignedIn": "Ma me ntena mu wɔ afidie yi so",
+    "passwordMissing": "Hyɛ wo password mu.",
+    "createAccount": "Bue akawnt",
+    "signIn": "Kɔ mu",
+    "haveAccount": "Wowɔ akawnt dada? <signin>Kɔ mu</signin>",
+    "privacy": "W’email ne deɛ wosie no, wɔde di dwuma de hwɛ w’akawnt so nko ara, na wɔkora wɔ Amazon Web Services wɔ US. <privacy>Sɛdeɛ Glazecalc hwɛ wo nkrataa so</privacy>",
+    "terms": "Sɛ wobue akawnt a, wopene <terms>Nhyehyɛeɛ ne mmara</terms> so.",
+    "dataNotice": "Glazecalc yɛ adwuma a ɛyɛ kwa na ɛbue hɔ ma obiara, na wɔkora akawnt ahodoɔ wɔ servers so wɔ United States. Wobɛtumi akenkan akwankyerɛ no na woasɔ nkontabuo afidie no ahwɛ a akawnt nni mu, anaa woayɛ w’ankasa deɛ. Sɛ wobɛbue akawnt wɔ ha anaa no yɛ w’ankasa gyinaeɛ, na adwuma no nni asɛdeɛ biara wɔ ho. <where>Faako a wɔkora w’akawnt, ne wo paw</where>",
+    "forgot": "Wo werɛ afiri wo password? Sesa no",
+    "newHere": "Woyɛ foforɔ wɔ ha? <signup>Bue akawnt kwa</signup>",
+    "signUpFailed": "Mfomsoɔ: antumi ambue akawnt no.",
+    "signInFailed": "Mfomsoɔ: antumi ankɔ mu.",
+    "or": "anaa",
+    "passkeySignIn": "Fa passkey kɔ mu",
+    "passkeyHint": "Passkey de wo nsateaa, anim anaa screen lock di dwuma sɛ password ananmusi. Fa baako ka ho wɔ w’akawnt kratafa so."
+  },
+  "secondStep": {
+    "heading": "Anammɔn-mmienu kɔ-mu",
+    "signingInAs": "Wo password no yɛ nokware. Anammɔn baako aka na woakɔ mu sɛ {email}.",
+    "leadCode": "Bue w’authenticator app na hyɛ code a ɛkyerɛ ma Glazecalc no mu.",
+    "leadPasskey": "Fa wo passkey wie kɔ-mu no.",
+    "leadRecovery": "Hyɛ recovery codes a wosiee bere a wosɔɔ anammɔn-mmienu kɔ-mu no mu baako mu. Code biara yɛ adwuma prɛko pɛ.",
+    "code": "Code firi w’authenticator app mu",
+    "codeHint": "Nɔma {digits}. Code foforɔ ba simmafa (seconds 30) biara.",
+    "codeFormat": "Hyɛ nɔma {digits} code firi w’authenticator app mu.",
+    "recoveryCode": "Recovery code",
+    "recoveryHint": "Ɛte sɛ abcde-12345.",
+    "recoveryMissing": "Hyɛ wo recovery codes no mu baako mu.",
+    "finish": "Wie kɔ-mu",
+    "usePasskey": "Fa passkey di dwuma",
+    "noPasskeysHere": "Browser yi ntumi mfa passkeys nni dwuma. Fa kwan foforɔ wɔ aseɛ ha, anaa kɔ mu wɔ afidie a ɛtumi so.",
+    "useRecovery": "Fa recovery code di dwuma mmom",
+    "useApp": "Fa w’authenticator app di dwuma mmom",
+    "startOver": "Hyɛ aseɛ foforɔ",
+    "reloadNote": "Anammɔn yi twɛn simma {minutes}. Sɛ wofiri kratafa yi so anaa wobue no bio a, ɛbɛhia sɛ wohyɛ wo password mu bio.",
+    "expired": "Kɔ-mu no kyɛɛ dodo. Yɛsrɛ sɛ hyɛ wo password mu bio."
+  },
+  "passkey": {
+    "cancelled": "Wɔammfa passkey no anni dwuma: wɔgyaee adesrɛdeɛ no anaa ne berɛ twaam, anaa afidie yi nni passkey ma Glazecalc. Yɛsrɛ sɛ sɔ hwɛ bio, anaa fa kwan foforɔ so.",
+    "registered": "Passkey yi wɔ w’akawnt so dada.",
+    "browserFailed": "Browser yi antumi ammfa passkey no anni dwuma. Yɛsrɛ sɛ sɔ hwɛ bio, anaa fa kwan foforɔ so."
+  },
+  "forgot": {
+    "heading": "Sesa wo password",
+    "checkInbox": "Hwɛ wo inbox ne junk folder mu. Sɛ biribiara amma a, hwɛ address no mu na bisa bio.",
+    "intro": "Hyɛ email ma w’akawnt no mu, na yɛbɛsoma link abrɛ wo ma woapaw password foforɔ.",
+    "email": "Email:",
+    "send": "Soma nsesaeɛ link",
+    "back": "San kɔ kɔ-mu",
+    "failed": "Mfomsoɔ: antumi ansoma nsesaeɛ email no. Yɛsrɛ sɛ sɔ hwɛ bio."
+  },
+  "reset": {
+    "heading": "Paw password foforɔ",
+    "signIn": "Kɔ mu",
+    "incomplete": "Kratafa yi hia link firi password nsesaeɛ email mu, na yei nwieeɛ.",
+    "askAgain": "Bisa link foforɔ",
+    "password": "Password foforɔ:",
+    "confirmation": "Si password foforɔ so dua:",
+    "save": "Sie password foforɔ",
+    "hint": "Anyɛ yie koraa no atwerɛdeɛ 8. Afidie biara a ɛwɔ akawnt yi mu bɛfiri mu.",
+    "failed": "Mfomsoɔ: antumi ansesa password no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "secondStep": "Sɛ w’akawnt de anammɔn-mmienu kɔ-mu di dwuma a, wobɛda so ahia w’authenticator app, passkey anaa recovery code na woakɔ mu."
+  },
+  "account": {
+    "trialTitle": "Wo nsɔhwɛ",
+    "trialLead": "Woresɔ Glazecalc ahwɛ sɛ {name}.",
+    "keepHeading": "Kora w’adwuma",
+    "keepText": "Wɔbɛyi nsɔhwɛ yi ne biribiara a ɛwɔ mu afiri hɔ wɔ {date}. Bue akawnt kwa na kora wɔn: wo recipe ahodoɔ, nneɛma ne nsɛm tena hɔ sɛdeɛ ɛteɛ, na {name} tena hɔ sɛ wo din a ɛda adi.",
+    "createAccount": "Bue akawnt",
+    "title": "W’akawnt",
+    "signedInAs": "Wokɔ mu sɛ {email}.",
+    "contents": "Wɔ kratafa yi so",
+    "changeHeading": "Sesa wo password",
+    "current": "Seesei password",
+    "currentMissing": "Hyɛ wo seesei password mu.",
+    "password": "Password foforɔ",
+    "passwordHint": "Anyɛ yie koraa no atwerɛdeɛ 8. Afidie foforɔ a ɛwɔ akawnt yi mu bɛfiri mu.",
+    "confirmation": "Si password foforɔ so dua",
+    "change": "Sesa password",
+    "changeFailed": "Mfomsoɔ: antumi ansesa password no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "deleteHeading": "Pepa w’akawnt",
+    "deleteText": "Yei yi w’akawnt ne biribiara a wosieeɛ firi hɔ: recipe ahodoɔ, nneɛma, nneɛma nka-ho, nsɛm, ogya-hye nkrataa ne afotusɛm. Yɛrentumi nsan mfa mma.",
+    "deletePassword": "Wo password, sɛ adanseɛ",
+    "deletePasswordMissing": "Hyɛ wo password mu sɛ adanseɛ.",
+    "delete": "Pepa m’akawnt",
+    "deleteFailed": "Mfomsoɔ: antumi ampepa akawnt no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "unverifiedHeading": "Si w’email so dua",
+    "unverifiedText": "Yɛsomaa link kɔɔ {email} bere a wobuee akawnt yi. Bue no na si so dua sɛ address no yɛ wo deɛ. Kɔsi saa bere no yɛsoma email kɔ hɔ bere a wobisa nko ara, te sɛ password nsesaeɛ.",
+    "resend": "Soma link no bio",
+    "resendFailed": "Mfomsoɔ: antumi ansoma link no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "emailHeading": "Sesa w’email",
+    "emailText": "Yɛsoma link kɔ address foforɔ no so, na w’email sesa bere a wobue no. Yɛbɔ wo seesei address no nso amanneɛ. Afidie biara a ɛwɔ akawnt yi mu bɛfiri mu.",
+    "newEmail": "Email foforɔ",
+    "emailPassword": "Wo password, sɛ adanseɛ",
+    "emailSend": "Soma link no",
+    "emailFailed": "Mfomsoɔ: antumi ansoma link no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "signOutHeading": "Firi mu wɔ mmeaemmeae nyinaa",
+    "signOutText": "Ɛyi wo firi mu wɔ afidie biara so, yei ka ho, na ɛgyina w’access tokens ne wo share links. Fa di dwuma sɛ afidie bi yeraeɛ anaa wosusu sɛ obi foforɔ wɔ wo kɔ-mu nkrataa.",
+    "signOutButton": "Firi mu wɔ mmeaemmeae nyinaa",
+    "signOutFailed": "Mfomsoɔ: antumi amfiri mu. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "confirmStep": "Anammɔn-mmienu kɔ-mu sɔ, enti si so dua sɛ ɛyɛ wo: wo password ne anammɔn a ɛtɔ so mmienu."
+  },
+  "mfa": {
+    "heading": "Anammɔn-mmienu kɔ-mu",
+    "intro": "Bisa anammɔn a ɛtɔ so mmienu bere a worekɔ mu, ka wo password ho: code firi authenticator app mu, anaa passkey. Afei obi a ɔbɛhunu wo password no da so ara rentumi nhyɛne mu.",
+    "loadFailed": "Antumi ambue w’anammɔn-mmienu kɔ-mu. Yɛsrɛ sɛ bue kratafa no bio.",
+    "on": "Anammɔn-mmienu kɔ-mu sɔ.",
+    "onText": "Wode wo password ne anammɔn a ɛtɔ so mmienu na ɛkɔ mu, anaa passkey nko ara.",
+    "off": "Anammɔn-mmienu kɔ-mu adum.",
+    "badgeOn": "Ɛsɔ",
+    "badgeOff": "Adum",
+    "offText": "Sɛ wobɛsɔ a, hyehyɛ authenticator app anaa fa passkey ka ho.",
+    "confirmEmailFirst": "Si w’email so dua kane, wɔ atifi ha. Yɛde ka wo kɔ-mu nsesaeɛ ho asɛm kyerɛ wo, na ɛboa sɛ w’anammɔn a ɛtɔ so mmienu yera a.",
+    "appHeading": "Authenticator app",
+    "appText": "App bi a ɛwɔ wo fon so anaa wo password manager mu kyerɛ code foforɔ simmafa (seconds 30) biara, sɛ wobɛhyɛ mu bere a worekɔ mu.",
+    "addApp": "Hyehyɛ authenticator app",
+    "removeApp": "Yi authenticator app no firi mu",
+    "added": "Wɔde kaa ho wɔ {date}.",
+    "lastUsed": "Wɔtwaa toɔ de dii dwuma wɔ {date}.",
+    "notUsed": "Wɔnnya mmfaa nnii dwuma.",
+    "passkeysHeading": "Passkeys",
+    "passkeysText": "Passkey de wo nsateaa, anim anaa screen lock ma wokɔ mu, wɔ afidie yi anaa wo fon so. Ɛbɛtumi ayɛ w’anammɔn a ɛtɔ so mmienu, anaa ɛno ara de wo akɔ mu, a wo password nni mu.",
+    "noPasskeysHere": "Browser yi ntumi nyɛ anaa mfa passkeys nni dwuma. Sɔ browser anaa afidie foforɔ hwɛ.",
+    "addPasskey": "Fa passkey ka ho",
+    "removePasskey": "Yi passkey no firi mu",
+    "rename": "Sesa din",
+    "remove": "Yi firi mu",
+    "renameLabel": "Din foforɔ ma “{name}”",
+    "saveName": "Sie din no",
+    "name": "Din ma passkey no",
+    "nameHint": "Sɛnea wobɛtumi ahunu wo passkeys mu nsonsonoeɛ, te sɛ “Laptop” anaa “Fon”.",
+    "nameCheck": "Ma passkey no din a ɛwɔ atwerɛdeɛ 1 kɔsi {most}.",
+    "passkeyLimit": "Wowɔ passkeys {most}, dodow a ɛsɛ sɛ akawnt biara nya. Yi baako firi mu na fa foforɔ ka ho.",
+    "codesTitle": "Recovery codes",
+    "codesLeft": "{count, plural, one {Recovery codes # wɔ {total} mu na aka.} other {Recovery codes # wɔ {total} mu na aka.}} Sɛ wontumi mfa w’app anaa passkey nni dwuma a, code bi ma wokɔ mu mmom. Code biara yɛ adwuma prɛko pɛ.",
+    "codesLow": "Yɛ codes foforɔ ntɛm. Sɛ ɛsa na w’app ne passkeys yera a, worentumi nkɔ mu.",
+    "newCodes": "Yɛ recovery codes foforɔ",
+    "offHeading": "Ne dum",
+    "offWhat": "Anammɔn-mmienu kɔ-mu kɔ so sɔ bere a wowɔ authenticator app anaa passkey. Sɛ woyi deɛ ɛtwa toɔ no firi mu a, ɛdum, na afei:",
+    "offPassword": "Kɔ-mu hia wo password nko ara, enti obiara a ɔbɛhunu no bɛtumi akɔ mu.",
+    "offCodes": "Wo recovery codes gyae adwuma.",
+    "offSignOut": "Afidie foforɔ biara a ɛwɔ w’akawnt mu no firi mu. Yei kɔ so tena mu.",
+    "offEmail": "Yɛsoma email brɛ wo sɛ wɔadum.",
+    "offRemoveApp": "Dum anammɔn-mmienu kɔ-mu (ɛyi app no firi mu)",
+    "offRemoveAppFirst": "Yi app no firi mu, na hyɛ aseɛ dum no",
+    "offPasskeys": "{count, plural, =1 {Sɛ wobɛdum a, yi wo passkey firi Passkeys ase, wɔ atifi ha.} one {Sɛ wobɛdum a, yi wo passkeys # firi Passkeys ase, wɔ atifi ha.} other {Sɛ wobɛdum a, yi wo passkeys # firi Passkeys ase, wɔ atifi ha.}}",
+    "offPasskeysToo": "{count, plural, =1 {Wowɔ passkey baako nso: yi no firi Passkeys ase, wɔ atifi ha, ne app no nso.} one {Wowɔ passkeys # nso: yi wɔn firi Passkeys ase, wɔ atifi ha, ne app no nso.} other {Wowɔ passkeys # nso: yi wɔn firi Passkeys ase, wɔ atifi ha, ne app no nso.}}",
+    "addAppText": "Sɛ wobɛhyehyɛ authenticator app a, di kan si so dua sɛ ɛyɛ wo.",
+    "removeAppText": "Sɛ wobɛyi authenticator app no afiri mu a, si so dua sɛ ɛyɛ wo.",
+    "addPasskeyText": "To passkey no din na si so dua sɛ ɛyɛ wo. Afei wo browser bɛbisa wo sɛ yɛ passkey no.",
+    "removePasskeyText": "Sɛ wobɛyi passkey “{name}” afiri mu a, si so dua sɛ ɛyɛ wo.",
+    "newCodesText": "Codes foforɔ si wo dedeɛ no ananmu, a ɛgyae adwuma. Si so dua sɛ ɛyɛ wo.",
+    "lastFactor": "Yei ne w’anammɔn a ɛtɔ so mmienu a ɛtwa toɔ, enti anammɔn-mmienu kɔ-mu dum na wo recovery codes gyae adwuma.",
+    "continue": "Toa so",
+    "cancel": "Gyae",
+    "password": "Wo password",
+    "factorLegend": "Ne w’anammɔn a ɛtɔ so mmienu",
+    "passkeyNext": "Wo browser bɛbisa wo passkey bere a wotoa so no.",
+    "passkeyReadyText": "Yɛda wo ase. Seesei yɛ passkey “{name}”: sɛ womia button no so a, wo browser bɛbisa wo nsateaa, anim anaa screen lock, anaa wo fon. Sɛ anyɛ adwuma a, wobɛtumi asɔ ahwɛ bio simma {minutes} a wonnsan nnsi so dua bio.",
+    "passkeyCreate": "Seesei fa passkey no ka ho",
+    "useApp": "Fa w’authenticator app di dwuma mmom",
+    "usePasskey": "Fa passkey di dwuma mmom",
+    "useRecovery": "Fa recovery code di dwuma mmom",
+    "failed": "Mfomsoɔ: antumi anyɛ nsakraeɛ no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "setupHeading": "Hyehyɛ w’authenticator app",
+    "setupOpen": "Bue w’authenticator app na paw sɛ wobɛfa akawnt aka ho.",
+    "setupScan": "Fa app no scan QR code yi, anaa twerɛ key no mu.",
+    "setupTap": "Mia button no so na fa Glazecalc ka authenticator app anaa password manager ho wɔ fon yi so.",
+    "showQr": "Kyerɛ QR code no, na hyehyɛ no wɔ afidie foforɔ so",
+    "setupScanOther": "Fa authenticator app a ɛwɔ afidie foforɔ no so scan no.",
+    "qrAlt": "QR code ma Glazecalc a wɔde ka authenticator app ho",
+    "key": "Key",
+    "copyKey": "Fa key no",
+    "openInApp": "Fa ka authenticator app ho wɔ afidie yi so",
+    "clipboardNote": "Nsɛm a woafa bɛtumi atena wo clipboard abakɔsɛm mu na akɔ w’afidie foforɔ so. Fa gu wo password manager mu tẽẽ, na afei pepa wo clipboard abakɔsɛm.",
+    "setupCode": "Hyɛ nɔma {digits} code a app no kyerɛ ma Glazecalc seesei mu",
+    "setupFinish": "Wie nhyehyɛeɛ no",
+    "codesHeading": "Wo recovery codes",
+    "codesText": "Sie yeinom wɔ baabi a ahobammɔ wɔ, te sɛ wo password manager mu, anaa printi wɔn na sie ka wo nkrataa ho. Sɛ wontumi mfa w’app anaa passkey nni dwuma a, code ma wokɔ mu mmom. Code biara yɛ adwuma prɛko pɛ. Wɔkyerɛ wɔn seesei nko ara.",
+    "print": "Printi codes no",
+    "printNote": "Code biara yɛ adwuma prɛko pɛ. Sie kratafa yi wɔ baabi a ahobammɔ wɔ.",
+    "download": "Twe no sɛ text file",
+    "copy": "Fa codes no",
+    "copied": "Wɔafa.",
+    "copyFailed": "Antumi amfa. Yɛsrɛ sɛ paw nsɛm no na fa.",
+    "saved": "Masie wɔn",
+    "fileTitle": "Glazecalc recovery codes ma {email}",
+    "fileNote": "Code biara yɛ adwuma prɛko pɛ. Sie file yi wɔ baabi a ahobammɔ wɔ."
+  },
+  "export": {
+    "heading": "Twe me nkrataa",
+    "text": "Sie biribiara a w’akawnt kura bi sɛ file baako: wo ho nsɛm, nhyehyɛeɛ, nneɛma a ɛwɔ wo nsa mu, recipe ahodoɔ, nneɛma, nneɛma nka-ho, nsɛm, ogya-hye nkrataa, afotusɛm ne bola so. Wo password nka ho. Sie file no wɔ kokoam baabi, efiri sɛ ɛkura deɛ wosiee nyinaa.",
+    "json": "Twe biribiara (JSON)",
+    "csvText": "Anaa sie spreadsheet ma wo recipe ahodoɔ nko ara anaa w’ankasa nneɛma nko ara, na bue wɔ Excel, Numbers anaa Sheets mu.",
+    "recipes": "Recipe ahodoɔ (CSV)",
+    "materials": "Nneɛma (CSV)"
+  },
+  "import": {
+    "heading": "Fa me nkrataa bra mu",
+    "text": "Fa nkrataa firi Glazecalc data file mu (JSON file a ɛfiri Twe me nkrataa mu) bra akawnt yi mu: firi akawnt foforɔ mu, anaa deɛ wosiee bi. Wohwɛ deɛ ɛkura ansa na wɔde biribiara aka ho.",
+    "never": "Nkrataa nko ara na wɔde ba mu, na sɛ wopaw a, nhyehyɛeɛ, boɔ ne nneɛma a ɛwɔ wo nsa mu. Ɛmfa akawnt no, n’email, kɔ-mu akwan, access tokens, share links, abakɔsɛm anaa bola so mma da.",
+    "choose": "Paw Glazecalc data file (.json)",
+    "tooBig": "File yi so kyɛn 20 MB, dodow a ɔba-mu baako bɛtumi afa.",
+    "notJson": "Wontumi nkenkan file yi. Yɛsrɛ sɛ paw JSON file firi Twe me nkrataa mu.",
+    "previewFailed": "Antumi ankenkan file yi. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "previewHeading": "Deɛ file yi kura",
+    "row": "{what}: {new} a wɔde bɛka ho, {identical} wɔ ha dada (wɔagya), {similar} wɔ din koro ne wo deɛ bi",
+    "kinds": {
+      "recipes": "{count, plural, one {recipe #} other {recipe ahodoɔ #}}",
+      "materials": "{count, plural, one {adeɛ #} other {nneɛma #}}",
+      "additives": "{count, plural, one {adeɛ nka-ho #} other {nneɛma nka-ho #}}",
+      "firing": "{count, plural, one {ogya-hye krataa #} other {ogya-hye nkrataa #}}",
+      "notes": "{count, plural, one {adwuma nwoma nsɛm #} other {adwuma nwoma nsɛm #}}",
+      "advice": "{count, plural, one {afotusɛm #} other {afotusɛm #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {Adeɛ # bɔ adeɛ bi a ɛnni file no mu din. Ɛkora ne nhwehwɛmu, nanso ɛmmata adeɛ biara ho bio.} other {Nneɛma # bɔ nneɛma a ɛnni file no mu din. Wɔkora wɔn nhwehwɛmu, nanso wɔmmata adeɛ biara ho bio.}}",
+      "firingLinkDropped": "{count, plural, one {Bata # a ɛkɔ ogya-hye krataa a ɛnni file no mu no wɔagya afiri mu.} other {Bata # a ɛkɔ ogya-hye nkrataa a ɛnni file no mu no wɔagya afiri mu.}}",
+      "noteUnlinked": "{count, plural, one {Adwuma nwoma nsɛm # fa krataa bi a ɛnni file no mu ho. Wɔkora no sɛ nsɛm a ɛda hɔ.} other {Adwuma nwoma nsɛm # fa nkrataa a ɛnni file no mu ho. Wɔkora wɔn sɛ nsɛm a ɛda hɔ.}}",
+      "keyDropped": "{count, plural, one {Boɔ anaa adeɛ a ɛwɔ wo nsa mu # bɔ adeɛ bi a ɛnni file no mu din, na wɔgyaa no afiri mu.} other {Boɔ anaa nneɛma a ɛwɔ wo nsa mu # bɔ nneɛma a ɛnni file no mu din, na wɔgyaa wɔn afiri mu.}}"
+    },
+    "similarHeading": "Din koro, nsɛm soronko",
+    "similarText": "Yeinom wɔ din koro ne krataa bi a wowɔ dada, nanso nsɛm no nyɛ pɛ. Paw deɛ wobɛyɛ ama biara.",
+    "replaceNote": "Si ananmu de file no deɛ si wo deɛ ananmu. Wo deɛ tena krataa no abakɔsɛm mu, sɛnea wobɛtumi asan akɔ so.",
+    "allBoth": "Kora mmienu no nyinaa ma nyinaa",
+    "allSkip": "Gya nyinaa",
+    "allReplace": "Si nyinaa ananmu",
+    "choiceBoth": "Kora mmienu no nyinaa",
+    "choiceSkip": "Gya",
+    "choiceReplace": "Si me deɛ ananmu",
+    "yours": "Wo deɛ: {title}",
+    "untitled": "Ɛnni din",
+    "chooseEach": "Yɛsrɛ sɛ paw deɛ wobɛyɛ ama krataa biara a ɛwɔ din koro ne wo deɛ bi.",
+    "optionsHeading": "Fa yei nso firi file no mu",
+    "optPreferences": "{count, plural, one {nhyehyɛeɛ #, wɔ me deɛ ananmu} other {nhyehyɛeɛ #, wɔ me deɛ ananmu}}",
+    "optPrices": "{count, plural, one {adeɛ boɔ #; file no boɔ di nkonim ma adeɛ a mahyɛ no boɔ nso} other {nneɛma boɔ #; file no boɔ di nkonim ma adeɛ a mahyɛ no boɔ nso}}",
+    "optShelf": "{count, plural, one {adeɛ # a ɛwɔ me nsa mu, a wɔde aka me deɛ ho} other {nneɛma # a ɛwɔ me nsa mu, a wɔde aka me deɛ ho}}",
+    "overLimit": "Yei de nkrataa {count} bɛka ho, nanso w’akawnt wɔ kwan ma {room} foforɔ. Yɛsrɛ sɛ yi nkrataa bi firi mu, anaa gya yeinom mu bi.",
+    "nothingNew": "Biribiara a ɛwɔ file yi mu wɔ ha dada.",
+    "import": "Fa bra mu",
+    "cancel": "Paw file foforɔ",
+    "importFailed": "Ɔba-mu no anyɛ adwuma. Wɔammfa biribiara amma mu. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "problemRow": "{kind, select, recipes {Recipe} materials {Adeɛ} additives {Adeɛ nka-ho} firing {Ogya-hye krataa} notes {Adwuma nwoma nsɛm} advice {Afotusɛm} other {Krataa}} {number} {title}: {reason}",
+    "problemNotObject": "ɛnyɛ krataa",
+    "problemMissing": "{field} ayera",
+    "problemInvalid": "{field} nyɛ nokware",
+    "doneHeading": "Ɔba-mu awie",
+    "doneRow": "{what}: {added} wɔde kaa ho, {replaced} wɔsii ananmu, {skipped} wɔgyaeɛ",
+    "undoText": "Wobɛtumi asan akɔ akyi wɔ ɔba-mu yi mu kɔsi {date}. San kɔ akyi yi biribiara a ɛde kaa ho firi hɔ, ne nsakraeɛ biara a wɔyɛɛ wɔ saa nkrataa no mu firi saa bere no, na ɛde deɛ ɛsii ananmu no san ba.",
+    "undo": "San kɔ akyi wɔ ɔba-mu yi mu",
+    "undone": "Wɔasan afa ɔba-mu no akɔ akyi.",
+    "undoFailed": "Antumi ansan ankɔ akyi wɔ ɔba-mu no mu. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "again": "Fa file foforɔ bra mu"
+  },
+  "trash": {
+    "heading": "Bola so",
+    "text": "Deɛ woyi firi w’adwuma nwoma mu twɛn wɔ Bola so nna 30. San fa ba firi hɔ, anaa pepa no koraa.",
+    "open": "Bue Bola so"
+  },
+  "shared": {
+    "heading": "Recipe ahodoɔ a wɔakyɛ",
+    "text": "Recipe ahodoɔ a wokyɛ nam link so, a obiara a ɔkura link no bɛtumi akenkan a akawnt nni mu. Wɔkyerɛ link prɛko pɛ, bere a wɔyɛ no, enti wontumi nkyerɛ no wɔ ha. Sɛ wobɛkyɛ recipe bi bio a, yɛ link foforɔ wɔ recipe no Foforɔ ase.",
+    "since": "Wɔkyɛ firi {date}",
+    "notesShown": "Wɔkyerɛ nsɛm",
+    "notesHidden": "Wɔnkyerɛ nsɛm",
+    "untitled": "Recipe a ɛnni din",
+    "stop": "Gyae kyɛ",
+    "stopName": "Gyae {name} kyɛ",
+    "stopped": "Wɔnkyɛ {name} bio. Ne link nyɛ adwuma bio.",
+    "stopFailed": "Ɛno anyɛ adwuma. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "fetchFailed": "Antumi ambue wo recipe ahodoɔ a wɔakyɛ. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "none": "Wonkyɛɛ recipe biara."
+  },
+  "settings": {
+    "heading": "Nhyehyɛeɛ",
+    "intro": "Wɔasie wɔ w’akawnt mu, enti ɛyɛ adwuma wɔ afidie biara so.",
+    "saveFailed": "Antumi ansie nhyehyɛeɛ no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "language": {
+      "legend": "Kasa",
+      "help": "App no, akwankyerɛ ne w’email ahodoɔ kasa. Sɛ wosesa no a, kratafa yi bue wɔ saa kasa no mu.",
+      "saved": "Wɔasie: {language}."
+    },
+    "region": {
+      "legend": "Faako a woyɛ adwuma",
+      "none": {
+        "label": "Wɔnmpaw",
+        "saved": "Wɔasie: wɔnmpaw mantam biara; nhyehyɛeɛ di wo browser akyi."
+      },
+      "saved": "Wɔasie: {region}.",
+      "help": "Nneɛma a wɔtɔn wɔ hɔ, ne nhyehyɛeɛ ma nɔma, nna, ɔhyew ne cones wɔ aseɛ ha. Kɔsi sɛ wobɛpaw no, wɔdi wo browser kasa akyi."
+    },
+    "format": {
+      "legend": "Nɔma ne nna",
+      "auto": {
+        "label": "Sɛdeɛ me kasa ne mantam teɛ",
+        "saved": "Wɔasie: nɔma ne nna sɛdeɛ wo kasa ne mantam twerɛ wɔn."
+      },
+      "saved": "Wɔasie: nɔma ne nna te sɛdeɛ ɛwɔ {language} mu.",
+      "help": "Sɛdeɛ wɔtwerɛ nɔma ne nna: 12,345.6 anaa 12.345,6, ne sɛdeɛ da ne bosome di nnidisoɔ."
+    },
+    "calendar": {
+      "legend": "Kalenda",
+      "help": "Kalenda a wɔkyerɛ nna wɔ mu. Nna a wotwerɛ tena Gregorian kalenda mu.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "Wɔasie: wɔkyerɛ nna wɔ Gregorian kalenda mu."
+      },
+      "buddhist": {
+        "label": "Thai Buddhist berɛ",
+        "saved": "Wɔasie: wɔkyerɛ nna wɔ Thai Buddhist berɛ mu."
+      },
+      "japanese": {
+        "label": "Japan berɛ",
+        "saved": "Wɔasie: wɔkyerɛ nna wɔ Japan berɛ mu."
+      }
+    },
+    "digits": {
+      "legend": "Nɔma atwerɛdeɛ (Digits)",
+      "help": "Atwerɛdeɛ a wɔkyerɛ nɔma wɔ mu. Kasa bi wɔ wɔn ankasa deɛ, te sɛ Arabic, Bengali ne Hindi, na faako a wowɔ na ɛkyerɛ deɛ ɛtaa ba. Wobɛtumi de emu biara atwerɛ nɔma.",
+      "auto": {
+        "label": "Sɛdeɛ ɛtaa teɛ wɔ faako a wowɔ",
+        "saved": "Wɔasie: nɔma atwerɛdeɛ sɛdeɛ ɛtaa teɛ wɔ faako a wowɔ."
+      },
+      "western": {
+        "label": "Atɔeɛ nɔma, 0–9",
+        "saved": "Wɔasie: wɔkyerɛ nɔma wɔ atwerɛdeɛ 0–9 mu."
+      },
+      "native": {
+        "label": "Kasa no ankasa nɔma atwerɛdeɛ, faako a ɛwɔ bi",
+        "saved": "Wɔasie: wɔkyerɛ nɔma wɔ kasa no ankasa nɔma atwerɛdeɛ mu, faako a ɛwɔ bi."
+      }
+    },
+    "decimalMark": {
+      "legend": "Dodow twerɛ",
+      "either": {
+        "label": "Kɔma anaa pɔnt ma decimal",
+        "example": "12,5 anaa 12.5",
+        "saved": "Wɔasie: wobɛtumi de kɔma anaa pɔnt atwerɛ dodow."
+      },
+      "comma": {
+        "label": "Kɔma ma decimal",
+        "saved": "Wɔasie: wɔde kɔma twerɛ dodow ma decimal."
+      },
+      "point": {
+        "label": "Pɔnt ma decimal",
+        "saved": "Wɔasie: wɔde pɔnt twerɛ dodow ma decimal."
+      },
+      "help": "Wɔ emu biara mu no, dodow te sɛ 1,250 wɔkenkan no sɛdeɛ wɔatwerɛ wo nɔma wɔ atifi ha."
+    },
+    "temperature": {
+      "legend": "Ɔhyew (Temperatures)",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Wɔasie: ɔhyew wɔ °C mu."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Wɔasie: ɔhyew wɔ °F mu."
+      },
+      "help": "Kɔsi sɛ wobɛpaw no, yei di wo mantam akyi: °F wɔ United States, °C wɔ baabi foforɔ."
+    },
+    "cones": {
+      "legend": "Ogya-hye",
+      "orton": {
+        "label": "Orton cones",
+        "example": "cone 04, cone 6",
+        "saved": "Wɔasie: ogya-hye kɔsi Orton cones."
+      },
+      "sk": {
+        "label": "SK cones, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Wɔasie: ogya-hye kɔsi SK cones."
+      },
+      "temperature": {
+        "label": "Ɔhyew (Temperature), te sɛ kiln controller program",
+        "saved": "Wɔasie: ogya-hye nam ɔhyew so."
+      },
+      "help": "Kɔsi sɛ wobɛpaw no, yei di wo mantam akyi: Orton cones wɔ US, UK, Ireland, Australia ne New Zealand, SK cones wɔ Japan, ɔhyew wɔ Yurop afã a aka."
+    },
+    "density": {
+      "legend": "Glaze mu duru (density)",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "Wɔasie: glaze mu duru sɛ specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, firi hydrometer mu",
+        "saved": "Wɔasie: glaze mu duru wɔ degrees Baumé mu."
+      },
+      "pint": {
+        "label": "Pint weight, ounces wɔ imperial pint baako mu",
+        "saved": "Wɔasie: glaze mu duru sɛ pint weight."
+      },
+      "help": "Sɛdeɛ akwankyerɛ no kyerɛ glaze bi mu duru. Kɔsi sɛ wobɛpaw no, yei di wo mantam akyi: degrees Baumé wɔ Italy ne Japan, specific gravity wɔ baabi foforɔ."
+    },
+    "currency": {
+      "legend": "Sika ma boɔ",
+      "help": "Boɔ a woma ma nneɛma, ne deɛ batch bi boɔ yɛ, wɔ saa sika yi mu. Ne nsesaeɛ nsesa boɔ a woama dada. Kɔsi sɛ wobɛpaw no, yei di wo mantam akyi.",
+      "saved": "Wɔasie: boɔ wɔ {currency} mu.",
+      "notConverted": "Wɔansesa boɔ a wosiee no: ɛda so yɛ nɔma a womaeɛ no."
+    },
+    "theme": {
+      "legend": "Hann anaa sum",
+      "system": {
+        "label": "Sɛdeɛ afidie yi nhyehyɛeɛ teɛ",
+        "saved": "Wɔasie: hann anaa sum sɛdeɛ afidie biara nhyehyɛeɛ teɛ."
+      },
+      "light": {
+        "label": "Hann",
+        "saved": "Wɔasie: hann berɛ nyinaa."
+      },
+      "dark": {
+        "label": "Sum",
+        "saved": "Wɔasie: sum berɛ nyinaa."
+      },
+      "help": "Recipe ahodoɔ a wɔaprinti yɛ tuntum wɔ fitaa so berɛ nyinaa."
+    },
+    "palette": {
+      "legend": "Ahosuo",
+      "saved": "Wɔasie: {palette} buttons ne links.",
+      "help": "Ma buttons, links ne tabs, a wɔde glaze ahodoɔ din totoo. Biara yɛ mmerɛ sɛ wobɛkenkan wɔ hann ne sum mu."
+    },
+    "weightUnit": {
+      "legend": "Batch mu duru",
+      "grams": {
+        "label": "Grams",
+        "saved": "Wɔasie: batch mu duru wɔ grams mu."
+      },
+      "pounds": {
+        "label": "Pounds ne ounces",
+        "saved": "Wɔasie: batch mu duru wɔ pounds ne ounces mu."
+      },
+      "help": "Ma batches a wɔaprinti."
+    },
+    "gramPrecision": {
+      "legend": "Grams wɔ batches a wɔaprinti so",
+      "single": {
+        "label": "Kɔsi gram nkyekyɛmu du mu baako (tenth)",
+        "saved": "Wɔasie: grams kyerɛ kɔsi nkyekyɛmu du mu baako."
+      },
+      "full": {
+        "label": "Nkontabuo mu pɛpɛɛpɛ",
+        "saved": "Wɔasie: grams kyerɛ pɛpɛɛpɛ, kɔsi decimal mmeaemmeae 5."
+      },
+      "help": "Kɔsi nkyekyɛmu du mu baako, dodow a ɛwɔ 10 g ase da so ara kyerɛ ɔha mu nkyekyɛmu (2.35 g), ma colorants wɔ nsɔhwɛ batch nketewa mu."
+    },
+    "lead": {
+      "legend": "Sumbui (Lead)",
+      "off": {
+        "label": "Adum: mfa sumbui (Pb) nka recipe ho anaa nkamfo no da",
+        "saved": "Wɔasie: wɔmfa sumbui (Pb) nka recipe ho anaa nkamfo no da."
+      },
+      "on": {
+        "label": "Ɛsɔ: wɔbɛtumi de nneɛma a sumbui (Pb) wɔ mu aka ho na wɔakamfo",
+        "saved": "Wɔasie: wɔbɛtumi de nneɛma a sumbui (Pb) wɔ mu aka ho na wɔakamfo."
+      },
+      "help": "Sumbui (Pb) yɛ awuduro sɛ wohome anaa womene a, na ɛboaboa ano wɔ nipadua mu, na sumbui glaze bɛtumi ayi ama akɔ aduane ne nnommeɛ mu; nkontabuo biara ntumi nkyerɛ sɛ kukuo a wɔahye yɛ saa anaa. Sɛ ɛdum a, recipe ahodoɔ a sumbui (Pb) wɔ mu dada da so ara bue sɛdeɛ na ɛteɛ.",
+      "warning": "Fa sumbui (Pb) di dwuma sɛ frit nko ara, mfa red, white anaa yellow lead mono anaa litharge nni dwuma da. Fra no wɔ nsuo mu, mpete no mfuturo so da, hyɛ respirator na fa nsuo popa. Ma nkukuo a sumbui glaze wɔ so ntwe mfiri aduane ne nnommeɛ ho gye sɛ adwumayɛ-bea (laboratory) leach sɔhwɛ ma kukuo a wɔahye atwa mu.",
+      "turnOn": "Sɔ sumbui (Pb)",
+      "keepOff": "Ma no ntena dum so"
+    },
+    "englishTerms": {
+      "legend": "Borɔfo nsɛmfua",
+      "off": {
+        "label": "Adum",
+        "saved": "Wɔasie: Borɔfo nsɛmfua nni hɔ."
+      },
+      "on": {
+        "label": "Kyerɛ Borɔfo no wɔ nsɛmfua titire akyi",
+        "saved": "Wɔasie: wɔkyerɛ Borɔfo no wɔ nsɛmfua titire akyi."
+      },
+      "help": "Ma Borɔfo nwoma kenkan, te sɛ Digitalfire, wɔ yei nkyɛn: nsɛmfua titire nya wɔn Borɔfo din wɔ brackets mu."
+    },
+    "notice": {
+      "legend": "Nkyerɛaseɛ ho amanneɛbɔ",
+      "shown": {
+        "label": "Ɛda adi",
+        "saved": "Wɔasie: amanneɛbɔ no da adi."
+      },
+      "hidden": {
+        "label": "Ahunta",
+        "saved": "Wɔasie: amanneɛbɔ no ahunta. Nsensaneeɛ baako tena ahobammɔ akwankyerɛ no mu.",
+        "savedPlain": "Wɔasie: amanneɛbɔ no ahunta. Nsensaneeɛ baako tena kratafa biara atifi."
+      },
+      "help": "Krataa a ɛwɔ kratafa biara atifi a ɛka sɛ AI na ɛkyerɛɛ aseɛ, a ɔkwan a wɔfa so kyerɛ nsakraeɛ ka ho."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Si w’email so dua",
+    "intro": "Mia button no so na si address yi so dua.",
+    "confirm": "Si so dua",
+    "incomplete": "Kratafa yi hia link firi nsi-so-dua email mu, na yei nwieeɛ.",
+    "account": "W’akawnt",
+    "signIn": "Kɔ mu",
+    "failed": "Mfomsoɔ: antumi ansi address no so dua. Yɛsrɛ sɛ sɔ hwɛ bio."
+  },
+  "providers": {
+    "continueGoogle": "Fa Google toa so",
+    "continueGithub": "Fa GitHub toa so",
+    "continueMicrosoft": "Fa Microsoft kɔ mu",
+    "failed": "Kɔ-mu no anyɛ adwuma. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "heading": "Google, GitHub ne Microsoft",
+    "intro": "Bata Google, GitHub anaa Microsoft akawnt ho na fa kɔ mu. Glazecalc kura akawnt no id nko ara firi mu, ɛnyɛ ne din, mfonini anaa biribi foforɔ, na anammɔn-mmienu kɔ-mu da so ara bisa n’anammɔn a ɛtɔ so mmienu.",
+    "passwordless": "Akawnt yi nni password. Sɛ wobɛsesa w’email, anammɔn-mmienu kɔ-mu anaa akwan a wofa so kɔ mu, anaa wobɛpepa w’akawnt a, wosi so dua sɛ ɛyɛ wo denam Google, GitHub anaa Microsoft a wobɛsan de akɔ mu bio, deɛ wobataa ho biara. Wobɛtumi nso ahyɛ password.",
+    "setPassword": "Soma link bra m’email so na mɛhyɛ password",
+    "setPasswordUnlinks": "Password hyɛ denam link a wɔsomaa wɔ email mu so no nso yi Google, GitHub ne Microsoft bata firi hɔ. Wobɛtumi asan abata wɔn ho akyire yi.",
+    "setPasswordFailed": "Antumi ansoma link no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "confirmFirst": "Si w’email so dua kane, de link a yɛsoma brɛɛ wo no, na bata Google, GitHub anaa Microsoft ho.",
+    "linkedOn": "Wɔbataa ho wɔ {date}",
+    "notLinked": "Wɔmmbataa ho",
+    "link": "Bata {provider} ho",
+    "unlink": "Yi {provider} bata",
+    "linkFailed": "Antumi ammabata ho. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "reauthIntro": "Akawnt yi nni password, enti si so dua sɛ ɛyɛ wo denam kɔ-mu bio so. Afei yɛ nsakraeɛ no wɔ simma 5 ntam.",
+    "reauthButton": "San fa {provider} kɔ mu bio",
+    "reauthHeld": "Wosan faa {provider} kɔɔ mu bio. Wobɛtumi ayɛ nsakraeɛ baako a password nni mu wɔ simma 5 a ɛreba no mu.",
+    "reauthFirst": "Yɛsrɛ sɛ san kɔ mu bio kane, de buttons a ɛwɔ atifi ha baako.",
+    "reauthFailed": "Antumi anhyɛ kɔ-mu bio ase. Yɛsrɛ sɛ sɔ hwɛ bio."
+  },
+  "apps": {
+    "title": "Apps a wɔabata ho",
+    "lead": "Aboafoɔ, scripts ne apps a wɔbɛtumi adu wo nkrataa so. Hwɛ deɛ biara yɛeɛ, san fa deɛ ɛde kɔɔ Bola so ba, na gyina no berɛ biara a wopɛ.",
+    "listHeading": "W’apps a wɔabata ho ne access tokens",
+    "listLabel": "Apps a wɔabata ho ne access tokens",
+    "makeToken": "Yɛ access token",
+    "none": "Biribiara nmmata w’akawnt ho.",
+    "loadFailed": "Antumi ambue w’apps a wɔabata ho. Yɛsrɛ sɛ bue kratafa no bio na sɔ hwɛ bio.",
+    "kindToken": "Access token",
+    "kindOauth": "App a wɔabata ho",
+    "clientHost": "App address: {host}",
+    "redirectHost": "Ɛsan de wo kɔ: {host}",
+    "last90": "Wɔ nna 90 a atwam mu:",
+    "nothingDone": "Ɛnsesaa biribiara wɔ nna 90 a atwam mu.",
+    "count": {
+      "create": "{count, plural, one {krataa # a wɔyɛeɛ} other {nkrataa # a wɔyɛeɛ}}",
+      "change": "{count, plural, one {krataa # a wɔsesaeɛ} other {nkrataa # a wɔsesaeɛ}}",
+      "trash": "{count, plural, one {krataa # a wɔde kɔɔ Bola so} other {nkrataa # a wɔde kɔɔ Bola so}}",
+      "restore": "{count, plural, one {krataa # a wɔde san baeɛ} other {nkrataa # a wɔde san baeɛ}}",
+      "undo": "{count, plural, one {nsakraeɛ # a wɔsan kɔɔ akyi} other {nsakraeɛ # a wɔsan kɔɔ akyi}}"
+    },
+    "action": {
+      "create": "Yɛeɛ",
+      "change": "Sesaeɛ",
+      "trash": "De kɔɔ Bola so:",
+      "restore": "De san baeɛ:",
+      "undo": "San kɔɔ akyi wɔ nsakraeɛ mu ma"
+    },
+    "show": "Kyerɛ nkyerɛmu",
+    "hide": "Fa nkyerɛmu sie",
+    "showNamed": "Kyerɛ {name} nkyerɛmu",
+    "hideNamed": "Fa {name} nkyerɛmu sie",
+    "loading": "Ɛrebue...",
+    "detailFailed": "Antumi ambue nkyerɛmu no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "movedHeading": "Deɛ wɔde kɔɔ Bola so",
+    "movedNone": "Biribiara a ɛde kɔeɛ no nni Bola so bio.",
+    "putAllBack": "San fa nyinaa ba",
+    "activityHeading": "Deɛ ɛyɛeɛ",
+    "activityNone": "Hwee wɔ nna 90 a atwam mu.",
+    "older": "Kyerɛ dedeɛ",
+    "revokeQuestion": "Twa {name} mu? Ɛgyae adwuma prɛko pɛ.",
+    "revokeYes": "Aane, twa mu",
+    "revokeAll": "Twa nyinaa mu",
+    "revokeAllQuestion": "{count, plural, one {Twa bata # a ɛda so yɛ adwuma mu?} other {Twa bata # nyinaa a ɛda so yɛ adwuma mu?}} Wɔgyae adwuma prɛko pɛ.",
+    "revokeFailed": "Mfomsoɔ: antumi antwa mu. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "restoreFailed": "Mfomsoɔ: antumi amfa nkrataa no amma bio. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "selfDescribed": "ɛno ara na ɛkyerɛ ne ho",
+    "selfDescribedNote": "Ɛno ara na ɛtwerɛɛ ne din, enti ne din yɛ deɛ ɛka fa ne ho nko ara.",
+    "confirm": {
+      "heading": "Pene so ansa na wɔasesa",
+      "intro": "Paw sɛ nsakraeɛ firi boafoɔ, app anaa access token hɔ bɛtwɛn kɔsi sɛ wobɛpene so wɔ ha, bere a wowɔ mu. Biribiara a ɛbisa no nsesa kɔsi sɛ wopene so.",
+      "off": "Mmisa da",
+      "offHint": "Nsakraeɛ ba mu prɛko pɛ. Biara kora krataa no sɛdeɛ na ɛteɛ kane, sɛnea wobɛtumi asan akɔ akyi, na deɛ app biara yɛeɛ no da adi wɔ aseɛ ha.",
+      "removals": "Bisa ansa na wɔayi biribi afiri mu",
+      "removalsHintSite": "Krataa a wɔde kɔ Bola so, adeɛ a woyi firi nneɛma a ɛwɔ wo nsa mu, anaa ogya-hye krataa a woyi firi recipe mu twɛn w’ani-gye-so wɔ website yi so.",
+      "all": "Bisa ansa na wɔayɛ nsakraeɛ biara",
+      "allHint": "Krataa foforɔ biara, nsakraeɛ, akyi-kɔ ne yi-firi-mu biara twɛn w’ani-gye-so wɔ website yi so.",
+      "how": "Nsakraeɛ a ɛretwɛn wɔ n’ankasa kratafa, a boafoɔ anaa script no ma wo link kɔ hɔ. Ɛtwɛn simma 30, afei biribiara nsesa. Access token a wɔyɛɛ ne “Nsakraeɛ firi token yi mu nhia mpene-so” no wɔmmisa no da.",
+      "exempt": "Ne nsakraeɛ nhia mpene-so.",
+      "saveFailed": "Mfomsoɔ: antumi ansie wo paw. Yɛsrɛ sɛ sɔ hwɛ bio."
+    }
+  },
+  "connect": {
+    "title": "Bata app bi ho ma w’akawnt",
+    "loading": "Ɛrebue...",
+    "loadFailed": "Antumi ambue adesrɛdeɛ yi a ɛbata app ho. Yɛsrɛ sɛ bue kratafa no bio, anaa hyɛ aseɛ bio wɔ app no mu.",
+    "answerFailed": "Mfomsoɔ: antumi ansoma wo mmuaeɛ. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "toAccount": "Kɔ w’akawnt so",
+    "asking": "App yi rebisa sɛ ɛmmata wo Glazecalc akawnt ho:",
+    "noName": "App a ɛnni din",
+    "selfDescribed": "ɛno ara na ɛkyerɛ ne ho",
+    "selfDescribedNote": "Ɛno ara na ɛtwerɛɛ ne din, enti din yi yɛ deɛ ɛka fa ne ho nko ara. Glazecalc nhwɛɛ mu.",
+    "account": "Wokɔ mu sɛ {email}",
+    "appAddress": "App no address",
+    "checked": "(Glazecalc ahwɛ mu)",
+    "answerTo": "Faako a wo mmuaeɛ kɔ",
+    "ownComputer": "W’ankasa kɔmputa",
+    "appOnDevice": "App bi wɔ w’afidie so a ɛbue {scheme} links",
+    "loopbackWarning": "App yi gye mmuaeɛ wɔ w’ankasa kɔmputa so. Ma kwan sɛ wo ara na wohyɛɛ yei ase, wɔ kɔmputa yi so, seesei ara nko ara.",
+    "loopbackWriteWarning": "Ɛbisa nso sɛ ɛnsesa wo nkrataa: dwumadie biara a ɛwɔ kɔmputa yi so a ɛfa mmuaeɛ no bɛtumi asesa wɔn saa bere no.",
+    "appSchemeWarning": "Mmuaeɛ no kɔ app biara a ɛwɔ w’afidie so a ɛbue {scheme} links no nkyɛn. Saa address no fã a aka no wɔnhwɛ mu, enti ɛbɛtumi ayɛ sɛ website biara. Ma kwan sɛ wohyɛɛ yei ase firi app a wogye no di mu, seesei ara nko ara.",
+    "elsewhereWarning": "App yi address yɛ {app}, nanso wo mmuaeɛ kɔ {answer}. Ma kwan sɛ wohwɛɛ saa kwan nko ara.",
+    "canHeading": "Deɛ ɛbɛtumi ayɛ",
+    "canRead": "Akenkan wo recipe ahodoɔ, adwuma nwoma, nneɛma, shelf ne nhyehyɛeɛ.",
+    "readOnly": "Ɛntumi nsesa biribiara.",
+    "alsoWrite": "Ma ɛnsesa me nkrataa nso",
+    "writeWarning": "Ɛno bɛtumi ayɛ na asesa wo nkrataa, na de wɔn akɔ Bola so. Nsakraeɛ biara kora krataa no sɛdeɛ na ɛteɛ kane, sɛnea wobɛtumi asan akɔ akyi. Wobɛtumi atwa mu berɛ biara wɔ Apps a wɔabata ho.",
+    "privacy": "Deɛ Glazecalc kora fa apps a wɔabata ho wɔ <privacy>kokoamsɛm krataa</privacy> no mu. Wobɛtumi ahwɛ na woatwa w’apps mu wɔ <apps>Apps a wɔabata ho</apps>.",
+    "allow": "Ma kwan",
+    "deny": "Mma kwan",
+    "sending": "Ɛresoma wo mmuaeɛ akɔ app no nkyɛn..."
+  },
+  "tokens": {
+    "heading": "Access tokens",
+    "intro": "Access token ma w’ankasa AI boafoɔ anaa script tumi kenkan recipe ahodoɔ, nneɛma, nsɛm ne ogya-hye nkrataa a ɛwɔ w’akawnt mu, na sɛ wopaw a, ɛsesa wɔn. Token biara gyae adwuma wɔ da a wopaw, anaa prɛko pɛ bere a wotwa mu.",
+    "howTo": "Sɛdeɛ wɔbata AI boafoɔ ho",
+    "seeThem": "Wo tokens ne apps a wɔabata ho, deɛ biara yɛeɛ, ne Twa mu wɔ Apps a wɔabata ho kratafa no so.",
+    "seeThemLink": "Bue Apps a wɔabata ho",
+    "hint": "ɛwie wɔ {hint}",
+    "readOnly": "Kenkan nko ara",
+    "readWrite": "Kenkan ne sesa",
+    "created": "wɔyɛɛ {date}",
+    "lastUsed": "wɔtwaa toɔ de dii dwuma {date}",
+    "neverUsed": "wɔmmfaa nnii dwuma da",
+    "expires": "berɛ twam {date}",
+    "expiredOn": "berɛ twaam {date}",
+    "revokedOn": "wɔtwaa mu {date}",
+    "revoke": "Twa mu",
+    "revokeNamed": "Twa {name} mu",
+    "revokeAll": "Twa access tokens nyinaa mu",
+    "revokeFailed": "Mfomsoɔ: antumi antwa token no mu. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "loadFailed": "Antumi ambue w’access tokens. Yɛsrɛ sɛ bue kratafa no bio na sɔ hwɛ bio.",
+    "createHeading": "Yɛ token",
+    "name": "Din",
+    "nameHint": "Biribi a wode bɛhunu mu nsonsonoeɛ, te sɛ boafoɔ anaa kɔmputa a wɔyɛ maa no.",
+    "nameCheck": "Yɛsrɛ sɛ ma token no din a ɛwɔ atwerɛdeɛ 1 kɔsi {most}.",
+    "expiry": "Gyae adwuma wɔ",
+    "days": "{count, plural, one {da #} other {nna #}}",
+    "expiryHint": "Yɛsoma wo email nna 7 ansa na token bi agyae adwuma.",
+    "expiryWriteHint": "{count, plural, one {Token a ɛbɛtumi asesa wo nkrataa gyae adwuma wɔ da # ntam koraa.} other {Token a ɛbɛtumi asesa wo nkrataa gyae adwuma wɔ nna # ntam koraa.}}",
+    "confirmEmailFirst": "Ansa na wobɛtumi ayɛ token no, si w’email so dua: bue link a yɛsoma kɔɔ {email}. Yɛbɔ wo amanneɛ wɔ saa address no so bere a wɔayɛ token ne ansa na baako agyae adwuma.",
+    "resend": "Soma nsi-so-dua link no bio",
+    "scopeNote": "Token no bɛtumi akenkan wo nkrataa nanso ɛntumi nsesa wɔn.",
+    "scope": "Deɛ ɛbɛtumi ayɛ",
+    "scopeWriteNote": "Token no bɛtumi asie nkrataa foforɔ, asesa wɔn na de wɔn akɔ Bola so nso. Nsakraeɛ biara kora krataa no sɛdeɛ na ɛteɛ kane, sɛnea wobɛtumi asan akɔ akyi, na deɛ token no yɛeɛ wɔ Apps a wɔabata ho ne Twe me nkrataa mu. Paw yei ma boafoɔ anaa script a wogye no di sɛ ɛbɛsesa wo nkrataa nko ara.",
+    "confirmStep": "Sɛ wobɛyɛ token no a, si so dua sɛ ɛyɛ wo.",
+    "create": "Yɛ token no",
+    "failed": "Mfomsoɔ: antumi anyɛ token no. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "limit": "Wowɔ access tokens {most} a ɛreyɛ adwuma, dodow a ɛsɛ sɛ akawnt biara nya. Twa baako mu na yɛ foforɔ.",
+    "newHeading": "Fa wo token foforɔ no seesei",
+    "newText": "Yei ne berɛ koro pɛ a wɔkyerɛ no. Obiara a ɔwɔ bi bɛtumi akenkan wo nkrataa kɔsi sɛ ɛbɛgyae adwuma, enti kora no te sɛ password, na fa ma w’ankasa boafoɔ anaa script nko ara.",
+    "newTextWrite": "Yei ne berɛ koro pɛ a wɔkyerɛ no. Obiara a ɔwɔ bi bɛtumi akenkan na asesa wo nkrataa kɔsi sɛ ɛbɛgyae adwuma, enti kora no te sɛ password, na fa ma w’ankasa boafoɔ anaa script nko ara.",
+    "newLabel": "W’access token foforɔ",
+    "copy": "Fa token no",
+    "copied": "Wɔafa.",
+    "copyFailed": "Antumi amfa. Paw token no na wo ara fa.",
+    "done": "Mafa no",
+    "keptHeading": "W’access tokens da so yɛ adwuma",
+    "keptText": "{count, plural, =1 {Wo password nsesaeɛ no anni w’access token so. Sɛ wosesaa no efiri sɛ ebia obi foforɔ nim a, twa token no mu nso.} one {Wo password nsesaeɛ no anni w’access tokens # so. Sɛ wosesaa no efiri sɛ ebia obi foforɔ nim a, twa wɔn mu nso.} other {Wo password nsesaeɛ no anni w’access tokens # so. Sɛ wosesaa no efiri sɛ ebia obi foforɔ nim a, twa wɔn mu nso.}}",
+    "keep": "Kora wɔn",
+    "signOutNote": "{count, plural, =1 {Ɛtwa w’access token no nso mu, koraa.} one {Ɛtwa w’access tokens # no nso mu, koraa.} other {Ɛtwa w’access tokens # no nso mu, koraa.}}",
+    "noConfirm": "Nsakraeɛ firi token yi mu nhia mpene-so",
+    "noConfirmHint": "Ma script a wo ara wode di dwuma. Sɛ wopaw sɛ wobɛpene nsakraeɛ so wɔ Apps a wɔabata ho a, wɔremmisa token yi da. Wobɛtumi apaw yei seesei nko ara, bere a wɔreyɛ token no."
+  },
+  "confirm": {
+    "title": "Pene nsakraeɛ so",
+    "lead": "App bi a wɔabata w’akawnt ho bisa sɛ ɛnyɛ nsakraeɛ yi. Biribiara nsesa kɔsi sɛ wopene so.",
+    "from": "{name} na ɛbisaeɛ",
+    "fromToken": "access token bi",
+    "fromConnectedApp": "app a wɔabata ho",
+    "selfDescribed": "ɛno ara na ɛkyerɛ ne ho",
+    "selfDescribedNote": "Ɛno ara na ɛtwerɛɛ ne din, enti ne din yɛ deɛ ɛka fa ne ho nko ara. Glazecalc nhwɛɛ mu.",
+    "asked": "Wɔbisaeɛ {date}. Ɛtwɛn kɔsi {time}, afei biribiara nsesa.",
+    "removal": "Yei yi biribi firi mu: krataa bi kɔ Bola so, faako a wobɛtumi asan de aba wɔ nna 30 ntam, anaa adeɛ bi firi nneɛma a ɛwɔ wo nsa mu.",
+    "check": "Pene so sɛ wo ara na wobisaa saa nsakraeɛ yi nko ara. Sɛ wammisa a, pow, na twa app no mu wɔ Apps a wɔabata ho.",
+    "approve": "Pene nsakraeɛ no so",
+    "decline": "Pow",
+    "titleBefore": "Ansa na app yi resesa no, na wɔfrɛ no “{title}”.",
+    "untitled": "(ɛnni din)",
+    "changedAgo": "{minutes, plural, =0 {App yi sesaa no simma baako ntam nie.} one {App yi sesaa no simma # nie.} other {App yi sesaa no simma # nie.}}",
+    "now": "Seesei:",
+    "after": "Nsakraeɛ no akyi:",
+    "showAll": "Kyerɛ nyinaa",
+    "showLess": "Kyerɛ kakra",
+    "othersHeading": "{count, plural, one {Nsakraeɛ # foforɔ retwɛn firi {name} hɔ} other {Nsakraeɛ # foforɔ retwɛn firi {name} hɔ}}",
+    "approveAllShown": "{count, plural, one {Pene nsakraeɛ # nyinaa a ɛfiri {name} so} other {Pene nsakraeɛ # nyinaa a ɛfiri {name} so}}",
+    "declineAll": "{count, plural, one {Pow nsakraeɛ # nyinaa a ɛfiri {name} so} other {Pow nsakraeɛ # nyinaa a ɛfiri {name} so}}",
+    "decided": "Wɔadi nsakraeɛ yi ho gyinaeɛ dada.",
+    "notFound": "Nsakraeɛ biara nntwɛn wɔ address yi so. Ebia wɔapene so anaa wɔapow dada, anaa atwɛn boro simma 30 so, anaa ɛyɛ akawnt foforɔ deɛ.",
+    "signIn": "Fa akawnt a nsakraeɛ no yɛ ne deɛ no kɔ Glazecalc mu, na afei bue link yi bio.",
+    "signInLink": "Kɔ mu",
+    "loadFailed": "Antumi ambue nsakraeɛ no. Yɛsrɛ sɛ bue kratafa no bio na sɔ hwɛ bio.",
+    "failed": "Mfomsoɔ: antumi ansoma wo mmuaeɛ. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "apps": "Hwɛ w’apps a wɔabata ho"
+  }
+}

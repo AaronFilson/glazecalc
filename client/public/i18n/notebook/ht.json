@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Kaye atelye ou",
+    "signedInAs": "Konekte kòm {email}.",
+    "trying": "Ap eseye Glazecalc kòm {name}. Kòmanse ak yon resèt.",
+    "welcomeBack": "Kontinye kote ou te rete a.",
+    "welcome": {
+      "heading": "Byenvini nan Glazecalc",
+      "text": "Kaye ou a pare. Yon bon premye etap: tape yon emay ou deja melanje, materyèl li yo ak kantite yo, epi wè fòmil inite li.",
+      "firstRecipe": "Kòmanse premye resèt ou",
+      "confirmHeading": "Konfime imèl ou",
+      "confirm": "Konfime imèl ou: nou te voye yon lyen nan {email}. Koneksyon an de etap bezwen li. <account>Paj kont ou a</account> ka voye li ankò.",
+      "confirmText": "Nou te voye yon lyen nan {email}. Ouvri li pou konfime adrès la se pou ou: koneksyon an de etap bezwen li. <account>Paj kont ou a</account> ka voye li ankò."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Resèt",
+        "text": "Bati yon emay soti nan materyèl ak kantite, wè fòmil inite li, epi anrejistre li."
+      },
+      "import": {
+        "title": "Kole resèt yo",
+        "text": "Kole resèt soti nan yon sit entènèt, fèy kalkil oswa nòt, verifye sa ki te li, epi anrejistre yo."
+      },
+      "blends": {
+        "title": "Melanj pou echantiyon tès",
+        "text": "Melanje de, twa oswa kat nan resèt ou yo an echantiyon tès nimewote, ak sa pou peze pou chak."
+      },
+      "material": {
+        "title": "Materyèl",
+        "text": "Ajoute pwòp matyè premyè pa ou, soti nan yon fòmil chimik oswa analiz yon founisè."
+      },
+      "additive": {
+        "title": "Aditif ak koloran",
+        "text": "Kenbe koloran ak opasifyan ou ajoute anplis yon emay baz."
+      },
+      "firing": {
+        "title": "Rejis kwison",
+        "text": "Anrejistre lè, tanperati ak kòn pou chak kwison."
+      },
+      "notes": {
+        "title": "Nòt",
+        "text": "Kenbe rezilta tès ak tout lòt bagay ki vo pou sonje."
+      },
+      "advice": {
+        "title": "Konsèy sou emay",
+        "text": "Ti konsèy sou melanje, mete emay ak kwit, ak pwòp konsèy pa ou."
+      },
+      "guides": {
+        "title": "Gid",
+        "text": "Soti nan kisa yon emay ye rive nan kwit li, ak kenbe tout moun an sekirite pandan wout la."
+      },
+      "trash": {
+        "title": "Kòbèy",
+        "text": "Mete tounen sa ou te retire nan dènye 30 jou yo."
+      },
+      "account": {
+        "title": "Kont ak paramèt",
+        "text": "Paramèt, modpas ou, koneksyon an de etap, ak yon telechajman tout sa ou kenbe isit la."
+      }
+    },
+    "newHere": "Nouvo nan fòmil inite? <advice>Paj konsèy la</advice> eksplike baz yo, epi <about>paj sou Glazecalc la</about> di kijan Glazecalc travay."
+  },
+  "firing": {
+    "title": "Rejis kwison",
+    "lead": "Anrejistre chak kwison: lè, tanperati, kòn ak nòt fou seramik.",
+    "newHeading": "Yon nouvo kwison",
+    "titleLabel": "Tit",
+    "kiln": "Fou seramik",
+    "date": "Dat",
+    "notes": "Nòt",
+    "fieldSelect": "Chan pou anrejistre",
+    "addField": "Ajoute chan an",
+    "included": "Chan nan dosye sa a",
+    "moveLeft": "Deplase chan agòch",
+    "moveRight": "Deplase chan adwat",
+    "removeField": "Retire chan an",
+    "addRow": "Ajoute yon liy nan tablo kwison an",
+    "addRowWhy": "Ajoute yon chan dabò.",
+    "recordHeading": "Anrejistre kwison an",
+    "rowActions": "Aksyon liy",
+    "cell": "{field} liy {row}",
+    "removeRow": "Retire liy",
+    "save": "Anrejistre",
+    "storedHeading": "Kwison anrejistre mwen yo",
+    "noneSaved": "Poko genyen. Kwison ki anrejistre yo ap parèt isit la.",
+    "storedIn": "Kwit nan {kiln} nan dat {date}.",
+    "storedOn": "Kwit nan dat {date}.",
+    "storedNotes": "Nòt: {notes}",
+    "titleMissing": "Bay kwison an yon tit.",
+    "fieldsMissing": "Ajoute omwen yon chan pou anrejistre, tankou {example}.",
+    "chooseField": "Chwazi yon chan pou ajoute, epi peze Ajoute chan an.",
+    "fetchFailed": "Te gen yon erè pou jwenn enfòmasyon dosye kwison yo.",
+    "saved": "Siksè nan ajoute dosye kwison an sou sèvè a.",
+    "saveFailed": "Erè: demann lan pou sèvè a echwe.",
+    "recipesHeading": "Resèt ki kwit ladan l",
+    "noRecipes": "Poko gen okenn resèt lye.",
+    "recipesFailed": "Resèt ou yo pa t kapab chaje, kidonk okenn pa ka lye kounye a.",
+    "pickRecipe": "Yon resèt ki kwit ladan l",
+    "linkRecipe": "Lye resèt la",
+    "unlink": "Delye",
+    "unlinkRecipe": "Delye {title}",
+    "linkFailed": "Lyen an pa t kapab anrejistre."
+  },
+  "notes": {
+    "title": "Nòt",
+    "lead": "Tout lòt bagay ki vo pou sonje sou emay ou yo.",
+    "newHeading": "Yon nouvo nòt",
+    "titleLabel": "Tit",
+    "content": "Nòt",
+    "save": "Anrejistre",
+    "mineHeading": "Nòt anrejistre mwen yo",
+    "noneSaved": "Poko genyen. Nòt ki anrejistre yo ap parèt isit la.",
+    "titleMissing": "Bay nòt la yon tit.",
+    "contentMissing": "Ekri nòt la.",
+    "untitled": "Nòt san tit",
+    "fetchFailed": "Te gen yon erè pou jwenn enfòmasyon nòt yo.",
+    "saved": "Siksè nan ajoute nòt la sou sèvè a.",
+    "saveFailed": "Erè: demann lan pou sèvè a echwe."
+  },
+  "trash": {
+    "title": "Kòbèy",
+    "lead": "Sa ou retire (resèt, materyèl, aditif, nòt, rejis kwison ak konsèy) ap tann isit la pandan 30 jou. Mete li tounen, oswa efase li pou toutbon.",
+    "listHeading": "Nan Kòbèy la",
+    "none": "Kòbèy la vid.",
+    "untitled": "San tit",
+    "kinds": {
+      "recipes": "Resèt",
+      "materials": "Materyèl",
+      "additives": "Aditif",
+      "notes": "Nòt",
+      "firing": "Rejis kwison",
+      "advice": "Konsèy",
+      "other": "Dosye"
+    },
+    "removedOn": "Retire {date}",
+    "goesOn": "Efase pou toutbon {date}",
+    "byApp": "Retire pa yon aplikasyon ki konekte",
+    "putBack": "Mete tounen",
+    "putBackName": "Mete {name} tounen",
+    "restored": "Mete \"{name}\" tounen kote li te ye a.",
+    "restoredAlready": "\"{name}\" te deja retounen.",
+    "restoreFailed": "\"{name}\" pa t kapab retounen. Tanpri eseye ankò.",
+    "deleted": "Efase \"{name}\" pou toutbon.",
+    "empty": "Vide Kòbèy la",
+    "emptyQuestion": "Efase {count, plural, one {# dosye a} other {tout # dosye yo}} nan Kòbèy la pou toutbon? Ou p ap ka defèt sa.",
+    "emptyYes": "Wi, vide li",
+    "emptying": "Ap vide...",
+    "emptied": "Kòbèy la vid.",
+    "emptyFailed": "Kòbèy la pa t kapab vide. Tanpri eseye ankò.",
+    "fetchFailed": "Kòbèy la pa t kapab chaje. Tanpri eseye ankò."
+  }
+}

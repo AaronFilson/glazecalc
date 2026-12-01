@@ -19,5 +19,11 @@
   "bad-formula": "Impossible de lire la formule {formula}.",
   "analysis-total": "L’analyse de la matière {material} fait un total de {total} %, PAF comprise ; on attend environ 100 %.",
   "stored-equivalent": "La masse équivalente enregistrée pour la matière {material} ne correspond pas à sa formule et à sa PAF ; la formule et la PAF ont été utilisées à la place.",
-  "trace-flux": "La recette ne contient que des traces d’oxydes fondants : la formule de Seger (UMF) n’est donc pas significative."
+  "trace-flux": "La recette ne contient que des traces d’oxydes fondants : la formule de Seger (UMF) n’est donc pas significative.",
+  "body-expansion-quartz": "La dilatation ({expansion} × 10⁻⁶/°C) compte chaque oxyde comme du verre. Une pâte conserve une partie de sa silice sous forme de quartz et peut former de la cristobalite, qui se dilatent beaucoup plus, si bien que sa dilatation réelle est plus élevée : comparez les pâtes avec cette valeur, mais testez l’accord terre-émail.",
+  "body-unclassified-materials": "Les matières non classées ({materials}) sont comptées comme non plastiques tant qu’aucune classe de matière ne leur est attribuée.",
+  "body-porcelain-low-silica": "Les porcelaines contenant moins d’environ {min} % de silice ajoutée ({silica} %) ont tendance à tressailler les émaux ; testez l’accord terre-émail.",
+  "body-drying-shrinkage-high": "Le retrait au séchage ({shrinkage} %) dépasse {max} %, seuil à partir duquel le risque de fissuration et de déformation augmente.",
+  "body-casting-plastic-range": "La part d’argile plastique ({plastic} %) sort de la plage habituelle de {low}–{high} % pour une barbotine de coulage.",
+  "body-casting-bentonite-high": "Le plastifiant gonflant ({plasticizer} %) dépasse {max} %, ce qui peut rendre une barbotine de coulage thixotrope et lente à s’égoutter."
 }

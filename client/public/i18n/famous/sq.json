@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Një pjesë e kësaj faqeje nuk është përkthyer ende, kështu që shfaqet në anglisht.",
+  "index": {
+    "crumb": "Glazura të njohura",
+    "title": "Glazura të njohura",
+    "lead": "Glazura të njohura në mbarë botën, secila nga materialet e saj tradicionale vendase, me formulën e saj unitare dhe një version nga materialet që shiten aty ku jeni.",
+    "listHeading": "Glazurat",
+    "more": "Po shtohen më shumë glazura: secila shtohet pasi receta dhe materialet e saj mbështeten në të paktën tre burime të lexuara."
+  },
+  "glaze": {
+    "lead": "Një glazurë e njohur ({native}): receta ose analiza e saj tradicionale, pjekja e saj dhe një version nga materialet që shiten aty ku jeni.",
+    "aboutHeading": "Rreth {name}",
+    "nativeName": "Emri vendas",
+    "origin": "Ku",
+    "period": "Kur",
+    "firing": "Pjekja",
+    "cone": "kon {cone}",
+    "historyOnly": "Vetëm për histori: kjo glazurë është bërë me plumb. Analiza e saj shfaqet si histori, jo si recetë për ta përzier. Versioni më poshtë është një glazurë tjetër, pa plumb.",
+    "recipeHeading": "Receta tradicionale",
+    "material": "Materiali",
+    "amount": "Sasia",
+    "unityHeading": "Formula unitare",
+    "analysisHeading": "Analiza historike",
+    "oxide": "Oksidi",
+    "percent": "Peshë %",
+    "useHeading": "Provojeni",
+    "open": "Hapni këtë recetë",
+    "openLeadFree": "Hapni versionin pa plumb",
+    "leadFreeTitle": "Stili {name}, pa plumb",
+    "allLink": "Të gjitha glazurat e njohura",
+    "safetyHeading": "Siguria",
+    "safeMixing": "Përzierja e sigurt dhe ajrosja",
+    "firingGuide": "Pjekja në furrë qeramike",
+    "makingGuide": "Si të përgatisni një glazurë",
+    "sourcesHeading": "Burimet",
+    "link": "Hapni",
+    "opened": "lexuar më {date}"
+  },
+  "local": {
+    "heading": "Me materialet tuaja vendase",
+    "leadFreeHeading": "Versioni pa plumb",
+    "intro": "Formula unitare e recetës tradicionale, e bërë nga materialet standarde që shiten aty ku blini. Zgjidhni ku blini për ta parë.",
+    "region": "Ku blini materiale",
+    "proposal": "Materialet e vetë propozimit",
+    "pick": "Zgjidhni…",
+    "untested": "E llogaritur, ende e patestuar në pjekje.",
+    "testFirst": "Piqni pllakëza prove para se ta përdorni në ndonjë enë dhe testoni sipërfaqen për ushqim për çlirimin e metaleve.",
+    "untestedNote": "E llogaritur, ende e patestuar në pjekje: piqni pllakëza prove para përdorimit.",
+    "close": "I afrohet shumë formulës së synuar.",
+    "fair": "I afrohet mjaftueshëm formulës së synuar.",
+    "poor": "Këto materiale nuk mund t’i afrohen formulës së synuar.",
+    "none": "Materialet që shiten atje nuk mund ta bëjnë.",
+    "choose": "Zgjidhni ku blini materiale për ta parë të përgatitur nga ato që shiten atje."
+  },
+  "atmospheres": {
+    "oxidation": "oksidim",
+    "reduction": "reduktim",
+    "neutral": "neutrale",
+    "wood": "pjekje me dru",
+    "salt": "pjekje me kripë",
+    "soda": "pjekje me sodë"
+  }
+}

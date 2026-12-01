@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Ekitabo kyo eky’omu kkolero",
+    "signedInAs": "Oyingidde nga {email}.",
+    "trying": "Ogezesa Glazecalc nga {name}. Tandika n’enkola ya glaze.",
+    "welcomeBack": "Tandikira w’owummulidde.",
+    "welcome": {
+      "heading": "Tukusanyukidde ku Glazecalc",
+      "text": "Ekitabo kyo kitegeefu. Omutendera omusooka omulungi: wandiikamu glaze gy’otera okutabula, ebikozesebwa byayo n’emiwendo gyabyo, olabe fomula yaayo ey’obumu.",
+      "firstRecipe": "Tandika enkola yo esooka",
+      "confirmHeading": "Kakasa email yo",
+      "confirm": "Kakasa email yo: twakuweereza akagatta ku {email}. Okuyingira okw’emitendera ebiri kukwetaaga. <account>Olupapula lwo olw’akawunti</account> lusobola okuddamu okukikaweereza.",
+      "confirmText": "Twakuweereza akagatta ku {email}. Kiggulewo okukakasa nti endagiriro yiyo: okuyingira okw’emitendera ebiri kukwetaaga. <account>Olupapula lwo olw’akawunti</account> lusobola okuddamu okukikaweereza."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Enkola za glaze",
+        "text": "Zimba glaze okuva mu bikozesebwa n’emiwendo, laba fomula yaayo ey’obumu, era ogitereke."
+      },
+      "import": {
+        "title": "Teekamu enkola za glaze",
+        "text": "Teekamu enkola okuva ku mukutu, mu lupapula lw’ebibalo oba mu biwandiiko, kebera ebisomeddwa, era obitereke."
+      },
+      "blends": {
+        "title": "Ebitabule by’obukate bw’okugezesa",
+        "text": "Tabula enkola zo bbiri, ssatu oba nnya mu mitendera mu bukate obuliko namba, n’ebya kupima ku buli kamu."
+      },
+      "material": {
+        "title": "Ebikozesebwa",
+        "text": "Ggattako ebikozesebwa byo ebibisi, okuva mu fomula y’obukemiko oba okwekenneenya kw’omutunzi."
+      },
+      "additive": {
+        "title": "Ebyongerwamu n’ebiteeka langi",
+        "text": "Kuuma ebiteeka langi n’ebizibikira okulabika by’ogatta waggulu wa glaze enkulu."
+      },
+      "firing": {
+        "title": "Ebiwandiiko by’okwokya",
+        "text": "Wandiika essaawa, ebbugumu ne cones ku buli mulundi gw’okwokya."
+      },
+      "notes": {
+        "title": "Ebiwandiiko",
+        "text": "Kuuma ebivudde mu kugezesa n’ekirala kyonna ekisaana okujjukira."
+      },
+      "advice": {
+        "title": "Amagezi ga glaze",
+        "text": "Ebirowoozo ku kutabula, okuteekako glaze n’okwokya, wamu n’amagezi go."
+      },
+      "guides": {
+        "title": "Ebiragirira",
+        "text": "Okuva ku glaze kye kiri okutuuka ku kugyokya, n’okukuuma buli omu mu bukuumi mu kkubo."
+      },
+      "trash": {
+        "title": "Ebisuuliddwa",
+        "text": "Ddiizaayo bye waggyawo mu nnaku 30 eziyise."
+      },
+      "account": {
+        "title": "Akawunti n’enteekateeka",
+        "text": "Enteekateeka, ekigambo kyo eky’ekyama, okuyingira okw’emitendera ebiri, n’okuwanula byonna by’okuuma wano."
+      }
+    },
+    "newHere": "Omupya mu fomula z’obumu? <advice>Olupapula lw’amagezi</advice> lunnyonnyola ebikulu, era <about>olupapula lw’ebikwata ku</about> lulaga engeri Glazecalc gy’ekola."
+  },
+  "firing": {
+    "title": "Ebiwandiiko by’okwokya",
+    "lead": "Wandiika buli mulundi gw’okwokya: essaawa, ebbugumu, cones n’ebiwandiiko by’ekyoto.",
+    "newHeading": "Okwokya okupya",
+    "titleLabel": "Omutwe",
+    "kiln": "Ekyoto",
+    "date": "Ennaku z’omwezi",
+    "notes": "Ebiwandiiko",
+    "fieldSelect": "Ebipimo eby’okuwandiika",
+    "addField": "Ggattako ekifo",
+    "included": "Ebifo mu kiwandiiko kino",
+    "moveLeft": "Sembeza ekifo ku kkono",
+    "moveRight": "Sembeza ekifo ku ddyo",
+    "removeField": "Ggyawo ekifo",
+    "addRow": "Ggattako olunyiriri mu mmeeza y’okwokya",
+    "addRowWhy": "Sooka ogatteko ekifo.",
+    "recordHeading": "Wandiika okwokya",
+    "rowActions": "Ebikolwa ku lunyiriri",
+    "cell": "{field} olunyiriri {row}",
+    "removeRow": "Ggyawo olunyiriri",
+    "save": "Tereka",
+    "storedHeading": "Okwokya kwange okuterekeddwa",
+    "noneSaved": "Tewali konna kati. Okwokya okuterekeddwa kulabikira wano.",
+    "storedIn": "Kyokebwa mu {kiln} nga {date}.",
+    "storedOn": "Kyokebwa nga {date}.",
+    "storedNotes": "Ebiwandiiko: {notes}",
+    "titleMissing": "Wa okwokya omutwe.",
+    "fieldsMissing": "Ggattako waakiri ekifo kimu eky’okuwandiika, nga {example}.",
+    "chooseField": "Londa ekifo eky’okugattako, oluvannyuma nyiga Ggattako ekifo.",
+    "fetchFailed": "Wabuzeewo ensobi mu kufuna ebiwandiiko by’okwokya.",
+    "saved": "Kituukiridde mu kugatta ekiwandiiko ky’okwokya ku server.",
+    "saveFailed": "Ensobi: okusaba ku server kulemye.",
+    "recipesHeading": "Enkola za glaze ezaayokebwa mu kwo",
+    "noRecipes": "Tewali nkola zigattiddwako kati.",
+    "recipesFailed": "Enkola zo tezaasobodde kufunibwa, kale tewali esobola kugattibwako kati.",
+    "pickRecipe": "Enkola eyayokebwa mu kwo",
+    "linkRecipe": "Gatta enkola",
+    "unlink": "Ggyaako",
+    "unlinkRecipe": "Ggyaako {title}",
+    "linkFailed": "Okugatta tekwasobodde kuterekebwa."
+  },
+  "notes": {
+    "title": "Ebiwandiiko",
+    "lead": "Ekirala kyonna ekisaana okujjukira ku glaze zo.",
+    "newHeading": "Ekiwandiiko ekipya",
+    "titleLabel": "Omutwe",
+    "content": "Ekiwandiiko",
+    "save": "Tereka",
+    "mineHeading": "Ebiwandiiko byange ebiterekeddwa",
+    "noneSaved": "Tewali byonna kati. Ebiwandiiko ebiterekeddwa birabikira wano.",
+    "titleMissing": "Wa ekiwandiiko omutwe.",
+    "contentMissing": "Wandiika ekiwandiiko.",
+    "untitled": "Ekiwandiiko ekitaliiko mutwe",
+    "fetchFailed": "Wabuzeewo ensobi mu kufuna ebiwandiiko.",
+    "saved": "Kituukiridde mu kugatta ekiwandiiko ku server.",
+    "saveFailed": "Ensobi: okusaba ku server kulemye."
+  },
+  "trash": {
+    "title": "Ebisuuliddwa",
+    "lead": "Bye waggyawo (enkola za glaze, ebikozesebwa, ebyongerwamu, ebiwandiiko, ebiwandiiko by’okwokya n’amagezi) bilinda wano okumala ennaku 30. Biddiizeeyo, oba biggyewo ddala.",
+    "listHeading": "Mu bisuuliddwa",
+    "none": "Ebisuuliddwa bikalu.",
+    "untitled": "Ekitaliiko mutwe",
+    "kinds": {
+      "recipes": "Enkola ya glaze",
+      "materials": "Ekikozesebwa",
+      "additives": "Ekyongerwamu",
+      "notes": "Ekiwandiiko",
+      "firing": "Ekiwandiiko ky’okwokya",
+      "advice": "Amagezi",
+      "other": "Ekiwandiiko"
+    },
+    "removedOn": "Kyaggibwawo {date}",
+    "goesOn": "Kiggibwawo ddala {date}",
+    "byApp": "Kyaggibwawo pulogulaamu egattiddwa",
+    "putBack": "Ddiizaayo",
+    "putBackName": "Ddiizaayo {name}",
+    "restored": "“{name}” kiddiiziddwayo we kyali.",
+    "restoredAlready": "“{name}” kyaddiizibwayo dda.",
+    "restoreFailed": "“{name}” tekyasobodde kuddiizibwayo. Gezaako nate.",
+    "deleted": "“{name}” kiggiddwawo ddala.",
+    "empty": "Kaza Ebisuuliddwa",
+    "emptyQuestion": "Oggyawo ddala {count, plural, one {ekiwandiiko #} other {ebiwandiiko byonna #}} ebiri mu bisuuliddwa? Kino tekisobola kuddirwamu.",
+    "emptyYes": "Yee, bikaze",
+    "emptying": "Bikaza...",
+    "emptied": "Ebisuuliddwa bikalu.",
+    "emptyFailed": "Ebisuuliddwa tebyasobodde kukazibwa. Gezaako nate.",
+    "fetchFailed": "Ebisuuliddwa tebyasobodde kutikkibwa. Gezaako nate."
+  }
+}

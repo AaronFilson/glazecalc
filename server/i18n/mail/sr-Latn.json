@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Vaša Glazecalc lozinka je promenjena",
+    "text": "Lozinka za Glazecalc nalog {account} upravo je promenjena, i svaki uređaj koji je bio prijavljen je odjavljen.\n\nAko ste to bili vi, nema ništa drugo da uradite. Ako niste, odmah resetujte svoju lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Zatražen je novi imejl za vaš Glazecalc nalog",
+    "text": "Upravo je zatražena promena imejla na Glazecalc nalogu {account}. Veza je poslata na novu adresu, a promena se dešava tek kada se ta veza otvori.\n\nAko ste to bili vi, nema ništa drugo da uradite. Ako niste, neko možda zna vašu lozinku: odmah je resetujte na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Potvrdite svoj novi imejl za Glazecalc",
+    "text": "Neko (nadamo se vi) zatražio je da koristi {account} kao imejl za svoj Glazecalc nalog.\n\nDa biste izvršili promenu, otvorite ovu vezu u roku od {hours} sati:\n\n{link}\n\nVeza radi jednom, i svaki uređaj koji je bio prijavljen biće odjavljen. Ako ovo niste tražili, zanemarite ovaj imejl; ništa se neće promeniti.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "nikad ne pitaj. Izmene iz aplikacija i tokena za pristup prave se odmah",
+    "removals": "pitaj samo pre uklanjanja: premeštanje zapisa u Korpu za otpatke ili uklanjanje sirovine sa sirovina na zalihi. Ostale izmene iz aplikacija i tokena za pristup prave se odmah"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc sada pita manje pre nego što aplikacije izmene vaše zapise",
+    "text": "Opcija Potvrdi pre izmena na Glazecalc nalogu {account} upravo je podešena na: {choice}.\n\nAko ste to bili vi, nema ništa drugo da uradite. Možete je videti i izmeniti na Povezanim aplikacijama na {page}\n\nAko niste, vratite je tamo, opozovite svaku aplikaciju ili token koji ne poznajete i odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Aplikacija je povezana sa vašim Glazecalc nalogom",
+    "opening": "Aplikacija je povezana sa Glazecalc nalogom {account} dana {date} u {time} (UTC).\n\n",
+    "named": "Aplikacija: „{name}”\n",
+    "checked": "Njena adresa, koju je proverio Glazecalc: {host}\n",
+    "selfDescribed": "Sama se registrovala, pa je njen naziv samo ono što kaže o sebi.\n",
+    "answerAt": "Odgovor prima na: {host}\n",
+    "loopback": "Odgovor prima na računaru sa kog je povezana ({host}).\n",
+    "read": "\nMože da čita recepte, svesku, sirovine, zalihu i podešavanja sačuvana na nalogu. Ne može ništa da menja.\n\n",
+    "write": "\nMože da čita recepte, svesku, sirovine, zalihu i podešavanja sačuvana na nalogu, a narednih {days} dana može i da ih menja: da pravi i menja zapise i da ih premešta u Korpu za otpatke. Svaka izmena čuva verziju zapisa onakvu kakva je bila, tako da je možete poništiti na veb-sajtu.\n\n",
+    "closing": "Ako ste to bili vi, nema ništa drugo da uradite. Možete videti šta radi i opozvati je na {page}\n\nAko niste, opozovite je tamo i odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Vaš Glazecalc nalog je obrisan",
+    "text": "Glazecalc nalog {account} je obrisan, sa svim što je u njemu bilo sačuvano: receptima, sirovinama, pečenjima, beleškama i podešavanjima. To se ne može poništiti.\n\nKopije u rezervnim kopijama sajta brišu se kako rezervne kopije ističu, u roku od {days} dana.\n\nMožete napraviti novi nalog u bilo kom trenutku.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "aplikacija za potvrdu identiteta",
+    "passkey": "pristupni ključ „{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "Dodat je korak prijave na vaš Glazecalc nalog",
+    "text": "Ovo je upravo dodato na Glazecalc nalog {account} kao drugi korak za prijavu: {method}.\n\nAko ste to bili vi, nema ništa drugo da uradite. Čuvajte svoje kodove za oporavak negde na bezbednom. Ako niste, neko možda zna vašu lozinku: odmah je resetujte na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Prijava u dva koraka na vašem Glazecalc nalogu biće isključena",
+    "text": "Neko je zatražio da se prijava u dva koraka isključi na Glazecalc nalogu {account}, jer su svaka aplikacija za potvrdu identiteta, pristupni ključ i kod za oporavak za njega izgubljeni.\n\nPrijava u dva koraka biće isključena dana {date} osim ako pre toga ne pišete na privacy@glazecalcapp.com. Posle toga, na nalog se može prijaviti samo lozinkom.\n\nAko ste to bili vi, nema ništa drugo da uradite. Ako niste, odmah pišite na privacy@glazecalcapp.com i odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Prijava u dva koraka je isključena na vašem Glazecalc nalogu",
+    "text": "Prijava u dva koraka upravo je isključena na Glazecalc nalogu {account}: svaka aplikacija za potvrdu identiteta, pristupni ključ i kod za oporavak su uklonjeni, i svaki uređaj koji je bio prijavljen je odjavljen. Za prijavu je sada potrebna samo lozinka.\n\nMožete ponovo uključiti prijavu u dva koraka na stranici svog naloga. Ako ovo niste tražili, odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Uklonjen je korak prijave sa vašeg Glazecalc naloga",
+    "text": "Ovo je upravo uklonjeno sa Glazecalc naloga {account} kao drugi korak za prijavu: {method}. Ako je to bio poslednji, za prijavu je sada potrebna samo lozinka.\n\nAko ste to bili vi, nema ništa drugo da uradite. Ako niste, odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Dodat je novi način prijave na vaš Glazecalc nalog",
+    "text": "Sada se možete prijavljivati na Glazecalc nalog {account} pomoću {provider}.\n\nAko ste to bili vi, nema ništa drugo da uradite. Ako niste, prekinite tu vezu na stranici svog naloga na {page} i odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Uklonjen je način prijave sa vašeg Glazecalc naloga",
+    "text": "Veza sa {provider} je prekinuta sa Glazecalc naloga {account}, i više se ne može koristiti za prijavu na njega.\n\nAko ste to bili vi, nema ništa drugo da uradite. Ako niste, neko je možda prijavljen na vaš nalog: odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Novi kodovi za oporavak za vaš Glazecalc nalog",
+    "text": "Novi kodovi za oporavak upravo su napravljeni za Glazecalc nalog {account}. Stari kodovi više ne važe.\n\nAko ste to bili vi, čuvajte nove kodove negde na bezbednom. Ako niste, odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Iskorišćen je kod za oporavak na vašem Glazecalc nalogu",
+    "text": "Jedan od kodova za oporavak za Glazecalc nalog {account} upravo je iskorišćen, pa više neće raditi. Preostalih neiskorišćenih kodova: {left}. Možete napraviti nove kodove na stranici svog naloga: {page}\n\nAko to niste bili vi, neko možda ima vašu lozinku i vaše kodove: odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Resetujte svoju Glazecalc lozinku",
+    "text": "Neko (nadamo se vi) zatražio je resetovanje lozinke za Glazecalc nalog {account}.\n\nDa biste izabrali novu lozinku, otvorite ovu vezu u roku od {minutes} minuta:\n\n{link}\n\nVeza radi jednom. Ako ovo niste tražili, zanemarite ovaj imejl; vaša lozinka ostaje ista.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Vaša Glazecalc lozinka je promenjena",
+    "opening": "Lozinka za Glazecalc nalog {account} upravo je resetovana, i svaki uređaj koji je bio prijavljen je odjavljen.\n\n",
+    "stopped": "Za slučaj da je neko drugi imao staru lozinku, resetovanje je takođe zaustavilo sledeće:\n\n",
+    "tokens": "- Tokene za pristup i povezane aplikacije koje su mogle pristupiti vašem sačuvanom radu ({count}). Ako vam još trebaju, napravite novi token na stranici svog naloga na {page}\n",
+    "providers": "- Prijavljivanje pomoću {providers}, što možete ponovo povezati na stranici svog naloga na {page}\n",
+    "shareLinks": "- Veze koje ste napravili za deljenje recepata. Možete napraviti nove iz svakog recepta.\n",
+    "closing": "\nAko ste to bili vi, nema ništa drugo da uradite. Ako niste, odmah resetujte svoju lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Neko je uneo vašu Glazecalc lozinku ali nije dovršio prijavu",
+    "text": "Neko je uneo tačnu lozinku za Glazecalc nalog {account}, ali nije dovršio drugi korak prijave. Vaš drugi korak ga je zadržao van naloga.\n\nAko ste to bili vi, nema ništa drugo da uradite. Ako niste, neko zna vašu lozinku: promenite je odmah. Možete je resetovati na {forgot}\n\nPosle 10 pogrešnih kodova iz aplikacije za potvrdu identiteta, kodovi se odbijaju jedan sat; posle još 10, jedan dan; a zatim svaki put nedelju dana. Pristupni ključ ili kod za oporavak i dalje rade dok se kodovi odbijaju. Resetovanje lozinke putem imejla izbacuje tu osobu: svaka prijava koju je započela prestaje, lozinka koju zna prestaje da radi i kodovi ponovo rade.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Token za pristup vašem Glazecalc nalogu uskoro ističe",
+    "text": "Token za pristup pod nazivom „{name}” na Glazecalc nalogu {account} prestaje da radi dana {date}.\n\nAko ga još koristite, napravite novi token pre toga na {page} i dajte ga svom asistentu ili skripti umesto starog. Ako ga više ne koristite, nema ništa da uradite.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Novi token za pristup za vaš Glazecalc nalog",
+    "text": "Token za pristup pod nazivom „{name}” upravo je napravljen za Glazecalc nalog {account}. Može da čita recepte, sirovine, beleške i zapisnike pečenja sačuvane na nalogu do {date}.\n\nAko ste to bili vi, nema ništa drugo da uradite. Možete videti i opozvati svoje tokene na {page}\n\nAko niste, opozovite ga tamo i odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Novi token za pristup koji može da menja vaše Glazecalc zapise",
+    "text": "Token za pristup pod nazivom „{name}” upravo je napravljen za Glazecalc nalog {account}. Može da čita i menja recepte, sirovine, beleške i zapisnike pečenja sačuvane na nalogu, i da ih premešta u Korpu za otpatke, do {date}. Svaka izmena koju napravi čuva zapis onakav kakav je bio, tako da je možete poništiti na veb-sajtu.\n\nAko ste to bili vi, nema ništa drugo da uradite. Možete videti i opozvati svoje tokene na {page}\n\nAko niste, opozovite ga tamo i odmah resetujte lozinku na {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Potvrdite svoj imejl za Glazecalc",
+    "text": "Neko (nadamo se vi) napravio je Glazecalc nalog sa adresom {account}.\n\nDa biste potvrdili da je ova adresa vaša, otvorite ovu vezu u roku od {hours} sati:\n\n{link}\n\nVeza radi jednom. Ako niste napravili nalog, zanemarite ovaj imejl; ništa drugo vam neće biti poslato osim ako to ne zatražite.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

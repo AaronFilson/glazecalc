@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Shkruani një formulë me numra të thjeshtë, si {typed}: numrat shfaqen si nënshkrime, {shown}. Për të lidhur pjesët e një formule, si te {joined}, kopjoni këtë pikë:",
+    "relatedTo": "Lidhur me",
+    "notes": "Shënime",
+    "loi": "Humbja në pjekje (LOI), %",
+    "molecularWeight": "Pesha molekulare e formulës së papjekur (përdoret vetëm nëse LOI është bosh)",
+    "formulaHeading": "Formula, pas pjekjes",
+    "oxideSelection": "Oksidi",
+    "noOxide": "asnjë",
+    "addOxide": "Shtoni oksidin në listë",
+    "formulaIn": "Kjo formulë është në",
+    "percent": "Përqind",
+    "molecular": "Molekulare (unitare)",
+    "amount": "sasia",
+    "removeOxide": "Hiqni",
+    "removeOxideName": "Hiqni {oxide} nga formula",
+    "save": "Ruani",
+    "elements": "Elementet",
+    "removeNote": "Recetat e ruajtura mbajnë kopjen e tyre, kështu që nuk do të ndryshojnë.",
+    "saveFailed": "Gabim: kërkesa drejtuar serverit dështoi."
+  },
+  "material": {
+    "title": "Materiale",
+    "lead": "Lëndët tuaja të para, të futura si formulë kimike ose si analizë oksidesh.",
+    "newHeading": "Shtoni një material",
+    "name": "Emri",
+    "rawFormula": "Formula e papjekur",
+    "weightsNote": "Peshat ekuivalente dhe pas pjekjes llogariten nga formula dhe LOI kur ruani.",
+    "mineHeading": "Materialet e mia",
+    "none": "Asnjë ende. Materialet që shtoni më poshtë mund të hyjnë në recetat tuaja, krahas atyre standarde.",
+    "rawFormulaColumn": "Formula e papjekur",
+    "standardHeading": "Materialet standarde",
+    "fetchFailed": "Ndodhi një gabim gjatë marrjes së informacionit për materialet.",
+    "standardFetchFailed": "Ndodhi një gabim gjatë marrjes së informacionit për materialet standarde.",
+    "saved": "Sukses. Materiali u shtua në bazën e të dhënave."
+  },
+  "additive": {
+    "title": "Shtesa dhe ngjyrues",
+    "lead": "Ngjyrues dhe opakuarës të matur mbi recetën bazë, si kobalti ose oksidi i kallajit. Një recetë mund t’i lërë jashtë formulës unitare ose t’i numërojë brenda saj.",
+    "newHeading": "Shtoni një shtesë ose ngjyrues",
+    "name": "Emri",
+    "formulaAsSold": "Formula, ashtu siç shitet",
+    "noChemistry": "Nuk ka analizë oksidesh, si një pigment komercial: lëreni jashtë formulës unitare",
+    "firedNote": "Jepni çfarë i jep glazurës pas pjekjes: oksidi i zi i kobaltit, {asSold}, është {fired} me një LOI {loi}%. Pastaj një recetë mund ta numërojë në formulën unitare.",
+    "mineHeading": "Shtesat dhe ngjyruesit e mi",
+    "none": "Asnjë ende. Shtesat që shtoni më poshtë mund të hyjnë në recetat tuaja, krahas atyre standarde.",
+    "standardHeading": "Shtesat standarde",
+    "fetchFailed": "Ndodhi një gabim gjatë marrjes së informacionit për shtesat.",
+    "standardFetchFailed": "Ndodhi një gabim gjatë marrjes së informacionit për shtesat standarde.",
+    "saved": "Sukses. Shtesa u shtua në bazën e të dhënave."
+  }
+}

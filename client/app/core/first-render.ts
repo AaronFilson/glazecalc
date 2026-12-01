@@ -43,7 +43,10 @@ const COUNTRY_OF = new Map([
   // Round 10, by the whole code, since bare pt and es stay Portugal's and Spain's: Brazilian Portuguese for
   // Brazil, and Latin American Spanish for Mexico, the largest country that reads it.
   ['pt-BR', 'BR'],
-  ['es-419', 'MX']
+  ['es-419', 'MX'],
+  // Round 18: Southern Sotho uses South African orthography (st-ZA, matching CLDR st), so pages stay
+  // prerendered for ZA even with Lesotho (LS) in REGIONS.
+  ['st', 'ZA']
 ]);
 
 /**

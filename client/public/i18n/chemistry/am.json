@@ -19,5 +19,11 @@
   "bad-formula": "ፎርሙላውን መተንተን አልተቻለም፥ {formula}",
   "analysis-total": "የጥሬ ዕቃው {material} ትንተና LOIን ጨምሮ ድምሩ {total}% ነው፤ የሚጠበቀው ወደ 100% ገደማ ነው።",
   "stored-equivalent": "የተቀመጠው የጥሬ ዕቃው {material} ተመጣጣኝ ክብደት ከፎርሙላው እና ከLOI ጋር አይጣጣምም፤ በምትኩ ፎርሙላው እና LOI ጥቅም ላይ ውለዋል።",
-  "trace-flux": "የግላዝ አዘገጃጀቱ የፍለክስ ኦክሳይዶችን በጣም ጥቂት ብቻ ይዟል፤ ስለዚህ UMF ትርጉም ያለው አይደለም።"
+  "trace-flux": "የግላዝ አዘገጃጀቱ የፍለክስ ኦክሳይዶችን በጣም ጥቂት ብቻ ይዟል፤ ስለዚህ UMF ትርጉም ያለው አይደለም።",
+  "body-expansion-quartz": "የሙቀት መስፋፋቱ ({expansion} × 10⁻⁶/°C) እያንዳንዱን ኦክሳይድ እንደ ብርጭቆ ይቆጥራል። የሸክላ አካል የተወሰነውን ሲሊካ እንደ ኳርትዝ ይይዛል፣ እና የበለጠ የሚስፋፋ ክሪስቶባላይት ሊፈጥር ስለሚችል ትክክለኛው መስፋፋቱ ከፍ ያለ ነው፤ የሸክላ አካላትን በዚህ ያነጻጽሩ፣ ግን የግላዝ መገጣጠምን ይፈትሹ።",
+  "body-unclassified-materials": "ያልተመደቡ ጥሬ ዕቃዎች ({materials}) የጥሬ ዕቃ ምድብ እስኪሰጣቸው ድረስ ተለጣጭ ያልሆኑ ተደርገው ይቆጠራሉ።",
+  "body-porcelain-low-silica": "ከ{min}% ገደማ ያነሰ ተጨማሪ ሲሊካ ({silica}%) ያላቸው ፖርሲሊኖች ግላዞችን ለcrazing ያጋልጣሉ፤ የግላዝ መገጣጠምን ይፈትሹ።",
+  "body-drying-shrinkage-high": "የማድረቅ መቀነስ ({shrinkage}%) ከ{max}% በላይ ነው፤ እዚያም የመሰንጠቅና የመጣመም ስጋት ይጨምራል።",
+  "body-casting-plastic-range": "ተለጣጭ ሸክላ ድርሻ ({plastic}%) ከተለመደው {low}–{high}% የcasting slip ክልል ውጭ ነው።",
+  "body-casting-bentonite-high": "የሚያብጥ plasticizer ({plasticizer}%) ከ{max}% ይበልጣል፤ ይህም casting slipን thixotropic እና ቀስ ብሎ የሚፈስ ሊያደርገው ይችላል።"
 }

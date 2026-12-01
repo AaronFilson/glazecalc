@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Phasewete ya hao ya Glazecalc e fetotswe",
+    "text": "Phasewete ya akhaonto ya Glazecalc {account} e sa tswa fetolwa, mme sesebediswa se seng le se seng se neng se kene se ntshitswe.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Haeba ho se jwalo, seta phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Ho kopilwe imeile e ntjha bakeng sa akhaonto ya hao ya Glazecalc",
+    "text": "Ho sa tswa kopuwa phetoho ya imeile akhaontong ya Glazecalc {account}. Lehokelo le rometswe atereseng e ntjha, mme phetoho e etsahala feela ha lehokelo leo le bulwa.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Haeba ho se jwalo, motho e mong a ka tseba phasewete ya hao: e sete botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Tiisa imeile ya hao e ntjha bakeng sa Glazecalc",
+    "text": "Motho e mong (re tshepa hore ke wena) o kopile ho sebedisa {account} e le imeile ya akhaonto ya hae ya Glazecalc.\n\nHo etsa phetoho, bula lehokelo lena nakong ya dihora tse {hours}:\n\n{link}\n\nLehokelo le sebetsa hang feela, mme sesebediswa se seng le se seng se neng se kene se tla ntshwa. Haeba o sa kopa sena, hlokomoloha imeile ena; ha ho letho le tla fetoha.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "o se ke wa botsa le ka mohla. Diphetoho tse tswang ho di-app le di-token tsa phihlello di etswa hanghang",
+    "removals": "botsa pele ho tloswa feela: ho isa rekoto ho Tse lahlilweng, kapa ho tlosa motswako ho Metswako e teng matsohong. Diphetoho tse ding tse tswang ho di-app le di-token tsa phihlello di etswa hanghang"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc jwale e botsa hanyenyane pele di-app di fetola direkoto tsa hao",
+    "text": "Tiisa pele ho diphetoho, akhaontong ya Glazecalc {account}, e sa tswa behwa ho: {choice}.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. O ka e bona mme wa e fetola ho Di-app tse hoketsweng ho {page}\n\nHaeba ho se jwalo, e kgutlisetse morao moo, hlakola app efe kapa efe kapa token eo o sa e tsebeng, mme o sete phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "App e hoketswe akhaontong ya hao ya Glazecalc",
+    "opening": "App e hoketswe akhaontong ya Glazecalc {account} ka la {date} ka {time} (UTC).\n\n",
+    "named": "App: \"{name}\"\n",
+    "checked": "Aterese ya yona, e hlahlobilweng ke Glazecalc: {host}\n",
+    "selfDescribed": "E itlhaodisitse ka boyona, kahoo lebitso la yona ke feela seo e se buang ka yona ka boyona.\n",
+    "answerAt": "E amohela karabo ho: {host}\n",
+    "loopback": "E amohela karabo khomphutheng eo e hoketsweng ho tswa ho yona ({host}).\n",
+    "read": "\nE ka bala di-recipe, buka ya dinoutsu, metswako, shelefo le ditlhophiso tse bolokilweng akhaontong. E ke ke ya fetola letho.\n\n",
+    "write": "\nE ka bala di-recipe, buka ya dinoutsu, metswako, shelefo le ditlhophiso tse bolokilweng akhaontong, mme ka matsatsi a {days} e ka boela ya di fetola: ho etsa le ho fetola direkoto, le ho di isa ho Tse lahlilweng. Phetoho e nngwe le e nngwe e boloka mofuta wa rekoto jwalo ka ha o ne o le, hore o kgone ho o etsolla webosaeteng.\n\n",
+    "closing": "Haeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. O ka bona seo e se etsang mme wa e hlakola ho {page}\n\nHaeba ho se jwalo, e hlakole moo mme o sete phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Akhaonto ya hao ya Glazecalc e hlakotswe",
+    "text": "Akhaonto ya Glazecalc {account} e hlakotswe, le tsohle tse bolokilweng ka hare ho yona: di-recipe, metswako, ho tjhesa, dinoutsu le ditlhophiso. E ke ke ya etsollwa.\n\nDikopi tse ka har’a di-backup tsa saete di hlakolwa ha di-backup di fellwa ke nako, nakong ya matsatsi a {days}.\n\nO ka etsa akhaonto e ntjha nako efe kapa efe.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "app ya netefatso",
+    "passkey": "passkey ya \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "Mohato wa ho kena o kentswe akhaontong ya hao ya Glazecalc",
+    "text": "Sena se sa tswa kenngwa akhaontong ya Glazecalc {account} e le mohato wa bobedi wa ho kena: {method}.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Boloka dikhoutu tsa hao tsa ho kgutlisa sebakeng se bolokehileng. Haeba ho se jwalo, motho e mong a ka tseba phasewete ya hao: e sete botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Ho kena ha mehato e mmedi akhaontong ya hao ya Glazecalc ho tla tingwa",
+    "text": "Motho e mong o kopile hore ho kena ha mehato e mmedi ho tingwe akhaontong ya Glazecalc {account}, hobane app e nngwe le e nngwe ya netefatso, passkey le khoutu ya ho kgutlisa bakeng sa yona di lahlehile.\n\nHo kena ha mehato e mmedi ho tla tingwa ka la {date} ntle le haeba o ngolla ho privacy@glazecalcapp.com pele ho nako eo. Ka morao ho moo, akhaonto e ka kenwa ka phasewete ya yona feela.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Haeba ho se jwalo, ngolla ho privacy@glazecalcapp.com hona jwale, mme o sete phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Ho kena ha mehato e mmedi ho tingwe akhaontong ya hao ya Glazecalc",
+    "text": "Ho kena ha mehato e mmedi ho sa tswa tingwa akhaontong ya Glazecalc {account}: app e nngwe le e nngwe ya netefatso, passkey le khoutu ya ho kgutlisa di tlositswe, mme sesebediswa se seng le se seng se neng se kene se ntshitswe. Ho kena jwale ho hloka phasewete feela.\n\nO ka bulela ho kena ha mehato e mmedi hape leqepheng la akhaonto ya hao. Haeba o sa kopa sena, seta phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Mohato wa ho kena o tlositswe akhaontong ya hao ya Glazecalc",
+    "text": "Sena se sa tswa tloswa akhaontong ya Glazecalc {account} e le mohato wa bobedi wa ho kena: {method}. Haeba e ne e le wa ho qetela, ho kena jwale ho hloka phasewete feela.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Haeba ho se jwalo, seta phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Mokgwa o motjha wa ho kena o kentswe akhaontong ya hao ya Glazecalc",
+    "text": "Jwale o ka kena akhaontong ya Glazecalc {account} ka {provider}.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Haeba ho se jwalo, e kgaole leqepheng la akhaonto ya hao ho {page} mme o sete phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Mokgwa wa ho kena o tlositswe akhaontong ya hao ya Glazecalc",
+    "text": "{provider} e kgaotswe ho tswa akhaontong ya Glazecalc {account}, mme e ke ke ya hlola e sebediswa ho kena ho yona.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Haeba ho se jwalo, motho e mong a ka be a kene akhaontong ya hao: seta phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Dikhoutu tse ntjha tsa ho kgutlisa bakeng sa akhaonto ya hao ya Glazecalc",
+    "text": "Dikhoutu tse ntjha tsa ho kgutlisa di sa tswa etswa bakeng sa akhaonto ya Glazecalc {account}. Dikhoutu tsa kgale ha di sa sebetsa.\n\nHaeba e ne e le wena, boloka dikhoutu tse ntjha sebakeng se bolokehileng. Haeba ho se jwalo, seta phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Khoutu ya ho kgutlisa e sebedisitswe akhaontong ya hao ya Glazecalc",
+    "text": "E nngwe ya dikhoutu tsa ho kgutlisa tsa akhaonto ya Glazecalc {account} e sa tswa sebediswa, kahoo e ke ke ya sebetsa hape. Dikhoutu tse sa sebediswang tse setseng: {left}. O ka etsa dikhoutu tse ntjha leqepheng la akhaonto ya hao: {page}\n\nHaeba e ne e se wena, motho e mong a ka ba a na le phasewete ya hao le dikhoutu tsa hao: seta phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Seta phasewete ya hao ya Glazecalc botjha",
+    "text": "Motho e mong (re tshepa hore ke wena) o kopile ho seta phasewete ya akhaonto ya Glazecalc {account} botjha.\n\nHo kgetha phasewete e ntjha, bula lehokelo lena nakong ya metsotso e {minutes}:\n\n{link}\n\nLehokelo le sebetsa hang feela. Haeba o sa kopa sena, hlokomoloha imeile ena; phasewete ya hao e dula e tshwana.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Phasewete ya hao ya Glazecalc e fetotswe",
+    "opening": "Phasewete ya akhaonto ya Glazecalc {account} e sa tswa setwa botjha, mme sesebediswa se seng le se seng se neng se kene se ntshitswe.\n\n",
+    "stopped": "Ebang motho e mong o ne a na le phasewete ya kgale, ho seta botjha ho emisitse tsena hape:\n\n",
+    "tokens": "- Di-token tsa phihlello le di-app tse hoketsweng tse neng di ka fihla mosebetsing wa hao o bolokilweng ({count}). Haeba o ntse o hloka e nngwe, etsa token e ntjha leqepheng la akhaonto ya hao ho {page}\n",
+    "providers": "- Ho kena ka {providers}, eo o ka e hokelang hape leqepheng la akhaonto ya hao ho {page}\n",
+    "shareLinks": "- Mahokelo ao o neng o a entse ho arolelana di-recipe. O ka etsa a matjha ho tswa ho recipe e nngwe le e nngwe.\n",
+    "closing": "\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Haeba ho se jwalo, seta phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Motho e mong o kentse phasewete ya hao ya Glazecalc empa ha a qeta ho kena",
+    "text": "Motho e mong o kentse phasewete e nepahetseng bakeng sa akhaonto ya Glazecalc {account}, empa ha a qeta mohato wa bobedi wa ho kena. Mohato wa hao wa bobedi o ba thibetse kantle.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. Haeba ho se jwalo, motho e mong o tseba phasewete ya hao: e fetole hanghang. O ka e seta botjha ho {forgot}\n\nKa morao ho dikhoutu tse 10 tse fosahetseng ho tswa ho app ya netefatso, dikhoutu di a hanelwa ka hora; ka morao ho tse 10 hape, ka letsatsi; mme ebe ka beke nako e nngwe le e nngwe. Passkey kapa khoutu ya ho kgutlisa e ntse e sebetsa ha dikhoutu di hanelwa. Ho seta phasewete ya hao botjha ka imeile ho kwalla motho eo kantle: ho kena hofe kapa hofe hoo ba ho qadileng ho a fela, phasewete eo ba e tsebang e emisa ho sebetsa, mme dikhoutu di sebetsa hape.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Token ya phihlello bakeng sa akhaonto ya hao ya Glazecalc e fellwa ke nako haufinyane",
+    "text": "Token ya phihlello e rehilweng \"{name}\" akhaontong ya Glazecalc {account} e emisa ho sebetsa ka la {date}.\n\nHaeba o ntse o e sebedisa, etsa token e ntjha pele ho nako eo ho {page} mme o e fe mothusi wa hao kapa script sebakeng sa ya kgale. Haeba o se o sa e sebedise, ha ho letho le lokelang ho etswa.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Token e ntjha ya phihlello bakeng sa akhaonto ya hao ya Glazecalc",
+    "text": "Token ya phihlello e rehilweng \"{name}\" e sa tswa etswa bakeng sa akhaonto ya Glazecalc {account}. E ka bala di-recipe, metswako, dinoutsu le direkoto tsa ho tjhesa tse bolokilweng akhaontong ho fihlela ka la {date}.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. O ka bona mme wa hlakola di-token tsa hao ho {page}\n\nHaeba ho se jwalo, e hlakole moo mme o sete phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Token e ntjha ya phihlello e ka fetolang direkoto tsa hao tsa Glazecalc",
+    "text": "Token ya phihlello e rehilweng \"{name}\" e sa tswa etswa bakeng sa akhaonto ya Glazecalc {account}. E ka bala mme ya fetola di-recipe, metswako, dinoutsu le direkoto tsa ho tjhesa tse bolokilweng akhaontong, le ho di isa ho Tse lahlilweng, ho fihlela ka la {date}. Phetoho e nngwe le e nngwe eo e e etsang e boloka rekoto jwalo ka ha e ne e le, hore o kgone ho e etsolla webosaeteng.\n\nHaeba e ne e le wena, ha ho letho le leng le lokelang ho etswa. O ka bona mme wa hlakola di-token tsa hao ho {page}\n\nHaeba ho se jwalo, e hlakole moo mme o sete phasewete ya hao botjha hanghang ho {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Tiisa imeile ya hao bakeng sa Glazecalc",
+    "text": "Motho e mong (re tshepa hore ke wena) o entse akhaonto ya Glazecalc ka aterese ya {account}.\n\nHo tiisa hore aterese ena ke ya hao, bula lehokelo lena nakong ya dihora tse {hours}:\n\n{link}\n\nLehokelo le sebetsa hang feela. Haeba o sa etsa akhaonto, hlokomoloha imeile ena; ha ho letho le leng le tla romelwa ho wena ntle le haeba o le kopa.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Wɔasesa wo Glazecalc password",
+    "text": "Wɔasesa password ma Glazecalc akawnt {account} seesei ara, na afidie biara a na ɛwɔ mu no afiri mu.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sɛ ɛnyɛ wo a, sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Wɔabisa email foforɔ ama wo Glazecalc akawnt",
+    "text": "Obi abisa email nsesaeɛ wɔ Glazecalc akawnt {account} so. Wɔasoma link akɔ address foforɔ no so, na nsesaeɛ no ba mu bere a wɔabue saa link no pɛ.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sɛ ɛnyɛ wo a, ebia obi nim wo password: sesa no ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Si w’email foforɔ so dua ma Glazecalc",
+    "text": "Obi (yɛgye di sɛ wo ara) bisaeɛ sɛ ɔde {account} bɛyɛ email ama ne Glazecalc akawnt.\n\nNa woadi nsakraeɛ no ho dwuma no, bue link yi wɔ nnɔnhwerewa {hours} ntam:\n\n{link}\n\nLink no yɛ adwuma prɛko pɛ, na afidie biara a ɛwɔ mu bɛfiri mu. Sɛ woammisa yei a, gyae email yi; biribiara rensesa.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "mmisa da. Nsakraeɛ firi apps ne access tokens mu ba mu prɛko pɛ",
+    "removals": "bisa ansa na wɔayi biribi afiri mu nko ara: krataa a wɔde kɔ Bola so, anaa adeɛ a wɔyi firi nneɛma a ɛwɔ wo nsa mu. Nsakraeɛ foforɔ firi apps ne access tokens mu ba mu prɛko pɛ"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Seesei Glazecalc mmisa pii ansa na apps asesa wo nkrataa",
+    "text": "Pene so ansa na wɔasesa, wɔ Glazecalc akawnt {account} so no, wɔayɛ no: {choice}.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Wobɛtumi ahwɛ na woasesa no wɔ Apps a wɔabata ho wɔ {page}\n\nSɛ ɛnyɛ wo a, san fa kɔ sɛdeɛ na ɛteɛ wɔ hɔ, twa app anaa token biara a wonnim mu, na sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Wɔabata app bi ho ama wo Glazecalc akawnt",
+    "opening": "Wɔabata app bi ho ama Glazecalc akawnt {account} wɔ {date} wɔ {time} (UTC).\n\n",
+    "named": "App no: “{name}”\n",
+    "checked": "N’address, a Glazecalc ahwɛ mu: {host}\n",
+    "selfDescribed": "Ɛno ara na ɛtwerɛɛ ne din, enti ne din yɛ deɛ ɛka fa ne ho nko ara.\n",
+    "answerAt": "Ɛgye mmuaeɛ wɔ: {host}\n",
+    "loopback": "Ɛgye mmuaeɛ wɔ kɔmputa a wɔfiri so bataa ho no so ({host}).\n",
+    "read": "\nƐbɛtumi akenkan recipe ahodoɔ, adwuma nwoma, nneɛma, shelf ne nhyehyɛeɛ a wɔasie wɔ akawnt no mu. Ɛntumi nsesa biribiara.\n\n",
+    "write": "\nƐbɛtumi akenkan recipe ahodoɔ, adwuma nwoma, nneɛma, shelf ne nhyehyɛeɛ a wɔasie wɔ akawnt no mu, na nna {days} ntam no ɛbɛtumi asesa wɔn nso: ayɛ na asesa nkrataa, na de wɔn akɔ Bola so. Nsakraeɛ biara kora krataa no sɛdeɛ na ɛteɛ kane, sɛnea wobɛtumi asan akɔ akyi wɔ website no so.\n\n",
+    "closing": "Sɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Wobɛtumi ahwɛ deɛ ɛyɛ na woatwa mu wɔ {page}\n\nSɛ ɛnyɛ wo a, twa mu wɔ hɔ na sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Wɔapepa wo Glazecalc akawnt",
+    "text": "Wɔapepa Glazecalc akawnt {account}, ne biribiara a wɔasie wɔ mu: recipe ahodoɔ, nneɛma, ogya-hye, nsɛm ne nhyehyɛeɛ. Yɛrentumi nsan mfa mma.\n\nDeɛ ɛwɔ site backups mu no bɛpepa bere a backups no berɛ bɛtwam no, wɔ nna {days} ntam.\n\nWobɛtumi abue akawnt foforɔ berɛ biara.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "authenticator app bi",
+    "passkey": "passkey “{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "Wɔde kɔ-mu kwan foforɔ aka wo Glazecalc akawnt ho",
+    "text": "Wɔde yei aka Glazecalc akawnt {account} ho sɛ anammɔn a ɛtɔ so mmienu ma kɔ-mu: {method}.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sie wo recovery codes wɔ baabi a ahobammɔ wɔ. Sɛ ɛnyɛ wo a, ebia obi nim wo password: sesa no ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Wɔbɛdum anammɔn-mmienu kɔ-mu wɔ wo Glazecalc akawnt so",
+    "text": "Obi bisaeɛ sɛ wɔndum anammɔn-mmienu kɔ-mu wɔ Glazecalc akawnt {account} so, efiri sɛ authenticator app, passkey ne recovery code biara a na ɛwɔ hɔ no ayera.\n\nWɔbɛdum anammɔn-mmienu kɔ-mu wɔ {date} gye sɛ wotwerɛ kɔ privacy@glazecalcapp.com ansa na saa da no adu. Ɛno akyi no, wɔbɛtumi de password nko ara akɔ akawnt no mu.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sɛ ɛnyɛ wo a, twerɛ kɔ privacy@glazecalcapp.com seesei, na sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Wɔadum anammɔn-mmienu kɔ-mu wɔ wo Glazecalc akawnt so",
+    "text": "Wɔadum anammɔn-mmienu kɔ-mu wɔ Glazecalc akawnt {account} so: wɔayi authenticator app, passkey ne recovery code biara afiri mu, na afidie biara a na ɛwɔ mu no afiri mu. Seesei kɔ-mu hia password no nko ara.\n\nWobɛtumi asan asɔ anammɔn-mmienu kɔ-mu wɔ w’akawnt kratafa so. Sɛ woammisa yei a, sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Wɔayi kɔ-mu kwan bi afiri wo Glazecalc akawnt so",
+    "text": "Wɔayi yei afiri Glazecalc akawnt {account} so sɛ anammɔn a ɛtɔ so mmienu ma kɔ-mu: {method}. Sɛ ɛno ne deɛ ɛtwa toɔ a, seesei kɔ-mu hia password no nko ara.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sɛ ɛnyɛ wo a, sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Wɔde kɔ-mu kwan foforɔ aka wo Glazecalc akawnt ho",
+    "text": "Seesei wobɛtumi de {provider} akɔ Glazecalc akawnt {account} mu.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sɛ ɛnyɛ wo a, yi bata no firi hɔ wɔ w’akawnt kratafa so wɔ {page} na sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Wɔayi kɔ-mu kwan bi afiri wo Glazecalc akawnt so",
+    "text": "Wɔayi {provider} bata afiri Glazecalc akawnt {account} ho, na wontumi mfa nkɔ mu bio.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sɛ ɛnyɛ wo a, ebia obi wɔ w’akawnt mu: sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Recovery codes foforɔ ma wo Glazecalc akawnt",
+    "text": "Wɔayɛ recovery codes foforɔ ama Glazecalc akawnt {account}. Dedeɛ no nyɛ adwuma bio.\n\nSɛ ɛyɛ wo a, sie codes foforɔ no wɔ baabi a ahobammɔ wɔ. Sɛ ɛnyɛ wo a, sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Wɔde recovery code adi dwuma wɔ wo Glazecalc akawnt so",
+    "text": "Wɔde Glazecalc akawnt {account} recovery codes no mu baako adi dwuma seesei ara, enti ɛrenyɛ adwuma bio. Codes a wɔmmfaa nyɛɛ adwuma a aka: {left}. Wobɛtumi ayɛ codes foforɔ wɔ w’akawnt kratafa so: {page}\n\nSɛ ɛnyɛ wo a, ebia obi wɔ wo password ne wo codes: sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Sesa wo Glazecalc password",
+    "text": "Obi (yɛgye di sɛ wo ara) bisaeɛ sɛ wɔnsesa password ma Glazecalc akawnt {account}.\n\nNa woapaw password foforɔ no, bue link yi wɔ simma {minutes} ntam:\n\n{link}\n\nLink no yɛ adwuma prɛko pɛ. Sɛ woammisa yei a, gyae email yi; wo password kɔ so tena hɔ.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Wɔasesa wo Glazecalc password",
+    "opening": "Wɔasesa password ma Glazecalc akawnt {account} seesei ara, na afidie biara a na ɛwɔ mu no afiri mu.\n\n",
+    "stopped": "Sɛ ebia obi foforɔ wɔ password dedeɛ no a, nsesaeɛ no gyinaa yeinom nso:\n\n",
+    "tokens": "- Access tokens ne apps a wɔabata ho a na wɔbɛtumi adu w’adwuma a wɔasie so ({count}). Sɛ woda so hia baako a, yɛ token foforɔ wɔ w’akawnt kratafa so wɔ {page}\n",
+    "providers": "- Kɔ-mu ne {providers}, a wobɛtumi asan abata ho wɔ w’akawnt kratafa so wɔ {page}\n",
+    "shareLinks": "- Links a na woayɛ de kyɛ recipe ahodoɔ. Wobɛtumi ayɛ foforɔ afiri recipe biara mu.\n",
+    "closing": "\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sɛ ɛnyɛ wo a, sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Obi hyɛɛ wo Glazecalc password mu nanso wanwie kɔ-mu",
+    "text": "Obi hyɛɛ password pa no mu maa Glazecalc akawnt {account}, nanso wanwie kɔ-mu anammɔn a ɛtɔ so mmienu. W’anammɔn a ɛtɔ so mmienu no sii wɔn kwan.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Sɛ ɛnyɛ wo a, obi nim wo password: sesa no ntɛm ara. Wobɛtumi asesa wɔ {forgot}\n\nWɔ authenticator app codes 10 a ɛnyɛ nokware akyi no, wɔpow codes dɔnhwerewa baako; wɔ 10 foforɔ akyi, da baako; na afei nnawɔtwe baako berɛ biara. Passkey anaa recovery code da so yɛ adwuma bere a wɔpow codes. Wo password nsesaeɛ denam email so to saa nipa no pono mu: kɔ-mu biara a wɔahyɛ aseɛ twa mu, password a wɔnim no gyae adwuma, na codes san yɛ adwuma.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Access token bi ma wo Glazecalc akawnt berɛ retwam ntɛm",
+    "text": "Access token a wɔfrɛ no “{name}” wɔ Glazecalc akawnt {account} so gyae adwuma wɔ {date}.\n\nSɛ woda so de di dwuma a, yɛ token foforɔ ansa na saa da no adu wɔ {page} na fa ma wo boafoɔ anaa script no fa dedeɛ no ananmu. Sɛ wummfa nni dwuma bio a, hwee nni hɔ a wobɛyɛ.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Access token foforɔ ma wo Glazecalc akawnt",
+    "text": "Wɔayɛ access token foforɔ a wɔfrɛ no “{name}” ama Glazecalc akawnt {account}. Ɛbɛtumi akenkan recipe ahodoɔ, nneɛma, nsɛm ne ogya-hye nkrataa a wɔasie wɔ akawnt no mu kɔsi {date}.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Wobɛtumi ahwɛ na woatwa wo tokens mu wɔ {page}\n\nSɛ ɛnyɛ wo a, twa mu wɔ hɔ na sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Access token foforɔ a ɛbɛtumi asesa wo Glazecalc nkrataa",
+    "text": "Wɔayɛ access token foforɔ a wɔfrɛ no “{name}” ama Glazecalc akawnt {account}. Ɛbɛtumi akenkan na asesa recipe ahodoɔ, nneɛma, nsɛm ne ogya-hye nkrataa a wɔasie wɔ akawnt no mu, na de wɔn akɔ Bola so, kɔsi {date}. Nsakraeɛ biara a ɛyɛ no kora krataa no sɛdeɛ na ɛteɛ kane, sɛnea wobɛtumi asan akɔ akyi wɔ website no so.\n\nSɛ ɛyɛ wo a, hwee nni hɔ a wobɛyɛ bio. Wobɛtumi ahwɛ na woatwa wo tokens mu wɔ {page}\n\nSɛ ɛnyɛ wo a, twa mu wɔ hɔ na sesa wo password ntɛm ara wɔ {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Si w’email so dua ma Glazecalc",
+    "text": "Obi (yɛgye di sɛ wo ara) buee Glazecalc akawnt de address {account}.\n\nNa woasi so dua sɛ address yi yɛ wo deɛ no, bue link yi wɔ nnɔnhwerewa {hours} ntam:\n\n{link}\n\nLink no yɛ adwuma prɛko pɛ. Sɛ woammue akawnt a, gyae email yi; wɔrensoma biribi foforɔ biara mmrɛ wo gye sɛ wobisa.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

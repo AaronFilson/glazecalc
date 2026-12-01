@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Ekri yon fòmil ak chif senp, tankou {typed}: kont yo ap parèt anba liy lan, {shown}. Pou kole pati yon fòmil ansanm, tankou nan {joined}, kopye pwen sa a:",
+    "relatedTo": "Ki gen rapò ak",
+    "notes": "Nòt",
+    "loi": "Pèt nan dife (LOI), %",
+    "molecularWeight": "Pwa molekilè fòmil kri a (itilize sèlman si LOI a vid)",
+    "formulaHeading": "Fòmil la, apre kwison",
+    "oxideSelection": "Oksid",
+    "noOxide": "okenn",
+    "addOxide": "Ajoute oksid la nan lis la",
+    "formulaIn": "Fòmil sa a an",
+    "percent": "Pousantaj",
+    "molecular": "Molekilè (inite)",
+    "amount": "kantite",
+    "removeOxide": "Retire",
+    "removeOxideName": "Retire {oxide} nan fòmil la",
+    "save": "Anrejistre",
+    "elements": "Eleman",
+    "removeNote": "Resèt ki anrejistre yo kenbe pwòp kopi pa yo, kidonk yo p ap chanje.",
+    "saveFailed": "Erè: demann lan pou sèvè a echwe."
+  },
+  "material": {
+    "title": "Materyèl",
+    "lead": "Pwòp matyè premyè pa ou yo, antre kòm yon fòmil chimik oswa yon analiz oksid.",
+    "newHeading": "Ajoute yon materyèl",
+    "name": "Non",
+    "rawFormula": "Fòmil kri",
+    "weightsNote": "Pwa ekivalan ak pwa apre kwison kalkile soti nan fòmil la ak LOI a lè ou anrejistre.",
+    "mineHeading": "Materyèl mwen yo",
+    "none": "Poko genyen. Materyèl ou ajoute anba a ka ale nan resèt ou yo, bò kote materyèl estanda yo.",
+    "rawFormulaColumn": "Fòmil kri",
+    "standardHeading": "Materyèl estanda",
+    "fetchFailed": "Te gen yon erè pou jwenn enfòmasyon sou materyèl yo.",
+    "standardFetchFailed": "Te gen yon erè pou jwenn enfòmasyon sou materyèl estanda yo.",
+    "saved": "Siksè. Materyèl la ajoute nan baz done a."
+  },
+  "additive": {
+    "title": "Aditif ak koloran",
+    "lead": "Koloran ak opasifyan ki mezire anplis resèt baz la, tankou kobalt oswa oksid eten. Yon resèt ka kite yo deyò nan fòmil inite a oswa konte yo ladan l.",
+    "newHeading": "Ajoute yon aditif oswa koloran",
+    "name": "Non",
+    "formulaAsSold": "Fòmil, jan li vann",
+    "noChemistry": "Li pa gen okenn analiz oksid, tankou yon pigman seramik komèsyal: kite li deyò nan fòmil inite a",
+    "firedNote": "Antre sa li bay emay la yon fwa li kwit: oksid kobalt nwa, {asSold}, se {fired} ak yon LOI {loi}%. Yon resèt ka konte li nan fòmil inite a apre sa.",
+    "mineHeading": "Aditif ak koloran mwen yo",
+    "none": "Poko genyen. Aditif ou ajoute anba a ka ale nan resèt ou yo, bò kote aditif estanda yo.",
+    "standardHeading": "Aditif estanda",
+    "fetchFailed": "Te gen yon erè pou jwenn enfòmasyon sou aditif yo.",
+    "standardFetchFailed": "Te gen yon erè pou jwenn enfòmasyon sou aditif estanda yo.",
+    "saved": "Siksè. Aditif la ajoute nan baz done a."
+  }
+}

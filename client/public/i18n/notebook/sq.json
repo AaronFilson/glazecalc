@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Fletorja juaj e studios",
+    "signedInAs": "Identifikuar si {email}.",
+    "trying": "Po provoni Glazecalc si {name}. Filloni me një recetë.",
+    "welcomeBack": "Vazhdoni aty ku e latë.",
+    "welcome": {
+      "heading": "Mirë se vini në Glazecalc",
+      "text": "Fletorja juaj është gati. Një hap i parë i mirë: shkruani një glazurë që tashmë e përzieni, materialet dhe sasitë e saj, dhe shihni formulën e saj unitare.",
+      "firstRecipe": "Filloni recetën tuaj të parë",
+      "confirmHeading": "Konfirmoni emailin tuaj",
+      "confirm": "Konfirmoni emailin tuaj: dërguam një lidhje te {email}. Identifikimi me dy hapa ka nevojë për të. <account>Faqja e llogarisë suaj</account> mund ta dërgojë përsëri.",
+      "confirmText": "Dërguam një lidhje te {email}. Hapeni për të konfirmuar se adresa është juaja: identifikimi me dy hapa ka nevojë për të. <account>Faqja e llogarisë suaj</account> mund ta dërgojë përsëri."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Receta",
+        "text": "Ndërtoni një glazurë nga materialet dhe sasitë, shihni formulën e saj unitare dhe ruajeni."
+      },
+      "import": {
+        "title": "Ngjisni receta",
+        "text": "Ngjisni receta nga një uebsajt, tabelë ose shënime, kontrolloni çfarë u lexua dhe ruajini."
+      },
+      "blends": {
+        "title": "Përzierje për pllakëza prove",
+        "text": "Përzieni dy, tre ose katër nga recetat tuaja në pllakëza prove të numëruara, me atë që duhet peshuar për secilën."
+      },
+      "material": {
+        "title": "Materiale",
+        "text": "Shtoni lëndët tuaja të para, nga një formulë kimike ose analiza e një furnizuesi."
+      },
+      "additive": {
+        "title": "Shtesa dhe ngjyrues",
+        "text": "Ruani ngjyruesit dhe opakuarësit që shtoni mbi një glazurë bazë."
+      },
+      "firing": {
+        "title": "Regjistrat e pjekjes",
+        "text": "Regjistroni kohët, temperaturat dhe konet për secilën pjekje."
+      },
+      "notes": {
+        "title": "Shënime",
+        "text": "Ruani rezultatet e testeve dhe çdo gjë tjetër që ia vlen të mbahet mend."
+      },
+      "advice": {
+        "title": "Këshilla për glazurat",
+        "text": "Këshilla për përzierjen, glazurimin dhe pjekjen, si dhe këshillat tuaja."
+      },
+      "guides": {
+        "title": "Udhëzues",
+        "text": "Nga ajo çfarë është glazura deri te pjekja e saj dhe mbrojtja e të gjithëve gjatë rrugës."
+      },
+      "trash": {
+        "title": "Koshi",
+        "text": "Ktheni prapa atë që hoqët në 30 ditët e fundit."
+      },
+      "account": {
+        "title": "Llogaria dhe cilësimet",
+        "text": "Cilësimet, fjalëkalimi juaj, identifikimi me dy hapa dhe shkarkimi i gjithçkaje që mbani këtu."
+      }
+    },
+    "newHere": "Të rinj te formulat unitare? <advice>Faqja e këshillave</advice> shpjegon bazat dhe <about>faqja rreth aplikacionit</about> tregon si funksionon Glazecalc."
+  },
+  "firing": {
+    "title": "Regjistrat e pjekjes",
+    "lead": "Regjistroni secilën pjekje: kohët, temperaturat, konet dhe shënimet e furrës.",
+    "newHeading": "Një pjekje e re",
+    "titleLabel": "Titulli",
+    "kiln": "Furra qeramike",
+    "date": "Data",
+    "notes": "Shënime",
+    "fieldSelect": "Fushat për t’u regjistruar",
+    "addField": "Shtoni fushën",
+    "included": "Fushat në këtë regjistër",
+    "moveLeft": "Zhvendoseni fushën majtas",
+    "moveRight": "Zhvendoseni fushën djathtas",
+    "removeField": "Hiqni fushën",
+    "addRow": "Shtoni një rresht në tabelën e pjekjes",
+    "addRowWhy": "Shtoni një fushë më parë.",
+    "recordHeading": "Regjistroni pjekjen",
+    "rowActions": "Veprimet e rreshtit",
+    "cell": "{field} rreshti {row}",
+    "removeRow": "Hiqni rreshtin",
+    "save": "Ruani",
+    "storedHeading": "Pjekjet e mia të ruajtura",
+    "noneSaved": "Asnjë ende. Pjekjet e ruajtura shfaqen këtu.",
+    "storedIn": "Pjekur në {kiln} më {date}.",
+    "storedOn": "Pjekur më {date}.",
+    "storedNotes": "Shënime: {notes}",
+    "titleMissing": "Jepini pjekjes një titull.",
+    "fieldsMissing": "Shtoni të paktën një fushë për t’u regjistruar, si p.sh. {example}.",
+    "chooseField": "Zgjidhni një fushë për të shtuar, pastaj Shtoni fushën.",
+    "fetchFailed": "Ndodhi një gabim gjatë marrjes së regjistrave të pjekjes.",
+    "saved": "Sukses në shtimin e regjistrit të pjekjes në server.",
+    "saveFailed": "Gabim: kërkesa drejtuar serverit dështoi.",
+    "recipesHeading": "Recetat e pjekura në të",
+    "noRecipes": "Nuk ka receta të lidhura ende.",
+    "recipesFailed": "Recetat tuaja nuk mund të merreshin, kështu që asnjë nuk mund të lidhet tani.",
+    "pickRecipe": "Një recetë e pjekur në të",
+    "linkRecipe": "Lidhni recetën",
+    "unlink": "Shkëputni",
+    "unlinkRecipe": "Shkëputni {title}",
+    "linkFailed": "Lidhja nuk mund të ruhej."
+  },
+  "notes": {
+    "title": "Shënime",
+    "lead": "Çdo gjë tjetër që ia vlen të mbahet mend për glazurat tuaja.",
+    "newHeading": "Një shënim i ri",
+    "titleLabel": "Titulli",
+    "content": "Shënimi",
+    "save": "Ruani",
+    "mineHeading": "Shënimet e mia të ruajtura",
+    "noneSaved": "Asnjë ende. Shënimet e ruajtura shfaqen këtu.",
+    "titleMissing": "Jepini shënimit një titull.",
+    "contentMissing": "Shkruani shënimin.",
+    "untitled": "Shënim pa titull",
+    "fetchFailed": "Ndodhi një gabim gjatë marrjes së shënimeve.",
+    "saved": "Sukses në shtimin e shënimit në server.",
+    "saveFailed": "Gabim: kërkesa drejtuar serverit dështoi."
+  },
+  "trash": {
+    "title": "Koshi",
+    "lead": "Ajo që hiqni (receta, materiale, shtesa, shënime, regjistra pjekjeje dhe këshilla) pret këtu për 30 ditë. Kthejeni prapa ose fshijeni përgjithmonë.",
+    "listHeading": "Në Kosh",
+    "none": "Koshi është bosh.",
+    "untitled": "Pa titull",
+    "kinds": {
+      "recipes": "Recetë",
+      "materials": "Material",
+      "additives": "Shtesë",
+      "notes": "Shënim",
+      "firing": "Regjistër pjekjeje",
+      "advice": "Këshillë",
+      "other": "Regjistrim"
+    },
+    "removedOn": "Hequr më {date}",
+    "goesOn": "Fshihet përgjithmonë më {date}",
+    "byApp": "Hequr nga një aplikacion i lidhur",
+    "putBack": "Ktheni prapa",
+    "putBackName": "Ktheni prapa {name}",
+    "restored": "“{name}” u kthye prapa aty ku ishte.",
+    "restoredAlready": "“{name}” ishte kthyer prapa tashmë.",
+    "restoreFailed": "“{name}” nuk mund të kthehej prapa. Ju lutemi provoni përsëri.",
+    "deleted": "“{name}” u fshi përgjithmonë.",
+    "empty": "Zbrazeni Koshin",
+    "emptyQuestion": "Të fshihet përgjithmonë {count, plural, one {# regjistrimi} other {të gjitha # regjistrimet}} në Kosh? Ky veprim nuk mund të zhbëhet.",
+    "emptyYes": "Po, zbrazeni",
+    "emptying": "Duke zbrazur...",
+    "emptied": "Koshi është bosh.",
+    "emptyFailed": "Koshi nuk mund të zbrazej. Ju lutemi provoni përsëri.",
+    "fetchFailed": "Koshi nuk mund të ngarkohej. Ju lutemi provoni përsëri."
+  }
+}

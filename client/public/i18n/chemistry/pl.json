@@ -19,5 +19,11 @@
   "bad-formula": "Nie udało się odczytać wzoru {formula}",
   "analysis-total": "Skład chemiczny surowca {material} sumuje się do {total} % łącznie z LOI; oczekiwano około 100 %.",
   "stored-equivalent": "Zapisana masa równoważnikowa surowca {material} nie zgadza się z jego wzorem i LOI; zamiast niej użyto wzoru i LOI.",
-  "trace-flux": "Receptura zawiera tylko śladowe ilości tlenków będących topnikami, więc wzór Segera (UMF) nie jest miarodajny."
+  "trace-flux": "Receptura zawiera tylko śladowe ilości tlenków będących topnikami, więc wzór Segera (UMF) nie jest miarodajny.",
+  "body-expansion-quartz": "Rozszerzalność ({expansion} × 10⁻⁶/°C) liczy każdy tlenek tak, jakby był szkłem. Masa ceramiczna zatrzymuje część krzemionki jako kwarc i może wytworzyć krystobalit, które rozszerzają się znacznie silniej, więc jej rzeczywista rozszerzalność jest większa: można porównywać nią masy, ale trzeba wykonać próbę dopasowania szkliwa.",
+  "body-unclassified-materials": "Niesklasyfikowane surowce ({materials}) liczą się jako nieplastyczne do czasu przypisania im klasy surowca.",
+  "body-porcelain-low-silica": "Porcelana z dodatkiem krzemionki poniżej około {min} % ({silica} %) ma skłonność do pęknięć włoskowatych szkliwa; należy zbadać dopasowanie szkliwa.",
+  "body-drying-shrinkage-high": "Skurcz przy suszeniu ({shrinkage} %) przekracza {max} %, powyżej którego rośnie ryzyko pękania i paczenia się.",
+  "body-casting-plastic-range": "Udział gliny plastycznej ({plastic} %) wykracza poza zwykły przedział {low}–{high} % dla mas lejnych.",
+  "body-casting-bentonite-high": "Pęczniejący plastyfikator ({plasticizer} %) przekracza {max} %, co może uczynić masę lejną tiksotropową i spowolnić jej odwadnianie."
 }

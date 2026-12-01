@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Kaye maa atelie",
+    "signedInAs": "A naatii hono {email}.",
+    "trying": "Aɗa woni e ƴeewtaade Glazecalc hono {name}. Fuɗɗoro resoo.",
+    "welcomeBack": "Jokku ɗo dariɗaa.",
+    "welcome": {
+      "heading": "A jaɓɓaama e Glazecalc",
+      "text": "Kaye maa ina heblii. Daawal gadanal moƴƴal: winndu émail mo aɗa jilla kaba, kuutorɗe mum e keewe mum, ndeen njiyaa formule unitaire mum.",
+      "firstRecipe": "Fuɗɗo resoo maa gadano",
+      "confirmHeading": "Teeŋtin e-mail maa",
+      "confirm": "Teeŋtin e-mail maa: min neldii jokkorde to {email}. Naatgol daawe ɗiɗi ina sokli ɗum. <account>Hello konte maa</account> ina waawi neldude ɗum kadi.",
+      "confirmText": "Min neldii jokkorde to {email}. Uddit nde ngam teeŋtinde ñiiɓirde ndee ko maa: naatgol daawe ɗiɗi ina sokli ɗum. <account>Hello konte maa</account> ina waawi neldude ɗum kadi."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Resooji",
+        "text": "Mah émail gila e kuutorɗe e keewe, yiy formule unitaire mum, ndeen mooftaa ɗum."
+      },
+      "import": {
+        "title": "Ñemmbintin resooji",
+        "text": "Ñemmbintin resooji gila e lowre, tablo hiisa walla binndi, ƴeewto ko jannjaa, ndeen mooftaa ɗi."
+      },
+      "blends": {
+        "title": "Jille ngam tuiles ƴeewndo",
+        "text": "Jillondir resooji maa ɗiɗi, tati walla nayi e tuiles ƴeewndo limtaaɗe, e ko foti peeseede ngam kala heen."
+      },
+      "material": {
+        "title": "Kuutorɗe",
+        "text": "Ɓeydu kuutorɗe keccuɗe maa, gila e formule chimique walla analyse yeeyoowo."
+      },
+      "additive": {
+        "title": "Ɓeyditte e colorants",
+        "text": "Mooftu colorants e opacifiants ɗe ɓeydataa dow émail tuugnorde."
+      },
+      "firing": {
+        "title": "Binndi wulde",
+        "text": "Winndu waktuuji, nguleeki e cônes ngam kala wulde."
+      },
+      "notes": {
+        "title": "Binndi",
+        "text": "Mooftu njeñtudi ƴeewndorɗe e kala ko foti siiftoreede."
+      },
+      "advice": {
+        "title": "Wasiyaaji émail",
+        "text": "Peeje e jillugol, waɗde émail e wulde, e wasiyaaji maa."
+      },
+      "guides": {
+        "title": "Defte janngirɗe",
+        "text": "Gila e ko woni émail haa e wulde ɗum, e hisnude mo woni fof e laawol ngol."
+      },
+      "trash": {
+        "title": "Corbeille",
+        "text": "Ruttin ko ittuɗaa e balɗe 30 cakkitiiɗe ɗee."
+      },
+      "account": {
+        "title": "Konte e teelte",
+        "text": "Teelte, finnde maa, naatgol daawe ɗiɗi, e jippinol kala ko mooftuɗaa ɗoo."
+      }
+    },
+    "newHere": "Aɗa hesɗi e formules unitaires? <advice>Hello wasiyaaji ndee</advice> ina faamnina tuugnorɗe ɗee, kadi <about>hello baɗte ndee</about> ina haala no Glazecalc gollortoo."
+  },
+  "firing": {
+    "title": "Binndi wulde",
+    "lead": "Winndu kala wulde: waktuuji, nguleeki, cônes e binndi four.",
+    "newHeading": "Wulde hesere",
+    "titleLabel": "Tiitoonde",
+    "kiln": "Four",
+    "date": "Ñalawma",
+    "notes": "Binndi",
+    "fieldSelect": "Nokkuuji ngam winndude",
+    "addField": "Ɓeydu nokku oo",
+    "included": "Nokkuuji e ndee binndol",
+    "moveLeft": "Dirtin nokku nano",
+    "moveRight": "Dirtin nokku ñaamo",
+    "removeField": "Ittu nokku oo",
+    "addRow": "Ɓeydu gorol e tablo wulde oo",
+    "addRowWhy": "Ɓeydu nokku ko adii.",
+    "recordHeading": "Winndu wulde ndee",
+    "rowActions": "Golle gorol",
+    "cell": "{field} gorol {row}",
+    "removeRow": "Ittu gorol",
+    "save": "Mooftu",
+    "storedHeading": "Wuldeeji am mooftaaɗi",
+    "noneSaved": "Alaa taw. Wuldeeji mooftaaɗi ina kolliree ɗoo.",
+    "storedIn": "Wulaama e {kiln} ñalnde {date}.",
+    "storedOn": "Wulaama ñalnde {date}.",
+    "storedNotes": "Binndi: {notes}",
+    "titleMissing": "Rokku wulde ndee tiitoonde.",
+    "fieldsMissing": "Ɓeydu ko famɗi fof nokku gooto ngam winndude, hono {example}.",
+    "chooseField": "Suɓo nokku ngam ɓeydude, ndeen ɓeydu nokku oo.",
+    "fetchFailed": "Waɗii juumre e heɓde humpito binndi wulde ɗii.",
+    "saved": "Moƴƴii e ɓeydude binndol wulde ngol e serveur oo.",
+    "saveFailed": "Juumre: naamnal feewde e serveur oo ronkii.",
+    "recipesHeading": "Resooji wulaaɗi heen",
+    "noRecipes": "Alaa resooji jokkondiraaɗi taw.",
+    "recipesFailed": "Resooji maa mbaawaano ɓamteede, ko noon hay gootel waawaa jokkondireede jooni.",
+    "pickRecipe": "Resoo wulaaɗo heen",
+    "linkRecipe": "Jokkondir resoo oo",
+    "unlink": "Ittu jokkondiral",
+    "unlinkRecipe": "Ittu jokkondiral {title}",
+    "linkFailed": "Jokkondiral ngal waawaano moofteede."
+  },
+  "notes": {
+    "title": "Binndi",
+    "lead": "Kala ko foti siiftoreede e baɗte émaux maa.",
+    "newHeading": "Binndol kesol",
+    "titleLabel": "Tiitoonde",
+    "content": "Binndol",
+    "save": "Mooftu",
+    "mineHeading": "Binndi am mooftaaɗi",
+    "noneSaved": "Alaa taw. Binndi mooftaaɗi ina kolliree ɗoo.",
+    "titleMissing": "Rokku binndol ngol tiitoonde.",
+    "contentMissing": "Winndu binndol ngol.",
+    "untitled": "Binndol ngol alaa tiitoonde",
+    "fetchFailed": "Waɗii juumre e heɓde humpito binndi ɗii.",
+    "saved": "Moƴƴii e ɓeydude binndol ngol e serveur oo.",
+    "saveFailed": "Juumre: naamnal feewde e serveur oo ronkii."
+  },
+  "trash": {
+    "title": "Corbeille",
+    "lead": "Ko ittuɗaa (resooji, kuutorɗe, ɓeyditte, binndi, binndi wulde e wasiyaaji) ina sabboo ɗoo balɗe 30. Ruttin ɗum, walla momtu ɗum haa abada.",
+    "listHeading": "E nder Corbeille",
+    "none": "Corbeille ina mehi.",
+    "untitled": "Alaa tiitoonde",
+    "kinds": {
+      "recipes": "Resoo",
+      "materials": "Kuutorgal",
+      "additives": "Ɓeydittaare",
+      "notes": "Binndol",
+      "firing": "Binndol wulde",
+      "advice": "Wasiya",
+      "other": "Binndol"
+    },
+    "removedOn": "Ittaama {date}",
+    "goesOn": "Momtatee haa abada {date}",
+    "byApp": "Ittaama e app jokkondirɗo",
+    "putBack": "Ruttin",
+    "putBackName": "Ruttin {name}",
+    "restored": "\"{name}\" ruttinaama ɗo wonnoo.",
+    "restoredAlready": "\"{name}\" ruttinaama ko ɓooyi.",
+    "restoreFailed": "\"{name}\" waawaano ruttineede. Tiiɗno eto kadi.",
+    "deleted": "\"{name}\" momtaama haa abada.",
+    "empty": "Mehin Corbeille",
+    "emptyQuestion": "Momtu {count, plural, one {binndol # ngol} other {binndi # ɗii fof}} e nder Corbeille haa abada? Ɗum waawaa ruttaade.",
+    "emptyYes": "Eey, mehin ɗum",
+    "emptying": "Ina mehina...",
+    "emptied": "Corbeille ina mehi.",
+    "emptyFailed": "Corbeille waawaano mehineede. Tiiɗno eto kadi.",
+    "fetchFailed": "Corbeille waawaano looweede. Tiiɗno eto kadi."
+  }
+}

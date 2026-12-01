@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Yingira",
+    "keepHeading": "Kuuma omulimu gwo",
+    "signUpHeading": "Kola akawunti yo",
+    "signInLead": "Tukusanyukidde okudda mu kitabo kyo ekya glaze.",
+    "keepLead": "Kuuma buli kintu kye wakola nga {name}: gattako email yo n’ekigambo eky’ekyama. Kisigala kya bwereere.",
+    "signUpLead": "Kya bwereere. Enkola zo, ebikozesebwa n’ebiwandiiko bikuumibwa nga bya kyama ku akawunti yo.",
+    "trialNote": "Olina dda akawunti? Okuyingira kuleeta bye wakola nga {name} mu yo. Omupya wano? <signup>Kola akawunti</signup> okubikuuma mu kifo kyakyo.",
+    "email": "Email",
+    "password": "Ekigambo eky’ekyama",
+    "passwordHint": "Waakiri ennukuta 8.",
+    "confirmation": "Kakasa ekigambo eky’ekyama",
+    "keepSignedIn": "Nkuuma nga nnyingidde ku kyuma kino",
+    "passwordMissing": "Yingiza ekigambo kyo eky’ekyama.",
+    "createAccount": "Kola akawunti",
+    "signIn": "Yingira",
+    "haveAccount": "Olina dda akawunti? <signin>Yingira</signin>",
+    "privacy": "Email yo ne by’otereka bikozesebwa okuddukanya akawunti yo yokka, era biterekebwa ne Amazon Web Services mu US. <privacy>Engeri Glazecalc gy’ekwata ebiwandiiko byo</privacy>",
+    "terms": "Bw’okola akawunti, okkiriziganya n’<terms>Obukwakkulizo bw’okukozesa</terms>.",
+    "dataNotice": "Glazecalc pulojekiti ya bwereere, ya lwatu, era akawunti zikuumibwa ku server mu United States. Osobola okusoma ebiragirira n’okugezesa ekibalo awatali kawunti, oba okuddukanya kkopi yo. Oba okola akawunti wano kwe kusalawo kwo ggwe, era pulojekiti tekkiriza buvunaanyizibwa ku kyo. <where>Akawunti yo gy’ekuumibwa, n’okulonda kwo</where>",
+    "forgot": "Weerabye ekigambo kyo eky’ekyama? Kiddemu okukiteega",
+    "newHere": "Omupya wano? <signup>Kola akawunti ey’obwereere</signup>",
+    "signUpFailed": "Ensobi: teyasobodde kukola kawunti.",
+    "signInFailed": "Ensobi: teyasobodde kuyingira.",
+    "or": "oba",
+    "passkeySignIn": "Yingira ne passkey",
+    "passkeyHint": "Passkey ekozesa ekinkumu kyo, amaaso oba ekisiba ssikuliini mu kifo ky’ekigambo eky’ekyama. Ggattako emu ku lupapula lwo olw’akawunti."
+  },
+  "secondStep": {
+    "heading": "Okuyingira okw’emitendera ebiri",
+    "signingInAs": "Ekigambo kyo eky’ekyama kituufu. Omutendera gumu ogusigadde okuyingira nga {email}.",
+    "leadCode": "Ggulawo pulogulaamu yo ekola koodi oyingize koodi gy’elaga ku lwa Glazecalc.",
+    "leadPasskey": "Kozesa passkey yo okumaliriza okuyingira.",
+    "leadRecovery": "Yingiza emu ku koodi z’okununula ze watereka ng’oteekako okuyingira okw’emitendera ebiri. Buli koodi ekola omulundi gumu.",
+    "code": "Koodi okuva mu pulogulaamu yo ekola koodi",
+    "codeHint": "Ennukuta {digits}. Koodi empya erabika buli sikonda 30.",
+    "codeFormat": "Yingiza koodi y’ennukuta {digits} okuva mu pulogulaamu yo ekola koodi.",
+    "recoveryCode": "Koodi y’okununula",
+    "recoveryHint": "Efaanana nga abcde-12345.",
+    "recoveryMissing": "Yingiza emu ku koodi zo ez’okununula.",
+    "finish": "Maliriza okuyingira",
+    "usePasskey": "Kozesa passkey",
+    "noPasskeysHere": "Browser eno teyinza kukozesa passkeys. Kozesa engeri endala wansi, oba yingira ku kyuma ekisobola.",
+    "useRecovery": "Kozesa koodi y’okununula mu kifo kyakyo",
+    "useApp": "Kozesa pulogulaamu yo ekola koodi mu kifo kyakyo",
+    "startOver": "Ddamu otandike",
+    "reloadNote": "Omutendera guno gulinda ddakiika {minutes}. Bw’ovaako oba bw’oddamu okutikka olupapula luno, ojja kwetaaga okuddamu okuyingiza ekigambo kyo eky’ekyama.",
+    "expired": "Okuyingira kuludde nnyo. Tusaba oddemu oyingize ekigambo kyo eky’ekyama."
+  },
+  "passkey": {
+    "cancelled": "Passkey teyakozeseddwa: okusaba kwasaziddwamu oba kwaweddeko ekiseera, oba ekyuma kino tekirina passkey ya Glazecalc. Gezaako nate, oba kozesa engeri endala.",
+    "registered": "Passkey eno eri ku akawunti yo dda.",
+    "browserFailed": "Browser eno teyasobodde kukozesa passkey. Gezaako nate, oba kozesa engeri endala."
+  },
+  "forgot": {
+    "heading": "Ddamu oteege ekigambo eky’ekyama",
+    "checkInbox": "Kebera mu sanduku yo ne mu ffoluda ya junk. Bw’oba tewali kituuka, kebera endagiriro oddemu osabe.",
+    "intro": "Yingiza email y’akawunti yo, era tujja kukuweereza akagatta okulonda ekigambo eky’ekyama ekipya.",
+    "email": "Email:",
+    "send": "Weereza akagatta k’okuddamu okuteega",
+    "back": "Ddayo ku kuyingira",
+    "failed": "Ensobi: teyasobodde kuweereza email y’okuddamu okuteega. Gezaako nate."
+  },
+  "reset": {
+    "heading": "Londa ekigambo eky’ekyama ekipya",
+    "signIn": "Yingira",
+    "incomplete": "Olupapula luno lwetaaga akagatta okuva mu email y’okuddamu okuteega ekigambo eky’ekyama, era kano tekajjuvu.",
+    "askAgain": "Saba akagatta akapya",
+    "password": "Ekigambo eky’ekyama ekipya:",
+    "confirmation": "Kakasa ekigambo eky’ekyama ekipya:",
+    "save": "Tereka ekigambo eky’ekyama ekipya",
+    "hint": "Waakiri ennukuta 8. Buli kyuma ekiyingidde mu akawunti kijja kufulumizibwa.",
+    "failed": "Ensobi: teyasobodde kukyusa kigambo kya kyama. Gezaako nate.",
+    "secondStep": "Singa akawunti yo ekozesa okuyingira okw’emitendera ebiri, okyetaaga pulogulaamu yo ekola koodi, passkey oba koodi y’okununula okuyingira."
+  },
+  "account": {
+    "trialTitle": "Okugezesa kwo",
+    "trialLead": "Ogezesa Glazecalc nga {name}.",
+    "keepHeading": "Kuuma omulimu gwo",
+    "keepText": "Okugezesa kuno ne byonna ebirimu biggibwawo nga {date}. Kola akawunti ey’obwereere okubikuuma: enkola zo, ebikozesebwa n’ebiwandiiko bisigala nga bwe biri, era {name} esigala erinnya lyo erirabibwa.",
+    "createAccount": "Kola akawunti",
+    "title": "Akawunti yo",
+    "signedInAs": "Oyingidde nga {email}.",
+    "contents": "Ku lupapula luno",
+    "changeHeading": "Kyusa ekigambo kyo eky’ekyama",
+    "current": "Ekigambo eky’ekyama eky’kati",
+    "currentMissing": "Yingiza ekigambo kyo eky’ekyama eky’kati.",
+    "password": "Ekigambo eky’ekyama ekipya",
+    "passwordHint": "Waakiri ennukuta 8. Ebyuma ebirala ebiyingidde mu akawunti eno bijja kufulumizibwa.",
+    "confirmation": "Kakasa ekigambo eky’ekyama ekipya",
+    "change": "Kyusa ekigambo eky’ekyama",
+    "changeFailed": "Ensobi: teyasobodde kukyusa kigambo kya kyama. Gezaako nate.",
+    "deleteHeading": "Sangula akawunti yo",
+    "deleteText": "Kino kiggyawo akawunti yo ne byonna bye watereka: enkola za glaze, ebikozesebwa, ebyongerwamu, ebiwandiiko, ebiwandiiko by’okwokya n’amagezi. Tekisobola kuddirwamu.",
+    "deletePassword": "Ekigambo kyo eky’ekyama, okukakasa",
+    "deletePasswordMissing": "Yingiza ekigambo kyo eky’ekyama okukakasa.",
+    "delete": "Sangula akawunti yange",
+    "deleteFailed": "Ensobi: teyasobodde kusangula kawunti. Gezaako nate.",
+    "unverifiedHeading": "Kakasa email yo",
+    "unverifiedText": "Twakuweereza akagatta ku {email} lwe wakola akawunti eno. Kaggulewo okukakasa nti endagiriro yiyo. Okutuusa olwo tuweerezaayo email lw’osabye lwokka, ng’okuddamu okuteega ekigambo eky’ekyama.",
+    "resend": "Ddamu oweereze akagatta",
+    "resendFailed": "Ensobi: teyasobodde kuweereza kagatta. Gezaako nate.",
+    "emailHeading": "Kyusa email yo",
+    "emailText": "Tuweereza akagatta ku ndagiriro empya, era email yo ekyuka bw’okaggulawo. Era tutegeeza endagiriro yo ey’kati. Buli kyuma ekiyingidde mu akawunti eno kijja kufulumizibwa.",
+    "newEmail": "Email empya",
+    "emailPassword": "Ekigambo kyo eky’ekyama, okukakasa",
+    "emailSend": "Weereza akagatta",
+    "emailFailed": "Ensobi: teyasobodde kuweereza kagatta. Gezaako nate.",
+    "signOutHeading": "Fuluma wonna",
+    "signOutText": "Kikufulumya ku buli kyuma, n’ekino nga kizingiddwamu, era kiyimiriza obubonero bwo obw’okuyingira n’obukagatta bwo obw’okugaba. Kikozese bw’oba wabuza ekyuma oba olowooza nti omulala alina okuyingira kwo.",
+    "signOutButton": "Fuluma wonna",
+    "signOutFailed": "Ensobi: teyasobodde kufuluma. Gezaako nate.",
+    "confirmStep": "Okuyingira okw’emitendera ebiri kuliiko, kale kakasa nti ggwe: ekigambo kyo eky’ekyama n’omutendera ogw’okubiri."
+  },
+  "mfa": {
+    "heading": "Okuyingira okw’emitendera ebiri",
+    "intro": "Saba omutendera ogw’okubiri bw’oyingira, wamu n’ekigambo kyo eky’ekyama: koodi okuva mu pulogulaamu ekola koodi, oba passkey. Olwo omuntu amanya ekigambo kyo eky’ekyama tayinza kuyingira.",
+    "loadFailed": "Teyasobodde kutikka okuyingira kwo okw’emitendera ebiri. Ddamu otikke olupapula.",
+    "on": "Okuyingira okw’emitendera ebiri kuliiko.",
+    "onText": "Oyingira n’ekigambo kyo eky’ekyama n’omutendera ogw’okubiri, oba ne passkey yokka.",
+    "off": "Okuyingira okw’emitendera ebiri kuggyiddwako.",
+    "badgeOn": "Kuliiko",
+    "badgeOff": "Kuggyiddwako",
+    "offText": "Okukuteekako, teegeka pulogulaamu ekola koodi oba ogatteko passkey.",
+    "confirmEmailFirst": "Sooka okakase email yo, waggulu. Tugikozesa okukutegeeza ku nkyukakyuka mu ngeri gy’oyingiramu, n’okukuyamba bw’obula omutendera gwo ogw’okubiri.",
+    "appHeading": "Pulogulaamu ekola koodi",
+    "appText": "Pulogulaamu ku ssimu yo oba mu mukuuma bigambo by’ekyama wo eraga koodi empya buli sikonda 30, ey’okuyingiza ng’oyingira.",
+    "addApp": "Teegeka pulogulaamu ekola koodi",
+    "removeApp": "Ggyawo pulogulaamu ekola koodi",
+    "added": "Yagattibwako nga {date}.",
+    "lastUsed": "Yasemba okukozesebwa nga {date}.",
+    "notUsed": "Tennakozesebwa.",
+    "passkeysHeading": "Passkeys",
+    "passkeysText": "Passkey ekuyingiza n’ekinkumu kyo, amaaso oba ekisiba ssikuliini, ku kyuma kino oba ku ssimu yo. Eyinza okuba omutendera gwo ogw’okubiri, oba okukuyingiza yokka, awatali kigambo kyo eky’ekyama.",
+    "noPasskeysHere": "Browser eno teyinza kukola oba okukozesa passkeys. Gezaako browser endala oba ekyuma ekirala.",
+    "addPasskey": "Ggattako passkey",
+    "removePasskey": "Ggyawo passkey",
+    "rename": "Kyusa erinnya",
+    "remove": "Ggyawo",
+    "renameLabel": "Erinnya eppya erya “{name}”",
+    "saveName": "Tereka erinnya",
+    "name": "Erinnya lya passkey",
+    "nameHint": "Osobole okwawula passkeys zo, nga “Laptop” oba “Ssimu”.",
+    "nameCheck": "Wa passkey erinnya ery’ennukuta okuva ku 1 okutuuka ku {most}.",
+    "passkeyLimit": "Olina passkeys {most}, ekisinga akawunti kye yiyinza okuba nakyo. Ggyawo emu okugattako endala.",
+    "codesTitle": "Koodi z’okununula",
+    "codesLeft": "{count, plural, one {koodi # ku {total} ey’okununula esigadde.} other {koodi # ku {total} ez’okununula zisigadde.}} Bw’oba toyinza kukozesa pulogulaamu yo oba passkey, koodi ekuyingiza mu kifo kyabyo. Buli koodi ekola omulundi gumu.",
+    "codesLow": "Kola koodi empya amangu. Bwe ziggwaayo n’obula pulogulaamu yo ne passkeys, toyinza kuyingira.",
+    "newCodes": "Kola koodi empya ez’okununula",
+    "offHeading": "Okukiggyaako",
+    "offWhat": "Okuyingira okw’emitendera ebiri kusigala kuliko nga olina pulogulaamu ekola koodi oba passkey. Okuggyawo esembayo ku zo kukiggyaako, era olwo:",
+    "offPassword": "Okuyingira kwetaaga ekigambo kyo eky’ekyama kyokka, kale buli akimanya asobola okuyingira.",
+    "offCodes": "Koodi zo ez’okununula zikoma okukola.",
+    "offSignOut": "Buli kyuma ekirala ekiyingidde mu akawunti yo kifulumizibwa. Kino kisigala kiyingidde.",
+    "offEmail": "Tukuweereza email nti kyaggiddwako.",
+    "offRemoveApp": "Ggyaako okuyingira okw’emitendera ebiri (kiggyawo pulogulaamu)",
+    "offRemoveAppFirst": "Ggyawo pulogulaamu, okutandika okukiggyaako",
+    "offPasskeys": "{count, plural, one {Okukiggyaako, ggyawo passkey yo wansi wa Passkeys, waggulu.} other {Okukiggyaako, ggyawo passkeys zo # wansi wa Passkeys, waggulu.}}",
+    "offPasskeysToo": "{count, plural, one {Era olina passkey: giggyewo wansi wa Passkeys, waggulu, wamu ne pulogulaamu.} other {Era olina passkeys #: ziggyewo wansi wa Passkeys, waggulu, wamu ne pulogulaamu.}}",
+    "addAppText": "Okutegeka pulogulaamu ekola koodi, sooka okakase nti ggwe.",
+    "removeAppText": "Okuggyawo pulogulaamu ekola koodi, kakasa nti ggwe.",
+    "addPasskeyText": "Tuuma passkey erinnya era okakase nti ggwe. Oluvannyuma browser yo ekusaba okukola passkey.",
+    "removePasskeyText": "Okuggyawo passkey “{name}”, kakasa nti ggwe.",
+    "newCodesText": "Koodi empya zidda mu kifo ky’enkadde, ezikoma okukola. Kakasa nti ggwe.",
+    "lastFactor": "Guno gwe mutendera gwo ogw’okubiri ogusembayo, kale okuyingira okw’emitendera ebiri kuggwaako ne koodi zo ez’okununula zikoma okukola.",
+    "continue": "Weyongereyo",
+    "cancel": "Sazaamu",
+    "password": "Ekigambo kyo eky’ekyama",
+    "factorLegend": "N’omutendera gwo ogw’okubiri",
+    "passkeyNext": "Browser yo ejja kusaba passkey yo bw’oweyongeraayo.",
+    "passkeyReadyText": "Webale. Kati kola passkey “{name}”: bw’onyiga eppeesa, browser yo esaba ekinkumu kyo, amaaso oba ekisiba ssikuliini, oba essimu yo. Bw’etebaawo kukola, osobola okugezaako nate okumala ddakiika {minutes} awatali kuddamu kukakasa.",
+    "passkeyCreate": "Kati ggattako passkey",
+    "useApp": "Kozesa pulogulaamu yo ekola koodi mu kifo kyakyo",
+    "usePasskey": "Kozesa passkey mu kifo kyakyo",
+    "useRecovery": "Kozesa koodi y’okununula mu kifo kyakyo",
+    "failed": "Ensobi: teyasobodde kukola nkyukakyuka. Gezaako nate.",
+    "setupHeading": "Teegeka pulogulaamu yo ekola koodi",
+    "setupOpen": "Ggulawo pulogulaamu yo ekola koodi olonde okugattako akawunti.",
+    "setupScan": "Skana koodi eno eya QR ne pulogulaamu, oba okube ekisumuluzo.",
+    "setupTap": "Koona eppeesa okugatta Glazecalc ku pulogulaamu ekola koodi oba omukuuma bigambo by’ekyama ku ssimu eno.",
+    "showQr": "Laga koodi ya QR, okugitegeka ku kyuma ekirala",
+    "setupScanOther": "Giskane ne pulogulaamu ekola koodi ku kyuma ekirala.",
+    "qrAlt": "Koodi ya QR ey’okugatta Glazecalc ku pulogulaamu ekola koodi",
+    "key": "Ekisumuluzo",
+    "copyKey": "Koppa ekisumuluzo",
+    "openInApp": "Ggatta ku pulogulaamu ekola koodi ku kyuma kino",
+    "clipboardNote": "Ebiwandiiko ebikoppeddwa biyinza okusigala mu byafaayo bya clipboard yo ne bituuka ku byuma byo ebirala. Biteeke butereevu mu mukuuma bigambo by’ekyama wo, oluvannyuma okaze ebyafaayo bya clipboard yo.",
+    "setupCode": "Yingiza koodi y’ennukuta {digits} pulogulaamu gy’elaga kati ku lwa Glazecalc",
+    "setupFinish": "Maliriza okutegeka",
+    "codesHeading": "Koodi zo ez’okununula",
+    "codesText": "Zikuume mu kifo ekirina obukuumi, ng’omukuuma bigambo by’ekyama wo, oba ozikube mu kyapa ozikuume n’empapula zo. Bw’oba toyinza kukozesa pulogulaamu yo oba passkey, koodi ekuyingiza mu kifo kyabyo. Buli koodi ekola omulundi gumu. Ziragibwa kati kwokka.",
+    "print": "Kuba koodi mu kyapa",
+    "printNote": "Buli koodi ekola omulundi gumu. Kuuma olupapula luno mu kifo ekirina obukuumi.",
+    "download": "Wanula nga fayiro y’ebigambo",
+    "copy": "Koppa koodi",
+    "copied": "Kikoppeddwa.",
+    "copyFailed": "Teyasobodde kukoppa. Londa ebigambo obikoppe.",
+    "saved": "Nziterekedde",
+    "fileTitle": "Koodi z’okununula eza Glazecalc za {email}",
+    "fileNote": "Buli koodi ekola omulundi gumu. Kuuma efayiro eno mu kifo ekirina obukuumi."
+  },
+  "export": {
+    "heading": "Wanula ebiwandiiko byange",
+    "text": "Tereka kkopi ya buli kintu akawunti yo ky’ekwatako mu fayiro emu: ebikukwatako, enteekateeka, ebikozesebwa ebiriwo, enkola za glaze, ebikozesebwa, ebyongerwamu, ebiwandiiko, ebiwandiiko by’okwokya, amagezi n’ebisuuliddwa. Tekutwaliramu kigambo kyo eky’ekyama. Kuuma efayiro mu kifo eky’ekyama, kubanga erimu byonna bye watereka.",
+    "json": "Wanula byonna (JSON)",
+    "csvText": "Oba tereka olupapula lw’ebibalo olw’enkola zo zokka oba ebikozesebwa byo byokka, okugiggulawo mu Excel, Numbers oba Sheets.",
+    "recipes": "Enkola za glaze (CSV)",
+    "materials": "Ebikozesebwa (CSV)"
+  },
+  "import": {
+    "heading": "Yingiza ebiwandiiko byange",
+    "text": "Leeta ebiwandiiko okuva mu fayiro y’ebiwandiiko bya Glazecalc (fayiro ya JSON okuva ku Wanula ebiwandiiko byange) mu akawunti eno: okuva mu akawunti endala, oba kkopi gye watereka. Olaba bye kirimu nga tewali kinagattibwako.",
+    "never": "Ebiwandiiko byokka bye biyingizibwa, era bw’olonda, enteekateeka, emiwendo n’ebikozesebwa ebiriwo. Si akawunti, email yaayo, engeri z’okuyingira, obubonero bw’okuyingira, obukagatta bw’okugaba, ebyafaayo oba ebisuuliddwa n’akatono.",
+    "choose": "Londa fayiro y’ebiwandiiko bya Glazecalc (.json)",
+    "tooBig": "Efayiro eno nnene okusinga 20 MB, ekisinga okuyingiza omulundi gumu kye kuyinza okutwala.",
+    "notJson": "Efayiro eno teyinza kusomeka. Tusaba olonde fayiro ya JSON okuva ku Wanula ebiwandiiko byange.",
+    "previewFailed": "Teyasobodde kusoma fayiro eno. Gezaako nate.",
+    "previewHeading": "Efayiro eno ky’ekwatako",
+    "row": "{what}: {new} eby’okugattako, {identical} biri wano dda (bibuukiddwa), {similar} birina erinnya lye limu n’ekimu ku bibyo",
+    "kinds": {
+      "recipes": "{count, plural, one {enkola ya glaze #} other {enkola za glaze #}}",
+      "materials": "{count, plural, one {ekikozesebwa #} other {ebikozesebwa #}}",
+      "additives": "{count, plural, one {ekyongerwamu #} other {ebyongerwamu #}}",
+      "firing": "{count, plural, one {ekiwandiiko ky’okwokya #} other {ebiwandiiko by’okwokya #}}",
+      "notes": "{count, plural, one {ekiwandiiko mu kitabo #} other {ebiwandiiko mu kitabo #}}",
+      "advice": "{count, plural, one {amagezi #} other {amagezi #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {ekigattibwa mu nkola # kyogera ku kikozesebwa ekitali mu fayiro. Kikuuma okwekenneenya kwakyo, naye tekiyungiddwa ku kikozesebwa.} other {ebigattibwa mu nkola # byogera ku bikozesebwa ebitali mu fayiro. Bikuuma okwekenneenya kwabyo, naye tebiyungiddwa ku bikozesebwa.}}",
+      "firingLinkDropped": "{count, plural, one {ennyunga # eri ekiwandiiko ky’okwokya ekitali mu fayiro erekeseddwa bweru.} other {ennyunga # eri ebiwandiiko by’okwokya ebitali mu fayiro zirekeseddwa bweru.}}",
+      "noteUnlinked": "{count, plural, one {ekiwandiiko mu kitabo # kikwata ku kiwandiiko ekitali mu fayiro. Kikuumiddwa ng’ekiwandiiko eky’awamu.} other {ebiwandiiko mu kitabo # bikwata ku biwandiiko ebitali mu fayiro. Bikuumiddwa ng’ebiwandiiko eby’awamu.}}",
+      "keyDropped": "{count, plural, one {omuwendo oba ekikozesebwa ekiriwo # kyogera ku kikozesebwa ekitali mu fayiro, era kirekeseddwa bweru.} other {emiwendo oba ebikozesebwa ebiriwo # byogera ku bikozesebwa ebitali mu fayiro, era birekeseddwa bweru.}}"
+    },
+    "similarHeading": "Erinnya lye limu, ebirimu byawukana",
+    "similarText": "Bino birina erinnya lye limu n’ekiwandiiko ky’olina dda, naye si birimu bye bimu. Londa ku buli kimu ky’okola.",
+    "replaceNote": "Kudda mu kifo kyakyo kuteeka engeri y’efayiro mu kifo ky’eyiyo. Engeri yo esigala mu byafaayo by’ekiwandiiko, osobole okuddayo ku yo.",
+    "allBoth": "Kuuma byombi ku byonna",
+    "allSkip": "Buuka byonna",
+    "allReplace": "Ddamu mu kifo kya byonna",
+    "choiceBoth": "Kuuma byombi",
+    "choiceSkip": "Buuka",
+    "choiceReplace": "Ddamu mu kifo ky’eyange",
+    "yours": "Eyiyo: {title}",
+    "untitled": "Ekitaliiko mutwe",
+    "chooseEach": "Tusaba olonde ky’okola ku buli kiwandiiko ekirina erinnya lye limu n’ekimu ku bibyo.",
+    "optionsHeading": "Era twala okuva mu fayiro",
+    "optPreferences": "{count, plural, one {enteekateeka #, mu kifo ky’eyange} other {enteekateeka #, mu kifo ky’ezange}}",
+    "optPrices": "{count, plural, one {omuwendo gw’ekikozesebwa #; omuwendo gw’efayiro gusinga ku kikozesebwa nange kye mpise omuwendo} other {emiwendo gy’ebikozesebwa #; emiwendo gy’efayiro gisinga ku bikozesebwa nange bye mpise emiwendo}}",
+    "optShelf": "{count, plural, one {ekikozesebwa ekiriwo #, kigattibwako ku byange} other {ebikozesebwa ebiriwo #, bigattibwako ku byange}}",
+    "overLimit": "Kino kyandigasseeko ebiwandiiko {count}, naye akawunti yo erina bbanga lya {room} byokka ebisingawo. Tusaba oggyewo ebiwandiiko ebimu, oba obuuke ebimu ku bino.",
+    "nothingNew": "Buli kintu mu fayiro eno kiri wano dda.",
+    "import": "Yingiza",
+    "cancel": "Londa fayiro endala",
+    "importFailed": "Okuyingiza tekwakoze. Tewali kyayingiziddwa. Gezaako nate.",
+    "problemRow": "{kind, select, recipes {Enkola ya glaze} materials {Ekikozesebwa} additives {Ekyongerwamu} firing {Ekiwandiiko ky’okwokya} notes {Ekiwandiiko mu kitabo} advice {Amagezi} other {Ekiwandiiko}} {number} {title}: {reason}",
+    "problemNotObject": "si kiwandiiko",
+    "problemMissing": "{field} kibula",
+    "problemInvalid": "{field} si kituufu",
+    "doneHeading": "Okuyingiza kuwedde",
+    "doneRow": "{what}: {added} bigattiddwako, {replaced} biddiddwa mu kifo, {skipped} bibuukiddwa",
+    "undoText": "Osobola okuddayo ku kuyingiza kuno okutuusa nga {date}. Okuddayo kuggyawo buli kye kwayingiza, n’enkyukakyuka zonna ezikoleddwa ku biwandiiko ebyo okuva olwo, ne kuddiizaayo bye kyadda mu kifo.",
+    "undo": "Ddayo ku kuyingiza kuno",
+    "undone": "Okuyingiza kwazziddwayo.",
+    "undoFailed": "Teyasobodde kuddayo ku kuyingiza. Gezaako nate.",
+    "again": "Yingiza fayiro endala"
+  },
+  "trash": {
+    "heading": "Ebisuuliddwa",
+    "text": "By’oggya mu kitabo kyo bilinda mu Bisuuliddwa okumala ennaku 30. Biddiizeeyo okuva eyo, oba obisangule ddala.",
+    "open": "Ggulawo Ebisuuliddwa"
+  },
+  "shared": {
+    "heading": "Enkola ezigabiddwa",
+    "text": "Enkola z’ogaba n’akagatta, buli alina akagatta z’asobola okusoma awatali kawunti. Akagatta kalagibwa omulundi gumu gwokka, lwe kakolebwa, kale tekayinza kulagibwa wano. Okuddamu okugaba enkola, kola akagatta akapya wansi wa Ebisingawo eby’enkola.",
+    "since": "Egabiddwa okuva nga {date}",
+    "notesShown": "Ebiwandiiko biragibwa",
+    "notesHidden": "Ebiwandiiko tebiragibwa",
+    "untitled": "Enkola etaliiko mutwe",
+    "stop": "Koma okugaba",
+    "stopName": "Koma okugaba {name}",
+    "stopped": "{name} tekyagabibwa. Akagatta kaayo tekakyakola.",
+    "stopFailed": "Ekyo tekyakoze. Gezaako nate.",
+    "fetchFailed": "Enkola zo ezigabiddwa tezaasobodde kutikkibwa. Gezaako nate.",
+    "none": "Togaba nkola yonna."
+  },
+  "settings": {
+    "heading": "Enteekateeka",
+    "intro": "Ziterekebwa n’akawunti yo, kale zikola ku buli kyuma.",
+    "saveFailed": "Enteekateeka teyasobodde kuterekebwa. Gezaako nate.",
+    "language": {
+      "legend": "Olulimi",
+      "help": "Olulimi lwa pulogulaamu, ebiragirira ne email zo. Okulukyusa kuggulawo olupapula luno mu lulimi olwo.",
+      "saved": "Kiterekeddwa: {language}."
+    },
+    "region": {
+      "legend": "Gy’okolera",
+      "none": {
+        "label": "Tekirondeddwa",
+        "saved": "Kiterekeddwa: tewali kitundu kirondeddwa; ebikozesebwa mu musingi bigoberera browser yo."
+      },
+      "saved": "Kiterekeddwa: {region}.",
+      "help": "Ebikozesebwa ebitundibwa eyo, n’ebya bulijjo eby’ennamba, ennaku z’omwezi, ebbugumu ne cones wansi. Okutuusa ng’olonze, bigoberera olulimi lwa browser yo."
+    },
+    "format": {
+      "legend": "Ennamba n’ennaku z’omwezi",
+      "auto": {
+        "label": "Ng’olulimi lwange n’ekitundu kyange",
+        "saved": "Kiterekeddwa: ennamba n’ennaku z’omwezi ng’olulimi lwo n’ekitundu kyo bwe biwandiika."
+      },
+      "saved": "Kiterekeddwa: ennamba n’ennaku z’omwezi nga mu {language}.",
+      "help": "Engeri ennamba n’ennaku z’omwezi gye ziwandiikibwamu: 12,345.6 oba 12.345,6, n’ensengeka y’olunaku n’omwezi."
+    },
+    "calendar": {
+      "legend": "Kalenda",
+      "help": "Kalenda ennaku z’omwezi mwe ziragibwa. Ennaku z’omwezi z’okuba zisigala mu kalenda ya Gregorian.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "Kiterekeddwa: ennaku z’omwezi ziragibwa mu kalenda ya Gregorian."
+      },
+      "buddhist": {
+        "label": "Omulembe gw’Obubuda ogwa Thai",
+        "saved": "Kiterekeddwa: ennaku z’omwezi ziragibwa mu mulembe gw’Obubuda ogwa Thai."
+      },
+      "japanese": {
+        "label": "Omulembe gwa Japan",
+        "saved": "Kiterekeddwa: ennaku z’omwezi ziragibwa mu mirembe gya Japan."
+      }
+    },
+    "digits": {
+      "legend": "Ennukuta z’ennamba",
+      "help": "Ennukuta z’ennamba ennamba mwe ziragibwa. Ennimi ezimu zirina ezazo, ng’Oluarabu, Olubengali n’Oluhindi, era gy’oli kwe kusalawo eza bulijjo. Osobola okukuba ennamba n’ezimu ku zombi.",
+      "auto": {
+        "label": "Nga bulijjo gy’oli",
+        "saved": "Kiterekeddwa: ennukuta z’ennamba nga bulijjo gy’oli."
+      },
+      "western": {
+        "label": "Ennukuta z’ebbugwanjuba, 0–9",
+        "saved": "Kiterekeddwa: ennamba ziragibwa n’ennukuta 0–9."
+      },
+      "native": {
+        "label": "Ennukuta z’olulimi lwennyini, we luzirina",
+        "saved": "Kiterekeddwa: ennamba ziragibwa mu nnukuta z’olulimi lwennyini, we luzirina."
+      }
+    },
+    "decimalMark": {
+      "legend": "Okukuba emiwendo",
+      "either": {
+        "label": "Akakoma oba akatonnyeze ku bitundu eby’ekikumi",
+        "example": "12,5 oba 12.5",
+        "saved": "Kiterekeddwa: emiwendo gisobola okukubibwa n’akakoma oba akatonnyeze."
+      },
+      "comma": {
+        "label": "Akakoma ku bitundu eby’ekikumi",
+        "saved": "Kiterekeddwa: emiwendo gikubibwa n’akakoma ku bitundu eby’ekikumi."
+      },
+      "point": {
+        "label": "Akatonnyeze ku bitundu eby’ekikumi",
+        "saved": "Kiterekeddwa: emiwendo gikubibwa n’akatonnyeze ku bitundu eby’ekikumi."
+      },
+      "help": "N’akonna ku zombi, omuwendo nga 1,250 gusomebwa ng’ennamba zo bwe ziwandiikibwa waggulu."
+    },
+    "temperature": {
+      "legend": "Ebbugumu",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Kiterekeddwa: ebbugumu mu °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Kiterekeddwa: ebbugumu mu °F."
+      },
+      "help": "Okutuusa ng’olonze, kino kigoberera ekitundu kyo: °F mu United States, °C awalala wonna."
+    },
+    "cones": {
+      "legend": "Okwokya",
+      "orton": {
+        "label": "Orton cones",
+        "example": "cone 04, cone 6",
+        "saved": "Kiterekeddwa: okwokya ku Orton cones."
+      },
+      "sk": {
+        "label": "SK cones, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Kiterekeddwa: okwokya ku SK cones."
+      },
+      "temperature": {
+        "label": "Ebbugumu, nga pulogulaamu ya controller y’ekyoto",
+        "saved": "Kiterekeddwa: okwokya okusinziira ku bbugumu."
+      },
+      "help": "Okutuusa ng’olonze, kino kigoberera ekitundu kyo: Orton cones mu US, UK, Ireland, Australia ne New Zealand, SK cones mu Japan, ebbugumu mu Bulaaya ebisigadde."
+    },
+    "density": {
+      "legend": "Obuzito bwa glaze",
+      "sg": {
+        "label": "Obuzito ku bw’amazzi (specific gravity)",
+        "saved": "Kiterekeddwa: obuzito bwa glaze nga specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, okuva ku hydrometer",
+        "saved": "Kiterekeddwa: obuzito bwa glaze mu degrees Baumé."
+      },
+      "pint": {
+        "label": "Obuzito bwa pint, ounces mu imperial pint",
+        "saved": "Kiterekeddwa: obuzito bwa glaze ng’obuzito bwa pint."
+      },
+      "help": "Engeri ebiragirira gye biwaamu obukwafu bwa glaze. Okutuusa ng’olonze, kino kigoberera ekitundu kyo: degrees Baumé mu Italy ne Japan, specific gravity awalala wonna."
+    },
+    "currency": {
+      "legend": "Ssente ku lw’emiwendo",
+      "help": "Emiwendo gy’owa ku bikozesebwa, n’ekitabule kye kigula, biri mu ssente zino. Okuzikyusa tekukyusa miwendo gye wamaze okuwa. Okutuusa ng’olonze, kino kigoberera ekitundu kyo.",
+      "saved": "Kiterekeddwa: emiwendo mu {currency}.",
+      "notConverted": "Emiwendo gyo emiterekeddwa tegyakyusiddwa: gikyali namba ze wawa."
+    },
+    "theme": {
+      "legend": "Ekitangaala oba ekizikiza",
+      "system": {
+        "label": "Nga ekyuma kino bwe kiteekeddwa",
+        "saved": "Kiterekeddwa: ekitangaala oba ekizikiza nga buli kyuma bwe kiteekeddwa."
+      },
+      "light": {
+        "label": "Ekitangaala",
+        "saved": "Kiterekeddwa: ekitangaala bulijjo."
+      },
+      "dark": {
+        "label": "Ekizikiza",
+        "saved": "Kiterekeddwa: ekizikiza bulijjo."
+      },
+      "help": "Enkola ezikubiddwa mu kyapa ziba nzirugavu ku lweru bulijjo."
+    },
+    "palette": {
+      "legend": "Langi",
+      "saved": "Kiterekeddwa: mapeesa n’obukagatta bya {palette}.",
+      "help": "Ku lw’amapeesa, obukagatta n’ebitundu, nga bituumiddwa glaze. Buli emu nyangu okusoma mu kitangaala ne mu kizikiza."
+    },
+    "weightUnit": {
+      "legend": "Obuzito bw’ekitabule",
+      "grams": {
+        "label": "Ggulaamu",
+        "saved": "Kiterekeddwa: obuzito bw’ekitabule buli mu ggulaamu."
+      },
+      "pounds": {
+        "label": "Pounds ne ounces",
+        "saved": "Kiterekeddwa: obuzito bw’ekitabule buli mu pounds ne ounces."
+      },
+      "help": "Ku lw’ebitabule ebikubiddwa mu kyapa."
+    },
+    "gramPrecision": {
+      "legend": "Ggulaamu ku bitabule ebikubiddwa mu kyapa",
+      "single": {
+        "label": "Okutuuka ku kimu ky’ekkumi kya ggulaamu",
+        "saved": "Kiterekeddwa: ggulaamu ziraga okutuuka ku kimu ky’ekkumi."
+      },
+      "full": {
+        "label": "Obutuufu obujjuvu",
+        "saved": "Kiterekeddwa: ggulaamu ziraga mu bujjuvu, okutuuka ku bifo bya desimaalo 5."
+      },
+      "help": "Okutuuka ku kimu ky’ekkumi, emiwendo egiri wansi wa 10 g gikyalaga ebitundu ku kikumi (2.35 g), ku lw’ebiteeka langi mu bitabule ebitono eby’okugezesa."
+    },
+    "lead": {
+      "legend": "Lead (Pb)",
+      "off": {
+        "label": "Kiggyiddwako: togatta lead (Pb) ku nkola ya glaze oba okugisemba n’akatono",
+        "saved": "Kiterekeddwa: lead (Pb) tegattibwa ku nkola oba okusembebwa n’akatono."
+      },
+      "on": {
+        "label": "Kuliiko: ebikozesebwa ebiriimu lead (Pb) bisobola okugattibwako n’okusembebwa",
+        "saved": "Kiterekeddwa: ebikozesebwa ebiriimu lead (Pb) bisobola okugattibwako n’okusembebwa."
+      },
+      "help": "Lead (Pb) ya butwa okussa oba okumira era ekuŋŋaana mu mubiri, era glaze ya lead (Pb) esobola okugifulumya mu mmere n’eby’okunywa; tewali kubala kusobola kutegeeza oba ekibumbe ekyokeddwa kikikola. Nga kiggyiddwako, enkola ezirina dda lead (Pb) zikyaggulwawo nga bwe zaali.",
+      "warning": "Kozesa lead (Pb) nga frit yokka, so si nga lead embisi emmyufu, enjeru oba eya kyenvu oba litharge n’akatono. Gitabule nga ya mazzi, togifuuyira n’akatono, yambala respirator era oyonje n’amazzi. Kuuma ebibumbe ebiteekeddwako glaze ya lead (Pb) ewala n’emmere n’eby’okunywa okuggyako ng’okugezesa kw’okufulumya ebyuma (leach test) mu ddwaliro ly’ebyokugezesa okw’ekibumbe ekyokeddwa kuyise.",
+      "turnOn": "Teekako lead (Pb)",
+      "keepOff": "Gikuume ng’eggyiddwako"
+    },
+    "englishTerms": {
+      "legend": "Ebigambo by’Olungereza",
+      "off": {
+        "label": "Kiggyiddwako",
+        "saved": "Kiterekeddwa: tewali bigambo bya Lungereza."
+      },
+      "on": {
+        "label": "Laga Olungereza oluvannyuma lw’ebigambo ebikulu",
+        "saved": "Kiterekeddwa: Olungereza lulagibwa oluvannyuma lw’ebigambo ebikulu."
+      },
+      "help": "Ku lw’okusoma ensonda z’Olungereza, nga Digitalfire, wabbali w’eno: ebigambo ebikulu bifuna Olungereza lwabyo mu bukomera."
+    },
+    "notice": {
+      "legend": "Okutegeeza kw’okuvvuunula",
+      "shown": {
+        "label": "Kulagibwa",
+        "saved": "Kiterekeddwa: okutegeeza kulagibwa."
+      },
+      "hidden": {
+        "label": "Kukwekeddwa",
+        "saved": "Kiterekeddwa: okutegeeza kukwekeddwa. Olunyiriri lwako lusigala mu biragirira by’obukuumi.",
+        "savedPlain": "Kiterekeddwa: okutegeeza kukwekeddwa. Olunyiriri lwako lusigala waggulu ku buli lupapula."
+      },
+      "help": "Ekiwandiiko waggulu ku buli lupapula ekigamba nti kyavvuunulwa AI, n’engeri y’okuleeta okutereeza."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Kakasa email yo",
+    "intro": "Nyiga eppeesa okukakasa endagiriro eno.",
+    "confirm": "Kakasa",
+    "incomplete": "Olupapula luno lwetaaga akagatta okuva mu email y’okukakasa, era kano tekajjuvu.",
+    "account": "Akawunti yo",
+    "signIn": "Yingira",
+    "failed": "Ensobi: teyasobodde kukakasa ndagiriro. Gezaako nate."
+  },
+  "providers": {
+    "continueGoogle": "Weyongereyo ne Google",
+    "continueGithub": "Weyongereyo ne GitHub",
+    "continueMicrosoft": "Yingira ne Microsoft",
+    "failed": "Okuyingira tekwakoze. Gezaako nate.",
+    "heading": "Google, GitHub ne Microsoft",
+    "intro": "Gatta akawunti ya Google, GitHub oba Microsoft okukozesa okuyingira nayo. Glazecalc ekuuma id y’akawunti yokka okuva mu yo, so si linnya lyayo, ekifaananyi oba ekirala kyonna, era okuyingira okw’emitendera ebiri kukyasaba omutendera gwakwo ogw’okubiri.",
+    "passwordless": "Akawunti eno terina kigambo kya kyama. Okukyusa email yo, okuyingira okw’emitendera ebiri oba engeri z’oyingiramu, oba okusangula akawunti yo, okakasa nti ggwe ng’oddamu okuyingira ne Google, GitHub oba Microsoft, gye wagatta. Era osobola okuteega ekigambo eky’ekyama.",
+    "setPassword": "Mpeereza akagatta ku email okuteega ekigambo eky’ekyama",
+    "setPasswordUnlinks": "Okuteega ekigambo eky’ekyama n’akagatta akaweerezeddwa ku email nakyo kiggyaako Google, GitHub ne Microsoft. Osobola okuddamu okubigatta oluvannyuma.",
+    "setPasswordFailed": "Teyasobodde kuweereza kagatta. Gezaako nate.",
+    "confirmFirst": "Sooka okakase email yo, n’akagatta ke twakuweereza, okugatta Google, GitHub oba Microsoft.",
+    "linkedOn": "Yagattibwako nga {date}",
+    "notLinked": "Tegattiddwako",
+    "link": "Gatta {provider}",
+    "unlink": "Ggyaako {provider}",
+    "linkFailed": "Teyasobodde kugigatta. Gezaako nate.",
+    "reauthIntro": "Akawunti eno terina kigambo kya kyama, kale kakasa nti ggwe ng’oddamu okuyingira. Oluvannyuma kola enkyukakyuka munda wa ddakiika 5.",
+    "reauthButton": "Ddamu oyingire ne {provider}",
+    "reauthHeld": "Waddamu okuyingira ne {provider}. Osobola okukola enkyukakyuka emu awatali kigambo kya kyama mu ddakiika 5 eziddako.",
+    "reauthFirst": "Tusaba osooke oddemu oyingire, n’erimu ku mapeesa agali waggulu.",
+    "reauthFailed": "Teyasobodde kutandika kuddamu kuyingira. Gezaako nate."
+  },
+  "apps": {
+    "title": "Pulogulaamu ezigattiddwa",
+    "lead": "Abayambi, scripts ne pulogulaamu ezisobola okutuuka ku biwandiiko byo. Laba buli emu kye yakola, ddiizaayo bye yatwala mu Bisuuliddwa, era ogiyimirize w’oyagalira.",
+    "listHeading": "Pulogulaamu zo ezigattiddwa n’obubonero bw’okuyingira",
+    "listLabel": "Pulogulaamu ezigattiddwa n’obubonero bw’okuyingira",
+    "makeToken": "Kola akabonero k’okuyingira",
+    "none": "Tewali kigattiddwa ku akawunti yo.",
+    "loadFailed": "Pulogulaamu zo ezigattiddwa tezaasobodde kutikkibwa. Ddamu otikke olupapula okugezaako nate.",
+    "kindToken": "Akabonero k’okuyingira",
+    "kindOauth": "Pulogulaamu egattiddwa",
+    "clientHost": "Endagiriro ya pulogulaamu: {host}",
+    "redirectHost": "Ekuzzaayo eri: {host}",
+    "last90": "Mu nnaku 90 eziyise:",
+    "nothingDone": "Teri kye yakyusa mu nnaku 90 eziyise.",
+    "count": {
+      "create": "{count, plural, one {ekiwandiiko # ekikoleddwa} other {ebiwandiiko # ebikoleddwa}}",
+      "change": "{count, plural, one {ekiwandiiko # ekikyusiddwa} other {ebiwandiiko # ebikyusiddwa}}",
+      "trash": "{count, plural, one {ekiwandiiko # ekitwaliddwa mu Bisuuliddwa} other {ebiwandiiko # ebitwaliddwa mu Bisuuliddwa}}",
+      "restore": "{count, plural, one {ekiwandiiko # ekiddiiziddwayo} other {ebiwandiiko # ebiddiiziddwayo}}",
+      "undo": "{count, plural, one {enkyukakyuka # eddiddwaamu} other {enkyukakyuka # eziddiddwaamu}}"
+    },
+    "action": {
+      "create": "Yakola",
+      "change": "Yakyusa",
+      "trash": "Yatwala mu Bisuuliddwa:",
+      "restore": "Yaddiizaayo:",
+      "undo": "Yaddayo ku nkyukakyuka ku"
+    },
+    "show": "Laga ebisingawo",
+    "hide": "Kweka ebisingawo",
+    "showNamed": "Laga ebikwata ku {name}",
+    "hideNamed": "Kweka ebikwata ku {name}",
+    "loading": "Kitikka...",
+    "detailFailed": "Teyasobodde kutikka ebisingawo. Gezaako nate.",
+    "movedHeading": "Bitwaliddwa mu Bisuuliddwa",
+    "movedNone": "Tewali kye yatwala ekikyali mu Bisuuliddwa.",
+    "putAllBack": "Ddiizaayo byonna",
+    "activityHeading": "Kye yakola",
+    "activityNone": "Tewali mu nnaku 90 eziyise.",
+    "older": "Laga ebikadde",
+    "revokeQuestion": "Osazaamu {name}? Kikoma okukola amangu ago.",
+    "revokeYes": "Yee, sazaamu",
+    "revokeAll": "Sazaamu byonna",
+    "revokeAllQuestion": "{count, plural, one {Osazaamu ennyunga # ekyakola?} other {Osazaamu ennyunga zonna # ezikyakola?}} Zikoma okukola amangu ago.",
+    "revokeFailed": "Ensobi: teyasobodde kusazaamu. Gezaako nate.",
+    "restoreFailed": "Ensobi: teyasobodde kuddiizaayo biwandiiko. Gezaako nate.",
+    "selfDescribed": "eyeewandiika yokka",
+    "selfDescribedNote": "Yeewandiika yokka, kale erinnya lyayo lye eryo lyokka ly’eyogera ku yo yennyini.",
+    "confirm": {
+      "heading": "Kakasa nga enkyukakyuka tezinnakolebwa",
+      "intro": "Londa oba enkyukakyuka okuva ku muyambi, pulogulaamu oba akabonero k’okuyingira erinda okutuusa ng’ogikkirizza wano, ng’oyingidde. Tewali ky’esaba ekikyusibwa okutuusa ng’okikoze.",
+      "off": "Tobuuza n’akatono",
+      "offHint": "Enkyukakyuka zikolebwa amangu ago. Buli emu ekuuma ekiwandiiko nga bwe kyali, osobole okuddayo, era buli pulogulaamu kye yakola kiragibwa wansi.",
+      "removals": "Buuza nga tewannabaawo kuggyawo",
+      "removalsHintSite": "Okutwala ekiwandiiko mu Bisuuliddwa, okuggya ekikozesebwa mu bikozesebwa by’olinawo, oba okuggya ekiwandiiko ky’okwokya ku nkola ya glaze birinda okukkiriza kwo ku mukutu guno.",
+      "all": "Buuza nga buli nkyukakyuka tennakolebwa",
+      "allHint": "Buli kiwandiiko ekipya, enkyukakyuka, okuddayo n’okuggyawo birinda okukkiriza kwo ku mukutu guno.",
+      "how": "Enkyukakyuka erinda erina olupapula lwayo, omuyambi oba script gy’ekuwa akagatta ko. Erinda ddakiika 30, oluvannyuma tewali kikyusibwa. Akabonero k’okuyingira akakoleddwa ne “Enkyukakyuka okuva ku kabonero kano tezeetaaga kukakasibwa” tekabuuzibwa n’akatono.",
+      "exempt": "Enkyukakyuka zaako tezeetaaga kukakasibwa.",
+      "saveFailed": "Ensobi: teyasobodde kutereka kulonda kwo. Gezaako nate."
+    }
+  },
+  "connect": {
+    "title": "Gatta pulogulaamu ku akawunti yo",
+    "loading": "Kitikka...",
+    "loadFailed": "Okusaba kuno okw’okugatta pulogulaamu tekwasobodde kutikkibwa. Ddamu otikke olupapula, oba oddemu otandike mu pulogulaamu.",
+    "answerFailed": "Ensobi: okuddamu kwo tekwasobodde kuweerezebwa. Gezaako nate.",
+    "toAccount": "Genda ku akawunti yo",
+    "asking": "Pulogulaamu eno esaba okugatta ku akawunti yo eya Glazecalc:",
+    "noName": "Pulogulaamu etaliiko linnya",
+    "selfDescribed": "eyeewandiika yokka",
+    "selfDescribedNote": "Yeewandiika yokka, kale erinnya lino lye eryo lyokka ly’eyogera ku yo yennyini. Glazecalc teyalikebera.",
+    "account": "Oyingidde nga {email}",
+    "appAddress": "Endagiriro ya pulogulaamu",
+    "checked": "(ekeberebbwa Glazecalc)",
+    "answerTo": "Okuddamu kwo gye kugenda",
+    "ownComputer": "Kompyuta yo ggwe",
+    "appOnDevice": "Pulogulaamu ku kyuma kyo eggulawo obukagatta bwa {scheme}",
+    "loopbackWarning": "Pulogulaamu eno efuna okuddamu ku kompyuta yo ggwe. Gikkirize singa ggwe watandika kino wekka, ku kompyuta eno, kati.",
+    "loopbackWriteWarning": "Era esaba okukyusa ebiwandiiko byo: pulogulaamu yonna ku kompyuta eno ekwata okuddamu olwo yandibikyusizza.",
+    "appSchemeWarning": "Okuddamu kugenda eri pulogulaamu yonna ku kyuma kyo eggulawo obukagatta bwa {scheme}. Ekitundu ekisigadde eky’endagiriro eyo tekikeberebwa, kale kisobola okufaanana omukutu gwonna. Gikkirize singa watandika kino okuva mu pulogulaamu gy’oweesiga, kati.",
+    "elsewhereWarning": "Endagiriro ya pulogulaamu eno ye {app}, naye okuddamu kwo kugenda eri {answer}. Gikkirize singa wali okisuubira.",
+    "canHeading": "Ky’eyinza okukola",
+    "canRead": "Okusoma enkola zo, ekitabo, ebikozesebwa, ebiriwo n’enteekateeka.",
+    "readOnly": "Teyinza kukyusa kintu kyonna.",
+    "alsoWrite": "Era gikkirize okukyusa ebiwandiiko byange",
+    "writeWarning": "Olwo yandisobodde okukola n’okukyusa ebiwandiiko byo, n’okubitwala mu Bisuuliddwa. Buli nkyukakyuka ekuuma engeri y’ekiwandiiko nga bwe kyali, osobole okuddayo. Osobola okugisazaamu essaawa yonna ku Pulogulaamu ezigattiddwa.",
+    "privacy": "Glazecalc by’ekuuma ku pulogulaamu ezigattiddwa biri mu <privacy>kutegeeza kw’ebyama</privacy>. Osobola okulaba n’okusazaamu pulogulaamu zo ku <apps>Pulogulaamu ezigattiddwa</apps>.",
+    "allow": "Kkiriza",
+    "deny": "Tokkiriza",
+    "sending": "Kiweereza okuddamu kwo eri pulogulaamu..."
+  },
+  "tokens": {
+    "heading": "Obubonero bw’okuyingira",
+    "intro": "Akabonero k’okuyingira kakkiriza omuyambi wo owa AI oba script okusoma enkola za glaze, ebikozesebwa, ebiwandiiko n’ebiwandiiko by’okwokya mu akawunti yo, era, bw’olonda, okubikyusa. Buli kabonero kakoma okukola ku lunaku lw’olonda, oba amangu ddala ng’okasazizzaamu.",
+    "howTo": "Engeri y’okugatta omuyambi wa AI",
+    "seeThem": "Obubonero bwo ne pulogulaamu ezigattiddwa, buli emu kye yakola, ne Sazaamu biri ku lupapula lwa Pulogulaamu ezigattiddwa.",
+    "seeThemLink": "Ggulawo Pulogulaamu ezigattiddwa",
+    "hint": "ekoma ne {hint}",
+    "readOnly": "Okusoma kwokka",
+    "readWrite": "Okusoma n’okukyusa",
+    "created": "kakolebwa {date}",
+    "lastUsed": "kasemba okukozesebwa {date}",
+    "neverUsed": "tekaakozesebwanga",
+    "expires": "kaggwaako {date}",
+    "expiredOn": "kaayitako ekiseera {date}",
+    "revokedOn": "kaasazibwamu {date}",
+    "revoke": "Sazaamu",
+    "revokeNamed": "Sazaamu {name}",
+    "revokeAll": "Sazaamu obubonero bw’okuyingira bwonna",
+    "revokeFailed": "Ensobi: teyasobodde kusazaamu kabonero. Gezaako nate.",
+    "loadFailed": "Obubonero bwo obw’okuyingira tebwasobodde kutikkibwa. Ddamu otikke olupapula okugezaako nate.",
+    "createHeading": "Kola akabonero",
+    "name": "Erinnya",
+    "nameHint": "Ekintu eky’okukaawulaako, ng’omuyambi oba kompyuta gye kakolera.",
+    "nameCheck": "Tusaba owe akabonero erinnya ery’ennukuta okuva ku 1 okutuuka ku {most}.",
+    "expiry": "Kakoma okukola oluvannyuma lwa",
+    "days": "{count, plural, one {olunaku #} other {ennaku #}}",
+    "expiryHint": "Tukuweereza email ennaku 7 nga akabonero tekannakoma okukola.",
+    "expiryWriteHint": "{count, plural, one {Akabonero akasobola okukyusa ebiwandiiko byo kakoma okukola oluvannyuma lw’olunaku olutasinga #.} other {Akabonero akasobola okukyusa ebiwandiiko byo kakoma okukola oluvannyuma lw’ennaku ezitasinga #.}}",
+    "confirmEmailFirst": "Nga tonnasobola kukola kabonero, kakasa email yo: ggulawo akagatta ke twakuweereza ku {email}. Tukutegeeza ku ndagiriro eyo akabonero lwe kakolebwa ne nga kamu tekannakoma okukola.",
+    "resend": "Ddamu oweereze akagatta k’okukakasa",
+    "scopeNote": "Akabonero kasobola okusoma ebiwandiiko byo naye tekasobola kubikyusa.",
+    "scope": "Kye kayinza okukola",
+    "scopeWriteNote": "Akabonero era kasobola okutereka ebiwandiiko ebipya, okubikyusa n’okubitwala mu Bisuuliddwa. Buli nkyukakyuka ekuuma ekiwandiiko nga bwe kyali, osobole okuddayo, era akabonero kye kakola kali ku Pulogulaamu ezigattiddwa ne mu Wanula ebiwandiiko byange. Londa kino ku lw’omuyambi oba script gy’oweesiga okukyusa ebiwandiiko byo yokka.",
+    "confirmStep": "Okukola akabonero, kakasa nti ggwe.",
+    "create": "Kola akabonero",
+    "failed": "Ensobi: teyasobodde kukola kabonero. Gezaako nate.",
+    "limit": "Olina obubonero bw’okuyingira {most} obukola, ekisinga akawunti ky’eyinza okuba nakyo. Sazaamu kamu okukola akalala.",
+    "newHeading": "Koppa akabonero ko akapya kati",
+    "newText": "Guno gwe mulundi gwokka lwe kalagibwa. Buli alina ko asobola okusoma ebiwandiiko byo okutuusa lwe kakoma okukola, kale kakuume ng’ekigambo eky’ekyama, era kawa omuyambi wo oba script yo yokka.",
+    "newTextWrite": "Guno gwe mulundi gwokka lwe kalagibwa. Buli alina ko asobola okusoma n’okukyusa ebiwandiiko byo okutuusa lwe kakoma okukola, kale kakuume ng’ekigambo eky’ekyama, era kawa omuyambi wo oba script yo yokka.",
+    "newLabel": "Akabonero ko akapya ak’okuyingira",
+    "copy": "Koppa akabonero",
+    "copied": "Kikoppeddwa.",
+    "copyFailed": "Teyasobodde kukoppa. Londa akabonero okakoppe.",
+    "done": "Nkakoppe",
+    "keptHeading": "Obubonero bwo obw’okuyingira bukyakola",
+    "keptText": "{count, plural, one {Okukyusa ekigambo kyo eky’ekyama tekwakomya kabonero ko ak’okuyingira. Bw’oba wakakyusa kubanga omulala ayinza okuba nga akimanyi, sazaamu n’akabonero.} other {Okukyusa ekigambo kyo eky’ekyama tekwakomya bubonero bwo obw’okuyingira #. Bw’oba wakakyusa kubanga omulala ayinza okuba nga akimanyi, busazeemu nabwo.}}",
+    "keep": "Bikuume",
+    "signOutNote": "{count, plural, one {Era kiyimiriza akabonero ko ak’okuyingira, ddala.} other {Era kiyimiriza obubonero bwo obw’okuyingira #, ddala.}}",
+    "noConfirm": "Enkyukakyuka okuva ku kabonero kano tezeetaaga kukakasibwa",
+    "noConfirmHint": "Ku lwa script gy’oddukanya wekka. Bw’olonda okukakasa enkyukakyuka ku Pulogulaamu ezigattiddwa, akabonero kano tekabuuzibwa n’akatono. Osobola okulonda kino kati lwokka, akabonero lwe kakolebwa."
+  },
+  "confirm": {
+    "title": "Kkiriza enkyukakyuka",
+    "lead": "Pulogulaamu egattiddwa ku akawunti yo esaba okukola enkyukakyuka eno. Tewali kikyusibwa okutuusa ng’ogikkirizza.",
+    "from": "Kyasabiddwa {name}",
+    "fromToken": "akabonero k’okuyingira",
+    "fromConnectedApp": "pulogulaamu egattiddwa",
+    "selfDescribed": "eyeewandiika yokka",
+    "selfDescribedNote": "Yeewandiika yokka, kale erinnya lyayo lye eryo lyokka ly’eyogera ku yo yennyini. Glazecalc teyalikebera.",
+    "asked": "Kyasabiddwa {date}. Kirinda okutuusa {time}, oluvannyuma tewali kikyusibwa.",
+    "removal": "Kino kiggyawo ekintu: ekiwandiiko kigenda mu Bisuuliddwa, gy’osobola okukiddiizaayo okumala ennaku 30, oba ekikozesebwa kiva mu bikozesebwa by’olinawo.",
+    "check": "Kikkirize singa ggwe wasaba enkyukakyuka eno lwokka. Bw’oba togisabye, gigaane, era osazeemu pulogulaamu ku Pulogulaamu ezigattiddwa.",
+    "approve": "Kkiriza enkyukakyuka",
+    "decline": "Gaana",
+    "titleBefore": "Nga pulogulaamu eno tennakikyusa, kyali kiyitibwa “{title}”.",
+    "untitled": "(tewali mutwe)",
+    "changedAgo": "{minutes, plural, =0 {Pulogulaamu eno yakikyusa emabega w’eddakiika emu.} one {Pulogulaamu eno yakikyusa eddakiika # eyise.} other {Pulogulaamu eno yakikyusa eddakiika # eziyise.}}",
+    "now": "Kati:",
+    "after": "Oluvannyuma lw’enkyukakyuka:",
+    "showAll": "Laga byonna",
+    "showLess": "Laga bitono",
+    "othersHeading": "{count, plural, one {enkyukakyuka endala # erinda okuva eri {name}} other {enkyukakyuka endala # zirinda okuva eri {name}}}",
+    "approveAllShown": "{count, plural, one {Kkiriza enkyukakyuka zonna # okuva eri {name}} other {Kkiriza enkyukakyuka zonna # okuva eri {name}}}",
+    "declineAll": "{count, plural, one {Gaana enkyukakyuka zonna # okuva eri {name}} other {Gaana enkyukakyuka zonna # okuva eri {name}}}",
+    "decided": "Enkyukakyuka eno yasazibwawo dda.",
+    "notFound": "Tewali nkyukakyuka erinda ku ndagiriro eno. Eyinza okuba nga yakkirizibwa oba yagaaniddwa dda, oba yalinda okusinga eddakiika 30, oba ya kawunti ndala.",
+    "signIn": "Yingira mu Glazecalc n’akawunti enkyukakyuka gy’eri, oluvannyuma oddemu oggulewo akagatta kano.",
+    "signInLink": "Yingira",
+    "loadFailed": "Enkyukakyuka teyasobodde kutikkibwa. Ddamu otikke olupapula okugezaako nate.",
+    "failed": "Ensobi: teyasobodde kuweereza kuddamu kwo. Gezaako nate.",
+    "apps": "Laba pulogulaamu zo ezigattiddwa"
+  }
+}

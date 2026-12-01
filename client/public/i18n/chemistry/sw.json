@@ -19,5 +19,11 @@
   "bad-formula": "Haikuwezekana kusoma fomula {formula}",
   "analysis-total": "Uchambuzi wa {material} unafikia jumla ya {total}% ukijumuisha LOI; ilitarajiwa takriban 100%.",
   "stored-equivalent": "Uzito sawia uliohifadhiwa wa {material} hauendani na fomula yake na LOI; fomula na LOI ndizo zilizotumika badala yake.",
-  "trace-flux": "Kichocheo kina athari ndogo tu za oksidi za flux, kwa hiyo UMF haina maana."
+  "trace-flux": "Kichocheo kina athari ndogo tu za oksidi za flux, kwa hiyo UMF haina maana.",
+  "body-expansion-quartz": "Upanuzi ({expansion} × 10⁻⁶/°C) huhesabu kila oksidi kama kioo. Mchanganyiko wa udongo huhifadhi sehemu ya silika yake kama kwatzi na unaweza kutengeneza cristobalite, ambazo hupanuka zaidi sana, hivyo upanuzi wake halisi ni mkubwa zaidi: linganisha michanganyiko ya udongo kwa kipimo hicho, lakini jaribu ulinganifu wa glaze.",
+  "body-unclassified-materials": "Malighafi ambazo hazijaainishwa ({materials}) huhesabiwa kuwa zisizo na unyumbufu hadi zipewe kundi la malighafi.",
+  "body-porcelain-low-silica": "Porcelaini zenye chini ya takriban {min}% ya silika iliyoongezwa ({silica}%) huwa na mwelekeo wa kusababisha crazing (nyufa ndogo) kwenye glaze; jaribu ulinganifu wa glaze.",
+  "body-drying-shrinkage-high": "Kupungua kwa ukubwa wakati wa kukauka ({shrinkage}%) kunazidi {max}%, ambapo hatari ya kupasuka na kupinda huongezeka.",
+  "body-casting-plastic-range": "Sehemu ya udongo wenye unyumbufu ({plastic}%) iko nje ya kiwango cha kawaida cha {low}–{high}% kwa slip ya kumimina.",
+  "body-casting-bentonite-high": "Kiongeza unyumbufu kinachovimba ({plasticizer}%) kinazidi {max}%, jambo linaloweza kufanya slip ya kumimina iwe nzito inapotulia na kumwagika taratibu."
 }

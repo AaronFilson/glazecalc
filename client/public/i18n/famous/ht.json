@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Kèk pati nan paj sa a poko tradui, kidonk li parèt an Anglè.",
+  "index": {
+    "crumb": "Emay selèb",
+    "title": "Emay selèb",
+    "lead": "Emay ki koni toupatou nan mond lan, chak fèt ak materyèl lokal tradisyonèl li yo, ak fòmil inite li ak yon vèsyon ak materyèl ki vann kote ou ye a.",
+    "listHeading": "Emay yo",
+    "more": "Gen lòt emay k ap vini: chak ajoute yon fwa resèt li ak materyèl li yo baze sou omwen twa sous ki te li."
+  },
+  "glaze": {
+    "lead": "Yon emay selèb ({native}): resèt tradisyonèl oswa analiz li, kwison li, ak yon vèsyon ak materyèl ki vann kote ou ye a.",
+    "aboutHeading": "Sou {name}",
+    "nativeName": "Non orijinal",
+    "origin": "Kote",
+    "period": "Kilè",
+    "firing": "Kwison",
+    "cone": "kòn {cone}",
+    "historyOnly": "Pou listwa sèlman: emay sa a te fèt ak plon. Analiz li montre kòm listwa, pa kòm yon resèt pou melanje. Vèsyon ki anba a se yon lòt emay, san plon.",
+    "recipeHeading": "Resèt tradisyonèl la",
+    "material": "Materyèl",
+    "amount": "Kantite",
+    "unityHeading": "Fòmil inite",
+    "analysisHeading": "Analiz istorik",
+    "oxide": "Oksid",
+    "percent": "Pwa %",
+    "useHeading": "Eseye li",
+    "open": "Ouvri resèt sa a",
+    "openLeadFree": "Ouvri vèsyon san plon an",
+    "leadFreeTitle": "Stil {name}, san plon",
+    "allLink": "Tout emay selèb yo",
+    "safetyHeading": "Sekirite",
+    "safeMixing": "Melanje ak sekirite epi vantilasyon",
+    "firingGuide": "Kwit yon fou seramik",
+    "makingGuide": "Kijan pou fè yon emay",
+    "sourcesHeading": "Sous",
+    "link": "Ouvri",
+    "opened": "li {date}"
+  },
+  "local": {
+    "heading": "Ak materyèl lokal ou yo",
+    "leadFreeHeading": "Vèsyon san plon",
+    "intro": "Fòmil inite resèt tradisyonèl la, fèt ak materyèl estanda ki vann kote ou achte a. Chwazi kote ou achte pou wè li.",
+    "region": "Kote ou achte materyèl",
+    "proposal": "Pwòp materyèl pwopozisyon an",
+    "pick": "Chwazi…",
+    "untested": "Kalkile, poko teste nan fou.",
+    "testFirst": "Kwit echantiyon tès anvan ou mete li sou okenn pyès, epi teste yon sifas pou manje pou wè si li degaje metal.",
+    "untestedNote": "Kalkile, poko teste nan fou: kwit echantiyon tès anvan itilizasyon.",
+    "close": "Li pwòch anpil ak fòmil sib la.",
+    "fair": "Li ase pwòch ak fòmil sib la.",
+    "poor": "Materyèl sa yo pa ka pwoche ak fòmil sib la.",
+    "none": "Materyèl ki vann la pa ka fè li.",
+    "choose": "Chwazi kote ou achte materyèl pou wè li fèt ak sa ki vann la yo."
+  },
+  "atmospheres": {
+    "oxidation": "oksidasyon",
+    "reduction": "rediksyon",
+    "neutral": "nèt",
+    "wood": "kwison ak bwa",
+    "salt": "kwison ak sèl",
+    "soda": "kwison ak soud"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Feccere e ndee hello firaaka taw, ko noon nde hollirtee e Engele.",
+  "index": {
+    "crumb": "Émaux lolluɗi",
+    "title": "Émaux lolluɗi",
+    "lead": "Émaux anndaaɗi e winndere ndee kala, kala heen ummorii ko e kuutorɗe mum aadaaji nokkuuje, e formule unitaire mum e mbaadi ummoriindi e kuutorɗe jeeyaaɗe ɗo ngonɗaa.",
+    "listHeading": "Émaux ɗii",
+    "more": "Émaux goɗɗi ina ngara: kala heen ina ɓeydee so resoo mum e kuutorɗe mum tuugiima e ko famɗi fof iwdiiji tati janngaaɗi."
+  },
+  "glaze": {
+    "lead": "Émail lolluɗo ({native}): resoo mum aada walla analyse mum, wulde mum, e mbaadi ummoriindi e kuutorɗe jeeyaaɗe ɗo ngonɗaa.",
+    "aboutHeading": "Baɗte {name}",
+    "nativeName": "Innde nokkuure",
+    "origin": "Hol to",
+    "period": "Hol tuma",
+    "firing": "Wulde",
+    "cone": "cône {cone}",
+    "historyOnly": "Daartol tan: oo émail waɗiranoo ko plomb. Analyse mum ina holliree hono daartol, wonaa hono resoo ngam jillude. Mbaadi les ndii ko émail goɗɗo, mo alaa plomb.",
+    "recipeHeading": "Resoo aada oo",
+    "material": "Kuutorgal",
+    "amount": "Keewal",
+    "unityHeading": "Formule unitaire",
+    "analysisHeading": "Analyse daartol",
+    "oxide": "Oxyde",
+    "percent": "Teddeendi %",
+    "useHeading": "Ƴeewto ɗum",
+    "open": "Uddit oo resoo",
+    "openLeadFree": "Uddit mbaadi mo alaa plomb oo",
+    "leadFreeTitle": "Sifaa {name}, mo alaa plomb",
+    "allLink": "Émaux lolluɗi fof",
+    "safetyHeading": "Kisal",
+    "safeMixing": "Jillude e hisnaade e henndu moƴƴu",
+    "firingGuide": "Wulde e four",
+    "makingGuide": "No émail waɗirtee",
+    "sourcesHeading": "Iwdiiji",
+    "link": "Uddit",
+    "opened": "janngaama {date}"
+  },
+  "local": {
+    "heading": "E kuutorɗe maa nokkuuje",
+    "leadFreeHeading": "Mbaadi mo alaa plomb",
+    "intro": "Formule unitaire resoo aada oo, waɗaaɗo gila e kuutorɗe standard jeeyaaɗe ɗo soodataa. Suɓo ɗo soodataa ngam yiyde ɗum.",
+    "region": "Ɗo soodataa kuutorɗe",
+    "proposal": "Kuutorɗe eɓɓoore ndee e hoore mum",
+    "pick": "Suɓo…",
+    "untested": "Hiisaama, wuldaaka taw ngam ƴeewtaade.",
+    "testFirst": "Wul tuiles ƴeewndo ko adii nde kuutortooɗaa ɗum e hay loonde wootere, kadi ƴeewto lixiviation e nokku ñaamdu.",
+    "untestedNote": "Hiisaama, wuldaaka taw ngam ƴeewtaade: wul tuiles ƴeewndo ko adii kuutoragol.",
+    "close": "Ina ɓadii no feewi e formule cible oo.",
+    "fair": "Ina ɓadii seeɗa e formule cible oo.",
+    "poor": "Ɗee kuutorɗe mbaawaa ɓadaade formule cible oo.",
+    "none": "Kuutorɗe jeeyaaɗe toon ɗee mbaawaa waɗde ɗum.",
+    "choose": "Suɓo ɗo soodataa kuutorɗe ngam yiyde ɗum waɗiraaɗo e ɗeen jeeyaaɗe toon."
+  },
+  "atmospheres": {
+    "oxidation": "oxydation",
+    "reduction": "réduction",
+    "neutral": "neutre",
+    "wood": "wulde e leɗɗe",
+    "salt": "wulde e lamɗam",
+    "soda": "wulde e soude"
+  }
+}
