@@ -1,7 +1,7 @@
 import { provideLocationMocks } from '@angular/common/testing';
 import { Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
-import { ActivatedRoute, Router, convertToParamMap, provideRouter } from '@angular/router';
+import { Router, provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { TranslocoService } from '@jsverse/transloco';
 import { AuthService } from '../../core/auth.service';
@@ -167,18 +167,12 @@ describe('RecipePage', () => {
   });
 
   it('initializes firing band and Orton cone from ?firing= and ?cone= query params', async () => {
-    const route = TestBed.inject(ActivatedRoute);
-    const snapshot = route.snapshot as unknown as { queryParamMap: ReturnType<typeof convertToParamMap> };
-    const previous = snapshot.queryParamMap;
-    snapshot.queryParamMap = convertToParamMap({ firing: 'mid', cone: '6' });
-    try {
-      const { page } = await create();
-      expect(page['firing']()).toBe('mid');
-      expect(page['firedAt']()).toEqual({ scale: 'orton', low: '6' });
-      expect(page['unsaved']()).toBe(false);
-    } finally {
-      snapshot.queryParamMap = previous;
-    }
+    TestBed.configureTestingModule({ providers: [provideLocationMocks()] });
+    await TestBed.inject(Router).navigateByUrl('/?firing=mid&cone=6');
+    const { page } = await create();
+    expect(page['firing']()).toBe('mid');
+    expect(page['firedAt']()).toEqual({ scale: 'orton', low: '6' });
+    expect(page['unsaved']()).toBe(false);
   });
 
   it("lists the hazards of the recipe's materials from the library as it is now, and offers its cost", async () => {
