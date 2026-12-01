@@ -28,11 +28,5 @@
   "colorant-flux": "Ny ôksida mpandoko ({oxides}) no ankamaroan’ny mpampiempo, ka arakaraka azy ireo no nandrindrana ny raikipohy UMF; ampitahao amin’ny émail be mpandoko ihany izany fa tsy amin’ny fetra ho an’ny émail mahazatra.",
   "silica-high": "Ny raikipohy UMF dia misy {silica} SiO₂, avo loatra ho an’ny émail: ho an’ny fandoroana mahamay be io recette io, na kely loatra ny mpampiempo, na tsy émail.",
   "loi-molecular-weight": "Ny LOI an’ny {material} ({loi}%) dia tsy mifanaraka amin’ny lanjan’ny môly-ny, izay manome {implied}%; ny LOI no nampiasaina.",
-  "molecular-weight-low": "Ny lanjan’ny môly an’ny {material} ({molecularWeight}) dia latsaky ny lanjan’ny ôksidany aorian’ny fandoroana ({firedWeight}), ka tsy manome LOI izany: hamarino ny raikipohy sy ny lanjan’ny môly.",
-  "body-expansion-quartz": "Ny fitomboana ara-kafanana ({expansion} × 10⁻⁶/°C) dia manisa ny ôksida rehetra ho toy ny fitaratra. Ny fangaron-tanimanga dia mitazona ny ampahany amin’ny silice ho toy ny quartz, ary mety hampitombo cristobalite, izay mitombo betsaka kokoa, ka ambony kokoa ny tena fitomboany: ampitahao aminy ny fangaron-tanimanga, fa andramo ny fifanarahana amin’ny émail.",
-  "body-unclassified-materials": "Ny akora tsy voasokajy ({materials}) dia isaina ho tsy malemy azo volavolaina mandra-panomezana sokajin’akora.",
-  "body-porcelain-low-silica": "Ny bakoly (porcelaine) misy silice fanampiny latsaky ny eo amin’ny {min}% ({silica}%) dia matetika mampisy vakivaky madinika (crazing) ny émail; andramo ny fifanarahana amin’ny émail.",
-  "body-drying-shrinkage-high": "Ny fihenana rehefa maina ({shrinkage}%) dia mihoatra ny {max}%, izay itomboan’ny mety ho triatra sy fiolankolanana.",
-  "body-casting-plastic-range": "Ny anjaran’ny tanimanga malemy azo volavolaina ({plastic}%) dia ivelan’ny elanelana mahazatra {low}–{high}% ho an’ny barbotine fandatsahana anaty lasitra.",
-  "body-casting-bentonite-high": "Ny mpanamora famolavolana mibontsina ({plasticizer}%) dia mihoatra ny {max}%, izay mety hahatonga ny barbotine fandatsahana ho thixotropique sy miadana rehefa tatavanina."
+  "molecular-weight-low": "Ny lanjan’ny môly an’ny {material} ({molecularWeight}) dia latsaky ny lanjan’ny ôksidany aorian’ny fandoroana ({firedWeight}), ka tsy manome LOI izany: hamarino ny raikipohy sy ny lanjan’ny môly."
 }

@@ -63,7 +63,7 @@ test('discarding a trial removes it and returns to the intro page', async ({ pag
   await trialBar(page).getByRole('button', { name: 'Discard it' }).click();
 
   await expect(page).toHaveURL(/\/$/);
-  await expect(page.locator('h1')).toHaveText('Free glaze chemistry for potters.');
+  await expect(page.locator('h1')).toHaveText('Free glaze chemistry calculator for potters.');
   await expect(trialBar(page)).toHaveCount(0);
   await page.goto('/recipe');
   await expect(page).toHaveURL(/\/signin$/);

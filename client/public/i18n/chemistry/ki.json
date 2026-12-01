@@ -28,11 +28,5 @@
   "colorant-flux": "Oxide cia rangi ({oxides}) nĩcio nyingĩ cia flux, kwoguo fomula ya ũmwe ĩringanĩtio nacio; mĩringithanie o na glaze ingĩ irĩ na rangi mũingĩ, ti na mĩhaka ya glaze cia ndũire.",
   "silica-high": "Fomula ya ũmwe ĩrĩ na {silica} SiO₂, ĩrĩa ĩrĩ igũrũ mũno harĩ glaze: recipe nĩ ya gũcina kũrĩ na ũrugarĩ mũnene mũno, ĩrĩ na flux nini mũno, kana ti glaze.",
   "loi-molecular-weight": "LOI ya {material} ({loi}%) ndĩringaine na ũritũ wayo wa molekiũli, ũrĩa ũheanaga {implied}%; LOI nĩyo ĩhũthĩrĩtwo.",
-  "molecular-weight-low": "Ũritũ wa molekiũli wa {material} ({molecularWeight}) nĩmũnini gũkĩra ũritũ wa oxide ciakĩo thutha wa gũcina ({firedWeight}), kwoguo ndũheanaga LOI: rora fomula na ũritũ wa molekiũli.",
-  "body-expansion-quartz": "Kũgambũka ({expansion} × 10⁻⁶/°C) gũtaraga o oxide ta gĩcicio. Rĩũmba rĩigaga gĩcunjĩ kĩa silica yayo ta quartz, na no rĩkũrie cristobalite, iria igambũkaga makĩria mũno, kwoguo kũgambũka kwayo kwa ma nĩkũnene makĩria: ringithania marĩũmba nayo, no ũgerie kũringana kwa glaze.",
-  "body-unclassified-materials": "Indo itabangĩtwo ({materials}) itaragwo ta itarĩ na ũhoro wa kũũmĩka nginya rĩrĩa igaaheo gĩkundi kĩa kĩndũ.",
-  "body-porcelain-low-silica": "Porcelain irĩ na silica yongerereirwo ĩnyiihĩte gũkĩra hakuhĩ {min}% ({silica}%) nĩĩtũmaga glaze ĩgĩe mĩatũka mĩnini; geria kũringana kwa glaze.",
-  "body-drying-shrinkage-high": "Kũnyiiha gwa kũũma ({shrinkage}%) gũkĩrĩtie {max}%, harĩa ũgwati wa gũtatũka na kũinama wongererekaga.",
-  "body-casting-plastic-range": "Gĩcunjĩ kĩa rĩũmba rĩũmĩkaga ({plastic}%) kĩrĩ nja wa mũhaka wa kawaida wa {low}–{high}% wa mũtukanio wa rĩũmba rũtweku (casting slip).",
-  "body-casting-bentonite-high": "Kĩũmia kĩimba ({plasticizer}%) gĩkĩrĩtie {max}%, ũndũ ũrĩa ũngĩtũma mũtukanio wa rĩũmba rũtweku ũtuĩke thixotropic na ũhũthĩre ihinda rĩraihu gũtherera."
+  "molecular-weight-low": "Ũritũ wa molekiũli wa {material} ({molecularWeight}) nĩmũnini gũkĩra ũritũ wa oxide ciakĩo thutha wa gũcina ({firedWeight}), kwoguo ndũheanaga LOI: rora fomula na ũritũ wa molekiũli."
 }

@@ -28,11 +28,5 @@
   "colorant-flux": "Kulɛridila oxidew ({oxides}) de ye flux fanba ye, o la unity fɔrimili sumalen b’u ma; a suma ni glaze kulɛridila camanba tɔw dɔrɔn ye, kana a suma ni glaze gansanw danfɔrimiliw ye.",
   "silica-high": "{silica} SiO₂ bɛ unity fɔrimili kɔnɔ, o ka ca kojugu glaze ye: glaze kɛcogo in ye jɛnili funteni bonba ta ye, flux ka dɔgɔ a la, walima glaze tɛ.",
   "loi-molecular-weight": "{material} ka LOI ({loi}%) tɛ bɛn a ka mole girinya ma, min bɛ {implied}% di; LOI de kɛra.",
-  "molecular-weight-low": "{material} ka mole girinya ({molecularWeight}) ka dɔgɔ a ka oxide jɛnilenw girinya ye ({firedWeight}), o la a tɛ LOI di: fɔrimili ni mole girinya sɛgɛsɛgɛ.",
-  "body-expansion-quartz": "Funteni bonya-dɔgɔya ({expansion} × 10⁻⁶/°C) bɛ oxide bɛɛ jate i n’a fɔ verre. Bɔgɔ sɛbɛ b’a ka silica dɔ mara i n’a fɔ quartz, ani a bɛ se ka cristobalite labɔ, minnu bɛ bonya ka tɛmɛ o kan kosɛbɛ, o la a ka bonya sɛbɛ ka bon: bɔgɔ sɛbɛw suma n’a ye, nka glaze ni bɔgɔ bɛnkan kɔrɔbɔ.",
-  "body-unclassified-materials": "Baarakɛminɛn jɛkulu-kɛbaliw ({materials}) bɛ jate i n’a fɔ fɛn maganbali fo ka baarakɛminɛn sugu di u ma.",
-  "body-porcelain-low-silica": "Porcelain minnu silica faralen ka dɔgɔ {min}% ɲɔgɔn ye ({silica}%), olu ka teli ka crazing (fara misɛnniw) kɛ glaze la; glaze ni bɔgɔ bɛnkan kɔrɔbɔ.",
-  "body-drying-shrinkage-high": "Jali dɔgɔya ({shrinkage}%) tɛmɛna {max}% kan, yɔrɔ min na fara ni kunbɛnbali farati bɛ wuli.",
-  "body-casting-plastic-range": "Bɔgɔ maganlen hakɛ ({plastic}%) bɛ kɛnɛma bɔgɔji kɛli {low}–{high}% cɛma.",
-  "body-casting-bentonite-high": "Magan-dɛmɛbaga fununlen ({plasticizer}%) tɛmɛna {max}% kan, min bɛ se ka bɔgɔji kɛ thixotropic ye ani k’a jigiya suma."
+  "molecular-weight-low": "{material} ka mole girinya ({molecularWeight}) ka dɔgɔ a ka oxide jɛnilenw girinya ye ({firedWeight}), o la a tɛ LOI di: fɔrimili ni mole girinya sɛgɛsɛgɛ."
 }

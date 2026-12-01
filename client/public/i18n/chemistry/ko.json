@@ -19,11 +19,5 @@
   "bad-formula": "화학식을 해석할 수 없습니다: {formula}",
   "analysis-total": "{material} 원료의 분석값 합계는 LOI를 포함해 {total}%입니다. 약 100%가 되어야 합니다.",
   "stored-equivalent": "저장된 {material} 원료의 당량이 화학식과 LOI에 맞지 않아, 화학식과 LOI로 계산했습니다.",
-  "trace-flux": "레시피에 융제 산화물이 미량만 있어 제게르식(UMF)이 의미가 없습니다.",
-  "body-expansion-quartz": "팽창 계수({expansion} × 10⁻⁶/°C)는 모든 산화물을 유리로 계산합니다. 소지는 실리카의 일부를 석영으로 유지하고 훨씬 더 크게 팽창하는 크리스토발라이트를 생성할 수 있으므로 실제 팽창률은 더 높습니다. 소지끼리 비교하는 용도로 쓰고 유약과 소지의 맞춤을 시험해 보세요.",
-  "body-unclassified-materials": "분류되지 않은 원료({materials})는 원료 분류가 지정되기 전까지 비가소성으로 계산됩니다.",
-  "body-porcelain-low-silica": "첨가 규석({silica}%)이 약 {min}% 미만인 자기는 유약에 빙렬이 생기기 쉬우니 유약과 소지의 맞춤을 시험해 보세요.",
-  "body-drying-shrinkage-high": "건조 수축률({shrinkage}%)이 {max}%를 넘어 균열과 뒤틀림 위험이 높아집니다.",
-  "body-casting-plastic-range": "가소성 점토 비율({plastic}%)이 일반적인 캐스팅 슬립 범위({low}–{high}%)를 벗어납니다.",
-  "body-casting-bentonite-high": "팽윤성 가소제({plasticizer}%)가 {max}%를 초과해 캐스팅 슬립이 요변성을 띠고 배수가 느려질 수 있습니다."
+  "trace-flux": "레시피에 융제 산화물이 미량만 있어 제게르식(UMF)이 의미가 없습니다."
 }

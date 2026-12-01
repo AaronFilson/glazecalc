@@ -19,11 +19,5 @@
   "bad-formula": "Formule {formula} ni bilo mogoče razčleniti",
   "analysis-total": "Analiza surovine {material} skupaj z LOI znaša {total} %; pričakovano je približno 100 %.",
   "stored-equivalent": "Shranjena ekvivalentna masa surovine {material} se ne ujema z njeno formulo in LOI; namesto nje sta bila uporabljena formula in LOI.",
-  "trace-flux": "Recept vsebuje le sledi oksidov talil, zato Segerjeva formula (UMF) nima pomena.",
-  "body-expansion-quartz": "Toplotno raztezanje ({expansion} × 10⁻⁶/°C) šteje vsak oksid kot steklo. Glinena masa ohrani del svoje kremenice kot kremen in lahko tvori kristobalit, ki se raztezata precej bolj, zato je njeno dejansko raztezanje večje: primerjajte mase z njim, a ujemanje glazure s črepinjo preizkusite.",
-  "body-unclassified-materials": "Nerazvrščene surovine ({materials}) štejejo kot neplastične, dokler jim ne določite razreda surovine.",
-  "body-porcelain-low-silica": "Porcelani z manj kot približno {min} % dodanega kremena ({silica} %) so nagnjeni k lasastim razpokam glazure; preizkusite ujemanje glazure s črepinjo.",
-  "body-drying-shrinkage-high": "Krčenje pri sušenju ({shrinkage} %) presega {max} %, kjer se poveča tveganje za razpoke in zvijanje.",
-  "body-casting-plastic-range": "Delež plastične gline ({plastic} %) je zunaj običajnega razpona {low}–{high} % za livno maso.",
-  "body-casting-bentonite-high": "Nabrekajoči plastifikator ({plasticizer} %) presega {max} %, zaradi česar lahko livna masa postane tiksotropna in se počasi zliva."
+  "trace-flux": "Recept vsebuje le sledi oksidov talil, zato Segerjeva formula (UMF) nima pomena."
 }

@@ -28,11 +28,5 @@
   "colorant-flux": "Colorant oxides ({oxides}) na ɛyɛ flux no mu dodoɔ no ara, enti wɔasusu unity formula no ama wɔn; toto ho ne glaze foforɔ a colorant dɔɔso wɔ mu nko ara, ɛnyɛ anohyeto ma glaze ahodoɔ a ɛda hɔ.",
   "silica-high": "Unity formula no wɔ {silica} SiO₂, a ɛdɔɔso dodo ma glaze: recipe no yɛ ma ogya-hye a ɛkɔ soro paa, ɛwɔ flux ketewa bi, anaa ɛnyɛ glaze.",
   "loi-molecular-weight": "{material} LOI ({loi}%) nnhyia ne molecular weight, a ɛma {implied}%; wɔde LOI no dii dwuma.",
-  "molecular-weight-low": "{material} molecular weight ({molecularWeight}) sua kyɛn deɛ n’oxides a wɔahye kari ({firedWeight}), enti ɛmma LOI biara: hwɛ formula ne molecular weight no mu.",
-  "body-expansion-quartz": "Trɛw ({expansion} × 10⁻⁶/°C) kan oxide biara sɛ ahwehwɛ. Dɔteɛ kura ne silica bi sɛ quartz, na ɛbɛtumi anya cristobalite, a ɛtrɛw kyɛn saa koraa, enti ne trɛw ankasa kɔ soro: fa toto dɔteɛ ho, nanso sɔ glaze fit hwɛ.",
-  "body-unclassified-materials": "Nneɛma a wɔnkyekyɛɛ mu ({materials}) ka sɛ ɛnyɛ dɔteɛ a ɛyɛ mmerɛ (non-plastic) kɔsi sɛ wɔbɛma no su bi.",
-  "body-porcelain-low-silica": "Porcelain a silica a wɔde aka ho sua kyɛn bɛyɛ {min}% ({silica}%) taa ma glaze paepae (craze); sɔ glaze fit hwɛ.",
-  "body-drying-shrinkage-high": "Wo-mu twetwe ({shrinkage}%) boro {max}% so, faako a mpaapaeɛ ne kyea asiane kɔ soro.",
-  "body-casting-plastic-range": "Dɔteɛ a ɛyɛ mmerɛ kyɛfa ({plastic}%) nni {low}–{high}% casting-slip ntam a ɛtaa ba.",
-  "body-casting-bentonite-high": "Nsuo-twe plasticizer ({plasticizer}%) boro {max}% so, a ɛbɛtumi ama casting slip ayɛ thixotropic na ayɛ den sɛ ɛbɛhwie."
+  "molecular-weight-low": "{material} molecular weight ({molecularWeight}) sua kyɛn deɛ n’oxides a wɔahye kari ({firedWeight}), enti ɛmma LOI biara: hwɛ formula ne molecular weight no mu."
 }

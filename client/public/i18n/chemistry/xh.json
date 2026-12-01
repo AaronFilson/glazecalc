@@ -28,11 +28,5 @@
   "colorant-flux": "I-colorant oxides ({oxides}) ziyona nkoliso ye-flux, ngoko i-unity formula ilinganiswe kuzo; yithelekise kuphela neglaze ezinombala ogqithisileyo, hayi neemida zeglaze eqhelekileyo.",
   "silica-high": "I-unity formula inesilica ye-{silica} SiO₂, ephakamileyo ngokungaqhelekanga kwiglaze: irecipe yokutshisa okushushu kakhulu, inokuba ine-flux encinci, okanye ayisiyo iglaze.",
   "loi-molecular-weight": "I-LOI ye-material {material} ({loi}%) ayihambelani nobunzima bayo be-molecular, eninika i-{implied}%; kusetyenziswe i-LOI.",
-  "molecular-weight-low": "I-molecular weight ye-material {material} ({molecularWeight}) ingaphantsi kobunzima be-oxides ezitshisiweyo ({firedWeight}), ngoko ayinika LOI: jonga ifomula kunye ne-molecular weight.",
-  "body-expansion-quartz": "Ukwanda ({expansion} × 10⁻⁶/°C) kubala yonke i-oxide njengeglasi. I-clay body igcina inxalenye ye-silica yayo njenge-quartz kwaye ingakhulisa i-cristobalite, ezanda kakhulu ngaphezulu, ngoko ukwanda kwayo kwokwenene kuphezulu: thelekisa ii-body ngayo, kodwa vavanya i-glaze fit.",
-  "body-unclassified-materials": "Izixhobo ezingahlelwanga ({materials}) zibalwa njengezingenayo i-plasticity de zinikwe udidi lwesixhobo.",
-  "body-porcelain-low-silica": "Ii-porcelain ezinokungaphantsi malunga ne-{min}% ye-silica eyongeziweyo ({silica}%) zithanda ukwenza i-crazing kwiiglaze; vavanya i-glaze fit.",
-  "body-drying-shrinkage-high": "Ukushwabana kokomisa ({shrinkage}%) kungaphezulu kwe-{max}%, apho umngcipheko wokuqhekeka nokugoba uphakama khona.",
-  "body-casting-plastic-range": "Isabelo sodongo lwe-plastic ({plastic}%) singaphandle koluhlu oluqhelekileyo lwe-{low}–{high}% lwe-casting slip.",
-  "body-casting-bentonite-high": "I-plasticizer edumbayo ({plasticizer}%) idlula i-{max}%, enokwenza i-casting slip ibe ne-thixotropy kwaye icothe ukuchitheka."
+  "molecular-weight-low": "I-molecular weight ye-material {material} ({molecularWeight}) ingaphantsi kobunzima be-oxides ezitshisiweyo ({firedWeight}), ngoko ayinika LOI: jonga ifomula kunye ne-molecular weight."
 }

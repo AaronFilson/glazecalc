@@ -19,11 +19,5 @@
   "bad-formula": "Det gick inte att tolka formeln {formula}",
   "analysis-total": "Analysen av {material} summerar till {total} % inklusive glödförlust; omkring 100 % väntades.",
   "stored-equivalent": "Den sparade ekvivalentvikten för {material} stämmer inte med formeln och glödförlusten; formeln och glödförlusten användes i stället.",
-  "trace-flux": "Receptet innehåller bara spår av flussmedelsoxider, så Segerformeln (UMF) är inte meningsfull.",
-  "body-expansion-quartz": "Värmeutvidgningen ({expansion} × 10⁻⁶/°C) räknar varje oxid som glas. En lermassa behåller en del av sin kiseldioxid som kvarts och kan bilda kristobalit, som utvidgas mycket mer, så dess verkliga utvidgning är högre: jämför massor med värdet, men prova passningen mellan glasyr och skärv.",
-  "body-unclassified-materials": "Oklassificerade råvaror ({materials}) räknas som oplastiska tills de tilldelas en materialklass.",
-  "body-porcelain-low-silica": "Porslin med mindre än omkring {min} % tillsatt kvarts ({silica} %) tenderar att ge krackelering i glasyrer; prova passningen mellan glasyr och skärv.",
-  "body-drying-shrinkage-high": "Torkkrympningen ({shrinkage} %) överstiger {max} %, där risken för sprickbildning och skevhet ökar.",
-  "body-casting-plastic-range": "Andelen plastisk lera ({plastic} %) ligger utanför det vanliga intervallet {low}–{high} % för gjutslicker.",
-  "body-casting-bentonite-high": "Svällande plasticeringsmedel ({plasticizer} %) överstiger {max} %, vilket kan göra en gjutslicker tixotrop och långsam att tappa ur."
+  "trace-flux": "Receptet innehåller bara spår av flussmedelsoxider, så Segerformeln (UMF) är inte meningsfull."
 }

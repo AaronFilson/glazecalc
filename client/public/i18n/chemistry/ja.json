@@ -19,11 +19,5 @@
   "bad-formula": "化学式 {formula} を解析できませんでした。",
   "analysis-total": "{material} の分析値の合計は、Ig.loss を含めて {total}% です。約100%になるはずです。",
   "stored-equivalent": "保存されている {material} の当量が化学式と Ig.loss に一致しないため、代わりに化学式と Ig.loss を使いました。",
-  "trace-flux": "調合に含まれる媒溶剤の酸化物がごく微量のため、ゼーゲル式に意味がありません。",
-  "body-expansion-quartz": "この膨張率（{expansion} × 10⁻⁶/°C）はすべての酸化物をガラスとして計算します。素地では珪酸の一部が石英のまま残り、さらに大きく膨張するクリストバライトが生成することがあるため、実際の膨張率はこれより高くなります。素地どうしの比較には使えますが、釉との適合は焼成試験で確認してください。",
-  "body-unclassified-materials": "未分類の原料（{materials}）は、原料区分が設定されるまで非可塑性として計算されます。",
-  "body-porcelain-low-silica": "添加珪石が約 {min}% 未満の磁器（{silica}%）は釉に貫入が入りやすいため、釉との適合を確認してください。",
-  "body-drying-shrinkage-high": "乾燥収縮率（{shrinkage}%）が {max}% を超えており、ひび割れや反りの危険が高まります。",
-  "body-casting-plastic-range": "可塑性粘土の割合（{plastic}%）は、鋳込み用泥漿の一般的な範囲（{low}–{high}%）から外れています。",
-  "body-casting-bentonite-high": "膨潤性可塑剤（{plasticizer}%）が {max}% を超えており、鋳込み用泥漿がチキソトロピーを起こして排泥が遅くなるおそれがあります。"
+  "trace-flux": "調合に含まれる媒溶剤の酸化物がごく微量のため、ゼーゲル式に意味がありません。"
 }

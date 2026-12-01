@@ -19,11 +19,5 @@
   "bad-formula": "Không đọc được công thức {formula}",
   "analysis-total": "Phân tích của {material} có tổng là {total}% gồm cả LOI; dự kiến khoảng 100%.",
   "stored-equivalent": "Khối lượng đương lượng đã lưu của {material} không khớp với công thức hóa học và LOI của nó; thay vào đó đã dùng công thức hóa học và LOI.",
-  "trace-flux": "Công thức men chỉ có vết oxit trợ chảy, nên công thức Seger (UMF) không có ý nghĩa.",
-  "body-expansion-quartz": "Độ giãn nở ({expansion} × 10⁻⁶/°C) tính mọi oxit như thủy tinh. Xương gốm giữ lại một phần silica dưới dạng thạch anh và có thể tạo ra cristobalit, những dạng này giãn nở nhiều hơn hẳn, nên độ giãn nở thực tế cao hơn: hãy dùng giá trị này để so sánh các xương gốm với nhau, nhưng phải thử độ khớp men–xương.",
-  "body-unclassified-materials": "Các nguyên liệu chưa phân loại ({materials}) được tính là không dẻo cho đến khi được gán một nhóm nguyên liệu.",
-  "body-porcelain-low-silica": "Xương sứ có lượng silica thêm vào ít hơn khoảng {min}% ({silica}%) dễ làm men bị rạn; hãy thử độ khớp men–xương.",
-  "body-drying-shrinkage-high": "Độ co khi sấy khô ({shrinkage}%) vượt quá {max}%, mức mà nguy cơ nứt và cong vênh tăng lên.",
-  "body-casting-plastic-range": "Tỷ lệ đất sét dẻo ({plastic}%) nằm ngoài khoảng {low}–{high}% thông thường của hồ đúc.",
-  "body-casting-bentonite-high": "Chất tạo dẻo trương nở ({plasticizer}%) vượt quá {max}%, có thể khiến hồ đúc có tính xúc biến và rút nước chậm."
+  "trace-flux": "Công thức men chỉ có vết oxit trợ chảy, nên công thức Seger (UMF) không có ý nghĩa."
 }

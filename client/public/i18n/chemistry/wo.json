@@ -28,11 +28,5 @@
   "colorant-flux": "Oksidi koloran yi ({oxides}) ñoo ëpp ci flux bi, kon formil bu benn bi xayma nañu ko ci ñoom; méngale ko ak yeneen emay yu bare koloran rekk, du ak dig yi ngir emay yu ñu xam.",
   "silica-high": "Formil bu benn bi am na {silica} SiO₂, lu kawe lool ngir ab emay: rëset bi ngir lakk bu tàng lool la, fluxam dafa néew lool, walla du ab emay.",
   "loi-molecular-weight": "LOI bu {material} ({loi}%) méngoowul ak diisaayu molekiléeram, bi joxe {implied}%; LOI bi lañu jëfandikoo.",
-  "molecular-weight-low": "Diisaayu molekiléer bu {material} ({molecularWeight}) dafa gëna suufe diisaayu oksidam yi ginnaaw lakk ({firedWeight}), kon joxewul benn LOI: seetal formil bi ak diisaayu molekiléer bi.",
-  "body-expansion-quartz": "Yaatuwaay bi ({expansion} × 10⁻⁶/°C) dafay lim oksid bu nekk ni weer. Yaramu ban dafay téye yenn ci silisam ni kwarts, te mën na saxal kiristobalit, yu gëna yaatu bu bari, kon yaatuwaayam bu dëgg moo gëna kawe: méngale yaramu ban yi ak moom, waaye nattu méngoo emay ak ban.",
-  "body-unclassified-materials": "Jumtukaay yi ñu ràññee gul ({materials}) dañuy limu ni yu mëna dëppul ba keroog ñu jox leen ab kalaasu jumtukaay.",
-  "body-porcelain-low-silica": "Porselen yi am lu yees lu jege {min}% silis bu yokku ({silica}%) dañuy faral di xaral emay yi; nattu méngoo emay ak ban.",
-  "body-drying-shrinkage-high": "Wàññiku ci wow gi ({shrinkage}%) dafa weesu {max}%, fu njàqare xar ak jëmmiku di yokkoo.",
-  "body-casting-plastic-range": "Wàllug ban bu mëna dëpp ({plastic}%) mi ngi ci biti diggante {low}–{high}% bu ñu tam ngir njaxase bu ñuy sotti (casting slip).",
-  "body-casting-bentonite-high": "Mëna-dëppalkat buy fiiwi ({plasticizer}%) dafa weesu {max}%, li mëna tax njaxase bu ñuy sotti nekk tiksotropik te yeex a génn."
+  "molecular-weight-low": "Diisaayu molekiléer bu {material} ({molecularWeight}) dafa gëna suufe diisaayu oksidam yi ginnaaw lakk ({firedWeight}), kon joxewul benn LOI: seetal formil bi ak diisaayu molekiléer bi."
 }

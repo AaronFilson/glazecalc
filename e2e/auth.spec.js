@@ -78,7 +78,7 @@ test('makes one account from sign-ups for the same email sent at once', async ({
 
 test('shows visitors the intro page, and sends app pages to sign in', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('h1')).toHaveText('Free glaze chemistry for potters.');
+  await expect(page.locator('h1')).toHaveText('Free glaze chemistry calculator for potters.');
   await expect(page.locator('.unity-result')).toContainText('Ratio of Silica to Alumina : 9.11');
   for (const path of ['/home', '/recipe', '/account']) {
     await page.goto(path);

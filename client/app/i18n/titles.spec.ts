@@ -112,7 +112,7 @@ describe('TranslatedTitles', () => {
     expect(doc.head.querySelector('[name="description"]')).toBeNull();
   });
 
-  it('inserts a chemistry summary after the material name and trims parts to fit 160 characters', () => {
+  it('inserts a chemistry summary after the material name and trims parts to fit 155 characters', () => {
     const base = "Ferro Frit 3110 in Glazecalc's standard library: its oxide analysis, unity formula and hazards.";
     expect(withDescriptionSummary(base, 'SiO₂ 69.8%, Na₂O 15.2%, CaO 6.3%, Al₂O₃ 3.7%', 'Ferro Frit 3110')).toBe(
       "Ferro Frit 3110 (SiO₂ 69.8%, Na₂O 15.2%, CaO 6.3%, Al₂O₃ 3.7%) in Glazecalc's standard library: its oxide analysis, unity formula and hazards."

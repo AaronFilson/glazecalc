@@ -190,7 +190,7 @@
     "notANumberPoint": "Twerɛ nɔma bi, te sɛ {example}, a pɔnt wɔ mu ma decimal."
   },
   "meta": {
-    "description": "Hyɛ glaze recipe mu na hwɛ ne unity formula (UMF), silica ne alumina nkitahodie, ne flux nkyekyɛmu prɛko pɛ. Ɛyɛ kwa na ɛbue hɔ, ma recipe ahodoɔ, nneɛma ne ogya-hye nkrataa.",
+    "description": "Hyɛ glaze recipe mu na hwɛ ne unity formula (UMF), silica/alumina nkitahodie ne flux nkyekyɛmu. Ɛyɛ kwa ma recipe, nneɛma ne ogya-hye nkrataa.",
     "guides": "Akwankyerɛ a ɛmu da hɔ ma anwemfo foforɔ: deɛ glaze yɛ, sɛdeɛ wɔyɛ na wɔfra no wɔ ahobammɔ mu, sɛdeɛ wobɛbɔ w’abusua ho ban, ne kiln ketewa mu ogya-hye.",
     "glazingBasics": "Deɛ wɔde yɛ glaze, sɛdeɛ kiln dan no ahwehwɛ, ne deɛ cones, frits, unity formulas ne glaze sintɔ ahodoɔ kyerɛ. Akwankyerɛ ma anwemfo foforɔ.",
     "makingAGlaze": "Sɛdeɛ wɔtɔ, wɔkora, wɔkari na wɔfra glaze, wɔma ne mu duru yɛ pɛpɛɛpɛ, wɔsɔ hwɛ wɔ w’ankasa dɔteɛ so na wɔsie nkrataa na wɔatumi ayɛ bio.",
@@ -198,7 +198,7 @@
     "homeSafety": "Deɛ wobɛyɛ sɛ abɔfra anaa aboa mene glaze adeɛ bi, ne sɛdeɛ wobɛkora nneɛma, mfuturo, kiln ne nkukuo wɔ ahobammɔ mu wɔ w’abusua mu.",
     "firing": "Sɛdeɛ wɔhye anyinam ahoɔden kiln: paw, fa sisi hɔ na kenkan cones, na di bisque ne glaze hye nhyehyɛeɛ akyi, a cone chart ka ho.",
     "learnWithJohnBritt": "Ɔboafoɔ ma John Britt Glaze Adesua a ɛyɛ kwa wɔ intanɛt so: ne video ahodoɔ baako baako, a Glazecalc akwankyerɛ ne nsɔhwɛ ka ho.",
-    "teachingGlazeCalculation": "Adesua 6 ma unity (Seger) formula nkyerɛkyerɛ: nneɛma ne triaxial tiles, moles, recipe kɔ formula ne ne ntam, ne glaze sintɔ ahodoɔ, a nhwɛso ne nkrataa a wɔprinti ka ho.",
+    "teachingGlazeCalculation": "Adesua 6 ma unity (Seger) formula: nneɛma, triaxial tiles, moles, recipe-formula akontaa, glaze sintɔ ne nkrataa a wɔprinti.",
     "advice": "Afotusɛm pa wɔ mfra, glaze fa-gu-so ne ogya-hye ho, firi Glazecalc, ne w’ankasa afotusɛm biara. Ɛyɛ kwa ma anwemfo.",
     "about": "Glazecalc yɛ glaze chemistry nkontabuo afidie ne nwoma a ɛyɛ kwa. Hwɛ sɛdeɛ ɛbu unity formula ne sɛdeɛ wɔyɛɛ no.",
     "privacy": "Sɛdeɛ Glazecalc hwɛ wo nkrataa so: dawurobɔ nni mu, akyi-di nni mu, na yɛntɔn biribiara. Deɛ yɛkora, nea enti, ne sɛdeɛ wobɛdi wo ho ban.",
@@ -206,7 +206,7 @@
     "assistants": "Fa Claude, Copilot, Cursor anaa Gemini di Glazecalc ho dwuma wɔ MCP mu: glaze chemistry, anohyeto nhwehwɛmu, nsesaeɛ ne akwankyerɛ, ne w’ankasa recipe ahodoɔ.",
     "signup": "Bue Glazecalc akawnt kwa na kora wo glaze recipe ahodoɔ, nneɛma, nsɛm ne ogya-hye nkrataa. Dawurobɔ nni mu, na yɛntɔn wo nkrataa da.",
     "cones": "Orton ne SK pyrometric cones firi 022 rekɔ soro, ne wɔn hyew wɔ °C ne °F, ɔhyew kɔ-soro ntɛmntɛm a chart biara gyina so ne faako a nkontabuo no firi.",
-    "materials": "Nneɛma a ɛwɔ Glazecalc standard library mu, firi feldspars ne dɔteɛ so kɔsi frits ne boron nneɛma so, a biara wɔ n’oxide nhwehwɛmu, unity formula ne asiane ahodoɔ.",
+    "materials": "Nneɛma wɔ Glazecalc library mu, firi feldspars ne dɔteɛ so kɔsi frits ne boron so, biara ne n’oxide nhwehwɛmu, unity formula ne asiane.",
     "materialInfo": "{name}: oxide nhwehwɛmu, unity formula, loss on ignition ne asiane ahodoɔ wɔ Glazecalc standard library mu.",
     "materialInfoLong": "{name} wɔ Glazecalc standard library ma glaze nneɛma mu: n’oxide nhwehwɛmu, unity formula mmoa, loss on ignition ne asiane ahodoɔ.",
     "famousGlazes": "Glaze ahodoɔ a agye din wɔ wiase nyinaa: biara tete recipe anaa abakɔsɛm nhwehwɛmu, ne unity formula, ne deɛ wɔde nneɛma a wɔtɔn wɔ wo mantam mu yɛ.",

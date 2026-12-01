@@ -19,11 +19,5 @@
   "bad-formula": "Valemit {formula} ei õnnestunud tõlgendada",
   "analysis-total": "Tooraine {material} analüüsi summa koos hõõgumiskaoga on {total}%; oodati umbes 100%.",
   "stored-equivalent": "Tooraine {material} salvestatud ekvivalentmass ei vasta selle valemile ja hõõgumiskaole; selle asemel kasutati valemit ja hõõgumiskadu.",
-  "trace-flux": "Retseptis on sulandavaid oksiide ainult jälgedena, seega ei ole Segeri valem (UMF) sisukas.",
-  "body-expansion-quartz": "Soojuspaisumine ({expansion} × 10⁻⁶/°C) arvestab iga oksiidi klaasina. Savimass jätab osa oma ränidioksiidist kvartsina alles ja võib kasvatada kristobaliiti, mis paisuvad palju rohkem, mistõttu tegelik paisumine on suurem: võrrelge sellega savimasse, kuid katsetage glasuuri sobivust savimassiga.",
-  "body-unclassified-materials": "Klassifitseerimata toorained ({materials}) arvestatakse mitteplastilistena, kuni neile määratakse tooraineklass.",
-  "body-porcelain-low-silica": "Portselanid, kuhu on lisatud vähem kui umbes {min}% ränidioksiidi ({silica}%), kipuvad tekitama glasuuris juuspragunemist; katsetage glasuuri sobivust savimassiga.",
-  "body-drying-shrinkage-high": "Kuivamiskahanemine ({shrinkage}%) ületab {max}%, kus pragunemise ja kõverdumise oht kasvab.",
-  "body-casting-plastic-range": "Plastilise savi osakaal ({plastic}%) jääb väljapoole tavapärast {low}–{high}% valumassi vahemikku.",
-  "body-casting-bentonite-high": "Paisuv plastifikaator ({plasticizer}%) ületab {max}%, mis võib muuta valumassi tiksotroopseks ja aeglaselt nõrguvaks."
+  "trace-flux": "Retseptis on sulandavaid oksiide ainult jälgedena, seega ei ole Segeri valem (UMF) sisukas."
 }

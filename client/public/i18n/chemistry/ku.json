@@ -28,11 +28,5 @@
   "colorant-flux": "Oksîdên rengdêr ({oxides}) piraniya helîneran pêk tînin, ji ber vê yekê formula yekîtiyê li gorî wan hatiye pîvandin; wê tenê bi glazeyên din ên dewlemend bi rengdêran re bidin ber hev, ne bi sînorên glazeyên asayî re.",
   "silica-high": "Di formula yekîtiyê de {silica} SiO₂ heye, ji bo glazeyekê bi awayekî neasayî bilind e: reçete ji bo pêjandineke pir bilind e, helîner tê de pir kêm e, an jî ne glaze ye.",
   "loi-molecular-weight": "LOI ya madeya {material} ({loi}%) bi giraniya wê ya molekulî re li hev nayê, ku {implied}% dide; LOI hat bikaranîn.",
-  "molecular-weight-low": "Giraniya molekulî ya madeya {material} ({molecularWeight}) ji giraniya oksîdên wê yên pêjandî ({firedWeight}) kêmtir e, ji ber vê yekê LOI nade: formûl û giraniya molekulî kontrol bikin.",
-  "body-expansion-quartz": "Firehbûn ({expansion} × 10⁻⁶/°C) her oksîdê wekî camê dihesibîne. Laşê heriyê beşek ji sîlîkaya xwe wekî kwartz dihêle û dikare krîstobalîtê çêbike, ku pir zêdetir fireh dibin, ji ber vê yekê firehbûna wê ya rastîn bilindtir e: laşên heriyê pê re bidin ber hev, lê lihevkirina glaze û heriyê biceribînin.",
-  "body-unclassified-materials": "Madeyên nehatine polînkirin ({materials}) heta ku pola madeyê neyê dayîn wekî ne-nerm (ne-plastîk) têne hesibandin.",
-  "body-porcelain-low-silica": "Porselenên ku ji kêmtirî nêzî {min}% sîlîkaya lêzêdekirî ({silica}%) pêk tên meyla çêkirina qelşên hûr (crazing) li glaze dikin; lihevkirina glaze û heriyê biceribînin.",
-  "body-drying-shrinkage-high": "Kêmbûna di dema zuhabûnê de ({shrinkage}%) li ser {max}% e, ku li wir rîska qelişîn û xwarbûnê zêde dibe.",
-  "body-casting-plastic-range": "Para heriya nerm ({plastic}%) li derveyî navbera asayî ya {low}–{high}% ji bo heriya avî ya rijandinê ye.",
-  "body-casting-bentonite-high": "Nermkerê werimî ({plasticizer}%) ji {max}% derbas dibe, ku dikare heriya avî ya rijandinê tîksotropîk û di valabûnê de hêdî bike."
+  "molecular-weight-low": "Giraniya molekulî ya madeya {material} ({molecularWeight}) ji giraniya oksîdên wê yên pêjandî ({firedWeight}) kêmtir e, ji ber vê yekê LOI nade: formûl û giraniya molekulî kontrol bikin."
 }

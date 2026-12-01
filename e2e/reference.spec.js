@@ -168,7 +168,7 @@ test.describe('the page of a standard material', () => {
     // Each translated language's copy beside it (e2e/material-pages.spec.js has the German).
     for (const code of REFERENCE_LANGUAGES.filter((c) => LIVE_LANGUAGES.includes(c)))
       expect(html, code).toContain(`hreflang="${code}"`);
-    expect(html).toMatch(/<meta name="description" content="Ferro Frit 3134 in Glazecalc's standard library/);
+    expect(html).toMatch(/<meta name="description" content="Ferro Frit 3134 \(SiO₂ [^)]+\): oxide analysis/);
     expect(html).toContain('"@type":"BreadcrumbList"');
     // The analysis and the hazards are in the HTML itself.
     expect(html).toContain('Weight %');
@@ -233,7 +233,7 @@ test.describe('the page of a standard material', () => {
     const bad = [];
     for (const address of MATERIAL_PAGES) {
       const html = await (await request.get(address)).text();
-      const description = /<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? '';
+      const description = (/<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? '').replace(/&amp;/g, '&');
       if (description.length < 100 || description.length > 155) bad.push(address + ': ' + description.length);
     }
     expect(bad).toEqual([]);

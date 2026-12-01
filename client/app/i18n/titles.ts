@@ -9,7 +9,7 @@ import { TranslocoService } from '@jsverse/transloco';
  * trailing comma-separated parts until the result fits within `limit` Unicode codepoints. Returns `base`
  * unchanged if even one part exceeds `limit`.
  */
-export function withDescriptionSummary(base: string, summary: string, name?: string, limit = 160): string {
+export function withDescriptionSummary(base: string, summary: string, name?: string, limit = 155): string {
   if (!summary) return base;
   const parts = summary
     .split(', ')
