@@ -31,15 +31,8 @@ const SUITE_FILES = {
     'offline-signout.spec.js',
     'offline-r17.spec.js'
   ],
-  'a11y-i18n': [
-    'accessibility.spec.js',
-    'rtl.spec.js',
-    'pseudo.spec.js',
-    'i18n.spec.js',
-    'locale.spec.js',
-    'picker.spec.js',
-    'regions.spec.js'
-  ],
+  accessibility: ['accessibility.spec.js'],
+  i18n: ['rtl.spec.js', 'pseudo.spec.js', 'i18n.spec.js', 'locale.spec.js', 'picker.spec.js', 'regions.spec.js'],
   languages: ['languages.spec.js']
 };
 

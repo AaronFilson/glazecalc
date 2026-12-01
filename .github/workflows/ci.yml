@@ -242,7 +242,7 @@ jobs:
         include:
           - name: prerender
             args: --project=prerender
-            prerender: en,de,ja,tr,th,zh-Hans,zh-Hant,ko
+            prerender: en,de,ja,tr,th
             workers: '3'
           - name: app
             args: --project=app
@@ -256,16 +256,24 @@ jobs:
             args: --project=offline
             prerender: none
             workers: '2'
-          - name: a11y-i18n
-            args: --project=a11y-i18n
+          - name: accessibility
+            args: --project=accessibility
+            prerender: none
+            workers: '4'
+          - name: i18n
+            args: --project=i18n
             prerender: none
             workers: '3'
           - name: languages-1
-            args: --project=languages --shard=1/2
+            args: --project=languages --shard=1/3
             prerender: none
             workers: '4'
           - name: languages-2
-            args: --project=languages --shard=2/2
+            args: --project=languages --shard=2/3
+            prerender: none
+            workers: '4'
+          - name: languages-3
+            args: --project=languages --shard=3/3
             prerender: none
             workers: '4'
     env:
