@@ -9,7 +9,7 @@ Aaron Filson, in 57 languages, and usable from AI assistants through its MCP ser
 
 [![CI](https://github.com/AaronFilson/glazecalc/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/AaronFilson/glazecalc/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/AaronFilson/glazecalc/actions/workflows/codeql.yml/badge.svg?branch=master)](https://github.com/AaronFilson/glazecalc/actions/workflows/codeql.yml)
-[![Tests](https://img.shields.io/badge/tests-4%2C000%2B-2ea44f)](https://github.com/AaronFilson/glazecalc/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-3%2C950%2B-2ea44f)](https://github.com/AaronFilson/glazecalc/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/badge/coverage-97%25%20server%20%C2%B7%2099%25%20client-2ea44f)](https://github.com/AaronFilson/glazecalc/actions/workflows/ci.yml)
 [![Lighthouse](https://img.shields.io/badge/Lighthouse-98%20%C2%B7%20100%20%C2%B7%20100%20%C2%B7%20100-f44b21)](https://github.com/AaronFilson/glazecalc/actions/workflows/ci.yml)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.glazecalcapp%2Fglazecalc-5b5bd6)](https://registry.modelcontextprotocol.io/v0/servers?search=com.glazecalcapp/glazecalc)

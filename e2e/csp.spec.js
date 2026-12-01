@@ -110,7 +110,7 @@ test("public and prerendered pages load cleanly under the server's and nginx's p
   expect(audit.violations).toEqual([]);
 });
 
-test("signed-in app pages, dark mode and print load cleanly under the policies, and external loads are blocked", async ({
+test('signed-in app pages, dark mode and print load cleanly under the policies, and external loads are blocked', async ({
   page
 }) => {
   const audit = await withCspAudit(page);

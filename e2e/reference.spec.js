@@ -47,7 +47,11 @@ test('prerendered guides, teacher pack and localized material pages carry their 
     return JSON.parse(trail[1]);
   };
   expect(guideEn[1]).toContain('"@type":"Article"');
-  expect(trailItems(...guideEn).map((i) => i.name).slice(0, 2)).toEqual(['Glazecalc', 'Guides']);
+  expect(
+    trailItems(...guideEn)
+      .map((i) => i.name)
+      .slice(0, 2)
+  ).toEqual(['Glazecalc', 'Guides']);
   expect(guideDe[1]).toContain('"@type":"BreadcrumbList"');
   for (const [address, html] of [teacherEn, teacherDe]) {
     const items = trailItems(address, html);
@@ -55,7 +59,11 @@ test('prerendered guides, teacher pack and localized material pages carry their 
     expect(new URL(items[2].item).pathname, address).toBe(address);
   }
   const deItems = trailItems(...materialDe);
-  expect(deItems.map((i) => new URL(i.item).pathname)).toEqual(['/de/', '/de/materials', '/de/materials/barium-carbonate']);
+  expect(deItems.map((i) => new URL(i.item).pathname)).toEqual([
+    '/de/',
+    '/de/materials',
+    '/de/materials/barium-carbonate'
+  ]);
   expect(deItems[0].name).toBe('Glazecalc');
   expect(deItems[1].name).not.toBe('Materials');
 });
