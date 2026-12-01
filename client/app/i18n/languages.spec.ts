@@ -153,10 +153,38 @@ describe('the translation notice', () => {
     }
   });
 
-  // Every language offered with the plain notice (Maltese, waves L2–L4), read from the data.
+  // Every language offered with the plain notice (Maltese, waves L2–L4, rounds 15–18), read from the data.
   const plain = LIVE_LANGUAGES.filter((code) => code !== 'ga' && languageFor(code)?.plainNotice);
   it('has the plain notice in the languages the owner chose', () => {
-    expect([...plain].sort()).toEqual(['am', 'ha', 'ig', 'mt', 'qu', 'so', 'sw', 'yo', 'zu']);
+    expect([...plain].sort()).toEqual([
+      'ak',
+      'am',
+      'bm',
+      'ff',
+      'ha',
+      'ht',
+      'ig',
+      'ki',
+      'km',
+      'lg',
+      'ln',
+      'mg',
+      'mt',
+      'my',
+      'om',
+      'qu',
+      'rw',
+      'sn',
+      'so',
+      'sq',
+      'st',
+      'sw',
+      'ti',
+      'wo',
+      'xh',
+      'yo',
+      'zu'
+    ]);
   });
   for (const code of plain) {
     it(`says it plainly in ${code} too`, async () => {

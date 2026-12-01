@@ -118,8 +118,7 @@ describe('static pages', () => {
   });
 
   it('keeps the whole list on the about page at 45 languages and more, grouped by the part of the world, each group named', async () => {
-    // The live languages and the ones planned: Arabic, Hindi, Urdu, Bengali and the Indic wave.
-    const many = [...LIVE_LANGUAGES, 'ar', 'hi', 'ur', 'bn', 'ta', 'te', 'mr', 'gu', 'pa', 'ne', 'si', 'kn', 'ml'];
+    const many = [...LIVE_LANGUAGES];
     expect(many.length).toBeGreaterThan(44);
     TestBed.overrideProvider(OFFERED_LANGUAGES, { useValue: many });
     const { fixture } = await create(AboutPage);
@@ -128,6 +127,7 @@ describe('static pages', () => {
     const names = [...nav.querySelectorAll('.language-group-name')].map((p) => p.textContent);
     expect(names).toEqual([
       'Africa',
+      'Central Asia',
       'East Asia',
       'Europe',
       'Latin America',
@@ -146,6 +146,7 @@ describe('static pages', () => {
     ).toEqual([
       null,
       'Africa',
+      'Central Asia',
       'East Asia',
       'Europe',
       'Latin America',

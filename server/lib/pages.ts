@@ -297,9 +297,14 @@ export function pageHtml(
   if (englishOnly && code === 'en' && live.includes(code)) {
     head.push(`<meta property="og:locale" content="${ogLocale(code)}" />`);
   } else if (listed && !englishOnly && live.includes(code)) {
-    head.push(`<meta property="og:locale" content="${ogLocale(code)}" />`);
-    for (const other of offered.filter((l) => l !== code)) {
-      head.push(`<meta property="og:locale:alternate" content="${ogLocale(other)}" />`);
+    const locale = ogLocale(code);
+    head.push(`<meta property="og:locale" content="${locale}" />`);
+    const seen = new Set([locale]);
+    for (const other of offered) {
+      const alt = ogLocale(other);
+      if (seen.has(alt)) continue;
+      seen.add(alt);
+      head.push(`<meta property="og:locale:alternate" content="${alt}" />`);
     }
   }
   if (label) head.push(labelStyle());

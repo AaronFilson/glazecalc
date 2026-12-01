@@ -106,6 +106,16 @@ describe('whether a browser has a language (lib/regions/locale-fallback.js)', ()
     expect(fallback.fallbackFor('de-DE', 'dates')).to.equal(null);
   });
 
+  it('keeps script variants separate so pa-Arab-PK uses pa-Arab and never Gurmukhi pa', () => {
+    fallback.setBrowserSupport((lang) => lang !== 'pa');
+    expect(fallback.fallbackFor('pa-IN', 'numbers')?.data.locale).to.equal('pa-IN');
+    expect(fallback.fallbackFor('pa-Arab-PK', 'numbers')).to.equal(null);
+    fallback.setBrowserSupport((lang) => lang !== 'pa-Arab');
+    expect(fallback.fallbackFor('pa-Arab-PK', 'numbers')?.data.locale).to.equal('pa-Arab-PK');
+    expect(fallback.fallbackFor('pa-PK', 'numbers')?.data.locale).to.equal('pa-Arab-PK');
+    expect(fallback.fallbackFor('pa-IN', 'numbers')).to.equal(null);
+  });
+
   it('says what a fallback format writes as: its locale, the Gregorian calendar and Western digits', () => {
     fallback.setBrowserSupport(() => false);
     const numbers = fallback.numberFormat('ne-NP').resolvedOptions();

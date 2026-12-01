@@ -18,6 +18,7 @@ describe('the languages in groups', () => {
     expect(sections.map((s) => s.name)).toEqual([
       '',
       'picker.groups.africa',
+      'picker.groups.centralAsia',
       'picker.groups.eastAsia',
       'picker.groups.europe',
       'picker.groups.latinAmerica',
@@ -26,19 +27,61 @@ describe('the languages in groups', () => {
       'picker.groups.southeastAsia'
     ]);
     expect(sections[0]!.codes).toEqual(['en']);
-    // Amharic and Swahili (wave L2), Afrikaans, Hausa, Yoruba, Zulu, Igbo and Somali (L3, L4), by their English names.
-    expect(sections[1]!.codes).toEqual(['af', 'am', 'ha', 'ig', 'so', 'sw', 'yo', 'zu']);
+    // Sub-Saharan Africa, sorted by their English names.
+    expect(sections[1]!.codes).toEqual([
+      'af',
+      'ak',
+      'am',
+      'bm',
+      'ff',
+      'ha',
+      'ig',
+      'ki',
+      'rw',
+      'ln',
+      'lg',
+      'mg',
+      'om',
+      'sn',
+      'so',
+      'st',
+      'sw',
+      'ti',
+      'wo',
+      'xh',
+      'yo',
+      'zu'
+    ]);
+    // Central Asia, sorted by their English names.
+    expect(sections[2]!.codes).toEqual(['az', 'fa-AF', 'kk', 'ps', 'tg', 'uz']);
     // Korean, Japanese and the Chinese: by their English names, not by script or code.
-    expect(sections[2]!.codes).toEqual(['ja', 'ko', 'zh-Hans', 'zh-Hant']);
-    expect(sections[3]!.codes.slice(0, 4)).toEqual(['bg', 'hr', 'cs', 'da']);
-    // Brazilian Portuguese and Latin American Spanish (wave L1) and Quechua (L4); Portugal's and Spain's stay in
+    expect(sections[3]!.codes).toEqual(['ja', 'ko', 'zh-Hans', 'zh-Hant']);
+    expect(sections[4]!.codes.slice(0, 4)).toEqual(['sq', 'bg', 'ca', 'hr']);
+    // Haitian Creole, Brazilian Portuguese, Quechua and Latin American Spanish; Portugal's and Spain's stay in
     // Europe's group.
-    expect(sections[4]!.codes).toEqual(['pt-BR', 'qu', 'es-419']);
-    expect(sections[3]!.codes).toContain('es');
-    expect(sections[3]!.codes).toContain('pt-PT');
-    expect(sections[5]!.codes).toEqual(['ar', 'tr']);
-    expect(sections[6]!.codes).toEqual(['bn', 'gu', 'hi', 'kn', 'ml', 'mr', 'ne', 'or', 'pa', 'si', 'ta', 'te', 'ur']);
-    expect(sections[7]!.codes).toEqual(['id', 'th', 'vi']);
+    expect(sections[5]!.codes).toEqual(['ht', 'pt-BR', 'qu', 'es-419']);
+    expect(sections[4]!.codes).toContain('es');
+    expect(sections[4]!.codes).toContain('pt-PT');
+    expect(sections[6]!.codes).toEqual(['ar', 'hy', 'he', 'ku', 'fa', 'ckb', 'tr']);
+    expect(sections[7]!.codes).toEqual([
+      'as',
+      'bn',
+      'gu',
+      'hi',
+      'kn',
+      'ml',
+      'mr',
+      'ne',
+      'or',
+      'pa',
+      'pa-Arab',
+      'sd',
+      'si',
+      'ta',
+      'te',
+      'ur'
+    ]);
+    expect(sections[8]!.codes).toEqual(['my', 'ceb', 'fil', 'id', 'km', 'th', 'vi']);
   });
 
   it('lists every language offered once, and a group only where there is a language in it', () => {
@@ -90,7 +133,7 @@ describe('the languages in groups', () => {
     expect(found('telugu')).toEqual(['te']);
     expect(found('ગુજરાતી')).toEqual(['gu']);
     expect(found('malayalam')).toEqual(['ml']);
-    expect(found('punjabi')).toEqual(['pa']);
+    expect(found('punjabi')).toEqual(['pa', 'pa-Arab']);
     expect(found('odia')).toEqual(['or']);
     expect(found('nepali')).toEqual(['ne']);
     expect(found('සිංහල')).toEqual(['si']);

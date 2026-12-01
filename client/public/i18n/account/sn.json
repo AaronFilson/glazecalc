@@ -395,7 +395,7 @@
       "sg": {
         "label": "Specific gravity",
         "saved": "Yachengetwa: kukora kweglaze sespecific gravity.",
-        "example": "SG 1.45"
+        "example": "specific gravity (SG) 1.45"
       },
       "baume": {
         "label": "Degrees Baumé, kubva ku hydrometer",

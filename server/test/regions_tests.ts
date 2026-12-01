@@ -2336,13 +2336,12 @@ describe('round 16 phase 0 regions', () => {
   });
 });
 
-// Round 16 Wave 16a languages (docs/round-16-plan.md): Catalan, Russian, and Persian, kept not live yet.
+// Round 16 Wave 16a languages (docs/round-16-plan.md): Catalan, Russian, and Persian (RTL, arabext text digits), live.
 describe('round 16 wave 16a languages', () => {
-  it('register ca, ru and fa as not live, with right-to-left and home bindings', () => {
+  it('register ca, ru and fa as live, with right-to-left and home bindings', () => {
     for (const code of ['ca', 'ru', 'fa']) {
       const lang = languages.languageFor(code);
-      expect(lang, code).to.include({ code, live: false });
-      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(lang, code).to.include({ code, live: true, reference: true });
     }
     expect(languages.languageFor('fa')).to.include({ dir: 'rtl', textDigits: true });
     expect(languages.languageFor('ca')).to.include({ dir: 'ltr' });
@@ -2360,13 +2359,12 @@ describe('round 16 wave 16a languages', () => {
   });
 });
 
-// Round 16 Wave 16b languages (docs/round-16-plan.md): Dari, Pashto, Tajik, Uzbek, and Kazakh, kept not live yet.
+// Round 16 Wave 16b languages (docs/round-16-plan.md): Dari, Pashto, Tajik, Uzbek, and Kazakh, live.
 describe('round 16 wave 16b languages', () => {
-  it('register fa-AF, ps, tg, uz and kk as not live, with right-to-left, group and Dari/Persian tag matching', () => {
+  it('register fa-AF, ps, tg, uz and kk as live, with right-to-left, group and Dari/Persian tag matching', () => {
     for (const code of ['fa-AF', 'ps', 'tg', 'uz', 'kk']) {
       const lang = languages.languageFor(code);
-      expect(lang, code).to.include({ code, live: false });
-      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(lang, code).to.include({ code, live: true, reference: true });
       expect(groups.languageGroup(code), code).to.equal('central-asia');
     }
     for (const code of ['fa-AF', 'ps']) {
@@ -2463,13 +2461,12 @@ describe('round 17 phase 0 regions', () => {
   });
 });
 
-// Round 17 Wave 17a languages (docs/round-17-plan.md): Azerbaijani, Burmese, and Khmer, kept not live yet.
+// Round 17 Wave 17a languages (docs/round-17-plan.md): Azerbaijani, Burmese, and Khmer, live.
 describe('round 17 wave 17a languages', () => {
-  it('register az, my and km as not live, with plainNotice, textDigits and picker groups', () => {
+  it('register az, my and km as live, with plainNotice, textDigits and picker groups', () => {
     for (const code of ['az', 'my', 'km']) {
       const lang = languages.languageFor(code);
-      expect(lang, code).to.include({ code, live: false, dir: 'ltr' });
-      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(lang, code).to.include({ code, live: true, dir: 'ltr', reference: true });
     }
     expect(Boolean(languages.languageFor('az')?.plainNotice)).to.equal(false);
     expect(Boolean(languages.languageFor('az')?.textDigits)).to.equal(false);
@@ -2483,13 +2480,12 @@ describe('round 17 wave 17a languages', () => {
   });
 });
 
-// Round 17 Wave 17b languages (docs/round-17-plan.md): Oromo, Lingala, and Malagasy, kept not live yet.
+// Round 17 Wave 17b languages (docs/round-17-plan.md): Oromo, Lingala, and Malagasy, live.
 describe('round 17 wave 17b languages', () => {
-  it('register om, ln and mg as not live, with plainNotice and Africa picker group', () => {
+  it('register om, ln and mg as live, with plainNotice and Africa picker group', () => {
     for (const code of ['om', 'ln', 'mg']) {
       const lang = languages.languageFor(code);
-      expect(lang, code).to.include({ code, live: false, dir: 'ltr', plainNotice: true });
-      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(lang, code).to.include({ code, live: true, dir: 'ltr', plainNotice: true, reference: true });
       expect(Boolean(lang?.textDigits), code).to.equal(false);
       expect(groups.languageGroup(code), code).to.equal('africa');
     }
@@ -2590,13 +2586,12 @@ describe('round 18 phase 0 regions', () => {
   });
 });
 
-// Round 18 Wave 18a languages (docs/round-18-plan.md): Serbian Cyrillic & Latin, Albanian, and Haitian Creole, kept not live yet.
+// Round 18 Wave 18a languages (docs/round-18-plan.md): Serbian Cyrillic & Latin, Albanian, and Haitian Creole, live.
 describe('round 18 wave 18a languages', () => {
-  it('register sr, sr-Latn, sq and ht as not live, with plainNotice, groups and Serbian script tag matching', () => {
+  it('register sr, sr-Latn, sq and ht as live, with plainNotice, groups and Serbian script tag matching', () => {
     for (const code of ['sr', 'sr-Latn', 'sq', 'ht']) {
       const lang = languages.languageFor(code);
-      expect(lang, code).to.include({ code, live: false, dir: 'ltr' });
-      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(lang, code).to.include({ code, live: true, dir: 'ltr', reference: true });
     }
     expect(Boolean(languages.languageFor('sr')?.plainNotice)).to.equal(false);
     expect(Boolean(languages.languageFor('sr-Latn')?.plainNotice)).to.equal(false);
@@ -2615,26 +2610,24 @@ describe('round 18 wave 18a languages', () => {
   });
 });
 
-// Round 18 Wave 18b languages (docs/round-18-plan.md): Fula, Wolof, Bambara, and Akan, kept not live yet.
+// Round 18 Wave 18b languages (docs/round-18-plan.md): Fula, Wolof, Bambara, and Akan, live.
 describe('round 18 wave 18b languages', () => {
-  it('register ff, wo, bm and ak as not live, with plainNotice and Africa picker group', () => {
+  it('register ff, wo, bm and ak as live, with plainNotice and Africa picker group', () => {
     for (const code of ['ff', 'wo', 'bm', 'ak']) {
       const lang = languages.languageFor(code);
-      expect(lang, code).to.include({ code, live: false, dir: 'ltr', plainNotice: true });
-      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(lang, code).to.include({ code, live: true, dir: 'ltr', plainNotice: true, reference: true });
       expect(Boolean(lang?.textDigits), code).to.equal(false);
       expect(groups.languageGroup(code), code).to.equal('africa');
     }
   });
 });
 
-// Round 18 Wave 18c languages (docs/round-18-plan.md): Tigrinya, Luganda, Southern Sotho, and Kikuyu, kept not live yet.
+// Round 18 Wave 18c languages (docs/round-18-plan.md): Tigrinya, Luganda, Southern Sotho, and Kikuyu, live.
 describe('round 18 wave 18c languages', () => {
-  it('register ti, lg, st and ki as not live, with plainNotice and Africa picker group', () => {
+  it('register ti, lg, st and ki as live, with plainNotice and Africa picker group', () => {
     for (const code of ['ti', 'lg', 'st', 'ki']) {
       const lang = languages.languageFor(code);
-      expect(lang, code).to.include({ code, live: false, dir: 'ltr', plainNotice: true });
-      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(lang, code).to.include({ code, live: true, dir: 'ltr', plainNotice: true, reference: true });
       expect(Boolean(lang?.textDigits), code).to.equal(false);
       expect(groups.languageGroup(code), code).to.equal('africa');
     }
@@ -2741,7 +2734,12 @@ describe('digits', () => {
     // Gregorian, and for Thai (and Persian/Pashto in CLDR, which default to Solar Hijri until Gregorian is named).
     const before = (locale: string, calendar: string) => {
       const tag = new Intl.Locale(locale);
-      return calendar !== 'gregory' || tag.language === 'th' || tag.language === 'fa' || tag.language === 'ps'
+      return calendar !== 'gregory' ||
+        tag.language === 'th' ||
+        tag.language === 'fa' ||
+        tag.language === 'ps' ||
+        tag.region === 'IR' ||
+        tag.region === 'AF'
         ? tag.baseName + '-u-ca-' + calendar
         : tag.baseName;
     };

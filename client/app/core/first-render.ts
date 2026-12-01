@@ -29,6 +29,7 @@ const COUNTRY_OF = new Map([
   ['ar', 'EG'],
   ['hi', 'IN'],
   ['ur', 'PK'],
+  ['pa-Arab', 'PK'],
   ['bn', 'BD'],
   ['ta', 'IN'],
   ['te', 'IN'],

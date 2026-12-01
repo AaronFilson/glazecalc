@@ -395,7 +395,7 @@
       "sg": {
         "label": "Specific gravity",
         "saved": "Byabitswe: ubucucike bw’ikoti nka specific gravity.",
-        "example": "SG 1.45"
+        "example": "1,45"
       },
       "baume": {
         "label": "Degrees Baumé, uhereye ku hydrometer",

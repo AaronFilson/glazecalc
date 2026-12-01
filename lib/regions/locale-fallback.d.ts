@@ -17,6 +17,10 @@ export interface FallbackNumbers {
   percent: string;
   /** The text around an amount in each currency: "US$ #". */
   currency: Record<string, string>;
+  /** Prefix written for a negative sign where it differs from "-" (bidi marks or U+2212). */
+  minus?: string;
+  /** Whether default grouping omits the separator on four-digit integers (hy, sq). */
+  min2?: boolean;
 }
 
 /** What is written for one language a browser may lack (lib/regions/locale-fallback-data.json). */

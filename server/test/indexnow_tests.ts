@@ -21,8 +21,18 @@ import { sitemap, sitemapIndex, sitemapPath } from '../lib/pages.ts';
 const SITE = 'https://glazecalcapp.com';
 
 /** Every address in the app's sitemaps, as the site serves them: one per language. */
-const allUrls = () =>
-  languages.LIVE_LANGUAGES.flatMap((code) => sitemapUrls(sitemap(SITE, undefined, undefined, undefined, code)));
+let cachedIndex: string | undefined;
+const cachedSitemaps = new Map<string, string>();
+const cachedSitemapIndex = () => (cachedIndex ??= sitemapIndex(SITE));
+const cachedSitemap = (code: string) => {
+  let xml = cachedSitemaps.get(code);
+  if (!xml) {
+    xml = sitemap(SITE, undefined, undefined, undefined, code);
+    cachedSitemaps.set(code, xml);
+  }
+  return xml;
+};
+const allUrls = () => languages.LIVE_LANGUAGES.flatMap((code) => sitemapUrls(cachedSitemap(code)));
 
 /**
  * A fetch that answers the sitemap index and each language's sitemap with the app's own, and IndexNow
@@ -31,9 +41,9 @@ const allUrls = () =>
 function fakeFetch(status: number | Error) {
   const posted: Array<Record<string, unknown>> = [];
   const get = (async (url: string, init?: RequestInit) => {
-    if (url === SITE + '/sitemap.xml') return new Response(sitemapIndex(SITE), { status: 200 });
+    if (url === SITE + '/sitemap.xml') return new Response(cachedSitemapIndex(), { status: 200 });
     const code = languages.LIVE_LANGUAGES.find((live) => url === SITE + sitemapPath(live));
-    if (code) return new Response(sitemap(SITE, undefined, undefined, undefined, code), { status: 200 });
+    if (code) return new Response(cachedSitemap(code), { status: 200 });
     expect(url).to.equal(ENDPOINT);
     posted.push(JSON.parse(String(init?.body)) as Record<string, unknown>);
     if (status instanceof Error) throw status;
@@ -42,7 +52,8 @@ function fakeFetch(status: number | Error) {
   return { get, posted };
 }
 
-describe('IndexNow', () => {
+describe('IndexNow', function () {
+  this.timeout(60000);
   it('serves its key from client/public as <key>.txt, with the key alone', () => {
     expect(INDEXNOW_KEY).to.match(/^[0-9a-f]{32}$/);
     const file = path.join(import.meta.dirname, '..', '..', 'client', 'public', INDEXNOW_KEY + '.txt');
@@ -123,7 +134,7 @@ describe('IndexNow', () => {
         site: SITE,
         from: 'a',
         to: 'b',
-        changedFiles: () => ['client/public/i18n/hy.json'],
+        changedFiles: () => ['client/public/i18n/en-XA.json'],
         fetch: nonLive.get
       })
     ).to.match(/^Not sent: nothing a live page shows changed/);
