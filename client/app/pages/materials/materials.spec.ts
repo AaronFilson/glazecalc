@@ -20,7 +20,7 @@ import { signedInGuard } from '../../core/signed-in.guard';
 import { useCodedMessages } from '../../i18n/coded';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { API, httpMock, settle, skippedHeadings, testProviders } from '../../testing/test-providers';
-import { ConesPage } from './cones-page';
+import { ConesPage, resolveConeLookup } from './cones-page';
 import { MaterialInfoPage, analysisOf, equivalentKind, hasFlux } from './material-info-page';
 import {
   knownMaterial,
@@ -634,30 +634,98 @@ describe('the cone chart', () => {
     expect(sk.querySelector('caption')?.textContent).toContain('nominal melt-down temperatures');
   });
 
-  it('shows a quick reference of common pottery kiln cones', async () => {
+  it('gives stable #cone-* and #sk-* row anchors across charts (including half cones)', async () => {
+    const { page } = await render();
+    expect(page.querySelector('#cone-06 th')?.textContent?.trim()).toBe('06');
+    expect(page.querySelector('#cone-6 th')?.textContent?.trim()).toBe('6');
+    expect(page.querySelector('#cone-5-5 th')?.textContent?.trim()).toBe('5½');
+    expect(page.querySelector('#sk-10 th')?.textContent?.trim()).toBe('10');
+    expect(page.querySelectorAll('#cone-6')).toHaveLength(1);
+  });
+
+  it('shows a quick reference of common pottery kiln cones with 60 and 150 °C/h figures and guidance notes', async () => {
     const { page } = await render();
     const common = page.querySelector('#common-cones')!.closest('section')!;
     const rows = [...common.querySelectorAll('tbody tr')].map((tr) =>
       [...tr.querySelectorAll('th, td')].map((cell) => cell.textContent?.trim())
     );
     expect(rows).toEqual([
-      ['06', '999', '1830', 'Low-fire earthenware and glazes'],
-      ['04', '1060', '1940', 'Common bisque firing'],
-      ['5', '1196', '2185', 'Mid-fire stoneware'],
-      ['6', '1222', '2232', 'Mid-fire stoneware and porcelain'],
-      ['10', '1305', '2381', 'High-fire stoneware and porcelain']
+      ['06', '998 °C / 1828 °F', '999 °C / 1830 °F', 'Low-fire earthenware and glazes'],
+      ['04', '1063 °C / 1945 °F', '1060 °C / 1940 °F', 'Common bisque firing'],
+      ['5', '1186 °C / 2167 °F', '1196 °C / 2185 °F', 'Mid-fire stoneware'],
+      ['6', '1222 °C / 2232 °F', '1222 °C / 2232 °F', 'Mid-fire stoneware and porcelain'],
+      ['10', '1285 °C / 2345 °F', '1305 °C / 2381 °F', 'High-fire stoneware and porcelain']
     ]);
+    expect(common.textContent).toContain('Leading zero (06 vs 6)');
+    expect(common.textContent).toContain('Heating rate & hold');
+    expect(page.querySelector('#sk')!.closest('section')!.textContent).toContain('do not correspond 1:1');
+  });
+
+  it('looks up an Orton cone or temperature interactively in the reader’s unit', async () => {
+    expect(resolveConeLookup('cone 5½', false)).toMatchObject({ kind: 'cone', cone: '5.5', slug: '5-5', band: 'mid' });
+    expect(resolveConeLookup('2232 F', false)).toMatchObject({ kind: 'temperature', matches: [{ cone: '6' }] });
+    expect(resolveConeLookup('not-a-cone', false)).toEqual({ kind: 'empty', query: 'not-a-cone' });
+
+    const { fixture, page } = await render();
+    const input = page.querySelector<HTMLInputElement>('#cone-lookup-input')!;
+    input.value = '6';
+    input.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    const box = page.querySelector('.cone-lookup-result')!;
+    expect(box.textContent).toContain('Cone 6 (Mid fire');
+    expect(box.textContent).toContain('1185 °C / 2165 °F');
+    expect(box.textContent).toContain('1222 °C / 2232 °F');
+    expect(box.querySelector('a[href="#cone-6"]')).not.toBeNull();
+
+    input.value = '1220';
+    input.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    expect(page.querySelector('.cone-lookup-result')!.textContent).toContain('Cone 6');
+
+    input.value = 'xyz';
+    input.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    expect(page.querySelector('.cone-lookup-result')!.textContent).toContain('No Orton cone');
+  });
+
+  it('offers firing-band cards with direct links and zero-popup trial entry into the recipe calculator', async () => {
+    const auth = TestBed.inject(AuthService);
+    const startTrial = vi.spyOn(auth, 'startTrial').mockResolvedValue();
+    vi.spyOn(auth, 'whenChecked').mockResolvedValue();
+    vi.spyOn(auth, 'hasSession').mockReturnValue(false);
+    const navigate = vi.spyOn(TestBed.inject(Router), 'navigateByUrl').mockResolvedValue(true);
+
+    const { page } = await render();
+    const section = page.querySelector('#firing-bands')!.closest('section')!;
+    const cta = section.querySelector<HTMLAnchorElement>('a[href^="/recipe?firing=mid&cone=6"]')!;
+    expect(cta).not.toBeNull();
+    expect(section.querySelector('a[href="/famous-glazes/iznik"]')).not.toBeNull();
+    expect(section.querySelector('a[href="/materials/ferro-frit-3134"]')).not.toBeNull();
+    expect(section.querySelector('a[href="/famous-glazes/oribe"]')).not.toBeNull();
+    expect(section.textContent).toContain('SiO₂ 2.5–4');
+
+    cta.click();
+    await settle();
+    expect(startTrial).toHaveBeenCalledTimes(1);
+    expect(navigate).toHaveBeenCalledWith('/recipe');
+    const pending = TestBed.inject(PendingRecipeService).take();
+    expect(pending).toMatchObject({ firing: 'mid', firedAt: { scale: 'orton', low: '6' } });
   });
 
   it('puts the reader’s cones first and Fahrenheit first for a reader who uses it', async () => {
     const order = async () => [...(await render()).page.querySelectorAll('section h2')].map((h) => h.id);
-    expect(await order()).toEqual(['common-cones', 'orton', 'sk']);
+    expect(await order()).toEqual(['common-cones', 'firing-bands', 'orton', 'sk']);
     TestBed.resetTestingModule();
     localStorage.setItem('cones', 'sk');
     localStorage.setItem('temperature', 'F');
     TestBed.configureTestingModule({ providers: [...testProviders(), provideRouter([])] });
     const { page } = await render();
-    expect([...page.querySelectorAll('section h2')].map((h) => h.id)).toEqual(['common-cones', 'sk', 'orton']);
+    expect([...page.querySelectorAll('section h2')].map((h) => h.id)).toEqual([
+      'common-cones',
+      'firing-bands',
+      'sk',
+      'orton'
+    ]);
     const head = [...page.querySelectorAll('#sk ~ .guide-table-scroll thead th')].map((th) => th.textContent?.trim());
     expect(head).toEqual(['Cone', '°F', '°C']);
     expect(page.querySelectorAll('#orton ~ .guide-table-scroll')[1]?.querySelector('caption')?.textContent).toContain(
@@ -721,13 +789,14 @@ describe('the cone chart', () => {
     });
   });
 
-  it('links the firing guide, and writes its data for search engines', async () => {
+  it('links the firing guide, and writes its data (including Dataset) for search engines', async () => {
     const { page } = await render();
     expect(page.querySelector<HTMLAnchorElement>('p a[href^="/guides/firing"]')).not.toBeNull();
     const block = JSON.parse(document.head.querySelector('script[type="application/ld+json"]')!.textContent!);
     expect(block['@graph'][0]).toMatchObject({
       name: 'Cone chart: Orton and SK cone temperatures',
-      url: 'https://glazecalcapp.com/cones'
+      url: 'https://glazecalcapp.com/cones',
+      mainEntity: { '@type': 'Dataset' }
     });
   });
 });

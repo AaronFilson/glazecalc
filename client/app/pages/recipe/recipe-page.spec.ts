@@ -1,7 +1,7 @@
 import { provideLocationMocks } from '@angular/common/testing';
 import { Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
-import { Router, provideRouter } from '@angular/router';
+import { ActivatedRoute, Router, convertToParamMap, provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { TranslocoService } from '@jsverse/transloco';
 import { AuthService } from '../../core/auth.service';
@@ -146,13 +146,15 @@ describe('RecipePage', () => {
         { ...WHITING, amount: '20.0' },
         { ...SILICA, amount: '80.0' }
       ],
-      firing: 'mid'
+      firing: 'mid',
+      firedAt: { scale: 'orton', low: '6' }
     });
     const { fixture, page } = await create();
     expect(page['title']()).toBe('Solved for a target');
     expect(page['notes']()).toBe('Made by Solve for a target.');
     expect(page['lines']().map((line: Material) => line.name)).toEqual(['Whiting', 'Silica']);
     expect(page['firing']()).toBe('mid');
+    expect(page['firedAt']()).toEqual({ scale: 'orton', low: '6' });
     expect(page['savedId']()).toBeNull();
     expect(text(fixture, '.recipe-status')).toBe('Not saved yet');
     // Taken once: the next visit starts empty.
@@ -162,6 +164,21 @@ describe('RecipePage', () => {
       'Solve for a target',
       '/solve'
     ]);
+  });
+
+  it('initializes firing band and Orton cone from ?firing= and ?cone= query params', async () => {
+    const route = TestBed.inject(ActivatedRoute);
+    const snapshot = route.snapshot as unknown as { queryParamMap: ReturnType<typeof convertToParamMap> };
+    const previous = snapshot.queryParamMap;
+    snapshot.queryParamMap = convertToParamMap({ firing: 'mid', cone: '6' });
+    try {
+      const { page } = await create();
+      expect(page['firing']()).toBe('mid');
+      expect(page['firedAt']()).toEqual({ scale: 'orton', low: '6' });
+      expect(page['unsaved']()).toBe(false);
+    } finally {
+      snapshot.queryParamMap = previous;
+    }
   });
 
   it("lists the hazards of the recipe's materials from the library as it is now, and offers its cost", async () => {

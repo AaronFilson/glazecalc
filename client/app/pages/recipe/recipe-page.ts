@@ -59,8 +59,8 @@ import { SwapReport } from './swap-report';
 import { UnityFormula, silicaAluminaRatio, unityColumns } from './unity-formula';
 import { RecipeNumbers } from './recipe-numbers';
 import { SlurryCalculator } from './slurry-calculator';
-import { FiringBand } from '../../../../lib/recipe/limits';
-import { ConeScale, FiringBlock } from '../../../../lib/cones/firing';
+import { FIRING_BANDS, FiringBand } from '../../../../lib/recipe/limits';
+import { ConeScale, FiringBlock, isCone } from '../../../../lib/cones/firing';
 import type { ConeResult } from '../../../../lib/cones/results';
 import { RecipeFiring } from './recipe-firing';
 import { RecipeFirings } from './recipe-firings';
@@ -450,7 +450,20 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
     this.libraries.load();
     this.loadMyRecipes();
     const handed = this.pendingRecipe.take();
-    if (handed) this.openHanded(handed);
+    if (handed) {
+      this.openHanded(handed);
+    } else {
+      const params = this.route.snapshot?.queryParamMap;
+      const firingParam = params?.get('firing');
+      if (firingParam && FIRING_BANDS.includes(firingParam as FiringBand)) {
+        this.firing.set(firingParam as FiringBand);
+      }
+      const coneParam = params?.get('cone');
+      if (coneParam && isCone('orton', coneParam)) {
+        this.firedAt.set({ scale: 'orton', low: coneParam });
+      }
+      this.savedSnapshot.set(this.snapshot());
+    }
   }
 
   /**
@@ -464,6 +477,7 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
     this.lines.set(copy(recipe.materials ?? []));
     this.additiveLines.set(copy(recipe.additives ?? []));
     this.firing.set(recipe.firing ?? '');
+    this.setFiringFrom(recipe);
     this.announcement.set(translate('recipe.page.handedOpened', { title: recipe.title }));
     this.focusTitle();
   }
