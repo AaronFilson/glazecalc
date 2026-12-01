@@ -123,7 +123,7 @@ describe('IndexNow', () => {
         site: SITE,
         from: 'a',
         to: 'b',
-        changedFiles: () => ['client/public/i18n/hy.json'],
+        changedFiles: () => ['client/public/i18n/en-XA.json'],
         fetch: nonLive.get
       })
     ).to.match(/^Not sent: nothing a live page shows changed/);

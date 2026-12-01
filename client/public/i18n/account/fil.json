@@ -395,7 +395,7 @@
       "sg": {
         "label": "Specific gravity",
         "saved": "Na-save: density ng glaze bilang specific gravity.",
-        "example": "SG 1.45"
+        "example": "1.45"
       },
       "baume": {
         "label": "Degrees Baumé, mula sa hydrometer",

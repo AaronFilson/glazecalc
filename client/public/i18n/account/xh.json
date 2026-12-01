@@ -395,7 +395,7 @@
       "sg": {
         "label": "Specific gravity",
         "saved": "Igciniwe: glaze density njenge-specific gravity.",
-        "example": "SG 1.45"
+        "example": "specific gravity (SG) 1.45"
       },
       "baume": {
         "label": "Degrees Baumé, ukusuka kwi-hydrometer",

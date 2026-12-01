@@ -396,6 +396,7 @@ describe('prerenderRegion', () => {
       Array(8).fill('IN')
     );
     expect(['ne', 'si'].map((language) => prerenderRegion(language))).toEqual(['NP', 'LK']);
+    expect(['pa', 'pa-Arab'].map((language) => prerenderRegion(language))).toEqual(['IN', 'PK']);
     // What the live languages are written for stays as it was.
     for (const regions of [planned, REGIONS]) {
       expect(

@@ -39,11 +39,40 @@ export const FALLBACK_LOCALES = {
   zu: 'zu-ZA',
   ig: 'ig-NG',
   so: 'so-SO',
-  qu: 'qu-PE'
+  qu: 'qu-PE',
+  as: 'as-IN',
+  'pa-Arab': 'pa-Arab-PK',
+  sd: 'sd-PK',
+  ceb: 'ceb-PH',
+  rw: 'rw-RW',
+  sn: 'sn-ZW',
+  xh: 'xh-ZA',
+  hy: 'hy-AM',
+  ku: 'ku-TR',
+  ckb: 'ckb-IQ',
+  ps: 'ps-AF',
+  tg: 'tg-TJ',
+  uz: 'uz-UZ',
+  kk: 'kk-KZ',
+  az: 'az-AZ',
+  my: 'my-MM',
+  km: 'km-KH',
+  om: 'om-ET',
+  ln: 'ln-CD',
+  mg: 'mg-MG',
+  sq: 'sq-AL',
+  ff: 'ff-SN',
+  wo: 'wo-SN',
+  bm: 'bm-ML',
+  ak: 'ak-GH',
+  ti: 'ti-ER',
+  lg: 'lg-UG',
+  st: 'st-ZA',
+  ki: 'ki-KE'
 };
 
 /** The numbering systems those languages' numbers may be written in (lib/regions/index.js, DIGITS). */
-export const DIGIT_SYSTEMS = ['deva', 'guru', 'orya', 'sinh'];
+export const DIGIT_SYSTEMS = ['deva', 'guru', 'orya', 'sinh', 'beng', 'arab', 'arabext', 'mymr', 'khmr'];
 
 /** Each language's own digits, besides 0–9 (the Digits setting's native; lib/regions/index.js, DIGITS). */
 export const NATIVE_SYSTEMS = {
@@ -56,7 +85,36 @@ export const NATIVE_SYSTEMS = {
   zu: [],
   ig: [],
   so: [],
-  qu: []
+  qu: [],
+  as: ['beng'],
+  'pa-Arab': ['arabext'],
+  sd: ['arab'],
+  ceb: [],
+  rw: [],
+  sn: [],
+  xh: [],
+  hy: [],
+  ku: [],
+  ckb: ['arab'],
+  ps: ['arabext'],
+  tg: [],
+  uz: [],
+  kk: [],
+  az: [],
+  my: ['mymr'],
+  km: ['khmr'],
+  om: [],
+  ln: [],
+  mg: [],
+  sq: [],
+  ff: [],
+  wo: [],
+  bm: [],
+  ak: [],
+  ti: [],
+  lg: [],
+  st: [],
+  ki: []
 };
 
 /** The date and time options the app formats with (shared/format.ts, format-pipes.ts, settings-section.ts and their callers). */
@@ -132,7 +190,7 @@ function datePattern(locale, options, names) {
 
 /** A number pattern: the text around the number, "#" for it ("US$ #", "#%"). */
 function numberPattern(locale, options) {
-  const parts = new Intl.NumberFormat(latn(locale), options).formatToParts(1234.5);
+  const parts = new Intl.NumberFormat(locale, options).formatToParts(1234.5);
   const number = new Set(['integer', 'group', 'decimal', 'fraction']);
   let text = '';
   let inNumber = false;
@@ -173,6 +231,15 @@ function numberData(locale) {
     /^\D*12.34.567(?!\d)/.test(
       digitsOf(new Intl.NumberFormat(locale, { ...options, useGrouping: true }).format(value))
     );
+  const negParts = new Intl.NumberFormat(locale, { useGrouping: false }).formatToParts(-1);
+  const minus = negParts
+    .slice(
+      0,
+      negParts.findIndex((part) => part.type === 'integer')
+    )
+    .map((part) => part.value)
+    .join('');
+  const min2 = !/\d[^\d]\d/.test(digitsOf(new Intl.NumberFormat(locale).format(1234)));
   return {
     indian: {
       decimal: indianIn({}, 1234567),
@@ -181,12 +248,24 @@ function numberData(locale) {
     },
     decimal: decimalParts.find((part) => part.type === 'decimal').value,
     group: decimalParts.find((part) => part.type === 'group').value,
+    ...(minus !== '-' && { minus }),
+    ...(min2 && { min2: true }),
     percent: numberPattern(locale, { style: 'percent' }),
     currency: Object.fromEntries(
       CURRENCIES.map((currency) => [currency, numberPattern(locale, { style: 'currency', currency })])
     )
   };
 }
+
+const sameLanguageAndScript = (resolved, locale) => {
+  try {
+    const a = new Intl.Locale(resolved).maximize();
+    const b = new Intl.Locale(locale).maximize();
+    return a.language === b.language && a.script === b.script;
+  } catch {
+    return false;
+  }
+};
 
 /** The data written for each language. */
 export function localeFallbackData() {
@@ -209,12 +288,16 @@ export function localeFallbackData() {
       const own = numberData(new Intl.Locale(locale, { numberingSystem: system }).toString());
       if (JSON.stringify(own) !== JSON.stringify(numbers.latn)) numbers[system] = own;
     }
+    const listResolved = new Intl.ListFormat(locale, { type: 'conjunction', style: 'long' }).resolvedOptions().locale;
+    const lists = sameLanguageAndScript(listResolved, locale)
+      ? Object.fromEntries(LIST_OPTIONS.map((options) => [optionsKey(options), listPattern(locale, options)]))
+      : {};
     languages[language] = {
       locale,
       numbers,
       dates,
       names,
-      lists: Object.fromEntries(LIST_OPTIONS.map((options) => [optionsKey(options), listPattern(locale, options)]))
+      lists
     };
   }
   return { digits, languages };

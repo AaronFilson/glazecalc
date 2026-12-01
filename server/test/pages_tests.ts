@@ -389,7 +389,17 @@ describe('pages in each language', () => {
     ]);
     const locales = languages.LIVE_LANGUAGES.map((code) => ogLocale(code));
     for (const locale of locales) expect(locale).to.match(/^[a-z]{2,3}_[A-Z]{2}$/);
-    expect(new Set(locales).size).to.equal(locales.length);
+    const seen = new Map<string, string[]>();
+    languages.LIVE_LANGUAGES.forEach((code, i) => {
+      const list = seen.get(locales[i]!) ?? [];
+      list.push(code);
+      seen.set(locales[i]!, list);
+    });
+    expect([...seen.entries()].filter(([, codes]) => codes.length > 1)).to.eql(
+      languages.LIVE_LANGUAGES.includes('sr') && languages.LIVE_LANGUAGES.includes('sr-Latn')
+        ? [['sr_RS', ['sr', 'sr-Latn']]]
+        : []
+    );
   });
 
   it("writes a language's part of an address as its code is written, and nothing else", () => {
@@ -427,6 +437,12 @@ describe('pages in each language', () => {
     const alone = pageHtml(HTML, '/guides', SITE, {}, ['en']);
     expect(alone).to.include('og:locale" content="en_US"');
     expect(alone).to.not.include('og:locale:alternate');
+    // Languages that share Open Graph's language_TERRITORY (Serbian in Cyrillic and Latin) name sr_RS once.
+    const serbian = pageHtml(HTML, '/sr/guides', SITE, {}, ['en', 'sr', 'sr-Latn']);
+    expect(serbian).to.include('<meta property="og:locale" content="sr_RS" />');
+    expect(serbian).to.not.include('og:locale:alternate" content="sr_RS"');
+    const englishWithSerbian = pageHtml(HTML, '/guides', SITE, {}, ['en', 'sr', 'sr-Latn']);
+    expect(englishWithSerbian.match(/og:locale:alternate" content="sr_RS"/g)).to.have.length(1);
   });
 
   it('gives a page not offered yet, and an address that is no page, no og:locale', () => {

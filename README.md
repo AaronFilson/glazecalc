@@ -5,7 +5,7 @@
 materials, colorants, firing logs and notes together in one private notebook.
 
 **[glazecalcapp.com](https://glazecalcapp.com)**: try it without an account. A free, non-commercial project by
-Aaron Filson, in 57 languages, and usable from AI assistants through its MCP server.
+Aaron Filson, in 96 languages, and usable from AI assistants through its MCP server.
 
 [![CI](https://github.com/AaronFilson/glazecalc/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/AaronFilson/glazecalc/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/AaronFilson/glazecalc/actions/workflows/codeql.yml/badge.svg?branch=master)](https://github.com/AaronFilson/glazecalc/actions/workflows/codeql.yml)
@@ -45,7 +45,7 @@ For anyone reading the code; the [highlights](#highlights) below give the detail
   and images published with an SBOM and signed SLSA build provenance.
 - **AI assistants:** an MCP server in the official MCP Registry, with its own OAuth authorization server: apps reach
   a person's records only with their consent, and, if the person chooses, an app's changes wait for their approval.
-- **Reach on a small budget:** 57 languages, right to left (RTL) included; about 11,500 public pages prerendered (SSG)
+- **Reach on a small budget:** 96 languages, right to left (RTL) included; about 19,400 public pages prerendered (SSG)
   and hydrated; offline once visited (PWA); one $13-a-month Graviton instance, with automatic rollback. A load test
   on a container that size, at full CPU, serves about 250 requests a second, with a 95th percentile of 270 ms; the
   instance runs at full CPU only while its CPU credits last.
@@ -119,7 +119,7 @@ The details, with the decisions behind them:
   refresh token rotation and resource indicators are each easy to get subtly wrong
   ([ADR 24](docs/adr/0024-authorization-server.md)); and changes from an app that wait for the person's yes, when
   they choose ([ADR 25](docs/adr/0025-confirm-before-changes.md)).
-- **A translation pipeline (i18n) for 57 languages, right to left (RTL) included:** Transloco with ICU messages and the language in the URL
+- **A translation pipeline (i18n) for 96 languages, right to left (RTL) included:** Transloco with ICU messages and the language in the URL
   ([ADR 13](docs/adr/0013-translations.md)); per-language glossaries sourced from suppliers'
   catalogues, staged reviews, blind back-translation of the safety text, and a plain notice for
   languages AI translates less well ([process](docs/translations/process)); `npm run check:i18n`
@@ -127,7 +127,7 @@ The details, with the decisions behind them:
 - **Works offline once visited, as a PWA:** Angular's service worker keeps the app, and the app keeps the
   reader's language and the guides in Cache Storage ([ADR 28](docs/adr/0028-service-worker.md)).
 - **Public pages prerendered at build (SSG)** in every language and hydrated in place (Angular hydration), with hreflang and
-  a sitemap per language under one index, about 11,500 pages, each reply compressed in Node with a
+  a sitemap per language under one index, about 19,400 pages, each reply compressed in Node with a
   fresh nonce ([ADR 16](docs/adr/0016-prerendered-public-pages.md)).
 - **Trials as real accounts:** a generated name, a placeholder email on the reserved `.invalid`
   domain so every email stays unique, conversion to an account in place (or into an existing
@@ -202,7 +202,7 @@ Every feature, as a potter meets it.
   closest materials sold there to those a recipe names, shops that sell glaze materials for 47 of
   them, the workplace limit for silica dust for 41 and food-contact limits for glazed ware for 42;
   each checked on an official or the shop's own page.
-- **Translated into 57 languages:** an official language of every country of the EU (Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, and Swedish), Japanese, Turkish, Traditional Chinese, Korean, Simplified Chinese, Thai, Vietnamese, Indonesian, Arabic and Urdu (right to left), Hindi, Bengali, Tamil, Marathi, Kannada, Telugu, Gujarati, Malayalam, Punjabi, Odia, Nepali, Sinhala, Latin American Spanish, Brazilian Portuguese, Swahili, Amharic, Afrikaans, Hausa, Yoruba, Zulu, Igbo, Somali and Quechua, each at its own addresses (`/de/recipe`).
+- **Translated into 96 languages:** an official language of every country of the EU (Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, and Swedish), Catalan, Ukrainian, Serbian (Cyrillic and Latin), Albanian, Russian, Japanese, Turkish, Traditional Chinese, Korean, Simplified Chinese, Indonesian, Vietnamese, Thai, Filipino, Cebuano, Burmese, Khmer, Arabic, Urdu, Hebrew, Persian, Dari, Pashto, Sorani Kurdish, Kurmanji Kurdish, Armenian, Azerbaijani, Tajik, Uzbek, Kazakh, Hindi, Bengali, Tamil, Marathi, Kannada, Telugu, Gujarati, Malayalam, Punjabi (Gurmukhi and Shahmukhi), Odia, Nepali, Sinhala, Assamese, Sindhi, Latin American Spanish, Brazilian Portuguese, Haitian Creole, Quechua, Afrikaans, Swahili, Amharic, Tigrinya, Oromo, Somali, Hausa, Yoruba, Igbo, Kinyarwanda, Shona, Zulu, Xhosa, Southern Sotho, Luganda, Kikuyu, Lingala, Malagasy, Fula, Wolof, Bambara, and Akan, each at its own addresses (`/de/recipe`).
 
   Translated by AI with a glossary per language from suppliers' catalogues, reviewed, and the safety text checked by translating it back; every translated page says so and links to a form to suggest a better wording.
 
