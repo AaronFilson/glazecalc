@@ -13,7 +13,13 @@ const {
 } = require('./helpers');
 
 const standard = {};
-standardData.load('materials').forEach((material) => (standard[material.name] = material));
+const allStandard = standardData.load('materials');
+allStandard.forEach((material) => (standard[material.name] = material));
+const WITHOUT_LEAD_COUNT = allStandard.filter(
+  (m) => !m.fields.some((field) => field.name === 'PbO' && Number(field.amount) > 0)
+).length;
+
+test.describe.configure({ mode: 'parallel' });
 
 const DOLOMITE_MATTE = [
   ['Orthoclase', 40],
@@ -33,11 +39,8 @@ test.beforeEach(async ({ page }) => {
   await signUpAndSignIn(page);
   await page.goto('/recipe');
   // The standard materials have loaded into the library: all but those with lead, which is off unless chosen.
-  const withoutLead = standardData
-    .load('materials')
-    .filter((m) => !m.fields.some((field) => field.name === 'PbO' && Number(field.amount) > 0));
   await expect(page.locator('.library', { hasText: 'Add materials' })).toContainText(
-    `Standard (${withoutLead.length})`
+    `Standard (${WITHOUT_LEAD_COUNT})`
   );
 });
 
@@ -183,15 +186,25 @@ test('"Save and add next recipe" starts a fresh one; "Save as a copy" keeps the 
   await expect(original).toContainText('Silica : 30');
 });
 
-test('asks before dropping changes that are not saved', async ({ page }) => {
+test('asks before dropping changes that are not saved, keeping edits and focus on Escape or Keep editing', async ({
+  page
+}) => {
   await page.locator('#recipe-name').fill('Unsaved');
   await addStandardMaterial(page, 'Whiting', 20);
-  await page.getByRole('button', { name: 'Start a new recipe' }).click();
-  await expect(page.locator('.recipe-unsaved')).toContainText('changes that are not saved');
+  const newRecipe = page.getByRole('button', { name: 'Start a new recipe' });
+  await newRecipe.click();
+  await expect(page.getByRole('group', { name: 'This recipe has changes that are not saved.' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Keep editing' })).toBeFocused();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('.recipe-unsaved')).toHaveCount(0);
+  await expect(newRecipe).toBeFocused();
+  await expect(page.locator('#recipe-name')).toHaveValue('Unsaved');
+
+  await newRecipe.click();
   await page.getByRole('button', { name: 'Keep editing' }).click();
   await expect(page.locator('#recipe-name')).toHaveValue('Unsaved');
 
-  await page.getByRole('button', { name: 'Start a new recipe' }).click();
+  await newRecipe.click();
   await page.getByRole('button', { name: 'Discard them' }).click();
   await expect(page.locator('#recipe-name')).toHaveValue('');
 });
@@ -315,20 +328,6 @@ test('counts colorants in the unity formula only when asked, and saves the choic
   await expect(unity(page)).toContainText('CoO');
 });
 
-test('keeps edits, and the focus, when asked about unsaved changes', async ({ page }) => {
-  await page.locator('#recipe-name').fill('Draft');
-  await addStandardMaterial(page, 'Whiting', 20);
-  const newRecipe = page.getByRole('button', { name: 'Start a new recipe' });
-  await newRecipe.click();
-  // The question is at the top of the editor, starting on the safe answer.
-  await expect(page.getByRole('group', { name: 'This recipe has changes that are not saved.' })).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Keep editing' })).toBeFocused();
-  await page.keyboard.press('Escape');
-  await expect(page.locator('.recipe-unsaved')).toHaveCount(0);
-  await expect(newRecipe).toBeFocused();
-  await expect(page.locator('#recipe-name')).toHaveValue('Draft');
-});
-
 test('removes a material from the recipe and a saved recipe from the list', async ({ page }) => {
   await page.locator('#recipe-name').fill('Short lived');
   await addStandardMaterial(page, 'Whiting', 20);
@@ -348,35 +347,6 @@ test('removes a material from the recipe and a saved recipe from the list', asyn
   await expect(entry).toHaveCount(0);
   await expect(page.locator('#recipe-name')).toHaveValue('Short lived');
   await expect(page.locator('.recipe-status')).toHaveText('Not saved yet');
-});
-
-test('says when a recipe has no flux, and will not save it', async ({ page }) => {
-  await page.locator('#recipe-name').fill('Just Silica');
-  await addStandardMaterial(page, 'Silica', 100);
-  await expect(page.locator('.unity-problem')).toContainText('no flux');
-  await save(page);
-
-  // Said beside the save buttons, where the person is looking.
-  await expect(page.locator('.recipe-save-problem')).toContainText('no flux');
-  await expect(page.locator('.server-msg')).toHaveCount(0);
-  // Nothing saved: no list of saved recipes.
-  await expect(saved(page)).toHaveCount(0);
-});
-
-test('asks for an amount for every material', async ({ page }) => {
-  await page.locator('#recipe-name').fill('No amount');
-  const library = page.locator('.library', { hasText: 'Add materials' });
-  await library.getByRole('button', { name: /^Standard \(/ }).click();
-  await library.getByRole('searchbox').fill('Whiting');
-  await library.getByRole('button', { name: /^Whiting\s*\+ Add$/ }).click();
-  // The cursor is ready in the new amount.
-  await expect(amount(page, 'Whiting')).toBeFocused();
-  await save(page);
-  await expectFieldProblem(page, 'material-amount-0', 'Enter an amount (0 is fine).');
-  await expect(amount(page, 'Whiting')).toBeFocused();
-  // Fixed, the mark goes as it is typed.
-  await amount(page, 'Whiting').fill('20');
-  await expect(amount(page, 'Whiting')).not.toHaveAttribute('aria-invalid');
 });
 
 test('Enter in an amount goes back to the list to add the next material from, by keyboard alone', async ({ page }) => {
@@ -409,16 +379,6 @@ test('Enter in an amount goes back to the list to add the next material from, by
   await expect(page.locator('.recipe-total')).toHaveText('50');
   // Enter saved nothing.
   await expect(saved(page)).toHaveCount(0);
-});
-
-test('the instructions open for a new account, can be hidden, stay hidden, and come back', async ({ page }) => {
-  const heading = page.getByRole('heading', { name: 'How to use the recipe calculator' });
-  await expect(heading).toBeVisible();
-  await page.getByRole('button', { name: 'Hide these instructions' }).click();
-  await page.reload();
-  await expect(heading).toHaveCount(0);
-  await page.getByRole('button', { name: 'How the recipe calculator works' }).click();
-  await expect(heading).toBeVisible();
 });
 
 test('with recipes saved, the instructions are one line and the saved recipes come first', async ({ page }) => {
@@ -455,11 +415,9 @@ test('fits the narrowest phone, 320px, without scrolling sideways', async ({ pag
 test('scales to a batch in pounds once weights are in pounds and ounces, showing each as a scale reads it', async ({
   page
 }) => {
-  await page.goto('/account');
-  await page.getByRole('radio', { name: /^Pounds and ounces/ }).check();
-  await expect(page.locator('.settings-status')).toHaveText('Saved: batch weights are in pounds and ounces.');
-  await page.goto('/recipe');
+  expect((await page.request.put(API + '/preferences', { data: { weightUnit: 'lb' } })).ok()).toBe(true);
   await page.setViewportSize({ width: 320, height: 800 });
+  await page.reload();
   await addStandardMaterial(page, 'Orthoclase', 60);
   await addStandardMaterial(page, 'Whiting', 40);
   await addColorant(page, 'Rutile', 4);

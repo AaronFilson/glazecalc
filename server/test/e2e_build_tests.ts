@@ -1,9 +1,16 @@
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
 import { markBuilt, SOURCES, staleReason, withLock } from '../../scripts/e2e-build.mjs';
 import { expect } from './support/app.ts';
+
+const require = createRequire(import.meta.url);
+const { EXPLICIT_FILES, SUITE_FILES } = require('../../e2e/suites.js') as {
+  EXPLICIT_FILES: string[];
+  SUITE_FILES: Record<string, string[]>;
+};
 
 // When the browser tests build the client again (scripts/e2e-build.mjs): a
 // build counts once its marker says it finished, and only sources changed
@@ -72,6 +79,32 @@ describe('the browser tests’ build', () => {
       expect(waitedFor).to.equal(holder.pid);
     } finally {
       holder.kill();
+    }
+  });
+
+  it('tracks prerender modes (none, partial codes, all)', () => {
+    fs.rmSync(path.join(root, 'dist', 'glazecalc', 'prerendered'), { recursive: true, force: true });
+    markBuilt(root, Date.now() - 10000, 'none');
+    expect(staleReason(root, { prerender: 'none' })).to.equal('');
+    expect(staleReason(root, { prerender: 'en,de' })).to.equal('no prerendered pages');
+    expect(staleReason(root)).to.equal('no prerendered pages');
+
+    write('dist/glazecalc/prerendered/en/index.html');
+    markBuilt(root, Date.now() - 10000, 'en,de,ja');
+    expect(staleReason(root, { prerender: 'none' })).to.equal('');
+    expect(staleReason(root, { prerender: 'de,en' })).to.equal('');
+    expect(staleReason(root, { prerender: 'en,de,tr' })).to.contain('do not cover');
+    expect(staleReason(root)).to.contain('do not cover');
+  });
+
+  it('assigns every E2E spec file to one Playwright project with no missing or duplicate names', () => {
+    const e2eDir = path.resolve(import.meta.dirname, '..', '..', 'e2e');
+    const actual = new Set(fs.readdirSync(e2eDir).filter((f) => f.endsWith('.spec.js')));
+    expect(EXPLICIT_FILES.length).to.equal(new Set(EXPLICIT_FILES).size);
+    for (const [suite, files] of Object.entries(SUITE_FILES)) {
+      for (const file of files) {
+        expect(actual.has(file), `${suite} references missing ${file}`).to.equal(true);
+      }
     }
   });
 });

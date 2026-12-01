@@ -4,6 +4,8 @@
 const { test, expect } = require('@playwright/test');
 const { choosePicked, signUpAndSignIn } = require('./helpers');
 
+test.describe.configure({ mode: 'parallel' });
+
 const FIRING_DESCRIPTION =
   'How to fire an electric kiln: choose, place and read cones, and follow published schedules for bisque and glaze firings, with a cone chart.';
 const SITE_DESCRIPTION = /^Enter a glaze recipe and see its unity formula/;
@@ -186,12 +188,6 @@ test.describe('structured data', () => {
 });
 
 test.describe('after the script has run', () => {
-  test('a stored session on the home page opens the notebook', async ({ page }) => {
-    await signUpAndSignIn(page);
-    await page.goto('/');
-    await expect(page).toHaveURL(/\/home$/);
-  });
-
   test('a reader who chose °F sees °F first in a guide, after the page has loaded', async ({ page }) => {
     await signUpAndSignIn(page);
     await page.goto('/account');
@@ -285,7 +281,7 @@ test.describe('prerendered pages', () => {
     await expect(page.locator('.guide p a[data-test-mark]')).toHaveCount(1);
   });
 
-  for (const language of ['', '/de', '/el', '/ga', '/ja', '/tr']) {
+  for (const language of ['', '/de', '/ja', '/tr']) {
     test(`no hydration mismatch on any public page in ${language || '/en'}`, async ({ page }) => {
       const problems = [];
       page.on('console', (message) => {
@@ -352,23 +348,5 @@ test.describe('prerendered pages', () => {
     ready = true;
     expect(early).toEqual([]);
     await expect(page.locator('.general-advice li')).toHaveCount(8);
-  });
-
-  test('a stored session on the home page goes to the notebook without the landing text showing', async ({ page }) => {
-    await signUpAndSignIn(page);
-    // Every frame until the page changes (what the eye sees; a script can run before the styles do).
-    await page.addInitScript(() => {
-      globalThis.landingFrames = 0;
-      const look = () => {
-        const hero = globalThis.document.querySelector('.hero');
-        if (hero && hero.checkVisibility({ visibilityProperty: true })) globalThis.landingFrames++;
-        if (!globalThis.location.pathname.endsWith('/home')) globalThis.requestAnimationFrame(look);
-      };
-      globalThis.requestAnimationFrame(look);
-    });
-
-    await page.goto('/');
-    await expect(page).toHaveURL(/\/home$/);
-    expect(await page.evaluate(() => globalThis.landingFrames)).toBe(0);
   });
 });

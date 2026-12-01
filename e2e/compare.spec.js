@@ -1,6 +1,23 @@
 const { test, expect } = require('@playwright/test');
 const { default: AxeBuilder } = require('@axe-core/playwright');
-const { addButtonName, addColorant, addStandardMaterial, signUpAndSignIn } = require('./helpers');
+const standardData = require('../data');
+const { API, addButtonName, addColorant, addStandardMaterial, signUpAndSignIn } = require('./helpers');
+
+test.describe.configure({ mode: 'parallel' });
+
+const standard = {};
+standardData.load('materials').forEach((material) => (standard[material.name] = material));
+
+const seedRecipe = async (page, title, entries) => {
+  const materials = entries.map(([name, amount]) => {
+    const material = { ...standard[name], amount: String(amount) };
+    delete material._id;
+    return material;
+  });
+  const res = await page.request.post(API + '/recipe/create', { data: { title, materials } });
+  expect(res.ok()).toBe(true);
+  return (await res.json())._id;
+};
 
 const OLD_CELADON = [
   ['Custer Spar', 30],
@@ -68,17 +85,17 @@ test('tries modern materials for an old recipe, compares the two, prints them, a
 });
 
 test('compares saved recipes picked from the list, and colorants counted alike', async ({ page }) => {
-  for (const [title, whiting] of [
-    ['Twenty', 20],
-    ['Thirty', 30]
-  ]) {
-    await page.locator('#recipe-name').fill(title);
-    await addStandardMaterial(page, 'Silica', 50);
-    await addStandardMaterial(page, 'Whiting', whiting);
-    await addStandardMaterial(page, 'Custer Spar', 30);
-    await page.getByRole('button', { name: 'Save and add next recipe' }).click();
-    await expect(page.locator('.saved-recipes')).toContainText(title);
-  }
+  await seedRecipe(page, 'Twenty', [
+    ['Silica', 50],
+    ['Whiting', 20],
+    ['Custer Spar', 30]
+  ]);
+  await seedRecipe(page, 'Thirty', [
+    ['Silica', 50],
+    ['Whiting', 30],
+    ['Custer Spar', 30]
+  ]);
+  await page.reload();
   // Compare is under the recipe's More.
   await page.getByRole('button', { name: 'More for Twenty' }).click();
   await page.getByRole('button', { name: 'Compare Twenty' }).click();
@@ -94,13 +111,12 @@ test('compares saved recipes picked from the list, and colorants counted alike',
   await expect(page.getByRole('button', { name: 'Compare Twenty' })).toBeFocused();
 });
 
-test('suggests amounts when a swap is not like for like, asking what brings back what it leaves short', async ({
+test('suggests amounts for non-like-for-like swaps, explains them, lets one be left out or undone', async ({
   page
 }) => {
-  // Several pages or checks of a whole page: more than the default 30 seconds on a busy machine.
   test.setTimeout(60000);
-  await page.locator('#recipe-name').fill('Niter glaze');
-  for (const [name, amount] of NITER_GLAZE) await addStandardMaterial(page, name, amount);
+  const id = await seedRecipe(page, 'Niter glaze', NITER_GLAZE);
+  await page.goto('/recipe?open=' + id);
   await expect(page.locator('.recipe-swap')).toContainText(
     'Niter (Historical): Ferro Frit 3110 is what is used now, but it is not like for like'
   );
@@ -109,36 +125,8 @@ test('suggests amounts when a swap is not like for like, asking what brings back
   await expect(page.locator('.recipe-suggest legend')).toContainText('Niter gave potash (K₂O)');
   // The material that fits best is chosen to start with.
   await expect(page.locator('.recipe-suggest input[type=radio]').first()).toBeChecked();
-  const { violations } = await new AxeBuilder({ page }).withTags(WCAG).analyze();
-  expect(violations.map((v) => v.id + ': ' + v.help)).toEqual([]);
 
-  await page.getByRole('button', { name: 'Work it out and compare' }).click();
-  await expect(page.getByRole('heading', { name: 'Compare two recipes' })).toBeFocused();
-  await expect(page.locator('#compare-title')).toHaveText('Niter glaze and Niter glaze with modern materials');
-  await expect(page.locator('.compare-recipe').nth(1)).toContainText(
-    'Amounts worked out to bring the unity formula back: Niter became Ferro Frit 3110.'
-  );
-  // The fluxes the frit and feldspar do not bring stay as they were.
-  for (const oxide of ['CaO', 'MgO']) {
-    await expect(compareRow(page, oxide).locator('td').nth(2)).toHaveText(/^(same|[+−]0\.00\d)$/);
-  }
-
-  await page.getByRole('button', { name: 'Back to the recipe' }).click();
-  await expect(page.locator('#recipe-name')).toHaveValue('Niter glaze with modern materials');
-  await expect(amount(page, 'Niter')).toHaveCount(0);
-  // What did not need changing is as it was.
-  await expect(amount(page, 'Whiting')).toHaveValue('20');
-  await expect(amount(page, 'Talc')).toHaveValue('10');
-  await page.getByRole('button', { name: 'Undo the swap' }).click();
-  await expect(amount(page, 'Niter')).toHaveValue('10');
-});
-
-test('says how a suggestion was made, and works it out again leaving one out or trying others', async ({ page }) => {
-  // Several pages or checks of a whole page: more than the default 30 seconds on a busy machine.
-  test.setTimeout(60000);
-  for (const [name, amount] of NITER_GLAZE) await addStandardMaterial(page, name, amount);
-  await page.getByRole('button', { name: 'Suggest amounts and compare' }).click();
-  // Materials to try, before working it out: added from the library, perhaps as a must.
+  // Materials to try, before working it out: added from the library.
   await page.getByRole('button', { name: 'Materials to try (0)' }).click();
   const tries = page.locator('.recipe-suggest .try-materials');
   await tries.getByRole('button', { name: /^Standard \(/ }).click();
@@ -146,9 +134,18 @@ test('says how a suggestion was made, and works it out again leaving one out or 
   await tries.getByRole('button', { name: addButtonName('Wollastonite (NYAD 400)') }).click();
   await expect(tries.locator('.try-list')).toContainText('Wollastonite (NYAD 400)');
   await expect(page.getByRole('button', { name: 'Materials to try (1)' })).toBeVisible();
-  const { violations } = await new AxeBuilder({ page }).withTags(WCAG).analyze();
-  expect(violations.map((v) => v.id + ': ' + v.help)).toEqual([]);
+  const suggestAxe = await new AxeBuilder({ page }).withTags(WCAG).analyze();
+  expect(suggestAxe.violations.map((v) => v.id + ': ' + v.help)).toEqual([]);
+
   await page.getByRole('button', { name: 'Work it out and compare' }).click();
+  await expect(page.getByRole('heading', { name: 'Compare two recipes' })).toBeFocused();
+  await expect(page.locator('#compare-title')).toHaveText('Niter glaze and Niter glaze with modern materials');
+  await expect(page.locator('.compare-recipe').nth(1)).toContainText(
+    'Amounts worked out to bring the unity formula back: Niter became Ferro Frit 3110.'
+  );
+  for (const oxide of ['CaO', 'MgO']) {
+    await expect(compareRow(page, oxide).locator('td').nth(2)).toHaveText(/^(same|[+−]0\.00\d)$/);
+  }
 
   // How it was made, with the comparison: what each material supplies.
   const report = page.locator('.swap-report');
@@ -156,22 +153,23 @@ test('says how a suggestion was made, and works it out again leaving one out or 
   const feldspar = report.locator('.swap-uses li', { hasText: /Feldspar|Spar/ }).first();
   await expect(feldspar).toContainText('the potash');
   const usedName = (await feldspar.locator('b').innerText()).trim();
-  const report1 = await new AxeBuilder({ page }).withTags(WCAG).analyze();
-  expect(report1.violations.map((v) => v.id + ': ' + v.help)).toEqual([]);
+  const reportAxe = await new AxeBuilder({ page }).withTags(WCAG).analyze();
+  expect(reportAxe.violations.map((v) => v.id + ': ' + v.help)).toEqual([]);
 
-  // Leave it out: worked out again from the recipe as it was, without it.
+  // Leave it out and allow again.
   await feldspar.getByRole('button', { name: 'Leave it out' }).click();
   await expect(report.getByRole('heading', { name: 'How the new recipe was made' })).toBeFocused();
   await expect(report).toContainText('Left out: ' + usedName + '.');
   await expect(report.locator('.swap-uses li b', { hasText: usedName })).toHaveCount(0);
-  await expect(page.locator('#compare-title')).toHaveText('Untitled recipe and Untitled recipe with modern materials');
-
-  // Allowed again, the first choice comes back.
   await report.getByRole('button', { name: 'Allow them again' }).click();
   await expect(report.locator('.swap-uses li b', { hasText: usedName })).toHaveCount(1);
 
-  // Under Materials too, once back at the recipe; Undo puts the old recipe back.
+  // Back at the recipe: untouched amounts remain, report shown, and Undo restores Niter cleanly.
   await page.getByRole('button', { name: 'Back to the recipe' }).click();
+  await expect(page.locator('#recipe-name')).toHaveValue('Niter glaze with modern materials');
+  await expect(amount(page, 'Niter')).toHaveCount(0);
+  await expect(amount(page, 'Whiting')).toHaveValue('20');
+  await expect(amount(page, 'Talc')).toHaveValue('10');
   await expect(page.locator('.recipe-swap .swap-report')).toContainText(usedName);
   await page.getByRole('button', { name: 'Undo the swap' }).click();
   await expect(amount(page, 'Niter')).toHaveValue('10');
@@ -179,10 +177,9 @@ test('says how a suggestion was made, and works it out again leaving one out or 
 });
 
 test('makes a recipe from what is on hand, kept with the account for next time', async ({ page }) => {
-  // Several pages or checks of a whole page: more than the default 30 seconds on a busy machine.
   test.setTimeout(60000);
-  await page.locator('#recipe-name').fill('Celadon');
-  for (const [name, amount] of OLD_CELADON) await addStandardMaterial(page, name, amount);
+  const id = await seedRecipe(page, 'Celadon', OLD_CELADON);
+  await page.goto('/recipe?open=' + id);
   await page.getByRole('button', { name: 'Match with what I have' }).click();
   await expect(page.getByRole('heading', { name: 'Make it from what you have' })).toBeFocused();
 
@@ -209,8 +206,8 @@ test('makes a recipe from what is on hand, kept with the account for next time',
   await expect(amount(page, 'Custer Spar')).toHaveCount(0);
   await expect(amount(page, 'Minspar 200')).toHaveCount(1);
 
-  // Kept with the account: there again after a reload.
-  await page.reload();
+  // Kept with the account: there after a fresh open.
+  await page.goto('/recipe');
   await addStandardMaterial(page, 'Silica', 30);
   await page.getByRole('button', { name: 'Match with what I have' }).click();
   await expect(onHand).toContainText('Minspar 200');

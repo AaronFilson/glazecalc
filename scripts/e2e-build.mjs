@@ -62,31 +62,63 @@ const newest = (file) => {
   return latest;
 };
 
-/** When the finished build in dist/ started (ms), or null when there is none. */
-const builtAt = (root) => {
+/** Normalizes E2E_PRERENDER ('all', 'none', or sorted unique comma-separated codes). */
+export const prerenderMode = (raw = '') => {
+  const trimmed = String(raw || '').trim();
+  if (!trimmed || trimmed === 'all') return 'all';
+  if (trimmed === 'none') return 'none';
+  const codes = [
+    ...new Set(
+      trimmed
+        .split(',')
+        .map((c) => c.trim())
+        .filter(Boolean)
+    )
+  ].sort();
+  return codes.length ? codes.join(',') : 'all';
+};
+
+/** When the finished build in dist/ started (ms) and what it prerendered, or null when there is none. */
+const builtInfo = (root) => {
   try {
-    const { started } = JSON.parse(fs.readFileSync(paths(root).marker, 'utf8'));
-    return typeof started === 'number' ? started : null;
+    const info = JSON.parse(fs.readFileSync(paths(root).marker, 'utf8'));
+    if (typeof info.started !== 'number') return null;
+    return { started: info.started, prerender: prerenderMode(info.prerender) };
   } catch {
     return null;
   }
 };
 
+/** Whether the previously built prerender mode covers what is requested now. */
+const prerenderCovers = (built, wanted) => {
+  if (wanted === 'none' || built === 'all') return true;
+  if (built === 'none' || wanted === 'all') return false;
+  const have = new Set(built.split(','));
+  return wanted.split(',').every((code) => have.has(code));
+};
+
 /** Why the build must run again, or '' when dist/ is up to date. */
-export const staleReason = (root = ROOT) => {
+export const staleReason = (root = ROOT, { prerender = 'all' } = {}) => {
   const { index, prerendered } = paths(root);
   if (!fs.existsSync(index)) return 'no build in dist/';
   // ng build empties dist/glazecalc first, so a build stopped partway has no marker.
-  const started = builtAt(root);
-  if (started === null) return 'no finished build in dist/';
-  if (!fs.existsSync(prerendered) || fs.readdirSync(prerendered).length === 0) return 'no prerendered pages';
-  const changed = SOURCES.find((source) => newest(path.join(root, source)) > started);
+  const built = builtInfo(root);
+  if (built === null) return 'no finished build in dist/';
+  const wanted = prerenderMode(prerender);
+  if (wanted !== 'none') {
+    if (!fs.existsSync(prerendered) || fs.readdirSync(prerendered).length === 0) return 'no prerendered pages';
+    if (!prerenderCovers(built.prerender, wanted)) return 'prerendered pages do not cover ' + wanted;
+  }
+  const changed = SOURCES.find((source) => newest(path.join(root, source)) > built.started);
   return changed ? changed + ' changed since the last build' : '';
 };
 
 /** Records that a build which started at `started` (ms) finished. */
-export const markBuilt = (root, started) =>
-  fs.writeFileSync(paths(root).marker, JSON.stringify({ started, finished: Date.now() }) + '\n');
+export const markBuilt = (root, started, prerender = 'all') =>
+  fs.writeFileSync(
+    paths(root).marker,
+    JSON.stringify({ started, finished: Date.now(), prerender: prerenderMode(prerender) }) + '\n'
+  );
 
 const sleep = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
 
@@ -149,10 +181,11 @@ const main = () => {
     console.log('Using the client build in dist/ as it is (E2E_BUILD=never).');
     return 0;
   }
+  const prerender = prerenderMode(process.env.E2E_PRERENDER);
   return withLock(
     ROOT,
     () => {
-      const reason = mode === 'always' ? 'E2E_BUILD=always' : staleReason();
+      const reason = mode === 'always' ? 'E2E_BUILD=always' : staleReason(ROOT, { prerender });
       if (!reason) {
         console.log('Using the client build in dist/ (up to date).');
         return 0;
@@ -161,13 +194,17 @@ const main = () => {
       const started = Date.now();
       fs.rmSync(paths(ROOT).marker, { force: true });
       const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm';
-      const build = spawnSync(npm, ['run', 'build'], {
+      const script = prerender === 'none' ? 'build:browser' : 'build';
+      const env =
+        prerender !== 'none' && prerender !== 'all' ? { ...process.env, PRERENDER_CODES: prerender } : process.env;
+      const build = spawnSync(npm, ['run', script], {
         cwd: ROOT,
+        env,
         stdio: 'inherit',
         shell: process.platform === 'win32'
       });
       if (build.status !== 0) return build.status ?? 1;
-      markBuilt(ROOT, started);
+      markBuilt(ROOT, started, prerender);
       return 0;
     },
     { onWait: (pid) => console.log('Waiting for the build in process ' + pid + ' to finish...') }

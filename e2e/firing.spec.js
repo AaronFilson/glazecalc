@@ -1,5 +1,11 @@
 const { test, expect } = require('@playwright/test');
+const standardData = require('../data');
 const { addStandardMaterial, signUpAndSignIn } = require('./helpers');
+
+test.describe.configure({ mode: 'parallel' });
+
+const standard = {};
+standardData.load('materials').forEach((material) => (standard[material.name] = material));
 
 // A recipe's firing (docs/adr/0021-recipe-firing.md): the claimed range and the
 // cones tested, both bands of the limits for a range across them, the
@@ -13,6 +19,21 @@ const CLEAR = [
   ['Whiting', 20],
   ['China Clay', 10]
 ];
+
+const clearMaterials = () =>
+  CLEAR.map(([name, amount]) => {
+    const material = { ...standard[name], amount: String(amount) };
+    delete material._id;
+    return material;
+  });
+
+const seedRecipe = async (page, title, firedAt) => {
+  const res = await page.request.post(API + '/recipe/create', {
+    data: { title, materials: clearMaterials(), ...(firedAt && { firedAt }) }
+  });
+  expect(res.ok()).toBe(true);
+  return (await res.json())._id;
+};
 
 const startRecipe = async (page, title) => {
   await page.goto('/recipe');
@@ -92,20 +113,19 @@ test("a shared recipe shows the author's own scale first, with an approximate co
   browser
 }) => {
   await signUpAndSignIn(page);
-  await startRecipe(page, 'Kyoto celadon');
-  await page.locator('#firing-scale').selectOption('sk');
-  await page.locator('#firing-low').selectOption('10');
-  await page.getByLabel("I've test-fired this at SK 10").check();
-  await page.locator('#firing-atmosphere-reduction').check();
-  await page.getByRole('button', { name: 'Save', exact: true }).click();
-  await page.getByRole('button', { name: 'More for Kyoto celadon' }).click();
-  await page.getByRole('button', { name: 'Share Kyoto celadon' }).click();
-  await page.getByRole('button', { name: 'Make a link' }).click();
-  const link = await page.getByLabel('The link').inputValue();
+  const id = await seedRecipe(page, 'Kyoto celadon', {
+    scale: 'sk',
+    low: '10',
+    tested: ['10'],
+    atmospheres: ['reduction']
+  });
+  const shared = await page.request.post(API + '/share/recipe/' + id, { data: {} });
+  expect(shared.ok()).toBe(true);
+  const { secret } = await shared.json();
 
   const other = await browser.newContext();
   const viewer = await other.newPage();
-  await viewer.goto(link);
+  await viewer.goto('/shared#' + secret);
   await expect(viewer.locator('h1')).toHaveText('Kyoto celadon');
   const firing = viewer.locator('.shared-firing');
   await expect(firing.locator('.shared-firing-tested')).toHaveText('Tested at SK 10');
@@ -122,13 +142,7 @@ test('firing logs link both ways: a log picks its recipes, a recipe notes each r
   page
 }) => {
   await signUpAndSignIn(page);
-  await startRecipe(page, 'Shino');
-  await page.locator('#firing-low').selectOption('5');
-  await page.getByLabel('A range').check();
-  await page.locator('#firing-high').selectOption('7');
-  await expect(page.getByLabel('cone 5', { exact: true })).not.toBeChecked();
-  await page.getByRole('button', { name: 'Save', exact: true }).click();
-  await expect(page.locator('.saved-recipe-open', { hasText: 'Shino' })).toBeVisible();
+  await seedRecipe(page, 'Shino', { scale: 'orton', range: true, low: '5', high: '7' });
 
   const made = await page.request.post(API + '/firing/create', {
     data: { title: 'Glaze firing 14', fieldsIncluded: ['Time', 'Cone'], rows: [['9:00', '6 down, 7 soft']] }
@@ -161,13 +175,11 @@ test('a linked log shows on the result card for its cone and atmosphere, beside 
   page
 }) => {
   await signUpAndSignIn(page);
-  await startRecipe(page, 'Celadon');
-  await page.locator('#firing-low').selectOption('10');
-  await page.locator('#firing-atmosphere-oxidation').check();
-  await page.locator('#firing-atmosphere-reduction').check();
-  await page.getByRole('button', { name: 'Save', exact: true }).click();
-  await expect(page.locator('.saved-recipe-open', { hasText: 'Celadon' })).toBeVisible();
-
+  const id = await seedRecipe(page, 'Celadon', {
+    scale: 'orton',
+    low: '10',
+    atmospheres: ['oxidation', 'reduction']
+  });
   const made = await page.request.post(API + '/firing/create', {
     data: {
       title: 'Gas kiln 3',
@@ -180,6 +192,7 @@ test('a linked log shows on the result card for its cone and atmosphere, beside 
   });
   expect(made.ok()).toBe(true);
 
+  await page.goto('/recipe?open=' + id);
   // Linked from the recipe: the log names cone 10 and reduction only, so it goes on that card.
   await page.locator('#firings-open').click();
   await page.locator('#firing-link-choice').selectOption({ label: 'Gas kiln 3' });
@@ -202,7 +215,10 @@ test('a linked log shows on the result card for its cone and atmosphere, beside 
 test('on a phone the firing part folds under a summary once set, and nothing runs off the screen', async ({ page }) => {
   await signUpAndSignIn(page);
   await page.setViewportSize({ width: 320, height: 800 });
-  await startRecipe(page, 'Phone firing');
+  await page.goto('/recipe');
+  await page.locator('#recipe-name').fill('Phone firing');
+  await addStandardMaterial(page, 'Whiting', 20);
+  await addStandardMaterial(page, 'Silica', 30);
   const summary = page.locator('#firing-fold > summary');
   // Empty: open, so the first thing to do is there to do.
   await expect(summary).toHaveText('Firing: not set');

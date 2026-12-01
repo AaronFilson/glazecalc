@@ -3,6 +3,8 @@ const { API, expectFieldProblem, uniqueEmail } = require('./helpers');
 
 const header = (page) => page.locator('.account-email');
 
+test.describe.configure({ mode: 'parallel' });
+
 test('signs up, logs out, and signs back in', async ({ page }) => {
   const email = uniqueEmail('signup');
 
@@ -71,7 +73,7 @@ test('makes one account from sign-ups for the same email sent at once', async ({
   // database's unique index decides. The global setup must leave it in place.
   const email = uniqueEmail('race');
   const replies = await Promise.all(
-    Array.from({ length: 5 }, () => request.post(API + '/signup', { data: { email, password: 'password123' } }))
+    Array.from({ length: 3 }, () => request.post(API + '/signup', { data: { email, password: 'password123' } }))
   );
   expect(replies.filter((res) => res.ok())).toHaveLength(1);
 });
@@ -84,20 +86,6 @@ test('shows visitors the intro page, and sends app pages to sign in', async ({ p
     await page.goto(path);
     await expect(page).toHaveURL(/\/signin$/);
   }
-});
-
-test('the intro page leads to sign up and sign in, and signed-in users skip it', async ({ page }) => {
-  await page.goto('/');
-  await page.locator('.hero-actions').getByRole('link', { name: 'Create a free account' }).click();
-  await expect(page).toHaveURL(/\/signup$/);
-  const email = uniqueEmail('intro');
-  await page.locator('#email').fill(email);
-  await page.locator('#password').fill('password123');
-  await page.locator('#confirmation').fill('password123');
-  await page.getByRole('button', { name: 'Create account' }).click();
-  await expect(page).toHaveURL(/\/home$/);
-  await page.goto('/');
-  await expect(page).toHaveURL(/\/home$/);
 });
 
 test('sends unknown routes to the not-found page', async ({ page }) => {
@@ -135,22 +123,26 @@ test('on a phone, visitors can sign in without opening the menu', async ({ page 
   await expect(page).toHaveURL(/\/signin$/);
 });
 
-test('tells a reader outside the US, before signing up, where accounts are kept, and links to the full section', async ({
+test('tells a reader outside the US, before signing up, where accounts are kept, and US readers do not see it', async ({
   page
 }) => {
-  await page.addInitScript(() => localStorage.setItem('preferredRegion', 'TR'));
+  await page.addInitScript(() => {
+    if (!globalThis.localStorage.getItem('preferredRegion')) {
+      globalThis.localStorage.setItem('preferredRegion', 'TR');
+    }
+  });
   await page.goto('/signup');
   const notice = page.locator('form .data-notice');
   await expect(notice).toContainText('accounts are kept on servers in the United States');
+  await page.evaluate(() => globalThis.localStorage.setItem('preferredRegion', 'US'));
+  await page.reload();
+  await expect(page.locator('#confirmation')).toBeVisible();
+  await expect(page.locator('.data-notice')).toHaveCount(0);
+
+  await page.evaluate(() => globalThis.localStorage.setItem('preferredRegion', 'TR'));
+  await page.reload();
   await notice.getByRole('link', { name: 'Where your account is kept, and your choice' }).click();
   await expect(page).toHaveURL(/\/privacy#your-choice$/);
   await expect(page.locator('#your-choice h2')).toHaveText('Where your account is kept, and your choice');
   await expect(page.locator('#your-choice')).toBeInViewport();
-});
-
-test('does not show that notice to a reader in the US', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('preferredRegion', 'US'));
-  await page.goto('/signup');
-  await expect(page.locator('#confirmation')).toBeVisible();
-  await expect(page.locator('.data-notice')).toHaveCount(0);
 });

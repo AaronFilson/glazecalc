@@ -1,5 +1,5 @@
 const { test, expect } = require('@playwright/test');
-const { API } = require('./helpers');
+const { API, basicAuth, signUpAndSignIn } = require('./helpers');
 
 // Round 17 offline follow-ups (core/offline-records.ts): the keep window the person chooses, "Not available
 // offline" on pages that need the server, and an account deleted elsewhere (export, then clear only when chosen).
@@ -32,42 +32,24 @@ const installed = async (page, url) => {
 const hasDatabase = (page) =>
   page.evaluate(async () => (await globalThis.indexedDB.databases()).some((db) => db.name === 'gc-records'));
 
-/** A new account, signed in on the page (keeping the copy) and in `request` too. */
-const keepingCopy = async (page, request, label) => {
-  const email = label + '-' + Date.now() + '-' + process.pid + '@test.com';
-  const res = await request.post(API + '/signup', { data: { email, password: 'password123' } });
-  expect(res.ok()).toBe(true);
+/** A signed-in browser (keeping the copy) with offline pages kept. */
+const keepingCopy = async (page, paths) => {
+  const { email } = await signUpAndSignIn(page);
   await installed(page, '/about');
-  await page.goto('/signin');
-  await page.locator('#email').fill(email);
-  await page.locator('#password').fill('password123');
-  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
-  await expect(page).toHaveURL(/\/home$/);
   await page.goto('/account');
   await page.getByLabel(SWITCH).check();
   await expect(page.getByLabel(SWITCH)).toBeChecked();
-  for (const path of ['/notes', '/trash', '/account']) {
+  for (const path of paths) {
     await page.goto(path);
     await expect(page.locator('main h1').first()).toBeVisible();
   }
-  return email;
+  return { email };
 };
 
 const dialog = (page) => page.getByRole('alertdialog');
 
-test('the keep window: forever by default, chosen per account, kept after a reload', async ({ page, request }) => {
-  await keepingCopy(page, request, 'keep');
-  const select = page.getByLabel('Remove offline data if Glazecalc is not opened for');
-  await expect(select).toHaveValue('');
-  await expect(page.locator('#offline-keep-hint')).toContainText('never in the background');
-  await select.selectOption({ label: '1 week' });
-  await expect(select).toHaveValue('7');
-  await page.reload();
-  await expect(page.getByLabel('Remove offline data if Glazecalc is not opened for')).toHaveValue('7');
-});
-
-test('offline, the Trash says it is not available offline', async ({ page, context, request }) => {
-  await keepingCopy(page, request, 'trash');
+test('offline, the Trash says it is not available offline', async ({ page, context }) => {
+  await keepingCopy(page, ['/trash']);
   await context.setOffline(true);
   await page.goto('/trash');
   await expect(page.getByText('Not available offline. Connect to the internet to see this.')).toBeVisible();
@@ -75,8 +57,10 @@ test('offline, the Trash says it is not available offline', async ({ page, conte
 });
 
 test('an account deleted elsewhere: asked, exported, and cleared only when chosen', async ({ page, request }) => {
-  await keepingCopy(page, request, 'gone');
-  // Another device deletes the account.
+  const { email } = await keepingCopy(page, ['/notes']);
+  // Another device deletes the account (separate request context so the browser keeps its cookie).
+  const signed = await request.get(API + '/signin', { headers: { authorization: basicAuth(email, 'password123') } });
+  expect(signed.ok()).toBe(true);
   const me = await (await request.get(API + '/verify')).json();
   const deleted = await request.delete(API + '/deleteuser/' + me.id, { data: { password: 'password123' } });
   expect(deleted.ok()).toBe(true);

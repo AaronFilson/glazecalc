@@ -51,11 +51,11 @@ test('picks light or dark and a palette in Settings, which hold on reload and on
 });
 
 test('prints black on white whatever the theme', async ({ page }) => {
-  await signUpAndSignIn(page);
-  expect((await page.request.put(API + '/preferences', { data: { theme: 'dark', palette: 'oxblood' } })).ok()).toBe(
-    true
-  );
-  await page.goto('/home');
+  await page.addInitScript(() => {
+    globalThis.localStorage.setItem('theme', 'dark');
+    globalThis.localStorage.setItem('palette', 'oxblood');
+  });
+  await page.goto('/about');
   await expect(html(page)).toHaveAttribute('data-theme', 'dark');
   await page.emulateMedia({ media: 'print' });
   for (const name of ['--gc-primary', '--gc-danger-text', '--gc-accent']) {

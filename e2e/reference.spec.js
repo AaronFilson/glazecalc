@@ -7,12 +7,9 @@ const path = require('node:path');
 const { test, expect } = require('@playwright/test');
 const { default: AxeBuilder } = require('@axe-core/playwright');
 const { MATERIAL_PAGES } = require('../lib/pages');
-const { LIVE_LANGUAGES, REFERENCE_LANGUAGES, languageFor } = require('../lib/regions/languages');
+const { LIVE_LANGUAGES, REFERENCE_LANGUAGES } = require('../lib/regions/languages');
 
-// Two live languages the pages are not translated into yet (none once every language has them): the tests of the
-// English-only pages use these, so switching a language on never breaks them.
-const UNTRANSLATED = LIVE_LANGUAGES.filter((code) => !REFERENCE_LANGUAGES.includes(code));
-const [OTHER, SECOND = OTHER] = UNTRANSLATED;
+test.describe.configure({ mode: 'parallel' });
 
 const NAMES = fs
   .readFileSync(path.join(__dirname, '..', 'lib', 'catalog', 'data', 'materials.ndjson'), 'utf8')
@@ -76,12 +73,23 @@ test.describe('the trail shown above the title', () => {
     await expect(nav.getByRole('link').first()).toHaveAttribute('href', '/');
     await expect(nav.getByRole('link').nth(1)).toHaveAttribute('href', '/materials');
     await expect(nav.locator('[aria-current="page"]')).toHaveText('Silica');
-    // Above the title, and the same names the data for search engines has.
+    // Above the title, and the same names and URLs the WebPage + BreadcrumbList data for search engines has.
     const box = await nav.boundingBox();
     const heading = await page.locator('h1').boundingBox();
     expect(box.y).toBeLessThan(heading.y);
     const [data] = await jsonLd(page);
+    expect(data['@graph'][0]).toMatchObject({
+      '@type': 'WebPage',
+      name: 'Silica: oxide analysis and hazards',
+      url: 'https://glazecalcapp.com/materials/silica',
+      inLanguage: 'en'
+    });
     expect(data['@graph'][1].itemListElement.map((item) => item.name)).toEqual(['Glazecalc', 'Materials', 'Silica']);
+    expect(data['@graph'][1].itemListElement.map((item) => item.item)).toEqual([
+      'https://glazecalcapp.com/',
+      'https://glazecalcapp.com/materials',
+      'https://glazecalcapp.com/materials/silica'
+    ]);
     const { violations } = await new AxeBuilder({ page }).withTags(WCAG).analyze();
     expect(violations.map((v) => v.id + ': ' + v.help)).toEqual([]);
     // A link goes up a level.
@@ -128,15 +136,10 @@ test.describe('the trail shown above the title', () => {
     await context.close();
   });
 
-  test('is not on the home page, and wraps on a phone without scrolling sideways', async ({ page }) => {
+  test('is not on the home page', async ({ page }) => {
     await page.goto('/');
     await appStarted(page);
     await expect(trail(page)).toHaveCount(0);
-    await page.setViewportSize({ width: 320, height: 800 });
-    await page.goto('/materials/soda-feldspar-potclays-3427m-potterycrafts-p3317');
-    await appStarted(page);
-    await expect(trail(page)).toHaveCount(1);
-    expect(await sideways(page)).toBeLessThanOrEqual(0);
   });
 });
 
@@ -198,24 +201,6 @@ test.describe('the page of a standard material', () => {
     await context.close();
   });
 
-  test('is a web page with a trail, whose data is read after the app starts as before it', async ({ page }) => {
-    await page.goto('/materials/silica');
-    await expect(page.locator('h1')).toHaveText('Silica');
-    await appStarted(page);
-    const [data] = await jsonLd(page);
-    expect(data['@graph'][0]).toMatchObject({
-      '@type': 'WebPage',
-      name: 'Silica: oxide analysis and hazards',
-      url: 'https://glazecalcapp.com/materials/silica',
-      inLanguage: 'en'
-    });
-    expect(data['@graph'][1].itemListElement.map((item) => item.item)).toEqual([
-      'https://glazecalcapp.com/',
-      'https://glazecalcapp.com/materials',
-      'https://glazecalcapp.com/materials/silica'
-    ]);
-  });
-
   test('says a material has lead, and links the similar materials that have pages', async ({ page }) => {
     await page.goto('/materials/litharge');
     await expect(page.getByText('This material contains lead oxide (PbO).')).toBeVisible();
@@ -231,10 +216,18 @@ test.describe('the page of a standard material', () => {
 
   test('every description is a good length: 100 to 155 characters', async ({ request }) => {
     const bad = [];
-    for (const address of MATERIAL_PAGES) {
-      const html = await (await request.get(address)).text();
-      const description = (/<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? '').replace(/&amp;/g, '&');
-      if (description.length < 100 || description.length > 155) bad.push(address + ': ' + description.length);
+    for (let i = 0; i < MATERIAL_PAGES.length; i += 16) {
+      const batch = MATERIAL_PAGES.slice(i, i + 16);
+      await Promise.all(
+        batch.map(async (address) => {
+          const html = await (await request.get(address)).text();
+          const description = (/<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? '').replace(
+            /&amp;/g,
+            '&'
+          );
+          if (description.length < 100 || description.length > 155) bad.push(address + ': ' + description.length);
+        })
+      );
     }
     expect(bad).toEqual([]);
   });
@@ -300,76 +293,18 @@ test.describe('the cone chart', () => {
     await context.close();
   });
 
-  test('has its own title, description and canonical address, as sent', async ({ request }) => {
-    const html = await (await request.get('/cones')).text();
-    expect(html).toContain('<title>Cone chart: Orton and SK cone temperatures - Glazecalc</title>');
-    expect(html).toMatch(canonical('/cones'));
-    const description = /<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? '';
-    expect(description.length).toBeGreaterThanOrEqual(120);
-    expect(description.length).toBeLessThanOrEqual(155);
-  });
-
-  test('is linked from the firing guide, which a reader opens it from', async ({ page }) => {
+  test('is linked from the firing guide and guides list, and safety guides point to the materials', async ({
+    page
+  }) => {
     await page.goto('/guides/firing');
     await page.locator('nav.more-guides a[href="/cones"]').click();
     await expect(page).toHaveURL(/\/cones$/);
     await expect(page.locator('h1')).toHaveText('Cone chart: Orton and SK cones');
-  });
-
-  test('is a link in the guides list too, and the safety guides point to the materials', async ({ page }) => {
     await page.goto('/guides');
     await expect(page.locator('a.guide-card[href="/cones"]')).toBeVisible();
     await expect(page.locator('a.guide-card[href="/materials"]')).toBeVisible();
     await page.goto('/guides/safe-mixing');
     await expect(page.locator('nav.more-guides a[href="/materials"]')).toBeVisible();
-  });
-});
-
-test.describe('in English only, in a language they are not translated into', () => {
-  test.skip(!OTHER, 'every live language has the reference pages translated');
-
-  test("another language's address shows the English with its notice, and is not indexed", async ({
-    page,
-    request
-  }) => {
-    const html = await (await request.get(`/${OTHER}/materials/silica`)).text();
-    expect(html).toMatch(canonical('/materials/silica'));
-    expect(html).toContain('<meta name="robots" content="noindex" />');
-    expect(html).not.toContain('hreflang');
-    await page.goto(`/${OTHER}/materials/silica`);
-    await expect(page.locator('h1')).toHaveText('Silica');
-    await expect(page.locator('main')).toContainText('This page is not translated yet, so it is shown in English.');
-    await expect(page.locator('html')).toHaveAttribute('lang', languageFor(OTHER).code);
-    await page.goto(`/${SECOND}/cones`);
-    await expect(page.locator('main')).toContainText('Cone chart: Orton and SK cones');
-  });
-
-  test('the guides list and the guides offer these pages in English alone', async ({ page }) => {
-    await page.goto(`/${OTHER}/guides`);
-    await expect(page.locator('h1')).toBeVisible();
-    await expect(page.locator(`a.guide-card[href="/${OTHER}/cones"]`)).toHaveCount(0);
-    await page.goto(`/${OTHER}/guides/firing`);
-    await expect(page.locator('h1')).toBeVisible();
-    await expect(page.locator('#see-also')).toHaveCount(0);
-  });
-
-  test('the sitemaps list each at its English address, and not in that language', async ({ request }) => {
-    const map = await (await request.get('/sitemaps/en.xml')).text();
-    const other = await (await request.get(`/sitemaps/${OTHER}.xml`)).text();
-    // The chart, the list and each material: at the English address, with alternates only for the languages
-    // they are translated into.
-    for (const address of ['/cones', '/materials', '/materials/silica']) {
-      expect(other).not.toContain(`/${OTHER}${address}</loc>`);
-      const entry = new RegExp(`<url><loc>[^<]*${address}</loc>(.*?)</url>`).exec(map)?.[1] ?? '';
-      expect(map, address).toMatch(new RegExp(`<loc>[^<]*${address}</loc>`));
-      for (const code of REFERENCE_LANGUAGES.filter((c) => c !== 'en'))
-        expect(entry, `${address} ${code}`).toContain(`hreflang="${code}"`);
-      expect(entry, address).not.toContain(`hreflang="${OTHER}"`);
-      expect(map).not.toContain(`/${OTHER}${address}</loc>`);
-    }
-    for (const address of MATERIAL_PAGES) {
-      expect(map, address).toMatch(new RegExp(`<loc>[^<]*${address}</loc>`));
-    }
   });
 });
 

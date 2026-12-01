@@ -1,6 +1,7 @@
 const os = require('os');
 const path = require('path');
 const { defineConfig, devices } = require('@playwright/test');
+const { EXPLICIT_FILES, SUITE_FILES } = require('./e2e/suites');
 
 // Builds the client when dist/ is out of date (scripts/e2e-build.mjs) and runs
 // the single app server (client + /api) on its own port, which the browsers of
@@ -38,9 +39,12 @@ module.exports = defineConfig({
   // E2E_WORKERS sets how many; by default half the cores.
   workers: Number(process.env.E2E_WORKERS) || process.env.E2E_WORKERS || '50%',
   retries: process.env.CI ? 1 : 0,
-  // A sharded run (CI) leaves a blob report for each shard, merged afterwards.
+  // A unit or sharded run (CI) leaves a blob report, merged afterwards.
   reporter: process.env.E2E_BLOB
-    ? [['line'], ['blob']]
+    ? [
+        ['line'],
+        ['blob', process.env.E2E_BLOB_NAME ? { fileName: 'report-' + process.env.E2E_BLOB_NAME + '.zip' } : {}]
+      ]
     : process.env.CI
       ? [['line']]
       : [['list'], ['html', { open: 'never' }]],
@@ -51,7 +55,18 @@ module.exports = defineConfig({
     serviceWorkers: 'block',
     trace: 'retain-on-failure'
   },
-  projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
+  projects: [
+    ...Object.entries(SUITE_FILES).map(([name, testMatch]) => ({
+      name,
+      testMatch,
+      use: { ...devices['Desktop Chrome'] }
+    })),
+    {
+      name: 'app',
+      testIgnore: ['live/**', ...EXPLICIT_FILES],
+      use: { ...devices['Desktop Chrome'] }
+    }
+  ],
   webServer: {
     command: 'node scripts/e2e-build.mjs && node server/main.ts',
     url: 'http://localhost:' + port + '/api/health',

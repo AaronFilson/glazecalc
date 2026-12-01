@@ -1,7 +1,9 @@
 // The Lead setting and Replace lead (docs/adr/0011-replacing-lead.md).
 const { test, expect } = require('@playwright/test');
 const { default: AxeBuilder } = require('@axe-core/playwright');
-const { addButtonName, addColorant, addStandardMaterial, signUpAndSignIn } = require('./helpers');
+const { API, addButtonName, addColorant, addStandardMaterial, signUpAndSignIn } = require('./helpers');
+
+test.describe.configure({ mode: 'parallel' });
 
 const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 const expectNoProblems = async (page, label) => {
@@ -51,6 +53,7 @@ test('lead is off until its warning is confirmed; a lead glaze is then rebuilt w
   await expect(page.getByLabel('Fired to cone')).toHaveValue('04');
   // The frit that fits best is chosen to start with.
   await expect(page.locator('#lead-base-0')).toBeChecked();
+  const base = (await page.locator('label[for="lead-base-0"]').innerText()).replace(/ \(\d+% boron.*$/, '');
   await expectNoProblems(page, 'the Replace lead question');
 
   await page.getByRole('button', { name: 'Replace lead and compare' }).click();
@@ -64,6 +67,16 @@ test('lead is off until its warning is confirmed; a lead glaze is then rebuilt w
   await expect(page.locator('.compare-recipe').nth(1)).toContainText(
     'An iron honey glaze is less warm without lead, and can turn olive.'
   );
+  // The rebuild report: base frit and clay kept fixed (no Leave it out) and expansion caution named.
+  const report = page.locator('.swap-report');
+  await expect(report).toContainText('lead-free formula for the firing');
+  await expect(report.locator('.swap-uses li', { hasText: base })).toHaveCount(1);
+  const leaveOut = (name) =>
+    report.locator('.swap-uses li', { hasText: name }).getByRole('button', { name: 'Leave it out' });
+  await expect(leaveOut(base)).toHaveCount(0);
+  await expect(leaveOut('China Clay')).toHaveCount(0);
+  await expect(report.locator('.swap-cautions')).toContainText('expansion');
+  await expectNoProblems(page, 'the rebuild report');
 
   await page.getByRole('button', { name: 'Back to the recipe' }).click();
   await expect(page.locator('#recipe-name')).toHaveValue('Honey glaze without lead');
@@ -74,10 +87,7 @@ test('lead is off until its warning is confirmed; a lead glaze is then rebuilt w
 });
 
 test('keeps the colour of a lead glaze on a lead-free base, 85 frit to 15 kaolin', async ({ page }) => {
-  await page.goto('/account');
-  await page.getByRole('radio', { name: /^On: materials with lead/ }).check();
-  await page.getByRole('button', { name: 'Turn lead on' }).click();
-  await expect(page.locator('.settings-status')).toHaveText('Saved: materials with lead can be added and suggested.');
+  expect((await page.request.put(API + '/preferences', { data: { lead: 'on' } })).ok()).toBe(true);
   await page.goto('/recipe');
   await addStandardMaterial(page, 'Lead, Red', 60);
   await addStandardMaterial(page, 'China Clay', 10);
@@ -95,30 +105,4 @@ test('keeps the colour of a lead glaze on a lead-free base, 85 frit to 15 kaolin
   await expect(amount(page, base)).toHaveValue('85');
   await expect(amount(page, 'China Clay')).toHaveValue('15');
   await expect(amount(page, 'Copper carbonate')).toHaveValue('3');
-});
-
-test('says how a lead glaze was rebuilt: the base frit and clay kept, the rest open to change', async ({ page }) => {
-  await page.goto('/account');
-  await page.getByRole('radio', { name: /^On: materials with lead/ }).check();
-  await page.getByRole('button', { name: 'Turn lead on' }).click();
-  await expect(page.locator('.settings-status')).toHaveText('Saved: materials with lead can be added and suggested.');
-  await page.goto('/recipe');
-  await addStandardMaterial(page, 'Lead, Red', 55);
-  await addStandardMaterial(page, 'China Clay', 15);
-  await addStandardMaterial(page, 'Silica', 30);
-
-  await page.getByRole('button', { name: 'Replace lead' }).click();
-  const base = (await page.locator('label[for="lead-base-0"]').innerText()).replace(/ \(\d+% boron.*$/, '');
-  await page.getByRole('button', { name: 'Replace lead and compare' }).click();
-  const report = page.locator('.swap-report');
-  await expect(report).toContainText('lead-free formula for the firing');
-  // The base frit and the clay are the app's: no Leave it out.
-  await expect(report.locator('.swap-uses li', { hasText: base })).toHaveCount(1);
-  const leaveOut = (name) =>
-    report.locator('.swap-uses li', { hasText: name }).getByRole('button', { name: 'Leave it out' });
-  await expect(leaveOut(base)).toHaveCount(0);
-  await expect(leaveOut('China Clay')).toHaveCount(0);
-  // What to watch for, in plain words.
-  await expect(report.locator('.swap-cautions')).toContainText('expansion');
-  await expectNoProblems(page, 'the rebuild report');
 });

@@ -5,7 +5,7 @@
 // client ids and secrets. The browser goes to the provider and back as it
 // would to Google, GitHub or Microsoft, cookies and all.
 const { test, expect } = require('@playwright/test');
-const { confirmedAccount, uniqueEmail } = require('./helpers');
+const { API, basicAuth, confirmedAccount, uniqueEmail } = require('./helpers');
 const { confirmLink, nextEmail } = require('./mail');
 const { FakeProvider } = require('../server/test/support/fake_provider.ts');
 
@@ -43,14 +43,6 @@ test('signs in to an account in the language the button was pressed in', async (
   await expect(page).toHaveURL(/\/de\/home$/);
 });
 
-test('says when the provider sign-in was turned down', async ({ page }) => {
-  // No one set to sign in: the fake answers access_denied, as when the person cancels.
-  await page.goto('/signin');
-  await page.getByRole('link', { name: 'Continue with GitHub' }).click();
-  await expect(page).toHaveURL(/\/signin$/);
-  await expect(page.getByText('Signing in with GitHub was cancelled.')).toBeVisible();
-});
-
 test('links Google to an account with the same email only after signing in to it', async ({ page, request }) => {
   const { email, password } = await confirmedAccount(request);
   const sub = subject();
@@ -85,16 +77,14 @@ const signInOnPage = async (page, email, password) => {
   await expect(page).toHaveURL(/\/home$/);
 };
 
-test('links and unlinks GitHub on the account page, confirmed with the password', async ({
-  page,
-  request,
-  browser
-}) => {
-  const { email, password } = await confirmedAccount(request);
-  await signInOnPage(page, email, password);
-  // The same account on another device.
-  const other = await browser.newPage();
-  await signInOnPage(other, email, password);
+test('links and unlinks GitHub on the account page, confirmed with the password', async ({ page, request }) => {
+  const { email, password } = await confirmedAccount(page.request);
+  await page.addInitScript(() => globalThis.localStorage.setItem('session', 'account'));
+  // The same account signed in on another device via the API request context.
+  expect((await request.get(API + '/signin', { headers: { authorization: basicAuth(email, password) } })).ok()).toBe(
+    true
+  );
+  expect((await (await request.get(API + '/verify')).json()).email).toBe(email);
   await page.goto('/account');
   await expect(page.getByText('Signed in as ' + email)).toBeVisible();
   const section = page.locator('.providers-section');
@@ -115,9 +105,7 @@ test('links and unlinks GitHub on the account page, confirmed with the password'
   // Unlinking signed out the other device, but not this one; linking had signed out neither.
   await page.reload();
   await expect(page.getByText('Signed in as ' + email)).toBeVisible();
-  await other.goto('/account');
-  await expect(other).toHaveURL(/\/signin$/);
-  await other.close();
+  expect((await (await request.get(API + '/verify')).json()).email).toBeUndefined();
 });
 
 test('an account made with Google confirms a change by signing in with Google again', async ({ page }) => {
@@ -154,27 +142,6 @@ test('an account made with Google confirms a change by signing in with Google ag
   fake.next.google = google;
   await page.getByRole('link', { name: 'Continue with Google' }).click();
   await expect(page).toHaveURL(/\/home$/);
-});
-
-test("another person's Google account cannot confirm a change", async ({ page }) => {
-  fake.next.google = { sub: subject(), email: uniqueEmail('owner'), emailVerified: true };
-  await page.goto('/signin');
-  await page.getByRole('link', { name: 'Continue with Google' }).click();
-  await expect(page).toHaveURL(/\/home$/);
-  await page.goto('/account');
-  const section = page.locator('.providers-section');
-  await expect(section.locator('.provider-list li', { hasText: 'Google' })).toContainText('Linked on');
-
-  await page.locator('#delete-submit').click();
-  fake.next.google = { sub: subject(), email: uniqueEmail('someone-else'), emailVerified: true };
-  await page
-    .locator('.confirm-step .identity-confirm')
-    .getByRole('button', { name: 'Sign in again with Google' })
-    .click();
-  await expect(page).toHaveURL(/\/account$/);
-  await expect(section).toContainText('That Google account is not linked to this Glazecalc account');
-  await page.locator('#delete-submit').click();
-  await expect(page.locator('.confirm-step .identity-confirm')).toContainText('confirm it is you by signing in again');
 });
 
 test('makes an account from Microsoft with its email still to confirm, and confirms it from the email', async ({

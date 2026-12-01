@@ -47,8 +47,11 @@ const [command, commandArgs] =
     ? ['wsl', [...(distro ? ['-d', distro] : []), '--', 'bash', inWsl(script), inWsl(tar), inWsl(results), ...args]]
     : ['bash', [script, tar, results, ...args]];
 
-// E2E_WORKERS and E2E_BLOB reach the tests (WSLENV carries them into WSL).
-const env = { ...process.env, WSLENV: [process.env.WSLENV, 'E2E_WORKERS', 'E2E_BLOB'].filter(Boolean).join(':') };
+// E2E_WORKERS, E2E_BLOB, E2E_BLOB_NAME and E2E_PRERENDER reach the tests (WSLENV carries them into WSL).
+const env = {
+  ...process.env,
+  WSLENV: [process.env.WSLENV, 'E2E_WORKERS', 'E2E_BLOB', 'E2E_BLOB_NAME', 'E2E_PRERENDER'].filter(Boolean).join(':')
+};
 const run = spawnSync(command, commandArgs, { stdio: 'inherit', env });
 fs.rmSync(work, { recursive: true, force: true });
 if (run.error) {

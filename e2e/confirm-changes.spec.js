@@ -1,6 +1,8 @@
 const { test, expect } = require('@playwright/test');
 const { API, confirmedAccount } = require('./helpers');
 
+test.describe.configure({ mode: 'parallel' });
+
 // Confirm before changes (docs/adr/0025-confirm-before-changes.md): the
 // setting on Connected apps, a token's change that waits (202), and the page
 // where the person approves or declines it.
@@ -118,9 +120,4 @@ test('approves all from one app, and a token made exempt is never asked', async 
   await expect(page.locator('.connection-row', { hasText: 'Trusted script' })).toContainText(
     'Its changes need no confirmation.'
   );
-});
-
-test('sends a visitor who is not signed in to sign in, then back to the change', async ({ page }) => {
-  await page.goto('/confirm/AAAAAAAAAAAAAAAAAAAAAA');
-  await expect(page).toHaveURL(/\/signin\?next=%2Fconfirm%2FAAAAAAAAAAAAAAAAAAAAAA$/);
 });

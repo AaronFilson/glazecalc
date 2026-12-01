@@ -228,20 +228,52 @@ jobs:
           retention-days: 7
 
   # In Playwright's image for its version, with its own MongoDB, exactly as
-  # npm run test:e2e:linux runs them on a developer's machine: a third of the
-  # tests on each runner, each with its share of the workers.
+  # npm run test:e2e:linux runs them on a developer's machine: broken into
+  # parallel units so every job finishes under 5 minutes. Units that do not
+  # test prerendered HTML skip prerendering (full 57-language prerendering is
+  # verified on every run by the server and docker jobs).
   e2e:
-    name: Browser tests (${{ matrix.shard }}/3)
+    name: Browser tests (${{ matrix.name }})
     runs-on: ubuntu-24.04
-    # Each shard builds, with its prerender of about 11,500 pages, before its tests.
-    timeout-minutes: 35
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3]
+        include:
+          - name: prerender
+            args: --project=prerender
+            prerender: en,de,ja,tr,th,zh-Hans,zh-Hant,ko
+            workers: '3'
+          - name: app
+            args: --project=app
+            prerender: none
+            workers: '3'
+          - name: auth
+            args: --project=auth
+            prerender: none
+            workers: '3'
+          - name: offline
+            args: --project=offline
+            prerender: none
+            workers: '2'
+          - name: a11y-i18n
+            args: --project=a11y-i18n
+            prerender: none
+            workers: '3'
+          - name: languages-1
+            args: --project=languages --shard=1/2
+            prerender: none
+            workers: '4'
+          - name: languages-2
+            args: --project=languages --shard=2/2
+            prerender: none
+            workers: '4'
     env:
-      # Each shard's report, merged into one by the job after.
+      # Each unit's report, uniquely named so merge-reports never collides.
       E2E_BLOB: '1'
+      E2E_BLOB_NAME: ${{ matrix.name }}
+      E2E_PRERENDER: ${{ matrix.prerender }}
+      E2E_WORKERS: ${{ matrix.workers }}
       # The container's npm uses the runner's npm cache, which setup-node keeps.
       E2E_NPM_CACHE: /home/runner/.npm
     steps:
@@ -273,17 +305,17 @@ jobs:
         run: docker load -i /tmp/e2e-image.tar
 
       - name: Browser tests
-        run: npm run test:e2e:linux -- --shard=${{ matrix.shard }}/3
+        run: npm run test:e2e:linux -- ${{ matrix.args }}
 
       - name: Save the test image
         if: always() && steps.image.outputs.cache-hit != 'true'
         run: docker save -o /tmp/e2e-image.tar "$(docker image ls 'glazecalc-e2e:*' --format '{{.Repository}}:{{.Tag}}' | head -1)"
 
-      - name: Keep this shard's report
+      - name: Keep this unit's report
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: blob-report-${{ matrix.shard }}
+          name: blob-report-${{ matrix.name }}
           path: test-results-linux/blob-report/
           retention-days: 7
 
@@ -291,7 +323,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: test-results-linux-${{ matrix.shard }}
+          name: test-results-linux-${{ matrix.name }}
           path: |
             test-results-linux/
             !test-results-linux/blob-report/

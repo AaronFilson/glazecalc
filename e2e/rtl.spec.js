@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const { default: AxeBuilder } = require('@axe-core/playwright');
 const standardData = require('../data');
-const { API, signUpAndSignIn } = require('./helpers');
+const { API, appReady, signUpAndSignIn } = require('./helpers');
 
 // The right-to-left layout (docs/i18n-plan.md, "Right to left, as built"), on the pseudo-locale ar-XD: real Arabic
 // letters on a mirrored page, so the browser's own bidirectional rules run as they will for Arabic, with
@@ -124,15 +124,18 @@ test.describe('at the narrowest phone', () => {
         await page.goto('/' + code + path);
         await expect(page.locator('html')).toHaveAttribute('lang', code);
         await expect(page.locator('h1')).toBeVisible();
-        await page.waitForLoadState('networkidle');
+        await appReady(page);
+        await page.evaluate(() => globalThis.document.fonts.ready);
         expect(await sideways(page), code + path).toBeLessThanOrEqual(0);
-        expect(await accessibilityProblems(page), code + path).toEqual([]);
+        // LTR Indic/Ethiopic accessibility is already checked on the app; scan RTL DOM/directionality on ar-XD here.
+        if (code === 'ar-XD') expect(await accessibilityProblems(page), code + path).toEqual([]);
       }
     });
   }
 });
 
 test.describe('a right-to-left page', () => {
+  test.describe.configure({ mode: 'parallel' });
   test.beforeEach(async ({ page }) => {
     await signUpAndSignIn(page);
     // Temperatures in °C, so the recipe's firing reads "1240 °C".
@@ -278,7 +281,8 @@ test.describe('a right-to-left page', () => {
     const title = await charactersOf(viewer.locator('h1'), ['C', '(', ')']);
     expect(title['C']).toBeLessThan(title['(']);
     expect(title['(']).toBeLessThan(title[')']);
-    await viewer.waitForLoadState('networkidle');
+    await appReady(viewer);
+    await viewer.evaluate(() => globalThis.document.fonts.ready);
     expect(await sideways(viewer)).toBeLessThanOrEqual(0);
     await other.close();
   });

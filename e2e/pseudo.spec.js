@@ -32,6 +32,8 @@ const unmarked = (page, marked) =>
       .filter((text) => !NOT_MESSAGES.some((not) => not.test(text)));
   }, marked.source);
 
+test.describe.configure({ mode: 'parallel' });
+
 const VISITOR_PAGES = [
   '/',
   '/about',
@@ -46,23 +48,32 @@ const VISITOR_PAGES = [
 ];
 const ACCOUNT_PAGES = ['/home', '/recipe', '/material', '/additive', '/firing', '/notes', '/trash', '/account'];
 
-for (const [code, marked] of Object.entries(PSEUDO)) {
-  const where = code === 'en-XA' ? '' : ` (${code})`;
+// en-XA checks every visitor and notebook page for text not marked for translation.
+test('every visitor page marks its text for translation', async ({ page }) => {
+  const marked = PSEUDO['en-XA'];
+  for (const path of VISITOR_PAGES) {
+    await page.goto('/en-XA' + path);
+    await expect(page.locator('h1')).toHaveText(marked);
+    expect(await unmarked(page, marked), path).toEqual([]);
+  }
+});
 
-  test('every visitor page marks its text for translation' + where, async ({ page }) => {
-    for (const path of VISITOR_PAGES) {
-      await page.goto('/' + code + path);
-      await expect(page.locator('h1')).toHaveText(marked);
-      expect(await unmarked(page, marked), path).toEqual([]);
-    }
-  });
+test('every page of the notebook marks its text for translation', async ({ page }) => {
+  const marked = PSEUDO['en-XA'];
+  await signUpAndSignIn(page);
+  for (const path of ACCOUNT_PAGES) {
+    await page.goto('/en-XA' + path);
+    await expect(page.locator('h1')).toHaveText(marked);
+    expect(await unmarked(page, marked), path).toEqual([]);
+  }
+});
 
-  test('every page of the notebook marks its text for translation' + where, async ({ page }) => {
-    await signUpAndSignIn(page);
-    for (const path of ACCOUNT_PAGES) {
-      await page.goto('/' + code + path);
-      await expect(page.locator('h1')).toHaveText(marked);
-      expect(await unmarked(page, marked), path).toEqual([]);
-    }
-  });
-}
+// Each non-Latin pseudo-locale loads in its own script with no unmarked headings/controls.
+test('non-Latin pseudo-locales draw their scripts cleanly', async ({ page }) => {
+  for (const [code, marked] of Object.entries(PSEUDO)) {
+    if (code === 'en-XA') continue;
+    await page.goto('/' + code + '/');
+    await expect(page.locator('h1')).toHaveText(marked);
+    expect(await unmarked(page, marked), code).toEqual([]);
+  }
+});

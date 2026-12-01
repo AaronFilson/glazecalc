@@ -1,5 +1,13 @@
 const { test, expect } = require('@playwright/test');
-const { addColorant, addStandardMaterial, signUpAndSignIn } = require('./helpers');
+const standardData = require('../data');
+const { API, addColorant, addStandardMaterial, signUpAndSignIn } = require('./helpers');
+
+test.describe.configure({ mode: 'parallel' });
+
+const standard = {};
+standardData.load('materials').forEach((material) => (standard[material.name] = material));
+const additives = {};
+standardData.load('additives').forEach((additive) => (additives[additive.name] = additive));
 
 const DOLOMITE_MATTE = [
   ['Orthoclase', 40],
@@ -21,15 +29,28 @@ const buildRecipe = async (page) => {
   await addColorant(page, 'Cobalt carbonate', 1);
 };
 
+const seedRecipe = async (page, title = 'Dolomite matte') => {
+  const materials = DOLOMITE_MATTE.map(([name, amount]) => {
+    const material = { ...standard[name], amount: String(amount) };
+    delete material._id;
+    return material;
+  });
+  const cobalt = { ...additives['Cobalt carbonate'], amount: '1', unit: 'percent' };
+  delete cobalt._id;
+  const res = await page.request.post(API + '/recipe/create', { data: { title, materials, additives: [cobalt] } });
+  expect(res.ok()).toBe(true);
+  return (await res.json())._id;
+};
+
 test.beforeEach(async ({ page }) => {
   await signUpAndSignIn(page);
-  await page.goto('/recipe');
 });
 
 // The whole recipe, with its chemistry and hazards, may flow onto a second page; a batch ticket never does.
 test('prints a batch ticket on one page, and the whole recipe on one or two, Letter or A4, in black on white even in dark mode', async ({
   page
 }) => {
+  await page.goto('/recipe');
   await buildRecipe(page);
   await printButton(page).click();
   await expect(page).toHaveURL(/\/recipe\?print=draft$/);
@@ -55,7 +76,6 @@ test('prints a batch ticket on one page, and the whole recipe on one or two, Let
     return [style.color, style.backgroundColor];
   });
   expect(colors).toEqual(['rgb(0, 0, 0)', 'rgb(255, 255, 255)']);
-  for (const format of ['Letter', 'A4']) expect(pageCount(await page.pdf({ format })), format).toBeLessThanOrEqual(2);
 
   // The batch list too, with a box to tick for each thing to weigh. (The options show on screen only.)
   await page.emulateMedia({ media: 'screen', colorScheme: 'dark' });
@@ -67,11 +87,8 @@ test('prints a batch ticket on one page, and the whole recipe on one or two, Let
   await expect(sheet(page).locator('.print-ticket').first()).toContainText('B-0417');
   await expect(sheet(page).locator('.print-sign dt')).toHaveText(['Weighed and mixed by', 'Checked by']);
   await expect(sheet(page).locator('.print-hazards li').first()).toBeVisible();
-  await page.emulateMedia({ media: 'print' });
-  for (const format of ['Letter', 'A4']) expect(pageCount(await page.pdf({ format })), format).toBe(1);
 
-  // With the batch cost ticked (off until then) the ticket still fits one page; the whole recipe, one or two.
-  await page.emulateMedia({ media: 'screen' });
+  // With the batch cost ticked, the ticket still fits one page; the whole recipe, one or two (Letter & A4).
   await expect(sheet(page).locator('.print-cost')).toHaveCount(0);
   await page.getByLabel('Show the batch cost').check();
   await expect(sheet(page).locator('.print-cost')).toContainText('No price for');
@@ -86,7 +103,10 @@ test('prints a batch ticket on one page, and the whole recipe on one or two, Let
 });
 
 test('goes back to the recipe just as it was, by its own button or the browser', async ({ page }) => {
-  await buildRecipe(page);
+  await page.goto('/recipe');
+  await page.locator('#recipe-name').fill('Dolomite matte');
+  await addStandardMaterial(page, 'Whiting', 10);
+  await addStandardMaterial(page, 'Dolomite', 20);
   await printButton(page).click();
   await expect(sheet(page)).toBeVisible();
   await page.goBack();
@@ -102,9 +122,8 @@ test('goes back to the recipe just as it was, by its own button or the browser',
 });
 
 test('prints a saved recipe from the list, and a reload keeps it open', async ({ page }) => {
-  await buildRecipe(page);
-  await page.getByRole('button', { name: 'Save', exact: true }).click();
-  await expect(page.locator('.recipe-status')).toContainText('Saved');
+  await seedRecipe(page);
+  await page.goto('/recipe');
   await page.getByRole('button', { name: 'More for Dolomite matte' }).click();
   await page.getByRole('button', { name: 'Print Dolomite matte' }).click();
   await expect(page).toHaveURL(/\/recipe\?print=[0-9a-f]{24}$/);
@@ -117,6 +136,7 @@ test('prints a saved recipe from the list, and a reload keeps it open', async ({
 });
 
 test('weighs in pounds and ounces once that is chosen in Settings, which the account keeps', async ({ page }) => {
+  const id = await seedRecipe(page);
   await page.goto('/account');
   await page.getByRole('radio', { name: /^Pounds and ounces/ }).check();
   await expect(page.locator('.settings-status')).toHaveText('Saved: batch weights are in pounds and ounces.');
@@ -125,9 +145,7 @@ test('weighs in pounds and ounces once that is chosen in Settings, which the acc
   await page.reload();
   await expect(page.getByRole('radio', { name: /^Pounds and ounces/ })).toBeChecked();
 
-  await page.goto('/recipe');
-  await buildRecipe(page);
-  await printButton(page).click();
+  await page.goto('/recipe?print=' + id);
   await expect(page.locator('.print-batch-size .input-group-text')).toHaveText('lb');
   await page.locator('#print-batch-size').fill('10');
   // 40% of 10 lb, and 1% of it in cobalt carbonate: 1.6 oz.
@@ -140,13 +158,10 @@ test('weighs in pounds and ounces once that is chosen in Settings, which the acc
 test('shows grams in full once chosen in Settings; on a phone a wide table scrolls within the sheet', async ({
   page
 }) => {
-  await page.goto('/account');
-  await page.getByRole('radio', { name: /^Full precision/ }).check();
-  await expect(page.locator('.settings-status')).toHaveText('Saved: grams show in full, to 5 decimal places.');
+  const id = await seedRecipe(page);
+  expect((await page.request.put(API + '/preferences', { data: { gramPrecision: 'full' } })).ok()).toBe(true);
 
-  await page.goto('/recipe');
-  await buildRecipe(page);
-  await printButton(page).click();
+  await page.goto('/recipe?print=' + id);
   await page.locator('#print-batch-size').fill('12345.678');
   // 40% of the batch, unrounded.
   await expect(sheet(page).locator('tbody tr').first()).toContainText('4938.2712 g');

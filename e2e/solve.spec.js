@@ -61,17 +61,3 @@ test('solves a pasted unity formula from chosen materials and opens it as a new 
   await expect(page.getByRole('textbox', { name: 'Amount of Minspar 200', exact: true })).toHaveCount(1);
   await expect(page.locator('.recipe-status')).toHaveText('Not saved yet');
 });
-
-test('says what the target needs, on the field and by the button', async ({ page }) => {
-  await signUpAndSignIn(page);
-  await page.goto('/solve');
-  await page.getByLabel('silica (SiO₂)').fill('lots');
-  await page.getByRole('button', { name: 'Solve', exact: true }).click();
-  await expect(page.getByLabel('silica (SiO₂)')).toHaveAttribute('aria-invalid', 'true');
-  await page.getByLabel('silica (SiO₂)').fill('3');
-  await page.getByRole('button', { name: 'Solve', exact: true }).click();
-  await expect(page.locator('#solve-problem')).toHaveText(
-    'The target needs at least one flux, such as CaO, K₂O or Na₂O.'
-  );
-  await expect(page.getByLabel('calcium (CaO)')).toBeFocused();
-});

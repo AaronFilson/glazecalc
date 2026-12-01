@@ -31,6 +31,10 @@
   margin-inline-end: 0.4rem;
   font-size: 0.95rem;
 }
+.layout-choice .btn {
+  white-space: normal;
+  max-width: 100%;
+}
 
 /* A, the workbench: the recipe at the start, its formula and limits beside it, in view as it scrolls. */
 .layout-workbench .workbench-side {

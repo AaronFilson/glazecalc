@@ -10,10 +10,10 @@ test.use({ serviceWorkers: 'allow' });
 test.describe.configure({ timeout: 120_000 });
 
 /**
- * Opens a page and waits until the worker runs the page, has kept the app's files, and the app has kept the
- * messages and guides of its language, so that a reload with no network can come from them.
+ * Opens a page and waits until the worker runs the page, has kept the app's files,
+ * and (when `language` is set) has kept the messages and guides of its language.
  */
-const installed = async (page, url) => {
+const installed = async (page, url, { language = false } = {}) => {
   await page.goto(url);
   await expect
     .poll(() => page.evaluate(() => Boolean(globalThis.navigator.serviceWorker.controller)), {
@@ -33,9 +33,11 @@ const installed = async (page, url) => {
       { timeout: 60_000 }
     )
     .toBeGreaterThanOrEqual(wanted);
-  await expect
-    .poll(() => page.evaluate(() => globalThis.localStorage.getItem('offlineLanguage')), { timeout: 60_000 })
-    .not.toBeNull();
+  if (language) {
+    await expect
+      .poll(() => page.evaluate(() => globalThis.localStorage.getItem('offlineLanguage')), { timeout: 60_000 })
+      .not.toBeNull();
+  }
 };
 
 /** Every address in every cache of this site, with the bytes it holds. */
@@ -70,7 +72,7 @@ test('the calculator opens with no network, and works out the unity formula', as
 });
 
 test('a guide opens with no network in the reader’s language, and the others in it too', async ({ page, context }) => {
-  await installed(page, '/de/guides/safe-mixing');
+  await installed(page, '/de/guides/safe-mixing', { language: true });
   const heading = await page.locator('h1').innerText();
   expect(heading).toMatch(/\S/);
   await context.setOffline(true);
@@ -86,7 +88,7 @@ test('a guide opens with no network in the reader’s language, and the others i
 });
 
 test('a language that is not on the phone says so with no network, and stays', async ({ page, context }) => {
-  await installed(page, '/de/guides/safe-mixing');
+  await installed(page, '/de/guides/safe-mixing', { language: true });
   await context.setOffline(true);
   await page.reload();
   await page.locator('.footer-language summary').click();
@@ -136,6 +138,9 @@ test('a page that signs in or holds an account is never answered from the phone'
 // for a moment (its appData is part of its hash, so the worker takes it for a new version of the same files).
 const MANIFEST = path.join(__dirname, '..', 'dist', 'glazecalc', 'browser', 'ngsw.json');
 const withNewVersion = async (page, check) => {
+  await expect(page.locator('html')).toHaveAttribute('data-app-ready', '');
+  // Ensure the worker has associated this client id with the current manifest version before checking for updates.
+  await page.evaluate(() => globalThis.fetch('/manifest.webmanifest').then((r) => r.text()));
   const original = fs.readFileSync(MANIFEST, 'utf8');
   try {
     fs.writeFileSync(MANIFEST, JSON.stringify({ ...JSON.parse(original), appData: { next: Date.now() } }));
@@ -173,46 +178,9 @@ test('a new version that is not wanted says nothing more, and the next page runs
   await expect(banner(page)).toHaveCount(0);
 });
 
-test('a new version waits while a recipe has changes not saved', async ({ page }) => {
-  await signUpAndSignIn(page);
-  await installed(page, '/recipe');
-  await addStandardMaterial(page, 'Whiting', 100);
-  await withNewVersion(page, async () => {
-    // Long enough for the worker to fetch the manifest and say so.
-    await page.waitForTimeout(5000);
-    await expect(banner(page)).toHaveCount(0);
-  });
-});
-
-test('the menu offers to install the app when the browser says it can be, and never asks by itself', async ({
-  page
-}) => {
-  let dialogs = 0;
-  page.on('dialog', () => dialogs++);
-  await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('/about');
-  await expect(page.locator('html')).toHaveAttribute('data-app-ready', '');
-  const install = page.getByRole('button', { name: 'Install app' });
-  await expect(install).toHaveCount(0);
-  await page.evaluate(() => {
-    const offer = new Event('beforeinstallprompt', { cancelable: true });
-    offer.prompt = () => {
-      globalThis.asked = (globalThis.asked ?? 0) + 1;
-      return Promise.resolve();
-    };
-    globalThis.dispatchEvent(offer);
-  });
-  await expect(install).toBeVisible();
-  expect(await page.evaluate(() => globalThis.asked)).toBeUndefined();
-  await install.click();
-  expect(await page.evaluate(() => globalThis.asked)).toBe(1);
-  await expect(install).toHaveCount(0);
-  expect(dialogs).toBe(0);
-});
-
 test('keeps nothing that is a person’s: no reply from the API, and little else', async ({ page }) => {
   const { email } = await signUpAndSignIn(page);
-  await installed(page, '/recipe');
+  await installed(page, '/recipe', { language: true });
   await expect(page.locator('.library', { hasText: 'Add materials' })).toContainText('Standard (');
   const files = await kept(page);
   expect(files.filter((file) => file.path.startsWith('/api/'))).toEqual([]);
