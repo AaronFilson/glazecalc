@@ -3,7 +3,7 @@ import { TestBed } from '@angular/core/testing';
 import { Meta, Title } from '@angular/platform-browser';
 import { RouterStateSnapshot } from '@angular/router';
 import { TranslocoService } from '@jsverse/transloco';
-import { TranslatedTitles } from './titles';
+import { TranslatedTitles, withDescriptionSummary } from './titles';
 
 // A page's title and description go into the head's tags, in the page's language.
 
@@ -108,5 +108,23 @@ describe('TranslatedTitles', () => {
     doc.head.querySelector('[name="description"]')!.remove();
     update('meta.guides');
     expect(doc.head.querySelector('[name="description"]')).toBeNull();
+  });
+
+  it('inserts a chemistry summary after the material name and trims parts to fit 160 characters', () => {
+    const base = "Ferro Frit 3110 in Glazecalc's standard library: its oxide analysis, unity formula and hazards.";
+    expect(withDescriptionSummary(base, 'SiO₂ 69.8%, Na₂O 15.2%, CaO 6.3%, Al₂O₃ 3.7%', 'Ferro Frit 3110')).toBe(
+      "Ferro Frit 3110 (SiO₂ 69.8%, Na₂O 15.2%, CaO 6.3%, Al₂O₃ 3.7%) in Glazecalc's standard library: its oxide analysis, unity formula and hazards."
+    );
+    const trimmed = withDescriptionSummary(
+      base,
+      'SiO₂ 69.8%, Na₂O 15.2%, CaO 6.3%, Al₂O₃ 3.7%',
+      'Ferro Frit 3110',
+      120
+    );
+    expect([...trimmed].length).toBeLessThanOrEqual(120);
+    expect(trimmed).toContain('Ferro Frit 3110 (SiO₂ 69.8%');
+    // Appends when name is not present, and falls back to base if even one part cannot fit.
+    expect(withDescriptionSummary('Oxide analysis.', 'SiO₂', 'Silica')).toBe('Oxide analysis. (SiO₂)');
+    expect(withDescriptionSummary(base, 'SiO₂ 69.8%', 'Ferro Frit 3110', 80)).toBe(base);
   });
 });

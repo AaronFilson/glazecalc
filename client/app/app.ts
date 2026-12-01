@@ -337,6 +337,7 @@ const APP_PAGES = [
         <nav [attr.aria-label]="t('footer.site')">
           <a routerLink="/about">{{ t('footer.about') }}</a>
           <a routerLink="/guides">{{ t('footer.guides') }}</a>
+          <a routerLink="/cones">{{ conesLabel(t('titles.cones')) }}</a>
           <a routerLink="/materials">{{ t('nav.materials') }}</a>
           <a routerLink="/famous-glazes">{{ withoutBrand(t('titles.famousGlazes')) }}</a>
           <a routerLink="/advice">{{ t('footer.advice') }}</a>
@@ -395,6 +396,11 @@ export class App implements OnInit {
   protected readonly languageName = languageName;
   protected readonly formatDate = formatDate;
   protected readonly withoutBrand = (title: string): string => title.replace(/ [-–] Glazecalc$/, '');
+  /** Short label for the cone chart link: the part of titles.cones before the colon (ASCII, full-width, or Ethiopic). */
+  protected readonly conesLabel = (title: string): string =>
+    this.withoutBrand(title)
+      .split(/[:：፥]/)[0]!
+      .trim();
   protected readonly menuOpen = signal(false);
 
   private readonly toggle = viewChild.required<ElementRef<HTMLElement>>('toggle');

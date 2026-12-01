@@ -77,6 +77,7 @@ export function robotsProblems(status, text, base) {
   }
   if (/^Disallow:\s*\/\s*$/m.test(text)) problems.push('production disallows /');
   if (!/^Disallow:\s*\/api\/\s*$/m.test(text)) problems.push('does not disallow /api/');
+  if (!/^Disallow:\s*\/mcp\s*$/m.test(text)) problems.push('does not disallow /mcp');
   if (!text.includes(`Sitemap: ${base}/sitemap.xml`)) problems.push(`lacks Sitemap: ${base}/sitemap.xml`);
   return problems;
 }

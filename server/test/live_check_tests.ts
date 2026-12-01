@@ -61,7 +61,8 @@ describe('the live checks', () => {
 
   it('checks each live language’s home and the English public pages, once each', () => {
     const list = pagesToCheck();
-    expect(list).to.include.members(['/', '/de/', '/guides/firing', '/signup']);
+    expect(list).to.include.members(['/', '/de/', '/guides/firing', '/cones']);
+    expect(list).not.to.include('/signup');
     expect(new Set(list).size).to.equal(list.length);
   });
 
@@ -73,6 +74,7 @@ describe('the live checks', () => {
       'utf8'
     );
     expect(robotsProblems(200, robots, prod)).to.eql([]);
+    expect(robotsProblems(200, robots.replace(/Disallow: \/mcp\r?\n/, ''), prod)).to.include('does not disallow /mcp');
     expect(robotsProblems(200, robots, stage)).to.include('staging does not disallow /');
     expect(robotsProblems(200, 'User-agent: *\nDisallow: /\n', stage)).to.eql([]);
     expect(robotsProblems(200, 'User-agent: *\nDisallow: /\n', prod)).to.include('production disallows /');

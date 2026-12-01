@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const require = createRequire(import.meta.url);
 const { PUBLIC_PAGES, prerenderLanguages } = require('../lib/pages.js');
 const languages = require('../lib/regions/languages.js');
-const { pageSources, dateKey } = require('../lib/page-dates.js');
+const { pageSources, pageHeadKeys, dateKey } = require('../lib/page-dates.js');
 
 /**
  * Files that moved, by their old names: their history before the move is theirs. The move itself changes
@@ -73,15 +73,63 @@ export function newestOf(sources, dates) {
 }
 
 /**
+ * Parses `git blame HEAD --line-porcelain` output for a Prettier-formatted i18n JSON file
+ * into a Map from `'titles.<key>'` or `'meta.<key>'` to its newest commit date (YYYY-MM-DD).
+ * @param {string} porcelain
+ * @returns {Map<string, string>}
+ */
+export function blameKeyDates(porcelain) {
+  const dates = new Map();
+  let commit = '';
+  let ts = 0;
+  let tz = '+0000';
+  let section = null;
+  for (const line of porcelain.split('\n')) {
+    const header = /^([0-9a-f]{40}) \d+ \d+/.exec(line);
+    if (header) {
+      commit = header[1];
+      ts = 0;
+      tz = '+0000';
+    } else if (line.startsWith('committer-time ')) {
+      ts = Number(line.slice(15));
+    } else if (line.startsWith('committer-tz ')) {
+      tz = line.slice(13).trim();
+    } else if (line.startsWith('\t')) {
+      const txt = line.slice(1);
+      if (/^ {2}"(titles|meta)": \{/.test(txt)) {
+        section = /^ {2}"(titles|meta)"/.exec(txt)[1];
+      } else if (/^ {2}\},?$/.test(txt)) {
+        section = null;
+      } else if (section && !/^0{40}$/.test(commit) && ts) {
+        const keyMatch = /^ {4}"([^"]+)":/.exec(txt);
+        if (keyMatch) {
+          const sign = tz[0] === '-' ? -1 : 1;
+          const offsetSec = sign * (Number(tz.slice(1, 3)) * 60 + Number(tz.slice(3, 5))) * 60;
+          const date = new Date((ts + offsetSec) * 1000).toISOString().slice(0, 10);
+          dates.set(`${section}.${keyMatch[1]}`, date);
+        }
+      }
+    }
+  }
+  return dates;
+}
+
+/**
  * Every page's date, keyed as lib/page-dates.js keeps them.
  * @param {Map<string, string>} dates
+ * @param {Map<string, string>} [headDates]  `'<code>:<titles|meta>.<key>' -> 'YYYY-MM-DD'`
  * @returns {Record<string, string>}
  */
-export function allPageDates(dates) {
+export function allPageDates(dates, headDates = new Map()) {
   const out = {};
   for (const page of PUBLIC_PAGES) {
+    const headKeys = pageHeadKeys(page);
     for (const code of prerenderLanguages(page, languages.LIVE_LANGUAGES)) {
-      const date = newestOf(pageSources(page, code), dates);
+      const candidates = [
+        newestOf(pageSources(page, code), dates),
+        ...headKeys.map((key) => headDates.get(`${code}:${key}`))
+      ];
+      const date = candidates.filter(Boolean).sort().at(-1);
       if (date) out[dateKey(code, page)] = date;
     }
   }
@@ -126,7 +174,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       throw new Error(`${dir} lacks ${from.slice(0, 7)}..${to.slice(0, 7)}: fetch it with its whole history.`);
     }
   });
-  const out = allPageDates(newestDates(bumps + '\n' + log));
+  const headDates = new Map();
+  for (const code of languages.LIVE_LANGUAGES) {
+    const porcelain = git(['blame', 'HEAD', '--line-porcelain', '--', `client/public/i18n/${code}.json`]);
+    for (const [key, date] of blameKeyDates(porcelain)) headDates.set(`${code}:${key}`, date);
+  }
+  const out = allPageDates(newestDates(bumps + '\n' + log), headDates);
   writeFileSync(fileURLToPath(new URL('../lib/page-dates.json', import.meta.url)), JSON.stringify(out) + '\n');
   console.log(`Wrote the dates of ${Object.keys(out).length} pages to lib/page-dates.json.`);
 }

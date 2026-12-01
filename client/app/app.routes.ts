@@ -15,6 +15,7 @@ import { guideText } from './pages/guides/guide-text';
 import {
   knownMaterial,
   materialDescriptionKey,
+  materialDescriptionSummaryResolver,
   materialOf,
   materialTitleParams,
   materialWords
@@ -156,7 +157,8 @@ export const routes: Routes = [
       words: materialWords,
       material: materialOf,
       titleParams: materialTitleParams,
-      description: materialDescriptionKey
+      description: materialDescriptionKey,
+      descriptionSummary: materialDescriptionSummaryResolver
     },
     loadComponent: () => import('./pages/materials/material-info-page').then((m) => m.MaterialInfoPage)
   },

@@ -25,6 +25,7 @@ import { MaterialInfoPage, analysisOf, equivalentKind, hasFlux } from './materia
 import {
   knownMaterial,
   materialDescriptionKey,
+  materialDescriptionSummary,
   materialOf,
   materialTitleParams,
   materialWords
@@ -120,9 +121,15 @@ describe("a standard material's route", () => {
     expect((await resolve<{ name: string }>(materialTitleParams, 'ferro-frit-3134')).name).toBe('Ferro Frit 3134');
     expect((await resolve<{ name: string }>(materialOf, 'silica')).name).toBe('Silica');
     expect(await resolve(materialDescriptionKey, 'silica')).toBe('meta.materialInfoLong');
+    expect(await resolve(materialDescriptionKey, 'ferro-frit-3134')).toBe('meta.materialInfo');
     expect(await resolve(materialDescriptionKey, 'natronfeldspat-lf-90-la-75-sibelco-germany')).toBe(
       'meta.materialInfo'
     );
+    expect(materialDescriptionSummary(named('Silica'))).toBe('SiO₂');
+    expect(materialDescriptionSummary(named('Whiting'))).toBe('CaCO₃');
+    expect(materialDescriptionSummary(named('Ferro Frit 3110'))).toBe('SiO₂ 69.8%, Na₂O 15.2%, CaO 6.3%, Al₂O₃ 3.7%');
+    expect(materialDescriptionSummary(named('EPK Kaolin'))).toBe('SiO₂ 45.7%, Al₂O₃ 37.4%');
+    expect(materialDescriptionSummary(named('Cornwall Stone'))).toBe('SiO₂ 8.1, Al₂O₃ 1.07, K₂O 0.36, Na₂O 0.34');
   });
 });
 
