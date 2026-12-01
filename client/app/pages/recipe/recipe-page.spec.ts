@@ -146,13 +146,15 @@ describe('RecipePage', () => {
         { ...WHITING, amount: '20.0' },
         { ...SILICA, amount: '80.0' }
       ],
-      firing: 'mid'
+      firing: 'mid',
+      firedAt: { scale: 'orton', low: '6' }
     });
     const { fixture, page } = await create();
     expect(page['title']()).toBe('Solved for a target');
     expect(page['notes']()).toBe('Made by Solve for a target.');
     expect(page['lines']().map((line: Material) => line.name)).toEqual(['Whiting', 'Silica']);
     expect(page['firing']()).toBe('mid');
+    expect(page['firedAt']()).toEqual({ scale: 'orton', low: '6' });
     expect(page['savedId']()).toBeNull();
     expect(text(fixture, '.recipe-status')).toBe('Not saved yet');
     // Taken once: the next visit starts empty.
@@ -162,6 +164,15 @@ describe('RecipePage', () => {
       'Solve for a target',
       '/solve'
     ]);
+  });
+
+  it('initializes firing band and Orton cone from ?firing= and ?cone= query params', async () => {
+    TestBed.configureTestingModule({ providers: [provideLocationMocks()] });
+    await TestBed.inject(Router).navigateByUrl('/?firing=mid&cone=6');
+    const { page } = await create();
+    expect(page['firing']()).toBe('mid');
+    expect(page['firedAt']()).toEqual({ scale: 'orton', low: '6' });
+    expect(page['unsaved']()).toBe(false);
   });
 
   it("lists the hazards of the recipe's materials from the library as it is now, and offers its cost", async () => {
