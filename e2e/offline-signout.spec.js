@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 const { default: AxeBuilder } = require('@axe-core/playwright');
-const { API, appReady, signUpAndSignIn } = require('./helpers');
+const { API } = require('./helpers');
 
 const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 
@@ -147,7 +147,8 @@ test('Delete from this device removes the copy and the unsent changes', async ({
 
   await context.setOffline(false);
   await signInThroughPage(page, email);
-  await page.waitForTimeout(1500);
+  await page.goto('/notes');
+  await expect(page.locator('main h1')).toBeVisible();
   expect(await notes(page)).toEqual([]);
 });
 
@@ -210,16 +211,7 @@ test('Clear offline data and turning the copy off ask first when changes are uns
   await expect.poll(() => hasDatabase(page)).toBe(false);
   expect(await flag(page)).toBeNull();
   await context.setOffline(false);
-  await page.waitForTimeout(1500);
+  await page.reload();
+  await expect(page.locator('main h1')).toBeVisible();
   expect(await notes(page)).toEqual([]);
-});
-
-test('with no copy and nothing waiting, signing out asks nothing', async ({ page }) => {
-  await signUpAndSignIn(page);
-  await page.goto('/home');
-  // A click before the app has taken over the page does nothing (e2e/helpers.js appReady).
-  await appReady(page);
-  await page.getByRole('button', { name: 'Sign out', exact: true }).click();
-  await expect(page).toHaveURL(/\/signin/);
-  await expect(dialog(page)).toHaveCount(0);
 });

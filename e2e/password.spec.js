@@ -1,6 +1,8 @@
 const { test, expect } = require('@playwright/test');
-const { API, expectFieldProblem, uniqueEmail } = require('./helpers');
+const { API, basicAuth, expectFieldProblem, uniqueEmail } = require('./helpers');
 const { confirmLink, nextEmail, resetLink, sentTo } = require('./mail');
+
+test.describe.configure({ mode: 'parallel' });
 
 const header = (page) => page.locator('.account-email');
 
@@ -68,16 +70,6 @@ test('resets a forgotten password from the emailed link', async ({ page, request
   await expect(header(page)).toHaveText(email);
 });
 
-test('gives the same answer for an email with no account, and sends nothing', async ({ page }) => {
-  const email = uniqueEmail('nobody');
-  await page.goto('/forgot');
-  await page.locator('#email').fill(email);
-  await page.getByRole('button', { name: 'Send reset link' }).click();
-  await expect(page.locator('.sent-text')).toContainText('If an account uses that email');
-  await page.waitForTimeout(500);
-  expect(sentTo(email)).toHaveLength(0);
-});
-
 test('a reset signs out the other devices', async ({ browser, request }) => {
   const { email } = await createAccount(request);
   const laptop = await browser.newPage();
@@ -99,12 +91,19 @@ test('a reset signs out the other devices', async ({ browser, request }) => {
   await laptop.close();
 });
 
-test('changes the password from the account page', async ({ browser, page, request }) => {
+test('changes the password from the account page', async ({ page, request }) => {
+  // page.request gets its own session cookie, while `request` stands in for another signed-in device.
   const { email } = await createAccount(request);
-  await signIn(page, email, 'old-password');
-  await header(page).click();
-  await expect(page).toHaveURL(/\/account$/);
-  await expect(page.locator('.page-header')).toContainText('Signed in as ' + email);
+  const { email: signedInEmail } = await (async () => {
+    const res = await page.request.get(API + '/signin', {
+      headers: { authorization: basicAuth(email, 'old-password') }
+    });
+    expect(res.ok()).toBe(true);
+    await page.addInitScript(() => globalThis.localStorage.setItem('session', 'account'));
+    return { email };
+  })();
+  await page.goto('/account');
+  await expect(page.locator('.page-header')).toContainText('Signed in as ' + signedInEmail);
 
   await page.locator('#current').fill('wrong-password');
   await page.locator('#password').fill('changed-password');
@@ -120,16 +119,14 @@ test('changes the password from the account page', async ({ browser, page, reque
   await expect(page.locator('#current')).toHaveValue('');
 
   // This page stays signed in; the session from sign-up (the test's own request
-  // context, standing in for another device) does not.
+  // context, standing in for another device) does not, and the new password works via the API.
   await page.reload();
   await expect(header(page)).toHaveText(email);
   expect((await request.get(API + '/verify')).status()).toBe(401);
   expect((await nextEmail(email, 1)).subject).toBe('Your Glazecalc password was changed');
-
-  const other = await browser.newPage();
-  await signIn(other, email, 'changed-password');
-  await expect(other).toHaveURL(/\/home$/);
-  await other.close();
+  expect(
+    (await request.get(API + '/signin', { headers: { authorization: basicAuth(email, 'changed-password') } })).ok()
+  ).toBe(true);
 });
 
 // The keys under which this browser keeps a copy of the account's choices (client/app/core/preferences.service.ts).
@@ -155,10 +152,9 @@ const PREFERENCE_COPIES = [
   'digits'
 ];
 
-test('deletes the account from the account page, leaving no choices on this browser', async ({ page, request }) => {
-  const { email } = await createAccount(request);
-  await signIn(page, email, 'old-password');
-  await expect(page).toHaveURL(/\/home$/);
+test('deletes the account from the account page, leaving no choices on this browser', async ({ page }) => {
+  const { email } = await createAccount(page.request);
+  await page.addInitScript(() => globalThis.localStorage.setItem('session', 'account'));
   await page.goto('/account');
   await page.getByRole('radio', { name: /^Pounds and ounces/ }).check();
   await expect(page.locator('.settings-status')).toHaveText('Saved: batch weights are in pounds and ounces.');

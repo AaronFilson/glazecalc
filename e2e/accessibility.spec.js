@@ -28,7 +28,7 @@ const STRUCTURE = Object.fromEntries(
 
 // Fails with one line per problem and the elements it was found on.
 const expectNoProblems = async (page, label) => {
-  await page.waitForLoadState('networkidle');
+  await page.evaluate(() => globalThis.document.fonts.ready);
   const { violations } = await new AxeBuilder({ page }).options({ rules: STRUCTURE }).withTags(WCAG).analyze();
   const problems = violations.map(
     (v) => `${v.id} (${v.impact}): ${v.help} at ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`

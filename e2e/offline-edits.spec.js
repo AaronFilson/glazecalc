@@ -1,6 +1,10 @@
 const { test, expect } = require('@playwright/test');
 const { default: AxeBuilder } = require('@axe-core/playwright');
-const { API, addMaterial, addStandardMaterial, signUpAndSignIn } = require('./helpers');
+const standardData = require('../data');
+const { API, addMaterial, signUpAndSignIn } = require('./helpers');
+
+const standard = {};
+standardData.load('materials').forEach((material) => (standard[material.name] = material));
 
 const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 
@@ -96,22 +100,20 @@ const addOxide = async (page, oxide, amount) => {
   await row.locator('input.oxide-amount').fill(String(amount));
 };
 
-/** A recipe saved online through the page, with the materials of a simple matte. */
+/** A recipe saved online through the API, with the materials of a simple matte. */
 const savedRecipe = async (page, title) => {
-  await page.goto('/recipe');
-  await expect(page.locator('.library', { hasText: 'Add materials' })).toContainText('Standard (');
-  await page.locator('#recipe-name').fill(title);
-  for (const [name, grams] of [
+  const materials = [
     ['Orthoclase', 40],
     ['Silica', 20],
     ['Whiting', 10]
-  ])
-    await addStandardMaterial(page, name, grams);
-  await page.getByRole('button', { name: 'Save', exact: true }).click();
-  await expect(page.locator('.recipe-status')).toContainText('Saved at');
-  const mine = (await getAll(page, 'recipe')).find((recipe) => recipe.title === title);
-  expect(mine).toBeTruthy();
-  return mine._id;
+  ].map(([name, amount]) => {
+    const material = { ...standard[name], amount: String(amount) };
+    delete material._id;
+    return material;
+  });
+  const res = await page.request.post(API + '/recipe/create', { data: { title, materials } });
+  expect(res.ok()).toBe(true);
+  return (await res.json())._id;
 };
 
 /** A signed-in browser with the copy turned on and the pages the test uses kept. */

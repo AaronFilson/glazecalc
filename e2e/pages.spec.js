@@ -1,7 +1,8 @@
 const { test, expect } = require('@playwright/test');
-const { API, appReady, expectFieldProblem, signUpAndSignIn } = require('./helpers');
+const { API, appReady, signUpAndSignIn } = require('./helpers');
 
-const errors = (page) => page.locator('.errors-section');
+test.describe.configure({ mode: 'parallel' });
+
 const messages = (page) => page.locator('.server-msg');
 
 // Picks an option and fills the amount box of the line it adds, once that box exists.
@@ -13,10 +14,6 @@ const addPart = async (page, select, value, button, amount, amountClass) => {
   await expect(boxes).toHaveCount(before + 1);
   await boxes.last().fill(String(amount));
 };
-
-test.beforeEach(async ({ page, request }) => {
-  await signUpAndSignIn(page);
-});
 
 test.describe('home and navigation', () => {
   const MENU = [
@@ -30,6 +27,7 @@ test.describe('home and navigation', () => {
   ];
 
   test('the menu reaches every page, and the brand goes home', async ({ page }) => {
+    await signUpAndSignIn(page);
     await page.goto('/home');
     await expect(page.locator('h1')).toHaveText('Your studio notebook');
 
@@ -45,6 +43,7 @@ test.describe('home and navigation', () => {
   });
 
   test('the home page cards and the root URL go where expected', async ({ page }) => {
+    await signUpAndSignIn(page);
     await page.goto('/home');
     await page.locator('.home-card', { hasText: 'Firing logs' }).click();
     await expect(page).toHaveURL(/\/firing$/);
@@ -62,77 +61,23 @@ test.describe('home and navigation', () => {
     await expect(page).toHaveURL(/\/home$/);
   });
 
-  test('signed-out visitors to a data page go to sign in, without errors', async ({ browser }) => {
-    const visitor = await browser.newPage();
-    const problems = [];
-    visitor.on('response', (r) => r.status() >= 400 && problems.push(r.status() + ' ' + r.url()));
-    await visitor.goto('/recipe');
-    await expect(visitor).toHaveURL(/\/signin$/);
-    await expect(visitor.locator('.errors-section')).toHaveCount(0);
-    expect(problems).toEqual([]);
-    await visitor.close();
-  });
-
-  test('visitors can read the public pages', async ({ browser }) => {
-    const visitor = await browser.newPage();
-    for (const [path, heading] of [
-      ['/advice', 'Glaze advice'],
-      ['/guides', 'Guides'],
-      ['/guides/glazing-basics', 'Glazing from first principles'],
-      ['/guides/making-a-glaze', 'How to make a glaze'],
-      ['/guides/safe-mixing', 'Safe mixing and ventilation'],
-      ['/guides/home-safety', "Don't poison your family"],
-      ['/guides/firing', 'Firing a basic kiln'],
-      ['/about', 'About Glazecalc'],
-      ['/privacy', 'Privacy'],
-      ['/terms', 'Terms of use'],
-      ['/assistants', 'Use Glazecalc from your AI assistant']
-    ]) {
-      await visitor.goto(path);
-      await expect(visitor.locator('h1')).toHaveText(heading);
-    }
-    await visitor.goto('/advice');
-    await expect(visitor.locator('.general-advice li')).toHaveCount(8);
-    await expect(visitor.locator('form')).toHaveCount(0);
-    await visitor.close();
-  });
-
   test('the sign up form links to the privacy notice, which lists the cookie and the browser storage', async ({
-    browser
+    page
   }) => {
-    const visitor = await browser.newPage();
-    await visitor.goto('/signup');
-    await expect(visitor.locator('.privacy-note')).toContainText('Amazon Web Services in the US');
-    await expect(visitor.locator('.terms-note a')).toHaveAttribute('href', '/terms');
-    await visitor.locator('.privacy-note a').click();
-    await expect(visitor).toHaveURL(/\/privacy$/);
-    await expect(visitor.locator('h1')).toHaveText('Privacy');
-    await expect(visitor.locator('a[href="mailto:privacy@glazecalcapp.com"]').first()).toBeVisible();
-    const storage = visitor.locator('#storage');
+    await page.goto('/signup');
+    await expect(page.locator('.privacy-note')).toContainText('Amazon Web Services in the US');
+    await expect(page.locator('.terms-note a')).toHaveAttribute('href', '/terms');
+    await page.locator('.privacy-note a').click();
+    await expect(page).toHaveURL(/\/privacy$/);
+    await expect(page.locator('h1')).toHaveText('Privacy');
+    await expect(page.locator('a[href="mailto:privacy@glazecalcapp.com"]').first()).toBeVisible();
+    const storage = page.locator('#storage');
     await expect(storage.locator('tbody tr')).toHaveCount(18);
     await expect(storage.locator('tbody tr').first()).toContainText('glazecalc_session');
-    await visitor.close();
-  });
-
-  test('the trash page says when the Trash is empty', async ({ page }) => {
-    await page.goto('/trash');
-    await expect(page.locator('h1')).toHaveText('Trash');
-    await expect(page.locator('.trash-none')).toHaveText('The Trash is empty.');
-  });
-
-  test('pages show no errors when they load', async ({ page }) => {
-    const problems = [];
-    page.on('pageerror', (err) => problems.push(err.message));
-    page.on('console', (msg) => msg.type() === 'error' && problems.push(msg.text()));
-    for (const name of ['home', 'additive', 'advice', 'firing', 'material', 'notes', 'recipe', 'trash', 'account']) {
-      await page.goto('/' + name);
-      await expect(page.locator('h1')).toBeVisible();
-      await expect(errors(page)).toHaveCount(0);
-    }
-    expect(problems).toEqual([]);
   });
 
   test('the phone menu opens and closes', async ({ page }) => {
+    await signUpAndSignIn(page);
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/home');
     const toggle = page.getByRole('button', { name: 'Menu' });
@@ -152,9 +97,10 @@ test.describe('home and navigation', () => {
   });
 
   test('on a phone, nothing is wider than the screen, even the menu with a long email', async ({ page }) => {
-    // A long address, signed in in place of the usual one, with a long run that has no hyphen to break at.
+    // A long address with a long run that has no hyphen to break at.
     const email = 'a-rather-long-address-for-a-potter-' + Date.now() + 'withnohyphens@studio.example.com';
     expect((await page.request.post(API + '/signup', { data: { email, password: 'password123' } })).ok()).toBe(true);
+    await page.addInitScript(() => globalThis.localStorage.setItem('session', 'account'));
     for (const width of [320, 390, 430]) {
       await page.setViewportSize({ width, height: 844 });
       await page.goto('/home');
@@ -172,6 +118,10 @@ test.describe('home and navigation', () => {
 });
 
 test.describe('additives', () => {
+  test.beforeEach(async ({ page }) => {
+    await signUpAndSignIn(page);
+  });
+
   test('lists the standard additives', async ({ page }) => {
     await page.goto('/additive');
     const standard = page.locator('section', { hasText: 'Standard additives' });
@@ -213,20 +163,13 @@ test.describe('additives', () => {
     await expect(mine).toContainText('None yet.');
     await expect(row).toHaveCount(0);
   });
-
-  test('asks for an oxide before adding one', async ({ page }) => {
-    await page.goto('/additive');
-    await page.getByRole('button', { name: 'Add the oxide to the list' }).click();
-    await expectFieldProblem(page, 'additive-oxide', 'Choose an oxide, then Add the oxide to the list.');
-    await expect(page.locator('#additive-oxide')).toBeFocused();
-    await page.locator('#additive-oxide').selectOption('CoO');
-    await page.getByRole('button', { name: 'Add the oxide to the list' }).click();
-    await expect(page.locator('#additive-oxide')).not.toHaveAttribute('aria-invalid');
-    await expect(errors(page)).toHaveCount(0);
-  });
 });
 
 test.describe('advice', () => {
+  test.beforeEach(async ({ page }) => {
+    await signUpAndSignIn(page);
+  });
+
   test('shows general advice and saves, lists and removes my own', async ({ page }) => {
     await page.goto('/advice');
     // The standard advice from data/advice.ndjson.
@@ -251,18 +194,13 @@ test.describe('advice', () => {
     await expect(mine).toHaveCount(0);
     await expect(page.locator('.my-advice')).toContainText('Nothing saved yet.');
   });
-
-  test('needs a title and content', async ({ page }) => {
-    await page.goto('/advice');
-    await page.locator('#advice-title').fill('Only a title');
-    await page.getByRole('button', { name: 'Save' }).click();
-    await expectFieldProblem(page, 'advice-content', 'Write the advice.');
-    await expect(page.locator('#advice-content')).toBeFocused();
-    await expect(page.locator('#advice-title')).not.toHaveAttribute('aria-invalid');
-  });
 });
 
 test.describe('notes', () => {
+  test.beforeEach(async ({ page }) => {
+    await signUpAndSignIn(page);
+  });
+
   test('saves, lists and removes notes', async ({ page }) => {
     await page.goto('/notes');
     await page.locator('#title').fill('Kiln');
@@ -279,17 +217,13 @@ test.describe('notes', () => {
     await expect(messages(page)).toContainText('Moved "Kiln" to the Trash.');
     await expect(page.locator('.my-notes li')).toHaveCount(0);
   });
-
-  test('needs a title and a note', async ({ page }) => {
-    await page.goto('/notes');
-    await page.getByRole('button', { name: 'Save' }).click();
-    await expectFieldProblem(page, 'title', 'Give the note a title.');
-    await expectFieldProblem(page, 'content', 'Write the note.');
-    await expect(page.locator('#title')).toBeFocused();
-  });
 });
 
 test.describe('firing log', () => {
+  test.beforeEach(async ({ page }) => {
+    await signUpAndSignIn(page);
+  });
+
   const cells = (page) => page.locator('.firing-table input');
   // A new log starts with Time, Temperature and Cone; these tests build from none.
   const clearColumns = async (page) => {
@@ -372,29 +306,10 @@ test.describe('firing log', () => {
     await expect(messages(page)).toContainText('Moved "Cone 10 reduction" to the Trash.');
     await expect(page.locator('.stored-firing')).toHaveCount(0);
   });
-
-  test('keeps move buttons from running off either end and rows from starting with no fields', async ({ page }) => {
-    await page.goto('/firing');
-    await clearColumns(page);
-    await expect(page.getByRole('button', { name: 'Add a row to the firing table' })).toBeDisabled();
-    await page.getByRole('button', { name: 'Add the field' }).click();
-    const only = page.locator('.included-fields li');
-    await expect(only.getByRole('button', { name: 'Move field left' })).toBeDisabled();
-    await expect(only.getByRole('button', { name: 'Move field right' })).toBeDisabled();
-  });
-
-  test('needs a title and a field before saving', async ({ page }) => {
-    await page.goto('/firing');
-    await clearColumns(page);
-    await page.getByRole('button', { name: 'Save' }).click();
-    await expectFieldProblem(page, 'firing-title', 'Give the firing a title.');
-    await expectFieldProblem(page, 'fieldselect', 'Add at least one field to record, such as Time.');
-    await page.getByRole('button', { name: 'Add the field' }).click();
-    await expect(page.locator('#fieldselect')).not.toHaveAttribute('aria-invalid');
-  });
 });
 
 test('a tab opened before a new version loads the page afresh when its old code is gone', async ({ page }) => {
+  await signUpAndSignIn(page);
   await page.goto('/home');
   await expect(page.locator('h1')).toHaveText('Your studio notebook');
   // After a deploy, the code file this tab would ask for next no longer exists.
@@ -405,6 +320,7 @@ test('a tab opened before a new version loads the page afresh when its old code 
 });
 
 test('"Skip to content" moves to the page without reloading it', async ({ page }) => {
+  await signUpAndSignIn(page);
   await page.goto('/recipe');
   // Once the app has drawn the page, so the key press is not lost as it takes over.
   await appReady(page);

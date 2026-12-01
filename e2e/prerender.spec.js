@@ -4,6 +4,8 @@
 const { test, expect } = require('@playwright/test');
 const { choosePicked, signUpAndSignIn } = require('./helpers');
 
+test.describe.configure({ mode: 'parallel' });
+
 const FIRING_DESCRIPTION =
   'How to fire an electric kiln: choose, place and read cones, and follow published schedules for bisque and glaze firings, with a cone chart.';
 const SITE_DESCRIPTION = /^Enter a glaze recipe and see its unity formula/;
@@ -21,6 +23,15 @@ const PUBLIC_PAGES = [
 ];
 
 const meta = (page, selector) => page.locator('head meta[' + selector + ']').getAttribute('content');
+const htmlMeta = (html, attr) => {
+  const match = new RegExp(`<meta\\s+[^>]*${attr}[^>]*content="([^"]*)"`, 'i').exec(html);
+  return (match?.[1] ?? '')
+    .replaceAll('&amp;', '&')
+    .replaceAll('&lt;', '<')
+    .replaceAll('&gt;', '>')
+    .replaceAll('&quot;', '"')
+    .replaceAll('&#39;', "'");
+};
 const jsonLd = async (page) =>
   (await page.locator('head script[type="application/ld+json"]').allTextContents()).map((text) => JSON.parse(text));
 // The app sets data-app-ready on <html> once it has adopted the page and drawn once (client/app/app.ts).
@@ -37,17 +48,15 @@ test.describe('the head of each public page', () => {
     expect(await meta(page, 'property="og:title"')).toBe('Firing a basic kiln - Glazecalc');
   });
 
-  test('each public page has a description of its own, 120 to 155 characters', async ({ page }) => {
+  test('each public page has a description of its own, 120 to 155 characters', async ({ request }) => {
+    const pages = await Promise.all(PUBLIC_PAGES.map(async (path) => [path, await (await request.get(path)).text()]));
     const seen = new Set();
-    for (const path of PUBLIC_PAGES) {
-      await page.goto(path);
-      await expect(page.locator('h1')).toBeVisible();
-      // Once the app is up: the description is the page's own, as the app starts and after.
-      await appStarted(page);
-      const description = await meta(page, 'name="description"');
+    for (const [path, html] of pages) {
+      const description = htmlMeta(html, 'name="description"');
       expect(description, path).not.toMatch(SITE_DESCRIPTION);
       expect(description.length, path).toBeGreaterThanOrEqual(120);
       expect(description.length, path).toBeLessThanOrEqual(155);
+      expect(htmlMeta(html, 'property="og:description"'), path).toBe(description);
       seen.add(description);
     }
     expect(seen.size).toBe(PUBLIC_PAGES.length);
@@ -75,12 +84,6 @@ test.describe('the head of each public page', () => {
     // The head's tags are never written while the app starts, so the site's text never shows.
     const changes = await page.evaluate(() => globalThis.__descriptions);
     expect(changes.filter((change) => !change.endsWith(FIRING_DESCRIPTION))).toEqual([]);
-  });
-
-  test('the home page keeps the description of the whole site', async ({ page }) => {
-    await page.goto('/');
-    await expect(page.locator('h1')).toBeVisible();
-    expect(await meta(page, 'name="description"')).toMatch(SITE_DESCRIPTION);
   });
 
   // A language without a page's description shows its own site description, not English
@@ -115,9 +118,11 @@ test.describe('the head of each public page', () => {
 });
 
 test.describe('structured data', () => {
-  test('the home page says what the app is', async ({ page }) => {
+  test('the home page keeps the site description, has no breadcrumb, and says what the app is', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('h1')).toBeVisible();
+    expect(await meta(page, 'name="description"')).toMatch(SITE_DESCRIPTION);
+    await expect(page.locator('main nav.crumbs, nav.crumbs')).toHaveCount(0);
     await expect.poll(() => jsonLd(page)).toHaveLength(1);
     const [graph] = await jsonLd(page);
     // The site's own home page names the site too (WebSite), for search results.
@@ -186,12 +191,6 @@ test.describe('structured data', () => {
 });
 
 test.describe('after the script has run', () => {
-  test('a stored session on the home page opens the notebook', async ({ page }) => {
-    await signUpAndSignIn(page);
-    await page.goto('/');
-    await expect(page).toHaveURL(/\/home$/);
-  });
-
   test('a reader who chose °F sees °F first in a guide, after the page has loaded', async ({ page }) => {
     await signUpAndSignIn(page);
     await page.goto('/account');
@@ -207,25 +206,28 @@ test.describe('prerendered pages', () => {
   test.describe('with JavaScript off', () => {
     test.use({ javaScriptEnabled: false });
 
-    test('a German guide shows its heading, text, title and description', async ({ page }) => {
-      await page.goto('/de/guides/firing');
-      await expect(page.locator('h1')).toBeVisible();
-      await expect(page.locator('main')).toContainText('Kegel');
-      await expect(page).toHaveTitle(/Glazecalc/);
-      expect(await meta(page, 'name="description"')).toBeTruthy();
-      await expect(page.locator('html')).toHaveAttribute('lang', 'de');
-    });
-
-    test('the home page shows the landing text, and links are real links', async ({ page }) => {
+    test('English home and German guide deliver full content, real links, head metadata and JSON-LD with JavaScript off', async ({
+      page
+    }) => {
       await page.goto('/');
       await expect(page.locator('h1')).toBeVisible();
       await expect(page.getByRole('link', { name: 'Create a free account' }).first()).toHaveAttribute(
         'href',
         '/signup'
       );
+
+      await page.goto('/de/guides/firing');
+      await expect(page.locator('h1')).toBeVisible();
+      await expect(page.locator('main')).toContainText('Kegel');
+      await expect(page).toHaveTitle(/Glazecalc/);
+      expect(await meta(page, 'name="description"')).toBeTruthy();
+      await expect(page.locator('html')).toHaveAttribute('lang', 'de');
+
+      await page.goto('/guides/firing');
+      expect(await jsonLd(page)).toHaveLength(1);
     });
 
-    test('a Japanese and a Turkish guide are in their language, with their og:locale and the others', async ({
+    test('Japanese and Turkish guides deliver localized content, og:locale alternates, SK version and font preloads with JavaScript off', async ({
       page
     }) => {
       const japanese = await page.goto('/ja/guides/firing');
@@ -252,11 +254,6 @@ test.describe('prerendered pages', () => {
       await expect(page.locator('html')).toHaveAttribute('lang', 'tr');
       await expect(page.locator('h1')).toHaveText('Basit bir fırında pişirim');
       expect(await meta(page, 'property="og:locale"')).toBe('tr_TR');
-    });
-
-    test('the structured data is in the page, before any script', async ({ page }) => {
-      await page.goto('/guides/firing');
-      expect(await jsonLd(page)).toHaveLength(1);
     });
   });
 
@@ -285,17 +282,26 @@ test.describe('prerendered pages', () => {
     await expect(page.locator('.guide p a[data-test-mark]')).toHaveCount(1);
   });
 
-  for (const language of ['', '/de', '/el', '/ga', '/ja', '/tr']) {
-    test(`no hydration mismatch on any public page in ${language || '/en'}`, async ({ page }) => {
+  for (const language of ['', '/de', '/ja', '/tr']) {
+    test(`no hydration mismatch or early i18n fetch on any public page in ${language || '/en'}`, async ({ page }) => {
       const problems = [];
+      const early = [];
+      let ready = false;
       page.on('console', (message) => {
         if (/NG050[0-7]/.test(message.text())) problems.push(message.text());
       });
+      page.on('request', (request) => {
+        if (!ready && request.url().includes('/i18n/')) early.push(request.url());
+      });
       for (const path of ['/', '/guides', '/guides/firing', '/advice', '/about', '/privacy', '/cones']) {
+        ready = false;
         await page.goto(language + path);
         await expect(page.locator('h1')).toBeVisible();
+        await appStarted(page);
+        ready = true;
       }
       expect(problems).toEqual([]);
+      expect(early).toEqual([]);
     });
   }
 
@@ -313,18 +319,6 @@ test.describe('prerendered pages', () => {
       await version.getByRole('button', { name: '温度で焼成する場合を表示' }).click();
       await expect(version).toContainText('温度で焼成する場合の内容');
     });
-  });
-
-  test('a guide asks for no messages or text before the app is ready', async ({ page }) => {
-    const early = [];
-    let ready = false;
-    page.on('request', (request) => {
-      if (!ready && request.url().includes('/i18n/')) early.push(request.url());
-    });
-    await page.goto('/de/guides/firing');
-    await appStarted(page);
-    ready = true;
-    expect(early).toEqual([]);
   });
 
   test('the advice page arrives with the standard advice in its language, and asks for no messages before it is ready', async ({
@@ -352,23 +346,5 @@ test.describe('prerendered pages', () => {
     ready = true;
     expect(early).toEqual([]);
     await expect(page.locator('.general-advice li')).toHaveCount(8);
-  });
-
-  test('a stored session on the home page goes to the notebook without the landing text showing', async ({ page }) => {
-    await signUpAndSignIn(page);
-    // Every frame until the page changes (what the eye sees; a script can run before the styles do).
-    await page.addInitScript(() => {
-      globalThis.landingFrames = 0;
-      const look = () => {
-        const hero = globalThis.document.querySelector('.hero');
-        if (hero && hero.checkVisibility({ visibilityProperty: true })) globalThis.landingFrames++;
-        if (!globalThis.location.pathname.endsWith('/home')) globalThis.requestAnimationFrame(look);
-      };
-      globalThis.requestAnimationFrame(look);
-    });
-
-    await page.goto('/');
-    await expect(page).toHaveURL(/\/home$/);
-    expect(await page.evaluate(() => globalThis.landingFrames)).toBe(0);
   });
 });

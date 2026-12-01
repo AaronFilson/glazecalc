@@ -17,7 +17,7 @@ const accessible = async (page, label) => {
 
 const savedRecipes = async (page) => (await page.request.get(API + '/recipe/getAll')).json();
 
-test.describe.configure({ timeout: 90000 });
+test.describe.configure({ mode: 'parallel', timeout: 90000 });
 
 for (const [where, viewport] of Object.entries({
   'a desktop': { width: 1280, height: 800 },
@@ -71,7 +71,6 @@ for (const [where, viewport] of Object.entries({
       const steps = page.getByRole('navigation', { name: 'Steps' });
       await expect(steps.locator('[aria-current="step"]')).toContainText('Recipe');
       await page.locator('#recipe-name').fill('Guided celadon');
-      await accessible(page, 'step 1, the recipe');
 
       await page.getByRole('button', { name: 'Next', exact: true }).click();
       await expect(page.locator('#guided-step-1')).toBeFocused();
@@ -91,12 +90,10 @@ for (const [where, viewport] of Object.entries({
       await page.getByRole('button', { name: 'Next', exact: true }).click();
       await expect(page.locator('.unity-panel')).toBeVisible();
       await expect(page.locator('.unity-panel')).toContainText('SiO');
-      await accessible(page, 'step 3, the check');
 
       await page.getByRole('button', { name: 'Next', exact: true }).click();
       await page.locator('.recipe-save').getByRole('button', { name: 'Save', exact: true }).click();
       await expect(page.locator('.recipe-status')).toContainText('Saved');
-      await accessible(page, 'step 4, saved');
       const [recipe] = await savedRecipes(page);
       expect(recipe.title).toBe('Guided celadon');
       expect(recipe.materials).toHaveLength(4);

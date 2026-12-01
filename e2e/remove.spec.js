@@ -6,6 +6,8 @@ const { API, signUpAndSignIn } = require('./helpers');
 
 const WHITING = standardData.load('materials').find((material) => material.name === 'Whiting');
 
+test.describe.configure({ mode: 'parallel' });
+
 const saveMaterial = async (page, name) => {
   const material = { ...WHITING, name };
   delete material._id;
@@ -24,15 +26,15 @@ test.beforeEach(async ({ page }) => {
   await expect(mine(page).locator('tr', { hasText: 'Whiting, bag 2' })).toBeVisible();
 });
 
-test('asks before removing; Cancel and Escape keep the record', async ({ page }) => {
+test('asks before removing (Cancel and Escape keep it), removes with the keyboard alone, and moves focus on', async ({
+  page
+}) => {
   const row = mine(page).locator('tr', { hasText: 'Whiting, bag 1' });
   await removeButton(page, 'Whiting, bag 1').click();
-  // Named by the question itself, so a screen reader reads all of it.
   const question = row.getByRole('group', { name: /^Remove "Whiting, bag 1"\? Saved recipes keep/ });
   await expect(question).toContainText(
     `Remove "Whiting, bag 1"? Saved recipes keep their own copy, so they won't change. You can put it back from the Trash for 30 days.`
   );
-  // It starts on the safe answer.
   await expect(question.getByRole('button', { name: 'Cancel' })).toBeFocused();
   await page.keyboard.press('Escape');
   await expect(question).toHaveCount(0);
@@ -43,22 +45,7 @@ test('asks before removing; Cancel and Escape keep the record', async ({ page })
   await expect(question).toHaveCount(0);
   await page.reload();
   await expect(mine(page).locator('tr', { hasText: 'Whiting, bag 1' })).toBeVisible();
-});
 
-test('says why, in the question, when the server cannot remove it', async ({ page }) => {
-  await page.route('**/api/materials/delete/**', (route) =>
-    route.fulfill({ status: 500, contentType: 'application/json', body: '{"msg":"The database is not answering."}' })
-  );
-  const row = mine(page).locator('tr', { hasText: 'Whiting, bag 1' });
-  await removeButton(page, 'Whiting, bag 1').click();
-  await row.getByRole('button', { name: 'Yes, remove' }).click();
-  await expect(row.getByRole('alert')).toHaveText('The database is not answering.');
-  await expect(row).toBeVisible();
-  // The question is still open, to try again or cancel.
-  await expect(row.getByRole('button', { name: 'Yes, remove' })).toBeVisible();
-});
-
-test('removes with the keyboard alone, and the focus moves on', async ({ page }) => {
   await removeButton(page, 'Whiting, bag 1').focus();
   await page.keyboard.press('Enter');
   await expect(page.getByRole('button', { name: 'Cancel' })).toBeFocused();

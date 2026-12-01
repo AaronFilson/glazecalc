@@ -392,7 +392,21 @@ if (!isMainThread) {
     }
   );
 } else if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  prerender({ build: !process.argv.includes('--no-build') }).then(
+  const rawCodes = (process.env.PRERENDER_CODES || '').trim();
+  const codes = rawCodes
+    ? rawCodes
+        .split(',')
+        .map((c) => c.trim())
+        .filter(Boolean)
+    : undefined;
+  if (codes) {
+    const unknown = codes.filter((c) => !languages.LIVE_LANGUAGES.includes(c));
+    if (unknown.length) {
+      console.error('Unknown PRERENDER_CODES: ' + unknown.join(', '));
+      process.exit(1);
+    }
+  }
+  prerender({ build: !process.argv.includes('--no-build'), ...(codes && { codes }) }).then(
     () => process.exit(0),
     (error) => {
       console.error(error instanceof Error ? error.message : error);

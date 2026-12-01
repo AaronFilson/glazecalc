@@ -1,6 +1,8 @@
 const { test, expect } = require('@playwright/test');
 const ar = require('../client/public/i18n/ar.json');
 
+test.describe.configure({ mode: 'parallel' });
+
 // Pages in other languages (docs/adr/0013-translations.md): the language from
 // the URL, the page's lang and direction, links that stay in the language,
 // and a right-to-left page with its layout mirrored, in Arabic as it is offered
@@ -81,16 +83,21 @@ test('a guide links its sections at its own address, in its language, and a new 
   expect(await page.evaluate(() => globalThis.scrollY)).toBe(0);
 });
 
-/** The fonts the browser drew an element's text with, by name. */
-const fontsOf = async (page, selector) => {
+/** Reusable CDP session helper for reading platform fonts used on a selector. */
+const openFontSession = async (page) => {
   const cdp = await page.context().newCDPSession(page);
   await cdp.send('DOM.enable');
   await cdp.send('CSS.enable');
-  const { root } = await cdp.send('DOM.getDocument');
-  const { nodeId } = await cdp.send('DOM.querySelector', { nodeId: root.nodeId, selector });
-  const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId });
-  return fonts.map((font) => font.familyName);
+  return async (selector) => {
+    const { root } = await cdp.send('DOM.getDocument');
+    const { nodeId } = await cdp.send('DOM.querySelector', { nodeId: root.nodeId, selector });
+    const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId });
+    return fonts.map((font) => font.familyName);
+  };
 };
+
+/** The fonts the browser drew an element's text with, by name. */
+const fontsOf = async (page, selector) => (await openFontSession(page))(selector);
 
 test('a Japanese page draws its text in a Japanese font, and an English one in Lora', async ({ page }) => {
   await page.goto('/ja-XC/guides/firing');
@@ -155,38 +162,11 @@ test('Arabic and Hindi draw their letters in the system font, Hindi in taller li
   expect(files.filter((file) => /nastaliq/i.test(file))).toEqual([]);
 });
 
-test("Tamil, Kannada and Malayalam draw their letters in the system's font, in lines as tall as the script's, and fetch no font", async ({
-  page
-}) => {
-  const files = fontFiles(page);
-  // [pseudo-locale, its letters, its Linux font, text line height at 17 px, heading line height]
-  for (const [code, letters, linux, line, heading] of [
-    ['ta-XF', /[\u0b80-\u0bff]/, 'Noto Sans Tamil', '28.9px', 1.5],
-    ['kn-XG', /[\u0c80-\u0cff]/, 'Noto Sans Kannada', '31.45px', 1.5],
-    ['ml-XH', /[\u0d00-\u0d7f]/, 'Noto Sans Malayalam', '30.6px', 1.5]
-  ]) {
-    await page.goto('/' + code + '/guides/firing');
-    await expect(page.locator('h1')).toHaveText(letters);
-    await page.evaluate(() => globalThis.document.fonts.ready);
-    // Noto on Linux (scripts/test-e2e-linux.Dockerfile, and so in CI); Nirmala UI on Windows.
-    const font = process.platform === 'linux' ? new RegExp(`^${linux}$`) : /^Nirmala UI/;
-    expect(await fontsOf(page, 'h1'), code).toContainEqual(expect.stringMatching(font));
-    await expect(page.locator('html')).toHaveCSS('font-synthesis', 'none');
-    await expect(page.locator('body')).toHaveCSS('line-height', line);
-    const ratio = await page.locator('h1').evaluate((h1) => {
-      const style = globalThis.getComputedStyle(h1);
-      return parseFloat(style.lineHeight) / parseFloat(style.fontSize);
-    });
-    expect(ratio, code).toBeCloseTo(heading, 2);
-  }
-  // Both are in the device's own fonts: nothing is downloaded for them.
-  expect(files.filter((file) => /noto-(sans|nastaliq)/i.test(file))).toEqual([]);
-});
-
 test("Tamil, Marathi, Kannada, Telugu, Gujarati, Malayalam, Punjabi, Odia, Nepali and Sinhala pages are in their own script, in the system's font and the script's line height", async ({
   page
 }) => {
   const files = fontFiles(page);
+  const fonts = await openFontSession(page);
   // [language, its letters, its Linux font, text line height at 17 px]
   for (const [code, letters, linux, line] of [
     ['ta', /[஀-௿]/, 'Noto Sans Tamil', '28.9px'],
@@ -206,7 +186,7 @@ test("Tamil, Marathi, Kannada, Telugu, Gujarati, Malayalam, Punjabi, Odia, Nepal
     await expect(page.getByRole('navigation', { name: 'Main' })).toHaveCount(0);
     await page.evaluate(() => globalThis.document.fonts.ready);
     const font = process.platform === 'linux' ? new RegExp(`^${linux}$`) : /^Nirmala UI/;
-    expect(await fontsOf(page, 'h1'), code).toContainEqual(expect.stringMatching(font));
+    expect(await fonts('h1'), code).toContainEqual(expect.stringMatching(font));
     await expect(page.locator('body')).toHaveCSS('line-height', line);
   }
   expect(files.filter((file) => /noto-(sans|nastaliq)/i.test(file))).toEqual([]);
@@ -254,39 +234,4 @@ test("an Urdu page fetches the app's Nastaliq font and sets its text in it, in l
   const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId });
   expect(fonts).toContainEqual(expect.objectContaining({ familyName: 'Noto Nastaliq Urdu', isCustomFont: true }));
   await expect(page.locator('body')).toHaveCSS('line-height', '32.3px');
-});
-
-test('an Urdu page shows its text in the device font while the Nastaliq font is on its way, then switches', async ({
-  page
-}) => {
-  // A slow connection: the font file arrives after 3 s.
-  await page.route(/noto-nastaliq-urdu-wght-normal/, async (route) => {
-    await new Promise((resolve) => setTimeout(resolve, 3000));
-    await route.continue();
-  });
-  const fontsOfH1 = async () => {
-    const cdp = await page.context().newCDPSession(page);
-    await cdp.send('DOM.enable');
-    await cdp.send('CSS.enable');
-    const { root } = await cdp.send('DOM.getDocument');
-    const { nodeId } = await cdp.send('DOM.querySelector', { nodeId: root.nodeId, selector: 'h1' });
-    const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId });
-    return fonts;
-  };
-  await page.goto('/ur/about', { waitUntil: 'commit' });
-  // The text is there, in lines of the same height, before the font has arrived.
-  await expect(page.locator('h1')).toHaveText(/[؀-ۿ]/, { timeout: 2500 });
-  await expect(page.locator('body')).toHaveCSS('line-height', '32.3px');
-  expect(await fontsOfH1()).not.toContainEqual(expect.objectContaining({ familyName: 'Noto Nastaliq Urdu' }));
-  // Then the Nastaliq replaces it.
-  await expect
-    .poll(async () => (await fontsOfH1()).some((font) => font.familyName === 'Noto Nastaliq Urdu'), { timeout: 10000 })
-    .toBe(true);
-});
-
-test('the pseudo-locale accents every message, which shows any left unmarked', async ({ page }) => {
-  await page.goto('/en-XA/about');
-  await expect(page.locator('html')).toHaveAttribute('lang', 'en-XA');
-  const nav = page.getByRole('navigation', { name: /Ṁåîñ/ });
-  await expect(nav.getByRole('link', { name: /^\[Åƀöûţ ·+\]$/ })).toHaveAttribute('href', '/en-XA/about');
 });

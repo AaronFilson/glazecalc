@@ -5,6 +5,8 @@ const { confirmLink, nextEmail } = require('./mail');
 const header = (page) => page.locator('.account-email');
 const DAY = 24 * 60 * 60;
 
+test.describe.configure({ mode: 'parallel' });
+
 const signInOnPage = async (page, email, password, keep = false) => {
   await page.goto('/signin');
   await page.locator('#email').fill(email);
@@ -77,28 +79,25 @@ test('changes the email only when the link sent to the new address is opened', a
   await expect(header(page)).toHaveText(moved);
 });
 
-test('signs out on every device from the account page', async ({ page, browser }) => {
+test('signs out on every device from the account page', async ({ page, request }) => {
   const email = uniqueEmail('everywhere');
   await page.request.post(API + '/signup', { data: { email, password: 'password123' } });
   await page.addInitScript(() => globalThis.localStorage.setItem('session', 'account'));
-  const other = await browser.newPage();
-  await signInOnPage(other, email, 'password123');
+  const basic = 'Basic ' + Buffer.from(email + ':password123').toString('base64');
+  expect((await request.get(API + '/signin', { headers: { authorization: basic } })).ok()).toBe(true);
+  expect((await (await request.get(API + '/verify')).json()).email).toBe(email);
 
   await page.goto('/account');
   await page.getByRole('button', { name: 'Sign out everywhere' }).click();
   await expect(page).toHaveURL(/\/signin$/);
 
-  await other.reload();
-  await expect(other).toHaveURL(/\/signin$/);
-  await other.close();
+  expect((await (await request.get(API + '/verify')).json()).email).toBeUndefined();
 });
 
 test('keeps the sign-in past the browser session only when asked', async ({ page }) => {
   const email = uniqueEmail('keep');
   await page.request.post(API + '/signup', { data: { email, password: 'password123' } });
 
-  await page.goto('/signin');
-  await expect(page.getByLabel('Keep me signed in on this device')).not.toBeChecked();
   await signInOnPage(page, email, 'password123');
   // A session cookie has no expiry date (Playwright shows it as -1).
   expect((await sessionCookie(page.context())).expires).toBe(-1);

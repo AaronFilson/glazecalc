@@ -73,7 +73,8 @@ echo "Installing packages and running the browser tests on Linux..."
 status=0
 docker run --rm --init --name "$RUN-tests" --network "$RUN" -v "$WORK":/app -v "${E2E_NPM_CACHE:-glazecalc-npm-cache}":/root/.npm -w /app \
   -e TINI_KILL_PROCESS_GROUP=1 -e CI=true -e E2E_MONGO_URI="mongodb://$RUN-mongo/glazecalc_e2e" \
-  -e E2E_WORKERS="${E2E_WORKERS:-}" -e E2E_BLOB="${E2E_BLOB:-}" "$IMAGE" \
+  -e E2E_WORKERS="${E2E_WORKERS:-}" -e E2E_BLOB="${E2E_BLOB:-}" -e E2E_BLOB_NAME="${E2E_BLOB_NAME:-}" \
+  -e E2E_PRERENDER="${E2E_PRERENDER:-}" "$IMAGE" \
   bash -c 'npm ci --no-audit --no-fund --loglevel=error && exec npx playwright test "$@"' bash "$@" &
 wait $! || status=$?
 

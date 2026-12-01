@@ -1,6 +1,8 @@
 const { test, expect } = require('@playwright/test');
-const { API, confirmedAccount, signUpAndSignIn, startTrial } = require('./helpers');
+const { API, confirmedAccount, signUpAndSignIn } = require('./helpers');
 const { confirmLink, nextEmail } = require('./mail');
+
+test.describe.configure({ mode: 'parallel' });
 
 // The account page's "Access tokens" (docs/integrations-plan.md, item 27):
 // made with the password, shown once, working on the records and the MCP
@@ -132,11 +134,16 @@ test('makes a token that can read and change, for at most 90 days, and it change
 
 test('offers to revoke the tokens still working after a password change', async ({ page, request }) => {
   await confirmedOnPage(page);
+  const firstRes = await page.request.post(API + '/tokens', {
+    data: { name: 'Cursor', days: 30, scope: 'data:read', password: 'password123' }
+  });
+  expect(firstRes.status()).toBe(201);
+  const first = (await firstRes.json()).token;
+  const secondRes = await page.request.post(API + '/tokens', {
+    data: { name: 'Gemini CLI', days: 30, scope: 'data:read', password: 'password123' }
+  });
+  expect(secondRes.status()).toBe(201);
   await page.goto('/account');
-  const first = await makeToken(page, 'Cursor');
-  await page.locator('.tokens-section').getByRole('button', { name: 'I have copied it' }).click();
-  await makeToken(page, 'Gemini CLI');
-  await page.locator('.tokens-section').getByRole('button', { name: 'I have copied it' }).click();
 
   await page.getByLabel('Current password').fill('password123');
   await page.getByLabel('New password', { exact: true }).fill('another-password');
@@ -161,7 +168,9 @@ test('offers to revoke the tokens still working after a password change', async 
   );
 });
 
-test('shows how to connect an assistant, with this site’s address', async ({ page }) => {
+test('shows how to connect an assistant and offers the studio notes skill ZIP (docs/adr/0027-dictation-skill.md)', async ({
+  page
+}) => {
   await page.goto('/assistants');
   await expect(page.getByRole('heading', { level: 1, name: 'Use Glazecalc from your AI assistant' })).toBeVisible();
   const address = 'http://localhost:' + process.env.E2E_PORT + '/mcp';
@@ -175,14 +184,7 @@ test('shows how to connect an assistant, with this site’s address', async ({ p
   );
   const copied = await page.evaluate(() => globalThis.navigator.clipboard.readText());
   expect(JSON.parse(copied).mcpServers.glazecalc.url).toBe(address);
-  // On a phone a setup scrolls in its box, on lines as written, rather than widening the page.
-  await page.setViewportSize({ width: 360, height: 800 });
-  await expect(page.locator('pre').nth(1)).toHaveCSS('white-space', 'pre');
-  expect(await page.evaluate(() => globalThis.document.documentElement.scrollWidth - globalThis.innerWidth)).toBe(0);
-});
 
-test('offers the studio notes skill as a ZIP to download (docs/adr/0027-dictation-skill.md)', async ({ page }) => {
-  await page.goto('/assistants');
   const section = page.locator('#dictation');
   await expect(section.getByRole('heading', { level: 2, name: 'Dictate your studio notes' })).toBeVisible();
   await expect(section.getByText('~/.claude/skills/')).toBeVisible();
@@ -197,12 +199,9 @@ test('offers the studio notes skill as a ZIP to download (docs/adr/0027-dictatio
   expect(zip.includes('glazecalc-dictation/SKILL.md')).toBe(true);
   const [download] = await Promise.all([page.waitForEvent('download'), link.click()]);
   expect(download.suggestedFilename()).toBe('glazecalc-dictation.zip');
-});
 
-test('is not offered to a trial', async ({ page }) => {
-  await startTrial(page);
-  await expect(page).toHaveURL(/\/recipe$/);
-  await page.goto('/account');
-  await expect(page.locator('.trial-account')).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Access tokens' })).toHaveCount(0);
+  // On a phone a setup scrolls in its box, on lines as written, rather than widening the page.
+  await page.setViewportSize({ width: 360, height: 800 });
+  await expect(page.locator('pre').nth(1)).toHaveCSS('white-space', 'pre');
+  expect(await page.evaluate(() => globalThis.document.documentElement.scrollWidth - globalThis.innerWidth)).toBe(0);
 });

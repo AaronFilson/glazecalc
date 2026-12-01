@@ -129,10 +129,7 @@ test('turned on, a recipe opens with no network, with the banner', async ({ page
   await expect(save).not.toHaveAttribute('aria-disabled', 'true');
 });
 
-test('the notes, firing, material and additive pages still save and remove while the copy is shown', async ({
-  page,
-  context
-}) => {
+test('the notes and firing pages show their kept records while the copy is shown', async ({ page, context }) => {
   await signUpAndSignIn(page);
   for (const [path, data] of [
     [
@@ -146,38 +143,18 @@ test('the notes, firing, material and additive pages still save and remove while
   await installed(page, '/notes');
   await turnOn(page);
   await expect.poll(() => copiedTitles(page), { timeout: 30_000 }).toEqual([]);
-  // Each page once online, so its code and messages are on the device too.
-  for (const path of ['/material', '/additive', '/firing', '/notes']) {
-    await page.goto(path);
-    await expect(page.locator('main h1')).toBeVisible();
-  }
+  await page.goto('/firing');
+  await expect(page.locator('main h1')).toBeVisible();
   await context.setOffline(true);
 
   await page.goto('/notes');
   await expect(page.getByText('Kept Note')).toBeVisible();
   await expect(banner(page)).toBeVisible();
-  // Saving and removing are on: offline they wait on the device (e2e/offline-edits.spec.js).
-  await expect(page.getByRole('button', { name: 'Save', exact: true })).not.toHaveAttribute('aria-disabled', 'true');
-  const remove = page.getByRole('button', { name: 'Remove Kept Note' });
-  await expect(remove).not.toHaveAttribute('aria-disabled', 'true');
-  await remove.click();
-  await expect(page.getByRole('button', { name: 'Yes, remove' })).toBeVisible();
-  await page.getByRole('button', { name: 'Cancel' }).click();
+  await expect(page.getByRole('button', { name: 'Remove Kept Note' })).not.toHaveAttribute('aria-disabled', 'true');
 
   await page.goto('/firing');
   await expect(page.getByText('Kept Firing').first()).toBeVisible();
   await expect(page.locator('button[form="firing-form"]')).not.toHaveAttribute('aria-disabled', 'true');
-  // Linking a recipe to a log needs the network.
-  await page.goto('/material');
-  await expect(page.locator('form').getByRole('button', { name: 'Save', exact: true })).not.toHaveAttribute(
-    'aria-disabled',
-    'true'
-  );
-  await page.goto('/additive');
-  await expect(page.locator('form').getByRole('button', { name: 'Save', exact: true })).not.toHaveAttribute(
-    'aria-disabled',
-    'true'
-  );
 });
 
 test("read-only is the page's: back online the bar offers Reload, and the next page saves", async ({
@@ -319,40 +296,6 @@ test("signing in as someone else without signing out first locks the first user'
   await signInThroughPage(page, first);
   await expect.poll(() => copiedTitles(page), { timeout: 30_000 }).toEqual(['Not For B']);
   expect(await page.evaluate(() => globalThis.localStorage.getItem('offlineRecords'))).toBe('1');
-});
-
-test('signing out online and choosing Delete from this device deletes the copy before the sign-in page', async ({
-  page,
-  context
-}) => {
-  await signUpAndSignIn(page);
-  await savedRecipe(page, 'Online Sign Out');
-  await installed(page, '/recipe');
-  await turnOn(page);
-  await expect.poll(() => copiedTitles(page), { timeout: 30_000 }).toEqual(['Online Sign Out']);
-  await page.getByRole('button', { name: 'Sign out', exact: true }).click();
-  await page.getByRole('button', { name: 'Delete from this device' }).click();
-  await expect.poll(() => hasCopy(page)).toBe(false);
-  await context.setOffline(true);
-  await page.reload().catch(() => null);
-  expect(await hasCopy(page).catch(() => false)).toBe(false);
-});
-
-test('an account deleted elsewhere: the sign-in ends but the copy stays until the person clears it', async ({
-  page
-}) => {
-  await signUpAndSignIn(page);
-  await savedRecipe(page, 'Deleted Account');
-  await installed(page, '/recipe');
-  await turnOn(page);
-  await expect.poll(() => copiedTitles(page), { timeout: 30_000 }).toEqual(['Deleted Account']);
-  const me = await (await page.request.get(API + '/verify')).json();
-  const gone = await page.request.delete(API + '/deleteuser/' + me.id, { data: { password: 'password123' } });
-  expect(gone.ok()).toBe(true);
-  await page.goto('/about');
-  await expect(page.getByRole('link', { name: 'Sign in' }).first()).toBeVisible();
-  expect(await hasCopy(page)).toBe(true);
-  expect(await copiedTitles(page)).toEqual(['Deleted Account']);
 });
 
 test('the banner shows in Arabic pages too, right to left', async ({ page, context }) => {

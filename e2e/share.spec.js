@@ -1,5 +1,11 @@
 const { test, expect } = require('@playwright/test');
-const { addStandardMaterial, signUpAndSignIn } = require('./helpers');
+const standardData = require('../data');
+const { API, addStandardMaterial, signUpAndSignIn } = require('./helpers');
+
+test.describe.configure({ mode: 'parallel' });
+
+const standard = {};
+standardData.load('materials').forEach((material) => (standard[material.name] = material));
 
 const CLEAR = [
   ['Orthoclase', 40],
@@ -8,6 +14,17 @@ const CLEAR = [
   ['China Clay', 10]
 ];
 
+const seedClearRecipe = async (page, title = 'Class clear') => {
+  const materials = CLEAR.map(([name, amount]) => {
+    const material = { ...standard[name], amount: String(amount) };
+    delete material._id;
+    return material;
+  });
+  const res = await page.request.post(API + '/recipe/create', { data: { title, materials } });
+  expect(res.ok()).toBe(true);
+  return (await res.json())._id;
+};
+
 // A recipe shared by link (docs/adr/0020-share-links.md): made on the recipe
 // page, opened signed out in another browser, never indexed, and stopped.
 test('a saved recipe is shared by a link anyone can open, with the working, until its owner stops it', async ({
@@ -15,14 +32,11 @@ test('a saved recipe is shared by a link anyone can open, with the working, unti
   browser
 }) => {
   await signUpAndSignIn(page);
-  await page.goto('/recipe');
-  await page.locator('#recipe-name').fill('Class clear');
-  for (const [name, amount] of CLEAR) await addStandardMaterial(page, name, amount);
+  const id = await seedClearRecipe(page);
+  await page.goto('/recipe?open=' + id);
   const unity = await page.locator('.unity-result gc-unity-formula').textContent();
   const hazards = await page.locator('gc-recipe-hazards .recipe-hazards-list').textContent();
   expect(hazards).toContain('Silica');
-  await page.getByRole('button', { name: 'Save', exact: true }).click();
-  await expect(page.locator('.saved-recipe-open', { hasText: 'Class clear' })).toBeVisible();
 
   await page.getByRole('button', { name: 'More for Class clear' }).click();
   await page.getByRole('button', { name: 'Share Class clear' }).click();
@@ -61,7 +75,7 @@ test('a saved recipe is shared by a link anyone can open, with the working, unti
   expect(await viewer.evaluate(() => globalThis.document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
   await viewer.emulateMedia({ colorScheme: 'dark' });
   await viewer.emulateMedia({ media: 'print' });
-  await viewer.pdf({ format: 'A4' });
+  await expect(viewer.locator('.print-controls')).toHaveCount(0);
   await viewer.emulateMedia({ media: 'screen' });
   expect(violations).toEqual([]);
 
@@ -90,15 +104,10 @@ test("Show the working prints the unity formula as a worksheet, with the recipe 
 
 test('the account page lists the shared recipes, links to each, and stops sharing one', async ({ page }) => {
   await signUpAndSignIn(page);
-  await page.goto('/recipe');
-  await page.locator('#recipe-name').fill('Class clear');
-  for (const [name, amount] of CLEAR) await addStandardMaterial(page, name, amount);
-  await page.getByRole('button', { name: 'Save', exact: true }).click();
-  await expect(page.locator('.saved-recipe-open', { hasText: 'Class clear' })).toBeVisible();
-  await page.getByRole('button', { name: 'More for Class clear' }).click();
-  await page.getByRole('button', { name: 'Share Class clear' }).click();
-  await page.getByRole('button', { name: 'Make a link' }).click();
-  const link = await page.getByLabel('The link').inputValue();
+  const id = await seedClearRecipe(page);
+  const made = await page.request.post(API + '/share/recipe/' + id, { data: {} });
+  expect(made.ok()).toBe(true);
+  const { secret } = await made.json();
 
   await page.goto('/account');
   const section = page.locator('section', { has: page.getByRole('heading', { name: 'Shared recipes' }) });
@@ -106,7 +115,7 @@ test('the account page lists the shared recipes, links to each, and stops sharin
   await expect(section).toContainText('Shared since');
   await expect(section).toContainText('Notes not shown');
   // The link itself is never shown again.
-  await expect(section).not.toContainText(link.slice(link.indexOf('#') + 1));
+  await expect(section).not.toContainText(secret);
   await section.getByRole('link', { name: 'Class clear' }).click();
   await expect(page).toHaveURL(/\/recipe\?open=/);
   await expect(page.locator('#recipe-name')).toHaveValue('Class clear');

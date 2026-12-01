@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 const { LANGUAGES, LIVE_LANGUAGES } = require('../lib/regions/languages');
-const { signUpAndSignIn } = require('./helpers');
+const { appReady, signUpAndSignIn } = require('./helpers');
 
 // Every page in every language offered (docs/i18n-plan.md, the layout gate):
 // in the language, with the translation notice, and laid out at a phone's
@@ -54,8 +54,9 @@ const visit = async (page, code, path) => {
   await page.goto('/' + code + path);
   await expect(page.locator('html')).toHaveAttribute('lang', code);
   await expect(page.locator('h1')).toBeVisible();
-  // Let fonts and late parts settle before measuring.
-  await page.waitForLoadState('networkidle');
+  // Wait for hydration and web fonts rather than networkidle, so layout matches a settled page without idle tail.
+  await appReady(page);
+  await page.evaluate(() => globalThis.document.fonts.ready);
   const { by, wide } = await overflow(page);
   expect(by, `${code}${path} is wider than a phone by ${by}px: ${wide.join(' | ')}`).toBeLessThanOrEqual(0);
 };

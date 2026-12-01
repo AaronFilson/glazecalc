@@ -7,6 +7,7 @@
     "ng": "ng",
     "prebuild": "node scripts/check-submodules.mjs",
     "build": "node scripts/advice-i18n.mjs && node scripts/material-i18n.mjs && node scripts/famous-glazes.mjs && node scripts/locale-fallback.mjs && ng build && node scripts/service-worker.mjs && node scripts/prerender.mjs && node scripts/build-skills.mjs",
+    "build:browser": "node scripts/advice-i18n.mjs && node scripts/material-i18n.mjs && node scripts/famous-glazes.mjs && node scripts/locale-fallback.mjs && ng build && node scripts/service-worker.mjs && node scripts/build-skills.mjs",
     "watch": "node scripts/advice-i18n.mjs && node scripts/material-i18n.mjs && node scripts/famous-glazes.mjs && node scripts/locale-fallback.mjs && ng build --watch --configuration development",
     "predev": "node scripts/check-submodules.mjs",
     "dev": "node scripts/run.mjs dev",

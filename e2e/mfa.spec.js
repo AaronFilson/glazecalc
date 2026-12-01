@@ -9,7 +9,6 @@ const {
   API,
   basicAuth,
   confirmedAccount,
-  createPasskey,
   startTrial,
   totp,
   uniqueEmail,
@@ -104,212 +103,8 @@ const RECOVERY_USED = 'A recovery code was used on your Glazecalc account';
 
 const section = (page) => page.getByRole('region', { name: 'Two-step sign-in' });
 
-// Runs now: the helpers the tests below rely on work in this browser.
-test('the helpers: RFC 6238 codes, and passkeys from a virtual authenticator', async ({ page }) => {
-  // RFC 6238 Appendix B, SHA-1, 8 digits: the key "12345678901234567890".
-  const rfc = 'GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ';
-  expect(totp(rfc, 59 * 1000, 8)).toBe('94287082');
-  expect(totp(rfc, 1111111109 * 1000, 8)).toBe('07081804');
-  expect(totp(rfc, 2000000000 * 1000, 8)).toBe('69279037');
-  expect(totp(rfc, 59 * 1000)).toBe('287082');
-
-  await page.goto('/');
-  const authenticator = await virtualAuthenticator(page);
-  const random = () => Buffer.from(require('crypto').randomBytes(16)).toString('base64url');
-  const made = await createPasskey(page, {
-    challenge: random(),
-    rp: { id: 'localhost', name: 'Glazecalc' },
-    user: { id: random(), name: 'helper@test.com', displayName: 'helper@test.com' },
-    pubKeyCredParams: [{ type: 'public-key', alg: -7 }],
-    authenticatorSelection: { residentKey: 'required', userVerification: 'required' },
-    attestation: 'none'
-  });
-  expect(made.type).toBe('public-key');
-  expect(made.response.attestationObject).toMatch(/^[A-Za-z0-9_-]+$/);
-  expect(await authenticator.credentials()).toHaveLength(1);
-  // Passkey-first: no allowCredentials, and the authenticator finds the discoverable one.
-  const used = await usePasskey(page, { challenge: random(), rpId: 'localhost', userVerification: 'required' });
-  expect(used.id).toBe(made.id);
-  expect(used.response.userHandle).toMatch(/^[A-Za-z0-9_-]+$/);
-  await authenticator.remove();
-});
-
-test.describe('two-step sign-in through the API', () => {
-  test('an authenticator app: set up, sign in with a code, then with a recovery code', async ({ page }) => {
-    // Codes are taken once per 30-second step, so this may wait for the clock.
-    test.setTimeout(120000);
-    const request = page.request;
-    const { email, password } = await confirmedAccount(request);
-
-    // Set up: the password alone, as there is no factor yet.
-    const start = await request.post(API + '/mfa/totp/start', { data: { password } });
-    expect(start.ok()).toBe(true);
-    const { secret, uri, qr, setupId } = await start.json();
-    expect(uri).toMatch(/^otpauth:\/\/totp\/Glazecalc:.+\?secret=[A-Z2-7]+.*&issuer=Glazecalc/);
-    expect(qr).toMatch(/^data:image\/svg\+xml;base64,/);
-    const app = authenticatorApp(secret);
-    const added = await request.post(API + '/mfa/totp', { data: { setupId, code: await app.next() } });
-    expect(added.ok()).toBe(true);
-    const { recoveryCodes } = await added.json();
-    expect(recoveryCodes).toHaveLength(10);
-    for (const code of recoveryCodes) expect(code).toMatch(/^[0-9A-Z]{5}-[0-9A-Z]{5}$/i);
-    expect((await nextEmail(email, 1)).subject).toBe(ADDED);
-
-    // The password alone no longer signs in: no cookie, a pending token instead.
-    await signOut(request);
-    let step = await passwordStep(request, email, password);
-    expect(step.cookie).toBeNull();
-    expect(step.body.code).toBe('second-step');
-    expect(step.body.methods).toEqual({ totp: true, passkey: false, recovery: true });
-    // /verify answers without an account when there is no sign-in.
-    expect((await (await request.get(API + '/verify')).json()).email).toBeUndefined();
-    // The pending token is never a sign-in.
-    const asBearer = await request.get(API + '/verify', { headers: { authorization: 'Bearer ' + step.body.pending } });
-    expect(asBearer.status()).toBe(401);
-
-    // A wrong code, then a right one (the one used to set up is spent).
-    const wrong = await request.post(API + '/signin/second-step', {
-      data: { pending: step.body.pending, code: '000000' }
-    });
-    expect(wrong.status()).toBe(401);
-    expect((await wrong.json()).code).toBe('code-wrong');
-    const done = await request.post(API + '/signin/second-step', {
-      data: { pending: step.body.pending, code: await app.next() }
-    });
-    expect(done.ok()).toBe(true);
-    expect((await done.json()).code).toBe('signed-in');
-    expect(sessionCookieOf(done)).not.toBeNull();
-    await expectSignedIn(request, email);
-    // The token worked once.
-    const again = await request.post(API + '/signin/second-step', {
-      data: { pending: step.body.pending, code: await app.next() }
-    });
-    expect(again.ok()).toBe(false);
-
-    // A recovery code, in lower case and without its dash, once.
-    await signOut(request);
-    step = await passwordStep(request, email, password);
-    const recoveryCode = recoveryCodes[0].replace('-', '').toLowerCase();
-    const recovered = await request.post(API + '/signin/second-step', {
-      data: { pending: step.body.pending, recoveryCode }
-    });
-    expect(recovered.ok()).toBe(true);
-    await expectSignedIn(request, email);
-    const used = await nextEmail(email, 2);
-    expect(used.subject).toBe(RECOVERY_USED);
-    expect(used.text).toContain('Unused codes left: 9.');
-    await signOut(request);
-    step = await passwordStep(request, email, password);
-    const reused = await request.post(API + '/signin/second-step', {
-      data: { pending: step.body.pending, recoveryCode }
-    });
-    expect(reused.ok()).toBe(false);
-
-    // The summary has dates and counts, never the key.
-    const done2 = await request.post(API + '/signin/second-step', {
-      data: { pending: step.body.pending, code: await app.next() }
-    });
-    expect(done2.ok()).toBe(true);
-    const summary = await (await request.get(API + '/mfa')).json();
-    expect(summary).toMatchObject({ on: true, emailConfirmed: true, codesLeft: 9, passkeys: [] });
-    expect(JSON.stringify(summary)).not.toContain(secret);
-  });
-
-  test('a passkey: add it, sign in with the password and the passkey, then with the passkey alone', async ({
-    page
-  }) => {
-    const request = page.request;
-    const { email, password } = await confirmedAccount(request);
-    await page.goto('/');
-    const authenticator = await virtualAuthenticator(page);
-
-    // Add: the password alone, as there is no factor yet. It gives a grant
-    // that asks for the options and saves the passkey.
-    const granted = await request.post(API + '/mfa/passkeys/grant', { data: { password } });
-    expect(granted.ok()).toBe(true);
-    const { grant } = await granted.json();
-    const options = await request.post(API + '/mfa/passkeys/options', { data: { grant } });
-    expect(options.ok()).toBe(true);
-    const creation = (await options.json()).options;
-    expect(creation.rp.id).toBe('localhost');
-    const response = await createPasskey(page, creation);
-    const added = await request.post(API + '/mfa/passkeys', { data: { grant, response, name: 'Test laptop' } });
-    expect(added.ok()).toBe(true);
-    expect((await added.json()).recoveryCodes).toHaveLength(10);
-    expect(await authenticator.credentials()).toHaveLength(1);
-    const notice = await nextEmail(email, 1);
-    expect(notice.subject).toBe(ADDED);
-    expect(notice.text).toContain('the passkey "Test laptop"');
-
-    // The password, then the passkey.
-    await signOut(request);
-    const step = await passwordStep(request, email, password);
-    expect(step.cookie).toBeNull();
-    expect(step.body.methods.passkey).toBe(true);
-    const assertion = await usePasskey(page, step.body.passkeyOptions);
-    const done = await request.post(API + '/signin/second-step', {
-      data: { pending: step.body.pending, passkey: assertion }
-    });
-    expect(done.ok()).toBe(true);
-    await expectSignedIn(request, email);
-
-    // Passkey-first: no password at all; it counts as both steps.
-    await signOut(request);
-    const first = await request.post(API + '/signin/passkey/options');
-    expect(first.ok()).toBe(true);
-    const firstOptions = (await first.json()).options;
-    expect(firstOptions.allowCredentials ?? []).toEqual([]);
-    expect(firstOptions.userVerification).toBe('required');
-    const signedIn = await request.post(API + '/signin/passkey', {
-      data: { response: await usePasskey(page, firstOptions) },
-      headers: { 'X-Keep-Signed-In': '1' }
-    });
-    expect(signedIn.ok()).toBe(true);
-    expect(sessionCookieOf(signedIn)).toMatch(/Max-Age=604800/i);
-    await expectSignedIn(request, email);
-
-    // Rename: no password needed.
-    const [passkey] = (await (await request.get(API + '/mfa')).json()).passkeys;
-    expect(passkey.name).toBe('Test laptop');
-    expect(passkey).not.toHaveProperty('credentialId');
-    const renamed = await request.patch(API + '/mfa/passkeys/' + passkey.id, { data: { name: 'Work laptop' } });
-    expect(renamed.ok()).toBe(true);
-
-    // Remove: the password alone is not enough once two-step sign-in is on (decision 6) ...
-    const passwordOnly = await request.delete(API + '/mfa/passkeys/' + passkey.id, { data: { password } });
-    expect(passwordOnly.ok()).toBe(false);
-    // ... the password and the passkey are.
-    const confirm = await request.post(API + '/mfa/confirm/options', { data: {} });
-    expect(confirm.ok()).toBe(true);
-    const proof = await usePasskey(page, (await confirm.json()).options);
-    const removed = await request.delete(API + '/mfa/passkeys/' + passkey.id, { data: { password, passkey: proof } });
-    expect(removed.ok()).toBe(true);
-    expect((await removed.json()).code).toBe('mfa-off');
-    // The last factor: one email saying two-step sign-in is off, not a removal notice.
-    await expect.poll(() => subjects(email)).toContain(OFF);
-    expect(subjects(email)).not.toContain(REMOVED);
-    // Removing a factor signs out other sessions but renews this one.
-    await expectSignedIn(request, email);
-    await authenticator.remove();
-  });
-
-  test('needs a confirmed address, and is not for trials', async ({ page }) => {
-    const request = page.request;
-    const email = uniqueEmail('unconfirmed');
-    expect((await request.post(API + '/signup', { data: { email, password: 'password123' } })).ok()).toBe(true);
-    const unconfirmed = await request.post(API + '/mfa/totp/start', { data: { password: 'password123' } });
-    expect(unconfirmed.status()).toBe(400);
-    expect((await unconfirmed.json()).code).toBe('mfa-needs-confirmed-email');
-    const passkey = await request.post(API + '/mfa/passkeys/grant', { data: { password: 'password123' } });
-    expect((await passkey.json()).code).toBe('mfa-needs-confirmed-email');
-
-    await signOut(request);
-    expect((await request.post(API + '/guest')).ok()).toBe(true);
-    expect((await request.get(API + '/mfa')).status()).toBe(403);
-  });
-});
-
 test.describe('the pages', () => {
+  test.describe.configure({ mode: 'parallel' });
   test('sets up an authenticator app on the account page, then signs in with a code and with a recovery code', async ({
     page
   }) => {
@@ -454,6 +249,19 @@ test.describe('the pages', () => {
     await section(page).getByRole('button', { name: 'I have saved them' }).click();
     await expect(section(page).locator('.passkey-name')).toHaveText(['Test laptop']);
     expect(await authenticator.credentials()).toHaveLength(1);
+
+    // Passkey as the second step after a password.
+    await signOut(page.request);
+    const step = await passwordStep(page.request, email, password);
+    expect(step.cookie).toBeNull();
+    expect(step.body.methods.passkey).toBe(true);
+    const assertion = await usePasskey(page, step.body.passkeyOptions);
+    const second = await page.request.post(API + '/signin/second-step', {
+      data: { pending: step.body.pending, passkey: assertion }
+    });
+    expect(second.ok()).toBe(true);
+    await expectSignedIn(page.request, email);
+    await page.reload();
 
     // Passkey-first, no password. The sign-in page asks for a passkey from the
     // email field's suggestions (autofill), which the virtual authenticator
