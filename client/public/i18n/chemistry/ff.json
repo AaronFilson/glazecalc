@@ -28,5 +28,11 @@
   "colorant-flux": "Oxydes colorants ({oxides}) ko ɓuri heewde e fondants ɗii, ko noon formule unitaire oo fotndaa e majji; yerondir ɗum tan e émaux goɗɗi keewɗi colorants, wonaa e keeri émaux gonɗi no woorunoo.",
   "silica-high": "Formule unitaire oo ina jogii {silica} SiO₂, ko ɓuri ko woorunoo heewde ngam émail: resoo oo ko ngam wulde e nguleeki mawki sanne, ina jogii fondants famɗuɗi, walla wonaa émail.",
   "loi-molecular-weight": "LOI mo {material} ({loi}%) yahdaani e teddeendi mole mum, ko rokkata {implied}%; LOI oo kuutoraa.",
-  "molecular-weight-low": "Teddeendi mole mo {material} ({molecularWeight}) ina famɗi e teddeendi oxydes mum caggal wulde ({firedWeight}), ko noon o rokkataa hay LOI gooto: ƴeewto formule oo e teddeendi mole oo."
+  "molecular-weight-low": "Teddeendi mole mo {material} ({molecularWeight}) ina famɗi e teddeendi oxydes mum caggal wulde ({firedWeight}), ko noon o rokkataa hay LOI gooto: ƴeewto formule oo e teddeendi mole oo.",
+  "body-expansion-quartz": "Dilatation ({expansion} × 10⁻⁶/°C) oo ina limta kala oxyde hono wer. Loopal ina jogoo huunde e silice mum hono quartz, kadi ina waawi mawninde cristobalite, ko ɓuri yaajde sanne, ko noon dilatation mum tigi ina toowi: yerondir loopaje e mum, kono ƴeewto fotondiral émail e loopal.",
+  "body-unclassified-materials": "Kuutorɗe ɗe ndokkaaka classe ({materials}) ina limtee no ɗe ngonaa plastiques haa ɗe ndokkee classe kuutorgal.",
+  "body-porcelain-low-silica": "Porcelaines jogiiɗe ko famɗi e hedde {min}% silice ɓeydaaɗo ({silica}%) ina keewi waɗde tressaillage e émaux; ƴeewto fotondiral émail e loopal.",
+  "body-drying-shrinkage-high": "Retrait e yoorgol ({shrinkage}%) ina ɓuri {max}%, ɗo baasal seekgol e wuurtagol ɓeydotoo.",
+  "body-casting-plastic-range": "Geɗal loopal plastique ({plastic}%) ina woni yaasi keeri gonɗi no woorunoo {low}–{high}% ngam barbotine de coulage.",
+  "body-casting-bentonite-high": "Plastifiant buutotooɗo ({plasticizer}%) ina ɓuri {max}%, ko waawi waɗde barbotine de coulage oo thixotropique e leelde yaltude."
 }

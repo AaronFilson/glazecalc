@@ -28,5 +28,11 @@
   "colorant-flux": "Ba-oxydes colorants ({oxides}) ezali mingi na kati ya fondant, yango wana formule unitaire ebongisami na yango; kokanisa yango kaka na ba-émaux mosusu oyo ezali na ba-colorants mingi, kasi te na ba-limites ya ba-émaux ya pɛtɛɛ.",
   "silica-high": "Formule unitaire ezali na {silica} SiO₂, mingi koleka ndenge ya momeseno mpo na émail: recette oyo ezali mpo na kotumba na mɔtɔ makasi mpenza, ezali na fondant moke mingi, to ezali émail te.",
   "loi-molecular-weight": "LOI ya {material} ({loi}%) ekokani na kilo ya mole na yango te, oyo epesi {implied}%; LOI nde esalelami.",
-  "molecular-weight-low": "Kilo ya mole ya {material} ({molecularWeight}) ezali na nse ya kilo ya ba-oxydes na yango nsima ya kotumba ({firedWeight}), yango wana epesi LOI te: tala formule mpe kilo ya mole."
+  "molecular-weight-low": "Kilo ya mole ya {material} ({molecularWeight}) ezali na nse ya kilo ya ba-oxydes na yango nsima ya kotumba ({firedWeight}), yango wana epesi LOI te: tala formule mpe kilo ya mole.",
+  "body-expansion-quartz": "Dilatation ({expansion} × 10⁻⁶/°C) etangaka oxyde nyɔnsɔ lokola verre. Mabele ya lima ebombaka ndambo ya silice na yango lokola quartz, mpe ekoki kokolisa cristobalite, oyo efukamaka mingi koleka, yango wana dilatation na yango ya solo ezali likolo koleka: kokanisa ba-pâte na yango, kasi meka bokokani ya émail mpe mabele.",
+  "body-unclassified-materials": "Biloko oyo ekabolami te ({materials}) etangamaka lokola oyo ezangi plastiki kino ekozwa kelasi ya eloko.",
+  "body-porcelain-low-silica": "Ba-porcelaines oyo ezali na silice ebakisami na nse ya pene na {min}% ({silica}%) ememaka tressaillage na ba-émaux; meka bokokani ya émail mpe mabele.",
+  "body-drying-shrinkage-high": "Bokangami na kokauka ({shrinkage}%) eleki {max}%, esika likama ya kopasuka mpe kogumbama emataka.",
+  "body-casting-plastic-range": "Ndambu ya mabele ya lima ya plastique ({plastic}%) ezali libanda ya esika ya momeseno {low}–{high}% ya barbotine ya kosopa na moule.",
+  "body-casting-bentonite-high": "Plastifiant oyo evimbaka ({plasticizer}%) eleki {max}%, oyo ekoki kokomisa barbotine ya kosopa na moule thixotropique mpe kosala ete ebima malɛmbɛ."
 }

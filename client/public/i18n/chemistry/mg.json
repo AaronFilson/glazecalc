@@ -28,5 +28,11 @@
   "colorant-flux": "Ny ôksida mpandoko ({oxides}) no ankamaroan’ny mpampiempo, ka arakaraka azy ireo no nandrindrana ny raikipohy UMF; ampitahao amin’ny émail be mpandoko ihany izany fa tsy amin’ny fetra ho an’ny émail mahazatra.",
   "silica-high": "Ny raikipohy UMF dia misy {silica} SiO₂, avo loatra ho an’ny émail: ho an’ny fandoroana mahamay be io recette io, na kely loatra ny mpampiempo, na tsy émail.",
   "loi-molecular-weight": "Ny LOI an’ny {material} ({loi}%) dia tsy mifanaraka amin’ny lanjan’ny môly-ny, izay manome {implied}%; ny LOI no nampiasaina.",
-  "molecular-weight-low": "Ny lanjan’ny môly an’ny {material} ({molecularWeight}) dia latsaky ny lanjan’ny ôksidany aorian’ny fandoroana ({firedWeight}), ka tsy manome LOI izany: hamarino ny raikipohy sy ny lanjan’ny môly."
+  "molecular-weight-low": "Ny lanjan’ny môly an’ny {material} ({molecularWeight}) dia latsaky ny lanjan’ny ôksidany aorian’ny fandoroana ({firedWeight}), ka tsy manome LOI izany: hamarino ny raikipohy sy ny lanjan’ny môly.",
+  "body-expansion-quartz": "Ny fitomboana ara-kafanana ({expansion} × 10⁻⁶/°C) dia manisa ny ôksida rehetra ho toy ny fitaratra. Ny fangaron-tanimanga dia mitazona ny ampahany amin’ny silice-ny ho quartz, ary mety hamorona cristobalite, izay mitombo betsaka lavitra kokoa, ka ambony kokoa ny tena fitomboany: ampitahao amin’izany ny fangaron-tanimanga, fa tsapao ny fifanarahana émail sy tanimanga.",
+  "body-unclassified-materials": "Ny akora tsy voasokajy ({materials}) dia raisina ho tsy plastika mandra-pahazoany sokajin’akora.",
+  "body-porcelain-low-silica": "Ny bakoly misy silice fanampiny latsaky ny eo amin’ny {min}% ({silica}%) dia matetika mitarika vakivaky madinika amin’ny émail; tsapao ny fifanarahana émail sy tanimanga.",
+  "body-drying-shrinkage-high": "Ny fihenan’ny habe amin’ny fanamainana ({shrinkage}%) dia mihoatra ny {max}%, izay itomboan’ny loza amin’ny fahatresahana sy ny fiviliana.",
+  "body-casting-plastic-range": "Ny anjaran’ny tanimanga plastika ({plastic}%) dia ivelan’ny elanelana mahazatra {low}–{high}% ho an’ny barbotine fandatsahana.",
+  "body-casting-bentonite-high": "Ny mpanamora ny famolavolana mibontsina ({plasticizer}%) dia mihoatra ny {max}%, izay mety hahatonga ny barbotine fandatsahana ho thixotrope sy ho ela vao hivoaka."
 }

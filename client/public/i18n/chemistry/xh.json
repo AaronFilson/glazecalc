@@ -28,5 +28,11 @@
   "colorant-flux": "I-colorant oxides ({oxides}) ziyona nkoliso ye-flux, ngoko i-unity formula ilinganiswe kuzo; yithelekise kuphela neglaze ezinombala ogqithisileyo, hayi neemida zeglaze eqhelekileyo.",
   "silica-high": "I-unity formula inesilica ye-{silica} SiO₂, ephakamileyo ngokungaqhelekanga kwiglaze: irecipe yokutshisa okushushu kakhulu, inokuba ine-flux encinci, okanye ayisiyo iglaze.",
   "loi-molecular-weight": "I-LOI ye-material {material} ({loi}%) ayihambelani nobunzima bayo be-molecular, eninika i-{implied}%; kusetyenziswe i-LOI.",
-  "molecular-weight-low": "I-molecular weight ye-material {material} ({molecularWeight}) ingaphantsi kobunzima be-oxides ezitshisiweyo ({firedWeight}), ngoko ayinika LOI: jonga ifomula kunye ne-molecular weight."
+  "molecular-weight-low": "I-molecular weight ye-material {material} ({molecularWeight}) ingaphantsi kobunzima be-oxides ezitshisiweyo ({firedWeight}), ngoko ayinika LOI: jonga ifomula kunye ne-molecular weight.",
+  "body-expansion-quartz": "I-expansion ({expansion} × 10⁻⁶/°C) ibala i-oxide nganye njengeglasi. Udongo (clay body) lugcina inxalenye ye-silica yalo njenge-quartz, kwaye lunokukhulisa i-cristobalite, ezandiswa kakhulu ngaphezulu, ngoko i-expansion yalo yokwenyani iphezulu: thelekisa ii-clay body ngayo, kodwa uvavanye i-glaze fit.",
+  "body-unclassified-materials": "Ii-material ezingahlelwanga ({materials}) zibalwa njenge-non-plastic de zinikwe i-material class.",
+  "body-porcelain-low-silica": "Ii-porcelain ezine-silica eyongeziweyo engaphantsi kwemalunga ne-{min}% ({silica}%) zithanda ukwenza i-crazing kwii-glaze; vavanya i-glaze fit.",
+  "body-drying-shrinkage-high": "I-drying shrinkage ({shrinkage}%) ingaphezulu kwe-{max}%, apho umngcipheko wokuqhekeka nokugoba unyuka khona.",
+  "body-casting-plastic-range": "Isahlulo se-plastic clay ({plastic}%) singaphandle komda oqhelekileyo we-{low}–{high}% we-casting-slip.",
+  "body-casting-bentonite-high": "I-swelling plasticizer ({plasticizer}%) idlula i-{max}%, nto leyo enokwenza i-casting slip ibe thixotropic kwaye ikhuphe kancinci."
 }

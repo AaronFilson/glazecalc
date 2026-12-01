@@ -28,5 +28,11 @@
   "colorant-flux": "Di-oxide tsa mebala ({oxides}) ke karolo e kgolo ya flux, ka jwalo unity formula e lekantswe ho tsona; e bapise feela le di-glaze tse ding tse nang le mebala e mengata, eseng le meedi ya di-glaze tse tlwaelehileng.",
   "silica-high": "Unity formula e na le {silica} SiO₂, e phahameng ka mokgwa o sa tlwaelehang bakeng sa glaze: recipe ke ya ho tjhesa ka motjheso o phahameng haholo, e na le flux e nyenyane haholo, kapa ha se glaze.",
   "loi-molecular-weight": "LOI ya {material} ({loi}%) ha e tshwane le molecular weight ya wona, e fanang ka {implied}%; ho sebedisitswe LOI.",
-  "molecular-weight-low": "Molecular weight ya {material} ({molecularWeight}) e ka tlase ho boima ba di-oxide tsa wona tse tjhesitsweng ({firedWeight}), ka jwalo ha e fane ka LOI: lekola formula le molecular weight."
+  "molecular-weight-low": "Molecular weight ya {material} ({molecularWeight}) e ka tlase ho boima ba di-oxide tsa wona tse tjhesitsweng ({firedWeight}), ka jwalo ha e fane ka LOI: lekola formula le molecular weight.",
+  "body-expansion-quartz": "Ho hola ({expansion} × 10⁻⁶/°C) ho bala oxide e nngwe le e nngwe e le galase. Letsopa (clay body) le boloka karolo e nngwe ya silica ya lona e le quartz, mme le ka hodisa cristobalite, tse holang haholo ho feta, kahoo ho hola ha lona ha nnete ho phahame: bapisa mefuta ya letsopa ka hona, empa o leke ho tshwanelana ha glaze (glaze fit).",
+  "body-unclassified-materials": "Metswako e sa kgethwang sehlopha ({materials}) e balwa e le e sa bopehang (non-plastic) ho fihlela e fuwa sehlopha sa motswako.",
+  "body-porcelain-low-silica": "Di-porcelain tse nang le silica e ekeditsweng e ka tlase ho hoo e ka bang {min}% ({silica}%) di atisa ho etsa crazing ho di-glaze; leka ho tshwanelana ha glaze (glaze fit).",
+  "body-drying-shrinkage-high": "Ho honyela ha ho omiswa ({shrinkage}%) ho ka hodimo ho {max}%, moo kotsi ya ho petsoha le ho sotheha e phahamang.",
+  "body-casting-plastic-range": "Karolo ya letsopa le bopehang ({plastic}%) e ka ntle ho tekanyo e tlwaelehileng ya {low}–{high}% bakeng sa slip ya ho bopa ka foromo (casting-slip).",
+  "body-casting-bentonite-high": "Plasticizer e ruruhang ({plasticizer}%) e feta {max}%, e leng se ka etsang hore slip ya ho bopa ka foromo e be thixotropic mme e tshollehe butle."
 }

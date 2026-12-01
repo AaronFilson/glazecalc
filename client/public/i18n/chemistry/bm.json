@@ -28,5 +28,11 @@
   "colorant-flux": "Kulɛridila oxidew ({oxides}) de ye flux fanba ye, o la unity fɔrimili sumalen b’u ma; a suma ni glaze kulɛridila camanba tɔw dɔrɔn ye, kana a suma ni glaze gansanw danfɔrimiliw ye.",
   "silica-high": "{silica} SiO₂ bɛ unity fɔrimili kɔnɔ, o ka ca kojugu glaze ye: glaze kɛcogo in ye jɛnili funteni bonba ta ye, flux ka dɔgɔ a la, walima glaze tɛ.",
   "loi-molecular-weight": "{material} ka LOI ({loi}%) tɛ bɛn a ka mole girinya ma, min bɛ {implied}% di; LOI de kɛra.",
-  "molecular-weight-low": "{material} ka mole girinya ({molecularWeight}) ka dɔgɔ a ka oxide jɛnilenw girinya ye ({firedWeight}), o la a tɛ LOI di: fɔrimili ni mole girinya sɛgɛsɛgɛ."
+  "molecular-weight-low": "{material} ka mole girinya ({molecularWeight}) ka dɔgɔ a ka oxide jɛnilenw girinya ye ({firedWeight}), o la a tɛ LOI di: fɔrimili ni mole girinya sɛgɛsɛgɛ.",
+  "body-expansion-quartz": "Funteni bonya-dɔgɔya (expansion, {expansion} × 10⁻⁶/°C) bɛ oxide bɛɛ jate i n’a fɔ verre. Bɔgɔ sɛbɛ (clay body) bɛ a ka silica dɔ mara i n’a fɔ quartz, ani a bɛ se ka cristobalite labɛn, minnu bɛ bonya ka tɛmɛ o kan kosɛbɛ, o la a ka expansion yɛrɛ ka bon: bɔgɔ sɛbɛw suma ni ɲɔgɔn ye ni o ye, nka glaze ni bɔgɔ bɛnkan (glaze fit) kɔrɔbɔ.",
+  "body-unclassified-materials": "Baarakɛminɛn minnu ma sigi jɛkulu la ({materials}), olu bɛ jate i n’a fɔ u tɛ plastic ye fo ka baarakɛminɛn jɛkulu (material class) di u ma.",
+  "body-porcelain-low-silica": "Porcelain minnu bɛ ni silica faralen ye min ka dɔgɔ ni {min}% ɲɔgɔn ye ({silica}%), olu bɛ teliya ka glaze faran (craze); glaze ni bɔgɔ bɛnkan (glaze fit) kɔrɔbɔ.",
+  "body-drying-shrinkage-high": "Jali la dɔgɔyali (drying shrinkage, {shrinkage}%) tɛmɛna {max}% kan, yɔrɔ min na farali ni kɔrɔli farati bɛ wuli.",
+  "body-casting-plastic-range": "Plastic bɔgɔ hakɛ ({plastic}%) bɛ {low}–{high}% casting-slip dan kɔrɔlen kɔkan.",
+  "body-casting-bentonite-high": "Plasticizer funulen ({plasticizer}%) tɛmɛna {max}% kan, min bɛ se ka casting slip kɛ thixotropic ye ani k’a ji bɔli suma."
 }

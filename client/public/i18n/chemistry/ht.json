@@ -28,5 +28,11 @@
   "colorant-flux": "Oksid koloran yo ({oxides}) fè pi fò nan fondan an, kidonk fòmil inite a ajiste sou yo; konpare li sèlman ak lòt emay ki rich ak koloran, pa ak limit pou emay òdinè yo.",
   "silica-high": "Fòmil inite a gen {silica} SiO₂, ki wo anpil pou yon emay: resèt la se pou yon kwison trè cho, li gen twò piti fondan, oswa li pa yon emay.",
   "loi-molecular-weight": "LOI materyèl {material} ({loi}%) pa koresponn ak pwa molekilè li, ki bay {implied}%; se LOI a ki te itilize.",
-  "molecular-weight-low": "Pwa molekilè materyèl {material} ({molecularWeight}) pi piti pase pwa oksid kwit li yo ({firedWeight}), kidonk li pa bay okenn LOI: verifye fòmil la ak pwa molekilè a."
+  "molecular-weight-low": "Pwa molekilè materyèl {material} ({molecularWeight}) pi piti pase pwa oksid kwit li yo ({firedWeight}), kidonk li pa bay okenn LOI: verifye fòmil la ak pwa molekilè a.",
+  "body-expansion-quartz": "Ekspansyon an ({expansion} × 10⁻⁶/°C) konte chak oksid kòm vè. Yon kò ajil kenbe yon pati nan silis li kòm kwatz, epi li ka devlope kristobalit, ki elaji pi plis toujou, kidonk ekspansyon reyèl li pi wo: konpare kò ajil yo avèk li, men teste adaptasyon emay la.",
+  "body-unclassified-materials": "Materyèl ki pa klase yo ({materials}) konte kòm materyèl ki pa plastik jiskaske yo resevwa yon klas materyèl.",
+  "body-porcelain-low-silica": "Pòslèn ki gen mwens pase anviwon {min}% silis ajoute ({silica}%) gen tandans fè emay yo fann fen; teste adaptasyon emay la.",
+  "body-drying-shrinkage-high": "Retresisman nan seche a ({shrinkage}%) pi wo pase {max}%, kote risk pou fann ak tòde a ogmante.",
+  "body-casting-plastic-range": "Pòsyon ajil plastik la ({plastic}%) deyò entèval abityèl {low}–{high}% pou barbotin koule a.",
+  "body-casting-bentonite-high": "Plastifyan ki gonfle a ({plasticizer}%) depase {max}%, sa ki ka fè yon barbotin koule vin tiksotropik epi dousman pou vide."
 }

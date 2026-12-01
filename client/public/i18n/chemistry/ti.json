@@ -28,5 +28,11 @@
   "colorant-flux": "መሕበርቲ ኦክሳይዳት ({oxides}) መብዛሕትኡ እቲ መምከኺ (flux) እዮም፣ ስለዚ ፎርሙላ ዩኒቲ ናብኣቶም ተዓቂኑ ኣሎ፤ ምስ ካልኦት ብመሕበርቲ ሃብታማት ዝኾኑ ግለይዛት ጥራይ ኣወዳድርዎ እምበር፣ ምስ ንስሩዓት ግለይዛት ዝኾኑ ደረታት ኣይተወዳድርዎ።",
   "silica-high": "ፎርሙላ ዩኒቲ {silica} SiO₂ ኣለዎ፣ ንግለይዝ ብዘይተለምደ መንገዲ ልዑል እዩ፥ እቲ ኣዘገጃጀት ንኣዝዩ ልዑል ምቅጻል እዩ፣ ኣዝዩ ውሑድ መምከኺ (flux) ኣለዎ፣ ወይ ግለይዝ ኣይኮነን።",
   "loi-molecular-weight": "LOI ናይ {material} ({loi}%) ምስ ሞለኪዩላዊ ክብደቱ ኣይሰማማዕን፣ እዚ {implied}% ይህብ፤ እቲ LOI ተጠቒሙ ኣሎ።",
-  "molecular-weight-low": "ሞለኪዩላዊ ክብደት ናይ {material} ({molecularWeight}) ካብቲ ዝተቓጸሉ ኦክሳይዳቱ ዝምዘንዎ ({firedWeight}) ዝወሓደ እዩ፣ ስለዚ LOI ኣይህብን፥ ነቲ ፎርሙላን ሞለኪዩላዊ ክብደትን ኣረጋግጹ።"
+  "molecular-weight-low": "ሞለኪዩላዊ ክብደት ናይ {material} ({molecularWeight}) ካብቲ ዝተቓጸሉ ኦክሳይዳቱ ዝምዘንዎ ({firedWeight}) ዝወሓደ እዩ፣ ስለዚ LOI ኣይህብን፥ ነቲ ፎርሙላን ሞለኪዩላዊ ክብደትን ኣረጋግጹ።",
+  "body-expansion-quartz": "እቲ ምስፋሕ ({expansion} × 10⁻⁶/°C) ንነፍሲ ወከፍ ኦክሳይድ ከም ብርጭቆ ይቘጽሮ። ሓደ ኣካል ካይላ ንገለ ክፋል ሲሊካኡ ከም ኳርትዝ ይሕዞ፣ ብዝያዳ ዝሰፍሑ ክሪስቶባላይት እውን ከዕቢ ይኽእል እዩ፣ ስለዚ ናይ ሓቂ ምስፋሑ ዝለዓለ እዩ፥ ኣካላት ካይላ ብእኡ ኣወዳድሩ፣ ግናኸ ምስምማዕ ግለይዝ ፈትኑ።",
+  "body-unclassified-materials": "ዘይተመደቡ ጥረ ነገራት ({materials}) ምድብ ጥረ ነገር ክሳብ ዝወሃቦም ከም ዘይፕላስቲካዊ (non-plastic) ይቑጸሩ።",
+  "body-porcelain-low-silica": "ካብ ኣስታት {min}% ዝተወሰኸ ሲሊካ ({silica}%) ዝውሕድ ዘለዎም ፖርሲሊናት ኣብ ግለይዛት ደቀቕቲ ነቓዓት (crazing) ክፈጥሩ ይዝንብሉ፤ ምስምማዕ ግለይዝ ፈትኑ።",
+  "body-drying-shrinkage-high": "ኣብ ምንቃጽ ዝርአ ምዕባጥ ({shrinkage}%) ካብ {max}% ንላዕሊ እዩ፣ ኣብኡ ድማ ናይ ምንቃዕን ምጥዋይን ሓደጋ ይውስኽ።",
+  "body-casting-plastic-range": "ብጽሒት ፕላስቲካዊ ካይላ ({plastic}%) ካብቲ ልሙድ {low}–{high}% መስኮት ናይ ምፍሳስ ስሊፕ (casting-slip) ወጻኢ እዩ።",
+  "body-casting-bentonite-high": "ዝሓብጥ መተዓጻጸፊ ({plasticizer}%) ካብ {max}% ይሓልፍ፣ እዚ ድማ ንሓደ ናይ ምፍሳስ ስሊፕ ቲክሶትሮፒክ ክገብሮን ንምፍሳስ ድማ ከደንጕዮን ይኽእል።"
 }
