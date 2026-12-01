@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Wɔrekyerɛ akwankyerɛ yi sɛ wɔhye kɔsi cones, sɛdeɛ wɔahyehyɛ wɔ Nhyehyɛeɛ mu.",
+    "temperature": "Wɔrekyerɛ akwankyerɛ yi sɛ wɔhye nam ɔhyew (temperature) so, sɛdeɛ wɔahyehyɛ wɔ Nhyehyɛeɛ mu.",
+    "showTemperature": "Kyerɛ no ma ogya-hye nam ɔhyew so",
+    "showCones": "Kyerɛ no ma ogya-hye kɔsi cones",
+    "sk": "Wɔrekyerɛ akwankyerɛ yi sɛ wɔhye kɔsi SK cones (JIS R 8101), sɛdeɛ wɔahyehyɛ wɔ Nhyehyɛeɛ mu.",
+    "showSk": "Kyerɛ no ma ogya-hye kɔsi SK cones (JIS R 8101)",
+    "showOrton": "Kyerɛ no ma ogya-hye kɔsi Orton cones"
+  },
+  "notTranslated": "Yɛnnya nkyerɛɛ akwankyerɛ yi aseɛ, enti ɛda so wɔ Borɔfo mu.",
+  "sectionInEnglish": "Ɔfa yi asesa firi bere a wɔkyerɛɛ aseɛ no, enti ɛda so wɔ Borɔfo mu kɔsi sɛ wɔbɛsesa ne nkyerɛaseɛ no ama no ayɛ foforɔ.",
+  "list": {
+    "title": "Akwankyerɛ",
+    "lead": "Akwankyerɛ a ɛmu da hɔ ma anwemfo foforɔ: firi deɛ glaze yɛ so kɔsi ne hye so, ne sɛdeɛ wobɛbɔ obiara ho ban wɔ kwan so.",
+    "note": "Akwankyerɛ yi boaboa deɛ nneɛma-yɛfoɔ, ahobammɔ nnwuma ne anwemfo a wɔwɔ suahunu tintim ano, a nhyɛaseɛ wɔ biara awieeɛ. Ɛyɛ mfitiaseɛ, ɛnyɛ ananmusi ma wo nneɛma safety data sheets, wo kiln nwoma anaa wo mantam mmara.",
+    "glazingBasics": {
+      "title": "Glaze ho nnyinasoɔ firi mfitiaseɛ",
+      "text": "Deɛ glaze yɛ, sɛdeɛ ɛnane, ne asɛmfua biara a wobɛhyia wɔ recipe anaa kotokuo so, wɔakyerɛkyerɛ mu."
+    },
+    "makingAGlaze": {
+      "title": "Sɛdeɛ wɔyɛ glaze",
+      "text": "Nneɛma tɔ, kora, kari, mfra ne sɔneeɛ mu sɔne, afei ne sɔhwɛ ne nkrataa kora."
+    },
+    "safeMixing": {
+      "title": "Mfra a ahobammɔ wɔ mu ne mframa pa",
+      "text": "Mfuturo, respirators, ahotew, nneɛma a ɛhia ahwɛyie paa, ne kiln mframa-yi."
+    },
+    "homeSafety": {
+      "title": "Mma w’abusua awuduro",
+      "text": "Nkukuo-nwene wɔ fie ne mmɔfra ne afie-mmoa: kora, mfuturo, kiln no, ne deɛ wobɛyɛ sɛ obi mene biribi a."
+    },
+    "firing": {
+      "title": "Kiln mu hye a ɛnyɛ den",
+      "text": "Cones, kiln sitters ne nsa-no-ano switches, ne nhyehyɛeɛ ma bisque ne glaze hye."
+    },
+    "learnWithJohnBritt": {
+      "title": "Sua adeɛ wɔ John Britt glaze adesua a ɛyɛ kwa mu",
+      "text": "Ne video adesua a ɛyɛ kwa wɔ YouTube, asɛmpɔw biara, ne yɛn akwankyerɛ a wobɛkenkan ne nsɔhwɛ a wobɛyɛ wɔ Glazecalc mu. Wɔ Borɔfo mu."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Glaze nkontabuo ho nkyerɛkyerɛ",
+      "text": "Adesua 6 ma adesua kuw anaa sukuu, firi triaxial tiles so kɔsi unity formula a wɔbu no akwan mmienu no nyinaa so, a nkrataa a wɔprinti ka ho."
+    }
+  },
+  "more": "Akwankyerɛ foforɔ",
+  "related": {
+    "heading": "Nkrataa a wɔhwɛ so",
+    "cones": {
+      "title": "Cone chart",
+      "text": "Orton ne SK cones ne wɔn hyew wɔ °C ne °F, ne faako a nkontabuo biara firi."
+    },
+    "materials": {
+      "title": "Standard nneɛma",
+      "text": "Adeɛ biara a ɛwɔ nneɛma kora-bea no mu ne n’oxide nhwehwɛmu, unity formula mmoa ne asiane ahodoɔ."
+    },
+    "famous": {
+      "title": "Glaze ahodoɔ a agye din",
+      "text": "Glaze ahodoɔ a wɔnim wɔ wiase nyinaa, biara firi ne tete mantam nneɛma mu, ne unity formula, ne deɛ wɔde nneɛma a wɔtɔn wɔ faako a wowɔ yɛ."
+    }
+  },
+  "contents": "Wɔ kratafa yi so",
+  "poison": {
+    "numbersFor": "Nɔma ahodoɔ ma",
+    "choose": "Paw wo man anaa mantam",
+    "label": "Deɛ wobɛfrɛ no wɔ {region}",
+    "caption": "Deɛ wobɛfrɛ no wɔ {region} (nɔma ahodoɔ a wɔahwɛ mu {date})",
+    "for": "Ma",
+    "call": "Frɛ",
+    "notes": "Nnɔnhwerewa ne nsɛm",
+    "emergency": "Ntɛmpɛ asɛm: wanware, ɔnnhome, anaa atwiri",
+    "poisonAdvice": "{who, select, children {Awuduro ho afotusɛm: {name} (mmɔfra nko ara)} other {Awuduro ho afotusɛm: {name}}}",
+    "or": "anaa {number}",
+    "orCall": "anaa <link>{number}</link>",
+    "online": "Wɔ intanɛt so: <link>{name}</link>.",
+    "poisonAdviceNone": "Awuduro ho afotusɛm",
+    "noLine": "Yɛantumi anhu bagua awuduro frɛ-bea wɔ ha. Frɛ wo dɔkota, anaa ntɛmpɛ nɔma sɛ ɛhia ntɛm a.",
+    "medicalAdvice": "Ayaresa afotusɛm: {name}",
+    "animals": "Mmoa: {name}",
+    "animalsNone": "Mmoa",
+    "vet": "Frɛ wo mmoa dɔkota.",
+    "checkedOn": "Wɔhwɛɛ mu wɔ:",
+    "choosePrompt": "Paw wo man anaa mantam na wohwɛ deɛ wobɛfrɛ no wɔ hɔ.",
+    "ministry": "Apɔmuden asoeɛ kratafa: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz wɔ imperial pint baako mu ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Adwuma-tɔn-bea wɔ",
+    "label": "Adwuma-tɔn-bea wɔ {region}",
+    "caption": "Adwuma-tɔn-bea bi a wɔtɔn glaze nneɛma mono wɔ {region} (wɔhwɛɛ mu {date})",
+    "nearbyCaption": "Adwuma-tɔn-bea a ɛwɔ baabi foforɔ a wɔka sɛ wɔde ba {region} (wɔhwɛɛ mu {date})",
+    "shop": "Adwuma-tɔn-bea",
+    "sells": "Deɛ wɔtɔn",
+    "packs": "Nneɛma a wɔahunu",
+    "seen": "Nneɛma a wɔahunu, sɛdeɛ adwuma-tɔn-bea no frɛ wɔn",
+    "what": {
+      "materials": "glaze nneɛma mono",
+      "frits": "frits",
+      "oxides": "oxides",
+      "stains": "stains",
+      "clays": "dɔteɛ",
+      "glazes": "glaze a wɔayɛ awie",
+      "kilns": "kilns"
+    },
+    "none": "Yɛanhunu adwuma-tɔn-bea biara a ɛtɔn glaze nneɛma mono wɔ {region}.",
+    "unknown": "Yɛnnya nhwehwɛɛ adwuma-tɔn-bea wɔ {region}.",
+    "choosePrompt": "Paw wo man anaa mantam na wohwɛ adwuma-tɔn-bea a ɛwɔ hɔ."
+  },
+  "silica": {
+    "limitIn": "Anohyeto wɔ",
+    "label": "Silica anohyeto wɔ {region}",
+    "caption": "Adwuma-mu anohyeto ma respirable crystalline silica wɔ {region}, nnɔnhwerewa 8 nkyekyɛmu (wɔhwɛɛ mu {date})",
+    "captionControl": "Nhwɛso-susudeɛ ma respirable crystalline silica wɔ adwuma-bea mframa mu wɔ {region} (wɔhwɛɛ mu {date})",
+    "both": "Quartz ne cristobalite",
+    "freeSilica": "Free silica",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Adeyɛ anohyeto (Action level)",
+    "formula": "Control concentration, faako a Q yɛ free silica a ɛwɔ mfuturo no mu, wɔ % mu",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Anohyeto ma respirable quartz, faako a Q yɛ silica (SiO₂) a ɛwɔ mfuturo no mu, wɔ % mu",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, ma mfuturo a ɛyɛ quartz nko ara",
+    "cristobaliteAll": "Cristobalite, ma mfuturo a ɛyɛ cristobalite nko ara",
+    "allFree": "Control concentration ma mfuturo a ɛyɛ free silica nko ara",
+    "bandFromTo": "Mfuturo a ɛwɔ {from}% kɔsi {to}% free silica (SiO₂)",
+    "bandOverTo": "Mfuturo a ɛboro {from}% so kɔsi {to}% free silica",
+    "bandAbove": "Mfuturo a ɛboro {from}% free silica so",
+    "untilDate": "Kɔsi {date}",
+    "fromDate": "Firi {date}",
+    "beforeFormula": "Anohyeto ma respirable mfuturo, faako a Q yɛ crystalline silica a ɛwɔ mu, wɔ % mu",
+    "beforeAll": "Ma mfuturo a ɛyɛ crystalline silica nko ara",
+    "recommended": "Deɛ {abbr} kyerɛ",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Mmara anohyeto a ɛkyekyere.",
+      "indicative": "Akwankyerɛ anohyeto: nhwɛso dodow, ɛnyɛ mmara kɔkɔbɔ.",
+      "assessment": "Nhwehwɛmu susudeɛ, ɛnyɛ mmara anohyeto.",
+      "control": "Control concentration (管理濃度): susudeɛ a wɔde bu adwuma-bea mframa mu atɛn firi nhwehwɛmu mu, ɛnyɛ anohyeto ma deɛ onipa baako home."
+    },
+    "setBy": "<link>{law}</link> na ɛhyehyɛɛ.",
+    "from": "Ɛyɛ adwuma firi {date}.",
+    "beforeSetBy": "Kɔsi saa bere no, <link>{law}</link> na ɛhyehyɛ anohyeto no.",
+    "lowerThanEu": "Ɛsua kyɛn EU mmara anohyeto {value} mg/m³ no.",
+    "sameAsEu": "Ɛyɛ pɛ ne EU mmara anohyeto no.",
+    "recommendedBy": "{abbr} ({by}) kamfo saa dodow yi wɔ ne <link>{title}</link> mu. Ɛnyɛ mmara.",
+    "respirators": "Wɔtɔn mfuturo masks wɔ ha wɔ su mu: {everyday} ma glaze mfuturo, anaa {higher} ma ahobammɔ kɛseɛ (<link>aban su ahodoɔ</link>).",
+    "unknown": "Yɛantumi ansi ɔman no anohyeto so dua wɔ {region}. EU mmara anohyeto {value} mg/m³ no yɛ adwuma wɔ ɔman biara a ɛka ho mu.",
+    "noData": "Yɛnnya nnsii anohyeto no so dua wɔ {region}.",
+    "statesLabel": "Anohyeto a amansin ahyehyɛ wɔ {region}",
+    "statesCaption": "Anohyeto a amansin bi ahyehyɛ ama mfuturo a quartz wɔ mu, faako a Q yɛ quartz a ɛwɔ mfuturo no mu, wɔ % mu. Yɛkenkan no wɔ nkrataa a afoforɔ tintimiiɛ mu nko ara, enti yɛnnsii so dua (wɔhwɛɛ mu {date}).",
+    "state": "Ɔmansin",
+    "respirableDust": "Respirable mfuturo",
+    "totalDust": "Mfuturo nyinaa",
+    "cutOff": "Wɔatwa no wɔ krataa a yɛkenkaneeɛ no mu",
+    "stateSetBy": "{area}: <link>{law}</link> na ɛhyehyɛɛ.",
+    "agency": "Ɔman kuw ma adwuma-mu ahobammɔ: <link>{name}</link>.",
+    "agencySilica": "Ne <link>kratafa wɔ silica ho</link>.",
+    "choosePrompt": "Paw wo man anaa mantam na wohwɛ n’anohyeto."
+  },
+  "food": {
+    "rulesIn": "Mmara wɔ",
+    "label": "Anohyeto ma dɔteɛ nkukuo wɔ {region}",
+    "caption": "Deɛ kukuo a wɔahye bɛtumi ayi ama wɔ mmara sɔhwɛ mu, wɔ {region} (wɔhwɛɛ mu {date})",
+    "article": "Kukuo su",
+    "lead": "Sumbui (Pb)",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Nkukuo a wontumi nhyɛ mu ma, anaa emu nnyɛ dɔ kyɛn 25 mm",
+      "fillable": "Nkukuo foforɔ a wɔbɛtumi ahyɛ mu ma",
+      "cooking": "Anoa nkukuo kɛseɛ biara, ne adaka ne kora nkukuo a ɛboro 3 L",
+      "rimBand": "Kukuo a wɔde nom ano: 2 cm nkyɛn, wɔ mu ne abɔnten",
+      "rimArticle": "Kukuo a wɔde nom ano: 20 mm nkyɛn wɔ atifi ano abɔnten, wɔ kukuo biara so",
+      "flatware": "Flatware (prɛte), emu nnyɛ dɔ kyɛn 25 mm",
+      "smallHollow": "Hollowware nketewa, wɔ 1.1 L ase, gye sɛ kuruwa ne mugs",
+      "cups": "Kuruwa ne mugs",
+      "largeHollow": "Hollowware akɛseɛ, 1.1 L anaa deɛ ɛboro so, gye sɛ nhina",
+      "pitchers": "Nhina (Pitchers)",
+      "auSmall": "Kuruwa, mugs, nhina, ayowa, teapots ne adidie nkukuo foforɔ wɔ 1100 mL ase",
+      "auLarge": "Saa ara, 1100 mL anaa deɛ ɛboro so",
+      "auPlates": "Prɛte, saucers ne adidie nkukuo a ɛte saa",
+      "auCooking": "Anoa nkukuo",
+      "jpFlat": "Nkukuo a wontumi nhyɛ mu ma, anaa emu nnyɛ dɔ nnu 2.5 cm",
+      "jpSmall": "Nkukuo foforɔ wɔ 1.1 L ase, a ɛnyɛ anoa deɛ",
+      "jpLarge": "Nkukuo foforɔ firi 1.1 L kɔsi 3 L ase, a ɛnyɛ anoa deɛ",
+      "jpStorage": "Nkukuo foforɔ a ɛyɛ 3 L anaa deɛ ɛboro so, a ɛnyɛ anoa deɛ",
+      "jpCooking": "Anoa nkukuo, 2.5 cm dɔ anaa deɛ ɛboro so",
+      "krFlat": "Nkukuo a wontumi nhyɛ mu ma, anaa emu nnyɛ dɔ nnu 2.5 cm",
+      "krSmall": "Nkukuo foforɔ a wɔbɛtumi ahyɛ mu ma, wɔ 1.1 L ase",
+      "krMedium": "Nkukuo foforɔ a wɔbɛtumi ahyɛ mu ma, firi 1.1 L kɔsi 3 L ase",
+      "krStorage": "Nkukuo foforɔ a wɔbɛtumi ahyɛ mu ma, 3 L anaa deɛ ɛboro so",
+      "krCooking": "Anoa nkukuo, a wɔde ma aduane yɛ hyew",
+      "twFlat": "Nkukuo a wontumi nhyɛ mu ma, anaa emu dɔ mmoro 2.5 cm so",
+      "twSmall": "Nkukuo a emu dɔ boro 2.5 cm so, kɔsi 1.1 L",
+      "twLarge": "Nkukuo a emu dɔ boro 2.5 cm so, boro 1.1 L so",
+      "myFlat": "Flatware (prɛte)",
+      "mySmall": "Hollowware nketewa",
+      "myLarge": "Hollowware akɛseɛ",
+      "myCooking": "Anoa nkukuo",
+      "idFlat": "Nkukuo a emu dɔ mmoro 25 mm so wɔ mu",
+      "idSmall": "Nkukuo a emu dɔ boro 25 mm so wɔ mu, wɔ 1100 mL ase",
+      "idLarge": "Nkukuo a emu dɔ boro 25 mm so wɔ mu, 1100 mL anaa deɛ ɛboro so",
+      "thFlat": "Nkukuo a emu dɔ mmoro 25 mm so",
+      "thSmall": "Nkukuo a emu dɔ boro 25 mm so, wɔ 1.1 L ase",
+      "thLarge": "Nkukuo a emu dɔ boro 25 mm so, 1.1 L anaa deɛ ɛboro so",
+      "thInfant": "Nkukuo ma mmɔfra a wɔadi abosome kɔsi 12 aduane",
+      "thCooking": "Anoa nkukuo, a wɔayɛ sɛ ɛngyina anoa hyew ano",
+      "vnFlat": "Nkukuo a emu nnyɛ dɔ, a wɔde kura anaa wɔde noa aduane",
+      "vnSmall": "Nkukuo a emu dɔ a wɔde kura aduane, wɔ 1100 mL ase",
+      "vnMedium": "Nkukuo a emu dɔ a wɔde kura aduane, firi 1100 mL kɔsi 3000 mL ase",
+      "vnStorage": "Nkukuo a emu dɔ a wɔde kura aduane, 3000 mL anaa deɛ ɛboro so",
+      "vnCooking": "Nkukuo a emu dɔ a wɔde noa aduane",
+      "vnCups": "Kuruwa ne ayowa nketewa",
+      "cnFlat": "Flat ware, 25 mm dɔ anaa deɛ ɛsua kyɛn so",
+      "cnSmall": "Small hollow ware, wɔ 1.1 L ase, gye sɛ kuruwa",
+      "cnLarge": "Large hollow ware, firi 1.1 L kɔsi 3 L ase",
+      "cnStorage": "Kora nhina, 3 L anaa deɛ ɛboro so",
+      "cnCups": "Kuruwa, ma nsuo anaa nnommeɛ",
+      "cnCooking": "Anoa nkukuo, a wɔde ma aduane yɛ hyew",
+      "eaeuLarge": "Large hollowware, 1.1 L anaa deɛ ɛboro so",
+      "eaeuStorage": "Kora nkukuo a emu dɔ"
+    },
+    "judged": {
+      "average": "nkukuo 6 nkyekyɛmu",
+      "each": "6 no mu biara",
+      "averageOf": "nkukuo {count} nkyekyɛmu",
+      "eachOf": "{count} no mu biara"
+    },
+    "euRules": "EU mmara na ɛyɛ adwuma wɔ ha.",
+    "law": "<link>{law}</link> na ɛhyehyɛɛ.",
+    "inForce": "Ɛyɛ adwuma firi {date}.",
+    "atMost": "Kukuo bi twa sɔhwɛ no sɛ ɛnnyi adeɛ biara a ɛboro anohyeto no so: mmara no ka sɛ “ɛmmoro so”.",
+    "ppm": "ppm wɔ ha kyerɛ milligrams wɔ sɔhwɛ nsuo litre baako mu (mg/L).",
+    "unknown": "Yɛnnya nnsii mmara no so dua wɔ {region}.",
+    "none": "Mmara biara nni {region} a ɛhyehyɛ anohyeto ma sumbui (Pb) ne cadmium a kukuo a wɔahye bɛtumi ayi ama (wɔhwɛɛ mu {date}).",
+    "noneSource": "Fapem: <link>{law}</link>.",
+    "choosePrompt": "Paw wo man anaa mantam na wohwɛ ne mmara."
+  },
+  "equivalents": {
+    "buyingIn": "Tɔ wɔ",
+    "label": "{library, select, US {Ananmusifoɔ a wɔtɔn wɔ US} UK {Ananmusifoɔ a wɔtɔn wɔ UK} EU {Ananmusifoɔ a wɔtɔn wɔ EU} JP {Ananmusifoɔ a wɔtɔn wɔ Japan} other {Ananmusifoɔ a wɔtɔn wɔ Australia ne New Zealand}}",
+    "caption": "{library, select, US {Nneɛma a wɔnntɔn wɔ US, biara ne deɛ ɛbɛn no paa a wɔtɔn wɔ hɔ} UK {Nneɛma a wɔnntɔn wɔ UK, biara ne deɛ ɛbɛn no paa a wɔtɔn wɔ hɔ} EU {Nneɛma a wɔnntɔn wɔ EU, biara ne deɛ ɛbɛn no paa a wɔtɔn wɔ hɔ} JP {Nneɛma a wɔnntɔn wɔ Japan, biara ne deɛ ɛbɛn no paa a wɔtɔn wɔ hɔ} other {Nneɛma a wɔnntɔn wɔ Australia ne New Zealand, biara ne deɛ ɛbɛn no paa a wɔtɔn wɔ hɔ}}",
+    "material": "Wɔ recipe mu",
+    "soldIn": "Wɔtɔn wɔ",
+    "closest": "{library, select, US {Deɛ ɛbɛn paa a wɔtɔn wɔ US} UK {Deɛ ɛbɛn paa a wɔtɔn wɔ UK} EU {Deɛ ɛbɛn paa a wɔtɔn wɔ EU} JP {Deɛ ɛbɛn paa a wɔtɔn wɔ Japan} other {Deɛ ɛbɛn paa a wɔtɔn wɔ Australia ne New Zealand}}",
+    "apart": "nsonsonoeɛ yɛ {grams} g wɔ 100 g biara mu",
+    "noneClose": "Biribiara nni 15 g ntam wɔ 100 g biara mu: toto ho nam chemistry so.",
+    "loading": "Ɛrebue nneɛma kora-bea no…",
+    "failed": "Antumi ambue nneɛma kora-bea no. Sɔ hwɛ bio akyire yi.",
+    "choosePrompt": "Paw wo man anaa mantam na wohwɛ deɛ wɔtɔn wɔ hɔ."
+  },
+  "stull": {
+    "title": "Stull chart: silica ne alumina wɔ unity formula mu",
+    "regions": {
+      "unfused": "ɛnnya nnaneɛ",
+      "matte": "matte (ɛnhyerɛn)",
+      "semi-matte": "semi-matte",
+      "bright": "ɛhyerɛn (bright)",
+      "underfired": "wɔnhyee no nnuruu",
+      "crazed": "ɛpaepae (crazed)"
+    },
+    "keyBright": "Nsensaneeɛ nketewa: faako a Stull glaze ahodoɔ hyerɛn paa.",
+    "keyCrazed": "Nsensaneeɛ a ɛtwitwa mu: faako a wɔpaepaeeɛ.",
+    "note": "Akwankyerɛ na ɛyɛ, ɛnyɛ nkɔmhyɛ. R. T. Stull (Transactions of the American Ceramic Society, 1912) hyee bɛyɛ cone 11 a fluxes no gyina pɛpɛɛpɛ wɔ 0.3 K₂O ne 0.7 CaO; fluxes foforɔ ne ogya-hye foforɔ twa mmeaemmeae no, na glaze a ɛyɛ matte efiri sɛ wɔnhyee no nnuruu nko ara bɛtumi ada adi sɛ ɛhyerɛn. Mmeaemmeae no te sɛdeɛ Glazy twerɛ wɔn no.",
+    "inGuide": "Silica (SiO₂) da nkyɛn, firi bɛyɛ 1 kɔsi 7, na alumina (Al₂O₃) kɔ soro, firi 0 kɔsi 1, mmienu no nyinaa firi unity formula no mu. Ntaabo bue firi benkum: unfused wɔ atifi benkum, afei matte, afei semi-matte. Ɔfa a nsensaneeɛ nni mu wɔ wɔn nifa so no yɛ bright, na nsensaneeɛ nketewa a ɛwɔ mu no yɛ faako a Stull glaze ahodoɔ hyerɛn paa. Underfired wɔ aseɛ nifa so, a alumina sua na silica dɔɔso. Nsensaneeɛ a ɛtwitwa mu wɔ chart no aseɛ ne ne benkum nkyɛn no yɛ faako a ne nsɔhwɛ ahodoɔ paepaeeɛ."
+  }
+}

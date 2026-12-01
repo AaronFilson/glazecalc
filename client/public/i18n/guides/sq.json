@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Ky udhëzues shfaqet për pjekjen me kone, siç është vendosur te Cilësime.",
+    "temperature": "Ky udhëzues shfaqet për pjekjen me temperaturë, siç është vendosur te Cilësime.",
+    "showTemperature": "Shfaqeni për pjekjen me temperaturë",
+    "showCones": "Shfaqeni për pjekjen me kone",
+    "sk": "Ky udhëzues shfaqet për pjekjen me konet SK (JIS R 8101), siç është vendosur te Cilësime.",
+    "showSk": "Shfaqeni për pjekjen me konet SK (JIS R 8101)",
+    "showOrton": "Shfaqeni për pjekjen me konet Orton"
+  },
+  "notTranslated": "Ky udhëzues nuk është përkthyer ende, kështu që shfaqet në anglisht.",
+  "sectionInEnglish": "Kjo pjesë ka ndryshuar që kur është përkthyer, kështu që shfaqet në anglisht derisa përkthimi i saj të përditësohet.",
+  "list": {
+    "title": "Udhëzues",
+    "lead": "Udhëzues në gjuhë të thjeshtë për qeramistët e rinj: nga ajo çfarë është glazura deri te pjekja e saj dhe mbrojtja e të gjithëve gjatë rrugës.",
+    "note": "Këta udhëzues mbledhin atë që publikojnë prodhuesit, agjencitë e sigurisë dhe qeramistët me përvojë, me burimet në fund të secilit. Ata janë një pikënisje, jo një zëvendësim për fletët e të dhënave të sigurisë të materialeve tuaja, manualin e furrës suaj ose rregullat vendore.",
+    "glazingBasics": {
+      "title": "Glazurimi nga parimet bazë",
+      "text": "Çfarë është një glazurë, si shkrihet dhe shpjegimi i çdo fjale që do të hasni në një recetë ose thes."
+    },
+    "makingAGlaze": {
+      "title": "Si të përgatisni një glazurë",
+      "text": "Blerja, ruajtja, peshimi, përzierja dhe shoshitja e një glazure, pastaj testimi dhe mbajtja e shënimeve."
+    },
+    "safeMixing": {
+      "title": "Përzierja e sigurt dhe ajrosja",
+      "text": "Pluhuri, respiratorët, pastrimi, materialet që kërkojnë më shumë kujdes dhe ajrosja e furrës."
+    },
+    "homeSafety": {
+      "title": "Mos helmoni familjen tuaj",
+      "text": "Qeramika në shtëpi me fëmijë dhe kafshë shtëpiake: ruajtja, pluhuri, furra dhe çfarë të bëni nëse gëlltitet diçka."
+    },
+    "firing": {
+      "title": "Pjekja në një furrë bazë qeramike",
+      "text": "Konet, ndërprerësit mekanikë me kon dhe çelësat manualë, me programe për pjekjen e parë dhe të glazurës."
+    },
+    "learnWithJohnBritt": {
+      "title": "Mësoni me kursin falas të glazurave të John Britt",
+      "text": "Kursi i tij falas me video në YouTube, njësi pas njësie, me udhëzuesit tanë për t’i lexuar dhe ushtrimet për t’i provuar në Glazecalc. Në anglisht."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Mësimdhënia e llogaritjes së glazurave",
+      "text": "6 seanca për një klasë ose grup studimi, nga pllakëzat triaksiale te formula unitare e punuar në të dy drejtimet, me fletë pune për printim."
+    }
+  },
+  "more": "Më shumë udhëzues",
+  "related": {
+    "heading": "Faqet e referencës",
+    "cones": {
+      "title": "Tabela e koneve",
+      "text": "Konet Orton dhe SK me temperaturat e tyre në °C dhe °F, dhe nga vjen secila shifër."
+    },
+    "materials": {
+      "title": "Materialet standarde",
+      "text": "Secili material në bibliotekë me analizën e oksideve, kontributin në formulën unitare dhe rreziqet e tij."
+    },
+    "famous": {
+      "title": "Glazura të njohura",
+      "text": "Glazura të njohura në mbarë botën, secila nga materialet e saj tradicionale vendase, me formulën e saj unitare dhe një version nga materialet që shiten aty ku jeni."
+    }
+  },
+  "contents": "Në këtë faqe",
+  "poison": {
+    "numbersFor": "Numrat për",
+    "choose": "Zgjidhni vendin ose rajonin tuaj",
+    "label": "Kë të telefononi: {region}",
+    "caption": "Kë të telefononi: {region} (numrat të kontrolluar më {date})",
+    "for": "Për",
+    "call": "Telefononi",
+    "notes": "Oraret dhe shënimet",
+    "emergency": "Një emergjencë: pa ndjenja, nuk merr frymë, krizë konvulsive",
+    "poisonAdvice": "{who, select, children {Këshilla për helmimet: {name} (vetëm për fëmijë)} other {Këshilla për helmimet: {name}}}",
+    "or": "ose {number}",
+    "orCall": "ose <link>{number}</link>",
+    "online": "Në internet: <link>{name}</link>.",
+    "poisonAdviceNone": "Këshilla për helmimet",
+    "noLine": "Nuk mundëm të konfirmonim një linjë publike për helmimet këtu. Telefononi mjekun tuaj, ose numrin e emergjencës nëse është urgjente.",
+    "medicalAdvice": "Këshilla mjekësore: {name}",
+    "animals": "Kafshët: {name}",
+    "animalsNone": "Kafshët",
+    "vet": "Telefononi veterinerin tuaj.",
+    "checkedOn": "Kontrolluar më:",
+    "choosePrompt": "Zgjidhni vendin ose rajonin tuaj për të parë kë të telefononi atje.",
+    "ministry": "Faqja e ministrisë së shëndetësisë: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz për pintë perandorake ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Dyqane në",
+    "label": "Dyqane: {region}",
+    "caption": "Disa dyqane që shesin lëndë të para glazurore në {region} (kontrolluar më {date})",
+    "nearbyCaption": "Dyqane gjetkë që thonë se dërgojnë në {region} (kontrolluar më {date})",
+    "shop": "Dyqani",
+    "sells": "Shet",
+    "packs": "Paketime të para",
+    "seen": "Materiale të para, sipas emrave të dyqanit",
+    "what": {
+      "materials": "lëndë të para glazurore",
+      "frits": "frita",
+      "oxides": "okside",
+      "stains": "pigmente",
+      "clays": "argjilë",
+      "glazes": "glazura të gatshme",
+      "kilns": "furra qeramike"
+    },
+    "none": "Nuk gjetëm asnjë dyqan që shet lëndë të para glazurore ({region}).",
+    "unknown": "Nuk kemi kërkuar ende dyqane ({region}).",
+    "choosePrompt": "Zgjidhni vendin ose rajonin tuaj për të parë dyqanet atje."
+  },
+  "silica": {
+    "limitIn": "Kufiri në",
+    "label": "Kufiri i silicës ({region})",
+    "caption": "Kufiri në vendin e punës për silicën kristaline të thithshme ({region}), mesatare 8-orëshe (kontrolluar më {date})",
+    "captionControl": "Masa referuese për silicën kristaline të thithshme në ajrin e një zone pune ({region}) (kontrolluar më {date})",
+    "both": "Kuarc dhe kristobalit",
+    "freeSilica": "Silicë e lirë",
+    "quartz": "Kuarc",
+    "cristobalite": "Kristobalit",
+    "actionLevel": "Niveli i veprimit",
+    "formula": "Përqendrimi i kontrollit, ku Q është silica e lirë në pluhur, në %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Kufiri për kuarcin e thithshëm, ku Q është silica (SiO₂) në pluhur, në %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kuarc, për pluhur që është tërësisht kuarc",
+    "cristobaliteAll": "Kristobalit, për pluhur që është tërësisht kristobalit",
+    "allFree": "Përqendrimi i kontrollit për pluhur që është tërësisht silicë e lirë",
+    "bandFromTo": "Pluhur me {from}% deri në {to}% silicë të lirë (SiO₂)",
+    "bandOverTo": "Pluhur me më shumë se {from}% dhe deri në {to}% silicë të lirë",
+    "bandAbove": "Pluhur me më shumë se {from}% silicë të lirë",
+    "untilDate": "Deri më {date}",
+    "fromDate": "Nga {date}",
+    "beforeFormula": "Kufiri për pluhurin e thithshëm, ku Q është silica kristaline në të, në %",
+    "beforeAll": "Për pluhur që është tërësisht silicë kristaline",
+    "recommended": "Rekomanduar nga {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Një kufi detyrues.",
+      "indicative": "Një kufi tregues: vlerë udhëzuese, jo tavan ligjor.",
+      "assessment": "Një kriter vlerësimi, jo kufi detyrues.",
+      "control": "Një përqendrim kontrolli (管理濃度): masa referuese për vlerësimin e ajrit të një zone pune nga matjet atje, jo një kufi mbi atë që thith një person."
+    },
+    "setBy": "Përcaktuar nga <link>{law}</link>.",
+    "from": "Zbatohet nga {date}.",
+    "beforeSetBy": "Deri atëherë, kufiri përcaktohet nga <link>{law}</link>.",
+    "lowerThanEu": "Më i ulët se kufiri detyrues i BE-së prej {value} mg/m³.",
+    "sameAsEu": "I njëjtë me kufirin detyrues të BE-së.",
+    "recommendedBy": "{abbr} ({by}) e rekomandon këtë vlerë në <link>{title}</link>. Nuk është ligj.",
+    "respirators": "Maskat e pluhurit këtu shiten sipas klasës: {everyday} për pluhurin e glazurës, ose {higher} për më shumë mbrojtje (<link>klasat zyrtare</link>).",
+    "unknown": "Nuk mundëm ta konfirmonim kufirin kombëtar ({region}). Kufiri detyrues i BE-së prej {value} mg/m³ zbatohet në çdo shtet anëtar.",
+    "noData": "Nuk e kemi konfirmuar ende kufirin ({region}).",
+    "statesLabel": "Kufijtë e vendosur nga shtetet ({region})",
+    "statesCaption": "Kufijtë që disa shtete kanë vendosur për pluhurin me kuarc, ku Q është kuarci në pluhur, në %. I lexuam vetëm në kopje të botuara nga të tjerët, prandaj nuk janë të konfirmuar (kontrolluar më {date}).",
+    "state": "Shteti",
+    "respirableDust": "Pluhuri i thithshëm",
+    "totalDust": "Pluhuri total",
+    "cutOff": "E prerë në kopjen që lexuam",
+    "stateSetBy": "{area}: përcaktuar nga <link>{law}</link>.",
+    "agency": "Organi kombëtar për sigurinë në punë: <link>{name}</link>.",
+    "agencySilica": "<link>Faqja e tij për silicën</link>.",
+    "choosePrompt": "Zgjidhni vendin ose rajonin tuaj për të parë kufirin e tij."
+  },
+  "food": {
+    "rulesIn": "Rregullat në",
+    "label": "Kufijtë për enët qeramike ({region})",
+    "caption": "Çfarë mund të çlirojë një copë e pjekur në testin ligjor ({region}, kontrolluar më {date})",
+    "article": "Lloji i copës",
+    "lead": "Plumb",
+    "cadmium": "Kadmium",
+    "category": {
+      "flat": "Copa që nuk mund të mbushen, ose jo më të thella se 25 mm",
+      "fillable": "Copa të tjera që mund të mbushen",
+      "cooking": "Enë gatimi të çdo madhësie, dhe enë paketimi e ruajtjeje mbi 3 L",
+      "rimBand": "Buza e një cope për të pirë: një shirit 2 cm, brenda dhe jashtë",
+      "rimArticle": "Buza e një cope për të pirë: një shirit 20 mm jashtë skajit të sipërm, për copë",
+      "flatware": "Enë të cekëta, jo më të thella se 25 mm",
+      "smallHollow": "Enë të thella të vogla, nën 1,1 L, përveç filxhanëve dhe gotave",
+      "cups": "Filxhanë dhe gota",
+      "largeHollow": "Enë të thella të mëdha, 1,1 L ose më shumë, përveç kanave",
+      "pitchers": "Kana",
+      "auSmall": "Filxhanë, gota, kana, tasa, çajnikë dhe enë të tjera tryeze nën 1100 mL",
+      "auLarge": "E njëjta gjë, 1100 mL ose më shumë",
+      "auPlates": "Pjata, nënpjatëza dhe enë të ngjashme tryeze",
+      "auCooking": "Enë gatimi",
+      "jpFlat": "Copa që nuk mund të mbushen, ose më pak se 2,5 cm të thella",
+      "jpSmall": "Copa të tjera nën 1,1 L, jo për gatim",
+      "jpLarge": "Copa të tjera nga 1,1 L deri nën 3 L, jo për gatim",
+      "jpStorage": "Copa të tjera prej 3 L ose më shumë, jo për gatim",
+      "jpCooking": "Enë gatimi, 2,5 cm të thella ose më shumë",
+      "krFlat": "Copa që nuk mund të mbushen, ose më pak se 2,5 cm të thella",
+      "krSmall": "Copa të tjera që mund të mbushen, nën 1,1 L",
+      "krMedium": "Copa të tjera që mund të mbushen, nga 1,1 L deri nën 3 L",
+      "krStorage": "Copa të tjera që mund të mbushen, 3 L ose më shumë",
+      "krCooking": "Enë gatimi, për ngrohjen e ushqimit",
+      "twFlat": "Copa që nuk mund të mbushen, ose jo më shumë se 2,5 cm të thella",
+      "twSmall": "Copa më shumë se 2,5 cm të thella, deri në 1,1 L",
+      "twLarge": "Copa më shumë se 2,5 cm të thella, mbi 1,1 L",
+      "myFlat": "Enë të cekëta",
+      "mySmall": "Enë të thella të vogla",
+      "myLarge": "Enë të thella të mëdha",
+      "myCooking": "Enë gatimi",
+      "idFlat": "Copa jo më shumë se 25 mm të thella brenda",
+      "idSmall": "Copa më shumë se 25 mm të thella brenda, nën 1100 mL",
+      "idLarge": "Copa më shumë se 25 mm të thella brenda, 1100 mL ose më shumë",
+      "thFlat": "Copa jo më shumë se 25 mm të thella",
+      "thSmall": "Copa më shumë se 25 mm të thella, nën 1,1 L",
+      "thLarge": "Copa më shumë se 25 mm të thella, 1,1 L ose më shumë",
+      "thInfant": "Enë për ushqimin e foshnjave deri në 12 muajsh",
+      "thCooking": "Enë gatimi, të bëra për t’i rezistuar nxehtësisë së gatimit",
+      "vnFlat": "Copa të cekëta, për mbajtjen ose gatimin e ushqimit",
+      "vnSmall": "Copa të thella për mbajtjen e ushqimit, nën 1100 mL",
+      "vnMedium": "Copa të thella për mbajtjen e ushqimit, nga 1100 mL deri nën 3000 mL",
+      "vnStorage": "Copa të thella për mbajtjen e ushqimit, 3000 mL ose më shumë",
+      "vnCooking": "Copa të thella për gatim",
+      "vnCups": "Filxhanë dhe tasa të vegjël",
+      "cnFlat": "Enë të cekëta, 25 mm të thella ose më pak",
+      "cnSmall": "Enë të thella të vogla, nën 1,1 L, përveç filxhanëve",
+      "cnLarge": "Enë të thella të mëdha, nga 1,1 L deri nën 3 L",
+      "cnStorage": "Kavanoza ruajtjeje, 3 L ose më shumë",
+      "cnCups": "Filxhanë, për ujë ose pije",
+      "cnCooking": "Enë gatimi, për ngrohjen e ushqimit",
+      "eaeuLarge": "Enë të thella të mëdha, 1,1 L ose më shumë",
+      "eaeuStorage": "Enë të thella ruajtjeje"
+    },
+    "judged": {
+      "average": "mesatarja e 6 copave",
+      "each": "cilado nga 6",
+      "averageOf": "mesatarja e {count} copave",
+      "eachOf": "cilado nga {count}"
+    },
+    "euRules": "Këtu zbatohen rregullat e BE-së.",
+    "law": "Përcaktuar nga <link>{law}</link>.",
+    "inForce": "Në fuqi nga {date}.",
+    "atMost": "Një copë kalon nëse nuk çliron më shumë se kufiri: ligji thotë “më së shumti”.",
+    "ppm": "ppm këtu është miligramë për litër të tretësirës së testimit (mg/L).",
+    "unknown": "Nuk i kemi konfirmuar ende rregullat ({region}).",
+    "none": "Nuk ka ligj ({region}) që vendos kufij për plumbin dhe kadmiumin që mund të çlirojë një copë e pjekur (kontrolluar më {date}).",
+    "noneSource": "Burimi: <link>{law}</link>.",
+    "choosePrompt": "Zgjidhni vendin ose rajonin tuaj për të parë rregullat e tij."
+  },
+  "equivalents": {
+    "buyingIn": "Duke blerë në",
+    "label": "{library, select, US {Ekuivalentë që shiten në SHBA} UK {Ekuivalentë që shiten në Mbretërinë e Bashkuar} EU {Ekuivalentë që shiten në BE} JP {Ekuivalentë që shiten në Japoni} other {Ekuivalentë që shiten në Australi dhe Zelandën e Re}}",
+    "caption": "{library, select, US {Materiale që nuk shiten në SHBA, secili me më të afërtin që shitet atje} UK {Materiale që nuk shiten në Mbretërinë e Bashkuar, secili me më të afërtin që shitet atje} EU {Materiale që nuk shiten në BE, secili me më të afërtin që shitet atje} JP {Materiale që nuk shiten në Japoni, secili me më të afërtin që shitet atje} other {Materiale që nuk shiten në Australi dhe Zelandën e Re, secili me më të afërtin që shitet atje}}",
+    "material": "Në një recetë",
+    "soldIn": "Shitet në",
+    "closest": "{library, select, US {Më i afërti që shitet në SHBA} UK {Më i afërti që shitet në Mbretërinë e Bashkuar} EU {Më i afërti që shitet në BE} JP {Më i afërti që shitet në Japoni} other {Më i afërti që shitet në Australi dhe Zelandën e Re}}",
+    "apart": "ndryshon me {grams} g për 100 g",
+    "noneClose": "Asgjë brenda 15 g për 100 g: krahasoni sipas kimisë.",
+    "loading": "Duke ngarkuar bibliotekën…",
+    "failed": "Biblioteka nuk mund të ngarkohej. Provoni përsëri më vonë.",
+    "choosePrompt": "Zgjidhni vendin ose rajonin tuaj për të parë çfarë shitet atje."
+  },
+  "stull": {
+    "title": "Grafiku Stull: silica kundrejt aluminit në formulën unitare",
+    "regions": {
+      "unfused": "e pashkrirë",
+      "matte": "mat",
+      "semi-matte": "gjysmë-mat",
+      "bright": "me shkëlqim",
+      "underfired": "e papjekur mjaftueshëm",
+      "crazed": "me krisje"
+    },
+    "keyBright": "Vija me pika: ku glazurat e Stull kishin më shumë shkëlqim.",
+    "keyCrazed": "Vijëzimi: ku ato krijuan krisje.",
+    "note": "Një udhëzues, jo një parashikim. R. T. Stull (Transactions of the American Ceramic Society, 1912) poqi rreth konit 11 me shkrirësit e fiksuar në 0,3 K₂O dhe 0,7 CaO; shkrirës dhe pjekje të tjera i zhvendosin zonat, dhe një glazurë që është mat vetëm sepse është pjekur pak mund të shfaqet ende si me shkëlqim. Zonat janë ashtu siç i vizaton Glazy.",
+    "inGuide": "Silica (SiO₂) horizontalisht, nga rreth 1 në 7, dhe oksidi i aluminit (Al₂O₃) vertikalisht, nga 0 në 1, të dyja nga formula unitare. Pykat hapen nga e majta: e pashkrirë lart majtas, pastaj mat, pastaj gjysmë-mat. Pjesa e pahijezuar djathtas tyre është me shkëlqim, dhe vija me pika në të është ku glazurat e Stull kishin më shumë shkëlqim. E papjekur mjaftueshëm është poshtë djathtas, me pak oksid alumini dhe shumë silicë. Vijëzimi, poshtë në grafik dhe në anën e tij të majtë, është ku testet e tij krijuan krisje."
+  }
+}

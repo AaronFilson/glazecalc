@@ -70,7 +70,9 @@
   font-weight: 100 900;
   src: url('../node_modules/@fontsource-variable/noto-serif/files/noto-serif-latin-ext-wght-normal.woff2')
     format('woff2-variations');
-  unicode-range: U+0181, U+018A, U+0198-0199, U+01B3-01B4, U+0253, U+0257, U+1E3E-1E3F, U+1E44-1E45, U+1E62-1E63;
+  unicode-range:
+    U+0181, U+0186, U+018A, U+0190, U+0198-0199, U+019D, U+01B3-01B4, U+0253-0254, U+0257, U+025B, U+0272, U+1E3E-1E3F,
+    U+1E44-1E45, U+1E62-1E63;
 }
 // The subscripts and superscripts only, ahead of Lora (--gc-font): the same math face cut to just them (42
 // signs, 7 kB, not the whole 65 kB file every home page asked for early to set K₂O and Al₂O₃), weights kept.
@@ -165,7 +167,8 @@ $gc-script-fonts: (
   // Apple's Kefa, Android's and Linux's Noto Sans Ethiopic); older Android and iPhones may lack it, so Noto Sans
   // Ethiopic cut to Ethiopic comes with the app (below), named last and only here: a device with its own font
   // never fetches it, and no other language's page does.
-  'am': "Ebrima, Kefa, 'Noto Sans Ethiopic', 'Abyssinica SIL', 'Noto Sans Ethiopic Served'"
+  'am': "Ebrima, Kefa, 'Noto Sans Ethiopic', 'Abyssinica SIL', 'Noto Sans Ethiopic Served'",
+  'ti': "Ebrima, Kefa, 'Noto Sans Ethiopic', 'Abyssinica SIL', 'Noto Sans Ethiopic Served'"
 );
 $gc-script-langs: ();
 @each $lang, $fonts in $gc-script-fonts {
@@ -228,6 +231,7 @@ $gc-tall-scripts: (
   // Ethiopic's syllables carry their vowel as a stroke or ring on the letter, above the line and at its foot,
   // without stacking: a little taller than Latin. Starting values, for the am-XI screenshot run to set.
   'am': 1.65 1.4,
+  'ti': 1.65 1.4,
   // Burmese and Khmer stack subjoined consonants and vowel signs above and below the base letter.
   'my': 1.7 1.45,
   'km': 1.75 1.5

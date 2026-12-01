@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Ibuku rĩaku rĩa karakana",
+    "signedInAs": "Ũtonyete ta {email}.",
+    "trying": "Ũrageria Glazecalc ta {name}. Ambĩrĩria na recipe.",
+    "welcomeBack": "Ambĩrĩria harĩa watigĩire.",
+    "welcome": {
+      "heading": "Wamũkĩrĩrio Glazecalc",
+      "text": "Ibuku rĩaku rĩhaarĩirie. Ikinya rĩega rĩa mbere: andĩka glaze ĩrĩa ũtukanagĩria tene, indo ciayo na ithimi, na wone fomula yayo ya ũmwe.",
+      "firstRecipe": "Ambĩrĩria recipe yaku ya mbere",
+      "confirmHeading": "Ĩtĩkĩria email yaku",
+      "confirm": "Ĩtĩkĩria email yaku: nĩtwatũmire kĩnyitĩrĩri kũrĩ {email}. Gũtonya kwa makinya merĩ nĩkũmĩbataraga. <account>Karatacĩ gaka ka akaunti yaku</account> no gaagatũme rĩngĩ.",
+      "confirmText": "Nĩtwatũmire kĩnyitĩrĩri kũrĩ {email}. Kĩhingũre nĩguo wĩtĩkĩrie atĩ email nĩ yaku: gũtonya kwa makinya merĩ nĩkũmĩbataraga. <account>Karatacĩ gaka ka akaunti yaku</account> no gaagatũme rĩngĩ."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Recipe",
+        "text": "Aka glaze kuuma indo-inĩ na ithimi, wone fomula yayo ya ũmwe, na ũmĩige."
+      },
+      "import": {
+        "title": "Bandĩka recipe",
+        "text": "Bandĩka recipe kuuma website, spreadsheet kana mandĩko, rora kĩrĩa kĩathomirwo, na ũciige."
+      },
+      "blends": {
+        "title": "Mĩtukanio ya tũgeria twa rĩũmba",
+        "text": "Tukanĩria recipe ciaku igĩrĩ, ithatũ kana inya ituĩke tũgeria twa rĩũmba twĩ na namba, hamwe na kĩrĩa wagĩrĩire gũthima harĩ o kamwe."
+      },
+      "material": {
+        "title": "Indo cia mũthingi",
+        "text": "Ongerera indo ciaku mwene cia mũthingi, kuuma fomula-inĩ ya kemikali kana ũthuthuria wa mwendia."
+      },
+      "additive": {
+        "title": "Indo cia kuongerera na cia rangi",
+        "text": "Iga indo cia rangi na ihingĩri ũtheri iria wongagĩrĩra igũrũ rĩa glaze ya mũthingi."
+      },
+      "firing": {
+        "title": "Rekodi cia gũcina",
+        "text": "Andĩka mahinda, ũrugarĩ na cone harĩ o gũcina."
+      },
+      "notes": {
+        "title": "Mandĩko",
+        "text": "Iga maumĩrĩra ma kũgeria na ũndũ ũngĩ o wothe wagĩrĩire kũririkanwo."
+      },
+      "advice": {
+        "title": "Ũtaaro wa glaze",
+        "text": "Mĩtugo mĩega ya gũtukanĩria, gwĩkĩra glaze na gũcina, na ũtaaro waku mwene."
+      },
+      "guides": {
+        "title": "Ũtongoria",
+        "text": "Kuuma ũrĩa glaze ĩrĩ nginya kũmĩcina, na kũiga o mũndũ na ũgitĩri njĩra-inĩ."
+      },
+      "trash": {
+        "title": "Gĩtara kĩa gĩko",
+        "text": "Cokia kĩrĩa weheririe matukũ-inĩ 30 mahĩtũku."
+      },
+      "account": {
+        "title": "Akaunti na mĩbango",
+        "text": "Mĩbango, kiugo gĩaku gĩa thiri, gũtonya kwa makinya merĩ, na kũruta kĩndũ o gĩothe wĩgĩte gũkũ."
+      }
+    },
+    "newHere": "Mũgeni harĩ fomula cia ũmwe? <advice>Karatacĩ ka ũtaaro</advice> nĩgataaragĩria mĩthingi, na <about>karatacĩ ka ũhoro</about> nĩkaugaga ũrĩa Glazecalc ĩrutaga wĩra."
+  },
+  "firing": {
+    "title": "Rekodi cia gũcina",
+    "lead": "Andĩka o gũcina: mahinda, ũrugarĩ, cone na mandĩko ma kiln.",
+    "newHeading": "Gũcina kwerũ",
+    "titleLabel": "Kĩongo",
+    "kiln": "Kiln",
+    "date": "Mũthenya",
+    "notes": "Mandĩko",
+    "fieldSelect": "Tũcunjĩ twa kwandĩka",
+    "addField": "Ongerera gĩcunjĩ",
+    "included": "Tũcunjĩ thĩinĩ wa rekodi ĩno",
+    "moveLeft": "Twara gĩcunjĩ mwena wa ũmotho",
+    "moveRight": "Twara gĩcunjĩ mwena wa ũrĩo",
+    "removeField": "Eheria gĩcunjĩ",
+    "addRow": "Ongerera mũhari metha-inĩ ya gũcina",
+    "addRowWhy": "Ongerera gĩcunjĩ mbere.",
+    "recordHeading": "Andĩka gũcina",
+    "rowActions": "Ciĩko cia mũhari",
+    "cell": "{field} mũhari {row}",
+    "removeRow": "Eheria mũhari",
+    "save": "Iga",
+    "storedHeading": "Gũcina gwakwa kũrĩa kũigĩtwo",
+    "noneSaved": "Gũtirĩ o rĩu. Gũcina kũrĩa kũigĩtwo kuonekaga haha.",
+    "storedIn": "Kwacinirwo thĩinĩ wa {kiln} mũthenya wa {date}.",
+    "storedOn": "Kwacinirwo mũthenya wa {date}.",
+    "storedNotes": "Mandĩko: {notes}",
+    "titleMissing": "He gũcina kĩongo.",
+    "fieldsMissing": "Ongerera o na haniini gĩcunjĩ kĩmwe gĩa kwandĩka, ta {example}.",
+    "chooseField": "Thũũra gĩcunjĩ gĩa kuongerera, ũcoke ũhinyĩrĩrie Ongerera gĩcunjĩ.",
+    "fetchFailed": "Kwagĩire na ihĩtia rĩa kũgĩa ũhoro wa rekodi cia gũcina.",
+    "saved": "Nĩkũhooteka kuongerera rekodi ya gũcina thĩinĩ wa server.",
+    "saveFailed": "Ihĩtia: ihoya rĩa kũrĩ server rĩatĩrĩka.",
+    "recipesHeading": "Recipe iria ciacinirwo thĩinĩ wakuo",
+    "noRecipes": "Gũtirĩ recipe inyitithanĩtio o rĩu.",
+    "recipesFailed": "Recipe ciaku itiahotire gũcario, kwoguo gũtirĩ ingĩnyitithanio rĩu.",
+    "pickRecipe": "Recipe ĩrĩa yacinirwo thĩinĩ wakuo",
+    "linkRecipe": "Nyitithania recipe",
+    "unlink": "Tiga kũnyitithania",
+    "unlinkRecipe": "Tiga kũnyitithania {title}",
+    "linkFailed": "Kũnyitithania gũtiaigĩkire."
+  },
+  "notes": {
+    "title": "Mandĩko",
+    "lead": "Ũndũ ũngĩ o wothe wagĩrĩire kũririkanwo igũrũ rĩa glaze ciaku.",
+    "newHeading": "Mandĩko meerũ",
+    "titleLabel": "Kĩongo",
+    "content": "Mandĩko",
+    "save": "Iga",
+    "mineHeading": "Mandĩko makwa marĩa maigĩtwo",
+    "noneSaved": "Gũtirĩ o rĩu. Mandĩko marĩa maigĩtwo monekaga haha.",
+    "titleMissing": "He mandĩko kĩongo.",
+    "contentMissing": "Andĩka mandĩko.",
+    "untitled": "Mandĩko matarĩ na kĩongo",
+    "fetchFailed": "Kwagĩire na ihĩtia rĩa kũgĩa ũhoro wa mandĩko.",
+    "saved": "Nĩkũhooteka kuongerera mandĩko thĩinĩ wa server.",
+    "saveFailed": "Ihĩtia: ihoya rĩa kũrĩ server rĩatĩrĩka."
+  },
+  "trash": {
+    "title": "Gĩtara kĩa gĩko",
+    "lead": "Kĩrĩa weheria (recipe, indo, indo cia kuongerera, mandĩko, rekodi cia gũcina na ũtaaro) gĩetereraga haha matukũ 30. Gĩcokie, kana ũkĩhuure kũna.",
+    "listHeading": "Thĩinĩ wa Gĩtara kĩa gĩko",
+    "none": "Gĩtara kĩa gĩko nĩ kĩerũ.",
+    "untitled": "Gĩtarĩ na kĩongo",
+    "kinds": {
+      "recipes": "Recipe",
+      "materials": "Kĩndũ",
+      "additives": "Kĩndũ gĩa kuongerera",
+      "notes": "Mandĩko",
+      "firing": "Rekodi ya gũcina",
+      "advice": "Ũtaaro",
+      "other": "Rekodi"
+    },
+    "removedOn": "Kĩeheririo {date}",
+    "goesOn": "Kĩhuurwo kũna {date}",
+    "byApp": "Kĩeheririo nĩ app ĩunganĩtio",
+    "putBack": "Cokia",
+    "putBackName": "Cokia {name}",
+    "restored": "\"{name}\" nĩyacokio harĩa yarĩ.",
+    "restoredAlready": "\"{name}\" nĩyacoketio tene.",
+    "restoreFailed": "\"{name}\" ndĩacokeka. Ta geria rĩngĩ.",
+    "deleted": "\"{name}\" nĩyahuurirwo kũna.",
+    "empty": "Theria Gĩtara kĩa gĩko",
+    "emptyQuestion": "Huura {count, plural, one {rekodi #} other {rekodi ciothe #}} thĩinĩ wa Gĩtara kĩa gĩko kũna? Ũndũ ũyũ ndũngĩcokeka na thutha.",
+    "emptyYes": "Ĩĩ, kĩtherie",
+    "emptying": "Nĩĩratheria...",
+    "emptied": "Gĩtara kĩa gĩko nĩ kĩerũ.",
+    "emptyFailed": "Gĩtara kĩa gĩko gĩtiatheretio. Ta geria rĩngĩ.",
+    "fetchFailed": "Gĩtara kĩa gĩko gĩtiahũrĩkire. Ta geria rĩngĩ."
+  }
+}

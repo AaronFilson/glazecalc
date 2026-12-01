@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Twerɛ formula de nɔma a ɛda hɔ, te sɛ {typed}: dodow no bɛda adi sɛ subscripts, {shown}. Sɛ wobɛka formula afã abɔ mu, te sɛ {joined} mu no, fa saa pɔnt yi:",
+    "relatedTo": "Ɛfa ho",
+    "notes": "Nsɛm",
+    "loi": "Loss on ignition (LOI), %",
+    "molecularWeight": "Formula mono no molecular weight (wɔde di dwuma sɛ LOI da hɔ kwa nko ara)",
+    "formulaHeading": "Formula no, wɔahye",
+    "oxideSelection": "Oxide",
+    "noOxide": "hwee",
+    "addOxide": "Fa oxide no ka din no ho",
+    "formulaIn": "Formula yi wɔ",
+    "percent": "Percent",
+    "molecular": "Molecular (unity)",
+    "amount": "dodow",
+    "removeOxide": "Yi firi mu",
+    "removeOxideName": "Yi {oxide} firi formula no mu",
+    "save": "Sie",
+    "elements": "Elements",
+    "removeNote": "Recipe ahodoɔ a wɔasie kura wɔn ankasa deɛ, enti wɔrensesa.",
+    "saveFailed": "Mfomsoɔ: adesrɛdeɛ a ɛkɔɔ server no so no anyɛ adwuma."
+  },
+  "material": {
+    "title": "Nneɛma",
+    "lead": "W’ankasa nneɛma mono, a wɔahyɛ mu sɛ chemical formula anaa oxide nhwehwɛmu.",
+    "newHeading": "Fa adeɛ foforɔ ka ho",
+    "name": "Din",
+    "rawFormula": "Formula mono",
+    "weightsNote": "Sɛ wosie a, wɔbu equivalent ne fired weights firi formula ne LOI no mu.",
+    "mineHeading": "Me nneɛma",
+    "none": "Biara nni hɔ ɛ. Nneɛma a wode ka ho wɔ aseɛ ha bɛtumi akɔ wo recipe ahodoɔ mu, wɔ standard deɛ no nkyɛn.",
+    "rawFormulaColumn": "Formula mono",
+    "standardHeading": "Standard nneɛma",
+    "fetchFailed": "Mfomsoɔ bi baa nneɛma ho nsɛm no gye mu.",
+    "standardFetchFailed": "Mfomsoɔ bi baa standard nneɛma ho nsɛm no gye mu.",
+    "saved": "Ɛyɛɛ yie. Wɔde adeɛ no aka database no ho."
+  },
+  "additive": {
+    "title": "Nneɛma nka-ho ne ahosuo",
+    "lead": "Colorants ne opacifiers a wɔsusu gu base recipe no atifi, te sɛ cobalt anaa tin oxide. Recipe bi bɛtumi agya wɔn afiri unity formula no mu anaa akan wɔn aka ho.",
+    "newHeading": "Fa adeɛ nka-ho anaa colorant ka ho",
+    "name": "Din",
+    "formulaAsSold": "Formula, sɛdeɛ wɔtɔn no",
+    "noChemistry": "Ɛnni oxide nhwehwɛmu biara, te sɛ adwumakuw stain: gya no firi unity formula no mu",
+    "firedNote": "Hyɛ deɛ ɛma glaze no bere a wɔahye awie mu: cobalt oxide tuntum, {asSold}, yɛ {fired} a ɛwɔ {loi}% LOI. Recipe bi bɛtumi akan no wɔ unity formula no mu saa bere no.",
+    "mineHeading": "Me nneɛma nka-ho ne colorants",
+    "none": "Biara nni hɔ ɛ. Nneɛma nka-ho a wode ka ho wɔ aseɛ ha bɛtumi akɔ wo recipe ahodoɔ mu, wɔ standard deɛ no nkyɛn.",
+    "standardHeading": "Standard nneɛma nka-ho",
+    "fetchFailed": "Mfomsoɔ bi baa nneɛma nka-ho ho nsɛm no gye mu.",
+    "standardFetchFailed": "Mfomsoɔ bi baa standard nneɛma nka-ho ho nsɛm no gye mu.",
+    "saved": "Ɛyɛɛ yie. Wɔde adeɛ nka-ho no aka database no ho."
+  }
+}

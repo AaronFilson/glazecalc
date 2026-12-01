@@ -19,5 +19,11 @@
   "bad-formula": "Formula {formula} nu a putut fi interpretată",
   "analysis-total": "Analiza materiei prime {material} însumează {total} %, inclusiv PC; ar trebui să fie aproximativ 100 %.",
   "stored-equivalent": "Masa echivalentă salvată pentru {material} nu corespunde formulei și pierderii la calcinare (PC); s-au folosit în schimb formula și PC.",
-  "trace-flux": "Rețeta conține doar urme de oxizi fondanți, deci formula Seger (UMF) nu este relevantă."
+  "trace-flux": "Rețeta conține doar urme de oxizi fondanți, deci formula Seger (UMF) nu este relevantă.",
+  "body-expansion-quartz": "Dilatarea ({expansion} × 10⁻⁶/°C) socotește fiecare oxid ca sticlă. O masă ceramică păstrează o parte din silice sub formă de cuarț și poate forma cristobalit, care se dilată mult mai mult, deci dilatarea sa reală este mai mare: comparați masele cu ea, dar testați compatibilitatea glazurii.",
+  "body-unclassified-materials": "Materiile prime neclasificate ({materials}) sunt socotite drept neplastice până li se atribuie o clasă de material.",
+  "body-porcelain-low-silica": "Porțelanurile cu mai puțin de circa {min} % silice adăugată ({silica} %) au tendința de a fisura glazurile; testați compatibilitatea glazurii.",
+  "body-drying-shrinkage-high": "Contracția la uscare ({shrinkage} %) depășește {max} %, unde crește riscul de fisurare și deformare.",
+  "body-casting-plastic-range": "Ponderea de argilă plastică ({plastic} %) se află în afara intervalului obișnuit de {low}–{high} % pentru barbotina de turnare.",
+  "body-casting-bentonite-high": "Plastifiantul expandabil ({plasticizer} %) depășește {max} %, ceea ce poate face barbotina de turnare tixotropă și lentă la scurgere."
 }

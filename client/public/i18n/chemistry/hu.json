@@ -19,5 +19,11 @@
   "bad-formula": "A képlet nem értelmezhető: {formula}",
   "analysis-total": "A(z) {material} nyersanyag összetételének összege a LOI-val együtt {total}%; körülbelül 100% volna várható.",
   "stored-equivalent": "A(z) {material} nyersanyag tárolt egyenértéktömege nem egyezik a képletével és a LOI-értékével; helyette a képletet és a LOI-t használtuk.",
-  "trace-flux": "A recept csak nyomokban tartalmaz olvasztóanyag-oxidokat, így a Seger-képletnek (UMF) nincs értelme."
+  "trace-flux": "A recept csak nyomokban tartalmaz olvasztóanyag-oxidokat, így a Seger-képletnek (UMF) nincs értelme.",
+  "body-expansion-quartz": "A hőtágulás ({expansion} × 10⁻⁶/°C) minden oxidot üvegként számol. A massza a szilícium-dioxid egy részét kvarcként tartja meg, és krisztobalitot is képezhet, amelyek jóval erősebben tágulnak, így a tényleges tágulása nagyobb: hasonlítsa össze vele a masszákat, de próbával ellenőrizze a máz illeszkedését.",
+  "body-unclassified-materials": "A besorolatlan anyagok ({materials}) nem képlékenynek számítanak, amíg nem kapnak anyagbesorolást.",
+  "body-porcelain-low-silica": "Azok a porcelánok, amelyekben a hozzáadott szilícium-dioxid ({silica}%) kevesebb mint körülbelül {min}%, hajlamosak a máz hajszálrepedezésére; ellenőrizze a máz illeszkedését.",
+  "body-drying-shrinkage-high": "A száradási zsugorodás ({shrinkage}%) meghaladja a {max}%-ot, ahol nő a repedés és a vetemedés kockázata.",
+  "body-casting-plastic-range": "A képlékeny agyag aránya ({plastic}%) kívül esik az öntőiszapok szokásos {low}–{high}%-os tartományán.",
+  "body-casting-bentonite-high": "A duzzadó képlékenyítő ({plasticizer}%) meghaladja a {max}%-ot, amitől az öntőiszap tixotróppá válhat és lassan szikkadhat ki."
 }

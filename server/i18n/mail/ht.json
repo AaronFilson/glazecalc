@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Modpas Glazecalc ou a te chanje",
+    "text": "Modpas pou kont Glazecalc {account} la fèk chanje, epi tout aparèy ki te konekte yo dekonekte.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Si se pa ou, reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Yon nouvo imèl te mande pou kont Glazecalc ou a",
+    "text": "Yo fèk mande yon chanjman imèl sou kont Glazecalc {account} la. Yon lyen te voye nan nouvo adrès la, epi chanjman an fèt sèlman lè lyen sa a ouvri.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Si se pa ou, yon moun ka konnen modpas ou: reyinisyalize li tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Konfime nouvo imèl ou pou Glazecalc",
+    "text": "Yon moun (espere se ou menm) mande pou itilize {account} kòm imèl pou kont Glazecalc li.\n\nPou fè chanjman an, ouvri lyen sa a nan espas {hours} èdtan:\n\n{link}\n\nLyen an mache yon sèl fwa, epi tout aparèy ki te konekte yo ap dekonekte. Si ou pa t mande sa, inyore imèl sa a; anyen p ap chanje.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "pa janm mande. Chanjman ki soti nan aplikasyon ak jeton aksè fèt tousuit",
+    "removals": "mande anvan retire sèlman: deplase yon dosye nan Kòbèy la, oswa retire yon materyèl nan materyèl ki sou lamen yo. Lòt chanjman ki soti nan aplikasyon ak jeton aksè fèt tousuit"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc mande mwens kounye a anvan aplikasyon chanje dosye ou yo",
+    "text": "Konfime anvan chanjman yo, sou kont Glazecalc {account} la, fèk mete sou: {choice}.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Ou ka wè li epi chanje li sou Aplikasyon ki konekte nan {page}\n\nSi se pa ou, mete li tounen la, revoke nenpòt aplikasyon oswa jeton ou pa konnen, epi reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Yon aplikasyon te konekte ak kont Glazecalc ou a",
+    "opening": "Yon aplikasyon te konekte ak kont Glazecalc {account} la nan dat {date} a {time} (UTC).\n\n",
+    "named": "Aplikasyon an: \"{name}\"\n",
+    "checked": "Adrès li, verifye pa Glazecalc: {host}\n",
+    "selfDescribed": "Li te anrejistre tèt li, kidonk non li se sèlman sa li di sou tèt li.\n",
+    "answerAt": "Li resevwa repons lan nan: {host}\n",
+    "loopback": "Li resevwa repons lan sou òdinatè kote li te konekte a ({host}).\n",
+    "read": "\nLi ka li resèt, kaye, materyèl, materyèl sou lamen ak paramèt ki anrejistre nan kont lan. Li pa ka chanje anyen.\n\n",
+    "write": "\nLi ka li resèt, kaye, materyèl, materyèl sou lamen ak paramèt ki anrejistre nan kont lan, epi pandan {days} jou li ka chanje yo tou: fè ak chanje dosye, epi deplase yo nan Kòbèy la. Chak chanjman kenbe yon vèsyon dosye a jan li te ye a, pou ou ka defèt li sou sit entènèt la.\n\n",
+    "closing": "Si se te ou menm, pa gen anyen ankò pou fè. Ou ka wè sa li fè epi revoke li nan {page}\n\nSi se pa ou, revoke li la epi reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Kont Glazecalc ou a te efase",
+    "text": "Kont Glazecalc {account} la te efase, ak tout sa ki te anrejistre ladan l: resèt, materyèl, kwison, nòt ak paramèt. Ou pa ka defèt li.\n\nKopi ki nan sovgad sit la efase pandan sovgad yo ap ekspire, nan espas {days} jou.\n\nOu ka kreye yon nouvo kont nenpòt ki lè.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "yon aplikasyon otantifikasyon",
+    "passkey": "kle aksè \"{name}\" la"
+  },
+  "MFA_ADDED": {
+    "subject": "Yon etap koneksyon te ajoute nan kont Glazecalc ou a",
+    "text": "Sa a fèk ajoute nan kont Glazecalc {account} la kòm yon dezyèm etap pou konekte: {method}.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Kenbe kòd rekiperasyon ou yo yon kote ki an sekirite. Si se pa ou, yon moun ka konnen modpas ou: reyinisyalize li tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Koneksyon an de etap sou kont Glazecalc ou a pral dezaktive",
+    "text": "Yon moun te mande pou koneksyon an de etap la dezaktive sou kont Glazecalc {account} la, paske tout aplikasyon otantifikasyon, kle aksè ak kòd rekiperasyon pou li te pèdi.\n\nKoneksyon an de etap la pral dezaktive nan dat {date} sof si ou ekri nan privacy@glazecalcapp.com anvan lè sa a. Apre sa, yo ka konekte ak kont lan ak modpas li sèlman.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Si se pa ou, ekri nan privacy@glazecalcapp.com kounye a, epi reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Koneksyon an de etap te dezaktive sou kont Glazecalc ou a",
+    "text": "Koneksyon an de etap la fèk dezaktive sou kont Glazecalc {account} la: tout aplikasyon otantifikasyon, kle aksè ak kòd rekiperasyon te retire, epi tout aparèy ki te konekte yo dekonekte. Konekte kounye a bezwen modpas la sèlman.\n\nOu ka aktive koneksyon an de etap ankò sou paj kont ou a. Si ou pa t mande sa, reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Yon etap koneksyon te retire nan kont Glazecalc ou a",
+    "text": "Sa a fèk retire nan kont Glazecalc {account} la kòm yon dezyèm etap pou konekte: {method}. Si se te dènye a, konekte kounye a bezwen modpas la sèlman.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Si se pa ou, reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Yon nouvo fason pou konekte te ajoute nan kont Glazecalc ou a",
+    "text": "Kounye a ou ka konekte nan kont Glazecalc {account} la ak {provider}.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Si se pa ou, dekonekte li sou paj kont ou a nan {page} epi reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Yon fason pou konekte te retire nan kont Glazecalc ou a",
+    "text": "{provider} te dekonekte soti nan kont Glazecalc {account} la, epi li pa ka itilize ankò pou konekte ladan l.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Si se pa ou, yon moun ka konekte nan kont ou: reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Nouvo kòd rekiperasyon pou kont Glazecalc ou a",
+    "text": "Nouvo kòd rekiperasyon fèk fèt pou kont Glazecalc {account} la. Ansyen kòd yo pa mache ankò.\n\nSi se te ou menm, kenbe nouvo kòd yo yon kote ki an sekirite. Si se pa ou, reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Yon kòd rekiperasyon te itilize sou kont Glazecalc ou a",
+    "text": "Youn nan kòd rekiperasyon pou kont Glazecalc {account} la fèk itilize, kidonk li p ap mache ankò. Kòd ki pa itilize ki rete: {left}. Ou ka fè nouvo kòd sou paj kont ou a: {page}\n\nSi se pa t ou menm, yon moun ka gen modpas ou ak kòd ou yo: reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Reyinisyalize modpas Glazecalc ou a",
+    "text": "Yon moun (espere se ou menm) mande pou reyinisyalize modpas la pou kont Glazecalc {account} la.\n\nPou chwazi yon nouvo modpas, ouvri lyen sa a nan espas {minutes} minit:\n\n{link}\n\nLyen an mache yon sèl fwa. Si ou pa t mande sa, inyore imèl sa a; modpas ou rete menm jan an.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Modpas Glazecalc ou a te chanje",
+    "opening": "Modpas pou kont Glazecalc {account} la fèk reyinisyalize, epi tout aparèy ki te konekte yo dekonekte.\n\n",
+    "stopped": "Anka yon lòt moun te gen ansyen modpas la, reyinisyalizasyon an te kanpe sa yo tou:\n\n",
+    "tokens": "- Jeton aksè ak aplikasyon ki konekte ki te ka rive nan travay anrejistre ou yo ({count}). Si ou toujou bezwen youn, fè yon nouvo jeton sou paj kont ou a nan {page}\n",
+    "providers": "- Konekte ak {providers}, ke ou ka lye ankò sou paj kont ou a nan {page}\n",
+    "shareLinks": "- Lyen ou te fè pou pataje resèt yo. Ou ka fè nouvo lyen depi nan chak resèt.\n",
+    "closing": "\nSi se te ou menm, pa gen anyen ankò pou fè. Si se pa ou, reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Yon moun te antre modpas Glazecalc ou a men li pa t fini konekte",
+    "text": "Yon moun te antre bon modpas la pou kont Glazecalc {account} la, men li pa t fini dezyèm etap koneksyon an. Dezyèm etap ou a te kenbe li deyò.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Si se pa ou, yon moun konnen modpas ou: chanje li tousuit. Ou ka reyinisyalize li nan {forgot}\n\nApre 10 move kòd ki soti nan yon aplikasyon otantifikasyon, kòd yo refize pandan yon èdtan; apre 10 lòt ankò, pandan yon jou; epi apre sa pandan yon semèn chak fwa. Yon kle aksè oswa yon kòd rekiperasyon toujou mache pandan kòd yo refize. Reyinisyalize modpas ou pa imèl fèmen pòt la pou moun sa a: nenpòt koneksyon li te kòmanse fini, modpas li konnen an sispann mache, epi kòd yo mache ankò.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Yon jeton aksè pou kont Glazecalc ou a pral ekspire talè",
+    "text": "Jeton aksè ki rele \"{name}\" sou kont Glazecalc {account} la sispann mache nan dat {date}.\n\nSi ou toujou sèvi avèk li, fè yon nouvo jeton anvan lè sa a nan {page} epi bay asistan ou oswa eskrip ou li nan plas ansyen an. Si ou pa sèvi avèk li ankò, pa gen anyen pou fè.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Yon nouvo jeton aksè pou kont Glazecalc ou a",
+    "text": "Yon jeton aksè ki rele \"{name}\" fèk fèt pou kont Glazecalc {account} la. Li ka li resèt, materyèl, nòt ak rejis kwison ki anrejistre nan kont lan jiska {date}.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Ou ka wè epi revoke jeton ou yo nan {page}\n\nSi se pa ou, revoke li la epi reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Yon nouvo jeton aksè ki ka chanje dosye Glazecalc ou yo",
+    "text": "Yon jeton aksè ki rele \"{name}\" fèk fèt pou kont Glazecalc {account} la. Li ka li ak chanje resèt, materyèl, nòt ak rejis kwison ki anrejistre nan kont lan, epi deplase yo nan Kòbèy la, jiska {date}. Chak chanjman li fè kenbe dosye a jan li te ye a, pou ou ka defèt li sou sit entènèt la.\n\nSi se te ou menm, pa gen anyen ankò pou fè. Ou ka wè epi revoke jeton ou yo nan {page}\n\nSi se pa ou, revoke li la epi reyinisyalize modpas ou tousuit nan {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Konfime imèl ou pou Glazecalc",
+    "text": "Yon moun (espere se ou menm) te kreye yon kont Glazecalc ak adrès {account} la.\n\nPou konfime ke adrès sa a se pou ou, ouvri lyen sa a nan espas {hours} èdtan:\n\n{link}\n\nLyen an mache yon sèl fwa. Si ou pa t kreye yon kont, inyore imèl sa a; anyen ankò p ap voye ba ou sof si ou mande li.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

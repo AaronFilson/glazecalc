@@ -87,8 +87,8 @@ in `deploy/README.md`.
   against the file, and that the server sends the file as it is.
 - Nothing in `browser/` may change after `scripts/service-worker.mjs` runs: the prerender writes outside it
   (ADR 16), and the script is in the Docker build stage's `COPY` line and in `e2e-build.mjs`'s list of sources.
-- The cached set is about 2 MB for the app, 0.1 to 0.5 MB for a language and English; the browser test fails above
-  3 MB. First visit costs the downloads of the `app` group in the background after the page is stable.
+- The cached set is about 3 MB for the app and English (and 0.1 to 0.5 MB for another language); the browser test fails above
+  4 MB. First visit costs the downloads of the `app` group in the background after the page is stable.
 - A signed-in person offline gets the calculator, the guides, the safety pages, the cone chart and the materials;
   their own records are on the phone only if they turned on "Keep my records on this device" (stage 3, below), and
   then the changes they make offline wait there until the network is back (stage 4, below).

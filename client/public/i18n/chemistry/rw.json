@@ -28,5 +28,11 @@
   "colorant-flux": "Okisidi z’amabara ({oxides}) ni zo nyinshi muri flux, ku buryo unity formula ipimwa hakurikijwe zo; igereranywe gusa n’andi makoti akungahaye ku mabara, si n’imipaka y’amakoti asanzwe.",
   "silica-high": "Unity formula ifite {silica} SiO₂, ni hejuru cyane bidasanzwe ku ikoti: resiperi ni iy’itwikwa ry’ubushyuhe bwinshi cyane, ifite flux nke cyane, cyangwa ntiyaba ari ikoti.",
   "loi-molecular-weight": "LOI ya {material} ({loi}%) ntihuye na molecular weight yayo, itanga {implied}%; hakoreshejwe LOI.",
-  "molecular-weight-low": "Molecular weight ya {material} ({molecularWeight}) iri munsi y’uburemere bw’okisidi zayo zatwitswe ({firedWeight}), ni yo mpamvu nta LOI itanga: genzura formula na molecular weight."
+  "molecular-weight-low": "Molecular weight ya {material} ({molecularWeight}) iri munsi y’uburemere bw’okisidi zayo zatwitswe ({firedWeight}), ni yo mpamvu nta LOI itanga: genzura formula na molecular weight.",
+  "body-expansion-quartz": "Expansion ({expansion} × 10⁻⁶/°C) ibara buri okisidi nka birahure. Ibumba ribika igice cya silica yaryo nka quartz, kandi rishobora gukora cristobalite, byose byiyongera cyane kurushaho, bityo expansion nyayo yaryo iba hejuru: gereranya amabumba nayo, ariko upime uko ikoti rifataho.",
+  "body-unclassified-materials": "Ibikoresho bitarashyirwa mu byiciro ({materials}) bibarwa nk’ibidakundana n’amazi mu kubumbwa (non-plastic) kugeza igihe bihabwa icyiciro cy’ibikoresho.",
+  "body-porcelain-low-silica": "Porcelain ifite silica yongerewe iri munsi ya hafi {min}% ({silica}%) ikunda gutera crazing ku makoti; pima uko ikoti rifataho.",
+  "body-drying-shrinkage-high": "Kwiganya mu kumishwa ({shrinkage}%) kuri hejuru ya {max}%, aho ibyago byo gusaduka no guhengama byiyongera.",
+  "body-casting-plastic-range": "Igipimo cy’ibumba ryoroshye kubumbwa ({plastic}%) kiri hanze y’urugero rusanzwe rwa {low}–{high}% rwa casting-slip.",
+  "body-casting-bentonite-high": "Icyoroshya ibumba kibyimba ({plasticizer}%) kirenze {max}%, ibi bishobora gutuma casting slip iba thixotropic kandi ikagorana mu gusohoka."
 }

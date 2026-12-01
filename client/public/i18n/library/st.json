@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Tlanya formula ka dinomoro tse tlwaelehileng, jwaloka {typed}: dipalo di bontshwa e le subscripts, {shown}. Ho kopanya dikarolo tsa formula, jwaloka ho {joined}, kopitsa letheba lena:",
+    "relatedTo": "E amana le",
+    "notes": "Dintlha",
+    "loi": "Loss on ignition (LOI), %",
+    "molecularWeight": "Molecular weight ya raw formula (e sebediswa feela ha LOI e se na letho)",
+    "formulaHeading": "Formula, e tjhesitsweng",
+    "oxideSelection": "Oxide",
+    "noOxide": "ha ho na",
+    "addOxide": "Kenya oxide lenaneong",
+    "formulaIn": "Formula ena e ka",
+    "percent": "Phesente",
+    "molecular": "Molecular (unity)",
+    "amount": "bongata",
+    "removeOxide": "Tlosa",
+    "removeOxideName": "Tlosa {oxide} ho formula",
+    "save": "Boloka",
+    "elements": "Di-element",
+    "removeNote": "Di-recipe tse bolokilweng di boloka kopi ya tsona, ka jwalo di ke ke tsa fetoha.",
+    "saveFailed": "Phoso: kopo ho seva e hlolehile."
+  },
+  "material": {
+    "title": "Metswako",
+    "lead": "Metswako ya hao ka bowena, e kentsweng jwaloka chemical formula kapa oxide analysis.",
+    "newHeading": "Kenya motswako",
+    "name": "Lebitso",
+    "rawFormula": "Raw formula",
+    "weightsNote": "Boima ba equivalent le bo tjhesitsweng bo balwa ho tswa ho formula le LOI ha o boloka.",
+    "mineHeading": "Metswako ya ka",
+    "none": "Ha ho letho hajoale. Metswako eo o e eketsang ka tlase e ka ya di-recipe tsa hao, pela tse tlwaelehileng.",
+    "rawFormulaColumn": "Raw formula",
+    "standardHeading": "Metswako e tlwaelehileng",
+    "fetchFailed": "Ho bile le phoso ha ho fumanwa tlhahisoleseding ya metswako.",
+    "standardFetchFailed": "Ho bile le phoso ha ho fumanwa tlhahisoleseding ya metswako e tlwaelehileng.",
+    "saved": "Katleho. Motswako o kentswe ho database."
+  },
+  "additive": {
+    "title": "Dintho tse eketswang le mebala",
+    "lead": "Mebala le di-opacifier tse lekantsweng hodima base recipe, jwaloka cobalt kapa tin oxide. Recipe e ka di siya ka ntle ho unity formula kapa ya di bala ka hare ho yona.",
+    "newHeading": "Kenya ntho e eketswang kapa mmala",
+    "name": "Lebitso",
+    "formulaAsSold": "Formula, jwaloka ha e rekiswa",
+    "noChemistry": "Ha e na oxide analysis, jwaloka commercial stain: e siye ka ntle ho unity formula",
+    "firedNote": "Kenya seo e se fang glaze hang ha e tjhesitswe: black cobalt oxide, {asSold}, ke {fired} e nang le {loi}% LOI. Recipe e ka nna ya e bala ka hara unity formula.",
+    "mineHeading": "Dintho tsa ka tse eketswang le mebala",
+    "none": "Ha ho letho hajoale. Dintho tse eketswang tseo o di eketsang ka tlase di ka ya di-recipe tsa hao, pela tse tlwaelehileng.",
+    "standardHeading": "Dintho tse eketswang tse tlwaelehileng",
+    "fetchFailed": "Ho bile le phoso ha ho fumanwa tlhahisoleseding ya dintho tse eketswang.",
+    "standardFetchFailed": "Ho bile le phoso ha ho fumanwa tlhahisoleseding ya dintho tse eketswang tse tlwaelehileng.",
+    "saved": "Katleho. Ntho e eketswang e kentswe ho database."
+  }
+}

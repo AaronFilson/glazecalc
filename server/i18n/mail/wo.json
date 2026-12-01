@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Sa baatu jàll ci Glazecalc soppiku na",
+    "text": "Baatu jàll bi ngir kontu Glazecalc bi {account} soppiku na léegi, te jumtukaay bu nekk bu duggoon génn na.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Laaj nañu ab imeel bu bees ngir sa kontu Glazecalc",
+    "text": "Ab soppi imeel laaj nañu ko léegi ci kontu Glazecalc bi {account}. Yónnee nañu ab lëkkalekaay ci màkkaan bu bees bi, te soppi gi dafay am soo ubbee lëkkalekaay boobu rekk.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, xéyna kenn xam na sa baatu jàll: soppi ko ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Wóoral sa imeel bu bees ngir Glazecalc",
+    "text": "Kenn (yaakaar nañu ne yaw la) laaj na ngir jëfandikoo {account} ni imeel bi ngir kontu Glazecalc bi.\n\nNgir def soppi gi, ubbi lëkkalekaay bii ci biir {hours} waxtu:\n\n{link}\n\nLëkkalekaay bi benn yoon rekk lay dox, te jumtukaay bu nekk bu duggoon day génn. Soo laajul lii, fàtteel imeel bii; dara du soppiku.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "bul laaj mukk. Coppite yi jóge ci aplikasioŋ yi ak jëli jàll yi dañuy defu ci saa si",
+    "removals": "laaj bala dindi yi rekk: yóbbu ab karmat ci Mbalit mi, walla dindi ab jumtukaay ci jumtukaay yi nga yor. Yeneen coppite yi jóge ci aplikasioŋ yi ak jëli jàll yi dañuy defu ci saa si"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc dafay laaj léegi lu néew bala aplikasioŋ yi di soppi sa karmat yi",
+    "text": "Wóoral bala coppite yi, ci kontu Glazecalc bi {account}, tëral nañu ko léegi ci: {choice}.\n\nSoo doon yaw, amul dara leneen ngir def. Mën nga ko gis te soppi ko ci Aplikasioŋ yi lëkkalook ci {page}\n\nSoo doonul yaw, delloo ko fa, taxawal aplikasioŋ walla jëli jàll bu nga xamul, te soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Ab aplikasioŋ lëkkalook na ak sa kontu Glazecalc",
+    "opening": "Ab aplikasioŋ lëkkalook na ak kontu Glazecalc bi {account} ci {date} ci {time} (UTC).\n\n",
+    "named": "Aplikasioŋ bi: “{name}”\n",
+    "checked": "Màkkaanam, seetu na ci Glazecalc: {host}\n",
+    "selfDescribed": "Moom ci boppam moo bindu, kon turam mooy li mu wax ci boppam rekk.\n",
+    "answerAt": "Mi ngi jot tontu bi ci: {host}\n",
+    "loopback": "Mi ngi jot tontu bi ci ordinatëer bi mu lëkkaleekoo ({host}).\n",
+    "read": "\nMën na jàng rëset yi, karmat bi, jumtukaay yi, yi nga yor ak tëraliin yi dencu ci kont bi. Mënul soppi dara.\n\n",
+    "write": "\nMën na jàng rëset yi, karmat bi, jumtukaay yi, yi nga yor ak tëraliin yi dencu ci kont bi, te diirub {days} fan mën na leen soppi itam: defar te soppi karmat yi, te yóbbu leen ci Mbalit mi. Coppite bu nekk dafay téye sumbu karmat bi ni mu meloon, ngir nga mëna delloo ko ci dal bi.\n\n",
+    "closing": "Soo doon yaw, amul dara leneen ngir def. Mën nga gis li muy def te taxawal ko ci {page}\n\nSoo doonul yaw, taxawal ko fa te soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Sa kontu Glazecalc faru na",
+    "text": "Kontu Glazecalc bi {account} faru na, ak lépp li dencu ci biiram: rëset yi, jumtukaay yi, lakk yi, karmat yi ak tëraliin yi. Mëneesu koo delloo.\n\nSotti yi ci sotti dencu dal bi dañuy faru bi sotti dencu yi di jeex, ci biir {days} fan.\n\nMën nga defar kont bu bees saa yu nekk.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "ab aplikasioŋu wóoral",
+    "passkey": "caabi jàll (passkey) bi “{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "Yokk nañu jéego dugg ci sa kontu Glazecalc",
+    "text": "Lii yokku na léegi ci kontu Glazecalc bi {account} ni ñaareelu jéego ngir dugg: {method}.\n\nSoo doon yaw, amul dara leneen ngir def. Sàmmal sa koodi delloo yi ci bérab bu wóor. Soo doonul yaw, xéyna kenn xam na sa baatu jàll: soppi ko ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Dugg ci ñaari jéego ci sa kontu Glazecalc dina fay",
+    "text": "Kenn laaj na ngir ñu fay dugg ci ñaari jéego ci kontu Glazecalc bi {account}, ndax aplikasioŋu wóoral bu nekk, caabi jàll ak koodu delloo ngir moom réer na.\n\nDugg ci ñaari jéego dina fay ci {date} ba mu des nga bind ci privacy@glazecalcapp.com bala booba. Ginnaaw loolu, kont bi mën na duggu ak baatu jàllam doŋŋ.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, bindal ci privacy@glazecalcapp.com léegi, te soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Dugg ci ñaari jéego fay na ci sa kontu Glazecalc",
+    "text": "Dugg ci ñaari jéego fay na léegi ci kontu Glazecalc bi {account}: aplikasioŋu wóoral bu nekk, caabi jàll ak koodu delloo dindiku na, te jumtukaay bu nekk bu duggoon génn na. Dugg soxla na baatu jàll bi rekk léegi.\n\nMën nga tàkkwaat dugg ci ñaari jéego ci xëtu sa kont. Soo laajul lii, soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Dindi nañu jéego dugg ci sa kontu Glazecalc",
+    "text": "Lii dindiku na léegi ci kontu Glazecalc bi {account} ni ñaareelu jéego ngir dugg: {method}. Su doon bi mujj bi, dugg soxla na baatu jàll bi rekk léegi.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Yokk nañu yoonu dugg bu bees ci sa kontu Glazecalc",
+    "text": "Mën nga dugg léegi ci kontu Glazecalc bi {account} ak {provider}.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, dindi lëkkaleam ci xëtu sa kont ci {page} te soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Dindi nañu yoonu dugg ci sa kontu Glazecalc",
+    "text": "{provider} dindi nañu lëkkaleam ci kontu Glazecalc bi {account}, te dootul mëna jëfandikoowu ngir dugg ci moom.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, xéyna kenn mi ngi dugg ci sa kont: soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Koodi delloo yu bees ngir sa kontu Glazecalc",
+    "text": "Koodi delloo yu bees defaru nañu léegi ngir kontu Glazecalc bi {account}. Kood yu màgget yi doxatuñu.\n\nSoo doon yaw, sàmmal kood yu bees yi ci bérab bu wóor. Soo doonul yaw, soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Jëfandikoo nañu ab koodu delloo ci sa kontu Glazecalc",
+    "text": "Benn ci koodi delloo yi ngir kontu Glazecalc bi {account} jëfandikoowu na léegi, kon du doxwaat. Kood yi jëfandikoowul yi des: {left}. Mën nga defar kood yu bees ci xëtu sa kont: {page}\n\nSu doonul yaw, xéyna kenn am na sa baatu jàll ak sa kood yi: soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Soppi sa baatu jàll ci Glazecalc",
+    "text": "Kenn (yaakaar nañu ne yaw la) laaj na soppi baatu jàll bi ngir kontu Glazecalc bi {account}.\n\nNgir tànn baatu jàll bu bees, ubbi lëkkalekaay bii ci biir {minutes} simili:\n\n{link}\n\nLëkkalekaay bi benn yoon rekk lay dox. Soo laajul lii, fàtteel imeel bii; sa baatu jàll day des ni mu mel.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Sa baatu jàll ci Glazecalc soppiku na",
+    "opening": "Baatu jàll bi ngir kontu Glazecalc bi {account} soppiku na léegi, te jumtukaay bu nekk bu duggoon génn na.\n\n",
+    "stopped": "Bu keneen amoon baatu jàll bu màgget bi, soppi gi taxawal na it yii:\n\n",
+    "tokens": "- Jëli jàll yi ak aplikasioŋ yi lëkkalook yi mënoon a jàpp sa liggéey bi dencu ({count}). Soo soxlaa benn ba tey, defaral jëli jàll bu bees ci xëtu sa kont ci {page}\n",
+    "providers": "- Dugg ak {providers}, bi nga mëna lëkkalewaat ci xëtu sa kont ci {page}\n",
+    "shareLinks": "- Lëkkalekaay yi nga defaroon ngir séddoo rëset yi. Mën nga defar yu bees jóge ci rëset bu nekk.\n",
+    "closing": "\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Kenn duggal na sa baatu jàll ci Glazecalc waaye matalul dugg gi",
+    "text": "Kenn duggal na baatu jàll bu jub ngir kontu Glazecalc bi {account}, waaye matalul ñaareelu jéego bu dugg gi. Sa ñaareelu jéego moo ko téye ci biti.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, kenn xam na sa baatu jàll: soppi ko ci saa si. Mën nga ko soppi ci {forgot}\n\nGinnaaw 10 kood yu jubul jóge ci aplikasioŋu wóoral, kood yi dañu leen bañ diirub benn waxtu; ginnaaw 10 yu ci topp, diirub benn bés; te gannaaw booba diirub benn ayu-bés yoon bu nekk. Ab caabi jàll (passkey) walla koodu delloo day dox ba tey bi kood yi ñu leen di bañ. Soppi sa baatu jàll jaar ci imeel dafay tëj nit kooku ci biti: dugg bu nekk bu mu tàmbali day jeex, baatu jàll bi mu xam day taxaw dox, te kood yi dañuy doxwaat.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Ab jëli jàll ngir sa kontu Glazecalc day jeex ci lu gaaw",
+    "text": "Jëli jàll bi tudd “{name}” ci kontu Glazecalc bi {account} day taxaw dox ci {date}.\n\nSoo koy jëfandikoo ba tey, defaral jëli jàll bu bees bala booba ci {page} te jox ko sa ndimbalu AI walla sa esikript ci bérabu bu màgget bi. Soo koy jëfandikoowatul, amul dara ngir def.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Ab jëli jàll bu bees ngir sa kontu Glazecalc",
+    "text": "Ab jëli jàll bu tudd “{name}” defaru na léegi ngir kontu Glazecalc bi {account}. Mën na jàng rëset yi, jumtukaay yi, karmat yi ak karmatu lakk yi dencu ci kont bi ba {date}.\n\nSoo doon yaw, amul dara leneen ngir def. Mën nga gis te taxawal sa jëli jàll yi ci {page}\n\nSoo doonul yaw, taxawal ko fa te soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Ab jëli jàll bu bees bu mëna soppi sa karmati Glazecalc yi",
+    "text": "Ab jëli jàll bu tudd “{name}” defaru na léegi ngir kontu Glazecalc bi {account}. Mën na jàng te soppi rëset yi, jumtukaay yi, karmat yi ak karmatu lakk yi dencu ci kont bi, te yóbbu leen ci Mbalit mi, ba {date}. Coppite bu nekk bu muy def dafay téye karmat bi ni mu meloon, ngir nga mëna delloo ko ci dal bi.\n\nSoo doon yaw, amul dara leneen ngir def. Mën nga gis te taxawal sa jëli jàll yi ci {page}\n\nSoo doonul yaw, taxawal ko fa te soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Wóoral sa imeel ngir Glazecalc",
+    "text": "Kenn (yaakaar nañu ne yaw la) defar na ab kontu Glazecalc ak màkkaan bi {account}.\n\nNgir wóoral ne màkkaan bii sa bos la, ubbi lëkkalekaay bii ci biir {hours} waxtu:\n\n{link}\n\nLëkkalekaay bi benn yoon rekk lay dox. Soo defarul kont, fàtteel imeel bii; dara leneen du yónneeku ci yaw ba keroog ngay laaj ko.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Tonya",
+    "keepHeading": "Iga wĩra waku",
+    "signUpHeading": "Fungũra akaunti yaku",
+    "signInLead": "Wamũkĩrĩrio rĩngĩ ibuku-inĩ rĩaku rĩa glaze.",
+    "keepLead": "Iga kĩrĩa giothe wathondekire ta {name}: ongerera email yaku na kiugo gĩa thiri. Gĩikaraga kĩrĩ gĩa tũhũ.",
+    "signUpLead": "Ya tũhũ. Recipe ciaku, indo na mandĩko ciigagwo irĩ cia hitho akaunti-inĩ yaku.",
+    "trialNote": "Ũrĩ na akaunti tene? Gũtonya nĩkũrehaga kĩrĩa wathondekire ta {name} thĩinĩ wayo. Mũgeni gũkũ? <signup>Fungũra akaunti</signup> nĩguo ũkĩige handũ hayo.",
+    "email": "Email",
+    "password": "Kiugo gĩa thiri",
+    "passwordHint": "O na haniini ndemwa 8.",
+    "confirmation": "Ĩtĩkĩria kiugo gĩa thiri",
+    "keepSignedIn": "Ndeke ndonyete kĩndũ-inĩ gĩkĩ",
+    "passwordMissing": "Andĩka kiugo gĩaku gĩa thiri.",
+    "createAccount": "Fungũra akaunti",
+    "signIn": "Tonya",
+    "haveAccount": "Ũrĩ na akaunti tene? <signin>Tonya</signin>",
+    "privacy": "Email yaku na kĩrĩa wĩgaga ihũthagĩrwo o gũtwara akaunti yaku tu, na ciigagwo hamwe na Amazon Web Services thĩinĩ wa US. <privacy>Ũrĩa Glazecalc ĩmenyagĩrĩra ũhoro waku</privacy>",
+    "terms": "Na kũfungũra akaunti, nĩwĩtĩkĩra <terms>Mawatho ma kũhũthĩra</terms>.",
+    "dataNotice": "Glazecalc nĩ mũbango wa tũhũ, wa kĩhumo kĩhingũre, na akaunti ciigagwo server-inĩ thĩinĩ wa United States. No ũthome ũtongoria na ũgerie kĩbatarĩkia hatarĩ akaunti, kana ũtware kopi yaku mwene. Kana nĩũgũfungũra akaunti haha nĩ itua rĩaku mwene, na mũbango ndũamũkagĩra wĩra harĩ rĩo. <where>Kũrĩa akaunti yaku ĩigagwo, na ũthũũri waku</where>",
+    "forgot": "Nĩwariganĩrwo nĩ kiugo gĩaku gĩa thiri? Gĩcokie",
+    "newHere": "Mũgeni gũkũ? <signup>Fungũra akaunti ya tũhũ</signup>",
+    "signUpFailed": "Ihĩtia: akaunti ndĩahotire gũfungũrwo.",
+    "signInFailed": "Ihĩtia: gũtonya gũtiarutire wĩra.",
+    "or": "kana",
+    "passkeySignIn": "Tonya na passkey",
+    "passkeyHint": "Passkey ĩhũthagĩra kĩara gĩaku, ũthiũ kana kĩhingĩri kĩa skrini handũ ha kiugo gĩa thiri. Ongerera ĩmwe karatacĩ-inĩ ka akaunti yaku."
+  },
+  "secondStep": {
+    "heading": "Gũtonya kwa makinya merĩ",
+    "signingInAs": "Kiugo gĩaku gĩa thiri nĩ kĩagĩrĩru. Ikinya rĩngĩ rĩmwe gũtonya ta {email}.",
+    "leadCode": "Hingũra app yaku ya authenticator na wandĩke koodi ĩrĩa ĩronania harĩ Glazecalc.",
+    "leadPasskey": "Hũthĩra passkey yaku kũrĩkia gũtonya.",
+    "leadRecovery": "Andĩka ĩmwe ya koodi cia gũcokia iria waigire rĩrĩa wahingũrire gũtonya kwa makinya merĩ. O koodi ĩrutaga wĩra rita rĩmwe.",
+    "code": "Koodi kuuma app-inĩ yaku ya authenticator",
+    "codeHint": "Ndemwa {digits}. Koodi njerũ yonekaga o sekondi 30.",
+    "codeFormat": "Andĩka koodi ya ndemwa {digits} kuuma app-inĩ yaku ya authenticator.",
+    "recoveryCode": "Koodi ya gũcokia",
+    "recoveryHint": "Ĩhaanaga ta abcde-12345.",
+    "recoveryMissing": "Andĩka ĩmwe ya koodi ciaku cia gũcokia.",
+    "finish": "Rĩkia gũtonya",
+    "usePasskey": "Hũthĩra passkey",
+    "noPasskeysHere": "Browser ĩno ndĩngĩhũthĩra passkey. Hũthĩra njĩra ĩngĩ haha rungu, kana ũtonye kĩndũ-inĩ kĩrĩa kĩngĩhota.",
+    "useRecovery": "Hũthĩra koodi ya gũcokia handũ hayo",
+    "useApp": "Hũthĩra app yaku ya authenticator handũ hayo",
+    "startOver": "Ambĩrĩria rĩngĩ",
+    "reloadNote": "Ikinya rĩrĩ rĩetereraga ndagĩka {minutes}. Angĩkorwo wama kana wahingũra karatacĩ gaka rĩngĩ, nĩũkũbatara kwandĩka kiugo gĩaku gĩa thiri rĩngĩ.",
+    "expired": "Gũtonya gwatuĩkire kũraihu mũno. Ta andĩka kiugo gĩaku gĩa thiri rĩngĩ."
+  },
+  "passkey": {
+    "cancelled": "Passkey ndĩahũthĩrirwo: ihoya rĩatigirwo kana rĩathirire ihinda, kana kĩndũ gĩkĩ gĩtirĩ na passkey ya Glazecalc. Ta geria rĩngĩ, kana ũhũthĩre njĩra ĩngĩ.",
+    "registered": "Passkey ĩno nĩĩrĩ akaunti-inĩ yaku tene.",
+    "browserFailed": "Browser ĩno ndĩahotire kũhũthĩra passkey. Ta geria rĩngĩ, kana ũhũthĩre njĩra ĩngĩ."
+  },
+  "forgot": {
+    "heading": "Cokia kiugo gĩaku gĩa thiri",
+    "checkInbox": "Rora inbox yaku na gĩcunjĩ kĩa junk. Angĩkorwo gũtirĩ kĩndũ kĩakinya, rora email na ũhoye rĩngĩ.",
+    "intro": "Andĩka email ya akaunti yaku, na nĩtũgũgũtũmĩra kĩnyitĩrĩri gĩa gũthũũra kiugo kĩerũ gĩa thiri.",
+    "email": "Email:",
+    "send": "Tũma kĩnyitĩrĩri gĩa gũcokia",
+    "back": "Coka gũtonya",
+    "failed": "Ihĩtia: email ya gũcokia ndĩatũmĩkire. Ta geria rĩngĩ."
+  },
+  "reset": {
+    "heading": "Thũũra kiugo kĩerũ gĩa thiri",
+    "signIn": "Tonya",
+    "incomplete": "Karatacĩ gaka kabataraga kĩnyitĩrĩri kuuma email-inĩ ya gũcokia kiugo gĩa thiri, na gaka gatikinyanĩru.",
+    "askAgain": "Hoya kĩnyitĩrĩri kĩerũ",
+    "password": "Kiugo kĩerũ gĩa thiri:",
+    "confirmation": "Ĩtĩkĩria kiugo kĩerũ gĩa thiri:",
+    "save": "Iga kiugo kĩerũ gĩa thiri",
+    "hint": "O na haniini ndemwa 8. O kĩndũ kĩrĩa gĩtonyete akaunti-inĩ gĩkoima.",
+    "failed": "Ihĩtia: kiugo gĩa thiri gĩtiagarũrĩkire. Ta geria rĩngĩ.",
+    "secondStep": "Angĩkorwo akaunti yaku ĩhũthagĩra gũtonya kwa makinya merĩ, no ũbatare app yaku ya authenticator, passkey kana koodi ya gũcokia nĩguo ũtonye."
+  },
+  "account": {
+    "trialTitle": "Kũgeria gwaku",
+    "trialLead": "Ũrageria Glazecalc ta {name}.",
+    "keepHeading": "Iga wĩra waku",
+    "keepText": "Kũgeria gũkũ na kĩrĩa giothe kĩrĩ thĩinĩ wakuo gũkeherio mũthenya wa {date}. Fungũra akaunti ya tũhũ nĩguo ũciige: recipe ciaku, indo na mandĩko ciikaraga o ta ũrĩa irĩ, na {name} ĩgaikara rĩĩtwa rĩaku rĩa kuonanio.",
+    "createAccount": "Fungũra akaunti",
+    "title": "Akaunti yaku",
+    "signedInAs": "Ũtonyete ta {email}.",
+    "contents": "Karatacĩ-inĩ gaka",
+    "changeHeading": "Garũra kiugo gĩaku gĩa thiri",
+    "current": "Kiugo gĩa thiri kĩa rĩu",
+    "currentMissing": "Andĩka kiugo gĩaku gĩa thiri kĩa rĩu.",
+    "password": "Kiugo kĩerũ gĩa thiri",
+    "passwordHint": "O na haniini ndemwa 8. Indo ingĩ iria itonyete akaunti-inĩ ĩno ikoima.",
+    "confirmation": "Ĩtĩkĩria kiugo kĩerũ gĩa thiri",
+    "change": "Garũra kiugo gĩa thiri",
+    "changeFailed": "Ihĩtia: kiugo gĩa thiri gĩtiagarũrĩkire. Ta geria rĩngĩ.",
+    "deleteHeading": "Huura akaunti yaku",
+    "deleteText": "Ũndũ ũyũ weheragia akaunti yaku na kĩrĩa giothe waigire: recipe, indo, indo cia kuongerera, mandĩko, rekodi cia gũcina na ũtaaro. Ndũngĩcokeka na thutha.",
+    "deletePassword": "Kiugo gĩaku gĩa thiri, gwĩtĩkĩria",
+    "deletePasswordMissing": "Andĩka kiugo gĩaku gĩa thiri nĩguo wĩtĩkĩrie.",
+    "delete": "Huura akaunti yakwa",
+    "deleteFailed": "Ihĩtia: akaunti ndĩahuurĩkire. Ta geria rĩngĩ.",
+    "unverifiedHeading": "Ĩtĩkĩria email yaku",
+    "unverifiedText": "Nĩtwatũmire kĩnyitĩrĩri kũrĩ {email} rĩrĩa wathondekire akaunti ĩno. Kĩhingũre nĩguo wĩtĩkĩrie atĩ email nĩ yaku. Nginya hĩndĩ ĩyo tũtũmaga marũa kũrĩ yo o rĩrĩa wahoya tu, ta gũcokia kiugo gĩa thiri.",
+    "resend": "Tũma kĩnyitĩrĩri rĩngĩ",
+    "resendFailed": "Ihĩtia: kĩnyitĩrĩri gĩtiatũmĩkire. Ta geria rĩngĩ.",
+    "emailHeading": "Garũra email yaku",
+    "emailText": "Tũtũmaga kĩnyitĩrĩri kũrĩ email njerũ, na email yaku ĩgarũrũkaga rĩrĩa wakĩhingũra. Ningĩ nĩtũmenyithagia email yaku ya rĩu. O kĩndũ kĩrĩa gĩtonyete akaunti-inĩ ĩno gĩkoima.",
+    "newEmail": "Email njerũ",
+    "emailPassword": "Kiugo gĩaku gĩa thiri, gwĩtĩkĩria",
+    "emailSend": "Tũma kĩnyitĩrĩri",
+    "emailFailed": "Ihĩtia: kĩnyitĩrĩri gĩtiatũmĩkire. Ta geria rĩngĩ.",
+    "signOutHeading": "Uma kũndũ guothe",
+    "signOutText": "Ĩkũrutaga kĩndũ-inĩ o gĩothe, gĩkĩ kĩrĩ hamwe, na ĩgatigithia token ciaku cia gũtonya na inyitĩrĩri ciaku cia kũgayana. Mĩhũthĩre angĩkorwo nĩwateire kĩndũ kana ũreciria mũndũ ũngĩ arĩ na ũtonyi waku.",
+    "signOutButton": "Uma kũndũ guothe",
+    "signOutFailed": "Ihĩtia: ndwauma. Ta geria rĩngĩ.",
+    "confirmStep": "Gũtonya kwa makinya merĩ nĩkũhingũrĩtwo, kwoguo ĩtĩkĩria atĩ nĩ we: kiugo gĩaku gĩa thiri na ikinya rĩa kerĩ."
+  },
+  "mfa": {
+    "heading": "Gũtonya kwa makinya merĩ",
+    "intro": "Hoya ikinya rĩa kerĩ rĩrĩa ũratonya, o hamwe na kiugo gĩaku gĩa thiri: koodi kuuma app-inĩ ya authenticator, kana passkey. Hĩndĩ ĩyo mũndũ ũrĩa wamenya kiugo gĩaku gĩa thiri ndangĩhota gũtonya.",
+    "loadFailed": "Gũtonya gwaku kwa makinya merĩ gũtiahũrĩkire. Ta hingũra karatacĩ rĩngĩ.",
+    "on": "Gũtonya kwa makinya merĩ nĩkũhingũrĩtwo.",
+    "onText": "Ũtonyaga na kiugo gĩaku gĩa thiri na ikinya rĩa kerĩ, kana na passkey ĩrĩ yoka.",
+    "off": "Gũtonya kwa makinya merĩ nĩkũhingĩtwo.",
+    "badgeOn": "Kũhingũre",
+    "badgeOff": "Kũhinge",
+    "offText": "Nĩguo ũkũhingũre, banga app ya authenticator kana wongerere passkey.",
+    "confirmEmailFirst": "Ĩtĩkĩria email yaku mbere, igũrũ. Tũmĩhũthagĩra gũkwĩra mogarũrũku ma ũrĩa ũtonyaga, na gũgũteithia angĩkorwo nĩwateire ikinya rĩaku rĩa kerĩ.",
+    "appHeading": "App ya authenticator",
+    "appText": "App thimũ-inĩ yaku kana mũmenyereri-inĩ waku wa ciugo cia thiri yonanagia koodi njerũ o sekondi 30, ya kwandĩka rĩrĩa ũratonya.",
+    "addApp": "Banga app ya authenticator",
+    "removeApp": "Eheria app ya authenticator",
+    "added": "Yongereirwo mũthenya wa {date}.",
+    "lastUsed": "Yahũthĩrirwo mũthia mũthenya wa {date}.",
+    "notUsed": "Ndĩrĩ yahũthĩrwo.",
+    "passkeysHeading": "Passkey",
+    "passkeysText": "Passkey ĩkũtonyagia na kĩara gĩaku, ũthiũ kana kĩhingĩri kĩa skrini, kĩndũ-inĩ gĩkĩ kana thimũ-inĩ yaku. No ĩkorwo ikinya rĩaku rĩa kerĩ, kana ĩgũtonye yo nyene, hatarĩ kiugo gĩa thiri.",
+    "noPasskeysHere": "Browser ĩno ndĩngĩthondeka kana kũhũthĩra passkey. Geria browser ĩngĩ kana kĩndũ kĩngĩ.",
+    "addPasskey": "Ongerera passkey",
+    "removePasskey": "Eheria passkey",
+    "rename": "Garũra rĩĩtwa",
+    "remove": "Eheria",
+    "renameLabel": "Rĩĩtwa rĩerũ rĩa \"{name}\"",
+    "saveName": "Iga rĩĩtwa",
+    "name": "Rĩĩtwa rĩa passkey",
+    "nameHint": "Nĩguo ũtigithũkanie passkey ciaku, ta \"Laptop\" kana \"Thimũ\".",
+    "nameCheck": "He passkey rĩĩtwa rĩa ndemwa 1 nginya {most}.",
+    "passkeyLimit": "Ũrĩ na passkey {most}, nocio nyingĩ makĩria akaunti ĩngĩgĩa nacio. Eheria ĩmwe nĩguo wongerere ĩngĩ.",
+    "codesTitle": "Koodi cia gũcokia",
+    "codesLeft": "{count, plural, one {Koodi # ya {total} ya gũcokia ĩtigari.} other {Koodi # cia {total} cia gũcokia itigari.}} Angĩkorwo ndũngĩhũthĩra app yaku kana passkey, koodi ĩgũtonyagia handũ hayo. O koodi ĩrutaga wĩra rita rĩmwe.",
+    "codesLow": "Thondeka koodi njerũ narua. Ciathira na ũte app yaku na passkey, ndũngĩhota gũtonya.",
+    "newCodes": "Thondeka koodi njerũ cia gũcokia",
+    "offHeading": "Kũhinga",
+    "offWhat": "Gũtonya kwa makinya merĩ gũikaraga kũhingũrĩtwo rĩrĩa ũrĩ na app ya authenticator kana passkey. Kweheria ya mũthia yacio gũkũhingaga, na hĩndĩ ĩyo:",
+    "offPassword": "Gũtonya kũbataraga o kiugo gĩaku gĩa thiri tu, kwoguo mũndũ o wothe ũkĩmenya no atonye.",
+    "offCodes": "Koodi ciaku cia gũcokia itigaga kũruta wĩra.",
+    "offSignOut": "O kĩndũ kĩngĩ gĩtonyete akaunti-inĩ yaku gĩkoima. Gĩkĩ gĩikaraga kĩnyitĩtwo.",
+    "offEmail": "Tũgũtũmagĩra email atĩ nĩgwahingirwo.",
+    "offRemoveApp": "Hinga gũtonya kwa makinya merĩ (yeheragia app)",
+    "offRemoveAppFirst": "Eheria app, nĩguo wambĩrĩrie kũhinga",
+    "offPasskeys": "{count, plural, one {Nĩguo ũhinge, eheria passkey yaku rungu rwa Passkey, igũrũ.} other {Nĩguo ũhinge, eheria passkey ciaku # rungu rwa Passkey, igũrũ.}}",
+    "offPasskeysToo": "{count, plural, one {Ningĩ ũrĩ na passkey: mĩeherie rungu rwa Passkey, igũrũ, o hamwe na app.} other {Ningĩ ũrĩ na passkey #: cieherie rungu rwa Passkey, igũrũ, o hamwe na app.}}",
+    "addAppText": "Nĩguo ũbange app ya authenticator, mbere ĩtĩkĩria atĩ nĩ we.",
+    "removeAppText": "Nĩguo weherie app ya authenticator, ĩtĩkĩria atĩ nĩ we.",
+    "addPasskeyText": "He passkey rĩĩtwa na wĩtĩkĩrie atĩ nĩ we. Browser yaku ĩgĩcoka ĩgakũũria ũthondeke passkey.",
+    "removePasskeyText": "Nĩguo weherie passkey \"{name}\", ĩtĩkĩria atĩ nĩ we.",
+    "newCodesText": "Koodi njerũ icokereria iria ciaku cia tene, iria itigaga kũruta wĩra. Ĩtĩkĩria atĩ nĩ we.",
+    "lastFactor": "Rĩrĩ nĩ ikinya rĩaku rĩa kerĩ rĩa mũthia, kwoguo gũtonya kwa makinya merĩ nĩkũhingaga na koodi ciaku cia gũcokia itigaga kũruta wĩra.",
+    "continue": "Thiĩ na mbere",
+    "cancel": "Tiga",
+    "password": "Kiugo gĩaku gĩa thiri",
+    "factorLegend": "Na ikinya rĩaku rĩa kerĩ",
+    "passkeyNext": "Browser yaku ĩkũũria passkey yaku rĩrĩa wathiĩ na mbere.",
+    "passkeyReadyText": "Nĩ wega. Rĩu thondeka passkey \"{name}\": rĩrĩa wahinyĩrĩria kĩbatani, browser yaku ĩkũũria kĩara gĩaku, ũthiũ kana kĩhingĩri kĩa skrini, kana thimũ yaku. Angĩkorwo ndĩraruta wĩra, no ũgerie rĩngĩ kwa ndagĩka {minutes} hatarĩ gwĩtĩkĩria rĩngĩ.",
+    "passkeyCreate": "Rĩu ongerera passkey",
+    "useApp": "Hũthĩra app yaku ya authenticator handũ hayo",
+    "usePasskey": "Hũthĩra passkey handũ hayo",
+    "useRecovery": "Hũthĩra koodi ya gũcokia handũ hayo",
+    "failed": "Ihĩtia: ũgarũrũku ndwekĩkire. Ta geria rĩngĩ.",
+    "setupHeading": "Banga app yaku ya authenticator",
+    "setupOpen": "Hingũra app yaku ya authenticator na ũthũũre kuongerera akaunti.",
+    "setupScan": "Thikani koodi ĩno ya QR na app, kana wandĩke kii.",
+    "setupTap": "Hutia kĩbatani nĩguo wongerere Glazecalc app-inĩ ya authenticator kana mũmenyereri-inĩ wa ciugo cia thiri thimũ-inĩ ĩno.",
+    "showQr": "Onania koodi ya QR, nĩguo ũbange kĩndũ-inĩ kĩngĩ",
+    "setupScanOther": "Mĩthikani na app ya authenticator kĩndũ-inĩ kĩrĩa kĩngĩ.",
+    "qrAlt": "Koodi ya QR ya kuongerera Glazecalc app-inĩ ya authenticator",
+    "key": "Kii",
+    "copyKey": "Kopi kii",
+    "openInApp": "Ongerera app-inĩ ya authenticator kĩndũ-inĩ gĩkĩ",
+    "clipboardNote": "Mandĩko makopĩtwo no maikare historĩ-inĩ ya clipboard yaku na makinyĩre indo ciaku ingĩ. Mabandĩke ĩmwe kwa ĩmwe mũmenyereri-inĩ waku wa ciugo cia thiri, ũcoke ũtherie historĩ ya clipboard yaku.",
+    "setupCode": "Andĩka koodi ya ndemwa {digits} ĩrĩa app rĩu ĩronania harĩ Glazecalc",
+    "setupFinish": "Rĩkia kũbanga",
+    "codesHeading": "Koodi ciaku cia gũcokia",
+    "codesText": "Iga ici handũ he na ũgitĩri, ta mũmenyereri-inĩ waku wa ciugo cia thiri, kana ũcicabe na ũciige hamwe na maratacĩ maku. Angĩkorwo ndũngĩhũthĩra app yaku kana passkey, koodi ĩgũtonyagia handũ hayo. O koodi ĩrutaga wĩra rita rĩmwe. Cionanio o rĩu tu.",
+    "print": "Caba koodi",
+    "printNote": "O koodi ĩrutaga wĩra rita rĩmwe. Iga karatacĩ gaka handũ he na ũgitĩri.",
+    "download": "Ruta ta faili ya mandĩko",
+    "copy": "Kopi koodi",
+    "copied": "Nĩyakopio.",
+    "copyFailed": "Ndĩakopeka. Ta thũũra mandĩko na ũmakopi.",
+    "saved": "Nĩndaciiga",
+    "fileTitle": "Koodi cia gũcokia cia Glazecalc harĩ {email}",
+    "fileNote": "O koodi ĩrutaga wĩra rita rĩmwe. Iga faili ĩno handũ he na ũgitĩri."
+  },
+  "export": {
+    "heading": "Ruta ũhoro wakwa",
+    "text": "Iga kopi ya kĩrĩa giothe akaunti yaku ĩrĩ nakĩo ta faili ĩmwe: ũhoro waku, mĩbango, indo iria ũrĩ nacio, recipe, indo, indo cia kuongerera, mandĩko, rekodi cia gũcina, ũtaaro na gĩtara kĩa gĩko. Ndĩkĩrĩte kiugo gĩaku gĩa thiri. Iga faili ĩyo handũ ha hitho, tondũ ĩrĩ na kĩrĩa giothe waigire.",
+    "json": "Ruta kĩrĩa giothe (JSON)",
+    "csvText": "Kana ũige spreadsheet ya recipe ciaku tu kana indo ciaku mwene tu, ya kũhingũra thĩinĩ wa Excel, Numbers kana Sheets.",
+    "recipes": "Recipe (CSV)",
+    "materials": "Indo cia mũthingi (CSV)"
+  },
+  "import": {
+    "heading": "Ingĩria ũhoro wakwa",
+    "text": "Rehe rekodi kuuma faili-inĩ ya ũhoro ya Glazecalc (faili ya JSON kuuma kũrĩ Ruta ũhoro wakwa) akaunti-inĩ ĩno: kuuma akaunti-inĩ ĩngĩ, kana kopi ĩrĩa waigire. Wonaga kĩrĩa ĩrĩ nakĩo mbere ya kĩndũ o gĩothe kuongererwo.",
+    "never": "O rekodi tu nĩcio ciingĩragio, na angĩkorwo wathũũra, mĩbango, thogora na indo iria ũrĩ nacio. Gũtikanakorwo na akaunti, email yayo, njĩra cia gũtonya, token cia gũtonya, inyitĩrĩri cia kũgayana, historĩ kana gĩtara kĩa gĩko.",
+    "choose": "Thũũra faili ya ũhoro ya Glazecalc (.json)",
+    "tooBig": "Faili ĩno nĩ nene gũkĩra 20 MB, ũnene ũrĩa mũnene makĩria kũingĩria kũmwe kũngĩoya.",
+    "notJson": "Faili ĩno ndĩngĩthomeka. Ta thũũra faili ya JSON kuuma kũrĩ Ruta ũhoro wakwa.",
+    "previewFailed": "Faili ĩno ndĩathomĩkire. Ta geria rĩngĩ.",
+    "previewHeading": "Kĩrĩa faili ĩno ĩrĩ nakĩo",
+    "row": "{what}: {new} cia kuongerera, {identical} irĩ haha tene (ciarũgwo), {similar} irĩ na rĩĩtwa o rĩmwe na rĩa imwe ciaku",
+    "kinds": {
+      "recipes": "{count, plural, one {recipe #} other {recipe #}}",
+      "materials": "{count, plural, one {kĩndũ #} other {indo #}}",
+      "additives": "{count, plural, one {kĩndũ # gĩa kuongerera} other {indo # cia kuongerera}}",
+      "firing": "{count, plural, one {rekodi # ya gũcina} other {rekodi # cia gũcina}}",
+      "notes": "{count, plural, one {mandĩko #} other {mandĩko #}}",
+      "advice": "{count, plural, one {ũtaaro #} other {ũtaaro #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {Kĩndũ # kĩgwetaga kĩndũ kĩrĩa gĩtarĩ faili-inĩ. Gĩikaraga na ũthuthuria wakĩo, no gĩtikĩnyitithanĩtio na kĩndũ rĩngĩ.} other {Indo # igwetaga indo iria itarĩ faili-inĩ. Ciikaraga na ũthuthuria wacio, no itikĩnyitithanĩtio na kĩndũ rĩngĩ.}}",
+      "firingLinkDropped": "{count, plural, one {Kĩnyitithanio # kũrĩ rekodi ya gũcina ĩrĩa ĩtarĩ faili-inĩ nĩgĩtigĩtwo nja.} other {Inyitithanio # kũrĩ rekodi cia gũcina iria itarĩ faili-inĩ nĩcitigĩtwo nja.}}",
+      "noteUnlinked": "{count, plural, one {Mandĩko # nĩ igũrũ rĩa rekodi ĩrĩa ĩtarĩ faili-inĩ. Maigagwo ta mandĩko ma kawaida.} other {Mandĩko # nĩ igũrũ rĩa rekodi iria itarĩ faili-inĩ. Maigagwo ta mandĩko ma kawaida.}}",
+      "keyDropped": "{count, plural, one {Thogora # kana kĩndũ kĩrĩa ũrĩ nakĩo kĩgwetaga kĩndũ kĩrĩa gĩtarĩ faili-inĩ, na nĩgĩatigirwo nja.} other {Thogora # kana indo iria ũrĩ nacio igwetaga indo iria itarĩ faili-inĩ, na nĩciatigirwo nja.}}"
+    },
+    "similarHeading": "Rĩĩtwa o rĩmwe, ũhoro ngũrani",
+    "similarText": "Ici irĩ na rĩĩtwa o rĩmwe na rekodi ĩrĩa ũrĩ nayo tene, no ti ũhoro o ũcio. Thũũra harĩ o ĩmwe kĩrĩa gĩgwĩkwo.",
+    "replaceNote": "Cokereria yĩkagĩra mũũmbĩre wa faili ithenya rĩa waku. Mũũmbĩre waku ũikaraga historĩ-inĩ ya rekodi, nĩguo ũhote gũcoka kũrĩ wo.",
+    "allBoth": "Iga cierĩ harĩ ciothe",
+    "allSkip": "Rũga ciothe",
+    "allReplace": "Cokereria ciothe",
+    "choiceBoth": "Iga cierĩ",
+    "choiceSkip": "Rũga",
+    "choiceReplace": "Cokereria yakwa",
+    "yours": "Yaku: {title}",
+    "untitled": "Gĩtarĩ na kĩongo",
+    "chooseEach": "Ta thũũra kĩrĩa gĩgwĩkwo na o rekodi ĩrĩa ĩrĩ na rĩĩtwa o rĩmwe na rĩa imwe ciaku.",
+    "optionsHeading": "Ningĩ oya kuuma faili-inĩ",
+    "optPreferences": "{count, plural, one {Mũbango #, ithenya rĩa wakwa} other {Mĩbango #, ithenya rĩa yakwa}}",
+    "optPrices": "{count, plural, one {Thogora # wa kĩndũ; thogora wa faili nĩũhotanaga harĩ kĩndũ kĩrĩa ndĩkĩrĩte thogora o naguo} other {Thogora # wa indo; thogora wa faili nĩũhotanaga harĩ indo iria ndĩkĩrĩte thogora o nacio}}",
+    "optShelf": "{count, plural, one {Kĩndũ # kĩrĩa ũrĩ nakĩo, kĩongerereirwo harĩ ciakwa} other {Indo # iria ũrĩ nacio, ciongerereirwo harĩ ciakwa}}",
+    "overLimit": "Ũndũ ũyũ ũngĩongerera rekodi {count}, no akaunti yaku ĩrĩ na handũ ha {room} makĩria. Ta eheria rekodi imwe, kana ũrũge imwe cia ici.",
+    "nothingNew": "Kĩrĩa giothe kĩrĩ faili-inĩ ĩno kĩrĩ haha tene.",
+    "import": "Ingĩria",
+    "cancel": "Thũũra faili ĩngĩ",
+    "importFailed": "Kũingĩria gũtiarutire wĩra. Gũtirĩ kĩndũ kĩaingĩrio. Ta geria rĩngĩ.",
+    "problemRow": "{kind, select, recipes {Recipe} materials {Kĩndũ} additives {Kĩndũ gĩa kuongerera} firing {Rekodi ya gũcina} notes {Mandĩko} advice {Ũtaaro} other {Rekodi}} {number} {title}: {reason}",
+    "problemNotObject": "ti rekodi",
+    "problemMissing": "{field} nĩĩrĩrie",
+    "problemInvalid": "{field} ndĩagĩrĩire",
+    "doneHeading": "Kũingĩria nĩkwarĩka",
+    "doneRow": "{what}: {added} ciongerereirwo, {replaced} ciacokererio, {skipped} ciarũgwo",
+    "undoText": "No ũcokie kũingĩria gũkũ na thutha nginya {date}. Gũcokia na thutha kweheragia kĩrĩa giothe gwaongerereire, hamwe na mogarũrũku o mothe mekĩtwo rekodi-inĩ icio kuuma hĩndĩ ĩyo, na gũgacokia kĩrĩa gwacokererie.",
+    "undo": "Cokia kũingĩria gũkũ na thutha",
+    "undone": "Kũingĩria nĩgwacokirio na thutha.",
+    "undoFailed": "Kũingĩria gũtiacokekire na thutha. Ta geria rĩngĩ.",
+    "again": "Ingĩria faili ĩngĩ"
+  },
+  "trash": {
+    "heading": "Gĩtara kĩa gĩko",
+    "text": "Kĩrĩa weheria ibuku-inĩ rĩaku gĩetereraga Gĩtara-inĩ kĩa gĩko kwa matukũ 30. Gĩcokie kuuma kuo, kana ũgĩhuure kũna.",
+    "open": "Hingũra Gĩtara kĩa gĩko"
+  },
+  "shared": {
+    "heading": "Recipe igayanĩtio",
+    "text": "Recipe iria ũgayanaga na kĩnyitĩrĩri, iria mũndũ o wothe ũrĩ na kĩnyitĩrĩri angĩthoma hatarĩ akaunti. Kĩnyitĩrĩri kĩonanagio o rita rĩmwe tu, rĩrĩa kĩathondekwo, kwoguo gĩtingĩonanio haha. Nĩguo ũgayane recipe rĩngĩ, thondeka kĩnyitĩrĩri kĩerũ rungu rwa Makĩria ma recipe.",
+    "since": "Ĩgayanĩtio kuuma {date}",
+    "notesShown": "Mandĩko monanĩtio",
+    "notesHidden": "Mandĩko mahithĩtwo",
+    "untitled": "Recipe ĩtarĩ na kĩongo",
+    "stop": "Tiga kũgayana",
+    "stopName": "Tiga kũgayana {name}",
+    "stopped": "{name} ndĩrĩ ĩgayanĩtio rĩngĩ. Kĩnyitĩrĩri kĩayo gĩtikũruta wĩra rĩngĩ.",
+    "stopFailed": "Ũndũ ũcio ndwarutire wĩra. Ta geria rĩngĩ.",
+    "fetchFailed": "Recipe ciaku igayanĩtio itiahũrĩkire. Ta geria rĩngĩ.",
+    "none": "Ndũragayana recipe o na ĩmwe."
+  },
+  "settings": {
+    "heading": "Mĩbango",
+    "intro": "Ĩigĩtwo hamwe na akaunti yaku, kwoguo ĩrũgamaga o kĩndũ-inĩ.",
+    "saveFailed": "Mũbango ndwaigĩkire. Ta geria rĩngĩ.",
+    "language": {
+      "legend": "Rũthiomi",
+      "help": "Rũthiomi rwa app, ũtongoria na email ciaku. Kũrũgarũra kũhingũraga karatacĩ gaka na rũthiomi rũu.",
+      "saved": "Nĩkũigwo: {language}."
+    },
+    "region": {
+      "legend": "Kũrĩa ũrutagĩra wĩra",
+      "none": {
+        "label": "Hatithũũrĩtwo",
+        "saved": "Nĩkũigwo: gũtirĩ gĩcigo gĩthũũrĩtwo; mĩbango ya kawaida ĩrũmagĩrĩra browser yaku."
+      },
+      "saved": "Nĩkũigwo: {region}.",
+      "help": "Indo iria ciendagio kuo, na mĩbango ya kawaida ya namba, matukũ, ũrugarĩ na cone haha rungu. Nginya rĩrĩa ũgaathũũra, irũmagĩrĩra rũthiomi rwa browser yaku."
+    },
+    "format": {
+      "legend": "Namba na matukũ",
+      "auto": {
+        "label": "Ta rũthiomi na gĩcigo gĩakwa",
+        "saved": "Nĩkũigwo: namba na matukũ ta ũrĩa rũthiomi na gĩcigo gĩaku iciandĩkaga."
+      },
+      "saved": "Nĩkũigwo: namba na matukũ ta thĩinĩ wa {language}.",
+      "help": "Ũrĩa namba na matukũ ciandĩkagwo: 12,345.6 kana 12.345,6, na mũtaratara wa mũthenya na mweri."
+    },
+    "calendar": {
+      "legend": "Karĩnda",
+      "help": "Karĩnda ĩrĩa matukũ monanagio thĩinĩ wayo. Matukũ marĩa wandĩkaga maikaraga karĩnda-inĩ ya Gregory.",
+      "gregory": {
+        "label": "Ya Gregory",
+        "saved": "Nĩkũigwo: matukũ monanagio karĩnda-inĩ ya Gregory."
+      },
+      "buddhist": {
+        "label": "Ihinda rĩa Buddhist ya Thailand",
+        "saved": "Nĩkũigwo: matukũ monanagio ihinda-inĩ rĩa Buddhist ya Thailand."
+      },
+      "japanese": {
+        "label": "Ihinda rĩa Japan",
+        "saved": "Nĩkũigwo: matukũ monanagio mahinda-inĩ ma Japan."
+      }
+    },
+    "digits": {
+      "legend": "Namba",
+      "help": "Namba iria ciandĩko cionanagio nacio. Thiomi imwe irĩ na cia cio mwene, ta Kĩarabu, Kĩbengali na Kĩhindi, na kũrĩa ũrĩ nĩkuo gũtuaga iria cia kawaida. No wandĩke namba na o ĩmwe.",
+      "auto": {
+        "label": "Ta ũrĩa kawaida ĩrĩ kũrĩa ũrĩ",
+        "saved": "Nĩkũigwo: namba ta ũrĩa kawaida ĩrĩ kũrĩa ũrĩ."
+      },
+      "western": {
+        "label": "Namba cia Rũraya, 0–9",
+        "saved": "Nĩkũigwo: namba cionanagio na namba 0–9."
+      },
+      "native": {
+        "label": "Namba cia rũthiomi rũo nyene, harĩa rũrĩ nacio",
+        "saved": "Nĩkũigwo: namba cionanagio na namba cia rũthiomi rũo nyene, harĩa rũrĩ nacio."
+      }
+    },
+    "decimalMark": {
+      "legend": "Kwandĩka ithimi",
+      "either": {
+        "label": "Koma kana kabũti harĩ desimali",
+        "example": "12,5 kana 12.5",
+        "saved": "Nĩkũigwo: ithimi no ciandĩkwo na koma kana kabũti."
+      },
+      "comma": {
+        "label": "Koma harĩ desimali",
+        "saved": "Nĩkũigwo: ithimi ciandĩkagwo na koma harĩ desimali."
+      },
+      "point": {
+        "label": "Kabũti harĩ desimali",
+        "saved": "Nĩkũigwo: ithimi ciandĩkagwo na kabũti harĩ desimali."
+      },
+      "help": "Na o ĩmwe, gĩthimi ta 1,250 gĩthomagwo njĩra ĩrĩa namba ciaku ciandĩkĩtwo igũrũ."
+    },
+    "temperature": {
+      "legend": "Ũrugarĩ",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Nĩkũigwo: ũrugarĩ thĩinĩ wa °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Nĩkũigwo: ũrugarĩ thĩinĩ wa °F."
+      },
+      "help": "Nginya rĩrĩa ũgaathũũra, ũndũ ũyũ ũrũmagĩrĩra gĩcigo gĩaku: °F thĩinĩ wa United States, °C kũndũ kũngĩ."
+    },
+    "cones": {
+      "legend": "Gũcina",
+      "orton": {
+        "label": "Cone cia Orton",
+        "example": "cone 04, cone 6",
+        "saved": "Nĩkũigwo: gũcina nginya cone cia Orton."
+      },
+      "sk": {
+        "label": "Cone cia SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Nĩkũigwo: gũcina nginya cone cia SK."
+      },
+      "temperature": {
+        "label": "Ũrugarĩ, ta mũtaratara wa controller ya kiln",
+        "saved": "Nĩkũigwo: gũcina na ũrugarĩ."
+      },
+      "help": "Nginya rĩrĩa ũgaathũũra, ũndũ ũyũ ũrũmagĩrĩra gĩcigo gĩaku: cone cia Orton thĩinĩ wa US, UK, Ireland, Australia na New Zealand, cone cia SK thĩinĩ wa Japan, ũrugarĩ Rũraya rũrĩa rũngĩ."
+    },
+    "density": {
+      "legend": "Ũritũ wa glaze",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "Nĩkũigwo: ũritũ wa glaze ta specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Digirii cia Baumé, kuuma hydrometer",
+        "saved": "Nĩkũigwo: ũritũ wa glaze thĩinĩ wa digirii cia Baumé."
+      },
+      "pint": {
+        "label": "Ũritũ wa pint, aunzi thĩinĩ wa imperial pint",
+        "saved": "Nĩkũigwo: ũritũ wa glaze ta ũritũ wa pint."
+      },
+      "help": "Ũrĩa ũtongoria uheanaga ũritũ wa glaze. Nginya rĩrĩa ũgaathũũra, ũndũ ũyũ ũrũmagĩrĩra gĩcigo gĩaku: digirii cia Baumé thĩinĩ wa Italy na Japan, specific gravity kũndũ kũngĩ."
+    },
+    "currency": {
+      "legend": "Mbeca cia thogora",
+      "help": "Thogora ũrĩa ũheanaga harĩ indo, na kĩrĩa gĩthimi kĩhũthagĩra, irĩ mbeca-inĩ ici. Kũmĩgarũra gũtigarũraga thogora ũrĩa wĩkĩrĩte tene. Nginya rĩrĩa ũgaathũũra, ũndũ ũyũ ũrũmagĩrĩra gĩcigo gĩaku.",
+      "saved": "Nĩkũigwo: thogora thĩinĩ wa {currency}.",
+      "notConverted": "Thogora waku ũrĩa ũigĩtwo ndwagarũrirwo: no namba iria waheanire."
+    },
+    "theme": {
+      "legend": "Kũtherũ kana kũirũ",
+      "system": {
+        "label": "Ta ũrĩa kĩndũ gĩkĩ kĩbangĩtwo",
+        "saved": "Nĩkũigwo: kũtherũ kana kũirũ ta ũrĩa o kĩndũ kĩbangĩtwo."
+      },
+      "light": {
+        "label": "Kũtherũ",
+        "saved": "Nĩkũigwo: kũtherũ hĩndĩ ciothe."
+      },
+      "dark": {
+        "label": "Kũirũ",
+        "saved": "Nĩkũigwo: kũirũ hĩndĩ ciothe."
+      },
+      "help": "Recipe iria icabĩtwo hĩndĩ ciothe ikoragwo irĩ njirũ igũrũ rĩa rwerũ."
+    },
+    "palette": {
+      "legend": "Marangi",
+      "saved": "Nĩkũigwo: ibatani na inyitĩrĩri cia {palette}.",
+      "help": "Harĩ ibatani, inyitĩrĩri na tab, itĩtwo na glaze. O ĩmwe nĩ hũthũ gũthoma kũrĩ kũtherũ na kũirũ."
+    },
+    "weightUnit": {
+      "legend": "Ũritũ wa gĩthimi",
+      "grams": {
+        "label": "Gramu",
+        "saved": "Nĩkũigwo: ũritũ wa gĩthimi ũrĩ thĩinĩ wa gramu."
+      },
+      "pounds": {
+        "label": "Paundi na aunzi",
+        "saved": "Nĩkũigwo: ũritũ wa gĩthimi ũrĩ thĩinĩ wa paundi na aunzi."
+      },
+      "help": "Harĩ ithimi iria icabĩtwo."
+    },
+    "gramPrecision": {
+      "legend": "Gramu ithimi-inĩ iria icabĩtwo",
+      "single": {
+        "label": "Nginya gĩcunjĩ gĩa ikũmi kĩa gramu",
+        "saved": "Nĩkũigwo: gramu cionanagia nginya gĩcunjĩ gĩa ikũmi."
+      },
+      "full": {
+        "label": "Ũrũngĩrĩru wothe",
+        "saved": "Nĩkũigwo: gramu cionanagia biũ, nginya handũ 5 thutha wa kabũti."
+      },
+      "help": "Nginya gĩcunjĩ gĩa ikũmi, ithimi rungu rwa 10 g no cionanagia gĩcunjĩ kĩa igana (2.35 g), harĩ indo cia rangi tũgeria-inĩ tũnini."
+    },
+    "lead": {
+      "legend": "Lead",
+      "off": {
+        "label": "Kũhinge: ndũkanongerere lead recipe-inĩ kana kũmĩheana ũtaaro",
+        "saved": "Nĩkũigwo: lead ndĩkanongererwo recipe-inĩ kana kũheo ũtaaro."
+      },
+      "on": {
+        "label": "Kũhingũre: indo irĩ na lead no ciongererwo na iheo ũtaaro",
+        "saved": "Nĩkũigwo: indo irĩ na lead no ciongererwo na iheo ũtaaro."
+      },
+      "help": "Lead nĩ thumu kũhũhia kana kũmeria na nĩĩcokanĩrĩraga mwĩrĩ-inĩ, na glaze ya lead no ĩmĩrute irio-inĩ na indo-inĩ cia kũnyua; gũtirĩ ũtari ũngĩhota kuuga kana kĩndũ kĩhĩĩte nĩgĩkaga ũguo. Ĩrĩ hingĩtwo, recipe iria irĩ na lead tene no ihingũkaga o ta ũrĩa ciarĩ.",
+      "warning": "Hũthĩra lead o ta frit tu, ndũkanahũthĩre ta lead mbithi ndune, njerũ kana ya ngoikoni kana litharge. Tukanĩria ĩrĩ njĩgũ, ndũkanamĩhũhĩre na rĩera, wĩkĩre respirator na ũtherie na maaĩ. Iga indo cia glaze ya lead kũraya na irio na indo cia kũnyua tiga gĩthimi kĩa laboratory kĩa kũruta cuma (leach test) kĩa kĩndũ kĩhĩĩte nĩkĩahĩtũka.",
+      "turnOn": "Hingũra lead",
+      "keepOff": "Ĩtige ĩhingĩtwo"
+    },
+    "englishTerms": {
+      "legend": "Ciugo cia Kĩngeretha",
+      "off": {
+        "label": "Kũhinge",
+        "saved": "Nĩkũigwo: gũtirĩ ciugo cia Kĩngeretha."
+      },
+      "on": {
+        "label": "Onania Kĩngeretha thutha wa ciugo cia bata",
+        "saved": "Nĩkũigwo: Kĩngeretha kĩronanio thutha wa ciugo cia bata."
+      },
+      "help": "Harĩ gũthoma ihumo cia Kĩngeretha, ta Digitalfire, hakuhĩ na gĩkĩ: ciugo cia bata ciĩkĩragwo Kĩngeretha giacio thĩinĩ wa mĩhaka."
+    },
+    "notice": {
+      "legend": "Kĩmenyithia kĩa ũtaũri",
+      "shown": {
+        "label": "Kũonanĩtio",
+        "saved": "Nĩkũigwo: kĩmenyithia nĩkĩonanĩtio."
+      },
+      "hidden": {
+        "label": "Kũhithĩtwo",
+        "saved": "Nĩkũigwo: kĩmenyithia nĩkĩhithĩtwo. Mũhari wakĩo ũikaraga ũtongoria-inĩ wa ũgitĩri.",
+        "savedPlain": "Nĩkũigwo: kĩmenyithia nĩkĩhithĩtwo. Mũhari wakĩo ũikaraga igũrũ wa o karatacĩ."
+      },
+      "help": "Kĩmenyithia kĩrĩa kĩrĩ igũrũ wa o karatacĩ kĩugaga nĩgĩataũrirwo nĩ AI, hamwe na njĩra ya kũmenyithania ũrũngi."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Ĩtĩkĩria email yaku",
+    "intro": "Hinyĩrĩria kĩbatani nĩguo wĩtĩkĩrie email ĩno.",
+    "confirm": "Ĩtĩkĩria",
+    "incomplete": "Karatacĩ gaka kabataraga kĩnyitĩrĩri kuuma email-inĩ ya gwĩtĩkĩria, na gaka gatikinyanĩru.",
+    "account": "Akaunti yaku",
+    "signIn": "Tonya",
+    "failed": "Ihĩtia: email ndĩetĩkĩrĩkire. Ta geria rĩngĩ."
+  },
+  "providers": {
+    "continueGoogle": "Thiĩ na mbere na Google",
+    "continueGithub": "Thiĩ na mbere na GitHub",
+    "continueMicrosoft": "Tonya na Microsoft",
+    "failed": "Gũtonya gũtiarutire wĩra. Ta geria rĩngĩ.",
+    "heading": "Google, GitHub na Microsoft",
+    "intro": "Nyitithania akaunti ya Google, GitHub kana Microsoft nĩguo ũtonye nayo. Glazecalc ĩigaga o id ya akaunti ĩyo tu, ndĩkanage rĩĩtwa rĩayo, mbica kana kĩndũ kĩngĩ o gĩothe, na gũtonya kwa makinya merĩ no gũhoyaga ikinya rĩakuo rĩa kerĩ.",
+    "passwordless": "Akaunti ĩno ndĩrĩ na kiugo gĩa thiri. Nĩguo ũgarũre email yaku, gũtonya kwa makinya merĩ kana njĩra iria ũtonyaga nacio, kana ũhuure akaunti yaku, wĩtĩkagĩria atĩ nĩ we na njĩra ya gũtonya rĩngĩ na Google, GitHub kana Microsoft, o ĩrĩa wanyitithanirie. Ningĩ no ũbange kiugo gĩa thiri.",
+    "setPassword": "Tũma kĩnyitĩrĩri email-inĩ yakwa nĩguo mbange kiugo gĩa thiri",
+    "setPasswordUnlinks": "Kũbanga kiugo gĩa thiri na kĩnyitĩrĩri kĩrĩa gĩatũmirwo na email ningĩ gũtigithagia kũnyitithania Google, GitHub na Microsoft. No ũcinyitithanie rĩngĩ thutha.",
+    "setPasswordFailed": "Kĩnyitĩrĩri gĩtiatũmĩkire. Ta geria rĩngĩ.",
+    "confirmFirst": "Ĩtĩkĩria email yaku mbere, na kĩnyitĩrĩri kĩrĩa twakũtũmĩire, nĩguo ũnyitithanie Google, GitHub kana Microsoft.",
+    "linkedOn": "Yanyitithanirio mũthenya wa {date}",
+    "notLinked": "Ndĩnyitithanĩtio",
+    "link": "Nyitithania {provider}",
+    "unlink": "Tiga kũnyitithania {provider}",
+    "linkFailed": "Ndĩanyitithanĩkire. Ta geria rĩngĩ.",
+    "reauthIntro": "Akaunti ĩno ndĩrĩ na kiugo gĩa thiri, kwoguo ĩtĩkĩria atĩ nĩ we na njĩra ya gũtonya rĩngĩ. Ũcoke wĩke ũgarũrũku thĩinĩ wa ndagĩka 5.",
+    "reauthButton": "Tonya rĩngĩ na {provider}",
+    "reauthHeld": "Nĩwatonya rĩngĩ na {provider}. No wĩke ũgarũrũku ũmwe hatarĩ kiugo gĩa thiri ndagĩka-inĩ 5 iria igũka.",
+    "reauthFirst": "Ta tonya rĩngĩ mbere, na kĩmwe kĩa ibatani iria irĩ igũrũ.",
+    "reauthFailed": "Gũtonya rĩngĩ gũtiambĩrĩirie. Ta geria rĩngĩ."
+  },
+  "apps": {
+    "title": "App iria ciunganĩtio",
+    "lead": "Ateithia, script na app iria cingĩkinyĩra rekodi ciaku. Ona kĩrĩa o ĩmwe yekire, cokia kĩrĩa yatwarire Gĩtara-inĩ kĩa gĩko, na ũmĩrũgamie rĩrĩa rĩothe wenda.",
+    "listHeading": "App ciaku iria ciunganĩtio na token cia gũtonya",
+    "listLabel": "App iria ciunganĩtio na token cia gũtonya",
+    "makeToken": "Thondeka token ya gũtonya",
+    "none": "Gũtirĩ kĩndũ kĩunganĩtio na akaunti yaku.",
+    "loadFailed": "App ciaku iria ciunganĩtio itiahũrĩkire. Ta hingũra karatacĩ rĩngĩ nĩguo ũgerie rĩngĩ.",
+    "kindToken": "Token ya gũtonya",
+    "kindOauth": "App ĩunganĩtio",
+    "clientHost": "Address ya app: {host}",
+    "redirectHost": "Ĩgũcokagia kũrĩ: {host}",
+    "last90": "Matukũ-inĩ 90 mahĩtũku:",
+    "nothingDone": "Ndĩnagarũre kĩndũ o na kĩmwe matukũ-inĩ 90 mahĩtũku.",
+    "count": {
+      "create": "{count, plural, one {rekodi # yathondekirwo} other {rekodi # ciathondekirwo}}",
+      "change": "{count, plural, one {rekodi # yagarũrirwo} other {rekodi # ciagarũrirwo}}",
+      "trash": "{count, plural, one {rekodi # yatwarwo Gĩtara-inĩ kĩa gĩko} other {rekodi # ciatwarwo Gĩtara-inĩ kĩa gĩko}}",
+      "restore": "{count, plural, one {rekodi # yacokio} other {rekodi # ciacokio}}",
+      "undo": "{count, plural, one {ũgarũrũku # wacokio na thutha} other {mogarũrũku # macokio na thutha}}"
+    },
+    "action": {
+      "create": "Yathondekire",
+      "change": "Yagarũrire",
+      "trash": "Yatwarire Gĩtara-inĩ kĩa gĩko:",
+      "restore": "Yacokirie:",
+      "undo": "Yacokirie na thutha ũgarũrũku harĩ"
+    },
+    "show": "Onania ũhoro",
+    "hide": "Hitha ũhoro",
+    "showNamed": "Onania ũhoro wa {name}",
+    "hideNamed": "Hitha ũhoro wa {name}",
+    "loading": "Nĩĩrahura...",
+    "detailFailed": "Ũhoro ndwahũrĩkire. Ta geria rĩngĩ.",
+    "movedHeading": "Yatwarirwo Gĩtara-inĩ kĩa gĩko",
+    "movedNone": "Gũtirĩ kĩndũ yatwarire gĩtũũraga thĩinĩ wa Gĩtara kĩa gĩko.",
+    "putAllBack": "Cokia ciothe",
+    "activityHeading": "Kĩrĩa yekire",
+    "activityNone": "Gũtirĩ kĩndũ matukũ-inĩ 90 mahĩtũku.",
+    "older": "Onania cia tene",
+    "revokeQuestion": "Tigithia {name}? Ĩrũgamaga kũruta wĩra o rĩmwe.",
+    "revokeYes": "Ĩĩ, tigithia",
+    "revokeAll": "Tigithia ciothe",
+    "revokeAllQuestion": "{count, plural, one {Tigithia kuungana # kũrĩa kũrutaga wĩra?} other {Tigithia kuungana guothe # kũrĩa kũrutaga wĩra?}} Kũrũgamaga kũruta wĩra o rĩmwe.",
+    "revokeFailed": "Ihĩtia: ndĩatigithĩkire. Ta geria rĩngĩ.",
+    "restoreFailed": "Ihĩtia: rekodi itiacokekire. Ta geria rĩngĩ.",
+    "selfDescribed": "ĩĩtaarĩirie yo nyene",
+    "selfDescribedNote": "Yeandĩkĩire yo nyene, kwoguo rĩĩtwa rĩayo nĩ o kĩrĩa yugaga igũrũ rĩayo yo nyene.",
+    "confirm": {
+      "heading": "Ĩtĩkĩria mbere ya mogarũrũku",
+      "intro": "Thũũra kana ũgarũrũku kuuma kũrĩ mũteithia, app kana token ya gũtonya wetereraga nginya rĩrĩa ũgaawĩtĩkĩra haha, ũtonyete. Gũtirĩ kĩndũ kĩhoyaga kĩgarũrũkaga nginya weka ũguo.",
+      "off": "Ndũkanoorie",
+      "offHint": "Mogarũrũku mekagwo o rĩmwe. O ũmwe ũigaga rekodi ta ũrĩa yarĩ, nĩguo ũcokie na thutha, na kĩrĩa o app yekire kĩonanagio haha rungu.",
+      "removals": "Ũria mbere ya kweheria",
+      "removalsHintSite": "Gũtwara rekodi Gĩtara-inĩ kĩa gĩko, kũruta kĩndũ kuuma indo-inĩ iria ũrĩ nacio, kana kũruta rekodi ya gũcina kuuma recipe-inĩ gwetereraga wĩtĩkĩrio waku website-inĩ ĩno.",
+      "all": "Ũria mbere ya o ũgarũrũku",
+      "allHint": "O rekodi njerũ, ũgarũrũku, gũcokia na thutha na kweheria gwetereraga wĩtĩkĩrio waku website-inĩ ĩno.",
+      "how": "Ũgarũrũku ũrĩa wetereraga ũrĩ na karatacĩ kaguo mwene, karĩa mũteithia kana script ĩgũheaga kĩnyitĩrĩri gĩako. Wetereraga ndagĩka 30, ũcoke gũtirĩ kĩndũ kĩgarũrũkaga. Token ya gũtonya ĩthondeketwo na \"Mogarũrũku kuuma token-inĩ ĩno matibataraga gwĩtĩkĩrio\" ndĩkanoorio.",
+      "exempt": "Mogarũrũku mayo matibataraga gwĩtĩkĩrio.",
+      "saveFailed": "Ihĩtia: ũthũũri waku ndwaigĩkire. Ta geria rĩngĩ."
+    }
+  },
+  "connect": {
+    "title": "Ungania app na akaunti yaku",
+    "loading": "Nĩĩrahura...",
+    "loadFailed": "Ihoya rĩrĩ rĩa kuungania app rĩtiahũrĩkire. Ta hingũra karatacĩ rĩngĩ, kana wambĩrĩrie rĩngĩ thĩinĩ wa app.",
+    "answerFailed": "Ihĩtia: icokio rĩaku rĩtiatũmĩkire. Ta geria rĩngĩ.",
+    "toAccount": "Thiĩ akaunti-inĩ yaku",
+    "asking": "App ĩno ĩrahoya kuungana na akaunti yaku ya Glazecalc:",
+    "noName": "App ĩtarĩ na rĩĩtwa",
+    "selfDescribed": "ĩĩtaarĩirie yo nyene",
+    "selfDescribedNote": "Yeandĩkĩire yo nyene, kwoguo rĩĩtwa rĩrĩ nĩ o kĩrĩa yugaga igũrũ rĩayo yo nyene. Glazecalc ndĩrĩarora.",
+    "account": "Ũtonyete ta {email}",
+    "appAddress": "Address ya app",
+    "checked": "(ĩrorĩtwo nĩ Glazecalc)",
+    "answerTo": "Kũrĩa icokio rĩaku rĩthiaga",
+    "ownComputer": "Kompyuta yaku mwene",
+    "appOnDevice": "App kĩndũ-inĩ gĩaku ĩrĩa ĩhingũraga inyitĩrĩri cia {scheme}",
+    "loopbackWarning": "App ĩno yamũkagĩra icokio kompyuta-inĩ yaku mwene. Mĩtĩkĩrie o angĩkorwo wambĩrĩirie ũndũ ũyũ we mwene, kompyuta-inĩ ĩno, o rĩu.",
+    "loopbackWriteWarning": "Ningĩ nĩĩhoyaga kũgarũra rekodi ciaku: programu o yothe kompyuta-inĩ ĩno ĩrĩa ĩngĩoya icokio rĩu no ĩcigarũre.",
+    "appSchemeWarning": "Icokio rĩthiaga app-inĩ o yothe kĩndũ-inĩ gĩaku ĩrĩa ĩhingũraga inyitĩrĩri cia {scheme}. Gĩcunjĩ kĩrĩa kĩngĩ kĩa address ĩyo gĩtiroragwo, kwoguo no gĩhaane ta website o yothe. Mĩtĩkĩrie o angĩkorwo wambĩrĩirie ũndũ ũyũ kuuma app-inĩ ĩrĩa wĩhokete, o rĩu.",
+    "elsewhereWarning": "Address ya app ĩno nĩ {app}, no icokio rĩaku rĩthiaga kũrĩ {answer}. Mĩtĩkĩrie o angĩkorwo wĩtĩkĩrĩtie ũndũ ũcio.",
+    "canHeading": "Kĩrĩa ĩngĩĩka",
+    "canRead": "Gũthoma recipe ciaku, ibuku, indo, indo iria ũrĩ nacio na mĩbango.",
+    "readOnly": "Ndĩngĩgarũra kĩndũ o na kĩmwe.",
+    "alsoWrite": "Ningĩ ĩtĩkĩria ĩgarũre rekodi ciakwa",
+    "writeWarning": "Ĩgĩcoka ĩkahota gũthondeka na kũgarũra rekodi ciaku, na gũcitwara Gĩtara-inĩ kĩa gĩko. O ũgarũrũku ũigaga mũũmbĩre wa rekodi ta ũrĩa yarĩ, nĩguo ũcokie na thutha. No ũmĩtigithie ihinda o rĩothe thĩinĩ wa App iria ciunganĩtio.",
+    "privacy": "Kĩrĩa Glazecalc ĩigaga igũrũ rĩa app iria ciunganĩtio kĩrĩ thĩinĩ wa <privacy>kĩmenyithia kĩa ũgitĩri wa ũhoro</privacy>. No wone na ũtigithie app ciaku thĩinĩ wa <apps>App iria ciunganĩtio</apps>.",
+    "allow": "Ĩtĩkĩria",
+    "deny": "Ndũketĩkĩrie",
+    "sending": "Nĩĩratũma icokio rĩaku kũrĩ app..."
+  },
+  "tokens": {
+    "heading": "Token cia gũtonya",
+    "intro": "Token ya gũtonya nĩĩtĩkagĩria mũteithia waku wa AI kana script ĩthome recipe, indo, mandĩko na rekodi cia gũcina akaunti-inĩ yaku, na, angĩkorwo wathũũra, ĩcigarũre. O token ĩtigaga kũruta wĩra mũthenya ũrĩa wathũũra, kana o rĩrĩa wamĩtigithia.",
+    "howTo": "Ũrĩa ũngĩungania mũteithia wa AI",
+    "seeThem": "Token ciaku na app iria ciunganĩtio, kĩrĩa o ĩmwe yekire, na Tigithia irĩ karatacĩ-inĩ ka App iria ciunganĩtio.",
+    "seeThemLink": "Hingũra App iria ciunganĩtio",
+    "hint": "ĩthiraga na {hint}",
+    "readOnly": "Gũthoma tu",
+    "readWrite": "Gũthoma na kũgarũra",
+    "created": "yathondekirwo {date}",
+    "lastUsed": "yahũthĩrirwo mũthia {date}",
+    "neverUsed": "ndĩrĩ yahũthĩrwo",
+    "expires": "ĩthiraga ihinda {date}",
+    "expiredOn": "yathirire ihinda {date}",
+    "revokedOn": "yatigithirio {date}",
+    "revoke": "Tigithia",
+    "revokeNamed": "Tigithia {name}",
+    "revokeAll": "Tigithia token ciothe cia gũtonya",
+    "revokeFailed": "Ihĩtia: token ndĩatigithĩkire. Ta geria rĩngĩ.",
+    "loadFailed": "Token ciaku cia gũtonya itiahũrĩkire. Ta hingũra karatacĩ rĩngĩ nĩguo ũgerie rĩngĩ.",
+    "createHeading": "Thondeka token",
+    "name": "Rĩĩtwa",
+    "nameHint": "Kĩndũ gĩa kũmĩtigithũkania nakĩo, ta mũteithia kana kompyuta ĩrĩa ĩrĩ ho.",
+    "nameCheck": "Ta he token rĩĩtwa rĩa ndemwa 1 nginya {most}.",
+    "expiry": "Ĩtigaga kũruta wĩra thutha wa",
+    "days": "{count, plural, one {mũthenya #} other {matukũ #}}",
+    "expiryHint": "Tũgũtũmagĩra email matukũ 7 mbere ya token gũtiga kũruta wĩra.",
+    "expiryWriteHint": "{count, plural, one {Token ĩrĩa ĩngĩgarũra rekodi ciaku ĩtigaga kũruta wĩra thutha wa mũthenya ũtakĩrĩtie #.} other {Token ĩrĩa ĩngĩgarũra rekodi ciaku ĩtigaga kũruta wĩra thutha wa matukũ matakĩrĩtie #.}}",
+    "confirmEmailFirst": "Mbere ya gũthondeka token, ĩtĩkĩria email yaku: hingũra kĩnyitĩrĩri kĩrĩa twatũmire kũrĩ {email}. Tũkwĩraga email-inĩ ĩyo rĩrĩa token yathondekwo na mbere ya ĩmwe gũtiga kũruta wĩra.",
+    "resend": "Tũma kĩnyitĩrĩri gĩa gwĩtĩkĩria rĩngĩ",
+    "scopeNote": "Token no ĩthome rekodi ciaku no ndĩngĩcigarũra.",
+    "scope": "Kĩrĩa ĩngĩĩka",
+    "scopeWriteNote": "Token ningĩ no ĩige rekodi njerũ, ĩcigarũre na ĩcitware Gĩtara-inĩ kĩa gĩko. O ũgarũrũku ũigaga rekodi ta ũrĩa yarĩ, nĩguo ũcokie na thutha, na kĩrĩa token yekire kĩrĩ thĩinĩ wa App iria ciunganĩtio na Ruta ũhoro wakwa. Thũũra ũndũ ũyũ o harĩ mũteithia kana script ĩrĩa wĩhokete kũgarũra rekodi ciaku tu.",
+    "confirmStep": "Nĩguo ũthondeke token, ĩtĩkĩria atĩ nĩ we.",
+    "create": "Thondeka token",
+    "failed": "Ihĩtia: token ndĩathondekire. Ta geria rĩngĩ.",
+    "limit": "Ũrĩ na token {most} cia gũtonya irutaga wĩra, nocio nyingĩ makĩria akaunti ĩngĩgĩa nacio. Tigithia ĩmwe nĩguo ũthondeke ĩngĩ.",
+    "newHeading": "Kopi token yaku njerũ rĩu",
+    "newText": "Rĩrĩ nĩrĩo rita rĩrĩ rĩoka ĩronanio. Mũndũ o wothe ũrĩ nayo no athome rekodi ciaku nginya rĩrĩa ĩgaatiga kũruta wĩra, kwoguo mĩige ta kiugo gĩa thiri, na ũmĩhe o mũteithia waku mwene kana script tu.",
+    "newTextWrite": "Rĩrĩ nĩrĩo rita rĩrĩ rĩoka ĩronanio. Mũndũ o wothe ũrĩ nayo no athome na agarũre rekodi ciaku nginya rĩrĩa ĩgaatiga kũruta wĩra, kwoguo mĩige ta kiugo gĩa thiri, na ũmĩhe o mũteithia waku mwene kana script tu.",
+    "newLabel": "Token yaku njerũ ya gũtonya",
+    "copy": "Kopi token",
+    "copied": "Nĩyakopio.",
+    "copyFailed": "Ndĩakopeka. Thũũra token na ũmĩkopi we mwene.",
+    "done": "Nĩndamĩkopi",
+    "keptHeading": "Token ciaku cia gũtonya no irutaga wĩra",
+    "keptText": "{count, plural, one {Kũgarũra kiugo gĩaku gĩa thiri gũtiarũgamirie token yaku ya gũtonya. Angĩkorwo wakĩgarũrire tondũ mũndũ ũngĩ no akorwo akĩũĩ, tigithia token o nayo.} other {Kũgarũra kiugo gĩaku gĩa thiri gũtiarũgamirie token ciaku # cia gũtonya. Angĩkorwo wakĩgarũrire tondũ mũndũ ũngĩ no akorwo akĩũĩ, citigithie o nacio.}}",
+    "keep": "Ciige",
+    "signOutNote": "{count, plural, one {Ningĩ nĩĩrũgamagia token yaku ya gũtonya, kũna.} other {Ningĩ nĩĩrũgamagia token ciaku # cia gũtonya, kũna.}}",
+    "noConfirm": "Mogarũrũku kuuma token-inĩ ĩno matibataraga gwĩtĩkĩrio",
+    "noConfirmHint": "Harĩ script ĩrĩa ũtwaraga we mwene. Angĩkorwo wathũũra gwĩtĩkĩra mogarũrũku thĩinĩ wa App iria ciunganĩtio, token ĩno ndĩkanoorio. No ũthũũre ũndũ ũyũ o rĩu tu, rĩrĩa token ĩrathondekwo."
+  },
+  "confirm": {
+    "title": "Ĩtĩkĩra ũgarũrũku",
+    "lead": "App ĩunganĩtio na akaunti yaku ĩrahoya gwĩka ũgarũrũku ũyũ. Gũtirĩ kĩndũ kĩgarũrũkaga nginya rĩrĩa ũgaawĩtĩkĩra.",
+    "from": "Yahoyirwo nĩ {name}",
+    "fromToken": "token ya gũtonya",
+    "fromConnectedApp": "app ĩunganĩtio",
+    "selfDescribed": "ĩĩtaarĩirie yo nyene",
+    "selfDescribedNote": "Yeandĩkĩire yo nyene, kwoguo rĩĩtwa rĩayo nĩ o kĩrĩa yugaga igũrũ rĩayo yo nyene. Glazecalc ndĩrĩrora.",
+    "asked": "Yahoyirwo {date}. Yetereraga nginya {time}, ũcoke gũtirĩ kĩndũ kĩgarũrũkaga.",
+    "removal": "Ũndũ ũyũ weheragia kĩndũ: rekodi ĩthiaga Gĩtara-inĩ kĩa gĩko, harĩa ũngĩmĩcokia kwa matukũ 30, kana kĩndũ gĩkoima indo-inĩ iria ũrĩ nacio.",
+    "check": "Wĩtĩkĩre o angĩkorwo nĩwahoyire ũgarũrũku ũyũ. Angĩkorwo ndwahoyire, ũrege, na ũtigithie app thĩinĩ wa App iria ciunganĩtio.",
+    "approve": "Ĩtĩkĩra ũgarũrũku",
+    "decline": "Rega",
+    "titleBefore": "Mbere ya app ĩno kũmĩgarũra, yetagwo “{title}”.",
+    "untitled": "(gũtirĩ kĩongo)",
+    "changedAgo": "{minutes, plural, =0 {App ĩno yamĩgarũrire thĩinĩ wa ndagĩka ĩmwe.} one {App ĩno yamĩgarũrire ndagĩka # mĩhĩtũku.} other {App ĩno yamĩgarũrire ndagĩka # mĩhĩtũku.}}",
+    "now": "Rĩu:",
+    "after": "Thutha wa ũgarũrũku:",
+    "showAll": "Onania ciothe",
+    "showLess": "Onania nini",
+    "othersHeading": "{count, plural, one {Ũgarũrũku ũngĩ # ũreterera kuuma kũrĩ {name}} other {Mogarũrũku mangĩ # mareterera kuuma kũrĩ {name}}}",
+    "approveAllShown": "{count, plural, one {Ĩtĩkĩra ũgarũrũku wothe # kuuma kũrĩ {name}} other {Ĩtĩkĩra mogarũrũku mothe # kuuma kũrĩ {name}}}",
+    "declineAll": "{count, plural, one {Rega ũgarũrũku wothe # kuuma kũrĩ {name}} other {Rega mogarũrũku mothe # kuuma kũrĩ {name}}}",
+    "decided": "Ũgarũrũku ũyũ nĩwatuiirwo tene.",
+    "notFound": "Gũtirĩ ũgarũrũku ũreterera handũ-inĩ haha. No ũkorwo nĩwetĩkĩrirwo kana waregirwo tene, kana waeterera makĩria ma ndagĩka 30, kana nĩ wa akaunti ĩngĩ.",
+    "signIn": "Tonya Glazecalc na akaunti ĩrĩa ũgarũrũku ũrĩ wayo, ũcoke ũhingũre kĩnyitĩrĩri gĩkĩ rĩngĩ.",
+    "signInLink": "Tonya",
+    "loadFailed": "Ũgarũrũku ndwahũrĩkire. Ta hingũra karatacĩ rĩngĩ nĩguo ũgerie rĩngĩ.",
+    "failed": "Ihĩtia: icokio rĩaku rĩtiatũmĩkire. Ta geria rĩngĩ.",
+    "apps": "Ona app ciaku iria ciunganĩtio"
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Dugg",
+    "keepHeading": "Denc sa liggéey",
+    "signUpHeading": "Sos sa kont",
+    "signInLead": "Dalal jàmm ci sa karmatu emay.",
+    "keepLead": "Denc lépp li nga defaree ni {name}: yokk sa imeel ak ab baatu jàll. Dafay des ci lu amul fay.",
+    "signUpLead": "Amul fay. Sa rëset yi, jumtukaay yi ak karmat yi dañuy des ci sutura ci sa kont.",
+    "trialNote": "Am nga kont ba noppi? Dugg dafay indi li nga defaree ni {name} ci biir. Bees nga fii? <signup>Sos kont</signup> ngir denc ko ci bérabam.",
+    "email": "Imeel",
+    "password": "Baatu jàll",
+    "passwordHint": "Bu néewul 8 araf.",
+    "confirmation": "Wóoral baatu jàll bi",
+    "keepSignedIn": "Denc ma ma dugg ci jumtukaay bii",
+    "passwordMissing": "Duggalal sa baatu jàll.",
+    "createAccount": "Sos kont",
+    "signIn": "Dugg",
+    "haveAccount": "Am nga kont ba noppi? <signin>Dugg</signin>",
+    "privacy": "Sa imeel ak li nga denc dañu koy jëfandikoo ngir doxal sa kont rekk, te denc nañu ko ci Amazon Web Services ci US. <privacy>Naka la Glazecalc di sàmm sa xibaar yi</privacy>",
+    "terms": "Boo sosee kont, nangu nga <terms>Sàrti jëfandikoo</terms> yi.",
+    "dataNotice": "Glazecalc ab porose bu amul fay la te kodu bi ubbiku na, te kont yi dañu leen di denc ci serweer yi nekk ci États-Unis. Mën nga jàng tërëliin yi te nattu xaymaatu bi te amul kont, walla nga doxal sa sotti bopp. Ndax ngay sos kont fii sa dogalu bopp la, te porose bi du jël benn responsabilité ci loolu. <where>Fu ñuy dence sa kont, ak sa tànneef</where>",
+    "forgot": "Fàtte nga sa baatu jàll? Soppi ko",
+    "newHere": "Bees nga fii? <signup>Sos kont bu amul fay</signup>",
+    "signUpFailed": "Njumte: mënul sos kont bi.",
+    "signInFailed": "Njumte: mënul dugg.",
+    "or": "walla",
+    "passkeySignIn": "Dugg ak caabi jàll (passkey)",
+    "passkeyHint": "Caabi jàll (passkey) dafay jëfandikoo sa baaraamu loxo, sa kanam walla tëju ekaraŋ ci bérabu baatu jàll. Yokk benn ci xëtu sa kont."
+  },
+  "secondStep": {
+    "heading": "Dugg ci ñaari jéego",
+    "signingInAs": "Sa baatu jàll baax na. Benn jéego bu des ngir dugg ni {email}.",
+    "leadCode": "Ubbil sa aplikasioŋu wóoral te duggal kood bi mu lay wone ngir Glazecalc.",
+    "leadPasskey": "Jëfandikool sa caabi jàll (passkey) ngir matal dugg gi.",
+    "leadRecovery": "Duggalal benn ci koodi delloo yi nga dencoon ba ngay tàkk dugg ci ñaari jéego. Kood bu nekk benn yoon lay dox.",
+    "code": "Kood jóge ci sa aplikasioŋu wóoral",
+    "codeHint": "{digits} lim. Kood bu bees day feeñ saa yu 30 simili weesoo.",
+    "codeFormat": "Duggalal koodu {digits}-lim bi jóge ci sa aplikasioŋu wóoral.",
+    "recoveryCode": "Koodu delloo",
+    "recoveryHint": "Dafa mel ni abcde-12345.",
+    "recoveryMissing": "Duggalal benn ci sa koodi delloo yi.",
+    "finish": "Matal dugg gi",
+    "usePasskey": "Jëfandikoo caabi jàll (passkey)",
+    "noPasskeysHere": "Nàbbikat bii mënul jëfandikoo caabi jàll (passkey). Jëfandikool beneen yoon ci suuf, walla nga dugg ci jumtukaay bu ko mën.",
+    "useRecovery": "Jëfandikoo koodu delloo ci bérabam",
+    "useApp": "Jëfandikoo sa aplikasioŋu wóoral ci bérabam",
+    "startOver": "Tàmbaliwaat",
+    "reloadNote": "Jéego bii dafay xaar {minutes} simili. Soo génnee walla yeesal xët wii, fàww nga duggal sa baatu jàll beneen yoon.",
+    "expired": "Dugg gi dafa yàgg lool. Duggal sa baatu jàll beneen yoon."
+  },
+  "passkey": {
+    "cancelled": "Caabi jàll (passkey) bi jëfandikoowul: laaj bi neenal na walla waxtu wi jeex na, walla jumtukaay bii amul caabi jàll ngir Glazecalc. Jéemaatal, walla nga jëfandikoo beneen yoon.",
+    "registered": "Caabi jàll (passkey) bii mi ngi ci sa kont ba noppi.",
+    "browserFailed": "Nàbbikat bii mënul jëfandikoo caabi jàll (passkey) bi. Jéemaatal, walla nga jëfandikoo beneen yoon."
+  },
+  "forgot": {
+    "heading": "Soppi sa baatu jàll",
+    "checkInbox": "Xoolal sa boytu imeel ak boytu mbalit bi. Su dara ñëwul, seet màkkaan bi te laajaat.",
+    "intro": "Duggalal imeel bi ngir sa kont, te nu yónnee la ab lëkkalekaay ngir tànn baatu jàll bu bees.",
+    "email": "Imeel:",
+    "send": "Yónnee lëkkalekaayu soppi",
+    "back": "Dellu ci dugg gi",
+    "failed": "Njumte: mënul yónnee imeelu soppi bi. Jéemaatal."
+  },
+  "reset": {
+    "heading": "Tànn baatu jàll bu bees",
+    "signIn": "Dugg",
+    "incomplete": "Xët wii dafa soxla lëkkalekaay bi jóge ci imeelu soppi baatu jàll, te wii matul.",
+    "askAgain": "Laaj lëkkalekaay bu bees",
+    "password": "Baatu jàll bu bees:",
+    "confirmation": "Wóoral baatu jàll bu bees bi:",
+    "save": "Denc baatu jàll bu bees bi",
+    "hint": "Bu néewul 8 araf. Jumtukaay yépp yi dugg ci kont bi dañuy génn.",
+    "failed": "Njumte: mënul soppi baatu jàll bi. Jéemaatal.",
+    "secondStep": "Su sa kont di jëfandikoo dugg ci ñaari jéego, dangay soxla ba tey sa aplikasioŋu wóoral, caabi jàll (passkey) walla koodu delloo ngir dugg."
+  },
+  "account": {
+    "trialTitle": "Sa nattu",
+    "trialLead": "Yaa ngi nattu Glazecalc ni {name}.",
+    "keepHeading": "Denc sa liggéey",
+    "keepText": "Nattu bii ak lépp li ci biir dañu koy dindi ci {date}. Sos kont bu amul fay ngir denc leen: sa rëset yi, jumtukaay yi ak karmat yi dañuy des ni ñu mel, te {name} day des sa turu wone.",
+    "createAccount": "Sos kont",
+    "title": "Sa kont",
+    "signedInAs": "Dugg nga ni {email}.",
+    "contents": "Ci xët wii",
+    "changeHeading": "Soppi sa baatu jàll",
+    "current": "Baatu jàll bi ngay jëfandikoo",
+    "currentMissing": "Duggalal sa baatu jàll bi ngay jëfandikoo.",
+    "password": "Baatu jàll bu bees",
+    "passwordHint": "Bu néewul 8 araf. Yeneen jumtukaay yi dugg ci kont bii dañuy génn.",
+    "confirmation": "Wóoral baatu jàll bu bees bi",
+    "change": "Soppi baatu jàll bi",
+    "changeFailed": "Njumte: mënul soppi baatu jàll bi. Jéemaatal.",
+    "deleteHeading": "Far sa kont",
+    "deleteText": "Lii dafay dindi sa kont ak lépp li nga denc: rëset yi, jumtukaay yi, yokk yi, karmat yi, karmatu lakk yi ak ndigal yi. Mëneesu koo delloo.",
+    "deletePassword": "Sa baatu jàll, ngir wóoral",
+    "deletePasswordMissing": "Duggalal sa baatu jàll ngir wóoral.",
+    "delete": "Far sama kont",
+    "deleteFailed": "Njumte: mënul far kont bi. Jéemaatal.",
+    "unverifiedHeading": "Wóoral sa imeel",
+    "unverifiedText": "Yónnee nañu ab lëkkalekaay ci {email} ba ngay sos kont bii. Ubbi ko ngir wóoral ne màkkaan bi sa bos la. Ba booba nu ngi yónnee imeel ci moom soo ko laajee rekk, mel ni soppi baatu jàll.",
+    "resend": "Yónneewaat lëkkalekaay bi",
+    "resendFailed": "Njumte: mënul yónnee lëkkalekaay bi. Jéemaatal.",
+    "emailHeading": "Soppi sa imeel",
+    "emailText": "Nu ngi yónnee ab lëkkalekaay ci màkkaan bu bees bi, te sa imeel day soppiku soo ko ubbee. Nu ngi wax it sa màkkaan bi ngay jëfandikoo. Jumtukaay yépp yi dugg ci kont bii dañuy génn.",
+    "newEmail": "Imeel bu bees",
+    "emailPassword": "Sa baatu jàll, ngir wóoral",
+    "emailSend": "Yónnee lëkkalekaay bi",
+    "emailFailed": "Njumte: mënul yónnee lëkkalekaay bi. Jéemaatal.",
+    "signOutHeading": "Génn fépp",
+    "signOutText": "Dafay génne la ci jumtukaay yépp, bii ci biir, te day taxawal sa jëli jàll yi ak sa lëkkalekaayi séddoo yi. Jëfandikoo ko soo réeree jumtukaay walla soo xalaatee ne keneen am na sa duggukaay.",
+    "signOutButton": "Génn fépp",
+    "signOutFailed": "Njumte: mënul génn. Jéemaatal.",
+    "confirmStep": "Dugg ci ñaari jéego dafa tàkk, kon wóoral ne yaw la: sa baatu jàll ak ñaareelu jéego."
+  },
+  "mfa": {
+    "heading": "Dugg ci ñaari jéego",
+    "intro": "Laaj ñaareelu jéego soo duggee, bokk ak sa baatu jàll: ab kood jóge ci aplikasioŋu wóoral, walla ab caabi jàll (passkey). Booba ku xam sa baatu jàll du mëna dugg ba tey.",
+    "loadFailed": "Mënul yeb sa dugg ci ñaari jéego. Yeesalaatal xët wi.",
+    "on": "Dugg ci ñaari jéego dafa tàkk.",
+    "onText": "Yaa ngi dugg ak sa baatu jàll ak ñaareelu jéego, walla ak caabi jàll (passkey) doŋŋ.",
+    "off": "Dugg ci ñaari jéego dafa fay.",
+    "badgeOn": "Tàkk",
+    "badgeOff": "Fay",
+    "offText": "Ngir tàkk ko, tëral ab aplikasioŋu wóoral walla yokk ab caabi jàll (passkey).",
+    "confirmEmailFirst": "Wóoral sa imeel njëkk, ci kow. Nu ngi koy jëfandikoo ngir yëgal la coppite yi ci ni ngay duggee, ak ngir dimbali la soo réeree sa ñaareelu jéego.",
+    "appHeading": "Aplikasioŋu wóoral",
+    "appText": "Ab aplikasioŋ ci sa telefon walla sa saytukaayu baatu jàll day wone kood bu bees saa yu 30 simili weesoo, ngir duggal soo duggee.",
+    "addApp": "Tëral aplikasioŋu wóoral",
+    "removeApp": "Dindi aplikasioŋu wóoral bi",
+    "added": "Yokku na ci {date}.",
+    "lastUsed": "Jëfandikoowu na bu mujj ci {date}.",
+    "notUsed": "Jëfandikoowu gul.",
+    "passkeysHeading": "Caabi jàll (passkey) yi",
+    "passkeysText": "Caabi jàll (passkey) dafay duggale la ak sa baaraamu loxo, sa kanam walla tëju ekaraŋ, ci jumtukaay bii walla sa telefon. Mën na nekk sa ñaareelu jéego, walla mu duggale la ci boppam, te amul sa baatu jàll.",
+    "noPasskeysHere": "Nàbbikat bii mënul defar walla jëfandikoo caabi jàll (passkey). Jéemal beneen nàbbikat walla jumtukaay.",
+    "addPasskey": "Yokk caabi jàll (passkey)",
+    "removePasskey": "Dindi caabi jàll (passkey) bi",
+    "rename": "Joxaat tur",
+    "remove": "Dindi",
+    "renameLabel": "Tur bu bees ngir “{name}”",
+    "saveName": "Denc tur bi",
+    "name": "Tur ngir caabi jàll (passkey) bi",
+    "nameHint": "Ngir nga ràññee sa caabi jàll yi, mel ni “Ordinatëer” walla “Telefon”.",
+    "nameCheck": "Joxal caabi jàll bi ab tur bu am 1 ba {most} araf.",
+    "passkeyLimit": "Am nga {most} caabi jàll, lim bi gëna rëy bi ab kont mëna am. Dindi benn ngir yokk beneen.",
+    "codesTitle": "Koodi delloo",
+    "codesLeft": "{count, plural, other {Des na # ci {total} koodi delloo.}} Soo mënutul jëfandikoo sa aplikasioŋ walla caabi jàll, ab kood dafay duggale la. Kood bu nekk benn yoon lay dox.",
+    "codesLow": "Defaral kood yu bees ci lu gaaw. Su ñu jeexee te nga réer sa aplikasioŋ ak sa caabi jàll yi, doo mëna dugg.",
+    "newCodes": "Defar koodi delloo yu bees",
+    "offHeading": "Fey ko",
+    "offWhat": "Dugg ci ñaari jéego dafay des ci tàkk bi nga yoroo aplikasioŋu wóoral walla caabi jàll. Dindi ki ci mujj dafay fay ko, te booba:",
+    "offPassword": "Dugg soxla na sa baatu jàll doŋŋ, kon ku ko jàng mën na dugg.",
+    "offCodes": "Sa koodi delloo yi dañuy taxaw.",
+    "offSignOut": "Beneen jumtukaay bu nekk bu dugg ci sa kont day génn. Bii dafay des ci biir.",
+    "offEmail": "Nu ngi lay yónnee imeel ne fay nañu ko.",
+    "offRemoveApp": "Fey dugg ci ñaari jéego (dafay dindi aplikasioŋ bi)",
+    "offRemoveAppFirst": "Dindi aplikasioŋ bi, ngir tàmbali fay ko",
+    "offPasskeys": "{count, plural, other {Ngir fay ko, dindi sa # caabi jàll yi ci suufu Caabi jàll yi, ci kow.}}",
+    "offPasskeysToo": "{count, plural, other {Am nga it # caabi jàll: dindi leen ci suufu Caabi jàll yi, ci kow, ak aplikasioŋ bi.}}",
+    "addAppText": "Ngir tëral ab aplikasioŋu wóoral, wóoral njëkk ne yaw la.",
+    "removeAppText": "Ngir dindi aplikasioŋu wóoral bi, wóoral ne yaw la.",
+    "addPasskeyText": "Joxal caabi jàll bi tur te wóoral ne yaw la. Booba sa nàbbikat dafay laaj la nga defar caabi jàll bi.",
+    "removePasskeyText": "Ngir dindi caabi jàll “{name}”, wóoral ne yaw la.",
+    "newCodesText": "Kood yu bees yi dañuy wuutu yu mag yi, yi di taxaw. Wóoral ne yaw la.",
+    "lastFactor": "Lii mooy sa ñaareelu jéego bu mujj, kon dugg ci ñaari jéego day fay te sa koodi delloo yi dañuy taxaw.",
+    "continue": "Kontine",
+    "cancel": "Neenal",
+    "password": "Sa baatu jàll",
+    "factorLegend": "Ak sa ñaareelu jéego",
+    "passkeyNext": "Sa nàbbikat dafay laaj sa caabi jàll boo kontinee.",
+    "passkeyReadyText": "Jërejëf. Léegi defaral caabi jàll “{name}”: boo bësee butoŋ bi, sa nàbbikat dafay laaj sa baaraamu loxo, sa kanam walla tëju ekaraŋ, walla sa telefon. Su doxul, mën nga jéemaat diirub {minutes} simili te dootul wóoral.",
+    "passkeyCreate": "Yokk caabi jàll bi léegi",
+    "useApp": "Jëfandikoo sa aplikasioŋu wóoral ci bérabam",
+    "usePasskey": "Jëfandikoo caabi jàll ci bérabam",
+    "useRecovery": "Jëfandikoo koodu delloo ci bérabam",
+    "failed": "Njumte: mënul def coppite bi. Jéemaatal.",
+    "setupHeading": "Tëral sa aplikasioŋu wóoral",
+    "setupOpen": "Ubbil sa aplikasioŋu wóoral te tànn yokk ab kont.",
+    "setupScan": "Eskaane koodu QR bii ak aplikasioŋ bi, walla nga bind caabi bi.",
+    "setupTap": "Bësal butoŋ bi ngir yokk Glazecalc ci aplikasioŋu wóoral walla saytukaayu baatu jàll ci telefon bii.",
+    "showQr": "Wone koodu QR bi, ngir tëral ko ci beneen jumtukaay",
+    "setupScanOther": "Eskaane ko ak aplikasioŋu wóoral ci beneen jumtukaay bi.",
+    "qrAlt": "Koodu QR ngir yokk Glazecalc ci aplikasioŋu wóoral",
+    "key": "Caabi",
+    "copyKey": "Kopi caabi bi",
+    "openInApp": "Yokk ci aplikasioŋu wóoral ci jumtukaay bii",
+    "clipboardNote": "Mbind mi ñu kopi mën na des ci jaar-jaaru tafukaay bi te jàll ci sa yeneen jumtukaay yi. Taf ko ci sa saytukaayu baatu jàll, te setal sa jaar-jaaru tafukaay.",
+    "setupCode": "Duggalal koodu {digits}-lim bi aplikasioŋ bi di wone léegi ngir Glazecalc",
+    "setupFinish": "Matal tëral gi",
+    "codesHeading": "Sa koodi delloo yi",
+    "codesText": "Denc leen ci bérab bu wóor, mel ni sa saytukaayu baatu jàll, walla móol leen te denc leen ak sa kayit yi. Soo mënutul jëfandikoo sa aplikasioŋ walla caabi jàll, ab kood dafay duggale la. Kood bu nekk benn yoon lay dox. Léegi rekk lañu leen di wone.",
+    "print": "Móol kood yi",
+    "printNote": "Kood bu nekk benn yoon lay dox. Denc xët wii ci bérab bu wóor.",
+    "download": "Wàcce ni dencukaayu mbind",
+    "copy": "Kopi kood yi",
+    "copied": "Kopi nañu ko.",
+    "copyFailed": "Mënul kopi. Tànnal mbind mi te kopi ko.",
+    "saved": "Denc naa leen",
+    "fileTitle": "Koodi delloo Glazecalc ngir {email}",
+    "fileNote": "Kood bu nekk benn yoon lay dox. Denc dencukaay bii ci bérab bu wóor."
+  },
+  "export": {
+    "heading": "Wàcce sama dencu yi",
+    "text": "Denc sotti lépp li sa kont yor ci benn dencukaay: sa xibaar yi, tëraliin yi, jumtukaay yi nga yor, rëset yi, jumtukaay yi, yokk yi, karmat yi, karmatu lakk yi, ndigal yi ak mbalit mi. Du bolle sa baatu jàll. Denc dencukaay bi ci bérabu sutura, ndax dafa yor lépp li nga denc.",
+    "json": "Wàcce lépp (JSON)",
+    "csvText": "Walla nga denc taabalu sa rëset yi doŋŋ walla sa jumtukaay yi doŋŋ, ngir ubbi ci Excel, Numbers walla Sheets.",
+    "recipes": "Rëset yi (CSV)",
+    "materials": "Jumtukaay yi (CSV)"
+  },
+  "import": {
+    "heading": "Indi sama dencu yi",
+    "text": "Indi karmat yi jóge ci dencukaayu Glazecalc (dencukaayu JSON bi jóge ci Wàcce sama dencu yi) ci biir kont bii: jóge ci beneen kont, walla sotti bi nga dencoon. Yaa ngi gis li mu yor bala dara di yokku.",
+    "never": "Karmat yi rekk lañuy indi, te soo ko tànnee, tëraliin yi, njëg yi ak jumtukaay yi nga yor. Mukk kont bi, imeelam, yooni duggam, jëli jàllam, lëkkalekaayi séddoo yi, jaar-jaar bi walla mbalit mi.",
+    "choose": "Tànn dencukaayu Glazecalc (.json)",
+    "tooBig": "Dencukaay bii dafa gëna rëy 20 MB, dayoo bi gëna rëy bi benn indi mëna jël.",
+    "notJson": "Dencukaay bii mëneesu koo jàng. Tànnal dencukaayu JSON bi jóge ci Wàcce sama dencu yi.",
+    "previewFailed": "Mënul jàng dencukaay bii. Jéemaatal.",
+    "previewHeading": "Li dencukaay bii yor",
+    "row": "{what}: {new} ngir yokk, {identical} nekk fii ba noppi (jàll nañu ko), {similar} am benn tur ak benn ci sa bos",
+    "kinds": {
+      "recipes": "{count, plural, other {# rëset}}",
+      "materials": "{count, plural, other {# jumtukaay}}",
+      "additives": "{count, plural, other {# yokk}}",
+      "firing": "{count, plural, other {# karmatu lakk}}",
+      "notes": "{count, plural, other {# karmat}}",
+      "advice": "{count, plural, other {# ndigal}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, other {# jumtukaay ci rëset tudd na ab jumtukaay bu nekkul ci dencukaay bi. Mi ngi téye xooltu bi, waaye lëkkaloowul ak ab jumtukaay.}}",
+      "firingLinkDropped": "{count, plural, other {# lëkkale ci ab karmatu lakk bu nekkul ci dencukaay bi bàyyiku na.}}",
+      "noteUnlinked": "{count, plural, other {# karmat mu ngi jëm ci ab karmat bu nekkul ci dencukaay bi. Dencu na ni karmat bu yaatu.}}",
+      "keyDropped": "{count, plural, other {# njëg walla jumtukaay bu nga yor tudd na ab jumtukaay bu nekkul ci dencukaay bi, te bàyyiku na.}}"
+    },
+    "similarHeading": "Benn tur, ëmbiit wu wuute",
+    "similarText": "Yii am nañu benn tur ak ab karmat bi nga am ba noppi, waaye du benn ëmbiit. Tànnal ngir kenn ku nekk li ñu war a def.",
+    "replaceNote": "Wuutu dafay teg sumbu dencukaay bi ci bérabu sa bos. Sa sumb day des ci jaar-jaaru karmat bi, ngir nga mëna dellu ci.",
+    "allBoth": "Téye ñaar yépp ngir yépp",
+    "allSkip": "Jàll yépp",
+    "allReplace": "Wuutu yépp",
+    "choiceBoth": "Téye ñaar yépp",
+    "choiceSkip": "Jàll",
+    "choiceReplace": "Wuutu sama bos",
+    "yours": "Sa bos: {title}",
+    "untitled": "Amul tur",
+    "chooseEach": "Tànnal li ñu war a def ak karmat bu nekk bu am benn tur ak sa bos.",
+    "optionsHeading": "Jël it ci dencukaay bi",
+    "optPreferences": "{count, plural, other {# tëraliin, ci bérabu sama bos}}",
+    "optPrices": "{count, plural, other {# njëgu jumtukaay; njëgu dencukaay bi moo gën ngir jumtukaay bu ma joxee njëg it}}",
+    "optShelf": "{count, plural, other {# jumtukaay bu nga yor, yokku ci sama bos}}",
+    "overLimit": "Lii dafay yokk {count} karmat, waaye sa kont am na bérab ngir {room} yu ci topp rekk. Dindi yenn karmat yi, walla jàll yenn ci yii.",
+    "nothingNew": "Lépp li nekk ci dencukaay bii mi ngi fii ba noppi.",
+    "import": "Indi",
+    "cancel": "Tànn beneen dencukaay",
+    "importFailed": "Indi gi doxul. Dara indikuwul. Jéemaatal.",
+    "problemRow": "{kind, select, recipes {Rëset} materials {Jumtukaay} additives {Yokk} firing {Karmatu lakk} notes {Karmat} advice {Ndigal} other {Karmat}} {number} {title}: {reason}",
+    "problemNotObject": "du ab karmat",
+    "problemMissing": "{field} dafa ñàkk",
+    "problemInvalid": "{field} baaxul",
+    "doneHeading": "Indi gi jeex na",
+    "doneRow": "{what}: {added} yokku na, {replaced} wuutu na, {skipped} jàll na",
+    "undoText": "Mën nga delloo indi gi ba {date}. Delloo dafay dindi lépp li mu yokkoon, ak coppite yépp yi ñu def ci karmat yooyu dale booba, te delloo li mu wuutuwoon.",
+    "undo": "Delloo indi bii",
+    "undone": "Indi bi delloo nañu ko.",
+    "undoFailed": "Mënul delloo indi bi. Jéemaatal.",
+    "again": "Indi beneen dencukaay"
+  },
+  "trash": {
+    "heading": "Mbalit",
+    "text": "Li nga dindi ci sa karmat mi ngi xaar ci Mbalit mi diirub 30 fan. Delloo ko fa, walla far ko ba fàww.",
+    "open": "Ubbi Mbalit mi"
+  },
+  "shared": {
+    "heading": "Rëset yi ñu séddoo",
+    "text": "Rëset yi ngay séddoo jaar ci lëkkalekaay, yi ku yor lëkkalekaay bi mëna jàng te amul kont. Lëkkalekaay benn yoon rekk lañu koy wone, ba ñu koy defar, kon mëneesu koo wone fii. Ngir séddoowaat ab rëset, defaral lëkkalekaay bu bees ci suufu Yeneen yi ci rëset bi.",
+    "since": "Séddoo dale {date}",
+    "notesShown": "Karmat yi wone nañu leen",
+    "notesHidden": "Karmat yi nëbbu nañu",
+    "untitled": "Rëset bu amul tur",
+    "stop": "Taxawal séddoo bi",
+    "stopName": "Taxawal séddoo {name}",
+    "stopped": "{name} séddoowul kenn. Lëkkalekaayam doxatul.",
+    "stopFailed": "Loolu doxul. Jéemaatal.",
+    "fetchFailed": "Sa rëset yi ñu séddoo mënuñu yebu. Jéemaatal.",
+    "none": "Séddoo woo benn rëset."
+  },
+  "settings": {
+    "heading": "Tëraliin",
+    "intro": "Dencu nañu ko ak sa kont, kon day dox ci jumtukaay bu nekk.",
+    "saveFailed": "Tëraliin bi mënul dencu. Jéemaatal.",
+    "language": {
+      "legend": "Làkk",
+      "help": "Làkku aplikasioŋ bi, tërëliin yi ak sa imeel yi. Soppi ko dafay ubbi xët wii ci làkk woowu.",
+      "saved": "Dencu na: {language}."
+    },
+    "region": {
+      "legend": "Fu ngay liggéeyee",
+      "none": {
+        "label": "Tànnuwul",
+        "saved": "Dencu na: benn diiwaan tànnuwul; tëraliin yi dañuy topp sa nàbbikat."
+      },
+      "saved": "Dencu na: {region}.",
+      "help": "Jumtukaay yi ñuy jaay fa, ak tëraliin yi njëkk ngir lim yi, bis yi, tàngoor ak cone yi ci suuf. Ba keroog ngay tànn, dañuy topp làkku sa nàbbikat."
+    },
+    "format": {
+      "legend": "Lim yi ak bis yi",
+      "auto": {
+        "label": "Ni sama làkk ak sama diiwaan",
+        "saved": "Dencu na: lim yi ak bis yi ni sa làkk ak sa diiwaan di leen binde."
+      },
+      "saved": "Dencu na: lim yi ak bis yi ni ci {language}.",
+      "help": "Naka lañuy bindee lim yi ak bis yi: 12,345.6 walla 12.345,6, ak tëgginu bis ak weer."
+    },
+    "calendar": {
+      "legend": "Kalandariye",
+      "help": "Kalandariye bi ñuy wonee bis yi. Bis yi ngay bind dañuy des ci kalandariye bu Gregoriyeŋ.",
+      "gregory": {
+        "label": "Gregoriyeŋ",
+        "saved": "Dencu na: bis yi ñu ngi wone ci kalandariye bu Gregoriyeŋ."
+      },
+      "buddhist": {
+        "label": "Jamono Budist bu Taylànd",
+        "saved": "Dencu na: bis yi ñu ngi wone ci jamono Budist bu Taylànd."
+      },
+      "japanese": {
+        "label": "Jamono Sapoŋ",
+        "saved": "Dencu na: bis yi ñu ngi wone ci jamonoy Sapoŋ."
+      }
+    },
+    "digits": {
+      "legend": "Arafi lim",
+      "help": "Arafi lim yi ñuy wonee lim yi. Yenn làkk yi am nañu seen bos, mel ni Araab, Bengali ak Hindi, te fu nga nekk moo di tànn yi ñu tam. Mën nga bind lim yi ak kenn ku nekk.",
+      "auto": {
+        "label": "Ni mu tamee fu nga nekk",
+        "saved": "Dencu na: arafi lim yi ni mu tamee fu nga nekk."
+      },
+      "western": {
+        "label": "Arafi lim yu Tugal, 0–9",
+        "saved": "Dencu na: lim yi ñu ngi wone ak arafi lim 0–9."
+      },
+      "native": {
+        "label": "Arafi lim yu làkk wi boppam, fu mu ko amee",
+        "saved": "Dencu na: lim yi ñu ngi wone ak arafi lim yu làkk wi boppam, fu mu ko amee."
+      }
+    },
+    "decimalMark": {
+      "legend": "Bind dayoo yi",
+      "either": {
+        "label": "Wirgil walla tomb ngir desimaal yi",
+        "example": "12,5 walla 12.5",
+        "saved": "Dencu na: dayoo yi mën nañu bindu ak wirgil walla tomb."
+      },
+      "comma": {
+        "label": "Wirgil ngir desimaal yi",
+        "saved": "Dencu na: dayoo yi dañuy bindu ak wirgil ngir desimaal yi."
+      },
+      "point": {
+        "label": "Tomb ngir desimaal yi",
+        "saved": "Dencu na: dayoo yi dañuy bindu ak tomb ngir desimaal yi."
+      },
+      "help": "Ak kenn ku nekk, dayoo mel ni 1.250 dañu koy jàng ni sa lim yi bindoo ci kow."
+    },
+    "temperature": {
+      "legend": "Tàngoor",
+      "celsius": {
+        "label": "Selsiyus",
+        "saved": "Dencu na: tàngoor yi ci °C."
+      },
+      "fahrenheit": {
+        "label": "Farenhayt",
+        "saved": "Dencu na: tàngoor yi ci °F."
+      },
+      "help": "Ba keroog ngay tànn, lii dafay topp sa diiwaan: °F ci États-Unis, °C feneen."
+    },
+    "cones": {
+      "legend": "Lakk",
+      "orton": {
+        "label": "Cone Orton",
+        "example": "cone 04, cone 6",
+        "saved": "Dencu na: lakk ci cone Orton."
+      },
+      "sk": {
+        "label": "Cone SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Dencu na: lakk ci cone SK."
+      },
+      "temperature": {
+        "label": "Tàngoor, ni porogaraamu kontrolëer fuur",
+        "saved": "Dencu na: lakk ci tàngoor."
+      },
+      "help": "Ba keroog ngay tànn, lii dafay topp sa diiwaan: cone Orton ci US, UK, Irlaand, Ostrali ak Nuwel Selànd, cone SK ci Sapoŋ, tàngoor ci Orob gi ci des."
+    },
+    "density": {
+      "legend": "Diisaayu emay",
+      "sg": {
+        "label": "Diisaay bu xam (Specific gravity)",
+        "saved": "Dencu na: diisaayu emay ni diisaay bu xam.",
+        "example": "SG 1,45"
+      },
+      "baume": {
+        "label": "Degere Baumé, jóge ci hidorometaar",
+        "saved": "Dencu na: diisaayu emay ci degere Baumé."
+      },
+      "pint": {
+        "label": "Diisaayu pent, ons yi ci benn pent bu imperiyaal",
+        "saved": "Dencu na: diisaayu emay ni diisaayu pent."
+      },
+      "help": "Naka la tërëliin yi di joxee rëyaayu emay. Ba keroog ngay tànn, lii dafay topp sa diiwaan: degere Baumé ci Itali ak Sapoŋ, diisaay bu xam feneen."
+    },
+    "currency": {
+      "legend": "Xaalis ngir njëg yi",
+      "help": "Njëg yi ngay joxe ngir jumtukaay yi, ak li ab lo di fay, ñu ngi ci xaalis bii. Soppi ko du wecciku njëg yi nga joxe ba noppi. Ba keroog ngay tànn, lii dafay topp sa diiwaan.",
+      "saved": "Dencu na: njëg yi ci {currency}.",
+      "notConverted": "Sa njëg yi nga dencoon weccikuwuñu: ñu ngi des lim yi nga joxewoon."
+    },
+    "theme": {
+      "legend": "Leer walla lëndëm",
+      "system": {
+        "label": "Ni jumtukaay bii tëraloo",
+        "saved": "Dencu na: leer walla lëndëm ni jumtukaay bu nekk tëraloo."
+      },
+      "light": {
+        "label": "Leer",
+        "saved": "Dencu na: leer saa yu nekk."
+      },
+      "dark": {
+        "label": "Lëndëm",
+        "saved": "Dencu na: lëndëm saa yu nekk."
+      },
+      "help": "Rëset yi ñu móol dañuy ñuul ci weex saa yu nekk."
+    },
+    "palette": {
+      "legend": "Melo yi",
+      "saved": "Dencu na: butoŋ yi ak lëkkalekaay yi ci {palette}.",
+      "help": "Ngir butoŋ yi, lëkkalekaay yi ak oŋgle yi, tudd ci emay yi. Kenn ku nekk yomb naa jàng ci leer ak ci lëndëm."
+    },
+    "weightUnit": {
+      "legend": "Diisaayu lo yi",
+      "grams": {
+        "label": "Garaam",
+        "saved": "Dencu na: diisaayu lo yi ñu ngi ci garaam."
+      },
+      "pounds": {
+        "label": "Liibar ak ons",
+        "saved": "Dencu na: diisaayu lo yi ñu ngi ci liibar ak ons."
+      },
+      "help": "Ngir lo yi ñu móol."
+    },
+    "gramPrecision": {
+      "legend": "Garaam yi ci lo yi ñu móol",
+      "single": {
+        "label": "Ba ci benn fukkeelu garaam",
+        "saved": "Dencu na: garaam yi dañuy wone ba ci benn fukkeel."
+      },
+      "full": {
+        "label": "Jubbu gu mat",
+        "saved": "Dencu na: garaam yi dañuy wone ci lu mat, ba ci 5 bérab ginnaaw wirgil."
+      },
+      "help": "Ba ci benn fukkeel, dayoo yi ci suuf 10 g dañuy wone ba tey téemeereel yi (2,35 g), ngir koloran yi ci tuuti lo nattu."
+    },
+    "lead": {
+      "legend": "Plon (Pb)",
+      "off": {
+        "label": "Fay: bul yokk plon ci rëset mukk walla nga digal ko",
+        "saved": "Dencu na: plon du yokku ci rëset mukk walla mu digalu."
+      },
+      "on": {
+        "label": "Tàkk: jumtukaay yi am plon mën nañu yokku te digalu",
+        "saved": "Dencu na: jumtukaay yi am plon mën nañu yokku te digalu."
+      },
+      "help": "Plon dafa am tooke boo koy noyyi walla wann ko te dafay dajale ci yaram bi, te emay bu am plon mën na génne ko ci lekk ak naan; benn xayma mënul wax ndax ndaa li ñu lakk dafay def ko. Su fayee, rëset yi am plon ba noppi dañuy ubbiku ni ñu meloon.",
+      "warning": "Jëfandikool plon ni ab frit doŋŋ, mukk ni plon bu xonq, weex walla mboq bu bees walla litarj. Jaxase ko ci ndox, bul wis ko mukk, solal masku noyyi te setal ci ndox. Soreel ndaa li am emay bu plon ci lekk ak naan ba keroog nattug génn metal ci laboratuwaar ci ndaa li ñu lakk jàll.",
+      "turnOn": "Tàkk plon",
+      "keepOff": "Téye ko fay"
+    },
+    "englishTerms": {
+      "legend": "Baati Angale",
+      "off": {
+        "label": "Fay",
+        "saved": "Dencu na: amul baati Angale."
+      },
+      "on": {
+        "label": "Wone Angale ji ginnaaw baati xam-xam yi",
+        "saved": "Dencu na: Angale ji dafay wone ginnaaw baati xam-xam yi."
+      },
+      "help": "Ngir jàng fu ñu jóge ci Angale, mel ni Digitalfire, ci wetu bii: baati xam-xam yi dañuy am seen Angale ci biir kàddu yi."
+    },
+    "notice": {
+      "legend": "Yëgëlu tekki",
+      "shown": {
+        "label": "Wone",
+        "saved": "Dencu na: yëgël bi dafay wone."
+      },
+      "hidden": {
+        "label": "Nëbb",
+        "saved": "Dencu na: yëgël bi nëbbu na. Benn rëdd ci moom day des ci tërëliini karange yi.",
+        "savedPlain": "Dencu na: yëgël bi nëbbu na. Benn rëdd ci moom day des ci kow xët bu nekk."
+      },
+      "help": "Karmat bi nekk ci kow xët bu nekk di wax ne AI moo ko tekki, ak yoon ngir indi jubanti."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Wóoral sa imeel",
+    "intro": "Bësal butoŋ bi ngir wóoral màkkaan bii.",
+    "confirm": "Wóoral",
+    "incomplete": "Xët wii dafa soxla lëkkalekaay bi jóge ci imeelu wóoral, te wii matul.",
+    "account": "Sa kont",
+    "signIn": "Dugg",
+    "failed": "Njumte: mënul wóoral màkkaan bi. Jéemaatal."
+  },
+  "providers": {
+    "continueGoogle": "Kontine ak Google",
+    "continueGithub": "Kontine ak GitHub",
+    "continueMicrosoft": "Dugg ak Microsoft",
+    "failed": "Dugg gi doxul. Jéemaatal.",
+    "heading": "Google, GitHub ak Microsoft",
+    "intro": "Lëkkaleel ab kontu Google, GitHub walla Microsoft ngir dugg ak moom. Glazecalc dafay téye id kont bi rekk, mukk turam, nataalam walla leneen, te dugg ci ñaari jéego dafay laaj ñaareelu jéegoom ba tey.",
+    "passwordless": "Kont bii amul baatu jàll. Ngir soppi sa imeel, dugg ci ñaari jéego walla yoon yi ngay duggee, walla ngir far sa kont, yaa ngi wóoral ne yaw la soo duggaatee ak Google, GitHub walla Microsoft, bi nga lëkkale. Mën nga tëral it ab baatu jàll.",
+    "setPassword": "Yónnee ma lëkkalekaay ngir tëral baatu jàll",
+    "setPasswordUnlinks": "Tëral baatu jàll ak lëkkalekaay bi ñu yónnee dafay dindi lëkkale ak Google, GitHub ak Microsoft. Mën nga leen lëkkalewaat ginnaaw bi.",
+    "setPasswordFailed": "Mënul yónnee lëkkalekaay bi. Jéemaatal.",
+    "confirmFirst": "Wóoral sa imeel njëkk, ak lëkkalekaay bi nu la yónnee, ngir lëkkale Google, GitHub walla Microsoft.",
+    "linkedOn": "Lëkkalook na ci {date}",
+    "notLinked": "Lëkkaloowul",
+    "link": "Lëkkale {provider}",
+    "unlink": "Dindi lëkkale {provider}",
+    "linkFailed": "Mënul lëkkale ko. Jéemaatal.",
+    "reauthIntro": "Kont bii amul baatu jàll, kon wóoral ne yaw la soo duggaatee. Booba defal coppite bi ci biir 5 simili.",
+    "reauthButton": "Duggaat ak {provider}",
+    "reauthHeld": "Duggaat nga ak {provider}. Mën nga def benn coppite te amul baatu jàll ci 5 simili yi di ñëw.",
+    "reauthFirst": "Duggaatal njëkk, ak benn ci butoŋ yi ci kow.",
+    "reauthFailed": "Mënul tàmbali duggaat. Jéemaatal."
+  },
+  "apps": {
+    "title": "Aplikasioŋ yi lëkkalook",
+    "lead": "Ndimbalu AI yi, esikript yi ak aplikasioŋ yi mëna jàpp sa karmat yi. Gis li kenn ku nekk def, delloo li mu yóbbu ci Mbalit mi, te taxawal ko saa boo ko bëggee.",
+    "listHeading": "Sa aplikasioŋ yi lëkkalook ak jëli jàll yi",
+    "listLabel": "Aplikasioŋ yi lëkkalook ak jëli jàll yi",
+    "makeToken": "Defar jëli jàll",
+    "none": "Dara lëkkaloowul ak sa kont.",
+    "loadFailed": "Sa aplikasioŋ yi lëkkalook mënuñu yebu. Yeesalaatal xët wi ngir jéemaat.",
+    "kindToken": "Jëli jàll",
+    "kindOauth": "Aplikasioŋ bu lëkkalook",
+    "clientHost": "Màkkaanu aplikasioŋ bi: {host}",
+    "redirectHost": "Day delloo la ci: {host}",
+    "last90": "Ci 90 fan yi weesu:",
+    "nothingDone": "Soppikul dara ci 90 fan yi weesu.",
+    "count": {
+      "create": "{count, plural, other {# karmat defaru na}}",
+      "change": "{count, plural, other {# karmat soppiku na}}",
+      "trash": "{count, plural, other {# karmat yóbbu nañu ci Mbalit}}",
+      "restore": "{count, plural, other {# karmat delloo nañu}}",
+      "undo": "{count, plural, other {# coppite delloo nañu}}"
+    },
+    "action": {
+      "create": "Defar",
+      "change": "Soppi",
+      "trash": "Yóbbu ci Mbalit:",
+      "restore": "Delloo:",
+      "undo": "Delloo coppite ci"
+    },
+    "show": "Wone xibaar yi",
+    "hide": "Nëbb xibaar yi",
+    "showNamed": "Wone xibaari {name}",
+    "hideNamed": "Nëbb xibaari {name}",
+    "loading": "Mi ngi yeb...",
+    "detailFailed": "Mënul yeb xibaar yi. Jéemaatal.",
+    "movedHeading": "Yóbbu ci Mbalit",
+    "movedNone": "Dara li mu yóbbu desul ci Mbalit mi.",
+    "putAllBack": "Delloo lépp",
+    "activityHeading": "Li mu def",
+    "activityNone": "Dara ci 90 fan yi weesu.",
+    "older": "Wone yu yàgg yi",
+    "revokeQuestion": "Taxawal {name}? Day taxaw ci saa si.",
+    "revokeYes": "Waaw, taxawal ko",
+    "revokeAll": "Taxawal yépp",
+    "revokeAllQuestion": "{count, plural, other {Taxawal # lëkkalekaay yépp yi dox ba tey?}} Dañuy taxaw ci saa si.",
+    "revokeFailed": "Njumte: mënul taxawal ko. Jéemaatal.",
+    "restoreFailed": "Njumte: mënul delloo karmat yi. Jéemaatal.",
+    "selfDescribed": "wax ci boppam",
+    "selfDescribedNote": "Moom ci boppam moo bindu, kon turam mooy li mu wax ci boppam rekk.",
+    "confirm": {
+      "heading": "Wóoral bala coppite yi",
+      "intro": "Tànnal ndax coppite jóge ci ndimbalu AI, aplikasioŋ walla jëli jàll dafay xaar ba nga nangu ko fii, ci sa dugg. Dara ci li mu laaj du soppiku ba nga def ko.",
+      "off": "Bul laaj mukk",
+      "offHint": "Coppite yi dañuy defu ci saa si. Kenn ku nekk dafay téye karmat bi ni mu meloon, ngir nga mëna delloo ko, te li aplikasioŋ bu nekk def wone nañu ko ci suuf.",
+      "removals": "Laaj bala dindi yi",
+      "removalsHintSite": "Yóbbu ab karmat ci Mbalit mi, dindi ab jumtukaay ci jumtukaay yi nga yor, walla dindi ab karmatu lakk ci ab rëset dafay xaar sa nangu ci dal bii.",
+      "all": "Laaj bala coppite bu nekk",
+      "allHint": "Karmat bu bees bu nekk, coppite, delloo ak dindi dafay xaar sa nangu ci dal bii.",
+      "how": "Coppite buy xaar am na xëtu boppam, bi ndimbalu AI bi walla esikript bi lay jox ab lëkkalekaay. Dafay xaar 30 simili, gannaaw booba dara du soppiku. Jëli jàll bu ñu defar ak “Coppite yi jóge ci jëli jàll bii soxlawuñu wóoral” kenn du ko laaj mukk.",
+      "exempt": "Ay coppiteem soxlawuñu wóoral.",
+      "saveFailed": "Njumte: mënul denc sa tànneef. Jéemaatal."
+    }
+  },
+  "connect": {
+    "title": "Lëkkale ab aplikasioŋ ci sa kont",
+    "loading": "Mi ngi yeb...",
+    "loadFailed": "Laaj bii ngir lëkkale ab aplikasioŋ mënul yebu. Yeesalaatal xët wi, walla tàmbaliwaat ci aplikasioŋ bi.",
+    "answerFailed": "Njumte: sa tontu mënul yónneeku. Jéemaatal.",
+    "toAccount": "Dem ci sa kont",
+    "asking": "Aplikasioŋ bii mi ngi laaj lëkkaleek sa kontu Glazecalc:",
+    "noName": "Aplikasioŋ bu amul tur",
+    "selfDescribed": "wax ci boppam",
+    "selfDescribedNote": "Moom ci boppam moo bindu, kon tur bii mooy li mu wax ci boppam rekk. Glazecalc seetul ko.",
+    "account": "Dugg nga ni {email}",
+    "appAddress": "Màkkaanu aplikasioŋ bi",
+    "checked": "(seetu na ci Glazecalc)",
+    "answerTo": "Fu sa tontu di dem",
+    "ownComputer": "Sa ordinatëeru bopp",
+    "appOnDevice": "Ab aplikasioŋ ci sa jumtukaay buy ubbi lëkkalekaayi {scheme}",
+    "loopbackWarning": "Aplikasioŋ bii mi ngi jot tontu bi ci sa ordinatëeru bopp. Nangu ko rekk soo tàmbalee lii yaw ci boppam, ci ordinatëer bii, léegi.",
+    "loopbackWriteWarning": "Mi ngi laaj it mu soppi sa karmat yi: porogaraam bu nekk ci ordinatëer bii buy jàpp tontu bi mën na soppi leen booba.",
+    "appSchemeWarning": "Tontu bi mi ngi dem ci aplikasioŋ bu nekk ci sa jumtukaay buy ubbi lëkkalekaayi {scheme}. Li des ci màkkaan boobu kenn seetul ko, kon mën na mel ni dalu enternet bu nekk. Nangu ko rekk soo tàmbalee lii jóge ci aplikasioŋ bu nga gëm, léegi.",
+    "elsewhereWarning": "Màkkaanu aplikasioŋ bii mooy {app}, waaye sa tontu mi ngi dem ci {answer}. Nangu ko rekk soo ko séentoon.",
+    "canHeading": "Li mu mëna def",
+    "canRead": "Jàng sa rëset yi, sa karmat, sa jumtukaay yi, yi nga yor ak sa tëraliin yi.",
+    "readOnly": "Mënul soppi dara.",
+    "alsoWrite": "May ko it mu soppi sama karmat yi",
+    "writeWarning": "Mën na booba defar te soppi sa karmat yi, te yóbbu leen ci Mbalit mi. Coppite bu nekk dafay téye sumbu karmat bi ni mu meloon, ngir nga mëna delloo ko. Mën nga ko taxawal saa yu nekk ci Aplikasioŋ yi lëkkalook.",
+    "privacy": "Li Glazecalc di téye ci aplikasioŋ yi lëkkalook mi ngi ci <privacy>yëgëlu sutura</privacy>. Mën nga gis te taxawal sa aplikasioŋ yi ci <apps>Aplikasioŋ yi lëkkalook</apps>.",
+    "allow": "Nangu",
+    "deny": "Bul nangu",
+    "sending": "Mi ngi yónnee sa tontu ci aplikasioŋ bi..."
+  },
+  "tokens": {
+    "heading": "Jëli jàll yi",
+    "intro": "Jëli jàll dafay may sa ndimbalu AI bopp walla sa esikript mu jàng rëset yi, jumtukaay yi, karmat yi ak karmatu lakk yi ci sa kont, te, soo ko tànnee, soppi leen. Jëli jàll bu nekk day taxaw ci bis bi nga tànn, walla ci saa si soo ko taxawalee.",
+    "howTo": "Naka lañuy lëkkalee ndimbalu AI",
+    "seeThem": "Sa jëli jàll yi ak aplikasioŋ yi lëkkalook, li kenn ku nekk def, ak Taxawal ñu ngi ci xëtu Aplikasioŋ yi lëkkalook.",
+    "seeThemLink": "Ubbi Aplikasioŋ yi lëkkalook",
+    "hint": "jeex na ci {hint}",
+    "readOnly": "Jàng doŋŋ",
+    "readWrite": "Jàng ak soppi",
+    "created": "defaru na {date}",
+    "lastUsed": "jëfandikoowu na bu mujj {date}",
+    "neverUsed": "jëfandikoowul mukk",
+    "expires": "day jeex {date}",
+    "expiredOn": "jeex na {date}",
+    "revokedOn": "taxawalu na {date}",
+    "revoke": "Taxawal",
+    "revokeNamed": "Taxawal {name}",
+    "revokeAll": "Taxawal jëli jàll yépp",
+    "revokeFailed": "Njumte: mënul taxawal jëli jàll bi. Jéemaatal.",
+    "loadFailed": "Sa jëli jàll yi mënuñu yebu. Yeesalaatal xët wi ngir jéemaat.",
+    "createHeading": "Defar jëli jàll",
+    "name": "Tur",
+    "nameHint": "Dara ngir ràññee ko, mel ni ndimbalu AI bi walla ordinatëer bi mu ngi ngir moom.",
+    "nameCheck": "Joxal jëli jàll bi ab tur bu am 1 ba {most} araf.",
+    "expiry": "Day taxaw ginnaaw",
+    "days": "{count, plural, other {# fan}}",
+    "expiryHint": "Nu ngi lay yónnee imeel 7 fan bala ab jëli jàll di taxaw.",
+    "expiryWriteHint": "{count, plural, other {Jëli jàll bu mëna soppi sa karmat yi day taxaw ginnaaw ci biir gën jëgg # fan.}}",
+    "confirmEmailFirst": "Bala nga mëna defar ab jëli jàll, wóoral sa imeel: ubbi lëkkalekaay bi nu yónnee ci {email}. Nu ngi lay wax ci màkkaan boobu saa yu ñu defaree jëli jàll ak bala benn di taxaw.",
+    "resend": "Yónneewaat lëkkalekaayu wóoral bi",
+    "scopeNote": "Jëli jàll bi mën na jàng sa karmat yi waaye mënul soppi leen.",
+    "scope": "Li mu mëna def",
+    "scopeWriteNote": "Jëli jàll bi mën na it denc karmat yu bees, soppi leen te yóbbu leen ci Mbalit mi. Coppite bu nekk dafay téye karmat bi ni mu meloon, ngir nga mëna delloo ko, te li jëli jàll bi def mi ngi ci Aplikasioŋ yi lëkkalook ak ci Wàcce sama dencu yi. Tànn lii ngir ndimbalu AI walla esikript bu nga gëm ngir mu soppi sa karmat yi rekk.",
+    "confirmStep": "Ngir defar jëli jàll bi, wóoral ne yaw la.",
+    "create": "Defar jëli jàll bi",
+    "failed": "Njumte: mënul defar jëli jàll bi. Jéemaatal.",
+    "limit": "Am nga {most} jëli jàll yu dox, lim bi gëna rëy bi ab kont mëna am. Taxawal benn ngir defar beneen.",
+    "newHeading": "Kopi sa jëli jàll bu bees bi léegi",
+    "newText": "Lii mooy benn yoon wi ñu koy wone. Ku ko am mën na jàng sa karmat yi ba keroog mu taxaw, kon sàmm ko ni baatu jàll, te jox ko sa ndimbalu AI walla sa esikript doŋŋ.",
+    "newTextWrite": "Lii mooy benn yoon wi ñu koy wone. Ku ko am mën na jàng te soppi sa karmat yi ba keroog mu taxaw, kon sàmm ko ni baatu jàll, te jox ko sa ndimbalu AI walla sa esikript doŋŋ.",
+    "newLabel": "Sa jëli jàll bu bees",
+    "copy": "Kopi jëli jàll bi",
+    "copied": "Kopi nañu ko.",
+    "copyFailed": "Mënul kopi. Tànnal jëli jàll bi te kopi ko yaw ci boppam.",
+    "done": "Kopi naa ko",
+    "keptHeading": "Sa jëli jàll yi ñu ngi dox ba tey",
+    "keptText": "{count, plural, other {Soppi sa baatu jàll taxawulul sa # jëli jàll yi. Soo ko soppee ndax keneen xéyna xam na ko, taxawal jëli jàll yi it.}}",
+    "keep": "Téye leen",
+    "signOutNote": "{count, plural, other {Dafay taxawal it sa # jëli jàll yi, ba fàww.}}",
+    "noConfirm": "Coppite yi jóge ci jëli jàll bii soxlawuñu wóoral",
+    "noConfirmHint": "Ngir esikript bi ngay doxal yaw ci boppam. Soo tànnee wóoral coppite yi ci Aplikasioŋ yi lëkkalook, jëli jàll bii kenn du ko laaj mukk. Léegi rekk nga mëna tànn lii, ba ñuy defar jëli jàll bi."
+  },
+  "confirm": {
+    "title": "Nangu coppite",
+    "lead": "Ab aplikasioŋ bu lëkkalook sa kont mi ngi laaj def coppite bii. Dara du soppiku ba nga nangu ko.",
+    "from": "Laaj na ko {name}",
+    "fromToken": "ab jëli jàll",
+    "fromConnectedApp": "ab aplikasioŋ bu lëkkalook",
+    "selfDescribed": "wax ci boppam",
+    "selfDescribedNote": "Moom ci boppam moo bindu, kon turam mooy li mu wax ci boppam rekk. Glazecalc seetul ko.",
+    "asked": "Laaju na {date}. Mi ngi xaar ba {time}, gannaaw booba dara du soppiku.",
+    "removal": "Lii dafay dindi dara: ab karmat day dem ci Mbalit mi, fu nga mëna delloo ko diirub 30 fan, walla ab jumtukaay day génn ci jumtukaay yi nga yor.",
+    "check": "Nangu ko rekk soo laajee coppite bii. Soo ko laajul, bañ ko, te taxawal aplikasioŋ bi ci Aplikasioŋ yi lëkkalook.",
+    "approve": "Nangu coppite bi",
+    "decline": "Bañ",
+    "titleBefore": "Bala aplikasioŋ bii di ko soppi, turam moo doon “{title}”.",
+    "untitled": "(amul tur)",
+    "changedAgo": "{minutes, plural, =0 {Aplikasioŋ bii soppi na ko ci lu weesuwul benn simili.} other {Aplikasioŋ bii soppi na ko am na # simili.}}",
+    "now": "Léegi:",
+    "after": "Ginnaaw coppite bi:",
+    "showAll": "Wone yépp",
+    "showLess": "Wone tuuti",
+    "othersHeading": "{count, plural, other {# yeneen coppite yu ngi xaar jóge ci {name}}}",
+    "approveAllShown": "{count, plural, other {Nangu # coppite yépp yi jóge ci {name}}}",
+    "declineAll": "{count, plural, other {Bañ # coppite yépp yi jóge ci {name}}}",
+    "decided": "Coppite bii dogalu na ba noppi.",
+    "notFound": "Amul coppite buy xaar ci màkkaan bii. Xéyna nangu nañu ko walla bañ nañu ko ba noppi, walla mu xaar lu ëpp 30 simili, walla mu ngi ngir beneen kont.",
+    "signIn": "Duggal ci Glazecalc ak kont bi coppite bi di jëm, te ubbiwaat lëkkalekaay bii.",
+    "signInLink": "Dugg",
+    "loadFailed": "Coppite bi mënul yebu. Yeesalaatal xët wi ngir jéemaat.",
+    "failed": "Njumte: mënul yónnee sa tontu. Jéemaatal.",
+    "apps": "Gis sa aplikasioŋ yi lëkkalook"
+  }
+}

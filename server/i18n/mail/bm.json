@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "I ka Glazecalc tɛmɛsiri falenna",
+    "text": "Glazecalc kɔnti {account} tɛmɛsiri falenna sisan, ani minɛn o minɛn tun donnen b’a kɔnɔ, u bɛɛ bɔra kɔnɔ.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Imɛli kura ɲinina i ka Glazecalc kɔnti ye",
+    "text": "Imɛli falen ɲinina Glazecalc kɔnti {account} kan sisan. Liyɛn dɔ cira imɛli kura ma, ani falenni tɛ kɛ fo ni o liyɛn dayɛlɛnna.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, a bɛ se ka kɛ mɔgɔ wɛrɛ b’i ka tɛmɛsiri dɔn: i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "I ka imɛli kura sɛmɛntiya Glazecalc ye",
+    "text": "Mɔgɔ dɔ (an jigi b’a kan ko e don) y’a ɲini ka {account} kɛ a ka Glazecalc kɔnti imɛli ye.\n\nWalasa ka falenni kɛ, nin liyɛn dayɛlɛn lɛrɛ {hours} kɔnɔ:\n\n{link}\n\nNin liyɛn bɛ baara kɛ siɲɛ kelen dɔrɔn, ani minɛn o minɛn donnen bɛ kɔnti kɔnɔ, u bɛɛ bɛna bɔ kɔnɔ. Ni e ma nin ɲini, i kana janto nin imɛli la; foyi tɛna falen.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "kana ɲininka abada. Apilikasiyɔnw ni tɛmɛsɛbɛnw ka falenniw bɛ kɛ o yɔrɔnin bɛɛ",
+    "removals": "ɲininka bɔli dɔrɔn ɲɛ: sɛbɛn taa Ɲamanmara la, walima minɛn bɔli minɛnw na minnu bɛ i bolo. Apilikasiyɔnw ni tɛmɛsɛbɛnw ka falenni tɔw bɛ kɛ o yɔrɔnin bɛɛ"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc bɛ ɲininka dɔgɔya sisan sani apilikasiyɔnw k’i ka sɛbɛnw falen",
+    "text": "Sɛmɛntiyali sani falenniw ka kɛ, Glazecalc kɔnti {account} kan, o labɛnna sisan i n’a fɔ: {choice}.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. I bɛ se k’a lajɛ ani k’a falen Apilikasiyɔn tɛmɛnenw kan yan: {page}\n\nNi e tɛ, a kɔsegi yen, apilikasiyɔn walima tɛmɛsɛbɛn o tɛmɛsɛbɛn i tɛ min dɔn, o dabila, ani i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Apilikasiyɔn dɔ tɛmɛna i ka Glazecalc kɔnti ma",
+    "opening": "Apilikasiyɔn dɔ tɛmɛna Glazecalc kɔnti {account} ma {date} don, lɛrɛ {time} (UTC) waati la.\n\n",
+    "named": "Apilikasiyɔn: \"{name}\"\n",
+    "checked": "A ka ladɛrɛsi, Glazecalc ye min sɛgɛsɛgɛ: {host}\n",
+    "selfDescribed": "A y’a yɛrɛ sɛbɛn, o la a tɔgɔ ye min de ye a yɛrɛ fɛ, o dɔrɔn don.\n",
+    "answerAt": "A bɛ jaabi sɔrɔ yan: {host}\n",
+    "loopback": "A bɛ jaabi sɔrɔ ɔridinatɛri kan a tɛmɛna ka bɔ min na ({host}).\n",
+    "read": "\nA bɛ se ka glaze kɛcogow, sɛbɛnniw, baarakɛminɛnw, minɛnw minnu bɛ i bolo ani labɛncogow kalan minnu maralen bɛ kɔnti kɔnɔ. A tɛ se ka foyi falen.\n\n",
+    "write": "\nA bɛ se ka glaze kɛcogow, sɛbɛnniw, baarakɛminɛnw, minɛnw minnu bɛ i bolo ani labɛncogow kalan minnu maralen bɛ kɔnti kɔnɔ, ani tile {days} kɔnɔ a bɛ se k’u falen fana: ka sɛbɛn kuraw dabɔ k’u falen, ani k’u taa Ɲamanmara la. Falenni bɛɛ bɛ sɛbɛn kɔrɔ sigicogo dɔ mara, walasa i ka se k’a kɔsegi siti kan.\n\n",
+    "closing": "Ni e de ye nin kɛ, foyi tɛ kɛ tugun. I bɛ se k’a ka baara lajɛ ani k’a dabila yan: {page}\n\nNi e tɛ, a dabila yen ani i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "I ka Glazecalc kɔnti jɔsira",
+    "text": "Glazecalc kɔnti {account} jɔsira, ni fɛn o fɛn tun maralen b’a kɔnɔ: glaze kɛcogow, baarakɛminɛnw, jɛnili sɛbɛnw, kɔrɔsili sɛbɛnw ani labɛncogow. A tɛ se ka kɔsegi.\n\nSiti marayɔrɔ kɔpiw bɛ jɔsi ni marayɔrɔ waati banna, tile {days} kɔnɔ.\n\nI bɛ se ka kɔnti kura dabɔ waati o waati.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "sɛmɛntiyali apilikasiyɔn dɔ",
+    "passkey": "tɛmɛkile \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "Kɔntidon taabolo dɔ farala i ka Glazecalc kɔnti kan",
+    "text": "Nin farala Glazecalc kɔnti {account} kan sisan i n’a fɔ taabolo filanan kɔntidon na: {method}.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. I ka kɔsegi kɔduw mara yɔrɔ lafiyalen dɔ la. Ni e tɛ, a bɛ se ka kɛ mɔgɔ dɔ b’i ka tɛmɛsiri dɔn: i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Taabolo fila kɔntidon bɛna dabɔ ka bɔ i ka Glazecalc kɔnti kan",
+    "text": "Mɔgɔ dɔ y’a ɲini taabolo fila kɔntidon ka dabila Glazecalc kɔnti {account} kan, barisa sɛmɛntiyali apilikasiyɔn, tɛmɛkile ani kɔsegi kɔdu bɛɛ tununna.\n\nTaabolo fila kɔntidon bɛna dabila {date} don fo ni i ye sɛbɛn ci privacy@glazecalcapp.com ma sani o don ka se. O kɔ, kɔnti bɛ se ka dayɛlɛn ni tɛmɛsiri dɔrɔn ye.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, sɛbɛn ci privacy@glazecalcapp.com ma sisan, ani i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Taabolo fila kɔntidon dabilala i ka Glazecalc kɔnti kan",
+    "text": "Taabolo fila kɔntidon dabilala Glazecalc kɔnti {account} kan sisan: sɛmɛntiyali apilikasiyɔn, tɛmɛkile ani kɔsegi kɔdu bɛɛ bɔra yen, ani minɛn o minɛn tun donnen bɛ kɔnɔ, u bɛɛ bɔra kɔnɔ. Kɔntidon tɛ foyi ɲini sisan fo tɛmɛsiri dɔrɔn.\n\nI bɛ se ka taabolo fila kɔntidon lajɔ kokura i ka kɔnti ɲɛ kan. Ni e ma nin ɲini, i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Kɔntidon taabolo dɔ bɔra i ka Glazecalc kɔnti kan",
+    "text": "Nin bɔra Glazecalc kɔnti {account} kan sisan i n’a fɔ taabolo filanan kɔntidon na: {method}. Ni o tun ye laban ye, kɔntidon tɛ foyi ɲini sisan fo tɛmɛsiri dɔrɔn.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Kɔntidon sira kura dɔ farala i ka Glazecalc kɔnti kan",
+    "text": "I bɛ se ka don Glazecalc kɔnti {account} kɔnɔ sisan ni {provider} ye.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, a tɛmɛni bɔ i ka kɔnti ɲɛ kan yan {page} ani i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Kɔntidon sira dɔ bɔra i ka Glazecalc kɔnti kan",
+    "text": "{provider} bɔra Glazecalc kɔnti {account} kan, ani a tɛ se ka kɛ ka don kɔnti kɔnɔ tugun.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, a bɛ se ka kɛ mɔgɔ dɔ donnen b’i ka kɔnti kɔnɔ: i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Kɔsegi kɔdu kuraw i ka Glazecalc kɔnti ye",
+    "text": "Kɔsegi kɔdu kuraw dabɔra Glazecalc kɔnti {account} ye sisan. Kɔdu kɔrɔw tɛ baara kɛ tugun.\n\nNi e de ye nin kɛ, kɔdu kuraw mara yɔrɔ lafiyalen dɔ la. Ni e tɛ, i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Kɔsegi kɔdu dɔ kɛra i ka Glazecalc kɔnti kan",
+    "text": "Glazecalc kɔnti {account} kɔsegi kɔdu dɔ kɛra sisan, o la a tɛna baara kɛ tugun. Kɔdu minnu ma kɛ ka tɔ to: {left}. I bɛ se ka kɔdu kuraw dabɔ i ka kɔnti ɲɛ kan: {page}\n\nNi e tɛ nin kɛ, a bɛ se ka kɛ mɔgɔ dɔ b’i ka tɛmɛsiri n’i ka kɔduw sɔrɔ: i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "I ka Glazecalc tɛmɛsiri labɛn kokura",
+    "text": "Mɔgɔ dɔ (an jigi b’a kan ko e don) y’a ɲini ka Glazecalc kɔnti {account} tɛmɛsiri labɛn kokura.\n\nWalasa ka tɛmɛsiri kura sugandi, nin liyɛn dayɛlɛn miniti {minutes} kɔnɔ:\n\n{link}\n\nNin liyɛn bɛ baara kɛ siɲɛ kelen dɔrɔn. Ni e ma nin ɲini, i kana janto nin imɛli la; i ka tɛmɛsiri bɛ to i n’a fɔ a tun bɛ cogo min na.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "I ka Glazecalc tɛmɛsiri falenna",
+    "opening": "Glazecalc kɔnti {account} tɛmɛsiri labɛnna kokura sisan, ani minɛn o minɛn tun donnen b’a kɔnɔ, u bɛɛ bɔra kɔnɔ.\n\n",
+    "stopped": "Walasa ni mɔgɔ wɛrɛ tun bɛ ni tɛmɛsiri kɔrɔ ye, labɛnni kokura ye ninnu fana jɔ:\n\n",
+    "tokens": "- Tɛmɛsɛbɛnw ani apilikasiyɔn tɛmɛnenw minnu tun bɛ se ka se i ka baara maralenw ma ({count}). Ni i mako bɛ kelen na halibi, tɛmɛsɛbɛn kura dabɔ i ka kɔnti ɲɛ kan yan: {page}\n",
+    "providers": "- Kɔntidon ni {providers} ye, i bɛ se ka minnu tɛmɛ kokura i ka kɔnti ɲɛ kan yan: {page}\n",
+    "shareLinks": "- Liyɛnw i tun ye minnu dabɔ ka glaze kɛcogow tila. I bɛ se ka kuraw dabɔ ka bɔ glaze kɛcogo bɛɛ la.\n",
+    "closing": "\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Mɔgɔ dɔ y’i ka Glazecalc tɛmɛsiri sɛbɛn nka a ma kɔntidon dafalen kɛ",
+    "text": "Mɔgɔ dɔ ye Glazecalc kɔnti {account} tɛmɛsiri sɛbɛn ka bɛn, nka a ma kɔntidon taabolo filanan dafa. I ka taabolo filanan y’a bali ka don.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, mɔgɔ dɔ b’i ka tɛmɛsiri dɔn: a falen joona. I bɛ se k’a labɛn kokura yan: {forgot}\n\nNi kɔdu janba 10 donna ka bɔ sɛmɛntiyali apilikasiyɔn na, kɔduw bɛ ban lɛrɛ kelen kɔnɔ; ni 10 wɛrɛ donna, tile kelen kɔnɔ; o kɔ dɔgɔkun kelen siɲɛ bɛɛ. Tɛmɛkile walima kɔsegi kɔdu bɛ baara kɛ halibi ni kɔduw banna. Tɛmɛsiri labɛnni kokura imɛli fɛ bɛ o mɔgɔ bɔ kɛnɛ kan: kɔntidon o kɔntidon a y’a daminɛ, o bɛ ban, tɛmɛsiri min dɔnnen b’a fɛ, o bɛ jɔ, ani kɔduw bɛ baara kɛ kokura.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "I ka Glazecalc kɔnti tɛmɛsɛbɛn dɔ waati bɛna ban joona",
+    "text": "Tɛmɛsɛbɛn tɔgɔlen \"{name}\" Glazecalc kɔnti {account} kan bɛna jɔ baara la {date} don.\n\nNi i bɛ baara kɛ n’a ye halibi, tɛmɛsɛbɛn kura dabɔ sani o don ka se yan {page} ani k’a di i ka dɛmɛbaga walima sɛbɛnni porogaramu ma kɔrɔ nɔ na. Ni i tɛ baara kɛ n’a ye tugun, foyi tɛ kɛ.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Tɛmɛsɛbɛn kura i ka Glazecalc kɔnti ye",
+    "text": "Tɛmɛsɛbɛn kura tɔgɔlen \"{name}\" dabɔra Glazecalc kɔnti {account} ye sisan. A bɛ se ka glaze kɛcogow, baarakɛminɛnw, kɔrɔsili sɛbɛnw ani jɛnili sɛbɛnw kalan minnu maralen bɛ kɔnti kɔnɔ fo {date} don.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. I bɛ se k’i ka tɛmɛsɛbɛnw lajɛ ani k’u dabila yan: {page}\n\nNi e tɛ, a dabila yen ani i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Tɛmɛsɛbɛn kura min bɛ se k’i ka Glazecalc sɛbɛnw falen",
+    "text": "Tɛmɛsɛbɛn kura tɔgɔlen \"{name}\" dabɔra Glazecalc kɔnti {account} ye sisan. A bɛ se ka glaze kɛcogow, baarakɛminɛnw, kɔrɔsili sɛbɛnw ani jɛnili sɛbɛnw kalan ani k’u falen minnu maralen bɛ kɔnti kɔnɔ, ani k’u taa Ɲamanmara la, fo {date} don. Falenni bɛɛ a bɛ min kɛ, o bɛ sɛbɛn kɔrɔ sigicogo mara, walasa i ka se k’a kɔsegi siti kan.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. I bɛ se k’i ka tɛmɛsɛbɛnw lajɛ ani k’u dabila yan: {page}\n\nNi e tɛ, a dabila yen ani i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "I ka imɛli sɛmɛntiya Glazecalc ye",
+    "text": "Mɔgɔ dɔ (an jigi b’a kan ko e don) ye Glazecalc kɔnti dabɔ ni ladɛrɛsi {account} ye.\n\nWalasa k’a sɛmɛntiya ko nin ladɛrɛsi ye e ta ye, nin liyɛn dayɛlɛn lɛrɛ {hours} kɔnɔ:\n\n{link}\n\nNin liyɛn bɛ baara kɛ siɲɛ kelen dɔrɔn. Ni e ma kɔnti dabɔ, i kana janto nin imɛli la; foyi wɛrɛ tɛna ci i ma fo ni e y’a ɲini.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

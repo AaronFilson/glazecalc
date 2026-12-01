@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "I ka baarakɛyɔrɔ sɛbɛnmaralan",
+    "signedInAs": "I donnen bɛ i n’a fɔ {email}.",
+    "trying": "I bɛ ka Glazecalc kɔrɔbɔ i n’a fɔ {name}. Daminɛ ni glaze kɛcogo dɔ ye.",
+    "welcomeBack": "Daminɛ kokura i tora yɔrɔ min na.",
+    "welcome": {
+      "heading": "Bisimila Glazecalc kɔnɔ",
+      "text": "I ka sɛbɛnmaralan labɛnna. Daminɛ ɲuman dɔ: glaze dɔ sɛbɛn i bɛ min ɲagami kaban, a baarakɛminɛnw n’u hakɛw, ani k’a ka unity fɔrimili ye.",
+      "firstRecipe": "I ka glaze kɛcogo fɔlɔ daminɛ",
+      "confirmHeading": "I ka imɛli sɛmɛntiya",
+      "confirm": "I ka imɛli sɛmɛntiya: an ye liyɛn dɔ ci {email} ma. Taabolo fila kɔntidon mako b’a la. I ka <account>kɔnti ɲɛ</account> bɛ se k’a ci kokura.",
+      "confirmText": "An ye liyɛn dɔ ci {email} ma. A dayɛlɛn walasa k’a sɛmɛntiya ko ladɛrɛsi ye e ta ye: taabolo fila kɔntidon mako b’a la. I ka <account>kɔnti ɲɛ</account> bɛ se k’a ci kokura."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Glaze kɛcogow",
+        "text": "Glaze dɔ jɔ ka bɔ baarakɛminɛnw ni hakɛw la, k’a ka unity fɔrimili ye, ani k’a mara."
+      },
+      "import": {
+        "title": "Glaze kɛcogow nɔrɔ",
+        "text": "Glaze kɛcogow nɔrɔ ka bɔ siti, jatebɔ-sɛbɛn walima kɔrɔsili sɛbɛnw na, min kalanna o sɛgɛsɛgɛ, ani k’u mara."
+      },
+      "blends": {
+        "title": "Kɔrɔbɔli bɔgɔkuruw ɲagamiw",
+        "text": "I ka glaze kɛcogo fila, saba walima naani ɲagami kɔrɔbɔli bɔgɔkuru nimɛrolenw na, ni fɛn bɛ pɛsɛ min ye kelen-kelen bɛɛ ye."
+      },
+      "material": {
+        "title": "Baarakɛminɛnw",
+        "text": "I yɛrɛ ka baarakɛminɛn kɛnɛw fara a kan, ka bɔ simi fɔrimili walima feerekɛla ka sɛgɛsɛgɛli la."
+      },
+      "additive": {
+        "title": "Fɛn faralenw ni kulɛridilaw",
+        "text": "Kulɛridilaw ni opacifierw mara i bɛ minnu fara glaze ju san fɛ."
+      },
+      "firing": {
+        "title": "Jɛnili sɛbɛnw",
+        "text": "Waatiw, funteniw ani conew sɛbɛn jɛnili kelen-kelen bɛɛ ye."
+      },
+      "notes": {
+        "title": "Kɔrɔsili sɛbɛnw",
+        "text": "Kɔrɔbɔli jaabiw ani fɛn wɛrɛ bɛɛ mara min ka kan ka hakili to a la."
+      },
+      "advice": {
+        "title": "Glaze laadilikan",
+        "text": "Laadilikanw ɲagamili, glaze dali ani jɛnili kan, ani i yɛrɛ ka laadilikanw."
+      },
+      "guides": {
+        "title": "Ɲɛminɛsɛbɛnw",
+        "text": "Ka ta glaze ye mun ye la fo k’a jɛni, ani ka mɔgɔ bɛɛ lakana sira la."
+      },
+      "trash": {
+        "title": "Ɲamanmara",
+        "text": "I ye min bɔ tile 30 tɛmɛnenw kɔnɔ, o kɔsegi."
+      },
+      "account": {
+        "title": "Kɔnti ni labɛncogow",
+        "text": "Labɛncogow, i ka tɛmɛsiri, taabolo fila kɔntidon, ani fɛn o fɛn i b’a mara yan, o telezarizɛli."
+      }
+    },
+    "newHere": "Kura unity fɔrimiliw la wa? <advice>Laadilikan ɲɛ</advice> bɛ juw fɔ, ani <about>a ko la ɲɛ</about> b’a fɔ Glazecalc bɛ baara kɛ cogo min na."
+  },
+  "firing": {
+    "title": "Jɛnili sɛbɛnw",
+    "lead": "Jɛnili kelen-kelen bɛɛ sɛbɛn: waatiw, funteniw, conew ani kiln kɔrɔsili sɛbɛnw.",
+    "newHeading": "Jɛnili kura",
+    "titleLabel": "Tɔgɔ",
+    "kiln": "Kiln",
+    "date": "Don",
+    "notes": "Kɔrɔsili sɛbɛnw",
+    "fieldSelect": "Yɔrɔw minnu bɛ sɛbɛn",
+    "addField": "Yɔrɔ fara a kan",
+    "included": "Yɔrɔw nin sɛbɛn kɔnɔ",
+    "moveLeft": "Yɔrɔ taa numan fɛ",
+    "moveRight": "Yɔrɔ taa kinin fɛ",
+    "removeField": "Yɔrɔ bɔ",
+    "addRow": "Sira dɔ fara jɛnili tablo kan",
+    "addRowWhy": "Yɔrɔ dɔ fara a kan fɔlɔ.",
+    "recordHeading": "Jɛnili sɛbɛn",
+    "rowActions": "Sira baaraw",
+    "cell": "{field} sira {row}",
+    "removeRow": "Sira bɔ",
+    "save": "A mara",
+    "storedHeading": "N ka jɛnili maralenw",
+    "noneSaved": "Foyi tɛ fɔlɔ. Jɛnili maralenw bɛ jira yan.",
+    "storedIn": "A jɛnina {kiln} kɔnɔ {date} don.",
+    "storedOn": "A jɛnina {date} don.",
+    "storedNotes": "Kɔrɔsili sɛbɛnw: {notes}",
+    "titleMissing": "Tɔgɔ di jɛnili ma.",
+    "fieldsMissing": "Yɔrɔ kelen fara a kan ka sɛbɛn a dɔgɔyalenba la, i n’a fɔ {example}.",
+    "chooseField": "Yɔrɔ dɔ sugandi ka fara a kan, o kɔ Yɔrɔ fara a kan.",
+    "fetchFailed": "Fili kɛra jɛnili sɛbɛnw kunnafoniw sɔrɔli la.",
+    "saved": "A ɲɛna jɛnili sɛbɛn farali la sɛrivɛri kan.",
+    "saveFailed": "Fili: ɲinini ma se ka kɛ sɛrivɛri ma.",
+    "recipesHeading": "Glaze kɛcogow jɛnilenw a kɔnɔ",
+    "noRecipes": "Glaze kɛcogo si ma tɛmɛ a ma fɔlɔ.",
+    "recipesFailed": "I ka glaze kɛcogow ma se ka sɔrɔ, o la foyi tɛ se ka tɛmɛ sisan.",
+    "pickRecipe": "Glaze kɛcogo dɔ jɛnilen a kɔnɔ",
+    "linkRecipe": "Glaze kɛcogo tɛmɛ",
+    "unlink": "Tɛmɛni bɔ",
+    "unlinkRecipe": "{title} tɛmɛni bɔ",
+    "linkFailed": "Tɛmɛni ma se ka mara."
+  },
+  "notes": {
+    "title": "Kɔrɔsili sɛbɛnw",
+    "lead": "Fɛn wɛrɛ bɛɛ min ka kan ka hakili to a la i ka glazew ko la.",
+    "newHeading": "Kɔrɔsili sɛbɛn kura",
+    "titleLabel": "Tɔgɔ",
+    "content": "Kɔrɔsili sɛbɛn",
+    "save": "A mara",
+    "mineHeading": "N ka kɔrɔsili sɛbɛn maralenw",
+    "noneSaved": "Foyi tɛ fɔlɔ. Kɔrɔsili sɛbɛn maralenw bɛ jira yan.",
+    "titleMissing": "Tɔgɔ di kɔrɔsili sɛbɛn ma.",
+    "contentMissing": "Kɔrɔsili sɛbɛn sɛbɛn.",
+    "untitled": "Kɔrɔsili sɛbɛn tɔgɔntan",
+    "fetchFailed": "Fili kɛra kɔrɔsili sɛbɛnw kunnafoniw sɔrɔli la.",
+    "saved": "A ɲɛna kɔrɔsili sɛbɛn farali la sɛrivɛri kan.",
+    "saveFailed": "Fili: ɲinini ma se ka kɛ sɛrivɛri ma."
+  },
+  "trash": {
+    "title": "Ɲamanmara",
+    "lead": "I bɛ min bɔ (glaze kɛcogow, baarakɛminɛnw, fɛn faralenw, kɔrɔsili sɛbɛnw, jɛnili sɛbɛnw ani laadilikan) bɛ makɔnɔ yan tile 30 kɔnɔ. A kɔsegi, walima k’a jɔsi pewu.",
+    "listHeading": "Ɲamanmara kɔnɔ",
+    "none": "Ɲamanmara lankolon don.",
+    "untitled": "Tɔgɔntan",
+    "kinds": {
+      "recipes": "Glaze kɛcogo",
+      "materials": "Baarakɛminɛn",
+      "additives": "Fɛn faralen",
+      "notes": "Kɔrɔsili sɛbɛn",
+      "firing": "Jɛnili sɛbɛn",
+      "advice": "Laadilikan",
+      "other": "Sɛbɛn"
+    },
+    "removedOn": "A bɔra {date}",
+    "goesOn": "A bɛ jɔsi pewu {date}",
+    "byApp": "A bɔra apilikasiyɔn tɛmɛnen dɔ fɛ",
+    "putBack": "A kɔsegi",
+    "putBackName": "{name} kɔsegi",
+    "restored": "\"{name}\" kɔsegira a sigiyɔrɔ la.",
+    "restoredAlready": "\"{name}\" kɔsegira kaban.",
+    "restoreFailed": "\"{name}\" ma se ka kɔsegi. A lajɛ kokura.",
+    "deleted": "\"{name}\" jɔsira pewu.",
+    "empty": "Ɲamanmara lankolon kɛ",
+    "emptyQuestion": "{count, plural, other {Sɛbɛn # bɛɛ}} jɔsi pewu Ɲamanmara kɔnɔ wa? Nin tɛ se ka kɔsegi.",
+    "emptyYes": "Ɔwɔ, a lankolon kɛ",
+    "emptying": "A bɛ lankolon kɛ…",
+    "emptied": "Ɲamanmara lankolon don.",
+    "emptyFailed": "Ɲamanmara ma se ka lankolon kɛ. A lajɛ kokura.",
+    "fetchFailed": "Ɲamanmara ma se ka don. A lajɛ kokura."
+  }
+}

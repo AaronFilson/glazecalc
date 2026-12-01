@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Gĩcunjĩ gĩa karatacĩ gaka gĩtirĩ gĩataũrwo, kwoguo kĩronanio na Kĩngeretha.",
+  "index": {
+    "crumb": "Glaze iria ciũĩkaine",
+    "title": "Glaze iria ciũĩkaine",
+    "lead": "Glaze iria ciũĩkaine thĩ yothe, o ĩmwe kuuma indo ciayo cia kĩndũire cia kũu, hamwe na fomula yayo ya ũmwe na njĩra ya kũmĩthondeka na indo iria ciendagio kũrĩa ũrĩ.",
+    "listHeading": "Glaze",
+    "more": "Glaze ingĩ nĩiroka: o ĩmwe yongerereirwo rĩrĩa recipe yayo na indo ciayo ciahocerra ihumo o na haniini ithatũ iria ciathomirwo."
+  },
+  "glaze": {
+    "lead": "Glaze ĩũĩkaine ({native}): recipe yayo ya kĩndũire kana ũthuthuria, gũcina kwayo, na njĩra ya kũmĩthondeka na indo iria ciendagio kũrĩa ũrĩ.",
+    "aboutHeading": "Ũhoro wa {name}",
+    "nativeName": "Rĩĩtwa rĩa kũu",
+    "origin": "Kũrĩa",
+    "period": "Rĩ",
+    "firing": "Gũcina",
+    "cone": "cone {cone}",
+    "historyOnly": "Historĩ tu: glaze ĩno yathondeketwo na lead. Ũthuthuria wayo wonanio ta historĩ, ti ta recipe ya gũtukanĩria. Njĩra ĩrĩa ĩrĩ haha rungu nĩ glaze ngũrani, ĩtarĩ na lead.",
+    "recipeHeading": "Recipe ya kĩndũire",
+    "material": "Kĩndũ",
+    "amount": "Gĩthimi",
+    "unityHeading": "Fomula ya ũmwe",
+    "analysisHeading": "Ũthuthuria wa tene",
+    "oxide": "Oxide",
+    "percent": "Ũritũ %",
+    "useHeading": "Geria",
+    "open": "Hingũra recipe ĩno",
+    "openLeadFree": "Hingũra njĩra ĩtarĩ na lead",
+    "leadFreeTitle": "Mũthemba wa {name}, ĩtarĩ na lead",
+    "allLink": "Glaze ciothe iria ciũĩkaine",
+    "safetyHeading": "Ũgitĩri",
+    "safeMixing": "Kũtukanĩria na ũgitĩri na rĩera rĩega",
+    "firingGuide": "Gũcina kiln",
+    "makingGuide": "Ũrĩa glaze ĩthondekagwo",
+    "sourcesHeading": "Ihumo",
+    "link": "Hingũra",
+    "opened": "yathomirwo {date}"
+  },
+  "local": {
+    "heading": "Na indo ciaku cia kũu",
+    "leadFreeHeading": "Njĩra ĩtarĩ na lead",
+    "intro": "Fomula ya ũmwe ya recipe ya kĩndũire, ĩthondeketwo kuuma indo cia gĩthimi iria ciendagio kũrĩa ũgũraga. Thũũra kũrĩa ũgũraga nĩguo wone.",
+    "region": "Kũrĩa ũgũraga indo",
+    "proposal": "Indo cia mũbango ũyũ mwene",
+    "pick": "Thũũra…",
+    "untested": "Nĩĩtarĩtwo, ndĩrĩ yagerio mwaki-inĩ.",
+    "testFirst": "Cina tũgeria twa rĩũmba mbere ya kũmĩhũthĩra nyũngũ-inĩ o yothe, na ũgerie handũ ha irio kana nĩhararuta cuma (leaching).",
+    "untestedNote": "Nĩĩtarĩtwo, ndĩrĩ yagerio mwaki-inĩ: cina tũgeria mbere ya kũhũthĩra.",
+    "close": "Nĩĩrakuhĩrĩria mũno fomula ya mũoroto.",
+    "fair": "Nĩĩrakuhĩrĩria hanini fomula ya mũoroto.",
+    "poor": "Indo ici itingĩkuhĩrĩria fomula ya mũoroto.",
+    "none": "Indo iria ciendagio kuo itingĩhota kũmĩthondeka.",
+    "choose": "Thũũra kũrĩa ũgũraga indo nĩguo wone ĩthondeketwo kuuma iria ciendagio kuo."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "gatagatĩ (neutral)",
+    "wood": "gũcina na ngũ",
+    "salt": "gũcina na cumbĩ",
+    "soda": "gũcina na soda"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Finnde maa Glazecalc waylaama",
+    "text": "Finnde konte Glazecalc {account} waylaama jooni, kadi kaɓirɗe naatnooɗe heen fof njaltinaama.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "E-mail keso naamnaama ngam konte maa Glazecalc",
+    "text": "Waylude e-mail naamnaama jooni e konte Glazecalc {account}. Jokkorde neldaama to ñiiɓirde hesere ndee, kadi waylo ngoo waɗata ko so ndeen jokkorde udditaama tan.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, neɗɗo ina waawi anndude finnde maa: waylu nde jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Teeŋtin e-mail maa keso ngam Glazecalc",
+    "text": "Neɗɗo (ina yaakoraa ko aan) naamniima huutoraade {account} hono e-mail konte mum Glazecalc.\n\nNgam waɗde waylo ngoo, uddit ndee jokkorde nder waktuuji {hours}:\n\n{link}\n\nJokkorde ndee gollata ko laawol gootol tan, kadi kaɓirɗe naatnooɗe heen fof njaltinte. So a naamnaaki ɗum, woppu ndee e-mail; hay huunde waylotaako.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "woto naamno haa abada. Baylite ummoriiɗe e apps e jetons d’accès mbaɗetee ko e oon sahaa",
+    "removals": "naamno ko adii ittugol tan: neldude binndol to Corbeille, walla ittude kuutorgal e kuutorɗe gonɗe e junngo. Baylite goɗɗe ummoriiɗe e apps e jetons d’accès mbaɗetee ko e oon sahaa"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc ina famɗini naamnaade ko adii nde apps mbayla binndi maa",
+    "text": "Teeŋtinde ko adii baylite, e konte Glazecalc {account}, waɗaama jooni e: {choice}.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. Aɗa waawi yiyde ɗum e waylude ɗum to Apps jokkondirɗe e {page}\n\nSo wonaa aan, ruttin ɗum toon, ittu kala app walla jeton mo a anndaa, kadi waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "App jokkondiraama e konte maa Glazecalc",
+    "opening": "App jokkondiraama e konte Glazecalc {account} ñalnde {date} waktu {time} (UTC).\n\n",
+    "named": "App oo: \"{name}\"\n",
+    "checked": "Ñiiɓirde mum, nde Glazecalc ƴeewti: {host}\n",
+    "selfDescribed": "Nde winnditii ko e hoore mum, ko noon innde mayre woniri tan ko nde haali e hoore mayre.\n",
+    "answerAt": "Nde heɓata jaabawol oo to: {host}\n",
+    "loopback": "Nde heɓata jaabawol oo ko e ordinateer mo nde jokkondiraa gila heen ({host}).\n",
+    "read": "\nNde waawi ko janngude resooji, kaye, kuutorɗe, kuutorɗe e junngo e teelte mooftaaɗe e konte oo. Nde waawaa waylude hay huunde.\n\n",
+    "write": "\nNde waawi ko janngude resooji, kaye, kuutorɗe, kuutorɗe e junngo e teelte mooftaaɗe e konte oo, kadi fotde balɗe {days} nde waawi kadi waylude ɗe: waɗde e waylude binndi, e neldude ɗe to Corbeille. Kala waylo ina moofta mbaadi binndol ngol no ngol waynoo ko adii, ngam mbaawaa ruttinde ngol e lowre ndee.\n\n",
+    "closing": "So ko aan waɗi ɗum, alaa ko haani waɗde. Aɗa waawi yiyde ko nde waɗata e ittude nde to {page}\n\nSo wonaa aan, ittu nde toon kadi waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Konte maa Glazecalc momtaama",
+    "text": "Konte Glazecalc {account} momtaama, kam e kala ko mooftanoo e mum: resooji, kuutorɗe, wulde, binndi e teelte. Waawaa ruttaade.\n\nKopyeeji gonɗi e mooftirɗe lowre ndee momtetee ko so waktuuji mum en timmii, nder balɗe {days}.\n\nAɗa waawi waɗde konte kese kala sahaa.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "app teeŋtinoowo",
+    "passkey": "passkey \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "Daawal naatgol ɓeydaama e konte maa Glazecalc",
+    "text": "Ɗum ɓeydaama jooni e konte Glazecalc {account} hono daawal ɗiɗaɓal ngam naatde: {method}.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. Mooftu koode maa ruttirde e nokku hisɗo. So wonaa aan, neɗɗo ina waawi anndude finnde maa: waylu nde jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Naatgol daawe ɗiɗi e konte maa Glazecalc ma ñife",
+    "text": "Neɗɗo naamniima yo naatgol daawe ɗiɗi ñife e konte Glazecalc {account}, sabu kala app teeŋtinoowo, passkey e kod ruttirde mum majjii.\n\nNaatgol daawe ɗiɗi ñifetee ko ñalnde {date} so wonaa a winndii to privacy@glazecalcapp.com ko adii ndeen ñalawma. Caggal ɗuum, konte oo ina waawi naateede e finnde mum tan.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, winndu to privacy@glazecalcapp.com jooni, kadi waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Naatgol daawe ɗiɗi ñifaama e konte maa Glazecalc",
+    "text": "Naatgol daawe ɗiɗi ñifaama jooni e konte Glazecalc {account}: kala app teeŋtinoowo, passkey e kod ruttirde ittaama, kadi kaɓirɗe naatnooɗe heen fof njaltinaama. Naatde jooni ina sokli finnde tan.\n\nAɗa waawi huɓɓude naatgol daawe ɗiɗi kadi e hello konte maa. So a naamnaaki ɗum, waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Daawal naatgol ittaama e konte maa Glazecalc",
+    "text": "Ɗum ittaama jooni e konte Glazecalc {account} hono daawal ɗiɗaɓal ngam naatde: {method}. So ko kañum wonnoo cakkitiingal ngal, naatde jooni ina sokli finnde tan.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Feere naatgol hesere ɓeydaama e konte maa Glazecalc",
+    "text": "Jooni aɗa waawi naatde e konte Glazecalc {account} e {provider}.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, ittu jokkondiral mayre e hello konte maa to {page} kadi waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Feere naatgol ittaama e konte maa Glazecalc",
+    "text": "{provider} ittaama jokkondiral mum e konte Glazecalc {account}, kadi waawaa huutoreede kadi ngam naatde heen.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, neɗɗo ina waawi tawa ina naati e konte maa: waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Koode ruttirde kese ngam konte maa Glazecalc",
+    "text": "Koode ruttirde kese mbaɗaama jooni ngam konte Glazecalc {account}. Koode ɓooyɗe ɗee ngollaani kadi.\n\nSo ko aan waɗi ɗum, mooftu koode kese ɗee e nokku hisɗo. So wonaa aan, waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Kod ruttirde huutoraama e konte maa Glazecalc",
+    "text": "Gooto e koode ruttirde konte Glazecalc {account} huutoraama jooni, ko noon o gollataa kadi. Koode ɗe kuutoraaka keddiiɗe: {left}. Aɗa waawi waɗde koode kese e hello konte maa: {page}\n\nSo wonaa aan, neɗɗo ina waawi jogaade finnde maa e koode maa: waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Waylu finnde maa Glazecalc",
+    "text": "Neɗɗo (ina yaakoraa ko aan) naamniima waylude finnde konte Glazecalc {account}.\n\nNgam suɓaade finnde hesere, uddit ndee jokkorde nder hojomaaji {minutes}:\n\n{link}\n\nJokkorde ndee gollata ko laawol gootol tan. So a naamnaaki ɗum, woppu ndee e-mail; finnde maa heddotoo no wonnoo nii.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Finnde maa Glazecalc waylaama",
+    "opening": "Finnde konte Glazecalc {account} waylaama jooni, kadi kaɓirɗe naatnooɗe heen fof njaltinaama.\n\n",
+    "stopped": "So tawii neɗɗo goɗɗo ina joginoo finnde ɓooynde ndee, waylo ngoo darjii kadi ɗee geɗe:\n\n",
+    "tokens": "- Jetons d’accès e apps jokkondirɗe baawnooɗe yettaade golle maa mooftaaɗe ({count}). So aɗa sokli heen gooto haa jooni, waɗ jeton keso e hello konte maa to {page}\n",
+    "providers": "- Naatgol e {providers}, ko mbaawaa jokkondirde kadi e hello konte maa to {page}\n",
+    "shareLinks": "- Jokkorɗe ɗe mbaɗnooɗaa ngam renndinde resooji. Aɗa waawi waɗde kese gila e kala resoo.\n",
+    "closing": "\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Neɗɗo naatnii finnde maa Glazecalc kono timminaani naatgol ngol",
+    "text": "Neɗɗo naatnii finnde moƴƴere ngam konte Glazecalc {account}, kono timminaani daawal ɗiɗaɓal naatgol ngol. Daawal maa ɗiɗaɓal haɗii ɗum naatde.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, neɗɗo ina anndi finnde maa: waylu nde jooni. Aɗa waawi waylude nde to {forgot}\n\nCaggal koode 10 ɗe moƴƴaani ummoriiɗe e app teeŋtinoowo, koode ina njaɓee ñifeede fotde waktu gooto; caggal 10 goɗɗe, fotde ñalawma; caggal ɗuum fotde yontere kala sahaa. Passkey walla kod ruttirde ina golla haa jooni tuma nde koode njaɓetaake. Waylude finnde maa e e-mail ina udda oon neɗɗo yaasi: kala naatgol ngol o fuɗɗii ina gasa, finnde nde o anndi ina dara gollude, kadi koode ngarta e gollude.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Jeton d’accès ngam konte maa Glazecalc ina ɓadii gasde",
+    "text": "Jeton d’accès biyateeɗo \"{name}\" e konte Glazecalc {account} ina dara gollude ñalnde {date}.\n\nSo aɗa huutoroo mo haa jooni, waɗ jeton keso ko adii ndeen ñalawma to {page} ndokkaa mo ballo maa walla script maa e nokku booyɗo oo. So a huutoraaki mo kadi, alaa ko haani waɗde.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Jeton d’accès keso ngam konte maa Glazecalc",
+    "text": "Jeton d’accès biyateeɗo \"{name}\" waɗaama jooni ngam konte Glazecalc {account}. O waawi ko janngude resooji, kuutorɗe, binndi e binndi wulde mooftaaɗe e konte oo haa ñalnde {date}.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. Aɗa waawi yiyde e ittude jetons maa to {page}\n\nSo wonaa aan, ittu mo toon kadi waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Jeton d’accès keso baawɗo waylude binndi maa Glazecalc",
+    "text": "Jeton d’accès biyateeɗo \"{name}\" waɗaama jooni ngam konte Glazecalc {account}. O waawi ko janngude e waylude resooji, kuutorɗe, binndi e binndi wulde mooftaaɗe e konte oo, e neldude ɗe to Corbeille, haa ñalnde {date}. Kala waylo ngo o waɗata ina moofta binndol ngol no ngol waynoo ko adii, ngam mbaawaa ruttinde ngol e lowre ndee.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. Aɗa waawi yiyde e ittude jetons maa to {page}\n\nSo wonaa aan, ittu mo toon kadi waylu finnde maa jooni to {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Teeŋtin e-mail maa ngam Glazecalc",
+    "text": "Neɗɗo (ina yaakoraa ko aan) waɗii konte Glazecalc e ñiiɓirde {account}.\n\nNgam teeŋtinde wonde ndee ñiiɓirde ko maa, uddit ndee jokkorde nder waktuuji {hours}:\n\n{link}\n\nJokkorde ndee gollata ko laawol gootol tan. So a waɗaani konte, woppu ndee e-mail; hay huunde woɗnde neldetaake so wonaa a naamniima ɗum.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

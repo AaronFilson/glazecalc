@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Fjalëkalimi juaj në Glazecalc u ndryshua",
+    "text": "Fjalëkalimi për llogarinë në Glazecalc {account} sapo u ndryshua dhe çdo pajisje që ishte e identifikuar u çidentifikua.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Nëse jo, rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "U kërkua një email i ri për llogarinë tuaj në Glazecalc",
+    "text": "Sapo u kërkua një ndryshim i emailit për llogarinë në Glazecalc {account}. Një lidhje u dërgua në adresën e re dhe ndryshimi ndodh vetëm kur hapet ajo lidhje.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Nëse jo, dikush mund ta dijë fjalëkalimin tuaj: rivendoseni menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Konfirmoni emailin tuaj të ri për Glazecalc",
+    "text": "Dikush (shpresojmë ju) kërkoi të përdorë {account} si emailin për llogarinë e tij në Glazecalc.\n\nPër të bërë ndryshimin, hapni këtë lidhje brenda {hours} orësh:\n\n{link}\n\nLidhja funksionon një herë dhe çdo pajisje që ishte e identifikuar do të çidentifikohet. Nëse nuk e kërkuat këtë, shpërfilleni këtë email; asgjë nuk do të ndryshojë.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "mos pyet kurrë. Ndryshimet nga aplikacionet dhe çelësat e qasjes kryhen menjëherë",
+    "removals": "pyet vetëm para heqjeve: zhvendosja e një regjistrimi në Kosh ose heqja e një materiali nga materialet që keni në dorë. Ndryshimet e tjera nga aplikacionet dhe çelësat e qasjes kryhen menjëherë"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc tani pyet më rrallë para se aplikacionet të ndryshojnë regjistrimet tuaja",
+    "text": "Konfirmimi para ndryshimeve, në llogarinë e Glazecalc {account}, sapo u vendos në: {choice}.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Mund ta shihni dhe ta ndryshoni te Aplikacionet e lidhura në {page}\n\nNëse jo, kthejeni prapa atje, revokoni çdo aplikacion ose çelës që nuk e njihni dhe rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Një aplikacion u lidh me llogarinë tuaj në Glazecalc",
+    "opening": "Një aplikacion u lidh me llogarinë në Glazecalc {account} më {date} në orën {time} (UTC).\n\n",
+    "named": "Aplikacioni: “{name}”\n",
+    "checked": "Adresa e tij, e kontrolluar nga Glazecalc: {host}\n",
+    "selfDescribed": "Ai u regjistrua vetë, kështu që emri i tij është vetëm ajo që thotë për veten.\n",
+    "answerAt": "Ai e merr përgjigjen te: {host}\n",
+    "loopback": "Ai e merr përgjigjen në kompjuterin nga i cili u lidh ({host}).\n",
+    "read": "\nAi mund të lexojë recetat, fletoren, materialet, raftin dhe cilësimet e ruajtura në llogari. Nuk mund të ndryshojë asgjë.\n\n",
+    "write": "\nAi mund të lexojë recetat, fletoren, materialet, raftin dhe cilësimet e ruajtura në llogari, dhe për {days} ditë mund edhe t’i ndryshojë ato: të krijojë dhe të ndryshojë regjistrime dhe t’i zhvendosë në Kosh. Çdo ndryshim ruan një version të regjistrimit ashtu siç ishte, kështu që mund ta zhbëni në uebsajt.\n\n",
+    "closing": "Nëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Mund të shihni se çfarë bën dhe ta revokoni te {page}\n\nNëse jo, revokojeni atje dhe rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Llogaria juaj në Glazecalc u fshi",
+    "text": "Llogaria në Glazecalc {account} është fshirë, bashkë me gjithçka të ruajtur në të: recetat, materialet, pjekjet, shënimet dhe cilësimet. Ky veprim nuk mund të zhbëhet.\n\nKopjet në kopjet rezervë të faqes fshihen ndërsa kopjet rezervë skadojnë, brenda {days} ditësh.\n\nMund të krijoni një llogari të re në çdo kohë.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "një aplikacion vërtetimi",
+    "passkey": "çelësi i hyrjes “{name}”"
+  },
+  "MFA_ADDED": {
+    "subject": "Një hap identifikimi u shtua në llogarinë tuaj në Glazecalc",
+    "text": "Kjo sapo u shtua në llogarinë e Glazecalc {account} si hap i dytë për identifikim: {method}.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Mbajini kodet e rikuperimit në një vend të sigurt. Nëse jo, dikush mund ta dijë fjalëkalimin tuaj: rivendoseni menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Identifikimi me dy hapa në llogarinë tuaj në Glazecalc do të çaktivizohet",
+    "text": "Dikush kërkoi që identifikimi me dy hapa të çaktivizohet në llogarinë e Glazecalc {account}, sepse çdo aplikacion vërtetimi, çelës hyrjeje dhe kod rikuperimi për të kishte humbur.\n\nIdentifikimi me dy hapa do të çaktivizohet më {date}, përveç nëse shkruani te privacy@glazecalcapp.com para asaj date. Pas kësaj, në llogari mund të identifikoheni vetëm me fjalëkalimin e saj.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Nëse jo, shkruani tani te privacy@glazecalcapp.com dhe rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Identifikimi me dy hapa u çaktivizua në llogarinë tuaj në Glazecalc",
+    "text": "Identifikimi me dy hapa sapo u çaktivizua në llogarinë e Glazecalc {account}: çdo aplikacion vërtetimi, çelës hyrjeje dhe kod rikuperimi u hoq dhe çdo pajisje e identifikuar u çidentifikua. Identifikimi tani kërkon vetëm fjalëkalimin.\n\nMund ta aktivizoni përsëri identifikimin me dy hapa në faqen e llogarisë suaj. Nëse nuk e kërkuat këtë, rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Një hap identifikimi u hoq nga llogaria juaj në Glazecalc",
+    "text": "Ky sapo u hoq nga llogaria e Glazecalc {account} si hap i dytë për identifikim: {method}. Nëse ishte i fundit, identifikimi tani kërkon vetëm fjalëkalimin.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Nëse jo, rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Një mënyrë e re identifikimi u shtua në llogarinë tuaj në Glazecalc",
+    "text": "Tani mund të identifikoheni në llogarinë e Glazecalc {account} me {provider}.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Nëse jo, shkëputeni në faqen e llogarisë te {page} dhe rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Një mënyrë identifikimi u hoq nga llogaria juaj në Glazecalc",
+    "text": "{provider} u shkëput nga llogaria e Glazecalc {account} dhe nuk mund të përdoret më për t’u identifikuar në të.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Nëse jo, dikush mund të jetë i identifikuar në llogarinë tuaj: rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Kode të reja rikuperimi për llogarinë tuaj në Glazecalc",
+    "text": "Kode të reja rikuperimi sapo u krijuan për llogarinë e Glazecalc {account}. Kodet e vjetra nuk funksionojnë më.\n\nNëse kjo ishit ju, ruajini kodet e reja në një vend të sigurt. Nëse jo, rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Një kod rikuperimi u përdor në llogarinë tuaj në Glazecalc",
+    "text": "Një nga kodet e rikuperimit për llogarinë e Glazecalc {account} sapo u përdor, kështu që nuk do të funksionojë më. Kode të papërdorura të mbetura: {left}. Mund të krijoni kode të reja në faqen e llogarisë suaj: {page}\n\nNëse kjo nuk ishit ju, dikush mund të ketë fjalëkalimin dhe kodet tuaja: rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Rivendosni fjalëkalimin tuaj në Glazecalc",
+    "text": "Dikush (shpresojmë ju) kërkoi të rivendosë fjalëkalimin për llogarinë e Glazecalc {account}.\n\nPër të zgjedhur një fjalëkalim të ri, hapni këtë lidhje brenda {minutes} minutash:\n\n{link}\n\nLidhja funksionon një herë. Nëse nuk e kërkuat këtë, shpërfilleni këtë email; fjalëkalimi juaj mbetet i njëjtë.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Fjalëkalimi juaj në Glazecalc u ndryshua",
+    "opening": "Fjalëkalimi për llogarinë në Glazecalc {account} sapo u rivendos dhe çdo pajisje që ishte e identifikuar u çidentifikua.\n\n",
+    "stopped": "Në rast se dikush tjetër kishte fjalëkalimin e vjetër, rivendosja ndaloi edhe këto:\n\n",
+    "tokens": "- Çelësat e qasjes dhe aplikacionet e lidhura që mund të arrinin punën tuaj të ruajtur ({count}). Nëse ju duhet ende një, krijoni një çelës të ri në faqen e llogarisë te {page}\n",
+    "providers": "- Identifikimi me {providers}, të cilin mund ta lidhni përsëri në faqen e llogarisë te {page}\n",
+    "shareLinks": "- Lidhjet që kishit krijuar për të ndarë receta. Mund të krijoni lidhje të reja nga secila recetë.\n",
+    "closing": "\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Nëse jo, rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Dikush futi fjalëkalimin tuaj në Glazecalc, por nuk e përfundoi identifikimin",
+    "text": "Dikush futi fjalëkalimin e saktë për llogarinë e Glazecalc {account}, por nuk e përfundoi hapin e dytë të identifikimit. Hapi juaj i dytë e mbajti jashtë.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Nëse jo, dikush e di fjalëkalimin tuaj: ndryshojeni menjëherë. Mund ta rivendosni te {forgot}\n\nPas 10 kodesh të gabuara nga një aplikacion vërtetimi, kodet refuzohen për një orë; pas 10 të tjerash, për një ditë; dhe pastaj për një javë çdo herë. Një çelës hyrjeje ose kod rikuperimi funksionon ende kur kodet refuzohen. Rivendosja e fjalëkalimit me email e lë jashtë atë person: çdo identifikim që ka nisur përfundon, fjalëkalimi që di nuk punon më dhe kodet punojnë përsëri.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Një çelës qasjeje për llogarinë tuaj në Glazecalc skadon së shpejti",
+    "text": "Çelësi i qasjes me emrin “{name}” në llogarinë e Glazecalc {account} pushon së funksionuari më {date}.\n\nNëse e përdorni ende, krijoni një çelës të ri para asaj date te {page} dhe jepjani asistentit ose skriptit tuaj në vend të të vjetrit. Nëse nuk e përdorni më, nuk ka asgjë për të bërë.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Një çelës i ri qasjeje për llogarinë tuaj në Glazecalc",
+    "text": "Një çelës qasjeje me emrin “{name}” sapo u krijua për llogarinë e Glazecalc {account}. Ai mund të lexojë recetat, materialet, shënimet dhe regjistrat e pjekjes të ruajtura në llogari deri më {date}.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Mund t’i shihni dhe t’i revokoni çelësat tuaj te {page}\n\nNëse jo, revokojeni atje dhe rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Një çelës i ri qasjeje që mund të ndryshojë regjistrimet tuaja në Glazecalc",
+    "text": "Një çelës qasjeje me emrin “{name}” sapo u krijua për llogarinë e Glazecalc {account}. Ai mund të lexojë dhe të ndryshojë recetat, materialet, shënimet dhe regjistrat e pjekjes të ruajtura në llogari, dhe t’i zhvendosë në Kosh, deri më {date}. Çdo ndryshim që bën e ruan regjistrimin ashtu siç ishte, kështu që mund ta zhbëni në uebsajt.\n\nNëse kjo ishit ju, nuk ka asgjë tjetër për të bërë. Mund t’i shihni dhe t’i revokoni çelësat tuaj te {page}\n\nNëse jo, revokojeni atje dhe rivendosni fjalëkalimin menjëherë te {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Konfirmoni emailin tuaj për Glazecalc",
+    "text": "Dikush (shpresojmë ju) krijoi një llogari në Glazecalc me adresën {account}.\n\nPër të konfirmuar se kjo adresë është juaja, hapni këtë lidhje brenda {hours} orësh:\n\n{link}\n\nLidhja funksionon një herë. Nëse nuk krijuat llogari, shpërfilleni këtë email; asgjë tjetër nuk do t’ju dërgohet nëse nuk e kërkoni.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

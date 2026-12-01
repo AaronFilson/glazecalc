@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Ũtongoria ũyũ wonanio nĩ ũndũ wa gũcina nginya cone, ta ũrĩa kũbangĩtwo thĩinĩ wa Mĩbango.",
+    "temperature": "Ũtongoria ũyũ wonanio nĩ ũndũ wa gũcina na ũrugarĩ, ta ũrĩa kũbangĩtwo thĩinĩ wa Mĩbango.",
+    "showTemperature": "Onania nĩ ũndũ wa gũcina na ũrugarĩ",
+    "showCones": "Onania nĩ ũndũ wa gũcina nginya cone",
+    "sk": "Ũtongoria ũyũ wonanio nĩ ũndũ wa gũcina nginya cone cia SK (JIS R 8101), ta ũrĩa kũbangĩtwo thĩinĩ wa Mĩbango.",
+    "showSk": "Onania nĩ ũndũ wa gũcina nginya cone cia SK (JIS R 8101)",
+    "showOrton": "Onania nĩ ũndũ wa gũcina nginya cone cia Orton"
+  },
+  "notTranslated": "Ũtongoria ũyũ ndũrĩ wataũrwo, kwoguo wonanio na Kĩngeretha.",
+  "sectionInEnglish": "Gĩcunjĩ gĩkĩ nĩkĩagarũrirwo kuuma rĩrĩa gĩataũrirwo, kwoguo kĩronanio na Kĩngeretha nginya ũtaũri wakĩo ũcokererwo.",
+  "list": {
+    "title": "Ũtongoria",
+    "lead": "Ũtongoria wa rũthiomi rũhũthũ harĩ oombi eerũ: kuuma ũrĩa glaze ĩrĩ nginya kũmĩcina, na kũiga o mũndũ na ũgitĩri njĩra-inĩ.",
+    "note": "Ũtongoria ũyũ ũcokanĩrĩria maũndũ marĩa athondeki, mĩbango ya ũgitĩri na oombi arĩa marĩ na ũmenyi mandĩkaga, hamwe na ihumo mũico wa o ũmwe. Nĩ kĩambĩrĩria, ti ithenya rĩa maratacĩ ma ũhoro wa ũgitĩri (SDS) ma indo ciaku, ĩbũku rĩa kiln yaku kana mawatho ma kũu.",
+    "glazingBasics": {
+      "title": "Mĩthingi ya glaze",
+      "text": "Ũrĩa glaze ĩrĩ, ũrĩa ĩnũhaga, na o kiugo ũgaacemania nakĩo recipe-inĩ kana ikũnia-inĩ, gĩtaarĩirio."
+    },
+    "makingAGlaze": {
+      "title": "Ũrĩa glaze ĩthondekagwo",
+      "text": "Kũgũra, kũiga, gũthima, gũtukanĩria na gũcunga glaze, ũcoke ũmĩgerie na wĩge rekodi."
+    },
+    "safeMixing": {
+      "title": "Kũtukanĩria na ũgitĩri na rĩera rĩega",
+      "text": "Rũkũngũ, respirator, gũtheria, indo iria irabatara ũmenyereri mũnene, na kũruta ndogo ya kiln."
+    },
+    "homeSafety": {
+      "title": "Ndũkahe famĩrĩ yaku thumu",
+      "text": "Ũũmbi mũciĩ hamwe na ciana na nyamũ cia mũciĩ: kũiga indo, rũkũngũ, kiln, na ũrĩa ũngĩka kĩndũ kĩngĩmerio."
+    },
+    "firing": {
+      "title": "Gũcina kiln ya mũthingi",
+      "text": "Cone, kiln sitter na thwitĩ cia moko, hamwe na mĩtaratara ya gũcina bisque na glaze."
+    },
+    "learnWithJohnBritt": {
+      "title": "Wĩrute na kozi ya tũhũ ya glaze ya John Britt",
+      "text": "Kozi yake ya video ya tũhũ thĩinĩ wa YouTube, gĩcunjĩ gwa gĩcunjĩ, hamwe na ũtongoria witũ wa gũthoma na maũndũ ma kũgeria thĩinĩ wa Glazecalc. Na Kĩngeretha."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Kũrutana ũtari wa glaze",
+      "text": "Ithomo 6 cia kĩrathi kana gĩkundi gĩa gũthoma, kuuma tũgeria twa triangle nginya fomula ya ũmwe ĩrutĩtwo na mĩena yerĩ, hamwe na maratacĩ ma gũcaba."
+    }
+  },
+  "more": "Ũtongoria makĩria",
+  "related": {
+    "heading": "Maratacĩ ma kũroria",
+    "cones": {
+      "title": "Karatacĩ ka cone",
+      "text": "Cone cia Orton na SK hamwe na ũrugarĩ wacio thĩinĩ wa °C na °F, na kũrĩa o namba yumĩte."
+    },
+    "materials": {
+      "title": "Indo cia gĩthimi",
+      "text": "O kĩndũ thĩinĩ wa kĩgĩna hamwe na ũthuthuria wakĩo wa oxide, ũrĩa kĩreheaga fomula-inĩ ya ũmwe na mogwati."
+    },
+    "famous": {
+      "title": "Glaze iria ciũĩkaine",
+      "text": "Glaze ciũĩkaine thĩ yothe, o ĩmwe kuuma indo ciayo cia kĩndũire cia kũu, hamwe na fomula yayo ya ũmwe na njĩra ya kũmĩthondeka na indo iria ciendagio kũrĩa ũrĩ."
+    }
+  },
+  "contents": "Karatacĩ-inĩ gaka",
+  "poison": {
+    "numbersFor": "Namba cia",
+    "choose": "Thũũra bũrũri kana gĩcigo gĩaku",
+    "label": "Ũrĩa ũngĩhũrĩra thimũ thĩinĩ wa {region}",
+    "caption": "Ũrĩa ũngĩhũrĩra thimũ thĩinĩ wa {region} (namba ciarorirwo {date})",
+    "for": "Kwa",
+    "call": "Hũra",
+    "notes": "Mathaa na mandĩko",
+    "emergency": "Ũgwati wa na ihenya: mũndũ atekũũĩ, atarahũhia, kana akĩgũa na gũthũũgũna",
+    "poisonAdvice": "{who, select, children {Ũtaaro wa thumu: {name} (ciana tu)} other {Ũtaaro wa thumu: {name}}}",
+    "or": "kana {number}",
+    "orCall": "kana <link>{number}</link>",
+    "online": "Online: <link>{name}</link>.",
+    "poisonAdviceNone": "Ũtaaro wa thumu",
+    "noLine": "Tũtiahota gwĩtĩkĩria laini ya thumu ya mũingĩ gũkũ. Hũrĩra ndagĩtarĩ waku, kana namba ya ũgwati wa na ihenya angĩkorwo nĩ ya mĩtũkĩ.",
+    "medicalAdvice": "Ũtaaro wa ũrigiti: {name}",
+    "animals": "Nyamũ: {name}",
+    "animalsNone": "Nyamũ",
+    "vet": "Hũrĩra ndagĩtarĩ wa nyamũ.",
+    "checkedOn": "Yarorirwo mũthenya wa:",
+    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone ũrĩa ũngĩhũrĩra thimũ kuo.",
+    "ministry": "Karatacĩ ka rũhonge rwa ũgima wa mwĩrĩ: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz o imperial pint ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Ndũka thĩinĩ wa",
+    "label": "Ndũka thĩinĩ wa {region}",
+    "caption": "Ndũka imwe iria ciendagia indo cia mũthingi cia glaze thĩinĩ wa {region} (ciarorirwo {date})",
+    "nearbyCaption": "Ndũka cia kũndũ kũngĩ iria ciugaga nĩitũmaga nginya {region} (ciarorirwo {date})",
+    "shop": "Ndũka",
+    "sells": "Yendagia",
+    "packs": "Mĩfuko yonekete",
+    "seen": "Indo cionekete, na marĩĩtwa ma ndũka ĩyo",
+    "what": {
+      "materials": "indo cia mũthingi cia glaze",
+      "frits": "frit",
+      "oxides": "oxide",
+      "stains": "stain",
+      "clays": "rĩũmba",
+      "glazes": "glaze cihaarĩirie",
+      "kilns": "kiln"
+    },
+    "none": "Tũtionire ndũka o na ĩmwe ĩrendia indo cia mũthingi cia glaze thĩinĩ wa {region}.",
+    "unknown": "Tũtirĩ twacaria ndũka thĩinĩ wa {region}.",
+    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone ndũka cia kuo."
+  },
+  "silica": {
+    "limitIn": "Mũhaka thĩinĩ wa",
+    "label": "Mũhaka wa silica thĩinĩ wa {region}",
+    "caption": "Mũhaka wa handũ ha wĩra harĩ silica ya kristali ĩrĩa ĩtonyaga mahũri-inĩ thĩinĩ wa {region}, ũigananĩria wa mathaa 8 (yarorirwo {date})",
+    "captionControl": "Gĩthimi kĩa silica ya kristali ĩrĩa ĩtonyaga mahũri-inĩ rĩera-inĩ rĩa handũ ha wĩra thĩinĩ wa {region} (yarorirwo {date})",
+    "both": "Quartz na cristobalite",
+    "freeSilica": "Silica ĩrĩ yoka",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Kĩgero gĩa gwĩka ũndũ",
+    "formula": "Ũingĩ wa kũhĩngĩca, harĩa Q nĩ silica ĩrĩ yoka rũkũngũ-inĩ, thĩinĩ wa %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Mũhaka wa quartz ĩtonyaga mahũri-inĩ, harĩa Q nĩ silica (SiO₂) rũkũngũ-inĩ, thĩinĩ wa %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, harĩ rũkũngũ rũrĩa ruothe rũrĩ quartz",
+    "cristobaliteAll": "Cristobalite, harĩ rũkũngũ rũrĩa ruothe rũrĩ cristobalite",
+    "allFree": "Ũingĩ wa kũhĩngĩca harĩ rũkũngũ rũrĩa ruothe rũrĩ silica ĩrĩ yoka",
+    "bandFromTo": "Rũkũngũ rũrĩ na {from}% nginya {to}% silica ĩrĩ yoka (SiO₂)",
+    "bandOverTo": "Rũkũngũ rũrĩ na makĩria ma {from}% na nginya {to}% silica ĩrĩ yoka",
+    "bandAbove": "Rũkũngũ rũrĩ na makĩria ma {from}% silica ĩrĩ yoka",
+    "untilDate": "Nginya {date}",
+    "fromDate": "Kuuma {date}",
+    "beforeFormula": "Mũhaka wa rũkũngũ rũtonyaga mahũri-inĩ, harĩa Q nĩ silica ya kristali thĩinĩ waruo, thĩinĩ wa %",
+    "beforeAll": "Harĩ rũkũngũ rũrĩa ruothe rũrĩ silica ya kristali",
+    "recommended": "Ĩtarĩtwo nĩ {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Mũhaka wa kũrũmĩrĩrwo nĩ watho.",
+      "indicative": "Mũhaka wa kuonia njĩra: namba ya ũtongoria, ti mũhaka wa watho.",
+      "assessment": "Gĩthimi gĩa gũthima, ti mũhaka wa kũrũmĩrĩrwo nĩ watho.",
+      "control": "Ũingĩ wa kũhĩngĩca (管理濃度): gĩthimi gĩa gũtuĩra rĩera rĩa handũ ha wĩra kuuma ithimi-inĩ cia kuo, ti mũhaka wa kĩrĩa mũndũ ũmwe ahũhagia."
+    },
+    "setBy": "Ũbangĩtwo nĩ <link>{law}</link>.",
+    "from": "Nĩũrũmĩrĩrwo kuuma {date}.",
+    "beforeSetBy": "Nginya hĩndĩ ĩyo, mũhaka ũbangĩtwo nĩ <link>{law}</link>.",
+    "lowerThanEu": "Nĩ mũnini gũkĩra mũhaka wa watho wa EU wa {value} mg/m³.",
+    "sameAsEu": "Ũiganaine na mũhaka wa watho wa EU.",
+    "recommendedBy": "{abbr} ({by}) ĩtaaraga namba ĩno thĩinĩ wa <link>{title}</link> yayo. Ti watho.",
+    "respirators": "Mask cia rũkũngũ gũkũ ciendagio na gĩkundi: {everyday} harĩ rũkũngũ rwa glaze, kana {higher} harĩ ũgitĩri mũnene makĩria (<link>ikundi cia kĩwatho</link>).",
+    "unknown": "Tũtiahota gwĩtĩkĩria mũhaka wa bũrũri thĩinĩ wa {region}. Mũhaka wa watho wa EU wa {value} mg/m³ nĩũrũmĩrĩrwo o bũrũri-inĩ ũrĩ gĩcunjĩ-inĩ.",
+    "noData": "Tũtirĩ twetĩkĩria mũhaka thĩinĩ wa {region}.",
+    "statesLabel": "Mĩhaka ĩbangĩtwo nĩ icigo nene thĩinĩ wa {region}",
+    "statesCaption": "Mĩhaka ĩrĩa icigo imwe nene ciabangire harĩ rũkũngũ rũrĩ na quartz, harĩa Q nĩ quartz rũkũngũ-inĩ, thĩinĩ wa %. Twaathomire o thĩinĩ wa kopi iria ciacabirwo nĩ andũ angĩ, kwoguo itirĩ cietĩkĩrio (ciarorirwo {date}).",
+    "state": "Gĩcigo kĩnene",
+    "respirableDust": "Rũkũngũ rũtonyaga mahũri-inĩ",
+    "totalDust": "Rũkũngũ ruothe",
+    "cutOff": "Nĩrũtinĩtio kopi-inĩ ĩrĩa twathomire",
+    "stateSetBy": "{area}: ũbangĩtwo nĩ <link>{law}</link>.",
+    "agency": "Rũhonge rwa bũrũri rwa ũgitĩri wĩra-inĩ: <link>{name}</link>.",
+    "agencySilica": "<link>Karatacĩ kayo ka silica</link>.",
+    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone mũhaka wakĩo."
+  },
+  "food": {
+    "rulesIn": "Mawatho thĩinĩ wa",
+    "label": "Mĩhaka ya indo cia rĩũmba thĩinĩ wa {region}",
+    "caption": "Kĩrĩa kĩndũ kĩhĩĩte kĩngĩruta thĩinĩ wa gĩthimi kĩa watho, thĩinĩ wa {region} (yarorirwo {date})",
+    "article": "Mũthemba wa kĩndũ",
+    "lead": "Lead",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Indo iria itangĩiyũrio, kana itarĩ ndĩkũ gũkĩra 25 mm",
+      "fillable": "Indo ingĩ iria cingĩiyũrio",
+      "cooking": "Indo cia kũruga cia mũigana o wothe, na indo cia kũbanga na kũiga iria ikĩrĩtie 3 L",
+      "rimBand": "Mũromo wa kĩndũ gĩa kũnyuĩrwo: mũhari wa 2 cm, thĩinĩ na nja",
+      "rimArticle": "Mũromo wa kĩndũ gĩa kũnyuĩrwo: mũhari wa 20 mm nja wa mũthia wa igũrũ, o kĩndũ",
+      "flatware": "Thanĩ (flatware), itarĩ ndĩkũ gũkĩra 25 mm",
+      "smallHollow": "Indo ndĩkũ nini (small hollowware), rungu rwa 1.1 L, tiga ikombe na magĩ",
+      "cups": "Ikombe na magĩ",
+      "largeHollow": "Indo ndĩkũ nene (large hollowware), 1.1 L kana makĩria, tiga mbirika",
+      "pitchers": "Mbirika",
+      "auSmall": "Ikombe, magĩ, mbirika, mbakũri, mĩgĩko ya cai na indo ingĩ cia metha rungu rwa 1100 mL",
+      "auLarge": "O ũguo, 1100 mL kana makĩria",
+      "auPlates": "Thanĩ, tũthanĩ na indo ingĩ cia metha ihaana uguo",
+      "auCooking": "Indo cia kũruga",
+      "jpFlat": "Indo iria itangĩiyũrio, kana itakinyĩtie 2.5 cm kũrĩka",
+      "jpSmall": "Indo ingĩ rungu rwa 1.1 L, itarĩ cia kũruga",
+      "jpLarge": "Indo ingĩ kuuma 1.1 L nginya rungu rwa 3 L, itarĩ cia kũruga",
+      "jpStorage": "Indo ingĩ cia 3 L kana makĩria, itarĩ cia kũruga",
+      "jpCooking": "Indo cia kũruga, ndĩkũ 2.5 cm kana makĩria",
+      "krFlat": "Indo iria itangĩiyũrio, kana itakinyĩtie 2.5 cm kũrĩka",
+      "krSmall": "Indo ingĩ iria cingĩiyũrio, rungu rwa 1.1 L",
+      "krMedium": "Indo ingĩ iria cingĩiyũrio, kuuma 1.1 L nginya rungu rwa 3 L",
+      "krStorage": "Indo ingĩ iria cingĩiyũrio, 3 L kana makĩria",
+      "krCooking": "Indo cia kũruga, cia kũhĩhia irio",
+      "twFlat": "Indo iria itangĩiyũrio, kana itakĩrĩtie 2.5 cm kũrĩka",
+      "twSmall": "Indo ndĩkũ makĩria ma 2.5 cm, nginya 1.1 L",
+      "twLarge": "Indo ndĩkũ makĩria ma 2.5 cm, ikĩrĩtie 1.1 L",
+      "myFlat": "Thanĩ (flatware)",
+      "mySmall": "Indo ndĩkũ nini (small hollowware)",
+      "myLarge": "Indo ndĩkũ nene (large hollowware)",
+      "myCooking": "Indo cia kũruga",
+      "idFlat": "Indo itakĩrĩtie 25 mm kũrĩka thĩinĩ",
+      "idSmall": "Indo ndĩkũ makĩria ma 25 mm thĩinĩ, rungu rwa 1100 mL",
+      "idLarge": "Indo ndĩkũ makĩria ma 25 mm thĩinĩ, 1100 mL kana makĩria",
+      "thFlat": "Indo itakĩrĩtie 25 mm kũrĩka",
+      "thSmall": "Indo ndĩkũ makĩria ma 25 mm, rungu rwa 1.1 L",
+      "thLarge": "Indo ndĩkũ makĩria ma 25 mm, 1.1 L kana makĩria",
+      "thInfant": "Indo cia irio cia tũkenge nginya mĩeri 12",
+      "thCooking": "Indo cia kũruga, ithondeketwo cia gũtiirĩrĩra ũrugarĩ wa kũruga",
+      "vnFlat": "Indo itarĩ ndĩkũ mũno, cia kũiga kana kũruga irio",
+      "vnSmall": "Indo ndĩkũ cia kũiga irio, rungu rwa 1100 mL",
+      "vnMedium": "Indo ndĩkũ cia kũiga irio, kuuma 1100 mL nginya rungu rwa 3000 mL",
+      "vnStorage": "Indo ndĩkũ cia kũiga irio, 3000 mL kana makĩria",
+      "vnCooking": "Indo ndĩkũ cia kũruga",
+      "vnCups": "Ikombe na tũmbakũri tũnini",
+      "cnFlat": "Thanĩ (flat ware), ndĩkũ 25 mm kana nini",
+      "cnSmall": "Indo ndĩkũ nini (small hollow ware), rungu rwa 1.1 L, tiga ikombe",
+      "cnLarge": "Indo ndĩkũ nene (large hollow ware), kuuma 1.1 L nginya rungu rwa 3 L",
+      "cnStorage": "Nyũngũ cia kũiga, 3 L kana makĩria",
+      "cnCups": "Ikombe, cia maaĩ kana indo cia kũnyua",
+      "cnCooking": "Indo cia kũruga, cia kũhĩhia irio",
+      "eaeuLarge": "Indo ndĩkũ nene (large hollowware), 1.1 L kana makĩria",
+      "eaeuStorage": "Indo ndĩkũ cia kũiga"
+    },
+    "judged": {
+      "average": "ũigananĩria wa indo 6",
+      "each": "o ĩmwe ya 6",
+      "averageOf": "ũigananĩria wa indo {count}",
+      "eachOf": "o ĩmwe ya {count}"
+    },
+    "euRules": "Mawatho ma EU nĩmarũmĩrĩrwo gũkũ.",
+    "law": "Ũbangĩtwo nĩ <link>{law}</link>.",
+    "inForce": "Wĩra-inĩ kuuma {date}.",
+    "atMost": "Kĩndũ kĩhĩtũkaga angĩkorwo gĩtiraruta makĩria ma mũhaka: watho wugaga “gũtakĩrĩtie”.",
+    "ppm": "ppm haha nĩ miligramu o lita ya maaĩ ma gĩthimi (mg/L).",
+    "unknown": "Tũtirĩ twetĩkĩria mawatho thĩinĩ wa {region}.",
+    "none": "Gũtirĩ watho thĩinĩ wa {region} ũbangaga mĩhaka ya lead na cadmium ĩrĩa kĩndũ kĩhĩĩte kĩngĩruta (yarorirwo {date}).",
+    "noneSource": "Kĩhumo: <link>{law}</link>.",
+    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone mawatho makĩo."
+  },
+  "equivalents": {
+    "buyingIn": "Kũgũra thĩinĩ wa",
+    "label": "{library, select, US {Indo ciringaine iria ciendagio US} UK {Indo ciringaine iria ciendagio UK} EU {Indo ciringaine iria ciendagio EU} JP {Indo ciringaine iria ciendagio Japan} other {Indo ciringaine iria ciendagio Australia na New Zealand}}",
+    "caption": "{library, select, US {Indo iria itendagio US, o ĩmwe na ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio kuo} UK {Indo iria itendagio UK, o ĩmwe na ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio kuo} EU {Indo iria itendagio EU, o ĩmwe na ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio kuo} JP {Indo iria itendagio Japan, o ĩmwe na ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio kuo} other {Indo iria itendagio Australia na New Zealand, o ĩmwe na ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio kuo}}",
+    "material": "Recipe-inĩ",
+    "soldIn": "Ciendagio thĩinĩ wa",
+    "closest": "{library, select, US {Ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio US} UK {Ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio UK} EU {Ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio EU} JP {Ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio Japan} other {Ĩrĩa ĩkuhĩrĩirie makĩria ĩrendio Australia na New Zealand}}",
+    "apart": "ĩtigithũkanĩte na {grams} g o 100 g",
+    "noneClose": "Gũtirĩ kĩndũ thĩinĩ wa 15 g o 100 g: ringithania kũgerera chemistry.",
+    "loading": "Nĩĩrahura kĩgĩna…",
+    "failed": "Kĩgĩna gĩtiahũrĩkire. Geria rĩngĩ thutha.",
+    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone kĩrĩa kĩendagio kuo."
+  },
+  "stull": {
+    "title": "Karatacĩ ka Stull: silica kũringana na alumina fomula-inĩ ya ũmwe",
+    "regions": {
+      "unfused": "ĩtanũhĩte",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "ĩkũmũka",
+      "underfired": "ĩtahĩĩte wega",
+      "crazed": "ĩrĩ na mĩatũka mĩnini"
+    },
+    "keyBright": "Mũhari wa tũbũti: harĩa glaze cia Stull ciakũmũkaga makĩria.",
+    "keyCrazed": "Mĩhari mĩgarũrũku: harĩa ciagĩire mĩatũka mĩnini.",
+    "note": "Ũtongoria, ti ũrathi. R. T. Stull (Transactions of the American Ceramic Society, 1912) aacinire hakuhĩ cone 11 na flux itanyitithĩtio harĩ 0.3 K₂O na 0.7 CaO; flux ingĩ na gũcina kũngĩ nĩkũgarũraga icigo, na glaze ĩrĩa ĩrĩ matte o tondũ ndĩahĩĩte wega no yonanie ta ĩkũmũka. Icigo nĩ o ta ũrĩa Glazy ĩcicoraga.",
+    "inGuide": "Silica (SiO₂) kũrũngara, kuuma hakuhĩ 1 nginya 7, na alumina (Al₂O₃) kwambata, kuuma 0 nginya 1, cierĩ kuuma fomula-inĩ ya ũmwe. Tũmĩcunjĩ tũtambũrũkaga kuuma mwena wa ũmotho: ĩtanũhĩte igũrũ mwena wa ũmotho, ũcoke matte, ũcoke semi-matte. Handũ hatarĩ rangi mwena wa ũrĩo wacio nĩ hakũmũka, na mũhari wa tũbũti thĩinĩ waho nĩ harĩa glaze cia Stull ciakũmũkaga makĩria. Ĩtahĩĩte wega ĩrĩ thĩ mwena wa ũrĩo, na alumina nini na silica nyingĩ. Mĩhari mĩgarũrũku, thĩ karatacĩ-inĩ na mwena wakĩo wa ũmotho, nĩ harĩa tũgeria twake twagĩire mĩatũka mĩnini."
+  }
+}

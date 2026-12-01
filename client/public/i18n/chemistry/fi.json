@@ -19,5 +19,11 @@
   "bad-formula": "Kaavaa {formula} ei voitu tulkita",
   "analysis-total": "Raaka-aineen {material} analyysin summa on {total} % polttohäviö mukaan lukien; odotettiin noin 100 %.",
   "stored-equivalent": "Raaka-aineen {material} tallennettu ekvivalenttipaino ei vastaa sen kaavaa ja polttohäviötä; sen sijaan käytettiin kaavaa ja polttohäviötä.",
-  "trace-flux": "Reseptissä on sulattajaoksideja vain hivenen, joten Segerin kaava (UMF) ei ole mielekäs."
+  "trace-flux": "Reseptissä on sulattajaoksideja vain hivenen, joten Segerin kaava (UMF) ei ole mielekäs.",
+  "body-expansion-quartz": "Laajeneminen ({expansion} × 10⁻⁶/°C) laskee jokaisen oksidin lasiksi. Savimassa säilyttää osan piidioksidistaan kvartsina ja voi muodostaa kristobaliittia, jotka laajenevat paljon enemmän, joten sen todellinen laajeneminen on suurempi: vertaile massoja sen avulla, mutta testaa lasitteen ja massan yhteensopivuus.",
+  "body-unclassified-materials": "Luokittelemattomat raaka-aineet ({materials}) lasketaan epäplastisiksi, kunnes niille annetaan raaka-aineluokka.",
+  "body-porcelain-low-silica": "Posliinit, joissa on alle noin {min} % lisättyä piidioksidia ({silica} %), taipuvat aiheuttamaan lasitteiden säröilyä; testaa lasitteen ja massan yhteensopivuus.",
+  "body-drying-shrinkage-high": "Kuivumiskutistuma ({shrinkage} %) ylittää {max} %, missä halkeilun ja vääntyilyn riski kasvaa.",
+  "body-casting-plastic-range": "Plastisen saven osuus ({plastic} %) on tavallisen {low}–{high} % valusavialueen ulkopuolella.",
+  "body-casting-bentonite-high": "Turpoava plastisoija ({plasticizer} %) ylittää {max} %, mikä voi tehdä valusavesta tiksotrooppista ja hitaasti valuvaa."
 }

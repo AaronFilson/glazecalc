@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "W’adwuma nwoma",
+    "signedInAs": "Wokɔ mu sɛ {email}.",
+    "trying": "Woresɔ Glazecalc ahwɛ sɛ {name}. Fa recipe bi hyɛ aseɛ.",
+    "welcomeBack": "Kɔ so firi faako a wogyaeeɛ.",
+    "welcome": {
+      "heading": "Akwaaba ba Glazecalc",
+      "text": "W’adwuma nwoma ayɛ krado. Anammɔn pa a ɛdi kan: twerɛ glaze bi a wofra no dada, ne nneɛma ne dodow, na hwɛ ne unity formula.",
+      "firstRecipe": "Hyɛ wo recipe a ɛdi kan ase",
+      "confirmHeading": "Si w’email so dua",
+      "confirm": "Si w’email so dua: yɛasoma link akɔ {email}. Anammɔn-mmienu kɔ-mu hia no. W’<account>akawnt kratafa</account> bɛtumi asoma no bio.",
+      "confirmText": "Yɛasoma link akɔ {email}. Bue no na si so dua sɛ address no yɛ wo deɛ: anammɔn-mmienu kɔ-mu hia no. W’<account>akawnt kratafa</account> bɛtumi asoma no bio."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Recipe ahodoɔ",
+        "text": "Yɛ glaze firi nneɛma ne dodow mu, hwɛ ne unity formula, na sie."
+      },
+      "import": {
+        "title": "Fa recipe ahodoɔ gu ha",
+        "text": "Fa recipe ahodoɔ firi website, spreadsheet anaa nsɛm mu gu ha, hwɛ deɛ wɔakenkan, na sie wɔn."
+      },
+      "blends": {
+        "title": "Mfra ma test tiles",
+        "text": "Fra wo recipe ahodoɔ mmienu, mmiɛnsa anaa nnan gu test tiles a nɔma wɔ so mu, a deɛ wobɛkari ama biara ka ho."
+      },
+      "material": {
+        "title": "Nneɛma",
+        "text": "Fa w’ankasa nneɛma mono ka ho, firi chemical formula anaa ɔtɔnfoɔ nhwehwɛmu mu."
+      },
+      "additive": {
+        "title": "Nneɛma nka-ho ne ahosuo",
+        "text": "Kora colorants ne opacifiers a wode ka base glaze atifi."
+      },
+      "firing": {
+        "title": "Ogya-hye nkrataa",
+        "text": "Twerɛ berɛ, ɔhyew ne cones ma ogya-hye biara."
+      },
+      "notes": {
+        "title": "Nsɛm a woatwerɛ",
+        "text": "Kora sɔhwɛ mmuaeɛ ne biribi foforɔ biara a ɛho hia sɛ wokae."
+      },
+      "advice": {
+        "title": "Glaze ho afotusɛm",
+        "text": "Afotusɛm wɔ mfra, glaze fa-gu-so ne ogya-hye ho, ne w’ankasa afotusɛm."
+      },
+      "guides": {
+        "title": "Akwankyerɛ",
+        "text": "Firi deɛ glaze yɛ so kɔsi ne hye so, ne sɛdeɛ wobɛbɔ obiara ho ban wɔ kwan so."
+      },
+      "trash": {
+        "title": "Bola so",
+        "text": "San fa deɛ woyii firi mu wɔ nna 30 a atwam mu ba bio."
+      },
+      "account": {
+        "title": "Akawnt ne nhyehyɛeɛ",
+        "text": "Nhyehyɛeɛ, wo password, anammɔn-mmienu kɔ-mu, ne biribiara a wokora wɔ ha nkrataa a wobɛtwe."
+      }
+    },
+    "newHere": "Woyɛ foforɔ wɔ unity formulas mu? <advice>Afotusɛm kratafa</advice> kyerɛkyerɛ nnyinasoɔ no mu, na <about>yɛn ho nsɛm kratafa</about> kyerɛ sɛdeɛ Glazecalc yɛ adwuma."
+  },
+  "firing": {
+    "title": "Ogya-hye nkrataa",
+    "lead": "Twerɛ ogya-hye biara: berɛ, ɔhyew, cones ne kiln nsɛm.",
+    "newHeading": "Ogya-hye foforɔ",
+    "titleLabel": "Din",
+    "kiln": "Kiln",
+    "date": "Da",
+    "notes": "Nsɛm",
+    "fieldSelect": "Mmeaemmeae a wobɛtwerɛ",
+    "addField": "Fa baabi no ka ho",
+    "included": "Mmeaemmeae a ɛwɔ krataa yi mu",
+    "moveLeft": "Twe baabi no kɔ benkum",
+    "moveRight": "Twe baabi no kɔ nifa",
+    "removeField": "Yi baabi no firi mu",
+    "addRow": "Fa nsɛm-kwan foforɔ ka ogya-hye pono no ho",
+    "addRowWhy": "Fa baabi ka ho kane.",
+    "recordHeading": "Twerɛ ogya-hye no",
+    "rowActions": "Nsɛm-kwan ho adwuma",
+    "cell": "{field} nsɛm-kwan {row}",
+    "removeRow": "Yi nsɛm-kwan firi mu",
+    "save": "Sie",
+    "storedHeading": "M’ogya-hye a masie",
+    "noneSaved": "Biara nni hɔ ɛ. Ogya-hye a wɔasie bɛda adi wɔ ha.",
+    "storedIn": "Wɔhyee wɔ {kiln} mu wɔ {date}.",
+    "storedOn": "Wɔhyee wɔ {date}.",
+    "storedNotes": "Nsɛm: {notes}",
+    "titleMissing": "Ma ogya-hye no din.",
+    "fieldsMissing": "Fa anyɛ yie koraa no baabi baako a wobɛtwerɛ ka ho, te sɛ {example}.",
+    "chooseField": "Paw baabi a wobɛde aka ho, afei fa baabi no ka ho.",
+    "fetchFailed": "Mfomsoɔ bi baa ogya-hye nkrataa ho nsɛm no gye mu.",
+    "saved": "Ɛyɛɛ yie sɛ wɔde ogya-hye krataa no kɔɔ server no so.",
+    "saveFailed": "Mfomsoɔ: adesrɛdeɛ a ɛkɔɔ server no so no anyɛ adwuma.",
+    "recipesHeading": "Recipe ahodoɔ a wɔhyee wɔ mu",
+    "noRecipes": "Wɔnnya mmbataa recipe biara ho.",
+    "recipesFailed": "Antumi ammfa wo recipe ahodoɔ amma, enti wontumi mmata biara ho seesei.",
+    "pickRecipe": "Recipe bi a wɔhyee wɔ mu",
+    "linkRecipe": "Bata recipe no ho",
+    "unlink": "Twa bata no mu",
+    "unlinkRecipe": "Twa {title} bata mu",
+    "linkFailed": "Antumi ansie bata no."
+  },
+  "notes": {
+    "title": "Nsɛm a woatwerɛ",
+    "lead": "Biribi foforɔ biara a ɛho hia sɛ wokae wɔ wo glaze ahodoɔ ho.",
+    "newHeading": "Nsɛm foforɔ",
+    "titleLabel": "Din",
+    "content": "Nsɛm",
+    "save": "Sie",
+    "mineHeading": "Me nsɛm a masie",
+    "noneSaved": "Biara nni hɔ ɛ. Nsɛm a wɔasie bɛda adi wɔ ha.",
+    "titleMissing": "Ma nsɛm no din.",
+    "contentMissing": "Twerɛ nsɛm no.",
+    "untitled": "Nsɛm a ɛnni din",
+    "fetchFailed": "Mfomsoɔ bi baa nsɛm no gye mu.",
+    "saved": "Ɛyɛɛ yie sɛ wɔde nsɛm no kɔɔ server no so.",
+    "saveFailed": "Mfomsoɔ: adesrɛdeɛ a ɛkɔɔ server no so no anyɛ adwuma."
+  },
+  "trash": {
+    "title": "Bola so",
+    "lead": "Deɛ woyi firi mu (recipe ahodoɔ, nneɛma, nneɛma nka-ho, nsɛm, ogya-hye nkrataa ne afotusɛm) twɛn wɔ ha nna 30. San fa ba, anaa pepa no koraa.",
+    "listHeading": "Wɔ Bola so",
+    "none": "Bola so hɔ da mpan.",
+    "untitled": "Ɛnni din",
+    "kinds": {
+      "recipes": "Recipe",
+      "materials": "Adeɛ",
+      "additives": "Adeɛ nka-ho",
+      "notes": "Nsɛm",
+      "firing": "Ogya-hye krataa",
+      "advice": "Afotusɛm",
+      "other": "Krataa"
+    },
+    "removedOn": "Wɔyii wɔ {date}",
+    "goesOn": "Wɔbɛpepa no koraa wɔ {date}",
+    "byApp": "App a wɔabata ho na ɛyii firi mu",
+    "putBack": "San fa ba",
+    "putBackName": "San fa {name} ba",
+    "restored": "Wɔde “{name}” asan aba faako a na ɛwɔ kane.",
+    "restoredAlready": "Wɔde “{name}” asan aba dada.",
+    "restoreFailed": "Antumi amfa “{name}” amma bio. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "deleted": "Wɔapepa “{name}” koraa.",
+    "empty": "Yiyi Bola so no nyinaa",
+    "emptyQuestion": "Pepa {count, plural, one {krataa # no} other {nkrataa # nyinaa}} a ɛwɔ Bola so no koraa? Yei rentumi nsan mma bio.",
+    "emptyYes": "Aane, yiyi nyinaa",
+    "emptying": "Ɛreyiyi...",
+    "emptied": "Bola so hɔ da mpan.",
+    "emptyFailed": "Antumi anyiyi Bola so hɔ. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "fetchFailed": "Antumi ambue Bola so hɔ. Yɛsrɛ sɛ sɔ hwɛ bio."
+  }
+}

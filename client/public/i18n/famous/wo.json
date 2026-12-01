@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Yenn ci xët wii tekkiwuñu ko agul, kon mi ngi wone ci Angale.",
+  "index": {
+    "crumb": "Emay yu siiw",
+    "title": "Emay yu siiw",
+    "lead": "Emay yi ñu xam ci àdduna bi, kenn ku nekk jóge ci jumtukaayi cosaanu bérabam yi, ak formil bu bennam ak ab sumb bu ñu defaree jumtukaay yi ñuy jaay fu nga nekk.",
+    "listHeading": "Emay yi",
+    "more": "Yeneen emay ñu ngi ñëw: kenn ku nekk yokku na saa yu rësetam ak jumtukaayam yi wékkoo ci bu néewul ñetti fu mu jóge yu ñu jàng."
+  },
+  "glaze": {
+    "lead": "Emay bu siiw ({native}): rësetu cosaanam walla xooltu bi, lakkam, ak ab sumb bu ñu defaree jumtukaay yi ñuy jaay fu nga nekk.",
+    "aboutHeading": "Ci mbirum {name}",
+    "nativeName": "Turu cosaan",
+    "origin": "Fan",
+    "period": "Kañ",
+    "firing": "Lakk",
+    "cone": "cone {cone}",
+    "historyOnly": "Taariix rekk: emay bii defar nañu ko ak plon (Pb). Xooltuam wone nañu ko ni taariix, du ni ab rëset ngir jaxase. Sumb bi ci suuf beneen emay la, bu amul plon.",
+    "recipeHeading": "Rësetu cosaan bi",
+    "material": "Jumtukaay",
+    "amount": "Dayoo",
+    "unityHeading": "Formil bu benn",
+    "analysisHeading": "Xooltu bu njëkk",
+    "oxide": "Oksid",
+    "percent": "Diisaay %",
+    "useHeading": "Nattu ko",
+    "open": "Ubbi rëset bii",
+    "openLeadFree": "Ubbi sumb bu amul plon bi",
+    "leadFreeTitle": "Melokaanu {name}, bu amul plon",
+    "allLink": "Emay yu siiw yépp",
+    "safetyHeading": "Karange",
+    "safeMixing": "Jaxase bu wóor ak génnekaayu ngelaw",
+    "firingGuide": "Lakk ci ab fuur",
+    "makingGuide": "Naka lañuy defaree ab emay",
+    "sourcesHeading": "Fu mu jóge",
+    "link": "Ubbi",
+    "opened": "jàng na {date}"
+  },
+  "local": {
+    "heading": "Ak sa jumtukaayi bérab yi",
+    "leadFreeHeading": "Sumb bu amul plon",
+    "intro": "Formil bu benn bu rësetu cosaan bi, defarook jumtukaay yu ñu xam yi ñuy jaay fu ngay jëndee. Tànnal fu ngay jëndee ngir gis ko.",
+    "region": "Fu ngay jëndee jumtukaay yi",
+    "proposal": "Jumtukaayi xalaat bi boppam",
+    "pick": "Tànn…",
+    "untested": "Xayma nañu ko, nattu-lakkaguñu ko.",
+    "testFirst": "Lakk tuwóo nattu yi bala nga koy jëfandikoo ci benn ndaa, te nattu bérabu lekk ngir génn metal ci ndox.",
+    "untestedNote": "Xayma nañu ko, nattu-lakkaguñu ko: lakk tuwóo nattu yi bala jëfandikoo.",
+    "close": "Dafa jege formilu jubluwaay bi.",
+    "fair": "Dafa jege tuuti formilu jubluwaay bi.",
+    "poor": "Jumtukaay yii mënuñu jege formilu jubluwaay bi.",
+    "none": "Jumtukaay yi ñuy jaay fa mënuñu koo defar.",
+    "choose": "Tànnal fu ngay jëndee jumtukaay yi ngir gis ko defarook yi ñuy jaay fa."
+  },
+  "atmospheres": {
+    "oxidation": "oksidasiyoŋ",
+    "reduction": "reduksiyoŋ",
+    "neutral": "diggante",
+    "wood": "lakk ak matt",
+    "salt": "lakk ak xori",
+    "soda": "lakk ak soda"
+  }
+}

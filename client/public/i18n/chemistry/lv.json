@@ -19,5 +19,11 @@
   "bad-formula": "Neizdevās nolasīt formulu {formula}.",
   "analysis-total": "Izejvielas {material} analīzes summa kopā ar karsēšanas zudumiem ir {total}%, bet vajadzētu būt apmēram 100%.",
   "stored-equivalent": "Izejvielas {material} saglabātā ekvivalentmasa neatbilst tās formulai un karsēšanas zudumiem, tāpēc aprēķinā tās vietā izmantoti formula un karsēšanas zudumi.",
-  "trace-flux": "Receptē ir tikai kušņu oksīdu pēdas, tāpēc Zēgera formula (UMF) nav jēgpilna."
+  "trace-flux": "Receptē ir tikai kušņu oksīdu pēdas, tāpēc Zēgera formula (UMF) nav jēgpilna.",
+  "body-expansion-quartz": "Izplešanās ({expansion} × 10⁻⁶/°C) rēķina katru oksīdu kā stiklu. Keramikas masa daļu silīcija dioksīda saglabā kā kvarcu un var veidot kristobalītu, kas izplešas daudz vairāk, tāpēc tās faktiskā izplešanās ir lielāka: salīdziniet masas pēc šīs vērtības, bet pārbaudiet glazūras un masas saderību.",
+  "body-unclassified-materials": "Neklasificētie materiāli ({materials}) tiek uzskatīti par neplastiskiem, līdz tiem tiek piešķirta materiāla klase.",
+  "body-porcelain-low-silica": "Porcelāni, kuros pievienotā silīcija dioksīda ({silica}%) ir mazāk par aptuveni {min}%, mēdz izraisīt glazūras matplaisas; pārbaudiet glazūras un masas saderību.",
+  "body-drying-shrinkage-high": "Žūšanas rukums ({shrinkage}%) pārsniedz {max}%, kur pieaug plaisāšanas un deformācijas risks.",
+  "body-casting-plastic-range": "Plastiskā māla daļa ({plastic}%) ir ārpus ierastā {low}–{high}% liešanas šlikera diapazona.",
+  "body-casting-bentonite-high": "Briestošais plastifikators ({plasticizer}%) pārsniedz {max}%, kas liešanas šlikeru var padarīt tiksotropu un lēni nolejamu."
 }

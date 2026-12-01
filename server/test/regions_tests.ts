@@ -213,7 +213,8 @@ describe('region facts', () => {
     ...['EC', 'CO', 'CR', 'UY', 'PY', 'GT'],
     ...['UA', 'AM', 'IQ', 'SY'],
     ...['RU', 'KZ', 'UZ', 'TJ', 'AF'],
-    ...['ET', 'MG', 'CD', 'MM', 'KH', 'AZ']
+    ...['ET', 'MG', 'CD', 'MM', 'KH', 'AZ'],
+    ...['SN', 'ML', 'GN', 'HT', 'RS', 'AL', 'XK', 'ER', 'LS']
   ];
   const checkedLately = (fact: { checked: string; source?: string; url?: string }, label: string) => {
     expect(fact.source ?? fact.url, label).to.match(/^https:\/\//);
@@ -783,7 +784,8 @@ describe('Latin America and Africa, as added', () => {
     // Changed on purpose on 2026-11-08: Brazil lists Arte Brasil Cerâmica, Argentina Cezart Cerámica,
     // Arte y Fuego and Crecer Poles, Chile La Casa del Ceramista (the owner's browsing exports).
     // Changed on purpose on 2026-11-28 (round 15a): South Africa lists 'xh' (not live).
-    expect(hash).to.equal('648d006f6c2370ddc09c3b1549c573f195135efbd43b119e7347e2eb1191e848');
+    // Changed on purpose on 2026-11-30 (round 18 phase 0): ZA lists 'st', KE lists 'ki', GH lists 'ak'.
+    expect(hash).to.equal('8d586a0f92ba0c588fc8552bdc3d9d1b0aede9a8e897778fbb1940ce5ce03416');
   });
 
   it('are, with the earlier snapshots, every region', () => {
@@ -797,7 +799,8 @@ describe('Latin America and Africa, as added', () => {
       ...ROUND11_REGIONS,
       ...ROUND15B_REGIONS,
       ...ROUND16_REGIONS,
-      ...ROUND17_REGIONS
+      ...ROUND17_REGIONS,
+      ...ROUND18_REGIONS
     ]).to.eql([...regions.REGION_CODES]);
   });
 });
@@ -818,7 +821,8 @@ describe('round 11 regions, as added', () => {
     ]);
     const hash = crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex');
     // Changed on purpose on 2026-11-28 (round 15a): Rwanda lists 'rw' and Zimbabwe lists 'sn' (not live).
-    expect(hash).to.equal('112cf7ed4e0823df6f417fdfcba6164463fa71b815e965efbb5ffbdb8bf8c0a9');
+    // Changed on purpose on 2026-11-30 (round 18 phase 0): Uganda lists 'lg' (not live).
+    expect(hash).to.equal('8b6c1c02008531d9c0b05a4344897c37962bf30f28fc8bcb0f05b9b428df9634');
   });
 });
 
@@ -827,6 +831,9 @@ const ROUND16_REGIONS = ['RU', 'KZ', 'UZ', 'TJ', 'AF'];
 
 // Round 17 Phase 0's regions (docs/round-17-regions.md).
 const ROUND17_REGIONS = ['ET', 'MG', 'CD', 'MM', 'KH', 'AZ'];
+
+// Round 18 Phase 0's regions (docs/round-18-regions.md).
+const ROUND18_REGIONS = ['SN', 'ML', 'GN', 'HT', 'RS', 'AL', 'XK', 'ER', 'LS'];
 
 // Round 15b's regions (docs/round-15b-regions.md), frozen as added on 2026-11-29.
 const ROUND15B_REGIONS = ['UA', 'IL', 'AM', 'IQ', 'IR', 'SY'];
@@ -1965,9 +1972,9 @@ describe('Latin America and Africa', () => {
       ['BR', 'Brazil', ['pt-BR'], 'orton', 'BRL', 'americas'],
       ['AR', 'Argentina', ['es-419'], 'temperature', 'ARS', 'americas'],
       ['CL', 'Chile', ['es-419'], 'temperature', 'CLP', 'americas'],
-      ['ZA', 'South Africa', ['en', 'af', 'zu', 'xh'], 'orton', 'ZAR', 'africa'],
-      ['KE', 'Kenya', ['en', 'sw'], 'temperature', 'KES', 'africa'],
-      ['GH', 'Ghana', ['en'], 'temperature', 'GHS', 'africa']
+      ['ZA', 'South Africa', ['en', 'af', 'zu', 'xh', 'st'], 'orton', 'ZAR', 'africa'],
+      ['KE', 'Kenya', ['en', 'sw', 'ki'], 'temperature', 'KES', 'africa'],
+      ['GH', 'Ghana', ['en', 'ak'], 'temperature', 'GHS', 'africa']
     ] as Array<[string, string, string[], string, string, string]>) {
       expect(regions.regionFor(code), code).to.eql({
         code,
@@ -2102,7 +2109,7 @@ describe('round 11 regions', () => {
   it('fire by temperature in °C with the US library, each in its languages, currency and group', () => {
     for (const [code, name, languageList, currency, group] of [
       ['NG', 'Nigeria', ['en', 'ha', 'yo', 'ig'], 'NGN', 'africa'],
-      ['UG', 'Uganda', ['en', 'sw'], 'UGX', 'africa'],
+      ['UG', 'Uganda', ['en', 'sw', 'lg'], 'UGX', 'africa'],
       ['EC', 'Ecuador', ['es-419', 'qu'], 'USD', 'americas'],
       ['CO', 'Colombia', ['es-419'], 'COP', 'americas'],
       ['CR', 'Costa Rica', ['es-419'], 'CRC', 'americas'],
@@ -2128,8 +2135,8 @@ describe('round 11 regions', () => {
       });
       expect(groups.regionGroup(code), code).to.equal(group);
     }
-    // The regions with no confirmed number wait (Ethiopia moved to Round 17 Phase 0 on 2026-11-29).
-    for (const code of ['TZ', 'PE', 'BO', 'DO', 'VE', 'CU', 'NA', 'SN', 'MZ', 'AO'])
+    // The regions with no confirmed number wait (Ethiopia moved to Round 17 Phase 0; Senegal moved to Round 18 Phase 0).
+    for (const code of ['TZ', 'PE', 'BO', 'DO', 'VE', 'CU', 'NA', 'MZ', 'AO'])
       expect(regions.regionFor(code), code).to.equal(undefined);
   });
 
@@ -2381,7 +2388,7 @@ describe('round 16 wave 16b languages', () => {
 describe('round 17 phase 0 regions', () => {
   it('give each region its defaults, languages, library, currency and group', () => {
     for (const [code, name, languageList, library, currency, group] of [
-      ['ET', 'Ethiopia', ['am', 'om'], 'US', 'ETB', 'africa'],
+      ['ET', 'Ethiopia', ['am', 'om', 'ti'], 'US', 'ETB', 'africa'],
       ['MG', 'Madagascar', ['mg', 'fr'], 'EU', 'MGA', 'africa'],
       ['CD', 'DR Congo', ['fr', 'ln'], 'EU', 'CDF', 'africa'],
       ['MM', 'Myanmar', ['my'], 'US', 'MMK', 'asia'],
@@ -2480,6 +2487,151 @@ describe('round 17 wave 17a languages', () => {
 describe('round 17 wave 17b languages', () => {
   it('register om, ln and mg as not live, with plainNotice and Africa picker group', () => {
     for (const code of ['om', 'ln', 'mg']) {
+      const lang = languages.languageFor(code);
+      expect(lang, code).to.include({ code, live: false, dir: 'ltr', plainNotice: true });
+      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(Boolean(lang?.textDigits), code).to.equal(false);
+      expect(groups.languageGroup(code), code).to.equal('africa');
+    }
+  });
+});
+
+// Round 18 Phase 0 regions (docs/round-18-regions.md).
+describe('round 18 phase 0 regions', () => {
+  it('give each region its defaults, languages, library, currency and group', () => {
+    for (const [code, name, languageList, library, currency, group] of [
+      ['SN', 'Senegal', ['fr', 'wo', 'ff'], 'EU', 'XOF', 'africa'],
+      ['ML', 'Mali', ['bm', 'fr', 'ff'], 'EU', 'XOF', 'africa'],
+      ['GN', 'Guinea', ['fr', 'ff'], 'EU', 'GNF', 'africa'],
+      ['HT', 'Haiti', ['ht', 'fr'], 'US', 'HTG', 'americas'],
+      ['RS', 'Serbia', ['sr', 'sr-Latn'], 'EU', 'RSD', 'europe'],
+      ['AL', 'Albania', ['sq'], 'EU', 'ALL', 'europe'],
+      ['XK', 'Kosovo', ['sq', 'sr', 'sr-Latn'], 'EU', 'EUR', 'europe'],
+      ['ER', 'Eritrea', ['ti'], 'EU', 'ERN', 'africa'],
+      ['LS', 'Lesotho', ['st', 'en'], 'US', 'LSL', 'africa']
+    ] as Array<[string, string, string[], string, string, string]>) {
+      expect(regions.regionFor(code), code).to.eql({
+        code,
+        name,
+        languages: languageList,
+        eu: false,
+        temperature: 'C',
+        cones: 'temperature',
+        density: 'sg',
+        library,
+        currency
+      });
+      expect(groups.regionGroup(code), code).to.equal(group);
+    }
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'fr')?.code).to.equal('FR');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'ti')?.code).to.equal('ER');
+    expect(regions.REGIONS.find((r) => r.languages.includes('sq'))?.code).to.equal('AL');
+    expect(regions.REGIONS.find((r) => r.languages.includes('sr'))?.code).to.equal('RS');
+    expect(regions.REGIONS.find((r) => r.languages.includes('sr-Latn'))?.code).to.equal('RS');
+  });
+
+  it('keep FORMAT_LOCALES and 0-decimal XOF, GNF, ALL aligned with Node CLDR', () => {
+    expect(regions.FORMAT_LOCALES).to.include.members([
+      'fr-SN',
+      'fr-ML',
+      'fr-GN',
+      'fr-HT',
+      'sr-RS',
+      'sr-Latn-RS',
+      'sq-AL',
+      'sq-XK',
+      'en-LS',
+      'ti-ER'
+    ]);
+    for (const currency of ['XOF', 'GNF', 'ALL']) {
+      expect(
+        new Intl.NumberFormat('en', { style: 'currency', currency }).resolvedOptions().maximumFractionDigits,
+        currency
+      ).to.equal(0);
+    }
+  });
+
+  it('give verified emergency lines, poison lines (SN, RS), ministries and agencies', () => {
+    const numbers = (code: string) => {
+      const shown = safety.shownFor(code)!;
+      return [shown.emergency.map((l) => l.number), shown.poison.map((l) => l.number)];
+    };
+    expect(numbers('SN')).to.eql([['17', '18', '15 15'], ['+221 818 00 15 15']]);
+    expect(numbers('ML')).to.eql([['101', '122'], []]);
+    expect(numbers('GN')).to.eql([['117', '18', '122'], []]);
+    expect(numbers('HT')).to.eql([['114', '115', '116'], []]);
+    expect(numbers('RS')).to.eql([['112', '194', '192', '193'], ['011 360 84 40']]);
+    expect(numbers('AL')).to.eql([['112', '127', '128'], []]);
+    expect(numbers('XK')).to.eql([['112', '192', '193', '194'], []]);
+    expect(numbers('ER')).to.eql([['113', '116', '122244'], []]);
+    expect(numbers('LS')).to.eql([['112', '121', '122', '123'], []]);
+
+    for (const code of ['SN', 'ML', 'GN', 'HT', 'RS', 'AL', 'XK', 'LS']) {
+      expect(safety.ministryFor(code), code).to.include({ status: 'verified' });
+    }
+    expect(safety.ministryFor('ER')).to.equal(null);
+    expect(safety.MINISTRIES['ER']).to.include({ status: 'unverified' });
+
+    expect(workplace.workplaceFor('SN')!.agency).to.include({ abbr: 'DGTSS', status: 'verified' });
+    expect(workplace.workplaceFor('ML')!.agency).to.include({ abbr: 'DNT', status: 'verified' });
+    expect(workplace.workplaceFor('GN')!.agency).to.include({ abbr: 'IGT', status: 'verified' });
+    expect(workplace.workplaceFor('HT')!.agency).to.include({ abbr: 'MAST', status: 'verified' });
+    expect(workplace.workplaceFor('RS')!.agency).to.include({ abbr: 'Uprava za BZR', status: 'verified' });
+    expect(workplace.workplaceFor('AL')!.agency).to.include({ abbr: 'ISHPSHSH', status: 'verified' });
+    expect(workplace.workplaceFor('XK')!.agency).to.include({ abbr: 'IP', status: 'verified' });
+    expect(workplace.workplaceFor('LS')!.agency).to.include({ abbr: 'MoLE', status: 'verified' });
+    expect(workplace.workplaceFor('ER')).to.include({ silica: null, agency: null, respirators: null });
+
+    for (const code of ROUND18_REGIONS) {
+      expect(workplace.workplaceFor(code)!.silica, code).to.equal(null);
+      expect(food.foodRulesFor(code), code).to.equal(null);
+      expect(suppliers.SUPPLIERS[code], code).to.eql({ shops: [] });
+    }
+  });
+});
+
+// Round 18 Wave 18a languages (docs/round-18-plan.md): Serbian Cyrillic & Latin, Albanian, and Haitian Creole, kept not live yet.
+describe('round 18 wave 18a languages', () => {
+  it('register sr, sr-Latn, sq and ht as not live, with plainNotice, groups and Serbian script tag matching', () => {
+    for (const code of ['sr', 'sr-Latn', 'sq', 'ht']) {
+      const lang = languages.languageFor(code);
+      expect(lang, code).to.include({ code, live: false, dir: 'ltr' });
+      expect(Boolean(lang?.reference), code).to.equal(false);
+    }
+    expect(Boolean(languages.languageFor('sr')?.plainNotice)).to.equal(false);
+    expect(Boolean(languages.languageFor('sr-Latn')?.plainNotice)).to.equal(false);
+    expect(languages.languageFor('sq')).to.include({ plainNotice: true });
+    expect(languages.languageFor('ht')).to.include({ plainNotice: true });
+
+    expect(groups.languageGroup('sr')).to.equal('europe');
+    expect(groups.languageGroup('sr-Latn')).to.equal('europe');
+    expect(groups.languageGroup('sq')).to.equal('europe');
+    expect(groups.languageGroup('ht')).to.equal('latin-america');
+
+    expect(languages.languageOfTag('sr-RS', ['sr', 'sr-Latn'])).to.equal('sr');
+    expect(languages.languageOfTag('sr-Cyrl', ['sr', 'sr-Latn'])).to.equal('sr');
+    expect(languages.languageOfTag('sr-Latn-RS', ['sr', 'sr-Latn'])).to.equal('sr-Latn');
+    expect(languages.languageOfTag('sr-ME', ['sr', 'sr-Latn'])).to.equal('sr-Latn');
+  });
+});
+
+// Round 18 Wave 18b languages (docs/round-18-plan.md): Fula, Wolof, Bambara, and Akan, kept not live yet.
+describe('round 18 wave 18b languages', () => {
+  it('register ff, wo, bm and ak as not live, with plainNotice and Africa picker group', () => {
+    for (const code of ['ff', 'wo', 'bm', 'ak']) {
+      const lang = languages.languageFor(code);
+      expect(lang, code).to.include({ code, live: false, dir: 'ltr', plainNotice: true });
+      expect(Boolean(lang?.reference), code).to.equal(false);
+      expect(Boolean(lang?.textDigits), code).to.equal(false);
+      expect(groups.languageGroup(code), code).to.equal('africa');
+    }
+  });
+});
+
+// Round 18 Wave 18c languages (docs/round-18-plan.md): Tigrinya, Luganda, Southern Sotho, and Kikuyu, kept not live yet.
+describe('round 18 wave 18c languages', () => {
+  it('register ti, lg, st and ki as not live, with plainNotice and Africa picker group', () => {
+    for (const code of ['ti', 'lg', 'st', 'ki']) {
       const lang = languages.languageFor(code);
       expect(lang, code).to.include({ code, live: false, dir: 'ltr', plainNotice: true });
       expect(Boolean(lang?.reference), code).to.equal(false);

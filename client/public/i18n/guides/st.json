@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Tataiso ena e bontshwa bakeng sa ho tjhesa ho ya ho di-cone, jwaloka ha ho behilwe ho Ditlhophiso.",
+    "temperature": "Tataiso ena e bontshwa bakeng sa ho tjhesa ka motjheso, jwaloka ha ho behilwe ho Ditlhophiso.",
+    "showTemperature": "E bontshe bakeng sa ho tjhesa ka motjheso",
+    "showCones": "E bontshe bakeng sa ho tjhesa ho ya ho di-cone",
+    "sk": "Tataiso ena e bontshwa bakeng sa ho tjhesa ho ya ho di-cone tsa SK (JIS R 8101), jwaloka ha ho behilwe ho Ditlhophiso.",
+    "showSk": "E bontshe bakeng sa ho tjhesa ho ya ho di-cone tsa SK (JIS R 8101)",
+    "showOrton": "E bontshe bakeng sa ho tjhesa ho ya ho di-cone tsa Orton"
+  },
+  "notTranslated": "Tataiso ena ha e so fetolelwe, ka jwalo e bontshwa ka Senyesemane.",
+  "sectionInEnglish": "Karolo ena e fetohile ho tloha ha e fetolelwa, ka jwalo e bontshwa ka Senyesemane ho fihlela phetolelo ya yona e ntjhafatswa.",
+  "list": {
+    "title": "Ditataiso",
+    "lead": "Ditataiso tsa puo e bonolo bakeng sa babopi ba batjha: ho tloha ho hore na glaze ke eng ho isa ho ho e tjhesa, le ho boloka bohle ba sireletsehile tseleng.",
+    "note": "Ditataiso tsena di bokella seo baetsi, makala a polokeho le babopi ba nang le boiphihlelo ba se phatlalatsang, ka mehlodi pheletsong ya e nngwe le e nngwe. Ke qalo, eseng sebaka sa di-safety data sheet tsa metswako ya hao, bukana ya kiln ya hao kapa melao ya heno.",
+    "glazingBasics": {
+      "title": "Ho kenya glaze ho tloha metheong",
+      "text": "Hore na glaze ke eng, e qhibidiha jwang, le lentswe le leng le le leng leo o tla kopana le lona ho recipe kapa mokotleng, di hlalositswe."
+    },
+    "makingAGlaze": {
+      "title": "Mokgwa wa ho etsa glaze",
+      "text": "Ho reka, ho boloka, ho lekanya, ho tswaka le ho sefa glaze, ebe o e leka le ho boloka direkoto."
+    },
+    "safeMixing": {
+      "title": "Ho tswaka ka polokeho le ho ntsha moya",
+      "text": "Lerole, di-respirator, ho hlwekisa, metswako e hlokang tlhokomelo e kgolo ka ho fetisisa, le ho ntsha mosi wa kiln."
+    },
+    "homeSafety": {
+      "title": "O se ke wa tshela lelapa la hao tjhefo",
+      "text": "Ho bopa dipitsa lapeng le bana le diphoofolo tsa lapeng: polokelo, lerole, kiln, le seo o tshwanelang ho se etsa haeba ho metswa ho hong."
+    },
+    "firing": {
+      "title": "Ho tjhesa kiln ya motheo",
+      "text": "Di-cone, di-kiln sitter le diswitjhi tsa matsoho, ka mananeo bakeng sa ho tjhesa ha bisque le glaze."
+    },
+    "learnWithJohnBritt": {
+      "title": "Ithute ka thuto ya mahala ya glaze ya John Britt",
+      "text": "Thuto ya hae ya mahala ya video ho YouTube, yuniti ka yuniti, le ditataiso tsa rona tseo o di balang le boikwetliso boo o bo lekang ho Glazecalc. Ka Senyesemane."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Ho ruta dipalo tsa glaze",
+      "text": "Dithuto tse 6 bakeng sa tlelaseng kapa sehlopha sa boithuto, ho tloha ho di-tile tsa triaxial ho ya ho unity formula e sebedisitsweng ka ditsela tse pedi, le maqephe a mosebetsi a ho printa."
+    }
+  },
+  "more": "Ditataiso tse ding",
+  "related": {
+    "heading": "Maqephe a tshupiso",
+    "cones": {
+      "title": "Tjhate ya di-cone",
+      "text": "Di-cone tsa Orton le SK ka motjheso wa tsona ka °C le °F, le moo palo e nngwe le e nngwe e tswang teng."
+    },
+    "materials": {
+      "title": "Metswako e tlwaelehileng",
+      "text": "Motswako o mong le o mong laeboraring ka oxide analysis ya wona, karolo ya unity formula le dikotsi."
+    },
+    "famous": {
+      "title": "Di-glaze tse tummeng",
+      "text": "Di-glaze tse tsejwang lefatsheng ka bophara, e nngwe le e nngwe e tswa metswakong ya yona ya setso ya sebakeng seo, le unity formula ya yona mmoho le mofuta o tswang metswakong e rekiswang moo o leng teng."
+    }
+  },
+  "contents": "Leqepheng lena",
+  "poison": {
+    "numbersFor": "Dinomoro bakeng sa",
+    "choose": "Kgetha naha ya heno kapa setereke",
+    "label": "Eo o ka mo letsang ho {region}",
+    "caption": "Eo o ka mo letsang ho {region} (dinomoro di lekilwe ka {date})",
+    "for": "Bakeng sa",
+    "call": "Letsa",
+    "notes": "Dihora le dintlha",
+    "emergency": "Tshohanyetso: a idibetse, a sa heme, a tshwerwe ke serame",
+    "poisonAdvice": "{who, select, children {Keletso ya tjhefo: {name} (bana feela)} other {Keletso ya tjhefo: {name}}}",
+    "or": "kapa {number}",
+    "orCall": "kapa <link>{number}</link>",
+    "online": "Inthaneteng: <link>{name}</link>.",
+    "poisonAdviceNone": "Keletso ya tjhefo",
+    "noLine": "Ha re a kgona ho netefatsa mohala wa setjhaba wa tjhefo mona. Letsa ngaka ya hao, kapa nomoro ya tshohanyetso haeba ho potlakile.",
+    "medicalAdvice": "Keletso ya bongaka: {name}",
+    "animals": "Diphoofolo: {name}",
+    "animalsNone": "Diphoofolo",
+    "vet": "Letsa ngaka ya diphoofolo.",
+    "checkedOn": "E lekilwe ka:",
+    "choosePrompt": "Kgetha naha ya heno kapa setereke ho bona hore na o ka letsa mang moo.",
+    "ministry": "Leqephe la lekala la bophelo bo botle: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz ka imperial pint ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Mabenkele ho",
+    "label": "Mabenkele ho {region}",
+    "caption": "Mabenkele a mang a rekisang metswako e tala ya glaze ho {region} (e lekilwe ka {date})",
+    "nearbyCaption": "Mabenkele a dibakeng tse ding a bolelang hore a isa ho {region} (e lekilwe ka {date})",
+    "shop": "Lebenkele",
+    "sells": "Le rekisa",
+    "packs": "Dipakana tse bonweng",
+    "seen": "Metswako e bonweng, ka mabitso a lebenkele",
+    "what": {
+      "materials": "metswako e tala ya glaze",
+      "frits": "di-frit",
+      "oxides": "di-oxide",
+      "stains": "di-stain",
+      "clays": "letsopa",
+      "glazes": "di-glaze tse seng di lokile",
+      "kilns": "di-kiln"
+    },
+    "none": "Ha re a fumana lebenkele le rekisang metswako e tala ya glaze ho {region}.",
+    "unknown": "Ha re so batle mabenkele ho {region}.",
+    "choosePrompt": "Kgetha naha ya heno kapa setereke ho bona mabenkele moo."
+  },
+  "silica": {
+    "limitIn": "Moedi ho",
+    "label": "Moedi wa silica ho {region}",
+    "caption": "Moedi wa sebakeng sa mosebetsi bakeng sa respirable crystalline silica ho {region}, karolelano ya dihora tse 8 (e lekilwe ka {date})",
+    "captionControl": "Tekanyetso ya respirable crystalline silica moyeng wa sebaka sa mosebetsi ho {region} (e lekilwe ka {date})",
+    "both": "Quartz le cristobalite",
+    "freeSilica": "Free silica",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Boemo ba kgato",
+    "formula": "Bongata ba taolo, moo Q e leng free silica ka hara lerole, ka %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Moedi wa respirable quartz, moo Q e leng silica (SiO₂) ka hara lerole, ka %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, bakeng sa lerole leo kaofela e leng quartz",
+    "cristobaliteAll": "Cristobalite, bakeng sa lerole leo kaofela e leng cristobalite",
+    "allFree": "Bongata ba taolo bakeng sa lerole leo kaofela e leng free silica",
+    "bandFromTo": "Lerole le nang le {from}% ho isa ho {to}% ya free silica (SiO₂)",
+    "bandOverTo": "Lerole le nang le ho feta {from}% le ho fihla ho {to}% ya free silica",
+    "bandAbove": "Lerole le nang le ho feta {from}% ya free silica",
+    "untilDate": "Ho fihlela ka {date}",
+    "fromDate": "Ho tloha ka {date}",
+    "beforeFormula": "Moedi wa lerole le hemoang, moo Q e leng crystalline silica ka hara lona, ka %",
+    "beforeAll": "Bakeng sa lerole leo kaofela e leng crystalline silica",
+    "recommended": "E kgothaletswa ke {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Moedi o tlamang.",
+      "indicative": "Moedi o supang: boleng ba tataiso, eseng sethibelo sa molao.",
+      "assessment": "Tekanyetso ya tlhahlobo, eseng moedi o tlamang.",
+      "control": "Bongata ba taolo (管理濃度): tekanyetso ya ho ahlola moya wa sebaka sa mosebetsi ho tswa ditekanyong tsa moo, eseng moedi wa seo motho a le mong a se hemang."
+    },
+    "setBy": "O behilwe ke <link>{law}</link>.",
+    "from": "O sebetsa ho tloha ka {date}.",
+    "beforeSetBy": "Ho fihlela ka nako eo, moedi o behwa ke <link>{law}</link>.",
+    "lowerThanEu": "O ka tlase ho moedi o tlamang wa EU wa {value} mg/m³.",
+    "sameAsEu": "O tshwana le moedi o tlamang wa EU.",
+    "recommendedBy": "{abbr} ({by}) e kgothaletsa boleng bona ka hara <link>{title}</link> ya yona. Ha se molao.",
+    "respirators": "Di-mask tsa lerole mona di rekiswa ka sehlopha: {everyday} bakeng sa lerole la glaze, kapa {higher} bakeng sa tshireletso e kgolo (<link>dihlopha tsa semmuso</link>).",
+    "unknown": "Ha re a kgona ho netefatsa moedi wa naha ho {region}. Moedi o tlamang wa EU wa {value} mg/m³ o sebetsa naheng e nngwe le e nngwe e leng setho.",
+    "noData": "Ha re so netefatse moedi ho {region}.",
+    "statesLabel": "Meedi e behilweng ke ditereke ho {region}",
+    "statesCaption": "Meedi eo ditereke tse ding di e behileng bakeng sa lerole le tshwereng quartz, moo Q e leng quartz ka hara lerole, ka %. Re e badile feela dikoping tse phatlaladitsweng ke ba bang, ka jwalo ha ya netefatswa (e lekilwe ka {date}).",
+    "state": "Setereke",
+    "respirableDust": "Lerole le hemoang",
+    "totalDust": "Lerole lohle",
+    "cutOff": "E kgaotswe koping eo re e badileng",
+    "stateSetBy": "{area}: o behilwe ke <link>{law}</link>.",
+    "agency": "Lekala la naha la polokeho mosebetsing: <link>{name}</link>.",
+    "agencySilica": "<link>Leqephe la lona ka silica</link>.",
+    "choosePrompt": "Kgetha naha ya heno kapa setereke ho bona moedi wa yona."
+  },
+  "food": {
+    "rulesIn": "Melao ho",
+    "label": "Meedi bakeng sa dipitsa tsa letsopa ho {region}",
+    "caption": "Seo pitsa e tjhesitsweng e ka se lokollang tekong ya molao, ho {region} (e lekilwe ka {date})",
+    "article": "Mofuta wa pitsa",
+    "lead": "Loto (Pb)",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Dipitsa tse ke keng tsa tlatswa, kapa tse sa tebang ho feta 25 mm",
+      "fillable": "Dipitsa tse ding tse ka tlatswang",
+      "cooking": "Dipitsa tsa ho pheha tsa boholo bofe kapa bofe, le dijana tsa ho paka le ho boloka tse fetang 3 L",
+      "rimBand": "Molomo wa pitsa ya ho nwela: lesela la 2 cm, ka hare le ka ntle",
+      "rimArticle": "Molomo wa pitsa ya ho nwela: lesela la 20 mm ka ntle ho ntlha e ka hodimo, ka pitsa",
+      "flatware": "Dipoleiti, tse sa tebang ho feta 25 mm",
+      "smallHollow": "Dijana tse nyenyane tse tebileng, tse ka tlase ho 1.1 L, ntle le dikomiki le dimaki",
+      "cups": "Dikomiki le dimaki",
+      "largeHollow": "Dijana tse kgolo tse tebileng, tsa 1.1 L kapa ho feta, ntle le dijeke",
+      "pitchers": "Dijekana le dijeme",
+      "auSmall": "Dikomiki, dimaki, dijeme, dikotlolo, dipitsa tsa tee le dijana tse ding tsa tafole tse ka tlase ho 1100 mL",
+      "auLarge": "Tse tshwanang, 1100 mL kapa ho feta",
+      "auPlates": "Dipoleiti, disosara le dijana tse tshwanang tsa tafole",
+      "auCooking": "Dipitsa tsa ho pheha",
+      "jpFlat": "Dipitsa tse ke keng tsa tlatswa, kapa tse ka tlase ho 2.5 cm botebo",
+      "jpSmall": "Dipitsa tse ding tse ka tlase ho 1.1 L, eseng tsa ho pheha",
+      "jpLarge": "Dipitsa tse ding ho tloha ho 1.1 L ho isa ka tlase ho 3 L, eseng tsa ho pheha",
+      "jpStorage": "Dipitsa tse ding tsa 3 L kapa ho feta, eseng tsa ho pheha",
+      "jpCooking": "Dipitsa tsa ho pheha, tsa 2.5 cm botebo kapa ho feta",
+      "krFlat": "Dipitsa tse ke keng tsa tlatswa, kapa tse ka tlase ho 2.5 cm botebo",
+      "krSmall": "Dipitsa tse ding tse ka tlatswang, tse ka tlase ho 1.1 L",
+      "krMedium": "Dipitsa tse ding tse ka tlatswang, ho tloha ho 1.1 L ho isa ka tlase ho 3 L",
+      "krStorage": "Dipitsa tse ding tse ka tlatswang, tsa 3 L kapa ho feta",
+      "krCooking": "Dipitsa tsa ho pheha, tsa ho futhumatsa dijo",
+      "twFlat": "Dipitsa tse ke keng tsa tlatswa, kapa tse sa feteng 2.5 cm botebo",
+      "twSmall": "Dipitsa tse tebileng ho feta 2.5 cm, ho fihlela ho 1.1 L",
+      "twLarge": "Dipitsa tse tebileng ho feta 2.5 cm, ho feta 1.1 L",
+      "myFlat": "Dipoleiti",
+      "mySmall": "Dijana tse nyenyane tse tebileng",
+      "myLarge": "Dijana tse kgolo tse tebileng",
+      "myCooking": "Dipitsa tsa ho pheha",
+      "idFlat": "Dipitsa tse sa feteng 25 mm botebo ka hare",
+      "idSmall": "Dipitsa tse tebileng ho feta 25 mm ka hare, tse ka tlase ho 1100 mL",
+      "idLarge": "Dipitsa tse tebileng ho feta 25 mm ka hare, tsa 1100 mL kapa ho feta",
+      "thFlat": "Dipitsa tse sa feteng 25 mm botebo",
+      "thSmall": "Dipitsa tse tebileng ho feta 25 mm, tse ka tlase ho 1.1 L",
+      "thLarge": "Dipitsa tse tebileng ho feta 25 mm, tsa 1.1 L kapa ho feta",
+      "thInfant": "Dijana tsa dijo tsa masea ho fihlela ho dikgwedi tse 12",
+      "thCooking": "Dipitsa tsa ho pheha, tse entsweng ho mamella motjheso wa ho pheha",
+      "vnFlat": "Dipitsa tse sa tebang, tsa ho tshwara kapa ho pheha dijo",
+      "vnSmall": "Dipitsa tse tebileng tsa ho tshwara dijo, tse ka tlase ho 1100 mL",
+      "vnMedium": "Dipitsa tse tebileng tsa ho tshwara dijo, ho tloha ho 1100 mL ho isa ka tlase ho 3000 mL",
+      "vnStorage": "Dipitsa tse tebileng tsa ho tshwara dijo, tsa 3000 mL kapa ho feta",
+      "vnCooking": "Dipitsa tse tebileng tsa ho pheha",
+      "vnCups": "Dikomiki le dikotlolo tse nyenyane",
+      "cnFlat": "Dipoleiti, tse 25 mm botebo kapa ka tlase",
+      "cnSmall": "Dijana tse nyenyane tse tebileng, tse ka tlase ho 1.1 L, ntle le dikomiki",
+      "cnLarge": "Dijana tse kgolo tse tebileng, ho tloha ho 1.1 L ho isa ka tlase ho 3 L",
+      "cnStorage": "Dinkgo tsa polokelo, tsa 3 L kapa ho feta",
+      "cnCups": "Dikomiki, tsa metsi kapa dino",
+      "cnCooking": "Dipitsa tsa ho pheha, tsa ho futhumatsa dijo",
+      "eaeuLarge": "Dijana tse kgolo tse tebileng, tsa 1.1 L kapa ho feta",
+      "eaeuStorage": "Dipitsa tse tebileng tsa polokelo"
+    },
+    "judged": {
+      "average": "karolelano ya dipitsa tse 6",
+      "each": "efe kapa efe ya tse 6",
+      "averageOf": "karolelano ya dipitsa tse {count}",
+      "eachOf": "efe kapa efe ya tse {count}"
+    },
+    "euRules": "Melao ya EU e sebetsa mona.",
+    "law": "E behilwe ke <link>{law}</link>.",
+    "inForce": "E sebetsa ho tloha ka {date}.",
+    "atMost": "Pitsa e a pasa haeba e lokolla se sa feteng moedi: molao o re “boholo”.",
+    "ppm": "ppm mona ke dimiligramo ka litha ya tharollo ya teko (mg/L).",
+    "unknown": "Ha re so netefatse melao ho {region}.",
+    "none": "Ha ho molao ho {region} o behang meedi bakeng sa loto (Pb) le cadmium tseo pitsa e tjhesitsweng e ka di lokollang (e lekilwe ka {date}).",
+    "noneSource": "Mohlodi: <link>{law}</link>.",
+    "choosePrompt": "Kgetha naha ya heno kapa setereke ho bona melao ya sona."
+  },
+  "equivalents": {
+    "buyingIn": "Ho reka ho",
+    "label": "{library, select, US {Tse lekanang tse rekiswang US} UK {Tse lekanang tse rekiswang UK} EU {Tse lekanang tse rekiswang EU} JP {Tse lekanang tse rekiswang Japane} other {Tse lekanang tse rekiswang Australia le New Zealand}}",
+    "caption": "{library, select, US {Metswako e sa rekisweng US, o mong le o mong o na le o haufi ka ho fetisisa o rekiswang moo} UK {Metswako e sa rekisweng UK, o mong le o mong o na le o haufi ka ho fetisisa o rekiswang moo} EU {Metswako e sa rekisweng EU, o mong le o mong o na le o haufi ka ho fetisisa o rekiswang moo} JP {Metswako e sa rekisweng Japane, o mong le o mong o na le o haufi ka ho fetisisa o rekiswang moo} other {Metswako e sa rekisweng Australia le New Zealand, o mong le o mong o na le o haufi ka ho fetisisa o rekiswang moo}}",
+    "material": "Ka hara recipe",
+    "soldIn": "E rekiswa ho",
+    "closest": "{library, select, US {O haufi ka ho fetisisa o rekiswang US} UK {O haufi ka ho fetisisa o rekiswang UK} EU {O haufi ka ho fetisisa o rekiswang EU} JP {O haufi ka ho fetisisa o rekiswang Japane} other {O haufi ka ho fetisisa o rekiswang Australia le New Zealand}}",
+    "apart": "e fapana ka {grams} g ka 100 g",
+    "noneClose": "Ha ho letho ka hara 15 g ka 100 g: bapisa ka khemistri.",
+    "loading": "E ntse e laela laeborari…",
+    "failed": "Laeborari ha ya kgona ho laelwa. Leka hape hamorao.",
+    "choosePrompt": "Kgetha naha ya heno kapa setereke ho bona se rekiswang moo."
+  },
+  "stull": {
+    "title": "Tjhate ya Stull: silica kgahlanong le alumina ka hara unity formula",
+    "regions": {
+      "unfused": "ha ya qhibidiha",
+      "matte": "matte",
+      "semi-matte": "semi-matte",
+      "bright": "e benyang",
+      "underfired": "ha ya tjheswa ho lekana",
+      "crazed": "e petsohileng (crazed)"
+    },
+    "keyBright": "Mola wa matheba: moo di-glaze tsa Stull di neng di benya ka ho fetisisa.",
+    "keyCrazed": "Mela e tshekalletseng: moo di ileng tsa petsoha (craze).",
+    "note": "Tataiso, eseng bolepi. R. T. Stull (Transactions of the American Ceramic Society, 1912) o tjhesitse hoo e ka bang ho cone 11 ka di-flux tse beilweng ho 0.3 K₂O le 0.7 CaO; di-flux tse ding le ho tjhesa ho hong ho sutisa dibaka, mme glaze e leng matte feela hobane e sa tjheswa ho lekana e ntse e ka hlahiswa e le e benyang. Dibaka di jwaloka ha Glazy e di torowa.",
+    "inGuide": "Silica (SiO₂) ho phatlalla, ho tloha hoo e ka bang 1 ho isa ho 7, le alumina (Al₂O₃) ho ya hodimo, ho tloha ho 0 ho isa ho 1, ka bobedi ho tswa ho unity formula. Di-wedge di phatlalla ho tswa ka le letshehadi: e sa qhibidihang ka hodimo ho le letshehadi, ebe matte, ebe semi-matte. Karolo e sa tshwaywang ka ho le letona la tsona e benya, mme mola wa matheba ka hare ho yona ke moo di-glaze tsa Stull di neng di benya ka ho fetisisa. E sa tjheswang ho lekana e ka tlase ho le letona, ka alumina e nyenyane le silica e ngata. Mela e tshekalletseng, ka tlase tjhateng le lehlakoreng la yona le letshehadi, ke moo diteko tsa hae di ileng tsa petsoha (craze)."
+  }
+}

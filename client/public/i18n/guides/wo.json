@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Tërëliin wii mi ngi wone ngir lakk ci cone yi, ni mu tëraloo ci Tëraliin.",
+    "temperature": "Tërëliin wii mi ngi wone ngir lakk ci tàngoor, ni mu tëraloo ci Tëraliin.",
+    "showTemperature": "Wone ko ngir lakk ci tàngoor",
+    "showCones": "Wone ko ngir lakk ci cone yi",
+    "sk": "Tërëliin wii mi ngi wone ngir lakk ci cone SK yi (JIS R 8101), ni mu tëraloo ci Tëraliin.",
+    "showSk": "Wone ko ngir lakk ci cone SK yi (JIS R 8101)",
+    "showOrton": "Wone ko ngir lakk ci cone Orton yi"
+  },
+  "notTranslated": "Tërëliin wii tekkiwul agul, kon mi ngi wone ci Angale.",
+  "sectionInEnglish": "Xaaj bii soppiku na dale ba ñu ko tekkee, kon mi ngi wone ci Angale ba keroog tekkiam yeesal.",
+  "list": {
+    "title": "Tërëliin yi",
+    "lead": "Tërëliin ci làkk wu leer ngir liggéeykatu ban yu bees yi: jóge ci lan mooy emay ba ci lakk ko, ak sàmm ñépp ci karange ci yoon wi.",
+    "note": "Tërëliin yii dañuy dajale li defarkat yi, kureeli karange yi ak liggéeykatu ban yu xam-xam di siiwal, ak fu ñu jóge ci mujju kenn ku nekk. Njëlbéen lañu, duñu wuutu kayiti xibaaru karange yu sa jumtukaay yi, téere sa fuur walla sàrti sa bérab.",
+    "glazingBasics": {
+      "title": "Njëlbéeni emay",
+      "text": "Lan mooy emay, naka lay seeyee, ak baat bu nekk bu ngay dajeel ci ab rëset walla ab saaku, leerale nañu ko."
+    },
+    "makingAGlaze": {
+      "title": "Naka lañuy defaree ab emay",
+      "text": "Jënd, denc, peese, jaxase ak tami ab emay, gannaaw booba nattu ko te téye karmat yi."
+    },
+    "safeMixing": {
+      "title": "Jaxase bu wóor ak génnekaayu ngelaw",
+      "text": "Pënd, masku noyyi, setal, jumtukaay yi soxla sàmm bu gëna rëy, ak génne saxaaru fuur bi."
+    },
+    "homeSafety": {
+      "title": "Bul tooke sa njaboot",
+      "text": "Liggéeyu ban ci kër ak xale yi ak rab yi: denc, pënd, fuur bi, ak li ngay def su dara wannu."
+    },
+    "firing": {
+      "title": "Lakk ci ab fuur bu njëkk",
+      "text": "Cone yi, kiln sitter yi ak butoŋi loxo yi, ak tërëliini lakk ngir biskwi ak lakk emay."
+    },
+    "learnWithJohnBritt": {
+      "title": "Jàng ak njàngalem emay mu amul fay mu John Britt",
+      "text": "Njàngalem wideo bu amul fay ci YouTube, xaaj ci xaaj, ak sunu tërëliin yi ngir jàng ak nattu yi ci Glazecalc. Ci Angale."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Jàngale xaymaay emay",
+      "text": "6 jataay ngir ab kalaas walla mbooloo njàng, jóge ci tuwóo ñetti wet yi ba ci formil bu benn bu liggéey ci ñaari yoon yi, ak kayiti liggéey ngir móol."
+    }
+  },
+  "more": "Yeneen tërëliin",
+  "related": {
+    "heading": "Xëti téere xam-xam",
+    "cones": {
+      "title": "Taabalu cone",
+      "text": "Cone Orton ak SK ak seen tàngoor yi ci °C ak °F, ak fu lim bu nekk jóge."
+    },
+    "materials": {
+      "title": "Jumtukaay yu ñu xam",
+      "text": "Jumtukaay bu nekk ci dencukaay bi ak xooltu oksidam, ndimbalu formil bu bennam ak njàqareem yi."
+    },
+    "famous": {
+      "title": "Emay yu siiw",
+      "text": "Emay yu ñu xam ci àdduna bi, kenn ku nekk jóge ci jumtukaayi cosaanam yi, ak formil bu bennam ak ab sumb bu ñu defaree jumtukaay yi ñuy jaay ci sa bérab."
+    }
+  },
+  "contents": "Ci xët wii",
+  "poison": {
+    "numbersFor": "Nimeroy",
+    "choose": "Tànnal sa réew walla sa diiwaan",
+    "label": "Ku ñuy woo ci {region}",
+    "caption": "Ku ñuy woo ci {region} (nimero yi seetu nañu ci {date})",
+    "for": "Ngir",
+    "call": "Woo",
+    "notes": "Waxtu yi ak karmat",
+    "emergency": "Aj bu gaaw: xel mu daw, mënul noyyi, kriz",
+    "poisonAdvice": "{who, select, children {Ndigalu tooke: {name} (xale yi rekk)} other {Ndigalu tooke: {name}}}",
+    "or": "walla {number}",
+    "orCall": "walla <link>{number}</link>",
+    "online": "Ci enternet: <link>{name}</link>.",
+    "poisonAdviceNone": "Ndigalu tooke",
+    "noLine": "Mënuñoo wóoral ab rëddu tooke bu mbooloo fii. Woo sa doktoor, walla nimero aj bu gaaw su jamparee.",
+    "medicalAdvice": "Ndigalu doktoor: {name}",
+    "animals": "Rab yi: {name}",
+    "animalsNone": "Rab yi",
+    "vet": "Woo sa weterineer.",
+    "checkedOn": "Seetu na ci:",
+    "choosePrompt": "Tànnal sa réew walla sa diiwaan ngir gis ku ñuy woo fa.",
+    "ministry": "Xëtu ministeru wér-gu-yaram bi: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz ci pent bu imperiyaal bu nekk ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Bitiik yi ci",
+    "label": "Bitiik yi ci {region}",
+    "caption": "Yenn bitiik yi jaay jumtukaayi emay yu bees ci {region} (seetu nañu ci {date})",
+    "nearbyCaption": "Bitiik yi feneen yu wax ne dañuy jàllale ci {region} (seetu nañu ci {date})",
+    "shop": "Bitiik",
+    "sells": "Day jaay",
+    "packs": "Paak yi ñu gis",
+    "seen": "Jumtukaay yi ñu gis, ci turi bitiik bi",
+    "what": {
+      "materials": "jumtukaayi emay yu bees",
+      "frits": "frit yi",
+      "oxides": "oksid yi",
+      "stains": "pigman seramik yi",
+      "clays": "ban",
+      "glazes": "emay yu pare",
+      "kilns": "fuur yi"
+    },
+    "none": "Gisuñu benn bitiik buy jaay jumtukaayi emay yu bees ci {region}.",
+    "unknown": "Seetaguñu bitiik yi ci {region}.",
+    "choosePrompt": "Tànnal sa réew walla sa diiwaan ngir gis bitiik yi fa."
+  },
+  "silica": {
+    "limitIn": "Dig bi ci",
+    "label": "Diggu silis ci {region}",
+    "caption": "Diggu bérabu liggéey ngir silis bu kiristaal bu mëna dugg ci xëtër yi ci {region}, yemoo 8 waxtu (seetu nañu ci {date})",
+    "captionControl": "Nattukaay ngir silis bu kiristaal bu mëna dugg ci xëtër yi ci ngelawu bérabu liggéey ci {region} (seetu nañu ci {date})",
+    "both": "Kwarts ak kiristobalit",
+    "freeSilica": "Silis bu gore",
+    "quartz": "Kwarts",
+    "cristobalite": "Kiristobalit",
+    "actionLevel": "Dayoo jëf",
+    "formula": "Dayoo saytu, fu Q di silis bu gore bi ci pënd bi, ci %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Dig ngir kwarts bu mëna dugg ci xëtër yi, fu Q di silis (SiO₂) bi ci pënd bi, ci %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kwarts, ngir pënd bu di kwarts lépp",
+    "cristobaliteAll": "Kiristobalit, ngir pënd bu di kiristobalit lépp",
+    "allFree": "Dayoo saytu ngir pënd bu di silis bu gore lépp",
+    "bandFromTo": "Pënd bu am {from}% ba {to}% silis bu gore (SiO₂)",
+    "bandOverTo": "Pënd bu am lu ëpp {from}% ba ci {to}% silis bu gore",
+    "bandAbove": "Pënd bu am lu ëpp {from}% silis bu gore",
+    "untilDate": "Ba {date}",
+    "fromDate": "Jóge ci {date}",
+    "beforeFormula": "Dig ngir pënd bu mëna dugg ci xëtër yi, fu Q di silis bu kiristaal bi ci biir, ci %",
+    "beforeAll": "Ngir pënd bu di silis bu kiristaal lépp",
+    "recommended": "Digal na ko {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Dig bu war a topp.",
+      "indicative": "Dig bu wone: dayoo gidd, du dig bu sàrt tëj.",
+      "assessment": "Nattukaayu xooltu, du dig bu war a topp.",
+      "control": "Dayoo saytu (管理濃度): nattukaay ngir àtte ngelawu bérabu liggéey jóge ci nattu yi fa, du dig ci li kenn nit di noyyi."
+    },
+    "setBy": "Tëral na ko <link>{law}</link>.",
+    "from": "Day tàmbali dox ci {date}.",
+    "beforeSetBy": "Ba booba, dig bi tëral na ko <link>{law}</link>.",
+    "lowerThanEu": "Gëna suufe dig bu war a topp bu EU bu {value} mg/m³.",
+    "sameAsEu": "Benn ak dig bu war a topp bu EU.",
+    "recommendedBy": "{abbr} ({by}) mi ngi digal dayoo bii ci <link>{title}</link>. Du sàrt.",
+    "respirators": "Maski pënd fii ñu ngi leen di jaay ci kalaas: {everyday} ngir pëndu emay, walla {higher} ngir aar gu gëna rëy (<link>kalaas yu ofisiyel yi</link>).",
+    "unknown": "Mënuñoo wóoral diggu réew bi ci {region}. Dig bu war a topp bu EU bu {value} mg/m³ day dox ci réew bu nekk bu bokk ci.",
+    "noData": "Wóoralaguñu dig bi ci {region}.",
+    "statesLabel": "Dig yi réewi biir yi tëral ci {region}",
+    "statesCaption": "Dig yi yenn réewi biir yi tëral ngir pënd bu am kwarts, fu Q di kwarts bi ci pënd bi, ci %. Jàng nañu leen ci sotti yi keneen siiwal rekk, kon wóoruñu (seetu nañu ci {date}).",
+    "state": "Réewu biir",
+    "respirableDust": "Pënd bu mëna dugg ci xëtër yi",
+    "totalDust": "Mbooleem pënd bi",
+    "cutOff": "Dagg nañu ko ci sotti bi nu jàng",
+    "stateSetBy": "{area}: tëral na ko <link>{law}</link>.",
+    "agency": "Kureelu réew bi ngir karange ci liggéey: <link>{name}</link>.",
+    "agencySilica": "<link>Xëtam ci silis</link>.",
+    "choosePrompt": "Tànnal sa réew walla sa diiwaan ngir gis digam bi."
+  },
+  "food": {
+    "rulesIn": "Sàrt yi ci",
+    "label": "Dig yi ngir këfi seramik ci {region}",
+    "caption": "Li ab ndaa li ñu lakk mëna génne ci nattug sàrt bi, ci {region} (seetu nañu ci {date})",
+    "article": "Xeetu ndaa",
+    "lead": "Plon",
+    "cadmium": "Kadmiyòm",
+    "category": {
+      "flat": "Këf yu mëneesul fees, walla yu xóotul lu ëpp 25 mm",
+      "fillable": "Yeneen këf yu mënees fees",
+      "cooking": "Cini togg yu rëyaay bu nekk, ak këfi denc yu ëpp 3 L",
+      "rimBand": "Wetu ndaa ngir naan: ab bàngu 2 cm, ci biir ak ci biti",
+      "rimArticle": "Wetu ndaa ngir naan: ab bàngu 20 mm ci biti wetu kow bi, ci ndaa bu nekk",
+      "flatware": "Asiyet yi, yu xóotul lu ëpp 25 mm",
+      "smallHollow": "Ndaa yu ndaw yu xóot, ci suuf 1,1 L, yu dul kaasa ak bol",
+      "cups": "Kaasa ak bol",
+      "largeHollow": "Ndaa yu rëy yu xóot, 1,1 L walla lu ko ëpp, yu dul potu ndox",
+      "pitchers": "Potu ndox yi",
+      "auSmall": "Kaasa, bol, potu ndox, ból, teereer ak yeneen këfi taabal ci suuf 1100 mL",
+      "auLarge": "Benn bi, 1100 mL walla lu ko ëpp",
+      "auPlates": "Asiyet, suukup ak këfi taabal yu niroo",
+      "auCooking": "Cini togg",
+      "jpFlat": "Këf yu mëneesul fees, walla yu xóotul 2,5 cm",
+      "jpSmall": "Yeneen këf ci suuf 1,1 L, yu dul ngir togg",
+      "jpLarge": "Yeneen këf jóge ci 1,1 L ba ci suuf 3 L, yu dul ngir togg",
+      "jpStorage": "Yeneen këf yu 3 L walla lu ko ëpp, yu dul ngir togg",
+      "jpCooking": "Cini togg, yu xóot 2,5 cm walla lu ko ëpp",
+      "krFlat": "Këf yu mëneesul fees, walla yu xóotul 2,5 cm",
+      "krSmall": "Yeneen këf yu mënees fees, ci suuf 1,1 L",
+      "krMedium": "Yeneen këf yu mënees fees, jóge ci 1,1 L ba ci suuf 3 L",
+      "krStorage": "Yeneen këf yu mënees fees, 3 L walla lu ko ëpp",
+      "krCooking": "Cini togg, ngir tàngal lekk",
+      "twFlat": "Këf yu mëneesul fees, walla yu xóotul lu ëpp 2,5 cm",
+      "twSmall": "Këf yu xóot lu ëpp 2,5 cm, ba 1,1 L",
+      "twLarge": "Këf yu xóot lu ëpp 2,5 cm, lu ëpp 1,1 L",
+      "myFlat": "Asiyet yi",
+      "mySmall": "Ndaa yu ndaw yu xóot",
+      "myLarge": "Ndaa yu rëy yu xóot",
+      "myCooking": "Cini togg",
+      "idFlat": "Këf yu xóotul ci biir lu ëpp 25 mm",
+      "idSmall": "Këf yu xóot ci biir lu ëpp 25 mm, ci suuf 1100 mL",
+      "idLarge": "Këf yu xóot ci biir lu ëpp 25 mm, 1100 mL walla lu ko ëpp",
+      "thFlat": "Këf yu xóotul lu ëpp 25 mm",
+      "thSmall": "Këf yu xóot lu ëpp 25 mm, ci suuf 1,1 L",
+      "thLarge": "Këf yu xóot lu ëpp 25 mm, 1,1 L walla lu ko ëpp",
+      "thInfant": "Këf ngir lekk liir yu tollu ba 12 weer",
+      "thCooking": "Cini togg, yu ñu defar ngir àttan tàngooru togg",
+      "vnFlat": "Këf yu suufe, ngir téye walla togg lekk",
+      "vnSmall": "Këf yu xóot ngir téye lekk, ci suuf 1100 mL",
+      "vnMedium": "Këf yu xóot ngir téye lekk, jóge ci 1100 mL ba ci suuf 3000 mL",
+      "vnStorage": "Këf yu xóot ngir téye lekk, 3000 mL walla lu ko ëpp",
+      "vnCooking": "Këf yu xóot ngir togg",
+      "vnCups": "Kaasa ak bol yu ndaw",
+      "cnFlat": "Asiyet yi, yu xóot 25 mm walla lu ko suufe",
+      "cnSmall": "Ndaa yu ndaw yu xóot, ci suuf 1,1 L, yu dul kaasa",
+      "cnLarge": "Ndaa yu rëy yu xóot, jóge ci 1,1 L ba ci suuf 3 L",
+      "cnStorage": "Ndaa denc, 3 L walla lu ko ëpp",
+      "cnCups": "Kaasa, ngir ndox walla naan",
+      "cnCooking": "Cini togg, ngir tàngal lekk",
+      "eaeuLarge": "Ndaa yu rëy yu xóot, 1,1 L walla lu ko ëpp",
+      "eaeuStorage": "Këfi denc yu xóot"
+    },
+    "judged": {
+      "average": "yemoo ci 6 këf",
+      "each": "benn ci 6 yi",
+      "averageOf": "yemoo ci {count} këf",
+      "eachOf": "benn ci {count} yi"
+    },
+    "euRules": "Sàrti EU dañuy dox fii.",
+    "law": "Tëral na ko <link>{law}</link>.",
+    "inForce": "Mi ngi dox dale {date}.",
+    "atMost": "Ab këf day jàll su génneewul lu ëpp dig bi: sàrt bi dafay wax “ci biir gën jëgg”.",
+    "ppm": "ppm fii mooy miligaraam ci liitar bu ndoxu nattu bi (mg/L).",
+    "unknown": "Wóoralaguñu sàrt yi ci {region}.",
+    "none": "Amul sàrt ci {region} buy tëral dig ngir plon ak kadmiyòm bi ab këf bu ñu lakk mëna génne (seetu nañu ci {date}).",
+    "noneSource": "Fu mu jóge: <link>{law}</link>.",
+    "choosePrompt": "Tànnal sa réew walla sa diiwaan ngir gis sàrtam yi."
+  },
+  "equivalents": {
+    "buyingIn": "Jënd ci",
+    "label": "{library, select, US {Yu yam ak moom yi ñuy jaay ci US} UK {Yu yam ak moom yi ñuy jaay ci UK} EU {Yu yam ak moom yi ñuy jaay ci EU} JP {Yu yam ak moom yi ñuy jaay ci Sapoŋ} other {Yu yam ak moom yi ñuy jaay ci Ostrali ak Nuwel Selànd}}",
+    "caption": "{library, select, US {Jumtukaay yi ñu jaayul ci US, kenn ku nekk ak bi gëna jege bi ñuy jaay fa} UK {Jumtukaay yi ñu jaayul ci UK, kenn ku nekk ak bi gëna jege bi ñuy jaay fa} EU {Jumtukaay yi ñu jaayul ci EU, kenn ku nekk ak bi gëna jege bi ñuy jaay fa} JP {Jumtukaay yi ñu jaayul ci Sapoŋ, kenn ku nekk ak bi gëna jege bi ñuy jaay fa} other {Jumtukaay yi ñu jaayul ci Ostrali ak Nuwel Selànd, kenn ku nekk ak bi gëna jege bi ñuy jaay fa}}",
+    "material": "Ci ab rëset",
+    "soldIn": "Jaayees na ko ci",
+    "closest": "{library, select, US {Bi gëna jege bi ñuy jaay ci US} UK {Bi gëna jege bi ñuy jaay ci UK} EU {Bi gëna jege bi ñuy jaay ci EU} JP {Bi gëna jege bi ñuy jaay ci Sapoŋ} other {Bi gëna jege bi ñuy jaay ci Ostrali ak Nuwel Selànd}}",
+    "apart": "dafay wuute ci {grams} g ci 100 g bu nekk",
+    "noneClose": "Dara ci biir 15 g ci 100 g bu nekk: méngale ci simi.",
+    "loading": "Mi ngi yeb dencukaay bi…",
+    "failed": "Dencukaay bi mënul yebu. Jéemaatal ci kanam.",
+    "choosePrompt": "Tànnal sa réew walla sa diiwaan ngir gis li ñuy jaay fa."
+  },
+  "stull": {
+    "title": "Taabalu Stull: silis jëme ci alimin ci formil bu benn",
+    "regions": {
+      "unfused": "seeyul",
+      "matte": "mat",
+      "semi-matte": "digg-matte",
+      "bright": "melax",
+      "underfired": "lakkuwul bu doy",
+      "crazed": "am xar yu sew"
+    },
+    "keyBright": "Rëdd wu am tomb: fu emayi Stull gënoon a melaxee.",
+    "keyCrazed": "Rëdd yi ñu rëdd: fu ñu amee xar yu sew.",
+    "note": "Ab gidd la, du wax bu wóor. R. T. Stull (Transactions of the American Ceramic Society, 1912) lakk na lu jege cone 11 ak flux yi tëral ci 0,3 K₂O ak 0,7 CaO; yeneen flux yi ak lakk yi dañuy toxal diiwaan yi, te ab emay bu mat ndax lakkuwul bu doy rekk mën na tëggu ni melax ba tey. Diiwaan yi ñu ngi ni Glazy di leen rëddee.",
+    "inGuide": "Silis (SiO₂) ci jàll gi, jóge ci lu jege 1 ba 7, ak alimin (Al₂O₃) ci kow, jóge ci 0 ba 1, ñaar yépp jóge ci formil bu benn. Xeeti bopp yi dañuy yaatu jóge ci càmmooñ: seeyul ci kow càmmooñ, gannaaw booba mat, gannaaw booba digg-matte. Wàll bi amul melo ci seen ndijoor mooy melax, te rëdd wu am tomb bi ci biir mooy fu emayi Stull gënoon a melaxee. Lakkuwul bu doy mi ngi ci suuf ndijoor, ak alimin bu néew ak silis bu bari. Rëdd yi ñu rëdd, suufe ci taabal bi ak ci wetu càmmooñam, mooy fu nattuam yi amee xar yu sew."
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "I don",
+    "keepHeading": "I ka baara mara",
+    "signUpHeading": "I ka kɔnti dabɔ",
+    "signInLead": "Bisimila kokura i ka glaze sɛbɛnmaralan kɔnɔ.",
+    "keepLead": "I ye fɛn o fɛn dabɔ i n’a fɔ {name}, o bɛɛ mara: i ka imɛli ni tɛmɛsiri dɔ fara a kan. A bɛ to fu ye.",
+    "signUpLead": "Fu don. I ka glaze kɛcogow, baarakɛminɛnw ani kɔrɔsili sɛbɛnw bɛ mara gundo la i ka kɔnti kɔnɔ.",
+    "trialNote": "Kɔnti bɛ i bolo kaban wa? Kɔntidon bɛ i ye min dabɔ i n’a fɔ {name} na a kɔnɔ. Kura yan wa? <signup>Kɔnti dɔ dabɔ</signup> walasa k’a mara o nɔ na.",
+    "email": "Imɛli",
+    "password": "Tɛmɛsiri",
+    "passwordHint": "Sɛbɛnni 8 a dɔgɔyalenba la.",
+    "confirmation": "Tɛmɛsiri sɛmɛntiya",
+    "keepSignedIn": "N to kɔnti kɔnɔ nin minɛn kan",
+    "passwordMissing": "I ka tɛmɛsiri sɛbɛn.",
+    "createAccount": "Kɔnti dabɔ",
+    "signIn": "I don",
+    "haveAccount": "Kɔnti bɛ i bolo kaban wa? <signin>I don</signin>",
+    "privacy": "I ka imɛli ani i bɛ min mara bɛ baara kɛ i ka kɔnti bolili dɔrɔn ye, ani u bɛ mara Amazon Web Services fɛ US kɔnɔ. <privacy>Glazecalc b’i ka kunnafoniw mara cogo min na</privacy>",
+    "terms": "Ni i bɛ kɔnti dɔ dabɔ, i bɛ sɔn <terms>Baarakɛli sariyaw</terms> ma.",
+    "dataNotice": "Glazecalc ye poroze fu bolokɛnɛma ye, ani kɔntiw bɛ mara sɛrivɛriw kan Etazini. I bɛ se ka ɲɛminɛsɛbɛnw kalan ani ka jatebɔlan kɔrɔbɔ kɔnti kɔ, walima ka i yɛrɛ kɔpi boli. Ni i bɛ kɔnti dabɔ yan, o ye i yɛrɛ ka latigɛli ye, ani poroze tɛ kunko ta a la. <where>I ka kɔnti bɛ mara yɔrɔ min na, ani i ka sugandili</where>",
+    "forgot": "I ɲinana i ka tɛmɛsiri kɔ wa? A labɛn kokura",
+    "newHere": "Kura yan wa? <signup>Kɔnti fu dabɔ</signup>",
+    "signUpFailed": "Fili: ma se ka kɔnti dabɔ.",
+    "signInFailed": "Fili: ma se ka don kɔnti kɔnɔ.",
+    "or": "walima",
+    "passkeySignIn": "I don ni tɛmɛkile ye",
+    "passkeyHint": "Tɛmɛkile bɛ baara kɛ ni i bolokɔni taamasiɲɛ, ɲɛda walima ekɛran datuguli ye tɛmɛsiri nɔ na. Kelen fara a kan i ka kɔnti ɲɛ kan."
+  },
+  "secondStep": {
+    "heading": "Taabolo fila kɔntidon",
+    "signingInAs": "I ka tɛmɛsiri ye tiɲɛ ye. Taabolo kelen tugun walasa ka don i n’a fɔ {email}.",
+    "leadCode": "I ka sɛmɛntiyali apilikasiyɔn dayɛlɛn ani kɔdu sɛbɛn a bɛ min jira Glazecalc ye.",
+    "leadPasskey": "Baara kɛ n’i ka tɛmɛkile ye walasa ka kɔntidon dafa.",
+    "leadRecovery": "I ye kɔsegi kɔdu minnu mara tuma min i ye taabolo fila kɔntidon dayɛlɛn, u kelen sɛbɛn. Kɔdu kelen-kelen bɛɛ bɛ baara kɛ siɲɛ kelen.",
+    "code": "Kɔdu ka bɔ i ka sɛmɛntiyali apilikasiyɔn na",
+    "codeHint": "Jate {digits}. Kɔdu kura bɛ jira segɔndi 30 kelen-kelen bɛɛ la.",
+    "codeFormat": "Jate {digits} kɔdu sɛbɛn ka bɔ i ka sɛmɛntiyali apilikasiyɔn na.",
+    "recoveryCode": "Kɔsegi kɔdu",
+    "recoveryHint": "A bɛ i n’a fɔ abcde-12345.",
+    "recoveryMissing": "I ka kɔsegi kɔduw kelen sɛbɛn.",
+    "finish": "Kɔntidon dafa",
+    "usePasskey": "Baara kɛ ni tɛmɛkile ye",
+    "noPasskeysHere": "Nin yɛlɛmabaga tɛ se ka baara kɛ ni tɛmɛkilew ye. Sira wɛrɛ kɛ duguma, walima i don minɛn dɔ kan min bɛ se.",
+    "useRecovery": "Kɔsegi kɔdu kɛ o nɔ na",
+    "useApp": "I ka sɛmɛntiyali apilikasiyɔn kɛ o nɔ na",
+    "startOver": "Daminɛ kokura",
+    "reloadNote": "Nin taabolo bɛ makɔnɔ miniti {minutes}. Ni i bɔra walima ka nin ɲɛ dayɛlɛn kokura, i ka kan ka i ka tɛmɛsiri sɛbɛn tugun.",
+    "expired": "Kɔntidon mɛɛnna kojugu. I ka tɛmɛsiri sɛbɛn kokura."
+  },
+  "passkey": {
+    "cancelled": "Tɛmɛkile ma kɛ: ɲinini dabilala walima a waati tɛmɛna, walima tɛmɛkile tɛ nin minɛn kan Glazecalc ye. A lajɛ kokura, walima sira wɛrɛ kɛ.",
+    "registered": "Nin tɛmɛkile bɛ i ka kɔnti kan kaban.",
+    "browserFailed": "Nin yɛlɛmabaga ma se ka baara kɛ ni tɛmɛkile ye. A lajɛ kokura, walima sira wɛrɛ kɛ."
+  },
+  "forgot": {
+    "heading": "I ka tɛmɛsiri labɛn kokura",
+    "checkInbox": "I ka imɛli marayɔrɔ ni ɲaman-imɛli sɛgɛsɛgɛ. Ni foyi ma se, ladɛrɛsi sɛgɛsɛgɛ k’a ɲini kokura.",
+    "intro": "I ka kɔnti imɛli sɛbɛn, an bɛna liyɛn dɔ ci i ma walasa ka tɛmɛsiri kura sugandi.",
+    "email": "Imɛli:",
+    "send": "Labɛnni-kokura liyɛn ci",
+    "back": "Kɔsegi kɔntidon ma",
+    "failed": "Fili: ma se ka labɛnni-kokura imɛli ci. A lajɛ kokura."
+  },
+  "reset": {
+    "heading": "Tɛmɛsiri kura sugandi",
+    "signIn": "I don",
+    "incomplete": "Nin ɲɛ mako bɛ liyɛn na ka bɔ tɛmɛsiri labɛnni-kokura imɛli la, ani nin ma dafa.",
+    "askAgain": "Liyɛn kura dɔ ɲini",
+    "password": "Tɛmɛsiri kura:",
+    "confirmation": "Tɛmɛsiri kura sɛmɛntiya:",
+    "save": "Tɛmɛsiri kura mara",
+    "hint": "Sɛbɛnni 8 a dɔgɔyalenba la. Minɛn o minɛn donnen bɛ kɔnti kɔnɔ, u bɛɛ bɛna bɔ kɔnɔ.",
+    "failed": "Fili: ma se ka tɛmɛsiri falen. A lajɛ kokura.",
+    "secondStep": "Ni i ka kɔnti bɛ baara kɛ ni taabolo fila kɔntidon ye, i mako bɛ to i ka sɛmɛntiyali apilikasiyɔn, tɛmɛkile walima kɔsegi kɔdu la halibi walasa ka don."
+  },
+  "account": {
+    "trialTitle": "I ka kɔrɔbɔli",
+    "trialLead": "I bɛ ka Glazecalc kɔrɔbɔ i n’a fɔ {name}.",
+    "keepHeading": "I ka baara mara",
+    "keepText": "Nin kɔrɔbɔli ni fɛn o fɛn b’a kɔnɔ bɛ bɔ {date} don. Kɔnti fu dabɔ walasa k’u mara: i ka glaze kɛcogow, baarakɛminɛnw ani kɔrɔsili sɛbɛnw bɛ to i n’a fɔ u bɛ cogo min na, ani {name} bɛ to i n’a fɔ i ka tɔgɔ jiralen.",
+    "createAccount": "Kɔnti dabɔ",
+    "title": "I ka kɔnti",
+    "signedInAs": "I donnen bɛ i n’a fɔ {email}.",
+    "contents": "Nin ɲɛ kan",
+    "changeHeading": "I ka tɛmɛsiri falen",
+    "current": "Sisan tɛmɛsiri",
+    "currentMissing": "I ka sisan tɛmɛsiri sɛbɛn.",
+    "password": "Tɛmɛsiri kura",
+    "passwordHint": "Sɛbɛnni 8 a dɔgɔyalenba la. Minɛn tɔw minnu donnen bɛ nin kɔnti kɔnɔ, olu bɛna bɔ kɔnɔ.",
+    "confirmation": "Tɛmɛsiri kura sɛmɛntiya",
+    "change": "Tɛmɛsiri falen",
+    "changeFailed": "Fili: ma se ka tɛmɛsiri falen. A lajɛ kokura.",
+    "deleteHeading": "I ka kɔnti jɔsi",
+    "deleteText": "Nin b’i ka kɔnti ni fɛn o fɛn i y’a mara bɔ: glaze kɛcogow, baarakɛminɛnw, fɛn faralenw, kɔrɔsili sɛbɛnw, jɛnili sɛbɛnw ani laadilikan. A tɛ se ka kɔsegi.",
+    "deletePassword": "I ka tɛmɛsiri, walasa k’a sɛmɛntiya",
+    "deletePasswordMissing": "I ka tɛmɛsiri sɛbɛn walasa k’a sɛmɛntiya.",
+    "delete": "N ka kɔnti jɔsi",
+    "deleteFailed": "Fili: ma se ka kɔnti jɔsi. A lajɛ kokura.",
+    "unverifiedHeading": "I ka imɛli sɛmɛntiya",
+    "unverifiedText": "An ye liyɛn dɔ ci {email} ma tuma min i ye nin kɔnti dabɔ. A dayɛlɛn walasa k’a sɛmɛntiya ko ladɛrɛsi ye e ta ye. Fo o tuma, an bɛ imɛli ci a ma dɔrɔn ni i y’a ɲini, i n’a fɔ tɛmɛsiri labɛnni kokura.",
+    "resend": "Liyɛn ci kokura",
+    "resendFailed": "Fili: ma se ka liyɛn ci. A lajɛ kokura.",
+    "emailHeading": "I ka imɛli falen",
+    "emailText": "An bɛ liyɛn dɔ ci ladɛrɛsi kura ma, ani i ka imɛli bɛ falen ni i y’a dayɛlɛn. An b’a fɔ i ka sisan ladɛrɛsi ma fana. Minɛn o minɛn donnen bɛ nin kɔnti kɔnɔ, u bɛɛ bɛna bɔ kɔnɔ.",
+    "newEmail": "Imɛli kura",
+    "emailPassword": "I ka tɛmɛsiri, walasa k’a sɛmɛntiya",
+    "emailSend": "Liyɛn ci",
+    "emailFailed": "Fili: ma se ka liyɛn ci. A lajɛ kokura.",
+    "signOutHeading": "I bɔ kɔnɔ yɔrɔ bɛɛ",
+    "signOutText": "A b’i bɔ kɔnɔ minɛn bɛɛ kan, nin kelen bɛ a la, ani a b’i ka tɛmɛsɛbɛnw n’i ka tilali liyɛnw jɔ. Baara kɛ n’a ye ni i ye minɛn dɔ tunun walima i b’a miiri mɔgɔ wɛrɛ b’i ka kɔntidon sɔrɔ.",
+    "signOutButton": "I bɔ kɔnɔ yɔrɔ bɛɛ",
+    "signOutFailed": "Fili: ma se ka bɔ kɔnɔ. A lajɛ kokura.",
+    "confirmStep": "Taabolo fila kɔntidon dayɛlɛnnen don, o la a sɛmɛntiya ko e don: i ka tɛmɛsiri ni taabolo filanan dɔ."
+  },
+  "mfa": {
+    "heading": "Taabolo fila kɔntidon",
+    "intro": "Taabolo filanan dɔ ɲini ni i bɛ don kɔnti kɔnɔ, ka fara i ka tɛmɛsiri kan: kɔdu ka bɔ sɛmɛntiyali apilikasiyɔn na, walima tɛmɛkile. O tuma mɔgɔ min b’i ka tɛmɛsiri dɔn, o tɛ se ka don halibi.",
+    "loadFailed": "Ma se k’i ka taabolo fila kɔntidon don. Ɲɛ dayɛlɛn kokura.",
+    "on": "Taabolo fila kɔntidon dayɛlɛnnen don.",
+    "onText": "I bɛ don ni i ka tɛmɛsiri ni taabolo filanan ye, walima ni tɛmɛkile kelen ye.",
+    "off": "Taabolo fila kɔntidon datugulen don.",
+    "badgeOn": "Dayɛlɛnnen",
+    "badgeOff": "Datugulen",
+    "offText": "Walasa k’a dayɛlɛn, sɛmɛntiyali apilikasiyɔn dɔ sigi walima tɛmɛkile dɔ fara a kan.",
+    "confirmEmailFirst": "I ka imɛli sɛmɛntiya fɔlɔ, san fɛ. An bɛ baara kɛ n’a ye walasa k’a fɔ i ma falenniw kan i bɛ don cogo min na, ani ka dɛmɛ don ni i ye i ka taabolo filanan tunun.",
+    "appHeading": "Sɛmɛntiyali apilikasiyɔn",
+    "appText": "Apilikasiyɔn dɔ i ka telefɔni kan walima i ka tɛmɛsiri-maralan kɔnɔ bɛ kɔdu kura jira segɔndi 30 kelen-kelen bɛɛ la, ka sɛbɛn ni i bɛ don kɔnti kɔnɔ.",
+    "addApp": "Sɛmɛntiyali apilikasiyɔn sigi",
+    "removeApp": "Sɛmɛntiyali apilikasiyɔn bɔ",
+    "added": "A farala a kan {date}.",
+    "lastUsed": "A kɛra laban {date}.",
+    "notUsed": "A ma kɛ fɔlɔ.",
+    "passkeysHeading": "Tɛmɛkilew",
+    "passkeysText": "Tɛmɛkile b’i don kɔnti kɔnɔ ni i bolokɔni taamasiɲɛ, ɲɛda walima ekɛran datuguli ye, nin minɛn walima i ka telefɔni kan. A bɛ se ka kɛ i ka taabolo filanan ye, walima k’i don a kelen na, i ka tɛmɛsiri kɔ.",
+    "noPasskeysHere": "Nin yɛlɛmabaga tɛ se ka tɛmɛkilew dabɔ walima ka baara kɛ n’u ye. Yɛlɛmabaga walima minɛn wɛrɛ lajɛ.",
+    "addPasskey": "Tɛmɛkile dɔ fara a kan",
+    "removePasskey": "Tɛmɛkile bɔ",
+    "rename": "Tɔgɔ falen",
+    "remove": "A bɔ",
+    "renameLabel": "Tɔgɔ kura \"{name}\" ye",
+    "saveName": "Tɔgɔ mara",
+    "name": "Tɛmɛkile tɔgɔ",
+    "nameHint": "Walasa i ka se k’i ka tɛmɛkilew danfara, i n’a fɔ \"Ɔridinatɛri\" walima \"Telefɔni\".",
+    "nameCheck": "Tɔgɔ di tɛmɛkile ma ka ta sɛbɛnni 1 fo {most}.",
+    "passkeyLimit": "Tɛmɛkile {most} bɛ i bolo, kɔnti bɛ se ka se min ma caya la. Kelen bɔ walasa ka wɛrɛ fara a kan.",
+    "codesTitle": "Kɔsegi kɔduw",
+    "codesLeft": "{count, plural, other {Kɔsegi kɔdu # bɛ {total} kɔnɔ ka tɔ to.}} Ni i tɛ se ka baara kɛ n’i ka apilikasiyɔn walima tɛmɛkile ye, kɔdu b’i don o nɔ na. Kɔdu kelen-kelen bɛɛ bɛ baara kɛ siɲɛ kelen.",
+    "codesLow": "Kɔdu kuraw dabɔ joona. Ni u banna ani i y’i ka apilikasiyɔn ni tɛmɛkilew tunun, i tɛ se ka don kɔnti kɔnɔ.",
+    "newCodes": "Kɔsegi kɔdu kuraw dabɔ",
+    "offHeading": "A datuguli",
+    "offWhat": "Taabolo fila kɔntidon bɛ to dayɛlɛnnen k’a to sɛmɛntiyali apilikasiyɔn walima tɛmɛkile bɛ i bolo. U laban bɔli b’a datugu, ani o tuma:",
+    "offPassword": "Kɔntidon mako bɛ to i ka tɛmɛsiri dɔrɔn na, o la mɔgɔ o mɔgɔ b’a dɔn bɛ se ka don.",
+    "offCodes": "I ka kɔsegi kɔduw bɛ jɔ baara la.",
+    "offSignOut": "Minɛn tɔ bɛɛ minnu donnen b’i ka kɔnti kɔnɔ bɛ bɔ kɔnɔ. Nin kelen bɛ to kɔnɔ.",
+    "offEmail": "An bɛ imɛli ci i ma ko a datugura.",
+    "offRemoveApp": "Taabolo fila kɔntidon datugu (bɛ apilikasiyɔn bɔ)",
+    "offRemoveAppFirst": "Apilikasiyɔn bɔ, walasa k’a datuguli daminɛ",
+    "offPasskeys": "{count, plural, other {Walasa k’a datugu, i ka tɛmɛkile # bɔ Tɛmɛkilew kɔrɔ, san fɛ.}}",
+    "offPasskeysToo": "{count, plural, other {Tɛmɛkile # fana bɛ i bolo: u bɔ Tɛmɛkilew kɔrɔ, san fɛ, ka fara apilikasiyɔn kan.}}",
+    "addAppText": "Walasa ka sɛmɛntiyali apilikasiyɔn dɔ sigi, a sɛmɛntiya fɔlɔ ko e don.",
+    "removeAppText": "Walasa ka sɛmɛntiyali apilikasiyɔn bɔ, a sɛmɛntiya ko e don.",
+    "addPasskeyText": "Tɔgɔ di tɛmɛkile ma ani k’a sɛmɛntiya ko e don. O kɔ i ka yɛlɛmabaga b’i ɲininka ka tɛmɛkile dabɔ.",
+    "removePasskeyText": "Walasa ka tɛmɛkile \"{name}\" bɔ, a sɛmɛntiya ko e don.",
+    "newCodesText": "Kɔdu kuraw bɛ bila kɔrɔw nɔ na, minnu bɛ jɔ baara la. A sɛmɛntiya ko e don.",
+    "lastFactor": "Nin ye i ka taabolo filanan laban ye, o la taabolo fila kɔntidon bɛ datugu ani i ka kɔsegi kɔduw bɛ jɔ baara la.",
+    "continue": "A taa a fɛ",
+    "cancel": "A dabila",
+    "password": "I ka tɛmɛsiri",
+    "factorLegend": "Ani i ka taabolo filanan",
+    "passkeyNext": "I ka yɛlɛmabaga bɛ i ka tɛmɛkile ɲini ni i bɛ taa a fɛ.",
+    "passkeyReadyText": "I ni ce. Sisan tɛmɛkile \"{name}\" dabɔ: ni i bɛ butɔn digi, i ka yɛlɛmabaga b’i ka bolokɔni taamasiɲɛ, ɲɛda walima ekɛran datuguli, walima i ka telefɔni ɲini. Ni a ma baara kɛ, i bɛ se k’a lajɛ kokura miniti {minutes} kɔnɔ sɛmɛntiyali kura kɔ.",
+    "passkeyCreate": "Tɛmɛkile fara a kan sisan",
+    "useApp": "I ka sɛmɛntiyali apilikasiyɔn kɛ o nɔ na",
+    "usePasskey": "Tɛmɛkile dɔ kɛ o nɔ na",
+    "useRecovery": "Kɔsegi kɔdu dɔ kɛ o nɔ na",
+    "failed": "Fili: ma se ka falenni kɛ. A lajɛ kokura.",
+    "setupHeading": "I ka sɛmɛntiyali apilikasiyɔn sigi",
+    "setupOpen": "I ka sɛmɛntiyali apilikasiyɔn dayɛlɛn ani ka kɔnti farali sugandi.",
+    "setupScan": "Nin QR kɔdu sɛkani ni apilikasiyɔn ye, walima ka kile sɛbɛn.",
+    "setupTap": "Butɔn digi walasa ka Glazecalc fara sɛmɛntiyali apilikasiyɔn walima tɛmɛsiri-maralan kan nin telefɔni kan.",
+    "showQr": "QR kɔdu jira, walasa k’a sigi minɛn wɛrɛ kan",
+    "setupScanOther": "A sɛkani ni sɛmɛntiyali apilikasiyɔn ye minɛn tɔ kan.",
+    "qrAlt": "QR kɔdu Glazecalc farali ye sɛmɛntiyali apilikasiyɔn kan",
+    "key": "Kile",
+    "copyKey": "Kile kɔpi",
+    "openInApp": "A fara sɛmɛntiyali apilikasiyɔn kan nin minɛn kan",
+    "clipboardNote": "Sɛbɛnni kɔpilen bɛ se ka to i ka kɔpi-marayɔrɔ kɔnɔ ani ka se i ka minɛn tɔw ma. A nɔrɔ tɛrɛmɛ i ka tɛmɛsiri-maralan kɔnɔ, o kɔ i ka kɔpi-marayɔrɔ lankolon kɛ.",
+    "setupCode": "Jate {digits} kɔdu sɛbɛn apilikasiyɔn bɛ min jira sisan Glazecalc ye",
+    "setupFinish": "Sigili dafa",
+    "codesHeading": "I ka kɔsegi kɔduw",
+    "codesText": "Ninnu mara yɔrɔ lafiyalen dɔ la, i n’a fɔ i ka tɛmɛsiri-maralan, walima k’u bɔ sɛbɛn kan k’u mara i ka sɛbɛnw fɛ. Ni i tɛ se ka baara kɛ n’i ka apilikasiyɔn walima tɛmɛkile ye, kɔdu b’i don o nɔ na. Kɔdu kelen-kelen bɛɛ bɛ baara kɛ siɲɛ kelen. U bɛ jira sisan dɔrɔn.",
+    "print": "Kɔduw bɔ sɛbɛn kan",
+    "printNote": "Kɔdu kelen-kelen bɛɛ bɛ baara kɛ siɲɛ kelen. Nin ɲɛ mara yɔrɔ lafiyalen dɔ la.",
+    "download": "A telezarizɛ i n’a fɔ sɛbɛnni fiyɛ",
+    "copy": "Kɔduw kɔpi",
+    "copied": "A kɔpira.",
+    "copyFailed": "Ma se ka kɔpi. Sɛbɛnni sugandi k’a kɔpi.",
+    "saved": "N y’u mara",
+    "fileTitle": "Glazecalc kɔsegi kɔduw {email} ye",
+    "fileNote": "Kɔdu kelen-kelen bɛɛ bɛ baara kɛ siɲɛ kelen. Nin fiyɛ mara yɔrɔ lafiyalen dɔ la."
+  },
+  "export": {
+    "heading": "N ka kunnafoniw telezarizɛ",
+    "text": "I ka kɔnti bɛ min mara bɛɛ kɔpi mara i n’a fɔ fiyɛ kelen: i ka kunnafoniw, labɛncogow, minɛnw minnu bɛ i bolo, glaze kɛcogow, baarakɛminɛnw, fɛn faralenw, kɔrɔsili sɛbɛnw, jɛnili sɛbɛnw, laadilikan ani ɲamanmara. I ka tɛmɛsiri t’a kɔnɔ. Fiyɛ mara yɔrɔ gundolama dɔ la, barisa i ye min mara bɛɛ b’a kɔnɔ.",
+    "json": "A bɛɛ telezarizɛ (JSON)",
+    "csvText": "Walima i ka glaze kɛcogow dɔrɔn walima i yɛrɛ ka baarakɛminɛnw dɔrɔn jatebɔ-sɛbɛn mara, ka dayɛlɛn Excel, Numbers walima Sheets kɔnɔ.",
+    "recipes": "Glaze kɛcogow (CSV)",
+    "materials": "Baarakɛminɛnw (CSV)"
+  },
+  "import": {
+    "heading": "N ka kunnafoniw ladon",
+    "text": "Sɛbɛnw na ka bɔ Glazecalc kunnafoni fiyɛ la (JSON fiyɛ ka bɔ N ka kunnafoniw telezarizɛ la) nin kɔnti kɔnɔ: ka bɔ kɔnti wɛrɛ la, walima kɔpi dɔ i y’a mara. I bɛ min b’a kɔnɔ ye sani foyi ka fara a kan.",
+    "never": "Sɛbɛnw dɔrɔn bɛ ladon, ani ni i y’a sugandi, labɛncogow, sɔngɔw ani minɛnw minnu bɛ i bolo. Kɔnti, a ka imɛli, kɔntidon taabolow, tɛmɛsɛbɛnw, tilali liyɛnw, tariku walima ɲamanmara tɛ abada.",
+    "choose": "Glazecalc kunnafoni fiyɛ dɔ sugandi (.json)",
+    "tooBig": "Nin fiyɛ ka bon 20 MB ye, kɔnɔdonna kelen hakɛ danba ye min ye.",
+    "notJson": "Nin fiyɛ tɛ se ka kalan. JSON fiyɛ sugandi ka bɔ N ka kunnafoniw telezarizɛ la.",
+    "previewFailed": "Ma se ka nin fiyɛ kalan. A lajɛ kokura.",
+    "previewHeading": "Nin fiyɛ bɛ min mara",
+    "row": "{what}: {new} bɛ fara a kan, {identical} bɛ yan kaban (tɛmɛna), {similar} ni tɔgɔ kelen ye ni i ta dɔ ye",
+    "kinds": {
+      "recipes": "{count, plural, other {glaze kɛcogo #}}",
+      "materials": "{count, plural, other {baarakɛminɛn #}}",
+      "additives": "{count, plural, other {fɛn faralen #}}",
+      "firing": "{count, plural, other {jɛnili sɛbɛn #}}",
+      "notes": "{count, plural, other {sɛbɛnmaralan sɛbɛn #}}",
+      "advice": "{count, plural, other {laadilikan #}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, other {Fɛn # bɛ baarakɛminɛn dɔ tɔgɔ fɔ min tɛ fiyɛ kɔnɔ. U b’u ka sɛgɛsɛgɛli mara, nka u tɛ tɛmɛnen ye baarakɛminɛn dɔ ma tugun.}}",
+      "firingLinkDropped": "{count, plural, other {Tɛmɛni # jɛnili sɛbɛn ma min tɛ fiyɛ kɔnɔ, o tora kɛnɛma.}}",
+      "noteUnlinked": "{count, plural, other {Sɛbɛnmaralan sɛbɛn # bɛ sɛbɛn dɔ ko la min tɛ fiyɛ kɔnɔ. U maralen bɛ i n’a fɔ sɛbɛn gansanw.}}",
+      "keyDropped": "{count, plural, other {Sɔngɔ walima minɛn # bɛ baarakɛminɛn dɔ tɔgɔ fɔ min tɛ fiyɛ kɔnɔ, ani a tora kɛnɛma.}}"
+    },
+    "similarHeading": "Tɔgɔ kelen, kɔnɔna danfaralen",
+    "similarText": "Ninnu tɔgɔ ni sɛbɛn dɔ ye kelen ye min b’i bolo kaban, nka kɔnɔna tɛ kelen ye. A sugandi kelen-kelen bɛɛ ye mun ka kan ka kɛ.",
+    "replaceNote": "A bila nɔ na bɛ fiyɛ ta sigi i ta nɔ na. I ta bɛ to sɛbɛn tariku kɔnɔ, o la i bɛ se ka kɔsegi a ma.",
+    "allBoth": "U fila bɛɛ mara bɛɛ ye",
+    "allSkip": "Tɛmɛ bɛɛ kan",
+    "allReplace": "Bila bɛɛ nɔ na",
+    "choiceBoth": "U fila bɛɛ mara",
+    "choiceSkip": "Tɛmɛ",
+    "choiceReplace": "Bila n ta nɔ na",
+    "yours": "I ta: {title}",
+    "untitled": "Tɔgɔntan",
+    "chooseEach": "A sugandi mun ka kan ka kɛ sɛbɛn kelen-kelen bɛɛ la min tɔgɔ ni i ta dɔ ye kelen ye.",
+    "optionsHeading": "A ta ka bɔ fiyɛ la fana",
+    "optPreferences": "{count, plural, other {labɛncogo #, n ta nɔ na}}",
+    "optPrices": "{count, plural, other {baarakɛminɛn sɔngɔ #; fiyɛ sɔngɔ bɛ se baarakɛminɛn ye n ye sɔngɔ sigi min ye fana}}",
+    "optShelf": "{count, plural, other {minɛn # minnu bɛ i bolo, faralen n ta kan}}",
+    "overLimit": "Nin tun bɛna sɛbɛn {count} fara a kan, nka yɔrɔ b’i ka kɔnti la {room} wɛrɛ ye. Sɛbɛn dɔw bɔ, walima ka tɛmɛ ninnu dɔw kan.",
+    "nothingNew": "Fɛn bɛɛ nin fiyɛ kɔnɔ bɛ yan kaban.",
+    "import": "A ladon",
+    "cancel": "Fiyɛ wɛrɛ sugandi",
+    "importFailed": "Kɔnɔdonna ma baara kɛ. Foyi ma ladon. A lajɛ kokura.",
+    "problemRow": "{kind, select, recipes {Glaze kɛcogo} materials {Baarakɛminɛn} additives {Fɛn faralen} firing {Jɛnili sɛbɛn} notes {Sɛbɛnmaralan sɛbɛn} advice {Laadilikan} other {Sɛbɛn}} {number} {title}: {reason}",
+    "problemNotObject": "sɛbɛn tɛ",
+    "problemMissing": "{field} tɛ yen",
+    "problemInvalid": "{field} tɛ tiɲɛ ye",
+    "doneHeading": "Kɔnɔdonna banna",
+    "doneRow": "{what}: {added} farala a kan, {replaced} bilala nɔ na, {skipped} tɛmɛna",
+    "undoText": "I bɛ se ka nin kɔnɔdonna kɔsegi fo {date}. Kɔsegi bɛ fɛn bɛɛ bɔ a ye min fara a kan, ni falenni o falenni kɛra o sɛbɛnw na kabini o waati, ani k’a bila nɔ na a ye minnu falen.",
+    "undo": "Nin kɔnɔdonna kɔsegi",
+    "undone": "Kɔnɔdonna kɔsegira.",
+    "undoFailed": "Ma se ka kɔnɔdonna kɔsegi. A lajɛ kokura.",
+    "again": "Fiyɛ wɛrɛ ladon"
+  },
+  "trash": {
+    "heading": "Ɲamanmara",
+    "text": "I bɛ min bɔ i ka sɛbɛnmaralan kɔnɔ bɛ makɔnɔ Ɲamanmara la tile 30 kɔnɔ. A kɔsegi ka bɔ yen, walima k’a jɔsi pewu.",
+    "open": "Ɲamanmara dayɛlɛn"
+  },
+  "shared": {
+    "heading": "Glaze kɛcogo tilalenw",
+    "text": "I bɛ glaze kɛcogo minnu tila liyɛn fɛ, mɔgɔ o mɔgɔ bɛ ni liyɛn ye bɛ se k’a kalan kɔnti kɔ. Liyɛn bɛ jira siɲɛ kelen dɔrɔn, tuma min a dabɔra, o la a tɛ se ka jira yan. Walasa ka glaze kɛcogo dɔ tila kokura, liyɛn kura dabɔ glaze kɛcogo ka Caman kɔrɔ.",
+    "since": "A tilalen bɛ kabini {date}",
+    "notesShown": "Kɔrɔsili sɛbɛnw jiralen",
+    "notesHidden": "Kɔrɔsili sɛbɛnw ma jira",
+    "untitled": "Glaze kɛcogo tɔgɔntan",
+    "stop": "Tilali jɔ",
+    "stopName": "{name} tilali jɔ",
+    "stopped": "{name} tɛ tilalen ye tugun. A liyɛn tɛ baara kɛ tugun.",
+    "stopFailed": "O ma baara kɛ. A lajɛ kokura.",
+    "fetchFailed": "I ka glaze kɛcogo tilalenw ma se ka don. A lajɛ kokura.",
+    "none": "I tɛ ka glaze kɛcogo si tila."
+  },
+  "settings": {
+    "heading": "Labɛncogow",
+    "intro": "U maralen b’i ka kɔnti fɛ, o la u bɛ baara kɛ minɛn bɛɛ kan.",
+    "saveFailed": "Labɛncogo ma se ka mara. A lajɛ kokura.",
+    "language": {
+      "legend": "Kan",
+      "help": "Apilikasiyɔn, ɲɛminɛsɛbɛnw ani i ka imɛliw kan. A falenni bɛ nin ɲɛ dayɛlɛn o kan na.",
+      "saved": "A marala: {language}."
+    },
+    "region": {
+      "legend": "I bɛ baara kɛ yɔrɔ min na",
+      "none": {
+        "label": "Ma sugandi",
+        "saved": "A marala: mara si ma sugandi; daminɛw bɛ tugu i ka yɛlɛmabaga kɔ."
+      },
+      "saved": "A marala: {region}.",
+      "help": "Baarakɛminɛnw minnu bɛ feere yen, ani daminɛw jatew, donw, funteniw ani conew ye duguma. Fo i ka sugandi, u bɛ tugu i ka yɛlɛmabaga kan kɔ."
+    },
+    "format": {
+      "legend": "Jatew ni donw",
+      "auto": {
+        "label": "I n’a fɔ n ka kan ni mara",
+        "saved": "A marala: jatew ni donw i n’a fɔ i ka kan ni mara b’u sɛbɛn cogo min na."
+      },
+      "saved": "A marala: jatew ni donw i n’a fɔ {language} kɔnɔ.",
+      "help": "Jatew ni donw bɛ sɛbɛn cogo min na: 12,345.6 walima 12.345,6, ani tile ni kalo tugu-ɲɔgɔn-na."
+    },
+    "calendar": {
+      "legend": "Kalandiri",
+      "help": "Donw bɛ jira kalandiri min na. I bɛ don minnu sɛbɛn bɛ to Gerigɔri kalandiri la.",
+      "gregory": {
+        "label": "Gerigɔri",
+        "saved": "A marala: donw bɛ jira Gerigɔri kalandiri la."
+      },
+      "buddhist": {
+        "label": "Tayi Budisi waati",
+        "saved": "A marala: donw bɛ jira Tayi Budisi waati la."
+      },
+      "japanese": {
+        "label": "Zapɔn waati",
+        "saved": "A marala: donw bɛ jira Zapɔn waatiw la."
+      }
+    },
+    "digits": {
+      "legend": "Jatew",
+      "help": "Jatew bɛ jira jate-taamasiɲɛ minnu na. Kan dɔw b’u yɛrɛ ta sɔrɔ, i n’a fɔ Arabu, Bangali ani Hindi, ani i bɛ yɔrɔ min na b’a latigɛ minnu ka teli. I bɛ se ka jatew sɛbɛn ni u fila si ye.",
+      "auto": {
+        "label": "I n’a fɔ a ka teli i bɛ yɔrɔ min na",
+        "saved": "A marala: jatew i n’a fɔ a ka teli i bɛ yɔrɔ min na."
+      },
+      "western": {
+        "label": "Tilebin jatew, 0–9",
+        "saved": "A marala: jatew bɛ jira ni jatew 0–9 ye."
+      },
+      "native": {
+        "label": "Kan yɛrɛ jatew, ni u b’a la",
+        "saved": "A marala: jatew bɛ jira kan yɛrɛ jatew la, ni u b’a la."
+      }
+    },
+    "decimalMark": {
+      "legend": "Hakɛ sɛbɛnni",
+      "either": {
+        "label": "Pɛɛn-kɔɔmɛ walima pɛɛn desimali ye",
+        "example": "12,5 walima 12.5",
+        "saved": "A marala: hakɛw bɛ se ka sɛbɛn ni pɛɛn-kɔɔmɛ walima pɛɛn ye."
+      },
+      "comma": {
+        "label": "Pɛɛn-kɔɔmɛ desimali ye",
+        "saved": "A marala: hakɛw bɛ sɛbɛn ni pɛɛn-kɔɔmɛ ye desimali ye."
+      },
+      "point": {
+        "label": "Pɛɛn desimali ye",
+        "saved": "A marala: hakɛw bɛ sɛbɛn ni pɛɛn ye desimali ye."
+      },
+      "help": "Ni u fila si ye, hakɛ i n’a fɔ 1,250 bɛ kalan i ka jatew bɛ sɛbɛn cogo min na san fɛ."
+    },
+    "temperature": {
+      "legend": "Funteniw",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "A marala: funteniw °C la."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "A marala: funteniw °F la."
+      },
+      "help": "Fo i ka sugandi, nin bɛ tugu i ka mara kɔ: °F Etazini kɔnɔ, °C yɔrɔ tɔw la."
+    },
+    "cones": {
+      "legend": "Jɛnili",
+      "orton": {
+        "label": "Orton conew",
+        "example": "cone 04, cone 6",
+        "saved": "A marala: jɛnili Orton conew ma."
+      },
+      "sk": {
+        "label": "SK conew, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "A marala: jɛnili SK conew ma."
+      },
+      "temperature": {
+        "label": "Funteni, i n’a fɔ kiln kɔlɔsila porogaramu",
+        "saved": "A marala: jɛnili funteni fɛ."
+      },
+      "help": "Fo i ka sugandi, nin bɛ tugu i ka mara kɔ: Orton conew US, UK, Irilandi, Ositali ani Nuwɛlɛ Zelandi kɔnɔ, SK conew Zapɔn kɔnɔ, funteni Erɔpu tɔ kɔnɔ."
+    },
+    "density": {
+      "legend": "Glaze tɛliya (density)",
+      "sg": {
+        "label": "Specific gravity",
+        "saved": "A marala: glaze tɛliya i n’a fɔ specific gravity.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Degrees Baumé, ka bɔ hydrometer la",
+        "saved": "A marala: glaze tɛliya degrees Baumé la."
+      },
+      "pint": {
+        "label": "Pint weight, ouncew pinti imperiyali kelen kɔnɔ",
+        "saved": "A marala: glaze tɛliya i n’a fɔ pint weight."
+      },
+      "help": "Ɲɛminɛsɛbɛnw bɛ glaze tɛliya di cogo min na. Fo i ka sugandi, nin bɛ tugu i ka mara kɔ: degrees Baumé Itali ni Zapɔn kɔnɔ, specific gravity yɔrɔ tɔw la."
+    },
+    "currency": {
+      "legend": "Wari sɔngɔw ye",
+      "help": "I bɛ sɔngɔ minnu di baarakɛminɛnw ye, ani batch bɛ min sara, olu bɛ nin wari kɔnɔ. A falenni tɛ sɔngɔw falen i ye minnu di kaban. Fo i ka sugandi, nin bɛ tugu i ka mara kɔ.",
+      "saved": "A marala: sɔngɔw {currency} la.",
+      "notConverted": "I ka sɔngɔ maralenw ma yɛlɛma: u ye jatew ye halibi i ye minnu di."
+    },
+    "theme": {
+      "legend": "Yeelen walima dibi",
+      "system": {
+        "label": "I n’a fɔ nin minɛn labɛnnen bɛ cogo min na",
+        "saved": "A marala: yeelen walima dibi i n’a fɔ minɛn kelen-kelen bɛɛ labɛnnen bɛ cogo min na."
+      },
+      "light": {
+        "label": "Yeelen",
+        "saved": "A marala: yeelen tuma bɛɛ."
+      },
+      "dark": {
+        "label": "Dibi",
+        "saved": "A marala: dibi tuma bɛɛ."
+      },
+      "help": "Glaze kɛcogo bɔlenw sɛbɛn kan ye finman ye jɛman kan tuma bɛɛ."
+    },
+    "palette": {
+      "legend": "Kulɛriw",
+      "saved": "A marala: {palette} butɔnw ni liyɛnw.",
+      "help": "Butɔnw, liyɛnw ani tabuw ye, minnu tɔgɔ bɔra glazew la. Kelen-kelen bɛɛ kalan ka nɔgɔ yeelen ni dibi kɔnɔ."
+    },
+    "weightUnit": {
+      "legend": "Batch girinyaw",
+      "grams": {
+        "label": "Garamuw",
+        "saved": "A marala: batch girinyaw bɛ garamu la."
+      },
+      "pounds": {
+        "label": "Poundw ni ouncew",
+        "saved": "A marala: batch girinyaw bɛ pound ni ounce la."
+      },
+      "help": "Batch bɔlenw ye sɛbɛn kan."
+    },
+    "gramPrecision": {
+      "legend": "Garamuw batch bɔlenw kan sɛbɛn kan",
+      "single": {
+        "label": "Fo garamu tan-nan",
+        "saved": "A marala: garamuw bɛ jira fo tan-nan."
+      },
+      "full": {
+        "label": "Kɛnɛyadali dafalen",
+        "saved": "A marala: garamuw bɛ jira a dafalen na, fo desimali yɔrɔ 5."
+      },
+      "help": "Fo tan-nan na, hakɛ minnu ka dɔgɔ 10 g ye bɛ kɛmɛ-nanw jira halibi (2.35 g), kulɛridilaw ye kɔrɔbɔli batch misɛnniw kɔnɔ."
+    },
+    "lead": {
+      "legend": "Lead (Pb)",
+      "off": {
+        "label": "Datugulen: lead (Pb) kana fara glaze kɛcogo kan walima ka laadili kɛ abada",
+        "saved": "A marala: lead (Pb) tɛ fara glaze kɛcogo kan walima ka laadili kɛ abada."
+      },
+      "on": {
+        "label": "Dayɛlɛnnen: baarakɛminɛnw ni lead (Pb) b’u la bɛ se ka fara a kan ani ka laadili kɛ",
+        "saved": "A marala: baarakɛminɛnw ni lead (Pb) b’u la bɛ se ka fara a kan ani ka laadili kɛ."
+      },
+      "help": "Lead (Pb) ye baga ye ninakili walima kununni na ani a bɛ caya farikolo kɔnɔ, ani lead glaze bɛ se k’a bɔ dumuni ni minni kɔnɔ; jatebɔ si tɛ se k’a fɔ ni minɛn jɛnilen b’a kɛ. Ni a datugulen don, glaze kɛcogo minnu ni lead (Pb) b’u la kaban bɛ dayɛlɛn halibi i n’a fɔ u tun bɛ cogo min na.",
+      "warning": "Lead (Pb) kɛ dɔrɔn i n’a fɔ frit, kana kɛ bilen, jɛman walima nɛrɛmuguman kɛnɛ walima litharge abada. A ɲagami ji la, kana a fiyɛ, ninakilimasiki sɛbɛ don ani ka saniyali kɛ ji la. Minɛn glaze-lenw ni lead (Pb) ye mara kɛnɛma dumuni ni minni la fo ni laboratuwari nɛgɛ bɔli ji la (leach test) kɔrɔbɔli tɛmɛna minɛn jɛnilen kan.",
+      "turnOn": "Lead (Pb) dayɛlɛn",
+      "keepOff": "A to datugulen na"
+    },
+    "englishTerms": {
+      "legend": "Angilɛkan daɲɛw",
+      "off": {
+        "label": "Datugulen",
+        "saved": "A marala: Angilɛkan daɲɛ tɛ."
+      },
+      "on": {
+        "label": "Angilɛkan jira daɲɛ kɛrɛnkɛrɛnnenw kɔ",
+        "saved": "A marala: Angilɛkan jiralen daɲɛ kɛrɛnkɛrɛnnenw kɔ."
+      },
+      "help": "Angilɛkan sɛbɛnw kalanni ye, i n’a fɔ Digitalfire, nin kɛrɛ fɛ: daɲɛ kɛrɛnkɛrɛnnenw bɛ u ka Angilɛkan sɔrɔ karose kɔnɔ."
+    },
+    "notice": {
+      "legend": "Bayɛlɛmali kɔlɔsili",
+      "shown": {
+        "label": "Jiralen",
+        "saved": "A marala: kɔlɔsili jiralen don."
+      },
+      "hidden": {
+        "label": "Dogolen",
+        "saved": "A marala: kɔlɔsili dogolen don. A sira kelen bɛ to lafiya ɲɛminɛsɛbɛnw kɔnɔ.",
+        "savedPlain": "A marala: kɔlɔsili dogolen don. A sira kelen bɛ to ɲɛ bɛɛ san fɛ."
+      },
+      "help": "Kɔlɔsili sɛbɛn ɲɛ bɛɛ san fɛ min b’a fɔ ko a bayɛlɛmana IA fɛ, ni sira ye ka tilennincogo dɔ fɔ."
+    }
+  },
+  "confirmEmail": {
+    "heading": "I ka imɛli sɛmɛntiya",
+    "intro": "Butɔn digi walasa ka nin ladɛrɛsi sɛmɛntiya.",
+    "confirm": "Sɛmɛntiya",
+    "incomplete": "Nin ɲɛ mako bɛ liyɛn na ka bɔ sɛmɛntiyali imɛli la, ani nin ma dafa.",
+    "account": "I ka kɔnti",
+    "signIn": "I don",
+    "failed": "Fili: ma se ka ladɛrɛsi sɛmɛntiya. A lajɛ kokura."
+  },
+  "providers": {
+    "continueGoogle": "Taa a fɛ ni Google ye",
+    "continueGithub": "Taa a fɛ ni GitHub ye",
+    "continueMicrosoft": "I don ni Microsoft ye",
+    "failed": "Kɔntidon ma baara kɛ. A lajɛ kokura.",
+    "heading": "Google, GitHub ani Microsoft",
+    "intro": "Google, GitHub walima Microsoft kɔnti dɔ tɛmɛ walasa ka don n’a ye. Glazecalc bɛ kɔnti id dɔrɔn mara ka bɔ a la, a tɔgɔ, a foto walima fɛn wɛrɛ tɛ abada, ani taabolo fila kɔntidon bɛ a ka taabolo filanan ɲini halibi.",
+    "passwordless": "Tɛmɛsiri tɛ nin kɔnti la. Walasa k’i ka imɛli, taabolo fila kɔntidon walima i bɛ don sira minnu fɛ falen, walima k’i ka kɔnti jɔsi, i b’a sɛmɛntiya ko e don ni kɔntidon ye kokura ni Google, GitHub walima Microsoft ye, i ye min tɛmɛ. I bɛ se ka tɛmɛsiri dɔ sigi fana.",
+    "setPassword": "Liyɛn ci n ma imɛli fɛ ka tɛmɛsiri sigi",
+    "setPasswordUnlinks": "Tɛmɛsiri sigili ni liyɛn cilen imɛli fɛ bɛ Google, GitHub ani Microsoft tɛmɛni bɔ fana. I bɛ se k’u tɛmɛ kokura o kɔ.",
+    "setPasswordFailed": "Ma se ka liyɛn ci. A lajɛ kokura.",
+    "confirmFirst": "I ka imɛli sɛmɛntiya fɔlɔ, ni liyɛn ye an ye min ci i ma, walasa ka Google, GitHub walima Microsoft tɛmɛ.",
+    "linkedOn": "A tɛmɛna {date}",
+    "notLinked": "Ma tɛmɛ",
+    "link": "{provider} tɛmɛ",
+    "unlink": "{provider} tɛmɛni bɔ",
+    "linkFailed": "Ma se k’a tɛmɛ. A lajɛ kokura.",
+    "reauthIntro": "Tɛmɛsiri tɛ nin kɔnti la, o la a sɛmɛntiya ko e don ni kɔntidon ye kokura. O kɔ falenni kɛ miniti 5 kɔnɔ.",
+    "reauthButton": "I don kokura ni {provider} ye",
+    "reauthHeld": "I donna kokura ni {provider} ye. I bɛ se ka falenni kelen kɛ tɛmɛsiri kɔ miniti 5 nataw kɔnɔ.",
+    "reauthFirst": "I don kokura fɔlɔ, ni butɔnw kelen ye san fɛ.",
+    "reauthFailed": "Ma se ka kɔntidon kokura daminɛ. A lajɛ kokura."
+  },
+  "apps": {
+    "title": "Apilikasiyɔn tɛmɛnenw",
+    "lead": "Dɛmɛbagaw, sɛbɛnni porogaramuw ani apilikasiyɔnw minnu bɛ se ka se i ka sɛbɛnw ma. Kelen-kelen bɛɛ ye min kɛ o ye, a ye min taa Ɲamanmara la o kɔsegi, ani k’a jɔ waati o waati i b’a fɛ.",
+    "listHeading": "I ka apilikasiyɔn tɛmɛnenw ni tɛmɛsɛbɛnw",
+    "listLabel": "Apilikasiyɔn tɛmɛnenw ni tɛmɛsɛbɛnw",
+    "makeToken": "Tɛmɛsɛbɛn dɔ dabɔ",
+    "none": "Foyi ma tɛmɛ i ka kɔnti ma.",
+    "loadFailed": "I ka apilikasiyɔn tɛmɛnenw ma se ka don. Ɲɛ dayɛlɛn kokura k’a lajɛ tugun.",
+    "kindToken": "Tɛmɛsɛbɛn",
+    "kindOauth": "Apilikasiyɔn tɛmɛnen",
+    "clientHost": "Apilikasiyɔn ladɛrɛsi: {host}",
+    "redirectHost": "A b’i ci kokura: {host}",
+    "last90": "Tile 90 tɛmɛnenw kɔnɔ:",
+    "nothingDone": "A ma foyi falen tile 90 tɛmɛnenw kɔnɔ.",
+    "count": {
+      "create": "{count, plural, other {sɛbɛn # dabɔra}}",
+      "change": "{count, plural, other {sɛbɛn # falenna}}",
+      "trash": "{count, plural, other {sɛbɛn # taara Ɲamanmara la}}",
+      "restore": "{count, plural, other {sɛbɛn # kɔsegira}}",
+      "undo": "{count, plural, other {falenni # kɔsegira}}"
+    },
+    "action": {
+      "create": "A dabɔra",
+      "change": "A falenna",
+      "trash": "A taara Ɲamanmara la:",
+      "restore": "A kɔsegira:",
+      "undo": "Falenni kɔsegira a kan"
+    },
+    "show": "Kunnafonidafalenw jira",
+    "hide": "Kunnafonidafalenw dogo",
+    "showNamed": "{name} kunnafonidafalenw jira",
+    "hideNamed": "{name} kunnafonidafalenw dogo",
+    "loading": "A bɛ don…",
+    "detailFailed": "Ma se ka kunnafonidafalenw don. A lajɛ kokura.",
+    "movedHeading": "A taara Ɲamanmara la",
+    "movedNone": "A ye min taa, foyi tɛ Ɲamanmara la halibi.",
+    "putAllBack": "A bɛɛ kɔsegi",
+    "activityHeading": "A ye min kɛ",
+    "activityNone": "Foyi tile 90 tɛmɛnenw kɔnɔ.",
+    "older": "Kɔrɔw jira",
+    "revokeQuestion": "{name} dabila wa? A bɛ jɔ baara la o yɔrɔnin bɛɛ.",
+    "revokeYes": "Ɔwɔ, a dabila",
+    "revokeAll": "A bɛɛ dabila",
+    "revokeAllQuestion": "{count, plural, other {Tɛmɛni # bɛɛ dabila minnu bɛ baara kɛ halibi wa?}} U bɛ jɔ baara la o yɔrɔnin bɛɛ.",
+    "revokeFailed": "Fili: ma se ka dabila. A lajɛ kokura.",
+    "restoreFailed": "Fili: ma se ka sɛbɛnw kɔsegi. A lajɛ kokura.",
+    "selfDescribed": "a yɛrɛ fɔlen",
+    "selfDescribedNote": "A y’a yɛrɛ sɛbɛn, o la a tɔgɔ ye min de ye a yɛrɛ fɛ, o dɔrɔn don.",
+    "confirm": {
+      "heading": "Sɛmɛntiya sani falenniw ka kɛ",
+      "intro": "A sugandi ni falenni ka bɔ dɛmɛbaga, apilikasiyɔn walima tɛmɛsɛbɛn na bɛ makɔnɔ fo i k’a sɛmɛntiya yan, k’a to kɔnti kɔnɔ. Fɛn o fɛn a b’a ɲini tɛ falen fo i k’a kɛ.",
+      "off": "Kana ɲininka abada",
+      "offHint": "Falenniw bɛ kɛ o yɔrɔnin bɛɛ. Kelen-kelen bɛɛ bɛ sɛbɛn mara i n’a fɔ a tun bɛ cogo min na, o la i bɛ se k’a kɔsegi, ani apilikasiyɔn bɛɛ ye min kɛ bɛ jira duguma.",
+      "removals": "Ɲininka bɔli ɲɛ",
+      "removalsHintSite": "Sɛbɛn taa Ɲamanmara la, minɛn bɔli minɛnw na minnu bɛ i bolo, walima jɛnili sɛbɛn bɔli glaze kɛcogo la bɛ makɔnɔ i ka sɛmɛntiyali la nin siti kan.",
+      "all": "Ɲininka falenni bɛɛ ɲɛ",
+      "allHint": "Sɛbɛn kura, falenni, kɔsegi ani bɔli bɛɛ bɛ makɔnɔ i ka sɛmɛntiyali la nin siti kan.",
+      "how": "Falenni min bɛ makɔnɔ bɛ n’a yɛrɛ ɲɛ ye, dɛmɛbaga walima sɛbɛnni porogaramu bɛ min liyɛn di i ma. A bɛ makɔnɔ miniti 30, o kɔ foyi tɛ falen. Tɛmɛsɛbɛn min dabɔra ni \"Nin tɛmɛsɛbɛn ka falenniw mako tɛ sɛmɛntiyali la\" ye, o tɛ ɲininka abada.",
+      "exempt": "A ka falenniw mako tɛ sɛmɛntiyali la.",
+      "saveFailed": "Fili: ma se k’i ka sugandili mara. A lajɛ kokura."
+    }
+  },
+  "connect": {
+    "title": "Apilikasiyɔn dɔ tɛmɛ i ka kɔnti ma",
+    "loading": "A bɛ don…",
+    "loadFailed": "Nin apilikasiyɔn tɛmɛni ɲinini ma se ka don. Ɲɛ dayɛlɛn kokura, walima daminɛ kokura apilikasiyɔn kɔnɔ.",
+    "answerFailed": "Fili: i ka jaabi ma se ka ci apilikasiyɔn ma. A lajɛ kokura.",
+    "toAccount": "Taa i ka kɔnti ma",
+    "asking": "Nin apilikasiyɔn b’a ɲini ka tɛmɛ i ka Glazecalc kɔnti ma:",
+    "noName": "Apilikasiyɔn tɔgɔntan",
+    "selfDescribed": "a yɛrɛ fɔlen",
+    "selfDescribedNote": "A y’a yɛrɛ sɛbɛn, o la nin tɔgɔ ye min de ye a yɛrɛ fɛ, o dɔrɔn don. Glazecalc m’a sɛgɛsɛgɛ.",
+    "account": "I donnen bɛ i n’a fɔ {email}",
+    "appAddress": "Apilikasiyɔn ladɛrɛsi",
+    "checked": "(Glazecalc y’a sɛgɛsɛgɛ)",
+    "answerTo": "I ka jaabi bɛ taa yɔrɔ min na",
+    "ownComputer": "I yɛrɛ ka ɔridinatɛri",
+    "appOnDevice": "Apilikasiyɔn dɔ i ka minɛn kan min bɛ {scheme} liyɛnw dayɛlɛn",
+    "loopbackWarning": "Nin apilikasiyɔn bɛ jaabi sɔrɔ i yɛrɛ ka ɔridinatɛri kan. Sɔn a ma dɔrɔn ni e yɛrɛ ye nin daminɛ, nin ɔridinatɛri kan, sisan.",
+    "loopbackWriteWarning": "A b’a ɲini ka i ka sɛbɛnw falen fana: porogaramu o porogaramu nin ɔridinatɛri kan min bɛ jaabi ta, o bɛ se k’u falen o tuma.",
+    "appSchemeWarning": "Jaabi bɛ taa apilikasiyɔn o apilikasiyɔn ma i ka minɛn kan min bɛ {scheme} liyɛnw dayɛlɛn. O ladɛrɛsi tɔ ma sɛgɛsɛgɛ, o la a bɛ se ka bɛn siti o siti ma. Sɔn a ma dɔrɔn ni i ye nin daminɛ ka bɔ apilikasiyɔn dɔ la i bɛ dannaya da min na, sisan.",
+    "elsewhereWarning": "Nin apilikasiyɔn ladɛrɛsi ye {app} ye, nka i ka jaabi bɛ taa {answer} ma. Sɔn a ma dɔrɔn ni i tun bɛ o makɔnɔ.",
+    "canHeading": "A bɛ se ka mun kɛ",
+    "canRead": "I ka glaze kɛcogow, sɛbɛnmaralan, baarakɛminɛnw, minɛnw minnu bɛ i bolo ani labɛncogow kalan.",
+    "readOnly": "A tɛ se ka foyi falen.",
+    "alsoWrite": "Sira di a ma k’a ka n ka sɛbɛnw falen fana",
+    "writeWarning": "O tuma a bɛ se k’i ka sɛbɛnw dabɔ k’u falen, ani k’u taa Ɲamanmara la. Falenni bɛɛ bɛ sɛbɛn sigicogo dɔ mara i n’a fɔ a tun bɛ cogo min na, o la i bɛ se k’a kɔsegi. I bɛ se k’a dabila waati o waati Apilikasiyɔn tɛmɛnenw kan.",
+    "privacy": "Glazecalc bɛ min mara apilikasiyɔn tɛmɛnenw kan bɛ <privacy>gundo mara kɔlɔsili</privacy> kɔnɔ. I bɛ se k’i ka apilikasiyɔnw ye ani k’u dabila <apps>Apilikasiyɔn tɛmɛnenw</apps> kan.",
+    "allow": "Sira di",
+    "deny": "Kana sira di",
+    "sending": "I ka jaabi bɛ ci apilikasiyɔn ma…"
+  },
+  "tokens": {
+    "heading": "Tɛmɛsɛbɛnw",
+    "intro": "Tɛmɛsɛbɛn bɛ sira di i yɛrɛ ka IA dɛmɛbaga walima sɛbɛnni porogaramu ma ka glaze kɛcogow, baarakɛminɛnw, kɔrɔsili sɛbɛnw ani jɛnili sɛbɛnw kalan i ka kɔnti kɔnɔ, ani, ni i y’a sugandi, k’u falen. Tɛmɛsɛbɛn kelen-kelen bɛɛ bɛ jɔ baara la don i bɛ min sugandi, walima o yɔrɔnin bɛɛ ni i y’a dabila.",
+    "howTo": "IA dɛmɛbaga bɛ tɛmɛ cogo di",
+    "seeThem": "I ka tɛmɛsɛbɛnw ni apilikasiyɔn tɛmɛnenw, kelen-kelen bɛɛ ye min kɛ, ani A dabila bɛ Apilikasiyɔn tɛmɛnenw ɲɛ kan.",
+    "seeThemLink": "Apilikasiyɔn tɛmɛnenw dayɛlɛn",
+    "hint": "a bɛ ban {hint}",
+    "readOnly": "Kalan dɔrɔn",
+    "readWrite": "Kalan ni falenni",
+    "created": "dabɔra {date}",
+    "lastUsed": "kɛra laban {date}",
+    "neverUsed": "a ma kɛ abada",
+    "expires": "a bɛ ban {date}",
+    "expiredOn": "a banna {date}",
+    "revokedOn": "a dabilala {date}",
+    "revoke": "A dabila",
+    "revokeNamed": "{name} dabila",
+    "revokeAll": "Tɛmɛsɛbɛn bɛɛ dabila",
+    "revokeFailed": "Fili: ma se ka tɛmɛsɛbɛn dabila. A lajɛ kokura.",
+    "loadFailed": "I ka tɛmɛsɛbɛnw ma se ka don. Ɲɛ dayɛlɛn kokura k’a lajɛ tugun.",
+    "createHeading": "Tɛmɛsɛbɛn dɔ dabɔ",
+    "name": "Tɔgɔ",
+    "nameHint": "Fɛn dɔ k’a danfara n’a ye, i n’a fɔ dɛmɛbaga walima ɔridinatɛri a bɛ min ye.",
+    "nameCheck": "Tɔgɔ di tɛmɛsɛbɛn ma ka ta sɛbɛnni 1 fo {most}.",
+    "expiry": "A bɛ jɔ baara la kɔfɛ",
+    "days": "{count, plural, other {tile #}}",
+    "expiryHint": "An bɛ imɛli ci i ma tile 7 sani tɛmɛsɛbɛn ka jɔ baara la.",
+    "expiryWriteHint": "{count, plural, other {Tɛmɛsɛbɛn min bɛ se k’i ka sɛbɛnw falen bɛ jɔ baara la tile # kɔ caya la.}}",
+    "confirmEmailFirst": "Sani i ka se ka tɛmɛsɛbɛn dabɔ, i ka imɛli sɛmɛntiya: liyɛn dayɛlɛn an ye min ci {email} ma. An b’a fɔ i ma o ladɛrɛsi la ni tɛmɛsɛbɛn dabɔra ani sani kelen ka jɔ baara la.",
+    "resend": "Sɛmɛntiyali liyɛn ci kokura",
+    "scopeNote": "Tɛmɛsɛbɛn bɛ se k’i ka sɛbɛnw kalan nka a tɛ se k’u falen.",
+    "scope": "A bɛ se ka mun kɛ",
+    "scopeWriteNote": "Tɛmɛsɛbɛn bɛ se ka sɛbɛn kuraw mara fana, k’u falen ani k’u taa Ɲamanmara la. Falenni bɛɛ bɛ sɛbɛn mara i n’a fɔ a tun bɛ cogo min na, o la i bɛ se k’a kɔsegi, ani tɛmɛsɛbɛn ye min kɛ bɛ Apilikasiyɔn tɛmɛnenw kan ani N ka kunnafoniw telezarizɛ kɔnɔ. Nin sugandi dɔrɔn dɛmɛbaga walima sɛbɛnni porogaramu dɔ ye i bɛ dannaya da min na k’i ka sɛbɛnw falen.",
+    "confirmStep": "Walasa ka tɛmɛsɛbɛn dabɔ, a sɛmɛntiya ko e don.",
+    "create": "Tɛmɛsɛbɛn dabɔ",
+    "failed": "Fili: ma se ka tɛmɛsɛbɛn dabɔ. A lajɛ kokura.",
+    "limit": "Tɛmɛsɛbɛn {most} bɛ baara la i fɛ, kɔnti bɛ se ka se min ma caya la. Kelen dabila walasa ka wɛrɛ dabɔ.",
+    "newHeading": "I ka tɛmɛsɛbɛn kura kɔpi sisan",
+    "newText": "Nin ye siɲɛ kelen ye a bɛ jira. Mɔgɔ o mɔgɔ b’a sɔrɔ bɛ se k’i ka sɛbɛnw kalan fo a ka jɔ baara la, o la a mara i n’a fɔ tɛmɛsiri, ani k’a di i yɛrɛ ka dɛmɛbaga walima sɛbɛnni porogaramu dɔrɔn ma.",
+    "newTextWrite": "Nin ye siɲɛ kelen ye a bɛ jira. Mɔgɔ o mɔgɔ b’a sɔrɔ bɛ se k’i ka sɛbɛnw kalan k’u falen fo a ka jɔ baara la, o la a mara i n’a fɔ tɛmɛsiri, ani k’a di i yɛrɛ ka dɛmɛbaga walima sɛbɛnni porogaramu dɔrɔn ma.",
+    "newLabel": "I ka tɛmɛsɛbɛn kura",
+    "copy": "Tɛmɛsɛbɛn kɔpi",
+    "copied": "A kɔpira.",
+    "copyFailed": "Ma se ka kɔpi. Tɛmɛsɛbɛn sugandi k’a kɔpi i yɛrɛ fɛ.",
+    "done": "N y’a kɔpi",
+    "keptHeading": "I ka tɛmɛsɛbɛnw bɛ baara kɛ halibi",
+    "keptText": "{count, plural, other {I ka tɛmɛsiri falenni ma i ka tɛmɛsɛbɛn # jɔ. Ni i y’a falen barisa a bɛ se ka kɛ mɔgɔ wɛrɛ b’a dɔn, tɛmɛsɛbɛnw fana dabila.}}",
+    "keep": "U mara",
+    "signOutNote": "{count, plural, other {A b’i ka tɛmɛsɛbɛn # fana jɔ, pewu.}}",
+    "noConfirm": "Nin tɛmɛsɛbɛn ka falenniw mako tɛ sɛmɛntiyali la",
+    "noConfirmHint": "Sɛbɛnni porogaramu ye i yɛrɛ bɛ min boli. Ni i y’a sugandi ka falenniw sɛmɛntiya Apilikasiyɔn tɛmɛnenw kan, nin tɛmɛsɛbɛn tɛ ɲininka abada. I bɛ se ka nin sugandi sisan dɔrɔn, tuma min tɛmɛsɛbɛn bɛ dabɔ."
+  },
+  "confirm": {
+    "title": "Falenni dɔ sɛmɛntiya",
+    "lead": "Apilikasiyɔn dɔ tɛmɛnen i ka kɔnti ma b’a ɲini ka nin falenni kɛ. Foyi tɛ falen fo i k’a sɛmɛntiya.",
+    "from": "A ɲinina {name} fɛ",
+    "fromToken": "tɛmɛsɛbɛn dɔ",
+    "fromConnectedApp": "apilikasiyɔn tɛmɛnen dɔ",
+    "selfDescribed": "a yɛrɛ fɔlen",
+    "selfDescribedNote": "A y’a yɛrɛ sɛbɛn, o la a tɔgɔ ye min de ye a yɛrɛ fɛ, o dɔrɔn don. Glazecalc m’a sɛgɛsɛgɛ.",
+    "asked": "A ɲinina {date}. A bɛ makɔnɔ fo {time}, o kɔ foyi tɛ falen.",
+    "removal": "Nin bɛ fɛn dɔ bɔ: sɛbɛn bɛ taa Ɲamanmara la, i bɛ se k’a kɔsegi yɔrɔ min na tile 30 kɔnɔ, walima baarakɛminɛn bɛ bɔ minɛnw na minnu bɛ i bolo.",
+    "check": "A sɛmɛntiya dɔrɔn ni e y’a ɲini nin falenni ye. Ni e m’a kɛ, ban a ma, ani ka apilikasiyɔn dabila Apilikasiyɔn tɛmɛnenw kan.",
+    "approve": "Falenni sɛmɛntiya",
+    "decline": "Ban a ma",
+    "titleBefore": "Sani nin apilikasiyɔn k’a falen, a tun bɛ wele “{title}”.",
+    "untitled": "(tɔgɔ tɛ)",
+    "changedAgo": "{minutes, plural, =0 {Nin apilikasiyɔn y’a falen a ma se miniti kelen ma.} other {Nin apilikasiyɔn y’a falen miniti # tɛmɛnen na.}}",
+    "now": "Sisan:",
+    "after": "Falenni kɔ:",
+    "showAll": "A bɛɛ jira",
+    "showLess": "Dɔɔnin jira",
+    "othersHeading": "{count, plural, other {Falenni # wɛrɛ bɛ makɔnɔ ka bɔ {name} la}}",
+    "approveAllShown": "{count, plural, other {Falenni # bɛɛ sɛmɛntiya ka bɔ {name} la}}",
+    "declineAll": "{count, plural, other {Ban falenni # bɛɛ ma ka bɔ {name} la}}",
+    "decided": "Nin falenni latigɛra kaban.",
+    "notFound": "Falenni si tɛ makɔnɔ nin ladɛrɛsi la. A bɛ se ka kɛ a sɛmɛntiyara walima a banna a ma kaban, walima a makɔnɔna ka tɛmɛ miniti 30 kan, walima a bɛ kɔnti wɛrɛ ye.",
+    "signIn": "I don Glazecalc kɔnɔ ni kɔnti ye falenni bɛ min ye, o kɔ nin liyɛn dayɛlɛn kokura.",
+    "signInLink": "I don",
+    "loadFailed": "Falenni ma se ka don. Ɲɛ dayɛlɛn kokura k’a lajɛ tugun.",
+    "failed": "Fili: i ka jaabi ma se ka ci. A lajɛ kokura.",
+    "apps": "I ka apilikasiyɔn tɛmɛnenw ye"
+  }
+}

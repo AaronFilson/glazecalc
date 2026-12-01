@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Ndee deftere janngirde ina holliree ngam wulde haa cônes, no teeltee e Teelte nii.",
+    "temperature": "Ndee deftere janngirde ina holliree ngam wulde e nguleeki, no teeltee e Teelte nii.",
+    "showTemperature": "Hollit nde ngam wulde e nguleeki",
+    "showCones": "Hollit nde ngam wulde haa cônes",
+    "sk": "Ndee deftere janngirde ina holliree ngam wulde haa cônes SK (JIS R 8101), no teeltee e Teelte nii.",
+    "showSk": "Hollit nde ngam wulde haa cônes SK (JIS R 8101)",
+    "showOrton": "Hollit nde ngam wulde haa cônes Orton"
+  },
+  "notTranslated": "Ndee deftere janngirde firaaka taw, ko noon nde hollirtee e Engele.",
+  "sectionInEnglish": "Ndee feccere waylaama gila nde firaa, ko noon nde hollirtee e Engele haa nde firo mayre hesɗitinaa.",
+  "list": {
+    "title": "Defte janngirɗe",
+    "lead": "Defte janngirɗe e konnguɗi laaɓtuɗi ngam mahooɓe potti kesi: gila e ko woni émail haa e wulde ɗum, e hisnude mo woni fof e laawol ngol.",
+    "note": "Ɗee defte janngirɗe ina moofta ko gollorɗe, gollirɗe kisal e mahooɓe potti waawɓe njaltini, kam e iwdiiji ɗii e joofnirde kala heen. Ko fuɗɗorde tan, wonaa lomtinoore ɗereeji kisal (SDS) kuutorɗe maa, deftere four maa walla doosɗe nokkuuje.",
+    "glazingBasics": {
+      "title": "Ekkitaade émail gila e tuugnorde",
+      "text": "Ko woni émail, no o ɓoosortoo, e kala konngol ngol kawrataa e resoo walla e saaku, faamninaama."
+    },
+    "makingAGlaze": {
+      "title": "No émail waɗirtee",
+      "text": "Soodde, mooftude, peesude, jillude e seɗde émail, ndeen ƴeewtaade ɗum e mooftude binndi."
+    },
+    "safeMixing": {
+      "title": "Jillude e hisnaade e henndu moƴƴu",
+      "text": "Mbulndi, masques respiratoires, laaɓal, kuutorɗe ɓurɗe soklude hakkille, e yaltinde cuurki four oo."
+    },
+    "homeSafety": {
+      "title": "Hoto tooke ɓesngu maa",
+      "text": "Potti e galle tuma nde sukaaɓe e daabaaji ngoodi: mooftugol, mbulndi, four oo, e ko foti waɗeede so huunde moɗaama."
+    },
+    "firing": {
+      "title": "Wulde e four mo alaa caɗeele",
+      "text": "Cônes, kiln sitters e butoŋaaji junngo, e porogaraamuuji ngam wulde biscuit e émail."
+    },
+    "learnWithJohnBritt": {
+      "title": "Janngu e ekkol émail mo alaa njoɓdi mo John Britt",
+      "text": "Ekkol makko wideyoo mo alaa njoɓdi e YouTube, feccere e feccere, e defte men janngirɗe ngam janngude e golle ƴeewndo e Glazecalc. E Engele."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Jannginde hiisa émail",
+      "text": "Janngirɗe 6 ngam fedde walla duɗal, gila e tuiles triaxiales haa e formule unitaire hiisaande banngeeji ɗiɗi fof, e kaayitaaji golle ngam muulde."
+    }
+  },
+  "more": "Defte janngirɗe goɗɗe",
+  "related": {
+    "heading": "Kelle tuugnorde",
+    "cones": {
+      "title": "Tablo cônes",
+      "text": "Cônes Orton e SK e nguleeki mum en e °C e °F, e ɗo kala limoore ummii."
+    },
+    "materials": {
+      "title": "Kuutorɗe standard",
+      "text": "Kala kuutorgal e bibliyoteek oo e analyse oxydes mum, ballal mum e formule unitaire e caɗeele mum."
+    },
+    "famous": {
+      "title": "Émaux lolluɗi",
+      "text": "Émaux anndaaɗi e winndere ndee kala, kala heen ummorii ko e kuutorɗe mum aadaaji nokkuuje, e formule unitaire mum e mbaadi ummoriindi e kuutorɗe jeeyaaɗe ɗo ngonɗaa."
+    }
+  },
+  "contents": "E ndee hello",
+  "poison": {
+    "numbersFor": "Tonngooɗe ngam",
+    "choose": "Suɓo leydi walla diiwaan maa",
+    "label": "Mo noddete e {region}",
+    "caption": "Mo noddete e {region} (tonngooɗe ƴeewtaaɗe {date})",
+    "for": "Ngam",
+    "call": "Noddu",
+    "notes": "Waktuuji e binndi",
+    "emergency": "Kisal yaawngal: majjere hakkille, foofaani, ŋabbere",
+    "poisonAdvice": "{who, select, children {Wasiyaaji tooke: {name} (sukaaɓe tan)} other {Wasiyaaji tooke: {name}}}",
+    "or": "walla {number}",
+    "orCall": "walla <link>{number}</link>",
+    "online": "E internet: <link>{name}</link>.",
+    "poisonAdviceNone": "Wasiyaaji tooke",
+    "noLine": "Min mbaawaano teeŋtinde tonngoode renndo tooke ɗoo. Noddu doktoor maa, walla tonngoode kisal yaawngal so ina yaawi.",
+    "medicalAdvice": "Wasiyaaji safaara: {name}",
+    "animals": "Daabaaji: {name}",
+    "animalsNone": "Daabaaji",
+    "vet": "Noddu doktoor daabaaji maa.",
+    "checkedOn": "Ƴeewtaama ñalnde:",
+    "choosePrompt": "Suɓo leydi walla diiwaan maa ngam yiyde mo noddete toon.",
+    "ministry": "Hello ministeer cellal oo: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz e pint impérial ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Bitikaaji e",
+    "label": "Bitikaaji e {region}",
+    "caption": "Bitikaaji seeɗa jeeyooji kuutorɗe émail keccuɗe e {region} (ƴeewtaama {date})",
+    "nearbyCaption": "Bitikaaji nokkuuje goɗɗe wiyooji ina njottina to {region} (ƴeewtaama {date})",
+    "shop": "Bitik",
+    "sells": "Ina yeeya",
+    "packs": "Paawe jiytaaɗe",
+    "seen": "Kuutorɗe jiytaaɗe, e inɗe bitik oo",
+    "what": {
+      "materials": "kuutorɗe émail keccuɗe",
+      "frits": "frittes",
+      "oxides": "oxydes",
+      "stains": "stains",
+      "clays": "loopal",
+      "glazes": "émaux kebliiɗi",
+      "kilns": "fours"
+    },
+    "none": "Min njiytaani bitik jeeyooji kuutorɗe émail keccuɗe e {region}.",
+    "unknown": "Min njiylaaki taw bitikaaji e {region}.",
+    "choosePrompt": "Suɓo leydi walla diiwaan maa ngam yiyde bitikaaji toon."
+  },
+  "silica": {
+    "limitIn": "Keeri e",
+    "label": "Keeri silice e {region}",
+    "caption": "Keeri nokku golle ngam silice cristalline respirable e {region}, hakkunde waktuuji 8 (ƴeewtaama {date})",
+    "captionControl": "Ɓetirgal silice cristalline respirable e henndu nokku golle e {region} (ƴeewtaama {date})",
+    "both": "Quartz e cristobalite",
+    "freeSilica": "Silice keɓiiɗo",
+    "quartz": "Quartz",
+    "cristobalite": "Cristobalite",
+    "actionLevel": "Toɓɓere golle",
+    "formula": "Tiɗɗugol ƴeewndo, ɗo Q woni silice keɓiiɗo e mbulndi ndii, e %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Keeri ngam quartz respirable, ɗo Q woni silice (SiO₂) e mbulndi ndii, e %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Quartz, ngam mbulndi wonndi quartz tan",
+    "cristobaliteAll": "Cristobalite, ngam mbulndi wonndi cristobalite tan",
+    "allFree": "Tiɗɗugol ƴeewndo ngam mbulndi wonndi silice keɓiiɗo tan",
+    "bandFromTo": "Mbulndi jogiindi {from}% haa {to}% silice keɓiiɗo (SiO₂)",
+    "bandOverTo": "Mbulndi ɓurndi {from}% haa {to}% silice keɓiiɗo",
+    "bandAbove": "Mbulndi ɓurndi {from}% silice keɓiiɗo",
+    "untilDate": "Haa {date}",
+    "fromDate": "Gila {date}",
+    "beforeFormula": "Keeri ngam mbulndi respirable, ɗo Q woni silice cristalline e mayri, e %",
+    "beforeAll": "Ngam mbulndi wonndi silice cristalline tan",
+    "recommended": "Wasiyaama e {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Keeri doolnuɗi.",
+      "indicative": "Keeri hollitooji: limoore jaɓɓorgo, wonaa keeri sariya.",
+      "assessment": "Sifaa ƴeewndo, wonaa keeri doolnuɗi.",
+      "control": "Tiɗɗugol ƴeewndo (管理濃度): ɓetirgal ñaawirde henndu nokku golle gila e ɓetooji toon, wonaa keeri ko neɗɗo gooto foofata."
+    },
+    "setBy": "Waɗaa ko <link>{law}</link>.",
+    "from": "Ina huutoree gila {date}.",
+    "beforeSetBy": "Haa ndeen, keeri ɗii waɗaa ko <link>{law}</link>.",
+    "lowerThanEu": "Ina lesɗi e keeri doolnuɗi UE ɗi {value} mg/m³.",
+    "sameAsEu": "Ina foti e keeri doolnuɗi UE ɗii.",
+    "recommendedBy": "{abbr} ({by}) ina wasiyoo ndee limoore e <link>{title}</link> mum. Wonaa sariya.",
+    "respirators": "Masques mbulndi ɗoo njeeyetee ko e fedde: {everyday} ngam mbulndi émail, walla {higher} ngam ndeenka ɓurka (<link>feɗɗe laawɗuɗe ɗee</link>).",
+    "unknown": "Min mbaawaano teeŋtinde keeri ngenndiiji e {region}. Keeri doolnuɗi UE ɗi {value} mg/m³ ina kuutoree e kala leydi tergal.",
+    "noData": "Min teeŋtinaani taw keeri ɗii e {region}.",
+    "statesLabel": "Keeri waɗaaɗi e dowlaaji e {region}",
+    "statesCaption": "Keeri ɗi won dowlaaji mbaɗi ngam mbulndi jogiindi quartz, ɗo Q woni quartz e mbulndi ndii, e %. Min njanngi ɗi ko e kopyeeji bayyinaaɗi e woɗɓe tan, ko noon ɗi teeŋtinaaka (ƴeewtaama {date}).",
+    "state": "Dowla",
+    "respirableDust": "Mbulndi respirable",
+    "totalDust": "Mbulndi fof",
+    "cutOff": "Taƴaama e kopye mo njanngu-ɗen oo",
+    "stateSetBy": "{area}: waɗaa ko <link>{law}</link>.",
+    "agency": "Njuɓɓudi ngenndiiri kisal e golle: <link>{name}</link>.",
+    "agencySilica": "<link>Hello mayri e silice</link>.",
+    "choosePrompt": "Suɓo leydi walla diiwaan maa ngam yiyde keeri mum."
+  },
+  "food": {
+    "rulesIn": "Doosɗe e",
+    "label": "Keeri kaɓirɗe céramique e {region}",
+    "caption": "Ko huunde wulaande waawi yaltinde e ƴeewndo sariya, e {region} (ƴeewtaama {date})",
+    "article": "Sifaa huunde",
+    "lead": "Plomb",
+    "cadmium": "Cadmium",
+    "category": {
+      "flat": "Geɗe ɗe mbaawaa hebbineede, walla ɗe luggiɗaani ɓura 25 mm",
+      "fillable": "Geɗe goɗɗe baawɗe hebbineede",
+      "cooking": "Kaɓirɗe defde kala mawnugol, e kaɓirɗe mooftude ɓurɗe 3 L",
+      "rimBand": "Daande huunde njaram: lefol 2 cm, nder e yaasi",
+      "rimArticle": "Daande huunde njaram: lefol 20 mm yaasi daande dow ndee, kala huunde",
+      "flatware": "Looɗe lesɗuɗe, ɗe luggiɗaani ɓura 25 mm",
+      "smallHollow": "Looɗe lugguɗe pamare, les 1,1 L, gaa gaa koppiiji e kope",
+      "cups": "Koppiiji e kope",
+      "largeHollow": "Looɗe lugguɗe mawɗe, 1,1 L walla ko ɓuri, gaa gaa pootiiji",
+      "pitchers": "Pootiiji",
+      "auSmall": "Koppiiji, kope, pootiiji, bololooji, teeruuji e kaɓirɗe taabal goɗɗe les 1100 mL",
+      "auLarge": "No ɗuum nii, 1100 mL walla ko ɓuri",
+      "auPlates": "Asiyete, kuɗol asiyete e kaɓirɗe taabal nannduɗe",
+      "auCooking": "Kaɓirɗe defde",
+      "jpFlat": "Geɗe ɗe mbaawaa hebbineede, walla ko famɗi e 2,5 cm luggiɗgol",
+      "jpSmall": "Geɗe goɗɗe les 1,1 L, wonaa ngam defde",
+      "jpLarge": "Geɗe goɗɗe gila 1,1 L haa les 3 L, wonaa ngam defde",
+      "jpStorage": "Geɗe goɗɗe jogiiɗe 3 L walla ko ɓuri, wonaa ngam defde",
+      "jpCooking": "Kaɓirɗe defde, 2,5 cm luggiɗgol walla ko ɓuri",
+      "krFlat": "Geɗe ɗe mbaawaa hebbineede, walla ko famɗi e 2,5 cm luggiɗgol",
+      "krSmall": "Geɗe goɗɗe baawɗe hebbineede, les 1,1 L",
+      "krMedium": "Geɗe goɗɗe baawɗe hebbineede, gila 1,1 L haa les 3 L",
+      "krStorage": "Geɗe goɗɗe baawɗe hebbineede, 3 L walla ko ɓuri",
+      "krCooking": "Kaɓirɗe defde, ngam wulnude ñaamdu",
+      "twFlat": "Geɗe ɗe mbaawaa hebbineede, walla ɗe ɓuraani 2,5 cm luggiɗgol",
+      "twSmall": "Geɗe ɓurɗe 2,5 cm luggiɗgol, haa 1,1 L",
+      "twLarge": "Geɗe ɓurɗe 2,5 cm luggiɗgol, ɓurɗe 1,1 L",
+      "myFlat": "Looɗe lesɗuɗe",
+      "mySmall": "Looɗe lugguɗe pamare",
+      "myLarge": "Looɗe lugguɗe mawɗe",
+      "myCooking": "Kaɓirɗe defde",
+      "idFlat": "Geɗe ɗe ɓuraani 25 mm luggiɗgol nder",
+      "idSmall": "Geɗe ɓurɗe 25 mm luggiɗgol nder, les 1100 mL",
+      "idLarge": "Geɗe ɓurɗe 25 mm luggiɗgol nder, 1100 mL walla ko ɓuri",
+      "thFlat": "Geɗe ɗe ɓuraani 25 mm luggiɗgol",
+      "thSmall": "Geɗe ɓurɗe 25 mm luggiɗgol, les 1,1 L",
+      "thLarge": "Geɗe ɓurɗe 25 mm luggiɗgol, 1,1 L walla ko ɓuri",
+      "thInfant": "Kaɓirɗe ñaamdu sukaaɓe tokosɓe haa lebbi 12",
+      "thCooking": "Kaɓirɗe defde, baɗaaɗe ngam daɗde nguleeki defgol",
+      "vnFlat": "Geɗe lesɗuɗe, ngam jogoraade walla defde ñaamdu",
+      "vnSmall": "Geɗe lugguɗe ngam jogoraade ñaamdu, les 1100 mL",
+      "vnMedium": "Geɗe lugguɗe ngam jogoraade ñaamdu, gila 1100 mL haa les 3000 mL",
+      "vnStorage": "Geɗe lugguɗe ngam jogoraade ñaamdu, 3000 mL walla ko ɓuri",
+      "vnCooking": "Geɗe lugguɗe ngam defde",
+      "vnCups": "Koppiiji e bololooji pamari",
+      "cnFlat": "Looɗe lesɗuɗe, 25 mm luggiɗgol walla ko famɗi",
+      "cnSmall": "Looɗe lugguɗe pamare, les 1,1 L, gaa gaa koppiiji",
+      "cnLarge": "Looɗe lugguɗe mawɗe, gila 1,1 L haa les 3 L",
+      "cnStorage": "Looɗe mooftirɗe, 3 L walla ko ɓuri",
+      "cnCups": "Koppiiji, ngam ndiyam walla njaram",
+      "cnCooking": "Kaɓirɗe defde, ngam wulnude ñaamdu",
+      "eaeuLarge": "Looɗe lugguɗe mawɗe, 1,1 L walla ko ɓuri",
+      "eaeuStorage": "Kaɓirɗe mooftirɗe lugguɗe"
+    },
+    "judged": {
+      "average": "hakkunde geɗe 6",
+      "each": "kala gootel e 6",
+      "averageOf": "hakkunde geɗe {count}",
+      "eachOf": "kala gootel e {count}"
+    },
+    "euRules": "Doosɗe UE ɗee ina kuutoree ɗoo.",
+    "law": "Waɗaa ko <link>{law}</link>.",
+    "inForce": "Ina huutoree gila {date}.",
+    "atMost": "Huunde ina rewa so yaltinaani ko ɓuri keeri ɗii: sariya wiyi “ko ɓuraani”.",
+    "ppm": "ppm ɗoo ko miligaraamuuji e kala liitar ndiyam ƴeewndo (mg/L).",
+    "unknown": "Min teeŋtinaani taw doosɗe ɗee e {region}.",
+    "none": "Alaa sariya e {region} mo waɗi keeri ngam plomb e cadmium ɗe huunde wulaande waawi yaltinde (ƴeewtaama {date}).",
+    "noneSource": "Iwdi: <link>{law}</link>.",
+    "choosePrompt": "Suɓo leydi walla diiwaan maa ngam yiyde doosɗe mum."
+  },
+  "equivalents": {
+    "buyingIn": "Ina sooda e",
+    "label": "{library, select, US {Nannduɗe jeeyaaɗe e US} UK {Nannduɗe jeeyaaɗe e UK} EU {Nannduɗe jeeyaaɗe e UE} JP {Nannduɗe jeeyaaɗe e Japon} other {Nannduɗe jeeyaaɗe e Ostarali e Nuwel Selannde}}",
+    "caption": "{library, select, US {Kuutorɗe ɗe njeeyaaka e US, kala heen e ɓurnde ɓadaade jeeyaande toon} UK {Kuutorɗe ɗe njeeyaaka e UK, kala heen e ɓurnde ɓadaade jeeyaande toon} EU {Kuutorɗe ɗe njeeyaaka e UE, kala heen e ɓurnde ɓadaade jeeyaande toon} JP {Kuutorɗe ɗe njeeyaaka e Japon, kala heen e ɓurnde ɓadaade jeeyaande toon} other {Kuutorɗe ɗe njeeyaaka e Ostarali e Nuwel Selannde, kala heen e ɓurnde ɓadaade jeeyaande toon}}",
+    "material": "E resoo",
+    "soldIn": "Ina yeeyee e",
+    "closest": "{library, select, US {Ɓurnde ɓadaade jeeyaande e US} UK {Ɓurnde ɓadaade jeeyaande e UK} EU {Ɓurnde ɓadaade jeeyaande e UE} JP {Ɓurnde ɓadaade jeeyaande e Japon} other {Ɓurnde ɓadaade jeeyaande e Ostarali e Nuwel Selannde}}",
+    "apart": "ina seerti e {grams} g e kala 100 g",
+    "noneClose": "Alaa ko woni nder 15 g e kala 100 g: yerondir e chimie.",
+    "loading": "Ina loowa bibliyoteek oo…",
+    "failed": "Bibliyoteek oo waawaano looweede. Eto kadi caggal.",
+    "choosePrompt": "Suɓo leydi walla diiwaan maa ngam yiyde ko yeeyetee toon."
+  },
+  "stull": {
+    "title": "Nata Stull: silice feewde e alumine e formule unitaire oo",
+    "regions": {
+      "unfused": "ɓoosaani",
+      "matte": "mat",
+      "semi-matte": "semi-mat",
+      "bright": "jalboowo",
+      "underfired": "wulaani haa heewi",
+      "crazed": "tressaillé"
+    },
+    "keyBright": "Diidol toɓɓaaɗe: ɗo émaux Stull ɓuri jalbude.",
+    "keyCrazed": "Hachures: ɗo ɗi mbaɗi tressaillage.",
+    "note": "Hollitoore, wonaa kabaaru tabitɗo. R. T. Stull (Transactions of the American Ceramic Society, 1912) wuliino hedde cône 11 tawi fondants ɗii njooɗii e 0,3 K₂O e 0,7 CaO; fondants goɗɗi e wuldeeji goɗɗi ina ndirtina nokkuuji ɗii, kadi émail mo woni mat tan sabu wulaani haa heewi ina waawi nataade hono jalboowo haa jooni. Nokkuuji ɗii ko no Glazy natirta ɗum en nii.",
+    "inGuide": "Silice (SiO₂) bannge, gila hedde 1 haa 7, e alumine (Al₂O₃) dow, gila 0 haa 1, ɗiɗi fof ummorii ko e formule unitaire oo. Pecce ina caakoo gila nano: ɓoosaani to dow nano, ndeen mat, ndeen semi-mat. Feccere nde alaa nuulde to ñaamo majji ndee ko jalboowo, kadi diidol toɓɓaaɗe wonngol heen ngol ko ɗo émaux Stull ɓuri jalbude. Wulaani haa heewi woni ko to les ñaamo, ina jogii alumine seeɗa e silice keewɗo. Hachures ɗee, les e nata oo e bannge mum nano, ko ɗo ƴeewndorɗe makko mbaɗi tressaillage."
+  }
+}

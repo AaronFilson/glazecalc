@@ -19,5 +19,11 @@
   "bad-formula": "無法解析化學式 {formula}",
   "analysis-total": "「{material}」的分析值含燒失量合計為 {total}%，應約為 100%。",
   "stored-equivalent": "「{material}」儲存的當量與其化學式及燒失量不符，因此改用化學式與燒失量計算。",
-  "trace-flux": "釉方中只有微量的助熔劑氧化物，因此塞格式（UMF）沒有意義。"
+  "trace-flux": "釉方中只有微量的助熔劑氧化物，因此塞格式（UMF）沒有意義。",
+  "body-expansion-quartz": "膨脹值（{expansion} × 10⁻⁶/°C）將每種氧化物皆視為玻璃計算。坯體會將部分二氧化矽保留為石英，且可能生成膨脹大許多的方矽石，因此實際膨脹較高：可用此數值比較各坯體，但仍須實測坯釉適配。",
+  "body-unclassified-materials": "未分類原料（{materials}）在指定原料類別之前均以無可塑性計算。",
+  "body-porcelain-low-silica": "外加石英粉低於約 {min}%（目前 {silica}%）的瓷器坯體容易使釉面開片；請實測坯釉適配。",
+  "body-drying-shrinkage-high": "乾燥收縮率（{shrinkage}%）超過 {max}%，開裂與變形風險隨之升高。",
+  "body-casting-plastic-range": "可塑性黏土比例（{plastic}%）超出常見注漿泥漿 {low}–{high}% 的範圍。",
+  "body-casting-bentonite-high": "膨潤性增塑劑（{plasticizer}%）超過 {max}%，可能使注漿泥漿產生觸變性並減慢倒漿排出速度。"
 }

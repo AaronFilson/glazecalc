@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Yɛnnya nkyerɛɛ kratafa yi afã bi aseɛ, enti ɛda so wɔ Borɔfo mu.",
+  "index": {
+    "crumb": "Glaze ahodoɔ a agye din",
+    "title": "Glaze ahodoɔ a agye din",
+    "lead": "Glaze ahodoɔ a wɔnim wɔ wiase nyinaa, biara firi ne tete mantam nneɛma mu, ne unity formula, ne deɛ wɔde nneɛma a wɔtɔn wɔ faako a wowɔ yɛ.",
+    "listHeading": "Glaze ahodoɔ no",
+    "more": "Glaze ahodoɔ foforɔ reba: wɔde biara ka ho bere a ne recipe ne nneɛma gyina nhwehwɛmu nkrataa mmiɛnsa a wɔakenkan so."
+  },
+  "glaze": {
+    "lead": "Glaze a agye din ({native}): ne tete recipe anaa nhwehwɛmu, n’ogya-hye, ne deɛ wɔde nneɛma a wɔtɔn wɔ faako a wowɔ yɛ.",
+    "aboutHeading": "{name} ho nsɛm",
+    "nativeName": "Kasa mu din",
+    "origin": "Faako",
+    "period": "Berɛ",
+    "firing": "Ogya-hye",
+    "cone": "cone {cone}",
+    "historyOnly": "Abakɔsɛm nko ara: wɔde sumbui (lead, Pb) na ɛyɛɛ glaze yi. Wɔakyerɛ ne nhwehwɛmu sɛ abakɔsɛm, ɛnyɛ sɛ recipe a wobɛfra. Deɛ ɛwɔ aseɛ ha yɛ glaze foforɔ, a sumbui (Pb) nni mu.",
+    "recipeHeading": "Tete recipe no",
+    "material": "Adeɛ",
+    "amount": "Dodow",
+    "unityHeading": "Unity formula",
+    "analysisHeading": "Abakɔsɛm nhwehwɛmu",
+    "oxide": "Oxide",
+    "percent": "Mu duru %",
+    "useHeading": "Sɔ hwɛ",
+    "open": "Bue recipe yi",
+    "openLeadFree": "Bue deɛ sumbui (Pb) nni mu no",
+    "leadFreeTitle": "{name} su, a sumbui (Pb) nni mu",
+    "allLink": "Glaze ahodoɔ a agye din nyinaa",
+    "safetyHeading": "Ahobammɔ",
+    "safeMixing": "Mfra a ahobammɔ wɔ mu ne mframa pa",
+    "firingGuide": "Kiln mu ogya-hye",
+    "makingGuide": "Sɛdeɛ wɔyɛ glaze",
+    "sourcesHeading": "Fapem",
+    "link": "Bue",
+    "opened": "wɔkenkan {date}"
+  },
+  "local": {
+    "heading": "Deɛ wo mantam nneɛma yɛ",
+    "leadFreeHeading": "Deɛ sumbui (Pb) nni mu",
+    "intro": "Tete recipe no unity formula, a wɔde standard nneɛma a wɔtɔn wɔ faako a wotɔ yɛɛ. Paw faako a wotɔ nneɛma na wohwɛ.",
+    "region": "Faako a wotɔ nneɛma",
+    "proposal": "Nneɛma a nyansahyɛ no ara kura",
+    "pick": "Paw…",
+    "untested": "Wɔabu nkonta, wɔnnya nnhyee nsɔɔ nhwɛɛɛ.",
+    "testFirst": "Hye test tiles ansa na wode adi dwuma wɔ kukuo biara so, na sɔ aduane ho adeɛ hwɛ sɛ ɛntwe awuduro (leach) anaa.",
+    "untestedNote": "Wɔabu nkonta, wɔnnya nnhyee nsɔɔ nhwɛɛɛ: hye test tiles ansa na wode adi dwuma.",
+    "close": "Ɛbɛn botaeɛ formula no paa.",
+    "fair": "Ɛbɛn botaeɛ formula no kakra.",
+    "poor": "Nneɛma yi ntumi mmɛn botaeɛ formula no.",
+    "none": "Nneɛma a wɔtɔn wɔ hɔ ntumi nyɛ no.",
+    "choose": "Paw faako a wotɔ nneɛma na wohwɛ sɛdeɛ wɔde deɛ wɔtɔn wɔ hɔ yɛ."
+  },
+  "atmospheres": {
+    "oxidation": "oxidation",
+    "reduction": "reduction",
+    "neutral": "neutral",
+    "wood": "dua ogya-hye",
+    "salt": "nkyene ogya-hye",
+    "soda": "soda ogya-hye"
+  }
+}

@@ -50,6 +50,7 @@ const LINE_HEIGHTS = {
   ps: 1.4,
   sd: 1.4,
   th: 1.4,
+  ti: 1.4,
   ur: 1.8
 };
 
