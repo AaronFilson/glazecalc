@@ -36,6 +36,8 @@ export interface LibraryInfo {
   /** Hazard classification from a current safety data sheet. */
   hazards?: string;
   source?: { name: string; url?: string; date?: string; kind?: string };
+  /** Physical data-sheet figures from the record's primary source. */
+  sheet?: Record<string, unknown>;
   /** Adds nothing to the unity formula: stains, gums, silicon carbide. */
   noChemistry?: boolean;
   /** Uses another record's chemistry, named here, for one with no analysis of its own. */

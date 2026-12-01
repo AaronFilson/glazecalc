@@ -24,6 +24,8 @@ export const libraryInfo = {
   hazards: String,
   // { name, url, date, kind }: kind is manufacturer, supplier, sds, digitalfire, glazy, book, research (a paper or test centre's report) or theoretical.
   source: { type: mongoose.Schema.Types.Mixed },
+  // Physical data-sheet figures from the primary source cited in source (lib/catalog/docs/sources/clay-bodies.md).
+  sheet: { type: mongoose.Schema.Types.Mixed },
   // Stains, gums and silicon carbide add nothing to the unity formula.
   noChemistry: Boolean,
   // Uses another record's chemistry, as Veegum uses bentonite's.
