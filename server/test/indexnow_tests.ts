@@ -7,6 +7,7 @@ import languages from '../../lib/regions/languages.js';
 import {
   ENDPOINT,
   MAX_URLS,
+  affectedUrls,
   changesContent,
   gitChangedFiles,
   isSitemapIndex,
@@ -108,21 +109,65 @@ describe('IndexNow', () => {
     expect(line).to.match(/^Sent \d+ addresses( in \d+ requests)?: IndexNow answered 202/);
   });
 
-  it('sends nothing when nothing a page shows changed, and everything when something did', async () => {
+  it('sends nothing when nothing a page shows changed, targets localized or content edits, and sends all for shared code', async () => {
     const unchanged = fakeFetch(200);
     expect(
       await ping({ site: SITE, from: 'a', to: 'b', changedFiles: () => ['deploy/deploy.sh'], fetch: unchanged.get })
     ).to.match(/^Not sent: nothing a page shows changed/);
     expect(unchanged.posted).to.have.length(0);
-    const changed = fakeFetch(200);
+
+    // Non-live language changes affect no live URLs.
+    const nonLive = fakeFetch(200);
+    expect(
+      await ping({
+        site: SITE,
+        from: 'a',
+        to: 'b',
+        changedFiles: () => ['client/public/i18n/hy.json'],
+        fetch: nonLive.get
+      })
+    ).to.match(/^Not sent: nothing a live page shows changed/);
+    expect(nonLive.posted).to.have.length(0);
+
+    // A single guide translation sends only that guide's localized URL.
+    const guide = fakeFetch(200);
+    await ping({
+      site: SITE,
+      from: 'a',
+      to: 'b',
+      changedFiles: () => ['client/public/i18n/guides/firing/de.md'],
+      fetch: guide.get
+    });
+    expect(guide.posted).to.have.length(1);
+    expect(guide.posted[0]!['urlList']).to.deep.equal([SITE + '/de/guides/firing']);
+
+    // A single live language file sends only that language's live pages (no English-only guide under /de/).
+    const lang = fakeFetch(200);
     await ping({
       site: SITE,
       from: 'a',
       to: 'b',
       changedFiles: () => ['client/public/i18n/de.json'],
-      fetch: changed.get
+      fetch: lang.get
     });
-    expect(changed.posted.length).to.be.at.least(1);
+    expect(lang.posted).to.have.length(1);
+    const deUrls = lang.posted[0]!['urlList'] as string[];
+    expect(deUrls).to.include(SITE + '/de/');
+    expect(deUrls).not.to.include(SITE + '/de/guides/learn-with-john-britt');
+    expect(deUrls.every((u) => u.startsWith(SITE + '/de/'))).to.equal(true);
+
+    // Advice data sends only /advice across all live languages.
+    expect(affectedUrls(SITE, ['data/advice.ndjson'])).to.have.length(languages.LIVE_LANGUAGES.length);
+    const advice = fakeFetch(200);
+    await ping({ site: SITE, from: 'a', to: 'b', changedFiles: () => ['data/advice.ndjson'], fetch: advice.get });
+    expect(advice.posted).to.have.length(1);
+    expect(advice.posted[0]!['urlList']).to.have.length(languages.LIVE_LANGUAGES.length);
+
+    // Shared client code falls back to every live sitemap URL.
+    const appEdit = fakeFetch(200);
+    await ping({ site: SITE, from: 'a', to: 'b', changedFiles: () => ['client/app/app.ts'], fetch: appEdit.get });
+    expect(appEdit.posted.flatMap((body) => body['urlList'] as string[])).to.deep.equal(allUrls());
+
     // A last commit git does not know (history rewritten): everything.
     const unknown = fakeFetch(200);
     const failing = () => {

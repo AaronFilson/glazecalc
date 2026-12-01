@@ -205,7 +205,7 @@
     "terms": "Glazecalci kasutamise tingimused: tasuta teie enda glasuuride ja töö jaoks, aus jagatud serveri suhtes ja pakutav sellisena, nagu see on.",
     "assistants": "Glazecalc MCP kaudu assistendis Claude, Copilot, Cursor või Gemini: glasuurikeemia, piirväärtuste kontroll, asendajad, juhendid ja teie enda retseptid.",
     "signup": "Looge tasuta Glazecalci konto, et säilitada oma glasuuri retseptid, toorained, märkmed ja põletuspäevikud. Reklaamideta ja teie andmeid ei müüda kunagi.",
-    "cones": "Ortoni ja SK püromeetrilised koonused alates 022 koos temperatuuridega °C ja °F, kuumutuskiirusega, mille kohta iga tabel käib, ja arvude allikaga.",
+    "cones": "Ortoni ja SK püromeetriliste koonuste põletustabel keraamikaahjudele (alates 022): temperatuurid °C ja °F kuumutuskiiruse järgi, allikatega.",
     "materials": "Glazecalci standardteegi toorained põldpaodest ja savidest fritideni ja boori allikateni, igaühel oksiidanalüüs, Segeri valem ja ohud.",
     "materialInfo": "{name}: oksiidanalüüs, Segeri valem, hõõgumiskadu ja ohud Glazecalci standardteegis.",
     "materialInfoLong": "{name} Glazecalci glasuuritoorainete standardteegis: oksiidanalüüs, panus Segeri valemisse, hõõgumiskadu ja ohud.",

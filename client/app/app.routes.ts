@@ -151,6 +151,7 @@ export const routes: Routes = [
     path: 'materials/:slug',
     title: marker('titles.materialInfo'),
     canMatch: [knownMaterial],
+    data: { descriptionFallback: marker('meta.materialInfo') },
     providers: [provideTranslocoScope('reference')],
     resolve: {
       messages: scopeTranslations,

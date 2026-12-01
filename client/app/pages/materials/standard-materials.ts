@@ -1,3 +1,4 @@
+import { formatFormula, oxidesGivenIn } from '../../../../lib/chemistry';
 import text from '../../../../lib/catalog/data/materials.ndjson';
 import { materialSlug } from '../../../../lib/material-slug';
 import { Material } from '../../core/models';
@@ -31,3 +32,32 @@ export const materialPath = (material: Pick<Material, 'name'>): string => '/mate
 
 /** The page of a material by its name or one of its other names, if the library has one; otherwise undefined. */
 export const materialNamed = (name: string): Material | undefined => BY_SLUG.get(materialSlug(name));
+
+/** Short chemistry summary for a material's meta description: top oxides (wt% or moles) or simple formula. */
+export function materialDescriptionSummary(material: Material): string {
+  const fields = material.fields ?? [];
+  if (oxidesGivenIn(material) === 'percent') {
+    const major = fields.filter((field) => Number(field.amount) >= 1);
+    const chosen = (major.length ? major : fields.filter((field) => Number(field.amount) > 0))
+      .slice()
+      .sort((a, b) => Number(b.amount) - Number(a.amount))
+      .slice(0, 4);
+    return chosen
+      .map((field) => `${formatFormula(field.name)} ${Number(field.amount).toFixed(1).replace(/\.0$/, '')}%`)
+      .join(', ');
+  }
+  const raw = (material.rawformula ?? '').trim();
+  if (raw && raw.length <= 24 && !/[:;]/.test(raw)) return raw;
+  return fields
+    .filter((field) => Number(field.amount) > 0)
+    .slice()
+    .sort((a, b) => Number(b.amount) - Number(a.amount))
+    .slice(0, 4)
+    .map(
+      (field) =>
+        `${formatFormula(field.name)} ${Number(field.amount)
+          .toFixed(2)
+          .replace(/\.?0+$/, '')}`
+    )
+    .join(', ');
+}

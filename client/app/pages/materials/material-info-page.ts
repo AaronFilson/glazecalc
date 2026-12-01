@@ -16,10 +16,11 @@ import { fixed, listOf, upTo } from '../../shared/format';
 import { CATEGORY_LABELS, hasLead, statusText } from '../../shared/library-info';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
-import { type Crumb, StructuredData, referencePage } from '../../shared/structured-data';
+import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
+import { withDescriptionSummary } from '../../i18n/titles';
 import { SHORT_NAME } from './material-route';
 import { REFERENCE_LANGUAGE_LIST, referenceText } from './reference-text';
-import { materialNamed, materialPath } from './standard-materials';
+import { materialDescriptionSummary, materialNamed, materialPath } from './standard-materials';
 
 /** One oxide of a material: what its record gives, and what it adds to a recipe's unity formula. */
 export interface OxideRow {
@@ -402,18 +403,22 @@ export class MaterialInfoPage {
 
   /** What search engines read about the page (shared/structured-data.ts). */
   protected readonly structured = computed(() => {
-    const { name } = this.material();
+    const material = this.material();
+    const { name } = material;
     const params = { name };
-    const description = translate(
-      name.length <= SHORT_NAME ? marker('meta.materialInfoLong') : marker('meta.materialInfo'),
-      params
-    );
-    const title = translate('titles.materialInfo', params).replace(/ - Glazecalc$/, '');
+    const summary = materialDescriptionSummary(material);
+    const preferLong = name.length <= SHORT_NAME && summary.length <= 12;
+    const primary = translate(preferLong ? marker('meta.materialInfoLong') : marker('meta.materialInfo'), params);
+    let description = withDescriptionSummary(primary, summary, name);
+    if (preferLong && summary && description === primary) {
+      description = withDescriptionSummary(translate(marker('meta.materialInfo'), params), summary, name);
+    }
+    const title = withoutBrand(translate('titles.materialInfo', params));
     // At the page's own address in a language it is translated into (lib/pages.js); the English in any other.
     return referencePage(
       title,
       description,
-      materialPath(this.material()),
+      materialPath(material),
       this.crumbs(),
       'WebPage',
       this.translated() ? this.language : 'en'

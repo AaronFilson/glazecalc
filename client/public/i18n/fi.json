@@ -205,7 +205,7 @@
     "terms": "Glazecalcin käyttöehdot: ilmainen omiin lasitteisiin ja töihin, reilu yhteiselle palvelimelle ja tarjolla sellaisenaan.",
     "assistants": "Glazecalc MCP:n kautta avustajissa Claude, Copilot, Cursor ja Gemini: lasitekemia, raja-arvotarkistukset, korvaavat raaka-aineet, oppaat ja omat reseptisi.",
     "signup": "Luo ilmainen Glazecalc-tili ja säilytä lasitereseptit, raaka-aineet, muistiinpanot ja polttopäiväkirjat. Ei mainoksia, eikä tietoja koskaan myydä.",
-    "cones": "Orton- ja SK-pyrometriset keilat 022:sta ylöspäin: lämpötilat °C- ja °F-asteina, lämmitysnopeus, jota kukin taulukko koskee, ja lukujen lähteet.",
+    "cones": "Orton- ja SK-keilataulukko keramiikkauuneille (keila 022 alkaen): polttolämpötilat °C ja °F lämmitysnopeuden mukaan, lähteineen.",
     "materials": "Glazecalcin vakiokirjaston raaka-aineet maasälvistä ja saveista fritteihin ja boorin lähteisiin, kustakin oksidianalyysi, Segerin kaava ja vaarat.",
     "materialInfo": "{name}: oksidianalyysi, Segerin kaava, polttohäviö ja vaarat Glazecalcin vakiokirjastossa.",
     "materialInfoLong": "{name} Glazecalcin lasiteraaka-aineiden vakiokirjastossa: oksidianalyysi, osuus Segerin kaavassa, polttohäviö ja vaarat.",

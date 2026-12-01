@@ -205,7 +205,7 @@
     "terms": "De voorwaarden voor het gebruik van Glazecalc: gratis voor uw eigen glazuren en werk, eerlijk tegenover de gedeelde server, en geleverd zoals het is.",
     "assistants": "Gebruik Glazecalc vanuit Claude, Copilot, Cursor of Gemini via MCP: glazuurchemie, controles op limieten, vervangers, de gidsen en uw eigen recepten.",
     "signup": "Bewaar uw glazuurrecepten, grondstoffen, notities en stookverslagen in een gratis Glazecalc-account. Geen advertenties, en uw gegevens worden nooit verkocht.",
-    "cones": "Ortonkegels en SK-kegels vanaf 022: een kegeltabel met temperaturen in °C en °F, de stooksnelheid waarvoor elke tabel geldt en waar de cijfers vandaan komen.",
+    "cones": "Orton- en SK-kegeltabel voor keramiekovens (vanaf kegel 022): stooktemperaturen in °C en °F per stooksnelheid, met bronnen.",
     "materials": "Glazuurgrondstoffen in de standaardbibliotheek van Glazecalc, van veldspaten en klei tot fritten en boorbronnen, elk met oxideanalyse, Segerformule en gevaren.",
     "materialInfo": "{name}: oxideanalyse, Segerformule, gloeiverlies en gevaren in de standaardbibliotheek van Glazecalc.",
     "materialInfoLong": "{name} in de standaardbibliotheek van glazuurgrondstoffen van Glazecalc: oxideanalyse, bijdrage aan de Segerformule, gloeiverlies en gevaren.",

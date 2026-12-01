@@ -14,7 +14,9 @@ describe('TranslatedTitles', () => {
       'titles.material': '{name}: analysis',
       'meta.description': 'The site',
       'meta.guides': 'About guides',
-      'meta.material': 'All about {name}.'
+      'meta.material': 'All about {name}.',
+      'meta.materialLong':
+        'This is an extra-long translated description template for {name} in the pottery studio ceramic raw material library whose base text already reaches right near the search snippet character limit.'
     },
     de: { 'titles.guides': 'Anleitungen', 'meta.description': 'Die Seite', 'meta.guides': 'Über Anleitungen' },
     fr: { 'titles.guides': 'Guides', 'meta.description': 'Le site' }
@@ -126,5 +128,31 @@ describe('TranslatedTitles', () => {
     // Appends when name is not present, and falls back to base if even one part cannot fit.
     expect(withDescriptionSummary('Oxide analysis.', 'SiO₂', 'Silica')).toBe('Oxide analysis. (SiO₂)');
     expect(withDescriptionSummary(base, 'SiO₂ 69.8%', 'Ferro Frit 3110', 80)).toBe(base);
+    // Uses an em dash when the material name already ends in parentheses to avoid ') ('.
+    expect(
+      withDescriptionSummary(
+        "Colemanite (theoretical): oxide analysis, unity formula and hazards in Glazecalc's library.",
+        '2CaO•3B₂O₃•5H₂O',
+        'Colemanite (theoretical)'
+      )
+    ).toBe(
+      "Colemanite (theoretical) — 2CaO•3B₂O₃•5H₂O: oxide analysis, unity formula and hazards in Glazecalc's library."
+    );
+  });
+
+  it('falls back to descriptionFallback when the primary description leaves no room for descriptionSummary', () => {
+    const { read } = setup('en');
+    const strategy = TestBed.inject(TranslatedTitles);
+    vi.spyOn(strategy, 'buildTitle').mockReturnValue('titles.material');
+    const data = {
+      description: 'meta.materialLong',
+      descriptionFallback: 'meta.material',
+      descriptionSummary: 'SiO₂ 100%',
+      titleParams: { name: 'Quartz (crystalline)' }
+    };
+    strategy.updateTitle({
+      root: { data: {}, firstChild: { data, firstChild: null } }
+    } as unknown as RouterStateSnapshot);
+    expect(read('name="description"')).toBe('All about Quartz (crystalline) — SiO₂ 100%.');
   });
 });

@@ -205,7 +205,7 @@
     "terms": "Warunki korzystania z Glazecalc: bezpłatnie do własnych szkliw i pracy, uczciwie wobec wspólnego serwera, udostępniane w stanie, w jakim się znajduje.",
     "assistants": "Glazecalc w Claude, Copilot, Cursor lub Gemini przez MCP: chemia szkliw, kontrola limitów, zamienniki, poradniki i własne zapisane receptury.",
     "signup": "Bezpłatne konto Glazecalc, by zachować receptury szkliw ceramicznych, surowce, notatki i dzienniki wypałów. Bez reklam, a dane nigdy nie są sprzedawane.",
-    "cones": "Stożki pirometryczne Ortona i SK od 022 w górę, z temperaturami w °C i °F, szybkością grzania, dla której sporządzono każdą tabelę, i źródłem wartości.",
+    "cones": "Tabela stożków pirometrycznych Ortona i SK do pieców ceramicznych (od 022): temperatury wypału w °C i °F wg szybkości grzania, ze źródłami.",
     "materials": "Surowce ze standardowej biblioteki Glazecalc, od skaleni i glin po fryty i źródła boru, każdy ze składem tlenkowym, wzorem Segera i zagrożeniami.",
     "materialInfo": "{name}: skład tlenkowy, wzór Segera, strata prażenia i zagrożenia w standardowej bibliotece Glazecalc.",
     "materialInfoLong": "{name} w standardowej bibliotece surowców do szkliw Glazecalc: skład tlenkowy, udział we wzorze Segera, strata prażenia i zagrożenia.",

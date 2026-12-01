@@ -205,7 +205,7 @@
     "terms": "Les conditions d’utilisation de Glazecalc : gratuit pour vos propres émaux et votre travail, équitable envers le serveur partagé, et fourni « en l’état ».",
     "assistants": "Utilisez Glazecalc depuis Claude, Copilot, Cursor ou Gemini via MCP : chimie des émaux, vérification des limites, substituts, guides et vos recettes.",
     "signup": "Créez un compte Glazecalc gratuit pour garder vos recettes d’émaux, matières, notes et relevés de cuisson. Sans publicité ; vos données ne sont jamais vendues.",
-    "cones": "Cônes pyrométriques Orton et SK dès 022 : températures en °C et °F par vitesse de montée en température pour fours à céramique, avec sources.",
+    "cones": "Tableau des cônes pyrométriques Orton et SK pour fours à céramique (dès 022) : températures en °C et °F selon la vitesse, avec sources.",
     "materials": "Matières de la bibliothèque standard de Glazecalc (feldspaths, argiles, frittes, sources de bore), avec analyse en oxydes, formule de Seger et dangers.",
     "materialInfo": "{name} : analyse en oxydes, formule de Seger, perte au feu et dangers dans la bibliothèque standard de Glazecalc.",
     "materialInfoLong": "{name} dans la bibliothèque standard de matières pour émaux de Glazecalc : analyse en oxydes, apport à la formule de Seger, perte au feu et dangers.",

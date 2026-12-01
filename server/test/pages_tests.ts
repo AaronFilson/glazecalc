@@ -702,6 +702,9 @@ describe('pages in each language', () => {
     expect(parsed.get('titles.firing')).to.equal('2026-10-01');
     expect(parsed.get('meta.firing')).to.equal('2026-11-30');
     expect(parsed.has('safety.dust')).to.equal(false);
+    // CRLF input must produce the exact same keys and not leak subsequent sections.
+    const parsedCrlf = blameKeyDates(porcelain.replace(/\n/g, '\r\n'));
+    expect([...parsedCrlf.entries()]).to.deep.equal([...parsed.entries()]);
     const headDates = new Map(Array.from(parsed, ([k, v]) => [`de:${k}`, v]));
     const computed = allPageDates(dates, headDates);
     expect(computed['de/guides/firing']).to.equal('2026-11-30');
@@ -1190,12 +1193,13 @@ describe('pages in each language', () => {
 });
 
 describe('search result descriptions', () => {
-  // Search results cut a description at about 155-160 characters; every live language's
+  // Search results cut a description at about 155-160 characters; every offered language's
   // non-parameterized meta.* descriptions stay within 160 codepoints.
-  it('keeps meta descriptions to 160 characters across all live languages and cone labels non-empty', () => {
+  it('keeps meta descriptions to 160 characters across all languages and cone labels concise', () => {
     const skip = new Set(['materialInfo', 'materialInfoLong', 'famousGlaze', 'imageAlt']);
-    for (const code of languages.LIVE_LANGUAGES) {
+    for (const { code } of languages.LANGUAGES) {
       const file = path.join(import.meta.dirname, '..', '..', 'client', 'public', 'i18n', code + '.json');
+      if (!fs.existsSync(file)) continue;
       const { titles, meta } = JSON.parse(fs.readFileSync(file, 'utf8')) as {
         titles: Record<string, string>;
         meta: Record<string, string>;
@@ -1206,9 +1210,9 @@ describe('search result descriptions', () => {
       }
       const coneLabel = titles
         .cones!.replace(/ [-–] Glazecalc$/, '')
-        .split(/[:：፥]/)[0]!
+        .split(/[:：፥։․]/)[0]!
         .trim();
-      expect(coneLabel.length, `${code} titles.cones`).to.be.above(0);
+      expect([...coneLabel].length, `${code} titles.cones`).to.be.within(1, 30);
     }
   });
 

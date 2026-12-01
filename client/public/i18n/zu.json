@@ -205,7 +205,7 @@
     "terms": "Imigomo yokusebenzisa i-Glazecalc: kumahhala kuma-glaze akho nomsebenzi wakho, kunobulungiswa kuseva eyabiwe, futhi kunikezwa njengoba kunjalo.",
     "assistants": "Sebenzisa i-Glazecalc ku-Claude, Copilot, Cursor noma Gemini nge-MCP: ikhemistri ye-glaze, imikhawulo, okungathatha indawo, imihlahlandlela namaresiphi.",
     "signup": "Vula i-akhawunti yamahhala ye-Glazecalc ugcine amaresiphi e-glaze, okokwakha, amanothi namarekhodi okushisa. Azikho izikhangiso; idatha ayithengiswa.",
-    "cones": "Ama-cone e-Orton ne-SK kusukela ku-022, namazinga awo okushisa ngo-°C no-°F, isivinini sokushisa ishadi ngalinye elenzelwe sona nomthombo wezibalo.",
+    "cones": "Ishadi lokushisa ama-cone e-Orton ne-SK kuhhavini wobumba (kusuka ku-022): amazinga ngo-°C no-°F ngesivinini sokushisa, nemithombo.",
     "materials": "Okokwakha emitatsheni ye-Glazecalc, kusuka ku-feldspar nobumba kuya kuma-frit nemithombo ye-boron, nokuhlaziywa kwama-oxide, i-UMF nezingozi.",
     "materialInfo": "Okokwakha {name}: ukuhlaziywa kwama-oxide, i-UMF, i-LOI (loss on ignition) nezingozi emtatsheni ojwayelekile we-Glazecalc.",
     "materialInfoLong": "Okokwakha {name} emtatsheni ojwayelekile we-Glazecalc wokokwakha kwe-glaze: ukuhlaziywa kwama-oxide, isabelo sayo ku-UMF, i-LOI (loss on ignition) nezingozi.",

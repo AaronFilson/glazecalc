@@ -92,9 +92,23 @@
     <h2 id="umf-title">{{ t('site.landing.umfHeading') }}</h2>
     <p>{{ t('site.landing.umfRecipe') }}</p>
     <p>{{ t('site.landing.umfGroups') }}</p>
-    <p>
-      <a routerLink="/advice">{{ t('site.landing.readAdvice') }}</a>
-    </p>
+    <ul class="landing-links">
+      <li>
+        <a routerLink="/guides">{{ t('footer.guides') }}</a>
+      </li>
+      <li>
+        <a routerLink="/cones">{{ conesLabel(t('titles.cones')) }}</a>
+      </li>
+      <li>
+        <a routerLink="/materials">{{ t('nav.materials') }}</a>
+      </li>
+      <li>
+        <a routerLink="/famous-glazes">{{ withoutBrand(t('titles.famousGlazes')) }}</a>
+      </li>
+      <li>
+        <a routerLink="/advice">{{ t('site.landing.readAdvice') }}</a>
+      </li>
+    </ul>
   </section>
 
   <section class="closing">

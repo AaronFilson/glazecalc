@@ -205,7 +205,7 @@
     "terms": "A Glazecalc használatának feltételei: ingyenes a saját mázaihoz és munkájához, tisztességes a közös szerverrel szemben, és úgy érhető el, ahogy van.",
     "assistants": "A Glazecalc MCP-n át a Claude, Copilot, Cursor vagy Gemini asszisztensből: mázkémia, határérték-ellenőrzés, helyettesítők, útmutatók és saját receptjei.",
     "signup": "Hozzon létre ingyenes Glazecalc-fiókot, hogy megőrizze mázreceptjeit, nyersanyagait, jegyzeteit és égetési naplóit. Nincs reklám, és adatait soha nem adjuk el.",
-    "cones": "Orton- és SK-hőfokjelző gúlák 022-estől felfelé, hőfokaikkal °C-ban és °F-ban, az egyes táblázatok felfűtési sebességével és az értékek forrásával.",
+    "cones": "Orton- és SK-gúlatáblázat kerámiakemencékhez (022-től): égetési hőfokok °C-ban és °F-ban felfűtési sebesség szerint, forrásokkal.",
     "materials": "Kerámia mázak alapanyagai a Glazecalc könyvtárában, a földpátoktól és agyagoktól a frittekig és bórforrásokig, oxidos összetétellel és Seger-képlettel.",
     "materialInfo": "{name}: oxidos összetétel, Seger-képlet, izzítási veszteség és veszélyek a Glazecalc beépített könyvtárában.",
     "materialInfoLong": "{name} a Glazecalc beépített mázanyag-könyvtárában: oxidos összetétele, hozzájárulása a Seger-képlethez, izzítási vesztesége és veszélyei.",

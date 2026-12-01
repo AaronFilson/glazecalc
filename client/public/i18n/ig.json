@@ -205,7 +205,7 @@
     "terms": "Usoro maka iji Glazecalc: n'efu maka glaze na ọrụ nke gị, ziri ezi n'ebe sava a na-ekerịta nọ, ma e nyere ya otu ọ dị.",
     "assistants": "Jiri Glazecalc site na Claude, Copilot, Cursor ma ọ bụ Gemini site na MCP: kemistri glaze, nlele oke, ihe nnọchi na ntuziaka, na usoro glaze nke gị.",
     "signup": "Mepụta akaụntụ Glazecalc n'efu iji debe usoro glaze gị, ihe, ndetu na ndekọ ọkụ. Enweghị mgbasa ozi, a dịghịkwa ere data gị.",
-    "cones": "Cone Orton na SK site na 022 gaa n'ihu, ya na okpomọkụ ha na °C na °F, ọsọ okpomọkụ chaatị ọ bụla bụ maka ya na ebe ọnụọgụ ndị ahụ si.",
+    "cones": "Chaatị ọkụ cone Orton na SK maka ọkụ ite (site na 022): okpomọkụ na °C na °F dịka ọsọ okpomọkụ si dị, nwere isi mmalite.",
     "materials": "Ihe dị n'ọbá akwụkwọ Glazecalc, site na feldspar na ụrọ ruo frit na ihe boron, nke ọ bụla ya na nyocha oxide ya, usoro unity na ihe ize ndụ.",
     "materialInfo": "{name}: nyocha oxide, usoro unity, LOI na ihe ize ndụ n'ọbá akwụkwọ Glazecalc.",
     "materialInfoLong": "{name} n'ọbá akwụkwọ ihe glaze nke Glazecalc: nyocha oxide ya, ihe o nyere na usoro unity, LOI na ihe ize ndụ.",

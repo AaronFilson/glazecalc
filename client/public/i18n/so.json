@@ -205,7 +205,7 @@
     "terms": "Shuruudaha isticmaalka Glazecalc: bilaash glaze-yadaada iyo shaqadaada, cadaalad u ah server-ka la wadaago, oo la bixiyo sida uu yahay.",
     "assistants": "Glazecalc ka isticmaal Claude, Copilot, Cursor ama Gemini adigoo isticmaalaya MCP: kimistariga glaze, hubinta xadka, beddelaad, hagayaasha iyo hababkaaga.",
     "signup": "Samee akoon Glazecalc bilaash ah si aad u kaydiso hababka glaze, walxaha, qoraallada iyo diiwaanka gubidda. Xayeysiis ma jiro, xogtana lama iibiyo.",
-    "cones": "Cone-yada Orton iyo SK laga bilaabo 022, heerkulkooda °C iyo °F, xawaaraha kululaynta ee shax kasta iyo halka tirooyinka ka yimaadeen.",
+    "cones": "Shaxda dubista ee cone-yada Orton iyo SK ee foornooyinka dhoobada (laga bilaabo 022): heerkulka °C iyo °F xawaare kasta, iyo ilaha.",
     "materials": "Walxaha maktabadda caadiga ah ee Glazecalc, feldspar iyo dhoobo ilaa frit iyo ilaha boron, mid walba falanqaynta oksaydhka, UMF-ta iyo khataraha.",
     "materialInfo": "{name}: falanqaynta oksaydhka, UMF-ta, LOI iyo khataraha ee maktabadda caadiga ah ee Glazecalc.",
     "materialInfoLong": "Walaxda {name} ee maktabadda caadiga ah ee Glazecalc: falanqaynta oksaydhka, qaybta ay ku leedahay UMF-ta, LOI iyo khataraha.",

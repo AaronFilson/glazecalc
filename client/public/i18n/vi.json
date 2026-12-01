@@ -205,7 +205,7 @@
     "terms": "Điều khoản sử dụng Glazecalc: miễn phí cho men và công việc của chính bạn, công bằng với máy chủ dùng chung, và được cung cấp nguyên trạng.",
     "assistants": "Dùng Glazecalc từ Claude, Copilot, Cursor hoặc Gemini qua MCP: hóa học men, kiểm tra giới hạn, vật liệu thay thế, cẩm nang và công thức men của riêng bạn.",
     "signup": "Tạo tài khoản Glazecalc miễn phí để lưu công thức men, nguyên liệu, ghi chú và nhật ký nung. Không quảng cáo, và dữ liệu của bạn không bao giờ bị bán.",
-    "cones": "Côn nhiệt Orton và SK từ 022 trở lên, kèm nhiệt độ theo °C và °F, tốc độ gia nhiệt của từng bảng và nguồn gốc các số liệu.",
+    "cones": "Bảng nung côn nhiệt Orton và SK cho lò gốm (từ côn 022): nhiệt độ °C và °F theo tốc độ gia nhiệt, kèm nguồn.",
     "materials": "Nguyên liệu men gốm trong thư viện có sẵn của Glazecalc, từ trường thạch, đất sét đến frit và nguồn bo, kèm phân tích oxit, công thức Seger và mối nguy.",
     "materialInfo": "{name}: phân tích oxit, công thức Seger, lượng mất khi nung và mối nguy trong thư viện có sẵn của Glazecalc.",
     "materialInfoLong": "{name} trong thư viện nguyên liệu men có sẵn của Glazecalc: phân tích oxit, đóng góp vào công thức Seger, lượng mất khi nung và mối nguy.",

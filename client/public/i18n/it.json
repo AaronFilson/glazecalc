@@ -205,7 +205,7 @@
     "terms": "Le condizioni per usare Glazecalc: gratuito per i propri smalti e il proprio lavoro, corretto verso il server condiviso, e fornito così com’è.",
     "assistants": "Usare Glazecalc da Claude, Copilot, Cursor o Gemini tramite MCP: chimica degli smalti, controlli dei limiti, sostituti, guide e le Sue ricette.",
     "signup": "Creare un account Glazecalc gratuito per salvare ricette di smalti, materiali, note e registri di cottura. Niente pubblicità, e i dati non vengono mai venduti.",
-    "cones": "Coni pirometrici Orton e SK da 022 in su, con le temperature in °C e °F, la velocità di riscaldamento di ogni tabella e l’origine dei valori.",
+    "cones": "Tabella dei coni pirometrici Orton e SK per forni da ceramica (dal cono 022): temperature in °C e °F per velocità di riscaldamento, con fonti.",
     "materials": "I materiali dell’elenco standard di Glazecalc, da feldspati e argille a fritte e fonti di boro, con analisi degli ossidi, formula di Seger e pericoli.",
     "materialInfo": "{name}: analisi degli ossidi, formula di Seger, perdita al fuoco e pericoli nell’elenco standard di Glazecalc.",
     "materialInfoLong": "{name} nell’elenco standard di materiali per smalti di Glazecalc: analisi degli ossidi, contributo alla formula di Seger, perdita al fuoco e pericoli.",

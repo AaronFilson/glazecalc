@@ -46,6 +46,7 @@ import { TranslationNotice } from './i18n/translation-notice';
 import { SettingsExpiryNotice } from './core/settings-expiry-notice';
 import { PreferencesService } from './core/preferences.service';
 import { FIRST_RENDER } from './core/first-render';
+import { conesLabel, withoutBrand } from './shared/structured-data';
 
 /** The pages in the main menu once signed in, in the order a potter uses them. */
 const APP_PAGES = [
@@ -395,12 +396,8 @@ export class App implements OnInit {
   protected readonly languages = inject(OFFERED_LANGUAGES);
   protected readonly languageName = languageName;
   protected readonly formatDate = formatDate;
-  protected readonly withoutBrand = (title: string): string => title.replace(/ [-–] Glazecalc$/, '');
-  /** Short label for the cone chart link: the part of titles.cones before the colon (ASCII, full-width, or Ethiopic). */
-  protected readonly conesLabel = (title: string): string =>
-    this.withoutBrand(title)
-      .split(/[:：፥]/)[0]!
-      .trim();
+  protected readonly withoutBrand = withoutBrand;
+  protected readonly conesLabel = conesLabel;
   protected readonly menuOpen = signal(false);
 
   private readonly toggle = viewChild.required<ElementRef<HTMLElement>>('toggle');

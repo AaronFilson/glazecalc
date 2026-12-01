@@ -205,7 +205,7 @@
     "terms": "Glazecalc lietošanas noteikumi: bezmaksas jūsu pašu glazūrām un darbam, godīgi pret kopīgo serveri, un tiek sniegts tāds, kāds tas ir.",
     "assistants": "Lietojiet Glazecalc no Claude, Copilot, Cursor vai Gemini, ar MCP: glazūru ķīmija, robežvērtību pārbaudes, aizvietotāji, ceļveži un jūsu pašu receptes.",
     "signup": "Izveidojiet bezmaksas Glazecalc kontu keramikas glazūru receptēm, izejvielām, piezīmēm un apdedzināšanas žurnāliem. Bez reklāmām; jūsu datus nekad nepārdod.",
-    "cones": "Ortona un SK pirometriskie konusi no 022, to temperatūras °C un °F, sildīšanas ātrums, kuram atbilst katra tabula, un skaitļu avots.",
+    "cones": "Ortona un SK pirometrisko konusu tabula keramikas krāsnīm (no 022): temperatūras °C un °F pēc sildīšanas ātruma, ar avotiem.",
     "materials": "Glazecalc standarta bibliotēkas izejvielas, no laukšpatiem un māliem līdz fritēm un bora avotiem, katrai ar oksīdu analīzi, Zēgera formulu un apdraudējumiem.",
     "materialInfo": "{name}: oksīdu analīze, Zēgera formula, karsēšanas zudumi un apdraudējumi Glazecalc standarta bibliotēkā.",
     "materialInfoLong": "{name} Glazecalc glazūras izejvielu standarta bibliotēkā: oksīdu analīze, devums Zēgera formulā, karsēšanas zudumi un apdraudējumi.",

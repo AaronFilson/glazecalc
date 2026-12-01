@@ -205,7 +205,7 @@
     "terms": "Glazecalc naudojimo sąlygos: nemokamas jūsų pačių glazūroms ir darbui, sąžiningas bendram serveriui ir teikiamas toks, koks yra.",
     "assistants": "Naudokite Glazecalc per MCP iš Claude, Copilot, Cursor ar Gemini: glazūrų chemija, ribų patikros, pakaitalai, vadovai ir jūsų pačių receptai.",
     "signup": "Nemokama Glazecalc paskyra keramikos glazūrų receptams, žaliavoms, užrašams ir degimo žurnalams saugoti. Be reklamų, jūsų duomenys niekada neparduodami.",
-    "cones": "Ortono ir SK piroskopai nuo 022, jų temperatūros °C ir °F, kaitinimo greitis, kuriam skirta kiekviena lentelė, ir kur imami skaičiai.",
+    "cones": "Ortono ir SK piroskopų degimo lentelė keramikos krosnims (nuo 022): temperatūros °C ir °F pagal kaitinimo greitį, su šaltiniais.",
     "materials": "Glazecalc standartinės bibliotekos glazūros žaliavos: nuo lauko špatų ir molių iki fritų ir boro šaltinių, su oksidų analize, Segerio formule ir pavojais.",
     "materialInfo": "{name}: oksidų analizė, Segerio formulė, degimo nuostoliai ir pavojai Glazecalc standartinėje bibliotekoje.",
     "materialInfoLong": "{name} Glazecalc standartinėje glazūros žaliavų bibliotekoje: oksidų analizė, indėlis į Segerio formulę, degimo nuostoliai ir pavojai.",

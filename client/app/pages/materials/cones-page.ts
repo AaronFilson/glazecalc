@@ -1,6 +1,7 @@
 import { NgTemplateOutlet } from '@angular/common';
 import { Component, computed, inject } from '@angular/core';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
+import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { ORTON, SK } from '../../../../lib/cones';
 import { coneChoices, coneLabel } from '../../../../lib/cones/firing';
 import { fahrenheit, inScale } from '../../../../lib/recipe/temperature';
@@ -10,7 +11,7 @@ import { RichText } from '../../i18n/rich-text';
 import { upTo } from '../../shared/format';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
-import { type Crumb, StructuredData, referencePage } from '../../shared/structured-data';
+import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
 import { REFERENCE_LANGUAGE_LIST, referenceText } from './reference-text';
 
 /** A cone's temperature in °C and °F, whole degrees: 1305 and 2381. */
@@ -35,6 +36,37 @@ const bothScales = (celsius: number): { c: string; f: string } => ({
       <p class="guide-note">{{ t('reference.notTranslated') }}</p>
     }
     <p><gc-rich [text]="t('reference.cones.intro')" [links]="{ firing: '/guides/firing#cones' }" /></p>
+
+    <section class="panel" aria-labelledby="common-cones">
+      <h2 id="common-cones">{{ t('reference.cones.commonHeading') }}</h2>
+      <p>{{ t('reference.cones.commonIntro', { rate: orton.rate, rateF: ortonRateF }) }}</p>
+      <div class="guide-table-scroll" tabindex="0" role="region" [attr.aria-label]="t('reference.cones.commonHeading')">
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th scope="col">{{ t('reference.cones.cone') }}</th>
+              <th scope="col" class="num">
+                {{ fahrenheitFirst() ? t('reference.cones.fahrenheit') : t('reference.cones.celsius') }}
+              </th>
+              <th scope="col" class="num">
+                {{ fahrenheitFirst() ? t('reference.cones.celsius') : t('reference.cones.fahrenheit') }}
+              </th>
+              <th scope="col">{{ t('reference.cones.commonUse') }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of commonRows; track row.cone) {
+              <tr>
+                <th scope="row">{{ row.cone }}</th>
+                <td class="num">{{ fahrenheitFirst() ? row.f : row.c }}</td>
+                <td class="num">{{ fahrenheitFirst() ? row.c : row.f }}</td>
+                <td>{{ t(row.useKey) }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
 
     <ng-template #chart let-id="id" let-caption="caption" let-rows="rows">
       <div class="guide-table-scroll" tabindex="0" role="region" [attr.aria-label]="caption">
@@ -173,6 +205,19 @@ export class ConesPage {
     cone: coneLabel(cone.cone),
     ...bothScales(cone.celsius)
   }));
+  protected readonly commonRows = (
+    [
+      ['06', marker('reference.cones.common06')],
+      ['04', marker('reference.cones.common04')],
+      ['5', marker('reference.cones.common5')],
+      ['6', marker('reference.cones.common6')],
+      ['10', marker('reference.cones.common10')]
+    ] as const
+  ).map(([cone, useKey]) => ({
+    cone: coneLabel(cone),
+    ...bothScales(ORTON.chart.cones.find((entry) => entry.cone === cone)!.celsius),
+    useKey
+  }));
   protected readonly skRows = SK.cones.map((cone) => ({ cone: coneLabel(cone.cone), ...bothScales(cone.celsius) }));
   /** The Orton cones with no temperature: the ones the chart does not reach. */
   protected readonly ortonAbove = coneChoices('orton')
@@ -225,7 +270,7 @@ export class ConesPage {
   /** What search engines read about the page (shared/structured-data.ts). */
   protected readonly structured = computed(() =>
     referencePage(
-      translate('titles.cones').replace(/ - Glazecalc$/, ''),
+      withoutBrand(translate('titles.cones')),
       translate('meta.cones'),
       '/cones',
       this.crumbs(),

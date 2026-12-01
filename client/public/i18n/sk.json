@@ -205,7 +205,7 @@
     "terms": "Podmienky používania Glazecalc: zadarmo pre vaše vlastné glazúry a prácu, ohľaduplné k zdieľanému serveru a poskytované tak, ako je.",
     "assistants": "Používajte Glazecalc z Claude, Copilotu, Cursoru alebo Gemini cez MCP: chémia glazúr, kontroly limitov, náhrady, návody aj vaše vlastné recepty.",
     "signup": "Vytvorte si bezplatný účet Glazecalc a uchovávajte si recepty na glazúry, suroviny, poznámky a záznamy výpalov. Bez reklám a vaše údaje sa nikdy nepredávajú.",
-    "cones": "Pyrometrické kužele Orton a SK od 022 vyššie: teploty v °C a °F, rýchlosť ohrevu, pre ktorú platia, a zdroje údajov.",
+    "cones": "Tabuľka kužeľov Orton a SK pre keramické pece (od 022): teploty výpalu v °C a °F podľa rýchlosti ohrevu, so zdrojmi.",
     "materials": "Suroviny zo štandardnej knižnice Glazecalc, od živcov a ílov po frity a zdroje bóru, každá s oxidovým rozborom, Segerovým vzorcom a rizikami.",
     "materialInfo": "{name}: oxidový rozbor, Segerov vzorec, strata žíhaním a riziká v štandardnej knižnici Glazecalc.",
     "materialInfoLong": "{name} v štandardnej knižnici surovín na glazúry Glazecalc: oxidový rozbor, príspevok k Segerovmu vzorcu, strata žíhaním a riziká.",

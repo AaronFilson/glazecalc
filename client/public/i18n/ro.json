@@ -205,7 +205,7 @@
     "terms": "Condițiile de utilizare a Glazecalc: gratuit pentru propriile glazuri și lucrări, corect față de serverul comun și oferit „ca atare”.",
     "assistants": "Glazecalc din Claude, Copilot, Cursor sau Gemini prin MCP: chimia glazurilor, verificări de limite, înlocuitori, ghiduri și rețetele dumneavoastră.",
     "signup": "Creați gratuit un cont Glazecalc pentru rețete de glazură ceramică, materii prime, notițe și jurnale de ardere. Fără reclame; datele nu se vând niciodată.",
-    "cones": "Conurile piroscopice Orton și SK de la 022 în sus, cu temperaturile lor în °C și °F, viteza de încălzire pentru care este făcut fiecare tabel și sursa cifrelor.",
+    "cones": "Tabel de conuri piroscopice Orton și SK pentru cuptoare ceramice (de la 022): temperaturi în °C și °F după viteza de încălzire, cu surse.",
     "materials": "Materiile prime din biblioteca Glazecalc, de la feldspați și argile la frite și surse de bor, fiecare cu analiza oxizilor, formula Seger și pericolele.",
     "materialInfo": "{name}: analiza oxizilor, formula Seger, pierderea la calcinare și pericole în biblioteca standard Glazecalc.",
     "materialInfoLong": "{name} în biblioteca standard Glazecalc de materii prime pentru glazuri: analiza oxizilor, contribuția la formula Seger, pierderea la calcinare și pericole.",

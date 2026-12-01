@@ -205,7 +205,7 @@
     "terms": "Masharti ya kutumia Glazecalc: bure kwa glaze na kazi zako mwenyewe, ya haki kwa seva inayoshirikiwa, na hutolewa kama ilivyo.",
     "assistants": "Tumia Glazecalc kutoka Claude, Copilot, Cursor au Gemini kupitia MCP: kemia ya glaze, ukaguzi wa viwango, mbadala na miongozo, pamoja na vichocheo vyako.",
     "signup": "Fungua akaunti ya bure ya Glazecalc kuhifadhi vichocheo vya glaze, malighafi, maelezo na rekodi za kuchoma. Hakuna matangazo; data yako haiuzwi.",
-    "cones": "Koni za Orton na SK za pyrometric kuanzia 022 kwenda juu, pamoja na joto lake kwa °C na °F, kasi ya kupasha joto ya kila jedwali na zinakotoka namba.",
+    "cones": "Jedwali la kuchoma la koni za Orton na SK kwa tanuri za ufinyanzi (kuanzia 022): joto katika °C na °F kwa kasi ya kupasha joto, na vyanzo.",
     "materials": "Malighafi katika maktaba ya Glazecalc, kuanzia feldspar na udongo hadi frit na vyanzo vya boroni, kila moja na uchambuzi wa oksidi, fomula ya Seger na hatari.",
     "materialInfo": "{name}: uchambuzi wa oksidi, fomula ya Seger, upotevu wa uzito kwa moto na hatari katika maktaba ya kawaida ya Glazecalc.",
     "materialInfoLong": "{name} katika maktaba ya kawaida ya Glazecalc ya malighafi za glaze: uchambuzi wake wa oksidi, mchango katika fomula ya Seger, upotevu wa uzito kwa moto na hatari.",

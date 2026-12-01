@@ -84,7 +84,7 @@ export function blameKeyDates(porcelain) {
   let ts = 0;
   let tz = '+0000';
   let section = null;
-  for (const line of porcelain.split('\n')) {
+  for (const line of porcelain.split(/\r?\n/)) {
     const header = /^([0-9a-f]{40}) \d+ \d+/.exec(line);
     if (header) {
       commit = header[1];

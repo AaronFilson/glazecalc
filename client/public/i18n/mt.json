@@ -205,7 +205,7 @@
     "terms": "It-termini biex tuża Glazecalc: b’xejn għall-glejżijiet u x-xogħol tiegħek stess, ġust mas-server maqsum, u pprovdut kif inhu.",
     "assistants": "Uża Glazecalc minn Claude, Copilot, Cursor jew Gemini permezz tal-MCP: kimika tal-glejż, kontrolli tal-limiti, sostituti, gwidi u r-riċetti tiegħek stess.",
     "signup": "Oħloq kont Glazecalc b’xejn biex iżżomm ir-riċetti tal-glejż, il-materjali, in-noti u r-reġistri tal-ħami tiegħek. Bla reklam; id-data tiegħek qatt ma tinbiegħ.",
-    "cones": "Koni pirometriċi Orton u SK mill-kon 022, bit-temperaturi tagħhom f’°C u f’°F, ir-rata ta’ tisħin ta’ kull tabella u minn fejn ġejjin il-figuri.",
+    "cones": "Tabella tal-koni Orton u SK għall-fran taċ-ċeramika (mill-kon 022): temperaturi f’°C u °F skont ir-rata tat-tisħin, bis-sorsi.",
     "materials": "Il-materjali tal-librerija ta’ Glazecalc, minn feldspati u tafal għal frits u sorsi tal-boron, bl-analiżi tal-ossidi, il-formula ta’ Seger u l-perikli.",
     "materialInfo": "{name}: analiżi tal-ossidi, formula ta’ Seger, telf mit-tqabbid bin-nar u perikli fil-librerija standard ta’ Glazecalc.",
     "materialInfoLong": "{name} fil-librerija standard ta’ Glazecalc tal-materjali tal-glejż: l-analiżi tal-ossidi, il-kontribut fil-formula ta’ Seger, it-telf mit-tqabbid bin-nar u l-perikli.",

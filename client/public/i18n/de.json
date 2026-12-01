@@ -205,7 +205,7 @@
     "terms": "Nutzungsbedingungen für Glazecalc: kostenlos für Ihre eigenen Glasuren und Arbeiten, fair gegenüber dem gemeinsamen Server und bereitgestellt wie besehen.",
     "assistants": "Glazecalc über MCP aus Claude, Copilot, Cursor oder Gemini nutzen: Glasurchemie, Grenzwertprüfung, Ersatzstoffe, Anleitungen und Ihre eigenen Rezepte.",
     "signup": "Kostenloses Konto bei Glazecalc erstellen, für Ihre Glasurrezepte, Rohstoffe, Notizen und Brennprotokolle. Keine Werbung, und Ihre Daten werden nie verkauft.",
-    "cones": "Ortonkegel (im Handel oft „Segerkegel“ genannt) und SK-Kegel ab 022: Temperaturtabelle in °C und °F, die Aufheizrate jeder Tabelle und die Herkunft der Werte.",
+    "cones": "Orton- und SK-Kegeltabelle für Keramiköfen (ab Kegel 022): Brenntemperaturen in °C und °F nach Aufheizrate, mit Quellen.",
     "materials": "Glasurrohstoffe in Glazecalcs Standardbibliothek: Feldspäte, Tone, Fritten und Borquellen – jeweils mit Oxidanalyse, Segerformel und Gefahrenhinweisen.",
     "materialInfo": "{name}: Oxidanalyse, Segerformel, Glühverlust und Gefahren des Glasurrohstoffs in der Standardbibliothek von Glazecalc.",
     "materialInfoLong": "{name} in der Standardbibliothek der Glasurrohstoffe von Glazecalc: Oxidanalyse, Beitrag zur Segerformel, Glühverlust und Gefahren.",

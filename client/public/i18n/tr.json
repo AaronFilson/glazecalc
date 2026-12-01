@@ -205,7 +205,7 @@
     "terms": "Glazecalc’in kullanım koşulları: kendi sırlarınız ve çalışmanız için ücretsiz, ortak sunucuya karşı adil ve olduğu gibi sunulur.",
     "assistants": "Glazecalc’i MCP ile Claude, Copilot, Cursor veya Gemini’den kullanın: sır kimyası, sınır kontrolleri, yedek hammaddeler, rehberler ve kendi reçeteleriniz.",
     "signup": "Seramik sır reçetelerinizi, hammaddelerinizi, notlarınızı ve pişirim kayıtlarınızı ücretsiz Glazecalc hesabında saklayın. Reklam yok; verileriniz asla satılmaz.",
-    "cones": "022’den başlayan Orton (dükkânlarda “Seger piramidi”) ve SK pirometrik piramitleri: °C ve °F sıcaklıkları, her tablonun ısıtma hızı ve rakamların kaynağı.",
+    "cones": "Seramik fırınları için Orton ve SK pirometrik piramit tablosu (022’den yukarı): ısıtma hızına göre °C ve °F sıcaklıkları, kaynaklarla.",
     "materials": "Glazecalc kütüphanesindeki sır hammaddeleri: feldspatlardan ve killerden fritlere ve bor kaynaklarına, oksit analizi, Seger formülü ve tehlikeleriyle.",
     "materialInfo": "{name}: Glazecalc’in standart kütüphanesinde oksit analizi, Seger formülü, kızdırma kaybı ve tehlikeler.",
     "materialInfoLong": "{name}, Glazecalc’in standart sır hammaddeleri kütüphanesinde: oksit analizi, Seger formülüne katkısı, kızdırma kaybı ve tehlikeler.",

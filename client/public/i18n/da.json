@@ -205,7 +205,7 @@
     "terms": "Vilkårene for brug af Glazecalc: gratis til dine egne glasurer og dit eget arbejde, rimeligt over for den delte server, og leveret, som det er og forefindes.",
     "assistants": "Brug Glazecalc fra Claude, Copilot, Cursor eller Gemini via MCP: glasurkemi, grænsekontroller, erstatninger, vejledningerne og dine egne opskrifter.",
     "signup": "Opret en gratis konto i Glazecalc, og gem dine glasuropskrifter, råvarer, noter og brændingsjournaler. Ingen reklamer, og dine data sælges aldrig.",
-    "cones": "Orton- og SK-kegler fra 022 og opefter: kegletabel med temperaturer i °C og °F, den opvarmningshastighed hvert skema gælder for, og hvor tallene stammer fra.",
+    "cones": "Orton- og SK-kegleskema til keramikovne (kegle 022 og op): temperaturer i °C og °F efter opvarmningshastighed, med kilder.",
     "materials": "Glasurråvarerne i Glazecalcs standardbibliotek, fra feldspater og ler til fritter og borkilder, hver med sin oxidanalyse, Seger-formel og farer.",
     "materialInfo": "{name}: oxidanalyse, Seger-formel, glødetab og farer i Glazecalcs standardbibliotek.",
     "materialInfoLong": "{name} i Glazecalcs standardbibliotek over glasurråvarer: oxidanalyse, bidrag til Seger-formlen, glødetab og farer.",

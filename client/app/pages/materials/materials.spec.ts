@@ -25,14 +25,20 @@ import { MaterialInfoPage, analysisOf, equivalentKind, hasFlux } from './materia
 import {
   knownMaterial,
   materialDescriptionKey,
-  materialDescriptionSummary,
   materialOf,
   materialTitleParams,
   materialWords
 } from './material-route';
 import { MaterialsPage } from './materials-page';
 import { REFERENCE_LANGUAGE_LIST } from './reference-text';
-import { STANDARD_MATERIALS, materialBySlug, materialNamed, materialPath, materialSlug } from './standard-materials';
+import {
+  STANDARD_MATERIALS,
+  materialBySlug,
+  materialDescriptionSummary,
+  materialNamed,
+  materialPath,
+  materialSlug
+} from './standard-materials';
 
 // The public pages for the standard materials and the cone chart: drawn from the data the app has,
 // and nothing else.
@@ -508,6 +514,7 @@ describe('the page of a standard material', () => {
       url: 'https://glazecalcapp.com/materials/ferro-frit-3134',
       inLanguage: 'en'
     });
+    expect(block['@graph'][0].description).toContain('SiO₂');
     expect(block['@graph'][1].itemListElement.map((item: { name: string }) => item.name)).toEqual([
       'Glazecalc',
       'Materials',
@@ -627,15 +634,30 @@ describe('the cone chart', () => {
     expect(sk.querySelector('caption')?.textContent).toContain('nominal melt-down temperatures');
   });
 
+  it('shows a quick reference of common pottery kiln cones', async () => {
+    const { page } = await render();
+    const common = page.querySelector('#common-cones')!.closest('section')!;
+    const rows = [...common.querySelectorAll('tbody tr')].map((tr) =>
+      [...tr.querySelectorAll('th, td')].map((cell) => cell.textContent?.trim())
+    );
+    expect(rows).toEqual([
+      ['06', '999', '1830', 'Low-fire earthenware and glazes'],
+      ['04', '1060', '1940', 'Common bisque firing'],
+      ['5', '1196', '2185', 'Mid-fire stoneware'],
+      ['6', '1222', '2232', 'Mid-fire stoneware and porcelain'],
+      ['10', '1305', '2381', 'High-fire stoneware and porcelain']
+    ]);
+  });
+
   it('puts the reader’s cones first and Fahrenheit first for a reader who uses it', async () => {
     const order = async () => [...(await render()).page.querySelectorAll('section h2')].map((h) => h.id);
-    expect(await order()).toEqual(['orton', 'sk']);
+    expect(await order()).toEqual(['common-cones', 'orton', 'sk']);
     TestBed.resetTestingModule();
     localStorage.setItem('cones', 'sk');
     localStorage.setItem('temperature', 'F');
     TestBed.configureTestingModule({ providers: [...testProviders(), provideRouter([])] });
     const { page } = await render();
-    expect([...page.querySelectorAll('section h2')].map((h) => h.id)).toEqual(['sk', 'orton']);
+    expect([...page.querySelectorAll('section h2')].map((h) => h.id)).toEqual(['common-cones', 'sk', 'orton']);
     const head = [...page.querySelectorAll('#sk ~ .guide-table-scroll thead th')].map((th) => th.textContent?.trim());
     expect(head).toEqual(['Cone', '°F', '°C']);
     expect(page.querySelectorAll('#orton ~ .guide-table-scroll')[1]?.querySelector('caption')?.textContent).toContain(

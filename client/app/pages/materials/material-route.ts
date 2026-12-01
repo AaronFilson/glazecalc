@@ -4,7 +4,6 @@ import { ActivatedRouteSnapshot, CanMatchFn, ResolveFn } from '@angular/router';
 import { TranslocoService } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { firstValueFrom } from 'rxjs';
-import { formatFormula, oxidesGivenIn } from '../../../../lib/chemistry';
 import type { Material } from '../../core/models';
 import { REFERENCE_LANGUAGE_LIST } from './reference-text';
 
@@ -57,45 +56,18 @@ export const materialTitleParams: ResolveFn<{ name: string }> = async (route) =>
   name: (await atAddress(route))?.name ?? ''
 });
 
-/** Short chemistry summary for a material's meta description: top oxides (wt% or moles) or simple formula. */
-export function materialDescriptionSummary(material: Material): string {
-  const fields = material.fields ?? [];
-  if (oxidesGivenIn(material) === 'percent') {
-    const major = fields.filter((field) => Number(field.amount) >= 1);
-    const chosen = (major.length ? major : fields.filter((field) => Number(field.amount) > 0))
-      .slice()
-      .sort((a, b) => Number(b.amount) - Number(a.amount))
-      .slice(0, 4);
-    return chosen
-      .map((field) => `${formatFormula(field.name)} ${Number(field.amount).toFixed(1).replace(/\.0$/, '')}%`)
-      .join(', ');
-  }
-  const raw = (material.rawformula ?? '').trim();
-  if (raw && raw.length <= 24 && !/[:;]/.test(raw)) return raw;
-  return fields
-    .filter((field) => Number(field.amount) > 0)
-    .slice()
-    .sort((a, b) => Number(b.amount) - Number(a.amount))
-    .slice(0, 4)
-    .map(
-      (field) =>
-        `${formatFormula(field.name)} ${Number(field.amount)
-          .toFixed(2)
-          .replace(/\.?0+$/, '')}`
-    )
-    .join(', ');
-}
-
 /** The material's chemistry summary for its meta description, resolved from the route. */
 export const materialDescriptionSummaryResolver: ResolveFn<string> = async (route) => {
-  const material = await atAddress(route);
-  return material ? materialDescriptionSummary(material) : '';
+  const mod = await import('./standard-materials');
+  const material = mod.materialBySlug(route.paramMap.get('slug'));
+  return material ? mod.materialDescriptionSummary(material) : '';
 };
 
 /** The description's key: the longer text where the name leaves room, so it fills a result's line. */
 export const materialDescriptionKey: ResolveFn<string> = async (route) => {
-  const material = await atAddress(route);
+  const mod = await import('./standard-materials');
+  const material = mod.materialBySlug(route.paramMap.get('slug'));
   const shortName = (material?.name.length ?? 0) <= SHORT_NAME;
-  const shortSummary = !material || materialDescriptionSummary(material).length <= 12;
+  const shortSummary = !material || mod.materialDescriptionSummary(material).length <= 12;
   return shortName && shortSummary ? marker('meta.materialInfoLong') : marker('meta.materialInfo');
 };

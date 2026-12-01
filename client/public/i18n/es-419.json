@@ -205,7 +205,7 @@
     "terms": "Los términos para usar Glazecalc: gratis para tus propios esmaltes y trabajo, justos con el servidor compartido, y ofrecido tal cual.",
     "assistants": "Usa Glazecalc desde Claude, Copilot, Cursor o Gemini mediante MCP: química de esmaltes, revisión de límites, sustitutos y las guías, y tus propias recetas.",
     "signup": "Crea una cuenta gratuita de Glazecalc para guardar tus recetas de esmaltes, materiales, notas y registros de cocción. Sin anuncios, y tus datos nunca se venden.",
-    "cones": "Conos pirométricos Orton y SK desde el 022: tabla de temperaturas en °C y °F, la velocidad de calentamiento de cada tabla y el origen de las cifras.",
+    "cones": "Tabla de conos pirométricos Orton y SK para hornos de cerámica (desde 022): temperaturas en °C y °F por velocidad de calentamiento, con fuentes.",
     "materials": "Materiales de la biblioteca de Glazecalc: feldespatos, arcillas, fritas y fuentes de boro, cada uno con análisis de óxidos, fórmula unitaria y riesgos.",
     "materialInfo": "{name}: análisis de óxidos, fórmula unitaria, pérdida al fuego y riesgos en la biblioteca estándar de Glazecalc.",
     "materialInfoLong": "{name} en la biblioteca estándar de materiales para esmaltes de Glazecalc: su análisis de óxidos, su aporte a la fórmula unitaria, su pérdida al fuego y sus riesgos.",
