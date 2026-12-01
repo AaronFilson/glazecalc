@@ -28,11 +28,5 @@
   "colorant-flux": "መሕበርቲ ኦክሳይዳት ({oxides}) መብዛሕትኡ እቲ መምከኺ (flux) እዮም፣ ስለዚ ፎርሙላ ዩኒቲ ናብኣቶም ተዓቂኑ ኣሎ፤ ምስ ካልኦት ብመሕበርቲ ሃብታማት ዝኾኑ ግለይዛት ጥራይ ኣወዳድርዎ እምበር፣ ምስ ንስሩዓት ግለይዛት ዝኾኑ ደረታት ኣይተወዳድርዎ።",
   "silica-high": "ፎርሙላ ዩኒቲ {silica} SiO₂ ኣለዎ፣ ንግለይዝ ብዘይተለምደ መንገዲ ልዑል እዩ፥ እቲ ኣዘገጃጀት ንኣዝዩ ልዑል ምቅጻል እዩ፣ ኣዝዩ ውሑድ መምከኺ (flux) ኣለዎ፣ ወይ ግለይዝ ኣይኮነን።",
   "loi-molecular-weight": "LOI ናይ {material} ({loi}%) ምስ ሞለኪዩላዊ ክብደቱ ኣይሰማማዕን፣ እዚ {implied}% ይህብ፤ እቲ LOI ተጠቒሙ ኣሎ።",
-  "molecular-weight-low": "ሞለኪዩላዊ ክብደት ናይ {material} ({molecularWeight}) ካብቲ ዝተቓጸሉ ኦክሳይዳቱ ዝምዘንዎ ({firedWeight}) ዝወሓደ እዩ፣ ስለዚ LOI ኣይህብን፥ ነቲ ፎርሙላን ሞለኪዩላዊ ክብደትን ኣረጋግጹ።",
-  "body-expansion-quartz": "እቲ ምስፋሕ ({expansion} × 10⁻⁶/°C) ንነፍሲ ወከፍ ኦክሳይድ ከም ብርጭቆ ይቖጽሮ። ሓደ ናይ ካይላ ኣካል (body) ገለ ካብ ሲሊክኡ ከም ኳርትዝ ይሕዝ፣ ከምኡውን ብዝያዳ ዝሰፍሑ ክሪስቶባላይት ከዕቢ ይኽእል እዩ፣ ስለዚ ሓቀኛ ምስፋሑ ዝለዓለ እዩ፥ ኣካላት ካይላ ብእኡ ኣወዳድሩ፣ ግን ምስምማዕ ግለይዝ (glaze fit) ፈትኑ።",
-  "body-unclassified-materials": "ዘይተመደቡ ጥረ ነገራት ({materials}) ክፍሊ ጥረ ነገር ክሳብ ዝወሃቦም ከም ዘይተዓጻጸፉ (non-plastic) ይቝጸሩ።",
-  "body-porcelain-low-silica": "ካብ ከባቢ {min}% ዝተወሰኸ ሲሊካ ({silica}%) ዝወሓደ ዘለዎም ፖርሲሊናት ኣብ ግለይዛት ደቀቕቲ ነቓዓት (crazing) ከምጽኡ ይኽእሉ እዮም፤ ምስምማዕ ግለይዝ ፈትኑ።",
-  "body-drying-shrinkage-high": "ብምንቃጽ ዝመጽእ ምጭምዳድ ({shrinkage}%) ልዕሊ {max}% እዩ፣ ኣብኡ ሓደጋ ምንቃዕን ምጥዋይን ይውስኽ።",
-  "body-casting-plastic-range": "ብጽሒት ዝተዓጻጸፈ ካይላ ({plastic}%) ካብቲ ልሙድ {low}–{high}% ናይ ምፍሳስ ስሊፕ (casting-slip) ደረት ወጻኢ እዩ።",
-  "body-casting-bentonite-high": "ዝሓብጥ መለስለሲ (plasticizer) ({plasticizer}%) ካብ {max}% ይበልጽ፣ እዚ ድማ ንናይ ምፍሳስ ስሊፕ ቲክሶትሮፒክ (thixotropic) ክገብሮን ንምፍሳስ ክድንጉዮን ይኽእል።"
+  "molecular-weight-low": "ሞለኪዩላዊ ክብደት ናይ {material} ({molecularWeight}) ካብቲ ዝተቓጸሉ ኦክሳይዳቱ ዝምዘንዎ ({firedWeight}) ዝወሓደ እዩ፣ ስለዚ LOI ኣይህብን፥ ነቲ ፎርሙላን ሞለኪዩላዊ ክብደትን ኣረጋግጹ።"
 }

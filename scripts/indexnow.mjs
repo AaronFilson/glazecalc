@@ -3,16 +3,22 @@
 //
 //   node scripts/indexnow.mjs <site> <deployed commit> [last commit sent]
 //
-// When the commits between the last one sent and the deployed one change anything a page shows (the client, the
-// guides, lib/ or data/), every address in the live sitemaps (sitemap.xml is an index of one per language) is
-// sent, in requests of at most MAX_URLS; when nothing did, none
-// is. With no last commit (the first time, or the record has gone) every address is sent. Only production:
-// any other site (staging is noindex) is refused. It never fails a deploy: whatever happens it exits 0, and
-// writes what it did to the job's summary ($GITHUB_STEP_SUMMARY).
+// When the commits between the last one sent and the deployed one change only known localized or content
+// files (for example a guide, one language's messages, advice, or famous glazes), only those affected
+// addresses present in the live sitemaps are sent; when shared code or templates change, or with no last
+// commit, every address is sent, in requests of at most MAX_URLS. Only production: any other site (staging
+// is noindex) is refused. It never fails a deploy: whatever happens it exits 0, and writes what it did to
+// the job's summary ($GITHUB_STEP_SUMMARY).
 import { execFileSync } from 'node:child_process';
 import { appendFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 import indexnow from '../lib/indexnow.js';
+
+const require = createRequire(import.meta.url);
+const { PUBLIC_PAGES, ENGLISH_ONLY_PAGES, englishOnlyIn } = require('../lib/pages.js');
+const { LIVE_LANGUAGES, REFERENCE_LANGUAGES, languageOfPath, languagePrefix } = require('../lib/regions/languages.js');
+const { pageSources } = require('../lib/page-dates.js');
 
 export const PRODUCTION = 'https://glazecalcapp.com';
 export const ENDPOINT = 'https://api.indexnow.org/indexnow';
@@ -26,6 +32,65 @@ const CONTENT = /^(client\/|docs\/guides\/|lib\/|data\/|server\/lib\/pages\.ts$)
  * @returns {boolean}
  */
 export const changesContent = (files) => files.some((file) => CONTENT.test(file));
+
+const offeredLanguages = (page) =>
+  ENGLISH_ONLY_PAGES.includes(page)
+    ? ['en']
+    : LIVE_LANGUAGES.filter((code) => !englishOnlyIn(page, code, REFERENCE_LANGUAGES));
+
+/**
+ * The specific live URLs affected by `files`, or `null` when shared code/layout changed and every
+ * live URL must be sent. Returns `[]` when nothing affecting live pages changed.
+ * @param {string} site
+ * @param {string[]} files
+ * @returns {string[] | null}
+ */
+export function affectedUrls(site, files) {
+  site = site.replace(/\/$/, '');
+  if (!changesContent(files)) return [];
+  const urls = new Set();
+  const addPage = (page, codes = offeredLanguages(page)) => {
+    for (const code of codes) urls.add(site + languagePrefix(code) + page);
+  };
+  for (const file of files) {
+    if (!CONTENT.test(file)) continue;
+    let m;
+    if ((m = /^client\/public\/i18n\/([A-Za-z0-9-]+)\.json$/.exec(file))) {
+      const code = m[1];
+      if (!LIVE_LANGUAGES.includes(code)) continue;
+      for (const page of PUBLIC_PAGES) {
+        if (offeredLanguages(page).includes(code)) urls.add(site + languagePrefix(code) + page);
+      }
+    } else if (
+      (m =
+        /^client\/public\/i18n\/(?:guides\/[^/]+|guides|site|reference|records|famous)\/([A-Za-z0-9-]+)\.(?:json|md)$/.exec(
+          file
+        ))
+    ) {
+      const code = m[1];
+      if (!LIVE_LANGUAGES.includes(code)) continue;
+      for (const page of PUBLIC_PAGES) {
+        if (offeredLanguages(page).includes(code) && pageSources(page, code).includes(file)) {
+          urls.add(site + languagePrefix(code) + page);
+        }
+      }
+    } else if ((m = /^data\/famous-glazes\/([^/]+)\.json$/.exec(file))) {
+      const targetPages = ['/famous-glazes', `/famous-glazes/${m[1]}`].filter((p) => PUBLIC_PAGES.includes(p));
+      for (const page of targetPages) addPage(page);
+    } else if (file === 'data/advice.ndjson') {
+      addPage('/advice');
+    } else if (file === 'lib/catalog/cones.ts' || file === 'lib/cones/index.js') {
+      addPage('/cones');
+    } else if (file === 'lib/catalog/data/materials.ndjson' || file === 'lib/catalog/data/additives.ndjson') {
+      for (const page of PUBLIC_PAGES) {
+        if (pageSources(page, 'en').includes(file)) addPage(page);
+      }
+    } else {
+      return null;
+    }
+  }
+  return [...urls];
+}
 
 /**
  * The addresses of a sitemap, each <loc> once. &amp; is read last, so an escaped entity (&amp;lt;) becomes the text
@@ -90,6 +155,7 @@ export async function ping({ site, to, from, changedFiles = gitChangedFiles, fet
   try {
     site = site.replace(/\/$/, '');
     if (site !== PRODUCTION) return `Not sent: ${site} is not ${PRODUCTION}.`;
+    let targeted = null;
     if (from) {
       let files;
       try {
@@ -98,15 +164,25 @@ export async function ping({ site, to, from, changedFiles = gitChangedFiles, fet
         files = null;
       }
       if (files && !changesContent(files)) return `Not sent: nothing a page shows changed from ${from} to ${to}.`;
+      if (files) {
+        targeted = affectedUrls(site, files);
+        if (targeted && !targeted.length) return `Not sent: nothing a live page shows changed from ${from} to ${to}.`;
+      }
     }
     const index = await get(site + '/sitemap.xml');
     if (!index.ok) return `Not sent: ${site}/sitemap.xml answered ${index.status}.`;
     const xml = await index.text();
+    const wanted = targeted ? new Set(targeted) : null;
+    const neededSitemaps = targeted
+      ? new Set(targeted.map((url) => `${site}/sitemaps/${languageOfPath(new URL(url).pathname)}.xml`))
+      : null;
     let urls;
     if (isSitemapIndex(xml)) {
       // The index names one sitemap per language (server/lib/pages.ts sitemapIndex); only those on the site are read.
       urls = [];
-      for (const part of sitemapUrls(xml).filter((url) => new URL(url).host === new URL(site).host)) {
+      for (const part of sitemapUrls(xml).filter(
+        (url) => new URL(url).host === new URL(site).host && (!neededSitemaps || neededSitemaps.has(url))
+      )) {
         const sitemap = await get(part);
         if (!sitemap.ok) return `Not sent: ${part} answered ${sitemap.status}.`;
         urls.push(...sitemapUrls(await sitemap.text()));
@@ -114,7 +190,8 @@ export async function ping({ site, to, from, changedFiles = gitChangedFiles, fet
     } else {
       urls = sitemapUrls(xml);
     }
-    const { urlList, ...rest } = payload(site, [...new Set(urls)]);
+    const filtered = wanted ? urls.filter((url) => wanted.has(url)) : urls;
+    const { urlList, ...rest } = payload(site, [...new Set(filtered)]);
     if (!urlList.length) return 'Not sent: the sitemap has no addresses.';
     const answers = [];
     for (let start = 0; start < urlList.length; start += MAX_URLS) {

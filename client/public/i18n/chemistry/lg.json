@@ -28,11 +28,5 @@
   "colorant-flux": "Okisayidi eziteeka langi ({oxides}) ze zisinga okukola flux, kale fomula y’obumu epimibwa ku zo; gigeraageranye na glaze endala ezirimu ebiteeka langi bingi zokka, so si na bikomo bya glaze eza bulijjo.",
   "silica-high": "Fomula y’obumu erina {silica} SiO₂, ekiri waggulu nnyo ku glaze: enkola eno ya muliro oguli waggulu nnyo, erina flux ntono nnyo, oba si glaze.",
   "loi-molecular-weight": "LOI ya {material} ({loi}%) tekwatagana na buzito bwa molekyu bwayo, obuwa {implied}%; LOI ye yakozeseddwa.",
-  "molecular-weight-low": "Obuzito bwa molekyu bwa {material} ({molecularWeight}) bukka wansi w’obuzito bwa okisayidi zaakyo ezookeddwa ({firedWeight}), kale tebuwa LOI: kebera fomula n’obuzito bwa molekyu.",
-  "body-expansion-quartz": "Okugaziwa ({expansion} × 10⁻⁶/°C) kubala buli okisayidi ng’endabirwamu. Ebbumba ly’ekibumbe likuuma silica yaalyo emu nga quartz, era liyinza okukuza cristobalite, ebyombi ebigaziwa nnyo okusingawo, kale okugaziwa kwaalyo okw’addala kuli waggulu: geraageranya ebibumbe nakyo, naye gezesa okukwatagana kwa glaze.",
-  "body-unclassified-materials": "Ebikozesebwa ebitaateekeddwa mu ttuluba ({materials}) bibalibwa ng’ebitatambula bulungi (non-plastic) okutuusa nga biweereddwa ettuluba ly’ebikozesebwa.",
-  "body-porcelain-low-silica": "Porcelain erina silica eyongeddwako eri wansi wa {min}% ({silica}%) etera okuleeta crazing mu glaze; gezesa okukwatagana kwa glaze.",
-  "body-drying-shrinkage-high": "Okukendeera mu kukala ({shrinkage}%) kusukka {max}%, awalinnyira obulabe bw’okwatika n’okukyama.",
-  "body-casting-plastic-range": "Ekitundu ky’ebbumba erikola bulungi ({plastic}%) kiri bweru w’ekipimo kya bulijjo ekya {low}–{high}% eky’ebbumba erifukibwa (casting slip).",
-  "body-casting-bentonite-high": "Ekigatta ekizimba ({plasticizer}%) kisukka {max}%, ekiyinza okufuula ekitabule ekifukibwa ekya thixotropic ne kirwawo okukalirira."
+  "molecular-weight-low": "Obuzito bwa molekyu bwa {material} ({molecularWeight}) bukka wansi w’obuzito bwa okisayidi zaakyo ezookeddwa ({firedWeight}), kale tebuwa LOI: kebera fomula n’obuzito bwa molekyu."
 }

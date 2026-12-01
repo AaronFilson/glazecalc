@@ -28,11 +28,5 @@
   "colorant-flux": "Ang mga colorant oxide ({oxides}) ang karamihan ng flux, kaya naka-scale sa mga ito ang unity formula; ikumpara lang ito sa iba pang glaze na maraming colorant, hindi sa mga limit ng karaniwang glaze.",
   "silica-high": "Ang unity formula ay may {silica} SiO₂, hindi karaniwang mataas para sa glaze: ang recipe ay para sa napakataas na pagpapaputok, kulang sa flux, o hindi talaga glaze.",
   "loi-molecular-weight": "Hindi tugma ang LOI ng {material} ({loi}%) sa molecular weight nito, na nagbibigay ng {implied}%; ang LOI ang ginamit.",
-  "molecular-weight-low": "Mas mababa ang molecular weight ng {material} ({molecularWeight}) kaysa sa bigat ng mga oxide nito pagkatapos mapaputok ({firedWeight}), kaya walang ibinibigay na LOI: suriin ang formula at ang molecular weight.",
-  "body-expansion-quartz": "Ang thermal expansion ({expansion} × 10⁻⁶/°C) ay binibilang ang bawat oxide bilang salamin. Pinananatili ng body ang bahagi ng silica nito bilang quartz, at maaaring bumuo ng cristobalite na mas lumalawak nang malaki, kaya mas mataas ang tunay na expansion nito: ikumpara ang mga body gamit ito, ngunit subukan ang glaze fit.",
-  "body-unclassified-materials": "Ang mga hindi nakaklasipikang materyales ({materials}) ay ibinibilang na non-plastic hanggang sa mabigyan ng klase ng materyal.",
-  "body-porcelain-low-silica": "Ang mga porcelain na may mas mababa sa humigit-kumulang {min}% idinagdag na silica ({silica}%) ay madalas magdulot ng crazing sa mga glaze; subukan ang glaze fit.",
-  "body-drying-shrinkage-high": "Ang pagliit sa pagpapatuyo ({shrinkage}%) ay higit sa {max}%, kung saan tumataas ang panganib ng pagbitak at pagkabaluktot.",
-  "body-casting-plastic-range": "Ang bahagi ng plastic clay ({plastic}%) ay nasa labas ng karaniwang {low}–{high}% na saklaw para sa casting slip.",
-  "body-casting-bentonite-high": "Ang lumolobong plasticizer ({plasticizer}%) ay lumalampas sa {max}%, na maaaring gawing thixotropic at mabagal tumulo ang casting slip."
+  "molecular-weight-low": "Mas mababa ang molecular weight ng {material} ({molecularWeight}) kaysa sa bigat ng mga oxide nito pagkatapos mapaputok ({firedWeight}), kaya walang ibinibigay na LOI: suriin ang formula at ang molecular weight."
 }

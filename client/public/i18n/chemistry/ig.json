@@ -19,11 +19,5 @@
   "bad-formula": "Enweghị ike ịgụ formula {formula}",
   "analysis-total": "Nyocha nke {material} ruru {total}% gụnyere LOI; a tụrụ anya ihe dịka 100%.",
   "stored-equivalent": "Ịdị arọ equivalent echekwara nke {material} adabaghị na formula ya na LOI; ejiri formula na LOI kama.",
-  "trace-flux": "Usoro glaze nwere naanị ntakịrị flux oxide, ya mere UMF enweghị isi.",
-  "body-expansion-quartz": "Mgbasa ọkụ ahụ ({expansion} × 10⁻⁶/°C) na-agụ oxide ọ bụla dị ka iko. Ụrọ ahụ na-edobe ụfọdụ silica ya dị ka quartz, ma nwee ike ịmepụta cristobalite, ndị na-agbasa karịa nke ukwuu, ya mere ezigbo mgbasa ya dị elu karị: jiri ya tụnyere ụrọ dị iche iche, mana nwalee ndakọrịta glaze.",
-  "body-unclassified-materials": "Ihe ndị a na-ekewaghị ekewa ({materials}) ka a na-agụ dị ka ihe na-adịghị nro (non-plastic) ruo mgbe e nyere ha klaasị ihe.",
-  "body-porcelain-low-silica": "Porcelain nwere ihe na-erughị ihe dị ka {min}% silica agbakwunyere ({silica}%) na-akpatakarị obere mgbawa (crazing) na glaze; nwalee ndakọrịta glaze.",
-  "body-drying-shrinkage-high": "Mbelata n’oge ihicha ({shrinkage}%) karịrị {max}%, ebe ihe ize ndụ nke mgbawa na ịgbagọ na-arị elu.",
-  "body-casting-plastic-range": "Ókè ụrọ dị nro ({plastic}%) dị n’èzí oghere {low}–{high}% a na-ahụkarị maka mmiri ụrọ ịwụnye (casting slip).",
-  "body-casting-bentonite-high": "Ihe na-eme ka ụrọ dị nro ma na-aza ({plasticizer}%) karịrị {max}%, nke nwere ike ime ka mmiri ụrọ ịwụnye sie ike ma ọ kwụrụ (thixotropic) ma na-egbu oge ịgbapụ."
+  "trace-flux": "Usoro glaze nwere naanị ntakịrị flux oxide, ya mere UMF enweghị isi."
 }

@@ -28,11 +28,5 @@
   "colorant-flux": "Oxydes colorants ({oxides}) ko ɓuri heewde e fondants ɗii, ko noon formule unitaire oo fotndaa e majji; yerondir ɗum tan e émaux goɗɗi keewɗi colorants, wonaa e keeri émaux gonɗi no woorunoo.",
   "silica-high": "Formule unitaire oo ina jogii {silica} SiO₂, ko ɓuri ko woorunoo heewde ngam émail: resoo oo ko ngam wulde e nguleeki mawki sanne, ina jogii fondants famɗuɗi, walla wonaa émail.",
   "loi-molecular-weight": "LOI mo {material} ({loi}%) yahdaani e teddeendi mole mum, ko rokkata {implied}%; LOI oo kuutoraa.",
-  "molecular-weight-low": "Teddeendi mole mo {material} ({molecularWeight}) ina famɗi e teddeendi oxydes mum caggal wulde ({firedWeight}), ko noon o rokkataa hay LOI gooto: ƴeewto formule oo e teddeendi mole oo.",
-  "body-expansion-quartz": "Dilatation ({expansion} × 10⁻⁶/°C) ina hiisa kala oxyde hono wer. Loopal ina moofta huunde e silice mum hono quartz, kadi ina waawi mawninde cristobalite, ɓurɗi yaajde no feewi, ko noon dilatation mum tigi ina ɓura toowde: yerondir loopaje e mum, kono ƴeewto fotondiral émail.",
-  "body-unclassified-materials": "Kuutorɗe ɗe ceerndaaka ({materials}) ina hiisee ko ɗe ngonaa plastiques haa nde ɗe ndokkaa fedde kuutorɗe.",
-  "body-porcelain-low-silica": "Porcelaines jogiiɗe ko famɗi e hedde {min}% silice ɓeydaaɗo ({silica}%) ina keewi tressaillage e émaux; ƴeewto fotondiral émail.",
-  "body-drying-shrinkage-high": "Ɓuuɓgol e yoorgol ({shrinkage}%) ina ɓuri {max}%, ɗo caɗeele seekgol e wuurude ɓeydotoo.",
-  "body-casting-plastic-range": "Feccere loopal plastiques ({plastic}%) ina woni yaasi keeri woorunooɗi {low}–{high}% ngam barbotine de coulage.",
-  "body-casting-bentonite-high": "Plastifiant buubɗo ({plasticizer}%) ina ɓuri {max}%, ko waawi waɗde barbotine de coulage oo thixotropique e leelde yaltude."
+  "molecular-weight-low": "Teddeendi mole mo {material} ({molecularWeight}) ina famɗi e teddeendi oxydes mum caggal wulde ({firedWeight}), ko noon o rokkataa hay LOI gooto: ƴeewto formule oo e teddeendi mole oo."
 }

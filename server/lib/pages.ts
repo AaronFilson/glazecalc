@@ -88,6 +88,7 @@ export const isPrivatePage = (pathname: string): boolean => {
 export const APP_PAGES = [
   ...PUBLIC_PAGES,
   '/signin',
+  '/signup',
   '/forgot',
   '/reset',
   '/confirm-email',

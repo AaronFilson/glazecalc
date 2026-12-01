@@ -19,11 +19,5 @@
   "bad-formula": "Ayikwazanga ukufunda i-formula {formula}",
   "analysis-total": "Ukuhlaziywa kokokwakha {material} kufika ku-{total}% kuhlanganise ne-LOI; bekulindelwe cishe u-100%.",
   "stored-equivalent": "Isisindo esilinganayo esigciniwe sokokwakha {material} asihambisani ne-formula ne-LOI yakho; kusetshenziswe i-formula ne-LOI esikhundleni saso.",
-  "trace-flux": "Iresiphi inama-oxide e-flux amancane kakhulu kuphela (traces), ngakho i-UMF ayinancazelo.",
-  "body-expansion-quartz": "Ukukhula ({expansion} × 10⁻⁶/°C) kubala i-oxide ngayinye njengengilazi. Ubumba (i-clay body) lugcina ingxenye ye-silica yalo njenge-quartz futhi lungakha i-cristobalite, okukhula kakhulu kunalokho, ngakho ukukhula kwalo kwangempela kuphakeme: qhathanisa imizimba yobumba ngakho, kodwa hlola ukufana kwe-glaze.",
-  "body-unclassified-materials": "Okokwakha okungahlukaniswanga ({materials}) kubalwa njengokungenayo i-plasticity kuze kube kunikezwa isigaba sokokwakha.",
-  "body-porcelain-low-silica": "I-porcelain ene-silica engeziwe engaphansi kwe-{min}% ({silica}%) ivame ukwenza i-crazing (imifantu emincane) kuma-glaze; hlola ukufana kwe-glaze.",
-  "body-drying-shrinkage-high": "Ukuncipha kokoma ({shrinkage}%) kungaphezulu kuka-{max}%, lapho ubungozi bokuqhekeka nokugoba bukhula khona.",
-  "body-casting-plastic-range": "Isabelo sobumba obunobuthambile ({plastic}%) singaphandle kwebanga elijwayelekile lika-{low}–{high}% le-casting slip.",
-  "body-casting-bentonite-high": "I-plasticizer evuvukalayo ({plasticizer}%) idlula u-{max}%, okungenza i-casting slip ibe ne-thixotropy futhi inense ukuphuma."
+  "trace-flux": "Iresiphi inama-oxide e-flux amancane kakhulu kuphela (traces), ngakho i-UMF ayinancazelo."
 }

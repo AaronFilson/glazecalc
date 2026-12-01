@@ -19,11 +19,5 @@
   "bad-formula": "Fórmulata mana ñawinchayta atikurqanchu: {formula}",
   "analysis-total": "Material {material} nisqapa análisisninqa {total}% LOI-wan kuska; yaqa 100% suyakurqan.",
   "stored-equivalent": "Material {material} nisqapa waqaychasqa peso equivalentenqa mana fórmulanwan LOI-nwan tupanchu; chaypa rantinpi fórmulawan LOI-wan llamk'achikurqan.",
-  "trace-flux": "Esmalte ruranaqa fundente óxidokunapa rastrollanta hap'in, chayrayku UMF-qa mana imatapas niyta munanchu.",
-  "body-expansion-quartz": "Expansión ({expansion} × 10⁻⁶/°C) tukuy óxidokunata vidrio hinam yupaykun. Huk mitu cuerpoqa wakin sílicenta cuarzo hinam waqaychan, cristobalitatapas wiñachinmanmi, chaykunaqa aswan achkatam mast''arikunku, chaymi chiqaq mast''ariyninqa aswan hatun: chaywan mitu cuerpokunata tupachiy, ichaqa esmaltepa allin tupayninta pruebay.",
-  "body-unclassified-materials": "Mana clasificasqa materialkunaqa ({materials}) material clase qunankukamam mana plástico hinam yupakun.",
-  "body-porcelain-low-silica": "Yaqa {min}% yapasqa sílicemanta aswan pisiyuq porcelanakunaqa ({silica}%) esmaltekunata cuartearichiyta munankum; esmaltepa allin tupayninta pruebay.",
-  "body-drying-shrinkage-high": "Ch''akichkaspa pisiyaynin ({shrinkage}%) {max}%-manta aswan patapim kachkan, chaypim p''akiywan q''iwiy peligroqa wiñan.",
-  "body-casting-plastic-range": "Plástico mitu rakin ({plastic}%) sapaq {low}–{high}% molde barbotina ventanamanta hawapim kachkan.",
-  "body-casting-bentonite-high": "Punkiq plastificanteqa ({plasticizer}%) {max}%-ta yallinmi, chaymi molde barbotinata tixotrópico ruraspa allimanta sut''uchinman."
+  "trace-flux": "Esmalte ruranaqa fundente óxidokunapa rastrollanta hap'in, chayrayku UMF-qa mana imatapas niyta munanchu."
 }

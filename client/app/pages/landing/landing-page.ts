@@ -9,7 +9,7 @@ import { AuthService } from '../../core/auth.service';
 import { errorMessage } from '../../core/error-message';
 import { RecipeAnalysis } from '../../core/models';
 import { PAGE_LANGUAGE } from '../../i18n/language';
-import { StructuredData, homeData, pageAddress } from '../../shared/structured-data';
+import { StructuredData, conesLabel, homeData, pageAddress, withoutBrand } from '../../shared/structured-data';
 import { UnityFormula } from '../recipe/unity-formula';
 
 /**
@@ -61,6 +61,8 @@ export class LandingPage {
   protected readonly example = EXAMPLE_RECIPE;
   protected readonly examplePaths = EXAMPLE_MATERIAL_PATHS;
   protected readonly features = FEATURES;
+  protected readonly withoutBrand = withoutBrand;
+  protected readonly conesLabel = conesLabel;
   // Worked out in the browser by the same chemistry code the calculator uses.
   protected readonly analysis: RecipeAnalysis = (() => {
     const result = calculateUMF(EXAMPLE_RECIPE);

@@ -56,8 +56,18 @@ export const materialTitleParams: ResolveFn<{ name: string }> = async (route) =>
   name: (await atAddress(route))?.name ?? ''
 });
 
+/** The material's chemistry summary for its meta description, resolved from the route. */
+export const materialDescriptionSummaryResolver: ResolveFn<string> = async (route) => {
+  const mod = await import('./standard-materials');
+  const material = mod.materialBySlug(route.paramMap.get('slug'));
+  return material ? mod.materialDescriptionSummary(material) : '';
+};
+
 /** The description's key: the longer text where the name leaves room, so it fills a result's line. */
-export const materialDescriptionKey: ResolveFn<string> = async (route) =>
-  ((await atAddress(route))?.name.length ?? 0) <= SHORT_NAME
-    ? marker('meta.materialInfoLong')
-    : marker('meta.materialInfo');
+export const materialDescriptionKey: ResolveFn<string> = async (route) => {
+  const mod = await import('./standard-materials');
+  const material = mod.materialBySlug(route.paramMap.get('slug'));
+  const shortName = (material?.name.length ?? 0) <= SHORT_NAME;
+  const shortSummary = !material || mod.materialDescriptionSummary(material).length <= 12;
+  return shortName && shortSummary ? marker('meta.materialInfoLong') : marker('meta.materialInfo');
+};

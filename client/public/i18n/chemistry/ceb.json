@@ -28,11 +28,5 @@
   "colorant-flux": "Ang colorant nga oksido ({oxides}) mao ang kadaghanan sa flux, mao nga ang unity formula gi-scale ngadto niini; itandi kini lamang sa uban nga glaze nga daghan og colorant, dili sa mga limitasyon alang sa ordinaryong glaze.",
   "silica-high": "Ang unity formula adunay {silica} SiO₂, dili kasagaran alang sa glaze: ang resipe alang sa sobra kataas nga pagpaputok, kulang sa flux, o dili glaze.",
   "loi-molecular-weight": "Ang LOI sa {material} ({loi}%) dili motugma sa molecular weight niini, nga nagahatag ug {implied}%; ang LOI ang gigamit.",
-  "molecular-weight-low": "Ang molecular weight sa {material} ({molecularWeight}) mas gamay kaysa sa gibug-aton sa napaputok nga mga oksido niini ({firedWeight}), mao nga walay LOI nga makuha: susiha ang formula ug ang molecular weight.",
-  "body-expansion-quartz": "Ang thermal expansion ({expansion} × 10⁻⁶/°C) nag-ihap sa matag oxide isip bildo. Ang clay body nagpabilin og bahin sa silica niini isip quartz, ug mahimong motubo og cristobalite nga mas modako pa gyud, busa mas taas ang tinuod nga expansion niini: itandi ang mga body niini, apan sulayi ang glaze fit.",
-  "body-unclassified-materials": "Ang wala maklasipikar nga hilaw nga materyales ({materials}) giisip nga non-plastic hangtod mahatagan og klase sa materyal.",
-  "body-porcelain-low-silica": "Ang porcelain nga adunay ubos sa mga {min}% nga gidugang nga silica ({silica}%) lagmit mopahimo og crazing sa glaze; sulayi ang glaze fit.",
-  "body-drying-shrinkage-high": "Ang pagkipos sa pagpauga ({shrinkage}%) labaw sa {max}%, diin motaas ang risgo sa pagliki ug pagtikig.",
-  "body-casting-plastic-range": "Ang bahin sa plastic nga luwad ({plastic}%) wala sulod sa kasagarang {low}–{high}% nga casting-slip window.",
-  "body-casting-bentonite-high": "Ang mohubag nga plasticizer ({plasticizer}%) milabaw sa {max}%, nga makapahimo sa casting slip nga thixotropic ug hinay mohubas."
+  "molecular-weight-low": "Ang molecular weight sa {material} ({molecularWeight}) mas gamay kaysa sa gibug-aton sa napaputok nga mga oksido niini ({firedWeight}), mao nga walay LOI nga makuha: susiha ang formula ug ang molecular weight."
 }

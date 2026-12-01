@@ -28,11 +28,5 @@
   "colorant-flux": "Colorant oxides ({oxides}) flux ৰ অধিকাংশ, গতিকে unity formula সিহঁতৰ অনুপাতে মাপ কৰা হৈছে; ইয়াক কেৱল আন colorant বেছি থকা glazes ৰ সৈতে তুলনা কৰক, সাধাৰণ glazes ৰ সীমাৰ সৈতে নহয়।",
   "silica-high": "unity formula ত {silica} SiO₂ আছে, glaze ৰ বাবে অস্বাভাৱিকভাৱে বেছি: recipe টো অতি উচ্চ firing ৰ বাবে, flux বহুত কম, বা সেইটো glaze নহয়।",
   "loi-molecular-weight": "{material} ৰ LOI ({loi}%) ই ইয়াৰ molecular weight ৰ সৈতে মিলা নাই, যিয়ে {implied}% দিয়ে; LOI টো ব্যৱহাৰ কৰা হৈছে।",
-  "molecular-weight-low": "{material} ৰ molecular weight ({molecularWeight}) ই ইয়াৰ fired oxides ৰ ওজন ({firedWeight}) তকৈ কম, গতিকে ইয়াৰ LOI নাই: formula আৰু molecular weight পৰীক্ষা কৰক।",
-  "body-expansion-quartz": "প্ৰসাৰণ ({expansion} × 10⁻⁶/°C)-এ প্ৰতিটো অক্সাইডক কাঁচ হিচাপে গণনা কৰে। এটা body-এ তাৰ কিছুমান silica quartz হিচাপে ৰাখে, আৰু তাত cristobalite গজিব পাৰে, যিয়ে বহুত বেছি প্ৰসাৰিত কৰে, সেয়েহে ইয়াৰ প্ৰকৃত প্ৰসাৰণ বেছি: ইয়াৰ সৈতে body-বোৰ তুলনা কৰক, কিন্তু glaze fit পৰীক্ষা কৰক।",
-  "body-unclassified-materials": "শ্ৰেণীভুক্ত নোহোৱা সামগ্ৰীবোৰ ({materials}) সামগ্ৰী শ্ৰেণী নিদিয়ালৈকে অ-নমনীয় হিচাপে গণনা কৰা হয়।",
-  "body-porcelain-low-silica": "প্ৰায় {min}% তকৈ কম যোগ কৰা silica ({silica}%) থকা porcelain-বোৰত glaze craze হোৱাৰ প্ৰৱণতা থাকে; glaze fit পৰীক্ষা কৰক।",
-  "body-drying-shrinkage-high": "শুকুৱাৰ সংকোচন ({shrinkage}%) {max}% তকৈ বেছি, য'ত ফাট মেলা আৰু বেঁকা হোৱাৰ আশংকা বাঢ়ে।",
-  "body-casting-plastic-range": "নমনীয় মাটিৰ অংশ ({plastic}%) সাধাৰণ {low}–{high}% casting-slip সীমাৰ বাহিৰত আছে।",
-  "body-casting-bentonite-high": "ফুলি উঠা plasticizer ({plasticizer}%) {max}% অতিক্ৰম কৰিছে, যিয়ে casting slip-ক thixotropic আৰু নিগৰিবলৈ লেহেমীয়া কৰিব পাৰে।"
+  "molecular-weight-low": "{material} ৰ molecular weight ({molecularWeight}) ই ইয়াৰ fired oxides ৰ ওজন ({firedWeight}) তকৈ কম, গতিকে ইয়াৰ LOI নাই: formula আৰু molecular weight পৰীক্ষা কৰক।"
 }

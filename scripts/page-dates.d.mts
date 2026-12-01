@@ -4,8 +4,10 @@ export const GIT_PATHS: readonly string[];
 export function newestDates(log: string): Map<string, string>;
 /** The newest date among a page's sources: a file's own, or for a folder (ending /) any file in it. */
 export function newestOf(sources: string[], dates: Map<string, string>): string | undefined;
+/** Parses `git blame HEAD --line-porcelain` output for an i18n root JSON file into `'titles.*'` / `'meta.*'` dates. */
+export function blameKeyDates(porcelain: string): Map<string, string>;
 /** Every page's date, keyed as lib/page-dates.js keeps them (de/guides/firing). */
-export function allPageDates(dates: Map<string, string>): Record<string, string>;
+export function allPageDates(dates: Map<string, string>, headDates?: Map<string, string>): Record<string, string>;
 /** The libraries, git submodules (.gitmodules). */
 export const SUBMODULES: readonly string[];
 /** A submodule's changes as git log lines, each library file dated by the Glazecalc commit that moved its pointer. */

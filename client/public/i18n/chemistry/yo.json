@@ -19,11 +19,5 @@
   "bad-formula": "A kò lè ka formula {formula}",
   "analysis-total": "Ìtúpalẹ̀ ti {material} jẹ́ {total}% pẹ̀lú LOI; a retí nǹkan bí 100%.",
   "stored-equivalent": "Ìwúwo equivalent ti {material} tí a fi pamọ́ kò bá formula àti LOI rẹ̀ mu; a lo formula àti LOI dípò rẹ̀.",
-  "trace-flux": "Ìlànà ní flux oxide díẹ̀díẹ̀ nìkan (traces), nítorí náà UMF kò wúlò.",
-  "body-expansion-quartz": "Ìfẹ̀sí ({expansion} × 10⁻⁶/°C) ń ka gbogbo oxide gẹ́gẹ́ bí dígí. Ara amọ̀ (body) máa ń pa díẹ̀ nínú silica rẹ̀ mọ́ bí quartz, ó sì lè mú cristobalite dàgbà, èyí tí ó máa ń fẹ̀ sí i púpọ̀ ju bẹ́ẹ̀ lọ, nítorí náà ìfẹ̀sí gidi rẹ̀ ga jù: fi àwọn ara amọ̀ wé e, ṣùgbọ́n ẹ dán ìbámu glaze wò.",
-  "body-unclassified-materials": "Àwọn ohun èlò tí a kò pín sí ẹ̀ka ({materials}) ni a kà sí àìlérọ̀ títí a ó fi fún wọn ní ẹ̀ka ohun èlò.",
-  "body-porcelain-low-silica": "Àwọn porcelain tí ó ní silica àfikún tí ó kéré sí nǹkan bí {min}% ({silica}%) sábà máa ń mú kí glaze ṣe crazing; ẹ dán ìbámu glaze wò.",
-  "body-drying-shrinkage-high": "Ìdínkù nígbà gbígbẹ ({shrinkage}%) ju {max}% lọ, níbi tí ewu fífọ́ àti wíwọ́ ti ń pọ̀ sí i.",
-  "body-casting-plastic-range": "Ìpín amọ̀ tí ó ní plasticity ({plastic}%) wà lóde ààlà {low}–{high}% tí a mọ̀ fún casting slip.",
-  "body-casting-bentonite-high": "Ohun tí ń mú kí ó rọ̀ tí ó sì ń wú ({plasticizer}%) kọjá {max}%, èyí tí ó lè mú kí casting slip ní thixotropy kí ó sì máa ṣàn lọ́ra."
+  "trace-flux": "Ìlànà ní flux oxide díẹ̀díẹ̀ nìkan (traces), nítorí náà UMF kò wúlò."
 }

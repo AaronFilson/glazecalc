@@ -19,11 +19,5 @@
   "bad-formula": "Impossibile leggere la formula {formula}",
   "analysis-total": "L’analisi di {material} dà un totale di {total}% compresa la P.F.; ci si aspetta circa il 100%.",
   "stored-equivalent": "Il peso equivalente salvato di {material} non corrisponde alla sua formula e alla P.F.; sono state usate invece la formula e la P.F.",
-  "trace-flux": "La ricetta contiene solo tracce di ossidi fondenti, quindi la formula di Seger (UMF) non è significativa.",
-  "body-expansion-quartz": "La dilatazione ({expansion} × 10⁻⁶/°C) considera ogni ossido come vetro. Un impasto mantiene parte della sua silice sotto forma di quarzo e può formare cristobalite, che si dilatano molto di più, quindi la sua dilatazione reale è maggiore: confrontate gli impasti con questo valore, ma verificate l’accordo smalto-impasto.",
-  "body-unclassified-materials": "I materiali non classificati ({materials}) sono considerati non plastici finché non viene assegnata loro una classe di materiale.",
-  "body-porcelain-low-silica": "Le porcellane con meno di circa {min}% di silice aggiunta ({silica}%) tendono a cavillare gli smalti; verificate l’accordo smalto-impasto.",
-  "body-drying-shrinkage-high": "Il ritiro in essiccazione ({shrinkage}%) supera {max}%, soglia oltre la quale aumenta il rischio di fessurazioni e deformazioni.",
-  "body-casting-plastic-range": "La quota di argilla plastica ({plastic}%) è fuori dal consueto intervallo {low}–{high}% per una barbottina da colaggio.",
-  "body-casting-bentonite-high": "Il plastificante rigonfiante ({plasticizer}%) supera {max}%, il che può rendere una barbottina da colaggio tissotropica e lenta nello svuotamento."
+  "trace-flux": "La ricetta contiene solo tracce di ossidi fondenti, quindi la formula di Seger (UMF) non è significativa."
 }

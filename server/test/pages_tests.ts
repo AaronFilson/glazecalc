@@ -31,8 +31,15 @@ import {
 import languages from '../../lib/regions/languages.js';
 import materialSlugs, { materialSlug } from '../../lib/material-slug.js';
 import { OG_IMAGES } from '../../lib/og-images.js';
-import { pageSources } from '../../lib/page-dates.js';
-import { GIT_PATHS, allPageDates, newestDates, newestOf, submoduleLog } from '../../scripts/page-dates.mjs';
+import { pageHeadKeys, pageSources } from '../../lib/page-dates.js';
+import {
+  GIT_PATHS,
+  allPageDates,
+  blameKeyDates,
+  newestDates,
+  newestOf,
+  submoduleLog
+} from '../../scripts/page-dates.mjs';
 import { base, expect, site } from './support/app.ts';
 
 // What search engines and link previews read before the app's script runs:
@@ -333,7 +340,16 @@ describe('pages in each language', () => {
     expect(prerenderedKey('/el/guides/firing')).to.equal('el/guides/firing.html');
     expect(prerenderedKey('/de/advice')).to.equal('de/advice.html');
     // Pages once signed in, unknown pages, and languages not offered.
-    for (const address of ['/signin', '/recipe', '/de/recipe', '/home', '/no-such-page', '/xx/guides', '/de/nope']) {
+    for (const address of [
+      '/signin',
+      '/signup',
+      '/recipe',
+      '/de/recipe',
+      '/home',
+      '/no-such-page',
+      '/xx/guides',
+      '/de/nope'
+    ]) {
       expect(prerenderedKey(address), address).to.equal(null);
     }
     expect(prerenderedKey('/de/guides', ['en'])).to.equal(null);
@@ -427,7 +443,7 @@ describe('pages in each language', () => {
   });
 
   it('tells search engines not to index the pages for signing in and once signed in, with no canonical address or other languages', () => {
-    for (const address of ['/recipe', '/de/recipe', '/signin', '/th/account', '/ar/home']) {
+    for (const address of ['/recipe', '/de/recipe', '/signin', '/signup', '/de/signup', '/th/account', '/ar/home']) {
       const html = pageHtml(HTML, address, SITE, {}, ['en', 'de', 'th']);
       expect(html.match(/<meta name="robots" content="noindex" \/>/g), address).to.have.length(1);
       expect(html, address).not.to.include('rel="canonical"');
@@ -441,7 +457,7 @@ describe('pages in each language', () => {
   });
 
   it('says noindex in a header too, for the pages for signing in and once signed in only', async () => {
-    for (const address of ['/recipe', '/de/signin', '/account']) {
+    for (const address of ['/recipe', '/de/signin', '/signup', '/account']) {
       const res = await site().get(address);
       expect(res.headers['x-robots-tag'], address).to.equal('noindex');
     }
@@ -570,24 +586,19 @@ describe('pages in each language', () => {
   });
 
   it("dates a page from its own sources: a guide's text in that language, never the app's code", () => {
-    // The language's own messages too: every page's title and description are there.
+    // Only content scopes, never the whole root <code>.json; title and meta keys are tracked per key (pageHeadKeys).
     expect(pageSources('/guides/firing', 'de')).to.deep.equal([
-      'client/public/i18n/de.json',
       'client/public/i18n/guides/firing/de.md',
       'client/public/i18n/guides/de.json'
     ]);
     // A material's page in a language: that language's labels, notes and hazards, and the data.
     expect(pageSources('/materials/cornwall-stone', 'de')).to.deep.equal([
-      'client/public/i18n/de.json',
       'client/public/i18n/reference/de.json',
       'client/public/i18n/records/de.json',
       'lib/catalog/data/materials.ndjson'
     ]);
     expect(pageSources('/materials/cornwall-stone', 'en')).to.include('client/public/i18n/records/en.json');
-    expect(pageSources('/terms', 'fr')).to.deep.equal([
-      'client/public/i18n/fr.json',
-      'client/public/i18n/site/fr.json'
-    ]);
+    expect(pageSources('/terms', 'fr')).to.deep.equal(['client/public/i18n/site/fr.json']);
     // The cone chart's figures, not the code beside them.
     expect(pageSources('/cones', 'de')).to.include('lib/cones/index.js');
     expect(pageSources('/cones', 'de')).to.include('lib/catalog/cones.ts');
@@ -595,10 +606,26 @@ describe('pages in each language', () => {
     // Every source named is in the repository and read by scripts/page-dates.mjs, so no page goes undated.
     const coveredByGit = (source: string) =>
       GIT_PATHS.some((entry) => source === entry || source.startsWith(entry.replace(/\/?$/, '/')));
+    const enMessages = JSON.parse(
+      fs.readFileSync(path.join(import.meta.dirname, '..', '..', 'client', 'public', 'i18n', 'en.json'), 'utf8')
+    ) as { titles: Record<string, string>; meta: Record<string, string> };
     for (const page of PUBLIC_PAGES) {
       for (const source of pageSources(page, 'en')) {
         expect(fs.existsSync(path.join(import.meta.dirname, '..', '..', source)), `${page}: ${source}`).to.equal(true);
         expect(coveredByGit(source), `${page}: ${source} in GIT_PATHS`).to.equal(true);
+      }
+      const keys = pageHeadKeys(page);
+      expect(
+        keys.some((k) => k.startsWith('titles.')),
+        `${page} title key`
+      ).to.equal(true);
+      expect(
+        keys.some((k) => k.startsWith('meta.')),
+        `${page} meta key`
+      ).to.equal(true);
+      for (const k of keys) {
+        const [section, name] = k.split('.') as ['titles' | 'meta', string];
+        expect(enMessages[section], `${page}: ${k}`).to.have.property(name);
       }
     }
     for (const code of languages.REFERENCE_LANGUAGES.filter((live) => languages.LIVE_LANGUAGES.includes(live))) {
@@ -624,13 +651,66 @@ describe('pages in each language', () => {
     expect(newestOf(pageSources('/guides/firing', 'de'), dates)).to.equal('2026-11-04');
     expect(newestOf(['lib/cones/'], dates)).to.equal('2026-10-01');
     expect(newestOf(['client/public/i18n/site/de.json'], dates)).to.equal(undefined);
-    // A German description changed alone moves the German page's date.
-    const titles = newestDates(
-      ['@2026-12-01', 'client/public/i18n/de.json', '@2026-10-01', 'client/public/i18n/guides/firing/de.md'].join('\n')
-    );
-    expect(allPageDates(titles)['de/guides/firing']).to.equal('2026-12-01');
-    expect(allPageDates(titles)['en/guides/firing']).to.equal(undefined);
+    // Changing an unrelated key in de.json does not bump any page; changing meta.firing bumps only de/guides/firing.
+    const porcelain = [
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 1 1 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t{',
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 2 2 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t  "titles": {',
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 3 3 1',
+      'committer-time 1790812800',
+      'committer-tz +0000',
+      '\t    "firing": "Brennen"',
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 4 4 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t  },',
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 5 5 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t  "meta": {',
+      'cccccccccccccccccccccccccccccccccccccccc 6 6 1',
+      'committer-time 1795996800',
+      'committer-tz +0000',
+      '\t    "firing": "Elektroofen"',
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 7 7 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t  },',
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 8 8 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t  "safety": {',
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 9 9 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t    "dust": "Staub"',
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 10 10 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t  }',
+      'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 11 11 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t}'
+    ].join('\n');
+    const parsed = blameKeyDates(porcelain);
+    expect(parsed.get('titles.firing')).to.equal('2026-10-01');
+    expect(parsed.get('meta.firing')).to.equal('2026-11-30');
+    expect(parsed.has('safety.dust')).to.equal(false);
+    // CRLF input must produce the exact same keys and not leak subsequent sections.
+    const parsedCrlf = blameKeyDates(porcelain.replace(/\n/g, '\r\n'));
+    expect([...parsedCrlf.entries()]).to.deep.equal([...parsed.entries()]);
+    const headDates = new Map(Array.from(parsed, ([k, v]) => [`de:${k}`, v]));
+    const computed = allPageDates(dates, headDates);
+    expect(computed['de/guides/firing']).to.equal('2026-11-30');
+    expect(computed['de/terms']).to.equal(undefined);
     expect(allPageDates(dates)['de/guides/firing']).to.equal('2026-11-04');
+    expect(allPageDates(dates)['en/guides/firing']).to.equal(undefined);
     // A file that moved keeps its history under its new name.
     const moved = newestDates(
       [
@@ -1113,15 +1193,26 @@ describe('pages in each language', () => {
 });
 
 describe('search result descriptions', () => {
-  // Search results cut a description at about 155-160 characters. Indonesian and
-  // Vietnamese ran to 190; other languages are checked when they are next translated.
-  it('keeps the Indonesian and Vietnamese ones to 160 characters', () => {
-    for (const code of ['id', 'vi']) {
+  // Search results cut a description at about 155-160 characters; every offered language's
+  // non-parameterized meta.* descriptions stay within 160 codepoints.
+  it('keeps meta descriptions to 160 characters across all languages and cone labels concise', () => {
+    const skip = new Set(['materialInfo', 'materialInfoLong', 'famousGlaze', 'imageAlt']);
+    for (const { code } of languages.LANGUAGES) {
       const file = path.join(import.meta.dirname, '..', '..', 'client', 'public', 'i18n', code + '.json');
-      const { meta } = JSON.parse(fs.readFileSync(file, 'utf8')) as { meta: Record<string, string> };
+      if (!fs.existsSync(file)) continue;
+      const { titles, meta } = JSON.parse(fs.readFileSync(file, 'utf8')) as {
+        titles: Record<string, string>;
+        meta: Record<string, string>;
+      };
       for (const [key, text] of Object.entries(meta)) {
+        if (skip.has(key)) continue;
         expect([...text].length, `${code} meta.${key}`).to.be.at.most(160);
       }
+      const coneLabel = titles
+        .cones!.replace(/ [-–] Glazecalc$/, '')
+        .split(/[:：፥։․]/)[0]!
+        .trim();
+      expect([...coneLabel].length, `${code} titles.cones`).to.be.within(1, 30);
     }
   });
 

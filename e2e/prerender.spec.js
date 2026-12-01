@@ -17,7 +17,7 @@ const PUBLIC_PAGES = [
   '/advice',
   '/about',
   '/privacy',
-  '/signup'
+  '/cones'
 ];
 
 const meta = (page, selector) => page.locator('head meta[' + selector + ']').getAttribute('content');
@@ -291,7 +291,7 @@ test.describe('prerendered pages', () => {
       page.on('console', (message) => {
         if (/NG050[0-7]/.test(message.text())) problems.push(message.text());
       });
-      for (const path of ['/', '/guides', '/guides/firing', '/advice', '/about', '/privacy', '/signup']) {
+      for (const path of ['/', '/guides', '/guides/firing', '/advice', '/about', '/privacy', '/cones']) {
         await page.goto(language + path);
         await expect(page.locator('h1')).toBeVisible();
       }

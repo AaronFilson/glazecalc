@@ -28,11 +28,5 @@
   "colorant-flux": "Boʻyovchi oksidlar ({oxides}) flyusning asosiy qismini tashkil qiladi, shuning uchun unitar formula ularga nisbatan hisoblangan; uni oddiy sirlar chegaralari bilan emas, faqat boʻyovchiga boy boshqa sirlar bilan taqqoslang.",
   "silica-high": "Unitar formulada SiO₂ miqdori {silica}, bu sir uchun gʻayritabiiy darajada yuqori: retsept juda yuqori haroratda pishirishga moʻljallangan, flyusi juda kam yoki sir emas.",
   "loi-molecular-weight": "{material} materialining LOI koʻrsatkichi ({loi}%) uning molekulyar ogʻirligiga mos kelmaydi (u {implied}% ni beradi); LOI qiymati ishlatildi.",
-  "molecular-weight-low": "{material} materialining molekulyar ogʻirligi ({molecularWeight}) uning pishirilgan oksidlari ogʻirligidan ({firedWeight}) kichik, shuning uchun LOI chiqmaydi: formula va molekulyar ogʻirlikni tekshiring.",
-  "body-expansion-quartz": "Kengayish ({expansion} × 10⁻⁶/°C) har bir oksidni shisha deb hisoblaydi. Loy massasi kremniy dioksidining bir qismini kvars holida saqlab qoladi va ancha koʻproq kengayadigan kristobalit hosil qilishi mumkin, shuning uchun uning haqiqiy kengayishi yuqoriroq: massalarni shu qiymat bilan solishtiring, lekin sir va loyning mosligini sinab koʻring.",
-  "body-unclassified-materials": "Tasniflanmagan materiallar ({materials}) material sinfi berilmaguncha plastik boʻlmagan deb hisoblanadi.",
-  "body-porcelain-low-silica": "Qoʻshilgan kremniy dioksidi taxminan {min}% dan kam boʻlgan chinni massalari ({silica}%) sirlarda mayda yoriqlar toʻri (tsek) hosil qilishga moyil boʻladi; sir va loyning mosligini sinab koʻring.",
-  "body-drying-shrinkage-high": "Quritishdagi kirishish ({shrinkage}%) {max}% dan oshadi; bu chegarada yorilish va qiyshayish xavfi ortadi.",
-  "body-casting-plastic-range": "Plastik gil ulushi ({plastic}%) quyma shliker uchun odatiy {low}–{high}% oraligʻidan tashqarida.",
-  "body-casting-bentonite-high": "Shishuvchi plastifikator ({plasticizer}%) {max}% dan oshadi, bu esa quyma shlikerni tiksotrop qilib qoʻyishi va quyilishini sekinlashtirishi mumkin."
+  "molecular-weight-low": "{material} materialining molekulyar ogʻirligi ({molecularWeight}) uning pishirilgan oksidlari ogʻirligidan ({firedWeight}) kichik, shuning uchun LOI chiqmaydi: formula va molekulyar ogʻirlikni tekshiring."
 }

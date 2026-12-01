@@ -46,7 +46,7 @@ test('a signed-in reader sent from / to /home never sees the landing page', asyn
 test('a stored session the server does not confirm shows the landing page after all', async ({ page }) => {
   await page.addInitScript(() => globalThis.localStorage.setItem('session', 'account'));
   await page.goto('/');
-  await expect(page.locator('h1')).toHaveText('Free glaze chemistry for potters.');
+  await expect(page.locator('h1')).toHaveText('Free glaze chemistry calculator for potters.');
   await expect(page.locator('h1')).toBeVisible();
   await expect(page.locator('html')).not.toHaveAttribute('data-session', /./);
 });

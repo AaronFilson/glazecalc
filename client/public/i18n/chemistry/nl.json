@@ -19,11 +19,5 @@
   "bad-formula": "De formule {formula} kon niet worden gelezen.",
   "analysis-total": "De analyse van {material} komt samen op {total}% inclusief gloeiverlies; verwacht werd ongeveer 100%.",
   "stored-equivalent": "Het opgeslagen equivalentgewicht van {material} past niet bij de formule en het gloeiverlies; in plaats daarvan zijn de formule en het gloeiverlies gebruikt.",
-  "trace-flux": "Het recept bevat alleen sporen van smeltmiddeloxiden, dus de Segerformule (UMF) is niet zinvol.",
-  "body-expansion-quartz": "De uitzetting ({expansion} × 10⁻⁶/°C) telt elk oxide mee als glas. Een kleimassa behoudt een deel van haar silica als kwarts en kan cristobaliet vormen, die veel sterker uitzetten, waardoor de werkelijke uitzetting hoger ligt: vergelijk massa’s ermee, maar test de glazuurpassing.",
-  "body-unclassified-materials": "Niet-geclassificeerde grondstoffen ({materials}) tellen als niet-plastisch totdat ze een materiaalklasse krijgen.",
-  "body-porcelain-low-silica": "Porselein met minder dan ongeveer {min}% toegevoegd silica ({silica}%) neigt ernaar glazuren te doen haarscheuren; test de glazuurpassing.",
-  "body-drying-shrinkage-high": "De droogkrimp ({shrinkage}%) is hoger dan {max}%, waar het risico op scheuren en kromtrekken toeneemt.",
-  "body-casting-plastic-range": "Het aandeel plastische klei ({plastic}%) valt buiten het gebruikelijke bereik van {low}–{high}% voor gietklei.",
-  "body-casting-bentonite-high": "Zwellende weekmaker ({plasticizer}%) overschrijdt {max}%, waardoor een gietklei thixotroop kan worden en traag kan weglopen."
+  "trace-flux": "Het recept bevat alleen sporen van smeltmiddeloxiden, dus de Segerformule (UMF) is niet zinvol."
 }

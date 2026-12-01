@@ -4,6 +4,8 @@ export const PRODUCTION: string;
 export const ENDPOINT: string;
 /** Whether a list of changed files (git diff --name-only) changes what a page shows. */
 export function changesContent(files: string[]): boolean;
+/** The specific live URLs affected by `files`, or `null` when shared code/layout changed. */
+export function affectedUrls(site: string, files: string[]): string[] | null;
 /** The addresses of a sitemap, each <loc> once. */
 export function sitemapUrls(xml: string): string[];
 /** The addresses IndexNow takes in one request, at most. */

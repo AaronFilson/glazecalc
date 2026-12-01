@@ -253,6 +253,12 @@ describe('LandingPage', () => {
       (el: HTMLElement) => el.getAttribute('href') ?? el.textContent?.trim()
     );
     expect(cta).toEqual(['Try it now', '/signup']);
+    // Links to the site's main guide and reference hubs.
+    expect(
+      [...fixture.nativeElement.querySelectorAll('.landing-links a')].map((a: HTMLAnchorElement) =>
+        a.getAttribute('href')
+      )
+    ).toEqual(['/guides', '/cones', '/materials', '/famous-glazes', '/advice']);
   });
 });
 

@@ -19,11 +19,5 @@
   "bad-formula": "Ba a iya karanta formula {formula} ba",
   "analysis-total": "Jimillar nazarin {material} ya kai {total}% har da LOI; ana tsammanin kusan 100%.",
   "stored-equivalent": "Nauyin equivalent na {material} da aka ajiye bai dace da formula da LOI ɗinsa ba; an yi amfani da formula da LOI a maimakon haka.",
-  "trace-flux": "Girke-girken yana da ɗan burbushin oxide na flux kawai, don haka UMF ba shi da ma'ana.",
-  "body-expansion-quartz": "Faɗaɗawar ({expansion} × 10⁻⁶/°C) tana ƙidaya kowane oxide a matsayin gilashi. Yumɓun gini yana riƙe wani ɓangare na silica ɗinsa a matsayin quartz, kuma yana iya samar da cristobalite, waɗanda ke faɗaɗawa fiye da haka, don haka faɗaɗawarsa ta zahiri ta fi girma: ku kwatanta yumɓuna da shi, amma ku gwada dacewar glaze.",
-  "body-unclassified-materials": "Kayan da ba a rarraba ba ({materials}) ana ƙidaya su a matsayin marasa laushi (non-plastic) har sai an ba su ajin kaya.",
-  "body-porcelain-low-silica": "Porcelain da ke da ƙasa da kusan {min}% na ƙarin silica ({silica}%) sukan sa glaze ya yi crazing; ku gwada dacewar glaze.",
-  "body-drying-shrinkage-high": "Ragowar bushewa ({shrinkage}%) ya wuce {max}%, inda haɗarin tsagewa da lanƙwasawa ke ƙaruwa.",
-  "body-casting-plastic-range": "Kason yumɓu mai laushi ({plastic}%) ya fita wajen adadin da aka saba na {low}–{high}% don casting slip.",
-  "body-casting-bentonite-high": "Sinadarin ƙara laushi mai kumburi ({plasticizer}%) ya wuce {max}%, wanda zai iya sa casting slip ya yi kauri idan ya tsaya (thixotropic) kuma ya yi jinkirin tsiyaya."
+  "trace-flux": "Girke-girken yana da ɗan burbushin oxide na flux kawai, don haka UMF ba shi da ma'ana."
 }

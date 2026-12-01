@@ -19,11 +19,5 @@
   "bad-formula": "Rumus {formula} tidak dapat dibaca",
   "analysis-total": "Total analisis {material} adalah {total}% termasuk LOI; yang diharapkan sekitar 100%.",
   "stored-equivalent": "Berat ekuivalen {material} yang tersimpan tidak cocok dengan rumus dan LOI-nya; rumus dan LOI dipakai sebagai gantinya.",
-  "trace-flux": "Resep hanya mengandung jejak oksida pelebur, sehingga formula Seger (UMF) tidak bermakna.",
-  "body-expansion-quartz": "Pemuaian ({expansion} × 10⁻⁶/°C) menghitung setiap oksida sebagai gelas. Bodi tanah liat mempertahankan sebagian silikanya sebagai kuarsa dan dapat membentuk kristobalit, yang memuai jauh lebih besar, sehingga pemuaian nyatanya lebih tinggi: bandingkan bodi dengannya, tetapi uji kecocokan glasir.",
-  "body-unclassified-materials": "Bahan yang belum diklasifikasikan ({materials}) dihitung sebagai non-plastis sampai diberi kelas bahan.",
-  "body-porcelain-low-silica": "Porselen dengan tambahan silika kurang dari sekitar {min}% ({silica}%) cenderung menyebabkan retak halus (crazing) pada glasir; uji kecocokan glasir.",
-  "body-drying-shrinkage-high": "Susut kering ({shrinkage}%) berada di atas {max}%, di mana risiko retak dan melengkung meningkat.",
-  "body-casting-plastic-range": "Porsi lempung plastis ({plastic}%) berada di luar rentang umum {low}–{high}% untuk slip tuang.",
-  "body-casting-bentonite-high": "Pemlastis yang mengembang ({plasticizer}%) melebihi {max}%, yang dapat membuat slip tuang menjadi tiksotropik dan lambat mengering saat dituang."
+  "trace-flux": "Resep hanya mengandung jejak oksida pelebur, sehingga formula Seger (UMF) tidak bermakna."
 }

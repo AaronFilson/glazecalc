@@ -19,11 +19,5 @@
   "bad-formula": "Formula-da {formula} lama fasiri karin",
   "analysis-total": "Falanqaynta walaxda {material} wadarteedu waa {total}% oo LOI ku jirto; waxaa la filayay ku dhawaad 100%.",
   "stored-equivalent": "Miisaanka u dhigma ee la kaydiyay ee walaxda {material} kuma habboona formula-deeda iyo LOI-ga; formula-da iyo LOI-ga ayaa beddelkeeda la isticmaalay.",
-  "trace-flux": "Habku wuxuu leeyahay oo keliya raad yar oo oksaydhyo flux ah, sidaa darteed UMF-tu macno ma laha.",
-  "body-expansion-quartz": "Ballaca ({expansion} × 10⁻⁶/°C) wuxuu oksaydhyada oo dhan u xisaabiyaa sidii dhalo. Dhoobada jirkeedu wuxuu qayb ka mid ah silica-diisa u haystaa quartz waxayna samayn kartaa cristobalite, kuwaas oo aad uga ballaarta, sidaas darteed ballaadhkeeda dhabta ahi wuu ka sarreeyaa: ku barbar dhig dhoobada kale, laakiin tijaabi ku-habboonaanta glaze-ka.",
-  "body-unclassified-materials": "Walxaha aan la kala saarin ({materials}) waxaa loo tiriyaa kuwo aan dabacsanaan lahayn ilaa laga siiyo nooca walaxda.",
-  "body-porcelain-low-silica": "Porcelain leh wax ka yar qiyaastii {min}% oo silica lagu daray ({silica}%) waxay u janjeedhaan inay glaze-ka ku keenaan crazing (dillaac yaryar); tijaabi ku-habboonaanta glaze-ka.",
-  "body-drying-shrinkage-high": "Yaraanshaha qallajinta ({shrinkage}%) wuu ka sarreeyaa {max}%, halkaas oo halista dillaaca iyo qallooca ay korodho.",
-  "body-casting-plastic-range": "Saamiga dhoobada dabacsan ({plastic}%) wuu ka baxsan yahay xadka caadiga ah ee {low}–{high}% ee casting slip.",
-  "body-casting-bentonite-high": "Jilciyaha barara ({plasticizer}%) wuu ka badan yahay {max}%, taas oo casting slip-ka ka dhigi karta mid thixotropic ah oo si tartiib ah u daata."
+  "trace-flux": "Habku wuxuu leeyahay oo keliya raad yar oo oksaydhyo flux ah, sidaa darteed UMF-tu macno ma laha."
 }

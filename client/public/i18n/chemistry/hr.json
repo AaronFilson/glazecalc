@@ -19,11 +19,5 @@
   "bad-formula": "Formulu {formula} nije moguće raščlaniti.",
   "analysis-total": "Analiza sirovine {material} ukupno iznosi {total} %, uključujući LOI; očekuje se oko 100 %.",
   "stored-equivalent": "Spremljena ekvivalentna masa sirovine {material} ne odgovara njezinoj formuli i vrijednosti LOI; umjesto nje korištene su formula i vrijednost LOI.",
-  "trace-flux": "Recept sadrži samo tragove oksida topitelja, pa Segerova formula (UMF) nema smisla.",
-  "body-expansion-quartz": "Rastezanje ({expansion} × 10⁻⁶/°C) računa svaki oksid kao staklo. Keramička masa zadržava dio silicijeva dioksida kao kvarc i može stvoriti kristobalit, koji se rastežu mnogo više, pa je njezino stvarno rastezanje veće: usporedite mase prema toj vrijednosti, ali testirajte usklađenost glazure i keramičke mase.",
-  "body-unclassified-materials": "Nerazvrstani materijali ({materials}) računaju se kao neplastični dok im se ne dodijeli klasa materijala.",
-  "body-porcelain-low-silica": "Porculani s manje od oko {min} % dodanog silicijeva dioksida ({silica} %) skloni su pucanju glazure; testirajte usklađenost glazure i keramičke mase.",
-  "body-drying-shrinkage-high": "Skupljanje pri sušenju ({shrinkage} %) veće je od {max} %, gdje raste rizik od pucanja i vitoperenja.",
-  "body-casting-plastic-range": "Udio plastične gline ({plastic} %) izvan je uobičajenog raspona od {low}–{high} % za ljevačku kašu (šliker).",
-  "body-casting-bentonite-high": "Bubreni plastifikator ({plasticizer} %) premašuje {max} %, što ljevačku kašu može učiniti tiksotropnom i sporom pri ocjeđivanju."
+  "trace-flux": "Recept sadrži samo tragove oksida topitelja, pa Segerova formula (UMF) nema smisla."
 }
