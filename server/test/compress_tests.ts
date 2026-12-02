@@ -148,7 +148,8 @@ describe('compressed sitemap', () => {
     const plain = await raw('/sitemaps/de.xml', { 'Accept-Encoding': 'identity' });
     expect(plain.status).to.equal(200);
     expect(plain.headers['content-encoding']).to.equal(undefined);
-    expect(String(plain.headers.etag)).to.match(/^"[^-"]+"$/);
+    expect(String(plain.headers.etag)).to.match(/^"[A-Za-z0-9_-]{27}"$/);
+    expect(String(plain.headers.etag)).to.equal(String(german.headers.etag).replace(/-br"$/, '"'));
     expect(plain.body.toString('utf8')).to.equal(decoded(german));
     const plainAgain = await raw('/sitemaps/de.xml', {
       'Accept-Encoding': 'identity',
