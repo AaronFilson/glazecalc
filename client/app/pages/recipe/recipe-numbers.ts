@@ -6,8 +6,13 @@ import { FiringBand } from '../../../../lib/recipe/limits';
 import { FiringBlock } from '../../../../lib/cones/firing';
 import { RecipeAnalysis } from '../../core/models';
 import { FixedPipe } from '../../shared/format-pipes';
+import { HelpTip } from '../../shared/help-tip';
+import { GcIcon } from '../../shared/icon';
 import { RecipeLimits } from './recipe-limits';
 import { silicaAluminaRatio, unityColumnOf } from './unity-formula';
+
+const guideTitle = (title: string): string =>
+  title.replace(/\s*[-–—]\s*Glazecalc$/i, '').replace(/^Glazecalc\s*[:：․·-]\s*/i, '');
 
 // What the unity formula implies, under the recipe: each oxide's moles, mole
 // percent and fired weight percent, the loss on ignition and the calculated
@@ -16,13 +21,38 @@ import { silicaAluminaRatio, unityColumnOf } from './unity-formula';
 
 @Component({
   selector: 'gc-recipe-numbers',
-  imports: [FixedPipe, RecipeLimits, TranslocoDirective],
+  imports: [FixedPipe, GcIcon, HelpTip, RecipeLimits, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <section class="panel recipe-numbers" aria-labelledby="numbers-heading">
-      <h2 id="numbers-heading">{{ t('recipe.numbers.heading') }}</h2>
+      <div class="gc-section-head">
+        <gc-icon name="scale" [size]="20" />
+        <h2 id="numbers-heading">{{ t('recipe.numbers.heading') }}</h2>
+        <gc-help-tip
+          [label]="t('recipe.limits.heading')"
+          [text]="t('recipe.help.numbers.limits')"
+          link="/guides/making-a-glaze"
+          [linkLabel]="guideTitle(t('titles.makingAGlaze'))"
+        />
+        <gc-help-tip
+          [label]="t('recipe.stull.heading')"
+          [text]="t('recipe.help.numbers.stull')"
+          link="/guides/glazing-basics"
+          [linkLabel]="guideTitle(t('titles.glazingBasics'))"
+          align="end"
+        />
+      </div>
       <div class="numbers-columns">
         <section aria-labelledby="analysis-heading">
-          <h3 id="analysis-heading">{{ t('recipe.numbers.analysisHeading') }}</h3>
+          <div class="gc-section-head">
+            <gc-icon name="sparkles" [size]="18" />
+            <h3 id="analysis-heading">{{ t('recipe.numbers.analysisHeading') }}</h3>
+            <gc-help-tip
+              [label]="t('recipe.numbers.analysisHeading')"
+              [text]="t('recipe.help.numbers.analysis')"
+              link="/guides/glazing-basics"
+              [linkLabel]="guideTitle(t('titles.glazingBasics'))"
+            />
+          </div>
           <!-- It scrolls on its own where it is wider than a phone (longer words, taller letters): by keyboard too. -->
           <div
             class="table-responsive"
@@ -101,7 +131,7 @@ import { silicaAluminaRatio, unityColumnOf } from './unity-formula';
     }
     h3 {
       font-size: 1.1rem;
-      margin: 0.25rem 0 0.5rem;
+      margin: 0;
     }
     .numbers-table {
       font-variant-numeric: tabular-nums;
@@ -155,6 +185,7 @@ export class RecipeNumbers {
   readonly firedAt = input<FiringBlock | null>(null);
   /** The recipe's material names, for the limits' cone check. */
   readonly materials = input<string[]>([]);
+  protected readonly guideTitle = guideTitle;
 
   /** A row per oxide, in the order potters read the unity formula. */
   protected readonly rows = computed(() => {

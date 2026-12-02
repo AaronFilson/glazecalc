@@ -16,7 +16,12 @@ import {
 } from '../../../../lib/cones/firing';
 import { LocaleService } from '../../core/locale.service';
 import { upTo } from '../../shared/format';
+import { HelpTip } from '../../shared/help-tip';
+import { GcIcon } from '../../shared/icon';
 import { ATMOSPHERE_NAMES, Reader, coneText, firingWords } from './firing-text';
+
+const guideTitle = (title: string): string =>
+  title.replace(/\s*[-–—]\s*Glazecalc$/i, '').replace(/^Glazecalc\s*[:：․·-]\s*/i, '');
 
 // The recipe's firing, as the potter states it (docs/adr/0021-recipe-firing.md):
 // the scale (Orton, SK or a temperature), the cone or a claimed range, a tick
@@ -40,12 +45,19 @@ const GROUP_NAMES: Record<string, string> = {
 
 @Component({
   selector: 'gc-recipe-firing',
-  imports: [RouterLink, TranslocoDirective],
+  imports: [GcIcon, HelpTip, RouterLink, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <section class="firing-block" aria-labelledby="firing-heading">
-      <div class="firing-top">
+      <div class="firing-top gc-section-head">
+        <gc-icon name="flame" [size]="18" />
         <h3 id="firing-heading">{{ t('recipe.firing.heading') }}</h3>
         <a routerLink="/guides/firing" class="small">{{ t('recipe.firing.whatIsCone') }}</a>
+        <gc-help-tip
+          [label]="t('recipe.firing.whatIsCone')"
+          [text]="t('recipe.firing.help.cone')"
+          link="/guides/firing"
+          [linkLabel]="guideTitle(t('titles.firing'))"
+        />
       </div>
       <div class="firing-row">
         <div>
@@ -295,12 +307,13 @@ const GROUP_NAMES: Record<string, string> = {
     .firing-top {
       display: flex;
       flex-wrap: wrap;
-      align-items: baseline;
-      gap: 0.25rem 1rem;
+      align-items: center;
+      gap: 0.25rem 0.65rem;
+      margin-bottom: 0.5rem;
     }
     .firing-top h3 {
       font-size: 1.1rem;
-      margin: 0 0 0.5rem;
+      margin: 0;
     }
     .firing-row {
       display: flex;
@@ -372,6 +385,7 @@ export class RecipeFiring {
   readonly foodSurface = model(false);
 
   private readonly locale = inject(LocaleService);
+  protected readonly guideTitle = guideTitle;
   protected readonly scales: ConeScale[] = ['orton', 'sk', 'temperature'];
   protected readonly scaleNames = SCALE_NAMES;
   protected readonly groupNames = GROUP_NAMES;

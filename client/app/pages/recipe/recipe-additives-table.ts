@@ -1,20 +1,34 @@
 import { Component, input } from '@angular/core';
 import { TranslocoDirective } from '@jsverse/transloco';
 import { FieldCheck } from '../../shared/field-checks';
+import { HelpTip } from '../../shared/help-tip';
+import { GcIcon } from '../../shared/icon';
 import { NumberInput } from '../../shared/number-input';
 import { CLEAR_OF_PEEK } from './focus';
 import { RecipeLines } from './recipe-lines';
+
+const guideTitle = (title: string): string =>
+  title.replace(/\s*[-–—]\s*Glazecalc$/i, '').replace(/^Glazecalc\s*[:：․·-]\s*/i, '');
 
 // The recipe's colorants and additives in the editor, on top of its materials, each with its unit. What each
 // does is in recipe-lines.ts.
 
 @Component({
   selector: 'gc-recipe-additives',
-  imports: [FieldCheck, NumberInput, TranslocoDirective],
+  imports: [FieldCheck, GcIcon, HelpTip, NumberInput, TranslocoDirective],
   template: `<ng-container *transloco="let t">
-    <h3 id="additives-heading" class="recipe-additives-heading" tabindex="-1">
-      {{ t('recipe.page.additivesHeading') }} <span class="muted">{{ t('recipe.page.onTopOfBase') }}</span>
-    </h3>
+    <div class="gc-section-head">
+      <gc-icon name="palette" [size]="18" />
+      <h3 id="additives-heading" class="recipe-additives-heading" tabindex="-1">
+        {{ t('recipe.page.additivesHeading') }} <span class="muted">{{ t('recipe.page.onTopOfBase') }}</span>
+      </h3>
+      <gc-help-tip
+        [label]="t('recipe.help.additives.heading')"
+        [text]="t('recipe.help.additives.text')"
+        link="/guides/glazing-basics"
+        [linkLabel]="guideTitle(t('titles.glazingBasics'))"
+      />
+    </div>
     @if (edit().additives().length) {
       <table class="recipe-table recipe-additives">
         <thead>
@@ -76,7 +90,7 @@ import { RecipeLines } from './recipe-lines';
                   [attr.aria-label]="t('recipe.page.removeLine', { name: line.name })"
                   (click)="edit().removeAdditive($index)"
                 >
-                  ✕
+                  <gc-icon name="trash" [size]="15" />
                 </button>
               </td>
             </tr>
@@ -91,10 +105,16 @@ import { RecipeLines } from './recipe-lines';
       :host {
         display: contents;
       }
+      .recipe-remove {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
     `,
     CLEAR_OF_PEEK
   ]
 })
 export class RecipeAdditivesTable {
   readonly edit = input.required<RecipeLines>();
+  protected readonly guideTitle = guideTitle;
 }

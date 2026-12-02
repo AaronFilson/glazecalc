@@ -1604,6 +1604,156 @@ button.library-item:focus-visible {
   margin-top: 1rem;
 }
 
+/*************** Icons, section headings and help popovers **************/
+
+gc-icon {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.gc-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+// Section heading row: icon, heading text and inline ? popover trigger aligned cleanly.
+.gc-section-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.55rem;
+
+  > .gc-icon,
+  > gc-icon {
+    color: var(--gc-primary);
+  }
+
+  h2,
+  h3 {
+    margin-block: 0;
+  }
+}
+
+// Keep existing section vertical rhythm when a heading sits inside .gc-section-head.
+.recipe-editor,
+.unity-panel,
+.saved-recipes {
+  .gc-section-head:has(> h2) {
+    margin-block: 0 0.75rem;
+  }
+}
+
+.recipe-editor .gc-section-head:has(> h3) {
+  margin-block: 1.25rem 0.5rem;
+}
+
+// Inline help trigger and floating guide popover (shared/help-tip.ts).
+.gc-help-tip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+
+  &.is-open {
+    z-index: 40;
+  }
+}
+
+.gc-help-trigger {
+  min-width: 1.75rem;
+  min-height: 1.75rem;
+  padding: 0.15rem;
+  border-radius: 999px;
+  border: 1px solid var(--gc-border);
+  background: var(--gc-surface-2);
+  color: var(--gc-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+
+  &:hover,
+  &:focus-visible,
+  &[aria-expanded='true'] {
+    color: var(--gc-primary);
+    border-color: var(--gc-primary);
+  }
+
+  &:focus-visible {
+    outline-offset: 2px;
+  }
+}
+
+.gc-help-popover {
+  position: absolute;
+  inset-block-start: calc(100% + 0.45rem);
+  inset-inline-start: 0;
+  z-index: 30;
+  width: min(22rem, calc(100vw - 2.5rem));
+  padding: 0.75rem 0.9rem;
+  background: var(--gc-surface);
+  color: var(--gc-text);
+  border: 1px solid var(--gc-border);
+  border-radius: var(--gc-radius);
+  box-shadow: var(--gc-shadow);
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.45;
+  text-align: start;
+
+  &::before {
+    // Invisible bridge across the vertical gap so moving a pointer to the link keeps hover active.
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: -0.5rem;
+    height: 0.5rem;
+  }
+
+  &.align-end {
+    inset-inline-start: auto;
+    inset-inline-end: 0;
+  }
+}
+
+.gc-help-body {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.gc-help-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-block-start: 0.55rem;
+  font-weight: 600;
+  color: var(--gc-primary);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gc-help-trigger,
+  .gc-help-popover {
+    transition: none;
+    animation: none;
+  }
+}
+
 // The standard materials and additives (shared/standard-list.ts).
 .standard-tools {
   display: flex;
@@ -1732,6 +1882,18 @@ code {
   border-radius: 10px;
 }
 
+// Keep icon + label centered cleanly inside buttons without shifting text alignment.
+.btn:has(.gc-icon) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.btn-sm:has(.gc-icon) {
+  gap: 0.3rem;
+}
+
 // Printing (pages/recipe/recipe-print.ts): only the page's own content, black
 // on white whatever the screen's theme. Controls marked .no-print stay on screen.
 @media print {
@@ -1763,6 +1925,7 @@ code {
   .skip-link,
   .app-header,
   .app-footer,
+  .gc-help-tip,
   .no-print {
     display: none !important;
   }
