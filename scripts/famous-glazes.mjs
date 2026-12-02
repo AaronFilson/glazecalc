@@ -1,7 +1,7 @@
-// Writes the published famous glazes (lib/famous-glazes.js, docs/famous-glazes.md) for their pages, one
-// file per language:
+// Writes the published famous glazes (lib/famous-glazes.js, docs/famous-glazes.md) for their pages:
 //
-//   dist/i18n-generated/famous-glazes/<language>.json   served as /i18n/famous-glazes/<language>.json
+//   dist/i18n-generated/famous-glazes/<language>.json          served as /i18n/famous-glazes/<language>.json (lightweight index)
+//   dist/i18n-generated/famous-glazes/<language>/<slug>.json   served as /i18n/famous-glazes/<language>/<slug>.json (full glaze)
 //
 //   node scripts/famous-glazes.mjs     (npm run build, npm run watch and npm run dev run it first)
 //
@@ -44,29 +44,59 @@ export function publishedGlazes(glazes = famous.loadGlazes(), { work } = {}) {
   return made.map(({ glaze, versions }) => ({ ...glaze, versions }));
 }
 
-/** Published glazes (publishedGlazes) as one language's file: the prose in that language and English, the versions as they are. */
+/** Published glazes (publishedGlazes) as one language's full-array JSON: the prose in that language and English, the versions as they are. */
 const fileIn = (published, code) =>
   JSON.stringify(published.map(({ versions, ...glaze }) => ({ ...famous.glazeIn(glaze, code), versions }))) + '\n';
 
-/** The published glazes in one language, as a file's text. Throws as publishedGlazes does. */
+/** The lightweight index fields kept in `<language>.json` for the list and route matching. */
+const indexEntry = ({ slug, lead, history, names, native, origin, period, summary }) => ({
+  slug,
+  lead,
+  ...(history !== undefined && { history }),
+  names,
+  native,
+  origin,
+  period,
+  summary
+});
+
+/** Published glazes (publishedGlazes) as one language's lightweight index file. */
+const indexIn = (published, code) =>
+  JSON.stringify(published.map((glaze) => famous.glazeIn(indexEntry(glaze), code))) + '\n';
+
+/** One published glaze as its own language file: the prose in that language and English, the versions as they are. */
+const detailIn = ({ versions, ...glaze }, code) => JSON.stringify({ ...famous.glazeIn(glaze, code), versions }) + '\n';
+
+/** The published glazes in one language, as a full-array file's text. Throws as publishedGlazes does. */
 export function publishedFile(glazes = famous.loadGlazes(), code = 'en', options = {}) {
   return fileIn(publishedGlazes(glazes, options), code);
 }
 
-/** Each language's file, by its name ('de.json'); the versions are worked out once for all of them. */
+/** Each language's index file ('de.json') and per-glaze files ('de/iznik.json'); the versions are worked out once for all of them. */
 export function publishedFiles(glazes = famous.loadGlazes(), options = {}) {
   const published = publishedGlazes(glazes, options);
-  return Object.fromEntries(LANGUAGE_CODES.map((code) => [code + '.json', fileIn(published, code)]));
+  const files = {};
+  for (const code of LANGUAGE_CODES) {
+    files[code + '.json'] = indexIn(published, code);
+    for (const glaze of published) files[`${code}/${glaze.slug}.json`] = detailIn(glaze, code);
+  }
+  return files;
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const files = publishedFiles();
   rmSync(OUT, { recursive: true, force: true });
-  mkdirSync(OUT, { recursive: true });
-  for (const [name, text] of Object.entries(files)) writeFileSync(path.join(OUT, name), text);
+  for (const [name, text] of Object.entries(files)) {
+    const file = path.join(OUT, name);
+    mkdirSync(path.dirname(file), { recursive: true });
+    writeFileSync(file, text);
+  }
   const glazes = JSON.parse(files['en.json']);
-  const versions = glazes.reduce((sum, glaze) => sum + Object.keys(glaze.versions).length, 0);
+  const versions = glazes.reduce(
+    (sum, glaze) => sum + Object.keys(JSON.parse(files[`en/${glaze.slug}.json`]).versions).length,
+    0
+  );
   console.log(
-    `Wrote ${glazes.length} published famous glaze(s), with ${versions} versions, in ${Object.keys(files).length} languages.`
+    `Wrote ${glazes.length} published famous glaze(s), with ${versions} versions, in ${LANGUAGE_CODES.length} languages.`
   );
 }

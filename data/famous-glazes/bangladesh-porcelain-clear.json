@@ -1,0 +1,83 @@
+{
+  "slug": "bangladesh-porcelain-clear",
+  "published": true,
+  "names": {
+    "en": "Bangladeshi Porcelain Tableware Clear Glaze",
+    "de": "Bangladeschische Porzellan-Klarglasur",
+    "bn": "বাংলাদেশি পোরসেলিন টেবিলওয়্যার ক্লিয়ার গ্লেজ"
+  },
+  "native": {
+    "name": "পোরসেলিন স্বচ্ছ গ্লেজ",
+    "lang": "bn"
+  },
+  "origin": {
+    "en": "Dhaka and Gazipur porcelain tableware sector (with domestic kaolin from Bijoypur, Netrokona), Bangladesh",
+    "de": "Porzellangeschirr-Industrie in Dhaka und Gazipur (mit Kaolin aus Bijoypur, Netrokona), Bangladesch",
+    "bn": "ঢাকা ও গাজীপুর পোরসেলিন টেবিলওয়্যার শিল্পাঞ্চল (বিজয়পুর, নেত্রকোনার সাদা মাটিসহ), বাংলাদেশ"
+  },
+  "period": {
+    "en": "Late 20th century (modern porcelain tableware industry since 1962) to present, following unglazed Bengali earthenware heritage",
+    "de": "Spätes 20. Jahrhundert (moderne Porzellanindustrie seit 1962) bis heute, nach unglasiertem bengalischem Irdenware-Erbe",
+    "bn": "বিংশ শতাব্দীর শেষভাগ (১৯৬২ থেকে আধুনিক পোরসেলিন শিল্প) থেকে বর্তমান, পোড়ামাটির প্রথাগত ঐতিহ্যের ধারাবাহিকতায়"
+  },
+  "summary": {
+    "en": "While Bangladesh's traditional village mritshilpa pottery (such as decorative painted shokher hari pots and terracotta wares) is traditionally unglazed low-fired earthenware, modern Bangladesh is a major international producer and exporter of high-fired white porcelain and bone china tableware led by manufacturers in the Dhaka–Gazipur belt, utilizing both imported fluxes/kaolins and domestic white clay from Bijoypur, Netrokona. Because factory tableware glaze formulas are proprietary, this entry pairs Bangladesh ceramic sector documentation with a standard lead-free borosilicate cone 6 porcelain transparent glaze (Digitalfire G2926B).",
+    "de": "Während die traditionelle dörfliche Keramik Bangladeschs (Mritshilpa, Terrakotta und bemalte Shokher-Hari-Töpfe) unglasiert gebrannt wird, zählt das moderne Bangladesch zu den bedeutenden Exporteuren von weißem Porzellan- und Bone-China-Geschirr mit industrieller Fertigung im Raum Dhaka–Gazipur und heimischem Kaolin aus Bijoypur. Da Werksrezepturen vertraulich sind, dokumentiert dieser Eintrag den Sektor anhand einer bewährten bleifreien Borosilikat-Kegel-6-Porzellan-Klarglasur (Digitalfire G2926B).",
+    "bn": "বাংলাদেশের প্রথাগত মৃৎশিল্প (যেমন পোড়ামাটি ও শখের হাঁড়ি) ঐতিহ্যগতভাবে গ্লেজবিহীন হলেও, আধুনিক বাংলাদেশ উচ্চ-তাপমাত্রার পোরসেলিন ও বোন চায়না টেবিলওয়্যার উৎপাদনে এবং রপ্তানিতে একটি গুরুত্বপূর্ণ কেন্দ্র—যেখানে আমদানিকৃত খনিজের পাশাপাশি নেত্রকোনার বিজয়পুরের সাদা মাটিও আলোচিত। কারখানার নিজস্ব গ্লেজ ফর্মুলা গোপনীয় হওয়ায় এখানে বাংলাদেশের সিরামিক শিল্পের গবেষণার পাশাপাশি একটি প্রমাণিত সীসামুক্ত কোন-৬ পোরসেলিন স্বচ্ছ গ্লেজ (Digitalfire G2926B) উপস্থাপন করা হয়েছে।"
+  },
+  "safety": {
+    "en": "Export porcelain clear glazes represented by Digitalfire G2926B are completely lead-free and cadmium-free for food-contact tableware. Raw nepheline syenite, kaolin, wollastonite, and 325-mesh silica contain respirable crystalline silica dust; mix slurries wet and wear a particulate respirator when weighing dry materials.",
+    "de": "Exporttaugliche Porzellan-Klarglasuren wie Digitalfire G2926B sind vollständig blei- und cadmiumfrei für Essgeschirr. Roher Nephelinsyenit, Kaolin, Wollastonit und Quarzmehl enthalten lungengängigen Quarzstaub; nass ansetzen und beim Abwiegen Feinstaubmaske tragen.",
+    "bn": "Digitalfire G2926B-এর মতো আধুনিক রপ্তানিযোগ্য পোরসেলিন স্বচ্ছ গ্লেজ সম্পূর্ণ সীসা ও ক্যাডমিয়ামমুক্ত, যা খাদ্য-সংস্পর্শে ব্যবহারের উপযোগী। শুষ্ক নেফেলিন সিয়েনাইট, কাওলিন, ওলাস্টোনাইট ও সিলিকা গুঁড়ায় শ্বাসযোগ্য স্ফটিক সিলিকা থাকে; শুকনো উপাদান মাপার সময় মাস্ক ব্যবহার করুন ও ভেজা অবস্থায় মিশ্রণ করুন।"
+  },
+  "firing": {
+    "cone": "6",
+    "celsius": [1200, 1222],
+    "atmosphere": "oxidation",
+    "note": {
+      "en": "Fired in oxidation to Cone 6 (about 1200–1222 °C); Bangladeshi export porcelain kilns run clean sulfur-free natural gas for high brightness (Jahan, 2010), and Digitalfire recommends a slow-cool / drop-and-hold schedule (C6DHSC) for crystal clarity.",
+      "de": "Gebrannt in Oxidation bis Kegel 6 (ca. 1200–1222 °C); bangladeschische Porzellanöfen nutzen schwefelfreies Erdgas für hohe Weißgrade (Jahan, 2010), und Digitalfire empfiehlt ein Halte-Abkühlprogramm (C6DHSC) für blasenfreie Transparenz.",
+      "bn": "অক্সিডেশন পরিবেশে কোন-৬ (প্রায় ১২০০–১২২২ °C) তাপমাত্রায় পোড়ানো হয়; বাংলাদেশের পোরসেলিন কারখানায় উচ্চ উজ্জ্বলতার জন্য সালফারমুক্ত প্রাকৃতিক গ্যাস ব্যবহৃত হয় (Jahan, 2010) এবং বুদবুদমুক্ত স্বচ্ছতার জন্য ড্রপ-অ্যান্ড-হোল্ড শীতলীকরণ সুপারিশ করা হয়।"
+    },
+    "sources": ["DF1", "J1"]
+  },
+  "recipe": {
+    "lines": [
+      { "material": "Silica", "amount": 34.2 },
+      { "material": "Ferro Frit 3134", "amount": 23.1 },
+      { "material": "EPK Kaolin", "amount": 17.8 },
+      { "material": "Nepheline Syenite (typical)", "amount": 16.6 },
+      { "material": "Wollastonite (Vansil W)", "amount": 6.3 },
+      { "material": "Talc", "amount": 2.1 }
+    ],
+    "tested": false,
+    "note": {
+      "en": "Published Cone 6 whiteware/porcelain transparent base glaze G2926B by Tony Hansen (Digitalfire), used here as a public, lead-free benchmark for Bangladeshi porcelain tableware glazes whose factory formulas are proprietary (domestic white clay from Bijoypur, Netrokona is documented in Bangladesh ceramic studies by Mousharraf et al., 2011). Adapted using library material cards; fire test tiles on your specific porcelain body to verify thermal expansion fit.",
+      "de": "Veröffentlichte Kegel-6-Porzellan-Klarglasur G2926B nach Tony Hansen (Digitalfire) als öffentlich dokumentierter, bleifreier Referenzversatz für bangladeschische Porzellanglasuren, deren Werksmischungen vertraulich sind (heimischer Bijoypur-Ton bei Mousharraf et al., 2011). Auf dem jeweiligen Porzellanscherben auf Rissfreiheit testen.",
+      "bn": "টনি হ্যানসেন (Digitalfire) প্রণীত কোন-৬ পোরসেলিন স্বচ্ছ গ্লেজ G2926B—কারখানার নিজস্ব ফর্মুলা গোপনীয় হওয়ায় আধুনিক বাংলাদেশি পোরসেলিন টেবিলওয়্যারের মানসম্মত সীসামুক্ত রেফারেন্স হিসেবে এখানে গৃহীত (স্থানীয় বিজয়পুর সাদা মাটির বিশ্লেষণ Mousharraf et al., 2011-এ নথিভুক্ত)। ব্যবহারের আগে নিজস্ব পোরসেলিন বডিতে টেস্ট টাইল পুড়িয়ে তাপীয় সম্প্রসারণ যাচাই করুন।"
+    },
+    "sources": ["DF1", "M1", "J1"]
+  },
+  "sources": [
+    {
+      "id": "DF1",
+      "citation": "Hansen T., Digitalfire Reference Library, 'G2926B - Cone 6 Whiteware/Porcelain transparent glaze' (accessed 2026-12-02).",
+      "url": "https://digitalfire.com/recipe/g2926b",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "M1",
+      "citation": "Mousharraf A., Hossain Md. S., and Islam Md. F., 'Potential of Locally Available Clay as Raw Material for Traditional-Ceramic Manufacturing Industries', Journal of Chemical Engineering (IEB) 26(1), 2011, pp. 34–37 (Bijoypur clay characterization).",
+      "url": "https://doi.org/10.3329/jce.v26i1.10179",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "J1",
+      "citation": "Jahan N., 'Ceramic Industry of Bangladesh: A Perspective from Porter's Five Forces Model', Journal of Business and Technology (Dhaka) 5(2), 2010, pp. 104–121.",
+      "url": "https://doi.org/10.3329/jbt.v5i2.9983",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "talavera-poblana",
+  "published": true,
+  "history": true,
+  "names": {
+    "en": "Talavera Poblana",
+    "de": "Talavera Poblana",
+    "es-419": "Talavera poblana",
+    "es": "Talavera poblana"
+  },
+  "native": {
+    "name": "Talavera de Puebla",
+    "lang": "es"
+  },
+  "origin": {
+    "en": "Puebla and Tlaxcala, Mexico",
+    "de": "Puebla und Tlaxcala, Mexiko",
+    "es-419": "Puebla y Tlaxcala, México",
+    "es": "Puebla y Tlaxcala, México"
+  },
+  "period": {
+    "en": "Colonial New Spain (from the 16th century) to historic traditional workshops",
+    "de": "Koloniales Neuspanien (ab dem 16. Jahrhundert) bis in historische Traditionswerkstätten",
+    "es-419": "Nueva España colonial (desde el siglo XVI) hasta talleres tradicionales históricos",
+    "es": "Nueva España colonial (desde el siglo XVI) hasta talleres tradicionales históricos"
+  },
+  "summary": {
+    "en": "The opaque milky-white tin-lead maiolica glaze of Talavera de Puebla, developed in New Spain from Spanish Talavera de la Reina and Sevillian traditions. Applied over a calcareous earthenware body and painted with cobalt blue and mineral pigments, it relies on a lead-alkali silicate glass opacified by dispersed cassiterite (SnO2) crystals. Shown as history only, alongside a calculated lead-free version.",
+    "de": "Die opake milchweiße Zinn-Blei-Majolikaglasur der Talavera de Puebla, entstanden in Neuspanien aus spanischen Traditionen von Talavera de la Reina und Sevilla. Auf kalkhaltigem Steingut aufgetragen und mit Kobaltblau und Mineralpigmenten bemalt, besteht sie aus einem Blei-Alkali-Silikatglas mit fein verteiltem Kassiterit (SnO2). Hier nur historisch dokumentiert, ergänzt um eine berechnete bleifreie Variante.",
+    "es-419": "El vidriado blanco opaco estannífero-plúmbico de la Talavera de Puebla, desarrollado en la Nueva España a partir de las tradiciones españolas de Talavera de la Reina y Sevilla. Aplicado sobre bizcocho calcáreo y decorado con azul cobalto y pigmentos minerales, consiste en un vidrio de silicato de plomo y álcalis opacificado con cristales de casiterita (SnO2). Se muestra solo como historia, junto con una versión calculada sin plomo.",
+    "es": "El vidriado blanco opaco estannífero-plúmbico de la Talavera de Puebla, desarrollado en Nueva España a partir de las tradiciones de Talavera de la Reina y Sevilla. Aplicado sobre bizcocho calcáreo y decorado con azul cobalto y pigmentos minerales, consiste en un vidrio de silicato de plomo y álcalis opacificado con casiterita (SnO2). Se muestra solo como historia, junto con una versión calculada sin plomo."
+  },
+  "safety": {
+    "en": "Historic Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and offers no lead material or mixable lead recipe. Lead compounds are toxic to handle, breathe, or fire, and lead glazes can leach into food and drink.",
+    "de": "Historische Talavera-Poblana-Glasur enthält Bleioxid (26,0 % PbO in der zitierten Analyse einer weißen Glasur aus Puebla). Glazecalc zeigt diese Analyse ausschließlich als historisches Dokument ohne Bleimaterialien oder mischbares Bleirezept. Bleiverbindungen sind giftig beim Verarbeiten, Einatmen und Brennen und können aus Glasuren in Speisen und Getränke übergehen.",
+    "es-419": "El vidriado histórico de Talavera poblana utiliza óxido de plomo (26.0 % de PbO en el análisis citado de esmalte blanco de Puebla). Glazecalc muestra este análisis únicamente como registro histórico y no ofrece materiales ni recetas con plomo. Los compuestos de plomo son tóxicos al manipularlos, inhalarlos o cocerlos, y pueden lixiviarse hacia alimentos y bebidas.",
+    "es": "El vidriado histórico de Talavera poblana emplea óxido de plomo (26,0 % de PbO en el análisis citado de esmalte blanco de Puebla). Glazecalc muestra este análisis únicamente como registro histórico y no ofrece materiales ni recetas con plomo. Los compuestos de plomo son tóxicos al manipularlos, inhalarlos o cocerlos, y pueden lixiviarse en alimentos y bebidas."
+  },
+  "firing": {
+    "celsius": [1000, 1100],
+    "atmosphere": "oxidation",
+    "note": {
+      "en": "Traditional Puebla maiolica is bisque-fired and then glaze-fired in oxidation at approximately 1000–1100 °C.",
+      "de": "Traditionelle Majolika aus Puebla wird geschrüht und anschließend oxidierend bei etwa 1000–1100 °C glasiert gebrannt.",
+      "es-419": "La mayólica tradicional de Puebla se bizcocha y luego se cuece con el vidriado en atmósfera oxidante aproximadamente entre 1000 y 1100 °C.",
+      "es": "La mayólica tradicional de Puebla se bizcocha y después se cuece con el vidriado en atmósfera oxidante aproximadamente entre 1000 y 1100 °C."
+    },
+    "sources": ["I1", "O1", "P1"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 54.1,
+      "PbO": 26.0,
+      "Al2O3": 9.7,
+      "Na2O": 4.3,
+      "SnO2": 3.5,
+      "K2O": 3.08,
+      "CaO": 1.2,
+      "Fe2O3": 0.76,
+      "MgO": 0.23
+    },
+    "note": {
+      "en": "White background glaze composition (wt%) of Puebla majolica reported by Padilla et al. (2005) and tabulated by Orsilli (2023).",
+      "de": "Zusammensetzung der weißen Grundglasur (Gew.-%) einer Puebla-Majolika nach Padilla et al. (2005), tabelliert bei Orsilli (2023).",
+      "es-419": "Composición del vidriado blanco de fondo (% en peso) de mayólica de Puebla reportada por Padilla et al. (2005) y tabulada por Orsilli (2023).",
+      "es": "Composición del vidriado blanco de fondo (% en peso) de mayólica de Puebla publicada por Padilla et al. (2005) y tabulada por Orsilli (2023)."
+    },
+    "sources": ["P1", "O2"]
+  },
+  "leadFree": {
+    "tested": false,
+    "note": {
+      "en": "Calculated, not yet test-fired. A lead-free opaque white maiolica-style glaze derived from the historic Puebla white glaze analysis by handing lead's flux share to soda, lime, and boron for cone 04–02 (about 1060 °C) in oxidation, opacified with 3.5% tin oxide. Fire test tiles and verify crazing and food safety before use.",
+      "de": "Berechnet, noch nicht probegebrannt. Eine bleifreie, opake weiße Majolikaglasur auf Basis der historischen Analyse aus Puebla, bei der der Flussmittelanteil des Bleis für Kegel 04–02 (etwa 1060 °C, Oxidation) auf Natrium, Calcium und Bor übertragen und mit 3,5 % Zinnoxid getrübt wurde. Vor Gebrauch Probekacheln brennen sowie Haarrissfreiheit und Lebensmittelsicherheit prüfen.",
+      "es-419": "Calculado, aún no probado en horno. Un vidriado blanco opaco estilo mayólica sin plomo derivado del análisis histórico de Puebla, transfiriendo la fracción fundente del plomo a sodio, calcio y boro para cono 04–02 (alrededor de 1060 °C) en oxidación, opacificado con 3.5 % de óxido de estaño. Cueza placas de prueba y verifique el craquelado y la seguridad alimentaria antes de usarlo.",
+      "es": "Calculado, aún no probado en horno. Un vidriado blanco opaco tipo mayólica sin plomo derivado del análisis histórico de Puebla, transfiriendo la fracción fundente del plomo a sodio, calcio y boro para cono 04–02 (unos 1060 °C) en oxidación, opacificado con un 3,5 % de óxido de estaño. Cueza plaquetas de prueba y verifique el cuarteo y la seguridad alimentaria antes de usarlo."
+    },
+    "celsius": 1060,
+    "additives": [
+      {
+        "material": "Tin oxide",
+        "amount": 3.5
+      }
+    ],
+    "prefer": ["Ferro Frit 3110", "Ferro Frit 3124", "Ferro Frit 3134", "Silica", "EPK Kaolin", "Whiting"]
+  },
+  "sources": [
+    {
+      "id": "P1",
+      "citation": "Padilla, R., Schalm, O., Janssens, K., Arrazcaeta, R., and Van Espen, P., \"Microanalytical Characterization of Surface Decoration in Majolica Pottery\", Analytica Chimica Acta 535, 2005, pp. 201–211.",
+      "url": "https://doi.org/10.1016/j.aca.2004.11.082",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "O2",
+      "citation": "Orsilli, Jacopo, AR-XRF Techniques for the Analysis of Cultural Heritage Layered Samples, PhD thesis, University of Milano-Bicocca, 2023 (tabulating Padilla et al. 2005 Puebla white glaze wt%).",
+      "url": "https://hdl.handle.net/10281/401493",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "I1",
+      "citation": "Iñañez, Javier G., Marisol Madrid-Fernández, Judit Molera, Ronald J. Speakman, and Trinitat Pradell, \"Potters and pigments: Preliminary technological assessment of pigment recipes of American majolica by synchrotron radiation micro-X-ray diffraction (Sr-µXRD)\", Journal of Archaeological Science 40(2), February 2013, pp. 1408–1415.",
+      "url": "https://doi.org/10.1016/j.jas.2012.09.015",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "O1",
+      "citation": "Olin, Jacqueline S. and M. James Blackman, \"Compositional Classification of Mexican Majolica Ceramics of the Spanish Colonial Period\", in Archaeological Chemistry IV, ACS Symposium Series 386, Washington, D.C., 1989, pp. 87–112.",
+      "url": "https://doi.org/10.1021/bk-1989-0386.ch006",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "openQuestions": ["The lead-free version has not been test-fired by Glazecalc (leadFree.tested is false)."],
+  "guides": ["/guides/safe-mixing", "/guides/firing"]
+}

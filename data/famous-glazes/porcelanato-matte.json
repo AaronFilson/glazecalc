@@ -1,0 +1,91 @@
+{
+  "slug": "porcelanato-matte",
+  "published": true,
+  "names": {
+    "en": "Brazilian Porcelain Tile Satin Matte (VMG 205)",
+    "de": "Brasilianische Feinsteinzeug-Mattglasur (VMG 205)",
+    "pt-BR": "Esmalte Mate para Grês Porcelanato (VMG 205)"
+  },
+  "native": {
+    "name": "Esmalte Mate para Porcelanato",
+    "lang": "pt-BR"
+  },
+  "origin": {
+    "en": "Santa Catarina and São Paulo (Criciúma / Santa Gertrudes ceramic clusters), Brazil",
+    "de": "Santa Catarina und São Paulo (Keramikcluster Criciúma / Santa Gertrudes), Brasilien",
+    "pt-BR": "Polos cerâmicos de Santa Catarina e São Paulo (Criciúma / Santa Gertrudes), Brasil"
+  },
+  "period": {
+    "en": "Late 20th century to present (modern Brazilian single-fired porcelanato, following colonial Luso-Brazilian azulejo tradition)",
+    "de": "Spätes 20. Jahrhundert bis heute (modernes brasilianisches Einbrand-Feinsteinzeug nach kolonialer luso-brasilianischer Azulejo-Tradition)",
+    "pt-BR": "Final do século XX ao presente (porcelanato esmaltado de monoqueima industrial no Brasil, sucedendo a tradição colonial dos azulejos luso-brasileiros)"
+  },
+  "summary": {
+    "en": "A lead-free, zirconia-free high-calcium alumina-zinc satin-matte glaze formulated for fast single-fired polished porcelain stoneware (grês porcelanato, VMG 205 in Oliveira & Labrincha 2018). Applied thinly over engobe and inkjet decoration, it melts without zircon opacification at 1180–1220 °C into a stain- and acid-resistant glaze ready for lapato polishing. While Brazil's historic architectural ceramics centered on imported tin-glazed Portuguese azulejos (such as São Luís do Maranhão), modern Brazil is one of the world's largest producers of glazed porcelain stoneware tiles.",
+    "de": "Eine bleifreie, zirkonfreie calcium- und aluminiumreiche Zink-Satinmattglasur für schnell gebranntes, polierfähiges Feinsteinzeug (VMG 205 nach Oliveira & Labrincha 2018). Dünn über Engobe und Digitaldruck aufgetragen, schmilzt sie ohne Zirkontrübung bei 1180–1220 °C zu einer flecken- und säurebeständigen Glasur. Während Brasiliens historisches Keramikerbe von importierten portugiesischen Azulejos (z. B. São Luís do Maranhão) geprägt ist, zählt das Land heute zu den weltweit größten Herstellern glasierter Feinsteinzeugfliesen.",
+    "pt-BR": "Esmalte acetinado-mate livre de chumbo e zircônio, rico em cálcio, alumina e zinco, desenvolvido para grês porcelanato polido em queima rápida (VMG 205 em Oliveira & Labrincha, 2018). Aplicado sobre engobe e impressão digital antes da queima a 1180–1220 °C, forma camada vítrea resistente a manchas e ataque químico, adequada ao polimento superficial (lapato). Enquanto a herança histórica brasileira destacou os azulejos portugueses coloniais (como em São Luís do Maranhão), a indústria nacional consolidou o porcelanato esmaltado como carro-chefe."
+  },
+  "safety": {
+    "en": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos from Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural wares. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+    "de": "Moderne brasilianische Porcelanato-Glasuren wie VMG 205 sind vollständig blei- und cadmiumfrei und erfüllen ISO 10545-13 Klasse GLA–GHA für Säure- und Laugenbeständigkeit. Koloniale Architektur-Azulejos enthielten Blei-Zinn-Glasuren. Beim Abwiegen von Feldspat, Wollastonit, Kaolin und Zinkoxid Staubschutz tragen.",
+    "pt-BR": "Esmaltes industriais modernos de porcelanato como o VMG 205 são totalmente isentos de chumbo e cádmio, atingindo classe máxima GLA–GHA de resistência química (ISO 10545-13). Azulejos coloniais antigos empregavam vidrados de chumbo-estanho para revestimento arquitetônico. Use máscara contra poeira ao manusear feldspato, wollastonita, caulim e óxido de zinco secos."
+  },
+  "firing": {
+    "cone": "5–6",
+    "celsius": [1180, 1220],
+    "atmosphere": "oxidation",
+    "note": {
+      "en": "Fast industrial roller-kiln firing in oxidation at 1180–1220 °C (60–70 min cycle in Oliveira & Labrincha, 2018); compatible with Brazilian cone 5–6 stoneware bodies in oxidation.",
+      "de": "Schnellbrand im Rollenofen unter Oxidation bei 1180–1220 °C (60–70 min Zyklus bei Oliveira & Labrincha, 2018); geeignet für Steinzeug und Feinsteinzeug in Oxidation bei Kegel 5–6.",
+      "pt-BR": "Queima rápida em forno a rolos em atmosfera oxidante entre 1180 e 1220 °C (ciclo de 60–70 min em Oliveira & Labrincha, 2018), compatível com queimas oxidantes de grês em cone 5–6."
+    },
+    "sources": ["O1", "D1"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 48.25,
+      "Al2O3": 20.05,
+      "CaO": 19.83,
+      "ZnO": 4.63,
+      "Na2O": 2.53,
+      "K2O": 2.42,
+      "MgO": 1.98,
+      "Fe2O3": 0.22,
+      "TiO2": 0.08
+    },
+    "note": {
+      "en": "XRF oxide composition (wt%) of matte porcelain stoneware glaze VMG 205 (40% matte frit plus feldspar, wollastonite, alumina, and kaolin), renormalized on a calcined (LOI-free) basis from Oliveira & Labrincha (2018), Table 1 (raw XRF reported 8.6 wt% LOI). Brazilian tile studies also highlight domestic Minas Gerais lithium pegmatite in matte tile formulations (Coelho et al., 2016).",
+      "de": "RFA-Oxidzusammensetzung (Gew.-%) der matten Feinsteinzeugglasur VMG 205 (40 % Mattfritte plus Feldspat, Wollastonit, Tonerde und Kaolin), umgerechnet auf geglühte (glühverlustfreie) Basis nach Oliveira & Labrincha (2018), Tabelle 1 (8,6 % Glühverlust im Rohversatz).",
+      "pt-BR": "Composição química por FRX (% em massa) do esmalte mate VMG 205 para grês porcelanato (40% de frita mate mais feldspato, wollastonita, alumina e caulim), expressa em base calcinada livre de perda ao fogo (8,6%) a partir da Tabela 1 de Oliveira & Labrincha (2018)."
+    },
+    "sources": ["O1", "C1"]
+  },
+  "sources": [
+    {
+      "id": "O1",
+      "citation": "Oliveira H. J. C. and Labrincha J. A., 'Esmaltes Transparente e Mate para Grês Porcelanato Polido', Cerâmica Industrial 23(4), 2018, pp. 18–24 (Table 1, VMG 205).",
+      "url": "https://doi.org/10.4322/cerind.2018.024",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "C1",
+      "citation": "Coelho J. L., Lengler H. C. M., and Bragança S. R., 'Uso de resíduo do beneficiamento de um pegmatito com albita e espodumênio no desenvolvimento de fritas e esmaltes cerâmicos', Cerâmica 62, 2016, pp. 15–20.",
+      "url": "https://doi.org/10.1590/0366-69132016623611975",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "D1",
+      "citation": "Dal Bó M., Melchiades F. G., Boschi A. O., and Hotza D., 'Efeito das propriedades dos esmaltes e engobes sobre a curvatura de revestimentos cerâmicos', Cerâmica 58, 2012, pp. 118–125.",
+      "url": "https://doi.org/10.1590/S0366-69132012000100019",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "M1",
+      "citation": "Menezes L. R., Ewerton A. B., Garcia A. L., Dominici S. S., Fernandes F. R., Campos L. F. A., and Marinho L. C., 'The Flora of Azulejos in Maranhão, Brazil', Ethnobiology Letters 12(1), 2021, pp. 94–102.",
+      "url": "https://doi.org/10.14237/ebl.12.1.2021.1764",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "seger-porcelain",
+  "published": true,
+  "names": {
+    "en": "Seger Porcelain Glaze",
+    "de": "Seger-Porzellanglasur"
+  },
+  "native": {
+    "name": "Seger-Porzellanglasur",
+    "lang": "de"
+  },
+  "origin": {
+    "en": "Royal Porcelain Manufactory (KPM), Berlin, Germany",
+    "de": "Königliche Porzellan-Manufaktur (KPM), Berlin, Deutschland"
+  },
+  "period": {
+    "en": "Late 19th century (Hermann August Seger, 1878–1893)",
+    "de": "Spätes 19. Jahrhundert (Hermann August Seger, 1878–1893)"
+  },
+  "summary": {
+    "en": "The classical German hard-paste porcelain glaze formulated by chemist Hermann August Seger at the Royal Porcelain Manufactory in Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Balancing potash feldspar, chalk, kaolin, and quartz, it became the foundational reference glaze for the Seger Unity Molecular Formula and European cone 9–10 porcelain.",
+    "de": "Die klassische deutsche Hartporzellanglasur, entwickelt vom Chemiker Hermann August Seger an der Königlichen Porzellan-Manufaktur Berlin (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Aus Kalifeldspat, Kalkspat, Zettlitzer Kaolin und Quarz aufgebaut, wurde sie zur Referenzglasur der Seger-Einheitsformel und des europäischen Kegel-9–10-Porzellans."
+  },
+  "safety": {
+    "en": "Lead-free glaze. Feldspar, quartz silica, and kaolin contain respirable crystalline silica; mix wet and wear a fitted particulate respirator when weighing dry powders.",
+    "de": "Bleifreie Glasur. Feldspat, Quarzmehl und Kaolin enthalten lungengängigen kristallinen Quarzstaub; nass anmischen und beim Abwiegen trockener Pulver eine Feinstaubmaske tragen."
+  },
+  "firing": {
+    "cone": "9–10",
+    "celsius": [1280, 1300],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "Fired to Seger cone 9–10 (about 1280–1300 °C) in reduction or oxidation to mature into a clear, hard, chemically resistant porcelain glaze; higher firing temperatures increase silica and alumina ratios.",
+      "de": "Gebrannt bei Seger-Kegel 9–10 (etwa 1280–1300 °C) in Reduktion oder Oxidation zu einer klaren, harten und säurebeständigen Porzellanglasur; höhere Brenntemperaturen erfordern entsprechend höhere Quarz- und Tonerdeanteile."
+    },
+    "sources": ["S1", "D1", "D2"]
+  },
+  "recipe": {
+    "lines": [
+      { "material": "Kalifeldspat (Bodmer 537)", "amount": 42.1 },
+      { "material": "Silica", "amount": 27.2 },
+      { "material": "Whiting", "amount": 17.7 },
+      { "material": "Zettlitz Kaolin (Sedlec Ia)", "amount": 13.0 }
+    ],
+    "additives": [],
+    "tested": false,
+    "note": {
+      "en": "Stoichiometric batch derived from Seger's 0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2 porcelain formula (42.1% potash feldspar, 27.2% quartz silica, 17.7% whiting, 13.0% Zettlitz kaolin).",
+      "de": "Stöchiometrischer Versatz aus Segers Porzellanformel 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1 % Kalifeldspat, 27,2 % Quarz, 17,7 % Kreide/Kalkspat, 13,0 % Zettlitzer Kaolin)."
+    },
+    "sources": ["S1", "D1", "D2"]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Seger, Hermann August, The Collected Writings of Hermann August Seger (prepared from the records of the Royal Porcelain Factory at Berlin by H. Hecht and E. Cramer), American Ceramic Society / Chemical Publishing Co., 1902 (reprint ISBN 978-1437335859).",
+      "url": "https://archive.org/details/gri_33125001394697/mode/2up",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "D1",
+      "citation": "Digitalfire Reference Library, \"Seger Unity Formula\" (glossary).",
+      "url": "https://digitalfire.com/dictionary/seger+unity+formula",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "D2",
+      "citation": "Digitalfire Reference Library, \"Zettlitzer Kaolin\" (historical benchmark kaolin datasheet).",
+      "url": "https://digitalfire.com/material/zettlitzer+kaolin",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "openQuestions": ["The recipe has not been test-fired by Glazecalc (recipe.tested is false)."],
+  "guides": ["/guides/firing", "/guides/glazing-basics"]
+}

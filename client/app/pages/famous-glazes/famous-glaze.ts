@@ -39,7 +39,10 @@ export function localVersion(glaze: FamousGlaze, library: string): LocalVersion 
   if (!version) return null;
   return {
     materials: version.lines.map(([name, amount]) => ({ name, amount })),
-    additives: (glaze.lead ? (glaze.leadFree?.additives ?? []) : (glaze.recipe?.additives ?? [])).map(asAdditive),
+    additives: (glaze.lead
+      ? (glaze.leadFree?.additives ?? [])
+      : (glaze.recipe?.additives ?? glaze.analysis?.additives ?? [])
+    ).map(asAdditive),
     verdict: version.verdict
   };
 }

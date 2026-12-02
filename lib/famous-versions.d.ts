@@ -8,7 +8,10 @@ export interface ResolvedGlaze {
   slug: string;
   lead: boolean;
   recipe: { lines: Array<{ record: MaterialRecord; amount: number }> } | null;
-  analysis: { oxides: Record<string, number> } | null;
+  analysis: {
+    oxides: Record<string, number>;
+    additives?: Array<{ record: { fields?: Array<{ name: string }> } }>;
+  } | null;
   leadFree: {
     celsius: number;
     additives: Array<{ record: { fields?: Array<{ name: string }> } }>;
@@ -28,7 +31,7 @@ export const VERSION_REGIONS: readonly string[];
 /** The standard materials as the app's bundle has them, in the order of lib/catalog/data/materials.ndjson. */
 export function standardMaterials(): MaterialRecord[];
 
-/** The unity formula a version aims at: the native recipe's, or a lead glaze's lead-free target; null with none. */
+/** The unity formula a version aims at: the native recipe's, a non-lead analysis's base, or a lead glaze's lead-free target; null with none. */
 export function targetUnity(glaze: ResolvedGlaze): Record<string, number> | null;
 
 /** The materials a version may use: a region's base materials ('US' to 'JP'), or for '' a lead-free version's own. */

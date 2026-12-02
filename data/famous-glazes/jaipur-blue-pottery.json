@@ -1,0 +1,94 @@
+{
+  "slug": "jaipur-blue-pottery",
+  "published": true,
+  "names": {
+    "en": "Jaipur Blue Pottery",
+    "de": "Jaipur Blue Pottery",
+    "hi": "जयपुर ब्लू पॉटरी"
+  },
+  "native": {
+    "name": "जयपुर की नीली पॉटरी",
+    "lang": "hi"
+  },
+  "origin": {
+    "en": "Jaipur, Rajasthan, India",
+    "de": "Jaipur, Rajasthan, Indien",
+    "hi": "जयपुर, राजस्थान, भारत"
+  },
+  "period": {
+    "en": "19th century (Sawai Ram Singh II patronage) through mid-20th-century revival and modern Geographical Indication craft",
+    "de": "19. Jahrhundert (unter Sawai Ram Singh II.) über die Wiederbelebung Mitte des 20. Jahrhunderts bis zum heutigen Kunsthandwerk mit geschützter geografischer Angabe",
+    "hi": "19वीं सदी (सवाई राम सिंह द्वितीय के संरक्षण) से 20वीं सदी के मध्य के पुनरुद्धार और आधुनिक भौगोलिक संकेतक शिल्प तक"
+  },
+  "summary": {
+    "en": "The low-fired, clay-free quartz-frit ware of Jaipur, painted in cobalt blue and copper turquoise beneath a clear fritted borosilicate glaze. Historically, traditional Jaipur glazes often incorporated raw lead oxide (PbO), which CSIR-CGCRI and national craft institutes later replaced with lead-free borax, boric acid, potassium nitrate, zinc oxide, and powdered soda-lime glass frits.",
+    "de": "Die niedrig gebrannte, tonfreie Quarz-Frittenware aus Jaipur, bemalt in Kobaltblau und Kupfertürkis unter einer klaren gefritteten Borosilikatglasur. Historisch enthielten traditionelle Jaipur-Glasuren häufig rohes Bleioxid (PbO), das das CSIR-CGCRI und indische Designinstitute später durch bleifreie Fritten aus Borax, Borsäure, Kaliumnitrat, Zinkoxid und gemahlenem Kalk-Natron-Glas ersetzten.",
+    "hi": "जयपुर की कम तापमान पर पकने वाली, बिना मिट्टी की क्वार्ट्ज-फ़्रिट पॉटरी, जिस पर कोबाल्ट नीले और तांबे के फ़िरोज़ी रंगों की चित्रकारी के ऊपर पारदर्शी बोरोसिलिकेट ग्लेज़ चढ़ाई जाती है। ऐतिहासिक रूप से पारंपरिक जयपुर ग्लेज़ में कच्चे सीसा ऑक्साइड (PbO) का उपयोग होता था, जिसे बाद में CSIR-CGCRI और राष्ट्रीय शिल्प संस्थानों ने बोरेक्स, बोरिक एसिड, पोटैशियम नाइट्रेट, जिंक ऑक्साइड और पिसे सोडा-लाइम कांच के सीसा-रहित फ़्रिट से बदल दिया।"
+  },
+  "safety": {
+    "en": "Pre-reform traditional Jaipur glazes contained toxic lead oxide (PbO) and are unsafe for food or drink; use only verified lead-free formulations on utilitarian ware, and leach-test copper- or cobalt-decorated pieces before food contact. Borax, boric acid, and potassium nitrate (Niter) are water-soluble and traditionally pre-melted into a quenched glass frit before grinding; wear eye protection, gloves, and a respirator against silica and borate dust.",
+    "de": "Traditionelle Jaipur-Glasuren vor der Umstellung enthielten giftiges Bleioxid (PbO) und sind für Lebensmittel oder Getränke ungeeignet; für Gebrauchsgeschirr dürfen nur geprüfte bleifreie Rezepturen verwendet werden, und mit Kupfer oder Kobalt dekorierte Stücke sollten vor dem Lebensmittelkontakt auf Auslaugung getestet werden. Borax, Borsäure und Kaliumnitrat (Salpeter) sind wasserlöslich und werden traditionell vor dem Mahlen zu einer abgeschreckten Glasfritte geschmolzen; beim Umgang mit Quarz- und Boratstaub Augenschutz, Handschuhe und eine Atemschutzmaske tragen.",
+    "hi": "सुधार से पहले की पारंपरिक जयपुर ग्लेज़ में विषैला सीसा ऑक्साइड (PbO) होता था और यह भोजन या पेय के लिए असुरक्षित है; उपयोगी बर्तनों पर केवल प्रमाणित सीसा-रहित ग्लेज़ का उपयोग करें और तांबे या कोबाल्ट वाले बर्तनों का भोजन संपर्क से पहले अम्ल-लीच परीक्षण करें। बोरेक्स, बोरिक एसिड और पोटैशियम नाइट्रेट पानी में घुलनशील हैं और पारंपरिक रूप से पीसने से पहले इन्हें पिघलाकर पानी में बुझाकर फ़्रिट बनाया जाता है; सिलिका और बोरेट की धूल से बचने के लिए सुरक्षा चश्मा, दस्ताने और रेस्पिरेटर पहनें।"
+  },
+  "firing": {
+    "cone": "015–012",
+    "celsius": [800, 850],
+    "atmosphere": "oxidation",
+    "note": {
+      "en": "Single-fired in oxidation around 800–850 °C over a clay-free quartz, powdered glass, Multani mitti, katira gum, and saaji body dough.",
+      "de": "Einmalbrand in Oxidation bei etwa 800–850 °C über einer tonfreien Masse aus Quarz, Glaspulver, Multani mitti, Tragantgummi und Saaji-Soda.",
+      "hi": "मिट्टी-रहित क्वार्ट्ज, पिसे कांच, मुल्तानी मिट्टी, कतीरा गोंद और साजी से बने ढांचे पर लगभग 800–850 °C में ऑक्सीकरण वातावरण में एक बार पकाया जाता है।"
+    },
+    "sources": ["D1", "CG1"]
+  },
+  "recipe": {
+    "lines": [
+      { "material": "Jaipur Soda-Lime Glass Cullet (Powdered Glass)", "amount": 21 },
+      { "material": "Borax", "amount": 17 },
+      { "material": "Boric Acid", "amount": 7 },
+      { "material": "Niter", "amount": 2 },
+      { "material": "Zinc Oxide", "amount": 1 }
+    ],
+    "tested": false,
+    "note": {
+      "en": "Lead-free Jaipur glaze-frit batch documented by Baral et al. (D'Source / NID): 21 kg powdered glass, 17 kg borax, 7 kg boric acid, 2 kg potassium nitrate (Niter), and 1 kg zinc oxide. In Jaipur workshop practice these ingredients are melted in a crucible, quenched in cold water into frit splinters, and ground into a slurry with wheat flour (maida) binder rather than applied raw, because borax, boric acid, and potassium nitrate are water-soluble. Calculated, not yet test-fired; fire test tiles before using.",
+      "de": "Bleifreier Jaipur-Glasurfritten-Versatz nach Baral et al. (D'Source / NID): 21 kg Glaspulver, 17 kg Borax, 7 kg Borsäure, 2 kg Kaliumnitrat (Salpeter) und 1 kg Zinkoxid. In Jaipur werden diese Rohstoffe im Tiegel geschmolzen, in kaltem Wasser abgeschreckt und mit Weizenmehlkleister (Maida) vermahlen statt roh aufgetragen, da Borax, Borsäure und Kaliumnitrat wasserlöslich sind. Berechnet, noch nicht probegebrannt; vor Verwendung Probekacheln brennen.",
+      "hi": "बाराल एवं अन्य (D'Source / NID) द्वारा प्रलेखित सीसा-रहित जयपुर ग्लेज़-फ़्रिट मिश्रण: 21 किग्रा पिसा कांच, 17 किग्रा बोरेक्स, 7 किग्रा बोरिक एसिड, 2 किग्रा पोटैशियम नाइट्रेट और 1 किग्रा जिंक ऑक्साइड। जयपुर की कार्यशाला परंपरा में इन्हें कच्चा लगाने के बजाय भट्ठी में पिघलाकर ठंडे पानी में बुझाया जाता है और मैदा के घोल के साथ पीसा जाता है क्योंकि बोरेक्स, बोरिक एसिड और नाइट्रेट पानी में घुलनशील हैं। यह गणना पर आधारित है, अभी परीक्षण-पकाया नहीं गया है; उपयोग से पहले टेस्ट टाइल पकाएं।"
+    },
+    "sources": ["D1", "CG1", "DF1"]
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "citation": "Baral B., Divyadarshan C. S., Sandhya B., 'Blue Pottery – Jaipur, Rajasthan', D'Source (IIT Bombay / NID Bengaluru).",
+      "url": "https://www.dsource.in/resource/blue-pottery-jaipur-rajasthan/tools-and-raw-materials",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "CG1",
+      "citation": "CSIR–Central Glass and Ceramic Research Institute (CGCRI), 'CGCRI Gives New Life to Jaipur Blue Pottery—A Success Story', Transactions of the Indian Ceramic Society (2003).",
+      "url": "https://doi.org/10.1080/0371750X.2003.11012102",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "C1",
+      "citation": "Connolly M., 'Clay Culture: Jaipur Blue Pottery', Ceramics Monthly / Ceramic Arts Network.",
+      "url": "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/clay-culture-jaipur-blue-pottery",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "GI1",
+      "citation": "Geographical Indications Registry (Government of India), 'Blue Pottery of Jaipur', GI Application No. 66.",
+      "url": "https://ipindiaservices.gov.in/girappl/ApplicationDetails.aspx?ID=66",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "DF1",
+      "citation": "Digitalfire Reference Library, 'Glass Cullet' (typical soda-lime glass cullet oxide analysis).",
+      "url": "https://digitalfire.com/material/glass+cullet",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/safe-mixing", "/guides/firing"]
+}

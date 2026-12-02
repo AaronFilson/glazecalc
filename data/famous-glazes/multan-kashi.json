@@ -1,0 +1,118 @@
+{
+  "slug": "multan-kashi",
+  "published": true,
+  "history": true,
+  "names": {
+    "en": "Multan Kashi",
+    "de": "Multan-Kashi",
+    "ur": "ملتان کاشی"
+  },
+  "native": {
+    "name": "کاشی کاری",
+    "lang": "ur"
+  },
+  "origin": {
+    "en": "Multan (Punjab), Lahore (Shahdara), and Makli / Hala (Sindh), Pakistan",
+    "de": "Multan (Punjab), Lahore (Shahdara) und Makli / Hala (Sindh), Pakistan",
+    "ur": "ملتان (پنجاب)، لاہور (شاہدرہ) اور مکلی / ہالا (سندھ)، پاکستان"
+  },
+  "period": {
+    "en": "Sultanate and Mughal periods (about 15th–17th centuries) to living kashigari craft",
+    "de": "Sultanats- und Mogulzeit (etwa 15.–17. Jahrhundert) bis zum lebendigen Kashigari-Handwerk",
+    "ur": "سلطنت اور مغل دور (تقریباً پندرہویں تا سترہویں صدی) سے آج کی زندہ کاشی کاری روایت تک"
+  },
+  "summary": {
+    "en": "The bright cobalt-blue, turquoise, green, and yellow glazed architectural tilework and pottery of Multan, Lahore, and Sindh (kashigari). While many Mughal blue and turquoise tiles used soda-rich plant-ash (khar/sajji) silica glazes over stonepaste or clay bodies, green and yellow architectural glazes (such as Shahdara sample S45G) and traditional Multan and Hala pottery frits incorporated lead oxide (PbO). Because lead-bearing glazes occur across this tradition, it is documented here as history only, alongside a calculated lead-free soda-boron version.",
+    "de": "Die leuchtend kobaltblauen, türkisen, grünen und gelben glasierten Baukeramikfliesen und Gefäße aus Multan, Lahore und Sindh (Kashigari). Während viele blaue und türkise Mogul-Fliesen Pflanzenasche-Natron-Silikatglasuren verwendeten, enthielten grüne und gelbe Architekturglasuren (wie Probe S45G aus Shahdara) sowie traditionelle Töpferfritten aus Multan und Hala Bleioxid (PbO). Daher wird diese Glasur hier nur historisch dokumentiert, ergänzt um eine berechnete bleifreie Natron-Bor-Variante.",
+    "ur": "ملتان، لاہور اور سندھ کی چمکدار نیلی، فیروزی، سبز اور زرد چمک والی کاشی ٹائلیں اور برتن۔ اگرچہ مغل دور کی کئی نیلی اور فیروزی ٹائلیں پودوں کی کھار اور سیلیکا پر مبنی تھیں، لیکن سبز اور زرد عمارتی گلیز (جیسے شاہدرہ کا نمونہ S45G) اور ملتان و ہالا کے روایتی برتنوں کے فرٹ میں سیسے کا آکسائیڈ (PbO) شامل ہوتا تھا۔ سیسے کے استعمال کی وجہ سے اسے یہاں صرف تاریخی ریکارڈ کے طور پر پیش کیا گیا ہے، جس کے ساتھ سیسہ سے پاک متبادل نسخہ بھی دیا گیا ہے۔"
+  },
+  "safety": {
+    "en": "Historic Multan and Hala kashigari pottery frits and Mughal green and yellow tile glazes contained toxic lead oxide (PbO). Glazecalc provides no lead recipe to mix. Raw lead compounds are poisonous to handle, breathe, and fire, and lead glazes can leach into food or drink; use only verified lead-free formulations and leach-test copper-bearing glazes before food contact.",
+    "de": "Historische Kashigari-Töpferfritten aus Multan und Hala sowie grüne und gelbe Mogul-Fliesenglasuren enthielten giftiges Bleioxid (PbO). Glazecalc stellt kein Bleirezept zum Anmischen bereit. Rohe Bleiverbindungen sind beim Verarbeiten, Einatmen und Brennen giftig, und Bleiglasuren können in Speisen und Getränke auslaugen; verwenden Sie nur geprüfte bleifreie Glasuren und prüfen Sie kupferhaltige Glasuren vor Lebensmittelkontakt auf Auslaugung.",
+    "ur": "تاریخی ملتان اور ہالا کاشی کاری کے فرٹ اور مغل دور کی سبز و زرد ٹائل گلیز میں زہریلا سیسہ آکسائیڈ (PbO) شامل ہوتا تھا۔ گلیزکیلک سیسے والا کوئی نسخہ تیار کرنے کے لیے فراہم نہیں کرتا۔ کچا سیسہ چھونے، سانس میں جانے اور پکانے میں زہریلا ہے اور خوراک یا مشروبات میں رس سکتا ہے؛ برتنوں کے لیے صرف سیسہ سے پاک گلیز استعمال کریں اور تانبے والی گلیز کا خوراکی استعمال سے پہلے لیچ ٹیسٹ ضرور کریں۔"
+  },
+  "firing": {
+    "celsius": [850, 1050],
+    "atmosphere": "oxidation",
+    "note": {
+      "en": "Traditional Multan kashigari biscuit firing runs around 800–850 °C, with traditional glaze kilns firing in oxidation around 850–1050 °C.",
+      "de": "Der traditionelle Schrühbrand in Multan liegt bei etwa 800–850 °C, während traditionelle Glasurbrände in Oxidation bei etwa 850–1050 °C erfolgen.",
+      "ur": "روایتی ملتان کاشی کاری میں بسکٹ پکائی تقریباً 800–850 °C پر اور گلیز کی پکائی آکسیڈیشن ماحول میں 850–1050 °C کے لگ بھگ کی جاتی ہے۔"
+    },
+    "sources": ["R1", "I1"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 53.26,
+      "PbO": 12.73,
+      "Na2O": 12.27,
+      "K2O": 2.47,
+      "CuO": 2.37,
+      "SnO2": 2.32,
+      "CaO": 2.27,
+      "MgO": 2.17,
+      "Al2O3": 1.98,
+      "ZnO": 0.32,
+      "FeO": 0.31,
+      "CoO": 0.07
+    },
+    "note": {
+      "en": "Electron microprobe (EPMA) analysis (wt%) of 17th-century Mughal green tile glaze sample S45G from the Shahdara Complex (Tomb of Jahangir, Lahore), published by Gulzar et al. (2013), Table 1 (total 92.54 wt%, plus 0.27 wt% SO3 not included in glaze oxide totals).",
+      "de": "Elektronenmikrosonden-Analyse (EPMA, Gew.-%) der grünen Mogul-Fliesenglasur Probe S45G aus dem 17. Jahrhundert vom Shahdara-Komplex (Jahangir-Mausoleum, Lahore), veröffentlicht von Gulzar et al. (2013), Tabelle 1 (Summe 92,54 Gew.-%, zuzüglich 0,27 Gew.-% SO3).",
+      "ur": "سترہویں صدی کے شاہدرہ کمپلیکس (مقبرہ جہانگیر، لاہور) کی سبز مغل ٹائل گلیز کے نمونے S45G کا الیکٹران مائیکروپروب (EPMA) تجزیہ (فیصد وزن، کل 92.54 فیصد بشمول 0.27 فیصد SO3 علیحدہ نوٹ)، گلزار اور ساتھیوں (2013) کے جدول 1 سے۔"
+    },
+    "sources": ["G1", "GR1"]
+  },
+  "leadFree": {
+    "tested": false,
+    "note": {
+      "en": "A lead-free, high-alkali soda-boron glaze in the Multan Kashi style, replacing the historic lead flux with soda, alkaline, and boron frits plus dolomite for cone 06–04 (about 1000 °C) in oxidation, with copper oxide, tin oxide, and cobalt oxide. Calculated, not yet test-fired; fire test tiles before using.",
+      "de": "Eine bleifreie, alkalireiche Natron-Bor-Glasur im Multan-Kashi-Stil, bei der das historische Blei-Flussmittel durch Natron-, Alkali- und Borfritten sowie Dolomit für Kegel 06–04 (etwa 1000 °C) in Oxidation ersetzt wird, mit Kupferoxid, Zinnoxid und Kobaltoxid. Berechnet, noch nicht probegebrannt; vor Verwendung Probekacheln brennen.",
+      "ur": "ملتان کاشی انداز میں سیسہ سے پاک، سوڈا-بورون پر مبنی متبادل گلیز، جس میں تاریخی سیسے کے بجائے سوڈا، الکلائن اور بورون فرٹ کے ساتھ ڈولومائٹ استعمال کیا گیا ہے (تقریباً 1000 °C آکسیڈیشن، کاپر آکسائیڈ، ٹن آکسائیڈ اور کوبالٹ آکسائیڈ کے ساتھ)۔ یہ صرف حسابی نسخہ ہے، ابھی آزمایا نہیں گیا؛ استعمال سے پہلے ٹیسٹ ٹائلیں پکائیں۔"
+    },
+    "celsius": 1000,
+    "additives": [
+      { "material": "Copper oxide", "amount": 2.4 },
+      { "material": "Tin oxide", "amount": 2.3 },
+      { "material": "Cobalt Oxide", "amount": 0.1 }
+    ],
+    "prefer": [
+      "Ferro Frit 3110",
+      "Standard Alkaline Frit (Potterycrafts P2961)",
+      "Ferro Frit 3124",
+      "Ulexite (Etimine)",
+      "Nepheline Syenite (typical)",
+      "Dolomite",
+      "Alumina Hydrate",
+      "Silica"
+    ]
+  },
+  "sources": [
+    {
+      "id": "G1",
+      "citation": "Gulzar S., Wörle M., Burg J.-P., Chaudhry M. N., Joseph E., and Reusser E., 'Characterization of 17th century Mughal tile glazes from Shahdara complex, Lahore-Pakistan', Journal of Cultural Heritage 14(2), 2013, pp. 174–179.",
+      "url": "https://doi.org/10.1016/j.culher.2012.11.003",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "GR1",
+      "citation": "Gill M. S. and Rehren Th., 'An analytical evaluation of historic glazed tiles from Makli and Lahore, Pakistan', Journal of Archaeological Science: Reports 16, 2017.",
+      "url": "https://doi.org/10.1016/j.jasrep.2017.10.011",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "R1",
+      "citation": "Rye O. S. and Evans C., Traditional Pottery Techniques of Pakistan: Field and Laboratory Studies, Smithsonian Contributions to Anthropology No. 21, Smithsonian Institution Press, Washington, D.C., 1976.",
+      "url": "https://www.semanticscholar.org/paper/Traditional-pottery-techniques-of-Pakistan-%3A-field-Rye-Evans/c1f5238ff73c241c6439397e0f7a22d097e697ee",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "I1",
+      "citation": "Imtiaz S., Arif S., Nawaz A., and Shah S. A. R., 'Conservation of Socio-Religious Historic Buildings: A Case Study of Shah Yousuf Gardez Shrine', Buildings 14(7), 2102, 2024.",
+      "url": "https://www.mdpi.com/2075-5309/14/7/2102",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/safe-mixing", "/guides/firing"]
+}

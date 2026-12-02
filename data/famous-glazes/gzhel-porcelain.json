@@ -1,0 +1,83 @@
+{
+  "slug": "gzhel-porcelain",
+  "published": true,
+  "names": {
+    "en": "Gzhel Porcelain Glaze",
+    "de": "Gschel-Porzellanglasur",
+    "ru": "Гжельская фарфоровая глазурь"
+  },
+  "native": {
+    "name": "Гжельская глазурь (МР)",
+    "lang": "ru"
+  },
+  "origin": {
+    "en": "Gzhel ceramic region, Ramensky District, Moscow Oblast, Russia",
+    "de": "Keramikregion Gschel, Rajon Ramenskoje, Oblast Moskau, Russland",
+    "ru": "Гжельский керамический промысел, Раменский район, Московская область, Россия"
+  },
+  "period": {
+    "en": "19th century to present (hard-paste blue-and-white Gzhel porcelain)",
+    "de": "19. Jahrhundert bis heute (weiß-blaues Gschel-Hartporzellan)",
+    "ru": "XIX век — настоящее время (гжельский твёрдый фарфор с подглазурной росписью кобальтом)"
+  },
+  "summary": {
+    "en": "A clear, high-temperature feldspathic aluminosilicate glaze applied over underglaze cobalt blue painting on hard-paste Gzhel porcelain. Fluxed by lime, magnesia, potash, and soda without lead, it matures with the porcelain body into a durable glassy surface.",
+    "de": "Eine klare Hochtemperatur-Feldspatglasur für Gschel-Hartporzellan über Kobalt-Unterglasurmalerei. Durch Calcium, Magnesium, Kalium und Natrium ohne Blei gefluxt, reift sie gemeinsam mit dem Porzellanscherben zu einer harten, glänzenden Glasoberfläche aus.",
+    "ru": "Прозрачная высокотемпературная полевошпатовая алюмосиликатная глазурь для гжельского твёрдого фарфора поверх подглазурной кобальтовой росписи. Бессвинцовое покрытие на основе кремнезёма, глинозёма, кальция, магния и щелочей спекается вместе с фарфоровым черепком."
+  },
+  "safety": {
+    "en": "The clear Gzhel porcelain glaze is lead-free. Raw quartz, feldspar, and kaolin dusts contain respirable crystalline silica; cobalt oxide underglaze pigments are toxic if inhaled as dust. Mix wet and wear respiratory protection.",
+    "de": "Die klare Gschel-Porzellanglasur ist bleifrei. Roher Quarz-, Feldspat- und Kaolinstaub enthält lungengängigen Quarz; Kobalt-Unterglasurpigmente sind beim Einatmen giftig. Nass verarbeiten und Atemschutz tragen.",
+    "ru": "Прозрачная гжельская глазурь не содержит свинца. Пыль кварца, полевого шпата и каолина содержит кристаллический кремнезём; кобальтовые подглазурные пигменты токсичны при вдыхании. Работайте с влажными суспензиями и используйте респиратор."
+  },
+  "firing": {
+    "celsius": [1250, 1380],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "High-temperature porcelain glost firing in reduction (about 1250–1380 °C); Neklyudova (2017) notes that reducing kiln conditions and trace Fe2O3 shift glaze tint toward greenish (-a*).",
+      "de": "Hochtemperatur-Porzellanglattbrand in Reduktion (ca. 1250–1380 °C); laut Nekljudowa (2017) verschieben reduzierende Brennbedingungen und Fe2O3-Spuren den Farbton ins Grünliche (-a*).",
+      "ru": "Высокотемпературный политой обжиг фарфора в восстановительной среде (около 1250–1380 °C); по данным Неклюдовой (2017), восстановительная атмосфера и следы Fe2O3 смещают оттенок глазури в зеленоватую область (-a*)."
+    },
+    "sources": ["N1", "N2"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 69.7,
+      "Al2O3": 13.9,
+      "CaO": 6.1,
+      "K2O": 4.5,
+      "MgO": 3.4,
+      "Na2O": 1.9,
+      "Fe2O3": 0.3,
+      "TiO2": 0.18
+    },
+    "note": {
+      "en": "Dry oxide composition (wt%) of Gzhel production porcelain glaze MP (ZAO Obyedinenie Gzhel) reported by T. L. Neklyudova (2017), Vestnik GGU No. 6.",
+      "de": "Oxidzusammensetzung (Gew.-% trocken) der Produktions-Porzellanglasur MP (ZAO Obyedinenie Gschel) nach T. L. Nekljudowa (2017), Vestnik GGU Nr. 6.",
+      "ru": "Химический состав на сухое вещество (мас. %) производственной фарфоровой глазури марки МР (ЗАО «Объединение Гжель») по Т. Л. Неклюдовой (2017), Вестник ГГУ № 6."
+    },
+    "sources": ["N1"]
+  },
+  "sources": [
+    {
+      "id": "N1",
+      "citation": "Неклюдова Т. Л., «Влияние условий обжига на цветовые характеристики глазури для фарфора», Вестник ГГУ № 6, 2017 (Glaze MP chemical composition).",
+      "url": "http://lp009.flfm.ru/vestnik_ggu",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "N2",
+      "citation": "Neklyudova, T. L. and Akent'ev, S. A., \"Decreasing pinhole defect formation probability on cobalt feldspar glazes for porcelain production\", Glass and Ceramics 68(3–4), 2011.",
+      "url": "https://doi.org/10.1007/s10717-011-9327-7",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "N3",
+      "citation": "Vlasov, A. S., Yugai, N. S., Loginov, V. M., and Neklyudova, T. L., \"Perfection of the technology of Gzhel porcelain\", Glass and Ceramics, 1996.",
+      "url": "https://link.springer.com/journal/10717",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/safe-mixing", "/guides/firing"]
+}

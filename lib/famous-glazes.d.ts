@@ -44,7 +44,12 @@ export interface FamousGlaze {
     note?: Prose;
     sources?: string[];
   };
-  analysis?: { oxides: Record<string, number>; note?: Prose; sources?: string[] };
+  analysis?: {
+    oxides: Record<string, number>;
+    additives?: Array<{ material: string; amount: number }>;
+    note?: Prose;
+    sources?: string[];
+  };
   leadFree?: {
     tested: boolean;
     note: Prose;
