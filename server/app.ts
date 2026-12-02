@@ -44,7 +44,7 @@ import {
   type PageText
 } from './lib/pages.ts';
 import { readPrerendered } from './lib/prerendered.ts';
-import { sendCompressed } from './lib/compress.ts';
+import { chooseEncoding, prepareCompressed, sendCompressed, sendPrepared, type PreparedBody } from './lib/compress.ts';
 import languages from '../lib/regions/languages.js';
 import materialSlugs from '../lib/material-slug.js';
 
@@ -240,27 +240,19 @@ app.use((req, res, next) => {
 
 // A copy that is not to be indexed (NOINDEX) serves no sitemap, and its
 // robots.txt turns every crawler away (server/lib/site.ts). The languages
-// and pages are fixed for the life of the process, so the sitemap index and
-// each language's sitemap (about 1 MB each) are built once for each site address.
-const sitemaps = new Map<string, string>();
-const compressedSitemaps = new Map<string, Buffer>();
-const compressedSitemap = (key: string, encoding: string, make: () => Buffer): Buffer => {
-  let body = compressedSitemaps.get(encoding + ' ' + key);
-  if (!body) {
-    body = make();
-    compressedSitemaps.set(encoding + ' ' + key, body);
-  }
-  return body;
-};
+// and pages are fixed for the life of the process, so only the compressed
+// bytes and ETag hash of each sitemap are kept (never the ~2 MB plain XML per
+// language, so crawling every language fits well inside the 256 MB heap).
+const sitemaps = new Map<string, PreparedBody>();
 const sendSitemap = (req: Request, res: Response, key: string, make: () => string) => {
-  let xml = sitemaps.get(key);
-  if (xml === undefined) {
-    xml = make();
-    sitemaps.set(key, xml);
+  let body = sitemaps.get(key);
+  if (!body) {
+    body = prepareCompressed(make(), chooseEncoding(req.get('Accept-Encoding')));
+    sitemaps.set(key, body);
   }
-  // Compressed once for each encoding too (server/lib/compress.ts), with an ETag for a 304.
+  // Precompressed for each encoding (server/lib/compress.ts), with an ETag for a 304.
   res.type('application/xml').set('Cache-Control', 'public, max-age=3600');
-  sendCompressed(req, res, xml, { etag: true, cached: (encoding, make) => compressedSitemap(key, encoding, make) });
+  sendPrepared(req, res, body);
 };
 app.get('/sitemap.xml', site.sitemapAllowed, (req, res) => {
   const url = site.siteUrl();

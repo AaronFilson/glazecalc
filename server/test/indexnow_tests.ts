@@ -13,6 +13,7 @@ import {
   isSitemapIndex,
   payload,
   ping,
+  shouldRecord,
   sitemapUrls
 } from '../../scripts/indexnow.mjs';
 import { sitemap, sitemapIndex, sitemapPath } from '../lib/pages.ts';
@@ -218,12 +219,32 @@ describe('IndexNow', function () {
     );
   });
 
-  it('checks out submodules in the deploy workflow indexnow job (lib/pages.js reads lib/catalog)', () => {
+  it('records a commit only when every batch was accepted or nothing live changed', () => {
+    expect(
+      shouldRecord(
+        'Sent 19490 addresses in 2 requests: IndexNow answered 200 (accepted), 202 (accepted; the key is still to be checked).'
+      )
+    ).to.equal(true);
+    expect(shouldRecord('Not sent: nothing a page shows changed from a to b.')).to.equal(true);
+    expect(shouldRecord('Not sent: nothing a live page shows changed from a to b.')).to.equal(true);
+    expect(shouldRecord('Not sent: https://glazecalcapp.com/sitemaps/lg.xml answered 502.')).to.equal(false);
+    expect(shouldRecord('Not sent: ECONNRESET.')).to.equal(false);
+    expect(shouldRecord('Sent 10 addresses: IndexNow answered 429 (too many requests).')).to.equal(false);
+    expect(
+      shouldRecord(
+        'Sent 19490 addresses in 2 requests: IndexNow answered 200 (accepted), 403 (the key was not found at its address).'
+      )
+    ).to.equal(false);
+  });
+
+  it('checks out submodules and guards cache saving in the deploy workflow indexnow job', () => {
     const workflow = fs.readFileSync(
       path.join(import.meta.dirname, '..', '..', '.github', 'workflows', 'deploy.yml'),
       'utf8'
     );
     const indexnowJob = workflow.slice(workflow.indexOf('\n  indexnow:\n'));
     expect(indexnowJob).to.match(/submodules:\s*true/);
+    expect(indexnowJob).to.match(/actions:\s*write/);
+    expect(indexnowJob).to.match(/if:\s*steps\.send\.outputs\.save\s*==\s*'true'/);
   });
 });
