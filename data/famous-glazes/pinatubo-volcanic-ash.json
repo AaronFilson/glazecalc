@@ -1,0 +1,76 @@
+{
+  "slug": "pinatubo-volcanic-ash",
+  "published": true,
+  "names": {
+    "en": "Mount Pinatubo Volcanic Ash Glaze",
+    "de": "Mount-Pinatubo-Vulkanascheglasur",
+    "fil": "Glaze mula sa Abong Bulkan ng Bundok Pinatubo"
+  },
+  "native": {
+    "name": "Pinatubo Volcanic Ash (Cone 10)",
+    "lang": "fil"
+  },
+  "origin": {
+    "en": "Central Luzon (Mount Pinatubo lahar region and Pampanga / Manila studio potteries), Philippines",
+    "de": "Zentral-Luzon (Lahar-Region des Mount Pinatubo und Werkstätten in Pampanga / Manila), Philippinen",
+    "fil": "Gitnang Luzon (rehiyon ng lahar ng Bundok Pinatubo at mga pagawaan ng seramika sa Pampanga at Maynila), Pilipinas"
+  },
+  "period": {
+    "en": "1991 to present (modern Philippine studio stoneware, following pre-colonial unglazed earthenware/burnay and maritime trade porcelain)",
+    "de": "1991 bis heute (zeitgenössische philippinische Studiokeramik nach unglasierten Irdenwaren und Handels-Porzellanen)",
+    "fil": "1991 hanggang kasalukuyan (makabagong stoneware ng Pilipinas kasunod ng tradisyonal na palayok, burnay, at porselanang pangkalakalan)"
+  },
+  "summary": {
+    "en": "While traditional Philippine village pottery (palayok earthenware and Ilocos burnay jars) is largely unglazed or salt/ash-flashed alongside centuries of imported Southeast Asian and Chinese trade ceramics, contemporary Filipino studio ceramicists pioneered high-fire stoneware glazes made directly from 1991 Mount Pinatubo dacitic volcanic ash and lahar. With roughly 61.9 wt% silica, 16.1 wt% alumina, natural alkali/earth fluxes, and 5.6 wt% iron oxide, 100% washed or sieved Pinatubo ash melts near Cone 10 into an iron-amber, olive-brown, or tenmoku stoneware glaze.",
+    "de": "Während die traditionelle dörfliche Keramik der Philippinen (Palayok-Irdenware und Burnay-Krüge) überwiegend unglasiert ist – neben importierten asiatischen Handelskeramiken –, entwickelten zeitgenössische philippinische Studiokeramiker Hochbrand-Steinzeugglasuren direkt aus dazitischer Vulkanasche und Lahar des Mount Pinatubo (1991). Mit rund 61,9 Gew.-% SiO2, 16,1 Gew.-% Al2O3, natürlichen Flussmitteln und 5,6 Gew.-% Fe2O3 schmilzt reine Pinatubo-Asche bei Kegel 10 zu einer bernstein- bis olivbraunen Eisenglasur.",
+    "fil": "Bagama't ang mga tradisyonal na palayok at burnay sa Pilipinas ay karaniwang walang glaze (bukod sa mga inaangkat na porselanang pangkalakalan), nilinang ng mga makabagong Filipino ceramic artist ang mataas-na-apoy na stoneware glaze gamit mismo ang abong bulkan at lahar mula sa pagsabog ng Bundok Pinatubo noong 1991. Taglay ang humigit-kumulang 61.9% silica, 16.1% alumina, likas na flux, at 5.6% iron oxide, natutunaw ang 100% abong Pinatubo sa Cone 10 tungo sa kulay amber, kayumanggi, at olive."
+  },
+  "safety": {
+    "en": "Lead-free high-fire volcanic ash glaze. Sieved and ground Mount Pinatubo volcanic ash contains fine respirable crystalline and vitreous silica dust; wear a particulate respirator, eye protection, and gloves when sieving or mixing raw ash slurries.",
+    "de": "Bleifreie Hochbrand-Vulkanascheglasur. Gesiebte und gemahlene Mount-Pinatubo-Vulkanasche enthält feinen lungengängigen Quarz- und Silikatstaub; beim Sieben und Anmischen Atemschutzmaske, Schutzbrille und Handschuhe tragen.",
+    "fil": "Walang lead (tingga) ang high-fire volcanic ash glaze na ito. Gayunpaman, ang tuyong abong bulkan ng Pinatubo ay nagtataglay ng pinong alikabok ng silica na mapanganib kung malalanghap; magsuot ng respirator, proteksyon sa mata, at guwantes kapag nagsasala o naghahalo ng tuyong abo."
+  },
+  "firing": {
+    "cone": "9–10",
+    "celsius": [1260, 1300],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "Fired to Cone 9–10 (about 1260–1300 °C) in reduction or neutral/oxidation kilns; the 5.6 wt% iron oxide in Mount Pinatubo ash yields olive-green to dark brown/tenmoku tones in reduction and warm iron-amber to honey-brown tones in oxidation.",
+      "de": "Gebrannt bis Kegel 9–10 (ca. 1260–1300 °C) in Reduktion oder Oxidation; 5,6 Gew.-% Fe2O3 in der Pinatubo-Asche erzeugen in Reduktion olivgrüne bis dunkelbraune Töne und in Oxidation warmes Eisen-Bernstein.",
+      "fil": "Pinapainit hanggang Cone 9–10 (mga 1260–1300 °C) sa reduction o oxidation; ang 5.6% iron oxide sa abong Pinatubo ay nagbibigay ng kulay olive hanggang malalim na kayumanggi sa reduction at mainit na amber sa oxidation."
+    },
+    "sources": ["DF1", "DF2"]
+  },
+  "recipe": {
+    "lines": [{ "material": "Mount Pinatubo Volcanic Ash (Lahar)", "amount": 100 }],
+    "tested": false,
+    "note": {
+      "en": "Single-material volcanic ash stoneware glaze using 100 parts sieved/ball-milled Mount Pinatubo Volcanic Ash (Lahar), documented in Digitalfire's Mount Pinatubo Ash and Volcanic Ash references. Because pure natural volcanic ash sits near a natural high-fire SiO2/Al2O3 balance, it melts alone at Cone 9–10, though clay suspension is low so 10–15% kaolin or bentonite is often added in studio practice. Fire test tiles over catchers before full kiln loads.",
+      "de": "Einstoff-Vulkanascheglasur aus 100 Teilen gesiebter/kugelgemahlener Mount-Pinatubo-Vulkanasche nach Digitalfire. Durch das natürliche Hochbrand-Verhältnis aus Kieselsäure, Tonerde und Flussmitteln schmilzt die reine Asche bei Kegel 9–10 allein, besitzt jedoch geringe Schwebeeigenschaft und wird in der Praxis oft mit etwas Bentonit oder Kaolin versetzt. Probekacheln mit Untersetzer brennen.",
+      "fil": "Simpleng glaze mula sa 100 bahaging sinala at pinong Mount Pinatubo Volcanic Ash (Lahar), batay sa talang kimikal ng Digitalfire. Dahil likas na balanse ang silica, alumina, at mga flux nito, natutunaw ito nang mag-isa sa Cone 9–10; karaniwang nagdaragdag ng kaunting kaolin o bentonite sa pagawaan upang hindi bumababa ang suspensyon. Magsagawa ng test tile bago gamitin sa buong hurno."
+    },
+    "sources": ["DF1", "DF2", "US1"]
+  },
+  "sources": [
+    {
+      "id": "DF1",
+      "citation": "Digitalfire Reference Library, 'Mount Pinatubo Ash' (oxide analysis of 1991 Mount Pinatubo dacitic volcanic ash).",
+      "url": "https://digitalfire.com/material/mount+pinatubo+ash",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "DF2",
+      "citation": "Digitalfire Reference Library, 'Volcanic Ash' (single-material high-fire ash glaze properties and pumicite melting behavior).",
+      "url": "https://digitalfire.com/material/volcanic+ash",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "US1",
+      "citation": "Newhall C., Hendley J. W., and Stauffer P. H., 'The Cataclysmic 1991 Eruption of Mount Pinatubo, Philippines', U.S. Geological Survey Fact Sheet 113-97, 1997.",
+      "url": "https://pubs.usgs.gov/fs/1997/fs113-97/",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

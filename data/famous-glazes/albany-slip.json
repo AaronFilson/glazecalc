@@ -1,0 +1,94 @@
+{
+  "slug": "albany-slip",
+  "published": true,
+  "names": {
+    "en": "Albany Slip",
+    "de": "Albany-Schlickerglasur"
+  },
+  "native": {
+    "name": "Albany Slip",
+    "lang": "en"
+  },
+  "origin": {
+    "en": "Albany, New York (Hudson River Valley), United States",
+    "de": "Albany, New York (Hudson River Valley), Vereinigte Staaten"
+  },
+  "period": {
+    "en": "Early 19th century through the late 1980s",
+    "de": "Frühes 19. Jahrhundert bis in die späten 1980er-Jahre"
+  },
+  "summary": {
+    "en": "A natural, silty, iron-rich glacial clay mined near Albany, New York, used across North America as a self-melting single-material stoneware slip glaze. Fired at stoneware temperatures without added fluxes, it melts into a glossy chocolate-brown to tenmoku-black glaze. Commercial mining ended around 1987, and contemporary studios use formulated substitutes such as Alberta Slip.",
+    "de": "Ein natürlicher, schluffiger, eisenreicher Gletscherton aus der Umgebung von Albany im Bundesstaat New York, der in ganz Nordamerika als selbstschmelzende Einstoff-Steinzeug-Schlickerglasur verwendet wurde. Bei Steinzeugtemperaturen ohne zusätzliche Flussmittel gebrannt, schmilzt er zu einer glänzenden schokoladenbraunen bis Tenmoku-schwarzen Glasur. Der kommerzielle Abbau endete um 1987; heute nutzen Werkstätten formulierte Ersatzstoffe wie Alberta Slip."
+  },
+  "safety": {
+    "en": "Raw Albany Slip contains free crystalline silica (quartz). Avoid breathing dry dust: mix wet or wear a fitted particulate respirator when weighing dry clay. The fired glaze is lead-free and barium-free.",
+    "de": "Roher Albany-Schlicker enthält freien kristallinen Quarz. Trockenen Staub nicht einatmen: nass anmischen oder beim Abwiegen trockener Pulver eine gut sitzende Feinstaubmaske tragen. Die gebrannte Glasur ist blei- und bariumfrei."
+  },
+  "firing": {
+    "cone": "8–10",
+    "celsius": [1260, 1300],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "Traditional stoneware firing to cone 8–10 (about 1260–1300 °C) in reduction yields glossy dark chocolate-brown to black tenmoku surfaces; in oxidation it fires warm amber to dark brown.",
+      "de": "Der klassische Steinzeugbrand bei Kegel 8–10 (etwa 1260–1300 °C) in Reduktion ergibt glänzende dunkelbraune bis schwarze Tenmoku-Oberflächen; in Oxidation brennt die Glasur bernstein- bis dunkelbraun."
+    },
+    "sources": ["D1", "R1", "H1"]
+  },
+  "recipe": {
+    "lines": [{ "material": "Albany Slip", "amount": 100 }],
+    "additives": [],
+    "tested": false,
+    "note": {
+      "en": "Single-material slip glaze: 100% Albany Slip clay. High drying shrinkage in raw slip clay can cause crawling when applied thickly, so potters often blended raw and calcined slip clay. Because original Albany Slip was discontinued around 1987, Glazecalc's regional versions compute equivalents from current materials.",
+      "de": "Einstoff-Schlickerglasur: 100 % Albany Slip. Hohe Trockenschwindung des rohen Schlickertons kann bei dickem Auftrag zum Abrollen führen, weshalb oft roher und kalzinierter Ton gemischt wurden. Da der Abbau um 1987 eingestellt wurde, berechnet Glazecalc regionale Alternativen aus heute verfügbaren Rohstoffen."
+    },
+    "sources": ["D1", "R1", "H1"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 57.82,
+      "Al2O3": 14.63,
+      "Fe2O3": 5.21,
+      "TiO2": 0.4,
+      "CaO": 5.81,
+      "MgO": 2.71,
+      "K2O": 3.2,
+      "Na2O": 0.8
+    },
+    "note": {
+      "en": "Chemical oxide analysis (wt%) reported in the Digitalfire Reference Library for Hammill & Gillespie Albany Slip (LOI 9.41%).",
+      "de": "Chemische Oxidanalyse (Gew.-%) laut Digitalfire Reference Library für Albany Slip von Hammill & Gillespie (Glühverlust 9,41 %)."
+    },
+    "sources": ["D1"]
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "citation": "Digitalfire Reference Library, \"Albany Slip\" (Hammill & Gillespie chemical and physical datasheet).",
+      "url": "https://digitalfire.com/material/albany+slip",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "R1",
+      "citation": "Rhodes, Daniel, Clay and Glazes for the Potter, revised edition, Chilton Book Company, 1973.",
+      "isbn": "978-0801956331",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "H1",
+      "citation": "Hamer, Frank and Janet Hamer, The Potter's Dictionary of Materials and Techniques, 6th edition, Bloomsbury / Herbert Press, 2015.",
+      "isbn": "978-1789943641",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "M1",
+      "citation": "The Metropolitan Museum of Art, Stoneware Jar by Paul Cushman (Albany, New York, 1805–1833), Object 2002.475.",
+      "url": "https://www.metmuseum.org/art/collection/search/2002475",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "openQuestions": ["The recipe has not been test-fired by Glazecalc (recipe.tested is false)."],
+  "guides": ["/guides/safe-mixing", "/guides/firing"]
+}

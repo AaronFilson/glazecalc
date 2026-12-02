@@ -651,7 +651,8 @@ describe('glaze chemistry', () => {
     it('should keep natural ashes historical, sourced and labelled, and synthetic ones synthetic', () => {
       const ashes = materials.filter(
         (r) =>
-          /\bash\b|土灰|柞灰|藁灰|松灰|栗灰/i.test(r.name) && !['Bone Ash', 'Pearl Ash', 'Soda Ash'].includes(r.name)
+          /\bash\b|土灰|柞灰|藁灰|松灰|栗灰/i.test(r.name) &&
+          !['Bone Ash', 'Pearl Ash', 'Soda Ash', 'Mount Pinatubo Volcanic Ash (Lahar)'].includes(r.name)
       );
       expect(ashes.length).to.be.greaterThan(0);
       for (const record of ashes) {

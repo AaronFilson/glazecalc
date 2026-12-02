@@ -1,0 +1,110 @@
+{
+  "slug": "kashan-turquoise",
+  "published": true,
+  "history": true,
+  "names": {
+    "en": "Iranian Stonepaste Turquoise Glaze (Kashan / Persian Fritware)",
+    "de": "Iranische Quarzfritte-Türkisglasur (Kaschan / Persische Fritware)",
+    "fa": "لعاب فیروزه‌ای مینایی و هفت‌رنگ ایران (کاشان)"
+  },
+  "native": {
+    "name": "لعاب فیروزه‌ای ایرانی",
+    "lang": "fa"
+  },
+  "origin": {
+    "en": "Kashan and central/western Iranian fritware centers, Iran",
+    "de": "Kaschan und iranische Fritware-Zentren, Iran",
+    "fa": "کاشان و مراکز سفالگری لعاب‌دار ایران"
+  },
+  "period": {
+    "en": "Seljuk and Ilkhanid periods (12th–14th centuries) to Safavid stonepaste revival",
+    "de": "Seldschuken- und Ilchanenzeit (12.–14. Jh.) bis zur safawidischen Quarzfritten-Keramik",
+    "fa": "دوران سلجوقی و ایلخانی (سده‌های ششم تا هشتم هجری) تا دوره صفوی"
+  },
+  "summary": {
+    "en": "Iranian glazed stonepaste (fritware / haft-sang, codified in Abu'l-Qasim al-Kashani's 1301 CE treatise) combines crushed quartz, white clay, and alkaline glass frit under brilliant copper-turquoise, cobalt, and tin-opacified glazes. While some Persian stonepaste wares use purely alkaline soda-lime copper turquoise, major Iranian architectural and vessel turquoise glazes employ a lead-alkali tin-opacified matrix (32.03 wt% PbO, 7.20 wt% Na2O, 6.80 wt% SnO2, and 2.89 wt% CuO in Dereli & Öztürk 2024, Table 4). Documented here as history only alongside a calculated lead-free soda-boron turquoise-tin version.",
+    "de": "Iranische Quarzfrittenkeramik (Fritware/Stonepaste, beschrieben 1301 n. Chr. von Abu'l-Qasim al-Kashani) verbindet gemahlenen Quarz, weißen Ton und Glasfritte mit leuchtenden Kupfer-Türkis-, Kobalt- und Zinnglasuren. Viele persische Türkisglasuren nutzen eine Blei-Alkali-Zinn-Matrix (32,03 Gew.-% PbO, 7,20 % Na2O, 6,80 % SnO2, 2,89 % CuO nach Dereli & Öztürk 2024, Tabelle 4). Hier nur historisch dokumentiert, ergänzt um eine berechnete bleifreie Natron-Bor-Variante.",
+    "fa": "سفال لعاب‌دار ایرانی (بدنه خمیرشیشه یا سنگ‌خمیر که ابوالقاسم کاشانی در سال ۷۰۰ هجری فن آن را ثبت کرد) از سیلیس کوبیده، گل سفید و جوهر شیشه با لعاب‌های درخشان فیروزه‌ای مس، لاجوردی و قلعی تشکیل می‌شود. در بسیاری از نمونه‌های فیروزه‌ای ایرانی ماتریس سرب-قلیا و اکسید قلع به‌کار رفته است (۳۲٫۰۳٪ اکسید سرب، ۷٫۲۰٪ اکسید سدیم، ۶٫۸۰٪ اکسید قلع و ۲٫۸۹٪ اکسید مس در جدول ۴ درلی و اوزتورک ۲۰۲۴). این ترکیب در اینجا صرفاً به‌صورت تاریخی همراه با یک نسخه محاسبه‌شده بدون سرب ارائه شده است."
+  },
+  "safety": {
+    "en": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+    "de": "Historische iranische Blei-Alkali-Türkisglasuren enthalten rund 32 Gew.-% PbO sowie Kupfer- und Zinnoxid und werden strikt nur historisch ohne Mischrezept dokumentiert. Bleiverbindungen sind hochgiftig und laugen in sauren Speisen aus; für Geschirr nur geprüfte bleifreie Glasuren verwenden.",
+    "fa": "لعاب‌های تاریخی سرب-قلیایی ایرانی دارای حدود ۳۲٪ وزنی اکسید سرب همراه با مس و قلع هستند و در اینجا تنها برای ثبت تاریخی بدون دستور اختلاط ارائه می‌شوند. ترکیبات سرب بسیار سمی‌اند؛ برای ظروف خوراکی تنها از لعاب‌های بدون سرب و آزمایش‌شده استفاده کنید."
+  },
+  "firing": {
+    "cone": "08–04",
+    "celsius": [950, 1050],
+    "atmosphere": "oxidation",
+    "note": {
+      "en": "Iranian stonepaste alkaline and lead-alkali turquoise glazes typically mature in oxidation around 950–1050 °C (Dereli & Öztürk, 2024; Colomban et al., 2025).",
+      "de": "Iranische Quarzfritten-Türkisglasuren reifen üblicherweise in Oxidation bei etwa 950–1050 °C aus (Dereli & Öztürk, 2024; Colomban et al., 2025).",
+      "fa": "لعاب‌های فیروزه‌ای خمیرشیشه ایرانی معمولاً در فضای اکسیداسیون و دمای حدود ۹۵۰ تا ۱۰۵۰ درجه سانتی‌گراد پخته می‌شوند."
+    },
+    "sources": ["D1", "C1"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 48.2,
+      "PbO": 32.03,
+      "Na2O": 7.2,
+      "SnO2": 6.8,
+      "CuO": 2.89,
+      "Al2O3": 1.1,
+      "CaO": 0.96,
+      "MgO": 0.3,
+      "K2O": 0.2,
+      "TiO2": 0.2,
+      "P2O5": 0.2,
+      "Fe2O3": 0.1
+    },
+    "note": {
+      "en": "Reported oxide composition (wt%) of Iranian stonepaste turquoise glaze cited by Dereli & Öztürk (2024), Table 4 (48.20% SiO2, 32.03% PbO, 7.20% Na2O, 6.80% SnO2 opacifier, 2.89% CuO colorant).",
+      "de": "Berichtete Oxidzusammensetzung (Gew.-%) der iranischen Quarzfritten-Türkisglasur nach Dereli & Öztürk (2024), Tabelle 4 (48,20 % SiO2, 32,03 % PbO, 7,20 % Na2O, 6,80 % SnO2, 2,89 % CuO).",
+      "fa": "ترکیب اکسیدی (% وزنی) لعاب فیروزه‌ای سنگ‌خمیر ایرانی گزارش‌شده در جدول ۴ پژوهش درلی و اوزتورک (۲۰۲۴) شامل ۴۸٫۲۰٪ سیلیس، ۳۲٫۰۳٪ اکسید سرب، ۷٫۲۰٪ اکسید سدیم، ۶٫۸۰٪ اکسید قلع و ۲٫۸۹٪ اکسید مس."
+    },
+    "sources": ["D1"]
+  },
+  "leadFree": {
+    "tested": false,
+    "note": {
+      "en": "A lead-free soda-calcium-boron turquoise-tin version at Cone 04 (about 1060 °C oxidation) substituting alkaline and boron frits and whiting for the historical lead flux while keeping 2.9% copper oxide and 6.8% tin oxide. Calculated, not yet test-fired; fire test tiles before using.",
+      "de": "Eine bleifreie Natron-Calcium-Bor-Variante für Kegel 04 (ca. 1060 °C Oxidation), die den historischen Bleianteil durch Alkali- und Borfritten sowie Kreide ersetzt und 2,9 % Kupferoxid sowie 6,8 % Zinnoxid beibehält. Berechnet, noch nicht probegebrannt.",
+      "fa": "نسخه بدون سرب بر پایه فریتبور-سدیم-کلسیم برای دمای حدود ۱۰۶۰ درجه سانتی‌گراد (اکسیداسیون) که اکسید سرب را جایگزین کرده و ۲٫۹٪ اکسید مس و ۶٫۸٪ اکسید قلع را حفظ می‌کند. محاسبه‌شده است و پیش از مصرف باید تست پخت شود."
+    },
+    "celsius": 1060,
+    "additives": [
+      { "material": "Copper oxide", "amount": 2.9 },
+      { "material": "Tin oxide", "amount": 6.8 }
+    ],
+    "prefer": [
+      "Ferro Frit 3110",
+      "Standard Alkaline Frit (Potterycrafts P2961)",
+      "Ferro Frit 3124",
+      "Whiting",
+      "Silica",
+      "EPK Kaolin"
+    ]
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "citation": "Dereli M. and Öztürk Ç., 'Alternative material recommendation for facade cladding: High silica-containing stonepaste ceramics', Heliyon 10(11), 2024, e32672 (Table 4, Iranian turquoise glaze).",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e32672",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "C1",
+      "citation": "Colomban P., Simsek Franci G., Ngo A.-T., Gallet X., et al., 'Non-Invasive Raman and XRF Study of Mīnā’ī Decoration, the First Sophisticated Painted Enamels', Materials 18(3), 2025, 575.",
+      "url": "https://doi.org/10.3390/ma18030575",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "W1",
+      "citation": "Wikipedia contributors, 'Fritware', Wikipedia (covering Persian stonepaste / Kashan fritware chemistry and Abu'l-Qasim's 1301 treatise, accessed 2026-12-02).",
+      "url": "https://en.wikipedia.org/wiki/Fritware",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

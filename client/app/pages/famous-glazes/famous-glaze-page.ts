@@ -186,7 +186,7 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
         }
       } @else {
         <p>{{ t('famous.local.intro') }}</p>
-        @if (glaze().recipe?.tested === false) {
+        @if (glaze().recipe?.tested === false || (!glaze().lead && !glaze().recipe && !!glaze().analysis)) {
           <p class="guide-warning" role="note" id="famous-untested">
             <strong>{{ t('famous.local.untested') }}</strong> {{ t('famous.local.testFirst') }}
           </p>
@@ -229,6 +229,18 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
           </tbody>
         </table>
         <p class="small">{{ t(verdictKeys[version.verdict]) }}</p>
+        @if (glaze().recipe) {
+          <p>
+            <a
+              id="famous-open-local"
+              class="btn btn-outline-primary btn-sm"
+              [href]="recipeAddress"
+              [attr.aria-busy]="starting() || null"
+              (click)="openLocal($event)"
+              >{{ t('famous.glaze.open') }}</a
+            >
+          </p>
+        }
       } @else if (localShown()) {
         <p>{{ library() ? t('famous.local.none') : t('famous.local.choose') }}</p>
       }
@@ -387,37 +399,43 @@ export class FamousGlazePage {
    */
   protected readonly recipeAddress = inject(Location).prepareExternalUrl('/recipe');
 
-  /** The recipe the main button opens: the native one, or for a lead glaze its lead-free version for the region. */
-  private async recipeToOpen(): Promise<Recipe | null> {
+  /** The regional or lead-free version as a recipe for the recipe page; null if none was made. */
+  private async localRecipeToOpen(): Promise<Recipe | null> {
     const glaze = this.glaze();
-    const native = nativeRecipe(glaze, this.name());
-    if (native) return native;
-    const library = this.library();
-    const version = localVersion(glaze, library);
+    const chosen = this.library() || (glaze.lead ? '' : 'US');
+    const version = localVersion(glaze, chosen);
     if (!version) return null;
     // The version names its materials, and the recipe takes their records: a region's from the standard
     // materials, which come in only now (standard-materials.ts is large), the proposal's from the glaze.
-    const records = library
+    const records = chosen
       ? (await import('../materials/standard-materials')).STANDARD_MATERIALS
       : (glaze.leadFree?.prefer ?? []);
     const materials = versionMaterials(version, records);
     if (!materials) return null;
     return {
-      title: translate('famous.glaze.leadFreeTitle', { name: this.name() }),
+      title: glaze.lead ? translate('famous.glaze.leadFreeTitle', { name: this.name() }) : this.name(),
       notes: translate('famous.local.untestedNote'),
       materials,
       additives: version.additives
     };
   }
 
+  /** The recipe the main button opens: the native one, or the regional/lead-free version. */
+  private async recipeToOpen(): Promise<Recipe | null> {
+    const glaze = this.glaze();
+    const native = nativeRecipe(glaze, this.name());
+    if (native) return native;
+    return this.localRecipeToOpen();
+  }
+
   /** As the material pages' main button: a trial first for a visitor, then the recipe page with the recipe. */
-  protected async open(event: MouseEvent): Promise<void> {
+  private async openWith(event: MouseEvent, getRecipe: () => Promise<Recipe | null>): Promise<void> {
     if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     if (this.starting()) return;
     this.starting.set(true);
     try {
-      const recipe = await this.recipeToOpen();
+      const recipe = await getRecipe();
       try {
         await this.auth.whenChecked();
         if (!this.auth.hasSession()) await this.auth.startTrial();
@@ -429,6 +447,14 @@ export class FamousGlazePage {
     } finally {
       this.starting.set(false);
     }
+  }
+
+  protected open(event: MouseEvent): Promise<void> {
+    return this.openWith(event, () => this.recipeToOpen());
+  }
+
+  protected openLocal(event: MouseEvent): Promise<void> {
+    return this.openWith(event, () => this.localRecipeToOpen());
   }
 
   /** The trail to the page: what the page shows (gc-breadcrumb) and search engines read (shared/structured-data.ts). */

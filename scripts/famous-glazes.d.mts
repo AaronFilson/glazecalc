@@ -15,5 +15,5 @@ export type PublishedGlaze = { slug: string; versions: Record<string, GlazeVersi
 export function publishedGlazes(glazes?: unknown[], options?: PublishOptions): PublishedGlaze[];
 /** The published glazes in one language (English by default), as a file's text; throws as publishedGlazes does. */
 export function publishedFile(glazes?: unknown[], code?: string, options?: PublishOptions): string;
-/** Each language's file's text, by its name ('de.json'); the versions are worked out once for all of them. */
+/** Each language's index ('de.json') and per-glaze ('de/iznik.json') files' text; the versions are worked out once for all of them. */
 export function publishedFiles(glazes?: unknown[], options?: PublishOptions): Record<string, string>;

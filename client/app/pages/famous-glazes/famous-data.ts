@@ -45,7 +45,12 @@ export interface FamousGlaze {
     note?: Prose;
     sources?: string[];
   } | null;
-  analysis: { oxides: Record<string, number>; note?: Prose; sources?: string[] } | null;
+  analysis: {
+    oxides: Record<string, number>;
+    additives?: GlazeLine<Additive>[];
+    note?: Prose;
+    sources?: string[];
+  } | null;
   leadFree: {
     /** Whether it has been test-fired; false shows "calculated, not yet test-fired". */
     tested: boolean;
@@ -65,10 +70,14 @@ export interface FamousGlaze {
 }
 
 /**
- * Where the published glazes are served in a language (scripts/famous-glazes.mjs): their prose in that
- * language and English only; the render reads the built file.
+ * Where the published glazes index is served in a language (scripts/famous-glazes.mjs): lightweight entries
+ * with their prose in that language and English only; the render reads the built file.
  */
 export const famousGlazesUrl = (language: string): string => `/i18n/famous-glazes/${language}.json`;
+
+/** Where a single published glaze's full data is served in a language (scripts/famous-glazes.mjs). */
+export const famousGlazeUrl = (language: string, slug: string): string =>
+  `/i18n/famous-glazes/${language}/${slug}.json`;
 
 /** The published glazes in the page's language, read once per app (and once per page the build renders). */
 @Injectable({ providedIn: 'root' })
@@ -76,6 +85,7 @@ export class FamousGlazes {
   private readonly http = inject(HttpClient);
   private readonly language = inject(PAGE_LANGUAGE);
   private loaded?: Promise<FamousGlaze[]>;
+  private readonly detailCache = new Map<string, Promise<FamousGlaze | undefined>>();
 
   all(): Promise<FamousGlaze[]> {
     this.loaded ??= firstValueFrom(this.http.get<FamousGlaze[]>(famousGlazesUrl(this.language))).catch(() => {
@@ -86,7 +96,19 @@ export class FamousGlazes {
   }
 
   async bySlug(slug: string | null | undefined): Promise<FamousGlaze | undefined> {
-    return slug ? (await this.all()).find((glaze) => glaze.slug === slug) : undefined;
+    if (!slug) return undefined;
+    const entry = (await this.all()).find((glaze) => glaze.slug === slug);
+    if (!entry) return undefined;
+    if ('sources' in entry && entry.sources) return entry;
+    let pending = this.detailCache.get(slug);
+    if (!pending) {
+      pending = firstValueFrom(this.http.get<FamousGlaze>(famousGlazeUrl(this.language, slug))).catch(() => {
+        this.detailCache.delete(slug);
+        return undefined;
+      });
+      this.detailCache.set(slug, pending);
+    }
+    return pending;
   }
 }
 

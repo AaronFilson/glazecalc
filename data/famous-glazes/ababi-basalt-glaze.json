@@ -1,0 +1,81 @@
+{
+  "slug": "ababi-basalt-glaze",
+  "published": true,
+  "names": {
+    "en": "Ababi Basalt Glaze",
+    "de": "Ababi-Basaltglasur",
+    "id": "Glasir Basalt Ababi"
+  },
+  "native": {
+    "name": "Glasir Basalt Ababi (GB 18)",
+    "lang": "id"
+  },
+  "origin": {
+    "en": "Ababi, Karangasem Regency, Bali, Indonesia",
+    "de": "Ababi, Regierungsbezirk Karangasem, Bali, Indonesien",
+    "id": "Ababi, Kabupaten Karangasem, Bali, Indonesia"
+  },
+  "period": {
+    "en": "Contemporary Indonesian ceramic research and Bali stoneware craft (21st century)",
+    "de": "Zeitgenössische indonesische Keramikforschung und balinesisches Steinzeug (21. Jahrhundert)",
+    "id": "Riset keramik Indonesia kontemporer dan kerajinan stoneware Bali (abad ke-21)"
+  },
+  "summary": {
+    "en": "A lead-free, high-hardness Indonesian Cone 8 stoneware glaze formulated by Sundari et al. (2024, sample GB 18) from quarry powder of iron-rich volcanic basalt from Ababi, Mount Agung slopes (Karangasem, Bali), blended with potash feldspar, Bangka kaolin, and zinc oxide. Reaction of basaltic orthopyroxene and high Fe2O3 (20.07 wt% in raw Ababi basalt) with zinc oxide precipitates microcrystalline gahnite (ZnAl2O4) and coesite in an amorphous glass, giving a durable satin-matte yellowish-brown stoneware surface.",
+    "de": "Eine bleifreie, hochharte indonesische Kegel-8-Steinzeugglasur nach Sundari et al. (2024, Probe GB 18) aus Gesteinsmehl eisenreichen vulkanischen Basalts aus Ababi am Mount Agung (Karangasem, Bali), gemischt mit Kalifeldspat, Bangka-Kaolin und Zinkoxid. Die Reaktion von Orthopyroxen und hohem Fe2O3-Gehalt mit Zinkoxid bildet mikrokristallinen Gahnit (ZnAl2O4) und Coesit für eine harte, seidenmatte gelblich-braune Oberfläche.",
+    "id": "Glasir stoneware suhu tinggi bebas timbal (Kerucut 8, sekitar 1250 °C) yang diformulasikan oleh Sundari dkk. (2024, kode GB 18) menggunakan tepung batuan basalt vulkanik kaya besi dari Desa Ababi, Karangasem, Bali, bersama feldspar kalium, kaolin Bangka, dan seng oksida (ZnO). Reaksi piroksen dan oksida besi tinggi dengan ZnO membentuk fase kristal gahnite (ZnAl2O4) dan coesite yang menghasilkan permukaan kuning kecokelatan satin-matte dengan kekerasan tinggi."
+  },
+  "safety": {
+    "en": "Lead-free glaze formula; zinc-bearing crystalline/matte glazes can release zinc under strong food acids and should be leach-tested before use on food-contact surfaces. Raw basalt, feldspar, silica, and kaolin dusts contain respirable crystalline silica; wear a respirator when mixing dry ingredients.",
+    "de": "Bleifreie Glasurrezeptur; zinkhaltige Kristall- oder Mattglasuren können bei Kontakt mit sauren Lebensmitteln Zink abgeben und sollten vor Verwendung für Geschirr auf Auslaugung geprüft werden. Rohe Basalt-, Feldspat- und Kaolinstäube enthalten lungengängigen Quarz; beim trockenen Mischen Atemschutz tragen.",
+    "id": "Formula glasir bebas timbal; glasir satin-matte berbasis seng oksida tinggi sebaiknya menjalani uji pelindian asam sebelum dipakai pada permukaan kontak makanan. Debu basalt, feldspar, dan kaolin mengandung silika kristalin; gunakan respirator saat menimbang dan mencampur bahan kering."
+  },
+  "firing": {
+    "cone": "8",
+    "celsius": [1250, 1250],
+    "atmosphere": "oxidation",
+    "note": {
+      "en": "Fired in oxidation on stoneware bodies at 1250 °C with a 3-hour soak (Sundari et al., 2024).",
+      "de": "In Oxidation auf Steinzeugscherben bei 1250 °C mit 3 Stunden Haltezeit gebrannt (Sundari et al., 2024).",
+      "id": "Dibakar dalam atmosfer oksidasi di atas badan stoneware pada suhu 1250 °C dengan waktu tahan 3 jam (Sundari dkk., 2024)."
+    },
+    "sources": ["S1"]
+  },
+  "recipe": {
+    "lines": [
+      { "material": "Ababi Basalt (Bali)", "amount": 56 },
+      { "material": "G-200 2R Feldspar", "amount": 32 },
+      { "material": "Bangka Kaolin (Indonesia)", "amount": 5 },
+      { "material": "Zinc Oxide", "amount": 7 }
+    ],
+    "tested": false,
+    "note": {
+      "en": "Published batch GB 18 from Sundari et al. (2024, Table 2): 56% Ababi Basalt (Bali), 32% potash feldspar, 5% Bangka Kaolin (Indonesia), and 7% Zinc Oxide. Mapped using G-200 2R Feldspar in place of the study's Chinese feldspar and Bangka Kaolin (K0, Prabawa et al. 2020) for complete LOI accounting. Calculated adaptation; fire test tiles before full production.",
+      "de": "Veröffentlichter Versatz GB 18 nach Sundari et al. (2024, Tabelle 2): 56 % Ababi Basalt (Bali), 32 % Kalifeldspat, 5 % Bangka Kaolin (Indonesia) und 7 % Zinkoxid. Verwendet G-200 2R Feldspar für den Kalifeldspat der Studie sowie Bangka Kaolin (K0 nach Prabawa et al. 2020) mit vollständiger Glühverlustbilanz. Berechnete Anpassung; vor Einsatz Probekacheln brennen.",
+      "id": "Komposisi terpublikasi GB 18 dari Sundari dkk. (2024, Tabel 2): 56% basalt Ababi (Bali), 32% feldspar kalium, 5% kaolin Bangka, dan 7% seng oksida (ZnO). Dalam pustaka standar ini dipakai G-200 2R Feldspar dan Kaolin Bangka (K0, Prabawa dkk. 2020) dengan neraca LOI lengkap. Adaptasi perhitungan; lakukan uji bakar kepingan terlebih dahulu."
+    },
+    "sources": ["S1", "P1"]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Sundari K. N., Subari, Birawidha D. C., Prasetia H., Mudra I W., and Hendronursito Y., 'The high-hardness ceramic glazes based on basalt from Bali Province for ceramic body coatings', Physicochemical Problems of Mineral Processing 60(3), 2024, 190121.",
+      "url": "https://doi.org/10.37190/ppmp/190121",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "P1",
+      "citation": "Prabawa I. D. G. P., Lestari R. Y., Hamdi S., and Sunardi, 'Modified physical properties of kaolin by intercalation and exfoliation method', IOP Conference Series: Materials Science and Engineering 980, 2020, 012009.",
+      "url": "https://doi.org/10.1088/1757-899X/980/1/012009",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "I1",
+      "citation": "Isnugroho K., Birawidha D. C., Hendronursito Y., Amin M., Al Muttaqii M., Efriyo Hadi R. A., and Fazma M. F., 'Preliminary Study of Melting Basalt Rock As A Raw of Advanced Material', IOP Conference Series: Materials Science and Engineering 807, 2020, 012001.",
+      "url": "https://doi.org/10.1088/1757-899X/807/1/012001",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "egyptian-faience",
+  "published": true,
+  "history": true,
+  "names": {
+    "en": "Egyptian Faience Turquoise Glaze",
+    "de": "Ägyptische Fayence-Türkisglasur",
+    "ar": "طلاء الفاينس المصري الفيروزي"
+  },
+  "native": {
+    "name": "الفاينس المصري (تيهينت)",
+    "lang": "ar"
+  },
+  "origin": {
+    "en": "Nile Delta and Upper Egypt workshops (Ptolemaic and Roman faience, Egypt)",
+    "de": "Werkstätten im Nildelta und in Oberägypten (ptolemäische und römische Fayence, Ägypten)",
+    "ar": "ورش دلتا النيل وصعيد مصر (الفاينس البطلمي والروماني، مصر)"
+  },
+  "period": {
+    "en": "Predynastic and Pharaonic antiquity through Ptolemaic and Roman periods (sample analyzed from late 1st millennium BCE–early CE)",
+    "de": "Von der Vorgeschichte und Pharaonenzeit bis in die ptolemäische und römische Epoche",
+    "ar": "من عصور ما قبل الأسرات والعصر الفرعوني حتى العصرين البطلمي والروماني"
+  },
+  "summary": {
+    "en": "Ancient Egypt's signature copper-colored soda-lime-silica glaze over a sintered ground-quartz body (Egyptian faience, known in antiquity as tjehnet, meaning gleaming or dazzling). Using Wadi Natrun natron or coastal plant ash as alkali flux around 850–950 °C via application, efflorescence, or cementation, Egyptian workshops created vivid turquoise glazes long before clay-body stoneware. Because Ptolemaic/Roman copper glazes occasionally contain minor lead oxide (0.25 wt% PbO in Sample 1 of Ali et al., 2022), the historical analysis is presented as history only alongside a modern lead-free alkaline frit turquoise version.",
+    "de": "Ägyptens berühmte kupfergefärbte Natron-Kalk-Silikat-Glasur über einem gesinterten Quarzscherben (Ägyptische Fayence, altägyptisch tjehnet – die Glänzende). Mit Natron oder Pflanzenasche als Flussmittel entstanden bei etwa 850–950 °C leuchtende Türkisglasuren. Da manche ptolemäisch-römische Kupferglasuren Spuren von Blei enthalten (0,25 Gew.-% PbO in Probe 1 bei Ali et al., 2022), wird die historische Analyse hier nur historisch zusammen mit einer bleifreien Alkalifritten-Variante dokumentiert.",
+    "ar": "الطلاء الفيروزي الممزوج بالنحاس والصودا والجير والسيليكا فوق جسم كوارتز ملبد فيما يُعرف تاريخيًا بالفاينس المصري (تيهينت، أي المتلألئ). وبفضل استخدام النطرون أو رماد النباتات عند درجات حرارة بين 850 و950 °م، ابتكر الحرفيون المصريون طلاءً فيروزيًا ساطعًا منذ العصور القديمة. ونظرًا لوجود نسبة ضئيلة من أكسيد الرصاص في بعض العينات البطلمية والرومانية (0.25% PbO في العينة 1 لدى علي وآخرين 2022)، يُعرض التركيب التاريخي للعرض فقط إلى جانب صيغة حديثة خالية من الرصاص."
+  },
+  "safety": {
+    "en": "Ptolemaic and Roman copper-turquoise faience glazes sometimes show minor lead oxide (0.25 wt% PbO in Sample 1; higher in blue or opaque yellow/antimonate variants) and are documented here as history only, with no historical lead-bearing batch to mix. Use only verified lead-free alkaline frits and leach-test copper-rich alkaline glazes before food or drink contact. Wear a respirator when mixing dry silica and copper oxide.",
+    "de": "Ptolemäische und römische Fayenceglasuren zeigen teilweise geringe Bleigehalte (0,25 Gew.-% PbO in Probe 1; höher in blauen oder gelben Varianten) und werden hier nur historisch ohne Mischrezept dokumentiert. Für Gebrauchskeramik nur bleifreie Fritten verwenden und kupferreiche Alkaliglasuren auf Auslaugung prüfen.",
+    "ar": "قد تحتوي عينات الفاينس البطلمية والرومانية على آثار من أكسيد الرصاص (0.25% في العينة 1 ونسب أعلى في الألوان الأخرى)، لذا تُعرض هنا كمرجع تاريخي فقط دون وصفة خلط تحتوي على الرصاص. استخدم فقط الفريت القلوي الخالي من الرصاص واختبر ذوبان النحاس قبل ملامسة الطعام، وارتدِ كمامة واقية من غبار السيليكا."
+  },
+  "firing": {
+    "cone": "012–08",
+    "celsius": [850, 950],
+    "atmosphere": "oxidation",
+    "note": {
+      "en": "Archaeometric and kiln-replication studies place ancient Egyptian faience firing in oxidation around 800–1000 °C, typically 850–950 °C (Ali et al., 2022; Trzciński et al., 2022).",
+      "de": "Archäometrische Untersuchungen und Nachbrennversuche verorten das Brennen ägyptischer Fayence in Oxidation bei etwa 800–1000 °C, typisch 850–950 °C (Ali et al., 2022; Trzciński et al., 2022).",
+      "ar": "تضع الدراسات الأثرية والتجريبية درجة حرق الفاينس المصري في أجواء مؤكسدة بين 800 و1000 °م، وغالبًا حول 850–950 °م."
+    },
+    "sources": ["S1", "T1", "W1"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 70.67,
+      "Na2O": 16.95,
+      "CaO": 3.81,
+      "CuO": 2.85,
+      "K2O": 1.52,
+      "Al2O3": 1.03,
+      "MgO": 0.72,
+      "Fe2O3": 0.67,
+      "PbO": 0.25
+    },
+    "note": {
+      "en": "EDX glaze-layer composition (wt%) of Ptolemaic/Roman Egyptian faience Sample 1 reported by Ali et al. (2022), Table 3, with reported 0.60 wt% FeO expressed as 0.67 wt% Fe2O3 for the oxide record (0.23 wt% SO3 and 1.41 wt% Cl omitted from glaze oxide totals).",
+      "de": "EDX-Glasuranalyse (Gew.-%) der ptolemäisch-römischen Ägyptischen Fayence Probe 1 nach Ali et al. (2022), Tabelle 3; 0,60 Gew.-% FeO umgerechnet zu 0,67 Gew.-% Fe2O3 (0,23 % SO3 und 1,41 % Cl nicht enthalten).",
+      "ar": "التحليل الكيميائي لطبقة الطلاء (EDX، نسبة وزنية %) لعينة الفاينس المصري البطلمي/الروماني رقم 1 من جدول 3 في دراسة علي وجهاد ومحفوظ (2022)، مع التعبير عن 0.60% FeO بصورة 0.67% Fe2O3."
+    },
+    "sources": ["S1", "T1"]
+  },
+  "leadFree": {
+    "tested": false,
+    "note": {
+      "en": "A lead-free high-alkali soda-lime turquoise glaze calculated from the Sample 1 target (removing the 0.25 wt% PbO trace), using high-alkaline sodium frits, whiting, talc, kaolin, and silica with 2.8% copper oxide for cone 08 oxidation (about 950 °C) over a pale silica-rich body. Calculated, not yet test-fired; fire test tiles before using.",
+      "de": "Eine bleifreie, alkalireiche Natron-Kalk-Türkisglasur auf Basis von Probe 1 (ohne den 0,25-%-PbO-Anteil) mit Natron- und Alkalifritten, Kreide, Talkum, Kaolin und Quarz sowie 2,8 % Kupferoxid für Kegel 08 (ca. 950 °C) in Oxidation. Berechnet, noch nicht probegebrannt.",
+      "ar": "طلاء فيروزي قلوي عالي الصوديوم خالٍ من الرصاص محسوب انطلاقًا من العينة 1 بعد إزالة أثر الرصاص (0.25%)، باستخدام فريت الصوديوم والقلويات مع الكربونات والتلك والكاولين والسيليكا و2.8% أكسيد النحاس عند حوالي 950 °م (أكسدة). صيغة محسوبة ولم تُختبر بالحرق بعد."
+    },
+    "celsius": 950,
+    "additives": [{ "material": "Copper oxide", "amount": 2.8 }],
+    "prefer": [
+      "Ferro Frit 3110",
+      "Standard Alkaline Frit (Potterycrafts P2961)",
+      "Whiting",
+      "Talc",
+      "EPK Kaolin",
+      "Silica"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Ali N., Gihad B., and Mahfouz S. Y., 'Spectroscopic study of the coloring techniques used in Egyptian ceramics from the ptolemaic and roman period', Heliyon 8(12), 2022, e12350 (Table 3, Sample 1).",
+      "url": "https://doi.org/10.1016/j.heliyon.2022.e12350",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "T1",
+      "citation": "Trzciński J., Zaremba M., Nejbert K., and Kaproń G., 'Source of Raw Materials and Its Processing for the Manufacturing of Ptolemaic Faience Bowls from Tell Atrib (Nile Delta, Egypt)', Materials 15(18), 2022, 6251.",
+      "url": "https://doi.org/10.3390/ma15186251",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "W1",
+      "citation": "Wikipedia contributors, 'Egyptian faience', Wikipedia (citing Nicholson and Peltenburg on firing temperatures 800–1000 °C and natron alkalis, accessed 2026-12-02).",
+      "url": "https://en.wikipedia.org/wiki/Egyptian_faience",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

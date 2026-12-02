@@ -10,7 +10,7 @@ import { FAMOUS_GLAZE_PAGES, famousTranslatedIn } from '../../lib/pages.js';
 import { pageSources } from '../../lib/page-dates.js';
 import recipe from '../../lib/recipe/index.js';
 import type { MaterialRecord } from '../../lib/recipe/index.js';
-import { publishedFile, publishedFiles } from '../../scripts/famous-glazes.mjs';
+import { publishedFile, publishedFiles, publishedGlazes } from '../../scripts/famous-glazes.mjs';
 import { PUBLIC_PAGES, isAppOnlyPage, isPage, pageHtml, prerenderedKey, sitemap } from '../lib/pages.ts';
 import { expect } from './support/app.ts';
 
@@ -55,8 +55,9 @@ describe('famous glazes: the data', function () {
   });
 
   it('keeps a glaze that does not meet the bar off the site, with why', () => {
-    // Round 15 (2026-11-05): Shino and Oribe were published, so a draft is made from Oribe here.
-    expect(famous.publishedGlazes(glazes).map((g) => g.slug)).to.eql(['iznik', 'oribe', 'shino']);
+    const published = famous.publishedGlazes(glazes);
+    expect(published.map((g) => g.slug)).to.include.members(['iznik', 'oribe', 'shino']);
+    for (const glaze of published) expect(famous.publishProblems(glaze), glaze.slug).to.eql([]);
     const draft = { ...copy(glazes.find((g) => g.slug === 'oribe')!), gaps: ['An open gap.'] };
     expect(famous.publishProblems(draft).join()).to.match(/gap/);
     expect(famous.publishedGlazes([draft]).map((g) => g.slug)).to.eql([]);
@@ -141,6 +142,20 @@ describe('famous glazes: the data', function () {
     broken.firing!.sources = ['T9'];
     expect(famous.publishProblems(broken).join('\n')).to.match(/No Such Spar is not in the standard library/);
     expect(famous.glazeProblems(broken).join('\n')).to.match(/T9/);
+    // analysis.additives goes through the same line and library checks.
+    const badAnalysisAdditive = {
+      ...copy(fixture),
+      analysis: {
+        oxides: { SiO2: 70, Al2O3: 15, CaO: 10, K2O: 5 },
+        additives: [{ material: 'No Such Colorant', amount: -1 }],
+        sources: ['T2']
+      }
+    };
+    delete badAnalysisAdditive.recipe;
+    expect(famous.glazeProblems(badAnalysisAdditive).join('\n')).to.match(/No Such Colorant has no amount/);
+    expect(famous.publishProblems(badAnalysisAdditive).join('\n')).to.match(
+      /No Such Colorant is not in the standard library/
+    );
     // No materials of a glaze's own (the owner's decision): the library holds the native ones.
     expect(famous.glazeProblems({ ...copy(fixture), records: [] } as unknown as FamousGlaze).join()).to.match(
       /no records/
@@ -183,15 +198,43 @@ describe('famous glazes: the data', function () {
     expect(resolved).not.to.have.property('gaps');
     const iznik = famous.resolveGlaze(glazes.find((g) => g.slug === 'iznik')!);
     expect(iznik.lead).to.equal(true);
+    expect(iznik.analysis.additives).to.eql([]);
     expect(iznik.leadFree.prefer.map((m: { name: string }) => m.name)).to.include('Ferro Frit 3110');
+    const withAnalysisAdditives = famous.resolveGlaze({
+      ...copy(fixture),
+      analysis: {
+        oxides: { SiO2: 70, Al2O3: 15, CaO: 10, K2O: 5 },
+        additives: [{ material: 'Red iron oxide', amount: 1.5 }],
+        sources: ['T2']
+      }
+    });
+    expect(withAnalysisAdditives.analysis.additives[0].record.name).to.equal('Red iron oxide');
+    expect(withAnalysisAdditives.analysis.additives[0].amount).to.equal(1.5);
   });
 
-  it("writes one file per language, each with the glazes' prose in English and that language only", () => {
+  it("writes a lightweight index and per-glaze files per language, each with the glazes' prose in English and that language only", () => {
     const files = builtFiles();
-    expect(Object.keys(files)).to.include.members(['en.json', 'de.json', 'ta.json']);
+    expect(Object.keys(files)).to.include.members([
+      'en.json',
+      'de.json',
+      'ta.json',
+      'en/iznik.json',
+      'de/iznik.json',
+      'ta/iznik.json'
+    ]);
     expect(files).not.to.have.property('published.json');
     const iznikFile = glazes.find((g) => g.slug === 'iznik')!;
-    const [german] = JSON.parse(files['de.json']!);
+    const germanIndex = JSON.parse(files['de.json']!).find((g: { slug: string }) => g.slug === 'iznik');
+    expect(germanIndex.slug).to.equal('iznik');
+    expect(Object.keys(germanIndex.summary).sort()).to.eql(['de', 'en']);
+    expect(germanIndex.summary.de).to.equal(iznikFile.summary!['de']);
+    expect(germanIndex).not.to.have.property('recipe');
+    expect(germanIndex).not.to.have.property('analysis');
+    expect(germanIndex).not.to.have.property('leadFree');
+    expect(germanIndex).not.to.have.property('sources');
+    expect(germanIndex).not.to.have.property('versions');
+
+    const german = JSON.parse(files['de/iznik.json']!);
     expect(german.slug).to.equal('iznik');
     expect(Object.keys(german.summary).sort()).to.eql(['de', 'en']);
     expect(german.summary.de).to.equal(iznikFile.summary!['de']);
@@ -200,10 +243,11 @@ describe('famous glazes: the data', function () {
     // A language a field is not translated into: its English alone, which the page marks.
     const bare = famous.glazeIn(famous.resolveGlaze(fixture), 'fr');
     expect(bare.origin).to.eql({ en: fixture.origin!.en });
-    const [english] = JSON.parse(files['en.json']!);
+    const english = JSON.parse(files['en/iznik.json']!);
     expect(Object.keys(english.summary)).to.eql(['en']);
     // Small enough for every prerendered page to carry (scripts/prerender.mjs MAX_GZIPPED).
-    for (const name of ['de.json', 'ta.json']) expect(files[name]!.length, name).to.be.below(40_000);
+    for (const name of ['de.json', 'ta.json', 'de/iznik.json', 'ta/iznik.json'])
+      expect(files[name]!.length, name).to.be.below(40_000);
   });
 
   it('names each language its glaze is written in, English always', () => {
@@ -218,19 +262,23 @@ describe('famous glazes: the versions', function () {
   // longer under coverage.
   this.timeout(180_000);
 
-  /** A glaze as a built file gives it (lib/famous-glazes.js resolveGlaze), with its versions. */
+  /** A glaze as a built per-glaze file gives it (lib/famous-glazes.js resolveGlaze), with its versions. */
   type Shipped = ResolvedGlaze & { versions: Record<string, GlazeVersion> };
-  const shipped = (name = 'en.json'): Shipped[] => JSON.parse(builtFiles()[name]!);
+  const shipped = (code = 'en'): Shipped[] => {
+    const files = builtFiles();
+    const index: Array<{ slug: string }> = JSON.parse(files[`${code}.json`]!);
+    return index.map(({ slug }) => JSON.parse(files[`${code}/${slug}.json`]!));
+  };
 
   it("ships a version of every published glaze for each region, and İznik's from its proposal's own materials", () => {
     const names = new Set(famousVersions.standardMaterials().map((material) => material.name));
     const english = shipped();
-    expect(english.map((glaze) => [glaze.slug, Object.keys(glaze.versions)])).to.eql([
-      ['iznik', CHOICES],
-      ['oribe', famousVersions.VERSION_REGIONS],
-      ['shino', famousVersions.VERSION_REGIONS]
-    ]);
+    const bySlug = Object.fromEntries(english.map((glaze) => [glaze.slug, Object.keys(glaze.versions)]));
+    expect(bySlug['iznik']).to.eql(CHOICES);
+    expect(bySlug['oribe']).to.eql(famousVersions.VERSION_REGIONS);
+    expect(bySlug['shino']).to.eql(famousVersions.VERSION_REGIONS);
     for (const glaze of english) {
+      expect(Object.keys(glaze.versions), glaze.slug).to.include.members(famousVersions.VERSION_REGIONS);
       for (const [library, version] of Object.entries(glaze.versions)) {
         const label = `${glaze.slug} ${library || 'proposal'}`;
         const total = version.lines.reduce((sum, [, amount]) => sum + amount, 0);
@@ -243,10 +291,12 @@ describe('famous glazes: the versions', function () {
       }
     }
     const prefer = glazes.find((glaze) => glaze.slug === 'iznik')!.leadFree!.prefer!;
-    expect(english[0]!.versions['']!.lines.every(([name]) => prefer.includes(name))).to.equal(true);
+    expect(
+      english.find((g) => g.slug === 'iznik')!.versions['']!.lines.every(([name]) => prefer.includes(name))
+    ).to.equal(true);
     // Worked out once, for every language's file alike.
-    const versionsIn = (name: string) => shipped(name).map((glaze) => glaze.versions);
-    for (const name of ['de.json', 'ja.json', 'ta.json']) expect(versionsIn(name), name).to.eql(versionsIn('en.json'));
+    const versionsIn = (code: string) => shipped(code).map((glaze) => glaze.versions);
+    for (const code of ['de', 'ja', 'ta']) expect(versionsIn(code), code).to.eql(versionsIn('en'));
   });
 
   // As the page worked a version out in the browser until 2026-11-13 (client/app/pages/famous-glazes/famous-glaze.ts
@@ -265,11 +315,36 @@ describe('famous glazes: the versions', function () {
       const { _id, ...rest } = JSON.parse(line);
       return { ...rest, _id: typeof _id === 'string' ? _id : _id.$oid };
     });
+  const COLORANT_OXIDES = new Set([
+    'CuO',
+    'CoO',
+    'MnO',
+    'NiO',
+    'Cr2O3',
+    'SnO2',
+    'ZrO2',
+    'Sb2O3',
+    'Pr2O3',
+    'V2O5',
+    'CeO2'
+  ]);
   const pageTarget = (glaze: Shipped): Record<string, number> | null => {
     if (!glaze.lead) {
-      if (!glaze.recipe) return null;
-      return chemistry.calculateUMF(glaze.recipe.lines.map((line) => ({ material: line.record, amount: line.amount })))
-        .umf;
+      if (glaze.recipe) {
+        return chemistry.calculateUMF(
+          glaze.recipe.lines.map((line) => ({ material: line.record, amount: line.amount }))
+        ).umf;
+      }
+      if (!glaze.analysis) return null;
+      const additiveOxides = new Set(
+        (glaze.analysis.additives ?? []).flatMap((line) => (line.record?.fields ?? []).map((field) => field.name))
+      );
+      const base = Object.fromEntries(
+        Object.entries(glaze.analysis.oxides).filter(
+          ([oxide]) => !COLORANT_OXIDES.has(oxide) && !additiveOxides.has(oxide)
+        )
+      );
+      return recipe.targetOf({ kind: 'analysis', oxides: base }).unity;
     }
     if (!glaze.analysis || !glaze.leadFree) return null;
     const colorants = new Set(
@@ -346,18 +421,41 @@ describe('famous glazes: the versions', function () {
     );
   });
 
-  it('stops the build for a published glaze with a version that cannot be made, naming why', () => {
-    // Known by its analysis alone, with no lead: a version aims at a recipe's unity formula, or at a lead glaze's
-    // analysis made lead-free, so this one has nothing to aim at. It meets the bar all the same.
+  it('solves a non-lead analysis-only glaze across all 5 regions, and stops the build for a version that cannot be made', () => {
     const analysisOnly = {
       ...copy(fixture),
       fixture: false,
-      analysis: { oxides: { SiO2: 70, Al2O3: 15, CaO: 10, K2O: 5 }, sources: ['T2'] }
+      analysis: {
+        oxides: { SiO2: 70, Al2O3: 15, CaO: 10, K2O: 5, CuO: 2, SnO2: 1, Fe2O3: 1.5 },
+        additives: [{ material: 'Red iron oxide', amount: 1.5 }],
+        sources: ['T2']
+      }
     };
     delete analysisOnly.recipe;
     expect(famous.publishProblems(analysisOnly)).to.eql([]);
-    expect(() => publishedFile([analysisOnly])).to.throw(
-      /fixture-celadon: no version from the US library: nothing to aim at/
+    const [solved] = publishedGlazes([analysisOnly]);
+    expect(Object.keys(solved!.versions)).to.eql(famousVersions.VERSION_REGIONS);
+    const leadNames = new Set(
+      famousVersions
+        .standardMaterials()
+        .filter((m) => recipe.hasLead(m))
+        .map((m) => m.name)
+    );
+    for (const version of Object.values(solved!.versions)) {
+      expect(version.lines.some(([name]) => leadNames.has(name))).to.equal(false);
+    }
+    const analysisTarget = famousVersions.targetUnity(famous.resolveGlaze(analysisOnly))!;
+    expect(analysisTarget['PbO']).to.equal(undefined);
+    expect(analysisTarget['CuO']).to.equal(undefined);
+    expect(analysisTarget['SnO2']).to.equal(undefined);
+    expect(analysisTarget['Fe2O3']).to.equal(undefined);
+
+    // Neither a recipe nor an analysis: nothing to aim at.
+    const resolved = famous.resolveGlaze(fixture);
+    const noTarget = famousVersions.glazeVersions({ ...resolved, recipe: null, analysis: null });
+    expect(noTarget.versions).to.eql({});
+    expect(noTarget.problems).to.include(
+      'fixture-celadon: no version from the US library: nothing to aim at (a recipe, or an analysis)'
     );
     // The solver's refusal, by its code: no material offered has any of the glaze's oxides.
     const tin = {
@@ -367,7 +465,6 @@ describe('famous glazes: the versions', function () {
       loi: 0,
       fields: [{ name: 'SnO2', amount: 1 }]
     } as MaterialRecord;
-    const resolved = famous.resolveGlaze(fixture);
     const refused = famousVersions.glazeVersions(resolved, { materials: [tin] });
     expect(refused.versions).to.eql({});
     expect(refused.problems).to.include('fixture-celadon: no version from the EU library (solve.noMatch)');

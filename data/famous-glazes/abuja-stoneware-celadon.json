@@ -1,0 +1,109 @@
+{
+  "slug": "abuja-stoneware-celadon",
+  "published": true,
+  "names": {
+    "en": "Abuja Stoneware Celadon (A.4)",
+    "de": "Abuja-Steinzeug-Seladon (A.4)",
+    "ha": "Gilashin Dutsen Abuja (A.4)",
+    "yo": "Amọ̀-Òkúta Abuja (A.4)",
+    "ig": "Glaze Nkume Abuja (A.4)"
+  },
+  "native": {
+    "name": "Abuja Pottery A.4",
+    "lang": "en"
+  },
+  "origin": {
+    "en": "Abuja (now Suleja) Pottery Training Centre, Niger State, Nigeria",
+    "de": "Töpfereiausbildungszentrum Abuja (heute Suleja), Bundesstaat Niger, Nigeria",
+    "ha": "Cibiyar Koyon Tukwane ta Abuja (yanzu Suleja), Jihar Neja, Nijeriya",
+    "yo": "Ilé-Ẹ̀kọ́ Amọ̀ Abuja (báyìí Suleja), Ìpínlẹ̀ Niger, Nàìjíríà",
+    "ig": "Ụlọ Ọzụzụ Ite Abuja (ugbu a Suleja), Steeti Niger, Naịjirịa"
+  },
+  "period": {
+    "en": "Mid-20th century (founded 1951; Michael Cardew, Ladi Kwali, and Abuja potters)",
+    "de": "Mitte des 20. Jahrhunderts (gegründet 1951; Michael Cardew, Ladi Kwali und Töpfer in Abuja)",
+    "ha": "Tsakiyar ƙarni na 20 (an kafa 1951; Michael Cardew, Ladi Kwali da masu tukwane na Abuja)",
+    "yo": "Àárín ọ̀rúndún ogún (dá sílẹ̀ ní 1951; Michael Cardew, Ladi Kwali àti àwọn amọ̀ Abuja)",
+    "ig": "Etiti narị afọ nke 20 (tọrọ ntọala 1951; Michael Cardew, Ladi Kwali na ndị na-akpụ ite Abuja)"
+  },
+  "summary": {
+    "en": "High-fire reduction stoneware glaze developed by Michael Cardew at the Abuja Pottery Training Centre (founded 1951, celebrated for the coiled and slip-inlaid stoneware of Ladi Kwali). Traditional Gwari pottery was unglazed low-fired earthenware; at Abuja, Cardew formulated glaze A.4 from local Nigerian feldspar, vein quartz, lime, and iron-bearing Abuja clay to produce natural olive-celadon and warm stoneware surfaces.",
+    "de": "Hochtemperatur-Reduktions-Steinzeugglasur, entwickelt von Michael Cardew am Töpfereiausbildungszentrum Abuja (gegründet 1951, bekannt für die aufgebauten und mit Engobe verzierten Gefäße von Ladi Kwali). Während traditionelle Gwari-Keramik unglasiert war, formulierte Cardew in Abuja die Glasur A.4 aus lokalem nigerianischem Feldspat, Quarz, Kalk und eisenhaltigem Abuja-Ton.",
+    "ha": "Gilashin tukwane mai ƙarfi na wuta mai zafi wanda Michael Cardew ya ƙirƙira a Cibiyar Koyon Tukwane ta Abuja (wanda aka kafa a 1951, sananne da aikin Ladi Kwali). Tukwanen gargajiya na Gwari ba su da gilashi, amma a Abuja Cardew ya haɗa feldspar na Nijeriya, quartz, farar ƙasa da yumɓun Abuja mai ƙarfe don samar da gilashin A.4.",
+    "yo": "Amọ̀ dídán iná gíga tí Michael Cardew ṣe ní Ilé-Ẹ̀kọ́ Amọ̀ Abuja (tí a dá sílẹ̀ ní 1951, tí ó gbajúmọ̀ fún iṣẹ́ Ladi Kwali). Amọ̀ ìbílẹ̀ Gwari kò ní ìbòrí dídán, ṣùgbọ́n ní Abuja Cardew lo feldspar ilẹ̀ Nàìjíríà, quartz, èérú òkúta (whiting) àti amọ̀ Abuja láti ṣe adalu A.4.",
+    "ig": "Glaze nkume ọkụ dị elu nke Michael Cardew mepụtara na Ụlọ Ọzụzụ Ite Abuja (tọrọ ntọala na 1951, a ma ama maka ọrụ Ladi Kwali). Ite ọdịnala Gwari enweghị glaze, mana na Abuja Cardew jikọtara feldspar Naịjirịa, quartz, whiting na ụrọ Abuja nwere ígwè iji mepụta usoro A.4."
+  },
+  "safety": {
+    "en": "Lead-free glaze. Feldspar, silica, and raw clay contain respirable crystalline silica; mix wet and wear a fitted particulate respirator when weighing dry powders.",
+    "de": "Bleifreie Glasur. Feldspat, Quarz und Rohton enthalten lungengängigen kristallinen Quarzstaub; nass anmischen und beim Abwiegen trockener Pulver eine Feinstaubmaske tragen.",
+    "ha": "Gilashi ne marar gubar dalma (lead-free). Feldspar, silica da ɗanyen yumɓu suna ɗauke da ƙurar quartz mai illa ga huhu; a haɗa da ruwa ko a sa abin rufe baki da hanci lokacin auna busasshen foda.",
+    "yo": "Ìbòrí yìí kò ní òjé (lead). Feldspar, silica àti amọ̀ tútù ní erùpẹ̀ crystalline silica tí ó lè ba ẹ̀dọ̀fóró jẹ́; fi omi pò ó tàbí kí o wọ ìbòjú erùpẹ̀ nígbà tí o bá ń wọn ìyẹ̀fun gbígbẹ.",
+    "ig": "Glaze a enweghị lead. Feldspar, silica na ụrọ ọhụrụ nwere ntụ crystalline silica nke na-emerụ akpa ume; gwakọta na mmiri ma ọ bụ yiri ihe mkpuchi iku ume mgbe ị na-atụ ntụ akọrọ."
+  },
+  "firing": {
+    "cone": "10–11",
+    "celsius": [1280, 1300],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "Fired in wood- and oil-fueled reduction kilns at Abuja to cone 10–11 (about 1280–1300 °C), reducing the 0.78% iron oxide from the Abuja clay to produce celadon-green to olive tones.",
+      "de": "Gebrannt in holz- und ölgefeuerten Reduktionsöfen in Abuja bei Kegel 10–11 (etwa 1280–1300 °C), wobei die etwa 0,78 % Eisenoxid aus dem Abuja-Ton zu Seladon- bis Olivtönen reduziert werden.",
+      "ha": "Ana gasawa a cikin tanderun itace ko mai a Abuja zuwa cone 10–11 (kimanin 1280–1300 °C) cikin yanayin reduction don mayar da ƙarfen yumɓun Abuja ya zama launin seladon.",
+      "yo": "A máa ń sun ún nínú ààrò igi tàbí epo ní Abuja títí dé cone 10–11 (nǹkan bí 1280–1300 °C) nínú afẹ́fẹ́ reduction láti mú àwọ̀ ewé seladon jáde láti inú irin amọ̀ Abuja.",
+      "ig": "A na-akpọ ya n'ọkụ nkụ ma ọ bụ mmanụ na Abuja ruo cone 10–11 (ihe dịka 1280–1300 °C) n'ọnọdụ reduction iji mee ka ígwè dị n'ụrọ Abuja tụgharịa gaa n'agba celadon."
+    },
+    "sources": ["C1", "P1", "A2"]
+  },
+  "recipe": {
+    "lines": [
+      { "material": "Matari Potash Feldspar (Nigeria)", "amount": 37.5 },
+      { "material": "Silica", "amount": 31.25 },
+      { "material": "Whiting", "amount": 21.25 },
+      { "material": "Abuja Clay", "amount": 10 }
+    ],
+    "additives": [],
+    "tested": false,
+    "note": {
+      "en": "Michael Cardew's Abuja A.4 recipe as recorded by Nirmala Patwardhan (37.5% Nigerian feldspar, 31.25% quartz, 21.25% whiting, 10% local Abuja/NGO red clay). The Matari feldspar and Abuja clay records supply verified Nigerian mineral chemistry; regional versions substitute current materials.",
+      "de": "Michael Cardews Rezept Abuja A.4 nach Nirmala Patwardhan (37,5 % nigerianischer Feldspat, 31,25 % Quarz, 21,25 % Kreide, 10 % lokaler Abuja-/NGO-Rotton). Matari-Feldspat und Abuja-Ton liefern dokumentierte nigerianische Mineralanalysen; regionale Versionen nutzen heutige Standardrohstoffe.",
+      "ha": "Tsarin Abuja A.4 na Michael Cardew kamar yadda Nirmala Patwardhan ya rubuta (37.5% feldspar na Nijeriya, 31.25% quartz, 21.25% whiting, 10% jan yumɓun Abuja/NGO).",
+      "yo": "Ìlànà Abuja A.4 ti Michael Cardew gẹ́gẹ́ bí Nirmala Patwardhan ṣe kọ ọ́ sílẹ̀ (37.5% feldspar Nàìjíríà, 31.25% quartz, 21.25% whiting, 10% amọ̀ pupa Abuja/NGO).",
+      "ig": "Usoro Abuja A.4 nke Michael Cardew dị ka Nirmala Patwardhan dere (37.5% feldspar Naịjirịa, 31.25% quartz, 21.25% whiting, 10% ụrọ uhie Abuja/NGO)."
+    },
+    "sources": ["C1", "P1", "A1", "D1"]
+  },
+  "sources": [
+    {
+      "id": "C1",
+      "citation": "Cardew, Michael, Pioneer Pottery, Longman, London, 1969 (reprint: American Ceramic Society, 2002).",
+      "isbn": "978-1574981421",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "P1",
+      "citation": "Patwardhan, Nirmala, A Handbook for Potters, Chapter 15 (quoting Michael Cardew's Abuja A.4 glaze).",
+      "url": "https://handbookforpotters.wordpress.com/2021/06/21/15-materials-used-tips-and-suggestions/",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "A1",
+      "citation": "Aliyu, Z. S., Garkida, A. D., Ali, E. A., and Dauda, M., \"Characterization of Feldspar by Instrumental Analytical Techniques\", in Characterization of Minerals, Metals, and Materials 2015, Springer, 2016 (Matari, Nigeria feldspar XRF).",
+      "url": "https://doi.org/10.1002/9781119093404.ch36",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "D1",
+      "citation": "Digitalfire Reference Library, \"A B Abuja Clay\" (chemical oxide analysis).",
+      "url": "https://digitalfire.com/material/a+b+abuja+clay",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "A2",
+      "citation": "Aberystwyth University Ceramics Collection, \"Ladi Kwali\" maker profile and Abuja Pottery stoneware records.",
+      "url": "https://ceramics-aberystwyth.com/maker/ladi-kwali/",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "openQuestions": ["The recipe has not been test-fired by Glazecalc (recipe.tested is false)."],
+  "guides": ["/guides/firing", "/guides/glazing-basics"]
+}

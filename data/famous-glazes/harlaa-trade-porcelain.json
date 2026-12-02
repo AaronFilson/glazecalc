@@ -1,0 +1,85 @@
+{
+  "slug": "harlaa-trade-porcelain",
+  "published": true,
+  "names": {
+    "en": "Ethiopian Trade & Fincan Porcelain Glaze",
+    "de": "Äthiopische Handels- und Fincan-Porzellanglasur",
+    "am": "የኢትዮጵያ የንግድ እና የፊንጃን ፖርሴሊን ግላዝ"
+  },
+  "native": {
+    "name": "የቡና ፊንጃን ፖርሴሊን (Cini / Fincan)",
+    "lang": "am"
+  },
+  "origin": {
+    "en": "Harlaa / Dire Dawa, Aksum, and Red Sea trade centers, Ethiopia (imported Chinese high-fired export porcelain)",
+    "de": "Harlaa / Dire Dawa, Aksum und Handelszentren am Roten Meer, Äthiopien (importiertes chinesisches Exportporzellan)",
+    "am": "ሃርላ / ድሬዳዋ፣ አክሱም እና የቀይ ባሕር የንግድ ማዕከላት፣ ኢትዮጵያ (የገባ የቻይና ፖርሴሊን)"
+  },
+  "period": {
+    "en": "Medieval Red Sea / Indian Ocean trade (12th–15th centuries at Harlaa) to modern Ethiopian coffee-ceremony porcelain cups (fincan / cini)",
+    "de": "Mittelalterlicher Rotmeer- und Indik-Handel (12.–15. Jh. in Harlaa) bis zu modernen äthiopischen Kaffeezeremonie-Tassen (Fincan / Cini)",
+    "am": "ከመካከለኛው ዘመን የቀይ ባሕር ንግድ (በሃርላ) እስከ ዘመናዊው የኢትዮጵያ ቡና ሥነ-ሥርዓት ፊንጃን (ሲኒ)"
+  },
+  "summary": {
+    "en": "Ethiopia's iconic indigenous pottery—including the black burnished jebena coffee pot and cooking vessels—is traditionally unglazed earthenware, while glazed ceramics entered Ethiopian material culture chiefly through maritime Indian Ocean and Red Sea trade: archaeological excavations at medieval Harlaa and Aksum uncovered Chinese celadon, white porcelain, and Islamic glazed wares, and today the Ethiopian buna coffee ceremony pairs the unglazed clay jebena with small handleless imported glazed porcelain cups (fincan or cini). Represented chemically by a Yuan/Ming Jingdezhen high-lime-alkali export porcelain glaze (Luanbai, Sun et al. 2026).",
+    "de": "Äthiopiens eigenständige Töpfertradition – allen voran die polierte Ton-Kaffeekanne Jebena – ist klassische unglasierte Irdenware, während glasierte Keramik vor allem über den Rotmeer- und Indik-Handel einzog: Grabungen im mittelalterlichen Harlaa brachten chinesisches Seladon und weißes Porzellan zutage, und heute verbindet die äthiopische Kaffeezeremonie die unglasierte Jebena mit kleinen henkellosen Porzellantassen (Fincan / Cini). Chemisch repräsentiert durch eine chinesische Export-Porzellanglasur (Luanbai nach Sun et al., 2026).",
+    "am": "የኢትዮጵያ ባህላዊ የሸክላ ሥራ—በተለይም ጥቁር የተወለወለው ጀበና እና የሸክላ ድስቶች—ያለ ግላዝ የሚሠራ ሲሆን፣ የተለኮሱ ግላዝ ያላቸው ዕቃዎች ግን በቀይ ባሕርና በሕንድ ውቅያኖስ ንግድ ገብተዋል። በሃርላና በአክሱም ቁፋሮዎች የቻይና ሴላዶን እና ነጭ ፖርሴሊን የተገኙ ሲሆን፣ ዛሬም በኢትዮጵያ ቡና ሥነ-ሥርዓት ከሸክላው ጀበና ጋር ትናንሽ የፖርሴሊን ሲኒዎች (ፊንጃን) ይቀርባሉ። ኬሚካላዊ ውቅሩ በSun et al. (2026) የቀረበውን የጂንግደዠን የውጭ ንግድ ፖርሴሊን ግላዝ (Luanbai) ይወክላል።"
+  },
+  "safety": {
+    "en": "High-fired lime-alkali porcelain glazes (SiO2/Al2O3 fluxed by CaO, K2O, and Na2O at Cone 9–11) are lead-free and food-safe for coffee and tea vessels. Raw feldspar, quartz, and kaolin dusts contain respirable crystalline silica; mix wet and wear respiratory protection.",
+    "de": "Hochgebrannte Kalk-Alkali-Porzellanglasuren (mit CaO, K2O und Na2O bei Kegel 9–11) sind bleifrei und lebensmittelecht für Kaffeetassen. Roher Quarz, Feldspat und Kaolin enthalten lungengängigen Quarzstaub; nass verarbeiten und Atemschutz tragen.",
+    "am": "በከፍተኛ ሙቀት የሚበስሉ የፖርሴሊን ግላዞች እርሳስ የሌላቸው (lead-free) እና ለቡና ሲኒ አገልግሎት ደህንነታቸው የተጠበቀ ነው። ጥሬ ኳርትዝ፣ ፌልድስፓር እና ካኦሊን አቧራ ሲሊካ ስላለው በእርጥብ ይቀላቅሉ እና መከላከያ ጭንብል ያድርጉ።"
+  },
+  "firing": {
+    "cone": "9–11",
+    "celsius": [1280, 1320],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "High-fired export porcelain glazes of this composition are fired in reduction around 1280–1320 °C (1300 °C in Sun et al., 2026).",
+      "de": "Hochgebrannte Export-Porzellanglasuren dieser Zusammensetzung werden in Reduktion bei etwa 1280–1320 °C gebrannt (1300 °C bei Sun et al., 2026).",
+      "am": "እንደዚህ ያሉ የንግድ ፖርሴሊን ግላዞች በreduction ሁኔታ ከ1280–1320 °C (በSun et al. 2026 መሠረት 1300 °C) ይበስላሉ።"
+    },
+    "sources": ["S1", "J1"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 72.71,
+      "Al2O3": 13.87,
+      "CaO": 5.05,
+      "K2O": 4.03,
+      "Na2O": 2.12,
+      "Fe2O3": 0.89,
+      "MgO": 0.21,
+      "P2O5": 0.06,
+      "TiO2": 0.05
+    },
+    "note": {
+      "en": "Oxide composition (wt%) of Jingdezhen lime-alkali porcelain Luanbai glaze reported by Sun et al. (2026), Table 1 (total 98.99 wt%), representing the high-fired Chinese porcelain tradition exported along Red Sea and Indian Ocean networks to Harlaa, Ethiopia and ancestor to modern porcelain fincan coffee cups.",
+      "de": "Oxidzusammensetzung (Gew.-%) der Jingdezhen-Kalk-Alkali-Porzellanglasur Luanbai nach Sun et al. (2026), Tabelle 1 (Summe 98,99 Gew.-%), stellvertretend für über das Rote Meer nach Harlaa (Äthiopien) gehandeltes Exportporzellan.",
+      "am": "በSun et al. (2026) ሠንጠረዥ 1 ላይ የቀረበው የጂንግደዠን ፖርሴሊን Luanbai ግላዝ ኬሚካላዊ ውቅር (% wt)፣ ወደ ሃርላ እና ኢትዮጵያ በንግድ የገባውን የፖርሴሊን ወግ ይወክላል።"
+    },
+    "sources": ["S1"]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Sun J., Li Q., Xia X., and Tang M., 'Effect of Luanbai Glaze on the Coloration of Cobalt Pigment in Yuan Dynasty Jingdezhen Porcelains: An Experimental Study', Materials 19(11), 2026, 2254 (Table 1, Luanbai glaze).",
+      "url": "https://doi.org/10.3390/ma19112254",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "J1",
+      "citation": "Jia L., Zhang M., Yu Y., Li Z., et al., 'The Coloring Mechanism of Opaque Glazes from the Changsha Kiln of the Tang Dynasty', Materials 17(23), 2024, 5803 (Indian Ocean / Red Sea maritime trade export stoneware glazes).",
+      "url": "https://doi.org/10.3390/ma17235803",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "W1",
+      "citation": "Wikipedia contributors, 'Coffee ceremony of Ethiopia and Eritrea', Wikipedia (documenting the unglazed clay jebena and handleless porcelain finjal / cini cups, accessed 2026-12-02).",
+      "url": "https://en.wikipedia.org/wiki/Coffee_ceremony_of_Ethiopia_and_Eritrea",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

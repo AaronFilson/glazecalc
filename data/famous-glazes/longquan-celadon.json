@@ -1,0 +1,119 @@
+{
+  "slug": "longquan-celadon",
+  "published": true,
+  "names": {
+    "en": "Longquan Celadon",
+    "de": "Longquan-Seladon",
+    "zh-Hans": "龙泉青瓷",
+    "zh-Hant": "龍泉青瓷"
+  },
+  "native": {
+    "name": "龍泉青瓷",
+    "lang": "zh-Hant"
+  },
+  "origin": {
+    "en": "Longquan (Dayao, Jincun, and Xiaomei kilns), Zhejiang Province, China",
+    "de": "Longquan (Öfen in Dayao, Jincun und Xiaomei), Provinz Zhejiang, China",
+    "zh-Hans": "中国浙江省龙泉（大窑、金村、小梅窑址）",
+    "zh-Hant": "中國浙江省龍泉（大窯、金村、小梅窯址）"
+  },
+  "period": {
+    "en": "Southern Song to Ming dynasties, 12th–16th centuries",
+    "de": "Südliche Song- bis Ming-Dynastie, 12.–16. Jahrhundert",
+    "zh-Hans": "南宋至明代，12至16世纪",
+    "zh-Hant": "南宋至明代，12至16世紀"
+  },
+  "summary": {
+    "en": "The thick, jade-like high-fired lime-alkali celadon glaze of Longquan in Zhejiang Province, celebrated in pale powder-blue (fenqing) and deep plum-green (meiziqing) varieties. Made from weathered feldspathic porcelain stone mixed with limestone or wood-ash flux and iron-bearing local zijin clay, it matures in wood-fired dragon kilns under heavy reduction over pale or iron-rich stoneware bodies.",
+    "de": "Die dicke, jadeartige, hochgebrannte Kalk-Alkali-Seladonglasur aus Longquan in der Provinz Zhejiang, berühmt in blassem Pulverblau (fenqing) und tiefem Pflaumengrün (meiziqing). Aus verwittertem feldspathaltigem Porzellanstein, Kalkstein- oder Holzasche-Flussmittel und lokalem eisenhaltigem Zijin-Ton hergestellt, reift sie in holzbefeuerten Drachenöfen in starker Reduktion.",
+    "zh-Hans": "产于浙江龙泉的高温石灰碱釉青瓷，以粉青与梅子青著称，釉层厚润如玉。传统上以风化瓷石配石灰石或草木灰助熔，并加入少量含铁的当地紫金土，在龙窑强还原气氛中烧成。",
+    "zh-Hant": "產於浙江龍泉的高溫石灰鹼釉青瓷，以粉青與梅子青著稱，釉層厚潤如玉。傳統上以風化瓷石配石灰石或草木灰助熔，並加入少量含鐵的當地紫金土，在龍窯強還原氣氛中燒成。"
+  },
+  "safety": {
+    "en": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+    "de": "Traditionelles Longquan-Seladon ist eine bleifreie, hochgebrannte Kalk-Alkali-Silikatglasur. Trockener Porzellanstein, Zijin-Ton und Schlämmkreide enthalten kristallinen Quarz oder feinen Staub; nass anmischen und beim Abwiegen trockener Pulver eine geeignete Staubschutz- oder Atemschutzmaske tragen.",
+    "zh-Hans": "传统龙泉青瓷为无铅高温石灰碱硅酸盐釉。干粉瓷石、紫金土与碳酸钙含游离二氧化硅及细微粉尘；请湿法配釉，称量干料时佩戴防尘口罩或呼吸防护器具。",
+    "zh-Hant": "傳統龍泉青瓷為無鉛高溫石灰鹼矽酸鹽釉。乾粉瓷石、紫金土與碳酸鈣含游離二氧化矽及細微粉塵；請濕法配釉，稱量乾料時佩戴防塵口罩或呼吸防護器具。"
+  },
+  "firing": {
+    "cone": "9–10",
+    "celsius": [1250, 1300],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "Fired in wood-fueled dragon kilns under reduction around 1250–1300 °C so dissolved iron reduces toward ferrous (Fe2+) states, yielding blue-green to olive-green jade-like tones.",
+      "de": "Gebrannt in holzbefeuerten Drachenöfen in Reduktion bei etwa 1250–1300 °C, wodurch gelöstes Eisen in den zweiwertigen Zustand (Fe2+) reduziert wird und blaugrüne bis olivgrüne Jadetöne entstehen.",
+      "zh-Hans": "在柴烧龙窑约 1250–1300 °C 的还原气氛中烧成，使釉中铁还原为亚铁离子（Fe2+），呈现粉青、梅子青等温润玉色。",
+      "zh-Hant": "在柴燒龍窯約 1250–1300 °C 的還原氣氛中燒成，使釉中鐵還原為亞鐵離子（Fe2+），呈現粉青、梅子青等溫潤玉色。"
+    },
+    "sources": ["W1", "H1"]
+  },
+  "recipe": {
+    "lines": [
+      { "material": "Jingdezhen Porcelain Stone, Nangang", "amount": 80 },
+      { "material": "Whiting", "amount": 20 },
+      { "material": "Longquan Zijin Soil, Gaojitou", "amount": 5 }
+    ],
+    "tested": false,
+    "note": {
+      "en": "Historical lime-alkali celadon reconstruction following the documented southern Chinese 80:20 porcelain-stone-to-limestone ratio with 5 parts Gaojitou zijin soil (紫金土) from Dayao for iron coloration, using verified Chinese raw material analyses from He et al. (arXiv:1511.07825). Calculated, not yet test-fired; fire test tiles before using.",
+      "de": "Rekonstruktion einer historischen Kalk-Alkali-Seladonglasur nach dem dokumentierten südchinesischen Verhältnis von 80:20 aus Porzellanstein und Kalkstein mit 5 Teilen Gaojitou-Zijin-Erde (紫金土) aus Dayao für die Eisenfärbung auf Basis verifizierter Analysen chinesischer Rohstoffe nach He et al. (arXiv:1511.07825). Berechnet, noch nicht probegebrannt; vor Verwendung Probekacheln brennen.",
+      "zh-Hans": "依据中国南方传统青瓷约 80:20 的瓷石与石灰石配比，并加入 5 份大窑高际头紫金土提供铁着色，采用何子杨等（arXiv:1511.07825）发表的中国原料化学成分数据构建的石灰碱青瓷配方。此配方为计算结果，尚未试烧，使用前请先做试片。",
+      "zh-Hant": "依據中國南方傳統青瓷約 80:20 的瓷石與石灰石配比，並加入 5 份大窯高際頭紫金土提供鐵著色，採用何子楊等（arXiv:1511.07825）發表的中國原料化學成分數據建構的石灰鹼青瓷配方。此配方為計算結果，尚未試燒，使用前請先做試片。"
+    },
+    "sources": ["H1", "S2", "W1"]
+  },
+  "analysis": {
+    "oxides": {
+      "SiO2": 65.4,
+      "Al2O3": 14.6,
+      "CaO": 13.4,
+      "K2O": 4.0,
+      "Fe2O3": 0.7,
+      "MgO": 0.7,
+      "Na2O": 0.2,
+      "P2O5": 0.4,
+      "TiO2": 0.08
+    },
+    "note": {
+      "en": "Comparative Southern Song lime-alkali celadon oxide analysis (wt%, total 99.48%) for Hangzhou Guan Glaze 1 from Nigel Wood, Chinese Glazes (1999), Table 29 (p. 82) / Glazy #3825; Dayao Longquan celadons share this lime-alkali silicate system with slightly higher iron (1.0–2.5 wt% Fe2O3).",
+      "de": "Vergleichende Oxidanalyse eines südlichen Song-Kalk-Alkali-Seladons (Gew.-%, Summe 99,48 %) für Hangzhou Guan Glaze 1 aus Nigel Wood, Chinese Glazes (1999), Tabelle 29 (S. 82) / Glazy #3825; Dayao-Longquan-Seladone teilen dieses System bei meist etwas höherem Eisengehalt (1,0–2,5 Gew.-% Fe2O3).",
+      "zh-Hans": "南宋石灰碱青瓷对比化学成分（重量百分比，总计 99.48%）：杭州官窑 1 号釉，引自 Nigel Wood《Chinese Glazes》（1999）表 29（第 82 页）/ Glazy #3825；龙泉大窑青瓷属同一石灰碱体系，氧化铁含量通常略高（1.0–2.5 wt%）。",
+      "zh-Hant": "南宋石灰鹼青瓷對比化學成分（重量百分比，總計 99.48%）：杭州官窯 1 號釉，引自 Nigel Wood《Chinese Glazes》（1999）表 29（第 82 頁）/ Glazy #3825；龍泉大窯青瓷屬同一石灰鹼體系，氧化鐵含量通常略高（1.0–2.5 wt%）。"
+    },
+    "sources": ["W1", "G1"]
+  },
+  "sources": [
+    {
+      "id": "W1",
+      "citation": "Wood N., Chinese Glazes: Their Origins, Chemistry, and Recreation, London: A & C Black / Philadelphia: University of Pennsylvania Press, 1999, Chapter 4 ('Longquan, Guan and Ge'), Table 29, p. 82.",
+      "isbn": "978-0812234763",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "G1",
+      "citation": "Glazy, 'Hangzhou Guan Glaze 1' (record #3825, citing Nigel Wood, Chinese Glazes, p. 82, Table 29).",
+      "url": "https://glazy.org/recipes/3825",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "H1",
+      "citation": "He Z., Zhang M., Zhang H., 'Data-driven research on chemical features of Jingdezhen and Longquan celadon by energy dispersive X-ray fluorescence', Ceramics International 42(4), 2016, pp. 5123–5129 (preprint arXiv:1511.07825, 2015).",
+      "url": "https://arxiv.org/abs/1511.07825",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "S2",
+      "citation": "Sheridan S., 'Chinese Celadon Glazes: Porcelain Stone and Limestone Traditions' (longquan/qingbai 75–80% stone to 20–25% limestone flux).",
+      "url": "https://www.stevesheridan.com/",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "M1",
+      "citation": "The Metropolitan Museum of Art, 'Vase', Longquan ware celadon porcelain, Southern Song dynasty (13th century), accession 27.119.2.",
+      "url": "https://www.metmuseum.org/art/collection/search/51050",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

@@ -27,6 +27,7 @@ import {
   FamousGlaze,
   FamousGlazes,
   celsiusText,
+  famousGlazeUrl,
   famousGlazesUrl,
   localVersion,
   nativeRecipe,
@@ -312,6 +313,35 @@ describe("a famous glaze's route", () => {
     httpMock().expectOne('/i18n/famous-glazes/ta.json').flush([fixture]);
     expect((await all).map((glaze) => glaze.slug)).toEqual(['fixture-celadon']);
   });
+
+  it('fetches and caches the per-glaze file when the index entry is lightweight, and retries after an error', async () => {
+    const service = TestBed.inject(FamousGlazes);
+    const indexEntry = {
+      slug: fixture.slug,
+      lead: fixture.lead,
+      names: fixture.names,
+      native: fixture.native,
+      origin: fixture.origin,
+      period: fixture.period,
+      summary: fixture.summary
+    };
+    const first = service.bySlug('fixture-celadon');
+    await settle();
+    httpMock().expectOne(famousGlazesUrl('en')).flush([indexEntry]);
+    await settle();
+    httpMock()
+      .expectOne(famousGlazeUrl('en', 'fixture-celadon'))
+      .flush(null, { status: 503, statusText: 'Service Unavailable' });
+    expect(await first).toBeUndefined();
+
+    // Retries after failure, then caches the resolved detail across subsequent calls.
+    const second = service.bySlug('fixture-celadon');
+    await settle();
+    httpMock().expectOne(famousGlazeUrl('en', 'fixture-celadon')).flush(fixture);
+    expect((await second)?.slug).toBe('fixture-celadon');
+    expect((await service.bySlug('fixture-celadon'))?.slug).toBe('fixture-celadon');
+    httpMock().expectNone(famousGlazeUrl('en', 'fixture-celadon'));
+  });
 });
 
 describe("a famous glaze's page", () => {
@@ -574,6 +604,72 @@ describe("a famous glaze's page", () => {
       const versions = { '': { lines: [['No Such Frit', 100]], verdict: 'poor' } };
       setUp({ ...iznik, versions } as unknown as FamousGlaze);
       expect(await openTwice()).toBeNull();
+    });
+
+    it('opens the regional version from #famous-open-local when a native glaze has a regional version', async () => {
+      setUp(fixture);
+      localStorage.setItem('session', 'account');
+      const rendered = TestBed.createComponent(FamousGlazePage);
+      await settle(rendered);
+      await settle(rendered);
+      const page = rendered.nativeElement as HTMLElement;
+      expect(page.querySelector('#famous-open-local')).toBeNull();
+
+      const region = page.querySelector('#famous-region') as HTMLSelectElement;
+      region.value = 'US';
+      region.dispatchEvent(new Event('change'));
+      await settle(rendered);
+      const openLocalBtn = page.querySelector('#famous-open-local') as HTMLAnchorElement | null;
+      expect(openLocalBtn).not.toBeNull();
+      const navigate = vi.spyOn(TestBed.inject(Router), 'navigateByUrl').mockResolvedValue(true);
+      openLocalBtn!.click();
+      const verify = await vi.waitFor(() => httpMock().expectOne(API + '/verify'));
+      verify.flush({ msg: 'User verified', id: 'u1', email: 'a@b.com' });
+      await vi.waitFor(() => expect(navigate).toHaveBeenCalledWith('/recipe'));
+      const recipe = TestBed.inject(PendingRecipeService).take()!;
+      expect(recipe.title).toBe('Fixture celadon');
+      expect(recipe.notes).toBe('Calculated, not yet test-fired: fire test tiles before use.');
+      expect(recipe.materials.map((m) => [m.name, m.amount])).toEqual([
+        ['Silica', '32.3'],
+        ['Whiting', '20.9'],
+        ['G-200 2R Feldspar', '25.1'],
+        ['Glomax LL Calcined Kaolin', '21.7']
+      ]);
+      expect(recipe.additives?.map((a) => [a.name, a.amount])).toEqual([['Red iron oxide', '1.5']]);
+    });
+
+    it('shows calculated warning and opens the US regional version for a non-lead analysis-only glaze', async () => {
+      const analysisOnly = {
+        ...fixture,
+        recipe: null,
+        analysis: {
+          oxides: { SiO2: 68, Al2O3: 14, CaO: 11, K2O: 4 },
+          additives: [{ record: additive('Copper oxide', 'CuO'), amount: 2 }],
+          sources: ['T2']
+        }
+      } as unknown as FamousGlaze;
+      const { page } = await render(analysisOnly);
+      expect(page.querySelector('#famous-recipe')).toBeNull();
+      expect(page.querySelector('#famous-history')).toBeNull();
+      expect(page.querySelector('#famous-analysis')).not.toBeNull();
+      expect(page.querySelector('#famous-untested')?.textContent).toContain('Calculated, not yet test-fired.');
+      expect(page.querySelector('#famous-open-local')).toBeNull();
+
+      const navigate = vi.spyOn(TestBed.inject(Router), 'navigateByUrl').mockResolvedValue(true);
+      (page.querySelector('#famous-open') as HTMLAnchorElement).click();
+      const guest = await vi.waitFor(() => httpMock().expectOne({ method: 'POST', url: API + '/guest' }));
+      guest.flush(TRIAL);
+      await vi.waitFor(() => expect(navigate).toHaveBeenCalledWith('/recipe'));
+      const recipe = TestBed.inject(PendingRecipeService).take()!;
+      expect(recipe.title).toBe('Fixture celadon');
+      expect(recipe.notes).toBe('Calculated, not yet test-fired: fire test tiles before use.');
+      expect(recipe.materials.map((m) => [m.name, m.amount])).toEqual([
+        ['Silica', '32.3'],
+        ['Whiting', '20.9'],
+        ['G-200 2R Feldspar', '25.1'],
+        ['Glomax LL Calcined Kaolin', '21.7']
+      ]);
+      expect(recipe.additives?.map((a) => [a.name, a.amount])).toEqual([['Copper oxide', '2']]);
     });
   });
 });

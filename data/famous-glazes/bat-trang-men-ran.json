@@ -1,0 +1,92 @@
+{
+  "slug": "bat-trang-men-ran",
+  "published": true,
+  "names": {
+    "en": "Bát Tràng men rạn",
+    "de": "Bát-Tràng-Men-rạn-Glasur",
+    "vi": "Men rạn Bát Tràng"
+  },
+  "native": {
+    "name": "Men rạn Bát Tràng",
+    "lang": "vi"
+  },
+  "origin": {
+    "en": "Bát Tràng village, Gia Lâm, Hanoi, Vietnam",
+    "de": "Dorf Bát Tràng, Gia Lâm, Hanoi, Vietnam",
+    "vi": "Làng gốm Bát Tràng, Gia Lâm, Hà Nội, Việt Nam"
+  },
+  "period": {
+    "en": "Lê Trung Hưng to Nguyễn dynasties, from the late 16th century onward",
+    "de": "Lê-Trung-Hưng- bis Nguyễn-Dynastie, ab dem späten 16. Jahrhundert",
+    "vi": "Từ thời Lê Trung Hưng đến thời Nguyễn, khoảng cuối thế kỷ XVI trở đi"
+  },
+  "summary": {
+    "en": "The iconic crackle ash glaze (men rạn) of Bát Tràng stoneware, developed from traditional rice-husk ash glaze (men tro) by pairing a high-silica, lime-fluxed glaze with a pale stoneware body so controlled thermal-expansion mismatch networks the surface with fine crazing, traditionally stained with ink or yam dye after firing.",
+    "de": "Die charakteristische Krakelé-Ascheglasur (men rạn) aus Bát Tràng, entwickelt aus der traditionellen Reishülsenasche-Glasur (men tro), indem eine kieselsäurereiche, kalkgeflusste Glasur auf einen hellen Steinzeugscherben abgestimmt wird, sodass beim Abkühlen ein feines Craquelé entsteht, das traditionell mit Tusche oder Yams-Farbstoff eingerieben wird.",
+    "vi": "Dòng men rạn đặc trưng của gốm Bát Tràng, phát triển trên nền men tro trấu truyền thống bằng cách phối hợp lớp men giàu silica và vôi với xương gốm sáng màu để tạo độ chênh lệch giãn nở nhiệt có chủ đích, hình thành mạng lưới rạn được đánh màu bằng mực tàu hoặc nước củ nâu sau khi nung."
+  },
+  "safety": {
+    "en": "Traditional Bát Tràng men rạn and men tro are lead-free, high-fired calcium-silicate ash glazes. Because men rạn is deliberately crazed across its surface, unsealed crackle glazes can harbor food residue or moisture and are best reserved for decorative or ritual wares rather than acidic food storage. Dry rice-husk ash and slaked lime are caustic and contain silica; wear gloves, eye protection, and a respirator when handling dry materials.",
+    "de": "Traditionelle Bát-Tràng-Men-rạn- und Men-tro-Glasuren sind bleifreie, hochgebrannte Kalzium-Silikat-Ascheglasuren. Da die Glasur absichtlich über die gesamte Oberfläche krakeliert ist, kann unversiegeltes Craquelé Speisereste oder Feuchtigkeit aufnehmen und eignet sich besser für Zier- und Ritualgefäße als für saure Lebensmittel. Trockene Reishülsenasche und gelöschter Kalk sind ätzend und enthalten Siliziumdioxid; Handschuhe, Augenschutz und Atemschutzmaske tragen.",
+    "vi": "Men rạn và men tro Bát Tràng truyền thống là men tro silicat-canxi nung nhiệt độ cao, không chứa chì. Do bề mặt men được tạo rạn có chủ đích, đồ men rạn không phủ kín vết rạn có thể đọng ẩm hoặc cặn thực phẩm, nên phù hợp nhất cho đồ thờ cúng và trang trí thay vì đựng thực phẩm có tính axit. Tro trấu khô và vôi tôi có tính kiềm ăn da và chứa bụi silica; hãy đeo găng tay, kính bảo hộ và khẩu trang lọc bụi khi thao tác với nguyên liệu khô."
+  },
+  "firing": {
+    "cone": "6–10",
+    "celsius": [1200, 1300],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "High-fired in traditional stepped or wood-fired kilns around 1200–1300 °C, with cooling and glaze thickness (about 0.2–0.4 mm) tuned to control the crackle network.",
+      "de": "Hochgebrannt in traditionellen Stufen- oder Holzöfen bei etwa 1200–1300 °C, wobei Abkühlung und Glasurschichtdicke (etwa 0,2–0,4 mm) das Rissnetzwerk steuern.",
+      "vi": "Nung nhiệt độ cao trong lò bầu hoặc lò truyền thống ở khoảng 1200–1300 °C, điều chỉnh chế độ làm nguội và độ dày lớp men (khoảng 0,2–0,4 mm) để tạo mạng lưới vết rạn."
+    },
+    "sources": ["NM1", "BT1"]
+  },
+  "recipe": {
+    "lines": [
+      { "material": "Vietnam Rice Husk Ash (Tro trấu)", "amount": 12 },
+      { "material": "Slaked Lime (Calcium Hydroxide)", "amount": 4.7 },
+      { "material": "Trúc Thôn White Clay (Đất sét trắng Trúc Thôn)", "amount": 2.5 }
+    ],
+    "tested": false,
+    "note": {
+      "en": "Traditional Bát Tràng men tro (rice-husk ash glaze) folk formula quoted from Bùi Xuân Đính (ed., 2013): 12 bowls (bát) rice-husk ash, 4.7 bowls slaked lime, and 2.5 bowls white clay, washed and decanted in water. Note that the historic source records these proportions in traditional bowl (bát) volume measures rather than weight percent; they are entered here directly as batch parts with verified Vietnamese rice-husk ash and Trúc Thôn white clay analyses. Calculated, not yet test-fired; calibrate by weight and fire test tiles before using.",
+      "de": "Überliefertes Volksrezept der Bát-Tràng-Men-tro-Glasur nach Bùi Xuân Đính (Hrsg., 2013): 12 Schalen (bát) Reishülsenasche, 4,7 Schalen gelöschter Kalk und 2,5 Schalen weißer Ton, in Wasser geschlämmt und dekantiert. Die historische Quelle nennt Schalen-Volumenanteile statt Gewichtsprozent; sie sind hier direkt als Versatzteile mit verifizierten Analysen vietnamesischer Reishülsenasche und Trúc-Thôn-Ton eingetragen. Berechnet, noch nicht probegebrannt; nach Gewicht kalibrieren und Probekacheln brennen.",
+      "vi": "Công thức dân gian truyền thống của men tro Bát Tràng trích từ Bùi Xuân Đính (chủ biên, 2013): 12 bát tro trấu, 4,7 bát vôi tôi và 2,5 bát đất sét trắng, hòa nước lắng gạn lấy phần men mịn. Lưu ý tài liệu truyền thống ghi tỷ lệ theo đơn vị thể tích (bát) chứ không phải phần trăm khối lượng; ở đây tạm đưa trực tiếp theo phần phối liệu cùng số liệu phân tích tro trấu Việt Nam và đất sét trắng Trúc Thôn. Công thức mới tính toán, chưa nung thử; cần hiệu chỉnh theo khối lượng và nung mẫu thử trước khi sử dụng."
+    },
+    "sources": ["BT1"]
+  },
+  "sources": [
+    {
+      "id": "NM1",
+      "citation": "Bảo tàng Lịch sử Quốc gia (Vietnam National Museum of History), 'Sưu tập đồ gốm men rạn Bát Tràng có minh văn' (Collection of inscribed Bát Tràng crackle-glazed ceramics).",
+      "url": "https://baotanglichsu.vn/vi/Articles/1005/57/suu-tap-do-gom-men-ran-bat-trang-co-minh-van.html",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "VL1",
+      "citation": "Vietnam Law and Legal Forum Magazine, 'Bat Trang pottery village preserves heritage in digital age'.",
+      "url": "https://vietnamlawmagazine.vn/bat-trang-pottery-village-preserves-heritage-in-digital-age-71648.html",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "BT1",
+      "citation": "Bát Tràng Việt Nam, 'Men tro trấu Bát Tràng – lịch sử, thành phần, đặc điểm', quoting Bùi Xuân Đính (ed.), Bát Tràng – làng nghề, làng văn, Nhà xuất bản Hà Nội, 2013.",
+      "url": "https://battrangvietnam.vn/men-tro-trau-bat-trang-lich-su-thanh-phan-dac-diem.html",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "C1",
+      "citation": "Colomban Ph., Liem N. Q., Sagon G., Tinh H. X., Tăng Bá Hoành, 'Microstructure, composition and processing of 15th century Vietnamese porcelains and celadons', Journal of Cultural Heritage 4(3), 2003, pp. 187–197.",
+      "url": "https://doi.org/10.1016/S1296-2074(03)00045-1",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "L1",
+      "citation": "Liem N. Q., Thanh N. T., Colomban Ph., 'Reliability of Raman micro-spectroscopy in analysing ancient ceramics: the case of ancient Vietnamese porcelain and celadon glazes', Journal of Raman Spectroscopy 33(4), 2002, pp. 287–294.",
+      "url": "https://doi.org/10.1002/jrs.854",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "sawankhalok-celadon",
+  "published": true,
+  "names": {
+    "en": "Sawankhalok Celadon",
+    "de": "Sawankhalok-Seladon",
+    "th": "สังคโลก"
+  },
+  "native": {
+    "name": "สังคโลก",
+    "lang": "th"
+  },
+  "origin": {
+    "en": "Si Satchanalai (Sawankhalok) and Sukhothai kiln complexes, Sukhothai Province, Thailand",
+    "de": "Brennöfen von Si Satchanalai (Sawankhalok) und Sukhothai, Provinz Sukhothai, Thailand",
+    "th": "เตาศรีสัชนาลัย (สวรรคโลก) และสุโขทัย จังหวัดสุโขทัย ประเทศไทย"
+  },
+  "period": {
+    "en": "Sukhothai to early Ayutthaya period, about 14th–16th centuries",
+    "de": "Sukhothai- bis frühe Ayutthaya-Zeit, etwa 14.–16. Jahrhundert",
+    "th": "สมัยสุโขทัยถึงอยุธยาตอนต้น ราวพุทธศตวรรษที่ 19–21 (คริสต์ศตวรรษที่ 14–16)"
+  },
+  "summary": {
+    "en": "The high-fired, pooled sea-green to olive-green celadon glaze of Thai Sawankhalok (Si Satchanalai) stoneware, traditionally compounded from local wood ash and iron-bearing regional clays and fired in reduction in cross-draft bank kilns. This recipe follows the contemporary Thai wood-ash celadon formula CG25-20 published in Chiang Mai Journal of Science (2025) using Lampang kaolin and wood ash with a 1% iron addition.",
+    "de": "Die hochgebrannte, in Vertiefungen tief meergrün bis olivgrün zusammenlaufende Seladonglasur des thailändischen Sawankhalok-Steinzeugs (Si Satchanalai), traditionell aus heimischer Holzasche und eisenhaltigen Tonen in Reduktion gebrannt. Das Rezept folgt der im Chiang Mai Journal of Science (2025) veröffentlichten thailändischen Holzasche-Seladonformel CG25-20 aus Lampang-Kaolin und Holzasche mit 1 % Eisenzusatz.",
+    "th": "เคลือบศิลาดลสีเขียวอมฟ้าถึงเขียวมะกอกของเครื่องปั้นดินเผาสังคโลก (ศรีสัชนาลัย) ที่เผาไฟแรงในบรรยากาศรีดักชันด้วยขี้เถ้าไม้และดินท้องถิ่น สูตรนี้ดัดแปลงจากสูตรเคลือบศิลาดลสมัยใหม่ CG25-20 ในวารสาร Chiang Mai Journal of Science (2025) โดยใช้ดินขาวลำปางและขี้เถ้าไม้ร่วมกับเหล็กออกไซด์ 1%"
+  },
+  "safety": {
+    "en": "Traditional Sawankhalok celadon is a lead-free, high-fired calcium-silicate wood-ash glaze. Dry wood ash is caustic and clays contain crystalline silica; wear gloves, eye protection, and a respirator when weighing dry materials, and mix wet.",
+    "de": "Traditionelles Sawankhalok-Seladon ist eine bleifreie, hochgebrannte Kalziumsilikat-Holzascheglasur. Trockene Holzasche ist ätzend und Tone enthalten kristallines Siliziumdioxid; beim Abwiegen trockener Rohstoffe Handschuhe, Augenschutz und Atemschutzmaske tragen und nass anmischen.",
+    "th": "เคลือบสังคโลกดั้งเดิมเป็นเคลือบขี้เถ้าไม้แคลเซียมซิลิเกตเผาไฟแรงที่ปราศจากตะกั่ว ขี้เถ้าไม้แห้งมีฤทธิ์กัดกร่อนและดินขาวมีผลึกซิลิกา ควรสวมถุงมือ แว่นตานิรภัย และหน้ากากกันฝุ่นขณะชั่งวัตถุดิบแห้ง และผสมแบบเปียก"
+  },
+  "firing": {
+    "cone": "8–10",
+    "celsius": [1200, 1280],
+    "atmosphere": "reduction",
+    "note": {
+      "en": "Historical Si Satchanalai kilns fired Sawankhalok celadons in reduction around 1200–1280 °C; Dechboon et al. (2025) fired formula CG25-20 at 1250 °C in reduction.",
+      "de": "Historische Öfen in Si Satchanalai brannten Sawankhalok-Seladon in Reduktion bei etwa 1200–1280 °C; Dechboon et al. (2025) brannten die Formel CG25-20 bei 1250 °C in Reduktion.",
+      "th": "เตาเผาศรีสัชนาลัยในอดีตเผาเคลือบสังคโลกในบรรยากาศรีดักชันราว 1200–1280 °C ส่วน Dechboon และคณะ (2025) ทดสอบเผาสูตร CG25-20 ที่ 1250 °C ในบรรยากาศรีดักชัน"
+    },
+    "sources": ["D1", "K1"]
+  },
+  "recipe": {
+    "lines": [
+      { "material": "Wood Ash (average of six)", "amount": 50 },
+      { "material": "Lampang Kaolin", "amount": 50 }
+    ],
+    "additives": [{ "material": "Red iron oxide", "amount": 1 }],
+    "tested": false,
+    "note": {
+      "en": "Adapted from Dechboon et al. (2025), formula CG25-20: 50 wt% longan wood ash, 30 wt% Lampang kaolin, and 20 wt% Lampang kaolin waste, plus 1 wt% San Kamphaeng red clay as an iron colorant (1250 °C, reduction). Uses Lampang Kaolin for the 50 wt% kaolin fraction alongside library Wood Ash (average of six) and 1% Red iron oxide to represent the local wood ash and red clay pending open-access XRF tables for those two materials. Calculated, not yet test-fired; fire test tiles before using.",
+      "de": "Angelehnt an Dechboon et al. (2025), Formel CG25-20: 50 Gew.-% Longan-Holzasche, 30 Gew.-% Lampang-Kaolin und 20 Gew.-% Lampang-Kaolinabfall sowie 1 Gew.-% roter San-Kamphaeng-Ton als Eisenfarbmittel (1250 °C, Reduktion). Verwendet Lampang Kaolin für die 50 %-Kaolinfraktion zusammen mit Wood Ash (average of six) und 1 % rotem Eisenoxid stellvertretend für Longanasche und roten Ton. Berechnet, noch nicht probegebrannt; vor Verwendung Probekacheln brennen.",
+      "th": "ดัดแปลงจากสูตร CG25-20 ของ Dechboon และคณะ (2025): ขี้เถ้าไม้ลำไย 50% ดินขาวลำปาง 30% และกากดินขาวลำปาง 20% ร่วมกับดินแดงสันกำแพง 1% เพื่อแต่งสีเหล็ก (เผาที่ 1250 °C บรรยากาศรีดักชัน) ในสูตรนี้ใช้ดินขาวลำปาง 50% ร่วมกับขี้เถ้าไม้มาตรฐานและเหล็กออกไซด์แดง 1% แทนขี้เถ้าลำไยและดินแดงซึ่งยังไม่มีตาราง XRF แบบเปิดเผย คำนวณจากข้อมูลอ้างอิง ยังไม่ได้เผาทดสอบจริง ควรเผาแผ่นทดสอบก่อนใช้งาน"
+    },
+    "sources": ["D1", "DF1"]
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "citation": "Dechboon N., Wilai A., Wilai P., Tungyai T., 'Sustainability in Celadon Glazes Using Lampang Kaolin Waste and Longan Wood Ash on The Characteristics and Heat-resistant Properties for Sankampang Kiln Wares', Chiang Mai Journal of Science 52(4), 2025, e2025047.",
+      "url": "https://doi.org/10.12982/CMJS.2025.047",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "K1",
+      "citation": "Karasu B., Andaş Ü. M., Ak G., 'Celadon Glazes', El-Cezerî Journal of Science and Engineering (2019), section on Thai / Si Satchanalai / Sawankhalok celadons.",
+      "url": "https://dergipark.org.tr/en/pub/elcezeri/issue/45318/530520",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "S1",
+      "citation": "Smithsonian National Museum of Asian Art, Sawankhalok / Si Satchanalai celadon bowl, accession FSC-P-2602.",
+      "url": "https://asia.si.edu/object/FSC-P-2602/",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "W1",
+      "citation": "Western Australian Museum, Maritime Archaeology Databases, Sawankhalok stoneware record (Abbott Collection), WAM abb4212.",
+      "url": "https://museum.wa.gov.au/maritime-archaeology-databases/wam/stoneware-abb4212",
+      "opened": "2026-12-02"
+    },
+    {
+      "id": "DF1",
+      "citation": "Digitalfire Reference Library, 'Lampang Kaolin' (Thai kaolin oxide analysis).",
+      "url": "https://digitalfire.com/material/lampang+kaolin",
+      "opened": "2026-12-02"
+    }
+  ],
+  "gaps": [],
+  "guides": ["/guides/firing", "/guides/safe-mixing"]
+}
