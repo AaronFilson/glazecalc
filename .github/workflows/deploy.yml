@@ -124,10 +124,11 @@ jobs:
   # Tells search engines that use IndexNow (Bing and others) that pages changed,
   # once the Live checks have passed, so they fetch a working site
   # (scripts/indexnow.mjs): every address in the sitemap when anything a page
-  # shows changed since the last commit sent, which a cache keeps. Production
-  # only (staging.yml has no such job). It cannot fail a deploy: it runs after
-  # it, continue-on-error, and the script exits 0 whatever IndexNow answers.
-  # Skip it on a hand-run deploy with indexnow: false.
+  # shows changed since the last commit sent, which a deploy.yml workflow
+  # artifact (indexnow-last) keeps. Production only (staging.yml has no such
+  # job). It cannot fail a deploy: it runs after it, continue-on-error, and the
+  # script exits 0 whatever IndexNow answers. Skip it on a hand-run deploy with
+  # indexnow: false.
   indexnow:
     needs: [deploy, check]
     if: github.event_name != 'workflow_dispatch' || inputs.indexnow != false
@@ -136,8 +137,7 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: read
-      # actions/cache/save requires writable cache scope when triggered via workflow_run.
-      actions: write
+      actions: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -150,42 +150,63 @@ jobs:
         with:
           node-version: 24
 
-      - name: The last commit sent
-        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      - name: Find the last commit sent
+        id: last
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          CURRENT_RUN: ${{ github.run_id }}
+        run: |
+          runs=$(gh api "/repos/$REPO/actions/workflows/deploy.yml/runs?branch=master&status=completed&per_page=20" \
+            | jq -r --arg repo "$REPO" --arg current "$CURRENT_RUN" \
+              '.workflow_runs[] | select(.head_repository.full_name == $repo and (.id | tostring) != $current) | .id' || true)
+          for id in $runs; do
+            found=$(gh api "/repos/$REPO/actions/runs/$id/artifacts?name=indexnow-last" \
+              | jq -r '.artifacts[] | select(.name == "indexnow-last" and .expired == false) | .id' | head -n 1 || true)
+            if [ -n "$found" ]; then
+              echo "run_id=$id" >> "$GITHUB_OUTPUT"
+              break
+            fi
+          done
+
+      - name: Restore the last commit sent
+        if: steps.last.outputs.run_id != ''
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          path: .indexnow-last
-          # Never this run's own: the newest earlier one, by its prefix.
-          key: indexnow-${{ github.run_id }}
-          restore-keys: indexnow-
+          name: indexnow-last
+          run-id: ${{ steps.last.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
 
       # Only a commit on master is sent, checked before any of its code runs
       # (the script is the deployed commit's; fetch-depth 0 fetched every
-      # branch, master among them). That is why the cache is safe to trust: it
-      # is written only after this check, by master's own code, in runs of
-      # master's Deploy (a run from another branch writes that branch's cache,
-      # which master's never reads), and holds only a commit, which
+      # branch, master among them). That is why the indexnow-last artifact is
+      # safe to trust: it is read only from completed master runs of this
+      # repository's deploy.yml, written only after this check and shouldRecord
+      # by master's own code, and holds only a commit, which
       # scripts/indexnow.mjs takes only as a full SHA, and as a revision.
       - name: Send the changed pages
         id: send
         env:
           TO: ${{ needs.deploy.outputs.ref }}
-          INDEXNOW_LAST_FILE: .indexnow-last
+          INDEXNOW_LAST_FILE: ${{ runner.temp }}/indexnow-last
         run: |
           if ! git merge-base --is-ancestor "$TO" origin/master; then
             echo "$TO is not on master: nothing sent, and the last commit sent stays as it was."
             exit 0
           fi
           head=$(git rev-parse HEAD)
-          from=$(cat .indexnow-last 2>/dev/null || true)
-          rm -f .indexnow-last
+          from=$(cat "$INDEXNOW_LAST_FILE" 2>/dev/null || true)
+          rm -f "$INDEXNOW_LAST_FILE"
           node scripts/indexnow.mjs https://glazecalcapp.com "$head" "$from"
-          if [ -f .indexnow-last ]; then
+          if [ -f "$INDEXNOW_LAST_FILE" ]; then
             echo "save=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Keep this commit as the last sent
         if: steps.send.outputs.save == 'true'
-        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          path: .indexnow-last
-          key: indexnow-${{ github.run_id }}
+          name: indexnow-last
+          path: ${{ runner.temp }}/indexnow-last
+          retention-days: 90
