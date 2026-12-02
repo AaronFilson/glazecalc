@@ -237,14 +237,17 @@ describe('IndexNow', function () {
     ).to.equal(false);
   });
 
-  it('checks out submodules and guards cache saving in the deploy workflow indexnow job', () => {
+  it('checks out submodules and guards read-only artifact saving in the deploy workflow indexnow job', () => {
     const workflow = fs.readFileSync(
       path.join(import.meta.dirname, '..', '..', '.github', 'workflows', 'deploy.yml'),
       'utf8'
     );
     const indexnowJob = workflow.slice(workflow.indexOf('\n  indexnow:\n'));
     expect(indexnowJob).to.match(/submodules:\s*true/);
-    expect(indexnowJob).to.match(/actions:\s*write/);
+    expect(indexnowJob).to.match(/actions:\s*read/);
+    expect(indexnowJob).not.to.match(/:\s*write\b/);
+    expect(indexnowJob).to.include('actions/download-artifact@');
+    expect(indexnowJob).to.include('actions/upload-artifact@');
     expect(indexnowJob).to.match(/if:\s*steps\.send\.outputs\.save\s*==\s*'true'/);
   });
 });
