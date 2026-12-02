@@ -60,6 +60,61 @@ export interface Compressed {
   body: Buffer;
 }
 
+/**
+ * Compressed bytes and hash for a static document such as a sitemap, kept without the plain UTF-8 string
+ * so all live languages' sitemaps do not sit uncompressed in Node's heap.
+ */
+export interface PreparedBody {
+  readonly size: number;
+  readonly hash: string;
+  readonly gzip: Buffer;
+  br?: Buffer;
+}
+
+/**
+ * Compresses a static text once for caching and keeps its ETag hash and plain byte length; Brotli is
+ * built on demand if `initialEncoding` is not `'br'`.
+ */
+export const prepareCompressed = (text: string | Buffer, initialEncoding?: Encoding): PreparedBody => {
+  const plain = typeof text === 'string' ? Buffer.from(text, 'utf8') : text;
+  const hash = crypto.createHash('sha256').update(plain).digest('base64url').slice(0, 27);
+  const prepared: PreparedBody = { size: plain.length, hash, gzip: compress(plain, 'gzip') };
+  if (initialEncoding === 'br' && plain.length >= SMALL) prepared.br = compress(plain, 'br');
+  return prepared;
+};
+
+/**
+ * Sends a document prepared by `prepareCompressed`, with Vary, Content-Encoding, Content-Length, and
+ * ETag/304 handling, decompressing gzip only for rare clients that accept neither Brotli nor gzip.
+ */
+export const sendPrepared = (req: Request, res: Response, prepared: PreparedBody): void => {
+  res.vary('Accept-Encoding');
+  const encoding = prepared.size < SMALL ? 'identity' : chooseEncoding(req.get('Accept-Encoding'));
+  if (encoding !== 'identity') res.set('Content-Encoding', encoding);
+  res.set('ETag', `"${prepared.hash}${encoding === 'identity' ? '' : '-' + encoding}"`);
+  if (req.fresh) {
+    res.removeHeader('Content-Length');
+    res.status(304).end();
+    return;
+  }
+  if (encoding === 'identity') {
+    res.set('Content-Length', String(prepared.size));
+    if (req.method === 'HEAD') res.end();
+    else res.end(zlib.gunzipSync(prepared.gzip));
+    return;
+  }
+  let body: Buffer;
+  if (encoding === 'br') {
+    prepared.br ??= compress(zlib.gunzipSync(prepared.gzip), 'br');
+    body = prepared.br;
+  } else {
+    body = prepared.gzip;
+  }
+  res.set('Content-Length', String(body.length));
+  if (req.method === 'HEAD') res.end();
+  else res.end(body);
+};
+
 // Sends a text reply compressed for the client, with Vary, Content-Encoding and
 // Content-Length; the status, type and other headers are set by the caller.
 // A HEAD gets the same headers and no body. With etag, the reply gets a strong

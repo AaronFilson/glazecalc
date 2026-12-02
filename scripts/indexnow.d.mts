@@ -27,3 +27,5 @@ export function ping(options: {
   changedFiles?: (from: string, to: string) => string[];
   fetch?: typeof fetch;
 }): Promise<string>;
+/** Whether `ping`'s summary line means every changed page was handled so the deploy commit can be recorded. */
+export function shouldRecord(line: string): boolean;

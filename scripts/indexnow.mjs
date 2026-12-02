@@ -10,7 +10,7 @@
 // is noindex) is refused. It never fails a deploy: whatever happens it exits 0, and writes what it did to
 // the job's summary ($GITHUB_STEP_SUMMARY).
 import { execFileSync } from 'node:child_process';
-import { appendFileSync } from 'node:fs';
+import { appendFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 import indexnow from '../lib/indexnow.js';
@@ -225,10 +225,26 @@ export function gitChangedFiles(from, to) {
     .filter(Boolean);
 }
 
+/**
+ * Whether `ping`'s summary line means every changed page was handled (either IndexNow accepted every
+ * batch with 200/202, or nothing affecting live pages changed) so the deploy commit can be recorded.
+ * @param {string} line
+ * @returns {boolean}
+ */
+export const shouldRecord = (line) => {
+  if (/^Not sent: nothing a (?:live )?page shows changed /.test(line)) return true;
+  const m = /^Sent \d+ addresses(?: in \d+ requests)?: IndexNow answered (.+)\.$/.exec(line);
+  if (!m) return false;
+  return m[1].split(', ').every((entry) => /^20[02] \(/.test(entry));
+};
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const [site = '', to = '', from = ''] = process.argv.slice(2);
   const line = await ping({ site, to, from: from || undefined });
   console.log(line);
+  if (process.env.INDEXNOW_LAST_FILE && shouldRecord(line) && /^[0-9a-f]{40}$/.test(to)) {
+    writeFileSync(process.env.INDEXNOW_LAST_FILE, `${to}\n`);
+  }
   if (process.env.GITHUB_STEP_SUMMARY) {
     try {
       appendFileSync(process.env.GITHUB_STEP_SUMMARY, `IndexNow: ${line}\n`);

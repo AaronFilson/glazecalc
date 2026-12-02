@@ -3,7 +3,9 @@ import http from 'node:http';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { base, expect } from './support/app.ts';
-import { chooseEncoding } from '../lib/compress.ts';
+import { chooseEncoding, prepareCompressed } from '../lib/compress.ts';
+import { sitemap } from '../lib/pages.ts';
+import languages from '../../lib/regions/languages.js';
 
 const INDEX = path.join(import.meta.dirname, '..', '..', 'dist', 'glazecalc', 'browser', 'index.html');
 
@@ -142,5 +144,31 @@ describe('compressed sitemap', () => {
     expect(decoded(german)).to.include('<urlset');
     expect(german.headers.etag).to.match(/-br"$/);
     expect(german.headers.etag).not.to.equal(etag);
+    // Clients that take neither Brotli nor gzip still receive the plain XML, decompressed from the cached gzip.
+    const plain = await raw('/sitemaps/de.xml', { 'Accept-Encoding': 'identity' });
+    expect(plain.status).to.equal(200);
+    expect(plain.headers['content-encoding']).to.equal(undefined);
+    expect(String(plain.headers.etag)).to.match(/^"[^-"]+"$/);
+    expect(plain.body.toString('utf8')).to.equal(decoded(german));
+    const plainAgain = await raw('/sitemaps/de.xml', {
+      'Accept-Encoding': 'identity',
+      'If-None-Match': String(plain.headers.etag)
+    });
+    expect(plainAgain.status).to.equal(304);
+    const plainHead = await raw('/sitemaps/de.xml', { 'Accept-Encoding': 'identity' }, 'HEAD');
+    expect(Number(plainHead.headers['content-length'])).to.equal(plain.body.length);
+    expect(plainHead.body.length).to.equal(0);
+  });
+
+  it('prepareCompressed retains compressed buffers rather than plain XML strings', () => {
+    const xml = sitemap('https://glazecalcapp.com', undefined, undefined, undefined, languages.LIVE_LANGUAGES[0]);
+    const prepared = prepareCompressed(xml, 'br');
+    expect(Object.values(prepared).some((value) => typeof value === 'string' && value.includes('<urlset'))).to.equal(
+      false
+    );
+    expect(prepared.gzip.length).to.be.below(150 * 1024);
+    expect(prepared.br?.length).to.be.below(80 * 1024);
+    expect(zlib.gunzipSync(prepared.gzip).toString('utf8')).to.equal(xml);
+    expect(zlib.brotliDecompressSync(prepared.br!).toString('utf8')).to.equal(xml);
   });
 });
