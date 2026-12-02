@@ -106,12 +106,11 @@ describe('famous glazes: the data', function () {
     expect(oribe.safety!.en).to.match(/leach-test/);
   });
 
-  it('has Shino and Oribe written in every language İznik is', () => {
+  it('has every published glaze written in every language İznik is', () => {
     const iznik = glazes.find((g) => g.slug === 'iznik')!;
-    for (const slug of ['shino', 'oribe']) {
-      const glaze = glazes.find((g) => g.slug === slug)!;
+    for (const glaze of famous.publishedGlazes(glazes)) {
       for (const code of Object.keys(iznik.names))
-        expect(famous.glazeTranslatedIn(glaze, code), `${slug} ${code}`).to.equal(true);
+        expect(famous.glazeTranslatedIn(glaze, code), `${glaze.slug} ${code}`).to.equal(true);
     }
   });
 
