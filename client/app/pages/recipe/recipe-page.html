@@ -80,9 +80,25 @@
       </p>
     }
     <nav class="recipe-tools" [attr.aria-label]="t('recipe.page.toolsLabel')">
-      <a routerLink="/import">{{ t('recipe.page.pasteIn') }}</a>
-      <a routerLink="/blends">{{ t('recipe.page.blends') }}</a>
-      <a routerLink="/solve">{{ t('recipe.page.solve') }}</a>
+      <div class="recipe-tools-group">
+        <a class="recipe-tool-chip" routerLink="/import">
+          <gc-icon name="paste" [size]="15" /><span>{{ t('recipe.page.pasteIn') }}</span>
+        </a>
+        <a class="recipe-tool-chip" routerLink="/blends">
+          <gc-icon name="blend" [size]="15" /><span>{{ t('recipe.page.blends') }}</span>
+        </a>
+        <a class="recipe-tool-chip" routerLink="/solve">
+          <gc-icon name="target" [size]="15" /><span>{{ t('recipe.page.solve') }}</span>
+        </a>
+      </div>
+      <div class="recipe-tools-guides">
+        <a class="recipe-tool-chip recipe-tool-guide" routerLink="/guides/making-a-glaze">
+          <gc-icon name="book" [size]="15" /><span>{{ guideTitle(t('titles.makingAGlaze')) }}</span>
+        </a>
+        <a class="recipe-tool-chip recipe-tool-guide" routerLink="/cones">
+          <gc-icon name="flame" [size]="15" /><span>{{ guideTitle(t('titles.cones')) }}</span>
+        </a>
+      </div>
     </nav>
 
     <!-- A potter's collection, first: each name opens it in the editor below; the rest is under More. -->
@@ -110,7 +126,10 @@
           [checked]="layout() === option.value"
           (change)="chooseLayout(option.value)"
         />
-        <label class="btn btn-sm" [for]="'layout-' + option.value">{{ t(option.label) }}</label>
+        <label class="btn btn-sm" [for]="'layout-' + option.value">
+          <gc-icon [name]="layoutIcons[option.value]" [size]="15" />
+          <span>{{ t(option.label) }}</span>
+        </label>
       }
     </fieldset>
     @switch (layout()) {
@@ -128,7 +147,9 @@
               <div class="workbench-actions">
                 <ng-container [ngTemplateOutlet]="saveButton" />
                 <details class="workbench-more">
-                  <summary class="btn btn-light border">{{ t('recipe.page.more') }}</summary>
+                  <summary class="btn btn-light border gc-btn-icon">
+                    <gc-icon name="more" [size]="16" /><span>{{ t('recipe.page.more') }}</span>
+                  </summary>
                   <div class="workbench-more-list">
                     <ng-container [ngTemplateOutlet]="moreButtons" />
                     <ng-container [ngTemplateOutlet]="startNewButton" />
@@ -294,19 +315,27 @@
   </div>
   <!-- The editor's parts, placed by the layout chosen above (one recipe, one set of actions). -->
   <ng-template #editorHeading>
-    <!-- The recipe's own title, as it is typed; "New recipe" until it has one. -->
-    @if (title().trim(); as named) {
-      <h2 id="editor-heading" translate="no">
-        <bdi>{{ named }}</bdi>
-      </h2>
-    } @else {
-      <h2 id="editor-heading">{{ t('recipe.page.editorNew') }}</h2>
-    }
+    <div class="gc-section-head">
+      <!-- The recipe's own title, as it is typed; "New recipe" until it has one. -->
+      @if (title().trim(); as named) {
+        <h2 id="editor-heading" translate="no">
+          <bdi>{{ named }}</bdi>
+        </h2>
+      } @else {
+        <h2 id="editor-heading">{{ t('recipe.page.editorNew') }}</h2>
+      }
+      <gc-help-tip
+        [label]="t('recipe.help.name.heading')"
+        [text]="t('recipe.help.name.text')"
+        link="/guides/making-a-glaze"
+        [linkLabel]="guideTitle(t('titles.makingAGlaze'))"
+      />
+    </div>
   </ng-template>
   <ng-template #startNewButton>
     @if (hasContent()) {
-      <button type="button" class="btn btn-light border btn-sm" (click)="startNew()">
-        {{ t('recipe.page.startNew') }}
+      <button type="button" class="btn btn-light border btn-sm gc-btn-icon" (click)="startNew()">
+        <gc-icon name="plus" [size]="15" /><span>{{ t('recipe.page.startNew') }}</span>
       </button>
     }
   </ng-template>
@@ -355,7 +384,7 @@
       [open]="firingFoldOpen()"
       (toggle)="firingFoldOpen.set($any($event.target).open)"
     >
-      <summary>{{ firingSummary() }}</summary>
+      <summary><gc-icon name="flame" [size]="16" />{{ firingSummary() }}</summary>
       <gc-recipe-firing [(block)]="firedAt" [(foodSurface)]="foodSurface" />
       @if (firingsShown()) {
         <gc-recipe-firings
@@ -440,34 +469,39 @@
     }
   </ng-template>
   <ng-template #saveButton>
-    <button type="button" class="btn btn-primary" [attr.aria-disabled]="saving.active() || null" (click)="save()">
-      {{ t('recipe.page.save') }}
+    <button
+      type="button"
+      class="btn btn-primary gc-btn-icon"
+      [attr.aria-disabled]="saving.active() || null"
+      (click)="save()"
+    >
+      <gc-icon name="save" [size]="16" /><span>{{ t('recipe.page.save') }}</span>
     </button>
   </ng-template>
   <ng-template #moreButtons>
     <button
       type="button"
-      class="btn btn-light border"
+      class="btn btn-light border gc-btn-icon"
       [attr.aria-disabled]="saving.active() || null"
       (click)="saveAndNext()"
     >
-      {{ t('recipe.page.saveAndNext') }}
+      <gc-icon name="check" [size]="16" /><span>{{ t('recipe.page.saveAndNext') }}</span>
     </button>
     @if (savedId()) {
       <button
         type="button"
-        class="btn btn-light border"
+        class="btn btn-light border gc-btn-icon"
         [attr.aria-disabled]="saving.active() || null"
         (click)="saveAsCopy()"
       >
-        {{ t('recipe.page.saveAsCopy') }}
+        <gc-icon name="copy" [size]="16" /><span>{{ t('recipe.page.saveAsCopy') }}</span>
       </button>
     }
-    <button id="print-draft" type="button" class="btn btn-light border" (click)="views.printDraft()">
-      {{ t('recipe.page.print') }}
+    <button id="print-draft" type="button" class="btn btn-light border gc-btn-icon" (click)="views.printDraft()">
+      <gc-icon name="printer" [size]="16" /><span>{{ t('recipe.page.print') }}</span>
     </button>
-    <button id="compare-draft" type="button" class="btn btn-light border" (click)="views.compareDraft()">
-      {{ t('recipe.page.compare') }}
+    <button id="compare-draft" type="button" class="btn btn-light border gc-btn-icon" (click)="views.compareDraft()">
+      <gc-icon name="compare" [size]="16" /><span>{{ t('recipe.page.compare') }}</span>
     </button>
   </ng-template>
   <ng-template #saveStatus>
@@ -476,7 +510,17 @@
   </ng-template>
   <ng-template #unityPart>
     <section class="panel unity-panel unity-result" aria-labelledby="unity-heading">
-      <h2 id="unity-heading" tabindex="-1">{{ t('recipe.page.unityHeading') }}</h2>
+      <div class="gc-section-head">
+        <gc-icon name="sparkles" [size]="20" />
+        <h2 id="unity-heading" tabindex="-1">{{ t('recipe.page.unityHeading') }}</h2>
+        <gc-help-tip
+          [label]="t('recipe.help.unity.heading')"
+          [text]="t('recipe.help.unity.text')"
+          link="/guides/glazing-basics"
+          [linkLabel]="guideTitle(t('titles.glazingBasics'))"
+          align="end"
+        />
+      </div>
       <div class="form-check unity-include">
         <input
           id="include-additives"
@@ -493,10 +537,10 @@
           <button
             id="worked-draft"
             type="button"
-            class="btn btn-light border btn-sm"
+            class="btn btn-light border btn-sm gc-btn-icon"
             (click)="views.printDraft('worked')"
           >
-            {{ t('recipe.page.showWorking') }}
+            <gc-icon name="file" [size]="15" /><span>{{ t('recipe.page.showWorking') }}</span>
           </button>
         </p>
         @if (evaluation().warnings.length) {

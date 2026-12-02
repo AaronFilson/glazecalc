@@ -8,8 +8,13 @@ import { LocaleService } from '../../core/locale.service';
 import { Density, PreferencesService } from '../../core/preferences.service';
 import { isolated, ltr } from '../../shared/bidi';
 import { fixed, plainNumber, upTo } from '../../shared/format';
+import { HelpTip } from '../../shared/help-tip';
+import { GcIcon } from '../../shared/icon';
 import { NumberInput } from '../../shared/number-input';
 import { GRAMS_PER_POUND, formatWeight } from '../../shared/weights';
+
+const guideTitle = (title: string): string =>
+  title.replace(/\s*[-–—]\s*Glazecalc$/i, '').replace(/^Glazecalc\s*[:：․·-]\s*/i, '');
 
 // Specific gravity and water for a bucket of glaze (lib/recipe/slurry.js,
 // Brongniart's formula): what the bucket holds, the water to bring it to the
@@ -74,10 +79,19 @@ function sgOf(text: string, density: Density): number | null {
 
 @Component({
   selector: 'gc-slurry-calculator',
-  imports: [NumberInput, TranslocoDirective],
+  imports: [GcIcon, HelpTip, NumberInput, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <section class="panel slurry" aria-labelledby="slurry-heading">
-      <h2 id="slurry-heading">{{ t('recipe.slurry.heading') }}</h2>
+      <div class="gc-section-head">
+        <gc-icon name="droplet" [size]="20" />
+        <h2 id="slurry-heading">{{ t('recipe.slurry.heading') }}</h2>
+        <gc-help-tip
+          [label]="t('recipe.slurry.heading')"
+          [text]="t('recipe.help.numbers.slurry')"
+          link="/guides/safe-mixing"
+          [linkLabel]="guideTitle(t('titles.safeMixing'))"
+        />
+      </div>
       <p>{{ t('recipe.slurry.intro') }}</p>
       <div class="slurry-fields">
         <div>
@@ -230,6 +244,7 @@ export class SlurryCalculator {
   private readonly language = toSignal(inject(TranslocoService).langChanges$);
   protected readonly volumeUnits = VOLUME_UNITS;
   protected readonly pounds = computed(() => this.preferences.weightUnit() === 'lb');
+  protected readonly guideTitle = guideTitle;
 
   /** The SG the recipe is mixed to, saved with it as sgTarget; the page owns it. */
   readonly sgTarget = model<number | null>(null);

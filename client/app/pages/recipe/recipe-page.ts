@@ -41,6 +41,8 @@ import {
   storedLayout
 } from './recipe-layout';
 import { localDate } from '../../shared/dates';
+import { HelpTip } from '../../shared/help-tip';
+import { GcIcon } from '../../shared/icon';
 import { Notices, NoticesList } from '../../shared/notices';
 import { firstOf } from '../../shared/options';
 import { PageHeader } from '../../shared/page-header';
@@ -133,6 +135,8 @@ const narrowScreen = (): boolean => typeof matchMedia === 'function' && matchMed
     FieldCheck,
     FixedPipe,
     FormsModule,
+    GcIcon,
+    HelpTip,
     NgTemplateOutlet,
     NoticesList,
     PageHeader,
@@ -226,6 +230,11 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
   // The form's layout: standard, workbench (A) or guided steps (B). One recipe, one set of actions; only the
   // arrangement in the template differs. ?layout=a|b|today chooses for a visit; the choice made here is kept.
   protected readonly layoutOptions = LAYOUT_OPTIONS;
+  protected readonly layoutIcons: Record<RecipeLayout, 'layout' | 'columns' | 'steps'> = {
+    standard: 'layout',
+    workbench: 'columns',
+    guided: 'steps'
+  };
   protected readonly guidedSteps = GUIDED_STEPS;
   private readonly layoutParam = toSignal(
     this.route.queryParamMap.pipe(map((params) => layoutFromParam(params.get('layout')))),
@@ -994,5 +1003,10 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
 
   private focusTitle(): void {
     afterNextRender(() => focusShown('recipe-name'), { injector: this.injector });
+  }
+
+  /** Strips the trailing/leading site suffix from a localized page title for compact guide links. */
+  protected guideTitle(title: string): string {
+    return title.replace(/\s*[-–—]\s*Glazecalc$/i, '').replace(/^Glazecalc\s*[:：․·-]\s*/i, '');
   }
 }

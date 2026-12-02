@@ -1,39 +1,161 @@
 /* The recipe page's firing part's fold, its tools and the form's layouts (styles.scss has the rest of the page's). */
+
+/* Shared inline icon button alignment and touch-friendly height. */
+.gc-btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 2.25rem;
+}
+.btn-sm.gc-btn-icon {
+  min-height: 2rem;
+}
+
+/* Card elevation and clear editor spacing across all three layouts. */
+.recipe-editor,
+.unity-panel {
+  box-shadow: var(--gc-shadow);
+}
+.editor-top {
+  align-items: center;
+  flex-wrap: wrap;
+  margin-block-end: 0.75rem;
+}
+.editor-top .gc-section-head {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin-block: 0;
+}
+.editor-top #editor-heading {
+  margin-block: 0;
+}
+
 /* The firing part folds on a phone: its summary is the one line shown. */
 .firing-fold > summary {
   cursor: pointer;
   font-weight: 600;
-  padding: 0.5rem 0;
-  border-top: 1px solid var(--gc-border);
+  padding-block: 0.5rem;
+  padding-inline: 0;
+  border-block-start: 1px solid var(--gc-border);
+}
+.firing-fold > summary gc-icon {
+  margin-inline-end: 0.4rem;
+  vertical-align: -0.15em;
+  color: var(--gc-primary);
 }
 .firing-fold[open] > summary {
-  border-top: 0;
-  padding-bottom: 0;
+  border-block-start: 0;
+  padding-block-end: 0.25rem;
 }
-/* Paste in recipes and Blends, which have pages of their own. */
+
+/* Paste in recipes, Blends, Solve, plus concise guide links as pill chips. */
 .recipe-tools {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 1.25rem;
-  margin: 0 0 1rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  margin-block: 0 1rem;
+  margin-inline: 0;
+}
+.recipe-tools-group,
+.recipe-tools-guides {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+.recipe-tool-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.25rem;
+  padding-block: 0.35rem;
+  padding-inline: 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--gc-border);
+  background: var(--gc-surface);
+  color: var(--gc-text);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: var(--gc-shadow);
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+.recipe-tool-chip gc-icon {
+  color: var(--gc-primary);
+}
+.recipe-tool-guide {
+  background: var(--gc-surface-2);
+  box-shadow: none;
+}
+.recipe-tool-guide gc-icon {
+  color: var(--gc-accent);
+}
+.recipe-tool-chip:hover {
+  border-color: var(--gc-primary);
+  color: var(--gc-primary);
+}
+.recipe-tool-chip:focus-visible {
+  outline: 2px solid var(--gc-primary);
+  outline-offset: 2px;
+  border-color: var(--gc-primary);
 }
 
-/* The form's layout (recipe-layout.ts): a small switch above the editor. */
+/* The form's layout (recipe-layout.ts): segmented pill switcher above the editor. */
 .layout-choice {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  margin-block-end: 0.75rem;
+  gap: 0.3rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-block-end: 0.9rem;
+  padding-block: 0.3rem;
+  padding-inline: 0.65rem 0.35rem;
+  background: var(--gc-surface);
+  border: 1px solid var(--gc-border);
+  border-radius: 999px;
+  box-shadow: var(--gc-shadow);
 }
 .layout-choice legend {
   float: none;
   width: auto;
-  margin: 0;
-  margin-inline-end: 0.4rem;
-  font-size: 0.95rem;
+  margin-block: 0;
+  margin-inline: 0 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gc-muted);
 }
 .layout-choice .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.15rem;
+  padding-block: 0.25rem;
+  padding-inline: 0.75rem;
+  border-radius: 999px;
   white-space: normal;
   max-width: 100%;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+.layout-choice .btn:hover {
+  border-color: var(--gc-primary);
+}
+
+@media (max-width: 575.98px) {
+  .layout-choice {
+    border-radius: var(--gc-radius);
+    padding-block: 0.45rem;
+    padding-inline: 0.65rem;
+  }
 }
 
 /* A, the workbench: the recipe at the start, its formula and limits beside it, in view as it scrolls. */
@@ -47,7 +169,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
-  gap: 0.4rem;
+  gap: 0.45rem;
 }
 .workbench-more {
   position: relative;
@@ -62,8 +184,11 @@
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 0.3rem;
-  margin-block-start: 0.3rem;
+  gap: 0.35rem;
+  margin-block-start: 0.35rem;
+}
+.workbench-more-list .gc-btn-icon {
+  justify-content: flex-start;
 }
 .workbench-status {
   margin-block: 0.25rem 0.5rem;
@@ -74,9 +199,11 @@
   padding-block-start: 0.75rem;
 }
 .workbench-fold > summary {
+  cursor: pointer;
   font-weight: 600;
   margin-block-end: 0.5rem;
 }
+
 /* On a phone: the formula on one line, kept at the top, with a way to the whole of it. */
 .workbench-peek {
   position: sticky;
@@ -87,11 +214,13 @@
   align-items: center;
   gap: 0.25rem 0.5rem;
   margin-block-end: 0.5rem;
-  padding: 0.4rem 0.6rem;
+  padding-block: 0.45rem;
+  padding-inline: 0.65rem;
   background: var(--gc-surface-2);
   color: var(--gc-text);
   border: 1px solid var(--gc-border);
   border-radius: 0.5rem;
+  box-shadow: var(--gc-shadow);
   font-size: 0.85rem;
 }
 .workbench-peek-text {
@@ -129,13 +258,19 @@
 .guided-steps {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem;
-  margin: 0 0 1rem;
+  gap: 0.35rem;
+  margin-block: 0 1rem;
+  margin-inline: 0;
   padding: 0;
   list-style: none;
 }
 .guided-steps .btn {
   border-radius: 999px;
+  min-height: 2.15rem;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease;
 }
 /* The step's number in the reader's own digits (gcFixed), set apart by weight rather than a full stop. */
 .guided-step-number {
@@ -161,4 +296,12 @@
 }
 .guided-nav #guided-next {
   margin-inline-start: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recipe-tool-chip,
+  .layout-choice .btn,
+  .guided-steps .btn {
+    transition: none;
+  }
 }
