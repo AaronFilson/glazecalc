@@ -1,0 +1,227 @@
+{
+  "language": "lg",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.boronBlue#186",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Lots of calcium with lots of boron tends to go milky blue-white where the glaze pools (\"boron blue\").",
+      "backTranslation": "...where the glaze pools ('boron blue').",
+      "translated": "Calcium mungi ne boron mungi bitera okufuuka bbululu-njeru ng’amata glaze w’ekungaanira (“boron blue”).",
+      "proposedFix": "Calcium mungi ne boron mungi bitera okufuuka bbululu-njeru ng’amata glaze w’ekuŋŋaanira (“boron blue”).",
+      "rationale": "Standard Luganda orthography (lg.md) uses 'ŋŋ' in okukuŋŋaana ('w’ekuŋŋaanira'), not 'ng'."
+    },
+    {
+      "id": "i18n-json:regions:dust-masks-for-work-in-korea-s8e7ic#507",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Dust masks for work in Korea (방진마스크) carry the KOSHA safety certification mark (안전인증). A 1급 filtering-facepiece mask filters at least 94.0% of the test particles, a 특급 one at least 99.0%. KF94 masks are health masks approved by the Ministry of Food and Drug Safety, not certified dust masks for work.",
+      "backTranslation": "...A 1급 filtering mask [class 12 akakookolo] filters [class 5 concord lisengejja] at least 94.0%...",
+      "translated": "Obukookolo bw’enfuufu obw’oku mulimu mu Korea (방진마스크) bulina akabonero ka KOSHA ak’okukakasa obukuumi (안전인증). Akakookolo ka 1급 akasengejja lisengejja waakiri 94.0% eby’obuweke obugezesebwa, aka 특급 waakiri 99.0%. Obukookolo bwa KF94 bwa byabulamu obukkiriziddwa Minisitule y’Obulamu n’Emmere, so si bukookolo obukakasiddwa obw’enfuufu y’oku mulimu.",
+      "proposedFix": "Obukookolo bw’enfuufu obw’oku mulimu mu Korea (방진마스크) bulina akabonero ka KOSHA ak’okukakasa obukuumi (안전인증). Akakookolo ka 1급 akasengejja kasengejja waakiri 94.0% eby’obuweke obugezesebwa, aka 특급 waakiri 99.0%. Obukookolo bwa KF94 bwa byabulamu obukkiriziddwa Minisitule y’Obulamu n’Emmere, so si bukookolo obukakasiddwa obw’enfuufu y’oku mulimu.",
+      "rationale": "Noun-class concord mismatch: class 12 'Akakookolo' takes subject prefix 'ka-' ('kasengejja'), not class 5 'li-' ('lisengejja')."
+    },
+    {
+      "id": "i18n-json:regions:malaysia-s-guidelines-use-the-us-1axxdoc#511",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Malaysia''s guidelines use the US (NIOSH) classes, and also accept masks certified to the Australian and New Zealand (AS/NZS 1716), European (EN 149), Korean and Japanese standards.",
+      "backTranslation": "Malaysia's guidelines use US (NIOSH) classes [typo emittendera]...",
+      "translated": "Ebiragirira bya Malaysia bikozesa emittendera gya US (NIOSH), era bikkiriza obukookolo obukakasiddwa ku mitindo gya Australia ne New Zealand (AS/NZS 1716), Bulaaya (EN 149), Korea ne Japan.",
+      "proposedFix": "Ebiragirira bya Malaysia bikozesa emitendera gya US (NIOSH), era bikkiriza obukookolo obukakasiddwa ku mitindo gya Australia ne New Zealand (AS/NZS 1716), Bulaaya (EN 149), Korea ne Japan.",
+      "rationale": "Geminate typo 'emittendera' instead of standard 'emitendera'."
+    },
+    {
+      "id": "i18n-json:regions:cooking-ware-means-pieces-made-mainly-1jx4ppq#530",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Cooking ware means pieces made mainly for cooking over a direct flame, in an oven or in a microwave. Pieces warmed in hot water or used at no more than 100 °C, such as sake warmers (tokkuri) and chawanmushi cups, are not cooking ware, nor are pieces only for reheating in a microwave. These limits date from 2008. The standards, kept by the Consumer Affairs Agency since 2024, were revised in 2025 without changing them: the revision applies from 1 June 2025 and its changes to specifications and test methods from 1 June 2026, and ware sold, made or imported before 1 June 2030 may still follow the earlier rules.",
+      "backTranslation": "...the revision applies from 1 June 2025 and changes to test methods [omits 'specifications'] from 1 June 2026...",
+      "translated": "Ebibumbe by’okufumbiramu kitegeeza ebibumbe ebikoleddwa okusingira ddala okufumbira ku muliro ogw’obutereevu, mu ofuni oba mu microwave. Ebibumbe ebibugumizibwa mu mazzi agookya oba ebikozesebwa ku bbugumu eritayisa 100 °C, ng’ebibugumya sake (tokkuri) n’ebikopo bya chawanmushi, si bibumbe bya kufumbiramu, era n’ebibumbe eby’okubugumya ebyokulya mu microwave byokka si byo. Ebikomo bino byatandika mu 2008. Emitindo gino, egikuumibwa Consumer Affairs Agency okuva mu 2024, gyaddibwamu okwekenneenyezebwa mu 2025 nga tebikyusiddwa: okulongoosebwa kukola okuva nga 1 Juuni 2025 era enkyukakyuka mu ngeri y’okugezesa okuva nga 1 Juuni 2026, era ebibumbe ebitundibwa, ebikolebwa oba ebiyingizibwa nga 1 Juuni 2030 tannaba kutuuka bisobola okugoberera amateeka amakadde.",
+      "proposedFix": "Ebibumbe by’okufumbiramu kitegeeza ebibumbe ebikoleddwa okusingira ddala okufumbira ku muliro ogw’obutereevu, mu ofuni oba mu microwave. Ebibumbe ebibugumizibwa mu mazzi agookya oba ebikozesebwa ku bbugumu eritayisa 100 °C, ng’ebibugumya sake (tokkuri) n’ebikopo bya chawanmushi, si bibumbe bya kufumbiramu, era n’ebibumbe eby’okubugumya ebyokulya mu microwave byokka si byo. Ebikomo bino byatandika mu 2008. Emitindo gino, egikuumibwa Consumer Affairs Agency okuva mu 2024, gyaddibwamu okwekenneenyezebwa mu 2025 nga tebikyusiddwa: okulongoosebwa kukola okuva nga 1 Juuni 2025 era enkyukakyuka mu birambikiddwa n’engeri z’okugezesa okuva nga 1 Juuni 2026, era ebibumbe ebitundibwa, ebikolebwa oba ebiyingizibwa nga 1 Juuni 2030 tannaba kutuuka bisobola okugoberera amateeka amakadde.",
+      "rationale": "Omits 'specifications' in 'its changes to specifications and test methods'."
+    },
+    {
+      "id": "i18n-json:safety:one-number-for-police-fire-and-1qntsc3#686",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "One number for police, fire and ambulance, free, in every state and union territory. The older numbers 100 (police), 101 (fire) and 108 (ambulance) are to be joined to it.",
+      "backTranslation": "One number for police [typo ku lw’apoliisi], fire and ambulance...",
+      "translated": "Ennamba emu ku lw’apoliisi, omuliro n’ambyulansi, kya bwereere, mu buli ssaza n’ekitundu. Ennamba enkadde 100 (poliisi), 101 (omuliro) ne 108 (ambyulansi) zijja kugattibwako.",
+      "proposedFix": "Ennamba emu ku lwa poliisi, omuliro n’ambyulansi, kya bwereere, mu buli ssaza n’ekitundu. Ennamba enkadde 100 (poliisi), 101 (omuliro) ne 108 (ambyulansi) zijja kugattibwako.",
+      "rationale": "Spurious elision typo 'ku lw’apoliisi' instead of 'ku lwa poliisi' ('poliisi' has no initial vowel)."
+    },
+    {
+      "id": "i18n-json:safety:ambulance-rescue-and-fire-each-province-s9imdn#699",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Ambulance, rescue and fire. Each province runs its own Rescue 1122 service; it began in Punjab. In Punjab, call 15 for the police.",
+      "backTranslation": "...In Punjab, call 15 for police [typo ku lw’apoliisi].",
+      "translated": "Ambyulansi, okutaasa n’omuliro. Buli ssaza lidukanya obuweereza bwalyo obwa Rescue 1122; bwatandikira mu Punjab. Mu Punjab, kubira 15 ku lw’apoliisi.",
+      "proposedFix": "Ambyulansi, okutaasa n’omuliro. Buli ssaza lidukanya obuweereza bwalyo obwa Rescue 1122; bwatandikira mu Punjab. Mu Punjab, kubira 15 ku lwa poliisi.",
+      "rationale": "Same spurious elision typo 'ku lw’apoliisi' instead of 'ku lwa poliisi'."
+    },
+    {
+      "id": "i18n-json:safety:unified-rescue-and-crisis-hotline-committee-vt31vl#769",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Unified rescue and crisis hotline (Committee of Emergency Situations and Civil Defence). From landlines, old 2-digit codes (01 fire, 02 police, 03 ambulance) may still apply.",
+      "backTranslation": "...old 2-letter codes [ez’ennukuta 2] (01 fire, 02 police, 03 ambulance) may still apply.",
+      "translated": "Layini emu ey’okutaasa n’ebizibu eby’amangu (Committee of Emergency Situations and Civil Defence). Okuva ku ssimu z’awaka, koodi enkadde ez’ennukuta 2 (01 omuliro, 02 poliisi, 03 ambyulansi) ziyinza okuba nga zikyakola.",
+      "proposedFix": "Layini emu ey’okutaasa n’ebizibu eby’amangu (Committee of Emergency Situations and Civil Defence). Okuva ku ssimu z’awaka, koodi enkadde ez’ennamba 2 (01 omuliro, 02 poliisi, 03 ambyulansi) ziyinza okuba nga zikyakola.",
+      "rationale": "'ennukuta' means 'letters', not 'digits' ('ennamba'); digits are immediately shown in parentheses so risk is minor."
+    },
+    {
+      "id": "i18n-json:records:danger-fisher-uk-sds-h272-oxidiser-13f3sgy#309",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Danger (Fisher UK SDS): H272 oxidiser; H301 toxic if swallowed; H312 harmful in contact with skin; H330 fatal if inhaled; H314 causes severe burns; H317/H334 skin and respiratory sensitiser; H340 may cause genetic defects; H350 may cause cancer; H360FD may damage fertility or the unborn child; H372 causes organ damage; H410 very toxic to aquatic life.",
+      "backTranslation": "...H317/H334 causes danger/harm of skin and breathing [omits allergic/sensitiser nuance]...",
+      "translated": "Obulabe (Fisher UK SDS): H272 oxidiser; H301 ya butwa bw’emiribwa; H312 ya kabi bw’ekwata ku lususu; H330 etta bw’essibwa; H314 ereeta okwokya okw’amaanyi; H317/H334 ereeta obulabe bw’olususu n’okussa; H340 eyinza okuleeta obuzibu bw’obuzaale; H350 eyinza okuleeta kookolo; H360FD eyinza okwonoona obuzaale oba omwana atannazaalibwa; H372 ereeta okwonoona ebitundu by’omubiri; H410 ya butwa nnyo eri ebiramu by’omu mazzi.",
+      "proposedFix": "Obulabe (Fisher UK SDS): H272 oxidiser; H301 ya butwa bw’emiribwa; H312 ya kabi bw’ekwata ku lususu; H330 etta bw’essibwa; H314 ereeta okwokya okw’amaanyi; H317/H334 ereeta alergy y’olususu n’ey’okussa; H340 eyinza okuleeta obuzibu bw’obuzaale; H350 eyinza okuleeta kookolo; H360FD eyinza okwonoona obuzaale oba omwana atannazaalibwa; H372 ereeta okwonoona ebitundu by’omubiri; H410 ya butwa nnyo eri ebiramu by’omu mazzi.",
+      "rationale": "'H317/H334 ereeta obulabe bw’olususu n’okussa' flattens 'skin and respiratory sensitiser' to generic 'harm of skin and breathing', losing the allergic-sensitisation specificity used in neighboring records."
+    },
+    {
+      "id": "i18n-json:records:kaolin-dust-german-washed-kaolins-usually-6qkcn5#378",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Kaolin dust; German washed kaolins usually contain some fine quartz. Avoid breathing the dust.",
+      "backTranslation": "Kaolin dust; German washed [triple-a typo ezinaaaziddwa] kaolins usually contain some fine quartz. Avoid breathing the dust.",
+      "translated": "Enfuufu ya kaolin; kaolin ezinaaaziddwa eza Germany zitera okubeeramu fine quartz emu. Wewale okussa enfuufu.",
+      "proposedFix": "Enfuufu ya kaolin; kaolin ezinaaziddwa eza Germany zitera okubeeramu fine quartz emu. Wewale okussa enfuufu.",
+      "rationale": "Triple-vowel typo 'ezinaaaziddwa' instead of 'ezinaaziddwa'."
+    },
+    {
+      "id": "i18n-json:records:a-barium-zinc-frit-that-contains-5y8sr8#394",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A barium-zinc frit that contains 11% lead oxide; the maker lists it among its lead frits. Keramik-Kraft sells it simply as ''Zinkbarium Fritte''. It is used for matte and crystalline glaze effects. Expansion is 119 x 10^-7/K, with softening above 870 °C.",
+      "backTranslation": "...Keramik-Kraft sells it QUICKLY [mu bwangu] as 'Zinkbarium Fritte'...",
+      "translated": "Barium-zinc frit erimu 11% lead oxide; eyagikola agiwandiika mu frits ze eza lead (Pb). Keramik-Kraft agitunda mu bwangu nga ‘Zinkbarium Fritte’. Ekozesebwa ku glaze za matte ne kirisitali. Okugaziwa kuli 119 x 10^-7/K, ng’egonda waggulu wa 870 °C.",
+      "proposedFix": "Barium-zinc frit erimu 11% lead oxide; eyagikola agiwandiika mu frits ze eza lead (Pb). Keramik-Kraft agitunda butereevu nga ‘Zinkbarium Fritte’. Ekozesebwa ku glaze za matte ne kirisitali. Okugaziwa kuli 119 x 10^-7/K, ng’egonda waggulu wa 870 °C.",
+      "rationale": "'mu bwangu' means 'quickly', mistranslating 'simply' (non-safety product naming phrase)."
+    },
+    {
+      "id": "i18n-json:records:wood-ash-is-caustic-and-so-1l63h70#438",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Wood ash is caustic, and so is the water it is washed in: wear gloves and eye protection, and avoid breathing the dust.",
+      "backTranslation": "Wood ash is caustic, and so is the water it is washed in [typo bwe gatyoo]: wear gloves and eye protection, and avoid breathing the dust.",
+      "translated": "Evvu ly’enku lyokya olususu (caustic), era n’amazzi mwe linaazibwa bwe gatyoo: yambala giraavu n’ebikuuma amaaso, era wewale okussa enfuufu.",
+      "proposedFix": "Evvu ly’enku lyokya olususu (caustic), era n’amazzi mwe linaazibwa bwe gatyo: yambala giraavu n’ebikuuma amaaso, era wewale okussa enfuufu.",
+      "rationale": "Doubled final vowel typo 'bwe gatyoo' instead of 'bwe gatyo'."
+    },
+    {
+      "id": "i18n-json:records:historical-an-iron-bearing-nigerian-stoneware-vhvdhl#448",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew''s Abuja Pottery Training Centre. Adds alumina, suspension, and natural iron color to high-fire reduction glazes.",
+      "backTranslation": "...Adds alumina, suspension, and [elision typo n’langi] natural iron color...",
+      "translated": "Ky’ebyafaayo: ebbumba lya stoneware ya Nigeria eririmu iron eryakwataganira ku Abuja Pottery Training Centre ya Michael Cardew. Lyongera alumina, okukuuma ekitabule nga kyeyagala, n’langi ya iron ey’obutonde mu glaze z’okwokya kwa reduction ku bbugumu erya waggulu.",
+      "proposedFix": "Ky’ebyafaayo: ebbumba lya stoneware ya Nigeria eririmu iron eryakwataganira ku Abuja Pottery Training Centre ya Michael Cardew. Lyongera alumina, okukuuma ekitabule nga kyeyagala, ne langi ya iron ey’obutonde mu glaze z’okwokya kwa reduction ku bbugumu erya waggulu.",
+      "rationale": "Spurious elision typo 'n’langi' before consonant 'l' instead of 'ne langi'."
+    },
+    {
+      "id": "i18n-json:records:synthetic-grade-not-classified-as-hazardous-1rn9n05#475",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Synthetic grade: not classified as hazardous (Potterycrafts SDS P3441, rev 2025-10). Natural ore grades are labelled Warning, H373 (lung damage from prolonged inhalation) because they contain respirable quartz.",
+      "backTranslation": "Synthetic grade: is classified as non-hazardous [vs 'not classified as hazardous'] (Potterycrafts SDS P3441, rev 2025-10)...",
+      "translated": "Omutendera gw’amakolero: guteekeddwa nga teguli gwa bulabe (Potterycrafts SDS P3441, rev 2025-10). Emitendera gy’amajinja ag’obutonde gilambibwa Okulabula, H373 (okwonoona amawuggwe okuva mu kussa okugenda mu maaso) kubanga girimu respirable quartz.",
+      "proposedFix": "Omutendera gw’amakolero: teguteekeddwa mu ttuluba ly’obulabe (Potterycrafts SDS P3441, rev 2025-10). Emitendera gy’amajinja ag’obutonde gilambibwa Okulabula, H373 (okwonoona amawuggwe okuva mu kussa okugenda mu maaso) kubanga girimu respirable quartz.",
+      "rationale": "'guteekeddwa nga teguli gwa bulabe' reads 'classified as non-hazardous' rather than standard GHS 'not classified as hazardous' ('teguteekeddwa mu ttuluba ly’obulabe', used consistently across all other records)."
+    },
+    {
+      "id": "guide:home-safety:most-dangerous#818",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A bucket of mixed glaze holds the same materials as the bags it came from, only wet.",
+      "backTranslation": "A bucket of mixed glaze holds the same materials as the bags it came from, wet [with] INK [bwino].",
+      "translated": "Endobo ya glaze etabuddwa erimu ebikozesebwa bye bimu n’ensawo mwe byava, nga bisiikuuse bwino.",
+      "proposedFix": "Replace 'nga bisiikuuse bwino.' with 'nga bisiikuuse byokka.'.",
+      "rationale": "'bwino' means 'ink' in Luganda (garbled word for 'byokka' = 'only')."
+    },
+    {
+      "id": "guide:home-safety:storing-materials#819",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "### Glaze waste and rinse water",
+      "backTranslation": "### Glaze places [ebifo] and rinse water",
+      "translated": "### Ebifo bya glaze n’amazzi aganaabiddwamu",
+      "proposedFix": "Replace '### Ebifo bya glaze n’amazzi aganaabiddwamu' with '### Ebisigadde bya glaze n’amazzi aganaabiddwamu'.",
+      "rationale": "'Ebifo' means 'places', not 'waste' ('Ebisigadde' or 'Ebisasiro'); body text beneath the heading is accurate."
+    },
+    {
+      "id": "guide:home-safety:pets#822",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "\"Birds have a highly sophisticated and ultra efficient respiratory system, making them particularly vulnerable to the inhalation of fumes and aerosols.\"",
+      "backTranslation": "...making them particularly vulnerable to the inhalation of fumes and floating germs/insects [obuwuka obuseeyeeya].",
+      "translated": "“Ebinyonyi birina enkola y’okussa enkugu ennyo era ekola nnyo, ekibifuula ebisobola okukosebwa ennyo olw’okussa omukka n’obuwuka obuseeyeeya.”",
+      "proposedFix": "Replace 'okussa omukka n’obuwuka obuseeyeeya.”' with 'okussa omukka n’obuweke obuseeyeeya mu mpewo (aerosols).”'.",
+      "rationale": "'obuwuka' means 'germs/insects/microbes', not airborne liquid/solid droplets ('aerosols' -> 'obuweke obuseeyeeya mu mpewo')."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Its manual says it \"is NOT intended to perform as a fail-safe shut-off device.\" ... the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection. ... Children should not look into a kiln at all. ... Adults should look only briefly, through IR-rated welding glasses.",
+      "backTranslation": "Its manual says 'it is NOT made [typo TEKIKOLEDWA] to act as a fail-safe shut-off device.' ... looking into a kiln above this MUST always be done with eye protection ... Children MUST NOT look into a kiln at all ... Adults MUST look only briefly...",
+      "translated": "Ekitabo kyayo kigamba “TEKIKOLEDWA kukola ng’ekyuma ekiyimiriza ekitalemererwa.” ... era Ceramic Arts Network egamba okutunula mu kyoto waggulu w’ekyo kiteekwa bulijjo okukolebwa n’ebikuuma amaaso. ... Abaana tebateekwa kutunula mu kyoto n’akatono. ... Abakulu bateekwa okutunulamu akaseera katono kokka, nga bayita mu galubindi ezisobola IR eza welding.",
+      "proposedFix": "Fix typo 'TEKIKOLEDWA' -> 'TEKIKOLEDDWA'; optionally soften 'kiteekwa'/'tebateekwa'/'bateekwa' ('must') to 'kisaana'/'tebasaana'/'basaana' ('should') in the Peepholes and eyes section to match source modal strength.",
+      "rationale": "Missing geminate 'd' in 'TEKIKOLEDWA' ('TEKIKOLEDDWA'); also slightly strengthens 'should' to 'must' (safe direction) in the IR eye-protection warning."
+    },
+    {
+      "id": "guide:home-safety:handmade-ware#824",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A Ceramics Monthly experiment found crazed tiles could be cleaned, best in a dishwasher",
+      "backTranslation": "A Ceramics Monthly experiment found crazed tiles could be washed [triple-a typo okunaaazibwa], best in a dishwasher",
+      "translated": "Okugezesa kwa Ceramics Monthly kwazuula nti obukate obulimu crazing busobola okunaaazibwa, obulungi mu kyuma ekinaaza essowaani",
+      "proposedFix": "Replace 'okunaaazibwa' with 'okunaazibwa'.",
+      "rationale": "Triple-vowel typo 'okunaaazibwa' instead of 'okunaazibwa'."
+    },
+    {
+      "id": "guide:safe-mixing:respirators#829",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "### Classes by region\n\nTable: Particle respirator classes by region (rough equivalents for glaze dust)\nLabel: Respirator classes",
+      "backTranslation": "### Classes [typo Emittendera ×3] by region...",
+      "translated": "### Emittendera okusinziira ku kitundu\n\nTable: Emittendera gya particle respirator okusinziira ku kitundu (ebyenkanankana mu kigero ku nfuufu ya glaze)\nLabel: Emittendera gya respirator",
+      "proposedFix": "Replace all 3 occurrences of 'Emittendera' with 'Emitendera'.",
+      "rationale": "Geminate typo 'Emittendera' (3×) instead of standard 'Emitendera'."
+    },
+    {
+      "id": "guide:safe-mixing:gloves-and-eyes#834",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "HSE: \"'Barrier creams' are not 'liquid gloves'\".",
+      "backTranslation": "HSE: \"’Barrier creams’ are not ‘liquid gloves’\".",
+      "translated": "HSE: “’Ebizigo ebiziyiza’ si ‘giraavu z’amazzi’”.",
+      "proposedFix": "Replace '“’Ebizigo ebiziyiza’' with '“‘Ebizigo ebiziyiza’'.",
+      "rationale": "Wrong quotation mark direction: uses right single quote '’' instead of opening left single quote '‘' before 'Ebizigo'."
+    }
+  ]
+}

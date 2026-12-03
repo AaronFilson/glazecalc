@@ -668,7 +668,7 @@
     "notInSet": "Ushbu toʻplamda {oxides} uchun diapazon yoʻq.",
     "checksOnly": "Ushbu toʻplam faqat {oxides} ni tekshiradi.",
     "notApply": "{name} da ushbu pishirish rejimi ({band}) uchun raqamlar yoʻq, shuning uchun u tekshirilmaydi: boshqa pishirish rejimi uchun raqamlar chalgʻitib qoʻyadi.",
-    "topNote": "Biz topgan nashr etilgan sir chegaralari konus 10 da toʻxtaydi va Glazecalc ularni konus 11 dan uyoqqa oʻqimaydi, shuning uchun konus 12 dan yuqori pishirish chegaralarga nisbatan tekshirilmaydi. Sinov plitkalaringiz hal qiladi.",
+    "topNote": "Biz topgan nashr etilgan sir chegaralari konus 10 da toʻxtaydi va Glazecalc ularni konus 11 dan uyoqqa oʻqimaydi, shuning uchun konus 12 va undan yuqori pishirish chegaralarga nisbatan tekshirilmaydi. Sinov plitkalaringiz hal qiladi.",
     "guidance": "Bular oʻtish yoki yiqilish belgisi emas, yoʻriqnomadir: ulardan tashqaridagi sir ham yaxshi chiqishi mumkin, ichidagisi esa baribir yorilishi, erib chiqishi yoki yomon chiqishi mumkin. Uni sinab koʻring.",
     "source": "Manba:",
     "saveFailed": "Chegaralar toʻplami tanlovingizni hisobingizga saqlab boʻlmadi, shuning uchun avvalgi chegaralar toʻplami hali ham qoʻllanilmoqda.",

@@ -11,7 +11,9 @@ export function computeMaturity(entry) {
   const t1 = entry.tier1?.status === 'clean' || entry.tier1?.status === 'not-applicable';
   const t2 =
     entry.tier2 && entry.tier2.englishLeaks === 0 && entry.tier2.falseFriends === 0 && entry.tier2.contamination === 0;
-  const t3 = entry.tier3?.p0Audited === true && (entry.tier3?.criticalOpen ?? 0) === 0;
+  const t3 =
+    (entry.tier3?.p0Audited === true || entry.tier3?.status === 'audited') &&
+    (entry.tier3?.criticalOpen ?? entry.tier3?.critical ?? 0) === 0;
   const t4 = !!entry.tier4?.humanReviewedAt;
 
   if (t0 && t1 && t2 && t3 && t4) return 'L4';

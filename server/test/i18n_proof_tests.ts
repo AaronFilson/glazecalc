@@ -16,6 +16,7 @@ import { loadDictionary } from '../../scripts/proof/hunspell.mjs';
 import { computeMaturity, loadLedger, saveLedger, upsertLedgerLanguage } from '../../scripts/proof/ledger.mjs';
 import { parseGlossary } from '../../scripts/proof/parse-glossary.mjs';
 import { generateReviewPacket } from '../../scripts/proof/review-packet.mjs';
+import { runProof } from '../../scripts/proof/run.mjs';
 import { buildAuditBundle, ingestSemanticReport } from '../../scripts/proof/semantic-audit.mjs';
 import { extractWords, spellcheckLanguage, stripIcu, stripMarkdownProse } from '../../scripts/proof/spellcheck.mjs';
 import { isSafetyEntry, translatedSurfaces } from '../../scripts/proof/surfaces.mjs';
@@ -293,6 +294,89 @@ describe('4-tier translation proofing system', () => {
       expect(packet).to.include('Native-Reading Review Packet: Sindhi (`sd`)');
       expect(packet).to.include('Priority 1 — Safety, Negation & Automated Findings');
       expect(packet).to.include('Priority 2 — Flagged `Native check` Glossary Rows');
+    });
+
+    it('ingests docs/translations/proof/reports/<code>-p0.json into runProof ledger tier3 and review packets', async () => {
+      const reportsDir = path.join(tmp, 'docs', 'translations', 'proof', 'reports');
+      mkdirSync(reportsDir, { recursive: true });
+      writeFileSync(
+        path.join(reportsDir, 'sd-p0.json'),
+        JSON.stringify({
+          language: 'sd',
+          model: 'gemini-test-judge',
+          auditedAt: '2026-12-03',
+          findings: [
+            {
+              id: 'i18n-json:recipe:checks.lead#0',
+              surface: 'i18n-json',
+              severity: 'minor',
+              category: 'naturalness',
+              english: 'Lead glaze must be tested.',
+              backTranslation: 'Lead glaze needs to be tested.',
+              rationale: 'Slightly formal phrasing; safety meaning preserved.'
+            }
+          ]
+        })
+      );
+      writeFileSync(
+        path.join(reportsDir, 'az-p0.json'),
+        JSON.stringify({
+          language: 'az',
+          model: 'gemini-test-judge',
+          auditedAt: '2026-12-03',
+          findings: [
+            {
+              id: 'guide:home-safety:if-something-is-swallowed#1',
+              surface: 'guide',
+              severity: 'critical',
+              category: 'negation',
+              english: 'Do not make them vomit.',
+              backTranslation: 'Make them vomit.'
+            }
+          ]
+        })
+      );
+
+      const ledgerPath = path.join(tmp, 'ledger.json');
+      const res = await runProof({
+        languages: ['sd', 'az'],
+        tier: '3',
+        writeLedger: true,
+        root: tmp,
+        ledgerPath
+      });
+      expect(res.results).to.have.length(2);
+      const saved = loadLedger(ledgerPath);
+      expect(saved.languages.sd.tier3).to.eql({
+        status: 'audited',
+        critical: 0,
+        major: 0,
+        minor: 1,
+        model: 'gemini-test-judge',
+        lastAuditedAt: '2026-12-03'
+      });
+      expect(saved.languages.az.tier3).to.eql({
+        status: 'fail',
+        critical: 1,
+        major: 0,
+        minor: 0,
+        model: 'gemini-test-judge',
+        lastAuditedAt: '2026-12-03'
+      });
+      expect(
+        computeMaturity({
+          tier0: { status: 'pass' },
+          tier1: { status: 'clean' },
+          tier2: { englishLeaks: 0, falseFriends: 0, contamination: 0 },
+          tier3: saved.languages.sd.tier3
+        })
+      ).to.equal('L3');
+
+      const packet = await generateReviewPacket('sd', { root: tmp, ledgerPath });
+      expect(packet).to.include('Tier 3 Semantic Safety Audit (P0)');
+      expect(packet).to.include('gemini-test-judge');
+      expect(packet).to.include('[MINOR]');
+      expect(packet).to.include('i18n-json:recipe:checks.lead#0');
     });
   });
 });

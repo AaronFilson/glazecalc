@@ -1,0 +1,106 @@
+{
+  "language": "ckb",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:account:secondStep.leadRecovery#2",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Enter one of the recovery codes you saved when you turned on two-step sign-in. Each code works once.",
+      "backTranslation": "Enter (2pl) one of those the-recovery-codes that you (2sg) saved when you (2sg) turned on two-step sign-in. Each code works once.",
+      "translated": "یەکێک لەو کۆدەکانی گەڕاندنەوە بنووسن کە پاشەکەوتت کرد کاتێک چوونەژوورەوەی دوو-هەنگاوت کردەوە. هەر کۆدێک یەک جار کار دەکات.",
+      "proposedFix": "یەکێک لەو کۆدانەی گەڕاندنەوە بنووسن کە پاشەکەوتتان کرد کاتێک چوونەژوورەوەی دوو-هەنگاوتان کردەوە. هەر کۆدێک یەک جار کار دەکات.",
+      "rationale": "Mid-sentence shift from polite 2pl (بنووسن) to informal 2sg (پاشەکەوتت ... دوو-هەنگاوت), plus double determination (لەو کۆدەکانی -> لەو کۆدانەی)."
+    },
+    {
+      "id": "i18n-json:guides:food.category.vnFlat#129",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Shallow pieces, for holding or cooking food",
+      "backTranslation": "Thin and flat pieces, for holding or cooking food",
+      "translated": "پارچە تەنک و تەختەکان، بۆ هەڵگرتن یان لێنانی خواردن",
+      "proposedFix": "پارچە کەمقووڵەکان، بۆ هەڵگرتن یان لێنانی خواردن",
+      "rationale": "تەنک means 'thin(-walled)' rather than 'shallow' (کەمقووڵ); legal tableware categories distinguish pieces by depth, not wall thickness."
+    },
+    {
+      "id": "i18n-json:records:warning-ctm-sds-27-h400-h410-1ie0hx7#307",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Warning (CTM SDS 27): H400/H410 very toxic to aquatic life with long-lasting effects; do not wash into drains.",
+      "backTranslation": "Warning (CTM SDS 27): H400/H410 very toxic to aquatic life with long-lasting effects; do not pour (2sg) into drains.",
+      "translated": "ئاگادارکردنەوە (CTM SDS 27): H400/H410 زۆر ژەهراوییە بۆ ژیانی ئاوی بە کاریگەریی درێژخایەن؛ مەیڕێژە ناو ئاوەڕۆکانەوە.",
+      "proposedFix": "ئاگادارکردنەوە (CTM SDS 27): H400/H410 زۆر ژەهراوییە بۆ ژیانی ئاوی بە کاریگەریی درێژخایەن؛ مەیڕێژنە ناو ئاوەڕۆکانەوە.",
+      "rationale": "Uses informal 2sg imperative مەیڕێژە instead of ckb.md polite 2pl مەیڕێژنە used throughout the rest of records/ckb.json."
+    },
+    {
+      "id": "i18n-json:records:contains-crystalline-silica-quartz-do-not-1h7pt9w#327",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Contains crystalline silica (quartz); do not breathe the dust.",
+      "backTranslation": "Contains crystalline silica (quartz); do not inhale (2sg) its dust.",
+      "translated": "سیلیکای کریستاڵی (کوارتز) تێدایە؛ تۆزەکەی هەڵمەمژە.",
+      "proposedFix": "سیلیکای کریستاڵی (کوارتز) تێدایە؛ تۆزەکەی هەڵمەمژن.",
+      "rationale": "Informal 2sg imperative هەڵمەمژە instead of polite 2pl هەڵمەمژن."
+    },
+    {
+      "id": "i18n-json:records:contains-crystalline-silica-quartz-do-not-1td5id6#331",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Contains crystalline silica (quartz); do not breathe the dust. Contains some sulfur.",
+      "backTranslation": "Contains crystalline silica (quartz); do not inhale (2sg) its dust. Contains some sulfur.",
+      "translated": "سیلیکای کریستاڵی (کوارتز) تێدایە؛ تۆزەکەی هەڵمەمژە. هەندێک گۆگردی تێدایە.",
+      "proposedFix": "سیلیکای کریستاڵی (کوارتز) تێدایە؛ تۆزەکەی هەڵمەمژن. هەندێک گۆگردی تێدایە.",
+      "rationale": "Informal 2sg imperative هەڵمەمژە instead of polite 2pl هەڵمەمژن."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-g2r0r6#432",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. Amakusa stone is graded by its iron, from 特等 (the least) to 四等, and the low-iron grades are now scarce, so grades differ. It is a rock of quartz and sericite with about 3% alkali, not a feldspar and not Cornwall stone: do not swap it for either.",
+      "backTranslation": "A typical analysis from one supplier in Arita: compare it with your own supplier's [typo خۆتاناندا]. ...",
+      "translated": "شیکارییەکی ئاسایی لە یەک دابینکەر لە Arita: لەگەڵ هی دابینکەرەکەی خۆتاناندا بەراوردی بکەن. بەردی Amakusa بەپێی ئاسنەکەی پۆلێن دەکرێت، لە 特等 (کەمترین) بۆ 四等، و پۆلە کەم-ئاسنەکان ئێستا دەگمەنن، بۆیە پۆلەکان جیاوازن. بەردێکی کوارتز و سێریسایتە بە نزیکەی 3% ئەلکالی، نەک فێلدسپار و نەک بەردی کۆرنواڵ: لە جیاتی هیچیان مەیگۆڕن.",
+      "proposedFix": "شیکارییەکی ئاسایی لە یەک دابینکەر لە Arita: لەگەڵ هی دابینکەرەکەی خۆتاندا بەراوردی بکەن. بەردی Amakusa بەپێی ئاسنەکەی پۆلێن دەکرێت، لە 特等 (کەمترین) بۆ 四等، و پۆلە کەم-ئاسنەکان ئێستا دەگمەنن، بۆیە پۆلەکان جیاوازن. بەردێکی کوارتز و سێریسایتە بە نزیکەی 3% ئەلکالی، نەک فێلدسپار و نەک بەردی کۆرنواڵ: لە جیاتی هیچیان مەیگۆڕن.",
+      "rationale": "Duplicated plural suffix typo خۆتاناندا -> خۆتاندا."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1v4i4xl#433",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. An aplite: feldspar with much free quartz, about 76% SiO₂ against about 65% in Fukushima feldspar, not a pure feldspar. Do not swap it for a potash or soda feldspar weight for weight.",
+      "backTranslation": "A typical analysis from one supplier in Arita: compare it with your own supplier's [typo خۆتاناندا]. ...",
+      "translated": "شیکارییەکی ئاسایی لە یەک دابینکەر لە Arita: لەگەڵ هی دابینکەرەکەی خۆتاناندا بەراوردی بکەن. ئەپلایتێک: فێلدسپار لەگەڵ کوارتزی ئازادی زۆر، نزیکەی 76% SiO₂ بەرامبەر نزیکەی 65% لە فێلدسپاری Fukushima دا، نەک فێلدسپارێکی پاک. کێش بە کێش لە جیاتی فێلدسپاری پۆتاسیۆم یان سۆدیۆم مەیگۆڕن.",
+      "proposedFix": "شیکارییەکی ئاسایی لە یەک دابینکەر لە Arita: لەگەڵ هی دابینکەرەکەی خۆتاندا بەراوردی بکەن. ئەپلایتێک: فێلدسپار لەگەڵ کوارتزی ئازادی زۆر، نزیکەی 76% SiO₂ بەرامبەر نزیکەی 65% لە فێلدسپاری Fukushima دا، نەک فێلدسپارێکی پاک. کێش بە کێش لە جیاتی فێلدسپاری پۆتاسیۆم یان سۆدیۆم مەیگۆڕن.",
+      "rationale": "Duplicated plural suffix typo خۆتاناندا -> خۆتاندا."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1weoz6p#435",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. A synthetic stand-in for 藁灰, the rice-straw ash that makes Japanese glazes milky; it is mostly silica. The supplier''s figures add up to 97.1%, so the 2.9% they leave out is counted here as lost on firing, with its LOI of 1.7%. A 2014 analysis by the Ibaraki industrial technology centre of another 合成藁灰 was much the same: SiO₂ 80.6%, Al₂O₃ 7.7%, CaO 2.9%, LOI 1.5%.",
+      "backTranslation": "A typical analysis from one supplier in Arita: compare it with your own supplier's [typo خۆتاناندا]. ...",
+      "translated": "شیکارییەکی ئاسایی لە یەک دابینکەر لە Arita: لەگەڵ هی دابینکەرەکەی خۆتاناندا بەراوردی بکەن. جێگرەوەیەکی دەستکرد بۆ 藁灰، خۆڵەمێشی کای برنج کە گڵەیزە ژاپۆنییەکان شیری دەکات؛ زۆربەی سیلیکایە. ژمارەکانی دابینکەر کۆیان دەبێتە 97.1%، بۆیە ئەو 2.9% ەی بە جێی دەهێڵن لێرەدا وەک ونبوو لە سووتاندندا هەژمار کراوە، لەگەڵ LOI ەکەی کە 1.7% ە. شیکارییەکی ساڵی 2014 لە لایەن سەنتەری تەکنەلۆجیای پیشەسازیی Ibaraki بۆ 合成藁灰 یەکی تر زۆر هاوشێوە بوو: SiO₂ 80.6%، Al₂O₃ 7.7%، CaO 2.9%، LOI 1.5%.",
+      "proposedFix": "شیکارییەکی ئاسایی لە یەک دابینکەر لە Arita: لەگەڵ هی دابینکەرەکەی خۆتاندا بەراوردی بکەن. جێگرەوەیەکی دەستکرد بۆ 藁灰، خۆڵەمێشی کای برنج کە گڵەیزە ژاپۆنییەکان شیری دەکات؛ زۆربەی سیلیکایە. ژمارەکانی دابینکەر کۆیان دەبێتە 97.1%، بۆیە ئەو 2.9% ەی بە جێی دەهێڵن لێرەدا وەک ونبوو لە سووتاندندا هەژمار کراوە، لەگەڵ LOI ەکەی کە 1.7% ە. شیکارییەکی ساڵی 2014 لە لایەن سەنتەری تەکنەلۆجیای پیشەسازیی Ibaraki بۆ 合成藁灰 یەکی تر زۆر هاوشێوە بوو: SiO₂ 80.6%، Al₂O₃ 7.7%، CaO 2.9%، LOI 1.5%.",
+      "rationale": "Duplicated plural suffix typo خۆتاناندا -> خۆتاندا."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1nqm0fu#440",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. A soda feldspar with much free quartz, about 79% SiO₂ and almost no potash, not a pure feldspar. Do not swap it for a soda or potash feldspar weight for weight.",
+      "backTranslation": "A typical analysis from one supplier in Arita: compare it with your own supplier's [typo خۆتاناندا]. ...",
+      "translated": "شیکارییەکی ئاسایی لە یەک دابینکەر لە Arita: لەگەڵ هی دابینکەرەکەی خۆتاناندا بەراوردی بکەن. فێلدسپاری سۆدیۆمێک بە کوارتزی ئازادی زۆر، نزیکەی 79% SiO₂ و بە نزیکەیی بێ پۆتاش، نەک فێلدسپارێکی پاک. کێش بە کێش لە جیاتی فێلدسپاری سۆدیۆم یان پۆتاسیۆم مەیگۆڕن.",
+      "proposedFix": "شیکارییەکی ئاسایی لە یەک دابینکەر لە Arita: لەگەڵ هی دابینکەرەکەی خۆتاندا بەراوردی بکەن. فێلدسپاری سۆدیۆمێک بە کوارتزی ئازادی زۆر، نزیکەی 79% SiO₂ و بە نزیکەیی بێ پۆتاش، نەک فێلدسپارێکی پاک. کێش بە کێش لە جیاتی فێلدسپاری سۆدیۆم یان پۆتاسیۆم مەیگۆڕن.",
+      "rationale": "Duplicated plural suffix typo خۆتاناندا -> خۆتاندا."
+    }
+  ]
+}

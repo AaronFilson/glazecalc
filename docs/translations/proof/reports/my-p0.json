@@ -1,0 +1,29 @@
+{
+  "language": "my",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:records:not-classified-etimine-sds-the-natural-2x4c8l#278",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Not classified (Etimine SDS); the natural ore contains 8–12% calcite and 6–8% clay, and CTM''s SDS notes traces of arsenic sulphides; avoid breathing the dust.",
+      "backTranslation": "Not classified (Etimine SDS); the natural ore contains 8–12% calcite and 6–8% clay, and CTM's SDS states it may contain small amounts of arsenic sulphides; avoid breathing the dust.",
+      "translated": "အန္တရာယ်အဆင့် သတ်မှတ်ထားခြင်းမရှိ (Etimine SDS)၊ သဘာဝသတ္တုရိုင်းတွင် calcite 8–12% နှင့် ရွှံ့စေး 6–8% ပါဝင်ပြီး CTM ၏ SDS တွင် arsenic sulphides အနည်းငယ် ပါဝင်နိုင်ကြောင်း ဖော်ပြထားသည်၊ အမှုန့်ကို ရှူရှိုက်ခြင်းမှ ရှောင်ကြဉ်ပါ။",
+      "proposedFix": "အန္တရာယ်အဆင့် သတ်မှတ်ထားခြင်းမရှိ (Etimine SDS)၊ သဘာဝသတ္တုရိုင်းတွင် calcite 8–12% နှင့် ရွှံ့စေး 6–8% ပါဝင်ပြီး CTM ၏ SDS တွင် arsenic sulphides သဲလွန်စပမာဏ ပါဝင်ကြောင်း ဖော်ပြထားသည်၊ အမှုန့်ကို ရှူရှိုက်ခြင်းမှ ရှောင်ကြဉ်ပါ။",
+      "rationale": "Adds modal hedge -နိုင် ('may contain') to 'CTM's SDS notes traces of arsenic sulphides', softening an observed toxic-impurity note to mere possibility."
+    },
+    {
+      "id": "i18n-json:records:contains-crystalline-silica-quartz-do-not-1td5id6#331",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Contains crystalline silica (quartz); do not breathe the dust. Contains some sulfur.",
+      "backTranslation": "Contains crystalline silica (quartz); do not breathe the dust. Contains a little sulfur.",
+      "translated": "ပုံဆောင်ခဲ ဆီလီကာ (ကွော့ဇ်) ပါဝင်သည်၊ အမှုန့်ကို မရှူရှိုက်ပါနှင့်။ ဆာလဖာ အနည်းငယ် ပါဝင်သည်။",
+      "proposedFix": "ပုံဆောင်ခဲ ဆီလီကာ (ကွော့ဇ်) ပါဝင်သည်၊ အမှုန့်ကို မရှူရှိုက်ပါနှင့်။ ဆာလဖာ အချို့ ပါဝင်သည်။",
+      "rationale": "Renders 'some sulfur' as 'အနည်းငယ်' ('a little') instead of 'အချို့' per docs/translations/my.md line 24; minor because sulfur is not the primary inhalation hazard in this record."
+    }
+  ]
+}

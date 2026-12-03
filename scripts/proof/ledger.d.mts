@@ -30,11 +30,15 @@ export interface LedgerLanguageEntry {
     lastRun?: string;
   };
   tier3?: {
-    status?: 'pending' | 'pass' | 'open';
+    status?: 'pending' | 'pass' | 'open' | 'audited' | 'fail';
     p0Audited?: boolean;
+    critical?: number;
+    major?: number;
+    minor?: number;
     criticalOpen?: number;
     majorOpen?: number;
     model?: string | null;
+    lastAuditedAt?: string | null;
     lastRun?: string | null;
   };
   tier4?: {

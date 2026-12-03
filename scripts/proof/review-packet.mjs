@@ -1,13 +1,14 @@
 // Tier 4 native-potter review packet generator.
 //
 //   node scripts/proof/review-packet.mjs --language sd [--out path.md]
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { auditLanguage } from './glossary-audit.mjs';
 import { LEDGER_PATH, loadLedger } from './ledger.mjs';
 import { parseGlossary } from './parse-glossary.mjs';
+import { loadSemanticReport } from './semantic-audit.mjs';
 import { spellcheckLanguage } from './spellcheck.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..');
@@ -25,6 +26,12 @@ export async function generateReviewPacket(
   const glossary = parseGlossary(language, path.join(root, 'docs', 'translations'));
   const tier2 = auditLanguage(language, { root });
   const tier1 = includeSpellcheck ? await spellcheckLanguage(language, { root }) : null;
+  const reportPath = path.join(root, 'docs', 'translations', 'proof', 'reports', `${language}-p0.json`);
+  const tier3 = existsSync(reportPath) ? loadSemanticReport(reportPath) : null;
+  const oneLine = (text) =>
+    String(text ?? '')
+      .replace(/\s+/g, ' ')
+      .trim();
 
   const nativeRows = (glossary?.terms ?? []).filter((t) => t.nativeCheck);
   const safetyNative = nativeRows.filter((t) =>
@@ -32,12 +39,17 @@ export async function generateReviewPacket(
   );
   const otherNative = nativeRows.filter((t) => !safetyNative.includes(t));
 
+  const tier3Summary = tier3
+    ? `${tier3.counts.critical > 0 ? 'fail' : 'audited'} (\`${tier3.counts.critical}\` critical, \`${tier3.counts.major}\` major, \`${tier3.counts.minor}\` minor; model \`${tier3.model}\`, audited \`${tier3.auditedAt}\`)`
+    : (entry?.tier3?.status ?? 'not yet audited');
+
   const lines = [
     `# Native-Reading Review Packet: ${langName} (\`${language}\`)`,
     '',
     `- **Script / Direction:** \`${meta?.dir ?? 'ltr'}\` | **Notice:** ${meta?.plainNotice ? 'Plain (`plainNotice: true`)' : 'Standard'} | **Maturity Grade:** ${entry?.maturity ?? 'Unscored'}`,
     `- **Style Sheet:** [\`docs/translations/${language}.md\`](../${language}.md) (\`${glossary?.nativeCheckCount ?? 0}\` \`Native check\` hits, \`${glossary?.noSourceCount ?? 0}\` \`No source\` hits)`,
     `- **Mail Coverage:** ${entry?.tier0?.mailTranslated ?? '?'} / ${entry?.tier0?.mailTotal ?? '?'} strings`,
+    `- **Tier 3 P0 Safety Audit:** ${tier3Summary}`,
     '',
     '---',
     '',
@@ -55,6 +67,30 @@ export async function generateReviewPacket(
     lines.push('No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.');
   } else {
     for (const item of p1) lines.push(`- ${item}`);
+  }
+
+  if (tier3) {
+    lines.push(
+      '',
+      '### Tier 3 Semantic Safety Audit (P0)',
+      '',
+      `- **Report:** \`docs/translations/proof/reports/${language}-p0.json\` | **Model:** \`${tier3.model}\` | **Audited:** \`${tier3.auditedAt}\``,
+      `- **Counts:** ${tier3.counts.critical} critical, ${tier3.counts.major} major, ${tier3.counts.minor} minor (${tier3.total} total open)`
+    );
+    if (!tier3.findings.length) {
+      lines.push('- All P0 safety entries verified clean (0 open semantic findings).');
+    } else {
+      for (const f of tier3.findings) {
+        const parts = [
+          `**[${f.severity.toUpperCase()}]** \`${f.id}\` (\`${f.category}\`)`,
+          `EN: "${oneLine(f.english)}"`,
+          `Back-translation: "${oneLine(f.backTranslation)}"`
+        ];
+        if (f.rationale) parts.push(`Note: ${oneLine(f.rationale)}`);
+        if (f.proposedFix) parts.push(`Suggested fix: \`${oneLine(f.proposedFix)}\``);
+        lines.push(`- ${parts.join(' — ')}`);
+      }
+    }
   }
 
   lines.push('', '## Priority 2 — Flagged `Native check` Glossary Rows', '');
