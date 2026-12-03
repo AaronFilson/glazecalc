@@ -71,35 +71,6 @@
         "aws:cdk:path": "glazecalc-mail/BounceRateAlarm/Resource"
       }
     },
-    "ComplaintRateAlarm48BDFF06": {
-      "Type": "AWS::CloudWatch::Alarm",
-      "Properties": {
-        "AlarmActions": [
-          {
-            "Ref": "Alerts91F83244"
-          }
-        ],
-        "AlarmName": "glazecalc-ses-complaint-rate",
-        "ComparisonOperator": "GreaterThanThreshold",
-        "EvaluationPeriods": 1,
-        "MetricName": "Reputation.ComplaintRate",
-        "Namespace": "AWS/SES",
-        "OKActions": [
-          {
-            "Ref": "Alerts91F83244"
-          }
-        ],
-        "Period": 900,
-        "Statistic": "Maximum",
-        "Threshold": 0.0008,
-        "TreatMissingData": "notBreaching"
-      },
-      "UpdateReplacePolicy": "Retain",
-      "DeletionPolicy": "RetainExceptOnCreate",
-      "Metadata": {
-        "aws:cdk:path": "glazecalc-mail/ComplaintRateAlarm/Resource"
-      }
-    },
     "Mailer30915986": {
       "Type": "AWS::IAM::User",
       "Properties": {

@@ -25,14 +25,22 @@ const findBash = (): string | null => {
 describe('disk safety on the instance', () => {
   const bash = findBash();
 
-  it('keeps every deploy and build script syntactically valid bash', function () {
+  it('keeps every shell script syntactically valid bash', function () {
     if (!bash) this.skip();
     const scripts = [
       ...fs
         .readdirSync(DEPLOY)
         .filter((f) => f.endsWith('.sh'))
         .map((f) => path.join(DEPLOY, f)),
-      path.join(ROOT, 'scripts', 'build-staging.sh')
+      ...fs
+        .readdirSync(path.join(DEPLOY, 'aws'))
+        .filter((f) => f.endsWith('.sh'))
+        .map((f) => path.join(DEPLOY, 'aws', f)),
+      ...fs
+        .readdirSync(path.join(ROOT, 'scripts'))
+        .filter((f) => f.endsWith('.sh'))
+        .map((f) => path.join(ROOT, 'scripts', f)),
+      path.join(ROOT, '.github', 'scripts', 'ssm-run.sh')
     ];
     for (const script of scripts) {
       const check = spawnSync(bash, ['-n', script], { encoding: 'utf8' });
@@ -117,7 +125,9 @@ describe('disk safety on the instance', () => {
       });
 
       let script = fs.readFileSync(path.join(DEPLOY, 'deploy.sh'), 'utf8');
-      script = script.replace('dir=/opt/glazecalc', `dir="${opt}"`);
+      script = script
+        .replace('dir=/opt/glazecalc', `dir="${opt}"`)
+        .replace('/run/glazecalc-prod.lock', path.join(tmp, 'prod.lock'));
       const scriptPath = path.join(opt, 'deploy.sh');
       fs.writeFileSync(scriptPath, script, { mode: 0o755 });
 
@@ -134,5 +144,39 @@ describe('disk safety on the instance', () => {
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
+  });
+
+  it('serializes deploy, backup, restore and mongo-users with flock and syncs systemd units on deploy', () => {
+    const deploy = fs.readFileSync(path.join(DEPLOY, 'deploy.sh'), 'utf8');
+    const backup = fs.readFileSync(path.join(DEPLOY, 'backup.sh'), 'utf8');
+    const restore = fs.readFileSync(path.join(DEPLOY, 'restore.sh'), 'utf8');
+    const mongoUsers = fs.readFileSync(path.join(DEPLOY, 'mongo-users.sh'), 'utf8');
+
+    expect(deploy).to.include('/run/glazecalc-prod.lock');
+    expect(deploy).to.include('systemctl daemon-reload');
+    expect(deploy).to.include('glazecalc-watchdog.timer');
+    expect(deploy).to.not.include('staging.tag');
+    expect(backup).to.include('/run/glazecalc-backup.lock');
+    expect(restore).to.include('/run/glazecalc-prod.lock');
+    expect(restore).to.include('/run/glazecalc-backup.lock');
+    expect(mongoUsers).to.include('/run/glazecalc-prod.lock');
+  });
+
+  it('runs production mongosh healthchecks every 5 minutes after fast startup and keeps mongo digests in step', () => {
+    const prodCompose = fs.readFileSync(path.join(DEPLOY, 'compose.prod.yaml'), 'utf8');
+    expect(prodCompose).to.include('interval: 5m');
+    expect(prodCompose).to.include('start_interval: 2s');
+    expect(prodCompose).to.include('oom_score_adj: -300');
+    expect(prodCompose).to.include('GLIBC_TUNABLES: glibc.pthread.rseq=1');
+
+    const digestOf = (rel: string): string[] => {
+      const text = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+      return [...text.matchAll(/mongo:9\.0@sha256:[0-9a-f]{64}/g)].map((m) => m[0]);
+    };
+    const [expected] = digestOf('compose.yaml');
+    expect(expected, 'compose.yaml pins mongo:9.0 by digest').to.be.a('string');
+    expect(digestOf('deploy/compose.prod.yaml')).to.eql([expected]);
+    expect(digestOf('scripts/test-e2e-linux.sh')).to.eql([expected]);
+    expect(digestOf('.github/workflows/ci.yml')).to.eql([expected, expected]);
   });
 });

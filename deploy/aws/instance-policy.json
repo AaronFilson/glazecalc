@@ -19,6 +19,12 @@
       "Action": "s3:ListBucket",
       "Resource": "arn:aws:s3:::glazecalc-backups-724654236968",
       "Condition": { "StringLike": { "s3:prefix": "mongodump/*" } }
+    },
+    {
+      "Sid": "PublishAlerts",
+      "Effect": "Allow",
+      "Action": "sns:Publish",
+      "Resource": "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts"
     }
   ]
 }

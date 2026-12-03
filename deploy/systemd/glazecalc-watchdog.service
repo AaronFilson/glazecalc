@@ -1,0 +1,9 @@
+[Unit]
+Description=Glazecalc disk, backup freshness and health watchdog
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/glazecalc/watchdog.sh
+TimeoutStartSec=60

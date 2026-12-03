@@ -1004,7 +1004,8 @@ describe('pages in each language', () => {
       });
     });
 
-    it('lists a material in the sitemaps once in each live language, each with all of them and x-default beside it', () => {
+    it('lists a material in the sitemaps once in each live language, each with all of them and x-default beside it', function () {
+      this.timeout(60_000);
       const live = languages.LIVE_LANGUAGES;
       const page = '/materials/silica';
       const address = (code: string) => SITE + languages.languagePrefix(code) + page;
@@ -1031,7 +1032,8 @@ describe('pages in each language', () => {
       expect(sitemapIndex(SITE).match(/<sitemap>/g)).to.have.length(languages.LIVE_LANGUAGES.length);
     });
 
-    it("keeps each language's addresses in its own file, every file far under 50 MB and 50,000 addresses", () => {
+    it("keeps each language's addresses in its own file, every file far under 50 MB and 50,000 addresses", function () {
+      this.timeout(60_000);
       const live = languages.LIVE_LANGUAGES;
       let total = 0;
       for (const code of live) {

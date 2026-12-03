@@ -17,10 +17,17 @@ on:
     paths:
       - 'deploy/**'
       - '.github/workflows/infrastructure.yml'
+  schedule:
+    - cron: '23 7 * * 1'
+  workflow_dispatch:
 
 # The job only reads the repository; nothing here needs to write.
 permissions:
   contents: read
+
+concurrency:
+  group: infrastructure-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   cdk:

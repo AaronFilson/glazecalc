@@ -183,6 +183,12 @@
                   "Effect": "Allow",
                   "Resource": "arn:aws:logs:us-west-2:724654236968:log-group:/aws/lambda/glazecalc-mail-forwarder:*",
                   "Sid": "Logs"
+                },
+                {
+                  "Action": "sns:Publish",
+                  "Effect": "Allow",
+                  "Resource": "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts",
+                  "Sid": "PublishFailureAlerts"
                 }
               ],
               "Version": "2012-10-17"
@@ -283,6 +289,25 @@
       "DeletionPolicy": "RetainExceptOnCreate",
       "Metadata": {
         "aws:cdk:path": "glazecalc-mail-inbound/Forwarder/AllowSesInbound"
+      }
+    },
+    "ForwarderFailureAlert": {
+      "Type": "AWS::Lambda::EventInvokeConfig",
+      "Properties": {
+        "DestinationConfig": {
+          "OnFailure": {
+            "Destination": "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts"
+          }
+        },
+        "FunctionName": {
+          "Ref": "ForwarderE6AEDC44"
+        },
+        "Qualifier": "$LATEST"
+      },
+      "UpdateReplacePolicy": "Retain",
+      "DeletionPolicy": "RetainExceptOnCreate",
+      "Metadata": {
+        "aws:cdk:path": "glazecalc-mail-inbound/ForwarderFailureAlert"
       }
     },
     "RuleSetE30C6C48": {

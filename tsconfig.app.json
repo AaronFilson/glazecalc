@@ -6,5 +6,5 @@
     "types": []
   },
   "include": ["client/**/*.ts"],
-  "exclude": ["client/**/*.spec.ts"]
+  "exclude": ["client/**/*.spec.ts", "client/app/testing/**"]
 }

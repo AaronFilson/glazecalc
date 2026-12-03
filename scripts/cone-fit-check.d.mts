@@ -1,5 +1,5 @@
-import type { FiringBlock } from '../lib/cones/firing';
-import type { ConeFit } from '../lib/recipe/cone-fit';
+import type { FiringBlock } from '../lib/cones/firing.js';
+import type { ConeFit } from '../lib/recipe/cone-fit.js';
 
 /** A row of scripts/cone-fit-test-set.json. */
 export interface ConeFitRow {

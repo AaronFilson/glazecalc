@@ -368,22 +368,22 @@ export function sitemap(
         ? []
         : [`  <url><loc>${attribute(addressIn(site, 'en', page))}</loc>${lastmod('en', page)}</url>`];
     const offered = offeredIn(page, live, reference);
-    return offered
-      .filter((code) => !only || code === only)
-      .map((code) => {
-        const others =
-          offered.length > 1
-            ? offered
-                .map(
-                  (other) =>
-                    `<xhtml:link rel="alternate" hreflang="${other}" href="${attribute(addressIn(site, other, page))}"/>`
-                )
-                .join('') +
-              // As each page's own head has it (pageHtml).
-              `<xhtml:link rel="alternate" hreflang="x-default" href="${attribute(addressIn(site, 'en', page))}"/>`
-            : '';
-        return `  <url><loc>${attribute(addressIn(site, code, page))}</loc>${lastmod(code, page)}${others}</url>`;
-      });
+    const codes = only ? (offered.includes(only) ? [only] : []) : offered;
+    if (!codes.length) return [];
+    const others =
+      offered.length > 1
+        ? offered
+            .map(
+              (other) =>
+                `<xhtml:link rel="alternate" hreflang="${other}" href="${attribute(addressIn(site, other, page))}"/>`
+            )
+            .join('') +
+          // As each page's own head has it (pageHtml).
+          `<xhtml:link rel="alternate" hreflang="x-default" href="${attribute(addressIn(site, 'en', page))}"/>`
+        : '';
+    return codes.map(
+      (code) => `  <url><loc>${attribute(addressIn(site, code, page))}</loc>${lastmod(code, page)}${others}</url>`
+    );
   });
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',

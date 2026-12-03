@@ -92,6 +92,13 @@ describe('inbound mail stack', () => {
     const assembly = built.app.synth();
     const asset = String((fn.Metadata as Record<string, Json>)['aws:asset:path']);
     assert.deepEqual(readdirSync(path.join(assembly.directory, asset)).sort(), ['index.mjs', 'rewrite.mjs']);
+    inbound.hasResourceProperties('AWS::Lambda::EventInvokeConfig', {
+      FunctionName: { Ref: inbound.getResourceId('AWS::Lambda::Function') },
+      Qualifier: '$LATEST',
+      DestinationConfig: {
+        OnFailure: { Destination: 'arn:aws:sns:us-west-2:724654236968:glazecalc-alerts' }
+      }
+    });
   });
 
   it('keeps the log group Lambda writes to, forever as now', () => {

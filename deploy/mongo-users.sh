@@ -25,6 +25,8 @@ fail() {
 }
 [ "$(id -u)" = 0 ] || fail "Run as root (sudo -i in Session Manager)."
 cd "$dir"
+exec 8> /run/glazecalc-prod.lock
+flock -n 8 || fail "Another deploy, restore or maintenance script is already running."
 prod() { docker compose --progress quiet -f compose.prod.yaml "$@"; }
 
 # Everything is checked before production stops.
@@ -51,6 +53,8 @@ param() {
   printf '%s' "$value"
 }
 staging_pw=$(param /glazecalc/staging/mongo-password)
+[[ "$staging_pw" =~ ^[A-Za-z0-9]{32,}$ ]] \
+  || fail "/glazecalc/staging/mongo-password must be 32 or more letters and digits (openssl rand -hex 32); nothing was changed."
 admin_pw=$(param /glazecalc/mongo-admin-password)
 
 echo "MongoDB image:  $image"
@@ -61,20 +65,24 @@ read -r -p "Back up, then stop production for about a minute to add the users? T
 
 ./backup.sh || fail "The backup failed; nothing was changed."
 
+exec 7> /run/glazecalc-backup.lock
+flock -w 300 7 || fail "Timed out waiting for /run/glazecalc-backup.lock; nothing was changed."
+
 # From here on, whatever happens, production is started again.
 put_back() {
   docker stop -t 60 "$admin" > /dev/null 2>&1 || true
   docker rm "$admin" > /dev/null 2>&1 || true
   echo "Starting production."
-  prod start mongo app
+  prod start mongo app || true
   for _ in $(seq 60); do
     if curl -fsS --max-time 5 "$health" > /dev/null 2>&1; then
       echo "Production is healthy."
-      return
+      return 0
     fi
     sleep 2
   done
   echo "PRODUCTION IS NOT HEALTHY after 2 minutes: docker compose -f compose.prod.yaml ps; logs app" >&2
+  return 1
 }
 trap put_back EXIT
 

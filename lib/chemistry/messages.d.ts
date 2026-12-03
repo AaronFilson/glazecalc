@@ -16,4 +16,5 @@ export function wordedWarnings(
   options: { once: boolean }
 ): { warnings: string[]; warningCodes: ChemistryMessage[] };
 /** A function of the core, its problems worded. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- generic function wrapper for checkJs callers (strict: false in lib/tsconfig.json).
 export function inWords<T extends (...args: any[]) => any>(work: T): T;

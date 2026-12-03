@@ -58,7 +58,7 @@ jobs:
       group: deploy-production
       cancel-in-progress: false
     runs-on: ubuntu-26.04
-    timeout-minutes: 20
+    timeout-minutes: 25
     environment: production
     permissions:
       contents: read
@@ -84,6 +84,7 @@ jobs:
           GIVEN: ${{ inputs.tag }}
           PUBLISHED: ${{ github.event.workflow_run.display_title }}
           THIS: ${{ github.sha }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ "$EVENT" = workflow_run ]; then
             if [[ ! "$PUBLISHED" =~ ^Publish\ image\ ([0-9a-f]{40})$ ]]; then
@@ -99,7 +100,13 @@ jobs:
             exit 1
           fi
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
-          if [ "$tag" = latest ]; then echo "ref=master" >> "$GITHUB_OUTPUT"; else echo "ref=${tag#sha-}" >> "$GITHUB_OUTPUT"; fi
+          if [ "$tag" = latest ]; then
+            resolved=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.sha' \
+              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/commits/master")
+            echo "ref=$resolved" >> "$GITHUB_OUTPUT"
+          else
+            echo "ref=${tag#sha-}" >> "$GITHUB_OUTPUT"
+          fi
           echo "Deploying $tag" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
@@ -134,7 +141,7 @@ jobs:
     if: github.event_name != 'workflow_dispatch' || inputs.indexnow != false
     continue-on-error: true
     runs-on: ubuntu-26.04
-    timeout-minutes: 5
+    timeout-minutes: 10
     permissions:
       contents: read
       actions: read
@@ -157,7 +164,7 @@ jobs:
           REPO: ${{ github.repository }}
           CURRENT_RUN: ${{ github.run_id }}
         run: |
-          runs=$(gh api "/repos/$REPO/actions/workflows/deploy.yml/runs?branch=master&status=completed&per_page=20" \
+          runs=$(gh api "/repos/$REPO/actions/workflows/deploy.yml/runs?branch=master&status=completed&per_page=50" \
             | jq -r --arg repo "$REPO" --arg current "$CURRENT_RUN" \
               '.workflow_runs[] | select(.head_repository.full_name == $repo and (.id | tostring) != $current) | .id' || true)
           for id in $runs; do

@@ -9,6 +9,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 # The checks run side by side, each in a job of its own, and the browser tests
 # are split across runners (--shard), so the run takes about as long as its
 # slowest job. "Node 24" passes when all of them have.
@@ -46,6 +50,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Shell scripts
+        run: git ls-files '*.sh' | xargs shellcheck -e SC1091 --severity=warning
+
       # The server's TypeScript, and the chemistry library's JavaScript against its declarations (lib/tsconfig.json).
       - name: Type-check the server and the chemistry library
         run: npm run typecheck
@@ -71,7 +78,7 @@ jobs:
       mongodb:
         # The image compose.yaml and deploy/compose.prod.yaml pin, by the same
         # digest: Dependabot updates theirs, not this one, so move it with them.
-        image: mongo:9.0@sha256:452bdaf2127b8ff851e31410a267809b9829eded219979f2210e7c7efb85a058
+        image: mongo:9.0@sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f
         # For Linux 6.19 through 7.0.13, as compose.yaml says.
         env:
           GLIBC_TUNABLES: glibc.pthread.rseq=1
@@ -409,7 +416,7 @@ jobs:
     services:
       mongodb:
         # As the server job: compose.yaml's image, by digest.
-        image: mongo:9.0@sha256:452bdaf2127b8ff851e31410a267809b9829eded219979f2210e7c7efb85a058
+        image: mongo:9.0@sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f
         # For Linux 6.19 through 7.0.13, as compose.yaml says.
         env:
           GLIBC_TUNABLES: glibc.pthread.rseq=1

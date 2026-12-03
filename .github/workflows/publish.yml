@@ -18,6 +18,10 @@ on:
 
 permissions: {}
 
+concurrency:
+  group: publish-master
+  cancel-in-progress: false
+
 env:
   IMAGE: ghcr.io/aaronfilson/glazecalc
 
@@ -47,8 +51,12 @@ jobs:
           persist-credentials: false
           submodules: true
 
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
       # lib/page-dates.json, the sitemap's <lastmod> (lib/page-dates.js). The image has no .git, so the dates
-      # are worked out here and go into the build context with lib/. It needs only Node, which the runner has.
+      # are worked out here and go into the build context with lib/.
       - name: Page dates
         run: node scripts/page-dates.mjs
 

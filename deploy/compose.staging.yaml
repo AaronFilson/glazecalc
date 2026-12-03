@@ -16,6 +16,7 @@ services:
   app:
     # The image tag is required: there is no "latest" staging build.
     image: ghcr.io/aaronfilson/glazecalc:${GLAZECALC_STAGING_TAG:?Set GLAZECALC_STAGING_TAG (staging.sh does)}
+    init: true
     restart: unless-stopped
     # Small enough to leave running between test rounds on a 1 GB instance.
     # Node's heap is capped (NODE_OPTIONS below): about 30 MB is in use at rest,

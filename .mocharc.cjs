@@ -6,11 +6,13 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const dir = path.join(__dirname, 'server', 'test');
-const size = (name) => fs.statSync(path.join(dir, name)).size;
+// CPU-heavy famous_glazes_tests.ts starts first alongside the largest files so
+// its 21-glaze regional solver finishes while shorter files fill the other workers.
+const weight = (name) => (name === 'famous_glazes_tests.ts' ? 1e9 : fs.statSync(path.join(dir, name)).size);
 const spec = fs
   .readdirSync(dir)
   .filter((name) => name.endsWith('_tests.ts'))
-  .sort((a, b) => size(b) - size(a) || a.localeCompare(b))
+  .sort((a, b) => weight(b) - weight(a) || a.localeCompare(b))
   .map((name) => 'server/test/' + name);
 
 module.exports = {

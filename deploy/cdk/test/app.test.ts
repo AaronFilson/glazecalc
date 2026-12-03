@@ -94,14 +94,14 @@ describe('the app', () => {
   it('checks the settings, from cdk.json or -c', () => {
     const settings = (context: Record<string, unknown>) => readSettings(glazecalcApp({ context }).app.node);
     assert.equal(settings({}).account, '724654236968');
-    assert.equal(settings({ stagingImages: 'true' }).stagingImages, true);
-    assert.equal(settings({ stagingImages: false }).stagingImages, false);
+    assert.equal(settings({ import: 'true' }).import, true);
+    assert.equal(settings({ import: false }).import, false);
     assert.equal(settings({ ownerInboxVersion: '3' }).ownerInboxVersion, 3);
     assert.deepEqual(settings({ oldServers: 'i-0123456789abcdef0' }).oldServers, ['i-0123456789abcdef0']);
     assert.throws(() => settings({ account: '72465423696' }), /account must match/);
     assert.throws(() => settings({ region: 'Oregon' }), /region must match/);
     assert.throws(() => settings({ launchTemplateVersion: '$Latest' }), /launchTemplateVersion must match/);
-    assert.throws(() => settings({ stagingImages: 'yes' }), /stagingImages must be true or false/);
+    assert.throws(() => settings({ import: 'yes' }), /import must be true or false/);
     assert.throws(() => settings({ ownerInboxVersion: '0' }), /ownerInboxVersion must be a whole number/);
     assert.throws(() => settings({ oldServers: 'web-1' }), /oldServers: "web-1" is not an instance id/);
   });

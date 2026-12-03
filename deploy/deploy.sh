@@ -34,13 +34,24 @@ image=ghcr.io/aaronfilson/glazecalc
 raw=https://raw.githubusercontent.com/AaronFilson/glazecalc
 cd "$dir"
 
+# Only one production deploy, restore or maintenance script runs at a time;
+# inherited across the GLAZECALC_DEPLOY_REF self-exec below.
+if [ -z "${GLAZECALC_PROD_LOCKED:-}" ]; then
+  exec 8> /run/glazecalc-prod.lock
+  flock -n 8 || {
+    echo "Another deploy, restore or maintenance script is already running." >&2
+    exit 1
+  }
+  export GLAZECALC_PROD_LOCKED=1
+fi
+
 # The version running now. compose.prod.yaml and .env (read by Compose and by
 # glazecalc.service at boot) describe it; they change only after the new one is
 # healthy. Its image is kept by id too, since pulling "latest" over "latest"
 # moves that tag to the new image. It is read from the container, so a re-run
 # of this script after the pull still finds the old one.
 previous=$(sed -n 's/^GLAZECALC_TAG=//p' .env 2>/dev/null || true)
-running=$(docker compose -f compose.prod.yaml ps -a -q app 2>/dev/null || true)
+running=$(docker compose -f compose.prod.yaml ps -a -q app 2>/dev/null | head -n 1 || true)
 previous_image=$( [ -n "$running" ] && docker inspect -f '{{.Image}}' "$running" 2>/dev/null || true)
 # Its exact build, for rolling back by hand: "latest" names none.
 previous_name=$previous
@@ -71,21 +82,18 @@ free_mb() { df -Pm / | awk 'NR==2 {print $4}'; }
 # Reclaim stopped containers, build cache and unused images before pulling
 # (skipped on the GLAZECALC_DEPLOY_REF re-exec, which already pulled $image:$tag).
 # Production's running container keeps $previous_image in use. Unused staging
-# images are removed too unless they belong to a running staging container (or,
-# while / has at least 8 GB free, the last staged tag in staging.tag).
+# images are removed too unless they belong to a running staging app container
+# (stopped staging keeps 0 images on disk; GHCR holds staging-<sha>).
 if [ -z "${GLAZECALC_DEPLOY_REF:-}" ]; then
   docker container prune -f >/dev/null 2>&1 || true
   docker builder prune -af >/dev/null 2>&1 || true
   docker image prune -af --filter 'label!=com.glazecalcapp.staging' >/dev/null 2>&1 || true
-  staging_running=$(docker ps -q --filter label=com.docker.compose.project=glazecalc-staging 2>/dev/null || true)
+  staging_running=$(docker ps -q \
+    --filter label=com.docker.compose.project=glazecalc-staging \
+    --filter label=com.docker.compose.oneoff=False 2>/dev/null | head -n 1 || true)
   staging_keep=
   if [ -n "$staging_running" ]; then
     staging_keep=$(docker inspect -f '{{.Image}}' "$staging_running" 2>/dev/null || true)
-  elif [ "$(free_mb)" -ge 8192 ] && [ -f "$dir/staging.tag" ]; then
-    saved_staging=$(sed -n 's/^GLAZECALC_STAGING_TAG=//p' "$dir/staging.tag" 2>/dev/null || true)
-    if [ -n "$saved_staging" ]; then
-      staging_keep=$(docker image inspect -f '{{.Id}}' "$image:$saved_staging" 2>/dev/null || true)
-    fi
   fi
   for id in $(docker image ls -q --filter 'label=com.glazecalcapp.staging' 2>/dev/null | sort -u); do
     full_id=$(docker image inspect -f '{{.Id}}' "$id" 2>/dev/null || true)
@@ -163,19 +171,22 @@ if [ "${GLAZECALC_DEPLOY_REF:-}" != "$ref" ]; then
   if ! cmp -s deploy.sh.new deploy.sh; then
     mv deploy.sh.new deploy.sh
     echo "deploy.sh changed in ${ref:0:7}; running the new version."
-    GLAZECALC_DEPLOY_REF="$ref" exec "$dir/deploy.sh" "$tag"
+    reexec_args=("$tag")
+    if [ "$allow_pre_mfa" = yes ]; then reexec_args=(--allow-pre-mfa "$tag"); fi
+    GLAZECALC_DEPLOY_REF="$ref" exec "$dir/deploy.sh" "${reexec_args[@]}"
   fi
   rm -f deploy.sh.new
 fi
-# install-nginx.sh too, outside the step above: a deploy.sh from before it
-# hands over with that step done. Commits before it have none (a rollback):
-# the copy here stays.
-if curl -fsSL "$raw/$ref/deploy/install-nginx.sh" -o install-nginx.sh.new 2>/dev/null; then
-  bash -n install-nginx.sh.new
-  chmod 750 install-nginx.sh.new
-  mv install-nginx.sh.new install-nginx.sh
-fi
-rm -f install-nginx.sh.new
+# Optional helper scripts outside the step above: commits before them have none
+# (a rollback), in which case the copies here stay.
+for opt_script in install-nginx.sh alert.sh watchdog.sh; do
+  if curl -fsSL "$raw/$ref/deploy/$opt_script" -o "$opt_script.new" 2>/dev/null; then
+    bash -n "$opt_script.new"
+    chmod 750 "$opt_script.new"
+    mv "$opt_script.new" "$opt_script"
+  fi
+  rm -f "$opt_script.new"
+done
 
 # Region from the instance metadata service (IMDSv2).
 token=$(curl -fsS -X PUT http://169.254.169.254/latest/api/token -H 'X-aws-ec2-metadata-token-ttl-seconds: 60')
@@ -190,8 +201,19 @@ curl -fsSL "$raw/$ref/deploy/compose.prod.yaml" -o compose.prod.yaml.new
 # app.env is written whole and then moved into place, so a failed read leaves
 # the old one.
 umask 077
-secret=$(aws ssm get-parameter --region "$region" --name /glazecalc/app-secret --with-decryption \
-  --query Parameter.Value --output text)
+if ! secret=$(aws ssm get-parameter --region "$region" --name /glazecalc/app-secret --with-decryption \
+    --query Parameter.Value --output text 2>ssm-error.txt); then
+  cat ssm-error.txt >&2
+  echo "Could not read /glazecalc/app-secret; the running version is unchanged." >&2
+  rm -f ssm-error.txt compose.prod.yaml.new
+  exit 1
+fi
+rm -f ssm-error.txt
+if [[ ! "$secret" =~ ^[A-Za-z0-9+/=_-]{32,}$ ]]; then
+  echo "/glazecalc/app-secret must be 32 or more characters (openssl rand -base64 48); the running version is unchanged." >&2
+  rm -f compose.prod.yaml.new
+  exit 1
+fi
 printf 'APP_SECRET=%s\n' "$secret" > app.env.new
 unset secret
 # The password of the app's MongoDB user. The app gets it in its connection
@@ -337,7 +359,7 @@ fi
 # Rolling back pulls an older image again, so keep only the images in use, and
 # staging's active image: exited containers and old images are cleared now too.
 docker container prune -f >/dev/null 2>&1 || true
-docker image prune -af --filter 'label!=com.glazecalcapp.staging' >/dev/null
+docker image prune -af --filter 'label!=com.glazecalcapp.staging' >/dev/null 2>&1 || true
 if curl -fsSL "$raw/$ref/deploy/journald/glazecalc.conf" -o journald.conf.new 2>/dev/null; then
   mkdir -p /etc/systemd/journald.conf.d
   if ! cmp -s journald.conf.new /etc/systemd/journald.conf.d/glazecalc.conf; then
@@ -345,7 +367,26 @@ if curl -fsSL "$raw/$ref/deploy/journald/glazecalc.conf" -o journald.conf.new 2>
     mv journald.conf.new /etc/systemd/journald.conf.d/glazecalc.conf
     systemctl restart systemd-journald || true
   fi
-  rm -f journald.conf.new
+fi
+rm -f journald.conf.new
+
+# Keep systemd units in step with git (timeouts, OnFailure= alerts and the
+# 15-minute host watchdog timer).
+systemd_changed=no
+for unit in glazecalc.service glazecalc-backup.service glazecalc-backup.timer mongodb-thp.service \
+  glazecalc-alert@.service glazecalc-watchdog.service glazecalc-watchdog.timer; do
+  if curl -fsSL "$raw/$ref/deploy/systemd/$unit" -o "systemd-$unit.new" 2>/dev/null; then
+    if ! cmp -s "systemd-$unit.new" "/etc/systemd/system/$unit"; then
+      chmod 644 "systemd-$unit.new"
+      mv "systemd-$unit.new" "/etc/systemd/system/$unit"
+      systemd_changed=yes
+    fi
+  fi
+  rm -f "systemd-$unit.new"
+done
+if [ "$systemd_changed" = yes ]; then
+  systemctl daemon-reload
+  systemctl enable --now glazecalc-backup.timer glazecalc-watchdog.timer >/dev/null 2>&1 || true
 fi
 
 # nginx's files from the same commit (install-nginx.sh): the security headers,

@@ -33,11 +33,16 @@ export default tseslint.config(
       'playwright-report/',
       'test-results/',
       'test-results-linux/',
+      '.lighthouseci/',
+      'lighthouse-results/',
+      'numbers/',
       '.angular/',
       'db/',
       '.cache/',
       '.claude/',
       'scratch/',
+      'reports/',
+      'research_notes/',
       // CDK's synthesized templates and the forwarder's copy (deploy/cdk).
       'deploy/cdk/cdk.out/',
       // The core and the catalog are submodules, each linted by its own repository's config.
@@ -48,7 +53,7 @@ export default tseslint.config(
 
   // Node: API server, chemistry library, build scripts and browser tests.
   {
-    files: ['**/*.js'],
+    files: ['**/*.js', '**/*.cjs'],
     extends: [js.configs.recommended],
     languageOptions: {
       sourceType: 'commonjs',
@@ -67,6 +72,11 @@ export default tseslint.config(
     languageOptions: {
       sourceType: 'module',
       globals: { ...globals.node }
+    },
+    rules: {
+      'no-unused-vars': ['error', { args: 'none', caughtErrors: 'none' }],
+      'no-var': 'error',
+      'prefer-const': 'error'
     }
   },
   // The mail forwarder's tests (npm run test:forwarder).
@@ -106,17 +116,14 @@ export default tseslint.config(
     files: ['lib/**/*.js'],
     languageOptions: { globals: { ...globals.node, ...globals.browser } }
   },
-  // The nameless core (lib/core, docs/adr/0030) and the catalog (lib/catalog, docs/adr/0031): ES modules in
-  // TypeScript, with their own tests as ES module JavaScript (node:test). They run in Node and the browser,
-  // so they have neither's globals.
+  // Standalone .mts configs and hand-written .d.mts / .d.ts declarations.
   {
-    files: ['lib/core/**/*.ts', 'lib/catalog/**/*.ts'],
+    files: ['**/*.mts', '**/*.d.mts', 'lib/**/*.d.ts', 'scripts/**/*.d.ts', 'data/**/*.d.ts'],
     extends: [...tseslint.configs.recommended],
-    languageOptions: { sourceType: 'module' }
-  },
-  {
-    files: ['lib/core/test/**/*.js', 'lib/catalog/test/**/*.js'],
-    languageOptions: { sourceType: 'module' }
+    languageOptions: {
+      sourceType: 'module',
+      globals: { ...globals.node }
+    }
   },
 
   // Angular client: TypeScript and component templates.
@@ -142,12 +149,24 @@ export default tseslint.config(
   // The libraries' public surfaces: from anywhere by a path through lib/, and from Glazecalc's own lib/ folders
   // by ../core/ or ../catalog/ as well.
   {
-    files: ['**/*.js', '**/*.mjs', 'server/**/*.ts', 'client/**/*.ts', 'deploy/cdk/**/*.ts'],
+    files: [
+      '**/*.js',
+      '**/*.cjs',
+      '**/*.mjs',
+      '**/*.mts',
+      '**/*.d.mts',
+      'lib/**/*.d.ts',
+      'scripts/**/*.d.ts',
+      'data/**/*.d.ts',
+      'server/**/*.ts',
+      'client/**/*.ts',
+      'deploy/cdk/**/*.ts'
+    ],
     ignores: ['lib/core/**', 'lib/catalog/**'],
     rules: boundary(['(?:^|\\x2F)lib\\x2F'])
   },
   {
-    files: ['lib/**/*.js', 'lib/**/*.mjs', 'data/**/*.js'],
+    files: ['lib/**/*.js', 'lib/**/*.d.ts', 'lib/**/*.mjs', 'data/**/*.js', 'data/**/*.d.ts'],
     ignores: ['lib/core/**', 'lib/catalog/**'],
     rules: boundary(['(?:^|\\x2F)lib\\x2F', '^\\.\\.\\x2F'])
   }

@@ -70,6 +70,14 @@ describe('IndexNow', function () {
     expect(changesContent(['server/routes/recipes.ts', '.github/workflows/ci.yml', 'deploy/deploy.sh'])).to.equal(
       false
     );
+    expect(
+      changesContent([
+        'client/i18n-fingerprints/de.json',
+        'client/app/app.spec.ts',
+        'lib/core/test/math.test.js',
+        'lib/catalog/docs/README.md'
+      ])
+    ).to.equal(false);
     expect(changesContent([])).to.equal(false);
   });
 

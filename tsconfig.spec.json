@@ -5,5 +5,5 @@
   "compilerOptions": {
     "types": ["vitest/globals"]
   },
-  "include": ["client/**/*.d.ts", "client/**/*.spec.ts"]
+  "include": ["client/**/*.d.ts", "client/**/*.spec.ts", "client/app/testing/**/*.ts", "vitest-base.config.mts"]
 }
