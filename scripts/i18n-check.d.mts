@@ -52,8 +52,17 @@ export function checkHanja(options?: { dir?: string; glossary?: string }): strin
 export function checkDigits(dir?: string): string[];
 /** The Indian languages and the Unicode script each is written in. */
 export const INDIC_SCRIPTS: Record<string, string>;
-/** Problems with an Indian language's script: letters of another script, unless its glossary gives them. */
-export function checkScripts(options?: { dir?: string; glossaries?: string }): string[];
+/** Non-Latin scripts outside India's waves checked by checkScripts. */
+export const NON_LATIN_SCRIPTS: Record<string, string>;
+/** Guide slug to JSON key mapping verified by checkGuideTitles. */
+export const GUIDE_TITLE_KEYS: readonly (readonly [string, string])[];
+/** Problems with a non-Latin language's script: letters of another script, unless its glossary gives them. */
+export function checkScripts(options?: {
+  dir?: string;
+  glossaries?: string;
+  mailDir?: string | null;
+  famousDir?: string | null;
+}): string[];
 /** Problems with Unicode normalisation: a translation not in NFC. */
 export function checkNormalization(dir?: string): string[];
 /** Problems with stray zero-width joiners and non-joiners in the Indian languages. */
@@ -62,3 +71,13 @@ export function checkJoiners(dir?: string): string[];
 export function checkUrdu(dir?: string): string[];
 /** Problems with Bengali: a sentence ends with the danda । (never "." or U+09F7), NFC. */
 export function checkBengali(dir?: string): string[];
+/** Problems with Perso-Arabic scripts (fa, fa-AF, ckb, pa-Arab, ps, sd). */
+export function checkPersoArabic(dir?: string): string[];
+/** Coverage counts per language for server/i18n/mail. */
+export function mailCoverage(dir?: string): Record<string, { translated: number; total: number; missing: number }>;
+/** Problems with account email templates (server/i18n/mail/*.json). */
+export function checkMail(dir?: string): string[];
+/** Problems with published famous glazes (data/famous-glazes/*.json). */
+export function checkFamousGlazes(dir?: string, shown?: readonly string[]): string[];
+/** Problems with translated guide title alignment across front matter, guides/<lang>.json, and <lang>.json. */
+export function checkGuideTitles(dir?: string): string[];

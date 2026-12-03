@@ -1,3 +1,6 @@
+# Cached Hunspell dictionaries downloaded by npm run proof:dicts
+.cache/
+
 # Dependencies and build output
 node_modules/
 dist/

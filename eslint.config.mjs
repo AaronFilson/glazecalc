@@ -35,6 +35,7 @@ export default tseslint.config(
       'test-results-linux/',
       '.angular/',
       'db/',
+      '.cache/',
       '.claude/',
       'scratch/',
       // CDK's synthesized templates and the forwarder's copy (deploy/cdk).

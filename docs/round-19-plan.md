@@ -1,0 +1,58 @@
+# Round 19 Plan (`ms`, `tk`, `mn`, `ky`, `nb`, `ka`, `be`, `bs`, `mk`)
+
+Target scope: **9 dictionary-backed languages** (`ms` Malay, `tk` Turkmen, `mn` Mongolian, `ky` Kyrgyz, `nb` Norwegian Bokmål, `ka` Georgian, `be` Belarusian, `bs` Bosnian, `mk` Macedonian) + **8 new home regions** (`TM`, `MN`, `KG`, `NO`, `GE`, `BY`, `BA`, `MK`; `MY` and `SG` are already wired for `ms`).
+
+All 9 languages are selected under **Option 1**: every candidate has both **full Node 24 CLDR / `Intl` locale data** and an **open-source Hunspell dictionary** (`scripts/proof/dictionaries.json`), and every language enters the pipeline gated from day one by Glazecalc's 4-tier proofing system (`npm run proof:i18n`).
+
+Reverses [`docs/asia-plan.md`](asia-plan.md) decision 9 for **Malay (`ms`)** (matching Round 15a's decision for Filipino `fil`): `MY` and `SG` already list `'ms'` in [`lib/regions/index.js`](../lib/regions/index.js), and Malaysia's Dewan Bahasa dan Pustaka (DBP PRPM) provides authoritative ceramics and chemistry terminology.
+
+All 9 languages remain `live: false, reference: false` until Linux CI (`npm run test:client`, `og-images`, Playwright E2E), Tiers 0–3 proofing, and native review checks pass.
+
+---
+
+## 1. Waves & Target Languages (9)
+
+| Wave / Group                         | Code | Language         | Est. Speakers                     | Home Region        | Script / Dir           | CLDR Plurals            | Hunspell / Grammar                           | Notice              |
+| :----------------------------------- | :--- | :--------------- | :-------------------------------- | :----------------- | :--------------------- | :---------------------- | :------------------------------------------- | :------------------ |
+| Wave 19a (Wired + Nordic + Caucasus) | `ms` | Malay            | ~77M total (~20–30M MY/SG/BN std) | `MY`, `SG` (wired) | Latin, LTR             | `other`                 | `dictionary-ms` (Tier 1B)                    | Standard            |
+| Wave 19a (Wired + Nordic + Caucasus) | `nb` | Norwegian Bokmål | ~5.3M                             | `NO` (new, EEA)    | Latin, LTR             | `one, other`            | `dictionary-nb` (Tier 1B)                    | Standard            |
+| Wave 19a (Wired + Nordic + Caucasus) | `ka` | Georgian         | ~4M                               | `GE` (new)         | Georgian (`Geor`), LTR | `one, other`            | `dictionary-ka` (Tier 1B)                    | Standard / check    |
+| Wave 19b (Slavic & Balkans)          | `be` | Belarusian       | ~2.5–4M                           | `BY` (new)         | Cyrillic, LTR          | `one, few, many, other` | `dictionary-be` + **LanguageTool** (Tier 1A) | Standard            |
+| Wave 19b (Slavic & Balkans)          | `bs` | Bosnian          | ~2–2.5M                           | `BA` (new)         | Latin, LTR             | `one, few, other`       | `dictionary-bs` (Tier 1B)                    | Standard            |
+| Wave 19b (Slavic & Balkans)          | `mk` | Macedonian       | ~2–2.5M                           | `MK` (new)         | Cyrillic, LTR          | `one, other`            | `dictionary-mk` (Tier 1B)                    | Standard            |
+| Wave 19c (Central Asia Completion)   | `tk` | Turkmen          | ~7–8M                             | `TM` (new)         | Latin, LTR             | `one, other`            | `dictionary-tk` (Tier 1B)                    | `plainNotice: true` |
+| Wave 19c (Central Asia Completion)   | `mn` | Mongolian        | ~5.5–6M                           | `MN` (new)         | Cyrillic, LTR          | `one, other`            | `dictionary-mn` (Tier 1B)                    | Standard / check    |
+| Wave 19c (Central Asia Completion)   | `ky` | Kyrgyz           | ~5–5.5M                           | `KG` (new)         | Cyrillic, LTR          | `one, other`            | `dictionary-ky` (Tier 1B)                    | `plainNotice: true` |
+
+---
+
+## 2. Phase 0 Prerequisites (Before Translating Any Strings)
+
+1. **Region Dossier & Owner Sign-Off (`docs/round-19-regions.md`):**
+   - Research and verify official emergency numbers, poison control lines, workplace respirable crystalline silica limits, ceramic food-contact limits, and domestic raw-material shops for `TM`, `MN`, `KG`, `NO`, `GE`, `BY`, `BA`, and `MK` (plus verify `MY` and `SG` current status).
+   - Confirm default material libraries (`EU` for `NO`, `GE`, `BY`, `BA`, `MK`, `TM`, `KG`; `US` or `EU` for `MN`) and `plainNotice` choices for `tk` and `ky`.
+   - Wire the 8 new regions in `lib/regions/{index,groups,safety,workplace,food,suppliers}.js`, regenerate `scripts/chemistry-outputs.json` and `lib/regions/locale-fallback-data.json`, and run `npm run i18n:sources`.
+   - **Baseline sweep:** Translate any newly added `safety/en.json` and `regions/en.json` strings across all 95 existing non-English languages before spawning Waves 19a–19c.
+2. **Georgian (`ka`) Font & E2E Image Setup:**
+   - Add `'ka'` to `$gc-script-fonts` in [`client/styles.scss`](../client/styles.scss) (`'Noto Serif Georgian', 'Sylfaen', 'Noto Sans Georgian', 'Segoe UI'`) and add `NotoSerifGeorgian|NotoSansGeorgian` to [`scripts/test-e2e-linux.Dockerfile`](../scripts/test-e2e-linux.Dockerfile).
+   - Note: `scripts/i18n-check.mjs` (`NON_LATIN_SCRIPTS`) already includes `ka: 'Geor'` ahead of translation.
+   - Verify on Linux CI / `og-images` whether `@fontsource-variable/lora` covers every extended Latin/Cyrillic character (`tk` `ä ç ň ö ş ü ý ž`, `mn` `ө ү`, `ky` `ң ө ү`, `be` `ў і`, `bs` `č ć đ š ž`, `mk` `ѓ ќ љ њ џ ѕ ј`, `nb` `æ ø å`); add any missing codepoints to `'Noto Serif Fill'` in [`client/styles.scss`](../client/styles.scss) if needed.
+3. **Cache Round 19 Hunspell Dictionaries:**
+   - Run `npm run proof:dicts -- --language ms,tk,mn,ky,nb,ka,be,bs,mk` so Tier 1 spellcheck runs offline during translation and review.
+
+---
+
+## 3. Single Per-Language Definition of Done (Proofing-Gated)
+
+Every Round 19 language delivers all artifacts together before being marked complete:
+
+1. **Style sheet (`docs/translations/<code>.md`)**: Sourced from national dictionaries/ceramics catalogues (`terms.md` complete), CLDR rules from [`docs/round-19-prep.md`](round-19-prep.md), and `Native check` / `No source` tags.
+2. **Core UI (`client/public/i18n/<code>.json`)** + **13 sub-namespaces** (`account`, `chemistry`, `famous`, `guides`, `library`, `notebook`, `recipe`, `records`, `reference`, `regions`, `safety`, `server`, `site`).
+3. **All 6 guides** (`firing`, `glazing-basics`, `home-safety`, `making-a-glaze`, `safe-mixing`, `teaching-glaze-calculation`) with identical titles across front matter, `guides/<code>.json`, and `<code>.json` (`checkGuideTitles`).
+4. **Famous glazes (`data/famous-glazes/*.json`)** (all published glazes) + **all 23 email templates (`server/i18n/mail/<code>.json`)**.
+5. **Non-live registration & router prefix**: `lib/regions/languages.js` (`live: false, reference: false`), `lib/regions/groups.js`, `client/index.html` non-live prefix list.
+6. **4-Tier Proofing Gates (Mandatory):**
+   - **Tier 0 (`npm run check:i18n`):** `0` problems, `0` English messages/guides, `0` script/mail/famous-glaze/title errors.
+   - **Tier 1 (`npm run proof:i18n -- --language <code> --tier 1`):** Cached Hunspell pass with `0` unresolved probable typos (and LanguageTool check for `be`).
+   - **Tier 2 (`npm run proof:i18n -- --language <code> --tier 2`):** `0` English leaks, `0` false friends, `0` contamination hits (`ms`↔`id`, `be`↔`ru`, `bs`↔`hr`/`sr`).
+   - **Tier 3 (`scripts/proof/semantic-audit.mjs`):** Cross-model blind back-translation on `P0` safety/security bundle with `0` unresolved `critical` findings; ledger updated in `docs/translations/proof/ledger.json` and review packet generated via `npm run proof:packet -- --language <code>`.
