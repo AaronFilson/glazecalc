@@ -140,8 +140,18 @@ region() {
   curl -fsS -H "X-aws-ec2-metadata-token: $token" http://169.254.169.254/latest/meta-data/placement/region
 }
 
+free_mb() { df -Pm / | awk 'NR==2 {print $4}'; }
+
 err=$(mktemp)
-trap 'rm -f "$err" "$env_file.new"; put_back_compose' EXIT
+pulled_staging=no
+cleanup_on_exit() {
+  rm -f "$err" "$env_file.new"
+  put_back_compose
+  if [ "$pulled_staging" = yes ] && [ -n "${tag:-}" ] && [ "$tag" != "${previous:-}" ]; then
+    docker image rm -f "$image:$tag" > /dev/null 2>&1 || true
+  fi
+}
+trap cleanup_on_exit EXIT
 
 # One SSM parameter, decrypted. Any error stops here with staging unchanged, as
 # deploy.sh does, naming the parameter.
@@ -177,7 +187,11 @@ case "$arg" in
     ;;
   stop)
     use_tag=$(running_tag) staging down
-    echo "Staging stopped. Start it again with: $0 $(running_tag)"
+    docker container prune -f > /dev/null 2>&1 || true
+    docker image ls --format '{{.Repository}}:{{.Tag}}' "$image" \
+      | grep -E ":staging-[0-9a-f]{40}$" \
+      | xargs -r docker image rm > /dev/null 2>&1 || true
+    echo "Staging stopped and its local images removed. Start it again with: $0 $(running_tag)"
     exit 0
     ;;
   reset-db)
@@ -229,6 +243,27 @@ docker network inspect glazecalc_data > /dev/null 2>&1 \
 
 region=$(region)
 
+# Reclaim stopped containers and any older staging images (keeping $previous
+# only when it is actually running for restore_previous) before pulling, and
+# refuse to pull unless / has headroom for both staging and production's MongoDB.
+docker container prune -f > /dev/null 2>&1 || true
+docker builder prune -af > /dev/null 2>&1 || true
+docker image prune -af --filter 'label!=com.glazecalcapp.staging' > /dev/null 2>&1 || true
+keep_before_pull=none
+if [ -n "$was_running" ] && [ -n "$previous" ]; then keep_before_pull=$previous; fi
+docker image ls --format '{{.Repository}}:{{.Tag}}' "$image" \
+  | grep -E ":staging-[0-9a-f]{40}$" \
+  | grep -vxF -e "$image:$tag" -e "$image:$keep_before_pull" \
+  | xargs -r docker image rm > /dev/null 2>&1 || true
+
+min_free_mb=${GLAZECALC_STAGING_MIN_FREE_MB:-6144}
+avail_mb=$(free_mb)
+if [ "$avail_mb" -lt "$min_free_mb" ]; then
+  df -h / >&2 || true
+  docker system df >&2 || true
+  fail "Only ${avail_mb} MB free on / (staging needs at least ${min_free_mb} MB so production keeps headroom); staging is unchanged."
+fi
+
 if [ -n "$s3" ]; then
   archive=$(mktemp /var/tmp/glazecalc-staging-image.XXXXXX)
   aws s3 cp "$s3" "$archive" --region "$region" --only-show-errors || {
@@ -243,6 +278,7 @@ if [ -n "$s3" ]; then
 elif ! docker pull --quiet "$image:$tag" > /dev/null; then
   fail "There is no image $image:$tag (scripts/build-staging.sh pushes one); staging is unchanged."
 fi
+pulled_staging=yes
 ref=$(docker image inspect -f '{{ index .Config.Labels "org.opencontainers.image.revision" }}' "$image:$tag" 2> /dev/null || true)
 [ "$ref" = "$sha" ] || fail "$image:$tag is labelled with commit '${ref:-none}', not $sha; staging is unchanged."
 [ "$(docker image inspect -f '{{.Architecture}}' "$image:$tag")" = "$(docker version -f '{{.Server.Arch}}')" ] \
@@ -359,6 +395,7 @@ container=$(use_tag=$tag staging ps -q app)
 docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$container" | grep -q '^MAIL_ALLOWLIST=.' \
   || restore_previous
 printf 'GLAZECALC_STAGING_TAG=%s\n' "$tag" > "$tag_file"
+pulled_staging=no
 rm -f "$file.prev"
 
 # Standard materials, additives and advice from this image, as deploy.sh loads them.
@@ -376,10 +413,10 @@ elif ! bash "$installer" staging "$sha"; then
 fi
 rm -f "$installer"
 
-# Older staging images, never production's (sha-*): this one and the previous stay.
+# Older staging images, never production's (sha-*): only the running one stays.
 docker image ls --format '{{.Repository}}:{{.Tag}}' "$image" \
   | grep -E ":staging-[0-9a-f]{40}$" \
-  | grep -vxF -e "$image:$tag" -e "$image:${previous:-none}" \
+  | grep -vxF -e "$image:$tag" \
   | xargs -r docker image rm > /dev/null 2>&1 || true
 
 echo "Staged $tag (previous: ${previous:-none}): https://staging.glazecalcapp.com"

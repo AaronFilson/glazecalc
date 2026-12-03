@@ -11,8 +11,9 @@
 //    time. Each worker renders one page after another: Transloco's translate()
 //    function keeps the last service made in a variable of the module, so two
 //    renders in one thread would read each other's language.
-// 3. Writes dist/glazecalc/prerendered/<language>/<page>.html, outside browser/
-//    so that express.static never sends a file without the server's head and nonce.
+// 3. Writes dist/glazecalc/prerendered/<language>/<page>.html.gz, outside browser/
+//    so that express.static never sends a file without the server's head and nonce,
+//    and gzipped so 20,000+ pages stay under ~500 MB in the image instead of >4 GB.
 //    Each page's head asks early for the font files its text is set in (fontPreloads).
 //
 // The build fails if a page logs an error, is the not-found page, has little text,
@@ -87,13 +88,13 @@ export function asciiDigits(text) {
 }
 
 /** What is wrong with one page in particular: the advice page has each piece of the standard advice. */
-export function pageProblems(html, page, code = 'en', modified = null) {
+export function pageProblems(html, page, code = 'en', modified = null, gzippedBytes = gzipSync(html).length) {
   const found = [];
   // A reference page in a language it is translated into has no notice that it is in English.
   if (pages.REFERENCE_PAGES.includes(page) && languages.REFERENCE_LANGUAGES.includes(code)) {
     if (/<p\b[^>]*class="guide-note"/.test(html)) found.push('it carries the notice that it is not translated');
   }
-  if (gzipSync(html).length > MAX_GZIPPED) found.push(`it is over ${MAX_GZIPPED / 1024} kB gzipped`);
+  if (gzippedBytes > MAX_GZIPPED) found.push(`it is over ${MAX_GZIPPED / 1024} kB gzipped`);
   if (page === '/advice') {
     const list = /<ul\b[^>]*class="general-advice"[^>]*>([\s\S]*?)<\/ul>/.exec(html)?.[1] ?? '';
     const shown = (list.match(/<h3\b/g) ?? []).length;
@@ -286,9 +287,10 @@ async function renderAll({ jobs, start, faces }) {
         ]
       });
       const html = withFontPreloads(rendered, faces);
+      const gz = gzipSync(html);
       const problems = [
         ...problemsWith(html, start, code),
-        ...pageProblems(html, page, code, modified),
+        ...pageProblems(html, page, code, modified, gz.length),
         ...logged.map((line) => 'logged: ' + line)
       ];
       if (problems.length) {
@@ -296,15 +298,22 @@ async function renderAll({ jobs, start, faces }) {
         continue;
       }
       const file = pages.prerenderedFile(code, page);
-      await mkdir(path.dirname(path.join(PRERENDERED, file)), { recursive: true });
-      await writeFile(path.join(PRERENDERED, ...file.split('/')), html);
+      const out = path.join(PRERENDERED, ...file.split('/')) + '.gz';
+      await mkdir(path.dirname(out), { recursive: true });
+      await writeFile(out, gz);
       // A material's page with English in it, as drawn or as records/ has it (a hazard is not marked lang="en").
       const fallback =
         englishStandsIn(html, page, code) ??
         (pages.MATERIAL_PAGES.includes(page) && !pages.materialTranslatedIn(page, code)
           ? 'records/ lacks a translation of a note or hazard'
           : null);
-      results.push({ url, file, size: Buffer.byteLength(html), ...(fallback && { code, page, fallback }) });
+      results.push({
+        url,
+        file,
+        size: Buffer.byteLength(html),
+        gzSize: gz.length,
+        ...(fallback && { code, page, fallback })
+      });
     } catch (error) {
       results.push({ url, problems: [error instanceof Error ? error.message : String(error)] });
     }
@@ -365,6 +374,7 @@ export async function prerender({ build = true, codes = languages.LIVE_LANGUAGES
     );
   }
   const sizes = new Map(results.map((result) => [result.file, result.size]));
+  const gzTotal = results.reduce((sum, result) => sum + (result.gzSize ?? 0), 0);
   const largest = [...sizes].sort((a, b) => b[1] - a[1])[0];
   // The material pages with English standing in, by language, for the server (lib/pages.js materialFallback).
   const fallback = {};
@@ -374,7 +384,7 @@ export async function prerender({ build = true, codes = languages.LIVE_LANGUAGES
   await writeFile(pages.MATERIAL_FALLBACK_FILE, JSON.stringify(fallback, null, 2) + '\n');
   const fallbacks = results.filter((r) => r.fallback);
   console.log(
-    `Prerendered ${sizes.size} pages in ${((Date.now() - started) / 1000).toFixed(1)} s; ` +
+    `Prerendered ${sizes.size} pages (${(gzTotal / (1024 * 1024)).toFixed(1)} MB gzipped) in ${((Date.now() - started) / 1000).toFixed(1)} s; ` +
       `the largest is ${largest[0]} at ${(largest[1] / 1024).toFixed(1)} kB. ` +
       (fallbacks.length
         ? `${fallbacks.length} material page(s) have English standing in and stay out of their language's index, ` +

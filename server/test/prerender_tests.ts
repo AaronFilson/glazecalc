@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import {
   asciiDigits,
   englishStandsIn,
@@ -261,27 +262,43 @@ describe('font preloads', () => {
 });
 
 describe('prerendered files', () => {
-  it('are read by their path from the folder, with slashes, each time', async () => {
+  it('are read from .html.gz (and plain .html fallback) by their path from the folder, each time', async () => {
     const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'prerendered-'));
     try {
       fs.mkdirSync(path.join(folder, 'de', 'guides'), { recursive: true });
-      fs.writeFileSync(path.join(folder, 'de', 'index.html'), 'home');
-      fs.writeFileSync(path.join(folder, 'de', 'guides', 'firing.html'), 'Brennen – ελληνικά');
+      fs.writeFileSync(path.join(folder, 'de', 'index.html.gz'), zlib.gzipSync('home'));
+      fs.writeFileSync(path.join(folder, 'de', 'guides', 'firing.html.gz'), zlib.gzipSync('Brennen – ελληνικά'));
+      fs.writeFileSync(path.join(folder, 'de', 'guides', 'plain.html'), 'plain fallback');
       expect(await readPrerendered(folder, 'de/index.html')).to.equal('home');
       expect(await readPrerendered(folder, 'de/guides/firing.html')).to.equal('Brennen – ελληνικά');
+      expect(await readPrerendered(folder, 'de/guides/plain.html')).to.equal('plain fallback');
       expect(await readPrerendered(folder, 'de/guides/glazes.html')).to.equal(undefined);
       // A new build's file is sent from the next reply on: nothing is kept.
-      fs.writeFileSync(path.join(folder, 'de', 'index.html'), 'home, rebuilt');
+      fs.writeFileSync(path.join(folder, 'de', 'index.html.gz'), zlib.gzipSync('home, rebuilt'));
       expect(await readPrerendered(folder, 'de/index.html')).to.equal('home, rebuilt');
     } finally {
       fs.rmSync(folder, { recursive: true, force: true });
     }
   });
 
-  it('are none where the folder is missing', async () => {
+  it('are none where the folder is missing, and rethrow corrupt or non-missing errors', async () => {
     expect(await readPrerendered(path.join(os.tmpdir(), 'no-such-prerendered-folder'), 'de/index.html')).to.equal(
       undefined
     );
+    const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'prerendered-err-'));
+    try {
+      fs.mkdirSync(path.join(folder, 'de'), { recursive: true });
+      fs.writeFileSync(path.join(folder, 'de', 'bad.html.gz'), 'not-gzip');
+      let caught: unknown;
+      try {
+        await readPrerendered(folder, 'de/bad.html');
+      } catch (err) {
+        caught = err;
+      }
+      expect(caught).to.be.an('error');
+    } finally {
+      fs.rmSync(folder, { recursive: true, force: true });
+    }
   });
 });
 

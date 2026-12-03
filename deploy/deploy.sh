@@ -51,13 +51,58 @@ if [ -n "$previous_image" ]; then
 fi
 
 # Until the new version is running, a failure points the tag back at the image
-# that was running, so neither the rollback nor a reboot starts the new one.
+# that was running and removes any newly pulled image, so neither the rollback
+# nor a reboot starts the new one nor leaves a failed pull filling the disk.
+pulled_image=
 put_back_tag() {
   if [ -n "$previous" ] && [ -n "$previous_image" ]; then
     docker tag "$previous_image" "$image:$previous" || true
   fi
+  if [ -n "$pulled_image" ] && [ "$pulled_image" != "${previous_image:-}" ]; then
+    docker image rm -f "$pulled_image" >/dev/null 2>&1 || true
+  fi
 }
 trap put_back_tag EXIT
+
+# Megabytes free on /, checked before pulling so a deploy can never fill the
+# root disk and starve MongoDB or the SSM worker.
+free_mb() { df -Pm / | awk 'NR==2 {print $4}'; }
+
+# Reclaim stopped containers, build cache and unused images before pulling
+# (skipped on the GLAZECALC_DEPLOY_REF re-exec, which already pulled $image:$tag).
+# Production's running container keeps $previous_image in use. Unused staging
+# images are removed too unless they belong to a running staging container (or,
+# while / has at least 8 GB free, the last staged tag in staging.tag).
+if [ -z "${GLAZECALC_DEPLOY_REF:-}" ]; then
+  docker container prune -f >/dev/null 2>&1 || true
+  docker builder prune -af >/dev/null 2>&1 || true
+  docker image prune -af --filter 'label!=com.glazecalcapp.staging' >/dev/null 2>&1 || true
+  staging_running=$(docker ps -q --filter label=com.docker.compose.project=glazecalc-staging 2>/dev/null || true)
+  staging_keep=
+  if [ -n "$staging_running" ]; then
+    staging_keep=$(docker inspect -f '{{.Image}}' "$staging_running" 2>/dev/null || true)
+  elif [ "$(free_mb)" -ge 8192 ] && [ -f "$dir/staging.tag" ]; then
+    saved_staging=$(sed -n 's/^GLAZECALC_STAGING_TAG=//p' "$dir/staging.tag" 2>/dev/null || true)
+    if [ -n "$saved_staging" ]; then
+      staging_keep=$(docker image inspect -f '{{.Id}}' "$image:$saved_staging" 2>/dev/null || true)
+    fi
+  fi
+  for id in $(docker image ls -q --filter 'label=com.glazecalcapp.staging' 2>/dev/null | sort -u); do
+    full_id=$(docker image inspect -f '{{.Id}}' "$id" 2>/dev/null || true)
+    if [ -n "$full_id" ] && [ "$full_id" != "$staging_keep" ] && [ "$full_id" != "${previous_image:-}" ]; then
+      docker image rm -f "$full_id" >/dev/null 2>&1 || true
+    fi
+  done
+
+  min_free_mb=${GLAZECALC_MIN_FREE_MB:-4096}
+  avail_mb=$(free_mb)
+  if [ "$avail_mb" -lt "$min_free_mb" ]; then
+    echo "Only ${avail_mb} MB free on / (need at least ${min_free_mb} MB before pulling $image:$tag); nothing was changed." >&2
+    df -h / >&2 || true
+    docker system df >&2 || true
+    exit 1
+  fi
+fi
 
 # Images exist only for master commits that passed CI, so pulling first proves
 # the tag is a real build before any file from its commit is used. The image's
@@ -67,6 +112,7 @@ if ! docker pull --quiet "$image:$tag" >/dev/null; then
   echo "There is no published image $image:$tag (CI publishes one for each master commit)." >&2
   exit 1
 fi
+pulled_image=$(docker image inspect -f '{{.Id}}' "$image:$tag" 2>/dev/null || true)
 ref=$(docker image inspect -f '{{ index .Config.Labels "org.opencontainers.image.revision" }}' "$image:$tag")
 if [[ ! "$ref" =~ ^[0-9a-f]{40}$ ]]; then
   echo "$image:$tag has no commit label (org.opencontainers.image.revision)." >&2
@@ -243,6 +289,8 @@ restore_previous() {
   echo "Deploying $tag failed." >&2
   new ps -a --format '{{.Service}}: {{.Status}}' >&2 || true
   new logs --no-color --tail 20 app >&2 || true
+  new stop app >/dev/null 2>&1 || true
+  new rm -f app >/dev/null 2>&1 || true
   rm -f compose.prod.yaml.new
   if [ -n "$previous" ] && [ -f compose.prod.yaml ]; then
     put_back_tag
@@ -287,10 +335,18 @@ if ! compose -f compose.prod.yaml run --rm --no-deps app node scripts/seed-stand
 fi
 
 # Rolling back pulls an older image again, so keep only the images in use, and
-# staging's: scripts/build-staging.sh labels them, and staging.sh keeps its
-# current and previous ones (which may have no container, or come from S3 and
-# cannot be pulled again) and removes the older ones itself.
+# staging's active image: exited containers and old images are cleared now too.
+docker container prune -f >/dev/null 2>&1 || true
 docker image prune -af --filter 'label!=com.glazecalcapp.staging' >/dev/null
+if curl -fsSL "$raw/$ref/deploy/journald/glazecalc.conf" -o journald.conf.new 2>/dev/null; then
+  mkdir -p /etc/systemd/journald.conf.d
+  if ! cmp -s journald.conf.new /etc/systemd/journald.conf.d/glazecalc.conf; then
+    chmod 644 journald.conf.new
+    mv journald.conf.new /etc/systemd/journald.conf.d/glazecalc.conf
+    systemctl restart systemd-journald || true
+  fi
+  rm -f journald.conf.new
+fi
 
 # nginx's files from the same commit (install-nginx.sh): the security headers,
 # routes and log rules this code expects. If nginx rejects them it keeps its own.
