@@ -35,8 +35,8 @@ let built: Record<string, string> | undefined;
 const builtFiles = () => (built ??= publishedFiles([...glazes, fixture]));
 
 describe('famous glazes: the data', function () {
-  // The first test to read the built files waits for the versions' searches, longer under coverage.
-  this.timeout(120_000);
+  // The first test to read the built files waits for all 21 glazes' regional version searches, longer under c8 coverage.
+  this.timeout(300_000);
 
   it('has a sound file for each glaze, its materials all found and its sources all listed', () => {
     expect(glazes.length).to.be.above(0);
@@ -257,9 +257,8 @@ describe('famous glazes: the data', function () {
 });
 
 describe('famous glazes: the versions', function () {
-  // Every published glaze's versions are searched for twice in the test that compares them: about 10 seconds,
-  // longer under coverage.
-  this.timeout(180_000);
+  // Every published glaze's versions are searched for twice in the test that compares them: longer under c8 coverage.
+  this.timeout(300_000);
 
   /** A glaze as a built per-glaze file gives it (lib/famous-glazes.js resolveGlaze), with its versions. */
   type Shipped = ResolvedGlaze & { versions: Record<string, GlazeVersion> };
