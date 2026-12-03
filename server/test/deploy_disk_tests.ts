@@ -123,6 +123,7 @@ describe('disk safety on the instance', () => {
       fs.writeFileSync(path.join(bin, 'docker'), `#!/usr/bin/env bash\necho "docker $*" >> "${logFile}"\nexit 0\n`, {
         mode: 0o755
       });
+      fs.writeFileSync(path.join(bin, 'flock'), '#!/usr/bin/env bash\nexit 0\n', { mode: 0o755 });
 
       let script = fs.readFileSync(path.join(DEPLOY, 'deploy.sh'), 'utf8');
       script = script
