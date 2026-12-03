@@ -135,7 +135,8 @@ describe('client routes', function () {
   // Needs the build's prerender too (npm run build).
   describe('prerendered pages', function () {
     before(function () {
-      if (!fs.existsSync(path.join(path.dirname(INDEX), '..', 'prerendered', 'de', 'index.html'))) this.skip();
+      const deIndex = path.join(path.dirname(INDEX), '..', 'prerendered', 'de', 'index.html');
+      if (!fs.existsSync(deIndex + '.gz') && !fs.existsSync(deIndex)) this.skip();
     });
 
     it("sends a guide in its language as it was rendered, with each reply's own nonce everywhere", async () => {

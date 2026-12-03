@@ -21,6 +21,22 @@ EOF
 }
 
 cd /opt/glazecalc
+
+# Nightly housekeeping across the shared host: clear exited containers and unused
+# images older than 24 hours (and unattached staging images older than 72 hours
+# when staging is stopped), then check that /var/tmp has room for the dump.
+docker container prune -f --filter 'until=24h' >/dev/null 2>&1 || true
+docker builder prune -af --filter 'until=24h' >/dev/null 2>&1 || true
+docker image prune -af --filter 'until=24h' --filter 'label!=com.glazecalcapp.staging' >/dev/null 2>&1 || true
+if [ -z "$(docker ps -q --filter label=com.docker.compose.project=glazecalc-staging 2>/dev/null || true)" ]; then
+  docker image prune -af --filter 'until=72h' >/dev/null 2>&1 || true
+fi
+avail_mb=$(df -Pm /var/tmp | awk 'NR==2 {print $4}')
+if [ "$avail_mb" -lt 512 ]; then
+  echo "Only ${avail_mb} MB free on /var/tmp; refusing to dump MongoDB." >&2
+  df -h /var/tmp >&2 || true
+  exit 1
+fi
 token=$(curl -fsS -X PUT http://169.254.169.254/latest/api/token -H 'X-aws-ec2-metadata-token-ttl-seconds: 60')
 region=$(curl -fsS -H "X-aws-ec2-metadata-token: $token" http://169.254.169.254/latest/meta-data/placement/region)
 bucket=$(aws ssm get-parameter --region "$region" --name /glazecalc/backup-bucket --query Parameter.Value --output text)

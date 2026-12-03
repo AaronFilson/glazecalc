@@ -31,7 +31,13 @@ export const MAX_GZIPPED: number;
 /** The text with every decimal digit of any script written as 0–9 (১৩০৫ and ١٣٠٥ read as 1305). */
 export function asciiDigits(text: string): string;
 /** What is wrong with one page in particular (its size; the advice page's standard advice; a guide's dateModified). */
-export function pageProblems(html: string, page: string, code?: string, modified?: string | null): string[];
+export function pageProblems(
+  html: string,
+  page: string,
+  code?: string,
+  modified?: string | null,
+  gzippedBytes?: number
+): string[];
 export function prerender(options?: {
   build?: boolean;
   codes?: readonly string[];
