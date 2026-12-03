@@ -1,7 +1,7 @@
 // Famous glazes (docs/famous-glazes.md): a published glaze's page renders, prerendered, with its history
 // notice and its lead-free version marked "calculated, not yet test-fired"; an unpublished glaze, the tests'
 // fixture and any other slug are the not-found page. The fixture's page renders when the published file
-// (the English one, /i18n/famous-glazes/en.json) is stubbed to hold it, as it would once published, but for
+// (the English one, /i18n/famous-glazes/en/fixture-celadon.json) is stubbed to hold it, as it would once published, but for
 // the versions the build would work out for it (scripts/famous-glazes.mjs): its own recipe, which the test
 // opens, needs none.
 const { test, expect } = require('@playwright/test');
@@ -59,8 +59,8 @@ test.describe('famous glazes', () => {
   });
 
   test("the fixture's page renders from the published file, and opens its recipe", async ({ page }) => {
-    await page.route('**/i18n/famous-glazes/en.json', (route) =>
-      route.fulfill({ json: [famous.glazeIn(famous.resolveGlaze(fixture), 'en')] })
+    await page.route('**/i18n/famous-glazes/en/fixture-celadon.json', (route) =>
+      route.fulfill({ json: famous.glazeIn(famous.resolveGlaze(fixture), 'en') })
     );
     // The server has no such page (404, its index.html not prerendered), so the app reads the stubbed file.
     await page.goto('/famous-glazes/fixture-celadon');

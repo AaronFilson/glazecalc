@@ -260,10 +260,14 @@ describe("a famous glaze's route", () => {
       knownFamousGlaze({} as never, [{ path: 'famous-glazes' }, { path: 'fixture-celadon' }] as never, {} as never)
     ) as Promise<boolean>;
     await settle();
-    httpMock().expectOne(famousGlazesUrl('en')).flush([fixture]);
+    httpMock().expectNone(famousGlazesUrl('en'));
+    httpMock().expectOne(famousGlazeUrl('en', 'fixture-celadon')).flush(fixture);
     expect(await matched).toBe(true);
     const service = TestBed.inject(FamousGlazes);
-    expect(await service.bySlug('shino')).toBeUndefined();
+    const missing = service.bySlug('shino');
+    await settle();
+    httpMock().expectOne(famousGlazeUrl('en', 'shino')).flush(null, { status: 404, statusText: 'Not Found' });
+    expect(await missing).toBeUndefined();
     const route = { paramMap: convertToParamMap({ slug: 'fixture-celadon' }) } as unknown as ActivatedRouteSnapshot;
     const glaze = await TestBed.runInInjectionContext(() => famousGlazeOf(route, {} as never) as Promise<FamousGlaze>);
     expect(glaze.slug).toBe('fixture-celadon');
@@ -325,9 +329,12 @@ describe("a famous glaze's route", () => {
       period: fixture.period,
       summary: fixture.summary
     };
-    const first = service.bySlug('fixture-celadon');
+    const list = service.all();
     await settle();
     httpMock().expectOne(famousGlazesUrl('en')).flush([indexEntry]);
+    await list;
+
+    const first = service.bySlug('fixture-celadon');
     await settle();
     httpMock()
       .expectOne(famousGlazeUrl('en', 'fixture-celadon'))
@@ -341,6 +348,8 @@ describe("a famous glaze's route", () => {
     expect((await second)?.slug).toBe('fixture-celadon');
     expect((await service.bySlug('fixture-celadon'))?.slug).toBe('fixture-celadon');
     httpMock().expectNone(famousGlazeUrl('en', 'fixture-celadon'));
+    expect(await service.bySlug('shino')).toBeUndefined();
+    httpMock().expectNone(famousGlazeUrl('en', 'shino'));
   });
 });
 

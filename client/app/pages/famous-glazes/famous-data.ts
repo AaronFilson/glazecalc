@@ -96,16 +96,20 @@ export class FamousGlazes {
   }
 
   async bySlug(slug: string | null | undefined): Promise<FamousGlaze | undefined> {
-    if (!slug) return undefined;
-    const entry = (await this.all()).find((glaze) => glaze.slug === slug);
-    if (!entry) return undefined;
-    if ('sources' in entry && entry.sources) return entry;
+    if (!slug || !/^[a-z0-9-]+$/.test(slug)) return undefined;
+    if (this.loaded) {
+      const entry = (await this.loaded).find((glaze) => glaze.slug === slug);
+      if (!entry) return undefined;
+      if ('sources' in entry && entry.sources) return entry;
+    }
     let pending = this.detailCache.get(slug);
     if (!pending) {
-      pending = firstValueFrom(this.http.get<FamousGlaze>(famousGlazeUrl(this.language, slug))).catch(() => {
-        this.detailCache.delete(slug);
-        return undefined;
-      });
+      pending = firstValueFrom(this.http.get<FamousGlaze>(famousGlazeUrl(this.language, slug)))
+        .then((glaze) => (glaze && typeof glaze.slug === 'string' ? glaze : undefined))
+        .catch(() => {
+          this.detailCache.delete(slug);
+          return undefined;
+        });
       this.detailCache.set(slug, pending);
     }
     return pending;
