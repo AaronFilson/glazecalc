@@ -240,6 +240,66 @@ describe('4-tier translation proofing system', () => {
       expect(auditLanguage('bs', { root: tmp }).contamination).to.have.length(1);
       expect(auditLanguage('az', { root: tmp }).negationWarnings).to.eql([]);
     });
+
+    it('catches Tier 3 safety false-friend regressions across kk, tg, az, km, hy, and lg', () => {
+      mkdirSync(path.join(tmp, 'client', 'public', 'i18n'), { recursive: true });
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'en.json'),
+        JSON.stringify({
+          kkResp: 'Raw quartz contains respirable crystalline silica.',
+          tgGlaze: 'Mix the stoneware glaze well.',
+          tgGlazeAccusativeOk: 'Mix the glaze well.',
+          tgCaustic: 'Wet wood ash is caustic.',
+          azBad: 'This stoneware glaze is lead-free.',
+          azDativeOk: 'Add 2% cobalt to the glaze.',
+          kmGlaze: 'This celadon glaze is lead-free.',
+          hyBorax: 'Borax supplies boron in the batch.',
+          lgResp: 'Wear a fitted particulate respirator.',
+          lgLead: 'Lead glazes can leach into acidic food.'
+        })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'kk.json'),
+        JSON.stringify({ kkResp: 'Шикі кварц құрамында тыныс алуға болатын кристалды кремнезем бар.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'tg.json'),
+        JSON.stringify({
+          tgGlaze: 'Сирри сафолиро омезед.',
+          tgGlazeAccusativeOk: 'Сирро хуб омезед.',
+          tgCaustic: 'Хокистари тар сӯзанда аст.'
+        })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'az.json'),
+        JSON.stringify({
+          azBad: 'Bu daş keramikası şirəsi qurğuşunsuzdur.',
+          azDativeOk: 'Şirə 2% kobalt əlavə edin.'
+        })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'km.json'),
+        JSON.stringify({ kmGlaze: 'ថ្នាំលាបសេឡាដុងនេះគ្មានសំណទេ។' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'hy.json'),
+        JSON.stringify({ hyBorax: 'Բորակ տալիս է բոր խառնուրդում:' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'lg.json'),
+        JSON.stringify({
+          lgResp: 'Yambala akawero k’okussa.',
+          lgLead: 'Girezi za plomb ziyinza okuseebengerera.'
+        })
+      );
+
+      expect(auditLanguage('kk', { root: tmp }).falseFriends).to.have.length(1);
+      expect(auditLanguage('tg', { root: tmp }).falseFriends).to.have.length(2);
+      expect(auditLanguage('az', { root: tmp }).falseFriends).to.have.length(1);
+      expect(auditLanguage('km', { root: tmp }).falseFriends).to.have.length(1);
+      expect(auditLanguage('hy', { root: tmp }).falseFriends).to.have.length(1);
+      expect(auditLanguage('lg', { root: tmp }).falseFriends).to.have.length(2);
+    });
   });
 
   describe('Tier 3 semantic bundles and Tier 4 ledger/review packets', () => {

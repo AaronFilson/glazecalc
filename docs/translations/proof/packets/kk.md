@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Kazakh (`kk`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/kk.md`](../kk.md) (`120` `Native check` hits, `109` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `7` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
@@ -81,7 +81,3 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 ## Priority 3 — Spellcheck & Fit Warnings
 
 - **Spellcheck:** not-applicable (run `npm run proof:dicts -- --language kk` to populate).
-- **Famous-Glaze Non-Safety Numeric Warnings (3):**
-  - famous-glazes/bat-trang-men-ran kk firing.note: figures differ (0.2, 0.4 mm, 1200, 1300 °C vs 0.2, 0.4, 1200, 1300 °C)
-  - famous-glazes/jaipur-blue-pottery kk recipe.note: figures differ (1 kg, 17 kg, 2 kg, 21 kg, 7 kg vs 1, 17, 2, 21, 7)
-  - famous-glazes/longquan-celadon kk recipe.note: figures differ (1511.07825, 20, 5, 80 vs 07825, 1511, 20, 5, 80)

@@ -144,7 +144,7 @@ Keep directive and regulation numbers exact: **84/500/EEC saylı Şura Direktivi
 | alumina (Al₂O₃)                                   | alüminium oksid (Al₂O₃)                                        | Category «Alüminium oksid».                                      |
 | boron (B₂O₃)                                      | bor (bor oksidi, B₂O₃)                                         | Category «Bor mənbələri».                                        |
 | potash (K₂O)                                      | kalium oksid (K₂O)                                             | **show English**. Material potash: kalium karbonat.              |
-| soda (Na₂O)                                       | natrium oksid (Na₂O)                                           | **show English**. Material soda ash: kalsiumlaşdırılmış soda.    |
+| soda (Na₂O)                                       | natrium oksid (Na₂O)                                           | **show English**. Material soda ash: kalsinasiya olunmuş soda.   |
 | lithium (Li₂O)                                    | litium oksid (litium, Li₂O)                                    |                                                                  |
 | calcium, lime (CaO)                               | kalsium; əhəng (CaO)                                           |                                                                  |
 | magnesium, magnesia (MgO)                         | maqnezium; maqnezium oksid (MgO)                               |                                                                  |

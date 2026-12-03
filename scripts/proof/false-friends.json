@@ -249,6 +249,59 @@
       "englishExcludes": "oil",
       "forbiddenPattern": "(?:روغن|لعاب)",
       "message": "Shahmukhi Punjabi false friend: use گلیز (glaze), not روغن or لعاب"
+    },
+    {
+      "language": "kk",
+      "englishIncludes": "respirable",
+      "forbiddenPattern": "тыныс\\s+алуға\\s+болатын",
+      "message": "Kazakh safety error: 'тыныс алуға болатын' means permissible/safe to breathe, not respirable (use респирабельді / тыныс жолдарына өтетін)"
+    },
+    {
+      "language": "tg",
+      "englishIncludes": "glaze",
+      "englishExcludes": "secret",
+      "forbiddenPattern": "(?<!\\p{L})(?:сирр(?!о(?!\\p{L}))|сирдон)\\p{L}*",
+      "message": "Tajik false friend: сирр/сирдон means secret/confidant, use сир (glaze)"
+    },
+    {
+      "language": "tg",
+      "englishIncludes": "caustic",
+      "englishExcludes": "flammable",
+      "forbiddenPattern": "(?<!\\p{L})сӯзанда(?!\\p{L})",
+      "message": "Tajik safety false friend: сӯзанда means combustible/burning, use сӯзонанда (caustic)"
+    },
+    {
+      "language": "az",
+      "englishIncludes": "glaze",
+      "englishExcludes": "juice",
+      "forbiddenPattern": "(?<!\\p{L})şirə(?:si|sinin|sini|sindən|sində|lər|ləri)(?!\\p{L})",
+      "message": "Azerbaijani false friend: şirəsi/şirələr is from şirə (juice/syrup), not şir (glaze, 3sg şiri)"
+    },
+    {
+      "language": "km",
+      "englishIncludes": "glaze",
+      "englishExcludes": "paint",
+      "forbiddenPattern": "ថ្នាំលាប",
+      "message": "Khmer false friend: ថ្នាំលាប means paint, not ceramic glaze (ស្រទាប់រលោង)"
+    },
+    {
+      "language": "hy",
+      "englishIncludes": "borax",
+      "englishExcludes": "nitrate",
+      "forbiddenPattern": "(?<!\\p{L})բորակ(?!\\p{L})",
+      "message": "Armenian false friend: բորակ means saltpeter (KNO₃), use բորաքս (borax)"
+    },
+    {
+      "language": "lg",
+      "englishIncludes": "respirator",
+      "forbiddenPattern": "\\bakawero\\b",
+      "message": "Luganda safety error: akawero means cloth/rag, not a particulate respirator"
+    },
+    {
+      "language": "lg",
+      "englishIncludes": "lead",
+      "forbiddenPattern": "\\bplomb\\b",
+      "message": "Luganda contamination: plomb is French for lead; use Luganda term per lg.md"
     }
   ],
   "contamination": [

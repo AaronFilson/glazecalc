@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Khmer (`km`)
 
-- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/km.md`](../km.md) (`63` `Native check` hits, `45` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `0` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)

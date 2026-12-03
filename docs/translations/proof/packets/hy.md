@@ -85,9 +85,4 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** missing-cache (run `npm run proof:dicts -- --language hy` to populate).
-- **Famous-Glaze Non-Safety Numeric Warnings (4):**
-  - famous-glazes/bat-trang-men-ran hy firing.note: figures differ (0.2, 0.4 mm, 1200, 1300 °C vs 0.2, 0.4, 1200, 1300 °C)
-  - famous-glazes/jaipur-blue-pottery hy recipe.note: figures differ (1 kg, 17 kg, 2 kg, 21 kg, 7 kg vs 1, 17, 2, 21, 7)
-  - famous-glazes/longquan-celadon hy recipe.note: figures differ (1511.07825, 20, 5, 80 vs 07825, 1511, 20, 5, 80)
-  - famous-glazes/sawankhalok-celadon hy recipe.note: figures differ (1, 1250 °C, 20, 20, 2025, 25, 30, 50 vs 1, 1, 1250 °C, 20, 2025, 25, 30, 50)
+- **Spellcheck:** suspects (run `npm run proof:dicts -- --language hy` to populate).

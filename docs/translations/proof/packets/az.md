@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Azerbaijani (`az`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/az.md`](../az.md) (`0` `Native check` hits, `0` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `5` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
@@ -9,14 +9,7 @@
 
 ## Priority 1 — Safety, Negation & Automated Findings
 
-- records az warning-potterycrafts-sds-p3303-h302-harmful-1662i06: English has a safety prohibition, but no expected negation marker matched
-- records az warning-ctm-sds-27-h400-h410-1ie0hx7: English has a safety prohibition, but no expected negation marker matched
-- records az contains-crystalline-silica-quartz-do-not-1h7pt9w: English has a safety prohibition, but no expected negation marker matched
-- records az contains-crystalline-silica-quartz-do-not-1td5id6: English has a safety prohibition, but no expected negation marker matched
-- records az borate-do-not-ingest-high-dose-kpnwt9: English has a safety prohibition, but no expected negation marker matched
-- records az borate-do-not-ingest-high-dose-havqf3: English has a safety prohibition, but no expected negation marker matched
-- records az borate-do-not-ingest-high-dose-13mdgfk: English has a safety prohibition, but no expected negation marker matched
-- records az borate-do-not-ingest-high-dose-1q1jdvy: English has a safety prohibition, but no expected negation marker matched
+No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ### Tier 3 Semantic Safety Audit (P0)
 
@@ -35,6 +28,3 @@ No `Native check` glossary table rows found; check prose notes in the style shee
 ## Priority 3 — Spellcheck & Fit Warnings
 
 - **Spellcheck:** not-applicable (run `npm run proof:dicts -- --language az` to populate).
-- **Famous-Glaze Non-Safety Numeric Warnings (2):**
-  - famous-glazes/jaipur-blue-pottery az recipe.note: figures differ (1 kg, 17 kg, 2 kg, 21 kg, 7 kg vs 1, 17, 2, 21, 7)
-  - famous-glazes/longquan-celadon az recipe.note: figures differ (1511.07825, 20, 5, 80 vs 07825, 1511, 20, 5, 80)

@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Punjabi (Shahmukhi) (`pa-Arab`)
 
-- **Script / Direction:** `rtl` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `rtl` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/pa-Arab.md`](../pa-Arab.md) (`224` `Native check` hits, `210` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `6` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
@@ -98,6 +98,3 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 ## Priority 3 — Spellcheck & Fit Warnings
 
 - **Spellcheck:** not-applicable (run `npm run proof:dicts -- --language pa-Arab` to populate).
-- **Famous-Glaze Non-Safety Numeric Warnings (2):**
-  - famous-glazes/bat-trang-men-ran pa-Arab firing.note: figures differ (0.2, 0.4 mm, 1200, 1300 °C vs 0.2, 0.4, 1200, 1300 °C)
-  - famous-glazes/jaipur-blue-pottery pa-Arab recipe.note: figures differ (1 kg, 17 kg, 2 kg, 21 kg, 7 kg vs 1, 17, 2, 21, 7)
