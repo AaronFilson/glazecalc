@@ -1,7 +1,8 @@
 // Unified CLI runner for Glazecalc's 4-tier translation proofing system.
 //
-//   node scripts/proof/run.mjs [--language de,fr] [--tier 0|1|2|all] [--write-ledger] [--languagetool <url>] [--json] [--strict]
+//   node scripts/proof/run.mjs [--language de,fr] [--tier 0|1|2|3|all] [--write-ledger] [--languagetool <url>] [--json] [--strict]
 import { execFileSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -26,6 +27,7 @@ import { loadRegistry } from './fetch-dictionaries.mjs';
 import { auditLanguage } from './glossary-audit.mjs';
 import { LEDGER_PATH, loadLedger, saveLedger, upsertLedgerLanguage } from './ledger.mjs';
 import { parseGlossary } from './parse-glossary.mjs';
+import { loadSemanticReport } from './semantic-audit.mjs';
 import { spellcheckLanguage } from './spellcheck.mjs';
 import { nonEnglishLiveLanguages } from './surfaces.mjs';
 
@@ -128,10 +130,30 @@ export async function runProof({
       };
     }
 
+    if (wantTier(3) || writeLedger) {
+      const reportPath = path.join(root, 'docs', 'translations', 'proof', 'reports', `${code}-p0.json`);
+      if (existsSync(reportPath)) {
+        const report = loadSemanticReport(reportPath);
+        entry.tier3 = {
+          status: report.counts.critical > 0 ? 'fail' : 'audited',
+          critical: report.counts.critical,
+          major: report.counts.major,
+          minor: report.counts.minor,
+          model: report.model,
+          lastAuditedAt: report.auditedAt,
+          findings: report.findings
+        };
+      }
+    }
+
     if (ledger) {
       let lastCommit;
       try {
-        lastCommit = execFileSync('git', ['rev-parse', '--short', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
+        lastCommit = execFileSync('git', ['rev-parse', '--short', 'HEAD'], {
+          cwd: root,
+          encoding: 'utf8',
+          stdio: ['ignore', 'pipe', 'ignore']
+        }).trim();
       } catch {
         lastCommit = null;
       }
@@ -170,6 +192,16 @@ export async function runProof({
             lastRun: now
           }
         }),
+        ...(entry.tier3 && {
+          tier3: {
+            status: entry.tier3.status,
+            critical: entry.tier3.critical,
+            major: entry.tier3.major,
+            minor: entry.tier3.minor,
+            model: entry.tier3.model,
+            lastAuditedAt: entry.tier3.lastAuditedAt
+          }
+        }),
         tier4: {
           nativeCheckOpen: glossary?.nativeCheckCount ?? 0,
           noSourceOpen: glossary?.noSourceCount ?? 0
@@ -183,7 +215,11 @@ export async function runProof({
   if (ledger) {
     ledger.generatedAt = now;
     try {
-      ledger.commit = execFileSync('git', ['rev-parse', '--short', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
+      ledger.commit = execFileSync('git', ['rev-parse', '--short', 'HEAD'], {
+        cwd: root,
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'ignore']
+      }).trim();
     } catch {
       ledger.commit = null;
     }
@@ -222,11 +258,21 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
           `T2:${r.tier2.status}(leak:${r.tier2.englishLeaks},ff:${r.tier2.falseFriends},neg:${r.tier2.negationWarnings},contam:${r.tier2.contamination},fg:${r.tier2.famousFigureWarnings})`
         );
       }
+      if (r.tier3) {
+        parts.push(`T3:${r.tier3.status}(crit:${r.tier3.critical},maj:${r.tier3.major},min:${r.tier3.minor})`);
+      }
       console.log(parts.join(' | '));
       for (const d of r.tier0?.details ?? []) console.log(`  [T0] ${d}`);
       for (const d of r.tier2?.details?.falseFriends ?? []) console.log(`  [T2-FF] ${d}`);
       for (const d of r.tier2?.details?.contamination ?? []) console.log(`  [T2-CONTAM] ${d}`);
       for (const d of r.tier2?.details?.englishLeaks ?? []) console.log(`  [T2-LEAK] ${d}`);
+      for (const f of r.tier3?.findings ?? []) {
+        if (f.severity === 'critical' || f.severity === 'major') {
+          console.log(
+            `  [T3-${f.severity.toUpperCase()}] ${f.id} (${f.category}): ${f.rationale ?? f.backTranslation}`
+          );
+        }
+      }
     }
   }
 
@@ -235,6 +281,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
       (r.tier0?.problems ?? 0) > 0 ||
       (r.tier2?.falseFriends ?? 0) > 0 ||
       (r.tier2?.contamination ?? 0) > 0 ||
+      (r.tier3?.critical ?? 0) > 0 ||
       (strict && ((r.tier2?.englishLeaks ?? 0) > 0 || (r.tier1?.probableTypos ?? 0) > 0))
   );
   if (hardFailures.length) {

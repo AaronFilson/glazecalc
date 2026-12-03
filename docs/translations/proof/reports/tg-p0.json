@@ -1,0 +1,84 @@
+{
+  "language": "tg",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:lead.antimony#161",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Antimony gives Naples yellow only with lead: without it the yellow will not form. Use a commercial yellow stain rated for your cone.",
+      "backTranslation": "Antimony gives Naples yellow only with lead: without it the yellow [typo: рангги] will not form...",
+      "translated": "Сурма зарди Неаполиро танҳо бо сурб медиҳад: бе он рангги зарди он ташкил намеёбад. Пигменти зарди тиҷоратии барои конуси шумо мувофиқро истифода баред.",
+      "proposedFix": "Сурма танҳо бо сурб зарди Неапол медиҳад: бе он ранги зарди он пайдо намешавад. Рангдодаи зарди тиҷоратиро истифода баред, ки барои конуси шумо мувофиқ бошад.",
+      "rationale": "Double-g typo \"рангги\" instead of \"ранги\"."
+    },
+    {
+      "id": "i18n-json:recipe:checks.zincLowFire#200",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Below about cone 03, zinc ({zinc}) does little melting. It may crawl or pinhole and give a matte or crystal surface; calcined zinc crawls less.",
+      "backTranslation": "Below about cone 03, zinc ({zinc}) does little melting...",
+      "translated": "Дар поён аз тақрибан конуси 03, руҳ ({zinc}) кори гудозиши кам мекунад. Он метавонад ҷамъ шавад ё сӯрохичаҳои сӯзанӣ диҳад ва сатҳи хира ё кристаллӣ диҳад; руҳи калсинатсияшуда камтар ҷамъ мешавад.",
+      "proposedFix": "Хунуктар аз тақрибан конуси 03, руҳ ({zinc}) кам мегудозад. Он метавонад ҷамъ шавад ё сӯрохчаҳо пайдо кунад ва сатҳи хира ё кристаллӣ диҳад; руҳи калсинатсияшуда камтар ҷамъ мешавад.",
+      "rationale": "Uses vertical \"Дар поён аз\" (\"below\") with leading-zero cone 03 instead of temperature direction \"хунуктар аз\" per tg.md."
+    },
+    {
+      "id": "i18n-json:regions:the-same-piece-is-tested-three-17q3ghz#534",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The same piece is tested three times, each time for 24 hours in fresh 4% acetic acid, and the third result is held to the limit. Ware already on the market has until 30 June 2027 to comply.",
+      "backTranslation": "The same piece is tested three times, and the average of the three results is conformed to the limit.",
+      "translated": "Ҳамон як маснуот се бор, ҳар бор 24 соат дар кислотаи атсетатии 4%-и тару тоза озмоиш карда мешавад ва натиҷаи сеюм ба меъёр мувофиқат карда мешавад. Маснуоте, ки аллакай дар бозор аст, то 30 июни соли 2027 барои мутобиқ шудан вақт дорад.",
+      "proposedFix": "Ҳамон як маснуот се маротиба озмоиш карда мешавад ва миёнаи се натиҷа тибқи меъёр санҷида мешавад.",
+      "rationale": "Awkward passive \"ба меъёр мувофиқат карда мешавад\" for \"is held to the limit\"; meaning preserved."
+    },
+    {
+      "id": "i18n-json:records:warning-h373-may-cause-damage-to-1vkarkk#485",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Warning: H373, may cause damage to the lungs through prolonged or repeated inhalation, because it contains respirable quartz (Promindsa Micronox R series SDS, rev. 2015-01, distributed by Laguna).",
+      "backTranslation": "Warning: H373 may cause lung damage through prolonged or repeated inhalation (contains 1–10% respirable silica [drops \"quartz\"]).",
+      "translated": "Огоҳӣ: H373, метавонад тавассути нафаскашии дарозмуддат ё такрорӣ ба шушҳо зарар расонад, зеро кремнезёми нафасгиранда дорад (SDS-и силсилаи Promindsa Micronox R, таҳр. 2015-01, паҳншуда аз ҷониби Laguna).",
+      "proposedFix": "Огоҳӣ: H373 метавонад тавассути нафаскашии тӯлонӣ ё такрорӣ ба шуш зарар расонад (1–10 % кварси кристаллии нафасгиранда дорад).",
+      "rationale": "Generalizes \"respirable quartz\" to \"кремнезёми нафасгиранда\" (\"respirable silica\"), dropping explicit \"кварс\"."
+    },
+    {
+      "id": "i18n-json:safety:ambulance-emergency-line-tdd7bo#811",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Ambulance emergency line.",
+      "backTranslation": "Emergency line of emergency aid.",
+      "translated": "Хатти таъҷилии ёрии таъҷилӣ.",
+      "proposedFix": "Хатти ёрии таъҷилии тиббӣ.",
+      "rationale": "Minor tautology (\"таъҷилии ёрии таъҷилӣ\"); emergency meaning clear."
+    },
+    {
+      "id": "guide:home-safety:lead-and-children#821",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "## Lead and children {#lead-and-children}\n\nLead is the quiet risk. The CDC lists \"Mixing or applying glaze or pigments containing lead\" among the hobbies that can expose people to lead, and warns that \"Most children and ",
+      "backTranslation": "A result below it does not mean [missing demonstrative pronoun онро] that...",
+      "translated": "## Сурб ва кӯдакон {#lead-and-children}\n\nСурб хатари ором аст. CDC «Омехта кардан ё молидани сир ё пигментҳои сурбдор»-ро дар рӯйхати машғулиятҳое овардааст, ки метавонанд одамонро ба сурб гирифтор кунанд, ва огоҳ мекуна",
+      "proposedFix": "Replace \"маънои надорад, ки\" with \"маънои онро надорад, ки\".",
+      "rationale": "Missing demonstrative pronoun \"онро\" in ezafe construction; negation and meaning remain clear."
+    },
+    {
+      "id": "guide:home-safety:pets#822",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "## Pets {#pets}\n\n> [!NOTE]\n> We found no veterinary study or guidance written for pets in potters' homes. The advice in this section is common sense, built on general facts about lead, barium and birds. It does not come ",
+      "backTranslation": "They is not from a veterinary source.",
+      "translated": "## Ҳайвоноти хонагӣ {#pets}\n\n> [!NOTE]\n> Мо ягон таҳқиқоти байторӣ ё дастуреро наёфтем, ки махсус барои ҳайвоноти хонагии хонаи кулолгарон навишта шуда бошад. Маслиҳатҳои ин бахш мантиқи солим буда, бар далелҳои умумӣ да",
+      "proposedFix": "Replace \"Онҳо аз манбаи байторӣ нест.\" with \"Онҳо аз манбаи байторӣ нестанд.\".",
+      "rationale": "Plural subject \"Онҳо\" with singular negative copula \"нест\" instead of \"нестанд\"."
+    }
+  ]
+}

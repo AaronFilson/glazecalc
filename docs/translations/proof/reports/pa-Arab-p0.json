@@ -1,0 +1,73 @@
+{
+  "language": "pa-Arab",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:limits.bands.top#243",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Cone 12 and up",
+      "backTranslation": "Cone 12 and above",
+      "translated": "بہت تیز پکائی، مخروط 12 تے اوپر",
+      "proposedFix": "مخروط 12 تے اس توں گرم",
+      "rationale": "Uses 'اوپر' with a cone number (pa-Arab.md Cones rule prefers 'گرم'). Also note recipe#270 ('ورتے' = 'use' instead of 'ورتاؤ کرے' = 'behave')."
+    },
+    {
+      "id": "i18n-json:guides:food.category.flat#90",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Pieces that cannot be filled, or no deeper than 25 mm",
+      "backTranslation": "...or at most 25 mm [spelling: ḍonge = bowls instead of ḍonghe = deep]",
+      "translated": "اوہ ٹکڑے جنہاں وچ کجھ نہیں پایا جا سکدا، یا 25 mm توں ڈونگے نہیں",
+      "proposedFix": "اوہ ٹکڑے جو بھرے نہیں جا سکدے، یا زیادہ توں زیادہ 25 mm ڈونگھے",
+      "rationale": "Missing aspiration 'ھ' in 'ڈونگے' ('bowls') instead of 'ڈونگھے' ('deep', as correctly spelled in #129). Same spelling across guides #95, #104, #108, #109, #114–#116, #121–#126, #130–#133, #135, #142. Also minor Urdu contamination in guides: 'ہے' -> 'اے' (#44, #46, #57, #75) and 'ابھی' -> 'ہجے' (#73, #152)."
+    },
+    {
+      "id": "i18n-json:regions:cooking-ware-is-tested-hot-two-1q5qa3v#537",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "safety_meaning",
+      "english": "so its limits cannot be compared with the other rows or with other countries'' cooking ware.",
+      "backTranslation": "so its limits cannot be compared with the rows below or with other countries' cooking ware.",
+      "translated": "کھانا پکان والے برتن گرم ٹیسٹ ہوندے نیں: 98 °C تے 4% acetic acid وچ دو گھنٹے، جدوں کہ ہور ٹکڑے 22 °C تے 24 گھنٹے رہندے نیں (مائکرو ویو دے ٹکڑے، 100 °C تے 15 منٹ)، اس لئی انہاں دیاں حداں ہیٹھلی قطاراں یا ہور ملکاں دے کھانا پکان والے برتناں نال موازنہ نہیں ہو سکدیاں۔ معیار دا جاری کردہ متن Guangdong صوبائی ریگولیٹر دی سائٹ توں پڑھیا گیا، کیونکہ قومی ڈیٹابیس تک رسائی نہیں ہو سکی۔",
+      "proposedFix": "اس لئی اس دیاں حداں ہور قطاراں یا دوجے ملکاں دے کھانا پکان والے برتناں نال موازنہ نہیں کیتیاں جا سکدیاں۔",
+      "rationale": "'ہیٹھلی قطاراں' means 'rows below' instead of 'the other rows' ('ہور قطاراں'). Also minor polish in regions: #512 ('کسے وی گرد' -> 'کوئی وی گرد'), #515 (Urdu 'ایک' -> 'اک'), #516 ('آدھے فلٹرنگ ماسک' -> 'فلٹرنگ ہاف ماسک')."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "shade 3 is a sensible choice, darker if you see spots afterward.",
+      "backTranslation": "shade 3 is a sensible [typo: chonaṛ instead of choṇḍ] choice...",
+      "translated": "شیڈ 3 اک سمجھدار چونڑ اے، جے بعد وچ دھبے دکھن تاں ہور گہرا شیڈ۔",
+      "proposedFix": "شیڈ 3 اک سمجھدار چونڈ اے، جے بعد وچ دھبے دکھن تاں ہور گہرا شیڈ۔",
+      "rationale": "Typo 'چونڑ' -> 'چونڈ' (as in safe-mixing#829). Also minor issues in home-safety: #816 (Urdu 'اگر' -> 'جے'), #818 ('گرد ہے' -> 'گرد اے'), #819 (typo 'شروع کرین' -> 'شروع کریں'), #820 ('ول لے جان والی گرد' -> 'نال لے جان والی گرد')."
+    },
+    {
+      "id": "guide:safe-mixing:habits#828",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "HSE's advice for potteries starts with avoiding powder and works down from there.",
+      "backTranslation": "HSE's weapon ('silāḥ' typo for 'ṣalāḥ' = advice) for potteries starts with avoiding powder...",
+      "translated": "HSE دی پاٹری لئی سلاح پاؤڈر توں بچن توں شروع ہوندی اے تے اتھوں ہیٹھاں جاندی اے۔",
+      "proposedFix": "HSE دی پاٹری لئی صلاح پاؤڈر توں بچن توں شروع ہوندی اے تے اتھوں ہیٹھاں جاندی اے۔",
+      "rationale": "Homophone typo 'سلاح' ('weapon') instead of 'صلاح' ('advice'). Also minor issues in safe-mixing: #832 (missing space 'بنداے' -> 'بندا اے'), #834 (extraneous 'ورگے' in 'شیڈ ورگے مختلف نیں'), #835 ('ایہ گائیڈ' -> 'ایہ رہنما' per pa-Arab.md Pitfalls)."
+    },
+    {
+      "id": "i18n-json:records:not-classified-as-hazardous-under-ghs-docghs#498",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Not classified as hazardous under GHS; dry powder may form combustible dust in air.",
+      "backTranslation": "Not classified as hazardous under GHS; dry powder may form combustible dust in air (Saraiki ݨ in 'بݨا').",
+      "translated": "GHS دے تحت خطرناک قرار نہیں دتا گیا؛ خشک پاؤڈر ہوا وچ آتش گیر گرد بݨا سکدا اے۔",
+      "proposedFix": "GHS تحت خطرناک درجہ بند نہیں؛ خشک پاؤڈر ہوا وچ آتش گیر گرد بنا سکدا اے۔",
+      "rationale": "Uses Saraiki letter ݨ (U+0768) in 'بݨا' instead of standard Shahmukhi 'بنا'. Other minor items in records/pa-Arab.json: #275/#276 ('Etimine USA''s' untranslated possessive), #318/#418/#424/#489 (Urdu 'ہے' -> 'اے'), #418/#421 (typo 'بہت سیاں' -> 'بہت ساریاں' & #418 'اب وی' -> 'ہجے وی'), #420 ('چاہ سکدا اے' -> 'دی لوڑ ہو سکدی اے'), #438 (Urdu 'آنکھاں' -> 'اکھاں'), #443 ('کون 13 توں تھلے' -> 'مخروط 13 توں ٹھنڈی پکائی تے'), #449/#474 (Latin 'Cone'/'cone' -> 'مخروط'), #466 (typo 'tan تو بھورے' -> 'tan توں بھورے'), #497 (signal word 'انتباہ' -> 'خبردار')."
+    }
+  ]
+}

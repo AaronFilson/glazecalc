@@ -469,7 +469,7 @@
         "saved": "Saqlandi: tarkibida qoʻrgʻoshin bor materiallarni qoʻshish va taklif qilish mumkin."
       },
       "help": "Qoʻrgʻoshinni nafas bilan yutish yoki yutib yuborish zaharli boʻlib, u tanada toʻplanadi va qoʻrgʻoshinli sir uni oziq-ovqat va ichimliklarga chiqarishi mumkin; hech qanday hisob-kitob pishirilgan buyum shunday qilish-qilmasligini ayta olmaydi. Oʻchirilgan holatda ham tarkibida allaqachon qoʻrgʻoshin bor retseptlar avvalgidek ochilaveradi.",
-      "warning": "Qoʻrgʻoshindan faqat fritta koʻrinishida foydalaning, hech qachon xom qizil, oq yoki sariq qoʻrgʻoshin yoxud surik sifatida ishlatmang. Uni nam holda aralashtiring, hech qachon purkamang, respirator taqing va nam tozalang. Pishirilgan buyumning laboratoriya erib chiqish sinovidan oʻtgani tasdiqlanmaguncha qoʻrgʻoshinli sirlangan idishlarni oziq-ovqat va ichimliklardan uzoq tuting.",
+      "warning": "Qoʻrgʻoshindan faqat fritta koʻrinishida foydalaning, hech qachon xom qizil, oq yoki sariq qoʻrgʻoshin yoxud glet (litarg) sifatida ishlatmang. Uni nam holda aralashtiring, hech qachon purkamang, respirator taqing va nam tozalang. Pishirilgan buyumning laboratoriya erib chiqish sinovidan oʻtgani tasdiqlanmaguncha qoʻrgʻoshinli sirlangan idishlarni oziq-ovqat va ichimliklardan uzoq tuting.",
       "turnOn": "Qoʻrgʻoshinni yoqish",
       "keepOff": "Oʻchirib qoʻyish"
     },

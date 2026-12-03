@@ -1,0 +1,117 @@
+{
+  "language": "sd",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.aluminaLow#178",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "There is very little alumina here ({alumina}).",
+      "backTranslation": "Here too there is very little alumina ({alumina}).",
+      "translated": "هتي بہ ايلومينا تمام گهٽ آهي ({alumina})۔",
+      "proposedFix": "هتي ايلومينا تمام گهٽ آهي ({alumina})۔",
+      "rationale": "Extraneous Urdu-orthography 'بہ' (with U+06C1 ہ instead of Sindhi 'به' and no 'also' in English)."
+    },
+    {
+      "id": "i18n-json:recipe:checks.lowExpansionFrit#220",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Low-expansion frits are craze cures, used at about 5-10%. As the main frit the glaze may not melt fully at cone 06-02 and can look dull; where it does melt, it may shiver, throwing sharp flakes off rims.",
+      "backTranslation": "...are crack cures...",
+      "translated": "گهٽ پھيلاءُ وارا فرٽ ڪريڪ جو علاج آهن، جيڪي لڳ ڀڳ 5-10% تي استعمال ٿين ٿا۔ مکيه فرٽ طور گلیز شايد شنڪي 06-02 تي پوري طرح نه ڳرندو ۽ مدھم نظر اچي سگھي ٿو؛ جتي اهو ڳرندو آهي، اهو ڇِرڪي ۽ ڪنارن تان تکا ٽڪرا اڇلائي سگھي ٿو۔",
+      "proposedFix": "گهٽ پکيڙ وارا فرٽ باريڪ درار جا علاج آهن، لڳ ڀڳ 5-10% تي استعمال ٿين ٿا۔ بنيادي فرٽ طور گلیز شنڪي 06-02 تي پوري طرح نه ڳري سگھي ٿو ۽ ڌنڌلو نظر اچي سگھي ٿو؛ جتي اهو ڳري، اهو اُکڙي سگھي ٿو، ڪنارن تان تکا ٽڪرا اڇلائي۔",
+      "rationale": "Uses loanword 'ڪريڪ' instead of sd.md 2.5 glossary term 'باريڪ درار' (same in recipe#157)."
+    },
+    {
+      "id": "i18n-json:regions:the-law-gives-every-limit-in-sv74ap#535",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "The law gives every limit in milligrams per litre of the test solution, the shallow pieces'' too.",
+      "backTranslation": "The law gives every limit in milligrams per litre of the test solution, the shallow (Urdu: uthlan) pieces' too.",
+      "translated": "قانون هر حد ٽيسٽ محلول جي في ليٽر ملي گرام ۾ ڏئي ٿو، اُٿلن ٽڪرن جي به۔",
+      "proposedFix": "قانون هر حد ٽيسٽ محلول جي في ليٽر ملي گرام ۾ ڏئي ٿو، گهٽ اونهن ٽڪرن جي به۔",
+      "rationale": "Urduism 'اُٿلن' (from Urdu 'اُتھلا') instead of natural Sindhi 'گهٽ اونهن'."
+    },
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#817",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "## If something is swallowed {#if-something-is-swallowed}",
+      "backTranslation": "## If (Urdu: agar) something is swallowed",
+      "translated": "## اگر ڪا شيءِ نگلي وڃي {#if-something-is-swallowed}",
+      "proposedFix": "## جيڪڏهن ڪا شيءِ نگلي وڃي {#if-something-is-swallowed}",
+      "rationale": "Urdu 'اگر' in heading where the body uses Sindhi 'جيڪڏهن'."
+    },
+    {
+      "id": "guide:home-safety:most-dangerous#818",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "and there is no antidote.",
+      "backTranslation": "and there is no antidote (misspelled taryaāq).",
+      "translated": "۽ ان جو ڪو تریااق ناهي۔",
+      "proposedFix": "۽ ان جو ڪو ترياق ناهي۔",
+      "rationale": "Typo 'تریااق' (doubled alif + Farsi 'ی') -> 'ترياق'."
+    },
+    {
+      "id": "guide:safe-mixing:the-main-hazard#827",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "(µg, thousandths of a milligram)",
+      "backTranslation": "(µg, thousandth [Urdu: hazaarwaan] part of a milligram)",
+      "translated": "(µg، ملي گرام جو هزارواں حصو)",
+      "proposedFix": "(µg، ملي گرام جو هزارون حصو)",
+      "rationale": "Urdu ordinal 'هزارواں' instead of Sindhi 'هزارون'."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "\"a little carbon monoxide\" ... **combustible** material",
+      "backTranslation": "\"[typo: thoriyo] carbon monoxide\" ... **combustible** (untranslated) material",
+      "translated": "“ٿوريو ڪاربن مونو آڪسائيڊ” ... **combustible** (جيڪو ساڙي سگھجي ٿو) شيءِ",
+      "proposedFix": "“ٿورو ڪاربن مونو آڪسائيڊ” ... **ٻرندڙ** (جيڪا باهه پڪڙي سگھي ٿي) شيءِ",
+      "rationale": "Typo 'ٿوريو' -> 'ٿورو' and untranslated '**combustible**'."
+    },
+    {
+      "id": "guide:safe-mixing:official-guidance#836",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "are under Exposure limits, above.",
+      "backTranslation": "are under Exposure limits, above.",
+      "translated": "مٿي Exposure limits هيٺ آهن۔",
+      "proposedFix": "مٿي «نمائش جون حدون» هيٺ آهن۔",
+      "rationale": "Section cross-reference 'Exposure limits' left untranslated while the heading above is 'نمائش جون حدون'."
+    },
+    {
+      "id": "i18n-json:records:leadless-frit-glass-cas-65997-18-1jelw38#430",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Leadless frit (glass, CAS 65997-18-4) with about 6% barium oxide and 22% boron oxide bound in the glass. No SDS was found for this product. Some EU suppliers label boron-rich frits as toxic to reproduction (H360FD), so check the SDS that comes with the bag. Avoid breathing the dust.",
+      "backTranslation": "...Some EU suppliers label boron-rich frits as toxic to fertility (H360FD)...",
+      "translated": "سيسي کان پاڪ فرٽ (شيشو، CAS 65997-18-4) جنهن ۾ لڳ ڀڳ 6% بيريم آڪسائيڊ ۽ 22% بورون آڪسائيڊ شيشي ۾ بند آهن۔ هن پراڊڪٽ لاءِ ڪو SDS نه مليو۔ ڪجهه يورپي سپلائر بورون-ڀرپور فرٽ کي زرخيزي لاءِ زهريلو (H360FD) نشان لڳائين ٿا، تنهنڪري بيگ سان گڏ ايندڙ SDS چيڪ ڪريو۔ ڌوڙ ساھ ۾ نه کڻو۔",
+      "proposedFix": "سيسي کان پاڪ فرٽ (شيشو، CAS 65997-18-4) جنهن ۾ لڳ ڀڳ 6% بيريم آڪسائيڊ ۽ 22% بورون آڪسائيڊ شيشي ۾ بند آهن۔ هن پراڊڪٽ لاءِ ڪو SDS نه مليو۔ ڪجهه يورپي سپلائر بورون-ڀرپور فرٽ کي توليدي صحت لاءِ زهريلو (H360FD) نشان لڳائين ٿا، تنهنڪري بيگ سان گڏ ايندڙ SDS چيڪ ڪريو۔ ڌوڙ ساھ ۾ نه کڻو۔",
+      "rationale": "'زرخيزي لاءِ زهريلو' narrows 'toxic to reproduction (H360FD)' (which covers both fertility and the unborn child) to fertility only; 'توليدي صحت لاءِ زهريلو' is accurate."
+    },
+    {
+      "id": "i18n-json:records:wood-ash-is-caustic-and-so-1l63h70#438",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Wood ash is caustic, and so is the water it is washed in: wear gloves and eye protection, and avoid breathing the dust.",
+      "backTranslation": "Wood ash is caustic, and so is the water it is washed in (Urdu orthography 'بہ')...",
+      "translated": "ڪاٺ جو ايش ڪاسٽڪ آهي، ۽ اهو پاڻي جنهن ۾ اهو ڌوتو وڃي ٿو بہ: دستانا ۽ اکين جي حفاظت پائو، ۽ ڌوڙ ساھ ۾ نه کڻو۔",
+      "proposedFix": "ڪاٺ جو ايش ڪاسٽڪ آهي، ۽ اهو پاڻي جنهن ۾ اهو ڌوتو وڃي ٿو به: دستانا ۽ اکين جي حفاظت پائو، ۽ ڌوڙ ساھ ۾ نه کڻو۔",
+      "rationale": "Urdu orthography 'بہ' (U+06C1) -> Sindhi 'به' (U+06BE/U+0647 per Sindhi convention). Also note minor untranslated English words/Urduisms in records/sd.json: #343 ('good لچڪ' -> 'سٺي لچڪ'), #391/#393/#394/#396/#404/#418/#420/#422-#425/#429 (untranslated 'Expansion'), #441 ('بھٽيءَ' -> 'ڀٽيءَ'), #443 ('ڪون 13 کان هيٺ' -> 'شنڪي 13 کان وڌيڪ ٿڌي پچاءُ تي'), #445/#446 (Urdu 'راکھ' -> 'رک'/'ايش'), #449/#474 (Latin 'Cone'/'cone' -> 'شنڪو')."
+    }
+  ]
+}

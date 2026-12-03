@@ -1,0 +1,84 @@
+{
+  "language": "kk",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:account:secondStep.leadRecovery#2",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Enter one of the recovery codes you saved when you turned on two-step sign-in. Each code works once.",
+      "backTranslation": "Enter one of the recovery codes you saved when you turned on two-step sign-in. Each code works only once (assimilation typo: бір рет ғана).",
+      "translated": "Екі сатылы кіруді қосқан кезде сақтаған қалпына келтіру кодтарының бірін енгізіңіз. Әр код бір рет ғана жұмыс істейді.",
+      "proposedFix": "Екі сатылы кіруді қосқан кезде сақтаған қалпына келтіру кодтарының бірін енгізіңіз. Әр код бір рет қана жұмыс істейді.",
+      "rationale": "Voiceless consonant assimilation: after voiceless \"т\" in \"бір рет\", particle must be \"қана\", not \"ғана\" (same in mail CONFIRM_CHANGE/RESET/VERIFY)."
+    },
+    {
+      "id": "i18n-json:recipe:checks.zincLowFire#200",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Below about cone 03, zinc ({zinc}) does little melting. It may crawl or pinhole and give a matte or crystal surface; calcined zinc crawls less.",
+      "backTranslation": "Below about cone 03, zinc ({zinc}) does little melting...",
+      "translated": "Шамамен 03 конусынан төменде мырыш ({zinc}) аз балқытады. Ол жиырылу немесе ине ізіндей тесіктер тудырып, күңгірт не кристалды бет беруі мүмкін; кальцийленген мырыш азырақ жиырылады.",
+      "proposedFix": "Шамамен 03 конусынан салқынырақ күйдіруде мырыш ({zinc}) аз балқиды. Ол жиырылуы немесе тесікшеленуі және күңгірт немесе кристалды бет беруі мүмкін; кальцийленген мырыш азырақ жиырылады.",
+      "rationale": "Uses vertical direction \"төменде\" (\"below\") with leading-zero cone 03; kk.md prescribes temperature direction (\"салқынырақ\") for cones."
+    },
+    {
+      "id": "i18n-json:safety:national-poison-control-centre-military-medical-1m9imvm#806",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "National Poison Control Centre, Military Medical Academy (VMA)",
+      "backTranslation": "National Poison Control Centre, Military Medical Academy (VMA) (translated into Kazakh instead of kept verbatim).",
+      "translated": "Ұлттық улануды бақылау орталығы, Әскери-медициналық академия (VMA)",
+      "proposedFix": "National Poison Control Centre, Military Medical Academy (VMA)",
+      "rationale": "kk.md Section 3 keeps official foreign poison centre proper names verbatim for lookup consistency."
+    },
+    {
+      "id": "i18n-json:records:danger-contains-2-8-crystalline-silica-1ujj7v4#442",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Danger: contains 2–8% crystalline silica (quartz); avoid breathing dust.",
+      "backTranslation": "Danger: contains 2–8% crystalline silica (quartz); do not swallow/inhale dust (шаңды жұтпаңыз).",
+      "translated": "Қауіп: құрамында 2–8% кристалды кремнезём (кварц) бар; шаңды жұтпаңыз.",
+      "proposedFix": "Қауіпті: құрамында 2–8% кристалды кремнезём (кварц) бар; шаңымен тыныс алмаңыз.",
+      "rationale": "\"шаңды жұтпаңыз\" uses \"жұту\" (primary sense \"swallow\"); other SDS entries consistently use unambiguous \"шаңымен тыныс алмаңыз\" (\"avoid breathing dust\")."
+    },
+    {
+      "id": "i18n-json:records:danger-contains-20-30-crystalline-silica-yp6bt1#444",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Danger: contains 20–30% crystalline silica (quartz); avoid breathing dust.",
+      "backTranslation": "Danger: contains 20–30% crystalline silica (quartz); do not swallow/inhale dust (шаңды жұтпаңыз).",
+      "translated": "Қауіп: құрамында 20–30% кристалды кремнезём (кварц) бар; шаңды жұтпаңыз.",
+      "proposedFix": "Қауіпті: құрамында 20–30% кристалды кремнезём (кварц) бар; шаңымен тыныс алмаңыз.",
+      "rationale": "Prefer unambiguous \"шаңымен тыныс алмаңыз\" over \"шаңды жұтпаңыз\" to match the rest of records/kk.json."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "## Venting the kiln {#kiln}\n\n### What a firing gives off\n\nEvery firing releases fumes, even with plain clay. Water and carbon dioxide come off, with \"a little carbon monoxide\" from burning organic matter, and Dave Finkel",
+      "backTranslation": "...and a fire extinguisher at a distance of 25 ft (7.6 m) (slightly loses upper bound \"within\").",
+      "translated": "## Пешті желдету {#kiln}\n\n### Күйдіру кезінде не бөлінеді\n\nКез келген күйдіру {{en: firing}}, тіпті қарапайым саз болса да, түтін бөледі. Органикалық заттардың жануынан су мен көмірқышқыл газымен бірге «аз мөлшерде көмір",
+      "proposedFix": "Replace \"25 фут (7,6 m) қашықтықта\" with \"25 футтан (7,6 m) аспайтын қашықтықта\" and use glossary \"иіс газы (CO)\" / \"келетін таза ауа\".",
+      "rationale": "Slightly weakens \"within 25 ft\" to \"at 25 ft\" and uses non-glossary variants for make-up air and carbon monoxide."
+    },
+    {
+      "id": "guide:safe-mixing:safety-data-sheets#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "## Reading a safety data sheet {#safety-data-sheets}\n\nA **safety data sheet** (SDS; older ones say MSDS) is the supplier's document on a product's contents, hazards and handling. Every raw material and commercial glaze s",
+      "backTranslation": "...signal word (\"сигнал сөзі\")...",
+      "translated": "## Қауіпсіздік паспортын оқу {#safety-data-sheets}\n\n**Қауіпсіздік паспорты** (SDS; ескілерінде MSDS деп жазылады) — өнімнің құрамы, қауіптілігі және онымен жұмыс істеу тәртібі туралы жеткізушінің құжаты. Әрбір шикізат ма",
+      "proposedFix": "Use glossary term \"дабыл сөзі\" instead of \"сигнал сөзі\" per kk.md.",
+      "rationale": "Glossary consistency: kk.md specifies \"дабыл сөзі\" for GHS signal word."
+    }
+  ]
+}

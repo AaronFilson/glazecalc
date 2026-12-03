@@ -155,7 +155,7 @@
     "statesLabel": "{region} bölgəsində ştatlar tərəfindən müəyyən edilmiş hədlər",
     "statesCaption": "Bəzi ştatların tərkibində kvars olan toz üçün müəyyən etdiyi hədlər (Q tozdakı kvarsdır, %-lə). Bunları yalnız başqalarının dərc etdiyi surətlərdə oxuduğumuz üçün təsdiqlənməyib (yoxlanılıb: {date}).",
     "state": "Ştat",
-    "respirableDust": "Nəfəsalınan toz",
+    "respirableDust": "Nəfəs yollarına daxil olan toz",
     "totalDust": "Ümumi toz",
     "cutOff": "Oxuduğumuz surətdə kəsilib",
     "stateSetBy": "{area}: <link>{law}</link> ilə müəyyən edilib.",

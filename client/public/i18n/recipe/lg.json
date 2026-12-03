@@ -483,7 +483,7 @@
     "expansionFallsProbably": "Okukka wansi ennyo kusuubirwa okukola shivering, n’ebiwayi ebyogi okuva ku migo n’embalama.",
     "expansionFallsCan": "Okukka wansi ennyo kuyinza okukola shivering, n’ebiwayi ebyogi okuva ku migo n’embalama.",
     "expansionFallsTest": "Gigezese ku bbumba lyo.",
-    "manyMaterials": "Enkola eno erina {count, plural, one {ekikozesebwa ekikulu #} other {ebikozesebwa ebikulu #}}. Glaze ezisinga ezaafulumizibwa zirina 4 okutuuka ku 6, era ekitakka wansi wa 1 mu 25 ze zirina 8 oba okusingawo; buli kimu kikozesebwa kirala eky’okugula, okukuuma n’okupima.",
+    "manyMaterials": "Enkola eno erina {count, plural, one {ekikozesebwa ekikulu #} other {ebikozesebwa ebikulu #}}. Glaze ezisinga ezaafulumizibwa zirina 4 okutuuka ku 6, era wansi wa 1 mu 25 ze zirina 8 oba okusingawo; buli kimu kikozesebwa kirala eky’okugula, okukuuma n’okupima.",
     "smallAmount": "{name} eri {percent}% ey’ekitabule, {percent} g mu kugezesa kwa 100 g: gipime ku minzaani esoma {reads} g oba ekisingawo obulungi, oba ogireke bweru."
   },
   "swapReport": {
