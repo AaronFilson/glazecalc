@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Taip formula dengan nombor biasa, seperti {typed}: bilangannya ditunjukkan sebagai subskrip, {shown}. Untuk menyambung bahagian formula, seperti dalam {joined}, salin titik ini:",
+    "relatedTo": "Berkaitan dengan",
+    "notes": "Nota",
+    "loi": "Susut nyalaan (LOI), %",
+    "molecularWeight": "Berat molekul formula mentah (digunakan hanya jika LOI kosong)",
+    "formulaHeading": "Formula selepas dibakar",
+    "oxideSelection": "Oksida",
+    "noOxide": "tiada",
+    "addOxide": "Tambah oksida ke senarai",
+    "formulaIn": "Formula ini dalam",
+    "percent": "Peratus",
+    "molecular": "Molar (uniti)",
+    "amount": "jumlah",
+    "removeOxide": "Buang",
+    "removeOxideName": "Buang {oxide} daripada formula",
+    "save": "Simpan",
+    "elements": "Unsur",
+    "removeNote": "Resipi yang disimpan menyimpan salinannya sendiri, jadi ia tidak akan berubah.",
+    "saveFailed": "Ralat: permintaan ke pelayan gagal."
+  },
+  "material": {
+    "title": "Bahan",
+    "lead": "Bahan mentah anda sendiri, dimasukkan sebagai formula kimia atau analisis oksida.",
+    "newHeading": "Tambah bahan",
+    "name": "Nama",
+    "rawFormula": "Formula mentah",
+    "weightsNote": "Berat setara dan berat selepas dibakar dikira daripada formula dan LOI apabila anda menyimpan.",
+    "mineHeading": "Bahan saya",
+    "none": "Tiada lagi. Bahan yang anda tambah di bawah boleh dimasukkan ke dalam resipi anda, bersama bahan standard.",
+    "rawFormulaColumn": "Formula mentah",
+    "standardHeading": "Bahan standard",
+    "fetchFailed": "Berlaku ralat semasa mendapatkan maklumat bahan.",
+    "standardFetchFailed": "Berlaku ralat semasa mendapatkan maklumat bahan standard.",
+    "saved": "Berjaya. Bahan ditambah ke pangkalan data."
+  },
+  "additive": {
+    "title": "Bahan tambah dan pewarna",
+    "lead": "Pewarna dan pemlegap yang disukat sebagai tambahan atas resipi asas, seperti kobalt atau stanum oksida. Resipi boleh mengecualikannya daripada formula Seger atau mengiranya di dalamnya.",
+    "newHeading": "Tambah bahan tambah atau pewarna",
+    "name": "Nama",
+    "formulaAsSold": "Formula seperti yang dijual",
+    "noChemistry": "Ia tiada analisis oksida, seperti pewarna siap bakar komersial: kecualikan daripada formula Seger",
+    "firedNote": "Masukkan apa yang diberikannya kepada sepuh selepas dibakar: kobalt oksida hitam, {asSold}, menjadi {fired} dengan LOI {loi}%. Resipi kemudian boleh mengiranya dalam formula Seger.",
+    "mineHeading": "Bahan tambah dan pewarna saya",
+    "none": "Tiada lagi. Bahan tambah yang anda tambah di bawah boleh dimasukkan ke dalam resipi anda, bersama bahan standard.",
+    "standardHeading": "Bahan tambah standard",
+    "fetchFailed": "Berlaku ralat semasa mendapatkan maklumat bahan tambah.",
+    "standardFetchFailed": "Berlaku ralat semasa mendapatkan maklumat bahan tambah standard.",
+    "saved": "Berjaya. Bahan tambah ditambah ke pangkalan data."
+  }
+}
