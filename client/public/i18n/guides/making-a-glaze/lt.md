@@ -123,7 +123,7 @@ Derekas Au sveria į vieną dubenį atskiromis krūvelėmis, kad suklydus žalia
 
 ### Kiek vandens
 
-Šaltiniai nesutaria. Derekas Au pradeda tirštai, nuo 50 mL vandens 100 g miltelių, ir vėliau prideda daugiau. Potterycrafts vienai miltelių glazūrai nurodo 65 mL 100 g. UT Austin naudoja vienodas vandens ir miltelių mases, o kai Digitalfire į 20 kg vandens suberė 20 kg miltelių, išmatavo santykinį tankį{{en: specific gravity}} 1,46.
+Šaltiniai nesutaria. Derekas Au pradeda tirštai, nuo 50 mL vandens 100 g miltelių, ir vėliau prideda daugiau. Potterycrafts vienai miltelių glazūrai nurodo 65 mL 100 g. UT Austin naudoja vienodas vandens ir miltelių mases, o kai Digitalfire į 20 kg vandens subėrė 20 kg miltelių, išmatavo santykinį tankį{{en: specific gravity}} 1,46.
 
 Vandens pridėti greita, o pašalinti lėta, todėl pradėkite nuo mažai. Mūsų įvertis: pradėkite nuo **maždaug 70–80 mL 100 g** (700–800 mL kilogramui, arba apie 11–12 US fl oz svarui). Tokio tirštumo glazūrą išmirkykite, išmaišykite ir persijokite, tada po truputį pilkite vandens, kol santykinis tankis bus tinkamas. 1 mL vandens sveria 1 g, todėl jį galima pasverti. Jei įpylėte per daug, leiskite glazūrai nusistovėti, tada nuo viršaus nusiurbkite kempine ar nupilkite skaidrų vandenį.
 

@@ -68,7 +68,7 @@
     "lookupPlaceholder": "Cone 06, 6, 10 বা 1222 °C / 2232 °F",
     "lookupResultCone": "Cone {cone} ({band}):",
     "lookupRates": "ধীৰ {slow}, মধ্যম {medium}, দ্ৰুত {fast} (self-supporting)",
-    "lookupLarge": "Large-cone chart ({rate}): {temp}",
+    "lookupLarge": "ডাঙৰ cone তালিকা ({rate}): {temp}",
     "lookupNearest": "মধ্যম গতিত {temp} ৰ আটাইতকৈ ওচৰৰ Orton cones:",
     "lookupJump": "Chart ত cone {cone} চাওক",
     "lookupEmpty": "Chart ত \"{query}\" ৰ সৈতে মিলা কোনো Orton cone নাই. {minCone} ৰ পৰা {maxCone} লৈ এটা cone বা {minC} °C ৰ পৰা {maxC} °C ({minF} °F ৰ পৰা {maxF} °F) লৈ তাপমাত্ৰা চেষ্টা কৰক.",

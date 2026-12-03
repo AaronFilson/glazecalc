@@ -402,7 +402,7 @@
     "material": "Material",
     "amount": "amount",
     "share": "% of base",
-    "additives": "<b>Colorants and additives:</b> {list}"
+    "additives": "<b>Colorants আৰু additives:</b> {list}"
   },
   "lead": {
     "why": {

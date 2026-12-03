@@ -1,0 +1,30 @@
+# Curated ceramic, chemistry, safety, and app domain allowlist for fr.
+# One term per line. Loaded automatically by scripts/proof/spellcheck.mjs.
+alcalino
+antipoussière
+autodéclarée
+borocalcique
+Gjel
+glaçurée
+glaçurées
+Luçon
+microgrammes
+milligrammes
+moles
+Moles
+monomatière
+notifiants
+offline
+Orton
+osmosée
+passkeys
+plombo
+Seger
+sodocalcique
+Sukhothaï
+token
+tokens
+tressaillé
+tressaillées
+triaxiaux
+vitrifiants

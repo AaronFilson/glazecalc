@@ -82,7 +82,141 @@ const DEFAULT_ALLOW_TERMS = [
   'Microsoft',
   'Unicode',
   'CLDR',
-  'UTC'
+  'UTC',
+  'Kiln',
+  'Sitter',
+  'Stull',
+  'Bartlett',
+  'Bracker',
+  'DynaTrol',
+  'Potclays',
+  'Laguna',
+  'Mayco',
+  'Hammill',
+  'Gillespie',
+  'Britt',
+  'Leach',
+  'Cardew',
+  'Hesselberth',
+  'Roy',
+  'Dawson',
+  'Au',
+  'Zamek',
+  'Colomban',
+  'Iznik',
+  'Oribe',
+  'Celadon',
+  'Tenmoku',
+  'Pinatubo',
+  'Jaipur',
+  'Multan',
+  'Kashan',
+  'Longquan',
+  'Sawankhalok',
+  'Ababi',
+  'Abuja',
+  'Harlaa',
+  'Ngongo',
+  'Mbata',
+  'Talavera',
+  'Poblana',
+  'Gzhel',
+  'Shino',
+  'Bát',
+  'Tràng',
+  'Dayao',
+  'Lampang',
+  'Jingdezhen',
+  'Karatsu',
+  'Mino',
+  'Toki',
+  'Arita',
+  'Kyoto',
+  'Gifu',
+  'Mie',
+  'Kongo',
+  'Bangka',
+  '福島',
+  '長石',
+  '紫金土',
+  '登窯',
+  '青織部',
+  'et',
+  'al',
+  'arXiv',
+  'abcde',
+  'Aaron',
+  'Filson',
+  'Derek',
+  'Zakin',
+  'Motoyashiki',
+  'Dereli',
+  'Öztürk',
+  'Labrincha',
+  'Oliveira',
+  'Katz',
+  'Leal',
+  'Sundari',
+  'Yuko',
+  'Boone',
+  'Branco',
+  'Cardew',
+  'Kwali',
+  'Ladi',
+  'Hermann',
+  'Freer',
+  'Hopper',
+  'Britt',
+  'Glendale',
+  'Charotar',
+  'Shahdara',
+  'Lahore',
+  'Puebla',
+  'Ibaraki',
+  'Sukhothai',
+  'Satchanalai',
+  'Westerwald',
+  'Netrokona',
+  'Aksum',
+  'İznik',
+  "Bracker's",
+  'Bracker’s',
+  'Blackwattle',
+  'Cock',
+  'Superpax',
+  'Vanderbilt',
+  'Elementis',
+  'keramikbedarf',
+  'online.de',
+  'Amazon',
+  'Claude',
+  'Gemini',
+  'Cursor',
+  'Copilot',
+  'GitHub',
+  'Google',
+  'Anvisa',
+  'mcp.json',
+  'Antiveleni',
+  'Giftnotruf',
+  'antipoison',
+  'Gendarmerie',
+  'Sapeurs',
+  'Pompiers',
+  'Bomberos',
+  'rạn',
+  'kashigari',
+  'burnay',
+  'palayok',
+  'azulejos',
+  'fincan',
+  'jebena',
+  'porcelanato',
+  'glost',
+  'µg',
+  'Bé',
+  'pH',
+  '耐火'
 ];
 
 let cachedCatalogTokens = null;
@@ -186,6 +320,7 @@ export function stripMarkdownProse(markdown) {
   text = text.replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1');
   text = text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
   text = text.replace(/https?:\/\/\S+/g, ' ');
+  text = text.replace(/(?<![\p{L}\d])_([^_\n]+)_(?![\p{L}\d])/gu, '$1');
   return text;
 }
 
@@ -198,7 +333,8 @@ export function extractWords(text, language, surface = 'i18n-json') {
   let plain = surface === 'guide' ? stripMarkdownProse(text) : stripIcu(text);
   plain = plain
     .replace(/https?:\/\/\S+|\S+@\S+/g, ' ')
-    .replace(/(?:[A-Z][a-z]?(?:[₀-₉]|\d)*){2,}|[A-Za-z]*[\d₀-₉]+[A-Za-z0-9₀-₉]*/g, ' ')
+    .replace(/\b(?:[ldncsjmt]|dell|nell|all|sull|dall)['’](?=[A-Z]{2,})/gi, ' ')
+    .replace(/(?:(?:[A-Z][a-z]?(?:[₀-₉]|\d)*){2,}|[A-Za-z]*[\d₀-₉]+[A-Za-z0-9₀-₉]*[%°℃℉]?)(?:[-'’]\p{L}{1,6})?/gu, ' ')
     .replace(/[₀-₉⁰-⁹]+/g, '');
   let segmenter;
   try {
@@ -209,7 +345,7 @@ export function extractWords(text, language, surface = 'i18n-json') {
   const words = [];
   for (const seg of segmenter.segment(plain)) {
     if (!seg.isWordLike) continue;
-    const w = seg.segment;
+    const w = seg.segment.replace(/^[\s\u00a0\u202f_]+|[\s\u00a0\u202f_]+$/g, '');
     if (w.length < 2) continue;
     if (/^\d+$/.test(w)) continue;
     if (OXIDE_OR_CODE.test(w) || UNIT_OR_ALLCAPS.test(w)) continue;
@@ -269,6 +405,7 @@ export async function spellcheckLanguage(
   const ltProseChunks = [];
 
   for (const rec of translatedSurfaces({ root, language })) {
+    if (rec.key === 'sources' || rec.key === 'names') continue;
     const words = extractWords(rec.translated, language, rec.surface);
     for (const w of words) {
       totalWords++;

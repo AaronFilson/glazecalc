@@ -253,7 +253,7 @@
     "import": "আমদানি কৰক",
     "cancel": "আন এটা file বাছক",
     "importFailed": "আমদানি কাম কৰা নাই. একো আমদানি কৰা হোৱা নাই. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
-    "problemRow": "{kind, select, recipes {Recipe} materials {Material} additives {Additive} firing {Firing log} notes {Notebook entry} advice {Advice} other {Record}} {number} {title}: {reason}",
+    "problemRow": "{kind, select, recipes {Recipe} materials {উপকৰণ} additives {Additive} firing {Firing log} notes {Notebook entry} advice {পৰামৰ্শ} other {নথি}} {number} {title}: {reason}",
     "problemNotObject": "এটা record নহয়",
     "problemMissing": "{field} নাই",
     "problemInvalid": "{field} বৈধ নহয়",

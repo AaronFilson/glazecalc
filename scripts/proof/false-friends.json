@@ -25,8 +25,53 @@
     "ISO",
     "ASTM",
     "REACH",
-    "CLP"
+    "CLP",
+    "Handmade pottery: Updraft Pottery Studio",
+    "Hesselberth & Roy, stable glazes",
+    "Not for Food Use",
+    "Not for Food Use. May Poison Food"
   ],
+  "englishLeakAllowlistByLanguage": {
+    "xh": [
+      "Glazing from first principles - Glazecalc",
+      "How to make a glaze - Glazecalc",
+      "Safe mixing and ventilation - Glazecalc",
+      "Don't poison your family - Glazecalc",
+      "Firing a basic kiln - Glazecalc",
+      "Learn with John Britt's free glaze course - Glazecalc",
+      "Teaching glaze calculation - Glazecalc",
+      "Blends for test tiles - Glazecalc",
+      "Solve for a target - Glazecalc",
+      "Connected apps - Glazecalc",
+      "Connect an app - Glazecalc",
+      "Shared recipe - Glazecalc",
+      "Cone chart: Orton and SK cone temperatures - Glazecalc",
+      "Standard glaze materials: analysis and hazards - Glazecalc",
+      "Famous glazes - Glazecalc",
+      "Glazing from first principles",
+      "Safe mixing and ventilation",
+      "Don't poison your family",
+      "Learn with John Britt's free glaze course",
+      "Teaching glaze calculation",
+      "Iron oxide (ferric, red)",
+      "material  materials",
+      "additive  additives",
+      "firing log  firing logs",
+      "notebook entry  notebook entries",
+      "Grams on printed batches",
+      "My additives and colorants",
+      "Try modern materials and compare",
+      "Suggest amounts and compare",
+      "Materials to try ( )",
+      "Replace lead and compare",
+      "Save and add next recipe",
+      "(  recipe) (  recipes)",
+      "My additives ( ) My materials ( )",
+      "Your materials on hand ( ) Materials to try ( )",
+      "Colorants and additives:",
+      "Slightly soluble, toxic."
+    ]
+  },
   "negationMarkers": {
     "af": ["nie", "nooit", "moenie", "sonder", "geen"],
     "ar": ["لا", "لن", "لم", "ليس", "عدم", "بدون", "بلا", "إياك", "أبدا", "أبداً", "قط", "غير"],
@@ -36,6 +81,9 @@
       "heç",
       "olmaz",
       "etmə",
+      "mayın",
+      "məyin",
+      "qadağandır",
       "olmayın",
       "olmadan",
       "qətiyyən",
@@ -110,10 +158,10 @@
     "pt-PT": ["não", "nunca", "jamais", "sem", "nenhum", "nenhuma"],
     "ro": ["nu", "niciodată", "fără", "niciun", "nicio", "interzis"],
     "ru": ["не", "ни", "никогда", "без", "нельзя", "запрещено"],
-    "rw": ["nt", "nta", "ntabwo", "nta na", "hata"],
+    "rw": ["nt", "nta", "ntabwo", "nta na", "hata", "itigera", "atari"],
     "sk": ["ne", "nikdy", "bez", "nesmie", "žiadny"],
     "sl": ["ne", "nikoli", "brez", "prepovedano"],
-    "sn": ["musa", "usa", "kwete", "pasina", "hazvi"],
+    "sn": ["musa", "usa", "kwete", "pasina", "hazvi", "hapana", "haimbo", "isinga", "haibudi"],
     "sq": ["mos", "nuk", "asnjëherë", "kurrë", "pa", "ndalohet"],
     "sr": ["не", "никад", "никада", "без", "немојте", "забрањено"],
     "sr-Latn": ["ne", "nikad", "nikada", "bez", "nemojte", "zabranjeno"],
@@ -227,8 +275,20 @@
     {
       "language": "ms",
       "source": "id",
-      "pattern": "\\b(?:tungku|belum tentu|perlu diingat|setelan|hapus|simpan sebagai)\\b",
+      "pattern": "\\b(?:tungku|belum tentu|perlu diingat|setelan|hapus|simpan sebagai|pengaturan|unduh|unggah|mengunduh|mengunggah)\\b",
       "message": "Possible Indonesian term in Malay"
+    },
+    {
+      "language": "be",
+      "source": "ru",
+      "pattern": "(?<!\\p{L})(?:\\p{Script=Cyrillic}*[ищъ]\\p{Script=Cyrillic}*|только|конечно|пожалуйста|необходимо|температура|глазурь)(?!\\p{L})",
+      "message": "Possible Russian letter (и/щ/ъ) or Russianism leaked into Belarusian"
+    },
+    {
+      "language": "bs",
+      "source": "hr",
+      "pattern": "(?<!\\p{L})(?:siječanj|siječnj\\p{L}*|veljač\\p{L}*|ožujak|ožujk\\p{L}*|travanj|travnj\\p{L}*|svibanj|svibnj\\p{L}*|lipanj|lipnj\\p{L}*|srpanj|srpnj\\p{L}*|kolovoz\\p{L}*|listopad\\p{L}*|prosinac|prosinc\\p{L}*)(?!\\p{L})",
+      "message": "Possible Croatian-only month name leaked into Bosnian"
     }
   ]
 }

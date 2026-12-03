@@ -217,7 +217,7 @@ Domáce testy sú sporné. Podľa FDA môžu domáce sady so stieracími tampón
 - Kyslé jedlá ani nápoje (citrusy, paradajky, ocot, ovocné šťavy, víno) neuchovávajte v nádobách s glazúrou, ktorú ste nedali otestovať.
 - Kusy s trhlinkami nepoužívajte na jedlo.
 - Skúšobné doštičky{{en: test tiles}} a pokusy zostávajú v dielni, nikdy nie v kuchyni, v debničke s hračkami ani v miske zvieraťa.
-- Dávajte pozor aj na inú keramiku. FDA radí opatrnosť pri ručne robených alebo primitívne vyzerajúcich kusoch, starožitnostiach, poškodených alebo opotrebovaných kusoch, úlovkoch z bleších trhov a pri jasne oranžovom, červenom alebo žltom dekore.
+- Dávajte pozor aj na inú keramiku. FDA radí opatrnosť pri ručne robených alebo primitívne vyzerajúcich kusoch, starožitnostiach, poškodených alebo opotrebovaných kusoch, úlovkoch z blších trhov a pri jasne oranžovom, červenom alebo žltom dekore.
 - Ak dieťa používalo keramiku, o ktorej teraz pochybujete, FDA radí poradiť sa s lekárom o meraní hladiny olova v krvi.
 
 Viac o tom, ako sa glazúry tavia, prečo sa z niektorých kovy vylúhujú a čo znamenajú limity, nájdete v návode [Glazovanie od základov](/guides/glazing-basics).

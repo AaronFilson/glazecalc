@@ -86,7 +86,7 @@
   "density": {
     "sg": "SG {value}",
     "baume": "{value} °Bé ({sg})",
-    "pint": "{value} oz per imperial pint ({sg})"
+    "pint": "{value} oz প্ৰতি imperial pint ({sg})"
   },
   "shops": {
     "shopsIn": "দোকান ইয়াত:",

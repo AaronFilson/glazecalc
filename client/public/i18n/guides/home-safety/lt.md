@@ -57,7 +57,7 @@ Label: Tirpios žaliavos
 
 **Dažikliai** – tai metalų oksidai ir keramikos pigmentai{{en: stains}}, suteikiantys glazūrai spalvą: varis, kobaltas, chromas, manganas, nikelis, kadmio-seleno pigmentai ir kiti. Vieno universiteto keramikos saugos puslapyje švinas, kadmis, kobaltas ir chromas įvardijami tarp ypač pavojingų glazūros sudedamųjų dalių. Neradome patikimų dozių duomenų nė apie vieną dažiklį, todėl skambinkite dėl bet kokio kiekio. Kibire sumaišytoje glazūroje yra tos pačios žaliavos kaip ir maišuose, iš kurių ji pagaminta, tik šlapios.
 
-Pagrindinis švino pavojus kitoks: ne vienas šaukštas, o nedideli dulkių kiekiai, prarijami savaites ar mėnesius, be jokių įspėjamųjų ženklų (žr. skyrių „Švinas ir vaikai“ toliau).
+Pagrindinis švino pavojus kitoks: ne vienas šaukštas, o nedideli dulkių kiekiai, praryjami savaites ar mėnesius, be jokių įspėjamųjų ženklų (žr. skyrių „Švinas ir vaikai“ toliau).
 
 ## Žaliavų laikymas namuose {#storing-materials}
 

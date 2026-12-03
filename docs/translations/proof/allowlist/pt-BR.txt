@@ -1,0 +1,17 @@
+# Curated ceramic, chemistry, safety, and app domain allowlist for pt-BR.
+# One term per line. Loaded automatically by scripts/proof/spellcheck.mjs.
+apps
+Apps
+autossuportados
+bissilicato
+borossilicato
+celadons
+craquelado
+craquelamento
+Daca
+passkeys
+Passkeys
+ptolemaica
+subqueimado
+token
+tokens

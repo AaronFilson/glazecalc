@@ -68,7 +68,7 @@
     "lookupPlaceholder": "Cone 06, 6, 10 o 1222 °C / 2232 °F",
     "lookupResultCone": "Cone {cone} ({band}):",
     "lookupRates": "Mabagal {slow}, katamtaman {medium}, mabilis {fast} (self-supporting)",
-    "lookupLarge": "Large-cone chart ({rate}): {temp}",
+    "lookupLarge": "Talahanayan ng malalaking cone ({rate}): {temp}",
     "lookupNearest": "Pinakamalapit na Orton cones sa {temp} sa katamtamang bilis:",
     "lookupJump": "Tingnan ang cone {cone} sa chart",
     "lookupEmpty": "Walang Orton cone sa chart ang tumutugma sa \"{query}\". Subukan ang cone mula {minCone} hanggang {maxCone} o temperaturang mula {minC} °C hanggang {maxC} °C ({minF} °F hanggang {maxF} °F).",

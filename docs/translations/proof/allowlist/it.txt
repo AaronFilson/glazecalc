@@ -1,0 +1,28 @@
+# Curated ceramic, chemistry, safety, and app domain allowlist for it.
+# One term per line. Loaded automatically by scripts/proof/spellcheck.mjs.
+all’app
+antipolvere
+antisedimentante
+apiombica
+Apiombica
+app
+App
+biscottature
+boracica
+borosilicatica
+colaggio
+dell’app
+dicromato
+Dicromato
+faïence
+l’app
+L’app
+offline
+piombica
+semimaschere
+token
+tokens
+triassiali
+tridimite
+un’app
+Un’app

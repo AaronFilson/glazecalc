@@ -150,7 +150,7 @@ Bíonn an t-uisce difriúil freisin, agus tugann Digitalfire faoi deara go n-ath
 
 ### Criathrú
 
-Is éard is **criathar**{{en: sieve}} ann ná scáileán mogallra i bhfráma. Nuair a bhrúitear glónra tríd le scuab, briseann sé cnapáin a fhágann an meascadh agus coinníonn sé siar cáithníní a thiocfadh amach mar spotaí dorcha sa bhácáil. Dá airde uimhir an **mesh**{{en: mesh}}, is ea is míne an scáileán: tá mogaill thart ar 0.18 mm i 80 mesh, agus thart ar 0.15 mm i 100 mesh.
+Is éard is **criathar**{{en: sieve}} ann ná scáileán mogalra i bhfráma. Nuair a bhrúitear glónra tríd le scuab, briseann sé cnapáin a fhágann an meascadh agus coinníonn sé siar cáithníní a thiocfadh amach mar spotaí dorcha sa bhácáil. Dá airde uimhir an **mesh**{{en: mesh}}, is ea is míne an scáileán: tá mogaill thart ar 0.18 mm i 80 mesh, agus thart ar 0.15 mm i 100 mesh.
 
 Molann na foinsí mesh éagsúla. Criathraíonn Zakin faoi dhó trí 50 nó 80 mesh. Úsáideann Derek Au 120 mesh d’fhormhór na nglónraí, go háirithe iad siúd ina bhfuil cóbalt nó iarann: d’fhág trí chur trí 80 mesh spotaí iarainn fós i gceileadón amháin, agus leigheas cur amháin trí 120 mesh é. Coinníonn sé 60 go 80 mesh do ghlónraí luaithe agus do ghlónraí eile ina bhfuil ábhair gharbha. Molann Potterycrafts, sa Ríocht Aontaithe, 60 go 80 mesh. Rogha shábháilte réamhshocraithe:
 

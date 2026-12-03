@@ -221,7 +221,7 @@
     "kinds": {
       "recipes": "{count, plural, one {# recipe} other {# mareko}}",
       "materials": "{count, plural, one {# chinhu} other {# zvinhu}}",
-      "additives": "{count, plural, one {# additive} other {# additives}}",
+      "additives": "{count, plural, one {# additive inowedzerwa} other {# ma-additive anowedzerwa}}",
       "firing": "{count, plural, one {# bhuku rekupisa} other {# mabhuku ekupisa}}",
       "notes": "{count, plural, one {# chinyorwa chenotebhuku} other {# zvinyorwa zvenotebhuku}}",
       "advice": "{count, plural, one {# zano} other {# mazano}}"
@@ -461,7 +461,7 @@
     "lead": {
       "legend": "Lead",
       "off": {
-        "label": "Off: hapana lead inowedzerwa mureciipe kana kuratidzwa",
+        "label": "Off: hapana lead inowedzerwa murecipe kana kuratidzwa",
         "saved": "Yachengetwa: lead haimbowedzerwi murecipe kana kurayirwa."
       },
       "on": {

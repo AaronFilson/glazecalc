@@ -194,6 +194,51 @@ describe('4-tier translation proofing system', () => {
       expect(res.englishLeaks).to.have.length(1);
       expect(res.negationWarnings).to.have.length(1);
     });
+
+    it('avoids Danish cognate false positives, checks Round 19 contamination (ms/be/bs), and recognizes Azerbaijani negative imperatives', () => {
+      mkdirSync(path.join(tmp, 'client', 'public', 'i18n', 'records'), { recursive: true });
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'en.json'),
+        JSON.stringify({
+          daCheck: 'A glaze with more than 15% clay should not need bentonite over 1% of the dry weight.',
+          msCheck: 'Download your settings and upload them back.',
+          beCheck: 'Save your glaze firing temperature settings.',
+          bsCheck: 'Updated on January 14 and October 10.'
+        })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'da.json'),
+        JSON.stringify({
+          daCheck: 'En glasur med mere end 15 % ler bør ikke have brug for bentonit ud over 1 % af den tørre vægt.'
+        })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'ms.json'),
+        JSON.stringify({ msCheck: 'Muat turun pengaturan dan unggah semula.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'be.json'),
+        JSON.stringify({ beCheck: 'Захавайце налады, только без памылак і тэмпературы или глазурь.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'bs.json'),
+        JSON.stringify({ bsCheck: 'Ažurirano 14. siječnja i 10. listopada.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'records', 'en.json'),
+        JSON.stringify({ 'do-not-breathe-dust-1': 'Do not breathe the dust; do not ingest.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'records', 'az.json'),
+        JSON.stringify({ 'do-not-breathe-dust-1': 'Tozunu nəfəsə çəkməyin; udmayın.' })
+      );
+
+      expect(auditLanguage('da', { root: tmp }).englishLeaks).to.eql([]);
+      expect(auditLanguage('ms', { root: tmp }).contamination).to.have.length(1);
+      expect(auditLanguage('be', { root: tmp }).contamination).to.have.length(1);
+      expect(auditLanguage('bs', { root: tmp }).contamination).to.have.length(1);
+      expect(auditLanguage('az', { root: tmp }).negationWarnings).to.eql([]);
+    });
   });
 
   describe('Tier 3 semantic bundles and Tier 4 ledger/review packets', () => {

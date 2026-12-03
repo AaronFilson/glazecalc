@@ -9,8 +9,8 @@ Gĩtũmba gĩkĩ nĩ kĩa mũndũ o wothe ũrutanaga ũtari wa glaze: thukuru, k
 
 Mũtaratara wa ikinyĩro ũrũmagĩrĩra gĩkundi gĩa gũthoma kĩcabĩtwo: 陶磁器釉薬技術研究会 (gĩkundi gĩa gũthoma kĩa glaze ya rĩũmba) kĩa Ibaraki Prefectural Industrial Technology Center bũrũri-inĩ wa Japan, kĩrĩa gĩatwarire ikinyĩro ithathatũ kũrĩ ombi a nyũngũ 12 ethĩ mwaka-inĩ wa 2015 na gĩkĩciriboti riboti-inĩ yakĩo ya ũtuĩria. Gĩthomo kĩayo gĩa kũrũmĩrĩra cukuru-inĩ ya Kasama ya ũũmbi wa rĩũmba kĩigire mawĩra matatũ ma tũmatũrũ ma glaze 42, 90 na 78, o kĩmwe gĩcinĩtwo oxidation-inĩ na reduction-inĩ. **Glazecalc ndĩhutanĩtie na kĩbaũ kĩu kana cukuru ĩyo.** Tũrũmagĩrĩra mũtaratara wa mũbango wao ũcabĩtwo, na tũkaũgweta haha thĩ; mandĩko, ngerekano na maratathi ma wĩra haha nĩ maitũ. Mathomo mabũrũri-inĩ mangĩ marutanaga makinya o macio mũtaratara-inĩ ũrĩa ũrĩ hakuhĩ o ũcio: SCT305 ya Bilecik Şeyh Edebali University bũrũri-inĩ wa Turkey, ART 195 ya Glendale Community College bũrũri-inĩ wa US, mũbango wa Rhineland-Palatinate wa mathukuru ma rĩũmba bũrũri-inĩ wa Germany, na ibuku rĩa 2006 rĩa 李堅萍 rĩa arutani bũrũri-inĩ wa Taiwan.
 
-Table: The six sessions
-Label: The six sessions
+Table: Iikaro ithathatũ
+Label: Iikaro ithathatũ
 
 | Gĩikaro | Kĩũria                                           | Thĩinĩ wa Glazecalc                    |
 | ------- | ------------------------------------------------ | -------------------------------------- |
@@ -52,8 +52,8 @@ Label: The six sessions
 
 Ũthuthuria wa o kĩndũ, kuuma kĩhĩngĩro-inĩ kĩa Glazecalc, ũheanaga okside iria gĩtigaga thutha wa gũcina. Kũũrwo nĩ ũritũ gũcina-inĩ (LOI) nĩ kĩrĩa gĩcinagwo gĩgathira.
 
-Table: Four materials and what they bring (percent by weight, from the library)
-Label: Four materials
+Table: Indo inya na kĩrĩa irehaga (gĩcunjĩ kĩa igana kũringana na ũritũ, kuuma thĩinĩ wa library)
+Label: Indo inya
 
 | Kĩndũ               | SiO₂ | Al₂O₃ |   K₂O | Na₂O |   CaO |   LOI | Wĩra wakĩo                                     |
 | ------------------- | ---: | ----: | ----: | ---: | ----: | ----: | ---------------------------------------------- |
@@ -74,8 +74,8 @@ Feldspar yo nyene ĩhungũkaga harĩ SK 8 ĩgatuĩka gĩcicio kĩrũmũ; whiting
 
 ### Karatathi ka wĩra
 
-Table: Worksheet 1: what each material brings
-Label: Worksheet 1
+Table: Karatathi ka wĩra 1: kĩrĩa o kĩndũ kĩrehaga
+Label: Karatathi ka wĩra 1
 
 | Kĩndũ    | Okside iria kĩrehaga | Mũthondeki wa gĩcicio, flux kana mũrũmia? | LOI (%) |
 | -------- | -------------------- | ----------------------------------------- | ------- |
@@ -105,8 +105,8 @@ Label: Worksheet 1
 
 ### Ngerekano ĩrutĩtwo wĩra
 
-Table: Atomic weights used here (g/mol)
-Label: Atomic weights
+Table: Ũritũ wa atomũ ũrĩa ũhũthĩrĩtwo haha (g/mol)
+Label: Ũritũ wa atomũ
 
 | Kĩndũ     | Rũũri | Ũritũ wa atomu |
 | --------- | ----- | -------------: |
@@ -132,8 +132,8 @@ Mũbango ũtaraga atomu. SiO₂ nĩ silicon ĩmwe na oxygen igĩrĩ, kwoguo mole
 
 ### Karatathi ka wĩra
 
-Table: Worksheet 2: molar mass and moles
-Label: Worksheet 2
+Table: Karatathi ka wĩra 2: molar mass na moles
+Label: Karatathi ka wĩra 2
 
 | Okside kana kĩndũ | Mũbango | Ũritũ wa mole (g/mol) | Giramu | Moles |
 | ----------------- | ------- | --------------------- | ------ | ----- |
@@ -168,8 +168,8 @@ Label: Worksheet 2
 
 Glaze ya gĩikaro gĩa 4, 福島長石 45, whiting 20, kaolin 10 na silica 25, ĩrĩ na unity formula ĩno (namba cia Glazecalc, ikuhanĩrĩirio):
 
-Table: A unity formula in its three columns
-Label: A unity formula
+Table: Unity formula thĩinĩ wa mĩhari yayo ĩtatũ
+Label: Unity formula
 
 | Fluxes (RO, R₂O) | Mũrũmia (R₂O₃) | Mũthondeki wa gĩcicio (RO₂) |
 | ---------------- | -------------- | --------------------------- |
@@ -195,8 +195,8 @@ Nĩguo wĩkĩre rangi glaze ĩhaarĩirio ĩrĩa ũtoĩ mũbango wayo, Glazecalc 
 
 ### Karatathi ka wĩra
 
-Table: Worksheet 3: a colorant in a ready-made glaze
-Label: Worksheet 3
+Table: Karatathi ka wĩra 3: colorant thĩinĩ wa glaze ĩrĩkĩte
+Label: Karatathi ka wĩra 3
 
 | Gatũrũ | Rangi (g kwa o 100 g) | Oxidation: ũrĩa gĩroneka | Reduction: ũrĩa gĩroneka |
 | ------ | --------------------- | ------------------------ | ------------------------ |
@@ -226,8 +226,8 @@ Label: Worksheet 3
 
 Mũbango: 福島長石 45, whiting 20, EPK kaolin 10, silica 25. Oya o gĩthimi ta giramu. Kũrĩ o kĩndũ, giramu × gĩcunjĩ kĩa igana kĩa okside ÷ 100 ÷ ũritũ wayo wa mole kũheanaga moles ciayo. Metha ĩheanaga okside iria nene; Glazecalc ĩtaraga tũcunjĩ tũnini o na tuo (iron na titanium ya kaolin, magnesium ya feldspar).
 
-Table: Moles of each oxide in the batch (100 g)
-Label: Moles in the batch
+Table: Moles cia o oxide thĩinĩ wa batch (100 g)
+Label: Moles thĩinĩ wa batch
 
 | Kĩndũ    | Giramu |    K₂O |   Na₂O |    CaO |  Al₂O₃ |   SiO₂ |
 | -------- | -----: | -----: | -----: | -----: | -----: | -----: |
@@ -253,8 +253,8 @@ Fluxes cionganĩtie ikinyaga 0.0518 + 0.0275 + 0.2041 + 0.0014 (magnesia) = 0.28
 
 ### Karatathi ka wĩra
 
-Table: Worksheet 4: recipe to unity formula
-Label: Worksheet 4
+Table: Karatathi ka wĩra 4: mũbango nginya unity formula
+Label: Karatathi ka wĩra 4
 
 | Kĩndũ    | Giramu | K₂O | Na₂O | CaO | Al₂O₃ | SiO₂ |
 | -------- | ------ | --- | ---- | --- | ----- | ---- |
@@ -302,8 +302,8 @@ Mũtukanio nĩ 378.9 g. Ta gĩcunjĩ kĩa igana: 福島長石 45.2, whiting 18.1
 
 ### Karatathi ka wĩra
 
-Table: Worksheet 5: target to recipe
-Label: Worksheet 5
+Table: Karatathi ka wĩra 5: mũoroto nginya mũbango
+Label: Karatathi ka wĩra 5
 
 | Ikinya | Kĩndũ | Kũrĩ okside ĩrĩkũ | Moles ibatarĩkaga | Giramu | O na ĩrehaga |
 | ------ | ----- | ----------------- | ----------------- | ------ | ------------ |
@@ -339,8 +339,8 @@ Label: Worksheet 5
 - **Kũnyiha (shrinkage)**: (ũraihu wandĩkĩtwo − ũraihu ũcinĩtwo) ÷ ũraihu wandĩkĩtwo × 100. Marũũri marĩ 100 mm ngũrani marĩa mathimaga 88 mm thutha wa gũcina: kũnyiha kwa 12%.
 - **Kũnyua maĩ**: (ũritũ thutha wa kũrikio − ũritũ mũũmũ) ÷ ũritũ mũũmũ × 100. Mũtĩ ũcinĩtwo wa 50.0 g ũrĩa ũritũhaga 50.6 g thutha wa kũrikio: 1.2%.
 
-Table: Defects, causes and a first fix in the unity formula
-Label: Defects
+Table: Mahĩtia, itũmi na ũrũngi wa mbere thĩinĩ wa unity formula
+Label: Mahĩtia
 
 | Thĩna               | Gĩtũmi kĩa o mũthenya                                       | Kĩhonia kĩa mbere gĩa kũgeria                                 |
 | ------------------- | ----------------------------------------------------------- | ------------------------------------------------------------- |
@@ -361,8 +361,8 @@ Label: Defects
 
 ### Karatathi ka wĩra
 
-Table: Worksheet 6: the clay body
-Label: Worksheet 6
+Table: Karatathi ka wĩra 6: rĩũmba rĩa kĩndũ
+Label: Karatathi ka wĩra 6
 
 | Mũtĩ | Ũraihu wandĩkĩtwo (mm) | Ũraihu ũcinĩtwo (mm) | Kũnyiha (%) | Ũritũ mũũmũ (g) | Ũritũ mũrikie (g) | Kũnyua (%) |
 | ---- | ---------------------- | -------------------- | ----------- | --------------- | ----------------- | ---------- |
@@ -381,8 +381,8 @@ Label: Worksheet 6
 
 Itatu igĩrĩ cia tũmatũrũ 21, kuuma mũbango-inĩ wa Mĩtukanio na mĩhari 6: gatũrũ 1 igũrũ (feldspar), mũhari wa thĩ kuuma whiting (ũmotho) nginya silica (ũrĩo). Gĩtatu gĩa II nĩ gĩtatu kĩa I kĩrĩ na 1 g ya red iron oxide igũrũ rĩa o 100 g, ĩrĩa ĩgarũrũkaga yerekeire celadon (青磁) reduction-inĩ. Icinĩtwo oxidation-inĩ na reduction-inĩ, ũguo nĩ tũmatũrũ 84. Ithimi nĩ giramu kwa o 100 g.
 
-Table: Triaxial map: 福島長石, whiting and silica, with 10 kaolin in each tile
-Label: Triaxial map
+Table: Mabu ya triaxial: 福島長石, whiting na silica, hamwe na kaolin 10 thĩinĩ wa o kagara
+Label: Mabu ya triaxial
 
 | Gatũrũ (I) | Gatũrũ (II) | 福島長石 | Whiting | Silica | Kaolin | I ox | I red | II ox | II red |
 | ---------- | ----------- | -------: | ------: | -----: | -----: | ---- | ----- | ----- | ------ |
@@ -412,8 +412,8 @@ Label: Triaxial map
 
 O gatũrũ karĩ na fluxes o imwe, 0.2 KNaO na 0.8 CaO, kuuma 福島長石 na whiting. Alumina yambataga gũikũrũka mũbango-inĩ wa mĩhari, na silica yambataga kũgerera thĩ. Mĩbango yarutĩtwo wĩra na njĩra ya gĩikaro gĩa 5; unity formula ya Glazecalc ya o kĩmwe yũkaga thĩinĩ wa 0.01 ya alumina yayo na 0.06 ya silica yayo. Ikĩra rũũri igũrũ rĩa o gatũrũ kabandi-inĩ ka silica mũgarũ na alumina, na ũcore icunjĩ ciaku mwene: matte, kũgenga, ĩtacinĩtwo wega, gũtherera.
 
-Table: Seger grid: 0.2 KNaO, 0.8 CaO, percent by weight
-Label: Seger grid
+Table: Grĩdĩ ya Seger: 0.2 KNaO, 0.8 CaO, gĩcunjĩ kĩa igana kũringana na ũritũ
+Label: Grĩdĩ ya Seger
 
 | Gatũrũ | Al₂O₃ | SiO₂ | 福島長石 | Whiting | Kaolin | Silica | Oxidation | Reduction |
 | ------ | ----: | ---: | -------: | ------: | -----: | -----: | --------- | --------- |

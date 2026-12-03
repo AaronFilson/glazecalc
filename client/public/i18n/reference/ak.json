@@ -68,7 +68,7 @@
     "lookupPlaceholder": "Cone 06, 6, 10 anaa 1222 °C / 2232 °F",
     "lookupResultCone": "Cone {cone} ({band}):",
     "lookupRates": "Brɛoo {slow}, mfimfini {medium}, ntɛmntɛm {fast} (self-supporting)",
-    "lookupLarge": "Large-cone chart ({rate}): {temp}",
+    "lookupLarge": "Cone akɛseɛ krataa ({rate}): {temp}",
     "lookupNearest": "Orton cones a ɛbɛn {temp} wɔ mfimfini ahoɔherɛ so:",
     "lookupJump": "Hwɛ cone {cone} wɔ chart no mu",
     "lookupEmpty": "Orton cone biara nni chart no mu a ɛne \"{query}\" hyia. Sɔ cone firi {minCone} kɔsi {maxCone} anaa ɔhyew firi {minC} °C kɔsi {maxC} °C ({minF} °F kɔsi {maxF} °F) hwɛ.",

@@ -1,0 +1,27 @@
+# Curated ceramic, chemistry, safety, and app domain allowlist for ca.
+# One term per line. Loaded automatically by scripts/proof/spellcheck.mjs.
+autodescrita
+autofiltrants
+Bangla
+borosilicatada
+calcoalcalí
+celadons
+celadont
+craquelats
+Desh
+faiença
+feldespàtic
+feldespàtica
+Gjel
+hectorita
+mirilla
+mirilles
+opacificada
+opacificant
+opacificants
+opacificat
+opacificats
+Pennsilvània
+sobrestima
+sodo
+wollastonita

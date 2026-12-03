@@ -150,7 +150,7 @@ L’aigua també varia, i Digitalfire assenyala que canvia el comportament d’u
 
 ### Tamisat
 
-Un **tamís** és una tela metàl·lica muntada en un marc. Empenyer l’esmalt a través seu amb una brotxa desfà els grumolls que deixa la barreja i reté partícules que sortirien com a punts en la cocció. Com més alt és el número de **malla** ({{en: mesh}}), més fina és la tela: la malla 80 té obertures d’uns 0,18 mm, i la malla 100 d’uns 0,15 mm.
+Un **tamís** és una tela metàl·lica muntada en un marc. Empènyer l’esmalt a través seu amb una brotxa desfà els grumolls que deixa la barreja i reté partícules que sortirien com a punts en la cocció. Com més alt és el número de **malla** ({{en: mesh}}), més fina és la tela: la malla 80 té obertures d’uns 0,18 mm, i la malla 100 d’uns 0,15 mm.
 
 Les fonts recomanen malles diferents. Zakin tamisa dues vegades per malla 50 o 80. Derek Au utilitza malla 120 per a la majoria d’esmalts, especialment els de cobalt o ferro: tres passades per malla 80 encara deixaven punts de ferro en un celadó, i una sola passada per malla 120 ho va resoldre. Reserva la malla 60 a 80 per a esmalts de cendra i altres amb materials grossos. Potterycrafts, al Regne Unit, suggereix malla 60 a 80. Una pauta segura per defecte:
 

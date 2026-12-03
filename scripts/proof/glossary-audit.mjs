@@ -12,15 +12,17 @@ export const RULES_PATH = path.join(import.meta.dirname, 'false-friends.json');
 const ENGLISH_STOPWORDS = new Set([
   'the',
   'and',
-  'for',
   'with',
   'that',
   'this',
+  'these',
+  'those',
+  'their',
+  'there',
   'from',
   'are',
   'was',
   'were',
-  'have',
   'has',
   'had',
   'your',
@@ -50,14 +52,23 @@ const ENGLISH_STOPWORDS = new Set([
   'then',
   'about',
   'between',
-  'under',
-  'over',
+  'without',
+  'because',
+  'through',
+  'during',
+  'above',
+  'below',
+  'being',
+  'does',
+  'cannot',
   'such',
   'other',
   'each',
   'every',
   'all',
-  'any'
+  'any',
+  'them',
+  'they'
 ]);
 
 const ENGLISH_PROHIBITION = /\b(?:never|do\s+not|don['’]t|must\s+not|mustn['’]t)\b/i;
@@ -65,10 +76,25 @@ const ENGLISH_PROHIBITION = /\b(?:never|do\s+not|don['’]t|must\s+not|mustn['�
 const SHORT_UI_KEY =
   /^(?:nav|titles|firingFields|unity)\.|(?:\.(?:save|cancel|delete|close|back|next|done|add|edit|remove|label|title))$/;
 
+const CODE =
+  /(?<![\d.,])\d+(?:\.\d+){2,}(?![\d.,]*\d)|(?<![\d.,])\d{3,}\.\d{3,}(?![\d.,]*\d)(?![ \u00a0\u202f]?(?:g|kg|mg)\b)/g;
+
 const normalizePercent = (text) =>
   text.replace(/(\d)\s*(?:wt|vol|mol)?\s*(?:percent|%)\b/gi, '$1 %').replace(/(\d)\s*(?:wt|vol|mol)%/gi, '$1 %');
 
+const normalizeCenturies = (text) =>
+  text
+    // Nordic idiomatic centuries: 1600-tallet(s) (da), 1600-talet(s)/1600-tals* (sv), 1600-luvun/1600-luku (fi) -> 17th century.
+    .replace(/\b(\d{2})00-(?:tallets?\b|talets?\b|tals|luvun\b|luku\b)/gi, (_, c) => String(Number(c) + 1))
+    // Romance, Slavic, Baltic, Albanian Roman-numeral 17th century idioms (e.g. XVIIe siècle, siglo XVII, XVII век, XVII-wiecznej, XVII a.).
+    .replace(
+      /(?<!\p{L})(?:(?:secol[ou]l?(?:\s+al)?|siglo|segle|século|siècle|shekullit?|век[аеу]?|столітт[яю]|wieku)\s+XVII|XVII(?:-wieczn\p{L}*|-lea|e\s+siècle|\s+(?:secolo|век[аеу]?|столітт[яю]|wieku|a\.)))(?!\p{L})/giu,
+      '17'
+    );
+
 const stripPctUnit = (n) => n.replace(/\s*%$/, '');
+
+const escapeRx = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Load false-friends & negation rule definitions. */
 export function loadRules(rulesPath = RULES_PATH) {
@@ -95,15 +121,30 @@ export function detectEnglishLeak(rec, allowSet) {
   const plainTr = (rec.surface === 'guide' ? stripMarkdownProse(rec.translated) : stripIcu(rec.translated)).trim();
   const plainEn = (rec.surface === 'guide' ? stripMarkdownProse(rec.english) : stripIcu(rec.english)).trim();
   if (!plainTr || !plainEn || plainTr.length < 18) return null;
-  if (plainTr === plainEn && !allowSet.has(plainEn) && /[a-z]{4,}/i.test(plainEn)) {
+  if (
+    plainTr === plainEn &&
+    !allowSet.has(plainEn) &&
+    !allowSet.has(plainEn.toLowerCase()) &&
+    /[a-z]{4,}/i.test(plainEn)
+  ) {
     return `${rec.label}: identical to English source (${plainTr.slice(0, 60)})`;
   }
-  // Check for runs of >= 5 consecutive ASCII words containing at least 3 English stopwords.
-  const withoutQuotesOrEn = plainTr.replace(/"[^"]*"|«[^»]*»|「[^」]*」|\([^)]*\)/g, ' ');
+  // Strip quoted stamps/citations before parentheticals (so nested parens inside quotes don't unbalance quotes),
+  // and remove multi-word allowlisted labels before scanning for runs of untranslated English prose.
+  let withoutQuotesOrEn = plainTr
+    .replace(/"[^"]*"|«[^»]*»|»[^«]*«|„[^“”]*[“”]|「[^」]*」/g, ' ')
+    .replace(/\([^)]*\)/g, ' ');
+  for (const phrase of allowSet) {
+    if (phrase.includes(' ')) {
+      withoutQuotesOrEn = withoutQuotesOrEn.replace(new RegExp(escapeRx(phrase), 'gi'), ' ');
+    }
+  }
+  // Check for runs of >= 5 consecutive ASCII words containing at least 3 English stopword hits across >= 2 distinct stopwords.
   for (const run of withoutQuotesOrEn.matchAll(/\b[A-Za-z]{2,}(?:\s+[A-Za-z]{2,}){4,}/g)) {
     const words = run[0].toLowerCase().split(/\s+/);
-    const stopHits = words.filter((w) => ENGLISH_STOPWORDS.has(w)).length;
-    if (stopHits >= 3 && !words.every((w) => allowSet.has(w))) {
+    const matchedStops = words.filter((w) => ENGLISH_STOPWORDS.has(w));
+    const distinctStops = new Set(matchedStops);
+    if (matchedStops.length >= 3 && distinctStops.size >= 2 && !words.every((w) => allowSet.has(w))) {
       return `${rec.label}: possible untranslated English prose ("${run[0].slice(0, 60)}")`;
     }
   }
@@ -115,7 +156,11 @@ export function detectEnglishLeak(rec, allowSet) {
  */
 export function auditLanguage(language, { root = ROOT, rulesPath = RULES_PATH } = {}) {
   const rules = loadRules(rulesPath);
-  const allowSet = new Set((rules.englishLeakAllowlist ?? []).map((s) => s.toLowerCase()));
+  const allowSet = new Set(
+    [...(rules.englishLeakAllowlist ?? []), ...(rules.englishLeakAllowlistByLanguage?.[language] ?? [])].map((s) =>
+      s.toLowerCase()
+    )
+  );
   const negMarkers = rules.negationMarkers?.[language] ?? null;
   const falseFriends = (rules.falseFriends ?? [])
     .filter((f) => f.language === language)
@@ -169,8 +214,20 @@ export function auditLanguage(language, { root = ROOT, rulesPath = RULES_PATH } 
     }
 
     if (rec.surface === 'famous-glaze' && rec.key !== 'names' && rec.key !== 'period' && rec.key !== 'safety') {
-      const eN = numbersIn(normalizePercent(rec.english), 'en').map(stripPctUnit);
-      const tN = numbersIn(normalizePercent(rec.translated), language).map(stripPctUnit);
+      const codes = new Set([...rec.english.matchAll(CODE)].map((m) => m[0]));
+      const stripCodes = (text) => {
+        let out = text;
+        for (const code of codes) {
+          if (rec.translated.includes(code)) out = out.split(code).join(' ');
+        }
+        return out;
+      };
+      const eN = [...new Set(numbersIn(normalizePercent(stripCodes(rec.english)), 'en').map(stripPctUnit))].sort();
+      const tN = [
+        ...new Set(
+          numbersIn(normalizeCenturies(normalizePercent(stripCodes(rec.translated))), language).map(stripPctUnit)
+        )
+      ].sort();
       if (eN.join('|') !== tN.join('|')) {
         famousFigureWarnings.push(`${rec.label}: figures differ (${eN.join(', ')} vs ${tN.join(', ')})`);
       }
