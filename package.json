@@ -83,7 +83,7 @@
     "express-rate-limit": "8.7.5",
     "intl-messageformat": "12.2.0",
     "jsonwebtoken": "9.0.3",
-    "mongoose": "9.12.3",
+    "mongoose": "9.13.1",
     "nodemailer": "10.6.1",
     "oidc-provider": "9.15.1",
     "qrcode-generator": "2.0.4",
