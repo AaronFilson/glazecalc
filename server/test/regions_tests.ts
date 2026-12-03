@@ -2634,6 +2634,38 @@ describe('round 18 wave 18c languages', () => {
   });
 });
 
+// Round 19 Phase 0 non-live language registrations (docs/round-19-plan.md): Malay, Norwegian Bokmål, Georgian,
+// Belarusian, Bosnian, Macedonian, Turkmen, Mongolian, and Kyrgyz (live: false, reference: false ahead of Waves 19a–19c).
+describe('round 19 phase 0 languages', () => {
+  const EXPECTED: Array<[string, string, string, string, boolean]> = [
+    ['ms', 'Bahasa Melayu', 'Malay', 'southeast-asia', false],
+    ['nb', 'Norsk bokmål', 'Norwegian Bokmål', 'europe', false],
+    ['ka', 'ქართული', 'Georgian', 'middle-east-north-africa', false],
+    ['be', 'Беларуская', 'Belarusian', 'europe', false],
+    ['bs', 'Bosanski', 'Bosnian', 'europe', false],
+    ['mk', 'Македонски', 'Macedonian', 'europe', false],
+    ['tk', 'Türkmen dili', 'Turkmen', 'central-asia', true],
+    ['mn', 'Монгол', 'Mongolian', 'east-asia', false],
+    ['ky', 'Кыргызча', 'Kyrgyz', 'central-asia', true]
+  ];
+
+  it('register all 9 codes as non-live, grouped, with plainNotice on tk and ky only', () => {
+    for (const [code, name, english, group, plainNotice] of EXPECTED) {
+      expect(languages.LANGUAGE_CODES, code).to.include(code);
+      expect(languages.LIVE_LANGUAGES, code).not.to.include(code);
+      expect(languages.REFERENCE_LANGUAGES, code).not.to.include(code);
+      const lang = languages.languageFor(code)!;
+      expect(lang, code).to.include({ code, name, english, dir: 'ltr', live: false });
+      expect(lang.name, code).to.equal(lang.name.normalize('NFC'));
+      expect(Boolean(lang.reference), code).to.equal(false);
+      expect(Boolean(lang.plainNotice), code).to.equal(plainNotice);
+      expect(Boolean(lang.textDigits), code).to.equal(false);
+      expect(groups.LANGUAGE_GROUP_OF[code], code).to.equal(group);
+      expect(groups.languageGroup(code), code).to.equal(group);
+    }
+  });
+});
+
 // The Digits setting (docs/i18n-plan.md, Digits): each country's usual digits, as CLDR has them, named in the
 // format locale so that no browser's own CLDR decides them; 0–9, or the language's own, when chosen.
 describe('digits', () => {
