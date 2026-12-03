@@ -2016,6 +2016,343 @@ const LANGUAGES = {
         'Plural forms: CLDR `ckb` has `one` (1 only) and `other` (0, 2+, decimals). Write both forms; nouns after numerals remain singular in Sorani.'
       ]
     }
+  },
+  // Round 19 (docs/round-19-plan.md, docs/round-19-prep.md, docs/round-19-regions.md):
+  // Wave 19a (ms, nb, ka), Wave 19b (be, bs, mk), Wave 19c (tk, mn, ky).
+  ms: {
+    language: 'Malay',
+    country: 'Malaysia and Singapore',
+    region: 'MY',
+    shops:
+      "lib/regions/suppliers.js lists no Malaysian raw-material shop yet (MY: none) and two Singapore shops in English (Sam Mui Kuang Pottery, The Potters' Guilt): read what bags print (kaolin, feldspar, silica, frit), Kraftangan Malaysia / Institut Kraf Negara (IKN) ceramics pages, and Malaysian studio pages to record Malay pottery usage distinct from Indonesian.",
+    termbank:
+      'Dewan Bahasa dan Pustaka PRPM (prpm.dbp.gov.my) chemistry, materials and ceramics glossaries, Malay Wikipedia (Seramik, Glasir, Tanur, Kaolin), and SIRIM / Malaysian Standards catalogues',
+    kilns:
+      'Kraftangan Malaysia, Institut Kraf Negara (IKN) ceramics syllabi, and Malaysian/Singaporean kiln dealers; record Malay terms for kiln (tanur / relau), bisque firing (pembakaran biskut), glaze firing, oxidation and reduction, keeping tanur/relau apart from ketuhar (kitchen oven).',
+    law: 'Malaysian and Singaporean law already wired in lib/regions/ (MY: MERS 999, Pusat Racun Negara 04-6536 999, JKKP/DOSH USECHH Regulations 2000 silica 0.1/0.05 mg/m³, Food Regulations 1985 P.U. (A) 48/2026 in force 2026-08-01; SG: SCDF 995, MOM silica, Food Regulations reg. 37(3)). Where English names EU law (Directive 84/500/EEC, CLP), describe it plainly in standard Bahasa Melayu with the directive number kept;',
+    terms:
+      'Dewan Bahasa dan Pustaka PRPM and Malay technical sources ({TERMBANK}); IATE has no Malay. For software conventions (register, buttons, punctuation), Microsoft Malay Style Guide and Apple/Google Malay help pages. Never copy Indonesian terms from docs/translations/id.md where Malay differs (tetapan vs pengaturan, simpan vs simpan/rekam, maklumat vs informasi, muat naik vs unggah, kata laluan vs kata sandi).',
+    notes: {
+      glossary: [
+        'Standard Malaysian Malay (Bahasa Melayu baku, DBP PRPM orthography), Latin script, Unicode NFC; standard notice. Keep strictly distinct from docs/translations/id.md (check Tier 2 ms↔id contamination rules).',
+        'Plural forms: CLDR `ms` has ONLY `other` (all numbers take `other`, matching Indonesian). Write `other` with `#` and preserve `=0` where English has it.',
+        'Numbers: ASCII digits 0–9, decimal point (1.5), thousands comma (1,234.50), four-digit temperatures ungrouped (1222 °C), percent without space (5%), 24-hour clock (20:00), dates as `13 Okt 2026`.',
+        'Pitfalls: glasir / sepuh (glaze) vs enamel vs varnis; tanur / relau (kiln) vs ketuhar (kitchen oven); kon Orton / SK kept exact; graviti tentu (specific gravity, dimensionless ratio, never ketumpatan in kg/m³); "at most" (paling banyak / tidak melebihi) vs "less than" (kurang daripada) vs "at least" (sekurang-kurangnya).'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/ms.md. Standard Bahasa Melayu (DBP PRPM), polite neutral register (Anda / imperative buttons: Simpan, Padam, Batal, Tetapan); never Indonesian lexical forms (pengaturan, unggah, unduh, kata sandi, galat).',
+        'Numbers and dates: ASCII digits 0–9, decimal point (1.5), 5%, 1222 °C, 24-hour clock (20:00), dates `13 Okt 2026`.',
+        'Plural forms: CLDR `ms` uses `other` only (keep `=0` if present in English).',
+        'Legal and safety limits: "at most" / "no more than" as tidak melebihi / selebih-lebihnya, never kurang daripada ("less than"); keep harus/mesti/perlu/boleh obligation levels exact.'
+      ],
+      review: [
+        'Malay: verify 0 Indonesian leaks (`ms`↔`id` false friends and UI terms: tetapan, muat turun, muat naik, kata laluan, ralat, akaun).',
+        'Malay: "at most" is tidak melebihi, never kurang daripada; check every food-contact, silica and safety limit.',
+        'Malay: ASCII digits 0–9, decimal point (1.5), `other`-only plural messages, and tanur/relau kept apart from ketuhar.'
+      ],
+      backtranslate: [
+        'tidak melebihi means "at most" (limit itself passes); kurang daripada means "less than" (does not). Translate back strictly.',
+        'Translate obligation verbs back as strongly as written: mesti/wajib ("must"), harus/sepatutnya ("should"), boleh ("may").'
+      ]
+    }
+  },
+  nb: {
+    language: 'Norwegian Bokmål',
+    country: 'Norway',
+    region: 'NO',
+    shops:
+      'Norwegian pottery raw-material suppliers (docs/round-19-regions.md): Waldm. Ellefsen AS (we.no: kalifeltspat, nefelinsyenitt, kaolin, kvarts), Scan-Form AS (scan-form.no: råstoffer, natronfeldspat, kaolin, kvarts), and Cerama NO (cerama.no: råvarer, kritt, dolomitt, bentonitt); record Norwegian bag labels and workshop vocabulary.',
+    termbank:
+      'Språkrådet / Bokmålsordboka (ordbokene.no), Termportalen (termportalen.no) chemistry and geology terms, Norwegian Wikipedia (Keramikk, Glasur, Kaolin, Feltspat), and Standard Norge (SN/NS) ceramics standards',
+    kilns:
+      'Norwegian kiln dealers (we.no, scan-form.no, cerama.no) and Nabertherm/Rohde Norwegian manuals: keramikkovn / brennovn (kiln, distinct from stekeovn for kitchen oven), råbrann / råbrenning (bisque firing), glasurbrann / glasurbrenning, oksidasjon, reduksjon.',
+    law: 'Norwegian EEA/national law (lovdata.no, arbeidstilsynet.no, mattilsynet.no, helsenorge.no): Arbeidstilsynet Forskrift om tiltaks- og grenseverdier (FOR-2011-12-06-1358: 0,05 mg/m³ respirabelt krystallinsk silika — kvarts, kristobalitt og tridymitt — and EN 149 FFP2/FFP3), Mattilsynet Matkontaktforskriften (FOR-1993-12-21-1381, Kapittel VI / Vedlegg III implementing 84/500/EEC with Norwegian national provisions), Norwegian CLP (FOR-2012-06-16-622: Fare / Advarsel, sikkerhetsdatablad), and Norway safety lines once wired (110/112/113, Giftinformasjonen 22 59 13 00);',
+    terms:
+      'Norwegian term banks and dictionaries ({TERMBANK}); EØS/Lovdata Norwegian texts of CLP and food-contact rules. For software conventions (plain Bokmål register, sentence case, compound nouns written closed without English split-compounds), Microsoft Norwegian Bokmål Style Guide and Språkrådet guidelines.',
+    notes: {
+      glossary: [
+        'Norwegian Bokmål (Språkrådet / Bokmålsordboka standard, not Nynorsk or Danish), Latin script with æ ø å, Unicode NFC; standard notice.',
+        'Compound nouns: Norwegian writes compounds closed (glasuroppskrift, keramikkovn, sikkerhetsdatablad), never split like English ("glasur oppskrift").',
+        'Plural forms: CLDR `nb` has `one` (1 only) and `other` (0, 2+, decimals). Write both forms in full.',
+        'Numbers: ASCII digits 0–9, decimal comma (1,5), space/NBSP thousands separator (1\u00a0234,50 kr), four-digit temperatures ungrouped (1222 °C), space before % (5 %) and units, 24-hour clock (20:00), dates `13. okt. 2026`.',
+        'Pitfalls: glasur (glaze) vs emalje (enamel) vs lakk (varnish); fritte (frit) vs flussmiddel (flux); keramikkovn / brennovn (kiln) vs stekeovn (kitchen oven); råbrenning (bisque) vs ubrent (raw); egenvekt / spesifikk vekt (SG, dimensionless ratio, never tetthet in g/cm³); "at most" (høyst / maksimalt / ikke over) vs "less than" (under / mindre enn) vs "at least" (minst).'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/nb.md. Plain modern Bokmål software register (du / direct imperative buttons: Lagre, Slett, Avbryt, Innstillinger), closed Norwegian compounds, never Danish or Nynorsk forms.',
+        'Numbers and dates: ASCII digits 0–9, decimal comma (1,5), space before % (5 %) and units (1222 °C), 24-hour clock (20:00), dates `13. okt. 2026`.',
+        'Plural forms: `one` (1 only) and `other` (0 and 2+).',
+        'Obligation and limits: "at most" as høyst / ikke mer enn, never mindre enn / under; keep må ("must"), bør ("should") and kan ("may") strictly aligned with the English.'
+      ],
+      review: [
+        'Norwegian Bokmål: check closed compounds (no særskriving errors like "glasur oppskrift"), no Danishisms or Nynorsk forms.',
+        'Norwegian Bokmål: "at most" is høyst / ikke over, never under / mindre enn; check all silica, food-contact and safety limits.',
+        'Norwegian Bokmål: decimal comma (1,5), space before % (5 %), keramikkovn distinct from stekeovn, and CLP signal words Fare / Advarsel.'
+      ],
+      backtranslate: [
+        'høyst and ikke over mean "at most" (limit passes); under and mindre enn mean "less than" (fails). Translate back literally.',
+        'Translate obligation modals back at full strength: må ("must"), bør ("should"), kan ("may").'
+      ]
+    }
+  },
+  ka: {
+    language: 'Georgian',
+    country: 'Georgia',
+    region: 'GE',
+    shops:
+      'Georgian pottery studios and retail shops in Tbilisi (MODI Ceramic Shop, Artista, Georgian Arts & Culture Center ceramics texts): record Georgian terms for clay (თიხა), glaze (ჭიქური / გლაზური), kaolin (კაოლინი), feldspar (მინდვრის შპატი), quartz (კვარცი), frit (ფრიტა), kiln (ქურა / გამოსაწვავი ღუმელი), noting where potters use Russian or English bag names.',
+    termbank:
+      'Georgian National Academy of Sciences explanatory and technical dictionaries (ena.ge, ganmarteba.ge, nplg.gov.ge technical dictionary), Georgian Wikipedia (კერამიკა, ჭიქური, თიხა, კაოლინი, კვარცი), and Georgian National Agency for Standards and Metrology (GeoSTM)',
+    kilns:
+      'Georgian ceramics workshops and art-academy teaching texts: კერამიკული ღუმელი / გამოსაწვავი ღუმელი / ქურა (kiln, kept apart from სამზარეულოს ღუმელი for kitchen oven), ბისკვიტური გამოწვა (bisque firing), ჭიქურის გამოწვა (glaze firing), ჟანგვითი / აღდგენითი გამოწვა.',
+    law: 'Georgian legislation on Matsne (matsne.gov.ge), NFA (nfa.gov.ge), LIO (lio.ge) and MoH (moh.gov.ge): Government of Georgia Resolution No. 446 of 14 November 2023 („სურსათთან შეხებისთვის განკუთვნილი კერამიკული ნაწარმის შესახებ“ ტექნიკური რეგლამენტი, transposing 84/500/EEC, effective 2026-01-01), Labor Inspection Service occupational safety rules, GHS safety data sheets, and 112 unified emergency service (do not hardcode region numbers in UI copy until GE region data is wired).',
+    terms:
+      'Georgian technical dictionaries and Wikipedia ({TERMBANK}); IATE has no Georgian. For software conventions (register, buttons, punctuation), Google and Microsoft Georgian interfaces (შენახვა, წაშლა, გაუქმება, პარამეტრები).',
+    notes: {
+      glossary: [
+        'Modern Georgian (Mkhedruli script, Geor, U+10D0–10F0, Unicode NFC); unicameral script with NO uppercase/lowercase distinction — never force capitalization rules that do not exist in Georgian. Georgian font stack is configured in client/styles.scss (`ka`).',
+        'Plural forms: CLDR `ka` has `one` (1 only) and `other` (0, 2+, decimals). Note that in Georgian grammar a noun after a cardinal numeral stays singular (2 რეცეპტი, not 2 რეცეპტები) — check natural idiomatic phrasing.',
+        'Numbers: ASCII digits 0–9, decimal comma (1,5), four-digit numbers ungrouped (1222 °C, 1234,50 ₾), five+ digits with NBSP (12\u00a0500 g), percent without space (5%), 24-hour clock (20:00), dates `13 ოქტ. 2026`.',
+        'Pitfalls: ჭიქური (ceramic glaze) vs მინანქარი (enamel) vs ლაქი (varnish); ფრიტა (frit) vs ფლუსი / დნობადი (flux); გამოსაწვავი ღუმელი / ქურა (kiln) vs სამზარეულოს ღუმელი (kitchen oven); კუთრი წონა (specific gravity, dimensionless ratio); "at most" (არაუმეტეს / მაქსიმუმ) vs "less than" (ნაკლები) vs "at least" (არანაკლებ / მინიმუმ).'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/ka.md. Polite software register (თქვენ / standard Georgian UI infinitive or imperative forms: შენახვა, წაშლა, გაუქმება); Georgian Mkhedruli script only (plus Latin formulas, units and trade names).',
+        'Numbers: ASCII digits 0–9, decimal comma (1,5), 5%, 1222 °C, 24-hour clock (20:00).',
+        'Plural forms: `one` (1 only) and `other`; keep Georgian post-numeral singular noun agreement natural.',
+        'Legal and safety limits: "at most" as არაუმეტეს, never ნაკლები ("less than"); keep უნდა ("must"), სასურველია/უნდა ("should") and შეიძლება ("may") clear without softening warnings.'
+      ],
+      review: [
+        'Georgian: "at most" is არაუმეტეს, never ნაკლები; check every food-contact, silica and safety limit.',
+        'Georgian: check script purity (no stray Russian/Cyrillic letters), ASCII digits 0–9, decimal comma (1,5), and natural post-numeral noun forms.',
+        'Georgian: ჭიქური kept distinct from მინანქარი/ლაქი; kiln kept distinct from kitchen oven; warnings not softened.'
+      ],
+      backtranslate: [
+        'არაუმეტეს means "at most" (limit itself passes); ნაკლები means "less than" (does not). Translate back strictly.',
+        'Translate obligation and warning strength back literally; flag any softened safety text or Russianisms.'
+      ]
+    }
+  },
+  be: {
+    language: 'Belarusian',
+    country: 'Belarus',
+    region: 'BY',
+    shops:
+      'Belarusian pottery suppliers (ceramik.by, ceramist.by in Minsk: каолін, тальк, шамот, гліназём, глазуры, печы) and Belarusian ceramics traditions (Івянец, Гарадная): record Belarusian terms for raw materials (палявы шпат, кварц, каалін, крэйда, фрыта, паліва / глазура), noting where shops list Russian names on bags.',
+    termbank:
+      'National Academy of Sciences of Belarus dictionaries (slounik.org, skarnik.by, rbn.by), Belarusian Wikipedia (Кераміка, Паліва, Каалін, Кварц, Палявы шпат), and BelGISS / STB standards',
+    kilns:
+      'Belarusian ceramics manuals and workshop guides: печ для абпалу / керамічная печ (kiln, distinct from духоўка for kitchen oven), утыльны / бісквітны абпал (bisque firing), паліты / глазурны абпал (glaze firing), акісляльны / аднаўленчы абпал.',
+    law: 'Belarusian legislation (pravo.by, minzdrav.gov.by, mchs.gov.by): Council of Ministers Resolution No. 37 of 25 January 2021 (гігіенічныя нарматывы for workplace air dust/crystalline silica), EAEU Decision No. 299 and TR CU 005/2011 (ceramic food-contact Pb/Cd migration), GHS safety data sheets (Пашпарт бяспекі), and emergency numbers 112/103 (do not hardcode region phone numbers in UI text until BY region data is wired).',
+    terms:
+      'Belarusian dictionaries and technical sources ({TERMBANK}); IATE has no Belarusian. For software conventions (official 2008 Narkamaŭka orthography, «…» guillemets, polite Вы register), Mozilla/Google/Microsoft Belarusian localizations (Захаваць, Выдаліць, Скасаваць, Налады). Never copy Russian terms from docs/translations/ru.md (check Tier 2 be↔ru contamination and LanguageTool be-BY).',
+    notes: {
+      glossary: [
+        'Official standard Belarusian orthography (Наркамаўка, 2008 Law on Belarusian Orthography), Cyrillic script with ў and і (never и or щ), Unicode NFC; standard notice. Tier 1A gated by both Hunspell (`dictionary-be`) and LanguageTool (`be-BY`).',
+        'Strict lexical separation from docs/translations/ru.md: check Belarusian vs Russian false friends and software UI terms (націсніце, захаваць, выдаліць, скасаваць, налады, пошук, спасылка, рахунак/уліковы запіс).',
+        'Plural forms: CLDR `be` has FOUR forms — `one` (1, 21…), `few` (2–4, 22–24…), `many` (0, 5–20, 25–30…), `other` (decimals like 1,5). Write all four forms in every plural message; 0 takes `many`.',
+        'Numbers: ASCII digits 0–9, decimal comma (1,5), four-digit numbers ungrouped (1222 °C, 1234,50 Br), five+ digits with NBSP (12\u00a0500 g), space before % (5 %) and units, 24-hour clock (20:00), dates `13 кас 2026`.',
+        'Pitfalls: паліва / глазура (glaze — note паліва also means fuel, so confirm context/glaze usage clearly!) vs эмаль (enamel) vs лак (varnish); фрыта (frit) vs плавень / флюс (flux); печ для абпалу (kiln) vs духоўка (kitchen oven); удзельная вага (SG, dimensionless ratio); "at most" (не больш за / максімум) vs "less than" (менш за) vs "at least" (не менш за).'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/be.md. Standard 2008 Belarusian orthography (ў, і; no Russian и/щ), polite Вы / imperative buttons (Захаваць, Выдаліць, Скасаваць), «…» guillemets.',
+        'Numbers and dates: ASCII digits 0–9, decimal comma (1,5), space before % (5 %) and units, 24-hour clock (20:00).',
+        'Plural forms: write all four CLDR forms (`one`, `few`, `many`, `other`) with exact Belarusian case agreement (0 takes `many`).',
+        'Legal and safety limits: "at most" as не больш за, never менш за ("less than"); keep павінны/неабходна ("must"), варта ("should"), можа ("may") distinct.'
+      ],
+      review: [
+        'Belarusian: verify 0 Russianisms (`be`↔`ru` contamination, no Russian и/щ/ъ) and clean LanguageTool `be-BY` check.',
+        'Belarusian: check all four plural forms (`one`, `few`, `many`, `other`) and case endings after numerals.',
+        'Belarusian: "at most" is не больш за, never менш за; disambiguate глазура vs паліва (fuel) cleanly; warnings not softened.'
+      ],
+      backtranslate: [
+        'не больш за means "at most" (limit passes); менш за means "less than" (fails). Translate back strictly.',
+        'Flag any Russian loan/interference or ambiguity where паліва reads as "fuel" rather than "glaze".'
+      ]
+    }
+  },
+  bs: {
+    language: 'Bosnian',
+    country: 'Bosnia and Herzegovina',
+    region: 'BA',
+    shops:
+      'Bosnian pottery studios (e.g., TAKO studio keramike in Sarajevo) and regional Balkan suppliers shipping to BiH: record Bosnian studio vocabulary for clay (glina), glaze (glazura), kaolin, feldspar (feldspat), quartz (kvarc), frit (frita), kiln (peć za keramiku), keeping Bosnian Ijekavian forms distinct from Croatian and Serbian.',
+    termbank:
+      'Institut za jezik Univerziteta u Sarajevu (izj.unsa.ba), Pravopis bosanskoga jezika (Halilović), Bosnian Wikipedia (Keramika, Glazura, Kaolin, Kvarc), and Institute for Standardization of BiH (ISBIH / BAS standards)',
+    kilns:
+      'Bosnian and regional ceramics guides and kiln manuals: peć za keramiku / keramička peć (kiln, distinct from rerna / pećnica for kitchen oven), biskvitno pečenje (bisque firing), glazurno pečenje (glaze firing), oksidacija, redukcija.',
+    law: 'Bosnia and Herzegovina legislation (fsa.gov.ba, medicinarada.ba, fmoh.gov.ba): Pravilnik o keramičkim predmetima namijenjenim za kontakt s hranom (Službeni glasnik BiH, br. 42/10, aligned with 84/500/EEC), entity occupational safety laws (Zakon o zaštiti na radu FBiH / RS), CLP/GHS safety data sheets (Sigurnosno-tehnički list), and BiH emergency/poison services once wired (122/123/124; CKT Sarajevo 033 762 606);',
+    terms:
+      'Bosnian language institute standards and Wikipedia ({TERMBANK}); IATE has no Bosnian. For software conventions (Ijekavian Latin, register, buttons), Microsoft Bosnian Style Guide and Google Bosnian interfaces (Sačuvaj/Spremi, Obriši, Otkaži, Postavke). Keep strictly distinct from docs/translations/hr.md and docs/translations/sr-Latn.md (check Tier 2 bs↔hr/sr contamination).',
+    notes: {
+      glossary: [
+        'Standard Bosnian (Ijekavian, Latin script with č ć đ š ž, dž/lj/nj digraphs, Unicode NFC); standard notice. Do NOT copy Croatian purisms from hr.md (e.g. tisak, datoteka, računalo, tisuća, dušik, kisik, ugljik, kalcij vs Bosnian štampa, fajl/datoteka, računar, hiljada, azot/dušik, kiseonik/kisik — verify Institut za jezik standard!) or Serbian Ekavian forms from sr-Latn.md.',
+        'Plural forms: CLDR `bs` has THREE forms — `one` (1, 21…), `few` (2–4, 22–24…), `other` (0, 5–20, 25+, decimals). Write all three forms in every plural message.',
+        'Numbers: ASCII digits 0–9, decimal comma (1,5), dot thousands separator (1.234,50 KM), four-digit temperatures ungrouped (1222 °C), percent without space (5%), 24-hour clock (20:00), dates `13. okt 2026.`.',
+        'Pitfalls: glazura (glaze) vs emajl (enamel) vs lak (varnish); frita (frit) vs topitelj / fluks (flux); peć za keramiku (kiln) vs rerna / šporet (kitchen oven); specifična težina (SG, dimensionless ratio, never gustoća in g/cm³); "at most" (najviše / ne više od) vs "less than" (manje od) vs "at least" (najmanje).'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/bs.md. Standard Bosnian Ijekavian Latin (polite Vi / standard Bosnian software imperatives), distinct from Croatian purisms and Serbian Ekavian.',
+        'Numbers and dates: ASCII digits 0–9, decimal comma (1,5), dot thousands separator (1.234), 5%, 1222 °C, 24-hour clock (20:00), dates `13. okt 2026.`.',
+        'Plural forms: write all three CLDR forms (`one`, `few`, `other`) with exact Bosnian agreement.',
+        'Legal and safety limits: "at most" as najviše / ne više od, never manje od ("less than"); keep mora ("must"), treba ("should") and može ("may") distinct.'
+      ],
+      review: [
+        'Bosnian: verify Ijekavian standard and 0 Croatian-only or Ekavian Serbian leaks (`bs`↔`hr`/`sr`).',
+        'Bosnian: check all three plural forms (`one`, `few`, `other`) and decimal comma + dot thousands formatting.',
+        'Bosnian: "at most" is najviše / ne više od, never manje od; peć za keramiku kept apart from rerna; warnings not softened.'
+      ],
+      backtranslate: [
+        'najviše and ne više od mean "at most" (limit passes); manje od means "less than" (fails). Translate back strictly.',
+        'Translate obligation verbs back literally: mora ("must"), treba ("should"), može ("may"); flag any Croatian/Ekavian drift.'
+      ]
+    }
+  },
+  mk: {
+    language: 'Macedonian',
+    country: 'North Macedonia',
+    region: 'MK',
+    shops:
+      'Macedonian pottery workshops (Veles, Resen, Ohrid, Skopje studios) and Balkan suppliers: record Macedonian studio terms for clay (глина), glaze (глазура), kaolin (каолин), feldspar (фелдспат), quartz (кварц), frit (фрита), kiln (печка за керамика).',
+    termbank:
+      'Digital Dictionary of the Macedonian Language (drmj.eu / makedonski.gov.mk), Institute of Macedonian Language (imj.ukim.edu.mk), Macedonian Wikipedia (Керамика, Глазура, Каолин, Кварц), and Standardization Institute of North Macedonia (ISRSM / MKS standards)',
+    kilns:
+      'Macedonian ceramics courses and kiln guides: печка за керамика / керамичка печка (kiln, distinct from рерна for kitchen oven), бисквитно печење (bisque firing), глазурно печење (glaze firing), оксидација, редукција.',
+    law: 'North Macedonia legislation (cuk.gov.mk, zdravstvo.gov.mk, dit.gov.mk, fva.gov.mk): Food and Veterinary Agency Правилник за керамичките производи наменети да дојдат во допир со храна (aligned with 84/500/EEC), chemical-agent occupational safety rulebooks (МТСП / ДИТ), GHS safety data sheets (Безбедносен лист), and 112/194 emergency services once MK region data is wired;',
+    terms:
+      'Macedonian dictionaries and standards ({TERMBANK}); IATE has no Macedonian. For software conventions (register, buttons, definite article suffixes, punctuation), Microsoft Macedonian Style Guide and Google Macedonian interfaces (Зачувај, Избриши, Откажи, Поставки).',
+    notes: {
+      glossary: [
+        'Standard Macedonian (Pravopis na makedonskiot jazik), Cyrillic script with ѓ ќ љ њ џ ѕ ј (never Bulgarian ъ/ь/й or Serbian ђ/ћ), Unicode NFC; standard notice.',
+        'Plural forms: CLDR `mk` has `one` (numbers ending in 1 except 11: 1, 21, 31…) and `other` (0, 2–20, 22+, decimals). Write both forms in full and verify plural agreement with `#`.',
+        'Numbers: ASCII digits 0–9, decimal comma (1,5), dot thousands separator (1.234,50 ден.), four-digit temperatures ungrouped (1222 °C), space before % (5 %) and units, 24-hour clock (20:00), dates `13 окт. 2026 г.`.',
+        'Pitfalls: глазура (glaze) vs емајл (enamel) vs лак (varnish); фрита (frit) vs флукс / топител (flux); печка за керамика (kiln) vs рерна (kitchen oven); специфична тежина (SG, dimensionless ratio); "at most" (најмногу / не повеќе од) vs "less than" (помалку од) vs "at least" (најмалку).'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/mk.md. Standard Macedonian Cyrillic (ѓ ќ љ њ џ ѕ ј; never Bulgarian or Serbian letters), polite Вие / standard Macedonian UI imperatives (Зачувај, Избриши, Откажи).',
+        'Numbers and dates: ASCII digits 0–9, decimal comma (1,5), dot thousands separator (1.234), space before % (5 %), 1222 °C, 24-hour clock (20:00).',
+        'Plural forms: `one` and `other` matching CLDR `mk` rules; never attach definite-article suffixes directly to placeholders ({name}).',
+        'Legal and safety limits: "at most" as најмногу / не повеќе од, never помалку од ("less than"); keep мора ("must"), треба ("should") and може ("may") distinct.'
+      ],
+      review: [
+        'Macedonian: verify pure Macedonian orthography (no Bulgarian ъ/щ/й or Serbian ђ/ћ leaks) and natural definite-article usage.',
+        'Macedonian: "at most" is најмногу / не повеќе од, never помалку од; check every silica, food-contact and safety limit.',
+        'Macedonian: decimal comma (1,5), space before % (5 %), печка за керамика distinct from рерна; warnings not softened.'
+      ],
+      backtranslate: [
+        'најмногу and не повеќе од mean "at most" (limit passes); помалку од means "less than" (fails). Translate back strictly.',
+        'Translate obligation verbs back literally: мора ("must"), треба ("should"), може ("may").'
+      ]
+    }
+  },
+  tk: {
+    language: 'Turkmen',
+    country: 'Turkmenistan',
+    region: 'TM',
+    shops:
+      'lib/regions/suppliers.js has no Turkmen shop yet (TM: none). Search Turkmen craft and ceramics texts (küýzegärçilik, toýun, syrça, peç) for traditional pottery vocabulary; for specialized glaze-chemistry raw materials with no attested Turkmen source, keep clear loans/English with Turkmen gloss and mark **Native check**.',
+    termbank:
+      'Academy of Sciences of Turkmenistan dictionaries (Türkmen diliniň düşündirişli sözlügi, enedilim.com), Turkmen Wikipedia (Keramika, Himiýa, Kremniý), and Turkmenstandartlary (tds.gov.tm) standard titles',
+    kilns:
+      'Turkmen craft and industrial ceramics pages: küýze peji / keramika peji (kiln, distinct from tamdyr / duhowka for baking/cooking oven), bişirmek (firing). Keep Orton cones and English controller terms where no Turkmen source exists.',
+    law: 'Turkmenistan legislation (saglykhm.gov.tm, tds.gov.tm): Labor Code safety duties and Turkmenstandartlary (TDS) product certification; emergency numbers are 03/003 (ambulance), 01/001 (fire), 02/002 (police) — do not hardcode phone numbers in UI copy until TM region data is wired. Describe EU directives (84/500/EEC, CLP) plainly with numbers kept;',
+    terms:
+      'Turkmen dictionaries and Wikipedia ({TERMBANK}); IATE has no Turkmen. For software conventions (register, buttons, punctuation), Google/Apple/community Turkmen interfaces where present. Turkmen carries `plainNotice: true`; mark unattested ceramics rows No source / **Native check**.',
+    notes: {
+      glossary: [
+        'Official 1999 Turkmen Latin alphabet (ä ç ň ö ş ü ý ž — NFC precomposed; never Turkish ğ/ı/İ or old Cyrillic spellings); `plainNotice: true`.',
+        'Plural forms: CLDR `tk` has `one` (1 only) and `other` (0, 2+, decimals). Note that in Turkmen grammar nouns after numerals stay singular (2 resept, not 2 reseptler).',
+        'Numbers: ASCII digits 0–9, decimal comma (1,5), space/NBSP thousands separator (1\u00a0234,50 TMT), four-digit temperatures ungrouped (1222 °C), space before % (5 %) and units, 24-hour clock (20:00), dates `13 okt 2026`.',
+        'Pitfalls: syrça / glazur (glaze) vs emal (enamel) vs lak (varnish); keramika peji (kiln) vs tamdyr / ojak (bread/cooking oven); udel agram / spesifik agram (SG, dimensionless ratio); "at most" (iň köp / köp bolmadyk) vs "less than" (az) vs "at least" (iň az / azyndan). Keep gurşun (Pb) unambiguous in every lead warning.'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/tk.md. Standard Turkmen Latin orthography (ä ç ň ö ş ü ý ž, NFC), polite Siz register; never copy Turkish spellings from tr.md.',
+        'Numbers and dates: ASCII digits 0–9, decimal comma (1,5), space before % (5 %), 1222 °C, 24-hour clock (20:00).',
+        'Plural forms: `one` and `other`; keep post-numeral singular noun agreement and never glue Turkmen case suffixes directly to placeholders ({name}).',
+        'Legal and safety limits: "at most" as iň köp / köp bolmadyk, never az ("less than"); keep hökmany/gerek ("must"), maslahat berilýär ("should"), mümkin ("may") clear; warnings never softened.'
+      ],
+      review: [
+        'Turkmen: verify 1999 Latin letters (ä ç ň ö ş ü ý ž, NFC) with 0 Turkish (ğ, ı) or Russian leaks.',
+        'Turkmen: "at most" is iň köp / köp bolmadyk, never az; check every safety, silica and food-contact limit.',
+        'Turkmen: decimal comma (1,5), space before % (5 %), kiln kept apart from tamdyr/kitchen oven, and post-numeral singular nouns.'
+      ],
+      backtranslate: [
+        'iň köp / köp bolmadyk means "at most" (limit passes); az means "less than" (fails). Translate back strictly.',
+        'Translate obligation and warning strength back literally; flag any Turkish or Russian interference.'
+      ]
+    }
+  },
+  mn: {
+    language: 'Mongolian',
+    country: 'Mongolia',
+    region: 'MN',
+    shops:
+      'lib/regions/suppliers.js has no Mongolian shop yet (MN: none; studios in Ulaanbaatar import clays, glazes and kilns from China, Russia and South Korea). Record Mongolian studio and art-school terms: шавар (clay), паалан (glaze), каолин / цагаан шавар (kaolin), хээрийн жонш (feldspar), кварц (quartz), шатаах зуух (kiln).',
+    termbank:
+      'Mongolian Academy of Sciences explanatory dictionary (mongoltoli.mn / toli.query.mn), Mongolian Wikipedia (Керамик, Паалан, Шавар, Хээрийн жонш, Кварц), and Mongolian Agency for Standardization and Metrology (MASM, estandard.gov.mn)',
+    kilns:
+      'Mongolian fine-arts and ceramics teaching texts: шатаах зуух / керамикийн зуух (kiln, distinct from гал тогооны зуух / шарах шүүгээ for kitchen oven), бисквит шатаалт (bisque firing), паалангийн шатаалт (glaze firing), исэлдүүлэх / ангижруулах шатаалт.',
+    law: 'Mongolian legislation and standards (moh.gov.mn, mflsp.gov.mn, nema.gov.mn, estandard.gov.mn): MNS 4990 occupational safety dust standards, MASM food-contact MNS standards, GHS safety data sheets (Аюулгүй ажиллагааны лавлах хуудас), and emergency numbers 101/102/103/105 (do not hardcode phone numbers in UI copy until MN region data is wired). Describe EU directives (84/500/EEC, CLP) plainly with numbers kept;',
+    terms:
+      'Mongolian dictionaries and Wikipedia ({TERMBANK}); IATE has no Mongolian. For software conventions (Cyrillic orthography, polite Та register, buttons), Google and Microsoft Mongolian interfaces (Хадгалах, Устгах, Цуцлах, Тохиргоо).',
+    notes: {
+      glossary: [
+        'Modern Khalkha Mongolian in Cyrillic script with ө (U+04E9) and ү (U+04AF) (never Latin o/u or Russian-only substitutes), Unicode NFC.',
+        'Plural forms: CLDR `mn` has `one` (1 only) and `other` (0, 2+, decimals). Nouns after numerals normally stay singular in Mongolian; verify natural phrasing.',
+        'Numbers: ASCII digits 0–9, decimal POINT (1.5 — `decimalPoint("mn") === true`), thousands comma (1,234.50, ₮\u00a01,234.50), four-digit temperatures ungrouped (1222 °C), percent without space (5%), 24-hour clock (20:00), dates `2026 оны 10-р сарын 13`.',
+        'Pitfalls: паалан (ceramic glaze — also tooth/metal enamel, clarify керамикийн паалан where needed) vs лак (varnish); фритт (frit) vs хайлуулагч (flux); шатаах зуух (kiln) vs шарах шүүгээ (kitchen oven); хувийн жин (SG, dimensionless ratio); "at most" (хамгийн ихдээ / -аас хэтрэхгүй) vs "less than" (-аас бага) vs "at least" (хамгийн багадаа / дор хаяж).'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/mn.md. Standard Mongolian Cyrillic (strict ө and ү codepoints, NFC), polite Та / infinitive UI labels (Хадгалах, Устгах, Цуцлах).',
+        'Numbers and dates: ASCII digits 0–9, decimal POINT (1.5), thousands comma (1,234.50), 5%, 1222 °C, 24-hour clock (20:00).',
+        'Plural forms: `one` and `other`; avoid attaching vowel-harmony case suffixes directly to variable placeholders ({name}) where vowel harmony depends on the runtime value.',
+        'Legal and safety limits: "at most" as хамгийн ихдээ / хэтрэхгүй, never бага ("less than"); keep ёстой ("must"), зохистой/зүйтэй ("should"), болно/боломжтой ("may") distinct.'
+      ],
+      review: [
+        'Mongolian: verify genuine Cyrillic ө/ү (never Latin or ё/у substitutes), decimal point (1.5), and vowel-harmony safety around placeholders.',
+        'Mongolian: "at most" is хамгийн ихдээ / хэтрэхгүй, never бага; check every silica, food-contact and safety limit.',
+        'Mongolian: шатаах зуух kept apart from kitchen oven; warnings not softened.'
+      ],
+      backtranslate: [
+        'хамгийн ихдээ and хэтрэхгүй mean "at most" (limit passes); бага means "less than" (fails). Translate back strictly.',
+        'Translate obligation and warning strength back literally; flag any softened safety warning.'
+      ]
+    }
+  },
+  ky: {
+    language: 'Kyrgyz',
+    country: 'Kyrgyzstan',
+    region: 'KG',
+    shops:
+      'lib/regions/suppliers.js has no Kyrgyz shop yet (KG: none; studios in Bishkek buy commercial glazes via marketplaces or regional EAEU suppliers). Record Kyrgyz craft terms (чопо, карапа, глазурь / сыр, меш) and keep attested Russian/international mineral terms in Kyrgyz Cyrillic where no native term exists, marking unattested rows **Native check**.',
+    termbank:
+      'Kyrgyz-Russian/English dictionaries (el-sozduk.kg, Yudahin Kyrgyz-Russian Dictionary), National Academy of Sciences of the Kyrgyz Republic terminology lists, and Kyrgyz Wikipedia (Керамика, Чопо, Химия)',
+    kilns:
+      'Kyrgyz craft and vocational pages: керамика меши / бышыруучу меш (kiln, distinct from духовка / очок for kitchen oven or hearth), бышыруу (firing). Keep Orton cones and technical controller terms clearly glossed.',
+    law: 'Kyrgyzstan legislation (med.kg, mlsp.gov.kg, mchs.gov.kg): EAEU Decision No. 299 and TR CU 005/2011 (ceramic food-contact Pb/Cd migration), Ministry of Health/MLSP occupational safety rules, GHS safety data sheets (Коопсуздук паспорту), and 112/103 emergency numbers once KG region data is wired. Describe EU directives (84/500/EEC, CLP) plainly with numbers kept;',
+    terms:
+      'Kyrgyz dictionaries and Wikipedia ({TERMBANK}); IATE has no Kyrgyz. For software conventions (register, buttons, punctuation), Google and Microsoft Kyrgyz interfaces (Сактоо, Өчүрүү, Жокко чыгаруу, Жөндөөлөр). Kyrgyz carries `plainNotice: true`; mark unattested ceramics rows No source / **Native check**.',
+    notes: {
+      glossary: [
+        'Standard Kyrgyz Cyrillic with ң (U+04A3), ө (U+04E9), ү (U+04AF) (never Kazakh ә/ғ/қ/ұ/һ or bare н/о/у substitutes), Unicode NFC; `plainNotice: true`.',
+        'Plural forms: CLDR `ky` has `one` (1 only) and `other` (0, 2+, decimals). Nouns after cardinal numerals remain singular in Kyrgyz (2 рецепт, not 2 рецепттер).',
+        'Numbers: ASCII digits 0–9, decimal comma (1,5), space/NBSP thousands separator (1\u00a0234,50 сом), four-digit temperatures ungrouped (1222 °C), percent without space (5%), 24-hour clock (20:00), dates `2026-ж. 13-окт.`.',
+        'Pitfalls: глазурь / сыр (glaze — note сыр also means paint/cheese/secret, so clarify керамика глазуру!) vs эмаль (enamel) vs лак (varnish); керамика меши (kiln) vs духовка / очок (kitchen oven/hearth); салыштырма салмак (SG, dimensionless ratio); "at most" (эң көп / ашпашы керек) vs "less than" (аз) vs "at least" (кеминде / эң аз). Keep коргошун (Pb) explicit in lead warnings.'
+      ],
+      translate: [
+        'Style sheet and glossary: docs/translations/ky.md. Standard Kyrgyz Cyrillic (ң ө ү, NFC), polite Сиз register; never copy Kazakh letters (ә ғ қ ұ) from kk.md or leave untranslated Russian phrases.',
+        'Numbers and dates: ASCII digits 0–9, decimal comma (1,5), 5%, 1222 °C, 24-hour clock (20:00), dates `2026-ж. 13-окт.`.',
+        'Plural forms: `one` and `other`; avoid gluing vowel-harmony suffixes directly to placeholders ({name}).',
+        'Legal and safety limits: "at most" as эң көп / ашпаган, never аз ("less than"); keep керек/милдеттүү ("must"), сунушталат ("should"), мүмкүн ("may") distinct; warnings never softened.'
+      ],
+      review: [
+        'Kyrgyz: verify pure Kyrgyz Cyrillic (ң ө ү; 0 Kazakh ә/ғ/қ/ұ leaks and 0 untranslated Russian clauses).',
+        'Kyrgyz: "at most" is эң көп / ашпаган, never аз; check every silica, food-contact and safety limit.',
+        'Kyrgyz: decimal comma (1,5), glaze disambiguated from paint/cheese, kiln distinct from духовка/очок; warnings not softened.'
+      ],
+      backtranslate: [
+        'эң көп and ашпаган mean "at most" (limit passes); аз means "less than" (fails). Translate back strictly.',
+        'Flag any place where сыр reads as "paint" or "cheese" rather than "glaze", and translate obligation strength literally.'
+      ]
+    }
   }
 };
 

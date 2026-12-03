@@ -68,7 +68,14 @@ export const FALLBACK_LOCALES = {
   ti: 'ti-ER',
   lg: 'lg-UG',
   st: 'st-ZA',
-  ki: 'ki-KE'
+  ki: 'ki-KE',
+  ka: 'ka-GE',
+  be: 'be-BY',
+  bs: 'bs-BA',
+  mk: 'mk-MK',
+  tk: 'tk-TM',
+  mn: 'mn-MN',
+  ky: 'ky-KG'
 };
 
 /** The numbering systems those languages' numbers may be written in (lib/regions/index.js, DIGITS). */
@@ -114,7 +121,14 @@ export const NATIVE_SYSTEMS = {
   ti: [],
   lg: [],
   st: [],
-  ki: []
+  ki: [],
+  ka: [],
+  be: [],
+  bs: [],
+  mk: [],
+  tk: [],
+  mn: [],
+  ky: []
 };
 
 /** The date and time options the app formats with (shared/format.ts, format-pipes.ts, settings-section.ts and their callers). */
