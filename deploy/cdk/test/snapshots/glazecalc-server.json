@@ -17,6 +17,9 @@
         "LifecycleConfiguration": {
           "Rules": [
             {
+              "AbortIncompleteMultipartUpload": {
+                "DaysAfterInitiation": 1
+              },
               "ExpirationInDays": 30,
               "Id": "expire-dumps",
               "Prefix": "mongodump/",
@@ -180,6 +183,12 @@
                     ]
                   },
                   "Sid": "FindDumpsToRestore"
+                },
+                {
+                  "Action": "sns:Publish",
+                  "Effect": "Allow",
+                  "Resource": "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts",
+                  "Sid": "PublishAlerts"
                 }
               ],
               "Version": "2012-10-17"
@@ -447,7 +456,8 @@
       "Type": "AWS::CloudWatch::Alarm",
       "Properties": {
         "AlarmActions": [
-          "arn:aws:automate:us-west-2:ec2:recover"
+          "arn:aws:automate:us-west-2:ec2:recover",
+          "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts"
         ],
         "AlarmName": "glazecalc-recover",
         "ComparisonOperator": "GreaterThanOrEqualToThreshold",
@@ -462,6 +472,9 @@
         "EvaluationPeriods": 2,
         "MetricName": "StatusCheckFailed_System",
         "Namespace": "AWS/EC2",
+        "OKActions": [
+          "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts"
+        ],
         "Period": 60,
         "Statistic": "Maximum",
         "Threshold": 1
@@ -476,7 +489,8 @@
       "Type": "AWS::CloudWatch::Alarm",
       "Properties": {
         "AlarmActions": [
-          "arn:aws:automate:us-west-2:ec2:reboot"
+          "arn:aws:automate:us-west-2:ec2:reboot",
+          "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts"
         ],
         "AlarmName": "glazecalc-reboot",
         "ComparisonOperator": "GreaterThanOrEqualToThreshold",
@@ -491,6 +505,9 @@
         "EvaluationPeriods": 3,
         "MetricName": "StatusCheckFailed_Instance",
         "Namespace": "AWS/EC2",
+        "OKActions": [
+          "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts"
+        ],
         "Period": 60,
         "Statistic": "Maximum",
         "Threshold": 1
@@ -499,6 +516,39 @@
       "DeletionPolicy": "RetainExceptOnCreate",
       "Metadata": {
         "aws:cdk:path": "glazecalc-server/RebootAlarm/Resource"
+      }
+    },
+    "CpuCreditsAlarmF0AD4473": {
+      "Type": "AWS::CloudWatch::Alarm",
+      "Properties": {
+        "AlarmActions": [
+          "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts"
+        ],
+        "AlarmName": "glazecalc-cpu-credits",
+        "ComparisonOperator": "LessThanThreshold",
+        "Dimensions": [
+          {
+            "Name": "InstanceId",
+            "Value": {
+              "Ref": "Instance"
+            }
+          }
+        ],
+        "EvaluationPeriods": 3,
+        "MetricName": "CPUCreditBalance",
+        "Namespace": "AWS/EC2",
+        "OKActions": [
+          "arn:aws:sns:us-west-2:724654236968:glazecalc-alerts"
+        ],
+        "Period": 300,
+        "Statistic": "Minimum",
+        "Threshold": 48,
+        "TreatMissingData": "notBreaching"
+      },
+      "UpdateReplacePolicy": "Retain",
+      "DeletionPolicy": "RetainExceptOnCreate",
+      "Metadata": {
+        "aws:cdk:path": "glazecalc-server/CpuCreditsAlarm/Resource"
       }
     }
   },

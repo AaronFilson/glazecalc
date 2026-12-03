@@ -7,7 +7,14 @@
 import { fileURLToPath } from 'node:url';
 import { Duration, Stack, Tags, Validations, type StackProps } from 'aws-cdk-lib';
 import { PolicyDocument, PolicyStatement, Role, ServicePrincipal, User } from 'aws-cdk-lib/aws-iam';
-import { Architecture, Code, Function as LambdaFunction, Runtime, type CfnPermission } from 'aws-cdk-lib/aws-lambda';
+import {
+  Architecture,
+  CfnEventInvokeConfig,
+  Code,
+  Function as LambdaFunction,
+  Runtime,
+  type CfnPermission
+} from 'aws-cdk-lib/aws-lambda';
 import { LogGroup, RetentionDays } from 'aws-cdk-lib/aws-logs';
 import { BlockPublicAccess, Bucket, BucketEncryption } from 'aws-cdk-lib/aws-s3';
 import { ReceiptRule, ReceiptRuleSet, TlsPolicy, type IReceiptRuleAction } from 'aws-cdk-lib/aws-ses';
@@ -42,6 +49,7 @@ export class InboundStack extends Stack {
     const { settings } = props;
     const { account, region, domain } = settings;
     const forwarderAddress = `forwarder@${domain}`;
+    const alertsArn = `arn:aws:sns:${region}:${account}:glazecalc-alerts`;
     // Receipt rules have no ARN attribute; this is the one SES gives the rule.
     const ruleArn = `arn:aws:ses:${region}:${account}:receipt-rule-set/${RULE_SET_NAME}:receipt-rule/${RULE_NAME}`;
 
@@ -108,6 +116,11 @@ export class InboundStack extends Stack {
               sid: 'Logs',
               actions: ['logs:CreateLogGroup', 'logs:CreateLogStream', 'logs:PutLogEvents'],
               resources: [`arn:aws:logs:${region}:${account}:log-group:/aws/lambda/${FUNCTION_NAME}:*`]
+            }),
+            new PolicyStatement({
+              sid: 'PublishFailureAlerts',
+              actions: ['sns:Publish'],
+              resources: [alertsArn]
             })
           ]
         })
@@ -164,6 +177,12 @@ export class InboundStack extends Stack {
     Validations.of(this.forwarder).acknowledge({
       id: 'AwsSolutions-L1',
       reason: 'The app and mail forwarder run on Node 24 LTS; the Lambda runtime moves with the repo LTS upgrade.'
+    });
+    // Async SES invocations that fail after retries notify glazecalc-alerts directly (0 CloudWatch alarms).
+    new CfnEventInvokeConfig(this, 'ForwarderFailureAlert', {
+      functionName: this.forwarder.functionName,
+      qualifier: '$LATEST',
+      destinationConfig: { onFailure: { destination: alertsArn } }
     });
 
     // Step 5: SES may invoke it for this account and this rule only.

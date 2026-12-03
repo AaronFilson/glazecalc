@@ -11,6 +11,8 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const ALLOWED = path.join(ROOT, 'scripts', 'audit-allowed.json');
 const SEVERE = ['high', 'critical'];
+/** Every lockfile in the repository: the app's own and the three standalone tools. */
+export const LOCKFILES = ['.', 'deploy/cdk', 'scripts/lighthouse', 'scripts/mcp-conformance'];
 
 /**
  * The advisories in an `npm audit --json` report, once each, with the packages they are in. A package
@@ -50,26 +52,40 @@ export function judge(report, allowed, today) {
   return { failing, waiting, unused };
 }
 
-if (import.meta.main ?? process.argv[1] === import.meta.filename) {
-  const audit = spawnSync('npm', ['audit', '--json'], {
-    cwd: ROOT,
+function runNpmAudit(cwd) {
+  const [bin, args] =
+    process.platform === 'win32'
+      ? [process.env.ComSpec || 'cmd.exe', ['/d', '/s', '/c', 'npm audit --json --package-lock-only']]
+      : ['npm', ['audit', '--json', '--package-lock-only']];
+  return spawnSync(bin, args, {
+    cwd,
     encoding: 'utf8',
-    maxBuffer: 64 * 1024 * 1024,
-    shell: process.platform === 'win32'
+    maxBuffer: 64 * 1024 * 1024
   });
-  let report;
-  try {
-    report = JSON.parse(audit.stdout);
-  } catch {
-    console.error('npm audit gave no report:\n' + (audit.stderr || audit.stdout || audit.error));
-    process.exit(2);
-  }
-  if (report.error) {
-    console.error('npm audit could not run: ' + (report.error.summary ?? JSON.stringify(report.error)));
-    process.exit(2);
+}
+
+if (import.meta.main ?? process.argv[1] === import.meta.filename) {
+  const merged = { vulnerabilities: {} };
+  for (const rel of LOCKFILES) {
+    const audit = runNpmAudit(path.join(ROOT, rel));
+    let report;
+    try {
+      report = JSON.parse(audit.stdout);
+    } catch {
+      console.error(`npm audit in ${rel} gave no report:\n` + (audit.stderr || audit.stdout || audit.error));
+      process.exit(2);
+    }
+    if (report.error) {
+      console.error(`npm audit in ${rel} could not run: ` + (report.error.summary ?? JSON.stringify(report.error)));
+      process.exit(2);
+    }
+    for (const [pkg, vuln] of Object.entries(report.vulnerabilities ?? {})) {
+      const key = rel === '.' ? pkg : `${rel}:${pkg}`;
+      merged.vulnerabilities[key] = vuln;
+    }
   }
   const allowed = JSON.parse(readFileSync(ALLOWED, 'utf8'));
-  const { failing, waiting, unused } = judge(report, allowed, new Date().toISOString().slice(0, 10));
+  const { failing, waiting, unused } = judge(merged, allowed, new Date().toISOString().slice(0, 10));
   for (const advisory of waiting)
     console.log(
       `Allowed until ${advisory.allowance.until}: ${advisory.id} in ${advisory.packages.join(', ')}, ${advisory.title}`

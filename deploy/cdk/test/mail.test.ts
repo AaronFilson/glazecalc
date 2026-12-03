@@ -17,37 +17,31 @@ describe('mail stack', () => {
     mail.resourceCountIs('AWS::Route53::RecordSet', 0);
   });
 
-  it('alarms on the bounce rate over 4% and the complaint rate over 0.08%, to glazecalc-alerts', () => {
+  it('alarms on the bounce rate over 4%, to glazecalc-alerts', () => {
     const { mail } = builtWithDefaults().templates;
     mail.hasResourceProperties('AWS::SNS::Topic', { TopicName: 'glazecalc-alerts' });
     mail.resourceCountIs('AWS::SNS::Subscription', 0);
+    mail.resourceCountIs('AWS::CloudWatch::Alarm', 1);
     const topic = { Ref: mail.getResourceId('AWS::SNS::Topic') };
-    const expected = [
-      ['glazecalc-ses-bounce-rate', 'Reputation.BounceRate', 0.04],
-      ['glazecalc-ses-complaint-rate', 'Reputation.ComplaintRate', 0.0008]
-    ] as const;
-    for (const [name, metric, threshold] of expected) {
-      const alarm = resourceNamed(mail, 'AWS::CloudWatch::Alarm', 'AlarmName', name);
-      assert.deepEqual(alarm.Properties, {
-        AlarmName: name,
-        Namespace: 'AWS/SES',
-        MetricName: metric,
-        Statistic: 'Maximum',
-        Period: 900,
-        EvaluationPeriods: 1,
-        Threshold: threshold,
-        ComparisonOperator: 'GreaterThanThreshold',
-        TreatMissingData: 'notBreaching',
-        AlarmActions: [topic],
-        OKActions: [topic]
-      });
-    }
+    const alarm = resourceNamed(mail, 'AWS::CloudWatch::Alarm', 'AlarmName', 'glazecalc-ses-bounce-rate');
+    assert.deepEqual(alarm.Properties, {
+      AlarmName: 'glazecalc-ses-bounce-rate',
+      Namespace: 'AWS/SES',
+      MetricName: 'Reputation.BounceRate',
+      Statistic: 'Maximum',
+      Period: 900,
+      EvaluationPeriods: 1,
+      Threshold: 0.04,
+      ComparisonOperator: 'GreaterThanThreshold',
+      TreatMissingData: 'notBreaching',
+      AlarmActions: [topic],
+      OKActions: [topic]
+    });
   });
 
-  it('takes the alarm names from the context, since the README gives none', () => {
-    const { templates } = build({ bounceAlarmName: 'glazecalc-bounces', complaintAlarmName: 'glazecalc-complaints' });
+  it('takes the bounce alarm name from the context, since the README gives none', () => {
+    const { templates } = build({ bounceAlarmName: 'glazecalc-bounces' });
     templates.mail.hasResourceProperties('AWS::CloudWatch::Alarm', { AlarmName: 'glazecalc-bounces' });
-    templates.mail.hasResourceProperties('AWS::CloudWatch::Alarm', { AlarmName: 'glazecalc-complaints' });
     assert.throws(() => build({ bounceAlarmName: 'other-alarm' }), /bounceAlarmName must match/);
   });
 

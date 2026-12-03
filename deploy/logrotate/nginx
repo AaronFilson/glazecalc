@@ -14,6 +14,11 @@
     sharedscripts
     postrotate
         # Reopen the log files (nginx writes to the renamed ones until told).
-        [ ! -f /run/nginx.pid ] || kill -USR1 "$(cat /run/nginx.pid)"
+        systemctl kill --signal=USR1 --kill-who=main nginx.service >/dev/null 2>&1 || true
+    endscript
+    lastaction
+        # notifempty skips empty active logs (such as stopped staging), which would
+        # otherwise keep rotated .log.1..gz files with client IPs past 14 days.
+        find /var/log/nginx -maxdepth 1 -name '*.log.*' -mtime +14 -delete
     endscript
 }

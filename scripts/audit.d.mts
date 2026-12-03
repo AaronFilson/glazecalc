@@ -16,6 +16,8 @@ export interface Advisory {
   packages: string[];
 }
 
+/** Every lockfile directory scripts/audit.mjs checks. */
+export const LOCKFILES: string[];
 /** The advisories in an `npm audit --json` report, once each. */
 export function advisoriesOf(report: { vulnerabilities?: Record<string, { via?: unknown[] }> }): Advisory[];
 /** What the audit comes to on a day: what fails it, what is allowed, and allowances no longer needed. */

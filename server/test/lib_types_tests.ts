@@ -1,16 +1,17 @@
 import { readdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import ts from 'typescript';
 import { expect } from './support/app.ts';
 
-// lib/ is CommonJS with a hand-written .d.ts beside each module. Its type check
-// (lib/tsconfig.json) holds each module's use of another to that one's .d.ts,
-// but a module's own exports are compared with nothing: TypeScript reads only
-// the .d.ts. So a renamed or removed export would pass the type check and fail
-// when the page runs. This compares the values each .d.ts declares (functions,
-// constants, classes; not types) with what its .js exports.
-const LIB = path.resolve(import.meta.dirname, '..', '..', 'lib');
+// lib/, scripts/ and data/ pair JavaScript modules with hand-written .d.ts /
+// .d.mts declarations. TypeScript checks callers against those declarations,
+// but compares a declaration's own exports with nothing unless we inspect both.
+const ROOT = path.resolve(import.meta.dirname, '..', '..');
+const LIB = path.join(ROOT, 'lib');
+const SCRIPTS = path.join(ROOT, 'scripts');
+const DATA = path.join(ROOT, 'data');
 const require = createRequire(import.meta.url);
 
 const declarations = (dir: string): string[] =>
@@ -18,12 +19,20 @@ const declarations = (dir: string): string[] =>
     const file = path.join(dir, entry.name);
     // The core (lib/core) is TypeScript: its types are its source, which tsc -p lib/core checks.
     if (entry.isDirectory()) return file === path.join(LIB, 'core') ? [] : declarations(file);
-    return entry.name.endsWith('.d.ts') ? [file] : [];
+    return entry.name.endsWith('.d.ts') || entry.name.endsWith('.d.mts') ? [file] : [];
   });
+
+const extraDeclarations = [
+  ...readdirSync(SCRIPTS)
+    .filter((name) => name.endsWith('.d.mts') || name.endsWith('.d.ts'))
+    .map((name) => path.join(SCRIPTS, name)),
+  path.join(DATA, 'index.d.ts')
+];
 
 describe('lib types', () => {
   const files = declarations(LIB);
-  const program = ts.createProgram(files, { noEmit: true, types: [] });
+  const allDeclarations = [...files, ...extraDeclarations];
+  const program = ts.createProgram(allDeclarations, { noEmit: true, types: ['node'] });
   const checker = program.getTypeChecker();
 
   /** The values a .d.ts exports, following export * to the modules it names. */
@@ -48,7 +57,7 @@ describe('lib types', () => {
     // lib/tsconfig.json checks only the .d.ts files its JavaScript reaches, and the server's and the
     // client's checks skip declaration files, so entry points such as recipe/index.d.ts were checked by
     // nothing. This checks every one, with the library's own settings.
-    const checked = ts.createProgram(files, {
+    const checked = ts.createProgram(allDeclarations, {
       noEmit: true,
       target: ts.ScriptTarget.ES2024,
       lib: ['lib.es2024.d.ts'],
@@ -58,7 +67,7 @@ describe('lib types', () => {
       skipLibCheck: false
     });
     const problems = ts.getPreEmitDiagnostics(checked).map((diagnostic) => {
-      const where = diagnostic.file ? path.relative(LIB, diagnostic.file.fileName) + ': ' : '';
+      const where = diagnostic.file ? path.relative(ROOT, diagnostic.file.fileName) + ': ' : '';
       return where + ts.flattenDiagnosticMessageText(diagnostic.messageText, '\n');
     });
     expect(problems).to.eql([]);
@@ -103,6 +112,20 @@ describe('lib types', () => {
       .replace(/\.d\.ts$/, '');
     it(`lib/${name}.js exports what lib/${name}.d.ts declares`, () => {
       const exported = Object.keys(require(file.replace(/\.d\.ts$/, '.js')) as object).sort();
+      expect(exported).to.eql(declared(file));
+    });
+  }
+
+  for (const file of extraDeclarations) {
+    const rel = path.relative(ROOT, file).replace(/\\/g, '/');
+    const impl = file.endsWith('.d.mts') ? file.replace(/\.d\.mts$/, '.mjs') : file.replace(/\.d\.ts$/, '.js');
+    const implRel = path.relative(ROOT, impl).replace(/\\/g, '/');
+    it(`${implRel} exports what ${rel} declares`, async () => {
+      const exported = file.endsWith('.d.mts')
+        ? Object.keys((await import(pathToFileURL(impl).href)) as object)
+            .filter((k) => k !== 'default' || declared(file).includes('default'))
+            .sort()
+        : Object.keys(require(impl) as object).sort();
       expect(exported).to.eql(declared(file));
     });
   }

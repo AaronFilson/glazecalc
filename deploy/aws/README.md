@@ -31,9 +31,8 @@ region **us-west-2** (where the old instance is), image registry **GHCR**, Mongo
 stop, `modify-instance-attribute --instance-type`, start if memory gets tight). The account ID 724654236968 is
 in every JSON document here as well, except the command documents (`deploy-document.json`,
 `staging-deploy-document.json`), `instance-trust.json` and `dlm-policy.json`. The region is in those documents
-too, except `github-oidc-trust.json`, `github-oidc-trust-staging.json`, `mail-forwarder-trust.json` and
-`staging-images-policy.json`. `setup-github-deploy.sh` and `create-inbound.sh` name both, and `create-mailer.sh`
-the region.
+too, except `github-oidc-trust.json`, `github-oidc-trust-staging.json` and `mail-forwarder-trust.json`.
+`setup-github-deploy.sh` and `create-inbound.sh` name both, and `create-mailer.sh` the region.
 
 ```bash
 REGION=us-west-2
@@ -103,14 +102,6 @@ aws s3api put-bucket-lifecycle-configuration --bucket "$BUCKET" --lifecycle-conf
 (New buckets already encrypt objects with SSE-S3 by default.) Each dump has a copy of the deletion log
 beside it (`<dump>.deletions.archive.gz`), which the same rule expires; see "Restoring a backup"
 in [deploy/README.md](../README.md).
-
-Optional, for staging: the S3 route for staging images ([deploy/README.md](../README.md), "Staging", step 8)
-adds a second rule, `expire-staging-images` (uploads under `staging-images/` deleted after 7 days), and an
-inline policy on the instance role (section 4), `glazecalc-staging-images`
-([staging-images-policy.json](staging-images-policy.json)), which lets the instance read them. The command
-above replaces every rule, so it would drop the second one; step 8's command keeps both. The CDK stack
-declares the rule and the policy only when its setting `stagingImages` is `true`
-([deploy/cdk/README.md](../cdk/README.md#settings)).
 
 ## 4. Admin: instance role
 

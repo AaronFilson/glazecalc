@@ -23,8 +23,9 @@ const { pageSources } = require('../lib/page-dates.js');
 export const PRODUCTION = 'https://glazecalcapp.com';
 export const ENDPOINT = 'https://api.indexnow.org/indexnow';
 
-/** The paths whose change can change what a page shows. */
-const CONTENT = /^(client\/|docs\/guides\/|lib\/|data\/|server\/lib\/pages\.ts$)/;
+/** The paths whose change can change what a page shows (excluding tests and translation fingerprints). */
+const CONTENT =
+  /^(?!client\/i18n-fingerprints\/|lib\/(?:core|catalog)\/(?:test|scripts|docs|\.github)\/|data\/famous-glazes\/fixtures\/)(?!.*\.spec\.ts$)(?:client\/|docs\/guides\/|lib\/|data\/|server\/lib\/pages\.ts$)/;
 
 /**
  * Whether a list of changed files (as git diff --name-only writes them) changes what a page shows.
@@ -151,7 +152,9 @@ const MEANING = {
  *   fetch?: typeof fetch }} options
  * @returns {Promise<string>}
  */
-export async function ping({ site, to, from, changedFiles = gitChangedFiles, fetch: get = fetch }) {
+const timedFetch = (url, init = {}) => fetch(url, { signal: AbortSignal.timeout(25_000), ...init });
+
+export async function ping({ site, to, from, changedFiles = gitChangedFiles, fetch: get = timedFetch }) {
   try {
     site = site.replace(/\/$/, '');
     if (site !== PRODUCTION) return `Not sent: ${site} is not ${PRODUCTION}.`;
@@ -218,11 +221,35 @@ export async function ping({ site, to, from, changedFiles = gitChangedFiles, fet
  * @param {string} to
  * @returns {string[]}
  */
+const SUBMODULES = new Set(['lib/core', 'lib/catalog']);
+
 export function gitChangedFiles(from, to) {
   if (!/^[0-9a-f]{40}$/.test(from)) throw new Error(`the last commit sent (${from}) is not a full SHA`);
-  return execFileSync('git', ['diff', '--name-only', '--end-of-options', from, to], { encoding: 'utf8' })
+  const top = execFileSync('git', ['diff', '--name-only', '--end-of-options', from, to], { encoding: 'utf8' })
     .split('\n')
     .filter(Boolean);
+  const expanded = [];
+  for (const file of top) {
+    if (!SUBMODULES.has(file)) {
+      expanded.push(file);
+      continue;
+    }
+    const raw = execFileSync('git', ['diff', '--raw', '--no-abbrev', '--end-of-options', from, to, '--', file], {
+      encoding: 'utf8'
+    });
+    const m = /^:160000 160000 ([0-9a-f]{40}) ([0-9a-f]{40})\b/m.exec(raw);
+    if (!m || /^0+$/.test(m[1]) || /^0+$/.test(m[2])) {
+      expanded.push(file);
+      continue;
+    }
+    const inner = execFileSync('git', ['-C', file, 'diff', '--name-only', '--end-of-options', m[1], m[2]], {
+      encoding: 'utf8'
+    })
+      .split('\n')
+      .filter(Boolean);
+    expanded.push(...inner.map((sub) => `${file}/${sub}`));
+  }
+  return expanded;
 }
 
 /**

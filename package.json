@@ -16,7 +16,7 @@
     "start": "node --env-file-if-exists=.env server/main.ts",
     "lint": "eslint .",
     "pretypecheck": "node scripts/check-submodules.mjs",
-    "typecheck": "tsc -p server && tsc -p lib && tsc -p lib/core && tsc -p lib/catalog",
+    "typecheck": "tsc -p server && tsc -p lib && tsc -p lib/core && tsc -p lib/catalog && ngc -p tsconfig.app.json --noEmit && ngc -p tsconfig.spec.json --noEmit",
     "check:i18n": "node scripts/i18n-check.mjs",
     "check:audit": "node scripts/audit.mjs",
     "i18n:sources": "node scripts/i18n-sources.mjs",

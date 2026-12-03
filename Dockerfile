@@ -65,8 +65,9 @@ COPY --from=build /app/dist/glazecalc/prerendered ./dist/glazecalc/prerendered
 # The official Node images include an unprivileged "node" user.
 USER node
 EXPOSE 3000
-# The slim image has no curl, so the check uses Node's built-in fetch.
-HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
-  CMD ["node", "-e", "fetch('http://127.0.0.1:' + process.env.PORT + '/api/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+# The slim image has no curl, so the check uses lightweight node:http rather
+# than booting full Undici fetch, with a 90s start period for index startup.
+HEALTHCHECK --interval=30s --timeout=10s --start-period=90s --retries=3 \
+  CMD ["node", "--max-old-space-size=32", "-e", "require('node:http').get('http://127.0.0.1:' + process.env.PORT + '/api/health', (r) => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"]
 # The server is TypeScript; Node 24 runs it as it is, removing the types as it loads.
 CMD ["node", "server/main.ts"]

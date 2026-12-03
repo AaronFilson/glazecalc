@@ -84,12 +84,15 @@ const start = async () => {
 void start();
 
 // docker stop and systemd send SIGTERM (Ctrl+C sends SIGINT): finish requests
-// in progress and close the database connection, but give up after 10 seconds.
+// in progress and close the database connection inside Docker's 10s grace window.
 for (const signal of ['SIGTERM', 'SIGINT'] as const) {
   process.once(signal, () => {
     log.info('Shutting down', { signal });
-    setTimeout(() => process.exit(1), 10000).unref();
     const disconnect = () => void mongoose.disconnect().finally(() => process.exit(0));
+    setTimeout(() => {
+      server?.closeAllConnections();
+      void mongoose.disconnect().finally(() => process.exit(1));
+    }, 8000).unref();
     if (server) server.close(disconnect);
     else disconnect();
   });

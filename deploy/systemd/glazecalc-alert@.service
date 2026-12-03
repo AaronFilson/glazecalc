@@ -1,0 +1,9 @@
+[Unit]
+Description=Publish SNS failure alert for %i
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/glazecalc/alert.sh %i
+TimeoutStartSec=60

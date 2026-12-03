@@ -193,15 +193,17 @@ const main = () => {
       console.log('Building the client for the browser tests (' + reason + ')...');
       const started = Date.now();
       fs.rmSync(paths(ROOT).marker, { force: true });
-      const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm';
       const script = prerender === 'none' ? 'build:browser' : 'build';
       const env =
         prerender !== 'none' && prerender !== 'all' ? { ...process.env, PRERENDER_CODES: prerender } : process.env;
-      const build = spawnSync(npm, ['run', script], {
+      const [bin, args] =
+        process.platform === 'win32'
+          ? [process.env.ComSpec || 'cmd.exe', ['/d', '/s', '/c', `npm run ${script}`]]
+          : ['npm', ['run', script]];
+      const build = spawnSync(bin, args, {
         cwd: ROOT,
         env,
-        stdio: 'inherit',
-        shell: process.platform === 'win32'
+        stdio: 'inherit'
       });
       if (build.status !== 0) return build.status ?? 1;
       markBuilt(ROOT, started, prerender);
