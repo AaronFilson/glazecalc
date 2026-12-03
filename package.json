@@ -118,7 +118,7 @@
     "@types/mocha": "10.0.10",
     "@types/node": "24.19.2",
     "@types/nodemailer": "8.0.2",
-    "@types/oidc-provider": "9.13.1",
+    "@types/oidc-provider": "9.15.0",
     "@vitest/coverage-v8": "5.1.1",
     "angular-eslint": "22.8.0",
     "bootstrap": "5.3.9",
