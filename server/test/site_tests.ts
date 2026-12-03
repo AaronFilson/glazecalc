@@ -1,6 +1,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import * as mailer from '../lib/mailer.ts';
 import { pageHtml } from '../lib/pages.ts';
 import * as site from '../lib/site.ts';
@@ -192,9 +193,14 @@ describe('the staging banner', () => {
   it('leaves every prerendered page as it was in production', function () {
     if (!fs.existsSync(PRERENDERED)) this.skip();
     unset();
-    const files = (fs.readdirSync(PRERENDERED, { recursive: true }) as string[]).filter((f) => f.endsWith('.html'));
+    const files = (fs.readdirSync(PRERENDERED, { recursive: true }) as string[]).filter(
+      (f) => f.endsWith('.html') || f.endsWith('.html.gz')
+    );
     for (const file of files.slice(0, 50)) {
-      const html = fs.readFileSync(path.join(PRERENDERED, file), 'utf8');
+      const full = path.join(PRERENDERED, file);
+      const html = file.endsWith('.gz')
+        ? zlib.gunzipSync(fs.readFileSync(full)).toString('utf8')
+        : fs.readFileSync(full, 'utf8');
       expect(pageHtml(html, '/guides', 'https://glazecalcapp.com', {}, undefined, true)).to.equal(
         pageHtml(html, '/guides', 'https://glazecalcapp.com', {}, undefined, true, '')
       );
