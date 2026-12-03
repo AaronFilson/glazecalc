@@ -116,7 +116,7 @@
     "@types/express": "5.0.6",
     "@types/jsonwebtoken": "9.0.10",
     "@types/mocha": "10.0.10",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@types/nodemailer": "8.0.2",
     "@types/oidc-provider": "9.13.1",
     "@vitest/coverage-v8": "5.1.1",
