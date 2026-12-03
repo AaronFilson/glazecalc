@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Log masuk",
+    "keepHeading": "Simpan hasil kerja anda",
+    "signUpHeading": "Cipta akaun anda",
+    "signInLead": "Selamat kembali ke buku nota sepuh anda.",
+    "keepLead": "Simpan semua yang anda hasilkan sebagai {name}: tambahkan e-mel dan kata laluan. Ia kekal percuma.",
+    "signUpLead": "Percuma. Resipi, bahan dan nota anda disimpan secara peribadi untuk akaun anda.",
+    "trialNote": "Sudah mempunyai akaun? Log masuk membawa apa yang anda hasilkan sebagai {name} ke dalamnya. Baru di sini? <signup>Cipta akaun</signup> untuk menyimpannya.",
+    "email": "E-mel",
+    "password": "Kata laluan",
+    "passwordHint": "Sekurang-kurangnya 8 aksara.",
+    "confirmation": "Sahkan kata laluan",
+    "keepSignedIn": "Kekalkan saya log masuk pada peranti ini",
+    "passwordMissing": "Masukkan kata laluan anda.",
+    "createAccount": "Cipta akaun",
+    "signIn": "Log masuk",
+    "haveAccount": "Sudah mempunyai akaun? <signin>Log masuk</signin>",
+    "privacy": "E-mel anda dan apa yang anda simpan digunakan hanya untuk mengendalikan akaun anda, dan disimpan dengan Amazon Web Services di AS. <privacy>Cara Glazecalc mengendalikan data anda</privacy>",
+    "terms": "Dengan mencipta akaun, anda bersetuju dengan <terms>Terma penggunaan</terms>.",
+    "dataNotice": "Glazecalc ialah projek percuma dan sumber terbuka, dan akaun disimpan pada pelayan di Amerika Syarikat. Anda boleh membaca panduan dan mencuba kalkulator tanpa akaun, atau menjalankan salinan anda sendiri. Sama ada untuk mencipta akaun di sini ialah keputusan anda sendiri, dan projek ini tidak menerima sebarang tanggungjawab terhadapnya. <where>Di mana akaun anda disimpan, dan pilihan anda</where>",
+    "forgot": "Lupa kata laluan anda? Tetapkan semula",
+    "newHere": "Baru di sini? <signup>Cipta akaun percuma</signup>",
+    "signUpFailed": "Ralat: akaun tidak dapat dicipta.",
+    "signInFailed": "Ralat: tidak dapat log masuk.",
+    "or": "atau",
+    "passkeySignIn": "Log masuk dengan kunci laluan",
+    "passkeyHint": "Kunci laluan menggunakan cap jari, wajah atau kunci skrin anda sebagai ganti kata laluan. Tambahkan satu pada halaman akaun anda."
+  },
+  "secondStep": {
+    "heading": "Pengesahan dua langkah",
+    "signingInAs": "Kata laluan anda betul. Satu langkah lagi untuk log masuk sebagai {email}.",
+    "leadCode": "Buka aplikasi pengesah anda dan masukkan kod yang dipaparkan untuk Glazecalc.",
+    "leadPasskey": "Gunakan kunci laluan anda untuk melengkapkan log masuk.",
+    "leadRecovery": "Masukkan satu daripada kod pemulihan yang anda simpan semasa menghidupkan pengesahan dua langkah. Setiap kod berfungsi sekali sahaja.",
+    "code": "Kod daripada aplikasi pengesah anda",
+    "codeHint": "{digits} digit. Kod baharu dipaparkan setiap 30 saat.",
+    "codeFormat": "Masukkan kod {digits} digit daripada aplikasi pengesah anda.",
+    "recoveryCode": "Kod pemulihan",
+    "recoveryHint": "Kelihatannya seperti abcde-12345.",
+    "recoveryMissing": "Masukkan satu daripada kod pemulihan anda.",
+    "finish": "Lengkapkan log masuk",
+    "usePasskey": "Gunakan kunci laluan",
+    "noPasskeysHere": "Pelayar ini tidak dapat menggunakan kunci laluan. Gunakan cara lain di bawah, atau log masuk pada peranti yang menyokongnya.",
+    "useRecovery": "Gunakan kod pemulihan sebagai gantinya",
+    "useApp": "Gunakan aplikasi pengesah anda sebagai gantinya",
+    "startOver": "Mula semula",
+    "reloadNote": "Langkah ini menunggu selama {minutes} minit. Jika anda meninggalkan atau memuat semula halaman ini, anda perlu memasukkan kata laluan anda semula.",
+    "expired": "Proses log masuk mengambil masa terlalu lama. Sila masukkan kata laluan anda semula."
+  },
+  "passkey": {
+    "cancelled": "Kunci laluan tidak digunakan: permintaan dibatalkan atau tamat masa, atau peranti ini tiada kunci laluan untuk Glazecalc. Sila cuba lagi, atau gunakan cara lain.",
+    "registered": "Kunci laluan ini sudah ada pada akaun anda.",
+    "browserFailed": "Pelayar ini tidak dapat menggunakan kunci laluan. Sila cuba lagi, atau gunakan cara lain."
+  },
+  "forgot": {
+    "heading": "Tetapkan semula kata laluan anda",
+    "checkInbox": "Semak peti masuk dan folder spam anda. Jika tiada apa-apa yang tiba, semak alamatnya dan minta sekali lagi.",
+    "intro": "Masukkan e-mel untuk akaun anda, dan kami akan menghantar pautan untuk memilih kata laluan baharu.",
+    "email": "E-mel:",
+    "send": "Hantar pautan tetapan semula",
+    "back": "Kembali ke log masuk",
+    "failed": "Ralat: e-mel tetapan semula tidak dapat dihantar. Sila cuba lagi."
+  },
+  "reset": {
+    "heading": "Pilih kata laluan baharu",
+    "signIn": "Log masuk",
+    "incomplete": "Halaman ini memerlukan pautan daripada e-mel tetapan semula kata laluan, dan pautan ini tidak lengkap.",
+    "askAgain": "Minta pautan baharu",
+    "password": "Kata laluan baharu:",
+    "confirmation": "Sahkan kata laluan baharu:",
+    "save": "Simpan kata laluan baharu",
+    "hint": "Sekurang-kurangnya 8 aksara. Setiap peranti yang log masuk ke akaun ini akan dilog keluar.",
+    "failed": "Ralat: kata laluan tidak dapat ditukar. Sila cuba lagi.",
+    "secondStep": "Jika akaun anda menggunakan pengesahan dua langkah, anda masih memerlukan aplikasi pengesah, kunci laluan atau kod pemulihan untuk log masuk."
+  },
+  "account": {
+    "trialTitle": "Cubaan anda",
+    "trialLead": "Anda sedang mencuba Glazecalc sebagai {name}.",
+    "keepHeading": "Simpan hasil kerja anda",
+    "keepText": "Cubaan ini dan semua kandungannya akan dibuang pada {date}. Cipta akaun percuma untuk menyimpannya: resipi, bahan dan nota anda kekal seperti sedia ada, dan {name} kekal sebagai nama paparan anda.",
+    "createAccount": "Cipta akaun",
+    "title": "Akaun anda",
+    "signedInAs": "Log masuk sebagai {email}.",
+    "contents": "Pada halaman ini",
+    "changeHeading": "Tukar kata laluan anda",
+    "current": "Kata laluan semasa",
+    "currentMissing": "Masukkan kata laluan semasa anda.",
+    "password": "Kata laluan baharu",
+    "passwordHint": "Sekurang-kurangnya 8 aksara. Peranti lain yang log masuk ke akaun ini akan dilog keluar.",
+    "confirmation": "Sahkan kata laluan baharu",
+    "change": "Tukar kata laluan",
+    "changeFailed": "Ralat: kata laluan tidak dapat ditukar. Sila cuba lagi.",
+    "deleteHeading": "Padam akaun anda",
+    "deleteText": "Ini memadamkan akaun anda dan semua yang anda simpan: resipi, bahan, bahan tambah, nota, log pembakaran dan nasihat. Ia tidak boleh dibuat asal.",
+    "deletePassword": "Kata laluan anda, untuk pengesahan",
+    "deletePasswordMissing": "Masukkan kata laluan anda untuk pengesahan.",
+    "delete": "Padam akaun saya",
+    "deleteFailed": "Ralat: akaun tidak dapat dipadam. Sila cuba lagi.",
+    "unverifiedHeading": "Sahkan e-mel anda",
+    "unverifiedText": "Kami menghantar pautan ke {email} semasa anda mencipta akaun ini. Bukanya untuk mengesahkan bahawa alamat ini milik anda. Sebelum itu, kami hanya menghantar e-mel kepadanya apabila anda meminta, seperti tetapan semula kata laluan.",
+    "resend": "Hantar pautan sekali lagi",
+    "resendFailed": "Ralat: pautan tidak dapat dihantar. Sila cuba lagi.",
+    "emailHeading": "Tukar e-mel anda",
+    "emailText": "Kami menghantar pautan ke alamat baharu, dan e-mel anda bertukar apabila anda membukanya. Kami juga memaklumkan alamat semasa anda. Setiap peranti yang log masuk ke akaun ini akan dilog keluar.",
+    "newEmail": "E-mel baharu",
+    "emailPassword": "Kata laluan anda, untuk pengesahan",
+    "emailSend": "Hantar pautan",
+    "emailFailed": "Ralat: pautan tidak dapat dihantar. Sila cuba lagi.",
+    "signOutHeading": "Log keluar di semua peranti",
+    "signOutText": "Melog keluar anda pada setiap peranti, termasuk peranti ini, serta menghentikan token akses dan pautan kongsi anda. Gunakan ini jika anda kehilangan peranti atau mengesyaki orang lain mempunyai maklumat log masuk anda.",
+    "signOutButton": "Log keluar di semua peranti",
+    "signOutFailed": "Ralat: tidak dapat log keluar. Sila cuba lagi.",
+    "confirmStep": "Pengesahan dua langkah dihidupkan, jadi sahkan identiti anda: kata laluan anda dan langkah kedua."
+  },
+  "mfa": {
+    "heading": "Pengesahan dua langkah",
+    "intro": "Minta langkah kedua semasa anda log masuk selain kata laluan anda: kod daripada aplikasi pengesah atau kunci laluan. Dengan itu, seseorang yang mengetahui kata laluan anda tetap tidak dapat masuk.",
+    "loadFailed": "Pengesahan dua langkah anda tidak dapat dimuatkan. Sila muat semula halaman.",
+    "on": "Pengesahan dua langkah dihidupkan.",
+    "onText": "Anda log masuk dengan kata laluan dan langkah kedua, atau dengan kunci laluan sahaja.",
+    "off": "Pengesahan dua langkah dimatikan.",
+    "badgeOn": "Dihidupkan",
+    "badgeOff": "Dimatikan",
+    "offText": "Untuk menghidupkannya, sediakan aplikasi pengesah atau tambahkan kunci laluan.",
+    "confirmEmailFirst": "Sahkan e-mel anda dahulu di atas. Kami menggunakannya untuk memaklumkan anda tentang perubahan cara anda log masuk, dan untuk membantu jika anda kehilangan langkah kedua.",
+    "appHeading": "Aplikasi pengesah",
+    "appText": "Aplikasi pada telefon anda atau dalam pengurus kata laluan anda memaparkan kod baharu setiap 30 saat untuk dimasukkan semasa anda log masuk.",
+    "addApp": "Sediakan aplikasi pengesah",
+    "removeApp": "Buang aplikasi pengesah",
+    "added": "Ditambahkan pada {date}.",
+    "lastUsed": "Kali terakhir digunakan pada {date}.",
+    "notUsed": "Belum digunakan.",
+    "passkeysHeading": "Kunci laluan",
+    "passkeysText": "Kunci laluan melog masuk anda dengan cap jari, wajah atau kunci skrin pada peranti ini atau telefon anda. Ia boleh menjadi langkah kedua anda, atau melog masuk anda sendiri tanpa kata laluan.",
+    "noPasskeysHere": "Pelayar ini tidak dapat mencipta atau menggunakan kunci laluan. Cuba pelayar atau peranti lain.",
+    "addPasskey": "Tambah kunci laluan",
+    "removePasskey": "Buang kunci laluan",
+    "rename": "Tukar nama",
+    "remove": "Buang",
+    "renameLabel": "Nama baharu untuk \"{name}\"",
+    "saveName": "Simpan nama",
+    "name": "Nama untuk kunci laluan",
+    "nameHint": "Supaya anda dapat membezakan kunci laluan anda, seperti \"Komputer riba\" atau \"Telefon\".",
+    "nameCheck": "Beri kunci laluan nama sepanjang 1 hingga {most} aksara.",
+    "passkeyLimit": "Anda mempunyai {most} kunci laluan, iaitu jumlah maksimum yang boleh dimiliki satu akaun. Buang satu untuk menambah yang lain.",
+    "codesTitle": "Kod pemulihan",
+    "codesLeft": "{count, plural, other {# daripada {total} kod pemulihan berbaki.}} Jika anda tidak dapat menggunakan aplikasi atau kunci laluan, satu kod membolehkan anda log masuk sebagai gantinya. Setiap kod berfungsi sekali sahaja.",
+    "codesLow": "Cipta kod baharu tidak lama lagi. Jika kehabisan dan anda kehilangan aplikasi serta kunci laluan, anda tidak akan dapat log masuk.",
+    "newCodes": "Cipta kod pemulihan baharu",
+    "offHeading": "Mematikannya",
+    "offWhat": "Pengesahan dua langkah kekal dihidupkan selagi anda mempunyai aplikasi pengesah atau kunci laluan. Membuang yang terakhir akan mematikannya, dan selepas itu:",
+    "offPassword": "Log masuk hanya memerlukan kata laluan anda, jadi sesiapa yang mengetahuinya boleh log masuk.",
+    "offCodes": "Kod pemulihan anda berhenti berfungsi.",
+    "offSignOut": "Setiap peranti lain yang log masuk ke akaun anda akan dilog keluar. Peranti ini kekal log masuk.",
+    "offEmail": "Kami menghantar e-mel kepada anda bahawa ia telah dimatikan.",
+    "offRemoveApp": "Matikan pengesahan dua langkah (buang aplikasi)",
+    "offRemoveAppFirst": "Buang aplikasi untuk mula mematikannya",
+    "offPasskeys": "{count, plural, other {Untuk mematikannya, buang # kunci laluan anda di bawah Kunci laluan, di atas.}}",
+    "offPasskeysToo": "{count, plural, other {Anda juga mempunyai # kunci laluan: buang di bawah Kunci laluan, di atas, serta aplikasi tersebut.}}",
+    "addAppText": "Untuk menyediakan aplikasi pengesah, sahkan identiti anda dahulu.",
+    "removeAppText": "Untuk membuang aplikasi pengesah, sahkan identiti anda.",
+    "addPasskeyText": "Namakan kunci laluan dan sahkan identiti anda. Kemudian pelayar anda akan meminta anda mencipta kunci laluan.",
+    "removePasskeyText": "Untuk membuang kunci laluan \"{name}\", sahkan identiti anda.",
+    "newCodesText": "Kod baharu menggantikan kod lama anda yang berhenti berfungsi. Sahkan identiti anda.",
+    "lastFactor": "Ini ialah langkah kedua terakhir anda, jadi pengesahan dua langkah akan dimatikan dan kod pemulihan anda akan berhenti berfungsi.",
+    "continue": "Teruskan",
+    "cancel": "Batal",
+    "password": "Kata laluan anda",
+    "factorLegend": "Dan langkah kedua anda",
+    "passkeyNext": "Pelayar anda akan meminta kunci laluan anda apabila anda meneruskan.",
+    "passkeyReadyText": "Terima kasih. Sekarang cipta kunci laluan \"{name}\": apabila anda menekan butang tersebut, pelayar anda meminta cap jari, wajah atau kunci skrin anda, atau telefon anda. Jika ia tidak berjaya, anda boleh cuba lagi selama {minutes} minit tanpa pengesahan semula.",
+    "passkeyCreate": "Tambah kunci laluan sekarang",
+    "useApp": "Gunakan aplikasi pengesah anda sebagai gantinya",
+    "usePasskey": "Gunakan kunci laluan sebagai gantinya",
+    "useRecovery": "Gunakan kod pemulihan sebagai gantinya",
+    "failed": "Ralat: perubahan tidak dapat dilakukan. Sila cuba lagi.",
+    "setupHeading": "Sediakan aplikasi pengesah anda",
+    "setupOpen": "Buka aplikasi pengesah anda dan pilih untuk menambah akaun.",
+    "setupScan": "Imbas kod QR ini dengan aplikasi tersebut, atau taipkan kuncinya.",
+    "setupTap": "Sentuh butang untuk menambah Glazecalc pada aplikasi pengesah atau pengurus kata laluan pada telefon ini.",
+    "showQr": "Tunjukkan kod QR, untuk menyediakannya pada peranti lain",
+    "setupScanOther": "Imbaskannya dengan aplikasi pengesah pada peranti lain.",
+    "qrAlt": "Kod QR untuk menambah Glazecalc pada aplikasi pengesah",
+    "key": "Kunci",
+    "copyKey": "Salin kunci",
+    "openInApp": "Tambah ke aplikasi pengesah pada peranti ini",
+    "clipboardNote": "Teks yang disalin boleh kekal dalam sejarah papan keratan anda dan sampai ke peranti anda yang lain. Tampalkannya terus ke dalam pengurus kata laluan anda, kemudian kosongkan sejarah papan keratan anda.",
+    "setupCode": "Masukkan kod {digits} digit yang kini dipaparkan oleh aplikasi untuk Glazecalc",
+    "setupFinish": "Lengkapkan persediaan",
+    "codesHeading": "Kod pemulihan anda",
+    "codesText": "Simpan kod ini di tempat yang selamat, seperti pengurus kata laluan anda, atau cetaknya dan simpan bersama dokumen anda. Jika anda tidak dapat menggunakan aplikasi atau kunci laluan, satu kod membolehkan anda log masuk sebagai gantinya. Setiap kod berfungsi sekali sahaja. Kod ini hanya ditunjukkan sekarang.",
+    "print": "Cetak kod",
+    "printNote": "Setiap kod berfungsi sekali sahaja. Simpan halaman ini di tempat yang selamat.",
+    "download": "Muat turun sebagai fail teks",
+    "copy": "Salin kod",
+    "copied": "Disalin.",
+    "copyFailed": "Tidak dapat menyalin. Sila pilih teks dan salin sendiri.",
+    "saved": "Saya telah menyimpannya",
+    "fileTitle": "Kod pemulihan Glazecalc untuk {email}",
+    "fileNote": "Setiap kod berfungsi sekali sahaja. Simpan fail ini di tempat yang selamat."
+  },
+  "export": {
+    "heading": "Muat turun data saya",
+    "text": "Simpan salinan semua yang tersimpan dalam akaun anda sebagai satu fail: butiran anda, tetapan, bahan sedia ada, resipi, bahan, bahan tambah, nota, log pembakaran, nasihat dan tong sampah. Ia tidak menyertakan kata laluan anda. Simpan fail ini di tempat peribadi kerana ia mengandungi semua yang anda simpan.",
+    "json": "Muat turun semuanya (JSON)",
+    "csvText": "Atau simpan hamparan yang mengandungi hanya resipi anda atau hanya bahan anda sendiri, untuk dibuka dalam Excel, Numbers atau Sheets.",
+    "recipes": "Resipi (CSV)",
+    "materials": "Bahan (CSV)"
+  },
+  "import": {
+    "heading": "Import data saya",
+    "text": "Bawa rekod daripada fail data Glazecalc (fail JSON daripada Muat turun data saya) ke dalam akaun ini: daripada akaun lain, atau salinan yang anda simpan. Anda akan melihat kandungannya sebelum apa-apa ditambahkan.",
+    "never": "Hanya rekod yang diimport, dan jika anda pilih, tetapan, harga dan bahan sedia ada. Tidak pernah melibatkan akaun, e-melnya, cara log masuk, token akses, pautan kongsi, sejarah atau tong sampah.",
+    "choose": "Pilih fail data Glazecalc (.json)",
+    "tooBig": "Fail ini lebih besar daripada 20 MB, iaitu saiz maksimum bagi satu import.",
+    "notJson": "Fail ini tidak dapat dibaca. Sila pilih fail JSON daripada Muat turun data saya.",
+    "previewFailed": "Tidak dapat membaca fail ini. Sila cuba lagi.",
+    "previewHeading": "Kandungan fail ini",
+    "row": "{what}: {new} untuk ditambah, {identical} sudah ada di sini (dilangkau), {similar} mempunyai nama yang sama dengan salah satu milik anda",
+    "kinds": {
+      "recipes": "{count, plural, other {# resipi}}",
+      "materials": "{count, plural, other {# bahan}}",
+      "additives": "{count, plural, other {# bahan tambah}}",
+      "firing": "{count, plural, other {# log pembakaran}}",
+      "notes": "{count, plural, other {# catatan buku nota}}",
+      "advice": "{count, plural, other {# nasihat}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, other {# ramuan menamakan bahan yang tiada dalam fail. Ia mengekalkan analisisnya, tetapi tidak lagi dipautkan kepada sesuatu bahan.}}",
+      "firingLinkDropped": "{count, plural, other {# pautan ke log pembakaran yang tiada dalam fail tidak disertakan.}}",
+      "noteUnlinked": "{count, plural, other {# catatan buku nota merujuk rekod yang tiada dalam fail. Ia disimpan sebagai catatan umum.}}",
+      "keyDropped": "{count, plural, other {# harga atau bahan sedia ada menamakan bahan yang tiada dalam fail dan tidak disertakan.}}"
+    },
+    "similarHeading": "Nama sama, kandungan berbeza",
+    "similarText": "Rekod ini mempunyai nama yang sama dengan rekod yang sudah anda miliki, tetapi kandungannya tidak sama. Pilih tindakan bagi setiap satu.",
+    "replaceNote": "Ganti meletakkan versi daripada fail sebagai ganti versi anda. Versi anda kekal dalam sejarah rekod, jadi anda boleh kembali kepadanya.",
+    "allBoth": "Simpan kedua-duanya untuk semua",
+    "allSkip": "Langkau semua",
+    "allReplace": "Ganti semua",
+    "choiceBoth": "Simpan kedua-duanya",
+    "choiceSkip": "Langkau",
+    "choiceReplace": "Ganti milik saya",
+    "yours": "Milik anda: {title}",
+    "untitled": "Tanpa tajuk",
+    "chooseEach": "Sila pilih tindakan bagi setiap rekod yang mempunyai nama yang sama dengan milik anda.",
+    "optionsHeading": "Juga ambil daripada fail",
+    "optPreferences": "{count, plural, other {# tetapan, menggantikan tetapan saya}}",
+    "optPrices": "{count, plural, other {# harga bahan; harga daripada fail diutamakan bagi bahan yang juga telah saya beri harga}}",
+    "optShelf": "{count, plural, other {# bahan sedia ada, ditambahkan kepada senarai saya}}",
+    "overLimit": "Ini akan menambah {count} rekod, tetapi akaun anda hanya mempunyai ruang untuk {room} lagi. Sila buang beberapa rekod, atau langkau sebahagian daripadanya.",
+    "nothingNew": "Semua kandungan dalam fail ini sudah ada di sini.",
+    "import": "Import",
+    "cancel": "Pilih fail lain",
+    "importFailed": "Import tidak berjaya. Tiada apa-apa yang diimport. Sila cuba lagi.",
+    "problemRow": "{kind, select, recipes {Resipi} materials {Bahan} additives {Bahan tambah} firing {Log pembakaran} notes {Catatan buku nota} advice {Nasihat} other {Rekod}} {number} {title}: {reason}",
+    "problemNotObject": "bukan rekod",
+    "problemMissing": "{field} tiada",
+    "problemInvalid": "{field} tidak sah",
+    "doneHeading": "Import selesai",
+    "doneRow": "{what}: {added} ditambah, {replaced} diganti, {skipped} dilangkau",
+    "undoText": "Anda boleh membuat asal import ini sehingga {date}. Buat asal membuang semua yang ditambahkannya, bersama sebarang perubahan yang dibuat pada rekod tersebut sejak itu, dan mengembalikan apa yang digantikannya.",
+    "undo": "Buat asal import ini",
+    "undone": "Import telah dibuat asal.",
+    "undoFailed": "Import tidak dapat dibuat asal. Sila cuba lagi.",
+    "again": "Import fail lain"
+  },
+  "trash": {
+    "heading": "Tong sampah",
+    "text": "Apa yang anda buang daripada buku nota anda disimpan di dalam Tong sampah selama 30 hari. Kembalikannya dari sana, atau padamkannya secara kekal.",
+    "open": "Buka Tong sampah"
+  },
+  "shared": {
+    "heading": "Resipi dikongsi",
+    "text": "Resipi yang anda kongsi melalui pautan, yang boleh dibaca oleh sesiapa yang mempunyai pautan tersebut tanpa akaun. Pautan hanya ditunjukkan sekali semasa ia dicipta, jadi ia tidak dapat ditunjukkan di sini. Untuk berkongsi resipi semula, cipta pautan baharu di bawah Lagi pada resipi tersebut.",
+    "since": "Dikongsi sejak {date}",
+    "notesShown": "Nota ditunjukkan",
+    "notesHidden": "Nota tidak ditunjukkan",
+    "untitled": "Resipi tanpa tajuk",
+    "stop": "Berhenti berkongsi",
+    "stopName": "Berhenti berkongsi {name}",
+    "stopped": "{name} tidak lagi dikongsi. Pautannya tidak lagi berfungsi.",
+    "stopFailed": "Tindakan itu tidak berjaya. Sila cuba lagi.",
+    "fetchFailed": "Resipi dikongsi anda tidak dapat dimuatkan. Sila cuba lagi.",
+    "none": "Anda tidak berkongsi sebarang resipi."
+  },
+  "settings": {
+    "heading": "Tetapan",
+    "intro": "Disimpan bersama akaun anda, jadi ia kekal pada setiap peranti.",
+    "saveFailed": "Tetapan tidak dapat disimpan. Sila cuba lagi.",
+    "language": {
+      "legend": "Bahasa",
+      "help": "Bahasa bagi aplikasi, panduan dan e-mel anda. Menukarnya akan membuka halaman ini dalam bahasa tersebut.",
+      "saved": "Disimpan: {language}."
+    },
+    "region": {
+      "legend": "Tempat anda bekerja",
+      "none": {
+        "label": "Belum dipilih",
+        "saved": "Disimpan: tiada wilayah dipilih; tetapan lalai mengikut pelayar anda."
+      },
+      "saved": "Disimpan: {region}.",
+      "help": "Bahan yang dijual di sana, serta tetapan lalai bagi nombor, tarikh, suhu dan kon di bawah. Sebelum anda memilih, ia mengikut bahasa pelayar anda."
+    },
+    "format": {
+      "legend": "Nombor dan tarikh",
+      "auto": {
+        "label": "Mengikut bahasa dan wilayah saya",
+        "saved": "Disimpan: nombor dan tarikh mengikut cara bahasa dan wilayah anda menulisnya."
+      },
+      "saved": "Disimpan: nombor dan tarikh seperti dalam {language}.",
+      "help": "Cara nombor dan tarikh ditulis: 12,345.6 atau 12.345,6, serta susunan hari dan bulan."
+    },
+    "calendar": {
+      "legend": "Kalendar",
+      "help": "Kalendar untuk memaparkan tarikh. Tarikh yang anda taip kekal dalam kalendar Gregorian.",
+      "gregory": {
+        "label": "Gregorian",
+        "saved": "Disimpan: tarikh dipaparkan dalam kalendar Gregorian."
+      },
+      "buddhist": {
+        "label": "Era Buddha Thailand",
+        "saved": "Disimpan: tarikh dipaparkan dalam era Buddha Thailand."
+      },
+      "japanese": {
+        "label": "Era Jepun",
+        "saved": "Disimpan: tarikh dipaparkan dalam era Jepun."
+      }
+    },
+    "digits": {
+      "legend": "Digit",
+      "help": "Digit yang digunakan untuk memaparkan nombor. Sesetengah bahasa mempunyai digitnya sendiri, seperti bahasa Arab, Benggali dan Hindi, dan tempat anda berada menentukan digit yang lazim digunakan. Anda boleh menaip nombor dengan mana-mana satu.",
+      "auto": {
+        "label": "Seperti yang lazim di tempat anda",
+        "saved": "Disimpan: digit seperti yang lazim di tempat anda."
+      },
+      "western": {
+        "label": "Digit Barat, 0–9",
+        "saved": "Disimpan: nombor dipaparkan dengan digit 0–9."
+      },
+      "native": {
+        "label": "Digit bahasa itu sendiri, jika ada",
+        "saved": "Disimpan: nombor dipaparkan dengan digit bahasa itu sendiri, jika ada."
+      }
+    },
+    "decimalMark": {
+      "legend": "Menaip jumlah",
+      "either": {
+        "label": "Titik atau koma untuk perpuluhan",
+        "example": "12.5 atau 12,5",
+        "saved": "Disimpan: jumlah boleh ditaip dengan titik atau koma."
+      },
+      "comma": {
+        "label": "Koma untuk perpuluhan",
+        "saved": "Disimpan: jumlah ditaip dengan koma untuk perpuluhan."
+      },
+      "point": {
+        "label": "Titik untuk perpuluhan",
+        "saved": "Disimpan: jumlah ditaip dengan titik untuk perpuluhan."
+      },
+      "help": "Dengan pilihan kedua-duanya, jumlah seperti 1,250 dibaca mengikut cara nombor anda ditulis di atas."
+    },
+    "temperature": {
+      "legend": "Suhu",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Disimpan: suhu dalam °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Disimpan: suhu dalam °F."
+      },
+      "help": "Sebelum anda memilih, ini mengikut wilayah anda: °F di Amerika Syarikat, °C di tempat lain."
+    },
+    "cones": {
+      "legend": "Pembakaran",
+      "orton": {
+        "label": "Kon Orton",
+        "example": "kon 04, kon 6",
+        "saved": "Disimpan: pembakaran mengikut kon Orton."
+      },
+      "sk": {
+        "label": "Kon SK, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Disimpan: pembakaran mengikut kon SK."
+      },
+      "temperature": {
+        "label": "Suhu, seperti program pengawal tanur",
+        "saved": "Disimpan: pembakaran mengikut suhu."
+      },
+      "help": "Sebelum anda memilih, ini mengikut wilayah anda: kon Orton di AS, UK, Ireland, Australia dan New Zealand, kon SK di Jepun, suhu di bahagian lain Eropah."
+    },
+    "density": {
+      "legend": "Ketumpatan sepuh",
+      "sg": {
+        "label": "Graviti tentu",
+        "saved": "Disimpan: ketumpatan sepuh sebagai graviti tentu.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Darjah Baumé, daripada hidrometer",
+        "saved": "Disimpan: ketumpatan sepuh dalam darjah Baumé."
+      },
+      "pint": {
+        "label": "Berat pain, auns dalam satu pain imperial",
+        "saved": "Disimpan: ketumpatan sepuh sebagai berat pain."
+      },
+      "help": "Cara panduan menyatakan kepekatan sepuh. Sebelum anda memilih, ini mengikut wilayah anda: darjah Baumé di Itali dan Jepun, graviti tentu di tempat lain."
+    },
+    "currency": {
+      "legend": "Mata wang untuk harga",
+      "help": "Harga yang anda berikan untuk bahan, dan kos satu kelompok, dinyatakan dalam mata wang ini. Menukarnya tidak menukar nilai harga yang telah anda berikan. Sebelum anda memilih, ini mengikut wilayah anda.",
+      "saved": "Disimpan: harga dalam {currency}.",
+      "notConverted": "Harga tersimpan anda tidak ditukar nilainya: angkanya kekal seperti yang anda berikan."
+    },
+    "theme": {
+      "legend": "Cerah atau gelap",
+      "system": {
+        "label": "Mengikut tetapan peranti ini",
+        "saved": "Disimpan: cerah atau gelap mengikut tetapan setiap peranti."
+      },
+      "light": {
+        "label": "Cerah",
+        "saved": "Disimpan: sentiasa cerah."
+      },
+      "dark": {
+        "label": "Gelap",
+        "saved": "Disimpan: sentiasa gelap."
+      },
+      "help": "Resipi yang dicetak sentiasa hitam di atas putih."
+    },
+    "palette": {
+      "legend": "Warna",
+      "saved": "Disimpan: butang dan pautan {palette}.",
+      "help": "Untuk butang, pautan dan tab, dinamakan sempena sepuh. Setiap satunya mudah dibaca dalam mod cerah dan gelap."
+    },
+    "weightUnit": {
+      "legend": "Berat kelompok",
+      "grams": {
+        "label": "Gram",
+        "saved": "Disimpan: berat kelompok dalam gram."
+      },
+      "pounds": {
+        "label": "Paun dan auns",
+        "saved": "Disimpan: berat kelompok dalam paun dan auns."
+      },
+      "help": "Untuk cetakan kelompok."
+    },
+    "gramPrecision": {
+      "legend": "Gram pada cetakan kelompok",
+      "single": {
+        "label": "Hingga sepersepuluh gram",
+        "saved": "Disimpan: gram dipaparkan hingga sepersepuluh."
+      },
+      "full": {
+        "label": "Ketepatan penuh",
+        "saved": "Disimpan: gram dipaparkan penuh, hingga 5 tempat perpuluhan."
+      },
+      "help": "Pada sepersepuluh gram, jumlah di bawah 10 g masih memaparkan seperseratus gram (2.35 g) untuk pewarna dalam kelompok ujian kecil."
+    },
+    "lead": {
+      "legend": "Plumbum",
+      "off": {
+        "label": "Dimatikan: jangan sekali-kali menambah plumbum ke dalam resipi atau mencadangkannya",
+        "saved": "Disimpan: plumbum tidak sekali-kali ditambahkan ke dalam resipi atau dicadangkan."
+      },
+      "on": {
+        "label": "Dihidupkan: bahan yang mengandungi plumbum boleh ditambahkan dan dicadangkan",
+        "saved": "Disimpan: bahan yang mengandungi plumbum boleh ditambahkan dan dicadangkan."
+      },
+      "help": "Plumbum beracun jika tersedut atau tertelan dan terkumpul di dalam tubuh, dan sepuh plumbum boleh membebaskannya ke dalam makanan dan minuman; tiada pengiraan dapat memastikan sama ada barangan yang dibakar membebaskannya. Apabila dimatikan, resipi yang sudah mengandungi plumbum masih boleh dibuka seperti biasa.",
+      "warning": "Gunakan plumbum hanya sebagai frit, jangan sekali-kali sebagai plumbum merah, putih atau kuning mentah atau litargir (litharge). Bancuh secara basah, jangan sekali-kali menyemburkannya, pakai respirator dan bersihkan secara basah. Jauhkan barangan bersepuh plumbum daripada makanan dan minuman melainkan ujian larut lesap makmal bagi barangan yang dibakar telah lulus.",
+      "turnOn": "Hidupkan plumbum",
+      "keepOff": "Biarkan mati"
+    },
+    "englishTerms": {
+      "legend": "Istilah Inggeris",
+      "off": {
+        "label": "Dimatikan",
+        "saved": "Disimpan: tiada istilah Inggeris."
+      },
+      "on": {
+        "label": "Tunjukkan bahasa Inggeris selepas istilah utama",
+        "saved": "Disimpan: bahasa Inggeris ditunjukkan selepas istilah utama."
+      },
+      "help": "Untuk membaca sumber berbahasa Inggeris seperti Digitalfire bersama halaman ini: istilah utama memaparkan padanan bahasa Inggeris dalam tanda kurungan."
+    },
+    "notice": {
+      "legend": "Makluman terjemahan",
+      "shown": {
+        "label": "Ditunjukkan",
+        "saved": "Disimpan: makluman ditunjukkan."
+      },
+      "hidden": {
+        "label": "Disembunyikan",
+        "saved": "Disimpan: makluman disembunyikan. Sebaris makluman kekal dalam panduan keselamatan.",
+        "savedPlain": "Disimpan: makluman disembunyikan. Sebaris makluman kekal di bahagian atas setiap halaman."
+      },
+      "help": "Nota di bahagian atas setiap halaman yang menyatakan ia diterjemahkan oleh AI, bersama cara untuk mencadangkan pembetulan."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Sahkan e-mel anda",
+    "intro": "Tekan butang untuk mengesahkan alamat ini.",
+    "confirm": "Sahkan",
+    "incomplete": "Halaman ini memerlukan pautan daripada e-mel pengesahan, dan pautan ini tidak lengkap.",
+    "account": "Akaun anda",
+    "signIn": "Log masuk",
+    "failed": "Ralat: alamat tidak dapat disahkan. Sila cuba lagi."
+  },
+  "providers": {
+    "continueGoogle": "Teruskan dengan Google",
+    "continueGithub": "Teruskan dengan GitHub",
+    "continueMicrosoft": "Log masuk dengan Microsoft",
+    "failed": "Log masuk tidak berjaya. Sila cuba lagi.",
+    "heading": "Google, GitHub dan Microsoft",
+    "intro": "Pautkan akaun Google, GitHub atau Microsoft untuk log masuk dengannya. Glazecalc hanya menyimpan ID akaun tersebut, tidak pernah menyimpan nama, gambar atau maklumat lain, dan pengesahan dua langkah tetap meminta langkah keduanya.",
+    "passwordless": "Akaun ini tiada kata laluan. Untuk menukar e-mel, pengesahan dua langkah atau cara anda log masuk, atau untuk memadam akaun anda, anda mengesahkan identiti anda dengan log masuk semula menggunakan Google, GitHub atau Microsoft yang telah dipautkan. Anda juga boleh menetapkan kata laluan.",
+    "setPassword": "Hantar pautan e-mel untuk menetapkan kata laluan",
+    "setPasswordUnlinks": "Menetapkan kata laluan melalui pautan e-mel juga menyahpautkan Google, GitHub dan Microsoft. Anda boleh memautkannya semula selepas itu.",
+    "setPasswordFailed": "Pautan tidak dapat dihantar. Sila cuba lagi.",
+    "confirmFirst": "Sahkan e-mel anda dahulu menggunakan pautan yang kami hantar untuk memautkan Google, GitHub atau Microsoft.",
+    "linkedOn": "Dipautkan pada {date}",
+    "notLinked": "Tidak dipautkan",
+    "link": "Pautkan {provider}",
+    "unlink": "Nyahpaut {provider}",
+    "linkFailed": "Tidak dapat dipautkan. Sila cuba lagi.",
+    "reauthIntro": "Akaun ini tiada kata laluan, jadi sahkan identiti anda dengan log masuk semula. Kemudian buat perubahan dalam tempoh 5 minit.",
+    "reauthButton": "Log masuk semula dengan {provider}",
+    "reauthHeld": "Anda telah log masuk semula dengan {provider}. Anda boleh membuat satu perubahan tanpa kata laluan dalam 5 minit yang berikutnya.",
+    "reauthFirst": "Sila log masuk semula dahulu menggunakan satu daripada butang di atas.",
+    "reauthFailed": "Tidak dapat memulakan log masuk semula. Sila cuba lagi."
+  },
+  "apps": {
+    "title": "Aplikasi bersambung",
+    "lead": "Pembantu, skrip dan aplikasi yang boleh mencapai rekod anda. Lihat apa yang dilakukan oleh setiap satunya, kembalikan apa yang dipindahkan ke Tong sampah, dan hentikannya bila-bila masa anda mahu.",
+    "listHeading": "Aplikasi bersambung dan token akses anda",
+    "listLabel": "Aplikasi bersambung dan token akses",
+    "makeToken": "Cipta token akses",
+    "none": "Tiada apa-apa yang disambungkan ke akaun anda.",
+    "loadFailed": "Aplikasi bersambung anda tidak dapat dimuatkan. Sila muat semula halaman untuk mencuba lagi.",
+    "kindToken": "Token akses",
+    "kindOauth": "Aplikasi bersambung",
+    "clientHost": "Alamat aplikasi: {host}",
+    "redirectHost": "Menghantar anda kembali ke: {host}",
+    "last90": "Dalam 90 hari terakhir:",
+    "nothingDone": "Ia tidak mengubah apa-apa dalam 90 hari terakhir.",
+    "count": {
+      "create": "{count, plural, other {# rekod dicipta}}",
+      "change": "{count, plural, other {# rekod diubah}}",
+      "trash": "{count, plural, other {# rekod dipindahkan ke Tong sampah}}",
+      "restore": "{count, plural, other {# rekod dikembalikan}}",
+      "undo": "{count, plural, other {# perubahan dibuat asal}}"
+    },
+    "action": {
+      "create": "Dicipta",
+      "change": "Diubah",
+      "trash": "Dipindahkan ke Tong sampah:",
+      "restore": "Dikembalikan:",
+      "undo": "Membuat asal perubahan pada"
+    },
+    "show": "Tunjukkan butiran",
+    "hide": "Sembunyikan butiran",
+    "showNamed": "Tunjukkan butiran bagi {name}",
+    "hideNamed": "Sembunyikan butiran bagi {name}",
+    "loading": "Memuatkan...",
+    "detailFailed": "Butiran tidak dapat dimuatkan. Sila cuba lagi.",
+    "movedHeading": "Dipindahkan ke Tong sampah",
+    "movedNone": "Tiada apa yang dipindahkannya masih berada dalam Tong sampah.",
+    "putAllBack": "Kembalikan semua",
+    "activityHeading": "Apa yang dilakukannya",
+    "activityNone": "Tiada apa-apa dalam 90 hari terakhir.",
+    "older": "Tunjukkan yang lebih lama",
+    "revokeQuestion": "Batalkan akses {name}? Ia berhenti berfungsi serta-merta.",
+    "revokeYes": "Ya, batal akses",
+    "revokeAll": "Batal semua akses",
+    "revokeAllQuestion": "{count, plural, other {Batalkan akses bagi semua # sambungan yang masih berfungsi?}} Semuanya berhenti berfungsi serta-merta.",
+    "revokeFailed": "Ralat: tidak dapat membatalkan akses. Sila cuba lagi.",
+    "restoreFailed": "Ralat: rekod tidak dapat dikembalikan. Sila cuba lagi.",
+    "selfDescribed": "diperihalkan sendiri",
+    "selfDescribedNote": "Ia mendaftarkan dirinya sendiri, jadi namanya hanyalah apa yang dinyatakannya tentang dirinya sendiri.",
+    "confirm": {
+      "heading": "Sahkan sebelum perubahan",
+      "intro": "Pilih sama ada perubahan daripada pembantu, aplikasi atau token akses menunggu sehingga anda meluluskannya di sini semasa log masuk. Tiada apa yang dimintanya akan diubah sehingga anda berbuat demikian.",
+      "off": "Jangan sekali-kali tanya",
+      "offHint": "Perubahan dibuat serta-merta. Setiap satu mengekalkan versi asal rekod supaya anda boleh membuatnya asal, dan apa yang dilakukan oleh setiap aplikasi ditunjukkan di bawah.",
+      "removals": "Tanya sebelum pembuangan",
+      "removalsHintSite": "Memindahkan rekod ke Tong sampah, membuang bahan daripada senarai bahan sedia ada anda atau menanggalkan log pembakaran daripada resipi menunggu kelulusan anda di laman web ini.",
+      "all": "Tanya sebelum setiap perubahan",
+      "allHint": "Setiap rekod baharu, perubahan, buat asal dan pembuangan menunggu kelulusan anda di laman web ini.",
+      "how": "Perubahan yang menunggu mempunyai halamannya sendiri yang pautannya diberikan oleh pembantu atau skrip kepada anda. Ia menunggu selama 30 minit, kemudian tiada apa-apa yang diubah. Token akses yang dicipta dengan \"Perubahan daripada token ini tidak memerlukan pengesahan\" tidak akan ditanya.",
+      "exempt": "Perubahannya tidak memerlukan pengesahan.",
+      "saveFailed": "Ralat: pilihan anda tidak dapat disimpan. Sila cuba lagi."
+    }
+  },
+  "connect": {
+    "title": "Sambungkan aplikasi ke akaun anda",
+    "loading": "Memuatkan...",
+    "loadFailed": "Permintaan untuk menyambungkan aplikasi ini tidak dapat dimuatkan. Sila muat semula halaman, atau mula semula dalam aplikasi tersebut.",
+    "answerFailed": "Ralat: jawapan anda tidak dapat dihantar. Sila cuba lagi.",
+    "toAccount": "Pergi ke akaun anda",
+    "asking": "Aplikasi ini meminta untuk menyambung ke akaun Glazecalc anda:",
+    "noName": "Aplikasi tanpa nama",
+    "selfDescribed": "diperihalkan sendiri",
+    "selfDescribedNote": "Ia mendaftarkan dirinya sendiri, jadi nama ini hanyalah apa yang dinyatakannya tentang dirinya sendiri. Glazecalc belum menyemaknya.",
+    "account": "Log masuk sebagai {email}",
+    "appAddress": "Alamat aplikasi",
+    "checked": "(disemak oleh Glazecalc)",
+    "answerTo": "Destinasi jawapan anda",
+    "ownComputer": "Komputer anda sendiri",
+    "appOnDevice": "Aplikasi pada peranti anda yang membuka pautan {scheme}",
+    "loopbackWarning": "Aplikasi ini menerima jawapan pada komputer anda sendiri. Benarkan hanya jika anda sendiri yang memulakannya pada komputer ini sebentar tadi.",
+    "loopbackWriteWarning": "Ia juga meminta untuk mengubah rekod anda: mana-mana program pada komputer ini yang menerima jawapan tersebut boleh mengubahnya.",
+    "appSchemeWarning": "Jawapan dihantar kepada mana-mana aplikasi pada peranti anda yang membuka pautan {scheme}. Bahagian lain alamat itu tidak disemak, jadi ia boleh kelihatan seperti mana-mana laman web. Benarkan hanya jika anda memulakannya daripada aplikasi yang anda percayai sebentar tadi.",
+    "elsewhereWarning": "Alamat aplikasi ini ialah {app}, tetapi jawapan anda dihantar ke {answer}. Benarkan hanya jika anda menjangkakannya.",
+    "canHeading": "Apa yang boleh dilakukannya",
+    "canRead": "Membaca resipi, buku nota, bahan, bahan sedia ada dan tetapan anda.",
+    "readOnly": "Ia tidak boleh mengubah apa-apa.",
+    "alsoWrite": "Juga benarkan ia mengubah rekod saya",
+    "writeWarning": "Ia kemudian boleh mencipta dan mengubah rekod anda serta memindahkannya ke Tong sampah. Setiap perubahan menyimpan versi asal rekod supaya anda boleh membuatnya asal. Anda boleh membatalkan aksesnya pada bila-bila masa di Aplikasi bersambung.",
+    "privacy": "Maklumat yang disimpan oleh Glazecalc tentang aplikasi bersambung dinyatakan dalam <privacy>notis privasi</privacy>. Anda boleh melihat dan membatalkan akses aplikasi anda di <apps>Aplikasi bersambung</apps>.",
+    "allow": "Benarkan",
+    "deny": "Jangan benarkan",
+    "sending": "Menghantar jawapan anda kepada aplikasi..."
+  },
+  "tokens": {
+    "heading": "Token akses",
+    "intro": "Token akses membolehkan pembantu AI atau skrip anda sendiri membaca resipi, bahan, nota dan log pembakaran dalam akaun anda, dan jika anda memilih, mengubahnya. Setiap token berhenti berfungsi pada hari yang anda pilih, atau sebaik sahaja anda membatalkan aksesnya.",
+    "howTo": "Cara menyambungkan pembantu AI",
+    "seeThem": "Token dan aplikasi bersambung anda, apa yang dilakukan oleh setiap satunya, dan Batal akses terdapat pada halaman Aplikasi bersambung.",
+    "seeThemLink": "Buka Aplikasi bersambung",
+    "hint": "berakhir dengan {hint}",
+    "readOnly": "Baca sahaja",
+    "readWrite": "Baca dan ubah",
+    "created": "dicipta pada {date}",
+    "lastUsed": "kali terakhir digunakan pada {date}",
+    "neverUsed": "tidak pernah digunakan",
+    "expires": "tamat tempoh {date}",
+    "expiredOn": "tamat tempoh pada {date}",
+    "revokedOn": "akses dibatalkan pada {date}",
+    "revoke": "Batal akses",
+    "revokeNamed": "Batal akses {name}",
+    "revokeAll": "Batal akses semua token akses",
+    "revokeFailed": "Ralat: akses token tidak dapat dibatalkan. Sila cuba lagi.",
+    "loadFailed": "Token akses anda tidak dapat dimuatkan. Sila muat semula halaman untuk mencuba lagi.",
+    "createHeading": "Cipta token",
+    "name": "Nama",
+    "nameHint": "Sesuatu untuk membezakannya, seperti pembantu atau komputer yang menggunakannya.",
+    "nameCheck": "Sila beri token nama sepanjang 1 hingga {most} aksara.",
+    "expiry": "Berhenti berfungsi selepas",
+    "days": "{count, plural, other {# hari}}",
+    "expiryHint": "Kami menghantar e-mel kepada anda 7 hari sebelum token berhenti berfungsi.",
+    "expiryWriteHint": "{count, plural, other {Token yang boleh mengubah rekod anda berhenti berfungsi selepas paling banyak # hari.}}",
+    "confirmEmailFirst": "Sebelum anda boleh mencipta token, sahkan e-mel anda: buka pautan yang kami hantar ke {email}. Kami memaklumkan anda di alamat itu apabila token dicipta dan sebelum ia berhenti berfungsi.",
+    "resend": "Hantar pautan pengesahan sekali lagi",
+    "scopeNote": "Token ini boleh membaca rekod anda tetapi tidak boleh mengubahnya.",
+    "scope": "Apa yang boleh dilakukannya",
+    "scopeWriteNote": "Token ini juga boleh menyimpan rekod baharu, mengubahnya dan memindahkannya ke Tong sampah. Setiap perubahan mengekalkan versi asal rekod supaya anda boleh membuatnya asal, dan apa yang dilakukan oleh token tersebut terdapat di Aplikasi bersambung dan dalam Muat turun data saya. Pilih ini hanya untuk pembantu atau skrip yang anda percayai untuk mengubah rekod anda.",
+    "confirmStep": "Untuk mencipta token, sahkan identiti anda.",
+    "create": "Cipta token",
+    "failed": "Ralat: token tidak dapat dicipta. Sila cuba lagi.",
+    "limit": "Anda mempunyai {most} token akses yang berfungsi, iaitu jumlah maksimum bagi satu akaun. Batalkan akses satu token untuk mencipta yang lain.",
+    "newHeading": "Salin token baharu anda sekarang",
+    "newText": "Ini satu-satunya kali ia ditunjukkan. Sesiapa yang memilikinya boleh membaca rekod anda sehingga ia berhenti berfungsi, jadi simpannya seperti kata laluan dan berikan hanya kepada pembantu atau skrip anda sendiri.",
+    "newTextWrite": "Ini satu-satunya kali ia ditunjukkan. Sesiapa yang memilikinya boleh membaca dan mengubah rekod anda sehingga ia berhenti berfungsi, jadi simpannya seperti kata laluan dan berikan hanya kepada pembantu atau skrip anda sendiri.",
+    "newLabel": "Token akses baharu anda",
+    "copy": "Salin token",
+    "copied": "Disalin.",
+    "copyFailed": "Tidak dapat menyalin. Pilih token tersebut dan salin sendiri.",
+    "done": "Saya telah menyalinnya",
+    "keptHeading": "Token akses anda masih berfungsi",
+    "keptText": "{count, plural, other {Menukar kata laluan anda tidak menghentikan # token akses anda. Jika anda menukarnya kerana orang lain mungkin mengetahuinya, batalkan akses token tersebut juga.}}",
+    "keep": "Kekalkan",
+    "signOutNote": "{count, plural, other {Ia juga menghentikan # token akses anda secara kekal.}}",
+    "noConfirm": "Perubahan daripada token ini tidak memerlukan pengesahan",
+    "noConfirmHint": "Untuk skrip yang anda jalankan sendiri. Jika anda memilih untuk mengesahkan perubahan di Aplikasi bersambung, token ini tetap tidak akan ditanya. Anda hanya boleh memilih ini sekarang, semasa token dicipta."
+  },
+  "confirm": {
+    "title": "Luluskan perubahan",
+    "lead": "Aplikasi yang disambungkan ke akaun anda meminta untuk membuat perubahan ini. Tiada apa-apa yang diubah sehingga anda meluluskannya.",
+    "from": "Diminta oleh {name}",
+    "fromToken": "token akses",
+    "fromConnectedApp": "aplikasi bersambung",
+    "selfDescribed": "diperihalkan sendiri",
+    "selfDescribedNote": "Ia mendaftarkan dirinya sendiri, jadi namanya hanyalah apa yang dinyatakannya tentang dirinya sendiri. Glazecalc belum menyemaknya.",
+    "asked": "Diminta pada {date}. Ia menunggu sehingga {time}, kemudian tiada apa-apa yang diubah.",
+    "removal": "Ini membuang sesuatu: rekod dimasukkan ke dalam Tong sampah, tempat anda boleh mengembalikannya selama 30 hari, atau bahan dikeluarkan daripada senarai bahan sedia ada anda.",
+    "check": "Luluskan hanya jika anda meminta perubahan ini. Jika tidak, tolak dan batalkan akses aplikasi tersebut di Aplikasi bersambung.",
+    "approve": "Luluskan perubahan",
+    "decline": "Tolak",
+    "titleBefore": "Sebelum aplikasi ini mengubahnya, ia bertajuk “{title}”.",
+    "untitled": "(tiada tajuk)",
+    "changedAgo": "{minutes, plural, =0 {Aplikasi ini mengubahnya kurang daripada seminit yang lalu.} other {Aplikasi ini mengubahnya # minit yang lalu.}}",
+    "now": "Sekarang:",
+    "after": "Selepas perubahan:",
+    "showAll": "Tunjukkan semua",
+    "showLess": "Tunjukkan kurang",
+    "othersHeading": "{count, plural, other {# lagi perubahan sedang menunggu daripada {name}}}",
+    "approveAllShown": "{count, plural, other {Luluskan semua # perubahan daripada {name}}}",
+    "declineAll": "{count, plural, other {Tolak semua # perubahan daripada {name}}}",
+    "decided": "Perubahan ini telah diputuskan.",
+    "notFound": "Tiada perubahan yang menunggu pada alamat ini. Ia mungkin telah diluluskan atau ditolak, atau telah menunggu lebih daripada 30 minit, atau untuk akaun lain.",
+    "signIn": "Log masuk ke Glazecalc dengan akaun bagi perubahan ini, kemudian buka pautan ini semula.",
+    "signInLink": "Log masuk",
+    "loadFailed": "Perubahan tidak dapat dimuatkan. Sila muat semula halaman untuk mencuba lagi.",
+    "failed": "Ralat: jawapan anda tidak dapat dihantar. Sila cuba lagi.",
+    "apps": "Lihat aplikasi bersambung anda"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "home": {
+    "title": "Buku nota studio anda",
+    "signedInAs": "Log masuk sebagai {email}.",
+    "trying": "Mencuba Glazecalc sebagai {name}. Mulakan dengan satu resipi.",
+    "welcomeBack": "Sambung dari tempat anda berhenti.",
+    "welcome": {
+      "heading": "Selamat datang ke Glazecalc",
+      "text": "Buku nota anda sudah sedia. Langkah pertama yang baik: taip sepuh yang sudah biasa anda bancuh, bahan dan jumlahnya, dan lihat formula Segernya.",
+      "firstRecipe": "Mulakan resipi pertama anda",
+      "confirmHeading": "Sahkan e-mel anda",
+      "confirm": "Sahkan e-mel anda: kami telah menghantar pautan ke {email}. Pengesahan dua langkah memerlukannya. <account>Halaman akaun</account> anda boleh menghantarnya semula.",
+      "confirmText": "Kami telah menghantar pautan ke {email}. Bukanya untuk mengesahkan alamat itu milik anda: pengesahan dua langkah memerlukannya. <account>Halaman akaun</account> anda boleh menghantarnya semula."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Resipi",
+        "text": "Bina sepuh daripada bahan dan jumlah, lihat formula Segernya, dan simpannya."
+      },
+      "import": {
+        "title": "Tampal resipi",
+        "text": "Tampal resipi daripada laman web, hamparan atau nota, semak apa yang dibaca, dan simpannya."
+      },
+      "blends": {
+        "title": "Adunan untuk jubin ujian",
+        "text": "Adun dua, tiga atau empat resipi anda kepada jubin ujian bernombor, bersama jumlah yang perlu ditimbang untuk setiap satunya."
+      },
+      "material": {
+        "title": "Bahan",
+        "text": "Tambah bahan mentah anda sendiri, daripada formula kimia atau analisis pembekal."
+      },
+      "additive": {
+        "title": "Bahan tambah dan pewarna",
+        "text": "Simpan pewarna dan pemlegap yang anda tambah di atas sepuh asas."
+      },
+      "firing": {
+        "title": "Log pembakaran",
+        "text": "Rekodkan masa, suhu dan kon untuk setiap pembakaran."
+      },
+      "notes": {
+        "title": "Nota",
+        "text": "Simpan keputusan ujian dan apa-apa sahaja yang patut diingati."
+      },
+      "advice": {
+        "title": "Nasihat sepuh",
+        "text": "Petua tentang membancuh, menyepuh dan membakar, serta nasihat anda sendiri."
+      },
+      "guides": {
+        "title": "Panduan",
+        "text": "Daripada maksud sepuh hingga cara membakarnya, sambil menjaga keselamatan semua orang."
+      },
+      "trash": {
+        "title": "Tong sampah",
+        "text": "Kembalikan rekod yang anda buang dalam tempoh 30 hari yang lalu."
+      },
+      "account": {
+        "title": "Akaun dan tetapan",
+        "text": "Tetapan, kata laluan anda, pengesahan dua langkah, dan muat turun bagi semua yang anda simpan di sini."
+      }
+    },
+    "newHere": "Baharu dengan formula Seger? <advice>Halaman nasihat</advice> menerangkan asasnya, dan <about>halaman perihal</about> menjelaskan cara Glazecalc berfungsi."
+  },
+  "firing": {
+    "title": "Log pembakaran",
+    "lead": "Rekodkan setiap pembakaran: masa, suhu, kon dan nota tanur.",
+    "newHeading": "Pembakaran baharu",
+    "titleLabel": "Tajuk",
+    "kiln": "Tanur",
+    "date": "Tarikh",
+    "notes": "Nota",
+    "fieldSelect": "Medan untuk direkodkan",
+    "addField": "Tambah medan",
+    "included": "Medan dalam rekod ini",
+    "moveLeft": "Alih medan ke kiri",
+    "moveRight": "Alih medan ke kanan",
+    "removeField": "Buang medan",
+    "addRow": "Tambah baris ke jadual pembakaran",
+    "addRowWhy": "Tambah satu medan dahulu.",
+    "recordHeading": "Rekodkan pembakaran",
+    "rowActions": "Tindakan baris",
+    "cell": "{field} baris {row}",
+    "removeRow": "Buang baris",
+    "save": "Simpan",
+    "storedHeading": "Pembakaran tersimpan saya",
+    "noneSaved": "Tiada lagi. Pembakaran yang disimpan muncul di sini.",
+    "storedIn": "Dibakar dalam {kiln} pada {date}.",
+    "storedOn": "Dibakar pada {date}.",
+    "storedNotes": "Nota: {notes}",
+    "titleMissing": "Beri tajuk kepada pembakaran ini.",
+    "fieldsMissing": "Tambah sekurang-kurangnya satu medan untuk direkodkan, seperti {example}.",
+    "chooseField": "Pilih satu medan untuk ditambah, kemudian Tambah medan.",
+    "fetchFailed": "Berlaku ralat semasa mendapatkan maklumat rekod pembakaran.",
+    "saved": "Berjaya menambah rekod pembakaran ke pelayan.",
+    "saveFailed": "Ralat: permintaan ke pelayan gagal.",
+    "recipesHeading": "Resipi yang dibakar di dalamnya",
+    "noRecipes": "Tiada resipi dipautkan lagi.",
+    "recipesFailed": "Resipi anda tidak dapat diambil, jadi tiada resipi boleh dipautkan sekarang.",
+    "pickRecipe": "Resipi yang dibakar di dalamnya",
+    "linkRecipe": "Pautkan resipi",
+    "unlink": "Nyahpaut",
+    "unlinkRecipe": "Nyahpaut {title}",
+    "linkFailed": "Pautan tidak dapat disimpan."
+  },
+  "notes": {
+    "title": "Nota",
+    "lead": "Apa-apa sahaja yang patut diingati tentang sepuh anda.",
+    "newHeading": "Nota baharu",
+    "titleLabel": "Tajuk",
+    "content": "Nota",
+    "save": "Simpan",
+    "mineHeading": "Nota tersimpan saya",
+    "noneSaved": "Tiada lagi. Nota yang disimpan muncul di sini.",
+    "titleMissing": "Beri tajuk kepada nota ini.",
+    "contentMissing": "Tulis nota tersebut.",
+    "untitled": "Nota tanpa tajuk",
+    "fetchFailed": "Berlaku ralat semasa mendapatkan maklumat nota.",
+    "saved": "Berjaya menambah nota ke pelayan.",
+    "saveFailed": "Ralat: permintaan ke pelayan gagal."
+  },
+  "trash": {
+    "title": "Tong sampah",
+    "lead": "Apa yang anda buang (resipi, bahan, bahan tambah, nota, log pembakaran dan nasihat) menunggu di sini selama 30 hari. Kembalikannya, atau padamkannya secara kekal.",
+    "listHeading": "Dalam Tong sampah",
+    "none": "Tong sampah kosong.",
+    "untitled": "Tanpa tajuk",
+    "kinds": {
+      "recipes": "Resipi",
+      "materials": "Bahan",
+      "additives": "Bahan tambah",
+      "notes": "Nota",
+      "firing": "Log pembakaran",
+      "advice": "Nasihat",
+      "other": "Rekod"
+    },
+    "removedOn": "Dibuang {date}",
+    "goesOn": "Dipadam secara kekal {date}",
+    "byApp": "Dibuang oleh aplikasi bersambung",
+    "putBack": "Kembalikan",
+    "putBackName": "Kembalikan {name}",
+    "restored": "\"{name}\" dikembalikan ke tempat asalnya.",
+    "restoredAlready": "\"{name}\" telah pun dikembalikan.",
+    "restoreFailed": "\"{name}\" tidak dapat dikembalikan. Sila cuba lagi.",
+    "deleted": "\"{name}\" dipadam secara kekal.",
+    "empty": "Kosongkan Tong sampah",
+    "emptyQuestion": "Padam {count, plural, other {semua # rekod}} dalam Tong sampah secara kekal? Tindakan ini tidak boleh dibuat asal.",
+    "emptyYes": "Ya, kosongkan",
+    "emptying": "Mengosongkan...",
+    "emptied": "Tong sampah kosong.",
+    "emptyFailed": "Tong sampah tidak dapat dikosongkan. Sila cuba lagi.",
+    "fetchFailed": "Tong sampah tidak dapat dimuatkan. Sila cuba lagi."
+  }
+}

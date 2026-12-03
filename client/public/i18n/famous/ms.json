@@ -1,0 +1,63 @@
+{
+  "notTranslated": "Sebahagian halaman ini belum diterjemahkan lagi, jadi ia ditunjukkan dalam bahasa Inggeris.",
+  "index": {
+    "crumb": "Sepuh terkenal",
+    "title": "Sepuh terkenal",
+    "lead": "Sepuh yang dikenali di seluruh dunia, setiap satunya daripada bahan tempatan tradisionalnya, dengan formula Seger dan versi daripada bahan yang dijual di tempat anda.",
+    "listHeading": "Senarai sepuh",
+    "more": "Lebih banyak sepuh akan menyusul: setiap satunya ditambah setelah resipi dan bahannya disokong oleh sekurang-kurangnya tiga sumber yang telah dibaca."
+  },
+  "glaze": {
+    "lead": "Sepuh terkenal ({native}): resipi tradisional atau analisisnya, pembakarannya, dan versi daripada bahan yang dijual di tempat anda.",
+    "aboutHeading": "Mengenai {name}",
+    "nativeName": "Nama asal",
+    "origin": "Tempat asal",
+    "period": "Tempoh",
+    "firing": "Pembakaran",
+    "cone": "kon {cone}",
+    "historyOnly": "Sejarah sahaja: sepuh ini dibuat menggunakan plumbum. Analisisnya ditunjukkan sebagai sejarah, bukan resipi untuk dibancuh. Versi di bawah ialah sepuh yang berbeza, tanpa plumbum.",
+    "recipeHeading": "Resipi tradisional",
+    "material": "Bahan",
+    "amount": "Jumlah",
+    "unityHeading": "Formula Seger",
+    "analysisHeading": "Analisis bersejarah",
+    "oxide": "Oksida",
+    "percent": "Berat %",
+    "useHeading": "Cubanya",
+    "open": "Buka resipi ini",
+    "openLeadFree": "Buka versi bebas plumbum",
+    "leadFreeTitle": "Gaya {name}, bebas plumbum",
+    "allLink": "Semua sepuh terkenal",
+    "safetyHeading": "Keselamatan",
+    "safeMixing": "Bancuhan selamat dan pengudaraan",
+    "firingGuide": "Membakar tanur",
+    "makingGuide": "Cara membuat sepuh",
+    "sourcesHeading": "Sumber",
+    "link": "Buka",
+    "opened": "dibaca {date}"
+  },
+  "local": {
+    "heading": "Dengan bahan tempatan anda",
+    "leadFreeHeading": "Versi bebas plumbum",
+    "intro": "Formula Seger resipi tradisional ini, dibuat daripada bahan standard yang dijual di tempat anda membeli. Pilih tempat anda membeli untuk melihatnya.",
+    "region": "Tempat anda membeli bahan",
+    "proposal": "Bahan cadangan sendiri",
+    "pick": "Pilih…",
+    "untested": "Dikira sahaja, belum diuji bakar lagi.",
+    "testFirst": "Bakar jubin ujian sebelum menggunakannya pada sebarang barangan, dan uji permukaan sentuhan makanan untuk larut lesap.",
+    "untestedNote": "Dikira sahaja, belum diuji bakar: bakar jubin ujian sebelum guna.",
+    "close": "Ia menghampiri formula sasaran.",
+    "fair": "Ia agak menghampiri formula sasaran.",
+    "poor": "Bahan-bahan ini tidak dapat menghampiri formula sasaran.",
+    "none": "Bahan yang dijual di sana tidak dapat menghasilkannya.",
+    "choose": "Pilih tempat anda membeli bahan untuk melihat versi daripada bahan yang dijual di sana."
+  },
+  "atmospheres": {
+    "oxidation": "pengoksidaan",
+    "reduction": "penurunan",
+    "neutral": "neutral",
+    "wood": "pembakaran kayu",
+    "salt": "pembakaran garam",
+    "soda": "pembakaran soda"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Panduan ini ditunjukkan untuk pembakaran mengikut kon, seperti yang ditetapkan dalam Tetapan.",
+    "temperature": "Panduan ini ditunjukkan untuk pembakaran mengikut suhu, seperti yang ditetapkan dalam Tetapan.",
+    "showTemperature": "Tunjukkan untuk pembakaran mengikut suhu",
+    "showCones": "Tunjukkan untuk pembakaran mengikut kon",
+    "sk": "Panduan ini ditunjukkan untuk pembakaran mengikut kon SK (JIS R 8101), seperti yang ditetapkan dalam Tetapan.",
+    "showSk": "Tunjukkan untuk pembakaran mengikut kon SK (JIS R 8101)",
+    "showOrton": "Tunjukkan untuk pembakaran mengikut kon Orton"
+  },
+  "notTranslated": "Panduan ini belum diterjemahkan lagi, jadi ia ditunjukkan dalam bahasa Inggeris.",
+  "sectionInEnglish": "Bahagian ini telah berubah sejak ia diterjemahkan, jadi ia ditunjukkan dalam bahasa Inggeris sehingga terjemahannya dikemas kini.",
+  "list": {
+    "title": "Panduan",
+    "lead": "Panduan bahasa mudah untuk pembuat tembikar baharu: daripada maksud sepuh hingga cara membakarnya, sambil menjaga keselamatan semua orang.",
+    "note": "Panduan ini menghimpunkan maklumat terbitan pengilang, agensi keselamatan dan pembuat tembikar berpengalaman, dengan sumber di penghujung setiap panduan. Ia merupakan titik permulaan, bukan pengganti Helaian Data Keselamatan bahan anda, manual tanur anda atau peraturan tempatan.",
+    "glazingBasics": {
+      "title": "Asas penyepuhan dari prinsip pertama",
+      "text": "Apakah itu sepuh, cara ia melebur, dan setiap istilah yang akan anda temui pada resipi atau bungkusan bahan, diterangkan dengan jelas."
+    },
+    "makingAGlaze": {
+      "title": "Cara membuat sepuh",
+      "text": "Membeli, menyimpan, menimbang, membancuh dan mengayak sepuh, kemudian mengujinya serta menyimpan rekod."
+    },
+    "safeMixing": {
+      "title": "Bancuhan selamat dan pengudaraan",
+      "text": "Habuk, respirator, pembersihan, bahan yang paling memerlukan penjagaan, dan pengudaraan tanur."
+    },
+    "homeSafety": {
+      "title": "Jangan meracuni keluarga anda",
+      "text": "Tembikar di rumah bersama kanak-kanak dan haiwan peliharaan: penyimpanan, habuk, tanur, dan tindakan jika sesuatu tertelan."
+    },
+    "firing": {
+      "title": "Membakar tanur asas",
+      "text": "Kon, suis Kiln-Sitter dan suis manual, berserta jadual untuk pembakaran biskut dan pembakaran sepuh."
+    },
+    "learnWithJohnBritt": {
+      "title": "Belajar dengan kursus sepuh percuma John Britt",
+      "text": "Kursus video percumanya di YouTube, unit demi unit, bersama panduan kami untuk dibaca dan latihan untuk dicuba dalam Glazecalc. Dalam bahasa Inggeris."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Mengajar pengiraan sepuh",
+      "text": "6 sesi untuk kelas atau kumpulan belajar, daripada jubin triaksial hingga formula Seger yang dikira kedua-dua arah, berserta lembaran kerja untuk dicetak."
+    }
+  },
+  "more": "Panduan lain",
+  "related": {
+    "heading": "Halaman rujukan",
+    "cones": {
+      "title": "Carta kon",
+      "text": "Kon Orton dan SK berserta suhunya dalam °C dan °F, serta sumber bagi setiap angka."
+    },
+    "materials": {
+      "title": "Bahan standard",
+      "text": "Setiap bahan dalam pustaka dengan analisis oksida, sumbangan formula Seger dan bahayanya."
+    },
+    "famous": {
+      "title": "Sepuh terkenal",
+      "text": "Sepuh yang dikenali di seluruh dunia, setiap satunya daripada bahan tempatan tradisionalnya, dengan formula Seger dan versi daripada bahan yang dijual di tempat anda."
+    }
+  },
+  "contents": "Pada halaman ini",
+  "poison": {
+    "numbersFor": "Nombor untuk",
+    "choose": "Pilih negara atau wilayah anda",
+    "label": "Siapa yang perlu dihubungi di {region}",
+    "caption": "Siapa yang perlu dihubungi di {region} (nombor disemak {date})",
+    "for": "Untuk",
+    "call": "Hubungi",
+    "notes": "Waktu dan nota",
+    "emergency": "Kecemasan: tidak sedarkan diri, tidak bernafas, sawan",
+    "poisonAdvice": "{who, select, children {Nasihat racun: {name} (kanak-kanak sahaja)} other {Nasihat racun: {name}}}",
+    "or": "atau {number}",
+    "orCall": "atau <link>{number}</link>",
+    "online": "Dalam talian: <link>{name}</link>.",
+    "poisonAdviceNone": "Nasihat racun",
+    "noLine": "Kami tidak dapat mengesahkan talian maklumat racun awam di sini. Hubungi doktor anda, atau nombor kecemasan jika mendesak.",
+    "medicalAdvice": "Nasihat perubatan: {name}",
+    "animals": "Haiwan: {name}",
+    "animalsNone": "Haiwan",
+    "vet": "Hubungi doktor haiwan anda.",
+    "checkedOn": "Disemak pada:",
+    "choosePrompt": "Pilih negara atau wilayah anda untuk melihat siapa yang perlu dihubungi di sana.",
+    "ministry": "Halaman kementerian kesihatan: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "SG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz setiap pain imperial ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Kedai di",
+    "label": "Kedai di {region}",
+    "caption": "Beberapa kedai yang menjual bahan mentah sepuh di {region} (disemak {date})",
+    "nearbyCaption": "Kedai di tempat lain yang menyatakan penghantaran ke {region} (disemak {date})",
+    "shop": "Kedai",
+    "sells": "Menjual",
+    "packs": "Pek ditemui",
+    "seen": "Bahan ditemui, mengikut nama kedai",
+    "what": {
+      "materials": "bahan mentah sepuh",
+      "frits": "frit",
+      "oxides": "oksida",
+      "stains": "pewarna siap bakar",
+      "clays": "tanah liat",
+      "glazes": "sepuh siap bancuh",
+      "kilns": "tanur"
+    },
+    "none": "Kami tidak menemui kedai yang menjual bahan mentah sepuh di {region}.",
+    "unknown": "Kami belum lagi mencari kedai di {region}.",
+    "choosePrompt": "Pilih negara atau wilayah anda untuk melihat kedai di sana."
+  },
+  "silica": {
+    "limitIn": "Had di",
+    "label": "Had silika di {region}",
+    "caption": "Had tempat kerja bagi silika kristalin respirabel di {region}, purata 8 jam (disemak {date})",
+    "captionControl": "Ukuran aras kawalan bagi silika kristalin respirabel dalam udara kawasan kerja di {region} (disemak {date})",
+    "both": "Kuarza dan kristobalit",
+    "freeSilica": "Silika bebas",
+    "quartz": "Kuarza",
+    "cristobalite": "Kristobalit",
+    "actionLevel": "Paras tindakan",
+    "formula": "Kepekatan kawalan, dengan Q ialah silika bebas dalam habuk, dalam %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Had bagi kuarza respirabel, dengan Q ialah silika (SiO₂) dalam habuk, dalam %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kuarza, bagi habuk yang seluruhnya kuarza",
+    "cristobaliteAll": "Kristobalit, bagi habuk yang seluruhnya kristobalit",
+    "allFree": "Kepekatan kawalan bagi habuk yang seluruhnya silika bebas",
+    "bandFromTo": "Habuk dengan {from}% hingga {to}% silika bebas (SiO₂)",
+    "bandOverTo": "Habuk dengan lebih daripada {from}% hingga tidak melebihi {to}% silika bebas",
+    "bandAbove": "Habuk dengan lebih daripada {from}% silika bebas",
+    "untilDate": "Sehingga {date}",
+    "fromDate": "Mulai {date}",
+    "beforeFormula": "Had bagi habuk respirabel, dengan Q ialah silika kristalin di dalamnya, dalam %",
+    "beforeAll": "Bagi habuk yang seluruhnya silika kristalin",
+    "recommended": "Disyorkan oleh {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Had mandatori.",
+      "indicative": "Had indikatif: nilai panduan, bukan had maksimum berkanun.",
+      "assessment": "Kriteria penilaian, bukan had mandatori.",
+      "control": "Kepekatan kawalan (管理濃度): ukuran untuk menilai udara di kawasan kerja daripada pengukuran di situ, bukan had kepada apa yang disedut oleh seorang individu."
+    },
+    "setBy": "Ditetapkan oleh <link>{law}</link>.",
+    "from": "Ia berkuat kuasa mulai {date}.",
+    "beforeSetBy": "Sehingga tarikh itu, had ditetapkan oleh <link>{law}</link>.",
+    "lowerThanEu": "Lebih rendah daripada had mandatori EU iaitu {value} mg/m³.",
+    "sameAsEu": "Sama seperti had mandatori EU.",
+    "recommendedBy": "{abbr} ({by}) mengesyorkan nilai ini dalam <link>{title}</link>. Ia bukan undang-undang.",
+    "respirators": "Topeng habuk di sini dijual mengikut kelas: {everyday} untuk habuk sepuh, atau {higher} untuk perlindungan lebih tinggi (<link>kelas rasmi</link>).",
+    "unknown": "Kami tidak dapat mengesahkan had kebangsaan di {region}. Had mandatori EU sebanyak {value} mg/m³ terpakai di setiap negara anggota.",
+    "noData": "Kami belum lagi mengesahkan had di {region}.",
+    "statesLabel": "Had yang ditetapkan oleh negeri di {region}",
+    "statesCaption": "Had yang ditetapkan oleh beberapa negeri bagi habuk yang mengandungi kuarza, dengan Q ialah kuarza dalam habuk, dalam %. Kami membacanya hanya daripada salinan yang diterbitkan pihak lain, jadi ia belum disahkan (disemak {date}).",
+    "state": "Negeri",
+    "respirableDust": "Habuk respirabel",
+    "totalDust": "Jumlah habuk",
+    "cutOff": "Terpotong dalam salinan yang kami baca",
+    "stateSetBy": "{area}: ditetapkan oleh <link>{law}</link>.",
+    "agency": "Badan kebangsaan keselamatan di tempat kerja: <link>{name}</link>.",
+    "agencySilica": "<link>Halamannya tentang silika</link>.",
+    "choosePrompt": "Pilih negara atau wilayah anda untuk melihat hadnya."
+  },
+  "food": {
+    "rulesIn": "Peraturan di",
+    "label": "Had bagi barangan seramik di {region}",
+    "caption": "Jumlah yang boleh dibebaskan oleh barangan dibakar dalam ujian undang-undang di {region} (disemak {date})",
+    "article": "Jenis barangan",
+    "lead": "Plumbum",
+    "cadmium": "Kadmium",
+    "category": {
+      "flat": "Barangan yang tidak boleh diisi, atau kedalamannya tidak melebihi 25 mm",
+      "fillable": "Barangan lain yang boleh diisi",
+      "cooking": "Perkakas masak sebarang saiz, dan bekas pembungkusan serta penyimpanan melebihi 3 L",
+      "rimBand": "Bibir bekas untuk minum: jalur 2 cm, di dalam dan di luar",
+      "rimArticle": "Bibir bekas untuk minum: jalur 20 mm di luar tepi atas, setiap unit",
+      "flatware": "Pinggan mangkuk leper, kedalaman tidak melebihi 25 mm",
+      "smallHollow": "Barang cembung kecil, kurang daripada 1.1 L, selain cawan dan mug",
+      "cups": "Cawan dan mug",
+      "largeHollow": "Barang cembung besar, 1.1 L atau lebih, selain jag",
+      "pitchers": "Jag",
+      "auSmall": "Cawan, mug, jag, mangkuk, teko dan perkakas makan lain kurang daripada 1100 mL",
+      "auLarge": "Yang sama, 1100 mL atau lebih",
+      "auPlates": "Pinggan, piring dan perkakas makan seumpamanya",
+      "auCooking": "Perkakas masak",
+      "jpFlat": "Barangan yang tidak boleh diisi, atau kedalamannya kurang daripada 2.5 cm",
+      "jpSmall": "Barangan lain kurang daripada 1.1 L, bukan untuk memasak",
+      "jpLarge": "Barangan lain dari 1.1 L hingga kurang daripada 3 L, bukan untuk memasak",
+      "jpStorage": "Barangan lain 3 L atau lebih, bukan untuk memasak",
+      "jpCooking": "Perkakas masak, kedalaman 2.5 cm atau lebih",
+      "krFlat": "Barangan yang tidak boleh diisi, atau kedalamannya kurang daripada 2.5 cm",
+      "krSmall": "Barangan lain yang boleh diisi, kurang daripada 1.1 L",
+      "krMedium": "Barangan lain yang boleh diisi, dari 1.1 L hingga kurang daripada 3 L",
+      "krStorage": "Barangan lain yang boleh diisi, 3 L atau lebih",
+      "krCooking": "Perkakas masak, untuk memanaskan makanan",
+      "twFlat": "Barangan yang tidak boleh diisi, atau kedalamannya tidak melebihi 2.5 cm",
+      "twSmall": "Barangan berkedalaman lebih daripada 2.5 cm, sehingga 1.1 L",
+      "twLarge": "Barangan berkedalaman lebih daripada 2.5 cm, melebihi 1.1 L",
+      "myFlat": "Pinggan mangkuk",
+      "mySmall": "Barang cembung kecil",
+      "myLarge": "Barang cembung besar",
+      "myCooking": "Perkakas masak",
+      "idFlat": "Barangan dengan kedalaman dalaman tidak melebihi 25 mm",
+      "idSmall": "Barangan dengan kedalaman dalaman melebihi 25 mm, kurang daripada 1100 mL",
+      "idLarge": "Barangan dengan kedalaman dalaman melebihi 25 mm, 1100 mL atau lebih",
+      "thFlat": "Barangan berkedalaman tidak melebihi 25 mm",
+      "thSmall": "Barangan berkedalaman lebih daripada 25 mm, kurang daripada 1.1 L",
+      "thLarge": "Barangan berkedalaman lebih daripada 25 mm, 1.1 L atau lebih",
+      "thInfant": "Bekas untuk makanan bayi sehingga umur 12 bulan",
+      "thCooking": "Perkakas masak, dibuat untuk menahan haba masakan",
+      "vnFlat": "Barangan cetek, untuk meletak atau memasak makanan",
+      "vnSmall": "Barangan dalam untuk meletak makanan, kurang daripada 1100 mL",
+      "vnMedium": "Barangan dalam untuk meletak makanan, dari 1100 mL hingga kurang daripada 3000 mL",
+      "vnStorage": "Barangan dalam untuk meletak makanan, 3000 mL atau lebih",
+      "vnCooking": "Barangan dalam untuk memasak",
+      "vnCups": "Cawan dan mangkuk kecil",
+      "cnFlat": "Pinggan mangkuk leper, kedalaman 25 mm atau kurang",
+      "cnSmall": "Barang cembung kecil, kurang daripada 1.1 L, selain cawan",
+      "cnLarge": "Barang cembung besar, dari 1.1 L hingga kurang daripada 3 L",
+      "cnStorage": "Balang simpanan, 3 L atau lebih",
+      "cnCups": "Cawan, untuk air atau minuman",
+      "cnCooking": "Perkakas masak, untuk memanaskan makanan",
+      "eaeuLarge": "Barang cembung besar, 1.1 L atau lebih",
+      "eaeuStorage": "Bekas simpanan dalam"
+    },
+    "judged": {
+      "average": "purata bagi 6 unit",
+      "each": "mana-mana satu daripada 6",
+      "averageOf": "purata bagi {count} unit",
+      "eachOf": "mana-mana satu daripada {count}"
+    },
+    "euRules": "Peraturan EU terpakai di sini.",
+    "law": "Ditetapkan oleh <link>{law}</link>.",
+    "inForce": "Berkuat kuasa mulai {date}.",
+    "atMost": "Sesuatu barangan lulus jika ia membebaskan tidak melebihi had: undang-undang menyatakan \"tidak melebihi\".",
+    "ppm": "ppm di sini ialah miligram per liter larutan ujian (mg/L).",
+    "unknown": "Kami belum lagi mengesahkan peraturan di {region}.",
+    "none": "Tiada undang-undang di {region} yang menetapkan had plumbum dan kadmium yang boleh dibebaskan oleh barangan dibakar (disemak {date}).",
+    "noneSource": "Sumber: <link>{law}</link>.",
+    "choosePrompt": "Pilih negara atau wilayah anda untuk melihat peraturannya."
+  },
+  "equivalents": {
+    "buyingIn": "Membeli di",
+    "label": "{library, select, US {Bahan setara yang dijual di AS} UK {Bahan setara yang dijual di UK} EU {Bahan setara yang dijual di EU} JP {Bahan setara yang dijual di Jepun} other {Bahan setara yang dijual di Australia dan New Zealand}}",
+    "caption": "{library, select, US {Bahan yang tidak dijual di AS, setiap satunya dengan bahan terdekat yang dijual di sana} UK {Bahan yang tidak dijual di UK, setiap satunya dengan bahan terdekat yang dijual di sana} EU {Bahan yang tidak dijual di EU, setiap satunya dengan bahan terdekat yang dijual di sana} JP {Bahan yang tidak dijual di Jepun, setiap satunya dengan bahan terdekat yang dijual di sana} other {Bahan yang tidak dijual di Australia dan New Zealand, setiap satunya dengan bahan terdekat yang dijual di sana}}",
+    "material": "Dalam resipi",
+    "soldIn": "Dijual di",
+    "closest": "{library, select, US {Terdekat dijual di AS} UK {Terdekat dijual di UK} EU {Terdekat dijual di EU} JP {Terdekat dijual di Jepun} other {Terdekat dijual di Australia dan New Zealand}}",
+    "apart": "berbeza sebanyak {grams} g bagi setiap 100 g",
+    "noneClose": "Tiada yang berada dalam lingkungan 15 g bagi setiap 100 g: bandingkan mengikut kimia.",
+    "loading": "Memuatkan pustaka…",
+    "failed": "Pustaka tidak dapat dimuatkan. Cuba lagi kemudian.",
+    "choosePrompt": "Pilih negara atau wilayah anda untuk melihat apa yang dijual di sana."
+  },
+  "stull": {
+    "title": "Carta Stull: silika berbanding alumina dalam formula Seger",
+    "regions": {
+      "unfused": "tidak terlakur",
+      "matte": "kusam",
+      "semi-matte": "separa kusam",
+      "bright": "cerah",
+      "underfired": "kurang bakar",
+      "crazed": "retak halus"
+    },
+    "keyBright": "Garis bertitik: zon sepuh Stull paling cerah.",
+    "keyCrazed": "Garis lorekan: zon sepuh mengalami retak halus.",
+    "note": "Satu panduan, bukan ramalan. R. T. Stull (Transactions of the American Ceramic Society, 1912) membakar sekitar kon 11 dengan fluks ditetapkan pada 0.3 K₂O dan 0.7 CaO; fluks dan pembakaran lain menganjakkan zon-zon ini, dan sepuh yang kusam hanya kerana kurang bakar masih boleh terplot sebagai cerah. Zon-zon ini dilukis seperti di Glazy.",
+    "inGuide": "Silika (SiO₂) melintang, dari kira-kira 1 hingga 7, dan alumina (Al₂O₃) menegak, dari 0 hingga 1, kedua-duanya daripada formula Seger. Baji-baji melebar dari sebelah kiri: tidak terlakur di kiri atas, kemudian kusam, diikuti separa kusam. Bahagian tanpa lorekan di sebelah kanannya ialah cerah, dan garis bertitik di dalamnya menunjukkan tempat sepuh Stull paling cerah. Kurang bakar berada di kanan bawah, dengan sedikit alumina dan banyak silika. Lorekan di bahagian bawah carta dan di sisi kirinya menunjukkan tempat ujiannya mengalami retak halus."
+  }
+}
