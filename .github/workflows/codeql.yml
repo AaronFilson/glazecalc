@@ -23,6 +23,7 @@ on:
       - '!**.spec.ts'
       - '!deploy/aws/mail-forwarder/test/**'
       - '.github/workflows/**'
+      - '.github/scripts/**'
       - '.github/codeql/**'
       # A library's new version is a submodule pointer moving, with no .ts of Glazecalc's own.
       - 'lib/core'
@@ -40,6 +41,7 @@ on:
       - '!**.spec.ts'
       - '!deploy/aws/mail-forwarder/test/**'
       - '.github/workflows/**'
+      - '.github/scripts/**'
       - '.github/codeql/**'
       # A library's new version is a submodule pointer moving, with no .ts of Glazecalc's own.
       - 'lib/core'

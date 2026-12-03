@@ -5,8 +5,8 @@
 // (deploy/aws/README.md, steps 2 to 4 and 6 to 10).
 import { readFileSync } from 'node:fs';
 import { Duration, Stack, Validations, type StackProps } from 'aws-cdk-lib';
-import { Alarm, ComparisonOperator, Metric } from 'aws-cdk-lib/aws-cloudwatch';
-import { Ec2Action, Ec2InstanceAction } from 'aws-cdk-lib/aws-cloudwatch-actions';
+import { Alarm, ComparisonOperator, Metric, TreatMissingData } from 'aws-cdk-lib/aws-cloudwatch';
+import { Ec2Action, Ec2InstanceAction, SnsAction } from 'aws-cdk-lib/aws-cloudwatch-actions';
 import { CfnLifecyclePolicy } from 'aws-cdk-lib/aws-dlm';
 import { CfnEIP, CfnInstance, CfnLaunchTemplate, CfnSecurityGroup } from 'aws-cdk-lib/aws-ec2';
 import {
@@ -18,6 +18,7 @@ import {
   ServicePrincipal
 } from 'aws-cdk-lib/aws-iam';
 import { BlockPublicAccess, Bucket, BucketEncryption } from 'aws-cdk-lib/aws-s3';
+import { Topic } from 'aws-cdk-lib/aws-sns';
 import { StringParameter } from 'aws-cdk-lib/aws-ssm';
 import type { Construct } from 'constructs';
 import { bucketArnInFinding } from './nag.ts';
@@ -44,6 +45,9 @@ export class ServerStack extends Stack {
     const app = { key: APP_TAG.key, value: APP_TAG.value };
     const nameAndApp = [{ key: 'Name', value: 'glazecalc' }, app];
 
+    const alertsArn = `arn:aws:sns:${region}:${account}:glazecalc-alerts`;
+    const alerts = Topic.fromTopicArn(this, 'AlertsTopic', alertsArn);
+
     // Step 3: nightly dumps (backup.sh), each with its deletion log, kept 30
     // days. Private and encrypted, as a new bucket is anyway, said here so
     // the template and its tests show it.
@@ -54,10 +58,12 @@ export class ServerStack extends Stack {
       // Requests without TLS are refused (the AWS CLI on the instance always uses it).
       enforceSSL: !settings.import,
       lifecycleRules: [
-        { id: 'expire-dumps', prefix: 'mongodump/', expiration: Duration.days(30) },
-        ...(settings.stagingImages
-          ? [{ id: 'expire-staging-images', prefix: 'staging-images/', expiration: Duration.days(7) }]
-          : [])
+        {
+          id: 'expire-dumps',
+          prefix: 'mongodump/',
+          expiration: Duration.days(30),
+          abortIncompleteMultipartUploadAfter: Duration.days(1)
+        }
       ]
     });
     Validations.of(this.backups).acknowledge({
@@ -106,23 +112,14 @@ export class ServerStack extends Stack {
               actions: ['s3:ListBucket'],
               resources: [this.backups.bucketArn],
               conditions: { StringLike: { 's3:prefix': 'mongodump/*' } }
+            }),
+            new PolicyStatement({
+              sid: 'PublishAlerts',
+              actions: ['sns:Publish'],
+              resources: [alertsArn]
             })
           ]
-        }),
-        // deploy/README.md, Staging, step 8 (optional): staging.sh reads images uploaded by build-staging.sh.
-        ...(settings.stagingImages
-          ? {
-              'glazecalc-staging-images': new PolicyDocument({
-                statements: [
-                  new PolicyStatement({
-                    sid: 'ReadStagingImages',
-                    actions: ['s3:GetObject'],
-                    resources: [this.backups.arnForObjects('staging-images/*')]
-                  })
-                ]
-              })
-            }
-          : {})
+        })
       }
     });
     Validations.of(this.instanceRole).acknowledge(
@@ -139,15 +136,7 @@ export class ServerStack extends Stack {
       {
         id: `AwsSolutions-IAM5[Resource::${bucketArnInFinding(this.backups)}/mongodump/*]`,
         reason: 'Each dump has its own key under mongodump/, named by the time it was taken.'
-      },
-      ...(settings.stagingImages
-        ? [
-            {
-              id: `AwsSolutions-IAM5[Resource::${bucketArnInFinding(this.backups)}/staging-images/*]`,
-              reason: 'Each staging image has its own key under staging-images/, named by its commit.'
-            }
-          ]
-        : [])
+      }
     );
 
     const profile = new InstanceProfile(this, 'InstanceProfile', {
@@ -261,7 +250,8 @@ export class ServerStack extends Stack {
     });
 
     // Step 10: a failed system check (the host) recovers the instance onto
-    // other hardware; a failed instance check reboots it.
+    // other hardware; a failed instance check reboots it; both email
+    // glazecalc-alerts, as does low CPU credit balance under standard credits.
     const statusCheck = (metricName: string) =>
       new Metric({
         namespace: 'AWS/EC2',
@@ -270,19 +260,43 @@ export class ServerStack extends Stack {
         statistic: 'Maximum',
         period: Duration.minutes(1)
       });
-    new Alarm(this, 'RecoverAlarm', {
+    const recoverAlarm = new Alarm(this, 'RecoverAlarm', {
       alarmName: 'glazecalc-recover',
       metric: statusCheck('StatusCheckFailed_System'),
       evaluationPeriods: 2,
       threshold: 1,
       comparisonOperator: ComparisonOperator.GREATER_THAN_OR_EQUAL_TO_THRESHOLD
-    }).addAlarmAction(new Ec2Action(Ec2InstanceAction.RECOVER));
-    new Alarm(this, 'RebootAlarm', {
+    });
+    recoverAlarm.addAlarmAction(new Ec2Action(Ec2InstanceAction.RECOVER));
+    recoverAlarm.addAlarmAction(new SnsAction(alerts));
+    recoverAlarm.addOkAction(new SnsAction(alerts));
+
+    const rebootAlarm = new Alarm(this, 'RebootAlarm', {
       alarmName: 'glazecalc-reboot',
       metric: statusCheck('StatusCheckFailed_Instance'),
       evaluationPeriods: 3,
       threshold: 1,
       comparisonOperator: ComparisonOperator.GREATER_THAN_OR_EQUAL_TO_THRESHOLD
-    }).addAlarmAction(new Ec2Action(Ec2InstanceAction.REBOOT));
+    });
+    rebootAlarm.addAlarmAction(new Ec2Action(Ec2InstanceAction.REBOOT));
+    rebootAlarm.addAlarmAction(new SnsAction(alerts));
+    rebootAlarm.addOkAction(new SnsAction(alerts));
+
+    const cpuCreditsAlarm = new Alarm(this, 'CpuCreditsAlarm', {
+      alarmName: 'glazecalc-cpu-credits',
+      metric: new Metric({
+        namespace: 'AWS/EC2',
+        metricName: 'CPUCreditBalance',
+        dimensionsMap: { InstanceId: this.instance.ref },
+        statistic: 'Minimum',
+        period: Duration.minutes(5)
+      }),
+      evaluationPeriods: 3,
+      threshold: 48,
+      comparisonOperator: ComparisonOperator.LESS_THAN_THRESHOLD,
+      treatMissingData: TreatMissingData.NOT_BREACHING
+    });
+    cpuCreditsAlarm.addAlarmAction(new SnsAction(alerts));
+    cpuCreditsAlarm.addOkAction(new SnsAction(alerts));
   }
 }

@@ -47,7 +47,21 @@ while [ $# -gt 0 ]; do
 done
 [ -n "$dump_source" ] || usage
 
+[ "$(id -u)" = 0 ] || {
+  echo "Run as root (sudo -i in Session Manager)." >&2
+  exit 1
+}
 cd /opt/glazecalc
+exec 8> /run/glazecalc-prod.lock
+flock -n 8 || {
+  echo "Another deploy, restore or maintenance script is already running." >&2
+  exit 1
+}
+exec 7> /run/glazecalc-backup.lock
+flock -w 300 7 || {
+  echo "Timed out waiting for /run/glazecalc-backup.lock." >&2
+  exit 1
+}
 compose() { docker compose --progress quiet -f compose.prod.yaml "$@"; }
 # Runs a MongoDB tool in the mongo container as the app's user, as backup.sh
 # does: the password, from the container's environment, goes in a config file
@@ -86,14 +100,19 @@ fetch() {
   aws s3 cp "s3://$bucket/$1" "$fetched" --region "$region" --only-show-errors
 }
 
-# Both fetched before anything changes, so a wrong name stops here.
+# Both fetched and verified before anything changes, so a wrong or truncated archive stops here.
 fetch "$dump_source"
 dump=$fetched
+gzip -t "$dump"
 log=
 if [ -n "$log_source" ]; then
   fetch "$log_source"
   log=$fetched
+  gzip -t "$log"
 fi
+
+compose stop app
+echo "App stopped."
 
 if [ -n "$log" ]; then
   # No --drop: the saved entries are added, and those already here stay.
@@ -108,17 +127,16 @@ logged=$(compose exec -T mongo sh -c 'mongosh --quiet mongodb://localhost/glazec
 # Only a number is a count: anything else could hide an empty log from the check below.
 if [[ ! "$logged" =~ ^[0-9]+$ ]]; then
   echo "Could not count the deletion log, so nothing is restored. mongosh said: $logged" >&2
+  compose up -d --wait --wait-timeout 180 app || true
   exit 1
 fi
 echo "Deletion log: $logged entries."
 if [ "$logged" = 0 ] && [ -z "$without_log" ]; then
   echo "The deletion log is empty, so nothing is restored. If the database is new, pass the newest" >&2
   echo "saved log with --log. If no account was ever deleted, use --without-log." >&2
+  compose up -d --wait --wait-timeout 180 app || true
   exit 1
 fi
-
-compose stop app
-echo "App stopped."
 
 echo "Restoring $dump_source"
 as_app mongorestore --archive --gzip --drop --nsExclude glazecalc.deletions --quiet < "$dump"
@@ -130,5 +148,6 @@ if ! compose run --rm --no-deps app node server/reapply_deletions.ts; then
   exit 1
 fi
 
+compose run --rm --no-deps app node scripts/seed-standard.js >/dev/null || true
 compose up -d --wait --wait-timeout 180 app
 echo "Restored $dump_source, and the app is running."

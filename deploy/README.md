@@ -818,22 +818,7 @@ operator profile (copper-bell). The instance role already reads `/glazecalc/*`
    The glazecalc package is public, so staging images can be pulled by anyone, as production's
    can. Delete old `staging-*` versions now and then (GitHub → Packages → glazecalc).
 
-8. **Optional, instead of GHCR: images through S3** (no registry token on the PC). The admin lets
-   the instance read `staging-images/` in the backup bucket, and the operator adds a rule that
-   deletes those uploads after 7 days. `put-bucket-lifecycle-configuration` replaces every rule,
-   so check the current ones first (`aws s3api get-bucket-lifecycle-configuration --bucket glazecalc-backups-724654236968`):
-   the command below keeps `expire-dumps` as section 3 of aws/README.md made it.
-
-   ```bash
-   # Admin (CloudShell):
-   aws iam put-role-policy --role-name glazecalc-instance --policy-name glazecalc-staging-images \
-     --policy-document file://deploy/aws/staging-images-policy.json
-   # Operator:
-   aws s3api put-bucket-lifecycle-configuration --bucket glazecalc-backups-724654236968 --lifecycle-configuration \
-     '{"Rules":[{"ID":"expire-dumps","Status":"Enabled","Filter":{"Prefix":"mongodump/"},"Expiration":{"Days":30}},{"ID":"expire-staging-images","Status":"Enabled","Filter":{"Prefix":"staging-images/"},"Expiration":{"Days":7}}]}'
-   ```
-
-9. **The Deploy staging workflow.** The admin makes its AWS role and command document
+8. **The Deploy staging workflow.** The admin makes its AWS role and command document
    (aws/README.md, section 5, "Staging"); then, in the repository's settings, Environments → **New
    environment** `staging`: add yourself as a required reviewer, and the variables
    `AWS_STAGING_ROLE_ARN` = `arn:aws:iam::724654236968:role/glazecalc-github-staging` and
@@ -863,10 +848,8 @@ operator profile (copper-bell). The instance role already reads `/glazecalc/*`
    command. In WSL, from the repository's folder (`cd /mnt/c/Users/<you>/gh/glazecalc`):
 
    ```bash
-   scripts/build-staging.sh <branch>               # or: --to-s3 glazecalc-backups-724654236968
+   scripts/build-staging.sh <branch>
    ```
-
-   `--to-s3` needs the AWS CLI where it runs (WSL has none until it is installed there).
 
 2. **Deploy** in Session Manager (`sudo -i`), with the tag it printed. The commit must be pushed:
    `staging.sh` first takes its own files from it on GitHub.

@@ -24,12 +24,6 @@ export interface Settings {
   /** The root device of the Debian 13 AMI (deploy/aws/README.md, step 7). */
   readonly rootDeviceName: string;
   /**
-   * Whether the optional S3 route for staging images is set up (deploy/README.md,
-   * Staging, step 8): the instance may read staging-images/ in the backup
-   * bucket, and a lifecycle rule deletes those uploads after 7 days.
-   */
-  readonly stagingImages: boolean;
-  /**
    * The version of /glazecalc/owner-inbox the mail forwarder is deployed with.
    * CloudFormation reads a parameter only when the template changes, so a new
    * inbox is a new parameter version and this number raised to match.
@@ -43,11 +37,10 @@ export interface Settings {
    */
   readonly oldServers: readonly string[];
   /**
-   * The SES reputation alarms. deploy/aws/README.md, section 14, gives these
-   * defaults but not the live names: check those before the import.
+   * The SES bounce-rate reputation alarm. deploy/aws/README.md, section 14,
+   * gives this default but not the live name: check it before the import.
    */
   readonly bounceAlarmName: string;
-  readonly complaintAlarmName: string;
   /**
    * The stacks as they are live today, for cdk import (README.md, "Bringing the
    * live resources under CDK"): without the changes this app makes on top
@@ -65,11 +58,9 @@ export const DEFAULTS: Settings = {
   instanceType: 't4g.small',
   launchTemplateVersion: '1',
   rootDeviceName: '/dev/xvda',
-  stagingImages: false,
   ownerInboxVersion: 1,
   oldServers: ['i-07a925b2d7d19f991', 'i-052d3dcd53fa88288'],
   bounceAlarmName: 'glazecalc-ses-bounce-rate',
-  complaintAlarmName: 'glazecalc-ses-complaint-rate',
   import: false
 };
 
@@ -82,8 +73,7 @@ const PATTERNS: Partial<Record<keyof Settings, RegExp>> = {
   instanceType: /^[a-z][a-z0-9-]*\.[a-z0-9]+$/,
   launchTemplateVersion: /^[1-9]\d*$/,
   rootDeviceName: /^\/dev\/[a-z0-9]+$/,
-  bounceAlarmName: /^glazecalc-[A-Za-z0-9_.-]+$/,
-  complaintAlarmName: /^glazecalc-[A-Za-z0-9_.-]+$/
+  bounceAlarmName: /^glazecalc-[A-Za-z0-9_.-]+$/
 };
 
 /** Reads the settings from the context, with the defaults above for what is not given. */
@@ -128,11 +118,9 @@ export function readSettings(node: Node): Settings {
     instanceType: read('instanceType'),
     launchTemplateVersion: read('launchTemplateVersion'),
     rootDeviceName: read('rootDeviceName'),
-    stagingImages: read('stagingImages'),
     ownerInboxVersion: read('ownerInboxVersion'),
     oldServers: read('oldServers'),
     bounceAlarmName: read('bounceAlarmName'),
-    complaintAlarmName: read('complaintAlarmName'),
     import: read('import')
   };
 }

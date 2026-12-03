@@ -14,6 +14,7 @@ services:
   app:
     build: .
     image: glazecalc:local
+    init: true
     restart: unless-stopped
     environment:
       NODE_ENV: production
@@ -60,7 +61,7 @@ services:
       # being left behind on every `docker compose down`.
       - mongo-config:/data/configdb
     healthcheck:
-      test: ['CMD', 'mongosh', '--quiet', '--eval', "db.adminCommand('ping').ok"]
+      test: ['CMD', 'mongosh', '--quiet', '--norc', '--eval', "quit(db.adminCommand('ping').ok ? 0 : 1)"]
       interval: 10s
       timeout: 5s
       retries: 10

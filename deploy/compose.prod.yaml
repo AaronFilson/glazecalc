@@ -27,6 +27,7 @@ x-logging: &logging
 services:
   app:
     image: ghcr.io/aaronfilson/glazecalc:${GLAZECALC_TAG:-latest}
+    init: true
     restart: unless-stopped
     # Memory, on a 1 GB t4g.micro with a 2 GB swap file (setup-instance.sh) for
     # a moment's peak: MongoDB takes about 400 MB (its 0.25 GB cache, below, and
@@ -41,6 +42,7 @@ services:
     # (restart, above), rather than pushing MongoDB into swap or out of memory.
     # Staging has its own, smaller limits (compose.staging.yaml).
     mem_limit: 512m
+    oom_score_adj: 200
     # APP_SECRET, MONGODB_URI (with the app's MongoDB user and password),
     # MFA_KEY (two-step sign-in's key), the email settings and, once their
     # parameters exist, GOOGLE_/GITHUB_/MICROSOFT_CLIENT_ID and _CLIENT_SECRET
@@ -65,6 +67,8 @@ services:
   mongo:
     image: mongo:9.0@sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f
     restart: unless-stopped
+    # Protect MongoDB from host OOM kills ahead of stateless Node apps (staging=500, prod app=200).
+    oom_score_adj: -300
     # MongoDB production notes: an explicit cache size inside a container (this
     # leaves room for Node and nginx on a 1 GB t4g.micro) and a high open-files limit.
     # --auth: only the app's user may use the database. --slowms: operations slower
@@ -75,6 +79,9 @@ services:
     # file). The image uses it once, to create the user in a new database; an
     # existing database gets its user by hand (deploy/README.md, MongoDB sign-in).
     env_file: /opt/glazecalc/mongo.env
+    environment:
+      # MongoDB 8+ tcmalloc workaround for Linux 6.19 through 7.0.13 (SERVER-121912).
+      GLIBC_TUNABLES: glibc.pthread.rseq=1
     configs:
       - source: create-app-user
         target: /docker-entrypoint-initdb.d/create-app-user.js
@@ -88,12 +95,15 @@ services:
     volumes:
       - mongo-data:/data/db
       - mongo-config:/data/configdb
+    # Check every 2s during startup so deploys do not wait, then once every 5
+    # minutes in steady state to avoid spawning V8 mongosh 8,640 times a day.
     healthcheck:
-      test: ['CMD', 'mongosh', '--quiet', '--eval', "db.adminCommand('ping').ok"]
-      interval: 10s
-      timeout: 5s
-      retries: 10
-      start_period: 20s
+      test: ['CMD', 'mongosh', '--quiet', '--norc', '--eval', "quit(db.adminCommand('ping').ok ? 0 : 1)"]
+      interval: 5m
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+      start_interval: 2s
     logging: *logging
 
 # Runs once, when MongoDB starts on an empty data directory (before --auth applies):

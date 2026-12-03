@@ -4,10 +4,8 @@
 # "Staging"). Run as root: by the Deploy staging workflow through SSM Run
 # Command (deploy/aws/staging-deploy-document.json), or by hand in Session Manager.
 #
-#   /opt/glazecalc/staging.sh staging-<sha>   an image from scripts/build-staging.sh, pushed to GHCR
+#   /opt/glazecalc/staging.sh staging-<sha>   an image from Deploy staging or scripts/build-staging.sh, in GHCR
 #   /opt/glazecalc/staging.sh sha-<sha>       a master build from CI, as production uses
-#   /opt/glazecalc/staging.sh s3://<bucket>/staging-images/staging-<sha>.tar.gz
-#                                             an image from build-staging.sh --to-s3
 #   /opt/glazecalc/staging.sh status          what runs, its health, the instance's memory
 #   /opt/glazecalc/staging.sh stop            stops staging (it can also stay running between rounds)
 #   /opt/glazecalc/staging.sh reset-db        empties the staging database, after a typed confirmation
@@ -44,7 +42,7 @@ image=ghcr.io/aaronfilson/glazecalc
 health=http://127.0.0.1:3001/api/health
 
 usage() {
-  echo "Usage: $0 staging-<sha> | sha-<sha> | s3://<bucket>/staging-images/staging-<sha>.tar.gz | status | stop | reset-db" >&2
+  echo "Usage: $0 staging-<sha> | sha-<sha> | status | stop | reset-db" >&2
   exit 2
 }
 fail() {
@@ -58,27 +56,41 @@ arg=$1
 [ "$project" = glazecalc-staging ] && [ "$db" = glazecalc_staging ] || fail "This script only runs staging."
 cd "$dir"
 
-# One run at a time.
-exec 9> /run/glazecalc-staging.lock
-flock -n 9 || fail "staging.sh is already running."
+# One run at a time (inherited across GLAZECALC_STAGING_SELF re-exec).
+if [ -z "${GLAZECALC_STAGING_LOCKED:-}" ]; then
+  exec 9> /run/glazecalc-staging.lock
+  flock -n 9 || fail "staging.sh is already running."
+  export GLAZECALC_STAGING_LOCKED=1
+fi
 
 # Deploying an image: its tag names its commit, and the image's revision label
 # must name the same one (checked once it is pulled).
-s3=
+tag=
 sha=
-if [[ "$arg" =~ ^s3://[a-z0-9.-]+/staging-images/(staging-([0-9a-f]{40}))\.tar\.gz$ ]]; then
-  s3=$arg
-  tag=${BASH_REMATCH[1]}
-  sha=${BASH_REMATCH[2]}
-elif [[ "$arg" =~ ^(staging|sha)-([0-9a-f]{40})$ ]]; then
+previous=
+err=
+installer=
+pulled_staging=no
+if [[ "$arg" =~ ^(staging|sha)-([0-9a-f]{40})$ ]]; then
   tag=$arg
   sha=${BASH_REMATCH[2]}
 fi
 raw=https://raw.githubusercontent.com/AaronFilson/glazecalc/$sha/deploy
 
 # The Compose file the running version uses, back in place (a failure before
-# the new version started), unless the start succeeded and removed the copy.
+# the new version started, including after self-re-exec), unless the start
+# succeeded and removed the copy.
 put_back_compose() { if [ -f "$file.prev" ]; then mv "$file.prev" "$file"; fi; }
+cleanup_on_exit() {
+  if [ -n "$err" ]; then rm -f "$err"; fi
+  if [ -n "$installer" ]; then rm -f "$installer"; fi
+  rm -f "$env_file.new"
+  put_back_compose
+  if [ "$pulled_staging" = yes ] && [ -n "${tag:-}" ] && [ "$tag" != "${previous:-}" ]; then
+    docker image rm -f "$image:$tag" > /dev/null 2>&1 || true
+  fi
+}
+trap cleanup_on_exit EXIT
 
 # That commit's staging files, checked below as any others. If staging.sh
 # changed, the new one runs instead, once: it sees GLAZECALC_STAGING_SELF.
@@ -92,9 +104,9 @@ if [ -n "$sha" ] && [ "${GLAZECALC_STAGING_SELF:-}" != "$sha" ]; then
   chmod 750 "$dir/staging.sh.new" "$dir/mongo-users.sh.new"
   mv "$dir/mongo-users.sh.new" "$dir/mongo-users.sh"
   # The Compose file the running version uses, for restore_previous.
-  if [ -f "$dir/compose.staging.yaml" ]; then cp -a "$dir/compose.staging.yaml" "$dir/compose.staging.yaml.prev"; fi
-  # Until the new version has started, any failure puts that file back.
-  trap put_back_compose EXIT
+  if [ -f "$dir/compose.staging.yaml" ] && [ ! -f "$dir/compose.staging.yaml.prev" ]; then
+    cp -a "$dir/compose.staging.yaml" "$dir/compose.staging.yaml.prev"
+  fi
   mv "$dir/compose.staging.yaml.new" "$dir/compose.staging.yaml"
   if ! cmp -s "$dir/staging.sh.new" "$dir/staging.sh"; then
     mv "$dir/staging.sh.new" "$dir/staging.sh"
@@ -143,15 +155,6 @@ region() {
 free_mb() { df -Pm / | awk 'NR==2 {print $4}'; }
 
 err=$(mktemp)
-pulled_staging=no
-cleanup_on_exit() {
-  rm -f "$err" "$env_file.new"
-  put_back_compose
-  if [ "$pulled_staging" = yes ] && [ -n "${tag:-}" ] && [ "$tag" != "${previous:-}" ]; then
-    docker image rm -f "$image:$tag" > /dev/null 2>&1 || true
-  fi
-}
-trap cleanup_on_exit EXIT
 
 # One SSM parameter, decrypted. Any error stops here with staging unchanged, as
 # deploy.sh does, naming the parameter.
@@ -264,19 +267,8 @@ if [ "$avail_mb" -lt "$min_free_mb" ]; then
   fail "Only ${avail_mb} MB free on / (staging needs at least ${min_free_mb} MB so production keeps headroom); staging is unchanged."
 fi
 
-if [ -n "$s3" ]; then
-  archive=$(mktemp /var/tmp/glazecalc-staging-image.XXXXXX)
-  aws s3 cp "$s3" "$archive" --region "$region" --only-show-errors || {
-    rm -f "$archive"
-    fail "Could not download $s3; staging is unchanged."
-  }
-  docker load --quiet --input "$archive" > /dev/null || {
-    rm -f "$archive"
-    fail "$s3 is not an image archive; staging is unchanged."
-  }
-  rm -f "$archive"
-elif ! docker pull --quiet "$image:$tag" > /dev/null; then
-  fail "There is no image $image:$tag (scripts/build-staging.sh pushes one); staging is unchanged."
+if ! docker pull --quiet "$image:$tag" > /dev/null; then
+  fail "There is no image $image:$tag (Deploy staging or scripts/build-staging.sh pushes one); staging is unchanged."
 fi
 pulled_staging=yes
 ref=$(docker image inspect -f '{{ index .Config.Labels "org.opencontainers.image.revision" }}' "$image:$tag" 2> /dev/null || true)

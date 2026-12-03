@@ -224,14 +224,20 @@ export function videosIn(markdown) {
  */
 export const oembedFor = (url) => 'https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent(url);
 
+const timedFetch = (url, init = {}) => fetch(url, { signal: AbortSignal.timeout(15_000), ...init });
+
 /** Checks every video the course companion links; exits 1 if any has gone. */
 async function checkVideos() {
   const videos = videosIn(readFileSync(COURSE_GUIDE, 'utf8'));
   const failures = [];
   await inTurns(
     videos.map((video) => async () => {
-      const reply = await fetch(oembedFor(video.url), { redirect: 'manual' });
-      if (reply.status !== 200) failures.push(`${video.url} (${video.title}) answered ${reply.status}`);
+      try {
+        const reply = await timedFetch(oembedFor(video.url), { redirect: 'manual' });
+        if (reply.status !== 200) failures.push(`${video.url} (${video.title}) answered ${reply.status}`);
+      } catch (err) {
+        failures.push(`${video.url} (${video.title}) failed: ${err instanceof Error ? err.message : String(err)}`);
+      }
     })
   );
   if (failures.length) {
@@ -260,22 +266,22 @@ async function main() {
   }
   const failures = [];
 
-  const health = await fetch(base + '/api/health');
+  const health = await timedFetch(base + '/api/health');
   if (!health.ok) failures.push(`/api/health answered ${health.status}`);
   else console.log(`/api/health: ${(await health.text()).trim()}`);
 
-  const home = await fetch(base + '/');
+  const home = await timedFetch(base + '/');
   for (const problem of headerProblems(home.headers, base)) failures.push('/: ' + problem);
 
   // The IndexNow key (scripts/indexnow.mjs), as plain text, and a preview image (scripts/og-images.mjs).
-  const key = await fetch(`${base}/${indexnow.INDEXNOW_KEY}.txt`, { redirect: 'manual' });
+  const key = await timedFetch(`${base}/${indexnow.INDEXNOW_KEY}.txt`, { redirect: 'manual' });
   const keyText = await key.text();
   if (key.status !== 200 || keyText.trim() !== indexnow.INDEXNOW_KEY)
     failures.push(`/<IndexNow key>.txt answered ${key.status}`);
   else if (!/^text\/plain/.test(key.headers.get('content-type') ?? ''))
     failures.push('/<IndexNow key>.txt is not text/plain');
   for (const file of new Set([ogImages.ogImageFile('en'), ogImages.ogImageFile('de')])) {
-    const image = await fetch(`${base}/${file}`, { redirect: 'manual' });
+    const image = await timedFetch(`${base}/${file}`, { redirect: 'manual' });
     await image.arrayBuffer();
     if (image.status !== 200) failures.push(`/${file} answered ${image.status}`);
     else if (!/^image\/(png|jpeg)/.test(image.headers.get('content-type') ?? ''))
@@ -283,23 +289,23 @@ async function main() {
   }
 
   // Search crawlers' entry points: robots.txt, llms.txt, the sitemap index, two sitemaps, and an English-only copy.
-  const robots = await fetch(`${base}/robots.txt`, { redirect: 'manual' });
+  const robots = await timedFetch(`${base}/robots.txt`, { redirect: 'manual' });
   for (const p of robotsProblems(robots.status, await robots.text(), base)) failures.push('/robots.txt: ' + p);
 
-  const llms = await fetch(`${base}/llms.txt`, { redirect: 'manual' });
+  const llms = await timedFetch(`${base}/llms.txt`, { redirect: 'manual' });
   const llmsText = await llms.text();
   if (llms.status !== 200 || !llmsText.startsWith('# Glazecalc')) failures.push(`/llms.txt answered ${llms.status}`);
   else if (!/^text\/plain/.test(llms.headers.get('content-type') ?? '')) failures.push('/llms.txt is not text/plain');
 
-  const index = await fetch(`${base}/sitemap.xml`, { redirect: 'manual' });
+  const index = await timedFetch(`${base}/sitemap.xml`, { redirect: 'manual' });
   for (const p of sitemapIndexProblems(index.status, await index.text(), base)) failures.push('/sitemap.xml: ' + p);
   for (const code of ['en', 'de']) {
-    const map = await fetch(`${base}/sitemaps/${code}.xml`, { redirect: 'manual' });
+    const map = await timedFetch(`${base}/sitemaps/${code}.xml`, { redirect: 'manual' });
     for (const p of sitemapProblems(map.status, await map.text(), base, code)) {
       failures.push(`/sitemaps/${code}.xml: ` + p);
     }
   }
-  const fallback = await fetch(`${base}/de/guides/learn-with-john-britt`, { redirect: 'manual' });
+  const fallback = await timedFetch(`${base}/de/guides/learn-with-john-britt`, { redirect: 'manual' });
   const fallbackBody = await fallback.text();
   if (fallback.status !== 200) failures.push(`/de/guides/learn-with-john-britt answered ${fallback.status}`);
   else {
@@ -311,13 +317,17 @@ async function main() {
   const list = pagesToCheck();
   await inTurns(
     list.map((page) => async () => {
-      const reply = await fetch(base + page, { redirect: 'manual' });
-      const body = await reply.text();
-      if (reply.status !== 200) failures.push(`${page} answered ${reply.status}`);
-      else if (!/text\/html/.test(reply.headers.get('content-type') ?? '')) failures.push(`${page} is not HTML`);
-      else if (!/<h1[\s>]/.test(body)) failures.push(`${page} has no heading`);
-      else if (SEO_SAMPLE_PAGES.has(page)) {
-        for (const p of seoPageProblems(body, page, base)) failures.push(`${page}: ${p}`);
+      try {
+        const reply = await timedFetch(base + page, { redirect: 'manual' });
+        const body = await reply.text();
+        if (reply.status !== 200) failures.push(`${page} answered ${reply.status}`);
+        else if (!/text\/html/.test(reply.headers.get('content-type') ?? '')) failures.push(`${page} is not HTML`);
+        else if (!/<h1[\s>]/.test(body)) failures.push(`${page} has no heading`);
+        else if (SEO_SAMPLE_PAGES.has(page)) {
+          for (const p of seoPageProblems(body, page, base)) failures.push(`${page}: ${p}`);
+        }
+      } catch (err) {
+        failures.push(`${page} failed: ${err instanceof Error ? err.message : String(err)}`);
       }
     })
   );

@@ -31,7 +31,7 @@ mkdir -p "$WORK"
 tar -xf "$TAR" -C "$WORK"
 cleanup() {
   docker rm -f "$RUN" >/dev/null 2>&1 || true
-  docker run --rm -v "$CACHE":/cache alpine rm -rf "/cache/$RUN" >/dev/null 2>&1 || true
+  docker run --rm -v "$CACHE":/cache "$IMAGE" rm -rf "/cache/$RUN" >/dev/null 2>&1 || true
 }
 trap cleanup EXIT
 

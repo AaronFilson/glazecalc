@@ -58,22 +58,25 @@ export class MailStack extends Stack {
       }
     );
 
-    // AWS reviews an account at a 5% bounce rate and a 0.1% complaint rate;
-    // these warn first, at 4% and 0.08%. No data (no mail sent) is fine.
-    const reputation = (id: string, alarmName: string, metricName: string, threshold: number) => {
-      const alarm = new Alarm(this, id, {
-        alarmName,
-        metric: new Metric({ namespace: 'AWS/SES', metricName, statistic: 'Maximum', period: Duration.minutes(15) }),
-        evaluationPeriods: 1,
-        threshold,
-        comparisonOperator: ComparisonOperator.GREATER_THAN_THRESHOLD,
-        treatMissingData: TreatMissingData.NOT_BREACHING
-      });
-      alarm.addAlarmAction(new SnsAction(this.alerts));
-      alarm.addOkAction(new SnsAction(this.alerts));
-    };
-    reputation('BounceRateAlarm', props.settings.bounceAlarmName, 'Reputation.BounceRate', 0.04);
-    reputation('ComplaintRateAlarm', props.settings.complaintAlarmName, 'Reputation.ComplaintRate', 0.0008);
+    // AWS reviews an account at a 5% bounce rate; this warns first at 4%
+    // (individual bounces and complaints are already forwarded directly by SES
+    // to glazecalc-alerts, keeping total CloudWatch alarms within the 10-alarm
+    // Free Tier alongside glazecalc-cpu-credits). No data (no mail sent) is fine.
+    const bounceAlarm = new Alarm(this, 'BounceRateAlarm', {
+      alarmName: props.settings.bounceAlarmName,
+      metric: new Metric({
+        namespace: 'AWS/SES',
+        metricName: 'Reputation.BounceRate',
+        statistic: 'Maximum',
+        period: Duration.minutes(15)
+      }),
+      evaluationPeriods: 1,
+      threshold: 0.04,
+      comparisonOperator: ComparisonOperator.GREATER_THAN_THRESHOLD,
+      treatMissingData: TreatMissingData.NOT_BREACHING
+    });
+    bounceAlarm.addAlarmAction(new SnsAction(this.alerts));
+    bounceAlarm.addOkAction(new SnsAction(this.alerts));
 
     // The app's SMTP credentials (create-mailer.sh turns its access key into
     // the SecureString /glazecalc/smtp-url): it may send only as no-reply@.

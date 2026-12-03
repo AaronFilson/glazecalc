@@ -22,19 +22,22 @@ fi
 swapon /swapfile 2>/dev/null || true
 sysctl --system
 
+tmp_install=$(mktemp -d)
+trap 'rm -rf "$tmp_install"' EXIT
+
 # SSM agent (Debian AMIs do not include it), so Session Manager replaces SSH.
 if ! dpkg -s amazon-ssm-agent >/dev/null 2>&1; then
-  curl -fsSL -o /tmp/amazon-ssm-agent.deb \
+  curl -fsSL -o "$tmp_install/amazon-ssm-agent.deb" \
     "https://s3.$region.amazonaws.com/amazon-ssm-$region/latest/debian_$arch/amazon-ssm-agent.deb"
-  dpkg -i /tmp/amazon-ssm-agent.deb
+  dpkg -i "$tmp_install/amazon-ssm-agent.deb"
 fi
 systemctl enable --now amazon-ssm-agent
 
 # AWS CLI v2 (official installer) for Parameter Store and S3 backups.
 if ! command -v aws >/dev/null; then
-  curl -fsSL -o /tmp/awscliv2.zip "https://awscli.amazonaws.com/awscli-exe-linux-$(uname -m).zip"
-  unzip -q -o /tmp/awscliv2.zip -d /tmp
-  /tmp/aws/install
+  curl -fsSL -o "$tmp_install/awscliv2.zip" "https://awscli.amazonaws.com/awscli-exe-linux-$(uname -m).zip"
+  unzip -q -o "$tmp_install/awscliv2.zip" -d "$tmp_install"
+  "$tmp_install/aws/install"
 fi
 
 # Docker Engine and Compose from Docker's apt repository.
@@ -60,11 +63,13 @@ apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin do
 
 # App files from the repository; deploy.sh refreshes compose.prod.yaml on each deploy.
 mkdir -p /opt/glazecalc
-for f in deploy.sh backup.sh restore.sh enable-https.sh compose.prod.yaml; do
+for f in deploy.sh backup.sh restore.sh enable-https.sh alert.sh watchdog.sh compose.prod.yaml; do
   curl -fsSL "$raw/$f" -o "/opt/glazecalc/$f"
 done
-chmod 750 /opt/glazecalc/deploy.sh /opt/glazecalc/backup.sh /opt/glazecalc/restore.sh /opt/glazecalc/enable-https.sh
-for unit in glazecalc.service glazecalc-backup.service glazecalc-backup.timer mongodb-thp.service; do
+chmod 750 /opt/glazecalc/deploy.sh /opt/glazecalc/backup.sh /opt/glazecalc/restore.sh \
+  /opt/glazecalc/enable-https.sh /opt/glazecalc/alert.sh /opt/glazecalc/watchdog.sh
+for unit in glazecalc.service glazecalc-backup.service glazecalc-backup.timer mongodb-thp.service \
+  glazecalc-alert@.service glazecalc-watchdog.service glazecalc-watchdog.timer; do
   curl -fsSL "$raw/systemd/$unit" -o "/etc/systemd/system/$unit"
 done
 
@@ -95,7 +100,7 @@ systemctl restart docker
 systemctl enable nginx
 systemctl reload-or-restart nginx
 systemctl enable glazecalc.service
-systemctl enable --now glazecalc-backup.timer
+systemctl enable --now glazecalc-backup.timer glazecalc-watchdog.timer
 
 # First deploy: the newest master image. Later deploys come from GitHub Actions.
 /opt/glazecalc/deploy.sh latest

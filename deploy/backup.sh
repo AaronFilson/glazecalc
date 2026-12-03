@@ -22,6 +22,14 @@ EOF
 
 cd /opt/glazecalc
 
+# Serialize backups with deploy/restore/maintenance so two mongodumps or Docker
+# prunes never collide when glazecalc-backup.timer overlaps a deploy.
+exec 7> /run/glazecalc-backup.lock
+flock -w 300 7 || {
+  echo "Timed out waiting for /run/glazecalc-backup.lock." >&2
+  exit 1
+}
+
 # Nightly housekeeping across the shared host: clear exited containers and unused
 # images older than 24 hours (and unattached staging images older than 72 hours
 # when staging is stopped), then check that /var/tmp has room for the dump.
@@ -53,6 +61,10 @@ trap 'rm -f "$dump" "$log"' EXIT
 # it. The log goes up beside the dump, for when the live database is lost too.
 as_app mongodump --db glazecalc --excludeCollection deletions --archive --gzip --quiet > "$dump"
 as_app mongodump --db glazecalc --collection deletions --archive --gzip --quiet > "$log"
-aws s3 cp "$dump" "s3://$bucket/$key" --region "$region" --only-show-errors
+gzip -t "$dump" && gzip -t "$log"
+# Upload the deletion log first so a dump in S3 always has its deletion log beside it.
 aws s3 cp "$log" "s3://$bucket/${key%.archive.gz}.deletions.archive.gz" --region "$region" --only-show-errors
+aws s3 cp "$dump" "s3://$bucket/$key" --region "$region" --only-show-errors
+mkdir -p /var/lib/glazecalc
+touch /var/lib/glazecalc/last-backup
 echo "Backup written to s3://$bucket/$key ($(stat -c %s "$dump") bytes), with its deletion log"

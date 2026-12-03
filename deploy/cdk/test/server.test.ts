@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { describe, it } from 'node:test';
 import { Match } from 'aws-cdk-lib/assertions';
-import { awsDocument, build, builtWithDefaults, inlinePolicyOf, resolve, resourceNamed } from './helpers.ts';
+import { awsDocument, builtWithDefaults, inlinePolicyOf, resolve, resourceNamed } from './helpers.ts';
 
 describe('server stack', () => {
   it("gives the instance role instance-policy.json and SSM's managed policy, trusted by EC2 only", () => {
@@ -21,23 +21,6 @@ describe('server stack', () => {
       ['glazecalc-app']
     );
     assert.deepEqual(resolve(inlinePolicyOf(role, 'glazecalc-app'), server), awsDocument('instance-policy.json'));
-  });
-
-  it('adds staging-images-policy.json and its 7-day rule only with stagingImages', () => {
-    const { templates } = build({ stagingImages: 'true' });
-    const role = resourceNamed(templates.server, 'AWS::IAM::Role', 'RoleName', 'glazecalc-instance');
-    assert.deepEqual(
-      resolve(inlinePolicyOf(role, 'glazecalc-staging-images'), templates.server),
-      awsDocument('staging-images-policy.json')
-    );
-    templates.server.hasResourceProperties('AWS::S3::Bucket', {
-      LifecycleConfiguration: {
-        Rules: [
-          Match.objectLike({ Id: 'expire-dumps', Prefix: 'mongodump/', ExpirationInDays: 30 }),
-          Match.objectLike({ Id: 'expire-staging-images', Prefix: 'staging-images/', ExpirationInDays: 7 })
-        ]
-      }
-    });
   });
 
   it('puts the role in the instance profile the launch template names', () => {
@@ -59,7 +42,15 @@ describe('server stack', () => {
       ServerSideEncryptionConfiguration: [{ ServerSideEncryptionByDefault: { SSEAlgorithm: 'AES256' } }]
     });
     assert.deepEqual(bucket.Properties!.LifecycleConfiguration, {
-      Rules: [{ Id: 'expire-dumps', Prefix: 'mongodump/', ExpirationInDays: 30, Status: 'Enabled' }]
+      Rules: [
+        {
+          Id: 'expire-dumps',
+          Prefix: 'mongodump/',
+          ExpirationInDays: 30,
+          AbortIncompleteMultipartUpload: { DaysAfterInitiation: 1 },
+          Status: 'Enabled'
+        }
+      ]
     });
     const [policy] = Object.values(server.findResources('AWS::S3::BucketPolicy'));
     assert.deepEqual(resolve(policy.Properties.PolicyDocument, server), {
@@ -172,10 +163,11 @@ describe('server stack', () => {
     );
   });
 
-  it('recovers the instance after two failed system checks and reboots it after three failed instance checks', () => {
+  it('recovers, reboots and warns on low CPU credits, emailing glazecalc-alerts on each', () => {
     const { server } = builtWithDefaults().templates;
-    server.resourceCountIs('AWS::CloudWatch::Alarm', 2);
+    server.resourceCountIs('AWS::CloudWatch::Alarm', 3);
     const instanceId = { Ref: server.getResourceId('AWS::EC2::Instance') };
+    const alertsArn = 'arn:aws:sns:us-west-2:724654236968:glazecalc-alerts';
     const expected = [
       ['glazecalc-recover', 'StatusCheckFailed_System', 2, 'recover'],
       ['glazecalc-reboot', 'StatusCheckFailed_Instance', 3, 'reboot']
@@ -192,8 +184,24 @@ describe('server stack', () => {
         EvaluationPeriods: periods,
         Threshold: 1,
         ComparisonOperator: 'GreaterThanOrEqualToThreshold',
-        AlarmActions: [`arn:aws:automate:us-west-2:ec2:${action}`]
+        AlarmActions: [`arn:aws:automate:us-west-2:ec2:${action}`, alertsArn],
+        OKActions: [alertsArn]
       });
     }
+    const credits = resourceNamed(server, 'AWS::CloudWatch::Alarm', 'AlarmName', 'glazecalc-cpu-credits');
+    assert.deepEqual(credits.Properties, {
+      AlarmName: 'glazecalc-cpu-credits',
+      Namespace: 'AWS/EC2',
+      MetricName: 'CPUCreditBalance',
+      Dimensions: [{ Name: 'InstanceId', Value: instanceId }],
+      Statistic: 'Minimum',
+      Period: 300,
+      EvaluationPeriods: 3,
+      Threshold: 48,
+      ComparisonOperator: 'LessThanThreshold',
+      TreatMissingData: 'notBreaching',
+      AlarmActions: [alertsArn],
+      OKActions: [alertsArn]
+    });
   });
 });
