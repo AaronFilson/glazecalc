@@ -279,18 +279,19 @@ const link = async (
   subject: string
 ): Promise<{ status: 200 | 409; code: MessageCode; renewed?: UserDocument }> => {
   const uid = uidOf(provider, subject);
-  let renewed: UserDocument | null;
+  let renewed: UserDocument;
   try {
-    renewed = await User.findOneAndUpdate(
+    const updated = await User.findOneAndUpdate(
       { _id: user._id, 'identities.provider': { $ne: provider } },
       { $push: { identities: { provider, subject, uid, linkedAt: new Date() } }, $inc: { tokenVersion: 1 } },
       { returnDocument: 'after' }
     );
-    if (!renewed) {
+    if (!updated) {
       return (await User.exists({ _id: user._id, 'identities.uid': uid }))
         ? { status: 200, code: 'provider-linked' }
         : { status: 409, code: 'provider-already-linked' };
     }
+    renewed = updated;
   } catch (err) {
     // The unique index: linked to another account since the callback looked.
     if (isDuplicateKey(err)) return { status: 409, code: 'provider-linked-elsewhere' };
