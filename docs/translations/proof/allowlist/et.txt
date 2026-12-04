@@ -63,6 +63,7 @@ andmelehel
 andmelehele
 angoobide
 angoobides
+angoobile
 Anhalt
 Animal
 Antipoisons
@@ -71,6 +72,7 @@ apliit
 araabia
 Asami
 asendustoorained
+asendustooraineid
 asendusõhku
 azulejo
 azulejod
@@ -100,6 +102,7 @@ Bangladeshis
 Baral
 Bartletti
 basaldi
+basaldis
 basalti
 basaltis
 Belitungi
@@ -361,6 +364,7 @@ iseenesest
 isetoetuva
 isetoetuvad
 isetoetuvaid
+İzniki
 Izniku
 İzniku
 iväärtused
@@ -455,6 +459,7 @@ kilns
 kilogrammi
 kivikeraamikal
 kivikeraamikamasside
+kivikeraamikamassidel
 kivikeraamikamassides
 kivikeraamikat
 klaasimoodustajad
@@ -592,6 +597,7 @@ Läbiarvutatud
 läbikumava
 läbipaistva
 läbipaistvad
+läbipaistvaks
 läbipaistvas
 läbipaistvat
 läbipaistvate
@@ -830,6 +836,8 @@ põhiglasuuris
 põhiglasuurist
 põldpao
 põldpaod
+põldpaol
+põldpaole
 põldpaos
 põldpaost
 põletusaeg
@@ -921,6 +929,7 @@ savimasse
 savimassi
 Savimassid
 savimasside
+savimassidel
 savimassides
 savimassil
 savinõud

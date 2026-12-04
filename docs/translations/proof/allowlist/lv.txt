@@ -62,7 +62,13 @@ apdedzinātos
 apdedzinātu
 apdedzinātus
 apdegties
+apduļķošanas
+apduļķota
+apduļķotais
+apduļķotas
 apduļķotājs
+apduļķotām
+apduļķotās
 apgleznota
 apgleznotie
 apgriešanai
@@ -116,8 +122,10 @@ atbilstošu
 atcelta
 atdalīšanai
 atdarinātu
+atdzesēšanas
 atdzesēšanu
 atdzesēta
+atdzesētā
 atdzesēti
 atdzimšanai
 atdzimšanu
@@ -449,6 +457,7 @@ iekļauta
 iekļautas
 iekļautu
 iekļāvusi
+iekraušanas
 iekrāsošanai
 iekrāsotā
 ielādēti

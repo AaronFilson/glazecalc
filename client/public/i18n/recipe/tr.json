@@ -664,7 +664,7 @@
     "above": "üstünde",
     "wellBelow": "çok altında",
     "wellAbove": "çok üstünde",
-    "outside": "{count, plural, =0 {Her aralığın içinde.} one {# aralığın dışında.} other {# aralığın dışında.}}",
+    "outside": "{count, plural, =0 {Her aralığın içinde.} one {Bu sır # aralığın dışında.} other {Bu sır # aralığın dışında.}}",
     "notInSet": "Bu sette {oxides} için aralık yok.",
     "checksOnly": "Bu set yalnızca şunları kontrol eder: {oxides}.",
     "notApply": "{name} adlı sette bu pişirim ({band}) için değer yok; bu yüzden kontrol edilmedi: başka bir pişirimin değerleri yanıltır.",
@@ -697,7 +697,7 @@
     "fits": "Bor, silis ve alümina değerleri bu pişirimden ({scale, select, band {{band, select, low {düşük ısı} mid {orta ısı} other {yüksek ısı}}} sk {SK {cone}} temperature {{cone} °C} other {{cone} numaralı piramit}}) uzak bir pişirimi göstermiyor. Bu bir test değil, yol göstericidir: sırrın kararlı veya gıdaya uygun olup olmadığı hakkında hiçbir şey söylemez.",
     "sources": "Kaynaklar:",
     "skip": {
-      "lead": "Glazecalc bu sırrın kimyasını pişirimiyle karşılaştıramaz: eriyiğinin büyük kısmı kurşundan geliyor ve bu kontrolün kullandığı yayımlanmış değerler kurşunu kapsamıyor.",
+      "lead": "Glazecalc bu sırrın kimyasını pişirimiyle karşılaştıramaz: ergiyiğinin büyük kısmı kurşundan geliyor ve bu kontrolün kullandığı yayımlanmış değerler kurşunu kapsamıyor.",
       "lithium": "Glazecalc bu sırrın kimyasını pişirimiyle karşılaştıramaz: eriyiğinin büyük kısmı lityumdan geliyor ve bu kontrolün kullandığı yayımlanmış değerler lityumu kapsamıyor.",
       "alkali": "Glazecalc bu sırrın kimyasını pişirimiyle karşılaştıramaz: eriyiğinin büyük kısmı sodyum ve potasyumdan geliyor ve bu kontrolün kullandığı yayımlanmış değerler bunları kapsamıyor.",
       "zinc": "Glazecalc bu sırrın kimyasını pişirimiyle karşılaştıramaz: kristal sırlarda olduğu gibi çok çinko içeriyor ve bu kontrolün kullandığı yayımlanmış değerler bunu kapsamıyor.",

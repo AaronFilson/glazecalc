@@ -1,0 +1,150 @@
+{
+  "language": "fa",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:poison.label#16",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Who to call in {region}",
+      "backTranslation": "Emergency contact in region {region}",
+      "translated": "تماس اضطراری در منطقه {region}",
+      "proposedFix": "شماره‌های تماس در منطقه {region}",
+      "rationale": "«تماس اضطراری» narrows 'Who to call' to emergency contacts only, whereas the table also lists non-emergency poison advice, medical advice, and veterinary lines; matches poison.caption phrasing while preserving «منطقه {region}»."
+    },
+    {
+      "id": "i18n-json:guides:food.caption#86",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "What a fired piece may release in the legal test, in {region} (checked {date})",
+      "backTranslation": "The amount a fired piece may release in the legal test in region {region} (checked on {date})",
+      "translated": "مقداری که یک قطعه پخته‌شده در آزمون قانونی می‌تواند در منطقه {region} آزاد کند (بررسی‌شده در {date})",
+      "proposedFix": "مقداری که یک قطعه پخته‌شده در آزمون قانونی مجاز است در منطقه {region} آزاد کند (بررسی‌شده در {date})",
+      "rationale": "Here English 'may release in the legal test' expresses legal permission rather than physical possibility; per fa.md, permission 'may' should use «مجاز است» rather than «می‌تواند»."
+    },
+    {
+      "id": "i18n-json:recipe:checks.bariumLikely#202",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Digitalfire says “any glaze that has 0.4 BaO would be off-the-scale for potential to leach”: use it only where it never touches food or drink, unless a laboratory leach test of the fired piece shows it does not.",
+      "backTranslation": "Digitalfire says \"any glaze with 0.4 BaO is way over the limit for leachability [lit: very far beyond the permissible limit in terms of probability of leaching]\": use it only where it never touches food or drink, unless a laboratory metal-leaching test on the fired piece shows that it does not leach.",
+      "translated": "Digitalfire می‌گوید «هر لعابی که 0.4 BaO داشته باشد، از نظر احتمال نشت بسیار فراتر از حد مجاز است»: فقط در جاهایی از آن استفاده کنید که هرگز با غذا و نوشیدنی تماس ندارد، مگر اینکه آزمون آزمایشگاهی نشت فلزات روی قطعه پخته‌شده نشان دهد که نشتی ندارد.",
+      "proposedFix": "Digitalfire می‌گوید «هر لعابی که 0.4 BaO داشته باشد، از نظر احتمال نشت بسیار بالا و خارج از مقیاس است»: فقط در جاهایی از آن استفاده کنید که هرگز با غذا و نوشیدنی تماس ندارد، مگر اینکه آزمون آزمایشگاهی نشت فلزات روی قطعه پخته‌شده نشان دهد که نشتی ندارد.",
+      "rationale": "Translating Digitalfire's direct quote 'off-the-scale for potential to leach' as «فراتر از حد مجاز» ('beyond the permissible limit') injects a regulatory limit not stated in the quote; «بسیار بالا و خارج از مقیاس است» faithfully conveys the quote."
+    },
+    {
+      "id": "i18n-json:records:ctm-s-calcium-borate-frit-on-1ttusd1#352",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "CTM''s calcium borate frit, on sale until at least 2019 and ''not available'' by December 2025. The analysis is the one CTM''s price lists printed from 2016 to 2026 (the same as Potterycrafts P2954); CTM''s frits web page gives an older one (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM suggests, for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz, and take out 12 g whiting and 26 g potash feldspar, then test.",
+      "backTranslation": "CTM calcium borate frit, sold until at least 2019 and \"out of stock\" as of December 2025. This analysis is what CTM price lists printed from 2016 to 2026 (similar to Potterycrafts P2954); CTM's frits webpage gives an older analysis (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM suggests for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz, and subtract 12 g calcium carbonate (whiting) and 26 g potash feldspar, then test.",
+      "translated": "فریت بورات کلسیم CTM، که دست‌کم تا سال 2019 فروخته می‌شد و تا دسامبر 2025 «ناموجود» بوده است. این تجزیه همان است که فهرست قیمت‌های CTM از 2016 تا 2026 چاپ کرده‌اند (مشابه Potterycrafts P2954)؛ صفحه وب فریت‌های CTM تجزیه قدیمی‌تری را می‌دهد (SiO₂ برابر 24، Al₂O₃ برابر 8، B₂O₃ برابر 41، CaO برابر 22). CTM پیشنهاد می‌کند به ازای هر 100 g حذف‌شده از دستور: 167 g Gillespie Borate و 10 g کوارتز اضافه کنید، و 12 g کربنات کلسیم (وایتینگ) و 26 g فلدسپار پتاسیک کم کنید، سپس آزمایش کنید.",
+      "proposedFix": "فریت بورات کلسیم CTM، که دست‌کم تا سال 2019 فروخته می‌شد و تا دسامبر 2025 «ناموجود» بوده است. این تجزیه همان است که فهرست قیمت‌های CTM از 2016 تا 2026 چاپ کرده‌اند (یکسان با Potterycrafts P2954)؛ صفحه وب فریت‌های CTM تجزیه قدیمی‌تری را می‌دهد (SiO₂ برابر 24، Al₂O₃ برابر 8، B₂O₃ برابر 41، CaO برابر 22). CTM پیشنهاد می‌کند به ازای هر 100 g حذف‌شده از دستور: 167 g Gillespie Borate و 10 g کوارتز اضافه کنید، و 12 g کربنات کلسیم (وایتینگ) و 26 g فلدسپار پتاسیک کم کنید، سپس آزمایش کنید.",
+      "rationale": "«مشابه Potterycrafts P2954» means 'similar to' rather than 'the same as' («یکسان با»), slightly weakening the identity of the printed analysis."
+    },
+    {
+      "id": "i18n-json:records:the-spanish-national-kaolin-that-spanish-ah6hj0#382",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "The Spanish ''national'' kaolin that Spanish pottery shops (Prodesco, Marphil in Madrid) sell for glazes, engobes and high-fire bodies, as against imported English kaolin. Slightly more silica and less potash than Cornish or Breton kaolin.",
+      "backTranslation": "Spain's \"national\" kaolin sold by Spanish pottery shops (Prodesco, Marphil in Madrid) alongside [lit: as opposed to / against] imported English kaolin for glazes, engobes, and high-fire bodies. Has slightly more silica and less potash than Cornish or Brittany kaolin.",
+      "translated": "کائولن «ملی» اسپانیا که فروشگاه‌های سفالگری اسپانیا (Prodesco، Marphil در مادرید) در برابر کائولن وارداتی انگلیسی برای لعاب‌ها، انگوب‌ها و بدنه‌های پخت دمای بالا می‌فروشند. اندکی سیلیس بیشتر و پتاس کمتری نسبت به کائولن کورنیش یا برتانی دارد.",
+      "proposedFix": "کائولن «ملی» اسپانیا که فروشگاه‌های سفالگری اسپانیا (Prodesco، Marphil در مادرید) در مقابل کائولن وارداتی انگلیسی برای لعاب‌ها، انگوب‌ها و بدنه‌های پخت دمای بالا می‌فروشند. اندکی سیلیس بیشتر و پتاس کمتری نسبت به کائولن کورنیش یا برتانی دارد.",
+      "rationale": "«در برابر» is a slightly ambiguous literal rendering of 'as against' (can read as 'in exchange for'); «در مقابل» cleanly conveys 'as opposed to / in contrast with'."
+    },
+    {
+      "id": "i18n-json:records:lead-frit-about-65-lead-oxide-1r8qgke#426",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "LEAD FRIT: about 65% lead oxide, held in glass. Lead compounds are toxic if swallowed or inhaled, can harm fertility and the unborn child, and damage organs with repeated exposure. Avoid all dust, wear a P2/P3 respirator, wash after use, and keep it away from food areas and children. Glazes made with it must be correctly formulated and fired, and lead release from functional ware should be tested by a laboratory.",
+      "backTranslation": "Lead frit: about 65% lead oxide, locked in glass. Lead compounds are toxic if swallowed or inhaled, can harm fertility and the unborn child, and cause damage to organs through repeated exposure. Avoid all dust, wear a P2/P3 standard respiratory mask (respirator), wash hands after use, and keep it away from food areas and children. Glazes made with it must be properly formulated and fired, and lead leaching from functional ware should [lit: it is better to (بهتر است)] be lab-tested.",
+      "translated": "فریت سربی: حدود 65% اکسید سرب، محبوس در شیشه. ترکیبات سرب در صورت بلعیدن یا استنشاق سمی هستند، می‌توانند به باروری و جنین آسیب برسانند و در اثر تماس مکرر به اندام‌ها آسیب می‌رسانند. از هرگونه گردوغبار دوری کنید، ماسک تنفسی استاندارد (رسپیراتور) P2/P3 بپوشید، پس از استفاده دست‌ها را بشویید و آن را از فضاهای غذایی و کودکان دور نگه دارید. لعاب‌های ساخته‌شده با آن باید به‌درستی فرمول‌بندی و پخته شوند، و نشت سرب از ظروف مصرفی بهتر است در آزمایشگاه آزمایش شود.",
+      "proposedFix": "فریت سربی: حدود 65% اکسید سرب، محبوس در شیشه. ترکیبات سرب در صورت بلعیدن یا استنشاق سمی هستند، می‌توانند به باروری و جنین آسیب برسانند و در اثر تماس مکرر به اندام‌ها آسیب می‌رسانند. از هرگونه گردوغبار دوری کنید، ماسک تنفسی استاندارد (رسپیراتور) P2/P3 بزنید، پس از استفاده دست‌ها را بشویید و آن را از فضاهای غذایی و کودکان دور نگه دارید. لعاب‌های ساخته‌شده با آن باید به‌درستی فرمول‌بندی و پخته شوند، و توصیه می‌شود نشت سرب از ظروف مصرفی در آزمایشگاه آزمایش شود.",
+      "rationale": "Uses unnatural clothing verb «بپوشید» for wearing a respirator (natural Persian is «بزنید»), and soft colloquial «بهتر است» ('it is better to') for safety 'should' where formal «توصیه می‌شود» (per fa.md L39, properly distinct from باید) fits a lead-frit warning better."
+    },
+    {
+      "id": "i18n-json:records:wood-ash-is-caustic-and-so-1l63h70#438",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Wood ash is caustic, and so is the water it is washed in: wear gloves and eye protection, and avoid breathing the dust.",
+      "backTranslation": "Wood ash is caustic and the water it is washed in is also caustic: wear gloves and eye protection and avoid inhaling dust.",
+      "translated": "خاکستر چوب خورنده است و آبی که در آن شسته می‌شود نیز خورنده است: دستکش و محافظ چشم بپوشید و از استنشاق گردوغبار خودداری کنید.",
+      "proposedFix": "خاکستر چوب خورنده است و آبی که در آن شسته می‌شود نیز خورنده است: دستکش بپوشید، از محافظ چشم استفاده کنید و از استنشاق گردوغبار خودداری کنید.",
+      "rationale": "«محافظ چشم بپوشید» uses the clothing verb «بپوشید» with eye protection; «دستکش بپوشید، از محافظ چشم استفاده کنید» is natural Iranian Persian."
+    },
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. It has more free quartz and potash than European washed china clay.",
+      "translated": "کائولن تایلندی از استان لامپانگ که در بدنه‌های استون‌ور شمال تایلند و لعاب‌های سلادون خاکستر چوب استفاده می‌شود. کوارتز آزاد و پتاس آن از رس چینی شسته‌شده اروپایی بیشتر است.",
+      "proposedFix": "کائولن تایلندی از استان لامپانگ که در بدنه‌های استون‌ور شمال تایلند و لعاب‌های سلادون خاکستر چوب استفاده می‌شود. کوارتز آزاد و پتاس آن از خاک چینی شسته‌شده اروپایی بیشتر است.",
+      "rationale": "Uses «رس چینی» instead of the fa.md glossary term «خاک چینی» for 'china clay' (used elsewhere in records/fa.json)."
+    },
+    {
+      "id": "i18n-json:records:vanadium-pentoxide-v2o5-an-orange-yellow-lms742#468",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Vanadium pentoxide, V2O5, an orange-yellow powder, about 99% pure. It melts at 690 C (1274 F) and acts as a flux; alone it gives weak yellows to browns, and with tin oxide or zircon stronger yellows. Highly toxic: wear a respirator, avoid dust and vent the kiln.",
+      "backTranslation": "Vanadium pentoxide, V2O5, a yellow-orange powder of about 99% purity. Melts at 690 °C (1274 °F) and acts as a flux; gives weak yellows to browns on its own and stronger yellows with tin oxide or zircon. Highly toxic: wear a standard respiratory mask (respirator), avoid dust, and ventilate the kiln.",
+      "translated": "پنتوکسید وانادیم، V2O5، پودری زرد-نارنجی با خلوص حدود 99%. در 690 °C (1274 °F) ذوب می‌شود و به‌عنوان گدازآور عمل می‌کند؛ به‌تنهایی زردهای ضعیف تا قهوه‌ای و همراه با اکسید قلع یا زیرکن زردهای قوی‌تر می‌دهد. به‌شدت سمی است: ماسک تنفسی استاندارد (رسپیراتور) بپوشید، از گردوغبار دوری کنید و کوره را تهویه کنید.",
+      "proposedFix": "پنتوکسید وانادیم، V2O5، پودری زرد-نارنجی با خلوص حدود 99%. در 690 °C (1274 °F) ذوب می‌شود و به‌عنوان گدازآور عمل می‌کند؛ به‌تنهایی زردهای ضعیف تا قهوه‌ای و همراه با اکسید قلع یا زیرکن زردهای قوی‌تر می‌دهد. به‌شدت سمی است: ماسک تنفسی استاندارد (رسپیراتور) بزنید، از گردوغبار دوری کنید و کوره را تهویه کنید.",
+      "rationale": "«ماسک ... بپوشید» uses the clothing verb «بپوشید» instead of natural Iranian Persian «بزنید» for wearing a respirator."
+    },
+    {
+      "id": "guide:safe-mixing:respirators#829",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "### When to wear one",
+      "backTranslation": "### When you must wear a mask",
+      "translated": "### چه زمانی باید ماسک زد",
+      "proposedFix": "### زمان استفاده از ماسک تنفسی",
+      "rationale": "Introduces 'باید' ('must') in the heading right above a paragraph explaining where a respirator is 'normally not needed' and 'we suggest wearing one'; using 'زمان استفاده از ماسک تنفسی' removes the modal shift and specifies respirator."
+    },
+    {
+      "id": "famous-glaze:jaipur-blue-pottery:safety#847",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Pre-reform traditional Jaipur glazes contained toxic lead oxide (PbO) and are unsafe for food or drink; use only verified lead-free formulations on utilitarian ware, and leach-test copper- or cobalt-decorated pieces before food contact. Borax, boric acid, and potassium nitrate (Niter) are water-soluble and traditionally pre-melted into a quenched glass frit before grinding; wear eye protection, gloves, and a respirator against silica and borate dust.",
+      "backTranslation": "Traditional pre-reform Jaipur glazes contained toxic lead oxide (PbO) and are not safe for food or drink; on functional ware, use only certified lead-free formulations and leach-test pieces decorated with copper or cobalt before food contact. Borax, boric acid, and potassium nitrate (saltpeter) are water-soluble and are traditionally melted into a water-quenched glass frit before grinding; wear protective goggles, gloves, and a respirator against silica and borate dust.",
+      "translated": "لعاب‌های سنتی جیپور پیش از اصلاح دارای اکسید سرب سمی (PbO) بودند و برای غذا یا نوشیدنی ایمن نیستند؛ روی ظروف مصرفی فقط از فرمولاسیون‌های تأییدشده بدون سرب استفاده کنید و قطعات تزیین‌شده با مس یا کبالت را پیش از تماس با غذا آزمایش نشت‌سنجی (leach-test) کنید. بوراکس، اسید بوریک و نیترات پتاسیم (شوره) محلول در آب هستند و به‌طور سنتی پیش از آسیاب کردن در یک فریت شیشه‌ای آب‌دیده ذوب می‌شوند؛ در برابر گرد و غبار سیلیس و بورات از عینک محافظ، دستکش و ماسک تنفسی استفاده کنید.",
+      "proposedFix": "لعاب‌های سنتی جیپور پیش از اصلاح دارای اکسید سرب سمی (PbO) بودند و برای غذا یا نوشیدنی ایمن نیستند؛ روی ظروف مصرفی فقط از فرمولاسیون‌های تأییدشده بدون سرب استفاده کنید و قطعات تزیین‌شده با مس یا کبالت را پیش از تماس با غذا برای نشت فلزات آزمایش کنید. بوراکس، اسید بوریک و نیترات پتاسیم (شوره) محلول در آب هستند و به‌طور سنتی پیش از آسیاب کردن ذوب و با سردکردن ناگهانی در آب به فریت شیشه‌ای تبدیل می‌شوند؛ در برابر گردوغبار سیلیس و بورات از عینک محافظ، دستکش و ماسک تنفسی استاندارد (رسپیراتور) استفاده کنید.",
+      "rationale": "'در یک فریت شیشه‌ای آب‌دیده ذوب می‌شوند' awkwardly reads as melted 'in' a quenched frit rather than pre-melted 'into' a quenched frit; also removes untranslated '(leach-test)' and aligns respirator phrasing."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:safety#849",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "backTranslation": "Traditional Longquan celadon is a lead-free, high-fire lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when working with dry powders.",
+      "translated": "سلادون سنتی لونگ‌چوان یک لعاب سیلیکات آهک-قلیایی بدون سرب و پخت‌بالاست. سنگ چینی خشک، خاک رس زیجین و گل سفید (whiting) دارای سیلیس بلورین یا غبار قلیایی ریز هستند؛ به‌صورت مرطوب مخلوط کنید و هنگام کار با پودرهای خشک از ماسک غبار یا تنفسی مناسب استفاده نمایید.",
+      "proposedFix": "سلادون سنتی لونگ‌چوان یک لعاب سیلیکات آهک-قلیایی بدون سرب و پخت‌بالاست. سنگ چینی خشک، خاک رس زیجین و کربنات کلسیم (وایتینگ) دارای سیلیس بلوری یا گردوغبار قلیایی ریز هستند؛ به‌صورت مرطوب مخلوط کنید و هنگام کار با پودرهای خشک از ماسک گردوغبار یا ماسک تنفسی مناسب استفاده کنید.",
+      "rationale": "Uses ambiguous 'گل سفید (whiting)' instead of glossary 'کربنات کلسیم (وایتینگ)' (docs/translations/fa.md §2.2), and aligns 'سیلیس بلورین' to 'سیلیس بلوری'."
+    },
+    {
+      "id": "famous-glaze:seger-porcelain:safety#856",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Lead-free glaze. Feldspar, quartz silica, and kaolin contain respirable crystalline silica; mix wet and wear a fitted particulate respirator when weighing dry powders.",
+      "backTranslation": "Lead-free glaze. Feldspar, quartz silica, and kaolin contain respirable crystalline silica; mix wet and wear a completely tight-fitting particulate mask when weighing dry powders.",
+      "translated": "لعاب بدون سرب. فلدسپار، سیلیس کوارتز و کائولن حاوی سیلیس بلوری قابل استنشاق هستند؛ به صورت تر مخلوط کنید و هنگام وزن کردن پودرهای خشک از ماسک ذرات کاملاً کیپ استفاده نمایید.",
+      "proposedFix": "لعاب بدون سرب. فلدسپار، سیلیس کوارتز و کائولن حاوی سیلیس بلوری قابل استنشاق هستند؛ به‌صورت مرطوب مخلوط کنید و هنگام وزن کردن پودرهای خشک از ماسک تنفسی ذرات کاملاً کیپ استفاده کنید.",
+      "rationale": "Drops 'تنفسی' (respirator) in 'ماسک ذرات کاملاً کیپ' ('tight-fitting particulate mask') instead of 'ماسک تنفسی ذرات کاملاً کیپ' ('fitted particulate respirator', docs/translations/fa.md §2.7)."
+    }
+  ]
+}

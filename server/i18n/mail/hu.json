@@ -9,7 +9,7 @@
   },
   "CONFIRM_CHANGE": {
     "subject": "Erősítse meg az új e-mail-címét a Glazecalchoz",
-    "text": "Valaki (remélhetőleg Ön) azt kérte, hogy a(z) {account} cím legyen a Glazecalc-fiókja e-mail-címe.\n\nA módosításhoz {hours} órán belül nyissa meg ezt a linket:\n\n{link}\n\nA link egyszer használható, és minden eszközt, amely be volt jelentkezve, kijelentkeztetünk. Ha nem Ön kérte, hagyja figyelmen kívül ezt az e-mailt; semmi sem változik.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Valaki (remélhetőleg Ön) azt kérte, hogy a(z) {account} cím legyen a Glazecalc-fiókja e-mail-címe.\n\nA módosításhoz {hours} órán belül nyissa meg ezt a linket:\n\n{link}\n\nA link egyszer használható, és megnyitásakor minden bejelentkezett eszközt ki fogunk jelentkeztetni. Ha nem Ön kérte, hagyja figyelmen kívül ezt az e-mailt; semmi sem változik.\n\n-- \nGlazecalc, {app}\n"
   },
   "CONFIRM_CHOICES": {
     "off": "soha: az alkalmazások és a hozzáférési tokenek módosításai azonnal megtörténnek",
@@ -17,7 +17,7 @@
   },
   "CONFIRM_LOOSENED": {
     "subject": "A Glazecalc mostantól kevesebbet kérdez, mielőtt az alkalmazások módosítják a bejegyzéseit",
-    "text": "A(z) {account} Glazecalc-fiók az imént úgy lett beállítva, hogy jóváhagyást kérjen: {choice}.\n\nHa Ön volt az, nincs további teendője. A Csatlakoztatott alkalmazások oldalon láthatja és módosíthatja: {page}\n\nHa nem, állítsa vissza ott, vonjon vissza minden alkalmazást vagy tokent, amelyet nem ismer, és azonnal állítsa vissza a jelszavát itt: {forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "A(z) {account} Glazecalc-fiókban a Megerősítés módosítások előtt beállítást az imént erre módosították: {choice}.\n\nHa Ön volt az, nincs további teendője. A Csatlakoztatott alkalmazások oldalon láthatja és módosíthatja: {page}\n\nHa nem, állítsa vissza ott, vonjon vissza minden alkalmazást vagy tokent, amelyet nem ismer, és azonnal állítsa vissza a jelszavát itt: {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "CONNECTION_MADE": {
     "subject": "Egy alkalmazást csatlakoztattak a Glazecalc-fiókjához",
