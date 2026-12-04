@@ -20,7 +20,7 @@ Gukora ikoti bisaba gupima **ibikoresho fatizo** (amabuye y’ubutaka yasekuwe, 
 - **Masike yo guhumeka, uturindantoki twa rabara, isiponji n’umwenda wo guhanagura (mop).**
 
 > [!WARNING]
-> **Ifu y’ikoti yumye ni akaga k’umukungugu.** Crystalline silica ishobora kuba 10 kugeza kuri 60% by’ikoti ryumye, kandi HSE y’Ubwongereza (Health and Safety Executive) iraburira ko umukungugu wayo utaboneka mu mucyo usanzwe. Ucukure buhoro uhereye hasi, ufunge imipfundikizo, uhehe ifu vuba bishoboka, kandi usukure utose, ntuzigere ukoresha umwiko (broom). Wambare masike yo guhumeka ikwiye neza igihe ifu iri yumye (N95 cyangwa P100 muri Amerika, FFP2 cyangwa FFP3 mu Bwongereza no mu Burayi, P2 cyangwa P3 muri Ositaraliya na Nouvelle-Zélande). [Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing) burasobanura umukungugu, masike n’isuku mu buryo bwuzuye.
+> **Ifu y’ikoti yumye ni akaga k’umukungugu.** Crystalline silica ishobora kuba 10 kugeza kuri 60% by’ikoti ryumye, kandi HSE y’Ubwongereza (Health and Safety Executive) iraburira ko umukungugu wayo utaboneka mu mucyo usanzwe. Ucukure buhoro uhereye hasi, ufunge imipfundikizo, uhehe ifu vuba bishoboka, kandi usukure utose, ntuzigere ukoresha umwiko (broom). Wambare masike yo guhumeka ikwiye neza igihe ifu iri yumye (N95 cyangwa P100 muri Amerika, FFP2 cyangwa FFP3 mu Bwongereza no mu Burayi, P2 cyangwa P3 muri Ositaraliya na Nouvelle-Zélande). [Kuvanga mu mutekano no guhinduranya umwuka](/guides/safe-mixing) burasobanura umukungugu, masike n’isuku mu buryo bwuzuye.
 
 ## Kugura ibikoresho {#buying-materials}
 

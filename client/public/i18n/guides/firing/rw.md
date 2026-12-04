@@ -612,7 +612,7 @@ Niba sitter izimye mbere y’uko cones zo ku kibaho zimanuka, jya kuri cone imwe
 
 Mu ntangiriro y’itwikwa, ibumba n’ikoti birekura umwuka w’amazi n’imyuka, harimo carbon monoxide, kandi ikoti zishobora kurekura imyuka y’uburozi no mu gice cyanyuma cy’itwikwa. L&L ivuga ko gusohora iyo myuka ari "ngombwa cyane". Nta sisitemu ya vent, ibyo bisobanura gufungura ifuniko no gufungura peepholes mu byiciro bya mbere, nk’uko biri mu buryo bwavuzwe hejuru; kugenda buhoro mu gushyushya muri icyo gihe nabyo bifasha carbon gushya. Ku itanura ritagira vent, Dawson, wakoze sitter, nayo ivuga ko peephole yo hejuru igomba gusigara ifunguye igihe cyose cyo gutwika: venting "izagabanya kwangirika kw’ibice by’icyuma by’itanura kandi yongere igihe tube assembly imara". **Downdraft vent** (vent ifite moteri ishyirwa ku itanura) ihindura ibi. Ikora akazi ko gusohora imyuka, bityo Orton ivuga ko ifuniko na peepholes bigumaho bifunze igihe cyose cyo gutwika usibye igihe ugenzura cones, na L&L ivuga ko ugomba gusigira vent ikora kandi ugafunga peepholes.
 
-Ku guhumekesha icyumba, no ku matara yo kumenya carbon monoxide, reba [Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing) na [Ntukagirire uburozi umuryango wawe](/guides/home-safety).
+Ku guhumekesha icyumba, no ku matara yo kumenya carbon monoxide, reba [Kuvanga mu mutekano no guhinduranya umwuka](/guides/safe-mixing) na [Ntukagirire uburozi umuryango wawe](/guides/home-safety).
 
 ### Itanura rikiri gutwika
 

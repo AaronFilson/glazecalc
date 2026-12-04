@@ -468,8 +468,8 @@
         "label": "On: ang materyales nga adunay lead mahimong idugang ug isugyot",
         "saved": "Natipigan: ang materyales nga adunay lead mahimong idugang ug isugyot."
       },
-      "help": "Makahilo ang lead kung ginaginhawa o nilunok, ug nagtigom kini sa lawas, ug ang glaze nga adunay lead mahimong mag-release niini ngadto sa pagkaon ug ilimnon; walay kalkulasyon nga makasulti kung mahitabo kana sa gipaputok nga piyesa. Kung Off, ang mga resipe nga naa na'y lead mo-abli gihapon sama sa dati.",
-      "warning": "Gamita ang lead ingon frit lang, dili gayud ingon hilaw nga pula, puti o dalag nga lead o litharge. Sagola kini nga basa, dili gayud ispreyhon, magsuot og respirator ug limpyoha nga basa. Ilayo ang ware nga may lead glaze sa pagkaon ug ilimnon, gawas kung nakapasar na ang laboratory leach test sa gipaputok nga piyesa.",
+      "help": "Makahilo ang lead kung ginaginhawa o gilunok, ug nagtigom kini sa lawas, ug ang glaze nga adunay lead mahimong mag-release niini ngadto sa pagkaon ug ilimnon; walay kalkulasyon nga makasulti kung mahitabo kana sa gipaputok nga piyesa. Kung Off, ang mga resipe nga naa na'y lead mo-abli gihapon sama sa kaniadto.",
+      "warning": "Gamita ang lead isip frit lang, dili gayud isip hilaw nga pula, puti o dalag nga lead o litharge. Sagola kini nga basa, dili gayud i-spray, magsul-ob og respirator ug limpyoha nga basa. Ilayo ang ware nga may lead glaze sa pagkaon ug ilimnon, gawas kung nakapasar na ang laboratory leach test sa gipaputok nga piyesa.",
       "turnOn": "I-on ang lead",
       "keepOff": "Ibilin nga naka-off"
     },

@@ -9,7 +9,7 @@
   },
   "CONFIRM_CHANGE": {
     "subject": "Simbisa email yako itsva yeGlazecalc",
-    "text": "Mumwe munhu (tinovimba ndiwe) akumbira kushandisa {account} seemail yeakaunti yake yeGlazecalc.\n\nKuti uite shanduko, vhura link iyi mukati memaawa {hours}:\n\n{link}\n\nLink iyi inoshanda kamwe chete, uye mudziyo wese wanga wakapinda uchabudiswa. Kana usina kukumbira izvi, rega kuiverenga email iyi; hapana chichashanduka.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Mumwe munhu (tinovimba ndiwe) akumbira kushandisa {account} seemail yeakaunti yake yeGlazecalc.\n\nKuti uite shanduko, vhura link iyi mukati memaawa {hours}:\n\n{link}\n\nLink iyi inoshanda kamwe chete, uye mudziyo wese wanga wakapinda uchabudiswa. Kana usina kukumbira izvi, siyana neemail iyi; hapana chichashanduka.\n\n-- \nGlazecalc, {app}\n"
   },
   "CONFIRM_CHOICES": {
     "off": "usambobvunza. Shanduko dzinobva kumapurogiramu nemaaccess token dzinoitwa pakarepo",
@@ -73,7 +73,7 @@
   },
   "RESET": {
     "subject": "Seta password yako yeGlazecalc zvakare",
-    "text": "Mumwe munhu (tinovimba ndiwe) akumbira kuseta zvakare password yeakaunti yeGlazecalc {account}.\n\nKuti usarudze password itsva, vhura link iyi mukati memaminitsi {minutes}:\n\n{link}\n\nLink iyi inoshanda kamwe chete. Kana usina kukumbira izvi, rega kuiverenga email iyi; password yako inoramba yakadaro.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Mumwe munhu (tinovimba ndiwe) akumbira kuseta zvakare password yeakaunti yeGlazecalc {account}.\n\nKuti usarudze password itsva, vhura link iyi mukati memaminitsi {minutes}:\n\n{link}\n\nLink iyi inoshanda kamwe chete. Kana usina kukumbira izvi, siyana neemail iyi; password yako inoramba yakadaro.\n\n-- \nGlazecalc, {app}\n"
   },
   "RESET_STOPPED": {
     "subject": "Password yako yeGlazecalc yashandurwa",
@@ -102,6 +102,6 @@
   },
   "VERIFY": {
     "subject": "Simbisa email yako yeGlazecalc",
-    "text": "Mumwe munhu (tinovimba ndiwe) akagadzira akaunti yeGlazecalc nekero {account}.\n\nKuti usimbise kuti kero iyi ndeyako, vhura link iyi mukati memaawa {hours}:\n\n{link}\n\nLink iyi inoshanda kamwe chete. Kana usina kugadzira akaunti, rega kuiverenga email iyi; hapana chimwe chichatumirwa kwauri kunze kwekunge wachikumbira.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Mumwe munhu (tinovimba ndiwe) akagadzira akaunti yeGlazecalc nekero {account}.\n\nKuti usimbise kuti kero iyi ndeyako, vhura link iyi mukati memaawa {hours}:\n\n{link}\n\nLink iyi inoshanda kamwe chete. Kana usina kugadzira akaunti, siyana neemail iyi; hapana chimwe chichatumirwa kwauri kunze kwekunge wachikumbira.\n\n-- \nGlazecalc, {app}\n"
   }
 }

@@ -461,15 +461,15 @@
     "lead": {
       "legend": "Isasu",
       "off": {
-        "label": "Ntabwo: ntuzigere wongera isasu kuri resiperi cyangwa ngo usabwe",
-        "saved": "Byabitswe: isasu ntirigera ryongerwa kuri resiperi cyangwa ngo risabwe."
+        "label": "Bizimye: isasu ntirigera ryongerwa kuri resiperi cyangwa ngo ritangwe nk’inama",
+        "saved": "Byabitswe: isasu ntirigera ryongerwa kuri resiperi cyangwa ngo ritangwe nk’inama."
       },
       "on": {
-        "label": "Birakora: materials zirimo isasu zishobora kongerwa no gusabwa",
-        "saved": "Byabitswe: materials zirimo isasu zishobora kongerwa no gusabwa."
+        "label": "Birakora: materials zirimo isasu zishobora kongerwa no gutangwa nk’inama",
+        "saved": "Byabitswe: materials zirimo isasu zishobora kongerwa no gutangwa nk’inama."
       },
-      "help": "Isasu ni uburozi iyo bihumeka cyangwa bimizwe, kandi rishobora kwiyegeranya mu mubiri, kandi ikoti irimo isasu rishobora kurirekura mu biribwa n’ibinyobwa; nta calculation ishobora kumenya niba igikoresho cyatwitswe kirirekura. Iyo bizimye, resiperi zirimo isasu zisanzwe zifunguka uko zari zimeze.",
-      "warning": "Koresha isasu gusa nka frit, ntuzigere ukoresha isasu ritukura, ryera cyangwa ry’umuhondo cyangwa litharge bidatwitswe (raw). Rivange ari ritose, ntuzigere uritera, wambare masike yo guhumeka, kandi usukure ukoresheje amazi. Ibikoresho bisize isasu ubibike kure y’ibiribwa n’ibinyobwa, keretse laboratwari ya leach test y’igikoresho cyatwitswe itsinze.",
+      "help": "Isasu (PbO) ni uburozi iyo rihumetswe cyangwa rimizwe, kandi rikiyegeranya mu mubiri, n’ikoti y’ibirahure irimo isasu ishobora kurirekura mu biribwa n’ibinyobwa; nta calculation ishobora kumenya niba igikoresho cyatwitswe kirirekura. Iyo bizimye, resiperi zari zisanzwe zirimo isasu ziguma zifunguka uko zari zimeze.",
+      "warning": "Koresha isasu gusa nka frit, ntuzigere ukoresha isasu ritukura, ryera cyangwa ry’umuhondo cyangwa litharge bya raw. Rivange ari ritose, ntuzigere ukora spraying yaryo, wambare masike yo guhumeka, kandi usukure ukoresheje amazi. Ibikoresho bisize ikoti y’ibirahure irimo isasu ubibike kure y’ibiribwa n’ibinyobwa, keretse leach test yo muri laboratwari y’igikoresho cyatwitswe yatsinze.",
       "turnOn": "Fungura isasu",
       "keepOff": "Komeza uyizimye"
     },

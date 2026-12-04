@@ -5,7 +5,7 @@
     "heading": "Standard nga materyales",
     "lead": "Ang {count} ka materyales sa standard nga library sa Glazecalc, gikan sa feldspar ug mga luwad hangtod sa mga frit ug mga tinubdan sa boron, ang matag usa adunay oxide analysis ug mga peligro niini.",
     "intro": "Ang matag resipe sa Glazecalc makagamit niining mga materyales. Ang matag panid naghatag sa oxide analysis ug kontribusyon sa unity nga gigamit sa Glazecalc, sa mga peligro sumala sa girekord sa library, ug diin gikan ang mga numero.",
-    "careAbout": "Sa dili pa mohikap ug bisan unsang materyales sa glaze, basaha ang <mixing>Luwas nga pagsagol ug bentilasyon</mixing> ug <home>Ayaw pagpalason sa pamilya</home>.",
+    "careAbout": "Sa dili pa mohikap ug bisan unsang materyales sa glaze, basaha ang <mixing>Luwas nga pagsagol ug bentilasyon</mixing> ug <home>Ayaw hiloi ang pamilya</home>.",
     "own": "Ang imong kaugalingong mga materyales, nga gitipigan sa imong account, anaa sa <own>panid sa Mga materyales</own>. Ang <cones>cone chart</cones> naglista sa mga temperatura sa cone."
   },
   "material": {
@@ -43,7 +43,7 @@
     "hazards": "Peligro: {hazards}",
     "noHazards": "Walay hazard statement ang library alang niini nga materyales. Susiha ang safety data sheet niini gikan sa imong supplier.",
     "hasLead": "Kini nga materyales adunay lead oxide (PbO).",
-    "care": "Gipakita sa Glazecalc ang mga pulong sa peligro sumala sa gihatag sa rekord niini. Dili kini kompleto nga pagtimbang-timbang sa risgo, busa basaha ang safety data sheet gikan sa imong supplier. Sa dili pa mohikap ug bisan unsang materyales sa glaze, basaha ang <mixing>Luwas nga pagsagol ug bentilasyon</mixing> ug <home>Ayaw pagpalason sa pamilya</home>.",
+    "care": "Gipakita sa Glazecalc ang mga pulong sa peligro sumala sa gihatag sa rekord niini. Dili kini kompleto nga pagtimbang-timbang sa risgo, busa basaha ang safety data sheet gikan sa imong supplier. Sa dili pa mohikap ug bisan unsang materyales sa glaze, basaha ang <mixing>Luwas nga pagsagol ug bentilasyon</mixing> ug <home>Ayaw hiloi ang pamilya</home>.",
     "useHeading": "Gamita kini sa resipe",
     "use": "Idugang ang {name} sa usa ka resipe sa Glazecalc calculator aron makita kung unsa ang buhaton niini sa unity formula sa glaze.",
     "useLink": "Ablihi ang calculator sa resipe",

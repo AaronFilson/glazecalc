@@ -5,7 +5,7 @@
     "heading": "Standard materials",
     "lead": "Materials {count} muri library isanzwe ya Glazecalc, uhereye kuri feldspar n’amabumba kugeza kuri frits n’isoko za boron, buri kimwe gifite isesengura rya oxide n’akaga kacyo.",
     "intro": "Buri resiperi muri Glazecalc ishobora gukoresha izi materials. Buri paji itanga isesengura rya oxide n’uruhare muri unity formula Glazecalc ikoresha, akaga nk’uko library ibibika, n’aho imibare ituruka.",
-    "careAbout": "Mbere yo gufata material yose y’ikoti, soma <mixing>Kuvanga mu mutekano n’uguhumeka</mixing> na <home>Ntukagirire uburozi umuryango wawe</home>.",
+    "careAbout": "Mbere yo gufata material yose y’ikoti, soma <mixing>Kuvanga mu mutekano no guhinduranya umwuka</mixing> na <home>Ntukagirire uburozi umuryango wawe</home>.",
     "own": "Materials zawe bwite, zibitswe muri konti yawe, ziri kuri <own>paji ya Materials</own>. <cones>Cone chart</cones> itondekanya ubushyuhe bwa cones."
   },
   "material": {
@@ -43,7 +43,7 @@
     "hazards": "Akaga: {hazards}",
     "noHazards": "Library nta nyandiko y’akaga ifite kuri iyi material. Reba safety data sheet yayo itangwa n’umucuruzi wawe.",
     "hasLead": "Iyi material irimo okisidi y’isasu (PbO).",
-    "care": "Glazecalc yerekana amagambo y’akaga nk’uko record yayo iyatanga. Si isuzuma ryuzuye ry’akaga, bityo soma safety data sheet itangwa n’umucuruzi wawe. Mbere yo gufata material yose y’ikoti, soma <mixing>Kuvanga mu mutekano n’uguhumeka</mixing> na <home>Ntukagirire uburozi umuryango wawe</home>.",
+    "care": "Glazecalc yerekana amagambo y’akaga nk’uko record yayo iyatanga. Si isuzuma ryuzuye ry’akaga, bityo soma safety data sheet itangwa n’umucuruzi wawe. Mbere yo gufata material yose y’ikoti, soma <mixing>Kuvanga mu mutekano no guhinduranya umwuka</mixing> na <home>Ntukagirire uburozi umuryango wawe</home>.",
     "useHeading": "Yikoreshe muri resiperi",
     "use": "Ongeramo {name} muri resiperi muri calculator ya Glazecalc kugira ngo urebe icyo ikora kuri unity formula y’ikoti.",
     "useLink": "Fungura calculator ya resiperi",

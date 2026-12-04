@@ -612,7 +612,7 @@ Ang **pyrometer** usa ka temperature gauge nga gibasa gikan sa **thermocouple**,
 
 Sa sinugdan sa pagpaputok, ang luwad ug glaze mogawas ug water vapor ug usok, lakip ang carbon monoxide, ug ang mga glaze mahimo usab mogawas ug makahilo nga usok sa ulahi sa pagpaputok. Gitawag sa L&L nga hinungdanon kaayo ang pagbentilar niini. Kung walay vent system, nagpasabot kini nga gisangga ang tabon ug bukas ang mga peephole sa sinugdanang yugto, sama sa mga procedure sa ibabaw; ang paghinay sa pagpainit niining panahona makatabang usab sa paghawan sa carbon. Sa kiln nga walay vent, nag-ingon usab ang Dawson, nga naghimo sa sitter, nga ibilin ang ibabaw nga peephole nga bukas sa tibuok nga pagpaputok: ang bentilasyon “makapamenos sa pagkadaot sa metal nga bahin sa kiln ug makapataas sa kinabuhi sa tube assembly”. Ang **downdraft vent** (usa ka powered nga vent nga gikabit sa kiln) mag-usab niini. Gibuhat niini ang bentilasyon, busa nag-ingon ang Orton nga ang tabon ug mga peephole magpabilin nga sarado sa tibuok nga pagpaputok gawas kung susihon ang mga cone, ug nag-ingon ang L&L nga ipabilin nga naka-on ang vent ug tapuni ang mga peephole.
 
-Para sa pagbentilar sa kwarto, ug sa mga carbon monoxide alarm, tan-awa ang [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) ug [Ayaw pagpalason sa pamilya](/guides/home-safety).
+Para sa pagbentilar sa kwarto, ug sa mga carbon monoxide alarm, tan-awa ang [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) ug [Ayaw hiloi ang pamilya](/guides/home-safety).
 
 ### Samtang nagpaputok ang kiln
 
