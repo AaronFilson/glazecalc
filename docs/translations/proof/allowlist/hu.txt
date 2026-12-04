@@ -352,6 +352,7 @@ frittekkel
 fritteknél
 frittekről
 frittel
+frittes
 frittet
 fritthez
 frittje
@@ -500,6 +501,7 @@ jelentése
 jelentésében
 jelentheti
 jelentkezteti
+jelentkeztetni
 jelezheti
 jelöléssel
 jelölést

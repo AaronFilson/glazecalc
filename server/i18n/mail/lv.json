@@ -21,7 +21,7 @@
   },
   "CONNECTION_MADE": {
     "subject": "Jūsu Glazecalc kontam pievienota lietotne",
-    "opening": "Lietotnes Glazecalc kontam {account} {date} plkst. {time} (UTC) tika pievienota lietotne.\n\n",
+    "opening": "Lietotnes Glazecalc kontam {account} tika pievienota lietotne. Datums un laiks: {date}, plkst. {time} (UTC).\n\n",
     "named": "Lietotne: “{name}”\n",
     "checked": "Tās adrese, ko pārbaudījis Glazecalc: {host}\n",
     "selfDescribed": "Lietotne reģistrējās pati, tāpēc tās nosaukums ir tikai tas, ko tā pati par sevi saka.\n",
@@ -45,7 +45,7 @@
   },
   "MFA_CLEAR_NOTICE": {
     "subject": "Jūsu lietotnes Glazecalc kontā tiks izslēgta divpakāpju pierakstīšanās",
-    "text": "Kāds pieprasīja izslēgt divpakāpju pierakstīšanos lietotnes Glazecalc kontā {account}, jo ir pazaudētas visas tā autentifikatora lietotnes, piekļuves atslēgas un atkopšanas kodi.\n\nDivpakāpju pierakstīšanās tiks izslēgta {date}, ja vien pirms tam nerakstīsiet uz privacy@glazecalcapp.com. Pēc tam kontā varēs pierakstīties tikai ar paroli.\n\nJa to izdarījāt Jūs, nekas cits nav jādara. Ja ne, nekavējoties rakstiet uz privacy@glazecalcapp.com un nekavējoties atiestatiet paroli šeit: {forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "Kāds pieprasīja izslēgt divpakāpju pierakstīšanos lietotnes Glazecalc kontā {account}, jo ir pazaudētas visas tā autentifikatora lietotnes, piekļuves atslēgas un atkopšanas kodi.\n\nDivpakāpju pierakstīšanās tiks izslēgta šajā datumā: {date}, ja vien pirms tam nerakstīsiet uz privacy@glazecalcapp.com. Pēc tam kontā varēs pierakstīties tikai ar paroli.\n\nJa to izdarījāt Jūs, nekas cits nav jādara. Ja ne, nekavējoties rakstiet uz privacy@glazecalcapp.com un nekavējoties atiestatiet paroli šeit: {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "MFA_OFF": {
     "subject": "Jūsu lietotnes Glazecalc kontā izslēgta divpakāpju pierakstīšanās",

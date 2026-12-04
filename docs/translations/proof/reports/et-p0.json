@@ -1,0 +1,194 @@
+{
+  "language": "et",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:records:raw-virginia-kyanite-concentrate-92-98-1btk0qv#441",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its bladed crystals interlock to boost green strength and irreversibly expand on converting to mullite around 1200–1450 °C, offsetting body shrinkage and improving thermal-shock resistance in sculpture, raku, flameware and kiln-wash recipes.",
+      "backTranslation": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its bladed crystals interlock to increase green strength and expand irreversibly upon converting to mullite at about 1200–1450 °C, offsetting clay-body shrinkage and improving thermal-shock resistance in sculpture, raku, flameware, and kiln-shelf wash recipes.",
+      "translated": "Toores Virginia küaniidikontsentraat (92–98% Al2O3·SiO2 koos 2–8% kvartsiga). Selle liistakjad kristallid põimuvad toortugevuse suurendamiseks ja paisuvad pöördumatult mulliidiks muutumisel umbes 1200–1450 °C juures, tasakaalustades savimassi kahanemist ning parandades termošokikindlust skulptuuri-, raku-, leeginõude ja ahjuplaatide kaitseaine retseptides.",
+      "proposedFix": "Kaltsineerimata Virginia küaniidikontsentraat (92–98% Al2O3·SiO2 koos 2–8% kvartsiga). Selle liistakjad kristallid põimuvad toortugevuse suurendamiseks ja paisuvad pöördumatult mulliidiks muutumisel umbes 1200–1450 °C juures, tasakaalustades savimassi kahanemist ning parandades termošokikindlust skulptuuri-, raku-, leeginõude ja ahjuplaatide kaitseaine retseptides.",
+      "rationale": "Uses „Toores“ for uncalcined kyanite; per docs/translations/et.md §1 Pitfalls, \"raw\" meaning not calcined should be „kaltsineerimata“ rather than „toores“ (which is reserved for „toores savi“)."
+    },
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang Province, used in northern Thai stoneware bodies and wood-ash celadon glazes. Contains more free quartz and potassium than washed European porcelain clay.",
+      "translated": "Tai kaoliin Lampangi provintsist, mida kasutatakse Põhja-Tai kivikeraamikamassides ja puutuha-seladonglasuurides. Sisaldab rohkem vaba kvartsi ja kaaliumi kui pestud Euroopa portselansavi.",
+      "proposedFix": "Tai kaoliin Lampangi provintsist, mida kasutatakse Põhja-Tai kivikeraamikamassides ja puutuha-seladonglasuurides. Sisaldab rohkem vaba kvartsi ja kaaliumi kui pestud Euroopa kaoliin.",
+      "rationale": "Translates \"china clay\" as „portselansavi“ instead of the glossary-mandated „kaoliin“ (docs/translations/et.md §2.2: \"china clay\" → „kaoliin“)."
+    },
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are presented on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "translated": "Kvartsirikas setteline kaoliniitne valge savi Bijoypurist Netrokona ringkonnas Bangladeshis. XRF-oksiidiväärtused on esitatud LOI-vabal kaltsineeritud baasil (Mousharraf et al., 2011).",
+      "proposedFix": "Kvartsirikas setteline kaoliniitne valge savi Bijoypurist Netrokona ringkonnas Bangladeshis. XRF-oksiidiväärtused on esitatud hõõgumiskaota kaltsineeritud kujul (Mousharraf et al., 2011).",
+      "rationale": "Leaves English abbreviation \"LOI\" untranslated in „LOI-vabal“, contrary to docs/translations/et.md §2.1 (\"No Estonian abbreviation\", use „hõõgumiskadu“)."
+    },
+    {
+      "id": "i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Quartz-albite-spodumene pegmatite mineral-processing co-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "backTranslation": "Quartz-albite-spodumene pegmatite ore-processing by-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "translated": "Kvarts-albiit-spodumeen-pegmatiidi maagitöötlemise kõrvalsaadus Minas Geraisist Brasiiliast, mille Coelho et al. (2016) on dokumenteerinud liitiumisisaldusega põldpagulise sulandajana Brasiilia keraamiliste plaatide frittides ja mattglasuurides.",
+      "proposedFix": "Kvarts-albiit-spodumeen-pegmatiidi maagitöötlemise kõrvalsaadus Minas Geraisist Brasiiliast, mille Coelho et al. (2016) on dokumenteerinud liitiumisisaldusega põldpaolise sulandajana Brasiilia keraamiliste plaatide frittides ja mattglasuurides.",
+      "rationale": "Wrong stem gradation in „põldpagulise“: „põldpagu“ has weak-grade genitive stem „põldpao-“ (et.md §2.2), so the derived adjective is „põldpaoline“ („põldpaolise“)."
+    },
+    {
+      "id": "i18n-json:regions:this-is-an-exposure-standard-employers-1oxc19v#506",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "This is an exposure standard (노출기준): employers must measure the dust at work and act when it is over the standard, but crystalline silica is not among Korea''s binding limits (허용기준).",
+      "backTranslation": "This is an exposure standard (노출기준): employers must measure dust at work and take action if it exceeds the standard, but crystalline silica is not among Korea's binding limits (허용기준).",
+      "translated": "See on kokkupuutenorm (노출기준): tööandjad peavad mõõtma tööl tolmu ja tegutsema, kui see ületab normi, kuid kristalne ränidioksiid ei kuulu Korea siduvate piirnormide hulka (허용기준).",
+      "proposedFix": "See on kokkupuutenorm (노출기준): tööandjad peavad mõõtma tööl tolmu ja tegutsema, kui see ületab normi, kuid kristalliline ränidioksiid ei kuulu Korea siduvate piirnormide hulka (허용기준).",
+      "rationale": "Uses „kristalne ränidioksiid“ instead of the statutory and glossary-mandated „kristalliline ränidioksiid“ (docs/translations/et.md §2.1 & §2.7)."
+    },
+    {
+      "id": "i18n-json:regions:dust-masks-for-work-in-korea-s8e7ic#507",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Dust masks for work in Korea (방진마스크) carry the KOSHA safety certification mark (안전인증). A 1급 filtering-facepiece mask filters at least 94.0% of the test particles, a 특급 one at least 99.0%. KF94 masks are health masks approved by the Ministry of Food and Drug Safety, not certified dust masks for work.",
+      "backTranslation": "Work dust masks in Korea (방진마스크) carry the KOSHA safety certification mark (안전인증). A class 1급 filtering half-mask filters at least 94.0% of test particles, a class 특급 mask at least 99.0%. KF94 masks are health masks approved by the Ministry of Food and Drug Safety, not work-certified dust masks.",
+      "translated": "Tööks mõeldud tolmumaskid Koreas (방진마스크) kannavad KOSHA ohutussertifikaadi märki (안전인증). Klassi 1급 filtreeriv poolmask filtreerib vähemalt 94,0 % katseosakestest, klassi 특급 mask vähemalt 99,0 %. KF94-maskid on tervisemaskid, mille on heaks kiitnud Toidu- ja Ravimiohutuse Ministeerium, mitte tööks sertifitseeritud tolmumaskid.",
+      "proposedFix": "Tööks mõeldud tolmumaskid Koreas (방진마스크) kannavad KOSHA ohutussertifikaadi märki (안전인증). Klassi 1급 filtreeriv poolmask filtreerib vähemalt 94,0% katseosakestest, klassi 특급 mask vähemalt 99,0%. KF94-maskid on tervisemaskid, mille on heaks kiitnud Toidu- ja Ravimiohutuse Ministeerium, mitte tööks sertifitseeritud tolmumaskid.",
+      "rationale": "Spaces before the percent sign („94,0 %“, „99,0 %“) violate Estonian orthography and docs/translations/et.md §1 Numbers and units (\"the per cent sign ... are written close up: „15%“\")."
+    },
+    {
+      "id": "i18n-json:regions:ready-made-glazes-and-clay-no-v849gz#550",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Ready-made glazes and clay; no raw materials seen.",
+      "backTranslation": "Ready-made glazes and clay; raw materials not seen.",
+      "translated": "Valmis glasuurid ja savi; tooraineid ei nähtud.",
+      "proposedFix": "Valmisglasuurid ja savi; tooraineid ei nähtud.",
+      "rationale": "Splits the glossary compound „valmisglasuurid“ (docs/translations/et.md §2.9) into two words."
+    },
+    {
+      "id": "i18n-json:regions:kilns-wheels-tools-and-clay-from-zi0l43#552",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Kilns, wheels, tools and clay, from suppliers in the UK, by quote; no raw glaze materials seen.",
+      "backTranslation": "Kilns, potter's wheels, tools, and clay from UK suppliers, by quote; glaze raw materials not seen.",
+      "translated": "Ahjud, pottsepakettad, tööriistad ja savi Ühendkuningriigi tarnijatelt, hinnapakkumise alusel; glasuuri tooraineid ei nähtud.",
+      "proposedFix": "Ahjud, potikedrad, tööriistad ja savi Ühendkuningriigi tarnijatelt, hinnapakkumise alusel; glasuuri tooraineid ei nähtud.",
+      "rationale": "Uses „pottsepakettad“ (lit. \"potter's discs\") instead of the standard Estonian ceramics term „potikedrad“ (potter's wheels), and uses „pottsepp“ which docs/translations/et.md §1 avoids."
+    },
+    {
+      "id": "i18n-json:safety:gendarmerie-1veiboq#798",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Gendarmerie",
+      "backTranslation": "Gendarmerie (Gendarmerie)",
+      "translated": "Sandarmeeria (Gendarmerie)",
+      "proposedFix": "Žandarmeeria (Gendarmerie)",
+      "rationale": "Misspelling „Sandarmeeria“ instead of standard Estonian „Žandarmeeria“ (used consistently elsewhere in safety/et.json)."
+    },
+    {
+      "id": "i18n-json:recipe:limits.notes.hesselberth-roy#236",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "John Hesselberth and Ron Roy's recommended limits for stable glazes on functional stoneware and porcelain, at cone 6 and cone 10. They keep to a short list of materials, so the set has no range for barium or lithium, nor for zinc at cone 10.",
+      "backTranslation": "Limits recommended by John Hesselberth and Ron Roy for stable glazes on functional stoneware and porcelain, at cones 6 and 10. They stick to a short list of raw materials, so the set has no range for barium or lithium, nor for zinc at cone 10.",
+      "translated": "John Hesselberthi ja Ron Roy soovitatud piirväärtused stabiilsetele glasuuridele funktsionaalsel kivikeraamikal ja portselanil, koonustel 6 ja 10. Need püsivad lühikese tooraineloendi juures, seega pole komplektis vahemikku baariumile ega liitiumile, ega tsingile koonusel 10.",
+      "proposedFix": "John Hesselberthi ja Ron Roy soovitatud piirväärtused stabiilsetele glasuuridele funktsionaalsel kivikeraamikal ja portselanil, koonustel 6 ja 10. Nad piirduvad lühikese tooraineloendiga, seega pole komplektis vahemikku baariumile ega liitiumile ega ka tsingile koonusel 10.",
+      "rationale": "Uses inanimate demonstrative pronoun „Need“ (referring to the limits) instead of personal pronoun „Nad“ (referring to the authors John Hesselberth and Ron Roy) for \"They keep to\", along with an awkward calque „püsivad … juures“ and extraneous comma before „ega“."
+    },
+    {
+      "id": "guide:home-safety:storing-materials#819",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "They put it in a spare bowl that will be used up: after the firing the bowl cannot be used again.",
+      "backTranslation": "It is placed in a spare bowl that gets sacrificed [lit. goes into use]: after firing, the bowl can no longer be used.",
+      "translated": "Need pannakse varukaussi, mis läheb kasutusse: pärast põletust ei saa kaussi enam kasutada.",
+      "proposedFix": "Need pannakse varukaussi, mis kulub selle käigus ära: pärast põletust ei saa kaussi enam kasutada.",
+      "rationale": "Mistranslation of 'will be used up' (consumed/sacrificed) as 'läheb kasutusse' ('goes into use'), which contradicts the following clause explaining the bowl cannot be used again."
+    },
+    {
+      "id": "guide:home-safety:keeping-dust-in-the-studio#820",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Pennsylvania's health department puts the problem plainly:",
+      "backTranslation": "The Pennsylvania Department of Health states the problem bluntly:",
+      "translated": "Pennsylvania terviseministeerium ütleb probleemi otse välja:",
+      "proposedFix": "Pennsylvania terviseamet ütleb probleemi otse välja:",
+      "rationale": "Inconsistent rendering of 'Pennsylvania's health department' within the same guide: the preceding section ('storing-materials') uses 'Pennsylvania terviseamet', which is more accurate for a US state department than 'terviseministeerium'."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Follow your kiln's manual; without one, keep 18 in from walls and 3 ft from anything that can burn.",
+      "backTranslation": "Follow your kiln's manual; if you do not have one, keep 18 inches from walls and 3 feet from anything that can burn.",
+      "translated": "Järgige oma ahju kasutusjuhendit; kui seda ei ole, hoidke seintest 18 tolli ja kõigest, mis võib põleda, 3 jalga kaugusele.",
+      "proposedFix": "Järgige oma ahju kasutusjuhendit; kui seda ei ole, hoidke seintest 18 tolli ja kõigest, mis võib põleda, 3 jala kaugusel.",
+      "rationale": "Grammatical case-government error: static verb 'hoidma' takes adessive 'kaugusel' with genitive '3 jala kaugusel' (matching '25 jala (7,6 m) kaugusel' two bullets below), not partitive + directional allative '3 jalga kaugusele'."
+    },
+    {
+      "id": "famous-glaze:albany-slip:safety#840",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Raw Albany Slip contains free crystalline silica (quartz). Avoid breathing dry dust: mix wet or wear a fitted particulate respirator when weighing dry clay. The fired glaze is lead-free and barium-free.",
+      "backTranslation": "Raw Albany Slip contains free crystalline silica (quartz). Avoid inhaling dry dust: mix wet or wear a tight-fitting particulate respirator when weighing dry clay. The fired glaze is lead- and barium-free.",
+      "translated": "Toores Albany Slip sisaldab vaba kristalset ränidioksiidi (kvartsi). Vältige kuiva tolmu sissehingamist: segage märjalt või kandke kuiva savi kaalumisel tihedalt istuvat osakeste respiraatorit. Põletatud glasuur on plii- ja baariumivaba.",
+      "proposedFix": "Toores Albany Slip sisaldab vaba kristallilist ränidioksiidi (kvartsi). Vältige kuiva tolmu sissehingamist: segage märjalt või kandke kuiva savi kaalumisel tihedalt istuvat osakestevastast respiraatorit. Põletatud glasuur on plii- ja baariumivaba.",
+      "rationale": "Glossary alignment per et.md: 'kristalset ränidioksiidi' → 'kristallilist ränidioksiidi' (official legal form), 'osakeste respiraatorit' → 'osakestevastast respiraatorit'."
+    },
+    {
+      "id": "famous-glaze:bat-trang-men-ran:safety#842",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Bát Tràng men rạn and men tro are lead-free, high-fired calcium-silicate ash glazes. Because men rạn is deliberately crazed across its surface, unsealed crackle glazes can harbor food residue or moisture and are best reserved for decorative or ritual wares rather than acidic food storage. Dry rice-husk ash and slaked lime are caustic and contain silica; wear gloves, eye protection, and a respirator when handling dry materials.",
+      "backTranslation": "Traditional Bát Tràng men rạn and men tro are lead-free, high-fired calcium silicate ash glazes. Because men rạn is intentionally crazed across the entire surface, unsealed crackle glazes can collect food residue or moisture and are better suited for decorative or ritual ware than for holding acidic foods. Dry rice husk ash and slaked lime are caustic and contain silica; wear gloves, safety goggles, and a respirator when handling dry materials.",
+      "translated": "Traditsioonilised Bát Tràngi men rạn ja men tro on pliivabad, kõrgel temperatuuril põletatud kaltsiumsilikaat-tuhaglasuurid. Kuna men rạn on kogu pinna ulatuses tahtlikult praguline, võivad tihendamata krakleeglasuurid koguda toidujääke või niiskust ning sobivad paremini dekoratiiv- või rituaalseteks nõudeks kui happeliste toiduainete hoidmiseks. Kuiv riisikestatuhk ja kustutatud lubi on söövitavad ning sisaldavad ränidioksiidi; kuivade materjalide käsitsemisel kandke kindaid, kaitseprille ja respiraatorit.",
+      "proposedFix": "Traditsioonilised Bát Tràngi men rạn ja men tro on pliivabad, kõrgel temperatuuril põletatud kaltsiumsilikaat-tuhaglasuurid. Kuna men rạn on kogu pinna ulatuses tahtlikult juuspragudega, võivad tihendamata krakleeglasuurid koguda toidujääke või niiskust ning sobivad paremini dekoratiiv- või rituaalseteks nõudeks kui happeliste toiduainete hoidmiseks. Kuiv riisikestatuhk ja kustutatud lubi on söövitavad ning sisaldavad ränidioksiidi; kuivade toorainete käsitsemisel kandke kindaid, kaitseprille ja respiraatorit.",
+      "rationale": "Glossary alignment per et.md: 'praguline' → 'juuspragudega' (crazed), 'materjalide' → 'toorainete' (glaze materials)."
+    },
+    {
+      "id": "famous-glaze:sawankhalok-celadon:safety#855",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Sawankhalok celadon is a lead-free, high-fired calcium-silicate wood-ash glaze. Dry wood ash is caustic and clays contain crystalline silica; wear gloves, eye protection, and a respirator when weighing dry materials, and mix wet.",
+      "backTranslation": "Traditional Sawankhalok celadon is a lead-free high-fire calcium silicate wood-ash glaze. Dry wood ash is caustic and clays contain crystalline silica; wear gloves, safety goggles, and a respirator when weighing dry raw materials, and mix wet.",
+      "translated": "Traditsiooniline Sawankhaloki seladon on pliivaba kõrgkuumuslik kaltsiumsilikaat-puutuhaglasuur. Kuiv puutuhk on söövitav ja savid sisaldavad kristalset ränidioksiidi; kuivade toorainete kaalumisel kandke kindaid, kaitseprille ja respiraatorit ning segage märjalt.",
+      "proposedFix": "Traditsiooniline Sawankhaloki seladon on pliivaba kõrgkuumusel põletatav kaltsiumsilikaat-puutuhaglasuur. Kuiv puutuhk on söövitav ja savid sisaldavad kristallilist ränidioksiidi; kuivade toorainete kaalumisel kandke kindaid, kaitseprille ja respiraatorit ning segage märjalt.",
+      "rationale": "Glossary alignment per et.md: 'kristalset ränidioksiidi' → 'kristallilist ränidioksiidi' (official legal form)."
+    },
+    {
+      "id": "famous-glaze:talavera-poblana:safety#858",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and offers no lead material or mixable lead recipe. Lead compounds are toxic to handle, breathe, or fire, and lead glazes can leach into food and drink.",
+      "backTranslation": "Historical Talavera Poblana glaze is based on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and does not offer lead materials or a mixable lead recipe. Lead compounds are toxic to handle, inhale, and fire, and lead can leach from lead glazes into food and drink.",
+      "translated": "Ajalooline Talavera Poblana glasuur põhineb pliioksiidil (26,0% PbO viidatud Puebla valge glasuuri analüüsis). Glazecalc näitab selle analüüsi ainult ajaloona ega paku pliimaterjale ega segatavat pliiretsepti. Pliiühendid on mürgised käsitsemisel, sissehingamisel ja põletamisel ning pliiglasuuridest võib pliid leostuda toitu ja jooki.",
+      "proposedFix": "Ajalooline Talavera Poblana glasuur põhineb pliioksiidil (26,0% PbO viidatud Puebla valge glasuuri analüüsis). Glazecalc näitab selle analüüsi ainult ajaloona ega paku pliid sisaldavaid tooraineid ega segatavat pliiretsepti. Pliiühendid on mürgised käsitsemisel, sissehingamisel ja põletamisel ning pliiglasuuridest võib pliid eralduda toitu ja jooki.",
+      "rationale": "Glossary alignment per et.md: 'pliimaterjale' → 'pliid sisaldavaid tooraineid' (glaze materials = 'tooraine'), 'leostuda' → 'eralduda'."
+    }
+  ]
+}

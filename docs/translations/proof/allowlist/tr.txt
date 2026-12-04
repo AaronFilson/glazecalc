@@ -175,6 +175,7 @@ ergiticisi
 ergitmenin
 ergiyiğe
 ergiyiği
+ergiyiğinin
 ergiyikte
 ergiyikten
 erimeyebilir
@@ -184,6 +185,7 @@ estonca
 eşleştirilemiyor
 eşleştirin
 excel
+Eyaleti’ndeki
 Eyaleti’nden
 F’ta
 F’tan
@@ -289,6 +291,8 @@ hammaddeleriniz
 hammaddelerinizi
 hammaddelerinizin
 hammaddelerle
+hammaddeli
+hammaddelik
 hammaddenin
 hammaddesi
 hammaddesini
@@ -424,6 +428,7 @@ kırmızılarının
 kızılay
 kızıldeniz
 kilce
+kildeki
 kilidir
 kilindeki
 kilitlenemediği
@@ -692,6 +697,7 @@ sieve
 silikalı
 silikanın
 silikayı
+silisçe
 silise
 silisi
 silisin
