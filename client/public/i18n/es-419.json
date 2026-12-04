@@ -60,7 +60,8 @@
     "accountTitle": "Tu cuenta y configuración",
     "trash": "Papelera",
     "signOut": "Cerrar sesión",
-    "createAccount": "Crear una cuenta gratuita"
+    "createAccount": "Crear una cuenta gratuita",
+    "tryCalculator": "Probar la calculadora"
   },
   "trial": {
     "label": "Tu prueba",
@@ -73,7 +74,9 @@
     "discardFailed": "No se pudo descartar la prueba. Inténtalo de nuevo."
   },
   "signedOut": {
-    "recipeLost": "Tu sesión se cerró antes de que se guardaran tus cambios en “{title}”, así que se perdieron."
+    "recipeLost": "Tu sesión se cerró antes de que se guardaran tus cambios en “{title}”, así que se perdieron.",
+    "recipeWaiting": "Tu sesión terminó antes de que se guardara “{title}”. Vuelve a iniciar sesión aquí para restaurarla.",
+    "recipeRestored": "Se restauraron tus cambios sin guardar en “{title}”."
   },
   "footer": {
     "site": "Sitio",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "No se pudieron obtener los materiales que tienes a mano. Inténtalo de nuevo.",
-    "saveFailed": "No se pudieron guardar los materiales que tienes a mano. Inténtalo de nuevo."
+    "saveFailed": "No se pudieron guardar los materiales que tienes a mano. Inténtalo de nuevo.",
+    "onHand": "A mano",
+    "manageOnHand": "Marcar materiales a mano",
+    "savePool": "Guardar como mis materiales a mano",
+    "saved": "Se guardó en tus materiales a mano."
   },
   "notice": {
     "label": "Acerca de esta traducción",
@@ -416,5 +423,8 @@
     "glassFormers": "Formadores de vidrio - RO₂",
     "wildcards": "Comodines",
     "ratio": "Relación de sílice a alúmina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Abrir y ajustar en la calculadora"
   }
 }

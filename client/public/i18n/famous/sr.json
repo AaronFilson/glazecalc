@@ -34,7 +34,9 @@
     "makingGuide": "Како направити глазуру",
     "sourcesHeading": "Извори",
     "link": "Отвори",
-    "opened": "прочитано {date}"
+    "opened": "прочитано {date}",
+    "homeSafety": "Не отрујте своју породицу",
+    "relatedHeading": "Сродне познате глазуре"
   },
   "local": {
     "heading": "Са вашим локалним сировинама",

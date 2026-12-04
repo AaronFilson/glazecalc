@@ -6,7 +6,9 @@
     "lead": "{count} materyèl ki nan bibliyotèk estanda Glazecalc la, soti nan feldspat ak ajil rive nan frit ak sous bò, chak ak analiz oksid li ak danje li yo.",
     "intro": "Chak resèt nan Glazecalc ka sèvi ak materyèl sa yo. Chak paj bay analiz oksid ak kontribisyon inite Glazecalc travay avèk yo, danje yo jan bibliyotèk la anrejistre yo, ak kote chif yo soti.",
     "careAbout": "Anvan ou manyen nenpòt materyèl emay, li <mixing>Melanje ak sekirite epi vantilasyon</mixing> ak <home>Pa anpwazonnen fanmi ou</home>.",
-    "own": "Pwòp materyèl ou yo, ki anrejistre nan kont ou, sou <own>paj Materyèl la</own>. <cones>Tablo kòn nan</cones> bay lis tanperati kòn yo."
+    "own": "Pwòp materyèl ou yo, ki anrejistre nan kont ou, sou <own>paj Materyèl la</own>. <cones>Tablo kòn nan</cones> bay lis tanperati kòn yo.",
+    "filterLabel": "Filtre materyèl yo",
+    "filterPlaceholder": "Non, sinonim oswa fòmil"
   },
   "material": {
     "lead": "Yon materyèl estanda nan bibliyotèk Glazecalc la: analiz oksid li, kontribisyon inite li ak danje li yo.",
@@ -47,7 +49,8 @@
     "useHeading": "Sèvi ak li nan yon resèt",
     "use": "Ajoute {name} nan yon resèt nan kalkilatè Glazecalc la pou wè sa li fè nan fòmil inite yon emay.",
     "useLink": "Ouvri kalkilatè resèt la",
-    "allLink": "Tout materyèl estanda"
+    "allLink": "Tout materyèl estanda",
+    "usedInFamous": "Itilize nan emay selèb yo"
   },
   "cones": {
     "crumb": "Tablo kòn",

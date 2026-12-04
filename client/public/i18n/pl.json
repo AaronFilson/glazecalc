@@ -60,7 +60,8 @@
     "accountTitle": "Konto i ustawienia",
     "trash": "Kosz",
     "signOut": "Wyloguj się",
-    "createAccount": "Załóż bezpłatne konto"
+    "createAccount": "Załóż bezpłatne konto",
+    "tryCalculator": "Wypróbuj kalkulator"
   },
   "trial": {
     "label": "Okres próbny",
@@ -73,7 +74,9 @@
     "discardFailed": "Nie udało się zakończyć okresu próbnego. Proszę spróbować ponownie."
   },
   "signedOut": {
-    "recipeLost": "Nastąpiło wylogowanie przed zapisaniem zmian w „{title}”, więc zostały one utracone."
+    "recipeLost": "Nastąpiło wylogowanie przed zapisaniem zmian w „{title}”, więc zostały one utracone.",
+    "recipeWaiting": "Sesja wygasła przed zapisaniem receptury „{title}”. Aby ją przywrócić, należy zalogować się tutaj ponownie.",
+    "recipeRestored": "Przywrócono niezapisane zmiany w recepturze „{title}”."
   },
   "footer": {
     "site": "Witryna",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Nie udało się pobrać listy posiadanych surowców. Proszę spróbować ponownie.",
-    "saveFailed": "Nie udało się zapisać listy posiadanych surowców. Proszę spróbować ponownie."
+    "saveFailed": "Nie udało się zapisać listy posiadanych surowców. Proszę spróbować ponownie.",
+    "onHand": "Na stanie",
+    "manageOnHand": "Oznacz posiadane surowce",
+    "savePool": "Zapisz jako posiadane surowce",
+    "saved": "Zapisano na liście posiadanych surowców."
   },
   "notice": {
     "label": "O tym tłumaczeniu",
@@ -416,5 +423,8 @@
     "glassFormers": "Tlenki szkłotwórcze – RO₂",
     "wildcards": "Pozostałe",
     "ratio": "Stosunek krzemionki do tlenku glinu: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Otwórz i dostosuj w kalkulatorze"
   }
 }

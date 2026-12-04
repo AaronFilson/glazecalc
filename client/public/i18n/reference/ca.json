@@ -6,7 +6,9 @@
     "lead": "Els {count} materials de la biblioteca estàndard de Glazecalc, des de feldespats i argiles fins a frites i fonts de bor, cadascun amb la seva anàlisi d’òxids i els seus perills.",
     "intro": "Tota recepta a Glazecalc pot fer servir aquests materials. Cada pàgina mostra l’anàlisi d’òxids i l’aportació a la fórmula de Seger amb què treballa Glazecalc, els perills tal com els recull la biblioteca i d’on provenen les dades.",
     "careAbout": "Abans de manipular qualsevol material d’esmalt, llegiu <mixing>Barreja segura i ventilació</mixing> i <home>No intoxiqueu la vostra família</home>.",
-    "own": "Els vostres propis materials, desats al compte, són a la <own>pàgina Materials</own>. La <cones>taula de cons</cones> llista les temperatures dels cons."
+    "own": "Els vostres propis materials, desats al compte, són a la <own>pàgina Materials</own>. La <cones>taula de cons</cones> llista les temperatures dels cons.",
+    "filterLabel": "Filtrar els materials",
+    "filterPlaceholder": "Nom, sinònim o fórmula"
   },
   "material": {
     "lead": "Un material estàndard de la biblioteca de Glazecalc: la seva anàlisi d’òxids, aportació a la fórmula de Seger i perills.",
@@ -47,7 +49,8 @@
     "useHeading": "Feu-lo servir en una recepta",
     "use": "Afegiu {name} a una recepta a la calculadora de Glazecalc per veure què aporta a la fórmula de Seger d’un esmalt.",
     "useLink": "Obrir la calculadora de receptes",
-    "allLink": "Tots els materials estàndard"
+    "allLink": "Tots els materials estàndard",
+    "usedInFamous": "Fet servir en esmalts famosos"
   },
   "cones": {
     "crumb": "Taula de cons",

@@ -457,6 +457,56 @@ describe('trial accounts', () => {
     expect(merged.prices).to.eql([{ key: 'name:Silica', perKg: 1 }]);
   });
 
+  it('merges a trial’s shelf and non-conflicting preferences, and sweeps idle empty bounce trials after 24h', async () => {
+    const trial = await startTrial();
+    const trialId = await idOf(trial.token);
+    expect(
+      await api()
+        .put('/shelf')
+        .set('Authorization', 'Bearer ' + trial.token)
+        .send({ shelf: ['name:Silica', 'name:Whiting'] })
+    ).to.have.status(200);
+    expect(
+      await api()
+        .put('/preferences')
+        .set('Authorization', 'Bearer ' + trial.token)
+        .send({ theme: 'dark', weightUnit: 'lb' })
+    ).to.have.status(200);
+    const dest = await makeUser();
+    expect(
+      await api()
+        .put('/shelf')
+        .set('Authorization', 'Bearer ' + dest.token)
+        .send({ shelf: ['name:Whiting', 'name:EPK Kaolin'] })
+    ).to.have.status(200);
+    expect(
+      await api()
+        .put('/preferences')
+        .set('Authorization', 'Bearer ' + dest.token)
+        .send({ theme: 'light' })
+    ).to.have.status(200);
+
+    const res = await signIn(dest.email, dest.password).set('Cookie', 'glazecalc_session=' + trial.token);
+    expect(res).to.have.status(200);
+    const merged = (await User.findById(dest.user._id).lean())!;
+    expect(merged.shelf).to.eql(['name:Whiting', 'name:EPK Kaolin', 'name:Silica']);
+    expect(merged.preferences?.theme).to.equal('light');
+    expect(merged.preferences?.weightUnit).to.equal('lb');
+    expect(await User.findById(trialId)).to.eql(null);
+
+    // An untouched 0-record trial older than 24h (<= 13 days left) is swept, while one with a record stays.
+    const bounce = await startTrial();
+    const bounceId = await idOf(bounce.token);
+    const activeTrial = await startTrial();
+    expect(await addNote(activeTrial.token)).to.have.status(200);
+    const activeId = await idOf(activeTrial.token);
+    const twelveDaysLeft = new Date(Date.now() + 12 * DAY);
+    await User.updateMany({ _id: { $in: [bounceId, activeId] } }, { $set: { expiresAt: twelveDaysLeft } });
+    expect(await sweeper.sweepExpiredGuests()).to.be.at.least(1);
+    expect(await User.findById(bounceId)).to.eql(null);
+    expect(await User.findById(activeId)).to.not.eql(null);
+  });
+
   it('leaves an account alone when its own session is still on the browser', async () => {
     const { user, email, password, token } = await makeUser();
     expect(await addNote(token)).to.have.status(200);

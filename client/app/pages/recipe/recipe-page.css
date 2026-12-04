@@ -298,6 +298,14 @@
   margin-inline-start: auto;
 }
 
+.recipe-starters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .recipe-tool-chip,
   .layout-choice .btn,

@@ -56,6 +56,14 @@
       "account": {
         "title": "Hesab və parametrlər",
         "text": "Parametrlər, parolunuz, iki addımlı giriş və burada saxladığınız hər şeyin yüklənməsi."
+      },
+      "solve": {
+        "title": "Hədəf üçün hesabla",
+        "text": "Vahid formulu və ya oksid analizini yazın və əlinizdə olan xammallardan resept yaradın."
+      },
+      "assistants": {
+        "title": "AI köməkçiləri",
+        "text": "Kimyanı yoxlamaq və ya dəftərinizi oxumaq üçün MCP vasitəsilə Claude, Copilot, Cursor və ya Gemini qoşun."
       }
     },
     "newHere": "Vahid formullarda yenisiniz? <advice>Məsləhətlər səhifəsi</advice> əsasları izah edir, <about>Haqqında səhifəsi</about> isə Glazecalc-ın necə işlədiyini göstərir."

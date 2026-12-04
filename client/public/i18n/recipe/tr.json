@@ -188,7 +188,8 @@
     "blendName": "{title} adlı reçeteden karışım yap",
     "share": "Paylaş",
     "shareName": "{title} adlı reçeteyi paylaş",
-    "showWorking": "Hesaplama adımlarını göster"
+    "showWorking": "Hesaplama adımlarını göster",
+    "quickStart": "Bir örnek deneyin:"
   },
   "analysis": {
     "oldCopy": "{name}, Glazecalc’ın eski bir sürümüyle, kızdırma kaybı olmadan kaydedilmiş, bu yüzden hesaba katılmıyor. Saymak için onu reçeteye yeniden ekleyin.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Varsayılan olarak kapalıdır; böylece birine verilen fişte fiyat görünmez. Hesabınızla saklanan fiyatları kullanır.",
     "cost": "Tartım maliyeti {cost}: renklendiriciler ve katkılar dahil, kuru sırın {unit, select, lb {libresi} other {kilogramı}} başına {perUnit}.",
     "costPartial": "Fiyatı olan hammaddelerin maliyeti {cost}. {list} için fiyat yok.",
-    "worked": "Hesaplama adımları: Seger formülünün miktarlardan adım adım nasıl çıktığı, bir çalışma sayfası olarak"
+    "worked": "Hesaplama adımları: Seger formülünün miktarlardan adım adım nasıl çıktığı, bir çalışma sayfası olarak",
+    "showQr": "Bu reçeteyi açmak için QR kodunu yazdır",
+    "qrAlt": "{title} reçetesini açmak için QR kodu",
+    "copyMarkdown": "Markdown olarak kopyala",
+    "markdownCopied": "Markdown olarak kopyalandı."
   },
   "cost": {
     "heading": "Maliyet",
@@ -629,7 +634,8 @@
     "loi": "Kızdırma kaybı",
     "expansion": "Isıl genleşme, hesaplanmış",
     "expansionValue": "°C başına {value} ×10⁻⁶",
-    "expansionNote": "Genleşme, sırları karşılaştırmak için bir tahmindir, ölçülmüş bir değer değil: her pişmiş oksidin ağırlık yüzdesi ile katsayısının çarpımı; Digitalfire’ın katsayıları kullanılır (West ve Gerrow’dan sonra Glazy de bunları kullanır). Bir sırdan diğerine hangi yönde değiştiği, ne kadar değiştiğinden daha güvenilirdir."
+    "expansionNote": "Genleşme, sırları karşılaştırmak için bir tahmindir, ölçülmüş bir değer değil: her pişmiş oksidin ağırlık yüzdesi ile katsayısının çarpımı; Digitalfire’ın katsayıları kullanılır (West ve Gerrow’dan sonra Glazy de bunları kullanır). Bir sırdan diğerine hangi yönde değiştiği, ne kadar değiştiğinden daha güvenilirdir.",
+    "checksHeading": "Nelere dikkat edilmeli"
   },
   "limits": {
     "heading": "Sınırlar",
@@ -995,7 +1001,10 @@
     "failed": "Reçete şu anda açılamadı. Lütfen yeniden deneyin.",
     "retry": "Yeniden dene",
     "about": "Glazecalc, seramikçiler için ücretsiz bir seramik sır hesaplama aracıdır.",
-    "aboutLink": "Glazecalc hakkında"
+    "aboutLink": "Glazecalc hakkında",
+    "saveCopy": "Reçetelerime bir kopya kaydet",
+    "savedCopy": "Reçetelerinize kaydedildi.",
+    "batchPlaceholder": "ör. 1000"
   },
   "firing": {
     "heading": "Pişirim",

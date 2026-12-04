@@ -188,7 +188,8 @@
     "blendName": "Gör en blandning av {title}",
     "share": "Dela",
     "shareName": "Dela {title}",
-    "showWorking": "Visa uträkningen"
+    "showWorking": "Visa uträkningen",
+    "quickStart": "Prova ett exempel:"
   },
   "analysis": {
     "oldCopy": "{name} sparades av en äldre version av Glazecalc, utan sin glödförlust (LOI), så den utelämnas. Lägg till den i receptet igen för att räkna med den.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Av som standard, så att ett kort som lämnas till någon inte visar några priser. Använder priserna som sparats i kontot.",
     "cost": "Satsens kostnad {cost}: {perUnit} per {unit, select, lb {pund} other {kilogram}} torr glasyr, färgmedel och tillsatser inräknade.",
     "costPartial": "Råvaror med pris kostar {cost}. Inget pris för {list}.",
-    "worked": "Uträkningen: hur Segerformeln följer av mängderna, steg för steg, som ett arbetsblad"
+    "worked": "Uträkningen: hur Segerformeln följer av mängderna, steg för steg, som ett arbetsblad",
+    "showQr": "Skriv ut QR-kod för att öppna det här receptet",
+    "qrAlt": "QR-kod för att öppna {title}",
+    "copyMarkdown": "Kopiera som Markdown",
+    "markdownCopied": "Kopierat som Markdown."
   },
   "cost": {
     "heading": "Kostnad",
@@ -629,7 +634,8 @@
     "loi": "Glödförlust",
     "expansion": "Värmeutvidgning, beräknad",
     "expansionValue": "{value} ×10⁻⁶ per °C",
-    "expansionNote": "Utvidgningen är en uppskattning för att jämföra glasyrer, inte ett uppmätt värde: varje bränd oxids viktprocent gånger dess koefficient, med Digitalfires koefficienter (som även Glazy använder, efter West och Gerrow). Åt vilket håll den ändras från en glasyr till en annan är säkrare än hur mycket."
+    "expansionNote": "Utvidgningen är en uppskattning för att jämföra glasyrer, inte ett uppmätt värde: varje bränd oxids viktprocent gånger dess koefficient, med Digitalfires koefficienter (som även Glazy använder, efter West och Gerrow). Åt vilket håll den ändras från en glasyr till en annan är säkrare än hur mycket.",
+    "checksHeading": "Att tänka på"
   },
   "limits": {
     "heading": "Gränser",
@@ -995,7 +1001,10 @@
     "failed": "Receptet kunde inte öppnas just nu. Försök igen.",
     "retry": "Försök igen",
     "about": "Glazecalc är en gratis glasyrkalkylator för keramiker.",
-    "aboutLink": "Om Glazecalc"
+    "aboutLink": "Om Glazecalc",
+    "saveCopy": "Spara en kopia bland sparade recept",
+    "savedCopy": "Sparat bland sparade recept.",
+    "batchPlaceholder": "t.ex. 1000"
   },
   "firing": {
     "heading": "Bränning",

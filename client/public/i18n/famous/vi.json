@@ -34,7 +34,9 @@
     "makingGuide": "Cách làm men gốm",
     "sourcesHeading": "Nguồn",
     "link": "Mở",
-    "opened": "đọc ngày {date}"
+    "opened": "đọc ngày {date}",
+    "homeSafety": "Không gây ngộ độc cho gia đình bạn",
+    "relatedHeading": "Các loại men nổi tiếng liên quan"
   },
   "local": {
     "heading": "Với nguyên liệu địa phương của bạn",

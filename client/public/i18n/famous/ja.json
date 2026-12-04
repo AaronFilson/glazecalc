@@ -34,7 +34,9 @@
     "makingGuide": "釉薬の作り方",
     "sourcesHeading": "出典",
     "link": "開く",
-    "opened": "{date}に閲覧"
+    "opened": "{date}に閲覧",
+    "homeSafety": "家族を中毒にさせない",
+    "relatedHeading": "関連する有名な釉薬"
   },
   "local": {
     "heading": "お住まいの地域の原料で",

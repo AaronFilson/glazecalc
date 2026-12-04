@@ -72,7 +72,7 @@
   <!-- Hidden, not removed, while printing or comparing: what is being edited stays just as it was. -->
   <div [hidden]="views.open()">
     <gc-page-header [title]="t('recipe.page.title')" [lead]="t('recipe.page.lead')" />
-    <gc-recipe-help [empty]="recipesLoaded() ? !myRecipes().length : null" />
+    <gc-recipe-help [empty]="recipesLoaded() && !lines().length ? !myRecipes().length : null" />
     <gc-notices [notices]="notices" />
     @if (ownFailed()) {
       <p class="panel recipe-retry">
@@ -416,6 +416,21 @@
     }
   </ng-template>
   <ng-template #materialsPart>
+    @if (!lines().length && !additiveLines().length) {
+      <div class="recipe-starters">
+        <span class="small muted">{{ t('recipe.page.quickStart') }}</span>
+        <button type="button" class="btn btn-light border btn-sm" (click)="loadStarter('leach')">
+          {{ t('site.landing.presetLeach') }}
+        </button>
+        <button type="button" class="btn btn-light border btn-sm" (click)="loadStarter('cone6')">
+          {{ t('site.landing.presetCone6') }}
+        </button>
+        <a class="btn btn-light border btn-sm" routerLink="/famous-glazes">
+          {{ guideTitle(t('titles.famousGlazes')) }}
+        </a>
+        <a class="btn btn-light border btn-sm" routerLink="/import">{{ t('recipe.page.pasteIn') }}</a>
+      </div>
+    }
     <gc-recipe-materials [edit]="edit" [summary]="inlineSummary()" />
   </ng-template>
   <ng-template #fixPart>
@@ -487,7 +502,7 @@
     >
       <gc-icon name="check" [size]="16" /><span>{{ t('recipe.page.saveAndNext') }}</span>
     </button>
-    @if (savedId()) {
+    @if (savedId(); as id) {
       <button
         type="button"
         class="btn btn-light border gc-btn-icon"
@@ -495,6 +510,9 @@
         (click)="saveAsCopy()"
       >
         <gc-icon name="copy" [size]="16" /><span>{{ t('recipe.page.saveAsCopy') }}</span>
+      </button>
+      <button type="button" class="btn btn-light border gc-btn-icon" (click)="shareCurrent(id)">
+        <gc-icon name="share" [size]="16" /><span>{{ t('recipe.page.share') }}</span>
       </button>
     }
     <button id="print-draft" type="button" class="btn btn-light border gc-btn-icon" (click)="views.printDraft()">
@@ -582,6 +600,8 @@
         [(firing)]="firing"
         [firedAt]="firedAt()"
         [materials]="materialNames()"
+        [lines]="lines()"
+        [additives]="additiveLines()"
       />
     }
   </ng-template>

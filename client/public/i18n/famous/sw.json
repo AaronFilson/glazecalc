@@ -34,7 +34,9 @@
     "makingGuide": "Jinsi ya kutengeneza glaze",
     "sourcesHeading": "Vyanzo",
     "link": "Fungua",
-    "opened": "ilisomwa {date}"
+    "opened": "ilisomwa {date}",
+    "homeSafety": "Usiitie familia yako sumu",
+    "relatedHeading": "Glaze maarufu zinazohusiana"
   },
   "local": {
     "heading": "Kwa malighafi za mahali ulipo",

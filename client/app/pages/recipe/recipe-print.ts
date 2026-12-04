@@ -253,6 +253,18 @@ const UNITS: ReadonlyArray<{ value: WeightUnit; label: string }> = [
             <p class="print-problem" role="alert">{{ pricesProblem() }}</p>
           }
         </div>
+        @if (recipe()._id) {
+          <div class="form-check">
+            <input
+              id="print-show-qr"
+              class="form-check-input"
+              type="checkbox"
+              [checked]="showQr()"
+              (change)="setShowQr($any($event.target).checked)"
+            />
+            <label for="print-show-qr" class="form-check-label">{{ t('recipe.print.showQr') }}</label>
+          </div>
+        }
         @if (mode() === 'batch') {
           <div>
             <label for="print-batch-number" class="form-label">{{ t('recipe.print.batchNumber') }}</label>
@@ -291,7 +303,13 @@ const UNITS: ReadonlyArray<{ value: WeightUnit; label: string }> = [
       </div>
       <div class="print-actions">
         <button type="button" class="btn btn-primary" (click)="print()">{{ t('recipe.print.print') }}</button>
+        <button type="button" class="btn btn-light border" (click)="copyMarkdown()">
+          {{ t('recipe.print.copyMarkdown') }}
+        </button>
         <button type="button" class="btn btn-light border" (click)="back.emit()">{{ t('recipe.print.back') }}</button>
+        @if (copiedNotice()) {
+          <span class="small muted" role="status">{{ copiedNotice() }}</span>
+        }
       </div>
     </section>
 
@@ -299,6 +317,9 @@ const UNITS: ReadonlyArray<{ value: WeightUnit; label: string }> = [
     @let weights = printed.weights;
     <article class="print-sheet" aria-labelledby="print-title">
       <header class="print-sheet-header">
+        @if (qrDataUrl(); as qr) {
+          <img class="print-qr" [src]="qr" [alt]="t('recipe.print.qrAlt', { title: title() })" width="84" height="84" />
+        }
         <h2 id="print-title" translate="no">
           <bdi>{{ title() }}</bdi>
         </h2>
@@ -625,6 +646,12 @@ const UNITS: ReadonlyArray<{ value: WeightUnit; label: string }> = [
       flex-wrap: wrap;
       gap: 0.5rem;
       margin-top: 1.25rem;
+    }
+    .print-qr {
+      float: inline-end;
+      width: 5.25rem;
+      height: 5.25rem;
+      margin: 0 0 0.5rem 0.75rem;
     }
     .print-sheet {
       background: var(--gc-surface);
@@ -966,6 +993,9 @@ export class RecipePrint implements OnInit, OnDestroy {
 
   /** Whether the sheet gives the batch's cost: off each time, so a ticket handed on shows no prices unless chosen. */
   protected readonly showCost = signal(false);
+  protected readonly showQr = signal(false);
+  protected readonly qrDataUrl = signal<string | null>(null);
+  protected readonly copiedNotice = signal('');
   protected readonly pricesProblem = this.prices.problem;
   /** The batch's cost for the size printed, from the account's prices; '' unless asked for, and until they are fetched. */
   protected readonly costSummary = computed(() => {
@@ -1052,6 +1082,64 @@ export class RecipePrint implements OnInit, OnDestroy {
   protected setShowCost(show: boolean): void {
     this.showCost.set(show);
     if (show) void this.prices.load();
+  }
+
+  protected async setShowQr(show: boolean): Promise<void> {
+    this.showQr.set(show);
+    const id = this.recipe()._id;
+    if (!show || !id) {
+      this.qrDataUrl.set(null);
+      return;
+    }
+    try {
+      const mod = await import('qrcode-generator');
+      const qrcode = mod.default ?? mod;
+      const code = qrcode(0, 'M');
+      const origin = globalThis.location?.origin ?? 'https://glazecalcapp.com';
+      code.addData(`${origin}/recipe?open=${encodeURIComponent(id)}`, 'Byte');
+      code.make();
+      const svg = code.createSvgTag({ cellSize: 4, margin: 8, scalable: true });
+      this.qrDataUrl.set('data:image/svg+xml;base64,' + btoa(svg));
+    } catch {
+      this.qrDataUrl.set(null);
+    }
+  }
+
+  protected async copyMarkdown(): Promise<void> {
+    const printed = this.lines();
+    const out: string[] = [`# ${this.title()}`, ''];
+    const fired = this.firing();
+    if (fired) {
+      const parts = [fired.tested, fired.range, fired.atmospheres, fired.schedule].filter(Boolean);
+      if (parts.length) out.push(`**${translate('recipe.firing.heading')}:** ${parts.join(' · ')}`, '');
+    }
+    out.push(
+      `| ${translate('recipe.print.material')} | ${translate('recipe.print.amount')} | ${translate('recipe.print.share')} |`
+    );
+    out.push('| --- | ---: | ---: |');
+    for (const line of printed.materials) {
+      out.push(`| ${line.name} | ${line.amount} | ${line.share} |`);
+    }
+    out.push(`| **${translate('recipe.print.total')}** | **${printed.total}** | **100%** |`);
+    if (printed.additives.length) {
+      out.push('', `### ${translate('recipe.print.additives')}`);
+      for (const add of printed.additives) out.push(`- ${add.name}: ${add.amount}`);
+    }
+    const analysis = this.evaluation().analysis;
+    if (analysis) {
+      const oxides = unityColumns(analysis.uList)
+        .flatMap((c) => c.oxides)
+        .map((o) => `${o.label} ${fixed(o.value, 3)}`)
+        .join(' · ');
+      out.push('', `**${translate('recipe.print.unity')}:** ${oxides}`);
+    }
+    if (this.notes()) out.push('', this.notes());
+    try {
+      await navigator.clipboard.writeText(out.join('\n'));
+      this.copiedNotice.set(translate('recipe.print.markdownCopied'));
+    } catch {
+      this.copiedNotice.set(translate('recipe.share.copyByHand'));
+    }
   }
 
   protected setBatch(text: string): void {

@@ -34,7 +34,9 @@
     "makingGuide": "Nzira yokugadzira glaze",
     "sourcesHeading": "Manyoro",
     "link": "Vhura",
-    "opened": "yakaverengwa {date}"
+    "opened": "yakaverengwa {date}",
+    "homeSafety": "Usaisa chepfu mumhuri yako",
+    "relatedHeading": "Maglaze akakurumbira ane chekuita"
   },
   "local": {
     "heading": "Nezvinhu zvemunharaunda yako",

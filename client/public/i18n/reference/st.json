@@ -6,7 +6,9 @@
     "lead": "Metswako e {count} laeboraring e tlwaelehileng ya Glazecalc, ho tloha ho di-feldspar le matsopa ho ya ho di-frit le mehlodi ya boron, o mong le o mong o na le oxide analysis ya wona le dikotsi tsa wona.",
     "intro": "Recipe e nngwe le e nngwe ho Glazecalc e ka sebedisa metswako ena. Leqephe le leng le le leng le fana ka oxide analysis le karolo ya unity eo Glazecalc e sebetsang ho tswa ho tsona, dikotsi jwaloka ha laeborari e di rekota, le moo dipalo di tswang teng.",
     "careAbout": "Pele o tshwara motswako ofe kapa ofe wa glaze, bala <mixing>Ho tswaka ka polokeho le ho ntsha moya</mixing> le <home>O se ke wa tshela lelapa la hao tjhefo</home>.",
-    "own": "Metswako ya hao ka bowena, e bolokilweng akhaontong ya hao, e ho <own>leqephe la Metswako</own>. <cones>Tjhate ya di-cone</cones> e thathamisa motjheso wa di-cone."
+    "own": "Metswako ya hao ka bowena, e bolokilweng akhaontong ya hao, e ho <own>leqephe la Metswako</own>. <cones>Tjhate ya di-cone</cones> e thathamisa motjheso wa di-cone.",
+    "filterLabel": "Sefa metswako",
+    "filterPlaceholder": "Lebitso, lebitso le tshwanang kapa formula"
   },
   "material": {
     "lead": "Motswako o tlwaelehileng laeboraring ya Glazecalc: oxide analysis ya wona, karolo ya unity le dikotsi.",
@@ -47,7 +49,8 @@
     "useHeading": "E sebedise ho recipe",
     "use": "Kenya {name} ho recipe ka hara sebadi sa Glazecalc ho bona seo e se etsang ho unity formula ya glaze.",
     "useLink": "Bula sebadi sa recipe",
-    "allLink": "Metswako yohle e tlwaelehileng"
+    "allLink": "Metswako yohle e tlwaelehileng",
+    "usedInFamous": "E sebediswa ho di-glaze tse tummeng"
   },
   "cones": {
     "crumb": "Tjhate ya di-cone",

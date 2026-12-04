@@ -56,6 +56,14 @@
       "account": {
         "title": "Nalog i podešavanja",
         "text": "Podešavanja, vaša lozinka, prijava u dva koraka i preuzimanje svega što ovde čuvate."
+      },
+      "solve": {
+        "title": "Izračunaj za ciljnu formulu",
+        "text": "Unesite Segerovu formulu ili oksidnu analizu i sastavite recept od sirovina koje imate."
+      },
+      "assistants": {
+        "title": "AI asistenti",
+        "text": "Povežite Claude, Copilot, Cursor ili Gemini preko MCP-a da proverite hemiju ili pročitate svoju svesku."
       }
     },
     "newHere": "Novi ste u Segerovim formulama? <advice>Stranica sa savetima</advice> objašnjava osnove, a <about>stranica O aplikaciji</about> kaže kako Glazecalc radi."

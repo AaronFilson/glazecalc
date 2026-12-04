@@ -11,6 +11,7 @@ import { Advice } from '../../core/models';
 import { Busy } from '../../shared/busy';
 import { FieldCheck, FieldChecks, required } from '../../shared/field-checks';
 import { listOf } from '../../shared/format';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { Notices, NoticesList } from '../../shared/notices';
 import { PageHeader } from '../../shared/page-header';
 import { Removal, RemoveButton } from '../../shared/remove-button';
@@ -21,6 +22,7 @@ import { STANDARD_ADVICE } from './standard-advice';
 @Component({
   selector: 'gc-advice-page',
   imports: [
+    Breadcrumb,
     FieldCheck,
     FormsModule,
     NoticesList,
@@ -32,6 +34,7 @@ import { STANDARD_ADVICE } from './standard-advice';
   ],
   template: `<ng-container *transloco="let t">
     <gc-structured-data [data]="structured()" />
+    <gc-breadcrumb [crumbs]="crumbs()" />
     <gc-page-header [title]="t('site.advice.title')" [lead]="t('site.advice.lead')" />
     <gc-notices [notices]="notices" />
 
@@ -41,11 +44,34 @@ import { STANDARD_ADVICE } from './standard-advice';
       </p>
     }
 
+    <p class="help-text">
+      <gc-rich
+        [text]="t('site.advice.defectsLink')"
+        [links]="{
+          basics: '/guides/glazing-basics#fit-and-defects',
+          making: '/guides/making-a-glaze'
+        }"
+      />
+    </p>
+
     <section class="tech-info">
-      <h2>{{ t('site.advice.generalHeading') }}</h2>
+      <div class="advice-head-row">
+        <h2 class="mb-0">{{ t('site.advice.generalHeading') }}</h2>
+        <div>
+          <label class="visually-hidden" for="advice-filter">{{ t('site.advice.filterLabel') }}</label>
+          <input
+            id="advice-filter"
+            type="search"
+            class="form-control form-control-sm"
+            [placeholder]="t('site.advice.filterLabel')"
+            [ngModel]="filterQuery()"
+            (ngModelChange)="filterQuery.set($event)"
+          />
+        </div>
+      </div>
       <ul class="general-advice">
-        @for (adv of standardAdvice; track adv._id) {
-          <li>
+        @for (adv of filteredStandardAdvice(); track adv._id) {
+          <li [id]="'advice-' + $index">
             <h3>{{ standardText(adv, adv.title, 'advice') }}</h3>
             <p>{{ standardText(adv, adv.content, 'advice') }}</p>
             <div class="small muted">{{ t('site.advice.tags', { list: tagsText(adv) }) }}</div>
@@ -119,6 +145,14 @@ import { STANDARD_ADVICE } from './standard-advice';
     }
   </ng-container>`,
   styles: `
+    .advice-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
     .general-advice,
     .my-advice {
       list-style: none;
@@ -147,10 +181,24 @@ export class AdvicePage implements OnInit {
   private readonly auth = inject(AuthService);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
   private readonly language = inject(PAGE_LANGUAGE);
-  private readonly crumbs = computed<Crumb[]>(() => [
+  protected readonly crumbs = computed<Crumb[]>(() => [
     { name: 'Glazecalc', path: '/' },
     { name: translate('nav.advice'), path: '/advice' }
   ]);
+  protected readonly filterQuery = signal('');
+  protected readonly filteredStandardAdvice = computed(() => {
+    const q = this.filterQuery().trim().toLowerCase();
+    if (!q) return this.standardAdvice;
+    return this.standardAdvice.filter((adv) =>
+      [
+        adv.title,
+        adv.content,
+        ...(adv.tags ?? []),
+        standardText(adv, adv.title, 'advice'),
+        standardText(adv, adv.content, 'advice')
+      ].some((s) => s.toLowerCase().includes(q))
+    );
+  });
   protected readonly structured = computed(() =>
     referencePage(
       withoutBrand(translate('titles.advice')),

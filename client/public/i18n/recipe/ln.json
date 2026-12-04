@@ -188,7 +188,8 @@
     "blendName": "Sala bosangisi uta na {title}",
     "share": "Kabola",
     "shareName": "Kabola {title}",
-    "showWorking": "Lakisa ndenge etangami"
+    "showWorking": "Lakisa ndenge etangami",
+    "quickStart": "Meka ndakisa mɔkɔ:"
   },
   "analysis": {
     "oldCopy": "{name} ebombamaki na lolenge ya kala ya Glazecalc, kozanga LOI na yango, yango wana etikalaki libanda. Bakisa yango na recette lisusu mpo na kotanga yango.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Ekangami na liboso, mpo tikɛ oyo epesami na moto mosusu elakisa ntalo te. Esalelaka ntalo oyo ebombami na compte na yo.",
     "cost": "Ntalo ya batch {cost}: {perUnit} na {unit, select, lb {livre mɔkɔ} other {kilogramme mɔkɔ}} ya émail ya kokauka, ba-colorants mpe babakisi na kati.",
     "costPartial": "Biloko oyo ezali na ntalo esɛngi {cost}. Ntalo ezali te mpo na {list}.",
-    "worked": "Ndenge etangami: ndenge formule unitaire eutaka na mituya, etape na etape, lokola lokasa ya mosala"
+    "worked": "Ndenge etangami: ndenge formule unitaire eutaka na mituya, etape na etape, lokola lokasa ya mosala",
+    "showQr": "Nyata code QR mpo na kofungola recette oyo",
+    "qrAlt": "Code QR mpo na kofungola {title}",
+    "copyMarkdown": "Kopia lokola Markdown",
+    "markdownCopied": "Ekopiami lokola Markdown."
   },
   "cost": {
     "heading": "Ntalo",
@@ -629,7 +634,8 @@
     "loi": "Perte au feu",
     "expansion": "Dilatation thermique, etangami",
     "expansionValue": "{value} ×10⁻⁶ na °C",
-    "expansionNote": "Dilatation ezali motuya ya koluka mpo na kokokanisa ba-émaux, kasi te motuya oyo emekami: kilo % ya oxyde mɔkɔ na mɔkɔ oyo etumbami ebɛtami na coefficient na yango, elongo na ba-coefficients ya Digitalfire (oyo Glazy esalelaka mpe, nsima ya West mpe Gerrow). Nzela nini ekendaka uta na émail mɔkɔ tee na mosusu ezali ya solo koleka boni."
+    "expansionNote": "Dilatation ezali motuya ya koluka mpo na kokokanisa ba-émaux, kasi te motuya oyo emekami: kilo % ya oxyde mɔkɔ na mɔkɔ oyo etumbami ebɛtami na coefficient na yango, elongo na ba-coefficients ya Digitalfire (oyo Glazy esalelaka mpe, nsima ya West mpe Gerrow). Nzela nini ekendaka uta na émail mɔkɔ tee na mosusu ezali ya solo koleka boni.",
+    "checksHeading": "Makambo ya kokɛngɛla"
   },
   "limits": {
     "heading": "Ba-ndelo",
@@ -995,7 +1001,10 @@
     "failed": "Recette ekokaki kofungwama sikoyo te. Meka lisusu.",
     "retry": "Meka lisusu",
     "about": "Glazecalc ezali etangeli ya émail ya ofele mpo na basali-mbɛki.",
-    "aboutLink": "Etali Glazecalc"
+    "aboutLink": "Etali Glazecalc",
+    "saveCopy": "Bomba kopi mɔkɔ na ba-recettes na ngai",
+    "savedCopy": "Ebombami na ba-recettes na yo.",
+    "batchPlaceholder": "ndakisa 1000"
   },
   "firing": {
     "heading": "Kotumba",

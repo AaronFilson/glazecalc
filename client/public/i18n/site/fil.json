@@ -40,7 +40,15 @@
     "umfGroups": "Pinatutunaw ng flux ang glaze, pinatitigas ng alumina ang tinunaw, at bumubuo ng salamin ang silica. Ang paghahambing sa tatlong grupong iyon ang nagpapaliwanag kung bakit makintab ang isang glaze at matte naman ang isa, o bakit tumutulo ang isa habang nananatili ang isa, at ipinapakita nito kung paano palitan ang materyal na hindi na ibinebenta.",
     "readAdvice": "Magbasa pa ng payo sa glaze",
     "closingHeading": "Handang gamitin kapag gusto.",
-    "closingText": "Subukan muna ang calculator, saka gumawa ng account para itago ang nagawa."
+    "closingText": "Subukan muna ang calculator, saka gumawa ng account para itago ang nagawa.",
+    "presetLeach": "Glaze na Leach 4321",
+    "presetLeachTitle": "Celadon na Leach 4321",
+    "presetCone6": "Malinaw sa cone 6",
+    "presetCone6Title": "Malinaw na glaze sa cone 6",
+    "presetCone6Caption": "Isang malinaw na stoneware glaze sa cone 6 na may boron flux, sa mga bahagi ayon sa timbang.",
+    "partsOf": "Mga bahagi ng {name}",
+    "pasteRecipe": "Mag-paste ng recipe",
+    "resetExample": "I-reset ang mga dami"
   },
   "about": {
     "title": "Tungkol sa Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Isulat ang payo.",
     "fetchFailed": "May error sa pagkuha ng impormasyon ng payo.",
     "saved": "Naidagdag sa mga talaan ng payo.",
-    "saveFailed": "May error sa pagpapadala ng impormasyon ng payo."
+    "saveFailed": "May error sa pagpapadala ng impormasyon ng payo.",
+    "filterLabel": "I-filter ang payo",
+    "defectsLink": "May nakikitang crazing, crawling, pinholing o shivering? Tingnan ang <basics>mga defect ng glaze sa Pag-glaze mula sa mga pangunahing batayan</basics> at <making>pagsubok sa Paano gumawa ng glaze</making>."
   },
   "assistants": {
     "title": "Gamitin ang Glazecalc mula sa AI assistant",

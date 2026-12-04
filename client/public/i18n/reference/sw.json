@@ -6,7 +6,9 @@
     "lead": "Malighafi {count} katika maktaba ya kawaida ya Glazecalc, kuanzia feldspar na udongo wa mfinyanzi hadi frit na vyanzo vya boroni, kila moja na uchambuzi wake wa oksidi na hatari zake.",
     "intro": "Kila kichocheo cha glaze katika Glazecalc kinaweza kutumia malighafi hizi. Kila ukurasa unatoa uchambuzi wa oksidi na mchango kwa fomula ya Seger (UMF) ambao Glazecalc inatumia, hatari kama maktaba inavyozirekodi, na mahali takwimu zinapotoka.",
     "careAbout": "Kabla ya kushika malighafi yoyote ya glaze, soma <mixing>Kuchanganya kwa usalama na hewa safi</mixing> na <home>Usiitie familia yako sumu</home>.",
-    "own": "Malighafi zako mwenyewe, zilizohifadhiwa katika akaunti yako, ziko kwenye <own>ukurasa wa Malighafi</own>. <cones>Jedwali la koni</cones> linaorodhesha joto la koni."
+    "own": "Malighafi zako mwenyewe, zilizohifadhiwa katika akaunti yako, ziko kwenye <own>ukurasa wa Malighafi</own>. <cones>Jedwali la koni</cones> linaorodhesha joto la koni.",
+    "filterLabel": "Chuja malighafi",
+    "filterPlaceholder": "Jina, kisawe au fomula"
   },
   "material": {
     "lead": "Malighafi ya kawaida katika maktaba ya Glazecalc: uchambuzi wake wa oksidi, mchango wake kwa UMF na hatari zake.",
@@ -47,7 +49,8 @@
     "useHeading": "Itumie katika kichocheo",
     "use": "Ongeza {name} kwenye kichocheo katika kikokotoo cha Glazecalc ili kuona inavyobadilisha fomula ya Seger ya glaze.",
     "useLink": "Fungua kikokotoo cha vichocheo",
-    "allLink": "Malighafi zote za kawaida"
+    "allLink": "Malighafi zote za kawaida",
+    "usedInFamous": "Inatumika katika glaze maarufu"
   },
   "cones": {
     "crumb": "Jedwali la koni",

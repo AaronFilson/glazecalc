@@ -41,13 +41,28 @@
   </section>
 
   <section class="panel example" aria-labelledby="example-title">
-    <h2 id="example-title">{{ t('site.landing.exampleHeading') }}</h2>
+    <div class="example-header">
+      <h2 id="example-title">{{ t('site.landing.exampleHeading') }}</h2>
+      <div class="btn-group btn-group-sm" role="group" [attr.aria-label]="t('site.landing.exampleHeading')">
+        @for (preset of presets; track preset.id) {
+          <button
+            type="button"
+            class="btn btn-light border"
+            [class.active]="presetId() === preset.id"
+            [attr.aria-pressed]="presetId() === preset.id"
+            (click)="selectPreset(preset.id)"
+          >
+            {{ t(preset.labelKey) }}
+          </button>
+        }
+      </div>
+    </div>
     <div class="example-grid">
       <div>
         <table class="example-recipe">
           <caption>
             {{
-              t('site.landing.exampleCaption')
+              t(activePreset().captionKey)
             }}
           </caption>
           <thead>
@@ -57,12 +72,23 @@
             </tr>
           </thead>
           <tbody>
-            @for (line of example; track line.material) {
+            @for (line of lines(); track line.material; let i = $index) {
               <tr>
                 <td>
                   <a [routerLink]="examplePaths[line.material]">{{ line.material }}</a>
                 </td>
-                <td>{{ line.amount | gcPlain }}</td>
+                <td>
+                  <input
+                    type="number"
+                    min="0"
+                    max="1000"
+                    step="1"
+                    class="form-control form-control-sm example-amount"
+                    [attr.aria-label]="t('site.landing.partsOf', { name: line.material })"
+                    [value]="line.amount"
+                    (input)="setAmount(i, $any($event.target).value)"
+                  />
+                </td>
               </tr>
             }
           </tbody>
@@ -70,8 +96,29 @@
       </div>
       <div class="unity-result">
         <h3>{{ t('site.landing.unityHeading') }}</h3>
-        <gc-unity-formula [analysis]="analysis" />
+        @if (analysis(); as current) {
+          <gc-unity-formula [analysis]="current" />
+          @if (current.groups; as groups) {
+            <p class="small muted example-cte mb-0" translate="no">
+              R₂O {{ groups.R2O | gcFixed: 2 }} : RO {{ groups.RO | gcFixed: 2 }}
+              @if (expansionValue() !== null) {
+                <span> · CTE {{ expansionValue() | gcFixed: 2 }}</span>
+              }
+            </p>
+          }
+        }
       </div>
+    </div>
+    <div class="example-actions">
+      <button type="button" class="btn btn-primary" [disabled]="starting()" (click)="openExample()">
+        {{ t('actions.openAndAdjust') }}
+      </button>
+      <button type="button" class="btn btn-light border" [disabled]="starting()" (click)="tryIt('/import')">
+        {{ t('site.landing.pasteRecipe') }}
+      </button>
+      <button type="button" class="btn btn-link btn-sm" (click)="resetExample()">
+        {{ t('site.landing.resetExample') }}
+      </button>
     </div>
     <p class="muted example-note">{{ t('site.landing.exampleNote') }}</p>
   </section>

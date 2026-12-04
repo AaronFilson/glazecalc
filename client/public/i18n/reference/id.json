@@ -6,7 +6,9 @@
     "lead": "{count} bahan dalam pustaka standar Glazecalc, dari feldspar dan tanah liat hingga frit dan sumber boron, masing-masing dengan analisis oksida dan bahayanya.",
     "intro": "Setiap resep di Glazecalc dapat memakai bahan standar ini. Tiap halaman memberikan analisis oksida dan kontribusi terhadap formula Seger yang dipakai Glazecalc, bahaya seperti yang dicatat pustaka, dan asal angkanya.",
     "careAbout": "Sebelum menangani bahan glasir apa pun, baca <mixing>Mencampur dengan aman dan ventilasi</mixing> dan <home>Jangan meracuni keluarga Anda</home>.",
-    "own": "Bahan Anda sendiri, yang tersimpan di akun Anda, ada di <own>halaman Bahan</own>. <cones>Tabel kerucut</cones> mencantumkan suhu kerucut."
+    "own": "Bahan Anda sendiri, yang tersimpan di akun Anda, ada di <own>halaman Bahan</own>. <cones>Tabel kerucut</cones> mencantumkan suhu kerucut.",
+    "filterLabel": "Filter bahan",
+    "filterPlaceholder": "Nama, sinonim atau rumus"
   },
   "material": {
     "lead": "Bahan standar di pustaka Glazecalc: analisis oksida, kontribusi terhadap formula Seger, dan bahayanya.",
@@ -47,7 +49,8 @@
     "useHeading": "Pakai dalam resep",
     "use": "Tambahkan {name} ke resep di kalkulator Glazecalc untuk melihat pengaruhnya pada formula Seger sebuah glasir.",
     "useLink": "Buka kalkulator resep",
-    "allLink": "Semua bahan standar"
+    "allLink": "Semua bahan standar",
+    "usedInFamous": "Dipakai dalam glasir terkenal"
   },
   "cones": {
     "crumb": "Tabel kerucut",

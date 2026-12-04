@@ -9,6 +9,12 @@
   [lead]="show(guide().lead)"
   [attr.lang]="guide().language ?? textLanguage()"
 />
+<p class="small muted">
+  <a routerLink="/about">Aaron Filson</a>
+  @if (lastUpdated(); as updated) {
+    <span> · {{ updated }}</span>
+  }
+</p>
 <gc-guide-contents [sections]="contents()" />
 <ng-content />
 <div class="guide" [attr.lang]="textLanguage()">
@@ -38,6 +44,17 @@
           </li>
         }
       </ul>
+      @if (commonMaterials().length) {
+        <p class="small mb-0">
+          <strong>{{ t('guides.related.materials.title') }}:</strong>
+          @for (item of commonMaterials(); track item.path; let last = $last) {
+            <a [routerLink]="item.path">{{ item.name }}</a>
+            @if (!last) {
+              <span> · </span>
+            }
+          }
+        </p>
+      }
     </nav>
   </ng-container>
 }

@@ -60,7 +60,8 @@
     "accountTitle": "W’akawnt ne nhyehyɛeɛ",
     "trash": "Bola so",
     "signOut": "Firi mu",
-    "createAccount": "Bue akawnt kwa"
+    "createAccount": "Bue akawnt kwa",
+    "tryCalculator": "Sɔ nkontabuo afidie hwɛ"
   },
   "trial": {
     "label": "Wo nsɔhwɛ",
@@ -73,7 +74,9 @@
     "discardFailed": "Antumi angu nsɔhwɛ no. Yɛsrɛ sɛ sɔ hwɛ bio."
   },
   "signedOut": {
-    "recipeLost": "Wofirii mu ansa na yɛresie nsakraeɛ a woyɛɛ wɔ “{title}” mu, enti ɛyeraeɛ."
+    "recipeLost": "Wofirii mu ansa na yɛresie nsakraeɛ a woyɛɛ wɔ “{title}” mu, enti ɛyeraeɛ.",
+    "recipeWaiting": "Wo nhyiamu no baa awieeɛ ansa na wɔresie “{title}”. San kɔ mu wɔ ha na fa san bra.",
+    "recipeRestored": "Wɔde nsakraeɛ a wɔansie wɔ “{title}” mu no asan aba."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Antumi amfa nneɛma a wowɔ wɔ wo nsa mu amma. Yɛsrɛ sɛ sɔ hwɛ bio.",
-    "saveFailed": "Antumi ansie nneɛma a wowɔ wɔ wo nsa mu. Yɛsrɛ sɛ sɔ hwɛ bio."
+    "saveFailed": "Antumi ansie nneɛma a wowɔ wɔ wo nsa mu. Yɛsrɛ sɛ sɔ hwɛ bio.",
+    "onHand": "Wɔ nsa mu",
+    "manageOnHand": "Kyea nneɛma a ɛwɔ nsa mu",
+    "savePool": "Sie sɛ me nneɛma a ɛwɔ me nsa mu",
+    "saved": "Wɔasie wɔ nneɛma a ɛwɔ wo nsa mu."
   },
   "notice": {
     "label": "Nkyerɛaseɛ yi ho nsɛm",
@@ -416,5 +423,8 @@
     "glassFormers": "Glass Formers - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Silica ne Alumina nkitahodie : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Bue na siesie wɔ nkontabuo afidie mu"
   }
 }

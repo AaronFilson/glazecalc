@@ -229,7 +229,14 @@ app.use((req, res, next) => {
     return res.redirect(301, req.path + '/' + queryOf(req));
   }
   const written = languages.canonicalLanguagePath(req.path);
-  if (written) return res.redirect(301, written + queryOf(req));
+  if (written) {
+    const writtenCode = languages.languageOfPath(written);
+    const singleHop =
+      writtenCode !== 'en' && written === languages.languagePrefix(writtenCode)
+        ? written + '/'
+        : (withoutSlash(written) ?? written);
+    return res.redirect(301, singleHop + queryOf(req));
+  }
   // A renamed standard material's old page, in any language, goes to its page now (lib/material-slug.js),
   // with a slash at the end or without.
   const prefix = languages.languagePrefix(code);

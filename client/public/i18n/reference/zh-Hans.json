@@ -6,7 +6,9 @@
     "lead": "Glazecalc 标准原料库中的 {count} 种原料，从长石、黏土到熔块和含硼原料，每种都附有氧化物组成和危害信息。",
     "intro": "Glazecalc 中的每个配方都可以使用这些原料。每个页面给出 Glazecalc 计算所依据的氧化物组成和对釉式的贡献量、原料库记录的危害信息，以及数据的来源。",
     "careAbout": "处理任何釉料之前，请先阅读<mixing>安全配料与通风</mixing>和<home>别让家人中毒</home>。",
-    "own": "您保存在账户中的自有原料在<own>原料页面</own>。测温锥温度见<cones>测温锥温度表</cones>。"
+    "own": "您保存在账户中的自有原料在<own>原料页面</own>。测温锥温度见<cones>测温锥温度表</cones>。",
+    "filterLabel": "筛选原料",
+    "filterPlaceholder": "名称、别名或化学式"
   },
   "material": {
     "lead": "Glazecalc 原料库中的标准原料：氧化物组成、对釉式的贡献量和危害信息。",
@@ -47,7 +49,8 @@
     "useHeading": "在配方中使用",
     "use": "把“{name}”加入 Glazecalc 计算器中的配方，即可看到它对釉的釉式有何影响。",
     "useLink": "打开配方计算器",
-    "allLink": "全部标准原料"
+    "allLink": "全部标准原料",
+    "usedInFamous": "用于名釉"
   },
   "cones": {
     "crumb": "测温锥温度表",

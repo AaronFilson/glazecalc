@@ -34,7 +34,7 @@ import pages from '../lib/pages.js';
 import pageDatesData from '../lib/page-dates.js';
 import languages from '../lib/regions/languages.js';
 
-const { dateKey, pageDates } = pageDatesData;
+const { dateKey, publishedDateKey, pageDates } = pageDatesData;
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'dist', 'glazecalc');
@@ -258,7 +258,8 @@ async function renderAll({ jobs, start, faces }) {
     default: bootstrap,
     renderApplication,
     READ_I18N_FILE,
-    PRERENDER_MODIFIED
+    PRERENDER_MODIFIED,
+    PRERENDER_PUBLISHED
   } = await import(pathToFileURL(BUNDLE).href);
   const dates = pageDates();
   // The translations and guides, read from the built files the server also sends.
@@ -277,13 +278,15 @@ async function renderAll({ jobs, start, faces }) {
   for (const { code, page, url } of jobs) {
     logged = [];
     const modified = dates[dateKey(code, page)] ?? null;
+    const published = dates[publishedDateKey(code, page)] ?? null;
     try {
       const rendered = await renderApplication(bootstrap, {
         document: start,
         url,
         platformProviders: [
           { provide: READ_I18N_FILE, useValue: readFileUnder },
-          { provide: PRERENDER_MODIFIED, useValue: () => modified }
+          { provide: PRERENDER_MODIFIED, useValue: () => modified },
+          { provide: PRERENDER_PUBLISHED, useValue: () => published }
         ]
       });
       const html = withFontPreloads(rendered, faces);

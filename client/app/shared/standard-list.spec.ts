@@ -170,4 +170,39 @@ describe('StandardList', () => {
     expect(text(fixture, 'tbody')).toContain('Hazards: Contains quartz.');
     expect(text(fixture, 'tbody')).toContain('No chemistry: left out of the unity formula');
   });
+
+  it('lets a signed-in potter load and toggle materials on hand directly from the standard list', async () => {
+    const { API, httpMock, settle } = await import('../testing/test-providers');
+    const { AuthService } = await import('../core/auth.service');
+    vi.spyOn(TestBed.inject(AuthService), 'hasSession').mockReturnValue(true);
+    const { fixture } = await create();
+    await settle(fixture);
+
+    const manageBtn = [...fixture.nativeElement.querySelectorAll('button')].find((b: HTMLButtonElement) =>
+      b.textContent?.includes('Mark materials on hand')
+    ) as HTMLButtonElement;
+    expect(manageBtn).not.toBeUndefined();
+    manageBtn.click();
+    httpMock()
+      .expectOne(API + '/shelf')
+      .flush({ shelf: ['Silica'] });
+    await settle(fixture);
+
+    const shelfBtns = [...fixture.nativeElement.querySelectorAll('.standard-shelf-btn')] as HTMLButtonElement[];
+    expect(shelfBtns.length).toBe(4);
+    // Toggle Custer Spar onto the shelf, then Silica off the shelf.
+    shelfBtns[0]!.click();
+    httpMock()
+      .expectOne({ method: 'PUT', url: API + '/shelf' })
+      .flush({ shelf: ['Silica', 'Custer Spar'] });
+    await settle(fixture);
+    expect(shelfBtns[0]!.getAttribute('aria-pressed')).toBe('true');
+
+    shelfBtns[2]!.click();
+    httpMock()
+      .expectOne({ method: 'PUT', url: API + '/shelf' })
+      .flush({ shelf: ['Custer Spar'] });
+    await settle(fixture);
+    expect(shelfBtns[2]!.getAttribute('aria-pressed')).toBe('false');
+  });
 });

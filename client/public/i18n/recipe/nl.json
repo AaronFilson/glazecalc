@@ -188,7 +188,8 @@
     "blendName": "Een menging maken van {title}",
     "share": "Delen",
     "shareName": "{title} delen",
-    "showWorking": "De berekening tonen"
+    "showWorking": "De berekening tonen",
+    "quickStart": "Probeer een voorbeeld:"
   },
   "analysis": {
     "oldCopy": "{name} is opgeslagen door een oudere versie van Glazecalc, zonder gloeiverlies, en wordt daarom weggelaten. Voeg de grondstof opnieuw aan het recept toe om die mee te tellen.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Standaard uit, zodat op een kaart die u aan iemand geeft geen prijzen staan. Gebruikt de prijzen die bij uw account zijn bewaard.",
     "cost": "Kosten van het mengsel {cost}: {perUnit} per {unit, select, lb {Engels pond} other {kilo}} droog glazuur, inclusief kleurstoffen en toevoegingen.",
     "costPartial": "Grondstoffen met een prijs kosten {cost}. Geen prijs voor {list}.",
-    "worked": "De berekening: hoe de Segerformule stap voor stap uit de hoeveelheden volgt, als werkblad"
+    "worked": "De berekening: hoe de Segerformule stap voor stap uit de hoeveelheden volgt, als werkblad",
+    "showQr": "QR-code afdrukken om dit recept te openen",
+    "qrAlt": "QR-code om “{title}” te openen",
+    "copyMarkdown": "Kopiëren als Markdown",
+    "markdownCopied": "Gekopieerd als Markdown."
   },
   "cost": {
     "heading": "Kosten",
@@ -629,7 +634,8 @@
     "loi": "Gloeiverlies",
     "expansion": "Thermische uitzetting, berekend",
     "expansionValue": "{value} ×10⁻⁶ per °C",
-    "expansionNote": "De uitzetting is een schatting om glazuren te vergelijken, geen gemeten waarde: het gewichtspercentage van elk gestookt oxide maal zijn coëfficiënt, met de coëfficiënten van Digitalfire (die ook Glazy gebruikt, naar West en Gerrow). Welke kant het opgaat van het ene glazuur naar het andere, is zekerder dan hoeveel."
+    "expansionNote": "De uitzetting is een schatting om glazuren te vergelijken, geen gemeten waarde: het gewichtspercentage van elk gestookt oxide maal zijn coëfficiënt, met de coëfficiënten van Digitalfire (die ook Glazy gebruikt, naar West en Gerrow). Welke kant het opgaat van het ene glazuur naar het andere, is zekerder dan hoeveel.",
+    "checksHeading": "Waar u op moet letten"
   },
   "limits": {
     "heading": "Limieten",
@@ -995,7 +1001,10 @@
     "failed": "Het recept kon nu niet worden geopend. Probeer het opnieuw.",
     "retry": "Opnieuw proberen",
     "about": "Glazecalc is een gratis glazuurcalculator voor pottenbakkers.",
-    "aboutLink": "Over Glazecalc"
+    "aboutLink": "Over Glazecalc",
+    "saveCopy": "Een kopie opslaan bij mijn recepten",
+    "savedCopy": "Opgeslagen bij uw recepten.",
+    "batchPlaceholder": "bijv. 1000"
   },
   "firing": {
     "heading": "Stook",

@@ -34,7 +34,9 @@
     "makingGuide": "Kaip pasigaminti glazūrą",
     "sourcesHeading": "Šaltiniai",
     "link": "Atidaryti",
-    "opened": "skaityta {date}"
+    "opened": "skaityta {date}",
+    "homeSafety": "Neapnuodykite savo šeimos",
+    "relatedHeading": "Susijusios garsios glazūros"
   },
   "local": {
     "heading": "Iš jūsų vietinių žaliavų",

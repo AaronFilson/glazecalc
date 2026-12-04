@@ -188,7 +188,8 @@
     "blendName": "Yenza ukuxuba ngeresiphi {title}",
     "share": "Yabelana",
     "shareName": "Yabelana ngeresiphi {title}",
-    "showWorking": "Bonisa indlela yokubala"
+    "showWorking": "Bonisa indlela yokubala",
+    "quickStart": "Zama isibonelo:"
   },
   "analysis": {
     "oldCopy": "Okokwakha {name} kwalondolozwa yinguqulo endala ye-Glazecalc, ngaphandle kwe-LOI yakho, ngakho kushiywe ngaphandle. Kwengeze futhi kuresiphi ukuze kubalwe.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Kuvaliwe ngokuzenzakalelayo, ukuze ithikithi elinikezwa omunye umuntu lingabonisi amanani. Kusebenzisa amanani agcinwe ne-akhawunti yakho.",
     "cost": "Izindleko ze-batch {cost}: {perUnit} nge-{unit, select, lb {phawundi} other {khilogremu}} ye-glaze eyomile, kufakwe okokufaka umbala nezithasiselo.",
     "costPartial": "Okokwakha okunamanani kubiza {cost}. Alikho inani lokokwakha {list}.",
-    "worked": "Indlela yokubala: ukuthi i-UMF ivela kanjani emananini, isinyathelo ngesinyathelo, njengeshidi lokusebenza"
+    "worked": "Indlela yokubala: ukuthi i-UMF ivela kanjani emananini, isinyathelo ngesinyathelo, njengeshidi lokusebenza",
+    "showQr": "Phrinta ikhodi ye-QR ukuze uvule le resiphi",
+    "qrAlt": "Ikhodi ye-QR yokuvula i-{title}",
+    "copyMarkdown": "Khophela njenge-Markdown",
+    "markdownCopied": "Kukhophelwe njenge-Markdown."
   },
   "cost": {
     "heading": "Izindleko",
@@ -629,7 +634,8 @@
     "loi": "I-loss on ignition",
     "expansion": "Ukunwebeka kokushisa, kubaliwe",
     "expansionValue": "{value} ×10⁻⁶ nge-°C",
-    "expansionNote": "Ukunwebeka kuyisilinganiso sokuqhathanisa ama-glaze, hhayi inani elikaliwe: iphesenti lesisindo le-oxide ngayinye eshisiwe liphindwe nge-coefficient yayo, ngama-coefficient e-Digitalfire (ne-Glazy iwasebenzisayo, kulandela u-West no-Gerrow). Ukuthi kuya ngakuphi ukusuka kwenye i-glaze kuya kwenye kuqinisekile kakhulu kunokuthi kangakanani."
+    "expansionNote": "Ukunwebeka kuyisilinganiso sokuqhathanisa ama-glaze, hhayi inani elikaliwe: iphesenti lesisindo le-oxide ngayinye eshisiwe liphindwe nge-coefficient yayo, ngama-coefficient e-Digitalfire (ne-Glazy iwasebenzisayo, kulandela u-West no-Gerrow). Ukuthi kuya ngakuphi ukusuka kwenye i-glaze kuya kwenye kuqinisekile kakhulu kunokuthi kangakanani.",
+    "checksHeading": "Okufanele ukuqaphele"
   },
   "limits": {
     "heading": "Imikhawulo",
@@ -995,7 +1001,10 @@
     "failed": "Iresiphi ayikwazanga ukuvulwa okwamanje. Sicela uzame futhi.",
     "retry": "Zama futhi",
     "about": "I-Glazecalc yisibali se-glaze samahhala sababumbi.",
-    "aboutLink": "Mayelana ne-Glazecalc"
+    "aboutLink": "Mayelana ne-Glazecalc",
+    "saveCopy": "Londoloza ikhophi kumaresiphi ami",
+    "savedCopy": "Kulondolozwe kumaresiphi akho.",
+    "batchPlaceholder": "isib. 1000"
   },
   "firing": {
     "heading": "Ukushisa",

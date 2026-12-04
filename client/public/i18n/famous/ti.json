@@ -34,7 +34,9 @@
     "makingGuide": "ግለይዝ ከመይ ከም ዝዳሎ",
     "sourcesHeading": "ምንጭታት",
     "link": "ክፈቱ",
-    "opened": "ዝተነብበሉ {date}"
+    "opened": "ዝተነብበሉ {date}",
+    "homeSafety": "ንስድራቤትኩም ኣይትስምሙ",
+    "relatedHeading": "ተዛመድቲ ፍሉጣት ግለይዛት"
   },
   "local": {
     "heading": "ብናይ ከባቢኹም ጥረ ነገራት",

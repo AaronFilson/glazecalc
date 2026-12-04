@@ -188,7 +188,8 @@
     "blendName": "Bëni një përzierje nga {title}",
     "share": "Ndani",
     "shareName": "Ndani {title}",
-    "showWorking": "Shfaqni llogaritjen"
+    "showWorking": "Shfaqni llogaritjen",
+    "quickStart": "Provoni një shembull:"
   },
   "analysis": {
     "oldCopy": "{name} u ruajt nga një version më i vjetër i Glazecalc, pa LOI e tij, kështu që lihet jashtë. Shtojeni përsëri në recetë për ta numëruar.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Joaktive si parazgjedhje, kështu që një biletë e dhënë dikujt nuk shfaq çmime. Përdor çmimet e ruajtura me llogarinë tuaj.",
     "cost": "Kostoja e përzierjes {cost}: {perUnit} për {unit, select, lb {paund} other {kilogram}} glazurë të thatë, me ngjyruesit dhe shtesat e përfshira.",
     "costPartial": "Materialet me çmim kushtojnë {cost}. Pa çmim për {list}.",
-    "worked": "Llogaritja: si vjen formula unitare nga sasitë, hap pas hapi, si fletë pune"
+    "worked": "Llogaritja: si vjen formula unitare nga sasitë, hap pas hapi, si fletë pune",
+    "showQr": "Printoni kodin QR për të hapur këtë recetë",
+    "qrAlt": "Kod QR për të hapur recetën {title}",
+    "copyMarkdown": "Kopjoni si Markdown",
+    "markdownCopied": "U kopjua si Markdown."
   },
   "cost": {
     "heading": "Kostoja",
@@ -629,7 +634,8 @@
     "loi": "Humbja në pjekje",
     "expansion": "Zgjerimi termik, i llogaritur",
     "expansionValue": "{value} ×10⁻⁶ për °C",
-    "expansionNote": "Zgjerimi është një vlerësim për krahasimin e glazurave, jo një vlerë e matur: përqindja në peshë e secilit oksid të pjekur shumëzuar me koeficientin e tij, me koeficientët e Digitalfire (që i përdor edhe Glazy, sipas West dhe Gerrow). Drejtimi nga lëviz nga një glazurë te tjetra është më i sigurt se sa vlera e saktë."
+    "expansionNote": "Zgjerimi është një vlerësim për krahasimin e glazurave, jo një vlerë e matur: përqindja në peshë e secilit oksid të pjekur shumëzuar me koeficientin e tij, me koeficientët e Digitalfire (që i përdor edhe Glazy, sipas West dhe Gerrow). Drejtimi nga lëviz nga një glazurë te tjetra është më i sigurt se sa vlera e saktë.",
+    "checksHeading": "Çfarë të vëzhgoni"
   },
   "limits": {
     "heading": "Kufijtë",
@@ -995,7 +1001,10 @@
     "failed": "Receta nuk mund të hapej tani. Ju lutemi provoni përsëri.",
     "retry": "Provoni përsëri",
     "about": "Glazecalc është një llogaritës falas glazurash për qeramistët.",
-    "aboutLink": "Rreth Glazecalc"
+    "aboutLink": "Rreth Glazecalc",
+    "saveCopy": "Ruani një kopje te recetat e mia",
+    "savedCopy": "U ruajt te recetat tuaja.",
+    "batchPlaceholder": "p.sh. 1000"
   },
   "firing": {
     "heading": "Pjekja",

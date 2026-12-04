@@ -52,12 +52,14 @@ describe('static pages', () => {
       '/recipe#saved-recipes',
       '/import',
       '/blends',
+      '/solve',
       '/material',
       '/additive',
       '/firing',
       '/notes',
       '/advice',
       '/guides',
+      '/assistants',
       '/trash',
       '/account'
     ]);
@@ -234,7 +236,9 @@ describe('LandingPage', () => {
     const { fixture } = await create(LandingPage);
     expect(fixture.nativeElement.querySelectorAll('h1').length).toBe(1);
     const rows = [...fixture.nativeElement.querySelectorAll('.example-recipe tbody tr')].map((tr: Element) =>
-      [...tr.querySelectorAll('td')].map((td) => td.textContent?.trim())
+      [...tr.querySelectorAll('td')].map(
+        (td) => (td.querySelector('input') as HTMLInputElement | null)?.value ?? td.textContent?.trim()
+      )
     );
     expect(rows).toEqual([
       ['Potash Feldspar (theoretical)', '40'],
@@ -463,7 +467,7 @@ describe('App', () => {
       .flush({ msg: 'Signed out' });
     await fixture.whenStable();
     expect(TestBed.inject(AuthService).hasSession()).toBe(false);
-    expect(navLinks(fixture)).toEqual(['Guides', 'Advice', 'About']);
+    expect(navLinks(fixture)).toEqual(['Materials', 'Famous glazes', 'Cone chart', 'Guides', 'Advice', 'About']);
     expect(navigate).toHaveBeenCalledWith('/signin', { onSameUrlNavigation: 'reload' });
     expect(fixture.nativeElement.querySelector('.nav-account a[href="/signin"]')).not.toBeNull();
 

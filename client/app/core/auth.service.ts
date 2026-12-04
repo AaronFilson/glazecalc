@@ -25,6 +25,7 @@ import type {
 import { codedMessage } from '../i18n/coded';
 import { API_BASE } from './api-base';
 import { FIRST_RENDER } from './first-render';
+import { PendingRecipeService } from './pending-recipe.service';
 
 const SESSION_KEY = 'session';
 const TRIAL_KEY = 'trial';
@@ -167,6 +168,7 @@ export class AuthService {
   private readonly http = inject(HttpClient);
   private readonly apiBase = inject(API_BASE);
   private readonly firstRender = inject(FIRST_RENDER);
+  private readonly pendingRecipe = inject(PendingRecipeService);
 
   // The note is read at once, so guards and the API calls know; only what the page shows waits (shown*).
   private readonly session = signal<SessionKind | null>(readStoredSession());
@@ -647,6 +649,7 @@ export class AuthService {
   }
 
   private signedInAs(email: string): void {
+    this.pendingRecipe.verifyOwner(email);
     this.setSession('account');
     this.email.set(email);
     this.setTrial(null);

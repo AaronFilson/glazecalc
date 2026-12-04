@@ -6,7 +6,9 @@
     "lead": "I {count} materiali dell’elenco standard di Glazecalc, dai feldspati e dalle argille alle fritte e alle fonti di boro, ciascuno con la sua analisi degli ossidi e i suoi pericoli.",
     "intro": "Ogni ricetta in Glazecalc può usare questi materiali. Ogni pagina riporta l’analisi degli ossidi e il contributo alla formula di Seger da cui parte Glazecalc, i pericoli come li registra l’elenco e l’origine dei valori.",
     "careAbout": "Prima di maneggiare qualsiasi materiale per smalti, leggere <mixing>Miscelazione sicura e ventilazione</mixing> e <home>Non avvelenare la propria famiglia</home>.",
-    "own": "I materiali personali, salvati nell’account, sono nella <own>pagina Materiali</own>. La <cones>tabella dei coni</cones> riporta le temperature dei coni."
+    "own": "I materiali personali, salvati nell’account, sono nella <own>pagina Materiali</own>. La <cones>tabella dei coni</cones> riporta le temperature dei coni.",
+    "filterLabel": "Filtra i materiali",
+    "filterPlaceholder": "Nome, sinonimo o formula"
   },
   "material": {
     "lead": "Un materiale standard dell’elenco di Glazecalc: analisi degli ossidi, contributo alla formula di Seger e pericoli.",
@@ -47,7 +49,8 @@
     "useHeading": "Usarlo in una ricetta",
     "use": "Aggiungere {name} a una ricetta nel calcolatore di Glazecalc per vedere che effetto ha sulla formula di Seger di uno smalto.",
     "useLink": "Aprire il calcolatore di ricette",
-    "allLink": "Tutti i materiali standard"
+    "allLink": "Tutti i materiali standard",
+    "usedInFamous": "Usato in smalti famosi"
   },
   "cones": {
     "crumb": "Tabella dei coni",

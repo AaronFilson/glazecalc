@@ -40,7 +40,15 @@
     "umfGroups": "Flussmittel bringen die Glasur zum Schmelzen, Tonerde macht die Schmelze zäher, und Kieselsäure bildet das Glas. Der Vergleich dieser drei Gruppen erklärt, warum eine Glasur glänzend und eine andere matt ist oder warum eine abläuft, während eine andere stehen bleibt, und er zeigt, wie sich ein Rohstoff ersetzen lässt, der nicht mehr verkauft wird.",
     "readAdvice": "Weitere Glasurtipps lesen",
     "closingHeading": "Legen Sie los, wann Sie möchten.",
-    "closingText": "Probieren Sie den Rechner jetzt aus und erstellen Sie dann ein Konto, um zu behalten, was Sie gemacht haben."
+    "closingText": "Probieren Sie den Rechner jetzt aus und erstellen Sie dann ein Konto, um zu behalten, was Sie gemacht haben.",
+    "presetLeach": "Leach 4321 (Seladon)",
+    "presetLeachTitle": "Leach-4321-Seladon",
+    "presetCone6": "Kegel 6 Transparent",
+    "presetCone6Title": "Kegel 6 Transparent",
+    "presetCone6Caption": "Eine mit Bor geschmolzene transparente Steinzeugglasur für Kegel 6, in Gewichtsteilen.",
+    "partsOf": "Teile von {name}",
+    "pasteRecipe": "Rezept einfügen",
+    "resetExample": "Mengen zurücksetzen"
   },
   "about": {
     "title": "Über Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Schreiben Sie den Tipp.",
     "fetchFailed": "Beim Abrufen der Tipps ist ein Fehler aufgetreten.",
     "saved": "Tipp erfolgreich hinzugefügt.",
-    "saveFailed": "Beim Senden des Tipps ist ein Fehler aufgetreten."
+    "saveFailed": "Beim Senden des Tipps ist ein Fehler aufgetreten.",
+    "filterLabel": "Tipps filtern",
+    "defectsLink": "Haarrisse, Abrollen, Nadelstiche oder Abplatzen? Siehe <basics>Glasurfehler in Glasieren von Grund auf</basics> und <making>Proben in Eine Glasur ansetzen</making>."
   },
   "assistants": {
     "title": "Glazecalc mit Ihrem KI-Assistenten nutzen",

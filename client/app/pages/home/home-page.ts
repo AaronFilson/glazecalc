@@ -26,6 +26,11 @@ const SECTIONS: { path: string; fragment?: string; title: string; text: string }
     text: marker('notebook.home.sections.blends.text')
   },
   {
+    path: '/solve',
+    title: marker('notebook.home.sections.solve.title'),
+    text: marker('notebook.home.sections.solve.text')
+  },
+  {
     path: '/material',
     title: marker('notebook.home.sections.material.title'),
     text: marker('notebook.home.sections.material.text')
@@ -54,6 +59,11 @@ const SECTIONS: { path: string; fragment?: string; title: string; text: string }
     path: '/guides',
     title: marker('notebook.home.sections.guides.title'),
     text: marker('notebook.home.sections.guides.text')
+  },
+  {
+    path: '/assistants',
+    title: marker('notebook.home.sections.assistants.title'),
+    text: marker('notebook.home.sections.assistants.text')
   },
   {
     path: '/trash',

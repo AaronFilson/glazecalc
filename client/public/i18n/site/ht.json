@@ -40,7 +40,15 @@
     "umfGroups": "Fondan yo fè emay la fonn, alimin nan fè emay fonn nan vin pi rèd, epi silis la fòme vè a. Konpare twa gwoup sa yo eksplike poukisa yon emay briyan ak yon lòt mat, oswa poukisa youn koule pandan yon lòt rete an plas, epi li montre kijan pou ranplase yon materyèl ki pa vann ankò.",
     "readAdvice": "Li plis konsèy sou emay",
     "closingHeading": "Pare lè ou pare.",
-    "closingText": "Eseye kalkilatè a kounye a, epi kreye yon kont pou kenbe sa ou te fè."
+    "closingText": "Eseye kalkilatè a kounye a, epi kreye yon kont pou kenbe sa ou te fè.",
+    "presetLeach": "Emay Leach 4321",
+    "presetLeachTitle": "Seladon Leach 4321",
+    "presetCone6": "Emay klè kòn 6",
+    "presetCone6Title": "Emay klè kòn 6",
+    "presetCone6Caption": "Yon emay grè klè nan kòn 6 ki fonn ak bò, an pati pa pwa.",
+    "partsOf": "Pati nan {name}",
+    "pasteRecipe": "Kole yon resèt",
+    "resetExample": "Reyinisyalize kantite yo"
   },
   "about": {
     "title": "Sou Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Ekri konsèy la.",
     "fetchFailed": "Te gen yon erè pou jwenn enfòmasyon konsèy yo.",
     "saved": "Siksè nan ajoute nan dosye konsèy yo.",
-    "saveFailed": "Te gen yon erè nan voye enfòmasyon konsèy yo."
+    "saveFailed": "Te gen yon erè nan voye enfòmasyon konsèy yo.",
+    "filterLabel": "Filtre konsèy yo",
+    "defectsLink": "Ou wè fann fen, retresi an boul, ti twou zegwi oswa ekale sou bò? Gade <basics>defo emay nan Prensip debaz emay seramik</basics> ak <making>tès nan Kijan pou fè yon emay</making>."
   },
   "assistants": {
     "title": "Sèvi ak Glazecalc nan asistan IA ou",

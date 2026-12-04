@@ -60,7 +60,8 @@
     "accountTitle": "Kont ou ak paramèt",
     "trash": "Kòbèy",
     "signOut": "Dekonekte",
-    "createAccount": "Kreye yon kont gratis"
+    "createAccount": "Kreye yon kont gratis",
+    "tryCalculator": "Eseye kalkilatè a"
   },
   "trial": {
     "label": "Esè ou",
@@ -73,7 +74,9 @@
     "discardFailed": "Pa t kapab jete esè a. Tanpri eseye ankò."
   },
   "signedOut": {
-    "recipeLost": "Ou te dekonekte anvan chanjman ou yo sou \"{title}\" te anrejistre, kidonk yo te pèdi."
+    "recipeLost": "Ou te dekonekte anvan chanjman ou yo sou \"{title}\" te anrejistre, kidonk yo te pèdi.",
+    "recipeWaiting": "Sesyon ou te fini anvan \"{title}\" te anrejistre. Konekte ankò isit la pou retabli li.",
+    "recipeRestored": "Chanjman ki pa t anrejistre sou \"{title}\" yo retabli."
   },
   "footer": {
     "site": "Sit",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Materyèl ou genyen sou lamen yo pa t kapab chaje. Tanpri eseye ankò.",
-    "saveFailed": "Materyèl ou genyen sou lamen yo pa t kapab anrejistre. Tanpri eseye ankò."
+    "saveFailed": "Materyèl ou genyen sou lamen yo pa t kapab anrejistre. Tanpri eseye ankò.",
+    "onHand": "Sou lamen",
+    "manageOnHand": "Make materyèl sou lamen yo",
+    "savePool": "Anrejistre kòm materyèl mwen genyen sou lamen",
+    "saved": "Anrejistre nan materyèl ou genyen sou lamen yo."
   },
   "notice": {
     "label": "Sou tradiksyon sa a",
@@ -416,5 +423,8 @@
     "glassFormers": "Fòmatè vè - RO₂",
     "wildcards": "Lòt oksid",
     "ratio": "Rapò silis sou alimin : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Ouvri epi ajiste nan kalkilatè a"
   }
 }

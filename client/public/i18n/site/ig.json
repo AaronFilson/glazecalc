@@ -40,7 +40,15 @@
     "umfGroups": "Flux na-eme ka glaze gbazee, alumina na-eme ka ihe gbazere sie ike, silica na-emekwa iko. Ịtụnyere otu atọ ndị ahụ na-akọwa ihe kpatara otu glaze ji na-egbuke egbuke ebe nke ọzọ anaghị egbuke (matte), ma ọ bụ ihe kpatara otu ji agba ọsọ ebe nke ọzọ na-anọ otu ebe, ọ na-egosikwa otu esi anọchi ihe a na-adịghịzi ere.",
     "readAdvice": "Gụọ ndụmọdụ glaze ndị ọzọ",
     "closingHeading": "Njikere mgbe ọ bụla ị dị njikere.",
-    "closingText": "Nwaa ihe ngụkọ ugbu a, wee mepụta akaụntụ iji debe ihe i mere."
+    "closingText": "Nwaa ihe ngụkọ ugbu a, wee mepụta akaụntụ iji debe ihe i mere.",
+    "presetLeach": "Glaze Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Cone 6 doro anya",
+    "presetCone6Title": "Cone 6 doro anya",
+    "presetCone6Caption": "Glaze stoneware doro anya nke cone 6 e ji boron mee flux ya, n’akụkụ site n’ibu.",
+    "partsOf": "Akụkụ nke {name}",
+    "pasteRecipe": "Mado otu usoro",
+    "resetExample": "Tọgharịa ọnụọgụ"
   },
   "about": {
     "title": "Banyere Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Dee ndụmọdụ ahụ.",
     "fetchFailed": "Njehie mere n'iweta ozi ndụmọdụ ahụ.",
     "saved": "Agbakwunyela ya na ndekọ ndụmọdụ.",
-    "saveFailed": "Njehie mere n'iziga ozi ndụmọdụ ahụ."
+    "saveFailed": "Njehie mere n'iziga ozi ndụmọdụ ahụ.",
+    "filterLabel": "Nyochaa ndụmọdụ",
+    "defectsLink": "Ị na-ahụ crazing, crawling, pinholing ma ọ bụ shivering? Lee <basics>ntụpọ glaze na Ntọala glaze</basics> na <making>nnwale na Otu esi eme glaze</making>."
   },
   "assistants": {
     "title": "Jiri Glazecalc site na onye inyeaka AI gị",

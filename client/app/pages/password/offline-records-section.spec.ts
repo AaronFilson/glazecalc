@@ -76,7 +76,8 @@ async function turnOn(made: Awaited<ReturnType<typeof create>>): Promise<void> {
     sessionEndsAt: new Date(Date.now() + 7 * DAY).toISOString()
   });
   const records = TestBed.inject(OfflineRecords);
-  for (const key of RECORD_KEYS) await answerNext(records.addressOf(key), key === 'prices' ? { prices: [] } : []);
+  for (const key of RECORD_KEYS)
+    await answerNext(records.addressOf(key), key === 'prices' ? { prices: [] } : key === 'shelf' ? { shelf: [] } : []);
   await waitFor(async () => {
     await settle(made.fixture);
     expect(made.keep()?.disabled).toBe(false);
@@ -152,7 +153,11 @@ describe('OfflineRecordsSection', () => {
     expect(made.box()!.disabled).toBe(true);
     await answerNext(API + '/verify', { id: 'u1', email: 'a@b.c' });
     const records = TestBed.inject(OfflineRecords);
-    for (const key of RECORD_KEYS) await answerNext(records.addressOf(key), key === 'prices' ? { prices: [] } : []);
+    for (const key of RECORD_KEYS)
+      await answerNext(
+        records.addressOf(key),
+        key === 'prices' ? { prices: [] } : key === 'shelf' ? { shelf: [] } : []
+      );
     await waitFor(async () => {
       await settle(made.fixture);
       expect(made.box()!.disabled).toBe(false);

@@ -6,7 +6,9 @@
     "lead": "{count} materialet në bibliotekën standarde të Glazecalc, nga feldspatet dhe argjilat te fritat dhe burimet e borit, secili me analizën e tij të oksideve dhe rreziqet e tij.",
     "intro": "Çdo recetë në Glazecalc mund t’i përdorë këto materiale. Secila faqe jep analizën e oksideve dhe kontributin në formulën unitare nga të cilat punon Glazecalc, rreziqet ashtu siç i regjistron biblioteka dhe nga vijnë shifrat.",
     "careAbout": "Para se të prekni ndonjë material glazuror, lexoni <mixing>Përzierja e sigurt dhe ajrosja</mixing> dhe <home>Mos helmoni familjen tuaj</home>.",
-    "own": "Materialet tuaja, të ruajtura në llogarinë tuaj, janë në <own>faqen Materiale</own>. <cones>Tabela e koneve</cones> rendit temperaturat e koneve."
+    "own": "Materialet tuaja, të ruajtura në llogarinë tuaj, janë në <own>faqen Materiale</own>. <cones>Tabela e koneve</cones> rendit temperaturat e koneve.",
+    "filterLabel": "Filtroni materialet",
+    "filterPlaceholder": "Emër, sinonim ose formulë"
   },
   "material": {
     "lead": "Një material standard në bibliotekën e Glazecalc: analiza e oksideve, kontributi në formulën unitare dhe rreziqet e tij.",
@@ -47,7 +49,8 @@
     "useHeading": "Përdoreni në një recetë",
     "use": "Shtoni {name} në një recetë në llogaritësin Glazecalc për të parë çfarë i bën formulës unitare të një glazure.",
     "useLink": "Hapni llogaritësin e recetave",
-    "allLink": "Të gjitha materialet standarde"
+    "allLink": "Të gjitha materialet standarde",
+    "usedInFamous": "Përdoret në glazura të njohura"
   },
   "cones": {
     "crumb": "Tabela e koneve",

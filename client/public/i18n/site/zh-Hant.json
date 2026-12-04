@@ -40,7 +40,15 @@
     "umfGroups": "助熔劑使釉熔化，氧化鋁使熔融的釉變稠，二氧化矽形成玻璃。比較這三組，就能明白為什麼有的釉光亮、有的霧面，為什麼有的會流釉、有的不會，也能知道如何替換已不再販售的原料。",
     "readAdvice": "閱讀更多釉藥建議",
     "closingHeading": "準備好了就開始吧",
-    "closingText": "現在就試用計算工具，再建立帳戶保留您建立的內容。"
+    "closingText": "現在就試用計算工具，再建立帳戶保留您建立的內容。",
+    "presetLeach": "Leach 4321 青瓷",
+    "presetLeachTitle": "Leach 4321 青瓷釉",
+    "presetCone6": "Orton 6 號錐透明釉",
+    "presetCone6Title": "Orton 6 號測溫錐透明釉",
+    "presetCone6Caption": "一種以硼助熔的 Orton 6 號測溫錐透明炻器釉，以重量份表示。",
+    "partsOf": "「{name}」的份數",
+    "pasteRecipe": "貼上釉方",
+    "resetExample": "重設用量"
   },
   "about": {
     "title": "關於 Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "請輸入建議內容。",
     "fetchFailed": "取得建議資訊時發生錯誤。",
     "saved": "已成功加入建議紀錄。",
-    "saveFailed": "送出建議資訊時發生錯誤。"
+    "saveFailed": "送出建議資訊時發生錯誤。",
+    "filterLabel": "篩選建議",
+    "defectsLink": "出現開片、縮釉、針孔或跳釉了嗎？請見<basics>《從基本原理認識釉藥》中的釉面缺陷</basics>與<making>《如何調配釉藥》中的測試</making>。"
   },
   "assistants": {
     "title": "在 AI 助理中使用 Glazecalc",

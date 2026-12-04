@@ -188,7 +188,8 @@
     "blendName": "{title} 레시피로 블렌드 만들기",
     "share": "공유",
     "shareName": "{title} 레시피 공유",
-    "showWorking": "계산 과정 보기"
+    "showWorking": "계산 과정 보기",
+    "quickStart": "예시 해 보기:"
   },
   "analysis": {
     "oldCopy": "{name} 원료는 이전 버전의 Glazecalc에서 LOI 없이 저장되어 계산에서 제외했습니다. 계산에 넣으려면 레시피에 다시 추가하세요.",
@@ -340,7 +341,11 @@
     "showCostHelp": "기본값은 꺼짐이므로 다른 사람에게 건네는 배합표에는 가격이 나타나지 않습니다. 계정에 저장한 가격을 씁니다.",
     "cost": "배합 비용 {cost}: 발색제와 첨가제를 포함해 마른 유약 {unit, select, lb {파운드} other {킬로그램}}당 {perUnit}.",
     "costPartial": "가격이 있는 원료의 비용은 {cost}입니다. {list}의 가격은 없습니다.",
-    "worked": "계산 과정: 제게르식이 양에서 어떻게 나오는지, 작업 시트로 단계별로 보여 줍니다"
+    "worked": "계산 과정: 제게르식이 양에서 어떻게 나오는지, 작업 시트로 단계별로 보여 줍니다",
+    "showQr": "이 레시피를 여는 QR 코드 인쇄",
+    "qrAlt": "{title} 레시피를 여는 QR 코드",
+    "copyMarkdown": "Markdown으로 복사",
+    "markdownCopied": "Markdown으로 복사했습니다."
   },
   "cost": {
     "heading": "비용",
@@ -629,7 +634,8 @@
     "loi": "강열감량",
     "expansion": "열팽창 계수, 계산값",
     "expansionValue": "{value} ×10⁻⁶/°C",
-    "expansionNote": "열팽창 계수는 유약을 서로 비교하기 위한 추정값이며 측정값이 아닙니다. 소성 후 각 산화물의 무게 %에 그 계수를 곱한 값이며, Digitalfire의 계수를 씁니다(Glazy도 West와 Gerrow를 따라 같은 계수를 씁니다). 유약마다 값이 어느 쪽으로 움직이는지는 얼마나 움직이는지보다 더 확실합니다."
+    "expansionNote": "열팽창 계수는 유약을 서로 비교하기 위한 추정값이며 측정값이 아닙니다. 소성 후 각 산화물의 무게 %에 그 계수를 곱한 값이며, Digitalfire의 계수를 씁니다(Glazy도 West와 Gerrow를 따라 같은 계수를 씁니다). 유약마다 값이 어느 쪽으로 움직이는지는 얼마나 움직이는지보다 더 확실합니다.",
+    "checksHeading": "주의할 점"
   },
   "limits": {
     "heading": "한도",
@@ -995,7 +1001,10 @@
     "failed": "지금은 레시피를 열 수 없습니다. 다시 시도하세요.",
     "retry": "다시 시도",
     "about": "Glazecalc는 도예가를 위한 무료 유약 계산기입니다.",
-    "aboutLink": "Glazecalc 소개"
+    "aboutLink": "Glazecalc 소개",
+    "saveCopy": "내 레시피에 사본 저장",
+    "savedCopy": "내 레시피에 저장했습니다.",
+    "batchPlaceholder": "예: 1000"
   },
   "firing": {
     "heading": "소성",

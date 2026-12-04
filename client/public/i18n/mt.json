@@ -60,7 +60,8 @@
     "accountTitle": "Il-kont u s-settings",
     "trash": "Barmil",
     "signOut": "Oħroġ",
-    "createAccount": "Oħloq kont b’xejn"
+    "createAccount": "Oħloq kont b’xejn",
+    "tryCalculator": "Ipprova l-kalkulatur"
   },
   "trial": {
     "label": "Il-prova tiegħek",
@@ -73,7 +74,9 @@
     "discardFailed": "Ma rnexxilniex inwarrbu l-prova. Erġa’ pprova."
   },
   "signedOut": {
-    "recipeLost": "Is-sessjoni tiegħek ingħalqet qabel ma ġew issejvjati l-bidliet tiegħek fir-riċetta “{title}”, għalhekk intilfu."
+    "recipeLost": "Is-sessjoni tiegħek ingħalqet qabel ma ġew issejvjati l-bidliet tiegħek fir-riċetta “{title}”, għalhekk intilfu.",
+    "recipeWaiting": "Is-sessjoni tiegħek intemmet qabel ma ġiet issejvjata “{title}”. Erġa’ idħol hawn biex iġġibha lura.",
+    "recipeRestored": "Ġibna lura l-bidliet mhux issejvjati tiegħek f’“{title}”."
   },
   "footer": {
     "site": "Is-sit",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Ma rnexxilniex inġibu l-materjali li għandek. Erġa’ pprova.",
-    "saveFailed": "Ma rnexxilniex nissejvjaw il-materjali li għandek. Erġa’ pprova."
+    "saveFailed": "Ma rnexxilniex nissejvjaw il-materjali li għandek. Erġa’ pprova.",
+    "onHand": "Fil-ħażna",
+    "manageOnHand": "Immarka l-materjali li għandek",
+    "savePool": "Issejvja bħala l-materjali li għandi",
+    "saved": "Issejvjat fil-materjali li għandek."
   },
   "notice": {
     "label": "Dwar din it-traduzzjoni",
@@ -416,5 +423,8 @@
     "glassFormers": "Formaturi tal-ħġieġ – RO₂",
     "wildcards": "Ossidi oħra",
     "ratio": "Proporzjon bejn is-silika u l-alumina: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Iftaħ u aġġusta fil-kalkulatur"
   }
 }

@@ -6,7 +6,9 @@
     "lead": "Glazecalcpa estándar qillqa wasinpi kaq {count} material, feldespatokunamanta mitukunamanta qallarispa fritakunakama, boro fuentekunakama ima, sapankan óxido análisisniyuq, peligronkunayuq ima.",
     "intro": "Glazecalcpi sapa esmalte ruranam kay materialkunata apaykachanman. Sapa p''anqam qun óxido análisista, Glazecalcpa llamk''anan fórmula unitariaman yapayninta, peligrokunata qillqa wasipa qillqasqan hina, yupaykuna maymanta hamusqantapas.",
     "careAbout": "Mayqin esmalte materialtapas manaraq hap''ispa, <mixing>Mana manchakuspa chaqruy, wayra puriynin</mixing>, <home>Ama ayllu-masiykita miyuwan wañuchiychu</home> ima qillqakunata ñawinchay.",
-    "own": "Cuentaykipi waqaychasqa kikiykipa materialniykikunaqa <own>Materialkuna p''anqapim</own> kachkan. <cones>Cono tablaqa</cones> conokunapa temperaturanta listan."
+    "own": "Cuentaykipi waqaychasqa kikiykipa materialniykikunaqa <own>Materialkuna p''anqapim</own> kachkan. <cones>Cono tablaqa</cones> conokunapa temperaturanta listan.",
+    "filterLabel": "Materialkunata filtray",
+    "filterPlaceholder": "Suti, huk sutin utaq fórmula"
   },
   "material": {
     "lead": "Glazecalcpa qillqa wasinpi estándar material: óxido análisisnin, fórmula unitariaman yapaynin, peligronkuna ima.",
@@ -47,7 +49,8 @@
     "useHeading": "Esmalte ruranapi apaykachay",
     "use": "Material {name} sutiyuqta Glazecalc calculadorapi huk esmalte ruranaman yapay, esmaltepa fórmula unitarianta imayna cambiachisqanta rikunaykipaq.",
     "useLink": "Esmalte rurana calculadorata kichay",
-    "allLink": "Tukuy estándar materialkuna"
+    "allLink": "Tukuy estándar materialkuna",
+    "usedInFamous": "Riqsisqa esmaltekunapi llamk’achisqa"
   },
   "cones": {
     "crumb": "Cono tabla",

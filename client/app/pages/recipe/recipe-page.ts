@@ -448,19 +448,30 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
     focusTitle: () => this.focusTitle()
   });
 
+  private lastSignedInEmail: string | null = null;
+
   constructor() {
     // A new version waits for the changes not saved (core/update.service.ts), which a reload would lose.
     const updates = inject(UpdateService);
     effect(() => updates.holdWhile(this.unsaved()));
+    effect(() => {
+      const email = this.auth.email();
+      if (email) this.lastSignedInEmail = email;
+    });
     inject(DestroyRef).onDestroy(() => updates.holdWhile(false));
   }
 
   ngOnInit(): void {
     this.libraries.load();
     this.loadMyRecipes();
+    const wasRecovery = this.pendingRecipe.isRecovery();
+    const pendingAction = this.pendingRecipe.takeAction();
     const handed = this.pendingRecipe.take();
     if (handed) {
-      this.openHanded(handed);
+      this.openHanded(handed, wasRecovery);
+      if (pendingAction === 'shelf') {
+        afterNextRender(() => void this.swaps.matchShelf(), { injector: this.injector });
+      }
     } else {
       const params = this.route.snapshot?.queryParamMap;
       const firingParam = params?.get('firing');
@@ -471,6 +482,13 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
       if (coneParam && isCone('orton', coneParam)) {
         this.firedAt.set({ scale: 'orton', low: coneParam });
       }
+      const materialParam = params?.get('material');
+      const famousParam = params?.get('famous');
+      if (materialParam) {
+        void this.openMaterialParam(materialParam);
+      } else if (famousParam) {
+        void this.openFamousParam(famousParam);
+      }
       this.savedSnapshot.set(this.snapshot());
     }
   }
@@ -479,16 +497,124 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
    * A recipe made on another page (Solve for a target's "Open as a new recipe"),
    * opened here as a new recipe, not saved yet: leaving asks first, as for any change.
    */
-  private openHanded(recipe: Recipe): void {
+  private openHanded(recipe: Recipe, restored = false): void {
     this.reset();
     this.title.set(recipe.title);
     this.notes.set(firstOf(recipe.notes));
     this.lines.set(copy(recipe.materials ?? []));
     this.additiveLines.set(copy(recipe.additives ?? []));
+    this.includeAdditives.set(!!recipe.includeAdditives);
     this.firing.set(recipe.firing ?? '');
     this.setFiringFrom(recipe);
-    this.announcement.set(translate('recipe.page.handedOpened', { title: recipe.title }));
+    const title = recipe.title || translate('recipe.page.untitled');
+    if (restored) {
+      this.notices.success(translate('signedOut.recipeRestored', { title }), 'save');
+    }
+    this.announcement.set(translate('recipe.page.handedOpened', { title }));
     this.focusTitle();
+  }
+
+  private async openMaterialParam(slug: string): Promise<void> {
+    const { materialBySlug } = await import('../materials/standard-materials');
+    const found = materialBySlug(slug);
+    if (!found || this.lines().length) return;
+    this.openHanded({ title: found.name, materials: [{ ...found, amount: '' }] });
+  }
+
+  private async openFamousParam(slug: string): Promise<void> {
+    if (!/^[a-z0-9-]+$/.test(slug) || this.lines().length) return;
+    try {
+      const [
+        { HttpClient },
+        { firstValueFrom },
+        { glazeFiringBlock, localVersion, nativeRecipe, versionMaterials },
+        { nameIn },
+        { STANDARD_MATERIALS }
+      ] = await Promise.all([
+        import('@angular/common/http'),
+        import('rxjs'),
+        import('../famous-glazes/famous-glaze'),
+        import('../famous-glazes/famous-data'),
+        import('../materials/standard-materials')
+      ]);
+      const http = this.injector.get(HttpClient);
+      const lang = this.injector.get(TranslocoService).getActiveLang();
+      const glaze = await firstValueFrom(
+        http.get<import('../famous-glazes/famous-data').FamousGlaze>(`/i18n/famous-glazes/${lang}/${slug}.json`)
+      );
+      const title = nameIn(glaze, lang);
+      if (glaze.lead) {
+        const version = localVersion(glaze, '') ?? localVersion(glaze, 'US');
+        const materials = version ? versionMaterials(version, STANDARD_MATERIALS) : null;
+        if (version && materials) {
+          const { firedAt, firing } = glazeFiringBlock(glaze);
+          this.openHanded({
+            title: translate('famous.glaze.leadFreeTitle', { name: title }),
+            materials,
+            additives: version.additives,
+            notes: translate('famous.local.untestedNote'),
+            ...(firedAt && { firedAt }),
+            ...(firing && { firing })
+          });
+        }
+        return;
+      }
+      const built = nativeRecipe(glaze, title);
+      if (built) this.openHanded(built);
+    } catch {
+      // Invalid or offline slug leaves a clean empty editor.
+    }
+  }
+
+  protected async loadStarter(preset: 'leach' | 'cone6'): Promise<void> {
+    const [{ STANDARD_MATERIALS }, pasteMod] = await Promise.all([
+      import('../materials/standard-materials'),
+      import('../../../../lib/recipe/paste')
+    ]);
+    const matchName =
+      pasteMod.matchName ??
+      (pasteMod as unknown as { default: { matchName: typeof pasteMod.matchName } }).default.matchName;
+    const spec =
+      preset === 'leach'
+        ? {
+            title: translate('site.landing.presetLeachTitle'),
+            firing: 'high' as FiringBand,
+            cone: '10',
+            lines: [
+              { material: 'Potash Feldspar (theoretical)', amount: 40 },
+              { material: 'Silica', amount: 30 },
+              { material: 'Whiting', amount: 20 },
+              { material: 'Kaolin (theoretical)', amount: 10 }
+            ]
+          }
+        : {
+            title: translate('site.landing.presetCone6Title'),
+            firing: 'mid' as FiringBand,
+            cone: '6',
+            lines: [
+              { material: 'Ferro Frit 3134', amount: 20 },
+              { material: 'Nepheline Syenite (typical)', amount: 25 },
+              { material: 'Silica', amount: 30 },
+              { material: 'EPK Kaolin', amount: 15 },
+              { material: 'Whiting', amount: 10 }
+            ]
+          };
+    const materials = spec.lines
+      .map((line) => {
+        const record = matchName(line.material, STANDARD_MATERIALS).record;
+        return record ? { ...record, amount: String(line.amount) } : null;
+      })
+      .filter((x): x is NonNullable<typeof x> => x !== null);
+    this.openHanded({
+      title: spec.title,
+      materials,
+      firing: spec.firing,
+      firedAt: { scale: 'orton', low: spec.cone }
+    });
+  }
+
+  protected shareCurrent(id: string): void {
+    this.savedList()?.openShare(id);
   }
 
   /** Asks again for each of the account's own lists that could not be fetched. */
@@ -908,6 +1034,10 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
     if (!this.auth.hasSession()) {
       if (this.router.currentNavigation()?.extras.state?.['sessionEnded']) {
         this.auth.lostRecipe.set(this.title().trim() || translate('recipe.page.untitled'));
+        const owner = this.auth.email() ?? this.lastSignedInEmail;
+        if (owner) {
+          this.pendingRecipe.put(structuredClone(this.draft()), { ownerEmail: owner });
+        }
       }
       return true;
     }

@@ -56,6 +56,14 @@
       "account": {
         "title": "账户与设置",
         "text": "设置、密码、两步验证，以及下载您在这里保存的全部内容。"
+      },
+      "solve": {
+        "title": "按目标求配方",
+        "text": "输入釉式或氧化物成分分析，用您现有的原料配出配方。"
+      },
+      "assistants": {
+        "title": "AI 助手",
+        "text": "通过 MCP 连接 Claude、Copilot、Cursor 或 Gemini，用来检查化学计算或读取您的笔记本。"
       }
     },
     "newHere": "刚接触釉式？<advice>建议页面</advice>讲解基础知识，<about>关于页面</about>介绍 Glazecalc 的工作原理。"

@@ -1,12 +1,13 @@
 # Glazecalc
 
-> Glazecalc (https://glazecalcapp.com) is a free, open-source ceramic glaze chemistry calculator, reference library, and studio notebook for potters, ceramicists, teachers, and students, available in 57 languages.
+> Glazecalc (https://glazecalcapp.com) is a free, open-source ceramic glaze chemistry calculator, reference library, and studio notebook for potters, ceramicists, teachers, and students, available in 96 languages.
 
-Glazecalc computes a glaze recipe's unity molecular formula (UMF / Seger formula), oxide weight-percent analysis, silica-to-alumina ratio, flux balance, loss on ignition, Stull chart position, and published firing-range cautions. Visitors can try the calculator immediately without an account, or create a free account (no ads, no analytics, no tracking) to keep recipes, custom materials, colorants, line/triaxial blends, target-to-recipe solves, notes, and firing logs, offline or online. Made by Aaron Filson under the MIT License (https://github.com/AaronFilson/glazecalc).
+Glazecalc computes a glaze recipe's unity molecular formula (UMF / Seger formula), oxide weight-percent analysis, silica-to-alumina ratio, flux balance, loss on ignition, thermal expansion, Stull chart position, cone-fit verdict, and published firing-range and glaze-flaw cautions. Visitors can adjust an example glaze right on the home page or try the full calculator immediately without an account, and can create a free account (no ads, no analytics, no tracking) to keep recipes, a studio material shelf ("Match with what I have"), custom materials, colorants, line/triaxial blends, target-to-recipe solves, notes, and firing logs, offline or online. Made by Aaron Filson under the MIT License (https://github.com/AaronFilson/glazecalc).
 
-## AI Assistants & MCP Server
+## AI Assistants, MCP Server & Agent Skills
 
-- [Use Glazecalc from your AI assistant](https://glazecalcapp.com/assistants): Connect Claude, Claude Code, VS Code, Cursor, ChatGPT, or Gemini CLI over HTTP MCP (`https://glazecalcapp.com/mcp`) to look up standard materials, calculate unity formulas, check limits, find regional material substitutes, solve target formulas into recipes, convert Orton and SK cones, and search the guides.
+- [Use Glazecalc from your AI assistant](https://glazecalcapp.com/assistants): Connect Claude, Claude Code, VS Code, Cursor, ChatGPT, or Gemini CLI over Streamable HTTP MCP (`https://glazecalcapp.com/mcp`, Official MCP Registry ID `com.glazecalcapp/glazecalc`, OAuth Protected Resource Metadata at `https://glazecalcapp.com/.well-known/oauth-protected-resource`) to look up standard materials, read the 21 cited famous glazes, calculate unity formulas, check limits and cone fit, find regional material substitutes, match glazes from a studio shelf, solve target formulas into recipes, convert Orton and SK cones, and search the guides.
+- [Studio voice-dictation skill](https://glazecalcapp.com/downloads/glazecalc-dictation.zip): Downloadable agent skill for hands-free glaze recipe, test-tile, and firing-log dictation in the studio.
 
 ## Guides for Potters & Teachers
 
@@ -19,16 +20,19 @@ Glazecalc computes a glaze recipe's unity molecular formula (UMF / Seger formula
 - [Teaching glaze calculation](https://glazecalcapp.com/guides/teaching-glaze-calculation): Six classroom or study-group sessions from triaxial blends to Seger formula calculations both ways, with printable worksheets.
 - [Learn with John Britt's free glaze course](https://glazecalcapp.com/guides/learn-with-john-britt): Unit-by-unit companion to John Britt's video glaze course with calculator exercises (English).
 
-## Reference Data & Historical Glazes
+## Reference Data & 21 Famous Historical Glazes
 
-- [Standard glaze materials](https://glazecalcapp.com/materials): 182 ceramic raw materials, feldspars, clays, frits, fluxes, and colorants with oxide analyses, unity contributions, regional availability, substitutes, and GHS hazards.
-- [Cone temperature chart](https://glazecalcapp.com/cones): Orton pyrometric cones and SK cones (JIS R 8101) in °C and °F by heating rate, with primary citations.
-- [Famous glazes](https://glazecalcapp.com/famous-glazes): Historical ceramic glazes with primary sources, unity formulas or archaeometric analyses, and regional modern recipes — including [İznik](https://glazecalcapp.com/famous-glazes/iznik), [Oribe](https://glazecalcapp.com/famous-glazes/oribe), and [Shino](https://glazecalcapp.com/famous-glazes/shino).
+- [Standard glaze materials](https://glazecalcapp.com/materials): 196 ceramic raw materials, feldspars, clays, frits, fluxes, and colorants with oxide analyses, unity contributions, regional availability, substitutes, and GHS hazards.
+- [Cone temperature chart](https://glazecalcapp.com/cones): Orton pyrometric cones and SK cones (JIS R 8101) in °C and °F by heating rate, with primary citations and interactive cone lookup.
+- [Famous glazes](https://glazecalcapp.com/famous-glazes): 21 source-verified historical and regional ceramic glazes across global traditions with primary citations, unity formulas or archaeometric analyses, lead-free proposals for historical lead glazes, and solved recipes for US, UK, EU, AU, and JP materials:
+  - East & Southeast Asia: [Longquan Celadon](https://glazecalcapp.com/famous-glazes/longquan-celadon), [Shino](https://glazecalcapp.com/famous-glazes/shino), [Oribe](https://glazecalcapp.com/famous-glazes/oribe), [Sawankhalok Celadon](https://glazecalcapp.com/famous-glazes/sawankhalok-celadon), [Bát Tràng Men Rạn](https://glazecalcapp.com/famous-glazes/bat-trang-men-ran), [Ababi Basalt Glaze](https://glazecalcapp.com/famous-glazes/ababi-basalt-glaze), [Mount Pinatubo Volcanic Ash](https://glazecalcapp.com/famous-glazes/pinatubo-volcanic-ash)
+  - South Asia, Middle East & Africa: [Jaipur Blue Pottery](https://glazecalcapp.com/famous-glazes/jaipur-blue-pottery), [Multan Kashi](https://glazecalcapp.com/famous-glazes/multan-kashi), [Bangladeshi Porcelain Clear](https://glazecalcapp.com/famous-glazes/bangladesh-porcelain-clear), [Kashan Turquoise](https://glazecalcapp.com/famous-glazes/kashan-turquoise), [İznik](https://glazecalcapp.com/famous-glazes/iznik), [Egyptian Faience](https://glazecalcapp.com/famous-glazes/egyptian-faience), [Abuja Stoneware Celadon](https://glazecalcapp.com/famous-glazes/abuja-stoneware-celadon), [Harlaa Trade Porcelain](https://glazecalcapp.com/famous-glazes/harlaa-trade-porcelain), [Ngongo Mbata Faience](https://glazecalcapp.com/famous-glazes/ngongo-mbata-faience)
+  - Europe & the Americas: [Seger Porcelain](https://glazecalcapp.com/famous-glazes/seger-porcelain), [Gzhel Porcelain](https://glazecalcapp.com/famous-glazes/gzhel-porcelain), [Albany Slip](https://glazecalcapp.com/famous-glazes/albany-slip), [Talavera Poblana](https://glazecalcapp.com/famous-glazes/talavera-poblana), [Porcelanato Matte](https://glazecalcapp.com/famous-glazes/porcelanato-matte)
 - [Glaze advice](https://glazecalcapp.com/advice): Practical studio tips on mixing, specific gravity, testing, and firing.
 
 ## Project & Policies
 
-- [About Glazecalc](https://glazecalcapp.com/about): How the glaze chemistry calculations work, technical stack, credits, and all 57 offered languages.
+- [About Glazecalc](https://glazecalcapp.com/about): How the glaze chemistry calculations work, technical stack, credits, and all 96 offered languages.
 - [Privacy](https://glazecalcapp.com/privacy): Data handling, zero-tracking policy, and user rights.
 - [Terms of use](https://glazecalcapp.com/terms): Terms for using glazecalcapp.com.
-- [XML Sitemap Index](https://glazecalcapp.com/sitemap.xml): Per-language sitemaps across all 57 live languages.
+- [XML Sitemap Index](https://glazecalcapp.com/sitemap.xml): Per-language sitemaps across all 96 live languages.

@@ -1,14 +1,14 @@
-import { Component, computed, inject } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { TranslocoDirective, translate } from '@jsverse/transloco';
+import { TranslocoDirective, TranslocoService, translate } from '@jsverse/transloco';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
-import { CATEGORY_LABELS, byNameIn, statusText } from '../../shared/library-info';
+import { CATEGORY_LABELS, byNameIn, folded, statusText } from '../../shared/library-info';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
-import { type Crumb, StructuredData, referencePage } from '../../shared/structured-data';
+import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
 import { REFERENCE_LANGUAGE_LIST } from './reference-text';
-import { STANDARD_MATERIALS, materialPath } from './standard-materials';
+import { STANDARD_MATERIALS, localizedMaterialLabel, materialPath, materialSlug } from './standard-materials';
 
 /** The standard materials, each linking to its own page (material-info-page.ts), by kind. */
 @Component({
@@ -31,6 +31,18 @@ import { STANDARD_MATERIALS, materialPath } from './standard-materials';
         [links]="{ mixing: '/guides/safe-mixing', home: '/guides/home-safety' }"
       />
     </p>
+    <div class="materials-filter mb-3">
+      <label class="form-label" for="materials-search">{{ t('reference.materials.filterLabel') }}</label>
+      <input
+        id="materials-search"
+        type="search"
+        class="form-control form-control-sm materials-search-input"
+        autocomplete="off"
+        [placeholder]="t('reference.materials.filterPlaceholder')"
+        [value]="query()"
+        (input)="query.set($any($event.target).value)"
+      />
+    </div>
     @for (group of groups(); track group.category) {
       <section class="panel" [attr.aria-labelledby]="'kind-' + group.category">
         <h2 [id]="'kind-' + group.category">{{ group.label }}</h2>
@@ -45,12 +57,17 @@ import { STANDARD_MATERIALS, materialPath } from './standard-materials';
           }
         </ul>
       </section>
+    } @empty {
+      <p class="muted">{{ t('standard.nothingMatches') }}</p>
     }
     <p>
       <gc-rich [text]="t('reference.materials.own')" [links]="{ own: '/material', cones: '/cones' }" />
     </p>
   </ng-container>`,
   styles: `
+    .materials-search-input {
+      max-width: 24rem;
+    }
     .material-list {
       columns: 16rem;
       column-gap: 1.5rem;
@@ -66,22 +83,54 @@ import { STANDARD_MATERIALS, materialPath } from './standard-materials';
   `
 })
 export class MaterialsPage {
+  private readonly transloco = inject(TranslocoService);
   protected readonly language = inject(PAGE_LANGUAGE);
   /** Whether the page is in a language the reference pages are translated into (English is). */
   protected readonly translated = inject(REFERENCE_LANGUAGE_LIST).includes(this.language);
   protected readonly count = STANDARD_MATERIALS.length;
+  protected readonly query = signal('');
 
-  /** The materials by kind, in the order of CATEGORY_LABELS, each kind's by name. */
+  /** The materials by kind, in the order of CATEGORY_LABELS, each kind's by localized display name. */
   protected readonly groups = computed(() => {
-    // The names are trade names; a translated page sorts them as its language's readers expect.
-    const byName = byNameIn(this.translated ? this.language : 'en');
+    const lang = this.translated ? this.language : 'en';
+    const dict = lang !== 'en' ? this.transloco.getTranslation(lang) : {};
+    const words = folded(this.query().trim()).split(/\s+/).filter(Boolean);
+    const byName = byNameIn(lang);
     return Object.entries(CATEGORY_LABELS)
       .map(([category, label]) => ({
         category,
         label,
         materials: STANDARD_MATERIALS.filter((material) => (material.category ?? 'other') === category)
+          .map((material) => {
+            const slug = materialSlug(material.name);
+            const locName =
+              typeof dict[`materials.name.${slug}`] === 'string'
+                ? (dict[`materials.name.${slug}`] as string)
+                : undefined;
+            const locAliases =
+              typeof dict[`materials.alias.${slug}`] === 'string' ? (dict[`materials.alias.${slug}`] as string) : '';
+            const related = (material as { relatedTo?: string | string[] }).relatedTo;
+            const relatedText = Array.isArray(related) ? related.join(' ') : (related ?? '');
+            const display = localizedMaterialLabel(material, lang, locName);
+            const haystack = folded(
+              [
+                display,
+                material.name,
+                locAliases,
+                ...(material.aliases ?? []),
+                material.rawformula ?? '',
+                relatedText
+              ].join(' ')
+            );
+            return {
+              name: display,
+              path: materialPath(material),
+              status: statusText(material),
+              matches: words.every((w) => haystack.includes(w))
+            };
+          })
+          .filter((item) => item.matches)
           .sort(byName)
-          .map((material) => ({ name: material.name, path: materialPath(material), status: statusText(material) }))
       }))
       .filter((group) => group.materials.length);
   });
@@ -95,7 +144,7 @@ export class MaterialsPage {
   /** What search engines read about the page (shared/structured-data.ts). */
   protected readonly structured = computed(() =>
     referencePage(
-      translate('titles.materials').replace(/ - Glazecalc$/, ''),
+      withoutBrand(translate('titles.materials')),
       translate('meta.materials'),
       '/materials',
       this.crumbs(),

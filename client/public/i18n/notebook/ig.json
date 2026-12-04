@@ -56,6 +56,14 @@
       "account": {
         "title": "Akaụntụ na ntọala",
         "text": "Ntọala, okwuntughe gị, mbanye nzọụkwụ abụọ, na ibudata ihe niile ị debere ebe a."
+      },
+      "solve": {
+        "title": "Chọta usoro maka ebumnuche",
+        "text": "Dee usoro unity ma ọ bụ nyocha oxide, ma wuo usoro glaze site n’ihe ị nwere."
+      },
+      "assistants": {
+        "title": "Ndị inyeaka AI",
+        "text": "Jikọọ Claude, Copilot, Cursor ma ọ bụ Gemini site na MCP iji lelee kemịstrị ma ọ bụ gụọ akwụkwọ ndetu gị."
       }
     },
     "newHere": "Usoro unity ọ dị gị ọhụrụ? <advice>Ibe ndụmọdụ</advice> na-akọwa isi ihe, <about>ibe gbasara anyị</about> na-akọkwa otu Glazecalc si arụ ọrụ."

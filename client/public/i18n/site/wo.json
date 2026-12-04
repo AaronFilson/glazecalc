@@ -40,7 +40,15 @@
     "umfGroups": "Flux yi dañuy tax emay bi seey, alimin day dëgërël seey bi, te silis moo di sos weer bi. Méngale ñetti kuréel yooyu dafay leerale lutax benn emay di melax te beneen di mat, walla lutax benn di daw bi beneen di taxaw, te day wone naka lañuy wuutee ab jumtukaay bu ñu jaayatul.",
     "readAdvice": "Jàng yeneen ndigalu emay",
     "closingHeading": "Pare nañu saa boo paree.",
-    "closingText": "Nattu xaymaatu bi léegi, gannaaw booba sos kont ngir denc li nga defaree."
+    "closingText": "Nattu xaymaatu bi léegi, gannaaw booba sos kont ngir denc li nga defaree.",
+    "presetLeach": "Emay Leach 4321",
+    "presetLeachTitle": "Seladon Leach 4321",
+    "presetCone6": "Cone 6 bu leer",
+    "presetCone6Title": "Cone 6 bu leer",
+    "presetCone6Caption": "Ab emay grè bu leer bu cone 6 bu am bor ni yombalkatu seey, ci pàcc ci diisaay.",
+    "partsOf": "Pàcc yu {name}",
+    "pasteRecipe": "Taf ab rëset",
+    "resetExample": "Delloo dayoo yi"
   },
   "about": {
     "title": "Ci mbirum Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Bindal ndigal li.",
     "fetchFailed": "Am na njumte ci jël xibaari ndigal yi.",
     "saved": "Jàll na ci yokk ci karmati ndigal yi.",
-    "saveFailed": "Am na njumte ci yónnee xibaari ndigal yi."
+    "saveFailed": "Am na njumte ci yónnee xibaari ndigal yi.",
+    "filterLabel": "Tànnal ndigal",
+    "defectsLink": "Ndax gis nga xar yu sew, dajale, bënn yu sew walla tàkkali ci wet yi? Xoolal <basics>yàquy emay ci Njëlbéeni emay</basics> ak <making>nattu ci Naka lañuy defaree ab emay</making>."
   },
   "assistants": {
     "title": "Jëfandikoo Glazecalc ci sa ndimbalu AI",

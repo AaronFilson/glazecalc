@@ -60,7 +60,8 @@
     "accountTitle": "Jou rekening en instellings",
     "trash": "Asblik",
     "signOut": "Meld af",
-    "createAccount": "Skep 'n gratis rekening"
+    "createAccount": "Skep 'n gratis rekening",
+    "tryCalculator": "Probeer sakrekenaar"
   },
   "trial": {
     "label": "Jou proeftydperk",
@@ -73,7 +74,9 @@
     "discardFailed": "Kon nie die proef weggooi nie. Probeer asseblief weer."
   },
   "signedOut": {
-    "recipeLost": "Jy is afgemeld voordat jou veranderinge aan \"{title}\" gestoor is, so dit het verlore gegaan."
+    "recipeLost": "Jy is afgemeld voordat jou veranderinge aan \"{title}\" gestoor is, so dit het verlore gegaan.",
+    "recipeWaiting": "Jou sessie het geëindig voordat \"{title}\" gestoor is. Meld hier weer aan om dit te herstel.",
+    "recipeRestored": "Jou ongestoorde veranderinge aan \"{title}\" is herstel."
   },
   "footer": {
     "site": "Webwerf",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Jou grondstowwe byderhand kon nie gelaai word nie. Probeer asseblief weer.",
-    "saveFailed": "Jou grondstowwe byderhand kon nie gestoor word nie. Probeer asseblief weer."
+    "saveFailed": "Jou grondstowwe byderhand kon nie gestoor word nie. Probeer asseblief weer.",
+    "onHand": "Byderhand",
+    "manageOnHand": "Merk grondstowwe byderhand",
+    "savePool": "Stoor as my grondstowwe byderhand",
+    "saved": "By jou grondstowwe byderhand gestoor."
   },
   "notice": {
     "label": "Oor hierdie vertaling",
@@ -416,5 +423,8 @@
     "glassFormers": "Glasvormers - RO₂",
     "wildcards": "Ander oksiede",
     "ratio": "Verhouding van silika tot alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Maak oop en pas aan in sakrekenaar"
   }
 }

@@ -34,7 +34,9 @@
     "makingGuide": "د لعاب جوړولو طریقه",
     "sourcesHeading": "سرچینې",
     "link": "خلاصول",
-    "opened": "د لوستلو نېټه: {date}"
+    "opened": "د لوستلو نېټه: {date}",
+    "homeSafety": "خپله کورنۍ مه مسموموئ",
+    "relatedHeading": "اړوند مشهور لعابونه"
   },
   "local": {
     "heading": "ستاسو له سیمه‌ییزو موادو سره",

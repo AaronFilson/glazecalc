@@ -127,7 +127,12 @@ test.describe('structured data', () => {
     const [graph] = await jsonLd(page);
     // The site's own home page names the site too (WebSite), for search results.
     expect(graph['@context']).toBe('https://schema.org');
-    expect(graph['@graph'][0]).toEqual({ '@type': 'WebSite', name: 'Glazecalc', url: 'https://glazecalcapp.com/' });
+    expect(graph['@graph'][0]).toEqual({
+      '@id': 'https://glazecalcapp.com/#website',
+      '@type': 'WebSite',
+      name: 'Glazecalc',
+      url: 'https://glazecalcapp.com/'
+    });
     const data = graph['@graph'][1];
     expect(data).toMatchObject({
       '@type': 'WebApplication',

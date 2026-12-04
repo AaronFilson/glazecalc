@@ -56,6 +56,14 @@
       "account": {
         "title": "Rekening en instellings",
         "text": "Instellings, jou wagwoord, tweestap-aanmelding, en 'n aflaai van alles wat jy hier hou."
+      },
+      "solve": {
+        "title": "Los op vir 'n teiken",
+        "text": "Tik 'n Seger-formule of oksiedontleding in en bou 'n resep uit die grondstowwe wat jy het."
+      },
+      "assistants": {
+        "title": "KI-assistente",
+        "text": "Koppel Claude, Copilot, Cursor of Gemini deur MCP om chemie na te gaan of jou notaboek te lees."
       }
     },
     "newHere": "Nuut by Seger-formules? Die <advice>adviesbladsy</advice> verduidelik die basiese beginsels, en die <about>Oor-bladsy</about> sê hoe Glazecalc werk."

@@ -24,9 +24,63 @@ import { pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const RECORDS = path.join(ROOT, 'client', 'public', 'i18n', 'records');
+const MATERIAL_NAMES = path.join(ROOT, 'data', 'material-names.json');
 export const OUT = path.join(ROOT, 'dist', 'i18n-generated');
 
 const require = createRequire(import.meta.url);
+
+/** Localized generic material names and synonyms by language (`data/material-names.json`). */
+export const materialNames = () => JSON.parse(readFileSync(MATERIAL_NAMES, 'utf8'));
+
+/** Published famous glazes grouped by standard material slug (`{ silica: [glaze, ...] }`). */
+export function famousGlazesByMaterial() {
+  const famous = require('../lib/famous-glazes.js');
+  const { materialSlug } = require('../lib/material-slug.js');
+  const bySlug = {};
+  for (const glaze of famous.publishedGlazes()) {
+    const resolved = famous.resolveGlaze(glaze);
+    const records = [
+      ...(resolved.recipe?.lines ?? []).map((l) => l.record),
+      ...(resolved.leadFree?.prefer ?? [])
+    ].filter(Boolean);
+    const seen = new Set();
+    for (const mat of records) {
+      const slug = materialSlug(mat.name);
+      if (seen.has(slug)) continue;
+      seen.add(slug);
+      (bySlug[slug] ??= []).push(glaze);
+    }
+  }
+  return bySlug;
+}
+
+/** Extra localized name, alias, and famous-glaze entries added to `/i18n/materials/<lang>[/<slug>].json`. */
+export function extraMaterialEntries(
+  language,
+  { namesByLang = materialNames(), famousBySlug = null, materials = null } = {}
+) {
+  if (language === 'en') return {};
+  const { materialSlug } = require('../lib/material-slug.js');
+  const langNames = namesByLang[language] ?? {};
+  const list = materials ?? standardMaterials();
+  const out = {};
+  for (const material of list) {
+    const slug = materialSlug(material.name);
+    const entry = langNames[material.name];
+    if (entry?.name && entry.name.toLowerCase() !== material.name.toLowerCase()) {
+      out[`name.${slug}`] = entry.name;
+    }
+    if (entry?.aliases?.length) {
+      out[`alias.${slug}`] = entry.aliases.join('\t');
+    }
+    if (famousBySlug?.[slug]?.length) {
+      out[`famous.${slug}`] = JSON.stringify(
+        famousBySlug[slug].map((g) => ({ slug: g.slug, name: g.names[language] || g.names.en }))
+      );
+    }
+  }
+  return out;
+}
 
 /** The standard materials, as lib/catalog/data/materials.ndjson has them. */
 export const standardMaterials = () =>
@@ -59,17 +113,27 @@ export function materialKeys() {
  */
 export function perMaterialFiles() {
   const { materialSlug } = require('../lib/material-slug.js');
-  const materials = standardMaterials().map((material) => [materialSlug(material.name), keysOf(material)]);
+  const rawMaterials = standardMaterials();
+  const materials = rawMaterials.map((material) => [material, materialSlug(material.name), keysOf(material)]);
+  const namesByLang = materialNames();
+  const famousBySlug = famousGlazesByMaterial();
   const out = {};
   for (const name of readdirSync(RECORDS)
     .filter((file) => file.endsWith('.json') && file !== 'en.json')
     .sort()) {
+    const language = name.slice(0, -'.json'.length);
     const records = JSON.parse(readFileSync(path.join(RECORDS, name), 'utf8'));
-    const files = (out[name.slice(0, -'.json'.length)] = {});
-    for (const [slug, keys] of materials) {
-      files[slug] = JSON.stringify(
-        Object.fromEntries([...keys].filter((key) => key in records).map((key) => [key, records[key]]))
+    const files = (out[language] = {});
+    for (const [material, slug, keys] of materials) {
+      const fromRecords = Object.fromEntries(
+        [...keys].filter((key) => key in records).map((key) => [key, records[key]])
       );
+      const extras = extraMaterialEntries(language, {
+        namesByLang,
+        famousBySlug,
+        materials: [material]
+      });
+      files[slug] = JSON.stringify({ ...fromRecords, ...extras });
     }
   }
   return out;
@@ -82,19 +146,26 @@ export function coneKeys() {
 }
 
 /** Each language's file for the keys given, by its name ('de.json'), from records/. */
-function filesFor(keys) {
+function filesFor(keys, extrasForLang = null) {
   const files = {};
   for (const name of readdirSync(RECORDS)
     .filter((file) => file.endsWith('.json'))
     .sort()) {
+    const language = name.slice(0, -'.json'.length);
     const records = JSON.parse(readFileSync(path.join(RECORDS, name), 'utf8'));
-    files[name] = JSON.stringify(Object.fromEntries(Object.entries(records).filter(([key]) => keys.has(key))));
+    const base = Object.fromEntries(Object.entries(records).filter(([key]) => keys.has(key)));
+    const extras = extrasForLang ? extrasForLang(language) : {};
+    files[name] = JSON.stringify({ ...base, ...extras });
   }
   return files;
 }
 
 /** Each language's materials file, by its name ('de.json'). */
-export const materialFiles = () => filesFor(materialKeys());
+export const materialFiles = () => {
+  const namesByLang = materialNames();
+  const materials = standardMaterials();
+  return filesFor(materialKeys(), (language) => extraMaterialEntries(language, { namesByLang, materials }));
+};
 
 /** Each language's cone notes file, by its name ('de.json'). */
 export const coneFiles = () => filesFor(coneKeys());

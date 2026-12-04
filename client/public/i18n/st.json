@@ -60,7 +60,8 @@
     "accountTitle": "Akhaonto ya hao le ditlhophiso",
     "trash": "Tse lahlilweng",
     "signOut": "Tswa",
-    "createAccount": "Etsa akhaonto ya mahala"
+    "createAccount": "Etsa akhaonto ya mahala",
+    "tryCalculator": "Leka sebadi"
   },
   "trial": {
     "label": "Teko ya hao",
@@ -73,7 +74,9 @@
     "discardFailed": "Ha ya kgona ho lahla teko. Ka kopo leka hape."
   },
   "signedOut": {
-    "recipeLost": "O tswile pele diphetoho tsa hao ho \"{title}\" di bolokwa, ka jwalo di lahlehile."
+    "recipeLost": "O tswile pele diphetoho tsa hao ho \"{title}\" di bolokwa, ka jwalo di lahlehile.",
+    "recipeWaiting": "Nako ya hao e fedile pele \"{title}\" e bolokwa. Kena hape mona ho e kgutlisa.",
+    "recipeRestored": "Diphetoho tsa hao tse sa bolokwang ho \"{title}\" di kgutlisitswe."
   },
   "footer": {
     "site": "Sebaka",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Metswako ya hao e teng matsohong ha ya ka ya fumanwa. Ka kopo leka hape.",
-    "saveFailed": "Metswako ya hao e teng matsohong ha ya ka ya bolokwa. Ka kopo leka hape."
+    "saveFailed": "Metswako ya hao e teng matsohong ha ya ka ya bolokwa. Ka kopo leka hape.",
+    "onHand": "Teng matsohong",
+    "manageOnHand": "Tshwaya metswako e teng matsohong",
+    "savePool": "Boloka e le metswako ya ka e teng matsohong",
+    "saved": "E bolokilwe ho metswako ya hao e teng matsohong."
   },
   "notice": {
     "label": "Ka phetolelo ena",
@@ -416,5 +423,8 @@
     "glassFormers": "Di-glass former - RO₂",
     "wildcards": "Di-wildcard",
     "ratio": "Karo ya Silica le Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Bula mme o lokise ho sebadi"
   }
 }

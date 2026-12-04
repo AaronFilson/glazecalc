@@ -73,7 +73,7 @@ export const routes: Routes = [
     data: {
       description: marker('meta.makingAGlaze'),
       guide: 'making-a-glaze',
-      related: ['materials', 'famous']
+      related: ['materials', 'cones', 'famous']
     },
     resolve: { messages: scopeTranslations, text: guideText },
     loadComponent: () => import('./pages/guides/guide-page').then((m) => m.GuidePage)
@@ -98,7 +98,7 @@ export const routes: Routes = [
     path: 'guides/firing',
     title: marker('titles.firing'),
     providers: [provideTranslocoScope('guides')],
-    data: { description: marker('meta.firing'), guide: 'firing', related: ['cones', 'famous'] },
+    data: { description: marker('meta.firing'), guide: 'firing', related: ['cones', 'materials', 'famous'] },
     resolve: { messages: scopeTranslations, text: guideText },
     loadComponent: () => import('./pages/guides/guide-page').then((m) => m.GuidePage)
   },
@@ -107,7 +107,12 @@ export const routes: Routes = [
     path: 'guides/learn-with-john-britt',
     title: marker('titles.learnWithJohnBritt'),
     providers: [provideTranslocoScope('guides')],
-    data: { description: marker('meta.learnWithJohnBritt'), guide: 'learn-with-john-britt', englishOnly: true },
+    data: {
+      description: marker('meta.learnWithJohnBritt'),
+      guide: 'learn-with-john-britt',
+      englishOnly: true,
+      related: ['materials', 'cones', 'famous']
+    },
     resolve: { messages: scopeTranslations, text: guideText },
     loadComponent: () => import('./pages/guides/guide-page').then((m) => m.GuidePage)
   },
@@ -133,7 +138,7 @@ export const routes: Routes = [
     path: 'cones',
     title: marker('titles.cones'),
     data: { description: marker('meta.cones') },
-    providers: [provideTranslocoScope('reference', 'cones')],
+    providers: [provideTranslocoScope('reference', 'cones', 'recipe')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/materials/cones-page').then((m) => m.ConesPage)
   },
@@ -279,7 +284,7 @@ export const routes: Routes = [
     canActivate: [signedInGuard],
     // Changes not saved are asked about first.
     canDeactivate: [askBeforeLeaving],
-    providers: [provideTranslocoScope('recipe', 'records')],
+    providers: [provideTranslocoScope('recipe', 'records', 'site')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/recipe/recipe-page').then((m) => m.RecipePage)
   },

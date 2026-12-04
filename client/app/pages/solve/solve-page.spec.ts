@@ -490,5 +490,13 @@ describe('SolvePage', () => {
     await click('#solve-open');
     expect(navigated).toHaveBeenCalledWith('/recipe');
     expect(TestBed.inject(PendingRecipeService).take()?.firing).toBe('low');
+
+    // Save current material pool directly as materials on hand.
+    await press(fixture, root, 'Save as my materials on hand');
+    httpMock()
+      .expectOne({ method: 'PUT', url: API + '/shelf' })
+      .flush({ shelf: ['Whiting', 'Kaolin', 'Silica'] });
+    await settle(fixture);
+    expect(text(fixture)).toContain('Saved to your materials on hand.');
   });
 });

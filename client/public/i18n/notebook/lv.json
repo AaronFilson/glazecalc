@@ -56,6 +56,14 @@
       "account": {
         "title": "Konts un iestatījumi",
         "text": "Iestatījumi, jūsu parole, divpakāpju pierakstīšanās un visa, ko šeit glabājat, lejupielāde."
+      },
+      "solve": {
+        "title": "Risināšana pēc mērķa",
+        "text": "Ievadiet Zēgera formulu vai oksīdu analīzi un sastādiet recepti no izejvielām, kas jums ir."
+      },
+      "assistants": {
+        "title": "MI asistenti",
+        "text": "Savienojiet Claude, Copilot, Cursor vai Gemini, izmantojot MCP, lai pārbaudītu ķīmiju vai lasītu savu burtnīcu."
       }
     },
     "newHere": "Vai Zēgera formula jums ir kas jauns? <advice>Padomu lapā</advice> ir izskaidroti pamati, bet <about>lapā par lietotni</about> aprakstīts, kā darbojas lietotne Glazecalc."

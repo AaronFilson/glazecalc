@@ -6,7 +6,9 @@
     "lead": "Glazecalc 標準原料庫中的 {count} 種原料，從長石、黏土到熔塊和含硼原料，每種都附有氧化物分析值和危害資訊。",
     "intro": "Glazecalc 中的每個釉方都可以使用這些原料。每個頁面列出 Glazecalc 計算所依據的氧化物分析值和對塞格式的貢獻值、原料庫記錄的危害資訊，以及數據的出處。",
     "careAbout": "處理任何釉藥原料之前，請先閱讀<mixing>安全調配與通風</mixing>和<home>別讓家人中毒</home>。",
-    "own": "您儲存在帳戶中的自有原料在<own>原料頁面</own>。測溫錐溫度請見<cones>測溫錐溫度表</cones>。"
+    "own": "您儲存在帳戶中的自有原料在<own>原料頁面</own>。測溫錐溫度請見<cones>測溫錐溫度表</cones>。",
+    "filterLabel": "篩選原料",
+    "filterPlaceholder": "名稱、別名或化學式"
   },
   "material": {
     "lead": "Glazecalc 原料庫中的標準原料：氧化物分析值、對塞格式的貢獻值和危害資訊。",
@@ -47,7 +49,8 @@
     "useHeading": "在釉方中使用",
     "use": "把「{name}」加入 Glazecalc 計算器中的釉方，即可看到它對釉的塞格式有何影響。",
     "useLink": "開啟釉方計算器",
-    "allLink": "全部標準原料"
+    "allLink": "全部標準原料",
+    "usedInFamous": "用於名釉"
   },
   "cones": {
     "crumb": "測溫錐溫度表",

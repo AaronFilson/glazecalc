@@ -60,7 +60,8 @@
     "accountTitle": "Vaš račun i postavke",
     "trash": "Koš za smeće",
     "signOut": "Odjava",
-    "createAccount": "Stvori besplatan račun"
+    "createAccount": "Stvori besplatan račun",
+    "tryCalculator": "Isprobaj kalkulator"
   },
   "trial": {
     "label": "Vaše probno korištenje",
@@ -73,7 +74,9 @@
     "discardFailed": "Probno korištenje nije moguće odbaciti. Pokušajte ponovno."
   },
   "signedOut": {
-    "recipeLost": "Odjavljeni ste prije nego što su spremljene promjene recepta „{title}”, pa su izgubljene."
+    "recipeLost": "Odjavljeni ste prije nego što su spremljene promjene recepta „{title}”, pa su izgubljene.",
+    "recipeWaiting": "Vaša je sesija završila prije nego što je recept „{title}” spremljen. Prijavite se ponovno ovdje da biste ga vratili.",
+    "recipeRestored": "Vraćene su vaše nespremljene promjene u receptu „{title}”."
   },
   "footer": {
     "site": "Web-mjesto",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Vašu zalihu nije moguće dohvatiti. Pokušajte ponovno.",
-    "saveFailed": "Vašu zalihu nije moguće spremiti. Pokušajte ponovno."
+    "saveFailed": "Vašu zalihu nije moguće spremiti. Pokušajte ponovno.",
+    "onHand": "U zalihi",
+    "manageOnHand": "Označi sirovine u zalihi",
+    "savePool": "Spremi kao moju zalihu sirovina",
+    "saved": "Spremljeno u vašu zalihu sirovina."
   },
   "notice": {
     "label": "O ovom prijevodu",
@@ -416,5 +423,8 @@
     "glassFormers": "Staklotvorci – RO₂",
     "wildcards": "Ostali oksidi",
     "ratio": "Omjer SiO₂ i Al₂O₃: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Otvori i prilagodi u kalkulatoru"
   }
 }

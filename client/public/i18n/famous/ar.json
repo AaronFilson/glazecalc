@@ -34,7 +34,9 @@
     "makingGuide": "طريقة تحضير الطلاء الزجاجي",
     "sourcesHeading": "المصادر",
     "link": "فتح",
-    "opened": "قُرئ في {date}"
+    "opened": "قُرئ في {date}",
+    "homeSafety": "لا تسمّموا عائلتكم",
+    "relatedHeading": "طلاءات زجاجية شهيرة ذات صلة"
   },
   "local": {
     "heading": "من موادك المحلية",

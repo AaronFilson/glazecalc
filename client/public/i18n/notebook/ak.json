@@ -56,6 +56,14 @@
       "account": {
         "title": "Akawnt ne nhyehyɛeɛ",
         "text": "Nhyehyɛeɛ, wo password, anammɔn-mmienu kɔ-mu, ne biribiara a wokora wɔ ha nkrataa a wobɛtwe."
+      },
+      "solve": {
+        "title": "Hwehwɛ botaeɛ ho mmuaeɛ",
+        "text": "Twerɛ unity formula anaa oxide nhwehwɛmu, na yɛ recipe firi nneɛma a wowɔ mu."
+      },
+      "assistants": {
+        "title": "AI aboafoɔ",
+        "text": "Fa Claude, Copilot, Cursor anaa Gemini bata ho denam MCP so na hwɛ kɛmistri mu anaa kenkan w’adwuma nwoma."
       }
     },
     "newHere": "Woyɛ foforɔ wɔ unity formulas mu? <advice>Afotusɛm kratafa</advice> kyerɛkyerɛ nnyinasoɔ no mu, na <about>yɛn ho nsɛm kratafa</about> kyerɛ sɛdeɛ Glazecalc yɛ adwuma."

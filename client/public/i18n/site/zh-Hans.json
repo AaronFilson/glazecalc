@@ -40,7 +40,15 @@
     "umfGroups": "熔剂使釉熔化，氧化铝提高熔融釉的高温黏度，二氧化硅形成玻璃。比较这三组，就能解释为什么有的釉亮光、有的釉无光，有的流釉、有的稳住不动，也能说明如何替换已不再销售的原料。",
     "readAdvice": "阅读更多釉料建议",
     "closingHeading": "准备好了就开始。",
-    "closingText": "现在就试用计算器，然后创建账户来保留您的作品。"
+    "closingText": "现在就试用计算器，然后创建账户来保留您的作品。",
+    "presetLeach": "Leach 4321 青瓷",
+    "presetLeachTitle": "Leach 4321 青瓷釉",
+    "presetCone6": "Orton 6 号锥透明釉",
+    "presetCone6Title": "Orton 测温锥 6 号透明釉",
+    "presetCone6Caption": "一种以硼助熔的 Orton 测温锥 6 号透明炻器釉，以质量份数表示。",
+    "partsOf": "“{name}”的份数",
+    "pasteRecipe": "粘贴配方",
+    "resetExample": "重置用量"
   },
   "about": {
     "title": "关于 Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "请写下建议。",
     "fetchFailed": "获取建议信息时出错。",
     "saved": "已成功添加到建议记录。",
-    "saveFailed": "提交建议信息时出错。"
+    "saveFailed": "提交建议信息时出错。",
+    "filterLabel": "筛选建议",
+    "defectsLink": "出现釉裂、缩釉、针孔或剥釉了吗？请见<basics>《从基本原理学施釉》中的釉面缺陷</basics>和<making>《如何调配釉料》中的试验</making>。"
   },
   "assistants": {
     "title": "在 AI 助手中使用 Glazecalc",

@@ -31,30 +31,76 @@ export const materialOf: ResolveFn<Material> = async (route) => (await atAddress
  * loads, and all 170 materials' words would be most of every page (about 120 kB). None in English, or in a
  * language the reference pages are not translated into; a file that cannot be read leaves the English.
  */
-export const materialWords: ResolveFn<boolean> = async (route) => {
-  const transloco = inject(TranslocoService);
-  const http = inject(HttpClient);
+const IN_FLIGHT = new WeakMap<HttpClient, Map<string, Promise<void>>>();
+
+async function ensureMaterialWords(
+  http: HttpClient,
+  transloco: TranslocoService,
+  referenceLanguages: readonly string[],
+  slug: string | null
+): Promise<void> {
   const language = transloco.getActiveLang();
-  if (language === 'en' || !inject(REFERENCE_LANGUAGE_LIST).includes(language)) return true;
-  try {
-    const words = await firstValueFrom(
-      http.get<Record<string, string>>(`/i18n/materials/${language}/${route.paramMap.get('slug')}.json`)
-    );
-    transloco.setTranslation(
-      Object.fromEntries(Object.entries(words).map(([key, text]) => ['materials.' + key, text])),
-      language,
-      { merge: true }
-    );
-  } catch {
-    // Each note shows its English, marked lang="en".
+  if (!slug || language === 'en' || !referenceLanguages.includes(language)) return;
+  let perClient = IN_FLIGHT.get(http);
+  if (!perClient) {
+    perClient = new Map();
+    IN_FLIGHT.set(http, perClient);
   }
+  const key = `${language}/${slug}`;
+  let pending = perClient.get(key);
+  if (!pending) {
+    pending = (async () => {
+      try {
+        const words = await firstValueFrom(
+          http.get<Record<string, string>>(`/i18n/materials/${language}/${slug}.json`)
+        );
+        transloco.setTranslation(
+          Object.fromEntries(Object.entries(words).map(([k, text]) => ['materials.' + k, text])),
+          language,
+          { merge: true }
+        );
+      } catch {
+        // Each note shows its English, marked lang="en".
+      } finally {
+        perClient?.delete(key);
+      }
+    })();
+    perClient.set(key, pending);
+  }
+  await pending;
+}
+
+export const materialWords: ResolveFn<boolean> = async (route) => {
+  await ensureMaterialWords(
+    inject(HttpClient),
+    inject(TranslocoService),
+    inject(REFERENCE_LANGUAGE_LIST),
+    route.paramMap.get('slug')
+  );
   return true;
 };
 
 /** The values the title and description have in them (i18n/titles.ts). */
-export const materialTitleParams: ResolveFn<{ name: string }> = async (route) => ({
-  name: (await atAddress(route))?.name ?? ''
-});
+export const materialTitleParams: ResolveFn<{ name: string }> = async (route) => {
+  const http = inject(HttpClient, { optional: true });
+  const transloco = inject(TranslocoService, { optional: true });
+  const referenceLanguages = inject(REFERENCE_LANGUAGE_LIST, { optional: true }) ?? ['en'];
+  const slug = route.paramMap.get('slug');
+  const [mod] = await Promise.all([
+    import('./standard-materials'),
+    http && transloco ? ensureMaterialWords(http, transloco, referenceLanguages, slug) : Promise.resolve()
+  ]);
+  const material = mod.materialBySlug(slug);
+  if (!material) return { name: '' };
+  if (!transloco) return { name: material.name };
+  const language = transloco.getActiveLang();
+  const translated = referenceLanguages.includes(language);
+  const loc =
+    translated && slug
+      ? (transloco.getTranslation(language)['materials.name.' + slug] as string | undefined)
+      : undefined;
+  return { name: mod.localizedMaterialLabel(material, translated ? language : 'en', loc) };
+};
 
 /** The material's chemistry summary for its meta description, resolved from the route. */
 export const materialDescriptionSummaryResolver: ResolveFn<string> = async (route) => {

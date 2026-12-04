@@ -56,6 +56,14 @@
       "account": {
         "title": "Akhaonto le ditlhophiso",
         "text": "Ditlhophiso, phasewete ya hao, ho kena ka mehato e mmedi, le ho khoasolla tsohle tseo o di bolokileng mona."
+      },
+      "solve": {
+        "title": "Rarolla bakeng sa sepheo",
+        "text": "Tlanya unity formula kapa oxide analysis mme o ahe recipe ho tswa metswakong eo o nang le yona."
+      },
+      "assistants": {
+        "title": "Bathusi ba AI",
+        "text": "Kgokahanya Claude, Copilot, Cursor kapa Gemini ka MCP ho lekola khemistri kapa ho bala buka ya hao."
       }
     },
     "newHere": "O motjha ho di-unity formula? <advice>Leqephe la dikeletso</advice> le hlalosa metheo, mme <about>leqephe la ka ha rona</about> le hlalosa kamoo Glazecalc e sebetsang kateng."

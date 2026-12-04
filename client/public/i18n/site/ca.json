@@ -40,7 +40,15 @@
     "umfGroups": "Els fondents fan fondre l’esmalt, l’alúmina fa més viscós el fos i la sílice forma el vidre. Comparar aquests tres grups explica per què un esmalt és brillant i un altre mat, o per què un escorre mentre un altre es manté al seu lloc, i mostra com substituir un material que ja no es ven.",
     "readAdvice": "Llegir més consells sobre esmalts",
     "closingHeading": "A punt quan ho estigueu.",
-    "closingText": "Proveu ara la calculadora i després creeu un compte per conservar el que heu fet."
+    "closingText": "Proveu ara la calculadora i després creeu un compte per conservar el que heu fet.",
+    "presetLeach": "Celadó Leach 4321",
+    "presetLeachTitle": "Celadó Leach 4321",
+    "presetCone6": "Transparent con 6",
+    "presetCone6Title": "Transparent de con 6",
+    "presetCone6Caption": "Un esmalt transparent de gres per a con 6 amb bor com a fondent, en parts en pes.",
+    "partsOf": "Parts de {name}",
+    "pasteRecipe": "Enganxar una recepta",
+    "resetExample": "Restablir les quantitats"
   },
   "about": {
     "title": "Quant a Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Escriviu el consell.",
     "fetchFailed": "Hi ha hagut un error en obtenir els consells.",
     "saved": "El consell s’ha afegit correctament.",
-    "saveFailed": "Hi ha hagut un error en enviar el consell."
+    "saveFailed": "Hi ha hagut un error en enviar el consell.",
+    "filterLabel": "Filtrar els consells",
+    "defectsLink": "Veieu clivellament, recolliment, punxat o despreniment? Consulteu <basics>els defectes de l’esmalt a L’esmaltatge des dels principis bàsics</basics> i <making>les proves a Com fer un esmalt</making>."
   },
   "assistants": {
     "title": "Feu servir Glazecalc des del vostre assistent d’IA",

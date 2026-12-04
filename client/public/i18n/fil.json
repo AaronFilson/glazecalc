@@ -60,7 +60,8 @@
     "accountTitle": "Account at mga setting",
     "trash": "Trash",
     "signOut": "Sign out",
-    "createAccount": "Gumawa ng libreng account"
+    "createAccount": "Gumawa ng libreng account",
+    "tryCalculator": "Subukan ang calculator"
   },
   "trial": {
     "label": "Trial",
@@ -73,7 +74,9 @@
     "discardFailed": "Hindi ma-discard ang trial. Subukan ulit."
   },
   "signedOut": {
-    "recipeLost": "Na-sign out bago na-save ang mga pagbabago sa \"{title}\", kaya nawala ang mga ito."
+    "recipeLost": "Na-sign out bago na-save ang mga pagbabago sa \"{title}\", kaya nawala ang mga ito.",
+    "recipeWaiting": "Natapos ang session mo bago na-save ang \"{title}\". Mag-sign in ulit dito para maibalik ito.",
+    "recipeRestored": "Naibalik ang mga hindi na-save na pagbabago sa \"{title}\"."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Hindi makuha ang mga material na nasa kamay. Subukan ulit.",
-    "saveFailed": "Hindi ma-save ang mga material na nasa kamay. Subukan ulit."
+    "saveFailed": "Hindi ma-save ang mga material na nasa kamay. Subukan ulit.",
+    "onHand": "Nasa kamay",
+    "manageOnHand": "Markahan ang mga material na nasa kamay",
+    "savePool": "I-save bilang mga material ko na nasa kamay",
+    "saved": "Na-save sa mga material mo na nasa kamay."
   },
   "notice": {
     "label": "Tungkol sa pagsasaling ito",
@@ -416,5 +423,8 @@
     "glassFormers": "Glass Formers - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Ratio ng Silica sa Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Buksan at baguhin sa calculator"
   }
 }

@@ -188,7 +188,8 @@
     "blendName": "Gumawa ng blend mula sa {title}",
     "share": "Share",
     "shareName": "Share {title}",
-    "showWorking": "Ipakita ang kalkulasyon"
+    "showWorking": "Ipakita ang kalkulasyon",
+    "quickStart": "Subukan ang halimbawa:"
   },
   "analysis": {
     "oldCopy": "Ang {name} ay na-save ng mas lumang bersyon ng Glazecalc, na walang LOI nito, kaya hindi ito isinama. Idagdag muli ito sa recipe para mabilang ito.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Nakapatay bilang default, kaya walang presyo ang ticket na ibibigay sa iba. Gumagamit ng mga presyong naka-save sa account mo.",
     "cost": "Gastos ng batch na {cost}: {perUnit} kada {unit, select, lb {pound} other {kilogram}} ng tuyong glaze, kasama ang colorants at additives.",
     "costPartial": "Ang mga materials na may presyo ay nagkakahalaga ng {cost}. Walang presyo para sa {list}.",
-    "worked": "Ang kalkulasyon: paano nagmula ang unity formula sa mga amount, hakbang-hakbang, bilang worksheet"
+    "worked": "Ang kalkulasyon: paano nagmula ang unity formula sa mga amount, hakbang-hakbang, bilang worksheet",
+    "showQr": "I-print ang QR code para buksan ang recipe na ito",
+    "qrAlt": "QR code para buksan ang {title}",
+    "copyMarkdown": "Kopyahin bilang Markdown",
+    "markdownCopied": "Nakopya bilang Markdown."
   },
   "cost": {
     "heading": "Gastos",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Thermal expansion, kinalkula",
     "expansionValue": "{value} ×10⁻⁶ kada °C",
-    "expansionNote": "Tantiya lamang ang expansion para maikumpara ang mga glaze, hindi sinukat na halaga: ang fired oxide weight percent ng bawat isa ay pinarami sa koepisyent nito, gamit ang mga koepisyent ng Digitalfire (na ginagamit din ng Glazy, ayon kina West at Gerrow). Mas tiyak ang direksyon ng pagbabago mula sa isang glaze patungo sa isa pa kaysa sa dami nito."
+    "expansionNote": "Tantiya lamang ang expansion para maikumpara ang mga glaze, hindi sinukat na halaga: ang fired oxide weight percent ng bawat isa ay pinarami sa koepisyent nito, gamit ang mga koepisyent ng Digitalfire (na ginagamit din ng Glazy, ayon kina West at Gerrow). Mas tiyak ang direksyon ng pagbabago mula sa isang glaze patungo sa isa pa kaysa sa dami nito.",
+    "checksHeading": "Mga dapat bantayan"
   },
   "limits": {
     "heading": "Mga limitasyon",
@@ -995,7 +1001,10 @@
     "failed": "Hindi mabuksan ang recipe sa ngayon. Pakisubukan ulit.",
     "retry": "Subukan ulit",
     "about": "Ang Glazecalc ay isang libreng glaze calculator para sa mga potter.",
-    "aboutLink": "Tungkol sa Glazecalc"
+    "aboutLink": "Tungkol sa Glazecalc",
+    "saveCopy": "Mag-save ng kopya sa mga recipe ko",
+    "savedCopy": "Na-save sa mga recipe mo.",
+    "batchPlaceholder": "hal. 1000"
   },
   "firing": {
     "heading": "Pagpapaputok",

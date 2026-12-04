@@ -6,7 +6,8 @@ import { PAGE_LANGUAGE } from '../../i18n/language';
 import { REFERENCE_LANGUAGE_LIST } from '../materials/reference-text';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
-import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
+import { SITE, type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
+import { languagePrefix } from '../../../../lib/regions/languages';
 
 /** The guides, in the order a new potter would read them; title and text are message keys. */
 export const GUIDES = [
@@ -143,16 +144,28 @@ export class GuidesPage {
     { name: 'Glazecalc', path: '/' },
     { name: translate('nav.guides'), path: '/guides' }
   ]);
-  protected readonly structured = computed(() =>
-    referencePage(
+  protected readonly structured = computed(() => {
+    const prefix = languagePrefix(this.language);
+    return referencePage(
       withoutBrand(translate('titles.guides')),
       translate('meta.guides'),
       '/guides',
       this.crumbs(),
       'CollectionPage',
-      this.language
-    )
-  );
+      this.language,
+      {
+        mainEntity: {
+          '@type': 'ItemList',
+          itemListElement: this.guides.map((guide, idx) => ({
+            '@type': 'ListItem',
+            position: idx + 1,
+            name: translate(guide.title),
+            url: `${SITE}${prefix}${guide.path}`
+          }))
+        }
+      }
+    );
+  });
   /**
    * The reference pages, each in the languages it is translated into: the cone chart and the standard
    * materials in REFERENCE_LANGUAGES (English is the first), the famous glazes in every language.

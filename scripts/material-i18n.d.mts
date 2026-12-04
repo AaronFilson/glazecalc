@@ -1,4 +1,17 @@
 export const OUT: string;
+/** Localized generic material names and synonyms by language (`data/material-names.json`). */
+export function materialNames(): Record<string, Record<string, { name: string; aliases: string[] }>>;
+/** Published famous glazes grouped by standard material slug. */
+export function famousGlazesByMaterial(): Record<string, Array<{ slug: string; names: Record<string, string> }>>;
+/** Extra localized name, alias, and famous-glaze entries added to `/i18n/materials/<lang>[/<slug>].json`. */
+export function extraMaterialEntries(
+  language: string,
+  options?: {
+    namesByLang?: Record<string, Record<string, { name: string; aliases: string[] }>>;
+    famousBySlug?: Record<string, Array<{ slug: string; names: Record<string, string> }>> | null;
+    materials?: Array<{ name: string }> | null;
+  }
+): Record<string, string>;
 /** The standard materials, as lib/catalog/data/materials.ndjson has them. */
 export function standardMaterials(): Array<{
   name: string;

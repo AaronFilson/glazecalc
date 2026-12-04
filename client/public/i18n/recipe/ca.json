@@ -188,7 +188,8 @@
     "blendName": "Fer una sèrie a partir de {title}",
     "share": "Compartir",
     "shareName": "Compartir {title}",
-    "showWorking": "Mostrar el càlcul"
+    "showWorking": "Mostrar el càlcul",
+    "quickStart": "Proveu un exemple:"
   },
   "analysis": {
     "oldCopy": "{name} es va desar amb una versió anterior de Glazecalc, sense la seva PF, així que queda fora. Torneu-lo a afegir a la recepta per comptar-lo.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Desactivat per defecte, perquè una etiqueta lliurada a algú no mostri preus. Fa servir els preus desats al compte.",
     "cost": "Cost de la tanda {cost}: {perUnit} per {unit, select, lb {lliura} other {quilogram}} d’esmalt sec, colorants i additius inclosos.",
     "costPartial": "Els materials amb preu costen {cost}. Sense preu per a {list}.",
-    "worked": "El càlcul: com s’obté la fórmula de Seger a partir de les quantitats, pas a pas, com a full de treball"
+    "worked": "El càlcul: com s’obté la fórmula de Seger a partir de les quantitats, pas a pas, com a full de treball",
+    "showQr": "Imprimir un codi QR per obrir aquesta recepta",
+    "qrAlt": "Codi QR per obrir «{title}»",
+    "copyMarkdown": "Copiar com a Markdown",
+    "markdownCopied": "Copiat com a Markdown."
   },
   "cost": {
     "heading": "Cost",
@@ -629,7 +634,8 @@
     "loi": "Pèrdua al foc",
     "expansion": "Dilatació tèrmica, calculada",
     "expansionValue": "{value} ×10⁻⁶ per °C",
-    "expansionNote": "La dilatació és una estimació per comparar esmalts, no un valor mesurat: el percentatge en pes de cada òxid cuit multiplicat pel seu coeficient, amb els coeficients de Digitalfire (que Glazy també fa servir, seguint West i Gerrow). Cap a on es mou d’un esmalt a un altre és més segur que en quina mesura."
+    "expansionNote": "La dilatació és una estimació per comparar esmalts, no un valor mesurat: el percentatge en pes de cada òxid cuit multiplicat pel seu coeficient, amb els coeficients de Digitalfire (que Glazy també fa servir, seguint West i Gerrow). Cap a on es mou d’un esmalt a un altre és més segur que en quina mesura.",
+    "checksHeading": "Què vigilar"
   },
   "limits": {
     "heading": "Límits",
@@ -995,7 +1001,10 @@
     "failed": "Ara mateix no s’ha pogut obrir la recepta. Torneu-ho a provar.",
     "retry": "Torneu-ho a provar",
     "about": "Glazecalc és una calculadora d’esmalts gratuïta per a ceramistes.",
-    "aboutLink": "Quant a Glazecalc"
+    "aboutLink": "Quant a Glazecalc",
+    "saveCopy": "Desar una còpia a les meves receptes",
+    "savedCopy": "S’ha desat a les vostres receptes.",
+    "batchPlaceholder": "p. ex. 1000"
   },
   "firing": {
     "heading": "Cocció",

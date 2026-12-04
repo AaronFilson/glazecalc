@@ -56,6 +56,14 @@
       "account": {
         "title": "account আৰু settings",
         "text": "Settings, আপোনাৰ password, two-step sign-in, আৰু ইয়াত ৰখা সকলো কিছুৰ download।"
+      },
+      "solve": {
+        "title": "এটা লক্ষ্যৰ বাবে সমাধান কৰক",
+        "text": "এটা ইউনিটি সূত্ৰ বা অক্সাইড বিশ্লেষণ টাইপ কৰক আৰু আপোনাৰ হাতত থকা উপকৰণৰ পৰা এটা ৰেচিপি গঢ়ক."
+      },
+      "assistants": {
+        "title": "AI সহায়কসমূহ",
+        "text": "ৰসায়ন পৰীক্ষা কৰিবলৈ বা আপোনাৰ নোটবুক পঢ়িবলৈ MCP-ৰ জৰিয়তে Claude, Copilot, Cursor বা Gemini সংযোগ কৰক."
       }
     },
     "newHere": "unity formulas ত নতুন? <advice>পৰামৰ্শৰ পৃষ্ঠা</advice> ত মৌলিক কথাবোৰ ব্যাখ্যা কৰা হৈছে, আৰু <about>বিষয়ক পৃষ্ঠা</about> ত Glazecalc কেনেকৈ কাম কৰে সেইটো কোৱা হৈছে।"

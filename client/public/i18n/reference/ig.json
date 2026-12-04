@@ -6,7 +6,9 @@
     "lead": "Ihe {count} dị n''ọbá akwụkwọ Glazecalc, site na feldspar na ụrọ ruo frit na isi iyi boron, nke ọ bụla nwere nyocha oxide ya na ihe ize ndụ ya.",
     "intro": "Usoro ọ bụla na Glazecalc nwere ike iji ihe ndị a. Ibe ọ bụla na-enye nyocha oxide na ntinye unity nke Glazecalc ji arụ ọrụ, ihe ize ndụ dịka ọbá akwụkwọ si dee ha, na ebe ọnụ ọgụgụ ndị ahụ si.",
     "careAbout": "Tupu i metụ ihe glaze ọ bụla, gụọ <mixing>Ịgwakọta n''enweghị ihe ize ndụ na ikuku dị ọcha</mixing> na <home>Enyela ezinụlọ gị nsí</home>.",
-    "own": "Ihe nke gị, ndị echekwara n''akaụntụ gị, dị na <own>ibe Ihe m</own>. <cones>Chaatị cone</cones> na-edepụta okpomọkụ cone."
+    "own": "Ihe nke gị, ndị echekwara n''akaụntụ gị, dị na <own>ibe Ihe m</own>. <cones>Chaatị cone</cones> na-edepụta okpomọkụ cone.",
+    "filterLabel": "Chọọ n’ime ihe eji arụ ọrụ",
+    "filterPlaceholder": "Aha, aha ọzọ ma ọ bụ formula"
   },
   "material": {
     "lead": "Ihe a na-ejikarị n''ọbá akwụkwọ Glazecalc: nyocha oxide ya, ntinye unity ya na ihe ize ndụ ya.",
@@ -47,7 +49,8 @@
     "useHeading": "Jiri ya n''usoro",
     "use": "Tinye {name} n''usoro na Glazecalc calculator ka ị hụ ihe ọ na-eme unity formula nke glaze.",
     "useLink": "Mepee calculator usoro",
-    "allLink": "Ihe niile a na-ejikarị"
+    "allLink": "Ihe niile a na-ejikarị",
+    "usedInFamous": "E ji ya mee glaze ndị a ma ama"
   },
   "cones": {
     "crumb": "Chaatị cone",

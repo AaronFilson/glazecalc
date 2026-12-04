@@ -56,6 +56,14 @@
       "account": {
         "title": "Kaonty sy fandrindrana",
         "text": "Fandrindrana, ny tenimiafinao, fidirana dingana roa, ary fampidinana izay rehetra tehirizinao eto."
+      },
+      "solve": {
+        "title": "Kajio ho amin’ny tanjona",
+        "text": "Soraty ny raikipohy UMF na famakafakana ôksida ary manamboara recette avy amin’ny akora anananao."
+      },
+      "assistants": {
+        "title": "Mpanampy AI",
+        "text": "Ampifandraiso amin’ny alalan’ny MCP i Claude, Copilot, Cursor na Gemini mba hanamarinana ny simia na hamakiana ny kahienao."
       }
     },
     "newHere": "Vaovao amin’ny raikipohy UMF? Ny <advice>pejy torohevitra</advice> dia manazava ny fototra, ary ny <about>pejy momba</about> dia milaza ny fomba fiasan’ny Glazecalc."

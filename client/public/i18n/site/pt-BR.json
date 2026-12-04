@@ -40,7 +40,15 @@
     "umfGroups": "Os fundentes fazem o esmalte fundir, a alumina enrijece o fundido e a sílica forma o vidro. Comparar esses três grupos explica por que um esmalte é brilhante e outro fosco, ou por que um escorre enquanto outro fica parado, e mostra como substituir uma matéria-prima que não é mais vendida.",
     "readAdvice": "Leia mais dicas sobre esmaltes",
     "closingHeading": "Pronto quando você estiver.",
-    "closingText": "Teste a calculadora agora e depois crie uma conta para manter o que você fez."
+    "closingText": "Teste a calculadora agora e depois crie uma conta para manter o que você fez.",
+    "presetLeach": "Celadon Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Transparente cone 6",
+    "presetCone6Title": "Transparente cone 6",
+    "presetCone6Caption": "Um esmalte transparente de grês para cone 6 fundido com boro, em partes por peso.",
+    "partsOf": "Partes de {name}",
+    "pasteRecipe": "Colar uma receita",
+    "resetExample": "Redefinir quantidades"
   },
   "about": {
     "title": "Sobre o Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Escreva a dica.",
     "fetchFailed": "Houve um erro ao obter as informações da dica.",
     "saved": "Dica adicionada aos registros com sucesso.",
-    "saveFailed": "Houve um erro ao enviar as informações da dica."
+    "saveFailed": "Houve um erro ao enviar as informações da dica.",
+    "filterLabel": "Filtrar dicas",
+    "defectsLink": "Vendo gretamento, encolhimento, furinhos ou descascamento? Veja <basics>defeitos de esmalte em Esmaltes desde o básico</basics> e <making>testes em Como fazer um esmalte</making>."
   },
   "assistants": {
     "title": "Use o Glazecalc no seu assistente de IA",

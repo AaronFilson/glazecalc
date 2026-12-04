@@ -607,11 +607,12 @@ describe('pages in each language', () => {
       'client/public/i18n/guides/firing/de.md',
       'client/public/i18n/guides/de.json'
     ]);
-    // A material's page in a language: that language's labels, notes and hazards, and the data.
+    // A material's page in a language: that language's labels, notes and hazards, localized generic names, and the data.
     expect(pageSources('/materials/cornwall-stone', 'de')).to.deep.equal([
       'client/public/i18n/reference/de.json',
       'client/public/i18n/records/de.json',
-      'lib/catalog/data/materials.ndjson'
+      'lib/catalog/data/materials.ndjson',
+      'data/material-names.json'
     ]);
     expect(pageSources('/materials/cornwall-stone', 'en')).to.include('client/public/i18n/records/en.json');
     expect(pageSources('/terms', 'fr')).to.deep.equal(['client/public/i18n/site/fr.json']);
@@ -1118,8 +1119,9 @@ describe('pages in each language', () => {
   it("sends a language's code written in other letters to the code as written, on this site", async () => {
     for (const [from, to] of [
       ['/DE/guides', '/de/guides'],
+      ['/DE/cones/', '/de/cones'],
       ['/pt-pt/guides/firing?x=1', '/pt-PT/guides/firing?x=1'],
-      ['/Pt-Pt', '/pt-PT'],
+      ['/Pt-Pt', '/pt-PT/'],
       ['/EN/guides', '/guides'],
       ['/En', '/'],
       ['/DE//evil.example', '/de//evil.example'],
@@ -1248,9 +1250,14 @@ describe('search result descriptions', () => {
       '/sitemap.xml'
     ]);
     for (const pathname of urls) {
-      expect(PUBLIC_PAGES.includes(pathname) || pathname === '/mcp' || pathname === '/sitemap.xml', pathname).to.equal(
-        true
-      );
+      expect(
+        PUBLIC_PAGES.includes(pathname) ||
+          pathname === '/mcp' ||
+          pathname === '/sitemap.xml' ||
+          pathname === '/.well-known/oauth-protected-resource' ||
+          pathname === '/downloads/glazecalc-dictation.zip',
+        pathname
+      ).to.equal(true);
     }
   });
 });

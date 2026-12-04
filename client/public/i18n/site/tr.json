@@ -40,7 +40,15 @@
     "umfGroups": "Ergiticiler sırrı eritir, alümina ergiyiği katılaştırır, silis ise camı oluşturur. Bu üç grubu karşılaştırmak, bir sırrın neden parlak, ötekinin neden mat olduğunu ya da biri akarken ötekinin neden yerinde kaldığını açıklar ve artık satılmayan bir hammaddenin nasıl değiştirileceğini gösterir.",
     "readAdvice": "Daha fazla sır tavsiyesi okuyun",
     "closingHeading": "Hazır olduğunuzda buradayız.",
-    "closingText": "Hesaplayıcıyı şimdi deneyin, sonra yaptıklarınızı saklamak için bir hesap oluşturun."
+    "closingText": "Hesaplayıcıyı şimdi deneyin, sonra yaptıklarınızı saklamak için bir hesap oluşturun.",
+    "presetLeach": "Leach 4321 seladon",
+    "presetLeachTitle": "Leach 4321 Seladon Sırrı",
+    "presetCone6": "6 numaralı piramit şeffaf",
+    "presetCone6Title": "6 numaralı piramit şeffaf sır",
+    "presetCone6Caption": "Ağırlıkça kısım olarak, bor ergiticili 6 numaralı piramit şeffaf stoneware sırrı.",
+    "partsOf": "{name} kısmı",
+    "pasteRecipe": "Reçete yapıştır",
+    "resetExample": "Miktarları sıfırla"
   },
   "about": {
     "title": "Glazecalc hakkında",
@@ -294,7 +302,9 @@
     "contentMissing": "Tavsiyeyi yazın.",
     "fetchFailed": "Tavsiye bilgileri alınırken bir hata oluştu.",
     "saved": "Tavsiye kayıtlarına başarıyla eklendi.",
-    "saveFailed": "Tavsiye bilgileri gönderilirken bir hata oluştu."
+    "saveFailed": "Tavsiye bilgileri gönderilirken bir hata oluştu.",
+    "filterLabel": "Tavsiyeleri filtrele",
+    "defectsLink": "Sır çatlağı, toplanma, iğne deliği veya kavlama mı görüyorsunuz? <basics>Sırlamanın temel ilkeleri rehberinde sır kusurları</basics> ve <making>Sır nasıl hazırlanır rehberinde test</making> bölümlerine bakın."
   },
   "assistants": {
     "title": "Glazecalc’i yapay zekâ asistanınızla kullanma",

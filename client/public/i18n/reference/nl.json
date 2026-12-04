@@ -6,7 +6,9 @@
     "lead": "De {count} grondstoffen in de standaardbibliotheek van Glazecalc, van veldspaten en klei tot fritten en boorbronnen, elk met zijn oxideanalyse en zijn gevaren.",
     "intro": "Elk recept in Glazecalc kan deze grondstoffen gebruiken. Elke pagina geeft de oxideanalyse en de bijdrage aan de Segerformule waarmee Glazecalc rekent, de gevaren zoals de bibliotheek ze vermeldt, en waar de cijfers vandaan komen.",
     "careAbout": "Lees <mixing>Veilig mengen en ventileren</mixing> en <home>Vergiftig uw gezin niet</home> voordat u glazuurgrondstoffen hanteert.",
-    "own": "Uw eigen grondstoffen, opgeslagen in uw account, staan op de pagina <own>Grondstoffen</own>. De <cones>kegeltabel</cones> vermeldt de temperaturen van de kegels."
+    "own": "Uw eigen grondstoffen, opgeslagen in uw account, staan op de pagina <own>Grondstoffen</own>. De <cones>kegeltabel</cones> vermeldt de temperaturen van de kegels.",
+    "filterLabel": "Grondstoffen filteren",
+    "filterPlaceholder": "Naam, synoniem of formule"
   },
   "material": {
     "lead": "Een standaardgrondstof in de bibliotheek van Glazecalc: de oxideanalyse, de bijdrage aan de Segerformule en de gevaren.",
@@ -47,7 +49,8 @@
     "useHeading": "Gebruik het in een recept",
     "use": "Voeg {name} toe aan een recept in de Glazecalc-calculator om te zien wat het doet met de Segerformule van een glazuur.",
     "useLink": "Open de receptcalculator",
-    "allLink": "Alle standaardgrondstoffen"
+    "allLink": "Alle standaardgrondstoffen",
+    "usedInFamous": "Gebruikt in beroemde glazuren"
   },
   "cones": {
     "crumb": "Kegeltabel",

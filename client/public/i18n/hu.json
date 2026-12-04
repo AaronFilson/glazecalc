@@ -60,7 +60,8 @@
     "accountTitle": "Fiókja és beállításai",
     "trash": "Lomtár",
     "signOut": "Kijelentkezés",
-    "createAccount": "Ingyenes fiók létrehozása"
+    "createAccount": "Ingyenes fiók létrehozása",
+    "tryCalculator": "A kalkulátor kipróbálása"
   },
   "trial": {
     "label": "Próbahasználat",
@@ -73,7 +74,9 @@
     "discardFailed": "A próbahasználatot nem sikerült elvetni. Kérjük, próbálja újra."
   },
   "signedOut": {
-    "recipeLost": "A rendszer kijelentkeztette, mielőtt a(z) „{title}” recept módosításai mentésre kerültek volna, ezért ezek elvesztek."
+    "recipeLost": "A rendszer kijelentkeztette, mielőtt a(z) „{title}” recept módosításai mentésre kerültek volna, ezért ezek elvesztek.",
+    "recipeWaiting": "A munkamenete lejárt, mielőtt a(z) „{title}” mentésre került volna. Jelentkezzen be itt újra a visszaállításhoz.",
+    "recipeRestored": "A(z) „{title}” nem mentett módosításait visszaállítottuk."
   },
   "footer": {
     "site": "Webhely",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Nem sikerült betölteni a meglévő nyersanyagait. Kérjük, próbálja újra.",
-    "saveFailed": "Nem sikerült menteni a meglévő nyersanyagait. Kérjük, próbálja újra."
+    "saveFailed": "Nem sikerült menteni a meglévő nyersanyagait. Kérjük, próbálja újra.",
+    "onHand": "Készleten",
+    "manageOnHand": "Meglévő nyersanyagok megjelölése",
+    "savePool": "Mentés a meglévő nyersanyagaimként",
+    "saved": "Mentve a meglévő nyersanyagai közé."
   },
   "notice": {
     "label": "A fordításról",
@@ -416,5 +423,8 @@
     "glassFormers": "Üvegképzők – RO₂",
     "wildcards": "Egyéb oxidok",
     "ratio": "SiO₂ : Al₂O₃ arány: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Megnyitás és módosítás a kalkulátorban"
   }
 }

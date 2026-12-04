@@ -60,7 +60,8 @@
     "accountTitle": "Váš účet a nastavenia",
     "trash": "Kôš",
     "signOut": "Odhlásiť sa",
-    "createAccount": "Vytvoriť bezplatný účet"
+    "createAccount": "Vytvoriť bezplatný účet",
+    "tryCalculator": "Vyskúšať kalkulačku"
   },
   "trial": {
     "label": "Váš skúšobný prístup",
@@ -73,7 +74,9 @@
     "discardFailed": "Skúšobný prístup sa nepodarilo zahodiť. Skúste to, prosím, znova."
   },
   "signedOut": {
-    "recipeLost": "Odhlásenie prebehlo skôr, ako sa uložili vaše zmeny v „{title}“, takže sa stratili."
+    "recipeLost": "Odhlásenie prebehlo skôr, ako sa uložili vaše zmeny v „{title}“, takže sa stratili.",
+    "recipeWaiting": "Relácia sa skončila skôr, ako sa recept „{title}“ uložil. Prihláste sa tu znova a obnovte ho.",
+    "recipeRestored": "Neuložené zmeny v recepte „{title}“ boli obnovené."
   },
   "footer": {
     "site": "Web",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Vašu zásobu surovín sa nepodarilo načítať. Skúste to, prosím, znova.",
-    "saveFailed": "Vašu zásobu surovín sa nepodarilo uložiť. Skúste to, prosím, znova."
+    "saveFailed": "Vašu zásobu surovín sa nepodarilo uložiť. Skúste to, prosím, znova.",
+    "onHand": "V zásobe",
+    "manageOnHand": "Označiť suroviny v zásobe",
+    "savePool": "Uložiť ako moje suroviny v zásobe",
+    "saved": "Uložené do vašich surovín v zásobe."
   },
   "notice": {
     "label": "O tomto preklade",
@@ -416,5 +423,8 @@
     "glassFormers": "Sklotvorné oxidy – RO₂",
     "wildcards": "Ostatné oxidy",
     "ratio": "Pomer oxidu kremičitého k oxidu hlinitému: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Otvoriť a upraviť v kalkulačke"
   }
 }

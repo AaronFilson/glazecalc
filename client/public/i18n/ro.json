@@ -60,7 +60,8 @@
     "accountTitle": "Contul și setările dumneavoastră",
     "trash": "Coșul de reciclare",
     "signOut": "Deconectați-vă",
-    "createAccount": "Creați un cont gratuit"
+    "createAccount": "Creați un cont gratuit",
+    "tryCalculator": "Încercați calculatorul"
   },
   "trial": {
     "label": "Perioada dumneavoastră de probă",
@@ -73,7 +74,9 @@
     "discardFailed": "Nu s-a putut renunța la perioada de probă. Încercați din nou."
   },
   "signedOut": {
-    "recipeLost": "Sesiunea s-a închis înainte ca modificările din „{title}” să fie salvate, așa că s-au pierdut."
+    "recipeLost": "Sesiunea s-a închis înainte ca modificările din „{title}” să fie salvate, așa că s-au pierdut.",
+    "recipeWaiting": "Sesiunea s-a încheiat înainte ca „{title}” să fie salvată. Conectați-vă din nou aici pentru a o restaura.",
+    "recipeRestored": "Modificările nesalvate din „{title}” au fost restaurate."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Materiile prime din stoc nu au putut fi încărcate. Încercați din nou.",
-    "saveFailed": "Materiile prime din stoc nu au putut fi salvate. Încercați din nou."
+    "saveFailed": "Materiile prime din stoc nu au putut fi salvate. Încercați din nou.",
+    "onHand": "În stoc",
+    "manageOnHand": "Marcați materiile prime din stoc",
+    "savePool": "Salvați ca materiile mele prime din stoc",
+    "saved": "S-a salvat în materiile prime din stoc."
   },
   "notice": {
     "label": "Despre această traducere",
@@ -416,5 +423,8 @@
     "glassFormers": "Formatori de sticlă – RO₂",
     "wildcards": "Alți oxizi",
     "ratio": "Raportul silice–alumină: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Deschideți și ajustați în calculator"
   }
 }

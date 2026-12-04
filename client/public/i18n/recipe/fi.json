@@ -188,7 +188,8 @@
     "blendName": "Tee seos kohteesta {title}",
     "share": "Jaa",
     "shareName": "Jaa {title}",
-    "showWorking": "Näytä laskukulku"
+    "showWorking": "Näytä laskukulku",
+    "quickStart": "Kokeile esimerkkiä:"
   },
   "analysis": {
     "oldCopy": "Lisäaine {name} on tallennettu Glazecalcin vanhemmalla versiolla ilman polttohäviötä, joten se jätetään pois. Lisää se reseptiin uudelleen, jotta se lasketaan mukaan.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Oletuksena pois, jotta toiselle annetussa lapussa ei näy hintoja. Käyttää tilin mukana säilytettyjä hintoja.",
     "cost": "Erän kustannus {cost}: {perUnit} {unit, select, lb {paunaa} other {kilogrammaa}} kohti kuivaa lasitetta, väriaineet ja lisäaineet mukaan lukien.",
     "costPartial": "Hinnoitellut raaka-aineet maksavat {cost}. Hintaa ei ole: {list}.",
-    "worked": "Laskukulku: miten Segerin kaava syntyy määristä, vaihe vaiheelta, työlomakkeena"
+    "worked": "Laskukulku: miten Segerin kaava syntyy määristä, vaihe vaiheelta, työlomakkeena",
+    "showQr": "Tulosta QR-koodi tämän reseptin avaamiseen",
+    "qrAlt": "QR-koodi reseptin ”{title}” avaamiseen",
+    "copyMarkdown": "Kopioi Markdown-muodossa",
+    "markdownCopied": "Kopioitu Markdown-muodossa."
   },
   "cost": {
     "heading": "Kustannus",
@@ -629,7 +634,8 @@
     "loi": "Polttohäviö",
     "expansion": "Lämpölaajeneminen, laskettu",
     "expansionValue": "{value} ×10⁻⁶ / °C",
-    "expansionNote": "Laajeneminen on arvio lasitteiden vertailuun, ei mitattu arvo: kunkin poltetun oksidin painoprosentti kerrottuna sen kertoimella, Digitalfiren kertoimilla (joita myös Glazy käyttää, West ja Gerrow mukaillen). Se, mihin suuntaan arvo siirtyy lasitteesta toiseen, on varmempaa kuin se, kuinka paljon."
+    "expansionNote": "Laajeneminen on arvio lasitteiden vertailuun, ei mitattu arvo: kunkin poltetun oksidin painoprosentti kerrottuna sen kertoimella, Digitalfiren kertoimilla (joita myös Glazy käyttää, West ja Gerrow mukaillen). Se, mihin suuntaan arvo siirtyy lasitteesta toiseen, on varmempaa kuin se, kuinka paljon.",
+    "checksHeading": "Huomioitavaa"
   },
   "limits": {
     "heading": "Raja-arvot",
@@ -995,7 +1001,10 @@
     "failed": "Reseptiä ei voitu avata juuri nyt. Yritä uudelleen.",
     "retry": "Yritä uudelleen",
     "about": "Glazecalc on ilmainen lasitelaskin keraamikoille.",
-    "aboutLink": "Tietoja Glazecalcista"
+    "aboutLink": "Tietoja Glazecalcista",
+    "saveCopy": "Tallenna kopio omiin resepteihin",
+    "savedCopy": "Tallennettu omiin resepteihin.",
+    "batchPlaceholder": "esim. 1000"
   },
   "firing": {
     "heading": "Poltto",

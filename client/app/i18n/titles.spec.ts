@@ -15,6 +15,8 @@ describe('TranslatedTitles', () => {
       'meta.description': 'The site',
       'meta.guides': 'About guides',
       'meta.material': 'All about {name}.',
+      'titles.famousGlaze': '{name} glaze - Glazecalc',
+      'meta.famousGlaze': '{name} ({native}) glaze: ceramic unity formula.',
       'meta.materialLong':
         'This is an extra-long translated description template for {name} in the pottery studio ceramic raw material library whose base text already reaches right near the search snippet character limit.'
     },
@@ -154,5 +156,53 @@ describe('TranslatedTitles', () => {
       root: { data: {}, firstChild: { data, firstChild: null } }
     } as unknown as RouterStateSnapshot);
     expect(read('name="description"')).toBe('All about Quartz (crystalline) — SiO₂ 100%.');
+  });
+
+  it('deduplicates repeated glaze words and redundant native names in famous glaze titles and descriptions', async () => {
+    const { cleanFamousDescription, cleanFamousTitle, isNativeRedundant, shortTitleName, truncateDescription } =
+      await import('./titles');
+    expect(shortTitleName('Bangladeshi Porcelain Clear (Traditional Feldspathic Glaze)', 30)).toBe(
+      'Bangladeshi Porcelain Clear'
+    );
+    expect(isNativeRedundant('Oribe', 'Oribe')).toBe(true);
+    expect(isNativeRedundant('Oribe (織部)', '織部')).toBe(true);
+    expect(isNativeRedundant('Oribe', '織部')).toBe(false);
+    expect(cleanFamousTitle('\uE000 glaze - Glazecalc', 'Ababi Basalt Glaze')).toBe('Ababi Basalt Glaze - Glazecalc');
+    expect(cleanFamousTitle('\uE000 glaze - Glazecalc', 'Oribe')).toBe('Oribe glaze - Glazecalc');
+    expect(cleanFamousTitle('\uE000の釉薬 - Glazecalc', 'アバビ玄武岩釉')).toBe('アバビ玄武岩釉 - Glazecalc');
+
+    const desc = cleanFamousDescription(
+      '\uE000 (\uE001) glaze: historical ceramic formula and modern lead-free match.',
+      'Ababi Basalt Glaze',
+      'Ababi Basalt Glaze'
+    );
+    expect(desc).toBe('Ababi Basalt Glaze: historical ceramic formula and modern lead-free match.');
+
+    // Clause-boundary, word-boundary, and hard-slice truncation within limit.
+    const longClause = 'A'.repeat(90) + ', ' + 'B'.repeat(40) + ', ' + 'C'.repeat(50);
+    expect([...truncateDescription(longClause, 150)].length).toBeLessThanOrEqual(150);
+    const longWords = 'word '.repeat(40);
+    expect([...truncateDescription(longWords, 120)].length).toBeLessThanOrEqual(120);
+    const noSpaces = 'x'.repeat(180);
+    expect([...truncateDescription(noSpaces, 120)].length).toBe(120);
+
+    // TranslatedTitles integration for titles.famousGlaze + meta.famousGlaze.
+    const { title, read } = setup('en');
+    const strategy = TestBed.inject(TranslatedTitles);
+    vi.spyOn(strategy, 'buildTitle').mockReturnValue('titles.famousGlaze');
+    strategy.updateTitle({
+      root: {
+        data: {},
+        firstChild: {
+          data: {
+            description: 'meta.famousGlaze',
+            titleParams: { name: 'Ababi Basalt Glaze', native: 'Ababi Basalt Glaze' }
+          },
+          firstChild: null
+        }
+      }
+    } as unknown as RouterStateSnapshot);
+    expect(title()).toBe('Ababi Basalt Glaze - Glazecalc');
+    expect(read('name="description"')).toBe('Ababi Basalt Glaze: ceramic unity formula.');
   });
 });

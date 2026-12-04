@@ -33,6 +33,7 @@ import { MaterialsPage } from './materials-page';
 import { REFERENCE_LANGUAGE_LIST } from './reference-text';
 import {
   STANDARD_MATERIALS,
+  localizedMaterialLabel,
   materialBySlug,
   materialDescriptionSummary,
   materialNamed,
@@ -84,6 +85,18 @@ describe('the standard materials', () => {
   it('know whether a material has a flux to base its unity on', () => {
     expect(hasFlux(named('Whiting'))).toBe(true);
     expect(hasFlux(named('Silica'))).toBe(false);
+  });
+
+  it('lead with the localized generic name and keep English in parentheses without touching trade names', () => {
+    expect(localizedMaterialLabel(named('Silica'), 'de', 'Quarzmehl')).toBe('Quarzmehl (Silica)');
+    expect(localizedMaterialLabel(named('Silica'), 'ja', '珪石')).toBe('珪石 (Silica)');
+    expect(localizedMaterialLabel(named('Slaked Lime (Calcium Hydroxide)'), 'de', 'Gelöschter Kalk')).toBe(
+      'Gelöschter Kalk (Slaked Lime)'
+    );
+    expect(localizedMaterialLabel(named('Amakusa Pottery Stone (天草陶石)'), 'ja')).toBe(
+      '天草陶石 (Amakusa Pottery Stone)'
+    );
+    expect(localizedMaterialLabel(named('Ferro Frit 3134'), 'de')).toBe('Ferro Frit 3134');
   });
 });
 
@@ -798,5 +811,102 @@ describe('the cone chart', () => {
       url: 'https://glazecalcapp.com/cones',
       mainEntity: { '@type': 'Dataset' }
     });
+  });
+
+  it('leads with localized material names, filters /materials client-side, and deduplicates per-material i18n loads', async () => {
+    expect(localizedMaterialLabel(named('Silica'), 'en', 'Quarzmehl')).toBe('Silica');
+    expect(localizedMaterialLabel(named('Silica'), 'de', 'Quarzmehl')).toBe('Quarzmehl (Silica)');
+    expect(localizedMaterialLabel(named('Ferro Frit 3134'), 'de', undefined)).toBe('Ferro Frit 3134');
+    expect(localizedMaterialLabel(named('Amakusa Pottery Stone (天草陶石)'), 'ja', undefined)).toBe(
+      '天草陶石 (Amakusa Pottery Stone)'
+    );
+    expect(localizedMaterialLabel({ name: 'Rice Hull Ash (Tro trấu)' }, 'vi', undefined)).toBe(
+      'Tro trấu (Rice Hull Ash)'
+    );
+    expect(localizedMaterialLabel({ name: 'Orthoclase (theoretical)' }, 'de', 'Kalifeldspat (theoretisch)')).toBe(
+      'Kalifeldspat (theoretisch) (Orthoclase)'
+    );
+
+    // Filter input on MaterialsPage narrows displayed links and shows nothingMatches when empty.
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [...testProviders(), provideRouter([])]
+    });
+    const listFixture = TestBed.createComponent(MaterialsPage);
+    await listFixture.whenStable();
+    const filterInput = listFixture.nativeElement.querySelector('#materials-search') as HTMLInputElement;
+    expect(filterInput).not.toBeNull();
+    filterInput.value = 'wollastonite';
+    filterInput.dispatchEvent(new Event('input'));
+    await settle(listFixture);
+    expect(listFixture.nativeElement.textContent).toContain('Wollastonite');
+
+    filterInput.value = 'zzzz-no-match-material';
+    filterInput.dispatchEvent(new Event('input'));
+    await settle(listFixture);
+    expect(listFixture.nativeElement.textContent).toContain('Nothing matches');
+
+    // Deduplicated per-material i18n fetch between materialWords and materialTitleParams in non-English browser mode.
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [
+        ...testProviders(),
+        provideRouter([]),
+        { provide: PAGE_LANGUAGE, useValue: 'de' },
+        { provide: REFERENCE_LANGUAGE_LIST, useValue: ['en', 'de'] }
+      ]
+    });
+    TestBed.inject(TranslocoService).setActiveLang('de');
+    const route = { paramMap: convertToParamMap({ slug: 'silica' }) } as unknown as ActivatedRouteSnapshot;
+    const [wordsPromise, paramsPromise] = TestBed.runInInjectionContext(() => [
+      materialWords(route, {} as never) as Promise<boolean>,
+      materialTitleParams(route, {} as never) as Promise<{ name: string }>
+    ]);
+    httpMock().expectOne('/i18n/materials/de/silica.json').flush({ 'name.silica': 'Quarzmehl' });
+    const [, params] = await Promise.all([wordsPromise, paramsPromise]);
+    expect(params).toEqual({ name: 'Quarzmehl (Silica)' });
+    TestBed.inject(TranslocoService).setActiveLang('en');
+
+    // MaterialDescriptionSummaryResolver + MaterialInfoPage On hand toggle & localized famous-glaze JSON.
+    const { materialDescriptionSummaryResolver } = await import('./material-route');
+    const summary = await TestBed.runInInjectionContext(() => materialDescriptionSummaryResolver(route, {} as never));
+    expect(summary).toContain('SiO₂');
+
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [
+        ...testProviders(),
+        provideRouter([]),
+        { provide: PAGE_LANGUAGE, useValue: 'de' },
+        { provide: REFERENCE_LANGUAGE_LIST, useValue: ['en', 'de'] },
+        { provide: ActivatedRoute, useValue: { data: of({ material: named('Silica') }) } }
+      ]
+    });
+    const transloco = TestBed.inject(TranslocoService);
+    transloco.setTranslation(
+      { 'materials.famous.silica': JSON.stringify([{ slug: 'shino', name: 'Shino-Glasur' }]) },
+      'de'
+    );
+    transloco.setActiveLang('de');
+    vi.spyOn(TestBed.inject(AuthService), 'hasSession').mockReturnValue(true);
+    const infoFixture = TestBed.createComponent(MaterialInfoPage);
+    await infoFixture.whenStable();
+    expect(infoFixture.nativeElement.textContent).toContain('Shino-Glasur');
+
+    const shelfBtn = [...infoFixture.nativeElement.querySelectorAll('button')].find((b: HTMLButtonElement) =>
+      b.textContent?.includes('On hand')
+    ) as HTMLButtonElement;
+    expect(shelfBtn).not.toBeUndefined();
+    shelfBtn.click();
+    httpMock()
+      .expectOne(API + '/shelf')
+      .flush({ shelf: [] });
+    await settle(infoFixture);
+    httpMock()
+      .expectOne({ method: 'PUT', url: API + '/shelf' })
+      .flush({ shelf: ['Silica'] });
+    await settle(infoFixture);
+    expect(shelfBtn.getAttribute('aria-pressed')).toBe('true');
+    transloco.setActiveLang('en');
   });
 });

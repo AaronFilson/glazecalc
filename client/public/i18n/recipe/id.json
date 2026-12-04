@@ -188,7 +188,8 @@
     "blendName": "Buat campuran dari {title}",
     "share": "Bagikan",
     "shareName": "Bagikan {title}",
-    "showWorking": "Tampilkan perhitungannya"
+    "showWorking": "Tampilkan perhitungannya",
+    "quickStart": "Coba contoh:"
   },
   "analysis": {
     "oldCopy": "{name} disimpan oleh versi lama Glazecalc, tanpa LOI-nya, sehingga tidak disertakan. Tambahkan lagi ke resep untuk menghitungnya.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Mati secara bawaan, sehingga tiket yang diserahkan kepada orang lain tidak menampilkan harga. Memakai harga yang disimpan bersama akun Anda.",
     "cost": "Biaya batch {cost}: {perUnit} per {unit, select, lb {pon} other {kilogram}} glasir kering, termasuk pewarna dan aditif.",
     "costPartial": "Biaya bahan yang memiliki harga: {cost}. Tidak ada harga untuk {list}.",
-    "worked": "Perhitungannya: bagaimana formula Seger berasal dari jumlah, langkah demi langkah, sebagai lembar kerja"
+    "worked": "Perhitungannya: bagaimana formula Seger berasal dari jumlah, langkah demi langkah, sebagai lembar kerja",
+    "showQr": "Cetak kode QR untuk membuka resep ini",
+    "qrAlt": "Kode QR untuk membuka {title}",
+    "copyMarkdown": "Salin sebagai Markdown",
+    "markdownCopied": "Tersalin sebagai Markdown."
   },
   "cost": {
     "heading": "Biaya",
@@ -629,7 +634,8 @@
     "loi": "Susut pijar",
     "expansion": "Pemuaian termal, terhitung",
     "expansionValue": "{value} ×10⁻⁶ per °C",
-    "expansionNote": "Ekspansi adalah perkiraan untuk membandingkan glasir, bukan nilai yang diukur: persen berat setiap oksida setelah dibakar dikali koefisiennya, dengan koefisien Digitalfire (yang juga dipakai Glazy, menurut West dan Gerrow). Arah perubahannya dari satu glasir ke glasir lain lebih pasti daripada seberapa besar."
+    "expansionNote": "Ekspansi adalah perkiraan untuk membandingkan glasir, bukan nilai yang diukur: persen berat setiap oksida setelah dibakar dikali koefisiennya, dengan koefisien Digitalfire (yang juga dipakai Glazy, menurut West dan Gerrow). Arah perubahannya dari satu glasir ke glasir lain lebih pasti daripada seberapa besar.",
+    "checksHeading": "Yang perlu diperhatikan"
   },
   "limits": {
     "heading": "Batas",
@@ -995,7 +1001,10 @@
     "failed": "Resep tidak dapat dibuka saat ini. Silakan coba lagi.",
     "retry": "Coba lagi",
     "about": "Glazecalc adalah kalkulator glasir gratis untuk pembuat keramik.",
-    "aboutLink": "Tentang Glazecalc"
+    "aboutLink": "Tentang Glazecalc",
+    "saveCopy": "Simpan salinan ke resep saya",
+    "savedCopy": "Tersimpan ke resep Anda.",
+    "batchPlaceholder": "mis. 1000"
   },
   "firing": {
     "heading": "Pembakaran",

@@ -6,7 +6,9 @@
     "lead": "Materials {count} muri library isanzwe ya Glazecalc, uhereye kuri feldspar n’amabumba kugeza kuri frits n’isoko za boron, buri kimwe gifite isesengura rya oxide n’akaga kacyo.",
     "intro": "Buri resiperi muri Glazecalc ishobora gukoresha izi materials. Buri paji itanga isesengura rya oxide n’uruhare muri unity formula Glazecalc ikoresha, akaga nk’uko library ibibika, n’aho imibare ituruka.",
     "careAbout": "Mbere yo gufata material yose y’ikoti, soma <mixing>Kuvanga mu mutekano n’uguhumeka</mixing> na <home>Ntukagirire uburozi umuryango wawe</home>.",
-    "own": "Materials zawe bwite, zibitswe muri konti yawe, ziri kuri <own>paji ya Materials</own>. <cones>Cone chart</cones> itondekanya ubushyuhe bwa cones."
+    "own": "Materials zawe bwite, zibitswe muri konti yawe, ziri kuri <own>paji ya Materials</own>. <cones>Cone chart</cones> itondekanya ubushyuhe bwa cones.",
+    "filterLabel": "Shungura materials",
+    "filterPlaceholder": "Izina, irindi zina cyangwa formula"
   },
   "material": {
     "lead": "Standard material muri library ya Glazecalc: isesengura rya oxide ryacyo, uruhare muri unity formula n’akaga kacyo.",
@@ -47,7 +49,8 @@
     "useHeading": "Yikoreshe muri resiperi",
     "use": "Ongeramo {name} muri resiperi muri calculator ya Glazecalc kugira ngo urebe icyo ikora kuri unity formula y’ikoti.",
     "useLink": "Fungura calculator ya resiperi",
-    "allLink": "Standard materials zose"
+    "allLink": "Standard materials zose",
+    "usedInFamous": "Ikoreshwa mu makoti azwi"
   },
   "cones": {
     "crumb": "Cone chart",

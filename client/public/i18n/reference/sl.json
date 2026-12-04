@@ -6,7 +6,9 @@
     "lead": "Surovine iz standardne knjižnice Glazecalc (skupaj {count}), od glinencev in glin do frit in virov bora, vsaka z oksidno analizo in nevarnostmi.",
     "intro": "Vsak recept v Glazecalc lahko uporabi te surovine. Vsaka stran navaja oksidno analizo in prispevek k Segerjevi formuli, iz katerih Glazecalc izhaja, nevarnosti, kakor jih navaja knjižnica, in od kod izvirajo podatki.",
     "careAbout": "Preden ravnate s katero koli glazurno surovino, preberite <mixing>Varno mešanje in prezračevanje</mixing> in <home>Ne zastrupite svoje družine</home>.",
-    "own": "Vaše lastne surovine, shranjene v vašem računu, so na <own>strani Surovine</own>. Temperature stožcev navaja <cones>preglednica stožcev</cones>."
+    "own": "Vaše lastne surovine, shranjene v vašem računu, so na <own>strani Surovine</own>. Temperature stožcev navaja <cones>preglednica stožcev</cones>.",
+    "filterLabel": "Filter surovin",
+    "filterPlaceholder": "Ime, sinonim ali formula"
   },
   "material": {
     "lead": "Standardna surovina v knjižnici Glazecalc: njena oksidna analiza, prispevek k Segerjevi formuli in nevarnosti.",
@@ -47,7 +49,8 @@
     "useHeading": "Uporaba v receptu",
     "use": "Dodajte surovino {name} v recept v kalkulatorju Glazecalc in videli boste, kaj naredi s Segerjevo formulo glazure.",
     "useLink": "Odpri kalkulator receptov",
-    "allLink": "Vse standardne surovine"
+    "allLink": "Vse standardne surovine",
+    "usedInFamous": "Uporabljeno v znanih glazurah"
   },
   "cones": {
     "crumb": "Preglednica stožcev",

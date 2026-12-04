@@ -40,7 +40,15 @@
     "umfGroups": "Topitelji čine da se glazura topi, glinica čini rastop gušćim, a silicijum-dioksid gradi staklo. Poređenje ove tri grupe objašnjava zašto je jedna glazura sjajna a druga mat, ili zašto jedna curi dok druga ostaje na mestu, i pokazuje kako da zamenite sirovinu koja se više ne prodaje.",
     "readAdvice": "Pročitajte više saveta za glazure",
     "closingHeading": "Spremni kad i vi.",
-    "closingText": "Isprobajte kalkulator odmah, zatim napravite nalog da biste sačuvali ono što ste napravili."
+    "closingText": "Isprobajte kalkulator odmah, zatim napravite nalog da biste sačuvali ono što ste napravili.",
+    "presetLeach": "Lič 4321",
+    "presetLeachTitle": "Lič 4321 seladon",
+    "presetCone6": "Prozirna za kupu 6",
+    "presetCone6Title": "Prozirna glazura za kupu 6",
+    "presetCone6Caption": "Prozirna glazura za kameninu sa bornim topiteljem za kupu 6, u masenim delovima.",
+    "partsOf": "Delovi za {name}",
+    "pasteRecipe": "Nalepi recept",
+    "resetExample": "Resetuj količine"
   },
   "about": {
     "title": "O aplikaciji Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Napišite savet.",
     "fetchFailed": "Došlo je do greške pri preuzimanju saveta.",
     "saved": "Savet je uspešno dodat.",
-    "saveFailed": "Došlo je do greške pri slanju saveta."
+    "saveFailed": "Došlo je do greške pri slanju saveta.",
+    "filterLabel": "Filtriraj savete",
+    "defectsLink": "Vidite pucanje, povlačenje, rupičavost ili ljuštenje glazure? Pogledajte <basics>greške glazure u vodiču Glaziranje od samih osnova</basics> i <making>ispitivanje u vodiču Kako napraviti glazuru</making>."
   },
   "assistants": {
     "title": "Koristite Glazecalc iz svog AI asistenta",

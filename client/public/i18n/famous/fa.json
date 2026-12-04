@@ -34,7 +34,9 @@
     "makingGuide": "نحوه ساخت لعاب",
     "sourcesHeading": "منابع",
     "link": "بازکردن",
-    "opened": "مطالعه‌شده در {date}"
+    "opened": "مطالعه‌شده در {date}",
+    "homeSafety": "خانواده خود را مسموم نکنید",
+    "relatedHeading": "لعاب‌های مشهور مرتبط"
   },
   "local": {
     "heading": "با مواد محلی شما",

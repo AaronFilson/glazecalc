@@ -60,7 +60,8 @@
     "accountTitle": "El vostre compte i configuració",
     "trash": "Paperera",
     "signOut": "Tancar la sessió",
-    "createAccount": "Crear un compte gratuït"
+    "createAccount": "Crear un compte gratuït",
+    "tryCalculator": "Provar la calculadora"
   },
   "trial": {
     "label": "El vostre període de prova",
@@ -73,7 +74,9 @@
     "discardFailed": "No s’ha pogut descartar la prova. Torneu-ho a provar."
   },
   "signedOut": {
-    "recipeLost": "La sessió s’ha tancat abans que es desessin els canvis a «{title}», de manera que s’han perdut."
+    "recipeLost": "La sessió s’ha tancat abans que es desessin els canvis a «{title}», de manera que s’han perdut.",
+    "recipeWaiting": "La sessió ha acabat abans que es desés «{title}». Torneu a iniciar la sessió aquí per recuperar-la.",
+    "recipeRestored": "S’han recuperat els canvis sense desar de «{title}»."
   },
   "footer": {
     "site": "Lloc web",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "No s’han pogut obtenir els materials disponibles. Torneu-ho a provar.",
-    "saveFailed": "No s’han pogut desar els materials disponibles. Torneu-ho a provar."
+    "saveFailed": "No s’han pogut desar els materials disponibles. Torneu-ho a provar.",
+    "onHand": "Disponible",
+    "manageOnHand": "Marcar els materials disponibles",
+    "savePool": "Desar com els meus materials disponibles",
+    "saved": "Desat als vostres materials disponibles."
   },
   "notice": {
     "label": "Sobre aquesta traducció",
@@ -416,5 +423,8 @@
     "glassFormers": "Formadors de vidre - RO₂",
     "wildcards": "Altres òxids",
     "ratio": "Relació sílice/alúmina: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Obrir i ajustar a la calculadora"
   }
 }

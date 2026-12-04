@@ -13,7 +13,14 @@ import { fixed, upTo } from '../../shared/format';
 import { textDigitsFor, withTextDigits } from '../../shared/text-digits';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
-import { PAGE_MODIFIED, type Crumb, StructuredData, article, pageAddress } from '../../shared/structured-data';
+import {
+  PAGE_MODIFIED,
+  PAGE_PUBLISHED,
+  type Crumb,
+  StructuredData,
+  article,
+  pageAddress
+} from '../../shared/structured-data';
 import { GuideContents, SectionLinks } from './guide-contents';
 import { Block, Guide, GuideSection, Inline, Reading, blocks } from './guide-document';
 import { GuideInline, GuideRow, InlineContext } from './guide-inline';
@@ -78,18 +85,49 @@ export class GuideView implements InlineContext {
   protected readonly referenceOffered = REFERENCE_LANGUAGES.includes(this.language);
   private readonly pathname = inject(DOCUMENT).location.pathname;
   private readonly pageModified = inject(PAGE_MODIFIED);
+  private readonly pagePublished = inject(PAGE_PUBLISHED);
+  /** Resolved last-modified date (YYYY-MM-DD) for both Article JSON-LD and the visible guide header. */
+  protected readonly lastUpdated = computed(() => {
+    const address = pageAddress(this.language, this.pathname);
+    return this.guide().modified ?? this.pageModified(address);
+  });
+  /** Key raw materials referenced in glazing-basics and making-a-glaze, giving direct links to their pages. */
+  protected readonly commonMaterials = computed(() => {
+    const p = pagePath(this.pathname).replace(/\/+$/, '');
+    if (p !== '/guides/glazing-basics' && p !== '/guides/making-a-glaze') return [];
+    return [
+      { name: 'Silica', path: '/materials/silica' },
+      { name: 'China Clay', path: '/materials/china-clay' },
+      { name: 'Orthoclase', path: '/materials/orthoclase' },
+      { name: 'Nepheline Syenite (typical)', path: '/materials/nepheline-syenite-typical' },
+      { name: 'Whiting', path: '/materials/whiting' },
+      { name: 'Dolomite', path: '/materials/dolomite' },
+      { name: 'Talc', path: '/materials/talc' },
+      { name: 'Wollastonite (Vansil W)', path: '/materials/wollastonite-vansil-w' },
+      { name: 'Zinc Oxide', path: '/materials/zinc-oxide' },
+      { name: 'Barium Carbonate', path: '/materials/barium-carbonate' },
+      { name: 'Strontium Carbonate', path: '/materials/strontium-carbonate' },
+      { name: 'Lithium Carbonate', path: '/materials/lithium-carbonate' },
+      { name: 'Bone Ash', path: '/materials/bone-ash' },
+      { name: 'Soda Ash', path: '/materials/soda-ash' },
+      { name: 'Ferro Frit 3134', path: '/materials/ferro-frit-3134' },
+      { name: 'Ferro Frit 3124', path: '/materials/ferro-frit-3124' },
+      { name: 'Ferro Frit 3110', path: '/materials/ferro-frit-3110' }
+    ];
+  });
   /** What search engines read about the guide (shared/structured-data.ts). */
   protected readonly structured = computed(() => {
-    const { title, lead, modified, language } = this.guide();
+    const { title, lead, language } = this.guide();
     const address = pageAddress(this.language, this.pathname);
     return article(
       title,
       lead,
       language ?? this.textLanguage() ?? this.language,
       address,
-      modified ?? this.pageModified(address),
+      this.lastUpdated(),
       this.crumbs(),
-      this.language
+      this.language,
+      { published: this.pagePublished(address) }
     );
   });
   /** The trail to the guide: what the page shows (gc-breadcrumb) and search engines read (above). */

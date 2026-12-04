@@ -40,7 +40,15 @@
     "umfGroups": "Flux hufanya glaze iyeyuke, alumina huifanya myeyuko kuwa mgumu, na silika huunda kioo. Kulinganisha makundi hayo matatu kunaeleza kwa nini glaze moja ni ya kung’aa na nyingine ni matte, au kwa nini moja inatiririka huku nyingine ikibaki mahali pake, na kunaonyesha jinsi ya kubadilisha malighafi isiyouzwa tena.",
     "readAdvice": "Soma ushauri zaidi wa glaze",
     "closingHeading": "Tuko tayari ukiwa tayari.",
-    "closingText": "Jaribu kikokotoo sasa, kisha fungua akaunti ili kuhifadhi ulichotengeneza."
+    "closingText": "Jaribu kikokotoo sasa, kisha fungua akaunti ili kuhifadhi ulichotengeneza.",
+    "presetLeach": "Glaze ya Leach 4321",
+    "presetLeachTitle": "Celadon ya Leach 4321",
+    "presetCone6": "Koni 6 angavu",
+    "presetCone6Title": "Koni 6 angavu",
+    "presetCone6Caption": "Glaze angavu ya stoneware ya koni 6 yenye flux ya boroni, kwa sehemu kwa uzito.",
+    "partsOf": "Sehemu za {name}",
+    "pasteRecipe": "Bandika kichocheo",
+    "resetExample": "Weka upya kiasi"
   },
   "about": {
     "title": "Kuhusu Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Andika ushauri.",
     "fetchFailed": "Kulikuwa na hitilafu katika kupata taarifa za ushauri.",
     "saved": "Imefanikiwa kuongezwa kwenye rekodi za ushauri.",
-    "saveFailed": "Kulikuwa na hitilafu katika kutuma taarifa za ushauri."
+    "saveFailed": "Kulikuwa na hitilafu katika kutuma taarifa za ushauri.",
+    "filterLabel": "Chuja ushauri",
+    "defectsLink": "Unaona crazing, crawling, pinholes au shivering? Tazama <basics>kasoro za glaze katika Misingi ya glaze</basics> na <making>majaribio katika Jinsi ya kutengeneza glaze</making>."
   },
   "assistants": {
     "title": "Tumia Glazecalc kutoka kwa msaidizi wako wa AI",

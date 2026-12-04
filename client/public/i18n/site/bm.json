@@ -40,7 +40,15 @@
     "umfGroups": "Fluxw bɛ glaze yelen, alumina bɛ glaze yelenlen gɛlɛya, ani silica bɛ verre dabɔ. O jɛkulu saba sumali b’a ɲɛfɔ mun na glaze kelen manamanalen don ani tɔ kelen manamanabali don, walima mun na kelen bɛ woyo k’a sɔrɔ tɔ kelen bɛ jɔ a sigiyɔrɔ la, ani a b’a jira baarakɛminɛn dɔ bɛ bila nɔ na cogo min na ni a tɛ feere tugun.",
     "readAdvice": "Glaze laadilikan caman wɛrɛ kalan",
     "closingHeading": "A labɛnnen bɛ waati o waati.",
-    "closingText": "Jatebɔlan kɔrɔbɔ sisan, o kɔ kɔnti dɔ dabɔ walasa k’i ye min dabɔ mara."
+    "closingText": "Jatebɔlan kɔrɔbɔ sisan, o kɔ kɔnti dɔ dabɔ walasa k’i ye min dabɔ mara.",
+    "presetLeach": "Glaze Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Cone 6 jɛlen",
+    "presetCone6Title": "Cone 6 jɛlen",
+    "presetCone6Caption": "Cone 6 stoneware glaze jɛlen min flux ye boron ye, girinya yɔrɔw la.",
+    "partsOf": "{name} yɔrɔw",
+    "pasteRecipe": "Glaze kɛcogo dɔ nɔrɔ",
+    "resetExample": "Hakɛw kɔsegi"
   },
   "about": {
     "title": "Glazecalc ko la",
@@ -294,7 +302,9 @@
     "contentMissing": "Laadilikan sɛbɛn.",
     "fetchFailed": "Fili kɛra laadilikan kunnafoniw sɔrɔli la.",
     "saved": "A ɲɛna farali la laadilikan sɛbɛnw kan.",
-    "saveFailed": "Fili kɛra laadilikan kunnafoniw cili la."
+    "saveFailed": "Fili kɛra laadilikan kunnafoniw cili la.",
+    "filterLabel": "Laadilikan sɛgɛsɛgɛ",
+    "defectsLink": "I bɛ crazing, crawling, pinholing walima shivering ye wa? <basics>Glaze kɔɔw Glaze baarakɛcogo juw kɔnɔ</basics> ani <making>kɔrɔbɔli Glaze bɛ dilan cogo di kɔnɔ</making> lajɛ."
   },
   "assistants": {
     "title": "Baara kɛ ni Glazecalc ye i ka IA dɛmɛbaga fɛ",

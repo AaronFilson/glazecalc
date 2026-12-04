@@ -60,7 +60,8 @@
     "accountTitle": "Uw account en instellingen",
     "trash": "Prullenbak",
     "signOut": "Uitloggen",
-    "createAccount": "Gratis account aanmaken"
+    "createAccount": "Gratis account aanmaken",
+    "tryCalculator": "Calculator proberen"
   },
   "trial": {
     "label": "Uw proefperiode",
@@ -73,7 +74,9 @@
     "discardFailed": "De proefperiode wissen is niet gelukt. Probeer het opnieuw."
   },
   "signedOut": {
-    "recipeLost": "U bent uitgelogd voordat uw wijzigingen in “{title}” waren opgeslagen, dus ze zijn verloren gegaan."
+    "recipeLost": "U bent uitgelogd voordat uw wijzigingen in “{title}” waren opgeslagen, dus ze zijn verloren gegaan.",
+    "recipeWaiting": "Uw sessie is verlopen voordat “{title}” was opgeslagen. Log hier opnieuw in om het te herstellen.",
+    "recipeRestored": "Uw niet-opgeslagen wijzigingen in “{title}” zijn hersteld."
   },
   "footer": {
     "site": "Website",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Uw grondstoffen in voorraad konden niet worden opgehaald. Probeer het opnieuw.",
-    "saveFailed": "Uw grondstoffen in voorraad konden niet worden opgeslagen. Probeer het opnieuw."
+    "saveFailed": "Uw grondstoffen in voorraad konden niet worden opgeslagen. Probeer het opnieuw.",
+    "onHand": "In voorraad",
+    "manageOnHand": "Grondstoffen in voorraad markeren",
+    "savePool": "Opslaan als mijn grondstoffen in voorraad",
+    "saved": "Opgeslagen bij uw grondstoffen in voorraad."
   },
   "notice": {
     "label": "Over deze vertaling",
@@ -416,5 +423,8 @@
     "glassFormers": "Glasvormers – RO₂",
     "wildcards": "Overige oxiden",
     "ratio": "Verhouding siliciumoxide tot aluminiumoxide: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Openen en aanpassen in calculator"
   }
 }

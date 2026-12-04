@@ -34,7 +34,9 @@
     "makingGuide": "Unsaon paghimo ug glaze",
     "sourcesHeading": "Mga tinubdan",
     "link": "Ablihi",
-    "opened": "nabasa {date}"
+    "opened": "nabasa {date}",
+    "homeSafety": "Ayaw pagpalason sa pamilya",
+    "relatedHeading": "May kalabotan nga bantog nga mga glaze"
   },
   "local": {
     "heading": "Uban sa imong lokal nga materyales",

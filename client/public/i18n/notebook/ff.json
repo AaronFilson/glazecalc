@@ -56,6 +56,14 @@
       "account": {
         "title": "Konte e teelte",
         "text": "Teelte, finnde maa, naatgol daawe ɗiɗi, e jippinol kala ko mooftuɗaa ɗoo."
+      },
+      "solve": {
+        "title": "Yiylo formule cible",
+        "text": "Winndu formule unitaire walla analyse oxydes, ndeen mahaa resoo gila e kuutorɗe ɗe njogiɗaa."
+      },
+      "assistants": {
+        "title": "Wallooɓe AI",
+        "text": "Jokkondir Claude, Copilot, Cursor walla Gemini rewrude e MCP ngam ƴeewtaade chimie walla janngude kaye maa."
       }
     },
     "newHere": "Aɗa hesɗi e formules unitaires? <advice>Hello wasiyaaji ndee</advice> ina faamnina tuugnorɗe ɗee, kadi <about>hello baɗte ndee</about> ina haala no Glazecalc gollortoo."

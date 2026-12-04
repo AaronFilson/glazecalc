@@ -41,6 +41,7 @@ export function deviceExport(
   }
   const prefs = copies['preferences'];
   const prices = copies['prices'];
+  const shelf = copies['shelf'];
   return {
     format: 'glazecalc-export',
     version: 1,
@@ -49,7 +50,7 @@ export function deviceExport(
     source: 'device',
     account: { id: userId },
     preferences: isBody(prefs) ? (isBody(prefs['preferences']) ? prefs['preferences'] : prefs) : {},
-    shelf: [],
+    shelf: isBody(shelf) && Array.isArray(shelf['shelf']) ? shelf['shelf'] : [],
     prices: isBody(prices) && Array.isArray(prices['prices']) ? prices['prices'] : [],
     records,
     unsent: unsent.map(({ area, op, id, body, queuedAt, state }) => ({

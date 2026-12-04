@@ -60,7 +60,8 @@
     "accountTitle": "Akaunti na mipangilio yako",
     "trash": "Tupio",
     "signOut": "Toka",
-    "createAccount": "Fungua akaunti ya bure"
+    "createAccount": "Fungua akaunti ya bure",
+    "tryCalculator": "Jaribu kikokotoo"
   },
   "trial": {
     "label": "Jaribio lako",
@@ -73,7 +74,9 @@
     "discardFailed": "Haikuwezekana kutupa jaribio. Tafadhali jaribu tena."
   },
   "signedOut": {
-    "recipeLost": "Ulitolewa kwenye akaunti kabla mabadiliko yako kwenye “{title}” hayajahifadhiwa, kwa hiyo yamepotea."
+    "recipeLost": "Ulitolewa kwenye akaunti kabla mabadiliko yako kwenye “{title}” hayajahifadhiwa, kwa hiyo yamepotea.",
+    "recipeWaiting": "Kipindi chako kiliisha kabla “{title}” haijahifadhiwa. Ingia tena hapa ili kuirudisha.",
+    "recipeRestored": "Mabadiliko yako ambayo hayakuhifadhiwa kwenye “{title}” yamerudishwa."
   },
   "footer": {
     "site": "Tovuti",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Malighafi ulizo nazo hazikuweza kupatikana. Tafadhali jaribu tena.",
-    "saveFailed": "Malighafi ulizo nazo hazikuweza kuhifadhiwa. Tafadhali jaribu tena."
+    "saveFailed": "Malighafi ulizo nazo hazikuweza kuhifadhiwa. Tafadhali jaribu tena.",
+    "onHand": "Ninayo",
+    "manageOnHand": "Weka alama malighafi ulizo nazo",
+    "savePool": "Hifadhi kama malighafi nilizo nazo",
+    "saved": "Imehifadhiwa kwenye malighafi ulizo nazo."
   },
   "notice": {
     "label": "Kuhusu tafsiri hii",
@@ -416,5 +423,8 @@
     "glassFormers": "Vitengeneza kioo - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Uwiano wa Silika kwa Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Fungua na urekebishe kwenye kikokotoo"
   }
 }

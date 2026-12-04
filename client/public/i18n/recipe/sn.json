@@ -188,7 +188,8 @@
     "blendName": "Gadzira blend kubva ku {title}",
     "share": "Share",
     "shareName": "Share {title}",
-    "showWorking": "Ratidza basa rakaitwa"
+    "showWorking": "Ratidza basa rakaitwa",
+    "quickStart": "Edza muenzaniso:"
   },
   "analysis": {
     "oldCopy": "{name} yakachengetwa neversion yekare yeGlazecalc, isina LOI yayo, saka yabviswa. Wedzera zvakare mu recipe kuti iverengwe.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Haitaridzwi nekusarudzwa, kuti pepa rekuyera risaratidze mitengo kana richipihwa munhu. Inoshandisa mitengo yakachengetwa neakaunti yako.",
     "cost": "Mutengo webatch {cost}: {perUnit} pa {unit, select, lb {pound} other {kilogram}} yeglaze yakaoma, pamwe neColorants ne additives.",
     "costPartial": "Zvinhu zvine mitengo zvinodhura {cost}. Hapana mutengo wa {list}.",
-    "worked": "Basa: kuti unity formula inobva sei pakuwanda, sitepe nesitepe, sewoksheti"
+    "worked": "Basa: kuti unity formula inobva sei pakuwanda, sitepe nesitepe, sewoksheti",
+    "showQr": "Dhinda QR code yekuvhura recipe iyi",
+    "qrAlt": "QR code yekuvhura {title}",
+    "copyMarkdown": "Kopa seMarkdown",
+    "markdownCopied": "Yakopwa seMarkdown."
   },
   "cost": {
     "heading": "Mutengo",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Thermal expansion, yakaverengwa",
     "expansionValue": "{value} ×10⁻⁶ pa °C",
-    "expansionNote": "Expansion ifungidziro yekuenzanisa maglaze, kwete chiyero chakayerwa: weight percent yeoxide yega yega yakapiswa yakanyanyiswa necoefficient yayo, nema coefficients eDigitalfire (anoshandiswawo neGlazy, mushure maWest naGerrow). Kuti glaze inofamba sei kubva kune imwe kuenda kune imwe inovimbika kupfuura kuti inofamba zvakadii."
+    "expansionNote": "Expansion ifungidziro yekuenzanisa maglaze, kwete chiyero chakayerwa: weight percent yeoxide yega yega yakapiswa yakanyanyiswa necoefficient yayo, nema coefficients eDigitalfire (anoshandiswawo neGlazy, mushure maWest naGerrow). Kuti glaze inofamba sei kubva kune imwe kuenda kune imwe inovimbika kupfuura kuti inofamba zvakadii.",
+    "checksHeading": "Zvinhu zvekucherechedza"
   },
   "limits": {
     "heading": "Miganhu",
@@ -995,7 +1001,10 @@
     "failed": "Recipe haina kuvhurwa panguva ino. Ndapota edza zvakare.",
     "retry": "Edza zvakare",
     "about": "Glazecalc ndiyo calculator yeglaze yemahara yevabiki vembiya.",
-    "aboutLink": "Nezve Glazecalc"
+    "aboutLink": "Nezve Glazecalc",
+    "saveCopy": "Chengeta kopi kumareko angu",
+    "savedCopy": "Yachengetwa kumareko ako.",
+    "batchPlaceholder": "sokuti 1000"
   },
   "firing": {
     "heading": "Kupisa",

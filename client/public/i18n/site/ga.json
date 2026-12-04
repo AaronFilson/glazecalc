@@ -40,7 +40,15 @@
     "umfGroups": "Cuireann na floscanna an glónra ag leá, déanann an alúmana an leátán níos righne, agus déanann an tsilice an ghloine. Míníonn comparáid idir an trí ghrúpa sin cén fáth a bhfuil glónra amháin lonrach agus glónra eile neamhlonrach, nó cén fáth a ritheann ceann amháin agus a bhfanann ceann eile san áit a bhfuil sé, agus taispeánann sí conas ábhar eile a chur in áit ábhair nach ndíoltar a thuilleadh.",
     "readAdvice": "Léigh tuilleadh comhairle faoi ghlónraí",
     "closingHeading": "Réidh nuair atá tusa réidh.",
-    "closingText": "Bain triail as an áireamhán anois, ansin cruthaigh cuntas chun a ndearna tú a choinneáil."
+    "closingText": "Bain triail as an áireamhán anois, ansin cruthaigh cuntas chun a ndearna tú a choinneáil.",
+    "presetLeach": "Ceileadón Leach 4321",
+    "presetLeachTitle": "Ceileadón Leach 4321",
+    "presetCone6": "Glónra glé cón 6",
+    "presetCone6Title": "Glónra glé cón 6",
+    "presetCone6Caption": "Glónra glé cruachré do chón 6 le flosc bóróin, i gcodanna de réir meáchain.",
+    "partsOf": "Codanna d’ábhar {name}",
+    "pasteRecipe": "Greamaigh oideas",
+    "resetExample": "Athshocraigh na méideanna"
   },
   "about": {
     "title": "Faoin aip Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Scríobh an chomhairle.",
     "fetchFailed": "Tharla earráid agus an chomhairle á fáil.",
     "saved": "Cuireadh an chomhairle leis na taifid.",
-    "saveFailed": "Tharla earráid agus an chomhairle á seoladh."
+    "saveFailed": "Tharla earráid agus an chomhairle á seoladh.",
+    "filterLabel": "Scag an chomhairle",
+    "defectsLink": "An bhfeiceann tú snáithlíonrú, snámh, poill bhioráin nó spallú glónra? Féach <basics>máchaillí glónra in Glónrú ó bhunphrionsabail</basics> agus <making>tástáil in Conas glónra a dhéanamh</making>."
   },
   "assistants": {
     "title": "Glazecalc a úsáid ó do chúntóir AI",

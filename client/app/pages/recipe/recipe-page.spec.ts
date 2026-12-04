@@ -3626,5 +3626,93 @@ describe('RecipePage', () => {
         expect(text(fixture, '.recipe-shelf .library')).toContain('G-200 EU Feldspar');
       });
     });
+
+    describe('starter presets, query deep links, and editor share shortcut', () => {
+      it('loads Leach 4321 and Cone 6 Clear starter presets into an empty editor', async () => {
+        const { fixture, page } = await create([]);
+        await page['loadStarter']('leach');
+        await settle(fixture);
+        expect(page['title']()).toBe('Leach 4321 Celadon');
+        expect(page['lines']().length).toBe(4);
+
+        await page['loadStarter']('cone6');
+        await settle(fixture);
+        expect(page['title']()).toBe('Cone 6 Clear');
+        expect(page['lines']().length).toBe(5);
+      });
+
+      it('opens a material by ?material= slug, famous glazes (lead-free and lead) by ?famous= slug, and delegates shareCurrent', async () => {
+        const saved: Recipe = { _id: 'r1', title: 'Saved Clear', materials: [{ ...SILICA, amount: '50' }] };
+        const { fixture, page } = await create([saved]);
+        await page['openMaterialParam']('silica');
+        await settle(fixture);
+        expect(page['title']()).toBe('Silica');
+        expect(page['lines']().length).toBe(1);
+
+        // Reset lines to empty and open a lead-free famous glaze via ?famous=.
+        page['reset']();
+        await settle(fixture);
+        const opening = page['openFamousParam']('shino');
+        await new Promise((r) => setTimeout(r, 15));
+        httpMock()
+          .expectOne('/i18n/famous-glazes/en/shino.json')
+          .flush({
+            slug: 'shino',
+            names: { en: 'Shino' },
+            native: { name: '志野', lang: 'ja' },
+            lead: false,
+            firing: { cone: '10', atmosphere: 'reduction' },
+            recipe: {
+              lines: [
+                { record: WHITING, amount: 20 },
+                { record: SILICA, amount: 80 }
+              ],
+              additives: []
+            },
+            versions: {}
+          });
+        await opening;
+        await settle(fixture);
+        expect(page['title']()).toBe('Shino');
+
+        // Lead famous glaze opens its lead-free version instead.
+        page['reset']();
+        await settle(fixture);
+        const openingLead = page['openFamousParam']('iznik');
+        await new Promise((r) => setTimeout(r, 15));
+        httpMock()
+          .expectOne('/i18n/famous-glazes/en/iznik.json')
+          .flush({
+            slug: 'iznik',
+            names: { en: 'İznik' },
+            native: { name: 'İznik', lang: 'tr' },
+            lead: true,
+            firing: { celsius: 950, atmosphere: 'oxidation' },
+            leadFree: { tested: false, note: { en: '' }, celsius: 1050, additives: [], prefer: [] },
+            versions: {
+              US: {
+                verdict: 'close',
+                lines: [
+                  ['Ferro Frit 3110', 75],
+                  ['Silica', 25]
+                ]
+              }
+            }
+          });
+        await openingLead;
+        await settle(fixture);
+        expect(page['title']()).toContain('İznik');
+
+        // Editor shareCurrent delegates to savedList.openShare.
+        page['open'](saved);
+        await settle(fixture);
+        page['shareCurrent']('r1');
+        await settle(fixture);
+        httpMock()
+          .expectOne(API + '/share/recipe/r1')
+          .flush({ shared: false });
+        await settle(fixture);
+      });
+    });
   });
 });

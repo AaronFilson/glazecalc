@@ -188,7 +188,8 @@
     "blendName": "Waɗ jillondiral gila e {title}",
     "share": "Renndin",
     "shareName": "Renndin {title}",
-    "showWorking": "Hollit hiisa oo"
+    "showWorking": "Hollit hiisa oo",
+    "quickStart": "Ƴeewto yeru:"
   },
   "analysis": {
     "oldCopy": "{name} mooftaa ko e mbaadi ɓooyndi Glazecalc, tawa alaa LOI mum, ko noon o woppaa yaasi. Ɓeydu mo e resoo oo kadi ngam hiisaade mo.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Ñifii e tuugnorde, ngam kaayit rokkaaɗo neɗɗo woto hollir cogguuli. Ina huutoroo cogguuli mooftaaɗi e konte maa.",
     "cost": "Coggu lot {cost}: {perUnit} e kala {unit, select, lb {livre} other {kilogaraam}} émail yoorɗo, colorants e ɓeyditte jeyaa heen.",
     "costPartial": "Kuutorɗe baɗanaaɗe coggu ina njoɓa {cost}. Alaa coggu ngam {list}.",
-    "worked": "Hiisa oo: no formule unitaire ummortoo e keewe ɗee, daawal e daawal, hono kaayit golle"
+    "worked": "Hiisa oo: no formule unitaire ummortoo e keewe ɗee, daawal e daawal, hono kaayit golle",
+    "showQr": "Muul kod QR ngam udditde oo resoo",
+    "qrAlt": "Kod QR ngam udditde {title}",
+    "copyMarkdown": "Ñemmbintin hono Markdown",
+    "markdownCopied": "Ñemmbintinaama hono Markdown."
   },
   "cost": {
     "heading": "Coggu",
@@ -629,7 +634,8 @@
     "loi": "Perte au feu",
     "expansion": "Dilatation thermique, hiisaande",
     "expansionValue": "{value} ×10⁻⁶ e °C",
-    "expansionNote": "Dilatation oo ko ɓetol miijaangol ngam yerondirde émaux, wonaa limoore ɓetaande: pourcent teddeendi kala oxyde caggal wulde sowaande e coefficient mum, kam e coefficients Digitalfire (ɗi Glazy huutortoo kadi, caggal West e Gerrow). Hol bannge o dirtinta gila e émail haa e goɗɗo ɓuri laaɓtude e no foti."
+    "expansionNote": "Dilatation oo ko ɓetol miijaangol ngam yerondirde émaux, wonaa limoore ɓetaande: pourcent teddeendi kala oxyde caggal wulde sowaande e coefficient mum, kam e coefficients Digitalfire (ɗi Glazy huutortoo kadi, caggal West e Gerrow). Hol bannge o dirtinta gila e émail haa e goɗɗo ɓuri laaɓtude e no foti.",
+    "checksHeading": "Ko foti reenteede"
   },
   "limits": {
     "heading": "Keeri",
@@ -995,7 +1001,10 @@
     "failed": "Resoo oo waawaano udditeede jooni. Tiiɗno eto kadi.",
     "retry": "Eto kadi",
     "about": "Glazecalc ko kuutorɗo hiisa émail mo alaa njoɓdi ngam mahooɓe potti.",
-    "aboutLink": "Baɗte Glazecalc"
+    "aboutLink": "Baɗte Glazecalc",
+    "saveCopy": "Mooftu tummbitere e resooji am",
+    "savedCopy": "Mooftaama e resooji maa.",
+    "batchPlaceholder": "yeru 1000"
   },
   "firing": {
     "heading": "Wulde",

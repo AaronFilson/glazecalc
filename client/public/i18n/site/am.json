@@ -40,7 +40,15 @@
     "umfGroups": "ፍለክሶች ግላዙን ያቀልጣሉ፣ አሉሚና የቀለጠውን ያጠነክራል፣ ሲሊካ ደግሞ መስታወቱን ይሠራል። እነዚያን ሦስት ቡድኖች ማነጻጸር አንዱ ግላዝ ለምን አንጸባራቂ ሌላው ደብዛዛ (matte) እንደሆነ፣ ወይም አንዱ ለምን ሲፈስ ሌላው ባለበት እንደሚቆይ ያብራራል፣ ከእንግዲህ የማይሸጥን ጥሬ ዕቃ እንዴት መተካት እንደሚቻልም ያሳያል።",
     "readAdvice": "ተጨማሪ የግላዝ ምክር አንብብ",
     "closingHeading": "እርስዎ ሲዘጋጁ ዝግጁ ነው።",
-    "closingText": "ማስሊያውን አሁን ይሞክሩ፣ ከዚያ የሠሩትን ለማቆየት መለያ ይፍጠሩ።"
+    "closingText": "ማስሊያውን አሁን ይሞክሩ፣ ከዚያ የሠሩትን ለማቆየት መለያ ይፍጠሩ።",
+    "presetLeach": "ሊች 4321",
+    "presetLeachTitle": "ሊች 4321 ሴላዶን",
+    "presetCone6": "ኮን 6 ጥርት ያለ",
+    "presetCone6Title": "ኮን 6 ጥርት ያለ",
+    "presetCone6Caption": "በቦሮን ፍለክስ የሚቀልጥ የኮን 6 ጥርት ያለ የstoneware ግላዝ፣ በክብደት ክፍሎች።",
+    "partsOf": "የጥሬ ዕቃው {name} ክፍሎች",
+    "pasteRecipe": "አዘገጃጀት ለጥፍ",
+    "resetExample": "መጠኖችን ዳግም አስጀምር"
   },
   "about": {
     "title": "ስለ Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "ምክሩን ይጻፉ።",
     "fetchFailed": "የምክር መረጃውን ማምጣት አልተቻለም።",
     "saved": "ወደ ምክር መዝገቦቹ በተሳካ ሁኔታ ታክሏል።",
-    "saveFailed": "የምክር መረጃውን መላክ አልተቻለም።"
+    "saveFailed": "የምክር መረጃውን መላክ አልተቻለም።",
+    "filterLabel": "ምክር አጣራ",
+    "defectsLink": "crazing፣ crawling፣ pinholes ወይም shivering እያዩ ነው? በ<basics>የግላዝ መሠረታዊ ነገሮች ውስጥ የግላዝ ጉድለቶችን</basics> እና በ<making>ግላዝ ማዘጋጀት ውስጥ መሞከርን</making> ይመልከቱ።"
   },
   "assistants": {
     "title": "Glazecalcን ከAI ረዳትዎ ይጠቀሙ",

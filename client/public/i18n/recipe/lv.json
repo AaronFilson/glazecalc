@@ -188,7 +188,8 @@
     "blendName": "Izveidot maisījumu no receptes {title}",
     "share": "Kopīgot",
     "shareName": "Kopīgot {title}",
-    "showWorking": "Rādīt aprēķinu"
+    "showWorking": "Rādīt aprēķinu",
+    "quickStart": "Izmēģiniet piemēru:"
   },
   "analysis": {
     "oldCopy": "Izejviela {name} saglabāta ar vecāku lietotnes Glazecalc versiju bez karsēšanas zudumiem, tāpēc tā nav ieskaitīta. Lai to ieskaitītu, pievienojiet to receptei vēlreiz.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Pēc noklusējuma izslēgts, lai kādam nodotā lapā nebūtu cenu. Izmanto jūsu kontā glabātās cenas.",
     "cost": "Porcijas izmaksas {cost}: {perUnit} par {unit, select, lb {mārciņu} other {kilogramu}} sausas glazūras, ieskaitot krāsvielas un piedevas.",
     "costPartial": "Izejvielas ar cenām izmaksā {cost}. Nav cenas šādām izejvielām: {list}.",
-    "worked": "Aprēķins: kā Zēgera formula rodas no daudzumiem, soli pa solim, kā darba lapa"
+    "worked": "Aprēķins: kā Zēgera formula rodas no daudzumiem, soli pa solim, kā darba lapa",
+    "showQr": "Drukāt QR kodu šīs receptes atvēršanai",
+    "qrAlt": "QR kods receptes “{title}” atvēršanai",
+    "copyMarkdown": "Kopēt kā Markdown",
+    "markdownCopied": "Nokopēts kā Markdown."
   },
   "cost": {
     "heading": "Izmaksas",
@@ -629,7 +634,8 @@
     "loi": "Karsēšanas zudumi",
     "expansion": "Termiskā izplešanās, aprēķināta",
     "expansionValue": "{value} ×10⁻⁶ uz °C",
-    "expansionNote": "Izplešanās ir tuvinājums glazūru salīdzināšanai, nevis izmērīta vērtība: katra apdedzinātā oksīda masas procents, reizināts ar tā koeficientu, izmantojot Digitalfire koeficientus (ko izmanto arī Glazy, pēc West un Gerrow). Virziens, kādā tā mainās no vienas glazūras uz otru, ir drošāks nekā tas, par cik."
+    "expansionNote": "Izplešanās ir tuvinājums glazūru salīdzināšanai, nevis izmērīta vērtība: katra apdedzinātā oksīda masas procents, reizināts ar tā koeficientu, izmantojot Digitalfire koeficientus (ko izmanto arī Glazy, pēc West un Gerrow). Virziens, kādā tā mainās no vienas glazūras uz otru, ir drošāks nekā tas, par cik.",
+    "checksHeading": "Kam pievērst uzmanību"
   },
   "limits": {
     "heading": "Robežvērtības",
@@ -995,7 +1001,10 @@
     "failed": "Receptes atvēršana šobrīd neizdevās. Mēģiniet vēlreiz.",
     "retry": "Mēģināt vēlreiz",
     "about": "Glazecalc ir bezmaksas glazūru kalkulators keramiķiem.",
-    "aboutLink": "Par lietotni Glazecalc"
+    "aboutLink": "Par lietotni Glazecalc",
+    "saveCopy": "Saglabāt kopiju manās receptēs",
+    "savedCopy": "Saglabāts jūsu receptēs.",
+    "batchPlaceholder": "piem., 1000"
   },
   "firing": {
     "heading": "Apdedzināšana",

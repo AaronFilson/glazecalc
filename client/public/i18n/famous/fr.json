@@ -34,7 +34,9 @@
     "makingGuide": "Comment préparer un émail",
     "sourcesHeading": "Sources",
     "link": "Ouvrir",
-    "opened": "lu le {date}"
+    "opened": "lu le {date}",
+    "homeSafety": "N’empoisonnez pas votre famille",
+    "relatedHeading": "Émaux célèbres apparentés"
   },
   "local": {
     "heading": "Avec vos matières locales",

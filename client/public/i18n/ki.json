@@ -60,7 +60,8 @@
     "accountTitle": "Akaunti yaku na mĩbango",
     "trash": "Gĩtara kĩa gĩko",
     "signOut": "Uma",
-    "createAccount": "Fungũra akaunti ya tũhũ"
+    "createAccount": "Fungũra akaunti ya tũhũ",
+    "tryCalculator": "Geria kĩbatarĩkia"
   },
   "trial": {
     "label": "Kũgeria gwaku",
@@ -73,7 +74,9 @@
     "discardFailed": "Kũgeria gũtiateeka. Ta geria rĩngĩ."
   },
   "signedOut": {
-    "recipeLost": "Woire mbere ya mogarũrũku maku harĩ \"{title}\" maigwo, kwoguo nĩmorire."
+    "recipeLost": "Woire mbere ya mogarũrũku maku harĩ \"{title}\" maigwo, kwoguo nĩmorire.",
+    "recipeWaiting": "Ihinda rĩaku nĩrĩathirire mbere ya \"{title}\" kũigwo. Tonya rĩngĩ haha nĩguo ũmĩcokie.",
+    "recipeRestored": "Mogarũrũku maku marĩa mataigĩtwo harĩ \"{title}\" nĩmacokio."
   },
   "footer": {
     "site": "Handũ",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Indo iria ũrĩ nacio itiahotire gũcario. Ta geria rĩngĩ.",
-    "saveFailed": "Indo iria ũrĩ nacio itiaigĩkire. Ta geria rĩngĩ."
+    "saveFailed": "Indo iria ũrĩ nacio itiaigĩkire. Ta geria rĩngĩ.",
+    "onHand": "Ndĩ nakĩo",
+    "manageOnHand": "Ĩkĩra rũũri indo iria ũrĩ nacio",
+    "savePool": "Iga ta indo iria ndĩ nacio",
+    "saved": "Yaigirwo indo-inĩ iria ũrĩ nacio."
   },
   "notice": {
     "label": "Ũhoro wa ũtaũri ũyũ",
@@ -416,5 +423,8 @@
     "glassFormers": "Iũmbĩri cia gĩcicio - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Ũigananĩria wa Silica na Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Hingũra na ũrũngĩrĩrie thĩinĩ wa kĩbatarĩkia"
   }
 }

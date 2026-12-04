@@ -1,6 +1,6 @@
 import { Location, NgTemplateOutlet } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
-import { Router } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { ORTON, SK } from '../../../../lib/cones';
@@ -153,7 +153,7 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
  */
 @Component({
   selector: 'gc-cones-page',
-  imports: [Breadcrumb, NgTemplateOutlet, PageHeader, RichText, StructuredData, TranslocoDirective],
+  imports: [Breadcrumb, NgTemplateOutlet, PageHeader, RichText, RouterLink, StructuredData, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <gc-structured-data [data]="structured()" />
     <gc-breadcrumb [crumbs]="crumbs()" />
@@ -280,6 +280,14 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
           <article class="cone-band-card">
             <h3>{{ t(card.titleKey, card.titleParams) }}</h3>
             <p><gc-rich [text]="t(card.summaryKey, card.summaryParams)" [links]="card.links" /></p>
+            <p class="small muted">
+              @for (example of card.examples; track example.path; let last = $last) {
+                <a [routerLink]="example.path">{{ example.label }}</a>
+                @if (!last) {
+                  <span> · </span>
+                }
+              }
+            </p>
             <p class="cone-band-cta">
               <a
                 class="btn btn-primary"
@@ -521,6 +529,7 @@ export class ConesPage {
     summaryKey: string;
     summaryParams: Record<string, string | number>;
     links: Record<string, string>;
+    examples: Array<{ label: string; path: string }>;
   }> = [
     {
       band: 'low',
@@ -533,7 +542,13 @@ export class ConesPage {
       },
       summaryKey: marker('reference.cones.bandLowSummary'),
       summaryParams: {},
-      links: { iznik: '/famous-glazes/iznik', ferro3134: '/materials/ferro-frit-3134' }
+      links: { iznik: '/famous-glazes/iznik', ferro3134: '/materials/ferro-frit-3134' },
+      examples: [
+        { label: 'Jaipur Blue Pottery', path: '/famous-glazes/jaipur-blue-pottery' },
+        { label: 'Talavera Poblana', path: '/famous-glazes/talavera-poblana' },
+        { label: 'Kashan Turquoise', path: '/famous-glazes/kashan-turquoise' },
+        { label: 'Multan Kashi', path: '/famous-glazes/multan-kashi' }
+      ]
     },
     {
       band: 'mid',
@@ -551,7 +566,12 @@ export class ConesPage {
         cone: HESSELBERTH_ROY_LIMITS.cones?.['mid'] ?? '6',
         limits: formatLimitSummary(HESSELBERTH_ROY_LIMITS.unity.mid, ['SiO2', 'Al2O3', 'B2O3', 'K2O+Na2O'])
       },
-      links: { epk: '/materials/epk-kaolin', making: '/guides/making-a-glaze' }
+      links: { epk: '/materials/epk-kaolin', making: '/guides/making-a-glaze' },
+      examples: [
+        { label: 'Porcelanato Matte', path: '/famous-glazes/porcelanato-matte' },
+        { label: 'Bangladeshi Porcelain Clear', path: '/famous-glazes/bangladesh-porcelain-clear' },
+        { label: 'Ferro Frit 3124', path: '/materials/ferro-frit-3124' }
+      ]
     },
     {
       band: 'high',
@@ -569,7 +589,13 @@ export class ConesPage {
         cone: HESSELBERTH_ROY_LIMITS.cones?.['high'] ?? '10',
         limits: formatLimitSummary(HESSELBERTH_ROY_LIMITS.unity.high, ['SiO2', 'Al2O3', 'K2O+Na2O', 'CaO'])
       },
-      links: { oribe: '/famous-glazes/oribe', shino: '/famous-glazes/shino', silica: '/materials/silica' }
+      links: { oribe: '/famous-glazes/oribe', shino: '/famous-glazes/shino', silica: '/materials/silica' },
+      examples: [
+        { label: 'Longquan Celadon', path: '/famous-glazes/longquan-celadon' },
+        { label: 'Seger Porcelain', path: '/famous-glazes/seger-porcelain' },
+        { label: 'Albany Slip', path: '/famous-glazes/albany-slip' },
+        { label: 'Sawankhalok Celadon', path: '/famous-glazes/sawankhalok-celadon' }
+      ]
     }
   ];
 
@@ -775,9 +801,16 @@ export class ConesPage {
           '@type': 'Dataset',
           name,
           description,
+          inLanguage: this.translated ? this.language : 'en',
+          isAccessibleForFree: true,
           license: 'https://opensource.org/license/mit',
           creator: AUTHOR,
-          variableMeasured: ['Pyrometric cone number', 'Temperature (°C)', 'Temperature (°F)', 'Heating rate (°C/h)'],
+          variableMeasured: [
+            translate('reference.cones.cone'),
+            translate('reference.cones.celsius'),
+            translate('reference.cones.fahrenheit'),
+            '°C/h'
+          ],
           citation: [ORTON.published.source, ORTON.chart.source, SK.standardUrl]
         }
       }

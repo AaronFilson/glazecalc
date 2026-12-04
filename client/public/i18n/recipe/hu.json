@@ -188,7 +188,8 @@
     "blendName": "Keverék készítése ebből: {title}",
     "share": "Megosztás",
     "shareName": "A(z) {title} megosztása",
-    "showWorking": "A számítás menetének megjelenítése"
+    "showWorking": "A számítás menetének megjelenítése",
+    "quickStart": "Próbáljon ki egy példát:"
   },
   "analysis": {
     "oldCopy": "A(z) {name} nyersanyagot a Glazecalc egy régebbi változata mentette, izzítási veszteség (LOI) nélkül, ezért kimarad. A beszámításához adja hozzá újra a recepthez.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Alapértelmezés szerint ki van kapcsolva, hogy a másnak átadott lapon ne legyenek árak. A fiókjában őrzött árakat használja.",
     "cost": "Az adag költsége {cost}: {perUnit} {unit, select, lb {fontonként} other {kilogrammonként}} a száraz mázra, a színezőkkel és adalékokkal együtt.",
     "costPartial": "Az árral rendelkező nyersanyagok költsége {cost}. Nincs ára ennek: {list}.",
-    "worked": "A számítás menete: hogyan jön ki a Seger-képlet a mennyiségekből, lépésről lépésre, munkalapként"
+    "worked": "A számítás menete: hogyan jön ki a Seger-képlet a mennyiségekből, lépésről lépésre, munkalapként",
+    "showQr": "QR-kód nyomtatása a recept megnyitásához",
+    "qrAlt": "QR-kód a(z) „{title}” megnyitásához",
+    "copyMarkdown": "Másolás Markdownként",
+    "markdownCopied": "Markdownként kimásolva."
   },
   "cost": {
     "heading": "Költség",
@@ -629,7 +634,8 @@
     "loi": "Izzítási veszteség",
     "expansion": "Hőtágulás, számított",
     "expansionValue": "{value} ×10⁻⁶ / °C",
-    "expansionNote": "A hőtágulás a mázak összehasonlítására szolgáló becslés, nem mért érték: az egyes égetett oxidok tömegszázaléka szorozva az együtthatójával, a Digitalfire együtthatóival (amelyeket a Glazy is használ, West és Gerrow nyomán). Biztosabb, hogy melyik irányban változik az egyik mázról a másikra, mint hogy mennyivel."
+    "expansionNote": "A hőtágulás a mázak összehasonlítására szolgáló becslés, nem mért érték: az egyes égetett oxidok tömegszázaléka szorozva az együtthatójával, a Digitalfire együtthatóival (amelyeket a Glazy is használ, West és Gerrow nyomán). Biztosabb, hogy melyik irányban változik az egyik mázról a másikra, mint hogy mennyivel.",
+    "checksHeading": "Mire figyeljen?"
   },
   "limits": {
     "heading": "Határértékek",
@@ -995,7 +1001,10 @@
     "failed": "A receptet most nem sikerült megnyitni. Kérjük, próbálja újra.",
     "retry": "Újrapróbálkozás",
     "about": "A Glazecalc ingyenes mázkalkulátor fazekasoknak.",
-    "aboutLink": "A Glazecalc alkalmazásról"
+    "aboutLink": "A Glazecalc alkalmazásról",
+    "saveCopy": "Másolat mentése a saját receptjeim közé",
+    "savedCopy": "Mentve a receptjei közé.",
+    "batchPlaceholder": "pl. 1000"
   },
   "firing": {
     "heading": "Égetés",

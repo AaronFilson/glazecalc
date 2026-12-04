@@ -40,7 +40,15 @@
     "umfGroups": "Fondanții fac glazura să se topească, alumina face topitura mai vâscoasă, iar silicea formează sticla. Compararea acestor trei grupe explică de ce o glazură este lucioasă și alta mată sau de ce una curge, iar alta rămâne pe loc, și arată cum să înlocuiți o materie primă care nu se mai vinde.",
     "readAdvice": "Citiți mai multe sfaturi despre glazuri",
     "closingHeading": "Gata oricând doriți.",
-    "closingText": "Încercați calculatorul acum, apoi creați un cont pentru a păstra ce ați creat."
+    "closingText": "Încercați calculatorul acum, apoi creați un cont pentru a păstra ce ați creat.",
+    "presetLeach": "Celadon Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Transparentă con 6",
+    "presetCone6Title": "Glazură transparentă con 6",
+    "presetCone6Caption": "O glazură transparentă de gresie pentru conul 6, cu bor ca fondant, în părți de masă.",
+    "partsOf": "Părți de {name}",
+    "pasteRecipe": "Lipiți o rețetă",
+    "resetExample": "Resetați cantitățile"
   },
   "about": {
     "title": "Despre Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Scrieți sfatul.",
     "fetchFailed": "A apărut o eroare la încărcarea sfaturilor.",
     "saved": "Sfatul a fost adăugat cu succes.",
-    "saveFailed": "A apărut o eroare la trimiterea sfatului."
+    "saveFailed": "A apărut o eroare la trimiterea sfatului.",
+    "filterLabel": "Filtrați sfaturile",
+    "defectsLink": "Observați fisurare, retragerea glazurii, înțepături sau exfoliere? Consultați <basics>defectele glazurii în Bazele glazurării</basics> și <making>testarea în Cum se prepară o glazură</making>."
   },
   "assistants": {
     "title": "Folosiți Glazecalc din asistentul dumneavoastră AI",

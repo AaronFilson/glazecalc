@@ -6,7 +6,9 @@
     "lead": "{count} surovin ve standardní knihovně Glazecalc, od živců a jílů po frity a zdroje boru, u každé s jejím oxidovým rozborem a nebezpečími.",
     "intro": "Každý recept v Glazecalc může tyto suroviny používat. Každá stránka uvádí oxidový rozbor a příspěvek do Segerova vzorce, z nichž Glazecalc vychází, nebezpečí tak, jak je zaznamenává knihovna, a odkud čísla pocházejí.",
     "careAbout": "Než začnete zacházet se surovinami na glazury, přečtěte si <mixing>Bezpečné míchání a větrání</mixing> a <home>Neotravte svou rodinu</home>.",
-    "own": "Vaše vlastní suroviny, uložené ve vašem účtu, jsou na stránce <own>Suroviny</own>. <cones>Tabulka žároměrek</cones> uvádí teploty žároměrek."
+    "own": "Vaše vlastní suroviny, uložené ve vašem účtu, jsou na stránce <own>Suroviny</own>. <cones>Tabulka žároměrek</cones> uvádí teploty žároměrek.",
+    "filterLabel": "Filtrovat suroviny",
+    "filterPlaceholder": "Název, synonymum nebo vzorec"
   },
   "material": {
     "lead": "Standardní surovina v knihovně Glazecalc: její oxidový rozbor, příspěvek do Segerova vzorce a nebezpečí.",
@@ -47,7 +49,8 @@
     "useHeading": "Použití v receptu",
     "use": "Přidejte surovinu {name} do receptu v kalkulačce Glazecalc a uvidíte, co dělá se Segerovým vzorcem glazury.",
     "useLink": "Otevřít kalkulačku receptů",
-    "allLink": "Všechny standardní suroviny"
+    "allLink": "Všechny standardní suroviny",
+    "usedInFamous": "Používá se ve slavných glazurách"
   },
   "cones": {
     "crumb": "Tabulka žároměrek",

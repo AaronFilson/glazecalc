@@ -22,7 +22,7 @@ export function changedBy(path: string): string[] {
   if (COLLECTIONS.includes(name)) return [name];
   // A record put back from the Trash can be of any collection.
   if (name === 'trash') return [...COLLECTIONS];
-  if (name === 'preferences' || name === 'prices') return [name];
+  if (name === 'preferences' || name === 'prices' || name === 'shelf') return [name];
   return [];
 }
 

@@ -56,6 +56,14 @@
       "account": {
         "title": "Akoonka iyo dejinta",
         "text": "Dejinta, furaha sirta, galitaanka laba-tallaabo, iyo soo dejinta wax kasta oo aad halkan ku hayso."
+      },
+      "solve": {
+        "title": "U xalli bartilmaameed",
+        "text": "Qor unity formula ama falanqaynta oksaydhyada oo ka dhis hab walxaha aad haysato."
+      },
+      "assistants": {
+        "title": "Kaaliyayaasha AI",
+        "text": "Ku xidh Claude, Copilot, Cursor ama Gemini adigoo sii maraya MCP si aad u hubiso kimistariga ama u akhrido buuggaaga."
       }
     },
     "newHere": "Ma ku cusub tahay unity formula? <advice>Bogga talooyinku</advice> wuxuu sharxaa aasaaska, <about>bogga ku saabsanna</about> wuxuu sheegaa sida Glazecalc u shaqeeyo."

@@ -6,7 +6,9 @@
     "lead": "Meeshaalee {count} kuusaa idilee Glazecalc keessa jiran, feldspar fi suphee irraa kaasee hanga frit fi maddoota boronitti, tokkoon tokkoon isaanii qorannoo oksaayidii fi balaawwan isaanii waliin.",
     "intro": "Qophiin Glazecalc keessaa kamiyyuu meeshaalee kana fayyadamuu danda’a. Tokkoon tokkoon fuulaa qorannoo oksaayidii fi gumaacha unity Glazecalc irraa hojjetu, balaawwan akka kuusaan galmeessetti, fi lakkoofsonni eessaa akka dhufan ni kenna.",
     "careAbout": "Meeshaa glaze kamiyyuu qabuu keessan dura, <mixing>Makuu nageenya qabuu fi qilleensa naannessuu</mixing> fi <home>Maatii keessan hin summessinaa</home> dubbisaa.",
-    "own": "Meeshaaleen keessan ofii, herrega keessan keessatti olkaa’aman, <own>fuula Meeshaalee</own> irratti argamu. <cones>Gabateen cone</cones> hoo’a cone ni tarreessa."
+    "own": "Meeshaaleen keessan ofii, herrega keessan keessatti olkaa’aman, <own>fuula Meeshaalee</own> irratti argamu. <cones>Gabateen cone</cones> hoo’a cone ni tarreessa.",
+    "filterLabel": "Meeshaalee calalaa",
+    "filterPlaceholder": "Maqaa, maqaa walfakkaatu ykn foormulaa"
   },
   "material": {
     "lead": "Meeshaa idilee kuusaa Glazecalc keessaa: qorannoo oksaayidii isaa, gumaacha unity fi balaawwan isaa.",
@@ -47,7 +49,8 @@
     "useHeading": "Qophii keessatti fayyadamaa",
     "use": "Meeshaa {name} herregaa Glazecalc keessatti qophii tokkotti dabalaatii foormulaa unity glaze irratti maal akka godhu ilaalaa.",
     "useLink": "Herregaa qophii banaa",
-    "allLink": "Meeshaalee idilee hunda"
+    "allLink": "Meeshaalee idilee hunda",
+    "usedInFamous": "Glaze beekamoo keessatti kan itti fayyadaman"
   },
   "cones": {
     "crumb": "Gabatee cone",

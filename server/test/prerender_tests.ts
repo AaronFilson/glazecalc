@@ -23,6 +23,8 @@ import { adviceFiles, adviceKeys } from '../../scripts/advice-i18n.mjs';
 import {
   coneFiles,
   coneKeys,
+  extraMaterialEntries,
+  famousGlazesByMaterial,
   keysOf,
   materialFiles,
   materialKeys,
@@ -333,29 +335,54 @@ describe("the standard materials' and the cone charts' translations (scripts/mat
     expect(cones.size).to.equal(3);
     for (const key of cones) expect(material.has(key), key).to.equal(false);
     expect(material.size).to.be.above(250);
-    for (const [files, keys] of [
-      [materialFiles(), material],
-      [coneFiles(), cones]
+    for (const [files, keys, hasExtras] of [
+      [materialFiles(), material, true],
+      [coneFiles(), cones, false]
     ] as const) {
       expect(Object.keys(files).sort()).to.eql(fs.readdirSync(records).sort());
       for (const [name, text] of Object.entries(files)) {
+        const language = name.slice(0, -'.json'.length);
         const all = JSON.parse(fs.readFileSync(path.join(records, name), 'utf8')) as Record<string, string>;
+        const extras = hasExtras ? extraMaterialEntries(language) : {};
         for (const [key, value] of Object.entries(JSON.parse(text) as Record<string, string>)) {
-          expect(keys.has(key), `${name} ${key}`).to.equal(true);
-          expect(value, `${name} ${key}`).to.equal(all[key]);
+          if (key in extras) {
+            expect(value, `${name} ${key}`).to.equal(extras[key]);
+          } else {
+            expect(keys.has(key), `${name} ${key}`).to.equal(true);
+            expect(value, `${name} ${key}`).to.equal(all[key]);
+          }
         }
       }
     }
   });
 
-  it("give each material's page its own words alone, in each language but English", () => {
+  it("give each material's page its own words alone, in each language but English, and keep FAMOUS_BY_MATERIAL in sync", () => {
     const files = perMaterialFiles();
     expect(Object.keys(files)).not.to.include('en');
     expect(Object.keys(files)).to.include('de');
     const silica = JSON.parse(files['de']!['silica']!) as Record<string, string>;
-    const keys = [...keysOf(standardMaterials().find((m) => m.name === 'Silica')!)];
+    const silicaRecord = standardMaterials().find((m) => m.name === 'Silica')!;
+    const extras = extraMaterialEntries('de', {
+      famousBySlug: famousGlazesByMaterial(),
+      materials: [silicaRecord]
+    });
+    const keys = [...keysOf(silicaRecord), ...Object.keys(extras)];
     expect(Object.keys(silica).sort()).to.eql(keys.sort());
     expect(Object.keys(files['de']!)).to.have.length(pages.MATERIAL_PAGES.length);
+    const liveFamous = Object.fromEntries(
+      Object.entries(famousGlazesByMaterial()).map(([slug, list]) => [
+        slug,
+        list.map((g) => ({ slug: g.slug, name: g.names['en'] }))
+      ])
+    );
+    const stdSource = fs.readFileSync(
+      path.join(import.meta.dirname, '..', '..', 'client', 'app', 'pages', 'materials', 'standard-materials.ts'),
+      'utf8'
+    );
+    for (const [slug, list] of Object.entries(liveFamous)) {
+      expect(stdSource, `FAMOUS_BY_MATERIAL ${slug}`).to.include(slug);
+      for (const item of list) expect(stdSource, `FAMOUS_BY_MATERIAL ${slug} -> ${item.slug}`).to.include(item.slug);
+    }
   });
 
   it('hold every key in English, and the cone notes (which carry the witness cone advice) in English too', () => {

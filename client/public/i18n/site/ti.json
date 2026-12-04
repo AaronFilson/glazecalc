@@ -40,7 +40,15 @@
     "umfGroups": "መምከኽቲ (Fluxes) ነቲ ግለይዝ ከም ዝመክኽ ይገብሩ፣ ኣሉሚና ነቲ ዝመኸኸ የርግኦ፣ ሲሊካ ድማ ነቲ ብርጭቆ ይሰርሕ። ነዞም ሰለስተ ጉጅለታት ምውድዳር ስለምንታይ ሓደ ግለይዝ ኣንጸባራቒ ካልእ ድማ ደብዛዝ (matte) ከም ዝኸውን፣ ወይ ስለምንታይ ሓደ ዝፈስስ ካልእ ድማ ኣብ ቦትኡ ዝጸንሕ ከም ዝኾነ ይገልጽ፣ ከምኡውን ደጊም ዘይሽየጥ ጥረ ነገር ከመይ ከም ዝትካእ የርኢ።",
     "readAdvice": "ተወሳኺ ምኽሪ ግለይዝ ኣንብቡ",
     "closingHeading": "ምስ ተዳለኹም ጀምሩ።",
-    "closingText": "ሕጂ ነቲ ካልኩሌተር ፈትንዎ፣ ድሕሪኡ ዝሰራሕኩምዎ ንምዕቃብ ሕሳብ ፍጠሩ።"
+    "closingText": "ሕጂ ነቲ ካልኩሌተር ፈትንዎ፣ ድሕሪኡ ዝሰራሕኩምዎ ንምዕቃብ ሕሳብ ፍጠሩ።",
+    "presetLeach": "ሊች 4321",
+    "presetLeachTitle": "ሊች 4321 ሴላዶን",
+    "presetCone6": "ኮን 6 ጽሩይ",
+    "presetCone6Title": "ኮን 6 ጽሩይ",
+    "presetCone6Caption": "ብቦሮን መምከኺ ዝሰርሕ ናይ ኮን 6 ጽሩይ ግለይዝ ስቶንዌር፣ ብክፍላት ክብደት።",
+    "partsOf": "ክፍላት ናይ {name}",
+    "pasteRecipe": "ኣዘገጃጀት ለጥፉ",
+    "resetExample": "መጠናት ዳግም ኣስርዑ"
   },
   "about": {
     "title": "ብዛዕባ Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "ነቲ ምኽሪ ጽሓፉ።",
     "fetchFailed": "ሓበሬታ ምኽሪ ኣብ ምምጻእ ጌጋ ተፈጢሩ።",
     "saved": "ናብ መዛግብቲ ምኽሪ ብዓወት ተወሲኹ።",
-    "saveFailed": "ሓበሬታ ምኽሪ ኣብ ምልኣኽ ጌጋ ተፈጢሩ።"
+    "saveFailed": "ሓበሬታ ምኽሪ ኣብ ምልኣኽ ጌጋ ተፈጢሩ።",
+    "filterLabel": "ምኽሪ ኣጽርዩ",
+    "defectsLink": "ደቀቕቲ ነቓዓት (crazing)፣ ምእካብ ግለይዝ (crawling)፣ ደቀቕቲ ነዃላት (pinholing) ወይ ምቕርፋፍ ግለይዝ (shivering) ይርኣየኩም ድዩ? <basics>ጉድለታት ግለይዝ ኣብ መሰረታዊ ኣምራት ግለይዝ</basics> ከምኡውን <making>ምፍታን ኣብ ግለይዝ ከመይ ከም ዝዳሎ</making> ርኣዩ።"
   },
   "assistants": {
     "title": "Glazecalc ካብ AI ሓጋዚኹም ተጠቐሙ",

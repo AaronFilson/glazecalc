@@ -6,7 +6,9 @@
     "lead": "{count} nguyên liệu trong thư viện có sẵn của Glazecalc, từ trường thạch và đất sét đến frit và nguồn bo, mỗi loại kèm phân tích oxit và các mối nguy.",
     "intro": "Mọi công thức men trong Glazecalc đều có thể dùng các nguyên liệu này. Mỗi trang cho biết phân tích oxit và đóng góp vào công thức Seger mà Glazecalc dùng để tính, các mối nguy như thư viện ghi lại, và nguồn gốc của các số liệu.",
     "careAbout": "Trước khi xử lý bất kỳ nguyên liệu men nào, hãy đọc <mixing>Pha trộn an toàn và thông gió</mixing> và <home>Không gây ngộ độc cho gia đình bạn</home>.",
-    "own": "Nguyên liệu riêng của bạn, được lưu trong tài khoản, nằm ở <own>trang Nguyên liệu</own>. <cones>Bảng côn</cones> liệt kê nhiệt độ của các côn."
+    "own": "Nguyên liệu riêng của bạn, được lưu trong tài khoản, nằm ở <own>trang Nguyên liệu</own>. <cones>Bảng côn</cones> liệt kê nhiệt độ của các côn.",
+    "filterLabel": "Lọc nguyên liệu",
+    "filterPlaceholder": "Tên, tên đồng nghĩa hoặc công thức hóa học"
   },
   "material": {
     "lead": "Một nguyên liệu có sẵn trong thư viện Glazecalc: phân tích oxit, đóng góp vào công thức Seger và các mối nguy.",
@@ -47,7 +49,8 @@
     "useHeading": "Dùng trong công thức men",
     "use": "Thêm {name} vào một công thức men trong công cụ tính Glazecalc để xem nó tác động thế nào đến công thức Seger của men.",
     "useLink": "Mở công cụ tính công thức men",
-    "allLink": "Tất cả nguyên liệu có sẵn"
+    "allLink": "Tất cả nguyên liệu có sẵn",
+    "usedInFamous": "Được dùng trong các loại men nổi tiếng"
   },
   "cones": {
     "crumb": "Bảng côn",

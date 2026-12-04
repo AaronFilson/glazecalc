@@ -6,7 +6,9 @@
     "lead": "{count}-da walxood ee maktabadda caadiga ah ee Glazecalc, laga bilaabo feldspar-yada iyo dhoobada ilaa frit-yada iyo ilaha boron, mid kastaa leh falanqaynta oksaydhka iyo khataraha.",
     "intro": "Hab kasta oo Glazecalc ku jira wuxuu isticmaali karaa walxahan. Bog kastaa wuxuu bixiyaa falanqaynta oksaydhka iyo qaybta UMF (unity molecular formula) ee Glazecalc ka shaqeeyo, khataraha sida maktabaddu u qorto, iyo meesha tirooyinku ka yimaadeen.",
     "careAbout": "Ka hor intaadan taaban walax glaze kasta, akhri <mixing>Isku-darka ammaanka ah iyo hawo-wareejinta</mixing> iyo <home>Ha sumayn qoyskaaga</home>.",
-    "own": "Walxahaaga gaarka ah, ee akoonkaaga ku kaydsan, waxay ku jiraan <own>bogga Walxaha</own>. <cones>Shaxda cone-ka</cones> waxay liis gareysaa heerkulka cone-yada."
+    "own": "Walxahaaga gaarka ah, ee akoonkaaga ku kaydsan, waxay ku jiraan <own>bogga Walxaha</own>. <cones>Shaxda cone-ka</cones> waxay liis gareysaa heerkulka cone-yada.",
+    "filterLabel": "Shaandhee walxaha",
+    "filterPlaceholder": "Magac, la-macne ama qaacido"
   },
   "material": {
     "lead": "Walax caadi ah oo ku jirta maktabadda Glazecalc: falanqaynta oksaydhka, qaybta UMF iyo khataraha.",
@@ -47,7 +49,8 @@
     "useHeading": "Ku isticmaal hab",
     "use": "Ku dar walaxda {name} hab ku jira xisaabiyaha Glazecalc si aad u aragto waxa ay ku samayso UMF-ta glaze-ka.",
     "useLink": "Fur xisaabiyaha habka",
-    "allLink": "Dhammaan walxaha caadiga ah"
+    "allLink": "Dhammaan walxaha caadiga ah",
+    "usedInFamous": "Lagu isticmaalo glaze-yada caanka ah"
   },
   "cones": {
     "crumb": "Shaxda cone-ka",

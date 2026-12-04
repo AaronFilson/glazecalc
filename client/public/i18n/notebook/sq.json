@@ -56,6 +56,14 @@
       "account": {
         "title": "Llogaria dhe cilësimet",
         "text": "Cilësimet, fjalëkalimi juaj, identifikimi me dy hapa dhe shkarkimi i gjithçkaje që mbani këtu."
+      },
+      "solve": {
+        "title": "Zgjidhni për një objektiv",
+        "text": "Shkruani një formulë unitare ose analizë oksidesh dhe ndërtoni një recetë nga materialet që keni."
+      },
+      "assistants": {
+        "title": "Asistentët e IA-së",
+        "text": "Lidhni Claude, Copilot, Cursor ose Gemini përmes MCP për të kontrolluar kiminë ose për të lexuar fletoren tuaj."
       }
     },
     "newHere": "Të rinj te formulat unitare? <advice>Faqja e këshillave</advice> shpjegon bazat dhe <about>faqja rreth aplikacionit</about> tregon si funksionon Glazecalc."

@@ -60,7 +60,8 @@
     "accountTitle": "Hesabınız və parametrlər",
     "trash": "Zibil qutusu",
     "signOut": "Çıxış",
-    "createAccount": "Pulsuz hesab yarat"
+    "createAccount": "Pulsuz hesab yarat",
+    "tryCalculator": "Kalkulyatoru sınayın"
   },
   "trial": {
     "label": "Sınaq hesabınız",
@@ -73,7 +74,9 @@
     "discardFailed": "Sınağı silmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin."
   },
   "signedOut": {
-    "recipeLost": "\"{title}\" reseptində etdiyiniz dəyişikliklər yadda saxlanılmadan əvvəl hesabdan çıxış edildiyi üçün onlar itirildi."
+    "recipeLost": "\"{title}\" reseptində etdiyiniz dəyişikliklər yadda saxlanılmadan əvvəl hesabdan çıxış edildiyi üçün onlar itirildi.",
+    "recipeWaiting": "\"{title}\" yadda saxlanılmadan əvvəl sessiyanız bitdi. Onu bərpa etmək üçün buradan yenidən daxil olun.",
+    "recipeRestored": "\"{title}\" reseptindəki saxlanılmamış dəyişiklikləriniz bərpa edildi."
   },
   "footer": {
     "site": "Sayt",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Əldə olan xammallarınızı gətirmək mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
-    "saveFailed": "Əldə olan xammallarınızı yadda saxlamaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin."
+    "saveFailed": "Əldə olan xammallarınızı yadda saxlamaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
+    "onHand": "Əldə var",
+    "manageOnHand": "Əldə olan xammalları işarələ",
+    "savePool": "Əldə olan xammallarım kimi saxla",
+    "saved": "Əldə olan xammallarınızda saxlanıldı."
   },
   "notice": {
     "label": "Bu tərcümə haqqında",
@@ -416,5 +423,8 @@
     "glassFormers": "Şüşəəmələgətirənlər - RO₂",
     "wildcards": "Digər oksidlər",
     "ratio": "Silisium dioksid / alüminium oksid nisbəti : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Kalkulyatorda aç və tənzimlə"
   }
 }

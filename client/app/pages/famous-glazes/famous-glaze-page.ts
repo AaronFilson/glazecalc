@@ -14,16 +14,26 @@ import { Recipe } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { PreferencesService } from '../../core/preferences.service';
 import { PAGE_LANGUAGE } from '../../i18n/language';
+import { cleanFamousDescription, cleanFamousTitle, isNativeRedundant } from '../../i18n/titles';
 import { fixed, formatPlain } from '../../shared/format';
 import { REGIONS, chosenRegion } from '../../shared/library-info';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
-import { type Crumb, StructuredData, referencePage } from '../../shared/structured-data';
+import {
+  PAGE_MODIFIED,
+  PAGE_PUBLISHED,
+  type Crumb,
+  StructuredData,
+  article,
+  pageAddress,
+  withoutBrand
+} from '../../shared/structured-data';
 import { RecipeLimits } from '../recipe/recipe-limits';
 import {
   FamousGlaze,
   LocalVersion,
   celsiusText,
+  glazeFiringBlock,
   localVersion,
   nameIn,
   nativeRecipe,
@@ -48,6 +58,15 @@ const VERDICT_KEYS: Readonly<Record<LocalVersion['verdict'], string>> = {
   poor: marker('famous.local.poor')
 };
 
+const GUIDE_TITLE_KEYS: Readonly<Record<string, string>> = {
+  '/guides/glazing-basics': marker('titles.glazingBasics'),
+  '/guides/making-a-glaze': marker('titles.makingAGlaze'),
+  '/guides/safe-mixing': marker('titles.safeMixing'),
+  '/guides/home-safety': marker('titles.homeSafety'),
+  '/guides/firing': marker('titles.firing'),
+  '/guides/teaching-glaze-calculation': marker('titles.teachingGlazeCalculation')
+};
+
 /** The order of a unity formula's rows: fluxes, then the middle, then the glass formers. */
 const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount: number }> =>
   Object.entries(unity)
@@ -66,7 +85,10 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
   template: `<ng-container *transloco="let t">
     <gc-structured-data [data]="structured()" />
     <gc-breadcrumb [crumbs]="crumbs()" />
-    <gc-page-header [title]="name()" [lead]="t('famous.glaze.lead', { native: glaze().native.name })" />
+    <gc-page-header
+      [title]="name()"
+      [lead]="nativeRedundant() ? origin().text : t('famous.glaze.lead', { native: glaze().native.name })"
+    />
     @if (english()) {
       <p class="guide-note">{{ t('famous.notTranslated') }}</p>
     }
@@ -85,7 +107,11 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
         <dd [attr.lang]="period().english ? 'en' : null">{{ period().text }}</dd>
         <dt>{{ t('famous.glaze.firing') }}</dt>
         <dd>
-          {{ firingText() }}
+          @if (glaze().firing.cone) {
+            <a routerLink="/cones">{{ firingText() }}</a>
+          } @else {
+            {{ firingText() }}
+          }
           @if (firingNote().text) {
             <br /><span [attr.lang]="firingNote().english ? 'en' : null">{{ firingNote().text }}</span>
           }
@@ -99,7 +125,16 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
 
     @if (glaze().recipe; as recipe) {
       <section class="panel" aria-labelledby="famous-recipe">
-        <h2 id="famous-recipe">{{ t('famous.glaze.recipeHeading') }}</h2>
+        <div class="famous-head-row">
+          <h2 id="famous-recipe" class="mb-0">{{ t('famous.glaze.recipeHeading') }}</h2>
+          <a
+            class="btn btn-outline-primary btn-sm"
+            [href]="adjustAddress()"
+            [attr.aria-busy]="starting() || null"
+            (click)="open($event)"
+            >{{ t('actions.openAndAdjust') }}</a
+          >
+        </div>
         @if (recipeNote().text) {
           <p [attr.lang]="recipeNote().english ? 'en' : null">{{ recipeNote().text }}</p>
         }
@@ -143,7 +178,12 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
               }
             </tbody>
           </table>
-          <gc-recipe-limits [unity]="unity" [materials]="lineNames()" />
+          <gc-recipe-limits
+            [unity]="unity"
+            [firedAt]="glazeFiring().firedAt"
+            [firing]="glazeFiring().firing ?? ''"
+            [materials]="lineNames()"
+          />
         }
       </section>
     }
@@ -196,7 +236,7 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
       <select
         id="famous-region"
         class="form-select famous-region"
-        [value]="library()"
+        [value]="shownLibrary()"
         (change)="pickLibrary($any($event.target).value)"
       >
         @for (option of regions; track option.value) {
@@ -234,7 +274,7 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
             <a
               id="famous-open-local"
               class="btn btn-outline-primary btn-sm"
-              [href]="recipeAddress"
+              [href]="adjustAddress()"
               [attr.aria-busy]="starting() || null"
               (click)="openLocal($event)"
               >{{ t('famous.glaze.open') }}</a
@@ -275,14 +315,37 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
         <li>
           <a routerLink="/guides/safe-mixing">{{ t('famous.glaze.safeMixing') }}</a>
         </li>
+        @if (glaze().lead) {
+          <li>
+            <a routerLink="/guides/home-safety">{{ t('famous.glaze.homeSafety') }}</a>
+          </li>
+        }
         <li>
           <a routerLink="/guides/firing">{{ t('famous.glaze.firingGuide') }}</a>
         </li>
         <li>
           <a routerLink="/guides/making-a-glaze">{{ t('famous.glaze.makingGuide') }}</a>
         </li>
+        @for (guide of extraGuides(); track guide.path) {
+          <li>
+            <a [routerLink]="guide.path">{{ guide.title }}</a>
+          </li>
+        }
       </ul>
     </section>
+
+    @if (relatedGlazes().length) {
+      <section class="panel" aria-labelledby="famous-related">
+        <h2 id="famous-related">{{ t('famous.glaze.relatedHeading') }}</h2>
+        <ul class="guide-links">
+          @for (item of relatedGlazes(); track item.slug) {
+            <li>
+              <a [routerLink]="'/famous-glazes/' + item.slug">{{ item.name }}</a>
+            </li>
+          }
+        </ul>
+      </section>
+    }
 
     <section class="panel" aria-labelledby="famous-sources">
       <h2 id="famous-sources">{{ t('famous.glaze.sourcesHeading') }}</h2>
@@ -327,16 +390,27 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
     .all-link {
       margin-inline-start: 0.5rem;
     }
+    .famous-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
   `
 })
 export class FamousGlazePage {
   private readonly route = inject(ActivatedRoute);
+  private readonly location = inject(Location);
   protected readonly language = inject(PAGE_LANGUAGE);
   protected readonly auth = inject(AuthService);
   private readonly router = inject(Router);
   private readonly pending = inject(PendingRecipeService);
   private readonly preferences = inject(PreferencesService);
   private readonly firstRender = inject(FIRST_RENDER);
+  private readonly pageModified = inject(PAGE_MODIFIED);
+  private readonly pagePublished = inject(PAGE_PUBLISHED);
   protected readonly formatFormula = formatFormula;
   protected readonly formatPlain = formatPlain;
   protected readonly fixed = fixed;
@@ -349,6 +423,7 @@ export class FamousGlazePage {
     requireSync: true
   });
   protected readonly name = computed(() => nameIn(this.glaze(), this.language));
+  protected readonly nativeRedundant = computed(() => isNativeRedundant(this.name(), this.glaze().native.name));
   private readonly prose = (text: FamousGlaze['summary'] | undefined) => proseIn(text, this.language);
   protected readonly summary = computed(() => this.prose(this.glaze().summary));
   protected readonly origin = computed(() => this.prose(this.glaze().origin));
@@ -368,10 +443,26 @@ export class FamousGlazePage {
     const air = ATMOSPHERE_KEYS[atmosphere];
     return [parts.join(', '), air ? translate(air) : atmosphere].filter(Boolean).join('; ');
   });
+  protected readonly glazeFiring = computed(() => glazeFiringBlock(this.glaze()));
   protected readonly unity = computed(() => nativeUnity(this.glaze()));
   protected readonly lineNames = computed(() => (this.glaze().recipe?.lines ?? []).map((line) => line.record.name));
   protected readonly analysisRows = computed(() =>
     Object.entries(this.glaze().analysis?.oxides ?? {}).map(([oxide, amount]) => ({ oxide, amount }))
+  );
+
+  /** Extra guides configured in `glaze.guides` beyond the three standard safety/firing/making links. */
+  protected readonly extraGuides = computed(() => {
+    const always = new Set(['/guides/safe-mixing', '/guides/firing', '/guides/making-a-glaze', '/guides/home-safety']);
+    return (this.glaze().guides ?? [])
+      .filter((path) => !always.has(path) && path in GUIDE_TITLE_KEYS)
+      .map((path) => ({ path, title: withoutBrand(translate(GUIDE_TITLE_KEYS[path]!)) }));
+  });
+
+  protected readonly relatedGlazes = computed(() =>
+    (this.glaze().related ?? []).map((item) => ({
+      slug: item.slug,
+      name: item.names[this.language]?.trim() || item.names.en
+    }))
   );
 
   /** The library's region the version is made for: the reader's from Settings, or as chosen here. */
@@ -380,12 +471,13 @@ export class FamousGlazePage {
       (REGIONS.some((r) => r.value === chosenRegion()) ? chosenRegion() : '')
   );
   /**
-   * Whether the version for the region is shown. The region is this browser's choice, so the build's render
-   * leaves it out, and so does the browser's first render, which has to match that HTML (core/first-render.ts).
+   * During SSR and hydration's first render, always use `''` so prerendered HTML carries the deterministic
+   * lead-free proposal (`versions['']`) and its material links for search engines without hydration mismatch.
    */
+  protected readonly shownLibrary = computed(() => (this.firstRender() ? '' : this.library()));
   protected readonly localShown = computed(() => !this.firstRender());
-  /** The version for the region, as the build worked it out (scripts/famous-glazes.mjs); null where none was made. */
-  protected readonly local = computed(() => (this.localShown() ? localVersion(this.glaze(), this.library()) : null));
+  /** The version for the region (or the deterministic `''` proposal during first render); null where none was made. */
+  protected readonly local = computed(() => localVersion(this.glaze(), this.shownLibrary()));
 
   protected pickLibrary(value: string): void {
     this.library.set(value);
@@ -394,10 +486,12 @@ export class FamousGlazePage {
   protected readonly path = computed(() => '/famous-glazes/' + this.glaze().slug);
   protected readonly starting = signal(false);
   /**
-   * The main button's address in the page's language (/de/recipe), for a new tab. Not a routerLink, whose own
-   * navigation would take a visitor to the sign-in page while their trial starts.
+   * The main button's address in the page's language (/de/recipe), for a new tab.
    */
-  protected readonly recipeAddress = inject(Location).prepareExternalUrl('/recipe');
+  protected readonly recipeAddress = this.location.prepareExternalUrl('/recipe');
+  protected readonly adjustAddress = computed(() =>
+    this.location.prepareExternalUrl('/recipe?famous=' + encodeURIComponent(this.glaze().slug))
+  );
 
   /** The regional or lead-free version as a recipe for the recipe page; null if none was made. */
   private async localRecipeToOpen(): Promise<Recipe | null> {
@@ -405,18 +499,19 @@ export class FamousGlazePage {
     const chosen = this.library() || (glaze.lead ? '' : 'US');
     const version = localVersion(glaze, chosen);
     if (!version) return null;
-    // The version names its materials, and the recipe takes their records: a region's from the standard
-    // materials, which come in only now (standard-materials.ts is large), the proposal's from the glaze.
     const records = chosen
       ? (await import('../materials/standard-materials')).STANDARD_MATERIALS
       : (glaze.leadFree?.prefer ?? []);
     const materials = versionMaterials(version, records);
     if (!materials) return null;
+    const { firedAt, firing } = glazeFiringBlock(glaze, glaze.lead);
     return {
       title: glaze.lead ? translate('famous.glaze.leadFreeTitle', { name: this.name() }) : this.name(),
       notes: translate('famous.local.untestedNote'),
       materials,
-      additives: version.additives
+      additives: version.additives,
+      ...(firedAt && { firedAt }),
+      ...(firing && { firing })
     };
   }
 
@@ -465,14 +560,33 @@ export class FamousGlazePage {
   ]);
 
   protected readonly structured = computed(() => {
-    const params = { name: this.name(), native: this.glaze().native.name };
-    return referencePage(
-      translate('titles.famousGlaze', params).replace(/ - Glazecalc$/, ''),
-      translate('meta.famousGlaze', params),
-      this.path(),
+    const glaze = this.glaze();
+    const name = this.name();
+    const native = glaze.native.name;
+    const headline = withoutBrand(cleanFamousTitle(translate('titles.famousGlaze', { name: '\uE000', native }), name));
+    const description = cleanFamousDescription(
+      translate('meta.famousGlaze', { name: '\uE000', native: '\uE001' }),
+      name,
+      native
+    );
+    const contentLang = this.english() ? 'en' : this.language;
+    const address = pageAddress(contentLang, this.path());
+    const citations = glaze.sources.map((s) => s.url ?? (s.isbn ? `ISBN ${s.isbn}` : s.citation));
+    return article(
+      headline,
+      description,
+      contentLang,
+      address,
+      this.pageModified(address),
       this.crumbs(),
-      'WebPage',
-      this.english() ? 'en' : this.language
+      contentLang,
+      {
+        published: this.pagePublished(address),
+        extra: {
+          ...(!isNativeRedundant(name, native) && { alternateName: native }),
+          ...(citations.length && { citation: citations })
+        }
+      }
     );
   });
 }

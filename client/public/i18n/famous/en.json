@@ -34,7 +34,9 @@
     "makingGuide": "How to make a glaze",
     "sourcesHeading": "Sources",
     "link": "Open",
-    "opened": "read {date}"
+    "opened": "read {date}",
+    "homeSafety": "Don't poison your family",
+    "relatedHeading": "Related famous glazes"
   },
   "local": {
     "heading": "With your local materials",

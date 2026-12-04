@@ -56,6 +56,14 @@
       "account": {
         "title": "Konto und Einstellungen",
         "text": "Einstellungen, Ihr Passwort, die Zwei-Schritt-Anmeldung und ein Download von allem, was Sie hier aufbewahren."
+      },
+      "solve": {
+        "title": "Auf ein Ziel hin berechnen",
+        "text": "Geben Sie eine Segerformel oder Oxidanalyse ein und erstellen Sie ein Rezept aus den Rohstoffen, die Sie haben."
+      },
+      "assistants": {
+        "title": "KI-Assistenten",
+        "text": "Verbinden Sie Claude, Copilot, Cursor oder Gemini über MCP, um die Chemie zu prüfen oder Ihr Notizbuch zu lesen."
       }
     },
     "newHere": "Neu bei der Segerformel<en>unity formula</en>? Die <advice>Seite mit Tipps</advice> erklärt die Grundlagen, und die <about>Seite über Glazecalc</about> beschreibt, wie Glazecalc funktioniert."

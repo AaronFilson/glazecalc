@@ -6,7 +6,9 @@
     "lead": "Ebikozesebwa {count} mu tterekero lya Glazecalc erya bulijjo, okuva ku feldspars n’amabumba okutuuka ku frits n’ensonda za boron, buli kimu n’okwekenneenya kwakyo okwa okisayidi n’obulabe bwakyo.",
     "intro": "Buli nkola mu Glazecalc esobola okukozesa ebikozesebwa bino. Buli lupapula luwa okwekenneenya kwa okisayidi n’omugabo gw’obumu Glazecalc gwe yeeyambisa, obulabe ng’etterekero bwe bubiwandiika, n’ensonda z’emiwendo egyo.",
     "careAbout": "Nga tonnakwata ku kikozesebwa kya glaze kyonna, soma <mixing>Okutabula mu bukuumi n’okuyingiza empewo</mixing> ne <home>Towa maka go butwa</home>.",
-    "own": "Ebikozesebwa byo ggwe, ebiterekeddwa mu akawunti yo, biri ku <own>lupapula lw’Ebikozesebwa</own>. <cones>Olukalala lwa cone</cones> lulaga ebbugumu lya cone."
+    "own": "Ebikozesebwa byo ggwe, ebiterekeddwa mu akawunti yo, biri ku <own>lupapula lw’Ebikozesebwa</own>. <cones>Olukalala lwa cone</cones> lulaga ebbugumu lya cone.",
+    "filterLabel": "Sengejja ebikozesebwa",
+    "filterPlaceholder": "Erinnya, erinnya eddala oba fomula"
   },
   "material": {
     "lead": "Ekikozesebwa ekya bulijjo mu tterekero lya Glazecalc: okwekenneenya kwakyo okwa okisayidi, omugabo gw’obumu n’obulabe bwakyo.",
@@ -47,7 +49,8 @@
     "useHeading": "Kikozese mu nkola ya glaze",
     "use": "Ggatta {name} mu nkola y’omu kibalo kya Glazecalc okirabe kye kikola ku fomula y’obumu eya glaze.",
     "useLink": "Ggulawo ekibalo ky’enkola za glaze",
-    "allLink": "Ebikozesebwa byonna ebya bulijjo"
+    "allLink": "Ebikozesebwa byonna ebya bulijjo",
+    "usedInFamous": "Ekozesebwa mu glaze ezimanyiddwa ennyo"
   },
   "cones": {
     "crumb": "Olukalala lwa cone",

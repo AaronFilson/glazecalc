@@ -6,7 +6,9 @@
     "lead": "Glazecalcin vakiokirjaston {count} raaka-ainetta maasälvistä ja saveista fritteihin ja boorin lähteisiin, kustakin oksidianalyysi ja vaarat.",
     "intro": "Jokaisessa Glazecalcin reseptissä voi käyttää näitä raaka-aineita. Jokaisella sivulla on oksidianalyysi ja osuus Segerin kaavassa, joiden pohjalta Glazecalc laskee, kirjaston kirjaamat vaarat sekä se, mistä luvut ovat peräisin.",
     "careAbout": "Lue <mixing>Turvallinen sekoittaminen ja ilmanvaihto</mixing> ja <home>Älä myrkytä perhettäsi</home> ennen lasiteraaka-aineiden käsittelyä.",
-    "own": "Omat raaka-aineet, jotka on tallennettu tiliin, ovat <own>Raaka-aineet-sivulla</own>. <cones>Keilataulukossa</cones> on keilojen lämpötilat."
+    "own": "Omat raaka-aineet, jotka on tallennettu tiliin, ovat <own>Raaka-aineet-sivulla</own>. <cones>Keilataulukossa</cones> on keilojen lämpötilat.",
+    "filterLabel": "Suodata raaka-aineita",
+    "filterPlaceholder": "Nimi, synonyymi tai kaava"
   },
   "material": {
     "lead": "Vakioraaka-aine Glazecalcin kirjastossa: oksidianalyysi, osuus Segerin kaavassa ja vaarat.",
@@ -47,7 +49,8 @@
     "useHeading": "Käytä sitä reseptissä",
     "use": "Lisää raaka-aine {name} reseptiin Glazecalcin laskimessa, niin näet, mitä se tekee lasitteen Segerin kaavalle.",
     "useLink": "Avaa reseptilaskin",
-    "allLink": "Kaikki vakioraaka-aineet"
+    "allLink": "Kaikki vakioraaka-aineet",
+    "usedInFamous": "Käytetty kuuluisissa lasitteissa"
   },
   "cones": {
     "crumb": "Keilataulukko",

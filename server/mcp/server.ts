@@ -41,7 +41,7 @@ export const INSTRUCTIONS =
   'The limit checks are cautions from published limits, not proof that a glaze is food safe: say so, and ' +
   'advise a test firing and, for food surfaces, a leach test. search_guides finds what the guides say about glaze ' +
   'defects, safety and firing, in the person’s language, with addresses to cite; resources/read gives a guide or ' +
-  'section in full (glazecalc://guides/<language>/<guide>[/<section>]), a material (glazecalc://materials/<name>) ' +
+  'section in full (glazecalc://guides/<language>/<guide>[/<section>]), a material (glazecalc://materials/<name>), a famous glaze (glazecalc://famous-glazes/<slug>, or list_famous_glazes / get_famous_glaze) ' +
   'and the cone charts (glazecalc://cones). With a personal access token, or once the person has connected ' +
   'this app to their account, the tools whose names say "my" or list_recipes read the person\'s own saved ' +
   'records; without either, calling one of them asks the person to sign in to Glazecalc. create_recipe, update_recipe, add_notebook_entry, add_my_material, update_my_material, add_to_shelf, ' +

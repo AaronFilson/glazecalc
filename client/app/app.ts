@@ -152,6 +152,21 @@ const APP_PAGES = [
           } @else {
             <ul class="nav-links">
               <li>
+                <a routerLink="/materials" routerLinkActive="active" ariaCurrentWhenActive="page">{{
+                  t('nav.materials')
+                }}</a>
+              </li>
+              <li>
+                <a routerLink="/famous-glazes" routerLinkActive="active" ariaCurrentWhenActive="page">{{
+                  withoutBrand(t('titles.famousGlazes'))
+                }}</a>
+              </li>
+              <li>
+                <a routerLink="/cones" routerLinkActive="active" ariaCurrentWhenActive="page">{{
+                  conesLabel(t('titles.cones'))
+                }}</a>
+              </li>
+              <li>
                 <a routerLink="/guides" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t('nav.guides') }}</a>
               </li>
               <li>
@@ -164,6 +179,9 @@ const APP_PAGES = [
             <!-- Not while a sign-in waits for its second step: they would start it again. -->
             @if (!auth.secondStepPending()) {
               <div class="nav-account">
+                <button type="button" class="btn btn-light btn-sm" (click)="tryCalculator()">
+                  {{ t('nav.tryCalculator') }}
+                </button>
                 <a routerLink="/signin" [queryParams]="nextParams()">{{ t('nav.signIn') }}</a>
                 <a routerLink="/signup" [queryParams]="nextParams()" class="btn btn-primary btn-sm">{{
                   t('nav.createAccount')
@@ -194,7 +212,9 @@ const APP_PAGES = [
                 />
               </p>
               <div class="trial-actions">
-                <a routerLink="/signup" class="btn btn-primary btn-sm">{{ t('trial.keep') }}</a>
+                <a routerLink="/signup" [queryParams]="nextParams()" class="btn btn-primary btn-sm">{{
+                  t('trial.keep')
+                }}</a>
                 <button type="button" class="btn btn-light btn-sm" (click)="confirmingDiscard.set(true)">
                   {{ t('trial.discard') }}
                 </button>
@@ -588,6 +608,17 @@ export class App implements OnInit {
     if (!(await this.router.navigateByUrl('/signin', { onSameUrlNavigation: 'reload' }))) return;
     if (choice === 'delete') await this.offlineRecords.clear();
     await this.auth.signOut();
+  }
+
+  protected async tryCalculator(): Promise<void> {
+    this.closeMenu();
+    try {
+      await this.auth.whenChecked();
+      if (!this.auth.hasSession()) await this.auth.startTrial();
+    } catch {
+      // The recipe page's guard sends the visitor to sign in.
+    }
+    await this.router.navigateByUrl('/recipe');
   }
 
   protected async discard(): Promise<void> {

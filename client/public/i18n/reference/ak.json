@@ -6,7 +6,9 @@
     "lead": "Nneɛma {count} a ɛwɔ Glazecalc standard library mu, firi feldspars ne dɔteɛ so kɔsi frits ne boron nneɛma so, a biara wɔ n’oxide nhwehwɛmu ne n’asiane ahodoɔ.",
     "intro": "Recipe biara wɔ Glazecalc mu bɛtumi de nneɛma yi adi dwuma. Kratafa biara ma oxide nhwehwɛmu ne unity mmoa a Glazecalc firi mu yɛ adwuma, asiane ahodoɔ sɛdeɛ kora-bea no twerɛ wɔn, ne faako a nkontabuo no firi.",
     "careAbout": "Ansa na wobɛka glaze adeɛ biara no, kenkan <mixing>Mfra a ahobammɔ wɔ mu ne mframa pa</mixing> ne <home>Mma w’abusua awuduro</home>.",
-    "own": "W’ankasa nneɛma, a wɔasie wɔ w’akawnt mu, wɔ <own>Nneɛma kratafa</own> so. <cones>Cone chart</cones> no kyerɛ cone hyew ahodoɔ."
+    "own": "W’ankasa nneɛma, a wɔasie wɔ w’akawnt mu, wɔ <own>Nneɛma kratafa</own> so. <cones>Cone chart</cones> no kyerɛ cone hyew ahodoɔ.",
+    "filterLabel": "Yi nneɛma mu",
+    "filterPlaceholder": "Din, din foforɔ anaa formula"
   },
   "material": {
     "lead": "Standard adeɛ bi wɔ Glazecalc kora-bea mu: n’oxide nhwehwɛmu, unity mmoa ne asiane ahodoɔ.",
@@ -47,7 +49,8 @@
     "useHeading": "Fa di dwuma wɔ recipe mu",
     "use": "Fa {name} ka recipe bi ho wɔ Glazecalc nkontabuo afidie no mu na hwɛ deɛ ɛyɛ ma glaze unity formula.",
     "useLink": "Bue recipe nkontabuo afidie no",
-    "allLink": "Standard nneɛma nyinaa"
+    "allLink": "Standard nneɛma nyinaa",
+    "usedInFamous": "Wɔde di dwuma wɔ glaze ahodoɔ a agye din mu"
   },
   "cones": {
     "crumb": "Cone chart",

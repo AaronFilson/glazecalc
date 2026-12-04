@@ -40,7 +40,15 @@
     "umfGroups": "Taviva způsobují, že se glazura taví, oxid hlinitý zvyšuje viskozitu taveniny a oxid křemičitý tvoří sklo. Porovnání těchto tří skupin vysvětlí, proč je jedna glazura lesklá a jiná matná nebo proč jedna stéká a jiná zůstane na místě, a ukáže, jak nahradit surovinu, která se už neprodává.",
     "readAdvice": "Přečíst další rady ke glazurám",
     "closingHeading": "Začněte, kdykoli budete chtít.",
-    "closingText": "Vyzkoušejte kalkulačku hned a pak si vytvořte účet, ať vám vaše práce zůstane."
+    "closingText": "Vyzkoušejte kalkulačku hned a pak si vytvořte účet, ať vám vaše práce zůstane.",
+    "presetLeach": "Seladon Leach 4321",
+    "presetLeachTitle": "Seladon Leach 4321",
+    "presetCone6": "Transparentní žároměrka 6",
+    "presetCone6Title": "Transparentní na žároměrku 6",
+    "presetCone6Caption": "Transparentní kameninová glazura na žároměrku 6 tavená borem, v hmotnostních dílech.",
+    "partsOf": "Díly suroviny {name}",
+    "pasteRecipe": "Vložit recept",
+    "resetExample": "Obnovit původní množství"
   },
   "about": {
     "title": "O aplikaci Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Napište text rady.",
     "fetchFailed": "Při načítání rad došlo k chybě.",
     "saved": "Rada byla úspěšně přidána.",
-    "saveFailed": "Při odesílání rady došlo k chybě."
+    "saveFailed": "Při odesílání rady došlo k chybě.",
+    "filterLabel": "Filtrovat rady",
+    "defectsLink": "Objevuje se trhlinkování, stahování glazury, vpichy nebo odprýskávání? Podívejte se na <basics>vady glazur v příručce Glazování od základů</basics> a <making>zkoušení v příručce Jak připravit glazuru</making>."
   },
   "assistants": {
     "title": "Glazecalc ve vašem AI asistentovi",

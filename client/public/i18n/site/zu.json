@@ -40,7 +40,15 @@
     "umfGroups": "Ama-flux enza i-glaze incibilike, i-alumina iqinisa okuncibilikile, futhi i-silica yakha ingilazi. Ukuqhathanisa la maqembu amathathu kuchaza ukuthi kungani i-glaze eyodwa icwebezela kanti enye ingacwebezeli, noma kungani eyodwa igobhoza kanti enye ihlala ilapho, futhi kubonisa ukuthi ungathatha kanjani indawo yokokwakha okungasathengiswa.",
     "readAdvice": "Funda iseluleko esengeziwe nge-glaze",
     "closingHeading": "Kulungile noma nini.",
-    "closingText": "Zama isibali manje, bese uvula i-akhawunti ukuze ugcine lokho okwenzile."
+    "closingText": "Zama isibali manje, bese uvula i-akhawunti ukuze ugcine lokho okwenzile.",
+    "presetLeach": "I-Leach 4321",
+    "presetLeachTitle": "I-celadon ye-Leach 4321",
+    "presetCone6": "I-cone 6 ecacile",
+    "presetCone6Title": "I-cone 6 ecacile",
+    "presetCone6Caption": "I-glaze ye-stoneware ebonisa ngaphakathi ye-cone 6 ene-flux ye-boron, ngezingxenye ngesisindo.",
+    "partsOf": "Izingxenye ze-{name}",
+    "pasteRecipe": "Namathisela iresiphi",
+    "resetExample": "Setha kabusha amanani"
   },
   "about": {
     "title": "Mayelana ne-Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Bhala iseluleko.",
     "fetchFailed": "Kube nephutha ekulandeni imininingwane yeseluleko.",
     "saved": "Iseluleko sengezwe kahle kumarekhodi eseluleko.",
-    "saveFailed": "Kube nephutha ekuthumeleni imininingwane yeseluleko."
+    "saveFailed": "Kube nephutha ekuthumeleni imininingwane yeseluleko.",
+    "filterLabel": "Hlunga iseluleko",
+    "defectsLink": "Ubona i-crazing, i-crawling, i-pinholing noma i-shivering? Bona <basics>amaphutha e-glaze ku-Izisekelo ze-glaze</basics> kanye <making>nokuhlola ku-Indlela yokwenza i-glaze</making>."
   },
   "assistants": {
     "title": "Sebenzisa i-Glazecalc kumsizi wakho we-AI",

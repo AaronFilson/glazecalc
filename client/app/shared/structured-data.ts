@@ -33,6 +33,23 @@ export const pageAddress = (language: string, pathname: string): string => SITE 
 
 /** Supplied by scripts/prerender.mjs in platformProviders (no providedIn, so PlatformInjector is reached). */
 export const PRERENDER_MODIFIED = new InjectionToken<(address: string) => string | null>('PRERENDER_MODIFIED');
+export const PRERENDER_PUBLISHED = new InjectionToken<(address: string) => string | null>('PRERENDER_PUBLISHED');
+
+const dateFromHead = (field: 'dateModified' | 'datePublished'): ((address: string) => string | null) => {
+  const text = inject(DOCUMENT).head.querySelector('script[data-gc-ld]')?.textContent;
+  if (!text) return () => null;
+  try {
+    const parsed = JSON.parse(text) as Record<string, unknown>;
+    const blocks = Array.isArray(parsed['@graph']) ? (parsed['@graph'] as Record<string, unknown>[]) : [parsed];
+    const found = blocks.find((b) => typeof b[field] === 'string' && typeof b['url'] === 'string');
+    if (!found) return () => null;
+    const url = found['url'] as string;
+    const date = found[field] as string;
+    return (address: string) => (address === url ? date : null);
+  } catch {
+    return () => null;
+  }
+};
 
 /**
  * When the page at `address` last changed what it says (YYYY-MM-DD), for Article.dateModified.
@@ -42,22 +59,13 @@ export const PRERENDER_MODIFIED = new InjectionToken<(address: string) => string
  */
 export const PAGE_MODIFIED = new InjectionToken<(address: string) => string | null>('PAGE_MODIFIED', {
   providedIn: 'root',
-  factory: () => {
-    const fromPrerender = inject(PRERENDER_MODIFIED, { optional: true });
-    if (fromPrerender) return fromPrerender;
-    const text = inject(DOCUMENT).head.querySelector('script[data-gc-ld]')?.textContent;
-    if (!text) return () => null;
-    try {
-      const parsed = JSON.parse(text) as Record<string, unknown>;
-      const blocks = Array.isArray(parsed['@graph']) ? (parsed['@graph'] as Record<string, unknown>[]) : [parsed];
-      const found = blocks.find((b) => typeof b['dateModified'] === 'string' && typeof b['url'] === 'string');
-      if (!found) return () => null;
-      const { url, dateModified } = found as { url: string; dateModified: string };
-      return (address: string) => (address === url ? dateModified : null);
-    } catch {
-      return () => null;
-    }
-  }
+  factory: () => inject(PRERENDER_MODIFIED, { optional: true }) ?? dateFromHead('dateModified')
+});
+
+/** When the page at `address` was first published (YYYY-MM-DD), for Article.datePublished. */
+export const PAGE_PUBLISHED = new InjectionToken<(address: string) => string | null>('PAGE_PUBLISHED', {
+  providedIn: 'root',
+  factory: () => inject(PRERENDER_PUBLISHED, { optional: true }) ?? dateFromHead('datePublished')
 });
 
 /** The landing page's WebApplication (https://schema.org/WebApplication). */
@@ -74,7 +82,8 @@ export function webApplication(description: string, language: string, address: s
     author: AUTHOR,
     image: imageAddress(language),
     inLanguage: language,
-    url: address
+    url: address,
+    sameAs: 'https://github.com/AaronFilson/glazecalc'
   };
 }
 
@@ -92,7 +101,7 @@ export function homeData(description: string, language: string, address: string)
   const { '@context': context, ...rest } = app as Record<string, unknown>;
   return {
     '@context': context,
-    '@graph': [{ '@type': 'WebSite', name: 'Glazecalc', url: SITE + '/' }, rest]
+    '@graph': [{ '@type': 'WebSite', '@id': SITE + '/#website', name: 'Glazecalc', url: SITE + '/' }, rest]
   };
 }
 
@@ -134,7 +143,8 @@ export function article(
   address: string,
   modified?: string | null,
   crumbs?: ReadonlyArray<Crumb>,
-  crumbLanguage = language
+  crumbLanguage = language,
+  options?: { published?: string | null; extra?: Record<string, unknown> }
 ): object {
   const data = {
     '@type': 'Article',
@@ -144,7 +154,9 @@ export function article(
     image: imageAddress(language === 'en' ? 'en' : crumbLanguage),
     inLanguage: language,
     url: address,
-    ...(modified ? { dateModified: modified } : {})
+    ...(options?.published ? { datePublished: options.published } : {}),
+    ...(modified ? { dateModified: modified } : {}),
+    ...options?.extra
   };
   if (!crumbs?.length) return { '@context': 'https://schema.org', ...data };
   return {
@@ -186,7 +198,7 @@ export function referencePage(
         description,
         inLanguage: language,
         url: address,
-        isPartOf: { '@type': 'WebSite', name: 'Glazecalc', url: SITE + prefix + '/' },
+        isPartOf: { '@type': 'WebSite', '@id': SITE + '/#website', name: 'Glazecalc', url: SITE + '/' },
         breadcrumb: { '@id': address + '#breadcrumb' },
         ...extra
       },

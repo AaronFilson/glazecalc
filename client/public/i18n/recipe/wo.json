@@ -188,7 +188,8 @@
     "blendName": "Defar ab njaxase jóge ci {title}",
     "share": "Séddoo",
     "shareName": "Séddoo {title}",
-    "showWorking": "Wone liggéey bi"
+    "showWorking": "Wone liggéey bi",
+    "quickStart": "Nattu ab misaal:"
   },
   "analysis": {
     "oldCopy": "{name} denc na ko sumb bu màgget bu Glazecalc, te amul LOIam, kon génne nañu ko. Yokk ko ci rëset bi beneen yoon ngir lim ko.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Fay ci njëlbéen, ngir tikee bu ñu jox kenn du wone benn njëg. Dafay jëfandikoo njëg yi dencu ak sa kont.",
     "cost": "Njëgu lo {cost}: {perUnit} ci {unit, select, lb {liibar} other {kilogram}} bu emay bu wow bu nekk, koloran yi ak yokk yi ci biir.",
     "costPartial": "Jumtukaay yi am njëg dañuy fay {cost}. Amul njëg ngir {list}.",
-    "worked": "Liggéey bi: naka la formil bu benn bi jógee ci dayoo yi, jéego ci jéego, ni kayitu liggéey"
+    "worked": "Liggéey bi: naka la formil bu benn bi jógee ci dayoo yi, jéego ci jéego, ni kayitu liggéey",
+    "showQr": "Móol koodu QR ngir ubbi rëset bii",
+    "qrAlt": "Koodu QR ngir ubbi {title}",
+    "copyMarkdown": "Kopi ni Markdown",
+    "markdownCopied": "Kopi nañu ko ni Markdown."
   },
   "cost": {
     "heading": "Njëg",
@@ -629,7 +634,8 @@
     "loi": "Ñàkk ci lakk gi",
     "expansion": "Yaatuwaay ci tàngoor, xayma",
     "expansionValue": "{value} ×10⁻⁶ ci °C bu nekk",
-    "expansionNote": "Yaatuwaay bi ab nattu la ngir méngale emay yi, du ab dayoo bu ñu natt: diisaay % bu oksid bu nekk bu lakk fulal ak kowefisiyaayam, ak kowefisiyaayi Digitalfire (yi Glazy di jëfandikoo itam, ginnaaw West ak Gerrow). Yoon wi muy dem jóge ci benn emay jëm ci beneen moo gëna wóor ci naata."
+    "expansionNote": "Yaatuwaay bi ab nattu la ngir méngale emay yi, du ab dayoo bu ñu natt: diisaay % bu oksid bu nekk bu lakk fulal ak kowefisiyaayam, ak kowefisiyaayi Digitalfire (yi Glazy di jëfandikoo itam, ginnaaw West ak Gerrow). Yoon wi muy dem jóge ci benn emay jëm ci beneen moo gëna wóor ci naata.",
+    "checksHeading": "Li ngay bàyyi xel"
   },
   "limits": {
     "heading": "Dig yi",
@@ -995,7 +1001,10 @@
     "failed": "Rëset bi mënul ubbiku léegi. Jéemaatal.",
     "retry": "Jéemaatal",
     "about": "Glazecalc ab xaymaatu emay bu amul fay la ngir liggéeykatu ban yi.",
-    "aboutLink": "Ci mbirum Glazecalc"
+    "aboutLink": "Ci mbirum Glazecalc",
+    "saveCopy": "Denc ab kopi ci sama rëset yi",
+    "savedCopy": "Dencu na ci sa rëset yi.",
+    "batchPlaceholder": "misaal 1000"
   },
   "firing": {
     "heading": "Lakk",

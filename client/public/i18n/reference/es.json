@@ -6,7 +6,9 @@
     "lead": "Los {count} materiales de la biblioteca estándar de Glazecalc, desde feldespatos y arcillas hasta fritas y fuentes de boro, cada uno con su análisis de óxidos y sus peligros.",
     "intro": "Todas las recetas de Glazecalc pueden usar estos materiales. Cada página da el análisis de óxidos y la aportación a la fórmula Seger con los que trabaja Glazecalc, los peligros tal como los recoge la biblioteca y de dónde salen las cifras.",
     "careAbout": "Antes de manipular cualquier material para esmaltes, lea <mixing>Preparación segura y ventilación</mixing> y <home>No envenene a su familia</home>.",
-    "own": "Sus propios materiales, guardados en su cuenta, están en la <own>página Materiales</own>. La <cones>tabla de conos</cones> recoge las temperaturas de los conos."
+    "own": "Sus propios materiales, guardados en su cuenta, están en la <own>página Materiales</own>. La <cones>tabla de conos</cones> recoge las temperaturas de los conos.",
+    "filterLabel": "Filtrar materiales",
+    "filterPlaceholder": "Nombre, sinónimo o fórmula"
   },
   "material": {
     "lead": "Un material estándar de la biblioteca de Glazecalc: su análisis de óxidos, su aportación a la fórmula Seger y sus peligros.",
@@ -47,7 +49,8 @@
     "useHeading": "Cómo usarlo en una receta",
     "use": "Añada {name} a una receta en la calculadora de Glazecalc para ver qué efecto tiene en la fórmula Seger de un esmalte.",
     "useLink": "Abrir la calculadora de recetas",
-    "allLink": "Todos los materiales estándar"
+    "allLink": "Todos los materiales estándar",
+    "usedInFamous": "Usado en esmaltes famosos"
   },
   "cones": {
     "crumb": "Tabla de conos",
