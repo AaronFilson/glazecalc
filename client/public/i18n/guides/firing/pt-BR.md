@@ -22,8 +22,8 @@ Label: Faixas de queima
 | Faixa             | Cones |                    Temperatura | Uso típico                                                       |
 | ----------------- | ----- | -----------------------------: | ---------------------------------------------------------------- |
 | Baixa temperatura | 06–04 |  {{1828–1945 °F; 998–1063 °C}} | Esmaltes para faiança{{en: earthenware}}; biscoito{{en: bisque}} |
-| Média temperatura | 5–6   | {{2167–2232 °F; 1186–1222 °C}} | Grés{{en: stoneware}} e porcelana para forno elétrico            |
-| Alta temperatura  | 9–10  | {{2300–2345 °F; 1260–1285 °C}} | Principalmente grés e porcelana queimados a gás                  |
+| Média temperatura | 5–6   | {{2167–2232 °F; 1186–1222 °C}} | Grês{{en: stoneware}} e porcelana para forno elétrico            |
+| Alta temperatura  | 9–10  | {{2300–2345 °F; 1260–1285 °C}} | Principalmente grês e porcelana queimados a gás                  |
 
 Fornecedores do Reino Unido, da Europa, da Austrália e da Nova Zelândia costumam dar uma temperatura em °C em vez de um cone: procure o cone mais próximo na tabela abaixo e confirme com um cone testemunho. Não se deve presumir que os cones Seger e Staffordshire, as séries europeias mais antigas, tenham os mesmos números da Orton; por isso, este guia usa cones Orton.
 

@@ -1,0 +1,1652 @@
+[
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "स्टोनवेयर बॉडी पर ऑक्सीडेशन में 1250 °C पर 3 घंटे के सोक के साथ पकाया गया (Sundari et al., 2024)."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "firing.note",
+    "lang": "pt-BR",
+    "value": "Queimado em oxidação sobre massas de grês a 1250 °C com patamar de 3 horas (Sundari et al., 2024)."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "period",
+    "lang": "pt-BR",
+    "value": "Pesquisa cerâmica indonésia contemporânea e artesanato em grês de Bali (século XXI)"
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "recipe.note",
+    "lang": "ca",
+    "value": "Mescla publicada GB 18 de Sundari et al. (2024, Taula 2): 56 % de basalt d’Ababi (Bali), 32 % de feldespat potàssic, 5 % de caolí de Bangka (Indonèsia) i 7 % d’òxid de zinc. Adaptat amb G-200 2R Feldspar en lloc del feldespat xinès de l’estudi i caolí de Bangka (K0, Prabawa et al. 2020) per a un càlcul complet de la pèrdua al foc (PF). Adaptació calculada; coeu provetes abans de la producció completa."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "recipe.note",
+    "lang": "fr",
+    "value": "Mélange publié GB 18 de Sundari et al. (2024, Tableau 2) : 56 % de basalte d'Ababi (Bali), 32 % de feldspath potassique, 5 % de kaolin de Bangka (Indonésie) et 7 % d'oxyde de zinc. Transposé avec du G-200 2R Feldspar à la place du feldspath chinois de l'étude et du kaolin de Bangka (K0, Prabawa et al. 2020) pour un bilan complet de perte au feu (PAF). Adaptation calculée ; cuisez des tessons d'essai avant la production complète."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "Sundari et al. (2024, तालिका 2) से प्रकाशित बैच GB 18: 56% अबाबी बेसाल्ट (बाली), 32% पोटाश फ़ेल्डस्पार, 5% बांगका काओलिन (इंडोनेशिया) और 7% ज़िंक ऑक्साइड. अध्ययन के चीनी फ़ेल्डस्पार के स्थान पर G-200 2R Feldspar का, और पूर्ण LOI गणना के लिए बांगका काओलिन (K0, Prabawa et al. 2020) का उपयोग करके मैप किया गया है. यह गणनात्मक रूपांतरण है; पूर्ण उत्पादन से पहले परीक्षण टाइलें पकाएँ."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "recipe.note",
+    "lang": "pt-BR",
+    "value": "Receita publicada GB 18 de Sundari et al. (2024, Tabela 2): 56% de basalto de Ababi (Bali), 32% de feldspato potássico, 5% de caulim de Bangka (Indonésia) e 7% de óxido de zinco. Mapeado com G-200 2R Feldspar no lugar do feldspato chinês do estudo e caulim de Bangka (K0, Prabawa et al. 2020) para contabilização completa da perda ao fogo (PF). Adaptação calculada; queime corpos de prova antes da produção em escala."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "recipe.note",
+    "lang": "vi",
+    "value": "Phối liệu công bố GB 18 từ Sundari et al. (2024, Bảng 2): 56% Bazan Ababi (Bali), 32% trường thạch kali, 5% Cao lanh Bangka (Indonesia) và 7% Oxit Kẽm. Được quy đổi bằng G-200 2R Feldspar thay cho trường thạch Trung Quốc trong nghiên cứu và Cao lanh Bangka (K0, Prabawa et al. 2020) để hạch toán đầy đủ tổn thất nung (LOI). Đây là bản điều chỉnh theo tính toán; hãy nung mẫu thử trước khi sản xuất hàng loạt."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Fórmula d’esmalt sense plom; els esmalts cristal·lins o mats amb zinc poden alliberar zinc sota àcids alimentaris forts i s’haurien de sotmetre a proves de lixiviació abans d’usar-los en superfícies en contacte amb aliments. Les pols de basalt cru, feldespat, sílice i caolí contenen sílice cristal·lina respirable; porteu una mascareta autofiltrant quan barregeu ingredients secs."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Formule d'émail sans plomb ; les émaux cristallins ou mats contenant du zinc peuvent libérer du zinc au contact d'acides alimentaires forts et devraient subir un test de relargage avant toute utilisation sur des surfaces en contact avec les aliments. Les poussières de basalte brut, de feldspath, de silice et de kaolin contiennent de la silice cristalline alvéolaire ; portez un masque de protection respiratoire lors du mélange des ingrédients secs."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "hi",
+    "value": "सीसा-रहित ग्लेज़ सूत्र; ज़िंक-युक्त क्रिस्टलीय/मैट ग्लेज़ तीव्र खाद्य अम्लों के संपर्क में ज़िंक छोड़ सकते हैं और खाद्य-संपर्क सतहों पर उपयोग से पहले लीच-परीक्षण किया जाना चाहिए. कच्चे बेसाल्ट, फ़ेल्डस्पार, सिलिका और काओलिन की धूल में श्वसन योग्य क्रिस्टलीय सिलिका होती है; सूखी सामग्री मिलाते समय रेस्पिरेटर पहनें."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Fórmula de esmalte sem chumbo; esmaltes cristalinos ou foscos com zinco podem liberar zinco sob ácidos alimentares fortes e deveriam passar por ensaio de liberação de metais antes do uso em superfícies em contato com alimentos. Pós de basalto bruto, feldspato, sílica e caulim contêm sílica cristalina respirável; use máscara de proteção respiratória ao misturar ingredientes secos."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Công thức men không chì; các loại men kết tinh hoặc men mờ chứa kẽm có thể thôi nhiễm kẽm dưới tác dụng của axit thực phẩm mạnh và cần được kiểm tra độ thôi nhiễm trước khi dùng cho bề mặt tiếp xúc thực phẩm. Bụi bazan thô, trường thạch, silica và cao lanh chứa silica tinh thể hô hấp được; hãy đeo khẩu trang lọc bụi đạt chuẩn khi cân trộn nguyên liệu khô."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "summary",
+    "lang": "ca",
+    "value": "Un esmalt indonesi per a gres de con 8, sense plom i d’alta duresa, formulat per Sundari et al. (2024, mostra GB 18) a partir de pols de pedrera de basalt volcànic ric en ferro d’Ababi, als vessants del mont Agung (Karangasem, Bali), barrejat amb feldespat potàssic, caolí de Bangka i òxid de zinc. La reacció de l’ortopiroxè basàltic i l’elevat Fe2O3 (20,07 % en pes en el basalt cru d’Ababi) amb òxid de zinc precipita gahnita microcristal·lina (ZnAl2O4) i coesita en un vidre amorf, donant una superfície de gres marró groguenc setinada-mat duradora."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "summary",
+    "lang": "fr",
+    "value": "Un émail indonésien pour grès sans plomb, à haute dureté, de cône 8, formulé par Sundari et al. (2024, échantillon GB 18) à partir de poudre de carrière de basalte volcanique riche en fer d'Ababi, sur les pentes du mont Agung (Karangasem, Bali), mélangée à du feldspath potassique, du kaolin de Bangka et de l'oxyde de zinc. La réaction de l'orthopyroxène basaltique et d'une forte teneur en Fe2O3 (20,07 % en masse dans le basalte d'Ababi brut) avec l'oxyde de zinc précipite de la gahnite microcristalline (ZnAl2O4) et de la coésite dans un verre amorphe, offrant une surface de grès brun jaunâtre satiné-mat résistante."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "summary",
+    "lang": "hi",
+    "value": "सुंदरी एट अल. (2024, नमूना GB 18) द्वारा अबाबी, माउंट अगुंग की ढलानों (करांगासेम, बाली) से प्राप्त लौह-समृद्ध ज्वालामुखीय बेसाल्ट के खदान पाउडर को पोटाश फ़ेल्डस्पार, बांगका काओलिन और ज़िंक ऑक्साइड के साथ मिलाकर तैयार किया गया सीसा-रहित, उच्च-कठोरता वाला इंडोनेशियाई कोन 8 स्टोनवेयर ग्लेज़. बेसाल्टिक ऑर्थोपायरॉक्सीन और उच्च Fe2O3 (कच्चे अबाबी बेसाल्ट में 20.07 wt%) की ज़िंक ऑक्साइड के साथ अभिक्रिया अनाकार काँच में सूक्ष्म-क्रिस्टलीय गाहनाइट (ZnAl2O4) और कोएसाइट अवक्षेपित करती है, जिससे टिकाऊ सैटिन-मैट पीलापन-भूरा स्टोनवेयर पृष्ठ बनता है."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "Um esmalte indonésio de grês para cone 8, sem chumbo e de alta dureza, formulado por Sundari et al. (2024, amostra GB 18) a partir de pó de pedreira de basalto vulcânico rico em ferro de Ababi, nas encostas do monte Agung (Karangasem, Bali), misturado com feldspato potássico, caulim de Bangka e óxido de zinco. A reação do ortopiroxênio basáltico e do alto Fe2O3 (20,07% em massa no basalto bruto de Ababi) com óxido de zinco precipita gahnita microcristalina (ZnAl2O4) e coesita em um vidro amorfo, resultando em uma superfície de grês marrom-amarelada acetinada-fosca durável."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "summary",
+    "lang": "vi",
+    "value": "Bài men sành Indonesia không chì, độ cứng cao ở côn 8 do Sundari et al. (2024, mẫu GB 18) phối chế từ bột đá bazan núi lửa giàu sắt khai thác tại Ababi, sườn núi Agung (Karangasem, Bali), phối trộn với trường thạch kali, cao lanh Bangka và oxit kẽm. Phản ứng giữa orthopyroxene trong bazan và hàm lượng Fe2O3 cao (20,07% khối lượng trong đá bazan Ababi thô) với oxit kẽm kết tủa vi tinh thể gahnite (ZnAl2O4) và coesite trong nền thủy tinh vô định hình, tạo nên bề mặt sành màu nâu vàng mờ lụa (satin-matte) bền chắc."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "firing.note",
+    "lang": "ca",
+    "value": "Cuit en forns de reducció de llenya i fuel a Abuja fins al con 10–11 (uns 1280–1300 °C), reduint el 0,78 % d’òxid de ferro de l’argila d’Abuja per produir tons de verd celadó a oliva."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "अबूजा में लकड़ी और तेल से चलने वाली रिडक्शन भट्टियों में कोन 10–11 (लगभग 1280–1300 °C) तक पकाया जाता है, जिससे अबूजा मिट्टी का 0.78% आयरन ऑक्साइड रिड्यूस होकर सेलाडॉन-हरे से ऑलिव रंग देता है."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "firing.note",
+    "lang": "pt-BR",
+    "value": "Queimado em fornos de redução a lenha e óleo em Abuja até o cone 10–11 (cerca de 1280–1300 °C), reduzindo os 0,78% de óxido de ferro da argila de Abuja para produzir tons de verde-celadon a oliva."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "firing.note",
+    "lang": "vi",
+    "value": "Nung trong lò khử đốt củi và dầu tại Abuja đến côn 10–11 (khoảng 1280–1300 °C), khử 0,78% oxit sắt từ đất sét Abuja để tạo sắc xanh men ngọc đến xanh ô liu."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "names",
+    "lang": "ca",
+    "value": "Celadó de gres d’Abuja (A.4)"
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "names",
+    "lang": "pt-BR",
+    "value": "Celadon de grês de Abuja (A.4)"
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "names",
+    "lang": "vi",
+    "value": "Men ngọc gốm sành Abuja (A.4)"
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "recipe.note",
+    "lang": "ca",
+    "value": "Recepta Abuja A.4 de Michael Cardew tal com la va recollir Nirmala Patwardhan (37,5 % de feldespat nigerià, 31,25 % de quars, 21,25 % de creta, 10 % d’argila vermella local d’Abuja/NGO). Els registres de feldespat de Matari i argila d’Abuja aporten química mineral nigeriana verificada; les versions regionals substitueixen per materials actuals."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "निर्मला पटवर्धन द्वारा दर्ज माइकल कार्ड्यू की अबूजा A.4 रेसिपी (37.5% नाइजीरियाई फ़ेल्डस्पार, 31.25% क्वार्ट्ज़, 21.25% व्हाइटिंग, 10% स्थानीय अबूजा/NGO लाल मिट्टी). मतारी फ़ेल्डस्पार और अबूजा मिट्टी के रिकॉर्ड सत्यापित नाइजीरियाई खनिज रसायन प्रदान करते हैं; क्षेत्रीय संस्करण वर्तमान सामग्री का उपयोग करते हैं."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "recipe.note",
+    "lang": "pt-BR",
+    "value": "Receita Abuja A.4 de Michael Cardew registrada por Nirmala Patwardhan (37,5% de feldspato nigeriano, 31,25% de quartzo, 21,25% de calcita/cré, 10% de argila vermelha local de Abuja/NGO). Os registros de feldspato de Matari e argila de Abuja fornecem química mineral nigeriana verificada; versões regionais substituem por materiais atuais."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "recipe.note",
+    "lang": "vi",
+    "value": "Công thức Abuja A.4 của Michael Cardew do Nirmala Patwardhan ghi lại (37,5% trường thạch Nigeria, 31,25% thạch anh, 21,25% phấn trắng, 10% đất sét đỏ Abuja/NGO địa phương). Dữ liệu trường thạch Matari và đất sét Abuja cung cấp thành phần hóa khoáng Nigeria đã kiểm chứng; các phiên bản theo khu vực thay thế bằng nguyên liệu hiện hành."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Esmalt sense plom. El feldespat, la sílice i l’argila crua contenen sílice cristal·lina respirable; barregeu en humit i porteu una mascareta autofiltrant per a partícules ben ajustada quan peseu pols seques."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Émail sans plomb. Le feldspath, la silice et l'argile brute contiennent de la silice cristalline alvéolaire ; mélangez par voie humide et portez un masque de protection respiratoire anti-particules bien ajusté lors de la pesée des poudres sèches."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "hi",
+    "value": "सीसा-रहित ग्लेज़. फ़ेल्डस्पार, सिलिका और कच्ची मिट्टी में श्वसन योग्य क्रिस्टलीय सिलिका होती है; गीला मिलाएँ और सूखे पाउडर तौलते समय अच्छी तरह फिट होने वाला पार्टिकुलेट रेस्पिरेटर पहनें."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Esmalte sem chumbo. Feldspato, sílica e argila crua contêm sílica cristalina respirável; misture a úmido e use uma máscara de proteção respiratória contra partículas bem ajustada ao pesar pós secos."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men không chì. Trường thạch, silica và đất sét thô chứa silica tinh thể hô hấp được; hãy trộn ướt và đeo khẩu trang lọc bụi đạt chuẩn vừa khít khi cân bột khô."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "summary",
+    "lang": "ca",
+    "value": "Esmalt de gres d’alta temperatura en reducció desenvolupat per Michael Cardew al Centre de Formació Ceràmica d’Abuja (fundat el 1951, cèlebre pel gres ordit amb xurros i incrustat amb barbotina de Ladi Kwali). La terrissa tradicional gwari era pisa sense esmaltar cuita a baixa temperatura; a Abuja, Cardew va formular l’esmalt A.4 amb feldespat local nigerià, quars de veta, calç i argila ferrífera d’Abuja per produir superfícies naturals verd oliva-celadó i tons càlids de gres."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "summary",
+    "lang": "hi",
+    "value": "माइकल कार्ड्यू द्वारा अबूजा पॉटरी प्रशिक्षण केंद्र (स्थापना 1951, लाडी क्वाली के कॉइल-निर्मित और स्लिप-जड़ित स्टोनवेयर के लिए प्रसिद्ध) में विकसित उच्च-ताप रिडक्शन स्टोनवेयर ग्लेज़. पारंपरिक ग्वारी मिट्टी के बर्तन बिना ग्लेज़ वाले कम तापमान पर पके बर्तन थे; अबूजा में कार्ड्यू ने प्राकृतिक ऑलिव-सेलाडॉन और गर्म स्टोनवेयर सतह बनाने के लिए स्थानीय नाइजीरियाई फ़ेल्डस्पार, वेन क्वार्ट्ज़, चूना और लौह-युक्त अबूजा मिट्टी से A.4 ग्लेज़ तैयार किया."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "Esmalte de grês de alta temperatura em redução desenvolvido por Michael Cardew no Centro de Treinamento Cerâmico de Abuja (fundado em 1951, célebre pelo grês acordelado e com incrustações de engobe de Ladi Kwali). A cerâmica tradicional gwari era terracota não esmaltada queimada em baixa temperatura; em Abuja, Cardew formulou o esmalte A.4 com feldspato local nigeriano, quartzo de veio, cal e argila ferruginosa de Abuja para produzir superfícies naturais oliva-celadon e tons quentes de grês."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "summary",
+    "lang": "vi",
+    "value": "Bài men sành nung khử nhiệt độ cao do Michael Cardew phát triển tại Trung tâm Đào tạo Gốm Abuja (thành lập năm 1951, nổi tiếng với dòng gốm sành nặn dây cuộn và khảm men lót của Ladi Kwali). Gốm truyền thống Gwari vốn là gốm đất nung nhiệt thấp không tráng men; tại Abuja, Cardew đã phối chế men A.4 từ trường thạch Nigeria địa phương, thạch anh mạch, vôi và đất sét Abuja chứa sắt để tạo ra bề mặt men ngọc ô liu tự nhiên và sắc sành ấm áp."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "analysis.note",
+    "lang": "ca",
+    "value": "Anàlisi química d’òxids (% en pes) publicada a Digitalfire Reference Library per a Hammill & Gillespie Albany Slip (PF 9,41 %)."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "analysis.note",
+    "lang": "fr",
+    "value": "Analyse chimique des oxydes (% en masse) publiée dans la Digitalfire Reference Library pour l'Albany Slip de Hammill & Gillespie (perte au feu, PAF, 9,41 %)."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "analysis.note",
+    "lang": "hi",
+    "value": "Hammill & Gillespie Albany Slip के लिए Digitalfire Reference Library में रिपोर्ट किया गया रासायनिक ऑक्साइड विश्लेषण (wt%, LOI 9.41%)."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "analysis.note",
+    "lang": "pt-BR",
+    "value": "Análise química de óxidos (% em massa) relatada na Digitalfire Reference Library para o Albany Slip da Hammill & Gillespie (PF 9,41%)."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "रिडक्शन में कोन 8–10 (लगभग 1260–1300 °C) तक पारंपरिक स्टोनवेयर पकाई चमकदार गहरे चॉकलेट-भूरे से काले तेनमोकू पृष्ठ देती है; ऑक्सीडेशन में यह गर्म अंबर से गहरे भूरे रंग में पकता है."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "firing.note",
+    "lang": "pt-BR",
+    "value": "A queima tradicional de grês ao cone 8–10 (cerca de 1260–1300 °C) em redução produz superfícies brilhantes de marrom-chocolate escuro a preto tenmoku; em oxidação queima de âmbar quente a marrom-escuro."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "firing.note",
+    "lang": "vi",
+    "value": "Nung sành truyền thống đến côn 8–10 (khoảng 1260–1300 °C) trong môi trường khử cho bề mặt bóng từ nâu sô-cô-la đậm đến đen tenmoku; trong môi trường oxy hóa cho màu hổ phách ấm đến nâu sẫm."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "names",
+    "lang": "ca",
+    "value": "Esmalt d’argila fusible d’Albany (Albany Slip)"
+  },
+  {
+    "slug": "albany-slip",
+    "field": "recipe.note",
+    "lang": "ca",
+    "value": "Esmalt d’argila fusible d’un sol material: 100 % d’argila Albany Slip. La forta contracció d’assecat de l’argila crua pot provocar retraïment (crawling) quan s’aplica gruixuda, de manera que els terrissers sovint barrejaven argila crua i calcinada. Com que l’Albany Slip original es va deixar de produir cap al 1987, les versions regionals de Glazecalc en calculen equivalents a partir dels materials actuals."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "recipe.note",
+    "lang": "fr",
+    "value": "Émail d'engobe monomatière : 100 % d'argile Albany Slip. Le fort retrait au séchage de l'argile d'engobe brute pouvant provoquer un retirement lorsqu'elle est appliquée en couche épaisse, les potiers mélangeaient souvent argile crue et argile calcinée. Comme l'Albany Slip d'origine a cessé d'être extrait vers 1987, les versions régionales de Glazecalc calculent des équivalents à partir de matériaux actuels."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "एकल-सामग्री स्लिप ग्लेज़: 100% Albany Slip मिट्टी. कच्ची स्लिप मिट्टी में सूखने पर अधिक सिकुड़न मोटी परत लगाने पर क्रॉलिंग पैदा कर सकती है, इसलिए कुम्हार अक्सर कच्ची और कैल्सीकृत स्लिप मिट्टी मिलाते थे. चूँकि मूल Albany Slip लगभग 1987 में बंद हो गई थी, Glazecalc के क्षेत्रीय संस्करण वर्तमान सामग्री से समतुल्य की गणना करते हैं."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "recipe.note",
+    "lang": "vi",
+    "value": "Men áo đơn nguyên liệu: 100% đất sét Albany Slip. Độ co khô cao của đất sét thô có thể gây co rúm men (crawling) khi phủ dày, nên thợ gốm thường phối trộn đất sét thô và đất sét đã nung (calcined). Vì Albany Slip nguyên bản đã ngừng cung cấp khoảng năm 1987, các phiên bản theo khu vực của Glazecalc tính toán công thức tương đương từ nguyên liệu hiện hành."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "ca",
+    "value": "L’Albany Slip cru conté sílice cristal·lina lliure (quars). Eviteu respirar la pols seca: barregeu-lo en humit o porteu una mascareta autofiltrant per a partícules ben ajustada quan peseu l’argila seca. L’esmalt cuit és lliure de plom i de bari."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "fr",
+    "value": "L'Albany Slip brut contient de la silice cristalline libre (quartz). Évitez d'inhaler la poussière sèche : mélangez par voie humide ou portez un masque de protection respiratoire anti-particules bien ajusté lors de la pesée de l'argile sèche. L'émail cuit est sans plomb et sans baryum."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "hi",
+    "value": "कच्चे Albany Slip में मुक्त क्रिस्टलीय सिलिका (क्वार्ट्ज़) होती है. सूखी धूल को साँस में लेने से बचें: गीला मिलाएँ या सूखी मिट्टी तौलते समय अच्छी तरह फिट होने वाला पार्टिकुलेट रेस्पिरेटर पहनें. पका हुआ ग्लेज़ सीसा-रहित और बेरियम-रहित होता है."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "O Albany Slip cru contém sílica cristalina livre (quartzo). Evite inalar poeira seca: misture a úmido ou use uma máscara de proteção respiratória contra partículas bem ajustada ao pesar argila seca. O esmalte queimado é isento de chumbo e bário."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Albany Slip thô chứa silica tinh thể tự do (thạch anh). Tránh hít phải bụi khô: hãy trộn ướt hoặc đeo khẩu trang lọc bụi đạt chuẩn vừa khít khi cân đất sét khô. Lớp men sau khi nung không chứa chì và không chứa bari."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "summary",
+    "lang": "ca",
+    "value": "Una argila glacial natural, llimosa i rica en ferro extreta prop d’Albany, Nova York, i usada arreu d’Amèrica del Nord com a esmalt d’argila fusible monomaterial autofusible per a gres. Cuita a temperatures de gres sense fondents afegits, es fon en un esmalt brillant del marró xocolata al negre tenmoku. L’extracció comercial va acabar cap al 1987, i els tallers contemporanis fan servir substituts formulats com l’Alberta Slip."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "summary",
+    "lang": "hi",
+    "value": "न्यूयॉर्क के अल्बनी के पास खनन की जाने वाली एक प्राकृतिक, सिल्टी, लौह-समृद्ध हिमनद मिट्टी, जिसका उपयोग पूरे उत्तरी अमेरिका में स्वयं पिघलने वाले एकल-सामग्री स्टोनवेयर स्लिप ग्लेज़ के रूप में किया जाता था. बिना अतिरिक्त फ़्लक्स के स्टोनवेयर तापमान पर पकाने पर यह चमकदार चॉकलेट-भूरे से तेनमोकू-काले ग्लेज़ में पिघल जाती है. वाणिज्यिक खनन लगभग 1987 में समाप्त हो गया, और समकालीन स्टूडियो Alberta Slip जैसे तैयार विकल्पों का उपयोग करते हैं."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "Uma argila glacial natural, siltosa e rica em ferro extraída perto de Albany, Nova York, usada em toda a América do Norte como esmalte de engobe monomaterial autofundente para grês. Queimada em temperaturas de grês sem fundentes adicionados, funde em um esmalte brilhante do marrom-chocolate ao preto tenmoku. A mineração comercial encerrou-se por volta de 1987, e ateliês contemporâneos usam substitutos formulados como o Alberta Slip."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "firing.note",
+    "lang": "fr",
+    "value": "Cuit en oxydation jusqu'au cône 6 (environ 1200–1222 °C) ; les fours à porcelaine d'exportation du Bangladesh fonctionnent au gaz naturel propre et sans soufre pour obtenir une blancheur élevée (Jahan, 2010), et Digitalfire recommande une courbe de refroidissement lent avec palier en descente (C6DHSC) pour une limpidité cristalline."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "ऑक्सीकरण वातावरण में कोन 6 (लगभग 1200–1222 °C) तक पकाया जाता है; बांग्लादेश के निर्यात पोर्सिलेन भट्ठे उच्च सफ़ेदी के लिए गंधक-रहित स्वच्छ प्राकृतिक गैस का उपयोग करते हैं (Jahan, 2010), और Digitalfire स्फटिक जैसी स्पष्टता के लिए धीमी शीतलन / ड्रॉप-एंड-होल्ड कार्यक्रम (C6DHSC) की अनुशंसा करता है."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "firing.note",
+    "lang": "vi",
+    "value": "Nung trong môi trường oxy hóa đến côn 6 (khoảng 1200–1222 °C); các lò nung sứ xuất khẩu của Bangladesh vận hành bằng khí thiên nhiên sạch không lưu huỳnh để đạt độ trắng cao (Jahan, 2010), và Digitalfire khuyến nghị chế độ làm nguội chậm có hạ nhiệt và giữ nhiệt (C6DHSC) để men đạt độ trong suốt như pha lê."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "names",
+    "lang": "fr",
+    "value": "Émail transparent pour vaisselle en porcelaine du Bangladesh"
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "period",
+    "lang": "fr",
+    "value": "De la fin du XXe siècle (industrie moderne de la porcelaine de table depuis 1962) à nos jours, à la suite de l'héritage bengali de terre cuite non émaillée"
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "recipe.note",
+    "lang": "fr",
+    "value": "Émail de base transparent pour pâte blanche et porcelaine au cône 6 publié par Tony Hansen (Digitalfire), référence G2926B, utilisé ici comme repère public et sans plomb pour les émaux de vaisselle en porcelaine du Bangladesh dont les formules d'usine sont confidentielles (l'argile blanche locale de Bijoypur, Netrokona est documentée dans les études céramiques bangladaises par Mousharraf et al., 2011). Adapté à partir des fiches matériaux de la bibliothèque ; cuisez des tessons d'essai sur votre pâte de porcelaine afin de vérifier l'accord de dilatation thermique."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "टोनी हैनसेन (Digitalfire) द्वारा प्रकाशित कोन 6 व्हाइटवेयर/पोर्सिलेन पारदर्शी बेस ग्लेज़ G2926B, जिसे यहाँ बांग्लादेशी पोर्सिलेन टेबलवेयर ग्लेज़ के लिए एक सार्वजनिक, सीसा-रहित मानक के रूप में उपयोग किया गया है जिनके कारखाना सूत्र गोपनीय हैं (बिजॉयपुर, नेत्रोकोना की घरेलू सफ़ेद मिट्टी का उल्लेख Mousharraf et al., 2011 के बांग्लादेश सिरेमिक अध्ययनों में मिलता है). पुस्तकालय के सामग्री कार्ड की सहायता से रूपांतरित; तापीय विस्तार के तालमेल को जाँचने के लिए अपनी विशिष्ट पोर्सिलेन मिट्टी पर परीक्षण टाइलें पकाएँ."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "recipe.note",
+    "lang": "vi",
+    "value": "Bài men nền trong suốt G2926B cho gốm xương trắng và sứ ở côn 6 do Tony Hansen (Digitalfire) công bố, được dùng ở đây làm chuẩn tham chiếu công khai không chì cho men đồ sứ gia dụng Bangladesh vốn giữ bí mật công thức nhà máy (đất sét trắng nội địa từ Bijoypur, Netrokona được ghi nhận trong nghiên cứu gốm sứ Bangladesh của Mousharraf et al., 2011). Đã hiệu chỉnh theo thẻ nguyên liệu trong thư viện; hãy nung mẫu thử trên đúng xương sứ của bạn để kiểm tra độ tương thích giãn nở nhiệt."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Els esmalts transparents de porcellana d’exportació representats per Digitalfire G2926B són completament lliures de plom i cadmi per a vaixella en contacte amb aliments. La sienita nefelínica, el caolí, la wol·lastonita i la sílice de malla 325 en cru contenen pols respirable de sílice cristal·lina; prepareu les suspensions en humit i porteu una mascareta autofiltrant per a partícules en pesar els materials secs."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Les émaux transparents pour porcelaine d'exportation représentés par Digitalfire G2926B sont totalement exempts de plomb et de cadmium pour la vaisselle alimentaire. La syénite néphélinique brute, le kaolin, la wollastonite et la silice 325 mesh contiennent des poussières de silice cristalline alvéolaire ; préparez les bains d'émail par voie humide et portez un masque de protection respiratoire anti-poussières lors de la pesée des matières sèches."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "hi",
+    "value": "Digitalfire G2926B द्वारा प्रदर्शित निर्यात योग्य पोर्सिलेन पारदर्शी ग्लेज़ खाद्य-संपर्क वाले बर्तनों के लिए पूरी तरह से सीसा-रहित और कैडमियम-रहित हैं. कच्चे नेफ़लीन साइनाइट, काओलिन, वोलास्टोनाइट और 325-मेश सिलिका में साँस के साथ भीतर जाने योग्य क्रिस्टलीय सिलिका धूल होती है; घोल को गीला मिलाएँ और सूखी सामग्री तौलते समय पार्टिकुलेट रेस्पिरेटर पहनें."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Os esmaltes transparentes para porcelana de exportação representados pelo Digitalfire G2926B são totalmente livres de chumbo e cádmio para louça em contato com alimentos. A nefelina sienito, o caulim, a wollastonita e a sílica malha 325 crus contêm poeira respirável de sílica cristalina; prepare as suspensões a úmido e use máscara de proteção respiratória contra partículas ao pesar materiais secos."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Các loại men trong đồ sứ xuất khẩu đại diện bởi Digitalfire G2926B hoàn toàn không chứa chì và cadimi cho đồ ăn uống tiếp xúc thực phẩm. Nepheline syenite, cao lanh, wollastonite và silica 325-mesh ở dạng thô đều chứa bụi silica tinh thể hô hấp được; hãy khuấy men theo phương pháp ướt và đeo khẩu trang lọc bụi đạt chuẩn khi cân nguyên liệu khô."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "summary",
+    "lang": "ca",
+    "value": "Mentre que la terrissa rural tradicional de Bangladesh anomenada mritshilpa (com els pots pintats decoratius shokher hari i les peces de terracota) és tradicionalment ceràmica de baixa temperatura sense esmaltar, el Bangladesh modern és un gran productor i exportador internacional de vaixella de porcellana blanca i porcellana d’os d’alta temperatura, encapçalat pels fabricants de la franja Dhaka–Gazipur que fan servir tant fondents i caolins importats com argila blanca autòctona de Bijoypur, Netrokona. Com que les fórmules d’esmalt de les fàbriques són confidencials, aquesta fitxa combina documentació del sector ceràmic de Bangladesh amb un esmalt transparent borosilicat estàndard sense plom per a porcellana al con 6 (Digitalfire G2926B)."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "summary",
+    "lang": "fr",
+    "value": "Alors que la poterie villageoise traditionnelle du Bangladesh appelée mritshilpa (telle que les pots décorés peints shokher hari et les objets en terre cuite) est traditionnellement une terre cuite non émaillée à basse température, le Bangladesh moderne est un grand producteur et exportateur international de vaisselle en porcelaine blanche et en porcelaine tendre à la cendre d'os cuite à haute température, porté par les fabricants de la ceinture Dacca–Gazipur utilisant des fondants et kaolins importés ainsi que l'argile blanche locale de Bijoypur, Netrokona. Les formules d'émail des usines étant propriétaires, cette fiche associe la documentation sur le secteur céramique bangladais à un émail transparent borosilicaté standard sans plomb pour porcelaine au cône 6 (Digitalfire G2926B)."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "summary",
+    "lang": "hi",
+    "value": "यद्यपि बांग्लादेश की पारंपरिक ग्रामीण मिट्टी कला मृत्शिल्प (जैसे सजावटी चित्रित शोखेर हाड़ी घड़े और टेराकोटा पात्र) परंपरागत रूप से कम तापमान पर पके बिना ग्लेज़ वाले मिट्टी के बर्तन हैं, आधुनिक बांग्लादेश ढाका–गाज़ीपुर क्षेत्र के निर्माताओं के नेतृत्व में आयातित फ़्लक्स व काओलिन तथा नेत्रोकोना के बिजॉयपुर की घरेलू सफ़ेद मिट्टी का उपयोग करते हुए उच्च तापमान पर पके सफ़ेद पोर्सिलेन और बोन चाइना टेबलवेयर का एक प्रमुख अंतरराष्ट्रीय उत्पादक और निर्यातक है. चूँकि कारखानों के टेबलवेयर ग्लेज़ के सूत्र गोपनीय होते हैं, इसलिए यह प्रविष्टि बांग्लादेश के सिरेमिक क्षेत्र के विवरण को एक मानक सीसा-रहित बोरोसिलिकेट कोन 6 पोर्सिलेन पारदर्शी ग्लेज़ (Digitalfire G2926B) के साथ प्रस्तुत करती है."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "summary",
+    "lang": "vi",
+    "value": "Trong khi nghề gốm làng truyền thống mritshilpa của Bangladesh (như bình gốm vẽ trang trí shokher hari và đồ đất nung) vốn là gốm đất nung nhiệt độ thấp không tráng men, thì Bangladesh hiện đại lại là nước sản xuất và xuất khẩu lớn trên thế giới về đồ sứ trắng và sứ xương nung nhiệt độ cao, dẫn đầu bởi các nhà máy ở vành đai Dhaka–Gazipur sử dụng cả chất trợ chảy và cao lanh nhập khẩu cùng đất sét trắng nội địa từ Bijoypur, Netrokona. Vì công thức men của các nhà máy mang tính độc quyền, mục này kết hợp tài liệu về ngành gốm sứ Bangladesh với bài men trong borosilicat không chì tiêu chuẩn cho sứ ở côn 6 (Digitalfire G2926B)."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "firing.note",
+    "lang": "fr",
+    "value": "Cuit à haute température dans des fours traditionnels à gradins ou au bois autour de 1200–1300 °C, le refroidissement et l'épaisseur d'émail (environ 0,2–0,4 mm) étant réglés pour maîtriser le réseau de craquelures."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "पारंपरिक सीढ़ीदार या लकड़ी से चलने वाले भट्ठों में लगभग 1200–1300 °C पर उच्च तापमान में पकाया जाता है, और दरारों के जाल को नियंत्रित करने के लिए शीतलन तथा ग्लेज़ की मोटाई (लगभग 0.2–0.4 mm) को समायोजित किया जाता है."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "names",
+    "lang": "fr",
+    "value": "Émail craquelé de Bát Tràng (men rạn)"
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "recipe.note",
+    "lang": "fr",
+    "value": "Formule populaire traditionnelle de men tro de Bát Tràng (émail aux cendres de balle de riz) citée d'après Bùi Xuân Đính (dir., 2013) : 12 bols (bát) de cendre de balle de riz, 4,7 bols de chaux éteinte et 2,5 bols d'argile blanche, lavés et décantés dans l'eau. Notez que la source historique consigne ces proportions en mesures traditionnelles de volume au bol (bát) plutôt qu'en pourcentage massique ; elles sont saisies ici directement comme parts de recette avec des analyses vérifiées de cendre de balle de riz vietnamienne et d'argile blanche de Trúc Thôn. Calculée, pas encore testée au feu ; étalonnez au poids et cuisez des tessons d'essai avant utilisation."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "बुई शुआन दिन्ह (Bùi Xuân Đính, सं., 2013) से उद्धृत पारंपरिक बात त्रांग men tro (धान के छिलके की राख का ग्लेज़) लोक सूत्र: 12 कटोरे (bát) धान के छिलके की राख, 4.7 कटोरे बुझा हुआ चूना और 2.5 कटोरे सफ़ेद मिट्टी, जिन्हें पानी में धोकर निथारा गया है. ध्यान दें कि ऐतिहासिक स्रोत इन अनुपातों को भार प्रतिशत के बजाय पारंपरिक कटोरा (bát) आयतन माप में दर्ज करता है; इन्हें यहाँ वियतनामी धान के छिलके की राख और त्रुक थोन (Trúc Thôn) सफ़ेद मिट्टी के सत्यापित विश्लेषणों के साथ सीधे बैच भागों के रूप में दर्ज किया गया है. यह गणना पर आधारित है, अभी परीक्षण पकाई नहीं हुई है; उपयोग से पहले भार के अनुसार अंशांकित करें और परीक्षण टाइलें पकाएँ."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Els esmalts tradicionals Bát Tràng men rạn i men tro són esmalts de cendra de silicat càlcic cuits a alta temperatura i sense plom. Com que el men rạn està deliberadament craquelat per tota la superfície, els esmalts craquelats sense segellar poden retenir restes d’aliments o humitat i és preferible reservar-los per a peces decoratives o rituals en lloc de guardar-hi aliments àcids. La cendra seca de pellofa d’arròs i la calç apagada són càustiques i contenen sílice; porteu guants, protecció ocular i mascareta autofiltrant en manipular materials secs."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Les émaux traditionnels Bát Tràng men rạn et men tro sont des émaux aux cendres silico-calciques cuits à haute température et sans plomb. Comme le men rạn est délibérément tressaillé sur toute sa surface, les émaux craquelés non scellés peuvent retenir des résidus alimentaires ou de l'humidité et conviennent mieux aux pièces décoratives ou rituelles qu'au stockage d'aliments acides. La cendre de balle de riz sèche et la chaux éteinte sont caustiques et contiennent de la silice ; portez des gants, une protection oculaire et un masque de protection respiratoire lors de la manipulation des matières sèches."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "hi",
+    "value": "पारंपरिक बात त्रांग men rạn और men tro सीसा-रहित, उच्च तापमान पर पकाए जाने वाले कैल्शियम-सिलिकेट राख ग्लेज़ हैं. चूँकि men rạn जानबूझकर पूरी सतह पर चटकाया जाता है, इसलिए बिना सील किए गए क्रैकल ग्लेज़ में भोजन के अंश या नमी जमा हो सकती है और ये अम्लीय खाद्य भंडारण के बजाय सजावटी या अनुष्ठानिक पात्रों के लिए अधिक उपयुक्त हैं. सूखी धान के छिलके की राख और बुझा हुआ चूना दाहक होते हैं और इनमें सिलिका होता है; सूखी सामग्री संभालते समय दस्ताने, आँखों की सुरक्षा और रेस्पिरेटर पहनें."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Os esmaltes tradicionais Bát Tràng men rạn e men tro são esmaltes de cinza de silicato de cálcio queimados em alta temperatura e livres de chumbo. Como o men rạn é intencionalmente craquelado em toda a superfície, esmaltes craquelados não selados podem abrigar resíduos de alimentos ou umidade e são mais indicados para peças decorativas ou rituais do que para armazenar alimentos ácidos. A cinza seca de casca de arroz e a cal hidratada são cáusticas e contêm sílica; use luvas, proteção ocular e máscara de proteção respiratória ao manusear materiais secos."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men rạn và men tro Bát Tràng truyền thống là men tro silicat-canxi nung nhiệt độ cao, không chứa chì. Do bề mặt men được tạo rạn có chủ đích, đồ men rạn không phủ kín vết rạn có thể đọng ẩm hoặc cặn thực phẩm, nên phù hợp nhất cho đồ thờ cúng và trang trí thay vì đựng thực phẩm có tính axit. Tro trấu khô và vôi tôi có tính kiềm ăn da và chứa bụi silica; hãy đeo găng tay, kính bảo hộ và khẩu trang lọc bụi đạt chuẩn khi thao tác với nguyên liệu khô."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "fr",
+    "value": "L'émail cendré craquelé emblématique (men rạn) du grès de Bát Tràng, issu de l'émail traditionnel aux cendres de balle de riz (men tro) en associant un émail riche en silice et fondu à la chaux avec une pâte de grès claire, afin qu'un décalage maîtrisé de dilatation thermique recouvre la surface d'un fin réseau de tressaillures, traditionnellement teintées à l'encre ou au colorant d'igname après cuisson."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "hi",
+    "value": "बात त्रांग स्टोनवेयर का प्रसिद्ध दरारदार राख ग्लेज़ (men rạn), जिसे पारंपरिक धान के छिलके की राख वाले ग्लेज़ (men tro) से विकसित किया गया था; इसमें उच्च-सिलिका और चूने से गलने वाले ग्लेज़ को हल्के रंग के स्टोनवेयर शरीर के साथ जोड़ा जाता है ताकि नियंत्रित तापीय विस्तार अंतर से सतह पर महीन दरारों का जाल बन जाए, जिसे पकाने के बाद पारंपरिक रूप से स्याही या रतालू (याम) के रंग से रंगा जाता है."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "O icônico esmalte de cinza craquelado (men rạn) do grês de Bát Tràng, desenvolvido a partir do tradicional esmalte de cinza de casca de arroz (men tro) ao combinar um esmalte rico em sílica e fundido com cal a uma massa clara de grês, de modo que uma incompatibilidade controlada de expansão térmica forme uma rede fina de craquelamento na superfície, tradicionalmente tingida com tinta ou corante de inhame após a queima."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "analysis.note",
+    "lang": "fr",
+    "value": "Composition EDX de la couche d'émail (% en masse) de l'échantillon 1 de faïence égyptienne ptolémaïque/romaine publiée par Ali et al. (2022), tableau 3, avec 0,60 % en masse de FeO exprimé en 0,67 % en masse de Fe2O3 pour le bilan d'oxydes (0,23 % de SO3 et 1,41 % de Cl exclus des totaux d'oxydes de l'émail)."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "analysis.note",
+    "lang": "hi",
+    "value": "Ali et al. (2022), तालिका 3 द्वारा रिपोर्ट की गई टॉलेमिक/रोमन मिस्री फ़ाइएंस नमूना 1 की EDX ग्लेज़-परत संरचना (wt%), जिसमें ऑक्साइड रिकॉर्ड के लिए रिपोर्ट किए गए 0.60 wt% FeO को 0.67 wt% Fe2O3 के रूप में व्यक्त किया गया है (ग्लेज़ ऑक्साइड योग से 0.23 wt% SO3 और 1.41 wt% Cl को छोड़ दिया गया है)."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "analysis.note",
+    "lang": "pt-BR",
+    "value": "Composição EDX da camada de esmalte (% em peso) da amostra 1 de faiança egípcia ptolemaica/romana relatada por Ali et al. (2022), tabela 3, com 0,60% em peso de FeO expresso como 0,67% em peso de Fe2O3 para o registro de óxidos (0,23% de SO3 e 1,41% de Cl omitidos dos totais de óxidos do esmalte)."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "पुरातात्विक-मापन और भट्ठी प्रतिकृति अध्ययन प्राचीन मिस्री फ़ाइएंस की पकाई को ऑक्सीकरण में लगभग 800–1000 °C, सामान्यतः 850–950 °C पर रखते हैं (Ali et al., 2022; Trzciński et al., 2022)."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "fr",
+    "value": "Émail turquoise soudo-calcique fortement alcalin et sans plomb, calculé à partir de la cible de l'échantillon 1 (en retirant la trace de 0,25 % en masse de PbO), à l'aide de frittes sodiques fortement alcalines, blanc de Meudon, talc, kaolin et silice avec 2,8 % d'oxyde de cuivre pour une cuisson au cône 08 en oxydation (environ 950 °C) sur un tesson pâle riche en silice. Calculé, pas encore testé au feu ; cuisez des tessons d'essai avant utilisation."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "hi",
+    "value": "नमूना 1 के लक्ष्य से परिकलित एक सीसा-रहित उच्च-क्षार सोडा-चूना फ़िरोज़ी ग्लेज़ (0.25 wt% PbO के अंश को हटाकर), जिसमें सिलिका-समृद्ध हल्के शरीर पर कोन 08 ऑक्सीकरण (लगभग 950 °C) के लिए उच्च-क्षारीय सोडियम फ़्रिट, व्हाइटिंग, टैल्क, काओलिन और सिलिका के साथ 2.8% कॉपर ऑक्साइड का उपयोग किया गया है. परिकलित है, अभी परीक्षण पकाई नहीं हुई है; उपयोग से पहले परीक्षण टाइलें पकाएँ."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "pt-BR",
+    "value": "Esmalte turquesa sodo-cálcico altamente alcalino sem chumbo calculado a partir do alvo da amostra 1 (removendo o traço de 0,25% em peso de PbO), usando fritas sódicas altamente alcalinas, carbonato de cálcio, talco, caulim e sílica com 2,8% de óxido de cobre para oxidação no cone 08 (cerca de 950 °C) sobre uma massa clara rica em sílica. Calculado, ainda não testado em queima; queime placas de teste antes de usar."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "vi",
+    "value": "Bài men ngọc lam natri-vôi kiềm cao không chì được tính toán từ mục tiêu của Mẫu 1 (loại bỏ vết 0,25% khối lượng PbO), sử dụng các frit natri kiềm cao, bột đá vôi trắng (whiting), bột talc, cao lanh và silica cùng 2,8% oxit đồng để nung oxy hóa ở côn 08 (khoảng 950 °C) trên cốt gốm sáng màu giàu silica. Công thức mới tính toán, chưa nung thử; hãy nung mẫu thử trước khi sử dụng."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "names",
+    "lang": "fr",
+    "value": "Émail turquoise de faïence égyptienne"
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Els esmalts de faiança turquesa amb coure ptolemaics i romans mostren de vegades un petit contingut d’òxid de plom (0,25 % en pes de PbO a la Mostra 1; més alt en variants blaves o grogues opaques d’antimonat) i es documenten aquí només com a història, sense cap barreja històrica amb plom per preparar. Feu servir només frites alcalines verificades sense plom i feu proves de lixiviació als esmalts alcalins rics en coure abans del contacte amb aliments o begudes. Porteu una mascareta autofiltrant en barrejar sílice seca i òxid de coure."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Les émaux de faïence turquoise au cuivre d'époque ptolémaïque et romaine présentent parfois un peu d'oxyde de plomb (0,25 % en masse de PbO dans l'échantillon 1 ; davantage dans les variantes bleues ou jaunes opaques à l'antimoniate) et sont documentés ici uniquement comme histoire, sans aucune formule historique au plomb à préparer. N'utilisez que des frittes alcalines certifiées sans plomb et effectuez des tests de relargage sur les émaux alcalins riches en cuivre avant tout contact alimentaire. Portez un masque de protection respiratoire lors du mélange de silice sèche et d'oxyde de cuivre."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "hi",
+    "value": "टॉलेमिक और रोमन ताँबा-फ़िरोज़ी फ़ाइएंस ग्लेज़ में कभी-कभी अल्प मात्रा में सीसा ऑक्साइड दिखता है (नमूना 1 में 0.25 wt% PbO; नीले या अपारदर्शी पीले/एंटीमोनेट प्रकारों में अधिक) और इन्हें यहाँ केवल इतिहास के रूप में दर्ज किया गया है, जिसमें मिलाने के लिए कोई सीसा-युक्त ऐतिहासिक बैच नहीं है. भोजन या पेय के संपर्क से पहले केवल सत्यापित सीसा-रहित क्षारीय फ़्रिट का उपयोग करें और ताँबा-समृद्ध क्षारीय ग्लेज़ का निक्षालन परीक्षण (leach-test) करें. सूखी सिलिका और कॉपर ऑक्साइड मिलाते समय रेस्पिरेटर पहनें."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Esmaltes de faiança turquesa de cobre ptolemaicos e romanos às vezes apresentam pequenas quantidades de óxido de chumbo (0,25% em peso de PbO na amostra 1; mais alto em variantes azuis ou amarelas opacas de antimoniato) e são documentados aqui apenas como história, sem nenhuma mistura histórica com chumbo para preparar. Use apenas fritas alcalinas verificadas sem chumbo e faça ensaios de liberação de metais em esmaltes alcalinos ricos em cobre antes do contato com alimentos ou bebidas. Use máscara de proteção respiratória ao misturar sílica seca e óxido de cobre."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men faience ngọc lam đồng thời Ptolemaios và La Mã đôi khi có chứa lượng nhỏ oxit chì (0,25% khối lượng PbO ở Mẫu 1; cao hơn ở các biến thể màu xanh lam hoặc vàng đục chứa antimonat) và chỉ được ghi nhận tại đây như tư liệu lịch sử, không có bài phối liệu lịch sử chứa chì để pha chế. Chỉ sử dụng frit kiềm đã kiểm chứng không chì và thử độ thôi nhiễm đối với men kiềm giàu đồng trước khi dùng cho đồ đựng thực phẩm hoặc đồ uống. Hãy đeo khẩu trang lọc bụi đạt chuẩn khi phối trộn silica khô và oxit đồng."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "ca",
+    "value": "El característic esmalt sodo-càlcic-silícic acolorit amb coure de l’antic Egipte sobre un cos sinteritzat de quars mòlt (faiança egípcia, coneguda a l’antiguitat com a tjehnet, que vol dir resplendent o enlluernador). Emprant natró de Wadi Natrun o cendra de plantes costaneres com a fondent alcalí entorn de 850–950 °C per aplicació, eflorescència o cementació, els tallers egipcis van crear esmalts turquesa vius molt abans del gres d’argila. Com que els esmalts de coure ptolemaics i romans contenen ocasionalment petites quantitats d’òxid de plom (0,25 % en pes de PbO a la Mostra 1 d’Ali et al., 2022), l’anàlisi històrica es presenta només com a història al costat d’una versió moderna turquesa de frita alcalina sense plom."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "fr",
+    "value": "L'émail soudo-calcique-siliceux coloré au cuivre emblématique de l'Égypte antique sur un corps de quartz broyé fritté (la faïence égyptienne, connue dans l'Antiquité sous le nom de tjehnet, signifiant brillante ou éblouissante). En utilisant du natron du Ouadi el-Natrun ou des cendres de plantes côtières comme fondant alcalin autour de 850–950 °C par application directe, efflorescence ou cémentation, les ateliers égyptiens ont créé de vifs émaux turquoise bien avant le grès à pâte argileuse. Comme les émaux au cuivre ptolémaïques et romains contiennent parfois de faibles teneurs en oxyde de plomb (0,25 % en masse de PbO dans l'échantillon 1 d'Ali et al., 2022), l'analyse historique est présentée uniquement à titre d'histoire, aux côtés d'une version moderne turquoise à fritte alcaline sans plomb."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "hi",
+    "value": "प्राचीन मिस्र का विशिष्ट ताँबे से रंगा सोडा-चूना-सिलिका ग्लेज़ जो सिंटर किए गए पिसे क्वार्ट्ज़ शरीर पर चढ़ाया जाता था (मिस्री फ़ाइएंस, जिसे प्राचीन काल में त्जेहनेट कहा जाता था, जिसका अर्थ चमकता या चकाचौंध करने वाला होता है). वादी नात्रुन के नैट्रॉन या तटीय पौधों की राख को क्षारीय फ़्लक्स के रूप में लगभग 850–950 °C पर लेपन, उत्फुल्लन (efflorescence) या सीमेंटेशन द्वारा उपयोग करते हुए, मिस्री कार्यशालाओं ने मिट्टी के स्टोनवेयर से बहुत पहले चटख फ़िरोज़ी ग्लेज़ बनाए. चूँकि टॉलेमिक/रोमन ताँबा ग्लेज़ में कभी-कभी अल्प मात्रा में सीसा ऑक्साइड होता है (Ali et al., 2022 के नमूना 1 में 0.25 wt% PbO), इसलिए ऐतिहासिक विश्लेषण को आधुनिक सीसा-रहित क्षारीय फ़्रिट फ़िरोज़ी संस्करण के साथ केवल इतिहास के रूप में प्रस्तुत किया गया है."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "O característico esmalte sodo-cálcico-silicático colorido com cobre do Egito Antigo sobre um corpo sinterizado de quartzo moído (faiança egípcia, conhecida na antiguidade como tjehnet, que significa brilhante ou reluzente). Usando natrão de Wadi Natrun ou cinza de plantas costeiras como fundente alcalino em torno de 850–950 °C por aplicação, eflorescência ou cementação, as oficinas egípcias criaram esmaltes turquesa vívidos muito antes do grês argiloso. Como os esmaltes de cobre ptolemaicos e romanos às vezes contêm traços menores de óxido de chumbo (0,25% em peso de PbO na amostra 1 de Ali et al., 2022), a análise histórica é apresentada apenas como história ao lado de uma versão moderna turquesa de frita alcalina sem chumbo."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "vi",
+    "value": "Lớp men natri-vôi-silica tạo màu bằng đồng đặc trưng của Ai Cập cổ đại phủ trên cốt thạch anh nghiền thiêu kết (gốm faience Ai Cập, thời cổ gọi là tjehnet, nghĩa là lấp lánh hay rực rỡ). Sử dụng natron từ Wadi Natrun hoặc tro thực vật ven biển làm chất trợ chảy kiềm ở khoảng 850–950 °C theo kỹ thuật phủ men, kết tinh nở hoa (efflorescence) hoặc ủ xi măng hóa, các xưởng Ai Cập đã tạo ra những lớp men ngọc lam sống động từ rất lâu trước khi có đồ gốm đá bằng đất sét. Vì men đồng thời Ptolemaios/La Mã đôi khi chứa một lượng nhỏ oxit chì (0,25% khối lượng PbO ở Mẫu 1 của Ali et al., 2022), phần phân tích lịch sử chỉ được trình bày như tư liệu lịch sử bên cạnh một phiên bản men ngọc lam hiện đại không chì dùng frit kiềm."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "analysis.note",
+    "lang": "fr",
+    "value": "Composition oxydique sèche (% en poids) de l'émail de porcelaine de série MP de Gjel (ZAO Obyedinenie Gzhel), rapportée par T. L. Neklioudova (2017), Vestnik GGU n° 6."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "analysis.note",
+    "lang": "hi",
+    "value": "टी. एल. नेकल्युडोवा (2017), वेस्तनिक जीजीयू अंक 6 द्वारा रिपोर्ट की गई ग्ज़ेल उत्पादन पोर्सिलेन ग्लेज़ MP (ZAO Obyedinenie Gzhel) की शुष्क ऑक्साइड संरचना (भार %)."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "firing.note",
+    "lang": "ca",
+    "value": "Cocció de vidrat de porcellana a alta temperatura en reducció (uns 1250–1380 °C); Nekliúdova (2017) assenyala que les condicions reductores del forn i les traces de Fe2O3 desplacen el matís de l’esmalt cap al verdós (-a*)."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "firing.note",
+    "lang": "fr",
+    "value": "Cuisson d'émail de porcelaine à haute température en réduction (environ 1250–1380 °C) ; Neklioudova (2017) note que les conditions réductrices du four et les traces de Fe2O3 déplacent la teinte de l'émail vers le verdâtre (-a*)."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "अपचयन वातावरण में उच्च तापमान पर पोर्सिलेन ग्लेज़ पकाई (लगभग 1250–1380 °C); नेकल्युडोवा (2017) उल्लेख करती हैं कि भट्ठी की अपचयन स्थितियाँ और सूक्ष्म Fe2O3 ग्लेज़ के रंग को हरेपन (-a*) की ओर ले जाते हैं."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "names",
+    "lang": "fr",
+    "value": "Émail de porcelaine de Gjel"
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "ca",
+    "value": "L’esmalt transparent de porcellana de Gjel no conté plom. La pols de quars, feldespat i caolí en cru conté sílice cristal·lina respirable; els pigments sota coberta d’òxid de cobalt són tòxics si s’inhala la pols. Barregeu en humit i porteu protecció respiratòria."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "fr",
+    "value": "L'émail transparent de porcelaine de Gjel est sans plomb. Les poussières de quartz, de feldspath et de kaolin bruts contiennent de la silice cristalline alvéolaire ; les pigments sous émail à l'oxyde de cobalt sont toxiques par inhalation de poussières. Mélangez par voie humide et portez une protection respiratoire."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "hi",
+    "value": "पारदर्शी ग्ज़ेल पोर्सिलेन ग्लेज़ सीसा-रहित है. कच्चे क्वार्ट्ज़, फ़ेल्डस्पार और काओलिन की धूल में श्वसन योग्य क्रिस्टलीय सिलिका होती है; कोबाल्ट ऑक्साइड अंडरग्लेज़ रंग धूल के रूप में साँस लेने पर विषैले होते हैं. गीला मिलाएँ और श्वसन सुरक्षा पहनें."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "O esmalte transparente de porcelana de Gzhel é isento de chumbo. Os pós brutos de quartzo, feldspato e caulim contêm sílica cristalina respirável; os pigmentos sob esmalte de óxido de cobalto são tóxicos se inalados como poeira. Misture a úmido e use proteção respiratória."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men sứ Gzhel trong suốt không chứa chì. Bụi thạch anh, trường thạch và cao lanh thô có chứa silica tinh thể hô hấp được; chất màu oxit coban dưới men gây độc nếu hít phải dạng bụi. Hãy pha ướt và đeo thiết bị bảo vệ hô hấp."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "summary",
+    "lang": "fr",
+    "value": "Un émail alumino-silicaté feldspathique transparent de haute température, appliqué sur un décor bleu de cobalt sous émail sur porcelaine dure de Gjel. Fondu à la chaux, à la magnésie, à la potasse et à la soude sans plomb, il mûrit avec la pâte de porcelaine pour former une surface vitreuse résistante."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "summary",
+    "lang": "hi",
+    "value": "हार्ड-पेस्ट ग्ज़ेल पोर्सिलेन पर अंडरग्लेज़ कोबाल्ट नीली चित्रकारी के ऊपर लगाई जाने वाली एक पारदर्शी, उच्च-तापमान वाली फ़ेल्डस्पैथिक एलुमिनोसिलिकेट ग्लेज़. बिना सीसे के चूना, मैग्नीशिया, पोटाश और सोडा से फ़्लक्स की गई यह ग्लेज़ पोर्सिलेन बॉडी के साथ पककर एक टिकाऊ काँच जैसी सतह बनाती है."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "Um esmalte aluminossilicato feldspático transparente de alta temperatura aplicado sobre pintura azul-cobalto sob esmalte em porcelana dura de Gzhel. Fundido com cal, magnésia, potássio e sódio sem chumbo, amadurece com a massa de porcelana formando uma superfície vítrea durável."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "summary",
+    "lang": "vi",
+    "value": "Loại men aluminosilicat trường thạch trong suốt nung nhiệt độ cao, phủ lên lớp vẽ màu xanh coban dưới men trên sứ cứng Gzhel. Được làm chảy bằng vôi, magie, kali và natri không chì, men chín cùng xương sứ tạo thành bề mặt thủy tinh bền chắc."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "analysis.note",
+    "lang": "fr",
+    "value": "Composition oxydique (% en poids) de l'émail Luanbai de porcelaine chaux-alcali de Jingdezhen rapportée par Sun et al. (2026), Tableau 1 (total 98,99 % en poids), représentant la tradition de porcelaine chinoise de haute température exportée le long des réseaux de la mer Rouge et de l'océan Indien jusqu'à Harlaa, en Éthiopie, et ancêtre des tasses à café modernes en porcelaine fincan."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "analysis.note",
+    "lang": "hi",
+    "value": "Sun et al. (2026), तालिका 1 (कुल 98.99 wt%) द्वारा रिपोर्ट की गई जिंगदेझेन चूना-क्षार पोर्सिलेन Luanbai ग्लेज़ की ऑक्साइड संरचना (भार %), जो लाल सागर और हिंद महासागर नेटवर्क के माध्यम से हरला, इथियोपिया को निर्यात की जाने वाली उच्च-तापमान चीनी पोर्सिलेन परंपरा और आधुनिक पोर्सिलेन फ़िन्चान कॉफ़ी प्यालों के पूर्वज का प्रतिनिधित्व करती है."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "analysis.note",
+    "lang": "pt-BR",
+    "value": "Composição de óxidos (% em peso) do esmalte Luanbai de porcelana cálcio-álcali de Jingdezhen relatada por Sun et al. (2026), Tabela 1 (total 98,99% em peso), representando a tradição chinesa de porcelana de alta temperatura exportada pelas redes do Mar Vermelho e do Oceano Índico até Harlaa, Etiópia, e ancestral das modernas xícaras de café fincan de porcelana."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "firing.note",
+    "lang": "fr",
+    "value": "Les émaux de porcelaine d'exportation de haute température de cette composition sont cuits en réduction vers 1280–1320 °C (1300 °C dans Sun et al., 2026)."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "इस संरचना वाले उच्च-तापमान निर्यात पोर्सिलेन ग्लेज़ अपचयन वातावरण में लगभग 1280–1320 °C पर पकाए जाते हैं (Sun et al., 2026 में 1300 °C)."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "names",
+    "lang": "fr",
+    "value": "Émail de porcelaine commerciale et de fincan d'Éthiopie"
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Els esmalts de porcellana calç-àlcali d’alta temperatura (SiO2/Al2O3 fosos amb CaO, K2O i Na2O al con 9–11) no contenen plom i són aptes per a ús alimentari en recipients de cafè i te. La pols de feldespat, quars i caolí en cru conté sílice cristal·lina respirable; barregeu en humit i porteu protecció respiratòria."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Les émaux de porcelaine chaux-alcali cuits à haute température (SiO2/Al2O3 fondus avec CaO, K2O et Na2O au cône 9–11) sont sans plomb et aptes au contact alimentaire pour les récipients à café et à thé. Les poussières brutes de feldspath, de quartz et de kaolin contiennent de la silice cristalline alvéolaire ; mélangez par voie humide et portez une protection respiratoire."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "hi",
+    "value": "उच्च-तापमान चूना-क्षार पोर्सिलेन ग्लेज़ (कोन 9–11 पर CaO, K2O और Na2O से फ़्लक्स किए गए SiO2/Al2O3) सीसा-रहित हैं और कॉफ़ी तथा चाय के बर्तनों के लिए खाद्य-सुरक्षित हैं. कच्चे फ़ेल्डस्पार, क्वार्ट्ज़ और काओलिन की धूल में श्वसन योग्य क्रिस्टलीय सिलिका होती है; गीला मिलाएँ और श्वसन सुरक्षा पहनें."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Os esmaltes de porcelana cálcio-álcali de alta temperatura (SiO2/Al2O3 fundidos com CaO, K2O e Na2O no cone 9–11) são isentos de chumbo e adequados para contato com alimentos em recipientes de café e chá. Os pós brutos de feldspato, quartzo e caulim contêm sílica cristalina respirável; misture a úmido e use proteção respiratória."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men sứ vôi-kiềm nung nhiệt độ cao (SiO2/Al2O3 được làm chảy bởi CaO, K2O và Na2O ở côn 9–11) không chứa chì và an toàn thực phẩm cho đồ đựng cà phê và trà. Bụi trường thạch, thạch anh và cao lanh thô có chứa silica tinh thể hô hấp được; hãy pha ướt và đeo thiết bị bảo vệ hô hấp."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "summary",
+    "lang": "fr",
+    "value": "La poterie autochtone emblématique d'Éthiopie — dont la cafetière jebena noire lustrée et les récipients de cuisson — est traditionnellement une terre cuite non émaillée, tandis que les céramiques émaillées sont entrées dans la culture matérielle éthiopienne principalement par le commerce maritime de l'océan Indien et de la mer Rouge : les fouilles archéologiques à Harlaa médiévale et à Aksoum ont mis au jour du céladon chinois, de la porcelaine blanche et des céramiques islamiques émaillées, et aujourd'hui la cérémonie éthiopienne du café buna associe la jebena d'argile non émaillée à de petites tasses importées en porcelaine émaillée sans anse (fincan ou cini). Représenté chimiquement par un émail de porcelaine d'exportation riche en chaux et alcalis de Jingdezhen des dynasties Yuan/Ming (Luanbai, Sun et al. 2026)."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "summary",
+    "lang": "hi",
+    "value": "इथियोपिया के विशिष्ट स्वदेशी मिट्टी के बर्तन—जिनमें काला चमकाया हुआ जेबेना कॉफ़ी पॉट और पकाने के बर्तन शामिल हैं—पारंपरिक रूप से बिना ग्लेज़ वाले मृद्भांड हैं, जबकि ग्लेज़ वाले सिरेमिक मुख्य रूप से हिंद महासागर और लाल सागर के समुद्री व्यापार के माध्यम से इथियोपियाई भौतिक संस्कृति में आए: मध्यकालीन हरला और अक्सुम में पुरातात्विक खुदाई से चीनी सेलाडॉन, सफ़ेद पोर्सिलेन और इस्लामी ग्लेज़ वाले बर्तन मिले हैं, और आज इथियोपियाई बुना कॉफ़ी समारोह में बिना ग्लेज़ वाली मिट्टी की जेबेना के साथ आयातित छोटे बिना हैंडल वाले ग्लेज़्ड पोर्सिलेन प्याले (फ़िन्चान या सिनी) उपयोग किए जाते हैं. रासायनिक रूप से इसका प्रतिनिधित्व युआन/मिंग जिंगदेझेन उच्च-चूना-क्षार निर्यात पोर्सिलेन ग्लेज़ (Luanbai, Sun et al. 2026) द्वारा किया जाता है."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "मिट्टी-रहित क्वार्ट्ज़, पिसे काँच, मुल्तानी मिट्टी, कतीरा गोंद और साजी से बने ढाँचे पर लगभग 800–850 °C में ऑक्सीकरण वातावरण में एक बार पकाया जाता है."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "recipe.note",
+    "lang": "ca",
+    "value": "Lot de frita per a esmalt sense plom de Jaipur documentat per Baral et al. (D'Source / NID): 21 kg de vidre en pols, 17 kg de bòrax, 7 kg d’àcid bòric, 2 kg de nitrat de potassi (salnitre) i 1 kg d’òxid de zinc. En la pràctica dels tallers de Jaipur aquests ingredients es fonen en un gresol, es refreden bruscament en aigua freda en fragments de frita i es molen en una suspensió amb aglutinant de farina de blat (maida) en lloc d’aplicar-los crus, perquè el bòrax, l’àcid bòric i el nitrat de potassi són solubles en aigua. Calculat, encara no s’ha provat al forn; coeu provetes abans d’utilitzar-lo."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "recipe.note",
+    "lang": "fr",
+    "value": "Lot de fritte pour émail sans plomb de Jaipur documenté par Baral et al. (D'Source / NID) : 21 kg de verre en poudre, 17 kg de borax, 7 kg d'acide borique, 2 kg de nitrate de potassium (salpêtre) et 1 kg d'oxyde de zinc. Dans la pratique des ateliers de Jaipur, ces ingrédients sont fondus dans un creuset, trempés dans l'eau froide en éclats de fritte et broyés en suspension avec un liant à la farine de blé (maida) plutôt qu'appliqués crus, car le borax, l'acide borique et le nitrate de potassium sont solubles dans l'eau. Calculé, pas encore cuit en essai ; cuisez des tessons d'essai avant utilisation."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "बाराल एवं अन्य (D'Source / NID) द्वारा प्रलेखित सीसा-रहित जयपुर ग्लेज़-फ़्रिट मिश्रण: 21 kg पिसा काँच, 17 kg बोरेक्स, 7 kg बोरिक एसिड, 2 kg पोटैशियम नाइट्रेट (नाइटर) और 1 kg ज़िंक ऑक्साइड. जयपुर की कार्यशाला परंपरा में इन्हें कच्चा लगाने के बजाय क्रूसिबल में पिघलाकर, ठंडे पानी में बुझाकर फ़्रिट के टुकड़े बनाए जाते हैं और गेहूँ के आटे (मैदा) के बाइंडर के साथ पीसकर घोल (स्लरी) बनाया जाता है, क्योंकि बोरेक्स, बोरिक एसिड और पोटैशियम नाइट्रेट पानी में घुलनशील हैं. यह गणना पर आधारित है, अभी परीक्षण-पकाई नहीं की गई है; उपयोग से पहले टेस्ट टाइल पकाएँ."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "recipe.note",
+    "lang": "vi",
+    "value": "Mẻ phối liệu frit men không chì Jaipur do Baral và cộng sự (D'Source / NID) ghi nhận: 21 kg thủy tinh nghiền bột, 17 kg borax, 7 kg axit boric, 2 kg kali nitrat (diêm tiêu) và 1 kg kẽm oxit. Theo tập quán xưởng gốm Jaipur, các nguyên liệu này được nấu chảy trong nồi nấu, tôi nguội trong nước lạnh thành mảnh frit rồi nghiền thành huyền phù với chất kết dính bột mì (maida) thay vì tráng sống, vì borax, axit boric và kali nitrat đều tan trong nước. Đây là công thức tính toán, chưa nung thử; hãy nung mẫu thử trước khi sử dụng."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Els esmalts tradicionals de Jaipur anteriors a la reforma contenien òxid de plom tòxic (PbO) i no són segurs per a aliments o begudes; feu servir només formulacions verificades sense plom en vaixella utilitària i feu proves de lixiviació a les peces decorades amb coure o cobalt abans del contacte amb aliments. El bòrax, l’àcid bòric i el nitrat de potassi (salnitre) són solubles en aigua i tradicionalment es fonen prèviament en una frita de vidre temperada en aigua abans de moldre’ls; porteu protecció ocular, guants i mascareta autofiltrant contra la pols de sílice i borats."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Les émaux traditionnels de Jaipur antérieurs à la réforme contenaient de l'oxyde de plomb toxique (PbO) et sont dangereux pour les aliments ou les boissons ; n'utilisez que des formulations vérifiées sans plomb sur la vaisselle utilitaire et effectuez un test de relargage sur les pièces décorées au cuivre ou au cobalt avant tout contact alimentaire. Le borax, l'acide borique et le nitrate de potassium (salpêtre) sont hydrosolubles et traditionnellement préfondus en une fritte de verre trempée avant le broyage ; portez des lunettes de protection, des gants et un masque de protection respiratoire contre les poussières de silice et de borates."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "hi",
+    "value": "सुधार से पहले की पारंपरिक जयपुर ग्लेज़ में विषैला सीसा ऑक्साइड (PbO) होता था और यह भोजन या पेय के लिए असुरक्षित है; उपयोगी बर्तनों पर केवल प्रमाणित सीसा-रहित ग्लेज़ का उपयोग करें और ताँबे या कोबाल्ट वाले बर्तनों का भोजन संपर्क से पहले अम्ल-लीच परीक्षण करें. बोरेक्स, बोरिक एसिड और पोटैशियम नाइट्रेट पानी में घुलनशील हैं और पारंपरिक रूप से पीसने से पहले इन्हें पिघलाकर पानी में बुझाकर फ़्रिट बनाया जाता है; सिलिका और बोरेट की धूल से बचने के लिए सुरक्षा चश्मा, दस्ताने और रेस्पिरेटर पहनें."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Os esmaltes tradicionais de Jaipur anteriores à reforma continham óxido de chumbo tóxico (PbO) e não são seguros para alimentos ou bebidas; use apenas formulações comprovadamente sem chumbo em utilitários e faça ensaio de liberação de metais nas peças decoradas com cobre ou cobalto antes do contato com alimentos. Bórax, ácido bórico e nitrato de potássio (salitre) são solúveis em água e tradicionalmente pré-fundidos em uma frita de vidro temperada antes da moagem; use proteção ocular, luvas e máscara de proteção respiratória contra poeira de sílica e boratos."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men truyền thống Jaipur trước cải cách có chứa oxit chì độc hại (PbO) và không an toàn cho thực phẩm hay đồ uống; chỉ sử dụng các công thức không chì đã được kiểm chứng trên đồ gia dụng, và kiểm tra thôi nhiễm đối với sản phẩm trang trí bằng đồng hoặc coban trước khi tiếp xúc thực phẩm. Borax, axit boric và kali nitrat (diêm tiêu) tan trong nước nên theo truyền thống được nung chảy trước rồi tôi lạnh thành mảnh thủy tinh frit trước khi nghiền; hãy đeo kính bảo hộ, găng tay và khẩu trang lọc bụi đạt chuẩn chống bụi silica và borat."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "summary",
+    "lang": "fr",
+    "value": "La céramique à faible température de cuisson, sans argile, à base de quartz et de fritte de Jaipur, peinte en bleu de cobalt et en turquoise au cuivre sous un émail borosilicaté fritté transparent. Historiquement, les émaux traditionnels de Jaipur incorporaient souvent de l'oxyde de plomb brut (PbO), que le CSIR-CGCRI et les instituts nationaux d'artisanat ont ensuite remplacé par des frittes sans plomb à base de borax, d'acide borique, de nitrate de potassium, d'oxyde de zinc et de verre sodocalcique en poudre."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "summary",
+    "lang": "hi",
+    "value": "जयपुर की कम तापमान पर पकने वाली, बिना मिट्टी की क्वार्ट्ज़-फ़्रिट पॉटरी, जिस पर कोबाल्ट नीले और ताँबे के फ़िरोज़ी रंगों की चित्रकारी के ऊपर पारदर्शी बोरोसिलिकेट ग्लेज़ चढ़ाई जाती है. ऐतिहासिक रूप से पारंपरिक जयपुर ग्लेज़ में कच्चे सीसा ऑक्साइड (PbO) का उपयोग होता था, जिसे बाद में CSIR-CGCRI और राष्ट्रीय शिल्प संस्थानों ने बोरेक्स, बोरिक एसिड, पोटैशियम नाइट्रेट, ज़िंक ऑक्साइड और पिसे सोडा-लाइम काँच के सीसा-रहित फ़्रिट से बदल दिया."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "summary",
+    "lang": "vi",
+    "value": "Dòng gốm thạch anh-frit không đất sét nung nhiệt độ thấp của Jaipur, vẽ màu xanh coban và ngọc lam đồng dưới lớp men borosilicat nấu frit trong suốt. Trong lịch sử, men truyền thống Jaipur thường có oxit chì thô (PbO), về sau được CSIR-CGCRI và các viện thủ công quốc gia thay thế bằng frit không chì từ borax, axit boric, kali nitrat, kẽm oxit và thủy tinh vôi-soda nghiền bột."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "analysis.note",
+    "lang": "fr",
+    "value": "Composition en oxydes rapportée (% en masse) de l'émail turquoise iranien sur pâte siliceuse citée par Dereli & Öztürk (2024), tableau 4 (48,20 % SiO2, 32,03 % PbO, 7,20 % Na2O, 6,80 % SnO2 opacifiant, 2,89 % CuO colorant)."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "analysis.note",
+    "lang": "hi",
+    "value": "Dereli & Öztürk (2024), तालिका 4 द्वारा उद्धृत ईरानी स्टोनपेस्ट फ़िरोज़ी ग्लेज़ की रिपोर्ट की गई ऑक्साइड संरचना (wt%): 48.20% SiO2, 32.03% PbO, 7.20% Na2O, 6.80% SnO2 अपारदर्शक, 2.89% CuO रंगद्रव्य."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "analysis.note",
+    "lang": "pt-BR",
+    "value": "Composição de óxidos relatada (% em peso) do esmalte turquesa iraniano sobre pasta de quartzo citado por Dereli & Öztürk (2024), tabela 4 (48,20% SiO2, 32,03% PbO, 7,20% Na2O, 6,80% SnO2 opacificante, 2,89% CuO corante)."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "firing.note",
+    "lang": "fr",
+    "value": "Les émaux turquoise alcalins et plombo-alcalins sur pâte siliceuse iranienne mûrissent généralement en oxydation vers 950–1050 °C (Dereli & Öztürk, 2024 ; Colomban et al., 2025)."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "ईरानी स्टोनपेस्ट क्षारीय और सीसा-क्षार फ़िरोज़ी ग्लेज़ सामान्यतः ऑक्सीकरण वातावरण में लगभग 950–1050 °C पर पकते हैं (Dereli & Öztürk, 2024; Colomban et al., 2025)."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "ca",
+    "value": "Una versió sense plom de sosa-calci-bor turquesa-estany a con 04 (uns 1060 °C en oxidació) que substitueix el fondent històric de plom per frites alcalines i de bor i carbonat de calci, mantenint un 2,9 % d’òxid de coure i un 6,8 % d’òxid d’estany. Calculada, encara no provada al forn; coeu provetes abans d’utilitzar-la."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "fr",
+    "value": "Version sans plomb soude-calcium-bore turquoise-étain au cône 04 (environ 1060 °C en oxydation), remplaçant le fondant historique au plomb par des frittes alcalines et boriques ainsi que du blanc de Meudon tout en conservant 2,9 % d'oxyde de cuivre et 6,8 % d'oxyde d'étain. Calculée, pas encore testée au four ; cuisez des tessons d'essai avant utilisation."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "hi",
+    "value": "कोन 04 (लगभग 1060 °C ऑक्सीकरण) के लिए एक सीसा-मुक्त सोडा-कैल्शियम-बोरॉन फ़िरोज़ी-टिन संस्करण, जिसमें 2.9% कॉपर ऑक्साइड और 6.8% टिन ऑक्साइड को बनाए रखते हुए ऐतिहासिक सीसा फ़्लक्स की जगह क्षारीय और बोरॉन फ़्रिट तथा व्हाइटिंग का उपयोग किया गया है. यह गणना पर आधारित है, अभी परीक्षण-पकाई नहीं की गई है; उपयोग से पहले परीक्षण टाइलें पकाएँ."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "pt-BR",
+    "value": "Uma versão sem chumbo de sódio-cálcio-boro turquesa-estanho no cone 04 (cerca de 1060 °C em oxidação), substituindo o fundente histórico de chumbo por fritas alcalinas e de boro e carbonato de cálcio, mantendo 2,9% de óxido de cobre e 6,8% de óxido de estanho. Calculada, ainda não testada em queima; queime corpos de prova antes de usar."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "vi",
+    "value": "Phiên bản không chì soda-canxi-boron ngọc lam-thiếc ở côn 04 (khoảng 1060 °C oxy hóa) thay thế chất trợ chảy chì lịch sử bằng frit kiềm, frit boron và bột phấn đá vôi trong khi giữ nguyên 2,9% oxit đồng và 6,8% oxit thiếc. Được tính toán, chưa nung thử; hãy nung mẫu thử trước khi sử dụng."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "names",
+    "lang": "fr",
+    "value": "Émail turquoise iranien sur pâte siliceuse (Kashan / fritte persane)"
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Les émaux turquoise plombo-alcalins iraniens historiques contiennent environ 32 % en masse de PbO ainsi que des oxydes de cuivre et d'étain et sont documentés strictement comme histoire, sans recette au plomb à préparer. Les composés crus du plomb sont hautement toxiques et se relarguent dans les aliments ou boissons acides. N'utilisez que des formulations sans plomb vérifiées et effectuez des tests de relargage sur les émaux contenant du cuivre pour la vaisselle."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "hi",
+    "value": "ऐतिहासिक ईरानी सीसा-क्षार फ़िरोज़ी स्टोनपेस्ट ग्लेज़ में ताँबे और टिन ऑक्साइड के साथ लगभग 32 wt% PbO होता है और इन्हें मिलाने के लिए किसी सीसा रेसिपी के बिना सख़्ती से केवल इतिहास के रूप में दर्ज किया गया है. कच्चे सीसा यौगिक अत्यंत विषैले होते हैं और अम्लीय भोजन या पेय में घुलकर रिस सकते हैं. खाने के बर्तनों पर केवल सत्यापित सीसा-मुक्त फ़ॉर्मूले का उपयोग करें और ताँबे वाले ग्लेज़ का लीच परीक्षण करें."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Esmaltes turquesa históricos iranianos de chumbo e álcalis contêm cerca de 32% em peso de PbO junto com óxidos de cobre e estanho e são documentados estritamente como história, sem receita de chumbo para misturar. Compostos crus de chumbo são altamente tóxicos e liberam chumbo em alimentos ou bebidas ácidas. Use apenas formulações verificadas sem chumbo e faça ensaio de liberação de metais em esmaltes com cobre para utilitários de mesa."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "summary",
+    "lang": "fr",
+    "value": "La pâte siliceuse émaillée iranienne (fritware / haft-sang, codifiée dans le traité d'Abu'l-Qasim al-Kashani en 1301 apr. J.-C.) associe quartz broyé, argile blanche et fritte de verre alcalin sous de brillants émaux turquoise au cuivre, bleu de cobalt et opacifiés à l'étain. Si certaines pièces persanes utilisent un turquoise au cuivre purement alcalin soude-chaux, les grands émaux turquoise architecturaux et de vaisselle iraniens emploient une matrice plombo-alcaline opacifiée à l'étain (32,03 % en masse de PbO, 7,20 % de Na2O, 6,80 % de SnO2 et 2,89 % de CuO dans Dereli & Öztürk 2024, tableau 4). Documentée ici à titre historique uniquement, accompagnée d'une version calculée sans plomb soude-bore turquoise-étain."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "summary",
+    "lang": "hi",
+    "value": "ईरानी ग्लेज़्ड स्टोनपेस्ट (फ़्रिटवेयर / हफ़्त-संग, जिसे अबुल-क़ासिम अल-काशानी ने 1301 ईस्वी के अपने ग्रंथ में संहिताबद्ध किया) में कुचले हुए क्वार्ट्ज़, सफ़ेद मिट्टी और क्षारीय काँच के फ़्रिट को चमकदार कॉपर-फ़िरोज़ी, कोबाल्ट और टिन से अपारदर्शी किए गए ग्लेज़ के नीचे संयोजित किया जाता है. जहाँ कुछ फ़ारसी बर्तनों में शुद्ध क्षारीय सोडा-चूना कॉपर फ़िरोज़ी का उपयोग होता है, वहीं प्रमुख ईरानी स्थापत्य और पात्र फ़िरोज़ी ग्लेज़ टिन-अपारदर्शी सीसा-क्षार मैट्रिक्स का उपयोग करते हैं (Dereli & Öztürk 2024, तालिका 4 में 32.03 wt% PbO, 7.20 wt% Na2O, 6.80 wt% SnO2, और 2.89 wt% CuO). यहाँ इसे केवल इतिहास के रूप में दर्ज किया गया है, साथ ही गणना किया गया सीसा-मुक्त सोडा-बोरॉन फ़िरोज़ी-टिन संस्करण भी दिया गया है."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "A pasta de quartzo esmaltada iraniana (fritware / haft-sang, codificada no tratado de Abu'l-Qasim al-Kashani de 1301 d.C.) combina quartzo moído, argila branca e frita de vidro alcalino sob brilhantes esmaltes turquesa de cobre, cobalto e opacificados com estanho. Embora algumas peças persas usem turquesa de cobre puramente alcalino de sódio e cálcio, os principais esmaltes turquesa iranianos arquitetônicos e de vasilhas empregam uma matriz de chumbo e álcalis opacificada com estanho (32,03% em peso de PbO, 7,20% de Na2O, 6,80% de SnO2 e 2,89% de CuO em Dereli & Öztürk 2024, tabela 4). Documentado aqui apenas como história, junto com uma versão calculada sem chumbo de sódio-boro turquesa-estanho."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "analysis.note",
+    "lang": "ca",
+    "value": "Anàlisi comparativa d’òxids de celadó calcoalcalí Song del Sud (% en pes, total 99,48 %) per a Hangzhou Guan Glaze 1 de Nigel Wood, Chinese Glazes (1999), taula 29 (p. 82) / Glazy #3825; els celadons de Dayao Longquan comparteixen aquest sistema de silicat calcoalcalí amb un contingut de ferro lleugerament superior (1,0–2,5 % en pes de Fe2O3)."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "analysis.note",
+    "lang": "fr",
+    "value": "Analyse comparative des oxydes d'un céladon chaux-alcalis des Song du Sud (% en masse, total 99,48 %) pour l'émail Hangzhou Guan 1 tirée de Nigel Wood, Chinese Glazes (1999), tableau 29 (p. 82) / Glazy #3825 ; les céladons de Dayao à Longquan partagent ce système silicate chaux-alcalis avec un peu plus de fer (1,0–2,5 % en masse de Fe2O3)."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "analysis.note",
+    "lang": "hi",
+    "value": "नाइजेल वुड की पुस्तक Chinese Glazes (1999), तालिका 29 (पृ. 82) / Glazy #3825 से हांगझोऊ गुआन ग्लेज़ 1 (Hangzhou Guan Glaze 1) का तुलनात्मक दक्षिणी सोंग चूना-क्षार सेलाडॉन ऑक्साइड विश्लेषण (wt%, कुल 99.48%); दायाओ लोंगचुआन सेलाडॉन थोड़े अधिक लोहे (1.0–2.5 wt% Fe2O3) के साथ इसी चूना-क्षार सिलिकेट प्रणाली को साझा करते हैं."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "analysis.note",
+    "lang": "pt-BR",
+    "value": "Análise comparativa de óxidos de celadon de cal e álcalis Song do Sul (% em peso, total 99,48%) para Hangzhou Guan Glaze 1 de Nigel Wood, Chinese Glazes (1999), tabela 29 (p. 82) / Glazy #3825; os celadons de Dayao Longquan compartilham esse sistema silicato de cal e álcalis com ferro ligeiramente mais alto (1,0–2,5% em peso de Fe2O3)."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "firing.note",
+    "lang": "fr",
+    "value": "Cuit dans des fours dragons chauffés au bois en réduction autour de 1250–1300 °C afin que le fer dissous se réduise vers des états ferreux (Fe2+), donnant des tons semblables au jade allant du bleu-vert au vert olive."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "लकड़ी से चलने वाली ड्रैगन भट्टियों में लगभग 1250–1300 °C पर रिडक्शन में पकाया जाता है ताकि घुला हुआ लोहा फ़ेरस (Fe2+) अवस्था की ओर अपचयित हो और नीले-हरे से जैतूनी-हरे तक जेड जैसे रंग प्राप्त हों."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "names",
+    "lang": "ca",
+    "value": "Celadó de Longquan"
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "recipe.note",
+    "lang": "ca",
+    "value": "Reconstrucció històrica de celadó calcoalcalí seguint la proporció documentada del sud de la Xina de 80:20 entre pedra de porcellana i pedra calcària amb 5 parts de terra zijin de Gaojitou (紫金土) de Dayao per a la coloració fèrrica, utilitzant anàlisis verificades de matèries primeres xineses de He et al. (arXiv:1511.07825). Calculada, encara no provada al forn; coeu provetes abans d’utilitzar-la."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "recipe.note",
+    "lang": "fr",
+    "value": "Reconstitution historique d'un céladon chaux-alcalis suivant le rapport documenté en Chine méridionale de 80:20 entre pierre à porcelaine et calcaire avec 5 parts de terre zijin de Gaojitou (紫金土) provenant de Dayao pour la coloration au fer, à partir d'analyses vérifiées de matières premières chinoises issues de He et al. (arXiv:1511.07825). Calculée, pas encore testée au four ; cuisez des tessons d'essai avant utilisation."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "He et al. (arXiv:1511.07825) से प्राप्त सत्यापित चीनी कच्चे माल के विश्लेषणों का उपयोग करते हुए, लौह रंग के लिए दायाओ की गाओजितोउ ज़िजिन मिट्टी (紫金土) के 5 भागों के साथ दक्षिणी चीन के प्रलेखित 80:20 पोर्सिलेन-पत्थर-से-चूना-पत्थर अनुपात का अनुसरण करने वाला ऐतिहासिक चूना-क्षार सेलाडॉन पुनर्निर्माण. यह गणना पर आधारित है, अभी परीक्षण-पकाई नहीं की गई है; उपयोग से पहले परीक्षण टाइलें पकाएँ."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "ca",
+    "value": "El celadó tradicional de Longquan és un esmalt de silicat calcoalcalí sense plom i d’alta temperatura. La pedra de porcellana seca, l’argila zijin i el carbonat càlcic contenen sílice cristal·lina o pols alcalina fina; barregeu en humit i porteu una mascareta autofiltrant o una màscara de protecció respiratòria adequada en manipular pols seques."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Le céladon traditionnel de Longquan est un émail silicate chaux-alcalis sans plomb cuit à haute température. La pierre à porcelaine sèche, l'argile zijin et le blanc de Meudon contiennent de la silice cristalline ou de fines poussières alcalines ; mélangez à l'eau et portez un masque anti-poussière ou un masque de protection respiratoire adapté lors de la manipulation des poudres sèches."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "hi",
+    "value": "पारंपरिक लोंगचुआन सेलाडॉन सीसा-मुक्त, उच्च-तापमान पर पकने वाला चूना-क्षार सिलिकेट ग्लेज़ है. सूखे पोर्सिलेन पत्थर, ज़िजिन मिट्टी और व्हाइटिंग में क्रिस्टलीय सिलिका या महीन क्षारीय धूल होती है; इन्हें गीला मिलाएँ और सूखे पाउडर सँभालते समय उपयुक्त डस्ट मास्क या रेस्पिरेटर पहनें."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "O celadon tradicional de Longquan é um esmalte silicato de cal e álcalis sem chumbo de alta temperatura. Pedra de porcelana seca, argila zijin e carbonato de cálcio contêm sílica cristalina ou pó alcalino fino; misture a úmido e use máscara filtrante ou máscara de proteção respiratória adequada ao manusear pós secos."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men ngọc Long Tuyền truyền thống là men silicat vôi-kiềm nung nhiệt độ cao, không chứa chì. Đá sứ khô, đất sét zijin và bột phấn đá vôi có chứa silica tinh thể hoặc bụi kiềm mịn; hãy pha ướt và đeo khẩu trang chống bụi hoặc khẩu trang lọc bụi đạt chuẩn phù hợp khi thao tác với bột khô."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "summary",
+    "lang": "ca",
+    "value": "L’espès esmalt celadó calcoalcalí d’alta temperatura i aspecte de jade de Longquan, a la província de Zhejiang, cèlebre en les varietats blau pols pàl·lid (fenqing) i verd pruna profund (meiziqing). Fet de pedra de porcellana feldespàtica meteoritzada barrejada amb fondent de pedra calcària o cendra de fusta i argila local zijin rica en ferro, madura en forns drac de llenya sota forta reducció sobre pastes de gres clares o riques en ferro."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "summary",
+    "lang": "fr",
+    "value": "L'épais émail céladon chaux-alcalis cuit à haute température de Longquan dans la province du Zhejiang, à l'aspect de jade, célèbre dans ses nuances bleu poudré pâle (fenqing) et vert prune profond (meiziqing). Fabriqué à partir de pierre à porcelaine feldspathique altérée mélangée à un fondant de calcaire ou de cendre de bois et à de l'argile locale zijin ferrifère, il mûrit dans des fours dragons chauffés au bois en forte réduction sur des pâtes de grès pâles ou riches en fer."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "summary",
+    "lang": "hi",
+    "value": "झेजियांग प्रांत के लोंगचुआन का गाढ़ा, जेड जैसा उच्च-तापमान चूना-क्षार सेलाडॉन ग्लेज़, जो हल्के पाउडर-नीले (fenqing) और गहरे बेर-हरे (meiziqing) रूपों में प्रसिद्ध है. अपक्षयित फ़ेल्डस्पैथिक पोर्सिलेन पत्थर को चूना पत्थर या लकड़ी की राख के फ़्लक्स और लौह-युक्त स्थानीय ज़िजिन मिट्टी के साथ मिलाकर बनाया जाता है, और यह हल्के या लौह-समृद्ध स्टोनवेयर पिंडों पर लकड़ी से जलने वाली ड्रैगन भट्टियों में तीव्र रिडक्शन के अंतर्गत पकता है."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "O espesso esmalte celadon de cal e álcalis, queimado em alta temperatura e com aspecto de jade, de Longquan na província de Zhejiang, célebre nas variedades azul-pó pálido (fenqing) e verde-ameixa profundo (meiziqing). Feito de pedra de porcelana feldspática intemperizada misturada com fundente de calcário ou cinza de madeira e argila local zijin rica em ferro, amadurece em fornos dragão a lenha sob forte redução sobre massas de grês claras ou ferruginosas."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "analysis.note",
+    "lang": "fr",
+    "value": "Analyse par microsonde électronique (EPMA, % en masse) de l'échantillon S45G d'émail de carreau vert moghol du XVIIe siècle provenant du complexe de Shahdara (tombeau de Jahangir, Lahore), publiée par Gulzar et al. (2013), tableau 1 (total 92,54 % en masse, plus 0,27 % en masse de SO3 non inclus dans le total des oxydes de l'émail)."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "analysis.note",
+    "lang": "hi",
+    "value": "शाहदरा परिसर (जहाँगीर का मक़बरा, लाहौर) से 17वीं सदी के मुग़ल हरे टाइल ग्लेज़ नमूने S45G का इलेक्ट्रॉन माइक्रोप्रोब (EPMA) विश्लेषण (wt%), जिसे Gulzar et al. (2013), तालिका 1 में प्रकाशित किया गया (कुल 92.54 wt%, साथ ही 0.27 wt% SO3 जो ग्लेज़ ऑक्साइड के कुल योग में शामिल नहीं है)."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "analysis.note",
+    "lang": "pt-BR",
+    "value": "Análise por microssonda eletrônica (EPMA, % em peso) da amostra S45G de esmalte verde mogol para azulejo do século XVII do Complexo de Shahdara (Túmulo de Jahangir, Lahore), publicada por Gulzar et al. (2013), tabela 1 (total 92,54% em peso, mais 0,27% em peso de SO3 não incluído nos totais de óxidos do esmalte)."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "firing.note",
+    "lang": "fr",
+    "value": "La cuisson de biscuit traditionnelle du kashigari de Multan s'effectue autour de 800–850 °C, et les fours d'émaillage traditionnels cuisent en oxydation autour de 850–1050 °C."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "पारंपरिक मुल्तान काशीगरी बिस्किट पकाई लगभग 800–850 °C पर होती है, जबकि पारंपरिक ग्लेज़ भट्टियाँ ऑक्सीकरण वातावरण में लगभग 850–1050 °C पर पकती हैं."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "ca",
+    "value": "Un esmalt sense plom i altament alcalí de sosa-bor a l’estil Multan Kashi, que substitueix el fondent històric de plom per frites de sosa, alcalines i de bor més dolomita per a con 06–04 (uns 1000 °C) en oxidació, amb òxid de coure, òxid d’estany i òxid de cobalt. Calculat, encara no provat al forn; coeu provetes abans d’utilitzar-lo."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "fr",
+    "value": "Un émail sans plomb fortement alcalin soude-bore dans le style du Kashi de Multan, remplaçant le fondant historique au plomb par des frittes sodiques, alcalines et boriques ainsi que de la dolomie pour les cônes 06–04 (environ 1000 °C) en oxydation, avec oxyde de cuivre, oxyde d'étain et oxyde de cobalt. Calculé, pas encore testé au four ; cuisez des tessons d'essai avant utilisation."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "hi",
+    "value": "मुल्तान काशी शैली में एक सीसा-मुक्त, उच्च-क्षारीय सोडा-बोरॉन ग्लेज़, जिसमें कोन 06–04 (लगभग 1000 °C) ऑक्सीकरण के लिए ऐतिहासिक सीसा फ़्लक्स की जगह सोडा, क्षारीय और बोरॉन फ़्रिट तथा डोलोमाइट का उपयोग किया गया है, साथ ही कॉपर ऑक्साइड, टिन ऑक्साइड और कोबाल्ट ऑक्साइड मिलाया गया है. यह गणना पर आधारित है, अभी परीक्षण-पकाई नहीं की गई है; उपयोग से पहले परीक्षण टाइलें पकाएँ."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "vi",
+    "value": "Men soda-boron kiềm cao không chì theo phong cách Multan Kashi, thay thế chất trợ chảy chì lịch sử bằng frit soda, frit kiềm và frit boron cùng dolomit cho côn 06–04 (khoảng 1000 °C) trong môi trường oxy hóa, với oxit đồng, oxit thiếc và oxit coban. Được tính toán, chưa nung thử; hãy nung mẫu thử trước khi sử dụng."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Les frittes de poterie historiques kashigari de Multan et Hala ainsi que les émaux de carreaux moghols verts et jaunes contenaient de l'oxyde de plomb toxique (PbO). Glazecalc ne fournit aucune recette au plomb à préparer. Les composés crus du plomb sont toxiques à manipuler, respirer et cuire, et les émaux au plomb peuvent relarguer du plomb dans les aliments ou les boissons ; n'utilisez que des formulations sans plomb vérifiées et effectuez des tests de relargage sur les émaux contenant du cuivre avant tout contact alimentaire."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "hi",
+    "value": "ऐतिहासिक मुल्तान और हाला काशीगरी पॉटरी फ़्रिट तथा मुग़ल हरी और पीली टाइल ग्लेज़ में विषैला लेड ऑक्साइड (PbO) होता था. Glazecalc मिलाने के लिए कोई सीसा रेसिपी प्रदान नहीं करता. कच्चे सीसा यौगिक छूने, साँस में जाने और पकाने में विषैले होते हैं, तथा सीसा ग्लेज़ भोजन या पेय में रिस सकते हैं; केवल सत्यापित सीसा-मुक्त फ़ॉर्मूले का उपयोग करें और भोजन के संपर्क से पहले ताँबे वाले ग्लेज़ का लीच परीक्षण करें."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Fritas históricas de olaria kashigari de Multan e Hala e esmaltes mogóis verdes e amarelos para azulejos continham óxido de chumbo tóxico (PbO). O Glazecalc não fornece nenhuma receita com chumbo para misturar. Compostos crus de chumbo são venenosos ao manusear, inalar e queimar, e esmaltes com chumbo podem liberar chumbo em alimentos ou bebidas; use apenas formulações verificadas sem chumbo e faça ensaio de liberação de metais em esmaltes com cobre antes do contato com alimentos."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "summary",
+    "lang": "fr",
+    "value": "Les carreaux architecturaux et poteries émaillés bleu de cobalt vif, turquoise, vert et jaune de Multan, Lahore et du Sindh (kashigari). Tandis que de nombreux carreaux moghols bleus et turquoises utilisaient des émaux de silice à la cendre végétale riche en soude (khar/sajji) sur des pâtes siliceuses ou argileuses, les émaux architecturaux verts et jaunes (tels que l'échantillon S45G de Shahdara) ainsi que les frittes traditionnelles de poterie de Multan et Hala incorporaient de l'oxyde de plomb (PbO). Parce que les émaux plombifères sont présents dans toute cette tradition, elle est documentée ici à titre historique uniquement, accompagnée d'une version calculée sans plomb soude-bore."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "summary",
+    "lang": "hi",
+    "value": "मुल्तान, लाहौर और सिंध की चमकदार कोबाल्ट-नीली, फ़िरोज़ी, हरी और पीली ग्लेज़ वाली स्थापत्य टाइलें और मिट्टी के बर्तन (काशीगरी). जहाँ कई मुग़ल नीली और फ़िरोज़ी टाइलों में स्टोनपेस्ट या मिट्टी के पिंडों पर सोडा-समृद्ध वनस्पति राख (khar/sajji) के सिलिका ग्लेज़ का उपयोग होता था, वहीं हरी और पीली स्थापत्य ग्लेज़ (जैसे शाहदरा का नमूना S45G) और मुल्तान तथा हाला के पारंपरिक पॉटरी फ़्रिट में लेड ऑक्साइड (PbO) मिलाया जाता था. चूँकि इस परंपरा में सीसा-युक्त ग्लेज़ मौजूद रहे हैं, इसलिए इसे यहाँ केवल इतिहास के रूप में दर्ज किया गया है, साथ ही गणना किया गया सीसा-मुक्त सोडा-बोरॉन संस्करण भी दिया गया है."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "analysis.note",
+    "lang": "ca",
+    "value": "Composició µ-PIXE normalitzada (% en pes) de l’esmalt blanc de plom opacificat amb estany de Lisboa TRL011/09 Branco publicada per Leal et al. (2018), Taula 1 (més un 0,10 % en pes de Cl omès dels totals d’òxids), representativa dels fragments de faiença/majòlica portuguesa del segle XVII excavats a Ngongo Mbata (Clist et al., 2015)."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "analysis.note",
+    "lang": "pt-BR",
+    "value": "Composição normalizada por µ-PIXE (% em peso) do esmalte branco de chumbo opacificado com estanho de Lisboa TRL011/09 Branco relatada por Leal et al. (2018), Tabela 1 (mais 0,10% em peso de Cl omitido dos totais de óxidos), representativa dos cacos de faiança/majólica portuguesa do século XVII escavados em Ngongo Mbata (Clist et al., 2015)."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "ca",
+    "value": "Un esmalt blanc de frita sense plom opacificat amb estany per a con 04 (uns 1040 °C en oxidació) que substitueix el fondent històric d’òxid de plom per frites de borat de calci i sodi-bor, sílice i caolí més un 8 % d’òxid d’estany. Calculat, encara no provat al forn; coeu provetes abans d’usar-lo."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "fr",
+    "value": "Un émail blanc à fritte sans plomb opacifié à l'étain pour cône 04 (environ 1040 °C en oxydation), remplaçant le fondant à l'oxyde de plomb par des frittes de borate de calcium et soude-bore, de la silice et du kaolin avec 8 % d'oxyde d'étain. Formulé par calcul, non encore testé au feu ; cuisez des tessons d'essai avant utilisation."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "vi",
+    "value": "Men frit trắng không chì làm đục bằng thiếc ở côn 04 (khoảng 1040 °C oxy hóa), thay thế chất trợ chảy oxit chì lịch sử bằng frit canxi borat và natri-bo, silica và cao lanh cùng 8% oxit thiếc. Được tính toán, chưa nung thử; hãy nung mẫu thử men trước khi sử dụng."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "origin",
+    "lang": "ca",
+    "value": "Ngongo Mbata, província del Kongo Central, República Democràtica del Congo (ceràmica comercial del segle XVII del Regne del Kongo procedent de Lisboa, Portugal)"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "origin",
+    "lang": "pt-BR",
+    "value": "Ngongo Mbata, província do Kongo Central, República Democrática do Congo (cerâmica comercial do século XVII para o Reino do Kongo oriunda de Lisboa, Portugal)"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "period",
+    "lang": "ca",
+    "value": "Finals del segle XVI al segle XVIII (apogeu als dipòsits comercials del Regne del Kongo del segle XVII a Ngongo Mbata)"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "period",
+    "lang": "pt-BR",
+    "value": "Final do século XVI ao século XVIII (auge nos depósitos comerciais do Reino do Kongo do século XVII em Ngongo Mbata)"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "fr",
+    "value": "La faïence stannifère portugaise historique importée à Ngongo Mbata utilisait des émaux silicatés à haute teneur en plomb (environ 39,9 % en masse de PbO dans TRL011/09) et n'est documentée ici qu'à titre historique, sans recette au plomb à mélanger. Les oxydes de plomb crus sont toxiques par ingestion et inhalation et relarguent facilement au contact des aliments acides ; n'utilisez sur la vaisselle que des émaux opacifiés à l'étain vérifiés sans plomb."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "A faiança histórica portuguesa esmaltada com estanho importada para Ngongo Mbata usava esmaltes de silicato com alto teor de chumbo (cerca de 39,9% em peso de PbO em TRL011/09) e é documentada estritamente como história, sem receita com chumbo para misturar. Óxidos de chumbo crus são tóxicos por ingestão e inalação e liberam chumbo facilmente em alimentos ácidos; use apenas esmaltes sem chumbo opacificados com estanho verificados em utensílios alimentares."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "summary",
+    "lang": "ca",
+    "value": "Mentre que la ceràmica autòctona del Regne del Kongo i de la conca del Congo (com les tradicions Group A, Group II/Mbafu i Sumbi) és terrissa sense esmaltar, brunyida i incisa cuita en clots oberts, les excavacions arqueològiques al gran centre comercial del Kongo del segle XVII de Ngongo Mbata (Baix Congo, RDC) van treure a la llum grans conjunts de ceràmica europea esmaltada importada, dominats per la faiença i la majòlica portugueses de silicat de plom opacificat amb estany procedents de Lisboa (cap a 1610–1700). Es presenta aquí només com a història mitjançant la composició µ-PIXE publicada d’un esmalt blanc d’estany monocrom de Lisboa (TRL011/09 Branco, Leal et al., 2018), juntament amb una reproducció calculada sense plom de frita i estany."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "summary",
+    "lang": "fr",
+    "value": "Alors que les céramiques autochtones du royaume du Kongo et du bassin du Congo (groupes A, Mbafu et Sumbi) sont des terres cuites non émaillées, les fouilles de Ngongo Mbata (Kongo central, RDC) ont révélé d'importants ensembles de céramiques européennes importées au XVIIe siècle, dominées par la faïence stannifère plombifère portugaise de Lisbonne (vers 1610–1700). Documentée ici à titre historique d'après l'analyse µ-PIXE d'un émail blanc stannifère lisboète (TRL011/09 Branco, Leal et al., 2018), accompagnée d'une version sans plomb calculée."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "Enquanto a cerâmica indígena do Reino do Kongo e da bacia do Congo (como as tradições Group A, Group II/Mbafu e Sumbi) é composta de terracotas não esmaltadas, brunidas e incisas queimadas em covas abertas, as escavações arqueológicas no grande entreposto do século XVII de Ngongo Mbata (Baixo Congo, RDC) revelaram grandes conjuntos de cerâmica europeia esmaltada importada, dominados por faiança e majólica portuguesa de silicato de chumbo opacificada com estanho vinda de Lisboa (cerca de 1610–1700). Representada aqui apenas como história pela composição µ-PIXE publicada de um esmalte branco estanífero monocromático de Lisboa (TRL011/09 Branco, Leal et al., 2018), ao lado de uma reprodução calculada sem chumbo à base de frita e estanho."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "period",
+    "lang": "hi",
+    "value": "1991 से वर्तमान तक (औपनिवेशिक-पूर्व बिना ग्लेज़ वाले मिट्टी के बर्तन/बुर्नाय और समुद्री व्यापारिक पोर्सिलेन के बाद आधुनिक फ़िलीपीनी स्टूडियो स्टोनवेयर)"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "period",
+    "lang": "pt-BR",
+    "value": "De 1991 ao presente (grês contemporâneo de ateliê filipino, sucedendo a terracota sem esmalte/burnay pré-colonial e a porcelana de comércio marítimo)"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "ca",
+    "value": "Esmalt de gres d’un sol material amb cendra volcànica que fa servir 100 parts de Mount Pinatubo Volcanic Ash (Lahar) tamisada/mòlta en molí de boles, documentat a les referències Mount Pinatubo Ash i Volcanic Ash de Digitalfire. Com que la cendra volcànica natural pura se situa prop d’un equilibri natural SiO2/Al2O3 d’alta cocció, fon tota sola al con 9–10, tot i que la suspensió argilosa és baixa i sovint s’hi afegeix un 10–15 % de caolí o bentonita en la pràctica de taller. Coeu provetes damunt platets recollidors abans de fornades completes."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "fr",
+    "value": "Émail de grès monomatière à la cendre volcanique utilisant 100 parts de cendre volcanique du mont Pinatubo (lahar) tamisée ou broyée au broyeur à boulets, documenté dans les fiches Mount Pinatubo Ash et Volcanic Ash de Digitalfire. Comme la cendre volcanique naturelle pure se situe près d’un équilibre naturel SiO2/Al2O3 de haute température, elle fond seule aux cônes 9–10, bien que sa suspension argileuse soit faible, si bien que l’on ajoute souvent 10–15 % de kaolin ou de bentonite en atelier. Cuisez des tessons d’essai sur des coupelles de protection avant toute fournée complète."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "pt-BR",
+    "value": "Esmalte de grês monomaterial de cinza vulcânica usando 100 partes de cinza vulcânica do Monte Pinatubo (lahar) peneirada ou moída em moinho de bolas, documentado nas referências Mount Pinatubo Ash e Volcanic Ash da Digitalfire. Como a cinza vulcânica natural pura fica próxima a um equilíbrio natural SiO2/Al2O3 de alta queima, ela funde sozinha no cone 9–10, embora a suspensão argilosa seja baixa, razão pela qual 10–15% de caulim ou bentonita são frequentemente adicionados no ateliê. Queime corpos de prova sobre aparadores antes de fornadas completas."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Esmalt de cendra volcànica d’alta temperatura sense plom. La cendra volcànica del mont Pinatubo tamisada i mòlta conté pols fina respirable de sílice cristal·lina i vítria; porteu mascareta autofiltrant per a partícules, protecció ocular i guants quan tamiseu o barregeu suspensions de cendra en cru."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Émail haute température sans plomb à la cendre volcanique. La cendre volcanique du mont Pinatubo tamisée et broyée contient de fines poussières de silice cristalline alvéolaire et de silice vitreuse ; portez un masque de protection respiratoire anti-particules, une protection oculaire et des gants lors du tamisage ou du mélange des bains de cendre brute."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Esmalte de cinza vulcânica de alta temperatura sem chumbo. A cinza vulcânica do Monte Pinatubo peneirada e moída contém poeira fina respirável de sílica cristalina e vítrea; use máscara de proteção respiratória contra partículas, proteção ocular e luvas ao peneirar ou misturar suspensões de cinza crua."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men tro núi lửa nung cao không chì. Tro núi lửa núi Pinatubo đã rây và nghiền mịn chứa bụi silica tinh thể và thủy tinh rất mịn hô hấp được; hãy đeo khẩu trang lọc bụi đạt chuẩn, kính bảo hộ và găng tay khi rây hoặc khuấy hồ tro thô."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "ca",
+    "value": "Mentre que la terrissa rural tradicional de les Filipines (atuells de fang palayok i gerres burnay d’Ilocos) és en gran part sense esmaltar o amb vels lleugers de sal/cendra al costat de segles de ceràmica comercial importada del Sud-est Asiàtic i la Xina, els ceramistes filipins contemporanis de taller van ser pioners en esmalts de gres d’alta temperatura elaborats directament amb cendra volcànica dacítica i lahar del mont Pinatubo del 1991. Amb aproximadament un 61,9 % en pes de sílice, un 16,1 % d’alúmina, fondents alcalins/terris naturals i un 5,6 % d’òxid de ferro, un 100 % de cendra de Pinatubo rentada o tamisada fon prop del con 10 en un esmalt de gres ambre ferruginós, marró oliva o tenmoku."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "Enquanto a cerâmica rural tradicional das Filipinas (terracota palayok e potes burnay de Ilocos) é em grande parte sem esmalte ou marcada por sal/cinza ao lado de séculos de cerâmica comercial importada do Sudeste Asiático e da China, ceramistas contemporâneos filipinos de ateliê foram pioneiros em esmaltes de grês de alta temperatura feitos diretamente com cinza vulcânica dacítica e lahar de 1991 do Monte Pinatubo. Com cerca de 61,9% em peso de sílica, 16,1% de alumina, fundentes alcalinos e alcalino-terrosos naturais e 5,6% de óxido de ferro, 100% de cinza do Pinatubo lavada ou peneirada funde perto do cone 10 em um esmalte de grês âmbar de ferro, marrom-oliva ou tenmoku."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "analysis.note",
+    "lang": "ca",
+    "value": "Composició d’òxids per FRX (% en pes) de l’esmalt mat per a gres porcellànic VMG 205 (40 % de frita mat més feldespat, wol·lastonita, alúmina i caolí), renormalitzada en base calcinada (lliure de pèrdua al foc) d’Oliveira & Labrincha (2018), Taula 1 (la FRX en cru va informar un 8,6 % en pes de PF). Els estudis brasilers de rajoles també destaquen la pegmatita de liti nacional de Minas Gerais en formulacions de rajoles mates (Coelho et al., 2016)."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "analysis.note",
+    "lang": "pt-BR",
+    "value": "Composição química por FRX (% em massa) do esmalte fosco VMG 205 para grês porcelanato (40% de frita fosca mais feldspato, wollastonita, alumina e caulim), expressa em base calcinada livre de perda ao fogo (8,6%) a partir da Tabela 1 de Oliveira & Labrincha (2018). Estudos brasileiros de revestimentos também destacam o pegmatito de lítio nacional de Minas Gerais em formulações de esmaltes foscos (Coelho et al., 2016)."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "names",
+    "lang": "pt-BR",
+    "value": "Esmalte Fosco Acetinado para Grês Porcelanato (VMG 205)"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "period",
+    "lang": "ca",
+    "value": "Finals del segle XX fins al present (porcelanato brasiler modern de monococció, seguint la tradició colonial luso-brasilera de l’azulejo)"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Els esmalts brasilers moderns per a porcelanato com el VMG 205 són completament lliures de plom i cadmi, classificats ISO 10545-13 classe GLA–GHA quant a resistència als àcids i als àlcalis. Els azulejos patrimonials colonials d’edificis luso-brasilers contenien esmalts de plom-estany i són peces arquitectòniques decoratives. Porteu protecció contra la pols quan peseu feldespat, wol·lastonita, caolí i òxid de zinc en cru."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "hi",
+    "value": "VMG 205 जैसे आधुनिक ब्राज़ीलियाई पोर्सिलानातो ग्लेज़ पूरी तरह से सीसा-रहित और कैडमियम-रहित हैं, और अम्ल व क्षार प्रतिरोध के लिए ISO 10545-13 वर्ग GLA–GHA में श्रेणीबद्ध हैं. लूसो-ब्राज़ीलियाई इमारतों की औपनिवेशिक विरासत वाली अज़ुलेहो टाइलों में सीसा-टिन ग्लेज़ थे और वे सजावटी स्थापत्य वस्तुएँ हैं. कच्चे फ़ेल्डस्पार, वोलास्टोनाइट, काओलिन और ज़िंक ऑक्साइड तौलते समय धूल से सुरक्षा पहनें."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Esmaltes industriais modernos de porcelanato como o VMG 205 são totalmente isentos de chumbo e cádmio, atingindo classe máxima GLA–GHA de resistência química (ISO 10545-13). Azulejos coloniais antigos empregavam esmaltes de chumbo-estanho para revestimento arquitetônico. Use proteção contra poeira ao pesar feldspato, wollastonita, caulim e óxido de zinco secos."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "summary",
+    "lang": "hi",
+    "value": "तेज़ सिंगल-फ़ायर्ड पॉलिश पोर्सिलेन स्टोनवेयर (grês porcelanato, Oliveira & Labrincha 2018 में VMG 205) के लिए तैयार किया गया एक सीसा-रहित, ज़िरकोनिया-रहित उच्च-कैल्शियम एल्यूमिना-ज़िंक सैटिन-मैट ग्लेज़. एंगोब और इंकजेट सजावट के ऊपर पतली परत में लगाने पर यह ज़िरकॉन अपारदर्शिता के बिना 1180–1220 °C पर पिघलकर लापातो पॉलिशिंग के लिए तैयार दाग- और अम्ल-प्रतिरोधी ग्लेज़ बनता है. जहाँ ब्राज़ील के ऐतिहासिक स्थापत्य सिरेमिक्स आयातित टिन-ग्लेज़्ड पुर्तगाली अज़ुलेहो टाइलों (जैसे साओ लुइस दो मारान्हाओ में) पर केंद्रित थे, वहीं आधुनिक ब्राज़ील ग्लेज़्ड पोर्सिलेन स्टोनवेयर टाइलों के विश्व के सबसे बड़े उत्पादकों में से एक है."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "Esmalte acetinado-fosco livre de chumbo e zircônio, rico em cálcio, alumina e zinco, desenvolvido para grês porcelanato polido em queima rápida (VMG 205 em Oliveira & Labrincha, 2018). Aplicado sobre engobe e impressão digital antes da queima a 1180–1220 °C, forma camada vítrea resistente a manchas e ataque químico, adequada ao polimento superficial (lapato). Enquanto a herança histórica brasileira destacou os azulejos portugueses coloniais (como em São Luís do Maranhão), a indústria nacional consolidou o porcelanato esmaltado como carro-chefe."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "ऐतिहासिक सी सट्चनालाई भट्ठियों में सावानखालोक सेलाडोन को लगभग 1200–1280 °C पर रिडक्शन में पकाया जाता था; Dechboon और साथियों (2025) ने फ़ॉर्मूला CG25-20 को 1250 °C पर रिडक्शन में पकाया."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "period",
+    "lang": "ca",
+    "value": "Del període de Sukhothai a l’inici del període d’Ayutthaya, cap als segles XIV–XVI"
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "period",
+    "lang": "fr",
+    "value": "De la période de Sukhothaï au début de la période d'Ayutthaya, vers les XIVe–XVIe siècles"
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "period",
+    "lang": "pt-BR",
+    "value": "Do período Sukhothai ao início do período Ayutthaya, cerca dos séculos XIV–XVI"
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "recipe.note",
+    "lang": "ca",
+    "value": "Adaptat de Dechboon et al. (2025), fórmula CG25-20: 50 % en pes de cendra de fusta de longan, 30 % en pes de caolí de Lampang i 20 % en pes de residu de caolí de Lampang, més 1 % en pes d’argila vermella de San Kamphaeng com a colorant de ferro (1250 °C, reducció). Utilitza Lampang Kaolin per a la fracció del 50 % en pes de caolí juntament amb Wood Ash (average of six) de la biblioteca i 1 % d’òxid de ferro vermell per representar la cendra local i l’argila vermella mentre no hi hagi taules FRX d’accés obert per a aquests dos materials. Calculat, encara no provat al forn; coeu provetes abans d’usar-lo."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "recipe.note",
+    "lang": "fr",
+    "value": "Adapté de Dechboon et al. (2025), formule CG25-20 : 50 % en masse de cendre de bois de longane, 30 % en masse de kaolin de Lampang et 20 % en masse de résidus de kaolin de Lampang, plus 1 % en masse d'argile rouge de San Kamphaeng comme colorant ferreux (1250 °C, réduction). Utilise du kaolin de Lampang pour la fraction de 50 % en masse de kaolin avec la cendre de bois de la bibliothèque (moyenne de six) et 1 % d'oxyde de fer rouge pour représenter la cendre locale et l'argile rouge en attendant des tableaux XRF en libre accès pour ces deux matières. Calculé, pas encore testé au feu ; cuisez des tessons d'essai avant utilisation."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "Dechboon और साथियों (2025), फ़ॉर्मूला CG25-20 से रूपांतरित: भार के अनुसार 50 wt% लोंगन लकड़ी की राख, 30 wt% लामपांग काओलिन और 20 wt% लामपांग काओलिन अपशिष्ट, साथ ही लौह रंगक के रूप में 1 wt% सान काम्फेंग लाल मिट्टी (1250 °C, रिडक्शन). इन दो सामग्रियों की खुली XRF तालिकाएँ उपलब्ध होने तक स्थानीय लकड़ी की राख और लाल मिट्टी का प्रतिनिधित्व करने के लिए 50 wt% काओलिन अंश हेतु Lampang Kaolin के साथ पुस्तकालय की Wood Ash (average of six) और 1% लाल आयरन ऑक्साइड का उपयोग किया गया है. यह गणना पर आधारित है और अभी परीक्षणात्मक रूप से पकाया नहीं गया है; उपयोग से पहले टेस्ट टाइल पकाएँ."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "recipe.note",
+    "lang": "pt-BR",
+    "value": "Adaptado de Dechboon et al. (2025), fórmula CG25-20: 50% em peso de cinza de madeira de longan, 30% em peso de caulim de Lampang e 20% em peso de resíduo de caulim de Lampang, mais 1% em peso de argila vermelha de San Kamphaeng como corante de ferro (1250 °C, redução). Usa Lampang Kaolin para a fração de 50% em peso de caulim junto com Wood Ash (average of six) da biblioteca e 1% de óxido de ferro vermelho para representar a cinza local e a argila vermelha enquanto não há tabelas FRX de acesso aberto para esses dois materiais. Calculado, ainda não testado em queima; queime placas de teste antes de usar."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "ca",
+    "value": "El celadó tradicional de Sawankhalok és un esmalt de silicat de calci i cendra de fusta sense plom i d’alta temperatura. La cendra de fusta seca és càustica i les argiles contenen sílice cristal·lina; porteu guants, protecció ocular i mascareta autofiltrant en pesar materials secs i barregeu-ho en humit."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Le céladon traditionnel de Sawankhalok est un émail sans plomb de silicate de calcium à la cendre de bois cuit à haute température. La cendre de bois sèche est caustique et les argiles contiennent de la silice cristalline ; portez des gants, des lunettes de protection et un masque de protection respiratoire lors de la pesée des matières sèches, et mélangez par voie humide."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "hi",
+    "value": "पारंपरिक सावानखालोक सेलाडोन सीसा-रहित, उच्च-तापमान वाला कैल्शियम-सिलिकेट लकड़ी की राख का ग्लेज़ है. सूखी लकड़ी की राख दाहक होती है और मिट्टियों में क्रिस्टलीय सिलिका होता है; सूखे पदार्थ तौलते समय दस्ताने, आँखों की सुरक्षा और रेस्पिरेटर पहनें तथा गीला मिलाएँ."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "O celadon tradicional de Sawankhalok é um esmalte de silicato de cálcio e cinza de madeira, sem chumbo e queimado em alta temperatura. A cinza de madeira seca é cáustica e as argilas contêm sílica cristalina; use luvas, proteção ocular e máscara de proteção respiratória ao pesar materiais secos e misture a úmido."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men ngọc Sawankhalok truyền thống là men tro gỗ canxi-silicat không chì, nung ở nhiệt độ cao. Tro gỗ khô có tính ăn da và đất sét chứa silica tinh thể; hãy đeo găng tay, kính bảo hộ và khẩu trang lọc bụi đạt chuẩn khi cân nguyên liệu khô, và trộn ướt."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "summary",
+    "lang": "hi",
+    "value": "थाईलैंड के सावानखालोक (सी सट्चनालाई) स्टोनवेयर का उच्च-तापमान वाला, गड्ढों में समुद्री हरे से जैतूनी हरे रंग में जमा होने वाला सेलाडोन ग्लेज़, जिसे पारंपरिक रूप से स्थानीय लकड़ी की राख और लौह-युक्त क्षेत्रीय मिट्टियों से तैयार कर ढलान वाली क्रॉस-ड्राफ्ट भट्ठियों में रिडक्शन में पकाया जाता था. यह रेसिपी Chiang Mai Journal of Science (2025) में प्रकाशित आधुनिक थाई लकड़ी की राख वाले सेलाडोन फ़ॉर्मूला CG25-20 का अनुसरण करती है, जिसमें लामपांग काओलिन और लकड़ी की राख के साथ 1% लौह मिलाया गया है."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "summary",
+    "lang": "pt-BR",
+    "value": "O esmalte celadon de alta temperatura, acumulado em tons de verde-mar a verde-oliva, do grês tailandês de Sawankhalok (Si Satchanalai), tradicionalmente formulado com cinza de madeira local e argilas regionais ricas em ferro e queimado em redução em fornos de tiragem transversal em encosta. Esta receita segue a fórmula tailandesa contemporânea de celadon de cinza de madeira CG25-20 publicada no Chiang Mai Journal of Science (2025), usando caulim de Lampang e cinza de madeira com adição de 1% de ferro."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "पारदर्शी, कठोर और रासायनिक रूप से प्रतिरोधी पोर्सिलेन ग्लेज़ के रूप में पकने के लिए रिडक्शन या ऑक्सीडेशन में सेगर कोन 9–10 (लगभग 1280–1300 °C) तक पकाया जाता है; उच्च पकाई तापमान सिलिका और एल्यूमिना अनुपात बढ़ाते हैं."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "period",
+    "lang": "ca",
+    "value": "Finals del segle XIX (Hermann August Seger, 1878–1893)"
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "period",
+    "lang": "pt-BR",
+    "value": "Final do século XIX (Hermann August Seger, 1878–1893)"
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "recipe.note",
+    "lang": "ca",
+    "value": "Lot estequiomètric derivat de la fórmula de porcellana de Seger 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1 % feldespat potàssic, 27,2 % sílice de quars, 17,7 % creta, 13,0 % caolí de Zettlitz)."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "सेगर के 0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2 पोर्सिलेन फ़ॉर्मूला से व्युत्पन्न स्टॉइकियोमेट्रिक बैच (42.1% पोटाश फ़ेल्डस्पार, 27.2% क्वार्ट्ज़ सिलिका, 17.7% व्हाइटिंग, 13.0% ज़ेटलिट्ज़ काओलिन)."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "recipe.note",
+    "lang": "vi",
+    "value": "Phối liệu theo tỷ lượng hóa học suy ra từ công thức sứ Seger 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1% trường thạch kali, 27,2% silica thạch anh, 17,7% bột đá phấn, 13,0% cao lanh Zettlitz)."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "ca",
+    "value": "Esmalt sense plom. El feldespat, la sílice de quars i el caolí contenen sílice cristal·lina respirable; barregeu en humit i porteu una mascareta autofiltrant per a partícules ben ajustada quan peseu pols seques."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "fr",
+    "value": "Émail sans plomb. Le feldspath, la silice de quartz et le kaolin contiennent de la silice cristalline alvéolaire ; mélangez par voie humide et portez un masque de protection respiratoire bien ajusté contre les particules lors de la pesée des poudres sèches."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "hi",
+    "value": "सीसा-रहित ग्लेज़. फ़ेल्डस्पार, क्वार्ट्ज़ सिलिका और काओलिन में श्वसन-योग्य क्रिस्टलीय सिलिका होता है; गीला मिलाएँ और सूखे पाउडर तौलते समय अच्छी तरह फिट होने वाला पार्टिकुलेट रेस्पिरेटर पहनें."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "pt-BR",
+    "value": "Esmalte sem chumbo. Feldspato, sílica de quartzo e caulim contêm sílica cristalina respirável; misture a úmido e use uma máscara de proteção respiratória contra partículas bem ajustada ao pesar pós secos."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men không chì. Trường thạch, silica thạch anh và cao lanh chứa silica tinh thể hô hấp được; hãy trộn ướt và đeo khẩu trang lọc bụi đạt chuẩn vừa khít khi cân bột khô."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "ca",
+    "value": "L’esmalt clàssic alemany per a porcellana dura formulat pel químic Hermann August Seger a la Manufactura Reial de Porcellana de Berlín (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Equilibrant feldespat potàssic, creta, caolí i quars, esdevingué l’esmalt de referència fundacional per a la fórmula molecular unitària de Seger i la porcellana europea de con 9–10."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "hi",
+    "value": "बर्लिन की रॉयल पोर्सिलेन मैन्युफ़ैक्चररी में रसायनज्ञ हरमन ऑगस्ट सेगर द्वारा तैयार किया गया शास्त्रीय जर्मन हार्ड-पेस्ट पोर्सिलेन ग्लेज़ (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). पोटाश फ़ेल्डस्पार, खड़िया, काओलिन और क्वार्ट्ज़ का संतुलन बनाते हुए यह सेगर यूनिटी मॉलिक्यूलर फ़ॉर्मूला और यूरोपीय कोन 9–10 पोर्सिलेन के लिए आधारभूत संदर्भ ग्लेज़ बन गया."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "vi",
+    "value": "Loại men sứ cứng cổ điển của Đức do nhà hóa học Hermann August Seger xây dựng tại Xưởng Sứ Hoàng gia ở Berlin (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Cân bằng giữa trường thạch kali, phấn đá vôi, cao lanh và thạch anh, nó trở thành men chuẩn nền tảng cho Công thức Phân tử Đơn vị Seger và sứ châu Âu nung ở côn 9–10."
+  },
+  {
+    "slug": "shino",
+    "field": "recipe.note",
+    "lang": "hi",
+    "value": "सिर्फ़ फ़ेल्डस्पार (長石単味), जैसा नेशनल क्राफ़्ट्स म्यूज़ियम और निप्पोनिका विश्वकोश शिनो ग्लेज़ का वर्णन करते हैं. कुम्हार पनचक्कियों में कूटा गया स्थानीय फ़ेल्डस्पार इस्तेमाल करते थे: अराकावा तोयोज़ो अपनी भट्ठी के पास का फ़ेल्डस्पार इस्तेमाल करते थे, और कातो तोकुरो कामादो फ़ेल्डस्पार. फ़ेल्डस्पार को सख़्ती से नीचे बैठने से रोकने के लिए लगभग 10% काओलिन वाला संस्करण किसी पढ़े गए स्रोत में नहीं है, इसलिए उसे छोड़ दिया गया है."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "analysis.note",
+    "lang": "hi",
+    "value": "Padilla और साथियों (2005) द्वारा रिपोर्ट और Orsilli (2023) द्वारा सारणीबद्ध पुएब्ला मजोलिका के सफ़ेद पृष्ठभूमि ग्लेज़ का संघटन (भार %)."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "firing.note",
+    "lang": "hi",
+    "value": "पारंपरिक पुएब्ला मायोलिका को पहले बिस्क-फ़ायर किया जाता है और फिर ऑक्सीडेशन में लगभग 1000–1100 °C पर ग्लेज़-फ़ायर किया जाता है."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "ca",
+    "value": "Calculat, encara no provat al forn. Un esmalt blanc opac d’estil majòlica sense plom derivat de l’anàlisi històrica de l’esmalt blanc de Puebla transferint la fracció fondent del plom al sodi, la calç i el bor per a con 04–02 (uns 1060 °C) en oxidació, opacificat amb 3,5 % d’òxid d’estany. Coeu provetes i verifiqueu el clivellat i la seguretat alimentària abans d’usar-lo."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "fr",
+    "value": "Calculé, pas encore testé au feu. Un émail blanc opaque de style majolique sans plomb dérivé de l'analyse historique de l'émail blanc de Puebla en confiant la part de fondant du plomb à la soude, à la chaux et au bore pour les cônes 04–02 (environ 1060 °C) en oxydation, opacifié avec 3,5 % d'oxyde d'étain. Cuisez des tessons d'essai et vérifiez le tressaillage et l'aptitude au contact alimentaire avant utilisation."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "hi",
+    "value": "गणना किया गया, अभी परीक्षणात्मक रूप से पकाया नहीं गया है. ऐतिहासिक पुएब्ला सफ़ेद ग्लेज़ विश्लेषण से प्राप्त सीसा-रहित अपारदर्शी सफ़ेद मायोलिका-शैली का ग्लेज़, जिसमें ऑक्सीडेशन में कोन 04–02 (लगभग 1060 °C) के लिए सीसे का फ़्लक्स हिस्सा सोडा, चूना और बोरोन को देकर 3.5% टिन ऑक्साइड से अपारदर्शी बनाया गया है. उपयोग से पहले टेस्ट टाइल पकाएँ और क्रेज़िंग तथा खाद्य सुरक्षा की पुष्टि करें."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "pt-BR",
+    "value": "Calculado, ainda não testado em queima. Um esmalte branco opaco estilo majólica sem chumbo derivado da análise histórica do esmalte branco de Puebla transferindo a parcela fundente do chumbo para sódio, cálcio e boro para cone 04–02 (cerca de 1060 °C) em oxidação, opacificado com 3,5% de óxido de estanho. Queime placas de teste e verifique o gretamento e a adequação para contato com alimentos antes de usar."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "vi",
+    "value": "Được tính toán, chưa nung thử. Lớp men trắng đục kiểu maiolica không chì bắt nguồn từ phân tích men trắng Puebla lịch sử bằng cách chuyển phần chất trợ chảy của chì sang natri, vôi và bo cho côn 04–02 (khoảng 1060 °C) trong môi trường oxy hóa, làm đục bằng 3,5% oxit thiếc. Hãy nung mẫu thử và kiểm tra rạn nứt men cũng như an toàn thực phẩm trước khi sử dụng."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "period",
+    "lang": "ca",
+    "value": "Nova Espanya colonial (des del segle XVI) fins a tallers tradicionals històrics"
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "period",
+    "lang": "pt-BR",
+    "value": "Da Nova Espanha colonial (a partir do século XVI) às oficinas tradicionais históricas"
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "fr",
+    "value": "L'émail historique de Talavera Poblana repose sur l'oxyde de plomb (26,0 % de PbO dans l'analyse citée de l'émail blanc de Puebla). Glazecalc montre son analyse uniquement comme histoire et ne propose aucune matière plombifère ni aucune recette au plomb à préparer. Les composés du plomb sont toxiques à manipuler, à respirer ou à cuire, et les émaux au plomb peuvent relarguer du plomb dans les aliments et les boissons."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "hi",
+    "value": "ऐतिहासिक तालावेरा पोब्लाना ग्लेज़ सीसा ऑक्साइड पर निर्भर करता है (उद्धृत पुएब्ला सफ़ेद ग्लेज़ विश्लेषण में 26.0% PbO). Glazecalc इसका विश्लेषण केवल इतिहास के रूप में दिखाता है और कोई सीसा सामग्री या मिलाने योग्य सीसा रेसिपी नहीं देता. सीसे के यौगिक छूने, साँस लेने या पकाने पर विषैले होते हैं, और सीसा ग्लेज़ भोजन व पेय में रिस सकते हैं."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "vi",
+    "value": "Men Talavera Poblana lịch sử dựa vào oxit chì (26,0% PbO trong phân tích men trắng Puebla được trích dẫn). Glazecalc chỉ hiển thị phân tích của men như tư liệu lịch sử và không cung cấp nguyên liệu chì hay công thức chứa chì để pha trộn. Hợp chất chì gây độc khi tiếp xúc, hít phải hoặc nung, và men chì có thể thôi nhiễm vào thực phẩm và đồ uống."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "summary",
+    "lang": "hi",
+    "value": "तालावेरा दे पुएब्ला का अपारदर्शी दूधिया-सफ़ेद टिन-सीसा मायोलिका ग्लेज़, जो न्यू स्पेन में स्पेन की तालावेरा दे ला रेइना और सेविल परंपराओं से विकसित हुआ. चूनेदार मिट्टी के बर्तन पर लगाया जाने वाला और कोबाल्ट नीले व खनिज वर्णकों से चित्रित यह ग्लेज़, फैले हुए कैसिटराइट (SnO2) क्रिस्टलों से अपारदर्शी बनाए गए सीसा-क्षार सिलिकेट काँच पर आधारित है. इसे गणना किए गए सीसा-रहित संस्करण के साथ केवल इतिहास के रूप में दिखाया गया है."
+  }
+]

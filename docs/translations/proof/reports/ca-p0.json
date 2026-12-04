@@ -1,0 +1,84 @@
+{
+  "language": "ca",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:borate-do-not-ingest-high-dose-kpnwt9#336",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Borate: do not ingest; high-dose animal studies of inorganic borates show reproductive/developmental effects (U.S. Borax Gerstley Borate MSDS, Apr 2013). Avoid breathing dust. Supplier carries a California Prop 65 crystalline-silica warning.",
+      "backTranslation": "Borate: do not ingest [vós] it; animal studies at high doses with inorganic borates show reproductive and developmental effects (U.S. Borax MSDS for Gerstley Borate, Apr. 2013). Avoid [vós] breathing its dust. The supplier carries a California Prop 65 warning for crystalline silica.",
+      "translated": "Borat: no l’ingeriu; estudis en animals a dosis altes amb borats inorgànics mostren efectes reproductius i sobre el desenvolupament (MSDS d’U.S. Borax per a Gerstley Borate, abr. 2013). Eviteu respirar-ne la pols. El proveïdor porta un avís de la Prop 65 de Califòrnia per sílice cristal·lina.",
+      "proposedFix": "Borat: no l’ingeriu; estudis en animals a dosis altes amb borats inorgànics mostren efectes reproductius i sobre el desenvolupament (FDS d’U.S. Borax per a Gerstley Borate, abr. 2013). Eviteu respirar-ne la pols. El proveïdor porta un avís de la Prop 65 de Califòrnia per sílice cristal·lina.",
+      "rationale": "Retains legacy English 'MSDS' rather than Catalan 'FDS' (fitxa de dades de seguretat, ca.md §2.7) used across the rest of records/ca.json."
+    },
+    {
+      "id": "i18n-json:records:walker-msds-2019-soda-feldspar-98-1phdzla#414",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Walker MSDS (2019): soda feldspar >98%, with quartz listed as a hazardous component. Avoid breathing the dust.",
+      "backTranslation": "Walker MSDS (2019): sodium feldspar >98 %, with quartz listed as a hazardous component. Avoid [vós] breathing its dust.",
+      "translated": "MSDS Walker (2019): feldespat sòdic >98 %, amb quars llistat com a component perillós. Eviteu respirar-ne la pols.",
+      "proposedFix": "FDS Walker (2019): feldespat sòdic >98 %, amb quars llistat com a component perillós. Eviteu respirar-ne la pols.",
+      "rationale": "Retains legacy English 'MSDS' rather than Catalan 'FDS' (ca.md §2.7)."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historical Iranian lead-alkali turquoise glazes on quartz paste contain around 32 wt % PbO together with copper and tin oxides, and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic foods or drinks. Use [vós] only verified lead-free formulations and perform leaching tests on copper glazes for tableware.",
+      "translated": "Els esmalts turquesa històrics iranians de plom i àlcalis sobre pasta de quars contenen al voltant d'un 32 % en pes de PbO juntament amb òxids de coure i estany, i es documenten estrictament com a història sense cap recepta de plom per barrejar. Els compostos crus de plom són altament tòxics i es lixivien en aliments o begudes àcides. Empreu només formulacions verificades sense plom i feu proves de lixiviació als esmalts amb coure per a vaixella.",
+      "proposedFix": "Els esmalts turquesa històrics iranians de plom i àlcalis sobre pasta de quars contenen al voltant d’un 32 % en pes de PbO juntament amb òxids de coure i estany, i es documenten estrictament com a història sense cap recepta de plom per barrejar. Els compostos crus de plom són altament tòxics i cedeixen plom en aliments o begudes àcides. Empreu només formulacions verificades sense plom i feu assajos de cessió als esmalts amb coure per a vaixella.",
+      "rationale": "Uses a straight ASCII apostrophe in 'd'un' instead of typographic U+2019 (ca.md §1) and 'es lixivien / proves de lixiviació' where iznik/oribe/shino use 'cedeixen / assajos de cessió'."
+    },
+    {
+      "id": "famous-glaze:multan-kashi:safety#850",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historic Multan and Hala kashigari pottery frits and Mughal green and yellow tile glazes contained toxic lead oxide (PbO). Glazecalc provides no lead recipe to mix. Raw lead compounds are poisonous to handle, breathe, and fire, and lead glazes can leach into food or drink; use only verified lead-free formulations and leach-test copper-bearing glazes before food contact.",
+      "backTranslation": "Historical Multan and Hala kashigari pottery frits and Mughal green and yellow tile glazes contained toxic lead oxide (PbO). Glazecalc provides no lead recipe to mix. Raw lead compounds are poisonous when handling, breathing, and firing them, and lead glazes can leach into food or drinks; use [vós] only verified lead-free formulations and perform leaching tests on copper glazes before food contact.",
+      "translated": "Les frites històriques de terrisseria kashigari de Multan i Hala i els esmalts mogols verds i grocs per a rajoles contenien òxid de plom tòxic (PbO). Glazecalc no proporciona cap recepta amb plom per barrejar. Els compostos crus de plom són verinosos en manipular-los, respirar-los i coure'ls, i els esmalts de plom es poden lixiviar en aliments o begudes; empreu només formulacions verificades sense plom i feu proves de lixiviació als esmalts amb coure abans del contacte alimentari.",
+      "proposedFix": "Les frites històriques de terrisseria kashigari de Multan i Hala i els esmalts mogols verds i grocs per a rajoles contenien òxid de plom tòxic (PbO). Glazecalc no proporciona cap recepta amb plom per barrejar. Els compostos crus de plom són verinosos en manipular-los, respirar-los i coure’ls, i els esmalts de plom poden cedir plom en aliments o begudes; empreu només formulacions verificades sense plom i feu assajos de cessió als esmalts amb coure abans del contacte alimentari.",
+      "rationale": "Uses straight ASCII apostrophe in 'coure'ls' instead of typographic U+2019 (ca.md §1) and 'es poden lixiviar / proves de lixiviació' instead of 'poden cedir plom / assajos de cessió'."
+    },
+    {
+      "id": "famous-glaze:talavera-poblana:safety#858",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historic Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and offers no lead material or mixable lead recipe. Lead compounds are toxic to handle, breathe, or fire, and lead glazes can leach into food and drink.",
+      "backTranslation": "The historical Talavera Poblana glaze is based on lead oxide (26.0 % [26,0 %] PbO in the cited analysis of Puebla white glaze). Glazecalc shows its analysis as history only and offers no lead material nor any lead recipe to mix. Lead compounds are toxic when handling, breathing, or firing them, and lead glazes can leach into food and drinks.",
+      "translated": "L'esmalt històric de Talavera Poblana es basa en l'òxid de plom (26,0 % de PbO en l'anàlisi citada de l'esmalt blanc de Puebla). Glazecalc en mostra l'anàlisi només com a història i no ofereix cap material de plom ni cap recepta amb plom per barrejar. Els compostos de plom són tòxics en manipular-los, respirar-los o coure'ls, i els esmalts de plom es poden lixiviar en aliments i begudes.",
+      "proposedFix": "L’esmalt històric de Talavera Poblana es basa en l’òxid de plom (26,0 % de PbO en l’anàlisi citada de l’esmalt blanc de Puebla). Glazecalc en mostra l’anàlisi només com a història i no ofereix cap material de plom ni cap recepta amb plom per barrejar. Els compostos de plom són tòxics en manipular-los, respirar-los o coure’ls, i els esmalts de plom poden cedir plom en aliments i begudes.",
+      "rationale": "Uses straight ASCII apostrophes (L'esmalt, l'òxid, l'anàlisi, coure'ls) instead of typographic U+2019 required by ca.md §1."
+    },
+    {
+      "id": "mail:mail:RESET.text#900",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone (hopefully you) asked to reset the password for the Glazecalc account {account}.\n\nTo choose a new password, open this link within {minutes} minutes:\n\n{link}\n\nThe link works once. If you did not ask for this, ignore this email; your password stays the same.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone (hopefully you [vós]) has asked to reset the password for the Glazecalc account {account}.\n\nTo choose a new password, open [vós] this link within [lit. before] {minutes} minutes:\n\n{link}\n\nThe link works once only. If you [vós] did not request this, ignore [vós] this email; your password stays the same.\n\n-- \nGlazecalc, {app}",
+      "translated": "Algú (esperem que vós) ha demanat restablir la contrasenya del compte de Glazecalc {account}.\n\nPer triar una contrasenya nova, obriu aquest enllaç abans de {minutes} minuts:\n\n{link}\n\nL’enllaç funciona una sola vegada. Si no ho heu demanat, ignoreu aquest correu; la vostra contrasenya continua igual.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Algú (esperem que vós) ha demanat restablir la contrasenya del compte de Glazecalc {account}.\n\nPer triar una contrasenya nova, obriu aquest enllaç en un termini de {minutes} minuts:\n\n{link}\n\nL’enllaç funciona una sola vegada. Si no ho heu demanat, ignoreu aquest correu; la vostra contrasenya continua igual.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'abans de {minutes} minuts' ('before {minutes} minutes') is a slight calque for 'within {minutes} minutes'; 'en un termini de {minutes} minuts' is more idiomatic Catalan."
+    },
+    {
+      "id": "mail:mail:VERIFY.text#917",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone (hopefully you) made a Glazecalc account with the address {account}.\n\nTo confirm that this address is yours, open this link within {hours} hours:\n\n{link}\n\nThe link works once. If you did not make an account, ignore this email; nothing else will be sent to you unless you ask for it.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone (hopefully you [vós]) has created a Glazecalc account with the address {account}.\n\nTo confirm that this address is yours, open [vós] this link within [lit. before] {hours} hours:\n\n{link}\n\nThe link works once only. If you [vós] did not create an account, ignore [vós] this email; nothing else will be sent to you unless [tret que] you ask for it.\n\n-- \nGlazecalc, {app}",
+      "translated": "Algú (esperem que vós) ha creat un compte de Glazecalc amb l’adreça {account}.\n\nPer confirmar que aquesta adreça és vostra, obriu aquest enllaç abans de {hours} hores:\n\n{link}\n\nL’enllaç funciona una sola vegada. Si no heu creat cap compte, ignoreu aquest correu; no se us enviarà res més tret que ho demaneu.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Algú (esperem que vós) ha creat un compte de Glazecalc amb l’adreça {account}.\n\nPer confirmar que aquesta adreça és vostra, obriu aquest enllaç en un termini de {hours} hores:\n\n{link}\n\nL’enllaç funciona una sola vegada. Si no heu creat cap compte, ignoreu aquest correu; no se us enviarà res més tret que ho demaneu.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'abans de {hours} hores' ('before {hours} hours') is a slight calque for 'within {hours} hours'; 'en un termini de {hours} hores' is more idiomatic Catalan."
+    }
+  ]
+}
