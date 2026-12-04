@@ -469,7 +469,7 @@
         "saved": "Desat: es poden afegir i suggerir materials amb plom."
       },
       "help": "El plom és tòxic si es respira o s’empassa i s’acumula al cos, i un esmalt amb plom el pot cedir a aliments i begudes; cap càlcul no pot dir si una peça cuita ho fa. Desactivat, les receptes que ja tenen plom continuen obrint-se tal com eren.",
-      "warning": "Feu servir plom només en forma de frita, mai en cru com a mini, albayalde o litargiri. Barregeu-lo en humit, no el polvoritzeu mai, porteu mascareta autofiltrant i netegeu en humit. Manteniu les peces esmaltades amb plom lluny d’aliments i begudes tret que hagin superat un assaig de cessió en laboratori sobre la peça cuita.",
+      "warning": "Feu servir plom només en forma de frita, mai en cru com a mini, blanc de plom, plom groc o litargiri. Barregeu-lo en humit, no el polvoritzeu mai, porteu mascareta autofiltrant i netegeu en humit. Manteniu les peces esmaltades amb plom lluny d’aliments i begudes tret que hagin superat un assaig de cessió en laboratori sobre la peça cuita.",
       "turnOn": "Activar el plom",
       "keepOff": "Mantenir-lo desactivat"
     },

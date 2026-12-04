@@ -118,7 +118,7 @@ Els infants absorbeixen més pols domèstica que els adults. Respiren més aire 
 
 ### L’anàlisi de sang i la xifra de 3,5
 
-El plom en sang es mesura en **µg/dL** (micrograms de plom per decilitre, una dècima part d’un litre, de sang). El **valor de referència de plom en sang** dels CDC és de 3,5 µg/dL, rebaixat des de 5 µg/dL el 2021. És el nivell per sota del qual es troba el 97,5 % dels infants nord-americans d’1 a 5 anys, de manera que un infant que el iguala o el supera té més plom a la sang que gairebé tots els infants de la seva edat. Els CDC indiquen que aquest valor «no es basa en criteris sanitaris i no és una norma reguladora», i quan el van rebaixar van afirmar que «l’exposició al plom a qualsevol nivell és perjudicial per als infants».
+El plom en sang es mesura en **µg/dL** (micrograms de plom per decilitre, una dècima part d’un litre, de sang). El **valor de referència de plom en sang** dels CDC és de 3,5 µg/dL, rebaixat des de 5 µg/dL el 2021. És el nivell per sota del qual es troba el 97,5 % dels infants nord-americans d’1 a 5 anys, de manera que un infant que l’iguala o el supera té més plom a la sang que gairebé tots els infants de la seva edat. Els CDC indiquen que aquest valor «no es basa en criteris sanitaris i no és una norma reguladora», i quan el van rebaixar van afirmar que «l’exposició al plom a qualsevol nivell és perjudicial per als infants».
 
 > [!NOTE]
 > Així doncs, 3,5 µg/dL és un senyal d’avís per fer seguiment, no un límit segur. Un resultat per sota no vol dir que el plom no hagi fet cap dany. Un resultat igual o superior vol dir que cal trobar d’on prové el plom; la guia dels CDC indica confirmar el resultat d’una punxada al dit amb una mostra venosa. Els metges fora dels EUA fan servir les seves pròpies guies clíniques, i el vostre us explicarà què vol dir un resultat.
@@ -179,7 +179,7 @@ El **monòxid de carboni** (CO) és un gas tòxic que no es pot veure ni olorar.
 
 ### Mirilles i ulls
 
-La llum infraroja, que no es pot veure, «comença a 752 °F (400 °C)», i la Ceramic Arts Network assenyala que mirar dins d’un forn per sobre d’aquesta temperatura s’ha de fer sempre amb protecció ocular. Els infrarojos poden danyar el cristal·lí i provocar cataractes, i mirar-hi fixament durant estona pot lesionar la retina. Les ulleres de sol i les ulleres de didimi no els bloquegen.
+La llum infraroja, que no es pot veure, «comença a 752 °F (400 °C)», i la Ceramic Arts Network assenyala que mirar dins d’un forn per sobre d’aquesta temperatura s’hauria de fer sempre amb protecció ocular. Els infrarojos poden danyar el cristal·lí i provocar cataractes, i mirar-hi fixament durant estona pot lesionar la retina. Les ulleres de sol i les ulleres de didimi no els bloquegen.
 
 > [!WARNING]
 > Els infants no haurien de mirar mai dins d’un forn. Una mirilla incandescent els crida l’atenció i no mantindran les ulleres protectores posades de manera fiable, així que manteniu-los lluny mentre el forn sigui calent. Els adults només hi haurien de mirar breument, amb ulleres de soldador homologades per a infrarojos. Les fonts recomanen graus d’1,7 a 5; el grau 3 és una elecció assenyada, i més fosc si després hi veieu taques.

@@ -321,7 +321,7 @@ Label: Folha de exercícios 5
 ## Sessão 6: A massa e os defeitos de esmalte {#body-and-defects}
 
 > [!WARNING]
-> Um esmalte queimado pode liberar metais em alimentos e bebidas, e pode parecer perfeito enquanto faz isso. Esmaltes com muito bário ou com cobre, e qualquer esmalte com chumbo, podem liberar metais. Só um ensaio de liberação de metais{{en: leach test}} da peça queimada, feito em laboratório, mostra o que ela libera; nenhum cálculo mostra. Leia [Segurança alimentar](/guides/glazing-basics#food-safety) e [Matérias-primas que exigem mais cuidado](/guides/safe-mixing#materials).
+> Um esmalte queimado pode liberar metais em alimentos e bebidas, e pode parecer perfeito enquanto faz isso. Esmaltes com muito bário ou com cobre, e qualquer esmalte com chumbo, podem liberar metais. Só um ensaio de liberação de metais{{en: leach test}} da peça queimada, feito em laboratório, mostra o que ela libera; nenhum cálculo mostra. Leia [Segurança em contato com alimentos](/guides/glazing-basics#food-safety) e [Matérias-primas que exigem mais cuidado](/guides/safe-mixing#materials).
 
 ### Objetivos
 

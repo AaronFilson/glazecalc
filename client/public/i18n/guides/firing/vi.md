@@ -617,7 +617,7 @@ Về việc thông gió cho căn phòng, và về cảnh báo cacbon monoxit, xe
 ### Trong khi lò đang nung
 
 - Chỉ nhìn qua lỗ quan sát bằng kính hàn độ tối 3 chống hồng ngoại; kính râm là không đủ. Skutt khuyên vặn các nút vào đúng chỗ để chúng không rơi ra.
-- Ở gần và kiểm tra lò trong khi nung, nhất là gần thời điểm dự kiến kết thúc; Kiln-Sitter không phải là thiết bị ngắt an toàn. Chỉ nung khi có một người lớn ở nhà và tỉnh táo suốt lần nung.
+- Ở gần và kiểm tra lò trong khi nung, nhất là gần thời điểm dự kiến kết thúc; Kiln-Sitter không phải là thiết bị ngắt an toàn khi có sự cố (fail-safe). Chỉ nung khi có một người lớn ở nhà và tỉnh táo suốt lần nung.
 - Tuyệt đối không nung trên hoặc gần bất cứ thứ gì cháy được, như sàn gỗ hay thảm.
 - Giữ khoảng cách an toàn trong hướng dẫn sử dụng của bạn. Các số liệu đã công bố dao động từ 12 inch (30 cm) đến 3 foot (91 cm); khi hướng dẫn sử dụng không nêu, 18 inch (46 cm) từ tường và 3 foot (91 cm) từ bất cứ thứ gì cháy được là lựa chọn an toàn nhất.
 - Giữ khoảng trống quanh quả cân của Kiln-Sitter thông thoáng để nó có thể rơi.

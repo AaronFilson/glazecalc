@@ -46,7 +46,7 @@ Label: Lot d’inici
 | Sílice (també anomenada sílex; vegeu avall) | Malla 325, la granulometria més fina que Glazy prefereix per als esmalts            |
 | Caolí (china clay al Regne Unit)            | EPK als EUA; Grolleg o un altre caolí al Regne Unit; caolí NZ a Nova Zelanda        |
 | Feldespat potàssic                          | El que estigui disponible allà on viviu, com el Mahavir als EUA                     |
-| Sienita nefelínica                          | Qualsevol; Glazy destaca el seu major poder fundent, sovint usat en baixa i mitjana |
+| Sienita nefelínica                          | Qualsevol; Glazy destaca el seu major poder fondent, sovint usat en baixa i mitjana |
 | Carbonat de calci (blanc d’Espanya)         | Qualsevol                                                                           |
 | Talc                                        | Qualsevol grau lliure d’amiant; comproveu-ne la FDS (vegeu Barreja segura)          |
 | Una frita de bor, per a mitjana temperatura | Ferro 3134, 3124 o 3195; al Regne Unit, Potterycrafts P3124 o P3195                 |
