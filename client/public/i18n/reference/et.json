@@ -9,7 +9,7 @@
     "own": "Teie enda toorained, mis on salvestatud teie kontole, on <own>lehel Toorained</own>. Koonuste temperatuurid on <cones>koonuste tabelis</cones>."
   },
   "material": {
-    "lead": "Glazecalci teegi standardtoorain: selle oksiidanalüüs, panus Segeri valemisse ja ohud.",
+    "lead": "Glazecalci teegi standardtooraine: selle oksiidanalüüs, panus Segeri valemisse ja ohud.",
     "aboutHeading": "Mis see on",
     "kind": "Liik",
     "status": "Seisund",
@@ -42,7 +42,7 @@
     "hazardsHeading": "Ohud ja ohutus",
     "hazards": "Ohud: {hazards}",
     "noHazards": "Teegis ei ole selle tooraine kohta ohulauset. Vaadake selle ohutuskaarti oma tarnijalt.",
-    "hasLead": "See toorain sisaldab pliioksiidi (PbO).",
+    "hasLead": "See tooraine sisaldab pliioksiidi (PbO).",
     "care": "Glazecalc näitab ohusõnastust nii, nagu teegi kirje selle annab. See ei ole täielik riskihinnang, seepärast lugege tarnija ohutuskaarti. Enne kui käsitsete mis tahes glasuuritoorainet, lugege läbi <mixing>Ohutu segamine ja ventilatsioon</mixing> ja <home>Ärge mürgitage oma peret</home>.",
     "useHeading": "Kasutamine retseptis",
     "use": "Lisage {name} Glazecalci kalkulaatoris retseptile ja näete, mida see glasuuri Segeri valemiga teeb.",

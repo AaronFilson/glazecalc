@@ -81,7 +81,7 @@
     "bandMidTitle": "Միջին թրծում (կոնուսներ {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Քարախեցի և ճենապակի էլեկտրական վառարանների համար։ Hesselberth & Roy սահմանները {cone} կոնուսի համար՝ {limits}։ Համադրեք <epk>EPK կաոլինը</epk> <making>ինչպես պատրաստել ջնարակ</making> ուղեցույցի հետ։",
     "bandHighTitle": "Բարձր թրծում (կոնուսներ {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Վերականգնող միջավայրում թրծվող քարախեցի և ճենապակի։ Hesselberth & Roy սահմանները {cone} կոնուսի համար՝ {limits}։ Ուսումնասիրեք <oribe>Օրիբե</oribe>, <shino>Շինո</shino> և <silica>Սիլիկա</silica> էջերը։",
+    "bandHighSummary": "Վերականգնող միջավայրում թրծվող քարախեցի և ճենապակի։ Hesselberth & Roy սահմանները {cone} կոնուսի համար՝ {limits}։ Ուսումնասիրեք <oribe>Օրիբե</oribe>, <shino>Շինո</shino> և <silica>Սիլիկահող</silica> էջերը։",
     "bandAction": "Բացել {cone} կոնուսի բաղադրատոմսը",
     "bandRecipeTitle": "Կոնուս {cone} ջնարակ",
     "exploreMore": "Ուսումնասիրեք <materials>բոլոր ստանդարտ նյութերը</materials>, <famous>հայտնի ջնարակները</famous> և <basics>ջնարակապատումը հիմնական սկզբունքներից</basics>։",

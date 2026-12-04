@@ -161,7 +161,7 @@ Glazūras{{en: glaze}} izejvielas rada vēl vairāk. Daži metālu oksīdi veido
 
 ### Nosūcēji no krāsns apakšas
 
-**Nosūcējs no krāsns apakšas** ir neliels ventilatora bloks, ko piestiprina krāsnij. Tas izsūc nedaudz gaisa no apdedzināšanas kameras, atšķaida to ar telpas gaisu un pa cauruli izvada ārā, savācot izplūdes gāzes un tvaikus, pirms tie nonāk telpā. Krāsnu ražotājs Skutt norāda, ka to iesaka visi krāsnu ražotāji.
+**Nosūcējs no krāsns apakšas** ir neliels ventilatora bloks, ko piestiprina krāsnij. Tas izsūc nedaudz gaisa no apdedzināšanas kameras, atšķaida to ar telpas gaisu un pa cauruli izvada ārā, savācot izplūdes gāzes un tvaikus, pirms tie nonāk telpā. Krāšņu ražotājs Skutt norāda, ka to iesaka visi krāšņu ražotāji.
 
 - **Tam vajadzīgs pieplūdes gaiss.** Skutt EnviroVent 2 katru minūti izvada ārā 140 kubikpēdu (apmēram 4 m³) gaisa, un tikpat daudz gaisa ir jāieplūst atpakaļ telpā.
 - **Tas izvada “tikai bīstamās gāzes un tvaikus, nevis siltumu”** (Skutt), un tam vajadzētu darboties neatkarīgi no ēkas apkures un dzesēšanas.

@@ -13,18 +13,37 @@ export const DEFAULT_CACHE_DIR = path.join(ROOT, '.cache', 'dictionaries');
 /** Resolve upstream .aff and .dic URLs for a dictionary registry entry. */
 export function dictionaryUrls(entry) {
   if (!entry?.hunspell) return null;
-  const { source, dict, affUrl, dicUrl } = entry.hunspell;
+  const { source, dict, folder, affUrl, dicUrl } = entry.hunspell;
   if (affUrl && dicUrl) return { affUrl, dicUrl };
   if (source === 'wooorm') {
     const base = `https://raw.githubusercontent.com/wooorm/dictionaries/main/dictionaries/${dict}`;
     return { affUrl: `${base}/index.aff`, dicUrl: `${base}/index.dic` };
   }
   if (source === 'libreoffice') {
-    const folder = dict.split('_')[0];
-    const base = `https://raw.githubusercontent.com/LibreOffice/dictionaries/master/${folder}`;
+    const dir = folder || dict.split('_')[0];
+    const base = `https://raw.githubusercontent.com/LibreOffice/dictionaries/master/${dir}`;
     return { affUrl: `${base}/${dict}.aff`, dicUrl: `${base}/${dict}.dic` };
   }
   return null;
+}
+
+/** Transcode non-UTF-8 upstream Hunspell files (e.g. ISO8859-1 / ISO8859-2) to UTF-8. */
+function normalizeToUtf8(affBuf, dicBuf) {
+  const header = affBuf.subarray(0, 4096).toString('latin1');
+  const match = header.match(/^\s*SET\s+(\S+)/m);
+  const rawSet = match?.[1]?.toUpperCase();
+  if (!rawSet || rawSet === 'UTF-8' || rawSet === 'UTF8') {
+    return { affBuf, dicBuf };
+  }
+  const label = rawSet.replace(/^ISO8859-/, 'iso-8859-').toLowerCase();
+  try {
+    const decoder = new TextDecoder(label);
+    const affText = decoder.decode(affBuf).replace(/^(\s*SET\s+)\S+/m, '$1UTF-8');
+    const dicText = decoder.decode(dicBuf);
+    return { affBuf: Buffer.from(affText, 'utf8'), dicBuf: Buffer.from(dicText, 'utf8') };
+  } catch {
+    return { affBuf, dicBuf };
+  }
 }
 
 export function loadRegistry(registryPath = REGISTRY_PATH) {
@@ -70,7 +89,8 @@ export async function fetchDictionaries({
         results.push({ code, status: 'error', reason: `HTTP ${affRes.status}/${dicRes.status}` });
         continue;
       }
-      const [affBuf, dicBuf] = [Buffer.from(await affRes.arrayBuffer()), Buffer.from(await dicRes.arrayBuffer())];
+      const [rawAffBuf, rawDicBuf] = [Buffer.from(await affRes.arrayBuffer()), Buffer.from(await dicRes.arrayBuffer())];
+      const { affBuf, dicBuf } = normalizeToUtf8(rawAffBuf, rawDicBuf);
       mkdirSync(dir, { recursive: true });
       writeFileSync(affPath, affBuf);
       writeFileSync(dicPath, dicBuf);

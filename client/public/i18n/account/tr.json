@@ -213,7 +213,7 @@
     "text": "Bir Glazecalc veri dosyasındaki (Verilerimi indir ile alınan JSON dosyası) kayıtları bu hesaba getirin: başka bir hesaptan ya da kaydettiğiniz bir kopyadan. Bir şey eklenmeden önce dosyada ne olduğunu görürsünüz.",
     "never": "Yalnızca kayıtlar ve isterseniz ayarlar, fiyatlar ve elinizdeki hammaddeler içe aktarılır. Hesabın kendisi, e-postası, oturum açma yöntemleri, erişim belirteçleri, paylaşım bağlantıları, geçmişi veya çöp kutusu asla aktarılmaz.",
     "choose": "Bir Glazecalc veri dosyası seçin (.json)",
-    "tooBig": "Bu dosya, bir içe aktarmanın alabileceği en büyük boyut olan 20 MB'tan büyük.",
+    "tooBig": "Bu dosya, bir içe aktarmanın alabileceği en büyük boyut olan 20 MB’tan büyük.",
     "notJson": "Bu dosya okunamıyor. Lütfen Verilerimi indir ile alınan JSON dosyasını seçin.",
     "previewFailed": "Bu dosya okunamadı. Lütfen tekrar deneyin.",
     "previewHeading": "Bu dosyada neler var",

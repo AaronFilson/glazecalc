@@ -46,7 +46,7 @@
     "care": "Glazecalc rāda apdraudējumu formulējumu tā, kā to dod bibliotēkas ieraksts. Tas nav pilns riska novērtējums, tāpēc izlasiet piegādātāja drošības datu lapu. Pirms strādājat ar jebkuru glazūras izejvielu, izlasiet <mixing>Droša jaukšana un ventilācija</mixing> un <home>Nesaindējiet savu ģimeni</home>.",
     "useHeading": "Izmantošana receptē",
     "use": "Pievienojiet {name} receptei Glazecalc kalkulatorā, lai redzētu, ko tā dara glazūras Zēgera formulai.",
-    "useLink": "Atvērt receptu kalkulatoru",
+    "useLink": "Atvērt recepšu kalkulatoru",
     "allLink": "Visas standarta izejvielas"
   },
   "cones": {

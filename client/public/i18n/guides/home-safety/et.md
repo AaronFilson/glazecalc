@@ -81,7 +81,7 @@ Toorainete ostmisest ja hoiustamisest lähemalt vt juhendit [Glasuuri valmistami
 
 Ärge kunagi valage glasuuri ega vett, milles olete glasuuritööriistu loputanud, kraanikaussi ega aeda. Ühendkuningriigi Crafts Council soovitab käte, pintslite, sõelte ja tööriistade pesemiseks eraldi veeämbrit. Laske sellel üleöö settida, valage selge vesi ära, seejärel kuivatage settinud glasuur ja pange see prügikasti (see läheb prügilasse), mitte kunagi kanalisatsiooni.
 
-See juhend soovitab sellele ämbrile kaant: setted sisaldavad samu metalle mis glasuur ja lemmikloomad joovad seisvat vett. Jäätmete kõrvaldamise reeglid on eri kohtades erinevad, seega kontrollige iga toote ohutuskaarti ja kui te pole kindel, küsige kohalikult omavalitsuselt või veeettevõttelt.
+See juhend soovitab sellele ämbrile kaant: setted sisaldavad samu metalle mis glasuur ja lemmikloomad joovad seisvat vett. Jäätmete kõrvaldamise reeglid on eri kohtades erinevad, seega kontrollige iga toote ohutuskaarti ja kui te pole kindel, küsige kohalikult omavalitsuselt või vee-ettevõttelt.
 
 Mõned töökojad põletavad kuivanud setted enne äraviskamist. Need pannakse varukaussi, mis läheb kasutusse: pärast põletust ei saa kaussi enam kasutada. Täitke kauss ainult veerandini, sest setted vahutavad ja mullitavad sulades, ning katke see taldrikuga. Asetage see kaitseainega kaetud ahjuplaadile või varuplaadile juhuks, kui see üle voolab. Põletus muudab setted klaasiks, mis hoiab metalle palju tugevamalt kinni kui lahtine pulber, nii et see on prügilas ohutum. Käsitsege kuivi setteid nagu kuiva glasuuri: respiraatoriga ja tolmu tekitamata.
 
