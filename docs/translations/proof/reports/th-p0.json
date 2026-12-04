@@ -1,0 +1,271 @@
+{
+  "language": "th",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:silica.statesLabel#74",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Limits set by states in {region}",
+      "backTranslation": "Limits set by states in {region}",
+      "translated": "ขีดจำกัดที่รัฐต่าง ๆ ใน{region}กำหนด",
+      "proposedFix": "ขีดจำกัดที่แต่ละรัฐใน{region}กำหนด",
+      "rationale": "Uses ๆ (mai yamok), which th.md (Script, spelling and spaces — Marks) explicitly prohibits; แต่ละรัฐ conveys the same meaning without ๆ."
+    },
+    {
+      "id": "i18n-json:recipe:checks.boronMidFireFix#175",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Use just enough boron to melt; kaolin and silica steady it.",
+      "backTranslation": "Use just enough boron to melt; kaolin and silica help stabilize it",
+      "translated": "ใช้โบรอนเพียงพอที่จะหลอม ดินขาวและซิลิกาช่วยให้คงตัว",
+      "proposedFix": "ใช้โบรอนแค่พอที่จะหลอม ดินขาวและซิลิกาช่วยให้คงตัว",
+      "rationale": "เพียงพอที่จะหลอม means 'enough to melt', dropping the restrictive 'just' ('only as much as needed') in an excess-boron warning; แค่พอที่จะหลอม preserves 'just enough'."
+    },
+    {
+      "id": "i18n-json:recipe:limits.notes.glazecalc#237",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The figures the app warns at when it swaps materials: boron, alumina, soda and potash, and magnesia at low fire.",
+      "backTranslation": "Numbers the app warns about when swapping materials: boron, alumina, soda and potash, and magnesium at low fire",
+      "translated": "ตัวเลขที่แอปเตือนเมื่อสลับวัตถุดิบ: โบรอน อลูมินา โซดาและโพแทช และแมกนีเซียมที่ไฟต่ำ",
+      "proposedFix": "ตัวเลขที่แอปเตือนเมื่อสลับวัตถุดิบ: โบรอน อลูมินา โซดาและโพแทช และแมกนีเซียที่ไฟต่ำ",
+      "rationale": "Uses แมกนีเซียม ('magnesium') instead of แมกนีเซีย ('magnesia') per th.md 2.2 and checks.magnesia."
+    },
+    {
+      "id": "i18n-json:records:calcium-borosilicate-frit-with-a-balanced-1sc2fzn#333",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "Calcium borosilicate frit with a balanced, glaze-like chemistry (contains about 10% alumina); with a little kaolin it is nearly a complete low-fire glaze. Fusion 1600 F, flow 1750 F, CTE 7.94 (Ferro 2008).",
+      "backTranslation": "Calcium borosilicate frit with balanced glaze-like chemistry (about 10% alumina). Mixed with a little kaolin it is nearly a complete low-fire glaze. Fusion 1600 F, flow 1750 F, CTE 7.94 (Ferro 2008).",
+      "translated": "ฟริตแคลเซียมโบโรซิลิเกตที่มีเคมีสมดุลคล้ายเคลือบ (มีอลูมินาประมาณ 10%) เมื่อผสมดินขาวเล็กน้อยจะเกือบเป็นเคลือบไฟต่ำที่สมบูรณ์ Fusion 1600 F, flow 1750 F, CTE 7.94 (Ferro 2008)",
+      "proposedFix": "ฟริตแคลเซียมโบโรซิลิเกตที่มีเคมีสมดุลคล้ายเคลือบ (มีอลูมินาประมาณ 10%) เมื่อผสมดินขาวเล็กน้อยจะเกือบเป็นเคลือบไฟต่ำที่สมบูรณ์ หลอมตัว 1600 F ไหล 1750 F การขยายตัว (CTE) 7.94 (Ferro 2008)",
+      "rationale": "Leaves datasheet terms Fusion and flow untranslated in English, unlike th.md 2.2 and other frit records."
+    },
+    {
+      "id": "i18n-json:records:the-spanish-national-kaolin-that-spanish-ah6hj0#382",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The Spanish ''national'' kaolin that Spanish pottery shops (Prodesco, Marphil in Madrid) sell for glazes, engobes and high-fire bodies, as against imported English kaolin. Slightly more silica and less potash than Cornish or Breton kaolin.",
+      "backTranslation": "Spain's “national” kaolin sold by Spanish pottery shops (Prodesco, Marphil in Madrid) for glazes, engobes, and high-fire clay bodies. Compared to imported English kaolin, it has slightly more silica and less potash than Cornish or Brittany kaolin.",
+      "translated": "ดินขาว “แห่งชาติ” ของสเปนที่ร้านงานปั้นสเปน (Prodesco, Marphil ในมาดริด) จำหน่ายสำหรับเคลือบ เอนโกบ และเนื้อดินไฟสูง เมื่อเทียบกับดินขาวอังกฤษที่นำเข้า มีซิลิกามากกว่าและโพแทชน้อยกว่าดินขาวคอร์นิชหรือบริตตานีเล็กน้อย",
+      "proposedFix": "ดินขาว “แห่งชาติ” ของสเปนที่ร้านงานปั้นสเปน (Prodesco, Marphil ในมาดริด) จำหน่ายสำหรับเคลือบ เอนโกบ และเนื้อดินไฟสูง ซึ่งต่างจากดินขาวอังกฤษที่นำเข้า มีซิลิกามากกว่าและโพแทชน้อยกว่าดินขาวคอร์นิชหรือบริตตานีเล็กน้อย",
+      "rationale": "เมื่อเทียบกับดินขาวอังกฤษที่นำเข้า attaches to the second sentence and creates a broken double comparison ('Compared to imported English kaolin, it has slightly more silica... than Cornish or Breton kaolin'); attaching it to the first sentence fixes the clause boundary."
+    },
+    {
+      "id": "i18n-json:records:lead-free-calcium-borosilicate-frit-ferro-1c8l6rb#420",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Lead-free calcium borosilicate frit, Ferro Australia''s version of US Frit 3124 but with less alumina. It is a common base for earthenware glazes, including clear glazes over underglaze, at 1040-1100°C (Walker; expansion 74 x10^-7). Australian and NZ suppliers now sell US Ferro 3124 as its replacement; 3124 has more alumina, so a recipe written for 4124 may need a little less kaolin.",
+      "backTranslation": "Lead-free calcium borosilicate frit, Ferro Australia's version of US Frit 3124 but with less alumina; a general base glaze for earthenware glazes, including clear glazes over underglazes, at 1040-1100°C (Walker; expansion 74 x10^-7). Australian and New Zealand suppliers now sell US Ferro 3124 as a replacement; 3124 has more alumina, so glaze recipes written for 4124 may need slightly less kaolin.",
+      "translated": "ฟริตแคลเซียมโบโรซิลิเกตปราศจากตะกั่ว เวอร์ชันของ Ferro Australia ของ Frit 3124 ของสหรัฐอเมริกา แต่มีอลูมินาน้อยกว่า เป็นเคลือบพื้นฐานทั่วไปสำหรับเคลือบเอิร์ทเทนแวร์ รวมถึงเคลือบใสทับสีใต้เคลือบ ที่ 1040-1100°C (Walker; การขยายตัว 74 x10^-7) ผู้จำหน่ายในออสเตรเลียและนิวซีแลนด์ตอนนี้จำหน่าย Ferro 3124 ของสหรัฐอเมริกา เป็นตัวแทน; 3124 มีอลูมินามากกว่า สูตรเคลือบที่เขียนสำหรับ 4124 จึงอาจต้องใช้ดินขาวน้อยลงเล็กน้อย",
+      "proposedFix": "ฟริตแคลเซียมโบโรซิลิเกตปราศจากตะกั่ว เวอร์ชันของ Ferro Australia ของ Frit 3124 ของสหรัฐอเมริกา แต่มีอลูมินาน้อยกว่า เป็นฟริตพื้นฐานทั่วไปสำหรับเคลือบเอิร์ทเทนแวร์ รวมถึงเคลือบใสทับสีใต้เคลือบ ที่ 1040-1100°C (Walker; การขยายตัว 74 x10^-7) ผู้จำหน่ายในออสเตรเลียและนิวซีแลนด์ตอนนี้จำหน่าย Ferro 3124 ของสหรัฐอเมริกา เป็นวัตถุดิบทดแทน; 3124 มีอลูมินามากกว่า สูตรเคลือบที่เขียนสำหรับ 4124 จึงอาจต้องใช้ดินขาวน้อยลงเล็กน้อย",
+      "rationale": "Describes the frit as เคลือบพื้นฐาน ('base glaze') rather than a base frit (ฟริตพื้นฐาน) for earthenware glazes, and uses ตัวแทน instead of วัตถุดิบทดแทน per th.md 2.2."
+    },
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang Province used in northern Thai stoneware clay bodies and wood-ash celadon glazes. Has higher free quartz and potash than washed European porcelain kaolin.",
+      "translated": "ดินขาวไทยจากจังหวัดลำปางที่ใช้ในเนื้อดินสโตนแวร์ภาคเหนือของไทยและเคลือบศิลาดลขี้เถ้าไม้ มีปริมาณควอตซ์อิสระและโพแทชสูงกว่าดินขาวพอร์ซเลนยุโรปที่ล้างแล้ว",
+      "proposedFix": "ดินขาวไทยจากจังหวัดลำปางที่ใช้ในเนื้อดินสโตนแวร์ภาคเหนือของไทยและเคลือบเซลาดอนขี้เถ้าไม้ มีปริมาณควอตซ์อิสระและโพแทชสูงกว่าดินขาวยุโรปที่ล้างแล้ว",
+      "rationale": "Inserts พอร์ซเลน ('porcelain') into 'china clay' (th.md 2.2: china clay = ดินขาว) and uses ศิลาดล rather than th.md 2.1's เซลาดอน."
+    },
+    {
+      "id": "i18n-json:records:historical-an-iron-bearing-nigerian-stoneware-vhvdhl#448",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew''s Abuja Pottery Training Centre. Adds alumina, suspension, and natural iron color to high-fire reduction glazes.",
+      "backTranslation": "Historical: iron-bearing Nigerian stoneware clay associated with Michael Cardew's Abuja Pottery Training Centre. Adds alumina, suspension, and natural iron color to high-fire reduction glazes.",
+      "translated": "ทางประวัติศาสตร์: ดินสโตนแวร์ไนจีเรียที่มีธาตุเหล็กซึ่งเกี่ยวข้องกับศูนย์ฝึกอบรมเครื่องปั้นดินเผาอาบูจา (Abuja Pottery Training Centre) ของ Michael Cardew ช่วยเพิ่มอะลูมินา การแขวนลอย และสีเหล็กธรรมชาติให้แก่เคลือบเผาอุณหภูมิสูงในบรรยากาศรีดักชัน",
+      "proposedFix": "ทางประวัติศาสตร์: ดินสโตนแวร์ไนจีเรียที่มีธาตุเหล็กซึ่งเกี่ยวข้องกับศูนย์ฝึกอบรมเครื่องปั้นดินเผาอาบูจา (Abuja Pottery Training Centre) ของ Michael Cardew ช่วยเพิ่มอลูมินา การแขวนลอย และสีเหล็กธรรมชาติให้แก่เคลือบไฟสูงในบรรยากาศรีดักชัน",
+      "rationale": "Uses อะลูมินา instead of th.md's standard spelling อลูมินา (Style sheet & 2.2) and เผาอุณหภูมิสูง instead of ไฟสูง (th.md 2.3)."
+    },
+    {
+      "id": "i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-albite-spodumene pegmatite mineral-processing co-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "backTranslation": "Co-product from processing quartz-albite-spodumene pegmatite ore from Minas Gerais state, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "translated": "ผลิตภัณฑ์ร่วมจากการแปรรูปแร่เพกมาไทต์ควอตซ์-แอลไบต์-สปอดูมีนจากรัฐมีนัชเจไรส์ ประเทศบราซิล ซึ่งบันทึกโดย Coelho et al. (2016) ว่าเป็นตัวช่วยหลอมกลุ่มเฟลด์สปาร์ที่มีลิเทียมในฟริตกระเบื้องเซรามิกและเคลือบด้านของบราซิล",
+      "proposedFix": "ผลิตภัณฑ์ร่วมจากการแปรรูปแร่เพกมาไทต์ควอตซ์-อัลไบต์-สปอดูมีนจากรัฐมีนัชเจไรส์ ประเทศบราซิล ซึ่งบันทึกโดย Coelho et al. (2016) ว่าเป็นสารช่วยหลอมกลุ่มหินฟันม้าที่มีลิเทียมในฟริตกระเบื้องเซรามิกและเคลือบด้านของบราซิล",
+      "rationale": "Diverges from th.md 2.1–2.2 glossary terms: แอลไบต์ → อัลไบต์, ตัวช่วยหลอม → สารช่วยหลอม, and เฟลด์สปาร์ → หินฟันม้า."
+    },
+    {
+      "id": "i18n-json:records:natural-rutile-milled-for-ceramics-about-pf9xcr#466",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Natural rutile milled for ceramics: about 95% TiO2 with small amounts of silica, zircon, vanadium, iron and chromium. Current US and UK grades have under 1% iron oxide, not the 9–10% often assumed. Used for tan to brown variegation, opacity and crystal growth, and with cobalt, copper or iron for broken colours.",
+      "backTranslation": "Natural rutile milled for ceramics: about 95% TiO2 with minor silica, zircon, vanadium, iron, and chromium. Current US and UK grades have under 1% iron oxide, not the 9–10% often assumed. Used for mottled tan to brown color, opacity, and crystallization, and with cobalt, copper, or iron for varied colors.",
+      "translated": "รูไทล์ธรรมชาติที่บดสำหรับเซรามิก: TiO2 ประมาณ 95% กับซิลิกา เซอร์คอน วาเนเดียม เหล็ก และโครเมียมเล็กน้อย เกรดปัจจุบันของสหรัฐอเมริกา และสหราชอาณาจักรมีเหล็กออกไซด์ต่ำกว่า 1% ไม่ใช่ 9–10% ที่มักเข้าใจกัน ใช้ให้สีแทนถึงน้ำตาลเป็นลายด่าง ความทึบ และการเกิดผลึก และใช้กับโคบอลต์ ทองแดง หรือเหล็กเพื่อให้สีที่แตกต่างกัน",
+      "proposedFix": "รูไทล์ธรรมชาติที่บดสำหรับเซรามิก: TiO2 ประมาณ 95% กับซิลิกา เซอร์คอน วาเนเดียม เหล็ก และโครเมียมเล็กน้อย เกรดปัจจุบันของสหรัฐอเมริกา และสหราชอาณาจักรมีเหล็กออกไซด์ต่ำกว่า 1% ไม่ใช่ 9–10% ที่มักเข้าใจกัน ใช้ให้สีแทนถึงน้ำตาลเป็นลายด่าง ความทึบ และการเกิดผลึก และใช้กับโคบอลต์ ทองแดง หรือเหล็กเพื่อให้สีเหลือบและแตกเฉด",
+      "rationale": "Renders ceramics term 'broken colours' (variegated/breaking glaze color effects) as สีที่แตกต่างกัน ('different colors'), losing the glaze-effect meaning."
+    },
+    {
+      "id": "i18n-json:regions:eurasian-economic-union-eaeu-migration-limits-1hf95zd#541",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Eurasian Economic Union (EAEU) migration limits for ceramic ware tested in 4% acetic acid (GOST 25185-93).",
+      "backTranslation": "Eurasian Economic Union (EAEU) migration limits for ceramicware tested in 4% acetic acid (GOST 25185-93)",
+      "translated": "ขีดจำกัดการแพร่กระจายของสหภาพเศรษฐกิจยูเรเชีย (EAEU) สำหรับภาชนะเซรามิกที่ทดสอบในกรดอะซิติก 4% (GOST 25185-93)",
+      "proposedFix": "ขีดจำกัดการละลายออกของสหภาพเศรษฐกิจยูเรเชีย (EAEU) สำหรับภาชนะเซรามิกที่ทดสอบในกรดอะซิติก 4% (GOST 25185-93)",
+      "rationale": "การแพร่กระจาย means spread/dispersion rather than chemical migration/leaching from ceramic ware into food simulant; การละลายออก aligns with th.md 2.5/2.7."
+    },
+    {
+      "id": "i18n-json:safety:medical-emergency-and-ambulance-line-primarily-b3hydp#772",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Medical emergency and ambulance line (primarily Kabul; coverage varies by province).",
+      "backTranslation": "Medical emergency and ambulance hotline (mainly in Kabul; coverage varies by province)",
+      "translated": "สายด่วนเหตุฉุกเฉินทางการแพทย์และรถพยาบาล (หลักๆ ในกรุงคาบูล; ความครอบคลุมแตกต่างกันในแต่ละจังหวัด)",
+      "proposedFix": "สายด่วนเหตุฉุกเฉินทางการแพทย์และรถพยาบาล (ส่วนใหญ่ในกรุงคาบูล; ความครอบคลุมแตกต่างกันในแต่ละจังหวัด)",
+      "rationale": "Colloquial หลักๆ uses ๆ (mai yamok, also lacking a preceding space), violating th.md (Script, spelling and spaces — Marks: no ๆ); ส่วนใหญ่ fits plain polite Thai."
+    },
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#817",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "If a child or pet may have swallowed, breathed in or spilled a glaze material, call the poison line for your region now, even if they seem fine.",
+      "backTranslation": "If a child or pet may have swallowed, inhaled, or spilled glaze materials, call your region's poison hotline immediately, even if they seem fine.",
+      "translated": "หากเด็กหรือสัตว์เลี้ยงอาจกลืน สูดดม หรือทำหกวัตถุดิบเคลือบ ให้โทรสายด่วนพิษของภูมิภาคของคุณทันที แม้ดูเหมือนไม่เป็นไร",
+      "proposedFix": "หากเด็กหรือสัตว์เลี้ยงอาจกลืนหรือสูดดมวัตถุดิบเคลือบ หรือทำหก ให้โทรสายด่วนพิษของภูมิภาคของคุณทันที แม้ดูเหมือนไม่เป็นไร",
+      "rationale": "Ungrammatical Thai word order ทำหกวัตถุดิบเคลือบ: the separable verb ทำ…หก cannot place its direct object after หก; splitting the object placement restores natural Thai syntax."
+    },
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#817",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The NHS advises: do not try to make the person sick, and do not give them anything to eat or drink.",
+      "backTranslation": "NHS advises: must not try to make the patient vomit, and must not give anything to eat or drink.",
+      "translated": "NHS แนะนำ: ห้ามพยายามทำให้ผู้ป่วยอาเจียน และห้ามให้สิ่งใดให้กินหรือดื่ม",
+      "proposedFix": "NHS แนะนำ: ห้ามพยายามทำให้ผู้ป่วยอาเจียน และห้ามให้กินหรือดื่มสิ่งใด",
+      "rationale": "Awkward duplicated ให้ in ห้ามให้สิ่งใดให้กินหรือดื่ม; ห้ามให้กินหรือดื่มสิ่งใด is idiomatic and clear."
+    },
+    {
+      "id": "guide:home-safety:lead-and-children#821",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "> So 3.5 µg/dL is a flag for follow-up, not a safe limit.",
+      "backTranslation": "> Therefore 3.5 µg/dL is a flag for follow-up, not a safe limit.",
+      "translated": "> ดังนั้น 3.5 µg/dL เป็นธงสำหรับการติดตามผล ไม่ใช่ขีดจำกัดที่ปลอดภัย",
+      "proposedFix": "> ดังนั้น 3.5 µg/dL เป็นสัญญาณให้ติดตามผล ไม่ใช่ขีดจำกัดที่ปลอดภัย",
+      "rationale": "Literal calque of English 'flag' as 'ธง' (physical cloth flag); 'สัญญาณให้ติดตามผล' conveys the intended warning/indicator naturally in Thai."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A **kiln sitter** is the mechanical switch on many manual kilns: a small cone bends at the end of the firing and trips the switch off.",
+      "backTranslation": "A **Kiln-Sitter**{{en: kiln sitter}} is a mechanical switch on many manual kilns: a small cone bends at the end of the firing and trips the switch.",
+      "translated": "**Kiln-Sitter**{{en: kiln sitter}}คือสวิตช์เชิงกลบนเตาเผาแบบมือหลายเตา: โคนเล็กโค้งเมื่อสิ้นสุดการเผาและทำให้สวิตช์ตัด",
+      "proposedFix": "**Kiln-Sitter**{{en: kiln sitter}}คือสวิตช์เชิงกลบนเตาเผาแบบควบคุมด้วยมือหลายเตา: โคนเล็กโค้งเมื่อสิ้นสุดการเผาและทำให้สวิตช์ตัด",
+      "rationale": "'เตาเผาแบบมือ' is awkward ('hand kiln'); th.md Section 2.4 specifies 'เตาเผาแบบควบคุมด้วยมือ' for manual kiln."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "So stay nearby and check the kiln while it fires, above all near the end;",
+      "backTranslation": "So stay nearby and check the kiln while it is firing, especially near the end.",
+      "translated": "ดังนั้นให้อยู่ใกล้ ๆ และตรวจเตาเผาระหว่างที่เผา โดยเฉพาะใกล้ช่วงสิ้นสุด",
+      "proposedFix": "ดังนั้นให้อยู่ใกล้เคียงและตรวจเตาเผาระหว่างที่เผา โดยเฉพาะใกล้ช่วงสิ้นสุด",
+      "rationale": "Uses 'ๆ' (mai yamok) in 'ใกล้ ๆ', which th.md (Script, spelling and spaces) explicitly disallows."
+    },
+    {
+      "id": "guide:safe-mixing:the-main-hazard#827",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "### Exposure limits\n\nWorkplace rules set an **exposure limit**: the most silica a worker may breathe, averaged over an 8-hour day, in milligrams (mg) or micrograms (µg, thousandths of a milligram) per cubic meter of air.\n\nTable: Workplace limits for respirable crystalline silica (8-hour average)\nLabel: Silica exposure limits",
+      "backTranslation": "### Exposure limits\n\nWorkplace rules set **exposure limits**: the maximum amount of silica a worker may breathe in, averaged over an 8-hour workday, in milligrams (mg) or micrograms (µg, one-thousandth of a milligram) per cubic meter of air.\n\nTable: Workplace limits for respirable crystalline silica (8-hour average)\nLabel: Silica exposure limits",
+      "translated": "### ขีดจำกัดการสัมผัส\n\nกฎของสถานที่ทำงานกำหนด**ขีดจำกัดการสัมผัส**: ปริมาณซิลิกาสูงสุดที่ผู้ทำงานหายใจเข้าไปได้ เฉลี่ยตลอดวันทำงาน 8 ชั่วโมง เป็นมิลลิกรัม (mg) หรือไมโครกรัม (µg หนึ่งในพันของมิลลิกรัม) ต่อลูกบาศก์เมตรของอากาศ\n\nTable: ขีดจำกัดในสถานที่ทำงานสำหรับซิลิกาผลึกที่สูดหายใจเข้าไปได้ (ค่าเฉลี่ย 8 ชั่วโมง)\nLabel: ขีดจำกัดการสัมผัสซิลิกา",
+      "proposedFix": "### ขีดจำกัดความเข้มข้น\n\nกฎของสถานที่ทำงานกำหนด**ขีดจำกัดความเข้มข้น**: ปริมาณซิลิกาสูงสุดที่ผู้ทำงานหายใจเข้าไปได้ เฉลี่ยตลอดวันทำงาน 8 ชั่วโมง เป็นมิลลิกรัม (mg) หรือไมโครกรัม (µg หนึ่งในพันของมิลลิกรัม) ต่อลูกบาศก์เมตรของอากาศ\n\nTable: ขีดจำกัดในสถานที่ทำงานสำหรับซิลิกาผลึกที่สูดหายใจเข้าไปได้ (ค่าเฉลี่ย 8 ชั่วโมง)\nLabel: ขีดจำกัดความเข้มข้นของซิลิกา",
+      "rationale": "th.md Section 2.7 and Law in Thailand specify 'ขีดจำกัดความเข้มข้น' (matching Thailand's DLPW notification) for 'exposure limit' rather than 'ขีดจำกัดการสัมผัส'."
+    },
+    {
+      "id": "guide:safe-mixing:cleaning#830",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Ordinary shop and household vacuums are not rated this way, and we would not use them, since fine dust may pass through and out of the exhaust.",
+      "backTranslation": "Shop vacuums and ordinary household vacuums are not rated this way, and we would not use them, because fine dust may pass through and exit via the exhaust.",
+      "translated": "เครื่องดูดฝุ่นงานช่างและเครื่องดูดฝุ่นในบ้านทั่วไปไม่ได้รับการจัดระดับเช่นนี้ และเราจะไม่ใช้ เพราะฝุ่นละเอียดอาจผ่านและออกทางท่อไอเสีย",
+      "proposedFix": "เครื่องดูดฝุ่นงานช่างและเครื่องดูดฝุ่นในบ้านทั่วไปไม่ได้รับการจัดระดับเช่นนี้ และเราจะไม่ใช้ เพราะฝุ่นละเอียดอาจผ่านและออกทางช่องระบายลม",
+      "rationale": "'ท่อไอเสีย' means a motor-vehicle exhaust pipe/tailpipe; on a vacuum cleaner, the exhaust outlet is 'ช่องระบายลม'."
+    },
+    {
+      "id": "guide:safe-mixing:safety-data-sheets#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "- **Section 8, Exposure controls and personal protection:** exposure limits, the **engineering controls** needed (ventilation and extraction) and the protective equipment to wear.",
+      "backTranslation": "- **Section 8, Exposure controls and personal protection:** exposure limits, required **engineering controls** (ventilation and extraction), and protective equipment that must be worn.",
+      "translated": "- **ส่วนที่ 8 การควบคุมการสัมผัสและการป้องกันส่วนบุคคล:** ขีดจำกัดการสัมผัส **มาตรการควบคุมทางวิศวกรรม**ที่ต้องมี (การระบายอากาศและการดูดอากาศ) และอุปกรณ์ป้องกันที่ต้องสวม",
+      "proposedFix": "- **ส่วนที่ 8 การควบคุมการสัมผัสและการป้องกันส่วนบุคคล:** ขีดจำกัดความเข้มข้น **มาตรการควบคุมทางวิศวกรรม**ที่ต้องมี (การระบายอากาศและการดูดอากาศ) และอุปกรณ์ป้องกันที่ต้องสวม",
+      "rationale": "Aligns 'exposure limits' with th.md Section 2.7 ('ขีดจำกัดความเข้มข้น') and the updated heading in safe-mixing."
+    },
+    {
+      "id": "guide:safe-mixing:official-guidance#836",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "each member state's own limit, and its national body for safety at work, are under Exposure limits, above.",
+      "backTranslation": "Each member state's limit and national occupational safety agency are under Exposure limits above.",
+      "translated": "ขีดจำกัดของแต่ละประเทศสมาชิกและหน่วยงานระดับชาติด้านความปลอดภัยในการทำงานอยู่ใต้ขีดจำกัดการสัมผัส ด้านบน",
+      "proposedFix": "ขีดจำกัดของแต่ละประเทศสมาชิกและหน่วยงานระดับชาติด้านความปลอดภัยในการทำงานอยู่ใต้ขีดจำกัดความเข้มข้น ด้านบน",
+      "rationale": "Keeps the cross-reference consistent with the 'ขีดจำกัดความเข้มข้น' heading per th.md Section 2.7."
+    },
+    {
+      "id": "famous-glaze:egyptian-faience:safety#843",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Ptolemaic and Roman copper-turquoise faience glazes sometimes show minor lead oxide (0.25 wt% PbO in Sample 1; higher in blue or opaque yellow/antimonate variants) and are documented here as history only, with no historical lead-bearing batch to mix. Use only verified lead-free alkaline frits and leach-test copper-rich alkaline glazes before food or drink contact. Wear a respirator when mixing dry silica and copper oxide.",
+      "backTranslation": "Ptolemaic and Roman copper-turquoise faience glazes sometimes contained a little lead oxide (0.25 wt% PbO in sample 1 and higher in opaque blue or yellow with antimonate) and are recorded here for historical information only, with no historical lead-containing recipes provided to mix. You should use only alkaline frits certified lead-free, and test for leaching on high-copper alkaline glazes before bringing them into contact with food or drink. Wear a particulate respirator when mixing dry silica and copper oxide.",
+      "translated": "เคลือบฟาอองซ์สีเทอร์ควอยซ์ทองแดงสมัยปโตเลมีและโรมันบางครั้งพบตะกั่วออกไซด์เล็กน้อย (0.25 wt% PbO ในตัวอย่างที่ 1 และสูงกว่าในสีน้ำเงินหรือสีเหลืองทึบแสงที่มีแอนติโมเนต) และบันทึกไว้ในที่นี้เพื่อเป็นข้อมูลทางประวัติศาสตร์เท่านั้น โดยไม่มีสูตรผสมที่มีสารตะกั่วในอดีตให้ปรุง ควรใช้เฉพาะฟริตด่างที่ผ่านการรับรองว่าไร้สารตะกั่ว และทดสอบการชะละลายสำหรับเคลือบด่างที่มีทองแดงสูงก่อนนำไปสัมผัสอาหารหรือเครื่องดื่ม สวมหน้ากากกรองอนุภาคเมื่อผสมซิลิกาแห้งและคอปเปอร์ออกไซด์",
+      "proposedFix": "เคลือบฟาอองซ์สีเทอร์ควอยซ์ทองแดงสมัยปโตเลมีและโรมันบางครั้งพบตะกั่วออกไซด์เล็กน้อย (0.25 wt% PbO ในตัวอย่างที่ 1 และสูงกว่าในสีน้ำเงินหรือสีเหลืองทึบแสงที่มีแอนติโมเนต) และบันทึกไว้ในที่นี้เพื่อเป็นข้อมูลทางประวัติศาสตร์เท่านั้น โดยไม่มีสูตรผสมที่มีตะกั่วในอดีตให้ผสม ใช้เฉพาะฟริตอัลคาไลที่ผ่านการรับรองว่าปราศจากตะกั่ว และทดสอบการละลายออกสำหรับเคลือบอัลคาไลที่มีทองแดงสูงก่อนนำไปสัมผัสอาหารหรือเครื่องดื่ม สวมหน้ากากกรองอนุภาคเมื่อผสมซิลิกาแห้งและคอปเปอร์ออกไซด์",
+      "rationale": "Uses 'ด่าง' (disallowed for alkali/alkaline in th.md Section 2.1), uses culinary verb 'ปรุง' for mixing a glaze batch, and softens the imperative 'Use only' with 'ควร'."
+    },
+    {
+      "id": "famous-glaze:iznik:safety#846",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The historic glaze holds 25–50% lead oxide. Glazecalc shows its analysis as history only and offers no lead material or recipe for it. Lead glazes can leach lead into food and drink, and raw lead compounds are poisonous to handle, breathe or fire.",
+      "backTranslation": "This historical glaze contains 25–50% lead oxide. Glazecalc displays the analysis of this glaze as historical only, and provides no lead raw materials or any recipe for this glaze. Lead glazes may release lead into food and drink, and raw lead compounds are toxic when handled, inhaled, or fired.",
+      "translated": "เคลือบในประวัติศาสตร์นี้มีตะกั่วออกไซด์ 25–50% Glazecalc แสดงผลวิเคราะห์ของเคลือบนี้เป็นประวัติศาสตร์เท่านั้น และไม่มีวัตถุดิบตะกั่วหรือสูตรใด ๆ สำหรับเคลือบนี้ให้ เคลือบตะกั่วอาจปล่อยตะกั่วออกมาสู่อาหารและเครื่องดื่ม และสารประกอบตะกั่วดิบเป็นพิษเมื่อจับต้อง สูดดม หรือเผา",
+      "proposedFix": "เคลือบในประวัติศาสตร์นี้มีตะกั่วออกไซด์ 25–50% Glazecalc แสดงผลวิเคราะห์ของเคลือบนี้เป็นประวัติศาสตร์เท่านั้น และไม่มีวัตถุดิบตะกั่วหรือสูตรใดสำหรับเคลือบนี้ให้ เคลือบตะกั่วอาจปล่อยตะกั่วออกมาสู่อาหารและเครื่องดื่ม และสารประกอบตะกั่วดิบเป็นพิษเมื่อจับต้อง สูดดม หรือเผา",
+      "rationale": "Uses 'ๆ' (mai yamok) in 'ใด ๆ', which th.md (Script, spelling and spaces) disallows."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historical Iranian lead-alkali turquoise glaze on quartz-frit body contains about 32 wt% PbO together with copper oxide and tin oxide, so it is recorded as historical only with no lead recipe provided to mix. Raw lead compounds are severely toxic and leach into acidic food or drink. For food ware, always use only verified lead-free recipes and test copper-containing glazes for leaching.",
+      "translated": "เคลือบเทอร์ควอยซ์ตะกั่ว-ด่างบนเนื้อควอตซ์ฟริตโบราณของอิหร่านมี PbO ราว 32 wt% ร่วมกับคอปเปอร์ออกไซด์และทินออกไซด์ จึงบันทึกไว้เป็นประวัติศาสตร์เท่านั้นโดยไม่มีสูตรตะกั่วให้ผสม สารประกอบตะกั่วดิบมีพิษร้ายแรงและละลายปนเปื้อนในอาหารหรือเครื่องดื่มที่มีฤทธิ์เป็นกรด สำหรับภาชนะใส่อาหารให้ใช้เฉพาะสูตรไร้สารตะกั่วที่ผ่านการตรวจสอบและทดสอบการชะละลายของเคลือบที่มีทองแดงเสมอ",
+      "proposedFix": "เคลือบเทอร์ควอยซ์ตะกั่ว-อัลคาไลบนเนื้อควอตซ์ฟริตโบราณของอิหร่านมี PbO ราว 32 wt% ร่วมกับคอปเปอร์ออกไซด์และดีบุกออกไซด์ จึงบันทึกไว้เป็นประวัติศาสตร์เท่านั้นโดยไม่มีสูตรตะกั่วให้ผสม สารประกอบตะกั่วดิบมีพิษร้ายแรงและละลายปนเปื้อนในอาหารหรือเครื่องดื่มที่มีฤทธิ์เป็นกรด สำหรับภาชนะใส่อาหารให้ใช้เฉพาะสูตรปราศจากตะกั่วที่ผ่านการตรวจสอบและทดสอบการละลายออกของเคลือบที่มีทองแดงเสมอ",
+      "rationale": "Uses 'ด่าง' for alkali (disallowed by th.md Section 2.1 -> 'อัลคาไล'), 'ทินออกไซด์' instead of 'ดีบุกออกไซด์' (Section 2.2), and 'ชะละลาย' instead of 'การละลายออก' (Section 2.7)."
+    }
+  ]
+}
