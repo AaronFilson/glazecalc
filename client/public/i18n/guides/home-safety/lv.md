@@ -155,7 +155,7 @@ Ja mājdzīvnieks, iespējams, ir apēdis vai izdzēris kaut ko no darbnīcas va
 
 ### Krāsns ārpuse sakarst tik stipri, ka var apdegties
 
-Kādā Apvienotās Karalistes skolu riska novērtējumā teikts, ka krāsns ārpuse “var sasniegt 160 °C un, iespējams, vairāk” (apmēram 320 °F), un kādā skolu krāsns ceļvedī minēts, ka metāla stīpas sakarst līdz 460 °F (apmēram 240 °C). Krāsnu ražotājs Skutt iesaka krāsns telpu, ko var aizslēgt, lai tajā nenokļūtu bērni un mājdzīvnieki. Ja telpu nevar aizslēgt, skolu ceļvedis iesaka barjeru, piemēram, krāsns aizsargekrānu.
+Kādā Apvienotās Karalistes skolu riska novērtējumā teikts, ka krāsns ārpuse “var sasniegt 160 °C un, iespējams, vairāk” (apmēram 320 °F), un kādā skolu krāsns ceļvedī minēts, ka metāla stīpas sakarst līdz 460 °F (apmēram 240 °C). Krāšņu ražotājs Skutt iesaka krāsns telpu, ko var aizslēgt, lai tajā nenokļūtu bērni un mājdzīvnieki. Ja telpu nevar aizslēgt, skolu ceļvedis iesaka barjeru, piemēram, krāsns aizsargekrānu.
 
 Mazi bērni un mājdzīvnieki nevar saprast brīdinājuma zīmi. Iesakām apdedzināšanas un atdzišanas laikā turēt viņus aiz aizslēgtām durvīm vai barjeras, bet visiem pārējiem izvietot brīdinājuma zīmi.
 

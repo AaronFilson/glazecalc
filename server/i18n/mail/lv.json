@@ -81,7 +81,7 @@
     "stopped": "Gadījumam, ja vecā parole bija zināma kādam citam, atiestatīšana apturēja arī šo:\n\n",
     "tokens": "- Piekļuves marķieri un pievienotās lietotnes, kas varēja piekļūt Jūsu saglabātajam darbam ({count}). Ja kāds vēl ir vajadzīgs, izveidojiet jaunu marķieri sava konta lapā {page}\n",
     "providers": "- Pierakstīšanās ar {providers}; sasaisti var izveidot atkal sava konta lapā {page}\n",
-    "shareLinks": "- Saites, kas tika izveidotas receptu kopīgošanai. Jaunas varat izveidot pie katras receptes.\n",
+    "shareLinks": "- Saites, kas tika izveidotas recepšu kopīgošanai. Jaunas varat izveidot pie katras receptes.\n",
     "closing": "\nJa to izdarījāt Jūs, nekas cits nav jādara. Ja ne, nekavējoties atiestatiet paroli šeit: {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "SECOND_STEP_UNFINISHED": {

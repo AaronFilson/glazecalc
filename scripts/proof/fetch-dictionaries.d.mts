@@ -1,7 +1,13 @@
 export interface DictionaryEntry {
   tier: '1A' | '1B' | '1C';
   round?: number;
-  hunspell: { source: 'wooorm' | 'libreoffice'; dict: string; affUrl?: string; dicUrl?: string } | null;
+  hunspell: {
+    source: 'wooorm' | 'libreoffice';
+    dict: string;
+    folder?: string;
+    affUrl?: string;
+    dicUrl?: string;
+  } | null;
   languagetool: string | null;
 }
 

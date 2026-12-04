@@ -38,7 +38,7 @@ Neapdedzināti izstrādājumi ir **neapdedzināti izstrādājumi**{{en: greenwar
 
 ### Divas apdedzināšanas
 
-Pirmā, zemākas temperatūras apdedzināšana ir **biskvīta apdedzināšana**{{en: bisque}} (Apvienotajā Karalistē: **biscuit**), parasti konusi 08–04 (visbiežāk 06–04), apmēram {{1728–1945 °F; 942–1063 °C}}. Pēc tās izstrādājumi ir izturīgi, bet poraini. Glazūru uzziņu vietne Digitalfire iesaka porainību parasti vairāk par 15%, lai biskvīts, uzklājot glazūru, izvilktu no tās ūdeni. Zemas temperatūras biskvīts (konusi 08–06) ir porainaks; augstas temperatūras biskvīts (bieži konuss 04) ir izturīgāks, bet glazūru uzņem sliktāk.
+Pirmā, zemākas temperatūras apdedzināšana ir **biskvīta apdedzināšana**{{en: bisque}} (Apvienotajā Karalistē: **biscuit**), parasti konusi 08–04 (visbiežāk 06–04), apmēram {{1728–1945 °F; 942–1063 °C}}. Pēc tās izstrādājumi ir izturīgi, bet poraini. Glazūru uzziņu vietne Digitalfire iesaka porainību parasti vairāk par 15%, lai biskvīts, uzklājot glazūru, izvilktu no tās ūdeni. Zemas temperatūras biskvīts (konusi 08–06) ir poraināks; augstas temperatūras biskvīts (bieži konuss 04) ir izturīgāks, bet glazūru uzņem sliktāk.
 
 Table: Kā biskvīts ietekmē glazēšanu (Digitalfire)
 Label: Kā biskvīts ietekmē glazēšanu

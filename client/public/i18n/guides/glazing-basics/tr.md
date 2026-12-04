@@ -137,7 +137,7 @@ R. T. Stull diyagramı 1912’de yayımladığı testlerden yaptı. Testleri yak
 
 Sizin sırrınız büyük olasılıkla farklıdır. Bor, başka ergiticiler ve daha düşük piramitler bölgeleri kaydırır. 2025’te bir Ceramics Monthly makalesi, boratlarla ergitilmiş ve bol demir içeren 6 numaralı piramit sırrını test etti. Diyagram onu sır çatlaklı, mat ve az pişmiş bölgeye yerleştirdi. Gerçekte sır tamamen erimiş, saten ve çatlaksızdı. Yazarlar, boratlı sırların diyagrama iyi oturmadığını söylüyor. Bu yüzden bölgeleri bir öngörü olarak değil, bir kılavuz olarak kullanın.
 
-**Sır çatlağı** bölgesi, Stull’ün kendi testlerinin, kendi kilinin üzerinde çatladığı yerdir. Sırrınızın çamurunuza nasıl uyduğunu söylemez. Sır çatlağı hem sırrın hem kilin ısıl genleşmesine bağlıdır. Glazecalc’ın genleşme değeri sırları karşılaştırmanıza yardım eder, kararı ise gerçek bir test verir: [Sır-bünye uyumu ve sır kusurları](/guides/glazing-basics#fit-and-defects) bölümündeki buzlu su testi.
+**Sır çatlağı** bölgesi, Stull’un kendi testlerinin, kendi kilinin üzerinde çatladığı yerdir. Sırrınızın çamurunuza nasıl uyduğunu söylemez. Sır çatlağı hem sırrın hem kilin ısıl genleşmesine bağlıdır. Glazecalc’ın genleşme değeri sırları karşılaştırmanıza yardım eder, kararı ise gerçek bir test verir: [Sır-bünye uyumu ve sır kusurları](/guides/glazing-basics#fit-and-defects) bölümündeki buzlu su testi.
 
 **Sınır formüller**{{en: limit formula}} aynı soru için başka bir araçtır: bir piramitte kararlı sırlar için silis, alümina ve ergitici aralıkları. [Gıdaya uygunluk](/guides/glazing-basics#food-safety) bölümü onları ve tek başlarına neden hiçbir şey kanıtlamadıklarını açıklar.
 
