@@ -70,4 +70,4 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** missing-cache (run `npm run proof:dicts -- --language sq` to populate).
+- **Spellcheck:** suspects (run `npm run proof:dicts -- --language sq` to populate).

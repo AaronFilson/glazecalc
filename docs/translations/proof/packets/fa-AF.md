@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Dari (`fa-AF`)
 
-- **Script / Direction:** `rtl` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `rtl` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/fa-AF.md`](../fa-AF.md) (`21` `Native check` hits, `4` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `8` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)

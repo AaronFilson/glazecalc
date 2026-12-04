@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Southern Sotho (`st`)
 
-- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L0
+- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/st.md`](../st.md) (`91` `Native check` hits, `57` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `10` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
@@ -84,4 +84,4 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** missing-cache (run `npm run proof:dicts -- --language st` to populate).
+- **Spellcheck:** not-applicable (run `npm run proof:dicts -- --language st` to populate).

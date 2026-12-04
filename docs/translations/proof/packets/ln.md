@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Lingala (`ln`)
 
-- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/ln.md`](../ln.md) (`95` `Native check` hits, `3` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `14` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)

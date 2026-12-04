@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Armenian (`hy`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L0
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/hy.md`](../hy.md) (`133` `Native check` hits, `113` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `6` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
@@ -85,4 +85,4 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language hy` to populate).
+- **Spellcheck:** clean (run `npm run proof:dicts -- --language hy` to populate).

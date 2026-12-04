@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T22:52:39.192Z",
-  "commit": "49de8d0f",
+  "generatedAt": "2026-12-04T02:41:16.438Z",
+  "commit": "4d524fda",
   "languages": {
     "bg": {
       "code": "bg",
@@ -12,15 +12,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 284,
         "unknownFrequent": 1051,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -30,7 +30,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -49,15 +49,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 310,
         "unknownFrequent": 517,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -67,7 +67,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -86,15 +86,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 329,
         "unknownFrequent": 1547,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -104,7 +104,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -123,15 +123,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 391,
         "unknownFrequent": 2079,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -141,7 +141,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -160,15 +160,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 174,
         "unknownFrequent": 988,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -178,7 +178,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -197,15 +197,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 295,
         "unknownFrequent": 637,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -215,7 +215,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -234,15 +234,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 607,
-        "unknownFrequent": 3468,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 2772,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -252,34 +252,34 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
         "noSourceOpen": 38
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "fi": {
       "code": "fi",
       "english": "Finnish",
       "plainNotice": false,
-      "spellcheckTier": "1B",
+      "spellcheckTier": "1C",
       "tier0": {
         "status": "pass",
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
+        "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -289,14 +289,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
         "noSourceOpen": 7
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "fr": {
       "code": "fr",
@@ -308,15 +308,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 187,
         "unknownFrequent": 373,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -326,7 +326,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -345,15 +345,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 350,
         "unknownFrequent": 813,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -363,7 +363,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -382,15 +382,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 471,
         "unknownFrequent": 743,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -400,7 +400,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -419,15 +419,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 815,
-        "unknownFrequent": 2189,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 1873,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -437,14 +437,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
         "noSourceOpen": 26
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "it": {
       "code": "it",
@@ -456,15 +456,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 262,
         "unknownFrequent": 515,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -474,7 +474,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -493,15 +493,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 383,
         "unknownFrequent": 807,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -511,7 +511,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -530,15 +530,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 1411,
-        "unknownFrequent": 1107,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 825,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -548,34 +548,34 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
         "noSourceOpen": 22
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "mt": {
       "code": "mt",
       "english": "Maltese",
       "plainNotice": true,
-      "spellcheckTier": "1B",
+      "spellcheckTier": "1C",
       "tier0": {
         "status": "pass",
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
+        "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -585,14 +585,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
         "noSourceOpen": 102
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "nl": {
       "code": "nl",
@@ -604,15 +604,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 300,
         "unknownFrequent": 1516,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -622,7 +622,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -641,15 +641,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 270,
         "unknownFrequent": 454,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -659,7 +659,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -678,15 +678,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 336,
         "unknownFrequent": 614,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -696,7 +696,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -715,15 +715,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 277,
         "unknownFrequent": 466,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -733,7 +733,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -752,15 +752,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 465,
         "unknownFrequent": 766,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -770,7 +770,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -789,15 +789,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 413,
         "unknownFrequent": 718,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -807,7 +807,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -826,15 +826,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 362,
         "unknownFrequent": 1582,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -844,7 +844,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -863,15 +863,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -881,7 +881,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 17,
@@ -900,15 +900,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 619,
-        "unknownFrequent": 1074,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 911,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -918,14 +918,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 16,
         "noSourceOpen": 36
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "zh-Hant": {
       "code": "zh-Hant",
@@ -937,15 +937,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -955,7 +955,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 30,
@@ -974,15 +974,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 646,
-        "unknownFrequent": 2158,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 1866,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -992,14 +992,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 23,
         "noSourceOpen": 44
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "zh-Hans": {
       "code": "zh-Hans",
@@ -1011,15 +1011,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1029,7 +1029,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 15,
@@ -1048,15 +1048,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 529,
+        "unknownFrequent": 1192,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1066,7 +1066,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 19,
@@ -1085,15 +1085,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 112,
         "unknownFrequent": 773,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1103,7 +1103,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 33,
@@ -1122,15 +1122,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1140,7 +1140,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 30,
@@ -1153,21 +1153,21 @@
       "code": "fil",
       "english": "Filipino",
       "plainNotice": false,
-      "spellcheckTier": "1A",
+      "spellcheckTier": "1C",
       "tier0": {
         "status": "pass",
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
+        "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1177,14 +1177,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 12,
         "noSourceOpen": 252
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "ar": {
       "code": "ar",
@@ -1196,15 +1196,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 2705,
+        "unknownFrequent": 3479,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1214,7 +1214,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 33,
@@ -1233,15 +1233,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 221,
+        "unknownFrequent": 1033,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1251,7 +1251,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 50,
@@ -1270,15 +1270,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1288,7 +1288,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 36,
@@ -1307,15 +1307,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 1004,
+        "unknownFrequent": 2124,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1325,7 +1325,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 26,
@@ -1344,15 +1344,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1362,7 +1362,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 68,
@@ -1381,15 +1381,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 872,
+        "unknownFrequent": 3907,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1399,7 +1399,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 63,
@@ -1418,15 +1418,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 415,
+        "unknownFrequent": 9224,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1436,7 +1436,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 62,
@@ -1455,15 +1455,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 790,
+        "unknownFrequent": 6169,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1473,7 +1473,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 71,
@@ -1492,15 +1492,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 1101,
+        "unknownFrequent": 3365,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1510,7 +1510,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 60,
@@ -1523,21 +1523,21 @@
       "code": "ml",
       "english": "Malayalam",
       "plainNotice": false,
-      "spellcheckTier": "1B",
+      "spellcheckTier": "1C",
       "tier0": {
         "status": "pass",
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
+        "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1547,14 +1547,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 71,
         "noSourceOpen": 147
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "pa": {
       "code": "pa",
@@ -1566,15 +1566,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1584,7 +1584,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 83,
@@ -1603,15 +1603,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1621,7 +1621,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 61,
@@ -1640,15 +1640,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 846,
         "unknownFrequent": 2462,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1658,7 +1658,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 67,
@@ -1677,15 +1677,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 810,
+        "unknownFrequent": 2089,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1695,7 +1695,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 53,
@@ -1714,15 +1714,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1732,14 +1732,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 3,
         "noSourceOpen": 17
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 146,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "pa-Arab": {
       "code": "pa-Arab",
@@ -1751,15 +1758,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1769,7 +1776,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 224,
@@ -1795,15 +1802,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1813,7 +1820,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 296,
@@ -1839,15 +1846,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1857,14 +1864,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 91,
         "noSourceOpen": 217
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 129,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "rw": {
       "code": "rw",
@@ -1876,15 +1890,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
-        "probableTypos": 847,
-        "unknownFrequent": 9391,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 837,
+        "unknownFrequent": 9255,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1894,13 +1908,20 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 2,
         "noSourceOpen": 275
       },
-      "tier3": {},
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 107,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
       "maturity": "L0"
     },
     "sn": {
@@ -1913,15 +1934,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1931,14 +1952,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 101,
         "noSourceOpen": 211
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 114,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "pt-BR": {
       "code": "pt-BR",
@@ -1950,15 +1978,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 240,
         "unknownFrequent": 459,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -1968,7 +1996,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 51,
@@ -1987,15 +2015,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 284,
         "unknownFrequent": 635,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2005,7 +2033,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 36,
@@ -2024,15 +2052,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2042,14 +2070,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 43,
         "noSourceOpen": 1
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 70,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "am": {
       "code": "am",
@@ -2061,15 +2096,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2079,14 +2114,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 10,
         "noSourceOpen": 0
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 47,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "af": {
       "code": "af",
@@ -2098,15 +2140,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 439,
+        "unknownFrequent": 2105,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2116,7 +2158,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 33,
@@ -2135,15 +2177,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2153,7 +2195,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 40,
@@ -2172,15 +2214,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2190,7 +2232,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 35,
@@ -2203,21 +2245,21 @@
       "code": "zu",
       "english": "Zulu",
       "plainNotice": true,
-      "spellcheckTier": "1B",
+      "spellcheckTier": "1C",
       "tier0": {
         "status": "pass",
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
+        "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2227,14 +2269,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 32,
         "noSourceOpen": 1
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "ig": {
       "code": "ig",
@@ -2246,15 +2288,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2264,7 +2306,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 41,
@@ -2283,15 +2325,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2301,7 +2343,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 34,
@@ -2320,15 +2362,15 @@
         "problems": 0,
         "mailTranslated": 4,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2338,7 +2380,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 25,
@@ -2351,21 +2393,21 @@
       "code": "xh",
       "english": "Xhosa",
       "plainNotice": true,
-      "spellcheckTier": "1B",
+      "spellcheckTier": "1C",
       "tier0": {
         "status": "pass",
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
+        "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2375,14 +2417,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 20,
         "noSourceOpen": 1
       },
-      "tier3": {},
-      "maturity": "L0"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 102,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "uk": {
       "code": "uk",
@@ -2394,15 +2443,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 173,
         "unknownFrequent": 281,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2412,7 +2461,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 108,
@@ -2431,15 +2480,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 409,
-        "unknownFrequent": 930,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 766,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2449,14 +2498,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 104,
         "noSourceOpen": 92
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "hy": {
       "code": "hy",
@@ -2468,15 +2517,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 1164,
-        "unknownFrequent": 2259,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 1558,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2486,7 +2535,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 133,
@@ -2500,7 +2549,7 @@
         "model": "gemini-4-neon-xhigh",
         "lastAuditedAt": "2026-12-03"
       },
-      "maturity": "L0"
+      "maturity": "L3"
     },
     "ku": {
       "code": "ku",
@@ -2512,15 +2561,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2530,7 +2579,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 209,
@@ -2556,15 +2605,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2574,7 +2623,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 222,
@@ -2600,15 +2649,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 258,
         "unknownFrequent": 394,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2618,7 +2667,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 29,
@@ -2637,15 +2686,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "suspects",
         "dictionaryCached": true,
         "probableTypos": 226,
         "unknownFrequent": 952,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2655,7 +2704,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 93,
@@ -2674,15 +2723,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 344,
-        "unknownFrequent": 1346,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 1082,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2692,14 +2741,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 13,
         "noSourceOpen": 2
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "fa-AF": {
       "code": "fa-AF",
@@ -2711,15 +2760,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2729,14 +2778,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 21,
         "noSourceOpen": 4
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "ps": {
       "code": "ps",
@@ -2748,15 +2804,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2766,14 +2822,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 41,
         "noSourceOpen": 41
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "tg": {
       "code": "tg",
@@ -2785,15 +2848,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2803,7 +2866,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 116,
@@ -2829,15 +2892,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2847,7 +2910,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 134,
@@ -2873,15 +2936,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2891,7 +2954,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 120,
@@ -2917,15 +2980,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -2935,7 +2998,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
@@ -2961,15 +3024,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -2979,7 +3042,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 60,
@@ -3005,15 +3068,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3023,7 +3086,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 63,
@@ -3049,32 +3112,39 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
-        "status": "warnings",
+        "status": "clean",
         "englishLeaks": 0,
         "falseFriends": 0,
         "negationWarnings": 0,
         "contamination": 0,
-        "lengthWarnings": 1,
+        "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 66,
         "noSourceOpen": 66
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "ln": {
       "code": "ln",
@@ -3086,15 +3156,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3104,14 +3174,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 95,
         "noSourceOpen": 3
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 14,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "mg": {
       "code": "mg",
@@ -3123,15 +3200,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3141,14 +3218,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 74,
         "noSourceOpen": 27
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 12,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "sr": {
       "code": "sr",
@@ -3160,15 +3244,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 712,
-        "unknownFrequent": 1377,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 1137,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3178,14 +3262,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 0,
         "noSourceOpen": 0
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "sr-Latn": {
       "code": "sr-Latn",
@@ -3197,15 +3281,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "suspects",
+        "status": "clean",
         "dictionaryCached": true,
-        "probableTypos": 866,
-        "unknownFrequent": 1157,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "probableTypos": 0,
+        "unknownFrequent": 912,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3215,14 +3299,14 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 1,
         "noSourceOpen": 2
       },
       "tier3": {},
-      "maturity": "L0"
+      "maturity": "L2"
     },
     "sq": {
       "code": "sq",
@@ -3234,15 +3318,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
-        "dictionaryCached": false,
-        "probableTypos": 0,
-        "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "status": "suspects",
+        "dictionaryCached": true,
+        "probableTypos": 429,
+        "unknownFrequent": 854,
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3252,13 +3336,20 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 42,
         "noSourceOpen": 51
       },
-      "tier3": {},
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 9,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
       "maturity": "L0"
     },
     "ht": {
@@ -3271,15 +3362,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3289,14 +3380,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 91,
         "noSourceOpen": 53
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 11,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "ff": {
       "code": "ff",
@@ -3308,15 +3406,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3326,14 +3424,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 95,
         "noSourceOpen": 3
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 15,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "wo": {
       "code": "wo",
@@ -3345,15 +3450,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3363,14 +3468,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 91,
         "noSourceOpen": 52
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 21,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "bm": {
       "code": "bm",
@@ -3382,15 +3494,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3400,14 +3512,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 67,
         "noSourceOpen": 68
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 16,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "ak": {
       "code": "ak",
@@ -3419,15 +3538,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3437,14 +3556,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 93,
         "noSourceOpen": 3
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 12,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "ti": {
       "code": "ti",
@@ -3456,15 +3582,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3474,14 +3600,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 64,
         "noSourceOpen": 40
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 18,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "lg": {
       "code": "lg",
@@ -3493,15 +3626,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "warnings",
@@ -3511,7 +3644,7 @@
         "contamination": 0,
         "lengthWarnings": 1,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 119,
@@ -3531,21 +3664,21 @@
       "code": "st",
       "english": "Southern Sotho",
       "plainNotice": true,
-      "spellcheckTier": "1B",
+      "spellcheckTier": "1C",
       "tier0": {
         "status": "pass",
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
-        "status": "missing-cache",
+        "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3555,14 +3688,21 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 91,
         "noSourceOpen": 57
       },
-      "tier3": {},
-      "maturity": "L0"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 10,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "ki": {
       "code": "ki",
@@ -3574,15 +3714,15 @@
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier1": {
         "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:11:54.302Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier2": {
         "status": "clean",
@@ -3592,34 +3732,41 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T19:27:28.801Z"
+        "lastRun": "2026-12-04T02:27:47.046Z"
       },
       "tier4": {
         "nativeCheckOpen": 73,
         "noSourceOpen": 60
       },
-      "tier3": {},
-      "maturity": "L2"
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 17,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
     },
     "ms": {
       "code": "ms",
       "english": "Malay",
       "plainNotice": false,
-      "spellcheckTier": "1B",
+      "spellcheckTier": "1C",
       "tier0": {
         "status": "pass",
         "problems": 0,
         "mailTranslated": 59,
         "mailTotal": 59,
-        "lastCommit": "fba2f46e",
-        "lastRun": "2026-12-03T18:21:10.681Z"
+        "lastCommit": "4d524fda",
+        "lastRun": "2026-12-04T02:41:16.438Z"
       },
       "tier1": {
-        "status": "missing-cache",
+        "status": "not-applicable",
         "dictionaryCached": false,
         "probableTypos": 0,
         "unknownFrequent": 0,
-        "lastRun": "2026-12-03T18:21:10.681Z"
+        "lastRun": "2026-12-04T02:41:16.438Z"
       },
       "tier2": {
         "status": "clean",
@@ -3629,7 +3776,7 @@
         "contamination": 0,
         "lengthWarnings": 0,
         "famousFigureWarnings": 0,
-        "lastRun": "2026-12-03T22:52:39.192Z"
+        "lastRun": "2026-12-04T02:41:16.438Z"
       },
       "tier3": {
         "status": "audited",
@@ -3643,7 +3790,7 @@
         "nativeCheckOpen": 84,
         "noSourceOpen": 49
       },
-      "maturity": "L0"
+      "maturity": "L3"
     }
   }
 }

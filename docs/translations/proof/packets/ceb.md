@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Cebuano (`ceb`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/ceb.md`](../ceb.md) (`91` `Native check` hits, `217` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `129` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
