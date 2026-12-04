@@ -46,7 +46,7 @@
     "presetCone6": "오튼 콘 6 투명유",
     "presetCone6Title": "오튼 콘 6 투명유",
     "presetCone6Caption": "붕소 융제를 쓴 오튼 콘 6 투명 석기 유약이며, 중량부로 나타냅니다.",
-    "partsOf": "{name}의 부",
+    "partsOf": "{name} 중량부",
     "pasteRecipe": "레시피 붙여넣기",
     "resetExample": "양 초기화"
   },

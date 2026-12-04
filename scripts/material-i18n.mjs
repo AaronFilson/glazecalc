@@ -163,8 +163,25 @@ function filesFor(keys, extrasForLang = null) {
 /** Each language's materials file, by its name ('de.json'). */
 export const materialFiles = () => {
   const namesByLang = materialNames();
+  const famousBySlug = famousGlazesByMaterial();
   const materials = standardMaterials();
-  return filesFor(materialKeys(), (language) => extraMaterialEntries(language, { namesByLang, materials }));
+  return filesFor(materialKeys(), (language) =>
+    extraMaterialEntries(language, { namesByLang, famousBySlug, materials })
+  );
+};
+
+/** Each language's lightweight material-names file ('de.json') for the /materials index page. */
+export const materialNameFiles = () => {
+  const namesByLang = materialNames();
+  const materials = standardMaterials();
+  const out = {};
+  for (const name of readdirSync(RECORDS)
+    .filter((file) => file.endsWith('.json') && file !== 'en.json')
+    .sort()) {
+    const language = name.slice(0, -'.json'.length);
+    out[name] = JSON.stringify(extraMaterialEntries(language, { namesByLang, materials }));
+  }
+  return out;
 };
 
 /** Each language's cone notes file, by its name ('de.json'). */
@@ -186,6 +203,11 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     const dir = path.join(OUT, 'materials', language);
     mkdirSync(dir, { recursive: true });
     for (const [slug, text] of Object.entries(files)) writeFileSync(path.join(dir, slug + '.json'), text + '\n');
+  }
+  const namesDir = path.join(OUT, 'materials', 'names');
+  mkdirSync(namesDir, { recursive: true });
+  for (const [name, text] of Object.entries(materialNameFiles())) {
+    writeFileSync(path.join(namesDir, name), text + '\n');
   }
   console.log(`Wrote the standard materials' and the cone charts' words for ${count} languages.`);
 }

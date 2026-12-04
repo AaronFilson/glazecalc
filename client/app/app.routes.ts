@@ -16,6 +16,7 @@ import {
   knownMaterial,
   materialDescriptionKey,
   materialDescriptionSummaryResolver,
+  materialListWords,
   materialOf,
   materialTitleParams,
   materialWords
@@ -148,7 +149,7 @@ export const routes: Routes = [
     title: marker('titles.materials'),
     data: { description: marker('meta.materials') },
     providers: [provideTranslocoScope('reference')],
-    resolve: { messages: scopeTranslations },
+    resolve: { messages: scopeTranslations, names: materialListWords },
     loadComponent: () => import('./pages/materials/materials-page').then((m) => m.MaterialsPage)
   },
   {

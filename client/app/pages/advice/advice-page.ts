@@ -57,7 +57,7 @@ import { STANDARD_ADVICE } from './standard-advice';
     <section class="tech-info">
       <div class="advice-head-row">
         <h2 class="mb-0">{{ t('site.advice.generalHeading') }}</h2>
-        <div>
+        <div class="no-print">
           <label class="visually-hidden" for="advice-filter">{{ t('site.advice.filterLabel') }}</label>
           <input
             id="advice-filter"

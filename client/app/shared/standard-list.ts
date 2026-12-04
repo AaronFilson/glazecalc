@@ -98,6 +98,9 @@ const FIRST_SHOWN = 25;
         </div>
       }
     </div>
+    @if (managingShelf() && shelf.problem()) {
+      <p class="text-danger small" role="alert">{{ shelf.problem() }}</p>
+    }
     <!-- The table scrolls on its own on a narrow screen, so the page does not. -->
     <div class="standard-table-scroll" tabindex="0" role="region" [attr.aria-labelledby]="id + '-count'">
       <table class="table table-bordered standard-table">
@@ -127,7 +130,10 @@ const FIRST_SHOWN = 25;
                     [attr.aria-pressed]="onShelf(record)"
                     (click)="toggleOnShelf(record)"
                   >
-                    {{ t('shelf.onHand') }}
+                    {{ t('shelf.onHand')
+                    }}<span class="visually-hidden"
+                      >: <bdi>{{ record.name }}</bdi></span
+                    >
                   </button>
                 }
                 <!-- What it is, its formula, what is like it and where the figures come from: on demand. -->
@@ -319,14 +325,17 @@ export class StandardList {
   }
 
   protected onShelf(record: Material | Additive): boolean {
-    return (this.shelf.keys() ?? []).includes(libraryKey(record));
+    const keys = this.shelf.keys() ?? [];
+    return keys.includes(libraryKey(record)) || keys.includes('name:' + record.name);
   }
 
   protected async toggleOnShelf(record: Material | Additive): Promise<void> {
     const current = this.shelf.keys();
     if (current === null) return;
     const key = libraryKey(record);
-    const next = current.includes(key) ? current.filter((k) => k !== key) : [...current, key];
+    const altKey = 'name:' + record.name;
+    const present = current.includes(key) || current.includes(altKey);
+    const next = present ? current.filter((k) => k !== key && k !== altKey) : [...current, key];
     await this.shelf.save(next);
   }
 }

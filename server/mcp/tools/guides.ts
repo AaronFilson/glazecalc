@@ -87,6 +87,9 @@ export const coneCharts = () => ({
   note: 'Cones measure heat work, not temperature alone: the figures are for the heating rate each chart states.'
 });
 
+/** Cached published famous glazes (immutable at runtime) so stateless /mcp requests avoid disk I/O. */
+const PUBLISHED_GLAZES = famousLib.publishedGlazes();
+
 export const registerGuides = (server: McpServer): void => {
   server.registerTool(
     'search_guides',
@@ -243,7 +246,7 @@ export const registerGuides = (server: McpServer): void => {
     })
   );
 
-  const publishedGlazes = famousLib.publishedGlazes();
+  const publishedGlazes = PUBLISHED_GLAZES;
   const proseIn = (prose: FamousGlaze['names'] | undefined, code: string): string | undefined =>
     prose ? prose[code]?.trim() || prose.en : undefined;
   const glazeUrl = (slug: string, code: string) =>

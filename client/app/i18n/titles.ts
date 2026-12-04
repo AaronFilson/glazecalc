@@ -14,19 +14,32 @@ export function truncateDescription(text: string, limit = 160): string {
   if (chars.length <= limit) return text.trim();
   const slice = chars.slice(0, limit - 1).join('');
   // Prefer ending cleanly at sentence or clause punctuation near the end.
-  const clause = /^([\s\S]{80,})[,;，；、।۔]\s*[^\s,;，；、।۔]*$/u.exec(slice);
+  const clause = /^([\s\S]{80,})[,;，；、।۔،؛၊။፣፤።。]\s*[^\s,;，；、।۔،؛၊။፣፤።。]*$/u.exec(slice);
   if (clause) return clause[1]!.trimEnd() + '…';
   const word = /^([\s\S]{80,})\s+\S*$/u.exec(slice);
   if (word) return word[1]!.trimEnd() + '…';
   return slice.trimEnd() + '…';
 }
 
-/** Whether `native` is already equal to or contained inside `name` (ignoring case and surrounding parentheses). */
+const BIDI_MARKS = /[\u2066-\u2069]/g;
+
+function normalizeGlazeText(text: string): string {
+  return text
+    .replace(BIDI_MARKS, '')
+    .replace(/[\u064a\u0649]/g, '\u06cc')
+    .replace(/\u0643/g, '\u06a9')
+    .trim()
+    .toLowerCase();
+}
+
+/** Whether `native` is already equal to or contained inside `name` (ignoring case, Bidi marks, and parentheticals). */
 export function isNativeRedundant(name: string, native: string): boolean {
-  const cleanName = name.trim().toLowerCase();
-  const cleanNative = native.trim().toLowerCase();
+  const cleanName = normalizeGlazeText(name);
+  const cleanNative = normalizeGlazeText(native);
   if (!cleanNative) return true;
-  return cleanName === cleanNative || cleanName.includes(cleanNative);
+  if (cleanName === cleanNative || cleanName.includes(cleanNative)) return true;
+  const baseNative = cleanNative.replace(/\s*[(（][^()（）]+[)）]\s*$/u, '').trim();
+  return Boolean(baseNative && (cleanName === baseNative || cleanName.includes(baseNative)));
 }
 
 /** Strips a long trailing parenthetical subtitle from `name` for `<title>` so titles stay concise (< 60 chars). */
@@ -41,19 +54,25 @@ export function shortTitleName(name: string, maxChars = 40): string {
  * Checks whether `name` already carries the glaze word from `affix` (e.g. "Glaze", "釉", "釉薬", "Glasur",
  * "Esmalte", "Émail", "ग्लेज़") so `titles.famousGlaze` / `meta.famousGlaze` never stutters "Glaze glaze" or "釉釉".
  */
+const KNOWN_GLAZE_TERMS =
+  /(?:glaze|glasur|glasyr|glazuur|glazur|glazūr|glazură|глазур|полив|szkliw|llustër|lluster|\b(?:émail|émaux|glaçure|esmalte|vidriado|vidrado|vernís|smalto|sır|sırı)\b|זיגוג|طلاء\s+زجاجي|لعاب|گلیز|釉|유약)/iu;
+
 function hasGlazeWord(name: string, affix: string): boolean {
+  const rawName = name.replace(BIDI_MARKS, '');
+  if (KNOWN_GLAZE_TERMS.test(normalizeGlazeText(rawName))) return true;
   const cleaned = affix
-    .replace(/^(?:の|de\s+|d['’]|of\s+)/iu, '')
-    .replace(/[\s:：,，()（）-]+/gu, ' ')
+    .replace(BIDI_MARKS, '')
+    .replace(/["'«»“”„]+/gu, '')
+    .replace(/^(?:の|de\s+l['’]|de\s+la\s+|de\s+|d['’]|l['’]|of\s+|د\s+|የ|i-|il-)/iu, '')
+    .replace(/[\s:：。․፥,，()（）-]+/gu, ' ')
     .trim();
   if (!cleaned) return false;
-  const lowerName = name.toLowerCase();
-  const lowerAffix = cleaned.toLowerCase();
-  if (lowerName.includes(lowerAffix)) return true;
-  // Japanese "の釉薬" when the glaze name already ends in "釉" (e.g. "アバビ玄武岩釉").
-  if (cleaned.startsWith('釉') && name.includes('釉')) return true;
+  const lowerName = normalizeGlazeText(rawName);
+  const lowerAffix = normalizeGlazeText(cleaned);
+  const isCjk = /[\u3040-\u9fff\uac00-\ud7af]/u.test(lowerAffix);
+  if (([...lowerAffix].length >= 3 || isCjk) && lowerName.includes(lowerAffix)) return true;
   const firstWord = lowerAffix.split(/\s+/)[0];
-  return Boolean(firstWord && firstWord.length >= 3 && lowerName.includes(firstWord));
+  return Boolean(firstWord && [...firstWord].length >= 3 && lowerName.includes(firstWord));
 }
 
 /**
@@ -87,7 +106,7 @@ export function cleanFamousDescription(
     out = out.replace(new RegExp(`\\s*[(（]\\s*${NATIVE_SENTINEL}\\s*[)）]`, 'gu'), '');
   }
   // Strip a duplicate glaze word immediately before or after `{name}` (and optional `({native})`).
-  const colonIdx = out.search(/[:：]/u);
+  const colonIdx = out.search(/[:：。․፥]/u);
   if (colonIdx > 0) {
     const head = out.slice(0, colonIdx);
     const rest = out.slice(colonIdx);
@@ -119,21 +138,22 @@ export function withDescriptionSummary(base: string, summary: string, name?: str
     .split(', ')
     .map((part) => part.trim())
     .filter(Boolean);
-  const at = name ? base.indexOf(name) : -1;
-  const useDash = at >= 0 && name!.trimEnd().endsWith(')');
+  const cleanName = name?.replace(BIDI_MARKS, '');
+  const at = cleanName ? base.indexOf(cleanName) : -1;
+  const insertAt =
+    at >= 0 ? (base[at + cleanName!.length] === '\u2069' ? at + cleanName!.length + 1 : at + cleanName!.length) : -1;
+  const useDash = at >= 0 && cleanName!.trimEnd().endsWith(')');
   for (let count = parts.length; count >= 1; count--) {
     const candidate = parts.slice(0, count).join(', ');
     const insert = useDash ? ` — ${candidate}` : ` (${candidate})`;
-    const combined =
-      at >= 0 ? base.slice(0, at + name!.length) + insert + base.slice(at + name!.length) : base + insert;
+    const combined = insertAt >= 0 ? base.slice(0, insertAt) + insert + base.slice(insertAt) : base + insert;
     if ([...combined].length <= limit) return combined;
   }
   // Compact single-oxide fallback for verbose locales where full spacing slightly exceeds `limit`.
   if (parts[0]) {
     const compact = parts[0].replace(/\s+/g, '');
     const insert = useDash ? ` — ${compact}` : ` (${compact})`;
-    const combined =
-      at >= 0 ? base.slice(0, at + name!.length) + insert + base.slice(at + name!.length) : base + insert;
+    const combined = insertAt >= 0 ? base.slice(0, insertAt) + insert + base.slice(insertAt) : base + insert;
     if ([...combined].length <= limit) return combined;
   }
   return base;

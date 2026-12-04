@@ -93,8 +93,13 @@ describe('LandingPage', () => {
     await settle(fixture);
     expect((root.querySelectorAll<HTMLInputElement>('.example-amount')[0] as HTMLInputElement).value).toBe('20');
 
-    // Zero all amounts to exercise empty inputs branch, then reset back.
-    for (const input of root.querySelectorAll<HTMLInputElement>('.example-amount')) {
+    // Blank and invalid amounts keep empty box text without snapping to 0, then reset back.
+    const allInputs = [...root.querySelectorAll<HTMLInputElement>('.example-amount')];
+    allInputs[0]!.value = '';
+    allInputs[0]!.dispatchEvent(new Event('input'));
+    await settle(fixture);
+    expect(allInputs[0]!.value).toBe('');
+    for (const input of allInputs.slice(1)) {
       input.value = 'abc';
       input.dispatchEvent(new Event('input'));
     }

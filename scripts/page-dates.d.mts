@@ -10,11 +10,17 @@ export function newestOf(sources: string[], dates: Map<string, string>): string 
 export function blameKeyDates(porcelain: string): Map<string, string>;
 /** Parses `git blame HEAD --line-porcelain` output for materials.ndjson into `/materials/<slug>` dates. */
 export function blameMaterialDates(porcelain: string): Map<string, string>;
+/** Parses `git blame HEAD --line-porcelain` output for `data/material-names.json` into `<code>:/materials/<slug>` dates. */
+export function blameMaterialNameDates(porcelain: string): Map<string, string>;
 /** Every page's date, keyed as lib/page-dates.js keeps them (de/guides/firing). */
 export function allPageDates(
   dates: Map<string, string>,
   headDates?: Map<string, string>,
-  extra?: { materialDates?: Map<string, string>; firstDates?: Map<string, string> }
+  extra?: {
+    materialDates?: Map<string, string>;
+    materialNameDates?: Map<string, string>;
+    firstDates?: Map<string, string>;
+  }
 ): Record<string, string>;
 /** The libraries, git submodules (.gitmodules). */
 export const SUBMODULES: readonly string[];

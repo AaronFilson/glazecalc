@@ -417,7 +417,7 @@
   </ng-template>
   <ng-template #materialsPart>
     @if (!lines().length && !additiveLines().length) {
-      <div class="recipe-starters">
+      <div class="recipe-starters no-print">
         <span class="small muted">{{ t('recipe.page.quickStart') }}</span>
         <button type="button" class="btn btn-light border btn-sm" (click)="loadStarter('leach')">
           {{ t('site.landing.presetLeach') }}

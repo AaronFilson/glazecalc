@@ -36,6 +36,7 @@ import {
   GIT_PATHS,
   allPageDates,
   blameKeyDates,
+  blameMaterialNameDates,
   newestDates,
   newestOf,
   submoduleLog
@@ -298,6 +299,16 @@ describe('pages in each language', () => {
         english,
         english
       ]);
+      const localized = WITH_IMAGE.replace('</head>', '<meta property="og:image:alt" content="German alt" /></head>');
+      const replaced = pageHtml(
+        localized,
+        '/de/guides/learn-with-john-britt',
+        SITE,
+        { imageAlt: 'German alt', englishImageAlt: 'English alt' },
+        ['en', 'de'],
+        true
+      );
+      expect(/property="og:image:alt"\s+content="([^"]*)"/.exec(replaced)?.[1]).to.equal('English alt');
     });
 
     it('keeps one twitter:card', () => {
@@ -743,6 +754,30 @@ describe('pages in each language', () => {
     expect(moved.get('lib/catalog/cones.ts')).to.equal('2026-11-05');
     expect(moved.has('data/materials.ndjson')).to.equal(false);
     expect(moved.has('lib/core/cones/charts.ts')).to.equal(false);
+
+    const namePorcelain = [
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 1 1 1',
+      'committer-time 1790899200',
+      'committer-tz +0000',
+      '\t  "de": {',
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 2 2 1',
+      'committer-time 1790899200',
+      'committer-tz +0000',
+      '\t    "Silica": {',
+      'cccccccccccccccccccccccccccccccccccccccc 3 3 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t      "name": "Quarzmehl"',
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 4 4 1',
+      'committer-time 1790899200',
+      'committer-tz +0000',
+      '\t    }',
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 5 5 1',
+      'committer-time 1790899200',
+      'committer-tz +0000',
+      '\t  }'
+    ].join('\n');
+    expect(blameMaterialNameDates(namePorcelain).get('de:/materials/silica')).to.equal('2026-12-01');
   });
 
   it("dates a library's files by the commit that moved its submodule's pointer, and none by its first", () => {
@@ -1170,7 +1205,8 @@ describe('pages in each language', () => {
     for (const [from, to] of [
       ['/guides/', '/guides'],
       ['/de/guides/firing/?x=1', '/de/guides/firing?x=1'],
-      ['/recipe//', '/recipe']
+      ['/recipe//', '/recipe'],
+      ['/en/cones/', '/cones']
     ]) {
       const res = await redirectOf(from!);
       expect(res.status, from).to.equal(301);

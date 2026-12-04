@@ -148,6 +148,10 @@ test.describe('structured data', () => {
     // Another language's home page is a subdirectory, which Google does not read for the name.
     await page.goto('/de/');
     await expect.poll(async () => (await jsonLd(page)).map((block) => block['@type'])).toEqual(['WebApplication']);
+
+    // Localized /de/materials renders localized material labels ("Quarzmehl (Silica)") in production builds.
+    await page.goto('/de/materials');
+    await expect(page.getByRole('link', { name: 'Quarzmehl (Silica)' })).toBeVisible();
   });
 
   test('a guide says what it is, in its language, and the block is data, not a script', async ({ page }) => {

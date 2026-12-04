@@ -118,7 +118,9 @@ export class GuideView implements InlineContext {
   /** What search engines read about the guide (shared/structured-data.ts). */
   protected readonly structured = computed(() => {
     const { title, lead, language } = this.guide();
-    const address = pageAddress(this.language, this.pathname);
+    const cleanPath = pagePath(this.pathname).replace(/\/+$/, '');
+    const canonicalLang = cleanPath === '/guides/learn-with-john-britt' ? 'en' : this.language;
+    const address = pageAddress(canonicalLang, cleanPath);
     return article(
       title,
       lead,

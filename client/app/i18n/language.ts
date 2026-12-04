@@ -1,7 +1,7 @@
 import { InjectionToken } from '@angular/core';
 import { LANGUAGES, LIVE_LANGUAGES, languagePrefix, languageOfPath, pagePath } from '../../../lib/regions/languages';
 
-export { languageOfPath };
+export { languageOfPath, pagePath };
 
 /** The language of this page, fixed for its life (i18n/provide-i18n.ts); English in tests. */
 export const PAGE_LANGUAGE = new InjectionToken<string>('PAGE_LANGUAGE', { providedIn: 'root', factory: () => 'en' });

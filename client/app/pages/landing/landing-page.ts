@@ -148,7 +148,9 @@ export class LandingPage {
   protected readonly presets = PRESETS;
   protected readonly presetId = signal<ExamplePresetId>('leach');
   protected readonly activePreset = computed(() => PRESETS.find((p) => p.id === this.presetId()) ?? PRESETS[0]);
-  protected readonly lines = signal(EXAMPLE_RECIPE.map((line) => ({ ...line })));
+  protected readonly lines = signal<Array<{ material: string; amount: number; text?: string }>>(
+    EXAMPLE_RECIPE.map((line) => ({ ...line }))
+  );
   protected readonly examplePaths = EXAMPLE_MATERIAL_PATHS;
   protected readonly features = FEATURES;
   protected readonly withoutBrand = withoutBrand;
@@ -186,9 +188,11 @@ export class LandingPage {
   }
 
   protected setAmount(index: number, raw: string): void {
-    const num = Number(raw);
+    const trimmed = raw.trim();
+    const num = trimmed === '' ? 0 : Number(trimmed);
     const amount = Number.isFinite(num) && num >= 0 ? Math.min(num, 1000) : 0;
-    this.lines.update((list) => list.map((line, i) => (i === index ? { ...line, amount } : line)));
+    const text = trimmed === '' ? '' : String(amount);
+    this.lines.update((list) => list.map((line, i) => (i === index ? { ...line, amount, text } : line)));
   }
 
   /** Starts a trial (no email or password) and opens the calculator. */

@@ -159,8 +159,7 @@ export class GuidesPage {
           itemListElement: this.guides.map((guide, idx) => ({
             '@type': 'ListItem',
             position: idx + 1,
-            name: translate(guide.title),
-            url: `${SITE}${prefix}${guide.path}`
+            url: `${SITE}${guide.path === '/guides/learn-with-john-britt' ? '' : prefix}${guide.path}`
           }))
         }
       }

@@ -400,7 +400,7 @@
     "saveFailed": "가진 원료를 저장하지 못했습니다. 다시 시도하세요.",
     "onHand": "가진 원료",
     "manageOnHand": "가진 원료 표시",
-    "savePool": "내 가진 원료로 저장",
+    "savePool": "가진 원료로 저장",
     "saved": "가진 원료에 저장했습니다."
   },
   "notice": {

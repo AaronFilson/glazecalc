@@ -310,7 +310,14 @@ describe('SharedPage', () => {
     const auth = TestBed.inject(AuthService);
     const pending = TestBed.inject(PendingRecipeService);
 
-    const { fixture, root } = await open('#' + SECRET, (req) => req.flush(SHARED));
+    const { fixture, root } = await open('#' + SECRET, (req) =>
+      req.flush({
+        ...SHARED,
+        notes: ['None.'],
+        foodSurface: true,
+        firedAt: { scale: 'orton', low: '6' }
+      })
+    );
     // Batch weight scaler.
     const batchInput = root.querySelector('#shared-batch-grams') as HTMLInputElement;
     batchInput.value = '500';
@@ -331,7 +338,12 @@ describe('SharedPage', () => {
       .expectOne({ method: 'POST', url: API + '/guest' })
       .flush({ guest: true, name: 'calm kilns', expiresAt: '2099-01-01T00:00:00.000Z' });
     await settle(fixture);
-    expect(pending.take()?.title).toBe('Class clear');
+    const handed = pending.take();
+    expect(handed?.title).toBe('Class clear');
+    // Literal "None." notes from saved recipes are stripped to '' when opening in the calculator.
+    expect(handed?.notes).toBe('');
+    expect(handed?.foodSurface).toBe(true);
+    expect(handed?.firedAt?.low).toBe('6');
     expect(pending.takeAction()).toBeNull();
     expect(navigate).toHaveBeenCalledWith('/recipe');
 
@@ -358,9 +370,9 @@ describe('SharedPage', () => {
 
     saveBtn().click();
     await new Promise((r) => setTimeout(r, 0));
-    httpMock()
-      .expectOne({ method: 'POST', url: API + '/recipe/create' })
-      .flush({ _id: 'saved-1', title: 'Class clear', materials: [] });
+    const createReq = httpMock().expectOne({ method: 'POST', url: API + '/recipe/create' });
+    expect(createReq.request.body.notes).toBe('None.');
+    createReq.flush({ _id: 'saved-1', title: 'Class clear', materials: [] });
     await settle(fixture);
     expect(text(fixture, '.server-msg')).toContain('Saved to your recipes.');
   });

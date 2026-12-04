@@ -21,7 +21,7 @@ import express from 'express';
 import * as email from '../lib/email.ts';
 import * as emailLinks from '../lib/email_links.ts';
 import { names } from '../lib/guest_names.ts';
-import { sweepExpiredGuests } from '../lib/guest_sweeper.ts';
+import { sweepExpiredGuestsOnDemand } from '../lib/guest_sweeper.ts';
 import jwtAuth, { userOf } from '../lib/jwt_auth.ts';
 import { isDuplicateKey } from '../lib/mongo_errors.ts';
 import * as password from '../lib/password.ts';
@@ -46,8 +46,8 @@ guestRouter.post('/', limits.guest, async (req, res) => {
   const now = new Date();
   const cap = maxActive();
   if ((await User.countDocuments({ guest: true, expiresAt: { $gt: now } })) >= cap) {
-    await sweepExpiredGuests(now);
-    if ((await User.countDocuments({ guest: true, expiresAt: { $gt: now } })) >= cap) {
+    const freed = await sweepExpiredGuestsOnDemand(now);
+    if (!freed || (await User.countDocuments({ guest: true, expiresAt: { $gt: now } })) >= cap) {
       return res.status(503).json(say('trials-full'));
     }
   }

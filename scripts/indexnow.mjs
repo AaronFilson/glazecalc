@@ -81,10 +81,9 @@ export function affectedUrls(site, files) {
     ) {
       continue;
     } else if ((m = /^data\/famous-glazes\/([^/]+)\.json$/.exec(file))) {
-      const glazePage = `/famous-glazes/${m[1]}`;
-      if (!PUBLIC_PAGES.includes(glazePage)) continue;
       addPage('/famous-glazes');
-      addPage(glazePage);
+      const glazePage = `/famous-glazes/${m[1]}`;
+      if (PUBLIC_PAGES.includes(glazePage)) addPage(glazePage);
     } else if (file === 'data/advice.ndjson') {
       addPage('/advice');
     } else if (file === 'data/material-names.json') {

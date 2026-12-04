@@ -195,6 +195,12 @@ describe('IndexNow', function () {
     expect(matNameUrls).not.to.include(SITE + '/materials');
     expect(matNameUrls).not.to.include(SITE + '/materials/silica');
 
+    // Unpublishing a famous glaze still pings /famous-glazes across live languages without pinging the removed slug.
+    const unpubUrls = affectedUrls(SITE, ['data/famous-glazes/unpublished-example.json'])!;
+    expect(unpubUrls).to.include(SITE + '/famous-glazes');
+    expect(unpubUrls).to.include(SITE + '/de/famous-glazes');
+    expect(unpubUrls).not.to.include(SITE + '/famous-glazes/unpublished-example');
+
     // Advice data sends only /advice across all live languages.
     expect(affectedUrls(SITE, ['data/advice.ndjson'])).to.have.length(languages.LIVE_LANGUAGES.length);
     const advice = fakeFetch(200);

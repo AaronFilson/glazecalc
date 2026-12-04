@@ -33,5 +33,7 @@ export function materialKeys(): Set<string>;
 export function coneKeys(): Set<string>;
 /** Each language's materials file, by its name ('de.json'), from records/. */
 export function materialFiles(): Record<string, string>;
+/** Each language's lightweight material-names file ('de.json') for the /materials index page. */
+export function materialNameFiles(): Record<string, string>;
 /** Each language's cone notes file, by its name ('de.json'), from records/. */
 export function coneFiles(): Record<string, string>;

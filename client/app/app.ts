@@ -39,14 +39,14 @@ import { sameSitePath } from './core/signed-in.guard';
 import { formatDate } from './shared/format';
 import { errorMessage } from './core/error-message';
 import { RichText } from './i18n/rich-text';
-import { OFFERED_LANGUAGES, OPEN_PAGE, PAGE_LANGUAGE, languageName, pathIn } from './i18n/language';
+import { OFFERED_LANGUAGES, OPEN_PAGE, PAGE_LANGUAGE, languageName, pagePath, pathIn } from './i18n/language';
 import { LanguageLinks } from './i18n/language-links';
 import { ownLanguagePage } from './i18n/own-language';
 import { TranslationNotice } from './i18n/translation-notice';
 import { SettingsExpiryNotice } from './core/settings-expiry-notice';
 import { PreferencesService } from './core/preferences.service';
 import { FIRST_RENDER } from './core/first-render';
-import { conesLabel, withoutBrand } from './shared/structured-data';
+import { conesLabel, withoutBrand } from './shared/title-labels';
 
 /** The pages in the main menu once signed in, in the order a potter uses them. */
 const APP_PAGES = [
@@ -179,9 +179,11 @@ const APP_PAGES = [
             <!-- Not while a sign-in waits for its second step: they would start it again. -->
             @if (!auth.secondStepPending()) {
               <div class="nav-account">
-                <button type="button" class="btn btn-light btn-sm" (click)="tryCalculator()">
-                  {{ t('nav.tryCalculator') }}
-                </button>
+                @if (currentRoutePath() !== '/') {
+                  <button id="nav-try-calculator" type="button" class="btn btn-light btn-sm" (click)="tryCalculator()">
+                    {{ t('nav.tryCalculator') }}
+                  </button>
+                }
                 <a routerLink="/signin" [queryParams]="nextParams()">{{ t('nav.signIn') }}</a>
                 <a routerLink="/signup" [queryParams]="nextParams()" class="btn btn-primary btn-sm">{{
                   t('nav.createAccount')
@@ -448,6 +450,9 @@ export class App implements OnInit {
   protected readonly confirmingDiscard = signal(false);
   protected readonly discarding = signal(false);
   protected readonly discardError = signal('');
+  protected readonly currentRoutePath = signal(
+    this.document.location?.pathname ? pagePath(this.document.location.pathname) : '/'
+  );
   /** A language chosen in the footer is being saved; its page opens once it is. */
   private choosing = false;
 
@@ -503,6 +508,7 @@ export class App implements OnInit {
       const next = sameSitePath(this.router.parseUrl(event.urlAfterRedirects).queryParamMap.get('next'));
       this.nextParams.set(next ? { next } : null);
       const path = event.urlAfterRedirects.split(/[?#]/)[0]!;
+      this.currentRoutePath.set(path || '/');
       if (shown !== null && path !== shown) this.showNewPage(trigger === 'popstate');
       shown = path;
     });

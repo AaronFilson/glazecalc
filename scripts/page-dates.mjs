@@ -195,27 +195,87 @@ export function blameMaterialDates(porcelain) {
 }
 
 /**
+ * Parses `git blame HEAD --line-porcelain` on `data/material-names.json` into a Map from
+ * `<code>:/materials/<slug>` to YYYY-MM-DD so editing one entry does not bump `<lastmod>` on all 18,620 pages.
+ * @param {string} porcelain
+ * @returns {Map<string, string>}
+ */
+export function blameMaterialNameDates(porcelain) {
+  const dates = new Map();
+  let commit = '';
+  let ts = 0;
+  let tz = '+0000';
+  let currentLang = null;
+  let currentSlug = null;
+  for (const line of porcelain.split(/\r?\n/)) {
+    const header = /^([0-9a-f]{40}) \d+ \d+/.exec(line);
+    if (header) {
+      commit = header[1];
+      ts = 0;
+      tz = '+0000';
+    } else if (line.startsWith('committer-time ')) {
+      ts = Number(line.slice(15));
+    } else if (line.startsWith('committer-tz ')) {
+      tz = line.slice(13).trim();
+    } else if (line.startsWith('\t')) {
+      const txt = line.slice(1);
+      const langMatch = /^ {2}"([^"]+)": \{$/.exec(txt);
+      if (langMatch) {
+        currentLang = langMatch[1];
+        currentSlug = null;
+        continue;
+      }
+      if (/^ {2}\},?$/.test(txt)) {
+        currentLang = null;
+        currentSlug = null;
+        continue;
+      }
+      const matMatch = /^ {4}"([^"]+)": \{$/.exec(txt);
+      if (matMatch && currentLang) {
+        currentSlug = '/materials/' + materialSlug(matMatch[1]);
+      } else if (/^ {4}\},?$/.test(txt)) {
+        currentSlug = null;
+        continue;
+      }
+      if (currentLang && currentSlug && !/^0{40}$/.test(commit) && ts) {
+        const sign = tz[0] === '-' ? -1 : 1;
+        const offsetSec = sign * (Number(tz.slice(1, 3)) * 60 + Number(tz.slice(3, 5))) * 60;
+        const date = new Date((ts + offsetSec) * 1000).toISOString().slice(0, 10);
+        const key = `${currentLang}:${currentSlug}`;
+        const prev = dates.get(key);
+        if (!prev || date > prev) dates.set(key, date);
+      }
+    }
+  }
+  return dates;
+}
+
+/**
  * Every page's date (and first-published date for guides and famous glazes), keyed as lib/page-dates.js keeps them.
  * @param {Map<string, string>} dates
  * @param {Map<string, string>} [headDates]  `'<code>:<titles|meta>.<key>' -> 'YYYY-MM-DD'`
- * @param {{ materialDates?: Map<string, string>; firstDates?: Map<string, string> }} [extra]
+ * @param {{ materialDates?: Map<string, string>; materialNameDates?: Map<string, string>; firstDates?: Map<string, string> }} [extra]
  * @returns {Record<string, string>}
  */
 export function allPageDates(dates, headDates = new Map(), extra = {}) {
-  const { materialDates, firstDates } = extra;
+  const { materialDates, materialNameDates, firstDates } = extra;
   const out = {};
   for (const page of PUBLIC_PAGES) {
     const headKeys = pageHeadKeys(page);
     const isArticle = page.startsWith('/guides/') || page.startsWith('/famous-glazes/');
     for (const code of prerenderLanguages(page, languages.LIVE_LANGUAGES)) {
       const sources = pageSources(page, code);
-      const effectiveSources =
-        page.startsWith('/materials/') && materialDates?.has(page)
-          ? sources.filter((s) => s !== 'lib/catalog/data/materials.ndjson')
-          : sources;
+      const hasMatDate = page.startsWith('/materials/') && materialDates?.has(page);
+      const hasNameDate = page.startsWith('/materials/') && materialNameDates?.has(`${code}:${page}`);
+      const effectiveSources = sources.filter(
+        (s) =>
+          !(hasMatDate && s === 'lib/catalog/data/materials.ndjson') &&
+          !(hasNameDate && s === 'data/material-names.json')
+      );
       const candidates = [
         newestOf(effectiveSources, dates),
-        page.startsWith('/materials/') ? materialDates?.get(page) : undefined,
+        hasMatDate ? materialDates.get(page) : undefined,
+        hasNameDate ? materialNameDates.get(`${code}:${page}`) : undefined,
         ...headKeys.map((key) => headDates.get(`${code}:${key}`))
       ];
       const date = candidates.filter(Boolean).sort().at(-1);
@@ -278,9 +338,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   }
   const materialPorcelain = git(['blame', 'HEAD', '--line-porcelain', '--', 'data/materials.ndjson'], 'lib/catalog');
   const materialDates = blameMaterialDates(materialPorcelain);
+  const materialNamePorcelain = git(['blame', 'HEAD', '--line-porcelain', '--', 'data/material-names.json']);
+  const materialNameDates = blameMaterialNameDates(materialNamePorcelain);
   const combinedLog = bumps + '\n' + log;
   const out = allPageDates(newestDates(combinedLog), headDates, {
     materialDates,
+    materialNameDates,
     firstDates: oldestDates(combinedLog)
   });
   writeFileSync(fileURLToPath(new URL('../lib/page-dates.json', import.meta.url)), JSON.stringify(out) + '\n');

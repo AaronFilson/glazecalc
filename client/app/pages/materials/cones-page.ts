@@ -282,7 +282,9 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
             <p><gc-rich [text]="t(card.summaryKey, card.summaryParams)" [links]="card.links" /></p>
             <p class="small muted">
               @for (example of card.examples; track example.path; let last = $last) {
-                <a [routerLink]="example.path">{{ example.label }}</a>
+                <bdi
+                  ><a [routerLink]="example.path">{{ example.label }}</a></bdi
+                >
                 @if (!last) {
                   <span> · </span>
                 }

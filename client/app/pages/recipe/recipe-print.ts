@@ -1,7 +1,7 @@
 import { fixed, forTyping, formatDate, formatPlain, listOf, money, upTo } from '../../shared/format';
 import { DatePipe } from '../../shared/format-pipes';
 import { NumberInput } from '../../shared/number-input';
-import { Component, Injector, OnDestroy, OnInit, computed, inject, input, output, signal } from '@angular/core';
+import { Component, Injector, OnDestroy, OnInit, computed, effect, inject, input, output, signal } from '@angular/core';
 import { Title } from '@angular/platform-browser';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
@@ -651,7 +651,8 @@ const UNITS: ReadonlyArray<{ value: WeightUnit; label: string }> = [
       float: inline-end;
       width: 5.25rem;
       height: 5.25rem;
-      margin: 0 0 0.5rem 0.75rem;
+      margin-block: 0 0.5rem;
+      margin-inline: 0.75rem 0;
     }
     .print-sheet {
       background: var(--gc-surface);
@@ -663,6 +664,7 @@ const UNITS: ReadonlyArray<{ value: WeightUnit; label: string }> = [
       max-width: 52rem;
     }
     .print-sheet-header {
+      display: flow-root;
       margin-bottom: 0.5rem;
     }
     .print-sheet h2 {
@@ -996,6 +998,15 @@ export class RecipePrint implements OnInit, OnDestroy {
   protected readonly showQr = signal(false);
   protected readonly qrDataUrl = signal<string | null>(null);
   protected readonly copiedNotice = signal('');
+
+  constructor() {
+    effect(() => {
+      const show = this.showQr();
+      const id = this.recipe()._id;
+      if (show && id) void this.refreshQr();
+      else this.qrDataUrl.set(null);
+    });
+  }
   protected readonly pricesProblem = this.prices.problem;
   /** The batch's cost for the size printed, from the account's prices; '' unless asked for, and until they are fetched. */
   protected readonly costSummary = computed(() => {
@@ -1086,8 +1097,12 @@ export class RecipePrint implements OnInit, OnDestroy {
 
   protected async setShowQr(show: boolean): Promise<void> {
     this.showQr.set(show);
+    await this.refreshQr();
+  }
+
+  private async refreshQr(): Promise<void> {
     const id = this.recipe()._id;
-    if (!show || !id) {
+    if (!this.showQr() || !id) {
       this.qrDataUrl.set(null);
       return;
     }
@@ -1099,7 +1114,9 @@ export class RecipePrint implements OnInit, OnDestroy {
       code.addData(`${origin}/recipe?open=${encodeURIComponent(id)}`, 'Byte');
       code.make();
       const svg = code.createSvgTag({ cellSize: 4, margin: 8, scalable: true });
-      this.qrDataUrl.set('data:image/svg+xml;base64,' + btoa(svg));
+      if (this.showQr() && this.recipe()._id === id) {
+        this.qrDataUrl.set('data:image/svg+xml;base64,' + btoa(svg));
+      }
     } catch {
       this.qrDataUrl.set(null);
     }

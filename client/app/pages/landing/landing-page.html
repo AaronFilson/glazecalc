@@ -85,7 +85,7 @@
                     step="1"
                     class="form-control form-control-sm example-amount"
                     [attr.aria-label]="t('site.landing.partsOf', { name: line.material })"
-                    [value]="line.amount"
+                    [value]="line.text ?? line.amount"
                     (input)="setAmount(i, $any($event.target).value)"
                   />
                 </td>

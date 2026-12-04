@@ -271,6 +271,9 @@ type View = 'recipe' | 'worked';
                   <tr>
                     <th scope="col">{{ t('recipe.print.additive') }}</th>
                     <th scope="col" class="num">{{ t('recipe.print.amount') }}</th>
+                    @if (batchGrams() > 0) {
+                      <th scope="col" class="num">{{ t('recipe.print.weigh') }}</th>
+                    }
                   </tr>
                 </thead>
                 <tbody>
@@ -280,6 +283,9 @@ type View = 'recipe' | 'worked';
                         <bdi>{{ line.name }}</bdi>
                       </th>
                       <td class="num">{{ line.amount }}</td>
+                      @if (batchGrams() > 0) {
+                        <td class="num">{{ line.weigh }}</td>
+                      }
                     </tr>
                   }
                 </tbody>
@@ -685,13 +691,15 @@ export class SharedPage implements OnInit {
     this.batchGrams.set(Number.isFinite(parsed) && parsed > 0 ? Math.min(parsed, 100000) : 0);
   }
 
-  private toDraftRecipe(): Recipe | null {
+  private toDraftRecipe(forSave = false): Recipe | null {
     const recipe = this.recipe();
     if (!recipe) return null;
+    const rawNotes = recipe.notes?.length ? recipe.notes.join('\n') : '';
+    const cleanNotes = rawNotes === 'None.' ? '' : rawNotes;
     return {
       title: this.title(),
       date: localDate(),
-      notes: recipe.notes?.length ? recipe.notes.join('\n') : 'None.',
+      notes: forSave ? cleanNotes || 'None.' : cleanNotes,
       materials: recipe.materials.map((m) => ({ ...m })),
       additives: (recipe.additives ?? []).map((a) => ({ ...a })),
       includeAdditives: !!recipe.includeAdditives,
@@ -703,7 +711,7 @@ export class SharedPage implements OnInit {
 
   protected openInCalculator(action?: 'shelf'): Promise<void> {
     return this.opening.run(async () => {
-      const draft = this.toDraftRecipe();
+      const draft = this.toDraftRecipe(false);
       if (!draft) return;
       this.actionProblem.set('');
       try {
@@ -719,7 +727,7 @@ export class SharedPage implements OnInit {
 
   protected saveCopy(): Promise<void> {
     return this.savingCopy.run(async () => {
-      const draft = this.toDraftRecipe();
+      const draft = this.toDraftRecipe(true);
       if (!draft) return;
       this.actionProblem.set('');
       try {

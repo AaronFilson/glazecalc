@@ -490,6 +490,7 @@ describe('trial accounts', () => {
     expect(res).to.have.status(200);
     const merged = (await User.findById(dest.user._id).lean())!;
     expect(merged.shelf).to.eql(['name:Whiting', 'name:EPK Kaolin', 'name:Silica']);
+    expect(merged.shelfPrevious).to.eql(['name:Whiting', 'name:EPK Kaolin']);
     expect(merged.preferences?.theme).to.equal('light');
     expect(merged.preferences?.weightUnit).to.equal('lb');
     expect(await User.findById(trialId)).to.eql(null);

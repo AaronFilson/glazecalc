@@ -3707,6 +3707,8 @@ describe('RecipePage', () => {
         await openingLead;
         await settle(fixture);
         expect(page['title']()).toContain('İznik');
+        // Uses leadFree.celsius (1050 °C), never the historic lead glaze's 950 °C.
+        expect(page['firedAt']()?.low).toBe('1050');
 
         // Editor shareCurrent delegates to savedList.openShare.
         page['open'](saved);
@@ -3717,6 +3719,65 @@ describe('RecipePage', () => {
           .expectOne(API + '/share/recipe/r1')
           .flush({ shared: false });
         await settle(fixture);
+      });
+
+      it('persists session-expiry recovery across sessionStorage for OAuth, clears it on trial/mismatch, and runs Match with what I have on pendingAction=shelf', async () => {
+        const pending = TestBed.inject(PendingRecipeService);
+        pending.put(
+          {
+            _id: 'r1',
+            title: 'Draft Celadon',
+            materials: [
+              { ...SILICA, amount: '40' },
+              { ...WHITING, amount: '60' }
+            ]
+          },
+          { ownerEmail: 'alice@example.com' }
+        );
+        expect(sessionStorage.getItem('gcPendingRecovery')).toContain('alice@example.com');
+
+        // Rehydrates a fresh PendingRecipeService (simulating return from full-page OAuth redirect).
+        const rehydrated = new PendingRecipeService();
+        expect(rehydrated.isRecovery()).toBe(true);
+        rehydrated.verifyOwner('alice@example.com');
+        expect(rehydrated.peek()?.title).toBe('Draft Celadon');
+        // Different account or guest trial wipes both memory and sessionStorage.
+        rehydrated.verifyOwner('bob@example.com');
+        expect(rehydrated.peek()).toBeNull();
+        expect(sessionStorage.getItem('gcPendingRecovery')).toBeNull();
+
+        // Expired TTL and malformed JSON in sessionStorage are discarded cleanly.
+        sessionStorage.setItem('gcPendingRecovery', JSON.stringify({ ownerEmail: 'a@b.c', at: 1, recipe: {} }));
+        expect(new PendingRecipeService().peek()).toBeNull();
+        expect(sessionStorage.getItem('gcPendingRecovery')).toBeNull();
+        sessionStorage.setItem('gcPendingRecovery', '{corrupt');
+        expect(new PendingRecipeService().peek()).toBeNull();
+        sessionStorage.removeItem('gcPendingRecovery');
+
+        // Handed recipe with action='shelf' waits for libraries, loads shelf, and matches automatically.
+        pending.put(
+          {
+            title: 'Shared Glaze',
+            materials: [
+              { ...SILICA, amount: '50' },
+              { ...WHITING, amount: '50' }
+            ]
+          },
+          { action: 'shelf' }
+        );
+        const shelfFixture = TestBed.createComponent(RecipePage);
+        await shelfFixture.whenStable();
+        answer('/materials/getStandard', [WHITING, SILICA, DOLOMITE, HALF]);
+        answer('/materials/getAll', []);
+        answer('/additives/getAll', []);
+        answer('/additives/getStandard', [IRON]);
+        answer('/recipe/getAll', []);
+        const shelfReq = await waitFor(() => httpMock().expectOne(API + '/shelf'));
+        shelfReq.flush({ shelf: ['name:Silica', 'name:Whiting'] });
+        await settle(shelfFixture);
+        const shelfPage = shelfFixture.componentInstance as unknown as Page;
+        expect(shelfPage['fixFoldOpen']()).toBe(true);
+        expect(shelfPage['title']()).toContain('Shared Glaze');
       });
     });
   });

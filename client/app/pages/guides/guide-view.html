@@ -48,7 +48,9 @@
         <p class="small mb-0">
           <strong>{{ t('guides.related.materials.title') }}:</strong>
           @for (item of commonMaterials(); track item.path; let last = $last) {
-            <a [routerLink]="item.path">{{ item.name }}</a>
+            <bdi
+              ><a [routerLink]="item.path">{{ item.name }}</a></bdi
+            >
             @if (!last) {
               <span> · </span>
             }

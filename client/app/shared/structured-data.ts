@@ -3,6 +3,9 @@ import { Component, DestroyRef, InjectionToken, Renderer2, effect, inject, input
 import { ogImageFile } from '../../../lib/og-images';
 import { languagePrefix } from '../../../lib/regions/languages';
 import { pathIn } from '../i18n/language';
+import { conesLabel, withoutBrand } from './title-labels';
+
+export { conesLabel, withoutBrand };
 
 /** Where the site lives. The prerender has no server to ask, and search wants whole addresses. */
 export const SITE = 'https://glazecalcapp.com';
@@ -15,15 +18,6 @@ export const AUTHOR = {
   url: SITE + '/about',
   sameAs: ['https://updraftpotterystudio.com/about.html', 'https://github.com/AaronFilson']
 } as const;
-
-/** A page title without its trailing " - Glazecalc" or " – Glazecalc" brand suffix. */
-export const withoutBrand = (title: string): string => title.replace(/ [-–] Glazecalc$/, '');
-
-/** Short label for the cone chart link: the part of titles.cones before the colon (ASCII, full-width, Ethiopic, or Armenian). */
-export const conesLabel = (title: string): string =>
-  withoutBrand(title)
-    .split(/[:：፥։․]/)[0]!
-    .trim();
 
 /** The preview image's full address for a language (lib/og-images.js). */
 export const imageAddress = (language: string): string => SITE + '/' + ogImageFile(language);
@@ -211,7 +205,10 @@ export function referencePage(
  * JSON for inside a script tag: a "<" is written as a Unicode escape, so no text in it can
  * close the tag or open a comment.
  */
-export const jsonForScript = (data: object): string => JSON.stringify(data).replace(/</g, '\\u003c');
+export const jsonForScript = (data: object): string =>
+  JSON.stringify(data)
+    .replace(/[\u2066-\u2069]/g, '')
+    .replace(/</g, '\\u003c');
 
 /**
  * Search engines' data about the page, as <script type="application/ld+json"> in

@@ -82,7 +82,20 @@ export class OfflineLanguages {
       for (const address of new Set([...filesFor(language), ...filesFor('en')])) {
         const reply = await fetch(address);
         // A file a language does not have yet is a 404: the app reads it as empty, or in English.
-        if (reply.ok) await cache.put(address, reply);
+        if (!reply.ok) continue;
+        const forSlugs = address === `/i18n/famous-glazes/${language}.json` ? reply.clone() : null;
+        await cache.put(address, reply);
+        if (forSlugs) {
+          const index = (await forSlugs.json().catch(() => null)) as Array<{ slug?: unknown }> | null;
+          if (Array.isArray(index)) {
+            for (const item of index) {
+              if (typeof item?.slug !== 'string' || !/^[a-z0-9-]+$/.test(item.slug)) continue;
+              const detailAddress = `/i18n/famous-glazes/${language}/${item.slug}.json`;
+              const detail = await fetch(detailAddress);
+              if (detail.ok) await cache.put(detailAddress, detail);
+            }
+          }
+        }
       }
       for (const request of await cache.keys()) {
         const code = languageOfFile(new URL(request.url).pathname);

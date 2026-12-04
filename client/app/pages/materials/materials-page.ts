@@ -31,7 +31,7 @@ import { STANDARD_MATERIALS, localizedMaterialLabel, materialPath, materialSlug 
         [links]="{ mixing: '/guides/safe-mixing', home: '/guides/home-safety' }"
       />
     </p>
-    <div class="materials-filter mb-3">
+    <div class="materials-filter mb-3 no-print">
       <label class="form-label" for="materials-search">{{ t('reference.materials.filterLabel') }}</label>
       <input
         id="materials-search"

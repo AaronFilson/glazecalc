@@ -28,6 +28,7 @@ import {
   keysOf,
   materialFiles,
   materialKeys,
+  materialNameFiles,
   perMaterialFiles,
   standardMaterials
 } from '../../scripts/material-i18n.mjs';
@@ -343,7 +344,7 @@ describe("the standard materials' and the cone charts' translations (scripts/mat
       for (const [name, text] of Object.entries(files)) {
         const language = name.slice(0, -'.json'.length);
         const all = JSON.parse(fs.readFileSync(path.join(records, name), 'utf8')) as Record<string, string>;
-        const extras = hasExtras ? extraMaterialEntries(language) : {};
+        const extras = hasExtras ? extraMaterialEntries(language, { famousBySlug: famousGlazesByMaterial() }) : {};
         for (const [key, value] of Object.entries(JSON.parse(text) as Record<string, string>)) {
           if (key in extras) {
             expect(value, `${name} ${key}`).to.equal(extras[key]);
@@ -379,10 +380,18 @@ describe("the standard materials' and the cone charts' translations (scripts/mat
       path.join(import.meta.dirname, '..', '..', 'client', 'app', 'pages', 'materials', 'standard-materials.ts'),
       'utf8'
     );
-    for (const [slug, list] of Object.entries(liveFamous)) {
-      expect(stdSource, `FAMOUS_BY_MATERIAL ${slug}`).to.include(slug);
-      for (const item of list) expect(stdSource, `FAMOUS_BY_MATERIAL ${slug} -> ${item.slug}`).to.include(item.slug);
-    }
+    const blockMatch = /export const FAMOUS_BY_MATERIAL[^=]*=\s*(\{[\s\S]*?\n\});/.exec(stdSource);
+    expect(blockMatch, 'FAMOUS_BY_MATERIAL block').to.not.equal(null);
+    const parsedFamous = JSON.parse(
+      blockMatch![1]!
+        .replace(/([{,]\s*)([a-zA-Z0-9_-]+)\s*:/g, '$1"$2":')
+        .replace(/'([^'\\]*(?:\\.[^'\\]*)*)'/g, (_m, s: string) => JSON.stringify(s.replace(/\\'/g, "'")))
+        .replace(/,(\s*[}\]])/g, '$1')
+    ) as Record<string, Array<{ slug: string; name: string }>>;
+    expect(parsedFamous).to.deep.equal(liveFamous);
+    const nameFiles = materialNameFiles();
+    expect(Object.keys(nameFiles)).not.to.include('en.json');
+    expect(JSON.parse(nameFiles['de.json']!)['name.silica']).to.equal('Quarzmehl');
   });
 
   it('hold every key in English, and the cone notes (which carry the witness cone advice) in English too', () => {

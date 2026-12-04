@@ -556,7 +556,7 @@
     },
     "Niter": {
       "name": "ملح البارود",
-      "aliases": ["نترات البوتاسيوم", "النطرون", "نيتر"]
+      "aliases": ["نترات البوتاسيوم", "نترات البوتاس", "نيتر"]
     },
     "Orthoclase": {
       "name": "أورثوكليز",
@@ -8354,7 +8354,7 @@
     },
     "Cornwall Stone": {
       "name": "Cornish stone",
-      "aliases": ["Pegmaniet"]
+      "aliases": ["Pegmatiet"]
     },
     "Cryolite": {
       "name": "Cryoliet",
@@ -13562,7 +13562,7 @@
     },
     "Bone Ash": {
       "name": "Tro xương",
-      "aliases": ["Trikalxi photphat", "Canxi photphat", "Bột xương nung"]
+      "aliases": ["Tricanxi photphat", "Canxi photphat", "Bột xương nung"]
     },
     "Borax": {
       "name": "Hàn the",
@@ -13690,7 +13690,7 @@
     },
     "Talc": {
       "name": "Bột talc",
-      "aliases": ["Đá phấn", "Steatit", "Hoạt thạch"]
+      "aliases": ["Steatit", "Hoạt thạch"]
     },
     "Titanium Oxide": {
       "name": "Titan oxit",

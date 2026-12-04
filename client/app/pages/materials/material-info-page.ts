@@ -1,6 +1,6 @@
 import { Location } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, effect, inject, signal } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, TranslocoService, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
@@ -158,9 +158,11 @@ const NO_FLUX_NOTES = {
           <dd>
             @for (item of similar(); track item.name; let last = $last) {
               @if (item.path) {
-                <a [routerLink]="item.path">{{ item.name }}</a>
+                <bdi
+                  ><a [routerLink]="item.path">{{ item.name }}</a></bdi
+                >
               } @else {
-                <span>{{ item.name }}</span>
+                <bdi>{{ item.name }}</bdi>
               }
               @if (!last) {
                 <span>, </span>
@@ -173,9 +175,11 @@ const NO_FLUX_NOTES = {
           <dd>
             @for (item of replaces(); track item.name; let last = $last) {
               @if (item.path) {
-                <a [routerLink]="item.path">{{ item.name }}</a>
+                <bdi
+                  ><a [routerLink]="item.path">{{ item.name }}</a></bdi
+                >
               } @else {
-                <span>{{ item.name }}</span>
+                <bdi>{{ item.name }}</bdi>
               }
               @if (!last) {
                 <span>, </span>
@@ -187,7 +191,9 @@ const NO_FLUX_NOTES = {
           <dt>{{ t('reference.material.usedInFamous') }}</dt>
           <dd>
             @for (glaze of usedInFamous(); track glaze.slug; let last = $last) {
-              <a [routerLink]="'/famous-glazes/' + glaze.slug">{{ glaze.name }}</a>
+              <bdi
+                ><a [routerLink]="'/famous-glazes/' + glaze.slug">{{ glaze.name }}</a></bdi
+              >
               @if (!last) {
                 <span>, </span>
               }
@@ -305,6 +311,7 @@ const NO_FLUX_NOTES = {
         <a class="btn btn-light border all-link" routerLink="/materials">{{ t('reference.material.allLink') }}</a>
         @if (auth.shownSession()) {
           <button
+            id="material-on-shelf"
             type="button"
             class="btn all-link"
             [class.btn-success]="onShelf()"
@@ -317,6 +324,9 @@ const NO_FLUX_NOTES = {
           </button>
         }
       </p>
+      @if (shelf.problem()) {
+        <p class="text-danger small" role="alert">{{ shelf.problem() }}</p>
+      }
       @if (!auth.shownSession() || auth.shownTrial()) {
         <p>
           <a id="material-signup" class="btn btn-success" routerLink="/signup" [queryParams]="{ next: path() }">{{
@@ -475,8 +485,16 @@ export class MaterialInfoPage {
   /** A guide's name from its page title: "How to make a glaze - Glazecalc" is "How to make a glaze". */
   protected readonly guideTitle = withoutBrand;
 
+  constructor() {
+    effect(() => {
+      if (this.auth.shownSession()) void this.shelf.load();
+    });
+  }
+
   protected onShelf(): boolean {
-    return (this.shelf.keys() ?? []).includes(libraryKey(this.material()));
+    const keys = this.shelf.keys() ?? [];
+    const mat = this.material();
+    return keys.includes(libraryKey(mat)) || keys.includes('name:' + mat.name);
   }
 
   protected async toggleShelf(): Promise<void> {
@@ -485,8 +503,11 @@ export class MaterialInfoPage {
     }
     const current = this.shelf.keys();
     if (current === null) return;
-    const key = libraryKey(this.material());
-    const next = current.includes(key) ? current.filter((k) => k !== key) : [...current, key];
+    const mat = this.material();
+    const key = libraryKey(mat);
+    const altKey = 'name:' + mat.name;
+    const present = current.includes(key) || current.includes(altKey);
+    const next = present ? current.filter((k) => k !== key && k !== altKey) : [...current, key];
     await this.shelf.save(next);
   }
 

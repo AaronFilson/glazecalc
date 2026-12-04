@@ -93,7 +93,6 @@ export class FamousGlazesPage {
           itemListElement: this.items().map((item, idx) => ({
             '@type': 'ListItem',
             position: idx + 1,
-            name: item.name,
             url: `${SITE}${prefix}/famous-glazes/${item.slug}`
           }))
         }

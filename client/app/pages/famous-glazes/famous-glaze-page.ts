@@ -240,7 +240,7 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
         (change)="pickLibrary($any($event.target).value)"
       >
         @for (option of regions; track option.value) {
-          <option [value]="option.value">
+          <option [value]="option.value" [selected]="option.value === shownLibrary()">
             {{ option.value ? option.label : glaze().leadFree ? t('famous.local.proposal') : t('famous.local.pick') }}
           </option>
         }
@@ -274,7 +274,7 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
             <a
               id="famous-open-local"
               class="btn btn-outline-primary btn-sm"
-              [href]="adjustAddress()"
+              [href]="localAdjustAddress()"
               [attr.aria-busy]="starting() || null"
               (click)="openLocal($event)"
               >{{ t('famous.glaze.open') }}</a
@@ -492,6 +492,11 @@ export class FamousGlazePage {
   protected readonly adjustAddress = computed(() =>
     this.location.prepareExternalUrl('/recipe?famous=' + encodeURIComponent(this.glaze().slug))
   );
+  protected readonly localAdjustAddress = computed(() => {
+    const region = this.shownLibrary() || (this.glaze().lead ? '' : 'US');
+    const suffix = region ? '&region=' + encodeURIComponent(region) : '';
+    return this.location.prepareExternalUrl('/recipe?famous=' + encodeURIComponent(this.glaze().slug) + suffix);
+  });
 
   /** The regional or lead-free version as a recipe for the recipe page; null if none was made. */
   private async localRecipeToOpen(): Promise<Recipe | null> {

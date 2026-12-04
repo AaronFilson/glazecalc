@@ -57,21 +57,23 @@ export class RecipeLibraries {
   readonly mineFailed = computed(() => this.myMaterialsFailed() || this.myAdditivesFailed());
 
   /** Fetches each list: the potter's own materials, the standard ones, then the additives the same. */
-  load(): void {
-    this.loadMyMaterials();
-    this.loadStandardMaterials();
-    this.loadMyAdditives();
-    this.loadStandardAdditives();
+  load(): Promise<void> {
+    return Promise.all([
+      this.loadMyMaterials(),
+      this.loadStandardMaterials(),
+      this.loadMyAdditives(),
+      this.loadStandardAdditives()
+    ]).then(() => undefined);
   }
 
   /** Asks again for each of the potter's own lists that could not be fetched. */
   retryMine(): void {
-    if (this.myMaterialsFailed()) this.loadMyMaterials();
-    if (this.myAdditivesFailed()) this.loadMyAdditives();
+    if (this.myMaterialsFailed()) void this.loadMyMaterials();
+    if (this.myAdditivesFailed()) void this.loadMyAdditives();
   }
 
-  loadStandardMaterials(): void {
-    void fetchList(
+  loadStandardMaterials(): Promise<boolean> {
+    return fetchList(
       this.notices,
       this.materials.getStandard(),
       this.standardMaterials,
@@ -80,8 +82,8 @@ export class RecipeLibraries {
     );
   }
 
-  loadStandardAdditives(): void {
-    void fetchList(
+  loadStandardAdditives(): Promise<boolean> {
+    return fetchList(
       this.notices,
       this.additives.getStandard(),
       this.standardAdditives,
@@ -104,8 +106,8 @@ export class RecipeLibraries {
     );
   }
 
-  private loadMyMaterials(): void {
-    void fetchList(
+  private loadMyMaterials(): Promise<boolean> {
+    return fetchList(
       this.notices,
       this.materials.getAll(),
       this.myMaterials,
@@ -114,8 +116,8 @@ export class RecipeLibraries {
     );
   }
 
-  private loadMyAdditives(): void {
-    void fetchList(
+  private loadMyAdditives(): Promise<boolean> {
+    return fetchList(
       this.notices,
       this.additives.getAll(),
       this.myAdditives,

@@ -73,6 +73,19 @@ describe('the files kept for offline use', () => {
       expect(cache.entries.has('/i18n/guides/firing/en.md')).toBe(true);
     });
 
+    it('caches each published famous-glaze detail JSON listed in the language index', async () => {
+      vi.stubGlobal('fetch', (address: string) => {
+        fetched.push(address);
+        if (address === '/i18n/famous-glazes/ur.json') {
+          return Promise.resolve(new Response(JSON.stringify([{ slug: 'shino' }, { slug: '../bad' }])));
+        }
+        return Promise.resolve(new Response(address.endsWith('.json') ? '{"slug":"shino"}' : '# text'));
+      });
+      await TestBed.inject(OfflineLanguages).keep('ur');
+      expect(cache.entries.has('/i18n/famous-glazes/ur/shino.json')).toBe(true);
+      expect(cache.entries.has('/i18n/famous-glazes/ur/../bad.json')).toBe(false);
+    });
+
     it("drops the files of a language the reader left, and keeps English's", async () => {
       await cache.put('/i18n/de.json', new Response('{}'));
       await cache.put('/i18n/guides/firing/de.md', new Response('x'));

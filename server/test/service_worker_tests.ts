@@ -101,6 +101,10 @@ describe('the files kept for offline use', () => {
     expect(languageOfFile('/i18n/de.json')).to.equal('de');
     expect(languageOfFile('/i18n/guides/firing/pt-PT.md')).to.equal('pt-PT');
     expect(languageOfFile('/i18n/site/zh-Hans.json?x=1')).to.equal('zh-Hans');
+    expect(languageOfFile('/i18n/materials/de/silica.json')).to.equal('de');
+    expect(languageOfFile('/i18n/materials/names/de.json')).to.equal('de');
+    expect(languageOfFile('/i18n/famous-glazes/zh-Hans/leach-4321.json')).to.equal('zh-Hans');
+    expect(languageOfFile('/i18n/famous-glazes/en.json')).to.equal('en');
     expect(languageOfFile('/api/materials')).to.equal(null);
     expect(languageOfFile('/app-shell.html')).to.equal(null);
   });

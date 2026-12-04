@@ -677,7 +677,14 @@ export class SolvePage implements OnInit {
   }
 
   protected async saveToShelf(): Promise<void> {
-    const keys = [...new Set(this.tries().map((t) => libraryKey(t.material)))];
+    if (this.shelf.keys() === null) {
+      await this.shelf.load();
+    }
+    const saved = this.shelf.keys() ?? [];
+    const pool = [...this.standardMaterials(), ...this.myMaterials()];
+    const visibleKeys = new Set(pool.filter((m) => !(this.leadOff() && hasLead(m))).map((m) => libraryKey(m)));
+    const listed = this.tries().map((t) => libraryKey(t.material));
+    const keys = [...new Set([...saved.filter((k) => listed.includes(k) || !visibleKeys.has(k)), ...listed])];
     this.shelfSaved.set(false);
     if (await this.shelf.save(keys)) {
       this.shelfSaved.set(true);

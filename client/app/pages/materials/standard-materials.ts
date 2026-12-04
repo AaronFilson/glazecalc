@@ -53,6 +53,12 @@ export function localizedMaterialLabel(
   if (loc && loc.toLowerCase() !== english.toLowerCase()) {
     const baseEnglish = english.replace(/ \([^)]+\)$/, '');
     if (loc.toLowerCase() === baseEnglish.toLowerCase()) return loc;
+    const locParen = PAREN_RE.exec(loc);
+    if (locParen) {
+      const [, locOuter, locInner] = locParen;
+      if (locOuter!.trim().toLowerCase() === baseEnglish.toLowerCase()) return loc;
+      return `${locOuter!.trim()} — ${locInner!.trim()} (${baseEnglish})`;
+    }
     return `${loc} (${baseEnglish})`;
   }
   const paren = PAREN_RE.exec(english);

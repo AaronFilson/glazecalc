@@ -229,6 +229,7 @@ export interface PageText {
   title?: string;
   description?: string;
   imageAlt?: string;
+  englishImageAlt?: string;
 }
 
 /**
@@ -326,8 +327,11 @@ export function pageHtml(
   const image = site + '/' + ogImageFile(useEnglishImage ? 'en' : code);
   out = put(out, /(<meta\s+property="og:image"\s+content=")[^"]*(")/, image);
   out = put(out, /(<meta\s+name="twitter:image"\s+content=")[^"]*(")/, image);
-  if (text.imageAlt && !(englishOnly && code !== 'en')) {
-    out = put(out, /(<meta\s+property="og:image:alt"\s+content=")[^"]*(")/, text.imageAlt);
+  const altText = useEnglishImage
+    ? (text.englishImageAlt ?? (code === 'en' ? text.imageAlt : undefined))
+    : text.imageAlt;
+  if (altText) {
+    out = put(out, /(<meta\s+property="og:image:alt"\s+content=")[^"]*(")/, altText);
   }
   if (label) out = out.replace(/<body[^>]*>/, (body) => body + '\n    ' + labelBanner(label));
   return out;
@@ -408,10 +412,14 @@ export function sitemapIndex(
   dates: Readonly<Record<string, string>> = pageDates(),
   reference: readonly string[] = languages.REFERENCE_LANGUAGES
 ): string {
+  const offeredByPage = new Map(
+    PUBLIC_PAGES.map((page) => [
+      page,
+      new Set(ENGLISH_ONLY_PAGES.includes(page) ? ['en'] : offeredIn(page, live, reference))
+    ])
+  );
   const entries = live.map((code) => {
-    const newest = PUBLIC_PAGES.filter((page) =>
-      ENGLISH_ONLY_PAGES.includes(page) ? code === 'en' : offeredIn(page, live, reference).includes(code)
-    )
+    const newest = PUBLIC_PAGES.filter((page) => offeredByPage.get(page)?.has(code))
       .map((page) => sitemapDate(dates[dateKey(code, page)]))
       .filter((date): date is string => !!date)
       .sort()

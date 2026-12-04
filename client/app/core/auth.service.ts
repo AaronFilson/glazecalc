@@ -230,6 +230,7 @@ export class AuthService {
   /** Starts a trial, signed in with no email or password. */
   async startTrial(): Promise<void> {
     const res = await firstValueFrom(this.http.post<TrialResponse>(this.apiBase + '/guest', {}));
+    this.pendingRecipe.clearRecovery();
     this.setSession('trial');
     this.email.set(null);
     this.setTrial({ name: res.name, expiresAt: new Date(res.expiresAt) });
@@ -490,6 +491,8 @@ export class AuthService {
       if (this.sessionVersion() !== version) return;
       // No id: the browser has no session cookie any more (it expired, or was cleared).
       if (!res.id) return this.sessionEnded();
+      if (res.guest) this.pendingRecipe.clearRecovery();
+      else if (res.email) this.pendingRecipe.verifyOwner(res.email);
       this.email.set(res.email ?? null);
       this.unverified.set(res.unverified === true);
       this.setTrial(
@@ -656,6 +659,7 @@ export class AuthService {
   }
 
   private forget(reason: SessionEndReason): void {
+    if (reason !== 'expired') this.pendingRecipe.clearRecovery();
     this.setSession(null);
     this.email.set(null);
     this.unverified.set(false);
