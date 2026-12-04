@@ -239,7 +239,7 @@
       "fluxes": "<b>Shkrirësit</b> (R₂O dhe RO) mblidhen në 1,000; ata e bëjnë glazurën të shkrihet.",
       "stabilizers": "<b>Stabilizuesit</b> (R₂O₃), kryesisht oksidi i aluminit, e trashin shkrirjen që të qëndrojë në enë.",
       "glassFormers": "<b>Formuesit e qelqit</b> (RO₂), kryesisht silica, formojnë qelqin.",
-      "ratio": "<b>Raporti i silicit ndaj aluminit</b> jep një tregues për sipërfaqen: raportet më të larta priren të kenë më shumë shkëlqim, më të ultat të jenë më mat, megjithëse edhe shkrirësit dhe pjekja kanë rëndësi.",
+      "ratio": "<b>Raporti i silicit ndaj aluminit</b> jep një tregues për sipërfaqen: raportet më të larta priren të kenë më shumë shkëlqim, më të ulëtat të jenë më mat, megjithëse edhe shkrirësit dhe pjekja kanë rëndësi.",
       "problems": "Nëse një material është i panjohur, një sasi nuk është numër ose asgjë në recetë nuk është shkrirës, ajo e thotë."
     },
     "additives": {
@@ -451,7 +451,7 @@
     "magnesiaTends": "Priret ta bëjë glazurën më të trashë, më mat dhe opake, dhe mund ta bëjë të tërhiqet në njolla.",
     "magnesiaNote": "Ai zbut rozat krom-kallaj, megjithëse ndihmon kundër krisjeve.",
     "zincChrome": "Zinku i kthen jeshilet e kromit në kafe dhe prish rozat krom-kallaj; Mason thotë jo zink me këta pigmente. Lëreni zinkun jashtë, ose përdorni një pigment të bërë për glazura me zink.",
-    "zincIron": "Zinku mund t’i turbullojë ngjyrat e hekurit. Për ngjyra të pastra qelibri dhe kafe mjalti, testoni një version pa zink.",
+    "zincIron": "Zinku mund t’i turbullojë ngjyrat e hekurit. Për ngjyra të pastra qelibari dhe kafe mjalti, testoni një version pa zink.",
     "zincCopper": "Zinku zhvendos ngjyrën e bakrit, shpesh më blu ose më të ndritshme në vend të jeshiles. Testoni para se të mbështeteni tek ai.",
     "zincLowFire": "Nën rreth konin 03, zinku ({zinc}) shkrin pak. Mund të tërhiqet në njolla ose të bëjë vrima gjilpëre dhe të japë një sipërfaqe mat ose kristalore; zinku i kalcinuar tërhiqet më pak.",
     "barium": "Kjo ka oksid bariumi (BaO) {barium} në formulën unitare. Bariumi është toksik dhe mund të çlirohet nga enët e pjekura në ushqim dhe pije, aq më tepër nga një glazurë mat ose e papjekur mjaftueshëm.",
@@ -514,7 +514,7 @@
   },
   "pool": {
     "oxideNames": {
-      "K2O": "oksidd kaliumi",
+      "K2O": "oksid kaliumi",
       "Na2O": "oksid natriumi",
       "Li2O": "litium",
       "CaO": "kalcium",

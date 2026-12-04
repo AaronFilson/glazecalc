@@ -119,6 +119,30 @@ describe('4-tier translation proofing system', () => {
       expect(dict.suggest('glzae', 3)).to.include('glaze');
     });
 
+    it('disables cross-affix expansion in suggest() when pfxCrossRules * sfxCrossRules > 100_000 while keeping correct() exact', () => {
+      const pfxLines = ['PFX U Y 350', 'PFX U 0 un .'];
+      const sfxLines = ['SFX S Y 350', 'SFX S 0 s .'];
+      for (let i = 1; i < 350; i++) {
+        pfxLines.push(`PFX U p${i % 10} a${i % 20} .`);
+        sfxLines.push(`SFX S s${i % 10} z${i % 20} .`);
+      }
+      const aff = ['SET UTF-8', 'TRY esianrtolcdugmphbyfvkw', ...pfxLines, ...sfxLines].join('\n');
+      const dic = ['2', 'safe/US', 'glaze/S'].join('\n');
+      const dict = loadDictionary(aff, dic);
+
+      // correct() still supports full cross-affix validation.
+      expect(dict.correct('unsafes')).to.equal(true);
+      expect(dict.correct('glazes')).to.equal(true);
+
+      // suggest() skips cross-affix pairs when the cross-rule product exceeds 100_000, staying fast.
+      const t0 = Date.now();
+      expect(dict.suggest('glzae', 3)).to.include('glaze');
+      expect(dict.suggest('glazex', 3)).to.include('glazes');
+      expect(dict.suggest('unsafex', 3)).to.not.include('unsafes');
+      for (let i = 0; i < 20; i++) dict.suggest(`zzunknown${i}`, 3);
+      expect(Date.now() - t0).to.be.lessThan(1000);
+    });
+
     it('strips ICU placeholders, <en> glosses, Markdown tokens, and formulas before word segmentation', () => {
       const msg = 'Die <b>Fritte</b><en>frit</en> enthält {count, plural, one {# g SiO2} other {# g SiO₂}}.';
       expect(stripIcu(msg)).to.not.include('frit');

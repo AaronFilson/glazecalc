@@ -3,9 +3,9 @@ title: Mësimdhënia e llogaritjes së glazurave
 lead: 6 seanca për një klasë ose grup studimi, nga materialet dhe pllakat triaksiale te formula unitare e punuar në të dyja drejtimet dhe defektet e glazurës, secila me një shembull të punuar, hapat në Glazecalc, një fletë pune për printim dhe pyetje kontrolli.
 ---
 
-## Rreth këtij paketi {#about}
+## Rreth kësaj pakete {#about}
 
-Ky paket është për këdo që jep mësim llogaritjen e glazurave: një shkollë, një kurs punishteje, një grup studimi qeramistësh në punë, ose një qeramist që mëson vetëm. Ka gjashtë seanca dhe secila ka synimet e veta, çfarë të përgatitet, një shembull të punuar me materiale reale, si bëhet në Glazecalc, një fletë pune dhe pyetje për kontroll.
+Kjo paketë është për këdo që jep mësim llogaritjen e glazurave: një shkollë, një kurs punishteje, një grup studimi qeramistësh në punë, ose një qeramist që mëson vetëm. Ka gjashtë seanca dhe secila ka synimet e veta, çfarë të përgatitet, një shembull të punuar me materiale reale, si bëhet në Glazecalc, një fletë pune dhe pyetje për kontroll.
 
 Renditja e seancave ndjek një grup të publikuar studimi: 陶磁器釉薬技術研究会 (grupi i studimit të teknikave të glazurës qeramike) pranë Qendrës Industriale të Teknologjisë së Prefekturës Ibaraki në Japoni, i cili zhvilloi gjashtë seanca për 12 qeramistë të rinj në vitin 2015 dhe i raportoi në raportin e tij kërkimor. Kursi pasues në kolegjin e artit qeramik Kasama caktoi tre detyra pllakash me 42, 90 dhe 78 glazura, secila e pjekur në oksidim dhe në reduktim. **Glazecalc nuk është i lidhur me qendrën ose kolegjin.** Ne ndjekim rendin e skicës së tyre të publikuar dhe e citojmë më poshtë; teksti, shembujt dhe fletët e punës këtu janë tonat. Kurse në vende të tjera mësojnë të njëjtat hapa pothuajse në të njëjtin rend: lënda SCT305 e Universitetit Bilecik Şeyh Edebali në Turqi, ART 195 e Glendale Community College në SHBA, programi mësimor i Rheinland-Pfalz për shkollat e qeramikës në Gjermani dhe punimi i vitit 2006 i 李堅萍 për mësuesit në Tajvan.
 

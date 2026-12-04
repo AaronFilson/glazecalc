@@ -640,7 +640,7 @@ Label: Obertura i descàrrega
 | Glazy                                     | No obriu fins per sota d’uns {{392 °F; 200 °C}}                                   |
 
 > [!NOTE]
-> La nostra proposta: obriu la tapa només per sota d’uns {{200 °F; 93 °C}}, i descarregueu per sota d’uns {{125 °F; 52 °C}}, o quan pugueu agafar les peces còmodament amb les mans nues. Les fornades d’esmalt, denses i vítrees, demanen més paciència que el bescuit. Sense piròmetre, espereu que el forn s’hagi refredat del tot.
+> La nostra proposta: obriu la tapa només per sota d’uns {{200 °F; 93 °C}}, i descarregueu per sota d’uns {{125 °F; 52 °C}}, o quan pugueu agafar les peces còmodament amb les mans nues. Les fornades d’esmalt, denses i vítries, demanen més paciència que el bescuit. Sense piròmetre, espereu que el forn s’hagi refredat del tot.
 
 Llegiu els cons testimoni tan bon punt obriu el forn, abans de moure res, i anoteu què veieu mentre ho teniu fresc.
 

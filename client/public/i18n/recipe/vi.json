@@ -556,7 +556,7 @@
     },
     "groups": {
       "fluxes": "Chất trợ chảy",
-      "middle": "Alumin, bo và sắt",
+      "middle": "Alumina, bo và sắt",
       "glass": "Silica và các oxit khác"
     },
     "fluxSum": "Các chất trợ chảy cộng lại bằng {sum}.",
