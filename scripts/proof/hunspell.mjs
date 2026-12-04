@@ -56,21 +56,35 @@ export function loadDictionary(affText, dicText) {
   let maxSfxLen = 0;
   let maxPfxCrossLen = 0;
   let maxSfxCrossLen = 0;
+  let pfxCrossRules = 0;
+  let sfxCrossRules = 0;
 
   const pushBucket = (map, key, rule) => {
-    let list = map.get(key);
-    if (!list) {
-      list = [];
-      map.set(key, list);
+    const groups = map.get(key);
+    if (!groups) {
+      map.set(key, [{ strip: rule.strip, rules: [rule] }]);
+      return;
     }
-    list.push(rule);
+    for (let i = 0; i < groups.length; i++) {
+      if (groups[i].strip === rule.strip) {
+        groups[i].rules.push(rule);
+        return;
+      }
+    }
+    groups.push({ strip: rule.strip, rules: [rule] });
   };
 
   const affLines = affText.split(/\r?\n/);
   const blocks = new Map();
+  const affixRuleLines = [];
   for (const rawLine of affLines) {
     const line = rawLine.trim();
     if (!line || line.startsWith('#')) continue;
+    const c0 = line.charCodeAt(0);
+    if ((c0 === 80 || c0 === 83) && (line.startsWith('PFX') || line.startsWith('SFX'))) {
+      affixRuleLines.push(line);
+      continue;
+    }
     const parts = line.split(/\s+/);
     const cmd = parts[0];
     if (cmd === 'FLAG' && parts[1]) flagMode = parts[1];
@@ -94,39 +108,12 @@ export function loadDictionary(affText, dicText) {
       const to = parts[2] === '0' ? '' : parts[2];
       if (oconvCount <= 256) oconvSmall.push([from, to]);
       else oconvUseNfc = true;
-    } else if ((cmd === 'PFX' || cmd === 'SFX') && parts.length >= 4) {
-      const flag = parts[1];
-      if ((parts[2] === 'Y' || parts[2] === 'N') && /^\d+$/.test(parts[3])) {
-        blocks.set(`${cmd}:${flag}`, { cmd, flag, cross: parts[2] === 'Y' });
-      } else if (parts.length >= 5) {
-        const header = blocks.get(`${cmd}:${flag}`);
-        const cross = header?.cross ?? false;
-        const strip = parts[2] === '0' ? '' : parts[2];
-        const addRaw = parts[3].split('/')[0];
-        const add = addRaw === '0' ? '' : addRaw;
-        const cond = compileCond(parts[4], cmd === 'PFX', condCache);
-        const rule = { flag, cross, strip, add, cond };
-        if (cmd === 'PFX') {
-          pushBucket(pfxByAdd, add, rule);
-          if (add.length > maxPfxLen) maxPfxLen = add.length;
-          if (cross) {
-            pushBucket(pfxCrossByAdd, add, rule);
-            if (add.length > maxPfxCrossLen) maxPfxCrossLen = add.length;
-          }
-        } else {
-          pushBucket(sfxByAdd, add, rule);
-          if (add.length > maxSfxLen) maxSfxLen = add.length;
-          if (cross) {
-            pushBucket(sfxCrossByAdd, add, rule);
-            if (add.length > maxSfxCrossLen) maxSfxCrossLen = add.length;
-          }
-        }
-      }
     }
   }
 
   /** Map<word, Set<flag> | null> */
   const roots = new Map();
+  const usedFlags = new Set();
   const forbidden = new Set();
   const keepCase = new Set();
   const dicLines = dicText.split(/\r?\n/);
@@ -151,6 +138,7 @@ export function loadDictionary(affText, dicText) {
       continue;
     }
     if (keepCaseFlag && flags.includes(keepCaseFlag)) keepCase.add(word);
+    for (let f = 0; f < flags.length; f++) usedFlags.add(flags[f]);
     if (!roots.has(word)) roots.set(word, flags.length ? new Set(flags) : null);
     else if (flags.length) {
       let set = roots.get(word);
@@ -162,7 +150,88 @@ export function loadDictionary(affText, dicText) {
     }
   }
 
+  for (let i = 0; i < affixRuleLines.length; i++) {
+    const parts = affixRuleLines[i].split(/\s+/);
+    const cmd = parts[0];
+    if ((cmd !== 'PFX' && cmd !== 'SFX') || parts.length < 4) continue;
+    const flag = parts[1];
+    if (!usedFlags.has(flag)) continue;
+    if ((parts[2] === 'Y' || parts[2] === 'N') && /^\d+$/.test(parts[3])) {
+      blocks.set(`${cmd}:${flag}`, { cmd, flag, cross: parts[2] === 'Y' });
+    } else if (parts.length >= 5) {
+      const header = blocks.get(`${cmd}:${flag}`);
+      const cross = header?.cross ?? false;
+      const strip = parts[2] === '0' ? '' : parts[2];
+      const addRaw = parts[3].split('/')[0];
+      const add = addRaw === '0' ? '' : addRaw;
+      const cond = compileCond(parts[4], cmd === 'PFX', condCache);
+      const rule = { flag, cross, strip, add, cond };
+      if (cmd === 'PFX') {
+        pushBucket(pfxByAdd, add, rule);
+        if (add.length > maxPfxLen) maxPfxLen = add.length;
+        if (cross) {
+          pushBucket(pfxCrossByAdd, add, rule);
+          pfxCrossRules++;
+          if (add.length > maxPfxCrossLen) maxPfxCrossLen = add.length;
+        }
+      } else {
+        pushBucket(sfxByAdd, add, rule);
+        if (add.length > maxSfxLen) maxSfxLen = add.length;
+        if (cross) {
+          pushBucket(sfxCrossByAdd, add, rule);
+          sfxCrossRules++;
+          if (add.length > maxSfxCrossLen) maxSfxCrossLen = add.length;
+        }
+      }
+    }
+  }
+
+  const buildAffixTrie = (byAdd, reverse) => {
+    const root = { next: null, groups: null };
+    for (const [add, groups] of byAdd) {
+      if (!add) continue;
+      let node = root;
+      if (reverse) {
+        for (let i = add.length - 1; i >= 0; i--) {
+          const code = add.charCodeAt(i);
+          if (!node.next) node.next = new Map();
+          let child = node.next.get(code);
+          if (!child) {
+            child = { next: null, groups: null };
+            node.next.set(code, child);
+          }
+          node = child;
+        }
+      } else {
+        for (let i = 0; i < add.length; i++) {
+          const code = add.charCodeAt(i);
+          if (!node.next) node.next = new Map();
+          let child = node.next.get(code);
+          if (!child) {
+            child = { next: null, groups: null };
+            node.next.set(code, child);
+          }
+          node = child;
+        }
+      }
+      node.groups = groups;
+    }
+    return root;
+  };
+
+  const sfxEmpty = (sfxByAdd.get('') ?? []).filter((g) => g.strip !== '');
+  const pfxEmpty = (pfxByAdd.get('') ?? []).filter((g) => g.strip !== '');
+  const sfxTrie = buildAffixTrie(sfxByAdd, true);
+  const pfxTrie = buildAffixTrie(pfxByAdd, false);
+  const sfxCrossEmpty = sfxCrossByAdd.get('') ?? null;
+  const pfxCrossEmpty = pfxCrossByAdd.get('') ?? null;
+  const sfxCrossTrie = buildAffixTrie(sfxCrossByAdd, true);
+  const pfxCrossTrie = buildAffixTrie(pfxCrossByAdd, false);
+
+  const hasIconv = iconvChar.size > 0 || iconvMulti.length > 0;
+
   const applyIconv = (word) => {
+    if (!hasIconv) return word;
     let out = word;
     if (iconvChar.size > 0) {
       let changed = false;
@@ -183,7 +252,7 @@ export function loadDictionary(affText, dicText) {
       if (changed) out = buf;
     }
     for (let i = 0; i < iconvMulti.length; i++) {
-      out = out.replaceAll(iconvMulti[i][0], iconvMulti[i][1]);
+      if (out.indexOf(iconvMulti[i][0]) >= 0) out = out.replaceAll(iconvMulti[i][0], iconvMulti[i][1]);
     }
     return out;
   };
@@ -197,71 +266,100 @@ export function loadDictionary(affText, dicText) {
     return out;
   };
 
-  const hasFlag = (stem, flag) => {
-    const flags = roots.get(stem);
-    return !!flags && flags.has(flag);
+  const largeAffixTable = pfxCrossByAdd.size + sfxCrossByAdd.size > 4000 || pfxCrossRules * sfxCrossRules > 100_000;
+
+  const matchGroups = (base, groups, isPrefix) => {
+    for (let i = 0; i < groups.length; i++) {
+      const group = groups[i];
+      const stem = isPrefix ? group.strip + base : base + group.strip;
+      const flags = roots.get(stem);
+      if (!flags) continue;
+      const rules = group.rules;
+      for (let k = 0; k < rules.length; k++) {
+        const rule = rules[k];
+        if (flags.has(rule.flag) && (!rule.cond || rule.cond.test(stem))) return true;
+      }
+    }
+    return false;
   };
 
-  const largeAffixTable = pfxCrossByAdd.size + sfxCrossByAdd.size > 4000;
+  const matchCrossSuffixes = (noPref, pRules) => {
+    const checkSfxGroups = (sBase, sGroups) => {
+      for (let j = 0; j < sGroups.length; j++) {
+        const sGroup = sGroups[j];
+        const stem = sBase + sGroup.strip;
+        const flags = roots.get(stem);
+        if (!flags) continue;
+        let sMatch = false;
+        const sRules = sGroup.rules;
+        for (let k = 0; k < sRules.length; k++) {
+          const sRule = sRules[k];
+          if (flags.has(sRule.flag) && (!sRule.cond || sRule.cond.test(stem))) {
+            sMatch = true;
+            break;
+          }
+        }
+        if (!sMatch) continue;
+        for (let k = 0; k < pRules.length; k++) {
+          const pRule = pRules[k];
+          if (flags.has(pRule.flag) && (!pRule.cond || pRule.cond.test(stem))) return true;
+        }
+      }
+      return false;
+    };
+    if (sfxCrossEmpty && checkSfxGroups(noPref, sfxCrossEmpty)) return true;
+    const npLen = noPref.length;
+    const scLim = maxSfxCrossLen < npLen ? maxSfxCrossLen : npLen;
+    let node = sfxCrossTrie;
+    for (let sLen = 1; sLen <= scLim; sLen++) {
+      node = node.next?.get(noPref.charCodeAt(npLen - sLen));
+      if (!node) break;
+      if (node.groups && checkSfxGroups(noPref.slice(0, npLen - sLen), node.groups)) return true;
+    }
+    return false;
+  };
 
   const checkExact = (word, allowCross = true) => {
     if (forbidden.has(word)) return false;
     if (roots.has(word)) return true;
 
     const wLen = word.length;
+    if (sfxEmpty.length && matchGroups(word, sfxEmpty, false)) return true;
     const sLim = maxSfxLen < wLen ? maxSfxLen : wLen;
-    for (let len = 0; len <= sLim; len++) {
-      const add = len === 0 ? '' : word.slice(wLen - len);
-      const bucket = sfxByAdd.get(add);
-      if (!bucket) continue;
-      const base = len === 0 ? word : word.slice(0, wLen - len);
-      for (let i = 0; i < bucket.length; i++) {
-        const rule = bucket[i];
-        const stem = base + rule.strip;
-        if (!hasFlag(stem, rule.flag)) continue;
-        if (!rule.cond || rule.cond.test(stem)) return true;
-      }
+    let sNode = sfxTrie;
+    for (let len = 1; len <= sLim; len++) {
+      sNode = sNode.next?.get(word.charCodeAt(wLen - len));
+      if (!sNode) break;
+      if (sNode.groups && matchGroups(word.slice(0, wLen - len), sNode.groups, false)) return true;
     }
 
+    if (pfxEmpty.length && matchGroups(word, pfxEmpty, true)) return true;
     const pLim = maxPfxLen < wLen ? maxPfxLen : wLen;
-    for (let len = 0; len <= pLim; len++) {
-      const add = len === 0 ? '' : word.slice(0, len);
-      const bucket = pfxByAdd.get(add);
-      if (!bucket) continue;
-      const rest = len === 0 ? word : word.slice(len);
-      for (let i = 0; i < bucket.length; i++) {
-        const rule = bucket[i];
-        const stem = rule.strip + rest;
-        if (!hasFlag(stem, rule.flag)) continue;
-        if (!rule.cond || rule.cond.test(stem)) return true;
-      }
+    let pNode = pfxTrie;
+    for (let len = 1; len <= pLim; len++) {
+      pNode = pNode.next?.get(word.charCodeAt(len - 1));
+      if (!pNode) break;
+      if (pNode.groups && matchGroups(word.slice(len), pNode.groups, true)) return true;
     }
 
     if (allowCross && pfxCrossByAdd.size && sfxCrossByAdd.size) {
+      if (pfxCrossEmpty) {
+        for (let i = 0; i < pfxCrossEmpty.length; i++) {
+          const pGroup = pfxCrossEmpty[i];
+          if (matchCrossSuffixes(pGroup.strip + word, pGroup.rules)) return true;
+        }
+      }
       const pcLim = maxPfxCrossLen < wLen ? maxPfxCrossLen : wLen;
-      for (let pLen = 0; pLen <= pcLim; pLen++) {
-        const pAdd = pLen === 0 ? '' : word.slice(0, pLen);
-        const pBucket = pfxCrossByAdd.get(pAdd);
-        if (!pBucket) continue;
-        const rest = pLen === 0 ? word : word.slice(pLen);
-        for (let i = 0; i < pBucket.length; i++) {
-          const pRule = pBucket[i];
-          const noPref = pRule.strip + rest;
-          const npLen = noPref.length;
-          const scLim = maxSfxCrossLen < npLen ? maxSfxCrossLen : npLen;
-          for (let sLen = 0; sLen <= scLim; sLen++) {
-            const sAdd = sLen === 0 ? '' : noPref.slice(npLen - sLen);
-            const sBucket = sfxCrossByAdd.get(sAdd);
-            if (!sBucket) continue;
-            const sBase = sLen === 0 ? noPref : noPref.slice(0, npLen - sLen);
-            for (let j = 0; j < sBucket.length; j++) {
-              const sRule = sBucket[j];
-              const stem = sBase + sRule.strip;
-              const flags = roots.get(stem);
-              if (!flags || !flags.has(pRule.flag) || !flags.has(sRule.flag)) continue;
-              if ((!pRule.cond || pRule.cond.test(stem)) && (!sRule.cond || sRule.cond.test(stem))) return true;
-            }
-          }
+      let pcNode = pfxCrossTrie;
+      for (let pLen = 1; pLen <= pcLim; pLen++) {
+        pcNode = pcNode.next?.get(word.charCodeAt(pLen - 1));
+        if (!pcNode) break;
+        if (!pcNode.groups) continue;
+        const rest = word.slice(pLen);
+        const pGroups = pcNode.groups;
+        for (let i = 0; i < pGroups.length; i++) {
+          const pGroup = pGroups[i];
+          if (matchCrossSuffixes(pGroup.strip + rest, pGroup.rules)) return true;
         }
       }
     }
@@ -269,32 +367,47 @@ export function loadDictionary(affText, dicText) {
   };
 
   const ELISION_PREFIX = /^(?:[ldncsjmt]|qu|un|dell|all|nell|sull|dall|gl|b|m)'(.+)$/i;
+  const correctCache = new Map();
 
-  const correct = (rawWord, allowCross = true) => {
+  const checkWord = (rawWord, allowCross = true) => {
     const word = applyIconv(rawWord);
     if (!word) return true;
     const checkForms = (w) => {
       if (checkExact(w, allowCross)) return true;
-      const lower = w.replaceAll('İ', 'i').toLowerCase();
+      const lower = w.indexOf('İ') >= 0 ? w.replaceAll('İ', 'i').toLowerCase() : w.toLowerCase();
       if (lower !== w && !keepCase.has(lower) && checkExact(lower, allowCross)) return true;
-      const title = w[0].toUpperCase() + lower.slice(1);
-      if (title !== w && !keepCase.has(title) && checkExact(title, allowCross)) return true;
+      const firstUp = w[0].toUpperCase();
+      if (firstUp !== w[0] || lower !== w) {
+        const title = firstUp + lower.slice(1);
+        if (title !== w && !keepCase.has(title) && checkExact(title, allowCross)) return true;
+      }
       return false;
     };
     if (checkForms(word)) return true;
-    const asciiApos = word.includes('’') ? word.replaceAll('’', "'") : word;
+    const asciiApos = word.indexOf('’') >= 0 ? word.replaceAll('’', "'") : word;
     if (asciiApos !== word && checkForms(asciiApos)) return true;
-    const elided = ELISION_PREFIX.exec(asciiApos);
-    if (elided && elided[1].length >= 1 && correct(elided[1], allowCross)) return true;
-    if (asciiApos.includes('-')) {
+    if (asciiApos.indexOf("'") >= 0) {
+      const elided = ELISION_PREFIX.exec(asciiApos);
+      if (elided && elided[1].length >= 1 && checkWord(elided[1], allowCross)) return true;
+    }
+    if (asciiApos.indexOf('-') >= 0) {
       const parts = asciiApos.split('-').filter(Boolean);
-      if (parts.length > 1 && parts.every((part) => correct(part, allowCross))) return true;
+      if (parts.length > 1 && parts.every((part) => checkWord(part, allowCross))) return true;
     }
     return false;
   };
 
+  const correct = (rawWord) => {
+    const cached = correctCache.get(rawWord);
+    if (cached !== undefined) return cached;
+    const ok = checkWord(rawWord, true);
+    if (correctCache.size < 200_000) correctCache.set(rawWord, ok);
+    return ok;
+  };
+
   const add = (word) => {
     if (!word) return;
+    correctCache.clear();
     if (!roots.has(word)) roots.set(word, null);
     const converted = applyIconv(word);
     if (converted && !roots.has(converted)) roots.set(converted, null);
@@ -305,21 +418,33 @@ export function loadDictionary(affText, dicText) {
     const out = [];
     const seen = new Set();
     const allowCross = !largeAffixTable;
+    const chars = [...new Set([...tryChars, ...word.replaceAll('İ', 'i').toLowerCase()])]
+      .filter((c) => c !== '-' && c !== "'" && c !== '’')
+      .slice(0, 32);
+    const isCaselessPlain =
+      word.indexOf("'") < 0 &&
+      word.indexOf('-') < 0 &&
+      word.toLowerCase() === word &&
+      word.toUpperCase() === word &&
+      chars.every((c) => c.toLowerCase() === c && c.toUpperCase() === c);
+    const checkCand = isCaselessPlain
+      ? (cand) => {
+          const w = hasIconv ? applyIconv(cand) : cand;
+          return !w || checkExact(w, allowCross);
+        }
+      : (cand) => checkWord(cand, allowCross);
     const push = (cand) => {
-      if (!seen.has(cand) && correct(cand, allowCross)) {
+      if (!seen.has(cand) && checkCand(cand)) {
         seen.add(cand);
         out.push(applyOconv(cand));
       }
     };
-    const chars = [...new Set([...tryChars, ...word.replaceAll('İ', 'i').toLowerCase()])]
-      .filter((c) => c !== '-' && c !== "'" && c !== '’')
-      .slice(0, 32);
     // Edit distance 1: deletions, transpositions, replacements, insertions.
     for (let i = 0; i < word.length && out.length < max; i++) {
       push(word.slice(0, i) + word.slice(i + 1));
       if (i + 1 < word.length) push(word.slice(0, i) + word[i + 1] + word[i] + word.slice(i + 2));
       for (const ch of chars) {
-        push(word.slice(0, i) + ch + word.slice(i + 1));
+        if (ch !== word[i]) push(word.slice(0, i) + ch + word.slice(i + 1));
         push(word.slice(0, i) + ch + word.slice(i));
         if (out.length >= max) break;
       }

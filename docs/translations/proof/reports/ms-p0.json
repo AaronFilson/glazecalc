@@ -50,18 +50,6 @@
       "resolved": true
     },
     {
-      "id": "guide:home-safety:storing-materials#819",
-      "surface": "guide",
-      "severity": "major",
-      "category": "contamination",
-      "english": "Keep materials in their original bags or tubs. If you move one into another container, label it with the name exactly as written on the bag.",
-      "backTranslation": "Keep materials in their original bags or containers. If you transfer a material to another container, label it with the exact same name as written on the bag.",
-      "translated": "Simpan bahan di dalam beg atau bekas asalnya. Jika anda memindahkan sesuatu bahan ke bekas lain, labelkannya dengan nama yang sama persis seperti yang tertulis pada beg.",
-      "proposedFix": "Simpan bahan di dalam beg atau bekas asalnya. Jika anda memindahkan sesuatu bahan ke bekas lain, labelkannya dengan nama tepat seperti yang tertulis pada beg.",
-      "rationale": "'sama persis' is an Indonesian lexical collocation ('persis' is marked Indonesian 'Id' in Kamus Dewan), violating docs/translations/ms.md's strict separation from Indonesian; standard Malaysian/Singaporean Malay uses 'tepat seperti yang tertulis'.",
-      "resolved": true
-    },
-    {
       "id": "guide:home-safety:keeping-dust-in-the-studio#820",
       "surface": "guide",
       "severity": "minor",
@@ -326,30 +314,6 @@
       "resolved": true
     },
     {
-      "id": "i18n-json:recipe:checks.expansionRisesProbably#223",
-      "surface": "i18n-json",
-      "severity": "major",
-      "category": "terminology",
-      "english": "If the old glaze only just fitted your clay, this one will probably craze, sometimes weeks later.",
-      "backTranslation": "If the old glaze barely fit your clay, this glaze is likely to craze, sometimes weeks later.",
-      "translated": "Jika sepuh lama sekadar muat pada tanah liat anda, sepuh ini berkemungkinan retak halus, kadangkala berminggu-minggu kemudian.",
-      "proposedFix": "Jika sepuh lama sekadar serasi dengan tanah liat anda, sepuh ini berkemungkinan retak halus, kadangkala berminggu-minggu kemudian.",
-      "rationale": "'muat' in Malay means physical size or volume fit (like clothing or cargo), not glaze-to-body thermal-expansion match. docs/translations/ms.md §2.5 defines 'glaze fit (fit)' as 'keserasian sepuh', so the matching predicate is 'serasi dengan', not the literal English calque 'muat pada'.",
-      "resolved": true
-    },
-    {
-      "id": "i18n-json:recipe:checks.expansionRisesMay#224",
-      "surface": "i18n-json",
-      "severity": "major",
-      "category": "terminology",
-      "english": "If the old glaze only just fitted your clay, this one may craze, sometimes weeks later.",
-      "backTranslation": "If the old glaze barely fit your clay, this glaze may craze, sometimes weeks later.",
-      "translated": "Jika sepuh lama sekadar muat pada tanah liat anda, sepuh ini mungkin retak halus, kadangkala berminggu-minggu kemudian.",
-      "proposedFix": "Jika sepuh lama sekadar serasi dengan tanah liat anda, sepuh ini mungkin retak halus, kadangkala berminggu-minggu kemudian.",
-      "rationale": "Same terminology calque as checks.expansionRisesProbably: 'muat pada' denotes physical size/capacity fit rather than ceramic glaze-body thermal-expansion compatibility ('keserasian sepuh' per docs/translations/ms.md §2.5); should be 'serasi dengan'.",
-      "resolved": true
-    },
-    {
       "id": "i18n-json:recipe:limits.notes.hesselberth-roy#236",
       "surface": "i18n-json",
       "severity": "minor",
@@ -359,18 +323,6 @@
       "translated": "Had yang disyorkan oleh John Hesselberth dan Ron Roy bagi sepuh stabil pada tembikar batu dan porselin kegunaan makanan pada kon 6 dan kon 10. Mereka mengehadkan kepada senarai bahan yang ringkas, jadi set ini tiada julat bagi barium atau litium, mahupun bagi zink pada kon 10.",
       "proposedFix": "Had yang disyorkan oleh John Hesselberth dan Ron Roy bagi sepuh stabil pada tembikar batu dan porselin kegunaan makanan pada kon 6 dan kon 10. Mereka berpegang pada senarai bahan yang pendek, jadi set ini tiada julat bagi barium atau litium, mahupun bagi zink pada kon 10.",
       "rationale": "In standard Malay grammar, the transitive verb 'mengehadkan' requires a direct object before 'kepada' (missing in 'Mereka mengehadkan kepada...'), and 'ringkas' means 'brief/simple' rather than 'short'. 'Mereka berpegang pada senarai bahan yang pendek' is grammatical and faithful to 'They keep to a short list of materials'.",
-      "resolved": true
-    },
-    {
-      "id": "i18n-json:regions:latvia-s-law-gives-this-limit-1wvuaxj#502",
-      "surface": "i18n-json",
-      "severity": "major",
-      "category": "terminology",
-      "english": "Latvia''s law gives this limit for the inhalable fraction of the dust.",
-      "backTranslation": "Latvia's law gives this limit for the breathable/respirable fraction of dust.",
-      "translated": "Undang-undang Latvia memberikan had ini bagi pecahan habuk yang boleh disedut.",
-      "proposedFix": "Undang-undang Latvia memberikan had ini bagi pecahan inhalabel (boleh sedut) habuk.",
-      "rationale": "This note appears beneath a table for 'silika kristalin respirabel' (respirable crystalline silica) specifically to warn that Latvia's legal figure applies to the inhalable dust fraction (larger airborne particles entering nose/mouth), not the deep-lung respirable fraction. Translating 'inhalable fraction' generically as 'pecahan habuk yang boleh disedut' obscures that occupational-hygiene distinction, as shown by the blind back-translation reading it as 'breathable/respirable fraction'.",
       "resolved": true
     },
     {
@@ -458,30 +410,6 @@
       "resolved": true
     },
     {
-      "id": "i18n-json:records:contains-about-1-5-fluorine-which-q7b1ho#334",
-      "surface": "i18n-json",
-      "severity": "major",
-      "category": "terminology",
-      "english": "Contains about 1.5% fluorine, which can be released during firing; ventilate the kiln. Otherwise a low-hazard glass powder.",
-      "backTranslation": "Contains about 1.5% fluorine, which can be released during firing; ensure the kiln has ventilation. Otherwise it is a low-risk glass powder.",
-      "translated": "Mengandungi kira-kira 1.5% fluorin, yang boleh dibebaskan semasa pembakaran; pastikan tanur mempunyai pengudaraan. Selain itu ialah serbuk kaca berisiko rendah.",
-      "proposedFix": "Mengandungi kira-kira 1.5% fluorin, yang boleh dibebaskan semasa pembakaran; pastikan tanur mempunyai pengudaraan. Selain itu, ia ialah serbuk kaca dengan bahaya rendah.",
-      "rationale": "Translates 'low-hazard' as 'berisiko rendah' ('low-risk'), conflating intrinsic chemical hazard ('bahaya') with exposure-dependent risk ('risiko') and breaking consistency with 'Bahaya rendah' in #340 and #465. Also fixes the subjectless 'Selain itu ialah...' clause.",
-      "resolved": true
-    },
-    {
-      "id": "i18n-json:records:low-hazard-nuisance-dust-avoid-breathing-kaq1hg#341",
-      "surface": "i18n-json",
-      "severity": "major",
-      "category": "terminology",
-      "english": "Low hazard nuisance dust; avoid breathing it.",
-      "backTranslation": "Low-risk nuisance dust; avoid breathing it.",
-      "translated": "Habuk gangguan berisiko rendah; elakkan daripada menyedutnya.",
-      "proposedFix": "Habuk gangguan dengan bahaya rendah; elakkan daripada menyedutnya.",
-      "rationale": "Translates 'Low hazard' as 'berisiko rendah' ('low-risk'), conflating chemical hazard ('bahaya') with situational risk ('risiko') and contradicting 'Bahaya rendah' in #340 and #465.",
-      "resolved": true
-    },
-    {
       "id": "i18n-json:records:high-silica-devon-ball-clay-with-all38y#343",
       "surface": "i18n-json",
       "severity": "minor",
@@ -563,30 +491,6 @@
       "translated": "Pekatan kianit mentah Virginia (92–98% Al2O3·SiO2 dengan 2–8% kuarza). Hablurnya yang berbentuk bilah saling mengunci untuk meningkatkan kekuatan mentah dan mengembang secara tidak berbalik apabila bertukar menjadi mulit sekitar 1200–1450 °C, sekali gus mengimbangi pengecutan jasad tanah liat dan meningkatkan ketahanan kejutan terma dalam resipi arca, raku, perkakas tahan api dan salutan pelindung rak.",
       "proposedFix": "Pekatan kianit mentah Virginia (92–98% Al2O3·SiO2 dengan 2–8% kuarza). Hablurnya yang berbentuk bilah saling mengunci untuk meningkatkan kekuatan mentah dan mengembang secara tidak berbalik apabila bertukar menjadi mulit sekitar 1200–1450 °C, sekali gus mengimbangi pengecutan jasad tanah liat dan meningkatkan ketahanan kejutan terma dalam resipi arca, raku, perkakas masak tahan api dan salutan pelindung rak.",
       "rationale": "'perkakas tahan api' is too generic for ceramic 'flameware' (direct-flame cookware) and caused Stage A to back-translate it as 'kiln furniture'; 'perkakas masak tahan api' (matching 'perkakas masak' in ms.md) makes the meaning unmistakable.",
-      "resolved": true
-    },
-    {
-      "id": "i18n-json:records:low-hazard-alkaline-polymer-solution-ph-wb3l5n#496",
-      "surface": "i18n-json",
-      "severity": "major",
-      "category": "terminology",
-      "english": "Low hazard alkaline polymer solution (pH 9.5–11.5); avoid eye contact and protect from freezing.",
-      "backTranslation": "Low-risk alkaline polymer solution (pH 9.5–11.5); avoid eye contact and protect from freezing.",
-      "translated": "Larutan polimer beralkali berisiko rendah (pH 9.5–11.5); elakkan terkena mata dan lindungi daripada pembekuan.",
-      "proposedFix": "Larutan polimer beralkali dengan bahaya rendah (pH 9.5–11.5); elakkan terkena mata dan lindungi daripada pembekuan.",
-      "rationale": "Translates 'Low hazard' as 'berisiko rendah' ('low-risk'), conflating intrinsic chemical hazard ('bahaya') with exposure-dependent risk ('risiko') and contradicting 'Bahaya rendah' in #340 and #465.",
-      "resolved": true
-    },
-    {
-      "id": "i18n-json:safety:medical-advice-about-a-child-by-11tryts#660",
-      "surface": "i18n-json",
-      "severity": "major",
-      "category": "safety_meaning",
-      "english": "Medical advice about a child, by phone, from nurses or doctors. Hours vary by prefecture; in every prefecture it runs after midnight. The prefectures'' pages we read say the advice is free and the caller pays for the call.",
-      "backTranslation": "Medical advice about children, by phone, from a nurse or doctor. Operating hours vary by region; in every region it operates after midnight. The regional pages we read state advice is free and the caller pays the call charge.",
-      "translated": "Nasihat perubatan mengenai kanak-kanak, melalui telefon, daripada jururawat atau doktor. Waktu operasi berbeza mengikut wilayah; di setiap wilayah ia beroperasi selepas tengah malam. Halaman wilayah yang kami baca menyatakan nasihat adalah percuma dan pemanggil membayar caj panggilan.",
-      "proposedFix": "Nasihat perubatan mengenai kanak-kanak, melalui telefon, daripada jururawat atau doktor. Waktu operasi berbeza mengikut wilayah; di setiap wilayah ia beroperasi melepasi tengah malam. Halaman wilayah yang kami baca menyatakan nasihat adalah percuma dan pemanggil membayar caj panggilan.",
-      "rationale": "'ia beroperasi selepas tengah malam' ('it operates after midnight') lacks a continuation marker and invites the misreading that Japan's #8000 children's helpline only opens after midnight, rather than running past midnight; 'ia beroperasi melepasi tengah malam' ('it operates past midnight') removes that safety-critical ambiguity.",
       "resolved": true
     },
     {

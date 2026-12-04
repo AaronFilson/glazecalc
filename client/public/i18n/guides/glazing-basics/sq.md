@@ -123,7 +123,7 @@ Label: Humbja gjatë kalcinimit
 | Kaolina                                    | Rreth 12–14%, kryesisht ujë i lidhur në kristalet e saj                         |
 | Feldspatet                                 | Nën 1%                                                                          |
 
-Gazi që del pasi glazura fillon të shkrihet duhet të kalojë me flluska nëpër të, duke shkaktuar, me fjalët e Digitalfire, «flluska, fluska të mëdha, vrima gjilpëre, mbledhje në ishuj». Në një provë të Digitalfire, talku vazhdoi të lëshonte gaz deri rreth {{1650 °F; 899 °C}}. Fritat, materialet e **kalcinuara** {{en: calcined}} (të ngrohura paraprakisht për t'u larguar gazet) dhe ndryshimet në pjekje ndihmojnë të gjitha.
+Gazi që del pasi glazura fillon të shkrihet duhet të kalojë me flluska nëpër të, duke shkaktuar, me fjalët e Digitalfire, «flluska, flluska të mëdha, vrima gjilpëre, mbledhje në ishuj». Në një provë të Digitalfire, talku vazhdoi të lëshonte gaz deri rreth {{1650 °F; 899 °C}}. Fritat, materialet e **kalcinuara** {{en: calcined}} (të ngrohura paraprakisht për t'u larguar gazet) dhe ndryshimet në pjekje ndihmojnë të gjitha.
 
 Librat e vjetër e bëjnë këtë aritmetikë me dorë, me **peshë molekulare** (pesha e një moli materiali ose oksidi) dhe **peshë ekuivalente** (pesha e një materiali që siguron një mol oksidi). Sipas llogaritjes sonë, rreth 100 g shkumës sigurojnë një mol, 56 g, oksid kalciumi. Një llogaritës i kryen të dyja.
 
@@ -254,7 +254,7 @@ Label: Defektet e zakonshme të glazurës
 
 ## Siguria ushqimore {#food-safety}
 
-**Çlirimi i metaleve** {{en: leaching}} është tretja e metaleve nga një glazurë e pjekur në ushqim ose pije, dhe një glazurë mund të duket e përsosur dhe prapëseprapë ta bëjë këtë. Provat ligjore e zhytnë enën e pjekur në një tretësirë acidike dhe masin plumbin dhe kadmiumin që dalin.
+**Çlirimi i metaleve** {{en: leaching}} është tretja e metaleve nga një glazurë e pjekur në ushqim ose pije, dhe një glazurë mund të duket e përsosur dhe prapëseprapë ta bëjë këtë. Provat ligjore e zhytin enën e pjekur në një tretësirë acidike dhe masin plumbin dhe kadmiumin që dalin.
 
 ### Pa plumb nuk është njësoj si e sigurt për ushqim
 

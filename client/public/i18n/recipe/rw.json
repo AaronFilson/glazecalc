@@ -650,7 +650,7 @@
       "high": "Itwikwa ryinshi, cone 9–11",
       "top": "Itwikwa ryinshi cyane, cone 12 n’ayirenze"
     },
-    "shownFor": "Nta tiwikwa ryatoranyijwe, imibare yerekanwe ni iya: {band}. Itwikwa ribikwa hamwe na resiperi.",
+    "shownFor": "Nta twikwa ryatoranyijwe, imibare yerekanwe ni iya: {band}. Itwikwa ribikwa hamwe na resiperi.",
     "cone": "Iyi ni imibare y’uru rutonde ya cone {cone}.",
     "caption": "Unity formula ugereranyije na {name}, mu moles",
     "oxide": "Oxide",
@@ -803,7 +803,7 @@
     "joined": "{count, plural, one {Umubare umwe} other {Imibare imwe}} muri iyi nyandiko ushobora gusomwa mu buryo bubiri, nka “{example}”: nk’umubare umwe, {value, number}, cyangwa nk’inkingi ebyiri, {first} na {last}. Hitamo uko {count, plural, one {usomwa} other {zisomwa}}; gusoma ubundi bisimbuza imirongo iri hepfo.",
     "readAsOneNumber": "Soma {example} nk’umubare umwe, {value, number}",
     "readAsColumns": "Soma {first} na {last} nk’inkingi ebyiri",
-    "tooMany": "Hereke resiperi {max} za mbere gusa. Shyiramo izisigaye zimaze kubikwa izi.",
+    "tooMany": "Herekanwa resiperi {max} za mbere gusa. Shyiramo izisigaye zimaze kubikwa izi.",
     "readCount": "{count, plural, one {Soma resiperi #} other {Soma resiperi #}}, {lines, plural, one {umurongo #} other {imirongo #}} byose hamwe.",
     "nothingRead": "Nta materials zabonetse mu nyandiko. Shyira buri material ku murongo wayo wenyine, hamwe na amount yayo.",
     "untitled": "Resiperi yashyizwemo {number}",

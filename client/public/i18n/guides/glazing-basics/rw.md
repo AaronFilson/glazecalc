@@ -444,7 +444,7 @@ Silica (SiO₂)
 : Glass former; ikitwa kandi flint cyangwa quartz.
 
 Silica to alumina ratio
-: Silica igabanijwe kuri alumina muri unity formula: iyo iri hejuru bishoboka ko igloss, iyo iri hasi bikagenda bikaba matte.
+: Silica igabanijwe kuri alumina muri unity formula: iyo iri hejuru bishoboka ko iba gloss, iyo iri hasi bikagenda bikaba matte.
 
 Slip na engobe
 : Ibumba riri mu mazi; engobe ni agakoti gasa na slip gafite ibindi bitari ibumba byinshi.

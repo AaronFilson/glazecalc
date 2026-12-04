@@ -247,7 +247,7 @@ Cones zisomwa kabiri: unyuze mu peephole mu gihe itanura ritwika, no mu ntoki za
 
 **Peephole** ni umwobo muto unyura mu rukuta rw’itanura, ufunzwe n’umufuniko ukurwaho. Ntukarebemo utambaye igikoresho cyo kurinda amaso. Orton ivuga ko "Ibirahure by’abasuderi bigomba gukoreshwa kugira ngo wirinde gukomereka amaso. Ibirahure by’izuba ntibisabwa." Ibirahure bya welding by’igicucu 3, bifite rating ya infrared, ni byo akenshi bisabwa; ujye ku gicucu cyijimye kurushaho niba nyuma ubona utuntu.
 
-- **Guide cone** itangiye kunama bisobanura ko iherezo rari hafi: reba neza kuva aho.
+- **Guide cone** itangiye kunama bisobanura ko iherezo riri hafi: reba neza kuva aho.
 - Cone imaze gutangira, ifata iminota 15 kugeza 25 kugira ngo inamye (igitabo gishya cya Orton kivuga 15 kugeza 22), buhoro mbere, hanyuma vuba iyo irenze igice cy’inzira, ku isaha 3.
 - **Firing cone** irarangiye iyo ingingo yayo iringaniye n’umurenge wayo.
 
@@ -308,7 +308,7 @@ Nta mabwiriza y’uwakoze cyangwa uwagurishije ku bijyanye no gushyira SK cones 
 
 ### Guide, firing na guard cones
 
-Cones zigurishwa kandi zishyirwa nk’eshatu: guide cone, firing cone ku ntego, na guard cone. Fata firing cone nk’umubare wa SK resiperi yawe cyangwa ibumba ryawe rivuga, guide cone nk’iyegereye ikonje (umurongo umwe hejuru mu mbonerahamwe) na guard cone nk’iyegereye ishyushye. Guide cone itangiye kunama, iherezo rirehe; guard cone inamye, itwikwa ryarenze.
+Cones zigurishwa kandi zishyirwa nk’eshatu: guide cone, firing cone ku ntego, na guard cone. Fata firing cone nk’umubare wa SK resiperi yawe cyangwa ibumba ryawe rivuga, guide cone nk’iyegereye ikonje (umurongo umwe hejuru mu mbonerahamwe) na guard cone nk’iyegereye ishyushye. Guide cone itangiye kunama, iherezo riregereje; guard cone inamye, itwikwa ryarenze.
 
 ### Imbonerahamwe ya SK
 

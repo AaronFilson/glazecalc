@@ -105,7 +105,7 @@
   "digits-choices": "Imibare ishobora kugaragara nk’uko bisanzwe aho uri (auto), nk’imibare 0–9 (western) cyangwa mu mibare y’ururimi rwawe (native).",
   "shelf-invalid": "Shelf ni urutonde rw’ibikoresho bigera kuri {most}.",
   "shelf-full": "Shelf ishobora gufata ibikoresho bigera kuri {most} gusa. Nta kintu cyahinduwe.",
-  "shelf-material-unknown": "Icyo kikoresho ntikiri mu materials zawe cyangwa mu isomero rya Glazecalc.",
+  "shelf-material-unknown": "Icyo gikoresho ntikiri mu materials zawe cyangwa mu isomero rya Glazecalc.",
   "shelf-nothing-to-undo": "Nta mpinduka ku shelf zo gusubiza inyuma.",
   "prices-invalid": "Ibiciro ni urutonde rw’ibikoresho bigera kuri {most}, buri kimwe gifite igiciro kuri kilogarama ya 0 cyangwa kirenzeho.",
   "missing-information": "Hari amakuru akenewe abuze",

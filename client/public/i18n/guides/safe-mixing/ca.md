@@ -99,7 +99,7 @@ L’HSE indica que una mascareta «normalment no cal» quan el pesatge i la barr
 
 - obriu sacs o aboqueu pols;
 - peseu pols i les remeneu dins l’aigua;
-- rasqueu, escatxeu o moleu esmalt sec o bescuit;
+- rasqueu, escateu o moleu esmalt sec o bescuit;
 - feu qualsevol neteja en sec o buideu un aspirador;
 - polvoritzeu esmalt (dins d’una cabina: vegeu més avall).
 
@@ -121,7 +121,7 @@ La pols que es diposita a terres, taules i roba torna a passar a l’aire cada v
 
 ### Roba, menjar i mans
 
-- **Porteu roba exclusiva del taller** d’un teixit tupit que no atrapi la pols, i renteu-la sovint (Utah suggereix cada setmana), separada de la resta de la bugada. L’HSE assenyala que la roba polsosa continua exposant-vos un cop acabada la feina, així que us recomanem canviar-vos abans d’entrar a la resta de la casa.
+- **Porteu roba exclusiva del taller** d’un teixit atapeït que no atrapi la pols, i renteu-la sovint (Utah suggereix cada setmana), separada de la resta de la bugada. L’HSE assenyala que la roba polsosa continua exposant-vos un cop acabada la feina, així que us recomanem canviar-vos abans d’entrar a la resta de la casa.
 - **Prohibit menjar, beure o fumar al taller.** Com diu Digitalfire, «ningú no hauria de confondre el carbonat de bari amb el sucre de taula quan es fa un cafè». Etiqueteu tots els recipients.
 - **Renteu-vos les mans** abans de menjar, beure, fumar o anar al lavabo, i netegeu-vos sota les ungles. Feu servir aigua tèbia i sabó suau en lloc d’un netejador abrasiu.
 
