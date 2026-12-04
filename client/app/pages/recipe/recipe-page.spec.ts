@@ -10,7 +10,16 @@ import { askBeforeLeaving } from '../../core/leave.guard';
 import { Additive, Material, Recipe, RecipeMaterial } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { PreferencesService } from '../../core/preferences.service';
-import { answer, API, fieldProblem, httpMock, settle, testProviders, text } from '../../testing/test-providers';
+import {
+  answer,
+  API,
+  fieldProblem,
+  httpMock,
+  settle,
+  testProviders,
+  text,
+  waitFor
+} from '../../testing/test-providers';
 import { MOLAR_MASS } from '../../../../lib/chemistry';
 import { RecipeError } from '../../../../lib/recipe/messages';
 import { formatLocale } from '../../shared/format';
@@ -3653,24 +3662,22 @@ describe('RecipePage', () => {
         page['reset']();
         await settle(fixture);
         const opening = page['openFamousParam']('shino');
-        await new Promise((r) => setTimeout(r, 15));
-        httpMock()
-          .expectOne('/i18n/famous-glazes/en/shino.json')
-          .flush({
-            slug: 'shino',
-            names: { en: 'Shino' },
-            native: { name: '志野', lang: 'ja' },
-            lead: false,
-            firing: { cone: '10', atmosphere: 'reduction' },
-            recipe: {
-              lines: [
-                { record: WHITING, amount: 20 },
-                { record: SILICA, amount: 80 }
-              ],
-              additives: []
-            },
-            versions: {}
-          });
+        const shinoReq = await waitFor(() => httpMock().expectOne('/i18n/famous-glazes/en/shino.json'));
+        shinoReq.flush({
+          slug: 'shino',
+          names: { en: 'Shino' },
+          native: { name: '志野', lang: 'ja' },
+          lead: false,
+          firing: { cone: '10', atmosphere: 'reduction' },
+          recipe: {
+            lines: [
+              { record: WHITING, amount: 20 },
+              { record: SILICA, amount: 80 }
+            ],
+            additives: []
+          },
+          versions: {}
+        });
         await opening;
         await settle(fixture);
         expect(page['title']()).toBe('Shino');
@@ -3679,26 +3686,24 @@ describe('RecipePage', () => {
         page['reset']();
         await settle(fixture);
         const openingLead = page['openFamousParam']('iznik');
-        await new Promise((r) => setTimeout(r, 15));
-        httpMock()
-          .expectOne('/i18n/famous-glazes/en/iznik.json')
-          .flush({
-            slug: 'iznik',
-            names: { en: 'İznik' },
-            native: { name: 'İznik', lang: 'tr' },
-            lead: true,
-            firing: { celsius: 950, atmosphere: 'oxidation' },
-            leadFree: { tested: false, note: { en: '' }, celsius: 1050, additives: [], prefer: [] },
-            versions: {
-              US: {
-                verdict: 'close',
-                lines: [
-                  ['Ferro Frit 3110', 75],
-                  ['Silica', 25]
-                ]
-              }
+        const iznikReq = await waitFor(() => httpMock().expectOne('/i18n/famous-glazes/en/iznik.json'));
+        iznikReq.flush({
+          slug: 'iznik',
+          names: { en: 'İznik' },
+          native: { name: 'İznik', lang: 'tr' },
+          lead: true,
+          firing: { celsius: 950, atmosphere: 'oxidation' },
+          leadFree: { tested: false, note: { en: '' }, celsius: 1050, additives: [], prefer: [] },
+          versions: {
+            US: {
+              verdict: 'close',
+              lines: [
+                ['Ferro Frit 3110', 75],
+                ['Silica', 25]
+              ]
             }
-          });
+          }
+        });
         await openingLead;
         await settle(fixture);
         expect(page['title']()).toContain('İznik');
