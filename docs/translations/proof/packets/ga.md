@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Irish (`ga`)
 
-- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L0
+- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/ga.md`](../ga.md) (`0` `Native check` hits, `92` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `49` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
@@ -71,4 +71,4 @@ No `Native check` glossary table rows found; check prose notes in the style shee
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language ga` to populate).
+- **Spellcheck (1A):** 0 probable typos, 775 frequent unknown tokens.

@@ -254,7 +254,7 @@
     "fairIntro": "Glazecalc veikia viename mažame serveryje, kuriuo dalijasi visi. Naudodamiesi įsipareigojate:",
     "fairAttack": "nebandyti patekti į serverį, svetainę ar kitų žmonių paskyras ir nebandyti svetainės išjungti. Jei rasite saugumo problemą, praneškite apie ją, kaip prašo <security>saugumo politika</security>, ir nebandykite jos tikrinti su kitų žmonių duomenimis.",
     "fairLoad": "nesiųsti jam daugiau užklausų, nei jis gali atlaikyti, ir neapeiti ribų, kaip dažnai galima ką nors daryti. Tos ribos išlaiko svetainę veikiančią visiems, ir jos gali keistis.",
-    "fairScrape": "nekopijuoti svetainės visos tinklo vorele ar scenarijumi. Viskas, iš ko ji sukurta, jos kodas ir duomenys, jau yra <source>svetainėje GitHub</source>.",
+    "fairScrape": "nekopijuoti svetainės visos tinklo voru ar scenarijumi. Viskas, iš ko ji sukurta, jos kodas ir duomenys, jau yra <source>svetainėje GitHub</source>.",
     "fairAccounts": "nekurti papildomų paskyrų ar bandomųjų laikotarpių ribai apeiti ir nenaudoti kito žmogaus paskyros.",
     "fairMail": "nenaudoti registracijų, slaptažodžio atkūrimų ar bendrinimo nuorodų siųsti žmonėms el. laiškų ar nuorodų, kurių jie neprašė.",
     "fairHarm": "neįrašyti ir nebendrinti nieko neteisėto ar žalingo, taip pat to, kuo neturite teisės dalytis.",

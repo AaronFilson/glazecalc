@@ -1143,7 +1143,7 @@
     "stepRecipe": "Receta",
     "stepAmounts": "Cantidades",
     "stepCheck": "Comprobar",
-    "amountsHint": "Escribe cada cantidad. Enter pasa a la siguiente cantidad.",
+    "amountsHint": "Escriba cada cantidad. Enter pasa a la siguiente cantidad.",
     "back": "Atrás",
     "next": "Siguiente"
   }

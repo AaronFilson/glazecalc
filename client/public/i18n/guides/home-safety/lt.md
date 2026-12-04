@@ -83,7 +83,7 @@ Niekada nepilkite glazūros ar vandens, kuriame skalavote glazūros įrankius, �
 
 Siūlome tą kibirą laikyti uždengtą: nuosėdose yra tie patys metalai kaip ir glazūroje, o gyvūnai geria stovintį vandenį. Atliekų šalinimo taisyklės skiriasi priklausomai nuo vietos, todėl patikrinkite kiekvieno produkto saugos duomenų lapą, o jei abejojate, pasiteiraukite savivaldybėje ar vandens tiekimo įmonėje.
 
-Kai kurios dirbtuvės išdžiovintas nuosėdas prieš išmesdamos išdegia. Jos dedamos į atliekamą dubenį, kurį bus galima paaukoti: po degimo dubens nebebus galima naudoti. Dubenį pripildykite tik iki ketvirčio, nes nuosėdos lydydamosi puta ir burbuliuoja, ir uždenkite jį lėkšte. Pastatykite jį ant apsauga padengtos krosnies plokštės ar atliekamos plokštelės, jei kartais išbėgtų. Degimas nuosėdas paverčia stiklu, kuris metalus sulaiko daug tvirčiau nei birūs milteliai, todėl sąvartyne jis saugesnis. Su sausomis nuosėdomis elkitės kaip su sausa glazūra: dėvėkite respiratorių ir nekelkite dulkių.
+Kai kurios dirbtuvės išdžiovintas nuosėdas prieš išmesdamos išdega. Jos dedamos į atliekamą dubenį, kurį bus galima paaukoti: po degimo dubens nebebus galima naudoti. Dubenį pripildykite tik iki ketvirčio, nes nuosėdos lydydamosi puta ir burbuliuoja, ir uždenkite jį lėkšte. Pastatykite jį ant apsauga padengtos krosnies plokštės ar atliekamos plokštelės, jei kartais išbėgtų. Degimas nuosėdas paverčia stiklu, kuris metalus sulaiko daug tvirčiau nei birūs milteliai, todėl sąvartyne jis saugesnis. Su sausomis nuosėdomis elkitės kaip su sausa glazūra: dėvėkite respiratorių ir nekelkite dulkių.
 
 ## Dulkių sulaikymas dirbtuvėje {#keeping-dust-in-the-studio}
 
