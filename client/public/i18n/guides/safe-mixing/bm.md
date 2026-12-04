@@ -9,7 +9,7 @@ Farati mɛɛnnen jɔyɔrɔba glaze{{en: glaze}} baara la ye buguri ye, san fɛ b
 
 Ni a ninakilila waati jan kɔnɔ, a bɛ se ka **silicosis** (fɔgɔfɔgɔ bana) lase, fɔgɔfɔgɔ bana min HSE b’a fɔ ko a "juguman don ani a tɛ kɔsegi" ani a bɛ se ka "barika-bɔ to-ta ani saya joona lase". A bɛ se ka **COPD** (chronic obstructive pulmonary disease: fɔgɔfɔgɔ-sira fununni mɛɛnnen ni emphysema) lase fana, sigarɛti-minni bɛ min juguya. IARC, Diɲɛ Kɛnɛya Tɔn ka kansɛri tɔn, bɛ silica kirisitalɛn ninakililen bila Jɛkulu 1 kɔnɔ, "bɛ kansɛri lase mɔgɔ ma".
 
-Silica tɛ yɛlɛma sisaw ye kiln{{en: kiln}} kɔnɔ, ani glaze sumalen tɛ ninakili farati ye fo ni a fiyɛra: fiyɛ-bugu bɛ silica ta ani a bɛ ja ka kɛ buguri ye (Fiyɛli lajɛ, duguma). Waati minnu ka kan ka janto u la ye tuma min baarakɛminɛn jalen don: bɔrɔw dayɛlɛnni, pɛsɛli, mugu lamagali ji kɔnɔ, ani bɔnniw, fiyɛ-tɛmɛw ani nɔgɔw saniyali ni u jara kokura ka kɛ buguri ye.
+Silica tɛ yɛlɛma sisaw ye kiln{{en: kiln}} kɔnɔ, ani glaze ɲiginnen tɛ ninakili farati ye fo ni a fiyɛra: fiyɛ-bugu bɛ silica ta ani a bɛ ja ka kɛ buguri ye (Fiyɛli lajɛ, duguma). Waati minnu ka kan ka janto u la ye tuma min baarakɛminɛn jalen don: bɔrɔw dayɛlɛnni, pɛsɛli, mugu lamagali ji kɔnɔ, ani bɔnniw, fiyɛ-tɛmɛw ani nɔgɔw saniyali ni u jara kokura ka kɛ buguri ye.
 
 ### Kunbɛn dan hakɛw
 
@@ -18,13 +18,13 @@ Baarakɛyɔrɔ sariyaw bɛ **kunbɛn dan hakɛ** sigi: silica caya danba baarak�
 Table: Baarakɛyɔrɔ dan hakɛw silica kirisitalɛn ye min bɛ don fɔgɔfɔgɔ la (lɛrɛ 8 cɛmancɛ)
 Label: Silica kunbɛn dan hakɛw
 
-| Mara           |              Dan hakɛ | Kɔrɔsili sɛbɛnw                                                                           |
-| -------------- | --------------------: | ----------------------------------------------------------------------------------------- |
-| Etazini        | 0.05 mg/m³ (50 µg/m³) | OSHA ka dan hakɛ. Baarakɛtigilaw ka kan ka baara daminɛ 25 µg/m³ la, "baara-daminɛ hakɛ". |
-| UK             |             0.1 mg/m³ | Kunbɛn fana ka kan ka mara "dɔgɔman i n’a fɔ a bɛ se ka kɛ hakilima la".                  |
-| Erɔpu Kɛlɛkɛlɛ |             0.1 mg/m³ | Dan hakɛ wajibiyalen (Sariya 2017/2398). Tɔn-jamana dɔw bɛ dɔgɔmanw sigi.                 |
-| Ositali        |            0.05 mg/m³ | Kabini Zuwen 2020. Zuwen 2026 la, minisiri camanba ma dɛmɛ don jiginni na fo 0.025.       |
-| Nuwɛlɛ Zelandi |           0.025 mg/m³ | Kabini 2023. WorkSafe ka sariyaw ye ɲɛminɛkan ye, sariya dan hakɛw tɛ.                    |
+| Mara               |              Dan hakɛ | Kɔrɔsili sɛbɛnw                                                                           |
+| ------------------ | --------------------: | ----------------------------------------------------------------------------------------- |
+| Etazini            | 0.05 mg/m³ (50 µg/m³) | OSHA ka dan hakɛ. Baarakɛtigilaw ka kan ka baara daminɛ 25 µg/m³ la, "baara-daminɛ hakɛ". |
+| UK                 |             0.1 mg/m³ | Kunbɛn fana ka kan ka mara "dɔgɔman i n’a fɔ a bɛ se ka kɛ hakilima la".                  |
+| Erɔpu Kelenya (EU) |             0.1 mg/m³ | Dan hakɛ wajibiyalen (Sariya 2017/2398). Tɔn-jamana dɔw bɛ dɔgɔmanw sigi.                 |
+| Ositali            |            0.05 mg/m³ | Kabini Zuluye 2020. Zuwen 2026 la, minisiri camanba ma dɛmɛ don jiginni na fo 0.025.      |
+| Nuwɛlɛ Zelandi     |           0.025 mg/m³ | Kabini 2023. WorkSafe ka sariyaw ye ɲɛminɛkan ye, sariya dan hakɛw tɛ.                    |
 
 Ɲɛ dɔw bɛ 0.025 mg/m³ fɔ Ositali ye, nka dan hakɛ sɛbɛ ye 0.05 ye halibi. Cogo o cogo, laadilikan ye kelen ye: buguri mara dɔgɔmanba la i bɛ se min ma.
 
@@ -52,15 +52,15 @@ Lakana fanba bɛ bɔ taabolow la, minɛnw tɛ. HSE ka laadilikan bɔgɔbaara yɔ
 - **Datugulanw to u kan** waati o waati maralan tɛ baara la, ni pɛsɛlan ni fiyɛ cɛma bɛ a la.
 - **Baara kɛ kɛnɛma fiɲɛ-tɛmɛ la.** Pɛsɛli kɛ ka jan daw, fenɛtiriw ani taama-siraw la, ani mɔgɔ tɔw mara kɛnɛma so la.
 - **Mugu fara ji kan.** An b’a laadili ka ji bila fiyɛ kɔnɔ fɔlɔ ani ka mugu fara a kan dɔɔnin-dɔɔnin, sanni ka ji bɔn mugu jalen kuru kan. Nin ye baarakɛcogo gansan ye, sariya tɛ ka bɔ sɛbɛn bolow la.
-- **A lamaga ni lamagalan ye,** i bolow tɛ, ani bolokɔni-masikiw don.
-- **A mara sumalen na.** Bɔnni sumalenw saniyali kɛ "walasa u kana ja", ani nɔgɔ sumalenw mara maralan datugulen kɔnɔ.
-- **Janto bɔrɔw la.** Bɔrɔw bɛ buguri ta kɛnɛma. Bɔrɔ lankolonw kɔrɔsi k’u kɔrɔn dɔɔnin-dɔɔnin ani k’u bila bɔrɔ kɔnɔ sani k’u fili.
+- **A lamaga ni lamagalan ye,** i bolow tɛ, ani ganiw don.
+- **A mara ɲiginnen na.** Bɔnni ɲiginnenw saniyali kɛ "walasa u kana ja", ani nɔgɔ ɲiginnenw mara maralan datugulen kɔnɔ.
+- **Janto bɔrɔw la.** Bɔrɔw bɛ buguri ta kɛnɛma. Bɔrɔ lankolonw kɔrɔsi k’u kuru dɔɔnin-dɔɔnin ani k’u bila bɔrɔ kɔnɔ sani k’u fili.
 - **Muguw mara** datugulen, ka bɔ duguma ani ka jan mɔgɔw bɛ taama yɔrɔ min na.
 
 ### Taabolo-sira hakilima
 
-1. Glaze sumalen ɲagamilen kaban san, ani ka tɛmɛ mugu kan.
-2. Mugu ɲagami kɔrɔ fiɲɛ-bɔlan datugulen kɔrɔ, walima kɛnɛma fiɲɛ sigilen na ka jan mɔgɔ tɔw la; ninakilimasiki sɛbɛ don ko fila bɛɛ la.
+1. Glaze ɲiginnen ɲagamilen kaban san, ani ka tɛmɛ mugu kan.
+2. Mugu ɲagami fiɲɛ-bɔlan datugulen kɔrɔ, walima kɛnɛma fiɲɛ sigilen na ka jan mɔgɔ tɔw la; ninakilimasiki sɛbɛ don ko fila bɛɛ la.
 3. So kɔnɔ fiɲɛ-bɔlan kɔ: ninakilimasiki sɛbɛ, tali dɔɔnin-dɔɔnin, datugulanw u kan, ani saniyali ji la o yɔrɔnin bɛɛ.
 
 Nin sira ye an ka laadilikan ye, min jɔra HSE ka sariya kan ka mugu bali fɔlɔ. Pɛsɛli ni ɲagamili ko la taabolo ni taabolo, [Glaze bɛ dilan cogo di](/guides/making-a-glaze) lajɛ.
@@ -84,18 +84,18 @@ Sugu kɔrɔtalen bɛ fɛn misɛnni taa bonba tɛgɛ. Sɛbɛn bolow tɛ bɛn Osit
 
 ### Bɛnni ni datuguli
 
-Masiki min bɛ woyo bɛ buguri bila ka don a kɛrɛw fɛ, a sugu o sugu. HSE bɛ kɔlɔsili kɛ ko bon-si surunw ni bon-siw "b’a kɛ a tɛ se ka datuguli ɲuman sɔrɔ".
+Masiki min bɛ woyo bɛ buguri bila ka don a kɛrɛw fɛ, a sugu o sugu. HSE bɛ kɔlɔsili kɛ ko bɔnsi surunw ni bɔnsiw "b’a kɛ a tɛ se ka datuguli ɲuman sɔrɔ".
 
-- **Bon-si li surunya la sani i ka baara kɛ.** Ɲɛminɛkan bɛ danfara "li-saniyalen" ka kan ka kɛ surun cogo min na. UK dilanbaga dɔ, min bɛ HSE fɔ, b’a fɔ ko a lilen bɛ lɛrɛ 8 kɔnɔ baara daminɛni na. Ositali ni Nuwɛlɛ Zelandi bɛnni-kɔrɔbɔli sariya bɛ li ɲini sani bɛnni-kɔrɔbɔli ka kɛ, "ka fisa lɛrɛ 12 kɔnɔ". Bon-si lili surunya la sani i ka baara kɛ bɛ fila bɛɛ dafa.
-- **Ni i bɛ bon-si mara,** **ninakilimasiki moto-tigi** nɔgɔman (PAPR: kufɛ walima kunkolo-datugulan ni fiɲɛfiyɛlan ye min bɛ fiɲɛ filitirilen di) mako tɛ ɲɛda datuguli la.
+- **Bɔnsi li waati surun na sani i ka baara kɛ.** Ɲɛminɛkan bɛ danfara "li-saniyalen" ka kan ka kɛ surun cogo min na. UK dilanbaga dɔ, min bɛ HSE fɔ, b’a fɔ ko a lilen bɛ lɛrɛ 8 kɔnɔ baara daminɛni na. Ositali ni Nuwɛlɛ Zelandi bɛnni-kɔrɔbɔli sariya bɛ li ɲini sani bɛnni-kɔrɔbɔli ka kɛ, "ka fisa lɛrɛ 12 kɔnɔ". Bɔnsi lili waati surun na sani i ka baara kɛ bɛ fila bɛɛ dafa.
+- **Ni i bɛ bɔnsi mara,** **ninakilimasiki moto-tigi** nɔgɔman (PAPR: kufɛ walima kunkolo-datugulan ni fiɲɛfiyɛlan ye min bɛ fiɲɛ filitirilen di) mako tɛ ɲɛda datuguli la.
 - **Bonya bɛnnen ta.** Bɛnni juguman ye woyoli kunba ye. Baarakɛyɔrɔw bɛ **bɛnni-kɔrɔbɔli** kɛ, sɛgɛsɛgɛli ko masiki kɛrɛnkɛrɛnnen dɔ bɛ datugu ɲɛda kɛrɛnkɛrɛnnen dɔ kan. So kɔnɔ, an b’a laadili ka tugu dilanbaga ka ɲɛminɛkanw kɔ datuguli sɛgɛsɛgɛli ye siɲɛ bɛɛ i b’a don.
 
 > [!NOTE]
-> An hakili la, bɛnni nafa ka bon ni sugu ye: N95, FFP2 walima P2 bɛnnen ka ɲɛ bɛ baara kɛ ka fisa tuma caman ni P100 nɔgɔlen ye.
+> An hakili la, bɛnni nafa ka bon ni sugu ye: N95, FFP2 walima P2 bɛnnen ka ɲɛ bɛ baara kɛ ka fisa tuma caman ni P100 bɛnbali (min ma nɔrɔ ka ɲɛ) ye.
 
 ### A bɛ don tuma min
 
-HSE b’a fɔ ko ninakilimasiki sɛbɛ "mako tɛ kɛ tuma caman" yɔrɔ min na pɛsɛli ni ɲagamili bɛ kɛ fiɲɛ-bɔlan datugulen kɔnɔ, nka "mako bɛ se ka kɛ a la marali ni saniyali ye". So baarakɛyɔrɔ camanba tɛ ni datugulan ye, o la an b’a laadili ka kelen don (N95, FFP2 walima P2 a dɔgɔyalenba la; P100, FFP3 walima P3 ka fisa) waati o waati i bɛ:
+HSE b’a fɔ ko ninakilimasiki sɛbɛ "mako tɛ kɛ tuma caman" yɔrɔ min na pɛsɛli ni ɲagamili bɛ kɛ fiɲɛ-bɔlan datugulen kɔnɔ, nka "mako bɛ se ka kɛ a la ladonni ni saniyali ye". So baarakɛyɔrɔ camanba tɛ ni datugulan ye, o la an b’a laadili ka kelen don (N95, FFP2 walima P2 a dɔgɔyalenba la; P100, FFP3 walima P3 ka fisa) waati o waati i bɛ:
 
 - bɔrɔw dayɛlɛn walima ka mugu bɔn;
 - muguw pɛsɛ k’u lamaga ji kɔnɔ;
@@ -145,8 +145,8 @@ Sɛbɛn bolo si tɛ fiɲɛ-boli jatew di tulon-baara kufɛ ye. Kufɛ kɔ, dannay
 HSE bɛ kɔlɔsili kɛ ko fiyɛli "bɛ se ka bugu-jiw labɔ ni RCS b’u kɔnɔ" (silica kirisitalɛn min bɛ don fɔgɔfɔgɔ la), ani ko "glaze bugu-jiw bɛ ja teliya la ka yɛlɛma buguri ye". Sɛbɛn bolo bɛɛ an ye min sɔrɔ b’a fɔ ka fiyɛ dɔrɔn kɛsu fiɲɛ-bɔlen kɔnɔ.
 
 - HSE bɛ datugulan bɔlen fɛ ani, "yɔrɔ min na a bɛ se ka kɛ, kɛsu ji-kɔtigi", min bɛ fiyɛ-tɛmɛ mina ji kɔnɔ.
-- Kɔlɔn-yɛlɛmabaga kɛ kɛsu kɔnɔ, nitirili bolokɔni-masikiw ni ninakilimasiki sɛbɛ don, ani kɛsu n’a filitiri saniyali kɛ sani fiyɛ-tɛmɛ ka ja.
-- Bisque buguri-bɔli ni pɛnsɔ ye sani glaze dali ka kɛ bɛ buguri dabɔ fana; an bɛ epɔnzi sumalen laadili o nɔ na.
+- Munumunulan (turntable) kɛ kɛsu kɔnɔ, nitirili ganiw ni ninakilimasiki sɛbɛ don, ani kɛsu n’a filitiri saniyali kɛ sani fiyɛ-tɛmɛ ka ja.
+- Bisque buguri-bɔli ni pɛnsɔ ye sani glaze dali ka kɛ bɛ buguri dabɔ fana; an bɛ epɔnzi ɲiginnen dɔɔnin laadili o nɔ na.
 
 > [!WARNING]
 > Ni kɛsu bɔlen t’i bolo, kana fiyɛ. Pɛnsɔ-da walima ji-kɔnɔ-bila kɛ o nɔ na: HSE bɛ pɛnsɔ-da ni ji-kɔnɔ-bila tɔgɔ fɔ i n’a fɔ siraw ka silica dɔgɔya fiɲɛ kɔnɔ.
@@ -174,7 +174,7 @@ Glaze baarakɛminɛnw bɛ caman fara a kan. Nɛgɛ oxide dɔw bɛ sisaw dabɔ, "
 
 - An bɛ garazi, bugu walima so sigilen kiln ye laadili sanni ka kɛ sigi-yɔrɔ ye, ani kelen i bɛ se ka min datugu denmisɛnw ni baganw kama, i n’a fɔ Skutt b’a laadili cogo min na.
 - **Yɔrɔ-lankolonw.** Sɛbɛn bolow bɛ danfara: Skutt bɛ inch 18 (46 cm) sigi a dɔgɔyalenba la ka bɔ kogo o kogo la walima **tasuma-ta fɛn** o tasuma-ta fɛn la (fɛn o fɛn bɛ se ka jɛni), k’a sɔrɔ CIRMA, Connecticut asiransi tɔn dɔ, bɛ foot 3 (0.9 m) laadili ka bɔ fɛn o fɛn bɛ jɛni la. Tugu i ka kiln ɲɛminɛsɛbɛn kɔ; a kɔ, inch 18 mara ka bɔ kogow la ani foot 3 ka bɔ fɛn o fɛn bɛ se ka jɛni la.
-- **Duguma.** Duguma tasuma-tabali kɛ i n’a fɔ simɛti walima karo, yiri, tapi walima vinili abada. Yiri, sɛbɛn ani yelenlanw mara ka jan kiln la.
+- **Duguma.** Duguma tasuma-tabali kɛ i n’a fɔ simɛti walima karo, kana yiri, tapi walima vinili kɛ abada. Yiri, sɛbɛn ani yelenlanw mara ka jan kiln la.
 - **Kuran-kow.** CIRMA bɛ kuran-sira kɛrɛnkɛrɛnnen laadili, kuran-juru-jan walima surge-lakana tɛ, bɔli kuran na jɛniliw cɛma, ani tasuma-fagalan foot 25 (7.6 m) kɔnɔ.
 - **So funteni.** Skutt b’a fɔ ka so mara {{38 °C; 100 °F}} kɔrɔ, walima kɔlɔsilan bɛ se ka kiln datugu. I n’a fɔ fiɲɛbɔlan tɛ funteni bɔ, so fitini mako bɛ se ka kɛ fiɲɛfiyɛlan na fana. Ji-bɔn-kunkolow ni funteni-kɔlɔsilanw mara kana sigi tɛrɛmɛ kiln san fɛ.
 - **Carbon monoxide kɔlɔsilan.** An ma sariya sɔrɔ min bɛ kelen wajibiyalen kɛ kiln kuranma ye, nka fɛn kɛnɛw jɛnili bɛ CO dabɔ, o la kɔlɔsilan kiln so kɔnɔ ani so minnu b’a kɛrɛ fɛ ye taabolo hakilima, sɔngɔ-dɔgɔman ye (lajɛ [I kana i ka denbaya baga](/guides/home-safety)).
@@ -183,48 +183,48 @@ Raku bɛ sisi ni CO hakɛ bonbaw dabɔ; Utah b’a laadili k’a kɛ kɛnɛma, k
 
 ## Baarakɛminɛnw minnu mako bɛ jantoli ba la {#materials}
 
-Glaze baarakɛminɛn camanba, ni silica, bɔgɔw, feldsparuw ani fritiw b’a la, olu ye buguri farati ye fɔlɔ, taabolow san fɛ bɛ min kɔlɔsi. Lisiti surunba dɔ ye bagama (tokisiki) ye a yɛrɛ la, ninakili, kununni walima wolo magali fɛ. Digitalfire b’a fara a kan ko izini kulɛri labɛnnenw ka lafiya ka bon kosɛbɛ ni oxide kɛnɛw ye tuma caman, ani ko "glaze bɛnbaliw minnu bɛ nɛgɛ bagamaw bɔ bɛ se ka dilan ka bɔ baarakɛminɛn o baarakɛminɛn na": dumuni lafiya bɛ dan glaze kɛcogo bɛɛ ma, fɛn kelen ma.
+Glaze baarakɛminɛn camanba, ni silica, bɔgɔw, feldsparuw ani fritiw b’a la, olu ye buguri farati ye fɔlɔ, taabolow san fɛ bɛ min kɔlɔsi. Lisiti surunba dɔ ye bagama (tokisiki) ye a yɛrɛ la, ninakili, kununni walima wolo magali fɛ. Digitalfire b’a fara a kan ko izini kulɛri labɛnnenw ka lafiya ka bon kosɛbɛ ni oxide kɛnɛw ye tuma caman, ani ko "glaze bɛnbaliw minnu bɛ nɛgɛ bagamaw bɔ bɛ se ka dilan ka bɔ baarakɛminɛn o baarakɛminɛn na": dumuni lafiya bɛ dan glaze kɛcogo bɛɛ ma, a tɛ dan fɛn kelen ma.
 
 **IARC jɛkulu** ye kansɛri jɛkulu-kɛli ye: Jɛkulu 1 kɔrɔ ye "bɛ kansɛri lase mɔgɔ ma", Jɛkulu 2A "a ka teli ka kansɛri lase mɔgɔ ma", Jɛkulu 2B "a bɛ se ka kansɛri lase mɔgɔ ma", ani Jɛkulu 3 "a tɛ se ka jɛkulu-kɛ a ka kansɛri-labɔli la mɔgɔ ma", min kɔrɔ ye dalilu dɔgɔmanba ka latigɛ fan fila si la.
 
 Table: Glaze baarakɛminɛnw minnu mako bɛ jantoli faralen na
 Label: Baarakɛminɛnw minnu mako bɛ jantoli ba la
 
-| Baarakɛminɛn                                            | Farati                                                                                                                                                                                                                                                             | Jantoli                                                                                                                                              |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Lead (Pb) fɛnw ni lead (Pb) fritiw                      | "Bagama ba ninakili walima kununni fɛ"; jɛnilen fo stoneware funteniw, lead (Pb) bɛ kɛ sisa ye.                                                                                                                                                                    | A bali; Digitalfire b’a fɔ dɔnniba dɔrɔn. A jate ko glaze o glaze tɛ taamasiɲɛ ni "lead-free" walima "leadless" ("lead-ntan") ye bɛ ni lead (Pb) ye. |
-| Barium carbonate                                        | A tɛ yelen ji la nka a bɛ yelen furu-asidi kɔnɔ; a bɛ dusukun ni fasaw gɔsi (dusukun-kɛcogo tiɲɛnen, potassium dɔgɔman).                                                                                                                                           | Barium frit walima strontium yɔrɔ min na glaze kɛcogo bɛ sira di; ninakilimasiki sɛbɛ; maralan taamasiɲɛlen.                                         |
-| Manganese dioxide                                       | Buguri walima sisa bɛ se ka **manganism** lase, hakili-sira bana i n’a fɔ Parkinson bana, tuma caman kunbɛn san 1 fo 3 kɔ. Sisa bɛ se ka metal fume fever lase.                                                                                                    | Izini kulɛri labɛnnen finmanw hakɛ dɔgɔmanw na o nɔ na; kiln fiɲɛbɔ.                                                                                 |
-| Potassium dichromate ni chrome oxide                    | Chromium(VI), i n’a fɔ dichromate kɔnɔ, ye IARC Jɛkulu 1 ye. O sɛbɛnni tɛ chromium(III) datugu, i n’a fɔ chrome oxide kɔnɔ.                                                                                                                                        | Dichromate bali. An bɛ chrome oxide minɛ i n’a fɔ farati-dɔgɔmanba, nka a buguri mara duguma.                                                        |
-| Cobalt                                                  | Cobalt(II) kɔgɔ yelenbagaw IARC 2A; cobalt(II) oxide 2B; Co₃O₄ finman Jɛkulu 3. Cobalt carbonate jɛkulu-kɛra EU kɔnɔ ko a bɛ se ka kansɛri lase ni a ninakilila, bɛ se ka den-wuli fanga tiɲɛ ani jigi b’a kan ko a bɛ jigin-sira filiw lase (H350i, H360F, H341). | Buguri mara duguma; izini kulɛri labɛnnenw finmanw ye.                                                                                               |
-| Nickel fɛnw                                             | University of Utah ka mɔgɔ kansɛri-labɔla dɔnnenw walima teli-kaw cɛma.                                                                                                                                                                                            | Izini kulɛri labɛnnenw sanni ka kɛ kɛmɛsarada bonbaw ye.                                                                                             |
-| Cadmium ni selenium, kɛnɛ walima izini kulɛri labɛnnenw | Cadmium fɛnw bɛ Utah ka mɔgɔ kansɛri-labɔla dɔnnenw walima teli-kaw cɛma.                                                                                                                                                                                          | "Dɔnnibaw dɔrɔn fɛ" (Digitalfire); izini kulɛri labɛnnen o izini kulɛri labɛnnen ka SDS kalan.                                                       |
-| Antimony ni vanadium                                    | Trivalent antimony (i n’a fɔ antimony trioxide kɔnɔ) IARC 2A; vanadium "bagama ba ninakili fɛ".                                                                                                                                                                    | Vanadium dɔnnibaw dɔrɔn ye; antimony buguri mara duguma.                                                                                             |
-| Copper ni zinc                                          | Kiln sisa bɛ se ka metal fume fever lase; zinc oxide kɛnɛ "tɛ jate farati la tuma caman".                                                                                                                                                                          | Kiln fiɲɛbɔ.                                                                                                                                         |
-| Lithium carbonate                                       | "Bagama ba ninakili fɛ". EU dɔnnibaw tɔn dɔ y’a latigɛ ko a bɛ se ka tɔɔrɔ lase den-wuli fanga, den ma bɔ kɔnɔ ani denw ma minnu bɛ sin min; sɛmɛntiyali sɛbɛ ma sɛmɛntiya tuma min an y’a sɛgɛsɛgɛ.                                                               | Bolokɔni-masikiw ni ninakilimasiki sɛbɛ; a mara kɛnɛma denmisɛnw la. An bɛ jantoli faralen laadili kɔnɔmaya ni sin-minni waati la.                   |
-| Borax ni boric acid                                     | A jɛkulu-kɛra EU kɔnɔ ko "bɛ se ka den-wuli fanga tiɲɛ; bɛ se ka den min ma bɔ kɔnɔ tiɲɛ".                                                                                                                                                                         | Bolokɔni-masikiw; boron ka bɔ frit la yɔrɔ min na i bɛ se.                                                                                           |
-| Soda ash, potash, alkaline feldsparuw                   | Wolo dimibagaw.                                                                                                                                                                                                                                                    | Bolokɔni-masikiw.                                                                                                                                    |
-| Fluorspar, cryolite, lepidolite                         | U bɛ fluorine gaziw bɔ jɛnili la; fluorspar bɛ wolo dimi fana.                                                                                                                                                                                                     | Kiln fiɲɛbɔ kɛnɛma; bolokɔni-masikiw.                                                                                                                |
-| Talc                                                    | IARC 2A kabini Zuluye 2024; talc nɔgɔlen ni asbestos ye bɛ jate i n’a fɔ asbestos, Jɛkulu 1.                                                                                                                                                                       | Talc pɛrɛnpɛrɛnnen (sira-tigi tɛ), asbestos-ntan; a ka SDS sɛgɛsɛgɛ.                                                                                 |
+| Baarakɛminɛn                                            | Farati                                                                                                                                                                                                                                                                        | Jantoli                                                                                                                                              |
+| ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Lead (Pb) fɛnw ni lead (Pb) fritiw                      | "Bagama ba ninakili walima kununni fɛ"; jɛnilen fo stoneware funteniw, lead (Pb) bɛ kɛ sisa ye.                                                                                                                                                                               | A bali; Digitalfire b’a fɔ dɔnniba dɔrɔn. A jate ko glaze o glaze tɛ taamasiɲɛ ni "lead-free" walima "leadless" ("lead-ntan") ye bɛ ni lead (Pb) ye. |
+| Barium carbonate                                        | A tɛ yelen ji la nka a bɛ yelen furu-asidi kɔnɔ; a bɛ dusukun ni fasaw gɔsi (dusukun-kɛcogo tiɲɛnen, potassium dɔgɔman).                                                                                                                                                      | Barium frit walima strontium yɔrɔ min na glaze kɛcogo bɛ sira di; ninakilimasiki sɛbɛ; maralan taamasiɲɛlen.                                         |
+| Manganese dioxide                                       | Buguri walima sisa bɛ se ka **manganism** lase, hakili-sira bana i n’a fɔ Parkinson bana, tuma caman kunbɛn san 1 fo 3 kɔ. Sisa bɛ se ka metal fume fever lase.                                                                                                               | Izini kulɛri labɛnnen finmanw hakɛ dɔgɔmanw na o nɔ na; kiln fiɲɛbɔ.                                                                                 |
+| Potassium dichromate ni chrome oxide                    | Chromium(VI), i n’a fɔ dichromate kɔnɔ, ye IARC Jɛkulu 1 ye. O sɛbɛnni tɛ chromium(III) datugu, i n’a fɔ chrome oxide kɔnɔ.                                                                                                                                                   | Dichromate bali. An bɛ chrome oxide minɛ i n’a fɔ farati-dɔgɔmanba, nka a buguri mara duguma.                                                        |
+| Cobalt                                                  | Cobalt(II) kɔgɔ yelenbagaw IARC 2A; cobalt(II) oxide 2B; Co₃O₄ finman Jɛkulu 3. Cobalt carbonate jɛkulu-kɛra EU kɔnɔ ko a bɛ se ka kansɛri lase ni a ninakilila, bɛ se ka den-wuli fanga tiɲɛ ani siga b’a kan ko a bɛ jigin-sira filiw lase (suspected; H350i, H360F, H341). | Buguri mara duguma; izini kulɛri labɛnnenw finmanw ye.                                                                                               |
+| Nickel fɛnw                                             | University of Utah ka mɔgɔ kansɛri-labɔla dɔnnenw walima teli-kaw cɛma.                                                                                                                                                                                                       | Izini kulɛri labɛnnenw sanni ka kɛ kɛmɛsarada bonbaw ye.                                                                                             |
+| Cadmium ni selenium, kɛnɛ walima izini kulɛri labɛnnenw | Cadmium fɛnw bɛ Utah ka mɔgɔ kansɛri-labɔla dɔnnenw walima teli-kaw cɛma.                                                                                                                                                                                                     | "Dɔnnibaw dɔrɔn fɛ" (Digitalfire); izini kulɛri labɛnnen o izini kulɛri labɛnnen ka SDS kalan.                                                       |
+| Antimony ni vanadium                                    | Trivalent antimony (i n’a fɔ antimony trioxide kɔnɔ) IARC 2A; vanadium "bagama ba ninakili fɛ".                                                                                                                                                                               | Vanadium dɔnnibaw dɔrɔn ye; antimony buguri mara duguma.                                                                                             |
+| Copper ni zinc                                          | Kiln sisa bɛ se ka metal fume fever lase; zinc oxide kɛnɛ "tɛ jate farati la tuma caman".                                                                                                                                                                                     | Kiln fiɲɛbɔ.                                                                                                                                         |
+| Lithium carbonate                                       | "Bagama ba ninakili fɛ". EU dɔnnibaw tɔn dɔ y’a latigɛ ko a bɛ se ka tɔɔrɔ lase den-wuli fanga, den min ma bɔ kɔnɔ ani denw ma minnu bɛ sin min; sɛmɛntiyali sɛbɛ ma sɛmɛntiya tuma min an y’a sɛgɛsɛgɛ.                                                                      | Ganiw ni ninakilimasiki sɛbɛ; a mara kɛnɛma denmisɛnw la. An bɛ jantoli faralen laadili kɔnɔmaya ni sin-minni waati la.                              |
+| Borax ni boric acid                                     | A jɛkulu-kɛra EU kɔnɔ ko "bɛ se ka den-wuli fanga tiɲɛ; bɛ se ka den min ma bɔ kɔnɔ tiɲɛ".                                                                                                                                                                                    | Ganiw; boron ka bɔ frit la yɔrɔ min na i bɛ se.                                                                                                      |
+| Soda ash, potash, alkaline feldsparuw                   | Wolo dimibagaw.                                                                                                                                                                                                                                                               | Ganiw.                                                                                                                                               |
+| Fluorspar, cryolite, lepidolite                         | U bɛ fluorine gaziw bɔ jɛnili la; fluorspar bɛ wolo dimi fana.                                                                                                                                                                                                                | Kiln fiɲɛbɔ kɛnɛma; ganiw.                                                                                                                           |
+| Talc                                                    | IARC 2A kabini Zuluye 2024; talc nɔgɔlen ni asbestos ye bɛ jate i n’a fɔ asbestos, Jɛkulu 1.                                                                                                                                                                                  | Talc pɛrɛnpɛrɛnnen (sira-tigi tɛ), asbestos-ntan; a ka SDS sɛgɛsɛgɛ.                                                                                 |
 
 Borax, boric acid, soda ash ani potash{{en: potash}} bɛ yelen ji la, o la an b’u minɛ i n’a fɔ teli-kaw bɛɛ la ka don wolo faralen fɛ walima ka kunun ka bɔ bolo kobaliw la.
 
 > [!NOTE]
 > Ni glaze kɛcogo dɔ bɛ barium carbonate kɛnɛ, manganese camanba, walima lead (Pb) walima cadmium baarakɛminɛn o baarakɛminɛn ɲini, sigicogo dɔ ɲini min bɛ baara kɛ ni frit walima izini kulɛri labɛnnen ye o nɔ na. Glazecalc bɛ se ka fɔlɔ ni nɔnabilalen simi suma; o kɔ glaze kura kɔrɔbɔ.
 
-## Bolokɔni-masikiw, wolo ni ɲɛw {#gloves-and-eyes}
+## Ganiw, wolo ni ɲɛw {#gloves-and-eyes}
 
 ### Wolo
 
-- **Bolokɔni-masikiw don** glaze sumalen walima jalen ye; Utah b’a fɔ u "ka kan ka don". HSE bɛ nitirili tɔgɔ fɔ fiyɛli ye. Sɛbɛn bolo si ma bolokɔni-masiki baarakɛminɛnw suma, o la an bɛ nitirili laadili glaze baara bɛɛ ye.
-- **Lakana-kɛrɛmuw tɛ bolokɔni-masikiw ye.** HSE: "'Lakana-kɛrɛmuw' tɛ 'ji-bolokɔni-masikiw' ye".
+- **Ganiw don** glaze ɲiginnen walima jalen ye; Utah b’a fɔ u "ka kan ka don". HSE bɛ nitirili tɔgɔ fɔ fiyɛli ye. Sɛbɛn bolo si ma gani baarakɛminɛnw suma, o la an bɛ nitirili laadili glaze baara bɛɛ ye.
+- **Lakana-kɛrɛmuw tɛ ganiw ye.** HSE: "'Lakana-kɛrɛmuw' tɛ 'ji-ganiw' ye".
 - Silica buguri ni ji-baara fila bɛɛ bɛ **magali wolo-dimi** (contact dermatitis: wolo bilenman, dimibaga, faralen) lase, ani wolo faralen bɛ baarakɛminɛnw bila ka don. Ko ni ji sumalen-kalaman ni safunɛ nɔgɔman ye, ani baara-kɔ kɛrɛmu kɛ.
 - **Tigɛ-yɔrɔw datugu.** Barium fɛnw, misali la, tɛ miiri ka tɛmɛ wolo dafalen fɛ, nka u bɛ se wolo tiɲɛnen fɛ.
 
 ### Ɲɛw
 
 - Lakana linɛtiw don ni i bɛ minɛn glaze-lenw mugu. An b’u laadili fana ni i bɛ muguw bɔn.
-- **Filɛli kiln kalaman kɔnɔ.** Kilnw bɛ **infrared** yeelen bɔ (funteni i tɛ se ka min ye) min "bɛ se ka ɲɛ-fiyɛn lase". IR-sɛmɛntiyalen linɛtiw shade laadiliilenw bɛ danfara: 1.7 fo 3.0 (University of Utah) ani 2.0 fo 5.0 (University of Calgary). Shade 3 bɛ bin fila bɛɛ kɔnɔ; taa dibimanba la ni pɛɛn-pɛɛnw bɔra i ɲɛ-filɛli kɔnɔ.
+- **Filɛli kiln kalaman kɔnɔ.** Kilnw bɛ **infrared** yeelen bɔ (funteni i tɛ se ka min ye) min "bɛ se ka katarakiti (cataracts) lase". IR-sɛmɛntiyalen linɛtiw shade laadiliilenw bɛ danfara: 1.7 fo 3.0 (University of Utah) ani 2.0 fo 5.0 (University of Calgary). Shade 3 bɛ bin fila bɛɛ kɔnɔ; taa dibimanba la ni pɛɛn-pɛɛnw bɔra i ɲɛ-filɛli kɔnɔ.
 
 ## Lafiya kunnafonisɛbɛn (SDS) kalancogo {#safety-data-sheets}
 
@@ -247,7 +247,7 @@ Ninnu ye sɛbɛn bolo jɔyɔrɔbaw ye minnu ka kan ka kalan bɛɛ la. Fanba sɛb
 
 - **Etazini:** OSHA ka [silica sariya](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053) (29 CFR 1910.1053) n’a ka [laadilikan mɔgɔw ye minnu b’a sugandi ka ninakilimasiki sɛbɛ don](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppD); NIOSH ka [silicosis kɔlɔsili](https://www.cdc.gov/niosh/docs/92-107).
 - **UK:** HSE ka COSHH essentials sɛbɛnw bɔgɔbaara ye (COSHH ye Control of Substances Hazardous to Health sariyaw ye), kɛrɛnkɛrɛnnenya la [CR1 glazew ni kulɛriw labɛnni kan](https://www.hse.gov.uk/PUBNS/guidance/cr1.pdf) ani [CR5 u fiyɛli kan](https://www.hse.gov.uk/PUBNS/guidance/cr5.pdf), ani HSE ka [bɛnni-kɔrɔbɔli juw](https://www.hse.gov.uk/respiratory-protective-equipment/fit-testing-basics.htm).
-- **Erɔpu Kɛlɛkɛlɛ:** Sariya (EU) 2017/2398 bɛ silica dan hakɛ wajibiyalen sigi; tɔn-jamana kelen-kelen bɛɛ yɛrɛ dan hakɛ, n’a ka jamana tɔn baara lafiya ye, bɛ Kunbɛn dan hakɛw kɔrɔ, san fɛ. ECHA, Erɔpu Simi Tɔn, bɛ jɛkulu-kɛliw bɔ i n’a fɔ boratɛw ta.
+- **Erɔpu Kelenya (EU):** Sariya (EU) 2017/2398 bɛ silica dan hakɛ wajibiyalen sigi; tɔn-jamana kelen-kelen bɛɛ yɛrɛ dan hakɛ, n’a ka jamana tɔn baara lafiya ye, bɛ Kunbɛn dan hakɛw kɔrɔ, san fɛ. ECHA, Erɔpu Simi Tɔn, bɛ jɛkulu-kɛliw bɔ i n’a fɔ boratɛw ta.
 - **Ositali:** Safe Work Australia ka [silica kirisitalɛn ni silicosis ɲɛw](https://www.safeworkaustralia.gov.au/safety-topic/hazards/crystalline-silica-and-silicosis/research-lower-workplace-exposure-standard-respirable-crystalline-silica-0).
 - **Nuwɛlɛ Zelandi:** WorkSafe New Zealand bɛ baarakɛyɔrɔ kunbɛn sariyaw sigi; MBIE ka [silica sariya tariku](https://mbie.govt.nz/building-and-energy/building/building-and-construction-consultations/work-with-engineered-stone-and-materials-containing-crystalline-silica/annex-iii) bɛ donw di.
 - **Kilnw:** Skutt ka [kiln so ɲɛminɛsɛbɛn](https://cdn.shopify.com/s/files/1/0889/3726/7497/files/Designing-A-Kiln-Room-1.pdf), [Orton ni CCSA sɛbɛn kiln sisaw kan](https://assets.noviams.com/novi-file-uploads/ccsa/Product_Safety/Fumes.pdf), ani san fɛ bɛɛ la i yɛrɛ ka kiln ɲɛminɛsɛbɛn.

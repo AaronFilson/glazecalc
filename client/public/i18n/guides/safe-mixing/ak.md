@@ -18,13 +18,13 @@ Adwuma-bea mmara hyehyɛ **exposure anohyeto**: silica dodow kɛseɛ paa a oduma
 Table: Adwuma-bea anohyeto ma respirable crystalline silica (nnɔnhwerewa 8 nkyekyɛmu)
 Label: Silica exposure limits
 
-| Mantam         |              Anohyeto | Nsɛm                                                                                        |
-| -------------- | --------------------: | ------------------------------------------------------------------------------------------- |
-| United States  | 0.05 mg/m³ (50 µg/m³) | OSHA anohyeto. Ɛsɛ sɛ adwumawuranom hyɛ aseɛ yɛ ho biribi wɔ 25 µg/m³, “action level” no.   |
-| United Kingdom |             0.1 mg/m³ | Ɛsɛ sɛ wɔkora exposure “wɔ fam sɛdeɛ ɛbɛtumi wɔ nyansa mu” nso.                             |
-| European Union |             0.1 mg/m³ | Mmara anohyeto a ɛkyekyere (Directive 2017/2398). Aman bi a ɛka ho hyehyɛ deɛ ɛwɔ fam.      |
-| Australia      |            0.05 mg/m³ | Firi Kitawonsa 2020. Wɔ Ayɛwohomumɔ 2026 mu no, asoafoɔ dodoɔ no ara ampoa tew-so kɔ 0.025. |
-| New Zealand    |           0.025 mg/m³ | Firi 2023. WorkSafe gyinapɛn yɛ akwankyerɛ, ɛnyɛ mmara anohyeto.                            |
+| Mantam         |              Anohyeto | Nsɛm                                                                                           |
+| -------------- | --------------------: | ---------------------------------------------------------------------------------------------- |
+| United States  | 0.05 mg/m³ (50 µg/m³) | OSHA anohyeto. Ɛsɛ sɛ adwumawuranom hyɛ aseɛ yɛ ho biribi wɔ 25 µg/m³, “action level” no.      |
+| United Kingdom |             0.1 mg/m³ | Ɛsɛ sɛ wɔkora exposure “wɔ fam sɛdeɛ ɛbɛtumi wɔ nyansa mu” nso.                                |
+| European Union |             0.1 mg/m³ | Mmara anohyeto a ɛkyekyere (Directive 2017/2398). Aman bi a ɛka ho hyehyɛ deɛ ɛwɔ fam.         |
+| Australia      |            0.05 mg/m³ | Firi Kitawonsa 2020. Wɔ Ayɛwohomumɔ 2026 mu no, asoafoɔ dodoɔ no ara ammoa tew-so kɔ 0.025 no. |
+| New Zealand    |           0.025 mg/m³ | Firi 2023. WorkSafe gyinapɛn yɛ akwankyerɛ, ɛnyɛ mmara anohyeto.                               |
 
 Nkratafa bi bɔ 0.025 mg/m³ din ma Australia, nanso aban anohyeto no da so yɛ 0.05. Ɔkwan biara so no, afotusɛm no yɛ koro: ma mfuturo ntena fam sɛdeɛ wobɛtumi.
 
@@ -161,11 +161,11 @@ Glaze nneɛma de pii ka ho. Dadeɛ oxides bi yɛ wisiɛ, “ne titire kɔbere (c
 
 ### Downdraft vents
 
-**Downdraft vent** yɛ fan afidie ketewa a wɔde bata kiln no ho. Ɛtwe mframa kakra firi ogya-hye dan no mu, fra ne dan no mu mframa na ɛde fa dɔteɛ-kwan mu kɔ abɔnten, kyere wisiɛ ansa na adu dan no mu. Kiln yɛfoɔ Skutt ka sɛ kiln yɛfoɔ nyinaa kamfo baako.
+**Downdraft vent** yɛ fan afidie ketewa a wɔde bata kiln no ho. Ɛtwe mframa kakra firi ogya-hye dan no mu, fra ne dan no mu mframa na ɛde fa mframa-kwan (duct) mu kɔ abɔnten, kyere wisiɛ ansa na adu dan no mu. Kiln yɛfoɔ Skutt ka sɛ kiln yɛfoɔ nyinaa kamfo baako.
 
 - **Ɛhia make-up air.** Skutt EnviroVent 2 soma mframa 140 cubic feet (bɛyɛ 4 m³) kɔ abɔnten simma biara, na saa ara na ɛsɛ sɛ ɛsan ba mu.
 - **Ɛyi “wisiɛ a asiane wɔ mu nko ara, ɛnyɛ ɔhyew”** (Skutt), na ɛsɛ sɛ ɛyɛ adwuma soronko firi dan no ɔhyew ne dwo nhyehyɛeɛ ho.
-- **Fa kwan so kɔ abɔnten,** wɔ akyiri firi mfɛnsere, apono ne mframa-twe mmeaemmeae ho. Finkelnburg kamfo squirrel-cage (centrifugal) fan, ɛnyɛ propeller fan.
+- **De fa mframa-kwan (duct) mu kɔ abɔnten,** wɔ akyiri firi mfɛnsere, apono ne mframa-twe mmeaemmeae ho. Finkelnburg kamfo squirrel-cage (centrifugal) fan, ɛnyɛ propeller fan.
 - Mantam mmara bi hwehwɛ kiln vent, enti hwɛ wo deɛ mu.
 
 **Hood vent** (nkatasoɔ wɔ kiln no atifi) ne ananmusifoɔ no. Ɛtwe wisiɛ a ɛdwane pue ka dan no mu mframa pii ho, nanso ɛntwe biribiara mfiri kiln no mu, na ɛhia make-up air nso.
@@ -194,7 +194,7 @@ Label: Materials that need most care
 | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | Sumbui (Pb) nneɛma ne lead frits         | “Awuduro paa denam home anaa mene so”; sɛ wɔhye kɔsi stoneware ɔhyew mu a, sumbui (Pb) no tu yɛ mframa.                                                                                                                | Kwati; Digitalfire ka sɛ animdefoɔ nko ara. Fa no sɛ glaze biara a wɔnkyerɛɛ sɛ “lead-free” anaa “leadless” kura sumbui (Pb). |
 | Barium carbonate                         | Ɛnnane wɔ nsuo mu nanso ɛnane wɔ yafunu mu acid mu; ɛka akoma ne ntini (akoma-bɔ a ɛnsɛ, potassium a ɛwɔ fam).                                                                                                         | Barium frit anaa strontium faako a recipe no ma kwan; respirator; kora-bea a agyiraehyɛdeɛ wɔ so.                             |
-| Manganese dioxide                        | Mfuturo anaa wisiɛ bɛtumi de **manganism**, ntini nhyehyɛeɛ yareɛ te sɛ Parkinson yareɛ, aba wɔ exposure mfeɛ 1 kɔsi 3 akyi. Wisiɛ bɛtumi de metal fume fever aba.                                                     | Tuntum stains wɔ percent a ɛwɔ fam mu mmom; yi mframa firi kiln no mu.                                                        |
+| Manganese dioxide                        | Mfuturo anaa wisiɛ bɛtumi de **manganism**, ntini nhyehyɛeɛ yareɛ te sɛ Parkinson yareɛ, aba, a ɛtaa si wɔ exposure mfeɛ 1 kɔsi 3 akyi. Wisiɛ bɛtumi de metal fume fever aba.                                          | Tuntum stains wɔ percent a ɛwɔ fam mu mmom; yi mframa firi kiln no mu.                                                        |
 | Potassium dichromate ne chrome oxide     | Chromium(VI), te sɛ dichromate mu, yɛ IARC Group 1. Saa din no nkata chromium(III), te sɛ chrome oxide mu, so.                                                                                                         | Kwati dichromate. Yɛbu chrome oxide sɛ asiane sua koraa wɔ mu, nanso ma ne mfuturo ntena fam.                                 |
 | Cobalt                                   | Soluble cobalt(II) nkyene IARC 2A; cobalt(II) oxide 2B; tuntum Co₃O₄ Group 3. Wɔkyekyɛ cobalt carbonate mu wɔ EU sɛ ɛbɛtumi de cancer aba sɛ wɔhome a, ɛbɛtumi asɛe awoɔ na wɔsusu sɛ ɛsɛe awosu (H350i, H360F, H341). | Ma mfuturo ntena fam; stains ma tuntum.                                                                                       |
 | Nickel nneɛma                            | Wɔ University of Utah deɛ a wɔnim anaa ebia ɛde cancer ba nnipa mu no mu.                                                                                                                                              | Stains mmom kyɛn percent kɛseɛ.                                                                                               |
@@ -203,7 +203,7 @@ Label: Materials that need most care
 | Kɔbere (copper) ne zinc                  | Kiln wisiɛ bɛtumi de metal fume fever aba; zinc oxide mono no “wɔntaa mmu no sɛ asiane”.                                                                                                                               | Yi mframa firi kiln no mu.                                                                                                    |
 | Lithium carbonate                        | “Awuduro paa denam home so”. EU animdefoɔ kuw bi wiee sɛ ɛbɛtumi apira awoɔ, abɔfra a wɔnnya nwoo no ne mmɔfra a wɔnom nufu; wɔnnsii mmara ntom so dua bere a yɛhwɛɛ mu.                                               | Nsataa ne respirator; ma no ntwe mfiri mmɔfra ho. Yɛkamfo ahwɛyie foforɔ wɔ nyinsɛn ne nufuma mu.                             |
 | Borax ne boric acid                      | Wɔkyekyɛ mu wɔ EU sɛ “bɛtumi asɛe awoɔ; bɛtumi asɛe abɔfra a wɔnnya nwoo no”.                                                                                                                                          | Nsataa; boron firi frit mu faako a wobɛtumi.                                                                                  |
-| Soda ash, potash, alkaline feldspars     | Honam ani nnyanma adeɛ.                                                                                                                                                                                                | Nsataa.                                                                                                                       |
+| Soda ash, potash, alkaline feldspars     | Adeɛ a ɛhaw honam ani (skin irritants).                                                                                                                                                                                | Nsataa.                                                                                                                       |
 | Fluorspar, cryolite, lepidolite          | Yi fluorine mframa pue wɔ ogya-hye mu; fluorspar nso haw honam ani.                                                                                                                                                    | Yi kiln mframa kɔ abɔnten; nsataa.                                                                                            |
 | Talc                                     | IARC 2A firi Kitawonsa 2024; talc a asbestos afra mu kan sɛ asbestos, Group 1.                                                                                                                                         | Platy (ɛnyɛ fibrous), talc a asbestos nni mu; hwɛ ne SDS.                                                                     |
 
@@ -223,7 +223,7 @@ Borax, boric acid, soda ash ne potash nane wɔ nsuo mu, enti yɛbu wɔn sɛ deɛ
 
 ### Aniwa
 
-- Hyɛ ahobammɔ ahwehwɛ bere a woretwa nkukuo a wɔaglaze ho. Yɛkamfo wɔn bere a worehwie mfuturo nso.
+- Hyɛ ahobammɔ ahwehwɛ bere a woreyam anaa woretwerew (grinding) nkukuo a wɔaglaze ho. Yɛkamfo wɔn bere a worehwie mfuturo nso.
 - **Kiln hyew mu hwɛ.** Kilns yi **infrared** hann (ɔhyew a wontumi nhunu) a “bɛtumi de cataracts aba” pue. IR-rated ahwehwɛ shades a wɔakamfo nsɛ: 1.7 kɔsi 3.0 (University of Utah) ne 2.0 kɔsi 5.0 (University of Calgary). Shade 3 tɔ mmienu no nyinaa mu; fa deɛ ɛyɛ tuntum kyɛn so sɛ nsensaneeɛ da adi w’ani so a.
 
 ## Safety data sheet kenkan {#safety-data-sheets}

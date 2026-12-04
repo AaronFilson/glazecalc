@@ -406,7 +406,7 @@
   },
   "lead": {
     "why": {
-      "rawCalcium": "laawol jaɓɓorgo ngoo app ngam blanc de Meudon kecco e dolomite e nguleeki famɗundi, ɗo ɓe ɓoosataa ko famɗi fof kadi ɓe njaltina gaas",
+      "rawCalcium": "laawol jaɓɓorgo ngoo app ngam blanc de Meudon kecco e dolomite e nguleeki famɗundi, ɗo ɗi ɓoosata ko famɗi sanne kadi ɗi njaltina gaas",
       "lowExpansion": "frittes lesɗuɗe dilatation ko safaara tressaillage, kuutoraaɗe hedde 5 haa 10%",
       "boronFrit": "fritte borate de calcium ko ɓeydaare bore, wonaa tuugnorde",
       "zinc": "semmbe ɓoosgol oxyde de zinc kecco ina jippoo ko yaawi dow hedde 5%, kadi ina waawi waɗde retrait"
@@ -416,7 +416,7 @@
     "chrome": "Boɗeejo, oraas walla oolo ummoriiɗo e chrome ummortoo ko e plomb; tawa alaa ɗum chrome ina wayloo huɗo. Huutoro stain fotndaaɗo e cône maa ngam ɗeen nooneeji.",
     "copper": "Cuivre ina wayloo ko ɓuri bulo, feewde e turquoise, tawa alaa plomb.",
     "manganese": "Manganèse ina wayloo prune walla violet ko ɓuri kafe.",
-    "iron": "Émail njumri njandi ina famɗi wulde tawa alaa plomb, kadi ina waawi waylaade oliiw."
+    "iron": "Noone émail njumri njandi ɓuraani wulde (teinte chaude) tawa alaa plomb, kadi ina waawi waylaade oliiw."
   },
   "checks": {
     "boronLowFire": "Ɗum ina jogii bore ko ɓuri ({boron}) ko ɓuri heewde e émaux cône 06-04.",
@@ -426,7 +426,7 @@
     "boronMidFire": "Ɗum ko bore keewɗo ngam cône 6 ({boron}; gollorde ndee ina hiisa {high} hono toowɗo).",
     "boronMidFireSet": "Ɗum ko bore keewɗo ngam cône 6 ({boron}; ngol doggol keeri ina hiisa {high} hono toowɗo).",
     "boronHighFire": "Ɗum ko bore keewɗo ngam cône 10 ({boron}; ngol doggol keeri ina hiisa {high} hono toowɗo).",
-    "boronMidFireProbably": "Émaux hono ɗii ma nila, ngonta nuulɗi walla diidɗi, kadi ina mbaawi tressaillage walla duumaade ko famɗi.",
+    "boronMidFireProbably": "Émaux hono ɗii ma ngila, ngonta nuulɗi walla diidɗi, kadi ina mbaawi tressaillage walla duumaade ko famɗi.",
     "boronMidFireTends": "Émaux hono ɗii ina keewi ilde, wonta nuulɗi walla diidɗi, kadi ina mbaawi tressaillage walla duumaade ko famɗi.",
     "boronMidFireFix": "Huutoro bore fotɗo ɓoosnude tan; kaolin e silice ina tiiɗna ɗum.",
     "boronShort": "Ɗum ina famɗi bore ({boron}) e ko émaux keewi soklude e ndee wulde (hedde {needed}).",
@@ -457,7 +457,7 @@
     "barium": "Ɗum ina jogii oxyde de baryum (BaO) {barium} e formule unitaire oo. Baryum ina waɗi tooke, kadi ina waawi yaltude gila e kaɓirɗe wulaaɗe feewde e ñaamdu e njaram, ko ɓuri heen gila e émail mat walla mo wulaani haa heewi.",
     "bariumLikely": "Digitalfire wiyi “kala émail jogiiɗo 0,4 BaO maa won ɓurɗo tolnooji fof e waawde yaltude”: huutoro ɗum tan ɗo memataa ñaamdu walla njaram haa abada, so wonaa ƴeewndo lixiviation e laboratuwaar huunde wulaande ndee hollirii waɗataa ɗum.",
     "bariumTends": "Ko ƴeewndo lixiviation e laboratuwaar huunde wulaande ndee tan waawi haalde so ina waɗa ɗum: waɗ gootel ko adii huutoraade ɗum ɗo memata ñaamdu walla njaram.",
-    "whiting": "Blanc de Meudon ɓoosataa ko famɗi fof e cône 06-04 kadi ina yaltina gaas tuma nde feccoo.",
+    "whiting": "Blanc de Meudon ɓoosata ko famɗi sanne e cône 06-04 kadi ina yaltina gaas tuma nde feccoo.",
     "whitingProbably": "E {percent}% ma waɗ guli pamari walla cloques kadi yalta yoorɗo, mat walla hono keree.",
     "whitingTends": "E {percent}% ina heewi waɗde guli pamari walla cloques kadi yalta yoorɗo, mat walla hono keree.",
     "whitingFix": "Calcium ummoriiɗo e fritte walla e wollastonite ina daɗnda ɗiɗi fof. (5% ko laawol jaɓɓorgo ngoo app; hay keeri bayyinaaɗi gooti ndokkaani gootel.)",
@@ -467,21 +467,21 @@
     "clayNoneWas": "Ɗum alaa loopal kecco; resoo ɓooyɗo oo ina joginoo {was}%.",
     "clayNone": "Ɗum alaa loopal kecco.",
     "clayLowFix": "Tawa alaa loopal émail ina jooɗoo tiiɗɗo e siwo oo kadi ina yoora yalta e loonde ndee ko adii wulde. Ɓeydu 1–2% bentonite ngam jogaade mo e suspension, walla mooftaa loopal seeɗa ndeen jaɓaa nanondiral ceertungal seeɗa.",
-    "clayHigh": "Ko ɓuri 20% loopal kecco ({clay}%) ina ɓuuɓa no feewi tuma nde émail oo yoorata.",
+    "clayHigh": "Ko ɓuri 20% loopal kecco ({clay}%) ina famɗita (retrait) no feewi tuma nde émail oo yoorata.",
     "clayHighProbably": "Ma seek e loonde ndee kadi waɗa retrait e nokkuuji ɓoliɗi e four oo.",
     "clayHighTends": "Ina heewi seekde e loonde ndee kadi waɗa retrait e nokkuuji ɓoliɗi e four oo.",
     "clayHighFix": "Lomtin feccere heen e kaolin calciné (hedde 12% ko famɗi e teddeendi), tawa aɗa moofta hedde 15–20% kecco ngam émail oo heddoo e suspension.",
     "soluble": "{name} ina ɓoosa e ndiyam, ko waɗata ɗum kuutorgal émail ngal moƴƴaani: ina naata e loonde ndee kadi ina wayloo tuma nde émail oo darii. Frittes ina njogii oxydes goote ɗee tawa ɓoosataa.",
     "boronFrit": "Fritte borate de calcium no woorunoo ko ɓeydaare bore famarde, wonaa tuugnorde (yeeyoowo gooto wiyi 10% ko ɓuri mawnude). Hono fritte mawnde, sabbo émail iloowo baawɗo waylaade nuulɗo walla daneejo-bulo e mawninde cristaux e siwo oo. Huutoro fritte tuugnorde borosilicate kadi mooftaa ndee ina famɗi.",
-    "lowExpansionFrit": "Frittes lesɗuɗe dilatation ko safaara tressaillage, kuutoraaɗe hedde 5–10%. Hono fritte mawnde émail oo ina waawi waasde ɓoosde haa timmi e cône 06-02 kadi ina waawi wayde ñiɓɓuɗo; ɗo ɓoosi, ina waawi waɗde écaillage, werlude ɓaleeje belɗe gila e daaɗe.",
+    "lowExpansionFrit": "Frittes lesɗuɗe dilatation ko safaara tressaillage, kuutoraaɗe hedde 5–10%. Hono fritte mawnde émail oo ina waawi waasde ɓoosde haa timmi e cône 06-02 kadi ina waawi wayde mo jalbataa (terne); ɗo ɓoosi, ina waawi waɗde écaillage, werlude taƴe émail belɗe (éclats) gila e daaɗe.",
     "alkaliFrit": "Fritte keewnde alcali hono fondant mawɗo ina rokka noone jalboowo kono émail neewɗo, iloowo baɗoowo tressaillage e ko ɓuri heewde e loopaje: moƴƴi ngam craquelure e raku, wonaa ngam nokkuuji ñaamdu.",
     "expansionRises": "Dilatation mum hiisaande ina ɓeydoo gila {was} haa {now}.",
     "expansionRisesProbably": "So émail ɓooyɗo oo nanondirnoo tan e loopal maa, oo ma waɗ tressaillage, sahaa e sahaa jonte caggal.",
     "expansionRisesMay": "So émail ɓooyɗo oo nanondirnoo tan e loopal maa, oo ina waawi waɗde tressaillage, sahaa e sahaa jonte caggal.",
     "expansionRisesFix": "Tressaillage ina leefna looɗe kadi wasiyetaake e nokkuuji ñaamdu. Lomtinde soude e potasse seeɗa e fondants lesɗuɗi dilatation (bore, lithium, magnésium walla calcium) ina lesɗina dilatation thermique oo; ɓeydude silice ina wasiyee sahaa e sahaa, kono iwdiiji ina luurdi.",
     "expansionFalls": "Dilatation mum hiisaande ina jippoo gila {was} haa {now}. Lesɗude seeɗa ko heewi ina daɗnda tressaillage ko ɓuri moƴƴude.",
-    "expansionFallsProbably": "Lesɗude ko heewi ma waɗ écaillage, kam e ɓaleeje belɗe gila e daaɗe e banngeeji.",
-    "expansionFallsCan": "Lesɗude ko heewi ina waawi waɗde écaillage, kam e ɓaleeje belɗe gila e daaɗe e banngeeji.",
+    "expansionFallsProbably": "Lesɗude ko heewi ma waɗ écaillage, kam e taƴe émail belɗe (éclats) gila e daaɗe e banngeeji.",
+    "expansionFallsCan": "Lesɗude ko heewi ina waawi waɗde écaillage, kam e taƴe émail belɗe (éclats) gila e daaɗe e banngeeji.",
     "expansionFallsTest": "Ƴeewto ɗum e loopal maa.",
     "manyMaterials": "Oo resoo ina jogii {count, plural, one {# kuutorgal tuugnorde} other {# kuutorɗe tuugnorde}}. Ko ɓuri heewde e émaux bayyinaaɗi ina njogii 4 haa 6, kadi ko famɗi e 1 e nder 25 ina njogii 8 walla ko ɓuri; kala gootel ko kuutorgal goɗngal ngam soodde, mooftude e peesude.",
     "smallAmount": "{name} ko {percent}% e lot oo, {percent} g e ƴeewndo 100 g: pees ɗum e balance janngoowo {reads} g walla ko ɓuri moƴƴude, walla woppu ɗum yaasi."
