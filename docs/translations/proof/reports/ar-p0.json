@@ -1,0 +1,73 @@
+{
+  "language": "ar",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:guides:silica.kind.control#64",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A control concentration (管理濃度): the yardstick for judging the air of a work area from measurements there, not a limit on what one person breathes.",
+      "backTranslation": "Control concentration (in Japanese: kanri noudo): a measure for judging work-area air from measurements in it, not a limit on what one person breathes.",
+      "translated": "تركيز المراقبة (باليابانية: kanri noudo): مقياس للحكم على هواء منطقة العمل من القياسات فيها، وليس حداً لما يستنشقه شخص واحد.",
+      "proposedFix": "تركيز المراقبة (管理濃度): مقياس للحكم على هواء منطقة العمل من القياسات فيها، وليس حداً لما يستنشقه شخص واحد.",
+      "rationale": "Replaces the Japanese regulatory kanji 管理濃度 with romanized \"kanri noudo\"; retaining the kanji preserves direct lookup in Japanese industrial hygiene standards."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1weoz6p#435",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. A synthetic stand-in for 藁灰, the rice-straw ash that makes Japanese glazes milky; it is mostly silica. The supplier''s figures add up to 97.1%, so the 2.9% they leave out is counted here as lost on firing, with its LOI of 1.7%. A 2014 analysis by the Ibaraki industrial technology centre of another 合成藁灰 was much the same: SiO₂ 80.6%, Al₂O₃ 7.7%, CaO 2.9%, LOI 1.5%.",
+      "backTranslation": "Typical analysis from one supplier in Arita: compare against your own supplier's analysis. Synthetic substitute for 藁灰, the rice straw ash that makes Japanese glazes milky; mostly silica. The supplier's numbers total 97.1%, so the 2.9% it omits is counted here as loss on ignition, along with its 1.7% loss on ignition. A 2014 analysis by the Ibaraki Industrial Technology Center of another 合成藁灰 was close to it: SiO₂ 80.6%, Al₂O₃ 7.7%, CaO 2.9%, and loss on ignition 1.5%.",
+      "translated": "تحليل نموذجي من مورّد واحد في أريتا: يُقارن بتحليل المورّد الخاص. بديل صناعي لـ 藁灰، رماد قش الأرز الذي يجعل الطلاءات اليابانية حليبية؛ ومعظمه سيليكا. ومجموع أرقام المورّد 97.1%، لذا تُحتسب هنا نسبة 2.9% التي يغفلها فقداً بالحرق، مع فقده بالحرق البالغ 1.7%. وكان تحليل أجراه مركز إيباراكي للتكنولوجيا الصناعية عام 2014 لـ 合成藁灰 آخر قريباً منه: SiO₂ 80.6%، Al₂O₃ 7.7%، CaO 2.9%، والفقد بالحرق 1.5%.",
+      "proposedFix": "تحليل نموذجي من مورّد واحد في أريتا: يُقارن بتحليل مورّدك الخاص. بديل صناعي لـ 藁灰، رماد قش الأرز الذي يجعل الطلاءات اليابانية حليبية؛ ومعظمه سيليكا. ومجموع أرقام المورّد 97.1%، لذا تُحتسب هنا نسبة 2.9% التي يغفلها فقداً بالحرق، مع فقده بالحرق البالغ 1.7%. وكان تحليل أجراه مركز إيباراكي للتكنولوجيا الصناعية عام 2014 لـ 合成藁灰 آخر قريباً منه: SiO₂ 80.6%، Al₂O₃ 7.7%، CaO 2.9%، والفقد بالحرق 1.5%.",
+      "rationale": "\"المورّد الخاص\" without a possessive suffix can slightly read as \"private supplier\" rather than \"your own supplier\", though clear in context."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1nqm0fu#440",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. A soda feldspar with much free quartz, about 79% SiO₂ and almost no potash, not a pure feldspar. Do not swap it for a soda or potash feldspar weight for weight.",
+      "backTranslation": "Typical analysis from one supplier in Arita: compare against your own supplier's analysis. Sodium feldspar with a lot of free quartz, about 79% SiO₂ and almost no potash, not a pure feldspar. Do not substitute weight-for-weight for sodium or potassium feldspar.",
+      "translated": "تحليل نموذجي من مورّد واحد في أريتا: يُقارن بتحليل المورّد الخاص. فلسبار صوديوم فيه كثير من الكوارتز الحر، نحو 79% SiO₂ ويكاد يخلو من البوتاس، وليس فلسباراً نقياً. ولا يُستبدل بفلسبار الصوديوم أو البوتاسيوم وزناً بوزن.",
+      "proposedFix": "تحليل نموذجي من مورّد واحد في أريتا: يُقارن بتحليل مورّدك الخاص. فلسبار صوديوم فيه كثير من الكوارتز الحر، نحو 79% SiO₂ ويكاد يخلو من البوتاس، وليس فلسباراً نقياً. ولا يُستبدل بفلسبار الصوديوم أو البوتاسيوم وزناً بوزن.",
+      "rationale": "\"المورّد الخاص\" is slightly elliptical for \"your own supplier's\"; adding a possessive (\"مورّدك\") or \"الخاص بك\" makes ownership immediately explicit."
+    },
+    {
+      "id": "i18n-json:records:not-classified-as-hazardous-under-ghs-docghs#498",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Not classified as hazardous under GHS; dry powder may form combustible dust in air.",
+      "backTranslation": "Not classified as a hazardous substance under the Globally Harmonized System (GHS); dry powder may form combustible dust in air.",
+      "translated": "غير مصنَّف كمادة خطرة بموجب النظام العالمي المنسق (GHS)؛ قد يكوِّن المسحوق الجاف غباراً قابلاً للاحتراق في الهواء.",
+      "proposedFix": "غير مصنَّف كمادة خطرة بموجب GHS؛ قد يكوِّن المسحوق الجاف غباراً قابلاً للاحتراق في الهواء.",
+      "rationale": "Expands the acronym GHS to \"النظام العالمي المنسق (GHS)\" whereas neighboring material cards keep \"GHS\" concise; accurate and harmless style variation."
+    },
+    {
+      "id": "i18n-json:regions:dust-masks-in-japan-pass-a-1yvkm6r#503",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Dust masks in Japan pass a national test (国家検定). DS masks are disposable and RS masks take replaceable filters; class 2 filters at least 95.0% of the test particles, class 3 at least 99.9%.",
+      "backTranslation": "Dust masks in Japan pass a national test (in Japanese: kokka kentei). DS masks are single-use, and RS masks fit replaceable filters; Class 2 filters at least 95.0% of test particles, and Class 3 at least 99.9%.",
+      "translated": "تجتاز كمامات الغبار في اليابان اختباراً وطنياً (باليابانية: kokka kentei). كمامات DS ذات استعمال واحد، وكمامات RS تُركَّب فيها مرشحات قابلة للاستبدال؛ وترشّح الفئة 2 ما لا يقل عن 95.0% من جسيمات الاختبار، والفئة 3 ما لا يقل عن 99.9%.",
+      "proposedFix": "تجتاز كمامات الغبار في اليابان اختباراً وطنياً (国家検定). كمامات DS ذات استعمال واحد، وكمامات RS تُركَّب فيها مرشحات قابلة للاستبدال؛ وترشّح الفئة 2 ما لا يقل عن 95.0% من جسيمات الاختبار، والفئة 3 ما لا يقل عن 99.9%.",
+      "rationale": "Replaces the Japanese standard kanji 国家検定 with romanized \"kokka kentei\"; keeping the kanji aids verification on Japanese respirator packaging."
+    },
+    {
+      "id": "famous-glaze:iznik:safety#846",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The historic glaze holds 25–50% lead oxide. Glazecalc shows its analysis as history only and offers no lead material or recipe for it. Lead glazes can leach lead into food and drink, and raw lead compounds are poisonous to handle, breathe or fire.",
+      "backTranslation": "The historical glaze contains 25–50% lead oxide. Glazecalc displays its analysis as history only, and offers no lead material and no recipe/mix for it. Lead glazes can release lead into food and drink, and raw lead compounds are toxic when handled, inhaled, or fired.",
+      "translated": "يحتوي الطلاء التاريخي على 25–50% من أكسيد الرصاص. ولا يعرض Glazecalc تحليله إلا تاريخاً، ولا يقدّم له أي مادة رصاصية ولا أي خلطة. ويمكن أن تُطلق طلاءات الرصاص الرصاصَ في الطعام والشراب، ومركّبات الرصاص الخام سامّة عند تداولها أو استنشاقها أو حرقها.",
+      "proposedFix": "يحتوي الطلاء التاريخي على 25–50% من أكسيد الرصاص. ولا يعرض Glazecalc تحليله إلا تاريخاً، ولا يقدّم له أي مادة رصاصية ولا أي خلطة. ويمكن أن يتسرب الرصاص من طلاءات الرصاص إلى الطعام والشراب، ومركّبات الرصاص الخام سامّة عند تداولها أو استنشاقها أو حرقها.",
+      "rationale": "Uses \"تُطلق\" (\"release\") instead of the glossary's preferred \"تتسرب\" (\"leach\"); safety meaning is fully preserved."
+    }
+  ]
+}

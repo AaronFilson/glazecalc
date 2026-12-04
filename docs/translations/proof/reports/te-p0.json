@@ -1,0 +1,62 @@
+{
+  "language": "te",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur, Netrokona district, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "translated": "బంగ్లాదేశ్లోని నెట్రోకోనా జిల్లా బిజోయ్పూర్ నుండి వచ్చిన క్వార్ట్జ్ సమృద్ధిగా ఉన్న అవక్షేపణ కయోలినిటిక్ తెల్ల మట్టి. XRF ఆక్సైడ్ విలువలు LOI లేని కాల్చిన ఆధారంగా నివేదించబడ్డాయి (Mousharraf et al., 2011).",
+      "proposedFix": "బంగ్లాదేశ్లోని నెట్రోకోనా జిల్లా బిజోయ్పూర్ నుండి వచ్చిన క్వార్ట్జ్ సమృద్ధిగా ఉన్న అవక్షేపణ కయోలినిటిక్ తెల్ల మట్టి. XRF ఆక్సైడ్ విలువలు LOI లేని క్యాల్సిన్డ్ ఆధారంగా నివేదించబడ్డాయి (Mousharraf et al., 2011).",
+      "rationale": "Uses \"కాల్చిన\" (\"fired\") for \"calcined\" instead of glossary term \"క్యాల్సిన్డ్\"; pairing with \"LOI లేని\" keeps chemistry unambiguous."
+    },
+    {
+      "id": "famous-glaze:gzhel-porcelain:safety#844",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The clear Gzhel porcelain glaze is lead-free. Raw quartz, feldspar, and kaolin dusts contain respirable crystalline silica; cobalt oxide underglaze pigments are toxic if inhaled as dust. Mix wet and wear respiratory protection.",
+      "backTranslation": "Clear Gzhel porcelain glaze is lead-free. Raw quartz, feldspar, and kaolin dust contains breathable crystalline silica; cobalt oxide underglaze colors are toxic if inhaled as dust. Mix wet and wear respiratory protection.",
+      "translated": "స్పష్టమైన గ్జెల్ పింగాణీ గ్లేజ్ సీసం లేనిది. ముడి క్వార్ట్జ్, ఫెల్డ్స్పార్ మరియు కయోలిన్ ధూళిలో శ్వాసించదగిన స్ఫటికాకార సిలికా ఉంటుంది; కోబాల్ట్ ఆక్సైడ్ అండర్గ్లేజ్ రంగులు ధూళిగా పీల్చినట్లయితే విషపూరితమైనవి. తడిగా కలిపి శ్వాసకోశ రక్షణ ధరించండి.",
+      "proposedFix": "స్పష్టమైన గ్జెల్ పోర్సిలెయిన్ (పింగాణీ) గ్లేజ్ సీసం లేనిది. ముడి క్వార్ట్జ్, ఫెల్డ్స్పార్ మరియు కయోలిన్ ధూళిలో శ్వాసించదగిన స్ఫటిక సిలికా ఉంటుంది; కోబాల్ట్ ఆక్సైడ్ అండర్గ్లేజ్ రంగులు ధూళిగా పీల్చినట్లయితే విషపూరితమైనవి. తడిగా కలిపి శ్వాసకోశ రక్షణ ధరించండి.",
+      "rationale": "Uses standalone \"పింగాణీ\" rather than style-sheet \"పోర్సిలెయిన్ (పింగాణీ)\" and \"స్ఫటికాకార\" vs \"స్ఫటిక\"; all safety meanings remain accurate."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:safety#849",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "backTranslation": "Traditional Longquan celadon is a lead-free, high-temperature lime-alkali silicate glaze. Dry porcelain stone, Zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry materials.",
+      "translated": "సంప్రదాయ లాంగ్ క్వాన్ సెలాడాన్ సీసం లేని, అధిక-ఉష్ణోగ్రత సున్నం-క్షార సిలికేట్ గ్లేజ్. పొడి పింగాణీ రాయి, జిజిన్ బంకమట్టి మరియు వైటింగ్ లో స్ఫటికాకార సిలికా లేదా సన్నని క్షార ధూళి ఉంటుంది; తడిగా కలపండి మరియు పొడి పదార్థాలను నిర్వహించేటప్పుడు తగిన డస్ట్ మాస్క్ లేదా రెస్పిరేటర్ ధరించండి.",
+      "proposedFix": "సంప్రదాయ లాంగ్ క్వాన్ సెలాడాన్ సీసం లేని, అధిక-ఉష్ణోగ్రత సున్నం-క్షార సిలికేట్ గ్లేజ్. పొడి పోర్సిలెయిన్ రాయి, జిజిన్ బంకమట్టి మరియు వైటింగ్ లో స్ఫటిక సిలికా లేదా సన్నని క్షార ధూళి ఉంటుంది; తడిగా కలపండి మరియు పొడి పొడులను నిర్వహించేటప్పుడు తగిన డస్ట్ మాస్క్ లేదా రెస్పిరేటర్ ధరించండి.",
+      "rationale": "Renders \"dry powders\" as broader \"పొడి పదార్థాలను\" (\"dry materials\") and uses \"పింగాణీ రాయి\"; safety guidance is preserved."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:summary",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "The thick, jade-like high-fired lime-alkali celadon glaze of Longquan in Zhejiang Province, celebrated in pale powder-blue (fenqing) and deep plum-green (meiziqing) varieties. Made from weathered feldspathic porcelain stone mixed with limestone or wood-ash flux and iron-bearing local zijin clay, it matures in wood-fired dragon kilns under heavy reduction over pale or iron-rich stoneware bodies.",
+      "backTranslation": "Thick, jade-like high-temperature lime-alkali celadon glaze from Longquan in Zhejiang Province, famous in pale powder-blue (fenqing) and deep plum-green (meiziqing) varieties. Made by combining weathered feldspathic porcelain stone with limestone or wood-ash flux and iron-bearing local Zijin clay; matured in heavy reduction in wood-fired dragon kilns on pale or iron-rich stoneware bodies.",
+      "translated": "జెజియాంగ్ ప్రావిన్స్ లోని లాంగ్ క్వాన్ కు చెందిన మందపాటి, జాడే-వంటి అధిక-ఉష్ణోగ్రత సున్నం-క్షార సెలాడాన్ గ్లేజ్, లేత పౌడర్-నీలం (fenqing) మరియు లోతైన ప్లమ్-ఆకుపచ్చ (meiziqing) రకాలలో ప్రసిద్ధి చెందింది. శిథిలమైన ఫెల్డ్ స్పాతిక్ పింగాణీ రాయిని సున్నపురాయి లేదా కలప బూడిద ఫ్లక్స్ మరియు ఇనుము ఉన్న స్థానిక జిజిన్ బంకమట్టితో కలిపి తయారుచేస్తారు; ఇది లేత లేదా ఇనుము సమృద్ధిగా ఉన్న స్టోన్ వేర్ వస్తువులపై కలపతో కాల్చే డ్రాగన్ బట్టీలలో తీవ్రమైన రిడక్షన్ లో పరిపక్వమవుతుంది.",
+      "proposedFix": "జెజియాంగ్ ప్రావిన్స్ లోని లాంగ్ క్వాన్ కు చెందిన మందపాటి, జాడే-వంటి అధిక-ఉష్ణోగ్రత సున్నం-క్షార సెలాడాన్ గ్లేజ్, లేత పౌడర్-నీలం (fenqing) మరియు లోతైన ప్లమ్-ఆకుపచ్చ (meiziqing) రకాలలో ప్రసిద్ధి చెందింది. శిథిలమైన ఫెల్డ్స్పాతిక్ పోర్సిలెయిన్ రాయిని సున్నపురాయి లేదా కలప బూడిద ఫ్లక్స్ మరియు ఇనుము ఉన్న స్థానిక జిజిన్ బంకమట్టితో కలిపి తయారుచేస్తారు; ఇది లేత లేదా ఇనుము సమృద్ధిగా ఉన్న స్టోన్వేర్ వస్తువులపై కలపతో కాల్చే డ్రాగన్ బట్టీలలో తీవ్రమైన రిడక్షన్ లో పరిపక్వమవుతుంది.",
+      "rationale": "Splits loanwords \"ఫెల్డ్ స్పాతిక్\" and \"స్టోన్ వేర్\" with internal spaces instead of closed forms used elsewhere."
+    },
+    {
+      "id": "famous-glaze:seger-porcelain:firing.note",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Fired to Seger cone 9–10 (about 1280–1300 °C) in reduction or oxidation to mature into a clear, hard, chemically resistant porcelain glaze; higher firing temperatures increase silica and alumina ratios.",
+      "backTranslation": "Fired to Seger cone 9–10 (about 1280–1300 °C) in reduction or oxidation to mature into a clear, hard, chemically resistant porcelain glaze; higher firing temperatures increase the silica and alumina ratios.",
+      "translated": "స్పష్టమైన, గట్టి, రసాయనికంగా నిరోధకత గల పోర్సిలీన్ గ్లేజ్గా పక్వానికి రావడానికి రిడక్షన్ లేదా ఆక్సిడేషన్లో సేగర్ కోన్ 9–10 (సుమారు 1280–1300 °C) వరకు కాల్చబడుతుంది; అధిక కాల్చే ఉష్ణోగ్రతలు సిలికా మరియు అల్యూమినా నిష్పత్తులను పెంచుతాయి.",
+      "proposedFix": "స్పష్టమైన, గట్టి, రసాయనికంగా నిరోధకత గల పోర్సిలీన్ గ్లేజుగా పక్వానికి రావడానికి రిడక్షన్ లేదా ఆక్సిడేషన్లో సేగర్ కోన్ 9–10 (సుమారు 1280–1300 °C) వరకు కాల్చబడుతుంది; అధిక ఫైరింగ్ ఉష్ణోగ్రతల వద్ద సిలికా మరియు అల్యూమినా నిష్పత్తులను పెంచుతారు.",
+      "rationale": "Literal rendering \"అధిక కాల్చే ఉష్ణోగ్రతలు ... పెంచుతాయి\" mirrors English inanimate-subject phrasing; phrasing as \"at higher firing temperatures, ratios are increased\" is clearer."
+    }
+  ]
+}
