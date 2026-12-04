@@ -1,0 +1,794 @@
+[
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Безоловна формула глазуре; кристалне и мат глазуре које садрже цинк могу отпуштати цинк под дејством јаких прехрамбених киселина и треба их испитати на отпуштање метала пре употребе на површинама које долазе у додир са храном. Прашина сировог базалта, фелдспата, силицијум-диоксида и каолина садржи респирабилни кристални силицијум-диоксид; носите заштитну маску при мешању сувих састојака."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Безоловна глазура. Фелдспат, силицијум-диоксид и сирова глина садрже респирабилни кристални силицијум-диоксид; мешајте мокро и носите заштитну маску за честице која добро пријања приликом мерења сувих прахова."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Сирова глина Albany Slip садржи слободни кристални силицијум-диоксид (кварц). Избегавајте удисање суве прашине: мешајте мокро или носите заштитну маску за честице која добро пријања када мерите суву глину. Печена глазура не садржи олово ни баријум."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "summary",
+    "lang": "sr",
+    "value": "Док је традиционално сеоско грнчарство Бангладеша мритшилпа (попут украсно осликаних посуда шокхер хари и предмета од теракоте) традиционално неглазирана нископечена земљана керамика, савремени Бангладеш је велики међународни произвођач и извозник високопеченог белог порцелана и коштаног порцелана предвођен произвођачима у појасу Дака–Газипур, који користе и увозне топитеље и каолине и домаћу белу глину из Биџојпура у Нетрокони. Пошто су фабричке формуле глазура пословна тајна, овај запис спаја документацију о керамичком сектору Бангладеша са стандардном безоловном боросиликатном провидном глазуром за порцелан на купи 6 (Digitalfire G2926B)."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Извозне провидне глазуре за порцелан које представља Digitalfire G2926B потпуно су без олова и кадмијума за посуђе у контакту са храном. Сирови нефелин-сијенит, каолин, воластонит и силицијум-диоксид од 325 mesh садрже респирабилну прашину кристалног силицијум-диоксида; смеше мешајте мокро и носите заштитну маску за честице приликом мерења сувих материјала."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "firing.note",
+    "lang": "sr",
+    "value": "Пече се у оксидацији до купе 6 (око 1200–1222 °C); бангладешке пећи за извозни порцелан користе чист природни гас без сумпора за високу белину (Jahan, 2010), а Digitalfire препоручује програм спорог хлађења са спуштањем и задржавањем (C6DHSC) за кристалну бистрину."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "recipe.note",
+    "lang": "sr",
+    "value": "Објављена провидна основна глазура G2926B за белу керамику и порцелан на купи 6 Тонија Хансена (Digitalfire), овде коришћена као јавни, безоловни референтни стандард за бангладешке глазуре порцеланског посуђа чије су фабричке формуле поверљиве (домаћа бела глина из Биџојпура, Нетрокона документована је у бангладешким керамичким студијама Mousharraf et al., 2011). Прилагођено помоћу картица материјала библиотеке; испеците пробне плочице на својој порцеланској маси да бисте проверили усклађеност топлотног ширења."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "sr",
+    "value": "Иконична кракле пепелна глазура (men rạn) каменине из Бат Чанга, развијена из традиционалне глазуре од пепела пиринчане љуске (men tro) спајањем глазуре богате силицијум-диоксидом и топљене кречом са светлом каменом масом како би контролисано неслагање топлотног ширења прекрило површину фином мрежом пукотина, која се после печења традиционално боји тушем или бојом јама."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Традиционалне глазуре Бат Чанг men rạn и men tro су безоловне, високопечене калцијум-силикатне пепелне глазуре. Пошто је men rạn намерно испуцана по целој површини, незаптивене кракле глазуре могу задржавати остатке хране или влагу, па их је најбоље користити за украсне или обредне предмете уместо за чување киселе хране. Сув пепео пиринчане љуске и гашени креч су нагризајући и садрже силицијум-диоксид; при руковању сувим материјалима носите рукавице, заштиту за очи и заштитну маску."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Птолемејске и римске бакарно-тиркизне глазуре фајанса понекад показују мањи удео олово-оксида (0,25 мас. % PbO у узорку 1; више у плавим или непрозирним жутим антимонатним варијантама) и овде су документоване само као историја, без историјске оловне смеше за припрему. Користите само проверене безоловне алкалне фрите и испитајте отпуштање метала алкалних глазура богатих бакром пре додира са храном или пићем. Носите заштитну маску при мешању сувог силицијум-диоксида и бакар-оксида."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "sr",
+    "value": "Безоловна високоалкална натријум-калцијумска тиркизна глазура израчуната из циља узорка 1 (уклањањем трага од 0,25 мас. % PbO), уз употребу високоалкалних натријумових фрита, креде, талка, каолина и силицијум-диоксида са 2,8 % бакар-оксида за оксидацију на купи 08 (око 950 °C) на светлој керамичкој маси богатој силицијум-диоксидом. Израчунато, још није пробно печено; испеците пробне плочице пре употребе."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Високотемпературне кречно-алкалне порцеланске глазуре (SiO2/Al2O3 топљене са CaO, K2O и Na2O на купи 9–11) не садрже олово и безбедне су за храну у посудама за кафу и чај. Сирова прашина фелдспата, кварца и каолина садржи респирабилни кристални силицијум-диоксид; мешајте мокро и носите заштиту за дисање."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Традиционалне џајпурске глазуре пре реформе садржале су отровни олово-оксид (PbO) и нису безбедне за храну или пиће; на употребном посуђу користите само проверене безоловне формулације, а предмете украшене бакром или кобалтом испитајте на отпуштање метала пре контакта са храном. Боракс, борна киселина и калијум-нитрат (шалитра) растворљиви су у води и традиционално се пре млевења претходно топе у водом каљену стаклену фриту; носите заштиту за очи, рукавице и заштитну маску против прашине силицијум-диоксида и бората."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Историјске иранске оловно-алкалне тиркизне глазуре на кварцној фрити садрже око 32 мас.% PbO уз оксиде бакра и калаја и документоване су строго као историја без оловног рецепта за мешање. Сирова једињења олова су веома отровна и отпуштају се у киселу храну или пиће. За стоно посуђе користите само проверене безоловне формулације и урадите испитивање отпуштања метала за глазуре које садрже бакар."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "sr",
+    "value": "Безоловна сода-калцијум-бор тиркизно-калајна верзија на купи 04 (око 1060 °C оксидација) која историјски оловни топитељ замењује алкалним и борним фритама и кредом уз задржавање 2,9% бакар-оксида и 6,8% калај-оксида. Израчунато, још није пробно печено; испеците пробне плочице пре употребе."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Традиционални лунгћуански селадон је безоловна високопечена кречњачко-алкална силикатна глазура. Суви порцелански камен, глина zijin и креда садрже кристални силицијум-диоксид или фину алкалну прашину; мешајте мокро и носите одговарајућу заштитну маску за прашину или филтерску полумаску при руковању сувим праховима."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Историјске грнчарске фрите кашигари из Мултана и Хале и могулске зелене и жуте глазуре за плочице садржале су отровни олово-оксид (PbO). Glazecalc не пружа никакав оловни рецепт за мешање. Сирова једињења олова су отровна при руковању, удисању и печењу, а оловне глазуре могу да се отпуштају у храну или пиће; користите само проверене безоловне формулације и урадите испитивање отпуштања метала за глазуре са бакром пре контакта са храном."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "sr",
+    "value": "Безоловна, високоалкална сода-бор глазура у стилу Multan Kashi, која историјски оловни топитељ замењује содним, алкалним и борним фритама уз доломит за купу 06–04 (око 1000 °C) у оксидацији, са бакар-оксидом, калај-оксидом и кобалт-оксидом. Израчунато, још није пробно печено; испеците пробне плочице пре употребе."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Историјски португалски фајанс са калајном глазуром увожен у Нгонго Мбату користио је силикатне глазуре са високим садржајем олова (око 39,9 мас.% PbO у TRL011/09) и документован је строго као историја без икаквог оловног рецепта за мешање. Сирови олово-оксиди су отровни при гутању и удисању и лако се отпуштају у киселу храну; на посуђу за храну користите искључиво проверене безоловне глазуре замућене калајем."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "sr",
+    "value": "Безоловна калајем замућена бела фритна глазура за купу 04 (око 1040 °C у оксидацији) која историјски топитељ од олово-оксида замењује калцијум-боратним и натријум-борним фритама, силицијум-диоксидом и каолином уз 8% калај-оксида. Израчуната, још није пробно печена; пре употребе испеците пробне плочице."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "sr",
+    "value": "Док је традиционално филипинско сеоско грнчарство (земљани судови палајок и крчази бурнаи из Илокоса) углавном неглазирано или са благом соном/пепелном превлаком уз векове увозне керамике из Југоисточне Азије и Кине, савремени филипински студијски керамичари предводили су развој високопечених глазура за каменину направљених директно од дацитног вулканског пепела и лахара планине Пинатубо из 1991. године. Са отприлике 61,9 мас.% силицијум-диоксида, 16,1 мас.% алуминијум-оксида, природним алкалним/земноалкалним топитељима и 5,6 мас.% гвожђе-оксида, 100% испрани или просејани пепео Пинатуба топи се близу купе 10 у гвоздено-ћилибарну, маслинастосмеђу или тенмоку глазуру за каменину."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Безоловна високопечена глазура од вулканског пепела. Просејани и млевени вулкански пепео планине Пинатубо садржи фину респирабилну прашину кристалног и стакластог силицијум-диоксида; приликом просејавања или мешања сирових суспензија пепела носите заштитну маску за честице, заштиту за очи и рукавице."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "firing.note",
+    "lang": "sr",
+    "value": "Пече се до купе 9–10 (око 1260–1300 °C) у редукционим или неутралним/оксидационим пећима; 5,6 мас.% гвожђе-оксида у пепелу планине Пинатубо даје маслинастозелене до тамносмеђе/тенмоку тонове у редукцији и топле гвоздено-ћилибарне до меденосмеђе тонове у оксидацији."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "sr",
+    "value": "Једнокомпонентна глазура за каменину од вулканског пепела која користи 100 делова просејаног/куглично млевеног пепела Mount Pinatubo Volcanic Ash (Lahar), документована у Digitalfire референцама Mount Pinatubo Ash и Volcanic Ash. Пошто се чист природни вулкански пепео налази близу природне високотемпературне равнотеже SiO2/Al2O3, топи се самостално на купи 9–10, иако је глинена суспензија слаба па се у радионичкој пракси често додаје 10–15% каолина или бентонита. Пре пуног пуњења пећи испеците пробне плочице на подметачима за хватање."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "firing.note",
+    "lang": "sr",
+    "value": "Брзо индустријско печење у ваљкастој пећи у оксидацији на 1180–1220 °C (циклус 60–70 мин у Oliveira & Labrincha, 2018); компатибилна са бразилским масама каменине за купу 5–6 у оксидацији."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Традиционални саванкхалок селадон је безоловна, високопечена калцијум-силикатна глазура од дрвеног пепела. Суви дрвени пепео је нагризајући, а глине садрже кристални силицијум-диоксид; при мерењу сувих материјала носите рукавице, заштиту за очи и заштитну маску, и мешајте мокро."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "sr",
+    "value": "Класична немачка глазура за тврди порцелан коју је формулисао хемичар Херман Аугуст Зегер у Краљевској мануфактури порцелана у Берлину (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Уравнотежујући калијумски фелдспат, креду, каолин и кварц, постала је основна референтна глазура за Зегерову јединичну молекуларну формулу и европски порцелан купе 9–10."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Безоловна глазура. Фелдспат, кварцни силицијум-диоксид и каолин садрже респирабилни кристални силицијум-диоксид; мешајте мокро и носите заштитну маску за честице која добро пријања приликом мерења сувих прахова."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "recipe.note",
+    "lang": "sr",
+    "value": "Стехиометријски састав изведен из Зегерове порцеланске формуле 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1% калијумског фелдспата, 27,2% кварцног силицијум-диоксида, 17,7% креде, 13,0% цетлицког каолина)."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "sr",
+    "value": "Историјска глазура Талавера Поблана ослања се на олово-оксид (26,0% PbO у наведеној анализи беле глазуре из Пуебле). Glazecalc приказује њену анализу само као историју и не нуди никакав оловни материјал нити рецепт са оловом за мешање. Једињења олова су отровна за руковање, удисање или печење, а оловне глазуре могу да се отпуштају у храну и пиће."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "sr",
+    "value": "Израчунато, још није пробно печено. Безоловна непрозирна бела глазура у стилу мајолике изведена из историјске анализе беле глазуре из Пуебле преносом топитељског удела олова на натријум, креч и бор за купу 04–02 (око 1060 °C) у оксидацији, замућена са 3,5% калај-оксида. Пре употребе испеците пробне плочице и проверите пуцање и безбедност за храну."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Bezolovna formula glazure; kristalne i mat glazure koje sadrže cink mogu otpuštati cink pod dejstvom jakih prehrambenih kiselina i treba ih ispitati na otpuštanje metala pre upotrebe na površinama koje dolaze u dodir sa hranom. Prašina sirovog bazalta, feldspata, silicijum-dioksida i kaolina sadrži respirabilni kristalni silicijum-dioksid; nosite zaštitnu masku pri mešanju suvih sastojaka."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Bezolovna glazura. Feldspat, silicijum-dioksid i sirova glina sadrže respirabilni kristalni silicijum-dioksid; mešajte mokro i nosite zaštitnu masku za čestice koja dobro prianja prilikom merenja suvih prahova."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Sirova glina Albany Slip sadrži slobodni kristalni silicijum-dioksid (kvarc). Izbegavajte udisanje suve prašine: mešajte mokro ili nosite zaštitnu masku za čestice koja dobro prianja kada merite suvu glinu. Pečena glazura ne sadrži olovo ni barijum."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "summary",
+    "lang": "sr-Latn",
+    "value": "Dok je tradicionalno seosko grnčarstvo Bangladeša mritshilpa (poput ukrasno oslikanih posuda shokher hari i predmeta od terakote) tradicionalno neglazirana niskopečena zemljana keramika, savremeni Bangladeš je veliki međunarodni proizvođač i izvoznik visokopečenog belog porcelana i koštanog porcelana predvođen proizvođačima u pojasu Daka–Gazipur, koji koriste i uvozne topitelje i kaoline i domaću belu glinu iz Bidžojpura u Netrokoni. Pošto su fabričke formule glazura poslovna tajna, ovaj zapis spaja dokumentaciju o keramičkom sektoru Bangladeša sa standardnom bezolovnom borosilikatnom providnom glazurom za porcelan na kupi 6 (Digitalfire G2926B)."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Izvozne providne glazure za porcelan koje predstavlja Digitalfire G2926B potpuno su bez olova i kadmijuma za posuđe u kontaktu sa hranom. Sirovi nefelin-sijenit, kaolin, volastonit i silicijum-dioksid od 325 mesh sadrže respirabilnu prašinu kristalnog silicijum-dioksida; smeše mešajte mokro i nosite zaštitnu masku za čestice prilikom merenja suvih materijala."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "firing.note",
+    "lang": "sr-Latn",
+    "value": "Peče se u oksidaciji do kupe 6 (oko 1200–1222 °C); bangladeške peći za izvozni porcelan koriste čist prirodni gas bez sumpora za visoku belinu (Jahan, 2010), a Digitalfire preporučuje program sporog hlađenja sa spuštanjem i zadržavanjem (C6DHSC) za kristalnu bistrinu."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "recipe.note",
+    "lang": "sr-Latn",
+    "value": "Objavljena providna osnovna glazura G2926B za belu keramiku i porcelan na kupi 6 Tonija Hansena (Digitalfire), ovde korišćena kao javni, bezolovni referentni standard za bangladeške glazure porcelanskog posuđa čije su fabričke formule poverljive (domaća bela glina iz Bidžojpura, Netrokona dokumentovana je u bangladeškim keramičkim studijama Mousharraf et al., 2011). Prilagođeno pomoću kartica materijala biblioteke; ispecite probne pločice na svojoj porcelanskoj masi da biste proverili usklađenost toplotnog širenja."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "sr-Latn",
+    "value": "Ikonična krakle pepelna glazura (men rạn) kamenine iz Bát Trànga, razvijena iz tradicionalne glazure od pepela pirinčane ljuske (men tro) spajanjem glazure bogate silicijum-dioksidom i topljene krečom sa svetlom kamenom masom kako bi kontrolisano neslaganje toplotnog širenja prekrilo površinu finom mrežom pukotina, koja se posle pečenja tradicionalno boji tušem ili bojom jama."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Tradicionalne glazure Bát Tràng men rạn i men tro su bezolovne, visokopečene kalcijum-silikatne pepelne glazure. Pošto je men rạn namerno ispucana po celoj površini, nezaptivene krakle glazure mogu zadržavati ostatke hrane ili vlagu, pa ih je najbolje koristiti za ukrasne ili obredne predmete umesto za čuvanje kisele hrane. Suv pepeo pirinčane ljuske i gašeni kreč su nagrizajući i sadrže silicijum-dioksid; pri rukovanju suvim materijalima nosite rukavice, zaštitu za oči i zaštitnu masku."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Ptolemejske i rimske bakarno-tirkizne glazure fajansa ponekad pokazuju manji udeo olovo-oksida (0,25 mas. % PbO u uzorku 1; više u plavim ili neprozirnim žutim antimonatnim varijantama) i ovde su dokumentovane samo kao istorija, bez istorijske olovne smeše za pripremu. Koristite samo proverene bezolovne alkalne frite i ispitajte otpuštanje metala alkalnih glazura bogatih bakrom pre dodira sa hranom ili pićem. Nosite zaštitnu masku pri mešanju suvog silicijum-dioksida i bakar-oksida."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "sr-Latn",
+    "value": "Bezolovna visokoalkalna natrijum-kalcijumska tirkizna glazura izračunata iz cilja uzorka 1 (uklanjanjem traga od 0,25 mas. % PbO), uz upotrebu visokoalkalnih natrijumovih frita, krede, talka, kaolina i silicijum-dioksida sa 2,8 % bakar-oksida za oksidaciju na kupi 08 (oko 950 °C) na svetloj keramičkoj masi bogatoj silicijum-dioksidom. Izračunato, još nije probno pečeno; ispecite probne pločice pre upotrebe."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Visokotemperaturne krečno-alkalne porcelanske glazure (SiO2/Al2O3 topljene sa CaO, K2O i Na2O na kupi 9–11) ne sadrže olovo i bezbedne su za hranu u posudama za kafu i čaj. Sirova prašina feldspata, kvarca i kaolina sadrži respirabilni kristalni silicijum-dioksid; mešajte mokro i nosite zaštitu za disanje."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Tradicionalne džajpurske glazure pre reforme sadržale su otrovni olovo-oksid (PbO) i nisu bezbedne za hranu ili piće; na upotrebnom posuđu koristite samo proverene bezolovne formulacije, a predmete ukrašene bakrom ili kobaltom ispitajte na otpuštanje metala pre kontakta sa hranom. Boraks, borna kiselina i kalijum-nitrat (šalitra) rastvorljivi su u vodi i tradicionalno se pre mlevenja prethodno tope u vodom kaljenu staklenu fritu; nosite zaštitu za oči, rukavice i zaštitnu masku protiv prašine silicijum-dioksida i borata."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Istorijske iranske olovno-alkalne tirkizne glazure na kvarcnoj friti sadrže oko 32 mas.% PbO uz okside bakra i kalaja i dokumentovane su strogo kao istorija bez olovnog recepta za mešanje. Sirova jedinjenja olova su veoma otrovna i otpuštaju se u kiselu hranu ili piće. Za stono posuđe koristite samo proverene bezolovne formulacije i uradite ispitivanje otpuštanja metala za glazure koje sadrže bakar."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "sr-Latn",
+    "value": "Bezolovna soda-kalcijum-bor tirkizno-kalajna verzija na kupi 04 (oko 1060 °C oksidacija) koja istorijski olovni topitelj zamenjuje alkalnim i bornim fritama i kredom uz zadržavanje 2,9% bakar-oksida i 6,8% kalaj-oksida. Izračunato, još nije probno pečeno; ispecite probne pločice pre upotrebe."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Tradicionalni lungćuanski seladon je bezolovna visokopečena krečnjačko-alkalna silikatna glazura. Suvi porcelanski kamen, glina zijin i kreda sadrže kristalni silicijum-dioksid ili finu alkalnu prašinu; mešajte mokro i nosite odgovarajuću zaštitnu masku za prašinu ili filtrirajuću polumasku pri rukovanju suvim prahovima."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Istorijske grnčarske frite kašigari iz Multana i Hale i mogulske zelene i žute glazure za pločice sadržale su otrovni olovo-oksid (PbO). Glazecalc ne pruža nikakav olovni recept za mešanje. Sirova jedinjenja olova su otrovna pri rukovanju, udisanju i pečenju, a olovne glazure mogu da se otpuštaju u hranu ili piće; koristite samo proverene bezolovne formulacije i uradite ispitivanje otpuštanja metala za glazure sa bakrom pre kontakta sa hranom."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "sr-Latn",
+    "value": "Bezolovna, visokoalkalna soda-bor glazura u stilu Multan Kashi, koja istorijski olovni topitelj zamenjuje sodnim, alkalnim i bornim fritama uz dolomit za kupu 06–04 (oko 1000 °C) u oksidaciji, sa bakar-oksidom, kalaj-oksidom i kobalt-oksidom. Izračunato, još nije probno pečeno; ispecite probne pločice pre upotrebe."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Istorijski portugalski fajans sa kalajnom glazurom uvožen u Ngongo Mbatu koristio je silikatne glazure sa visokim sadržajem olova (oko 39,9 mas.% PbO u TRL011/09) i dokumentovan je strogo kao istorija bez ikakvog olovnog recepta za mešanje. Sirovi olovo-oksidi su otrovni pri gutanju i udisanju i lako se otpuštaju u kiselu hranu; na posuđu za hranu koristite isključivo proverene bezolovne glazure zamućene kalajem."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "sr-Latn",
+    "value": "Bezolovna kalajem zamućena bela fritna glazura za kupu 04 (oko 1040 °C u oksidaciji) koja istorijski topitelj od olovo-oksida zamenjuje kalcijum-boratnim i natrijum-bornim fritama, silicijum-dioksidom i kaolinom uz 8% kalaj-oksida. Izračunata, još nije probno pečena; pre upotrebe ispecite probne pločice."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "sr-Latn",
+    "value": "Dok je tradicionalno filipinsko seosko grnčarstvo (zemljani sudovi palayok i krčazi burnay iz Ilokosa) uglavnom neglazirano ili sa blagom sonom/pepelnom prevlakom uz vekove uvozne keramike iz Jugoistočne Azije i Kine, savremeni filipinski studijski keramičari predvodili su razvoj visokopečenih glazura za kameninu napravljenih direktno od dacitnog vulkanskog pepela i lahara planine Pinatubo iz 1991. godine. Sa otprilike 61,9 mas.% silicijum-dioksida, 16,1 mas.% aluminijum-oksida, prirodnim alkalnim/zemnoalkalnim topiteljima i 5,6 mas.% gvožđe-oksida, 100% isprani ili prosejani pepeo Pinatuba topi se blizu kupe 10 u gvozdeno-ćilibarnu, maslinastosmeđu ili tenmoku glazuru za kameninu."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Bezolovna visokopečena glazura od vulkanskog pepela. Prosejani i mleveni vulkanski pepeo planine Pinatubo sadrži finu respirabilnu prašinu kristalnog i staklastog silicijum-dioksida; prilikom prosejavanja ili mešanja sirovih suspenzija pepela nosite zaštitnu masku za čestice, zaštitu za oči i rukavice."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "firing.note",
+    "lang": "sr-Latn",
+    "value": "Peče se do kupe 9–10 (oko 1260–1300 °C) u redukcionim ili neutralnim/oksidacionim pećima; 5,6 mas.% gvožđe-oksida u pepelu planine Pinatubo daje maslinastozelene do tamnosmeđe/tenmoku tonove u redukciji i tople gvozdeno-ćilibarne do medenosmeđe tonove u oksidaciji."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "sr-Latn",
+    "value": "Jednokomponentna glazura za kameninu od vulkanskog pepela koja koristi 100 delova prosejanog/kuglično mlevenog pepela Mount Pinatubo Volcanic Ash (Lahar), dokumentovana u Digitalfire referencama Mount Pinatubo Ash i Volcanic Ash. Pošto se čist prirodni vulkanski pepeo nalazi blizu prirodne visokotemperaturne ravnoteže SiO2/Al2O3, topi se samostalno na kupi 9–10, iako je glinena suspenzija slaba pa se u radioničkoj praksi često dodaje 10–15% kaolina ili bentonita. Pre punog punjenja peći ispecite probne pločice na podmetačima za hvatanje."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "firing.note",
+    "lang": "sr-Latn",
+    "value": "Brzo industrijsko pečenje u valjkastoj peći u oksidaciji na 1180–1220 °C (ciklus 60–70 min u Oliveira & Labrincha, 2018); kompatibilna sa brazilskim masama kamenine za kupu 5–6 u oksidaciji."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Tradicionalni Sawankhalok seladon je bezolovna, visokopečena kalcijum-silikatna glazura od drvenog pepela. Suvi drveni pepeo je nagrizajući, a gline sadrže kristalni silicijum-dioksid; pri merenju suvih materijala nosite rukavice, zaštitu za oči i zaštitnu masku, i mešajte mokro."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "sr-Latn",
+    "value": "Klasična nemačka glazura za tvrdi porcelan koju je formulisao hemičar Hermann August Seger u Kraljevskoj manufakturi porcelana u Berlinu (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Uravnotežujući kalijumski feldspat, kredu, kaolin i kvarc, postala je osnovna referentna glazura za Segerovu jediničnu molekularnu formulu i evropski porcelan kupe 9–10."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Bezolovna glazura. Feldspat, kvarcni silicijum-dioksid i kaolin sadrže respirabilni kristalni silicijum-dioksid; mešajte mokro i nosite zaštitnu masku za čestice koja dobro prianja prilikom merenja suvih prahova."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "recipe.note",
+    "lang": "sr-Latn",
+    "value": "Stehiometrijski sastav izveden iz Segerove porcelanske formule 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1% kalijumskog feldspata, 27,2% kvarcnog silicijum-dioksida, 17,7% krede, 13,0% cetlickog kaolina)."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "sr-Latn",
+    "value": "Istorijska glazura Talavera Poblana oslanja se na olovo-oksid (26,0% PbO u navedenoj analizi bele glazure iz Pueble). Glazecalc prikazuje njenu analizu samo kao istoriju i ne nudi nikakav olovni materijal niti recept sa olovom za mešanje. Jedinjenja olova su otrovna za rukovanje, udisanje ili pečenje, a olovne glazure mogu da se otpuštaju u hranu i piće."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "sr-Latn",
+    "value": "Izračunato, još nije probno pečeno. Bezolovna neprozirna bela glazura u stilu majolike izvedena iz istorijske analize bele glazure iz Pueble prenosom topiteljskog udela olova na natrijum, kreč i bor za kupu 04–02 (oko 1060 °C) u oksidaciji, zamućena sa 3,5% kalaj-oksida. Pre upotrebe ispecite probne pločice i proverite pucanje i bezbednost za hranu."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "uk",
+    "value": "Безсвинцева рецептура глазурі; кристалічні та матові глазурі із вмістом цинку можуть виділяти цинк під дією сильних харчових кислот і їх слід перевіряти на вилуговування перед використанням на поверхнях, що контактують із харчовими продуктами. Пил сирого базальту, польового шпату, кремнезему та каоліну містить респірабельний кристалічний діоксид кремнію; під час змішування сухих інгредієнтів користуйтеся респіратором."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "uk",
+    "value": "Експортні прозорі порцелянові поливи, представлені формулою Digitalfire G2926B, повністю не містять свинцю та кадмію й придатні для столового посуду, що контактує з їжею. Сирі нефеліновий сієніт, каолін, воластоніт і кремнезем 325 mesh містять респірабельний пил кристалічного діоксиду кремнію; замішуйте суспензії вологим способом і вдягайте протипиловий респіратор під час зважування сухих матеріалів."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "analysis.note",
+    "lang": "uk",
+    "value": "Сухий оксидний склад (мас. %) виробничої порцелянової поливи МР заводу Гжель (ЗАТ «Об’єднання Гжель», ZAO Obyedinenie Gzhel), наведений Т. Л. Неклюдовою (2017), Vestnik GGU № 6."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "uk",
+    "value": "Історичні іранські свинцево-лужні бірюзові поливи на кварцовій фриті містять близько 32 мас.% PbO разом з оксидами міді й олова та задокументовані суворо як історія без рецепта зі свинцем для змішування. Сирі сполуки свинцю надзвичайно токсичні та вилуговуються в кислі страви чи напої. Для столового посуду використовуйте лише перевірені безсвинцеві рецептури та перевіряйте поливи з міддю на вилуговування."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "uk",
+    "value": "Історичні гончарні фрити кашігарі з Мултана й Хали та могольські зелені й жовті плиткові поливи містили токсичний оксид свинцю (PbO). Glazecalc не надає жодного рецепта зі свинцем для змішування. Сирі сполуки свинцю отруйні при роботі, вдиханні та випалі, а свинцеві поливи можуть вилуговуватися в їжу чи напої; використовуйте лише перевірені безсвинцеві рецептури та перевіряйте поливи з міддю на вилуговування перед контактом із харчами."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "period",
+    "lang": "uk",
+    "value": "1991 рік — дотепер (сучасна філіппінська студійна кам’яна маса після доколоніальної неглазурованої кераміки / бурнай і морської торговельної порцеляни)"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "uk",
+    "value": "Безсвинцева високотемпературна глазур із вулканічного попелу. Просіяний і змелений вулканічний попіл гори Пінатубо містить дрібний респірабельний пил кристалічного та склоподібного кремнезему; під час просіювання чи змішування сирих попільних суспензій надягайте протипиловий респіратор, захист для очей і рукавички."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "uk",
+    "value": "Класична німецька полива для твердої порцеляни, розроблена хіміком Германом Августом Зегером на Королівській порцеляновій мануфактурі в Берліні (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Збалансувавши калійний польовий шпат, крейду, каолін і кварц, вона стала базовою еталонною поливою для унітарної молекулярної формули Зегера та європейської порцеляни конусів 9–10."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "firing.note",
+    "lang": "uk",
+    "value": "Випалюється до конуса Зегера 9–10 (близько 1280–1300 °C) у відновленні або окисненні до утворення прозорої, твердої, хімічно стійкої порцелянової поливи; вищі температури випалу збільшують частки кремнезему й глинозему."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "recipe.note",
+    "lang": "uk",
+    "value": "Стехіометрична шихта, виведена з порцелянової формули Зегера 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1 % калійного польового шпату, 27,2 % кварцового кремнезему, 17,7 % крейди, 13,0 % цеттліцького каоліну)."
+  },
+  {
+    "slug": "shino",
+    "field": "safety",
+    "lang": "uk",
+    "value": "Польовий шпат містить вільний кремнезем, а польовий шпат Камадо багатий на кварц: замішуйте волого й вдягайте респіратор для сухого порошку. Деякі сучасні глазурі Шіно з пасткою вуглецю містять кальциновану соду, літієві або барієві матеріали. Кальцинована сода їдка, а глазур із барієм або літієм потребує тесту на вилуговування, перш ніж торкатися їжі чи напоїв. Наведена тут глазур лише з польового шпату нічого з цього не містить."
+  },
+  {
+    "slug": "shino",
+    "field": "recipe.note",
+    "lang": "uk",
+    "value": "Польовий шпат без домішок (長石単味), як описують глазур Шіно Національний музей ремесел та енциклопедія Nipponica. Гончарі брали місцевий польовий шпат, змелений на водяних млинах: Аракава Тойодзо використовував польовий шпат поблизу свого горна, а Като Токуро — польовий шпат Камадо. Варіант із приблизно 10% каоліну, щоб польовий шпат не зсідався в твердий осад, не трапляється в жодному з прочитаних джерел, тому його не включено."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "uk",
+    "value": "Історична полива Талавера Поблана ґрунтується на оксиді свинцю (26,0 % PbO у наведеному аналізі білої поливи з Пуебли). Glazecalc показує її аналіз лише як історію і не пропонує свинцевих матеріалів чи рецепта зі свинцем для змішування. Сполуки свинцю токсичні при роботі, вдиханні чи випалі, а свинцеві поливи можуть вилуговуватися в їжу й напої."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "uk",
+    "value": "Розраховано, ще не випробувано у випалі. Безсвинцева непрозора біла полива в стилі майоліки, виведена з історичного аналізу білої поливи з Пуебли шляхом передачі плавневої частки свинцю натрію, кальцію та бору для конуса 04–02 (близько 1060 °C) в окисненні, замутнена 3,5 % оксиду олова. Перед використанням випаліть пробні плитки та перевірте цек і придатність для контакту з їжею."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "ru",
+    "value": "Бессвинцовая рецептура глазури; цинксодержащие кристаллические и матовые глазури могут выделять цинк при контакте с сильными пищевыми кислотами и их следует проверять на выщелачивание перед использованием на поверхностях, контактирующих с пищей. Пыль сырого базальта, полевого шпата, кремнезёма и каолина содержит респирабельный кристаллический диоксид кремния; при смешивании сухих компонентов надевайте респиратор."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "ru",
+    "value": "Бессвинцовая глазурь. Полевой шпат, кремнезём и сырая глина содержат респирабельный кристаллический диоксид кремния; смешивайте влажным способом и надевайте плотно прилегающий противопылевой респиратор при взвешивании сухих порошков."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "recipe.note",
+    "lang": "ru",
+    "value": "Рецепт Abuja A.4 Майкла Кардью в записи Нирмалы Патвардхан (37,5% нигерийского полевого шпата, 31,25% кварца, 21,25% мела, 10% местной красной глины Абуджа/NGO). Данные по полевому шпату Матари и глине Абуджи обеспечивают проверенную нигерийскую минеральную химию; региональные версии заменяют их современным сырьём."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "ru",
+    "value": "Экспортные прозрачные фарфоровые глазури, представленные составом Digitalfire G2926B, полностью не содержат свинца и кадмия и подходят для столовой посуды, контактирующей с пищей. Сырой нефелиновый сиенит, каолин, волластонит и кремнезём 325 mesh содержат респирабельную пыль кристаллического диоксида кремния; замешивайте суспензии влажным способом и надевайте противоаэрозольный респиратор при взвешивании сухих материалов."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "ru",
+    "value": "Высокотемпературные известково-щелочные фарфоровые глазури (SiO2/Al2O3, флюсованные CaO, K2O и Na2O на конусе 9–11) не содержат свинца и безопасны для пищевого использования в посуде для кофе и чая. Пыль сырого полевого шпата, кварца и каолина содержит респирабельный кристаллический кремнезём; смешивайте во влажном виде и используйте защиту органов дыхания."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "ru",
+    "value": "Бессвинцовая высокотемпературная глазурь из вулканического пепла. Просеянный и молотый вулканический пепел горы Пинатубо содержит мелкую респирабельную пыль кристаллического и стекловидного кремнезёма; при просеивании или замешивании сырых пепельных суспензий надевайте противоаэрозольный респиратор, защиту глаз и перчатки."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "ru",
+    "value": "Классическая немецкая глазурь для твёрдого фарфора, составленная химиком Германом Августом Зегером на Королевской фарфоровой мануфактуре в Берлине (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Сбалансировав калиевый полевой шпат, мел, каолин и кварц, она стала базовой эталонной глазурью для единой молекулярной формулы Зегера и европейского фарфора конусов 9–10."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "recipe.note",
+    "lang": "ru",
+    "value": "Стехиометрическая шихта, выведенная из фарфоровой формулы Зегера 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1 % калиевого полевого шпата, 27,2 % кварцевого кремнезёма, 17,7 % мела, 13,0 % цеттлицкого каолина)."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "ru",
+    "value": "Историческая глазурь Талавера поблана основана на оксиде свинца (26,0 % PbO в цитируемом анализе белой глазури из Пуэблы). Glazecalc показывает её анализ только как историю и не предлагает свинцовых материалов или рецепта со свинцом для смешивания. Соединения свинца токсичны при обращении, вдыхании и обжиге, а свинцовые глазури могут выщелачиваться в пищу и напитки."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "ru",
+    "value": "Рассчитано, ещё не прошло пробный обжиг. Бессвинцовая непрозрачная белая глазурь в стиле майолики, выведенная из исторического анализа белой глазури из Пуэблы путём передачи плавневой доли свинца натрию, кальцию и бору для конуса 04–02 (около 1060 °C) в окислении, заглушённая 3,5 % оксида олова. Перед использованием обожгите пробные плитки и проверьте цек и безопасность для контакта с пищей."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "period",
+    "lang": "el",
+    "value": "Σύγχρονη ινδονησιακή κεραμική έρευνα και τέχνη stoneware του Μπαλί (21ος αιώνας)"
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "summary",
+    "lang": "el",
+    "value": "Ένα αμόλυβδο, υψηλής σκληρότητας ινδονησιακό υάλωμα stoneware κώνου 8, διαμορφωμένο από τους Sundari et al. (2024, δείγμα GB 18) από σκόνη λατομείου πλούσιου σε σίδηρο ηφαιστειακού βασάλτη από το Αμπάμπι στις πλαγιές του όρους Αγκούνγκ (Καρανγκασέμ, Μπαλί), αναμεμειγμένη με καλιούχο άστριο, καολίνη Μπάνγκα και οξείδιο του ψευδαργύρου. Η αντίδραση του βασαλτικού ορθοπυρόξενου και της υψηλής περιεκτικότητας σε Fe2O3 (20,07% κ.β. στον ακατέργαστο βασάλτη Αμπάμπι) με το οξείδιο του ψευδαργύρου καταβυθίζει μικροκρυσταλλικό γκανίτη (ZnAl2O4) και κοεσίτη σε άμορφο γυαλί, προσδίδοντας ανθεκτική σατινέ-ματ κιτρινοκαφέ επιφάνεια stoneware."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "el",
+    "value": "Αμόλυβδη σύνθεση υαλώματος· τα κρυσταλλικά ή ματ υαλώματα που περιέχουν ψευδάργυρο μπορούν να απελευθερώσουν ψευδάργυρο υπό την επίδραση ισχυρών οξέων τροφίμων και θα πρέπει να ελέγχονται για απελευθέρωση μετάλλων πριν από τη χρήση σε επιφάνειες που έρχονται σε επαφή με τρόφιμα. Οι σκόνες ακατέργαστου βασάλτη, αστρίου, πυριτικού και καολίνη περιέχουν αναπνεύσιμο κρυσταλλικό διοξείδιο του πυριτίου· φοράτε μάσκα προστασίας της αναπνοής κατά την ανάμειξη ξηρών υλικών."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "firing.note",
+    "lang": "el",
+    "value": "Ψημένο σε οξειδωτική ατμόσφαιρα πάνω σε μάζες stoneware στους 1250 °C με παραμονή 3 ωρών (Sundari et al., 2024)."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "names",
+    "lang": "el",
+    "value": "Σελαντόν stoneware της Αμπούτζα (A.4)"
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "summary",
+    "lang": "el",
+    "value": "Υάλωμα stoneware υψηλής θερμοκρασίας σε αναγωγή, που αναπτύχθηκε από τον Michael Cardew στο Κέντρο Εκπαίδευσης Αγγειοπλαστικής της Αμπούτζα (ιδρύθηκε το 1951, διάσημο για τα μακαρονωτά και ένθετα με μπαντανά αγγεία stoneware της Ladi Kwali). Η παραδοσιακή αγγειοπλαστική Gwari ήταν αϋάλωτος πηλός χαμηλής όπτησης· στην Αμπούτζα, ο Cardew συνέθεσε το υάλωμα A.4 από ντόπιο νιγηριανό άστριο, φλεβικό χαλαζία, ασβέστη και σιδηρούχο άργιλο της Αμπούτζα για να παράγει φυσικές ελαιοπράσινες σελαντόν και θερμές επιφάνειες stoneware."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "el",
+    "value": "Αμόλυβδο υάλωμα. Ο άστριος, το πυριτικό και η ωμή άργιλος περιέχουν αναπνεύσιμο κρυσταλλικό διοξείδιο του πυριτίου· αναμειγνύετε υγρά και φοράτε καλά εφαρμοστή μάσκα προστασίας της αναπνοής για σωματίδια όταν ζυγίζετε ξηρές σκόνες."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "summary",
+    "lang": "el",
+    "value": "Ένας φυσικός, ιλυώδης, πλούσιος σε σίδηρο παγετωνικός άργιλος που εξορυσσόταν κοντά στο Άλμπανι της Νέας Υόρκης και χρησιμοποιήθηκε σε όλη τη Βόρεια Αμερική ως αυτοτηκόμενο υάλωμα εναιωρήματος (slip) ενός υλικού για stoneware. Ψημένο σε θερμοκρασίες stoneware χωρίς πρόσθετους τηκτικούς παράγοντες, λιώνει σε ένα γυαλιστερό υάλωμα από καφέ της σοκολάτας έως μαύρο τενμόκου. Η εμπορική εξόρυξη έληξε γύρω στο 1987 και τα σύγχρονα εργαστήρια χρησιμοποιούν συνθετικά υποκατάστατα όπως το Alberta Slip."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "el",
+    "value": "Ο ακατέργαστος άργιλος Albany Slip περιέχει ελεύθερο κρυσταλλικό διοξείδιο του πυριτίου (χαλαζία). Αποφύγετε την εισπνοή ξηρής σκόνης: αναμειγνύετε υγρά ή φοράτε καλά εφαρμοστή μάσκα προστασίας της αναπνοής για σωματίδια όταν ζυγίζετε ξηρό άργιλο. Το ψημένο υάλωμα είναι απαλλαγμένο από μόλυβδο και βάριο."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "firing.note",
+    "lang": "el",
+    "value": "Το παραδοσιακό ψήσιμο stoneware στον κώνο 8–10 (περίπου 1260–1300 °C) σε αναγωγή αποδίδει γυαλιστερές επιφάνειες από σκούρο καφέ της σοκολάτας έως μαύρο τενμόκου· σε οξείδωση ψήνεται από θερμό κεχριμπαρί έως σκούρο καφέ."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "recipe.note",
+    "lang": "el",
+    "value": "Υάλωμα εναιωρήματος ενός υλικού: 100% άργιλος Albany Slip. Η μεγάλη συρρίκνωση κατά το στέγνωμα στον ακατέργαστο άργιλο μπορεί να προκαλέσει τράβηγμα (crawling) όταν εφαρμόζεται παχύ στρώμα, γι' αυτό οι αγγειοπλάστες συχνά ανέμειγναν ωμό και πυρωμένο άργιλο εναιωρήματος. Επειδή το αυθεντικό Albany Slip σταμάτησε γύρω στο 1987, οι περιφερειακές εκδοχές του Glazecalc υπολογίζουν ισοδύναμα από σύγχρονα υλικά."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "summary",
+    "lang": "el",
+    "value": "Ενώ η παραδοσιακή αγροτική κεραμική του Μπαγκλαντές mritshilpa (όπως τα διακοσμητικά ζωγραφισμένα δοχεία shokher hari και τα πήλινα είδη τερακότας) είναι παραδοσιακά αϋάλωτη κεραμική χαμηλής όπτησης, το σύγχρονο Μπαγκλαντές αποτελεί σημαντικό διεθνή παραγωγό και εξαγωγέα λευκής πορσελάνης υψηλής όπτησης και πορσελάνης οστών (bone china), με επικεφαλής βιομηχανίες στη ζώνη Ντάκα–Γκαζιπούρ που αξιοποιούν τόσο εισαγόμενα εύτηκτα και καολίνες όσο και εγχώριο λευκό πηλό από το Μπιτζοϊπούρ της Νετροκόνα. Επειδή οι εργοστασιακές συνταγές υαλωμάτων είναι ιδιόκτητες, η καταχώριση αυτή συνδυάζει τεκμηρίωση του κεραμικού κλάδου του Μπαγκλαντές με ένα πρότυπο αμόλυβδο βοριοπυριτικό διαφανές υάλωμα πορσελάνης κώνου 6 (Digitalfire G2926B)."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "el",
+    "value": "Τα εξαγωγικά διαφανή υαλώματα πορσελάνης που εκπροσωπεί το Digitalfire G2926B είναι απολύτως απαλλαγμένα από μόλυβδο και κάδμιο για επιτραπέζια σκεύη επαφής με τρόφιμα. Ο ακατέργαστος νεφελινικός συηνίτης, ο καολίνης, ο βολαστονίτης και το πυριτικό 325 mesh περιέχουν αναπνεύσιμη σκόνη κρυσταλλικού διοξειδίου του πυριτίου· αναμειγνύετε τα εναιωρήματα υγρά και φοράτε μάσκα προστασίας της αναπνοής για σωματίδια κατά τη ζύγιση ξηρών υλικών."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "recipe.note",
+    "lang": "el",
+    "value": "Δημοσιευμένο διαφανές υάλωμα βάσης λευκού πηλού/πορσελάνης κώνου 6 G2926B από τον Tony Hansen (Digitalfire), το οποίο χρησιμοποιείται εδώ ως δημόσιο, αμόλυβδο πρότυπο αναφοράς για τα υαλώματα επιτραπέζιων σκευών πορσελάνης του Μπαγκλαντές των οποίων οι εργοστασιακές συνταγές είναι απόρρητες (ο εγχώριος λευκός πηλός από το Μπιτζοϊπούρ, Νετροκόνα τεκμηριώνεται σε κεραμικές μελέτες του Μπαγκλαντές από τους Mousharraf et al., 2011). Προσαρμόστηκε με τις κάρτες υλικών της βιβλιοθήκης· ψήστε δοκιμαστικά πλακίδια πάνω στη δική σας μάζα πορσελάνης για να ελέγξετε τη συμβατότητα θερμικής διαστολής."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "el",
+    "value": "Το εμβληματικό υάλωμα τέφρας με ρωγμές (men rạn) των κεραμικών stoneware του Bát Tràng, το οποίο αναπτύχθηκε από το παραδοσιακό υάλωμα τέφρας από φλοιό ρυζιού (men tro) συνδυάζοντας ένα υάλωμα πλούσιο σε πυριτικό με εύτηκτο ασβεστίου πάνω σε ανοιχτόχρωμη λιθοκεραμική μάζα, ώστε μια ελεγχόμενη ασυμφωνία θερμικής διαστολής να υφαίνει την επιφάνεια με λεπτό δίκτυο ρωγμών, που παραδοσιακά χρωματίζεται με μελάνι ή βαφή γλυκοπατάτας μετά την όπτηση."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "el",
+    "value": "Τα παραδοσιακά υαλώματα Bát Tràng men rạn και men tro είναι αμόλυβδα υαλώματα τέφρας πυριτικού ασβεστίου υψηλής όπτησης. Επειδή το men rạn είναι σκόπιμα ρηγματωμένο σε όλη του την επιφάνεια, τα ασφράγιστα υαλώματα κρακλέ μπορούν να παγιδεύσουν υπολείμματα τροφών ή υγρασία και ενδείκνυνται καλύτερα για διακοσμητικά ή τελετουργικά σκεύη παρά για αποθήκευση όξινων τροφίμων. Η ξηρή τέφρα φλοιού ρυζιού και ο σβησμένος ασβέστης είναι καυστικά και περιέχουν διοξείδιο του πυριτίου· φοράτε γάντια, προστασία ματιών και μάσκα προστασίας της αναπνοής κατά τον χειρισμό ξηρών υλικών."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "el",
+    "value": "Το χαρακτηριστικό χρωματισμένο με χαλκό νατριο-ασβεστιο-πυριτικό υάλωμα της αρχαίας Αιγύπτου πάνω σε συντηγμένο σώμα αλεσμένου χαλαζία (αιγυπτιακή φαγεντιανή, γνωστή στην αρχαιότητα ως tjehnet, που σημαίνει λαμπερή ή εκτυφλωτική). Χρησιμοποιώντας νάτρο του Ουάντι Νατρούν ή τέφρα παράκτιων φυτών ως αλκαλικό εύτηκτο γύρω στους 850–950 °C μέσω επάλειψης, εξάνθησης ή κονιοποίησης (cementation), τα αιγυπτιακά εργαστήρια δημιούργησαν ζωηρά τυρκουάζ υαλώματα πολύ πριν από τα πήλινα κεραμικά stoneware. Επειδή τα πτολεμαϊκά/ρωμαϊκά υαλώματα χαλκού περιέχουν περιστασιακά μικρές ποσότητες οξειδίου του μολύβδου (0,25 κ.β.% PbO στο Δείγμα 1 των Ali et al., 2022), η ιστορική ανάλυση παρουσιάζεται μόνο ως ιστορία δίπλα σε μια σύγχρονη αμόλυβδη τυρκουάζ εκδοχή με αλκαλική φρίτα."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "el",
+    "value": "Τα πτολεμαϊκά και ρωμαϊκά χαλκο-τυρκουάζ υαλώματα φαγεντιανής εμφανίζουν μερικές φορές μικρή ποσότητα οξειδίου του μολύβδου (0,25 κ.β.% PbO στο Δείγμα 1· υψηλότερη σε μπλε ή αδιαφανείς κίτρινες/αντιμονιούχες παραλλαγές) και τεκμηριώνονται εδώ μόνο ως ιστορία, χωρίς ιστορικό μίγμα με μόλυβδο προς παρασκευή. Χρησιμοποιείτε μόνο πιστοποιημένες αμόλυβδες αλκαλικές φρίτες και ελέγχετε για απελευθέρωση μετάλλων τα πλούσια σε χαλκό αλκαλικά υαλώματα πριν από επαφή με τρόφιμα ή ποτά. Φοράτε μάσκα προστασίας της αναπνοής κατά την ανάμειξη ξηρού πυριτικού και οξειδίου του χαλκού."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "el",
+    "value": "Αμόλυβδο υψηλής αλκαλικότητας νατριο-ασβεστούχο τυρκουάζ υάλωμα υπολογισμένο από τον στόχο του Δείγματος 1 (αφαιρώντας το ίχνος 0,25 κ.β.% PbO), με χρήση υψηλής αλκαλικότητας φριτών νατρίου, ανθρακικού ασβεστίου, ταλκ, καολίνη και πυριτικού με 2,8% οξείδιο του χαλκού για οξείδωση στον κώνο 08 (περίπου 950 °C) πάνω σε ανοιχτόχρωμη μάζα πλούσια σε πυριτικό. Υπολογισμένο, δεν έχει δοκιμαστεί ακόμη σε όπτηση· ψήστε δοκιμαστικά πλακίδια πριν από τη χρήση."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "summary",
+    "lang": "el",
+    "value": "Διαφανές, υψηλής θερμοκρασίας αργιλοπυριτικό υάλωμα αστρίου, εφαρμοσμένο πάνω από υποϋαλωμένη ζωγραφική με μπλε του κοβαλτίου σε σκληρή πορσελάνη Γκζελ. Με εύτηκτα ασβέστιο, μαγνήσιο, κάλιο και νάτριο χωρίς μόλυβδο, ωριμάζει μαζί με τη μάζα της πορσελάνης σε μια ανθεκτική υαλώδη επιφάνεια."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "el",
+    "value": "Το διαφανές υάλωμα πορσελάνης Γκζελ είναι απαλλαγμένο από μόλυβδο. Η ακατέργαστη σκόνη χαλαζία, αστρίου και καολίνη περιέχει αναπνεύσιμο κρυσταλλικό διοξείδιο του πυριτίου· οι υποϋαλωμένες χρωστικές οξειδίου του κοβαλτίου είναι τοξικές αν εισπνευστούν ως σκόνη. Αναμειγνύετε υγρά και φοράτε προστασία αναπνοής."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "el",
+    "value": "Τα υψηλής θερμοκρασίας ασβεστούχα-αλκαλικά υαλώματα πορσελάνης (SiO2/Al2O3 με εύτηκτα CaO, K2O και Na2O στον κώνο 9–11) είναι απαλλαγμένα από μόλυβδο και ασφαλή για τρόφιμα σε σκεύη καφέ και τσαγιού. Η ακατέργαστη σκόνη αστρίου, χαλαζία και καολίνη περιέχει αναπνεύσιμο κρυσταλλικό διοξείδιο του πυριτίου· αναμειγνύετε υγρά και φοράτε προστασία αναπνοής."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "analysis.note",
+    "lang": "el",
+    "value": "Σύσταση οξειδίων (% κ.β.) του ασβεστούχου-αλκαλικού υαλώματος πορσελάνης Luanbai του Jingdezhen όπως αναφέρεται από τους Sun et al. (2026), Πίνακας 1 (σύνολο 98,99% κ.β.), που αντιπροσωπεύει την υψηλής όπτησης κινεζική παράδοση πορσελάνης που εξαγόταν μέσω των δικτύων της Ερυθράς Θάλασσας και του Ινδικού Ωκεανού στη Χαρλάα της Αιθιοπίας και πρόγονο των σύγχρονων πορσελάνινων φλιτζανιών καφέ fincan."
+  },
+  {
+    "slug": "iznik",
+    "field": "leadFree.note",
+    "lang": "el",
+    "value": "Ένα διαφορετικό, αμόλυβδο υάλωμα σε στυλ Ίζνικ: η παραπάνω ανάλυση, με το μερίδιο του μολύβδου στα εύτηκτα να περνά στο νάτριο, στην άσβεστο και στο βόριο, για κώνους 04–02 (περίπου 1060–1120 °C) σε οξειδωτικό ψήσιμο, πάνω σε λευκή μάζα ή σε επίχρισμα πλούσιο σε χαλαζία, με 6% οξείδιο του κασσιτέρου. Είναι υπολογισμός, όχι αντίγραφο του παλιού υαλώματος, και το κόκκινο του βώλου δεν μπορεί να αναπαραχθεί."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "el",
+    "value": "Τα παραδοσιακά υαλώματα της Τζαϊπούρ πριν από τη μεταρρύθμιση περιείχαν τοξικό οξείδιο του μολύβδου (PbO) και είναι επισφαλή για τρόφιμα ή ποτά· χρησιμοποιείτε μόνο επαληθευμένες αμόλυβδες συνταγές σε χρηστικά σκεύη και κάνετε δοκιμή απελευθέρωσης μετάλλων σε κομμάτια διακοσμημένα με χαλκό ή κοβάλτιο πριν από την επαφή με τρόφιμα. Ο βόρακας, το βορικό οξύ και το νιτρικό κάλιο (νίτρο) είναι υδατοδιαλυτά και παραδοσιακά προτήκονται σε μια σβησμένη γυάλινη φρίτα πριν από την άλεση· φοράτε προστασία ματιών, γάντια και μάσκα προστασίας της αναπνοής κατά της σκόνης διοξειδίου του πυριτίου και βορικών."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "summary",
+    "lang": "el",
+    "value": "Η ιρανική εφυαλωμένη κεραμική από χαλαζιακή φρίτα (fritware / haft-sang, που κωδικοποιήθηκε στην πραγματεία του Αμπού αλ-Κασίμ αλ-Κασανί το 1301 μ.Χ.) συνδυάζει θρυμματισμένο χαλαζία, λευκό πηλό και αλκαλική υαλόφριτα κάτω από λαμπερά τιρκουάζ υαλώματα χαλκού, κοβαλτίου και θολωμένα με κασσίτερο. Ενώ ορισμένα περσικά αγγεία χρησιμοποιούν αμιγώς αλκαλικό τιρκουάζ χαλκού νατρίου-ασβεστίου, τα κυριότερα ιρανικά αρχιτεκτονικά και αγγειοπλαστικά τιρκουάζ υαλώματα βασίζονται σε μήτρα μολύβδου-αλκαλίων θολωμένη με κασσίτερο (32,03% κ.β. PbO, 7,20% κ.β. Na2O, 6,80% κ.β. SnO2 και 2,89% κ.β. CuO στο Dereli & Öztürk 2024, πίνακας 4). Καταγράφεται εδώ μόνο ως ιστορία μαζί με μια υπολογισμένη αμόλυβδη εκδοχή νατρίου-βορίου με τιρκουάζ και κασσίτερο."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "el",
+    "value": "Τα ιστορικά ιρανικά τιρκουάζ υαλώματα μολύβδου-αλκαλίων σε χαλαζιακή φρίτα περιέχουν περίπου 32% κ.β. PbO μαζί με οξείδια χαλκού και κασσιτέρου και τεκμηριώνονται αυστηρά ως ιστορία, χωρίς συνταγή μολύβδου προς ανάμειξη. Οι ακατέργαστες ενώσεις μολύβδου είναι εξαιρετικά τοξικές και εκπλύνονται σε όξινα τρόφιμα ή ποτά. Χρησιμοποιείτε μόνο επαληθευμένες αμόλυβδες συνθέσεις και ελέγχετε για απελευθέρωση μετάλλων τα υαλώματα με χαλκό σε επιτραπέζια σκεύη."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "el",
+    "value": "Μια αμόλυβδη εκδοχή νατρίου-ασβεστίου-βορίου με τιρκουάζ και κασσίτερο στον κώνο 04 (περίπου 1060 °C σε οξείδωση) που αντικαθιστά το ιστορικό εύτηκτο μολύβδου με αλκαλικές και βορικές φρίτες και ανθρακικό ασβέστιο, διατηρώντας 2,9% οξείδιο του χαλκού και 6,8% οξείδιο του κασσιτέρου. Υπολογισμένη, δεν έχει ακόμη δοκιμαστεί σε όπτηση· ψήστε δοκιμαστικά πλακίδια πριν από τη χρήση."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "summary",
+    "lang": "el",
+    "value": "Το παχύ, νεφριτοειδές υάλωμα σελαντόν ασβέστου-αλκαλίων υψηλής θερμοκρασίας του Λονγκτσουάν στην επαρχία Τζετζιάνγκ, διάσημο στις παραλλαγές ανοιχτού γαλαζοπράσινου (fenqing) και βαθυπράσινου του δαμάσκηνου (meiziqing). Παρασκευασμένο από αποσαθρωμένη αστριούχα πορσελανόπετρα αναμεμειγμένη με εύτηκτο ασβεστόλιθου ή στάχτης ξύλου και τοπικό σιδηρούχο πηλό zijin, ωριμάζει σε ξυλοκάμινους δράκου υπό έντονη αναγωγή πάνω σε ανοιχτόχρωμα ή πλούσια σε σίδηρο κεραμικές μάζες stoneware."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "el",
+    "value": "Το παραδοσιακό σελαντόν του Λονγκτσουάν είναι αμόλυβδο πυριτικό υάλωμα ασβέστου-αλκαλίων υψηλής όπτησης. Η ξηρή πορσελανόπετρα, ο πηλός zijin και το ανθρακικό ασβέστιο περιέχουν κρυσταλλικό διοξείδιο του πυριτίου ή λεπτή αλκαλική σκόνη· αναμειγνύετε υγρά και φοράτε κατάλληλη μάσκα σκόνης ή μάσκα προστασίας της αναπνοής όταν χειρίζεστε ξηρές σκόνες."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "period",
+    "lang": "el",
+    "value": "Από τις περιόδους των Σουλτανάτων και της αυτοκρατορίας των Μουγκάλ (περίπου 15ος–17ος αιώνας) έως τη ζωντανή τέχνη kashigari"
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "summary",
+    "lang": "el",
+    "value": "Τα φωτεινά κοβαλτιομπλέ, τιρκουάζ, πράσινα και κίτρινα εφυαλωμένα αρχιτεκτονικά πλακίδια και κεραμικά του Μουλτάν, της Λαχόρης και του Σιντ (kashigari). Ενώ πολλά μπλε και τιρκουάζ πλακίδια της εποχής των Μουγκάλ χρησιμοποιούσαν πυριτικά υαλώματα πλούσια σε σόδα από στάχτη φυτών (khar/sajji) πάνω σε σώματα χαλαζιακής φρίτας ή πηλού, τα πράσινα και κίτρινα αρχιτεκτονικά υαλώματα (όπως το δείγμα S45G της Σαχνταρά) και οι παραδοσιακές κεραμικές φρίτες του Μουλτάν και της Χάλα ενσωμάτωναν οξείδιο του μολύβδου (PbO). Επειδή σε αυτή την παράδοση απαντώνται μολυβδούχα υαλώματα, καταγράφεται εδώ μόνο ως ιστορία, παράλληλα με μια υπολογισμένη αμόλυβδη εκδοχή νατρίου-βορίου."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "el",
+    "value": "Οι ιστορικές κεραμικές φρίτες kashigari του Μουλτάν και της Χάλα και τα πράσινα και κίτρινα υαλώματα πλακιδίων της εποχής των Μουγκάλ περιείχαν τοξικό οξείδιο του μολύβδου (PbO). Το Glazecalc δεν παρέχει καμία μολυβδούχα συνταγή προς ανάμειξη. Οι ακατέργαστες ενώσεις μολύβδου είναι δηλητηριώδεις κατά τον χειρισμό, την εισπνοή και την όπτηση, και τα μολυβδούχα υαλώματα μπορεί να εκπλυθούν σε τρόφιμα ή ποτά· χρησιμοποιείτε μόνο επαληθευμένες αμόλυβδες συνθέσεις και ελέγχετε για απελευθέρωση μετάλλων τα υαλώματα με χαλκό πριν από επαφή με τρόφιμα."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "analysis.note",
+    "lang": "el",
+    "value": "Ανάλυση με ηλεκτρονικό μικροαναλυτή (EPMA, % κ.β.) του δείγματος S45G πράσινου υαλώματος πλακιδίου της εποχής των Μουγκάλ του 17ου αιώνα από το συγκρότημα Σαχνταρά (Μαυσωλείο του Τζαχανγκίρ, Λαχόρη), δημοσιευμένη από τους Gulzar et al. (2013), πίνακας 1 (σύνολο 92,54% κ.β., συν 0,27% κ.β. SO3 που δεν περιλαμβάνεται στα σύνολα οξειδίων του υαλώματος)."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "el",
+    "value": "Ένα αμόλυβδο, υψηλής αλκαλικότητας υάλωμα νατρίου-βορίου στο ύφος Multan Kashi, που αντικαθιστά το ιστορικό εύτηκτο μολύβδου με φρίτες νατρίου, αλκαλίων και βορίου συν δολομίτη για κώνο 06–04 (περίπου 1000 °C) σε οξείδωση, με οξείδιο του χαλκού, οξείδιο του κασσιτέρου και οξείδιο του κοβαλτίου. Υπολογισμένη, δεν έχει ακόμη δοκιμαστεί σε όπτηση· ψήστε δοκιμαστικά πλακίδια πριν από τη χρήση."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "el",
+    "value": "Ένα αμόλυβδο λευκό υάλωμα φρίτας αδιαφανοποιημένο με κασσίτερο για κώνο 04 (περίπου 1040 °C σε οξείδωση) που αντικαθιστά το ιστορικό εύτηκτο οξειδίου του μολύβδου με φρίτες βορικού ασβεστίου και βορίου-νατρίου, πυριτικό και καολίνη συν 8% οξείδιο του κασσιτέρου. Υπολογισμένο, δεν έχει ακόμη ψηθεί δοκιμαστικά· ψήστε δοκιμαστικά πλακίδια πριν από τη χρήση."
+  },
+  {
+    "slug": "oribe",
+    "field": "recipe.note",
+    "lang": "el",
+    "value": "Από την ετήσια έκθεση του 1976 του κέντρου δοκιμών κεραμικής του νομού Μιέ (三重県窯業試験場), σ. 19, που την έψησε δοκιμαστικά και τη βρήκε καλή και σταθερή: άστριος Καμάντο (釜戸長石) 1ης ποιότητας 65, ασβεστόλιθος Νεζούμι (鼠石灰石) 19, καολίνης 15, χαλαζίας Φουκουσίμα (福島珪石) 1, με οξείδιο του χαλκού 5 και πυρωμένο ταλκ 5· το ταλκ προστέθηκε επειδή λίγος χαλκός διαχωριζόταν στην επιφάνεια και την μαύριζε. Η έκθεση δίνει τον τύπο Seger 0,3 KNaO, 0,7 CaO, 0,5 Al2O3, 3,5 SiO2 αλλά δεν λέει αν το ταλκ περιλαμβάνεται στα 100 ή προστίθεται από πάνω. Τα πρώτα τέσσερα υλικά, ως 100, δίνουν 0,29 KNaO, 0,70 CaO, 0,49 Al2O3, 3,41 SiO2, που ταιριάζει· το ταλκ διαβάζεται λοιπόν ως προσθήκη, όπως ο χαλκός. Ο πίνακας εδώ μετρά το ταλκ, γι’ αυτό δείχνει 0,25 KNaO, 0,62 CaO, 0,13 MgO, 0,43 Al2O3, 3,15 SiO2. Υποκατάστατα από τη βιβλιοθήκη: ανθρακικό ασβέστιο για τον ασβεστόλιθο, κορεάτικος καολίνης για τον καολίνη, χαλαζίας για τον χαλαζία, ωμό ταλκ για το πυρωμένο. Ο άστριος Καμάντο της βιβλιοθήκης είναι η ανάλυση ενός προμηθευτή από το Αρίτα (απλίτης, 76,5% SiO2), όχι απαραίτητα 1ης ποιότητας. Ο κλασικός οξειδωτικός τύπος είναι άστριος και στάχτη ξύλου με 2–4% οξείδιο του χαλκού (Asami, ιαπωνικό χημικό περιοδικό)· το ιστολόγιο ενός κεραμίστα που παραθέτει τον Τουρότζι δίνει άστριο 60, στάχτη ξύλου 40 και οξείδιο του χαλκού 4, δοκιμασμένα στον κώνο 6. Είναι δευτερογενείς πηγές και η στάχτη ξύλου διαφέρει."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "el",
+    "value": "Ενώ η παραδοσιακή φιλιππινέζικη χωρική αγγειοπλαστική (πήλινα σκεύη palayok και πιθάρια burnay του Ilocos) είναι κατά κύριο λόγο αγάνωτη ή με ελαφρά αλάτωση/τέφρωση παράλληλα με αιώνες εισαγόμενης εμπορικής κεραμικής από τη Νοτιοανατολική Ασία και την Κίνα, οι σύγχρονοι Φιλιππινέζοι κεραμίστες εργαστηρίου πρωτοστάτησαν σε υαλώματα stoneware υψηλής θερμοκρασίας φτιαγμένα απευθείας από δακιτική ηφαιστειακή τέφρα και λαχάρ του όρους Πινατούμπο του 1991. Με περίπου 61,9% κ.β. διοξείδιο του πυριτίου, 16,1% κ.β. αλουμίνα, φυσικά αλκαλικά/αλκαλικών γαιών εύτηκτα και 5,6% κ.β. οξείδιο του σιδήρου, 100% πλυμένη ή κοσκινισμένη τέφρα Πινατούμπο λιώνει κοντά στον κώνο 10 σε υάλωμα stoneware κεχριμπαριού σιδήρου, λαδοκαφέ ή τενμόκου."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "el",
+    "value": "Αμόλυβδο υάλωμα ηφαιστειακής τέφρας υψηλής θερμοκρασίας. Η κοσκινισμένη και αλεσμένη ηφαιστειακή τέφρα του όρους Πινατούμπο περιέχει λεπτή αναπνεύσιμη σκόνη κρυσταλλικού και υαλώδους διοξειδίου του πυριτίου· φοράτε μάσκα προστασίας της αναπνοής για σωματίδια, προστασία ματιών και γάντια κατά το κοσκίνισμα ή την ανάμειξη ακατέργαστων πολτών τέφρας."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "el",
+    "value": "Το παραδοσιακό σελαντόν του Σαβανχαλόκ είναι ένα αμόλυβδο, υψηλής όπτησης υάλωμα πυριτικού ασβεστίου με στάχτη ξύλου. Η ξηρή στάχτη ξύλου είναι καυστική και οι άργιλοι περιέχουν κρυσταλλικό διοξείδιο του πυριτίου· φοράτε γάντια, προστασία ματιών και μάσκα προστασίας της αναπνοής κατά το ζύγισμα ξηρών υλικών και αναμειγνύετε υγρά."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "el",
+    "value": "Το κλασικό γερμανικό υάλωμα σκληρής πορσελάνης που διατύπωσε ο χημικός Hermann August Seger στη Βασιλική Βιοτεχνία Πορσελάνης στο Βερολίνο (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Ισορροπώντας καλιούχο άστριο, ανθρακικό ασβέστιο, καολίνη και χαλαζία, έγινε το θεμελιώδες υάλωμα αναφοράς για τον Μοριακό Τύπο Seger (Unity Molecular Formula) και την ευρωπαϊκή πορσελάνη κώνου 9–10."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "el",
+    "value": "Υάλωμα χωρίς μόλυβδο. Ο άστριος, το χαλαζιακό πυριτικό και ο καολίνης περιέχουν αναπνεύσιμο κρυσταλλικό διοξείδιο του πυριτίου· αναμειγνύετε υγρά και φοράτε καλά εφαρμοστή μάσκα προστασίας της αναπνοής για σωματίδια κατά το ζύγισμα ξηρών σκονών."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "firing.note",
+    "lang": "el",
+    "value": "Ψήνεται στον κώνο Seger 9–10 (περίπου 1280–1300 °C) σε αναγωγή ή οξείδωση ώστε να ωριμάσει σε ένα διαυγές, σκληρό, χημικά ανθεκτικό υάλωμα πορσελάνης· υψηλότερες θερμοκρασίες όπτησης αυξάνουν τις αναλογίες πυριτικού και αλουμίνας."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "recipe.note",
+    "lang": "el",
+    "value": "Στοιχειομετρική παρτίδα που προκύπτει από τον τύπο πορσελάνης του Seger 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1% καλιούχος άστριος, 27,2% χαλαζιακό πυριτικό, 17,7% ανθρακικό ασβέστιο, 13,0% καολίνης Zettlitz)."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "el",
+    "value": "Το ιστορικό υάλωμα Ταλαβέρα Πομπλάνα βασίζεται στο οξείδιο του μολύβδου (26,0% PbO στην αναφερόμενη ανάλυση λευκού υαλώματος της Πουέμπλα). Το Glazecalc δείχνει την ανάλυσή του μόνο ως ιστορία και δεν προσφέρει υλικά μολύβδου ούτε συνταγή με μόλυβδο προς ανάμειξη. Οι ενώσεις μολύβδου είναι τοξικές στον χειρισμό, την εισπνοή ή την όπτηση, και τα μολυβδούχα υαλώματα μπορεί να εκπλυθούν σε τρόφιμα και ποτά."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "el",
+    "value": "Υπολογισμένη, δεν έχει ακόμη δοκιμαστεί σε ψήσιμο. Ένα αδιαφανές λευκό υάλωμα χωρίς μόλυβδο σε ύφος μαγιόλικας, προερχόμενο από την ιστορική ανάλυση του λευκού υαλώματος της Πουέμπλα με μεταφορά του ευτηκτικού μεριδίου του μολύβδου σε νάτριο, ασβέστιο και βόριο για κώνο 04–02 (περίπου 1060 °C) σε οξείδωση, θολωμένο με 3,5% οξείδιο του κασσιτέρου. Ψήστε δοκίμια και ελέγξτε το κρακελάρισμα (crazing) και την καταλληλότητα για τρόφιμα πριν από τη χρήση."
+  }
+]

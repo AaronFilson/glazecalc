@@ -13,14 +13,14 @@ Pravljenje glazure podrazumeva merenje praškastih **sirovina** (mlevenih minera
 - **Posude sa poklopcima**: plitke posude za suve materijale, kofe za glazuru. Derek Au čuva probne glazure u plastičnim posudama za supu sa poklopcem.
 - **Čista lopatica ili kašičica za svaki materijal**, kako se jedan prah nikada ne bi prenosio u drugi.
 - **Alat za mešanje**: bušilica sa nastavkom za mešanje ili, za male probe, blender koji se koristi isključivo za glazure. Žica za mućenje poslužiće ako nemate ništa drugo.
-- **Sita** (u Velikoj Britaniji poznata kao _sieves_ i _lawns_): od 80 meša, kao i od 100 ili 120 meša za glazure sa bojama.
+- **Sita** (u Velikoj Britaniji poznata kao _sieves_ i _lawns_): od 80 mesh, kao i od 100 ili 120 mesh za glazure sa bojama.
 - **Menzura ili špric od 100 mL**, za merenje specifične težine.
 - **Etikete, vodootporni marker i sveska**, ili [beleške](/notes) i [dnevnici pečenja](/firing) u aplikaciji Glazecalc.
 - **Probne pločice** napravljene od gline koju ćete glazirati.
-- **Respirator, gumene rukavice, sunđer i krpa/džoger za pod.**
+- **Zaštitna maska, gumene rukavice, sunđer i krpa/džoger za pod.**
 
 > [!WARNING]
-> **Suvi prah glazure predstavlja opasnost od prašine.** Kristalni silicijum-dioksid može činiti 10 do 60% suve glazure, a britanska Uprava za bezbednost i zdravlje na radu (HSE) upozorava da je njegova prašina nevidljiva pri običnom osvetljenju. Zahvatajte prah polako i sa male visine, držite poklopce zatvorenim, nakvasite prah čim možete i čistite mokrim putem, nikada metlom. Nosite respirator koji dobro prianja uz lice dok su prahovi suvi (N95 ili P100 u SAD, FFP2 ili FFP3 u Velikoj Britaniji i EU, P2 ili P3 u Australiji i na Novom Zelandu). [Uputstvo za bezbedno mešanje](/guides/safe-mixing) detaljno obrađuje prašinu, respiratore i čišćenje.
+> **Suvi prah glazure predstavlja opasnost od prašine.** Kristalni silicijum-dioksid može činiti 10 do 60% suve glazure, a britanska Uprava za bezbednost i zdravlje na radu (HSE) upozorava da je njegova prašina nevidljiva pri običnom osvetljenju. Zahvatajte prah polako i sa male visine, držite poklopce zatvorenim, nakvasite prah čim možete i čistite mokrim putem, nikada metlom. Nosite zaštitnu masku koja dobro prianja uz lice dok su prahovi suvi (N95 ili P100 u SAD, FFP2 ili FFP3 u Velikoj Britaniji i EU, P2 ili P3 u Australiji i na Novom Zelandu). [Uputstvo za bezbedno mešanje](/guides/safe-mixing) detaljno obrađuje prašinu, zaštitne maske i čišćenje.
 
 ## Kupovina materijala {#buying-materials}
 
@@ -32,24 +32,24 @@ Keramičari kupuju kod dobavljača za keramiku, koji prodaju glinu, materijale z
 
 ### Koliko kupiti
 
-Standardni džak je **50 lb (22,7 kg)** u SAD i **25 kg (55 lb)** drugde, pa su ta dva pakovanja gotovo ista. Mnogi dobavljači takođe prodaju pakovanja od 1, 2,5 ili 5 kg (oko 2,2, 5,5 ili 11 lb) za probe. Glazy, otvorena baza recepata, savetuje da materijale koje stalno trošite (feldspat, kvarc/silicijum-dioksid, kaolin, kreda i frit za srednju temperaturu) kupujete u celim džakovima, koji su često 20 do 30% jeftiniji. **Boje** (metalne okside i pigmente koji boje glazuru) kupujte u malim količinama: većina se koristi ispod 5%. Glazy-jevi primeri spiskova za kupovinu iznosili su oko $515 za srednje pečenje i $397 za visoko pečenje, po cenama u SAD.
+Standardni džak je **50 lb (22,7 kg)** u SAD i **25 kg (55 lb)** drugde, pa su ta dva pakovanja gotovo ista. Mnogi dobavljači takođe prodaju pakovanja od 1, 2,5 ili 5 kg (oko 2,2, 5,5 ili 11 lb) za probe. Glazy, otvorena baza recepata, savetuje da materijale koje stalno trošite (feldspat, kvarc/silicijum-dioksid, kaolin, kreda i frita za srednju temperaturu) kupujete u celim džakovima, koji su često 20 do 30% jeftiniji. **Boje** (metalne okside i pigmente koji boje glazuru) kupujte u malim količinama: većina se koristi ispod 5%. Glazy-jevi primeri spiskova za kupovinu iznosili su oko $515 za srednje pečenje i $397 za visoko pečenje, po cenama u SAD.
 
 ### Osnovni komplet
 
-Glazy-jev osnovni spisak za svaku temperaturu obuhvata silicijum-dioksid (kvarc), kaolin, feldspat, kredu (kalcijum-karbonat), cink-oksid i dolomit ili talk. Većini glazura za srednje pečenje (kupa 5 do 6) potreban je i bor, obično iz frita, za koji Glazy navodi da je „postojaniji i manje rastvorljiv od sirovih borata“. Komplet u nastavku je naš predlog, sastavljen na osnovu Glazy-jevog spiska i spiska sa jednog keramičkog foruma. [Uputstvo za osnove glaziranja](/guides/glazing-basics) objašnjava šta svaki materijal radi.
+Glazy-jev osnovni spisak za svaku temperaturu obuhvata silicijum-dioksid (kvarc), kaolin, feldspat, kredu (kalcijum-karbonat), cink-oksid i dolomit ili talk. Većini glazura za srednje pečenje (kupa 5 do 6) potreban je i bor, obično iz frite, za koju Glazy navodi da je „postojaniji i manje rastvorljiv od sirovih borata“. Komplet u nastavku je naš predlog, sastavljen na osnovu Glazy-jevog spiska i spiska sa jednog keramičkog foruma. [Uputstvo za osnove glaziranja](/guides/glazing-basics) objašnjava šta svaki materijal radi.
 
 Table: Osnovni komplet materijala (naš predlog)
 Label: Osnovni komplet
 
 | Materijal                                          | Šta kupiti                                                                                                 |
 | -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Silicijum-dioksid (naziva se i _flint_; vidi dole) | 325 meša, finija granulacija koju Glazy preferira za glazure                                               |
+| Silicijum-dioksid (naziva se i _flint_; vidi dole) | 325 mesh, finija granulacija koju Glazy preferira za glazure                                               |
 | Kaolin (porcelanska glina, _china clay_ u UK)      | EPK u SAD; Grolleg ili druga porcelanska glina u UK; novozelandski kaolin na Novom Zelandu                 |
 | Kalijumov feldspat                                 | Onaj koji je trenutno dostupan kod vas, na primer Mahavir u SAD                                            |
 | Nefelin-sijenit                                    | Bilo koji; Glazy ističe njegovu jaču moć topljenja, pa se često koristi na niskim i srednjim temperaturama |
 | Kreda (kalcijum-karbonat)                          | Bilo koja                                                                                                  |
 | Talk                                               | Bilo koja vrsta bez azbesta; proverite bezbednosni list (vidi Bezbedno mešanje)                            |
-| Borni frit, za srednju temperaturu                 | Ferro 3134, 3124 ili 3195; u Velikoj Britaniji Potterycrafts P3124 ili P3195                               |
+| Borna frita, za srednju temperaturu                | Ferro 3134, 3124 ili 3195; u Velikoj Britaniji Potterycrafts P3124 ili P3195                               |
 | Bentonit i boje                                    | Male količine                                                                                              |
 
 ### Tehnički i bezbednosni listovi
@@ -58,7 +58,7 @@ Zatražite dva dokumenta za svaki materijal. **Tehnički list** (TDS) daje njego
 
 Analize su proseci, a ne garancija. Valentine Clays na svom tehničkom listu za _flint_ štampa „MEAN VALUES. THESE DO NOT REPRESENT A SPECIFICATION“ („Srednje vrednosti. One ne predstavljaju specifikaciju“), a Glazy-jeve analize feldspata Custer iz različitih godina kreću se od oko 68,5% do 72,4% silicijum-dioksida. Predlažemo da u svoje beleške upišete **broj partije (lot broj)** svakog džaka, kako biste znali da li je promena kod pouzdane glazure došla iz samog materijala.
 
-HSE upozorava da kristalni silicijum-dioksid „može biti pogrešno označen kao ‘amorfni silicijum-dioksid’“. A bezbednosni list se odnosi na prah, ne na gotovu posudu: on ne govori ništa o tome da li je pečena glazura bezbedna za hranu. To može pokazati samo laboratorijski test luženja na pečenoj posudi.
+HSE upozorava da kristalni silicijum-dioksid „može biti pogrešno označen kao ‘amorfni silicijum-dioksid’“. A bezbednosni list se odnosi na prah, ne na gotovu posudu: on ne govori ništa o tome da li je pečena glazura bezbedna za hranu. To može pokazati samo laboratorijsko ispitivanje otpuštanja metala na pečenoj posudi.
 
 ### Nazivi se menjaju, zato kupujte prema hemiji
 
@@ -83,7 +83,7 @@ Držite prahove suve, u posudama sa poklopcem koje ostaju zatvorene kada ne zahv
 
 ### Umešane glazure
 
-Glazura u kofi nastavlja da se menja. Blago rastvorljivi materijali (nefelin-sijenit, litijum-karbonat, Gerstley Borate, kolemanit, stroncijum-karbonat i friti uopšte) vremenom menjaju način na koji glazura teče i mogu stvarati sitne kristale, naročito u toploj prostoriji. Gerstley Borate želira suspenziju „čak i u manjim procentima“. Smeđkasta voda na slegloj glazuri je rastvoreno gvožđe: odlijte je i zamenite čistom vodom. Takođe možete očekivati:
+Glazura u kofi nastavlja da se menja. Blago rastvorljivi materijali (nefelin-sijenit, litijum-karbonat, Gerstley Borate, kolemanit, stroncijum-karbonat i frite uopšte) vremenom menjaju način na koji glazura teče i mogu stvarati sitne kristale, naročito u toploj prostoriji. Gerstley Borate želira suspenziju „čak i u manjim procentima“. Smeđkasta voda na slegloj glazuri je rastvoreno gvožđe: odlijte je i zamenite čistom vodom. Takođe možete očekivati:
 
 - **Tvrdo taloženje** (_hard-panning_): glazura umešana dovoljno gusto da joj ne trebaju dodaci često se slegne u tvrd sloj na dnu. Razređivanje i želiranje pomažu (vidi Specifična težina).
 - **Neprijatne mirise**, od mikroorganizama koji se hrane gumama kao što je CMC. Glazura neprijatnog mirisa i dalje može da se koristi ako se dobro nanosi.
@@ -113,7 +113,7 @@ Saveti o tome koliko precizna vaga vam treba razlikuju se. Derek Au je utvrdio d
 ### Merite redom i precrtajte svaki sastojak
 
 1. Proverite da li imate dovoljno svakog materijala.
-2. Stavite respirator. Proverite da li je vaga čista i ravno postavljena.
+2. Stavite zaštitnu masku. Proverite da li je vaga čista i ravno postavljena.
 3. Stavite praznu posudu na vagu i pritisnite **tara** (_tare_), što vraća očitavanje na nulu kako biste merili samo ono što dodajete.
 4. Merite svaki materijal redom njegovom čistom lopaticom, zatvorite svaku posudu pre nego što otvorite sledeću i označite svaki materijal čim ga dodate.
 
@@ -137,7 +137,7 @@ Razlikuje se i sama voda, a Digitalfire napominje da ona menja ponašanje suspen
 
 ### Korak po korak
 
-1. Stavite respirator i gumene rukavice ako će vam ruke dolaziti u dodir sa glazurom. Zakin nosi masku od početka merenja dok glazura ne bude mokra.
+1. Stavite zaštitnu masku i gumene rukavice ako će vam ruke dolaziti u dodir sa glazurom. Zakin nosi masku od početka merenja dok glazura ne bude mokra.
 2. Odmerite oko 70 do 80 mL vode na 100 g praha u kofu.
 3. Dodajte izmereni prah polako, sa male visine. UT Austin dodaje prah u toplu vodu; Zakin i Au dodaju vodu u prah. Predlažemo prah u vodu, jer to podiže manje prašine, osim za recepte sa mnogo bentonita: tada prvo promešajte suve prahove zajedno.
 4. **Natapanje** (_slaking_): ostavite prah da upije vodu bez mešanja. Digitalfire čeka oko 20 minuta. Prahovi sa gumom ili vezivom moraju da odstoje preko noći.
@@ -150,18 +150,18 @@ Razlikuje se i sama voda, a Digitalfire napominje da ona menja ponašanje suspen
 
 ### Prosejavanje kroz sito
 
-**Sito** je mrežica zategnuta u okviru. Potiskivanje glazure kroz sito četkom razbija grudvice koje ostanu posle mešanja i zadržava čestice koje bi se u pečenju pojavile kao tačkice. Što je veći broj **meša** (_mesh_), to je sito sitnije: 80 meša ima otvore od oko 0,18 mm, a 100 meša oko 0,15 mm.
+**Sito** je mrežica zategnuta u okviru. Potiskivanje glazure kroz sito četkom razbija grudvice koje ostanu posle mešanja i zadržava čestice koje bi se u pečenju pojavile kao tačkice. Što je veći broj **mesh**, to je sito sitnije: 80 mesh ima otvore od oko 0,18 mm, a 100 mesh oko 0,15 mm.
 
-Izvori preporučuju različite finoće. Zakin cedi dvaput kroz 50 ili 80 meša. Derek Au koristi 120 meša za većinu glazura, naročito one sa kobaltom ili gvožđem: tri prolaza kroz 80 meša i dalje su ostavljala tačkice gvožđa u jednom seladonu, dok je jedan prolaz kroz 120 meša to rešio. Sito od 60 do 80 meša čuva za glazure od pepela i druge sa krupnijim materijalima. Potterycrafts, u Velikoj Britaniji, predlaže 60 do 80 meša. Bezbedna polazna preporuka:
+Izvori preporučuju različite finoće. Zakin cedi dvaput kroz 50 ili 80 mesh. Derek Au koristi 120 mesh za većinu glazura, naročito one sa kobaltom ili gvožđem: tri prolaza kroz 80 mesh i dalje su ostavljala tačkice gvožđa u jednom seladonu, dok je jedan prolaz kroz 120 mesh to rešio. Sito od 60 do 80 mesh čuva za glazure od pepela i druge sa krupnijim materijalima. Potterycrafts, u Velikoj Britaniji, predlaže 60 do 80 mesh. Bezbedna polazna preporuka:
 
 Table: Koje sito koristiti
 Label: Finoća sita
 
 | Glazura                                        | Sito                     |
 | ---------------------------------------------- | ------------------------ |
-| Većina glazura                                 | Dva prolaza kroz 80 meša |
-| Glazure sa bojama kao što su kobalt ili gvožđe | 100 do 120 meša          |
-| Glazure od pepela i druge sa krupnim česticama | 60 do 80 meša            |
+| Većina glazura                                 | Dva prolaza kroz 80 mesh |
+| Glazure sa bojama kao što su kobalt ili gvožđe | 100 do 120 mesh          |
+| Glazure od pepela i druge sa krupnim česticama | 60 do 80 mesh            |
 
 ## Specifična težina {#specific-gravity}
 
