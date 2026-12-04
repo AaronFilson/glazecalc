@@ -138,7 +138,7 @@ Glazecalc máa ń pa òjé mọ́ ní pípa àyàfi tí ẹ bá yàn án nínú 
 
 ### Ohun tí a mọ̀
 
-Pet Poison Helpline sọ pé "Òjé jẹ́ májèlé fún gbogbo irú ẹranko, ṣùgbọ́n àwọn ẹranko kékeré àti/tàbí àwọn tí kò jẹun dáadáa ni ó wà nínú ewu jù lọ fún májèlé", pẹ̀lú àwọn àmì bí èébì, ìgbẹ́ gbuuru, àìjẹun, títàsẹ̀, gìrì àti ìfọ́jú. Ìròyìn ìṣẹ̀lẹ̀ ìṣègùn ẹranko kan ṣàpèjúwe ajá kan tí ó jẹ iná ìṣeré (sparkler) tí ó ní barium nitrate (iyọ̀ barium tí ń yọ́, kì í ṣe ohun èlò glaze): àìlágbára ojijì dé bá a, itọ́ ń dà lẹ́nu rẹ̀, ọkàn rẹ̀ sì ń lù láìtọ́, ó sì gbádùn pẹ̀lú ìtọ́jú dókítà ẹranko. Àwọn ẹyẹ jẹ́ ọ̀ràn àrà ọ̀tọ̀: dókítà ẹranko kan ní University of Illinois ṣàlàyé pé "Àwọn ẹyẹ ní ètò èémí tí ó gbóná janjan tí ó sì ń ṣiṣẹ́ dáadáa gidigidi, èyí tí ó mú kí wọ́n wà nínú ewu ní pàtàkì láti mí èéfín àti ìkùukùu sínú."
+Pet Poison Helpline sọ pé "Òjé jẹ́ májèlé fún gbogbo irú ẹranko, ṣùgbọ́n àwọn ẹranko kékeré àti/tàbí àwọn tí kò jẹun dáadáa ni ó wà nínú ewu jù lọ fún májèlé", pẹ̀lú àwọn àmì bí èébì, ìgbẹ́ gbuuru, àìjẹun, títàsẹ̀, gìrì àti ìfọ́jú. Ìròyìn ìṣẹ̀lẹ̀ ìṣègùn ẹranko kan ṣàpèjúwe ajá kan tí ó jẹ iná ìṣeré (sparkler) tí ó ní barium nitrate (iyọ̀ barium tí ń yọ́, kì í ṣe ohun èlò glaze): àìlágbára ojijì dé bá a, itọ́ ń dà lẹ́nu rẹ̀, ọkàn rẹ̀ sì ń lù láìtọ́, ó sì gbádùn pẹ̀lú ìtọ́jú dókítà ẹranko. Àwọn ẹyẹ jẹ́ ọ̀ràn àrà ọ̀tọ̀: dókítà ẹranko kan ní University of Illinois ṣàlàyé pé "Àwọn ẹyẹ ní ètò èémí tí ó ní ìṣètò gíga tí ó sì ń ṣiṣẹ́ dáadáa gidigidi, èyí tí ó mú kí wọ́n wà nínú ewu ní pàtàkì láti mí èéfín àti ìkùukùu sínú."
 
 ### Òfin òye gbogbogbò
 
@@ -155,17 +155,17 @@ Bí ẹranko ilé kan bá lè ti jẹ tàbí mu ohunkóhun láti ilé iṣẹ́ 
 
 ### Ìta rẹ̀ ń gbóná tó láti jóni
 
-Àyẹ̀wò ewu fún ilé ẹ̀kọ́ kan ní UK sọ pé ìta kiln "lè dé 160 °C ó sì ṣeé ṣe kí ó ju bẹ́ẹ̀ lọ" (nǹkan bí 320 °F), ìtọ́sọ́nà kiln ilé ẹ̀kọ́ kan sì ròyìn pé àwọn ọ̀já irin rẹ̀ dé 460 °F (nǹkan bí 240 °C). Skutt, olùṣe kiln kan, dábàá yàrá kiln tí a lè tì mọ́ àwọn ọmọdé àti ẹranko ilé. Níbi tí a kò bá ti lè tì yàrá, ìtọ́sọ́nà ilé ẹ̀kọ́ náà dábàá ìdènà bí aṣọ ìkélé ààbò kiln.
+Àyẹ̀wò ewu fún ilé ẹ̀kọ́ kan ní UK sọ pé ìta kiln "lè dé 160 °C ó sì ṣeé ṣe kí ó ju bẹ́ẹ̀ lọ" (nǹkan bí 320 °F), ìtọ́sọ́nà kiln ilé ẹ̀kọ́ kan sì ròyìn pé àwọn ọ̀já irin rẹ̀ dé 460 °F (nǹkan bí 240 °C). Skutt, olùṣe kiln kan, dábàá yàrá kiln tí a lè tì pa kí àwọn ọmọdé àti ẹranko ilé má lè wọ̀ ọ́. Níbi tí a kò bá ti lè tì yàrá, ìtọ́sọ́nà ilé ẹ̀kọ́ náà dábàá ìdènà bí àwọ̀n irin ààbò kiln (kiln safety screen).
 
 Àwọn ọmọdé kékeré àti ẹranko ilé kò lè lóye àmì ìkìlọ̀. A dábàá pé kí ẹ pa wọ́n mọ́ lẹ́yìn ilẹ̀kùn tí a tì pa tàbí ìdènà nígbà tí kiln bá ń sun àti nígbà tí ó bá ń tutù, kí ẹ sì lẹ àmì ìkìlọ̀ mọ́ ibẹ̀ fún gbogbo ènìyàn yòókù.
 
 ### Ààyè ní àyíká rẹ̀
 
-Àwọn orísun kò fohùn ṣọ̀kan lórí ààyè. Rio Grande sọ pé ó kéré tán 12 íǹṣì (30 cm) sí ògiri àti ohunkóhun tí ó lè gbiná. L&L dábàá gidigidi 18 íǹṣì (46 cm) sí gbogbo ògiri, òfin ìkọ́lé tí ó tọ́ka sí sì béèrè ẹsẹ̀ bàtà 3 (0.9 m) sí ògiri tí ó lè gbiná. Ẹ tẹ̀lé ìwé ìtọ́ni kiln yín àti òfin iná ti agbègbè yín; bí kò bá dá yín lójú, ẹ fi 18 íǹṣì sílẹ̀ sí ògiri èyíkéyìí àti ẹsẹ̀ bàtà 3 sí ohunkóhun tí ó lè jóná. Nínú garéèjì, ẹ pa ọkọ̀, epo àti kùn mọ́ jìnnà réré.
+Àwọn orísun kò fohùn ṣọ̀kan lórí ààyè. Rio Grande sọ pé ó kéré tán 12 íǹṣì (30 cm) sí ògiri àti ohunkóhun tí ó lè gbiná. L&L dábàá gidigidi 18 íǹṣì (46 cm) sí gbogbo ògiri, òfin ìkọ́lé tí ó tọ́ka sí sì béèrè ẹsẹ̀ bàtà 3 (0.9 m) sí ògiri tí ó lè gbiná. Ẹ tẹ̀lé ìwé ìtọ́ni kiln yín àti òfin iná ti agbègbè yín; bí kò bá dá yín lójú, ẹ fi 18 íǹṣì sílẹ̀ sí ògiri èyíkéyìí àti ẹsẹ̀ bàtà 3 sí ohunkóhun tí ó lè jóná. Nínú gáréèjì, ẹ pa ọkọ̀, epo àti ọ̀dà mọ́ jìnnà réré.
 
 ### Iná mànàmáná
 
-Rio Grande dábàá **wáyà iná tirẹ̀ lọ́tọ̀** (èyí tí kò fún nǹkan mìíràn ní iná) pẹ̀lú sọ́kẹ́ẹ̀tì tí a so mọ́ ilẹ̀ (ground) dáadáa. A dábàá pé kí ẹ má lo wáyà ìfàgùn. Láàárín ìsun kan sí òmíràn, ẹ pa breaker kiln náà tàbí ìyípadà ìgékúrò rẹ̀, tàbí ẹ yọ ọ́ kúrò nínú sọ́kẹ́ẹ̀tì, kí ọmọdé má baà lè tàn án.
+Rio Grande dábàá **wáyà iná tirẹ̀ lọ́tọ̀** (èyí tí kò fún nǹkan mìíràn ní iná) pẹ̀lú sọ́kẹ́ẹ̀tì tí a so mọ́ ilẹ̀ (ground) dáadáa. A dábàá pé kí ẹ má lo wáyà ìfàgùn. Láàárín ìsun kan sí òmíràn, ẹ pa breaker kiln náà tàbí ìyípadà ìgékúrò rẹ̀, tàbí ẹ yọ ọ́ kúrò nínú sọ́kẹ́ẹ̀tì, kí ọmọdé má baà lè tan án.
 
 ### Ẹ wà níbẹ̀ nígbà tí ìsun bá parí
 
@@ -173,9 +173,9 @@ Rio Grande dábàá **wáyà iná tirẹ̀ lọ́tọ̀** (èyí tí kò fún n�
 
 ### Èéfín àti carbon monoxide
 
-Ìsun ń tú èéfín jáde, nítorí náà ẹ darí afẹ́fẹ́ kiln sí ìta; [Pípò láìléwu àti afẹ́fẹ́ tó mọ́](/guides/safe-mixing) ṣàlàyé bí a ṣe ń ṣe é. Kiln nínú garéèjì tí ó so mọ́ ilé nílò ọ̀nà afẹ́fẹ́ tí kò ní jẹ́ kí èéfín dé inú ilé láti ẹnu ilẹ̀kùn tí ó so wọ́n pọ̀. Ẹ pa àwọn ẹyẹ mọ́ sínú yàrá tí ó jìnnà nígbàkígbà tí kiln bá ń sun.
+Ìsun ń tú èéfín jáde, nítorí náà ẹ darí afẹ́fẹ́ kiln sí ìta; [Pípò láìléwu àti afẹ́fẹ́ tó mọ́](/guides/safe-mixing) ṣàlàyé bí a ṣe ń ṣe é. Kiln nínú gáréèjì tí ó so mọ́ ilé nílò ọ̀nà afẹ́fẹ́ tí kò ní jẹ́ kí èéfín dé inú ilé láti ẹnu ilẹ̀kùn tí ó so wọ́n pọ̀. Ẹ pa àwọn ẹyẹ mọ́ sínú yàrá tí ó jìnnà nígbàkígbà tí kiln bá ń sun.
 
-**Carbon monoxide** (CO) jẹ́ gáàsì olóró tí ẹ kò lè rí tàbí gbọ́ òórùn rẹ̀. Ìwé ìsọfúnni ààbò kiln ti yunifásítì kan béèrè ẹ̀rọ ìkìlọ̀ CO pẹ̀lú kiln gáàsì. Èrò yàtọ̀ síra fún kiln iná mànàmáná, ṣùgbọ́n sísun àwọn nǹkan ẹlẹ́ẹ̀mí (nínú amọ̀, tàbí nǹkan bí ìwé tàbí ìda) lè mú CO jáde. A rò pé ẹ̀rọ ìkìlọ̀ CO nínú yàrá kiln àti àwọn yàrá tí ó wà lẹ́gbẹ̀ẹ́ rẹ̀ jẹ́ ìgbésẹ̀ tí ó bọ́gbọ́n mu tí kò sì wọ́n fún kiln èyíkéyìí.
+**Carbon monoxide** (CO) jẹ́ gáàsì olóró tí ẹ kò lè rí tàbí gbọ́ òórùn rẹ̀. Ìwé ìsọfúnni ààbò kiln ti yunifásítì kan béèrè ẹ̀rọ ìkìlọ̀ CO pẹ̀lú kiln gáàsì. Èrò yàtọ̀ síra fún kiln iná mànàmáná, ṣùgbọ́n sísun àwọn ohun èlò organic (nínú amọ̀, tàbí nǹkan bí ìwé tàbí ìda) lè mú CO jáde. A rò pé ẹ̀rọ ìkìlọ̀ CO nínú yàrá kiln àti àwọn yàrá tí ó wà lẹ́gbẹ̀ẹ́ rẹ̀ jẹ́ ìgbésẹ̀ tí ó bọ́gbọ́n mu tí kò sì wọ́n fún kiln èyíkéyìí.
 
 ### Ihò ìwòran àti ojú
 
@@ -186,14 +186,14 @@ Rio Grande dábàá **wáyà iná tirẹ̀ lọ́tọ̀** (èyí tí kò fún n�
 
 ## Ohun èlò afọwọ́ṣe lórí tábìlì ìdílé {#handmade-ware}
 
-Ìbéèrè fún ìkòkò lórí tábìlì ìdílé ni **ìṣàn irin jáde (leaching)**: àwọn irin tí ń yọ́ jáde láti inú glaze tí a ti sun sínú oúnjẹ tàbí ohun mímu. FDA kìlọ̀ pé bí ohun èlò amọ̀ "kò bá ṣe é dáadáa, òjé yìí lè ṣàn sínú oúnjẹ àti ohun mímu", àti pé "kò sí iye fífọ̀, sísè, tàbí ọ̀nà mìíràn tí ó lè yọ òjé kúrò nínú ohun èlò amọ̀." Àwọn aláṣẹ bí FDA ti US àti EU ń ṣe ààlà iye òjé àti cadmium tí ohun èlò tí a ti parí ń tú jáde nínú àyẹ̀wò ásíìdì àjùmọ̀lò, kì í ṣe ohun tí ó wà nínú glaze. Ààlà US tí ó le jù, fún ife, mọ́ọ̀gì àti jọ́ọ̀gù, jẹ́ 0.5 µg/mL òjé.
+Ìbéèrè fún ìkòkò lórí tábìlì ìdílé ni **ìṣàn irin jáde (leaching)**: àwọn irin tí ń yọ́ jáde láti inú glaze tí a ti sun sínú oúnjẹ tàbí ohun mímu. FDA kìlọ̀ pé bí a "kò bá ṣe ohun èlò amọ̀ dáadáa, òjé (Pb) yìí lè ṣàn sínú oúnjẹ àti ohun mímu", àti pé "kò sí iye fífọ̀, sísè, tàbí ọ̀nà mìíràn tí ó lè yọ òjé kúrò nínú ohun èlò amọ̀." Àwọn aláṣẹ bí FDA ti US àti EU ń ṣe ààlà iye òjé àti cadmium tí ohun èlò tí a ti parí ń tú jáde nínú àyẹ̀wò ásíìdì àjùmọ̀lò, kì í ṣe ohun tí ó wà nínú glaze. Ààlà US tí ó le jù, fún ife, mọ́ọ̀gì àti jọ́ọ̀gù, jẹ́ 0.5 µg/mL òjé.
 
-### Láìní òjé kò jọ láìléwu fún oúnjẹ
+### Láìní òjé (lead-free) kì í ṣe ohun kan náà pẹ̀lú wíwà láìléwu fún oúnjẹ
 
-Glaze tí kò ní òjé ṣì lè ṣàn jáde. Digitalfire, ìwé ìtọ́kasí kẹ́mísírì glaze, dárúkọ glaze tí ó ní "ohun àwọ̀ oxide irin wúwo, barium, lithium, tàbí òjé" gẹ́gẹ́ bí ohun tí ó yẹ kí a ṣàníyàn nípa rẹ̀, ó sì kìlọ̀ pé stain tí a sun ju ìwọ̀n ooru tí a pète fún un lọ lè tú cadmium jáde. Label ASTM D-4236 fún ohun èlò iṣẹ́ ọnà lórí ìgò "KÒ fìdí rẹ̀ múlẹ̀ pé glaze tí a ti sun láìléwu fún oúnjẹ", àti pé "Àwọn olùṣe ohun èlò tábìlì gbọ́dọ̀ dán gbogbo ohun èlò tí a ti parí wò láti fìdí ipò wọn bí ohun èlò oúnjẹ múlẹ̀."
+Glaze tí kò ní òjé (Pb) ṣì lè tú irin jáde (leach). Digitalfire, ìwé ìtọ́kasí kẹ́mísírì glaze, dárúkọ glaze tí ó ní "ohun àwọ̀ oxide irin wúwo, barium, lithium, tàbí òjé" gẹ́gẹ́ bí ohun tí ó yẹ kí a ṣàníyàn nípa rẹ̀, ó sì kìlọ̀ pé stain tí a sun ju ìwọ̀n ooru tí a pète fún un lọ lè tú cadmium jáde. Label ASTM D-4236 fún ohun èlò iṣẹ́ ọnà lórí ìgò "KÒ fìdí rẹ̀ múlẹ̀ pé glaze tí a ti sun wà láìléwu fún oúnjẹ", àti pé "Àwọn olùṣe ohun èlò tábìlì gbọ́dọ̀ dán gbogbo ohun èlò tí a ti parí wò láti fìdí ipò wọn bí ohun èlò oúnjẹ múlẹ̀."
 
 > [!NOTE]
-> "Láìléwu fún oúnjẹ" túmọ̀ sí pé glaze yìí, lórí amọ̀ yìí, tí a sun dé cone yìí, tí a fi sí i ní ọ̀nà yìí, ń tú iye tí ó kéré sí ààlà òfin jáde. Ìṣirò ìlànà kan, ti Glazecalc pẹ̀lú, lè tọ́ka sí ìlànà tí ó léwu ṣùgbọ́n kò lè fi hàn pé ìkòkò kan láìléwu. Àyẹ̀wò ìṣàn irin jáde (leach test) ti ohun èlò tí a ti sun nìkan ni ó lè ṣe bẹ́ẹ̀.
+> "Láìléwu fún oúnjẹ" túmọ̀ sí pé glaze yìí, lórí amọ̀ yìí, tí a sun dé cone yìí, tí a fi sí i ní ọ̀nà yìí, ń tú iye tí ó kéré sí ààlà òfin jáde. Ìṣirò ìlànà kan, ti Glazecalc pẹ̀lú, lè tọ́ka sí ìlànà tí ó léwu ṣùgbọ́n kò lè fi hàn pé ìkòkò kan wà láìléwu. Àyẹ̀wò ìṣàn irin jáde (leach test) ti ohun èlò tí a ti sun nìkan ni ó lè ṣe bẹ́ẹ̀.
 
 A dábàá pé kí ẹ ka label "láìléwu fún oúnjẹ" lórí glaze ọjà sí ìbẹ̀rẹ̀ rere, kì í ṣe ìdánilójú: amọ̀ mìíràn, ìpele tí ó nípọn jù, cone mìíràn tàbí glaze kejì lórí rẹ̀ ń yí èsì padà.
 
@@ -201,7 +201,7 @@ A dábàá pé kí ẹ ka label "láìléwu fún oúnjẹ" lórí glaze ọjà s
 
 Àwọn ilé ìwádìí ń dán ohun èlò tí a ti sun wò pẹ̀lú ìrìbọmi ásíìdì àjùmọ̀lò tí ó dúró fún ipò tí ó burú jù, bí ASTM C738 ní US. Àyẹ̀wò EU ti ilé ìwádìí kan nílò ohun èlò mẹ́rin tí ó jọra pátápátá, ó sì ń gba ọjọ́ iṣẹ́ méje, nítorí náà ẹ ṣe àfikún èyíkéyìí tí ẹ bá fẹ́ kí a dán wò.
 
-Àyẹ̀wò ilé ń fa àríyànjiyàn. FDA sọ pé ohun èlò ìdánwò ilé tí a fi ń nu ojú ohun lè fi òjé tí ó lè ṣàn jáde hàn, àti pé ohun èlò tí èsì rẹ̀ bá jáde ní rere kò yẹ kí a lò ó fún oúnjẹ. Ceramics NZ kìlọ̀ pé kálàmù ìdánwò òjé fún àwọn oníbàárà "kò ṣe é fún ìlò yìí" lórí ohun èlò amọ̀, ó sì lè fúnni ní èsì rere èké. Digitalfire dábàá fífi ègé lẹ́mọ́ọ̀nù sílẹ̀ lórí glaze mọ́jú gẹ́gẹ́ bí àyẹ̀wò àkọ́kọ́ tí kò péye. Ìtumọ̀ àìléwu ni: èsì rere nínú àyẹ̀wò ilé túmọ̀ sí pé kí ẹ dẹ́kun lílo ohun èlò náà fún oúnjẹ, èsì òdì kò sì fi nǹkan kan hàn. Ilé ìwádìí nìkan ni ó lè sọ fún yín pé ohun èlò kan láìléwu.
+Àyẹ̀wò ilé ń fa àríyànjiyàn. FDA sọ pé ohun èlò ìdánwò ilé tí a fi ń nu ojú ohun lè fi òjé tí ó lè ṣàn jáde hàn, àti pé ohun èlò tí èsì rẹ̀ bá fi òjé (Pb) hàn (positive) kò yẹ kí a lò ó fún oúnjẹ. Ceramics NZ kìlọ̀ pé kálàmù ìdánwò òjé (Pb) fún àwọn oníbàárà "a kò ṣe é fún ìlò yìí" lórí ohun èlò amọ̀, ó sì lè fúnni ní èsì positive èké (fífi òjé hàn nígbà tí kò sí). Digitalfire dábàá fífi ègé lẹ́mọ́ọ̀nù sílẹ̀ lórí glaze mọ́jú gẹ́gẹ́ bí àyẹ̀wò àkọ́kọ́ tí kò péye. Ìtumọ̀ àìléwu ni: èsì tí ó fi òjé (Pb) hàn (positive) nínú àyẹ̀wò ilé túmọ̀ sí pé kí ẹ dẹ́kun lílo ohun èlò náà fún oúnjẹ, èsì tí kò fi òjé hàn (negative) kò sì fi nǹkan kan hàn. Ilé ìwádìí nìkan ni ó lè sọ fún yín pé ohun èlò kan wà láìléwu.
 
 ### Ohun èlò tí ó ní crazing
 
@@ -209,7 +209,7 @@ A dábàá pé kí ẹ ka label "láìléwu fún oúnjẹ" lórí glaze ọjà s
 
 ### Liner glaze
 
-**Liner glaze** ni glaze tí ó wà nínú ife tàbí abọ́, níbi tí oúnjẹ ń jókòó sí. Digitalfire ṣàpèjúwe liner tí ewu rẹ̀ lè kéré tó láti lò láìsí àyẹ̀wò ilé ìwádìí: kò sí ohun àwọ̀, barium, òjé tàbí lithium; ó yọ́ pátápátá; kò sí crazing; ó sì ń pẹ́ láìbàjẹ́. Kódà nígbà náà, àyẹ̀wò ìṣàn irin jáde ti ìkòkò tí ẹ̀yin fúnra yín sun nìkan ni ó ń fi hàn bóyá wọ́n láìléwu fún oúnjẹ. Àmì ìkìlọ̀ nínú glaze èyíkéyìí ni ohun àwọ̀ tí ó pọ̀ gan-an, kírísítà lójú rẹ̀ àti yíyọ́ tí kò dára.
+**Liner glaze** ni glaze tí ó wà nínú ife tàbí abọ́, níbi tí oúnjẹ ń jókòó sí. Digitalfire ṣàpèjúwe liner tí ewu rẹ̀ lè kéré tó láti lò láìsí àyẹ̀wò ilé ìwádìí: kò sí ohun àwọ̀, barium, òjé tàbí lithium; ó yọ́ pátápátá; kò sí crazing; ó sì ń pẹ́ láìbàjẹ́. Kódà nígbà náà, àyẹ̀wò ìṣàn irin jáde ti ìkòkò tí ẹ̀yin fúnra yín sun nìkan ni ó ń fi hàn bóyá wọ́n wà láìléwu fún oúnjẹ. Àmì ìkìlọ̀ nínú glaze èyíkéyìí ni ohun àwọ̀ tí ó pọ̀ gan-an, kírísítà lójú rẹ̀ àti yíyọ́ tí kò dára.
 
 ### Òfin ìdílé tí a dábàá
 

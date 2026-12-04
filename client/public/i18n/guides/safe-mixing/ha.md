@@ -7,13 +7,13 @@ lead: Yadda za ku hana ƙurar glaze shiga huhunku, da hayaƙin kiln shiga gidank
 
 Babban haɗari na dogon lokaci a aikin glaze shi ne ƙura, musamman **ƙurar crystalline silica da ake iya shaƙa** (respirable crystalline silica): ƙananan ƙwayoyin quartz ko cristobalite (siffofin crystalline na silica, wato crystal) waɗanda suke da ƙanƙanta har su kai can cikin huhu. Crystalline silica tana iya kaiwa kusan 10 zuwa 60% na busasshen nauyin glaze, kuma yawancin nau'o'in yumɓu (banda kaolin) da feldspar da yawa suna ɗauke da quartz mai laushi. Hukumar Lafiya da Tsaro ta Birtaniya, Health and Safety Executive (HSE), ta ce wannan ƙura "tana da laushi sosai kuma ba a ganinta a haske na yau da kullum", don haka ɗakin da yake kama da mai tsabta ba hujja ba ce cewa iskarsa ma tana da tsabta.
 
-Idan ana shaƙarta tsawon lokaci, tana iya haddasa **silicosis** (cutar huhu), wadda HSE ta bayyana a matsayin "mai tsanani kuma wadda ba a iya warkewa daga gare ta", wadda kuma za ta iya "haddasa naƙasa ta dindindin da mutuwa da wuri". Tana kuma iya haddasa **COPD** (cutar toshewar hanyoyin iska ta dogon lokaci: mashaƙo na dogon lokaci da emphysema), wadda shan taba yake ƙara muni. IARC, hukumar ciwon daji ta Hukumar Lafiya ta Duniya, ta sanya crystalline silica da ake iya shaƙa a Rukuni na 1, "mai haddasa ciwon daji ga ɗan Adam".
+Idan ana shaƙarta tsawon lokaci, tana iya haddasa **silicosis** (cutar huhu), wadda HSE ta bayyana a matsayin "mai tsanani kuma wadda ba a iya warkewa daga gare ta", wadda kuma za ta iya "haddasa naƙasa ta dindindin da mutuwa da wuri". Tana kuma iya haddasa **COPD** (cutar toshewar hanyoyin iska ta dogon lokaci: ciwon bronchitis na dogon lokaci da emphysema), wadda shan taba yake ƙara muni. IARC, hukumar ciwon daji ta Hukumar Lafiya ta Duniya, ta sanya crystalline silica da ake iya shaƙa a Rukuni na 1, "mai haddasa ciwon daji ga ɗan Adam".
 
 Silica ba ta zama hayaƙi a cikin kiln (murhun gasa tukwane), kuma glaze mai ruwa ba haɗarin shaƙa ba ne sai dai idan an fesa shi: hazon fesawa yana ɗauke da silica kuma yana bushewa ya zama ƙura (duba Fesawa, a ƙasa). Lokutan yin hankali su ne lokacin da kaya suke a bushe: buɗe buhuna, aunawa, juya gari a cikin ruwa, da share ɗigo, abin da ya fesa waje da tabo da zarar sun bushe sun koma ƙura.
 
 ### Iyakokin shaƙa
 
-Dokokin wurin aiki suna kafa **iyakar shaƙa**: mafi yawan silica da aka yarda ma'aikaci ya shaƙa, a matsakaicin rana ta awa 8, a milligram (mg) ko microgram (µg, kashi ɗaya cikin dubu na milligram) a kowane mita mai siffar sukari na iska.
+Dokokin wurin aiki suna kafa **iyakar shaƙa**: mafi yawan silica da aka yarda ma'aikaci ya shaƙa, a matsakaicin rana ta awa 8, a milligram (mg) ko microgram (µg, kashi ɗaya cikin dubu na milligram) a kowane cubic meter (m³) na iska.
 
 Table: Iyakokin wurin aiki na ƙurar crystalline silica da ake iya shaƙa (matsakaicin awa 8)
 Label: Iyakokin shaƙar silica
@@ -33,7 +33,7 @@ Wasu shafuka suna ambaton 0.025 mg/m³ ga Ostiraliya, amma iyakar hukuma har yan
 ::silica-limit
 
 > [!NOTE]
-> Waɗannan iyakokin wurin aiki ne. Suna ɗaure masu ɗaukar aiki, don haka babu mai duba magini da ke aiki shi kaɗai a gida, ko da yake ɗakunan aiki na al'umma da makarantu masu ma'aikata yawanci suna ƙarƙashinsu (ku duba dokokin yankinku). Ƙurar ɗaya ce a gida, kuma iyakokin suna nuna girman haɗarin: kashi 25 zuwa 100 cikin miliyan na gram a kowane mita mai siffar sukari na iska, a matsakaicin rana.
+> Waɗannan iyakokin wurin aiki ne. Suna ɗaure masu ɗaukar aiki, don haka babu mai duba magini da ke aiki shi kaɗai a gida, ko da yake ɗakunan aiki na al'umma da makarantu masu ma'aikata yawanci suna ƙarƙashinsu (ku duba dokokin yankinku). Ƙurar ɗaya ce a gida, kuma iyakokin suna nuna girman haɗarin: kashi 25 zuwa 100 cikin miliyan na gram a kowane cubic meter (m³) na iska, a matsakaicin rana.
 
 Kusan babu wanda ya taɓa auna ƙura a ɗakunan aikin masu sha'awa, don haka muna ba da shawarar ku ɗauki kowane aikin busasshen gari a matsayin aiki mai ƙura.
 
@@ -43,8 +43,8 @@ Yawancin kariya tana fitowa daga ɗabi'u, ba kayan aiki ba. Shawarar HSE ga masa
 
 ### Ku guji gari inda za ku iya
 
-- **Ku sayi glaze da aka riga aka haɗa** idan ya dace da aikinku. Shawarar farko ta HSE ita ce "A sayi glaze da yake shirye don amfani, idan zai yiwu", ko kuma a siffar ƙwaya-ƙwaya ko ta laka.
-- **Ku zaɓi tsarin glaze mafi aminci.** HSE ta ba da shawarar "glaze da ke ɗauke da ƙarancin crystalline silica". Digitalfire ta ba da shawarar **frit** (gilashin masana'anta da aka niƙa ya zama gari, wanda yake narkewa ƙasa sosai da ɗanyun kaya) a madadin ɗanyen barium carbonate, da **stain** (launin yumɓu da aka ƙera a masana'anta) a madadin manganese, cobalt ko nickel masu yawa don baƙi.
+- **Ku sayi glaze da aka riga aka haɗa** idan ya dace da aikinku. Shawarar farko ta HSE ita ce "A sayi glaze da yake shirye don amfani, idan zai yiwu", ko kuma a siffar ƙwaya-ƙwaya ko ta slurry.
+- **Ku zaɓi tsarin glaze mafi aminci.** HSE ta ba da shawarar "glaze da ke ɗauke da ƙarancin crystalline silica". Digitalfire ta ba da shawarar **frit** (gilashin masana'anta da aka niƙa ya zama gari, wanda yake narkewa a ruwa ko a acid ƙasa sosai da ɗanyun kaya) a madadin ɗanyen barium carbonate, da **stain** (launin yumɓu da aka ƙera a masana'anta) a madadin manganese, cobalt ko nickel masu yawa don baƙi.
 
 ### Lokacin da kuke amfani da gari
 
@@ -53,7 +53,7 @@ Yawancin kariya tana fitowa daga ɗabi'u, ba kayan aiki ba. Shawarar HSE ga masa
 - **Ku yi aiki nesa da iska mai shigowa.** Ku auna nesa da ƙofofi, tagogi da hanyoyin wucewa, kuma ku hana sauran mutane shiga ɗakin.
 - **Ku zuba gari a cikin ruwa.** Muna ba da shawarar a fara sa ruwa a bokiti sannan a zuba gari a hankali, maimakon zuba ruwa a kan tulin busasshen gari. Wannan al'ada ce da aka saba, ba doka daga majiyoyin ba.
 - **Ku juya da abin juyawa,** ba da hannunku ba, kuma ku sa safar hannu.
-- **Ku bar shi a jike.** Ku share zubewar ruwa "don kada ta bushe", kuma ku ajiye ragowar da ke jike a cikin kwantena da aka rufe ruf, babu iska da ke shiga.
+- **Ku bar shi a jiƙe.** Ku share zubewar glaze mai ruwa "don kada ta bushe", kuma ku ajiye ragowar da ke jiƙe a cikin kwantena da aka rufe ruf, babu iska da ke shiga.
 - **Ku kula da buhuna.** Buhuna suna ɗauke da ƙura a wajensu. Ku naɗe marasa komai a hankali, ku saka su a jaka kafin ku jefar da su.
 - **Ku ajiye gari** a rufe, a sama da ƙasa, nesa da inda mutane suke wucewa.
 
@@ -155,7 +155,7 @@ HSE ta yi gargaɗi cewa fesawa "na iya samar da hazo mai ɗauke da RCS" (ƙurar 
 
 ### Abin da gasa take fitarwa
 
-Kowace gasa tana fitar da hayaƙi, ko da yumɓu kawai ne. Ruwa da carbon dioxide suna fita, tare da "ɗan carbon monoxide" daga ƙonewar abubuwa masu rai (organic matter), kuma Dave Finkelnburg, yana rubutu a Ceramics Monthly, ya kira yiwuwar carbon monoxide "haɗarin da ya fi gaggawa". **Carbon monoxide** (CO) iskar gas ce da ke hana jiki samun iskar oxygen, tana haddasa gajiya, ciwon kai da jiri. Sulfur a cikin yumɓun ball clay da stoneware yana ba gasar bisque warin ruɓaɓɓen ƙwai, kuma hayaƙin sulfur yana ƙona idanu, hanci da huhu.
+Kowace gasa tana fitar da hayaƙi, ko da yumɓu kawai ne. Ruwa da carbon dioxide suna fita, tare da "ɗan carbon monoxide" daga ƙonewar abubuwan halitta (organic matter), kuma Dave Finkelnburg, yana rubutu a Ceramics Monthly, ya kira yiwuwar carbon monoxide "haɗarin da ya fi gaggawa". **Carbon monoxide** (CO) iskar gas ce da ke hana jiki samun iskar oxygen, tana haddasa gajiya, ciwon kai da jiri. Sulfur a cikin yumɓun ball clay da stoneware yana ba gasar bisque warin ruɓaɓɓen ƙwai, kuma hayaƙin sulfur yana ƙona idanu, hanci da huhu.
 
 Kayan glaze suna ƙara wasu. Wasu oxide (ogsaid) na ƙarfe suna yin hayaƙi, "musamman copper, zinc, manganese", wanda zai iya haddasa **zazzaɓin hayaƙin ƙarfe** (metal fume fever), cuta mai sanyi-sanyi da zazzaɓi. Darma (lead, Pb) "tana da haɗari musamman", in ji Jami'ar Utah, domin tana "zama tururi a ɗan ƙaramin zafi": idan aka gasa ta zuwa zafin stoneware, "darma (Pb) za ta zama tururi". Fluorspar, cryolite da lepidolite suna fitar da mahaɗan fluorine. Babu wanda ya wallafa ma'auni daga kiln na masu sha'awa, don haka muna ba da shawarar a fitar da hayaƙin kowace gasa.
 
@@ -163,8 +163,8 @@ Kayan glaze suna ƙara wasu. Wasu oxide (ogsaid) na ƙarfe suna yin hayaƙi, "mu
 
 **Downdraft vent** ƙaramin injin fanka ne da ake haɗawa da kiln. Yana jan ɗan iska daga ɗakin gasa, ya gauraya ta da iskar ɗaki ya fitar da ita waje ta bututu, yana kama hayaƙi kafin ya kai cikin ɗakin. Mai ƙera kiln Skutt ya ce duk masu ƙera kiln suna ba da shawarar ɗaya.
 
-- **Yana buƙatar iskar maye.** EnviroVent 2 na Skutt yana fitar da ƙafa mai siffar sukari 140 (kusan 4 m³) na iska waje a kowane minti, kuma dole ne daidai wannan ya dawo ciki.
-- **Yana cire "hayaƙi mai haɗari kawai, ba zafi ba"** (Skutt), kuma ya kamata ya yi aiki dabam da tsarin dumama da sanyaya ginin.
+- **Yana buƙatar iskar maye.** EnviroVent 2 na Skutt yana fitar da cubic feet 140 (kusan 4 m³) na iska waje a kowane minti, kuma dole ne daidai wannan ya dawo ciki.
+- **Yana cire "hayaƙi mai haɗari kawai, ba zafi ba"** (Skutt), kuma ya kamata ya yi aiki dabam da tsarin ɗumama da sanyaya ginin.
 - **Ku fitar da bututunsa waje,** nesa da tagogi, ƙofofi da mashigan iska. Finkelnburg ya ba da shawarar fanka irin na kejin ɓera (centrifugal), ba fanka mai fiffike ba.
 - Wasu dokokin yanki suna buƙatar bututun fitar da hayaƙin kiln, don haka ku duba naku.
 
@@ -173,11 +173,11 @@ Kayan glaze suna ƙara wasu. Wasu oxide (ogsaid) na ƙarfe suna yin hayaƙi, "mu
 ### Inda za a ajiye kiln
 
 - Muna ba da shawarar gareji, rumfa ko ɗakin da aka keɓe don kiln maimakon wurin zama, kuma wanda za ku iya rufewa daga yara da dabbobi, kamar yadda Skutt ya shawarta.
-- **Tazara.** Majiyoyi sun bambanta: Skutt ya kayyade aƙalla inci 18 (46 cm) daga kowane bango ko abu **mai kamawa da wuta** (duk abin da zai iya ƙonewa), yayin da CIRMA, wani kamfanin inshora a Connecticut, ya ba da shawarar ƙafa 3 (0.9 m) daga duk abin da zai iya kamawa da wuta. Ku bi littafin jagorar kiln ɗinku; idan babu, ku bar inci 18 daga bango da ƙafa 3 daga duk abin da zai iya ƙonewa.
+- **Tazara.** Majiyoyi sun bambanta: Skutt ya ƙayyade aƙalla inci 18 (46 cm) daga kowane bango ko abu **mai kamawa da wuta** (duk abin da zai iya ƙonewa), yayin da CIRMA, wani kamfanin inshora a Connecticut, ya ba da shawarar ƙafa 3 (0.9 m) daga duk abin da zai iya kamawa da wuta. Ku bi littafin jagorar kiln ɗinku; idan babu, ku bar inci 18 daga bango da ƙafa 3 daga duk abin da zai iya ƙonewa.
 - **Ƙasa.** Ku yi amfani da ƙasar da ba ta kamawa da wuta kamar siminti ko tayil na yumɓu, kada ku taɓa amfani da katako, kafet ko vinyl. Ku nisanta katako, takarda da sinadaran narkarwa (solvents) daga kiln.
-- **Wutar lantarki.** CIRMA ta ba da shawarar layin wuta na musamman, ba igiyar ƙari ko abin kare walƙiyar wuta (surge protector), cire filogi tsakanin gasa da gasa, da na'urar kashe gobara cikin ƙafa 25 (7.6 m).
+- **Wutar lantarki.** CIRMA ta ba da shawarar layin wuta na musamman, ba igiyar ƙari ko abin kare walƙiyar wuta (surge protector) ba, cire filogi tsakanin gasa da gasa, da na'urar kashe gobara cikin ƙafa 25 (7.6 m).
 - **Zafin ɗaki.** Skutt ya ce a bar zafin ɗakin ƙasa da {{38 °C; 100 °F}}, ko kuma na'urar sarrafawa za ta iya kashe kiln. Da yake bututun ba ya cire zafi, ƙaramin ɗaki na iya buƙatar fanka kuma. Kada ku bar kawunan yayyafin ruwan kashe gobara (sprinkler) da na'urorin jin zafi su kasance kai tsaye a saman kiln.
-- **Ƙararrawar carbon monoxide.** Ba mu sami wata doka da ke buƙatar ɗaya ga kiln na lantarki ba, amma abubuwa masu rai da ke ƙonewa suna yin CO, don haka ƙararrawa a ɗakin kiln da ɗakunan da ke kusa da shi mataki ne mai hankali kuma mai arha (duba [Kada ka sa wa iyalinka guba](/guides/home-safety)).
+- **Ƙararrawar carbon monoxide.** Ba mu sami wata doka da ke buƙatar ɗaya ga kiln na lantarki ba, amma abubuwan halitta (organic matter) da ke ƙonewa suna yin CO, don haka ƙararrawa a ɗakin kiln da ɗakunan da ke kusa da shi mataki ne mai hankali kuma mai arha (duba [Kada ka sa wa iyalinka guba](/guides/home-safety)).
 
 Raku yana yin hayaƙi da CO masu yawa; Utah ta ba da shawarar a yi shi a waje, nesa da mashigan iska da tagogi. Don gasa kanta, duba [Gasa a cikin kiln mai sauƙi](/guides/firing).
 

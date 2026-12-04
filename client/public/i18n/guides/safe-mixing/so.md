@@ -7,13 +7,13 @@ lead: Sida boodhka glaze-ka looga ilaaliyo sambabadaada, qiiqa kiln-kana gurigaa
 
 Khatarta muddada dheer ee ugu weyn ee shaqada glaze-ka waa boodhka, gaar ahaan **boodhka silica kiristaalka ah ee la neefsado** (respirable crystalline silica): qaybo quartz ama cristobalite ah (qaababka kiristaalka ee silica) oo aad u yar oo gaari kara gudaha qoto dheer ee sambabada. Silica kiristaalka ahi waxay noqon kartaa qiyaastii 10 ilaa 60% miisaanka engegan ee glaze, dhoobooyinka badankoodna (marka laga reebo kaolin) iyo feldspar badan ayaa sidoo kale wata quartz yar-yar oo jilicsan. Hay'adda Caafimaadka iyo Badbaadada ee UK (Health and Safety Executive, HSE) waxay sheegtaa in boodhkani "aad u yar yahay oo aan lagu arki karin iftiinka caadiga ah", sidaas darteed qol u eg mid nadiif ah caddayn uma aha in hawadiisu nadiif tahay.
 
-Haddii la neefsado muddo dheer, wuxuu keeni karaa **silicosis**, cudur sambabada ah oo HSE ku tilmaanto "khatar ah oo aan dib loo celin karin", kana dhalin kara "naafo joogto ah iyo dhimasho hore". Wuxuu kale oo keeni karaa **COPD** (cudurka sambabada ee xannibaadda joogtada ah: bronchitis muddo dheer ah iyo emphysema), oo sigaar cabiddu ka sii dartu. IARC, hay'adda kansarka ee Ururka Caafimaadka Adduunka, waxay silica kiristaalka ah ee la neefsado gelisaa Kooxda 1, "kansar ku keena dadka".
+Haddii la neefsado muddo dheer, wuxuu keeni karaa **silicosis**, cudur sambabada ah oo HSE ku tilmaanto "khatar ah oo aan dib loo celin karin", kana dhalin kara "naafo joogto ah iyo dhimasho hore". Wuxuu kale oo keeni karaa **COPD** (cudurka sambabada ee xannibaadda joogtada ah: bronchitis muddo dheer ah iyo emphysema), oo sigaar cabiddu ka sii darto. IARC, hay'adda kansarka ee Ururka Caafimaadka Adduunka, waxay silica kiristaalka ah ee la neefsado gelisaa Kooxda 1, "kansar ku keena dadka".
 
 Silica isuma beddesho qiiq kiln-ka gudihiisa, glaze qoyanna khatar neefsasho ma aha haddii aan la buufin mooyee: ciirta buufintu waxay wadataa silica waxayna u engegtaa boodh (eeg Buufinta, hoos). Waqtiyada laga taxaddaro waa marka walaxdu engegan tahay: furitaanka bacaha, miisaamidda, budada biyaha lagu walaaqayo, iyo nadiifinta dhibcaha, buufinta dhinac u baxday iyo qashinka qoyan marka ay dib ugu engegaan boodh.
 
 ### Xadka soo-gaadhista
 
-Xeerarka goobta shaqadu waxay dejiyaan **xad soo-gaadhis** (exposure limit): inta ugu badan ee silica ee shaqaaluhu neefsan karo, celcelis ahaan maalin 8 saacadood ah, milligram (mg) ama microgram (µg, kun-meelood meel milligram) mitir kasta oo kuul ah oo hawo ah.
+Xeerarka goobta shaqadu waxay dejiyaan **xad soo-gaadhis** (exposure limit): inta ugu badan ee silica ee shaqaaluhu neefsan karo, celcelis ahaan maalin 8 saacadood ah, milligram (mg) ama microgram (µg, kun-meelood meel milligram) mitir kasta oo kuub ah oo hawo ah.
 
 Table: Xadka goobta shaqada ee boodhka silica kiristaalka ah ee la neefsado (celceliska 8 saacadood)
 Label: Xadka soo-gaadhista silica
@@ -33,7 +33,7 @@ Dalal badan oo xubno ka ah Midowga Yurub ayaa dejiya xad ka hooseeya kan Midowga
 ::silica-limit
 
 > [!NOTE]
-> Kuwani waa xadka goobta shaqada. Waxay waajib ku yihiin shaqo-bixiyeyaasha, sidaas darteed qofna ma kormeero dhoobo-sameeye keligiis gurigiisa ka shaqeeya, inkastoo istuudiyaha bulshada iyo dugsiyada leh shaqaale ay inta badan hoos yimaadaan (hubi xeerarka deegaankaaga). Boodhku waa isku mid guriga, xadkuna wuxuu muujinayaa baaxadda khatarta: 25 ilaa 100 milyan-meelood meel garaam mitir kasta oo kuul ah oo hawo ah, celcelis ahaan maalintii.
+> Kuwani waa xadka goobta shaqada. Waxay waajib ku yihiin shaqo-bixiyeyaasha, sidaas darteed qofna ma kormeero dhoobo-sameeye keligiis gurigiisa ka shaqeeya, inkastoo istuudiyaha bulshada iyo dugsiyada leh shaqaale ay inta badan hoos yimaadaan (hubi xeerarka deegaankaaga). Boodhku waa isku mid guriga, xadkuna wuxuu muujinayaa baaxadda khatarta: 25 ilaa 100 milyan-meelood meel garaam mitir kasta oo kuub ah oo hawo ah, celcelis ahaan maalintii.
 
 Ku dhowaad qofna ma cabbirin boodhka istuudiyaha hiwaayadda, sidaas darteed waxaan soo jeedinaynaa in hawl kasta oo budo engegan loola dhaqmo sidii hawl boodh leh.
 
@@ -48,7 +48,7 @@ Ilaalinta badankeedu waxay ka timaadaa caadooyin, ma aha qalab. Talada HSE ee wa
 
 ### Marka aad budo isticmaalayso
 
-- **Si tartiib ah u gaf.** HSE waxay leedahay "Si tartiib ah uga shub/uga gaf bacaha" oo ka fogow weelal waaweyn oo qoto dheer, si boodhku u yeesho masaafo ka gaaban oo uu ku dhaco.
+- **Si tartiib ah u qaad.** HSE waxay leedahay "Si tartiib ah uga shub/uga qaad bacaha" oo ka fogow weelal waaweyn oo qoto dheer, si boodhku u yeesho masaafo ka gaaban oo uu ku dhaco.
 - **Daboolka ku hay** mar kasta oo weel aan la isticmaalayn, oo ay ku jirto inta u dhaxaysa miisaanka iyo baaldiga.
 - **Ka shaqee meel aan dabayl lahayn.** Ka miisaan meel ka fog albaabbada, daaqadaha iyo waddooyinka lagu socdo, dadka kalena qolka ka saar.
 - **Budada ku dar biyaha.** Waxaan soo jeedinaynaa in biyaha baaldiga marka hore lagu shubo oo budada si tartiib ah loogu daro, halkii biyo lagu shubi lahaa raso engegan. Tani waa dhaqan caadi ah, ma aha xeer ka yimid ilaha.
@@ -61,7 +61,7 @@ Ilaalinta badankeedu waxay ka timaadaa caadooyin, ma aha qalab. Talada HSE ee wa
 
 1. Iibso glaze qoyan oo diyaar ahaan loo qasay, oo iska dhaaf budada.
 2. Budada ku qas hoos dabool hawo-wareejin leh (hood), ama bannaanka hawo deggan oo ka fog dadka kale; labada xaaladoodba xiro respirator.
-3. Gudaha oo aan dabool lahayn: respirator, gafid tartiib ah, daboollo xiran, iyo nadiifin qoyan isla markiiba.
+3. Gudaha oo aan dabool lahayn: respirator, qaadis tartiib ah, daboollo xiran, iyo nadiifin qoyan isla markiiba.
 
 Kala horreyntan waa soo jeedin naga timid, oo ku dhisan mabda'a HSE ee ah in budada marka hore laga fogaado. Miisaamidda iyo isku-darka tallaabo-tallaabo, eeg [Sida loo sameeyo glaze](/guides/making-a-glaze).
 
@@ -155,15 +155,15 @@ HSE waxay ka digtaa in buufintu "soo saari karto ciiro ka kooban RCS" (boodhka s
 
 ### Waxa gubiddu soo deyso
 
-Gubid kasta waxay soo deysaa qiiq, xitaa dhoobo caadi ah. Biyo iyo carbon dioxide ayaa ka baxa, iyo "carbon monoxide yar" oo ka yimaada gubashada walxaha noolaha ah, Dave Finkelnburg, oo wax ku qoraya Ceramics Monthly, wuxuu suurtagalnimada carbon monoxide ugu yeeraa "khatarta ugu degdegsan". **Carbon monoxide** (CO) waa gaas jidhka ka gaajeeya oksijiinta, kuna keena daal, madax-xanuun iyo dawakhaad. Sulfur ku jira dhoobada ball iyo stoneware ayaa gubidda bisque siisa urta ukunta qudhunta, qiiqa sulfur-kuna wuxuu gubaa indhaha, sanka iyo sambabada.
+Gubid kasta waxay soo deysaa qiiq, xitaa dhoobo caadi ah. Biyo iyo carbon dioxide ayaa ka baxa, iyo "carbon monoxide yar" oo ka yimaada gubashada walxaha dabiiciga ah (organic), Dave Finkelnburg, oo wax ku qoraya Ceramics Monthly, wuxuu suurtagalnimada carbon monoxide ugu yeeraa "khatarta ugu degdegsan". **Carbon monoxide** (CO) waa gaas jidhka ka gaajeeya oksijiinta, kuna keena daal, madax-xanuun iyo dawakhaad. Sulfur ku jira dhoobada ball iyo stoneware ayaa gubidda bisque siisa urta ukunta qudhunta, qiiqa sulfur-kuna wuxuu gubaa indhaha, sanka iyo sambabada.
 
-Walxaha glaze-ku wax kale ayay ku daraan. Oksaydh bireed qaarkood ayaa sameeya qiiq, "gaar ahaan copper, zinc, manganese", kaas oo keeni kara **qandhada qiiqa birta** (metal fume fever), xanuun leh qarqaryo iyo qandho. Rasaas (lead, Pb) waa "gaar ahaan khatar", sida ay Jaamacadda Utah sheegto, sababtoo ah waxay "uumi isu beddeshaa heer kul oo si qaraabo ah u hooseeya": marka la gubo heerkulka stoneware, "rasaastu uumi ayay isu beddeli doontaa". Fluorspar, cryolite iyo lepidolite waxay soo daayaan iskudhisyo fluorine. Qofna ma daabicin cabbirro laga qaaday kiln-yada hiwaayadda, sidaas darteed waxaan soo jeedinaynaa in gubid kasta hawada laga saaro.
+Walxaha glaze-ku wax kale ayay ku daraan. Oksaydh bireed qaarkood ayaa sameeya qiiq, "gaar ahaan copper, zinc, manganese", kaas oo keeni kara **qandhada qiiqa birta** (metal fume fever), xanuun leh qarqaryo iyo qandho. Rasaas (lead, Pb) waa "gaar ahaan khatar", sida ay Jaamacadda Utah sheegto, sababtoo ah waxay "uumi isu beddeshaa heer kul oo marka loo eego u hooseeya": marka la gubo heerkulka stoneware, "rasaastu uumi ayay isu beddeli doontaa". Fluorspar, cryolite iyo lepidolite waxay soo daayaan iskudhisyo fluorine. Qofna ma daabicin cabbirro laga qaaday kiln-yada hiwaayadda, sidaas darteed waxaan soo jeedinaynaa in gubid kasta hawada laga saaro.
 
 ### Hawo-saarka hoos-u-jiidka (downdraft vent)
 
 **Downdraft vent** waa qalab marawaxad yar oo kiln-ka lagu rakibo. Wuxuu hawo yar ka soo jiidaa qolka gubidda, wuxuu ku qasaa hawada qolka wuxuuna tuubo ku mariyaa bannaanka, isagoo qiiqa qabta ka hor inta uusan qolka gaadhin. Warshadda kiln-ka Skutt waxay leedahay dhammaan warshadaha kiln-ku waxay ku taliyaan mid.
 
-- **Wuxuu u baahan yahay hawo beddel ah.** EnviroVent 2 ee Skutt wuxuu bannaanka u diraa 140 fuudh kuul ah (qiyaastii 4 m³) hawo ah daqiiqad kasta, intaas oo kale waa inay dib u soo gashaa.
+- **Wuxuu u baahan yahay hawo beddel ah.** EnviroVent 2 ee Skutt wuxuu bannaanka u diraa 140 fuudh kuub ah (qiyaastii 4 m³) hawo ah daqiiqad kasta, intaas oo kale waa inay dib u soo gashaa.
 - **Wuxuu saaraa "qiiqa khatarta ah oo keliya, ma aha kulaylka"** (Skutt), waxaana habboon inuu u shaqeeyo si ka madax-bannaan kululaynta iyo qaboojinta dhismaha.
 - **Tuubo ku mari bannaanka,** kana fogee daaqadaha, albaabbada iyo meelaha hawadu ka gasho. Finkelnburg wuxuu ku taliyaa marawaxad squirrel-cage (centrifugal) ah, ma aha marawaxad baal leh (propeller).
 - Xeerarka deegaanka qaarkood waxay u baahan yihiin hawo-saare kiln, sidaas darteed hubi kuwaaga.
@@ -173,11 +173,11 @@ Walxaha glaze-ku wax kale ayay ku daraan. Oksaydh bireed qaarkood ayaa sameeya q
 ### Meesha kiln-ka la dhigo
 
 - Waxaan soo jeedinaynaa garaash, aqal yar ama qol loo gooni yeelay kiln-ka halkii meel lagu noolyahay, oo ah mid aad ka xidhi karto carruurta iyo xayawaanka guriga, sida Skutt ku taliso.
-- **Masaafada bannaan.** Iluhu way kala duwan yihiin: Skutt waxay qeexdaa ugu yaraan 18 inji (46 cm) gidaar kasta ama walax **gubanaysa** (combustible: wax kasta oo guban kara), halka CIRMA, shirkad caymis oo Connecticut ah, ay soo jeediso 3 fuudh (0.9 m) wax kasta oo guban kara. Raac buugga tilmaamaha kiln-kaaga; haddii aadan haysan, ka ilaali 18 inji gidaarada iyo 3 fuudh wax kasta oo guban kara.
-- **Dhulka.** Isticmaal dhul aan guban karin sida shub (concrete) ama tile dhoobo ah, weligaa ha isticmaalin alwaax, roog ama vinyl. Alwaaxda, warqadda iyo dareerayaasha milmay (solvents) ka fogee kiln-ka.
+- **Masaafada bannaan.** Iluhu way kala duwan yihiin: Skutt waxay qeexdaa ugu yaraan 18 inji (46 cm) gidaar kasta ama walax **guban karta** (combustible: wax kasta oo guban kara), halka CIRMA, shirkad caymis oo Connecticut ah, ay soo jeediso 3 fuudh (0.9 m) wax kasta oo guban kara. Raac buugga tilmaamaha kiln-kaaga; haddii aadan haysan, ka ilaali 18 inji gidaarada iyo 3 fuudh wax kasta oo guban kara.
+- **Dhulka.** Isticmaal dhul aan guban karin sida shub (concrete) ama tile dhoobo ah, weligaa ha isticmaalin alwaax, roog ama vinyl. Alwaaxda, warqadda iyo dareerayaasha wax miliya (solvents) ka fogee kiln-ka.
 - **Korontada.** CIRMA waxay ku talisaa wareeg koronto oo gaar ah, ha isticmaalin fidiyeyaal koronto ama ilaaliyeyaal korontada kediska ah (surge protectors), ka fur fiilada inta u dhaxaysa gubidyada, iyo dab-demiye 25 fuudh (7.6 m) gudahood ah.
 - **Kulaylka qolka.** Skutt waxay leedahay qolka ka hooseysii {{38 °C; 100 °F}}, haddii kale kontaroolahu wuxuu dami karaa kiln-ka. Maadaama hawo-saaruhu aanu kulayl saarin, qol yar wuxuu u baahan karaa marawaxad sidoo kale. Ha u oggolaan madaxyada biyo-buufiyeyaasha (sprinkler) iyo dareemayaasha kulaylka inay si toos ah uga sarreeyaan kiln-ka.
-- **Digniinta carbon monoxide.** Ma aanan helin xeer u baahan mid kiln koronto ah, laakiin walxaha noolaha ah ee gubanayaa waxay sameeyaan CO, sidaas darteed digniin ku taal qolka kiln-ka iyo qolalka ku xiga waa tallaabo caqli leh oo jaban (eeg [Ha sumayn qoyskaaga](/guides/home-safety)).
+- **Digniinta carbon monoxide.** Ma aanan helin xeer u baahan mid kiln koronto ah, laakiin walxaha dabiiciga ah (organic) ee gubanayaa waxay sameeyaan CO, sidaas darteed digniin ku taal qolka kiln-ka iyo qolalka ku xiga waa tallaabo caqli leh oo jaban (eeg [Ha sumayn qoyskaaga](/guides/home-safety)).
 
 Raku wuxuu sameeyaa qiiq iyo CO badan; Utah waxay ku talisaa in bannaanka lagu sameeyo, meel ka fog meelaha hawadu ka gasho iyo daaqadaha. Gubidda lafteeda, eeg [Gubidda kiln fudud](/guides/firing).
 
