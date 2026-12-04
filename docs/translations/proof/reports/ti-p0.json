@@ -1,0 +1,205 @@
+{
+  "language": "ti",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:poison.caption#17",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Who to call in {region} (numbers checked {date})",
+      "backTranslation": "Who you call in {region} (numbers verified on {date})",
+      "translated": "ኣብ {region} ንመን ትድውሉ (ቁጽርታት ብ{date} ዝተረጋገጹ)",
+      "proposedFix": "ኣብ {region} ንመን ትድውሉ (ቁጽርታት ብ {date} ዝተረጋገጹ)",
+      "rationale": "Preposition 'ብ' is attached directly to the '{date}' placeholder without a space; when '{date}' renders starting with an ASCII digit or Latin month, 'ብ {date}' reads more cleanly."
+    },
+    {
+      "id": "i18n-json:guides:silica.caption#37",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The workplace limit for respirable crystalline silica in {region}, an 8-hour average (checked {date})",
+      "backTranslation": "Workplace limit for respirable crystalline silica in {region}, 8-hour average (checked {date})",
+      "translated": "ኣብ {region} ናብ ሳንቡእ ዝኣቱ ክሪስታላዊ ሲሊካ ኣብ ስራሕ ቦታ ዘለዎ ደረት፣ ናይ 8-ሰዓት ማእከላይ መጠን (ብ{date} ዝተረጋገጸ)",
+      "proposedFix": "ኣብ {region} ናብ ሳንቡእ ዝኣቱ ክሪስታላዊ ሲሊካ ኣብ ስራሕ ቦታ ዘለዎ ደረት፣ ናይ 8-ሰዓት ማእከላይ መጠን (ብ {date} ዝተረጋገጸ)",
+      "rationale": "Same attached preposition spacing 'ብ{date}' before dynamic placeholder; meaning is unaffected."
+    },
+    {
+      "id": "i18n-json:guides:silica.captionControl#38",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The yardstick for respirable crystalline silica in the air of a work area in {region} (checked {date})",
+      "backTranslation": "Yardstick for respirable crystalline silica in workplace air in {region} (checked {date})",
+      "translated": "ኣብ {region} ኣብ ኣየር ስራሕ ቦታ ንዝርከብ ናብ ሳንቡእ ዝኣቱ ክሪስታላዊ ሲሊካ መለክዒ (ብ{date} ዝተረጋገጸ)",
+      "proposedFix": "ኣብ {region} ኣብ ኣየር ስራሕ ቦታ ንዝርከብ ናብ ሳንቡእ ዝኣቱ ክሪስታላዊ ሲሊካ መለክዒ (ብ {date} ዝተረጋገጸ)",
+      "rationale": "Same attached preposition spacing 'ብ{date}' before dynamic placeholder; meaning is unaffected."
+    },
+    {
+      "id": "i18n-json:guides:silica.recommended#59",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Recommended by {abbr}",
+      "backTranslation": "Recommended by {abbr}",
+      "translated": "ብ{abbr} ዝተመከረ",
+      "proposedFix": "ብ {abbr} ዝተመከረ",
+      "rationale": "Preposition 'ብ' attached directly to Latin abbreviation placeholder '{abbr}' without a separating space."
+    },
+    {
+      "id": "i18n-json:guides:food.none#153",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "There is no law in {region} that sets limits for the lead and cadmium a fired piece may release (checked {date}).",
+      "backTranslation": "In {region} there is no law limiting the lead (Pb) and cadmium (Cd) a fired piece can release (checked {date}).",
+      "translated": "ኣብ {region} ሓደ ዝተቓጸለ ኣቕሓ ከውጽኦ ዝኽእል ዓረር (Pb) ን ካድምየም (Cd) ን ዝድርት ሕጊ የለን (ብ{date} ዝተረጋገጸ)።",
+      "proposedFix": "ኣብ {region} ሓደ ዝተቓጸለ ኣቕሓ ከውጽኦ ዝኽእል ዓረር (Pb) ን ካድምየም (Cd) ን ዝድርት ሕጊ የለን (ብ {date} ዝተረጋገጸ)።",
+      "rationale": "Preposition 'ብ' attached directly to '{date}' placeholder."
+    },
+    {
+      "id": "i18n-json:recipe:lead.why.lowExpansion#157",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "low-expansion frits are craze cures, used at about 5 to 10%",
+      "backTranslation": "low-expansion frits are crazing cures, that use [active voice] at about 5 to 10%",
+      "translated": "ትሑት-ምስፋሕ ዘለዎም ፍሪታት መድሃኒት ነቓዓት (crazing) እዮም፣ ኣብ ከባቢ 5 ክሳብ 10% ዝጥቀሙ",
+      "proposedFix": "ትሑት-ምስፋሕ ዘለዎም ፍሪታት መድሃኒት ነቓዓት (crazing) እዮም፣ ኣብ ከባቢ 5 ክሳብ 10% ዝውዕሉ",
+      "rationale": "'ዝጥቀሙ' is morphologically active ('that use'); impersonal/passive 'ዝውዕሉ' or 'ዝጥቀሙሎም' is cleaner for 'used at about 5 to 10%'."
+    },
+    {
+      "id": "i18n-json:recipe:lead.why.zinc#159",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "raw zinc oxide's melting power drops quickly above about 5%, and it can crawl",
+      "backTranslation": "raw zinc oxide's melting power drops quickly above about 5%, and it can crawl",
+      "translated": "ናይ ጥረ ዚንክ ኦክሳይድ ናይ ምምካኽ ሓይሊ ልዕሊ ከባቢ 5% ብቅልጡፍ ይወርድ፣ ክእከብ (crawl) እውን ይኽእል እዩ",
+      "proposedFix": "ናይ ጥረ ዚንክ ኦክሳይድ ናይ ምምካኽ ሓይሊ ልዕሊ ከባቢ 5% ብቕልጡፍ ይወርድ፣ ክእከብ (crawl) እውን ይኽእል እዩ",
+      "rationale": "Standard Tigrinya spirantizes post-vocalic ቅ to ቕ in 'ብቕልጡፍ'."
+    },
+    {
+      "id": "i18n-json:recipe:checks.zincChrome#197",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Zinc turns chrome greens brown and spoils chrome-tin pinks; Mason says no zinc with these stains. Leave the zinc out, or use a stain made for zinc glazes.",
+      "backTranslation": "Zinc turns chrome greens to brown and spoils chrome-tin pinks; Mason says do not use zinc with these stains. Take out the zinc, or use a stain made for zinc glazes.",
+      "translated": "ዚንክ ንናይ ክሮምየም ቀጠልያታት ናብ ቡናዊ ይቕይሮም ንክሮም-ቲን ሮዝ ድማ የበላሽዎም፤ Mason ምስዞም ስቴይናት ዚንክ ኣይትጠቀሙ ይብል። ነቲ ዚንክ ኣውጽእዎ፣ ወይ ንዚንክ ግለይዛት ዝተሰርሐ ስቴይን ተጠቐሙ።",
+      "proposedFix": "ዚንክ ንናይ ክሮምየም ቀጠልያታት ናብ ቡናዊ ይቕይሮም ንክሮም-ቲን ሮዝ ድማ የበላሽዎም፤ Mason ምስዞም ስቴይናት ዚንክ ኣይትጠቐሙ ይብል። ነቲ ዚንክ ኣውጽእዎ፣ ወይ ንዚንክ ግለይዛት ዝተሰርሐ ስቴይን ተጠቐሙ።",
+      "rationale": "Standard Tigrinya spirantization uses 'ኣይትጠቐሙ' (matching 'ተጠቐሙ' in the next sentence) rather than 'ኣይትጠቀሙ'."
+    },
+    {
+      "id": "i18n-json:recipe:checks.lowExpansionFrit#220",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Low-expansion frits are craze cures, used at about 5-10%. As the main frit the glaze may not melt fully at cone 06-02 and can look dull; where it does melt, it may shiver, throwing sharp flakes off rims.",
+      "backTranslation": "Low-expansion frits are crazing cures, that use [active] at about 5-10%. As the main frit the glaze may not melt fully at cone 06-02 and can look dull; where it melts, it may shiver, throwing sharp flakes off vessel rims.",
+      "translated": "ትሑት-ምስፋሕ ዘለዎም ፍሪታት መድሃኒት ነቓዓት (crazing) እዮም፣ ኣብ ከባቢ 5-10% ዝጥቀሙ። ከም ቀንዲ ፍሪት እቲ ግለይዝ ኣብ ኮን 06-02 ሙሉእ ብሙሉእ ከይመክኽን ደብዛዝ ክመስልን ይኽእል እዩ፤ ኣብ ዝመኸኸሉ ድማ፣ ካብ ኣፍ ኣቕሑ በሊሕ ቅርፋፍ ብምድርባይ ክቕርፈፍ (shiver) ይኽእል እዩ።",
+      "proposedFix": "ትሑት-ምስፋሕ ዘለዎም ፍሪታት መድሃኒት ነቓዓት (crazing) እዮም፣ ኣብ ከባቢ 5-10% ዝውዕሉ። ከም ቀንዲ ፍሪት እቲ ግለይዝ ኣብ ኮን 06-02 ሙሉእ ብሙሉእ ከይመክኽን ደብዛዝ ክመስልን ይኽእል እዩ፤ ኣብ ዝመኸኸሉ ድማ፣ ካብ ኣፍ ኣቕሑ በሊሕ ቅርፋፍ ብምድርባይ ክቕርፈፍ (shiver) ይኽእል እዩ።",
+      "rationale": "Same active 'ዝጥቀሙ' for passive 'used at about 5-10%'; 'ዝውዕሉ' is more idiomatic."
+    },
+    {
+      "id": "i18n-json:records:potclays-potash-feldspar-almost-no-soda-1x7i08b#344",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Potclays'' potash feldspar: almost no soda and extra free silica, so it has less alumina than most potash spars. Values are midpoints of the published ranges.",
+      "backTranslation": "Potclays potash feldspar: almost no soda and extra free silica, so it has less alumina than most potash spars. Values are midpoints of the published levels/grades.",
+      "translated": "ናይ Potclays ፖታሽ ፈልድስፓር፥ ዳርጋ ሶዳ የብሉን፣ ተወሳኺ ነጻ ሲሊካ ድማ ኣለዎ፣ ስለዚ ካብ መብዛሕትኦም ፖታሽ ስፓራት ዝወሓደ ኣሉሚና ኣለዎ። ዋጋታት ማእከላይ ነጥብታት ናይ ዝተሓትሙ ደረጃታት እዮም።",
+      "proposedFix": "ናይ Potclays ፖታሽ ፈልድስፓር፥ ዳርጋ ሶዳ የብሉን፣ ተወሳኺ ነጻ ሲሊካ ድማ ኣለዎ፣ ስለዚ ካብ መብዛሕትኦም ፖታሽ ስፓራት ዝወሓደ ኣሉሚና ኣለዎ። ዋጋታት ማእከላይ ነጥብታት ናይ ዝተሓትሙ ክልላት እዮም።",
+      "rationale": "'ደረጃታት' typically means 'grades/levels' rather than numeric 'ranges' ('ክልላት'); context ('midpoints') keeps the meaning intelligible."
+    },
+    {
+      "id": "i18n-json:records:historical-biogenic-amorphous-silica-ash-produced-1nm3qs6#446",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying the high-silica backbone of traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are from XRF analysis of one sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "backTranslation": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying a high-silica base for traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are obtained from XRF analysis of one sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "translated": "ታሪኻዊ፥ ቅርፊት ሩዝ ቬትናም ብምንዳድ ዝፈሪ ባዮጀኒክ ዘይክሪስታላዊ ሲሊካ ሓሙዅሽቲ፣ ንባህላዊ ሓሙዅሽታዊ ግለይዛት Bát Tràng men tro ከምኡውን men rạn ብሲሊካ ዝሃብተመ መሰረት ዝህብ እዩ። ተፈጥሮኣዊ ሓሙዅሽቲ ካብ እኩብ ናብ እኩብ ይፈላለ እዩ፤ ናይ ኦክሳይድ መጠናት ካብ ሓደ ናሙና ሓሙዅሽቲ ቅርፊት ሩዝ ቬትናም ብዝተገብረ ትንተና XRF ዝተረኽበ እዩ (Pham et al., 2017)።",
+      "proposedFix": "ታሪኻዊ፥ ቅርፊት ሩዝ ቬትናም ብምንዳድ ዝፈሪ ባዮጀኒክ ዘይክሪስታላዊ ሲሊካ ሓሙዅሽቲ፣ ንባህላዊ ሓሙዅሽታዊ ግለይዛት Bát Tràng men tro ከምኡ’ውን men rạn ብሲሊካ ዝሃብተመ መሰረት ዝህብ እዩ። ተፈጥሮኣዊ ሓሙዅሽቲ ካብ እኩብ ናብ እኩብ ይፈላለ እዩ፤ ናይ ኦክሳይድ መጠናት ካብ ሓደ ናሙና ሓሙዅሽቲ ቅርፊት ሩዝ ቬትናም ብዝተገብረ ትንተና XRF ዝተረኽበ እዩ (Pham et al., 2017)።",
+      "rationale": "Minor orthographic inconsistency: 'ከምኡውን' lacks the apostrophe used in neighboring records ('ከምኡ’ውን')."
+    },
+    {
+      "id": "i18n-json:regions:cooking-ware-means-pieces-made-mainly-1jx4ppq#530",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Cooking ware means pieces made mainly for cooking over a direct flame, in an oven or in a microwave. Pieces warmed in hot water or used at no more than 100 °C, such as sake warmers (tokkuri) and chawanmushi cups, are not cooking ware, nor are pieces only for reheating in a microwave. These limits date from 2008. The standards, kept by the Consumer Affairs Agency since 2024, were revised in 2025 without changing them: the revision applies from 1 June 2025 and its changes to specifications and test methods from 1 June 2026, and ware sold, made or imported before 1 June 2030 may still follow the earlier rules.",
+      "backTranslation": "Cooking ware means pieces made mainly for cooking over a direct flame, in an oven or in a microwave. Pieces warmed in hot water or that use [active] at most 100 °C, such as sake warmers (tokkuri) and chawanmushi cups, are not cooking ware, nor are pieces used only for reheating in a microwave. These limits began from 2008. The standards kept by the Consumer Affairs Agency since 2024 were revised in 2025 without changing: the revision applies from 1 June 2025, its changes in specifications and test methods from 1 June 2026, and ware sold, made or imported before 1 June 2030 may still follow the earlier rules.",
+      "translated": "ናይ መግቢ መስርሒ ኣቕሑ ማለት ብቀንዱ ኣብ ቀጥታዊ ሃልሃልታ፣ ኣብ እቶን (oven) ወይ ኣብ ማይክሮዌቭ ንምብሳል ዝተሰርሑ ኣቕሑ ማለት እዩ። ኣብ ውዑይ ማይ ዝውዕዩ ወይ እንተበዝሐ ኣብ 100 °C ዝጥቀሙ ኣቕሑ፣ ከም መውዓዪ ሳኬ (tokkuri) ን ናይ ቻዋንሙሺ ፊንጃላትን፣ ናይ መግቢ መስርሒ ኣቕሑ ኣይኮኑን፣ ኣብ ማይክሮዌቭ መሊስካ ንምውዓይ ጥራይ ዝውዕሉ ኣቕሑ እውን ከምኡ። እዞም ደረታት ካብ 2008 ዝጀመሩ እዮም። እቶም ካብ 2024 ጀሚሮም ብትካል ጉዳያት ተጠቀምቲ ዝተሓዙ መስፈርትታት፣ ከይተቐየሩ ብ2025 ተኸሊሶም እዮም፥ እቲ ምምሕያሽ ካብ 1 ሰነ 2025 ይውዕል፣ ኣብ መግለጺታትን መንገድታት ፈተናን ዝተገብሩ ለውጥታቱ ድማ ካብ 1 ሰነ 2026፣ ቅድሚ 1 ሰነ 2030 ዝተሸጡ፣ ዝተሰርሑ ወይ ዝኣተዉ ኣቕሑ ድማ ገና ነቶም ቀዳሞት ሕግታት ክስዕቡ ይኽእሉ እዮም።",
+      "proposedFix": "ናይ መግቢ መስርሒ ኣቕሑ ማለት ብቐንዱ ኣብ ቀጥታዊ ሃልሃልታ፣ ኣብ እቶን (oven) ወይ ኣብ ማይክሮዌቭ ንምብሳል ዝተሰርሑ ኣቕሑ ማለት እዩ። ኣብ ውዑይ ማይ ዝውዕዩ ወይ እንተበዝሐ ኣብ 100 °C ዝውዕሉ ኣቕሑ፣ ከም መውዓዪ ሳኬ (tokkuri) ን ናይ ቻዋንሙሺ ፊንጃላትን፣ ናይ መግቢ መስርሒ ኣቕሑ ኣይኮኑን፣ ኣብ ማይክሮዌቭ መሊስካ ንምውዓይ ጥራይ ዝውዕሉ ኣቕሑ እውን ከምኡ። እዞም ደረታት ካብ 2008 ዝጀመሩ እዮም። እቶም ካብ 2024 ጀሚሮም ብትካል ጉዳያት ተጠቀምቲ ዝተሓዙ መስፈርትታት፣ ከይተቐየሩ ብ2025 ተኸሊሶም እዮም፥ እቲ ምምሕያሽ ካብ 1 ሰነ 2025 ይውዕል፣ ኣብ መግለጺታትን መንገድታት ፈተናን ዝተገብሩ ለውጥታቱ ድማ ካብ 1 ሰነ 2026፣ ቅድሚ 1 ሰነ 2030 ዝተሸጡ፣ ዝተሰርሑ ወይ ዝኣተዉ ኣቕሑ ድማ ገና ነቶም ቀዳሞት ሕግታት ክስዕቡ ይኽእሉ እዮም።",
+      "rationale": "Minor spirantization ('ብቀንዱ' vs 'ብቐንዱ') and active 'ዝጥቀሙ' instead of passive 'ዝውዕሉ' ('used at no more than 100 °C'); meaning is fully preserved."
+    },
+    {
+      "id": "i18n-json:safety:national-poisons-information-centre-npic-aiims-1ca48kt#687",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "National Poisons Information Centre (NPIC), AIIMS New Delhi",
+      "backTranslation": "National Poisons Information Centre (NPIC), AIIMS New Delhi",
+      "translated": "ሃገራዊ ማእከል ሓበሬታ ስሚ (NPIC), AIIMS ኒው ደልሂ",
+      "proposedFix": "ሃገራዊ ማእከል ሓበሬታ ስሚ (NPIC)፣ AIIMS ኒው ደልሂ",
+      "rationale": "Uses Latin comma ',' instead of Ge'ez comma '፣' in Tigrinya prose title."
+    },
+    {
+      "id": "i18n-json:safety:poisons-information-centre-christian-medical-college-7wxztz#690",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Poisons Information Centre, Christian Medical College (CMC), Vellore",
+      "backTranslation": "Poisons Information Centre, Christian Medical College (CMC), Vellore",
+      "translated": "ማእከል ሓበሬታ ስሚ፣ Christian Medical College (CMC), ቬሎር",
+      "proposedFix": "ማእከል ሓበሬታ ስሚ፣ Christian Medical College (CMC)፣ ቬሎር",
+      "rationale": "Uses Latin comma ',' before Ge'ez city name 'ቬሎር' instead of Ge'ez comma '፣'."
+    },
+    {
+      "id": "i18n-json:safety:poison-information-centre-jss-college-of-xt1n2m#692",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Poison Information Centre, JSS College of Pharmacy, Mysuru",
+      "backTranslation": "Poison Information Centre, JSS College of Pharmacy, Mysuru",
+      "translated": "ማእከል ሓበሬታ ስሚ፣ JSS College of Pharmacy, ማይሱሩ",
+      "proposedFix": "ማእከል ሓበሬታ ስሚ፣ JSS College of Pharmacy፣ ማይሱሩ",
+      "rationale": "Uses Latin comma ',' before Ge'ez city name 'ማይሱሩ' instead of Ge'ez comma '፣'."
+    },
+    {
+      "id": "i18n-json:safety:24-7-poison-information-centre-pramukhswami-1caztdf#696",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "24×7 Poison Information Centre, Pramukhswami Medical College and Shree Krishna Hospital, Karamsad",
+      "backTranslation": "24×7 Poison Information Centre, Pramukhswami Medical College and Shree Krishna Hospital, Karamsad",
+      "translated": "24×7 ማእከል ሓበሬታ ስሚ፣ Pramukhswami Medical College ን Shree Krishna Hospital ን, ካራምሳድ",
+      "proposedFix": "24×7 ማእከል ሓበሬታ ስሚ፣ Pramukhswami Medical College ን Shree Krishna Hospital ን፣ ካራምሳድ",
+      "rationale": "Uses Latin comma ',' after Ge'ez enclitic 'ን' before 'ካራምሳድ' instead of Ge'ez comma '፣'."
+    },
+    {
+      "id": "i18n-json:safety:medical-emergency-and-ambulance-line-primarily-b3hydp#772",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Medical emergency and ambulance line (primarily Kabul; coverage varies by province).",
+      "backTranslation": "Medical emergency and ambulance line (primarily Kabul; coverage varies by province).",
+      "translated": "መስመር ሕክምናዊ ህጹጽ እዋንን ኣምቡላንስን (ብቀንዱ ካቡል፤ ሽፋን ብኣውራጃ ይፈላለ)።",
+      "proposedFix": "መስመር ሕክምናዊ ህጹጽ እዋንን ኣምቡላንስን (ብቐንዱ ካቡል፤ ሽፋን ብኣውራጃ ይፈላለ)።",
+      "rationale": "Standard Tigrinya spirantization uses 'ብቐንዱ' rather than 'ብቀንዱ'."
+    },
+    {
+      "id": "mail:mail:TOKEN_EXPIRING.text#911",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The access token named \"{name}\" on the Glazecalc account {account} stops working on {date}.\n\nIf you still use it, make a new token before then at {page} and give it to your assistant or script in place of the old one. If you no longer use it, there is nothing to do.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "The access token named '{name}' on the Glazecalc account {account} stops working on {date}. If you still use it, make a new token before then at {page} and give it to your assistant or script in place of the old one. If you no longer use it, there is nothing to do.",
+      "translated": "ኣብቲ ናይ Glazecalc ሕሳብ {account} ዘሎ «{name}» ዝተባህለ ናይ መእተዊ ቶከን ብ{date} ምስራሕ ደው የብል።\n\nገና ትጥቀምሉ እንተኾይንኩም፣ ቅድሚ ሽዑ ኣብ {page} ሓድሽ ቶከን ስርሑ እሞ ኣብ ክንዲ እቲ ናይ ቀደም ንሓጋዚኹም ወይ ስክሪፕትኩም ሃብዎ። ደጊም ዘይትጥቀምሉ እንተኾይንኩም፣ ዝግበር ዋላ ሓንቲ የለን።\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "ኣብቲ ናይ Glazecalc ሕሳብ {account} ዘሎ «{name}» ዝተባህለ ናይ መእተዊ ቶከን ብ {date} ምስራሕ ደው የብል።\n\nገና ትጥቀሙሉ እንተኾይንኩም፣ ቅድሚ ሽዑ ኣብ {page} ሓድሽ ቶከን ስርሑ እሞ ኣብ ክንዲ እቲ ናይ ቀደም ንሓጋዚኹም ወይ ስክሪፕትኩም ሃብዎ። ደጊም ዘይትጥቀሙሉ እንተኾይንኩም፣ ዝግበር ዋላ ሓንቲ የለን።\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "2pl imperfective before object suffix '-ሉ' normally retains '-ኡ-' ('ትጥቀሙሉ' / 'ዘይትጥቀሙሉ'); accompanying 'እንተኾይንኩም' keeps 2pl register clear."
+    }
+  ]
+}

@@ -78,7 +78,7 @@
   "RESET_STOPPED": {
     "subject": "Finnde maa Glazecalc waylaama",
     "opening": "Finnde konte Glazecalc {account} waylaama jooni, kadi kaɓirɗe naatnooɗe heen fof njaltinaama.\n\n",
-    "stopped": "So tawii neɗɗo goɗɗo ina joginoo finnde ɓooynde ndee, waylo ngoo darjii kadi ɗee geɗe:\n\n",
+    "stopped": "So tawii neɗɗo goɗɗo ina joginoo finnde ɓooynde ndee, waylo ngoo dartinii kadi ɗee geɗe:\n\n",
     "tokens": "- Jetons d’accès e apps jokkondirɗe baawnooɗe yettaade golle maa mooftaaɗe ({count}). So aɗa sokli heen gooto haa jooni, waɗ jeton keso e hello konte maa to {page}\n",
     "providers": "- Naatgol e {providers}, ko mbaawaa jokkondirde kadi e hello konte maa to {page}\n",
     "shareLinks": "- Jokkorɗe ɗe mbaɗnooɗaa ngam renndinde resooji. Aɗa waawi waɗde kese gila e kala resoo.\n",
@@ -86,11 +86,11 @@
   },
   "SECOND_STEP_UNFINISHED": {
     "subject": "Neɗɗo naatnii finnde maa Glazecalc kono timminaani naatgol ngol",
-    "text": "Neɗɗo naatnii finnde moƴƴere ngam konte Glazecalc {account}, kono timminaani daawal ɗiɗaɓal naatgol ngol. Daawal maa ɗiɗaɓal haɗii ɗum naatde.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, neɗɗo ina anndi finnde maa: waylu nde jooni. Aɗa waawi waylude nde to {forgot}\n\nCaggal koode 10 ɗe moƴƴaani ummoriiɗe e app teeŋtinoowo, koode ina njaɓee ñifeede fotde waktu gooto; caggal 10 goɗɗe, fotde ñalawma; caggal ɗuum fotde yontere kala sahaa. Passkey walla kod ruttirde ina golla haa jooni tuma nde koode njaɓetaake. Waylude finnde maa e e-mail ina udda oon neɗɗo yaasi: kala naatgol ngol o fuɗɗii ina gasa, finnde nde o anndi ina dara gollude, kadi koode ngarta e gollude.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Neɗɗo naatnii finnde moƴƴere ngam konte Glazecalc {account}, kono timminaani daawal ɗiɗaɓal naatgol ngol. Daawal maa ɗiɗaɓal haɗii ɗum naatde.\n\nSo ko aan waɗi ɗum, alaa ko haani waɗde. So wonaa aan, neɗɗo ina anndi finnde maa: waylu nde jooni. Aɗa waawi waylude nde to {forgot}\n\nCaggal koode 10 ɗe moƴƴaani ummoriiɗe e app teeŋtinoowo, koode njaɓetaake fotde waktu gooto; caggal 10 goɗɗe, fotde ñalawma; caggal ɗuum fotde yontere kala sahaa. Passkey walla kod ruttirde ina golla haa jooni tuma nde koode njaɓetaake. Waylude finnde maa e e-mail ina udda oon neɗɗo yaasi: kala naatgol ngol o fuɗɗii ina gasa, finnde nde o anndi ina dara gollude, kadi koode ngarta e gollude.\n\n-- \nGlazecalc, {app}\n"
   },
   "TOKEN_EXPIRING": {
     "subject": "Jeton d’accès ngam konte maa Glazecalc ina ɓadii gasde",
-    "text": "Jeton d’accès biyateeɗo \"{name}\" e konte Glazecalc {account} ina dara gollude ñalnde {date}.\n\nSo aɗa huutoroo mo haa jooni, waɗ jeton keso ko adii ndeen ñalawma to {page} ndokkaa mo ballo maa walla script maa e nokku booyɗo oo. So a huutoraaki mo kadi, alaa ko haani waɗde.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Jeton d’accès biyateeɗo \"{name}\" e konte Glazecalc {account} ina dara gollude ñalnde {date}.\n\nSo aɗa huutoroo mo haa jooni, waɗ jeton keso ko adii ndeen ñalawma to {page} ndokkaa mo ballo maa walla script maa e nokku ɓooyɗo oo. So a huutoraaki mo kadi, alaa ko haani waɗde.\n\n-- \nGlazecalc, {app}\n"
   },
   "TOKEN_MADE": {
     "subject": "Jeton d’accès keso ngam konte maa Glazecalc",

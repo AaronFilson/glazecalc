@@ -1,0 +1,194 @@
+{
+  "language": "ki",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:lead.iron#165",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "An iron honey glaze is less warm without lead, and can turn olive.",
+      "backTranslation": "An iron honey glaze does not have much heat without lead, and can turn olive.",
+      "translated": "Glaze ya ũũkĩ ya iron ndĩrĩ na ũrugarĩ mũingĩ hatarĩ lead, na no ĩgarũrũke rangi wa olive.",
+      "proposedFix": "Glaze ya ũũkĩ ya iron ndĩkoragwo na rangi mũhiũ mũingĩ hatarĩ lead, na no ĩgarũrũke rangi wa olive.",
+      "rationale": "'ũrugarĩ' denotes physical temperature/heat rather than colour warmth; 'rangi mũhiũ' clarifies visual tone."
+    },
+    {
+      "id": "i18n-json:recipe:checks.boronMidFire#170",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "This is a lot of boron for cone 6 ({boron}; industry counts {high} as high).",
+      "backTranslation": "This is too much boron for cone 6 ({boron}; a factory counts {high} as high).",
+      "translated": "Ĩno nĩ boron nyingĩ mũno harĩ cone 6 ({boron}; kĩganda kĩtaraga {high} ta nyingĩ).",
+      "proposedFix": "Ĩno nĩ boron nyingĩ mũno harĩ cone 6 ({boron}; iganda itaraga {high} ta nyingĩ).",
+      "rationale": "Singular 'kĩganda' reads as 'a factory' rather than 'industry' (plural 'iganda' or 'rũhonge rwa iganda')."
+    },
+    {
+      "id": "i18n-json:recipe:checks.clayLowFix#213",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Without clay a glaze settles hard in the bucket and dusts off the pot before firing. Add 1-2% bentonite to keep it suspended, or keep some clay and accept a slightly different match.",
+      "backTranslation": "...or keep one clay [cl. 11 rũmwe] and accept a slightly different match.",
+      "translated": "Hatarĩ rĩũmba glaze ĩikũrũkaga ĩkarũma thĩ wa ndoo na ĩkagũa ta rũkũngũ kuuma nyũngũ-inĩ mbere ya gũcina. Ongerera 1-2% bentonite nĩguo ũmĩige ĩrũgamĩte maaĩ-inĩ, kana wĩge rĩũmba rũmwe na wĩtĩkĩre kũringana gũtigithũkanĩte hanini.",
+      "proposedFix": "Hatarĩ rĩũmba glaze ĩikũrũkaga ĩkarũma thĩ wa ndoo na ĩkagũa ta rũkũngũ kuuma nyũngũ-inĩ mbere ya gũcina. Ongerera 1-2% bentonite nĩguo ũmĩige ĩrũgamĩte maaĩ-inĩ, kana wĩge rĩũmba rĩmwe na wĩtĩkĩre kũringana gũtigithũkanĩte hanini.",
+      "rationale": "Noun-class concord slip: class 5 'rĩũmba' takes 'rĩmwe', not class 11 'rũmwe'."
+    },
+    {
+      "id": "i18n-json:records:not-classified-etimine-sds-may-irritate-1safo4r#277",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Not classified (Etimine SDS); may irritate the eyes; avoid breathing the dust.",
+      "backTranslation": "Not classified (Etimine SDS); may get angry at the eyes; avoid breathing the dust.",
+      "translated": "Ndĩbangĩtwo ta ĩrĩ na ũgwati (Etimine SDS); no ĩrakare maitho; wĩtheme kũhũhia rũkũngũ.",
+      "proposedFix": "Ndĩbangĩtwo ta ĩrĩ na ũgwati (Etimine SDS); no ĩrakarie maitho; wĩtheme kũhũhia rũkũngũ.",
+      "rationale": "Uses intransitive 'ĩrakare' ('become irritated/angry') instead of causative 'ĩrakarie' ('cause irritation to'); same minor pattern occurs in #290, #302, and #467."
+    },
+    {
+      "id": "i18n-json:records:potash-feldspar-from-spain-made-by-1192toi#314",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Potash feldspar from Spain, made by flotation from feldspathic sand and imported by Imerys as the replacement for G-200 after the Georgia mine closed. The data sheet gives 70% K-feldspar, 23% Na-feldspar and 7% quartz.",
+      "backTranslation": "...after the Georgia mine closed [missing tilde on mugũũndĩ]...",
+      "translated": "Potash feldspar kuuma Spain, ĩthondeketwo na flotation kuuma mũthanga wa feldspar na ĩkaingĩrio nĩ Imerys ta gĩa gũcokereria kĩa G-200 thutha wa mugũũndĩ wa Georgia kũhinga. Karatacĩ ka ũhoro gaheanaga 70% K-feldspar, 23% Na-feldspar na 7% quartz.",
+      "proposedFix": "Potash feldspar kuuma Spain, ĩthondeketwo na flotation kuuma mũthanga wa feldspar na ĩkaingĩrio nĩ Imerys ta gĩa gũcokereria kĩa G-200 thutha wa mũgũũndĩ wa Georgia kũhinga. Karatacĩ ka ũhoro gaheanaga 70% K-feldspar, 23% Na-feldspar na 7% quartz.",
+      "rationale": "Missing tilde on class 3 prefix 'mũ-' in 'mugũũndĩ' (should be 'mũgũũndĩ'); same diacritic omission occurs in #335 and #374."
+    },
+    {
+      "id": "i18n-json:records:contains-about-1-5-fluorine-which-q7b1ho#334",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Contains about 1.5% fluorine, which can be released during firing; ventilate the kiln. Otherwise a low-hazard glass powder.",
+      "backTranslation": "...Otherwise [calque Ũngĩguo] a low-hazard glass powder.",
+      "translated": "Ĩrĩ na hakuhĩ 1.5% fluorine, ĩrĩa ĩngĩrekwo ihinda-inĩ rĩa gũcina; ruta ndogo kiln-inĩ. Ũngĩguo nĩ mũtũ wa gĩcicio ũrĩ na ũgwati mũnini.",
+      "proposedFix": "Ĩrĩ na hakuhĩ 1.5% fluorine, ĩrĩa ĩngĩrekwo ihinda-inĩ rĩa gũcina; ruta ndogo kiln-inĩ. Handũ hangĩ nĩ mũtũ wa gĩcicio ũrĩ na ũgwati mũnini.",
+      "rationale": "Awkward calque 'Ũngĩguo' for 'Otherwise'; idiomatic Kikuyu is 'Handũ hangĩ' or 'Kũngĩkorwo ti ũguo'."
+    },
+    {
+      "id": "i18n-json:records:the-potash-feldspar-of-spain-s-7emvi0#370",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The potash feldspar of Spain''s main pottery raw-material brand. Despite its name it carries only 7.5% K2O with 3.75% Na2O and extra silica, so it is a weaker flux than a true potash spar.",
+      "backTranslation": "...Even though its name [missing verb], it carries only 7.5% K2O...",
+      "translated": "Potash feldspar ya rĩĩtwa rĩrĩa inene rĩa indo cia mũthingi cia ũũmbi rĩa Spain. O na gũtuĩka rĩĩtwa rĩayo ĩkuuaga o 7.5% K2O tu hamwe na 3.75% Na2O na silica ya makĩria, kwoguo nĩ flux ĩtarĩ na hinya mũingĩ gũkĩra potash spar ya ma.",
+      "proposedFix": "Potash feldspar ya rĩĩtwa rĩrĩa inene rĩa indo cia mũthingi cia ũũmbi rĩa Spain. O na gũtuĩka rĩĩtwa rĩayo nĩ ũguo, ĩkuuaga o 7.5% K2O tu hamwe na 3.75% Na2O na silica ya makĩria, kwoguo nĩ flux ĩtarĩ na hinya mũingĩ gũkĩra potash spar ya ma.",
+      "rationale": "Elliptical concessive clause 'O na gũtuĩka rĩĩtwa rĩayo' omits predicate 'nĩ ũguo'."
+    },
+    {
+      "id": "i18n-json:records:dense-lead-free-zircon-opacified-white-1hgtdwo#427",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Dense, lead-free, zircon-opacified white frit (about 12% ZrO2) for white and pastel earthenware glazes at 1040-1100°C (Walker; expansion 59 x10^-7). Walker Ceramics has sold Frit 9113 in its place since 2022 (listed for a time as 9117), but no analysis of 9113 is published.",
+      "backTranslation": "Dense [typo ndĩtu] lead-free white frit opacified by zircon...",
+      "translated": "Frit njerũ ndĩtu, ĩtarĩ na lead, ĩhingĩrĩtwo ũtheri nĩ zircon (hakuhĩ 12% ZrO2) harĩ glaze njerũ na cia marangi mahũthũ cia earthenware harĩ 1040-1100°C (Walker; kũgambũka 59 x10^-7). Walker Ceramics nĩyendagia Frit 9113 ithenya rĩayo kuuma 2022 (yandĩkĩtwo kwa ihinda ta 9117), no gũtirĩ ũthuthuria wa 9113 ũcabĩtwo.",
+      "proposedFix": "Frit njerũ nditũ, ĩtarĩ na lead, ĩhingĩrĩtwo ũtheri nĩ zircon (hakuhĩ 12% ZrO2) harĩ glaze njerũ na cia marangi mahũthũ cia earthenware harĩ 1040-1100°C (Walker; kũgambũka 59 x10^-7). Walker Ceramics nĩyendagia Frit 9113 ithenya rĩayo kuuma 2022 (yandĩkĩtwo kwa ihinda ta 9117), no gũtirĩ ũthuthuria wa 9113 ũcabĩtwo.",
+      "rationale": "Tilde placement typo: 'ndĩtu' instead of 'nditũ' ('dense/heavy')."
+    },
+    {
+      "id": "i18n-json:records:historical-potters-made-their-own-by-1uwnwyu#436",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historical: potters made their own by burning rice straw, and it is not sold as a standard material. This is one sample, of Colombian rice straw burnt in an outdoor furnace and then heated to 800 °C for 2 hours, not washed. Straw ash varies with the straw, the soil and the burning: in the same study, hotter burning gave more silica and less potash, and Digitalfire''s rice straw ash has 77.26% SiO₂ but only 3.29% K₂O. Its 0.59% chlorine and 1.74% sulfur are counted here as lost on firing.",
+      "backTranslation": "Historical: potters [typo ombi] made their own by burning rice straw...",
+      "translated": "Ya tene: ombi a nyũngũ maathondekaga yao mwene na njĩra ya gũcina mahũa ma mũcere, na ndĩendagio ta kĩndũ gĩa gĩthimi. Kĩno nĩ gĩthimi kĩmwe, kĩa mahũa ma mũcere ma Colombia macinĩtwo riiko-inĩ rĩa nja na magacoka magahiũhio nginya 800 °C kwa mathaa 2, matathambĩtwo. Mũhu wa mahũa ũtigithũkanaga kũringana na mahũa, tĩĩri na gũcina: ũthuthuria-inĩ o ũcio, gũcina kwa ũrugarĩ mũnene makĩria kwaheanire silica nyingĩ makĩria na potash nini makĩria, na mũhu wa mahũa ma mũcere wa Digitalfire ũrĩ na 77.26% SiO₂ no o 3.29% K₂O tu. 0.59% chlorine yayo na 1.74% sulfur itaragwo haha ta irĩa cioraga gũcina-inĩ.",
+      "proposedFix": "Ya tene: oombi a nyũngũ maathondekaga yao mwene na njĩra ya gũcina mahũa ma mũcere, na ndĩendagio ta kĩndũ gĩa gĩthimi. Kĩno nĩ gĩthimi kĩmwe, kĩa mahũa ma mũcere ma Colombia macinĩtwo riiko-inĩ rĩa nja na magacoka magahiũhio nginya 800 °C kwa mathaa 2, matathambĩtwo. Mũhu wa mahũa ũtigithũkanaga kũringana na mahũa, tĩĩri na gũcina: ũthuthuria-inĩ o ũcio, gũcina kwa ũrugarĩ mũnene makĩria kwaheanire silica nyingĩ makĩria na potash nini makĩria, na mũhu wa mahũa ma mũcere wa Digitalfire ũrĩ na 77.26% SiO₂ no o 3.29% K₂O tu. 0.59% chlorine yayo na 1.74% sulfur itaragwo haha ta irĩa cioraga gũcina-inĩ.",
+      "rationale": "Missing long vowel in 'ombi' instead of 'oombi' ('potters')."
+    },
+    {
+      "id": "i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-albite-spodumene pegmatite mineral-processing co-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "backTranslation": "A secondary product from supervising [kũrũgamĩrĩra] quartz-albite-spodumene pegmatite minerals... in Brazilian ceramic tile [matile] frits...",
+      "translated": "Kĩndũ gĩa gĩcunjĩ gĩa kerĩ kuuma kũrũgamĩrĩra mahiga ma quartz-albite-spodumene pegmatite kuuma Minas Gerais, Brazil, kĩrĩa kĩandĩkĩtwo nĩ Coelho et al. (2016) ta flux ya feldspar ĩrĩ na lithium frit-inĩ cia matile ma ceramic ma Brazil na glaze itarĩ na rũheni.",
+      "proposedFix": "Kĩndũ gĩa gĩcunjĩ gĩa kerĩ kuuma gũthondeka mahiga ma quartz-albite-spodumene pegmatite kuuma Minas Gerais, Brazil, kĩrĩa kĩandĩkĩtwo nĩ Coelho et al. (2016) ta flux ya feldspar ĩrĩ na lithium frit-inĩ cia tile cia ceramic cia Brazil na glaze cia matte.",
+      "rationale": "'kũrũgamĩrĩra' ('supervising') is imprecise for mineral processing, and 'matile' mixes Swahili plural prefix 'ma-' onto English 'tile'."
+    },
+    {
+      "id": "i18n-json:records:never-sweep-the-studio-or-glaze-eti5ut#499",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Never sweep the studio or glaze room. The best way to clean the floor is with a wet mop. A contractor sponge will work well for a spot with a tough layer. Dust is the inevitable result of working with clay and glaze materials, and sweeping stirs it up.",
+      "backTranslation": "Never sweep the workshop [Swahili karakana] or glaze room...",
+      "translated": "Ndũkanahate karakana kana rumu ya glaze. Njĩra ĩrĩa njega makĩria ya gũtheria thĩ nĩ na mop njĩgũ. Siponji ya wĩra mũnene nĩĩrutaga wĩra wega harĩ handũ harĩ na gĩkundi kĩrũmũ. Rũkũngũ nĩ maumĩrĩra matangĩĩthemwo ma kũruta wĩra na rĩũmba na indo cia glaze, na kũhata gũkũrũkĩragia rĩera-inĩ.",
+      "proposedFix": "Ndũkanahate nyũmba ya wĩra kana rumu ya glaze. Njĩra ĩrĩa njega makĩria ya gũtheria thĩ nĩ na mop njĩgũ. Siponji ya wĩra mũnene nĩĩrutaga wĩra wega harĩ handũ harĩ na gĩkundi kĩrũmũ. Rũkũngũ nĩ maumĩrĩra matangĩĩthemwo ma kũruta wĩra na rĩũmba na indo cia glaze, na kũhata gũkũrũkĩragia rĩera-inĩ.",
+      "rationale": "Uses Swahili loanword 'karakana' instead of the guide-standard Kikuyu 'nyũmba ya wĩra' for studio."
+    },
+    {
+      "id": "i18n-json:regions:cooking-ware-means-pieces-made-mainly-1jx4ppq#530",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Cooking ware means pieces made mainly for cooking over a direct flame, in an oven or in a microwave. Pieces warmed in hot water or used at no more than 100 °C, such as sake warmers (tokkuri) and chawanmushi cups, are not cooking ware, nor are pieces only for reheating in a microwave. These limits date from 2008. The standards, kept by the Consumer Affairs Agency since 2024, were revised in 2025 without changing them: the revision applies from 1 June 2025 and its changes to specifications and test methods from 1 June 2026, and ware sold, made or imported before 1 June 2030 may still follow the earlier rules.",
+      "backTranslation": "...and its changes to manufacturing [gũthondekwo] and test methods from 1 June 2026...",
+      "translated": "Indo cia kũruga nĩ indo ithondeketwo makĩria cia kũruga igũrũ rĩa mwaki wa ĩmwe kwa ĩmwe, thĩinĩ wa oven kana thĩinĩ wa microwave. Indo iria ihĩhagio maaĩ-inĩ mahiũ kana ikahũthĩrwo ũrugarĩ-inĩ ũtakĩrĩtie 100 °C, ta ihĩhia cia sake (tokkuri) na ikombe cia chawanmushi, ti indo cia kũruga, o na ti indo cia kũhĩhia rĩngĩ tu thĩinĩ wa microwave. Mĩhaka ĩno nĩ ya kuuma 2008. Ithimi, iria ciigagwo nĩ Consumer Affairs Agency kuuma 2024, nĩciarorirwo rĩngĩ thĩinĩ wa 2025 hatarĩ kũgarũra mĩhaka: ũrori ũrũmĩrĩrwo kuuma 1 June 2025 na mogarũrũku maguo harĩ gũthondekwo na njĩra cia gũthima kuuma 1 June 2026, na indo ciendetio, ithondeketwo kana ciaingĩrio mbere ya 1 June 2030 no irũmĩrĩre mawatho ma mbere.",
+      "proposedFix": "Indo cia kũruga nĩ indo ithondeketwo makĩria cia kũruga igũrũ rĩa mwaki wa ĩmwe kwa ĩmwe, thĩinĩ wa oven kana thĩinĩ wa microwave. Indo iria ihĩhagio maaĩ-inĩ mahiũ kana ikahũthĩrwo ũrugarĩ-inĩ ũtakĩrĩtie 100 °C, ta ihĩhia cia sake (tokkuri) na ikombe cia chawanmushi, ti indo cia kũruga, o na ti indo cia kũhĩhia rĩngĩ tu thĩinĩ wa microwave. Mĩhaka ĩno nĩ ya kuuma 2008. Ithimi, iria ciigagwo nĩ Consumer Affairs Agency kuuma 2024, nĩciarorirwo rĩngĩ thĩinĩ wa 2025 hatarĩ kũgarũra mĩhaka: ũrori ũrũmĩrĩrwo kuuma 1 June 2025 na mogarũrũku maguo harĩ mĩbango ya kĩndũ na njĩra cia gũthima kuuma 1 June 2026, na indo ciendetio, ithondeketwo kana ciaingĩrio mbere ya 1 June 2030 no irũmĩrĩre mawatho ma mbere.",
+      "rationale": "'gũthondekwo' means 'manufacturing' rather than 'specifications' ('mĩbango ya kĩndũ')."
+    },
+    {
+      "id": "i18n-json:safety:monday-to-friday-8-00-to-101bg27#672",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Monday to Friday 8:00 to 22:00; weekends and public holidays 8:00 to 17:00",
+      "backTranslation": "Monday [Swahili Jumatatũ] to Friday [Swahili Ijumaa] 8:00 to 22:00; weekends and public holidays 8:00 to 17:00",
+      "translated": "Jumatatũ nginya Ijumaa 8:00 nginya 22:00; mũthia wa kiumia na thikũkũu cia mũingĩ 8:00 nginya 17:00",
+      "proposedFix": "Mũthenya wa Mbere nginya wa Gatano 8:00 nginya 22:00; mũthia wa kiumia na thikũkũu cia mũingĩ 8:00 nginya 17:00",
+      "rationale": "Uses Swahili weekday loans ('Jumatatũ', 'Ijumaa'; likewise 'Jumamothi' in #693); widely understood in Kenya, though native Kikuyu weekday forms are purer register."
+    },
+    {
+      "id": "i18n-json:safety:one-number-for-police-fire-and-1qntsc3#686",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "One number for police, fire and ambulance, free, in every state and union territory. The older numbers 100 (police), 101 (fire) and 108 (ambulance) are to be joined to it.",
+      "backTranslation": "One number for police, fire and ambulance, free, in every state [omits union territory]. The older numbers 100 (police), 101 (fire) and 108 (ambulance) are being joined to it.",
+      "translated": "Namba ĩmwe ya borithi, mwaki na ambulansi, tũhũ, o gĩcigo-inĩ kĩnene. Namba cia tene 100 (borithi), 101 (mwaki) na 108 (ambulansi) nĩiranyitithanio nayo.",
+      "proposedFix": "Namba ĩmwe ya borithi, mwaki na ambulansi, tũhũ, o gĩcigo-inĩ kĩnene na gĩcigo kĩa ũrũmwe (union territory). Namba cia tene 100 (borithi), 101 (mwaki) na 108 (ambulansi) nĩiranyitithanio nayo.",
+      "rationale": "Omits 'and union territory' from 'in every state and union territory'."
+    },
+    {
+      "id": "i18n-json:safety:doctors-trained-in-clinical-toxicology-answer-1191fxs#691",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Doctors trained in clinical toxicology answer, for the public as well as health workers, from anywhere in India.",
+      "backTranslation": "Doctors trained in toxicology answer [typo nĩmocokagia], for the public as well as health workers, from anywhere in India.",
+      "translated": "Ndagĩtarĩ mathomithĩtio ũhoro wa thumu nĩmocokagia, harĩ mũingĩ o hamwe na aruti wĩra a ũgima wa mwĩrĩ, kuuma kũndũ guothe thĩinĩ wa India.",
+      "proposedFix": "Ndagĩtarĩ mathomithĩtio ũhoro wa thumu nĩmacokagia, harĩ mũingĩ o hamwe na aruti wĩra a ũgima wa mwĩrĩ, kuuma kũndũ guothe thĩinĩ wa India.",
+      "rationale": "Vowel typo 'nĩmocokagia' instead of standard class 2 plural 'nĩmacokagia' ('they answer')."
+    },
+    {
+      "id": "i18n-json:safety:unified-rescue-and-crisis-hotline-committee-vt31vl#769",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Unified rescue and crisis hotline (Committee of Emergency Situations and Civil Defence). From landlines, old 2-digit codes (01 fire, 02 police, 03 ambulance) may still apply.",
+      "backTranslation": "...From landlines, old 2-letter codes [ndemwa 2] (01 fire, 02 police, 03 ambulance) may still work.",
+      "translated": "Laini ĩmwe ya ũhonokania na mĩtino (Committee of Emergency Situations and Civil Defence). Kuuma thimũ cia waya, koodi cia tene cia ndemwa 2 (01 mwaki, 02 borithi, 03 ambulansi) no irute wĩra.",
+      "proposedFix": "Laini ĩmwe ya ũhonokania na mĩtino (Committee of Emergency Situations and Civil Defence). Kuuma thimũ cia waya, koodi cia tene cia namba 2 (01 mwaki, 02 borithi, 03 ambulansi) no irute wĩra.",
+      "rationale": "'ndemwa 2' literally means '2 letters' rather than '2 digits' ('namba 2'), though the parenthetical examples '(01, 02, 03)' keep the meaning unambiguous."
+    },
+    {
+      "id": "famous-glaze:oribe:safety#852",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Copper leaches more from a glaze that is fluid or underfired: leach-test any piece meant for food or drink, or keep Oribe off the surfaces that touch them. Copper oxide and the other dry materials are harmful to breathe: mix wet, wear gloves and a respirator. A reduction firing makes carbon monoxide, so vent the kiln well. Wet wood ash, if you try the ash version, is caustic.",
+      "backTranslation": "Copper leaches more from a glaze that flows or is not well fired [typo ĩtacinetwo]...",
+      "translated": "Copper ĩrutaga cuma maaĩ-inĩ (leaching) makĩria kuuma glaze ĩthereraga kana ĩtacinetwo wega: geria kana nĩĩraruta cuma (leach-test) kĩndũ o gĩothe gĩa irio kana indo cia kũnyua, kana weherie Oribe handũ harĩa hahutagia cio. Copper oxide na indo iria ingĩ nyũmũ no irehe ũgwati kũhũhia: tukanĩria na maaĩ, wĩkĩre gloves na mask ya kũhũhia (respirator). Gũcina kwa reduction nĩkũrutaga carbon monoxide, kwoguo hũũrithia rĩera rĩa kiln wega. Mũhu wa ngũ ũrĩ na maaĩ, angĩkorwo nĩũkũgeria mũthemba wa mũhu, nĩũhĩagia rũũa (caustic).",
+      "proposedFix": "Copper ĩrutaga cuma maaĩ-inĩ (leaching) makĩria kuuma glaze ĩthereraga kana ĩtacinĩtwo wega: geria kana nĩĩraruta cuma (leach-test) kĩndũ o gĩothe gĩa irio kana indo cia kũnyua, kana weherie Oribe handũ harĩa hahutagia cio. Copper oxide na indo iria ingĩ nyũmũ no irehe ũgwati kũhũhia: tukanĩria na maaĩ, wĩkĩre gloves na mask ya kũhũhia (respirator). Gũcina kwa reduction nĩkũrutaga carbon monoxide, kwoguo hũũrithia rĩera rĩa kiln wega. Mũhu wa ngũ ũrĩ na maaĩ, angĩkorwo nĩũkũgeria mũthemba wa mũhu, nĩũhĩagia rũũa (caustic).",
+      "rationale": "Spelling slip 'ĩtacinetwo' instead of standard perfective passive 'ĩtacinĩtwo' ('not fired')."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "language": "wo",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:food.category.rimBand#93",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The rim of a piece for drinking from: a 2 cm band, inside and out",
+      "backTranslation": "Drinking vessel rim: a 2 cm band [lit. 'bàngu', nonstandard loan for band], inside and outside",
+      "translated": "Wetu ndaa ngir naan: ab bàngu 2 cm, ci biir ak ci biti",
+      "proposedFix": "Wetu ndaa ngir naan: ab rëddu 2 cm, ci biir ak ci biti",
+      "rationale": "'bàngu' is a nonstandard loanword for 'band' (could be confused with 'bàng' = bank/bench); 'rëddu 2 cm' or 'bàndu 2 cm' is clearer."
+    },
+    {
+      "id": "i18n-json:guides:food.category.rimArticle#94",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The rim of a piece for drinking from: a 20 mm band outside the top edge, per piece",
+      "backTranslation": "Drinking vessel rim: a 20 mm band [lit. 'bàngu'] on the outside of the top edge, per vessel",
+      "translated": "Wetu ndaa ngir naan: ab bàngu 20 mm ci biti wetu kow bi, ci ndaa bu nekk",
+      "proposedFix": "Wetu ndaa ngir naan: ab rëddu 20 mm ci biti wetu kow bi, ci ndaa bu nekk",
+      "rationale": "Same nonstandard loanword 'bàngu' for 'band'."
+    },
+    {
+      "id": "i18n-json:guides:food.atMost#150",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A piece passes if it releases no more than the limit: the law says “at most”.",
+      "backTranslation": "A piece passes if it does not release more than the limit: the law says “at most” [lit. opaque glossary phrase 'ci biir gën jëgg'].",
+      "translated": "Ab këf day jàll su génneewul lu ëpp dig bi: sàrt bi dafay wax “ci biir gën jëgg”.",
+      "proposedFix": "Ab këf day jàll su génneewul lu ëpp dig bi: sàrt bi dafay wax “ci lu gëna bari”.",
+      "rationale": "The first clause ('su génneewul lu ëpp dig bi') preserves the exact <= boundary, but the quoted glossary phrase 'ci biir gën jëgg' is opaque in everyday Wolof."
+    },
+    {
+      "id": "i18n-json:recipe:checks.zincChrome#197",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Zinc turns chrome greens brown and spoils chrome-tin pinks; Mason says no zinc with these stains. Leave the zinc out, or use a stain made for zinc glazes.",
+      "backTranslation": "Zinc turns chrome green brown and ruins chrome-tin red; Mason says no zinc [lit. 'amul senk' = there is no zinc / without zinc] with these ceramic stains. Remove the zinc, or use a stain made for glazes with zinc.",
+      "translated": "Senk dafay soppi wertu korom maroŋ te yàq xonq bu korom-etañ; Mason dafay wax ne amul senk ak pigman seramik yii. Génne senk bi, walla jëfandikool pigman bu ñu defar ngir emay yi am senk.",
+      "proposedFix": "Senk dafay soppi wertu korom maroŋ te yàq xonq bu korom-etañ; Mason dafay wax ne bul jëfandikoo senk ak pigman seramik yii. Génne senk bi, walla jëfandikool pigman bu ñu defar ngir emay yi am senk.",
+      "rationale": "'Mason dafay wax ne amul senk' reads literally as 'Mason says there is no zinc' rather than 'Mason says not to use zinc'; the immediately following imperative ('Génne senk bi') makes the instruction clear."
+    },
+    {
+      "id": "i18n-json:recipe:checks.manyMaterials#230",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "This recipe has {count, plural, one {# base material} other {# base materials}}. Most published glazes have 4 to 6, and fewer than 1 in 25 have 8 or more; each one is another material to buy, store and weigh.",
+      "backTranslation": "This recipe has {count, plural, other {# base materials}}. Most published glazes have 4 to 6, and fewer than 1 in 25 [< 1 in 25] have 8 or more [>= 8]; each one [lit. human 'kenn ku nekk'] is another material to buy, store, and weigh.",
+      "translated": "Rëset bii am na {count, plural, other {# jumtukaayi baas}}. Li ci ëpp ci emay yi ñu siiwal am nañu 4 ba 6, te lu yees 1 ci 25 dañuy am 8 walla lu ko ëpp; kenn ku nekk beneen jumtukaay la ngir jënd, denc ak peese.",
+      "proposedFix": "Rëset bii am na {count, plural, other {# jumtukaayi baas}}. Li ci ëpp ci emay yi ñu siiwal am nañu 4 ba 6, te lu yees 1 ci 25 dañuy am 8 walla lu ko ëpp; benn bu nekk beneen jumtukaay la ngir jënd, denc ak peese.",
+      "rationale": "Uses the human pronoun 'kenn ku nekk' ('each person') for inanimate glaze materials instead of 'benn bu nekk' ('each one')."
+    },
+    {
+      "id": "i18n-json:recipe:limits.bothBands#270",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The recipe's firing spans {bands}, so each is checked, side by side: a glaze rarely behaves the same at both ends.",
+      "backTranslation": "The firing in the recipe spans {bands}, so each [lit. human 'kenn ku nekk'] is checked, side by side: a glaze tends to behave differently at the two ends.",
+      "translated": "Lakk gi ci rëset bi dafay dab {bands}, kon kenn ku nekk seetu na, wet ci wet: emay dafay faral di doxee beneen anam ci ñaari mujj yi.",
+      "proposedFix": "Lakk gi ci rëset bi dafay dab {bands}, kon benn bu nekk seetu na, wet ci wet: emay dafay faral di doxee beneen anam ci ñaari mujj yi.",
+      "rationale": "Same human pronoun 'kenn ku nekk' used for inanimate firing bands instead of 'benn bu nekk'."
+    },
+    {
+      "id": "i18n-json:regions:dust-masks-in-japan-pass-a-1yvkm6r#503",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Dust masks in Japan pass a national test (国家検定). DS masks are disposable and RS masks take replaceable filters; class 2 filters at least 95.0% of the test particles, class 3 at least 99.9%.",
+      "backTranslation": "Dust masks in Japan pass a national test (国家検定). DS masks are disposable [lit. active 'dañuy sànni' = they throw away] and RS masks take replaceable filters; class 2 filters at least 95.0% of test particles, class 3 at least 99.9%.",
+      "translated": "Maski pënd yi ci Sapoŋ dañuy jàll ab nattu réew (国家検定). Maski DS dañuy sànni te maski RS dañuy jël filtar yu ñu mëna soppi; kalaas 2 dafay filtar bu néewul 95,0% ci pàcci nattu yi, kalaas 3 bu néewul 99,9%.",
+      "proposedFix": "Maski pënd yi ci Sapoŋ dañuy jàll ab nattu réew (国家検定). Maski DS dañu leen di sànni te maski RS dañuy jël filtar yu ñu mëna soppi; kalaas 2 dafay filtar bu néewul 95,0% ci pàcci nattu yi, kalaas 3 bu néewul 99,9%.",
+      "rationale": "Active 'Maski DS dañuy sànni' literally says 'DS masks throw away' instead of passive 'dañu leen di sànni' ('are disposable / thrown away')."
+    },
+    {
+      "id": "i18n-json:regions:dust-masks-for-work-in-korea-s8e7ic#507",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Dust masks for work in Korea (방진마스크) carry the KOSHA safety certification mark (안전인증). A 1급 filtering-facepiece mask filters at least 94.0% of the test particles, a 특급 one at least 99.0%. KF94 masks are health masks approved by the Ministry of Food and Drug Safety, not certified dust masks for work.",
+      "backTranslation": "Dust masks for work in Korea (방진마스크) carry the KOSHA safety certification mark (안전인증). A 1급 mask filters at least 94.0% of test particles, a 특급 at least 99.0%. KF94 masks are health masks approved by the Ministry of Food and Drug [Safety], not certified dust masks for work.",
+      "translated": "Maski pënd ngir liggéey ci Kore (방진마스크) dañuy yor màndargam wóoral karange KOSHA (안전인증). Mask bu 1급 dafay filtar bu néewul 94,0% ci pàcci nattu yi, bu 특급 bu néewul 99,0%. Maski KF94 maski wér-gu-yaram lañu yu Ministeru Lekk ak Garab nangu, duñu maski pënd yu wóor ngir liggéey.",
+      "proposedFix": "Maski pënd ngir liggéey ci Kore (방진마스크) dañuy yor màndargam wóoral karange KOSHA (안전인증). Mask bu 1급 dafay filtar bu néewul 94,0% ci pàcci nattu yi, bu 특급 bu néewul 99,0%. Maski KF94 maski wér-gu-yaram lañu yu Ministry of Food and Drug Safety nangu, duñu maski pënd yu wóor ngir liggéey.",
+      "rationale": "'Ministeru Lekk ak Garab' omits 'Safety' from the official agency name 'Ministry of Food and Drug Safety'."
+    },
+    {
+      "id": "i18n-json:regions:the-same-piece-is-tested-three-17q3ghz#534",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The same piece is tested three times, each time for 24 hours in fresh 4% acetic acid, and the third result is held to the limit. Ware already on the market has until 30 June 2027 to comply.",
+      "backTranslation": "The same piece is tested three times, each time for 24 hours in fresh 4% acetic acid, and the third reading is judged against the limit. Articles already on the market have until 30 June 2027 to comply.",
+      "translated": "Benn këf bi dañu koy nattu ñetti yoon, yoon bu nekk diirub 24 waxtu ci asid asetik 4% bu bees, te njàngat mu ñetteel bi lañuy jàpp ci dig bi. Këf yi nekk ci marse bi ba noppi am nañu ba 30 Suweŋ 2027 ngir méngoo.",
+      "proposedFix": "Benn këf bi dañu koy nattu ñetti yoon, yoon bu nekk diirub 24 waxtu ci asid asetik 4% bu bees, te njureef mu ñetteel bi lañuy jàpp ci dig bi. Këf yi nekk ci marse bi ba noppi am nañu ba 30 Suweŋ 2027 ngir méngoo.",
+      "rationale": "'njàngat' means 'lesson/reading/critique' rather than test 'result' ('njureef'); meaning remains clear in context."
+    },
+    {
+      "id": "i18n-json:regions:a-piece-no-more-than-50-125nbr0#539",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A piece no more than 50% over a limit still passes if at least three more pieces of the same shape, size, decoration and glaze, tested the same way, are within the limit on average and none of them is more than 50% over it.",
+      "backTranslation": "A piece that does not exceed the limit by more than 50% still passes if at least three other pieces of the same shape/appearance, size, decoration, and glaze, tested at the same time, are within the limit on average and none of them exceeds it by more than 50%.",
+      "translated": "Ab këf bu weesuwul dig bi lu ëpp 50% day jàll ba tey su bu néewul ñetti yeneen këf yu am benn melo, rëyaay, rafetal ak emay, yu ñu nattu ci benn yoon, nekkee ci biir dig bi ci yemoo te benn ci ñoom weesuwul ko lu ëpp 50%.",
+      "proposedFix": "Ab këf bu weesuwul dig bi lu ëpp 50% day jàll ba tey su bu néewul ñetti yeneen këf yu am benn form, rëyaay, rafetal ak emay, yu ñu nattu ci benn anam bi, nekkee ci biir dig bi ci yemoo te benn ci ñoom weesuwul ko lu ëpp 50%.",
+      "rationale": "'yu ñu nattu ci benn yoon' reads 'tested at once / at the same time' rather than 'tested the same way' ('ci benn anam bi'), and 'benn melo' is broader ('same appearance/color') than 'same shape' ('benn form')."
+    },
+    {
+      "id": "i18n-json:records:respirable-crystalline-silica-including-some-cristobalite-x5qx7w#361",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Respirable crystalline silica, including some cristobalite; use a suitable respirator.",
+      "backTranslation": "Respirable crystalline silica [lit. crystalline silica that can enter the lungs], including some cristobalite; use a proper respirator [masku noyyi].",
+      "translated": "Silis bu kiristaal bu mëna dugg ci xëtër yi, bolle tuuti kiristobalit; jëfandikool masku noyyi bu jekk.",
+      "proposedFix": "Silis bu kiristaal bu mëna dugg ci xëtër yi, boole tuuti kiristobalit; jëfandikool masku noyyi bu jekk.",
+      "rationale": "Spelling typo 'bolle' instead of standard Wolof 'boole' ('including')."
+    },
+    {
+      "id": "i18n-json:records:the-plain-kaolin-that-bodmer-ton-hgczzf#377",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The plain ''Kaolin'' that Bodmer Ton, a large Swiss pottery supplier, sells alongside its English china clay. It is coarser and less plastic than Cornish china clay (only 19% finer than 2 microns) and has more silica and potash (2.9% K2O), so it adds a little flux. Used to bring alumina and silica into glazes and for white engobes.",
+      "backTranslation": "The white [lit. weex = white, not plain] “Kaolin” that Bodmer Ton, a major supplier in Switzerland, sells alongside its English kaolin. It is coarser and less plastic than Cornwall kaolin (only 19% is finer than 2 microns) and has more silica and potash (2.9% K2O), so it adds a little flux. Used to supply alumina and silica in glazes and for white engobes.",
+      "translated": "“Kaolin” bu weex bi Bodmer Ton, ab jaaykat bu mag ci Suwis, di jaay ci wetu kewu Àngalteeram. Dafa gëna rëy te yees mëna dëpp kewu Cornwall (19% rekk moo gëna sew 2 mikoroŋ) te am na silis ak potas bu ëpp (2,9% K2O), kon dafay yokk tuuti flux. Jëfandikoowu na ngir indi alimin ak silis ci emay yi ak ngir engob yu weex.",
+      "proposedFix": "“Kaolin” bu ñu xam bi Bodmer Ton, ab jaaykat bu mag ci Suwis, di jaay ci wetu kewu Àngalteeram. Dafa gëna rëy te yees mëna dëpp kewu Cornwall (19% rekk moo gëna sew 2 mikoroŋ) te am na silis ak potas bu ëpp (2,9% K2O), kon dafay yokk tuuti flux. Jëfandikoowu na ngir indi alimin ak silis ci emay yi ak ngir engob yu weex.",
+      "rationale": "Translates 'plain \"Kaolin\"' as '“Kaolin” bu weex bi' ('white \"Kaolin\"'); non-safety product descriptor."
+    },
+    {
+      "id": "i18n-json:records:lead-free-calcium-borosilicate-frit-ferro-1c8l6rb#420",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Lead-free calcium borosilicate frit, Ferro Australia''s version of US Frit 3124 but with less alumina. It is a common base for earthenware glazes, including clear glazes over underglaze, at 1040-1100°C (Walker; expansion 74 x10^-7). Australian and NZ suppliers now sell US Ferro 3124 as its replacement; 3124 has more alumina, so a recipe written for 4124 may need a little less kaolin.",
+      "backTranslation": "Lead-free calcium borosilicate frit, Ferro Australia's version of US Frit 3124 but with less alumina. It is a standard base for earthenware glazes, including clear glazes over underglaze, at 1040–1100°C (Walker; expansion 74 x10^-7). Australian and NZ suppliers now sell US Ferro 3124 as its substitute; 3124 has more alumina, so a recipe written for 4124 may need slightly less kaolin.",
+      "translated": "Frit bu borosilikat bu kalsiyòm bu amul plon, sumbu Ferro Australia bu US Frit 3124 waaye ak alimin bu yees. Ab baas bu ñu xam la ngir emayi ban bu tàngoor bu suufe, bolle emay yu leer ci kow suuf-emay, ci 1040–1100°C (Walker; yaatuwaay 74 x10^-7). Jaaykati Ostrali ak NZ yi dañuy jaay léegi US Ferro 3124 ni wuutuam; 3124 dafa am alimin bu ëpp, kon ab rëset bu ñu bind ngir 4124 mën na soxla kew bu yees tuuti.",
+      "proposedFix": "Frit bu borosilikat bu kalsiyòm bu amul plon, sumbu Ferro Australia bu US Frit 3124 waaye ak alimin bu yees. Ab baas bu ñu xam la ngir emayi ban bu tàngoor bu suufe, boole emay yu leer ci kow suuf-emay, ci 1040–1100°C (Walker; yaatuwaay 74 x10^-7). Jaaykati Ostrali ak NZ yi dañuy jaay léegi US Ferro 3124 ni wuutuam; 3124 dafa am alimin bu ëpp, kon ab rëset bu ñu bind ngir 4124 mën na soxla kew bu yees tuuti.",
+      "rationale": "Spelling typo 'bolle' instead of standard Wolof 'boole' ('including')."
+    },
+    {
+      "id": "i18n-json:records:bentonite-sold-by-carl-ja-ger-lwhw4v#491",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Bentonite sold by Carl Jäger (Germany) and Bodmer Ton (Switzerland), and with the same analysis by Silica Nordic (Denmark): a swelling montmorillonite clay used at 0.5-2% (up to 3%) to keep glazes in suspension and to harden the raw glaze coat. It is much richer in lime (6% CaO) and lower in silica than American sodium bentonite (Volclay), so use this record when a European recipe calls for ''Bentonit''.",
+      "backTranslation": "Bentonite sold by Carl Jäger (Germany) and Bodmer Ton (Switzerland), and [typo: 'ak ak'] with the same analysis by Silica Nordic (Denmark): a swelling montmorillonite clay used at 0.5–2% (up to 3%) to suspend glazes in water and to harden the raw glaze coat. It is much higher in calcium (6% CaO) and lower in silica than American sodium bentonite (Volclay), so use this record whenever a European recipe calls for “Bentonit”.",
+      "translated": "Bentonit bi Carl Jäger (Almaañ) ak Bodmer Ton (Suwis) di jaay, ak ak benn xooltu bi Silica Nordic (Danemark): ab ban bu moŋmoriyolonit buy fiiwi bi ñuy jëfandikoo ci 0,5–2% (ba 3%) ngir téye emay yi ci ndox mi ak ngir dëgërël kussu emay bu bees bi. Dafa bare kalsiyòm bu bari (6% CaO) te suufe silis ci bentonitu sodiyòm bu Amerig (Volclay), kon jëfandikool karmat bii saa yu rësetu Orob laajee “Bentonit”.",
+      "proposedFix": "Bentonit bi Carl Jäger (Almaañ) ak Bodmer Ton (Suwis) di jaay, te ak benn xooltu bi Silica Nordic (Danemark): ab ban bu moŋmoriyolonit buy fiiwi bi ñuy jëfandikoo ci 0,5–2% (ba 3%) ngir téye emay yi ci ndox mi ak ngir dëgërël kussu emay bu bees bi. Dafa bare kalsiyòm bu bari (6% CaO) te suufe silis ci bentonitu sodiyòm bu Amerig (Volclay), kon jëfandikool karmat bii saa yu rësetu Orob laajee “Bentonit”.",
+      "rationale": "Duplicated conjunction 'ak ak' ('and with') can be smoothed to 'te ak'."
+    },
+    {
+      "id": "i18n-json:safety:emergency-medical-services-of-the-ministry-ijslf2#743",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Emergency Medical Services of the Ministry of Health and Wellness: 24 hours, every day including public holidays.",
+      "backTranslation": "Emergency medical services of the Ministry of Health: 24 hours, every day including [typo 'bolle' for 'boole'] public holidays.",
+      "translated": "Serwiisi faj gu gaaw yu Ministeru Wér-gu-yaram: 24 waxtu, bés bu nekk bolle bési bésu réew.",
+      "proposedFix": "Serwiisi faj gu gaaw yu Ministry of Health and Wellness: 24 waxtu, bés bu nekk boole bési noflay yu réew.",
+      "rationale": "Spelling typo 'bolle' instead of 'boole' ('including') and omits 'and Wellness' from the ministry title."
+    },
+    {
+      "id": "i18n-json:safety:fire-and-disaster-risk-management-commission-gfp3s4#776",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "Fire and Disaster Risk Management Commission 24/7 toll-free line.",
+      "backTranslation": "Free 24/7 line of the Commission de Gestion des Risques de Catastrophe et d’Incendie [French name kept].",
+      "translated": "Rëddu 24/7 bu amul fay bu Commission de Gestion des Risques de Catastrophe et d’Incendie.",
+      "proposedFix": "Rëddu 24/7 bu amul fay bu Fire and Disaster Risk Management Commission.",
+      "rationale": "Translates the Ethiopian agency's official English name into French instead of keeping the official spelling per wo.md."
+    },
+    {
+      "id": "guide:home-safety:lead-and-children#821",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "> [!NOTE]\n> So 3.5 µg/dL is a flag for follow-up, not a safe limit. A result below it does not mean lead did no harm. A result at or above it means finding where the lead is coming from; the CDC's guidance is to confirm a finger-prick result with a sample from a vein. Doctors outside the US use their own guidance, and yours will explain what a result means.",
+      "backTranslation": "> [!NOTE]\n> So 3.5 µg/dL is a follow-up marker, not a safe limit. A reading [njàngat] below it does not mean lead caused no harm. A reading at or above it means finding where the lead is coming from; CDC guidance is to confirm a finger-prick reading with a sample from a vein [lit. sidit = vein/nerve/muscle]. Doctors outside the US use their own guidelines, and yours will explain what a reading means.",
+      "translated": "> [!NOTE]\n> Kon 3,5 µg/dL ab màndargay topp la, du dig bu wóor. Njàngat bu nekk ci suufam tekkiwul ne plon gaañul dara. Njàngat bu tollu ci moom walla ci kowam tekki na gis fu plon bi di jógee; tërëliinu CDC mooy wóoral njàngatu pàkku baaraam ak ab misaal jóge ci sidit. Doktoor yi ci biti US dañuy jëfandikoo seen tërëliin bopp, te sa bos dina leerale la li ab njàngat di tekki.",
+      "proposedFix": "> [!NOTE]\n> Kon 3,5 µg/dL ab màndargay topp la, du dig bu wóor. Njureef bu nekk ci suufam tekkiwul ne plon gaañul dara. Njureef bu tollu ci moom walla ci kowam tekki na gis fu plon bi di jógee; tërëliinu CDC mooy wóoral njureefu pàkku baaraam ak ab misaal jóge ci sidit. Doktoor yi ci biti US dañuy jëfandikoo seen tërëliin bopp, te sa bos dina leerale la li ab njureef di tekki.",
+      "rationale": "'njàngat' means 'lesson/reading/study', whereas 'njureef' is clearer for a blood-test 'result'."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "### Be there when the firing ends",
+      "backTranslation": "### Be there when the firing ends",
+      "translated": "### Neek fa saa yu lakk gi di jeex",
+      "proposedFix": "### Nekk fa saa yu lakk gi di jeex",
+      "rationale": "Spelling typo 'Neek' instead of standard Wolof 'Nekk' ('be/stay')."
+    },
+    {
+      "id": "guide:safe-mixing:habits#828",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "- **Keep lids on** whenever a container is not in use, including between the scale and the bucket.",
+      "backTranslation": "- **Keep lids on** whenever a container is not in use, including between the scale and the bucket.",
+      "translated": "- **Téye tëj yi ci kow** saa yu këf jëfandikoowul, bolle ci diggante balans bi ak siyo bi.",
+      "proposedFix": "- **Téye tëj yi ci kow** saa yu këf jëfandikoowul, boole ci diggante balans bi ak siyo bi.",
+      "rationale": "Spelling typo 'bolle' instead of standard Wolof 'boole' ('including')."
+    },
+    {
+      "id": "guide:safe-mixing:respirators#829",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "- **If you keep a beard,** a loose-fitting **powered respirator** (PAPR: a hood or helmet with a fan that supplies filtered air) needs no face seal.",
+      "backTranslation": "- **If you keep a beard,** a **powered respirator** (PAPR: helmet or hood [lit. kaask walla kask] with a fan supplying filtered air) needs no face seal.",
+      "translated": "- **Soo téyee sikkim,** **masku noyyi bu am motëer** (PAPR: kaask walla kask bu am ventilatóor buy joxe ngelaw bu filtaru) soxlawul benn tëju kanam.",
+      "proposedFix": "- **Soo téyee sikkim,** **masku noyyi bu am motëer** (PAPR: kàpison walla kask bu am ventilatóor buy joxe ngelaw bu filtaru) soxlawul benn tëju kanam.",
+      "rationale": "'kaask walla kask' repeats two spelling variants of 'helmet' instead of distinguishing 'hood or helmet' ('kàpison walla kask')."
+    },
+    {
+      "id": "mail:mail:MFA_CLEAR_NOTICE.text#886",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone asked for two-step sign-in to be turned off on the Glazecalc account {account}, because every authenticator app, passkey and recovery code for it was lost.\n\nTwo-step sign-in will be turned off on {date} unless you write to privacy@glazecalcapp.com before then. After that, the account can be signed in to with its password alone.\n\nIf this was you, there is nothing else to do. If not, write to privacy@glazecalcapp.com now, and reset your password right away at {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone asked to turn off two-step sign-in on the Glazecalc account {account}, because every authenticator app, passkey, and recovery code for it is lost.\n\nTwo-step sign-in will turn off on {date} unless [lit. 'ba mu des'] you write to privacy@glazecalcapp.com before then. After that, the account can be signed into with its password only.\n\nIf this was you, there is nothing else to do. If this was not you, write to privacy@glazecalcapp.com now, and change your password immediately at {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Kenn laaj na ngir ñu fay dugg ci ñaari jéego ci kontu Glazecalc bi {account}, ndax aplikasioŋu wóoral bu nekk, caabi jàll ak koodu delloo ngir moom réer na.\n\nDugg ci ñaari jéego dina fay ci {date} ba mu des nga bind ci privacy@glazecalcapp.com bala booba. Ginnaaw loolu, kont bi mën na duggu ak baatu jàllam doŋŋ.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, bindal ci privacy@glazecalcapp.com léegi, te soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Kenn laaj na ngir ñu fay dugg ci ñaari jéego ci kontu Glazecalc bi {account}, ndax aplikasioŋu wóoral bu nekk, caabi jàll ak koodu delloo ngir moom réer na.\n\nDugg ci ñaari jéego dina fay ci {date} su fekkee binduloo ci privacy@glazecalcapp.com bala booba. Ginnaaw loolu, kont bi mën na duggu ak baatu jàllam doŋŋ.\n\nSoo doon yaw, amul dara leneen ngir def. Soo doonul yaw, bindal ci privacy@glazecalcapp.com léegi, te soppi sa baatu jàll ci saa si ci {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'ba mu des nga bind...' ('except you write...') conveys the conditional meaning, though 'su fekkee binduloo...' ('if you do not write...') is more idiomatic Wolof for 'unless'."
+    }
+  ]
+}

@@ -416,7 +416,7 @@
     "chrome": "Bofubedu, lamunu kapa bosehla ho tswa ho chrome bo tswa ho loto (Pb); ntle le yona chrome e fetoha botala. Sebedisa stain e etseditsweng cone ya hao bakeng sa mebala eo.",
     "copper": "Koporo e fetoha boputswa ho feta, ho ya ho turquoise, ntle le loto (Pb).",
     "manganese": "Manganese e fetoha plum kapa violet ho e-na le sootho.",
-    "iron": "Honey glaze ya tshepe e futhumala hanyenyane ntle le loto (Pb), mme e ka fetoha olive."
+    "iron": "Honey glaze ya tshepe e ba le mmala o sa futhumaleng haholo ntle le loto (Pb), mme e ka fetoha olive."
   },
   "checks": {
     "boronLowFire": "Ena e na le boron e ngata ({boron}) ho feta bongata ba di-glaze tsa cone 06-04.",
@@ -451,7 +451,7 @@
     "magnesiaTends": "E na le mokgwa wa ho etsa hore glaze e tie haholwanyane, e be matte le opaque haholwanyane, mme e ka etsa hore e etse crawling.",
     "magnesiaNote": "E fokotsa dipinki tsa chrome-tin, leha e thusa kgahlanong le crazing.",
     "zincChrome": "Zinc e fetola botala ba chrome bo be sootho mme e senya dipinki tsa chrome-tin; Mason e re ha ho zinc le di-stain tsena. Siya zinc ka ntle, kapa o sebedise stain e entsweng bakeng sa di-glaze tsa zinc.",
-    "zincIron": "Zinc e ka silafatsa mebala ya tshepe. Bakeng sa mahe a dinotshi a sootho le a amber a hlwekileng, leka mofuta o se nang zinc.",
+    "zincIron": "Zinc e ka silafatsa mebala ya tshepe. Bakeng sa mebala e hlwekileng ya amber le ya sootho ba dinotshi, leka mofuta o se nang zinc.",
     "zincCopper": "Zinc e sutisa mmala wa koporo, hangata ho ba boputswa kapa ho kganya ho e-na le botala. Leka pele o itshetleha ho yona.",
     "zincLowFire": "Ka tlase ho hoo e ka bang cone 03, zinc ({zinc}) e etsa ho qhibidiha ho honyenyane. E ka etsa crawling kapa pinholing mme ya fana ka bokahodimo ba matte kapa ba kristale; calcined zinc e etsa crawling e nyenyane.",
     "barium": "Ena e na le barium oxide (BaO) {barium} ka hara unity formula. Barium e na le tjhefo, mme e ka qhibidiha ho tswa dipitseng tse tjhesitsweng ho ya dijong le dinong, haholo-holo ho tswa ho glaze ya matte kapa e sa tjheswang ho lekana.",
@@ -476,8 +476,8 @@
     "lowExpansionFrit": "Di-frit tsa ho hola ho tlase ke diphekolo tsa crazing, tse sebediswang ho hoo e ka bang 5-10%. Jwaloka frit ya sehlooho glaze e ka nna ya se qhibidihe ka botlalo ho cone 06-02 mme e ka shebahala e fifetse; moo e qhibidihang, e ka etsa shivering, ya lahla dikgetjhana tse bohale melomong.",
     "alkaliFrit": "High-alkaline frit e le flux ya sehlooho e fana ka mmala o kganyang empa e fana ka glaze e bonolo, e phallang e petsohang (craze) hoo e ka bang letsopeng lefe kapa lefe: e ntle bakeng sa crackle le raku, eseng bakeng sa dibaka tsa dijo.",
     "expansionRises": "Ho hola ha yona ho badilweng ho nyoloha ho tloha ho {was} ho isa ho {now}.",
-    "expansionRisesProbably": "Haeba glaze ya kgale e ne e sa tswa tshwanela letsopa la hao, ena mohlomong e tla petsoha (craze), ka nako e nngwe dibeke hamorao.",
-    "expansionRisesMay": "Haeba glaze ya kgale e ne e sa tswa tshwanela letsopa la hao, ena e ka petsoha (craze), ka nako e nngwe dibeke hamorao.",
+    "expansionRisesProbably": "Haeba glaze ya kgale e ne e tshwanelana le letsopa la hao feela ka moedi, ena mohlomong e tla petsoha (craze), ka nako e nngwe dibeke hamorao.",
+    "expansionRisesMay": "Haeba glaze ya kgale e ne e tshwanelana le letsopa la hao feela ka moedi, ena e ka petsoha (craze), ka nako e nngwe dibeke hamorao.",
     "expansionRisesFix": "Crazing e fokodisa dipitsa mme ha e eletshwe dibakeng tsa dijo. Ho fapanyetsana soda le potash tse ding bakeng sa di-flux tsa ho hola ho tlase (boron, lithium, magnesium kapa calcium) ho theola ho hola ha motjhesong; ho eketsa silica ka nako e nngwe ho a sisinywa, empa mehlodi ha e dumellane.",
     "expansionFalls": "Ho hola ha yona ho badilweng ho theoha ho tloha ho {was} ho isa ho {now}. Ho tlase hanyenyane hangata ho hanela crazing betere.",
     "expansionFallsProbably": "Ho tlase haholo mohlomong ho tla etsa shivering, ka dikgetjhana tse bohale ho tswa melomong le mathokong.",

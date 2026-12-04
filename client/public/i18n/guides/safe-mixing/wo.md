@@ -1,6 +1,6 @@
 ---
 title: Jaxase bu wóor ak génnekaayu ngelaw
-lead: Naka lañuy gënnee pëndu emay ci sa xëtër yi ak saxaaru fuur ci sa kër: jikko yi, jumtukaay yi ak mbir yi gëna am solo.
+lead: Naka lañuy téye pëndu emay ci biti sa xëtër yi ak saxaaru fuur ci biti sa kër: jikko yi, jumtukaay yi ak mbir yi gëna am solo.
 ---
 
 ## Njàqare gu njëkk gi: pënd {#the-main-hazard}
@@ -11,17 +11,17 @@ Noyyi ko ci diirub jamono, mën na sabab **silikosis**, ab feebaru xëtër bi HS
 
 Silis du soppiku saxaar ci biir fuur bi, te emay bu tooy du njàqare noyyi ba mu des ñu wis ko: ndoxu wis bi dafay yor silis te day wow nekk pënd (xoolal Wis, ci suuf). Jamono yi ñu war a wattu ñoo di bi jumtukaay bi wowee: ubbi saaku yi, peese, jaxase poodar ci biir ndox, ak setal tàq-tàq yi, wis bu réer ak labu bi saa ñu wowaatee nekk pënd.
 
-### Diggi njàqare
+### Diggi eksposisiyoŋ
 
-Sàrti bérabi liggéey dañuy tëral **diggu njàqare**: silis bi gëna bari bi liggéeykat mëna noyyi, yemoo ci bés bu 8 waxtu, ci miligaraam (mg) walla mikorogaraam (µg, junniyelu benn miligaraam) ci meeter kub bu ngelaw bu nekk.
+Sàrti bérabi liggéey dañuy tëral **diggu eksposisiyoŋ**: silis bi gëna bari bi liggéeykat mëna noyyi, yemoo ci bés bu 8 waxtu, ci miligaraam (mg) walla mikorogaraam (µg, junniyelu benn miligaraam) ci meeter kub bu ngelaw bu nekk.
 
 Table: Diggi bérabu liggéey ngir silis bu kiristaal bu mëna dugg ci xëtër yi (yemoo 8 waxtu)
-Label: Diggi njàqare silis
+Label: Diggi eksposisiyoŋ silis
 
 | Diiwaan          |                   Dig | Karmat                                                                              |
 | ---------------- | --------------------: | ----------------------------------------------------------------------------------- |
 | États-Unis       | 0,05 mg/m³ (50 µg/m³) | Diggu OSHA. Njiiti liggéey yi war nañu tàmbali jëf ci 25 µg/m³, “dayoo jëf” bi.     |
-| Royaume-Uni      |             0,1 mg/m³ | Njàqare bi war na des it “ci suuf ni mu mënee ci yoon”.                             |
+| Royaume-Uni      |             0,1 mg/m³ | Eksposisiyoŋ bi war na des it “ci suuf ni mu mënee ci yoon”.                        |
 | Union Européenne |             0,1 mg/m³ | Dig bu war a topp (Directive 2017/2398). Yenn réew yi bokk ci dañuy tëral yu suufe. |
 | Ostrali          |            0,05 mg/m³ | Dale Sulet 2020. Ci Suweŋ 2026, li ci ëpp ci ministar yi jàppuwuñu wàññi ba 0,025.  |
 | Nuwel Selànd     |           0,025 mg/m³ | Dale 2023. Estandari WorkSafe ay tërëliin lañu, duñu dig yu sàrt tëj.               |
@@ -84,9 +84,9 @@ Kalaas bu kawe bi dafay filtar wàll bu gëna rëy ci pàcc yu sew yi. Fu ñu j�
 
 ### Jekku ak tëj
 
-Mask buy génne dafay may pënd dugg ci wetam yi, ban kalaas mu nekk. HSE dafay artu ne sikkim ak làkk-làkk “dañuy tax mu jafe am tëj bu baax”.
+Mask buy génne dafay may pënd dugg ci wetam yi, ban kalaas mu nekk. HSE dafay artu ne sikkim ak làkk-làkk “dañuy tax mu mëneesul am tëj bu baax”.
 
-- **Wàttul tuuti bala ngay liggéey.** Tërëliin yi dañuy wuute ci naata la “wàttu bu set” war a yeesee. Ab defarkatu UK, di tudd HSE, dafay wax wàttu ci biir 8 waxtu bala ngay tàmbali liggéey. Estandaru nattu-jekku bu Ostrali ak Nuwel Selànd dafay laaj wàttu bala nattu-jekku, “ci lu gën ci biir 12 waxtu”. Wàttu tuuti bala ngay liggéey dafay méngoo ak ñaar yépp.
+- **Wàttul tuuti bala ngay liggéey.** Tërëliin yi dañuy wuute ci ñaata la “wàttu bu set” war a yeesee. Ab defarkatu UK, di tudd HSE, dafay wax wàttu ci biir 8 waxtu bala ngay tàmbali liggéey. Estandaru nattu-jekku bu Ostrali ak Nuwel Selànd dafay laaj wàttu bala nattu-jekku, “ci lu gën ci biir 12 waxtu”. Wàttu tuuti bala ngay liggéey dafay méngoo ak ñaar yépp.
 - **Soo téyee sikkim,** **masku noyyi bu am motëer** (PAPR: kaask walla kask bu am ventilatóor buy joxe ngelaw bu filtaru) soxlawul benn tëju kanam.
 - **Jël rëyaay bu jub.** Jekku bu baaxul ab sabab bu mag bu génne la. Bérabi liggéey yi dañuy jëfandikoo **nattu-jekku**, ab seet ne mask boobu dafay tëj ci kanam boobu. Ci kër, nu ngi xalaat topp ndigali defarkat bi ngir seet tëj gi saa yu nga ko solee.
 
@@ -116,7 +116,7 @@ Pënd bi toog ci suuf si, taabal yi ak yére yi dafay dellu ci ngelaw bi saa yu 
 ### Setal ci tooy
 
 - **Mop te fomp ak ndox.** Daara bu Mag bu Utah dafay digal mop suuf yi ak kowi liggéey yi bés bu nekk, te HSE dafay laaj bérabi liggéey yi ñu raxas ci mujju bés bu nekk. Ci kër, nu ngi xalaat fomp ak mop ginnaaw jataay bu jaxase bu nekk.
-- **Bul bale ci wow, boros ci wow walla jëfandikoo ngelaw bu ñu dëkkoor mukk.** OSHA dafay tere yii fu ñuy yokk njàqare, te HSE dafay wax ne bul boros walla fëgg pënd ci der walla yére mukk.
+- **Bul bale ci wow, boros ci wow walla jëfandikoo ngelaw bu ñu dëkkoor mukk.** OSHA dafay tere yii fu ñuy yokk eksposisiyoŋ, te HSE dafay wax ne bul boros walla fëgg pënd ci der walla yére mukk.
 - **Aspiratöer rekk ak masin bu ñu defar ngir pënd bu sew bu am njàqare:** **HEPA** ci US (filtar buy jàpp bu néewul 99,97% ci pàcc yu 0,3 µm ci yaatuwaay), walla bu néewul **pënd Kalaas M** ci UK ak EU. Feneen, seetal dayoo bu yam ak moom. Aspiratöer yu ñu xam yu bitiik ak yu kër dañu leen di nattul noonu, te dunu leen jëfandikoo, ndax pënd bu sew mën na jàll génn ci génnekaay bi. Solal sa masku noyyi ngir setal benn.
 
 ### Yére, lekk ak loxo
@@ -142,11 +142,11 @@ Benn fu mu jóge joxewul limi dawu ngelaw ngir ab kapòtu mbëggéel. Te amul ka
 
 ### Wis
 
-HSE dafay artu ne wis “mën na defar xët bu am RCS” (silis bu kiristaal bu mëna dugg ci xëtër yi), te “xëti emay dañuy wow ci lu gaaw te soppiku pënd”. Fu mu jóge bu nekk bu nu gis dafay wax wis ci biir kabiin bu am génnekaayu ngelaw doŋŋ.
+HSE dafay artu ne wis “mën na defar layu wis (ndoxu wis bu sew) bu am RCS” (silis bu kiristaal bu mëna dugg ci xëtër yi), te “layi wisu emay dañuy wow ci lu gaaw te soppiku pënd”. Fu mu jóge bu nekk bu nu gis dafay wax wis ci biir kabiin bu am génnekaayu ngelaw doŋŋ.
 
 - HSE dafa bëgg bérab bu am xëccu ngelaw ak, “fu mu mënee, kabiin bu am ndox ci gannaaw”, buy jàpp wis bu réer ci biir ndox.
 - Jëfandikool taabal buy wër ci kabiin bi, sol gani nitiril ak masku noyyi, te setal kabiin bi ak filtaram bala wis bu réer di wow.
-- Bëgg pënd ci biskwi ak boros bala def emay dafay defar pënd itam; nu ngi xalaat epoŋs bu tooy tuuti ci bérabam.
+- Fëgg pënd ci biskwi ak boros bala def emay dafay defar pënd itam; nu ngi xalaat epoŋs bu tooy tuuti ci bérabam.
 
 > [!WARNING]
 > Soo amul kabiin bu am xëccu ngelaw, bul wis. Pàñsoo walla sóob ci bérabam: HSE dafay tudd pàñsoo ak sóob ni yoon ngir defar silis ci ngelaw bu yees.
@@ -155,9 +155,9 @@ HSE dafay artu ne wis “mën na defar xët bu am RCS” (silis bu kiristaal bu 
 
 ### Li lakk di génne
 
-Lakk bu nekk dafay génne saxaar, ba ak ban bu weex. Ndox ak diyoksidu karbon dañuy génn, ak “tuuti monoksidu karbon” jóge ci lakk mbir yu organig, te Dave Finkelnburg, di bind ci Ceramics Monthly, dafay wax ne mën-mënug monoksidu karbon mooy “njàqare bi gëna gaaw”. **Monoksidu karbon** (CO) ab gaas la buy xiifal yaram bi ci oksisen, di sabab coono, metti bopp ak miir. Sufar ci ball clay ak banu grè yi dafay jox lakk yi biskwi seen xeeñu nen bu ñàkk, te saxaari sufar dañuy lakk bët yi, bakkan bi ak xëtër yi.
+Lakk bu nekk dafay génne saxaar, ba ak ban bu weex. Ndox ak diyoksidu karbon dañuy génn, ak “tuuti monoksidu karbon” jóge ci lakk mbir yu organig, te Dave Finkelnburg, di bind ci Ceramics Monthly, dafay wax ne mën-mënug monoksidu karbon mooy “njàqare bi gëna gaaw”. **Monoksidu karbon** (CO) ab gaas la buy xiifal yaram bi ci oksisen, di sabab coono, metti bopp ak miir. Sufar ci ball clay ak banu grè yi dafay jox lakk yi biskwi seen xeeñu nen bu nëb, te saxaari sufar dañuy lakk bët yi, bakkan bi ak xëtër yi.
 
-Jumtukaayi emay dañuy yokk lu ëpp. Yenn oksidi metaal dañuy defar saxaar, “rawatina kuwiyër, senk, maŋganes”, yu mëna sabab **tàngooru saxaaru metaal**, ab feebar ak liw ak tàngoor. Plon dafa “am njàqare bu rëy”, Daara bu Mag bu Utah dafay wax, ndax dafay “dem ci saxaar ci tàngoor bu suufe tuuti”: lakk ci tàngoori grè, “plon bi dina dem ci saxaar”. Fluworpar, kiriyolit ak lepidolit dañuy génne njàqarey fliyor. Kenn siiwalul nattu yi jóge ci fuuri mbëggéel, kon nu ngi xalaat génne ngelawu lakk bu nekk.
+Jumtukaayi emay dañuy yokk lu ëpp. Yenn oksidi metaal dañuy defar saxaar, “rawatina kuwiyër, senk, maŋganes”, yu mëna sabab **tàngooru saxaaru metaal**, ab feebar ak liw ak tàngoor. Plon dafa “am njàqare bu rëy”, Daara bu Mag bu Utah dafay wax, ndax dafay “dem ci saxaar ci tàngoor bu suufe tuuti”: lakk ci tàngoori grè, “plon bi dina dem ci saxaar”. Fluworpar, kiriyolit ak lepidolit dañuy génne komposey fliyor (mbir yu am fliyor). Kenn siiwalul nattu yi jóge ci fuuri mbëggéel, kon nu ngi xalaat génne ngelawu lakk bu nekk.
 
 ### Génnekaayi ngelaw ci suuf (downdraft)
 
@@ -183,29 +183,29 @@ Raku dafay defar saxaar ak CO yu bari; Utah dafay digal def ko ci biti, sore dug
 
 ## Jumtukaay yi soxla sàmm bu gëna rëy {#materials}
 
-Li ci ëpp ci jumtukaayi emay, bolle silis, ban yi, feldspar yi ak frit yi, ñoo di njàqare pënd ci lu ëpp, bi jikko yi ci kow di saytu. Lim bu gëna gàtt toksik la ci boppam, ci noyyi, wann walla laal der bi. Digitalfire dafay yokk ne pigman seramik yi dañuy faral di gëna wóor bu bari oksid yu bees yi, te “emay yu yemowul yu di génne metaal yu am tooke mën nañu defaru ci jumtukaay yu nekk”: karange ci lekk mi ngi aju ci rëset bi yépp, du ci benn jumtukaay.
+Li ci ëpp ci jumtukaayi emay, boole silis, ban yi, feldspar yi ak frit yi, ñoo di njàqare pënd ci lu ëpp, bi jikko yi ci kow di saytu. Lim bu gëna gàtt toksik la ci boppam, ci noyyi, wann walla laal der bi. Digitalfire dafay yokk ne pigman seramik yi dañuy faral di gëna wóor bu bari oksid yu bees yi, te “emay yu yemowul yu di génne metaal yu am tooke mën nañu defaru ci jumtukaay yu nekk”: karange ci lekk mi ngi aju ci rëset bi yépp, du ci benn jumtukaay.
 
 Ab **kuréelu IARC** ab ràññeeku kaŋser la: Kuréel 1 tekki na “buy sabab kaŋser ci nit ñi”, Kuréel 2A “xéyna buy sabab kaŋser ci nit ñi”, Kuréel 2B “mën na nekk buy sabab kaŋser ci nit ñi”, ak Kuréel 3 “mëneesu koo ràññee ci mën-mënug sabab kaŋser ci nit ñi”, li tekki ne firnde yi néew nañu lool ngir àtte ci yoon bu nekk.
 
 Table: Jumtukaayi emay yu soxla sàmm bu yokku
 Label: Jumtukaay yi soxla sàmm bu gëna rëy
 
-| Jumtukaay                                   | Njàqare                                                                                                                                                                                                                                       | Wattu                                                                                                                                    |
-| ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Njàqarey plon ak frit yu plon               | “Toksik lool ci noyyi walla wann”; lakk ci tàngoori grè, plon bi day dem ci saxaar.                                                                                                                                                           | Moytu; Digitalfire dafay wax xam-kat yi doŋŋ. Jàpp emay bu nekk bu ñu bindul “lead-free” walla “leadless” (“amul plon”) ni dafa am plon. |
-| Karbonatu bariyòm                           | Du seey ci ndox waaye dafay seey ci asid biir bi; dafay laal xol bi ak sidit yi (xol bu dul tëf ci yoon, potasiyòm bu suufe).                                                                                                                 | Ab fritu bariyòm walla estoronsiyòm fu rëset bi mayee ko; masku noyyi; këf bu am etikët.                                                 |
-| Diyoksidu maŋganes                          | Pënd walla saxaar mën na sabab **maŋganism**, ab feebaru sistému nerwë bu mel ni feebaru Parkinson, ci lu tamee ginnaaw 1 ba 3 at ci njàqare. Saxaar mën na sabab tàngooru saxaaru metaal.                                                    | Pigman yu ñuul ci pursaŋ yu suufe ci bérabam; génneel ngelawu fuur bi.                                                                   |
-| Dikwomatu potasiyòm ak oksidu korom         | Korom(VI), ni ci dikwomat, mooy IARC Kuréel 1. Lim boobu dabuwul korom(III), ni ci oksidu korom.                                                                                                                                              | Moytu dikwomat. Nu ngi jàpp oksidu korom ni bu yees njàqare bu bari, waaye téye pëndam ci suuf.                                          |
-| Kobalt                                      | Xori kobalt(II) yu seey IARC 2A; oksidu kobalt(II) 2B; Co₃O₄ bu ñuul Kuréel 3. Karbonatu kobalt ràññee nañu ko ci EU ni mën na sabab kaŋser su ñu ko noyyee, mën na yàq njur ak ñu ngi ko siit ci sabab njumtey senetik (H350i, H360F, H341). | Téye pënd bi ci suuf; pigman yi ngir ñuul yi.                                                                                            |
-| Njàqarey nikel                              | Ci biir sababkati kaŋser ci nit yu ñu xam walla xéyna yu Daara bu Mag bu Utah.                                                                                                                                                                | Pigman yi ci bérabu pursaŋ yu kawe.                                                                                                      |
-| Kadmiyòm ak seleniyòm, ci bees walla pigman | Njàqarey kadmiyòm ñu ngi ci biir sababkati kaŋser ci nit yu ñu xam walla xéyna yu Utah.                                                                                                                                                       | “Ci xam-kat yi doŋŋ” (Digitalfire); jàng kayitu xibaaru karange bu pigman bu nekk.                                                       |
-| Antimuwan ak wanadiyòm                      | Antimuwan bu ñetti-walaŋs (ni ci tiriyoksidu antimuwan) IARC 2A; wanadiyòm “toksik lool ci noyyi”.                                                                                                                                            | Wanadiyòm ngir xam-kat yi doŋŋ; téye pëndu antimuwan ci suuf.                                                                            |
-| Kuwiyër ak senk                             | Saxaaru fuur mën na sabab tàngooru saxaaru metaal; oksidu senk bu bees “jàppuñu ko ni bu am njàqare ci lu yaatu”.                                                                                                                             | Génneel ngelawu fuur bi.                                                                                                                 |
-| Karbonatu litiyòm                           | “Toksik lool ci noyyi”. Ab kuréelu xam-kati EU jeexal na ne mën na gaañ njur, doom bi nekkagul ak xale yi ñuy nàmpal; jël bu ofisiyel wóoraluwul woon ba nu ko seetee.                                                                        | Gan ak masku noyyi; téye ko sore xale yi. Nu ngi xalaat sàmm bu yokku ci ëmb ak bi ñuy nàmpal.                                           |
-| Boraks ak asid borik                        | Ràññee nañu leen ci EU ni “mën na yàq njur; mën na yàq doom bi nekkagul”.                                                                                                                                                                     | Gan; bor jóge ci ab frit fu nga mënee.                                                                                                   |
-| Soda ash, potas, feldspar yu alkalen        | Xasankati der.                                                                                                                                                                                                                                | Gan.                                                                                                                                     |
-| Fluworpar, kiriyolit, lepidolit             | Dañuy génne gaasi fliyor ci lakk gi; fluworpar dafay xasan der bi itam.                                                                                                                                                                       | Génneel ngelawu fuur bi ci biti; gan.                                                                                                    |
-| Talk                                        | IARC 2A dale Sulet 2024; talk bu tilim ak amiant dafay limu ni amiant, Kuréel 1.                                                                                                                                                              | Talk bu mel ni xob (du bu wëñ), bu amul amiant; seetal kayitu xibaaru karangeam.                                                         |
+| Jumtukaay                                   | Njàqare                                                                                                                                                                                                                                            | Wattu                                                                                                                                    |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Komposey plon ak frit yu plon               | “Toksik lool ci noyyi walla wann”; lakk ci tàngoori grè, plon bi day dem ci saxaar.                                                                                                                                                                | Moytu; Digitalfire dafay wax xam-kat yi doŋŋ. Jàpp emay bu nekk bu ñu bindul “lead-free” walla “leadless” (“amul plon”) ni dafa am plon. |
+| Karbonatu bariyòm                           | Du seey ci ndox waaye dafay seey ci asid biir bi; dafay laal xol bi ak sidit yi (xol bu dul tëf ci yoon, potasiyòm bu suufe).                                                                                                                      | Ab fritu bariyòm walla estoronsiyòm fu rëset bi mayee ko; masku noyyi; këf bu am etikët.                                                 |
+| Diyoksidu maŋganes                          | Pënd walla saxaar mën na sabab **maŋganism**, ab feebaru sistému nerwë bu mel ni feebaru Parkinson, ci lu tamee ginnaaw 1 ba 3 at ci eksposisiyoŋ. Saxaar mën na sabab tàngooru saxaaru metaal.                                                    | Pigman yu ñuul ci pursaŋ yu suufe ci bérabam; génneel ngelawu fuur bi.                                                                   |
+| Dikoromatu potasiyòm ak oksidu korom        | Korom(VI), ni ci dikoromat, mooy IARC Kuréel 1. Lim boobu dabuwul korom(III), ni ci oksidu korom.                                                                                                                                                  | Moytu dikoromat. Nu ngi jàpp oksidu korom ni bu yees njàqare bu bari, waaye téye pëndam ci suuf.                                         |
+| Kobalt                                      | Xori kobalt(II) yu seey IARC 2A; oksidu kobalt(II) 2B; Co₃O₄ bu ñuul Kuréel 3. Karbonatu kobalt ràññee nañu ko ci EU ni mën na sabab kaŋser su ñu ko noyyee, mën na yàq njur ak ñu ngi sikke ne mën na sabab njumtey senetik (H350i, H360F, H341). | Téye pënd bi ci suuf; pigman yi ngir ñuul yi.                                                                                            |
+| Komposey nikel                              | Ci biir sababkati kaŋser ci nit yu ñu xam walla xéyna yu Daara bu Mag bu Utah.                                                                                                                                                                     | Pigman yi ci bérabu pursaŋ yu kawe.                                                                                                      |
+| Kadmiyòm ak seleniyòm, ci bees walla pigman | Komposey kadmiyòm ñu ngi ci biir sababkati kaŋser ci nit yu ñu xam walla xéyna yu Utah.                                                                                                                                                            | “Ci xam-kat yi doŋŋ” (Digitalfire); jàng kayitu xibaaru karange bu pigman bu nekk.                                                       |
+| Antimuwan ak wanadiyòm                      | Antimuwan bu ñetti-walaŋs (ni ci tiriyoksidu antimuwan) IARC 2A; wanadiyòm “toksik lool ci noyyi”.                                                                                                                                                 | Wanadiyòm ngir xam-kat yi doŋŋ; téye pëndu antimuwan ci suuf.                                                                            |
+| Kuwiyër ak senk                             | Saxaaru fuur mën na sabab tàngooru saxaaru metaal; oksidu senk bu bees “jàppuñu ko ni bu am njàqare ci lu yaatu”.                                                                                                                                  | Génneel ngelawu fuur bi.                                                                                                                 |
+| Karbonatu litiyòm                           | “Toksik lool ci noyyi”. Ab kuréelu xam-kati EU jeexal na ne mën na gaañ njur, doom bi nekkagul ak xale yi ñuy nàmpal; jël bu ofisiyel wóoraluwul woon ba nu ko seetee.                                                                             | Gan ak masku noyyi; téye ko sore xale yi. Nu ngi xalaat sàmm bu yokku ci ëmb ak bi ñuy nàmpal.                                           |
+| Boraks ak asid borik                        | Ràññee nañu leen ci EU ni “mën na yàq njur; mën na yàq doom bi nekkagul”.                                                                                                                                                                          | Gan; bor jóge ci ab frit fu nga mënee.                                                                                                   |
+| Soda ash, potas, feldspar yu alkalen        | Xasankati der.                                                                                                                                                                                                                                     | Gan.                                                                                                                                     |
+| Fluworpar, kiriyolit, lepidolit             | Dañuy génne gaasi fliyor ci lakk gi; fluworpar dafay xasan der bi itam.                                                                                                                                                                            | Génneel ngelawu fuur bi ci biti; gan.                                                                                                    |
+| Talk                                        | IARC 2A dale Sulet 2024; talk bu tilim ak amiant dafay limu ni amiant, Kuréel 1.                                                                                                                                                                   | Talk bu mel ni xob (du bu wëñ), bu amul amiant; seetal kayitu xibaaru karangeam.                                                         |
 
 Boraks, asid borik, soda ash ak potas dañuy seey ci ndox, kon nu ngi leen di jàpp ni yi gëna mën a jàll ci der bu damm walla wannu jóge ci loxo yu ñu raxasul.
 
@@ -217,9 +217,9 @@ Boraks, asid borik, soda ash ak potas dañuy seey ci ndox, kon nu ngi leen di j�
 ### Der
 
 - **Solal gan** ngir emay bu tooy walla bu wow; Utah dafay wax ne “war nañu sol leen”. HSE dafay tudd nitiril ngir wis. Benn fu mu jóge méngalewul jumtukaayi gan yi, kon nu ngi xalaat nitiril ngir liggéeyu emay lépp.
-- **Kereemu gàllankoor duñu gan.** HSE: “’Kereemu gàllankoor’ duñu ‘gan yu ndox’”.
+- **Kereemu gàllankoor duñu gan.** HSE: “‘Kereemu gàllankoor’ duñu ‘gan yu ndox’”.
 - Pëndu silis ak liggéey bu tooy ñaar yépp dañuy sabab **dermatitu jokkoo** (der bu xonq, metti, xar), te der bu xar dafay may jumtukaay yi ñu dugg ci biir. Raxasal ak ndox mu tàng tuuti ak saabu bu nooy, te jëfandikool kereem ginnaaw liggéey.
-- **Muural daggat yi.** Njàqarey bariyòm, misaal, xalaatuñu ne dañuy jàll ci der bu mat, waaye mën nañu jaar ci der bu damm.
+- **Muural daggat yi.** Komposey bariyòm, misaal, xalaatuñu ne dañuy jàll ci der bu mat, waaye mën nañu jaar ci der bu damm.
 
 ### Bët
 
@@ -231,12 +231,12 @@ Boraks, asid borik, soda ash ak potas dañuy seey ci ndox, kon nu ngi leen di j�
 Ab **kayitu xibaaru karange** (SDS; yu màgget yi dañuy wax MSDS) mooy kayitu jaaykat bi ci ëmbiitu ab ndefar, njàqareem yi ak jàppam. Jumtukaay bu bees bu nekk ak emay bu yaxantu war na am benn; xoolal ci xëtu ndefar bi walla laaj jaaykat bi. Am na 16 xaaj, te ñaar ñoo gëna am solo:
 
 - **Xaaj 2, Ràññee njàqare:** ràññeeku bi, ab **baatu artu** mel ni “Danger” (Njàqare), **nataali artu** (màndargay artu yu ndaw) ak kàdduy njàqare yi.
-- **Xaaj 8, Saytu njàqare ak aar bopp:** diggi njàqare yi, **saytuy xarala** yi ñu soxla (génnekaayu ngelaw ak xëcc) ak jumtukaayi aar yi ñu war a sol.
+- **Xaaj 8, Saytu eksposisiyoŋ ak aar bopp:** diggi eksposisiyoŋ yi, **saytuy xarala** yi ñu soxla (génnekaayu ngelaw ak xëcc) ak jumtukaayi aar yi ñu war a sol.
 
 Nataali artu yi ak kàdduy njàqare yi ñu ngi jóge ci **GHS** (Sistému Méngale ci Àdduna bi), tëggin bu àdduna bi ngir màndargal simik yi. Boraks, misaal, dafay yor nataalu artu wér-gu-yaram GHS08, baatu artu “Danger” ak kàddug njàqare H360FD, “mën na yàq njur; mën na yàq doom bi nekkagul”. Ni nu ko xamee, kayiti SDS ci UK, EU, Ostrali ak Nuwel Selànd dañuy jëfandikoo benn 16 xaaj yi.
 
 - **Seetal melokaanu silis bi.** HSE dafay artu ne silis bu kiristaal “mën na màndargalu ci njumte ni ‘silis bu amorf’”.
-- **“Ràññee gul” tekkiwul “amul njàqare”.** Ab emay bu jeex bu amul benn nataalu artu dafay defar pëndu silis ba tey boo wowee.
+- **“Ràññee gul” tekkiwul “amul njàqare”.** Ab emay bu jeex bu amul benn nataalu artu dafay defar pëndu silis ba tey bu wowee.
 
 > [!NOTE]
 > Tërëliin wii dafay dajale ndigal yi ñu siiwal, waaye du wuutu kayitu xibaaru karange bu ab jumtukaay, téere sa fuur walla sa sàrti bérab yi. Fu ñuy wuute ak li ngay jàng fii, topp leen.
@@ -247,9 +247,9 @@ Yii ñoo di fu ñu jóge yu njëkk yi gëna jaadoo jàng. Li ci ëpp bind nañu 
 
 - **États-Unis:** [Estandaru silis](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053) bu OSHA (29 CFR 1910.1053) ak [ndigalam ngir nit yi tànn sol masku noyyi](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppD); [yëgëlu silikosis](https://www.cdc.gov/niosh/docs/92-107) bu NIOSH.
 - **Royaume-Uni:** Kayiti COSHH essentials yu HSE ngir seramik (COSHH mooy sàrti Control of Substances Hazardous to Health), rawatina [CR1 ci waajal emay ak melo yi](https://www.hse.gov.uk/PUBNS/guidance/cr1.pdf) ak [CR5 ci wis leen](https://www.hse.gov.uk/PUBNS/guidance/cr5.pdf), ak [njëlbéeni nattu-jekku](https://www.hse.gov.uk/respiratory-protective-equipment/fit-testing-basics.htm) yu HSE.
-- **Union Européenne:** Directive (EU) 2017/2398 dafay tëral diggu silis bu war a topp; diggu réew bu nekk bu bokk ci, ak kureelu réewam ngir karange ci liggéey, ñu ngi ci suufu Diggi njàqare, ci kow. ECHA, Ajànsu Simik bu Orob, dafay siiwal ràññeeku yi mel ni yi ngir borat yi.
+- **Union Européenne:** Directive (EU) 2017/2398 dafay tëral diggu silis bu war a topp; diggu réew bu nekk bu bokk ci, ak kureelu réewam ngir karange ci liggéey, ñu ngi ci suufu Diggi eksposisiyoŋ, ci kow. ECHA, Ajànsu Simik bu Orob, dafay siiwal ràññeeku yi mel ni yi ngir borat yi.
 - **Ostrali:** [Xëti silis bu kiristaal ak silikosis](https://www.safeworkaustralia.gov.au/safety-topic/hazards/crystalline-silica-and-silicosis/research-lower-workplace-exposure-standard-respirable-crystalline-silica-0) yu Safe Work Australia.
-- **Nuwel Selànd:** WorkSafe New Zealand dafay tëral estandari njàqare ci bérabu liggéey; [taariixu estandaru silis](https://mbie.govt.nz/building-and-energy/building/building-and-construction-consultations/work-with-engineered-stone-and-materials-containing-crystalline-silica/annex-iii) bu MBIE dafay joxe bis yi.
+- **Nuwel Selànd:** WorkSafe New Zealand dafay tëral estandari eksposisiyoŋ ci bérabu liggéey; [taariixu estandaru silis](https://mbie.govt.nz/building-and-energy/building/building-and-construction-consultations/work-with-engineered-stone-and-materials-containing-crystalline-silica/annex-iii) bu MBIE dafay joxe bis yi.
 - **Fuur yi:** [Tërëliinu néegu fuur](https://cdn.shopify.com/s/files/1/0889/3726/7497/files/Designing-A-Kiln-Room-1.pdf) bu Skutt, [kayitu Orton ak CCSA ci saxaari fuur](https://assets.noviams.com/novi-file-uploads/ccsa/Product_Safety/Fumes.pdf), ak ci kow lépp téere sa fuur bopp.
 
 ## Fu ñu jóge {#sources}

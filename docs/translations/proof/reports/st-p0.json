@@ -1,0 +1,117 @@
+{
+  "language": "st",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:food.atMost#150",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A piece passes if it releases no more than the limit: the law says “at most”.",
+      "backTranslation": "A pot passes if it releases not more than [at most] the limit: the law says “maximum”.",
+      "translated": "Pitsa e a pasa haeba e lokolla se sa feteng moedi: molao o re “boholo”.",
+      "proposedFix": "Pitsa e a pasa haeba e lokolla se sa feteng moedi: molao o re “e sa feteng”.",
+      "rationale": "The main clause already translates 'no more than' accurately as 'se sa feteng', preserving the inclusive boundary; the quoted legal phrase '“boholo”' ('maximum') differs slightly from the st.md glossary phrasing 'e sa feteng'."
+    },
+    {
+      "id": "i18n-json:recipe:checks.boronShortEffects#177",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "It may not melt fully, coming out stiff, dry or pinholed. Test it; if it is underfired, a hotter firing or a little more base frit helps.",
+      "backTranslation": "It may not melt completely, coming out stiff, dry or with tiny holes [pinholes]. Test it; if it is not fired enough, firing hotter [awkward phrasing 'ho tjhesa ho hotjhesang'] or a little more base frit helps.",
+      "translated": "E ka nna ya se qhibidihe ka botlalo, ya tswa e tiile, e omme kapa e na le masoba a manyenyane. E leke; haeba e sa tjheswa ho lekana, ho tjhesa ho hotjhesang kapa base frit e nyenyane e eketsehileng ho a thusa.",
+      "proposedFix": "E ka nna ya se qhibidihe ka botlalo, ya tswa e tiile, e omme kapa e na le masoba a manyenyane. E leke; haeba e sa tjheswa ho lekana, ho tjhesa motjhesong o phahameng ho feta kapa base frit e nyenyane e eketsehileng ho a thusa.",
+      "rationale": "'ho tjhesa ho hotjhesang' is a morphologically awkward coinage for 'a hotter firing', though the intended meaning remains clear in context."
+    },
+    {
+      "id": "i18n-json:recipe:checks.expansionRisesFix#225",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Crazing weakens pots and is not advised on food surfaces. Swapping some soda and potash for lower-expansion fluxes (boron, lithium, magnesium or calcium) lowers the thermal expansion; adding silica is sometimes suggested, but sources disagree.",
+      "backTranslation": "Crazing weakens pots and is not advised [typo 'eletshwe' for 'eletswe'] on food surfaces. Swapping some soda and potash for low-expansion fluxes (boron, lithium, magnesium or calcium) lowers thermal expansion; adding silica is sometimes suggested, but sources disagree.",
+      "translated": "Crazing e fokodisa dipitsa mme ha e eletshwe dibakeng tsa dijo. Ho fapanyetsana soda le potash tse ding bakeng sa di-flux tsa ho hola ho tlase (boron, lithium, magnesium kapa calcium) ho theola ho hola ha motjhesong; ho eketsa silica ka nako e nngwe ho a sisinywa, empa mehlodi ha e dumellane.",
+      "proposedFix": "Crazing e fokodisa dipitsa mme ha e eletswe dibakeng tsa dijo. Ho fapanyetsana soda le potash tse ding bakeng sa di-flux tsa ho hola ho tlase (boron, lithium, magnesium kapa calcium) ho theola ho hola ha motjhesong; ho eketsa silica ka nako e nngwe ho a sisinywa, empa mehlodi ha e dumellane.",
+      "rationale": "Minor spelling typo 'eletshwe' for passive 'eletswe' ('advised'); meaning and negation remain completely clear."
+    },
+    {
+      "id": "i18n-json:records:historical-potters-made-their-own-by-1uwnwyu#436",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historical: potters made their own by burning rice straw, and it is not sold as a standard material. This is one sample, of Colombian rice straw burnt in an outdoor furnace and then heated to 800 °C for 2 hours, not washed. Straw ash varies with the straw, the soil and the burning: in the same study, hotter burning gave more silica and less potash, and Digitalfire''s rice straw ash has 77.26% SiO₂ but only 3.29% K₂O. Its 0.59% chlorine and 1.74% sulfur are counted here as lost on firing.",
+      "backTranslation": "Historical: potters made their own by burning rice straw, and it is not sold as a standard material. This is one sample, of Colombian rice straw burned in an outdoor kiln/furnace [lit. 'sebopedineng', minor typo for 'sebopeding'] and then heated at 800 °C for 2 hours, unwashed. Straw ash varies by straw, soil and firing: in the same study, hotter firing [lit. 'ho tjhesa ho hotjhesang'] gave more silica and less/little potash, and Digitalfire's rice-straw ash has 77.26% SiO₂ but only 3.29% K₂O. Its 0.59% chlorine and 1.74% sulfur are counted here as lost on ignition.",
+      "translated": "Ya nalane: babopi ba ne ba iketsetsa ka ho tjhesa mahlaka a raese, mme ha e rekiswe e le motswako o tlwaelehileng. Ona ke mohlala o le mong, wa mahlaka a raese a Colombia a tjhesitsweng sebopedineng sa kantle ebe a futhumatswa ho 800 °C dihora tse 2, a sa hlatswiwa. Molora wa mahlaka o fapana ho ya ka mahlaka, mobu le ho tjheswa: thutong e tshwanang, ho tjhesa ho hotjhesang ho fane ka silica e ngata le potash e nyenyane, mme molora wa mahlaka a raese wa Digitalfire o na le 77.26% SiO₂ empa ke 3.29% K₂O feela. Chlorine ya yona ya 0.59% le sebabole sa 1.74% di balwa mona di le tse lahlehileng ha e tjheswa.",
+      "proposedFix": "Ya nalane: babopi ba ne ba iketsetsa ka ho tjhesa mahlaka a raese, mme ha e rekiswe e le motswako o tlwaelehileng. Ona ke mohlala o le mong, wa mahlaka a raese a Colombia a tjhesitsweng sebopeding sa kantle ebe a futhumatswa ho 800 °C dihora tse 2, a sa hlatswiwa. Molora wa mahlaka o fapana ho ya ka mahlaka, mobu le ho tjheswa: thutong e tshwanang, ho tjhesa motjhesong o phahameng ho fane ka silica e ngata le potash e nyenyane, mme molora wa mahlaka a raese wa Digitalfire o na le 77.26% SiO₂ empa ke 3.29% K₂O feela. Chlorine ya yona ya 0.59% le sebabole sa 1.74% di balwa mona di le tse lahlehileng ha e tjheswa.",
+      "rationale": "Minor locative typo 'sebopedineng' for 'sebopeding' and awkward coinage 'ho tjhesa ho hotjhesang' in a historical material note; all chemical values and meaning remain accurate."
+    },
+    {
+      "id": "i18n-json:records:raw-virginia-kyanite-concentrate-92-98-1btk0qv#441",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its bladed crystals interlock to boost green strength and irreversibly expand on converting to mullite around 1200–1450 °C, offsetting body shrinkage and improving thermal-shock resistance in sculpture, raku, flameware and kiln-wash recipes.",
+      "backTranslation": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its blade-like crystals interlock to strengthen greenware strength and expand irreversibly when converting to mullite at about 1200–1450 °C, offsetting clay shrinkage and improving thermal shock resistance in sculpture [lit. 'di-recipe tsa betlilweng', missing head noun/prefix], raku, flameware [lit. fire pots] and kiln-wash recipes.",
+      "translated": "Virginia kyanite concentrate e tala (92–98% Al2O3·SiO2 ka 2–8% quartz). Dikristale tsa yona tse jwaloka mahare di a hokahana ho matlafatsa matla a greenware mme di hola ka mokgwa o sa kgutleng ha di fetoha mullite hoo e ka bang ho 1200–1450 °C, di leka-lekanya ho honyela ha letsopa le ho ntlafatsa ho hanela thermal shock ho di-recipe tsa betlilweng, raku, dipitsa tsa mollo le kiln-wash.",
+      "proposedFix": "Virginia kyanite concentrate e tala (92–98% Al2O3·SiO2 ka 2–8% quartz). Dikristale tsa yona tse jwaloka mahare di a hokahana ho matlafatsa matla a greenware mme di hola ka mokgwa o sa kgutleng ha di fetoha mullite hoo e ka bang ho 1200–1450 °C, di leka-lekanya ho honyela ha letsopa le ho ntlafatsa ho hanela thermal shock ho di-recipe tsa ditshwantsho tse betlilweng, raku, dipitsa tsa mollo le kiln-wash.",
+      "rationale": "'di-recipe tsa betlilweng' omits the noun/relative prefix before 'betlilweng' ('ditshwantsho tse betlilweng' for 'sculpture'); non-safety material note."
+    },
+    {
+      "id": "i18n-json:records:magnetite-fe3o4-also-sold-as-magnetic-1jab0ef#457",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Magnetite, Fe₃O₄, also sold as magnetic iron oxide; some grades are ground natural ore containing quartz. Older potters’ books list black iron as FeO, but ferrous oxide is not sold as a potter’s material. Gram for gram it gives about as much iron as red iron oxide. A strong flux in reduction. Often coarser than red iron oxide; sieve or ball-mill it to avoid specks.",
+      "backTranslation": "Magnetite, Fe₃O₄, also sold as magnetic iron oxide; some grades are ground natural ore containing quartz. Old potters' books list black iron as FeO, but ferrous oxide is not sold as a potter's material. Gram for gram it gives almost the same iron as red iron oxide. Strong flux in reduction. Usually coarser than red iron oxide; sieve it or ball-mill it to avoid specks [lit. 'marothodi' = drops/droplets].",
+      "translated": "Magnetite, Fe₃O₄, e boetseng e rekiswa e le magnetic iron oxide; mefuta e meng ke ore ya tlhaho e sitsweng e nang le quartz. Dibuka tsa kgale tsa babopi di thathamisa black iron e le FeO, empa ferrous oxide ha e rekiswe e le motswako wa mobopi. Grama ka grama e fana ka tshepe e batlang e lekana le red iron oxide. Flux e matla ka hara reduction. Hangata e mahwashe ho feta red iron oxide; e sefe kapa o e sile ka ball-mill ho qoba marothodi.",
+      "proposedFix": "Magnetite, Fe₃O₄, e boetseng e rekiswa e le magnetic iron oxide; mefuta e meng ke ore ya tlhaho e sitsweng e nang le quartz. Dibuka tsa kgale tsa babopi di thathamisa black iron e le FeO, empa ferrous oxide ha e rekiswe e le motswako wa mobopi. Grama ka grama e fana ka tshepe e batlang e lekana le red iron oxide. Flux e matla ka hara reduction. Hangata e mahwashe ho feta red iron oxide; e sefe kapa o e sile ka ball-mill ho qoba matheba.",
+      "rationale": "'marothodi' literally means 'drops/droplets' rather than 'specks' ('matheba'); non-safety aesthetic glaze effect."
+    },
+    {
+      "id": "i18n-json:records:low-hazard-alkaline-polymer-solution-ph-wb3l5n#496",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Low hazard alkaline polymer solution (pH 9.5–11.5); avoid eye contact and protect from freezing.",
+      "backTranslation": "Low-hazard alkaline polymer solution [lit. 'tharollo' = problem-solution, calque for chemical solution] (pH 9.5–11.5); avoid eye contact and protect against freezing.",
+      "translated": "Tharollo ya polymer ya alkaline ya kotsi e tlase (pH 9.5–11.5); qoba ho kopana le mahlo mme o sireletse kgahlanong le ho hwama.",
+      "proposedFix": "Motswako wa metsi (solution) wa polymer ya alkaline ya kotsi e tlase (pH 9.5–11.5); qoba ho kopana le mahlo mme o sireletse kgahlanong le ho hwama.",
+      "rationale": "'Tharollo' is a calque from English 'solution' (meaning answer/resolution rather than chemical liquid solution); safety instruction ('avoid eye contact and protect from freezing') and pH range are intact."
+    },
+    {
+      "id": "i18n-json:safety:only-for-acute-poisoning-that-has-1clun88#657",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Only for acute poisoning that has actually happened, such as a swallowed glaze; not for long-term exposure, such as dust at work.",
+      "backTranslation": "Only for acute [lit. fierce/sharp] poisoning that has already happened, such as swallowed [morphologically awkward passive 'metswilweng'] glaze; not for long-term exposure, such as dust at work.",
+      "translated": "Feela bakeng sa tjhefo e bohale e seng e etsahetse, jwaloka glaze e metswilweng; eseng bakeng sa ho pepeseha ha nako e telele, jwaloka lerole mosebetsing.",
+      "proposedFix": "Feela bakeng sa tjhefo ya hanghang e seng e etsahetse, jwaloka glaze e meditsweng; eseng bakeng sa ho pepeseha ha nako e telele, jwaloka lerole mosebetsing.",
+      "rationale": "Double-passive form 'metswilweng' instead of standard perfect passive 'meditsweng' (from '-metsa'); scope of emergency poison line remains unambiguous."
+    },
+    {
+      "id": "mail:mail:CONFIRM_LOOSENED.subject#867",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Glazecalc now asks less before apps change your records",
+      "backTranslation": "Glazecalc now asks less [lit. a little] before apps change your records",
+      "translated": "Glazecalc jwale e botsa hanyenyane pele di-app di fetola direkoto tsa hao",
+      "proposedFix": "Glazecalc jwale e botsa ka makgetlo a fokolang pele di-app di fetola direkoto tsa hao",
+      "rationale": "'e botsa hanyenyane' can read as 'asks a little' rather than comparative 'asks less'; the email body immediately specifies the exact new confirmation setting."
+    },
+    {
+      "id": "mail:mail:DELETED.text#880",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The Glazecalc account {account} has been deleted, with everything saved in it: recipes, materials, firings, notes and settings. It cannot be undone.\n\nCopies in the site backups are deleted as the backups expire, within {days} days.\n\nYou can make a new account at any time.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Glazecalc account {account} has been deleted, with everything saved inside it: recipes, materials, firings, notes and settings. It cannot be undone.\n\nCopies in the site's backups are deleted when backups expire, within {days} days.\n\nYou can create a new account at any time.\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Akhaonto ya Glazecalc {account} e hlakotswe, le tsohle tse bolokilweng ka hare ho yona: di-recipe, metswako, ho tjhesa, dinoutsu le ditlhophiso. E ke ke ya etsollwa.\n\nDikopi tse ka har’a di-backup tsa saete di hlakolwa ha di-backup di fellwa ke nako, nakong ya matsatsi a {days}.\n\nO ka etsa akhaonto e ntjha nako efe kapa efe.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Akhaonto ya Glazecalc {account} e hlakotswe, le tsohle tse bolokilweng ka hare ho yona: di-recipe, metswako, ho tjhesa, dinoutsu le ditlhophiso. E ke ke ya etsollwa.\n\nDikopi tse ka hara di-backup tsa saete di hlakolwa ha di-backup di fellwa ke nako, nakong ya matsatsi a {days}.\n\nO ka etsa akhaonto e ntjha nako efe kapa efe.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "Minor orthographic preference: 'ka har’a' uses a typographic apostrophe where PanSALB st-ZA prefers plain 'ka hara'; does not affect ICU parsing or meaning."
+    }
+  ]
+}

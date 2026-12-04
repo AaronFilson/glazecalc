@@ -5,15 +5,15 @@ lead: Mokgwa wa ho boloka lerole la glaze le le kantle ho matshwafo a hao le mos
 
 ## Kotsi e kgolo: lerole {#the-main-hazard}
 
-Kotsi e kgolo ya nako e telele mosebetsing wa glaze {{en: glaze}} ke lerole, ka hodimo ho tsohle **respirable crystalline silica** ({{en: silica}}): dikarolwana tsa quartz kapa cristobalite (mefuta ya kristale ya silica) tse nyenyane ho lekaneng ho fihla ka hare ho matshwafo. Crystalline silica e ka etsa hoo e ka bang 10 ho isa ho 60% ya boima bo omileng ba glaze, mme matlapa a mangata a letsopa (ntle le kaolin) le di-feldspar tse ngata le tsona di jara quartz e nyenyane. Health and Safety Executive (HSE) ya UK e re lerole lena "le lesesane haholo mme ha le bonahale tlasa lesedi le tlwaelehileng", kahoo kamore e shebahalang e hlwekile ha se bopaki ba hore moya o hlwekile.
+Kotsi e kgolo ya nako e telele mosebetsing wa glaze {{en: glaze}} ke lerole, ka hodimo ho tsohle **respirable crystalline silica** ({{en: silica}}): dikarolwana tsa quartz kapa cristobalite (mefuta ya kristale ya silica) tse nyenyane ho lekaneng ho fihla ka hare ho matshwafo. Crystalline silica e ka etsa hoo e ka bang 10 ho isa ho 60% ya boima bo omileng ba glaze, mme bongata ba matsopa (ntle le kaolin) le di-feldspar tse ngata le tsona di jara quartz e nyenyane. Health and Safety Executive (HSE) ya UK e re lerole lena "le lesesane haholo mme ha le bonahale tlasa lesedi le tlwaelehileng", kahoo kamore e shebahalang e hlwekile ha se bopaki ba hore moya o hlwekile.
 
-Ha le hemesetswe ka nako e telele, le ka baka **silicosis**, lefu la matshwafo leo HSE e le hlalosang e le le "tebileng le le ke keng la kgutlisetswa morao" mme le kgonang ho "baka bokowa ba ruri le lefu la pele ho nako". Le ka boela la baka **COPD** (chronic obstructive pulmonary disease: bronchitis ya nako e telele le emphysema), eo ho tsuba ho e mpefatsang. IARC, mokgatlo wa kankere wa World Health Organization, e beha crystalline silica e hemesetsweng ho Group 1, "e bakang kankere ho batho".
+Ha le hemilwe ka nako e telele, le ka baka **silicosis**, lefu la matshwafo leo HSE e le hlalosang e le le "tebileng le le ke keng la kgutlisetswa morao" mme le kgonang ho "baka bokowa ba ruri le lefu la pele ho nako". Le ka boela la baka **COPD** (chronic obstructive pulmonary disease: bronchitis ya nako e telele le emphysema), eo ho tsuba ho e mpefatsang. IARC, mokgatlo wa kankere wa World Health Organization, e beha crystalline silica e hemilweng ho Group 1, "e bakang kankere ho batho".
 
-Silica ha e fetohe mosi ka hara kiln, mme glaze e metsi ha se kotsi ya ho hema ntle le haeba e fafatswa: mouwane wa ho fafatsa o jara silica mme o omella ho ba lerole (sheba Ho fafatsa, ka tlase). Dinako tsa ho hlokomela ke ha motswako o omme: ho bula mekotla, ho lekanya boima, ho hudua phofo ka metsing, le ho hlwekisa marothodi, mofafatsi o fetileng le seretse hang ha di omme ho ba lerole hape.
+Silica ha e fetohe mosi ka hara kiln, mme glaze e metsi ha se kotsi ya ho hema ntle le haeba e fafatswa: mouwane wa ho fafatsa o jara silica mme o omella ho ba lerole (sheba Ho fafatsa, ka tlase). Dinako tsa ho hlokomela ke ha motswako o omme: ho bula mekotla, ho lekanya boima, ho hudua phofo ka metsing, le ho hlwekisa marothodi, glaze e qhalaneng ha ho fafatswa (overspray) le seretse hang ha di omme ho ba lerole hape.
 
 ### Meedi ya ho pepesehelwa
 
-Melao ya sebaka sa mosebetsi e beha **moedi wa ho pepesehelwa**: silica e ngata ka ho fetisisa eo mosebetsi a ka e hemang, ka karolelano ya letsatsi la dihora tse 8, ka dimiligram (mg) kapa dimicrogram (µg, dikarolo tse sekete tsa miligram) ka cubic meter ya moya.
+Melao ya sebaka sa mosebetsi e beha **moedi wa ho pepesehelwa**: silica e ngata ka ho fetisisa eo mosebetsi a ka e hemang, ka karolelano ya letsatsi la dihora tse 8, ka dimiligram (mg) kapa dimicrogram (µg, karolo e le nngwe ho tse sekete tsa miligram) ka cubic meter ya moya.
 
 Table: Meedi ya sebaka sa mosebetsi bakeng sa respirable crystalline silica (karolelano ya dihora tse 8)
 Label: Meedi ya ho pepesehelwa ha silica
@@ -33,7 +33,7 @@ Dinaha tse mmalwa tsa ditho tsa EU di beha meedi e tlase ho feta ya EU. Moedi mo
 ::silica-limit
 
 > [!NOTE]
-> Tsena ke meedi ya sebaka sa mosebetsi. Di tlama bahiri, kahoo ha ho motho ya hlahlobang mmopi wa dipitsa ya sebetsang a le mong lapeng, le ha di-studio tsa setjhaba le dikolo tse nang le basebetsi ka tlwaelo di kenyeleditswe (hlahloba melao ya heno). Lerole le a tshwana lapeng, mme meedi e bontsha boholo ba kotsi: dikarolo tse 25 ho isa ho 100 tsa milione ya gram ka cubic meter e nngwe le e nngwe ya moya, ka karolelano ya letsatsi.
+> Tsena ke meedi ya sebaka sa mosebetsi. Di tlama bahiri, kahoo ha ho motho ya hlahlobang mmopi wa dipitsa ya sebetsang a le mong lapeng, le ha di-studio tsa setjhaba le dikolo tse nang le basebetsi ka tlwaelo di kenyeleditswe (hlahloba melao ya heno). Lerole le a tshwana lapeng, mme meedi e bontsha boholo ba kotsi: dikarolo tse 25 ho isa ho 100 ho tse milione tsa gram ka cubic meter e nngwe le e nngwe ya moya, ka karolelano ya letsatsi.
 
 Hoo e ka bang ha ho motho ya lekantseng lerole di-studio tsa boithabiso, kahoo re sisinya ho nka mosebetsi o mong le o mong wa phofo e omileng e le o lerole.
 
@@ -84,7 +84,7 @@ Klasi e phahameng e sefa karolo e kgolo ya dikarolwana tse nyenyane. Mehlodi ha 
 
 ### Ho lekana le ho kwala hantle
 
-Mask o dutlang o kenya lerole mathokong a oona, ho sa tsotellehe klasi ya oona. HSE e lemosa hore matlhaku a ditedu le ditedu "di etsa hore ho se kgonehe ho fumana ho kwala ho hotle".
+Mask o dutlang o kenya lerole mathokong a wona, ho sa tsotellehe klasi ya wona. HSE e lemosa hore matlhaku a ditedu le ditedu "di etsa hore ho se kgonehe ho fumana ho kwala ho hotle".
 
 - **Kuta haufinyane pele o sebetsa.** Tataiso e a fapana ka hore na "e kutilweng hantle" e tshwanela ho ba haufinyane hakae. Moetsi wa UK, a qotsa HSE, o re e kutilweng nakong ya dihora tse 8 tsa ho qala mosebetsi. Maemo a teko ya ho lekana a Australia le New Zealand a kopa ho kuta pele ho teko ya ho lekana, "ho le molemo nakong ya dihora tse 12". Ho kuta haufinyane pele o sebetsa ho phetha ka bobedi.
 - **Haeba o boloka ditedu,** **powered respirator** e hlephileng (PAPR: sekwaho kapa helmete e nang le fene e fanang ka moya o sefilweng) ha e hloke ho kwala sefahlehong.
@@ -99,7 +99,7 @@ HSE e re respirator "ka tlwaelo ha e hlokahale" moo ho lekanya boima le ho tswak
 
 - bula mekotla kapa o tshela phofo;
 - lekanya boima ba diphofo mme o di hudua ka metsing;
-- fala, o koropa ka pampiri ya lehlabathe kapa o sila glaze e omileng kapa bisque;
+- fala, o hohla ka pampiri ya lehlabathe kapa o sila glaze e omileng kapa bisque;
 - etsa tlhwekiso efe kapa efe e omileng, kapa o ntsha ditshila ka hara vacuum;
 - fafatsa glaze (ka hara booth: sheba ka tlase).
 
@@ -111,18 +111,18 @@ HSE e re respirator "ka tlwaelo ha e hlokahale" moo ho lekanya boima le ho tswak
 
 ## Ho hlwekisa, diaparo le matsoho {#cleaning}
 
-Lerole le dulang fatshe, dibentjheng le diaparong le kgutlela moyeng nako e nngwe le e nngwe ha le ferekanywa. Ka morao ho ho tshwara ka bonolo, ho hlwekisa ka metsi ke mokgwa o nang le thuso ka ho fetisisa oo o ka bang le oona.
+Lerole le dulang fatshe, dibentjheng le diaparong le kgutlela moyeng nako e nngwe le e nngwe ha le ferekanywa. Ka morao ho ho tshwara ka bonolo, ho hlwekisa ka metsi ke mokgwa o nang le thuso ka ho fetisisa oo o ka bang le wona.
 
 ### Hlwekisa ka metsi
 
 - **Koropa mme o hlakole ka metsi.** University of Utah e kgothaletsa ho koropa fatshe le dibaka tsa mosebetsi ka metsi letsatsi le leng le le leng, mme HSE e kopa dibaka tsa mosebetsi ho hlatswa qetellong ya letsatsi le leng le le leng. Lapeng, re sisinya ho hlakola le ho koropa ka morao ho nako e nngwe le e nngwe ya ho tswaka.
-- **Le ka mohla o se ke wa fiela ho omileng, wa borosola ho omileng kapa wa sebedisa moya o hatelletsweng.** OSHA e thibela tsena moo di eketsang ho pepesehelwa, mme HSE e re le ka mohla o se ke wa borosola kapa wa fokela lerole letlalong kapa diaparong.
-- **Hlwesetsa feela ka mochini o etseditsweng lerole le lesesane le kotsi:** **HEPA** ho US (sefe se tshwarang bonyane 99.97% ya dikarolwana tse bophara ba 0.3 µm), kapa bonyane **dust Class M** ho UK le EU. Dibakeng tse ding, batla tekanyo e lekanang. Di-vacuum tse tlwaelehileng tsa lebenkele le tsa lapeng ha di a lekanyetswa ka mokgwa ona, mme re ne re ke ke ra di sebedisa, kaha lerole le lesesane le ka feta la tswa ka moo moya o tswang teng. Rwala respirator ya hao ho ntsha ditshila ka hara e nngwe.
+- **Le ka mohla o se ke wa fiela ho omileng, wa borosola ho omileng kapa wa sebedisa moya o hatelletsweng.** OSHA e thibela tsena moo di eketsang ho pepesehelwa, mme HSE e re le ka mohla o se ke wa borosola kapa wa fokela lerole ho tswa letlalong kapa diaparong.
+- **Hlwekisa ka vacuum feela ka mochini o etseditsweng lerole le lesesane le kotsi:** **HEPA** ho US (sefe se tshwarang bonyane 99.97% ya dikarolwana tse bophara ba 0.3 µm), kapa bonyane **dust Class M** ho UK le EU. Dibakeng tse ding, batla tekanyo e lekanang. Di-vacuum tse tlwaelehileng tsa lebenkele le tsa lapeng ha di a lekanyetswa ka mokgwa ona, mme re ne re ke ke ra di sebedisa, kaha lerole le lesesane le ka feta la tswa ka moo moya o tswang teng. Rwala respirator ya hao ho ntsha ditshila ka hara e nngwe.
 
 ### Diaparo, dijo le matsoho
 
-- **Rwala diaparo tsa studio feela** tsa lesela le lohilweng haufi le sa tshwareng lerole, mme o di hlatswe hangata (Utah e sisinya beke le beke), ka thoko ho diaparo tse ding. HSE e hlokomela hore diaparo tse tletseng lerole di tswela pele ho o pepesetsa ka morao ho hore mosebetsi o fele, kahoo re sisinya ho fetola pele o kena ka hara ntlo yohle.
-- **Ha ho ho ja, ho nwa kapa ho tsuba ka studio.** Jwalo ka ha Digitalfire e beha, "motho ha a tshwanela ho ferekanya barium carbonate le tswekere ya tafole ha a etsa kofi". Tshwaya setshelo se seng le se seng.
+- **Apara diaparo tsa studio feela** tsa lesela le lohilweng haufi le sa tshwareng lerole, mme o di hlatswe hangata (Utah e sisinya beke le beke), ka thoko ho diaparo tse ding. HSE e hlokomela hore diaparo tse tletseng lerole di tswela pele ho o pepesetsa ka morao ho hore mosebetsi o fele, kahoo re sisinya ho fetola pele o kena ka hara ntlo yohle.
+- **Ha ho ho ja, ho nwa kapa ho tsuba ka studio.** Jwalo ka ha Digitalfire e beha, "motho ha a lokela ho ferekanya barium carbonate le tswekere ya tafole ha a etsa kofi". Tshwaya setshelo se seng le se seng.
 - **Hlapa matsoho** pele o ja, o nwa, o tsuba kapa o sebedisa ntlwana, mme o hlwekise tlasa manala a hao. Sebedisa metsi a futhumetseng le sesepa se bonolo ho e na le sehlwekisi se hohlang.
 
 Bakeng sa ho boloka lerole le metswako di le hole le bana le diphoofolo tsa lapeng, sheba [O se ke wa tshela lelapa la hao tjhefo](/guides/home-safety).
@@ -134,9 +134,9 @@ Bakeng sa ho boloka lerole le metswako di le hole le bana le diphoofolo tsa lape
 **Local exhaust ventilation** (LEV) e tshwara lerole moo le etswang teng: sekwaho kapa sebaka se kwetsweng hodima mosebetsi, se nang le fene e hulang moya hole le sefahleho sa hao le ho o ntsha ka tlung. Ho lekanya boima ke moo bongata ba lerole bo etswang teng, kahoo HSE e hlalosa seteishene sa ho lekanya boima se kwetsweng se nang le pele e bulehileng hanyenyane, mme Digitalfire sekwaho se nang le masoba a malelele ka hodima sekala. Haeba o na le e nngwe, keletso ya sebaka sa mosebetsi ya HSE e a sebetsa:
 
 - e boloke e le hole le menyako, difestere le ditsela tsa ho tsamaya, hobane moya o fokang o e hlola;
-- kenya **moya o hloekileng wa tlatsetso** ({{en: make-up air}}, moya o motjha o nkelang sebaka seo fene e se tlosang, ka sekgeo sa monyako, festere kapa lesoba la ho kena);
+- kenya **moya o hlwekileng wa tlatsetso** ({{en: make-up air}}, moya o motjha o nkelang sebaka seo fene e se tlosang, ka sekgeo sa monyako, festere kapa lesoba la ho kena);
 - romela moya o tswang kantle, hole le menyako, difestere le moo moya o kenang teng;
-- hlahloba hore e buletsoe mme e a sebetsa pele o qala.
+- hlahloba hore e buletswe mme e a sebetsa pele o qala.
 
 Ha ho mohlodi o fanang ka dipalo tsa phallo ya moya bakeng sa sekwaho sa boithabiso. Ntle le sekwaho, itshetlehe ka ho tshwara ka bonolo, respirator le ho hlwekisa ka metsi.
 
@@ -144,8 +144,8 @@ Ha ho mohlodi o fanang ka dipalo tsa phallo ya moya bakeng sa sekwaho sa boithab
 
 HSE e lemosa hore ho fafatsa "ho ka hlahisa mouwane o nang le RCS" (respirable crystalline silica), le hore "meuwane ya glaze e omella kapele mme e fetoha lerole". Mohlodi o mong le o mong oo re o fumaneng o re ho fafatswe feela ka hare ho booth e ntshang moya.
 
-- HSE e batla sebaka se kwetsweng se ntshang moya mme, "moo ho kgonehang, booth e nang le metsi ka morao", e tshwarang mofafatsi o fetileng metsing.
-- Sebedisa turntable ka hara booth, rwala diatlana tsa nitrile le respirator, mme o hlwekise booth le sefe ya yona pele mofafatsi o fetileng o omella.
+- HSE e batla sebaka se kwetsweng se ntshang moya mme, "moo ho kgonehang, booth e nang le metsi ka morao", e tshwarang glaze e qhalaneng ha ho fafatswa (overspray) metsing.
+- Sebedisa turntable ka hara booth, rwala diatlana tsa nitrile le respirator, mme o hlwekise booth le sefe ya yona pele glaze e qhalaneng ha ho fafatswa (overspray) e omella.
 - Ho tlosa lerole ho bisque ka borosolo pele ho kenngwa glaze ho etsa lerole le hona; re sisinya seponjhe se kolobileng ho e na le hoo.
 
 > [!WARNING]
@@ -155,7 +155,7 @@ HSE e lemosa hore ho fafatsa "ho ka hlahisa mouwane o nang le RCS" (respirable c
 
 ### Seo ho tjhesa ho se ntshang
 
-Ho tjhesa ho hong le ho hong ho ntsha mosi, le ha e le ka letsopa le sa tswakwang. Metsi le carbon dioxide di a tswa, ka "carbon monoxide e nyenyane" ho tswa ho tjheseng ha dintho tsa tlhaho, mme Dave Finkelnburg, ha a ngola ho Ceramics Monthly, o bitsa monyetla wa carbon monoxide "kotsi ya hanghang ka ho fetisisa". **Carbon monoxide** (CO) ke kgase e timang mmele oksijene, e bakang mokgathala, hlooho e opang le ho tsekela. Sulfure ka har’a ball clay le letsopa la stoneware e fa ho tjhesa ha bisque monko wa yona wa mahe a bodileng, mme mosi wa sulfure o tjhesa mahlo, nko le matshwafo.
+Ho tjhesa ho hong le ho hong ho ntsha mosi, le ha e le ka letsopa le sa tswakwang. Metsi le carbon dioxide di a tswa, ka "carbon monoxide e nyenyane" ho tswa ho tjheseng ha dintho tsa tlhaho, mme Dave Finkelnburg, ha a ngola ho Ceramics Monthly, o bitsa monyetla wa carbon monoxide "kotsi ya hanghang ka ho fetisisa". **Carbon monoxide** (CO) ke kgase e timang mmele oksijene, e bakang mokgathala, hloho e opang le ho tsekela. Sulfure ka hara ball clay le letsopa la stoneware e fa ho tjhesa ha bisque monko wa yona wa mahe a bodileng, mme mosi wa sulfure o tjhesa mahlo, nko le matshwafo.
 
 Metswako ya glaze e eketsa ho feta. Di-oxide tse ding tsa tshepe di etsa mosi, "haholoholo koporo, zinc, manganese", e ka bakang **metal fume fever**, bolwetse bo nang le ho bata le feberu. Loto (lead, Pb) e "kotsi ka ho kgetheha", University of Utah e rialo, hobane e "fetoha mouwane motjhesong o tlase ka tekanyo": ha e tjheswa ho fihla motjhesong wa stoneware, "loto e tla fetoha mouwane". Fluorspar, cryolite le lepidolite di ntsha metswako ya fluorine. Ha ho motho ya phatlaladitseng tekanyo ho tswa ho di-kiln tsa boithabiso, kahoo re sisinya ho ntsha mosi nakong e nngwe le e nngwe ya ho tjhesa.
 
@@ -164,7 +164,7 @@ Metswako ya glaze e eketsa ho feta. Di-oxide tse ding tsa tshepe di etsa mosi, "
 **Downdraft vent** ke yuniti e nyenyane ya fene e hoketsweng ho kiln ({{en: kiln}}). E hula moya o monyenyane ho tswa ka kamoreng ya ho tjhesa, e o hlapholla ka moya wa kamore mme e o isa kantle ka phala, e tshwara mosi pele o fihla ka kamoreng. Moetsi wa di-kiln Skutt o re baetsi bohle ba di-kiln ba kgothaletsa e nngwe.
 
 - **E hloka moya wa tlatsetso.** EnviroVent 2 ya Skutt e romela 140 cubic feet (hoo e ka bang 4 m³) ya moya kantle motsotso o mong le o mong, mme o mongata o lekanang o tshwanela ho kena hape.
-- **E tlosa "mosi o kotsi feela, eseng motjheso"** (Skutt), mme e tshwanela ho sebetsa ka boikemelo ho tswa ho futhumatseng le ho phodiseng ha moaho.
+- **E tlosa "mosi o kotsi feela, eseng motjheso"** (Skutt), mme e lokela ho sebetsa ka boikemelo ho tswa ho futhumatseng le ho phodiseng ha moaho.
 - **E ise kantle ka phala,** hole le difestere, menyako le moo moya o kenang teng. Finkelnburg o kgothaletsa fene ya squirrel-cage (centrifugal), eseng fene ya propeller.
 - Melao e meng ya lehae e hloka vent ya kiln, kahoo hlahloba ya heno.
 
@@ -174,7 +174,7 @@ Metswako ya glaze e eketsa ho feta. Di-oxide tse ding tsa tshepe di etsa mosi, "
 
 - Re sisinya karatjhe, shete kapa kamore e behetsweng kiln thoko ho e na le sebaka sa ho dula, le eo o ka e kwalelang bana le diphoofolo tsa lapeng, jwalo ka ha Skutt e eletsa.
 - **Dibaka tsa ho siya.** Mehlodi e a fapana: Skutt e bolela bonyane 18 in (46 cm) ho tswa leboteng lefe kapa lefe kapa motswako o **ka tjhang** (eng kapa eng e ka tjhang), ha CIRMA, mo-inshorense wa Connecticut, a sisinya 3 ft (0.9 m) ho tswa ho eng kapa eng e ka tjhang. Latela buka ya tataiso ya kiln ya hao; ntle le yona, boloka 18 in ho tswa maboteng le 3 ft ho tswa ho eng kapa eng e ka tjhang.
-- **Fatshe.** Sebedisa fatshe le sa tjheng le jwalo ka konkereiti kapa dithaele tsa seramiki, le ka mohla lehong, khaphete kapa vinyl. Boloka lehong, pampiri le di-solvent di le hole le kiln.
+- **Fatshe.** Sebedisa fatshe le sa tjheng le jwalo ka konkereiti kapa dithaele tsa seramiki, le ka mohla eseng lehong, khaphete kapa vinyl. Boloka lehong, pampiri le di-solvent di le hole le kiln.
 - **Motlakase.** CIRMA e kgothaletsa potoloho e ikgethang ya motlakase, ha ho dithapo tsa katoloso kapa disireletsi tsa motlakase o phahameng, ho ntsha polake pakeng tsa ho tjhesa, le setima-mollo sebakeng sa 25 ft (7.6 m).
 - **Motjheso wa kamore.** Skutt e re o boloke kamore e le ka tlase ho {{38 °C; 100 °F}}, ho seng jwalo selaodi se ka tima kiln. Kaha vent ha e tlose motjheso, kamore e nyenyane e ka hloka fene hape. Thibela dihlooho tsa di-sprinkler le disensara tsa motjheso ho dula ka kotloloho ka hodima kiln.
 - **Alamo ya carbon monoxide.** Ha re a fumana molao o hlokang e nngwe bakeng sa kiln ya motlakase, empa dintho tsa tlhaho tse tjhang di etsa CO, kahoo alamo ka kamoreng ya kiln le dikamoreng tse haufi le yona ke kgato e utlwahalang, e theko e tlase (sheba [O se ke wa tshela lelapa la hao tjhefo](/guides/home-safety)).
@@ -183,31 +183,31 @@ Raku e etsa mosi o mongata le CO; Utah e eletsa ho e etsa kantle, hole le moo mo
 
 ## Metswako e hlokang tlhokomelo e kgolo {#materials}
 
-Metswako e mengata ya glaze, ho kenyeletswa silica, letsopa, di-feldspar le di-frit, haholoholo ke kotsi ya lerole, eo mekgwa e ka hodimo e e laolang. Lenaane le lekgutshwane le tjhefo ka bolona, ka ho hema, ho kwenya kapa ho ama letlalo. Digitalfire e eketsa ka hore di-stain ka kakaretso di bolokehile haholo ho feta di-oxide tse tala, le hore "di-glaze tse sa lekalekaneng tse ntshang ditshepe tse tjhefo di ka etswa ho tswa metswakong efe kapa efe": polokeho ya dijo e itshetlehile ka recipe yohle, eseng motswakong o le mong.
+Metswako e mengata ya glaze, ho kenyeletswa silica, letsopa, di-feldspar le di-frit, haholoholo ke kotsi ya lerole, eo mekgwa e ka hodimo e e laolang. Lenane le lekgutshwane le tjhefo ka bolona, ka ho hema, ho kwenya kapa ho ama letlalo. Digitalfire e eketsa ka hore di-stain ka kakaretso di bolokehile haholo ho feta di-oxide tse tala, le hore "di-glaze tse sa lekalekaneng tse ntshang ditshepe tse tjhefo di ka etswa ho tswa metswakong efe kapa efe": polokeho ya dijo e itshetlehile ka recipe yohle, eseng motswakong o le mong.
 
-**IARC group** ke sehlopha sa kankere: Group 1 e bolela "e bakang kankere ho batho", Group 2A "e ka nnang ya baka kankere ho batho", Group 2B "mohlomong e baka kankere ho batho", le Group 3 "e sa keng ya behwa sehlopheng mabapi le ho baka kankere ho batho", e bolelang bopaki bo bonyenyane haholo ba ho ahlola ka tsela efe kapa efe.
+**IARC group** ke sehlopha sa kankere: Group 1 e bolela "e bakang kankere ho batho", Group 2A "e nang le monyetla o moholo wa ho baka kankere ho batho (probably)", Group 2B "e ka nnang ya baka kankere ho batho (possibly)", le Group 3 "e sa keng ya behwa sehlopheng mabapi le ho baka kankere ho batho", e bolelang bopaki bo bonyenyane haholo ba ho ahlola ka tsela efe kapa efe.
 
 Table: Metswako ya glaze e hlokang tlhokomelo e eketsehileng
 Label: Metswako e hlokang tlhokomelo e kgolo
 
-| Motswako                                    | Kotsi                                                                                                                                                                                                                                                       | Boitshireletso                                                                                                                      |
-| ------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Metswako ya loto (Pb) le di-lead frit       | "E tjhefo haholo ka ho hemesetswa kapa ho kwentswa"; ha e tjheswa ho fihla motjhesong wa stoneware, loto e fetoha mouwane.                                                                                                                                  | Qoba; Digitalfire e re ditsebi feela. Nka e le hore glaze efe kapa efe e sa ngolwang "lead-free" kapa "leadless" e na le loto (Pb). |
-| Barium carbonate                            | Ha e qhibidihe metsing empa e qhibidiha asiting ya mpa; e ama pelo le mesifa (ho otla ha pelo ho sa tlwaelehang, potassium e tlase).                                                                                                                        | Barium frit kapa strontium moo recipe e dumellang; respirator; setshelo se tshwailweng.                                             |
-| Manganese dioxide                           | Lerole kapa mosi o ka baka **manganism**, bolwetse ba methapo bo tshwanang le bolwetse ba Parkinson, ka tlwaelo ka morao ho dilemo tse 1 ho isa ho 3 tsa ho pepesehelwa. Mosi o ka baka metal fume fever.                                                   | Di-stain tse ntsho ka dipersente tse tlase ho e na le hoo; ntsha mosi wa kiln.                                                      |
-| Potassium dichromate le chrome oxide        | Chromium(VI), jwalo ka ho dichromate, ke IARC Group 1. Lenaane leo ha le akaretse chromium(III), jwalo ka ho chrome oxide.                                                                                                                                  | Qoba dichromate. Re nka chrome oxide e le e kotsi e nyenyane haholo, empa boloka lerole la yona le le tlase.                        |
-| Cobalt                                      | Matswai a cobalt(II) a qhibidihang IARC 2A; cobalt(II) oxide 2B; Co₃O₄ e ntsho Group 3. Cobalt carbonate e hlophisitswe ho EU e le e ka bakang kankere ha e hemesetswa, e ka senyang tswalo mme e belaelwang e baka bokowa ba lefutso (H350i, H360F, H341). | Boloka lerole le le tlase; di-stain bakeng sa tse ntsho.                                                                            |
-| Metswako ya nickel                          | Hara tse tsejwang kapa tse ka nnang tsa baka kankere ho batho tsa University of Utah.                                                                                                                                                                       | Di-stain ho e na le dipersente tse phahameng.                                                                                       |
-| Cadmium le selenium, tse tala kapa di-stain | Metswako ya cadmium e hara tse tsejwang kapa tse ka nnang tsa baka kankere ho batho tsa Utah.                                                                                                                                                               | "Ke ditsebi feela" (Digitalfire); bala SDS ya stain efe kapa efe.                                                                   |
-| Antimony le vanadium                        | Trivalent antimony (jwalo ka ho antimony trioxide) IARC 2A; vanadium "e tjhefo haholo ka ho hemesetswa".                                                                                                                                                    | Vanadium bakeng sa ditsebi feela; boloka lerole la antimony le le tlase.                                                            |
-| Koporo le zinc                              | Mosi wa kiln o ka baka metal fume fever; zinc oxide e tala "ka kakaretso ha e nkwe e le kotsi".                                                                                                                                                             | Ntsha mosi wa kiln.                                                                                                                 |
-| Lithium carbonate                           | "E tjhefo haholo ka ho hemesetswa". Komiti ya ditsebi ya EU e phethetse ka hore e ka ntsha tswalo kotsi, lesea le ka popelong le bana ba anyeswang; kamohelo ya semmuso e ne e sa tiiswa ha re ne re hlahloba.                                              | Diatlana le respirator; boloka e le hole le bana. Re sisinya tlhokomelo e eketsehileng boimaneng le ha o anyesa.                    |
-| Borax le boric acid                         | E hlophisitswe ho EU e le "e ka senyang tswalo; e ka senyang lesea le ka popelong".                                                                                                                                                                         | Diatlana; boron ho tswa ho frit moo o ka kgonang.                                                                                   |
-| Soda ash, potash, alkaline feldspars        | Di tshwenya letlalo.                                                                                                                                                                                                                                        | Diatlana.                                                                                                                           |
-| Fluorspar, cryolite, lepidolite             | Di ntsha dikgase tsa fluorine ha di tjheswa; fluorspar e boetse e tshwenya letlalo.                                                                                                                                                                         | Ntsha mosi wa kiln ho ya kantle; diatlana.                                                                                          |
-| Talc                                        | IARC 2A ho tloha ka July 2024; talc e silafaditsweng ka asbestos e balwa e le asbestos, Group 1.                                                                                                                                                            | Talc e bataletseng (eseng ya dikgwele), e se nang asbestos; hlahloba SDS ya yona.                                                   |
+| Motswako                                    | Kotsi                                                                                                                                                                                                                                                   | Boitshireletso                                                                                                                      |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Metswako ya loto (Pb) le di-lead frit       | "E tjhefo haholo ka ho hemuwa kapa ho kwenngwa"; ha e tjheswa ho fihla motjhesong wa stoneware, loto e fetoha mouwane.                                                                                                                                  | Qoba; Digitalfire e re ditsebi feela. Nka e le hore glaze efe kapa efe e sa ngolwang "lead-free" kapa "leadless" e na le loto (Pb). |
+| Barium carbonate                            | Ha e qhibidihe metsing empa e qhibidiha asiting ya mpa; e ama pelo le mesifa (ho otla ha pelo ho sa tlwaelehang, potassium e tlase).                                                                                                                    | Barium frit kapa strontium moo recipe e dumellang; respirator; setshelo se tshwailweng.                                             |
+| Manganese dioxide                           | Lerole kapa mosi o ka baka **manganism**, bolwetse ba methapo bo tshwanang le bolwetse ba Parkinson, ka tlwaelo ka morao ho dilemo tse 1 ho isa ho 3 tsa ho pepesehelwa. Mosi o ka baka metal fume fever.                                               | Di-stain tse ntsho ka dipersente tse tlase ho e na le hoo; ntsha mosi wa kiln.                                                      |
+| Potassium dichromate le chrome oxide        | Chromium(VI), jwalo ka ho dichromate, ke IARC Group 1. Lenane leo ha le akaretse chromium(III), jwalo ka ho chrome oxide.                                                                                                                               | Qoba dichromate. Re nka chrome oxide e le e kotsi e nyenyane haholo, empa boloka lerole la yona le le tlase.                        |
+| Cobalt                                      | Matswai a cobalt(II) a qhibidihang IARC 2A; cobalt(II) oxide 2B; Co₃O₄ e ntsho Group 3. Cobalt carbonate e hlophisitswe ho EU e le e ka bakang kankere ha e hemuwa, e ka senyang tswalo mme e belaelwang e baka bokowa ba lefutso (H350i, H360F, H341). | Boloka lerole le le tlase; di-stain bakeng sa tse ntsho.                                                                            |
+| Metswako ya nickel                          | Hara tse tsejwang kapa tse ka nnang tsa baka kankere ho batho tsa University of Utah.                                                                                                                                                                   | Di-stain ho e na le dipersente tse phahameng.                                                                                       |
+| Cadmium le selenium, tse tala kapa di-stain | Metswako ya cadmium e hara tse tsejwang kapa tse ka nnang tsa baka kankere ho batho tsa Utah.                                                                                                                                                           | "Ke ditsebi feela" (Digitalfire); bala SDS ya stain efe kapa efe.                                                                   |
+| Antimony le vanadium                        | Trivalent antimony (jwalo ka ho antimony trioxide) IARC 2A; vanadium "e tjhefo haholo ka ho hemuwa".                                                                                                                                                    | Vanadium bakeng sa ditsebi feela; boloka lerole la antimony le le tlase.                                                            |
+| Koporo le zinc                              | Mosi wa kiln o ka baka metal fume fever; zinc oxide e tala "ka kakaretso ha e nkwe e le kotsi".                                                                                                                                                         | Ntsha mosi wa kiln.                                                                                                                 |
+| Lithium carbonate                           | "E tjhefo haholo ka ho hemuwa". Komiti ya ditsebi ya EU e phethetse ka hore e ka ntsha tswalo kotsi, lesea le ka popelong le bana ba anyeswang; kamohelo ya semmuso e ne e sa tiiswa ha re ne re hlahloba.                                              | Diatlana le respirator; boloka e le hole le bana. Re sisinya tlhokomelo e eketsehileng boimaneng le ha o anyesa.                    |
+| Borax le boric acid                         | E hlophisitswe ho EU e le "e ka senyang tswalo; e ka senyang lesea le ka popelong".                                                                                                                                                                     | Diatlana; boron ho tswa ho frit moo o ka kgonang.                                                                                   |
+| Soda ash, potash, alkaline feldspars        | Di tshwenya letlalo.                                                                                                                                                                                                                                    | Diatlana.                                                                                                                           |
+| Fluorspar, cryolite, lepidolite             | Di ntsha dikgase tsa fluorine ha di tjheswa; fluorspar e boetse e tshwenya letlalo.                                                                                                                                                                     | Ntsha mosi wa kiln ho ya kantle; diatlana.                                                                                          |
+| Talc                                        | IARC 2A ho tloha ka July 2024; talc e silafaditsweng ka asbestos e balwa e le asbestos, Group 1.                                                                                                                                                        | Talc e bataletseng (eseng ya dikgwele), e se nang asbestos; hlahloba SDS ya yona.                                                   |
 
-Borax, boric acid, soda ash le potash di qhibidiha metsing, kahoo re di nka e le tse nang le monyetla o moholo ka ho fetisisa wa ho monywa ke letlalo le robegileng kapa ho kwenngwa ho tswa matsohong a sa hlatsuwang.
+Borax, boric acid, soda ash le potash di qhibidiha metsing, kahoo re di nka e le tse nang le monyetla o moholo ka ho fetisisa wa ho monywa ke letlalo le robehileng kapa ho kwenngwa ho tswa matsohong a sa hlatsuwang.
 
 > [!NOTE]
 > Haeba recipe e hloka barium carbonate e tala, manganese e ngata, kapa motswako ofe kapa ofe wa loto (Pb) kapa cadmium, batla mofuta o sebedisang frit kapa stain ho e na le hoo. Glazecalc e ka bapisa khemistri ya ya pele le phapanyetsano; ebe o leka glaze e ntjha.
@@ -217,18 +217,18 @@ Borax, boric acid, soda ash le potash di qhibidiha metsing, kahoo re di nka e le
 ### Letlalo
 
 - **Rwala diatlana** bakeng sa glaze e metsi kapa e omileng; Utah e re di "tshwanela ho rwalwa". HSE e bolela nitrile bakeng sa ho fafatsa. Ha ho mohlodi o bapisitseng metswako ya diatlana, kahoo re sisinya nitrile bakeng sa mosebetsi wohle wa glaze.
-- **Ditrili tsa tshireletso ha se diatlana.** HSE: "'Ditrili tsa tshireletso' ha se 'diatlana tsa metsi'".
-- Lerole la silica le mosebetsi o metsi ka bobedi di baka **contact dermatitis** (letlalo le lefubedu, le bohloko, le petsohileng), mme letlalo le petsohileng le kenya metswako. Hlapa ka metsi a futhumetseng le sesepa se bonolo, mme o sebedise trili ya ka morao ho mosebetsi.
-- **Kwahela maqeba.** Metswako ya barium, ka mohlala, ha e nkwe e feta letlalong le phehileng, empa e ka feta letlalong le robegileng.
+- **Ditlolo tsa tshireletso (barrier creams) ha se diatlana.** HSE: "'Ditlolo tsa tshireletso' ha se 'diatlana tsa metsi'".
+- Lerole la silica le mosebetsi o metsi ka bobedi di baka **contact dermatitis** (letlalo le lefubedu, le bohloko, le petsohileng), mme letlalo le petsohileng le kenya metswako. Hlapa ka metsi a futhumetseng le sesepa se bonolo, mme o sebedise setlolo sa ka morao ho mosebetsi (after-work cream).
+- **Kwahela maqeba.** Metswako ya barium, ka mohlala, ha e nkwe e feta letlalong le sa robehileng, empa e ka feta letlalong le robehileng.
 
 ### Mahlo
 
 - Rwala digalase tsa polokeho ha o sila disengwathwana tse kentsweng glaze. Re boetse re di sisinya ha o tshela diphofo.
-- **Ho sheba ka har’a kiln e tjhesang.** Di-kiln di ntsha mahlaseli a **infrared** (motjheso oo o ke keng wa o bona) a "ka bakang cataracts". Meriti e kgothaletswang ya digalase tse lekantsweng IR e a fapana: 1.7 ho isa ho 3.0 (University of Utah) le 2.0 ho isa ho 5.0 (University of Calgary). Moriti wa 3 o wela ka har’a ka bobedi; eba lefifi ho feta haeba matheba a bonahala ponong ya hao.
+- **Ho sheba ka hara kiln e tjhesang.** Di-kiln di ntsha mahlaseli a **infrared** (motjheso oo o ke keng wa o bona) a "ka bakang cataracts". Meriti e kgothaletswang ya digalase tse lekantsweng IR e a fapana: 1.7 ho isa ho 3.0 (University of Utah) le 2.0 ho isa ho 5.0 (University of Calgary). Moriti wa 3 o wela ka hara ka bobedi; eba lefifi ho feta haeba matheba a bonahala ponong ya hao.
 
 ## Ho bala safety data sheet (SDS) {#safety-data-sheets}
 
-**Safety data sheet** (SDS; tsa kgale di re MSDS) ke tokomane ya mofani mabapi le dikahare tsa sehlahiswa, dikotsi le ho se tshwara. Motswako o mong le o mong o motala le glaze e nngwe le e nngwe ya kgwebo e tshwanela ho ba le e nngwe; sheba leqepheng la sehlahiswa kapa o botse mofani. E na le dikarolo tse 16, mme tse pedi di bohlokwa ka ho fetisisa:
+**Safety data sheet** (SDS; tsa kgale di re MSDS) ke tokomane ya mofani mabapi le dikahare tsa sehlahiswa, dikotsi le ho se tshwara. Motswako o mong le o mong o motala le glaze e nngwe le e nngwe ya kgwebo e lokela ho ba le e nngwe; sheba leqepheng la sehlahiswa kapa o botse mofani. E na le dikarolo tse 16, mme tse pedi di bohlokwa ka ho fetisisa:
 
 - **Karolo ya 2, Tsebiso ya kotsi:** sehlopha, **lentswe la letshwao** le jwalo ka "Danger", **ditshwantsho tsa temoso** (matshwao a manyenyane a temoso) le dipolelo tsa kotsi.
 - **Karolo ya 8, Taolo ya ho pepesehelwa le tshireletso ya botho:** meedi ya ho pepesehelwa, **taolo ya boenjiniere** e hlokahalang (ho ntsha moya le ho hula moya) le disebediswa tsa tshireletso tse lokelang ho rwalwa.

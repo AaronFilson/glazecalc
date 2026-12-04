@@ -1,0 +1,139 @@
+{
+  "language": "ak",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:silica.recommended#59",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Recommended by {abbr}",
+      "backTranslation": "What {abbr} specifies/recommends",
+      "translated": "Deɛ {abbr} kyerɛ",
+      "proposedFix": "Deɛ {abbr} kamfo",
+      "rationale": "'kyerɛ' means 'shows/specifies'; 'kamfo' ('recommends') matches English 'Recommended by' and neighboring silica.recommendedBy ('kamfo')."
+    },
+    {
+      "id": "i18n-json:guides:food.category.cooking#92",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Cooking ware of any size, and packaging and storage vessels over 3 L",
+      "backTranslation": "Cooking ware of any size, and boxes/packaging [lit. 'adaka'] and storage vessels exceeding 3 L [> 3 L]",
+      "translated": "Anoa nkukuo kɛseɛ biara, ne adaka ne kora nkukuo a ɛboro 3 L",
+      "proposedFix": "Anoa nkukuo kɛseɛ biara, ne nneɛma-hyɛ (packaging) ne kora nkukuo a ɛboro 3 L",
+      "rationale": "'adaka' means 'box', slightly narrow for ceramic food 'packaging' vessels; threshold '> 3 L' is preserved accurately."
+    },
+    {
+      "id": "i18n-json:records:low-hazard-nuisance-dust-avoid-breathing-kaq1hg#341",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Low hazard nuisance dust; avoid breathing it.",
+      "backTranslation": "Low-hazard nuisance dust [lit. dust that troubles/bothers the mind, 'ɛhaw adwene']; avoid breathing it.",
+      "translated": "Mfuturo a ɛhaw adwene a asiane sua; kwati ne home.",
+      "proposedFix": "Mfuturo kwa (nuisance dust) a asiane sua; kwati ne home.",
+      "rationale": "'Mfuturo a ɛhaw adwene' ('dust that troubles the mind') is a literal calque of English 'nuisance dust'; the inhalation precaution ('kwati ne home') remains intact."
+    },
+    {
+      "id": "i18n-json:records:a-light-firing-kaolinitic-westerwald-clay-145wnzk#384",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A light-firing, kaolinitic Westerwald clay (46% kaolinite, 18% mica, 25% quartz) from one of the main German clay miners, sold as milled clay powder. Its analysis and fineness are close to an English ball clay such as TWVA (about 28% alumina, 11.6% LOI), so it can stand in for one in glazes and engobes.",
+      "backTranslation": "A light-firing [lit. fires to light/brightness, 'ɛhye ma hann' — calque of 'light' as brightness rather than pale colour] kaolinitic Westerwald clay...",
+      "translated": "Kaolinitic Westerwald dɔteɛ a ɛhye ma hann (46% kaolinite, 18% mica, 25% quartz) firi Germany dɔteɛ-tufoɔ atitire no mu baako, a wɔtɔn sɛ dɔteɛ mfuturo a wɔayam. Ne nhwehwɛmu ne ne ketewa-yɛ bɛn English ball clay te sɛ TWVA (bɛyɛ 28% alumina, 11.6% LOI), enti ɛbɛtumi asi baako ananmu wɔ glaze ne engobes mu.",
+      "proposedFix": "Kaolinitic Westerwald dɔteɛ a ɛhye ma ahosuo fitaa-kusuu (light-firing) (46% kaolinite, 18% mica, 25% quartz) firi Germany dɔteɛ-tufoɔ atitire no mu baako, a wɔtɔn sɛ dɔteɛ mfuturo a wɔayam. Ne nhwehwɛmu ne ne ketewa-yɛ bɛn English ball clay te sɛ TWVA (bɛyɛ 28% alumina, 11.6% LOI), enti ɛbɛtumi asi baako ananmu wɔ glaze ne engobes mu.",
+      "rationale": "'ɛhye ma hann' ('fires to brightness') is a mild calque of English 'light-firing' (pale-coloured clay body); non-safety material description."
+    },
+    {
+      "id": "i18n-json:records:a-calcium-borate-frit-with-very-cmvn8f#393",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A calcium borate frit with very little silica, used as a concentrated source of boron and calcium. German suppliers sell it as a replacement for colemanite and Portabor that avoids their thickening of the slurry and their spitting in the kiln. Expansion is 76.2 x 10^-7/K, with softening at 670 °C. Sold by keramikbedarf-online.de and Rantzauer Töpferbedarf.",
+      "backTranslation": "...avoids the slurry's becoming-much [lit. 'pii-yɛ'] and its tearing-out/popping-out [lit. 'te-pue'] in the kiln...",
+      "translated": "Calcium borate frit a silica ketewa paa wɔ mu, a wɔde di dwuma sɛ boron ne calcium nneɛma a ɛbɔ mu. Germany adwuma-tɔn-bea tɔn no sɛ ananmusifoɔ ma colemanite ne Portabor a ɛkwati slurry no pii-yɛ ne ne te-pue wɔ kiln no mu. Trɛw yɛ 76.2 x 10^-7/K, a ɛyɛ mmerɛ wɔ 670 °C. keramikbedarf-online.de ne Rantzauer Töpferbedarf na ɛtɔn.",
+      "proposedFix": "Calcium borate frit a silica ketewa paa wɔ mu, a wɔde di dwuma sɛ boron ne calcium nneɛma a ɛbɔ mu. Germany adwuma-tɔn-bea tɔn no sɛ ananmusifoɔ ma colemanite ne Portabor a ɛkwati slurry no kyen-yɛ (thickening) ne ne pete-pue (spitting) wɔ kiln no mu. Trɛw yɛ 76.2 x 10^-7/K, a ɛyɛ mmerɛ wɔ 670 °C. keramikbedarf-online.de ne Rantzauer Töpferbedarf na ɛtɔn.",
+      "rationale": "'slurry no pii-yɛ' ('becoming many/much') is awkward for slurry thickening/gelling; non-safety technical description."
+    },
+    {
+      "id": "i18n-json:records:kaolin-group-clay-with-fine-tubular-1t3740v#408",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Kaolin-group clay with fine tubular particles; the parent rock is quartz and cristobalite and traces may remain (the brochure''s XRD shows both). Avoid breathing the dust.",
+      "backTranslation": "Kaolin-group clay with fine particles like water-ways/pipes; its parent rock [lit. childbirth rock, 'awoɔ boɔ'] is quartz and cristobalite...",
+      "translated": "Kaolin-kuw dɔteɛ a ɛwɔ nketewa te sɛ nsuo-kwan; n’awoɔ boɔ yɛ quartz ne cristobalite na kakraa bi bɛtumi aka (nhoma no XRD kyerɛ mmienu no nyinaa). Kwati mfuturo no home.",
+      "proposedFix": "Kaolin-kuw dɔteɛ a ɛwɔ nketewa a ɛte sɛ dorobɛn (tubular); boɔ a ɛfiri mu (parent rock) yɛ quartz ne cristobalite na kakraa bi bɛtumi aka (nhoma no XRD kyerɛ mmienu no nyinaa). Kwati mfuturo no home.",
+      "rationale": "'n’awoɔ boɔ' ('childbirth rock') is a literal calque of geological 'parent rock'; quartz/cristobalite identity and dust precaution are intact."
+    },
+    {
+      "id": "i18n-json:records:high-iron-volcanic-basalt-quarry-powder-xtnndc#449",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-iron volcanic basalt quarry powder from Ababi, Karangasem Regency, Bali, Indonesia, used raw as the primary colorant, flux, and silica-alumina source in Indonesian Cone 8–10 basalt stoneware glazes. XRF oxide analysis and ignition loss are from Sundari et al. (2024), Table 3.",
+      "backTranslation": "High-iron volcanic basalt quarry powder [Twi: 'muhumuhu' — unusual for stone powder] from Ababi...",
+      "translated": "Ogya-bepɔ basalt aboɔ-twa muhumuhu a dadeɛ (iron) dɔɔso wɔ mu a ɛfiri Ababi, Karangasem Regency, Bali, Indonesia, a wɔde di dwuma mono sɛ ahosuo-mafoɔ titire, flux, ne silica-alumina fibea wɔ Indonesia Cone 8–10 basalt stoneware glaze ahodoɔ mu. XRF oxide nhwehwɛmu ne ignition loss no firi Sundari et al. (2024), Table 3.",
+      "proposedFix": "Ogya-bepɔ basalt aboɔ-twa mfuturo a dadeɛ (iron) dɔɔso wɔ mu a ɛfiri Ababi, Karangasem Regency, Bali, Indonesia, a wɔde di dwuma mono sɛ ahosuo-mafoɔ titire, flux, ne silica-alumina fibea wɔ Indonesia Cone 8–10 basalt stoneware glaze ahodoɔ mu. XRF oxide nhwehwɛmu ne ignition loss no firi Sundari et al. (2024), Table 3.",
+      "rationale": "'muhumuhu' is unusual for ground stone powder; standard 'mfuturo' is clearer in Asante Twi."
+    },
+    {
+      "id": "i18n-json:records:not-classified-as-hazardous-lanxess-bayferrox-1qg631v#489",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Not classified as hazardous (Lanxess Bayferrox 180 M data; red iron oxide pigment). Nuisance dust; older Laguna SDS notes about 4% amorphous silica.",
+      "backTranslation": "Not classified as hazardous (Lanxess Bayferrox 180 M data; red iron oxide pigment). Nuisance dust [lit. dust that troubles the mind, 'ɛhaw adwene']; older Laguna SDS also notes about 4% amorphous silica.",
+      "translated": "Wɔnkyekyɛɛ mu sɛ asiane (Lanxess Bayferrox 180 M data; red iron oxide pigment). Mfuturo a ɛhaw adwene; Laguna SDS dedeɛ hyɛ bɛyɛ 4% amorphous silica nso.",
+      "proposedFix": "Wɔnkyekyɛɛ mu sɛ asiane (Lanxess Bayferrox 180 M data; red iron oxide pigment). Mfuturo kwa (nuisance dust); Laguna SDS dedeɛ hyɛ bɛyɛ 4% amorphous silica nso.",
+      "rationale": "Same literal calque 'Mfuturo a ɛhaw adwene' ('dust that troubles the mind') for 'Nuisance dust' as in #341."
+    },
+    {
+      "id": "i18n-json:regions:harmonized-with-eu-directive-84-500-1d9as69#540",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Harmonized with EU Directive 84/500/EEC; takes effect with the Law of Ukraine on Materials and Articles Intended to Come into Contact with Food.",
+      "backTranslation": "Harmonized with EU Directive 84/500/EEC; enters into force with Ukraine's Law on Materials and Articles Intended to Come into Contact with Food.",
+      "translated": "Wɔahyia no ne EU Directive 84/500/EEC; ɛhyɛ aseɛ yɛ adwuma ne Ukraine Mmara wɔ Nneɛma ne Akadeɛ a Wɔyɛɛ sɛ Ɛbɛka Aduane ho.",
+      "proposedFix": "Wɔahyia no ne EU Directive 84/500/EEC; ɛhyɛ aseɛ yɛ adwuma ne Ukraine Mmara wɔ Nneɛma ne Nneɛma a Wɔayɛ (Articles) a Wɔyɛɛ sɛ Ɛbɛka Aduane ho.",
+      "rationale": "'Akadeɛ' normally means 'tools/weapons/implements' rather than regulatory 'articles'; minor wording issue inside a law title."
+    },
+    {
+      "id": "i18n-json:safety:police-emergency-line-112-is-also-1pg1qum#815",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Police emergency line (112 is also primary).",
+      "backTranslation": "Police emergency helpline (112 also comes first / leads [lit. '112 nso di kan']).",
+      "translated": "Polisifoɔ ntɛmpɛ frɛ-bea (112 nso di kan).",
+      "proposedFix": "Polisifoɔ ntɛmpɛ frɛ-bea (112 nso yɛ nɔma titire).",
+      "rationale": "'di kan' means 'comes first/leads', slightly idiomatic for 'is also primary', though the caller still understands 112 is a primary emergency number."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "...and a school kiln guide reports metal bands at up to 460 °F (about 240 °C).",
+      "backTranslation": "...and a school kiln guide reports metal plates/sheets [lit. 'dadeɛ ntaabo' = metal boards] up to 460 °F (about 240 °C).",
+      "translated": "...na sukuu kiln akwankyerɛ bi bɔ amanneɛ wɔ dadeɛ ntaabo ho kɔsi 460 °F (bɛyɛ 240 °C).",
+      "proposedFix": "...na sukuu kiln akwankyerɛ bi bɔ amanneɛ wɔ dadeɛ nhama/bands a ɛkyekyere ho kɔsi 460 °F (bɛyɛ 240 °C).",
+      "rationale": "'dadeɛ ntaabo' ('metal boards/plates') slightly shifts 'metal bands', while preserving the burn hazard and exact temperatures (460 °F / 240 °C)."
+    },
+    {
+      "id": "guide:safe-mixing:cleaning#830",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "As Digitalfire puts it, \"one should not confuse barium carbonate with table sugar when preparing coffee\".",
+      "backTranslation": "As Digitalfire puts it, “nobody should mix up barium carbonate and sugar while making coffee”.",
+      "translated": "Sɛdeɛ Digitalfire ka no, “ɛnsɛ sɛ obi fra barium carbonate ne asikre bere a ɔreyɛ kɔfe”.",
+      "proposedFix": "Sɛdeɛ Digitalfire ka no, “ɛnsɛ sɛ obi fa barium carbonate sɛ asikre (confuse) bere a ɔreyɛ kɔfe”.",
+      "rationale": "'fra' means 'mix' rather than 'confuse/mistake for', though the safety takeaway (label containers and do not eat/drink in the studio) is unchanged."
+    }
+  ]
+}

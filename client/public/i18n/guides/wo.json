@@ -173,7 +173,7 @@
     "category": {
       "flat": "Këf yu mëneesul fees, walla yu xóotul lu ëpp 25 mm",
       "fillable": "Yeneen këf yu mënees fees",
-      "cooking": "Cini togg yu rëyaay bu nekk, ak këfi denc yu ëpp 3 L",
+      "cooking": "Cini togg yu rëyaay bu nekk, ak këfi mbaalaas ak denc yu ëpp 3 L",
       "rimBand": "Wetu ndaa ngir naan: ab bàngu 2 cm, ci biir ak ci biti",
       "rimArticle": "Wetu ndaa ngir naan: ab bàngu 20 mm ci biti wetu kow bi, ci ndaa bu nekk",
       "flatware": "Asiyet yi, yu xóotul lu ëpp 25 mm",
@@ -227,9 +227,9 @@
     },
     "judged": {
       "average": "yemoo ci 6 këf",
-      "each": "benn ci 6 yi",
+      "each": "benn bu nekk ci 6 yi",
       "averageOf": "yemoo ci {count} këf",
-      "eachOf": "benn ci {count} yi"
+      "eachOf": "benn bu nekk ci {count} yi"
     },
     "euRules": "Sàrti EU dañuy dox fii.",
     "law": "Tëral na ko <link>{law}</link>.",

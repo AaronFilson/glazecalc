@@ -5,23 +5,23 @@ lead: No haɗirtee mbulndi émail naatde e buuli maa e cuurki four naatde e gall
 
 ## Caɗeele mawɗe: mbulndi {#the-main-hazard}
 
-Caɗeele mawɗe juutɗe e golle émail{{en: glaze}} ko mbulndi, dow fof **silice cristalline respirable**{{en: respirable crystalline silica}}: toɓɓe quartz walla cristobalite (mbaadiiji cristal silice{{en: silica}}) pamare haa mbaawa yettaade luggiɗgol e buuli ɗii. Silice cristalline ina waawi wonde hedde 10 haa 60% e teddeendi émail yoorɗo oo, kadi ko ɓuri heewde e loopaje (gaa gaa kaolin{{en: kaolin}}) e feldspaths{{en: feldspar}} keewɗi ina njogii quartz moƴƴo kadi. Health and Safety Executive (HSE) mo UK wiyi ndee mbulndi “ina moƴƴi sanne kadi yiyotaako e les annoore no woorunoo”, ko noon suudu nannooru laaɓde wonaa seedantaagal wonde henndu nduu ina laaɓi.
+Caɗeele mawɗe juutɗe e golle émail{{en: glaze}} ko mbulndi, dow fof **silice cristalline respirable**{{en: respirable crystalline silica}}: toɓɓe quartz walla cristobalite (mbaadiiji cristal silice{{en: silica}}) pamare haa mbaawa yettaade luggiɗgol e buuli ɗii. Silice cristalline ina waawi wonde hedde 10 haa 60% e teddeendi émail yoorɗo oo, kadi ko ɓuri heewde e loopaje (gaa gaa kaolin{{en: kaolin}}) e feldspaths{{en: feldspar}} keewɗi ina njogii quartz seewɗo kadi. Health and Safety Executive (HSE) mo UK wiyi ndee mbulndi “ina seewi sanne kadi yiyotaako e les annoore no woorunoo”, ko noon suudu nannooru laaɓde wonaa seedantaagal wonde henndu nduu ina laaɓi.
 
 So foofaama waktuuji juutɗi, ina waawi addude **silicose**, ñaw buuli ngol HSE sifortoo hono “tiiɗɗo kadi ruttotaako” kadi baawngol “addude ŋakkere duumiinde e maayde yaawnde”. Ina waawi addude kadi **BPCO** (bronchopneumopathie chronique obstructive / COPD: bronchite juutnde e emphysème), nde simme ɓeydata bonnude. IARC, njuɓɓudi kanseer Fedde Winndereyankoore Cellal, ina waɗa silice cristalline foofaandi e Fedde 1, “cancérogène ngam yimɓe”.
 
 Silice waylotaako cuurki e four{{en: kiln}} oo, kadi émail ɓuuɓɗo wonaa caɗeele foofaango so wonaa fiƴƴaama: cuurki fiƴƴugol ina nawa silice kadi ina yoora wonta mbulndi (yiy Fiƴƴude, les ɗoo). Sahaa mo foti hakkile ko tuma nde kuutorgal ngal yoori: udditde saakuuji, peesude, jillude mbulndi e ndiyam, e laaɓnude toɓɓe, overspray e mbuuɗu nde ɗe njoori ngarti mbulndi tan.
 
-### Keeri jaɓgol
+### Keeri exposition
 
-Doosɗe nokku golle ina mbaɗa **keeri jaɓgol**: ko ɓuri heewde e silice ko gollotooɗo waawi foofde, hakkunde ñalawma waktuuji 8, e miligaraamuuji (mg) walla mikorogaraamuuji (µg, ujunnaaji miligaraam) e kala meeteer kuub henndu.
+Doosɗe nokku golle ina mbaɗa **keeri exposition**: ko ɓuri heewde e silice ko gollotooɗo waawi foofde, hakkunde ñalawma waktuuji 8, e miligaraamuuji (mg) walla mikorogaraamuuji (µg, ujunereɓal miligaraam (millièmes de milligramme)) e kala meeteer kuub henndu.
 
 Table: Keeri nokku golle ngam silice cristalline respirable (hakkunde waktuuji 8)
-Label: Keeri jaɓgol silice
+Label: Keeri exposition silice
 
 | Diiwaan            |                 Keeri | Binndi                                                                                      |
 | ------------------ | --------------------: | ------------------------------------------------------------------------------------------- |
 | Dowlaaji Dentuɗi   | 0,05 mg/m³ (50 µg/m³) | Keeri OSHA. Gollinooɓe ina poti fuɗɗaade waɗde golle e 25 µg/m³, “toɓɓere golle” ndee.      |
-| Laamu Dentuɗo (UK) |             0,1 mg/m³ | Jaɓgol ngol ina foti jogaade kadi “ko lesɗi no waawi e hakkille”.                           |
+| Laamu Dentuɗo (UK) |             0,1 mg/m³ | Exposition oo ina foti jogaade kadi “ko lesɗi no waawi e hakkille”.                         |
 | Dental Orop        |             0,1 mg/m³ | Keeri doolnuɗi (Directive 2017/2398). Won leyɗe terɗe ina mbaɗa ɗi ɓuri lesɗude.            |
 | Ostarali           |            0,05 mg/m³ | Gila morso 2020. E korse 2026, ko ɓuri heewde e ministeeruuji ballitaani ustaade haa 0,025. |
 | Nuwel Selannde     |           0,025 mg/m³ | Gila 2023. Sariyaaji WorkSafe ko jaɓɓorgo, wonaa keeri sariya.                              |
@@ -33,7 +33,7 @@ Leyɗe terɗe UE keewɗe ina mbaɗa keeri ɓurɗi lesɗude e ɗiin UE. Keeri ɗo
 ::silica-limit
 
 > [!NOTE]
-> Ɗii ko keeri nokku golle. Ina ndoolna gollinooɓe, ko noon hay gooto ƴeewtataa mahoowo potti gollotooɗo e hoore mum e galle, hay so atelieeji renndo e duɗe jogiiɗe gollotooɓe ina keewi naatde heen (ƴeewto doosɗe maa nokkuuje). Mbulndi ndii ko gooto e galle, kadi keeri ɗii ina kollira mawnugol caɗeele ɗee: 25 haa 100 miliyoŋɓe garaam e kala meeteer kuub henndu, hakkunde ñalawma.
+> Ɗii ko keeri nokku golle. Ina ndoolna gollinooɓe, ko noon hay gooto ƴeewtataa mahoowo potti gollotooɗo e hoore mum e galle, hay so atelieeji renndo e duɗe jogiiɗe gollotooɓe ina keewi naatde heen (ƴeewto doosɗe maa nokkuuje). Mbulndi ndii ko gooto e galle, kadi keeri ɗii ina kollira mawnugol caɗeele ɗee: 25 haa 100 miliyoŋaɓal garaam (millionièmes de gramme) e kala meeteer kuub henndu, hakkunde ñalawma.
 
 Ko ɓadii alaa mo ɓeti mbulndi e atelieeji weltorde, ko noon min mbasiyoo jogoraade kala golle mbulndi yoorndi hono golle jogiiɗe mbulndi.
 
@@ -43,44 +43,44 @@ Ko ɓuri heewde e ndeenka ummortoo ko e gikkuuji, wonaa kaɓirɗe golle. Wasiyaa
 
 ### Daɗndu mbulndi ndii ɗo mbaawaa
 
-- **Sood émail jillaaɗo kaba** so ina yahda e golle maa. Wasiya gadano HSE ko “Sood émail kebliiɗo ngam huutoreede, tuma nde waawi”, walla mbaadi aawdi walla bain d’émail{{en: slurry}}.
+- **Sood émail jillaaɗo ko adii (prêt à l’emploi)** so ina yahda e golle maa. Wasiya gadano HSE ko “Sood émail kebliiɗo ngam huutoreede, tuma nde waawi”, walla mbaadi granulés (kelle pamare) walla bain d’émail{{en: slurry}}.
 - **Suɓo resooji ɓurɗi hisde.** HSE ina wasiyoo “émaux jogiiɗi silice cristalline ko famɗi”. Digitalfire ina wasiyoo **fritte**{{en: frit}} (wer baɗaaɗo e usine ŋaaraaɗo haa mbulndi, ɓoosortooɗo ko famɗi no feewi e kuutorɗe keccuɗe) e nokku carbonate de baryum kecco, e **stain**{{en: stain}} (noone céramique baɗaaɗo) e nokku keewe mawɗe manganèse, cobalt walla nickel ngam ɓaleeji.
 
 ### So aɗa huutoroo mbulndi
 
-- **Ɓam e neewre.** HSE wiyi yo “Wuur/ɓam e neewre gila e saakuuji” e daɗndude kaɓirɗe mawɗe, lugguɗe, ngam mbulndi ndii woto juutde ɗo yanata.
-- **Mooftu kuɗɗe ina njooɗii heen** kala sahaa mo kaɓirgal huutoraaka, kam e hakkunde balance oo e siwo oo.
+- **Ɓam e neewre.** HSE wiyi yo “Ruf/ɓam e neewre gila e saakuuji” e daɗndude kaɓirɗe mawɗe, lugguɗe, ngam mbulndi ndii woto juutde ɗo yanata.
+- **Mooftu cuuɗirɗe (couvercles) ina njooɗii heen** kala sahaa mo kaɓirgal huutoraaka, kam e hakkunde balance oo e siwo oo.
 - **Gollo yaasi henndu ndogooru.** Pees woɗɗi e dame, falaandeeri e laabi yaawɗi, kadi daɗndu yimɓe goɗɗo e suudu nduu.
-- **Ɓeydu mbulndi e ndiyam.** Min mbasiyoo waɗde ndiyam ɗam e siwo oo ko adii e ɓeydude mbulndi ndii e neewre, ko ɓuri rufde ndiyam dow tuundi yoorndi. Ɗum ko kuutoragol gonngol no woorunoo, wonaa doosgal ummoriingal e iwdiiji ɗii.
+- **Ɓeydu mbulndi e ndiyam.** Min mbasiyoo waɗde ndiyam ɗam e siwo oo ko adii e ɓeydude mbulndi ndii e neewre, ko ɓuri rufde ndiyam dow joowre mbulndi yoorndi (tas sec). Ɗum ko kuutoragol gonngol no woorunoo, wonaa doosgal ummoriingal e iwdiiji ɗii.
 - **Jill e jillirgal,** wonaa juuɗe maa, kadi ɓoorno gants.
-- **Mooftu ɗum ina ɓuuɓi.** Laaɓnu toɓɓe ɓuuɓɗe “ngam woto ɗe njoora”, kadi mooftu heddiiɓe ɓuuɓɓe e kaɓirɗe uddaaɗe.
+- **Mooftu ɗum ina ɓuuɓi.** Laaɓnu toɓɓe ɓuuɓɗe “ngam woto ɗe njoora”, kadi mooftu keddiiɗi ɓuuɓɗi e kaɓirɗe uddaaɗe.
 - **Hakkil e saakuuji ɗii.** Saakuuji ina njogii mbulndi e yaasi mum en. Taggu ɗiin mehi e neewre ndeen mbaɗaa ɗi e saaku ko adii werlaade ɗi.
 - **Mooftu mbulɗi** ina cuuɗaa, dow leydi e woɗɗi ɗo yimɓe njahata.
 
 ### Doggol suɓngo hakkille
 
-1. Sood émail ɓuuɓɗo jillaaɗo kaba, ndeen diwaa mbulndi ndii.
-2. Jill gila e mbulndi les hotte jogiinde henndu, walla yaasi e henndu deƴƴundu woɗɗi yimɓe goɗɗo; ɓoorno masque respiratoire e kala kewu ɗiɗi fof.
-3. Nder galle tawa alaa hotte: masque respiratoire, ɓamgol e neewre, kuɗɗe dow, e laaɓnugol ɓuuɓngol e oon sahaa.
+1. Sood émail ɓuuɓɗo jillaaɗo ko adii, ndeen diwaa mbulndi ndii.
+2. Jill gila e mbulndi les hotte jogiinde henndu, walla yaasi e henndu deƴƴundu woɗɗi yimɓe goɗɗo; ɓoorno masque respiratoire (respirator) e kala kewu ɗiɗi fof.
+3. Nder galle tawa alaa hotte: masque respiratoire (respirator), ɓamgol e neewre, cuuɗirɗe dow, e laaɓnugol ɓuuɓngol e oon sahaa.
 
 Ngol doggol ko wasiya men, mahaaɗo e tuugnorde HSE daɗndude mbulndi ko adii. Ngam peesude e jillude daawal e daawal, yiy [No émail waɗirtee](/guides/making-a-glaze).
 
 ## Masques respiratoires {#respirators}
 
-**Masque respiratoire** ko masque seedtinaaɗo ngam seɗde toɓɓe moƴƴe gila e henndu ndi foofataa. O gollata ko so o takkiima e yeeso maa tan, kadi o ballitta gikkuuji moƴƴi ko ɓuri lomtinde ɗi.
+**Masque respiratoire (respirator)** ko masque seedtinaaɗo ngam seɗde toɓɓe seewɗe gila e henndu ndi foofataa. O gollata ko so o takkiima e yeeso maa tan, kadi o ballitta gikkuuji moƴƴi ko ɓuri lomtinde ɗi.
 
-### Feɗɗe e diiwaan
+### Pelle e diiwaan
 
-Table: Feɗɗe masques respiratoires toɓɓe e diiwaan (nannduɗi ɓadiiɗi ngam mbulndi émail)
-Label: Feɗɗe masques respiratoires
+Table: Pelle masques respiratoires toɓɓe e diiwaan (nannduɗi ɓadiiɗi ngam mbulndi émail)
+Label: Pelle masques respiratoires
 
 | Diiwaan                   | Fedde ñalawma kala | Fedde toownde | Yiylo                                                                             |
 | ------------------------- | ------------------ | ------------- | --------------------------------------------------------------------------------- |
-| Dowlaaji Dentuɗi          | N95                | P100          | Jaɓgol NIOSH e masque oo walla e ɓoggi mum                                        |
+| Dowlaaji Dentuɗi          | N95                | P100          | Jaɓgol NIOSH e masque oo walla e emballage mum                                    |
 | UK e UE                   | FFP2               | FFP3          | EN 149 e masques werleteeɗi; demi-masques EN 140 kam e filtres EN 143 P2 walla P3 |
 | Ostarali e Nuwel Selannde | P2                 | P3            | AS/NZS 1716                                                                       |
 
-Fedde ɓurnde toowde ndee ina seɗa feccere ɓurnde mawnude e toɓɓe moƴƴe. Iwdiiji ina luurdi e ko P3 Ostarali seɗata (ko famɗi fof 99%, walla ko famɗi fof 99,95%), ko noon sood fedde seedtinaande yeeyeteeɗo e diiwaan maa. **Demi-masque** kuutorteeɗo kadi (cuuɗoowo hinere e hunuko, jogiiɗo filtres lomtotooɗi) waɗaaɗo filtres P100 (P3 yaasi US) ko suɓngo atelie gonngo no woorunoo.
+Fedde ɓurnde toowde ndee ina seɗa feccere ɓurnde mawnude e toɓɓe seewɗe. Iwdiiji ina luurdi e ko P3 Ostarali seɗata (ko famɗi fof 99%, walla ko famɗi fof 99,95%), ko noon sood fedde seedtinaande yeeyeteeɗo e diiwaan maa. **Demi-masque** kuutorteeɗo kadi (cuuɗoowo hinere e hunuko, jogiiɗo filtres lomtotooɗi) waɗaaɗo filtres P100 (P3 yaasi US) ko suɓngo atelie gonngo no woorunoo.
 
 ### Fotondiral e takkugol
 
@@ -107,7 +107,7 @@ HSE wiyi masque respiratoire “no woorunoo soklaaka” ɗo peesugol e jillugol 
 
 - Masques chirurgical, masques comci e masques “mbulndi haɗoore” ɗi ngalaa maande NIOSH, EN 149 walla AS/NZS 1716. Min koolotaako ɗi ngam mbulndi émail.
 - Masque respiratoire mbulndi “reenataa ma e gaasuuji, cuurki” (OSHA), ko noon waɗataa hay huunde ngam cuurki four.
-- Toppito maa: OSHA ina winnda wonde masque respiratoire tuuniɗo walla kuutoraaɗo e juumre “ina waawi wontude caɗeele”. Mooftu mo ina laaɓi, woɗɗi comci golle jogiiɗi mbulndi.
+- Toppito mo (masque maa): OSHA ina winnda wonde masque respiratoire tuuniɗo walla kuutoraaɗo e juumre “ina waawi wontude caɗeele”. Mooftu mo ina laaɓi, woɗɗi comci golle jogiiɗi mbulndi.
 
 ## Laaɓnugol, comci e juuɗe {#cleaning}
 
@@ -116,14 +116,14 @@ Mbulndi jooɗotoondi e leydi, taabaaji e comci ina rutta e henndu kala sahaa mo 
 ### Laaɓnu ina ɓuuɓi
 
 - **Loot e mop e laaɓnu e ndiyam.** Duɗal Jaaɓi Haaɗtirde Utah ina wasiyoo lootde leydi e dow golle e mop ɓuuɓɗo ñalawma kala, kadi HSE ina naamnoo nokkuuji golle yo loot e joofnirde kala ñalawma. E galle, min mbasiyoo ko laaɓnude e lootde e mop caggal kala sahaa jillugol.
-- **Woto fiit yoorɗo, woto fiy e buros yoorɗo walla woto huutoro henndu tiiɗnaandu haa abada.** OSHA ina haɗa ɗii ɗo ɓeydata jaɓgol, kadi HSE wiyi woto fiy e buros walla wuttu mbulndi e nguru walla comci haa abada.
-- **Laaɓnu e aspirateur tan e masiŋ mahaaɗo ngam mbulndi moƴƴundi jogiindi caɗeele:** **HEPA** e US (filtre nanngoowo ko famɗi fof 99,97% e toɓɓe 0,3 µm yaajeendi), walla ko famɗi fof **mbulndi Fedde M** e UK e UE. Nokkuuji goɗɗi, yiylo tolno nannduɗo. Aspirateurs butik e galle gonɗi no woorunoo njogitaaki oo tolno, kadi min kuutortaako ɗi, sabu mbulndi moƴƴundi ina waawi rewde heen yalta e yaltinirde henndu ndee. Ɓoorno masque respiratoire maa ngam mehinnde gooto.
+- **Woto fiit yoorɗo, woto fiy e buros yoorɗo walla woto huutoro henndu tiiɗnaandu haa abada.** OSHA ina haɗa ɗii ɗo ɓeydata exposition, kadi HSE wiyi woto fiy e buros walla wuttu mbulndi e nguru walla comci haa abada.
+- **Laaɓnu e aspirateur tan e masiŋ mahaaɗo ngam mbulndi seewndi jogiindi caɗeele:** **HEPA** e US (filtre nanngoowo ko famɗi fof 99,97% e toɓɓe 0,3 µm yaajeendi), walla ko famɗi fof **mbulndi Fedde M** e UK e UE. Nokkuuji goɗɗi, yiylo tolno nannduɗo. Aspirateurs butik e galle gonɗi no woorunoo njogitaaki oo tolno, kadi min kuutortaako ɗi, sabu mbulndi seewndi ina waawi rewde heen yalta e yaltinirde henndu ndee. Ɓoorno masque respiratoire maa ngam mehinnde gooto.
 
 ### Comci, ñaamdu e juuɗe
 
-- **Ɓoorno comci atelie tan** baɗaaɗi e comcol peewnaangol tiiɗngol ngal nanngataa mbulndi, ndeen lootaa ɗi ko heewi (Utah ina wasiyoo yontere kala), ceertuɗi e comci goɗɗi. HSE ina winnda wonde comci jogiiɗi mbulndi ina njokki waɗde ma e mbulndi caggal nde golle ɗee ngasii, ko noon min mbasiyoo waylude comci ko adii nde naatataa e heddiiɓe galle oo.
+- **Ɓoorno comci atelie tan** baɗaaɗi e comcol peewnaangol tiiɗngol ngal nanngataa mbulndi, ndeen lootaa ɗi ko heewi (Utah ina wasiyoo yontere kala), ceertuɗi e comci goɗɗi. HSE ina winnda wonde comci jogiiɗi mbulndi ina njokki waɗde ma e mbulndi caggal nde golle ɗee ngasii, ko noon min mbasiyoo waylude comci ko adii nde naatataa e heddiiɗo galle oo.
 - **Alaa ñaamde, yarde walla yarde simme e atelie oo.** No Digitalfire waɗirta ɗum nii, “neɗɗo fotaani jiiɓde carbonate de baryum e suukara taabal tuma nde feewnata kafe”. Maandu kala kaɓirgal.
-- **Loot juuɗe maa** ko adii ñaamde, yarde, yarde simme walla yahde toodee, ndeen laaɓnaa les peɗeele maa. Huutoro ndiyam ngulɗam seeɗa e saabunde neewnde ko ɓuri laaɓnoowo ɓuuɓnoowo.
+- **Loot juuɗe maa** ko adii ñaamde, yarde, yarde simme walla yahde toodee, ndeen laaɓnaa les peɗeele maa. Huutoro ndiyam ngulɗam seeɗa e saabunde neewnde ko ɓuri laaɓnoowo ŋaañoowo (abrasif).
 
 Ngam daɗndude mbulndi e kuutorɗe e sukaaɓe e daabaaji galle, yiy [Hoto tooke ɓesngu maa](/guides/home-safety).
 
@@ -155,35 +155,35 @@ HSE ina reentina wonde fiƴƴude “ina waawi waɗde cuurki jogiinki RCS” (sil
 
 ### Ko wulde yaltinta
 
-Kala wulde ina yaltina cuurki, hay kam e loopal tan. Ndiyam e dioxyde de carbone ina njalta, kam e “monoxyde de carbone seeɗa” ummoriɗo e ɓuuɓnude geɗe organiques, kadi Dave Finkelnburg, winndude e Ceramics Monthly, ina nodda mbaawka monoxyde de carbone “caɗeele ɓurɗe ɓadaade”. **Monoxyde de carbone** (CO) ko gaas ŋakkinoowo ɓanndu nduu oxygène, addoowo tampere, muus hoore e giilol. Soufre e loopaje ball clay e grès ina rokka wuldeeji biscuit uurugol mum en ɓoccoonde bonnde, kadi cuurki soufre ina ɓuuɓna gite, hinere e buuli.
+Kala wulde ina yaltina cuurki, hay kam e loopal tan. Ndiyam e dioxyde de carbone ina njalta, kam e “monoxyde de carbone seeɗa” ummoriɗo e wulde (sumde) geɗe organiques, kadi Dave Finkelnburg, winndude e Ceramics Monthly, ina nodda mbaawka monoxyde de carbone “caɗeele ɓurɗe ɓadaade”. **Monoxyde de carbone** (CO) ko gaas ŋakkinoowo ɓanndu nduu oxygène, addoowo tampere, muus hoore e giilol. Soufre e loopaje ball clay e grès ina rokka wuldeeji biscuit uurugol mum en ɓoccoonde bonnde, kadi cuurki soufre ina suma (ina ŋaaña no tiiɗi) gite, hinere e buuli.
 
-Kuutorɗe émail ina ɓeyda ko ɓuri. Won oxydes njandi ina mbaɗa cuurki, “teeŋti cuivre, zinc, manganèse”, baawɗi addude **fièvre des fondeurs**, ñaw jogiiɗo jaangol e paawngal. Plomb “ina jogii caɗeele teeŋtuɗe”, Duɗal Jaaɓi Haaɗtirde Utah wiyi, sabu “ina diwa e henndu e nguleeki lesɗuki no feewi”: so wulaama haa nguleeki grès, “plomb oo ma diw e henndu”. Spath fluor, cryolite e lépidolite ina njaltina jillondire fluor. Hay gooto bayyinaani ɓetooji ummoriiɗi e fours weltorde, ko noon min mbasiyoo yaltinde cuurki kala wulde.
+Kuutorɗe émail ina ɓeyda ko ɓuri. Won oxydes métaux (njandiiji) ina mbaɗa cuurki, “teeŋti cuivre, zinc, manganèse”, baawɗi addude **fièvre des fondeurs**, ñaw jogiiɗo jaangol e paawngal. Plomb “ina jogii caɗeele teeŋtuɗe”, Duɗal Jaaɓi Haaɗtirde Utah wiyi, sabu “ina diwa e henndu e nguleeki lesɗuki no feewi”: so wulaama haa nguleeki grès, “plomb oo ma diw e henndu”. Spath fluor, cryolite e lépidolite ina njaltina jillondire fluor. Hay gooto bayyinaani ɓetooji ummoriiɗi e fours weltorde, ko noon min mbasiyoo yaltinde cuurki kala wulde.
 
 ### Aspiration les (Downdraft vents)
 
 **Aspiration les** ko ventilateur tokooso jokkondiraaɗo e four oo. Ina dooɓa henndu seeɗa gila e suudu wulde nduu, ina jilla ɗum e henndu suudu nduu kadi ina nawa ɗum e tuub to yaasi, ina nannga cuurki ko adii nde yettotoo suudu nduu. Baɗoowo fours Skutt wiyi baɗooɓe fours fof ina mbasiyoo gooto.
 
 - **Ina sokli henndu lomtinooru.** EnviroVent 2 mo Skutt ina nelda 140 pieds cubes (hedde 4 m³) henndu to yaasi kala hojom, kadi ko foti noon ina foti naatde kadi.
-- **Ina itta “cuurki jogiinki caɗeele tan, wonaa nguleeki”** (Skutt), kadi ina foti golloraade e hoore mum ceertuɗo e nguleeki e ɓuuɓol mahdi ndii.
+- **Ina itta “cuurki jogiinki caɗeele tan, wonaa nguleeki”** (Skutt), kadi ina haani golloraade e hoore mum ceertuɗo e nguleeki e ɓuuɓol mahdi ndii.
 - **Naw ɗum e tuub to yaasi,** woɗɗi e falaandeeri, dame e naatirɗe henndu. Finkelnburg ina wasiyoo ventilateur centrifuge, wonaa ventilateur à hélice.
 - Won doosɗe nokkuuje ina naamnoo yaltinirde cuurki four, ko noon ƴeewto maa.
 
-**Hotte** (kuɗol dow four oo) ko suɓngo ngoɗngo. Ina dooɓa cuurki jaltuki kam e henndu suudu keewndu, kono dooɓataa hay huunde gila nder four oo, kadi ina sokli henndu lomtinooru kadi.
+**Hotte** (cuuɗol / auvent dow four oo) ko suɓngo ngoɗngo. Ina dooɓa cuurki jaltuki kam e henndu suudu keewndu, kono dooɓataa hay huunde gila nder four oo, kadi ina sokli henndu lomtinooru kadi.
 
 ### Hol to waɗetee four oo
 
-- Min mbasiyoo garaas, suudu-kollirgal walla suudu keerinaandu ngam four oo ko ɓuri nokku hoɗorde, kadi ndu mbaawaa uddude e kelme e sukaaɓe e daabaaji galle, no Skutt wasiyortoo nii.
-- **Daɗndugol.** Iwdiiji ina ceerti: Skutt ina siftina ko famɗi fof 18 pouces (46 cm) gila e kala mahol walla kuutorgal **kuɓɓoowal** (kala huunde waawnde ɓuuɓde), tawi CIRMA, assurans Connecticut, ina wasiyoo 3 pieds (0,9 m) gila e kala huunde kuɓɓoore. Rew e deftere four maa; tawa alaa nde, mooftu 18 pouces gila e mahe e 3 pieds gila e kala huunde waawnde ɓuuɓde.
-- **Leydi.** Huutoro leydi ngal huɓɓataa hono béton walla carreaux céramique, haa abada leggal, tapi walla vinyle. Daɗndu leɗɗe, kaayit e solvants e four oo.
+- Min mbasiyoo garaas, abrii (cabanon) walla suudu keerinaandu ngam four oo ko ɓuri nokku hoɗorde, kadi ndu mbaawaa uddude e caabi (sous clé) e sukaaɓe e daabaaji galle, no Skutt wasiyortoo nii.
+- **Daɗndugol.** Iwdiiji ina ceerti: Skutt ina siftina ko famɗi fof 18 pouces (46 cm) gila e kala mahol walla kuutorgal **kuɓɓoowal** (kala huunde waawnde huɓɓude), tawi CIRMA, assurans Connecticut, ina wasiyoo 3 pieds (0,9 m) gila e kala huunde kuɓɓoore. Rew e deftere four maa; tawa alaa nde, mooftu 18 pouces gila e mahe e 3 pieds gila e kala huunde waawnde huɓɓude.
+- **Leydi.** Huutoro leydi ngal huɓɓataa hono béton walla carreaux céramique, wonaa haa abada leggal, tapi walla vinyle. Daɗndu leɗɗe, kaayit e solvants e four oo.
 - **Kuuraa.** CIRMA ina wasiyoo circuit keeriɗo, alaa rallonges walla multiprises parafoudre, ittude fiis hakkunde wuldeeji, e ñifirgal yiite nder 25 pieds (7,6 m).
-- **Nguleeki suudu.** Skutt wiyi yo mooftu suudu nduu les {{38 °C; 100 °F}}, walla programmateur oo ina waawi ñifde four oo. No yaltinirde cuurki ndee ittataa nguleeki nii, suudu famardu ina waawi soklude ventilateur kadi. Daɗndu gite arrosoir e capteurs nguleeki e jooɗaade dartiiɗo dow four oo.
-- **Alarme monoxyde de carbone.** Min njiytaani hay doosgal gootal naamnotoongal gooto ngam four kuuraa, kono ɓuuɓnude geɗe organiques ina waɗa CO, ko noon alarme e suudu four nduu e cuuɗi ɓadiiɗi ɗii ko daawal hakkille, ngal tiɗɗaani coggu (yiy [Hoto tooke ɓesngu maa](/guides/home-safety)).
+- **Nguleeki suudu.** Skutt wiyi yo mooftu suudu nduu les {{38 °C; 100 °F}}, walla programmateur oo ina waawi ñifde four oo. No yaltinirde cuurki ndee ittataa nguleeki nii, suudu famardu ina waawi soklude ventilateur kadi. Daɗndu têtes de sprinkler (gite ñifirɗe yiite dow) e capteurs nguleeki e jooɗaade dartiiɗo dow four oo.
+- **Alarme monoxyde de carbone.** Min njiytaani hay doosgal gootal naamnotoongal gooto ngam four kuuraa, kono wulde (sumde) geɗe organiques ina waɗa CO, ko noon alarme e suudu four nduu e cuuɗi ɓadiiɗi ɗii ko daawal hakkille, ngal tiɗɗaani coggu (yiy [Hoto tooke ɓesngu maa](/guides/home-safety)).
 
 Raku ina waɗa keewe mawɗe cuurki e CO; Utah ina wasiyoo waɗde ɗum yaasi, woɗɗi e naatirɗe henndu e falaandeeri. Ngam wulde ndee e hoore mum, yiy [Wulde e four mo alaa caɗeele](/guides/firing).
 
 ## Kuutorɗe ɓurɗe soklude hakkille {#materials}
 
-Ko ɓuri heewde e kuutorɗe émail, kam e silice, loopaje, feldspaths e frittes, ko caɗeele mbulndi ko ɓuri heewde, ɗe gikkuuji dow ɗii ndaɗndata. Doggol ɓurngol raɓɓiɗde ina waɗi tooke e hoore mum, e foofgol, moɗgol walla memondiral nguru. Digitalfire ina ɓeyda wonde stains ko heewi ina ɓuri hisde no feewi e oxydes keccuɗi, kadi wonde “émaux ɗi potondiraani jaltinooji njandi jogiiɗi tooke ina mbaawi waɗeede e kala kuutorɗe”: kisal ñaamdu ina fawii e resoo oo fof, wonaa e kuutorgal gootal.
+Ko ɓuri heewde e kuutorɗe émail, kam e silice, loopaje, feldspaths e frittes, ko caɗeele mbulndi ko ɓuri heewde, ɗe gikkuuji dow ɗii ndaɗndata. Doggol ɓurngol raɓɓiɗde ina waɗi tooke e hoore mum, e foofgol, moɗgol walla memondiral nguru. Digitalfire ina ɓeyda wonde stains ko heewi ina ɓuri hisde no feewi e oxydes keccuɗi, kadi wonde “émaux ɗi potondiraani jaltinooji métaux (njandiiji) jogiiɗi tooke ina mbaawi waɗeede e kala kuutorɗe”: kisal ñaamdu ina fawii e resoo oo fof, wonaa e kuutorgal gootal.
 
 **Fedde IARC** ko senndugol kanseer: Fedde 1 firti ko “cancérogène ngam yimɓe”, Fedde 2A “ina waawi tawa ko cancérogène ngam yimɓe”, Fedde 2B “ina waawi wonde cancérogène ngam yimɓe”, e Fedde 3 “senndotaako e ko faati e cancérogénicité mum ngam yimɓe”, ko firti seedantaagal ina famɗi no feewi ngam ñaawde bannge fof.
 
@@ -194,9 +194,9 @@ Label: Kuutorɗe ɓurɗe soklude hakkille
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Jillondire plomb e frittes plomb                 | “Ina waɗi tooke mawɗe e foofgol walla moɗgol”; so wulaama haa nguleeki grès, plomb oo ina diwa e henndu.                                                                                                                                                 | Daɗndu; Digitalfire wiyi ko annduɓe mawɓe tan. Miijo kala émail mo maandaaka “lead-free” walla “leadless” ina jogii plomb. |
 | Carbonate de baryum                              | Ɓoosotaako e ndiyam kono ina ɓoosa e asid reedu; ina mema ɓernde e terɗe (fiyol ɓernde ngol feewaani, potassium lesɗuɗo).                                                                                                                                | Fritte baryum walla strontium ɗo resoo oo yamiri; masque respiratoire; kaɓirgal maandaangal.                               |
-| Dioxyde de manganèse                             | Mbulndi walla cuurki ina waawi addude **manganisme**, ñaw système nerveux hono ñaw Parkinson, ko heewi caggal duuɓi 1 haa 3 jaɓgol. Cuurki ina waawi addude fièvre des fondeurs.                                                                         | Stains ɓaleeji e pourcentages lesɗuɗi e nokku mum; yaltin cuurki four oo.                                                  |
+| Dioxyde de manganèse                             | Mbulndi walla cuurki ina waawi addude **manganisme**, ñaw système nerveux hono ñaw Parkinson, ko heewi caggal duuɓi 1 haa 3 exposition. Cuurki ina waawi addude fièvre des fondeurs.                                                                     | Stains ɓaleeji e pourcentages lesɗuɗi e nokku mum; yaltin cuurki four oo.                                                  |
 | Bichromate de potassium e oxyde de chrome        | Chrome(VI), hono e bichromate, ko Fedde IARC 1. Ndeen limtol jeyaani heen chrome(III), hono e oxyde de chrome.                                                                                                                                           | Daɗndu bichromate. Min njogortoo oxyde de chrome ko ɓuri famɗude caɗeele no feewi, kono mooftu mbulndi mum ina lesɗi.      |
-| Cobalt                                           | Lamɗe cobalt(II) ɓoosortooɗe IARC 2A; oxyde de cobalt(II) 2B; Co₃O₄ ɓaleejo Fedde 3. Carbonate de cobalt senndaa e UE hono ina waawi addude kanseer so foofaama, ina waawi bonnude jibinannde e ina tuumaa addude juume génetiques (H350i, H360F, H341). | Mooftu mbulndi ina lesɗi; stains ngam ɓaleeji.                                                                             |
+| Cobalt                                           | Lamɗe cobalt(II) ɓoosortooɗe IARC 2A; oxyde de cobalt(II) 2B; Co₃O₄ ɓaleejo Fedde 3. Carbonate de cobalt senndaa e UE hono ina waawi addude kanseer so foofaama, ina waawi bonnude jibinannde e ina tuumaa addude juume génétiques (H350i, H360F, H341). | Mooftu mbulndi ina lesɗi; stains ngam ɓaleeji.                                                                             |
 | Jillondire nickel                                | Hakkunde cancérogènes yimɓe anndaaɗi walla yaakoraaɗi mo Duɗal Jaaɓi Haaɗtirde Utah.                                                                                                                                                                     | Stains ko ɓuri pourcentages toowɗi.                                                                                        |
 | Cadmium e sélénium, keccuɗi walla e stains       | Jillondire cadmium ngonii hakkunde cancérogènes yimɓe anndaaɗi walla yaakoraaɗi mo Utah.                                                                                                                                                                 | “Ko annduɓe mawɓe tan” (Digitalfire); janngu FDS kala stain.                                                               |
 | Antimoine e vanadium                             | Antimoine trivalent (hono e trioxyde d’antimoine) IARC 2A; vanadium “ina waɗi tooke mawɗe e foofgol”.                                                                                                                                                    | Vanadium ngam annduɓe mawɓe tan; mooftu mbulndi antimoine ina lesɗi.                                                       |
@@ -228,12 +228,12 @@ Borax, acide borique, carbonate de soude e potasse ina ɓoosa e ndiyam, ko noon 
 
 ## Janngude ɗereeji kisal (SDS) {#safety-data-sheets}
 
-**Ɗereeji kisal** (SDS; ɓooyɗi ina mbiya MSDS) ko doosiyee yeeyoowo oo baɗte loowdi, caɗeele e jogagol geɗel. Kala kuutorgal kecco e émail yeeyeteeɗo ina foti jogaade gootel; ndaar e hello geɗel ngel walla naamno yeeyoowo oo. Ina jogii pecce 16, kadi ɗiɗi ɓuri himmude:
+**Ɗereeji kisal** (SDS; ɓooyɗi ina mbiya MSDS) ko doosiyee yeeyoowo oo baɗte loowdi, caɗeele e jogagol geɗel. Kala kuutorgal kecco e émail yeeyeteeɗo ina haani jogaade gootel; ndaar e hello geɗel ngel walla naamno yeeyoowo oo. Ina jogii pecce 16, kadi ɗiɗi ɓuri himmude:
 
-- **Feccere 2, Annditingol caɗeele:** senndugol ngol, **konngol reentinaango** hono “Kisndam”, **maandeeji** (maandeeji reentinaango pamari) e konnguɗi caɗeele.
-- **Feccere 8, Ndaarugol jaɓgol e ndeenka keeriiɗo:** keeri jaɓgol, **ndaarugol karallaagal** soklaangol (henndu e aspiration) e kaɓirɗe ndeenka ɓoorneteeɗe.
+- **Feccere 2, Annditingol caɗeele:** senndugol ngol, **konngol reentinaango** hono “Danger” (caɗeele mawɗe), **maandeeji** (maandeeji reentinaango pamari) e konnguɗi caɗeele.
+- **Feccere 8, Ndaarugol exposition e ndeenka keeriiɗo:** keeri exposition, **ndaarugol karallaagal** soklaangol (henndu e aspiration) e kaɓirɗe ndeenka ɓoorneteeɗe.
 
-Maandeeji e konnguɗi caɗeele ngummii ko e **SGH** (Système Général Harmonisé / GHS), yuɓɓo winndereyankeewo ngam maandinde geɗe chimiques. Borax, hono yeru, ina jogii maande caɗeele cellal GHS08, konngol reentinaango “Kisndam” e konngol caɗeele H360FD, “ina waawi bonnude jibinannde; ina waawi bonnude ɓiɗngel wonngel e reedu”. Fotde ko min nganndi, FDS e UK, UE, Ostarali e Nuwel Selannde ina kuutoroo pecce 16 goote ɗee.
+Maandeeji e konnguɗi caɗeele ngummii ko e **SGH** (Système Général Harmonisé / GHS), yuɓɓo winndereyankeewo ngam maandinde geɗe chimiques. Borax, hono yeru, ina jogii maande caɗeele cellal GHS08, konngol reentinaango “Danger” e konngol caɗeele H360FD, “ina waawi bonnude jibinannde; ina waawi bonnude ɓiɗngel wonngel e reedu”. Fotde ko min nganndi, FDS e UK, UE, Ostarali e Nuwel Selannde ina kuutoroo pecce 16 goote ɗee.
 
 - **Ƴeewto mbaadi silice ndii.** HSE ina reentina wonde silice cristalline “ina waawi maandeede e juumre hono ‘silice amorphe’”.
 - **“Senndaaka” wonaa “alaa caɗeele”.** Émail timmuɗo mo alaa maandeeji ina waɗa mbulndi silice haa jooni so yoorii.
@@ -247,9 +247,9 @@ Maandeeji e konnguɗi caɗeele ngummii ko e **SGH** (Système Général Harmonis
 
 - **Dowlaaji Dentuɗi:** [Sariya silice](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053) mo OSHA (29 CFR 1910.1053) e [wasiyaaji mum ngam yimɓe suɓotooɓe ɓoornaade masque respiratoire](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppD); [reentinaango silicose](https://www.cdc.gov/niosh/docs/92-107) mo NIOSH.
 - **Laamu Dentuɗo (UK):** Ɗereeji COSHH essentials mo HSE ngam céramique (COSHH ko doosɗe Ndaarugol Geɗe Bonɗe e Cellal), teeŋti [CR1 e heblude émaux e nooneeji](https://www.hse.gov.uk/PUBNS/guidance/cr1.pdf) e [CR5 e fiƴƴude ɗum en](https://www.hse.gov.uk/PUBNS/guidance/cr5.pdf), e [tuugnorɗe ƴeewndo fotondiral](https://www.hse.gov.uk/respiratory-protective-equipment/fit-testing-basics.htm) mo HSE.
-- **Dental Orop:** Directive (UE) 2017/2398 ina waɗa keeri silice doolnuɗi ɗii; keeri kala leydi tergal, e njuɓɓudi mum ngenndiiri kisal e golle, ngonii ko les Keeri jaɓgol, dow. ECHA, Njuɓɓudi Orop Geɗe Chimiques, ina bayyina senndugol hono ɗiin borates.
+- **Dental Orop:** Directive (UE) 2017/2398 ina waɗa keeri silice doolnuɗi ɗii; keeri kala leydi tergal, e njuɓɓudi mum ngenndiiri kisal e golle, ngonii ko les Keeri exposition, dow. ECHA, Njuɓɓudi Orop Geɗe Chimiques, ina bayyina senndugol hono ɗiin borates.
 - **Ostarali:** [Kelle silice cristalline e silicose](https://www.safeworkaustralia.gov.au/safety-topic/hazards/crystalline-silica-and-silicosis/research-lower-workplace-exposure-standard-respirable-crystalline-silica-0) mo Safe Work Australia.
-- **Nuwel Selannde:** WorkSafe New Zealand ina waɗa sariyaaji jaɓgol nokku golle; [daartol sariya silice](https://mbie.govt.nz/building-and-energy/building/building-and-construction-consultations/work-with-engineered-stone-and-materials-containing-crystalline-silica/annex-iii) mo MBIE ina rokka ñalɗi ɗii.
+- **Nuwel Selannde:** WorkSafe New Zealand ina waɗa sariyaaji exposition nokku golle; [daartol sariya silice](https://mbie.govt.nz/building-and-energy/building/building-and-construction-consultations/work-with-engineered-stone-and-materials-containing-crystalline-silica/annex-iii) mo MBIE ina rokka ñalɗi ɗii.
 - **Fours:** [Deftere janngirde suudu four](https://cdn.shopify.com/s/files/1/0889/3726/7497/files/Designing-A-Kiln-Room-1.pdf) mo Skutt, [ɗereeji Orton e CCSA e cuurki four](https://assets.noviams.com/novi-file-uploads/ccsa/Product_Safety/Fumes.pdf), e dow fof deftere four maa e hoore mum.
 
 ## Iwdiiji {#sources}

@@ -406,7 +406,7 @@
   },
   "lead": {
     "why": {
-      "rawCalcium": "tërëliinu aplikasioŋ bii boppam ngir kalsiyòm karbonat bu bees ak dolomit ci tàngoor bu suufe, fu ñuy seey ci xët ak génne gaas",
+      "rawCalcium": "tërëliinu aplikasioŋ bii boppam ngir kalsiyòm karbonat bu bees ak dolomit ci tàngoor bu suufe, fu ñuy seey ci jafe-jafe (tuuti rekk) ak génne gaas",
       "lowExpansion": "frit yi am yaatuwaay bu suufe ay faju xar yu sew lañu, ñu ngi leen di jëfandikoo ci lu jege 5 ba 10%",
       "boronFrit": "ab frit bu kalsiyòm borat ab yokkug bor la, du ab baas",
       "zinc": "kàttanu seey bu oksidu senk bu bees dafay wàcc ci lu gaaw ci kow lu jege 5%, te mën na dajale ci ban bi"
@@ -416,14 +416,14 @@
     "chrome": "Xonq, orans walla mboq jóge ci korom dafay jóge ci plon; su amul plon korom day soppiku wert. Jëfandikool pigman seramik bu am dig ngir sa cone ngir melo yooyu.",
     "copper": "Kuwiyër day soppiku bëlo, jëm tirkuwaas, su amul plon.",
     "manganese": "Maŋganes day soppiku wiyole ci bérabu maroŋ.",
-    "iron": "Emay bu weñ bu mel ni lem dafa gëna yees tàngoor su amul plon, te mën na soppiku oliw."
+    "iron": "Emay bu weñ bu mel ni lem, meloom dafa gëna sedd tuuti (yees melo bu tàng) su amul plon, te mën na soppiku oliw."
   },
   "checks": {
     "boronLowFire": "Bii am na bor bu ëpp ({boron}) li ci ëpp ci emay yi ngir cone 06–04.",
     "boronLowFireProbably": "Xéyna dafay seey teel te daw, kon bàyyil ab tànk bu yaatu.",
     "boronLowFireTends": "Dafay faral di seey teel te daw, kon bàyyil ab tànk bu yaatu.",
     "boronLowFireEffects": "Mën na am bënn yu sew walla mbuus, soppiku bëlo-weex bu meew fu mu dajale, te yàggul bu baax. Kew ak silis bu bari dañu koy dëgërël.",
-    "boronMidFire": "Lii bor bu bari lool la ngir cone 6 ({boron}; liggéeyukaay bi dafay lim {high} ni lu kawe).",
+    "boronMidFire": "Lii bor bu bari lool la ngir cone 6 ({boron}; indistiri bi dafay lim {high} ni lu kawe).",
     "boronMidFireSet": "Lii bor bu bari lool la ngir cone 6 ({boron}; mbooloo dig bii dafay lim {high} ni lu kawe).",
     "boronHighFire": "Lii bor bu bari lool la ngir cone 10 ({boron}; mbooloo dig bii dafay lim {high} ni lu kawe).",
     "boronMidFireProbably": "Emay yu mel nii xéyna dañuy daw, dem meew walla rëdd-rëdd, te mën nañu am xar yu sew walla yàggul bu baax.",
@@ -457,7 +457,7 @@
     "barium": "Bii am na oksidu bariyòm (BaO) {barium} ci formil bu benn bi. Bariyòm am na tooke, te mën na génn jóge ci këf yi ñu lakk dem ci lekk ak naan, rawatina jóge ci emay bu mat walla bu lakkuwul bu doy.",
     "bariumLikely": "Digitalfire dafay wax ne “emay bu nekk bu am 0,4 BaO dafay weesu dig bi ci mën a génn”: jëfandikoo ko fu mu laalul lekk walla naan mukk rekk, ba keroog nattug génn metal ci laboratuwaar ci këf bi ñu lakk wone ne duko def.",
     "bariumTends": "Nattug génn metal ci laboratuwaar ci këf bi ñu lakk rekk moo mëna wax ndax dafay def ko: defal benn bala nga koy jëfandikoo fu mu laal lekk walla naan.",
-    "whiting": "Kalsiyòm karbonat dafay seey ci xët ci cone 06–04 te dafay génne gaas bi muy tas.",
+    "whiting": "Kalsiyòm karbonat dafay seey ci jafe-jafe (tuuti rekk) ci cone 06–04 te dafay génne gaas bi muy tas.",
     "whitingProbably": "Ci {percent}% xéyna dafay am bënn yu sew walla mbuus te génn wow, mat walla mel ni kew.",
     "whitingTends": "Ci {percent}% dafay faral di am bënn yu sew walla mbuus te génn wow, mat walla mel ni kew.",
     "whitingFix": "Kalsiyòm jóge ci ab frit walla wolastonit dafay moytu ñaar yépp. (5% mooy tërëliinu aplikasioŋ bii boppam; benn dig bu ñu siiwal joxewul benn.)",
@@ -476,8 +476,8 @@
     "lowExpansionFrit": "Frit yi am yaatuwaay bu suufe ay faju xar yu sew lañu, ñu ngi leen di jëfandikoo ci lu jege 5–10%. Ni frit bu njëkk bi emay bi mën na seeyul bu mat ci cone 06–02 te mën na mel ni lëndëm; fu mu seeyee, mën na tàkkali ci wet yi, di sànni pàcc yu ñaw jóge ci wet yi.",
     "alkaliFrit": "Ab frit bu bare alkali ni flux bu njëkk bi dafay joxe melo bu leer waaye ab emay bu nooy, buy daw bu am xar yu sew ci ban bu nekk lu jege: baax na ngir karakel ak raku, du ngir bérabu lekk.",
     "expansionRises": "Yaatuwaayam bi ñu xayma mi ngi yokku jóge {was} ba {now}.",
-    "expansionRisesProbably": "Su emay bu màgget bi méngoo woon ak sa ban ci xët rekk, bii xéyna dafay am xar yu sew, yenn saa yi ayu-bés ginnaaw bi.",
-    "expansionRisesMay": "Su emay bu màgget bi méngoo woon ak sa ban ci xët rekk, bii mën na am xar yu sew, yenn saa yi ayu-bés ginnaaw bi.",
+    "expansionRisesProbably": "Su emay bu màgget bi méngoo woon ak sa ban ci jafe-jafe rekk, bii xéyna dafay am xar yu sew, yenn saa yi ayu-bés ginnaaw bi.",
+    "expansionRisesMay": "Su emay bu màgget bi méngoo woon ak sa ban ci jafe-jafe rekk, bii mën na am xar yu sew, yenn saa yi ayu-bés ginnaaw bi.",
     "expansionRisesFix": "Xar yu sew dañuy néewal doole ndaa yi te digaluñu ko ci bérabi lekk. Wecci yenn soda ak potas ngir flux yu am yaatuwaay bu gëna suufe (bor, litiyòm, mañesiyòm walla kalsiyòm) dafay wàññi yaatuwaay ci tàngoor; yokk silis yenn saa yi dañu koy digal, waaye fu ñu jóge yi ànduñu ci.",
     "expansionFalls": "Yaatuwaayam bi ñu xayma mi ngi wàcc jóge {was} ba {now}. Lu gëna suufe tuuti dafay faral di xeex xar yu sew yi bu gën.",
     "expansionFallsProbably": "Lu gëna suufe bu bari xéyna dafay tàkkali, ak pàcc yu ñaw jóge ci wet yi.",

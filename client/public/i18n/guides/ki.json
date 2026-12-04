@@ -62,7 +62,7 @@
   "contents": "Karatacĩ-inĩ gaka",
   "poison": {
     "numbersFor": "Namba cia",
-    "choose": "Thũũra bũrũri kana gĩcigo gĩaku",
+    "choose": "Thuura bũrũri kana gĩcigo gĩaku",
     "label": "Ũrĩa ũngĩhũrĩra thimũ thĩinĩ wa {region}",
     "caption": "Ũrĩa ũngĩhũrĩra thimũ thĩinĩ wa {region} (namba ciarorirwo {date})",
     "for": "Kwa",
@@ -80,7 +80,7 @@
     "animalsNone": "Nyamũ",
     "vet": "Hũrĩra ndagĩtarĩ wa nyamũ.",
     "checkedOn": "Yarorirwo mũthenya wa:",
-    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone ũrĩa ũngĩhũrĩra thimũ kuo.",
+    "choosePrompt": "Thuura bũrũri kana gĩcigo gĩaku nĩguo wone ũrĩa ũngĩhũrĩra thimũ kuo.",
     "ministry": "Karatacĩ ka rũhonge rwa ũgima wa mwĩrĩ: <link>{name}</link>."
   },
   "density": {
@@ -108,7 +108,7 @@
     },
     "none": "Tũtionire ndũka o na ĩmwe ĩrendia indo cia mũthingi cia glaze thĩinĩ wa {region}.",
     "unknown": "Tũtirĩ twacaria ndũka thĩinĩ wa {region}.",
-    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone ndũka cia kuo."
+    "choosePrompt": "Thuura bũrũri kana gĩcigo gĩaku nĩguo wone ndũka cia kuo."
   },
   "silica": {
     "limitIn": "Mũhaka thĩinĩ wa",
@@ -120,14 +120,14 @@
     "quartz": "Quartz",
     "cristobalite": "Cristobalite",
     "actionLevel": "Kĩgero gĩa gwĩka ũndũ",
-    "formula": "Ũingĩ wa kũhĩngĩca, harĩa Q nĩ silica ĩrĩ yoka rũkũngũ-inĩ, thĩinĩ wa %",
+    "formula": "Ũingĩ wa kũrũgamĩrĩra (control concentration), harĩa Q nĩ silica ĩrĩ yoka rũkũngũ-inĩ, thĩinĩ wa %",
     "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
     "formulaLimit": "Mũhaka wa quartz ĩtonyaga mahũri-inĩ, harĩa Q nĩ silica (SiO₂) rũkũngũ-inĩ, thĩinĩ wa %",
     "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
     "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
     "quartzAll": "Quartz, harĩ rũkũngũ rũrĩa ruothe rũrĩ quartz",
     "cristobaliteAll": "Cristobalite, harĩ rũkũngũ rũrĩa ruothe rũrĩ cristobalite",
-    "allFree": "Ũingĩ wa kũhĩngĩca harĩ rũkũngũ rũrĩa ruothe rũrĩ silica ĩrĩ yoka",
+    "allFree": "Ũingĩ wa kũrũgamĩrĩra harĩ rũkũngũ rũrĩa ruothe rũrĩ silica ĩrĩ yoka",
     "bandFromTo": "Rũkũngũ rũrĩ na {from}% nginya {to}% silica ĩrĩ yoka (SiO₂)",
     "bandOverTo": "Rũkũngũ rũrĩ na makĩria ma {from}% na nginya {to}% silica ĩrĩ yoka",
     "bandAbove": "Rũkũngũ rũrĩ na makĩria ma {from}% silica ĩrĩ yoka",
@@ -135,13 +135,13 @@
     "fromDate": "Kuuma {date}",
     "beforeFormula": "Mũhaka wa rũkũngũ rũtonyaga mahũri-inĩ, harĩa Q nĩ silica ya kristali thĩinĩ waruo, thĩinĩ wa %",
     "beforeAll": "Harĩ rũkũngũ rũrĩa ruothe rũrĩ silica ya kristali",
-    "recommended": "Ĩtarĩtwo nĩ {abbr}",
+    "recommended": "Ĩtaarĩtwo nĩ {abbr}",
     "value": "{value} mg/m³",
     "kind": {
       "binding": "Mũhaka wa kũrũmĩrĩrwo nĩ watho.",
       "indicative": "Mũhaka wa kuonia njĩra: namba ya ũtongoria, ti mũhaka wa watho.",
       "assessment": "Gĩthimi gĩa gũthima, ti mũhaka wa kũrũmĩrĩrwo nĩ watho.",
-      "control": "Ũingĩ wa kũhĩngĩca (管理濃度): gĩthimi gĩa gũtuĩra rĩera rĩa handũ ha wĩra kuuma ithimi-inĩ cia kuo, ti mũhaka wa kĩrĩa mũndũ ũmwe ahũhagia."
+      "control": "Ũingĩ wa kũrũgamĩrĩra (管理濃度): gĩthimi gĩa gũtuĩra rĩera rĩa handũ ha wĩra kuuma ithimi-inĩ cia kuo, ti mũhaka wa kĩrĩa mũndũ ũmwe ahũhagia."
     },
     "setBy": "Ũbangĩtwo nĩ <link>{law}</link>.",
     "from": "Nĩũrũmĩrĩrwo kuuma {date}.",
@@ -161,7 +161,7 @@
     "stateSetBy": "{area}: ũbangĩtwo nĩ <link>{law}</link>.",
     "agency": "Rũhonge rwa bũrũri rwa ũgitĩri wĩra-inĩ: <link>{name}</link>.",
     "agencySilica": "<link>Karatacĩ kayo ka silica</link>.",
-    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone mũhaka wakĩo."
+    "choosePrompt": "Thuura bũrũri kana gĩcigo gĩaku nĩguo wone mũhaka wakĩo."
   },
   "food": {
     "rulesIn": "Mawatho thĩinĩ wa",
@@ -177,11 +177,11 @@
       "rimBand": "Mũromo wa kĩndũ gĩa kũnyuĩrwo: mũhari wa 2 cm, thĩinĩ na nja",
       "rimArticle": "Mũromo wa kĩndũ gĩa kũnyuĩrwo: mũhari wa 20 mm nja wa mũthia wa igũrũ, o kĩndũ",
       "flatware": "Thanĩ (flatware), itarĩ ndĩkũ gũkĩra 25 mm",
-      "smallHollow": "Indo ndĩkũ nini (small hollowware), rungu rwa 1.1 L, tiga ikombe na magĩ",
-      "cups": "Ikombe na magĩ",
+      "smallHollow": "Indo ndĩkũ nini (small hollowware), rungu rwa 1.1 L, tiga ikombe na magi (mugs)",
+      "cups": "Ikombe na magi (mugs)",
       "largeHollow": "Indo ndĩkũ nene (large hollowware), 1.1 L kana makĩria, tiga mbirika",
       "pitchers": "Mbirika",
-      "auSmall": "Ikombe, magĩ, mbirika, mbakũri, mĩgĩko ya cai na indo ingĩ cia metha rungu rwa 1100 mL",
+      "auSmall": "Ikombe, magi (mugs), njagi, mbakũri, mbirika cia cai na indo ingĩ cia metha rungu rwa 1100 mL",
       "auLarge": "O ũguo, 1100 mL kana makĩria",
       "auPlates": "Thanĩ, tũthanĩ na indo ingĩ cia metha ihaana uguo",
       "auCooking": "Indo cia kũruga",
@@ -239,7 +239,7 @@
     "unknown": "Tũtirĩ twetĩkĩria mawatho thĩinĩ wa {region}.",
     "none": "Gũtirĩ watho thĩinĩ wa {region} ũbangaga mĩhaka ya lead na cadmium ĩrĩa kĩndũ kĩhĩĩte kĩngĩruta (yarorirwo {date}).",
     "noneSource": "Kĩhumo: <link>{law}</link>.",
-    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone mawatho makĩo."
+    "choosePrompt": "Thuura bũrũri kana gĩcigo gĩaku nĩguo wone mawatho makĩo."
   },
   "equivalents": {
     "buyingIn": "Kũgũra thĩinĩ wa",
@@ -252,7 +252,7 @@
     "noneClose": "Gũtirĩ kĩndũ thĩinĩ wa 15 g o 100 g: ringithania kũgerera chemistry.",
     "loading": "Nĩĩrahura kĩgĩna…",
     "failed": "Kĩgĩna gĩtiahũrĩkire. Geria rĩngĩ thutha.",
-    "choosePrompt": "Thũũra bũrũri kana gĩcigo gĩaku nĩguo wone kĩrĩa kĩendagio kuo."
+    "choosePrompt": "Thuura bũrũri kana gĩcigo gĩaku nĩguo wone kĩrĩa kĩendagio kuo."
   },
   "stull": {
     "title": "Karatacĩ ka Stull: silica kũringana na alumina fomula-inĩ ya ũmwe",

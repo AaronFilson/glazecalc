@@ -24,7 +24,7 @@
     "opening": "App e hoketswe akhaontong ya Glazecalc {account} ka la {date} ka {time} (UTC).\n\n",
     "named": "App: \"{name}\"\n",
     "checked": "Aterese ya yona, e hlahlobilweng ke Glazecalc: {host}\n",
-    "selfDescribed": "E itlhaodisitse ka boyona, kahoo lebitso la yona ke feela seo e se buang ka yona ka boyona.\n",
+    "selfDescribed": "E ingodisitse ka boyona, kahoo lebitso la yona ke feela seo e se buang ka yona ka boyona.\n",
     "answerAt": "E amohela karabo ho: {host}\n",
     "loopback": "E amohela karabo khomphutheng eo e hoketsweng ho tswa ho yona ({host}).\n",
     "read": "\nE ka bala di-recipe, buka ya dinoutsu, metswako, shelefo le ditlhophiso tse bolokilweng akhaontong. E ke ke ya fetola letho.\n\n",

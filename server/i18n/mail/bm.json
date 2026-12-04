@@ -44,7 +44,7 @@
     "text": "Nin farala Glazecalc kɔnti {account} kan sisan i n’a fɔ taabolo filanan kɔntidon na: {method}.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. I ka kɔsegi kɔduw mara yɔrɔ lafiyalen dɔ la. Ni e tɛ, a bɛ se ka kɛ mɔgɔ dɔ b’i ka tɛmɛsiri dɔn: i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "MFA_CLEAR_NOTICE": {
-    "subject": "Taabolo fila kɔntidon bɛna dabɔ ka bɔ i ka Glazecalc kɔnti kan",
+    "subject": "Taabolo fila kɔntidon bɛna dabila i ka Glazecalc kɔnti kan",
     "text": "Mɔgɔ dɔ y’a ɲini taabolo fila kɔntidon ka dabila Glazecalc kɔnti {account} kan, barisa sɛmɛntiyali apilikasiyɔn, tɛmɛkile ani kɔsegi kɔdu bɛɛ tununna.\n\nTaabolo fila kɔntidon bɛna dabila {date} don fo ni i ye sɛbɛn ci privacy@glazecalcapp.com ma sani o don ka se. O kɔ, kɔnti bɛ se ka dayɛlɛn ni tɛmɛsiri dɔrɔn ye.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, sɛbɛn ci privacy@glazecalcapp.com ma sisan, ani i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "MFA_OFF": {
@@ -69,7 +69,7 @@
   },
   "RECOVERY_USED": {
     "subject": "Kɔsegi kɔdu dɔ kɛra i ka Glazecalc kɔnti kan",
-    "text": "Glazecalc kɔnti {account} kɔsegi kɔdu dɔ kɛra sisan, o la a tɛna baara kɛ tugun. Kɔdu minnu ma kɛ ka tɔ to: {left}. I bɛ se ka kɔdu kuraw dabɔ i ka kɔnti ɲɛ kan: {page}\n\nNi e tɛ nin kɛ, a bɛ se ka kɛ mɔgɔ dɔ b’i ka tɛmɛsiri n’i ka kɔduw sɔrɔ: i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "Glazecalc kɔnti {account} kɔsegi kɔdu dɔ kɛra sisan, o la a tɛna baara kɛ tugun. Kɔdu minnu ma kɛ ka tɔ to: {left}. I bɛ se ka kɔdu kuraw dabɔ i ka kɔnti ɲɛ kan: {page}\n\nNi e tɛ, a bɛ se ka kɛ mɔgɔ dɔ bɛ n’i ka tɛmɛsiri n’i ka kɔduw ye: i ka tɛmɛsiri labɛn kokura joona yan: {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "RESET": {
     "subject": "I ka Glazecalc tɛmɛsiri labɛn kokura",
@@ -86,7 +86,7 @@
   },
   "SECOND_STEP_UNFINISHED": {
     "subject": "Mɔgɔ dɔ y’i ka Glazecalc tɛmɛsiri sɛbɛn nka a ma kɔntidon dafalen kɛ",
-    "text": "Mɔgɔ dɔ ye Glazecalc kɔnti {account} tɛmɛsiri sɛbɛn ka bɛn, nka a ma kɔntidon taabolo filanan dafa. I ka taabolo filanan y’a bali ka don.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, mɔgɔ dɔ b’i ka tɛmɛsiri dɔn: a falen joona. I bɛ se k’a labɛn kokura yan: {forgot}\n\nNi kɔdu janba 10 donna ka bɔ sɛmɛntiyali apilikasiyɔn na, kɔduw bɛ ban lɛrɛ kelen kɔnɔ; ni 10 wɛrɛ donna, tile kelen kɔnɔ; o kɔ dɔgɔkun kelen siɲɛ bɛɛ. Tɛmɛkile walima kɔsegi kɔdu bɛ baara kɛ halibi ni kɔduw banna. Tɛmɛsiri labɛnni kokura imɛli fɛ bɛ o mɔgɔ bɔ kɛnɛ kan: kɔntidon o kɔntidon a y’a daminɛ, o bɛ ban, tɛmɛsiri min dɔnnen b’a fɛ, o bɛ jɔ, ani kɔduw bɛ baara kɛ kokura.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Mɔgɔ dɔ ye Glazecalc kɔnti {account} tɛmɛsiri sɛbɛn ka bɛn, nka a ma kɔntidon taabolo filanan dafa. I ka taabolo filanan y’a bali ka don.\n\nNi e de ye nin kɛ, foyi tɛ kɛ tugun. Ni e tɛ, mɔgɔ dɔ b’i ka tɛmɛsiri dɔn: a falen joona. I bɛ se k’a labɛn kokura yan: {forgot}\n\nNi kɔdu fililen 10 donna ka bɔ sɛmɛntiyali apilikasiyɔn na, kɔduw bɛ bali lɛrɛ kelen kɔnɔ; ni 10 wɛrɛ donna, tile kelen kɔnɔ; o kɔ dɔgɔkun kelen siɲɛ bɛɛ. Tɛmɛkile walima kɔsegi kɔdu bɛ baara kɛ halibi ni kɔduw balilen don. Tɛmɛsiri labɛnni kokura imɛli fɛ bɛ o mɔgɔ bɔ kɛnɛ kan: kɔntidon o kɔntidon a y’a daminɛ, o bɛ ban, tɛmɛsiri min dɔnnen b’a fɛ, o bɛ jɔ, ani kɔduw bɛ baara kɛ kokura.\n\n-- \nGlazecalc, {app}\n"
   },
   "TOKEN_EXPIRING": {
     "subject": "I ka Glazecalc kɔnti tɛmɛsɛbɛn dɔ waati bɛna ban joona",
