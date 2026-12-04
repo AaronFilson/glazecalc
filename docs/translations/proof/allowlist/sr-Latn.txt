@@ -193,6 +193,7 @@ fero
 filipinsko
 Filsona
 filtrirajuće
+filtrirajuću
 filtriran
 findžan
 firing
@@ -703,6 +704,7 @@ pokvase
 polimerni
 poliranu
 polumaske
+polumasku
 polumat
 poluprozirni
 poluprozirnu

@@ -1,0 +1,84 @@
+{
+  "language": "ru",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:guides:silica.actionLevel#43",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Action level",
+      "backTranslation": "Action level [lit. threshold action level]",
+      "translated": "Пороговый уровень действий",
+      "proposedFix": "Уровень действий",
+      "rationale": "Renders OSHA \"Action level\" as slightly redundant \"Пороговый уровень действий\"; shorter \"Уровень действий\" is more concise in tables and matches standard Russian occupational safety phrasing."
+    },
+    {
+      "id": "i18n-json:records:a-fine-plastic-kentucky-ball-clay-1l3mfwi#329",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A fine, plastic Kentucky ball clay, the usual US ''ball clay'' in glaze and body recipes. In glazes it adds alumina and silica and helps keep the slurry suspended; it fires off-white to buff because of its iron and titanium.",
+      "backTranslation": "Fine-grained plastic ball clay [lit. \"комовая глина\" / lump clay] from Kentucky — the usual American \"ball clay\" in glaze and clay body recipes. In glazes it adds alumina and silica [кремнезём] and helps hold suspension; after firing it takes on an off-white to creamy-yellow shade due to iron and titanium content.",
+      "translated": "Тонкодисперсная пластичная комовая глина из Кентукки — обычная американская «ball clay» в рецептах глазурей и керамических масс. В глазурях она добавляет глинозём и кремнезём и помогает удерживать суспензию; после обжига приобретает оттенок от беловатого до кремово-жёлтого из-за содержания железа и титана.",
+      "proposedFix": "Тонкодисперсная пластичная комовая глина (ball clay) из Кентукки — обычная американская «ball clay» в рецептах глазурей и керамических масс. В глазурях она добавляет глинозём и кремнезём и помогает удерживать суспензию; после обжига приобретает оттенок от беловатого до кремово-жёлтого из-за содержания железа и титана.",
+      "rationale": "Uses \"комовая глина\" for \"ball clay\" (marked Native check in ru.md §2.2); native Russian ceramicist review requested on whether \"комовая глина\" or \"пластичная глина (ball clay)\" is preferred."
+    },
+    {
+      "id": "guide:safe-mixing:safety-data-sheets#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Every raw material and commercial glaze should have one; look on the product page or ask the supplier.",
+      "backTranslation": "Every raw material and ready-made glaze{{en: glaze}} must [должен] have one; look for it on the product page or request it from the supplier.",
+      "translated": "У каждого сырьевого материала и готовой глазури{{en: glaze}} он должен быть; ищите его на странице товара или запрашивайте у поставщика.",
+      "proposedFix": "У каждого сырьевого материала и готовой коммерческой глазури{{en: glaze}} он, как правило, должен быть; ищите его на странице товара или запрашивайте у поставщика.",
+      "rationale": "Russian \"должен быть\" expresses standard expectation for inanimate subjects, though slightly firmer than English \"should\"; also omits \"commercial\" before \"глазури\"."
+    },
+    {
+      "id": "guide:firing:bisque#ext143",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "The bisque should stay porous, \"generally more than 15%\" (Digitalfire), so it soaks water out of the glaze.",
+      "backTranslation": "The body after bisque firing must [должен] stay porous, \"typically over 15 %\" (Digitalfire), to absorb water from the glaze{{en: glaze}}.",
+      "translated": "Черепок после утельного обжига должен оставаться пористым, «как правило, более 15 %» (Digitalfire), чтобы впитывать воду из глазури{{en: glaze}}.",
+      "proposedFix": "Черепок после утельного обжига желательно оставлять пористым, «как правило, более 15 %» (Digitalfire), чтобы он впитывал воду из глазури{{en: glaze}}.",
+      "rationale": "Uses expectation modal \"должен оставаться\" for EN \"should stay\"; natural in Russian technical prose, flagged as minor modal nuance."
+    },
+    {
+      "id": "guide:firing:cones#ext141",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "we found no published figure for cone 16 or above. Past cone 14, set witness cones and go by them",
+      "backTranslation": "for cone 16 and higher we found no published values. Above cone 14, place witness cones{{en: witness cone}} and rely on them",
+      "translated": "а для конуса 16 и выше опубликованных значений мы не нашли. Выше конуса 14 ставьте контрольные конусы{{en: witness cone}}, ориентируйтесь на них",
+      "proposedFix": "а для конуса 16 и более горячих опубликованных значений мы не нашли. Для конусов горячее конуса 14 ставьте контрольные конусы{{en: witness cone}}, ориентируйтесь на них",
+      "rationale": "Uses \"выше\" for cones above 14 (unambiguous in the non-zero series, though ru.md §Cones recommends \"более горячих\" everywhere for cone direction consistency)."
+    },
+    {
+      "id": "famous-glaze:seger-porcelain:summary#fg118",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The classical German hard-paste porcelain glaze formulated by chemist Hermann August Seger at the Royal Porcelain Manufactory in Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Balancing potash feldspar, chalk, kaolin, and quartz, it became the foundational reference glaze for the Seger Unity Molecular Formula and European cone 9–10 porcelain.",
+      "backTranslation": "Classic German hard-paste porcelain glaze formulated by chemist Hermann August Seger at the Royal Porcelain Manufactory in Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Balancing potash feldspar, whiting [мел], kaolin, and quartz, it became the baseline reference glaze for Seger's unity molecular formula and European cone 9–10 porcelain.",
+      "translated": "Классическая немецкая глазурь для твёрдого фарфора, составленная химиком Германом Августом Зегером на Королевской фарфоровой мануфактуре в Берлине (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Сбалансировав калиевый полевой шпат, мел, каолин и кварц, она стала базовой эталонной глазурью для единой молекулярной формулы Зегера и европейского фарфора конусов 9–10.",
+      "proposedFix": "Классическая немецкая глазурь для твёрдого фарфора, составленная химиком Германом Августом Зегером на Королевской фарфоровой мануфактуре в Берлине (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Сбалансировав калиевый полевой шпат, мел, каолин и кварц, она стала базовой эталонной глазурью для формулы Зегера (UMF) и европейского фарфора конусов 9–10.",
+      "rationale": "Calques \"Unity Molecular Formula\" as \"единой молекулярной формулы Зегера\" instead of ru.md §2.1 \"формулы Зегера (UMF)\" / \"унитарной молекулярной формулы\"."
+    },
+    {
+      "id": "famous-glaze:ababi-basalt-glaze:safety#838",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Lead-free glaze formula; zinc-bearing crystalline/matte glazes can release zinc under strong food acids and should be leach-tested before use on food-contact surfaces. Raw basalt, feldspar, silica, and kaolin dusts contain respirable crystalline silica; wear a respirator when mixing dry ingredients.",
+      "backTranslation": "Lead-free glaze formulation; zinc-containing crystalline and matte glazes can release zinc on contact with strong food acids and should [следует] be tested for leaching before use on food-contact surfaces. Dust of raw basalt, feldspar, silica [кремнезёма], and kaolin contains respirable [респирабельный] crystalline silicon dioxide [диоксид кремния]; wear a respirator [респиратор] when mixing dry components.",
+      "translated": "Бессвинцовая рецептура глазури; цинксодержащие кристаллические и матовые глазури могут выделять цинк при контакте с сильными пищевыми кислотами и их следует проверять на выщелачивание перед использованием на поверхностях, контактирующих с пищей. Пыль сырого базальта, полевого шпата, кремнезёма и каолина содержит респирабельный кристаллический диоксид кремния; при смешивании сухих компонентов надевайте респиратор.",
+      "proposedFix": "Бессвинцовая рецептура глазури; цинксодержащие кристаллические и матовые глазури могут выделять цинк при контакте с сильными пищевыми кислотами и их следует проверять на выщелачивание перед использованием на поверхностях, контактирующих с пищей. Пыль сырого базальта, полевого шпата, кремнезёма и каолина содержит респирабельный кристаллический кремнезём (диоксид кремния); при смешивании сухих компонентов надевайте респиратор.",
+      "rationale": "Mixes \"кремнезёма\" and \"диоксид кремния\" in the same sentence; both are valid per ru.md §2.2, flagged for native stylistic polish."
+    }
+  ]
+}

@@ -81,7 +81,7 @@
     "bandMidTitle": "Μεσαία όπτηση (κώνοι {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Stoneware και πορσελάνη για ηλεκτρικούς κλιβάνους. Όρια Hesselberth & Roy για κώνο {cone}: {limits}. Συνδυάστε το <epk>EPK Kaolin</epk> με τον οδηγό <making>πώς να φτιάξετε ένα υάλωμα</making>.",
     "bandHighTitle": "Υψηλή όπτηση (κώνοι {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Stoneware και πορσελάνη σε αναγωγή. Όρια Hesselberth & Roy για κώνο {cone}: {limits}. Εξερευνήστε <oribe>Oribe</oribe>, <shino>Shino</shino> και <silica>Silica</silica>.",
+    "bandHighSummary": "Stoneware και πορσελάνη σε αναγωγή. Όρια Hesselberth & Roy για κώνο {cone}: {limits}. Εξερευνήστε <oribe>Oribe</oribe>, <shino>Shino</shino> και <silica>Πυριτικό</silica>.",
     "bandAction": "Άνοιγμα συνταγής κώνου {cone}",
     "bandRecipeTitle": "Υάλωμα κώνου {cone}",
     "exploreMore": "Εξερευνήστε <materials>όλα τα τυπικά υλικά</materials>, <famous>διάσημα υαλώματα</famous> και <basics>τα υαλώματα από τις βασικές αρχές</basics>.",

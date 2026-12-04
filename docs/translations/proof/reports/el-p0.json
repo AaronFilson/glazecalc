@@ -1,0 +1,106 @@
+{
+  "language": "el",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.zincLowFire#200",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Below about cone 03, zinc ({zinc}) does little melting. It may crawl or pinhole and give a matte or crystal surface; calcined zinc crawls less.",
+      "backTranslation": "Below about cone 03, zinc ({zinc}) helps very little with melting. It can cause crawling [lit. pulling] or pinholes and give a matte or crystalline surface. With calcined [lit. fired] zinc oxide the glaze crawls less.",
+      "translated": "Κάτω από τον κώνο 03 περίπου, ο ψευδάργυρος ({zinc}) βοηθά ελάχιστα στο λιώσιμο. Μπορεί να προκαλέσει τράβηγμα ή τρυπίτσες και να δώσει ματ ή κρυσταλλική επιφάνεια. Με ψημένο οξείδιο του ψευδαργύρου το υάλωμα τραβάει λιγότερο.",
+      "proposedFix": "Κάτω από τον κώνο 03 περίπου, ο ψευδάργυρος ({zinc}) βοηθά ελάχιστα στο λιώσιμο. Μπορεί να προκαλέσει τράβηγμα ή τρυπίτσες και να δώσει ματ ή κρυσταλλική επιφάνεια. Με πυρωμένο οξείδιο του ψευδαργύρου το υάλωμα τραβάει λιγότερο.",
+      "rationale": "Uses \"ψημένο\" for \"calcined\" (attested in ELKEA and el.md §2.2), though \"πυρωμένο\" distinguishes calcining raw materials from firing ware."
+    },
+    {
+      "id": "i18n-json:recipe:limits.below#254",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "below",
+      "backTranslation": "low [lit. below]",
+      "translated": "κάτω",
+      "proposedFix": "κάτω από το όριο",
+      "rationale": "Bare adverb \"κάτω\" (\"below\") is terse in Greek; verify readability in the recipe limits table column."
+    },
+    {
+      "id": "guide:firing:cones#ext141",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A **hold** (also called a **soak**) keeps the kiln at one temperature for a while.",
+      "backTranslation": "A **hold**{{en: hold}} (also called **ironing/soak** [lit. \"σιδέρωμα\", unusual term for soak]) keeps the kiln at one temperature for a while.",
+      "translated": "Η **παραμονή**{{en: hold}} (λέγεται και **σιδέρωμα**) κρατά το καμίνι σε μία θερμοκρασία για λίγη ώρα.",
+      "proposedFix": "Η **παραμονή**{{en: hold}} (λέγεται και **διατήρηση θερμοκρασίας** ή **σιδέρωμα**) κρατά το καμίνι σε μία θερμοκρασία για λίγη ώρα.",
+      "rationale": "Uses Greek studio slang \"σιδέρωμα\" for \"soak\" (documented in el.md Slang); native Greek potter confirmation helpful on whether adding \"διατήρηση θερμοκρασίας\" improves clarity for beginners."
+    },
+    {
+      "id": "famous-glaze:bat-trang-men-ran:safety#842",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "register",
+      "english": "Traditional Bát Tràng men rạn and men tro are lead-free, high-fired calcium-silicate ash glazes. Because men rạn is deliberately crazed across its surface, unsealed crackle glazes can harbor food residue or moisture and are best reserved for decorative or ritual wares rather than acidic food storage. Dry rice-husk ash and slaked lime are caustic and contain silica; wear gloves, eye protection, and a respirator when handling dry materials.",
+      "backTranslation": "Traditional Bát Tràng men rạn and men tro glazes are lead-free, high-fired [υψηλής όπτησης] calcium-silicate ash glazes. Because men rạn is deliberately cracked across its entire surface, unsealed crackle [κρακλέ] glazes can trap food residues or moisture and are better suited for decorative or ritual ware than for storing acidic foods. Dry rice-husk ash and slaked lime are caustic and contain silicon dioxide; wear gloves, eye protection, and a respiratory protection mask when handling dry materials.",
+      "translated": "Τα παραδοσιακά υαλώματα Bát Tràng men rạn και men tro είναι αμόλυβδα υαλώματα τέφρας πυριτικού ασβεστίου υψηλής όπτησης. Επειδή το men rạn είναι σκόπιμα ρηγματωμένο σε όλη του την επιφάνεια, τα ασφράγιστα υαλώματα κρακλέ μπορούν να παγιδεύσουν υπολείμματα τροφών ή υγρασία και ενδείκνυνται καλύτερα για διακοσμητικά ή τελετουργικά σκεύη παρά για αποθήκευση όξινων τροφίμων. Η ξηρή τέφρα φλοιού ρυζιού και ο σβησμένος ασβέστης είναι καυστικά και περιέχουν διοξείδιο του πυριτίου· φοράτε γάντια, προστασία ματιών και μάσκα προστασίας της αναπνοής κατά τον χειρισμό ξηρών υλικών.",
+      "proposedFix": "Τα παραδοσιακά υαλώματα Bát Tràng men rạn και men tro είναι αμόλυβδα υαλώματα τέφρας πυριτικού ασβεστίου υψηλής θερμοκρασίας. Επειδή το men rạn είναι σκόπιμα ρηγματωμένο σε όλη του την επιφάνεια, τα ασφράγιστα υαλώματα κρακελέ μπορούν να παγιδεύσουν υπολείμματα τροφών ή υγρασία και ενδείκνυνται καλύτερα για διακοσμητικά ή τελετουργικά σκεύη παρά για αποθήκευση όξινων τροφίμων. Η ξηρή τέφρα φλοιού ρυζιού και ο σβησμένος ασβέστης είναι καυστικά και περιέχουν διοξείδιο του πυριτίου· φοράτε γάντια, προστασία ματιών και μάσκα προστασίας της αναπνοής κατά τον χειρισμό ξηρών υλικών.",
+      "rationale": "Uses katharevousa \"υψηλής όπτησης\" and variant spelling \"κρακλέ\" where el.md §1/§2.5 prefers demotic \"υψηλής θερμοκρασίας\" and \"κρακελέ\"."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:safety#849",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "register",
+      "english": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "backTranslation": "Traditional Longquan celadon is a lead-free, high-fired [υψηλής όπτησης] lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and calcium carbonate contain crystalline silicon dioxide or fine alkaline dust; mix wet and wear an appropriate dust mask or respiratory protection mask when handling dry powders.",
+      "translated": "Το παραδοσιακό σελαντόν του Λονγκτσουάν είναι αμόλυβδο πυριτικό υάλωμα ασβέστου-αλκαλίων υψηλής όπτησης. Η ξηρή πορσελανόπετρα, ο πηλός zijin και το ανθρακικό ασβέστιο περιέχουν κρυσταλλικό διοξείδιο του πυριτίου ή λεπτή αλκαλική σκόνη· αναμειγνύετε υγρά και φοράτε κατάλληλη μάσκα σκόνης ή μάσκα προστασίας της αναπνοής όταν χειρίζεστε ξηρές σκόνες.",
+      "proposedFix": "Το παραδοσιακό σελαντόν του Λονγκτσουάν είναι αμόλυβδο πυριτικό υάλωμα ασβέστου-αλκαλίων υψηλής θερμοκρασίας. Η ξηρή πορσελανόπετρα, ο πηλός zijin και το ανθρακικό ασβέστιο περιέχουν κρυσταλλικό διοξείδιο του πυριτίου ή λεπτή αλκαλική σκόνη· αναμειγνύετε υγρά και φοράτε κατάλληλη μάσκα σκόνης ή μάσκα προστασίας της αναπνοής όταν χειρίζεστε ξηρές σκόνες.",
+      "rationale": "Uses katharevousa \"υψηλής όπτησης\" where el.md §1 recommends demotic \"υψηλής θερμοκρασίας\" (\"ψήσιμο\", not \"όπτηση\")."
+    },
+    {
+      "id": "famous-glaze:sawankhalok-celadon:safety#855",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "register",
+      "english": "Traditional Sawankhalok celadon is a lead-free, high-fired calcium-silicate wood-ash glaze. Dry wood ash is caustic and clays contain crystalline silica; wear gloves, eye protection, and a respirator when weighing dry materials, and mix wet.",
+      "backTranslation": "Traditional Sawankhalok celadon is a lead-free, high-fired [υψηλής όπτησης] calcium-silicate glaze with wood ash. Dry wood ash is caustic and clays contain crystalline silicon dioxide; wear gloves, eye protection, and a respiratory protection mask when weighing dry materials and mix wet.",
+      "translated": "Το παραδοσιακό σελαντόν του Σαβανχαλόκ είναι ένα αμόλυβδο, υψηλής όπτησης υάλωμα πυριτικού ασβεστίου με στάχτη ξύλου. Η ξηρή στάχτη ξύλου είναι καυστική και οι άργιλοι περιέχουν κρυσταλλικό διοξείδιο του πυριτίου· φοράτε γάντια, προστασία ματιών και μάσκα προστασίας της αναπνοής κατά το ζύγισμα ξηρών υλικών και αναμειγνύετε υγρά.",
+      "proposedFix": "Το παραδοσιακό σελαντόν του Σαβανχαλόκ είναι ένα αμόλυβδο, υψηλής θερμοκρασίας υάλωμα πυριτικού ασβεστίου με στάχτη ξύλου. Η ξηρή στάχτη ξύλου είναι καυστική και οι άργιλοι περιέχουν κρυσταλλικό διοξείδιο του πυριτίου· φοράτε γάντια, προστασία ματιών και μάσκα προστασίας της αναπνοής κατά το ζύγισμα ξηρών υλικών και αναμειγνύετε υγρά.",
+      "rationale": "Uses katharevousa \"υψηλής όπτησης\" instead of el.md §1 preferred demotic \"υψηλής θερμοκρασίας\"."
+    },
+    {
+      "id": "famous-glaze:talavera-poblana:safety#858",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "register",
+      "english": "Historic Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and offers no lead material or mixable lead recipe. Lead compounds are toxic to handle, breathe, or fire, and lead glazes can leach into food and drink.",
+      "backTranslation": "Historical Talavera Poblana glaze is based on lead oxide (26.0% PbO in the reported Puebla white glaze analysis). Glazecalc shows its analysis strictly as history and offers no lead materials or lead recipe to mix. Lead compounds are toxic to handle, inhale, or fire [όπτηση], and lead-bearing glazes may release lead into food and drinks.",
+      "translated": "Το ιστορικό υάλωμα Ταλαβέρα Πομπλάνα βασίζεται στο οξείδιο του μολύβδου (26,0% PbO στην αναφερόμενη ανάλυση λευκού υαλώματος της Πουέμπλα). Το Glazecalc δείχνει την ανάλυσή του μόνο ως ιστορία και δεν προσφέρει υλικά μολύβδου ούτε συνταγή με μόλυβδο προς ανάμειξη. Οι ενώσεις μολύβδου είναι τοξικές στον χειρισμό, την εισπνοή ή την όπτηση, και τα μολυβδούχα υαλώματα μπορεί να εκπλυθούν σε τρόφιμα και ποτά.",
+      "proposedFix": "Το ιστορικό υάλωμα Ταλαβέρα Πομπλάνα βασίζεται στο οξείδιο του μολύβδου (26,0% PbO στην αναφερόμενη ανάλυση λευκού υαλώματος της Πουέμπλα). Το Glazecalc δείχνει την ανάλυσή του μόνο ως ιστορία και δεν προσφέρει υλικά μολύβδου ούτε συνταγή με μόλυβδο προς ανάμειξη. Οι ενώσεις μολύβδου είναι τοξικές στον χειρισμό, την εισπνοή ή το ψήσιμο, και τα μολυβδούχα υαλώματα μπορεί να απελευθερώσουν μόλυβδο σε τρόφιμα και ποτά.",
+      "rationale": "Uses katharevousa \"την όπτηση\" instead of el.md §1 preferred demotic \"το ψήσιμο\"."
+    },
+    {
+      "id": "famous-glaze:bangladesh-porcelain-clear:firing.note#fg23",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "register",
+      "english": "Fired in oxidation to Cone 6 (about 1200–1222 °C); Bangladeshi export porcelain kilns run clean sulfur-free natural gas for high brightness (Jahan, 2010), and Digitalfire recommends a slow-cool / drop-and-hold schedule (C6DHSC) for crystal clarity.",
+      "backTranslation": "Oxidation firing to cone 6 (about 1200–1222 °C); Bangladesh's export porcelain kilns run on clean sulfur-free natural gas for high whiteness (Jahan, 2010), while Digitalfire recommends a drop-and-hold slow-cool schedule (C6DHSC) for crystal clarity.",
+      "translated": "Όπτηση σε οξειδωτική ατμόσφαιρα έως τον κώνο 6 (περίπου 1200–1222 °C)· οι κλίβανοι εξαγωγικής πορσελάνης του Μπαγκλαντές λειτουργούν με καθαρό φυσικό αέριο χωρίς θείο για υψηλή λευκότητα (Jahan, 2010), ενώ η Digitalfire συνιστά πρόγραμμα αργής ψύξης με πτώση και παραμονή (C6DHSC) για κρυστάλλινη διαύγεια.",
+      "proposedFix": "Ψήσιμο σε οξειδωτική ατμόσφαιρα έως τον κώνο 6 (περίπου 1200–1222 °C)· τα καμίνια εξαγωγικής πορσελάνης του Μπαγκλαντές λειτουργούν με καθαρό φυσικό αέριο χωρίς θείο για υψηλή λευκότητα (Jahan, 2010), ενώ η Digitalfire συνιστά πρόγραμμα αργής ψύξης με πτώση και παραμονή (C6DHSC) για κρυστάλλινη διαύγεια.",
+      "rationale": "Uses formal \"Όπτηση\" and \"κλίβανοι\" instead of el.md §1/§2.4 preferred \"Ψήσιμο\" and \"καμίνια\"."
+    },
+    {
+      "id": "famous-glaze:seger-porcelain:firing.note#fg119",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "register",
+      "english": "Fired to Seger cone 9–10 (about 1280–1300 °C) in reduction or oxidation to mature into a clear, hard, chemically resistant porcelain glaze; higher firing temperatures increase silica and alumina ratios.",
+      "backTranslation": "Fired to Seger cone 9–10 (about 1280–1300 °C) in reduction or oxidation to mature into a clear, hard, chemically resistant porcelain glaze; higher firing [όπτησης] temperatures increase the silica and alumina ratios.",
+      "translated": "Ψήνεται στον κώνο Seger 9–10 (περίπου 1280–1300 °C) σε αναγωγή ή οξείδωση ώστε να ωριμάσει σε ένα διαυγές, σκληρό, χημικά ανθεκτικό υάλωμα πορσελάνης· υψηλότερες θερμοκρασίες όπτησης αυξάνουν τις αναλογίες πυριτικού και αλουμίνας.",
+      "proposedFix": "Ψήνεται στον κώνο Seger 9–10 (περίπου 1280–1300 °C) σε αναγωγή ή οξείδωση ώστε να ωριμάσει σε ένα διαυγές, σκληρό, χημικά ανθεκτικό υάλωμα πορσελάνης· υψηλότερες θερμοκρασίες ψησίματος αυξάνουν τις αναλογίες πυριτικού και αλουμίνας.",
+      "rationale": "Uses katharevousa \"όπτησης\" instead of el.md §1 preferred demotic \"ψησίματος\"."
+    }
+  ]
+}
