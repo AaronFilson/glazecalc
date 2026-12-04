@@ -81,4 +81,24 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language te` to populate).
+- **Spellcheck (1B):** 783 probable typos, 6151 frequent unknown tokens.
+  - `Ali` (3×, e.g. `famous-glazes/egyptian-faience te summary`) → suggestions: Al
+  - `Cలో` (3×, e.g. `account te settings.temperature.celsius.saved`) → suggestions: లో
+  - `అంకెల` (3×, e.g. `account te secondStep.codeFormat`) → suggestions: అంకె, అంకెం
+  - `అమరే` (3×, e.g. `guides/teaching-glaze-calculation/te.md materials`) → suggestions: అరే, అమర, అమరమే
+  - `అల్యూమినాల` (3×, e.g. `app te unity.ratio`) → suggestions: అల్యూమినా
+  - `ఆకారపు` (3×, e.g. `records te needle-shaped-acicular-mineral-dust-avoid-1yan496`) → suggestions: కారపు
+  - `ఉండటం` (3×, e.g. `guides/firing/te.md cones`) → suggestions: ఉండడం
+  - `ఎండి` (3×, e.g. `guides/safe-mixing/te.md the-main-hazard`) → suggestions: ఎండ
+  - `ఎత్తులో` (3×, e.g. `guides/firing/te.md cones`) → suggestions: ఎత్తులు
+  - `ఎప్పటికీ` (3×, e.g. `app te offline.keepNever`) → suggestions: ఎప్పటికి
+  - `కలపమని` (3×, e.g. `recipe te checks.expansionRisesFix`) → suggestions: కలపని
+  - `కలపాలి` (3×, e.g. `app te meta.guides`) → suggestions: కపాలి, కలాలి
+  - `కళ్లు` (3×, e.g. `guides/home-safety/te.md the-kiln`) → suggestions: కల్లు, కుళ్లు, కళలు
+  - `కామా` (3×, e.g. `app te numbers.notANumberComma`) → suggestions: కామ, కామ్, కామక
+  - `కార్డు` (3×, e.g. `safety te fire-and-ambulance-24-hours-if-pa9j23`) → suggestions: కార్డ్
+  - `కాలగల` (3×, e.g. `guides/home-safety/te.md the-kiln`) → suggestions: కాగల, కాల్ల
+  - `కాలాల` (3×, e.g. `famous-glazes/egyptian-faience te period`) → suggestions: కాల్ల, కాలా
+  - `కుటుంబ` (3×, e.g. `guides/home-safety/te.md handmade-ware`) → suggestions: కుటుంబం
+  - `కొంతవరకు` (3×, e.g. `famous te local.fair`) → suggestions: కొంతవరక
+  - `కొన్నింటికి` (3×, e.g. `records te commercial-stains-are-pre-fired-insoluble-1cujs39`) → suggestions: కొన్నిటికి, కొన్నింటిని

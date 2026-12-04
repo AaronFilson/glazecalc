@@ -46,4 +46,24 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language bn` to populate).
+- **Spellcheck (1B):** 999 probable typos, 2119 frequent unknown tokens.
+  - `Ali` (3×, e.g. `famous-glazes/egyptian-faience bn summary`) → suggestions: Al
+  - `অক্সাইডসহ` (3×, e.g. `guides/teaching-glaze-calculation/bn.md tile-maps`) → suggestions: অক্সাইডস
+  - `অগলিত` (3×, e.g. `guides bn stull.regions.unfused`) → suggestions: গলিত, আগলিত
+  - `অণুর` (3×, e.g. `recipe bn numbers.moleNote`) → suggestions: অসুর, অণু
+  - `অনুমানে` (3×, e.g. `guides/glazing-basics/bn.md application`) → suggestions: অনুমান
+  - `আমাকে` (3×, e.g. `account bn auth.keepSignedIn`) → suggestions: মাকে, সমাকে, অমাকে
+  - `ইথিওপিয়ার` (3×, e.g. `famous-glazes/harlaa-trade-porcelain bn summary`) → suggestions: ইথিওপিয়া, ইথিওপিয়াই, ইথিওপিয়াএর
+  - `ইমপোর্টে` (3×, e.g. `account bn import.tooBig`) → suggestions: ইমপোর্ট, ইমপোর্টস, ইমপোর্টই
+  - `ইয়র্কের` (3×, e.g. `records bn high-purity-new-york-wollastonite-with-14rjx78`) → suggestions: ইয়র্কএর
+  - `উত্তরটি` (3×, e.g. `account bn connect.loopbackWarning`) → suggestions: সত্তরটি, উত্তরি, উত্তরিটি
+  - `উপাদানটি` (3×, e.g. `library bn material.saved`) → suggestions: অপাদানটি
+  - `উল্লিখিত` (3×, e.g. `guides/home-safety/bn.md most-dangerous`) → suggestions: উল্লেখিত
+  - `এটিও` (3×, e.g. `server bn second-step-account-limit`) → suggestions: টিও, শটিও, হটিও
+  - `এনেছে` (3×, e.g. `account bn apps.action.restore`) → suggestions: নেছে, আনেছে, এড়েছে
+  - `ওপরেরটি` (3×, e.g. `guides/firing/bn.md manual-kilns`) → suggestions: পরেরটি
+  - `কমই` (3×, e.g. `recipe bn checks.zincLowFire`) → suggestions: মই, শমই, সমই
+  - `কলামের` (3×, e.g. `guides/glazing-basics/bn.md cones`) → suggestions: এলামের
+  - `কলের` (3×, e.g. `safety bn the-call-costs-the-same-as-1y23qzh`) → suggestions: লকের, শকলের, সকলের
+  - `কাকে` (3×, e.g. `guides bn poison.label`) → suggestions: উকাকে, কশকে, কশাকে
+  - `কেন্দ্রে` (3×, e.g. `safety bn for-the-public-as-well-as-1ph0yn1`) → suggestions: কেন্দ্র, কেন্দ্রী

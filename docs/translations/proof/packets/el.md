@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Greek (`el`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/el.md`](../el.md) (`0` `Native check` hits, `13` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `9` minor; model `gemini-4-neon-xhigh`, audited `2026-12-04`)

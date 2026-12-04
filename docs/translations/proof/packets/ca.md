@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Catalan (`ca`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/ca.md`](../ca.md) (`29` `Native check` hits, `23` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `7` minor; model `gemini-4-neon-xhigh`, audited `2026-12-04`)
@@ -58,4 +58,4 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** clean (run `npm run proof:dicts -- --language ca` to populate).
+- **Spellcheck (1A):** 0 probable typos, 383 frequent unknown tokens.

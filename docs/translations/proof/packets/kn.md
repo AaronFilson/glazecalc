@@ -80,4 +80,24 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language kn` to populate).
+- **Spellcheck (1B):** 415 probable typos, 9193 frequent unknown tokens.
+  - `Ali` (3×, e.g. `famous-glazes/egyptian-faience kn summary`) → suggestions: Al
+  - `ಅನುಪಯುಕ್ತದ` (3×, e.g. `server kn record-undone`) → suggestions: ಅನುಪಯುಕ್ತ
+  - `ಅನುಮೋದಿಸಲು` (3×, e.g. `server kn confirmation-needed`) → suggestions: ಅನುಮೋದಿಸು
+  - `ಅರೆ` (3×, e.g. `records kn historical-a-local-ash-chestnut-prunings-w3prns`) → suggestions: ಅರ
+  - `ಅಂಶಗಳು` (3×, e.g. `records kn fine-dust-may-contain-traces-of-1caabb5`) → suggestions: ಅಂಗಳು
+  - `ಆಕ್ಸೈಡ್ನ` (3×, e.g. `guides/glazing-basics/kn.md unity-formula`) → suggestions: ಆಕ್ಸೈಡ್
+  - `ಆರಂಭಿಸುವ` (3×, e.g. `guides/making-a-glaze/kn.md records`) → suggestions: ಆರಂಭಿಸು
+  - `ಆವೃತ್ತಿಯ` (3×, e.g. `account kn import.replaceNote`) → suggestions: ಆವೃತ್ತಿ
+  - `ಇಂದ` (3×, e.g. `account kn import.text`) → suggestions: ಅಂದ
+  - `ಇವುಗಳ` (3×, e.g. `recipe kn limits.guidance`) → suggestions: ಅವುಗಳ
+  - `ಉಜ್ಜಿ` (3×, e.g. `guides/glazing-basics/kn.md fit-and-defects`) → suggestions: ಅಜ್ಜಿ
+  - `ಉತ್ಪನ್ನದ` (3×, e.g. `guides/home-safety/kn.md storing-materials`) → suggestions: ಉತ್ಪನ್ನ
+  - `ಒಣಗಿದ` (3×, e.g. `guides/glazing-basics/kn.md clay-and-firings`) → suggestions: ಒಣಗಿ
+  - `ಓಡಾಡುವ` (3×, e.g. `guides/safe-mixing/kn.md habits`) → suggestions: ಓಡಾಡು
+  - `ಓದುವ` (3×, e.g. `guides/firing/kn.md by-temperature`) → suggestions: ಓದು
+  - `ಕರಗಲು` (3×, e.g. `recipe kn checks.boronMidFireFix`) → suggestions: ಕರಗು
+  - `ಕಾಲದ` (3×, e.g. `famous-glazes/oribe kn summary`) → suggestions: ಕಾಲ
+  - `ಕೇಳುವ` (3×, e.g. `account kn apps.confirm.intro`) → suggestions: ಕೇಳು
+  - `ಕ್ಯಾಲ್ಸಿಯಂನ` (3×, e.g. `records kn a-calcium-borate-frit-with-very-cmvn8f`) → suggestions: ಕ್ಯಾಲ್ಸಿಯಂ
+  - `ಕ್ಲೇಯ` (3×, e.g. `records kn theoretical-kaolin-the-ideal-formula-of-1e3dt70`) → suggestions: ಕ್ಲೇ

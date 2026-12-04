@@ -78,4 +78,24 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language gu` to populate).
+- **Spellcheck (1B):** 1097 probable typos, 3366 frequent unknown tokens.
+  - `Ali` (3×, e.g. `famous-glazes/egyptian-faience gu summary`) → suggestions: Al
+  - `Cથી` (3×, e.g. `records gu a-barium-zinc-frit-that-contains-5y8sr8`) → suggestions: થી, આથી, એથી
+  - `Cમાં` (3×, e.g. `account gu settings.temperature.celsius.saved`) → suggestions: માં, આમાં, એમાં
+  - `Fમાં` (3×, e.g. `account gu settings.temperature.fahrenheit.saved`) → suggestions: માં, આમાં, એમાં
+  - `gના` (3×, e.g. `recipe gu checks.smallAmount`) → suggestions: ના, અના, આના
+  - `gની` (3×, e.g. `guides gu equivalents.noneClose`) → suggestions: આની, ઇની, ઊની
+  - `અગાઉનાં` (3×, e.g. `site gu privacy.storedTrash`) → suggestions: અગાઉનું, અગાઉના
+  - `અધિકારો` (3×, e.g. `app gu meta.privacy`) → suggestions: ધિકારો, અધિકાર, અધિકારી
+  - `અનુસરો` (3×, e.g. `guides/firing/gu.md cones`) → suggestions: અનુસરી
+  - `આમાંની` (3×, e.g. `recipe gu compare.countingDiffers`) → suggestions: માંની, એમાંની, આમાંનો
+  - `આમાંનું` (3×, e.g. `site gu privacy.storageNote`) → suggestions: માંનું, એમાંનું, આમાનું
+  - `ઑફ` (3×, e.g. `guides/firing/gu.md kiln-sitter`) → suggestions: એફ, ઓફ, કફ
+  - `કણોમાંથી` (3×, e.g. `regions gu dust-masks-in-japan-pass-a-1yvkm6r`) → suggestions: કણમાંથી, કણકમાંથી
+  - `કપમાં` (3×, e.g. `guides/making-a-glaze/gu.md specific-gravity`) → suggestions: ઉપમાં, ખપમાં, કામાં
+  - `કોનનું` (3×, e.g. `reference gu cones.intro`) → suggestions: કાનનું, કોનું, કોઇનું
+  - `કોનમાંથી` (3×, e.g. `guides/firing/gu.md cone-pack`) → suggestions: કાનમાંથી
+  - `ક્ત` (3×, e.g. `records gu low-iron-vietnamese-white-ball-clay-19oseyy`) → suggestions: ઉક્ત, કત, કંત
+  - `ખેંચવાનાં` (3×, e.g. `guides/safe-mixing/gu.md extraction-and-spraying`) → suggestions: ખેંચવાનું
+  - `ગેજથી` (3×, e.g. `guides/firing/gu.md kiln-sitter`) → suggestions: ગજથી
+  - `ગ્રીન` (3×, e.g. `records gu green-nickel-oxide-is-stoichiometric-nio-dxtlt5`) → suggestions: ગ્રેન, ગ્રીક

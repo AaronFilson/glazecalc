@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Vietnamese (`vi`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/vi.md`](../vi.md) (`33` `Native check` hits, `45` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `8` minor; model `gemini-4-neon-xhigh`, audited `2026-12-04`)
@@ -62,4 +62,4 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** clean (run `npm run proof:dicts -- --language vi` to populate).
+- **Spellcheck (1B):** 0 probable typos, 758 frequent unknown tokens.

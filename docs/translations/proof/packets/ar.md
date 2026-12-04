@@ -58,4 +58,24 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language ar` to populate).
+- **Spellcheck (1A):** 2680 probable typos, 3482 frequent unknown tokens.
+  - `أُبلغ` (3×, e.g. `records ar low-iron-vietnamese-white-ball-clay-19oseyy`) → suggestions: أبلغ, أنبلغ, أتبلغ
+  - `أُرسل` (3×, e.g. `site ar privacy.storedResets`) → suggestions: أرسل, أنرسل, أترسل
+  - `أسيتيك` (3×, e.g. `regions ar the-same-piece-is-tested-three-17q3ghz`) → suggestions: أستيك, أسيغيك, أسيتك
+  - `أُلغي` (3×, e.g. `account ar passkey.cancelled`) → suggestions: ألغي, أنلغي, أتلغي
+  - `أماكنها` (3×, e.g. `guides/firing/ar.md manual-kilns`) → suggestions: أحاكنها, أساكنها, أشاكنها
+  - `إبطالها` (3×, e.g. `account ar tokens.keptText`) → suggestions: إبطالا, إبطالًا, إبطاليا
+  - `إحداهما` (3×, e.g. `guides/making-a-glaze/ar.md buying-materials`) → suggestions: حداهما, فحداهما, جحداهما
+  - `إدخالها` (3×, e.g. `recipe ar slurry.drySgEmpty`) → suggestions: إدخالا, إدخالًا, إدخاليا
+  - `إصبعك` (3×, e.g. `account ar auth.passkeyHint`) → suggestions: صبعك, فصبعك, نصبعك
+  - `ابتُلعت` (3×, e.g. `records ar lead-frit-about-65-lead-oxide-1r8qgke`) → suggestions: ابتلعت
+  - `اختيارك` (3×, e.g. `account ar apps.confirm.saveFailed`) → suggestions: اختارك, اختيار, اختياره
+  - `استُخرج` (3×, e.g. `records ar historical-a-porcelain-stone-of-the-8xaacd`) → suggestions: استخرج
+  - `الأبواب` (3×, e.g. `guides/safe-mixing/ar.md habits`) → suggestions: الأكواب
+  - `الأثرية` (3×, e.g. `famous-glazes/egyptian-faience ar firing.note`) → suggestions: لأثرية, فلأثرية, ولأثرية
+  - `الأرض` (3×, e.g. `guides/making-a-glaze/ar.md storing`) → suggestions: لأرض, فلأرض, ولأرض
+  - `الأرضيات` (3×, e.g. `guides/home-safety/ar.md lead-and-children`) → suggestions: لأرضيات, فلأرضيات, ولأرضيات
+  - `الأسرع` (3×, e.g. `recipe ar checks.boronBlueFixPink`) → suggestions: لأسرع, فلأسرع, ولأسرع
+  - `الأسمك` (3×, e.g. `guides/firing/ar.md kiln-sitter`) → suggestions: لأسمك, فلأسمك, ولأسمك
+  - `الأصلي` (3×, e.g. `famous ar glaze.nativeName`) → suggestions: لأصلي, فلأصلي, ولأصلي
+  - `الأكل` (3×, e.g. `guides/home-safety/ar.md keeping-dust-in-the-studio`) → suggestions: لأكل, فلأكل, ولأكل

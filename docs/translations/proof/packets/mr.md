@@ -79,4 +79,24 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language mr` to populate).
+- **Spellcheck (1B):** 868 probable typos, 3894 frequent unknown tokens.
+  - `Ali` (3×, e.g. `famous-glazes/egyptian-faience mr summary`) → suggestions: Al
+  - `आकारात` (3×, e.g. `records mr silica-deficient-sodium-potassium-aluminosilicate-albite-14uingc`) → suggestions: आकारत, आकारता, आकारतात
+  - `आजपर्यंत` (3×, e.g. `famous-glazes/bangladesh-porcelain-clear mr period`) → suggestions: आईपर्यंत, आठपर्यंत, आरपर्यंत
+  - `आधारावर` (3×, e.g. `records mr low-iron-vietnamese-white-ball-clay-19oseyy`) → suggestions: आधारवर, आधारावा
+  - `उघडण्यापूर्वी` (3×, e.g. `guides/firing/mr.md manual-kilns`) → suggestions: उघड्यापूर्वी
+  - `ऑनलाइन` (3×, e.g. `app mr offline.recordsBackOnline`) → suggestions: ऑनलाईन
+  - `कडेला` (3×, e.g. `regions mr read-in-a-copy-of-the-3d46x0`) → suggestions: ईकडेला, केला
+  - `कणांची` (3×, e.g. `records mr needle-shaped-acicular-mineral-dust-avoid-1yan496`) → suggestions: आणांची, कशांची
+  - `कायद्यात` (3×, e.g. `site mr privacy.who`) → suggestions: कायद्या
+  - `कालगणनेत` (3×, e.g. `account mr settings.calendar.buddhist.saved`) → suggestions: कालगणने
+  - `काळापासून` (3×, e.g. `records mr a-fluorine-bearing-lithium-potassium-mica-1yd1ldh`) → suggestions: काकापासून
+  - `कूल` (3×, e.g. `guides/firing/mr.md glaze`) → suggestions: खूल, झूल, फूल
+  - `केसासारख्या` (3×, e.g. `guides/home-safety/mr.md handmade-ware`) → suggestions: केससारख्या
+  - `कोनला` (3×, e.g. `recipe mr coneFit.guide`) → suggestions: झोनला, फोनला, कोला
+  - `कोमट` (3×, e.g. `guides/making-a-glaze/mr.md mixing`) → suggestions: कोट
+  - `क्वचितच` (3×, e.g. `recipe mr limits.bothBands`) → suggestions: क्वचित
+  - `गटातील` (3×, e.g. `records mr very-white-low-iron-low-titania-1uwzzja`) → suggestions: गातील, गटतील
+  - `चार्टवर` (3×, e.g. `guides/glazing-basics/mr.md stull-chart`) → suggestions: चार्टर
+  - `जाण्याचा` (3×, e.g. `chemistry mr body-drying-shrinkage-high`) → suggestions: खाण्याचा, ढाण्याचा, काण्याचा
+  - `जाण्यापूर्वी` (3×, e.g. `account mr import.text`) → suggestions: खाण्यापूर्वी, काण्यापूर्वी
