@@ -190,7 +190,7 @@
     "notANumberPoint": "Jepni një numër, si p.sh. {example}, me pikë për numrat dhjetorë."
   },
   "meta": {
-    "description": "Jepni një recetë glazurore dhe shihni formulën (UMF), raportin silici/alumin dhe bilancin e shkrirësve. Falas, me kod të hapur.",
+    "description": "Jepni një recetë glazurore dhe shihni formulën (UMF), raportin silicë/oksid alumini dhe bilancin e shkrirësve. Falas, me kod të hapur.",
     "guides": "Udhëzues të thjeshtë për qeramistët e rinj: çfarë është glazura, përgatitja e përzierja e sigurt, mbrojtja e familjes dhe pjekja në furrë.",
     "glazingBasics": "Nga çfarë përbëhet glazura, si e kthen furra në qelq dhe çfarë janë konet, fritat, formulat unitare e defektet. Udhëzues për fillestarët.",
     "makingAGlaze": "Si të blini, ruani, peshoni dhe përzieni një glazurë, t’i gjeni trashësinë e duhur, ta testoni në argjilën tuaj dhe të mbani shënime që ta përsërisni.",
@@ -205,12 +205,12 @@
     "terms": "Kushtet për përdorimin e Glazecalc: falas për glazurat dhe punën tuaj, me korrektësi ndaj serverit të përbashkët dhe ofrohet ashtu siç është.",
     "assistants": "Përdorni Glazecalc nga Claude, Copilot, Cursor ose Gemini me MCP: kimia e glazurave, kontrollet e kufijve, zëvendësuesit dhe recetat tuaja.",
     "signup": "Krijoni një llogari falas në Glazecalc për të ruajtur recetat, materialet, shënimet dhe pjekjet. Pa reklama dhe të dhënat nuk shiten.",
-    "cones": "Konet pirometrike Orton dhe SK nga 022 lart, me temperaturat e tyre në °C dhe °F, shpejtësinë e ngrohjes për secilën tabelë dhe burimin e shifrave.",
+    "cones": "Konet pirometrike Orton dhe SK nga 022 e më të nxehta, me temperaturat e tyre në °C dhe °F, shpejtësinë e ngrohjes dhe burimin e shifrave.",
     "materials": "Materialet në bibliotekën e Glazecalc, nga feldspatet dhe argjilat te fritat e bori, me analizën e oksideve, formulën unitare dhe rreziqet.",
     "materialInfo": "{name}: analiza e oksideve, formula unitare, humbja në pjekje dhe rreziqet në bibliotekën standarde të Glazecalc.",
     "materialInfoLong": "{name} në bibliotekën standarde të materialeve të glazurës në Glazecalc: analiza e oksideve, kontributi në formulën unitare, humbja në pjekje dhe rreziqet.",
     "famousGlazes": "Glazura të njohura botërore: receta tradicionale ose analiza historike, formula unitare dhe versione me materiale që shiten pranë jush.",
-    "famousGlaze": "Glazura {name} ({native}): receta e saj tradicionale ose analiza historike, pjekja, formula unitare dhe burimet, si dhe një version nga materialet që shiten aty ku jeni.",
+    "famousGlaze": "Glazura {name} ({native}): receta tradicionale ose analiza historike, pjekja, formula unitare, burimet dhe një version me materiale pranë jush.",
     "imageAlt": "Logoja e Glazecalc dhe titulli i tij, kimi falas e glazurave për qeramistët, pranë një fotografie me grupe konesh të pjekura."
   },
   "notices": {
@@ -415,6 +415,6 @@
     "stabilizers": "Stabilizuesit - R₂O₃",
     "glassFormers": "Formuesit e qelqit - RO₂",
     "wildcards": "Të tjera (Wildcards)",
-    "ratio": "Raporti i silicit ndaj aluminit : {ratio}"
+    "ratio": "Raporti silicë / oksid alumini: {ratio}"
   }
 }

@@ -406,7 +406,7 @@
   },
   "lead": {
     "why": {
-      "rawCalcium": "qajeelfama appii kanaa ofii kan whiting fi dolomite dheedhiif gubinsa gadi aanaa irratti, bakka isaan hin baqnee fi gaasii gadi lakkisanitti",
+      "rawCalcium": "qajeelfama appii kanaa ofii kan whiting fi dolomite dheedhiif gubinsa gadi aanaa irratti, bakka isaan baay’ee xiqqoo qofa baqanii fi gaasii gadi lakkisanitti",
       "lowExpansion": "frits babal’ina gadi aanaa qoricha crazing ti, gara 5 hanga 10% irratti fayyadamamu",
       "boronFrit": "calcium borate frit dabalata boron xiqqaadha malee bu’uura miti",
       "zinc": "humni baqsuu zinc oxide dheedhii gara 5% olitti dafee kufa, akkasumas crawl gochuu danda’a"
@@ -453,10 +453,10 @@
     "zincChrome": "Zinc magariisa chrome gara magaalaatti jijjiira akkasumas diimaa boora chrome-tin ni balleessa; Mason stain kana waliin zinc hin fayyadaminaa jedha. Zinc keessaa dhiisaa, ykn stain glaze zinc tiif hojjetame fayyadamaa.",
     "zincIron": "Zinc halluuwwan iron booreessuu danda’a. Amber qulqulluu fi magaala dammaaf, gosa zinc malee qoradhaa.",
     "zincCopper": "Zinc halluu copper ni sochoosa, yeroo baay’ee magariisa osoo hin taane cuquliisa ykn ifaa ta’a. Osoo irratti hin hirkaatin dura qoradhaa.",
-    "zincLowFire": "Gara cone 03 gadiitti, zinc ({zinc}) baqsuu xiqqaa hojjeta. Crawl ykn pinhole gochuu fi fuula matte ykn kiristaala kennuu danda’a; calcined zinc xiqqoo crawl godha.",
+    "zincLowFire": "Gara cone 03 gadiitti, zinc ({zinc}) baqsuu xiqqaa hojjeta. Crawl ykn pinhole gochuu fi fuula matte ykn kiristaala kennuu danda’a; calcined zinc isa irra xiqqaatee crawl godha.",
     "barium": "Kun foormulaa unity keessatti barium oxide (BaO) {barium} qaba. Barium summaa’aadha, mi’a gubame irraa gara nyaataa fi dhugaatiitti bahuu (leach) danda’a, caalaatti glaze matte ykn hir’inaan gubame irraa.",
     "bariumLikely": "Digitalfire “glaze BaO 0.4 qabu kamiyyuu carraa ba’uuf safaraa ala ta’a” jedha: bakka gonkumaa nyaata ykn dhugaatii hin tuqne qofatti itti fayyadamaa, yoo qorannoon ba’uu albuudotaa (leach test) laaboraatoorii kan mi’a gubame sanaa akka hin baane agarsiise malee.",
-    "bariumTends": "Qorannoon ba’uu albuudotaa (leach test) laaboraatoorii kan mi’a gubame sanaa qofatu akka bahu himuu danda’a: bakka nyaata ykn dhugaatii tuquutti fayyadamuu keessan dura tokko hojjechiisaa.",
+    "bariumTends": "Qorannoon ba’uu albuudotaa (leach test) laaboraatoorii kan mi’a gubame sanaa qofatu bahuu fi dhiisuu isaa himuu danda’a: bakka nyaata ykn dhugaatii tuquutti fayyadamuu keessan dura tokko hojjechiisaa.",
     "whiting": "Whiting cone 06-04 irratti hin baqu jechuun ni danda’ama, akkasumas yeroo caccabu gaasii gadi lakkisa.",
     "whitingProbably": "{percent}% irratti pinhole ykn blister uumuu fi gogaa, matte ykn nooraa fakkaatee bahuu hin oolu.",
     "whitingTends": "{percent}% irratti pinhole ykn blister uumuu fi gogaa, matte ykn nooraa fakkaatee bahuu barbaada.",
@@ -475,16 +475,16 @@
     "boronFrit": "Calcium borate frit yeroo baay’ee dabalata boron xiqqaadha malee bu’uura miti (gurguraan tokko yoo baay’ate 10% jedha). Akka frit ijooti, glaze yaa’u kan aannanii ykn cuquliisa-adii ta’uu fi baaldii keessatti kiristaala guddifachuu danda’u eegaa. Frit bu’uuraa borosilicate fayyadamaatii kana xiqqaa kaa’aa.",
     "lowExpansionFrit": "Frits babal’ina gadi aanaa qoricha crazing ti, gara 5-10% irratti fayyadamamu. Akka frit ijooti glaziin cone 06-02 irratti guutuutti baquu dhiisuu fi duumessa fakkaachuu danda’a; bakka inni itti baqutti immoo shiver gochuu, qarqara irraa qola qara qabu darbachuu danda’a.",
     "alkaliFrit": "Frit alkali ol’aanaan akka flux ijooti halluu ifaa kenna garuu glaze laafaa fi yaa’u kan suphee kamiyyuu irratti craze godhu kenna: crackle fi raku tiif gaariidha malee fuula nyaataatiif miti.",
-    "expansionRises": "Babal’inni hoo’aa isaa herregame {was} irraa gara {now}tti ol ka’a.",
+    "expansionRises": "Babal’inni hoo’aa isaa herregame {was} irraa gara {now} tti ol ka’a.",
     "expansionRisesProbably": "Yoo glaziin moofaan suphee keessanitti qixxee qofa walsime ture, kun craze gochuu hin oolu, yeroo tokko tokko torbanoota booda.",
     "expansionRisesMay": "Yoo glaziin moofaan suphee keessanitti qixxee qofa walsime ture, kun craze gochuu danda’a, yeroo tokko tokko torbanoota booda.",
     "expansionRisesFix": "Crazing okkotee ni laaffisa akkasumas fuula nyaataa irratti hin gorfamu. Soda fi potash muraasa fluxes babal’ina gadi aanaa qabaniin (boron, lithium, magnesium ykn calcium) jijjiiruun babal’ina hoo’aa gadi buusa; silica dabaluun yeroo tokko tokko ni yaadama, garuu maddoonni walii hin galan.",
-    "expansionFalls": "Babal’inni hoo’aa isaa herregame {was} irraa gara {now}tti gadi bu’a. Xiqqoo gadi aanaan yeroo baay’ee crazing caalaatti ittisa.",
+    "expansionFalls": "Babal’inni hoo’aa isaa herregame {was} irraa gara {now} tti gadi bu’a. Xiqqoo gadi aanaan yeroo baay’ee crazing caalaatti ittisa.",
     "expansionFallsProbably": "Baay’ee gadi aanaan shiver gochuu hin oolu, qarqara irraa qola qara qabu waliin.",
     "expansionFallsCan": "Baay’ee gadi aanaan shiver gochuu danda’a, qarqara irraa qola qara qabu waliin.",
     "expansionFallsTest": "Suphee keessan ofii irratti qoradhaa.",
     "manyMaterials": "Qophiin kun {count, plural, one {meeshaa bu’uuraa #} other {meeshaalee bu’uuraa #}} qaba. Glazewwan maxxanfaman irra caalaan 4 hanga 6 qabu, 25 keessaa 1 gadi qofatu 8 ykn isaa ol qaba; tokkoon tokkoon isaa meeshaa biraa bitamu, kuufamuu fi miizaanamuudha.",
-    "smallAmount": "{name} {percent}% batchichaati, qorannoo 100 g keessatti {percent} g: miizaana {reads} g ykn isa caalaa dubbisu irratti miizaanaa, ykn keessaa dhiisaa."
+    "smallAmount": "{name} {percent}% batchichaati, qorannoo 100 g keessatti {percent} g: miizaana {reads} g ykn isa irra sirriitti dubbisu irratti miizaanaa, ykn keessaa dhiisaa."
   },
   "swapReport": {
     "heading": "Akkaataa qophiin haaraan itti hojjetame",
@@ -668,7 +668,7 @@
     "notInSet": "Tuuta kana keessa {oxides} tiif daangaan hin jiru.",
     "checksOnly": "Tuutni kun {oxides} qofa sakatta’a.",
     "notApply": "{name} gubinsa kanaaf ({band}) lakkoofsa hin qabu, kanaaf hin sakatta’amu: lakkoofsonni gubinsa biraatiif dogoggora uumu.",
-    "topNote": "Daangaawwan glaze maxxanfaman nuti arganne cone 10 irratti dhaabbatu, Glazecalc illees cone 11 ol hin dubbisu, kanaaf gubinsi cone 12 irraa ol jiru daangaawwan irratti hin sakatta’amu. Test tile keessantu murteessa.",
+    "topNote": "Daangaawwan glaze maxxanfaman nuti arganne cone 10 irratti dhaabbatu, Glazecalc illees cone 11 ol hin dubbisu, kanaaf gubinsi cone 12 fi isaa ol jiru daangaawwan irratti hin sakatta’amu. Test tile keessantu murteessa.",
     "guidance": "Kanneen kun qajeelfama malee darbuu ykn kufuu miti: glaziin isaan ala jiru gaarii ta’uu danda’a, kan isaan keessa jirus ammayyuu craze, leach ykn kufuu danda’a. Qoradhaa.",
     "source": "Madda:",
     "saveFailed": "Filannoon keessan tuuta daangaa gara herrega keessaniitti olkaa’amuu hin dandeenye, kanaaf tuutni daangaa dura ture ammayyuu hojii irra jira.",
@@ -676,7 +676,7 @@
     "firingFromBlock": "Gubinsa qophichaa irraa ({bands})",
     "firingFromBlockText": "Gubinsa qophichaa irraa: {bands}",
     "chooseAnother": "Kan biraa filadhaa",
-    "bothBands": "Gubinsi qophichaa {bands} haguuga, kanaaf tokkoon tokkoon isaa cinaa cinaan sakatta’ama: glaziin dhuma lachuu irratti amala wal fakkaataa hin qabaatu.",
+    "bothBands": "Gubinsi qophichaa {bands} haguuga, kanaaf tokkoon tokkoon isaa cinaa cinaan sakatta’ama: glaziin dhuma lachuu irratti yeroo baay’ee amala wal fakkaataa hin qabaatu.",
     "fromFiring": "Lakkoofsonni kan gubinsa qophichaati: {band}. Kan biraa sakatta’uuf oliitti gubinsa filadhaa."
   },
   "coneFit": {

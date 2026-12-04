@@ -1,0 +1,106 @@
+{
+  "language": "sq",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:limits.notes.glazecalc#237",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The figures the app warns at when it swaps materials: boron, alumina, soda and potash, and magnesia at low fire.",
+      "backTranslation": "The figures at which the app warns when swapping materials: boron, aluminum oxide, sodium and potassium, and magnesium in low fire.",
+      "translated": "Shifrat te të cilat paralajmëron aplikacioni kur shkëmben materiale: bor, oksid alumini, natrium e kalium, dhe magnez në pjekje të ulët.",
+      "proposedFix": "Shifrat te të cilat paralajmëron aplikacioni kur shkëmben materiale: bor, oksid alumini, oksid natriumi e kaliumi, dhe oksid magnezi në pjekje të ulët.",
+      "rationale": "Uses element names (\"natrium e kalium, dhe magnez\") as shorthand for \"soda and potash, and magnesia\" in a brief summary; clear in context alongside \"oksid alumini\"."
+    },
+    {
+      "id": "i18n-json:records:high-silica-devon-ball-clay-with-all38y#343",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-silica Devon ball clay with good plasticity, medium strength and low iron; fires ivory buff. A common ball clay in UK glazes and slips.",
+      "backTranslation": "High-silica Devon ball clay [lit. plastic clay], with good plasticity, medium strength, and low iron; fires ivory to buff. A common ball clay in United Kingdom glazes and slips.",
+      "translated": "Argjilë plastike e Devonit me silicë të lartë, me plasticitet të mirë, forcë mesatare dhe hekur të ulët; piqet fildish në bezhë. Një argjilë plastike e zakonshme në glazurat dhe engobat e Mbretërisë së Bashkuar.",
+      "proposedFix": "Argjilë plastike e Devonit me silicë të lartë, me plasticitet të mirë, forcë mesatare dhe hekur të ulët; piqet fildish në bezhë. Një argjilë plastike e zakonshme në glazurat dhe angobat e Mbretërisë së Bashkuar.",
+      "rationale": "Uses spelling variant \"engobat\" instead of sq.md preferred \"angobat\" (sq.md lines 222–223); meaning is identical."
+    },
+    {
+      "id": "i18n-json:records:the-plain-kaolin-that-bodmer-ton-hgczzf#377",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The plain ''Kaolin'' that Bodmer Ton, a large Swiss pottery supplier, sells alongside its English china clay. It is coarser and less plastic than Cornish china clay (only 19% finer than 2 microns) and has more silica and potash (2.9% K2O), so it adds a little flux. Used to bring alumina and silica into glazes and for white engobes.",
+      "backTranslation": "The plain “Kaolin” that Bodmer Ton, a major Swiss pottery supplier, sells alongside its English kaolin. It is coarser and less plastic than Cornwall kaolin (only 19% finer than 2 microns) and has more silica and potassium (2.9% K2O), so it adds a little flux. Used to bring aluminum oxide and silica into glazes and for white slips.",
+      "translated": "“Kaolin” i thjeshtë që Bodmer Ton, një furnizues i madh zviceran i qeramikës, shet krahas kaolinës së tij angleze. Është më e trashë dhe më pak plastike se kaolina e Kornuollit (vetëm 19% më e imët se 2 mikronë) dhe ka më shumë silicë dhe kalium (2,9% K2O), kështu që shton pak shkrirës. Përdoret për të sjellë oksid alumini dhe silicë në glazura dhe për engoba të bardha.",
+      "proposedFix": "“Kaolin” i thjeshtë që Bodmer Ton, një furnizues i madh zviceran i qeramikës, shet krahas kaolinës së tij angleze. Është më e trashë dhe më pak plastike se kaolina e Kornuollit (vetëm 19% më e imët se 2 mikronë) dhe ka më shumë silicë dhe kalium (2,9% K2O), kështu që shton pak shkrirës. Përdoret për të sjellë oksid alumini dhe silicë në glazura dhe për angoba të bardha.",
+      "rationale": "Uses spelling variant \"engoba\" instead of sq.md preferred \"angoba\" (sq.md line 223); meaning is identical."
+    },
+    {
+      "id": "i18n-json:records:the-spanish-national-kaolin-that-spanish-ah6hj0#382",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The Spanish ''national'' kaolin that Spanish pottery shops (Prodesco, Marphil in Madrid) sell for glazes, engobes and high-fire bodies, as against imported English kaolin. Slightly more silica and less potash than Cornish or Breton kaolin.",
+      "backTranslation": "The Spanish “national” kaolin that Spanish pottery shops (Prodesco, Marphil in Madrid) sell for glazes, slips, and high-fire bodies, as opposed to imported English kaolin. Slightly more silica and less potassium than Cornwall or Brittany kaolin.",
+      "translated": "Kaolina “kombëtare” spanjolle që dyqanet spanjolle të qeramikës (Prodesco, Marphil në Madrid) shesin për glazura, engoba dhe masa të pjekjes së lartë, në dallim nga kaolina e importuar angleze. Pak më shumë silicë dhe më pak kalium se kaolina e Kornuollit ose e Bretanjës.",
+      "proposedFix": "Kaolina “kombëtare” spanjolle që dyqanet spanjolle të qeramikës (Prodesco, Marphil në Madrid) shesin për glazura, angoba dhe masa të pjekjes së lartë, në dallim nga kaolina e importuar angleze. Pak më shumë silicë dhe më pak kalium se kaolina e Kornuollit ose e Bretanjës.",
+      "rationale": "Uses spelling variant \"engoba\" instead of sq.md preferred \"angoba\" (sq.md line 223); meaning is identical."
+    },
+    {
+      "id": "i18n-json:records:a-light-firing-kaolinitic-westerwald-clay-145wnzk#384",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A light-firing, kaolinitic Westerwald clay (46% kaolinite, 18% mica, 25% quartz) from one of the main German clay miners, sold as milled clay powder. Its analysis and fineness are close to an English ball clay such as TWVA (about 28% alumina, 11.6% LOI), so it can stand in for one in glazes and engobes.",
+      "backTranslation": "A light-firing kaolinitic Westerwald clay (46% kaolinite, 18% mica, 25% quartz) from one of the main German clay miners, sold as ground clay powder. Its analysis and fineness are close to an English ball clay like TWVA (about 28% aluminum oxide, 11.6% LOI), so it can replace it in glazes and slips.",
+      "translated": "Një argjilë kaolinitike e Westerwald me pjekje të çelët (46% kaolinit, 18% mikë, 25% kuarc) nga një prej nxjerrësve kryesorë gjermanë të argjilës, e shitur si pluhur argjile i bluar. Analiza dhe imtësia e saj janë afër një argjile plastike angleze si TWVA (rreth 28% oksid alumini, 11,6% LOI), kështu që mund ta zëvendësojë atë në glazura dhe engoba.",
+      "proposedFix": "Një argjilë kaolinitike e Westerwald me pjekje të çelët (46% kaolinit, 18% mikë, 25% kuarc) nga një prej nxjerrësve kryesorë gjermanë të argjilës, e shitur si pluhur argjile i bluar. Analiza dhe imtësia e saj janë afër një argjile plastike angleze si TWVA (rreth 28% oksid alumini, 11,6% LOI), kështu që mund ta zëvendësojë atë në glazura dhe angoba.",
+      "rationale": "Uses spelling variant \"engoba\" instead of sq.md preferred \"angoba\" (sq.md line 223); meaning is identical."
+    },
+    {
+      "id": "guide:home-safety:storing-materials#819",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Keep studio tools (scoops, spoons, whisks, sieves, scales) in the studio.",
+      "backTranslation": "Keep studio tools (spoons, whisks, sieves, scales) in the studio.",
+      "translated": "Mbajini veglat e studios (lugët, rrahëset, sitat, peshoret) në studio.",
+      "proposedFix": "Mbajini veglat e studios (lugët matëse, lugët, rrahëset, sitat, peshoret) në studio.",
+      "rationale": "Merges \"scoops, spoons\" into a single word \"lugët\" (\"spoons/scoops\"); safety meaning of keeping all studio tools out of the kitchen is preserved."
+    },
+    {
+      "id": "guide:home-safety:pets#822",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Birds and small mammals (rabbits, guinea pigs, hamsters) share the household air.",
+      "backTranslation": "Birds and small mammals (rabbits, guinea pigs, rodents) share the house air.",
+      "translated": "Zogjtë dhe gjitarët e vegjël (lepuj, derra gini, brejtës) ndajnë ajrin e shtëpisë.",
+      "proposedFix": "Zogjtë dhe gjitarët e vegjël (lepuj, derra gini, hamsterë) ndajnë ajrin e shtëpisë.",
+      "rationale": "Broadens \"hamsters\" to \"brejtës\" (\"rodents\") in the example list; safety guidance for small pet mammals is preserved."
+    },
+    {
+      "id": "guide:home-safety:handmade-ware#824",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A Ceramics Monthly experiment found crazed tiles could be cleaned, best in a dishwasher, though they came out less clean than uncrazed tiles after soap and water.",
+      "backTranslation": "A Ceramics Monthly experiment found that crazed tiles could be cleaned, better in a dishwasher, though they came out less clean than uncrazed tiles after soap and water.",
+      "translated": "Një eksperiment i Ceramics Monthly gjeti se pllakëzat me krisje mund të pastroheshin, më mirë në pjatalarëse, megjithëse dilnin më pak të pastra se pllakëzat pa krisje pas sapunit dhe ujit.",
+      "proposedFix": "Një eksperiment i Ceramics Monthly gjeti se pllakëzat me krisje mund të pastroheshin, më së miri në pjatalarëse, megjithëse dilnin më pak të pastra se pllakëzat pa krisje pas sapunit dhe ujit.",
+      "rationale": "Renders superlative \"best in a dishwasher\" as comparative \"më mirë në pjatalarëse\" (\"better in a dishwasher\"); safety conclusion (\"do not use crazed pieces for food\") is unaffected."
+    },
+    {
+      "id": "guide:safe-mixing:safety-data-sheets#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Every raw material and commercial glaze should have one; look on the product page or ask the supplier.",
+      "backTranslation": "Every raw material and commercial glaze should [lit. 'duhet të', must/should] have one; look on the product page or ask the supplier.",
+      "translated": "Çdo lëndë e parë dhe glazurë komerciale duhet të ketë një të tillë; shikoni në faqen e produktit ose pyetni furnizuesin.",
+      "proposedFix": "Çdo lëndë e parë dhe glazurë komerciale do të duhej të kishte një të tillë; shikoni në faqen e produktit ose pyetni furnizuesin.",
+      "rationale": "Uses standard Albanian \"duhet të ketë\" (which covers both \"should\" and \"must\" per sq.md line 37); conditional \"do të duhej të kishte\" would signal \"should\" more distinctly."
+    }
+  ]
+}

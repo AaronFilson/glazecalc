@@ -210,7 +210,7 @@
     "materialInfo": "{name}: qorannoo oksaayidii, foormulaa unity, hir’ina ulfaatinaa gubinsaan fi balaawwan kuusaa idilee Glazecalc keessatti.",
     "materialInfoLong": "{name} kuusaa idilee meeshaalee glaze Glazecalc keessatti: qorannoo oksaayidii isaa, gumaacha foormulaa unity, hir’ina ulfaatinaa gubinsaan fi balaawwan.",
     "famousGlazes": "Glaze beekamoo addunyaa: qophii aadaa ykn qorannoo seenaa, foormulaa UMF, fi meeshaalee naannoo keessanitti argaman irraa.",
-    "famousGlaze": "Glaze {name} ({native}): qophii aadaa ykn qorannoo seenaa isaa, gubinsa, foormulaa unity fi maddoota, fi gosa meeshaalee bakka isin jirtanitti gurguraman irraa hojjetame.",
+    "famousGlaze": "Glaze {name} ({native}): qophii aadaa ykn qorannoo seenaa, gubinsa, UMF, maddoota fi gosa meeshaalee naannoo keessanitti gurguraman irraa hojjetame.",
     "imageAlt": "Asxaa Glazecalc fi mata duree isaa, herrega keemistirii glaze bilisaa oogeeyyii supheetiif, suuraa cone pack gubamanii biratti."
   },
   "notices": {

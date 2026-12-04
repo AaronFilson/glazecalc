@@ -164,7 +164,7 @@ Materialet e glazurës shtojnë më shumë. Disa okside metalike formojnë tymra
 Një **sistem ajrimi me thithje poshtë**{{en: downdraft vent}} është një njësi e vogël me ventilator e montuar te furra. Ai tërheq pak ajër nga dhoma e pjekjes, e hollon me ajër dhome dhe e çon me tub jashtë, duke kapur tymrat para se të arrijnë në dhomë. Prodhuesi i furrave Skutt thotë se të gjithë prodhuesit e furrave rekomandojnë një të tillë.
 
 - **Ka nevojë për ajër zëvendësues.** EnviroVent 2 i Skutt dërgon 140 këmbë kub (rreth 4 m³) ajër jashtë çdo minutë, dhe po aq duhet të kthehet brenda.
-- **Ai largon “vetëm tymrat e rrezikshëm, jo nxehtësinë”** (Skutt), dhe duhet të punojë pavarësisht nga ngrohja dhe ftohja e ndërtesës.
+- **Ai largon “vetëm tymrat e rrezikshëm, jo nxehtësinë”** (Skutt), dhe këshillohet të punojë pavarësisht nga ngrohja dhe ftohja e ndërtesës.
 - **Çojeni me tub jashtë,** larg dritareve, dyerve dhe hyrjeve të ajrit. Finkelnburg rekomandon një ventilator centrifugal (squirrel-cage), jo një ventilator me helikë.
 - Disa rregullore vendore kërkojnë një ajrim furre, prandaj kontrolloni tuajat.
 

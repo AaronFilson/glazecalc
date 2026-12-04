@@ -1,0 +1,161 @@
+{
+  "language": "ln",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:account:settings.lead.off.label#4",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Off: never add lead to a recipe or suggest it",
+      "backTranslation": "Off [lit. closed]: never add lead to a recipe or suggest [lit. `sɛngisa`] it",
+      "translated": "Ekangami: bakisa mbodi na recette to sɛngisa yango ata mbala mɔkɔ te",
+      "proposedFix": "Ekangami: bakisa mbodi na recette to pesa likanisi na yango ata mbala mɔkɔ te",
+      "rationale": "Uses \"sɛngisa\" (\"cause to request\") for \"suggest\"; \"pesa likanisi\" or \"lakisa\" is more idiomatic while preserving meaning."
+    },
+    {
+      "id": "i18n-json:guides:food.judged.each#144",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "any one of 6",
+      "backTranslation": "every single one out of 6",
+      "translated": "mɔkɔ nyɔnsɔ na kati ya 6",
+      "proposedFix": "mɔkɔ nyɔnsɔ na kati ya 6 (eloko mɔkɔ te eleka ndelo)",
+      "rationale": "\"mɔkɔ nyɔnsɔ na kati ya 6\" reads literally as \"every single one out of 6\" for \"any one of 6\"; preserves the individual-piece pass rule."
+    },
+    {
+      "id": "i18n-json:recipe:checks.boronLowFireProbably#167",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "It will probably melt early and run, so leave a wider foot.",
+      "backTranslation": "It will likely melt early and run, so leave a wider space above the bottom (foot) [lit. `likolo ya nse (pied) ya monene koleka`].",
+      "translated": "Ekonyangwa mpenza liboso mpe ekotiyola, yango wana tika likolo ya nse (pied) ya monene koleka.",
+      "proposedFix": "Ekoki mpenza konyangwa liboso mpe kotiyola, yango wana tika likolo ya nse (pied) ya monene koleka.",
+      "rationale": "Uses \"mpenza\" (\"truly/certainly\") to express \"will probably\" across recipe advisory checks; slightly stronger than \"probably\" while retaining advisory sense."
+    },
+    {
+      "id": "i18n-json:records:an-old-north-american-potash-feldspar-erv7yo#283",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "An old North American potash feldspar, high in silica, found only in US references; a Glazy recipe taken from Grebanier''s Chinese Stoneware Glazes calls for ''Godfrey or Maine feldspar''. Listed as no longer available by 1999 (Zamek, Ceramics Monthly). No supplier sells it now.",
+      "backTranslation": "An old North American potash feldspar, high in silica, seen only in US publications; a Glazy recipe taken from Grebanier's Chinese Stoneware Glazes calls for 'Godfrey or Maine feldspar'. Listed as no longer available in 1999 (Zamek, Ceramics Monthly). No supplier sells it now.",
+      "translated": "Feldspath potassique ya kala ya Amerika ya Nordi, oyo ezali na silice mingi, emonanaka kaka na mikanda ya États-Unis; recette mɔkɔ ya Glazy oyo ezwami na Chinese Stoneware Glazes ya Grebanier esɛngaka ’feldspath Godfrey to Maine’. Ekomamaki lokola ezali lisusu te na 1999 (Zamek, Ceramics Monthly). Motɛki mɔkɔ te atɛkaka yango sikoyo.",
+      "proposedFix": "Feldspath potassique ya kala ya Amerika ya Nordi, oyo ezali na silice mingi, emonanaka kaka na mikanda ya États-Unis; recette mɔkɔ ya Glazy oyo ezwami na Chinese Stoneware Glazes ya Grebanier esɛngaka ‘feldspath Godfrey to Maine’. Ekomamaki lokola ezali lisusu te na 1999 (Zamek, Ceramics Monthly). Motɛki mɔkɔ te atɛkaka yango sikoyo.",
+      "rationale": "Opening single quote uses right typographic apostrophe U+2019 (’feldspath...) instead of opening single quote U+2018 (‘)."
+    },
+    {
+      "id": "i18n-json:records:wood-ash-is-caustic-and-so-1l63h70#438",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Wood ash is caustic, and so is the water it is washed in: wear gloves and eye protection, and avoid breathing the dust.",
+      "backTranslation": "Wood ash [lit. `Putulu ya mabaya` = wood dust/sawdust/ash] burns the skin (caustic), and the water it is washed in does too: wear gloves and eye protection, and avoid breathing the dust.",
+      "translated": "Putulu ya mabaya ezikisaka loposo (caustique), mpe mai oyo esukolamaka na kati ezali mpe bongo: lata ba-gants mpe bobateli ya miso, mpe kima kopɛma putulu.",
+      "proposedFix": "Putulu ya mabaya (cendre) ezikisaka loposo (caustique), mpe mai oyo esukolamaka na kati ezali mpe bongo: lata ba-gants mpe bobateli ya miso, mpe kima kopɛma putulu (poussière).",
+      "rationale": "Follows ln.md glossary (\"Putulu ya mabaya\") for wood ash, though adding \"(cendre)\" and \"(poussière)\" would further distinguish wood ash from sawdust and from airborne dust in the same sentence."
+    },
+    {
+      "id": "i18n-json:records:warning-pq-corp-sds-01-2013-1oa3ykg#497",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Warning (PQ Corp SDS 01/2013): H315 causes skin irritation; H319 causes serious eye irritation.",
+      "backTranslation": "Warning (`Keba`) (PQ Corp SDS 01/2013): H315 causes skin irritation; H319 causes serious eye irritation.",
+      "translated": "Keba (PQ Corp SDS 01/2013): H315 epesaka mpasi na loposo; H319 epesaka mpasi makasi na miso.",
+      "proposedFix": "Kebisa (PQ Corp SDS 01/2013): H315 epesaka mpasi na loposo; H319 epesaka mpasi makasi na miso.",
+      "rationale": "Uses signal word \"Keba\" instead of \"Kebisa\" used consistently across all other GHS Warning entries in records/ln.json."
+    },
+    {
+      "id": "i18n-json:regions:a-piece-no-more-than-50-125nbr0#539",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A piece no more than 50% over a limit still passes if at least three more pieces of the same shape, size, decoration and glaze, tested the same way, are within the limit on average and none of them is more than 50% over it.",
+      "backTranslation": "A piece exceeding the limit by no more than 50% can still/only pass if at least three other pieces of the same type, same size, decoration [lit. beauty], and same glaze, tested the same way, are within the limit on average and none of them exceeds the limit by more than 50%.",
+      "translated": "Eloko oyo eleki ndelo na koleka 50% te ekoki kaka koleka soki ata biloko misato mosusu ya lolenge mɔkɔ, bonene mɔkɔ, kitoko mpe émail mɔkɔ, oyo emekami ndenge mɔkɔ, ezali na kati ya ndelo na katikati mpe mɔkɔ te na yango eleki ndelo na koleka 50%.",
+      "proposedFix": "Eloko oyo eleki ndelo na koleka 50% te ekoki kaka koleka soki ata biloko misato mosusu ya forme mɔkɔ, bonene mɔkɔ, bokɛmbisi mpe émail mɔkɔ, oyo emekami ndenge mɔkɔ, ezali na kati ya ndelo na katikati mpe mɔkɔ te na yango eleki ndelo na koleka 50%.",
+      "rationale": "Renders \"shape\" as \"lolenge mɔkɔ\" (\"same kind\") and \"decoration\" as \"kitoko\" (\"beauty\") while preserving all legal numbers and thresholds."
+    },
+    {
+      "id": "i18n-json:safety:24-7-in-estonian-russian-and-jeackn#584",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "24/7, in Estonian, Russian and English",
+      "backTranslation": "24/7, in Estonian, Russian, and English",
+      "translated": "24/7, na Estonien, Russe mpe Angelezɛ",
+      "proposedFix": "24/7, na estonien, russe mpe angelezɛ",
+      "rationale": "Capitalizes language names mid-sentence contrary to ln.md prose capitalization guidance."
+    },
+    {
+      "id": "i18n-json:safety:police-nationale-d-hai-ti-emergency-1getl54#800",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Police Nationale d’Haïti emergency line (122 also connects to Police; local line reliability is limited).",
+      "backTranslation": "Police Nationale d’Haïti emergency line (122 also connects to Police; reliability/confirmation [lit. `bondimi`] of local lines is limited).",
+      "translated": "Linya ya mbangu ya Police Nationale d’Haïti (122 ekangisaka mpe na Polisi; bondimi ya balinya ya mboka ezali moke).",
+      "proposedFix": "Linya ya mbangu ya Police Nationale d’Haïti (122 ekangisaka mpe na Polisi; ndenge balinya ya mboka esalaka malamu ezali moke).",
+      "rationale": "Uses \"bondimi\" (\"acceptance/faith\") for \"reliability\"; phrasing around dependable operation would read more naturally."
+    },
+    {
+      "id": "i18n-json:safety:fire-service-emergency-line-local-coverage-dzi9sa#801",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Fire service emergency line (local coverage and reliability are limited).",
+      "backTranslation": "Fire service emergency line (reach and local confirmation/reliability [lit. `bondimi`] are limited).",
+      "translated": "Linya ya mbangu ya mosala ya babomi-mɔtɔ (esika ekómaka mpe bondimi ya mboka ezali moke).",
+      "proposedFix": "Linya ya mbangu ya mosala ya babomi-mɔtɔ (esika ekómaka mpe ndenge esalaka malamu na mboka ezali moke).",
+      "rationale": "Uses \"bondimi\" (\"acceptance/faith\") for \"reliability\"."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "## Venting the kiln {#kiln}\n\n### What a firing gives off\n\nEvery firing releases fumes, even with plain clay. Water and carbon dioxide come off, with \"a little carbon monoxide\" from burning organic matter, and Dave Finkelnburg, writing in Ceramics Monthly, calls the potential for carbon monoxide \"the most immediate hazard\". **Carbon monoxide** (CO) is a gas that starves the body of oxygen, causing fatigue, headache and dizziness. Sulfur in ball and stoneware clays gives bisque firings their rotten-egg smell, and sulfur fumes burn the eyes, nose and lungs.\n\nGlaze materials add more. Some metal oxides form fumes, \"notably copper, zinc, manganese\", which can cause **metal fume fever**, an illness with chills and fever. Lead is \"especially hazardous\", the University of Utah says, because it \"vaporizes at a relatively low temperature\": fired to stoneware temperatures, \"the lead will vaporize\". Fluorspar, cryolite and lepidolite give off fluorine compounds. No one has published measurements from hobby kilns, so we suggest venting every firing.\n\n### Downdraft vents\n\nA **downdraft vent** is a small fan unit fitted to the kiln. It draws a little air out of the firing chamber, dilutes it with room air and ducts it outdoors, catching fumes before they reach the room. Kiln maker Skutt says all kiln makers recommend one.\n\n- **It needs make-up air.** Skutt's EnviroVent 2 sends 140 cubic feet (about 4 m³) of air outdoors each minute, and as much must come back in.\n- **It removes \"hazardous fumes only, not heat\"** (Skutt), and should run independently of the building's heating and cooling.\n- **Duct it outdoors,** away from windows, doors and air intakes. Finkelnburg recommends a squirrel-cage (centrifugal) fan, not a propeller fan.\n- Some local codes require a kiln vent, so check yours.\n\nA **hood vent** (a canopy over the kiln) is the alternative. It pulls in fumes that escape along with a lot of room air, but draws nothing from inside the kiln, and it also needs make-up air.\n\n### Where to put the kiln\n\n- We suggest a garage, shed or room set aside for the kiln rather than a living space, and one you can close off from children and pets, as Skutt advises.\n- **Clearances.** Sources differ: Skutt specifies at least 18 in (46 cm) from any wall or **combustible** material (anything that can burn), while CIRMA, a Connecticut insurer, suggests 3 ft (0.9 m) from anything combustible. Follow your kiln's manual; without one, keep 18 in from walls and 3 ft from anything that can burn.\n- **Floor.** Use a non-combustible floor such as concrete or ceramic tile, never wood, carpet or vinyl. Keep lumber, paper and solvents away from the kiln.\n- **Electrics.** CIRMA recommends a dedicated circuit, no extension cords or surge protectors, unplugging between firings, and a fire extinguisher within 25 ft (7.6 m).\n- **Room heat.** Skutt says to keep the room below {{38 °C; 100 °F}}, or the controller may shut the kiln off. As the vent removes no heat, a small room may need a fan as well. Keep sprinkler heads and heat sensors from sitting directly above the kiln.\n- **Carbon monoxide alarm.** We found no rule requiring one for an electric kiln, but burning organics make CO, so an alarm in the kiln room and the rooms next to it is a sensible, cheap step (see [Don't poison your family](/guides/home-safety)).\n\nRaku makes large amounts of smoke and CO; Utah advises doing it outdoors, away from air intakes and windows. For firing itself, see [Firing a basic kiln](/guides/firing).\n",
+      "backTranslation": "## Venting kiln fumes {#kiln}\n\n### What firing gives off\n\nEvery firing gives off fumes, even with plain clay. Water and carbon dioxide come off, along with \"some carbon monoxide\" from burning organic matter, and Dave Finkelnburg, writing in Ceramics Monthly, calls the carbon monoxide hazard \"the most immediate danger\". **Carbon monoxide** (CO) is a gas that starves the body of oxygen, causing fatigue, headache, and dizziness. Sulfur in ball clays and stoneware bodies gives bisque firings their rotten-egg smell, and sulfur fumes burn/irritate eyes, nose, and lungs.\n\nGlaze materials add more. Some metal oxides form fumes, \"especially copper, zinc, manganese\", which can cause **metal fume fever** (`fièvre des fondeurs`), an illness with chills and fever. Lead is \"very hazardous indeed\", the University of Utah says, because \"it flies/volatilizes at a very low temperature\": fired to stoneware temperature, \"lead will fly away as fumes\". Fluorspar (`spath fluor`), cryolite, and lepidolite release fluorine compounds. No one has published measurements from hobbyist kilns, so we advise venting every firing.\n\n### Downdraft vents (`Ba ventilateurs ya kobenda na nse (downdraft vents)`)\n\nA **downdraft vent** is a small fan unit attached to the kiln. It pulls a small amount of air from the firing chamber, mixes it with room air, and ducts it outdoors, catching fumes before they enter the room. Kiln maker Skutt says all kiln makers recommend one.\n\n- **Requires make-up air.** Skutt's EnviroVent 2 pushes 140 cubic feet (about 4 m³) of air outdoors every minute, and that exact same amount must/should (`esengeli`) come back in.\n- **Removes \"only hazardous fumes, not heat\"** (Skutt), and must/should (`esengeli`) run separately from the home's heating and cooling system.\n- **Duct it outdoors,** away from windows, doors, and air intakes. Finkelnburg advises a centrifugal (squirrel-cage) blower, not a propeller fan.\n- Some local codes require a kiln fume duct, so check yours.\n\nA **hood vent** (`hotte ya milinga`, a canopy/umbrella over the kiln) is another option. It pulls escaping fumes along with lots of room air, but pulls nothing from inside the kiln, and it also requires make-up air.\n\n### Where to put a kiln\n\n- We advise a garage, shed, or dedicated kiln room rather than living space, and one you can lock away from children and pets, as Skutt advises.\n- **Clearances.** Sources differ: Skutt sets at least 18 in (46 cm) from any wall or anything **combustible** (anything that can catch fire), while CIRMA, a Connecticut insurer, advises 3 ft (0.9 m) from anything combustible. Follow your kiln manual; without one, keep 18 in from walls and 3 ft from anything combustible.\n- **Floor.** Use a non-combustible floor such as concrete or ceramic tile, never wood, carpet, or vinyl. Keep wood, paper, and solvents away from the kiln.\n- **Electricity.** CIRMA advises a dedicated circuit, no extension cords or surge-protector power strips, unplugging between firings, and a fire extinguisher within 25 ft (7.6 m).\n- **Room temperature.** Skutt says to keep the room below {{38 °C; 100 °F}}, otherwise the controller may shut down the kiln. Because a vent does not remove heat, a small room may need another fan as well. Keep sprinkler heads and heat sensors from sitting directly over the kiln.\n- **Carbon monoxide alarm.** We found no rule requiring one for an electric kiln, but burning organic matter produces CO, so an alarm in the kiln room and adjacent rooms is a sensible and inexpensive step (see [Do not poison your family](/guides/home-safety)).\n\nRaku produces heavy smoke and CO; Utah advises doing it outdoors, away from air intakes and windows. For firing itself, see [Simple kiln firing](/guides/firing).\n",
+      "translated": "## Kobimisa milinga ya four {#kiln}\n\n### Nini botumbi ebimisaka\n\nBotumbi nyonso ebimisaka milinga, ata na mabele ya lima ya mpamba. Mai mpe dioxyde de carbone ebimaka, elongo na «mwa monoxyde de carbone» uta na kozikisa biloko ya bomoi, mpe Dave Finkelnburg, ntango azali kokoma na Ceramics Monthly, abengi likama ya monoxyde de carbone «likama ya mbala moko koleka». **Monoxyde de carbone** (CO) ezali gaze oyo ezwisaka nzoto nzala ya oxygène, ememaka kolɛmba, mpasi ya motó mpe kizunguzungu. Soufre na kati ya ball clays mpe banzoto ya grès epesaka batumbi ya biscuit nsolo na yango ya maki epɔli, mpe milinga ya soufre ezikisaka miso, zolo mpe bapumo.\n\nBiloko ya émail ebakisaka mingi. Ba oxyde mosusu ya bibende esalaka milinga, «mingi mingi motako, zinc, manganèse», oyo ekoki kopesa **fièvre des fondeurs (metal fume fever)**, maladi na malili ya nzoto mpe fiɛvrɛ. Mbódi ezali «ya likama mingi mpenza», Iniversite ya Utah elobi, mpamba te «epumbwaka na molunge ya nse mpenza»: etumbami na molunge ya grès, «mbódi ekopumbwa lokola milinga». Spath fluor (fluorspar), cryolite mpe lépidolite ebimisaka biloko ya fluor. Moto moko te abimisi bamezire uta na ba four ya bato ya bolingo, yango wana topesi toli ya kobimisa milinga ya botumbi nyonso.\n\n### Ba ventilateurs ya kobenda na nse (downdraft vents)\n\n**Ventilateur ya kobenda na nse (downdraft vent)** ezali aparɛyi ya moke ya ventilateur oyo ekangami na four. Ebendaka mwa mopepe uta na shambre ya botumbi, esangisaka yango na mopepe ya shambre mpe etindaka yango na tuyau libanda, ekangaka milinga liboso ekóma na shambre. Mosali ya four Skutt alobi basali nyonso ya four bapesaka toli ya moko.\n\n- **Esɛngaka mopepe ya kokitanya.** EnviroVent 2 ya Skutt etindaka 140 pieds cubes (pene na 4 m³) ya mopepe libanda miniti moko na moko, mpe kaka motuya yango esengeli mpenza kozonga na kati.\n- **Elongolaka «kaka milinga ya likama, molunge te»** (Skutt), mpe esengeli kotambola yango moko mosika na système ya molunge mpe malili ya ndako.\n- **Tinda yango na tuyau libanda,** mosika na maninisa, bikuke mpe bisika ya kokɔtisa mopepe. Finkelnburg epesi toli ya ventilateur centrifuge (squirrel-cage), kasi ventilateur ya hélice te.\n- Mibeko mosusu ya mboka esɛngaka tuyau ya milinga ya four, yango wana tala oyo ya yo.\n\n**Hotte ya milinga (hood vent)** (parapluie likolo ya four) ezali nzela mosusu. Ebendaka milinga oyo ekimi elongo na mopepe mingi ya shambre, kasi ebendaka eloko te uta na kati ya four, mpe yango mpe esɛngaka mopepe ya kokitanya.\n\n### Esika ya kotia four\n\n- Topesi toli ya garaje, ndako ya biloko to shambre oyo etiami pembeni mpo na four koleka esika ya kofanda, mpe oyo okoki kokanga mosika na bana mpe banyama ya ndako, ndenge Skutt epesi toli.\n- **Ntaka ya kokima.** Mikanda ekeseni: Skutt etye ata 18 in (46 cm) uta na efelo nyonso to eloko oyo **ekoki kozika** (eloko nyonso ekoki kopela), ntango CIRMA, assureur ya Connecticut, epesi toli ya 3 ft (0,9 m) uta na eloko nyonso ekoki kozika. Landa mokanda ya four na yo; kozanga moko, batela 18 in uta na bifelo mpe 3 ft uta na eloko nyonso ekoki kozika.\n- **Nse.** Salela nse oyo ezikaka te lokola béton to carreau ya céramique, ata moke te mabaya, tapi to vinyle. Batela mabaya, papye mpe ba solvants mosika na four.\n- **Kura.** CIRMA epesi toli ya circuit dédiée, ba rallonges te to ba multiprises parafoudre te, kolongola prise kati na batumbi, mpe extincteur ya mɔtɔ na kati ya 25 ft (7,6 m).\n- **Molunge ya shambre.** Skutt elobi kobatela shambre na nse ya {{38 °C; 100 °F}}, soki te contrôleur ekoki kokanga four. Lokola ventilateur elongolaka molunge te, shambre ya moke ekoki kozala na mposa ya ventilateur mosusu mpe. Batela ba gicleurs (sprinkler heads) mpe ba capteurs ya molunge bafanda semba likolo ya four te.\n- **Alarme ya monoxyde de carbone.** Tozwaki mobeko moko te oyo esɛngi moko mpo na four ya kura, kasi kozikisa biloko ya bomoi esalaka CO, yango wana alarme na shambre ya four mpe na bashambre ya pembeni ezali litambe ya mayele mpe ya ntalo moke (tala [Kopesa libota na yo ngɛngɛ te](/guides/home-safety)).\n\nRaku ebimisaka milinga mingi mpe CO; Utah epesi toli ya kosala yango libanda, mosika na bisika ya kokɔtisa mopepe mpe maninisa. Mpo na kotumba yango moko, tala [Kotumba na four ya pɛtɛɛ](/guides/firing).\n\n",
+      "proposedFix": "(Replace imperial abbreviations \"18 in\", \"3 ft\", \"25 ft\" with DRC French \"18 pouces\", \"3 pieds\", \"25 pieds\" per ln.md while keeping metric equivalents unchanged.)",
+      "rationale": "Retains English imperial unit abbreviations (\"18 in\", \"3 ft\", \"25 ft\") rather than ln.md DRC French \"pouces\"/\"pieds\" (as used in home-safety), while keeping metric equivalents accurate."
+    },
+    {
+      "id": "famous-glaze:oribe:safety#852",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Copper leaches more from a glaze that is fluid or underfired: leach-test any piece meant for food or drink, or keep Oribe off the surfaces that touch them. Copper oxide and the other dry materials are harmful to breathe: mix wet, wear gloves and a respirator. A reduction firing makes carbon monoxide, so vent the kiln well. Wet wood ash, if you try the ash version, is caustic.",
+      "backTranslation": "Copper leaches heavily from a soft or underfired glaze: leach-test any piece meant for food or drinks, or keep Oribe away from surfaces that touch them. Copper oxide and other dry materials are harmful to breathe: mix wet, wear gloves and a respiratory mask (`masque respiratoire (respirator)`). Reduction firing produces carbon monoxide, so ventilate the kiln well. Wet wood ash [lit. `Putulu ya mabaya` = wood dust/ash], if you try an ash version, can burn the skin (caustic).",
+      "translated": "Motako ebimaka mingi na émail oyo ezali pɛtɛɛ to oyo etumbami malamu te (lixiviation): meka na lixiviation eloko nyɔnsɔ oyo ebongisami mpo na bilei to masanga, to tya Oribe mosika na bisika oyo bisimbaka yango. Oxyde ya motako mpe biloko mosusu ya kokauka ezali mabe mpo na kopema: sangisa na mai, lata ba-gants mpe masque respiratoire (respirator). Kotumba na réduction esalaka monoxyde de carbone, yango wana tya mopepe malamu na four. Putulu ya mabaya ya mai, soki omeki lolenge ya putulu, ekoki kotumba loposo (caustique).",
+      "proposedFix": "Motako ebimaka mingi na émail oyo ezali pɛtɛɛ to oyo etumbami malamu te (lixiviation): meka na lixiviation eloko nyɔnsɔ oyo ebongisami mpo na bilei to masanga, to tya Oribe mosika na bisika oyo bisimbaka yango. Oxyde ya motako mpe biloko mosusu ya kokauka ezali mabe mpo na kopema: sangisa na mai, lata ba-gants mpe masque respiratoire (respirator). Kotumba na réduction esalaka monoxyde de carbone, yango wana bimisa milinga ya four malamu. Putulu ya mabaya (cendre) ya mai, soki omeki lolenge ya putulu, ezikisaka loposo (caustique).",
+      "rationale": "\"tya mopepe malamu na four\" (\"put good air in the kiln\") is slightly awkward for \"vent the kiln well\", and \"ekoki kotumba loposo\" slightly softens declarative \"is caustic\"."
+    },
+    {
+      "id": "famous-glaze:shino:safety#857",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Feldspar holds free silica, and Kamado feldspar is rich in quartz: mix it wet and wear a respirator for the dry powder. Some modern carbon-trap Shino glazes add soda ash, lithium or barium materials. Soda ash is caustic, and a glaze with barium or lithium needs a leach test before it touches food or drink. The feldspar-only glaze here has none of these.",
+      "backTranslation": "Feldspar contains free silica, and Kamado feldspar is rich in quartz: mix wet and wear a respiratory mask (`masque respiratoire (respirator)`) for dry dust. Some modern carbon-trap Shino glazes add soda ash, lithium, or barium materials. Soda ash can burn the skin (caustic), and a glaze containing barium or lithium needs a leaching test before touching food or drinks. The feldspar-only glaze here has none of these materials.",
+      "translated": "Feldspath ezali na silice libre, mpe feldspath ya Kamado etonda na quartz: sangisa yango na mai mpe lata masque respiratoire (respirator) mpo na putulu ya kokauka. Ba-émaux mosusu ya Shino ya sika oyo ekangaka carbone (carbon-trap) ebakisaka carbonate de soude (soda ash), lithium to biloko ya baryum. Carbonate de soude ekoki kotumba loposo (caustique), mpe émail oyo ezali na baryum to lithium esengeli na momekano ya lixiviation liboso esimba bilei to masanga. Émail ya feldspath kaka oyo ezali awa ezali na mɔkɔ ya biloko oyo te.",
+      "proposedFix": "Feldspath ezali na silice libre, mpe feldspath ya Kamado etonda na quartz: sangisa yango na mai mpe lata masque respiratoire (respirator) mpo na putulu ya kokauka. Ba-émaux mosusu ya Shino ya sika oyo ekangaka carbone (carbon-trap) ebakisaka carbonate de soude (soda ash), lithium to biloko ya baryum. Carbonate de soude ezikisaka loposo (caustique), mpe émail oyo ezali na baryum to lithium esengeli na momekano ya lixiviation liboso esimba bilei to masanga. Émail ya feldspath kaka oyo ezali awa ezali na mɔkɔ ya biloko oyo te.",
+      "rationale": "\"ekoki kotumba loposo (caustique)\" slightly softens declarative \"is caustic\" to \"may burn the skin\"."
+    },
+    {
+      "id": "mail:mail:PROVIDER_UNLINKED.text#894",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "{provider} was unlinked from the Glazecalc account {account}, and can no longer be used to sign in to it.\n\nIf this was you, there is nothing else to do. If not, someone may be signed in to your account: reset your password right away at {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "{provider} was removed from Glazecalc account {account}, and can no longer be used to sign in to it.\n\nIf that was you, there is nothing else to do. If not, someone else may be signing into your account: reset your password immediately at {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "translated": "{provider} elongolamaki na compte Glazecalc {account}, mpe ekoki lisusu kosalelama te mpo na kokɔta na yango.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, moto mosusu akoki kozala kokɔta na compte na yo: zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "{provider} elongolamaki na compte Glazecalc {account}, mpe ekoki lisusu kosalelama te mpo na kokɔta na yango.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, moto mosusu akoki kozala na kati ya compte na yo: zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "\"akoki kozala kokɔta\" reads as \"may be signing in\" rather than stative \"may be signed in\"; security instruction to reset password immediately remains intact."
+    }
+  ]
+}

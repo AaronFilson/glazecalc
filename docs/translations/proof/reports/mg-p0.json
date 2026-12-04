@@ -1,0 +1,139 @@
+{
+  "language": "mg",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:poison.noLine#27",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "We could not confirm a public poison line here. Call your doctor, or the emergency number if it is urgent.",
+      "backTranslation": "We did not find a public poison helpline here. Call your doctor, or the emergency number if urgent.",
+      "translated": "Tsy nahita laharana fanampiana momba ny poizina ho an’ny besinimaro izahay teto. Antsoy ny dokoteranao, na ny laharan’ny vonjy taitra raha maika.",
+      "proposedFix": "Tsy afaka nanamarina laharana fanampiana momba ny poizina ho an’ny besinimaro izahay teto. Antsoy ny dokoteranao, na ny laharan’ny vonjy taitra raha maika.",
+      "rationale": "Uses \"Tsy nahita\" (\"We did not find\") instead of \"Tsy afaka nanamarina\" (\"We could not confirm\", as in silica.unknown); preserves full safety instruction."
+    },
+    {
+      "id": "i18n-json:guides:food.category.cooking#92",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Cooking ware of any size, and packaging and storage vessels over 3 L",
+      "backTranslation": "Cooking ware of any size, and packaging/collection and storage containers over 3 L",
+      "translated": "Fitaovana fandrahoana na inona na inona habeny, ary fitoeram-panangonana sy fitahirizana mihoatra ny 3 L",
+      "proposedFix": "Fitaovana fandrahoana na inona na inona habeny, ary fitoerana famonosana sy fitahirizana mihoatra ny 3 L",
+      "rationale": "Renders \"packaging ... vessels\" as \"fitoeram-panangonana\" (\"collection vessels\") rather than \"fitoerana famonosana\"; legal > 3 L boundary is preserved."
+    },
+    {
+      "id": "i18n-json:guides:food.category.vnFlat#129",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Shallow pieces, for holding or cooking food",
+      "backTranslation": "Shallow items, for storing or cooking food",
+      "translated": "Zavatra marivo, hitahirizana na handrahoana sakafo",
+      "proposedFix": "Zavatra marivo, hitoeran’ny sakafo na handrahoana sakafo",
+      "rationale": "Renders \"for holding ... food\" as \"hitahirizana\" (\"for storing\") across vnFlat–vnStorage; slightly narrower than \"holding\" though intelligible."
+    },
+    {
+      "id": "i18n-json:guides:food.atMost#150",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A piece passes if it releases no more than the limit: the law says “at most”.",
+      "backTranslation": "An item passes the test if it does not release more than the limit: the law says \"at most\".",
+      "translated": "Mandalo ny fitsapana ny zavatra iray raha tsy mamoaka mihoatra ny fetra: milaza hoe \"raha be indrindra\" ny lalàna.",
+      "proposedFix": "Afaka amin’ny fitsapana ny zavatra iray raha tsy mamoaka mihoatra ny fetra: milaza hoe \"raha be indrindra\" ny lalàna.",
+      "rationale": "Uses \"Mandalo ny fitsapana\" (\"goes through / passes the test\") rather than idiomatic \"Afaka amin’ny fitsapana\"; unambiguous in the conditional defining pass criteria."
+    },
+    {
+      "id": "i18n-json:recipe:checks.expansionRisesProbably#223",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "If the old glaze only just fitted your clay, this one will probably craze, sometimes weeks later.",
+      "backTranslation": "If the old glaze barely fit your clay, this one may craze (fine crack), sometimes weeks later.",
+      "translated": "Raha zara raha nifanaraka tamin’ny tanimanganao ny émail taloha, ity iray ity dia mety hivakivaky madinika (craze), indraindray herinandro maromaro atỳ aoriana.",
+      "proposedFix": "Raha zara raha nifanaraka tamin’ny tanimanganao ny émail taloha, ity iray ity dia azo inoana fa hivakivaky madinika (craze), indraindray herinandro maromaro atỳ aoriana.",
+      "rationale": "Uses \"mety\" (\"may\") for \"will probably\", collapsing the distinction between expansionRisesProbably (#223) and expansionRisesMay (#224); non-life-safety glaze-fit prediction."
+    },
+    {
+      "id": "i18n-json:records:danger-fluorsid-synthetic-cryolite-sds-h332-1ulx028#280",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Danger (Fluorsid synthetic cryolite SDS): H332 harmful if inhaled; H362 may harm breast-fed children; H372 damages lungs and bones (skeletal fluorosis) through repeated exposure; H411 toxic to aquatic life; releases fluorine in firing, so ventilate the kiln.",
+      "backTranslation": "Danger (Fluorsid synthetic cryolite SDS): H332 harmful if inhaled; H362 may harm breast-fed [lit. suckling] children; H372 damages lungs and bones (fluorosis) through repeated exposure; H411 toxic to aquatic life; releases fluorine on firing, so ventilate the kiln well.",
+      "translated": "Loza (SDS an’ny cryolite sentetika Fluorsid): H332 manimba raha fohina; H362 mety hanimba ny zaza minono; H372 manimba ny havokavoka sy ny taolana (fluorose) amin’ny fiparitahana miverimberina; H411 misy poizina ho an’ny zavamananaina anaty rano; mamoaka fliôra amin’ny fandoroana, ka ampidiro rivotra tsara ny lafaoro.",
+      "proposedFix": "Loza (SDS an’ny cryolite sentetika Fluorsid): H332 manimba raha fohina; H362 mety hanimba ny zaza minono; H372 manimba ny havokavoka sy ny taolana (fluorose-n’ny taolana) amin’ny fiparitahana miverimberina; H411 misy poizina ho an’ny zavamananaina anaty rano; mamoaka fliôra amin’ny fandoroana, ka ampidiro rivotra tsara ny lafaoro.",
+      "rationale": "Parenthetical \"(fluorose)\" omits \"skeletal\", though \"taolana\" (\"bones\") is already stated right before it."
+    },
+    {
+      "id": "i18n-json:records:ctm-s-calcium-borate-frit-on-1ttusd1#352",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "CTM''s calcium borate frit, on sale until at least 2019 and ''not available'' by December 2025. The analysis is the one CTM''s price lists printed from 2016 to 2026 (the same as Potterycrafts P2954); CTM''s frits web page gives an older one (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM suggests, for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz, and take out 12 g whiting and 26 g potash feldspar, then test.",
+      "backTranslation": "CTM's calcium borate frit, sold since at least 2019 and 'no longer available' in December 2025. The analysis is the one printed on CTM's price list from 2016 to 2026 (same as Potterycrafts P2954); CTM's frit web page gives an older one (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM suggests, for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz, and remove 12 g whiting and 26 g potash feldspar, then test.",
+      "translated": "Fritte bôraty kalsiôma an’ny CTM, namidy hatramin’ny 2019 farafaharatsiny ary ’tsy azo intsony’ tamin’ny Desambra 2025. Ilay famakafakana dia ilay natontan’ny lisitry ny vidin’ny CTM nanomboka tamin’ny 2016 ka hatramin’ny 2026 (mitovy amin’ny Potterycrafts P2954); manome iray taloha kokoa ny pejin-tranonkala momba ny fritte an’ny CTM (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). Manolotra ny CTM, ho an’ny 100 g nesorina tamin’ny recette: ampio 167 g Gillespie Borate sy 10 g quartz, ary esory ny 12 g whiting sy 26 g feldspath potasika, avy eo tsapao.",
+      "proposedFix": "Fritte bôraty kalsiôma an’ny CTM, namidy mandra-pahatongan’ny 2019 farafaharatsiny ary ’tsy azo intsony’ tamin’ny Desambra 2025. Ilay famakafakana dia ilay natontan’ny lisitry ny vidin’ny CTM nanomboka tamin’ny 2016 ka hatramin’ny 2026 (mitovy amin’ny Potterycrafts P2954); manome iray taloha kokoa ny pejin-tranonkala momba ny fritte an’ny CTM (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). Manolotra ny CTM, ho an’ny 100 g nesorina tamin’ny recette: ampio 167 g Gillespie Borate sy 10 g quartz, ary esory ny 12 g whiting sy 26 g feldspath potasika, avy eo tsapao.",
+      "rationale": "\"hatramin’ny 2019\" can be read as either \"until 2019\" or \"since 2019\"; \"mandra-pahatongan’ny 2019\" is unambiguous for \"until at least 2019\"."
+    },
+    {
+      "id": "i18n-json:records:contains-lead-pbo-about-11-and-1wywyyz#395",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "CONTAINS LEAD (PbO about 11%) and barium (BaO about 38%). Keramik-Kraft lists H351 (suspected of causing cancer), H360FD (may damage fertility or the unborn child), H362 (may harm breast-fed children), H372 (damages organs through prolonged exposure) and H410 (very toxic to aquatic life). It is not suitable for schools or hobby use without proper controls. Lab-test any glaze made with it for lead and barium release before it is used on food or drink surfaces.",
+      "backTranslation": "CONTAINS LEAD (PbO about 11%) and barium (BaO about 38%). Keramik-Kraft lists H351 (suspected of causing cancer), H360FD (may damage fertility or the unborn child [lit. child in the womb]), H362 (may harm breast-fed [lit. suckling] children), H372 (damages organs on prolonged exposure), and H410 (very toxic to aquatic life). Not suitable for schools or hobbies without proper controls. Have any glaze made with it tested in a laboratory for whether it releases lead and barium before using it on surfaces touching food or drink.",
+      "translated": "MISY FIRAKA (PbO eo amin’ny 11%) sy bariôma (BaO eo amin’ny 38%). Mitanisa ny H351 (ahiahiana hiteraka homamiadana), H360FD (mety hanimba ny fahavokarana na ny zaza ao am-bohoka), H362 (mety hanimba ny zaza minono), H372 (manimba taova amin’ny fiparitahana maharitra) ary H410 (tena misy poizina ho an’ny zavamananaina anaty rano) ny Keramik-Kraft. Tsy mety ho an’ny sekoly na fialamboly tsy misy fanaraha-maso mety. Ampitsapao tao amin’ny laboratoara raha mamoaka firaka sy bariôma ny émail rehetra natao taminy alohan’ny hampiasana azy amin’ny faritra mikasika sakafo na zava-pisotro.",
+      "proposedFix": "MISY FIRAKA (PbO eo amin’ny 11%) sy bariôma (BaO eo amin’ny 38%). Mitanisa ny H351 (ahiahiana hiteraka homamiadana), H360FD (mety hanimba ny fahavokarana na ny zaza ao am-bohoka), H362 (mety hanimba ny zaza minono), H372 (manimba taova amin’ny fiparitahana maharitra) ary H410 (tena misy poizina ho an’ny zavamananaina anaty rano) ny Keramik-Kraft. Tsy mety ho an’ny sekoly na fialamboly tsy misy fanaraha-maso mety. Ampitsapao ao amin’ny laboratoara raha mamoaka firaka sy bariôma ny émail rehetra natao taminy alohan’ny hampiasana azy amin’ny faritra mikasika sakafo na zava-pisotro.",
+      "rationale": "Uses past-tense locative \"tao amin’ny laboratoara\" instead of timeless \"ao amin’ny laboratoara\" in imperative lab-testing instruction (also in #403 and #405)."
+    },
+    {
+      "id": "i18n-json:records:lead-frit-about-65-lead-oxide-1r8qgke#426",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "LEAD FRIT: about 65% lead oxide, held in glass. Lead compounds are toxic if swallowed or inhaled, can harm fertility and the unborn child, and damage organs with repeated exposure. Avoid all dust, wear a P2/P3 respirator, wash after use, and keep it away from food areas and children. Glazes made with it must be correctly formulated and fired, and lead release from functional ware should be tested by a laboratory.",
+      "backTranslation": "LEAD (Pb) FRIT: about 65% lead oxide, held in glass. Materials containing lead are poisonous if swallowed or inhaled, can damage fertility and the unborn child [lit. child in the womb], and damage organs through repeated exposure. Avoid all dust, wear a P2/P3 air-protection mask (respirator), wash after use, and keep away from food areas and children. Glazes made with it must be well calculated [lit. kajiana] and fired, and lead release from everyday-use pots should (tokony) be tested by a laboratory.",
+      "translated": "FRITTE MISY FIRAKA (Pb): eo amin’ny 65% ôksidan’ny firaka, voatazona ao anaty fitaratra. Misy poizina ny akora misy firaka raha atelina na fohina, afaka manimba ny fahavokarana sy ny zaza ao am-bohoka, ary manimba taova amin’ny fiparitahana miverimberina. Halaviro ny vovoka rehetra, manaova saron-tava fiarovana rivotra (respirator) P2/P3, sasao aorian’ny fampiasana, ary tazony lavitra ny faritra misy sakafo sy ny ankizy. Ny émail natao taminy dia tsy maintsy kajiana sy dorana tsara, ary ny famoahana firaka avy amin’ny vilany fampiasa andavanandro dia tokony hotsapain’ny laboratoara.",
+      "proposedFix": "FRITTE MISY FIRAKA (Pb): eo amin’ny 65% ôksidan’ny firaka, voatazona ao anaty fitaratra. Misy poizina ny akora misy firaka raha atelina na fohina, afaka manimba ny fahavokarana sy ny zaza ao am-bohoka, ary manimba taova amin’ny fiparitahana miverimberina. Halaviro ny vovoka rehetra, manaova saron-tava fiarovana rivotra (respirator) P2/P3, misasà aorian’ny fampiasana, ary tazony lavitra ny faritra misy sakafo sy ny ankizy. Ny émail natao taminy dia tsy maintsy kajiana sy dorana tsara, ary ny famoahana firaka avy amin’ny vilany fampiasa andavanandro dia tokony hotsapain’ny laboratoara.",
+      "rationale": "Transitive passive \"sasao aorian’ny fampiasana\" (\"wash [it] after use\") is slightly less idiomatic than reflexive \"misasà aorian’ny fampiasana\" (\"wash [yourself/hands] after use\")."
+    },
+    {
+      "id": "i18n-json:safety:medical-advice-about-a-child-by-11tryts#660",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Medical advice about a child, by phone, from nurses or doctors. Hours vary by prefecture; in every prefecture it runs after midnight. The prefectures'' pages we read say the advice is free and the caller pays for the call.",
+      "backTranslation": "Medical advice about a child, by phone, from a nurse or doctor. Hours vary by prefecture; in all prefectures it operates until after midnight. The prefecture pages we read say the advice is free and the user pays the call charge.",
+      "translated": "Torohevitra ara-pitsaboana momba ny ankizy, an-telefaona, avy amin’ny mpitsabo mpanampy na dokotera. Miova arakaraka ny prefektiora ny ora; any amin’ny prefektiora rehetra dia miasa hatrany aorian’ny misasak’alina izy. Ny pejin’ny prefektiora novakianay dia milaza fa maimaim-poana ny torohevitra ary ny mpampiasa no mandoa ny saram-piantsoana.",
+      "proposedFix": "Torohevitra ara-pitsaboana momba ny ankizy, an-telefaona, avy amin’ny mpitsabo mpanampy na dokotera. Miova arakaraka ny prefektiora ny ora; any amin’ny prefektiora rehetra dia miasa hatrany aorian’ny misasak’alina izy. Ny pejin’ny prefektiora novakianay dia milaza fa maimaim-poana ny torohevitra ary ny mpiantso no mandoa ny saram-piantsoana.",
+      "rationale": "Uses \"ny mpampiasa\" (\"the user\") instead of \"ny mpiantso\" (\"the caller\"); meaning is preserved in context."
+    },
+    {
+      "id": "guide:safe-mixing:habits#828",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "register",
+      "english": "## Habits that matter most {#habits}\n\nMost protection comes from habits, not equipment. HSE's advice for potteries starts with avoiding powder and works down from there.\n\n### Avoid the powder where you can\n\n- **Buy ready-mixed glaze** when it suits your work. HSE's first suggestion is \"Buy in glaze ready for use, when possible\", or a granular or slurry form.\n- **Choose safer recipes.** HSE suggests \"glazes that contain less crystalline silica\". Digitalfire suggests a **frit** (factory-made glass ground to powder, which dissolves far less than raw materials) in place of raw barium carbonate, and a **stain** (a manufactured ceramic color) in place of large amounts of manganese, cobalt or nickel for blacks.\n\n### When you do use powder\n\n- **Scoop gently.** HSE says to \"Tip/scoop gently from bags\" and to avoid large, deep containers, so the dust has less far to fall.\n- **Keep lids on** whenever a container is not in use, including between the scale and the bucket.\n- **Work out of drafts.** Weigh away from doors, windows and walkways, and keep other people out of the room.\n- **Add powder to water.** We suggest putting the water in the bucket first and adding powder gently, rather than pouring water onto a dry heap. This is common practice, not a rule from the sources.\n- **Stir with a stirrer,** not your hands, and wear gloves.\n- **Keep it wet.** Clean up wet spills \"so they do not dry out\", and keep wet scraps in sealed containers.\n- **Mind the bags.** Sacks carry dust on the outside. Roll empty ones up gently and bag them before throwing them away.\n- **Store powders** covered, off the floor and away from where people walk.\n\n### A sensible order of preference\n\n1. Buy ready-mixed wet glaze, and skip the powder.\n2. Mix from powder under a ventilated hood, or outdoors in still air away from other people; wear a respirator in either case.\n3. Indoors without a hood: a respirator, gentle scooping, lids on, and wet cleanup straight away.\n\nThis order is our suggestion, built on HSE's principle of avoiding powder first. For weighing and mixing step by step, see [How to make a glaze](/guides/making-a-glaze).\n",
+      "backTranslation": "## Habits that matter most {#habits}\n\nMost safety comes from habits, not equipment. The HSE's advice for pottery factories starts with avoiding dust and works down from there.\n\n### Avoid dust where you can\n\n- **Buy pre-mixed glaze** when it suits your work. The HSE's first suggestion is \"Buy glaze ready to use, if possible\", either in granular/pellet form (endrika voa) or glaze liquid (slurry).\n- **Choose safer recipes.** The HSE suggests \"glazes containing less crystalline silica\". Digitalfire suggests **frit** (factory-made glass ground to powder, which is far less soluble than raw materials) instead of raw barium carbonate, and **stains** (manufactured ceramic colors) instead of heavy manganese, cobalt, or nickel for blacks.\n\n### When you do use powders\n\n- **Handle gently.** The HSE says to \"Tip/scoop gently from bags\" and avoid large, deep containers, so powder does not fall far.\n- **Keep lids closed** whenever a container is not in use, including between the scale and the bucket.\n- **Work out of drafts.** Weigh away from doors, windows, and walkways, and keep other people out of the room.\n- **Add powder to water.** We recommend putting water in the bucket first and adding powder slowly, rather than pouring water onto a pile of dry powder. That is common practice, not a rule from a source.\n- **Mix with a mixing tool,** not your hands, and wear gloves.\n- **Keep it wet.** Clean up spills wet \"so they do not dry out\", and keep wet leftovers in tightly closed containers.\n- **Watch the bags.** Bags carry dust on the outside. Roll empty ones gently and bag them before throwing them away.\n- **Store powders covered,** off the floor and away from where people walk.\n\n### A sensible order of choices\n\n1. Buy wet pre-mixed glaze, and skip the dust.\n2. Mix from powders under a vented fume/dust hood, or outdoors in calm air away from other people; wear an air-protection mask (respirator) for both.\n3. Indoors without extraction: air-protection mask (respirator), gentle handling, closed lids, and immediate wet cleanup.\n\nThat order is our recommendation, built on the HSE's principle of preventing dust first. For step-by-step weighing and mixing, see [How to make a glaze](/guides/making-a-glaze).\n",
+      "translated": "## Fahazarana tena manan-danja indrindra {#habits}\n\nAvy amin’ny fahazarana ny ankamaroan’ny fiarovana, fa tsy fitaovana. Manomboka amin’ny fisorohana ny vovoka ny torohevitry ny HSE ho an’ny orinasa fanefena tanimanga ary midina avy eo.\n\n### Halaviro ny vovoka izay azo atao\n\n- **Mividiana émail efa nafangaro** rehefa mifanaraka amin’ny asanao izany. Ny soso-kevitra voalohany an’ny HSE dia \"Mividiana émail efa vonona hampiasaina, raha azo atao\", na endrika voa na ranon’émail{{en: slurry}}.\n- **Misafidiana recette azo antoka kokoa.** Manolotra \"émail misy silice kristalinina vitsy kokoa\" ny HSE. Manolotra **fritte**{{en: frit}} (fitaratra vita orinasa voatoto ho vovoka, izay levona kely lavitra noho ny akora manta) solon’ny karibônetran’ny bariôma manta ny Digitalfire, ary **stain**{{en: stain}} (loko seramika namboarina) solon’ny manganezy, kôbalta na nikela betsaka ho an’ny mainty.\n\n### Rehefa mampiasa vovoka ianao\n\n- **Raiso moramora.** Milaza ny HSE mba \"Hanodina/handray moramora avy ao anaty kitapo\" ary hisoroka fitoerana lehibe sy lalina, mba tsy hianjera lavitra ny vovoka.\n- **Tazony mihidy ny sarona** isaky ny tsy ampiasaina ny fitoerana iray, ao anatin’izany eo anelanelan’ny mizana sy ny siny.\n- **Miasà lavitra ny rivotra mifofofofo.** Lanjao lavitra ny varavarana, varavarankely ary lalana fandehanana, ary tazony any ivelan’ny efitrano ny olon-kafa.\n- **Ampio ao anaty rano ny vovoka.** Manoro hevitra izahay ny hametraka ny rano ao anaty siny aloha ary hanampy moramora ny vovoka, fa tsy handraraka rano eo ambony antontam-bovoka maina. Fanao mahazatra izany, fa tsy fitsipika avy amin’ny loharano.\n- **Afangaroy amin’ny fitaovana fanafangaro,** fa tsy amin’ny tananao, ary manaova fonon-tanana.\n- **Tazony ho mando.** Diovy ny raraka mando \"mba tsy ho maina\", ary tazony ao anaty fitoerana mihidy tsara ny sisa tavela mando.\n- **Tandremo ny kitapo.** Mitondra vovoka eo ivelany ny kitapo. Horony moramora izay foana ary ataovy anaty kitapo alohan’ny hanariana azy.\n- **Tehirizo voasarona ny vovoka,** tsy eo amin’ny tany ary lavitra ny toerana andehanan’ny olona.\n\n### Filaharana misy saina amin’ny safidy\n\n1. Mividiana émail mando efa nafangaro, ary ialao ny vovoka.\n2. Afangaroy avy amin’ny vovoka eo ambanin’ny fitrohana setroka misy rivotra, na any ivelany amin’ny rivotra milamina lavitra ny olon-kafa; manaova saron-tava fiarovana rivotra (respirator) amin’ireo roa ireo.\n3. Ao an-trano tsy misy fitrohana setroka: saron-tava fiarovana rivotra, fandraisana moramora, sarona mihidy, ary fanadiovana mando avy hatrany.\n\nTolo-kevitsika io filaharana io, naorina tamin’ny fitsipiky ny HSE momba ny fisorohana ny vovoka aloha. Ho an’ny fandanjana sy fampifangaroana dingana isaky ny dingana, jereo ny [Fomba fanamboarana émail](/guides/making-a-glaze).\n",
+      "proposedFix": "## Fahazarana tena manan-danja indrindra {#habits}\n\nAvy amin’ny fahazarana ny ankamaroan’ny fiarovana, fa tsy fitaovana. Manomboka amin’ny fisorohana ny vovoka ny torohevitry ny HSE ho an’ny orinasa fanefena tanimanga ary midina avy eo.\n\n### Halaviro ny vovoka izay azo atao\n\n- **Mividiana émail efa nafangaro** rehefa mifanaraka amin’ny asanao izany. Ny soso-kevitra voalohany an’ny HSE dia \"Mividiana émail efa vonona hampiasaina, raha azo atao\", na endrika voa na ranon’émail{{en: slurry}}.\n- **Misafidiana recette azo antoka kokoa.** Manolotra \"émail misy silice kristalinina vitsy kokoa\" ny HSE. Manolotra **fritte**{{en: frit}} (fitaratra vita orinasa voatoto ho vovoka, izay levona kely lavitra noho ny akora manta) solon’ny karibônetran’ny bariôma manta ny Digitalfire, ary **stain**{{en: stain}} (loko seramika namboarina) solon’ny manganezy, kôbalta na nikela betsaka ho an’ny mainty.\n\n### Rehefa mampiasa vovoka ianao\n\n- **Raiso moramora.** Milaza ny HSE mba \"Hanodina/handray moramora avy ao anaty kitapo\" ary hisoroka fitoerana lehibe sy lalina, mba tsy hianjera lavitra ny vovoka.\n- **Tazony mihidy ny sarona** isaky ny tsy ampiasaina ny fitoerana iray, ao anatin’izany eo anelanelan’ny mizana sy ny siny.\n- **Miasà lavitra ny rivotra mifofofofo.** Lanjao lavitra ny varavarana, varavarankely ary lalana fandehanana, ary tazony any ivelan’ny efitrano ny olon-kafa.\n- **Ampio ao anaty rano ny vovoka.** Manoro hevitra izahay ny hametraka ny rano ao anaty siny aloha ary hanampy moramora ny vovoka, fa tsy handraraka rano eo ambony antontam-bovoka maina. Fanao mahazatra izany, fa tsy fitsipika avy amin’ny loharano.\n- **Afangaroy amin’ny fitaovana fanafangaro,** fa tsy amin’ny tananao, ary manaova fonon-tanana.\n- **Tazony ho mando.** Diovy ny raraka mando \"mba tsy ho maina\", ary tazony ao anaty fitoerana mihidy tsara ny sisa tavela mando.\n- **Tandremo ny kitapo.** Mitondra vovoka eo ivelany ny kitapo. Horony moramora izay foana ary ataovy anaty kitapo alohan’ny hanariana azy.\n- **Tehirizo voasarona ny vovoka,** tsy eo amin’ny tany ary lavitra ny toerana andehanan’ny olona.\n\n### Filaharana misy saina amin’ny safidy\n\n1. Mividiana émail mando efa nafangaro, ary ialao ny vovoka.\n2. Afangaroy avy amin’ny vovoka eo ambanin’ny fitrohana setroka misy rivotra, na any ivelany amin’ny rivotra milamina lavitra ny olon-kafa; manaova saron-tava fiarovana rivotra (respirator) amin’ireo roa ireo.\n3. Ao an-trano tsy misy fitrohana setroka: saron-tava fiarovana rivotra, fandraisana moramora, sarona mihidy, ary fanadiovana mando avy hatrany.\n\nTolo-kevitray io filaharana io, naorina tamin’ny fitsipiky ny HSE momba ny fisorohana ny vovoka aloha. Ho an’ny fandanjana sy fampifangaroana dingana isaky ny dingana, jereo ny [Fomba fanamboarana émail](/guides/making-a-glaze).\n",
+      "rationale": "Uses inclusive first-person plural \"Tolo-kevitsika\" (\"our [including you]\") instead of exclusive \"Tolo-kevitray\" (\"our [the authors’]\") used elsewhere in the guide."
+    },
+    {
+      "id": "famous-glaze:porcelanato-matte:safety#854",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos from Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural wares. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "backTranslation": "Modern Brazilian porcelanato glazes like VMG 205 are completely free of lead and cadmium, and are rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos in Luso-Brazilian buildings had lead-tin glaze and are architectural decorative items. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "translated": "Tsy misy firaka sy kadmioma mihitsy ny émail porcelanato breziliana maoderina toa ny VMG 205, ary voasokajy ho ISO 10545-13 kilasy GLA–GHA amin’ny fanoherana asidra sy alkalina. Nisy émail firaka-firapotsy ny azulejos lova tamin’ny andron’ny fanjanahantany tao amin’ny trano Luso-Breziliana ary entana fanaingoana trano ireny. Manaova fiarovana amin’ny vovoka rehefa mandanja feldspath manta, wollastonite, kaolin, ary ôksidan’ny zinc.",
+      "proposedFix": "Tsy misy firaka (Pb) sy kadmiôma mihitsy ny émail porcelanato breziliana maoderina toa ny VMG 205, ary voasokajy ho ISO 10545-13 kilasy GLA–GHA amin’ny fanoherana asidra sy alkalina. Nisy émail firaka-firapotsy ny azulejos lova tamin’ny andron’ny fanjanahantany tao amin’ny trano Luso-Breziliana ary entana fanaingoana trano ireny. Manaova fiarovana amin’ny vovoka rehefa mandanja feldspath manta, wollastonite, kaolin ary ôksidan’ny fanitso (ZnO).",
+      "rationale": "Minor mg.md glossary polish: omits \"(Pb)\" after firaka, writes \"kadmioma\" without circumflex (\"kadmiôma\"), and uses \"ôksidan’ny zinc\" instead of \"ôksidan’ny fanitso (ZnO)\"; full safety meaning is preserved."
+    }
+  ]
+}

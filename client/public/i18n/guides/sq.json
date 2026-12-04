@@ -149,13 +149,13 @@
     "lowerThanEu": "Më i ulët se kufiri detyrues i BE-së prej {value} mg/m³.",
     "sameAsEu": "I njëjtë me kufirin detyrues të BE-së.",
     "recommendedBy": "{abbr} ({by}) e rekomandon këtë vlerë në <link>{title}</link>. Nuk është ligj.",
-    "respirators": "Maskat e pluhurit këtu shiten sipas klasës: {everyday} për pluhurin e glazurës, ose {higher} për më shumë mbrojtje (<link>klasat zyrtare</link>).",
+    "respirators": "Maskat respiratore të pluhurit këtu shiten sipas klasës: {everyday} për pluhurin e glazurës, ose {higher} për më shumë mbrojtje (<link>klasat zyrtare</link>).",
     "unknown": "Nuk mundëm ta konfirmonim kufirin kombëtar ({region}). Kufiri detyrues i BE-së prej {value} mg/m³ zbatohet në çdo shtet anëtar.",
     "noData": "Nuk e kemi konfirmuar ende kufirin ({region}).",
     "statesLabel": "Kufijtë e vendosur nga shtetet ({region})",
     "statesCaption": "Kufijtë që disa shtete kanë vendosur për pluhurin me kuarc, ku Q është kuarci në pluhur, në %. I lexuam vetëm në kopje të botuara nga të tjerët, prandaj nuk janë të konfirmuar (kontrolluar më {date}).",
     "state": "Shteti",
-    "respirableDust": "Pluhuri i thithshëm",
+    "respirableDust": "Pluhuri respirabil",
     "totalDust": "Pluhuri total",
     "cutOff": "E prerë në kopjen që lexuam",
     "stateSetBy": "{area}: përcaktuar nga <link>{law}</link>.",
@@ -255,7 +255,7 @@
     "choosePrompt": "Zgjidhni vendin ose rajonin tuaj për të parë çfarë shitet atje."
   },
   "stull": {
-    "title": "Grafiku Stull: silica kundrejt aluminit në formulën unitare",
+    "title": "Grafiku Stull: silica kundrejt oksidit të aluminit në formulën unitare",
     "regions": {
       "unfused": "e pashkrirë",
       "matte": "mat",

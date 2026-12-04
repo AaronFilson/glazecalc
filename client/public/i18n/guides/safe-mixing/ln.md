@@ -5,7 +5,7 @@ lead: Ndenge ya kobatela putulu ya émail libanda ya bapumo na yo mpe milinga ya
 
 ## Likama ya monene: putulu {#the-main-hazard}
 
-Likama ya monene ya ntango molai na mosala ya émail ezali putulu, koleka nyonso **silice cristalline oyo ekoki kopɛmɛlama** ({{en: respirable crystalline silica}}): biteni ya quartz to cristobalite (ndenge ya ba cristaux ya silice) ya mike ekoki kokóma na mozindo ya bapumo. Silice cristalline ekoki kosala pene na 10 kino 60% ya kilo ya kokauka ya émail, mpe mingi ya mabele ya lima (longola kaolin) mpe ba feldspath mingi ememaka mpe quartz ya pɛtɛɛ. Health and Safety Executive (HSE) ya UK elobi ete putulu oyo «ezali pɛtɛɛ mingi mpe emonanaka te na nse ya mwinda ya momeseno», yango wana shambre oyo emonani pɛtɛɛ ezali elembo te ete mopepe ezali pɛtɛɛ.
+Likama ya monene ya ntango molai na mosala ya émail ezali putulu, koleka nyonso **silice cristalline oyo ekoki kopɛmɛlama** ({{en: respirable crystalline silica}}): biteni ya quartz to cristobalite (ndenge ya ba cristaux ya silice) ya mike ekoki kokóma na mozindo ya bapumo. Silice cristalline ekoki kosala pene na 10 kino 60% ya kilo ya kokauka ya émail, mpe mingi ya mabele ya lima (longola kaolin) mpe ba feldspath mingi ememaka mpe quartz ya mike. Health and Safety Executive (HSE) ya UK elobi ete putulu oyo «ezali mike mpenza mpe emonanaka te na nse ya mwinda ya momeseno», yango wana shambre oyo emonani pɛtɔ ezali elembo te ete mopepe ezali pɛtɔ.
 
 Soki epɛmɛlami na boumeli ya ntango, ekoki kopesa **silicose**, maladi ya bapumo oyo HSE elimboli lokola «ya makasi mpe oyo ekoki kobonga lisusu te» mpe ekoki «kopesa bobukani ya libela mpe liwa ya mbangu». Ekoki mpe kopesa **BPCO / COPD** (maladi ya kokanga banzela ya mopɛpɛ ya ntango molai: bronchite ya ntango molai mpe emphysème), oyo komɛla likaya ekómisaka mabe koleka. CIRC (IARC), ebongiseli ya kansɛrɛ ya Organisation mondiale de la santé, etyaka silice cristalline oyo epɛmɛlami na Groupe 1, «epesaka kansɛrɛ epai ya bato».
 
@@ -18,13 +18,13 @@ Mibeko ya esika ya mosala etyaka **ndelo ya bozwi**: motuya eleki monene ya sili
 Table: Bandelo ya esika ya mosala mpo na silice cristalline oyo ekoki kopɛmɛlama (moyenne ya bangonga 8)
 Label: Bandelo ya bozwi ya silice
 
-| Etuka            |                 Ndelo | Banɔti                                                                                   |
-| ---------------- | --------------------: | ---------------------------------------------------------------------------------------- |
-| Amerika (US)     | 0,05 mg/m³ (50 µg/m³) | Ndelo ya OSHA. Bapatrɔ basengeli kobanda kosala makambo na 25 µg/m³, «nivo ya lisalisi». |
-| Royaume-Uni (UK) |             0,1 mg/m³ | Bozwi esengeli mpe kobatelama «na nse ndenge ekoki kosalama na mayele».                  |
-| Union européenne |             0,1 mg/m³ | Ndelo ya kosɛngisa (Directive 2017/2398). Bikólo mosusu ya kati etyaka ya nse koleka.    |
-| Australie        |            0,05 mg/m³ | Banda Yuli 2020. Na Yuni 2026, baministre mingi bandimaki kokitisa tii 0,025 te.         |
-| Nouvelle-Zélande |           0,025 mg/m³ | Banda 2023. Mibeko ya WorkSafe ezali toli, ezali bandelo ya mobeko te.                   |
+| Etuka            |                 Ndelo | Banɔti                                                                                                 |
+| ---------------- | --------------------: | ------------------------------------------------------------------------------------------------------ |
+| Amerika (US)     | 0,05 mg/m³ (50 µg/m³) | Ndelo ya OSHA. Bapatrɔ basengeli kobanda kosala makambo na 25 µg/m³, «nivo ya kosala eloko».           |
+| Royaume-Uni (UK) |             0,1 mg/m³ | Bozwi esengeli mpe kobatelama «na nse ndenge ekoki kosalama na mayele».                                |
+| Union européenne |             0,1 mg/m³ | Ndelo ya kosɛngisa (Directive 2017/2398). Bikólo mosusu ya kati etyaka ya nse koleka.                  |
+| Australie        |            0,05 mg/m³ | Banda sanza ya nsambo 2020. Na sanza ya motoba 2026, baministre mingi bandimaki kokitisa tii 0,025 te. |
+| Nouvelle-Zélande |           0,025 mg/m³ | Banda 2023. Mibeko ya WorkSafe ezali toli, ezali bandelo ya mobeko te.                                 |
 
 Nkasa mosusu etángaka 0,025 mg/m³ mpo na Australie, kasi ndelo ya Leta ezali kaka 0,05. Nyonso mibale, toli ezali kaka moko: batela putulu na nse ndenge okoki.
 
@@ -86,7 +86,7 @@ Classe ya likolo etamisaka eteni monene koleka ya biteni ya mike mike. Mikanda e
 
 Masque oyo etangaka ekɔtisaka putulu na bansuka na yango, ata classe na yango ezala nini. HSE ekebisi ete mandefu mpe nsuki ya matama «esalaka ete ekoka kosalama te kozwa bokangisi ya malamu».
 
-- **Kolola mandefu moke liboso ya kosala.** Toli ekeseni na ndenge nini «kololama malamu» esengeli kozala ya sika. Mosali moko ya UK, kotángaka HSE, alobi elolami na kati ya bangonga 8 liboso ya kobanda mosala. Norme ya fit-test ya Australie mpe Nouvelle-Zélande esɛngi kolola liboso ya ekɛzamɛ ya bokangisi, «malamu koleka na kati ya bangonga 12». Kolola mandefu moke liboso ya kosala ekokisaka mibale.
+- **Kolola mandefu mwa ntango moke liboso ya kosala.** Toli ekeseni na ndenge nini «kololama malamu» esengeli kozala ya sika. Mosali moko ya UK, kotángaka HSE, alobi elolami na kati ya bangonga 8 liboso ya kobanda mosala. Norme ya fit-test ya Australie mpe Nouvelle-Zélande esɛngi kolola liboso ya ekɛzamɛ ya bokangisi, «malamu koleka na kati ya bangonga 12». Kolola mandefu mwa ntango moke liboso ya kosala ekokisaka mibale.
 - **Soki obombaka mandefu,** **masque respiratoire oyo ezali na motɛrɛ** ya kofungwama (PAPR: cagoule to casque na ventilateur oyo epesaka mopepe etamisami) esɛngaka bokangisi na elongi te.
 - **Zwa bonene ya malamu.** Kokangama mabe ezali ntina monene ya kotanga ya mopepe. Bisika ya mosala esalelaka **fit test**, ekɛzamɛ mpo na komona soki masque moko sikisiki ekangamaka na elongi moko sikisiki. Na ndako, topesi toli ya kolanda malako ya mosali mpo na kotala bokangisi mbala nyonso oyo olati yango.
 
@@ -99,7 +99,7 @@ HSE elobi ete masque respiratoire «esɛngami te na momeseno» esika komeka kilo
 
 - ofungolaka basaki to osopaka putulu;
 - omekaka kilo ya baputulu mpe obalolaka yango na kati ya mai;
-- opalolaka, opɔlisaka na papye ya sɛli to onikaka émail ya kokauka to biscuit ({{en: bisque}});
+- opalolaka, opɔlisaka na papye ya zelo to onikaka émail ya kokauka to biscuit ({{en: bisque}});
 - osalaka bopɛtoli nyonso ya kokauka, to osopaka aspirateur;
 - opupolaka émail (na kati ya cabine: tala na nse).
 
@@ -107,7 +107,7 @@ HSE elobi ete masque respiratoire «esɛngami te na momeseno» esika komeka kilo
 
 - Ba masque ya lopitalo (chirurgicaux), ba masque ya elamba mpe ba masque ya «putulu ya mpamba» kozanga elembo ya NIOSH, EN 149 to AS/NZS 1716. Tolingaki kotyela yango motema te mpo na putulu ya émail.
 - Masque respiratoire ya putulu «ekobatela yo te liboso ya bagaze, milinga (vapors)» (OSHA), yango wana esalaka eloko te mpo na milinga ya four.
-- Batela oyo ya yo: OSHA emonisi ete masque respiratoire ya mbindo to oyo esalelami mabe «ekoki kokoma likama». Bomba yango pɛtɛɛ, mosika na bilamba ya mosala oyo etondi na putulu.
+- Batela oyo ya yo: OSHA emonisi ete masque respiratoire ya mbindo to oyo esalelami mabe «ekoki kokoma likama». Bomba yango pɛtɔ, mosika na bilamba ya mosala oyo etondi na putulu.
 
 ## Bopɛtoli, bilamba mpe mabɔkɔ {#cleaning}
 
@@ -117,7 +117,7 @@ Putulu oyo efandaka likolo ya nse, bamesa mpe bilamba ezongaka na mopepe mbala n
 
 - **Pangusa nse na torpilleur mpe na elamba ya mai.** Iniversite ya Utah epesi toli ya kopangusa nse mpe bisika ya mosala na mai mikolo nyonso, mpe HSE esɛngaka bisika ya mosala bisukola na nsuka ya mokolo moko na moko. Na ndako, topesi toli ya kopangusa mpe kotɔrpila nsima ya mosala moko na moko ya kosangisa.
 - **Kokɔmba na kokauka ata moke te, kopangusa na brɔsɛ ya kokauka te to kosalela mopepe ya pression te.** OSHA epekisaka oyo esika ebakisaka bozwi, mpe HSE elobi kobɛta brɔsɛ to kopupula putulu uta na loposo to bilamba ata moke te.
-- **Salela aspirateur kaka na masini esalami mpo na putulu ya pɛtɛɛ ya likama:** **HEPA** na Amerika (filtre oyo ekangaka ata 99,97% ya biteni ya bonene ya 0,3 µm), to ata **putulu ya Classe M** na UK mpe EU. Bisika mosusu, luka nivo oyo ekokani na yango. Ba aspirateur ya magazini mpe ya ndako ya momeseno ezali na nivo oyo te, mpe tolingaki kosalela yango te, mpamba te putulu ya pɛtɛɛ ekoki koleka na kati mpe kobima na nzela ya mopepe ya nsima. Lata masque respiratoire na yo mpo na kosopa moko.
+- **Salela aspirateur kaka na masini esalami mpo na putulu ya mike ya likama:** **HEPA** na Amerika (filtre oyo ekangaka ata 99,97% ya biteni ya bonene ya 0,3 µm), to ata **putulu ya Classe M** na UK mpe EU. Bisika mosusu, luka nivo oyo ekokani na yango. Ba aspirateur ya magazini mpe ya ndako ya momeseno ezali na nivo oyo te, mpe tolingaki kosalela yango te, mpamba te putulu ya mike ekoki koleka na kati mpe kobima na nzela ya mopepe ya nsima. Lata masque respiratoire na yo mpo na kosopa moko.
 
 ### Bilamba, bilei mpe mabɔkɔ
 
@@ -134,7 +134,7 @@ Mpo na kobatela putulu mpe biloko mosika na bana mpe banyama ya ndako, tala [Kop
 **Kobenda mopepe ya esika** ({{en: local exhaust ventilation}}, LEV) ekangaka putulu esika esalemaka: hotte to esika ekangami likolo ya mosala, na ventilateur oyo ebendaka mopepe mosika na elongi na yo mpe libanda ya ndako. Komeka kilo ezali esika putulu mingi esalemaka, yango wana HSE elimboli esika ya komeka kilo ekangami na liboso ya moke efungwami, mpe Digitalfire hotte ya bafente likolo ya kilo. Soki ozali na moko, toli ya esika ya mosala ya HSE esalelamaka:
 
 - batela yango mosika na bikuke, maninisa mpe banzela ya kotambola, mpamba te mipɛpɛ ya mopepe ebebisaka yango;
-- kotisa **mopepe ya kokitanya (make-up air)** ya pɛtɛɛ (mopepe ya sika oyo ezwaka esika ya oyo ventilateur elongoli, na nzela ya litokisi ya ekuke, lininisa to nzela ya kokɔta);
+- kotisa **mopepe ya kokitanya (make-up air)** ya pɛtɔ (mopepe ya sika oyo ezwaka esika ya oyo ventilateur elongoli, na nzela ya litokisi ya ekuke, lininisa to nzela ya kokɔta);
 - tinda mopepe ebimi libanda, mosika na bikuke, maninisa mpe bisika ya kokɔtisa mopepe;
 - tala ete ezali kopela mpe ezali kosala liboso obanda.
 
@@ -151,19 +151,19 @@ HSE ekebisi ete kopupula «ekoki kobimisa lɛbɛ oyo ezali na RCS» (silice cris
 > [!WARNING]
 > Soki ozali na cabine te oyo ebendaka mopepe, kopupula te. Pakola na pinceau to zindisa na esika na yango: HSE etángi kopakola na pinceau mpe kozindisa lokola banzela ya kobimisa silice moke na mopepe.
 
-## Kobima milinga ya four {#kiln}
+## Kobimisa milinga ya four {#kiln}
 
 ### Nini botumbi ebimisaka
 
 Botumbi nyonso ebimisaka milinga, ata na mabele ya lima ya mpamba. Mai mpe dioxyde de carbone ebimaka, elongo na «mwa monoxyde de carbone» uta na kozikisa biloko ya bomoi, mpe Dave Finkelnburg, ntango azali kokoma na Ceramics Monthly, abengi likama ya monoxyde de carbone «likama ya mbala moko koleka». **Monoxyde de carbone** (CO) ezali gaze oyo ezwisaka nzoto nzala ya oxygène, ememaka kolɛmba, mpasi ya motó mpe kizunguzungu. Soufre na kati ya ball clays mpe banzoto ya grès epesaka batumbi ya biscuit nsolo na yango ya maki epɔli, mpe milinga ya soufre ezikisaka miso, zolo mpe bapumo.
 
-Biloko ya émail ebakisaka mingi. Ba oxyde mosusu ya bibende esalaka milinga, «mingi mingi motako, zinc, manganèse», oyo ekoki kopesa **fièvre des fondeurs (metal fume fever)**, maladi na malili ya nzoto mpe fiɛvrɛ. Mbódi ezali «ya likama mingi mpenza», Iniversite ya Utah elobi, mpamba te «epumbwaka na molunge ya nse mpenza»: etumbami na molunge ya grès, «mbódi ekopumbwa lokola milinga». Spath fluor (fluorspar), cryolite mpe lépidolite ebimisaka biloko ya fluor. Moto moko te abimisi bamezire uta na ba four ya bato ya bolingo, yango wana topesi toli ya kobima milinga ya botumbi nyonso.
+Biloko ya émail ebakisaka mingi. Ba oxyde mosusu ya bibende esalaka milinga, «mingi mingi motako, zinc, manganèse», oyo ekoki kopesa **fièvre des fondeurs (metal fume fever)**, maladi na malili ya nzoto mpe fiɛvrɛ. Mbódi ezali «ya likama mingi mpenza», Iniversite ya Utah elobi, mpamba te «epumbwaka na molunge ya nse mpenza»: etumbami na molunge ya grès, «mbódi ekopumbwa lokola milinga». Spath fluor (fluorspar), cryolite mpe lépidolite ebimisaka biloko ya fluor. Moto moko te abimisi bamezire uta na ba four ya bato ya bolingo, yango wana topesi toli ya kobimisa milinga ya botumbi nyonso.
 
 ### Ba ventilateurs ya kobenda na nse (downdraft vents)
 
 **Ventilateur ya kobenda na nse (downdraft vent)** ezali aparɛyi ya moke ya ventilateur oyo ekangami na four. Ebendaka mwa mopepe uta na shambre ya botumbi, esangisaka yango na mopepe ya shambre mpe etindaka yango na tuyau libanda, ekangaka milinga liboso ekóma na shambre. Mosali ya four Skutt alobi basali nyonso ya four bapesaka toli ya moko.
 
-- **Esɛngaka mopepe ya kokitanya.** EnviroVent 2 ya Skutt etindaka 140 pieds cubes (pene na 4 m³) ya mopepe libanda miniti moko na moko, mpe kaka motuya yango esengeli kozonga na kati.
+- **Esɛngaka mopepe ya kokitanya.** EnviroVent 2 ya Skutt etindaka 140 pieds cubes (pene na 4 m³) ya mopepe libanda miniti moko na moko, mpe kaka motuya yango esengeli mpenza kozonga na kati.
 - **Elongolaka «kaka milinga ya likama, molunge te»** (Skutt), mpe esengeli kotambola yango moko mosika na système ya molunge mpe malili ya ndako.
 - **Tinda yango na tuyau libanda,** mosika na maninisa, bikuke mpe bisika ya kokɔtisa mopepe. Finkelnburg epesi toli ya ventilateur centrifuge (squirrel-cage), kasi ventilateur ya hélice te.
 - Mibeko mosusu ya mboka esɛngaka tuyau ya milinga ya four, yango wana tala oyo ya yo.
@@ -185,7 +185,7 @@ Raku ebimisaka milinga mingi mpe CO; Utah epesi toli ya kosala yango libanda, mo
 
 Mingi ya biloko ya émail, na kati na yango silice, mabele ya lima, ba feldspath mpe ba frits, ezali mingi mingi likama ya putulu, oyo mimeseno ezali likolo ekonzaka. Liste ya mokuse koleka ezali ngɛngɛ na yango moko, na kopema, komɛla to kosimba na loposo. Digitalfire ebakisi ete ba pigments (stains) ezali mingi mingi na bokɛngi mingi koleka ba oxyde ya mobesu, mpe ete «ba émail oyo ezangi bokatikati oyo ebimisaka bibende ya ngɛngɛ ekoki kosalama uta na biloko nyonso»: bokɛngi ya bilei etaleli recette mobimba, kasi eloko moko te.
 
-**Groupe ya IARC** ezali bokaboli ya kansɛrɛ: Groupe 1 elingi koloba «epesaka kansɛrɛ epai ya bato», Groupe 2A «mbala mosusu epesaka kansɛrɛ epai ya bato», Groupe 2B «ekoki kopesa kansɛrɛ epai ya bato», mpe Groupe 3 «ekoki kokabolama te mpo na bokoki na yango ya kopesa kansɛrɛ epai ya bato», oyo elingi koloba bilembeteli moke mingi mpo na kokata ngambo moko to mosusu.
+**Groupe ya IARC** ezali bokaboli ya kansɛrɛ: Groupe 1 elingi koloba «epesaka kansɛrɛ epai ya bato», Groupe 2A «na ntembe moke (probablement) epesaka kansɛrɛ epai ya bato», Groupe 2B «ekoki mbala mosusu (peut-être) kopesa kansɛrɛ epai ya bato», mpe Groupe 3 «ekoki kokabolama te mpo na bokoki na yango ya kopesa kansɛrɛ epai ya bato», oyo elingi koloba bilembeteli moke mingi mpo na kokata ngambo moko to mosusu.
 
 Table: Biloko ya émail oyo esɛngaka bokɛngi koleka
 Label: Biloko oyo esɛngaka bokɛngi koleka
@@ -194,18 +194,18 @@ Label: Biloko oyo esɛngaka bokɛngi koleka
 | --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Biloko ya mbódi mpe ba frits ya mbódi ({{en: lead frit}}) | «Ngɛngɛ makasi na kopema to komɛla»; etumbami na molunge ya grès, mbódi epumbwaka lokola milinga.                                                                                                                                                                                         | Kima; Digitalfire alobi kaka bato ya mayele. Kanisa émail nyonso oyo ekomami te «ezangi mbódi» (lead-free/leadless) ezali na mbódi. |
 | Carbonate ya baryum                                       | Enyangwaka na mai te kasi enyangwaka na aside ya libumu; ezokisaka motema mpe misisa (kobɛta ya motema na ndenge ya mabe, potassium ya nse).                                                                                                                                              | Frit ya baryum to strontium esika recette epesi nzela; masque respiratoire; eloko ya kobomba na étiquette.                          |
-| Dioxyde ya manganèse                                      | Putulu to milinga ekoki kopesa **manganisme**, maladi ya système nerveux lokola maladi ya Parkinson, mbala mingi nsima ya mbula 1 kino 3 ya bozwi. Milinga ekoki kopesa fièvre des fondeurs.                                                                                              | Ba pigments ya moindo na ba pourcentages ya nse na esika na yango; bima milinga ya four.                                            |
+| Dioxyde ya manganèse                                      | Putulu to milinga ekoki kopesa **manganisme**, maladi ya système nerveux lokola maladi ya Parkinson, mbala mingi nsima ya mbula 1 kino 3 ya bozwi. Milinga ekoki kopesa fièvre des fondeurs.                                                                                              | Ba pigments ya moindo na ba pourcentages ya nse na esika na yango; bimisa milinga ya four.                                          |
 | Dichromate ya potassium mpe oxyde ya chrome               | Chrome(VI), lokola na dichromate, ezali IARC Groupe 1. Liste yango ezipaka chrome(III) te, lokola na oxyde ya chrome.                                                                                                                                                                     | Kima dichromate. Totalelaka oxyde ya chrome lokola oyo ezali na likama moke mpenza, kasi batela putulu na yango na nse.             |
 | Cobalt                                                    | Bamungwa ya cobalt(II) oyo enyangwaka IARC 2A; oxyde ya cobalt(II) 2B; Co₃O₄ ya moindo Groupe 3. Carbonate ya cobalt ekabolami na EU lokola ekoki kopesa kansɛrɛ soki epɛmɛlami, ekoki kobebisa bokoki ya kobota mpe ekoki kokanisama ete epesaka mbeba ya ba gènes (H350i, H360F, H341). | Batela putulu na nse; ba pigments mpo na ba-noirs.                                                                                  |
 | Biloko ya nickel                                          | Kati na biloko oyo eyebani to ekanisami kopesa kansɛrɛ epai ya bato ya Iniversite ya Utah.                                                                                                                                                                                                | Ba pigments koleka ba pourcentages ya likolo.                                                                                       |
 | Cadmium mpe sélénium, ya mobesu to na pigments            | Biloko ya cadmium ezali kati na oyo eyebani to ekanisami kopesa kansɛrɛ epai ya bato ya Utah.                                                                                                                                                                                             | «Kaka epai ya bato ya mayele» (Digitalfire); tanga FDS ya pigment nyonso.                                                           |
 | Antimoine mpe vanadium                                    | Antimoine trivalent (lokola na trioxyde ya antimoine) IARC 2A; vanadium «ngɛngɛ makasi na kopema».                                                                                                                                                                                        | Vanadium kaka mpo na bato ya mayele; batela putulu ya antimoine na nse.                                                             |
-| Motako mpe zinc                                           | Milinga ya four ekoki kopesa fièvre des fondeurs; oxyde ya zinc ya mobesu «etalelamaka mingi mingi lokola ezali na likama te».                                                                                                                                                            | Bima milinga ya four.                                                                                                               |
-| Carbonate ya lithium                                      | «Ngɛngɛ makasi na kopema». Komite ya bato ya mayele ya EU esukisaki ete ekoki kosala mabe na bokoki ya kobota, mwana na libumu mpe bana oyo bamelaka libɛlɛ; kondimama ya Leta endimamaki te ntango totalaki.                                                                             | Ba gants mpe masque respiratoire; batela mosika na bana. Topesi toli ya bokɛngi koleka na zemi mpe ntango ya komelisa libɛlɛ.       |
+| Motako mpe zinc                                           | Milinga ya four ekoki kopesa fièvre des fondeurs; oxyde ya zinc ya mobesu «etalelamaka mingi mingi lokola ezali na likama te».                                                                                                                                                            | Bimisa milinga ya four.                                                                                                             |
+| Carbonate ya lithium                                      | «Ngɛngɛ makasi na kopema». Komite ya bato ya mayele ya EU esukisaki ete ekoki kosala mabe na bokoki ya kobota, mwana na libumu mpe bana oyo bamelaka libɛlɛ; tondimisaki naino kondimama ya Leta te ntango totalaki.                                                                      | Ba gants mpe masque respiratoire; batela mosika na bana. Topesi toli ya bokɛngi koleka na zemi mpe ntango ya komelisa libɛlɛ.       |
 | Borax mpe aside borique                                   | Ekabolami na EU lokola «ekoki kobebisa bokoki ya kobota; ekoki kosala mabe na mwana na libumu».                                                                                                                                                                                           | Ba gants; bore uta na frit esika okoki.                                                                                             |
 | Soda ash, potasse, ba feldspath alcalins                  | Binyokolaka loposo.                                                                                                                                                                                                                                                                       | Ba gants.                                                                                                                           |
-| Spath fluor, cryolite, lépidolite                         | Ebimisaka bagaze ya fluor na botumbi; spath fluor enyokolaka mpe loposo.                                                                                                                                                                                                                  | Bima milinga ya four libanda; ba gants.                                                                                             |
-| Talc                                                      | IARC 2A banda Yuli 2024; talc oyo ezwi amiante etangamaka lokola amiante, Groupe 1.                                                                                                                                                                                                       | Talc ya ba plaques (ya nsinga te), ezangi amiante; tala FDS na yango.                                                               |
+| Spath fluor, cryolite, lépidolite                         | Ebimisaka bagaze ya fluor na botumbi; spath fluor enyokolaka mpe loposo.                                                                                                                                                                                                                  | Bimisa milinga ya four libanda; ba gants.                                                                                           |
+| Talc                                                      | IARC 2A banda sanza ya nsambo 2024; talc oyo ezwi amiante etangamaka lokola amiante, Groupe 1.                                                                                                                                                                                            | Talc ya ba plaques (ya nsinga te), ezangi amiante; tala FDS na yango.                                                               |
 
 Borax, aside borique, soda ash mpe potasse enyangwaka na mai, yango wana totalelaka yango lokola oyo ekoki mpenza kokɔta na nzoto na nzela ya loposo ebeba to komɛlama uta na mabɔkɔ esukolami te.
 

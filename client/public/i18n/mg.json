@@ -208,9 +208,9 @@
     "cones": "Tabilao fandoroana kôna Orton sy SK ho an’ny lafaoro (022 miakatra): hafanana °C sy °F araka ny tahan’ny fanafanana, misy loharano.",
     "materials": "Akora ao amin’ny tahiry Glazecalc, manomboka feldspath sy tanimanga hatramin’ny fritte sy bôra, misy ôksida, UMF sy loza.",
     "materialInfo": "{name}: famakafakana ôksida, raikipohy UMF, fahaverezana amin’ny fandoroana ary loza ao amin’ny tahiry mahazatra an’ny Glazecalc.",
-    "materialInfoLong": "{name} ao amin’ny tahiry mahazatra an’ny Glazecalc ho an’ny akora émail: ny famakafakana ôksidany, ny anjara biriky amin’ny raikipohy UMF, ny fahaverezana amin’ny fandoroana ary ny loza.",
+    "materialInfoLong": "{name} ao amin’ny tahiry akora émail Glazecalc: famakafakana ôksida, anjara biriky amin’ny UMF, fahaverezana amin’ny fandoroana sy loza.",
     "famousGlazes": "Émail malaza maneran-tany: recette nentim-paharazana na famakafakana ara-tantara, raikipohy UMF ary akora amidy eo an-toerana.",
-    "famousGlaze": "Émail {name} ({native}): ny recette nentim-paharazana na famakafakana ara-tantara, fandoroana, raikipohy UMF sy loharano, ary kinova avy amin’ny akora amidy eo amin’ny faritra misy anao.",
+    "famousGlaze": "Émail {name} ({native}): recette nentim-paharazana na famakafakana ara-tantara, fandoroana, UMF sy loharano, ary kinova amin’ny akora eo amin’ny faritrao.",
     "imageAlt": "Ny mariky ny Glazecalc sy ny lohateniny, simian’ny émail maimaim-poana ho an’ny mpanefy tanimanga, eo anilan’ny sarin’ny andiana kôna voadoro."
   },
   "notices": {
