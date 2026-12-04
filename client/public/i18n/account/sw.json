@@ -469,7 +469,7 @@
         "saved": "Imehifadhiwa: malighafi zenye madini ya risasi (Pb) zinaweza kuwekwa na kupendekezwa."
       },
       "help": "Madini ya risasi (Pb) ni sumu yakivutwa au kumezwa na hujilimbikiza mwilini, na glaze yenye madini ya risasi inaweza kuyatoa kwenye chakula na kinywaji; hakuna hesabu inayoweza kusema kama kipande kilichochomwa kinafanya hivyo. Ikiwa imezimwa, vichocheo vilivyokwisha kuwa na madini ya risasi bado vinafunguka kama vilivyokuwa.",
-      "warning": "Tumia madini ya risasi (Pb) tu kama frit, kamwe si kama madini ya risasi mabichi (red lead, white lead au yellow lead) wala litharge. Yachanganye yakiwa mvua, kamwe usiyapulizie, vaa barakoa ya kupumua na safisha ukiwa mvua. Weka vyombo vilivyopakwa glaze yenye madini ya risasi (Pb) mbali na chakula na kinywaji isipokuwa kipande kilichochomwa kimefaulu kipimo cha maabara cha kuvuja kwa madini (leach test).",
+      "warning": "Tumia madini ya risasi (Pb) tu kama frit, kamwe si kama madini ya risasi mabichi (red lead, white lead au yellow lead) wala litharge. Yachanganye kwa maji (yakiwa na unyevu), kamwe usiyapulize, vaa barakoa ya kupumua (respirator) na usafishe kwa maji (kwa njia ya unyevu). Weka vyombo vilivyopakwa glaze yenye madini ya risasi (Pb) mbali na chakula na kinywaji isipokuwa kipande kilichochomwa kimefaulu kipimo cha maabara cha kuvuja kwa madini (leach test).",
       "turnOn": "Washa madini ya risasi (Pb)",
       "keepOff": "Yaache yamezimwa"
     },
@@ -533,7 +533,7 @@
   },
   "apps": {
     "title": "Programu zilizounganishwa",
-    "lead": "Wasaidizi, hati na programu zinazoweza kufikia rekodi zako. Ona kila moja ilifanya nini, rudisha ilichohamishia Tupioni, na iache wakati wowote unapotaka.",
+    "lead": "Wasaidizi, skripti na programu zinazoweza kufikia rekodi zako. Ona kila moja ilifanya nini, rudisha ilichohamishia Tupioni, na uisitishe wakati wowote unapotaka.",
     "listHeading": "Programu zako zilizounganishwa na tokeni za ufikiaji",
     "listLabel": "Programu zilizounganishwa na tokeni za ufikiaji",
     "makeToken": "Tengeneza tokeni ya ufikiaji",

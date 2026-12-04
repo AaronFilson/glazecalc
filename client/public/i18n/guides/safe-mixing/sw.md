@@ -116,7 +116,7 @@ Vumbi linalotua kwenye sakafu, meza za kazi na nguo hurudi hewani kila linapogus
 ### Safisha kwa maji
 
 - **Piga deki na futa kwa maji.** Chuo Kikuu cha Utah kinapendekeza kupiga deki sakafu na sehemu za kazi kwa maji kila siku, na HSE inataka mahali pa kazi paoshwe mwisho wa kila siku. Nyumbani, tunapendekeza ufute na upige deki baada ya kila kipindi cha kuchanganya.
-- **Kamwe usifagie kwa ukavu, usipige brashi kwa ukavu wala usitumie hewa iliyobanwa.** OSHA inakataza haya pale yanapoongeza kiasi cha kuvuta, na HSE inasema kamwe usipangue au kupuliza vumbi kutoka kwenye ngozi au nguo.
+- **Kamwe usifagie kwa ukavu, usipige brashi kwa ukavu wala usitumie hewa iliyobanwa.** OSHA inakataza haya pale yanapoongeza kiasi cha kuathiriwa, na HSE inasema kamwe usipanguse au kupuliza vumbi kutoka kwenye ngozi au nguo.
 - **Tumia tu kisafishaji cha kufyonza vumbi kilichotengenezwa kwa ajili ya vumbi laini hatari:** **HEPA** nchini Marekani (kichujio kinachonasa angalau 99.97% ya chembe zenye upana wa 0.3 µm), au angalau **dust Class M** nchini Uingereza na EU. Kwingineko, tafuta kiwango kinacholingana. Visafishaji vya kawaida vya karakana na vya nyumbani havijapimwa hivi, na sisi tusingevitumia, kwa kuwa vumbi laini linaweza kupita na kutoka kupitia tundu la kutolea hewa. Vaa barakoa yako ya kupumua unapokimwaga.
 
 ### Nguo, chakula na mikono
@@ -216,7 +216,7 @@ Boraksi, asidi ya boriki, soda ash na potash huyeyuka katika maji, kwa hiyo tuna
 
 ### Ngozi
 
-- **Vaa glavu** kwa glaze iliyo majimaji au kavu; Utah inasema “lazima zivaliwe”. HSE inataja nitrile kwa kunyunyizia. Hakuna chanzo kilicholinganisha malighafi za glavu, kwa hiyo tunapendekeza nitrile kwa kazi zote za glaze.
+- **Vaa glavu** kwa glaze iliyo majimaji au kavu; Utah inasema “lazima zivaliwe”. HSE inataja nitrile kwa kunyunyizia. Hakuna chanzo kilicholinganisha nyenzo za glavu, kwa hiyo tunapendekeza nitrile kwa kazi zote za glaze.
 - **Krimu za kinga si glavu.** HSE: “'Krimu za kinga' si 'glavu za majimaji'”.
 - Vumbi la silika na kazi ya majimaji vyote husababisha **ugonjwa wa ngozi wa mguso** (ngozi nyekundu, yenye maumivu, iliyopasuka), na ngozi iliyopasuka huingiza malighafi. Nawa kwa maji ya uvuguvugu na sabuni laini, na tumia krimu ya baada ya kazi.
 - **Funika vidonda.** Misombo ya bariamu, kwa mfano, haidhaniwi kupita kwenye ngozi isiyo na jeraha, lakini inaweza kupita kwenye ngozi iliyochubuka.
@@ -231,7 +231,7 @@ Boraksi, asidi ya boriki, soda ash na potash huyeyuka katika maji, kwa hiyo tuna
 **Karatasi ya data ya usalama** (SDS; za zamani zinasema MSDS) ni hati ya msambazaji kuhusu viambato, hatari na ushughulikiaji wa bidhaa. Kila malighafi na kila glaze ya kibiashara inapaswa kuwa nayo; tafuta kwenye ukurasa wa bidhaa au muulize msambazaji. Ina sehemu 16, na mbili ni muhimu zaidi:
 
 - **Sehemu ya 2, Utambuzi wa hatari:** uainishaji, **neno la ishara** kama “Hatari”, **picha za tahadhari** (alama ndogo za onyo) na kauli za hatari.
-- **Sehemu ya 8, Udhibiti wa kuvuta na kinga binafsi:** viwango vya juu vya kuvuta, **udhibiti wa kihandisi** unaohitajika (upitishaji hewa na kivuta hewa) na vifaa vya kinga vya kuvaa.
+- **Sehemu ya 8, Udhibiti wa kuathiriwa na kinga binafsi:** viwango vya juu vya kuathiriwa, **udhibiti wa kihandisi** unaohitajika (upitishaji hewa na kivuta hewa) na vifaa vya kinga vya kuvaa.
 
 Picha za tahadhari na kauli za hatari zinatoka kwa **GHS** (Globally Harmonized System), mfumo wa kimataifa wa kuweka lebo kwenye kemikali. Boraksi, kwa mfano, ina picha ya tahadhari ya hatari kwa afya GHS08, neno la ishara “Hatari” na kauli ya hatari H360FD, “inaweza kuharibu uwezo wa kuzaa; inaweza kumdhuru mtoto aliye tumboni”. Kwa kadiri tunavyojua, SDS nchini Uingereza, EU, Australia na New Zealand zinatumia sehemu 16 zilezile.
 
