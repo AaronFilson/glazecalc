@@ -34,7 +34,9 @@
     "makingGuide": "Blanda en glasyr",
     "sourcesHeading": "Källor",
     "link": "Öppna",
-    "opened": "läst {date}"
+    "opened": "läst {date}",
+    "homeSafety": "Förgifta inte familjen",
+    "relatedHeading": "Besläktade berömda glasyrer"
   },
   "local": {
     "heading": "Med lokala råvaror",

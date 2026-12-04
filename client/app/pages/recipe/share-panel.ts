@@ -1,5 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Component, OnInit, inject, input, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { firstValueFrom } from 'rxjs';
@@ -27,12 +28,15 @@ export const shareAddress = (secret: string, origin = globalThis.location?.origi
  */
 @Component({
   selector: 'gc-share-panel',
-  imports: [DatePipe, TranslocoDirective],
+  imports: [DatePipe, RouterLink, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <section class="share-panel" [attr.aria-labelledby]="'share-heading-' + recipeId()">
       <h3 class="h6" [id]="'share-heading-' + recipeId()" tabindex="-1">{{ t('recipe.share.heading') }}</h3>
       @if (trial()) {
         <p>{{ t('recipe.share.trial') }}</p>
+        <p>
+          <a class="btn btn-primary btn-sm" routerLink="/signup">{{ t('nav.createAccount') }}</a>
+        </p>
       } @else if (status(); as status) {
         <p>{{ t('recipe.share.what') }}</p>
         @if (address(); as address) {

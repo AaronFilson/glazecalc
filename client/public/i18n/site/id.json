@@ -40,7 +40,15 @@
     "umfGroups": "Pelebur membuat glasir meleleh, alumina mengentalkan lelehan, dan silika membentuk kaca. Membandingkan ketiga kelompok itu menjelaskan mengapa satu glasir mengilap dan yang lain doff, atau mengapa satu mengalir sementara yang lain tetap di tempat, dan menunjukkan cara mengganti bahan yang tidak lagi dijual.",
     "readAdvice": "Baca saran glasir lainnya",
     "closingHeading": "Siap kapan pun Anda siap.",
-    "closingText": "Coba kalkulator sekarang, lalu buat akun untuk menyimpan apa yang Anda buat."
+    "closingText": "Coba kalkulator sekarang, lalu buat akun untuk menyimpan apa yang Anda buat.",
+    "presetLeach": "Glasir Leach 4321",
+    "presetLeachTitle": "Seladon Leach 4321",
+    "presetCone6": "Glasir bening kerucut 6",
+    "presetCone6Title": "Glasir bening kerucut 6",
+    "presetCone6Caption": "Glasir stoneware bening kerucut 6 berpelebur boron, dalam bagian berat.",
+    "partsOf": "Bagian dari {name}",
+    "pasteRecipe": "Tempel resep",
+    "resetExample": "Setel ulang jumlah"
   },
   "about": {
     "title": "Tentang Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Tulis sarannya.",
     "fetchFailed": "Terjadi kesalahan saat mengambil informasi saran.",
     "saved": "Berhasil menambahkan ke catatan saran.",
-    "saveFailed": "Terjadi kesalahan saat mengirim informasi saran."
+    "saveFailed": "Terjadi kesalahan saat mengirim informasi saran.",
+    "filterLabel": "Filter saran",
+    "defectsLink": "Melihat retak halus, menggumpal, lubang jarum atau mengelupas? Lihat <basics>cacat glasir di Mengglasir dari prinsip dasar</basics> dan <making>pengujian di Cara membuat glasir</making>."
   },
   "assistants": {
     "title": "Pakai Glazecalc dari asisten AI Anda",

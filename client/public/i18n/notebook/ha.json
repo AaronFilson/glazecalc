@@ -56,6 +56,14 @@
       "account": {
         "title": "Asusu da saituna",
         "text": "Saituna, kalmar sirrinku, shiga mai matakai biyu, da sauke duk abin da kuke ajiyewa a nan."
+      },
+      "solve": {
+        "title": "Nemo girke-girke don manufa",
+        "text": "Rubuta unity formula ko analysis na oxide kuma ku gina girke-girke daga kayan da kuke da su."
+      },
+      "assistants": {
+        "title": "Mataimakan AI",
+        "text": "Haɗa Claude, Copilot, Cursor ko Gemini ta MCP don duba sinadarai ko karanta littafin aikinku."
       }
     },
     "newHere": "Sabo ga unity formula? <advice>Shafin shawarwari</advice> yana bayyana tushen abubuwa, kuma <about>shafin game da mu</about> yana faɗin yadda Glazecalc ke aiki."

@@ -56,6 +56,14 @@
       "account": {
         "title": "Kont ak paramèt",
         "text": "Paramèt, modpas ou, koneksyon an de etap, ak yon telechajman tout sa ou kenbe isit la."
+      },
+      "solve": {
+        "title": "Rezoud pou yon sib",
+        "text": "Tape yon fòmil inite oswa analiz oksid epi bati yon resèt soti nan materyèl ou genyen yo."
+      },
+      "assistants": {
+        "title": "Asistan IA",
+        "text": "Konekte Claude, Copilot, Cursor oswa Gemini atravè MCP pou verifye chimi oswa li kaye ou."
       }
     },
     "newHere": "Nouvo nan fòmil inite? <advice>Paj konsèy la</advice> eksplike baz yo, epi <about>paj sou Glazecalc la</about> di kijan Glazecalc travay."

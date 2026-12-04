@@ -6,7 +6,9 @@
     "lead": "Glazecalc’ın standart kütüphanesindeki {count} hammadde: feldspatlardan ve killerden fritlere ve bor kaynaklarına kadar, her birinin oksit analizi ve tehlikeleriyle.",
     "intro": "Glazecalc’taki her reçete bu hammaddeleri kullanabilir. Her sayfa, Glazecalc’ın dayandığı oksit analizini ve Seger formülüne katkıyı, kütüphanenin kaydettiği şekliyle tehlikeleri ve rakamların nereden geldiğini verir.",
     "careAbout": "Herhangi bir sır hammaddesini kullanmadan önce <mixing>Güvenli karıştırma ve havalandırma</mixing> ve <home>Ailenizi zehirlemeyin</home> rehberlerini okuyun.",
-    "own": "Hesabınıza kaydedilen kendi hammaddeleriniz <own>Hammaddelerim</own> sayfasındadır. Piramit sıcaklıkları <cones>piramit tablosunda</cones> listelenir."
+    "own": "Hesabınıza kaydedilen kendi hammaddeleriniz <own>Hammaddelerim</own> sayfasındadır. Piramit sıcaklıkları <cones>piramit tablosunda</cones> listelenir.",
+    "filterLabel": "Hammaddeleri filtrele",
+    "filterPlaceholder": "Ad, eş anlamlı ad veya formül"
   },
   "material": {
     "lead": "Glazecalc’ın kütüphanesindeki bir standart hammadde: oksit analizi, Seger formülüne katkısı ve tehlikeleri.",
@@ -47,7 +49,8 @@
     "useHeading": "Reçetede kullanın",
     "use": "Bir sırın Seger formülünü nasıl etkilediğini görmek için {name} adlı hammaddeyi Glazecalc hesaplayıcısındaki bir reçeteye ekleyin.",
     "useLink": "Reçete hesaplayıcısını aç",
-    "allLink": "Tüm standart hammaddeler"
+    "allLink": "Tüm standart hammaddeler",
+    "usedInFamous": "Ünlü sırlarda kullanılır"
   },
   "cones": {
     "crumb": "Piramit tablosu",

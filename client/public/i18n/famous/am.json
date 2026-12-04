@@ -34,7 +34,9 @@
     "makingGuide": "ግላዝ ማዘጋጀት",
     "sourcesHeading": "ምንጮች",
     "link": "ክፈት",
-    "opened": "የተነበበው {date}"
+    "opened": "የተነበበው {date}",
+    "homeSafety": "ቤተሰብዎን አይመርዙ",
+    "relatedHeading": "ተዛማጅ ታዋቂ ግላዞች"
   },
   "local": {
     "heading": "በአካባቢዎ ጥሬ ዕቃዎች",

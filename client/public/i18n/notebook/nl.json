@@ -56,6 +56,14 @@
       "account": {
         "title": "Account en instellingen",
         "text": "Instellingen, uw wachtwoord, inloggen in twee stappen en een download van alles wat u hier bewaart."
+      },
+      "solve": {
+        "title": "Oplossen voor een doel",
+        "text": "Voer een Segerformule of oxideanalyse in en stel een recept samen uit de grondstoffen die u hebt."
+      },
+      "assistants": {
+        "title": "AI-assistenten",
+        "text": "Verbind Claude, Copilot, Cursor of Gemini via MCP om de chemie te controleren of uw logboek te lezen."
       }
     },
     "newHere": "Is de Segerformule nieuw voor u? De <advice>adviespagina</advice> legt de basis uit, en de <about>pagina Over</about> vertelt hoe Glazecalc werkt."

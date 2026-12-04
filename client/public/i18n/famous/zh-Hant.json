@@ -34,7 +34,9 @@
     "makingGuide": "如何調配釉藥",
     "sourcesHeading": "資料來源",
     "link": "開啟",
-    "opened": "{date}閱讀"
+    "opened": "{date}閱讀",
+    "homeSafety": "別讓家人中毒",
+    "relatedHeading": "相關名釉"
   },
   "local": {
     "heading": "用您當地的原料",

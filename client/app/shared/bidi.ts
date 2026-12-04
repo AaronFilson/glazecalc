@@ -36,7 +36,7 @@ const NUMBER = String.raw`[-\u2212]?\p{Nd}+(?:[.,\u066b\u066c\u00a0\u202f]\p{Nd}
 const CONE = String.raw`\p{Nd}+(?:[.,\u066b]\p{Nd}+)*[a-z]?`;
 const WITH_UNIT = new RegExp(
   String.raw`(?<![\p{L}\p{Nd}\u2066])${NUMBER}(?:\s?[–-]\s?${NUMBER})?[\u00a0 ]?(?:°[CF]|°Bé|kg|g|lb|oz|ml|mm|cm|L)(?!\p{L})` +
-    String.raw`|(?<![\p{L}\u2066])(?:SK|SG)[\u00a0 ]?${CONE}(?:[–-]${CONE})?` +
+    String.raw`|(?<![\p{L}\u2066])(?:SK|SG)[\u00a0 ]+${CONE}(?:[–-]${CONE})?` +
     String.raw`|(?<![\p{L}\p{Nd}\u2066])(?<!\p{Nd}[\u00a0 ])°(?:[CF]|Bé)(?!\p{L})`,
   'gu'
 );

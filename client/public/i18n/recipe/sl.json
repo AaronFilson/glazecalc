@@ -188,7 +188,8 @@
     "blendName": "Ustvari testno serijo iz recepta {title}",
     "share": "Deli",
     "shareName": "Deli {title}",
-    "showWorking": "Pokaži postopek"
+    "showWorking": "Pokaži postopek",
+    "quickStart": "Preizkusite primer:"
   },
   "analysis": {
     "oldCopy": "Surovino {name} je shranila starejša različica aplikacije Glazecalc, brez izgube pri žarenju (LOI), zato ni upoštevana. Znova jo dodajte v recept, da bo upoštevana.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Privzeto izklopljeno, zato seznam, ki ga komu date, ne kaže cen. Uporabi cene, shranjene z vašim računom.",
     "cost": "Cena mešanice {cost}: {perUnit} na {unit, select, lb {funt} other {kilogram}} suhe glazure, vključno z barvili in dodatki.",
     "costPartial": "Surovine s ceno stanejo {cost}. Ni cene za {list}.",
-    "worked": "Postopek: kako Segerjeva formula izhaja iz količin, korak za korakom, kot delovni list"
+    "worked": "Postopek: kako Segerjeva formula izhaja iz količin, korak za korakom, kot delovni list",
+    "showQr": "Natisni kodo QR za odpiranje tega recepta",
+    "qrAlt": "Koda QR za odpiranje recepta {title}",
+    "copyMarkdown": "Kopiraj kot Markdown",
+    "markdownCopied": "Kopirano kot Markdown."
   },
   "cost": {
     "heading": "Cena",
@@ -629,7 +634,8 @@
     "loi": "Izguba pri žarenju",
     "expansion": "Toplotno raztezanje, izračunano",
     "expansionValue": "{value} ×10⁻⁶ na °C",
-    "expansionNote": "Raztezanje je ocena za primerjavo glazur, ne izmerjena vrednost: masni odstotek vsakega žganega oksida, pomnožen z njegovim koeficientom, z Digitalfirovimi koeficienti (ki jih uporablja tudi Glazy, po West in Gerrow). Smer, v katero se premakne od ene glazure do druge, je zanesljivejša kot to, za koliko."
+    "expansionNote": "Raztezanje je ocena za primerjavo glazur, ne izmerjena vrednost: masni odstotek vsakega žganega oksida, pomnožen z njegovim koeficientom, z Digitalfirovimi koeficienti (ki jih uporablja tudi Glazy, po West in Gerrow). Smer, v katero se premakne od ene glazure do druge, je zanesljivejša kot to, za koliko.",
+    "checksHeading": "Na kaj paziti"
   },
   "limits": {
     "heading": "Meje",
@@ -995,7 +1001,10 @@
     "failed": "Recepta zdaj ni bilo mogoče odpreti. Poskusite znova.",
     "retry": "Poskusi znova",
     "about": "Glazecalc je brezplačen kalkulator glazur za keramike.",
-    "aboutLink": "O Glazecalc"
+    "aboutLink": "O Glazecalc",
+    "saveCopy": "Shrani kopijo med moje recepte",
+    "savedCopy": "Shranjeno med vaše recepte.",
+    "batchPlaceholder": "npr. 1000"
   },
   "firing": {
     "heading": "Žganje",

@@ -219,7 +219,10 @@ const queryOf = (req: Request): string => (req.url.includes('?') ? req.url.slice
 app.use((req, res, next) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') return next();
   const english = /^\/en(\/.*)?$/i.exec(req.path);
-  if (english) return res.redirect(301, '/' + (english[1] ?? '').replace(/^[/\\]+/, '') + queryOf(req));
+  if (english) {
+    const target = '/' + (english[1] ?? '').replace(/^[/\\]+/, '');
+    return res.redirect(301, (withoutSlash(target) ?? target) + queryOf(req));
+  }
   // index.html is the home page under another name, which express.static
   // would send as it is (no canonical address, no nonce): send it home.
   if (req.path === '/index.html') return res.redirect(301, '/' + queryOf(req));
@@ -229,7 +232,14 @@ app.use((req, res, next) => {
     return res.redirect(301, req.path + '/' + queryOf(req));
   }
   const written = languages.canonicalLanguagePath(req.path);
-  if (written) return res.redirect(301, written + queryOf(req));
+  if (written) {
+    const writtenCode = languages.languageOfPath(written);
+    const singleHop =
+      writtenCode !== 'en' && written === languages.languagePrefix(writtenCode)
+        ? written + '/'
+        : (withoutSlash(written) ?? written);
+    return res.redirect(301, singleHop + queryOf(req));
+  }
   // A renamed standard material's old page, in any language, goes to its page now (lib/material-slug.js),
   // with a slash at the end or without.
   const prefix = languages.languagePrefix(code);
@@ -366,7 +376,11 @@ app.use(async (req, res, next) => {
     }
   }
   const code = languages.languageOfPath(req.path);
-  const text = await pageText(code);
+  const [rawText, enText] = await Promise.all([
+    pageText(code),
+    code === 'en' ? Promise.resolve(undefined) : pageText('en')
+  ]);
+  const text: PageText = enText?.imageAlt ? { ...rawText, englishImageAlt: enText.imageAlt } : rawText;
   // A new nonce for each reply, given to Angular (ngCspNonce) for its styles.
   const nonce = crypto.randomBytes(16).toString('base64');
   // Content-Language is for search engines that read no hreflang (Baidu) and for Bing.

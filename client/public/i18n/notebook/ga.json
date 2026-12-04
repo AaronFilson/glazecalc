@@ -56,6 +56,14 @@
       "account": {
         "title": "Cuntas agus socruithe",
         "text": "Socruithe, do phasfhocal, síniú isteach dhá chéim, agus íoslódáil de gach rud a choinníonn tú anseo."
+      },
+      "solve": {
+        "title": "Sprioc a réiteach",
+        "text": "Clóscríobh foirmle Seger nó anailís ocsaíde agus tóg oideas as na hábhair atá agat."
+      },
+      "assistants": {
+        "title": "Cúntóirí AI",
+        "text": "Ceangail Claude, Copilot, Cursor nó Gemini trí MCP chun an cheimic a sheiceáil nó do leabhar nótaí a léamh."
       }
     },
     "newHere": "An bhfuil foirmlí Seger nua duit? Míníonn <advice>leathanach na comhairle</advice> na bunrudaí, agus insíonn an <about>leathanach faoin aip</about> conas a oibríonn Glazecalc."

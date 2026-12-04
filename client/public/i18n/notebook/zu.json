@@ -56,6 +56,14 @@
       "account": {
         "title": "I-akhawunti nezilungiselelo",
         "text": "Izilungiselelo, iphasiwedi yakho, ukungena ngezinyathelo ezimbili, nokulanda konke okugcina lapha."
+      },
+      "solve": {
+        "title": "Xazulula uye kokuhlosiwe",
+        "text": "Thayipha i-unity formula noma ukuhlaziywa kwama-oxide bese wakha iresiphi ngokokwakha onakho."
+      },
+      "assistants": {
+        "title": "Abasizi be-AI",
+        "text": "Xhuma u-Claude, i-Copilot, i-Cursor noma i-Gemini nge-MCP ukuze uhlole ikhemistri noma ufunde incwadi yakho."
       }
     },
     "newHere": "Usemusha kuma-unity formula? <advice>Ikhasi leseluleko</advice> lichaza izisekelo, futhi <about>ikhasi elimayelana nathi</about> lisho ukuthi i-Glazecalc isebenza kanjani."

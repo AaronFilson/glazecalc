@@ -6,7 +6,9 @@
     "lead": "Glazecalc standart kitabxanasındakı {count} xammal — çöl şpatları və gillərdən frittalara və bor mənbələrinə qədər, hər biri oksid analizi və təhlükələri ilə.",
     "intro": "Glazecalc-dakı hər bir resept bu xammallardan istifadə edə bilər. Hər səhifədə Glazecalc-ın əsaslandığı oksid analizi və vahid töhfəsi, kitabxanada qeyd olunan təhlükələr və rəqəmlərin haradan gəldiyi göstərilir.",
     "careAbout": "Hər hansı şir xammalı ilə işləməzdən əvvəl <mixing>Təhlükəsiz qarışdırma və ventilyasiya</mixing> və <home>Ailənizi zəhərləməyin</home> bələdçilərini oxuyun.",
-    "own": "Hesabınızda saxlanılan öz xammallarınız <own>Xammallar səhifəsindədir</own>. <cones>Konus cədvəli</cones> konus temperaturlarını sadalayır."
+    "own": "Hesabınızda saxlanılan öz xammallarınız <own>Xammallar səhifəsindədir</own>. <cones>Konus cədvəli</cones> konus temperaturlarını sadalayır.",
+    "filterLabel": "Xammalları süzgəcdən keçir",
+    "filterPlaceholder": "Ad, sinonim və ya formul"
   },
   "material": {
     "lead": "Glazecalc kitabxanasındakı standart xammal: onun oksid analizi, vahid töhfəsi və təhlükələri.",
@@ -47,7 +49,8 @@
     "useHeading": "Reseptdə istifadə edin",
     "use": "Şirin vahid formuluna necə təsir etdiyini görmək üçün Glazecalc kalkulyatorunda reseptə {name} əlavə edin.",
     "useLink": "Resept kalkulyatorunu açın",
-    "allLink": "Bütün standart xammallar"
+    "allLink": "Bütün standart xammallar",
+    "usedInFamous": "Məşhur şirlərdə istifadə olunur"
   },
   "cones": {
     "crumb": "Konus cədvəli",

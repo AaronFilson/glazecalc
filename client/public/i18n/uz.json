@@ -60,7 +60,8 @@
     "accountTitle": "Hisobingiz va sozlamalar",
     "trash": "Savat",
     "signOut": "Chiqish",
-    "createAccount": "Bepul hisob ochish"
+    "createAccount": "Bepul hisob ochish",
+    "tryCalculator": "Kalkulyatorni sinab koʻrish"
   },
   "trial": {
     "label": "Sizning sinov rejangiz",
@@ -73,7 +74,9 @@
     "discardFailed": "Sinov rejimini bekor qilib boʻlmadi. Qaytadan urinib koʻring."
   },
   "signedOut": {
-    "recipeLost": "\"{title}\" retseptiga kiritilgan oʻzgarishlar saqlanishidan oldin hisobdan chiqib ketdingiz, shuning uchun ular yoʻqoldi."
+    "recipeLost": "\"{title}\" retseptiga kiritilgan oʻzgarishlar saqlanishidan oldin hisobdan chiqib ketdingiz, shuning uchun ular yoʻqoldi.",
+    "recipeWaiting": "\"{title}\" saqlanishidan oldin seansingiz tugadi. Uni tiklash uchun bu yerda qayta kiring.",
+    "recipeRestored": "\"{title}\" retseptidagi saqlanmagan oʻzgarishlaringiz tiklandi."
   },
   "footer": {
     "site": "Sayt",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Qoʻldagi materiallaringizni yuklab boʻlmadi. Qaytadan urinib koʻring.",
-    "saveFailed": "Qoʻldagi materiallaringizni saqlab boʻlmadi. Qaytadan urinib koʻring."
+    "saveFailed": "Qoʻldagi materiallaringizni saqlab boʻlmadi. Qaytadan urinib koʻring.",
+    "onHand": "Qoʻlda bor",
+    "manageOnHand": "Qoʻldagi materiallarni belgilash",
+    "savePool": "Qoʻldagi materiallarim sifatida saqlash",
+    "saved": "Qoʻldagi materiallaringizga saqlandi."
   },
   "notice": {
     "label": "Bu tarjima haqida",
@@ -416,5 +423,8 @@
     "glassFormers": "Shisha hosil qiluvchilar - RO₂",
     "wildcards": "Boshqa oksidlar",
     "ratio": "Kremnezem va glinozem nisbati: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Kalkulyatorda ochish va sozlash"
   }
 }

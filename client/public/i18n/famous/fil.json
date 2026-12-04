@@ -34,7 +34,9 @@
     "makingGuide": "Paano gumawa ng glaze",
     "sourcesHeading": "Mga sanggunian",
     "link": "Buksan",
-    "opened": "nabasa noong {date}"
+    "opened": "nabasa noong {date}",
+    "homeSafety": "Huwag lasunin ang pamilya",
+    "relatedHeading": "Mga kaugnay na kilalang glaze"
   },
   "local": {
     "heading": "Gamit ang sariling lokal na materials",

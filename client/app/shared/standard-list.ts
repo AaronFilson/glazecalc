@@ -4,7 +4,10 @@ import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { PAGE_LANGUAGE } from '../i18n/language';
 import { RichText } from '../i18n/rich-text';
 import { formatFormula } from '../../../lib/chemistry';
+import { AuthService } from '../core/auth.service';
 import { Additive, Material } from '../core/models';
+import { ShelfService } from '../core/shelf.service';
+import { libraryKey } from '../pages/recipe/recipe-library';
 import {
   CATEGORY_LABELS,
   REGIONS,
@@ -82,7 +85,22 @@ const FIRST_SHOWN = 25;
       <p class="standard-count" role="status" [id]="id + '-count'">
         {{ t('standard.showing', { shown: listed().length, total: records().length, noun: noun() }) }}
       </p>
+      @if (noun() === 'materials' && auth.shownSession()) {
+        <div>
+          <button
+            type="button"
+            class="btn btn-light border btn-sm"
+            [attr.aria-pressed]="managingShelf()"
+            (click)="toggleManageShelf()"
+          >
+            {{ t('shelf.manageOnHand') }}
+          </button>
+        </div>
+      }
     </div>
+    @if (managingShelf() && shelf.problem()) {
+      <p class="text-danger small" role="alert">{{ shelf.problem() }}</p>
+    }
     <!-- The table scrolls on its own on a narrow screen, so the page does not. -->
     <div class="standard-table-scroll" tabindex="0" role="region" [attr.aria-labelledby]="id + '-count'">
       <table class="table table-bordered standard-table">
@@ -101,6 +119,22 @@ const FIRST_SHOWN = 25;
                 <bdi>{{ record.name }}</bdi>&ngsp;
                 @if (statusText(record); as status) {
                   <span class="status-badge">{{ status }}</span>
+                }
+                @if (managingShelf() && shelf.keys() !== null) {
+                  <button
+                    type="button"
+                    class="btn btn-sm standard-shelf-btn"
+                    [class.btn-success]="onShelf(record)"
+                    [class.btn-light]="!onShelf(record)"
+                    [class.border]="!onShelf(record)"
+                    [attr.aria-pressed]="onShelf(record)"
+                    (click)="toggleOnShelf(record)"
+                  >
+                    {{ t('shelf.onHand')
+                    }}<span class="visually-hidden"
+                      >: <bdi>{{ record.name }}</bdi></span
+                    >
+                  </button>
                 }
                 <!-- What it is, its formula, what is like it and where the figures come from: on demand. -->
                 <details class="standard-detail">
@@ -218,10 +252,16 @@ const FIRST_SHOWN = 25;
     .standard-all {
       margin-top: 0.5rem;
     }
+    .standard-shelf-btn {
+      margin-inline-start: 0.25rem;
+    }
   `
 })
 export class StandardList {
   private readonly byName = byNameIn(inject(PAGE_LANGUAGE));
+  protected readonly auth = inject(AuthService);
+  protected readonly shelf = inject(ShelfService);
+  protected readonly managingShelf = signal(false);
   readonly records = input.required<Array<Material | Additive>>();
   /** What the list holds: 'materials' or 'additives'. */
   readonly noun = input.required<string>();
@@ -275,4 +315,27 @@ export class StandardList {
   }
 
   protected readonly tryAgain = (): void => this.retry.emit();
+
+  protected async toggleManageShelf(): Promise<void> {
+    const next = !this.managingShelf();
+    this.managingShelf.set(next);
+    if (next && this.shelf.keys() === null) {
+      await this.shelf.load();
+    }
+  }
+
+  protected onShelf(record: Material | Additive): boolean {
+    const keys = this.shelf.keys() ?? [];
+    return keys.includes(libraryKey(record)) || keys.includes('name:' + record.name);
+  }
+
+  protected async toggleOnShelf(record: Material | Additive): Promise<void> {
+    const current = this.shelf.keys();
+    if (current === null) return;
+    const key = libraryKey(record);
+    const altKey = 'name:' + record.name;
+    const present = current.includes(key) || current.includes(altKey);
+    const next = present ? current.filter((k) => k !== key && k !== altKey) : [...current, key];
+    await this.shelf.save(next);
+  }
 }

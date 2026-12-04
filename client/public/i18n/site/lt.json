@@ -40,7 +40,15 @@
     "umfGroups": "Dėl fliusų glazūra lydosi, aliuminio oksidas padaro lydalą klampesnį, o silicio dioksidas sudaro stiklą. Šių trijų grupių palyginimas paaiškina, kodėl viena glazūra blizgi, o kita matinė, arba kodėl viena nubėga, o kita lieka vietoje, ir parodo, kaip pakeisti nebeparduodamą žaliavą.",
     "readAdvice": "Skaityti daugiau patarimų apie glazūras",
     "closingHeading": "Pradėkite, kada tik norite.",
-    "closingText": "Išbandykite skaičiuoklę dabar, o paskui sukurkite paskyrą ir pasilikite tai, ką sukūrėte."
+    "closingText": "Išbandykite skaičiuoklę dabar, o paskui sukurkite paskyrą ir pasilikite tai, ką sukūrėte.",
+    "presetLeach": "Leach 4321 (seladonas)",
+    "presetLeachTitle": "Seladonas Leach 4321",
+    "presetCone6": "Skaidri piroskopui 6",
+    "presetCone6Title": "Skaidri piroskopui 6",
+    "presetCone6Caption": "Su boro fliusu lydoma skaidri akmens masės glazūra piroskopui 6, masės dalimis.",
+    "partsOf": "Žaliavos {name} dalys",
+    "pasteRecipe": "Įklijuoti receptą",
+    "resetExample": "Atkurti kiekius"
   },
   "about": {
     "title": "Apie programą Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Parašykite patarimą.",
     "fetchFailed": "Gaunant patarimus įvyko klaida.",
     "saved": "Sėkmingai pridėta prie patarimų.",
-    "saveFailed": "Siunčiant patarimą įvyko klaida."
+    "saveFailed": "Siunčiant patarimą įvyko klaida.",
+    "filterLabel": "Filtruoti patarimus",
+    "defectsLink": "Pastebite trūkinėjimą, glazūros susitraukimą, adatines skylutes ar atšokimą? Žr. <basics>glazūros defektus gide „Glazūravimas nuo pagrindų“</basics> ir <making>bandymus gide „Kaip pasigaminti glazūrą“</making>."
   },
   "assistants": {
     "title": "Glazecalc naudojimas su dirbtinio intelekto asistentu",

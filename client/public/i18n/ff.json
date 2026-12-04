@@ -60,7 +60,8 @@
     "accountTitle": "Konte maa e teelte",
     "trash": "Corbeille",
     "signOut": "Yaltu",
-    "createAccount": "Waɗ konte ɗe ngalaa njoɓdi"
+    "createAccount": "Waɗ konte ɗe ngalaa njoɓdi",
+    "tryCalculator": "Ƴeewto kuutorɗo hiisa"
   },
   "trial": {
     "label": "Ƴeewndo maa",
@@ -73,7 +74,9 @@
     "discardFailed": "Waawaa woppude ƴeewndo ngoo. Tiiɗno eto kadi."
   },
   "signedOut": {
-    "recipeLost": "A yaltinaama ko adii nde baylite maa e \"{title}\" mooftetee, ko noon ɗe majjiri."
+    "recipeLost": "A yaltinaama ko adii nde baylite maa e \"{title}\" mooftetee, ko noon ɗe majjiri.",
+    "recipeWaiting": "Naatgol maa gasii ko adii nde \"{title}\" mooftetee. Naat kadi ɗoo ngam ruttinde ɗum.",
+    "recipeRestored": "Baylite maa ɗe mooftaaka e \"{title}\" nduttinaama."
   },
   "footer": {
     "site": "Lowre",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Kuutorɗe maa gonɗe e junngo mbaawaano ɓamteede. Tiiɗno eto kadi.",
-    "saveFailed": "Kuutorɗe maa gonɗe e junngo mbaawaano moofteede. Tiiɗno eto kadi."
+    "saveFailed": "Kuutorɗe maa gonɗe e junngo mbaawaano moofteede. Tiiɗno eto kadi.",
+    "onHand": "E junngo",
+    "manageOnHand": "Maantu kuutorɗe gonɗe e junngo",
+    "savePool": "Mooftu hono kuutorɗe am gonɗe e junngo",
+    "saved": "Mooftaama e kuutorɗe maa gonɗe e junngo."
   },
   "notice": {
     "label": "Baɗte ndee firo",
@@ -416,5 +423,8 @@
     "glassFormers": "Vitrifiants - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Rapport silice/alumine : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Uddit tee feewnu e kuutorɗo hiisa"
   }
 }

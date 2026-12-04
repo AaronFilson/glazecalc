@@ -60,7 +60,8 @@
     "accountTitle": "I ka kɔnti ni labɛncogow",
     "trash": "Ɲamanmara",
     "signOut": "I bɔ",
-    "createAccount": "Kɔnti fu dabɔ"
+    "createAccount": "Kɔnti fu dabɔ",
+    "tryCalculator": "Jatebɔlan kɔrɔbɔ"
   },
   "trial": {
     "label": "I ka kɔrɔbɔli",
@@ -73,7 +74,9 @@
     "discardFailed": "Ma se ka kɔrɔbɔli dabila. A lajɛ kokura."
   },
   "signedOut": {
-    "recipeLost": "I bɔra kɔnɔ sani i ka falenniw \"{title}\" kan ka mara, o la u tununna."
+    "recipeLost": "I bɔra kɔnɔ sani i ka falenniw \"{title}\" kan ka mara, o la u tununna.",
+    "recipeWaiting": "I ka sigi banna sani \"{title}\" ka mara. I don kokura yan walasa k’a kɔsegi.",
+    "recipeRestored": "I ka falenni marabaliw \"{title}\" kan kɔsegira."
   },
   "footer": {
     "site": "Siti",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Minɛnw minnu bɛ i bolo, olu ma se ka sɔrɔ. A lajɛ kokura.",
-    "saveFailed": "Minɛnw minnu bɛ i bolo, olu ma se ka mara. A lajɛ kokura."
+    "saveFailed": "Minɛnw minnu bɛ i bolo, olu ma se ka mara. A lajɛ kokura.",
+    "onHand": "Bolo la",
+    "manageOnHand": "Baarakɛminɛnw minnu bɛ bolo taamasiɲɛ",
+    "savePool": "A mara i n’a fɔ minɛnw minnu bɛ n bolo",
+    "saved": "A marala minɛnw na minnu bɛ i bolo."
   },
   "notice": {
     "label": "Nin bayɛlɛmali ko la",
@@ -416,5 +423,8 @@
     "glassFormers": "Glass Formerw - RO₂",
     "wildcards": "Wildcardw",
     "ratio": "Silica ni Alumina hakɛ suma : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "A dayɛlɛn ani k’a labɛn jatebɔlan kɔnɔ"
   }
 }

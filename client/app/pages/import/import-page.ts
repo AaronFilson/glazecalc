@@ -1,6 +1,6 @@
 import { Component, Injector, OnInit, afterNextRender, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { amountOf, isAmount, totalOf } from '../../../../lib/recipe/amounts';
@@ -19,14 +19,16 @@ import type { MatchHow, NameMatcher, PastedRecipe } from '../../../../lib/recipe
 import { ApiResourceFactory } from '../../core/api-resource.service';
 import { errorMessage } from '../../core/error-message';
 import { Additive, AdditiveUnit, Material, Recipe } from '../../core/models';
+import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { Busy } from '../../shared/busy';
 import { localDate } from '../../shared/dates';
 import { IsolatedPipe } from '../../shared/format-pipes';
-import { formatLocale, notANumber, parseNumber, typedDecimalMark, upTo } from '../../shared/format';
+import { fixed, formatLocale, notANumber, parseNumber, typedDecimalMark, upTo } from '../../shared/format';
 import { Notices, NoticesList } from '../../shared/notices';
 import { NumberInput } from '../../shared/number-input';
 import { PageHeader } from '../../shared/page-header';
 import { evaluate } from '../recipe/recipe-analysis';
+import { silicaAluminaRatio, unityColumns } from '../recipe/unity-formula';
 import { FiringBlock, firingFromLines, readFiring, readsDecimalComma } from '../../../../lib/cones/firing';
 import { LocaleService } from '../../core/locale.service';
 import { firingLine } from '../recipe/firing-text';
@@ -361,6 +363,9 @@ const HOW_NOTES: Partial<Record<MatchHow, string>> = {
                   · {{ t('recipe.import.additionCount', { count }) }}
                 }
               </p>
+              @if (draftUmfSummary(draft); as umf) {
+                <p class="small muted" translate="no">{{ umf }}</p>
+              }
             } @else {
               <p class="muted">{{ t('recipe.import.noLines') }}</p>
             }
@@ -384,6 +389,13 @@ const HOW_NOTES: Partial<Record<MatchHow, string>> = {
                   <li>{{ problem }}</li>
                 }
               </ul>
+            }
+            @if (canOpenDraft(draft)) {
+              <div class="import-actions">
+                <button type="button" class="btn btn-light border btn-sm" (click)="openInCalculator(draft)">
+                  {{ t('actions.openAndAdjust') }}
+                </button>
+              </div>
             }
           }
         </section>
@@ -530,6 +542,8 @@ const HOW_NOTES: Partial<Record<MatchHow, string>> = {
 })
 export class ImportPage implements OnInit {
   private readonly resources = inject(ApiResourceFactory);
+  private readonly router = inject(Router);
+  private readonly pendingRecipe = inject(PendingRecipeService);
   private readonly injector = inject(Injector);
   private readonly locale = inject(LocaleService);
   private readonly recipes = this.resources.for<Recipe>('recipe');
@@ -897,6 +911,34 @@ export class ImportPage implements OnInit {
   /** A firing read from the notes, in words. */
   protected firingText(block: FiringBlock): string {
     return firingLine(block, { cones: this.locale.cones(), temperature: this.locale.temperature() });
+  }
+
+  protected canOpenDraft(draft: Draft): boolean {
+    return (
+      !draft.lines.some((line) => line.choice === UNCHOSEN) &&
+      this.kept(draft).every((line) => !this.amountProblem(line)) &&
+      this.recipeOf(draft).materials.some((m) => amountOf(m.amount) > 0)
+    );
+  }
+
+  protected draftUmfSummary(draft: Draft): string {
+    if (!this.canOpenDraft(draft)) return '';
+    const recipe = this.recipeOf(draft);
+    const { analysis } = evaluate(recipe.materials, recipe.additives ?? []);
+    if (!analysis) return '';
+    const oxides = unityColumns(analysis.uList)
+      .flatMap((c) => c.oxides)
+      .map((o) => `${o.label} ${fixed(o.value, 2)}`)
+      .join(' · ');
+    const ratio = silicaAluminaRatio(analysis);
+    return ratio !== null ? `${oxides} · Si:Al ${fixed(ratio, 2)}` : oxides;
+  }
+
+  protected openInCalculator(draft: Draft): void {
+    const recipe = this.recipeOf(draft);
+    if (!recipe.title) recipe.title = translate('recipe.page.untitled');
+    this.pendingRecipe.put(recipe);
+    void this.router.navigateByUrl('/recipe');
   }
 
   private problemsOf(draft: Draft): string[] {

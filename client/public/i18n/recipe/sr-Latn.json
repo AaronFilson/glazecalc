@@ -188,7 +188,8 @@
     "blendName": "Napravi mešavinu od {title}",
     "share": "Podeli",
     "shareName": "Podeli {title}",
-    "showWorking": "Prikaži postupak proračuna"
+    "showWorking": "Prikaži postupak proračuna",
+    "quickStart": "Isprobajte primer:"
   },
   "analysis": {
     "oldCopy": "Sirovinu {name} je sačuvala starija verzija aplikacije Glazecalc, bez njenog gubitka žarenjem, pa je izostavljena. Dodajte je ponovo u recept da bi se računala.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Podrazumevano isključeno, tako da listić koji predate nekome ne prikazuje cene. Koristi cene koje čuvate uz svoj nalog.",
     "cost": "Cena smese {cost}: {perUnit} po {unit, select, lb {funti} other {kilogramu}} suve glazure, uključujući bojila i dodatke.",
     "costPartial": "Sirovine sa cenom koštaju {cost}. Nema cene za {list}.",
-    "worked": "Postupak proračuna: kako Segerova formula nastaje iz količina, korak po korak, kao radni list"
+    "worked": "Postupak proračuna: kako Segerova formula nastaje iz količina, korak po korak, kao radni list",
+    "showQr": "Štampaj QR kod za otvaranje ovog recepta",
+    "qrAlt": "QR kod za otvaranje recepta {title}",
+    "copyMarkdown": "Kopiraj kao Markdown",
+    "markdownCopied": "Kopirano kao Markdown."
   },
   "cost": {
     "heading": "Cena",
@@ -629,7 +634,8 @@
     "loi": "Gubitak žarenjem",
     "expansion": "Toplotno širenje, izračunato",
     "expansionValue": "{value} ×10⁻⁶ po °C",
-    "expansionNote": "Širenje je procena za poređenje glazura, a ne izmerena vrednost: maseni procenat svakog pečenog oksida pomnožen njegovim koeficijentom, sa Digitalfire koeficijentima (koje koristi i Glazy, prema West i Gerrow). Smer promene od jedne glazure ka drugoj je sigurniji od tačnog iznosa."
+    "expansionNote": "Širenje je procena za poređenje glazura, a ne izmerena vrednost: maseni procenat svakog pečenog oksida pomnožen njegovim koeficijentom, sa Digitalfire koeficijentima (koje koristi i Glazy, prema West i Gerrow). Smer promene od jedne glazure ka drugoj je sigurniji od tačnog iznosa.",
+    "checksHeading": "Na šta obratiti pažnju"
   },
   "limits": {
     "heading": "Granice",
@@ -995,7 +1001,10 @@
     "failed": "Recept trenutno nije mogao biti otvoren. Pokušajte ponovo.",
     "retry": "Pokušaj ponovo",
     "about": "Glazecalc je besplatan kalkulator glazure za keramičare.",
-    "aboutLink": "O aplikaciji Glazecalc"
+    "aboutLink": "O aplikaciji Glazecalc",
+    "saveCopy": "Sačuvaj kopiju u moje recepte",
+    "savedCopy": "Sačuvano u vaše recepte.",
+    "batchPlaceholder": "npr. 1000"
   },
   "firing": {
     "heading": "Pečenje",

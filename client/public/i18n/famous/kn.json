@@ -34,7 +34,9 @@
     "makingGuide": "ಗ್ಲೇಜ್ ಮಾಡುವುದು ಹೇಗೆ",
     "sourcesHeading": "ಮೂಲಗಳು",
     "link": "ತೆರೆಯಿರಿ",
-    "opened": "ಓದಿದ್ದು {date}"
+    "opened": "ಓದಿದ್ದು {date}",
+    "homeSafety": "ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ವಿಷ ಉಣಿಸಬೇಡಿ",
+    "relatedHeading": "ಸಂಬಂಧಿತ ಪ್ರಸಿದ್ಧ ಗ್ಲೇಜುಗಳು"
   },
   "local": {
     "heading": "ನಿಮ್ಮ ಸ್ಥಳೀಯ ಸಾಮಗ್ರಿಗಳಿಂದ",

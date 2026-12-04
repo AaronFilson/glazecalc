@@ -34,7 +34,9 @@
     "makingGuide": "Com preparar un esmalt",
     "sourcesHeading": "Fonts",
     "link": "Obrir",
-    "opened": "llegit el {date}"
+    "opened": "llegit el {date}",
+    "homeSafety": "No intoxiqueu la vostra família",
+    "relatedHeading": "Esmalts famosos relacionats"
   },
   "local": {
     "heading": "Amb els vostres materials locals",

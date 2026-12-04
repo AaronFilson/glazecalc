@@ -34,7 +34,9 @@
     "makingGuide": "Glasuuri valmistamine",
     "sourcesHeading": "Allikad",
     "link": "Ava",
-    "opened": "loetud {date}"
+    "opened": "loetud {date}",
+    "homeSafety": "Ärge mürgitage oma peret",
+    "relatedHeading": "Seotud kuulsad glasuurid"
   },
   "local": {
     "heading": "Teie kohalikest toorainetest",

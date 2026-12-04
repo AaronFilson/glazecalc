@@ -6,7 +6,9 @@
     "lead": "Biblioteca standard Glazecalc cuprinde materii prime, în total {count}: de la feldspați și argile până la frite și surse de bor, fiecare cu analiza oxizilor și cu pericolele ei.",
     "intro": "Orice rețetă din Glazecalc poate folosi aceste materii prime. Fiecare pagină dă analiza oxizilor și contribuția la formula Seger de la care pornește Glazecalc, pericolele așa cum le înregistrează biblioteca și de unde provin valorile.",
     "careAbout": "Înainte de a manipula orice materie primă pentru glazuri, citiți <mixing>Prepararea în siguranță și ventilația</mixing> și <home>Nu vă otrăviți familia</home>.",
-    "own": "Materiile prime proprii, salvate în contul dumneavoastră, sunt pe <own>pagina Materii prime</own>. <cones>Tabelul conurilor</cones> dă temperaturile conurilor."
+    "own": "Materiile prime proprii, salvate în contul dumneavoastră, sunt pe <own>pagina Materii prime</own>. <cones>Tabelul conurilor</cones> dă temperaturile conurilor.",
+    "filterLabel": "Filtrați materiile prime",
+    "filterPlaceholder": "Denumire, sinonim sau formulă"
   },
   "material": {
     "lead": "O materie primă standard din biblioteca Glazecalc: analiza oxizilor, contribuția la formula Seger și pericolele.",
@@ -47,7 +49,8 @@
     "useHeading": "Folosiți-o într-o rețetă",
     "use": "Adăugați {name} la o rețetă în calculatorul Glazecalc ca să vedeți ce face în formula Seger a unei glazuri.",
     "useLink": "Deschideți calculatorul de rețete",
-    "allLink": "Toate materiile prime standard"
+    "allLink": "Toate materiile prime standard",
+    "usedInFamous": "Folosită în glazuri celebre"
   },
   "cones": {
     "crumb": "Tabelul conurilor",

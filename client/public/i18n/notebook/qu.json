@@ -56,6 +56,14 @@
       "account": {
         "title": "Cuenta, allichanakunapas",
         "text": "Allichanakuna, pakasqa simiyki, iskay patapi yaykuy, kaypi waqaychasqaykikunata llapanta uraykachiy ima."
+      },
+      "solve": {
+        "title": "Munasqaman chayay",
+        "text": "Fórmula unitariata utaq óxido análisista qillqaspa kapuqniyki materialkunamanta ruranata ruray."
+      },
+      "assistants": {
+        "title": "AI yanapaqkuna",
+        "text": "Químicata qhawanaykipaq utaq taller qillqaykita ñawinchanaykipaq MCP nisqawan Claude, Copilot, Cursor utaq Geminita tinkiy."
       }
     },
     "newHere": "¿Fórmula unitariakunapi musuqchu kanki? <advice>Yuyaychay p'anqa</advice> qallariykunata sut'ichan, <about>Glazecalc-manta p'anqataq</about> Glazecalc imayna llamk'asqanta willan."

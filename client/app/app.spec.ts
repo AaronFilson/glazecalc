@@ -362,4 +362,18 @@ describe('App', () => {
     expect(discard).toHaveBeenCalledTimes(1);
     expect(discardIt.disabled).toBe(true);
   });
+
+  it('starts a trial and navigates to /recipe from the navbar Try calculator button on non-landing pages', async () => {
+    history.replaceState(null, '', '/guides');
+    const fixture = await create();
+    const auth = TestBed.inject(AuthService);
+    const startTrial = vi.spyOn(auth, 'startTrial').mockResolvedValue();
+    const router = TestBed.inject(Router);
+    await router.navigateByUrl('/guides');
+    await settle(fixture);
+    const nav = vi.spyOn(router, 'navigateByUrl').mockResolvedValue(true);
+    await click(fixture, 'Try calculator', '.nav-account');
+    expect(startTrial).toHaveBeenCalledTimes(1);
+    expect(nav).toHaveBeenCalledWith('/recipe');
+  });
 });

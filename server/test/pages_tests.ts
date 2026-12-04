@@ -36,6 +36,7 @@ import {
   GIT_PATHS,
   allPageDates,
   blameKeyDates,
+  blameMaterialNameDates,
   newestDates,
   newestOf,
   submoduleLog
@@ -298,6 +299,16 @@ describe('pages in each language', () => {
         english,
         english
       ]);
+      const localized = WITH_IMAGE.replace('</head>', '<meta property="og:image:alt" content="German alt" /></head>');
+      const replaced = pageHtml(
+        localized,
+        '/de/guides/learn-with-john-britt',
+        SITE,
+        { imageAlt: 'German alt', englishImageAlt: 'English alt' },
+        ['en', 'de'],
+        true
+      );
+      expect(/property="og:image:alt"\s+content="([^"]*)"/.exec(replaced)?.[1]).to.equal('English alt');
     });
 
     it('keeps one twitter:card', () => {
@@ -607,11 +618,12 @@ describe('pages in each language', () => {
       'client/public/i18n/guides/firing/de.md',
       'client/public/i18n/guides/de.json'
     ]);
-    // A material's page in a language: that language's labels, notes and hazards, and the data.
+    // A material's page in a language: that language's labels, notes and hazards, localized generic names, and the data.
     expect(pageSources('/materials/cornwall-stone', 'de')).to.deep.equal([
       'client/public/i18n/reference/de.json',
       'client/public/i18n/records/de.json',
-      'lib/catalog/data/materials.ndjson'
+      'lib/catalog/data/materials.ndjson',
+      'data/material-names.json'
     ]);
     expect(pageSources('/materials/cornwall-stone', 'en')).to.include('client/public/i18n/records/en.json');
     expect(pageSources('/terms', 'fr')).to.deep.equal(['client/public/i18n/site/fr.json']);
@@ -742,6 +754,30 @@ describe('pages in each language', () => {
     expect(moved.get('lib/catalog/cones.ts')).to.equal('2026-11-05');
     expect(moved.has('data/materials.ndjson')).to.equal(false);
     expect(moved.has('lib/core/cones/charts.ts')).to.equal(false);
+
+    const namePorcelain = [
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 1 1 1',
+      'committer-time 1790899200',
+      'committer-tz +0000',
+      '\t  "de": {',
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 2 2 1',
+      'committer-time 1790899200',
+      'committer-tz +0000',
+      '\t    "Silica": {',
+      'cccccccccccccccccccccccccccccccccccccccc 3 3 1',
+      'committer-time 1796083200',
+      'committer-tz +0000',
+      '\t      "name": "Quarzmehl"',
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 4 4 1',
+      'committer-time 1790899200',
+      'committer-tz +0000',
+      '\t    }',
+      'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 5 5 1',
+      'committer-time 1790899200',
+      'committer-tz +0000',
+      '\t  }'
+    ].join('\n');
+    expect(blameMaterialNameDates(namePorcelain).get('de:/materials/silica')).to.equal('2026-12-01');
   });
 
   it("dates a library's files by the commit that moved its submodule's pointer, and none by its first", () => {
@@ -1118,8 +1154,9 @@ describe('pages in each language', () => {
   it("sends a language's code written in other letters to the code as written, on this site", async () => {
     for (const [from, to] of [
       ['/DE/guides', '/de/guides'],
+      ['/DE/cones/', '/de/cones'],
       ['/pt-pt/guides/firing?x=1', '/pt-PT/guides/firing?x=1'],
-      ['/Pt-Pt', '/pt-PT'],
+      ['/Pt-Pt', '/pt-PT/'],
       ['/EN/guides', '/guides'],
       ['/En', '/'],
       ['/DE//evil.example', '/de//evil.example'],
@@ -1168,7 +1205,8 @@ describe('pages in each language', () => {
     for (const [from, to] of [
       ['/guides/', '/guides'],
       ['/de/guides/firing/?x=1', '/de/guides/firing?x=1'],
-      ['/recipe//', '/recipe']
+      ['/recipe//', '/recipe'],
+      ['/en/cones/', '/cones']
     ]) {
       const res = await redirectOf(from!);
       expect(res.status, from).to.equal(301);
@@ -1248,9 +1286,14 @@ describe('search result descriptions', () => {
       '/sitemap.xml'
     ]);
     for (const pathname of urls) {
-      expect(PUBLIC_PAGES.includes(pathname) || pathname === '/mcp' || pathname === '/sitemap.xml', pathname).to.equal(
-        true
-      );
+      expect(
+        PUBLIC_PAGES.includes(pathname) ||
+          pathname === '/mcp' ||
+          pathname === '/sitemap.xml' ||
+          pathname === '/.well-known/oauth-protected-resource' ||
+          pathname === '/downloads/glazecalc-dictation.zip',
+        pathname
+      ).to.equal(true);
     }
   });
 });

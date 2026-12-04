@@ -56,6 +56,14 @@
       "account": {
         "title": "Account at settings",
         "text": "Settings, password, two-step sign-in, at pag-download ng lahat ng nakaimbak dito."
+      },
+      "solve": {
+        "title": "Hanapin ang target",
+        "text": "Mag-type ng unity formula o oxide analysis at bumuo ng recipe mula sa mga material na mayroon ka."
+      },
+      "assistants": {
+        "title": "AI assistant",
+        "text": "Ikonekta ang Claude, Copilot, Cursor o Gemini sa pamamagitan ng MCP para suriin ang kimika o basahin ang notebook mo."
       }
     },
     "newHere": "Bago sa unity formula? Ipinaliliwanag ng <advice>advice page</advice> ang mga batayan, at sinasabi ng <about>about page</about> kung paano gumagana ang Glazecalc."

@@ -56,6 +56,14 @@
       "account": {
         "title": "Hesab û mîheng",
         "text": "Mîheng, şîfreya we, têketina du-gavî, û daxistineke hemû tiştên ku hûn li vir diparêzin."
+      },
+      "solve": {
+        "title": "Li gorî armancê çareser bike",
+        "text": "Formula yekîtiyê an analîza oksîdan binivîsin û ji madeyên li cem xwe reçeteyekê ava bikin."
+      },
+      "assistants": {
+        "title": "Alîkarên AI",
+        "text": "Bi rêya MCP bi Claude, Copilot, Cursor an Gemini ve girêbidin da ku kîmyayê kontrol bikin an lênûska xwe bixwînin."
       }
     },
     "newHere": "Nû ne li ser formûlên yekîtiyê? <advice>Rûpela şîretan</advice> bingehan rave dike, û <about>rûpela derbarê</about> dibêje Glazecalc çawa dixebite."

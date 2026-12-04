@@ -60,7 +60,8 @@
     "accountTitle": "Ihr Konto und Ihre Einstellungen",
     "trash": "Papierkorb",
     "signOut": "Abmelden",
-    "createAccount": "Kostenloses Konto erstellen"
+    "createAccount": "Kostenloses Konto erstellen",
+    "tryCalculator": "Rechner ausprobieren"
   },
   "trial": {
     "label": "Ihr Testzugang",
@@ -73,7 +74,9 @@
     "discardFailed": "Der Testzugang konnte nicht verworfen werden. Bitte versuchen Sie es erneut."
   },
   "signedOut": {
-    "recipeLost": "Sie wurden abgemeldet, bevor Ihre Änderungen an „{title}“ gespeichert waren. Diese Änderungen sind verloren gegangen."
+    "recipeLost": "Sie wurden abgemeldet, bevor Ihre Änderungen an „{title}“ gespeichert waren. Diese Änderungen sind verloren gegangen.",
+    "recipeWaiting": "Ihre Sitzung ist abgelaufen, bevor „{title}“ gespeichert wurde. Melden Sie sich hier wieder an, um es wiederherzustellen.",
+    "recipeRestored": "Ihre ungespeicherten Änderungen an „{title}“ wurden wiederhergestellt."
   },
   "footer": {
     "site": "Website",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Ihre vorhandenen Rohstoffe konnten nicht geladen werden. Bitte versuchen Sie es erneut.",
-    "saveFailed": "Ihre vorhandenen Rohstoffe konnten nicht gespeichert werden. Bitte versuchen Sie es erneut."
+    "saveFailed": "Ihre vorhandenen Rohstoffe konnten nicht gespeichert werden. Bitte versuchen Sie es erneut.",
+    "onHand": "Vorrätig",
+    "manageOnHand": "Vorhandene Rohstoffe markieren",
+    "savePool": "Als meine vorhandenen Rohstoffe speichern",
+    "saved": "In Ihren vorhandenen Rohstoffen gespeichert."
   },
   "notice": {
     "label": "Über diese Übersetzung",
@@ -416,5 +423,8 @@
     "glassFormers": "Glasbildner – RO₂",
     "wildcards": "Sonstige Oxide",
     "ratio": "Verhältnis Kieselsäure zu Tonerde: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Im Rechner öffnen und anpassen"
   }
 }

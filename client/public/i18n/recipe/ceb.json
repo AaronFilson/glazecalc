@@ -188,7 +188,8 @@
     "blendName": "Himoa ang blend gikan sa {title}",
     "share": "Share",
     "shareName": "Share ang {title}",
-    "showWorking": "Ipakita ang kalkulasyon"
+    "showWorking": "Ipakita ang kalkulasyon",
+    "quickStart": "Sulayi ang pananglitan:"
   },
   "analysis": {
     "oldCopy": "Ang {name} gi-save sa mas daan nga bersyon sa Glazecalc, nga walay LOI, busa wala giapil. Idugang usab kini sa resipe aron maapil.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Naka-off pinaagi sa default, aron ang ticket nga ihatag sa uban dili magpakita sa presyo. Gigamit ang mga presyo nga gitipigan uban sa imong account.",
     "cost": "Gasto sa batch {cost}: {perUnit} kada {unit, select, lb {pound} other {kilogram}} sa uga nga glaze, lakip ang colorants ug additives.",
     "costPartial": "Ang mga materyales nga may presyo nagkantidad og {cost}. Walay presyo para sa {list}.",
-    "worked": "Ang kalkulasyon: kung unsaon pagkuha sa unity formula gikan sa mga gidaghanon, lakang-lakang, isip worksheet"
+    "worked": "Ang kalkulasyon: kung unsaon pagkuha sa unity formula gikan sa mga gidaghanon, lakang-lakang, isip worksheet",
+    "showQr": "I-print ang QR code aron ablihan kini nga resipe",
+    "qrAlt": "QR code aron ablihan ang {title}",
+    "copyMarkdown": "Kopyaha isip Markdown",
+    "markdownCopied": "Nakopya na isip Markdown."
   },
   "cost": {
     "heading": "Gasto",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Thermal expansion, kalkulado",
     "expansionValue": "{value} ×10⁻⁶ kada °C",
-    "expansionNote": "Ang expansion usa ka estimate alang sa pagtandi sa mga glaze, dili sukod nga bili: ang weight percent sa matag napaputok nga oxide ibutang sa iyang coefficient, uban ang mga coefficient sa Digitalfire (nga gigamit usab sa Glazy, human sa West ug Gerrow). Mas sigurado ang direksyon kung unsa ang kausaban gikan sa usa ka glaze ngadto sa lain kaysa kung pila ang kausaban."
+    "expansionNote": "Ang expansion usa ka estimate alang sa pagtandi sa mga glaze, dili sukod nga bili: ang weight percent sa matag napaputok nga oxide ibutang sa iyang coefficient, uban ang mga coefficient sa Digitalfire (nga gigamit usab sa Glazy, human sa West ug Gerrow). Mas sigurado ang direksyon kung unsa ang kausaban gikan sa usa ka glaze ngadto sa lain kaysa kung pila ang kausaban.",
+    "checksHeading": "Unsa ang bantayan"
   },
   "limits": {
     "heading": "Mga limitasyon",
@@ -995,7 +1001,10 @@
     "failed": "Dili mabuksan karon ang resipe. Palihug sulayi pag-usab.",
     "retry": "Sulayi pag-usab",
     "about": "Ang Glazecalc usa ka libre nga glaze calculator para sa mga potter.",
-    "aboutLink": "Mahitungod sa Glazecalc"
+    "aboutLink": "Mahitungod sa Glazecalc",
+    "saveCopy": "I-save ang kopya sa akong mga resipe",
+    "savedCopy": "Na-save sa imong mga resipe.",
+    "batchPlaceholder": "pananglitan 1000"
   },
   "firing": {
     "heading": "Pagpaputok",

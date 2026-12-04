@@ -34,7 +34,9 @@
     "makingGuide": "Conas glónra a dhéanamh",
     "sourcesHeading": "Foinsí",
     "link": "Oscail",
-    "opened": "léite {date}"
+    "opened": "léite {date}",
+    "homeSafety": "Ná nimhigh do theaghlach",
+    "relatedHeading": "Glónraí cáiliúla gaolmhara"
   },
   "local": {
     "heading": "Le d’ábhair áitiúla",

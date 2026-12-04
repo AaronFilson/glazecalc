@@ -60,7 +60,8 @@
     "accountTitle": "Akaụntụ gị na ntọala",
     "trash": "Ebe mkpofu",
     "signOut": "Pụọ",
-    "createAccount": "Mepụta akaụntụ n'efu"
+    "createAccount": "Mepụta akaụntụ n'efu",
+    "tryCalculator": "Nwaa ihe ngụkọ"
   },
   "trial": {
     "label": "Nnwale gị",
@@ -73,7 +74,9 @@
     "discardFailed": "Enweghị ike ịtufu nnwale ahụ. Biko nwaa ọzọ."
   },
   "signedOut": {
-    "recipeLost": "I si n'akaụntụ pụọ tupu e chekwaa mgbanwe i mere na \"{title}\", ya mere ha furu efu."
+    "recipeLost": "I si n'akaụntụ pụọ tupu e chekwaa mgbanwe i mere na \"{title}\", ya mere ha furu efu.",
+    "recipeWaiting": "Nnọkọ gị gwụrụ tupu e chekwaa \"{title}\". Banye ọzọ ebe a iji weghachi ya.",
+    "recipeRestored": "Eweghachila mgbanwe gị a na-echekwaoghị na \"{title}\"."
   },
   "footer": {
     "site": "Saịtị",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Enweghị ike iweta ihe ị nwere n'aka. Biko nwaa ọzọ.",
-    "saveFailed": "Enweghị ike ichekwa ihe ị nwere n'aka. Biko nwaa ọzọ."
+    "saveFailed": "Enweghị ike ichekwa ihe ị nwere n'aka. Biko nwaa ọzọ.",
+    "onHand": "Dị n’aka",
+    "manageOnHand": "Kaa ihe ndị dị n’aka",
+    "savePool": "Chekwaa dịka ihe m nwere n’aka",
+    "saved": "Echekwara ya n’ihe ị nwere n’aka."
   },
   "notice": {
     "label": "Banyere ntụgharị a",
@@ -416,5 +423,8 @@
     "glassFormers": "Ihe na-eme iko - RO₂",
     "wildcards": "Ndị ọzọ",
     "ratio": "Oke Silica na Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Mepee ma hazie n’ihe ngụkọ"
   }
 }

@@ -6,7 +6,9 @@
     "lead": "Die {count} Rohstoffe der Standardbibliothek von Glazecalc, von Feldspäten und Tonen bis zu Fritten und Borträgern, jeweils mit ihrer Oxidanalyse und ihren Gefahren.",
     "intro": "Jedes Rezept in Glazecalc kann diese Rohstoffe verwenden. Jede Seite nennt die Oxidanalyse und den Beitrag zur Segerformel (UMF), mit denen Glazecalc rechnet, die Gefahren, wie die Bibliothek sie verzeichnet, und woher die Werte stammen.",
     "careAbout": "Bevor Sie mit Glasurrohstoffen umgehen, lesen Sie <mixing>Sicheres Anmischen und Lüften</mixing> und <home>Vergiften Sie Ihre Familie nicht</home>.",
-    "own": "Ihre eigenen Rohstoffe, in Ihrem Konto gespeichert, stehen auf der Seite <own>Rohstoffe</own>. Die <cones>Kegeltabelle</cones> nennt die Kegeltemperaturen."
+    "own": "Ihre eigenen Rohstoffe, in Ihrem Konto gespeichert, stehen auf der Seite <own>Rohstoffe</own>. Die <cones>Kegeltabelle</cones> nennt die Kegeltemperaturen.",
+    "filterLabel": "Rohstoffe filtern",
+    "filterPlaceholder": "Name, Synonym oder Formel"
   },
   "material": {
     "lead": "Ein Standardrohstoff aus der Bibliothek von Glazecalc: Oxidanalyse, Beitrag zur Segerformel (UMF) und Gefahren.",
@@ -47,7 +49,8 @@
     "useHeading": "In einem Rezept verwenden",
     "use": "Fügen Sie den Rohstoff {name} im Glazecalc-Rechner einem Rezept hinzu, um zu sehen, wie er die Segerformel einer Glasur verändert.",
     "useLink": "Rezeptrechner öffnen",
-    "allLink": "Alle Standardrohstoffe"
+    "allLink": "Alle Standardrohstoffe",
+    "usedInFamous": "Verwendet in berühmten Glasuren"
   },
   "cones": {
     "crumb": "Kegeltabelle",

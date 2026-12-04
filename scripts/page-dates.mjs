@@ -11,9 +11,10 @@ import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 const require = createRequire(import.meta.url);
-const { PUBLIC_PAGES, prerenderLanguages } = require('../lib/pages.js');
+const { PUBLIC_PAGES, FAMOUS_GLAZE_PAGES, prerenderLanguages } = require('../lib/pages.js');
 const languages = require('../lib/regions/languages.js');
-const { pageSources, pageHeadKeys, dateKey } = require('../lib/page-dates.js');
+const { materialSlug } = require('../lib/material-slug.js');
+const { pageSources, pageHeadKeys, dateKey, publishedDateKey } = require('../lib/page-dates.js');
 
 /**
  * Files that moved, by their old names: their history before the move is theirs. The move itself changes
@@ -37,7 +38,8 @@ export const GIT_PATHS = [
   'lib/catalog/cones.ts',
   'lib/catalog/data',
   'lib/cones/index.js',
-  'lib/core/cones'
+  'lib/core/cones',
+  'lib/regions'
 ];
 
 /**
@@ -58,7 +60,30 @@ export function newestDates(log) {
 }
 
 /**
- * The newest date among a page's sources: a file's own, or for a folder (ending /) any file in it.
+ * The earliest commit date (YYYY-MM-DD) of each file, from git log's output (newest commit first).
+ * @param {string} log
+ * @returns {Map<string, string>}
+ */
+export function oldestDates(log) {
+  const dates = new Map();
+  let date = '';
+  for (const line of log.split('\n')) {
+    const file = MOVED[line] ?? line;
+    if (line.startsWith('@')) date = line.slice(1).trim();
+    else if (line && date) dates.set(file, date);
+  }
+  return dates;
+}
+
+const PUBLISHED_FAMOUS_FILES = new Set(
+  FAMOUS_GLAZE_PAGES.filter((p) => p.startsWith('/famous-glazes/')).map(
+    (p) => `data/famous-glazes/${p.slice('/famous-glazes/'.length)}.json`
+  )
+);
+
+/**
+ * The newest date among a page's sources: a file's own, or for a folder (ending /) any file in it
+ * (excluding test fixtures and unpublished drafts under data/famous-glazes/).
  * @param {string[]} sources
  * @param {Map<string, string>} dates
  * @returns {string | undefined}
@@ -66,7 +91,12 @@ export function newestDates(log) {
 export function newestOf(sources, dates) {
   const found = sources.flatMap((source) =>
     source.endsWith('/')
-      ? [...dates].filter(([file]) => file.startsWith(source)).map(([, date]) => date)
+      ? [...dates]
+          .filter(
+            ([file]) =>
+              file.startsWith(source) && (source !== 'data/famous-glazes/' || PUBLISHED_FAMOUS_FILES.has(file))
+          )
+          .map(([, date]) => date)
       : [dates.get(source)]
   );
   return found.filter(Boolean).sort().at(-1);
@@ -106,8 +136,58 @@ export function blameKeyDates(porcelain) {
           const sign = tz[0] === '-' ? -1 : 1;
           const offsetSec = sign * (Number(tz.slice(1, 3)) * 60 + Number(tz.slice(3, 5))) * 60;
           const date = new Date((ts + offsetSec) * 1000).toISOString().slice(0, 10);
-          dates.set(`${section}.${keyMatch[1]}`, date);
+          const id = `${section}.${keyMatch[1]}`;
+          const prev = dates.get(id);
+          if (!prev || date > prev) dates.set(id, date);
+          dates.set('__last', id);
+        } else if (/^ {6}"/.test(txt) && dates.has('__last')) {
+          const id = dates.get('__last');
+          const sign = tz[0] === '-' ? -1 : 1;
+          const offsetSec = sign * (Number(tz.slice(1, 3)) * 60 + Number(tz.slice(3, 5))) * 60;
+          const date = new Date((ts + offsetSec) * 1000).toISOString().slice(0, 10);
+          const prev = dates.get(id);
+          if (!prev || date > prev) dates.set(id, date);
         }
+      }
+    }
+  }
+  dates.delete('__last');
+  return dates;
+}
+
+/**
+ * Parses `git blame HEAD --line-porcelain` on materials.ndjson into a Map from `/materials/<slug>` to YYYY-MM-DD.
+ * @param {string} porcelain
+ * @returns {Map<string, string>}
+ */
+export function blameMaterialDates(porcelain) {
+  const dates = new Map();
+  let commit = '';
+  let ts = 0;
+  let tz = '+0000';
+  for (const line of porcelain.split(/\r?\n/)) {
+    const header = /^([0-9a-f]{40}) \d+ \d+/.exec(line);
+    if (header) {
+      commit = header[1];
+      ts = 0;
+      tz = '+0000';
+    } else if (line.startsWith('committer-time ')) {
+      ts = Number(line.slice(15));
+    } else if (line.startsWith('committer-tz ')) {
+      tz = line.slice(13).trim();
+    } else if (line.startsWith('\t') && !/^0{40}$/.test(commit) && ts) {
+      const txt = line.slice(1).trim();
+      if (!txt) continue;
+      try {
+        const record = JSON.parse(txt);
+        if (typeof record.name === 'string') {
+          const sign = tz[0] === '-' ? -1 : 1;
+          const offsetSec = sign * (Number(tz.slice(1, 3)) * 60 + Number(tz.slice(3, 5))) * 60;
+          const date = new Date((ts + offsetSec) * 1000).toISOString().slice(0, 10);
+          dates.set('/materials/' + materialSlug(record.name), date);
+        }
+      } catch {
+        // Ignore malformed lines.
       }
     }
   }
@@ -115,22 +195,99 @@ export function blameKeyDates(porcelain) {
 }
 
 /**
- * Every page's date, keyed as lib/page-dates.js keeps them.
+ * Parses `git blame HEAD --line-porcelain` on `data/material-names.json` into a Map from
+ * `<code>:/materials/<slug>` to YYYY-MM-DD so editing one entry does not bump `<lastmod>` on all 18,620 pages.
+ * @param {string} porcelain
+ * @returns {Map<string, string>}
+ */
+export function blameMaterialNameDates(porcelain) {
+  const dates = new Map();
+  let commit = '';
+  let ts = 0;
+  let tz = '+0000';
+  let currentLang = null;
+  let currentSlug = null;
+  for (const line of porcelain.split(/\r?\n/)) {
+    const header = /^([0-9a-f]{40}) \d+ \d+/.exec(line);
+    if (header) {
+      commit = header[1];
+      ts = 0;
+      tz = '+0000';
+    } else if (line.startsWith('committer-time ')) {
+      ts = Number(line.slice(15));
+    } else if (line.startsWith('committer-tz ')) {
+      tz = line.slice(13).trim();
+    } else if (line.startsWith('\t')) {
+      const txt = line.slice(1);
+      const langMatch = /^ {2}"([^"]+)": \{$/.exec(txt);
+      if (langMatch) {
+        currentLang = langMatch[1];
+        currentSlug = null;
+        continue;
+      }
+      if (/^ {2}\},?$/.test(txt)) {
+        currentLang = null;
+        currentSlug = null;
+        continue;
+      }
+      const matMatch = /^ {4}"([^"]+)": \{$/.exec(txt);
+      if (matMatch && currentLang) {
+        currentSlug = '/materials/' + materialSlug(matMatch[1]);
+      } else if (/^ {4}\},?$/.test(txt)) {
+        currentSlug = null;
+        continue;
+      }
+      if (currentLang && currentSlug && !/^0{40}$/.test(commit) && ts) {
+        const sign = tz[0] === '-' ? -1 : 1;
+        const offsetSec = sign * (Number(tz.slice(1, 3)) * 60 + Number(tz.slice(3, 5))) * 60;
+        const date = new Date((ts + offsetSec) * 1000).toISOString().slice(0, 10);
+        const key = `${currentLang}:${currentSlug}`;
+        const prev = dates.get(key);
+        if (!prev || date > prev) dates.set(key, date);
+      }
+    }
+  }
+  return dates;
+}
+
+/**
+ * Every page's date (and first-published date for guides and famous glazes), keyed as lib/page-dates.js keeps them.
  * @param {Map<string, string>} dates
  * @param {Map<string, string>} [headDates]  `'<code>:<titles|meta>.<key>' -> 'YYYY-MM-DD'`
+ * @param {{ materialDates?: Map<string, string>; materialNameDates?: Map<string, string>; firstDates?: Map<string, string> }} [extra]
  * @returns {Record<string, string>}
  */
-export function allPageDates(dates, headDates = new Map()) {
+export function allPageDates(dates, headDates = new Map(), extra = {}) {
+  const { materialDates, materialNameDates, firstDates } = extra;
   const out = {};
   for (const page of PUBLIC_PAGES) {
     const headKeys = pageHeadKeys(page);
+    const isArticle = page.startsWith('/guides/') || page.startsWith('/famous-glazes/');
     for (const code of prerenderLanguages(page, languages.LIVE_LANGUAGES)) {
+      const sources = pageSources(page, code);
+      const hasMatDate = page.startsWith('/materials/') && materialDates?.has(page);
+      const hasNameDate = page.startsWith('/materials/') && materialNameDates?.has(`${code}:${page}`);
+      const effectiveSources = sources.filter(
+        (s) =>
+          !(hasMatDate && s === 'lib/catalog/data/materials.ndjson') &&
+          !(hasNameDate && s === 'data/material-names.json')
+      );
       const candidates = [
-        newestOf(pageSources(page, code), dates),
+        newestOf(effectiveSources, dates),
+        hasMatDate ? materialDates.get(page) : undefined,
+        hasNameDate ? materialNameDates.get(`${code}:${page}`) : undefined,
         ...headKeys.map((key) => headDates.get(`${code}:${key}`))
       ];
       const date = candidates.filter(Boolean).sort().at(-1);
       if (date) out[dateKey(code, page)] = date;
+      if (isArticle && firstDates) {
+        const primarySource = page.startsWith('/guides/')
+          ? `client/public/i18n/guides/${page.slice('/guides/'.length)}/${code}.md`
+          : `data/famous-glazes/${page.slice('/famous-glazes/'.length)}.json`;
+        const published =
+          firstDates.get(primarySource) ?? firstDates.get(primarySource.replace(`/${code}.md`, '/en.md'));
+        if (published) out[publishedDateKey(code, page)] = date && published > date ? date : published;
+      }
     }
   }
   return out;
@@ -179,7 +336,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const porcelain = git(['blame', 'HEAD', '--line-porcelain', '--', `client/public/i18n/${code}.json`]);
     for (const [key, date] of blameKeyDates(porcelain)) headDates.set(`${code}:${key}`, date);
   }
-  const out = allPageDates(newestDates(bumps + '\n' + log), headDates);
+  const materialPorcelain = git(['blame', 'HEAD', '--line-porcelain', '--', 'data/materials.ndjson'], 'lib/catalog');
+  const materialDates = blameMaterialDates(materialPorcelain);
+  const materialNamePorcelain = git(['blame', 'HEAD', '--line-porcelain', '--', 'data/material-names.json']);
+  const materialNameDates = blameMaterialNameDates(materialNamePorcelain);
+  const combinedLog = bumps + '\n' + log;
+  const out = allPageDates(newestDates(combinedLog), headDates, {
+    materialDates,
+    materialNameDates,
+    firstDates: oldestDates(combinedLog)
+  });
   writeFileSync(fileURLToPath(new URL('../lib/page-dates.json', import.meta.url)), JSON.stringify(out) + '\n');
   console.log(`Wrote the dates of ${Object.keys(out).length} pages to lib/page-dates.json.`);
 }

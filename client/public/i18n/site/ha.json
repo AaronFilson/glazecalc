@@ -40,7 +40,15 @@
     "umfGroups": "Flux yana sa glaze ya narke, alumina yana ƙara ƙarfin narkakken, silica kuma yana yin gilashin. Kwatanta waɗannan ƙungiyoyi uku yana bayyana dalilin da ya sa wani glaze yake da sheƙi wani kuma marar sheƙi, ko dalilin da ya sa wani yake gudu wani kuma yake tsayawa, kuma yana nuna yadda za a maye gurbin kayan da ba a sayarwa yanzu.",
     "readAdvice": "Karanta ƙarin shawarwari kan glaze",
     "closingHeading": "A shirye muke idan kun shirya.",
-    "closingText": "Gwada lissafin yanzu, sannan ku buɗe asusu don ajiye abin da kuka yi."
+    "closingText": "Gwada lissafin yanzu, sannan ku buɗe asusu don ajiye abin da kuka yi.",
+    "presetLeach": "Glaze na Leach 4321",
+    "presetLeachTitle": "Celadon na Leach 4321",
+    "presetCone6": "Cone 6 mai haske",
+    "presetCone6Title": "Cone 6 mai haske",
+    "presetCone6Caption": "Glaze na stoneware mai haske na cone 6 mai flux na boron, a sassa ta nauyi.",
+    "partsOf": "Sassa na {name}",
+    "pasteRecipe": "Liƙa girke-girke",
+    "resetExample": "Sake saita adadi"
   },
   "about": {
     "title": "Game da Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Rubuta shawarar.",
     "fetchFailed": "An sami kuskure wajen samo bayanan shawarwari.",
     "saved": "An yi nasarar ƙarawa cikin bayanan shawarwari.",
-    "saveFailed": "An sami kuskure wajen aika bayanan shawarar."
+    "saveFailed": "An sami kuskure wajen aika bayanan shawarar.",
+    "filterLabel": "Tace shawarwari",
+    "defectsLink": "Kuna ganin crazing, crawling, pinholing ko shivering? Ku duba <basics>lahanin glaze a Tushen glaze</basics> da <making>gwaji a Yadda ake haɗa glaze</making>."
   },
   "assistants": {
     "title": "Yi amfani da Glazecalc daga mataimakin AI ɗinku",

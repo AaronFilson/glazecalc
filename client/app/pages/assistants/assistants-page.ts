@@ -3,6 +3,7 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
 import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
 
@@ -21,9 +22,10 @@ const TOKEN = 'YOUR_TOKEN';
  */
 @Component({
   selector: 'gc-assistants-page',
-  imports: [NgTemplateOutlet, PageHeader, RichText, StructuredData, TranslocoDirective],
+  imports: [Breadcrumb, NgTemplateOutlet, PageHeader, RichText, StructuredData, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <gc-structured-data [data]="structured()" />
+    <gc-breadcrumb [crumbs]="crumbs()" />
     <gc-page-header [title]="t('site.assistants.title')" [lead]="t('site.assistants.lead')" />
 
     <section class="panel">
@@ -176,7 +178,7 @@ const TOKEN = 'YOUR_TOKEN';
 })
 export class AssistantsPage {
   private readonly language = inject(PAGE_LANGUAGE);
-  private readonly crumbs = computed<Crumb[]>(() => [
+  protected readonly crumbs = computed<Crumb[]>(() => [
     { name: 'Glazecalc', path: '/' },
     { name: translate('footer.assistants'), path: '/assistants' }
   ]);

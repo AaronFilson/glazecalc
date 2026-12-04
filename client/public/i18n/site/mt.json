@@ -40,7 +40,15 @@
     "umfGroups": "Il-flussi jdewbu l-glejż, l-alumina tebbes il-glejż imdewweb, u s-silika tifforma l-ħġieġ. It-tqabbil ta’ dawn it-tliet gruppi jispjega għaliex glejż wieħed ileqq u ieħor matt, jew għaliex wieħed jinżel waqt li ieħor jibqa’ f’postu, u juri kif tibdel materjal li ma għadux jinbiegħ.",
     "readAdvice": "Aqra aktar pariri dwar il-glejż",
     "closingHeading": "Glazecalc lest meta trid int.",
-    "closingText": "Ipprova l-kalkulatur issa, imbagħad oħloq kont biex iżżomm dak li għamilt."
+    "closingText": "Ipprova l-kalkulatur issa, imbagħad oħloq kont biex iżżomm dak li għamilt.",
+    "presetLeach": "Seladon Leach 4321",
+    "presetLeachTitle": "Seladon Leach 4321",
+    "presetCone6": "Trasparenti kon 6",
+    "presetCone6Title": "Glejż trasparenti kon 6",
+    "presetCone6Caption": "Glejż trasparenti stoneware għall-kon 6 bil-boron bħala fluss, f’partijiet skont il-piż.",
+    "partsOf": "Partijiet ta’ {name}",
+    "pasteRecipe": "Ippejstja riċetta",
+    "resetExample": "Irrisettja l-ammonti"
   },
   "about": {
     "title": "Dwar Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Ikteb il-parir.",
     "fetchFailed": "Kien hemm żball meta ppruvajna nġibu l-informazzjoni dwar il-pariri.",
     "saved": "Il-parir ġie miżjud b’suċċess.",
-    "saveFailed": "Kien hemm żball meta ntbagħtet l-informazzjoni dwar il-parir."
+    "saveFailed": "Kien hemm żball meta ntbagħtet l-informazzjoni dwar il-parir.",
+    "filterLabel": "Iffiltra l-pariri",
+    "defectsLink": "Qed tara xegħir, ġbir tal-glejż, toqob tal-labra jew tqaxxir? Ara <basics>d-difetti tal-glejż fi Il-glejż mill-bidu nett</basics> u <making>l-ittestjar fi Kif tagħmel glejż</making>."
   },
   "assistants": {
     "title": "Użu ta’ Glazecalc mill-assistent tal-IA tiegħek",

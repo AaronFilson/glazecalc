@@ -40,7 +40,15 @@
     "umfGroups": "Topniki sprawiają, że szkliwo się topi, tlenek glinu zwiększa lepkość stopu, a krzemionka tworzy szkło. Porównanie tych trzech grup wyjaśnia, dlaczego jedno szkliwo jest błyszczące, a inne matowe, albo dlaczego jedno spływa, a inne zostaje na miejscu, i pokazuje, jak zastąpić surowiec, którego już się nie sprzedaje.",
     "readAdvice": "Więcej porad o szkliwach",
     "closingHeading": "Wszystko gotowe.",
-    "closingText": "Najpierw można wypróbować kalkulator, a potem założyć konto, aby zachować to, co powstało."
+    "closingText": "Najpierw można wypróbować kalkulator, a potem założyć konto, aby zachować to, co powstało.",
+    "presetLeach": "Celadon Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Bezbarwne na stożek 6",
+    "presetCone6Title": "Bezbarwne na stożek 6",
+    "presetCone6Caption": "Bezbarwne szkliwo kamionkowe na stożek 6 z topnikiem borowym, w częściach wagowych.",
+    "partsOf": "Części surowca {name}",
+    "pasteRecipe": "Wklej recepturę",
+    "resetExample": "Przywróć ilości"
   },
   "about": {
     "title": "O aplikacji Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Należy wpisać treść porady.",
     "fetchFailed": "Wystąpił błąd podczas pobierania porad.",
     "saved": "Porada została dodana.",
-    "saveFailed": "Wystąpił błąd podczas wysyłania porady."
+    "saveFailed": "Wystąpił błąd podczas wysyłania porady.",
+    "filterLabel": "Filtruj porady",
+    "defectsLink": "Widać pęknięcia włoskowate, zbieganie się szkliwa, nakłucia lub odpryskiwanie? Zobacz <basics>wady szkliw w przewodniku Szkliwienie od podstaw</basics> oraz <making>próby w przewodniku Jak przygotować szkliwo</making>."
   },
   "assistants": {
     "title": "Korzystanie z Glazecalc w asystencie AI",

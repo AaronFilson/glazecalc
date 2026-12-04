@@ -34,7 +34,9 @@
     "makingGuide": "Si të përgatisni një glazurë",
     "sourcesHeading": "Burimet",
     "link": "Hapni",
-    "opened": "lexuar më {date}"
+    "opened": "lexuar më {date}",
+    "homeSafety": "Mos helmoni familjen tuaj",
+    "relatedHeading": "Glazura të njohura të ngjashme"
   },
   "local": {
     "heading": "Me materialet tuaja vendase",

@@ -239,6 +239,14 @@ interface Result {
         <button type="button" class="btn btn-light border btn-sm" (click)="fromShelf()">
           {{ t('recipe.solve.fromShelf') }}
         </button>
+        @if (tries().length && shelf.keys() !== null) {
+          <button type="button" class="btn btn-light border btn-sm" (click)="saveToShelf()">
+            {{ t('shelf.savePool') }}
+          </button>
+        }
+        @if (shelfSaved()) {
+          <span class="small muted" role="status">{{ t('shelf.saved') }}</span>
+        }
       </div>
       <gc-recipe-library
         [heading]="t('recipe.tryMaterials.heading')"
@@ -523,7 +531,8 @@ interface Result {
 export class SolvePage implements OnInit {
   private readonly resources = inject(ApiResourceFactory);
   private readonly materials = this.resources.for<Material>('materials');
-  private readonly shelf = inject(ShelfService);
+  protected readonly shelf = inject(ShelfService);
+  protected readonly shelfSaved = signal(false);
   private readonly preferences = inject(PreferencesService);
   private readonly pending = inject(PendingRecipeService);
   private readonly router = inject(Router);
@@ -665,6 +674,21 @@ export class SolvePage implements OnInit {
       .filter((material): material is Material => !!material && !(this.leadOff() && hasLead(material)));
     this.tries.set(materials.map((material) => ({ material, must: false })));
     this.avoid.set([]);
+  }
+
+  protected async saveToShelf(): Promise<void> {
+    if (this.shelf.keys() === null) {
+      await this.shelf.load();
+    }
+    const saved = this.shelf.keys() ?? [];
+    const pool = [...this.standardMaterials(), ...this.myMaterials()];
+    const visibleKeys = new Set(pool.filter((m) => !(this.leadOff() && hasLead(m))).map((m) => libraryKey(m)));
+    const listed = this.tries().map((t) => libraryKey(t.material));
+    const keys = [...new Set([...saved.filter((k) => listed.includes(k) || !visibleKeys.has(k)), ...listed])];
+    this.shelfSaved.set(false);
+    if (await this.shelf.save(keys)) {
+      this.shelfSaved.set(true);
+    }
   }
 
   /** A field's label: "potash (K₂O)", or the formula for an oxide without a common name. */

@@ -56,6 +56,14 @@
       "account": {
         "title": "Konto og indstillinger",
         "text": "Indstillinger, adgangskoden, login i to trin og en download af alt, der gemmes her."
+      },
+      "solve": {
+        "title": "Beregn mod et mål",
+        "text": "Skriv en Seger-formel eller oxidanalyse, og byg en opskrift op af de råvarer, der er på lager."
+      },
+      "assistants": {
+        "title": "AI-assistenter",
+        "text": "Forbind Claude, Copilot, Cursor eller Gemini via MCP for at tjekke kemien eller læse i notesbogen."
       }
     },
     "newHere": "Første gang med Seger-formler? <advice>Siden med glasurråd</advice> forklarer det grundlæggende, og <about>siden Om Glazecalc</about> fortæller, hvordan Glazecalc fungerer."

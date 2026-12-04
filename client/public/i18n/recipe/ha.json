@@ -188,7 +188,8 @@
     "blendName": "Yi haɗi daga {title}",
     "share": "Raba",
     "shareName": "Raba {title}",
-    "showWorking": "Nuna yadda aka lissafa"
+    "showWorking": "Nuna yadda aka lissafa",
+    "quickStart": "Gwada misali:"
   },
   "analysis": {
     "oldCopy": "Tsohuwar sigar Glazecalc ce ta ajiye {name}, ba tare da LOI ɗinsa ba, don haka an bar shi. Sake ƙara shi a girke-girken don a ƙidaya shi.",
@@ -340,7 +341,11 @@
     "showCostHelp": "A kashe yake da farko, don tikitin da aka ba wani kada ya nuna farashi. Yana amfani da farashin da aka ajiye tare da asusunku.",
     "cost": "Kuɗin batch {cost}: {perUnit} a kowane {unit, select, lb {fam} other {kilogiram}} na busasshen glaze, har da masu launi da ƙarin kaya.",
     "costPartial": "Kayan da ke da farashi sun kai {cost}. Babu farashin {list}.",
-    "worked": "Yadda aka lissafa: yadda UMF ke fitowa daga adadin, mataki-mataki, a matsayin takardar aiki"
+    "worked": "Yadda aka lissafa: yadda UMF ke fitowa daga adadin, mataki-mataki, a matsayin takardar aiki",
+    "showQr": "Buga QR code don buɗe wannan girke-girke",
+    "qrAlt": "QR code don buɗe {title}",
+    "copyMarkdown": "Kwafe a matsayin Markdown",
+    "markdownCopied": "An kwafe a matsayin Markdown."
   },
   "cost": {
     "heading": "Kuɗi",
@@ -629,7 +634,8 @@
     "loi": "LOI (raguwar nauyi a wuta)",
     "expansion": "Faɗaɗawa saboda zafi, an lissafa",
     "expansionValue": "{value} ×10⁻⁶ a kowane °C",
-    "expansionNote": "Faɗaɗawar ƙiyasi ne don kwatanta glaze, ba ƙimar da aka auna ba: nauyi kashi na kowane oxide bayan gasa sau coefficient ɗinsa, da coefficients na Digitalfire (waɗanda Glazy ma ke amfani da su, bisa West da Gerrow). Hanyar da take bi daga wani glaze zuwa wani ta fi tabbas fiye da yawan canjin."
+    "expansionNote": "Faɗaɗawar ƙiyasi ne don kwatanta glaze, ba ƙimar da aka auna ba: nauyi kashi na kowane oxide bayan gasa sau coefficient ɗinsa, da coefficients na Digitalfire (waɗanda Glazy ma ke amfani da su, bisa West da Gerrow). Hanyar da take bi daga wani glaze zuwa wani ta fi tabbas fiye da yawan canjin.",
+    "checksHeading": "Abubuwan da za a kula da su"
   },
   "limits": {
     "heading": "Iyakoki",
@@ -995,7 +1001,10 @@
     "failed": "Ba a iya buɗe girke-girken a yanzu ba. Da fatan za ku sake gwadawa.",
     "retry": "Sake gwadawa",
     "about": "Glazecalc lissafin glaze ne kyauta don maginan tukwane.",
-    "aboutLink": "Game da Glazecalc"
+    "aboutLink": "Game da Glazecalc",
+    "saveCopy": "Ajiye kwafi a girke-girkena",
+    "savedCopy": "An ajiye a girke-girkenku.",
+    "batchPlaceholder": "mis. 1000"
   },
   "firing": {
     "heading": "Gasa",

@@ -6,14 +6,17 @@
 //   glazecalc://guides/{language}/{guide}            a guide, as Markdown
 //   glazecalc://guides/{language}/{guide}/{section}  one of its sections
 //   glazecalc://materials/{name}                     a library material, as JSON
+//   glazecalc://famous-glazes/{slug}                 a published famous glaze, as JSON
 //   glazecalc://cones                                the Orton and SK cone charts, as JSON
 import * as z from 'zod';
 import { type McpServer, ResourceNotFoundError, ResourceTemplate } from '@modelcontextprotocol/server';
 import cones from '../../../lib/cones/index.js';
+import famousLib, { type FamousGlaze } from '../../../lib/famous-glazes.js';
 import firingLib from '../../../lib/cones/firing.js';
 import recipe from '../../../lib/recipe/index.js';
 import languages from '../../../lib/regions/languages.js';
-import { guarded, languageArg, ok } from '../common.ts';
+import { siteUrl } from '../../lib/site.ts';
+import { guarded, languageArg, ok, ToolProblem } from '../common.ts';
 import {
   BRITT_GUIDE,
   BRITT_RULE,
@@ -84,13 +87,16 @@ export const coneCharts = () => ({
   note: 'Cones measure heat work, not temperature alone: the figures are for the heating rate each chart states.'
 });
 
+/** Cached published famous glazes (immutable at runtime) so stateless /mcp requests avoid disk I/O. */
+const PUBLISHED_GLAZES = famousLib.publishedGlazes();
+
 export const registerGuides = (server: McpServer): void => {
   server.registerTool(
     'search_guides',
     {
       title: 'Search the guides',
       description:
-        "Searches Glazecalc's plain-language guides for potters (glazing from first principles, making a glaze, safe mixing, safety at home with children and pets, firing a kiln, and a companion to John Britt's free glaze course, in English only) in the language asked for, or in English where that language has no match. Returns each matching section's title, anchor, a short excerpt, its address on the website and its resource URI, which resources/read returns in full. Use it for glaze defects, safety, firing and terms, and cite the address. " +
+        "Searches Glazecalc's plain-language guides for potters (glazing from first principles, making a glaze, safe mixing, safety at home with children and pets, firing a kiln, teaching glaze calculation, and a companion to John Britt's free glaze course, in English only) in the language asked for, or in English where that language has no match. Returns each matching section's title, anchor, a short excerpt, its address on the website and its resource URI, which resources/read returns in full. Use it for glaze defects, safety, firing and terms, and cite the address. " +
         BRITT_RULE,
       inputSchema: z.object({
         query: z
@@ -238,5 +244,147 @@ export const registerGuides = (server: McpServer): void => {
     (uri) => ({
       contents: [{ uri: uri.href, mimeType: 'application/json', text: JSON.stringify(coneCharts(), null, 2) }]
     })
+  );
+
+  const publishedGlazes = PUBLISHED_GLAZES;
+  const proseIn = (prose: FamousGlaze['names'] | undefined, code: string): string | undefined =>
+    prose ? prose[code]?.trim() || prose.en : undefined;
+  const glazeUrl = (slug: string, code: string) =>
+    `${siteUrl()}${languages.languagePrefix(code)}${famousLib.glazePath(slug)}`;
+  const famousSummary = (glaze: FamousGlaze, code: string) => ({
+    slug: glaze.slug,
+    name: proseIn(glaze.names, code)!,
+    nativeName: glaze.native.name,
+    origin: proseIn(glaze.origin, code),
+    period: proseIn(glaze.period, code),
+    summary: proseIn(glaze.summary, code),
+    lead: famousLib.hasLead(glaze),
+    ...(glaze.firing && {
+      firing: {
+        ...(glaze.firing.cone && { cone: glaze.firing.cone }),
+        ...(glaze.firing.celsius !== undefined && { celsius: glaze.firing.celsius }),
+        ...(glaze.firing.atmosphere && { atmosphere: glaze.firing.atmosphere })
+      }
+    }),
+    url: glazeUrl(glaze.slug, code),
+    resource: `glazecalc://famous-glazes/${glaze.slug}`
+  });
+  const famousDetail = (glaze: FamousGlaze, code: string) => ({
+    ...famousSummary(glaze, code),
+    safety: proseIn(glaze.safety, code),
+    ...(glaze.firing?.note && { firingNote: proseIn(glaze.firing.note, code) }),
+    ...(glaze.recipe && {
+      recipe: {
+        tested: Boolean(glaze.recipe.tested),
+        lines: glaze.recipe.lines,
+        ...(glaze.recipe.additives?.length && { additives: glaze.recipe.additives }),
+        ...(glaze.recipe.note && { note: proseIn(glaze.recipe.note, code) })
+      }
+    }),
+    ...(glaze.analysis && {
+      analysis: {
+        oxides: glaze.analysis.oxides,
+        ...(glaze.analysis.additives?.length && { additives: glaze.analysis.additives }),
+        ...(glaze.analysis.note && { note: proseIn(glaze.analysis.note, code) })
+      }
+    }),
+    ...(glaze.leadFree && {
+      leadFree: {
+        tested: glaze.leadFree.tested,
+        celsius: glaze.leadFree.celsius,
+        note: proseIn(glaze.leadFree.note, code),
+        ...(glaze.leadFree.prefer?.length && { prefer: glaze.leadFree.prefer }),
+        ...(glaze.leadFree.additives?.length && { additives: glaze.leadFree.additives })
+      }
+    }),
+    sources: glaze.sources
+  });
+
+  server.registerTool(
+    'list_famous_glazes',
+    {
+      title: 'List famous historical glazes',
+      description:
+        "Lists Glazecalc's published historical and regional ceramic glazes (such as Shino, Oribe, Longquan Celadon, İznik, Seger Porcelain, Albany Slip, Talavera Poblana and Jaipur Blue Pottery), with each glaze's slug, firing, summary and website URL in the requested language.",
+      inputSchema: z.object({
+        query: z
+          .string()
+          .max(MOST_QUERY)
+          .optional()
+          .describe('Optional filter matching slug, name, origin, period or summary.'),
+        language: languageArg
+      }),
+      annotations: READ_ONLY
+    },
+    async ({ query, language }) =>
+      guarded(async () => {
+        const code = languageOf(language);
+        const needle = query?.trim().toLowerCase();
+        const items = publishedGlazes
+          .map((glaze) => famousSummary(glaze, code))
+          .filter(
+            (item) =>
+              !needle ||
+              [item.slug, item.name, item.nativeName, item.origin, item.period, item.summary]
+                .filter(Boolean)
+                .some((text) => text!.toLowerCase().includes(needle))
+          );
+        return ok({ language: code, count: items.length, glazes: items });
+      })
+  );
+
+  server.registerTool(
+    'get_famous_glaze',
+    {
+      title: 'Get a famous glaze',
+      description:
+        'Returns one published historical or regional ceramic glaze in full: its origin, period, firing, safety notes, traditional recipe or archaeometric oxide analysis (historical lead glazes carry no mixable lead recipe, only their historic analysis and lead-free guidance), and primary scholarly/supplier citations, with its website URL to cite.',
+      inputSchema: z.object({
+        slug: z
+          .string()
+          .min(1)
+          .max(100)
+          .describe('Glaze slug from list_famous_glazes, such as "shino" or "seger-porcelain".'),
+        language: languageArg
+      }),
+      annotations: READ_ONLY
+    },
+    async ({ slug, language }) =>
+      guarded(async () => {
+        const code = languageOf(language);
+        const cleaned = slug.trim().toLowerCase();
+        const found = publishedGlazes.find((g) => g.slug === cleaned);
+        if (!found)
+          throw new ToolProblem(`No published famous glaze has slug "${slug}". Call list_famous_glazes first.`);
+        return ok(famousDetail(found, code));
+      })
+  );
+
+  server.registerResource(
+    'famous-glaze',
+    new ResourceTemplate('glazecalc://famous-glazes/{slug}', {
+      list: undefined,
+      complete: {
+        slug: (value: string) =>
+          publishedGlazes.map((glaze) => glaze.slug).filter((s) => s.startsWith(value.toLowerCase()))
+      }
+    }),
+    {
+      title: 'A famous historical glaze',
+      description:
+        'A published historical or regional glaze from Glazecalc, as JSON, with its recipe or archaeometric analysis, firing, safety notes and primary sources.',
+      mimeType: 'application/json',
+      cacheHint: AN_HOUR
+    },
+    (uri, variables) => {
+      const slug = one(variables.slug).toLowerCase();
+      const found = publishedGlazes.find((glaze) => glaze.slug === slug);
+      if (!found) throw new ResourceNotFoundError(uri.href, `No famous glaze at ${uri.href}.`);
+      return {
+        contents: [
+          { uri: uri.href, mimeType: 'application/json', text: JSON.stringify(famousDetail(found, 'en'), null, 2) }
+        ]
+      };
+    }
   );
 };

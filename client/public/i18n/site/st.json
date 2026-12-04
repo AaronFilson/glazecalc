@@ -40,7 +40,15 @@
     "umfGroups": "Di-flux di etsa hore glaze e qhibidihe, alumina e tiisa glaze e qhibidihileng, mme silica e etsa galase. Ho bapisa dihlopha tseo tse tharo ho hlalosa hore na hobaneng glaze e le nngwe e benya mme e nngwe e le matte, kapa hobaneng e nngwe e phalla ha e nngwe e dula sebakeng sa yona, mme ho bontsha mokgwa wa ho nkela motswako o sa rekisweng hape sebaka.",
     "readAdvice": "Bala dikeletso tse ding tsa glaze",
     "closingHeading": "E lokile ha o se o lokile.",
-    "closingText": "Leka sebadi hona jwale, ebe o etsa akhaonto ho boloka seo o se entseng."
+    "closingText": "Leka sebadi hona jwale, ebe o etsa akhaonto ho boloka seo o se entseng.",
+    "presetLeach": "Glaze ya Leach 4321",
+    "presetLeachTitle": "Celadon ya Leach 4321",
+    "presetCone6": "Cone 6 e hlakileng",
+    "presetCone6Title": "Cone 6 e hlakileng",
+    "presetCone6Caption": "Glaze ya stoneware e hlakileng ya cone 6 e nang le flux ya boron, ka dikarolo ka boima.",
+    "partsOf": "Dikarolo tsa {name}",
+    "pasteRecipe": "Kopitsa recipe ka hare",
+    "resetExample": "Seta bongata botjha"
   },
   "about": {
     "title": "Ka Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Ngola keletso.",
     "fetchFailed": "Ho bile le phoso ha ho fumanwa tlhahisoleseding ya dikeletso.",
     "saved": "Katleho ya ho kenya direkotong tsa dikeletso.",
-    "saveFailed": "Ho bile le phoso ha ho romelwa tlhahisoleseding ya dikeletso."
+    "saveFailed": "Ho bile le phoso ha ho romelwa tlhahisoleseding ya dikeletso.",
+    "filterLabel": "Sefa dikeletso",
+    "defectsLink": "Na o bona crazing, crawling, pinholing kapa shivering? Bona <basics>bokowa ba glaze ho Ho kenya glaze ho tloha metheong</basics> le <making>teko ho Mokgwa wa ho etsa glaze</making>."
   },
   "assistants": {
     "title": "Sebedisa Glazecalc ho tswa ho mothusi wa hao wa AI",

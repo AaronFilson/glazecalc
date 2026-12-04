@@ -40,7 +40,15 @@
     "umfGroups": "Smeltmiddelen laten het glazuur smelten, aluminiumoxide maakt het gesmolten glazuur taaier en siliciumoxide vormt het glas. Als u die drie groepen vergelijkt, ziet u waarom het ene glazuur glanzend is en het andere mat, of waarom het ene loopt terwijl het andere blijft staan, en hoe u een grondstof vervangt die niet meer wordt verkocht.",
     "readAdvice": "Meer glazuuradvies lezen",
     "closingHeading": "Begin wanneer u wilt.",
-    "closingText": "Probeer de calculator nu en maak daarna een account aan om te bewaren wat u hebt gemaakt."
+    "closingText": "Probeer de calculator nu en maak daarna een account aan om te bewaren wat u hebt gemaakt.",
+    "presetLeach": "Leach 4321 (celadon)",
+    "presetLeachTitle": "Leach 4321-celadon",
+    "presetCone6": "Kegel 6 transparant",
+    "presetCone6Title": "Kegel 6 transparant",
+    "presetCone6Caption": "Een met boor gesmolten transparant steengoedglazuur voor kegel 6, in gewichtsdelen.",
+    "partsOf": "Delen van {name}",
+    "pasteRecipe": "Een recept plakken",
+    "resetExample": "Hoeveelheden herstellen"
   },
   "about": {
     "title": "Over Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Schrijf het advies.",
     "fetchFailed": "Het ophalen van de adviezen is niet gelukt.",
     "saved": "Het advies is toegevoegd.",
-    "saveFailed": "Het opslaan van het advies is niet gelukt."
+    "saveFailed": "Het opslaan van het advies is niet gelukt.",
+    "filterLabel": "Advies filteren",
+    "defectsLink": "Ziet u haarscheuren, samentrekken, speldenprikken of afspringen? Zie <basics>glazuurfouten in Glazuren vanaf de basis</basics> en <making>testen in Een glazuur aanmaken</making>."
   },
   "assistants": {
     "title": "Glazecalc gebruiken vanuit uw AI-assistent",

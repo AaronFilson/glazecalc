@@ -40,7 +40,15 @@
     "umfGroups": "Flux ń mú glaze yọ́, alumina ń mú ohun tó yọ́ le, silica sì ń ṣe dígí. Fífi ẹgbẹ́ mẹ́tẹ̀ẹ̀ta wọ̀nyí wé ara wọn ń ṣàlàyé ìdí tí glaze kan fi ń dán tí òmíràn kò dán (matte), tàbí ìdí tí ọ̀kan fi ń ṣàn nígbà tí òmíràn dúró sí ààyè rẹ̀, ó sì ń fi bí a ṣe lè rọ́pò ohun èlò tí wọn kò tà mọ́ hàn.",
     "readAdvice": "Ka ìmọ̀ràn glaze sí i",
     "closingHeading": "Ó ti ṣetán nígbàkígbà tí ẹ bá ṣetán.",
-    "closingText": "Ẹ dán ẹ̀rọ ìṣirò wò báyìí, lẹ́yìn náà ẹ ṣẹ̀dá àkáǹtì láti pa ohun tí ẹ ṣe mọ́."
+    "closingText": "Ẹ dán ẹ̀rọ ìṣirò wò báyìí, lẹ́yìn náà ẹ ṣẹ̀dá àkáǹtì láti pa ohun tí ẹ ṣe mọ́.",
+    "presetLeach": "Glaze Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Cone 6 tí ó mọ́ kedere",
+    "presetCone6Title": "Cone 6 tí ó mọ́ kedere",
+    "presetCone6Caption": "Glaze stoneware tí ó mọ́ kedere ti cone 6 tí a fi boron ṣe flux rẹ̀, ní ìpín nípa ìwọ̀n.",
+    "partsOf": "Ìpín {name}",
+    "pasteRecipe": "Lẹ ìlànà kan mọ́ ọn",
+    "resetExample": "Tún àwọn ìwọ̀n ṣètò"
   },
   "about": {
     "title": "Nípa Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Ẹ kọ ìmọ̀ràn náà.",
     "fetchFailed": "Àṣìṣe kan wáyé nígbà tí a ń mú ìmọ̀ràn wá.",
     "saved": "A ti fi kún àkọsílẹ̀ ìmọ̀ràn.",
-    "saveFailed": "Àṣìṣe kan wáyé nígbà tí a ń fi ìmọ̀ràn náà ránṣẹ́."
+    "saveFailed": "Àṣìṣe kan wáyé nígbà tí a ń fi ìmọ̀ràn náà ránṣẹ́.",
+    "filterLabel": "Ṣẹ́ ìmọ̀ràn",
+    "defectsLink": "Ṣé ẹ ń rí crazing, crawling, pinholing tàbí shivering? Ẹ wo <basics>àwọn àbùkù glaze nínú Ìpìlẹ̀ glaze</basics> àti <making>ìdánwò nínú Bí a ṣe ń ṣe glaze</making>."
   },
   "assistants": {
     "title": "Ẹ lo Glazecalc láti inú olùrànlọ́wọ́ AI yín",

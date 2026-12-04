@@ -40,7 +40,15 @@
     "umfGroups": "Talila povzročijo, da se glazura stali, glinica naredi talino bolj viskozno, kremenica pa tvori steklo. Primerjava teh treh skupin pojasni, zakaj je ena glazura sijajna in druga mat ali zakaj ena steče, druga pa ostane na mestu, in pokaže, kako nadomestiti surovino, ki se ne prodaja več.",
     "readAdvice": "Več nasvetov za glazure",
     "closingHeading": "Na voljo, kadar ste pripravljeni.",
-    "closingText": "Preizkusite kalkulator zdaj, nato pa ustvarite račun, da ohranite, kar ste naredili."
+    "closingText": "Preizkusite kalkulator zdaj, nato pa ustvarite račun, da ohranite, kar ste naredili.",
+    "presetLeach": "Leach 4321 celadon",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Prozorna za stožec 6",
+    "presetCone6Title": "Prozorna glazura za stožec 6",
+    "presetCone6Caption": "Prozorna glazura za kamenino za stožec 6 z borovim talilom, v masnih delih.",
+    "partsOf": "Deli surovine {name}",
+    "pasteRecipe": "Prilepi recept",
+    "resetExample": "Ponastavi količine"
   },
   "about": {
     "title": "O aplikaciji Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Napišite nasvet.",
     "fetchFailed": "Pri pridobivanju nasvetov je prišlo do napake.",
     "saved": "Nasvet je uspešno dodan.",
-    "saveFailed": "Pri pošiljanju nasveta je prišlo do napake."
+    "saveFailed": "Pri pošiljanju nasveta je prišlo do napake.",
+    "filterLabel": "Filter nasvetov",
+    "defectsLink": "Opažate lasaste razpoke, krčenje glazure, luknjice ali luščenje? Glejte <basics>napake glazure v vodniku Glaziranje od osnov</basics> in <making>preizkušanje v vodniku Kako pripraviti glazuro</making>."
   },
   "assistants": {
     "title": "Uporaba Glazecalc v pomočniku z umetno inteligenco",

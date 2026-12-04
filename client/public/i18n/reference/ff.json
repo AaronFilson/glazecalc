@@ -6,7 +6,9 @@
     "lead": "Kuutorɗe {count} gonɗe e bibliyoteek standard Glazecalc, gila e feldspaths e loopal haa e frittes e iwdiiji bore, kala heen ina jogii analyse oxydes mum e caɗeele mum.",
     "intro": "Kala resoo e Glazecalc ina waawi huutoraade ɗee kuutorɗe. Kala hello ina rokka analyse oxydes e ballal formule unitaire ɗo Glazecalc gollortoo gila heen, caɗeele ɗee no bibliyoteek oo winndiri ɗum en nii, e ɗo limooje ɗee ngummii.",
     "careAbout": "Ko adii nde memataa hay kuutorgal émail gootal, janngu <mixing>Jillude e hisnaade e henndu moƴƴu</mixing> e <home>Hoto tooke ɓesngu maa</home>.",
-    "own": "Kuutorɗe maa, mooftaaɗe e konte maa, ngonii ko e <own>hello Kuutorɗe ndee</own>. <cones>Tablo cônes oo</cones> ina limta nguleeki cônes."
+    "own": "Kuutorɗe maa, mooftaaɗe e konte maa, ngonii ko e <own>hello Kuutorɗe ndee</own>. <cones>Tablo cônes oo</cones> ina limta nguleeki cônes.",
+    "filterLabel": "Seɗ kuutorɗe",
+    "filterPlaceholder": "Innde, innde nanndunde walla formule"
   },
   "material": {
     "lead": "Kuutorgal standard e bibliyoteek Glazecalc: analyse oxydes mum, ballal mum e formule unitaire e caɗeele mum.",
@@ -47,7 +49,8 @@
     "useHeading": "Huutoro ngal e resoo",
     "use": "Ɓeydu {name} e resoo e kuutorɗo hiisa Glazecalc ngam yiyde ko o waɗata e formule unitaire émail.",
     "useLink": "Uddit kuutorɗo hiisa resoo oo",
-    "allLink": "Kuutorɗe standard fof"
+    "allLink": "Kuutorɗe standard fof",
+    "usedInFamous": "Huutoraama e émaux lolluɗi"
   },
   "cones": {
     "crumb": "Tablo cônes",

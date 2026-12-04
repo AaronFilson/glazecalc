@@ -40,7 +40,15 @@
     "umfGroups": "I fondenti fanno fondere lo smalto, l’allumina rende più viscoso lo smalto fuso e la silice forma il vetro. Confrontare questi tre gruppi spiega perché uno smalto è lucido e un altro opaco, o perché uno cola mentre un altro resta al suo posto, e mostra come sostituire un materiale che non è più in vendita.",
     "readAdvice": "Leggi altri consigli sugli smalti",
     "closingHeading": "Pronto quando vuole.",
-    "closingText": "Provare subito il calcolatore, poi creare un account per conservare ciò che si è fatto."
+    "closingText": "Provare subito il calcolatore, poi creare un account per conservare ciò che si è fatto.",
+    "presetLeach": "Celadon Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Cristallina cono 6",
+    "presetCone6Title": "Cristallina a cono 6",
+    "presetCone6Caption": "Una cristallina per gres a cono 6 con il boro come fondente, in parti in peso.",
+    "partsOf": "Parti di {name}",
+    "pasteRecipe": "Incolla una ricetta",
+    "resetExample": "Reimposta le quantità"
   },
   "about": {
     "title": "Informazioni su Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Scrivere il consiglio.",
     "fetchFailed": "Si è verificato un errore nel caricamento dei consigli.",
     "saved": "Aggiunta ai consigli riuscita.",
-    "saveFailed": "Si è verificato un errore nell’invio del consiglio."
+    "saveFailed": "Si è verificato un errore nell’invio del consiglio.",
+    "filterLabel": "Filtra i consigli",
+    "defectsLink": "Si notano cavillatura, ritiro dello smalto, puntinatura o scagliatura? Vedere <basics>i difetti degli smalti in Lo smalto dai principi di base</basics> e <making>le prove in Come preparare uno smalto</making>."
   },
   "assistants": {
     "title": "Usare Glazecalc con il Suo assistente IA",

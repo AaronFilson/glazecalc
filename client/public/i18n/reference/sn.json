@@ -6,7 +6,9 @@
     "lead": "Zvinhu {count} zviri muraibhurari yakajairwa yeGlazecalc, kubva kuma feldspar nemadongo kusvika kumafrit nezvinhu zveboron, chimwe nechimwe chiine kuongorora kwacho kweoxide nengozi dzacho.",
     "intro": "Recipe yega yega muGlazecalc inogona kushandisa zvinhu izvi. Peji rega rega rinopa kuongorora kweoxide nemugove weunity zvinoshandiswa neGlazecalc, ngozi sezvadzakanyorwa muraibhurari, nekuti nhamba dzakabva kupi.",
     "careAbout": "Musati mabata chero chinhu chekugadzira glaze, verengai <mixing>Kusanganisa zvakachengeteka nemhepo</mixing> ne <home>Usaisa chepfu mumhuri yako</home>.",
-    "own": "Zvinhu zvako zvaunazvo, zvakachengetwa muakaunti yako, zviri pa <own>peji reZvinhu</own>. <cones>Chati yecone</cones> inoratidza tembiricha dzecone."
+    "own": "Zvinhu zvako zvaunazvo, zvakachengetwa muakaunti yako, zviri pa <own>peji reZvinhu</own>. <cones>Chati yecone</cones> inoratidza tembiricha dzecone.",
+    "filterLabel": "Sefa zvinhu",
+    "filterPlaceholder": "Zita, rimwe zita kana formula"
   },
   "material": {
     "lead": "Chinhu chakajairwa muraibhurari yeGlazecalc: kuongorora kwacho kweoxide, mugove wacho weunity nengozi dzacho.",
@@ -47,7 +49,8 @@
     "useHeading": "Chishandise murecipe",
     "use": "Wedzerai {name} kurecipe mukalkuleta yeGlazecalc kuti muone zvainoita kuunity formula yeglaze.",
     "useLink": "Vhura kalkuleta yerecipe",
-    "allLink": "Zvinhu zvese zvakajairwa"
+    "allLink": "Zvinhu zvese zvakajairwa",
+    "usedInFamous": "Inoshandiswa mumaglaze akakurumbira"
   },
   "cones": {
     "crumb": "Chati yecone",

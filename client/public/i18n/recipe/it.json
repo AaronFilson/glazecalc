@@ -188,7 +188,8 @@
     "blendName": "Crea una miscela da {title}",
     "share": "Condividi",
     "shareName": "Condividi {title}",
-    "showWorking": "Mostra i calcoli"
+    "showWorking": "Mostra i calcoli",
+    "quickStart": "Provare un esempio:"
   },
   "analysis": {
     "oldCopy": "{name} è stato salvato da una versione precedente di Glazecalc, senza la sua perdita al fuoco (P.F.), quindi è escluso. Aggiungerlo di nuovo alla ricetta per conteggiarlo.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Disattivato per impostazione predefinita, così una scheda consegnata a qualcuno non mostra prezzi. Usa i prezzi conservati con il Suo account.",
     "cost": "Costo della pesata {cost}: {perUnit} per {unit, select, lb {libbra} other {chilogrammo}} di smalto secco, coloranti e additivi compresi.",
     "costPartial": "I materiali con prezzo costano {cost}. Nessun prezzo per {list}.",
-    "worked": "I calcoli: come la formula di Seger deriva dalle quantità, passo per passo, come foglio di calcolo"
+    "worked": "I calcoli: come la formula di Seger deriva dalle quantità, passo per passo, come foglio di calcolo",
+    "showQr": "Stampa il codice QR per aprire questa ricetta",
+    "qrAlt": "Codice QR per aprire «{title}»",
+    "copyMarkdown": "Copia come Markdown",
+    "markdownCopied": "Copiato come Markdown."
   },
   "cost": {
     "heading": "Costo",
@@ -629,7 +634,8 @@
     "loi": "Perdita al fuoco",
     "expansion": "Dilatazione termica, calcolata",
     "expansionValue": "{value} ×10⁻⁶ per °C",
-    "expansionNote": "La dilatazione è una stima per confrontare gli smalti, non un valore misurato: la percentuale in peso di ogni ossido cotto moltiplicata per il suo coefficiente, con i coefficienti di Digitalfire (che usa anche Glazy, secondo West e Gerrow). Il verso in cui cambia da uno smalto all’altro è più certo dell’entità del cambiamento."
+    "expansionNote": "La dilatazione è una stima per confrontare gli smalti, non un valore misurato: la percentuale in peso di ogni ossido cotto moltiplicata per il suo coefficiente, con i coefficienti di Digitalfire (che usa anche Glazy, secondo West e Gerrow). Il verso in cui cambia da uno smalto all’altro è più certo dell’entità del cambiamento.",
+    "checksHeading": "A cosa fare attenzione"
   },
   "limits": {
     "heading": "Limiti",
@@ -995,7 +1001,10 @@
     "failed": "Al momento non è stato possibile aprire la ricetta. Riprovare.",
     "retry": "Riprova",
     "about": "Glazecalc è un calcolatore di smalti gratuito per ceramisti.",
-    "aboutLink": "Informazioni su Glazecalc"
+    "aboutLink": "Informazioni su Glazecalc",
+    "saveCopy": "Salva una copia nelle mie ricette",
+    "savedCopy": "Salvata nelle proprie ricette.",
+    "batchPlaceholder": "ad es. 1000"
   },
   "firing": {
     "heading": "Cottura",

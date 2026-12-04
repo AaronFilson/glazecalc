@@ -34,7 +34,9 @@
     "makingGuide": "Ubuyobozi bwo gukora ikoti",
     "sourcesHeading": "Amasoko",
     "link": "Fungura",
-    "opened": "yasomwe {date}"
+    "opened": "yasomwe {date}",
+    "homeSafety": "Ntukagirire uburozi umuryango wawe",
+    "relatedHeading": "Amakoti azwi bifitanye isano"
   },
   "local": {
     "heading": "Hamwe n’ibikoresho byo mu gace kawe",

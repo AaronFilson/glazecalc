@@ -40,7 +40,15 @@
     "umfGroups": "Fundentekunam esmalteta chulluchin, alúminam chullusqata sinchiyachin, sílicetaq vidriota ruran. Chay kimsa huñukunata tupachispam yachakun imarayku huk esmalte lliphiq, huktaq mana lliphiq (mate), utaq imarayku huk suruchkan hukñataq takyan, hinallataq manaña rantikuq materialta imaynata rantichanata rikuchin.",
     "readAdvice": "Astawan esmalte yuyaychaykunata ñawinchay",
     "closingHeading": "Listom kachkhan, qam munaptiyki.",
-    "closingText": "Kunan calculadorata pruebay, chaymanta rurasqaykita waqaychanaykipaq cuentata kichay."
+    "closingText": "Kunan calculadorata pruebay, chaymanta rurasqaykita waqaychanaykipaq cuentata kichay.",
+    "presetLeach": "Leachpa 4321",
+    "presetLeachTitle": "Leachpa 4321 celadón",
+    "presetCone6": "Cono 6 chuya esmalte",
+    "presetCone6Title": "Cono 6 chuya esmalte",
+    "presetCone6Caption": "Borowan chulluchisqa cono 6 chuya stoneware esmalte, llasapi partekuna.",
+    "partsOf": "{name} materialpa partenkuna",
+    "pasteRecipe": "Huk ruranata ch’aqtay",
+    "resetExample": "Hayk’akunata kutichiy"
   },
   "about": {
     "title": "Glazecalcmanta",
@@ -294,7 +302,9 @@
     "contentMissing": "Yuyaychayta qillqay.",
     "fetchFailed": "Yuyaychay willakuyta apamuypi huk pantaymi karqan.",
     "saved": "Yuyaychay qillqasqakunamanmi allinta yapakurqan.",
-    "saveFailed": "Yuyaychay willakuyta kachaypi huk pantaymi karqan."
+    "saveFailed": "Yuyaychay willakuyta kachaypi huk pantaymi karqan.",
+    "filterLabel": "Yuyaychaykunata filtray",
+    "defectsLink": "Cuarteadota, qhichiyayta, huch’uy t’uqukunata utaq shiveringta rikuchkankichu? <basics>Esmalte yachaypa qallariynin qillqapi esmalte pantaykunata</basics>, <making>Imaynatataq esmalteta ruranki qillqapi pruebaytapas</making> qhaway."
   },
   "assistants": {
     "title": "Glazecalcta AI yanapaqniykimanta llamk'achiy",

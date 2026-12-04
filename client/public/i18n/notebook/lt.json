@@ -56,6 +56,14 @@
       "account": {
         "title": "Paskyra ir nustatymai",
         "text": "Nustatymai, jūsų slaptažodis, dviejų žingsnių prisijungimas ir visko, ką čia laikote, atsisiuntimas."
+      },
+      "solve": {
+        "title": "Receptas pagal tikslą",
+        "text": "Įveskite Segerio formulę arba oksidų analizę ir sudarykite receptą iš turimų žaliavų."
+      },
+      "assistants": {
+        "title": "Dirbtinio intelekto asistentai",
+        "text": "Prijunkite Claude, Copilot, Cursor arba Gemini per MCP, kad patikrintumėte cheminę sudėtį arba perskaitytumėte sąsiuvinį."
       }
     },
     "newHere": "Segerio formulė jums nauja? <advice>Patarimų puslapyje</advice> paaiškinti pagrindai, o <about>puslapyje apie programą</about> – kaip veikia Glazecalc."

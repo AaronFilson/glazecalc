@@ -40,7 +40,15 @@
     "umfGroups": "Sulandajad panevad glasuuri sulama, alumiiniumoksiid muudab sulatise jäigemaks ja ränidioksiid moodustab klaasi. Nende kolme rühma võrdlemine selgitab, miks üks glasuur on läikiv ja teine matt või miks üks voolab, teine aga püsib paigal, ning näitab, kuidas asendada toorainet, mida enam ei müüda.",
     "readAdvice": "Loe veel glasuurinõuandeid",
     "closingHeading": "Alustage, kui olete valmis.",
-    "closingText": "Proovige kalkulaatorit kohe ja looge siis konto, et tehtu säilitada."
+    "closingText": "Proovige kalkulaatorit kohe ja looge siis konto, et tehtu säilitada.",
+    "presetLeach": "Leach 4321 (seladon)",
+    "presetLeachTitle": "Leach 4321 seladon",
+    "presetCone6": "Koonus 6 läbipaistev",
+    "presetCone6Title": "Koonus 6 läbipaistev",
+    "presetCone6Caption": "Boorisulandajaga läbipaistev kivikeraamikaglasuur koonusele 6, massiosades.",
+    "partsOf": "Tooraine {name} osad",
+    "pasteRecipe": "Kleebi retsept",
+    "resetExample": "Lähtesta kogused"
   },
   "about": {
     "title": "Teave Glazecalci kohta",
@@ -294,7 +302,9 @@
     "contentMissing": "Kirjutage nõuanne.",
     "fetchFailed": "Nõuannete laadimisel tekkis viga.",
     "saved": "Nõuanne on lisatud.",
-    "saveFailed": "Nõuande saatmisel tekkis viga."
+    "saveFailed": "Nõuande saatmisel tekkis viga.",
+    "filterLabel": "Filtreeri nõuandeid",
+    "defectsLink": "Kas esineb juuspragunemist, glasuuri kokkutõmbumist, nõelaauke või koorumist? Vaadake <basics>glasuurivigu juhendis „Glasuurimise alused“</basics> ja <making>katsetamist juhendis „Glasuuri valmistamine“</making>."
   },
   "assistants": {
     "title": "Glazecalci kasutamine tehisintellekti assistendiga",

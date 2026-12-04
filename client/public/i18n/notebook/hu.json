@@ -56,6 +56,14 @@
       "account": {
         "title": "Fiók és beállítások",
         "text": "Beállítások, a jelszava, a kétlépéses bejelentkezés, és mindazok letöltése, amit itt őriz."
+      },
+      "solve": {
+        "title": "Számítás célérték szerint",
+        "text": "Írjon be egy Seger-képletet vagy oxidos összetételt, és állítson össze receptet a meglévő nyersanyagaiból."
+      },
+      "assistants": {
+        "title": "MI-asszisztensek",
+        "text": "Kapcsolja össze a Claude, Copilot, Cursor vagy Gemini asszisztenst MCP-n keresztül a kémia ellenőrzéséhez vagy a műhelyfüzete olvasásához."
       }
     },
     "newHere": "Most ismerkedik a Seger-képlettel? A <advice>tanácsok oldala</advice> elmagyarázza az alapokat, az <about>alkalmazásról szóló oldal</about> pedig azt, hogyan működik a Glazecalc."

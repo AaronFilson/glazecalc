@@ -40,7 +40,15 @@
     "umfGroups": "Tavivá spôsobujú, že sa glazúra taví, oxid hlinitý zvyšuje viskozitu taveniny a oxid kremičitý tvorí sklo. Porovnanie týchto troch skupín vysvetľuje, prečo je jedna glazúra lesklá a iná matná alebo prečo jedna steká a iná zostane na mieste, a ukazuje, ako nahradiť surovinu, ktorá sa už nepredáva.",
     "readAdvice": "Prečítať ďalšie rady ku glazúram",
     "closingHeading": "Môžete začať, kedykoľvek budete chcieť.",
-    "closingText": "Vyskúšajte kalkulačku hneď teraz a potom si vytvorte účet, aby ste si ponechali, čo ste vytvorili."
+    "closingText": "Vyskúšajte kalkulačku hneď teraz a potom si vytvorte účet, aby ste si ponechali, čo ste vytvorili.",
+    "presetLeach": "Seladon Leach 4321",
+    "presetLeachTitle": "Seladon Leach 4321",
+    "presetCone6": "Transparentná kužeľ 6",
+    "presetCone6Title": "Transparentná na kužeľ 6",
+    "presetCone6Caption": "Transparentná kameninová glazúra na kužeľ 6 tavená bórom, v hmotnostných dieloch.",
+    "partsOf": "Diely suroviny {name}",
+    "pasteRecipe": "Vložiť recept",
+    "resetExample": "Obnoviť pôvodné množstvá"
   },
   "about": {
     "title": "O aplikácii Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Napíšte text rady.",
     "fetchFailed": "Pri načítaní rád nastala chyba.",
     "saved": "Rada bola úspešne pridaná.",
-    "saveFailed": "Pri odosielaní rady nastala chyba."
+    "saveFailed": "Pri odosielaní rady nastala chyba.",
+    "filterLabel": "Filtrovať rady",
+    "defectsLink": "Objavuje sa trhlinkovanie, stiahnutie glazúry, vpichy alebo odlupovanie? Pozrite si <basics>chyby glazúry v príručke Glazovanie od základov</basics> a <making>skúšanie v príručke Ako pripraviť glazúru</making>."
   },
   "assistants": {
     "title": "Glazecalc vo vašom AI asistentovi",

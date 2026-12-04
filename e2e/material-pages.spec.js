@@ -63,7 +63,7 @@ test.describe('a material page in German', () => {
     await page.locator('#confirmation').fill('password123');
     await page.locator('#main form button[type="submit"]').click();
     await expect(page).toHaveURL(/\/de\/materials\/silica$/);
-    await expect(page.locator('h1')).toHaveText('Silica');
+    await expect(page.locator('h1')).toHaveText('Quarzmehl (Silica)');
     // Signed in with an account now: no offer to make one.
     await expect(page.locator('#material-signup')).toHaveCount(0);
 

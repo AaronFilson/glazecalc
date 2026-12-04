@@ -15,12 +15,13 @@
 // the trial's token is the only way in. Expired trials are removed by
 // server/lib/guest_sweeper.ts; server/lib/guest_limits.ts caps what they keep.
 //
-// GUEST_TRIAL=off turns trials off; GUEST_MAX_ACTIVE (500) caps how many run at once.
+// GUEST_TRIAL=off turns trials off; GUEST_MAX_ACTIVE (5000) caps how many run at once.
 import crypto from 'node:crypto';
 import express from 'express';
 import * as email from '../lib/email.ts';
 import * as emailLinks from '../lib/email_links.ts';
 import { names } from '../lib/guest_names.ts';
+import { sweepExpiredGuestsOnDemand } from '../lib/guest_sweeper.ts';
 import jwtAuth, { userOf } from '../lib/jwt_auth.ts';
 import { isDuplicateKey } from '../lib/mongo_errors.ts';
 import * as password from '../lib/password.ts';
@@ -35,7 +36,7 @@ const TRIAL_DAYS = 14;
 const PLAIN_TRIES = 5;
 const ALL_TRIES = 10;
 
-const maxActive = (): number => Number(process.env.GUEST_MAX_ACTIVE) || 500;
+const maxActive = (): number => Number(process.env.GUEST_MAX_ACTIVE) || 5000;
 
 const guestRouter = express.Router();
 export default guestRouter;
@@ -43,8 +44,12 @@ export default guestRouter;
 guestRouter.post('/', limits.guest, async (req, res) => {
   if (process.env.GUEST_TRIAL === 'off') return res.status(404).json(say('not-found'));
   const now = new Date();
-  if ((await User.countDocuments({ guest: true, expiresAt: { $gt: now } })) >= maxActive()) {
-    return res.status(503).json(say('trials-full'));
+  const cap = maxActive();
+  if ((await User.countDocuments({ guest: true, expiresAt: { $gt: now } })) >= cap) {
+    const freed = await sweepExpiredGuestsOnDemand(now);
+    if (!freed || (await User.countDocuments({ guest: true, expiresAt: { $gt: now } })) >= cap) {
+      return res.status(503).json(say('trials-full'));
+    }
   }
   const unusable = await password.hash(crypto.randomBytes(32).toString('base64url'));
   const expiresAt = new Date(now.getTime() + TRIAL_DAYS * 24 * 60 * 60 * 1000);

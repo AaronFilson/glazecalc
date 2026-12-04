@@ -56,6 +56,14 @@
       "account": {
         "title": "Konto ja seaded",
         "text": "Seaded, teie parool, kaheastmeline sisselogimine ja kõige, mida siin hoiate, allalaadimine."
+      },
+      "solve": {
+        "title": "Lahendamine sihi järgi",
+        "text": "Sisestage Segeri valem või oksiidanalüüs ja koostage retsept toorainetest, mis teil on."
+      },
+      "assistants": {
+        "title": "Tehisintellekti assistendid",
+        "text": "Ühendage Claude, Copilot, Cursor või Gemini MCP kaudu, et kontrollida keemilist koostist või lugeda oma märkmikku."
       }
     },
     "newHere": "Kas Segeri valem on teile uus? <advice>Nõuannete leht</advice> selgitab põhitõdesid ja <about>teabeleht</about> räägib, kuidas Glazecalc töötab."

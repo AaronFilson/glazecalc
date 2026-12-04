@@ -34,7 +34,9 @@
     "makingGuide": "Eine Glasur ansetzen",
     "sourcesHeading": "Quellen",
     "link": "Öffnen",
-    "opened": "gelesen am {date}"
+    "opened": "gelesen am {date}",
+    "homeSafety": "Vergiften Sie Ihre Familie nicht",
+    "relatedHeading": "Verwandte berühmte Glasuren"
   },
   "local": {
     "heading": "Mit Ihren örtlichen Rohstoffen",

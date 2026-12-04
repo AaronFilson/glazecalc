@@ -60,7 +60,8 @@
     "accountTitle": "Votre compte et vos paramètres",
     "trash": "Corbeille",
     "signOut": "Se déconnecter",
-    "createAccount": "Créer un compte gratuit"
+    "createAccount": "Créer un compte gratuit",
+    "tryCalculator": "Essayer le calculateur"
   },
   "trial": {
     "label": "Votre période d’essai",
@@ -73,7 +74,9 @@
     "discardFailed": "Impossible d’abandonner l’essai. Veuillez réessayer."
   },
   "signedOut": {
-    "recipeLost": "Votre session a été fermée avant l’enregistrement des modifications apportées à « {title} » : elles sont perdues."
+    "recipeLost": "Votre session a été fermée avant l’enregistrement des modifications apportées à « {title} » : elles sont perdues.",
+    "recipeWaiting": "Votre session a pris fin avant l’enregistrement de « {title} ». Reconnectez-vous ici pour la restaurer.",
+    "recipeRestored": "Vos modifications non enregistrées dans « {title} » ont été restaurées."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Impossible de charger vos matières disponibles. Veuillez réessayer.",
-    "saveFailed": "Impossible d’enregistrer vos matières disponibles. Veuillez réessayer."
+    "saveFailed": "Impossible d’enregistrer vos matières disponibles. Veuillez réessayer.",
+    "onHand": "En stock",
+    "manageOnHand": "Marquer les matières disponibles",
+    "savePool": "Enregistrer comme mes matières disponibles",
+    "saved": "Enregistré dans vos matières disponibles."
   },
   "notice": {
     "label": "À propos de cette traduction",
@@ -416,5 +423,8 @@
     "glassFormers": "Vitrifiants – RO₂",
     "wildcards": "Autres oxydes",
     "ratio": "Rapport silice/alumine : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Ouvrir et ajuster dans le calculateur"
   }
 }

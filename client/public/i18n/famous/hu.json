@@ -34,7 +34,9 @@
     "makingGuide": "Mázkészítés",
     "sourcesHeading": "Források",
     "link": "Megnyitás",
-    "opened": "olvasva: {date}"
+    "opened": "olvasva: {date}",
+    "homeSafety": "Ne mérgezze meg a családját",
+    "relatedHeading": "Kapcsolódó híres mázak"
   },
   "local": {
     "heading": "Az Ön helyi nyersanyagaiból",

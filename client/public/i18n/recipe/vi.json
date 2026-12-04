@@ -188,7 +188,8 @@
     "blendName": "Tạo pha trộn từ {title}",
     "share": "Chia sẻ",
     "shareName": "Chia sẻ {title}",
-    "showWorking": "Hiện cách tính"
+    "showWorking": "Hiện cách tính",
+    "quickStart": "Thử một ví dụ:"
   },
   "analysis": {
     "oldCopy": "{name} được lưu bởi một phiên bản cũ của Glazecalc, không có LOI, nên bị bỏ ra. Hãy thêm lại nó vào công thức men để tính nó.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Mặc định tắt, nên một phiếu đưa cho người khác không hiện giá. Dùng các giá được lưu cùng tài khoản của bạn.",
     "cost": "Chi phí mẻ {cost}: {perUnit} mỗi {unit, select, lb {pound} other {kilôgam}} men khô, đã gồm chất tạo màu và phụ gia.",
     "costPartial": "Các nguyên liệu có giá tốn {cost}. Không có giá cho {list}.",
-    "worked": "Cách tính: công thức Seger đi ra từ các lượng như thế nào, từng bước, như một bảng tính"
+    "worked": "Cách tính: công thức Seger đi ra từ các lượng như thế nào, từng bước, như một bảng tính",
+    "showQr": "In mã QR để mở công thức men này",
+    "qrAlt": "Mã QR để mở {title}",
+    "copyMarkdown": "Sao chép dưới dạng Markdown",
+    "markdownCopied": "Đã sao chép dưới dạng Markdown."
   },
   "cost": {
     "heading": "Chi phí",
@@ -629,7 +634,8 @@
     "loi": "Lượng mất khi nung",
     "expansion": "Giãn nở nhiệt, tính toán",
     "expansionValue": "{value} ×10⁻⁶ trên mỗi °C",
-    "expansionNote": "Độ giãn nở là một ước tính để so sánh các loại men, không phải giá trị đo được: % khối lượng của mỗi oxit đã nung nhân với hệ số của nó, dùng các hệ số của Digitalfire (mà Glazy cũng dùng, theo West và Gerrow). Chiều thay đổi từ loại men này sang loại men khác chắc chắn hơn mức thay đổi bao nhiêu."
+    "expansionNote": "Độ giãn nở là một ước tính để so sánh các loại men, không phải giá trị đo được: % khối lượng của mỗi oxit đã nung nhân với hệ số của nó, dùng các hệ số của Digitalfire (mà Glazy cũng dùng, theo West và Gerrow). Chiều thay đổi từ loại men này sang loại men khác chắc chắn hơn mức thay đổi bao nhiêu.",
+    "checksHeading": "Cần lưu ý"
   },
   "limits": {
     "heading": "Giới hạn",
@@ -995,7 +1001,10 @@
     "failed": "Lúc này không thể mở công thức men. Vui lòng thử lại.",
     "retry": "Thử lại",
     "about": "Glazecalc là công cụ tính men miễn phí cho thợ gốm.",
-    "aboutLink": "Giới thiệu Glazecalc"
+    "aboutLink": "Giới thiệu Glazecalc",
+    "saveCopy": "Lưu bản sao vào công thức men của tôi",
+    "savedCopy": "Đã lưu vào công thức men của bạn.",
+    "batchPlaceholder": "ví dụ: 1000"
   },
   "firing": {
     "heading": "Nung",

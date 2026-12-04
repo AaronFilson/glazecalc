@@ -188,7 +188,8 @@
     "blendName": "Ji {title} tevliheviyekê çêbike",
     "share": "Parve bike",
     "shareName": "{title} parve bike",
-    "showWorking": "Hesabkirinê nîşan bide"
+    "showWorking": "Hesabkirinê nîşan bide",
+    "quickStart": "Mînakekê biceribînin:"
   },
   "analysis": {
     "oldCopy": "{name} ji aliyê guhertoyeke kevntir a Glazecalc ve bêyî LOI hatibû tomarkirin, lewma li derve tê hiştin. Ji bo hesabkirinê dîsa lê zêde bikin reçeteyê.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Bi xwerû girtî ye, da ku bilêta ku ji kesekî re tê dayîn buhayan nîşan nede. Buhayên ku bi hesabê we re hatine parastin bi kar tîne.",
     "cost": "Mesrefa komê {cost}: {perUnit} ji bo her {unit, select, lb {poundek} other {kîlogramek}} glazeya hişk, rengdêr û lêzêde tê de ne.",
     "costPartial": "Mesrefa madeyên bi buha {cost} e. Ji bo {list} buha nîne.",
-    "worked": "Hesabkirin: formula yekîtiyê çawa ji mîqdaran derdikeve, gav bi gav, wek rûpela xebatê"
+    "worked": "Hesabkirin: formula yekîtiyê çawa ji mîqdaran derdikeve, gav bi gav, wek rûpela xebatê",
+    "showQr": "Ji bo vekirina vê reçeteyê koda QR çap bike",
+    "qrAlt": "Koda QR ji bo vekirina {title}",
+    "copyMarkdown": "Wek Markdown kopî bike",
+    "markdownCopied": "Wek Markdown hat kopîkirin."
   },
   "cost": {
     "heading": "Mesref",
@@ -629,7 +634,8 @@
     "loi": "Windabûna di şewitandinê de",
     "expansion": "Firehbûna termal, hesabkirî",
     "expansionValue": "{value} ×10⁻⁶ ji bo her °C",
-    "expansionNote": "Firehbûn texmînek e ji bo berawirdkirina glazeyan, ne nirxeke pîvandî ye: giraniya % ya her oksîda pêjandî carî rêjeya wê, bi rêjeyên Digitalfire (ku Glazy jî li gorî West û Gerrow bi kar tîne). Aliyê ku ew ji glazeyekê ber bi yeke din ve diçe ji mêjera wê misogertir e."
+    "expansionNote": "Firehbûn texmînek e ji bo berawirdkirina glazeyan, ne nirxeke pîvandî ye: giraniya % ya her oksîda pêjandî carî rêjeya wê, bi rêjeyên Digitalfire (ku Glazy jî li gorî West û Gerrow bi kar tîne). Aliyê ku ew ji glazeyekê ber bi yeke din ve diçe ji mêjera wê misogertir e.",
+    "checksHeading": "Li çi binêre"
   },
   "limits": {
     "heading": "Sînor",
@@ -995,7 +1001,10 @@
     "failed": "Reçete niha nehat vekirin. Ji kerema xwe dîsa biceribînin.",
     "retry": "Dîsa biceribîne",
     "about": "Glazecalc ji bo seramîkkaran hesabkereke glazeyê ya belaş e.",
-    "aboutLink": "Derbarê Glazecalc de"
+    "aboutLink": "Derbarê Glazecalc de",
+    "saveCopy": "Kopiyekê li reçeteyên min tomar bike",
+    "savedCopy": "Li reçeteyên we hat tomarkirin.",
+    "batchPlaceholder": "mînak 1000"
   },
   "firing": {
     "heading": "Pêjandin",

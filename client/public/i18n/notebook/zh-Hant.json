@@ -56,6 +56,14 @@
       "account": {
         "title": "帳戶與設定",
         "text": "設定、密碼、兩步驟驗證，以及下載您在這裡保存的所有內容。"
+      },
+      "solve": {
+        "title": "依目標求解",
+        "text": "輸入塞格式或氧化物分析值，並用您現有的原料建立釉方。"
+      },
+      "assistants": {
+        "title": "AI 助理",
+        "text": "透過 MCP 連接 Claude、Copilot、Cursor 或 Gemini，以檢查化學數據或讀取您的筆記本。"
       }
     },
     "newHere": "第一次接觸塞格式嗎？<advice>建議頁面</advice>說明基本概念，<about>關於頁面</about>則說明 Glazecalc 的運作方式。"

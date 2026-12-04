@@ -22,7 +22,7 @@ export function changedBy(path: string): string[] {
   if (COLLECTIONS.includes(name)) return [name];
   // A record put back from the Trash can be of any collection.
   if (name === 'trash') return [...COLLECTIONS];
-  if (name === 'preferences' || name === 'prices') return [name];
+  if (name === 'preferences' || name === 'prices' || name === 'shelf') return [name];
   return [];
 }
 
@@ -34,10 +34,10 @@ type Call = NonNullable<ReturnType<typeof outboxCallOf>>;
  * the copies it touches fetched again. Only a failed network (status 0) is answered from the copy: a server's
  * error, a 401 above all, goes through as it is.
  *
- * While records are kept on the device, a record or setting change (create, change, delete, preferences, prices)
+ * While records are kept on the device, a record or setting change (create, change, delete, preferences, prices, shelf)
  * that cannot reach the server (status 0, or the browser says it is offline) is queued in the outbox
  * (core/outbox.ts) and answered 202 at once, with the new record's temporary id for a create. Undo, sharing, the
- * Trash, tokens, import and the shelf are not queued: they need the server.
+ * Trash, tokens and import are not queued: they need the server.
  */
 export const offlineRecordsInterceptor: HttpInterceptorFn = (incoming, next) => {
   const apiBase = inject(API_BASE);

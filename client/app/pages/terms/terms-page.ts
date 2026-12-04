@@ -1,8 +1,11 @@
-import { Component } from '@angular/core';
-import { TranslocoDirective } from '@jsverse/transloco';
+import { Component, computed, inject } from '@angular/core';
+import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
+import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
+import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
 
 const LINKS = {
   source: 'https://github.com/AaronFilson/glazecalc',
@@ -21,8 +24,10 @@ const LINKS = {
  */
 @Component({
   selector: 'gc-terms-page',
-  imports: [PageHeader, RichText, TranslocoDirective],
+  imports: [Breadcrumb, PageHeader, RichText, StructuredData, TranslocoDirective],
   template: `<ng-container *transloco="let t">
+    <gc-structured-data [data]="structured()" />
+    <gc-breadcrumb [crumbs]="crumbs()" />
     <gc-page-header [title]="t('site.terms.title')" [lead]="t('site.terms.lead')" />
 
     <section class="panel">
@@ -102,6 +107,21 @@ const LINKS = {
   </ng-container>`
 })
 export class TermsPage {
+  private readonly language = inject(PAGE_LANGUAGE);
+  protected readonly crumbs = computed<Crumb[]>(() => [
+    { name: 'Glazecalc', path: '/' },
+    { name: translate('footer.terms'), path: '/terms' }
+  ]);
+  protected readonly structured = computed(() =>
+    referencePage(
+      withoutBrand(translate('titles.terms')),
+      translate('meta.terms'),
+      '/terms',
+      this.crumbs(),
+      'WebPage',
+      this.language
+    )
+  );
   protected readonly links = LINKS;
   protected readonly use = marker([
     'site.terms.useOwn',

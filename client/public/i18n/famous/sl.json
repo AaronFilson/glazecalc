@@ -34,7 +34,9 @@
     "makingGuide": "Kako pripraviti glazuro",
     "sourcesHeading": "Viri",
     "link": "Odpri",
-    "opened": "prebrano: {date}"
+    "opened": "prebrano: {date}",
+    "homeSafety": "Ne zastrupite svoje družine",
+    "relatedHeading": "Sorodne znane glazure"
   },
   "local": {
     "heading": "Iz vaših lokalnih surovin",

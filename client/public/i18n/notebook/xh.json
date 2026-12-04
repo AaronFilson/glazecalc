@@ -56,6 +56,14 @@
       "account": {
         "title": "I-akhawunti ne-Settings",
         "text": "Iisettings, iphasiwedi yakho, ukungena ngezinyathelo ezimbini, kunye nokukhutshelwa kwento yonke ogcina apha."
+      },
+      "solve": {
+        "title": "Fumana iresiphi ye-target",
+        "text": "Bhala i-unity formula okanye i-oxide analysis uze wakhe iresiphi ngee-materials onazo."
+      },
+      "assistants": {
+        "title": "Abancedisi be-AI",
+        "text": "Qhagamshela u-Claude, Copilot, Cursor okanye Gemini nge-MCP ukuze ujonge ikhemistri okanye ufunde i-notebook yakho."
       }
     },
     "newHere": "Usaqala kwi-unity formulas? <advice>Iphepha lesiluleko</advice> lichaza izinto eziyisiseko, kwaye <about>iphepha malunga</about> lichaza indlela i-Glazecalc esebenza ngayo."

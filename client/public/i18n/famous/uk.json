@@ -34,7 +34,9 @@
     "makingGuide": "Як приготувати глазур",
     "sourcesHeading": "Джерела",
     "link": "Відкрити",
-    "opened": "переглянуто {date}"
+    "opened": "переглянуто {date}",
+    "homeSafety": "Не отруйте свою родину",
+    "relatedHeading": "Пов’язані відомі глазурі"
   },
   "local": {
     "heading": "З ваших місцевих матеріалів",

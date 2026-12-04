@@ -6,7 +6,9 @@
     "lead": "Žaliavos Glazecalc standartinėje bibliotekoje (iš viso {count}): nuo lauko špatų ir molių iki fritų ir boro šaltinių. Kiekviena turi oksidų analizę ir pavojus.",
     "intro": "Kiekvienas Glazecalc receptas gali naudoti šias žaliavas. Kiekviename puslapyje pateikta oksidų analizė ir indėlis į Segerio formulę, kuriais remiasi Glazecalc, pavojai, kaip juos nurodo biblioteka, ir iš kur imami skaičiai.",
     "careAbout": "Prieš dirbdami su bet kuria glazūros žaliava, perskaitykite <mixing>Saugus maišymas ir vėdinimas</mixing> ir <home>Neapnuodykite savo šeimos</home>.",
-    "own": "Jūsų pačių žaliavos, įrašytos paskyroje, yra puslapyje <own>Žaliavos</own>. <cones>Piroskopų lentelėje</cones> pateiktos piroskopų temperatūros."
+    "own": "Jūsų pačių žaliavos, įrašytos paskyroje, yra puslapyje <own>Žaliavos</own>. <cones>Piroskopų lentelėje</cones> pateiktos piroskopų temperatūros.",
+    "filterLabel": "Filtruoti žaliavas",
+    "filterPlaceholder": "Pavadinimas, sinonimas arba formulė"
   },
   "material": {
     "lead": "Standartinė žaliava Glazecalc bibliotekoje: oksidų analizė, indėlis į Segerio formulę ir pavojai.",
@@ -47,7 +49,8 @@
     "useHeading": "Naudokite recepte",
     "use": "Įtraukite žaliavą {name} į Glazecalc skaičiuoklės receptą ir pamatysite, ką ji daro glazūros Segerio formulei.",
     "useLink": "Atidaryti receptų skaičiuoklę",
-    "allLink": "Visos standartinės žaliavos"
+    "allLink": "Visos standartinės žaliavos",
+    "usedInFamous": "Naudojama garsiose glazūrose"
   },
   "cones": {
     "crumb": "Piroskopų lentelė",

@@ -60,7 +60,8 @@
     "accountTitle": "Konto og indstillinger",
     "trash": "Papirkurv",
     "signOut": "Log ud",
-    "createAccount": "Opret en gratis konto"
+    "createAccount": "Opret en gratis konto",
+    "tryCalculator": "Prøv beregneren"
   },
   "trial": {
     "label": "Prøveperioden",
@@ -73,7 +74,9 @@
     "discardFailed": "Prøveperioden kunne ikke kasseres. Prøv igen."
   },
   "signedOut": {
-    "recipeLost": "Du blev logget ud, før ændringerne i »{title}« blev gemt, så de gik tabt."
+    "recipeLost": "Du blev logget ud, før ændringerne i »{title}« blev gemt, så de gik tabt.",
+    "recipeWaiting": "Sessionen udløb, før »{title}« blev gemt. Log ind igen her for at gendanne den.",
+    "recipeRestored": "De ikke-gemte ændringer i »{title}« er gendannet."
   },
   "footer": {
     "site": "Websted",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Råvarerne på lager kunne ikke hentes. Prøv igen.",
-    "saveFailed": "Råvarerne på lager kunne ikke gemmes. Prøv igen."
+    "saveFailed": "Råvarerne på lager kunne ikke gemmes. Prøv igen.",
+    "onHand": "På lager",
+    "manageOnHand": "Markér råvarer på lager",
+    "savePool": "Gem som mine råvarer på lager",
+    "saved": "Gemt under råvarerne på lager."
   },
   "notice": {
     "label": "Om denne oversættelse",
@@ -416,5 +423,8 @@
     "glassFormers": "Glasdannere – RO₂",
     "wildcards": "Øvrige oxider",
     "ratio": "Forhold mellem silica og aluminiumoxid: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Åbn og tilpas i beregneren"
   }
 }

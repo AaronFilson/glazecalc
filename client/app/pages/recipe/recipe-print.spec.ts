@@ -562,4 +562,50 @@ describe('RecipePrint', () => {
     await fixture.whenStable();
     expect(root.querySelector('.print-cost')).toBeNull();
   });
+
+  it('renders a printable QR code for saved recipes and copies the recipe as Markdown', async () => {
+    const { fixture, root } = await create({
+      ...RECIPE,
+      _id: 'rec-42',
+      notes: 'Sieve through 80 mesh.',
+      firedAt: { scale: 'orton', low: '6', tested: ['6'], atmospheres: ['oxidation'] }
+    });
+    const qrToggle = root.querySelector('#print-show-qr') as HTMLInputElement;
+    expect(qrToggle).not.toBeNull();
+    qrToggle.click();
+    await settle(fixture);
+    await new Promise((r) => setTimeout(r, 25));
+    await settle(fixture);
+    const qrImg = root.querySelector('img.print-qr') as HTMLImageElement;
+    expect(qrImg).not.toBeNull();
+    expect(qrImg.getAttribute('src')).toMatch(/^data:image\/svg\+xml;base64,/);
+    qrToggle.click();
+    await settle(fixture);
+    expect(root.querySelector('img.print-qr')).toBeNull();
+
+    let copied = '';
+    const writeText = vi.fn(async (val: string) => {
+      copied = val;
+    });
+    Object.defineProperty(navigator, 'clipboard', {
+      value: { writeText },
+      configurable: true
+    });
+    const copyBtn = [...root.querySelectorAll('button')].find((b) =>
+      b.textContent?.includes('Copy as Markdown')
+    ) as HTMLButtonElement;
+    copyBtn.click();
+    await settle(fixture);
+    expect(writeText).toHaveBeenCalledOnce();
+    expect(copied).toContain('# ');
+    expect(copied).toContain('| Material |');
+    expect(copied).toContain('Sieve through 80 mesh.');
+    expect(text(fixture, '.print-actions [role="status"]')).toBe('Copied as Markdown.');
+
+    // Clipboard failure falls back cleanly to copyByHand message.
+    writeText.mockRejectedValueOnce(new Error('denied'));
+    copyBtn.click();
+    await settle(fixture);
+    expect(text(fixture, '.print-actions [role="status"]')).toBeTruthy();
+  });
 });

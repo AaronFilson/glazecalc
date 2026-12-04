@@ -6,7 +6,9 @@
     "lead": "{count, plural, one {# standardowy surowiec} few {# standardowe surowce} many {# standardowych surowców} other {# standardowego surowca}} w bibliotece Glazecalc, od skaleni i glin po fryty i źródła boru, każdy ze składem tlenkowym i informacją o zagrożeniach.",
     "intro": "Każda receptura w Glazecalc może korzystać z tych surowców. Każda strona podaje skład tlenkowy i udział we wzorze Segera, z których korzysta Glazecalc, zagrożenia w brzmieniu zapisanym w bibliotece oraz źródło danych.",
     "careAbout": "Przed pracą z jakimkolwiek surowcem do szkliw należy przeczytać poradniki <mixing>Bezpieczne rozrabianie szkliw i wentylacja</mixing> oraz <home>Jak nie otruć własnej rodziny</home>.",
-    "own": "Własne surowce, zapisane na koncie, znajdują się na stronie <own>Surowce</own>. W <cones>tabeli stożków</cones> podano temperatury stożków."
+    "own": "Własne surowce, zapisane na koncie, znajdują się na stronie <own>Surowce</own>. W <cones>tabeli stożków</cones> podano temperatury stożków.",
+    "filterLabel": "Filtruj surowce",
+    "filterPlaceholder": "Nazwa, synonim lub wzór"
   },
   "material": {
     "lead": "Standardowy surowiec z biblioteki Glazecalc: jego skład tlenkowy, udział we wzorze Segera i zagrożenia.",
@@ -47,7 +49,8 @@
     "useHeading": "Użycie w recepturze",
     "use": "Aby zobaczyć, jak surowiec {name} wpływa na wzór Segera szkliwa, należy dodać go do receptury w kalkulatorze Glazecalc.",
     "useLink": "Otwórz kalkulator receptur",
-    "allLink": "Wszystkie surowce standardowe"
+    "allLink": "Wszystkie surowce standardowe",
+    "usedInFamous": "Używane w słynnych szkliwach"
   },
   "cones": {
     "crumb": "Tabela stożków",

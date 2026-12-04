@@ -10,12 +10,27 @@ import { AuthService } from './auth.service';
  * outlive the cookie. The server checks every request anyway; this is for the
  * visitor's sake.
  */
-export const signedInGuard: CanActivateFn = async () => {
+const LAZY_TRIAL_PARAMS = ['famous', 'material', 'cone', 'firing', 'try'] as const;
+
+export const signedInGuard: CanActivateFn = async (route, state) => {
   const auth = inject(AuthService);
   const router = inject(Router);
   await auth.whenChecked();
   if (auth.hasSession()) return true;
-  return router.parseUrl(auth.trialEnded() ? '/' : '/signin');
+  if (route?.routeConfig?.path === 'recipe' && LAZY_TRIAL_PARAMS.some((key) => route.queryParamMap?.has(key))) {
+    try {
+      await auth.startTrial();
+      return true;
+    } catch {
+      // Fall through to sign-in redirect if trial creation fails.
+    }
+  }
+  if (auth.trialEnded()) return router.parseUrl('/');
+  const next = sameSitePath(state?.url);
+  if (next && /[?#]/.test(next)) {
+    return router.createUrlTree(['/signin'], { queryParams: { next } });
+  }
+  return router.parseUrl('/signin');
 };
 
 /** The intro page is for visitors; someone signed in goes to their own start page. */

@@ -6,7 +6,9 @@
     "lead": "Glazecalc standart kutubxonasidagi {count} ta material — dala shpatlari va gillardan tortib frittalar va bor manbalarigacha, har biri oʻz oksid tahlili va xavflari bilan.",
     "intro": "Glazecalc dagi har bir retseptda ushbu materiallardan foydalanish mumkin. Har bir sahifada Glazecalc hisoblashda foydalanadigan oksid tahlili va unitar ulushi, kutubxonada qayd etilgan xavflar hamda raqamlar manbasi berilgan.",
     "careAbout": "Har qanday sir materialini ishlatishdan oldin <mixing>Xavfsiz aralashtirish va shamollatish</mixing> hamda <home>Oilangizni zaharlamang</home> qoʻllanmalarini oʻqing.",
-    "own": "Hisobingizda saqlangan shaxsiy materiallaringiz <own>Materiallar sahifasida</own> joylashgan. <cones>Konuslar jadvali</cones> da esa konuslar haroratlari keltirilgan."
+    "own": "Hisobingizda saqlangan shaxsiy materiallaringiz <own>Materiallar sahifasida</own> joylashgan. <cones>Konuslar jadvali</cones> da esa konuslar haroratlari keltirilgan.",
+    "filterLabel": "Materiallarni saralash",
+    "filterPlaceholder": "Nomi, sinonimi yoki formulasi"
   },
   "material": {
     "lead": "Glazecalc kutubxonasidagi standart material: uning oksid tahlili, unitar ulushi va xavflari.",
@@ -47,7 +49,8 @@
     "useHeading": "Retseptda qoʻllash",
     "use": "Sirning Seger formulasiga qanday ta’sir qilishini koʻrish uchun Glazecalc kalkulyatoridagi retseptga {name} materialini qoʻshing.",
     "useLink": "Retsept kalkulyatorini ochish",
-    "allLink": "Barcha standart materiallar"
+    "allLink": "Barcha standart materiallar",
+    "usedInFamous": "Mashhur sirlarda ishlatiladi"
   },
   "cones": {
     "crumb": "Konuslar jadvali",

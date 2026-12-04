@@ -34,7 +34,9 @@
     "makingGuide": "Şir necə hazırlanır",
     "sourcesHeading": "Mənbələr",
     "link": "Aç",
-    "opened": "oxundu {date}"
+    "opened": "oxundu {date}",
+    "homeSafety": "Ailənizi zəhərləməyin",
+    "relatedHeading": "Əlaqəli məşhur şirlər"
   },
   "local": {
     "heading": "Yerli xammallarınızla",

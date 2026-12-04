@@ -188,7 +188,8 @@
     "blendName": "Criar uma mistura a partir de {title}",
     "share": "Partilhar",
     "shareName": "Partilhar {title}",
-    "showWorking": "Mostrar o cálculo"
+    "showWorking": "Mostrar o cálculo",
+    "quickStart": "Experimente um exemplo:"
   },
   "analysis": {
     "oldCopy": "Uma versão antiga do Glazecalc guardou {name} sem a perda ao fogo (PF), por isso fica de fora. Volte a adicionar {name} à receita para que entre no cálculo.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Desativado por defeito, para que uma lista de pesagem entregue a outra pessoa não mostre preços. Usa os preços guardados com a sua conta.",
     "cost": "Custo do lote {cost}: {perUnit} por {unit, select, lb {libra} other {quilograma}} de vidrado seco, incluindo corantes e aditivos.",
     "costPartial": "As matérias-primas com preço custam {cost}. Sem preço para {list}.",
-    "worked": "O cálculo: como a fórmula de Seger resulta das quantidades, passo a passo, como uma folha de trabalho"
+    "worked": "O cálculo: como a fórmula de Seger resulta das quantidades, passo a passo, como uma folha de trabalho",
+    "showQr": "Imprimir código QR para abrir esta receita",
+    "qrAlt": "Código QR para abrir «{title}»",
+    "copyMarkdown": "Copiar como Markdown",
+    "markdownCopied": "Copiado como Markdown."
   },
   "cost": {
     "heading": "Custo",
@@ -629,7 +634,8 @@
     "loi": "Perda ao fogo",
     "expansion": "Dilatação térmica, calculada",
     "expansionValue": "{value} ×10⁻⁶ por °C",
-    "expansionNote": "A dilatação é uma estimativa para comparar vidrados, não um valor medido: a percentagem em peso de cada óxido cozido multiplicada pelo seu coeficiente, com os coeficientes da Digitalfire (que o Glazy também usa, segundo West e Gerrow). O sentido em que varia de um vidrado para outro é mais seguro do que o quanto varia."
+    "expansionNote": "A dilatação é uma estimativa para comparar vidrados, não um valor medido: a percentagem em peso de cada óxido cozido multiplicada pelo seu coeficiente, com os coeficientes da Digitalfire (que o Glazy também usa, segundo West e Gerrow). O sentido em que varia de um vidrado para outro é mais seguro do que o quanto varia.",
+    "checksHeading": "O que vigiar"
   },
   "limits": {
     "heading": "Limites",
@@ -995,7 +1001,10 @@
     "failed": "Não foi possível abrir a receita neste momento. Tente novamente.",
     "retry": "Tentar novamente",
     "about": "O Glazecalc é uma calculadora de vidrados gratuita para ceramistas.",
-    "aboutLink": "Sobre o Glazecalc"
+    "aboutLink": "Sobre o Glazecalc",
+    "saveCopy": "Guardar uma cópia nas minhas receitas",
+    "savedCopy": "Guardada nas suas receitas.",
+    "batchPlaceholder": "p. ex. 1000"
   },
   "firing": {
     "heading": "Cozedura",

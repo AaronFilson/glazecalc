@@ -56,6 +56,14 @@
       "account": {
         "title": "Cuenta y configuración",
         "text": "Configuración, tu contraseña, la verificación en dos pasos y una descarga de todo lo que guardas aquí."
+      },
+      "solve": {
+        "title": "Resolver para un objetivo",
+        "text": "Escribe una fórmula unitaria o un análisis de óxidos y arma una receta con los materiales que tienes."
+      },
+      "assistants": {
+        "title": "Asistentes de IA",
+        "text": "Conecta Claude, Copilot, Cursor o Gemini mediante MCP para revisar la química o leer tu cuaderno."
       }
     },
     "newHere": "¿Las fórmulas unitarias son nuevas para ti? La <advice>página de consejos</advice> explica lo básico, y la <about>página Acerca de</about> cuenta cómo funciona Glazecalc."

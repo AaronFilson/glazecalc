@@ -56,6 +56,14 @@
       "account": {
         "title": "Konti n’igenamiterere",
         "text": "Igenamiterere, ijambo ryawe ry’ibanga, kwinjira mu ntambwe ebyiri, n’ukuramo ibyose ubika hano."
+      },
+      "solve": {
+        "title": "Bara uhereye kuri target",
+        "text": "Andika unity formula cyangwa oxide analysis maze ukore resiperi uhereye kuri materials ufite."
+      },
+      "assistants": {
+        "title": "Abafasha ba AI",
+        "text": "Huza Claude, Copilot, Cursor cyangwa Gemini binyuze muri MCP kugira ngo usuzume ubutabire cyangwa usome igitabo cyawe cy’akazi."
       }
     },
     "newHere": "Ni ubwa mbere ukoresha unity formula? <advice>Urupapuro rw’inama</advice> rusobanura ibanze, naho <about>urupapuro rw’ibyerekeye</about> ruvuga uko Glazecalc ikora."

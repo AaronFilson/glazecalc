@@ -40,7 +40,15 @@
     "umfGroups": "Fondants ina mbaɗa émail oo ɓoosa, alumine ina tiiɗna émail ɓoosiɗo oo, kadi silice ina waɗa wer oo. Yerondirde ɗeen pelle tati ina faamnina hol ko waɗi émail gooto ina jalba kadi goɗɗo ina mat, walla hol ko waɗi gooto ina ila tawi goɗɗo ina darii, kadi ina hollira no lomtortee kuutorgal ngal yeeyetaake kadi.",
     "readAdvice": "Janngu wasiyaaji émail goɗɗi",
     "closingHeading": "Heblii tuma nde kebliɗaa.",
-    "closingText": "Ƴeewto kuutorɗo hiisa oo jooni, ndeen waɗaa konte ngam mooftude ko mbaɗɗaa."
+    "closingText": "Ƴeewto kuutorɗo hiisa oo jooni, ndeen waɗaa konte ngam mooftude ko mbaɗɗaa.",
+    "presetLeach": "Émail Leach 4321",
+    "presetLeachTitle": "Céladon Leach 4321",
+    "presetCone6": "Cône 6 laaɓɗo",
+    "presetCone6Title": "Cône 6 laaɓɗo",
+    "presetCone6Caption": "Émail grès laaɓɗo cône 6 mo bore woni fondant mum, e pecce teddeendi.",
+    "partsOf": "Pecce {name}",
+    "pasteRecipe": "Ñemmbintin resoo",
+    "resetExample": "Ruttin keewe"
   },
   "about": {
     "title": "Baɗte Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Winndu wasiya oo.",
     "fetchFailed": "Waɗii juumre e heɓde humpito wasiyaaji ɗii.",
     "saved": "Moƴƴii e ɓeydude e binndi wasiyaaji ɗii.",
-    "saveFailed": "Waɗii juumre e neldude humpito wasiyaaji ɗii."
+    "saveFailed": "Waɗii juumre e neldude humpito wasiyaaji ɗii.",
+    "filterLabel": "Seɗ wasiyaaji",
+    "defectsLink": "Aɗa yiya tressaillage, retrait, guli pamari walla écaillage? Ƴeew <basics>ayibuuji émail e nder Ekkitaade émail gila e tuugnorde</basics> e <making>ƴeewndo e nder No émail waɗirtee</making>."
   },
   "assistants": {
     "title": "Huutoro Glazecalc gila e ballo maa AI",

@@ -60,7 +60,8 @@
     "accountTitle": "Konto och inställningar",
     "trash": "Papperskorgen",
     "signOut": "Logga ut",
-    "createAccount": "Skapa ett gratis konto"
+    "createAccount": "Skapa ett gratis konto",
+    "tryCalculator": "Prova kalkylatorn"
   },
   "trial": {
     "label": "Provperiod",
@@ -73,7 +74,9 @@
     "discardFailed": "Det gick inte att radera provperioden. Försök igen."
   },
   "signedOut": {
-    "recipeLost": "Ändringarna i ”{title}” hann inte sparas före utloggningen och gick förlorade."
+    "recipeLost": "Ändringarna i ”{title}” hann inte sparas före utloggningen och gick förlorade.",
+    "recipeWaiting": "Sessionen avslutades innan ”{title}” sparades. Logga in här igen för att återställa det.",
+    "recipeRestored": "Osparade ändringar i ”{title}” har återställts."
   },
   "footer": {
     "site": "Webbplats",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Det gick inte att hämta råvarorna i förrådet. Försök igen.",
-    "saveFailed": "Det gick inte att spara råvarorna i förrådet. Försök igen."
+    "saveFailed": "Det gick inte att spara råvarorna i förrådet. Försök igen.",
+    "onHand": "I förrådet",
+    "manageOnHand": "Markera råvaror i förrådet",
+    "savePool": "Spara som råvarorna i förrådet",
+    "saved": "Sparat bland råvarorna i förrådet."
   },
   "notice": {
     "label": "Om översättningen",
@@ -416,5 +423,8 @@
     "glassFormers": "Glasbildare – RO₂",
     "wildcards": "Övriga oxider",
     "ratio": "Förhållande kiseldioxid till aluminiumoxid: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Öppna och justera i kalkylatorn"
   }
 }

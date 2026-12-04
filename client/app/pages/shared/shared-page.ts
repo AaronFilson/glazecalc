@@ -1,13 +1,20 @@
 import { isPlatformBrowser } from '@angular/common';
 import { HttpClient, HttpErrorResponse } from '@angular/common/http';
 import { Component, OnInit, PLATFORM_ID, computed, inject, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Title } from '@angular/platform-browser';
+import { Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { firstValueFrom } from 'rxjs';
 import { MaterialInput } from '../../../../lib/chemistry';
+import type { FiringBand } from '../../../../lib/recipe/limits';
 import { API_BASE } from '../../core/api-base';
+import { ApiResourceFactory } from '../../core/api-resource.service';
+import { AuthService } from '../../core/auth.service';
 import { errorMessage } from '../../core/error-message';
 import { Additive, Recipe } from '../../core/models';
+import { PendingRecipeService } from '../../core/pending-recipe.service';
+import { Busy } from '../../shared/busy';
+import { localDate } from '../../shared/dates';
 import { fixed } from '../../shared/format';
 import { DatePipe } from '../../shared/format-pipes';
 import { folded } from '../../shared/library-info';
@@ -16,6 +23,7 @@ import { bariumOf, leadOf } from '../recipe/lead';
 import { printLines } from '../recipe/recipe-print';
 import { evaluate } from '../recipe/recipe-analysis';
 import { HazardSource, RecipeHazards } from '../recipe/recipe-hazards';
+import { RecipeLimits } from '../recipe/recipe-limits';
 import { UnityFormula, unityColumns } from '../recipe/unity-formula';
 import { WorkedCalculation } from '../recipe/worked-calculation';
 import { LocaleService } from '../../core/locale.service';
@@ -53,6 +61,7 @@ type View = 'recipe' | 'worked';
     ConeSummaries,
     DatePipe,
     RecipeHazards,
+    RecipeLimits,
     RichText,
     RouterLink,
     TranslocoDirective,
@@ -117,8 +126,46 @@ type View = 'recipe' | 'worked';
             {{ t('recipe.shared.workedView') }}
           </button>
         </div>
-        <button type="button" class="btn btn-primary" (click)="print()">{{ t('recipe.print.print') }}</button>
+        <button type="button" class="btn btn-light border" (click)="print()">{{ t('recipe.print.print') }}</button>
+        <button
+          id="shared-open-adjust"
+          type="button"
+          class="btn btn-primary"
+          [disabled]="opening.active()"
+          (click)="openInCalculator()"
+        >
+          {{ t('actions.openAndAdjust') }}
+        </button>
+        <button
+          id="shared-match-shelf"
+          type="button"
+          class="btn btn-light border"
+          [disabled]="opening.active()"
+          (click)="openInCalculator('shelf')"
+        >
+          {{ t('recipe.page.matchShelf') }}
+        </button>
+        @if (auth.shownSession()) {
+          <button
+            id="shared-save-copy"
+            type="button"
+            class="btn btn-success"
+            [disabled]="savingCopy.active() || !!savedCopyId()"
+            (click)="saveCopy()"
+          >
+            {{ t('recipe.shared.saveCopy') }}
+          </button>
+        }
       </div>
+      @if (savedCopyId(); as copyId) {
+        <p class="server-msg no-print" role="status">
+          {{ t('recipe.shared.savedCopy') }}
+          <a routerLink="/recipe" [queryParams]="{ open: copyId }">{{ t('recipe.import.openRecipes') }}</a>
+        </p>
+      }
+      @if (actionProblem()) {
+        <p class="shared-problem no-print" role="alert">{{ actionProblem() }}</p>
+      }
 
       <article class="shared-sheet" aria-labelledby="shared-title">
         <!-- As on the recipe page, in both views and on paper: the lead and barium cautions, and the hazards below. -->
@@ -148,6 +195,20 @@ type View = 'recipe' | 'worked';
           />
         } @else {
           @let printed = lines();
+          <div class="shared-batch no-print">
+            <label class="form-label mb-0" for="shared-batch-grams">{{ t('recipe.print.batchSize') }}</label>
+            <input
+              id="shared-batch-grams"
+              type="number"
+              min="0"
+              max="100000"
+              step="50"
+              class="form-control form-control-sm shared-batch-input"
+              [value]="batchGrams() || ''"
+              [placeholder]="t('recipe.shared.batchPlaceholder')"
+              (input)="setBatchGrams($any($event.target).value)"
+            />
+          </div>
           <div class="shared-scroll" tabindex="0" role="region" [attr.aria-label]="t('recipe.print.materials')">
             <table class="shared-table">
               <caption>
@@ -160,6 +221,9 @@ type View = 'recipe' | 'worked';
                   <th scope="col">{{ t('recipe.print.material') }}</th>
                   <th scope="col" class="num">{{ t('recipe.print.amount') }}</th>
                   <th scope="col" class="num">{{ t('recipe.print.share') }}</th>
+                  @if (batchGrams() > 0) {
+                    <th scope="col" class="num">{{ t('recipe.print.weigh') }}</th>
+                  }
                 </tr>
               </thead>
               <tbody>
@@ -173,6 +237,9 @@ type View = 'recipe' | 'worked';
                     </th>
                     <td class="num">{{ line.amount }}</td>
                     <td class="num">{{ line.share }}</td>
+                    @if (batchGrams() > 0) {
+                      <td class="num">{{ line.weigh }}</td>
+                    }
                   </tr>
                 }
               </tbody>
@@ -181,6 +248,9 @@ type View = 'recipe' | 'worked';
                   <th scope="row">{{ t('recipe.print.total') }}</th>
                   <td class="num">{{ printed.total }}</td>
                   <td class="num">100%</td>
+                  @if (batchGrams() > 0) {
+                    <td class="num">{{ batchGrams() }} g</td>
+                  }
                 </tr>
               </tfoot>
             </table>
@@ -201,6 +271,9 @@ type View = 'recipe' | 'worked';
                   <tr>
                     <th scope="col">{{ t('recipe.print.additive') }}</th>
                     <th scope="col" class="num">{{ t('recipe.print.amount') }}</th>
+                    @if (batchGrams() > 0) {
+                      <th scope="col" class="num">{{ t('recipe.print.weigh') }}</th>
+                    }
                   </tr>
                 </thead>
                 <tbody>
@@ -210,6 +283,9 @@ type View = 'recipe' | 'worked';
                         <bdi>{{ line.name }}</bdi>
                       </th>
                       <td class="num">{{ line.amount }}</td>
+                      @if (batchGrams() > 0) {
+                        <td class="num">{{ line.weigh }}</td>
+                      }
                     </tr>
                   }
                 </tbody>
@@ -249,6 +325,14 @@ type View = 'recipe' | 'worked';
                   {{ t('recipe.page.showWorking') }}
                 </button>
               </p>
+              <div class="shared-limits no-print">
+                <gc-recipe-limits
+                  [unity]="analysis.uList"
+                  [(firing)]="firingBand"
+                  [firedAt]="recipe.firedAt ?? null"
+                  [materials]="materialNames()"
+                />
+              </div>
             } @else {
               <p>{{ evaluation().problem ?? t('recipe.print.noAmounts') }}</p>
             }
@@ -325,6 +409,19 @@ type View = 'recipe' | 'worked';
       gap: 0.5rem 1rem;
       align-items: center;
       margin: 0 0 1rem;
+    }
+    .shared-batch {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .shared-batch-input {
+      width: 8rem;
+    }
+    .shared-limits {
+      margin-top: 1rem;
     }
     .shared-sheet {
       background: var(--gc-surface);
@@ -486,13 +583,25 @@ export class SharedPage implements OnInit {
   private readonly http = inject(HttpClient);
   private readonly apiBase = inject(API_BASE);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
+  protected readonly auth = inject(AuthService);
+  private readonly router = inject(Router);
+  private readonly titleService = inject(Title);
+  private readonly pendingRecipe = inject(PendingRecipeService);
+  private readonly recipesApi = inject(ApiResourceFactory).for<Recipe>('recipe');
 
   protected readonly recipe = signal<SharedRecipe | null>(null);
   protected readonly state = signal<'loading' | 'gone' | 'failed'>('loading');
   protected readonly problem = signal('');
   protected readonly view = signal<View>('recipe');
+  protected readonly batchGrams = signal(0);
+  protected readonly firingBand = signal<FiringBand | ''>('');
+  protected readonly opening = new Busy();
+  protected readonly savingCopy = new Busy();
+  protected readonly savedCopyId = signal<string | null>(null);
+  protected readonly actionProblem = signal('');
 
   protected readonly title = computed(() => this.recipe()?.title.trim() || translate('recipe.page.untitled'));
+  protected readonly materialNames = computed(() => (this.recipe()?.materials ?? []).map((m) => m.name));
   private readonly locale = inject(LocaleService);
   /** How the reader fires: their cone system and temperature scale. */
   protected readonly reader = computed(() => ({ cones: this.locale.cones(), temperature: this.locale.temperature() }));
@@ -505,7 +614,7 @@ export class SharedPage implements OnInit {
       (record) => folded(record.name) === wanted || (record.aliases ?? []).some((alias) => folded(alias) === wanted)
     );
   };
-  protected readonly lines = computed(() => printLines(this.recipe() ?? { materials: [] }, 0, 'g'));
+  protected readonly lines = computed(() => printLines(this.recipe() ?? { materials: [] }, this.batchGrams(), 'g'));
   protected readonly fixed = fixed;
   /** Lead in the materials and additives, as the recipe page finds it: how much, for its caution. */
   protected readonly lead = computed(() =>
@@ -566,6 +675,7 @@ export class SharedPage implements OnInit {
         this.http.get<SharedRecipe>(this.apiBase + '/shared/recipe', { headers: { 'X-Share-Secret': secret } })
       );
       this.recipe.set({ ...recipe, materials: recipe.materials ?? [], additives: recipe.additives ?? [] });
+      this.titleService.setTitle(`${this.title()} - Glazecalc`);
     } catch (err) {
       if (err instanceof HttpErrorResponse && err.status === 404) {
         this.state.set('gone');
@@ -574,6 +684,59 @@ export class SharedPage implements OnInit {
         this.state.set('failed');
       }
     }
+  }
+
+  protected setBatchGrams(raw: string): void {
+    const parsed = Number(raw);
+    this.batchGrams.set(Number.isFinite(parsed) && parsed > 0 ? Math.min(parsed, 100000) : 0);
+  }
+
+  private toDraftRecipe(forSave = false): Recipe | null {
+    const recipe = this.recipe();
+    if (!recipe) return null;
+    const rawNotes = recipe.notes?.length ? recipe.notes.join('\n') : '';
+    const cleanNotes = rawNotes === 'None.' ? '' : rawNotes;
+    return {
+      title: this.title(),
+      date: localDate(),
+      notes: forSave ? cleanNotes || 'None.' : cleanNotes,
+      materials: recipe.materials.map((m) => ({ ...m })),
+      additives: (recipe.additives ?? []).map((a) => ({ ...a })),
+      includeAdditives: !!recipe.includeAdditives,
+      ...(recipe.firedAt ? { firedAt: recipe.firedAt } : {}),
+      ...(recipe.foodSurface ? { foodSurface: true } : {}),
+      ...(this.evaluation().analysis ? { computed: this.evaluation().analysis! } : {})
+    };
+  }
+
+  protected openInCalculator(action?: 'shelf'): Promise<void> {
+    return this.opening.run(async () => {
+      const draft = this.toDraftRecipe(false);
+      if (!draft) return;
+      this.actionProblem.set('');
+      try {
+        await this.auth.whenChecked();
+        if (!this.auth.hasSession()) await this.auth.startTrial();
+      } catch {
+        // The recipe page's guard sends the visitor to sign in if trial creation fails.
+      }
+      this.pendingRecipe.put(draft, { action: action ?? null });
+      await this.router.navigateByUrl('/recipe');
+    });
+  }
+
+  protected saveCopy(): Promise<void> {
+    return this.savingCopy.run(async () => {
+      const draft = this.toDraftRecipe(true);
+      if (!draft) return;
+      this.actionProblem.set('');
+      try {
+        const created = await this.recipesApi.create(draft);
+        this.savedCopyId.set(created._id ?? null);
+      } catch (err) {
+        this.actionProblem.set(errorMessage(err, translate('recipe.page.saveFailed')));
+      }
+    });
   }
 
   protected print(): void {

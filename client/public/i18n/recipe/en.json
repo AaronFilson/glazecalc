@@ -188,7 +188,8 @@
     "blendName": "Make a blend from {title}",
     "share": "Share",
     "shareName": "Share {title}",
-    "showWorking": "Show the working"
+    "showWorking": "Show the working",
+    "quickStart": "Try an example:"
   },
   "analysis": {
     "oldCopy": "{name} was saved by an older version of Glazecalc, without its LOI, so it is left out. Add it to the recipe again to count it.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Off by default, so a ticket handed to someone shows no prices. Uses the prices kept with your account.",
     "cost": "Batch cost {cost}: {perUnit} per {unit, select, lb {pound} other {kilogram}} of dry glaze, colorants and additives included.",
     "costPartial": "Priced materials cost {cost}. No price for {list}.",
-    "worked": "The working: how the unity formula comes from the amounts, step by step, as a worksheet"
+    "worked": "The working: how the unity formula comes from the amounts, step by step, as a worksheet",
+    "showQr": "Print QR code to open this recipe",
+    "qrAlt": "QR code to open {title}",
+    "copyMarkdown": "Copy as Markdown",
+    "markdownCopied": "Copied as Markdown."
   },
   "cost": {
     "heading": "Cost",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Thermal expansion, calculated",
     "expansionValue": "{value} ×10⁻⁶ per °C",
-    "expansionNote": "The expansion is an estimate for comparing glazes, not a measured value: each fired oxide's weight percent times its coefficient, with Digitalfire's coefficients (which Glazy uses too, after West and Gerrow). Which way it moves from one glaze to another is surer than by how much."
+    "expansionNote": "The expansion is an estimate for comparing glazes, not a measured value: each fired oxide's weight percent times its coefficient, with Digitalfire's coefficients (which Glazy uses too, after West and Gerrow). Which way it moves from one glaze to another is surer than by how much.",
+    "checksHeading": "What to watch for"
   },
   "limits": {
     "heading": "Limits",
@@ -995,7 +1001,10 @@
     "failed": "The recipe could not be opened just now. Please try again.",
     "retry": "Try again",
     "about": "Glazecalc is a free glaze calculator for potters.",
-    "aboutLink": "About Glazecalc"
+    "aboutLink": "About Glazecalc",
+    "saveCopy": "Save a copy to my recipes",
+    "savedCopy": "Saved to your recipes.",
+    "batchPlaceholder": "e.g. 1000"
   },
   "firing": {
     "heading": "Firing",

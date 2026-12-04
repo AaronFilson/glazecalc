@@ -94,4 +94,17 @@ describe('AdvicePage, signed in', () => {
     await settle(fixture);
     expect(text(fixture, '.errors-section')).toContain('There was an error in getting the advice information.');
   });
+
+  it('filters standard studio advice live by search query', async () => {
+    const { fixture, root } = await create([]);
+    const input = root.querySelector('#advice-filter') as HTMLInputElement;
+    expect(input).not.toBeNull();
+    const totalBefore = root.querySelectorAll('.general-advice li').length;
+    expect(totalBefore).toBeGreaterThan(1);
+    input.value = 'specific gravity';
+    input.dispatchEvent(new Event('input'));
+    await settle(fixture);
+    const filtered = root.querySelectorAll('.general-advice li').length;
+    expect(filtered).toBeLessThan(totalBefore);
+  });
 });

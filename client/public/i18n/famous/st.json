@@ -34,7 +34,9 @@
     "makingGuide": "Mokgwa wa ho etsa glaze",
     "sourcesHeading": "Mehlodi",
     "link": "Bula",
-    "opened": "e badilwe {date}"
+    "opened": "e badilwe {date}",
+    "homeSafety": "O se ke wa tshela lelapa la hao tjhefo",
+    "relatedHeading": "Di-glaze tse tummeng tse amanang"
   },
   "local": {
     "heading": "Ka metswako ya heno",

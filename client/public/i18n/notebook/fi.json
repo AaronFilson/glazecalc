@@ -56,6 +56,14 @@
       "account": {
         "title": "Tili ja asetukset",
         "text": "Asetukset, salasana, kaksivaiheinen kirjautuminen ja kaiken tänne tallennetun lataus."
+      },
+      "solve": {
+        "title": "Ratkaise tavoitteen mukaan",
+        "text": "Kirjoita Segerin kaava tai oksidianalyysi ja muodosta resepti käytettävissä olevista raaka-aineista."
+      },
+      "assistants": {
+        "title": "Tekoälyavustajat",
+        "text": "Yhdistä Claude, Copilot, Cursor tai Gemini MCP:n kautta tarkistamaan kemiaa tai lukemaan muistikirjaa."
       }
     },
     "newHere": "Onko Segerin kaava uusi asia? <advice>Neuvosivulla</advice> selitetään perusteet, ja <about>Tietoja-sivulla</about> kerrotaan, miten Glazecalc toimii."

@@ -38,8 +38,8 @@ export const retryDelay = (failures: number): number =>
   Math.min(RETRY_MAX_MS, RETRY_MS * 2 ** Math.max(0, failures - 1));
 
 /**
- * What a queued change does. create/change/delete are a record's (POST /<area>/create, PUT /<area>/change/:id,
- * DELETE /<area>/delete/:id); put is a preference's (PUT /preferences) and patch a price's (PATCH /prices).
+ * create/change/delete are a record's (POST /<area>/create, PUT /<area>/change/:id, DELETE /<area>/delete/:id);
+ * put is a setting's (PUT /preferences, PUT /shelf) and patch a price's (PATCH /prices).
  */
 export type OutboxOp = 'create' | 'change' | 'delete' | 'put' | 'patch';
 /**
@@ -196,7 +196,8 @@ export function outboxCallOf(
     if (method === 'DELETE' && action === 'delete' && id) return { area, op: 'delete', id };
     return null;
   }
-  if (area === 'preferences' && action === undefined && method === 'PUT') return { area, op: 'put', id: area };
+  if ((area === 'preferences' || area === 'shelf') && action === undefined && method === 'PUT')
+    return { area, op: 'put', id: area };
   if (area === 'prices' && action === undefined && method === 'PATCH') return { area, op: 'patch', id: area };
   return null;
 }
@@ -596,7 +597,7 @@ export class Outbox {
       case 'delete':
         return { method: 'DELETE', url: `${this.apiBase}/${entry.area}/delete/${id}` };
       case 'put':
-        return { method: 'PUT', url: `${this.apiBase}/preferences` };
+        return { method: 'PUT', url: `${this.apiBase}/${entry.area}` };
       case 'patch':
         return { method: 'PATCH', url: `${this.apiBase}/prices` };
     }

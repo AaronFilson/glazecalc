@@ -40,7 +40,15 @@
     "umfGroups": "Fluxes glaze akka baqu godhu, alumina baqaa jabeessa, silica immoo fuullee uuma. Gareewwan sadan sana walbira qabuun maaliif glaze tokko calaqqisaa kan biraan immoo matte akka ta’u, ykn maaliif tokko yaa’ee kan biraan immoo bakka isaa akka turu ibsa, akkasumas meeshaa kana booda hin gurguramne akkamitti akka bakka buusan agarsiisa.",
     "readAdvice": "Gorsa glaze dabalataa dubbisaa",
     "closingHeading": "Yeroo qophooftanitti qophaa’aadha.",
-    "closingText": "Amma herregaa yaalaa, sana booda waan hojjettan eeggachuuf herrega uumaa."
+    "closingText": "Amma herregaa yaalaa, sana booda waan hojjettan eeggachuuf herrega uumaa.",
+    "presetLeach": "Glaze Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Cone 6 qulqulluu",
+    "presetCone6Title": "Cone 6 qulqulluu",
+    "presetCone6Caption": "Glaze stoneware qulqulluu cone 6 kan boron flux qabu, qaamolee ulfaatinnaatiin.",
+    "partsOf": "Qaamolee {name}",
+    "pasteRecipe": "Qophii tokko maxxansaa",
+    "resetExample": "Hammamtaa deebisaa"
   },
   "about": {
     "title": "Waa’ee Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Gorsicha barreessaa.",
     "fetchFailed": "Odeeffannoo gorsaa fiduu irratti dogoggorri uumameera.",
     "saved": "Galmeewwan gorsaatti dabaluun milkaa’eera.",
-    "saveFailed": "Odeeffannoo gorsaa erguu irratti dogoggorri uumameera."
+    "saveFailed": "Odeeffannoo gorsaa erguu irratti dogoggorri uumameera.",
+    "filterLabel": "Gorsa calalaa",
+    "defectsLink": "Crazing, crawling, pinholing ykn shivering argaa jirtuu? <basics>Hanqinoota glaze Bu’uuraawwan glaze keessatti</basics> fi <making>qorannoo Akkaataa glaze itti qopheessan keessatti</making> ilaalaa."
   },
   "assistants": {
     "title": "Gargaaraa AI keessan irraa Glazecalc fayyadamaa",

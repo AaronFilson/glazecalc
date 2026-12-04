@@ -34,7 +34,9 @@
     "makingGuide": "Cómo preparar un esmalte",
     "sourcesHeading": "Fuentes",
     "link": "Abrir",
-    "opened": "leído el {date}"
+    "opened": "leído el {date}",
+    "homeSafety": "No envenene a su familia",
+    "relatedHeading": "Esmaltes famosos relacionados"
   },
   "local": {
     "heading": "Con sus materiales locales",

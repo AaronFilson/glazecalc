@@ -57,11 +57,34 @@ describe('ShelfService', () => {
       .flush({ shelf: ['x'] });
     await again;
     expect([shelf.keys(), shelf.problem()]).toEqual([['x'], '']);
-    const saving = shelf.save(['x']);
+    const saving = shelf.save(['x', 'y']);
+    expect(shelf.keys()).toEqual(['x', 'y']);
     httpMock()
       .expectOne(API + '/shelf')
       .flush({ msg: 'The shelf is a list of up to 500 materials.' }, { status: 400, statusText: 'Bad Request' });
     expect(await saving).toBe(false);
+    // Rolls back optimistic keys on failure instead of pretending the save succeeded.
+    expect(shelf.keys()).toEqual(['x']);
     expect(shelf.problem()).toBe('The shelf is a list of up to 500 materials.');
+
+    // Overlapping saves ignore stale responses, and a session change during load ignores stale shelf replies.
+    const s1 = shelf.save(['a']);
+    const s2 = shelf.save(['b']);
+    const puts = httpMock().match(API + '/shelf');
+    puts[1]!.flush({ shelf: ['b'] });
+    puts[0]!.flush({ msg: 'Stale error' }, { status: 500, statusText: 'Server Error' });
+    expect(await Promise.all([s1, s2])).toEqual([false, true]);
+    expect(shelf.keys()).toEqual(['b']);
+    expect(shelf.problem()).toBe('');
+
+    const auth = TestBed.inject(AuthService);
+    auth.sessionVersion.update((v) => v + 1);
+    const staleLoad = shelf.load();
+    auth.sessionVersion.update((v) => v + 1);
+    httpMock()
+      .expectOne(API + '/shelf')
+      .flush({ shelf: ['stale'] });
+    await staleLoad;
+    expect(shelf.keys()).toBeNull();
   });
 });

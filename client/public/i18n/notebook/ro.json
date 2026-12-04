@@ -56,6 +56,14 @@
       "account": {
         "title": "Cont și setări",
         "text": "Setări, parola dumneavoastră, conectarea în doi pași și o descărcare a tot ce păstrați aici."
+      },
+      "solve": {
+        "title": "Rezolvare după o țintă",
+        "text": "Introduceți o formulă Seger sau o analiză a oxizilor și compuneți o rețetă din materiile prime pe care le aveți."
+      },
+      "assistants": {
+        "title": "Asistenți AI",
+        "text": "Conectați Claude, Copilot, Cursor sau Gemini prin MCP pentru a verifica chimia sau a vă citi caietul."
       }
     },
     "newHere": "Formula Seger<en>unity formula</en> vă este nouă? <advice>Pagina de sfaturi</advice> explică noțiunile de bază, iar <about>pagina despre aplicație</about> arată cum funcționează Glazecalc."

@@ -56,6 +56,14 @@
       "account": {
         "title": "アカウントと設定",
         "text": "設定、パスワード、二段階認証、ここに保存したすべてのデータのダウンロード。"
+      },
+      "solve": {
+        "title": "目標から調合を求める",
+        "text": "ゼーゲル式または酸化物の分析値を入力し、手持ちの原料から調合を組み立てます。"
+      },
+      "assistants": {
+        "title": "AI アシスタント",
+        "text": "MCP を通じて Claude、Copilot、Cursor、Gemini を連携し、化学計算の確認や工房ノートの読み取りができます。"
       }
     },
     "newHere": "ゼーゲル式は初めてですか? 基本は<advice>アドバイスのページ</advice>で、Glazecalc の仕組みは<about>Glazecalc についてのページ</about>で説明しています。"

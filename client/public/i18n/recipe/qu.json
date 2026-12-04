@@ -188,7 +188,8 @@
     "blendName": "{title} nisqamanta chaqrusqata ruray",
     "share": "Rakinakuy",
     "shareName": "{title} rakinakuy",
-    "showWorking": "Yupaykunata rikuchiy"
+    "showWorking": "Yupaykunata rikuchiy",
+    "quickStart": "Huk rikch’anata pruebay:"
   },
   "analysis": {
     "oldCopy": "{name} materialqa Glazecalc ñawpa versiónninwanmi waqaychasqa karqan, mana LOI-yuq, chaymi mana yupasqachu. Yupanapaq ruranaman wakmanta yapay.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Ñawpaqmantaqa wañuchisqa, chhaynapi hukman qusqa papelqa mana chanikunata rikuchinchu. Cuentaykipi waqaychasqa chanikunata llamk'achin.",
     "cost": "Lotepa chanin {cost}: ch'aki esmaltep sapa {unit, select, lb {libranpaq} other {kilogramonpaq}} {perUnit}, llimp'iqkunapas yapakunapas yupasqa.",
     "costPartial": "Chaniyuq materialkunaqa {cost} chaniyuqmi. Mana chaniyuq: {list}.",
-    "worked": "Yupaykuna: imaynatam fórmula unitariaqa hayk'akunamanta lluqsin, sapa puriypi, llamk'ana raphi hina"
+    "worked": "Yupaykuna: imaynatam fórmula unitariaqa hayk'akunamanta lluqsin, sapa puriypi, llamk'ana raphi hina",
+    "showQr": "Kay rurana kichanapaq QR códigota imprimiy",
+    "qrAlt": "{title} kichanapaq QR código",
+    "copyMarkdown": "Markdown hina copiay",
+    "markdownCopied": "Markdown hina copiasqañam."
   },
   "cost": {
     "heading": "Chanin",
@@ -629,7 +634,8 @@
     "loi": "Ruphachiypi chinkaq (LOI)",
     "expansion": "Expansión térmica, yupasqa",
     "expansionValue": "{value} ×10⁻⁶ sapa °C",
-    "expansionNote": "Expansiónqa esmaltekunata tupachinapaq huk yupaychallam, manan tupusqachu: sapa ruphachisqa óxidop llasay porcienton coeficientenwan multiplicasqa, Digitalfirepa coeficientenkunawan (Glazypas llamk'achin, West Gerrowpa qhipanta). Huk esmaltemanta hukman mayman rinqa chayqa aswan chiqaqmi hayk'atam chaymanta."
+    "expansionNote": "Expansiónqa esmaltekunata tupachinapaq huk yupaychallam, manan tupusqachu: sapa ruphachisqa óxidop llasay porcienton coeficientenwan multiplicasqa, Digitalfirepa coeficientenkunawan (Glazypas llamk'achin, West Gerrowpa qhipanta). Huk esmaltemanta hukman mayman rinqa chayqa aswan chiqaqmi hayk'atam chaymanta.",
+    "checksHeading": "Imata qhawanapaq"
   },
   "limits": {
     "heading": "Limitekuna",
@@ -995,7 +1001,10 @@
     "failed": "Ruranaqa kunanqa manan kichakuyta atirqanchu. Wakmanta pruebay.",
     "retry": "Wakmanta pruebay",
     "about": "Glazecalc-qa saña ruraqkunapaq mana qullqiyuq esmalte yupanam.",
-    "aboutLink": "Glazecalc-manta"
+    "aboutLink": "Glazecalc-manta",
+    "saveCopy": "Ruranaykunapi huk copiata waqaychay",
+    "savedCopy": "Ruranaykikunapi waqaychasqañam.",
+    "batchPlaceholder": "kayhina 1000"
   },
   "firing": {
     "heading": "Ruphachiy",

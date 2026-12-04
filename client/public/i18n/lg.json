@@ -60,7 +60,8 @@
     "accountTitle": "Akawunti yo n’enteekateeka",
     "trash": "Ebisuuliddwa",
     "signOut": "Fuluma",
-    "createAccount": "Kola akawunti ey’obwereere"
+    "createAccount": "Kola akawunti ey’obwereere",
+    "tryCalculator": "Gezesa ekibalo"
   },
   "trial": {
     "label": "Okugezesa kwo",
@@ -73,7 +74,9 @@
     "discardFailed": "Tekisobodde kusuula kugezesa. Gezaako nate."
   },
   "signedOut": {
-    "recipeLost": "Wafulumizibwa nga enkyukakyuka zo ku “{title}” tezinnaterekebwa, kale zaabula."
+    "recipeLost": "Wafulumizibwa nga enkyukakyuka zo ku “{title}” tezinnaterekebwa, kale zaabula.",
+    "recipeWaiting": "Ekiseera kyo kyaggwaako nga “{title}” tennaterekebwa. Ddamu oyingire wano okugizzaawo.",
+    "recipeRestored": "Enkyukakyuka zo ezitaaterekeddwa ku “{title}” zizziddwawo."
   },
   "footer": {
     "site": "Omukutu",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Ebikozesebwa byo ebiriwo tebyasobodde kufunibwa. Gezaako nate.",
-    "saveFailed": "Ebikozesebwa byo ebiriwo tebyasobodde kuterekebwa. Gezaako nate."
+    "saveFailed": "Ebikozesebwa byo ebiriwo tebyasobodde kuterekebwa. Gezaako nate.",
+    "onHand": "Ekiriwo",
+    "manageOnHand": "Lamba ebikozesebwa ebiriwo",
+    "savePool": "Tereka nga ebikozesebwa byange ebiriwo",
+    "saved": "Kiterekeddwa mu bikozesebwa byo ebiriwo."
   },
   "notice": {
     "label": "Ebikwata ku kuvvuunula kuno",
@@ -416,5 +423,8 @@
     "glassFormers": "Ebikola endabirwamu (Glass Formers) - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Omugerageranyo gwa Silica ku Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Ggulawo era okyuse mu kibalo"
   }
 }

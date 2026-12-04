@@ -297,4 +297,83 @@ describe('SharedPage', () => {
     }).analysis!;
     expect(text(fixture, '.shared-chemistry')).toContain('SiO₂ : ' + page.uList['SiO2'].toFixed(3));
   });
+
+  it('scales batch weights live, opens in calculator or matches shelf, and saves a copy when signed in', async () => {
+    localStorage.clear();
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({ providers: testProviders() });
+    const navigate = vi
+      .spyOn(TestBed.inject((await import('@angular/router')).Router), 'navigateByUrl')
+      .mockResolvedValue(true);
+    const { AuthService } = await import('../../core/auth.service');
+    const { PendingRecipeService } = await import('../../core/pending-recipe.service');
+    const auth = TestBed.inject(AuthService);
+    const pending = TestBed.inject(PendingRecipeService);
+
+    const { fixture, root } = await open('#' + SECRET, (req) =>
+      req.flush({
+        ...SHARED,
+        notes: ['None.'],
+        foodSurface: true,
+        firedAt: { scale: 'orton', low: '6' }
+      })
+    );
+    // Batch weight scaler.
+    const batchInput = root.querySelector('#shared-batch-grams') as HTMLInputElement;
+    batchInput.value = '500';
+    batchInput.dispatchEvent(new Event('input'));
+    await settle(fixture);
+    expect(text(fixture, '.shared-table')).toContain('g');
+    batchInput.value = '';
+    batchInput.dispatchEvent(new Event('input'));
+    await settle(fixture);
+
+    // Open and adjust in calculator for visitor starts a trial and queues recipe.
+    const openBtn = [...root.querySelectorAll('button')].find((b) =>
+      b.textContent?.includes('Open and adjust in calculator')
+    )!;
+    openBtn.click();
+    await new Promise((r) => setTimeout(r, 0));
+    httpMock()
+      .expectOne({ method: 'POST', url: API + '/guest' })
+      .flush({ guest: true, name: 'calm kilns', expiresAt: '2099-01-01T00:00:00.000Z' });
+    await settle(fixture);
+    const handed = pending.take();
+    expect(handed?.title).toBe('Class clear');
+    // Literal "None." notes from saved recipes are stripped to '' when opening in the calculator.
+    expect(handed?.notes).toBe('');
+    expect(handed?.foodSurface).toBe(true);
+    expect(handed?.firedAt?.low).toBe('6');
+    expect(pending.takeAction()).toBeNull();
+    expect(navigate).toHaveBeenCalledWith('/recipe');
+
+    // Match with what I have queues action: 'shelf'.
+    const matchBtn = [...root.querySelectorAll('button')].find((b) =>
+      b.textContent?.includes('Match with what I have')
+    )!;
+    matchBtn.click();
+    await settle(fixture);
+    expect(pending.takeAction()).toBe('shelf');
+    pending.take();
+
+    // Save a copy when signed in (both error and success).
+    expect(auth.hasSession()).toBe(true);
+    const saveBtn = () =>
+      [...root.querySelectorAll('button')].find((b) => b.textContent?.includes('Save a copy to my recipes'))!;
+    saveBtn().click();
+    await new Promise((r) => setTimeout(r, 0));
+    httpMock()
+      .expectOne({ method: 'POST', url: API + '/recipe/create' })
+      .flush({ msg: 'Could not save' }, { status: 500, statusText: 'Server Error' });
+    await settle(fixture);
+    expect(text(fixture, '.shared-problem')).toContain('Could not save');
+
+    saveBtn().click();
+    await new Promise((r) => setTimeout(r, 0));
+    const createReq = httpMock().expectOne({ method: 'POST', url: API + '/recipe/create' });
+    expect(createReq.request.body.notes).toBe('None.');
+    createReq.flush({ _id: 'saved-1', title: 'Class clear', materials: [] });
+    await settle(fixture);
+    expect(text(fixture, '.server-msg')).toContain('Saved to your recipes.');
+  });
 });

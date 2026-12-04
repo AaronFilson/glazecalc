@@ -24,11 +24,13 @@ import Recipe from '../models/recipe.ts';
 import RecordVersion from '../models/record_version.ts';
 import ShareLink from '../models/share_link.ts';
 import Trash from '../models/trash.ts';
-import User, { type UserFields } from '../models/user.ts';
+import User, { SHELF_MOST, type Preferences, type UserFields } from '../models/user.ts';
 import regions from '../../lib/regions/index.js';
-import type { RecordModel } from './guest_limits.ts';
+import { accountRecords, type RecordModel } from './guest_limits.ts';
+import * as shelves from './shelf.ts';
 
 type Id = string | Types.ObjectId;
+const PRICES_MOST = 1000;
 
 /** What is left to know of an account once it is deleted: where to confirm it, and in which language. */
 export interface DeletedAccount {
@@ -69,43 +71,97 @@ const currencyOf = (user: Pick<UserFields, 'preferences'> | null): string =>
   user?.preferences?.currency || regions.regionFor(user?.preferences?.region)?.currency || '';
 
 /**
- * A trial's prices join the account's, for materials the account has no price
- * for, when both are in the same currency: prices are never converted, and
- * mixed currencies would make every cost wrong. An account with no prices and
- * no chosen currency or region takes the trial's currency with them, so the numbers keep
- * their meaning. Otherwise the trial's prices go with it; resolves with how
- * many were not copied for being in another currency.
+ * A trial's prices, shelf and preferences join the account's:
+ * - prices for materials the account has no price for, when both are in the same
+ *   currency (prices are never converted, and mixed currencies would make every
+ *   cost wrong; an account with no prices and no chosen currency or region takes
+ *   the trial's currency with them, otherwise the trial's prices are skipped);
+ * - shelf keys the account does not already have, up to SHELF_MOST;
+ * - preferences the trial chose where the account has none set yet (excluding
+ *   currency and region when the account already keeps prices in another currency).
+ * Resolves with how many trial prices were not copied for being in another currency.
  */
-const mergePrices = async (trialId: Id, accountId: Id): Promise<number> => {
-  const fields = { prices: 1, 'preferences.currency': 1, 'preferences.region': 1 };
+const mergeTrialUserFields = async (trialId: Id, accountId: Id): Promise<number> => {
+  const fields = { prices: 1, shelf: 1, preferences: 1 };
   const [trial, account] = await Promise.all([
     User.findById(trialId, fields).lean(),
     User.findById(accountId, fields).lean()
   ]);
-  if (!trial?.prices?.length || !account) return 0;
+  if (!trial || !account) return 0;
+
+  let pricesSkipped = 0;
+  let addedPrices: Array<{ key: string; perKg: number }> = [];
+  const setFields: Record<string, unknown> = {};
   const trialCurrency = currencyOf(trial);
-  const adopts = !account.prices?.length && currencyOf(account) === '' && trialCurrency !== '';
-  if (!adopts && trialCurrency !== currencyOf(account)) return trial.prices.length;
-  const priced = new Set((account.prices ?? []).map((price) => price.key));
-  const added = trial.prices.filter((price) => !priced.has(price.key));
-  if (!added.length && !adopts) return 0;
-  await User.updateOne(
-    { _id: accountId },
-    {
-      ...(added.length && { $push: { prices: { $each: added.map(({ key, perKg }) => ({ key, perKg })) } } }),
-      ...(adopts && { $set: { 'preferences.currency': trialCurrency } })
-    }
+  const accountCurrency = currencyOf(account);
+  let currencyConflict = Boolean(
+    (account.prices?.length || accountCurrency) && trialCurrency && trialCurrency !== accountCurrency
   );
-  return 0;
+
+  if (trial.prices?.length) {
+    const adopts = !account.prices?.length && accountCurrency === '' && trialCurrency !== '';
+    if (!adopts && trialCurrency !== accountCurrency) {
+      pricesSkipped = trial.prices.length;
+      currencyConflict = true;
+    } else {
+      const priced = new Set((account.prices ?? []).map((price) => price.key));
+      const priceRoom = Math.max(0, PRICES_MOST - (account.prices?.length ?? 0));
+      addedPrices = trial.prices
+        .filter((price) => !priced.has(price.key))
+        .slice(0, priceRoom)
+        .map(({ key, perKg }) => ({ key, perKg }));
+      if (adopts) setFields['preferences.currency'] = trialCurrency;
+    }
+  }
+
+  let addedShelf: string[] = [];
+  if (trial.shelf?.length) {
+    const currentShelf = account.shelf ?? [];
+    const onShelf = new Set(currentShelf);
+    const room = Math.max(0, SHELF_MOST - currentShelf.length);
+    addedShelf = trial.shelf.filter((key) => !onShelf.has(key)).slice(0, room);
+  }
+
+  let prefsCopied = false;
+  if (trial.preferences) {
+    const currentPrefs = (account.preferences ?? {}) as Partial<Preferences>;
+    for (const [key, value] of Object.entries(trial.preferences) as Array<[keyof Preferences, string | undefined]>) {
+      if (value === undefined || value === '') continue;
+      if (currencyConflict && (key === 'currency' || key === 'region')) continue;
+      const existing = currentPrefs[key];
+      if ((existing === undefined || existing === '') && !(`preferences.${key}` in setFields)) {
+        setFields[`preferences.${key}`] = value;
+        prefsCopied = true;
+      }
+    }
+  }
+  if ('preferences.currency' in setFields) prefsCopied = true;
+
+  if (addedShelf.length) {
+    await shelves.addKeys(String(accountId), addedShelf);
+  }
+  if (addedPrices.length || Object.keys(setFields).length) {
+    await User.updateOne(
+      { _id: accountId },
+      {
+        ...(addedPrices.length && { $push: { prices: { $each: addedPrices } } }),
+        ...(Object.keys(setFields).length && { $set: setFields }),
+        ...((prefsCopied || addedPrices.length > 0) && {
+          $inc: {
+            ...(prefsCopied && { prefsRev: 1 }),
+            ...(addedPrices.length > 0 && { pricesRev: 1 })
+          }
+        })
+      }
+    );
+  }
+  return pricesSkipped;
 };
 
 /**
- * Moves a trial's records into an account and removes the trial; resolves with
- * how many records moved and how many of the trial's prices were not copied
- * (another currency). Their earlier versions and activity lines move too,
- * but are not counted: they are not records the person made. Its prices join
- * the account's (mergePrices); the prices go with the account, in the User
- * document, when it is deleted.
+ * Moves a trial's records, shelf, preferences and compatible prices into an
+ * account and removes the trial; resolves with how many records moved and how
+ * many of the trial's prices were not copied (another currency).
  */
 export const mergeTrial = async (trialId: Id, accountId: Id): Promise<{ records: number; pricesSkipped: number }> => {
   const move = (Model: RecordModel) =>
@@ -113,7 +169,7 @@ export const mergeTrial = async (trialId: Id, accountId: Id): Promise<{ records:
   const [records, , pricesSkipped] = await Promise.all([
     Promise.all(Object.values(OWNED_KINDS).map(move)),
     Promise.all(OWNED_HISTORY.map(move)),
-    mergePrices(trialId, accountId)
+    mergeTrialUserFields(trialId, accountId)
   ]);
   await deleteAccount(trialId);
   return { records: records.reduce((count, result) => count + result.modifiedCount, 0), pricesSkipped };
@@ -182,11 +238,48 @@ export const deleteAccount = async (userId: Id): Promise<DeletedAccount | null> 
  * records) is never deleted. If removing the records then fails, they are left
  * with no owner, where no one sees them: better than losing an account.
  */
-export const deleteExpiredTrial = async (userId: Id, now: Date): Promise<boolean> => {
+/** Logs and removes all records belonging to trial users already atomically removed from `User`. */
+export const finalizeSweptTrials = async (ids: Id[]): Promise<void> => {
+  if (!ids.length) return;
+  await Deletion.insertMany(ids.map((userId) => ({ userId })));
+  await deleteRecords(ids.map(String));
+};
+
+/** Atomically deletes an expired trial `User` row without yet sweeping its child records. */
+export const deleteExpiredTrialUser = async (userId: Id, now: Date): Promise<boolean> => {
   const result = await User.deleteOne({ _id: userId, guest: true, expiresAt: { $lte: now } });
-  if (result.deletedCount !== 1) return false;
-  await Deletion.create({ userId });
-  await deleteRecords([String(userId)]);
+  return result.deletedCount === 1;
+};
+
+/** Atomically deletes an untouched bounce trial `User` row without yet sweeping its child records. */
+export const deleteIdleEmptyTrialUser = async (userId: Id, idleExpiresBy: Date): Promise<boolean> => {
+  if ((await accountRecords(String(userId), 1)) > 0) return false;
+  const result = await User.deleteOne({
+    _id: userId,
+    guest: true,
+    expiresAt: { $lte: idleExpiresBy },
+    trialCounts: { $exists: false },
+    'shelf.0': { $exists: false },
+    'prices.0': { $exists: false },
+    preferences: { $exists: false }
+  });
+  return result.deletedCount === 1;
+};
+
+export const deleteExpiredTrial = async (userId: Id, now: Date): Promise<boolean> => {
+  if (!(await deleteExpiredTrialUser(userId, now))) return false;
+  await finalizeSweptTrials([userId]);
+  return true;
+};
+
+/**
+ * Deletes an untouched bounce trial (created before `idleExpiresBy`, with zero
+ * saved records, shelf items, prices or preferences) so traffic spikes do not
+ * hold empty 14-day slots. Verified atomic against claim and new writes.
+ */
+export const deleteIdleEmptyTrial = async (userId: Id, idleExpiresBy: Date): Promise<boolean> => {
+  if (!(await deleteIdleEmptyTrialUser(userId, idleExpiresBy))) return false;
+  await finalizeSweptTrials([userId]);
   return true;
 };
 

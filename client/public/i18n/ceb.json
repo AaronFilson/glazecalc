@@ -60,7 +60,8 @@
     "accountTitle": "Account ug mga setting",
     "trash": "Trash",
     "signOut": "Mag-sign out",
-    "createAccount": "Himoa ang libre nga account"
+    "createAccount": "Himoa ang libre nga account",
+    "tryCalculator": "Sulayi ang calculator"
   },
   "trial": {
     "label": "Trial",
@@ -73,7 +74,9 @@
     "discardFailed": "Dili mapapas ang trial. Sulayi usab."
   },
   "signedOut": {
-    "recipeLost": "Na-sign out una matipigan ang mga pagbag-o sa “{title}”, busa nawala kini."
+    "recipeLost": "Na-sign out una matipigan ang mga pagbag-o sa “{title}”, busa nawala kini.",
+    "recipeWaiting": "Nahuman ang session sa wala pa ma-save ang “{title}”. Mag-sign in pag-usab dinhi aron ibalik kini.",
+    "recipeRestored": "Gibalik ang wala ma-save nga mga kausaban sa “{title}”."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Dili makuha ang materials on hand. Sulayi usab.",
-    "saveFailed": "Dili matipigan ang materials on hand. Sulayi usab."
+    "saveFailed": "Dili matipigan ang materials on hand. Sulayi usab.",
+    "onHand": "Anaa na",
+    "manageOnHand": "Markahi ang mga materyales nga anaa",
+    "savePool": "I-save isip akong mga materyales nga anaa",
+    "saved": "Na-save sa imong mga materyales nga anaa."
   },
   "notice": {
     "label": "About this translation",
@@ -416,5 +423,8 @@
     "glassFormers": "Glass Formers - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Ratio of Silica to Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Ablihi ug usba sa calculator"
   }
 }

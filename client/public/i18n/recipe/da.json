@@ -188,7 +188,8 @@
     "blendName": "Lav en blanding af {title}",
     "share": "Del",
     "shareName": "Del {title}",
-    "showWorking": "Vis udregningen"
+    "showWorking": "Vis udregningen",
+    "quickStart": "Prøv et eksempel:"
   },
   "analysis": {
     "oldCopy": "{name} blev gemt af en ældre version af Glazecalc uden sit glødetab, så den er udeladt. Tilføj den til opskriften igen for at medregne den.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Slået fra som standard, så et kort, der gives videre, ikke viser priser. Bruger de priser, der er gemt i kontoen.",
     "cost": "Portionens pris {cost}: {perUnit} pr. {unit, select, lb {pund} other {kilogram}} tør glasur, farvestoffer og tilsætninger inkluderet.",
     "costPartial": "Råvarer med pris koster {cost}. Ingen pris for {list}.",
-    "worked": "Udregningen: hvordan Seger-formlen følger af mængderne, trin for trin, som et arbejdsark"
+    "worked": "Udregningen: hvordan Seger-formlen følger af mængderne, trin for trin, som et arbejdsark",
+    "showQr": "Udskriv QR-kode til at åbne opskriften",
+    "qrAlt": "QR-kode til at åbne {title}",
+    "copyMarkdown": "Kopiér som Markdown",
+    "markdownCopied": "Kopieret som Markdown."
   },
   "cost": {
     "heading": "Pris",
@@ -629,7 +634,8 @@
     "loi": "Glødetab",
     "expansion": "Termisk udvidelse, beregnet",
     "expansionValue": "{value} ×10⁻⁶ pr. °C",
-    "expansionNote": "Udvidelsen er et skøn til at sammenligne glasurer, ikke en målt værdi: hvert brændt oxids vægtprocent gange dets koefficient, med Digitalfires koefficienter (som Glazy også bruger, efter West og Gerrow). Hvilken vej den går fra en glasur til en anden, er sikrere end hvor meget."
+    "expansionNote": "Udvidelsen er et skøn til at sammenligne glasurer, ikke en målt værdi: hvert brændt oxids vægtprocent gange dets koefficient, med Digitalfires koefficienter (som Glazy også bruger, efter West og Gerrow). Hvilken vej den går fra en glasur til en anden, er sikrere end hvor meget.",
+    "checksHeading": "Hvad der skal holdes øje med"
   },
   "limits": {
     "heading": "Grænser",
@@ -995,7 +1001,10 @@
     "failed": "Opskriften kunne ikke åbnes lige nu. Prøv igen.",
     "retry": "Prøv igen",
     "about": "Glazecalc er en gratis glasurberegner til keramikere.",
-    "aboutLink": "Om Glazecalc"
+    "aboutLink": "Om Glazecalc",
+    "saveCopy": "Gem en kopi under mine opskrifter",
+    "savedCopy": "Gemt under opskrifterne.",
+    "batchPlaceholder": "fx 1000"
   },
   "firing": {
     "heading": "Brænding",

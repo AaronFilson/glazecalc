@@ -60,7 +60,8 @@
     "accountTitle": "Tài khoản và cài đặt của bạn",
     "trash": "Thùng rác",
     "signOut": "Đăng xuất",
-    "createAccount": "Tạo tài khoản miễn phí"
+    "createAccount": "Tạo tài khoản miễn phí",
+    "tryCalculator": "Dùng thử công cụ tính"
   },
   "trial": {
     "label": "Bản dùng thử của bạn",
@@ -73,7 +74,9 @@
     "discardFailed": "Không thể bỏ bản dùng thử. Vui lòng thử lại."
   },
   "signedOut": {
-    "recipeLost": "Bạn đã bị đăng xuất trước khi các thay đổi của bạn với “{title}” được lưu, nên chúng đã bị mất."
+    "recipeLost": "Bạn đã bị đăng xuất trước khi các thay đổi của bạn với “{title}” được lưu, nên chúng đã bị mất.",
+    "recipeWaiting": "Phiên của bạn đã kết thúc trước khi “{title}” được lưu. Hãy đăng nhập lại tại đây để khôi phục nó.",
+    "recipeRestored": "Đã khôi phục các thay đổi chưa lưu của bạn với “{title}”."
   },
   "footer": {
     "site": "Trang web",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Không thể lấy danh sách nguyên liệu tôi có. Vui lòng thử lại.",
-    "saveFailed": "Không thể lưu danh sách nguyên liệu tôi có. Vui lòng thử lại."
+    "saveFailed": "Không thể lưu danh sách nguyên liệu tôi có. Vui lòng thử lại.",
+    "onHand": "Đang có",
+    "manageOnHand": "Đánh dấu nguyên liệu đang có",
+    "savePool": "Lưu làm nguyên liệu tôi có",
+    "saved": "Đã lưu vào danh sách nguyên liệu bạn có."
   },
   "notice": {
     "label": "Về bản dịch này",
@@ -416,5 +423,8 @@
     "glassFormers": "Chất tạo thủy tinh - RO₂",
     "wildcards": "Oxit khác",
     "ratio": "Tỷ lệ silica trên alumina: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Mở và điều chỉnh trong công cụ tính"
   }
 }

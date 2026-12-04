@@ -60,7 +60,8 @@
     "accountTitle": "Vaš nalog i podešavanja",
     "trash": "Korpa za otpatke",
     "signOut": "Odjavi se",
-    "createAccount": "Napravite besplatan nalog"
+    "createAccount": "Napravite besplatan nalog",
+    "tryCalculator": "Isprobaj kalkulator"
   },
   "trial": {
     "label": "Vaše probno korišćenje",
@@ -73,7 +74,9 @@
     "discardFailed": "Probno korišćenje nije moglo biti odbačeno. Pokušajte ponovo."
   },
   "signedOut": {
-    "recipeLost": "Odjavljeni ste pre nego što su vaše izmene recepta „{title}” bile sačuvane, pa su izgubljene."
+    "recipeLost": "Odjavljeni ste pre nego što su vaše izmene recepta „{title}” bile sačuvane, pa su izgubljene.",
+    "recipeWaiting": "Vaša sesija je završena pre nego što je recept „{title}” sačuvan. Prijavite se ponovo ovde da biste ga vratili.",
+    "recipeRestored": "Vraćene su nesačuvane izmene recepta „{title}”."
   },
   "footer": {
     "site": "Sajt",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Vaše sirovine na zalihi nisu mogle biti preuzete. Pokušajte ponovo.",
-    "saveFailed": "Vaše sirovine na zalihi nisu mogle biti sačuvane. Pokušajte ponovo."
+    "saveFailed": "Vaše sirovine na zalihi nisu mogle biti sačuvane. Pokušajte ponovo.",
+    "onHand": "Na zalihi",
+    "manageOnHand": "Označi sirovine na zalihi",
+    "savePool": "Sačuvaj kao moje sirovine na zalihi",
+    "saved": "Sačuvano u vaše sirovine na zalihi."
   },
   "notice": {
     "label": "O ovom prevodu",
@@ -416,5 +423,8 @@
     "glassFormers": "Stvaraoci stakla – RO₂",
     "wildcards": "Ostali oksidi",
     "ratio": "Odnos silicijum-dioksida i glinice: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Otvori i prilagodi u kalkulatoru"
   }
 }

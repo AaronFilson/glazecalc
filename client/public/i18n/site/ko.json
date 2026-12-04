@@ -40,7 +40,15 @@
     "umfGroups": "융제는 유약을 녹이고, 알루미나는 녹은 유약의 점성을 높이며, 실리카는 유리를 이룹니다. 이 세 가지를 비교하면 어떤 유약은 광택이 나고 어떤 유약은 무광인 이유, 어떤 유약은 흘러내리고 어떤 유약은 제자리에 있는 이유를 알 수 있고, 더 이상 판매하지 않는 원료를 대체하는 방법도 알 수 있습니다.",
     "readAdvice": "유약 조언 더 보기",
     "closingHeading": "언제든 시작하세요.",
-    "closingText": "지금 계산기를 써 보고, 만든 내용을 보관하려면 계정을 만드세요."
+    "closingText": "지금 계산기를 써 보고, 만든 내용을 보관하려면 계정을 만드세요.",
+    "presetLeach": "리치 4321",
+    "presetLeachTitle": "리치 4321 청자",
+    "presetCone6": "오튼 콘 6 투명유",
+    "presetCone6Title": "오튼 콘 6 투명유",
+    "presetCone6Caption": "붕소 융제를 쓴 오튼 콘 6 투명 석기 유약이며, 중량부로 나타냅니다.",
+    "partsOf": "{name} 중량부",
+    "pasteRecipe": "레시피 붙여넣기",
+    "resetExample": "양 초기화"
   },
   "about": {
     "title": "Glazecalc 소개",
@@ -294,7 +302,9 @@
     "contentMissing": "조언 내용을 작성하세요.",
     "fetchFailed": "조언 정보를 가져오는 중에 오류가 발생했습니다.",
     "saved": "조언 기록에 추가했습니다.",
-    "saveFailed": "조언 정보를 보내는 중에 오류가 발생했습니다."
+    "saveFailed": "조언 정보를 보내는 중에 오류가 발생했습니다.",
+    "filterLabel": "조언 필터",
+    "defectsLink": "빙렬, 유약 말림, 핀홀 또는 시버링이 보입니까? <basics>《기초부터 배우는 유약》의 유약 결함</basics>과 <making>《유약 만드는 법》의 시험</making>을 보세요."
   },
   "assistants": {
     "title": "AI 어시스턴트에서 Glazecalc 사용하기",

@@ -188,7 +188,8 @@
     "blendName": "Tengeneza mchanganyiko kutoka {title}",
     "share": "Shiriki",
     "shareName": "Shiriki {title}",
-    "showWorking": "Onyesha hatua za hesabu"
+    "showWorking": "Onyesha hatua za hesabu",
+    "quickStart": "Jaribu mfano:"
   },
   "analysis": {
     "oldCopy": "{name} ilihifadhiwa na toleo la zamani la Glazecalc, bila LOI yake, kwa hiyo imeachwa nje. Iongeze kwenye kichocheo tena ili ihesabiwe.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Imezimwa kwa chaguo-msingi, ili tiketi inayopewa mtu mwingine isionyeshe bei. Hutumia bei zilizohifadhiwa kwenye akaunti yako.",
     "cost": "Gharama ya kundi {cost}: {perUnit} kwa kila {unit, select, lb {pauni} other {kilogramu}} ya glaze kavu, vitia rangi na viongezeo vikiwemo.",
     "costPartial": "Malighafi zenye bei zinagharimu {cost}. Hakuna bei ya {list}.",
-    "worked": "Hatua za hesabu: jinsi UMF inavyopatikana kutoka kwa viasi, hatua kwa hatua, kama karatasi ya kazi"
+    "worked": "Hatua za hesabu: jinsi UMF inavyopatikana kutoka kwa viasi, hatua kwa hatua, kama karatasi ya kazi",
+    "showQr": "Chapisha msimbo wa QR wa kufungua kichocheo hiki",
+    "qrAlt": "Msimbo wa QR wa kufungua {title}",
+    "copyMarkdown": "Nakili kama Markdown",
+    "markdownCopied": "Imenakiliwa kama Markdown."
   },
   "cost": {
     "heading": "Gharama",
@@ -629,7 +634,8 @@
     "loi": "Upotevu wa uzito kwa moto (LOI)",
     "expansion": "Upanuzi wa joto, uliokokotolewa",
     "expansionValue": "{value} ×10⁻⁶ kwa °C",
-    "expansionNote": "Upanuzi ni makadirio ya kulinganisha glaze, si thamani iliyopimwa: asilimia ya uzito ya kila oksidi iliyochomwa mara kigawo chake, kwa vigawo vya Digitalfire (ambavyo Glazy pia hutumia, kufuatia West na Gerrow). Upande unaoelekea kutoka glaze moja hadi nyingine ni wa uhakika zaidi kuliko kwa kiasi gani."
+    "expansionNote": "Upanuzi ni makadirio ya kulinganisha glaze, si thamani iliyopimwa: asilimia ya uzito ya kila oksidi iliyochomwa mara kigawo chake, kwa vigawo vya Digitalfire (ambavyo Glazy pia hutumia, kufuatia West na Gerrow). Upande unaoelekea kutoka glaze moja hadi nyingine ni wa uhakika zaidi kuliko kwa kiasi gani.",
+    "checksHeading": "Mambo ya kuzingatia"
   },
   "limits": {
     "heading": "Vikomo",
@@ -995,7 +1001,10 @@
     "failed": "Kichocheo hakikuweza kufunguliwa sasa hivi. Tafadhali jaribu tena.",
     "retry": "Jaribu tena",
     "about": "Glazecalc ni kikokotoo cha bure cha glaze kwa wafinyanzi.",
-    "aboutLink": "Kuhusu Glazecalc"
+    "aboutLink": "Kuhusu Glazecalc",
+    "saveCopy": "Hifadhi nakala kwenye vichocheo vyangu",
+    "savedCopy": "Imehifadhiwa kwenye vichocheo vyako.",
+    "batchPlaceholder": "mf. 1000"
   },
   "firing": {
     "heading": "Uchomaji",

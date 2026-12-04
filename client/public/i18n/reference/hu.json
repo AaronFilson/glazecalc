@@ -6,7 +6,9 @@
     "lead": "A Glazecalc beépített könyvtárának {count} nyersanyaga a földpátoktól és agyagoktól a frittekig és bórforrásokig, mindegyik oxidos összetételével és veszélyeivel.",
     "intro": "A Glazecalc minden receptje használhatja ezeket a nyersanyagokat. Minden oldal megadja az oxidos összetételt és a Seger-képlethez való hozzájárulást, amellyel a Glazecalc számol, a veszélyeket úgy, ahogyan a könyvtár rögzíti őket, és azt, hogy az adatok honnan származnak.",
     "careAbout": "Mielőtt bármilyen mázanyaggal dolgozna, olvassa el a <mixing>Biztonságos keverés és szellőzés</mixing> és a <home>Ne mérgezze meg a családját</home> útmutatót.",
-    "own": "A saját, fiókjában mentett nyersanyagai a <own>Saját nyersanyagok</own> oldalon vannak. A <cones>gúlatáblázat</cones> a gúlák hőfokát sorolja fel."
+    "own": "A saját, fiókjában mentett nyersanyagai a <own>Saját nyersanyagok</own> oldalon vannak. A <cones>gúlatáblázat</cones> a gúlák hőfokát sorolja fel.",
+    "filterLabel": "Nyersanyagok szűrése",
+    "filterPlaceholder": "Név, szinonima vagy képlet"
   },
   "material": {
     "lead": "A Glazecalc könyvtárának egy beépített nyersanyaga: oxidos összetétele, hozzájárulása a Seger-képlethez és veszélyei.",
@@ -47,7 +49,8 @@
     "useHeading": "Használja receptben",
     "use": "Adja hozzá a(z) {name} nyersanyagot egy recepthez a Glazecalc számológépében, hogy lássa, mit tesz egy máz Seger-képletével.",
     "useLink": "Receptszámológép megnyitása",
-    "allLink": "Az összes beépített nyersanyag"
+    "allLink": "Az összes beépített nyersanyag",
+    "usedInFamous": "Híres mázakban használatos"
   },
   "cones": {
     "crumb": "Gúlatáblázat",

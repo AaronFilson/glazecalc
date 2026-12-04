@@ -56,6 +56,14 @@
       "account": {
         "title": "Račun in nastavitve",
         "text": "Nastavitve, vaše geslo, dvostopenjska prijava in prenos vsega, kar tu hranite."
+      },
+      "solve": {
+        "title": "Reševanje za cilj",
+        "text": "Vnesite Segerjevo formulo ali oksidno analizo in sestavite recept iz surovin, ki jih imate."
+      },
+      "assistants": {
+        "title": "Pomočniki z umetno inteligenco",
+        "text": "Povežite Claude, Copilot, Cursor ali Gemini prek MCP, da preverite kemijo ali preberete svojo beležnico."
       }
     },
     "newHere": "Se s Segerjevo formulo šele spoznavate? <advice>Stran z nasveti</advice> razloži osnove, <about>stran o aplikaciji</about> pa, kako deluje Glazecalc."

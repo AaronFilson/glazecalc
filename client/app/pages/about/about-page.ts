@@ -3,15 +3,17 @@ import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { OFFERED_LANGUAGES, PAGE_LANGUAGE, pathIn } from '../../i18n/language';
 import { LanguageLinks } from '../../i18n/language-links';
 import { RichText } from '../../i18n/rich-text';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
 import { AUTHOR, type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
 
 /** What Glazecalc is, how its numbers are worked out, and how it is built. */
 @Component({
   selector: 'gc-about-page',
-  imports: [LanguageLinks, PageHeader, RichText, StructuredData, TranslocoDirective],
+  imports: [Breadcrumb, LanguageLinks, PageHeader, RichText, StructuredData, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <gc-structured-data [data]="structured()" />
+    <gc-breadcrumb [crumbs]="crumbs()" />
     <gc-page-header [title]="t('site.about.title')" [lead]="t('site.about.lead')" />
 
     <section class="panel">
@@ -77,7 +79,7 @@ import { AUTHOR, type Crumb, StructuredData, referencePage, withoutBrand } from 
 export class AboutPage {
   protected readonly languages = inject(OFFERED_LANGUAGES);
   protected readonly pageLanguage = inject(PAGE_LANGUAGE);
-  private readonly crumbs = computed<Crumb[]>(() => [
+  protected readonly crumbs = computed<Crumb[]>(() => [
     { name: 'Glazecalc', path: '/' },
     { name: translate('nav.about'), path: '/about' }
   ]);
@@ -89,7 +91,7 @@ export class AboutPage {
       this.crumbs(),
       'AboutPage',
       this.pageLanguage,
-      { author: AUTHOR, sameAs: 'https://github.com/AaronFilson/glazecalc' }
+      { author: AUTHOR }
     )
   );
 

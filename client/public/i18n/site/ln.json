@@ -40,7 +40,15 @@
     "umfGroups": "Ba-fondants enyangwisaka émail, alumine elendisaka émail oyo enyangwi, mpe silice ekelaka verre. Kokokanisa bituluku misato wana elimbolaka mpo na nini émail mɔkɔ engɛngaka mpe mosusu ezali mat, to mpo na nini mɔkɔ etiyolaka wana mosusu etikalaka esika mɔkɔ, mpe elakisaka ndenge ya kokitana eloko oyo etɛkamaka lisusu te.",
     "readAdvice": "Tanga toli mosusu mpo na émail",
     "closingHeading": "Tobongi ntango obongi.",
-    "closingText": "Meka etangeli sikoyo, na nsima fungola compte mpo na kobomba oyo osali."
+    "closingText": "Meka etangeli sikoyo, na nsima fungola compte mpo na kobomba oyo osali.",
+    "presetLeach": "Émail Leach 4321",
+    "presetLeachTitle": "Céladon Leach 4321",
+    "presetCone6": "Cône 6 polele",
+    "presetCone6Title": "Cône 6 polele",
+    "presetCone6Caption": "Émail ya grès ya polele ya cône 6 oyo ezali na fondant ya bore, na biteni ya kilo.",
+    "partsOf": "Biteni ya {name}",
+    "pasteRecipe": "Kopia recette mɔkɔ",
+    "resetExample": "Zongisa mituya"
   },
   "about": {
     "title": "Etali Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Koma toli.",
     "fetchFailed": "Libunga esalemaki ntango ya kozwa makambo ya toli.",
     "saved": "Elongi na kobakisa na makomi ya toli.",
-    "saveFailed": "Libunga esalemaki ntango ya kotinda makambo ya toli."
+    "saveFailed": "Libunga esalemaki ntango ya kotinda makambo ya toli.",
+    "filterLabel": "Filtrer toli",
+    "defectsLink": "Ozali komona tressaillage, retrait, ba-trous mikɛmikɛ to écaillage? Tala <basics>mbeba ya émail na Makambo ya ebandeli ya émail</basics> mpe <making>komeka na Ndenge ya kosala émail</making>."
   },
   "assistants": {
     "title": "Salela Glazecalc uta na mosungi na yo ya AI",

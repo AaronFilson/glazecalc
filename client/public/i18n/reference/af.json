@@ -6,7 +6,9 @@
     "lead": "Die {count} grondstowwe in Glazecalc se standaardbiblioteek, van veldspate en kleie tot frits en boorbronne, elk met sy oksiedontleding en sy gevare.",
     "intro": "Elke resep in Glazecalc kan hierdie grondstowwe gebruik. Elke bladsy gee die oksiedontleding en UMF-bydrae waarmee Glazecalc werk, die gevare soos die biblioteek dit aanteken, en waar die syfers vandaan kom.",
     "careAbout": "Lees <mixing>Veilig meng en ventilasie</mixing> en <home>Moenie jou gesin vergiftig nie</home> voordat jy enige glasuurgrondstof hanteer.",
-    "own": "Jou eie grondstowwe, in jou rekening gestoor, is op die <own>Grondstowwe-bladsy</own>. Die <cones>kegelkaart</cones> lys kegeltemperature."
+    "own": "Jou eie grondstowwe, in jou rekening gestoor, is op die <own>Grondstowwe-bladsy</own>. Die <cones>kegelkaart</cones> lys kegeltemperature.",
+    "filterLabel": "Filtreer grondstowwe",
+    "filterPlaceholder": "Naam, sinoniem of formule"
   },
   "material": {
     "lead": "'n Standaardgrondstof in Glazecalc se biblioteek: sy oksiedontleding, UMF-bydrae en gevare.",
@@ -47,7 +49,8 @@
     "useHeading": "Gebruik dit in ''n resep",
     "use": "Voeg {name} by ''n resep in die Glazecalc-sakrekenaar om te sien wat dit aan ''n glasuur se Seger-formule doen.",
     "useLink": "Maak die resepsakrekenaar oop",
-    "allLink": "Alle standaardgrondstowwe"
+    "allLink": "Alle standaardgrondstowwe",
+    "usedInFamous": "Gebruik in bekende glasure"
   },
   "cones": {
     "crumb": "Kegelkaart",

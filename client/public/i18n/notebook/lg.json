@@ -56,6 +56,14 @@
       "account": {
         "title": "Akawunti n’enteekateeka",
         "text": "Enteekateeka, ekigambo kyo eky’ekyama, okuyingira okw’emitendera ebiri, n’okuwanula byonna by’okuuma wano."
+      },
+      "solve": {
+        "title": "Bala ku lw’ekigendererwa",
+        "text": "Wandiika fomula y’obumu oba okwekenneenya kwa okisayidi ozimbe enkola okuva mu bikozesebwa by’olina."
+      },
+      "assistants": {
+        "title": "Abayambi ba AI",
+        "text": "Yunga Claude, Copilot, Cursor oba Gemini okuyita mu MCP okukebera obukemiko oba okusoma ekitabo kyo."
       }
     },
     "newHere": "Omupya mu fomula z’obumu? <advice>Olupapula lw’amagezi</advice> lunnyonnyola ebikulu, era <about>olupapula lw’ebikwata ku</about> lulaga engeri Glazecalc gy’ekola."

@@ -60,7 +60,8 @@
     "accountTitle": "账户与设置",
     "trash": "回收站",
     "signOut": "退出登录",
-    "createAccount": "创建免费账户"
+    "createAccount": "创建免费账户",
+    "tryCalculator": "试用计算器"
   },
   "trial": {
     "label": "您的试用",
@@ -73,7 +74,9 @@
     "discardFailed": "无法放弃试用。请再试一次。"
   },
   "signedOut": {
-    "recipeLost": "在保存对“{title}”的修改之前，您已退出登录，因此这些修改已丢失。"
+    "recipeLost": "在保存对“{title}”的修改之前，您已退出登录，因此这些修改已丢失。",
+    "recipeWaiting": "在“{title}”保存之前，您的会话已结束。在此重新登录即可恢复它。",
+    "recipeRestored": "已恢复您对“{title}”未保存的更改。"
   },
   "footer": {
     "site": "网站",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "无法获取手头的原料。请再试一次。",
-    "saveFailed": "无法保存手头的原料。请再试一次。"
+    "saveFailed": "无法保存手头的原料。请再试一次。",
+    "onHand": "手头有",
+    "manageOnHand": "标记手头的原料",
+    "savePool": "保存为我手头的原料",
+    "saved": "已保存到您手头的原料。"
   },
   "notice": {
     "label": "关于本译文",
@@ -416,5 +423,8 @@
     "glassFormers": "玻璃形成剂 – RO₂",
     "wildcards": "其他氧化物",
     "ratio": "硅铝比：{ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "在计算器中打开并调整"
   }
 }

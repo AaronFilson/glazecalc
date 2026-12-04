@@ -1,8 +1,11 @@
-import { Component } from '@angular/core';
-import { TranslocoDirective } from '@jsverse/transloco';
+import { Component, computed, inject } from '@angular/core';
+import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
+import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
+import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
 
 /** Where to write about your data (deploy/aws/README.md, section 15). */
 export const PRIVACY_ADDRESS = 'privacy@glazecalcapp.com';
@@ -135,8 +138,10 @@ marker([
  */
 @Component({
   selector: 'gc-privacy-page',
-  imports: [PageHeader, RichText, TranslocoDirective],
+  imports: [Breadcrumb, PageHeader, RichText, StructuredData, TranslocoDirective],
   template: `<ng-container *transloco="let t">
+    <gc-structured-data [data]="structured()" />
+    <gc-breadcrumb [crumbs]="crumbs()" />
     <gc-page-header [title]="t('site.privacy.title')" [lead]="t('site.privacy.lead')" />
 
     <section class="panel">
@@ -280,6 +285,21 @@ marker([
   `
 })
 export class PrivacyPage {
+  private readonly language = inject(PAGE_LANGUAGE);
+  protected readonly crumbs = computed<Crumb[]>(() => [
+    { name: 'Glazecalc', path: '/' },
+    { name: translate('footer.privacy'), path: '/privacy' }
+  ]);
+  protected readonly structured = computed(() =>
+    referencePage(
+      withoutBrand(translate('titles.privacy')),
+      translate('meta.privacy'),
+      '/privacy',
+      this.crumbs(),
+      'WebPage',
+      this.language
+    )
+  );
   protected readonly links = LINKS;
   protected readonly storedOnDevice = STORED;
   protected readonly stored = marker([

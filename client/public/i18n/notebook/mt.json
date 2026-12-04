@@ -56,6 +56,14 @@
       "account": {
         "title": "Kont u settings",
         "text": "Settings, il-password tiegħek, id-dħul f’żewġ passi, u tniżżil ta’ dak kollu li żżomm hawnhekk."
+      },
+      "solve": {
+        "title": "Issolvi għal mira",
+        "text": "Ikteb formula ta’ Seger jew analiżi tal-ossidi u ibni riċetta mill-materjali li għandek."
+      },
+      "assistants": {
+        "title": "Assistenti tal-IA",
+        "text": "Qabbad Claude, Copilot, Cursor jew Gemini permezz tal-MCP biex tiċċekkja l-kimika jew taqra l-pitazz tiegħek."
       }
     },
     "newHere": "L-ewwel darba li qed tiltaqa’ mal-formuli ta’ Seger? <advice>Il-paġna Pariri</advice> tispjega l-bażi, u <about>il-paġna Dwar</about> tgħid kif jaħdem Glazecalc."
