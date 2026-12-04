@@ -281,7 +281,7 @@ Label: An chéad bhácáil eile a choigeartú
 | Róbhácáilte                                              | Uimhir amháin níos fuaire, nó an chuid is tanaí faoin tslat; má chrom cón an Kiln-Sitter i bhfad thar 90°, ísligh socruithe na lasc | Úsáid an ceartú cóin chun bácáil beagán níos fuaire, nó giorraigh an choinneáil nó bain í                                                              |
 | Difríocht níos mó ná cón amháin idir an barr agus an bun | Athraigh patrún na lasc (féach ‘Áitheanna láimhe go mion’)                                                                          | Lódáil an chuid is fuaire níos éadroime; lean do lámhleabhar                                                                                           |
 
-Is éard is **ceartú cóin** ann ná socrú rialaitheora a ardaíonn nó a ísleann an teocht a úsáideann sé do chón, chun teacht leis an méid a thaispeánann do chóin fhianaise{{en: witness cones}}. Coinnigh gach paca bácáilte agus scríobh síos conas a lúb gach ceann (féach ‘Tar éis na bácála’, thíos).
+Is éard is **ceartú cóin** ann ná socrú rialaitheora a ardaíonn nó a íslíonn an teocht a úsáideann sé do chón, chun teacht leis an méid a thaispeánann do chóin fhianaise{{en: witness cones}}. Coinnigh gach paca bácáilte agus scríobh síos conas a lúb gach ceann (féach ‘Tar éis na bácála’, thíos).
 
 :::
 

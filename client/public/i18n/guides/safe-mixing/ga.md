@@ -67,7 +67,7 @@ Is é an t-ord seo ár moladh féin, bunaithe ar phrionsabal HSE, púdar a sheac
 
 ## Maisc análaitheora {#respirators}
 
-Is éard is **masc análaitheora** ann ná masc atá deimhnithe chun cáithníní mína a scagadh as an aer a análaíonn tú. Ní oibríonn sé ach nuair a dhúnann sé go dlúth ar d’aghaidh, agus tacaíonn sé le nósanna maithe; ní thagann sé ina n-áit.
+Is éard is **masc análaitheora** ann ná masc atá deimhnithe chun cáithníní míne a scagadh as an aer a análaíonn tú. Ní oibríonn sé ach nuair a dhúnann sé go dlúth ar d’aghaidh, agus tacaíonn sé le nósanna maithe; ní thagann sé ina n-áit.
 
 ### Aicmí de réir réigiúin
 
@@ -80,7 +80,7 @@ Label: Aicmí maisc análaitheora
 | An Ríocht Aontaithe agus an tAE  | FFP2                  | FFP3             | EN 149 ar mhaisc indiúscartha; EN 140 ar mhaisc leath-aghaidhe le scagairí P2 nó P3 EN 143 |
 | An Astráil agus an Nua-Shéalainn | P2                    | P3               | AS/NZS 1716                                                                                |
 
-Scagann an aicme níos airde sciar níos mó de na cáithníní mína. Ní réitíonn na foinsí le chéile faoin méid a scagann P3 Astrálach (99% ar a laghad, nó 99.95% ar a laghad), mar sin ceannaigh an aicme dheimhnithe a dhíoltar i do réigiún. Is rogha choitianta i stiúideonna é **masc leath-aghaidhe** in-athúsáidte (a chlúdaíonn an tsrón agus an béal, le scagairí is féidir a athsholáthar) a bhfuil scagairí P100 air (P3 lasmuigh de SAM).
+Scagann an aicme níos airde sciar níos mó de na cáithníní míne. Ní réitíonn na foinsí le chéile faoin méid a scagann P3 Astrálach (99% ar a laghad, nó 99.95% ar a laghad), mar sin ceannaigh an aicme dheimhnithe a dhíoltar i do réigiún. Is rogha choitianta i stiúideonna é **masc leath-aghaidhe** in-athúsáidte (a chlúdaíonn an tsrón agus an béal, le scagairí is féidir a athsholáthar) a bhfuil scagairí P100 air (P3 lasmuigh de SAM).
 
 ### Oiriúint agus dlúthú
 

@@ -62,7 +62,7 @@ Label: Ceithre ábhar
 | EPK Kaolin            | 45.7 |  37.4 |  0.33 | 0.06 |  0.18 |  13.9 | Cobhsaitheoir: an príomh-alúmana                 |
 | Silice (珪石)         |  100 |     – |     – |    – |     – |     – | Foirmeoir gloine                                 |
 
-Leánann iathchloch léi féin ag SK 8 ina gloine righin; ní leánann bánlí léi féin; ní leánann silice léi féin. Measctha, leánann siad i bhfad níos fearr ná aon cheann acu astu féin. Léiríonn cumasc trí-aiseach cá háit: athraíonn an léarscáil tílí thíos an triúr i gcéimeanna ~20% (18 as 90), agus 10% caoilín i ngach tíl.
+Leánn iathchloch léi féin ag SK 8 ina gloine righin; ní leánn bánlí léi féin; ní leánn silice léi féin. Measctha, leánn siad i bhfad níos fearr ná aon cheann acu astu féin. Léiríonn cumasc trí-aiseach cá háit: athraíonn an léarscáil tílí thíos an triúr i gcéimeanna ~20% (18 as 90), agus 10% caoilín i ngach tíl.
 
 ::shops
 
@@ -87,7 +87,7 @@ Label: Bileog oibre 1
 ### Seiceáil
 
 - Cén t-ábhar a thugann an chuid is mó den alúmana leis, agus cén fáth a dteastaíonn sé ó ghlónra{{en: glaze}}?
-- Cén fáth nach leánann cúinne an bhánlí den triantán leis féin?
+- Cén fáth nach leánn cúinne an bhánlí den triantán leis féin?
 - Cén áit ar an triantán ar leáigh do thíleanna is fearr, agus cé acu cúinne ba ghaire dó?
 
 ## Seisiún 2: An cheimic atá uait {#chemistry}
@@ -348,7 +348,7 @@ Label: Máchaillí
 | Spallú glónra{{en: shivering}}  | Crapann an glónra i bhfad níos lú ná an cré-ábhar  | Níos mó K₂O agus Na₂O                                      |
 | Rith                            | Ró-bheagán alúmana, nó róthiubh                    | Níos mó alúmana; brat níos tanaí                           |
 | Snámh{{en: crawling}}           | Brioscghréithe deannachúla, nó brat tiubh a scoilt | Glan na brioscghréithe; brat níos tanaí                    |
-| Poill bhioráin{{en: pinholing}} | Builgín gáis nár chneasaigh                        | Coinneáil ag buaicteocht na bácála; brat níos tanaí        |
+| Poill bhioráin{{en: pinholing}} | Boilgín gáis nár chneasaigh                        | Coinneáil ag buaicteocht na bácála; brat níos tanaí        |
 
 Míníonn an roinn [Oiriúint ghlónra agus máchaillí](/guides/glazing-basics#fit-and-defects) gach ceann acu, leis an tástáil uisce oighir don snáithlíonrú. Ná húsáid gréithe snáithlíonraithe ná gréithe a bhfuil spallú glónra orthu do bhia ná do dheoch.
 

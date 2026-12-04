@@ -87,7 +87,7 @@
   "weightUnit-choices": "Masė gali būti nurodoma gramais (g) arba svarais ir uncijomis (lb).",
   "gramPrecision-choices": "Gramai gali būti rodomi dešimtosios tikslumu (single) arba visu tikslumu (full).",
   "theme-choices": "Tema gali atitikti įrenginio nustatymą (system) arba būti šviesi ar tamsi.",
-  "palette-choices": "Pasirinkite vieną iš spalvų paletių: {palettes}.",
+  "palette-choices": "Pasirinkite vieną iš spalvų palečių: {palettes}.",
   "lead-choices": "Švinas gali būti išjungtas (niekada nepridedamas ir nesiūlomas) arba įjungtas.",
   "region-choices": "Pasirinkite vieną iš sąraše esančių regionų.",
   "format-choices": "Pasirinkite vieną iš sąraše esančių skaičių ir datų formatų.",

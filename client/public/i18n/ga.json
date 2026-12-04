@@ -206,7 +206,7 @@
     "assistants": "Úsáid Glazecalc ó Claude, Copilot, Cursor nó Gemini trí MCP: ceimic ghlónra, seiceálacha teorainneacha, ionadaithe, na treoirleabhair agus d’oidis féin.",
     "signup": "Cruthaigh cuntas Glazecalc saor in aisce chun d’oidis ghlónra, d’ábhair, do nótaí agus do thaifid bhácála a shábháil. Gan fógraí; ní dhíoltar do shonraí riamh.",
     "cones": "Cairt chón Orton agus SK d’áitheanna criadóireachta (ón gcón 022 suas): teochtaí i °C agus °F de réir ráta téimh, le foinsí.",
-    "materials": "Ábhair leabharlann chaighdeánach Glazecalc, ó iathchlocha agus cré go frits agus foinsí bóróin, le hanailís ocsaíde, foirmle Seger agus guaiseacha.",
+    "materials": "Ábhair leabharlann chaighdeánach Glazecalc, ó iathchlocha agus cré go friotanna agus foinsí bóróin, le hanailís ocsaíde, foirmle Seger agus guaiseacha.",
     "materialInfo": "{name}: anailís ocsaíde, foirmle Seger, cailliúint ar adhaint agus guaiseacha i leabharlann chaighdeánach Glazecalc.",
     "materialInfoLong": "{name} i leabharlann chaighdeánach Glazecalc d’ábhair ghlónra: a anailís ocsaíde, a rannchuidiú le foirmle Seger, cailliúint ar adhaint agus guaiseacha.",
     "famousGlazes": "Glónraí cáiliúla ó gach cearn den domhan: oideas traidisiúnta nó anailís stairiúil gach glónra, a fhoirmle Seger, agus leagan as ábhair áitiúla.",

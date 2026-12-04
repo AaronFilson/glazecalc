@@ -34,5 +34,5 @@
   "body-porcelain-low-silica": "Porcelæn med mindre end ca. {min} % tilsat silica ({silica} %) har tendens til at få glasurer til at krakelere; test glasurtilpasningen.",
   "body-drying-shrinkage-high": "Tørresvindet ({shrinkage} %) er over {max} %, hvor risikoen for revner og skævhed stiger.",
   "body-casting-plastic-range": "Andelen af plastisk ler ({plastic} %) ligger uden for det sædvanlige område på {low}–{high} % for støbeler.",
-  "body-casting-bentonite-high": "Svellende blødgører ({plasticizer} %) overstiger {max} %, hvilket kan gøre et støbeler tiksotropisk og langsomt til at løbe af."
+  "body-casting-bentonite-high": "Svulmende blødgører ({plasticizer} %) overstiger {max} %, hvilket kan gøre et støbeler tiksotropisk og langsomt til at løbe af."
 }
