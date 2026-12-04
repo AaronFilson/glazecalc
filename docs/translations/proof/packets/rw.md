@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Kinyarwanda (`rw`)
 
-- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L0
+- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/rw.md`](../rw.md) (`2` `Native check` hits, `275` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `107` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
@@ -129,4 +129,4 @@ No `Native check` glossary table rows found; check prose notes in the style shee
 
 ## Priority 3 — Spellcheck & Fit Warnings
 
-- **Spellcheck:** suspects (run `npm run proof:dicts -- --language rw` to populate).
+- **Spellcheck:** clean (run `npm run proof:dicts -- --language rw` to populate).

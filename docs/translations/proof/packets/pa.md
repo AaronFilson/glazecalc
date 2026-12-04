@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Punjabi (`pa`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/pa.md`](../pa.md) (`83` `Native check` hits, `185` `No source` hits)
 - **Mail Coverage:** 4 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `34` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)

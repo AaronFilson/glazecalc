@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Urdu (`ur`)
 
-- **Script / Direction:** `rtl` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `rtl` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/ur.md`](../ur.md) (`36` `Native check` hits, `77` `No source` hits)
 - **Mail Coverage:** 4 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `20` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)

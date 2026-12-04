@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Zulu (`zu`)
 
-- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/zu.md`](../zu.md) (`32` `Native check` hits, `1` `No source` hits)
 - **Mail Coverage:** 4 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `66` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)

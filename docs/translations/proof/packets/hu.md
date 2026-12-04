@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Hungarian (`hu`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/hu.md`](../hu.md) (`0` `Native check` hits, `26` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `24` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)

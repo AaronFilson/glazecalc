@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Hausa (`ha`)
 
-- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L2
+- **Script / Direction:** `ltr` | **Notice:** Plain (`plainNotice: true`) | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/ha.md`](../ha.md) (`40` `Native check` hits, `1` `No source` hits)
 - **Mail Coverage:** 4 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `54` minor; model `gemini-4-neon-xhigh`, audited `2026-12-03`)
