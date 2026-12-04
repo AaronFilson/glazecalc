@@ -21,7 +21,7 @@
   },
   "CONNECTION_MADE": {
     "subject": "Ġiet konnessa app mal-kont tiegħek ta’ Glazecalc",
-    "opening": "Ġiet konnessa app mal-kont {account} ta’ Glazecalc fil-{date} fil-{time} (UTC).\n\n",
+    "opening": "Ġiet konnessa app mal-kont {account} ta’ Glazecalc fid-data {date} fil-ħin {time} (UTC).\n\n",
     "named": "L-app: “{name}”\n",
     "checked": "L-indirizz tagħha, iċċekkjat minn Glazecalc: {host}\n",
     "selfDescribed": "Irreġistrat lilha nfisha, għalhekk isimha huwa biss dak li tgħid hi dwarha nfisha.\n",

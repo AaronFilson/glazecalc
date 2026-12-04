@@ -83,7 +83,7 @@ Ná doirt riamh glónra, ná uisce inar shruthlaigh tú uirlisí glónra, síos 
 
 Molaimid clúdach ar an mbuicéad sin: tá na miotail chéanna sa sloda agus atá sa ghlónra, agus ólann peataí uisce a bhíonn ina sheasamh. Bíonn rialacha diúscartha difriúil ó áit go háit, mar sin seiceáil bileog sonraí sábháilteachta gach táirge, agus cuir ceist ar do chomhairle áitiúil nó ar do sholáthraí uisce mura bhfuil tú cinnte.
 
-Bácálann roinnt stiúideonna an sloda triomaithe sula gcaitheann siad uathu é. Cuireann siad i mbabhla spártha é a mbeidh deireadh leis: tar éis na bácála ní féidir an babhla a úsáid arís. Ná líon an babhla ach go dtí an ceathrú cuid, mar go gcúrann an sloda agus go mbolgann sé agus é ag leá, agus clúdaigh é le pláta. Cuir ar sheilf a bhfuil brat seilfe{{en: kiln wash}} uirthi nó ar leac spártha é, ar eagla go gcuirfidh sé thar maoil. Iompaíonn an bhácáil an sloda ina ghloine, a choinníonn na miotail i bhfad níos daingne ná púdar scaoilte, mar sin is sábháilte é i láithreán líonta talún. Láimhseáil an sloda tirim mar a láimhseálfá glónra tirim, le masc análaitheora{{en: respirator}} agus gan deannach a dhéanamh.
+Bácálann roinnt stiúideonna an sloda triomaithe sula gcaitheann siad uathu é. Cuireann siad i mbabhla spártha é a mbeidh deireadh leis: tar éis na bácála ní féidir an babhla a úsáid arís. Ná líon an babhla ach go dtí an ceathrú cuid, mar go gcúrann an sloda agus go mbolgann sé agus é ag leá, agus clúdaigh é le pláta. Cuir ar sheilf a bhfuil brat seilfe{{en: kiln wash}} uirthi nó ar leac spártha é, ar eagla go gcuirfidh sé thar maoil. Iompaíonn an bhácáil an sloda ina ghloine, a choinníonn na miotail i bhfad níos daingne ná púdar scaoilte, mar sin tá sé níos sábháilte i láithreán líonta talún. Láimhseáil an sloda tirim mar a láimhseálfá glónra tirim, le masc análaitheora{{en: respirator}} agus gan deannach a dhéanamh.
 
 ## Deannach a choinneáil sa stiúideo {#keeping-dust-in-the-studio}
 
@@ -155,7 +155,7 @@ Má d’fhéadfadh sé gur ith nó gur ól peata rud ar bith ón stiúideo, nó 
 
 ### Éiríonn an taobh amuigh te go leor chun tú a dhó
 
-Deir measúnú riosca do scoileanna sa Ríocht Aontaithe gur féidir le taobh amuigh áithe “160 °C a bhaint amach agus níos mó b’fhéidir” (thart ar 320 °F), agus tuairiscíonn treoirlínte scoile faoi áitheanna bandaí miotail suas le 460 °F (thart ar 240 °C). Molann Skutt, déantóir áitheanna, seomra áithe is féidir a ghlasáil ar leanaí agus ar pheataí. Nuair nach féidir seomra a chur faoi ghlas, molann na treoirlínte scoile bacainn, mar shampla scáileán sábháilteachta áithe.
+Deir measúnú riosca do scoileanna sa Ríocht Aontaithe gur féidir le taobh amuigh áithe “160 °C a bhaint amach agus níos mó b’fhéidir” (thart ar 320 °F), agus tuairiscíonn treoirlínte scoile faoi áitheanna go sroicheann bandaí miotail suas le 460 °F (thart ar 240 °C). Molann Skutt, déantóir áitheanna, seomra áithe is féidir a ghlasáil ar leanaí agus ar pheataí. Nuair nach féidir seomra a chur faoi ghlas, molann na treoirlínte scoile bacainn, mar shampla scáileán sábháilteachta áithe.
 
 Ní féidir le leanaí beaga ná le peataí comhartha rabhaidh a thuiscint. Molaimid iad a choinneáil taobh thiar de dhoras faoi ghlas nó de bhacainn fad a bhíonn an áith ag bácáil agus fad a bhíonn sí ag fuarú, agus comhartha rabhaidh a chur suas do gach duine eile.
 

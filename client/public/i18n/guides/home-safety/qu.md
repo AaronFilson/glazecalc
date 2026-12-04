@@ -6,7 +6,7 @@ lead: Imatataq ruranki huch'uy wawa utaq uywa esmalte materialta millp'uptin, im
 ## Imapas millp'usqa kaptin {#if-something-is-swallowed}
 
 > [!NOTE]
-> Huch'uy wawa utaq uywa esmalte materialta millp'uyta, samayta utaq hich'ayta atinman chayqa, kunanpacha suyuykipa miyu yanapana telefononman waqyay, allillanña rikch'akuptinpas. Ama unquypa rikch'ayninkunata suyaychu. Pipas mana yuyayniyuq kaptin, mana samaptin, sasawan samaptin utaq qhatatataptin, ñawpaqta emergencia yupayman waqyay.
+> Huch'uy wawa utaq uywa esmalte materialta millp'usqa, samaykusqa utaq hich'asqa kanman chayqa, kunanpacha suyuykipa miyu yanapana telefononman waqyay, allillan rikch'akuptinpas. Ama unquypa rikch'ayninkunata suyaychu. Pipas mana yuyayniyuq kaptin, mana samaptin, sasawan samaptin utaq qhatatataptin, ñawpaqta emergencia yupayman waqyay.
 
 Kay yachachiyqa manan hampikamayuqpa yuyaychayninchu: miyu yanapana wasi, hampikamayuq utaq uywa hampikamayuqmi imatachus ruranata nisunki. Kay p'anqaqa paykunaman utqaylla chayanaykipaqmi yanapasunki, aswan allinqa, mana paykunata necesitanaykipaq.
 
@@ -55,9 +55,9 @@ Label: Soluble materialkuna
 
 ### Llimp'iqkuna, titi
 
-**Llimp'iqkuna** esmalteman llimp'inta quq metal óxidokuna, colorante cerámicokuna ima: cobre, cobalto, cromo, manganeso, níquel, cadmio-selenio colorante cerámicokuna, hukkunapas. Huk universidadpa saña ruray mana manchakuy p'anqan titita, cadmiota, cobaltota, cromota ima esmaltepa aswan manchakuypaq materialninkuna ukhupi sutichan. Manan mayqin llimp'iqpaqpas allin dosis yupaykunata tarirqaykuchu, chayrayku ima hayk'apaqpas waqyay. Chaqrusqa esmalte baldeqa hamusqan bolsakunapa kikin materialninkunatan hap'in, unuyuqlla.
+**Llimp'iqkuna** esmalteman llimp'inta quq metal óxidokuna, colorante cerámicokuna ima: cobre, cobalto, cromo, manganeso, níquel, cadmio-selenio colorante cerámicokuna, hukkunapas. Huk universidadpa saña ruray mana manchakuy p'anqan titita (Pb), cadmiota, cobaltota, cromota ima esmaltepa aswan manchakuypaq materialninkuna ukhupi sutichan. Manan mayqin llimp'iqpaqpas allin dosis yupaykunata tarirqaykuchu, chayrayku ima hayk'apaqpas waqyay. Chaqrusqa esmalte baldeqa hamusqan bolsakunapa kikin materialninkunatan hap'in, unuyuqlla.
 
-Titipa hatun manchakuyninqa hukmi: manan huk cucharachu, aswanpas huch'uy hayk'a ñut'u allpa semanakunapi utaq killakunapi millp'usqa, mana ima rikch'aywan (uraypi qhaway Titi, wawakuna).
+Titipa (Pb) hatun manchakuyninqa hukmi: manan huk cucharachu, aswanpas huch'uy hayk'a ñut'u allpa semanakunapi utaq killakunapi millp'usqa, mana ima unquypa rikch'ayninwanpas (uraypi qhaway Titi, wawakuna).
 
 ## Materialkunata wasipi waqaychay {#storing-materials}
 
@@ -67,11 +67,11 @@ Manam huk kamachiq wasi esmalte materialkunata wasipi waqaychanapaq kamachiykuna
 
 Kaykunaqa miyu harkanapaq llapan kamachiykunam esmalteman churasqa. Manam mayqen ceramica kamachiypas (estándar) kaykunata churanchu, ichaqa llapantam yuyaychayku:
 
-- Ch'aki materialkunata wichqasqapi waqaychay: armario, utaq wichqakuq cuarto, garaje utaq huch'uy wasi. Hanaq tablaqa yanapanmi, ichaqa wawakunaqa wichanku. Qallariypi pisi kaqllata wichqayta atispaqa, unupi chulluq materialkunawan llimp'iqkunawan qallariy.
+- Ch'aki materialkunata llavewan wisq'asqapi waqaychay: armario, utaq llavewan wisq'akuq cuarto, garaje utaq huch'uy wasi. Hanaq tablaqa yanapanmi, ichaqa wawakunaqa wichanku. Qallariypi pisi kaqllata llavewan wisq'ayta atispaqa, soluble (unupi utaq wiksa ácidopi chulluq) materialkunawan llimp'iqkunawan qallariy.
 - Materialkunata ñawpaq bolsankupi utaq mankankupi waqaychay. Hukninta huk mankaman churaspaqa, bolsapi qillqasqa sutinta chiqanta etiquetapi qillqay.
 - Ama hayk'appas mikhuna utaq ukyana mankakunata (yogurt vaso, frasco, botella) esmalte materialkunapaq llamk'achiychu, etiquetayuq kaptinpas. Wawaqa yogurt vasopi ima kasqanta yachanmi.
 - Llamk'ana wasip herramientankunata (huqariqkuna, cucharakuna, batiqkuna, tamizkuna, balanzakuna) llamk'ana wasillapi waqaychay. Ama hayk'appas yanuna wasip herramientankunata esmaltepaq, nitaq esmalte herramientakunata mikhunapaq llamk'achiychu.
-- Hump'i esmaltekunata etiquetayuq baldekunapi tapasqa waqaychay.
+- Huq'u esmaltekunata etiquetayuq baldekunapi tapasqa waqaychay.
 - Sapa materialpa seguridad datos p'anqanta (SDS) paywan kuska waqaychay, p'anqapi utaq celularniykipi.
 - Llamk'ana wasimanta ama imatapas yanuna wasipi waqaychaychu: ama bolsakunata, baldekunata, herramientakunata nitaq probetakunata.
 
@@ -83,14 +83,14 @@ Ama hayk'appas esmalteta, utaq esmalte herramientakunata mayllasqayki unuta, lav
 
 Chay baldepaq tapatam yuyaychayku: chay t'uruqa esmalte hina kaq metalkunatam hap'in, uywakunataq sayasqa unuta ukyanku. Q'upa wikch'uy kamachiykunaqa maypipas hukniraqmi, chayrayku sapa productop seguridad datos p'anqanta qhaway, mana yachaspataq llaqtaykip municipionta utaq unu empresata tapukuy.
 
-Wakin llamk'ana wasikunaqa ch'akisqa t'uruta manaraq wikch'uspa ruphachinku. Tukunankama llamk'achikunqa chay yapa platopim churanku: ruphachisqa qhipaman chay platoqa manañam llamk'achikuyta atinchu. Platota tawa t'aqamanta hukllata hunt'achiy, t'uruqa chulluspa phuqchun phuqchuchakuntaq, hinaspa huk platowan tapay. Kiln washyuq tablaman utaq yapa p'allqaman churay, phuqchispa hich'akunman chayrayku. Ruphachiyqa t'urutam vidrioman tukuchin, chaytaq metalkunata k'ullu ñut'u allpamanta aswan sinchita hap'in, chayrayku q'upa pampanapi aswan mana manchakuypaqmi. Ch'aki t'uruta ch'aki esmalteta hap'iq hina hap'iy, respiradorwan, mana ñut'u allpa huqarispa.
+Wakin llamk'ana wasikunaqa ch'akisqa t'uruta manaraq wikch'uspa ruphachinku. Tukunankama llamk'achikunqa chay yapa p'ukupim churanku: ruphachisqa qhipaman chay p'ukuqa manañam llamk'achikuyta atinchu. P'ukuta tawa t'aqamanta hukllata hunt'achiy, t'uruqa chulluspa phuqchun phuqchuchakuntaq, hinaspa huk platowan tapay. Horno tablakunata amachaq llut'anawan (kiln wash) qatasqa tablaman utaq yapa mitu p'alltaman churay, phuqchispa hich'akunman chayrayku. Ruphachiyqa t'urutam vidrioman tukuchin, chaytaq metalkunata kacharisqa ñut'u allpamanta ancha aswan sinchita hap'in, chayrayku q'upa pampanapi aswan mana manchakuypaqmi. Ch'aki t'uruta ch'aki esmalteta hap'iq hina hap'iy, respiradorwan, mana ñut'u allpa huqarispa.
 
 ## Ñut'u allpata tallerpi hap'iy {#keeping-dust-in-the-studio}
 
-Pennsylvaniapa qhali kay ministerionmi sut'ita sasachakuyta nin: "Kusikuypaq llamk'ayniykimanta titiyuq ñut'u allpaqa p'achaykikunaman, zapatoykikunaman, chukchaykiman, qaraykiman, sapan imaykikunaman ima k'askakunmanmi, utqayllataq carroykiman, wasiykipi patakunaman ima pasan." CDC-taq yapan, kuraq runakuna "titita wasiman apamunmanku, mana yachaspa aylluntataq titiwan tupachinmanku". Pennsylvaniapa yuyaychayninmi allichayta qun:
+Pennsylvaniapa qhali kay ministerionmi sut'ita sasachakuyta nin: "Kusikuypaq llamk'ayniykimanta titiyuq (Pb) ñut'u allpaqa p'achaykikunaman, zapatoykikunaman, chukchaykiman, qaraykiman, sapan imaykikunaman ima k'askakunmanmi, utqayllataq carroykiman, wasiykipi patakunaman ima pasan." CDC-taq yapan, kuraq runakuna "titita (Pb) wasiman apamunmanku, mana yachaspa aylluntataq titiwan (Pb) tupachinmanku". Pennsylvaniapa yuyaychayninmi allichayta qun:
 
 - Manaraq mikhuspa makiykikunata maylliy.
-- Manaraq wasiman yaykuspa taller p'achaykikunata, zapatoykikunatapas t'ikray.
+- Manaraq wasiman yaykuspa taller p'achaykikunata, zapatoykikunatapas hurquspa hukta churakuy.
 - Taller p'achakunata ayllupa p'achankunamanta t'aqasqata t'aqsay.
 - Wasita, carrotapas sapa kuti **HEPA** aspiradorawan pichay (ñut'u-ñut'u allpata hap'iq hatun atiyniyuq filtroyuq).
 
@@ -98,13 +98,13 @@ Pennsylvaniapa qhali kay ministerionmi sut'ita sasachakuyta nin: "Kusikuypaq lla
 
 - Ama mitu utaq esmalte llamk'ayta yanuna wasi utaq mikhuna mesapi ruraychu, utqaylla llamk'aypaqpas.
 - Tallerta unuwan pichay. Huk universidadpa saña ruray mana manchakuy p'anqanmi nin ch'akita ama pichanapaq, HEPA filtrowanlla aspiranapaq, sapa p'unchawtaq unuyuq trapeadorwan pichanapaq. Sapa llamk'ay tukukuptinpas patakunata unuyuq trapowan pichay.
-- Llapa esmalte ñut'u allpata titiyuq ñut'u allpa hina qhaway, esmalteykikuna mana titiyuq kaptinpas. Bariota, cromota, cobaltota utaq manganesota apaq ñut'u allpapas kikin hinallataq wasiman purin.
+- Llapa esmalte ñut'u allpata titiyuq (Pb) ñut'u allpa hina qhaway, esmalteykikuna mana titiyuq (sin plomo) kaptinpas. Bariota, cromota, cobaltota utaq manganesota apaq ñut'u allpapas kikin hinallataq wasiman purin.
 - Manaraq wawata huqarispa, mikhunata ruraspa utaq uywata llamiykuspa makiykikunata, silluykikunatapas qaquspa mayllay.
 - Wawakunata tallerpi ama pukllachiychu, amataq chayta patio utaq huertaman ch'iqllu ñan kananta saqiychu.
 
 ### Wiksayuq kay, ñuñuchiy
 
-Wasipi pipas wiksayuq utaq ñuñuchiq kaptin, aswan cuidayta yuyaychayku. Ch'aki materialkunata hap'ishaspa paykunata tallermanta karupi hap'iy, titita llamk'achisqa kaspataq, hampikamayuqninta utaq partera-ninta tapuy yawarpi titi pruebachu ayllupaq allin kanman.
+Wasipi pipas wiksayuq utaq ñuñuchiq kaptin, aswan cuidayta yuyaychayku. Ch'aki materialkunata hap'ishaspa paykunata tallermanta karupi hap'iy, titita (Pb) llamk'achisqa kaspataq, hampikamayuqninta utaq parteranta tapuy yawarpi titi (Pb) pruebachu ayllupaq allin kanman.
 
 Llamk'ashaspa ñut'u allpata kamachinapaq (respiradorkuna, unuyuq ruraykuna, wayra puriynin), qhaway [Mana manchakuspa chaqruy, wayra puriynin](/guides/safe-mixing).
 
@@ -121,7 +121,7 @@ Wawakunaqa wasi ñut'u allpata kuraqkunamanta aswantan chaskinku. Cuerponkupa ll
 Yawarpi titiqa **µg/dL**-pi tupusqa (titi microgramokuna sapa decilitro, litropa chunka t'aqanmanta huknin, yawarpaq). CDC-pa **yawarpi titi tupuy valor (valor de referencia)** 3.5 µg/dL-mi, 2021 watapi 5 µg/dL-manta uraykachisqa. Chayqa EEUU-pi 1 manta 5 watayuq wawakunapa 97.5% uranpi kanku chay patan, chayrayku chaypi utaq chaymanta hanaqpi kaq wawaqa yawarninpi aswan titiyuqmi yaqa llapan kikin watayuq wawakunamantaqa. CDC-mi nin valorqa "manan qhali kaypi tiyasqachu, manataq kamachiy patachu", uraykachispataq nirqan "Ima patapipas titiwan tupayqa wawakunapaq mana allinmi."
 
 > [!NOTE]
-> Chayrayku 3.5 µg/dL-qa qhatiykachanapaq señalmi, manan mana manchakuy limitechu. Chay uranpi resultadoqa manan niyta munanchu titi mana ima mana allintapas ruranchu nispa. Chaypi utaq chaymanta hanaqpi resultadoqa titi maymanta hamusqanta maskayta niyta munan; CDC-pa yuyaychayninmi rawk'a tuksisqa resultadota vena muestrawan takyachinapaq. EEUU-manta hawapi hampikamayuqkunaqa paykunapa kikin yuyaychayninkunatan llamk'achinku, hampikamayuqniykitaq resultado imata niyta munasqanta willasunki.
+> Chayrayku 3.5 µg/dL-qa qhatipanapaq señalmi, manan mana manchakuy limitechu. Chay uranpi resultadoqa manan niyta munanchu titi (Pb) mana ima mana allintapas rurarqanchu nispa. Chaypi utaq chaymanta hanaqpi resultadoqa titi (Pb) maymanta hamusqanta maskayta niyta munan; CDC-pa yuyaychayninmi ruk'ana (dedo) tuksisqa resultadota vena muestrawan takyachinapaq. EEUU-manta hawapi hampikamayuqkunaqa paykunapa kikin yuyaychayninkunatan llamk'achinku, hampikamayuqniykitaq resultado imata niyta munasqanta willasunki.
 
 ### Imatataq yuyaychayku
 
@@ -138,7 +138,7 @@ Glazecalcqa titita wisq'asqata hap'in [Allichanakuna](/account)-pi qam akllanayk
 
 ### Imataq yachasqa
 
-Pet Poison Helplinemi nin "Titiqa llapa uywakunapaqmi miyuyuq, ichaqa wayna uywakuna utaq mana allin mikhusqa uywakunam miyuchakunapaq aswan manchakuypi kanku", aqtuy, wiksa purichiy, mana mikhuy, tropezay, qhatatatay, ñawsa kay ima rikch'aykunawan. Huk uywa hampiy willakuymi huk allquta willan nitrato de bariotayuq luceskunata (huk soluble bario sal, manan esmalte materialchu) mikhuqta: qunqaylla pisi kallpa, sinchi lawsa, mana allin sunqu t'ikuta ima hap'irqan, uywa hampiywantaq qhaliyarqan. P'isqukunaqa sapan kaqmi: University of Illinois-pa huk uywa hampikamayuqninmi willan "P'isqukunaqa ancha sumaq, ancha allin samana sistemayuqmi, chaymi q'usñikunata aerosolkunata samaspa aswan manchakuypi kanku."
+Pet Poison Helplinemi nin "Titiqa (Pb) llapa uywakunapaqmi miyuyuq, ichaqa wayna uywakuna utaq mana allin mikhusqa uywakunam miyuchakunapaq aswan manchakuypi kanku", aqtuy, wiksa purichiy, mana mikhuy, tropezay, qhatatatay, ñawsa kay ima rikch'aykunawan. Huk uywa hampiy willakuymi huk allquta willan nitrato de barioyuq luces de bengala (chispitas) nisqakunata (huk soluble bario sal, manan esmalte materialchu) mikhuqta: qunqaylla pisi kallpa, sinchi lawsa, mana allin sunqu t'ikuta ima hap'irqan, uywa hampiywantaq qhaliyarqan. P'isqukunaqa sapan kaqmi: University of Illinois-pa huk uywa hampikamayuqninmi willan "P'isqukunaqa ancha sumaq, ancha allin samana sistemayuqmi, chaymi q'usñikunata aerosolkunata samaspa aswan manchakuypi kanku."
 
 ### Yuyaywan kamachiykuna
 
@@ -147,7 +147,7 @@ Pet Poison Helplinemi nin "Titiqa llapa uywakunapaqmi miyuyuq, ichaqa wayna uywa
 - Misikunaqa ñut'u allpapa patanta purinku, chakinkunamanta millmankumantataq llaqwanku. Pampata unuwan pichay, misikunatataq tallermanta karupi hap'iy, mana ima llaqwanapas kananpaq.
 - P'isqukunapas huch'uy ñuñuq uywakunapas (qunijukuna, quwikuna, hamsterkuna) wasi wayratan samanku. Ch'aki materialkunata hap'ishaspa, hornotaq ruphachishaptin, paykunata karu cuartopi hap'iy punku wisq'asqa.
 - Challwa tinakunaqa uraykamuq ñut'u allpatan huñunku. Tallermanta karupi hap'iy, tapasqata.
-- Uywapa mikhunan, unun p'uchukunata tallermanta hornomantapas karupi hap'iy, rantisqa utaq pruebasqa p'uchukunata llamk'achiy, manan taller pruebakunatachu.
+- Uywapa mikhunan, unun p'ukukunata tallermanta hornomantapas karupi hap'iy, rantisqa utaq pruebasqa p'ukukunata llamk'achiy, manan taller pruebakunatachu.
 
 Uywa tallermanta imatapas mikhusqa utaq ukyasqa kanman chayqa, utaq hanaqpi rikch'aykuna hina rikch'aykunata rikuchiptin, uywa hampikamayuqniykiman utaq uywakunapaq miyu yanapana telefonoman waqyay (hanaqpi tablata qhaway), materialpa sutinta, uywapa llasaynintapas makiykipi hap'ispa.
 
@@ -186,11 +186,11 @@ Infrarrojo k'anchay, mana rikuy atina, "752°F (400°C)-manta qallarin", Ceramic
 
 ## Makiwan rurasqa saña ayllupa mesanpi {#handmade-ware}
 
-Ayllupa mesanpi mankakunapaq tapuyqa **lixiviación**-mi (metalkuna lluqsiynin): ruphachisqa esmaltemanta metalkuna mikhunaman utaq ukyanaman chulluspa lluqsiy. FDA-mi willan saña "mana allinta rurasqa kaptinqa, kay titi mikhunaman ukyanaman lluqsinmanmi", "manan ima hayk'a maylliypas, timpuchiypas utaq huk ruraypas sañamanta titita hurquyta atinchu". US FDA, EU hina kamachiqkunaqa tukusqa saña estándar ácido pruebapi hayk'a titita cadmiotapas lluqsichisqantan limitanku, manan esmalte imatachus hap'isqantachu. EEUU-pi aswan sinchi limiteqa, tazakunapaq, jarrokunapaq, jarrakunapaq ima, 0.5 µg/mL titin.
+Ayllupa mesanpi mankakunapaq tapuyqa **lixiviación**-mi (metalkuna lluqsiynin): ruphachisqa esmaltemanta metalkuna mikhunaman utaq ukyanaman chulluspa lluqsiy. FDA-mi willan saña "mana allinta rurasqa kaptinqa, kay titi (Pb) mikhunaman ukyanaman lluqsinmanmi", "manan ima hayk'a maylliypas, timpuchiypas utaq huk ruraypas sañamanta titita (Pb) hurquyta atinchu". US FDA, EU hina kamachiqkunaqa tukusqa saña estándar ácido pruebapi hayk'a titita (Pb) cadmiotapas lluqsichisqantan limitanku, manan esmalte imatachus hap'isqantachu. EEUU-pi aswan sinchi limiteqa, tazakunapaq, jarrokunapaq, jarrakunapaq ima, 0.5 µg/mL titin (Pb).
 
 ### Mana titiyuq kayqa manan mikhunapaq mana manchakuywan kikinchu
 
-Mana titiyuq esmaltepas lluqsichinmanmi. Digitalfire, huk esmalte químicapa qillqanmi, "llasa metal óxido llimp'iqkunata, bariota, litiota utaq titita" hap'iq esmaltekunata manchakuy hina sutichan, willantaq colorante cerámico tupusqa q'uñinmanta aswan hanaqpi ruphachisqa cadmiota lluqsichinmanmi nispa. Frascopi ASTM D-4236 art-materiales etiquetaqa "MANAN ruphachisqa esmalte mikhunapaq mana manchakuy kasqanta takyachinchu", "Mesa saña ruraqkunaqa llapa tukusqa sañatan pruebananku mesa saña kasqanta takyachinankupaq".
+Mana titiyuq esmaltepas lluqsichinmanmi. Digitalfire, huk esmalte químicapa qillqanmi, "llasa metal óxido llimp'iqkunata, bariota, litiota utaq titita" hap'iq esmaltekunata manchakuy hina sutichan, willantaq colorante cerámico tupusqa q'uñinmanta aswan hanaqpi ruphachisqa cadmiota lluqsichinmanmi nispa. Frascopi ASTM D-4236 art-materiales etiquetaqa "MANAN ruphachisqa esmalte mikhunapaq mana manchakuy kasqanta takyachinchu", "Mesa saña ruraqkunaqa llapa tukusqa sañatan pruebananku mikhunapaq mana manchakuy mesa saña kasqanta takyachinankupaq".
 
 > [!NOTE]
 > "Mikhunapaq mana manchakuy" niyta munan kay esmalte, kay mitupi, kay conokama ruphachisqa, kay hinata churasqa, kamachiy limitekunamanta aswan pisitan lluqsichin. Huk rurana yupay, Glazecalcpa kaqpas, manchakuypaq ruranata señalayta atinmi, ichaqa manan huk manka mana manchakuy kasqanta takyachiyta atinchu. Ruphachisqa sañapa lixiviación pruebanllan atin.
@@ -205,19 +205,19 @@ Wasipi pruebakunaqa ch'aqwasqan. FDA-mi nin wasipi hisopo kitkuna lluqsiq titita
 
 ### Cuarteado saña
 
-**Cuarteado**-qa (huch'uy p'akisqakuna) esmalte patapi ñañu-ñañu p'akisqakunapa llika-hina kayninmi, qillqakunataq manan kikintachu ninku chaymanta. Huk Ceramics Monthly pruebapi tarirqanku cuarteado probetakunaqa llimphuchakuyta atinmi, aswan allintaqa platos maylliq makinapi, ichaqa jabónwan unuwan maylliykusqa mana cuarteado probetakunamanta aswan pisi llimphutan lluqsirqanku. Digitalfiremi nin "Cuarteado sañaqa manan chaskinachu", cuarteadotaq "sañata sinchita pisi kallpayachin". Mana manchakuy ñanqa sasallan: cuarteado sañakunata ama mikhunapaq llamk'achiychu.
+**Cuarteado**-qa (huch'uy p'akisqakuna) esmalte patapi ñañu-ñañu p'akisqakunapa llika-hina kayninmi, qillqakunataq manan kikintachu ninku chaymanta. Huk Ceramics Monthly pruebapi tarirqanku cuarteado probetakunaqa llimphuchakuyta atinmi, aswan allintaqa platos maylliq makinapi, ichaqa jabónwan unuwan maylliykusqa mana cuarteado probetakunamanta aswan pisi llimphutan lluqsirqanku. Digitalfiremi nin "Cuarteado sañaqa manan chaskinachu", cuarteadotaq "sañata sinchita pisi kallpayachin". Mana manchakuy ñanqa mana sasachu: cuarteado sañakunata ama mikhunapaq llamk'achiychu.
 
 ### Ukhu esmaltekuna (liner)
 
-**Liner esmalte**-qa taza utaq phuku ukhupi esmaltemi, mikhuna tiyasqan. Digitalfiremi huk liner esmaltemanta willan, mana laboratorio pruebawan llamk'achinapaq hina pisi manchakuyniyuq kanman: mana llimp'iqkunayuq, mana barioyuq, mana titiyuq, mana litioyuq; tukuy chullusqa; mana cuarteadoyuq; allintataq aguantan. Chaypas, kikin ruphachisqa mankaykikunapa lixiviación pruebanllan mikhunapaq mana manchakuy kasqankuta rikuchin. Ima esmaltepipas manchakuy señalkunaqa achka llimp'iq, patapi cristalkuna, mana allin chulluy ima.
+**Liner esmalte**-qa taza utaq p'uku ukhupi esmaltemi, mikhuna tiyasqan. Digitalfiremi huk liner esmaltemanta willan, mana laboratorio pruebawan llamk'achinapaq hina pisi manchakuyniyuq kanman: mana llimp'iqkunayuq, mana barioyuq, mana titiyuq, mana litioyuq; tukuy chullusqa; mana cuarteadoyuq; allintataq aguantan. Chaypas, kikin ruphachisqa mankaykikunapa lixiviación pruebanllan mikhunapaq mana manchakuychu icha manachu kasqankuta rikuchin. Ima esmaltepipas manchakuy señalkunaqa achka llimp'iq, patapi cristalkuna, mana allin chulluy ima.
 
 ### Ayllu kamachiykuna yuyaychasqayku
 
-- Wawakunapa tazankuna, phukunkuna, platonkuna: laboratoriopi pruebasqa, aguantaq liner esmaltekunallawan, utaq rantisqa mesa sañakuna.
+- Wawakunapa tazankuna, p'ukunkuna, platonkuna: laboratoriopi pruebasqa, aguantaq liner esmaltekunallawan, utaq rantisqa mesa sañakuna.
 - Ama ácido mikhunata utaq ukyanata (cítricokuna, tomate, vinagre, fruta jugo, vino) mana pruebachisqayki imawanpas esmaltesqa mankakunapi waqaychaychu.
 - Cuarteado sañakunata ama mikhunapaq llamk'achiychu.
-- Probetakunapas pruebakunapas tallerpi qhipanku, ama hayk'aqpas yanuna wasipi, pukllana cajapi utaq uywapa p'uchunpi.
-- Huk sañakunawanpas cuidakuy. FDA-mi yuyaychan cuidakunapaq makiwan rurasqa utaq ch'ampa rikch'aq sañakunawan, mawk'a sañakunawan, k'irisqa utaq mawk'ayasqa sañakunawan, qhatu pulgasmanta tarisqakunawan, k'anchaq naranja, puka utaq q'illu sumaqchasqakunawan.
+- Probetakunapas pruebakunapas tallerpi qhipanku, ama hayk'aqpas yanuna wasipi, pukllana cajapi utaq uywapa p'ukunpi.
+- Huk sañakunawanpas cuidakuy. FDA-mi yuyaychan cuidakunapaq makiwan rurasqa utaq mana allin tukusqa (rústico) rikch'aq sañakunawan, mawk'a sañakunawan, k'irisqa utaq mawk'ayasqa sañakunawan, mawk'a qhatukunamanta (mercado de pulgas) tarisqakunawan, k'anchaq naranja, puka utaq q'illu sumaqchasqakunawan.
 - Wawa kunan iskayasqayki sañata llamk'achisqa kaptinqa, FDA-mi nin hampikamayuqwan yawarpi titi pruebamanta rimanaykipaq.
 
 Esmaltekuna imaynatachus chullunku, imanaqtinmi wakinkuna lluqsichinku, limitekuna imata niyta munanku aswan yachanaykipaq, qhaway [Esmalte yachaypa qallariynin](/guides/glazing-basics).

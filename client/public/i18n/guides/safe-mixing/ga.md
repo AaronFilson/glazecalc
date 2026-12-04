@@ -216,7 +216,7 @@ Tuaslagann bórás, aigéad bórach, luaith shóide agus carbónáit photaisiam 
 
 ### Craiceann
 
-- **Caith lámhainní** le glónra{{en: glaze}} fliuch nó tirim; deir Utah “nach mór iad a chaitheamh”. Ainmníonn HSE na Ríochta Aontaithe nítríl don spraeáil. Níor chuir aon fhoinse ábhair lámhainní i gcomparáid, mar sin molaimid nítríl do gach obair ghlónra.
+- **Caith lámhainní** le glónra{{en: glaze}} fliuch nó tirim; deir Utah: “ní mór iad a chaitheamh”. Ainmníonn HSE na Ríochta Aontaithe nítríl don spraeáil. Níor chuir aon fhoinse ábhair lámhainní i gcomparáid, mar sin molaimid nítríl do gach obair ghlónra.
 - **Ní lámhainní iad uachtair bhacainne.** HSE: “Ní ‘lámhainní leachtacha’ iad ‘uachtair bhacainne’”.
 - Is cúis le **deirmitíteas teagmhála** (craiceann dearg, tinn, scoilte) iad deannach silice{{en: silica}} agus obair fhliuch araon, agus ligeann craiceann scoilte ábhair isteach. Nigh le huisce bog agus le gallúnach éadrom, agus úsáid uachtar tar éis na hoibre.
 - **Clúdaigh gearrthacha.** Ní cheaptar, mar shampla, go dtéann comhdhúile bairiam trí chraiceann slán, ach is féidir leo dul trí chraiceann briste.

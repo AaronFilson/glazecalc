@@ -1,0 +1,227 @@
+{
+  "language": "ur",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:regions:sells-to-private-buyers-in-germany-10bqx5u#542",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Sells to private buyers in Germany only.",
+      "backTranslation": "Sells to private buyers only in Germany.",
+      "translated": "صرف جرمنی میں نجی خریداروں کو بیچتی ہے۔",
+      "proposedFix": "نجی خریداروں کو صرف جرمنی میں بیچتی ہے۔",
+      "rationale": "Placing 'صرف' sentence-initially before 'جرمنی میں نجی خریداروں کو' allows the misreading 'sells only to private buyers in Germany' (excluding trade buyers). Moving 'نجی خریداروں کو' first so 'صرف' directly precedes 'جرمنی میں' unambiguously scopes the restriction to Germany for private buyers."
+    },
+    {
+      "id": "i18n-json:safety:centre-anti-poison-du-se-ne-1tzllhc#792",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Centre Anti Poison du Sénégal (CAPS), CHNU de Fann",
+      "backTranslation": "Senegal Poison Control Center (Centre Anti Poison du Sénégal, CAPS), CHNU de Fann [note: Urdu comma inside Latin parenthetical]",
+      "translated": "سینیگال زہر کنٹرول سینٹر (Centre Anti Poison du Sénégal، CAPS)، CHNU de Fann",
+      "proposedFix": "سینیگال زہر کنٹرول سینٹر (Centre Anti Poison du Sénégal, CAPS)، CHNU de Fann",
+      "rationale": "Uses an Urdu comma '،' (U+060C) inside the purely Latin parenthetical '(Centre Anti Poison du Sénégal، CAPS)' instead of an ASCII comma ',', which mixes scripts inside the official Latin name and disrupts LTR bidi ordering."
+    },
+    {
+      "id": "i18n-json:records:danger-fisher-uk-sds-h272-oxidiser-13f3sgy#309",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Danger (Fisher UK SDS): H272 oxidiser; H301 toxic if swallowed; H312 harmful in contact with skin; H330 fatal if inhaled; H314 causes severe burns; H317/H334 skin and respiratory sensitiser; H340 may cause genetic defects; H350 may cause cancer; H360FD may damage fertility or the unborn child; H372 causes organ damage; H410 very toxic to aquatic life.",
+      "backTranslation": "Danger (Fisher UK SDS): H272 Oxidizer; H301 Toxic if swallowed; H312 Harmful in contact with skin; H330 Fatal if inhaled; H314 Causes severe burns; H317/H334 Causes skin and respiratory allergies; H340 May cause genetic defects; H350 May cause cancer; H360FD May damage fertility or the unborn child; H372 Causes damage to organs; H410 Very toxic to aquatic life.",
+      "translated": "خطرہ (Fisher UK SDS): H272 آکسیڈائزر؛ H301 نگلنے پر زہریلا؛ H312 جلد سے لگنے پر نقصان دہ؛ H330 سانس کے ذریعے اندر جانے پر جان لیوا؛ H314 شدید جھلساؤ کا سبب بنتا ہے؛ H317/H334 جلد اور سانس کی الرجی پیدا کرتا ہے؛ H340 جینیاتی نقائص کا سبب بن سکتا ہے؛ H350 کینسر کا سبب بن سکتا ہے؛ H360FD زرخیزی یا رحمِ مادر میں بچے کو نقصان پہنچا سکتا ہے؛ H372 اعضاء کو نقصان پہنچاتا ہے؛ H410 آبی حیات کے لیے بہت زہریلا۔",
+      "proposedFix": "خطرہ (Fisher UK SDS): H272 آکسیڈائزر؛ H301 نگلنے پر زہریلا؛ H312 جلد سے لگنے پر نقصان دہ؛ H330 سانس کے ذریعے اندر جانے پر جان لیوا؛ H314 شدید جلنے کے زخم پیدا کرتا ہے؛ H317/H334 جلد اور سانس کی الرجی پیدا کرنے والا؛ H340 جینیاتی نقائص کا سبب بن سکتا ہے؛ H350 کینسر کا سبب بن سکتا ہے؛ H360FD زرخیزی یا رحمِ مادر میں بچے کو نقصان پہنچا سکتا ہے؛ H372 اعضاء کو نقصان پہنچاتا ہے؛ H410 آبی حیات کے لیے بہت زہریلا۔",
+      "rationale": "Renders H317/H334 \"skin and respiratory sensitiser\" as declarative \"پیدا کرتا ہے\" (\"causes allergies\") instead of the sensitiser noun form \"پیدا کرنے والا\" used in B0181/B0210; also clarifies H314 \"شدید جھلساؤ\" to standard \"شدید جلنے کے زخم پیدا کرتا ہے\" (severe burns, distinct from irritation \"جلن\")."
+    },
+    {
+      "id": "i18n-json:records:uk-flint-is-calcined-flint-pebble-6yaur1#360",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "UK ''flint'' is calcined flint pebble, not ground quartz: about 96% SiO2 with 1.3% CaO and 1.3% LOI. Valentine says it raises thermal expansion when added to a glaze. US recipes that say ''flint'' mean ground quartz.",
+      "backTranslation": "UK “flint” is calcined flint pebbles, not ground quartz: approximately 96% SiO2, with 1.3% CaO and 1.3% LOI. According to Valentine, adding it to glazes increases thermal expansion. In American recipes “flint” refers to ground quartz.",
+      "translated": "برطانیہ کا “فلنٹ” کیلسائنڈ فلنٹ کنکر ہے، پسا ہوا کوارٹز نہیں: تقریباً 96% SiO2، 1.3% CaO اور 1.3% LOI کے ساتھ۔ Valentine کے مطابق گلیز میں ملانے سے یہ حرارتی پھیلاؤ بڑھاتا ہے۔ امریکی ریسیپیوں میں “flint” سے مراد پسا ہوا کوارٹز ہے۔",
+      "proposedFix": "برطانیہ کا “فلنٹ” کیلسائنڈ فلنٹ کنکر ہے، پسا ہوا کوارٹز نہیں: تقریباً 96% SiO2، 1.3% CaO اور 1.3% LOI کے ساتھ۔ Valentine کے مطابق گلیز میں ملانے سے یہ حرارتی پھیلاؤ بڑھاتا ہے۔ امریکی ریسیپیوں میں “فلنٹ” (flint) سے مراد پسا ہوا کوارٹز ہے۔",
+      "rationale": "Inconsistently renders \"flint\" in Urdu script (“فلنٹ”) in sentence 1 and bare Latin (“flint”) in sentence 3; per ur.md loanwords are written in Urdu script (with English gloss in brackets where helpful)."
+    },
+    {
+      "id": "i18n-json:records:a-barium-zinc-frit-that-contains-5y8sr8#394",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A barium-zinc frit that contains 11% lead oxide; the maker lists it among its lead frits. Keramik-Kraft sells it simply as ''Zinkbarium Fritte''. It is used for matte and crystalline glaze effects. Expansion is 119 x 10^-7/K, with softening above 870 °C.",
+      "backTranslation": "Barium zinc frit containing 11% lead oxide; the manufacturer lists it among its lead-containing frits. Keramik-Kraft sells it simply as “Zinkbarium Fritte”. It is used for matte and crystalline glaze effects. Expansion is 119 x 10^-7/K, and it softens above 870 °C.",
+      "translated": "بیریم زنک فرٹ جس میں 11% لیڈ آکسائیڈ ہے؛ بنانے والا اسے اپنے سیسے والے فرٹ میں درج کرتا ہے۔ Keramik-Kraft اسے سیدھا “Zinkbarium Fritte” کے نام سے بیچتی ہے۔ یہ میٹ اور کرسٹلائن گلیز کے اثرات کے لیے استعمال ہوتا ہے۔ پھیلاؤ 119 x 10^-7/K ہے، اور یہ 870 °C سے اوپر نرم ہوتا ہے۔",
+      "proposedFix": "بیریم زنک فرٹ جس میں 11% لیڈ آکسائیڈ ہے؛ بنانے والا اسے اپنے سیسے والے فرٹ میں درج کرتا ہے۔ Keramik-Kraft اسے سیدھا “Zinkbarium Fritte” کے نام سے بیچتی ہے۔ یہ میٹ اور بلوری گلیز کے اثرات کے لیے استعمال ہوتا ہے۔ پھیلاؤ 119 x 10^-7/K ہے، اور یہ 870 °C سے اوپر نرم ہوتا ہے۔",
+      "rationale": "Uses transliterated \"کرسٹلائن\" instead of ur.md glossary 2.1 term \"بلوری\" for crystalline."
+    },
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang province used in northern Thailand's stoneware bodies and wood-ash celadon glazes. It has higher free quartz and potash than washed European china clay.",
+      "translated": "لامپانگ صوبے کا تھائی کاؤلن جو شمالی تھائی لینڈ کی اسٹون ویئر باڈیز اور لکڑی کی راکھ والے سیلاڈون گلیز میں استعمال ہوتا ہے۔ اس میں دھلی ہوئی یورپی چائنا کلے کے مقابلے میں آزاد کوارٹز اور پوٹاش زیادہ ہوتا ہے۔",
+      "proposedFix": "لامپانگ صوبے کا تھائی کاؤلن جو شمالی تھائی لینڈ کے اسٹون ویئر مٹی کے مرکب اور لکڑی کی راکھ والے سیلاڈان گلیز میں استعمال ہوتا ہے۔ اس میں دھلی ہوئی یورپی چائنا کلے کے مقابلے میں آزاد کوارٹز اور پوٹاش زیادہ ہوتا ہے۔",
+      "rationale": "Uses \"اسٹون ویئر باڈیز\" and \"سیلاڈون\" instead of ur.md glossary terms \"مٹی کے مرکب\" (2.3) and \"سیلاڈان\" (2.1)."
+    },
+    {
+      "id": "i18n-json:records:historical-an-iron-bearing-nigerian-stoneware-vhvdhl#448",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew''s Abuja Pottery Training Centre. Adds alumina, suspension, and natural iron color to high-fire reduction glazes.",
+      "backTranslation": "Historical: iron-bearing Nigerian stoneware clay associated with Michael Cardew's Abuja Pottery Training Centre. It adds alumina, suspension capacity, and natural iron color in high-temperature reduction glazes.",
+      "translated": "تاریخی: لوہے والی نائجیرین اسٹون ویئر مٹی جو مائیکل کارڈیو (Michael Cardew) کے Abuja Pottery Training Centre سے منسلک ہے۔ یہ زیادہ درجہ حرارت والے تخفیفی (reduction) گلیز میں ایلومینا، معلق رہنے کی صلاحیت اور قدرتی لوہے کا رنگ شامل کرتی ہے۔",
+      "proposedFix": "تاریخی: لوہے والی نائجیرین اسٹون ویئر مٹی جو Michael Cardew کے Abuja Pottery Training Centre سے منسلک ہے۔ یہ زیادہ درجۂ حرارت والے تخفیفی پکائی کے گلیز میں ایلومینا، معلق رکھنے کی صلاحیت اور قدرتی لوہے کا رنگ شامل کرتی ہے۔",
+      "rationale": "Uses bare \"تخفیفی (reduction) گلیز\" with inline Latin instead of ur.md 2.4 settled term \"تخفیفی پکائی\" (ur.md notes تخفیف alone means discount/cut and should always take پکائی)."
+    },
+    {
+      "id": "i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Quartz-albite-spodumene pegmatite mineral-processing co-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "backTranslation": "Co-product of quartz-albite-spodumene pegmatite mineral processing from Minas Gerais, Brazil, documented by Coelho et al., 2016 as a lithium-containing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "translated": "میناس گیرائس، برازیل سے کوارٹز-البائٹ-اسپوڈومین پیگماٹائٹ معدنی پروسیسنگ کی شریک پیداوار، جسے Coelho et al., 2016 نے برازیلی سیرامک ٹائل فرٹس اور میٹ گلیز میں لیتھیم پر مشتمل فیلڈ اسپیتھک فلکس کے طور پر دستاویزی شکل دی ہے۔",
+      "proposedFix": "میناس گیرائس، برازیل سے کوارٹز-البائٹ-اسپوڈومین پیگمیٹائٹ معدنی پروسیسنگ کی مشترکہ پیداوار، جسے Coelho et al., 2016 نے برازیلی سرامک ٹائل فرٹ اور میٹ گلیز میں لیتھیم پر مشتمل فیلڈ اسپار والے فلکس کے طور پر بیان کیا ہے۔",
+      "rationale": "Replaces literal calques \"شریک پیداوار\" (\"partner production\") and \"دستاویزی شکل دی ہے\" (\"gave documentary shape to\") with natural Urdu \"مشترکہ پیداوار\" and \"بیان کیا ہے\"."
+    },
+    {
+      "id": "i18n-json:records:zirconium-silicate-zrsio4-67-2-zro2-i6z2bi#472",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Zirconium silicate, ZrSiO₄: 67.2% ZrO₂ and 32.8% SiO₂. Sold as Zircopax, Superpax, Excelopax, Ultrox and Zircosil, which differ mainly in particle size. The usual opacifier: about 4–7% for semi-opaque, 8–15% or more for full opacity; 1–3% mainly hardens the glaze. Works in reduction, unlike tin oxide. Its silica counts toward the glaze.",
+      "backTranslation": "Zirconium silicate, ZrSiO₄: 67.2% ZrO₂ and 32.8% SiO₂. Sold as Zircopax, Superpax, Excelopax, Ultrox, and Zircosil, which differ mostly in particle size. Standard opacifier: approximately 4–7% for semi-opaque, 8–15% or more for full opacity; 1–3% stiffens most glazes. Unlike tin oxide, it also works in reduction firing. Its silica counts in the glaze.",
+      "translated": "زرکونیم سلیکیٹ، ZrSiO₄: 67.2% ZrO₂ اور 32.8% SiO₂۔ Zircopax، Superpax، Excelopax، Ultrox اور Zircosil کے ناموں سے بکتا ہے، جن میں زیادہ تر فرق ذرات کے سائز کا ہے۔ عام غیر شفاف بنانے والا مادہ: نیم غیر شفاف کے لیے تقریباً 4–7%، پوری غیر شفافیت کے لیے 8–15% یا زیادہ؛ 1–3% زیادہ تر گلیز کو سخت کرتا ہے۔ ٹن آکسائیڈ کے برعکس تخفیفی پکائی میں بھی کام کرتا ہے۔ اس کی سلیکا گلیز میں گنی جاتی ہے۔",
+      "proposedFix": "زرکونیم سلیکیٹ، ZrSiO₄: 67.2% ZrO₂ اور 32.8% SiO₂۔ Zircopax، Superpax، Excelopax، Ultrox اور Zircosil کے ناموں سے بکتا ہے، جن میں زیادہ تر فرق ذرات کے سائز کا ہے۔ عام غیر شفاف بنانے والا مادہ: نیم غیر شفاف کے لیے تقریباً 4–7%، پوری غیر شفافیت کے لیے 8–15% یا زیادہ؛ 1–3% بنیادی طور پر گلیز کو سخت کرتا ہے۔ ٹن آکسائیڈ کے برعکس تخفیفی پکائی میں بھی کام کرتا ہے۔ اس کی سلیکا گلیز میں گنی جاتی ہے۔",
+      "rationale": "Placing \"زیادہ تر\" directly before \"گلیز کو\" reads as \"hardens most glazes\" (as back-translated) instead of English \"1–3% mainly hardens the glaze\"; replacing with \"بنیادی طور پر گلیز کو سخت کرتا ہے\" resolves the modifier ambiguity."
+    },
+    {
+      "id": "i18n-json:records:not-classified-vanderbilt-sds-2023-no-17fu4eh#477",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Not classified (Vanderbilt SDS 2023): no signal word. Avoid breathing dust; prolonged inhalation may cause lung injury.",
+      "backTranslation": "Not classified (Vanderbilt SDS 2023): no signal word. Avoid inhaling the dust; prolonged inhalation may injure the lungs.",
+      "translated": "درجہ بند نہیں (Vanderbilt SDS 2023): کوئی انتباہی لفظ نہیں۔ گرد سانس کے ذریعے اندر لینے سے بچیں؛ طویل عرصے تک سانس کے ذریعے اندر جانے سے پھیپھڑوں کو چوٹ پہنچ سکتی ہے۔",
+      "proposedFix": "درجہ بند نہیں (Vanderbilt SDS 2023): کوئی انتباہی لفظ نہیں۔ گرد سانس کے ذریعے اندر لینے سے بچیں؛ طویل عرصے تک سانس کے ذریعے اندر جانے سے پھیپھڑوں کو نقصان پہنچ سکتا ہے۔",
+      "rationale": "Literal \"پھیپھڑوں کو چوٹ\" (\"bruise/physical hit to lungs\") is unnatural in Urdu for inhalation lung injury; \"پھیپھڑوں کو نقصان پہنچ سکتا ہے\" is standard medical Urdu."
+    },
+    {
+      "id": "i18n-json:records:low-hazard-alkaline-polymer-solution-ph-wb3l5n#496",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Low hazard alkaline polymer solution (pH 9.5–11.5); avoid eye contact and protect from freezing.",
+      "backTranslation": "Low-hazard alkaline polymer solution (pH 9.5–11.5); avoid eye contact and protect from freezing.",
+      "translated": "کم خطرناک الکلائن پولیمر محلول (pH 9.5–11.5)؛ آنکھوں کے رابطے سے بچیں اور جمنے سے محفوظ رکھیں۔",
+      "proposedFix": "کم خطرے والا القلی دار پولیمر محلول (pH 9.5–11.5)؛ آنکھوں میں لگنے سے بچائیں اور جمنے سے محفوظ رکھیں۔",
+      "rationale": "Literal \"آنکھوں کے رابطے سے بچیں\" means social eye contact (\"looking into someone's eyes\") in Urdu rather than keeping a pH 9.5–11.5 alkaline solution out of the eyes (\"آنکھوں میں لگنے سے بچائیں\"); also uses ur.md 2.1 \"القلی دار\" for alkaline."
+    },
+    {
+      "id": "famous-glaze:iznik:safety#846",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The historic glaze holds 25–50% lead oxide. Glazecalc shows its analysis as history only and offers no lead material or recipe for it. Lead glazes can leach lead into food and drink, and raw lead compounds are poisonous to handle, breathe or fire.",
+      "backTranslation": "Historical glaze contains 25–50% lead oxide. Glazecalc shows its analysis strictly as history and provides neither a lead-containing material nor a recipe for it. Lead glazes can release lead into food and drink, and raw lead compounds are toxic to handle, inhale, or fire.",
+      "translated": "تاریخی گلیز میں 25–50% سیسے کا آکسائیڈ ہے۔ Glazecalc اس کا تجزیہ صرف تاریخ کے طور پر دکھاتا ہے اور اس کے لیے نہ کوئی سیسے والا میٹیریل دیتا ہے نہ ریسیپی۔ سیسے والے گلیز کھانے پینے کی چیزوں میں سیسہ چھوڑ سکتے ہیں، اور کچے سیسے کے مرکبات کو برتنا، سانس میں لینا یا پکانا زہریلا ہے۔",
+      "proposedFix": "تاریخی گلیز میں 25–50% سیسے کا آکسائیڈ ہے۔ Glazecalc اس کا تجزیہ صرف تاریخ کے طور پر دکھاتا ہے اور اس کے لیے نہ سیسے والا کوئی مواد دیتا ہے نہ ریسیپی۔ سیسے والے گلیز کھانے پینے کی چیزوں میں سیسہ خارج کر سکتے ہیں، اور خام سیسے کے مرکبات کو برتنا، سانس کے ذریعے اندر لینا یا پکانا زہریلا ہے۔",
+      "rationale": "Uses English loan \"میٹیریل\" instead of ur.md 2.8 \"مواد\", and aligns \"خارج کر سکتے ہیں\" / \"خام\" with ur.md safety terminology."
+    },
+    {
+      "id": "famous-glaze:ngongo-mbata-faience:safety#851",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Portuguese tin-glazed faience imported to Ngongo Mbata used high-lead (around 39.9 wt% PbO in TRL011/09) silicate glazes and is documented strictly as history with no lead recipe to mix. Raw lead oxides are toxic by ingestion and inhalation and leach readily into acidic foods; use only verified lead-free tin-opacified glazes on foodware.",
+      "backTranslation": "Historical Portuguese tin-glazed faience imported to Ngongo Mbata used high-lead silicate glazes (approximately 39.9 wt% PbO in TRL011/09) and is listed strictly as history only with no lead-containing recipe to mix. Raw lead oxides are toxic if swallowed or inhaled and dissolve readily in acidic foods; use only certified lead-free tin-opacified glazes on food ware.",
+      "translated": "نگونگو مباتا درآمد کیے جانے والے تاریخی پرتگالی ٹن گلیز فائینس میں سیسے کی زیادہ مقدار والے سلیکیٹ گلیز استعمال ہوتے تھے (TRL011/09 میں تقریباً 39.9 wt% PbO) اور اسے سختی سے صرف تاریخ کے طور پر درج کیا گیا ہے جس میں ملانے کے لیے کوئی سیسے والی ریسیپی نہیں ہے ۔ خام سیسہ آکسائیڈ نگلنے اور سانس میں جانے سے زہریلے ہوتے ہیں اور تیزابی غذاؤں میں آسانی سے حل ہو جاتے ہیں؛ کھانے کے برتنوں پر صرف تصدیق شدہ سیسے سے پاک ٹن سے سفید کیے گئے گلیز استعمال کریں ۔",
+      "proposedFix": "نگونگو مباتا درآمد کیے جانے والے تاریخی پرتگالی ٹن گلیز فائینس میں زیادہ سیسے والے سلیکیٹ گلیز استعمال ہوتے تھے (TRL011/09 میں تقریباً 39.9 wt% PbO) اور اسے صرف تاریخ کے طور پر درج کیا گیا ہے جس میں ملانے کے لیے سیسے کی کوئی ریسیپی نہیں ہے۔ خام سیسہ آکسائیڈ نگلنے اور سانس کے ذریعے اندر جانے پر زہریلے ہوتے ہیں اور تیزابی غذاؤں میں آسانی سے خارج ہو جاتے ہیں؛ کھانے کے برتنوں پر صرف تصدیق شدہ سیسے سے پاک ٹن سے غیر شفاف کیے گئے گلیز استعمال کریں۔",
+      "rationale": "Renders \"tin-opacified\" as \"ٹن سے سفید کیے گئے\" (\"whitened with tin\") instead of \"ٹن سے غیر شفاف کیے گئے\", \"leach\" as \"حل ہو جاتے ہیں\" (\"dissolve\"), and inserts spaces before \"۔\"."
+    },
+    {
+      "id": "famous-glaze:porcelanato-matte:safety#854",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos from Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural wares. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "backTranslation": "Modern Brazilian porcelanato glazes like VMG 205 are completely lead- and cadmium-free and hold ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejo tiles on Luso-Brazilian buildings contained lead-tin glazes and are architectural decorative items. Wear a dust-protection mask when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "translated": "VMG 205 جیسے جدید برازیلی پورسیلاناتو گلیز مکمل طور پر سیسے اور کیڈمیم سے پاک ہیں اور تیزاب و الکلی مزاحمت کے لیے ISO 10545-13 کلاس GLA–GHA کے حامل ہیں ۔ لوزو-برازیلی عمارتوں کے نوآبادیاتی ورثے والے ازولیخو ٹائلوں میں سیسہ-ٹن گلیز شامل تھے اور وہ تعمیراتی آرائشی اشیا ہیں ۔ خام فیلڈسپار، وولاسٹونائٹ، کیولن اور زنک آکسائیڈ تولتے وقت دھول سے بچاؤ کا ماسک پہنیں ۔",
+      "proposedFix": "VMG 205 جیسے جدید برازیلی پورسیلاناتو گلیز مکمل طور پر سیسے اور کیڈمیم سے پاک ہیں اور تیزاب اور القلی کے خلاف مزاحمت کے لیے ISO 10545-13 کلاس GLA–GHA کے حامل ہیں۔ لوزو-برازیلی عمارتوں کے نوآبادیاتی ورثے والے ازولیخو ٹائلوں میں سیسہ اور ٹن کے گلیز شامل تھے اور وہ تعمیراتی آرائشی اشیا ہیں۔ خام فیلڈ اسپار، ولاسٹونائٹ، کاؤلن اور زنک آکسائیڈ تولتے وقت گرد سے بچاؤ کا تحفظ (ریسپیریٹر) پہنیں۔",
+      "rationale": "Uses non-glossary spellings \"فیلڈسپار\", \"وولاسٹونائٹ\", \"کیولن\", generic \"دھول سے بچاؤ کا ماسک\" instead of clarifying respirator protection, and spaces before \"۔\"."
+    },
+    {
+      "id": "famous-glaze:shino:safety#857",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Feldspar holds free silica, and Kamado feldspar is rich in quartz: mix it wet and wear a respirator for the dry powder. Some modern carbon-trap Shino glazes add soda ash, lithium or barium materials. Soda ash is caustic, and a glaze with barium or lithium needs a leach test before it touches food or drink. The feldspar-only glaze here has none of these.",
+      "backTranslation": "Feldspar contains free silica, and Kamado feldspar is rich in quartz: mix it wet and wear a respirator (protective breathing mask) for dry powder. Some modern carbon-trap Shino glazes add soda ash, lithium, or barium materials. Soda ash is caustic (skin-burning), and barium or lithium glazes require a leach test before touching food or drink. The feldspar-only glazes here contain none of those.",
+      "translated": "فیلڈ اسپار میں آزاد سلیکا ہوتی ہے، اور کامادو فیلڈ اسپار کوارٹز سے بھرپور ہے: اسے گیلا ملائیں اور خشک پاؤڈر کے لیے ریسپیریٹر (سانس کا حفاظتی ماسک) پہنیں۔ کچھ جدید کاربن ٹریپ (carbon-trap) شینو گلیز سوڈا ایش، لیتھیم یا بیریم والے میٹیریل ڈالتے ہیں۔ سوڈا ایش کاسٹک (جلد کو جلانے والی) ہے، اور بیریم یا لیتھیم والے گلیز کو کھانے پینے کی چیزوں کو چھونے سے پہلے لیچ ٹیسٹ کی ضرورت ہے۔ یہاں کے صرف فیلڈ اسپار والے گلیز میں ان میں سے کچھ بھی نہیں۔",
+      "proposedFix": "فیلڈ اسپار میں آزاد سلیکا ہوتی ہے، اور کامادو فیلڈ اسپار کوارٹز سے بھرپور ہے: اسے گیلا ملائیں اور خشک پاؤڈر کے لیے ریسپیریٹر (سانس کا حفاظتی ماسک) پہنیں۔ کچھ جدید کاربن ٹریپ شینو گلیز میں سوڈا ایش، لیتھیم یا بیریم والا مواد شامل کیا جاتا ہے۔ سوڈا ایش کاسٹک (جلد جلانے والی) ہے، اور بیریم یا لیتھیم والے گلیز کو کھانے پینے کی چیزوں کو چھونے سے پہلے دھاتوں کے اخراج کے ٹیسٹ کی ضرورت ہے۔ یہاں کے صرف فیلڈ اسپار والے گلیز میں ان میں سے کچھ بھی نہیں۔",
+      "rationale": "Uses English loan \"میٹیریل\" instead of ur.md 2.8 \"مواد\" and \"لیچ ٹیسٹ\" instead of ur.md 2.7 \"دھاتوں کے اخراج کے ٹیسٹ\"."
+    },
+    {
+      "id": "guide:home-safety:storing-materials#819",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Handle the dry sludge as you would dry glaze, with a respirator and without making dust.",
+      "backTranslation": "Handle dried sludge like dry glaze, wearing a respirator and without raising dust.",
+      "translated": "خشک گاد کو خشک گلیز کی طرح سنبھالیں، ریسپیریٹر پہن کر اور گرد اڑائے بغیر۔",
+      "proposedFix": "خشک گاد کو خشک گلیز کی طرح سنبھالیں، ریسپیریٹر (سانس کا حفاظتی ماسک) پہن کر اور گرد اڑائے بغیر۔",
+      "rationale": "First mention of ریسپیریٹر in home-safety omits the plain-Urdu gloss (سانس کا حفاظتی ماسک) given in docs/translations/ur.md Pitfalls and Glossary 2.7 (which safe-mixing includes at first use). Because ریسپیریٹر has 0 Urdu Wikipedia hits, adding the gloss at first use makes the safety guidance self-contained."
+    },
+    {
+      "id": "guide:home-safety:pets#822",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "omission",
+      "english": "If a pet may have eaten or drunk anything from the studio, or shows signs like those above, call your vet or an animal poison line (see the table at the top), with the material's name and the pet's weight to hand.",
+      "backTranslation": "If a pet may have eaten or drunk something from the studio, or has symptoms like those above, call your veterinarian or an animal poison helpline (see the table above), and have the name of the material and the pet's weight on hand.",
+      "translated": "اگر ہو سکتا ہے کہ کسی پالتو جانور نے اسٹوڈیو سے کچھ کھایا یا پیا ہو، یا اس میں اوپر جیسی علامات ہوں، تو اپنے جانوروں کے ڈاکٹر یا جانوروں کی کسی زہر ہیلپ لائن کو فون کریں (اوپر کا جدول دیکھیں)، اور مادے کا نام اور پالتو جانور کا وزن پاس رکھیں۔",
+      "proposedFix": "اگر ہو سکتا ہے کہ کسی پالتو جانور نے اسٹوڈیو سے کچھ کھایا یا پیا ہو، یا اس میں اوپر جیسی علامات ہوں، تو اپنے جانوروں کے ڈاکٹر یا جانوروں کی کسی زہر ہیلپ لائن کو فون کریں (سب سے اوپر کا جدول دیکھیں)، اور مادے کا نام اور پالتو جانور کا وزن پاس رکھیں۔",
+      "rationale": "English says '(see the table at the top)' to point to the poison-lines table in section 1 rather than the intervening soluble-materials table in section 2; Urdu اوپر کا جدول دیکھیں ('see the table above') omits 'at the top'. سب سے اوپر کا جدول دیکھیں restores the exact reference."
+    },
+    {
+      "id": "guide:safe-mixing:the-main-hazard#827",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "The times to take care are when material is dry: opening bags, weighing, stirring powder into water, and cleaning up drips, overspray and slop once they have dried back into dust.",
+      "backTranslation": "The time for caution is when materials are dry: while opening bags, weighing, and mixing powder into water, and when cleaning up drips, overspray, and wet leftover glaze once they have dried back into dust.",
+      "translated": "احتیاط کا وقت وہ ہے جب مواد خشک ہو: تھیلے کھولتے، تولتے اور پاؤڈر کو پانی میں ملاتے وقت، اور ٹپکے ہوئے قطروں، اسپرے سے بچے گلیز اور گیلے بچے ہوئے گلیز کی صفائی کرتے وقت جب وہ سوکھ کر دوبارہ گرد بن چکے ہوں۔",
+      "proposedFix": "احتیاط کا وقت وہ ہے جب مواد خشک ہو: تھیلے کھولتے، تولتے اور پاؤڈر کو پانی میں ملاتے وقت، اور ٹپکے ہوئے قطروں، اسپرے سے بکھرے گلیز اور گیلے بچے ہوئے گلیز کی صفائی کرتے وقت جب وہ سوکھ کر دوبارہ گرد بن چکے ہوں۔",
+      "rationale": "Renders 'overspray' as اسپرے سے بچے گلیز (literally 'glaze left over from spraying'), repeating بچے directly beside گیلے بچے ہوئے گلیز ('slop'). اسپرے سے بکھرے گلیز accurately describes stray glaze mist that missed the piece and settled on surfaces."
+    },
+    {
+      "id": "guide:safe-mixing:extraction-and-spraying#831",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "- HSE wants an extracted enclosure and, \"where possible, a water-backed booth\", which catches overspray in water.\n- Use a turntable in the booth, wear nitrile gloves and a respirator, and clean the booth and its filter before overspray dries.",
+      "backTranslation": "- The HSE wants an exhausted enclosure and, \"where possible, a water-backed booth,\" which captures overspray in water.\n- Use a rotating stand (turntable) in the booth, wear nitrile gloves and a respirator, and clean the booth and its filter before overspray dries.",
+      "translated": "- HSE نکاسی والا بند خانہ چاہتا ہے اور، “جہاں ممکن ہو، پانی کی پشت والا بوتھ”، جو اسپرے سے بچا گلیز پانی میں پکڑ لیتا ہے۔\n- بوتھ میں گھومنے والا اسٹینڈ (ٹرن ٹیبل) استعمال کریں، نائٹرائل کے دستانے اور ریسپیریٹر پہنیں، اور اسپرے سے بچا گلیز سوکھنے سے پہلے بوتھ اور اس کا فلٹر صاف کریں۔",
+      "proposedFix": "- HSE نکاسی والا بند خانہ چاہتا ہے اور، “جہاں ممکن ہو، پانی کی پشت والا بوتھ”، جو اسپرے سے بکھرا گلیز پانی میں پکڑ لیتا ہے۔\n- بوتھ میں گھومنے والا اسٹینڈ (ٹرن ٹیبل) استعمال کریں، نائٹرائل کے دستانے اور ریسپیریٹر پہنیں، اور اسپرے سے بکھرا گلیز سوکھنے سے پہلے بوتھ اور اس کا فلٹر صاف کریں۔",
+      "rationale": "Consistent with the-main-hazard, اسپرے سے بچا گلیز literally reads as 'leftover glaze from spraying' rather than stray overspray captured by the booth/filter; اسپرے سے بکھرا گلیز conveys overspray more clearly."
+    },
+    {
+      "id": "guide:safe-mixing:safety-data-sheets#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "- **Check the form of silica.** HSE warns that crystalline silica \"can be wrongly labelled as 'amorphous silica'\".",
+      "backTranslation": "- **Check the form of silica.** The HSE warns that crystalline silica \"may be wrongly labeled 'non-crystalline silica'.\"",
+      "translated": "- **سلیکا کی شکل دیکھیں۔** HSE خبردار کرتا ہے کہ بلوری سلیکا پر “غلطی سے ‘غیر بلوری سلیکا’ کا لیبل لگا ہو سکتا ہے”۔",
+      "proposedFix": "- **سلیکا کی شکل دیکھیں۔** HSE خبردار کرتا ہے کہ بلوری سلیکا پر “غلطی سے ‘غیر بلوری سلیکا’ (amorphous silica) کا لیبل لگا ہو سکتا ہے”۔",
+      "rationale": "SDSs in Pakistan are in English (as docs/translations/ur.md notes), so translating the quoted English SDS label 'amorphous silica' solely as غیر بلوری سلیکا omits the exact English phrase a potter must spot on an SDS—unlike how this same guide preserves (“lead-free” یا “leadless”), (Danger), and “nuisance dust”. Adding (amorphous silica) in brackets keeps the Urdu accurate and makes the SDS check actionable."
+    }
+  ]
+}

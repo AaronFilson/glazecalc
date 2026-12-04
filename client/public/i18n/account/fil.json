@@ -469,7 +469,7 @@
         "saved": "Na-save: maaaring idagdag at imungkahi ang mga material na may lead."
       },
       "help": "Nakalalason ang lead kapag nalanghap o nalunok at naiipon ito sa katawan, at maaaring ilabas ito ng glaze na may lead sa pagkain at inumin; walang kalkulasyong makapagsasabi kung ginagawa ito ng isang pirasong napaputok. Kapag Off, nagbubukas pa rin nang gaya ng dati ang mga recipe na may lead na.",
-      "warning": "Gamitin ang lead bilang frit lamang, hindi kailanman bilang hilaw na red, white o yellow lead o litharge. Haluin itong basa, hindi kailanman i-spray, magsuot ng respirator at linisin nang basa. Panatilihing malayo sa pagkain at inumin ang ware na may lead na glaze, maliban kung nakapasa ang laboratory leach test ng napaputok na piraso.",
+      "warning": "Gamitin ang lead bilang frit lamang, hindi kailanman bilang raw na red, white o yellow lead o litharge. Haluin itong basa, huwag kailanman i-spray, magsuot ng respirator at linisin nang basa. Panatilihing malayo sa pagkain at inumin ang ware na may lead na glaze, maliban kung nakapasa ang laboratory leach test ng fired piece.",
       "turnOn": "I-on ang lead",
       "keepOff": "Panatilihing naka-off"
     },
