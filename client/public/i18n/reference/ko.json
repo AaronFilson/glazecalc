@@ -77,7 +77,7 @@
     "bandsHeading": "레시피 계산기에서 소성 온도대 시험하기",
     "bandsIntro": "사용하는 가마의 소성 온도에 대해 발표된 한계 범위와 유약의 제게르식(UMF) 및 SiO₂ : Al₂O₃ 비율을 비교해 확인하세요:",
     "bandLowTitle": "저화도(콘 {cones}, {belowC} °C / {belowF} °F 미만)",
-    "bandLowSummary": "도기, 초벌구이, 붕소 융제를 쓴 선명한 유약입니다. 조합 전에 붕소 균형을 확인하거나 무연 <iznik>이즈니크</iznik>(<ferro3134>Ferro Frit 3134</ferro3134>)를 살펴보세요.",
+    "bandLowSummary": "도기, 초벌구이, 붕소 융제를 쓴 선명한 유약입니다. 배합 전에 붕소 균형을 확인하거나 무연 <iznik>이즈니크</iznik>(<ferro3134>Ferro Frit 3134</ferro3134>)를 살펴보세요.",
     "bandMidTitle": "중화도(콘 {cones}, {minC}~{maxC} °C / {minF}~{maxF} °F)",
     "bandMidSummary": "전기가마용 석기와 자기입니다. Hesselberth & Roy 콘 {cone} 한계 범위: {limits}. <epk>EPK 카오린</epk>과 <making>유약 만드는 법</making>을 함께 살펴보세요.",
     "bandHighTitle": "고화도(콘 {cones}, {minC}~{maxC} °C / {minF}~{maxF} °F)",

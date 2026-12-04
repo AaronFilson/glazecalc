@@ -210,7 +210,7 @@
     "materialInfo": "{name}: oksidianalyysi, Segerin kaava, polttohäviö ja vaarat Glazecalcin vakiokirjastossa.",
     "materialInfoLong": "{name} Glazecalcin lasiteraaka-aineiden vakiokirjastossa: oksidianalyysi, osuus Segerin kaavassa, polttohäviö ja vaarat.",
     "famousGlazes": "Kuuluisia lasitteita eri puolilta maailmaa: perinteiset reseptit tai historialliset analyysit, Segerin kaavat ja versiot lähialueen raaka-aineista.",
-    "famousGlaze": "Lasite {name} ({native}): sen perinteinen resepti tai historiallinen analyysi, poltto, Segerin kaava ja lähteet sekä versio niistä raaka-aineista, joita omalla alueella myydään.",
+    "famousGlaze": "{name} ({native}): perinteinen resepti tai historiallinen analyysi, poltto, Segerin kaava, lähteet ja paikallisista raaka-aineista laskettu versio.",
     "imageAlt": "Glazecalcin logo ja otsikko, ilmaista lasitekemiaa keraamikoille, vieressä valokuva poltetuista keiloista."
   },
   "notices": {

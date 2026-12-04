@@ -1,0 +1,1094 @@
+[
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "recipe.note",
+    "lang": "fi",
+    "value": "Julkaistu seos GB 18 lähteestä Sundari et al. (2024, Taulukko 2): 56 % Ababin basalttia (Bali), 32 % kalimaasälpää, 5 % Bangkan kaoliinia (Indonesia) ja 7 % sinkkioksidia. Muunnettu käyttäen G-200 2R Feldspar -maasälpää tutkimuksen kiinalaisen maasälvän tilalla sekä Bangkan kaoliinia (K0, Prabawa et al. 2020) täydellistä polttohäviön (LOI) laskentaa varten. Laskennallinen sovitus; polta koepaloja ennen täyttä tuotantoa."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "recipe.note",
+    "lang": "ko",
+    "value": "Sundari et al. (2024, 표 2)에 발표된 배합 GB 18: 아바비 현무암(발리) 56%, 칼륨 장석 32%, 방카 카올린(인도네시아) 5%, 산화아연 7%. 연구에 쓰인 중국산 장석 대신 G-200 2R Feldspar를, 완전한 강열감량(LOI) 계산을 위해 방카 카올린(K0, Prabawa et al. 2020)을 적용했습니다. 계산으로 맞춘 배합이므로 본격 생산 전에 시험 시편을 소성해 보세요."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Lyijytön lasiteresepti; sinkkiä sisältävät kiteiset tai mattalasitteet voivat liuottaa sinkkiä voimakkaissa elintarvikehapoissa, ja ne on suositeltavaa testata metallien liukenemisen varalta ennen käyttöä elintarvikkeiden kanssa kosketuksiin tulevilla pinnoilla. Raaka basaltti-, maasälpä-, kvartsi- ja kaoliinipöly sisältävät alveolijakeista kiteistä piidioksidia; käytä hengityksensuojainta kuivia aineita sekoitettaessa."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "ja",
+    "value": "無鉛の釉薬調合です。亜鉛を含む結晶釉・マット釉は強い食品酸によって亜鉛が溶出する場合があるため、食品が触れる面に使用する前に溶出試験を行うべきです。生の玄武岩、長石、珪石、カオリンの粉じんには吸入性の結晶質シリカが含まれるため、乾燥原料を調合する際は防じんマスクを着用してください。"
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "ko",
+    "value": "무연 유약 배합입니다. 아연이 포함된 결정질·매트 유약은 강한 식품 산에 노출될 때 아연이 용출될 수 있으므로 식품이 닿는 표면에 사용하기 전에 용출시험을 받는 것이 좋습니다. 원료 현무암, 장석, 규석, 카올린 분진에는 호흡성 결정질 실리카가 포함되어 있으므로 건조 원료를 계량·혼합할 때는 방진마스크를 착용하세요."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "无铅釉配方；含锌结晶釉或哑光釉在强食品酸作用下可能析出锌，用于食品接触表面前应进行溶出试验。生玄武岩、长石、石英和高岭土粉尘含有呼吸性结晶型二氧化硅；称量混合干料时请佩戴防颗粒物呼吸器。"
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "無鉛釉配方；含鋅結晶釉或霧面釉在強食品酸作用下可能釋出鋅，用於食品接觸表面前應先進行溶出試驗。生玄武岩、長石、石英與高嶺土粉塵含有可呼吸性結晶型二氧化矽；混合乾料時請配戴呼吸防護具。"
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "recipe.note",
+    "lang": "ko",
+    "value": "니르말라 파트와르단이 기록한 마이클 카듀의 Abuja A.4 배합(나이지리아 장석 37.5%, 석영 31.25%, 석회석 분말 21.25%, 현지 아부자/NGO 적점토 10%). 마타리 장석과 아부자 점토 기록은 검증된 나이지리아 광물 화학 조성을 제공하며, 지역 버전은 현재 구할 수 있는 원료로 대체합니다."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "ja",
+    "value": "無鉛釉です。長石、珪石、生粘土には吸入性の結晶質シリカが含まれています。水で湿らせて調合し、乾燥粉末を計量する際は密着性の高い防じんマスクを着用してください。"
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "ko",
+    "value": "무연 유약입니다. 장석, 규석, 생점토에는 호흡성 결정질 실리카가 포함되어 있으므로 습식으로 혼합하고 건조 분말을 계량할 때는 밀착형 방진마스크를 착용하세요."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "无铅釉。长石、石英和生黏土含有呼吸性结晶型二氧化硅；请湿法混合，并在称量干粉时佩戴贴合良好的防颗粒物呼吸器。"
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "無鉛釉。長石、石英與生黏土含有可呼吸性結晶型二氧化矽；請採濕式混合，並在秤量乾粉時配戴密合度良好的防微粒呼吸防護具。"
+  },
+  {
+    "slug": "albany-slip",
+    "field": "analysis.note",
+    "lang": "fi",
+    "value": "Digitalfire Reference Libraryssa raportoitu kemiallinen oksidianalyysi (paino-%) Hammill & Gillespien Albany Slipille (polttohäviö LOI 9,41 %)."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "analysis.note",
+    "lang": "ko",
+    "value": "Hammill & Gillespie의 Albany Slip에 대해 Digitalfire Reference Library에 보고된 화학 산화물 분석(중량%, 강열감량 LOI 9.41%)."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "period",
+    "lang": "zh-Hans",
+    "value": "19世纪初至20世纪80年代末"
+  },
+  {
+    "slug": "albany-slip",
+    "field": "recipe.note",
+    "lang": "zh-Hant",
+    "value": "單一原料泥釉：100% 奧爾巴尼泥釉黏土。生泥釉黏土的乾燥收縮率高，施釉較厚時易導致縮釉（crawling），因此陶藝家常將生黏土與鍛燒泥釉黏土混合使用。由於原版奧爾巴尼泥釉於1987年前後停產，Glazecalc 的各地區版本會以現行原料計算等效配方。"
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "ja",
+    "value": "生のアルバニー・スリップには遊離した結晶質シリカ（石英）が含まれています。乾燥粉じんの吸入を避けてください。水を加えて湿式で調合するか、乾燥粘土を計量する際は密着性の高い防じんマスクを着用してください。焼成後の釉薬は無鉛かつ無バリウムです。"
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "ko",
+    "value": "원료 올버니 슬립에는 유리 결정질 실리카(석영)가 들어 있습니다. 마른 분진을 흡입하지 않도록 습식으로 혼합하거나 건조 점토를 계량할 때는 밀착형 방진마스크를 착용하세요. 소성된 유약은 무연이며 바륨이 들어 있지 않습니다."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "生奧爾巴尼泥釉含有游離結晶二氧化矽（石英）。避免吸入乾粉塵：請採濕式混合，或在秤量乾黏土時配戴密合度良好的防微粒呼吸防護具。燒成後的釉藥無鉛且無鋇。"
+  },
+  {
+    "slug": "albany-slip",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Luonnollinen, silttipitoinen ja rautapitoinen jääkautinen savi, jota louhittiin Albanyn läheltä New Yorkissa ja käytettiin kaikkialla Pohjois-Amerikassa itsestään sulavana yhden raaka-aineen kivitavaralietelasitteena. Kivitavaralämpötilassa ilman lisättyjä sulattajia poltettuna se sulaa kiiltäväksi suklaanruskeasta tenmokunmustaan lasitteeksi. Kaupallinen louhinta päättyi vuoden 1987 tienoilla, ja nykyiset työpajat käyttävät muotoiltuja korvikkeita, kuten Alberta Slipiä."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "summary",
+    "lang": "ja",
+    "value": "ニューヨーク州アルバニー近郊で採掘された天然のシルト質で鉄分に富む氷河粘土であり、北米全域で単一原料・自己溶融性の炻器用スリップ釉として用いられてきました。媒溶剤を加えずに炻器焼成温度で焼くと、光沢のあるチョコレートブラウンから天目黒へと溶け上がります。商業採掘は1987年頃に終了し、現代の工房ではアルバータ・スリップ（Alberta Slip）などの調合代替原料が使われています。"
+  },
+  {
+    "slug": "albany-slip",
+    "field": "summary",
+    "lang": "ko",
+    "value": "뉴욕주 올버니 인근에서 채굴된 천연 실트질의 철분 풍부 빙하 점토로, 북미 전역에서 자체 용융하는 단일 원료 석기용 슬립 유약으로 사용되었습니다. 별도의 융제를 넣지 않고 석기 소성 온도에서 구우면 광택이 나는 초콜릿 브라운에서 천목 흑색의 유약으로 녹아내립니다. 상업 채굴은 1987년경 종료되었으며, 현대 공방에서는 앨버타 슬립(Alberta Slip)과 같이 배합된 대체 원료를 사용합니다."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "采自纽约州奥尔巴尼附近的天然粉砂质富铁冰川黏土，在北美各地广泛用作自熔性单原料炻器化妆土釉。在不添加额外熔剂的情况下于炻器温度烧成，会熔融形成从巧克力棕色到天目黑色的光泽釉面。商业开采于1987年前后结束，当代工作室多采用艾伯塔泥釉（Alberta Slip）等配制替代品。"
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Digitalfire G2926B:n edustamat vientikelpoiset posliinin kirkaslasitteet ovat täysin lyijyttömiä ja kadmiumittomia elintarvikekäyttöön tarkoitetuille astioille. Raaka nefeliinisyeniitti, kaoliini, wollastoniitti ja 325-mesh-piidioksidi sisältävät alveolijakeista kiteistä piidioksidipölyä; sekoita lasitelietteet märkinä ja käytä hiukkassuodattimella varustettua hengityksensuojainta kuivia raaka-aineita punnittaessa."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "ja",
+    "value": "Digitalfire G2926Bに代表される輸出向け磁器用透明釉は、食品に接する食器用として鉛およびカドミウムを一切含みません。原料の霞石閃長岩（ネフェリンシエナイト）、カオリン、珪灰石（ウォラストナイト）、および325メッシュのシリカには吸入性の結晶質シリカ粉じんが含まれるため、泥漿は湿式で調合し、乾燥原料を計量する際は防じんマスクを着用してください。"
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "ko",
+    "value": "Digitalfire G2926B로 대표되는 수출용 자기 투명 유약은 식품이 닿는 식기에 적합하도록 납과 카드뮴이 전혀 들어 있지 않습니다. 천연 네플린사이나이트, 고령토, 규회석(월라스토나이트), 325메시 규사에는 호흡성 결정형 실리카 분진이 포함되어 있으므로 유약 슬러리는 습식으로 혼합하고 건조 원료를 계량할 때는 방진마스크를 착용하세요."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "以 Digitalfire G2926B 为代表的出口级瓷器透明釉完全不含铅和镉，适用于接触食物的餐具。生霞石正长岩、高岭土、硅灰石和325目二氧化硅含有呼吸性结晶型二氧化硅粉尘；请湿法调配釉浆，并在称量干料时佩戴防颗粒物呼吸器。"
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "以 Digitalfire G2926B 為代表的出口級瓷器透明釉完全不含鉛與鎘，適用於接觸食物的餐具。生霞石正長岩、高嶺土、矽灰石與325目二氧化矽含有可呼吸性結晶型二氧化矽粉塵；請採濕式調配釉漿，並於秤量乾料時配戴防微粒呼吸防護具。"
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Vaikka Bangladeshin perinteinen kyläkeramiikka mritshilpa (kuten koristellut maalatut shokher hari -ruukut ja terrakotta-astiat) on perinteisesti lasittamatonta matalan polton savitavaraa, nykypäivän Bangladesh on merkittävä kansainvälinen korkeapolttoisen valkoisen posliinin ja luuposliinin tuottaja ja viejä Dhaka–Gazipur-vyöhykkeen valmistajien johdolla; ne käyttävät sekä tuotuja sulattajia ja kaoliineja että kotimaista valkosavea Netrokonan Bijoypurista. Koska tehtaiden lasitereseptit ovat liikesalaisuuksia, tässä merkinnässä yhdistetään Bangladeshin keramiikka-alan kuvaus standardiin lyijyttömään borosilikaattikeila 6 -posliininkirkaslasitteeseen (Digitalfire G2926B)."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "recipe.note",
+    "lang": "ko",
+    "value": "Bùi Xuân Đính(편, 2013)에서 인용한 전통 밧짱 멘쪼(왕겨재 유약) 민간 배합입니다. 왕겨재 12사발(bát), 소석회 4.7사발, 백토 2.5사발을 물에 씻어 가라앉힌 뒤 윗물을 따라냅니다. 역사적 문헌에는 이 비율이 무게 백분율이 아니라 전통 사발(bát) 부피 단위로 기록되어 있음에 유의하세요. 여기서는 검증된 베트남산 왕겨재와 쭉톤(Trúc Thôn) 백토 분석값을 적용해 배합 비율로 직접 입력했습니다. 계산된 배합이며 아직 시험 소성을 거치지 않았으므로, 사용 전에 무게 기준으로 보정하고 시편을 구워 보세요."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Perinteiset Bát Tràng men rạn- ja men tro -lasitteet ovat lyijyttömiä, korkeassa lämpötilassa poltettuja kalsiumsilikaattituhkalasitteita. Koska men rạn on tarkoituksellisesti krakeloitu kauttaaltaan, tiivistämättömät krakeloidut lasitteet voivat kerätä ruoantähteitä tai kosteutta ja sopivat parhaiten koriste- ja rituaaliesineisiin happamien elintarvikkeiden säilytyksen sijaan. Kuiva riisinkuorituhka ja sammutettu kalkki ovat syövyttäviä ja sisältävät piidioksidia; käytä käsineitä, silmiensuojaimia ja hengityksensuojainta kuivien aineiden käsittelyssä."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "ko",
+    "value": "전통적인 밧짱 멘란과 멘쪼는 납이 없는 고화도 규산칼슘 재유입니다. 멘란은 표면 전체에 의도적으로 균열을 낸 유약이므로, 밀봉하지 않은 균열 유약은 음식물 찌꺼기나 수분이 스며들 수 있어 산성 식품 보관용보다는 장식용이나 제례용 기물에 알맞습니다. 마른 왕겨재와 소석회는 부식성이 있고 실리카를 함유하고 있으므로, 건조 원료를 다룰 때는 장갑, 보안경 및 방진마스크를 착용하세요."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "傳統的缽場 men rạn 與 men tro 皆為無鉛的高溫鈣矽酸鹽灰釉。由於 men rạn 釉面刻意布滿開片，未封孔的開片釉可能藏納食物殘渣或濕氣，較適合用於裝飾或禮器，而非盛裝酸性食物。乾燥的稻殼灰與熟石灰具腐蝕性且含二氧化矽；操作乾料時請配戴手套、護目鏡及呼吸防護具。"
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Bát Tràngin kivitavaran tunnettu krakeloitu tuhkalasite (men rạn), joka on kehitetty perinteisestä riisinkuorituhkalasitteesta (men tro) yhdistämällä runsaspiidioksidinen, kalkilla sulatettu lasite vaaleaan kivitavarasaveen niin, että hallittu lämpölaajenemisen ero muodostaa pintaan hienon säröverkoston, joka värjätään polton jälkeen perinteisesti musteella tai jamssivärillä."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "ko",
+    "value": "밧짱 석기를 대표하는 균열 재유(멘란, men rạn)로, 전통 왕겨재 유약(멘쪼, men tro)에서 발전하여 규산이 풍부하고 석회를 융제로 쓴 유약을 밝은 색의 석기 소지와 결합함으로써 제어된 열팽창 차이를 통해 표면에 미세한 균열 그물을 형성하며, 전통적으로 소성 후 먹물이나 참마 염료로 균열을 물들입니다."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "越南钵场炻器极具代表性的开片灰釉（men rạn），由传统稻壳灰釉（men tro）发展而来：将高硅、以石灰为熔剂的釉料与浅色炻器胎体相配合，通过受控的热膨胀系数差异在釉面形成细密的开片网络，烧成后传统上以墨汁或薯蓣染料擦拭染色。"
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "summary",
+    "lang": "zh-Hant",
+    "value": "越南缽場炻器最具代表性的開片灰釉（men rạn），由傳統稻殼灰釉（men tro）演變而來：將高矽、石灰助熔的釉藥搭配淺色炻器胎體，藉由受控的熱膨脹差異在表面形成細密開片紋路，燒成後傳統上以墨汁或薯蕷染料拭染顯紋。"
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "fi",
+    "value": "Lyijytön runsasalkalinen sooda-kalkki-turkoosilasite, joka on laskettu näytteen 1 tavoitekoostumuksesta (poistaen 0,25 p-%:n PbO-jäämän) käyttäen runsasalkalisia natriumfrittejä, liitua, talkkia, kaoliinia ja kvartsia sekä 2,8 % kuparioksidia keilan 08 hapettavaan polttoon (noin 950 °C) vaalealla runsaspiidioksidisella massalla. Laskettu, ei vielä koepoltettu; polta koepaloja ennen käyttöä."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "leadFree.note",
+    "lang": "ko",
+    "value": "시료 1의 목표치에서(0.25 wt% PbO 미량을 제거하고) 계산한 무연 고알칼리 소다-석회 청록색 유약으로, 실리카가 풍부한 옅은 색 소지 위에서 콘 08 산화 소성(약 950 °C)을 위해 고알칼리 나트륨 프릿, 석회석(탄산칼슘), 활석, 고령토, 실리카에 산화동 2.8%를 사용합니다. 계산된 배합이며 아직 시험 소성을 거치지 않았으므로 사용 전에 시편을 구워 보세요."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Ptolemaiolaisissa ja roomalaisissa kupariturkooseissa fajanssilasitteissa esiintyy joskus vähäisiä määriä lyijyoksidia (0,25 p-% PbO näytteessä 1; enemmän sinisissä tai läpinäkymättömissä keltaisissa antimonaattimuunnelmissa), ja ne dokumentoidaan tässä vain historiatietona ilman sekoitettavaa historiallista lyijyreseptiä. Käytä vain varmennettuja lyijyttömiä alkalifrittejä ja tee metallien liukenemisen laboratoriotesti runsaskuparisille alkalilasitteille ennen kosketusta ruoan tai juoman kanssa. Käytä hengityksensuojainta sekoitettaessa kuivaa piidioksidia ja kuparioksidia."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "ja",
+    "value": "プトレマイオス朝およびローマ期の銅・トルコ石色ファイアンス釉には微量の酸化鉛が含まれる場合があります（試料1で 0.25 wt% PbO、青色や不透明な黄色／アンチモン酸塩系ではさらに高濃度）。ここでは調合用の鉛を含む歴史的調合を示さず、歴史資料としてのみ記録しています。食品や飲料に触れる用途には検証済みの無鉛アルカリフリットのみを使用し、銅を多く含むアルカリ釉については事前に溶出試験を行ってください。乾燥したシリカと酸化銅を混合する際は防じんマスクを着用してください。"
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "ko",
+    "value": "프톨레마이오스 및 로마 시대의 구리-청록색 파이앙스 유약은 때때로 소량의 산화납을 보이며(시료 1에서 0.25 wt% PbO, 청색이나 불투명 황색/안티모네이트 변종에서는 더 높음), 여기서는 납이 들어간 역사적 배합 없이 오직 역사 자료로만 기록되어 있습니다. 검증된 무연 알칼리 프릿만 사용하고, 구리 함량이 높은 알칼리 유약은 음식물이나 음료와 닿기 전에 용출시험을 거치세요. 건조한 실리카와 산화동을 혼합할 때는 방진마스크를 착용하세요."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "托勒密与罗马时期的铜绿松石埃及彩陶釉有时含有少量氧化铅（样本 1 中为 0.25 wt% PbO；蓝色或不透明锑酸盐黄色变体中含量更高），此处仅作历史记录，不提供含铅历史配料方案供调配。请仅使用经验证的无铅碱性熔块，并在接触食物或饮品前对高铜碱性釉进行溶出试验。混合干燥二氧化硅与氧化铜时请佩戴防颗粒物呼吸器。"
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "托勒密與羅馬時期的銅綠松石埃及彩陶釉有時會檢出少量氧化鉛（樣本 1 中為 0.25 wt% PbO；藍色或不透明銻酸鹽黃色變體中含量更高），此處僅作歷史記錄，不提供任何含鉛歷史配料以供調配。請僅使用經確認無鉛的鹼性熔塊，並在接觸食物或飲品前對高銅鹼性釉進行溶出試驗。混合乾燥二氧化矽與氧化銅時請配戴呼吸防護具。"
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Muinaisen Egyptin tunnusomainen kuparilla värjätty sooda-kalkki-silikaattilasite sintratun jauhetun kvartsimassan päällä (egyptiläinen fajanssi, joka tunnettiin antiikissa nimellä tjehnet, merkitykseltään kimalteleva tai häikäisevä). Käyttämällä Wadi Natrunin natronia tai rannikkokasvien tuhkaa alkalisulattajana noin 850–950 °C:ssa sivelemällä, kukkimismenetelmällä tai sementaatiolla egyptiläiset työpajat loivat kirkkaita turkooseja lasitteita kauan ennen savipohjaista kivitavaraa. Koska ptolemaiolaisissa ja roomalaisissa kuparilasitteissa esiintyy ajoittain vähäisiä määriä lyijyoksidia (0,25 p-% PbO näytteessä 1, Ali et al., 2022), historiallinen analyysi esitetään vain historiatietona nykyaikaisen lyijyttömän alkalifrittipohjaisen turkoosin version rinnalla."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "ko",
+    "value": "소결된 분쇄 석영 소지 위에 구리로 발색시킨 고대 이집트의 대표적인 소다-석회-실리카 유약(고대에 “반짝이는 것” 또는 “눈부신 것”을 뜻하는 tjehnet으로 불렸던 이집트 파이앙스)입니다. 와디 나트룬의 천연 소다(나트론)나 해안 식물 재를 알칼리 융제로 사용하여 약 850–950 °C에서 도포법, 백화법(efflorescence) 또는 시멘테이션법으로 소성함으로써 점토질 석기보다 훨씬 앞서 선명한 청록색 유약을 만들어 냈습니다. 프톨레마이오스·로마 시대의 구리 유약에는 때때로 소량의 산화납이 포함되어 있으므로(Ali et al., 2022의 시료 1에서 0.25 wt% PbO), 역사적 분석값은 현대의 무연 알칼리 프릿 청록색 유약 배합과 함께 오직 역사 자료로만 제시됩니다."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "古埃及极具代表性的铜呈色钠钙硅酸盐釉，施于烧结研磨石英胎体之上（埃及彩陶，古代称为 tjehnet，意为“闪耀”或“璀璨”）。埃及作坊以瓦迪纳特伦的天然碱（泡碱）或沿海植物灰作为碱熔剂，在约 850–950 °C 下通过涂釉法、析晶法或埋粉上釉法（cementation）烧制，早在黏土胎炻器出现之前便烧出了鲜艳的绿松石釉。由于托勒密和罗马时期的铜釉偶含少量氧化铅（Ali et al., 2022 样本 1 中为 0.25 wt% PbO），此处仅将该历史成分分析作为历史记录，并与一款现代无铅碱性熔块绿松石配方并列呈现。"
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Kirkas Gzhelin posliinilasite on lyijytön. Raaka kvartsi-, maasälpä- ja kaoliinipöly sisältää alveolijakeista kiteistä piidioksidia; kobolttioksidipohjaiset alilasitevärit ovat myrkyllisiä pölynä hengitettynä. Sekoita märkänä ja käytä hengityksensuojainta."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "ja",
+    "value": "透明なグジェリ磁器釉は無鉛です。生の石英、長石、カオリンの粉じんには吸入性の結晶質シリカが含まれ、酸化コバルトの下絵顔料は粉じんとして吸い込むと有毒です。湿式で調合し、防じんマスクを着用してください。"
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "ko",
+    "value": "투명 그젤 자기 유약은 무연입니다. 원료 석영, 장석, 고령토 분진에는 호흡성 결정형 실리카가 들어 있으며, 산화코발트 하회 안료는 분진으로 흡입하면 유독합니다. 습식으로 혼합하고 호흡용 보호구를 착용하세요."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "透明格热利瓷釉不含铅。生石英、长石和高岭土粉尘含有呼吸性结晶型二氧化硅；氧化钴釉下颜料作为粉尘吸入具有毒性。请湿法调配并佩戴呼吸防护装备。"
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "透明格熱利瓷釉不含鉛。生石英、長石和高嶺土粉塵含有可呼吸性結晶型二氧化矽；氧化鈷釉下顏料作為粉塵吸入具有毒性。請採濕式調配並配戴呼吸防護具。"
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "summary",
+    "lang": "ja",
+    "value": "硬質グジェリ磁器の下絵コバルトブルー絵付けの上に施される、透明で高温焼成の長石質アルミノケイ酸塩釉です。鉛を使わず石灰、マグネシア、カリ、ソーダで媒溶され、磁器素地とともに焼き締まって耐久性の高いガラス質の表面になります。"
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "一种透明的高温长石质铝硅酸盐釉，施于硬质格热利瓷的釉下钴蓝彩绘之上。以石灰、氧化镁、氧化钾和氧化钠为熔剂，不含铅，与瓷胎共同烧结成熟，形成耐用的玻璃质表面。"
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "analysis.note",
+    "lang": "zh-Hant",
+    "value": "Sun 等（2026）表 1 報導的景德鎮鈣鹼瓷卵白釉（Luanbai）氧化物組成（重量百分比，總計 98.99 wt%），代表了沿紅海與印度洋貿易網路出口至衣索比亞哈爾拉的中國高溫瓷傳統，也是現代瓷質芬詹（fincan）咖啡杯的淵源。"
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Korkeassa lämpötilassa poltetut kalkki-alkaliposliinilasitteet (SiO2/Al2O3 sulatettuna CaO:lla, K2O:lla ja Na2O:lla keilassa 9–11) ovat lyijyttömiä ja elintarvikekäyttöön sopivia kahvi- ja tee-astioissa. Raaka maasälpä-, kvartsi- ja kaoliinipöly sisältää alveolijakeista kiteistä piidioksidia; sekoita märkänä ja käytä hengityksensuojainta."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "ja",
+    "value": "高温焼成の石灰アルカリ磁器釉（オルトンコーン 9〜11でCaO、K2O、Na2Oを媒溶剤とするSiO2/Al2O3）は無鉛で、コーヒーや茶の器として食品に安全です。生の長石、石英、カオリンの粉じんには吸入性の結晶質シリカが含まれるため、湿式で調合し、防じんマスクを着用してください。"
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "ko",
+    "value": "고화도 석회-알칼리 자기 유약(콘 9–11에서 CaO, K2O, Na2O로 융제를 이룬 SiO2/Al2O3)은 무연이며 커피 및 차 용기로 식품에 안전합니다. 원료 장석, 석영, 고령토 분진에는 호흡성 결정형 실리카가 포함되어 있으므로 습식으로 혼합하고 호흡용 보호구를 착용하세요."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "高温烧成的钙碱瓷釉（在 9–11 号测温锥温度下由 CaO、K2O 和 Na2O 作为熔剂的 SiO2/Al2O3）不含铅，用于咖啡和茶具符合食品安全。生长石、石英和高岭土粉尘含有呼吸性结晶型二氧化硅；请湿法调配并佩戴呼吸防护装备。"
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "高溫燒成的鈣鹼瓷釉（在 9–11 號測溫錐溫度下由 CaO、K2O 與 Na2O 助熔的 SiO2/Al2O3）不含鉛，用於咖啡與茶具符合食品安全。生長石、石英與高嶺土粉塵含有可呼吸性結晶型二氧化矽；請採濕式調配並配戴呼吸防護具。"
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Etiopian tunnettu kotoperäinen keramiikka – kuten mustaksi kiillotettu jebena-kahvipannu ja keittoastiat – on perinteisesti lasittamatonta savitavaraa, kun taas lasitettu keramiikka tuli etiopialaiseen aineelliseen kulttuuriin pääosin Intian valtameren ja Punaisenmeren merikaupan kautta: keskiaikaisen Harlaan ja Aksumin arkeologiset kaivaukset ovat paljastaneet kiinalaista seladonia, valkoista posliinia ja islamilaisia lasitettuja astioita, ja nykyään etiopialainen buna-kahviseremonia yhdistää lasittamattoman savisen jebenan pieniin korvattomiin tuotuihin lasitettuihin posliinikuppeihin (fincan tai cini). Kemiallisesti sitä edustaa Yuan-/Ming-kauden Jingdezhenin runsaskalkkinen ja -alkalinen vientiposliinilasite (Luanbai, Sun et al. 2026)."
+  },
+  {
+    "slug": "iznik",
+    "field": "analysis.note",
+    "lang": "ja",
+    "value": "重量%。Colombanらが示す範囲の中央（SiO2 45–47、Na2O 8–14、K2OとCaOは約1、PbO 25–30、SnO2 4–7）。Okyarは酸化鉛30–40%と酸化錫2–12%（大部分は溶け込んだ状態）を見いだし、また酸化鉛が約50%で錫を含まない一群も見つけています。"
+  },
+  {
+    "slug": "iznik",
+    "field": "leadFree.note",
+    "lang": "fi",
+    "value": "Eri, lyijytön lasite İznikin tyyliin: yllä oleva analyysi niin, että lyijyn osuus sulattajista on siirretty natriumille, kalkille ja boorille, keiloille 04–02 (noin 1060–1120 °C) hapettavassa poltossa, valkoisen massan tai kvartsipitoisen engobin päälle, ja siinä on 6 % tinaoksidia. Se on laskelma, ei kopio vanhasta lasitteesta, eikä boluspunaista voi jäljitellä."
+  },
+  {
+    "slug": "iznik",
+    "field": "leadFree.note",
+    "lang": "ja",
+    "value": "イズニック風の、鉛を含まない別の釉薬です。上の分析値のうち、媒溶剤に占める鉛の分をナトリウム、石灰、ホウ素に受け持たせ、オルトンコーン04–02（約1060–1120 °C）の酸化焼成用に、白い素地か石英の多い化粧土の上に掛けるものとし、酸化錫を6%加えます。計算によるもので、昔の釉薬の複製ではなく、ボールの赤は再現できません。"
+  },
+  {
+    "slug": "iznik",
+    "field": "leadFree.note",
+    "lang": "zh-Hans",
+    "value": "另一种不含铅的伊兹尼克风格釉：在上面的分析中，把铅在熔剂中所占的份额交给钠、石灰和硼，用于 Orton 测温锥 04–02 号（约 1060–1120 °C）氧化烧成，施于白色坯体或富含石英的化妆土上，加 6% 氧化锡。这是计算结果，不是旧釉的复制品，胶泥红无法复现。"
+  },
+  {
+    "slug": "iznik",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Historiallisessa lasitteessa on 25–50 % lyijyoksidia. Glazecalc näyttää sen analyysin vain historiana eikä tarjoa sille lyijyraaka-ainetta eikä reseptiä. Lyijylasitteista voi liueta lyijyä ruokaan ja juomaan, ja frittaamattomat lyijyyhdisteet ovat myrkyllisiä käsitellä, hengittää tai polttaa."
+  },
+  {
+    "slug": "iznik",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Osmanien ajan İznik-keramiikan kirkas, hohtava lasite, joka levitettiin valkoisen kvartsi-frittimassan ja engobin päälle ja maalattiin kobolttisinisellä, turkoosilla, vihreällä ja koholla olevalla boluspunaisella. Sirpaleiden analyysit ovat yhtä mieltä siitä, että se oli lyijy-alkalilasite, jossa oli runsaasti piidioksidia ja natriumia, painostaan neljänneksestä puoleen lyijyoksidia ja jonkin verran tinaoksidia. Se näytetään tässä historiana: sen analyysi, ei sekoitettava resepti."
+  },
+  {
+    "slug": "iznik",
+    "field": "summary",
+    "lang": "ja",
+    "value": "オスマン朝のイズニック陶器の、透明で輝きのある釉薬です。白い石英フリットの素地と化粧土の上に掛けられ、化粧土にはコバルトブルー、ターコイズ、緑、盛り上がったボール（bole）の赤で絵付けされていました。陶片の分析はどれも、シリカとナトリウムに富み、重量の四分の一から半分が酸化鉛で、いくらかの酸化錫も含む鉛アルカリ釉だったという点で一致しています。ここでは歴史として紹介します。示すのは分析値で、調合して使うためのものではありません。"
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "recipe.note",
+    "lang": "ja",
+    "value": "Baralら（D'Source / NID）が記録した無鉛ジャイプル釉薬フリット調合：ガラス粉 21 kg、ホウ砂 17 kg、ホウ酸 7 kg、硝酸カリウム（硝石）2 kg、酸化亜鉛 1 kg。ジャイプルの工房では、ホウ砂、ホウ酸、硝酸カリウムが水溶性であるため、生のまま施釉するのではなく、これらの原料をるつぼで溶融し、冷水で急冷してフリット片にしたうえ、小麦粉（マイダ）の糊とともに泥漿に磨り潰して用います。計算値であり未試焼；使用前にテストピースを焼成してください。"
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Uudistusta edeltäneet perinteiset Jaipur-lasitteet sisälsivät myrkyllistä lyijyoksidia (PbO), eivätkä ne ole turvallisia ruoalle tai juomalle; käytä käyttöastioissa vain todennetusti lyijyttömiä reseptejä ja tee kuparilla tai koboltilla koristelluille esineille metallien liukenemisen laboratoriotesti ennen elintarvikekosketusta. Booraksi, boorihappo ja kaliumnitraatti (salpietari) ovat vesiliukoisia ja ne sulatetaan perinteisesti etukäteen vedessä sammutetuksi lasifritiksi ennen jauhamista; käytä suojalaseja, käsineitä ja hengityksensuojainta piidioksidi- ja boraattipölyä vastaan."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "ja",
+    "value": "改革以前の伝統的なジャイプル釉には有毒な酸化鉛（PbO）が含まれており、飲食物用には安全ではありません。実用食器には検証済みの無鉛調合のみを使用し、銅やコバルトで装飾された作品は食品に触れる前に溶出試験を行ってください。ホウ砂、ホウ酸、硝酸カリウム（硝石）は水溶性であるため、伝統的に粉砕前に溶融して水冷急冷ガラスフリットにします。シリカやホウ酸塩の粉じんを防ぐため、保護眼鏡、手袋、防じんマスクを着用してください。"
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "ko",
+    "value": "개혁 이전의 전통 자이푸르 유약에는 유독한 산화납(PbO)이 포함되어 있어 음식이나 음료 용도로 안전하지 않습니다. 실용 그릇에는 검증된 무연 배합만 사용하고, 구리나 코발트로 장식한 기물은 식품과 닿기 전에 용출시험을 거치세요. 붕사, 붕산, 질산칼륨(초석)은 수용성이므로 전통적으로 분쇄하기 전에 미리 용융하여 급랭한 유리 프릿으로 만듭니다. 실리카와 붕산염 분진에 대비해 보안경, 장갑, 호흡용 보호구를 착용하세요."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "改革前的传统斋浦尔釉含有毒氧化铅（PbO），不可用于盛装食物或饮料；日用器皿请仅使用经验证的无铅配方，并在接触食物前对铜或钴彩绘作品进行溶出试验。硼砂、硼酸和硝酸钾（硝石）均可溶于水，传统上在研磨前会先熔融并水淬成玻璃熔块；请佩戴护目镜、手套和防颗粒物呼吸器，以防二氧化硅和硼酸盐粉尘。"
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "改革前的傳統齋浦爾釉含有毒氧化鉛（PbO），不可用於盛裝食物或飲料；日用器皿請僅使用經驗證的無鉛配方，並在接觸食物前對銅或鈷彩繪作品進行溶出試驗。硼砂、硼酸與硝酸鉀（硝石）皆可溶於水，傳統上在研磨前會先熔融並水淬成玻璃熔塊；請配戴護目鏡、手套與呼吸防護具，以防二氧化矽與硼酸鹽粉塵。"
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "summary",
+    "lang": "ko",
+    "value": "점토를 쓰지 않는 자이푸르의 저화도 석영-프릿 도기로, 투명한 프릿 붕규산 유약 아래에 코발트 블루와 구리 터쿼이즈로 채색합니다. 역사적으로 전통 자이푸르 유약에는 종종 원료 산화납(PbO)이 들어갔으나, 이후 CSIR-CGCRI와 국립 공예 기관들이 붕사, 붕산, 질산칼륨, 산화아연, 분말 소다석회 유리로 만든 무연 프릿으로 대체했습니다."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "fi",
+    "value": "Lyijytön sooda-kalsium-boori-turkoosi-tinaversio keilalle 04 (noin 1060 °C hapetus), jossa historiallinen lyijysulattaja korvataan alkali- ja boorifritteillä sekä liidulla säilyttäen 2,9 % kuparioksidia ja 6,8 % tinaoksidia. Laskennallinen, ei vielä koepoltettu; polta koepalat ennen käyttöä."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "ja",
+    "value": "歴史的な鉛媒溶剤の代わりにアルカリフリット、ホウ素フリット、炭酸カルシウムを用い、酸化銅 2.9% と酸化錫 6.8% を維持した、コーン 04（酸化焼成約 1060 °C）向けの無鉛ソーダ・カルシウム・ホウ素トルコブルー錫版です。計算上の配合であり未試焼ですので、使用前にテストピースを焼成してください。"
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "leadFree.note",
+    "lang": "zh-Hans",
+    "value": "适用于 04 号测温锥（氧化烧成约 1060 °C）的无铅钠-钙-硼孔雀蓝锡釉版本：保留 2.9% 氧化铜和 6.8% 氧化锡，以碱熔块、硼熔块和碳酸钙替代历史上的铅熔剂。此为计算配方，尚未试烧，使用前请先烧制试片。"
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "ja",
+    "value": "歴史的なイランの鉛アルカリ・トルコブルー・フリットウェア釉には、銅や錫の酸化物とともに約 32 wt% の PbO が含まれており、調合用の鉛の配合は載せず厳密に歴史資料としてのみ記録しています。生の鉛化合物は強い毒性があり、酸性の食品や飲料に溶出します。食器には検証済みの無鉛配合のみを使用し、銅を含む釉薬では溶出試験を行ってください。"
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "ko",
+    "value": "역사적인 이란 납-알칼리 터키옥색 프릿웨어 유약에는 구리 및 주석 산화물과 함께 약 32 wt%의 PbO가 들어 있으므로, 배합할 납 레시피 없이 엄격히 역사 자료로만 기록합니다. 원료 납 화합물은 독성이 매우 강하며 산성 음식이나 음료로 용출됩니다. 식기에는 검증된 무연 배합만 사용하고, 구리가 들어간 유약은 용출시험을 거치세요."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "历史上的伊朗铅碱孔雀蓝熔块釉除氧化铜和氧化锡外还含约 32 wt% PbO，此处严格作为历史文献记录，不提供可供配制的含铅配方。生铅化合物剧毒，且易溶出于酸性食物或饮品中。餐具请仅使用经验证的无铅配方，并对含铜釉进行溶出试验。"
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "歷史上的伊朗鉛鹼孔雀藍熔塊釉除氧化銅與氧化錫外還含約 32 wt% PbO，此處嚴格作為歷史資料記錄，不提供可供調配的含鉛配方。生鉛化合物劇毒，且會溶出於酸性食物或飲品中。餐具請僅使用經驗證的無鉛配方，並對含銅釉進行溶出試驗。"
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Iranilainen lasitettu kvartsifrittimassa (fritware / haft-sang, joka kuvattiin Abu'l-Qasim al-Kashanin vuonna 1301 jKr. kirjoittamassa tutkielmassa) yhdistää murskatun kvartsin, valkoisen saven ja alkalisen lasifritin loistavien kupariturkoosien, kobolttisinisten ja tinalla samennettujen lasitteiden alle. Vaikka osassa persialaisista esineistä käytettiin puhtaasti alkalista sooda-kalkki-kupariturkoosia, keskeiset iranilaiset arkkitehtuuri- ja astialasitteet käyttävät lyijy-alkali-tinamatriisia (32,03 paino-% PbO, 7,20 paino-% Na2O, 6,80 paino-% SnO2 ja 2,89 paino-% CuO lähteessä Dereli & Öztürk 2024, taulukko 4). Esitetty tässä vain historiana laskennallisen lyijyttömän sooda-boori-turkoosi-tinaversion rinnalla."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "recipe.note",
+    "lang": "ko",
+    "value": "He et al.(arXiv:1511.07825)의 검증된 중국 원료 분석값을 사용하여, 문헌에 전하는 중국 남부의 도석 대 석회석 80:20 비율에 철 발색을 위한 다야오 가오지터우 자금토 5부를 더한 역사적 석회-알칼리 청자 재현 배합입니다. 계산된 값이며 아직 시험 소성하지 않았으므로 사용 전에 시편을 먼저 구워 보세요."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Perinteinen Longquan-seladoni on lyijytön, korkeassa lämpötilassa poltettu kalkki-alkali-silikaattilasite. Kuiva posliinikivi, zijin-savi ja liitu sisältävät kiteistä piidioksidia tai hienoa alkalista pölyä; sekoita märkänä ja käytä sopivaa pölysuojainta tai hengityksensuojainta kuivia jauheita käsiteltäessä."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "ja",
+    "value": "伝統的な龍泉青磁は、無鉛で高温焼成の石灰アルカリケイ酸塩釉です。乾燥した磁土石、紫金土、炭酸カルシウムには結晶質シリカや微細なアルカリ性粉じんが含まれます。湿式で調合し、乾燥粉末を扱う際は適切な防じんマスクや呼吸用保護具を着用してください。"
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "ko",
+    "value": "전통 룽취안 청자는 무연 고온 소성 석회-알칼리 규산염 유약입니다. 마른 도석, 자금토, 탄산칼슘에는 결정질 실리카나 미세한 알칼리성 분진이 포함되어 있으므로 습식으로 배합하고 건조 분말을 다룰 때는 적절한 방진마스크나 호흡용 보호구를 착용하세요."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "传统龙泉青瓷为无铅高温石灰碱硅酸盐釉。干粉瓷石、紫金土与碳酸钙含游离二氧化硅及细微粉尘；请湿法配釉，称量干料时佩戴防颗粒物呼吸器或呼吸防护用品。"
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "傳統龍泉青瓷為無鉛高溫石灰鹼矽酸鹽釉。乾粉瓷石、紫金土與碳酸鈣含游離二氧化矽及細微粉塵；請採濕式配釉，秤量乾料時配戴合適的防塵面罩或呼吸防護具。"
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Zhejiangin maakunnan Longquanin paksu, jademainen korkeapolttoinen kalkki-alkali-seladonlasite, joka tunnetaan vaalean puuterinsinisestä (fenqing) ja syvän luumunvihreästä (meiziqing) muunnoksestaan. Rapautuneesta maasälpäpitoisesta posliinikivestä, kalkkikivi- tai puutuhkasulattajasta ja paikallisesta rautapitoisesta zijin-savesta valmistettu lasite kypsyy puulämmitteisissä lohikäärmeuuneissa voimakkaassa pelkistyksessä vaaleiden tai rautarikkaiden kivitavaramassojen päällä."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "summary",
+    "lang": "ja",
+    "value": "浙江省龍泉で作られた、玉のように厚手で高温焼成の石灰アルカリ青磁釉で、淡い粉青（fenqing）や深い梅子青（meiziqing）などの品種で名高い釉薬です。風化した長石質の磁土石に石灰石または木灰の媒溶剤と地元産の含鉄紫金土を混ぜて調合し、薪焚きの登り窯（龍窯）の強い還元焼成で淡色または鉄分に富む炻器素地の上に焼き上げます。"
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "产于浙江龙泉的高温石灰碱釉青瓷，以粉青与梅子青著称，釉层厚润如玉。传统上以风化瓷石配石灰石或草木灰作为熔剂，并加入少量含铁的当地紫金土，在龙窑强还原气氛中烧成。"
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "fi",
+    "value": "Lyijytön, runsasalkalinen sooda-boorilasite Multan Kashi -tyyliin, jossa historiallinen lyijysulattaja korvataan sooda-, alkali- ja boorifritteillä sekä dolomiitilla keilalle 06–04 (noin 1000 °C) hapetuksessa, kuparioksidilla, tinaoksidilla ja kobolttioksidilla. Laskennallinen, ei vielä koepoltettu; polta koepalat ennen käyttöä."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "ja",
+    "value": "ムルターン・カーシー様式の無鉛・高アルカリのソーダ・ホウ素釉です。歴史的な鉛媒溶剤をソーダフリット、アルカリフリット、ホウ素フリットとドロマイトに置き換え、酸化焼成コーン 06–04（約 1000 °C）向けに酸化銅、酸化錫、酸化コバルトを加えてあります。計算上の配合であり未試焼ですので、使用前にテストピースを焼成してください。"
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "ko",
+    "value": "물탄 카시 스타일의 무연 고알칼리 소다-붕소 유약으로, 역사적인 납 융제를 소다 프릿, 알칼리 프릿, 붕소 프릿 및 돌로마이트로 대체하여 콘 06–04(약 1000 °C) 산화 소성에 맞추고 산화동, 산화주석, 산화코발트를 배합한 것입니다. 계산된 값이며 아직 시험 소성하지 않았으므로 사용 전에 시편을 먼저 구워 보세요."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "leadFree.note",
+    "lang": "zh-Hans",
+    "value": "木尔坦卡希风格的无铅高碱钠-硼釉：以钠熔块、碱熔块、硼熔块和白云石取代历史上的铅熔剂，配合氧化铜、氧化锡与氧化钴，适用于 06–04 号测温锥（约 1000 °C）氧化烧成。此为计算配方，尚未试烧，使用前请先烧制试片。"
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "ja",
+    "value": "歴史的なムルターンおよびハーラーのカーシーガリー陶器用フリットや、ムガル朝の緑色・黄色タイル釉には有毒な酸化鉛（PbO）が含まれていました。Glazecalc は調合用の鉛の配合を提供しません。生の鉛化合物は取り扱い、吸入、焼成のいずれにおいても有毒であり、鉛釉は食品や飲料に溶出するおそれがあります。食品に触れる用途では検証済みの無鉛配合のみを使用し、銅を含む釉薬では溶出試験を行ってください。"
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "ko",
+    "value": "역사적인 물탄과 할라의 카시가리 도자기 프릿과 무굴 시대의 녹색·황색 타일 유약에는 독성 산화납(PbO)이 들어 있었습니다. Glazecalc는 배합용 납 레시피를 제공하지 않습니다. 원료 납 화합물은 취급, 흡입, 소성 시 모두 유독하며, 납 유약은 음식이나 음료로 용출될 수 있으므로 검증된 무연 배합만 사용하고 식품과 닿기 전 구리가 들어간 유약은 용출시험을 거치세요."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "历史上的木尔坦和哈拉卡希格里陶器熔块以及莫卧儿绿釉与黄釉砖均含有剧毒的氧化铅（PbO）。Glazecalc 不提供可供配制的含铅配方。生铅化合物在操作、吸入和烧成过程中均有毒，且铅釉会溶出于食物或饮品中；请仅使用经验证的无铅配方，并在接触食物前对含铜釉进行溶出试验。"
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "歷史上的木爾坦與哈拉卡希格里陶器熔塊以及蒙兀兒綠釉與黃釉磚皆含有劇毒的氧化鉛（PbO）。Glazecalc 不提供可供調配的含鉛配方。生鉛化合物在操作、吸入與燒成過程中均有毒，且鉛釉會溶出於食物或飲品中；請僅使用經驗證的無鉛配方，並在接觸食物前對含銅釉進行溶出試驗。"
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "summary",
+    "lang": "ja",
+    "value": "ムルターン、ラホール、シンド地方（カーシーガリー）の鮮やかなコバルトブルー、ターコイズ、緑、黄色の施釉建築タイルおよび陶器です。ムガル朝の青色やターコイズのタイルの多くが石英フリット素地や粘土素地の上にソーダに富む植物灰（khar/sajji）シリカ釉を用いていた一方、緑色や黄色の建築用釉（シャーフダラの試料 S45G など）や伝統的なムルターンおよびハーラーの陶器用フリットには酸化鉛（PbO）が含まれていました。この伝統全般に鉛釉が見られるため、ここでは歴史資料としてのみ記録し、計算で求めた無鉛ソーダ・ホウ素版を併記しています。"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "analysis.note",
+    "lang": "ko",
+    "value": "Leal et al.(2018) 표 1에 보고된 리스본 백색 주석 유백 납유 TRL011/09 Branco의 정규화 µ-PIXE 조성(wt%, 산화물 합계에서 제외된 Cl 0.10 wt% 별도)으로, 응공고 음바타에서 발굴된 17세기 포르투갈 파이앙스/마욜리카 도편을 대표합니다(Clist et al., 2015)."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "firing.note",
+    "lang": "ko",
+    "value": "리스본산 석회질 포르투갈 주석유 파이앙스 타일과 기물은 보통 산화 분위기 900–1000 °C 부근에서 소성되었습니다(Leal et al., 2018)."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "fi",
+    "value": "Lyijytön, tinalla samentettu valkoinen frittilasite keilalle 04 (noin 1040 °C hapettavassa poltossa), jossa historiallinen lyijyoksidisulattaja on korvattu kalsiumboraatti- ja natrium-boorifritteillä, kvartsilla ja kaoliinilla sekä 8 % tinaoksidilla. Laskettu, ei vielä koepoltettu; polta koepalat ennen käyttöä."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "ja",
+    "value": "歴史的な酸化鉛の媒溶剤をカルシウム・ホウ素フリットおよびソーダ・ホウ素フリット、珪石、カオリンに置き換え、酸化錫8%を加えたコーン04（酸化焼成約1040 °C）向けの無鉛錫白濁白フリット釉です。計算値であり未試焼のため、使用前にテストピースを焼成して確認してください。"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "ko",
+    "value": "역사적 산화납 융제를 칼슘 보레이트 및 소다-붕소 프릿, 규석, 카올린으로 대체하고 산화주석 8%를 더한 콘 04(산화 약 1040 °C)용 무연 주석 유백 백색 프릿 유약입니다. 계산된 배합으로 아직 시험 소성하지 않았으므로 사용 전에 시편을 먼저 소성해 보세요."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "leadFree.note",
+    "lang": "zh-Hans",
+    "value": "适用于锥号 04（约 1040 °C 氧化烧成）的无铅锡乳浊白色熔块釉，以硼酸钙与钠硼熔块、石英及高岭土加 8% 氧化锡替代历史上的氧化铅熔剂。该配方为计算所得，尚未试烧；使用前请先烧制试片。"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "ja",
+    "value": "ンゴンゴ・ムバタへ輸入された歴史的なポルトガル錫釉ファイアンスは高鉛（TRL011/09ではPbO約39.9重量%）のケイ酸塩釉を用いており、調合して使う配合のない歴史資料としてのみ記録しています。生の酸化鉛は経口摂取や吸入で有毒であり、酸性の食品へ容易に溶出するため、食器には検証済みの無鉛錫白濁釉のみを使用してください。"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "ko",
+    "value": "응공고 음바타로 수입된 역사적 포르투갈 주석유 파이앙스는 고납(TRL011/09 기준 PbO 약 39.9 wt%) 규산염 유약을 사용했으며, 섞어 쓸 납 레시피 없이 엄격히 역사 자료로만 기록됩니다. 생 산화납은 섭취하거나 흡입하면 독성이 있고 산성 음식에 쉽게 용출되므로 식기에는 검증된 무연 주석 유백 유약만 사용하세요."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Kun Kongon kuningaskunnan ja Kongon altaan kotoperäinen keramiikka (kuten Group A-, Group II/Mbafu- ja Sumbi-perinteet) on avokuopissa poltettua lasittamatonta kiillotettua ja kaiverrettua savitavaraa, 1600-luvun keskeisessä Kongon kauppapaikassa Ngongo Mbatassa (Ala-Kongo, KDT) tehdyt arkeologiset kaivaukset paljastivat suuria määriä eurooppalaista lasitettua tuontikeramiikkaa, jota hallitsivat Lissabonista peräisin olevat portugalilaiset tinalla samentetut lyijysilikaattifajanssit ja majolikat (noin 1610–1700). Esitetty tässä vain historiana Lissabonin yksivärisen valkoisen tinalasitteen julkaistun µ-PIXE-koostumuksen (TRL011/09 Branco, Leal et al., 2018) sekä lasketun lyijyttömän fritti-tina-jäljitelmän avulla."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "summary",
+    "lang": "ja",
+    "value": "コンゴ王国やコンゴ盆地在来の土器（Group A、Group II/Mbafu、Sumbiなどの伝統）は、野焼きの穴窯で焼かれた無釉の磨き土器・沈線文土器である一方、17世紀のコンゴ王国の主要交易拠点ンゴンゴ・ムバタ（下コンゴ、コンゴ民主共和国）の発掘調査では、リスボン産の錫白濁鉛ケイ酸塩ファイアンスおよびマヨリカを中心とする輸入ヨーロッパ施釉陶器が大量に出土しました（およそ1610〜1700年ごろ）。ここでは歴史としてのみ、リスボン単色白錫釉の公表済みµ-PIXE組成（TRL011/09 Branco、Leal et al., 2018）と、計算による無鉛フリット錫釉の再現案を併せて紹介します。"
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "summary",
+    "lang": "ko",
+    "value": "콩고 왕국과 콩고 분지의 토착 토기(Group A, Group II/Mbafu, Sumbi 전통 등)는 열린 구덩이에서 구운 무유 마연·음각 토기인 반면, 17세기 콩고 왕국의 주요 교역 거점이었던 응공고 음바타(하콩고, DRC)의 고고학 발굴에서는 리스본산 포르투갈 주석 유백 납-규산염 파이앙스와 마욜리카가 주류를 이루는 수입 유럽 시유 도자기가 대량 출토되었습니다(약 1610–1700년). 여기서는 조제용 레시피가 아닌 역사 자료로서만, 리스본 단색 백색 주석 유약의 발표된 µ-PIXE 조성(TRL011/09 Branco, Leal et al., 2018)과 함께 계산으로 도출한 무연 프릿-주석 재현안을 소개합니다."
+  },
+  {
+    "slug": "oribe",
+    "field": "firing.note",
+    "lang": "ko",
+    "value": "이 레시피는 1250–1280 °C 환원 소성용으로 만들어졌습니다(미에현 도자기 시험장, 1976). 고전적인 오리베는 구리가 녹색을 내는 산화 소성으로, 1230–1280 °C에서 최고 온도에 적어도 한 시간 유지하며 굽습니다(도키시 도자기 시험장). 환원 소성에서는 구리가 대개 붉게 변하는데(신샤라고 부르는 유형), 이 레시피는 그것을 피하도록 만든 것입니다. 산화 소성 유형에는 레시피 설명에 있는 대로 장석과 나뭇재에 산화동 2–4%를 쓰세요."
+  },
+  {
+    "slug": "oribe",
+    "field": "recipe.note",
+    "lang": "fi",
+    "value": "Mien prefektuurin keramiikan testauskeskuksen (三重県窯業試験場) vuoden 1976 vuosikertomuksesta, s. 19; keskus koepoltti sen ja piti sitä hyvänä ja vakaana: Kamado-maasälpä (釜戸長石) luokka 1 65, Nezumi-kalkkikivi (鼠石灰石) 19, kaoliini 15, Fukushima-kvartsi (福島珪石) 1, sekä kuparioksidi 5 ja kalsinoitu talkki 5; talkki lisättiin, koska osa kuparista erottui pinnalle ja mustensi sen. Kertomus antaa Segerin kaavan 0,3 KNaO, 0,7 CaO, 0,5 Al2O3, 3,5 SiO2, mutta ei kerro, onko talkki 100 sisällä vai päällä. Neljä ensimmäistä ainetta 100 osaksi laskettuna antavat 0,29 KNaO, 0,70 CaO, 0,49 Al2O3, 3,41 SiO2, mikä täsmää; talkki luetaan siis lisäykseksi kuten kupari. Tässä oleva taulukko laskee talkin mukaan ja näyttää siksi 0,25 KNaO, 0,62 CaO, 0,13 MgO, 0,43 Al2O3, 3,15 SiO2. Kirjaston korvikkeet: liitu (whiting) kalkkikiven tilalla, korealainen kaoliini kaoliinin tilalla, kvartsi kvartsin tilalla, raaka talkki kalsinoidun talkin tilalla. Kirjaston Kamado-maasälpä on yhden Arita-toimittajan analyysi (apliitti, 76,5 % SiO2), ei välttämättä luokkaa 1. Klassinen hapettava tyyppi on maasälpä ja puutuhka 2–4 % kuparioksidilla (Asami, japanilainen kemian lehti); Tourojia lainaavan savenvalajan blogi antaa maasälpää 60, puutuhkaa 40 ja kuparioksidia 4, testattuna keilassa 6. Nämä ovat toissijaisia lähteitä, ja puutuhka vaihtelee."
+  },
+  {
+    "slug": "oribe",
+    "field": "recipe.note",
+    "lang": "ja",
+    "value": "三重県窯業試験場の1976年度年報（19ページ）から。同試験場が試験焼成を行い、「良好で安定」としています。釜戸長石1級65、鼠石灰石19、カオリン15、福島珪石1に、酸化銅5と仮焼タルク5を加えます。タルクを加えたのは、銅が表面に偏って黒っぽくなったためです。報告書はゼーゲル式を0.3 KNaO、0.7 CaO、0.5 Al2O3、3.5 SiO2としていますが、タルクが100の中なのか外なのかは書いていません。最初の4材料を100として計算すると0.29 KNaO、0.70 CaO、0.49 Al2O3、3.41 SiO2となり一致するので、タルクは銅と同じく外割と読んでいます。ここの表はタルクも数えるため、0.25 KNaO、0.62 CaO、0.13 MgO、0.43 Al2O3、3.15 SiO2と表示されます。ライブラリの代用品は、石灰石に炭酸カルシウム（whiting）、カオリンに韓国カオリン、珪石にシリカ、仮焼タルクに生のタルクです。ライブラリの釜戸長石は有田の一業者の分析（アプライト、SiO2 76.5%）で、1級とは限りません。古典的な酸化焼成のタイプは、長石と木灰に酸化銅2–4%です（浅見、日本の化学誌）。Touroji を引用する陶芸家のブログは、長石60、木灰40、酸化銅4で、オルトンコーン 6 で試したとしています。これらは二次資料で、木灰はばらつきがあります。"
+  },
+  {
+    "slug": "oribe",
+    "field": "recipe.note",
+    "lang": "ko",
+    "value": "미에현 도자기 시험장의 1976년도 연보 19쪽에서 가져왔으며, 시험장이 시험 소성하여 “양호하고 안정적”이라고 했습니다. 가마도 장석 1급 65, 네즈미 석회석 19, 카올린 15, 후쿠시마 규석 1에 산화동 5와 하소 활석 5를 더합니다. 탈크는 구리가 표면에 몰려 거뭇해졌기 때문에 더했습니다. 보고서는 제게르식을 0.3 KNaO, 0.7 CaO, 0.5 Al2O3, 3.5 SiO2로 제시하지만, 탈크가 100 안에 있는지 밖에 있는지는 밝히지 않습니다. 처음 네 재료를 100으로 계산하면 0.29 KNaO, 0.70 CaO, 0.49 Al2O3, 3.41 SiO2로 일치하므로, 탈크는 구리처럼 바깥에 더한 것으로 읽었습니다. 여기의 표는 탈크도 세기 때문에 0.25 KNaO, 0.62 CaO, 0.13 MgO, 0.43 Al2O3, 3.15 SiO2로 나옵니다. 라이브러리의 대체 재료는 석회석 대신 석회석 분말(탄산칼슘), 카올린 대신 한국 카올린, 규석 대신 실리카, 하소 활석 대신 생 활석입니다. 라이브러리의 가마도 장석은 아리타의 한 공급업체 분석(애플라이트, SiO2 76.5%)이며 반드시 1급은 아닙니다. 고전적인 산화 소성 유형은 장석과 나뭇재에 산화동 2–4%입니다(아사미, 일본 화학 학술지). Touroji를 인용한 한 도예가의 블로그는 장석 60, 나뭇재 40, 산화동 4를 제시하며 콘 6에서 시험했다고 합니다. 이들은 2차 자료이며 나뭇재는 제각각입니다."
+  },
+  {
+    "slug": "oribe",
+    "field": "recipe.note",
+    "lang": "zh-Hans",
+    "value": "出自三重县陶瓷试验场1976 年度年报第 19 页，该场试烧后认为“良好而稳定”：釜户长石一级 65、鼠石灰石19、高岭土 15、福岛硅石1，另加氧化铜 5 和煅烧滑石 5；加滑石是因为部分铜在表面偏析，使表面发黑。报告给出的塞格式为 0.3 KNaO、0.7 CaO、0.5 Al2O3、3.5 SiO2，但没有说滑石是在 100 之内还是另加。前四种原料按 100 计算得 0.29 KNaO、0.70 CaO、0.49 Al2O3、3.41 SiO2，与之相符，所以滑石和铜一样按另加理解。这里的表把滑石算在内，所以显示 0.25 KNaO、0.62 CaO、0.13 MgO、0.43 Al2O3、3.15 SiO2。库中的替代品：用方解石粉（whiting）代石灰石，用韩国高岭土代高岭土，用石英（silica）代福岛硅石，用生滑石代煅烧滑石。库中的釜户长石是有田一家供应商的分析（细晶岩，SiO2 76.5%），不一定是一级。经典氧化烧成的类型是长石和木灰加 2–4% 氧化铜（浅见，日本化学期刊）；一篇引用 Touroji 的陶艺家博客给出长石 60、木灰 40、氧化铜 4，并在 6 号测温锥下试过。这些都是二手资料，而且木灰各不相同。"
+  },
+  {
+    "slug": "oribe",
+    "field": "recipe.note",
+    "lang": "zh-Hant",
+    "value": "出自三重縣陶瓷試驗場（三重縣窯業試驗場）1976 年度年報第 19 頁，該場試燒後認為「良好而穩定」：釜戶長石（釜戶長石）一級 65、鼠石灰石（鼠石灰石）19、高嶺土 15、福島矽石（福島矽石）1，另加氧化銅 5 和鍛燒滑石 5；加滑石是因為部分銅在表面偏析，使表面發黑。報告給出的塞格式為 0.3 KNaO、0.7 CaO、0.5 Al2O3、3.5 SiO2，但沒有說滑石是在 100 之內還是另加。前四種原料按 100 計算得 0.29 KNaO、0.70 CaO、0.49 Al2O3、3.41 SiO2，與之相符，所以滑石和銅一樣按另加理解。這裡的表把滑石算在內，所以顯示 0.25 KNaO、0.62 CaO、0.13 MgO、0.43 Al2O3、3.15 SiO2。資料庫中的替代品：用方解石粉（whiting）代石灰石，用韓國高嶺土代高嶺土，用石英（silica）代福島矽石，用生滑石代鍛燒滑石。資料庫中的釜戶長石是有田一家供應商的分析（細晶岩，SiO2 76.5%），不一定是一級。經典氧化燒成的類型是長石和木灰加 2–4% 氧化銅（淺見，日本化學期刊）；一篇引用 Touroji 的陶藝家部落格給出長石 60、木灰 40、氧化銅 4，並在 6 號測溫錐下試過。這些都是二手資料，而且木灰各不相同。"
+  },
+  {
+    "slug": "oribe",
+    "field": "safety",
+    "lang": "ko",
+    "value": "구리는 잘 흐르거나 덜 소성된 유약에서 더 많이 용출됩니다. 음식이나 음료용 기물은 모두 용출시험을 하거나, 그것들이 닿는 면에는 오리베를 입히지 마세요. 산화동과 다른 건조 재료는 들이마시면 해롭습니다. 젖은 상태로 섞고, 장갑과 방진마스크를 쓰세요. 환원 소성은 일산화탄소를 내므로 가마를 충분히 환기하세요. 재를 쓰는 버전을 시도한다면, 젖은 나뭇재는 부식성이 있습니다."
+  },
+  {
+    "slug": "oribe",
+    "field": "summary",
+    "lang": "ko",
+    "value": "미노의 오리베 도자기는 1596년경부터 1644년까지, 주로 도키의 모토야시키 가마에서 만들어졌으며, 철화 위에 입힌 투명 유약 옆에 바르는 윤기 있는 구리 녹색 유약으로 알려져 있습니다(아오오리베). 기후현립박물관(2011)은 17세기 초 가라쓰에서 들어온 여러 칸의 오름가마(노보리가마)에서 구웠다고 말합니다. 프리어 미술관은 1607–1615년의 모토야시키 접시를 “구리로 물든 녹색 재 유약”이 있는 것으로 설명합니다. 그 시대의 레시피는 남아 있지 않습니다. 고전적인 오리베는 구리가 녹색을 내는 산화 소성으로 굽습니다. 여기의 레시피는 현대의 것으로, 구리가 대개 붉게 변하는 환원 소성용으로 1976년 미에현 도자기 시험장이 개발했습니다."
+  },
+  {
+    "slug": "oribe",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "美浓织部烧大约制作于 1596 至 1644 年，主要在土岐的元屋敷窑，以有光泽的铜绿釉著称，这种釉施在铁绘上的透明釉旁边（青织部，Ao-Oribe）。岐阜县博物馆（2011）说，它在 17 世纪初从唐津传来的多室登窑（noborigama）中烧成。弗利尔美术馆描述一件 1607–1615 年的元屋敷盘，带有“铜染绿色灰釉”。当时的配方没有留存下来。经典的织部在氧化烧成中烧制，铜在其中呈绿色。这里的配方是现代的，由三重县陶瓷试验场于 1976 年为还原烧成研制，铜在还原烧成中通常变红。"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "firing.note",
+    "lang": "ja",
+    "value": "還元または中性／酸化窯でオルトンコーン 9〜10（約1260〜1300 °C）まで焼成します。ピナトゥボ山火山灰に含まれる5.6 wt%の酸化鉄により、還元ではオリーブグリーンから濃褐色／天目調の色調に、酸化では温かみのある鉄琥珀色から蜂蜜褐色になります。"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "firing.note",
+    "lang": "ko",
+    "value": "환원 또는 중성·산화 가마에서 콘 9–10(약 1260–1300 °C)으로 소성합니다. 피나투보산 화산재에 포함된 5.6 wt%의 산화철은 환원 소성에서 올리브 그린에서 짙은 갈색·천목 색조를 내고, 산화 소성에서는 따뜻한 철 호박색에서 꿀빛 갈색을 냅니다."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "fi",
+    "value": "Yhden raaka-aineen vulkaanisen tuhkan kivitavaralasite, jossa käytetään 100 osaa seulottua/kuulamyllyssä jauhettua Mount Pinatubo Volcanic Ash (Lahar) -tuhkaa Digitalfiren Mount Pinatubo Ash- ja Volcanic Ash -viitteiden mukaisesti. Koska puhdas luonnollinen vulkaaninen tuhka on lähellä luontaista korkean polton SiO2/Al2O3-tasapainoa, se sulaa yksinään keilassa 9–10, vaikka savisuspensio on heikko, joten pajatyössä lisätään usein 10–15 % kaoliinia tai bentoniittia. Polta koepalat valumavadin päällä ennen täysiä uunikuormia."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "ja",
+    "value": "Digitalfireの「Mount Pinatubo Ash」および「Volcanic Ash」資料に記載された、篩掛け・ボールミル粉砕したMount Pinatubo Volcanic Ash (Lahar)を100部用いる単一原料の火山灰炻器釉です。純粋な天然火山灰は高火度向けの自然なSiO2/Al2O3バランスに近いためコーン9–10で単独溶融するが、粘土の懸濁性が低いため工房での実務ではカオリンやベントナイトを10–15%加えることが多いです。本焼きで窯詰めする前に受け皿の上でテストピースを焼成してください。"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "ko",
+    "value": "Digitalfire의 Mount Pinatubo Ash 및 Volcanic Ash 자료에 기록된 대로 체질 및 볼밀 분쇄한 Mount Pinatubo Volcanic Ash (Lahar) 100부를 사용하는 단일 원료 화산재 석기 유약입니다. 순수한 천연 화산재는 고화도에 적합한 자연적인 SiO2/Al2O3 균형에 가까워 콘 9–10에서 단독으로 녹지만, 점토 현탁성이 낮아 작업실에서는 대개 카올린이나 벤토나이트를 10–15% 첨가합니다. 가마 전체를 소성하기 전에 받침 접시 위에 시편을 올려 시험 소성하세요."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "recipe.note",
+    "lang": "zh-Hans",
+    "value": "单一原料火山灰炻器釉，使用 100 份过筛／球磨的 Mount Pinatubo Volcanic Ash (Lahar)，收录于 Digitalfire 的 Mount Pinatubo Ash 与 Volcanic Ash 参考资料中。由于纯天然火山灰接近天然高温 SiO2/Al2O3 平衡，在锥号 9–10 可单独熔融，但黏土悬浮性较低，因此在工作室实践中常加入 10–15% 高岭土或膨润土。整窑烧成前请先在承釉碟上烧制试片。"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Lyijytön korkean polton vulkaanisen tuhkan lasite. Seulottu ja jauhettu Mount Pinatubon vulkaaninen tuhka sisältää hienoa alveolijakeista kiteistä ja lasimaista piidioksidipölyä; käytä hiukkassuodattimella varustettua hengityksensuojainta, suojalaseja ja suojakäsineitä seulottaessa tai sekoitettaessa raakoja tuhkalietteitä."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "ja",
+    "value": "無鉛の高火度火山灰釉です。篩掛けおよび粉砕したピナトゥボ山火山灰には吸入性の微細な結晶質およびガラス質シリカ粉じんが含まれるため、生の灰スラリーを篩に掛けたり撹拌したりする際は防じんマスク、保護眼鏡、手袋を着用してください。"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "ko",
+    "value": "무연 고화도 화산재 유약입니다. 체질하고 분쇄한 피나투보산 화산재에는 호흡성 미세 결정형 및 유리질 실리카 분진이 들어 있으므로, 생 화산재 슬러리를 체질하거나 혼합할 때에는 방진마스크, 보안경, 장갑을 착용하세요."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "无铅高温火山灰釉。过筛并研磨后的皮纳图博火山灰含有呼吸性的微细结晶型与玻璃态二氧化硅粉尘；筛分或搅拌生灰浆料时请佩戴防颗粒物呼吸器、护目镜和手套。"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "無鉛高溫火山灰釉。過篩及研磨後的皮納圖博火山灰含有可呼吸性的微細結晶型與玻璃態二氧化矽粉塵；過篩或攪拌生灰釉漿時，請配戴防微粒呼吸防護具、護目鏡與手套。"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Kun filippiiniläinen perinteinen kyläkeramiikka (palayok-savitavara ja Ilocosin burnay-ruukut) on pääosin lasittamatonta tai suola-/tuhkahuurteista vuosisatojen ajan tuodun kaakkoisaasialaisen ja kiinalaisen kauppakeramiikan rinnalla, nykyiset filippiiniläiset studiokeramiikot kehittivät korkean polton kivitavaralasitteita suoraan vuoden 1991 Mount Pinatubon dasiittisesta vulkaanisesta tuhkasta ja laharista. Sisältäen noin 61,9 paino-% piidioksidia, 16,1 paino-% alumiinioksidia, luonnollisia alkali- ja maa-alkalisulattajia sekä 5,6 paino-% rautaoksidia, 100 % pesty tai seulottu Pinatubon tuhka sulaa lähellä keilaa 10 rautameripihkan-, oliivinruskeaksi tai tenmoku-kivitavaralasitteeksi."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "ja",
+    "value": "フィリピンの伝統的な村落の土器（パラヨック土器やイロコスのブルナイ壺）が、数世紀にわたる東南アジアや中国の輸入交易陶磁器と並びながら主に無釉または塩釉・自然灰釉であったのに対し、現代のフィリピンのスタジオ陶芸家たちは1991年のピナトゥボ山デイサイト質火山灰およびラハール（火山泥流堆積物）から直接つくる高火度炻器釉を切り拓きました。シリカ約61.9 wt%、アルミナ16.1 wt%、天然のアルカリおよびアルカリ土類媒溶剤、酸化鉄5.6 wt%を含み、水洗または篩掛けしたピナトゥボ火山灰100%はオルトンコーン 10 付近で溶融し、鉄琥珀色、オリーブブラウン、または天目調の炻器釉となります。"
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "ko",
+    "value": "필리핀의 전통 마을 도기(팔라욕 토기와 일로코스 부르나이 항아리)가 수 세기 동안 수입된 동남아시아 및 중국 교역 도자기와 함께 주로 무유이거나 소금·재가 자연스레 묻은 형태였던 반면, 현대 필리핀 스튜디오 도예가들은 1991년 피나투보산 데사이트질 화산재와 라하르로 직접 만든 고화도 석기 유약을 개척했습니다. 대략 실리카 61.9 wt%, 알루미나 16.1 wt%, 천연 알칼리·알칼리 토류 융제, 산화철 5.6 wt%를 함유해, 수세하거나 체질한 100% 피나투보 화산재는 콘 10 부근에서 녹아 철 호박색, 올리브 브라운 또는 천목 석기 유약이 됩니다."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "尽管菲律宾传统的乡村陶器（帕拉约克陶器与伊洛戈斯布奈陶罐）在数百年进口东南亚及中国贸易陶瓷之外多为无釉或带轻微盐渍与落灰，当代菲律宾工作室陶艺家开创了直接采用 1991 年皮纳图博山英安质火山灰和火山泥流制成的高温炻器釉。其约含 61.9 wt% 二氧化硅、16.1 wt% 氧化铝、天然碱与碱土熔剂以及 5.6 wt% 氧化铁，100% 水洗或过筛的皮纳图博火山灰在锥号 10 附近熔融为铁琥珀色、橄榄褐色或天目炻器釉。"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "analysis.note",
+    "lang": "fi",
+    "value": "Mattapintaisen posliinikivitavaralasitteen VMG 205 (40 % mattafrittiä sekä maasälpää, wollastoniittia, alumiinioksidia ja kaoliinia) XRF-oksidikoostumus (paino-%), uudelleennormalisoituna kalsinoidulle (polttohäviöttömälle) pohjalle lähteestä Oliveira & Labrincha (2018), taulukko 1 (raaka-XRF ilmoitti 8,6 paino-% polttohäviön). Brasilialaiset laattatutkimukset nostavat esiin myös kotimaisen Minas Geraisin litiumpegmatiitin mattalaattojen koostumuksissa (Coelho et al., 2016)."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "analysis.note",
+    "lang": "ja",
+    "value": "Oliveira & Labrincha（2018）表1に基づく、マット磁器質せっ器釉VMG 205（マットフリット40%に長石、ウォラストナイト、アルミナ、カオリンを配合）の蛍光X線（XRF）酸化物組成（wt%、強熱減量8.6 wt%を除いた焼成ベースで再正規化）。ブラジルのタイル研究では、マットタイル調合におけるミナスジェライス州産リチウムペグマタイトの活用も注目されています（Coelho et al., 2016）。"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "analysis.note",
+    "lang": "ko",
+    "value": "Oliveira & Labrincha(2018) 표 1에서 강열감량(LOI, 원 XRF 측정치 8.6 wt%)을 제외한 소성 기준(calcined basis)으로 재정규화한 매트 자기질 석기 유약 VMG 205(매트 프릿 40%와 장석, 규회석, 알루미나, 카올린 배합)의 XRF 산화물 조성(wt%). 브라질 타일 연구들은 매트 타일 배합에서 미나스제라이스산 국내 리튬 페그마타이트의 활용도 주목하고 있습니다(Coelho et al., 2016)."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "analysis.note",
+    "lang": "zh-Hant",
+    "value": "霧面瓷質炻器釉 VMG 205（40% 霧面熔塊加長石、矽灰石、氧化鋁與高嶺土）之 XRF 氧化物組成（wt%），依據 Oliveira & Labrincha（2018）表 1 按鍛燒（不含燒失量）基準重新歸一化（原始 XRF 報告燒失量為 8.6 wt%）。巴西磁磚研究亦強調在霧面磁磚配方中使用當地米納斯吉拉斯州鋰偉晶岩（Coelho et al., 2016）。"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "firing.note",
+    "lang": "ja",
+    "value": "1180–1220 °Cの酸化雰囲気での急速工業用ローラーハース窯焼成（Oliveira & Labrincha, 2018では60–70分サイクル）。酸化焼成のブラジル産コーン5–6せっ器素地にも適合します。"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "firing.note",
+    "lang": "ko",
+    "value": "1180–1220 °C 산화 분위기에서의 고속 산업용 롤러 가마 소성(Oliveira & Labrincha, 2018에서는 60–70분 주기). 산화 소성용 브라질 콘 5–6 석기 소지와도 호환됩니다."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Nykyaikaiset brasilialaiset porcelanato-lasitteet, kuten VMG 205, ovat täysin lyijyttömiä ja kadmiumittomia, luokiteltu ISO 10545-13 luokkaan GLA–GHA happojen ja emästen kestävyyden osalta. Siirtomaa-ajan luso-brasilialaisten rakennusten perinne-azulejot sisälsivät lyijy-tinalasitteita ja ovat koristeellisia arkkitehtuurituotteita. Käytä pölysuojausta punnittaessa raakaa maasälpää, wollastoniittia, kaoliinia ja sinkkioksidia."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "ja",
+    "value": "VMG 205のような現代ブラジルのポルセラナート釉は完全に無鉛かつカドミウムフリーであり、耐酸性および耐アルカリ性でISO 10545-13のGLA–GHA等級を満たしています。ルゾ＝ブラジル建築の植民地時代の遺産アズレージョには鉛錫釉が含まれていたが、それらは装飾的な建築陶板です。生の長石、ウォラストナイト、カオリン、酸化亜鉛を計量する際は防じんマスクなどの保護具を着用してください。"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "ko",
+    "value": "VMG 205와 같은 현대 브라질 포르셀라나토 유약은 납과 카드뮴이 전혀 들어 있지 않으며, 내산성 및 내알칼리성 기준 ISO 10545-13 GLA–GHA 등급을 충족합니다. 루소-브라질 건축물의 식민지 유산 아줄레주에는 납-주석 유약이 포함되었으며 장식용 건축 도판입니다. 생 장석, 규회석(월라스토나이트), 카올린, 산화아연을 계량할 때는 방진마스크 등 호흡용 보호구를 착용하세요."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "諸如 VMG 205 等現代巴西瓷質磚釉藥完全不含鉛與鎘，耐酸鹼性能達 ISO 10545-13 的 GLA–GHA 等級。葡巴建築中的殖民時期遺產阿祖萊茹彩磚含有鉛錫釉，屬裝飾性建築製品。秤量生料長石、矽灰石、高嶺土與氧化鋅時，請配戴呼吸防護具。"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "summary",
+    "lang": "ja",
+    "value": "急速単焼成の研磨磁器質せっ器タイル（grês porcelanato、Oliveira & Labrincha 2018におけるVMG 205）向けに調合された、無鉛・ジルコニアフリーの高カルシウム・アルミナ・亜鉛サテンマット釉です。化粧土とインクジェット加飾の上に薄く施釉され、ジルコンによる乳濁なしに1180–1220 °Cで溶融して、ラパト（半研磨）仕上げに適した耐汚染性・耐酸性の釉面を形成します。ブラジルの歴史的建築陶器が輸入されたポルトガル製錫釉アズレージョ（サン・ルイス・ド・マラニャンなど）を中心としていたのに対し、現代のブラジルは世界有数の施釉磁器質タイル生産国です。"
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "summary",
+    "lang": "ko",
+    "value": "고속 단소성 연마 자기질 석기 타일(grês porcelanato, Oliveira & Labrincha 2018의 VMG 205)을 위해 배합된 무연·무지르코니아 고칼슘 알루미나-아연 새틴 매트 유약입니다. 화장토와 잉크젯 장식 위에 얇게 시유하면 지르콘 유백제 없이도 1180–1220 °C에서 녹아 내오염성과 내산성을 갖춘 라파토(lapato) 연마용 유약층을 이룹니다. 브라질의 역사적 건축 도자기가 상루이스 두 마라냥 등지에서 볼 수 있는 수입 포르투갈 주석유 아줄레주를 중심으로 발전했던 반면, 현대 브라질은 세계 최대 규모의 시유 자기질 타일 생산국 중 하나입니다."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "firing.note",
+    "lang": "ko",
+    "value": "역사적인 시사차날라이 가마에서는 사완칼록 청자를 약 1200–1280 °C의 환원 분위기에서 소성했으며, Dechboon 등(2025)은 CG25-20 배합식을 1250 °C 환원에서 소성했습니다."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "recipe.note",
+    "lang": "ko",
+    "value": "Dechboon 등(2025)의 CG25-20 배합식에서 변형: 롱안 나뭇재 50 wt%, 람팡 카올린 30 wt%, 람팡 카올린 폐기물 20 wt%, 철 발색제로 산캄팽 적토 1 wt%(1250 °C, 환원). 두 원료의 공개 XRF 분석표가 마련될 때까지 지역 나뭇재와 적토를 대신하여 카올린 50 wt% 몫에 Lampang Kaolin을, 그리고 라이브러리의 나뭇재(평균치)와 적색 산화철 1%를 사용했습니다. 계산된 배합이며 아직 시험 소성하지 않았으므로 사용 전에 시편을 소성하세요."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "fi",
+    "value": "Perinteinen Sawankhalok-seladoni on lyijytön, korkeapolttoinen kalsiumsilikaatti-puuntuhkalasite. Kuiva puuntuhka on syövyttävää ja savet sisältävät kiteistä piidioksidia; käytä käsineitä, silmiensuojaimia ja hengityksensuojainta kuivia raaka-aineita punnittaessa ja sekoita märkänä."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "ja",
+    "value": "伝統的なサワンカローク青磁は無鉛・高火度のカルシウムシリケート系木灰釉です。乾燥した木灰は腐食性があり、粘土には結晶性シリカが含まれます。乾燥原料を計量する際は手袋・保護眼鏡・防じんマスクを着用し、湿式で混合してください。"
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "ko",
+    "value": "전통 사완칼록 청자는 무연 고화도 칼슘-규산염 나뭇재 유약입니다. 건조한 나뭇재는 부식성이 있으며 점토에는 결정질 실리카가 포함되어 있으므로, 건조 원료를 계량할 때는 장갑, 보안경, 방진마스크를 착용하고 습식으로 혼합하세요."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "传统宋加洛青瓷是无铅、高温烧成的硅酸钙草木灰釉。干燥木灰具有腐蚀性，黏土含有结晶型二氧化硅；称量干料时请佩戴手套、护目镜和防颗粒物呼吸器，并湿法混合。"
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "傳統宋加洛青瓷為無鉛、高溫燒成的矽酸鈣草木灰釉。乾燥木灰具腐蝕性，黏土亦含結晶二氧化矽；秤量乾料時請配戴手套、護目鏡與呼吸防護具，並採濕式混合。"
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "summary",
+    "lang": "ja",
+    "value": "タイのサワンカローク（シーサッチャナーライ）炻器に見られる高火度焼成の青磁釉で、釉溜まりが海緑色からオリーブグリーンを帯びます。伝統的には地元の木灰と鉄分を含む地域の粘土から調合され、丘陵斜面の横焔式窯で還元焼成されました。この調合は Chiang Mai Journal of Science（2025年）に発表された現代タイの木灰青磁調合 CG25-20 に準拠し、ランパーン・カオリンと木灰に鉄1%を加えています。"
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "summary",
+    "lang": "ko",
+    "value": "태국 사완칼록(시사차날라이) 석기에 사용된 고화도 소성의 청자 유약으로, 유약이 고인 부분에서 바다빛 녹색에서 올리브 그린을 띱니다. 전통적으로 지역의 나뭇재와 철분을 함유한 지역 점토로 배합하여 언덕 경사의 횡염식 가마에서 환원 소성했습니다. 이 레시피는 Chiang Mai Journal of Science(2025)에 발표된 현대 태국 나뭇재 청자 배합식 CG25-20을 따라 람팡 카올린과 나뭇재에 철분 1%를 첨가합니다."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "泰国宋加洛（西萨差那莱）炻器的高温青瓷釉，积釉处呈海绿至橄榄绿色，传统上由当地草木灰与含铁区域黏土配制，并在横焰坡窑中还原烧成。本配方遵循发表于《Chiang Mai Journal of Science》（2025年）的当代泰国木灰青瓷配方 CG25-20，采用南邦高岭土与草木灰，并添加1%铁。"
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "ja",
+    "value": "無鉛釉です。長石、石英シリカ、カオリンには吸入性の結晶質シリカが含まれます。湿式で混合し、乾燥粉末を計量する際は密着性の高い防じんマスクを着用してください。"
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "ko",
+    "value": "무연 유약입니다. 장석, 석영 실리카, 카올린에는 호흡성 결정질 실리카가 포함되어 있으므로 습식으로 혼합하고, 건조 분말을 계량할 때는 밀착형 방진마스크를 착용하세요."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "无铅釉。长石、石英二氧化硅和高岭土含有呼吸性结晶型二氧化硅；请湿法混合，并在称量干粉时佩戴贴合良好的防颗粒物呼吸器。"
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "zh-Hant",
+    "value": "無鉛釉。長石、石英二氧化矽與高嶺土含有可呼吸性結晶型二氧化矽；請採濕式混合，並在秤量乾粉時配戴密合度良好的防微粒呼吸防護具。"
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "ja",
+    "value": "化学者ヘルマン・アウグスト・ゼーゲルがベルリンの王立磁器製作所（KPM）で調合した古典的なドイツ硬質磁器釉（0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2）。カリ長石、白亜、カオリン、石英を調和させ、ゼーゲル式（統一分子式）およびヨーロッパのゼーゲルコーン 9–10 磁器の基礎的な基準釉となりました。"
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "summary",
+    "lang": "ko",
+    "value": "화학자 헤르만 아우구스트 제게르가 베를린 왕립 자기 제작소에서 배합한 고전적인 독일 경질자기 유약입니다(0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). 칼리 장석, 백악(석회석), 카올린, 석영의 균형을 맞추어 제게르식(UMF)과 유럽 콘 9–10 자기의 기초 기준 유약이 되었습니다."
+  },
+  {
+    "slug": "shino",
+    "field": "firing.note",
+    "lang": "ja",
+    "value": "半地下式の薪窯で長い時間焼成し、ゆっくり冷ますことで、釉薬の緋色が現れます。現代の資料はこの焼成を還元焼成としています。読んだ資料には焼成温度の記録がないため、ご自分の炻器の温度でテストピースを焼いてください。"
+  },
+  {
+    "slug": "shino",
+    "field": "firing.note",
+    "lang": "ko",
+    "value": "반지하식 장작 가마에서 오랫동안 소성하고 천천히 식히면 유약의 붉은 기가 드러납니다. 현대 자료는 이 소성을 환원 소성으로 설명합니다. 읽은 자료에는 소성 온도가 기록되어 있지 않으므로, 자신의 석기 온도에서 시편을 소성하세요."
+  },
+  {
+    "slug": "shino",
+    "field": "firing.note",
+    "lang": "zh-Hans",
+    "value": "在半地下式柴窑中长时间烧成并缓慢冷却，会带出釉的绯红晕色（绯色）；现代资料把这种烧成描述为还原烧成。所读资料中没有记载烧成温度，所以请在您自己的炻器温度下烧试片。"
+  },
+  {
+    "slug": "shino",
+    "field": "firing.note",
+    "lang": "zh-Hant",
+    "value": "在半地下式柴窯中長時間燒成並緩慢冷卻，會帶出釉的緋紅暈色（緋色）；現代資料把這種燒成描述為還原燒成。所讀資料中沒有記載燒成溫度，所以請在您自己的炻器溫度下燒試片。"
+  },
+  {
+    "slug": "shino",
+    "field": "recipe.note",
+    "lang": "ko",
+    "value": "국립공예관과 닛포니카 백과사전이 시노 유약을 설명하는 대로 장석만입니다. 도공들은 물레방아로 찧은 그 지역 장석을 썼습니다. 아라카와 도요조는 자기 가마 근처의 장석을, 가토 도쿠로는 가마도 장석을 썼습니다. 장석이 단단하게 가라앉지 않도록 고령토를 약 10% 넣은 판은 읽은 어느 자료에도 없어서 넣지 않았습니다."
+  },
+  {
+    "slug": "shino",
+    "field": "recipe.note",
+    "lang": "zh-Hans",
+    "value": "单用长石（日语称“长石单味”），这是日本国立工艺馆和《日本大百科全书》（Nipponica）对志野釉的描述。陶工使用水碓捣碎的当地长石：荒川丰藏用他窑附近的长石，加藤唐九郎用釜户长石。一种加约 10% 高岭土、防止长石沉淀板结的版本，在所读的任何资料中都没有，所以没有收入。"
+  },
+  {
+    "slug": "shino",
+    "field": "recipe.note",
+    "lang": "zh-Hant",
+    "value": "只用長石（長石單味），這是日本國立工藝館和《日本大百科全書》（Nipponica）對志野釉的描述。陶工使用水碓搗碎的當地長石：荒川豐藏用他窯附近的長石，加藤唐九郎用釜戶長石。一種加約 10% 高嶺土、防止長石沉澱板結的版本，在所讀的任何資料中都沒有，所以沒有收入。"
+  },
+  {
+    "slug": "shino",
+    "field": "safety",
+    "lang": "ko",
+    "value": "장석에는 유리 실리카가 들어 있고, 가마도 장석은 석영이 풍부합니다. 젖은 상태로 섞고, 마른 가루에는 방진마스크를 쓰세요. 현대의 카본 트랩 시노 유약 중에는 소다회, 리튬 또는 바륨 원료를 더하는 것이 있습니다. 소다회는 부식성이 있고, 바륨이나 리튬이 든 유약은 음식이나 음료에 닿기 전에 용출시험이 필요합니다. 여기의 장석만으로 된 유약에는 이 중 어느 것도 들어 있지 않습니다."
+  },
+  {
+    "slug": "shino",
+    "field": "safety",
+    "lang": "zh-Hans",
+    "value": "长石含游离二氧化硅，釜户长石富含石英：要湿法调配，处理干粉时戴防颗粒物呼吸器。一些现代的捕碳（carbon-trap）志野釉会加入纯碱、锂或钡原料。纯碱有腐蚀性，含钡或锂的釉在接触食物或饮料之前需要做溶出试验。这里只用长石的釉不含其中任何一种。"
+  },
+  {
+    "slug": "shino",
+    "field": "summary",
+    "lang": "ko",
+    "value": "장석만으로 된 두껍고 흰 유약으로, 미노의 흰 토착 점토인 모구사 위에 입힙니다. 장석은 물레방아로 움직이는 디딜방아로 찧었고, 그릇은 반지하식 장작 가마에서 쪼갠 소나무로 소성했습니다. 일본 자료는 장석만으로 된 첫 흰 유약을 모모야마 시대 초기인 1580년대–1590년대로 봅니다. 그 시대의 레시피는 남아 있지 않으며, 여기의 레시피는 일본 자료가 설명하는 대로 장석만입니다."
+  },
+  {
+    "slug": "shino",
+    "field": "summary",
+    "lang": "zh-Hans",
+    "value": "一种单用长石的厚白釉（日语称“长石单味”），施于美浓当地的白色黏土百草土之上。长石用水力驱动的捣臼捣碎，器物在半地下式柴窑中用劈开的松木烧成。日本资料把第一种只用长石的白釉定在桃山时代初期，即 1580 年代–1590 年代。当时的配方没有留存下来；这里的配方按日本资料的描述，只用长石。"
+  },
+  {
+    "slug": "shino",
+    "field": "summary",
+    "lang": "zh-Hant",
+    "value": "一種只用長石的厚白釉（長石單味），施於美濃當地的白色黏土百草土之上。長石用水力驅動的搗臼搗碎，器物在半地下式柴窯中用劈開的松木燒成。日本資料把第一種只用長石的白釉定在桃山時代初期，即 1580 年代–1590 年代。當時的配方沒有留存下來；這裡的配方按日本資料的描述，只用長石。"
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "fi",
+    "value": "Laskettu, ei vielä koepoltettu. Lyijytön peittävä valkoinen majolikatyyppinen lasite, joka on johdettu Pueblan historiallisesta valkoisen lasitteen analyysista siirtämällä lyijyn osuus sulattajista natriumille, kalkille ja boorille keiloille 04–02 (noin 1060 °C) hapettavassa poltossa, samennettuna 3,5 % tinaoksidilla. Polta koepalat ja tarkista säröily sekä soveltuvuus elintarvikekäyttöön ennen käyttöä."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "ja",
+    "value": "計算値であり未試焼です。歴史的なプエブラ白釉の分析値から、鉛の媒溶分を酸化焼成のコーン 04–02（約 1060 °C）向けにナトリウム、カルシウム、ホウ素へ置き換え、酸化錫 3.5% で乳濁させた無鉛の不透明白色マヨリカ風釉薬です。使用前にテストピースを焼成し、貫入の有無と食品安全性を確認してください。"
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "zh-Hans",
+    "value": "此为计算配方，尚未试烧。基于历史上普埃布拉白釉的分析结果衍生出的无铅不透明白色马约利卡风格釉，将铅的熔剂份额交由钠、钙与硼承担，适用于氧化气氛 04–02 号测温锥（约 1060 °C），并以 3.5% 氧化锡乳浊。使用前请烧制试片并验证是否出现釉裂及食品安全。"
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "leadFree.note",
+    "lang": "zh-Hant",
+    "value": "此為計算配方，尚未試燒。由歷史普埃布拉白釉分析衍生的無鉛不透明白色馬約利卡風格釉，將鉛的助熔份額交由鈉、鈣與硼承擔，適用於氧化氣氛 04–02 號測溫錐（約 1060 °C），並以 3.5% 氧化錫乳濁。使用前請燒製試片並確認是否會開片（釉裂）及食品安全。"
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "ja",
+    "value": "歴史的なタラベラ・ポブラナ釉は酸化鉛に依存しています（引用したプエブラ白釉分析値では PbO 26.0%）。Glazecalc はこの分析値を歴史資料としてのみ示しており、鉛原料や調合可能な鉛釉の調合は提供していません。鉛化合物は取り扱い、吸入、焼成のいずれにおいても有毒であり、鉛釉は食品や飲料に溶出するおそれがあります。"
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "summary",
+    "lang": "fi",
+    "value": "Talavera de Pueblan peittävä maidonvalkea tina-lyijymajolikalasite, joka kehittyi Uudessa-Espanjassa espanjalaisista Talavera de la Reinan ja Sevillan perinteistä. Kalkkipitoisen fajanssimassan päälle levitettynä ja kobolttisinisellä sekä mineraalipigmenteillä maalattuna se perustuu dispergoituneiden kassiteriittikiteiden (SnO2) samentamaan lyijy-alkalisilikaattilasiin. Esitetään vain historiana lasketun lyijyttömän version rinnalla."
+  }
+]
