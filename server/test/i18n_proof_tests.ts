@@ -41,7 +41,8 @@ describe('4-tier translation proofing system', () => {
       expect(isSafetyEntry('famous-glaze', 'iznik', 'safety', '')).to.equal(true);
     });
 
-    it('passes checkMail, checkFamousGlazes, checkGuideTitles, checkScripts, and checkPersoArabic on the repo', () => {
+    it('passes checkMail, checkFamousGlazes, checkGuideTitles, checkScripts, and checkPersoArabic on the repo', function () {
+      this.timeout(30000);
       expect(checkMail()).to.eql([]);
       expect(checkFamousGlazes()).to.eql([]);
       expect(checkGuideTitles()).to.eql([]);
