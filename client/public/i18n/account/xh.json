@@ -461,14 +461,14 @@
     "lead": {
       "legend": "Lead",
       "off": {
-        "label": "Vala: akusoze ungongezi lead (Pb) kwiresiphi okanye ucebise",
+        "label": "Vala: lead (Pb) ayisoze yongezwe kwiresiphi okanye icetyiswe",
         "saved": "Igciniwe: lead (Pb) akusoze iongezwe kwiresiphi okanye icetyiswe."
       },
       "on": {
         "label": "Vula: izinto ezinelead (Pb) zingongezwa kwaye zicetyiswe",
         "saved": "Igciniwe: izinto ezinelead (Pb) zingongezwa kwaye zicetyiswe."
       },
-      "help": "Lead (Pb) iyinsumbu ukuba iphefumlelwe okanye iginywe, kwaye iqokelela emzimbeni, kwaye i-lead glaze ingakhupha into kwiyokutya nesiselo; akukho calculation enokuthi ngayo ukuba isiqwenga esitshisiweyo sitsala na. Xa kuvaliwe (Off), iiresiphi ezisele zineelead zisavulwa njengoko zazinjalo.",
+      "help": "Lead (Pb) inetyhefu ukuyiphefumla okanye ukuyiginya, kwaye iqokelelana emzimbeni, kwaye i-lead glaze inokuyikhuphela ekutyeni nakwisiselo; akukho calculation enokuxela ukuba isiqwenga esitshisiweyo siyayikhupha na. Xa kuvaliwe (Off), iiresiphi ezisele zine-lead (Pb) zisavulwa njengoko zazinjalo.",
       "warning": "Sebenzisa lead (Pb) kuphela njenge-frit, akusoze njenge-raw red, white okanye yellow lead, okanye njenge-litharge. Yixube imanzi, akusoze uyifefe, yambathe i-respirator, uze ucoce ngomanzi. Gcina i-lead-glazed ware kude nokutya nesiselo ngaphandle kokuba i-laboratory leach test yesiqwenga esitshisiweyo iphumelele.",
       "turnOn": "Turn lead on",
       "keepOff": "Keep it off"
@@ -533,7 +533,7 @@
   },
   "apps": {
     "title": "Connected apps",
-    "lead": "Abancedisi, ii-scripts kunye ne-apps ezinokufikelela kumarekhodi akho. Bona nganye yenze ntoni, ibuyisele oko ithuthele kwi-Trash, kwaye uyeke xa ufuna.",
+    "lead": "Abancedisi, ii-scripts kunye nee-apps ezinokufikelela kumarekhodi akho. Bona ukuba nganye yenze ntoni, buyisela oko ikuthuthele kwi-Trash, uze uyimise nanini na xa ufuna.",
     "listHeading": "Connected apps zakho kunye ne-access tokens",
     "listLabel": "Connected apps kunye ne-access tokens",
     "makeToken": "Make an access token",

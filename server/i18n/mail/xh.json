@@ -9,14 +9,14 @@
   },
   "CONFIRM_CHANGE": {
     "subject": "Qinisekisa imeyile yakho entsha ye-Glazecalc",
-    "text": "Umntu othile (sithemba ukuba nguwe) ucele ukusebenzisa i-{account} njengemeyile ye-akhawunti yakhe ye-Glazecalc.\n\nUkwenza utshintsho, vula eli khonkco kwiiyure ezi-{hours}:\n\n{link}\n\nEli khonkco lisebenza kanye, kwaye yonke idivayisi engene kule akhawunti iya kuphuma. Ukuba akunguwe ocele oku, yihoye le imeyile; akukho nto iya kutshintsha.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Umntu othile (sithemba ukuba nguwe) ucele ukusebenzisa i-{account} njengemeyile ye-akhawunti yakhe ye-Glazecalc.\n\nUkwenza utshintsho, vula eli khonkco kwiiyure ezi-{hours}:\n\n{link}\n\nEli khonkco lisebenza kanye, kwaye yonke idivayisi ebingene iya kukhutshwa. Ukuba akunguwe ocele oku, ungayihoyi le imeyile; akukho nto iya kutshintsha.\n\n-- \nGlazecalc, {app}\n"
   },
   "CONFIRM_CHOICES": {
     "off": "ungaze ubuze. Utshintsho oluvela kwii-apps nakwii-access tokens lwenziwa ngoko nangoko",
     "removals": "buza phambi kokususa kuphela: ukuthutha irekhodi kwi-Trash, okanye ukususa into kwizinto ozinazo. Olunye utshintsho oluvela kwii-apps nakwii-access tokens lwenziwa ngoko nangoko"
   },
   "CONFIRM_LOOSENED": {
-    "subject": "I-Glazecalc ngoku ibuza kancinci phambi kokuba ii-apps zitshintshe amarekhodi akho",
+    "subject": "I-Glazecalc ngoku ibuza kancinci kunangaphambili phambi kokuba ii-apps zitshintshe amarekhodi akho",
     "text": "I-Qinisekisa phambi kotshintsho, kwi-akhawunti ye-Glazecalc ethi {account}, isandul’ ukusetwa ku: {choice}.\n\nUkuba bekunguwe, akukho nto yimbi omele uyenze. Ungayibona kwaye uyitshintshe kwi-Connected apps ku-{page}\n\nUkuba bekungenguwe, yibuyisele umva apho, urhoxise nayiphi na i-app okanye ithokheni ongayaziyo, uze usete kwakhona iphasiwedi yakho ngoko nangoko ku-{forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "CONNECTION_MADE": {
@@ -24,7 +24,7 @@
     "opening": "Kudityaniswe i-app kwi-akhawunti ye-Glazecalc ethi {account} ngomhla {date} ngentsimbi ka-{time} (UTC).\n\n",
     "named": "I-app: “{name}”\n",
     "checked": "Ikheli layo, elihlolwe yi-Glazecalc: {host}\n",
-    "selfDescribed": "Ibhalise ngokwayo, ngoko igama layo lelo nto ithi ngayo ngokwayo.\n",
+    "selfDescribed": "Ibhalise ngokwayo, ngoko igama layo yiloo nto kuphela ezichaza ngayo ngokwayo.\n",
     "answerAt": "Ifumana impendulo ku: {host}\n",
     "loopback": "Ifumana impendulo kwikhompyuter edityaniswe kuyo ({host}).\n",
     "read": "\nInokufunda iiresiphi, i-notebook, izinto, i-shelf kunye nezicwangciso ezigcinwe kwi-akhawunti. Ayinakutshintsha nto.\n\n",
@@ -65,7 +65,7 @@
   },
   "RECOVERY_NEW": {
     "subject": "Iikhowudi ezintsha zokuphinda ufumane ze-akhawunti yakho ye-Glazecalc",
-    "text": "Kusenjalo kwenziwe iikhowudi ezintsha zokuphinda ufumane ze-akhawunti ye-Glazecalc ethi {account}. Iikhowudi ezindala azisasebenzi.\n\nUkuba bekunguwe, gcina iikhowudi ezintsha kwindawo ekhuselekileyo. Ukuba bekungenguwe, seta kwakhona iphasiwedi yakho ngoko nangoko ku-{forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "Kusandul’ ukwenziwa iikhowudi ezintsha zokuphinda ufumane ze-akhawunti ye-Glazecalc ethi {account}. Iikhowudi ezindala azisasebenzi.\n\nUkuba bekunguwe, gcina iikhowudi ezintsha kwindawo ekhuselekileyo. Ukuba bekungenguwe, seta kwakhona iphasiwedi yakho ngoko nangoko ku-{forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "RECOVERY_USED": {
     "subject": "Kusetyenziswe ikhowudi yokuphinda ufumane kwi-akhawunti yakho ye-Glazecalc",
@@ -73,13 +73,13 @@
   },
   "RESET": {
     "subject": "Seta kwakhona iphasiwedi yakho ye-Glazecalc",
-    "text": "Umntu othile (sithemba ukuba nguwe) ucele ukuseta kwakhona iphasiwedi ye-akhawunti ye-Glazecalc ethi {account}.\n\nUkukhetha iphasiwedi entsha, vula eli khonkco kwimizuzu enga-{minutes}:\n\n{link}\n\nEli khonkco lisebenza kanye. Ukuba akunguwe ocele oku, yihoye le imeyile; iphasiwedi yakho ihlala injalo.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Umntu othile (sithemba ukuba nguwe) ucele ukuseta kwakhona iphasiwedi ye-akhawunti ye-Glazecalc ethi {account}.\n\nUkukhetha iphasiwedi entsha, vula eli khonkco kwimizuzu enga-{minutes}:\n\n{link}\n\nEli khonkco lisebenza kanye. Ukuba akunguwe ocele oku, ungayihoyi le imeyile; iphasiwedi yakho ihlala injalo.\n\n-- \nGlazecalc, {app}\n"
   },
   "RESET_STOPPED": {
     "subject": "Iphasiwedi yakho ye-Glazecalc itshintshiwe",
     "opening": "Iphasiwedi ye-akhawunti ye-Glazecalc ethi {account} isandul’ ukusetwa kwakhona, kwaye yonke idivayisi ebingene ikhutshiwe.\n\n",
     "stopped": "Kwimeko apho omnye umntu ebeyazi iphasiwedi endala, ukuseta kwakhona kuphinde kwaziyeka ezi zinto:\n\n",
-    "tokens": "- Ii-access tokens kunye nee-connected apps ezazikwazi ukufikelela kumsebenzi wakho ogciniweyo ({count}). Ukuba usayidinga enye, yenza ithokheni entsha kwiphepha lakho le-akhawunti ku-{page}\n",
+    "tokens": "- Ii-access tokens kunye nee-connected apps ezazikwazi ukufikelela kumsebenzi wakho ogciniweyo ({count}). Ukuba usayifuna enye, yenza ithokheni entsha kwiphepha lakho le-akhawunti ku-{page}\n",
     "providers": "- Ukungena nge-{providers}, onokuphinda uyidibanise kwiphepha lakho le-akhawunti ku-{page}\n",
     "shareLinks": "- Amakhonkco okwabelana owawawenzile ukuze wabelane ngeeresiphi. Ungenza amatsha kwiresiphi nganye.\n",
     "closing": "\nUkuba bekunguwe, akukho nto yimbi omele uyenze. Ukuba bekungenguwe, seta kwakhona iphasiwedi yakho ngoko nangoko ku-{forgot}\n\n-- \nGlazecalc, {app}\n"
@@ -102,6 +102,6 @@
   },
   "VERIFY": {
     "subject": "Qinisekisa imeyile yakho ye-Glazecalc",
-    "text": "Umntu othile (sithemba ukuba nguwe) wenze i-akhawunti ye-Glazecalc ngekheli elithi {account}.\n\nUkuqinisekisa ukuba eli kheli lelakho, vula eli khonkco kwiiyure ezi-{hours}:\n\n{link}\n\nEli khonkco lisebenza kanye. Ukuba akuzange wenze akhawunti, yihoye le imeyile; akukho nto yimbi iya kuthunyelwa kuwe ngaphandle kokuba uyicele.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Umntu othile (sithemba ukuba nguwe) wenze i-akhawunti ye-Glazecalc ngekheli elithi {account}.\n\nUkuqinisekisa ukuba eli kheli lelakho, vula eli khonkco kwiiyure ezi-{hours}:\n\n{link}\n\nEli khonkco lisebenza kanye. Ukuba akuzange wenze akhawunti, ungayihoyi le imeyile; akukho nto yimbi iya kuthunyelwa kuwe ngaphandle kokuba uyicele.\n\n-- \nGlazecalc, {app}\n"
   }
 }

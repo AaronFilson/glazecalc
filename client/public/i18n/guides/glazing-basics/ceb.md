@@ -171,7 +171,7 @@ Label: Kasagarang glaze nga materyales
 | Bentonite                                         | Suspensyon               | Pinong kaayo nga luwad, kasagaran 1–2%, aron mopugong sa pag-settle. Ang labaw sa 3% mahimong mo-crack sa glaze samtang muuga                                                                       |
 
 > [!WARNING]
-> Ang mga materyales sa glaze pinong pulbos. Ang silica dust makadaot sa baga nga walay timaan sa sinugdan, ug ang pipila ka materyales, sama sa barium carbonate ug lithium carbonate, makahilo kung malunok. Guniti pag-ayo ang mga pulbos, limpyohi nga basa, ug isul-ob ang respirator nga husto ang pagka-fit kung magtrabaho nga uga. Gipatin-aw sa [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) ug sa [Ayaw pagpalason sa pamilya](/guides/home-safety) kung unsaon.
+> Ang mga materyales sa glaze pinong pulbos. Ang silica dust makadaot sa baga nga walay timaan sa sinugdan, ug ang pipila ka materyales, sama sa barium carbonate ug lithium carbonate, makahilo kung malunok. Guniti pag-ayo ang mga pulbos, limpyohi nga basa, ug isul-ob ang respirator nga husto ang pagka-fit kung magtrabaho nga uga. Gipatin-aw sa [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) ug sa [Ayaw hiloi ang pamilya](/guides/home-safety) kung unsaon.
 
 ### Mga lokal nga ngalan
 
