@@ -6,7 +6,24 @@ All 9 languages are selected under **Option 1**: every candidate has both **full
 
 Reverses [`docs/asia-plan.md`](asia-plan.md) decision 9 for **Malay (`ms`)** (matching Round 15a's decision for Filipino `fil`): `MY` and `SG` already list `'ms'` in [`lib/regions/index.js`](../lib/regions/index.js), and Malaysia's Dewan Bahasa dan Pustaka (DBP PRPM) provides authoritative ceramics and chemistry terminology.
 
-All 9 languages remain `live: false, reference: false` until Linux CI (`npm run test:client`, `og-images`, Playwright E2E), Tiers 0–3 proofing, and native review checks pass.
+All 9 languages remain `live: false, reference: false` until Linux CI (`npm run test:client`, `og-images`, Playwright E2E), Tiers 0–3 proofing, and native review checks pass. (Malay has passed them and is live; see Status.)
+
+## Status (2026-12-05)
+
+| Item                                                                    | State                                                                                                                                                                                                                    |
+| :---------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Phase 0: 8 new regions (`NO`, `GE`, `BY`, `BA`, `MK`, `TM`, `MN`, `KG`) | **Done** (PR #230). Wired in `lib/regions/{index,groups,safety,workplace,food,suppliers}.js`, with format locales, regenerated locale fallback and chemistry outputs, and the `round 19 phase 0 regions` tests.          |
+| Phase 0: baseline sweep of the 12 new `safety`/`regions` strings        | **Done** for all 96 translated languages (batch 1, 32 languages, in PR #230; batches 2–3, 64 languages, on `round19-languages-live`). Tiers 0–2 clean; valid technical terms allowlisted.                                |
+| Phase 0: Georgian fonts                                                 | **Done**: `ka` is in `$gc-script-fonts` and the e2e Dockerfile. Lora coverage for `tk`, `mn`, `ky`, `be`, `bs`, `mk` and `nb` letters is still to be checked when each goes live (`og-images` stops on a missing glyph). |
+| Phase 0: Hunspell dictionaries                                          | **Done**: `nb`, `ka`, `be`, `bs`, `mk`, `tk` and `mn` are cached (`ms` and `ky` have none, Tier 1C).                                                                                                                     |
+| `ms` Malay                                                              | **Live** (`round19-languages-live`): all five surfaces translated, L3 proofed, link preview image made, picker and Round 19 tests updated.                                                                               |
+| Wave 19a: `nb`, `ka`                                                    | Not started. Style sheets written (`docs/translations/{nb,ka}.md`).                                                                                                                                                      |
+| Wave 19b: `be`, `bs`, `mk`                                              | Not started. Style sheets to write.                                                                                                                                                                                      |
+| Wave 19c: `tk`, `mn`, `ky`                                              | Not started. Style sheets to write.                                                                                                                                                                                      |
+
+Each remaining language is roughly 3,800 interface strings (about 300,000 characters) plus the six guides, 21 famous glazes, 23 emails and material names, so each is translated by one worker at a time, then proofed through Tiers 0–3 before going live.
+
+Going live, per language: `live: true, reference: true` in `lib/regions/languages.js`; move the code from the non-live prefixes to `offered` in `client/index.html`; `npm run og-images -- <code>` (Docker on macOS; the first run builds the image); update `client/app/i18n/language-groups.spec.ts`, `client/app/i18n/languages.spec.ts` (plain notice list, for `tk` and `ky`) and the Round 19 tests in `server/test/regions_tests.ts`. On this repo's older Macs, run the client specs with `NG_BUILD_SASS_EMBEDDED=0` (README).
 
 ---
 
