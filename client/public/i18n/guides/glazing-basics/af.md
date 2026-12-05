@@ -268,7 +268,7 @@ Die wetlike grense verskil van land tot land. Die tabel wys dié waar jy woon, i
 
 ::food-limits
 
-In die VSA word dekoratiewe keramiekware wat bruikbaar vir kos lyk, as kosware behandel tensy dit 'n plakker en 'n permanente kennisgewing op sy voet gegiet of gebak dra, soos "Not for Food Use. May Poison Food", of 'n gat deur die kosoppervlak het. Die EU stel lood- en kadmiumgrense vir keramiekware in Richtlyn 84/500/EEG, en die VK behou dieselfde syfers in sy eie wet. 'n Besluit van 2024 van die Benelux-lande stel baie laer grense vir keramiekware. Nederland het dit vanaf 29 Mei 2026 toegepas: ongeveer 130 tot 150 keer minder lood en ongeveer 14 tot 18 keer minder kadmium as die EU-syfers. Ware wat aan die ou reëls voldoen het en voor 1 Desember 2026 eerste verkoop is, mag verkoop word totdat die voorraad op is. Toetslaboratoriums meld dat Luxemburg dieselfde grense vanaf 29 Mei 2026 toepas, en dat België dit in 'n koninklike besluit van 19 Julie 2026 aangeneem het; ons het daardie tekste nie self gelees nie. Australië stel grense vir ingevoerde ware; ons het geen amptelike grens gevind vir ware wat in Australië of Nieu-Seeland gemaak is nie.
+In die VSA word dekoratiewe keramiekware wat bruikbaar vir kos lyk, as kosware behandel tensy dit 'n plakker en 'n permanente kennisgewing op sy voet gegiet of gebak dra, soos "Not for Food Use. May Poison Food", of 'n gat deur die kosoppervlak het. Die EU stel lood- en kadmiumgrense vir keramiekware in Riglyn 84/500/EEG, en die VK behou dieselfde syfers in sy eie wet. 'n Besluit van 2024 van die Benelux-lande stel baie laer grense vir keramiekware. Nederland het dit vanaf 29 Mei 2026 toegepas: ongeveer 130 tot 150 keer minder lood en ongeveer 14 tot 18 keer minder kadmium as die EU-syfers. Ware wat aan die ou reëls voldoen het en voor 1 Desember 2026 eerste verkoop is, mag verkoop word totdat die voorraad op is. Toetslaboratoriums meld dat Luxemburg dieselfde grense vanaf 29 Mei 2026 toepas, en dat België dit in 'n koninklike besluit van 19 Julie 2026 aangeneem het; ons het daardie tekste nie self gelees nie. Australië stel grense vir ingevoerde ware; ons het geen amptelike grens gevind vir ware wat in Australië of Nieu-Seeland gemaak is nie.
 
 ### Toetsing
 
@@ -299,7 +299,7 @@ Maak eers stof en vet van die biskwiet af met 'n skaars klam spons eerder as om 
 > [!WARNING]
 > Spuit net in 'n geventileerde spuithokkie, met 'n behoorlik passende respirator. Sien [Veilig meng en ventilasie](/guides/safe-mixing).
 
-'n Te dik laag kan kruip, blase kry of loop. Verskaffers se duimreëls wissel van die dikte van 'n kredietkaart tot dié van 'n Amerikaanse dime, volgens ons skatting ongeveer 1 mm droë glasuur; toetsteëls by 'n paar diktes is die betroubare toets. **Wasweerstand** (wax resist) op die voet stoot glasuur af, sodat die pot nie aan die rak kan vassit nie, en **rakdeklaag** (kiln wash), 'n hittebestande deklaag dikwels van kaolien en silika, beskerm rakke teen drupe.
+'n Te dik laag kan kruip, blase kry of loop. Verskaffers se duimreëls wissel van die dikte van 'n kredietkaart tot dié van 'n Amerikaanse dime, volgens ons skatting ongeveer 1 mm droë glasuur; toetsteëls by 'n paar diktes is die betroubare toets. **Wasweerstand** (wax resist) op die voet stoot glasuur af, sodat die pot nie aan die rak kan vassit nie, en **rakdeklaag** (kiln wash), 'n hittebestande deklaag dikwels van kaolien en silika, beskerm rakke teen druppe.
 
 ## Oksidasie en reduksie {#atmosphere}
 
@@ -399,7 +399,7 @@ Kaolien (VK: china clay)
 : 'n Suiwer wit klei wat alumina en silika verskaf; help om glasuur van sak te weerhou. In Australië is Eckalite een handelsnaam.
 
 Rakdeklaag
-: 'n Hittebestande deklaag wat oondrakke teen drupe beskerm.
+: 'n Hittebestande deklaag wat oondrakke teen druppe beskerm.
 
 Uitloging
 : Metale wat uit 'n gebakte glasuur in kos of drank oplos.

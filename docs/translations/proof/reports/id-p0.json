@@ -1,0 +1,29 @@
+{
+  "language": "id",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "material-names:material-names:Litharge.name#934",
+      "surface": "material-names",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Litharge",
+      "backTranslation": "Litharge",
+      "translated": "Litarge",
+      "proposedFix": "Litarge (timbal monoksida)",
+      "rationale": "Uses adapted spelling \"Litarge\" (also paired with aliases \"Timbal monoksida; Timbal oksida\"); clear to potters and chemists."
+    },
+    {
+      "id": "famous-glaze:abuja-stoneware-celadon:safety#839",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Feldspar, silica, and raw clay contain respirable crystalline silica",
+      "backTranslation": "Raw feldspar, silica, and clay contain respirable crystalline silica",
+      "translated": "Feldspar, silika, dan lempung mentah mengandung silika kristalin yang dapat terhirup",
+      "proposedFix": "Feldspar, silika, dan lempung mentah mengandung silika kristalin respirabel",
+      "rationale": "Uses descriptive \"yang dapat terhirup\" rather than Permenaker loanword \"respirabel\"; id.md §2.7 explicitly marks \"respirabel vs dapat terhirup\" as a native-check preference and Stage A back-translated it accurately as respirable."
+    }
+  ]
+}

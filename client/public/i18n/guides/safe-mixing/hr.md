@@ -9,7 +9,7 @@ Glavna dugoročna opasnost pri radu s glazurama{{en: glaze}} je prašina, prije 
 
 Ako se udiše dulje vrijeme, može uzrokovati **silikozu**, plućnu bolest koju HSE opisuje kao „ozbiljnu i nepovratnu” i koja može „uzrokovati trajnu invalidnost i preranu smrt”. Može uzrokovati i **KOPB** (kroničnu opstruktivnu plućnu bolest: dugotrajni bronhitis i emfizem), koju pušenje pogoršava. IARC, agencija Svjetske zdravstvene organizacije za istraživanje raka, svrstava udisani kristalni silicijev dioksid u skupinu 1, „karcinogeno za ljude”.
 
-Silicijev dioksid se u peći ne pretvara u plinove ni pare, a mokra glazura ne predstavlja opasnost pri udisanju, osim ako se prska: maglica od prskanja nosi silicijev dioksid i suši se u prašinu (vidi Prskanje niže). Oprez je potreban kad je sirovina suha: kad otvarate vreće, važete, umiješavate prah u vodu i čistite kapi, glazuru raspršenu mimo predmeta i prolivenu glazuru nakon što se ponovno osuše u prašinu.
+Silicijev dioksid se u peći ne pretvara u plinove ni pare, a mokra glazura ne predstavlja opasnost pri udisanju, osim ako se prska: maglica od prskanja nosi silicijev dioksid i suši se u prašinu (pogledajte Prskanje niže). Oprez je potreban kad je sirovina suha: kad otvarate vreće, važete, umiješavate prah u vodu i čistite kapi, glazuru raspršenu mimo predmeta i prolivenu glazuru nakon što se ponovno osuše u prašinu.
 
 ### Granične vrijednosti izloženosti
 

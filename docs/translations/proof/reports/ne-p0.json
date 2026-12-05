@@ -1,0 +1,38 @@
+{
+  "language": "ne",
+  "tier": 3,
+  "priority": "P0",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "itemsAudited": 887,
+  "counts": {
+    "critical": 0,
+    "major": 0,
+    "minor": 2
+  },
+  "summary": "Two-stage blind back-translation P0 safety audit of 887 Nepali items across all 5 surfaces. Fixed all critical/major defects before closing: glass/lead false friends (सिसा for glass -> काँच in records/ne.json recycled glass cullet, kashan-turquoise:summary, and talavera-poblana:summary), broken double negation in guides/firing/ne.md (नकपी नगरिएको -> कपी नगरिएको), tin-unclear false translation (टिन-अस्पष्ट -> टिन-अपारदर्शी in ngongo-mbata-faience), breathable/inhalable false friends for respirable silica (श्वासप्रश्वासयोग्य / सासबाट भित्र -> श्वासमार्फत फोक्सोसम्म पुग्ने across 7 famous-glaze safety fields), modal inflation in ababi-basalt-glaze:safety (must -> should), spray/garbage typo in guides/safe-mixing/ne.md (फोहोरा -> फोहरा), broken negation prefix in recipe/ne.json (नभाग लाग्ने -> भाग नलाग्ने), and Nepali punctuation/spelling conventions (। -> ., Cone -> कोन, ज्वलन क्षति -> तताउँदा हुने तौल घटी, केओलिन -> काओलिन, सीसा -> सिसा, तेनमोको -> टेन्मोकु, सायनाइट -> साइनाइट, भिजायेर -> भिजाएर). Strict Devanagari script, NFC, ASCII 0-9 digits, and zero ZWJ/ZWNJ preserved.",
+  "findings": [
+    {
+      "id": "famous-glaze:longquan-celadon:safety#849",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "backTranslation": "Traditional Longquan celadon is a lead-free, high-temperature lime-alkali silicate glaze. Dry porcelain stone, Zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry dust.",
+      "translated": "परम्परागत लोङचुआन सेलाडोन सिसा-रहित, उच्च-तापमानको चुन-क्षार सिलिकेट ग्लेज हो. सुक्खा पोर्सिलेन ढुङ्गा, जिजिन माटो र ह्वाइटिङमा क्रिस्टलीय सिलिका वा मसिनो क्षारीय धुलो हुन्छ; भिजाएर मिसाउनुहोस् र सुक्खा धुलो चलाउँदा उपयुक्त डस्ट मास्क वा रेस्पिरेटर लगाउनुहोस्.",
+      "proposedFix": "",
+      "rationale": "Uses transliterated डस्ट मास्क alongside रेस्पिरेटर matching English \"dust mask or respirator\"; safety meaning is preserved, optional alignment to धुलोको मास्क in a future polish pass."
+    },
+    {
+      "id": "i18n-json:regions:this-limit-is-for-the-free-9amjv4#515",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "This limit is for the free silica in the respirable dust: to compare a measurement with it, multiply the dust''s concentration by the share of free silica in the dust. The free silica in all the dust breathed in is limited to 0.3 mg/m³. Read in a legal database''s copy of the regulation, as the government''s own page could not be read.",
+      "backTranslation": "This limit is for the free silica in respirable dust: to compare a measurement to it, multiply the dust concentration by the fraction of free silica in the dust. The limit for free silica in all inhalable dust is 0.3 mg/m³. Read in a copy of the regulation on a legal database, because the government's own page could not be read.",
+      "translated": "यो सीमा श्वासमार्फत फोक्सोसम्म पुग्ने धुलोमा भएको मुक्त सिलिकाका लागि हो: कुनै मापनलाई यससँग तुलना गर्न, धुलोको सान्द्रतालाई धुलोमा भएको मुक्त सिलिकाको हिस्साले गुणन गर्नुहोस्. सासमार्फत भित्र लिइने सबै धुलोमा भएको मुक्त सिलिकाको सीमा 0.3 mg/m³ हो. नियमनको एउटा कानुनी डाटाबेसमा रहेको प्रतिलिपिमा पढिएको, किनभने सरकारको आफ्नै पेज पढ्न सकिएन.",
+      "proposedFix": "",
+      "rationale": "Accurately distinguishes respirable dust (श्वासमार्फत फोक्सोसम्म पुग्ने धुलो) from total dust breathed in (सासमार्फत भित्र लिइने सबै धुलो), which back-translated concisely as \"inhalable dust\". Meaning matches the regulation."
+    }
+  ]
+}

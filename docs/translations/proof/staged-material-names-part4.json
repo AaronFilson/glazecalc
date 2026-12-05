@@ -1,0 +1,14 @@
+[
+  {
+    "lang": "af",
+    "material": "Silica",
+    "name": "Silika",
+    "aliases": ["Kwarts", "Silisiumdioksied", "Kwartssand"]
+  },
+  {
+    "lang": "hr",
+    "material": "Litharge",
+    "name": "Litargit",
+    "aliases": ["Olovna gleđ", "Olovni monoksid"]
+  }
+]

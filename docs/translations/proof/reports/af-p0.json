@@ -1,0 +1,29 @@
+{
+  "language": "af",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "guide:home-safety:handmade-ware#824",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The FDA warns that if pottery \"is not manufactured properly, this lead can leach into food and drink\", and that \"no amount of washing, boiling, or other process can remove lead from pottery.\"",
+      "backTranslation": "The FDA warns that if earthenware \"is not properly made, this lead can leach into food and drink\", and that \"no amount of washing, boiling or other process can remove lead from earthenware.\"",
+      "translated": "Die FDA waarsku dat as erdewerk \"nie behoorlik vervaardig is nie, hierdie lood in kos en drank kan uitloog\", en dat \"geen hoeveelheid was, kook of ander proses lood uit erdewerk kan verwyder nie.\"",
+      "proposedFix": "Die FDA waarsku dat as pottebakkery \"nie behoorlik vervaardig is nie, hierdie lood in kos en drank kan uitloog\", en dat \"geen hoeveelheid was, kook of ander proses lood uit pottebakkery kan verwyder nie.\"",
+      "rationale": "Renders generic \"pottery\" as \"erdewerk\" (earthenware) in the FDA quote; clear to Afrikaans readers in context while slightly narrower than ceramic ware generally."
+    },
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#817",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "If a child or pet may have swallowed, breathed in or spilled a glaze material, call the poison line for your region now, even if they seem fine.",
+      "backTranslation": "If a child or pet may have swallowed, inhaled or spilled a glaze raw material, call the poison helpline for your region now, even if it looks like nothing is wrong with them.",
+      "translated": "As 'n kind of troeteldier dalk 'n glasuurgrondstof ingesluk, ingeasem of gemors het, bel nou die gifhulplyn vir jou streek, selfs as dit lyk of niks met hulle skort nie.",
+      "proposedFix": "As 'n kind of troeteldier dalk 'n glasuurgrondstof ingesluk, ingeasem of gemors het, bel nou die gifhulplyn vir jou streek, selfs al lyk hulle gesond.",
+      "rationale": "Idiomatic Afrikaans phrasing (\"selfs as dit lyk of niks met hulle skort nie\"); preserves full urgency and double-negation grammar."
+    }
+  ]
+}
