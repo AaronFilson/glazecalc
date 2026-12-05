@@ -40,7 +40,15 @@
     "umfGroups": "Ang mga flux nagpatunaw sa glaze, ang alumina nagpalig-on sa tunaw, ug ang silica nagporma sa salamin. Ang pagtandi sa tulo ka grupo nagpatin-aw ngano nga ang usa ka glaze gloss ug ang usa matte, o ngano nga ang usa nagdagayday samtang ang usa magpabilin, ug nagpakita kung unsaon pagpuli sa materyales nga wala na gibaligya.",
     "readAdvice": "Basaha ang dugang nga tambag bahin sa glaze",
     "closingHeading": "Andam na kung andam na.",
-    "closingText": "Sulayi karon ang calculator, dayon himoa ang account aron matipigan ang nahimo."
+    "closingText": "Sulayi karon ang calculator, dayon himoa ang account aron matipigan ang nahimo.",
+    "presetLeach": "Glaze nga Leach 4321",
+    "presetLeachTitle": "Celadon nga Leach 4321",
+    "presetCone6": "Tin-aw sa cone 6",
+    "presetCone6Title": "Tin-aw nga glaze sa cone 6",
+    "presetCone6Caption": "Usa ka tin-aw nga stoneware glaze sa cone 6 nga may boron flux, sa mga bahin pinaagi sa gibug-aton.",
+    "partsOf": "Mga bahin sa {name}",
+    "pasteRecipe": "I-paste ang resipe",
+    "resetExample": "I-reset ang mga gidaghanon"
   },
   "about": {
     "title": "Bahin sa Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Sulata ang tambag.",
     "fetchFailed": "Adunay sayop sa pagkuha sa impormasyon sa tambag.",
     "saved": "Malampuson nga nadugang sa mga rekord sa tambag.",
-    "saveFailed": "Adunay sayop sa pagpadala sa impormasyon sa tambag."
+    "saveFailed": "Adunay sayop sa pagpadala sa impormasyon sa tambag.",
+    "filterLabel": "I-filter ang tambag",
+    "defectsLink": "Nakakita ba ug crazing, crawling, pinholing o shivering? Tan-awa ang <basics>mga depekto sa glaze sa Glazing gikan sa sinugdanan</basics> ug <making>pagsulay sa Unsaon paghimo ug glaze</making>."
   },
   "assistants": {
     "title": "Gamita ang Glazecalc gikan sa AI assistant",

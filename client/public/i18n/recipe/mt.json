@@ -188,7 +188,8 @@
     "blendName": "Agħmel taħlita mir-riċetta {title}",
     "share": "Aqsam",
     "shareName": "Aqsam {title}",
-    "showWorking": "Uri l-passi tal-kalkolu"
+    "showWorking": "Uri l-passi tal-kalkolu",
+    "quickStart": "Ipprova eżempju:"
   },
   "analysis": {
     "oldCopy": "{name} ġie ssejvjat minn verżjoni eqdem tal-app Glazecalc, mingħajr il-valur LOI tiegħu, għalhekk tħalla barra. Erġa’ żidu mar-riċetta biex jingħadd.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Mitfi minn qabel, biex skeda mogħtija lil xi ħadd ma turi l-ebda prezz. Juża l-prezzijiet miżmuma mal-kont tiegħek.",
     "cost": "L-ispiża tat-taħlita {cost}: {perUnit} għal kull {unit, select, lb {libra} other {kilogramma}} ta’ glejż niexef, kuluranti u addittivi inklużi.",
     "costPartial": "Il-materjali bil-prezz jiswew {cost}. L-ebda prezz għal {list}.",
-    "worked": "Il-passi tal-kalkolu: kif il-formula ta’ Seger toħroġ mill-ammonti, pass pass, bħala skeda tax-xogħol"
+    "worked": "Il-passi tal-kalkolu: kif il-formula ta’ Seger toħroġ mill-ammonti, pass pass, bħala skeda tax-xogħol",
+    "showQr": "Ipprintja kodiċi QR biex tiftaħ din ir-riċetta",
+    "qrAlt": "Kodiċi QR biex tiftaħ “{title}”",
+    "copyMarkdown": "Ikkopja bħala Markdown",
+    "markdownCopied": "Ikkopjat bħala Markdown."
   },
   "cost": {
     "heading": "Spiża",
@@ -629,7 +634,8 @@
     "loi": "Telf mit-tqabbid bin-nar",
     "expansion": "Espansjoni termali, ikkalkulata",
     "expansionValue": "{value} ×10⁻⁶ għal kull °C",
-    "expansionNote": "L-espansjoni hija stima biex tqabbel glejżijiet, mhux valur imkejjel: il-perċentwal tal-piż ta’ kull ossidu moħmi mgħoddi bil-koeffiċjent tiegħu, bil-koeffiċjenti ta’ Digitalfire (li juża wkoll Glazy, wara West u Gerrow). Id-direzzjoni li tmur fiha minn glejż għal ieħor hija aktar żgura minn kemm tmur."
+    "expansionNote": "L-espansjoni hija stima biex tqabbel glejżijiet, mhux valur imkejjel: il-perċentwal tal-piż ta’ kull ossidu moħmi mgħoddi bil-koeffiċjent tiegħu, bil-koeffiċjenti ta’ Digitalfire (li juża wkoll Glazy, wara West u Gerrow). Id-direzzjoni li tmur fiha minn glejż għal ieħor hija aktar żgura minn kemm tmur.",
+    "checksHeading": "X’għandek toqgħod attent għalih"
   },
   "limits": {
     "heading": "Limiti",
@@ -995,7 +1001,10 @@
     "failed": "Ir-riċetta ma setgħetx tinfetaħ issa stess. Erġa’ pprova.",
     "retry": "Erġa’ pprova",
     "about": "Glazecalc huwa kalkulatur tal-glejż b’xejn għall-fuħħarin.",
-    "aboutLink": "Dwar Glazecalc"
+    "aboutLink": "Dwar Glazecalc",
+    "saveCopy": "Issejvja kopja fir-riċetti tiegħi",
+    "savedCopy": "Issejvjata fir-riċetti tiegħek.",
+    "batchPlaceholder": "pereż. 1000"
   },
   "firing": {
     "heading": "Ħami",

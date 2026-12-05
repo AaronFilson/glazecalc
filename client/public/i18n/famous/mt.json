@@ -34,7 +34,9 @@
     "makingGuide": "Kif tagħmel glejż",
     "sourcesHeading": "Sorsi",
     "link": "Iftaħ",
-    "opened": "moqri: {date}"
+    "opened": "moqri: {date}",
+    "homeSafety": "Tavvelenax lill-familja tiegħek",
+    "relatedHeading": "Glejżijiet famużi relatati"
   },
   "local": {
     "heading": "Bil-materjali lokali tiegħek",

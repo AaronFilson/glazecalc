@@ -6,7 +6,9 @@
     "lead": "{count} jumtukaay yi ci dencukaayu Glazecalc bi ñu xam, jóge ci feldspar ak ban yi ba ci frit yi ak bor yi, kenn ku nekk ak xooltu oksidam ak njàqareem yi.",
     "intro": "Rëset bu nekk ci Glazecalc mën na jëfandikoo jumtukaay yii. Xët bu nekk dafay joxe xooltu oksid bi ak ndimbalu formil bu benn bi Glazecalc di liggéeyee, njàqare yi ni dencukaay bi di leen bindee, ak fu lim yi jóge.",
     "careAbout": "Bala ngay laal benn jumtukaayu emay, jàngal <mixing>Jaxase bu wóor ak génnekaayu ngelaw</mixing> ak <home>Bul tooke sa njaboot</home>.",
-    "own": "Sa jumtukaay bopp yi, dencu ci sa kont, ñu ngi ci <own>Xëtu jumtukaay yi</own>. <cones>Taabalu cone bi</cones> dafay lim tàngooru cone yi."
+    "own": "Sa jumtukaay bopp yi, dencu ci sa kont, ñu ngi ci <own>Xëtu jumtukaay yi</own>. <cones>Taabalu cone bi</cones> dafay lim tàngooru cone yi.",
+    "filterLabel": "Tànnal jumtukaay yi",
+    "filterPlaceholder": "Tur, beneen tur walla formil"
   },
   "material": {
     "lead": "Ab jumtukaay bu ñu xam ci dencukaayu Glazecalc: xooltu oksidam, ndimbalu formil bu bennam ak njàqareem yi.",
@@ -47,7 +49,8 @@
     "useHeading": "Jëfandikoo ko ci ab rëset",
     "use": "Yokkal {name} ci ab rëset ci xaymaatu Glazecalc ngir gis li muy def ci formil bu benn bu ab emay.",
     "useLink": "Ubbi xaymaatu rëset bi",
-    "allLink": "Jumtukaay yu ñu xam yépp"
+    "allLink": "Jumtukaay yu ñu xam yépp",
+    "usedInFamous": "Jëfandikoo nañu ko ci emay yu siiw"
   },
   "cones": {
     "crumb": "Taabalu cone",

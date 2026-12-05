@@ -173,6 +173,7 @@ Help
 Hessen
 hidriméadair
 Hins
+Hiodráit
 Hưng
 iam
 iarannacha
@@ -234,6 +235,7 @@ mheánbhácáil
 mhóil
 mhólach
 mhólanna
+Miniam
 mitti
 Model
 móil

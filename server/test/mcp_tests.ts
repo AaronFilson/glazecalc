@@ -158,7 +158,9 @@ const PUBLIC_TOOLS = [
   'check_limits',
   'compare_recipes',
   'convert_cone_temperature',
+  'get_famous_glaze',
   'get_material',
+  'list_famous_glazes',
   'match_from_materials',
   'search_guides',
   'search_materials',
@@ -432,6 +434,30 @@ describe('MCP: the public tools', () => {
     expect(epk.material.oxides.SiO2).to.equal(45.7);
     const missing = await call('get_material', { name: 'Unobtainium' });
     expect(missing.isError).to.equal(true);
+  });
+
+  it('list_famous_glazes, get_famous_glaze, and llms.txt stay in sync with the live catalog', async () => {
+    const famousList = await data('list_famous_glazes', {});
+    expect(famousList.count).to.be.at.least(21);
+    expect(famousList.glazes.map((g: { slug: string }) => g.slug)).to.include.members(['oribe', 'iznik', 'shino']);
+
+    const oribe = await data('get_famous_glaze', { slug: 'oribe' });
+    expect(oribe.slug).to.equal('oribe');
+    expect(oribe.lead).to.equal(false);
+    expect(oribe.recipe?.lines?.length).to.be.greaterThan(0);
+
+    const iznik = await data('get_famous_glaze', { slug: 'iznik' });
+    expect(iznik.lead).to.equal(true);
+    expect(iznik.leadFree?.celsius).to.be.greaterThan(0);
+
+    const missingGlaze = await call('get_famous_glaze', { slug: 'no-such-glaze' });
+    expect(missingGlaze.isError).to.equal(true);
+
+    const llms = readFileSync(new URL('../../client/public/llms.txt', import.meta.url), 'utf8');
+    expect(llms).to.include('96 languages');
+    expect(llms).to.include('196 ceramic raw materials');
+    expect(llms).to.include('21 cited famous glazes');
+    expect(llms).to.include('com.glazecalcapp/glazecalc');
   });
 
   it("search_materials lists, in Japan's library, Japan's own materials and the US set, not the EU's", async () => {
@@ -1478,6 +1504,7 @@ describe('MCP: the guides, resources and prompts', () => {
     }
     const { resourceTemplates } = await result('resources/templates/list');
     expect(resourceTemplates.map((t: Json) => t.uriTemplate).sort()).to.eql([
+      'glazecalc://famous-glazes/{slug}',
       'glazecalc://guides/{language}/{guide}',
       'glazecalc://guides/{language}/{guide}/{section}',
       'glazecalc://materials/{name}'

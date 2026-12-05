@@ -34,7 +34,9 @@
     "makingGuide": "如何调配釉料",
     "sourcesHeading": "资料来源",
     "link": "打开",
-    "opened": "{date}阅读"
+    "opened": "{date}阅读",
+    "homeSafety": "别让家人中毒",
+    "relatedHeading": "相关名釉"
   },
   "local": {
     "heading": "用您当地的原料",

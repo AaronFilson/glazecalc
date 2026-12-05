@@ -188,7 +188,8 @@
     "blendName": "Créer un mélange à partir de {title}",
     "share": "Partager",
     "shareName": "Partager {title}",
-    "showWorking": "Afficher le détail du calcul"
+    "showWorking": "Afficher le détail du calcul",
+    "quickStart": "Essayer un exemple :"
   },
   "analysis": {
     "oldCopy": "La matière {name} a été enregistrée par une ancienne version de Glazecalc, sans sa PAF : elle est donc exclue. Ajoutez-la de nouveau à la recette pour la compter.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Désactivé par défaut, pour qu’une fiche remise à quelqu’un n’affiche aucun prix. Utilise les prix conservés avec votre compte.",
     "cost": "Coût de la préparation {cost} : {perUnit} par {unit, select, lb {livre} other {kilogramme}} d’émail sec, colorants et additifs compris.",
     "costPartial": "Les matières avec un prix coûtent {cost}. Pas de prix pour {list}.",
-    "worked": "Le détail du calcul : comment la formule de Seger découle des quantités, étape par étape, sous forme de feuille de calcul"
+    "worked": "Le détail du calcul : comment la formule de Seger découle des quantités, étape par étape, sous forme de feuille de calcul",
+    "showQr": "Imprimer un code QR pour ouvrir cette recette",
+    "qrAlt": "Code QR pour ouvrir « {title} »",
+    "copyMarkdown": "Copier en Markdown",
+    "markdownCopied": "Copié en Markdown."
   },
   "cost": {
     "heading": "Coût",
@@ -629,7 +634,8 @@
     "loi": "Perte au feu",
     "expansion": "Dilatation thermique, calculée",
     "expansionValue": "{value} ×10⁻⁶ par °C",
-    "expansionNote": "La dilatation est une estimation pour comparer des émaux, pas une valeur mesurée : le pourcentage en poids de chaque oxyde cuit multiplié par son coefficient, avec les coefficients de Digitalfire (que Glazy utilise aussi, d’après West et Gerrow). Le sens dans lequel elle change d’un émail à l’autre est plus sûr que l’ampleur du changement."
+    "expansionNote": "La dilatation est une estimation pour comparer des émaux, pas une valeur mesurée : le pourcentage en poids de chaque oxyde cuit multiplié par son coefficient, avec les coefficients de Digitalfire (que Glazy utilise aussi, d’après West et Gerrow). Le sens dans lequel elle change d’un émail à l’autre est plus sûr que l’ampleur du changement.",
+    "checksHeading": "Points de vigilance"
   },
   "limits": {
     "heading": "Limites",
@@ -995,7 +1001,10 @@
     "failed": "Impossible d’ouvrir la recette pour le moment. Veuillez réessayer.",
     "retry": "Réessayer",
     "about": "Glazecalc est un calculateur d’émaux gratuit pour céramistes.",
-    "aboutLink": "À propos de Glazecalc"
+    "aboutLink": "À propos de Glazecalc",
+    "saveCopy": "Enregistrer une copie dans mes recettes",
+    "savedCopy": "Enregistré dans vos recettes.",
+    "batchPlaceholder": "p. ex. 1000"
   },
   "firing": {
     "heading": "Cuisson",

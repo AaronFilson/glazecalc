@@ -102,6 +102,7 @@ kilns
 Labor
 language
 Lê
+lithifère
 Luçon
 Luís
 luso
@@ -114,6 +115,7 @@ Marjon
 matifier
 May
 Medical
+Métakaolin
 microgrammes
 Milano
 milligrammes

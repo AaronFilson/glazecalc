@@ -49,7 +49,7 @@ const fileIn = (published, code) =>
   JSON.stringify(published.map(({ versions, ...glaze }) => ({ ...famous.glazeIn(glaze, code), versions }))) + '\n';
 
 /** The lightweight index fields kept in `<language>.json` for the list and route matching. */
-const indexEntry = ({ slug, lead, history, names, native, origin, period, summary }) => ({
+const indexEntry = ({ slug, lead, history, names, native, origin, period, summary, firing }) => ({
   slug,
   lead,
   ...(history !== undefined && { history }),
@@ -57,15 +57,50 @@ const indexEntry = ({ slug, lead, history, names, native, origin, period, summar
   native,
   origin,
   period,
-  summary
+  summary,
+  ...(firing && {
+    firing: {
+      ...(firing.cone && { cone: firing.cone }),
+      ...(firing.celsius !== undefined && { celsius: firing.celsius }),
+      atmosphere: firing.atmosphere
+    }
+  })
 });
+
+const peakCelsius = (glaze) => {
+  const c = glaze.firing?.celsius;
+  if (Array.isArray(c)) return (c[0] + c[1]) / 2;
+  if (typeof c === 'number') return c;
+  return glaze.lead ? 1000 : 1250;
+};
+
+/** Up to 4 related published glazes (closest by lead/firing regime and atmosphere). */
+const relatedFor = (target, published) =>
+  published
+    .filter((other) => other.slug !== target.slug)
+    .map((other) => {
+      let score = 0;
+      if (other.lead === target.lead) score += 3;
+      if (other.firing?.atmosphere && other.firing.atmosphere === target.firing?.atmosphere) score += 2;
+      const diff = Math.abs(peakCelsius(other) - peakCelsius(target));
+      if (diff <= 80) score += 4;
+      else if (diff <= 180) score += 2;
+      return { other, score, diff };
+    })
+    .sort((a, b) => b.score - a.score || a.diff - b.diff || a.other.slug.localeCompare(b.other.slug))
+    .slice(0, 4)
+    .map(({ other }) => ({ slug: other.slug, names: other.names }));
 
 /** Published glazes (publishedGlazes) as one language's lightweight index file. */
 const indexIn = (published, code) =>
   JSON.stringify(published.map((glaze) => famous.glazeIn(indexEntry(glaze), code))) + '\n';
 
 /** One published glaze as its own language file: the prose in that language and English, the versions as they are. */
-const detailIn = ({ versions, ...glaze }, code) => JSON.stringify({ ...famous.glazeIn(glaze, code), versions }) + '\n';
+const detailIn = ({ versions, ...glaze }, code, published = []) =>
+  JSON.stringify({
+    ...famous.glazeIn({ ...glaze, related: relatedFor(glaze, published) }, code),
+    versions
+  }) + '\n';
 
 /** The published glazes in one language, as a full-array file's text. Throws as publishedGlazes does. */
 export function publishedFile(glazes = famous.loadGlazes(), code = 'en', options = {}) {
@@ -78,7 +113,7 @@ export function publishedFiles(glazes = famous.loadGlazes(), options = {}) {
   const files = {};
   for (const code of LANGUAGE_CODES) {
     files[code + '.json'] = indexIn(published, code);
-    for (const glaze of published) files[`${code}/${glaze.slug}.json`] = detailIn(glaze, code);
+    for (const glaze of published) files[`${code}/${glaze.slug}.json`] = detailIn(glaze, code, published);
   }
   return files;
 }

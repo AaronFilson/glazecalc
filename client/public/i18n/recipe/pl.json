@@ -188,7 +188,8 @@
     "blendName": "Utwórz mieszankę z: {title}",
     "share": "Udostępnij",
     "shareName": "Udostępnij: {title}",
-    "showWorking": "Pokaż obliczenia"
+    "showWorking": "Pokaż obliczenia",
+    "quickStart": "Wypróbuj przykład:"
   },
   "analysis": {
     "oldCopy": "{name} zapisano w starszej wersji aplikacji Glazecalc, bez straty prażenia (LOI), więc go pominięto. Aby go uwzględnić, należy ponownie dodać ten surowiec do receptury.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Domyślnie wyłączone, aby wydruk przekazany komuś nie zawierał cen. Używa cen zapisanych na koncie.",
     "cost": "Koszt porcji {cost}: {perUnit} na {unit, select, lb {funt} other {kilogram}} suchego szkliwa, wraz z barwnikami i dodatkami.",
     "costPartial": "Surowce z cenami kosztują {cost}. Brak ceny: {list}.",
-    "worked": "Obliczenia: jak wzór Segera wynika z ilości, krok po kroku, w formie arkusza"
+    "worked": "Obliczenia: jak wzór Segera wynika z ilości, krok po kroku, w formie arkusza",
+    "showQr": "Drukuj kod QR do otwarcia tej receptury",
+    "qrAlt": "Kod QR do otwarcia receptury „{title}”",
+    "copyMarkdown": "Kopiuj jako Markdown",
+    "markdownCopied": "Skopiowano jako Markdown."
   },
   "cost": {
     "heading": "Koszt",
@@ -629,7 +634,8 @@
     "loi": "Strata prażenia",
     "expansion": "Rozszerzalność cieplna, obliczona",
     "expansionValue": "{value} ×10⁻⁶ na °C",
-    "expansionNote": "Rozszerzalność to oszacowanie do porównywania szkliw, a nie wartość zmierzona: procent masowy każdego wypalonego tlenku pomnożony przez jego współczynnik, według współczynników Digitalfire (których używa też Glazy, za West i Gerrow). Pewniejsza jest informacja, w którą stronę wartość zmienia się między szkliwami, niż o ile."
+    "expansionNote": "Rozszerzalność to oszacowanie do porównywania szkliw, a nie wartość zmierzona: procent masowy każdego wypalonego tlenku pomnożony przez jego współczynnik, według współczynników Digitalfire (których używa też Glazy, za West i Gerrow). Pewniejsza jest informacja, w którą stronę wartość zmienia się między szkliwami, niż o ile.",
+    "checksHeading": "Na co uważać"
   },
   "limits": {
     "heading": "Limity",
@@ -995,7 +1001,10 @@
     "failed": "Nie udało się teraz otworzyć receptury. Proszę spróbować ponownie.",
     "retry": "Spróbuj ponownie",
     "about": "Glazecalc to bezpłatny kalkulator szkliw dla ceramików.",
-    "aboutLink": "O aplikacji Glazecalc"
+    "aboutLink": "O aplikacji Glazecalc",
+    "saveCopy": "Zapisz kopię w moich recepturach",
+    "savedCopy": "Zapisano na liście receptur.",
+    "batchPlaceholder": "np. 1000"
   },
   "firing": {
     "heading": "Wypał",

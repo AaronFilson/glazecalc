@@ -34,8 +34,8 @@ export const RECORDS_FLAG = 'offlineRecords';
 export const RECORDS_LOCKED = 'locked';
 /** The collections a user owns, as the API names them (/api/<name>/getAll). */
 export const RECORD_COLLECTIONS = ['recipe', 'materials', 'additives', 'firing', 'notes'] as const;
-/** The user's settings, kept beside the records (/api/preferences, /api/prices). */
-export const RECORD_SETTINGS = ['preferences', 'prices'] as const;
+/** The user's settings and shelf, kept beside the records (/api/preferences, /api/prices, /api/shelf). */
+export const RECORD_SETTINGS = ['preferences', 'prices', 'shelf'] as const;
 /** Every copy kept, by its name. */
 export const RECORD_KEYS: readonly string[] = [...RECORD_COLLECTIONS, ...RECORD_SETTINGS];
 /** Marks a request the copy makes for itself: its answer refreshes the copy, but not what a page shows. */

@@ -40,7 +40,15 @@
     "umfGroups": "I-Fluxes yenza i-glaze inyibilike, i-alumina iqinisa unyibiliko, kwaye i-silica yenza iglasi. Ukuthelekisa la maqela amathathu kucacisa ukuba kutheni enye i-glaze ibengezela kwaye enye ayibengezeli, okanye kutheni enye ibaleka kwaye enye ihlala indawo yayo, kwaye ibonisa indlela yokutshintsha into engasathengiswa.",
     "readAdvice": "Funda ngakumbi ngeseluleko se-glaze",
     "closingHeading": "Ilungele xa ulungele.",
-    "closingText": "Zama i-calculator ngoku, uze wenze i-akhawunti ukuze ugcine oko wakwenzayo."
+    "closingText": "Zama i-calculator ngoku, uze wenze i-akhawunti ukuze ugcine oko wakwenzayo.",
+    "presetLeach": "I-Leach 4321",
+    "presetLeachTitle": "I-celadon ye-Leach 4321",
+    "presetCone6": "I-cone 6 ecacileyo",
+    "presetCone6Title": "I-cone 6 ecacileyo",
+    "presetCone6Caption": "I-glaze ye-stoneware ecacileyo ye-cone 6 ene-flux yebhoron, ngamaqhezu ngobunzima.",
+    "partsOf": "Amaqhezu e-{name}",
+    "pasteRecipe": "Ncamathisela iresiphi",
+    "resetExample": "Seta kwakhona imilinganiselo"
   },
   "about": {
     "title": "Malunga ne-Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Bhala iseluleko.",
     "fetchFailed": "Kubekho impazamo ekufumaneni ulwazi lweseluleko.",
     "saved": "Kuphumelele ukongezwa kumarekhodi eseluleko.",
-    "saveFailed": "Kubekho impazamo ekungeniseni ulwazi lweseluleko."
+    "saveFailed": "Kubekho impazamo ekungeniseni ulwazi lweseluleko.",
+    "filterLabel": "Sefa iseluleko",
+    "defectsLink": "Ubona i-crazing, i-crawling, i-pinholing okanye i-shivering? Bona <basics>i-glaze defects kwi-Glazing from first principles</basics> kunye <making>nokuvavanya kwi-How to make a glaze</making>."
   },
   "assistants": {
     "title": "Sebenzisa i-Glazecalc kumncedisi wakho we-AI",

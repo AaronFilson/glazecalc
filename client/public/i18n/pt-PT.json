@@ -60,7 +60,8 @@
     "accountTitle": "A sua conta e definições",
     "trash": "Lixo",
     "signOut": "Terminar sessão",
-    "createAccount": "Criar uma conta gratuita"
+    "createAccount": "Criar uma conta gratuita",
+    "tryCalculator": "Experimentar a calculadora"
   },
   "trial": {
     "label": "A sua experiência",
@@ -73,7 +74,9 @@
     "discardFailed": "Não foi possível descartar a experiência. Tente novamente."
   },
   "signedOut": {
-    "recipeLost": "A sessão foi terminada antes de as alterações a «{title}» serem guardadas, por isso perderam-se."
+    "recipeLost": "A sessão foi terminada antes de as alterações a «{title}» serem guardadas, por isso perderam-se.",
+    "recipeWaiting": "A sua sessão terminou antes de «{title}» ser guardada. Inicie sessão novamente aqui para a recuperar.",
+    "recipeRestored": "As alterações por guardar em «{title}» foram recuperadas."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Não foi possível obter as suas matérias-primas disponíveis. Tente novamente.",
-    "saveFailed": "Não foi possível guardar as suas matérias-primas disponíveis. Tente novamente."
+    "saveFailed": "Não foi possível guardar as suas matérias-primas disponíveis. Tente novamente.",
+    "onHand": "Disponível",
+    "manageOnHand": "Marcar matérias-primas disponíveis",
+    "savePool": "Guardar como as minhas matérias-primas disponíveis",
+    "saved": "Guardado nas suas matérias-primas disponíveis."
   },
   "notice": {
     "label": "Sobre esta tradução",
@@ -416,5 +423,8 @@
     "glassFormers": "Formadores de vidro – RO₂",
     "wildcards": "Outros óxidos",
     "ratio": "Relação sílica/alumina: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Abrir e ajustar na calculadora"
   }
 }

@@ -6,7 +6,9 @@
     "lead": "{count} madeyên di arşîva standard a Glazecalc de, ji feldsparan û heriyan heta frîtan û çavkaniyên boronê, her yek bi analîza oksîdan û xeterên xwe.",
     "intro": "Her reçeteyek di Glazecalc de dikare van madeyan bikar bîne. Her rûpel analîza oksîdan û para yekîtiyê ya ku Glazecalc pê dixebite, xeterên ku arşîv tomar dike û çavkaniya hejmaran dide.",
     "careAbout": "Berî ku hûn dest bidin tu madeya glazeyê, <mixing>Tevlihevkirina ewle û hewakêşan</mixing> û <home>Malbata xwe jehrî nekin</home> bixwînin.",
-    "own": "Madeyên we yên ku di hesabê we de hatine tomarkirin li ser <own>rûpela Madeyên xav</own> in. <cones>Tabloya konîyan</cones> germahiyên konîyan rêz dike."
+    "own": "Madeyên we yên ku di hesabê we de hatine tomarkirin li ser <own>rûpela Madeyên xav</own> in. <cones>Tabloya konîyan</cones> germahiyên konîyan rêz dike.",
+    "filterLabel": "Madeyan parzûn bike",
+    "filterPlaceholder": "Nav, hevwate an formûl"
   },
   "material": {
     "lead": "Madeyeke standard di arşîva Glazecalc de: analîza wê ya oksîdan, para yekîtiyê û xeterên wê.",
@@ -47,7 +49,8 @@
     "useHeading": "Di reçeteyekê de bikar bîne",
     "use": "Madeya {name} li reçeteyekê di hesabkerê Glazecalc de zêde bikin da ku hûn bibînin ew çi dike li formula yekîtiyê ya glazeyekê.",
     "useLink": "Hesabkerê reçeteyê veke",
-    "allLink": "Hemû madeyên standard"
+    "allLink": "Hemû madeyên standard",
+    "usedInFamous": "Di glazeyên navdar de tê bikaranîn"
   },
   "cones": {
     "crumb": "Tabloya konîyan",

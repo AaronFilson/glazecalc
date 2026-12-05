@@ -60,7 +60,8 @@
     "accountTitle": "Sua conta e configurações",
     "trash": "Lixeira",
     "signOut": "Sair",
-    "createAccount": "Criar uma conta gratuita"
+    "createAccount": "Criar uma conta gratuita",
+    "tryCalculator": "Testar calculadora"
   },
   "trial": {
     "label": "Seu teste",
@@ -73,7 +74,9 @@
     "discardFailed": "Não foi possível descartar o teste. Tente novamente."
   },
   "signedOut": {
-    "recipeLost": "Sua sessão terminou antes de as alterações em “{title}” serem salvas, então elas foram perdidas."
+    "recipeLost": "Sua sessão terminou antes de as alterações em “{title}” serem salvas, então elas foram perdidas.",
+    "recipeWaiting": "Sua sessão terminou antes de “{title}” ser salva. Entre novamente aqui para restaurá-la.",
+    "recipeRestored": "Suas alterações não salvas em “{title}” foram restauradas."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Não foi possível carregar as matérias-primas que você tem. Tente novamente.",
-    "saveFailed": "Não foi possível salvar as matérias-primas que você tem. Tente novamente."
+    "saveFailed": "Não foi possível salvar as matérias-primas que você tem. Tente novamente.",
+    "onHand": "Em estoque",
+    "manageOnHand": "Marcar matérias-primas em estoque",
+    "savePool": "Salvar como minhas matérias-primas em estoque",
+    "saved": "Salvo nas suas matérias-primas em estoque."
   },
   "notice": {
     "label": "Sobre esta tradução",
@@ -416,5 +423,8 @@
     "glassFormers": "Formadores de vidro - RO₂",
     "wildcards": "Coringas",
     "ratio": "Razão entre sílica e alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Abrir e ajustar na calculadora"
   }
 }

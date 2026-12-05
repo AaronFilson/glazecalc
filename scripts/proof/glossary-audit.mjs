@@ -110,6 +110,7 @@ export function detectEnglishLeak(rec, allowSet) {
   if (!rec.english || rec.english.length < 24) return null;
   // Poison-centre names (safety scope) and bibliographic Sources sections intentionally keep original names/titles.
   if (
+    rec.surface === 'material-names' ||
     rec.scope === 'safety' ||
     rec.key === 'names' ||
     rec.key === 'origin' ||
@@ -180,11 +181,13 @@ export function auditLanguage(language, { root = ROOT, rulesPath = RULES_PATH } 
     const leak = detectEnglishLeak(rec, allowSet);
     if (leak) englishLeaks.push(leak);
 
-    for (const ff of falseFriends) {
-      if (ff.englishIncludes && !rec.english.toLowerCase().includes(ff.englishIncludes.toLowerCase())) continue;
-      if (ff.englishExcludes && rec.english.toLowerCase().includes(ff.englishExcludes.toLowerCase())) continue;
-      if (ff.rx.test(rec.translated)) {
-        falseFriendHits.push(`${rec.label}: ${ff.message}`);
+    if (!(rec.surface === 'material-names' && rec.key.endsWith('.aliases'))) {
+      for (const ff of falseFriends) {
+        if (ff.englishIncludes && !rec.english.toLowerCase().includes(ff.englishIncludes.toLowerCase())) continue;
+        if (ff.englishExcludes && rec.english.toLowerCase().includes(ff.englishExcludes.toLowerCase())) continue;
+        if (ff.rx.test(rec.translated)) {
+          falseFriendHits.push(`${rec.label}: ${ff.message}`);
+        }
       }
     }
 

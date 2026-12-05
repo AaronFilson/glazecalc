@@ -60,7 +60,8 @@
     "accountTitle": "アカウントと設定",
     "trash": "ごみ箱",
     "signOut": "ログアウト",
-    "createAccount": "無料アカウントを作成"
+    "createAccount": "無料アカウントを作成",
+    "tryCalculator": "計算ツールを試す"
   },
   "trial": {
     "label": "お試し利用中",
@@ -73,7 +74,9 @@
     "discardFailed": "お試しを破棄できませんでした。もう一度お試しください。"
   },
   "signedOut": {
-    "recipeLost": "「{title}」の変更が保存される前にログアウトされたため、変更は失われました。"
+    "recipeLost": "「{title}」の変更が保存される前にログアウトされたため、変更は失われました。",
+    "recipeWaiting": "「{title}」が保存される前にセッションが終了しました。復元するには、ここから再ログインしてください。",
+    "recipeRestored": "「{title}」の未保存の変更を復元しました。"
   },
   "footer": {
     "site": "サイト",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "手持ちの原料を取得できませんでした。もう一度お試しください。",
-    "saveFailed": "手持ちの原料を保存できませんでした。もう一度お試しください。"
+    "saveFailed": "手持ちの原料を保存できませんでした。もう一度お試しください。",
+    "onHand": "手持ち",
+    "manageOnHand": "手持ちの原料を設定",
+    "savePool": "手持ちの原料として保存",
+    "saved": "手持ちの原料に保存しました。"
   },
   "notice": {
     "label": "この翻訳について",
@@ -416,5 +423,8 @@
     "glassFormers": "ガラス形成成分 – RO₂",
     "wildcards": "その他の酸化物",
     "ratio": "シリカ・アルミナ比: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "計算ツールで開いて調整"
   }
 }

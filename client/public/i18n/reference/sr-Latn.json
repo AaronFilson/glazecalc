@@ -6,7 +6,9 @@
     "lead": "Ukupno {count} sirovina u standardnoj biblioteci aplikacije Glazecalc, od feldspata i glina do frita i izvora bora, svaka sa svojom oksidnom analizom i opasnostima.",
     "intro": "Svaki recept u aplikaciji Glazecalc može da koristi ove sirovine. Svaka stranica daje oksidnu analizu i jedinični doprinos iz kojih Glazecalc računa, opasnosti onako kako ih biblioteka beleži i odakle potiču podaci.",
     "careAbout": "Pre nego što rukujete bilo kojom sirovinom za glazure, pročitajte vodiče <mixing>Bezbedno mešanje i ventilacija</mixing> i <home>Ne otrujte svoju porodicu</home>.",
-    "own": "Vaše sopstvene sirovine, sačuvane na vašem nalogu, nalaze se na <own>stranici Sirovine</own>. <cones>Tablica kupa</cones> navodi temperature kupa."
+    "own": "Vaše sopstvene sirovine, sačuvane na vašem nalogu, nalaze se na <own>stranici Sirovine</own>. <cones>Tablica kupa</cones> navodi temperature kupa.",
+    "filterLabel": "Filtriraj sirovine",
+    "filterPlaceholder": "Naziv, sinonim ili formula"
   },
   "material": {
     "lead": "Standardna sirovina u biblioteci aplikacije Glazecalc: njena oksidna analiza, jedinični doprinos i opasnosti.",
@@ -47,7 +49,8 @@
     "useHeading": "Koristite je u receptu",
     "use": "Dodajte sirovinu {name} u recept u kalkulatoru aplikacije Glazecalc da biste videli šta radi Segerovoj formuli glazure.",
     "useLink": "Otvori kalkulator recepata",
-    "allLink": "Sve standardne sirovine"
+    "allLink": "Sve standardne sirovine",
+    "usedInFamous": "Koristi se u čuvenim glazurama"
   },
   "cones": {
     "crumb": "Tablica kupa",

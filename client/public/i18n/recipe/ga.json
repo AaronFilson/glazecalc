@@ -188,7 +188,8 @@
     "blendName": "Déan cumasc as an oideas {title}",
     "share": "Comhroinn",
     "shareName": "Comhroinn {title}",
-    "showWorking": "Taispeáin na céimeanna oibrithe"
+    "showWorking": "Taispeáin na céimeanna oibrithe",
+    "quickStart": "Bain triail as sampla:"
   },
   "analysis": {
     "oldCopy": "Sábháladh an t-ábhar {name} le leagan níos sine den aip Glazecalc, gan a chailliúint ar adhaint (LOI), mar sin fágtar as é. Cuir leis an oideas arís é chun é a áireamh.",
@@ -340,7 +341,11 @@
     "showCostHelp": "As de réir réamhshocraithe, ionas nach dtaispeánann ticéad a thugtar do dhuine praghsanna. Úsáideann sé na praghsanna a choinnítear le do chuntas.",
     "cost": "Costas baisce {cost}: {perUnit} an {unit, select, lb {punt} other {cileagram}} de ghlónra tirim, ábhair datha agus breiseáin san áireamh.",
     "costPartial": "Is é {cost} costas na n-ábhar a bhfuil praghas orthu. Níl aon phraghas ar na hábhair seo: {list}.",
-    "worked": "Na céimeanna oibrithe: conas a thagann an fhoirmle Seger as na méideanna, céim ar chéim, mar bhileog oibre"
+    "worked": "Na céimeanna oibrithe: conas a thagann an fhoirmle Seger as na méideanna, céim ar chéim, mar bhileog oibre",
+    "showQr": "Priontáil cód QR chun an t-oideas seo a oscailt",
+    "qrAlt": "Cód QR chun “{title}” a oscailt",
+    "copyMarkdown": "Cóipeáil mar Markdown",
+    "markdownCopied": "Cóipeáilte mar Markdown."
   },
   "cost": {
     "heading": "Costas",
@@ -629,7 +634,8 @@
     "loi": "Cailliúint ar adhaint",
     "expansion": "Forbairt theirmeach, ríofa",
     "expansionValue": "{value} ×10⁻⁶ an °C",
-    "expansionNote": "Meastachán chun glónraí a chur i gcomparáid is ea an fhorbairt, ní luach tomhaiste: céatadán meáchain gach ocsaíde bácáilte méadaithe faoina chomhéifeacht, le comhéifeachtaí Digitalfire (a úsáideann Glazy freisin, tar éis West agus Gerrow). Is cinnte níos mó an treo ina n-athraíonn sé ó ghlónra amháin go ceann eile ná cé mhéad a athraíonn sé."
+    "expansionNote": "Meastachán chun glónraí a chur i gcomparáid is ea an fhorbairt, ní luach tomhaiste: céatadán meáchain gach ocsaíde bácáilte méadaithe faoina chomhéifeacht, le comhéifeachtaí Digitalfire (a úsáideann Glazy freisin, tar éis West agus Gerrow). Is cinnte níos mó an treo ina n-athraíonn sé ó ghlónra amháin go ceann eile ná cé mhéad a athraíonn sé.",
+    "checksHeading": "Rudaí le faire orthu"
   },
   "limits": {
     "heading": "Teorainneacha",
@@ -995,7 +1001,10 @@
     "failed": "Níorbh fhéidir an t-oideas a oscailt díreach anois. Bain triail eile as.",
     "retry": "Bain triail eile as",
     "about": "Is áireamhán glónra saor in aisce do photadóirí é Glazecalc.",
-    "aboutLink": "Maidir le Glazecalc"
+    "aboutLink": "Maidir le Glazecalc",
+    "saveCopy": "Sábháil cóip i mo chuid oideas",
+    "savedCopy": "Sábháilte i do chuid oideas.",
+    "batchPlaceholder": "m.sh. 1000"
   },
   "firing": {
     "heading": "Bácáil",

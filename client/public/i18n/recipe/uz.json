@@ -188,7 +188,8 @@
     "blendName": "{title} retseptidan aralashma tuzish",
     "share": "Ulashish",
     "shareName": "{title} retseptini ulashish",
-    "showWorking": "Hisoblash bosqichlarini koʻrsatish"
+    "showWorking": "Hisoblash bosqichlarini koʻrsatish",
+    "quickStart": "Namuna bilan sinab koʻring:"
   },
   "analysis": {
     "oldCopy": "{name} Glazecalc ning eskiroq versiyasi bilan LOI siz saqlangan, shuning uchun u hisobga olinmadi. Uni hisoblash uchun retseptga qaytadan qoʻshing.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Birovga berilgan varaqada narxlar koʻrinmasligi uchun sukut boʻyicha oʻchirilgan. Hisobingizda saqlangan narxlardan foydalanadi.",
     "cost": "Qorishma narxi {cost}: quruq sirning bir {unit, select, lb {funti} other {kilogrammi}} uchun {perUnit}, boʻyovchilar va qoʻshimchalar bilan.",
     "costPartial": "Narxlangan materiallar narxi {cost}. {list} uchun narx yoʻq.",
-    "worked": "Hisoblash bosqichlari: Seger formulasi miqdorlardan qanday chiqishi, bosqichma-bosqich, ish varaqasi sifatida"
+    "worked": "Hisoblash bosqichlari: Seger formulasi miqdorlardan qanday chiqishi, bosqichma-bosqich, ish varaqasi sifatida",
+    "showQr": "Bu retseptni ochish uchun QR-kodni chop etish",
+    "qrAlt": "{title} retseptini ochish uchun QR-kod",
+    "copyMarkdown": "Markdown sifatida nusxa olish",
+    "markdownCopied": "Markdown sifatida nusxa olindi."
   },
   "cost": {
     "heading": "Narx",
@@ -629,7 +634,8 @@
     "loi": "Qizdirishdagi yoʻqotish",
     "expansion": "Issiqlikdan kengayish, hisoblangan",
     "expansionValue": "{value} ×10⁻⁶ / °C",
-    "expansionNote": "Kengayish oʻlchangan qiymat emas, sirlarni taqqoslash uchun taxminiy bahodir: har bir pishirilgan oksidning ogʻirlik foizi uning koeffitsiyentiga koʻpaytiriladi, Digitalfire koeffitsiyentlari bilan (Glazy ham West va Gerrow dan keyin shularni ishlatadi). Bir sirdan boshqasiga qaysi tomonga siljishi qanchaga siljishidan ishonchliroq."
+    "expansionNote": "Kengayish oʻlchangan qiymat emas, sirlarni taqqoslash uchun taxminiy bahodir: har bir pishirilgan oksidning ogʻirlik foizi uning koeffitsiyentiga koʻpaytiriladi, Digitalfire koeffitsiyentlari bilan (Glazy ham West va Gerrow dan keyin shularni ishlatadi). Bir sirdan boshqasiga qaysi tomonga siljishi qanchaga siljishidan ishonchliroq.",
+    "checksHeading": "Nimalarga eʼtibor berish kerak"
   },
   "limits": {
     "heading": "Chegaralar",
@@ -995,7 +1001,10 @@
     "failed": "Hozircha retseptni ochib boʻlmadi. Qaytadan urinib koʻring.",
     "retry": "Qaytadan urinib koʻring",
     "about": "Glazecalc — kulollar uchun bepul sir kalkulyatori.",
-    "aboutLink": "Glazecalc haqida"
+    "aboutLink": "Glazecalc haqida",
+    "saveCopy": "Retseptlarimga nusxa sifatida saqlash",
+    "savedCopy": "Retseptlaringizga saqlandi.",
+    "batchPlaceholder": "masalan, 1000"
   },
   "firing": {
     "heading": "Pishirish",

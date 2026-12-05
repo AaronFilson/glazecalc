@@ -1,8 +1,8 @@
 import { Location } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, effect, inject, signal } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { TranslocoDirective, translate } from '@jsverse/transloco';
+import { TranslocoDirective, TranslocoService, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { map } from 'rxjs';
 import { OXIDE_GROUPS, formatFormula, materialWeights, oxidesGivenIn } from '../../../../lib/chemistry';
@@ -10,6 +10,7 @@ import type { MaterialWeights } from '../../../../lib/chemistry';
 import { AuthService } from '../../core/auth.service';
 import { Material } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
+import { ShelfService } from '../../core/shelf.service';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
 import { fixed, listOf, upTo } from '../../shared/format';
@@ -18,9 +19,17 @@ import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
 import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
 import { withDescriptionSummary } from '../../i18n/titles';
+import { libraryKey } from '../recipe/recipe-library';
 import { SHORT_NAME } from './material-route';
 import { REFERENCE_LANGUAGE_LIST, referenceText } from './reference-text';
-import { materialDescriptionSummary, materialNamed, materialPath } from './standard-materials';
+import {
+  FAMOUS_BY_MATERIAL,
+  localizedMaterialLabel,
+  materialDescriptionSummary,
+  materialNamed,
+  materialPath,
+  materialSlug
+} from './standard-materials';
 
 /** One oxide of a material: what its record gives, and what it adds to a recipe's unity formula. */
 export interface OxideRow {
@@ -103,7 +112,7 @@ const NO_FLUX_NOTES = {
   template: `<ng-container *transloco="let t">
     <gc-structured-data [data]="structured()" />
     <gc-breadcrumb [crumbs]="crumbs()" />
-    <gc-page-header [title]="material().name" [lead]="t('reference.material.lead')" />
+    <gc-page-header [title]="displayName()" [lead]="t('reference.material.lead')" />
     @if (!translated()) {
       <p class="guide-note">{{ t('reference.notTranslated') }}</p>
     }
@@ -121,9 +130,20 @@ const NO_FLUX_NOTES = {
           <dt>{{ t('reference.material.formula') }}</dt>
           <dd translate="no">{{ formula() }}</dd>
         }
-        @if (material().aliases?.length) {
+        @if (alsoCalledItems().length) {
           <dt>{{ t('reference.material.alsoCalled') }}</dt>
-          <dd>{{ aliases() }}</dd>
+          <dd>
+            @for (item of alsoCalledItems(); track item.name; let last = $last) {
+              @if (item.path) {
+                <a [routerLink]="item.path">{{ item.name }}</a>
+              } @else {
+                <span>{{ item.name }}</span>
+              }
+              @if (!last) {
+                <span>, </span>
+              }
+            }
+          </dd>
         }
         @if (material().manufacturer) {
           <dt>{{ t('reference.material.madeBy') }}</dt>
@@ -138,9 +158,11 @@ const NO_FLUX_NOTES = {
           <dd>
             @for (item of similar(); track item.name; let last = $last) {
               @if (item.path) {
-                <a [routerLink]="item.path">{{ item.name }}</a>
+                <bdi
+                  ><a [routerLink]="item.path">{{ item.name }}</a></bdi
+                >
               } @else {
-                <span>{{ item.name }}</span>
+                <bdi>{{ item.name }}</bdi>
               }
               @if (!last) {
                 <span>, </span>
@@ -153,10 +175,25 @@ const NO_FLUX_NOTES = {
           <dd>
             @for (item of replaces(); track item.name; let last = $last) {
               @if (item.path) {
-                <a [routerLink]="item.path">{{ item.name }}</a>
+                <bdi
+                  ><a [routerLink]="item.path">{{ item.name }}</a></bdi
+                >
               } @else {
-                <span>{{ item.name }}</span>
+                <bdi>{{ item.name }}</bdi>
               }
+              @if (!last) {
+                <span>, </span>
+              }
+            }
+          </dd>
+        }
+        @if (usedInFamous().length) {
+          <dt>{{ t('reference.material.usedInFamous') }}</dt>
+          <dd>
+            @for (glaze of usedInFamous(); track glaze.slug; let last = $last) {
+              <bdi
+                ><a [routerLink]="'/famous-glazes/' + glaze.slug">{{ glaze.name }}</a></bdi
+              >
               @if (!last) {
                 <span>, </span>
               }
@@ -272,7 +309,24 @@ const NO_FLUX_NOTES = {
           >{{ t('reference.material.useLink') }}</a
         >
         <a class="btn btn-light border all-link" routerLink="/materials">{{ t('reference.material.allLink') }}</a>
+        @if (auth.shownSession()) {
+          <button
+            id="material-on-shelf"
+            type="button"
+            class="btn all-link"
+            [class.btn-success]="onShelf()"
+            [class.btn-light]="!onShelf()"
+            [class.border]="!onShelf()"
+            [attr.aria-pressed]="shelf.keys() !== null ? onShelf() : null"
+            (click)="toggleShelf()"
+          >
+            {{ t('shelf.onHand') }}
+          </button>
+        }
       </p>
+      @if (shelf.problem()) {
+        <p class="text-danger small" role="alert">{{ shelf.problem() }}</p>
+      }
       @if (!auth.shownSession() || auth.shownTrial()) {
         <p>
           <a id="material-signup" class="btn btn-success" routerLink="/signup" [queryParams]="{ next: path() }">{{
@@ -307,8 +361,10 @@ const NO_FLUX_NOTES = {
 })
 export class MaterialInfoPage {
   private readonly route = inject(ActivatedRoute);
+  private readonly transloco = inject(TranslocoService);
   protected readonly language = inject(PAGE_LANGUAGE);
   private readonly referenceLanguages = inject(REFERENCE_LANGUAGE_LIST);
+  protected readonly shelf = inject(ShelfService);
   protected readonly formatFormula = formatFormula;
   protected readonly fixed = fixed;
   protected readonly upTo = upTo;
@@ -316,6 +372,28 @@ export class MaterialInfoPage {
   protected readonly material = toSignal(this.route.data.pipe(map((data) => data['material'] as Material)), {
     requireSync: true
   });
+  protected readonly slug = computed(() => materialSlug(this.material().name));
+  /** Whether the page is in a language the reference pages are translated into (English is). */
+  protected readonly translated = computed(() => this.referenceLanguages.includes(this.language));
+  private readonly messageOf = (prefix: string): string | undefined => {
+    if (!this.translated() || this.language === 'en') return undefined;
+    const dict = this.transloco.getTranslation(this.language);
+    const val = dict[`materials.${prefix}.${this.slug()}`];
+    return typeof val === 'string' && val.trim() ? val : undefined;
+  };
+  protected readonly localizedName = computed(() => this.messageOf('name'));
+  protected readonly localizedAliases = computed(() => {
+    const raw = this.messageOf('alias');
+    return raw
+      ? raw
+          .split('\t')
+          .map((s) => s.trim())
+          .filter(Boolean)
+      : [];
+  });
+  protected readonly displayName = computed(() =>
+    localizedMaterialLabel(this.material(), this.translated() ? this.language : 'en', this.localizedName())
+  );
   protected readonly analysis = computed(() => analysisOf(this.material()));
   protected readonly flux = computed(() => hasFlux(this.material()));
   /** Whether its oxides are weight percent, as the chemistry reads them (a record may keep 'Percent'), or moles. */
@@ -331,10 +409,43 @@ export class MaterialInfoPage {
   protected readonly formula = computed(() => formatFormula(this.material().rawformula));
   protected readonly kind = computed(() => CATEGORY_LABELS[this.material().category ?? 'other'] ?? '');
   protected readonly status = computed(() => statusText(this.material()));
-  protected readonly aliases = computed(() => listOf(this.material().aliases ?? [], 'unit'));
+  protected readonly alsoCalledItems = computed(() => {
+    const mat = this.material();
+    const selfSlug = this.slug();
+    const relatedRaw = (mat as Material & { relatedTo?: string | string[] }).relatedTo;
+    const related = Array.isArray(relatedRaw)
+      ? relatedRaw
+      : typeof relatedRaw === 'string'
+        ? relatedRaw
+            .split(',')
+            .map((s) => s.trim())
+            .filter(Boolean)
+        : [];
+    const seen = new Set<string>([mat.name.toLowerCase(), this.displayName().toLowerCase()]);
+    const out: Array<{ name: string; path: string | null }> = [];
+    for (const rawName of [...this.localizedAliases(), ...(mat.aliases ?? []), ...related]) {
+      const clean = rawName.trim();
+      if (!clean || seen.has(clean.toLowerCase())) continue;
+      seen.add(clean.toLowerCase());
+      const found = materialNamed(clean);
+      const path = found && materialSlug(found.name) !== selfSlug ? materialPath(found) : null;
+      out.push({ name: clean, path });
+    }
+    return out;
+  });
+  protected readonly usedInFamous = computed<ReadonlyArray<{ slug: string; name: string }>>(() => {
+    const raw = this.messageOf('famous');
+    if (raw) {
+      try {
+        const parsed = JSON.parse(raw) as Array<{ slug: string; name: string }>;
+        if (Array.isArray(parsed)) return parsed;
+      } catch {
+        // Fall back to English famous-glaze map.
+      }
+    }
+    return FAMOUS_BY_MATERIAL[this.slug()] ?? [];
+  });
   protected readonly regions = computed(() => listOf(this.material().region ?? [], 'unit'));
-  /** Whether the page is in a language the reference pages are translated into (English is). */
-  protected readonly translated = computed(() => this.referenceLanguages.includes(this.language));
   private readonly textOf = (text: string) => referenceText(text, 'materials', this.language, this.referenceLanguages);
   protected readonly notes = computed(() => {
     const notes = this.material().notes;
@@ -372,7 +483,33 @@ export class MaterialInfoPage {
    */
   protected readonly recipeAddress = inject(Location).prepareExternalUrl('/recipe');
   /** A guide's name from its page title: "How to make a glaze - Glazecalc" is "How to make a glaze". */
-  protected readonly guideTitle = (title: string): string => title.replace(/ - Glazecalc$/, '');
+  protected readonly guideTitle = withoutBrand;
+
+  constructor() {
+    effect(() => {
+      if (this.auth.shownSession()) void this.shelf.load();
+    });
+  }
+
+  protected onShelf(): boolean {
+    const keys = this.shelf.keys() ?? [];
+    const mat = this.material();
+    return keys.includes(libraryKey(mat)) || keys.includes('name:' + mat.name);
+  }
+
+  protected async toggleShelf(): Promise<void> {
+    if (this.shelf.keys() === null) {
+      await this.shelf.load();
+    }
+    const current = this.shelf.keys();
+    if (current === null) return;
+    const mat = this.material();
+    const key = libraryKey(mat);
+    const altKey = 'name:' + mat.name;
+    const present = current.includes(key) || current.includes(altKey);
+    const next = present ? current.filter((k) => k !== key && k !== altKey) : [...current, key];
+    await this.shelf.save(next);
+  }
 
   /**
    * The main button: a new recipe with this material in it, on the recipe page. A visitor
@@ -404,16 +541,21 @@ export class MaterialInfoPage {
   /** What search engines read about the page (shared/structured-data.ts). */
   protected readonly structured = computed(() => {
     const material = this.material();
-    const { name } = material;
-    const params = { name };
+    const displayName = this.displayName();
+    const params = { name: displayName };
     const summary = materialDescriptionSummary(material);
-    const preferLong = name.length <= SHORT_NAME && summary.length <= 12;
+    const preferLong = displayName.length <= SHORT_NAME && summary.length <= 12;
     const primary = translate(preferLong ? marker('meta.materialInfoLong') : marker('meta.materialInfo'), params);
-    let description = withDescriptionSummary(primary, summary, name);
+    let description = withDescriptionSummary(primary, summary, displayName);
     if (preferLong && summary && description === primary) {
-      description = withDescriptionSummary(translate(marker('meta.materialInfo'), params), summary, name);
+      description = withDescriptionSummary(translate(marker('meta.materialInfo'), params), summary, displayName);
     }
     const title = withoutBrand(translate('titles.materialInfo', params));
+    const alternates = [
+      ...new Set(
+        [material.name, ...this.localizedAliases(), ...(material.aliases ?? [])].map((s) => s.trim()).filter(Boolean)
+      )
+    ].filter((alt) => alt.toLowerCase() !== displayName.toLowerCase());
     // At the page's own address in a language it is translated into (lib/pages.js); the English in any other.
     return referencePage(
       title,
@@ -421,7 +563,8 @@ export class MaterialInfoPage {
       materialPath(material),
       this.crumbs(),
       'WebPage',
-      this.translated() ? this.language : 'en'
+      this.translated() ? this.language : 'en',
+      alternates.length ? { alternateName: alternates } : {}
     );
   });
 
@@ -429,6 +572,6 @@ export class MaterialInfoPage {
   protected readonly crumbs = computed<Crumb[]>(() => [
     { name: 'Glazecalc', path: '/' },
     { name: translate('reference.materials.crumb'), path: '/materials' },
-    { name: this.material().name, path: materialPath(this.material()) }
+    { name: this.displayName(), path: materialPath(this.material()) }
   ]);
 }

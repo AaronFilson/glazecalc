@@ -60,7 +60,8 @@
     "accountTitle": "Su cuenta y ajustes",
     "trash": "Papelera",
     "signOut": "Cerrar sesión",
-    "createAccount": "Crear una cuenta gratuita"
+    "createAccount": "Crear una cuenta gratuita",
+    "tryCalculator": "Probar la calculadora"
   },
   "trial": {
     "label": "Su periodo de prueba",
@@ -73,7 +74,9 @@
     "discardFailed": "No se ha podido descartar la prueba. Inténtelo de nuevo."
   },
   "signedOut": {
-    "recipeLost": "Se ha cerrado su sesión antes de guardar los cambios de «{title}», así que se han perdido."
+    "recipeLost": "Se ha cerrado su sesión antes de guardar los cambios de «{title}», así que se han perdido.",
+    "recipeWaiting": "Su sesión terminó antes de que se guardara «{title}». Vuelva a iniciar sesión aquí para recuperarla.",
+    "recipeRestored": "Se han recuperado sus cambios sin guardar en «{title}»."
   },
   "footer": {
     "site": "Sitio",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "No se han podido obtener sus materiales disponibles. Inténtelo de nuevo.",
-    "saveFailed": "No se han podido guardar sus materiales disponibles. Inténtelo de nuevo."
+    "saveFailed": "No se han podido guardar sus materiales disponibles. Inténtelo de nuevo.",
+    "onHand": "Disponible",
+    "manageOnHand": "Marcar materiales disponibles",
+    "savePool": "Guardar como mis materiales disponibles",
+    "saved": "Se ha guardado en sus materiales disponibles."
   },
   "notice": {
     "label": "Acerca de esta traducción",
@@ -416,5 +423,8 @@
     "glassFormers": "Formadores de vidrio - RO₂",
     "wildcards": "Otros óxidos",
     "ratio": "Relación sílice/alúmina: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Abrir y ajustar en la calculadora"
   }
 }

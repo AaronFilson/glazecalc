@@ -297,4 +297,11 @@ export class SavedRecipes {
     }
     if (!this.moreOpen().has(id)) this.moreOpen.update((set) => toggled(set, id));
   }
+
+  /** Lists a saved recipe, opens its More, and expands its Share panel. */
+  openShare(id: string): void {
+    this.showMore(id);
+    this.shareOpen.set(id);
+    focusWhenDrawn(this.injector, 'share-heading-' + id, 'share-heading-' + id, null);
+  }
 }

@@ -10,7 +10,16 @@ import { askBeforeLeaving } from '../../core/leave.guard';
 import { Additive, Material, Recipe, RecipeMaterial } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { PreferencesService } from '../../core/preferences.service';
-import { answer, API, fieldProblem, httpMock, settle, testProviders, text } from '../../testing/test-providers';
+import {
+  answer,
+  API,
+  fieldProblem,
+  httpMock,
+  settle,
+  testProviders,
+  text,
+  waitFor
+} from '../../testing/test-providers';
 import { MOLAR_MASS } from '../../../../lib/chemistry';
 import { RecipeError } from '../../../../lib/recipe/messages';
 import { formatLocale } from '../../shared/format';
@@ -3624,6 +3633,151 @@ describe('RecipePage', () => {
         answer('/materials/getStandard', [WHITING, SILICA, G200]);
         await settle(fixture);
         expect(text(fixture, '.recipe-shelf .library')).toContain('G-200 EU Feldspar');
+      });
+    });
+
+    describe('starter presets, query deep links, and editor share shortcut', () => {
+      it('loads Leach 4321 and Cone 6 Clear starter presets into an empty editor', async () => {
+        const { fixture, page } = await create([]);
+        await page['loadStarter']('leach');
+        await settle(fixture);
+        expect(page['title']()).toBe('Leach 4321 Celadon');
+        expect(page['lines']().length).toBe(4);
+
+        await page['loadStarter']('cone6');
+        await settle(fixture);
+        expect(page['title']()).toBe('Cone 6 Clear');
+        expect(page['lines']().length).toBe(5);
+      });
+
+      it('opens a material by ?material= slug, famous glazes (lead-free and lead) by ?famous= slug, and delegates shareCurrent', async () => {
+        const saved: Recipe = { _id: 'r1', title: 'Saved Clear', materials: [{ ...SILICA, amount: '50' }] };
+        const { fixture, page } = await create([saved]);
+        await page['openMaterialParam']('silica');
+        await settle(fixture);
+        expect(page['title']()).toBe('Silica');
+        expect(page['lines']().length).toBe(1);
+
+        // Reset lines to empty and open a lead-free famous glaze via ?famous=.
+        page['reset']();
+        await settle(fixture);
+        const opening = page['openFamousParam']('shino');
+        const shinoReq = await waitFor(() => httpMock().expectOne('/i18n/famous-glazes/en/shino.json'));
+        shinoReq.flush({
+          slug: 'shino',
+          names: { en: 'Shino' },
+          native: { name: '志野', lang: 'ja' },
+          lead: false,
+          firing: { cone: '10', atmosphere: 'reduction' },
+          recipe: {
+            lines: [
+              { record: WHITING, amount: 20 },
+              { record: SILICA, amount: 80 }
+            ],
+            additives: []
+          },
+          versions: {}
+        });
+        await opening;
+        await settle(fixture);
+        expect(page['title']()).toBe('Shino');
+
+        // Lead famous glaze opens its lead-free version instead.
+        page['reset']();
+        await settle(fixture);
+        const openingLead = page['openFamousParam']('iznik');
+        const iznikReq = await waitFor(() => httpMock().expectOne('/i18n/famous-glazes/en/iznik.json'));
+        iznikReq.flush({
+          slug: 'iznik',
+          names: { en: 'İznik' },
+          native: { name: 'İznik', lang: 'tr' },
+          lead: true,
+          firing: { celsius: 950, atmosphere: 'oxidation' },
+          leadFree: { tested: false, note: { en: '' }, celsius: 1050, additives: [], prefer: [] },
+          versions: {
+            US: {
+              verdict: 'close',
+              lines: [
+                ['Ferro Frit 3110', 75],
+                ['Silica', 25]
+              ]
+            }
+          }
+        });
+        await openingLead;
+        await settle(fixture);
+        expect(page['title']()).toContain('İznik');
+        // Uses leadFree.celsius (1050 °C), never the historic lead glaze's 950 °C.
+        expect(page['firedAt']()?.low).toBe('1050');
+
+        // Editor shareCurrent delegates to savedList.openShare.
+        page['open'](saved);
+        await settle(fixture);
+        page['shareCurrent']('r1');
+        await settle(fixture);
+        httpMock()
+          .expectOne(API + '/share/recipe/r1')
+          .flush({ shared: false });
+        await settle(fixture);
+      });
+
+      it('persists session-expiry recovery across sessionStorage for OAuth, clears it on trial/mismatch, and runs Match with what I have on pendingAction=shelf', async () => {
+        const pending = TestBed.inject(PendingRecipeService);
+        pending.put(
+          {
+            _id: 'r1',
+            title: 'Draft Celadon',
+            materials: [
+              { ...SILICA, amount: '40' },
+              { ...WHITING, amount: '60' }
+            ]
+          },
+          { ownerEmail: 'alice@example.com' }
+        );
+        expect(sessionStorage.getItem('gcPendingRecovery')).toContain('alice@example.com');
+
+        // Rehydrates a fresh PendingRecipeService (simulating return from full-page OAuth redirect).
+        const rehydrated = new PendingRecipeService();
+        expect(rehydrated.isRecovery()).toBe(true);
+        rehydrated.verifyOwner('alice@example.com');
+        expect(rehydrated.peek()?.title).toBe('Draft Celadon');
+        // Different account or guest trial wipes both memory and sessionStorage.
+        rehydrated.verifyOwner('bob@example.com');
+        expect(rehydrated.peek()).toBeNull();
+        expect(sessionStorage.getItem('gcPendingRecovery')).toBeNull();
+
+        // Expired TTL and malformed JSON in sessionStorage are discarded cleanly.
+        sessionStorage.setItem('gcPendingRecovery', JSON.stringify({ ownerEmail: 'a@b.c', at: 1, recipe: {} }));
+        expect(new PendingRecipeService().peek()).toBeNull();
+        expect(sessionStorage.getItem('gcPendingRecovery')).toBeNull();
+        sessionStorage.setItem('gcPendingRecovery', '{corrupt');
+        expect(new PendingRecipeService().peek()).toBeNull();
+        sessionStorage.removeItem('gcPendingRecovery');
+
+        // Handed recipe with action='shelf' waits for libraries, loads shelf, and matches automatically.
+        pending.put(
+          {
+            title: 'Shared Glaze',
+            materials: [
+              { ...SILICA, amount: '50' },
+              { ...WHITING, amount: '50' }
+            ]
+          },
+          { action: 'shelf' }
+        );
+        const shelfFixture = TestBed.createComponent(RecipePage);
+        await shelfFixture.whenStable();
+        answer('/materials/getStandard', [WHITING, SILICA, DOLOMITE, HALF]);
+        answer('/materials/getAll', []);
+        answer('/additives/getAll', []);
+        answer('/additives/getStandard', [IRON]);
+        answer('/recipe/getAll', []);
+        const shelfReq = await waitFor(() => httpMock().expectOne(API + '/shelf'));
+        shelfReq.flush({ shelf: ['name:Silica', 'name:Whiting'] });
+        await settle(shelfFixture);
+        const shelfPage = shelfFixture.componentInstance as unknown as Page;
+        expect(shelfPage['fixFoldOpen']()).toBe(true);
+        expect(shelfPage['title']()).toContain('Shared Glaze');
       });
     });
   });

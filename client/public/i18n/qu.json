@@ -60,7 +60,8 @@
     "accountTitle": "Cuentayki, allichanakunapas",
     "trash": "Q'upa",
     "signOut": "Lluqsiy",
-    "createAccount": "Mana qullqiyuq cuentata kichay"
+    "createAccount": "Mana qullqiyuq cuentata kichay",
+    "tryCalculator": "Calculadorata pruebay"
   },
   "trial": {
     "label": "Pruebayki",
@@ -73,7 +74,9 @@
     "discardFailed": "Manam pruebata wikch'uyta atikurqanchu. Ama hina kaspa, yapamanta ruray."
   },
   "signedOut": {
-    "recipeLost": "\"{title}\" ruranapi t'ikrasqaykikuna manaraq waqaychasqa kachkhaptinmi lluqsichisqa karqanki, chaymi chinkarqan."
+    "recipeLost": "\"{title}\" ruranapi t'ikrasqaykikuna manaraq waqaychasqa kachkhaptinmi lluqsichisqa karqanki, chaymi chinkarqan.",
+    "recipeWaiting": "\"{title}\" manaraq waqaychasqa kachkaptinmi sesionniyki tukukurqan. Kutichinaykipaq kaypi yapamanta yaykuy.",
+    "recipeRestored": "\"{title}\" ruranapi mana waqaychasqa t’ikrasqaykikuna kutichisqañam."
   },
   "footer": {
     "site": "Web",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Kapuq materialniykikunata manam apamuyta atikurqanchu. Ama hina kaspa, yapamanta ruray.",
-    "saveFailed": "Kapuq materialniykikunata manam waqaychayta atikurqanchu. Ama hina kaspa, yapamanta ruray."
+    "saveFailed": "Kapuq materialniykikunata manam waqaychayta atikurqanchu. Ama hina kaspa, yapamanta ruray.",
+    "onHand": "Makiypi kapuq",
+    "manageOnHand": "Makiypi kapuq materialkunata marcay",
+    "savePool": "Makiypi kapuq materialkuna hina waqaychay",
+    "saved": "Makiykipi kapuq materialkunapi waqaychasqañam."
   },
   "notice": {
     "label": "Kay t'ikraymanta",
@@ -416,5 +423,8 @@
     "glassFormers": "Vidrio ruraqkuna - RO₂",
     "wildcards": "Comodinkuna",
     "ratio": "Sílice alúmina tupuy : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Calculadorapi kichaspa allichay"
   }
 }

@@ -34,7 +34,9 @@
     "makingGuide": "Sır nasıl hazırlanır",
     "sourcesHeading": "Kaynaklar",
     "link": "Aç",
-    "opened": "okunma tarihi: {date}"
+    "opened": "okunma tarihi: {date}",
+    "homeSafety": "Ailenizi zehirlemeyin",
+    "relatedHeading": "İlgili ünlü sırlar"
   },
   "local": {
     "heading": "Yerel hammaddelerinizle",

@@ -15,6 +15,7 @@ import {
   checkHanja,
   checkJoiners,
   checkMail,
+  checkMaterialNames,
   checkNormalization,
   checkPersoArabic,
   checkReferenceLanguages,
@@ -38,24 +39,30 @@ const matchesLanguage = (problem, code) =>
   problem.includes(` ${code} `) || problem.includes(`/${code}.md`) || problem.includes(`/${code}.json`);
 
 /** Run Tier 0 structural/script/surface checks once across all target languages. */
-export function runTier0({ includeIcu = true } = {}) {
+export function runTier0({ includeIcu = true, root = ROOT } = {}) {
+  const i18nDir = path.join(root, 'client', 'public', 'i18n');
+  const famousDir = path.join(root, 'data', 'famous-glazes');
+  const materialNamesFile = path.join(root, 'data', 'material-names.json');
+  const mailDir = path.join(root, 'server', 'i18n', 'mail');
+  const glossaries = path.join(root, 'docs', 'translations');
   const problems = [
     ...(includeIcu ? checkTranslations() : []),
-    ...checkGuides(),
-    ...checkGuideTitles(),
-    ...checkFamousGlazes(),
-    ...checkMail(),
-    ...checkHanja(),
-    ...checkDigits(),
-    ...checkScripts(),
-    ...checkNormalization(),
-    ...checkJoiners(),
-    ...checkUrdu(),
-    ...checkPersoArabic(),
-    ...checkBengali(),
-    ...checkReferenceLanguages()
+    ...checkGuides(path.join(i18nDir, 'guides')),
+    ...checkGuideTitles(i18nDir),
+    ...checkFamousGlazes(famousDir),
+    ...checkMaterialNames(materialNamesFile),
+    ...checkMail(mailDir),
+    ...checkHanja({ dir: i18nDir, glossary: path.join(glossaries, 'ko.md'), materialNamesFile }),
+    ...checkDigits(i18nDir),
+    ...checkScripts({ dir: i18nDir, glossaries, mailDir, famousDir, materialNamesFile }),
+    ...checkNormalization(i18nDir),
+    ...checkJoiners(i18nDir),
+    ...checkUrdu(i18nDir),
+    ...checkPersoArabic(i18nDir),
+    ...checkBengali(i18nDir),
+    ...checkReferenceLanguages(i18nDir)
   ];
-  return { problems, mail: mailCoverage() };
+  return { problems, mail: mailCoverage(mailDir) };
 }
 
 /** Run the requested proofing tiers and optionally update `docs/translations/proof/ledger.json`. */
@@ -74,7 +81,7 @@ export async function runProof({
   const registry = loadRegistry();
   const ledger = writeLedger ? loadLedger(ledgerPath) : null;
 
-  const tier0Data = wantTier(0) ? runTier0({ includeIcu }) : null;
+  const tier0Data = wantTier(0) ? runTier0({ includeIcu, root }) : null;
   const results = [];
 
   for (const code of targetLangs) {

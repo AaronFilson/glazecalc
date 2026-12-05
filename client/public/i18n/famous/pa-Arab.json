@@ -34,7 +34,9 @@
     "makingGuide": "گلیز کیویں بنانی اے",
     "sourcesHeading": "ذرائع",
     "link": "کھولو",
-    "opened": "{date} نوں پڑھیا گیا"
+    "opened": "{date} نوں پڑھیا گیا",
+    "homeSafety": "گھر دے لوکاں نوں زہر نہ دیں",
+    "relatedHeading": "متعلقہ مشہور گلیزاں"
   },
   "local": {
     "heading": "آپ دے مقامی مٹیریل نال",

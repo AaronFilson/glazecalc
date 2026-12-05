@@ -188,7 +188,8 @@
     "blendName": "Manaova fifangaroana avy amin’ny {title}",
     "share": "Zarao",
     "shareName": "Zarao ny {title}",
-    "showWorking": "Asehoy ny kajy"
+    "showWorking": "Asehoy ny kajy",
+    "quickStart": "Andramo ohatra iray:"
   },
   "analysis": {
     "oldCopy": "Notahirizin’ny kinova talohan’ny Glazecalc tsy nisy LOI ny {name}, ka nesorina. Ampio indray ao amin’ny recette izy mba hanisana azy.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Maty ho azy, mba tsy hampisehoana vidiny ny tapakila omena olona. Mampiasa ny vidiny voatahiry ao amin’ny kaontinao.",
     "cost": "Vidin’ny andiany {cost}: {perUnit} isaky ny {unit, select, lb {livatra} other {kilao}} émail maina, tafiditra ny mpandoko sy fanampiny.",
     "costPartial": "Mitentina {cost} ny akora misy vidiny. Tsy misy vidiny ho an’ny {list}.",
-    "worked": "Ny kajy: ny fomba ahazoana ny raikipohy UMF avy amin’ny habetsahana, dingana isaky ny dingana, ho taratasy fiasana"
+    "worked": "Ny kajy: ny fomba ahazoana ny raikipohy UMF avy amin’ny habetsahana, dingana isaky ny dingana, ho taratasy fiasana",
+    "showQr": "Atontao ny kaody QR hanokafana ity recette ity",
+    "qrAlt": "Kaody QR hanokafana ny {title}",
+    "copyMarkdown": "Adikao ho Markdown",
+    "markdownCopied": "Voadika ho Markdown."
   },
   "cost": {
     "heading": "Vidiny",
@@ -629,7 +634,8 @@
     "loi": "Fahaverezana amin’ny fandoroana",
     "expansion": "Fitomboana ara-kafanana, nokajiana",
     "expansionValue": "{value} ×10⁻⁶ isaky ny °C",
-    "expansionNote": "Tombana hampitahana émail ny fitomboana ara-kafanana, fa tsy sanda voarefy: ny isan-jaton’ny lanjan’ny ôksida tsirairay nodorana ampitomboina amin’ny kôefisiantany, miaraka amin’ny kôefisiantan’ny Digitalfire (izay ampiasain’ny Glazy koa, avy amin’i West sy Gerrow). Ny lalana iovany avy amin’ny émail iray mankany amin’ny iray hafa no azo antoka kokoa noho ny habeny."
+    "expansionNote": "Tombana hampitahana émail ny fitomboana ara-kafanana, fa tsy sanda voarefy: ny isan-jaton’ny lanjan’ny ôksida tsirairay nodorana ampitomboina amin’ny kôefisiantany, miaraka amin’ny kôefisiantan’ny Digitalfire (izay ampiasain’ny Glazy koa, avy amin’i West sy Gerrow). Ny lalana iovany avy amin’ny émail iray mankany amin’ny iray hafa no azo antoka kokoa noho ny habeny.",
+    "checksHeading": "Izay tokony harahi-maso"
   },
   "limits": {
     "heading": "Fetra",
@@ -995,7 +1001,10 @@
     "failed": "Tsy azo nosokafana izao ny recette. Andramo indray azafady.",
     "retry": "Andramo indray",
     "about": "Kajy émail maimaim-poana ho an’ny mpanefy tanimanga ny Glazecalc.",
-    "aboutLink": "Momba ny Glazecalc"
+    "aboutLink": "Momba ny Glazecalc",
+    "saveCopy": "Tehirizo dika mitovy ao amin’ny recetteko",
+    "savedCopy": "Voatahiry ao amin’ny recettenao.",
+    "batchPlaceholder": "oh. 1000"
   },
   "firing": {
     "heading": "Fandoroana",

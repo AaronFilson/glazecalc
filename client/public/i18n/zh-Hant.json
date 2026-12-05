@@ -60,7 +60,8 @@
     "accountTitle": "您的帳戶與設定",
     "trash": "垃圾桶",
     "signOut": "登出",
-    "createAccount": "建立免費帳戶"
+    "createAccount": "建立免費帳戶",
+    "tryCalculator": "試用計算工具"
   },
   "trial": {
     "label": "您的試用",
@@ -73,7 +74,9 @@
     "discardFailed": "無法捨棄試用。請再試一次。"
   },
   "signedOut": {
-    "recipeLost": "您在儲存對「{title}」的變更之前就已登出，因此這些變更已遺失。"
+    "recipeLost": "您在儲存對「{title}」的變更之前就已登出，因此這些變更已遺失。",
+    "recipeWaiting": "在儲存「{title}」之前，您的工作階段已結束。在此重新登入即可還原。",
+    "recipeRestored": "已還原您對「{title}」尚未儲存的變更。"
   },
   "footer": {
     "site": "網站",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "無法取得您的現有原料。請再試一次。",
-    "saveFailed": "無法儲存您的現有原料。請再試一次。"
+    "saveFailed": "無法儲存您的現有原料。請再試一次。",
+    "onHand": "現有",
+    "manageOnHand": "標記現有原料",
+    "savePool": "儲存為我的現有原料",
+    "saved": "已儲存至您的現有原料。"
   },
   "notice": {
     "label": "關於此翻譯",
@@ -416,5 +423,8 @@
     "glassFormers": "玻璃形成劑 – RO₂",
     "wildcards": "其他氧化物",
     "ratio": "矽鋁比：{ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "在計算工具中開啟並調整"
   }
 }

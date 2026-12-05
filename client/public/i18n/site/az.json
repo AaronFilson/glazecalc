@@ -40,7 +40,15 @@
     "umfGroups": "Əridicilər şiri əridir, alüminium oksid ərintini qatılaşdırır, silisium dioksid isə şüşəni əmələ gətirir. Bu üç qrupu müqayisə etmək bir şirin niyə parlaq, digərinin mat olduğunu və ya birinin niyə axdığını, digərinin yerində qaldığını izah edir və artıq satılmayan xammalı necə əvəz etməyi göstərir.",
     "readAdvice": "Daha çox şir məsləhəti oxuyun",
     "closingHeading": "Hazır olduğunuzda başlayın.",
-    "closingText": "Kalkulyatoru indi sınayın, sonra yaratdığınızı saxlamaq üçün hesab yaradın."
+    "closingText": "Kalkulyatoru indi sınayın, sonra yaratdığınızı saxlamaq üçün hesab yaradın.",
+    "presetLeach": "Leach 4321 şiri",
+    "presetLeachTitle": "Leach 4321 seladon şiri",
+    "presetCone6": "Konus 6 şəffaf",
+    "presetCone6Title": "Konus 6 şəffaf",
+    "presetCone6Caption": "Bor əsaslı konus 6 rəngsiz şəffaf daş keramika şiri, çəki hissələri ilə.",
+    "partsOf": "{name} hissələri",
+    "pasteRecipe": "Resept yapışdır",
+    "resetExample": "Miqdarları sıfırla"
   },
   "about": {
     "title": "Glazecalc haqqında",
@@ -294,7 +302,9 @@
     "contentMissing": "Məsləhəti yazın.",
     "fetchFailed": "Məsləhət məlumatlarını alarkən xəta baş verdi.",
     "saved": "Məsləhət qeydlərinə uğurla əlavə edildi.",
-    "saveFailed": "Məsləhət məlumatlarını göndərərkən xəta baş verdi."
+    "saveFailed": "Məsləhət məlumatlarını göndərərkən xəta baş verdi.",
+    "filterLabel": "Məsləhətləri süzgəcdən keçir",
+    "defectsLink": "Xırda çatlar toru, şirin yığılıb qalması, iynə deşikləri və ya qopub tökülmə görürsünüz? <basics>Şirləmənin əsas prinsipləri bələdçisində şir qüsurları</basics> və <making>Şir necə hazırlanır bələdçisində sınaqdan keçirmə</making> bölmələrinə baxın."
   },
   "assistants": {
     "title": "Glazecalc-ı AI köməkçinizdən istifadə edin",

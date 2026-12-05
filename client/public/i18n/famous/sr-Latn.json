@@ -34,7 +34,9 @@
     "makingGuide": "Kako napraviti glazuru",
     "sourcesHeading": "Izvori",
     "link": "Otvori",
-    "opened": "pročitano {date}"
+    "opened": "pročitano {date}",
+    "homeSafety": "Ne otrujte svoju porodicu",
+    "relatedHeading": "Srodne čuvene glazure"
   },
   "local": {
     "heading": "Sa vašim lokalnim sirovinama",

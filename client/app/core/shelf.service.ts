@@ -4,7 +4,7 @@ import { Injectable, inject, signal } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
 import { API_BASE } from './api-base';
 import { AuthService } from './auth.service';
-import { errorMessage, fetchProblem } from './error-message';
+import { fetchProblem } from './error-message';
 // fetchProblem: "Not available offline" in place of the fetch error when the network is gone.
 
 /**
@@ -45,8 +45,9 @@ export class ShelfService {
     return request;
   }
 
-  /** Saves the list in place of the old one; true once the server has it. */
+  /** Saves the list in place of the old one; true once the server (or offline outbox) has it. */
   async save(keys: string[]): Promise<boolean> {
+    const prev = this.keys();
     const save = ++this.saves;
     this.keys.set(keys);
     try {
@@ -55,7 +56,8 @@ export class ShelfService {
       return true;
     } catch (err) {
       if (save === this.saves) {
-        this.problem.set(errorMessage(err, translate('shelf.saveFailed')));
+        this.keys.set(prev);
+        this.problem.set(fetchProblem(err, translate('shelf.saveFailed')));
       }
       return false;
     }

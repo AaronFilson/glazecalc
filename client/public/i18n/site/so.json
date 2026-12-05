@@ -40,7 +40,15 @@
     "umfGroups": "Flux-yadu waxay glaze-ka ka dhigaan inuu dhalaalo, alumina ayaa adkeysa dhalaalka, silica-na waxay samaysaa dhalada. Isbarbardhigga saddexdaas koox wuxuu sharxaa sababta glaze kale u ifayo kan kalena aan u ifayn (matte), ama sababta mid u qulqulo kan kalena meeshiisa u joogo, wuxuuna muujiyaa sida loo beddelo walax aan hadda la iibin.",
     "readAdvice": "Akhri talooyin glaze oo dheeraad ah",
     "closingHeading": "Diyaar markaad diyaar tahay.",
-    "closingText": "Hadda tijaabi xisaabiyaha, kadib samee akoon si aad u haysato waxaad samaysay."
+    "closingText": "Hadda tijaabi xisaabiyaha, kadib samee akoon si aad u haysato waxaad samaysay.",
+    "presetLeach": "Glaze-ka Leach 4321",
+    "presetLeachTitle": "Celadon-ka Leach 4321",
+    "presetCone6": "Cone 6 hufan",
+    "presetCone6Title": "Cone 6 hufan",
+    "presetCone6Caption": "Glaze stoneware hufan oo cone 6 ah oo boron flux u tahay, qaybo miisaan ahaan.",
+    "partsOf": "Qaybaha {name}",
+    "pasteRecipe": "Ku dheji hab",
+    "resetExample": "Dib u deji qadarrada"
   },
   "about": {
     "title": "Ku saabsan Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Qor talada.",
     "fetchFailed": "Qalad ayaa ka dhacay soo qaadista macluumaadka talooyinka.",
     "saved": "Si guul leh ayaa loogu daray diiwaanka talooyinka.",
-    "saveFailed": "Qalad ayaa ka dhacay dirista macluumaadka talada."
+    "saveFailed": "Qalad ayaa ka dhacay dirista macluumaadka talada.",
+    "filterLabel": "Shaandhee talooyinka",
+    "defectsLink": "Ma arkaysaa crazing, crawling, pinholing ama shivering? Eeg <basics>cilladaha glaze-ka ee Aasaaska glaze-ka</basics> iyo <making>tijaabinta ee Sida loo sameeyo glaze</making>."
   },
   "assistants": {
     "title": "Glazecalc ka isticmaal kaaliyahaaga AI",

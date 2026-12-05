@@ -188,7 +188,8 @@
     "blendName": "Faceți un amestec din {title}",
     "share": "Partajați",
     "shareName": "Partajați {title}",
-    "showWorking": "Arătați calculul"
+    "showWorking": "Arătați calculul",
+    "quickStart": "Încercați un exemplu:"
   },
   "analysis": {
     "oldCopy": "{name} s-a salvat cu o versiune mai veche a aplicației Glazecalc, fără pierderea la calcinare (PC), așa că rămâne în afara calculului. Adăugați din nou {name} în rețetă ca să intre în calcul.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Dezactivat implicit, ca o listă de cântărire dată altcuiva să nu arate prețuri. Folosește prețurile păstrate în contul dumneavoastră.",
     "cost": "Costul amestecului {cost}: {perUnit} pe {unit, select, lb {livră} other {kilogram}} de glazură uscată, cu coloranți și aditivi incluși.",
     "costPartial": "Materiile prime cu preț costă {cost}. Lipsește prețul pentru {list}.",
-    "worked": "Calculul: cum rezultă formula Seger din cantități, pas cu pas, ca o fișă de lucru"
+    "worked": "Calculul: cum rezultă formula Seger din cantități, pas cu pas, ca o fișă de lucru",
+    "showQr": "Imprimați codul QR pentru deschiderea acestei rețete",
+    "qrAlt": "Cod QR pentru deschiderea rețetei „{title}”",
+    "copyMarkdown": "Copiați ca Markdown",
+    "markdownCopied": "S-a copiat ca Markdown."
   },
   "cost": {
     "heading": "Cost",
@@ -629,7 +634,8 @@
     "loi": "Pierderea la calcinare",
     "expansion": "Dilatarea termică, calculată",
     "expansionValue": "{value} ×10⁻⁶ pe °C",
-    "expansionNote": "Dilatarea este o estimare pentru compararea glazurilor, nu o valoare măsurată: procentul în greutate al fiecărui oxid ars înmulțit cu coeficientul lui, cu coeficienții Digitalfire (pe care îi folosește și Glazy, după West și Gerrow). Sensul în care se schimbă de la o glazură la alta este mai sigur decât cât se schimbă."
+    "expansionNote": "Dilatarea este o estimare pentru compararea glazurilor, nu o valoare măsurată: procentul în greutate al fiecărui oxid ars înmulțit cu coeficientul lui, cu coeficienții Digitalfire (pe care îi folosește și Glazy, după West și Gerrow). Sensul în care se schimbă de la o glazură la alta este mai sigur decât cât se schimbă.",
+    "checksHeading": "La ce să fiți atenți"
   },
   "limits": {
     "heading": "Limite",
@@ -995,7 +1001,10 @@
     "failed": "Rețeta nu a putut fi deschisă chiar acum. Încercați din nou.",
     "retry": "Încercați din nou",
     "about": "Glazecalc este un calculator gratuit de glazuri pentru ceramiști.",
-    "aboutLink": "Despre Glazecalc"
+    "aboutLink": "Despre Glazecalc",
+    "saveCopy": "Salvați o copie în rețetele mele",
+    "savedCopy": "S-a salvat în rețetele dumneavoastră.",
+    "batchPlaceholder": "de ex. 1000"
   },
   "firing": {
     "heading": "Ardere",

@@ -1,5 +1,5 @@
 export interface SurfaceRecord {
-  surface: 'i18n-json' | 'guide' | 'famous-glaze' | 'mail';
+  surface: 'i18n-json' | 'guide' | 'famous-glaze' | 'mail' | 'material-names';
   scope: string;
   file: string;
   label: string;

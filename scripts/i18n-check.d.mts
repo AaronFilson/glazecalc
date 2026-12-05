@@ -47,7 +47,7 @@ export function checkReferenceLanguages(dir?: string, shown?: readonly string[])
 /** Problems with the English written from code. */
 export function checkSources(dir?: string): Promise<string[]>;
 /** Problems with Korean's script: hanja in its messages or guides that its glossary does not give. */
-export function checkHanja(options?: { dir?: string; glossary?: string }): string[];
+export function checkHanja(options?: { dir?: string; glossary?: string; materialNamesFile?: string | null }): string[];
 /** Problems with the digits translations write: 0–9 only, in messages and guides. */
 export function checkDigits(dir?: string): string[];
 /** The Indian languages and the Unicode script each is written in. */
@@ -62,6 +62,7 @@ export function checkScripts(options?: {
   glossaries?: string;
   mailDir?: string | null;
   famousDir?: string | null;
+  materialNamesFile?: string | null;
 }): string[];
 /** Problems with Unicode normalisation: a translation not in NFC. */
 export function checkNormalization(dir?: string): string[];
@@ -79,5 +80,7 @@ export function mailCoverage(dir?: string): Record<string, { translated: number;
 export function checkMail(dir?: string): string[];
 /** Problems with published famous glazes (data/famous-glazes/*.json). */
 export function checkFamousGlazes(dir?: string, shown?: readonly string[]): string[];
+/** Problems with localized generic standard material names (data/material-names.json). */
+export function checkMaterialNames(file?: string, shown?: readonly string[]): string[];
 /** Problems with translated guide title alignment across front matter, guides/<lang>.json, and <lang>.json. */
 export function checkGuideTitles(dir?: string): string[];

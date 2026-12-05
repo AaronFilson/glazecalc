@@ -56,6 +56,14 @@
       "account": {
         "title": "Akaunti na mipangilio",
         "text": "Mipangilio, nenosiri lako, kuingia kwa hatua mbili, na upakuaji wa kila kitu unachohifadhi hapa."
+      },
+      "solve": {
+        "title": "Tafuta kichocheo cha lengo",
+        "text": "Andika fomula ya Seger au uchambuzi wa oksidi na ujenge kichocheo kutoka kwa malighafi ulizo nazo."
+      },
+      "assistants": {
+        "title": "Wasaidizi wa AI",
+        "text": "Unganisha Claude, Copilot, Cursor au Gemini kupitia MCP ili kukagua kemia au kusoma daftari lako."
       }
     },
     "newHere": "Wewe ni mgeni kwa fomula za Seger? <advice>Ukurasa wa ushauri</advice> unaeleza misingi, na <about>ukurasa wa kuhusu</about> unaeleza jinsi Glazecalc inavyofanya kazi."

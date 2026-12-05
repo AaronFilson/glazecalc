@@ -6,7 +6,9 @@
     "lead": "Ang {count} material sa standard library ng Glazecalc, mula feldspar at luwad hanggang frit at mga boron source, bawat isa ay may oxide analysis at mga panganib nito.",
     "intro": "Magagamit ng bawat recipe sa Glazecalc ang mga material na ito. Ibinibigay ng bawat pahina ang oxide analysis at ambag sa unity formula na pinagbabatayan ng Glazecalc, ang mga panganib ayon sa tala ng library, at kung saan galing ang mga bilang.",
     "careAbout": "Bago humawak ng anumang material ng glaze, basahin ang <mixing>Ligtas na paghahalo at bentilasyon</mixing> at <home>Huwag lasunin ang pamilya</home>.",
-    "own": "Ang sariling mga material, na naka-save sa account, ay nasa <own>Materials page</own>. Nakalista sa <cones>cone chart</cones> ang mga temperatura ng cone."
+    "own": "Ang sariling mga material, na naka-save sa account, ay nasa <own>Materials page</own>. Nakalista sa <cones>cone chart</cones> ang mga temperatura ng cone.",
+    "filterLabel": "I-filter ang materials",
+    "filterPlaceholder": "Pangalan, kasingkahulugan o formula"
   },
   "material": {
     "lead": "Isang standard material sa library ng Glazecalc: ang oxide analysis nito, ambag sa unity formula at mga panganib.",
@@ -47,7 +49,8 @@
     "useHeading": "Gamitin sa isang recipe",
     "use": "Idagdag ang {name} sa isang recipe sa Glazecalc calculator para makita kung ano ang nagagawa nito sa unity formula ng glaze.",
     "useLink": "Buksan ang recipe calculator",
-    "allLink": "Lahat ng standard materials"
+    "allLink": "Lahat ng standard materials",
+    "usedInFamous": "Ginagamit sa mga kilalang glaze"
   },
   "cones": {
     "crumb": "Cone chart",

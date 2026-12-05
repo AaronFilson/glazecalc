@@ -448,19 +448,38 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
     focusTitle: () => this.focusTitle()
   });
 
+  private lastSignedInEmail: string | null = null;
+  private restoredFromSession = false;
+
   constructor() {
     // A new version waits for the changes not saved (core/update.service.ts), which a reload would lose.
     const updates = inject(UpdateService);
     effect(() => updates.holdWhile(this.unsaved()));
+    effect(() => {
+      const email = this.auth.email();
+      if (email) this.lastSignedInEmail = email;
+    });
     inject(DestroyRef).onDestroy(() => updates.holdWhile(false));
   }
 
   ngOnInit(): void {
-    this.libraries.load();
+    const librariesReady = this.libraries.load();
     this.loadMyRecipes();
+    if (this.auth.trial()) this.pendingRecipe.clearRecovery();
+    const wasRecovery = this.pendingRecipe.isRecovery();
+    const pendingAction = this.pendingRecipe.takeAction();
     const handed = this.pendingRecipe.take();
     if (handed) {
-      this.openHanded(handed);
+      this.restoredFromSession = wasRecovery;
+      this.openHanded(handed, wasRecovery);
+      if (pendingAction === 'shelf') {
+        this.fixFoldOpen.set(true);
+        if (this.layout() === 'guided') this.guidedStep.set(2);
+        void librariesReady.then(async () => {
+          await this.swaps.askShelf();
+          if (this.swaps.shelfTries().length) this.swaps.matchShelf();
+        });
+      }
     } else {
       const params = this.route.snapshot?.queryParamMap;
       const firingParam = params?.get('firing');
@@ -471,6 +490,13 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
       if (coneParam && isCone('orton', coneParam)) {
         this.firedAt.set({ scale: 'orton', low: coneParam });
       }
+      const materialParam = params?.get('material');
+      const famousParam = params?.get('famous');
+      if (materialParam) {
+        void this.openMaterialParam(materialParam);
+      } else if (famousParam) {
+        void this.openFamousParam(famousParam, params?.get('region'));
+      }
       this.savedSnapshot.set(this.snapshot());
     }
   }
@@ -479,16 +505,138 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
    * A recipe made on another page (Solve for a target's "Open as a new recipe"),
    * opened here as a new recipe, not saved yet: leaving asks first, as for any change.
    */
-  private openHanded(recipe: Recipe): void {
+  private openHanded(recipe: Recipe, restored = false): void {
     this.reset();
     this.title.set(recipe.title);
+    this.date.set(recipe.date ?? '');
     this.notes.set(firstOf(recipe.notes));
     this.lines.set(copy(recipe.materials ?? []));
     this.additiveLines.set(copy(recipe.additives ?? []));
+    this.includeAdditives.set(!!recipe.includeAdditives);
     this.firing.set(recipe.firing ?? '');
+    this.sgTarget.set(recipe.sgTarget ?? null);
     this.setFiringFrom(recipe);
-    this.announcement.set(translate('recipe.page.handedOpened', { title: recipe.title }));
+    if (restored && recipe._id) {
+      this.savedId.set(recipe._id);
+      this.savedSnapshot.set('');
+    }
+    const title = recipe.title || translate('recipe.page.untitled');
+    if (restored) {
+      this.notices.success(translate('signedOut.recipeRestored', { title }), 'save');
+    }
+    this.announcement.set(translate('recipe.page.handedOpened', { title }));
     this.focusTitle();
+  }
+
+  private async openMaterialParam(slug: string): Promise<void> {
+    const { materialBySlug } = await import('../materials/standard-materials');
+    const found = materialBySlug(slug);
+    if (!found || this.lines().length) return;
+    this.openHanded({ title: found.name, materials: [{ ...found, amount: '' }] });
+  }
+
+  private async openFamousParam(slug: string, regionParam?: string | null): Promise<void> {
+    if (!/^[a-z0-9-]+$/.test(slug) || this.lines().length) return;
+    try {
+      const [
+        { HttpClient },
+        { firstValueFrom },
+        { glazeFiringBlock, localVersion, nativeRecipe, versionMaterials },
+        { nameIn },
+        { STANDARD_MATERIALS }
+      ] = await Promise.all([
+        import('@angular/common/http'),
+        import('rxjs'),
+        import('../famous-glazes/famous-glaze'),
+        import('../famous-glazes/famous-data'),
+        import('../materials/standard-materials')
+      ]);
+      const http = this.injector.get(HttpClient);
+      const transloco = this.injector.get(TranslocoService);
+      const lang = transloco.getActiveLang();
+      const [glaze] = await Promise.all([
+        firstValueFrom(
+          http.get<import('../famous-glazes/famous-data').FamousGlaze>(`/i18n/famous-glazes/${lang}/${slug}.json`)
+        ),
+        firstValueFrom(transloco.load(`famous/${lang}`)).catch(() => null),
+        lang !== 'en' ? firstValueFrom(transloco.load('famous/en')).catch(() => null) : Promise.resolve(null)
+      ]);
+      const title = nameIn(glaze, lang);
+      const wantLocal = Boolean(glaze.lead || (regionParam && /^[A-Z]{2}$/.test(regionParam)));
+      if (wantLocal) {
+        const chosen = regionParam && /^[A-Z]{2}$/.test(regionParam) ? regionParam : '';
+        const version = localVersion(glaze, chosen) ?? (glaze.lead ? localVersion(glaze, 'US') : null);
+        const records = chosen || !glaze.leadFree?.prefer?.length ? STANDARD_MATERIALS : glaze.leadFree.prefer;
+        const materials = version ? versionMaterials(version, records) : null;
+        if (version && materials) {
+          const { firedAt, firing } = glazeFiringBlock(glaze, glaze.lead);
+          this.openHanded({
+            title: glaze.lead ? translate('famous.glaze.leadFreeTitle', { name: title }) : title,
+            materials,
+            additives: version.additives,
+            notes: translate('famous.local.untestedNote'),
+            ...(firedAt && { firedAt }),
+            ...(firing && { firing })
+          });
+        }
+        return;
+      }
+      const built = nativeRecipe(glaze, title);
+      if (built) this.openHanded(built);
+    } catch {
+      // Invalid or offline slug leaves a clean empty editor.
+    }
+  }
+
+  protected async loadStarter(preset: 'leach' | 'cone6'): Promise<void> {
+    const [{ STANDARD_MATERIALS }, pasteMod] = await Promise.all([
+      import('../materials/standard-materials'),
+      import('../../../../lib/recipe/paste')
+    ]);
+    const matchName =
+      pasteMod.matchName ??
+      (pasteMod as unknown as { default: { matchName: typeof pasteMod.matchName } }).default.matchName;
+    const spec =
+      preset === 'leach'
+        ? {
+            title: translate('site.landing.presetLeachTitle'),
+            firing: 'high' as FiringBand,
+            cone: '10',
+            lines: [
+              { material: 'Potash Feldspar (theoretical)', amount: 40 },
+              { material: 'Silica', amount: 30 },
+              { material: 'Whiting', amount: 20 },
+              { material: 'Kaolin (theoretical)', amount: 10 }
+            ]
+          }
+        : {
+            title: translate('site.landing.presetCone6Title'),
+            firing: 'mid' as FiringBand,
+            cone: '6',
+            lines: [
+              { material: 'Ferro Frit 3134', amount: 20 },
+              { material: 'Nepheline Syenite (typical)', amount: 25 },
+              { material: 'Silica', amount: 30 },
+              { material: 'EPK Kaolin', amount: 15 },
+              { material: 'Whiting', amount: 10 }
+            ]
+          };
+    const materials = spec.lines
+      .map((line) => {
+        const record = matchName(line.material, STANDARD_MATERIALS).record;
+        return record ? { ...record, amount: String(line.amount) } : null;
+      })
+      .filter((x): x is NonNullable<typeof x> => x !== null);
+    this.openHanded({
+      title: spec.title,
+      materials,
+      firing: spec.firing,
+      firedAt: { scale: 'orton', low: spec.cone }
+    });
+  }
+
+  protected shareCurrent(id: string): void {
+    this.savedList()?.openShare(id);
   }
 
   /** Asks again for each of the account's own lists that could not be fetched. */
@@ -511,10 +659,17 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
     ).then((ok) => {
       if (!ok) return;
       this.recipesLoaded.set(true);
-      // ?open=<id> (the account page's shared recipes): that saved recipe, ready to change.
-      const wanted = this.route.snapshot.queryParamMap.get('open');
-      const found = wanted ? this.myRecipes().find((recipe) => recipe._id === wanted) : undefined;
-      if (found) this.open(found);
+      if (this.restoredFromSession) {
+        const currentId = this.savedId();
+        if (currentId && !this.myRecipes().some((recipe) => recipe._id === currentId)) {
+          this.savedId.set(null);
+        }
+      } else {
+        // ?open=<id> (the account page's shared recipes): that saved recipe, ready to change.
+        const wanted = this.route.snapshot.queryParamMap.get('open');
+        const found = wanted ? this.myRecipes().find((recipe) => recipe._id === wanted) : undefined;
+        if (found) this.open(found);
+      }
       // Opened at the saved recipes (Home's Recipes card): they arrive after the page, so the app could not go there.
       // The page's words can arrive later still (the template waits for them), so it goes once the heading is drawn.
       if (this.route.snapshot.fragment === 'saved-recipes' && this.myRecipes().length) {
@@ -908,6 +1063,13 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
     if (!this.auth.hasSession()) {
       if (this.router.currentNavigation()?.extras.state?.['sessionEnded']) {
         this.auth.lostRecipe.set(this.title().trim() || translate('recipe.page.untitled'));
+        const owner = this.auth.email() ?? this.lastSignedInEmail;
+        if (owner) {
+          this.pendingRecipe.put(
+            { ...(this.savedId() ? { _id: this.savedId()! } : {}), ...structuredClone(this.draft()) },
+            { ownerEmail: owner }
+          );
+        }
       }
       return true;
     }

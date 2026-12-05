@@ -188,7 +188,8 @@
     "blendName": "Tee katsesegu retseptist {title}",
     "share": "Jaga",
     "shareName": "Jaga: {title}",
-    "showWorking": "Näita arvutuskäiku"
+    "showWorking": "Näita arvutuskäiku",
+    "quickStart": "Proovige näidet:"
   },
   "analysis": {
     "oldCopy": "{name} on välja jäetud: see on salvestatud Glazecalci vanema versiooniga, ilma hõõgumiskaota. Selle arvestamiseks lisage see uuesti retsepti.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Vaikimisi väljas, et kellelegi antud lehel poleks hindu. Kasutab teie kontol hoitavaid hindu.",
     "cost": "Segu maksumus {cost}: {perUnit} {unit, select, lb {naela} other {kilogrammi}} kohta kuiva glasuuri, värvaineid ja lisaaineid kaasa arvatud.",
     "costPartial": "Hinnaga toorained maksavad {cost}. Hinda pole: {list}.",
-    "worked": "Arvutuskäik: kuidas Segeri valem koguste põhjal tekib, samm-sammult, töölehena"
+    "worked": "Arvutuskäik: kuidas Segeri valem koguste põhjal tekib, samm-sammult, töölehena",
+    "showQr": "Prindi QR-kood selle retsepti avamiseks",
+    "qrAlt": "QR-kood retsepti „{title}“ avamiseks",
+    "copyMarkdown": "Kopeeri Markdownina",
+    "markdownCopied": "Kopeeritud Markdownina."
   },
   "cost": {
     "heading": "Maksumus",
@@ -629,7 +634,8 @@
     "loi": "Hõõgumiskadu",
     "expansion": "Soojuspaisumine, arvutatud",
     "expansionValue": "{value} ×10⁻⁶ / °C",
-    "expansionNote": "Paisumine on hinnang glasuuride võrdlemiseks, mitte mõõdetud väärtus: iga põletatud oksiidi massiprotsent korrutatud selle teguriga, Digitalfire’i teguritega (mida kasutab ka Glazy, West’i ja Gerrow järgi). Kindlam on see, millises suunas see ühelt glasuurilt teisele liigub, kui see, kui palju."
+    "expansionNote": "Paisumine on hinnang glasuuride võrdlemiseks, mitte mõõdetud väärtus: iga põletatud oksiidi massiprotsent korrutatud selle teguriga, Digitalfire’i teguritega (mida kasutab ka Glazy, West’i ja Gerrow järgi). Kindlam on see, millises suunas see ühelt glasuurilt teisele liigub, kui see, kui palju.",
+    "checksHeading": "Millele tähelepanu pöörata"
   },
   "limits": {
     "heading": "Piirväärtused",
@@ -995,7 +1001,10 @@
     "failed": "Retsepti ei saanud praegu avada. Proovige uuesti.",
     "retry": "Proovi uuesti",
     "about": "Glazecalc on tasuta glasuurikalkulaator keraamikutele.",
-    "aboutLink": "Teave Glazecalci kohta"
+    "aboutLink": "Teave Glazecalci kohta",
+    "saveCopy": "Salvesta koopia minu retseptidesse",
+    "savedCopy": "Salvestatud teie retseptidesse.",
+    "batchPlaceholder": "nt 1000"
   },
   "firing": {
     "heading": "Põletus",

@@ -6,7 +6,9 @@
     "lead": "Na {count} ábhar i leabharlann chaighdeánach Glazecalc, ó iathchlocha agus cré go friotanna agus foinsí bóróin. Tá a anailís ocsaíde agus a ghuaiseacha ag gach ceann acu.",
     "intro": "Is féidir le gach oideas i nGlazecalc na hábhair seo a úsáid. Tugann gach leathanach an anailís ocsaíde agus an rannchuidiú le foirmle Seger a úsáideann Glazecalc, na guaiseacha mar a thaifeadann an leabharlann iad, agus cá as a dtagann na figiúirí.",
     "careAbout": "Sula láimhseálann tú aon ábhar glónra, léigh <mixing>Meascadh sábháilte agus aeráil</mixing> agus <home>Ná nimhigh do theaghlach</home>.",
-    "own": "Tá d’ábhair féin, sábháilte i do chuntas, ar an <own>leathanach Ábhair</own>. Liostaíonn an <cones>tábla cón</cones> teochtaí na gcón."
+    "own": "Tá d’ábhair féin, sábháilte i do chuntas, ar an <own>leathanach Ábhair</own>. Liostaíonn an <cones>tábla cón</cones> teochtaí na gcón.",
+    "filterLabel": "Scag na hábhair",
+    "filterPlaceholder": "Ainm, comhchiallach nó foirmle"
   },
   "material": {
     "lead": "Ábhar caighdeánach i leabharlann Glazecalc: a anailís ocsaíde, a rannchuidiú le foirmle Seger agus a ghuaiseacha.",
@@ -47,7 +49,8 @@
     "useHeading": "É a úsáid in oideas",
     "use": "Cuir {name} le hoideas in áireamhán Glazecalc chun a fheiceáil cad a dhéanann sé d’fhoirmle Seger glónra.",
     "useLink": "Oscail an t-áireamhán oidis",
-    "allLink": "Na hábhair chaighdeánacha ar fad"
+    "allLink": "Na hábhair chaighdeánacha ar fad",
+    "usedInFamous": "Úsáidte i nglónraí cáiliúla"
   },
   "cones": {
     "crumb": "Tábla cón",

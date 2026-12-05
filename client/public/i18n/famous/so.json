@@ -34,7 +34,9 @@
     "makingGuide": "Sida loo sameeyo glaze",
     "sourcesHeading": "Ilaha",
     "link": "Fur",
-    "opened": "la akhriyey {date}"
+    "opened": "la akhriyey {date}",
+    "homeSafety": "Ha sumayn qoyskaaga",
+    "relatedHeading": "Glaze-yada caanka ah ee la xiriira"
   },
   "local": {
     "heading": "Walxaha deegaankaaga",

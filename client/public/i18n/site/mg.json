@@ -40,7 +40,15 @@
     "umfGroups": "Ny mpampiempo no mampitsonika ny émail, ny alumine no manamafy ny fitsonihana, ary ny silice no mamorona ny fitaratra. Ny fampitahana ireo vondrona telo ireo dia manazava ny antony mahamangirana ny émail iray fa mat ny iray hafa, na ny antony mikoriana ny iray fa mijanona eo amin’ny toerany ny iray hafa, ary mampiseho ny fomba fanoloana akora tsy amidy intsony.",
     "readAdvice": "Vakio bebe kokoa ny torohevitra momba ny émail",
     "closingHeading": "Vonona rehefa vonona ianao.",
-    "closingText": "Andramo izao ny kajy, avy eo mamorona kaonty hitahirizana izay nataonao."
+    "closingText": "Andramo izao ny kajy, avy eo mamorona kaonty hitahirizana izay nataonao.",
+    "presetLeach": "Émail Leach 4321",
+    "presetLeachTitle": "Céladon Leach 4321",
+    "presetCone6": "Kôna 6 mangarahara",
+    "presetCone6Title": "Kôna 6 mangarahara",
+    "presetCone6Caption": "Émail grès mangarahara kôna 6 misy bôra ho mpampiempo, amin’ny ampahany araka ny lanja.",
+    "partsOf": "Ampahan’ny {name}",
+    "pasteRecipe": "Apetaho ny recette iray",
+    "resetExample": "Avereno ny habetsahana"
   },
   "about": {
     "title": "Momba ny Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Soraty ny torohevitra.",
     "fetchFailed": "Nisy hadisoana tamin’ny fakana ny mombamomba ny torohevitra.",
     "saved": "Voaray tao amin’ny firaketana torohevitra.",
-    "saveFailed": "Nisy hadisoana tamin’ny fandefasana ny mombamomba ny torohevitra."
+    "saveFailed": "Nisy hadisoana tamin’ny fandefasana ny mombamomba ny torohevitra.",
+    "filterLabel": "Sivano ny torohevitra",
+    "defectsLink": "Mahita vakivaky madinika, fikisahan’ny émail, lavaka madinika na fikepohana sisiny ve ianao? Jereo ny <basics>lesoka amin’ny émail ao amin’ny Fototry ny fanaovana émail</basics> sy ny <making>fitsapana ao amin’ny Fomba fanamboarana émail</making>."
   },
   "assistants": {
     "title": "Ampiasao avy amin’ny mpanampy AI ny Glazecalc",

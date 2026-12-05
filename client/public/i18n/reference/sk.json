@@ -6,7 +6,9 @@
     "lead": "Suroviny zo štandardnej knižnice Glazecalc (spolu {count}), od živcov a ílov po frity a zdroje bóru, každá s oxidovým rozborom a rizikami.",
     "intro": "Každý recept v Glazecalc môže použiť tieto suroviny. Každá stránka uvádza oxidový rozbor a príspevok k Segerovmu vzorcu, z ktorých Glazecalc vychádza, riziká tak, ako ich uvádza knižnica, a odkiaľ údaje pochádzajú.",
     "careAbout": "Skôr než začnete zaobchádzať s akoukoľvek surovinou na glazúry, prečítajte si <mixing>Bezpečné miešanie a vetranie</mixing> a <home>Neotrávte svoju rodinu</home>.",
-    "own": "Vaše vlastné suroviny, uložené vo vašom účte, sú na <own>stránke Suroviny</own>. Teploty kužeľov uvádza <cones>tabuľka kužeľov</cones>."
+    "own": "Vaše vlastné suroviny, uložené vo vašom účte, sú na <own>stránke Suroviny</own>. Teploty kužeľov uvádza <cones>tabuľka kužeľov</cones>.",
+    "filterLabel": "Filtrovať suroviny",
+    "filterPlaceholder": "Názov, synonymum alebo vzorec"
   },
   "material": {
     "lead": "Štandardná surovina v knižnici Glazecalc: jej oxidový rozbor, príspevok k Segerovmu vzorcu a riziká.",
@@ -47,7 +49,8 @@
     "useHeading": "Použitie v recepte",
     "use": "Pridajte surovinu {name} do receptu v kalkulačke Glazecalc a uvidíte, čo urobí so Segerovým vzorcom glazúry.",
     "useLink": "Otvoriť kalkulačku receptov",
-    "allLink": "Všetky štandardné suroviny"
+    "allLink": "Všetky štandardné suroviny",
+    "usedInFamous": "Používa sa v slávnych glazúrach"
   },
   "cones": {
     "crumb": "Tabuľka kužeľov",

@@ -56,6 +56,14 @@
       "account": {
         "title": "Kont ak tëraliin",
         "text": "Tëraliin yi, sa baatu jàll, dugg ci ñaari jéego, ak wàcce lépp li nga téye fii."
+      },
+      "solve": {
+        "title": "Seet rëset ngir ab jubluwaay",
+        "text": "Bindal formil bu benn bi walla xooltu oksid te tabax ab rëset jóge ci jumtukaay yi nga am."
+      },
+      "assistants": {
+        "title": "Ndimbalu AI yi",
+        "text": "Lëkkaleel Claude, Copilot, Cursor walla Gemini jaar ci MCP ngir seet simi bi walla jàng sa karmat."
       }
     },
     "newHere": "Bees nga ci formil bu benn? <advice>Xëtu ndigal bi</advice> dafay leerale njëlbéen yi, te <about>xëtu ci mbirum bi</about> dafay wax naka la Glazecalc di doxee."

@@ -60,7 +60,8 @@
     "accountTitle": "Konti yawe n’igenamiterere",
     "trash": "Trash",
     "signOut": "Sohoka",
-    "createAccount": "Fungura konti yubusa"
+    "createAccount": "Fungura konti yubusa",
+    "tryCalculator": "Gerageza calculator"
   },
   "trial": {
     "label": "Your trial",
@@ -73,7 +74,9 @@
     "discardFailed": "Ntibishobotse gukuraho trial. Nyamuneka ongera ugerageze."
   },
   "signedOut": {
-    "recipeLost": "Wasohotse mbere y’uko impinduka zawe kuri \"{title}\" zibikwa, bityo zirabura."
+    "recipeLost": "Wasohotse mbere y’uko impinduka zawe kuri \"{title}\" zibikwa, bityo zirabura.",
+    "recipeWaiting": "Session yawe yarangiye mbere y’uko “{title}” ibikwa. Ongera winjire hano kugira ngo uyigarure.",
+    "recipeRestored": "Impinduka zawe zitari zabitswe kuri “{title}” zagaruwe."
   },
   "footer": {
     "site": "Urubuga",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Materials zawe ziri mu bubiko ntizashoboye kuboneka. Nyamuneka ongera ugerageze.",
-    "saveFailed": "Materials zawe ziri mu bubiko ntizashoboye kubikwa. Nyamuneka ongera ugerageze."
+    "saveFailed": "Materials zawe ziri mu bubiko ntizashoboye kubikwa. Nyamuneka ongera ugerageze.",
+    "onHand": "Mu bubiko",
+    "manageOnHand": "Shyiraho ikimenyetso kuri materials ufite",
+    "savePool": "Bika nka materials zanjye mfite",
+    "saved": "Byabitswe muri materials zawe ufite."
   },
   "notice": {
     "label": "Ibyerekeye iyi translation",
@@ -416,5 +423,8 @@
     "glassFormers": "Glass former - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Igipimo cya silica na alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Fungura kandi uhindure muri calculator"
   }
 }

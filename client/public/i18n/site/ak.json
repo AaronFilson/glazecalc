@@ -40,7 +40,15 @@
     "umfGroups": "Fluxes ma glaze no nane, alumina ma glaze a anane no yɛ den, na silica yɛ ahwehwɛ no. Saa akuw mmiɛnsa yi ntotoho kyerɛkyerɛ nea enti a glaze baako hyerɛn na foforɔ yɛ matte, anaa nea enti a baako sene bere a foforɔ gyina faako, na ɛkyerɛ sɛdeɛ wɔsi adeɛ a wɔntɔn bio ananmu.",
     "readAdvice": "Kenkan glaze ho afotusɛm pii",
     "closingHeading": "Ayɛ krado bere biara a wobɛyɛ krado.",
-    "closingText": "Sɔ nkontabuo afidie no hwɛ seesei, afei bue akawnt na kora deɛ woyɛeɛ."
+    "closingText": "Sɔ nkontabuo afidie no hwɛ seesei, afei bue akawnt na kora deɛ woyɛeɛ.",
+    "presetLeach": "Glaze Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Cone 6 a ɛda hɔ pefee",
+    "presetCone6Title": "Cone 6 a ɛda hɔ pefee",
+    "presetCone6Caption": "Cone 6 stoneware glaze a ɛda hɔ pefee a boron na ɛyɛ ne flux, wɔ afã wɔ mu duru mu.",
+    "partsOf": "{name} afã",
+    "pasteRecipe": "Fa recipe bi gu ha",
+    "resetExample": "San hyehyɛ dodow"
   },
   "about": {
     "title": "Glazecalc ho nsɛm",
@@ -294,7 +302,9 @@
     "contentMissing": "Twerɛ afotusɛm no.",
     "fetchFailed": "Mfomsoɔ bi baa afotusɛm ho nsɛm no gye mu.",
     "saved": "Ɛyɛɛ yie wɔ afotusɛm nkrataa no nka-ho mu.",
-    "saveFailed": "Mfomsoɔ bi baa afotusɛm ho nsɛm no soma mu."
+    "saveFailed": "Mfomsoɔ bi baa afotusɛm ho nsɛm no soma mu.",
+    "filterLabel": "Yi afotusɛm mu",
+    "defectsLink": "Worehunu crazing, crawling, pinholing anaa shivering? Hwɛ <basics>glaze mfomsoɔ wɔ Glaze ho nnyinasoɔ firi mfitiaseɛ mu</basics> ne <making>sɔhwɛ wɔ Sɛdeɛ wɔyɛ glaze mu</making>."
   },
   "assistants": {
     "title": "Fa w’AI boafoɔ di Glazecalc ho dwuma",

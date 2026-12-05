@@ -60,7 +60,8 @@
     "accountTitle": "Sa kont ak sa tëraliin yi",
     "trash": "Mbalit",
     "signOut": "Génn",
-    "createAccount": "Sos kont bu amul fay"
+    "createAccount": "Sos kont bu amul fay",
+    "tryCalculator": "Nattu xaymaatu bi"
   },
   "trial": {
     "label": "Sa nattu",
@@ -73,7 +74,9 @@
     "discardFailed": "Mënul dindi nattu bi. Jéemaatal."
   },
   "signedOut": {
-    "recipeLost": "Génn nga bala sa coppite yi ci “{title}” di dencu, moom tax réer nañu."
+    "recipeLost": "Génn nga bala sa coppite yi ci “{title}” di dencu, moom tax réer nañu.",
+    "recipeWaiting": "Sa jataay jeex na bala ñuy denc “{title}”. Duggaatal fii ngir delloo ko.",
+    "recipeRestored": "Delloo nañu sa coppite yi dencuwul woon ci “{title}”."
   },
   "footer": {
     "site": "Dal bi",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Jumtukaay yi nga yor mënuñu yebu. Jéemaatal.",
-    "saveFailed": "Jumtukaay yi nga yor mënuñu dencu. Jéemaatal."
+    "saveFailed": "Jumtukaay yi nga yor mënuñu dencu. Jéemaatal.",
+    "onHand": "Ci loxo",
+    "manageOnHand": "Màndargal jumtukaay yi nga yor",
+    "savePool": "Denc ko ni sama jumtukaay yi ma yor",
+    "saved": "Dencu na ci jumtukaay yi nga yor."
   },
   "notice": {
     "label": "Ci mbirum tekkii bi",
@@ -416,5 +423,8 @@
     "glassFormers": "Soskatu weer yi - RO₂",
     "wildcards": "Yeneen oksid yi",
     "ratio": "Dayoob Silis ci Alimin : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Ubbi te jubanti ci xaymaatu bi"
   }
 }

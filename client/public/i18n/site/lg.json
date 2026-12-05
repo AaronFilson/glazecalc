@@ -40,7 +40,15 @@
     "umfGroups": "Ebya flux bireetera glaze okusaanuuka, alumina egumya glaze esaanuuse, ate silica ekola endabirwamu. Okugeraageranya ebibinja ebyo ebisatu kunnyonnyola lwaki glaze emu emasaamasa ate endala eri matte, oba lwaki emu ekulukuta ate endala esigala w’eri, era kulaga engeri y’okuddira mu kifo ky’ekikozesebwa ekitakyakolebwa.",
     "readAdvice": "Soma amagezi ga glaze amalala",
     "closingHeading": "Tutegeefu bw’obeera nga weetegefu.",
-    "closingText": "Gezesa ekibalo kati, oluvannyuma okole akawunti okukuuma bye wakoze."
+    "closingText": "Gezesa ekibalo kati, oluvannyuma okole akawunti okukuuma bye wakoze.",
+    "presetLeach": "Glaze ya Leach 4321",
+    "presetLeachTitle": "Celadon ya Leach 4321",
+    "presetCone6": "Cone 6 etangalijja",
+    "presetCone6Title": "Cone 6 etangalijja",
+    "presetCone6Caption": "Glaze ya stoneware etangalijja eya cone 6 erimu flux ya boron, mu bitundu okusinziira ku buzito.",
+    "partsOf": "Ebitundu bya {name}",
+    "pasteRecipe": "Teekamu enkola ya glaze",
+    "resetExample": "Zzaawo emiwendo"
   },
   "about": {
     "title": "Ebikwata ku Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Wandiika amagezi.",
     "fetchFailed": "Wabuzeewo ensobi mu kufuna amawulire g’amagezi.",
     "saved": "Kituukiridde mu kugatta mu biwandiiko by’amagezi.",
-    "saveFailed": "Wabuzeewo ensobi mu kuweereza amawulire g’amagezi."
+    "saveFailed": "Wabuzeewo ensobi mu kuweereza amawulire g’amagezi.",
+    "filterLabel": "Sengejja amagezi",
+    "defectsLink": "Olaba crazing, crawling, pinholing oba shivering? Laba <basics>obuzibu bwa glaze mu Okukola glaze okuva ku ntandikwa</basics> n’<making>okugezesa mu Engeri y’okukolamu glaze</making>."
   },
   "assistants": {
     "title": "Kozesa Glazecalc okuva mu muyambi wo owa AI",

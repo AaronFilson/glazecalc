@@ -6,7 +6,9 @@
     "lead": "Izejvielas Glazecalc standarta bibliotēkā (kopā {count}), no laukšpatiem un māliem līdz fritēm un bora avotiem, katrai ar oksīdu analīzi un apdraudējumiem.",
     "intro": "Jebkurā Glazecalc receptē var izmantot šīs izejvielas. Katrā lapā ir oksīdu analīze un devums Zēgera formulā, ar ko Glazecalc strādā, apdraudējumi tā, kā tos ieraksta bibliotēka, un informācija, no kurienes dati nāk.",
     "careAbout": "Pirms strādājat ar jebkuru glazūras izejvielu, izlasiet <mixing>Droša jaukšana un ventilācija</mixing> un <home>Nesaindējiet savu ģimeni</home>.",
-    "own": "Jūsu pašu izejvielas, kas saglabātas jūsu kontā, ir <own>lapā Izejvielas</own>. Konusu temperatūras uzskaita <cones>konusu tabula</cones>."
+    "own": "Jūsu pašu izejvielas, kas saglabātas jūsu kontā, ir <own>lapā Izejvielas</own>. Konusu temperatūras uzskaita <cones>konusu tabula</cones>.",
+    "filterLabel": "Filtrēt izejvielas",
+    "filterPlaceholder": "Nosaukums, sinonīms vai formula"
   },
   "material": {
     "lead": "Standarta izejviela Glazecalc bibliotēkā: tās oksīdu analīze, devums Zēgera formulā un apdraudējumi.",
@@ -47,7 +49,8 @@
     "useHeading": "Izmantošana receptē",
     "use": "Pievienojiet {name} receptei Glazecalc kalkulatorā, lai redzētu, ko tā dara glazūras Zēgera formulai.",
     "useLink": "Atvērt recepšu kalkulatoru",
-    "allLink": "Visas standarta izejvielas"
+    "allLink": "Visas standarta izejvielas",
+    "usedInFamous": "Izmantota slavenās glazūrās"
   },
   "cones": {
     "crumb": "Konusu tabula",

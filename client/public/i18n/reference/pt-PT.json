@@ -6,7 +6,9 @@
     "lead": "As {count} matérias-primas da biblioteca padrão do Glazecalc, de feldspatos e argilas a fritas e fontes de boro, cada uma com a sua análise de óxidos e os seus perigos.",
     "intro": "Todas as receitas do Glazecalc podem usar estas matérias-primas. Cada página indica a análise de óxidos e a contribuição para a fórmula de Seger com que o Glazecalc trabalha, os perigos tal como a biblioteca os regista e a origem dos valores.",
     "careAbout": "Antes de manusear qualquer matéria-prima de vidrado, leia <mixing>Mistura segura e ventilação</mixing> e <home>Não envenene a sua família</home>.",
-    "own": "As suas próprias matérias-primas, guardadas na sua conta, estão na <own>página Matérias-primas</own>. A <cones>tabela de cones</cones> indica as temperaturas dos cones."
+    "own": "As suas próprias matérias-primas, guardadas na sua conta, estão na <own>página Matérias-primas</own>. A <cones>tabela de cones</cones> indica as temperaturas dos cones.",
+    "filterLabel": "Filtrar matérias-primas",
+    "filterPlaceholder": "Nome, sinónimo ou fórmula"
   },
   "material": {
     "lead": "Uma matéria-prima padrão da biblioteca do Glazecalc: a sua análise de óxidos, a contribuição para a fórmula de Seger e os perigos.",
@@ -47,7 +49,8 @@
     "useHeading": "Usar numa receita",
     "use": "Adicione {name} a uma receita na calculadora do Glazecalc para ver o que faz à fórmula de Seger de um vidrado.",
     "useLink": "Abrir a calculadora de receitas",
-    "allLink": "Todas as matérias-primas padrão"
+    "allLink": "Todas as matérias-primas padrão",
+    "usedInFamous": "Usada em vidrados famosos"
   },
   "cones": {
     "crumb": "Tabela de cones",

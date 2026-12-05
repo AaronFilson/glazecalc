@@ -60,7 +60,8 @@
     "accountTitle": "Llogaria dhe cilësimet tuaja",
     "trash": "Koshi",
     "signOut": "Dilni",
-    "createAccount": "Krijoni llogari falas"
+    "createAccount": "Krijoni llogari falas",
+    "tryCalculator": "Provojeni llogaritësin"
   },
   "trial": {
     "label": "Prova juaj",
@@ -73,7 +74,9 @@
     "discardFailed": "Prova nuk mund të hidhej poshtë. Ju lutemi provoni përsëri."
   },
   "signedOut": {
-    "recipeLost": "U çidentifikuat para se të ruheshin ndryshimet tuaja te “{title}”, kështu që ato humbën."
+    "recipeLost": "U çidentifikuat para se të ruheshin ndryshimet tuaja te “{title}”, kështu që ato humbën.",
+    "recipeWaiting": "Sesioni juaj përfundoi para se të ruhej “{title}”. Hyni përsëri këtu për ta rikthyer.",
+    "recipeRestored": "Ndryshimet tuaja të paruajtura te “{title}” u rikthyen."
   },
   "footer": {
     "site": "Faqja",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Materialet që keni në dorë nuk mund të merreshin. Ju lutemi provoni përsëri.",
-    "saveFailed": "Materialet që keni në dorë nuk mund të ruheshin. Ju lutemi provoni përsëri."
+    "saveFailed": "Materialet që keni në dorë nuk mund të ruheshin. Ju lutemi provoni përsëri.",
+    "onHand": "Në dorë",
+    "manageOnHand": "Shënoni materialet në dorë",
+    "savePool": "Ruani si materialet që kam në dorë",
+    "saved": "U ruajt te materialet që keni në dorë."
   },
   "notice": {
     "label": "Rreth këtij përkthimi",
@@ -416,5 +423,8 @@
     "glassFormers": "Formuesit e qelqit - RO₂",
     "wildcards": "Të tjera (Wildcards)",
     "ratio": "Raporti silicë / oksid alumini: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Hapni dhe rregulloni në llogaritës"
   }
 }

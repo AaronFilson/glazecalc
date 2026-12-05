@@ -40,7 +40,15 @@
     "umfGroups": "Flyuslar sirni eritadi, glinozem eritmani quyuqlashtirib oqib ketishdan saqlaydi, kremnezem esa shisha hosil qiladi. Ushbu uch guruhni taqqoslash nega bir sir yaltiroq, boshqasi esa mat chiqishini yoki biri oqib ketib, boshqasi joyida turishini tushuntiradi hamda endi sotilmaydigan materialni qanday almashtirishni koʻrsatadi.",
     "readAdvice": "Sir boʻyicha koʻproq maslahat oʻqish",
     "closingHeading": "Tayyor boʻlganingizda boshlang.",
-    "closingText": "Kalkulyatorni hozir sinab koʻring, soʻng yaratganlaringizni saqlab qolish uchun hisob oching."
+    "closingText": "Kalkulyatorni hozir sinab koʻring, soʻng yaratganlaringizni saqlab qolish uchun hisob oching.",
+    "presetLeach": "Leach 4321 siri",
+    "presetLeachTitle": "Leach 4321 seladoni",
+    "presetCone6": "Konus 6 shaffof",
+    "presetCone6Title": "Konus 6 shaffof",
+    "presetCone6Caption": "Bor flyusli konus 6 rangsiz shaffof stoneware siri, ogʻirlik qismlarida.",
+    "partsOf": "{name} qismlari",
+    "pasteRecipe": "Retseptni joylashtirish",
+    "resetExample": "Miqdorlarni tiklash"
   },
   "about": {
     "title": "Glazecalc haqida",
@@ -294,7 +302,9 @@
     "contentMissing": "Maslahatni yozing.",
     "fetchFailed": "Maslahatlar ma’lumotini olishda xato yuz berdi.",
     "saved": "Maslahat yozuvlariga muvaffaqiyatli qoʻshildi.",
-    "saveFailed": "Maslahat ma’lumotini yuborishda xato yuz berdi."
+    "saveFailed": "Maslahat ma’lumotini yuborishda xato yuz berdi.",
+    "filterLabel": "Maslahatlarni saralash",
+    "defectsLink": "Mayda yoriqlar toʻri, sirning yigʻilib qolishi, igna teshikchalar yoki koʻchib tushish koʻrinyaptimi? <basics>Sirlash asoslari: birlamchi tamoyillar qoʻllanmasidagi sir nuqsonlari</basics> va <making>Sirni qanday tayyorlash kerak qoʻllanmasidagi sinash</making> boʻlimlariga qarang."
   },
   "assistants": {
     "title": "Glazecalc dan sun’iy intellekt yordamchingiz orqali foydalanish",

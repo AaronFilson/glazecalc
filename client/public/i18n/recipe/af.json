@@ -188,7 +188,8 @@
     "blendName": "Maak 'n menging van {title}",
     "share": "Deel",
     "shareName": "Deel {title}",
-    "showWorking": "Wys die berekening"
+    "showWorking": "Wys die berekening",
+    "quickStart": "Probeer 'n voorbeeld:"
   },
   "analysis": {
     "oldCopy": "{name} is deur 'n ouer weergawe van Glazecalc gestoor, sonder sy LOI, en word dus weggelaat. Voeg dit weer by die resep om dit te tel.",
@@ -340,7 +341,11 @@
     "showCostHelp": "By verstek af, sodat 'n kaartjie wat aan iemand gegee word, geen pryse wys nie. Gebruik die pryse wat saam met jou rekening gehou word.",
     "cost": "Mengselkoste {cost}: {perUnit} per {unit, select, lb {pond} other {kilogram}} droë glasuur, kleurstowwe en bymiddels ingesluit.",
     "costPartial": "Grondstowwe met pryse kos {cost}. Geen prys vir {list} nie.",
-    "worked": "Die berekening: hoe die Seger-formule stap vir stap uit die hoeveelhede kom, as 'n werkblad"
+    "worked": "Die berekening: hoe die Seger-formule stap vir stap uit die hoeveelhede kom, as 'n werkblad",
+    "showQr": "Druk QR-kode om hierdie resep oop te maak",
+    "qrAlt": "QR-kode om {title} oop te maak",
+    "copyMarkdown": "Kopieer as Markdown",
+    "markdownCopied": "As Markdown gekopieer."
   },
   "cost": {
     "heading": "Koste",
@@ -629,7 +634,8 @@
     "loi": "Gloeiverlies",
     "expansion": "Termiese uitsetting, bereken",
     "expansionValue": "{value} ×10⁻⁶ per °C",
-    "expansionNote": "Die uitsetting is 'n skatting om glasure te vergelyk, nie 'n gemete waarde nie: elke gebakte oksied se gewigspersent maal sy koëffisiënt, met Digitalfire se koëffisiënte (wat Glazy ook gebruik, na West en Gerrow). In watter rigting dit van een glasuur na 'n ander beweeg, is sekerder as met hoeveel."
+    "expansionNote": "Die uitsetting is 'n skatting om glasure te vergelyk, nie 'n gemete waarde nie: elke gebakte oksied se gewigspersent maal sy koëffisiënt, met Digitalfire se koëffisiënte (wat Glazy ook gebruik, na West en Gerrow). In watter rigting dit van een glasuur na 'n ander beweeg, is sekerder as met hoeveel.",
+    "checksHeading": "Waarop om te let"
   },
   "limits": {
     "heading": "Perke",
@@ -995,7 +1001,10 @@
     "failed": "Die resep kon nie nou oopgemaak word nie. Probeer asseblief weer.",
     "retry": "Probeer weer",
     "about": "Glazecalc is 'n gratis glasuursakrekenaar vir pottebakkers.",
-    "aboutLink": "Oor Glazecalc"
+    "aboutLink": "Oor Glazecalc",
+    "saveCopy": "Stoor 'n kopie by my resepte",
+    "savedCopy": "By jou resepte gestoor.",
+    "batchPlaceholder": "bv. 1000"
   },
   "firing": {
     "heading": "Bak",

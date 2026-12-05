@@ -56,6 +56,14 @@
       "account": {
         "title": "Herregaa fi qindaa’inoota",
         "text": "Qindaa’inoota, jecha darbii keessan, seensa tarkaanfii lamaa, fi waan asitti olkaa’tan hunda buufachuu."
+      },
+      "solve": {
+        "title": "Galma tokkoof furmaata argadhaa",
+        "text": "Foormulaa unity ykn qorannoo oksaayidii barreessaa, meeshaalee qabdan irraas qophii ijaaraa."
+      },
+      "assistants": {
+        "title": "Gargaartota AI",
+        "text": "Keemistirii mirkaneessuuf ykn yaadannoo keessan dubbisuuf Claude, Copilot, Cursor ykn Gemini karaa MCP walqabsiisaa."
       }
     },
     "newHere": "Foormulaa unity tiif haaraa dhaa? <advice>Fuulli gorsaa</advice> bu’uuraawwan ni ibsa, <about>fuulli waa’ee</about> immoo Glazecalc akkamitti akka hojjetu ni hima."

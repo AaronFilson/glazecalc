@@ -39,14 +39,14 @@ import { sameSitePath } from './core/signed-in.guard';
 import { formatDate } from './shared/format';
 import { errorMessage } from './core/error-message';
 import { RichText } from './i18n/rich-text';
-import { OFFERED_LANGUAGES, OPEN_PAGE, PAGE_LANGUAGE, languageName, pathIn } from './i18n/language';
+import { OFFERED_LANGUAGES, OPEN_PAGE, PAGE_LANGUAGE, languageName, pagePath, pathIn } from './i18n/language';
 import { LanguageLinks } from './i18n/language-links';
 import { ownLanguagePage } from './i18n/own-language';
 import { TranslationNotice } from './i18n/translation-notice';
 import { SettingsExpiryNotice } from './core/settings-expiry-notice';
 import { PreferencesService } from './core/preferences.service';
 import { FIRST_RENDER } from './core/first-render';
-import { conesLabel, withoutBrand } from './shared/structured-data';
+import { conesLabel, withoutBrand } from './shared/title-labels';
 
 /** The pages in the main menu once signed in, in the order a potter uses them. */
 const APP_PAGES = [
@@ -152,6 +152,21 @@ const APP_PAGES = [
           } @else {
             <ul class="nav-links">
               <li>
+                <a routerLink="/materials" routerLinkActive="active" ariaCurrentWhenActive="page">{{
+                  t('nav.materials')
+                }}</a>
+              </li>
+              <li>
+                <a routerLink="/famous-glazes" routerLinkActive="active" ariaCurrentWhenActive="page">{{
+                  withoutBrand(t('titles.famousGlazes'))
+                }}</a>
+              </li>
+              <li>
+                <a routerLink="/cones" routerLinkActive="active" ariaCurrentWhenActive="page">{{
+                  conesLabel(t('titles.cones'))
+                }}</a>
+              </li>
+              <li>
                 <a routerLink="/guides" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t('nav.guides') }}</a>
               </li>
               <li>
@@ -164,6 +179,11 @@ const APP_PAGES = [
             <!-- Not while a sign-in waits for its second step: they would start it again. -->
             @if (!auth.secondStepPending()) {
               <div class="nav-account">
+                @if (currentRoutePath() !== '/') {
+                  <button id="nav-try-calculator" type="button" class="btn btn-light btn-sm" (click)="tryCalculator()">
+                    {{ t('nav.tryCalculator') }}
+                  </button>
+                }
                 <a routerLink="/signin" [queryParams]="nextParams()">{{ t('nav.signIn') }}</a>
                 <a routerLink="/signup" [queryParams]="nextParams()" class="btn btn-primary btn-sm">{{
                   t('nav.createAccount')
@@ -194,7 +214,9 @@ const APP_PAGES = [
                 />
               </p>
               <div class="trial-actions">
-                <a routerLink="/signup" class="btn btn-primary btn-sm">{{ t('trial.keep') }}</a>
+                <a routerLink="/signup" [queryParams]="nextParams()" class="btn btn-primary btn-sm">{{
+                  t('trial.keep')
+                }}</a>
                 <button type="button" class="btn btn-light btn-sm" (click)="confirmingDiscard.set(true)">
                   {{ t('trial.discard') }}
                 </button>
@@ -428,6 +450,9 @@ export class App implements OnInit {
   protected readonly confirmingDiscard = signal(false);
   protected readonly discarding = signal(false);
   protected readonly discardError = signal('');
+  protected readonly currentRoutePath = signal(
+    this.document.location?.pathname ? pagePath(this.document.location.pathname) : '/'
+  );
   /** A language chosen in the footer is being saved; its page opens once it is. */
   private choosing = false;
 
@@ -483,6 +508,7 @@ export class App implements OnInit {
       const next = sameSitePath(this.router.parseUrl(event.urlAfterRedirects).queryParamMap.get('next'));
       this.nextParams.set(next ? { next } : null);
       const path = event.urlAfterRedirects.split(/[?#]/)[0]!;
+      this.currentRoutePath.set(path || '/');
       if (shown !== null && path !== shown) this.showNewPage(trigger === 'popstate');
       shown = path;
     });
@@ -588,6 +614,17 @@ export class App implements OnInit {
     if (!(await this.router.navigateByUrl('/signin', { onSameUrlNavigation: 'reload' }))) return;
     if (choice === 'delete') await this.offlineRecords.clear();
     await this.auth.signOut();
+  }
+
+  protected async tryCalculator(): Promise<void> {
+    this.closeMenu();
+    try {
+      await this.auth.whenChecked();
+      if (!this.auth.hasSession()) await this.auth.startTrial();
+    } catch {
+      // The recipe page's guard sends the visitor to sign in.
+    }
+    await this.router.navigateByUrl('/recipe');
   }
 
   protected async discard(): Promise<void> {

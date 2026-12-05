@@ -1,4 +1,4 @@
-export function runTier0(options?: { includeIcu?: boolean }): {
+export function runTier0(options?: { includeIcu?: boolean; root?: string }): {
   problems: string[];
   mail: Record<string, { translated: number; total: number; missing: number }>;
 };

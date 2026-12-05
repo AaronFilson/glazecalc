@@ -56,6 +56,14 @@
       "account": {
         "title": "Akaunti nezvigadziriso",
         "text": "Zvigadziriso, password yenyu, kupinda kwesitepu mbiri, nekudhawunirodha zvose zvamunochengeta pano."
+      },
+      "solve": {
+        "title": "Gadzira nekuda kwechinangwa",
+        "text": "Nyora unity formula kana oxide analysis uye ugadzire recipe kubva pazvinhu zvauri nazvo."
+      },
+      "assistants": {
+        "title": "Vabatsiri veAI",
+        "text": "Batanidza Claude, Copilot, Cursor kana Gemini kuburikidza neMCP kuti uongorore chemistry kana kuverenga notebook yako."
       }
     },
     "newHere": "Mutsva kune unity formula? <advice>Peji rezano</advice> rinotsanangura zvakakosha, uye <about>peji rekuzivisa</about> rinotsanangura kuti Glazecalc inoshanda sei."

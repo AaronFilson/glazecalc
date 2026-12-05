@@ -40,7 +40,15 @@
     "umfGroups": "Helîner glazeyê dihelînin, alûmîna heliyayî hişk dike, û sîlîka camê çêdike. Berawirdkirina van her sê koman rave dike ka çima glazeyek biriqok e û yeka din mat e, an çima yek diherike dema yeka din li cihê xwe dimîne, û nîşan dide ka çawa madeyeke ku êdî nayê firotin tê guhertin.",
     "readAdvice": "Şîretên din ên glazeyê bixwîne",
     "closingHeading": "Amade ye dema ku hûn amade bin.",
-    "closingText": "Niha hesabkerê biceribînin, paşê ji bo parastina tiştên ku we çêkirine hesabekî çêkin."
+    "closingText": "Niha hesabkerê biceribînin, paşê ji bo parastina tiştên ku we çêkirine hesabekî çêkin.",
+    "presetLeach": "Glazeya Leach 4321",
+    "presetLeachTitle": "Seladona Leach 4321",
+    "presetCone6": "Konî 6 şefaf",
+    "presetCone6Title": "Konî 6 şefaf",
+    "presetCone6Caption": "Glazeyeke stoneware ya bêreng û şefaf a konî 6 bi helînera boronê, bi beşan li gorî giraniyê.",
+    "partsOf": "Beşên {name}",
+    "pasteRecipe": "Reçeteyekê pêve bike",
+    "resetExample": "Mîqdaran ji nû ve saz bike"
   },
   "about": {
     "title": "Derbarê Glazecalc de",
@@ -294,7 +302,9 @@
     "contentMissing": "Şîretê binivîsin.",
     "fetchFailed": "Di anîna agahiyên şîretê de çewtiyek çêbû.",
     "saved": "Li tomarên şîretê bi serketî hat zêdekirin.",
-    "saveFailed": "Di şandina agahiyên şîretê de çewtiyek çêbû."
+    "saveFailed": "Di şandina agahiyên şîretê de çewtiyek çêbû.",
+    "filterLabel": "Şîretan parzûn bike",
+    "defectsLink": "Qelşên hûr, vekişîna glazeyê, kunikên derziyê an qepaxbûn xuya dikin? Li <basics>kêmasiyên glazeyê di Glazekirin ji prensîbên bingehîn de</basics> û <making>ceribandinê di Çawa glazeyek tê çêkirin de</making> binêrin."
   },
   "assistants": {
     "title": "Glazecalc ji alîkarê xwe yê AI bikar bîne",

@@ -188,7 +188,8 @@
     "blendName": "Kola ekitabule okuva ku {title}",
     "share": "Gaba",
     "shareName": "Gaba {title}",
-    "showWorking": "Laga okubala"
+    "showWorking": "Laga okubala",
+    "quickStart": "Gezesa ekyokulabirako:"
   },
   "analysis": {
     "oldCopy": "{name} yaterekebwa engeri enkadde eya Glazecalc, awatali LOI yaayo, kale erekeseddwa bweru. Giddemu okugigatta mu nkola ogibale.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Kiggyiddwako mu musingi, tikiti eweereddwa omuntu ereme kulaga miwendo. Kikozesa emiwendo egikuumibwa n’akawunti yo.",
     "cost": "Omuwendo gw’ekitabule {cost}: {perUnit} buli {unit, select, lb {pound} other {kilogramu}} ya glaze enkalu, nga n’ebiteeka langi n’ebyongerwamu biriimu.",
     "costPartial": "Ebikozesebwa ebipimiddwa emiwendo bigula {cost}. Tewali muwendo gwa {list}.",
-    "worked": "Okubala: engeri fomula y’obumu gy’eva mu miwendo, omutendera ku mutendera, ng’olupapula lw’omulimu"
+    "worked": "Okubala: engeri fomula y’obumu gy’eva mu miwendo, omutendera ku mutendera, ng’olupapula lw’omulimu",
+    "showQr": "Kuba mu kyapa koodi ya QR okuggulawo enkola eno",
+    "qrAlt": "Koodi ya QR okuggulawo {title}",
+    "copyMarkdown": "Koppa nga Markdown",
+    "markdownCopied": "Kikoppeddwa nga Markdown."
   },
   "cost": {
     "heading": "Omuwendo",
@@ -629,7 +634,8 @@
     "loi": "Okukendeera mu kwokya",
     "expansion": "Okugaziwa olw’ebbugumu, okubaliddwa",
     "expansionValue": "{value} ×10⁻⁶ buli °C",
-    "expansionNote": "Okugaziwa kuno kuteeberezo kw’okugeraageranya glaze, so si muwendo gupimiddwa: obuzito % bwa buli okisayidi eyokeddwa nga bukubisiddwamu ekikubisa kyayo, n’ebikubisa bya Digitalfire (Glazy nayo by’ekozesa, oluvannyuma lwa West ne Gerrow). Oludda kwe kutambula okuva ku glaze emu okudda ku ndala lukakasiddwa okusinga bwe kyenkana."
+    "expansionNote": "Okugaziwa kuno kuteeberezo kw’okugeraageranya glaze, so si muwendo gupimiddwa: obuzito % bwa buli okisayidi eyokeddwa nga bukubisiddwamu ekikubisa kyayo, n’ebikubisa bya Digitalfire (Glazy nayo by’ekozesa, oluvannyuma lwa West ne Gerrow). Oludda kwe kutambula okuva ku glaze emu okudda ku ndala lukakasiddwa okusinga bwe kyenkana.",
+    "checksHeading": "Eby’okwegendereza"
   },
   "limits": {
     "heading": "Ebikomo",
@@ -995,7 +1001,10 @@
     "failed": "Enkola teyasobodde kuggulwawo kati. Gezaako nate.",
     "retry": "Gezaako nate",
     "about": "Glazecalc kibalo kya glaze eky’obwereere eri ababumbi.",
-    "aboutLink": "Ebikwata ku Glazecalc"
+    "aboutLink": "Ebikwata ku Glazecalc",
+    "saveCopy": "Tereka kkopi mu nkola zange",
+    "savedCopy": "Kiterekeddwa mu nkola zo.",
+    "batchPlaceholder": "ekyok. 1000"
   },
   "firing": {
     "heading": "Okwokya",

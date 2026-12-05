@@ -30,6 +30,7 @@ Carc
 Care
 Centar
 Chiang
+cini
 Cl
 clo
 colemanit
@@ -37,6 +38,7 @@ Colemanit
 cone
 Cone
 Congo
+Criolit
 dacit
 daxit
 dime
@@ -56,9 +58,11 @@ Food
 for
 gal
 gel
+Gibbsit
 gijun
 Giles
 Glazes
+Glét
 Gmail
 Good
 Goods
@@ -105,6 +109,7 @@ Maine
 Mainz
 Menu
 Mills
+Mini
 Mongo
 monosilicat
 Multani
@@ -119,6 +124,7 @@ Not
 off
 on
 or
+Orthoclas
 pegmatit
 Pegmatit
 Pet
@@ -131,6 +137,7 @@ polymethacrylat
 Potter's
 Rev
 Rio
+riolit
 Roma
 Ron
 São

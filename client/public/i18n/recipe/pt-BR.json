@@ -188,7 +188,8 @@
     "blendName": "Fazer uma mistura a partir de {title}",
     "share": "Compartilhar",
     "shareName": "Compartilhar {title}",
-    "showWorking": "Mostrar o cálculo"
+    "showWorking": "Mostrar o cálculo",
+    "quickStart": "Teste um exemplo:"
   },
   "analysis": {
     "oldCopy": "{name} foi salva por uma versão antiga do Glazecalc, sem a perda ao fogo, por isso fica de fora. Adicione-a à receita de novo para contá-la.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Desligado por padrão, para que uma ficha entregue a alguém não mostre preços. Usa os preços guardados na sua conta.",
     "cost": "Custo do lote {cost}: {perUnit} por {unit, select, lb {libra} other {quilograma}} de esmalte seco, corantes e aditivos incluídos.",
     "costPartial": "As matérias-primas com preço custam {cost}. Sem preço para {list}.",
-    "worked": "O cálculo: como a fórmula de Seger sai das quantidades, passo a passo, como uma folha de cálculo"
+    "worked": "O cálculo: como a fórmula de Seger sai das quantidades, passo a passo, como uma folha de cálculo",
+    "showQr": "Imprimir QR code para abrir esta receita",
+    "qrAlt": "QR code para abrir “{title}”",
+    "copyMarkdown": "Copiar como Markdown",
+    "markdownCopied": "Copiado como Markdown."
   },
   "cost": {
     "heading": "Custo",
@@ -629,7 +634,8 @@
     "loi": "Perda ao fogo",
     "expansion": "Expansão térmica, calculada",
     "expansionValue": "{value} ×10⁻⁶ por °C",
-    "expansionNote": "A expansão é uma estimativa para comparar esmaltes, não um valor medido: a porcentagem em peso de cada óxido após a queima vezes o seu coeficiente, com os coeficientes da Digitalfire (que o Glazy também usa, segundo West e Gerrow). O sentido em que ela muda de um esmalte para outro é mais seguro que o quanto."
+    "expansionNote": "A expansão é uma estimativa para comparar esmaltes, não um valor medido: a porcentagem em peso de cada óxido após a queima vezes o seu coeficiente, com os coeficientes da Digitalfire (que o Glazy também usa, segundo West e Gerrow). O sentido em que ela muda de um esmalte para outro é mais seguro que o quanto.",
+    "checksHeading": "O que observar"
   },
   "limits": {
     "heading": "Limites",
@@ -995,7 +1001,10 @@
     "failed": "Não foi possível abrir a receita agora. Tente novamente.",
     "retry": "Tentar novamente",
     "about": "O Glazecalc é uma calculadora de esmaltes gratuita para ceramistas.",
-    "aboutLink": "Sobre o Glazecalc"
+    "aboutLink": "Sobre o Glazecalc",
+    "saveCopy": "Salvar uma cópia nas minhas receitas",
+    "savedCopy": "Salva nas suas receitas.",
+    "batchPlaceholder": "p. ex. 1000"
   },
   "firing": {
     "heading": "Queima",

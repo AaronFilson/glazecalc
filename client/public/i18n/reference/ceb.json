@@ -6,7 +6,9 @@
     "lead": "Ang {count} ka materyales sa standard nga library sa Glazecalc, gikan sa feldspar ug mga luwad hangtod sa mga frit ug mga tinubdan sa boron, ang matag usa adunay oxide analysis ug mga peligro niini.",
     "intro": "Ang matag resipe sa Glazecalc makagamit niining mga materyales. Ang matag panid naghatag sa oxide analysis ug kontribusyon sa unity nga gigamit sa Glazecalc, sa mga peligro sumala sa girekord sa library, ug diin gikan ang mga numero.",
     "careAbout": "Sa dili pa mohikap ug bisan unsang materyales sa glaze, basaha ang <mixing>Luwas nga pagsagol ug bentilasyon</mixing> ug <home>Ayaw hiloi ang pamilya</home>.",
-    "own": "Ang imong kaugalingong mga materyales, nga gitipigan sa imong account, anaa sa <own>panid sa Mga materyales</own>. Ang <cones>cone chart</cones> naglista sa mga temperatura sa cone."
+    "own": "Ang imong kaugalingong mga materyales, nga gitipigan sa imong account, anaa sa <own>panid sa Mga materyales</own>. Ang <cones>cone chart</cones> naglista sa mga temperatura sa cone.",
+    "filterLabel": "I-filter ang mga materyales",
+    "filterPlaceholder": "Ngalan, kaparehong ngalan o formula"
   },
   "material": {
     "lead": "Usa ka standard nga materyales sa library sa Glazecalc: ang oxide analysis niini, kontribusyon sa unity ug mga peligro.",
@@ -47,7 +49,8 @@
     "useHeading": "Gamita kini sa resipe",
     "use": "Idugang ang {name} sa usa ka resipe sa Glazecalc calculator aron makita kung unsa ang buhaton niini sa unity formula sa glaze.",
     "useLink": "Ablihi ang calculator sa resipe",
-    "allLink": "Tanang standard nga materyales"
+    "allLink": "Tanang standard nga materyales",
+    "usedInFamous": "Gigamit sa bantog nga mga glaze"
   },
   "cones": {
     "crumb": "Cone chart",

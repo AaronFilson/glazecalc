@@ -6,7 +6,9 @@
     "lead": "Standardna biblioteka aplikacije Glazecalc sadrži sirovine, ukupno {count}: od feldspata i glina do frita i izvora bora, svaku s oksidnom analizom i opasnostima.",
     "intro": "Svaki recept u aplikaciji Glazecalc može koristiti ove sirovine. Svaka stranica daje oksidnu analizu i doprinos Segerovoj formuli s kojima Glazecalc radi, opasnosti onako kako ih bilježi biblioteka i odakle potječu vrijednosti.",
     "careAbout": "Prije nego što rukujete bilo kojom sirovinom za glazure, pročitajte <mixing>Sigurno miješanje i ventilacija</mixing> i <home>Ne otrujte svoju obitelj</home>.",
-    "own": "Vaše vlastite sirovine, spremljene na vašem računu, nalaze se na <own>stranici Sirovine</own>. <cones>Tablica stožaca</cones> navodi temperature stožaca."
+    "own": "Vaše vlastite sirovine, spremljene na vašem računu, nalaze se na <own>stranici Sirovine</own>. <cones>Tablica stožaca</cones> navodi temperature stožaca.",
+    "filterLabel": "Filtriraj sirovine",
+    "filterPlaceholder": "Naziv, sinonim ili formula"
   },
   "material": {
     "lead": "Standardna sirovina iz biblioteke aplikacije Glazecalc: njezina oksidna analiza, doprinos Segerovoj formuli i opasnosti.",
@@ -47,7 +49,8 @@
     "useHeading": "Upotrijebite je u receptu",
     "use": "Dodajte sirovinu {name} u recept u kalkulatoru aplikacije Glazecalc da biste vidjeli što radi sa Segerovom formulom glazure.",
     "useLink": "Otvori kalkulator recepata",
-    "allLink": "Sve standardne sirovine"
+    "allLink": "Sve standardne sirovine",
+    "usedInFamous": "Koristi se u poznatim glazurama"
   },
   "cones": {
     "crumb": "Tablica stožaca",

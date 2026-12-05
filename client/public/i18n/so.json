@@ -60,7 +60,8 @@
     "accountTitle": "Akoonkaaga iyo dejinta",
     "trash": "Qashinka",
     "signOut": "Ka bax",
-    "createAccount": "Samee akoon bilaash ah"
+    "createAccount": "Samee akoon bilaash ah",
+    "tryCalculator": "Tijaabi xisaabiyaha"
   },
   "trial": {
     "label": "Tijaabadaada",
@@ -73,7 +74,9 @@
     "discardFailed": "Tijaabada lama tuuri karin. Fadlan mar kale isku day."
   },
   "signedOut": {
-    "recipeLost": "Waa lagaa saaray akoonka ka hor inta aan isbeddelladaada “{title}” la kaydin, sidaas darteed way lumeen."
+    "recipeLost": "Waa lagaa saaray akoonka ka hor inta aan isbeddelladaada “{title}” la kaydin, sidaas darteed way lumeen.",
+    "recipeWaiting": "Fadhigaagu wuu dhammaaday ka hor inta aan la kaydin “{title}”. Halkan mar kale ka gal si aad u soo celiso.",
+    "recipeRestored": "Isbeddelladaadii aan la kaydin ee “{title}” waa la soo celiyay."
   },
   "footer": {
     "site": "Bogga",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Walxaha aad haysato lama soo qaadi karin. Fadlan mar kale isku day.",
-    "saveFailed": "Walxaha aad haysato lama kaydin karin. Fadlan mar kale isku day."
+    "saveFailed": "Walxaha aad haysato lama kaydin karin. Fadlan mar kale isku day.",
+    "onHand": "Gacanta ku jira",
+    "manageOnHand": "Calaamadee walxaha gacanta ku jira",
+    "savePool": "U kaydi walxaha aan gacanta ku hayo",
+    "saved": "Waxaa lagu kaydiyay walxaha aad gacanta ku hayso."
   },
   "notice": {
     "label": "Ku saabsan turjumaaddan",
@@ -416,5 +423,8 @@
     "glassFormers": "Dhalo-sameeyayaasha - RO₂",
     "wildcards": "Kuwa kale",
     "ratio": "Saamiga silica iyo alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Ku fur oo ku hagaaji xisaabiyaha"
   }
 }

@@ -40,7 +40,15 @@
     "umfGroups": "Kušņi liek glazūrai izkust, alumīnija oksīds padara kausējumu stigrāku, un silīcija dioksīds veido stiklu. Salīdzinot šīs trīs grupas, var saprast, kāpēc viena glazūra ir spīdīga, bet cita matēta vai kāpēc viena notek, bet cita paliek vietā, un var redzēt, kā aizstāt izejvielu, ko vairs nepārdod.",
     "readAdvice": "Lasīt citus padomus par glazūrām",
     "closingHeading": "Viss gatavs – sāciet, kad vēlaties.",
-    "closingText": "Izmēģiniet kalkulatoru tūlīt un pēc tam izveidojiet kontu, lai saglabātu paveikto."
+    "closingText": "Izmēģiniet kalkulatoru tūlīt un pēc tam izveidojiet kontu, lai saglabātu paveikto.",
+    "presetLeach": "Leach 4321 (seladons)",
+    "presetLeachTitle": "Seladons Leach 4321",
+    "presetCone6": "Caurspīdīga konusam 6",
+    "presetCone6Title": "Caurspīdīga konusam 6",
+    "presetCone6Caption": "Ar boru kausēta caurspīdīga akmens masas glazūra konusam 6, masas daļās.",
+    "partsOf": "Izejvielas {name} daļas",
+    "pasteRecipe": "Ielīmēt recepti",
+    "resetExample": "Atiestatīt daudzumus"
   },
   "about": {
     "title": "Par lietotni Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Uzrakstiet padomu.",
     "fetchFailed": "Ielādējot padomus, radās kļūda.",
     "saved": "Padoms ir pievienots.",
-    "saveFailed": "Iesniedzot padomu, radās kļūda."
+    "saveFailed": "Iesniedzot padomu, radās kļūda.",
+    "filterLabel": "Filtrēt padomus",
+    "defectsLink": "Vai redzat matplaisas, glazūras savilkšanos, adatas dūrienus vai atšķelšanos? Skatiet <basics>glazūras defektus ceļvedī “Glazēšana no pašiem pamatiem”</basics> un <making>pārbaudes ceļvedī “Kā sagatavot glazūru”</making>."
   },
   "assistants": {
     "title": "Glazecalc lietošana ar mākslīgā intelekta asistentu",

@@ -188,7 +188,8 @@
     "blendName": "Hacer una mezcla a partir de {title}",
     "share": "Compartir",
     "shareName": "Compartir {title}",
-    "showWorking": "Mostrar el cálculo"
+    "showWorking": "Mostrar el cálculo",
+    "quickStart": "Prueba un ejemplo:"
   },
   "analysis": {
     "oldCopy": "{name} se guardó con una versión anterior de Glazecalc, sin su pérdida al fuego, así que queda fuera. Agrégalo de nuevo a la receta para contarlo.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Desactivado por defecto, para que una ficha que le entregues a alguien no muestre precios. Usa los precios guardados con tu cuenta.",
     "cost": "Costo de la tanda {cost}: {perUnit} por {unit, select, lb {libra} other {kilogramo}} de esmalte seco, colorantes y aditivos incluidos.",
     "costPartial": "Los materiales con precio cuestan {cost}. No hay precio para {list}.",
-    "worked": "El cálculo: cómo se obtiene la fórmula unitaria a partir de las cantidades, paso a paso, como hoja de trabajo"
+    "worked": "El cálculo: cómo se obtiene la fórmula unitaria a partir de las cantidades, paso a paso, como hoja de trabajo",
+    "showQr": "Imprimir código QR para abrir esta receta",
+    "qrAlt": "Código QR para abrir “{title}”",
+    "copyMarkdown": "Copiar como Markdown",
+    "markdownCopied": "Copiado como Markdown."
   },
   "cost": {
     "heading": "Costo",
@@ -629,7 +634,8 @@
     "loi": "Pérdida al fuego",
     "expansion": "Dilatación térmica, calculada",
     "expansionValue": "{value} ×10⁻⁶ por °C",
-    "expansionNote": "La dilatación es una estimación para comparar esmaltes, no un valor medido: el porcentaje en peso de cada óxido cocido por su coeficiente, con los coeficientes de Digitalfire (que también usa Glazy, según West y Gerrow). Hacia dónde cambia de un esmalte a otro es más seguro que cuánto cambia."
+    "expansionNote": "La dilatación es una estimación para comparar esmaltes, no un valor medido: el porcentaje en peso de cada óxido cocido por su coeficiente, con los coeficientes de Digitalfire (que también usa Glazy, según West y Gerrow). Hacia dónde cambia de un esmalte a otro es más seguro que cuánto cambia.",
+    "checksHeading": "A qué prestar atención"
   },
   "limits": {
     "heading": "Límites",
@@ -995,7 +1001,10 @@
     "failed": "No se pudo abrir la receta en este momento. Vuelve a intentarlo.",
     "retry": "Intentar de nuevo",
     "about": "Glazecalc es una calculadora de esmaltes gratuita para ceramistas.",
-    "aboutLink": "Acerca de Glazecalc"
+    "aboutLink": "Acerca de Glazecalc",
+    "saveCopy": "Guardar una copia en mis recetas",
+    "savedCopy": "Se guardó en tus recetas.",
+    "batchPlaceholder": "p. ej. 1000"
   },
   "firing": {
     "heading": "Cocción",

@@ -885,15 +885,23 @@ export function checkUrdu(dir = I18N) {
   const ARABIC_LETTERS = /[كهىي]/gu;
   const URDU = /[؀-ۿ]/u;
   const problems = [];
-  for (const [label, text] of textsOf(dir, 'ur')) {
-    const stops = latinStops(text, URDU);
-    if (stops.length)
-      problems.push(`${label}: an Urdu sentence ends with ۔, not "." (${stops.slice(0, 2).join(' | ')})`);
+  const check = (label, text, checkStops) => {
+    if (checkStops) {
+      const stops = latinStops(text, URDU);
+      if (stops.length)
+        problems.push(`${label}: an Urdu sentence ends with ۔, not "." (${stops.slice(0, 2).join(' | ')})`);
+    }
     const arabic = [...new Set(text.match(ARABIC_LETTERS) ?? [])];
     if (arabic.length) problems.push(`${label}: Urdu takes ی ک ہ, not the Arabic ${arabic.join(' ')}`);
     if (text.includes('ـ')) problems.push(`${label}: no tatweel (ـ) in Urdu`);
     if (DIRECTION_CONTROLS.test(text)) problems.push(`${label}: no direction marks; the app sets the direction`);
     if (text.normalize('NFC') !== text) problems.push(`${label}: not in Unicode's composed form (NFC)`);
+  };
+  for (const [label, text] of textsOf(dir, 'ur')) check(label, text, true);
+  if (dir === I18N) {
+    for (const { label, language, text } of extraSurfaceTexts(null, null, MATERIAL_NAMES_FILE)) {
+      if (language === 'ur') check(label, text, false);
+    }
   }
   return problems;
 }
@@ -956,7 +964,11 @@ export function checkFingerprints(options) {
  * term's hanja may be given after it. Each run of hanja must be in the
  * glossary as it is written.
  */
-export function checkHanja({ dir = I18N, glossary = path.join(ROOT, 'docs', 'translations', 'ko.md') } = {}) {
+export function checkHanja({
+  dir = I18N,
+  glossary = path.join(ROOT, 'docs', 'translations', 'ko.md'),
+  materialNamesFile = dir === I18N ? MATERIAL_NAMES_FILE : null
+} = {}) {
   const HANJA = /\p{Script=Han}+/gu;
   const glossaried = existsSync(glossary) ? readFileSync(glossary, 'utf8') : '';
   const problems = [];
@@ -981,6 +993,17 @@ export function checkHanja({ dir = I18N, glossary = path.join(ROOT, 'docs', 'tra
       // A section still in English ({#id lang=en}) is the English's, which may quote Japanese.
       const korean = guideSegments(readFileSync(file, 'utf8')).filter((segment) => !segment.english);
       check(`guides/${guide.name}/ko.md`, korean.map((segment) => segment.text).join('\n'));
+    }
+  }
+  if (materialNamesFile && existsSync(materialNamesFile)) {
+    const koNames = readJson(materialNamesFile).ko;
+    if (koNames && typeof koNames === 'object') {
+      for (const [enName, entry] of Object.entries(koNames)) {
+        if (typeof entry?.name === 'string') check(`material-names ko ${enName}.name`, entry.name);
+        if (Array.isArray(entry?.aliases)) {
+          check(`material-names ko ${enName}.aliases`, entry.aliases.join('; '));
+        }
+      }
     }
   }
   return problems;
@@ -1077,13 +1100,14 @@ const SCRIPT_OF = { ...INDIC_SCRIPTS, ...NON_LATIN_SCRIPTS };
 
 const MAIL_DIR = path.join(ROOT, 'server', 'i18n', 'mail');
 const FAMOUS_DIR = path.join(ROOT, 'data', 'famous-glazes');
+const MATERIAL_NAMES_FILE = path.join(ROOT, 'data', 'material-names.json');
 const OTHER_DIGITS = /(?![0-9])\p{Nd}/gu;
 
 /**
- * All localized text entries from mail and published famous glazes, used by script and Perso-Arabic checks
- * when checking the live repository (dir === I18N).
+ * All localized text entries from mail, published famous glazes, and localized material names,
+ * used by script, joiner, and Perso-Arabic checks when checking the live repository (dir === I18N).
  */
-function* extraSurfaceTexts(mailDir = MAIL_DIR, famousDir = FAMOUS_DIR) {
+function* extraSurfaceTexts(mailDir = MAIL_DIR, famousDir = FAMOUS_DIR, materialNamesFile = MATERIAL_NAMES_FILE) {
   if (mailDir && existsSync(mailDir) && existsSync(path.join(mailDir, 'en.json'))) {
     const enMail = flatten(readJson(path.join(mailDir, 'en.json')));
     for (const file of readdirSync(mailDir).filter((n) => n.endsWith('.json') && n !== 'en.json')) {
@@ -1115,6 +1139,26 @@ function* extraSurfaceTexts(mailDir = MAIL_DIR, famousDir = FAMOUS_DIR) {
       }
     }
   }
+  if (materialNamesFile && existsSync(materialNamesFile)) {
+    const byLang = readJson(materialNamesFile);
+    for (const [language, materials] of Object.entries(byLang)) {
+      if (language === 'en' || !materials || typeof materials !== 'object') continue;
+      for (const [enName, entry] of Object.entries(materials)) {
+        if (!entry || typeof entry !== 'object') continue;
+        if (typeof entry.name === 'string') {
+          yield { label: `material-names ${language} ${enName}.name`, language, text: entry.name, english: enName };
+        }
+        if (Array.isArray(entry.aliases) && entry.aliases.length) {
+          yield {
+            label: `material-names ${language} ${enName}.aliases`,
+            language,
+            text: entry.aliases.filter((a) => typeof a === 'string').join('; '),
+            english: enName
+          };
+        }
+      }
+    }
+  }
 }
 
 /**
@@ -1129,7 +1173,8 @@ export function checkScripts({
   dir = I18N,
   glossaries = path.join(ROOT, 'docs', 'translations'),
   mailDir = dir === I18N ? MAIL_DIR : null,
-  famousDir = dir === I18N ? FAMOUS_DIR : null
+  famousDir = dir === I18N ? FAMOUS_DIR : null,
+  materialNamesFile = dir === I18N ? MATERIAL_NAMES_FILE : null
 } = {}) {
   const problems = [];
   const glossary = new Map();
@@ -1150,7 +1195,7 @@ export function checkScripts({
     }
     return foreign.get(script);
   };
-  const entries = [...translatedTexts(dir), ...extraSurfaceTexts(mailDir, famousDir)];
+  const entries = [...translatedTexts(dir), ...extraSurfaceTexts(mailDir, famousDir, materialNamesFile)];
   for (const { label, language, text, english } of entries) {
     const script = SCRIPT_OF[language];
     if (!script) continue;
@@ -1221,7 +1266,11 @@ const JOINERS = {
 /** Problems with stray joiners in the Indian languages' translations. */
 export function checkJoiners(dir = I18N) {
   const problems = [];
-  for (const { label, language, text } of translatedTexts(dir)) {
+  const entries = [
+    ...translatedTexts(dir),
+    ...(dir === I18N ? [...extraSurfaceTexts(null, null, MATERIAL_NAMES_FILE)] : [])
+  ];
+  for (const { label, language, text } of entries) {
     if (!INDIC_SCRIPTS[language]) continue;
     const rule = JOINERS[language] ?? { allowed: () => false, takes: 'none' };
     const found = [...text.matchAll(/[‌‍]/g)].filter(
@@ -1385,6 +1434,66 @@ export function checkFamousGlazes(dir = FAMOUS_DIR, shown = LIVE_LANGUAGES) {
   return problems;
 }
 
+/**
+ * Checks localized generic standard material names (`data/material-names.json`):
+ * - all live non-English languages are present with identical canonical material keys,
+ * - every language present (including non-live Round 19 languages such as `ms`) has non-empty `name`
+ *   and non-empty string `aliases[]`, NFC, ASCII digits 0–9, zero bidi controls, Romanian comma-below
+ *   (`ș`/`ț`), and Chinese/Japanese `SCRIPT_PAIRS`.
+ */
+export function checkMaterialNames(file = MATERIAL_NAMES_FILE, shown = LIVE_LANGUAGES) {
+  const problems = [];
+  if (!existsSync(file)) return problems;
+  const byLang = readJson(file);
+  const required = shown.filter((code) => code !== 'en');
+  const firstLang = required.find((code) => byLang[code] && typeof byLang[code] === 'object') ?? Object.keys(byLang)[0];
+  const canonicalKeys = firstLang ? Object.keys(byLang[firstLang]).sort() : [];
+  const canonicalSet = new Set(canonicalKeys);
+
+  for (const language of required) {
+    if (!byLang[language] || typeof byLang[language] !== 'object') {
+      problems.push(`material-names ${language}: missing language block in data/material-names.json`);
+    }
+  }
+
+  for (const [language, materials] of Object.entries(byLang)) {
+    if (language === 'en' || !materials || typeof materials !== 'object') continue;
+    const keys = Object.keys(materials);
+    for (const key of canonicalKeys) {
+      if (!(key in materials)) problems.push(`material-names ${language} ${key}: missing material entry`);
+    }
+    for (const key of keys) {
+      if (!canonicalSet.has(key)) problems.push(`material-names ${language} ${key}: unexpected material key`);
+      const entry = materials[key];
+      const checkText = (label, text) => {
+        if (typeof text !== 'string' || !text.trim()) {
+          problems.push(`${label}: missing or empty text`);
+          return;
+        }
+        const digits = [...new Set(text.match(OTHER_DIGITS) ?? [])];
+        if (digits.length) problems.push(`${label}: writes digits as 0–9, not ${digits.join(' ')}`);
+        if (DIRECTION_CONTROLS.test(text)) problems.push(`${label}: no direction marks; the app sets the direction`);
+        if (text.normalize('NFC') !== text) problems.push(`${label}: not in Unicode's composed form (NFC)`);
+        if (language === 'ro' && /[şţŞŢ]/u.test(text)) {
+          problems.push(`${label}: Romanian takes ș and ț (comma below), not ş and ţ (cedilla)`);
+        }
+        problems.push(...scriptProblems(label, language, text));
+      };
+      if (!entry || typeof entry !== 'object') {
+        problems.push(`material-names ${language} ${key}: entry must be an object`);
+        continue;
+      }
+      checkText(`material-names ${language} ${key}.name`, entry.name);
+      if (!Array.isArray(entry.aliases)) {
+        problems.push(`material-names ${language} ${key}.aliases: must be an array`);
+      } else {
+        entry.aliases.forEach((alias, idx) => checkText(`material-names ${language} ${key}.aliases[${idx}]`, alias));
+      }
+    }
+  }
+  return problems;
+}
+
 export const GUIDE_TITLE_KEYS = [
   ['glazing-basics', 'glazingBasics'],
   ['making-a-glaze', 'makingAGlaze'],
@@ -1445,6 +1554,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
         ...checkGuides(),
         ...checkGuideTitles(),
         ...checkFamousGlazes(),
+        ...checkMaterialNames(),
         ...checkMail(),
         ...checkHanja(),
         ...checkDigits(),
@@ -1463,6 +1573,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
         ...checkGuides(),
         ...checkGuideTitles(),
         ...checkFamousGlazes(),
+        ...checkMaterialNames(),
         ...checkMail(),
         ...checkHanja(),
         ...checkDigits(),

@@ -40,7 +40,15 @@
     "umfGroups": "Maflux anoita kuti glaze inyunguduke, alumina inoomesa nyunguduko, uye silica inoita girazi. Kuenzanisa mapoka matatu aya kunotsanangura kuti sei imwe glaze ine gloss uye imwe matte, kana kuti sei imwe ichimhanyisa imwe ichimira, uye kunoratidza kuti chinhu chisichachizo kutengeswa chinogadziriswa sei.",
     "readAdvice": "Verenga zano rakawanda reglaze",
     "closingHeading": "Takagadzirira paunoda.",
-    "closingText": "Edza kalkuleta ikozvino, wozogadzira akaunti kuti uchengete zvawakagadzira."
+    "closingText": "Edza kalkuleta ikozvino, wozogadzira akaunti kuti uchengete zvawakagadzira.",
+    "presetLeach": "Glaze yaLeach 4321",
+    "presetLeachTitle": "Celadon yaLeach 4321",
+    "presetCone6": "Cone 6 yakajeka",
+    "presetCone6Title": "Cone 6 yakajeka",
+    "presetCone6Caption": "Glaze yestoneware yakajeka yecone 6 ine flux yeboron, mune zvikamu nekurema.",
+    "partsOf": "Zvikamu zve{name}",
+    "pasteRecipe": "Isa recipe",
+    "resetExample": "Dzosera kuwanda"
   },
   "about": {
     "title": "Nezve Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Nyorai zano.",
     "fetchFailed": "Paiva nekukanganisa kutora ruzivo rezano.",
     "saved": "Zano rakawedzerwa kurekodhi dzezano zvakanaka.",
-    "saveFailed": "Paiva nekukanganisa kutumira ruzivo rezano."
+    "saveFailed": "Paiva nekukanganisa kutumira ruzivo rezano.",
+    "filterLabel": "Sefa zano",
+    "defectsLink": "Uri kuona crazing, crawling, pinholing kana shivering? Ona <basics>zvikanganiso zveglaze muZvakakosha pamusoro pe glaze</basics> ne<making>kuedza muNzira yokugadzira glaze</making>."
   },
   "assistants": {
     "title": "Shandisai Glazecalc kubva kumubatsiri wenyu weAI",

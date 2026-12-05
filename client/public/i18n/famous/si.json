@@ -34,7 +34,9 @@
     "makingGuide": "ග්ලේස් සාදන ආකාරය",
     "sourcesHeading": "මූලාශ්‍ර",
     "link": "විවෘත කරන්න",
-    "opened": "කියවූයේ {date}"
+    "opened": "කියවූයේ {date}",
+    "homeSafety": "ඔබේ පවුලට විෂ නොකවන්න",
+    "relatedHeading": "අදාළ ප්‍රසිද්ධ ග්ලේස්"
   },
   "local": {
     "heading": "ඔබේ දේශීය ද්‍රව්‍යවලින්",

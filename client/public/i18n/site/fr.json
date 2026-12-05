@@ -40,7 +40,15 @@
     "umfGroups": "Les fondants font fondre l’émail, l’alumine rend l’émail en fusion plus visqueux et la silice forme le verre. Comparer ces trois groupes explique pourquoi un émail est brillant et un autre mat, ou pourquoi l’un coule alors qu’un autre reste en place, et montre comment remplacer une matière qui n’est plus vendue.",
     "readAdvice": "Lire d’autres conseils sur les émaux",
     "closingHeading": "À vous de jouer.",
-    "closingText": "Essayez le calculateur dès maintenant, puis créez un compte pour conserver ce que vous avez fait."
+    "closingText": "Essayez le calculateur dès maintenant, puis créez un compte pour conserver ce que vous avez fait.",
+    "presetLeach": "Céladon Leach 4321",
+    "presetLeachTitle": "Céladon Leach 4321",
+    "presetCone6": "Transparent cône 6",
+    "presetCone6Title": "Transparent cône 6",
+    "presetCone6Caption": "Un émail transparent de grès pour le cône 6, fondu au bore, en parts en poids.",
+    "partsOf": "Parts pour {name}",
+    "pasteRecipe": "Coller une recette",
+    "resetExample": "Réinitialiser les quantités"
   },
   "about": {
     "title": "À propos de Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Rédigez le conseil.",
     "fetchFailed": "Impossible de charger les conseils.",
     "saved": "Conseil ajouté.",
-    "saveFailed": "Impossible d’envoyer le conseil."
+    "saveFailed": "Impossible d’envoyer le conseil.",
+    "filterLabel": "Filtrer les conseils",
+    "defectsLink": "Vous observez du tressaillage, du retirement, des trous d’épingle ou de l’écaillage ? Consultez <basics>les défauts des émaux dans Les principes de base de l’émaillage</basics> et <making>les essais dans Comment préparer un émail</making>."
   },
   "assistants": {
     "title": "Utiliser Glazecalc avec votre assistant IA",

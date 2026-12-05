@@ -188,7 +188,8 @@
     "blendName": "Yɛ mfra firi {title} mu",
     "share": "Kyɛ",
     "shareName": "Kyɛ {title}",
-    "showWorking": "Kyerɛ adwumayɛ no"
+    "showWorking": "Kyerɛ adwumayɛ no",
+    "quickStart": "Sɔ nhwɛsoɔ bi hwɛ:"
   },
   "analysis": {
     "oldCopy": "Glazecalc dedeɛ bi na ɛsiee {name}, a ne LOI nni mu, enti wɔagya afiri mu. Fa ka recipe no ho bio na wɔakan.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Adum sɛdeɛ ɛteɛ, sɛnea krataa a wɔde ma obi nkyerɛ boɔ biara. Ɛde boɔ a wɔkora wɔ w’akawnt mu di dwuma.",
     "cost": "Batch boɔ {cost}: {perUnit} wɔ glaze wesee {unit, select, lb {pound} other {kilogram}} biara mu, a colorants ne nneɛma nka-ho ka ho.",
     "costPartial": "Nneɛma a boɔ wɔ so boɔ yɛ {cost}. Boɔ biara nni hɔ mma {list}.",
-    "worked": "Adwumayɛ no: sɛdeɛ unity formula no firi dodow no mu ba, anammɔn anammɔn, sɛ adwumayɛ krataa"
+    "worked": "Adwumayɛ no: sɛdeɛ unity formula no firi dodow no mu ba, anammɔn anammɔn, sɛ adwumayɛ krataa",
+    "showQr": "Printi QR code na bue recipe yi",
+    "qrAlt": "QR code a ɛbue {title}",
+    "copyMarkdown": "Fa sɛ Markdown",
+    "markdownCopied": "Wɔafa sɛ Markdown."
   },
   "cost": {
     "heading": "Boɔ",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Thermal expansion, a wɔabu",
     "expansionValue": "{value} ×10⁻⁶ wɔ °C biara mu",
-    "expansionNote": "Trɛw no yɛ nhwɛso a wɔde toto glaze ahodoɔ ho, ɛnyɛ dodow a wɔasusu: oxide biara a wɔahye mu duru % mmɔho ne coefficient, a Digitalfire coefficients ka ho (a Glazy nso de di dwuma, wɔ West ne Gerrow akyi). Kwan a ɛfa so kɔ firi glaze baako kɔ foforɔ so no yɛ nokware kyɛn dodow a ɛfa so."
+    "expansionNote": "Trɛw no yɛ nhwɛso a wɔde toto glaze ahodoɔ ho, ɛnyɛ dodow a wɔasusu: oxide biara a wɔahye mu duru % mmɔho ne coefficient, a Digitalfire coefficients ka ho (a Glazy nso de di dwuma, wɔ West ne Gerrow akyi). Kwan a ɛfa so kɔ firi glaze baako kɔ foforɔ so no yɛ nokware kyɛn dodow a ɛfa so.",
+    "checksHeading": "Deɛ ɛsɛ sɛ wohwɛ yie wɔ ho"
   },
   "limits": {
     "heading": "Anohyeto",
@@ -995,7 +1001,10 @@
     "failed": "Antumi ambue recipe no seesei ara. Yɛsrɛ sɛ sɔ hwɛ bio.",
     "retry": "Sɔ hwɛ bio",
     "about": "Glazecalc yɛ glaze nkontabuo afidie a ɛyɛ kwa ma anwemfo.",
-    "aboutLink": "Glazecalc ho nsɛm"
+    "aboutLink": "Glazecalc ho nsɛm",
+    "saveCopy": "Sie nsɛsoɔ bi gu me recipe ahodoɔ mu",
+    "savedCopy": "Wɔasie agu wo recipe ahodoɔ mu.",
+    "batchPlaceholder": "nhwɛsoɔ 1000"
   },
   "firing": {
     "heading": "Ogya-hye",

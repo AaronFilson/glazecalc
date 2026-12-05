@@ -6,7 +6,9 @@
     "lead": "Biloko {count} na bibliotɛkɛ ya standard ya Glazecalc, uta na ba-feldspaths mpe mabele ya lima tee na ba-frittes mpe bisika ya bore, mɔkɔ na mɔkɔ elongo na analyse ya ba-oxydes mpe makama na yango.",
     "intro": "Recette nyɔnsɔ na Glazecalc ekoki kosalela biloko oyo. Lokasa mɔkɔ na mɔkɔ epesaka analyse ya ba-oxydes mpe lisungi na formule unitaire oyo Glazecalc esalelaka, makama ndenge bibliotɛkɛ ekomi yango, mpe esika mituya yango euti.",
     "careAbout": "Liboso ya kosimba eloko nyɔnsɔ ya émail, tanga <mixing>Kosangisa na bokɛngi mpe mopepe ya malamu</mixing> mpe <home>Kopesa libota na yo ngɛngɛ te</home>.",
-    "own": "Biloko na yo moko, oyo ebombami na compte na yo, ezali na <own>lokasa ya Biloko</own>. <cones>Tablo ya ba-cônes</cones> elakisaka mɔlunge ya ba-cônes."
+    "own": "Biloko na yo moko, oyo ebombami na compte na yo, ezali na <own>lokasa ya Biloko</own>. <cones>Tablo ya ba-cônes</cones> elakisaka mɔlunge ya ba-cônes.",
+    "filterLabel": "Filtrer biloko",
+    "filterPlaceholder": "Kombo, kombo mosusu to formule"
   },
   "material": {
     "lead": "Eloko ya standard na bibliotɛkɛ ya Glazecalc: analyse ya ba-oxydes, lisungi na formule unitaire mpe makama na yango.",
@@ -47,7 +49,8 @@
     "useHeading": "Salela yango na recette",
     "use": "Bakisa {name} na recette mɔkɔ na kati ya etangeli ya Glazecalc mpo na komona oyo esalaka na formule unitaire ya émail.",
     "useLink": "Fungola etangeli ya recette",
-    "allLink": "Biloko nyɔnsɔ ya standard"
+    "allLink": "Biloko nyɔnsɔ ya standard",
+    "usedInFamous": "Esalelamaka na ba-émaux eyebani mingi"
   },
   "cones": {
     "crumb": "Tablo ya ba-cônes",

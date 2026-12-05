@@ -34,7 +34,9 @@
     "makingGuide": "কেনেকৈ glaze বনাব",
     "sourcesHeading": "উৎসসমূহ",
     "link": "খোলক",
-    "opened": "{date} তাৰিখে পঢ়া হৈছে"
+    "opened": "{date} তাৰিখে পঢ়া হৈছে",
+    "homeSafety": "আপোনাৰ পৰিয়ালক বিষ নিদিব",
+    "relatedHeading": "সম্পৰ্কিত বিখ্যাত গ্লেজসমূহ"
   },
   "local": {
     "heading": "আপোনাৰ স্থানীয় materials ৰ সৈতে",

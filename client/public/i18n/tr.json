@@ -60,7 +60,8 @@
     "accountTitle": "Hesabınız ve ayarlarınız",
     "trash": "Çöp kutusu",
     "signOut": "Oturumu kapat",
-    "createAccount": "Ücretsiz hesap oluştur"
+    "createAccount": "Ücretsiz hesap oluştur",
+    "tryCalculator": "Hesaplayıcıyı dene"
   },
   "trial": {
     "label": "Denemeniz",
@@ -73,7 +74,9 @@
     "discardFailed": "Deneme silinemedi. Lütfen yeniden deneyin."
   },
   "signedOut": {
-    "recipeLost": "“{title}” reçetesindeki değişiklikleriniz kaydedilmeden oturumunuz kapandı, bu yüzden değişiklikler kayboldu."
+    "recipeLost": "“{title}” reçetesindeki değişiklikleriniz kaydedilmeden oturumunuz kapandı, bu yüzden değişiklikler kayboldu.",
+    "recipeWaiting": "“{title}” kaydedilmeden önce oturumunuz sona erdi. Geri yüklemek için buradan yeniden oturum açın.",
+    "recipeRestored": "“{title}” reçetesindeki kaydedilmemiş değişiklikleriniz geri yüklendi."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Elinizdeki hammaddeler alınamadı. Lütfen yeniden deneyin.",
-    "saveFailed": "Elinizdeki hammaddeler kaydedilemedi. Lütfen yeniden deneyin."
+    "saveFailed": "Elinizdeki hammaddeler kaydedilemedi. Lütfen yeniden deneyin.",
+    "onHand": "Eldeki",
+    "manageOnHand": "Eldeki hammaddeleri işaretle",
+    "savePool": "Elimdeki hammaddeler olarak kaydet",
+    "saved": "Elinizdeki hammaddelere kaydedildi."
   },
   "notice": {
     "label": "Bu çeviri hakkında",
@@ -416,5 +423,8 @@
     "glassFormers": "Cam yapıcılar - RO₂",
     "wildcards": "Diğer oksitler",
     "ratio": "Silis/alümina oranı: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Hesaplayıcıda aç ve ayarla"
   }
 }

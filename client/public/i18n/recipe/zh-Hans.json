@@ -188,7 +188,8 @@
     "blendName": "用“{title}”做混配",
     "share": "分享",
     "shareName": "分享“{title}”",
-    "showWorking": "显示计算过程"
+    "showWorking": "显示计算过程",
+    "quickStart": "试试示例："
   },
   "analysis": {
     "oldCopy": "“{name}”由旧版 Glazecalc 保存，没有烧失量（LOI），所以未计入。重新把它加入配方即可计入。",
@@ -340,7 +341,11 @@
     "showCostHelp": "默认关闭，这样交给别人的单子上不会出现价格。使用保存在您账户中的价格。",
     "cost": "这批的成本为 {cost}：每{unit, select, lb {磅} other {千克}}干釉料 {perUnit}，已含着色剂和添加剂。",
     "costPartial": "已有价格的原料共 {cost}。{list}没有价格。",
-    "worked": "计算过程：釉式如何由用量一步步算出，作为一份计算表"
+    "worked": "计算过程：釉式如何由用量一步步算出，作为一份计算表",
+    "showQr": "打印用于打开这个配方的二维码",
+    "qrAlt": "用于打开“{title}”的二维码",
+    "copyMarkdown": "复制为 Markdown",
+    "markdownCopied": "已复制为 Markdown。"
   },
   "cost": {
     "heading": "成本",
@@ -629,7 +634,8 @@
     "loi": "烧失量",
     "expansion": "热膨胀系数，计算值",
     "expansionValue": "{value} ×10⁻⁶/°C",
-    "expansionNote": "膨胀系数是用于比较各种釉的估算值，不是实测值：把每种烧后氧化物的质量百分比乘以它的系数，系数采用 Digitalfire 的（Glazy 也采用，源自 West 和 Gerrow）。比起变化的幅度，从一种釉到另一种釉的变化方向更可靠。"
+    "expansionNote": "膨胀系数是用于比较各种釉的估算值，不是实测值：把每种烧后氧化物的质量百分比乘以它的系数，系数采用 Digitalfire 的（Glazy 也采用，源自 West 和 Gerrow）。比起变化的幅度，从一种釉到另一种釉的变化方向更可靠。",
+    "checksHeading": "注意事项"
   },
   "limits": {
     "heading": "限值",
@@ -995,7 +1001,10 @@
     "failed": "暂时无法打开这个配方。请再试一次。",
     "retry": "再试一次",
     "about": "Glazecalc 是面向陶艺人的免费釉料计算器。",
-    "aboutLink": "关于 Glazecalc"
+    "aboutLink": "关于 Glazecalc",
+    "saveCopy": "保存副本到我的配方",
+    "savedCopy": "已保存到您的配方。",
+    "batchPlaceholder": "例如 1000"
   },
   "firing": {
     "heading": "烧成",

@@ -34,7 +34,9 @@
     "makingGuide": "Тарзи тайёр кардани сир",
     "sourcesHeading": "Манбаъҳо",
     "link": "Кушодан",
-    "opened": "хонда шуд {date}"
+    "opened": "хонда шуд {date}",
+    "homeSafety": "Оилаи худро заҳролуд накунед",
+    "relatedHeading": "Сирҳои машҳури алоқаманд"
   },
   "local": {
     "heading": "Бо маводи маҳаллии шумо",

@@ -6,7 +6,9 @@
     "lead": "Baarakɛminɛn {count} Glazecalc ka marayɔrɔ gansan kɔnɔ, ka ta feldsparuw ni bɔgɔw la fo ka se fritiw ni boron bɔyɔrɔw ma, kelen-kelen bɛɛ n’a ka oxide sɛgɛsɛgɛli n’a ka faratiw.",
     "intro": "Glaze kɛcogo bɛɛ Glazecalc kɔnɔ bɛ se ka baara kɛ ni nin baarakɛminɛnw ye. Ɲɛ kelen-kelen bɛɛ bɛ oxide sɛgɛsɛgɛli ni unity dɛmɛ di Glazecalc bɛ baara kɛ ni min ye, faratiw i n’a fɔ marayɔrɔ b’u sɛbɛn cogo min na, ani jatew bɛ bɔ yɔrɔ min na.",
     "careAbout": "Sani i ka baarakɛminɛn o baarakɛminɛn minɛ, <mixing>Ɲagami kɛcogo lafiyalen ni fiɲɛdilali</mixing> ni <home>I kana i ka denbaya baga</home> kalan.",
-    "own": "I yɛrɛ ka baarakɛminɛnw, minnu maralen b’i ka kɔnti kɔnɔ, olu bɛ <own>Baarakɛminɛnw ɲɛ</own> kan. <cones>Cone kariti</cones> bɛ cone funteniw jate di."
+    "own": "I yɛrɛ ka baarakɛminɛnw, minnu maralen b’i ka kɔnti kɔnɔ, olu bɛ <own>Baarakɛminɛnw ɲɛ</own> kan. <cones>Cone kariti</cones> bɛ cone funteniw jate di.",
+    "filterLabel": "Baarakɛminɛnw sɛgɛsɛgɛ",
+    "filterPlaceholder": "Tɔgɔ, tɔgɔ wɛrɛ walima fɔrimili"
   },
   "material": {
     "lead": "Baarakɛminɛn gansan dɔ Glazecalc marayɔrɔ kɔnɔ: a ka oxide sɛgɛsɛgɛli, a ka unity dɛmɛ ani a ka faratiw.",
@@ -47,7 +49,8 @@
     "useHeading": "A kɛ glaze kɛcogo kɔnɔ",
     "use": "{name} fara glaze kɛcogo kan Glazecalc jatebɔlan kɔnɔ walasa k’a ye a bɛ mun kɛ glaze ka unity fɔrimili la.",
     "useLink": "Glaze kɛcogo jatebɔlan dayɛlɛn",
-    "allLink": "Baarakɛminɛn gansan bɛɛ"
+    "allLink": "Baarakɛminɛn gansan bɛɛ",
+    "usedInFamous": "Baara kɛra n’a ye glaze tɔgɔbɔlenw kɔnɔ"
   },
   "cones": {
     "crumb": "Cone kariti",

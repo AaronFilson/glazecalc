@@ -56,6 +56,14 @@
       "account": {
         "title": "Àkáǹtì àti ètò",
         "text": "Ètò, ọ̀rọ̀ aṣínà yín, ìwọlé onígbésẹ̀ méjì, àti gbígba gbogbo ohun tí ẹ tọ́jú síbí sílẹ̀."
+      },
+      "solve": {
+        "title": "Yanjú fún àfojúsùn",
+        "text": "Ẹ tẹ unity formula tàbí oxide analysis, kí ẹ sì kọ́ ìlànà kan láti inú àwọn ohun èlò tí ẹ ní."
+      },
+      "assistants": {
+        "title": "Olùrànlọ́wọ́ AI",
+        "text": "Ẹ so Claude, Copilot, Cursor tàbí Gemini pọ̀ nípasẹ̀ MCP láti ṣàyẹ̀wò kẹ́mísítírì tàbí ka ìwé àkọsílẹ̀ yín."
       }
     },
     "newHere": "Ṣé unity formula jẹ́ tuntun sí yín? <advice>Ojú-ìwé ìmọ̀ràn</advice> ṣàlàyé àwọn ìpìlẹ̀, <about>ojú-ìwé nípa wa</about> sì sọ bí Glazecalc ṣe ń ṣiṣẹ́."

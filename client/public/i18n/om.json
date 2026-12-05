@@ -60,7 +60,8 @@
     "accountTitle": "Herregaa fi qindaa’inoota keessan",
     "trash": "Kuusaa kosii",
     "signOut": "Ba’aa",
-    "createAccount": "Herrega bilisaa uumaa"
+    "createAccount": "Herrega bilisaa uumaa",
+    "tryCalculator": "Herregaa yaalaa"
   },
   "trial": {
     "label": "Yaalii keessan",
@@ -73,7 +74,9 @@
     "discardFailed": "Yaalii gatuun hin danda’amne. Maaloo irra deebi’aa yaalaa."
   },
   "signedOut": {
-    "recipeLost": "Jijjiiramoonni keessan “{title}” irratti hojjetaman osoo hin olkaa’amin dura baataniirtu, kanaaf badaniiru."
+    "recipeLost": "Jijjiiramoonni keessan “{title}” irratti hojjetaman osoo hin olkaa’amin dura baataniirtu, kanaaf badaniiru.",
+    "recipeWaiting": "Yeroon tursaa keessanii osoo “{title}” hin olkaa’amin xumurameera. Deebisuuf asitti irra deebi’aa seenaa.",
+    "recipeRestored": "Jijjiiramoonni keessan kan hin olkaa’amin “{title}” irratti turan deebi’aniiru."
   },
   "footer": {
     "site": "Marsariitii",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Meeshaaleen harka keessan jiran fidamuu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
-    "saveFailed": "Meeshaaleen harka keessan jiran olkaa’amuu hin dandeenye. Maaloo irra deebi’aa yaalaa."
+    "saveFailed": "Meeshaaleen harka keessan jiran olkaa’amuu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
+    "onHand": "Harka jira",
+    "manageOnHand": "Meeshaalee harka jiran mallatteessaa",
+    "savePool": "Akka meeshaalee harka koo jiraniitti olkaa’aa",
+    "saved": "Meeshaalee harka keessan jiranitti olkaa’ameera."
   },
   "notice": {
     "label": "Waa’ee hiikkaa kanaa",
@@ -416,5 +423,8 @@
     "glassFormers": "Glass Formers - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Reeshoo Silica gara Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Herregaa keessatti banaatii sirreessaa"
   }
 }

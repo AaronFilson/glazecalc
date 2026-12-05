@@ -6,7 +6,9 @@
     "lead": "{count} materjal fil-librerija standard ta’ Glazecalc, mill-feldspati u t-tafal sal-frits u s-sorsi tal-boron. Kull wieħed għandu l-analiżi tal-ossidi u l-perikli tiegħu.",
     "intro": "Kull riċetta f’Glazecalc tista’ tuża dawn il-materjali. Kull paġna turi l-analiżi tal-ossidi u l-kontribut fil-formula ta’ Seger li fuqhom jaħdem Glazecalc, il-perikli kif jirreġistrahom il-librerija, u minn fejn ġejjin il-figuri.",
     "careAbout": "Qabel timmaniġġa kwalunkwe materjal tal-glejż, aqra <mixing>Taħlit sikur u ventilazzjoni</mixing> u <home>Tavvelenax lill-familja tiegħek</home>.",
-    "own": "Il-materjali tiegħek stess, issejvjati fil-kont tiegħek, qegħdin fil-paġna <own>Materjali</own>. It-<cones>tabella tal-koni</cones> telenka t-temperaturi tal-koni."
+    "own": "Il-materjali tiegħek stess, issejvjati fil-kont tiegħek, qegħdin fil-paġna <own>Materjali</own>. It-<cones>tabella tal-koni</cones> telenka t-temperaturi tal-koni.",
+    "filterLabel": "Iffiltra l-materjali",
+    "filterPlaceholder": "Isem, sinonimu jew formula"
   },
   "material": {
     "lead": "Materjal standard fil-librerija ta’ Glazecalc: l-analiżi tal-ossidi, il-kontribut fil-formula ta’ Seger u l-perikli tiegħu.",
@@ -47,7 +49,8 @@
     "useHeading": "Użah f’riċetta",
     "use": "Żid {name} ma’ riċetta fil-kalkulatur ta’ Glazecalc biex tara x’jagħmel lill-formula ta’ Seger tal-glejż.",
     "useLink": "Iftaħ il-kalkulatur tar-riċetti",
-    "allLink": "Il-materjali standard kollha"
+    "allLink": "Il-materjali standard kollha",
+    "usedInFamous": "Użat fi glejżijiet famużi"
   },
   "cones": {
     "crumb": "Tabella tal-koni",

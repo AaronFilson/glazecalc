@@ -56,6 +56,14 @@
       "account": {
         "title": "Akaunti na mĩbango",
         "text": "Mĩbango, kiugo gĩaku gĩa thiri, gũtonya kwa makinya merĩ, na kũruta kĩndũ o gĩothe wĩgĩte gũkũ."
+      },
+      "solve": {
+        "title": "Caria recipe ya mũoroto",
+        "text": "Andĩka fomula ya ũmwe kana ũthuthuria wa oxide na wake recipe kuuma indo-inĩ iria ũrĩ nacio."
+      },
+      "assistants": {
+        "title": "Ateithia a AI",
+        "text": "Nyitania Claude, Copilot, Cursor kana Gemini kũgerera MCP nĩguo ũrore chemistry kana ũthome ibuku rĩaku."
       }
     },
     "newHere": "Mũgeni harĩ fomula cia ũmwe? <advice>Karatacĩ ka ũtaaro</advice> nĩgataaragĩria mĩthingi, na <about>karatacĩ ka ũhoro</about> nĩkaugaga ũrĩa Glazecalc ĩrutaga wĩra."

@@ -188,7 +188,8 @@
     "blendName": "Yenza blend usebenzisa {title}",
     "share": "Share",
     "shareName": "Share {title}",
-    "showWorking": "Show the working"
+    "showWorking": "Show the working",
+    "quickStart": "Zama umzekelo:"
   },
   "analysis": {
     "oldCopy": "{name} igcinwe yinguqulelo endala ye-i-Glazecalc, ingenayo i-LOI, ngoko iyashiywa ngaphandle. Yongeza kwi-recipe kwakhona ukuze ibalwe.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Ivaliwe ngokuzenzekelayo, ukuze ithikithi elinikelwe umntu lingabonisi intengo. Isebenzisa amaxabiso agcinwe kunye ne-akhawunti yakho.",
     "cost": "Indleko ye-batch {cost}: {perUnit} ngayinye {unit, select, lb {ipound} other {ikhilogram}} ye-dry glaze, kunye ne-colorants and additives ezibandakanyiwe.",
     "costPartial": "Materials abanexabiso ziyabiza {cost}. Akukho xabiso: {list}.",
-    "worked": "Umsebenzi: indlela i-unity formula evela ngayo kwimilinganiselo, inyathelo ngenyathelo, njengeshiti yokusebenza"
+    "worked": "Umsebenzi: indlela i-unity formula evela ngayo kwimilinganiselo, inyathelo ngenyathelo, njengeshiti yokusebenza",
+    "showQr": "Printa i-QR code yokuvula le resiphi",
+    "qrAlt": "I-QR code yokuvula i-{title}",
+    "copyMarkdown": "Kopa njenge-Markdown",
+    "markdownCopied": "Ikopiwe njenge-Markdown."
   },
   "cost": {
     "heading": "Indleko",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Thermal expansion, ebalwe",
     "expansionValue": "{value} ×10⁻⁶ ngayinye °C",
-    "expansionNote": "I-expansion luqikelelo lokuthelekisa glazes, hayi ixabiso elilinganisiweyo: i-weight percent yeoxide nganye eshisiweyo ixatyiswe ngecoefficient yayo, ngama-coefficients ka Digitalfire (awasebenzisa noGlazy, emva kukaWest noGerrow). Ukuba ihamba ngasiphi na indlela ukusuka kwenye iglaze ukuya kwenye iqinisekile ngaphezu kokuba ihamba ngakanani."
+    "expansionNote": "I-expansion luqikelelo lokuthelekisa glazes, hayi ixabiso elilinganisiweyo: i-weight percent yeoxide nganye eshisiweyo ixatyiswe ngecoefficient yayo, ngama-coefficients ka Digitalfire (awasebenzisa noGlazy, emva kukaWest noGerrow). Ukuba ihamba ngasiphi na indlela ukusuka kwenye iglaze ukuya kwenye iqinisekile ngaphezu kokuba ihamba ngakanani.",
+    "checksHeading": "Izinto ekufuneka uziqaphele"
   },
   "limits": {
     "heading": "Limits",
@@ -995,7 +1001,10 @@
     "failed": "Irecipe ayikwazanga ukuvulwa ngoku. Nceda uzame kwakhona.",
     "retry": "Try again",
     "about": "I-Glazecalc yi-glaze calculator yasimahla yabenzi bembiza.",
-    "aboutLink": "Malunga ne-Glazecalc"
+    "aboutLink": "Malunga ne-Glazecalc",
+    "saveCopy": "Gcina ikopi kwiiresiphi zam",
+    "savedCopy": "Igcinwe kwiiresiphi zakho.",
+    "batchPlaceholder": "umz. 1000"
   },
   "firing": {
     "heading": "Firing",

@@ -152,4 +152,52 @@ describe('signedInGuard and visitorsOnlyGuard', () => {
       'shared'
     ]);
   });
+
+  it('starts a lazy trial for /recipe with deep-link query params, and preserves ?next= when redirecting deep links', async () => {
+    setup(null);
+    const paramMap = { has: (k: string) => k === 'famous' };
+    const lazy = TestBed.runInInjectionContext(() =>
+      signedInGuard(
+        { routeConfig: { path: 'recipe' }, queryParamMap: paramMap } as never,
+        {
+          url: '/recipe?famous=shino'
+        } as never
+      )
+    ) as Promise<boolean | UrlTree>;
+    await new Promise((r) => setTimeout(r, 0));
+    httpMock()
+      .expectOne({ method: 'POST', url: API + '/guest' })
+      .flush({ guest: true, name: 'soft glazes', expiresAt: '2099-01-01T00:00:00.000Z' });
+    expect(await lazy).toBe(true);
+
+    // If starting the trial fails on a deep link, redirects to /signin?next=...
+    TestBed.resetTestingModule();
+    setup(null);
+    const fallback = TestBed.runInInjectionContext(() =>
+      signedInGuard(
+        { routeConfig: { path: 'recipe' }, queryParamMap: paramMap } as never,
+        {
+          url: '/recipe?famous=shino'
+        } as never
+      )
+    ) as Promise<boolean | UrlTree>;
+    await new Promise((r) => setTimeout(r, 0));
+    httpMock()
+      .expectOne({ method: 'POST', url: API + '/guest' })
+      .flush({ msg: 'Trials full' }, { status: 503, statusText: 'Service Unavailable' });
+    expect(url(await fallback)).toBe('/signin?next=%2Frecipe%3Ffamous%3Dshino');
+
+    // PendingRecipeService owner verification clears session-recovery drafts on account mismatch only.
+    const { PendingRecipeService } = await import('./pending-recipe.service');
+    const pending = TestBed.inject(PendingRecipeService);
+    pending.put({ title: 'Draft', materials: [] }, { ownerEmail: 'Alice@Example.com', action: 'shelf' });
+    expect(pending.isRecovery()).toBe(true);
+    expect(pending.peek()?.title).toBe('Draft');
+    pending.verifyOwner('alice@example.com');
+    expect(pending.peek()?.title).toBe('Draft');
+    expect(pending.takeAction()).toBe('shelf');
+    pending.verifyOwner('bob@example.com');
+    expect(pending.peek()).toBeNull();
+    expect(pending.isRecovery()).toBe(false);
+  });
 });

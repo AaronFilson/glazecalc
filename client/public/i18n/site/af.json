@@ -40,7 +40,15 @@
     "umfGroups": "Vloeimiddels laat die glasuur smelt, alumina maak die smelt styf, en silika vorm die glas. Deur daardie drie groepe te vergelyk, kan jy sien hoekom een glasuur blink is en 'n ander mat, of hoekom een loop terwyl 'n ander bly staan, en dit wys hoe om 'n grondstof te vervang wat nie meer verkoop word nie.",
     "readAdvice": "Lees meer glasuuradvies",
     "closingHeading": "Gereed wanneer jy is.",
-    "closingText": "Probeer die sakrekenaar nou, en skep dan 'n rekening om te hou wat jy gemaak het."
+    "closingText": "Probeer die sakrekenaar nou, en skep dan 'n rekening om te hou wat jy gemaak het.",
+    "presetLeach": "Leach 4321-glasuur",
+    "presetLeachTitle": "Leach 4321-seladoon",
+    "presetCone6": "Kegel 6 deursigtig",
+    "presetCone6Title": "Kegel 6 deursigtig",
+    "presetCone6Caption": "'n Boorgesmelte kegel 6 deursigtige steengoedglasuur, in dele volgens gewig.",
+    "partsOf": "Dele van {name}",
+    "pasteRecipe": "Plak 'n resep",
+    "resetExample": "Stel hoeveelhede terug"
   },
   "about": {
     "title": "Oor Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Skryf die advies.",
     "fetchFailed": "Daar was 'n fout met die kry van die adviesinligting.",
     "saved": "Suksesvol by die adviesrekords gevoeg.",
-    "saveFailed": "Daar was 'n fout met die indien van die adviesinligting."
+    "saveFailed": "Daar was 'n fout met die indien van die adviesinligting.",
+    "filterLabel": "Filtreer advies",
+    "defectsLink": "Sien jy haarlynbarsies, kruip, speldeprikgaatjies of afskilfering? Sien <basics>glasuurfoute in Glasuur: die basiese beginsels</basics> en <making>toetsing in Hoe om 'n glasuur te maak</making>."
   },
   "assistants": {
     "title": "Gebruik Glazecalc vanuit jou KI-assistent",

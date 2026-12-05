@@ -6,7 +6,9 @@
     "lead": "Okokwakha okungu-{count} kumtapo ojwayelekile we-Glazecalc, kusukela ku-feldspar nobumba kuya ku-frit nemithombo ye-boron, ngakunye nokuhlaziywa kwako kwe-oxide nezingozi zakho.",
     "intro": "Yonke iresiphi ku-Glazecalc ingasebenzisa lokhu okokwakha. Ikhasi ngalinye linikeza ukuhlaziywa kwe-oxide nesabelo se-unity i-Glazecalc esebenza ngakho, izingozi njengoba umtapo uzirekhoda, nalapho izibalo zivela khona.",
     "careAbout": "Ngaphambi kokuthi uthinte noma yikuphi okokwakha kwe-glaze, funda <mixing>Ukuxuba ngokuphepha nomoya ohlanzekile</mixing> futhi <home>Ungawadliseli ushevu umndeni wakho</home>.",
-    "own": "Okokwakha kwakho, okulondolozwe ku-akhawunti yakho, kusekhasini <own>Okokwakha</own>. <cones>Ishadi lama-cone</cones> libala amazinga okushisa ama-cone."
+    "own": "Okokwakha kwakho, okulondolozwe ku-akhawunti yakho, kusekhasini <own>Okokwakha</own>. <cones>Ishadi lama-cone</cones> libala amazinga okushisa ama-cone.",
+    "filterLabel": "Hlunga okokwakha",
+    "filterPlaceholder": "Igama, elinye igama noma i-formula"
   },
   "material": {
     "lead": "Okokwakha okujwayelekile kumtapo we-Glazecalc: ukuhlaziywa kwako kwe-oxide, isabelo se-unity nezingozi.",
@@ -47,7 +49,8 @@
     "useHeading": "Kusebenzise eresiphini",
     "use": "Engeza i-{name} eresiphini ku-calculator ye-Glazecalc ukuze ubone ukuthi yenzani ku-unity formula ye-glaze.",
     "useLink": "Vula i-calculator yeresiphi",
-    "allLink": "Konke okokwakha okujwayelekile"
+    "allLink": "Konke okokwakha okujwayelekile",
+    "usedInFamous": "Kusetshenziswa kuma-glaze adumile"
   },
   "cones": {
     "crumb": "Ishadi lama-cone",

@@ -60,7 +60,8 @@
     "accountTitle": "Jūsu konts un iestatījumi",
     "trash": "Atkritne",
     "signOut": "Izrakstīties",
-    "createAccount": "Izveidot bezmaksas kontu"
+    "createAccount": "Izveidot bezmaksas kontu",
+    "tryCalculator": "Izmēģināt kalkulatoru"
   },
   "trial": {
     "label": "Jūsu izmēģinājums",
@@ -73,7 +74,9 @@
     "discardFailed": "Neizdevās atmest izmēģinājumu. Mēģiniet vēlreiz."
   },
   "signedOut": {
-    "recipeLost": "Jūsu pierakstīšanās beidzās, pirms tika saglabātas receptes “{title}” izmaiņas, tāpēc tās ir zudušas."
+    "recipeLost": "Jūsu pierakstīšanās beidzās, pirms tika saglabātas receptes “{title}” izmaiņas, tāpēc tās ir zudušas.",
+    "recipeWaiting": "Sesija beidzās, pirms recepte “{title}” tika saglabāta. Pierakstieties šeit vēlreiz, lai to atjaunotu.",
+    "recipeRestored": "Receptes “{title}” nesaglabātās izmaiņas ir atjaunotas."
   },
   "footer": {
     "site": "Vietne",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Neizdevās ielādēt jūsu krājumus. Mēģiniet vēlreiz.",
-    "saveFailed": "Neizdevās saglabāt jūsu krājumus. Mēģiniet vēlreiz."
+    "saveFailed": "Neizdevās saglabāt jūsu krājumus. Mēģiniet vēlreiz.",
+    "onHand": "Krājumos",
+    "manageOnHand": "Atzīmēt krājumos esošās izejvielas",
+    "savePool": "Saglabāt kā manas krājumos esošās izejvielas",
+    "saved": "Saglabāts jūsu krājumos esošajās izejvielās."
   },
   "notice": {
     "label": "Par šo tulkojumu",
@@ -416,5 +423,8 @@
     "glassFormers": "Stikla veidotāji – RO₂",
     "wildcards": "Citi oksīdi",
     "ratio": "Silīcija dioksīda un alumīnija oksīda attiecība: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Atvērt un pielāgot kalkulatorā"
   }
 }

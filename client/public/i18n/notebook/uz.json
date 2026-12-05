@@ -56,6 +56,14 @@
       "account": {
         "title": "Hisob va sozlamalar",
         "text": "Sozlamalar, parolingiz, ikki bosqichli kirish va bu yerda saqlagan barcha narsangizni yuklab olish."
+      },
+      "solve": {
+        "title": "Maqsad boʻyicha hisoblash",
+        "text": "Seger formulasi yoki oksid tahlilini kiriting va oʻzingizda bor materiallardan retsept tuzing."
+      },
+      "assistants": {
+        "title": "SI yordamchilari",
+        "text": "Kimyoni tekshirish yoki daftaringizni oʻqish uchun MCP orqali Claude, Copilot, Cursor yoki Gemini xizmatini ulang."
       }
     },
     "newHere": "Seger formulalari bilan endi tanishyapsizmi? <advice>Maslahatlar sahifasi</advice> asoslarni tushuntiradi, <about>Dastur haqida sahifasi</about> esa Glazecalc qanday ishlashini bayon qiladi."

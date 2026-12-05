@@ -188,7 +188,8 @@
     "blendName": "Ɲagami dɔ dabɔ ka bɔ {title} la",
     "share": "A tila",
     "shareName": "{title} tila",
-    "showWorking": "Jatebɔ sira jira"
+    "showWorking": "Jatebɔ sira jira",
+    "quickStart": "Misali dɔ kɔrɔbɔ:"
   },
   "analysis": {
     "oldCopy": "{name} marala Glazecalc sigicogo kɔrɔ dɔ fɛ, a ka LOI kɔ, o la a tora kɛnɛma. A fara glaze kɛcogo kan kokura walasa k’a jate.",
@@ -340,7 +341,11 @@
     "showCostHelp": "A datugulen bɛ daminɛ na, walasa tike min dira mɔgɔ dɔ ma kana sɔngɔ si jira. A bɛ baara kɛ ni sɔngɔw ye minnu maralen b’i ka kɔnti fɛ.",
     "cost": "Batch sɔngɔ {cost}: {perUnit} glaze jalen {unit, select, lb {pound} other {kilogaramu}} kelen-kelen bɛɛ la, kulɛridilaw ni fɛn faralenw bɛ a la.",
     "costPartial": "Baarakɛminɛn sɔngɔlenw sɔngɔ ye {cost} ye. Sɔngɔ tɛ {list} ye.",
-    "worked": "Jatebɔ sira: unity fɔrimili bɛ bɔ hakɛw la cogo min na, taabolo ni taabolo, i n’a fɔ baara-sɛbɛn"
+    "worked": "Jatebɔ sira: unity fɔrimili bɛ bɔ hakɛw la cogo min na, taabolo ni taabolo, i n’a fɔ baara-sɛbɛn",
+    "showQr": "QR kɔdu bɔ sɛbɛn kan walasa ka nin glaze kɛcogo dayɛlɛn",
+    "qrAlt": "QR kɔdu {title} dayɛlɛnni kama",
+    "copyMarkdown": "A kɔpi i n’a fɔ Markdown",
+    "markdownCopied": "A kɔpira i n’a fɔ Markdown."
   },
   "cost": {
     "heading": "Sɔngɔ",
@@ -629,7 +634,8 @@
     "loi": "Girinya bɔlen jɛnili la",
     "expansion": "Funteni bonya-dɔgɔya, jatebɔlen",
     "expansionValue": "{value} ×10⁻⁶ °C kelen-kelen bɛɛ la",
-    "expansionNote": "Funteni bonya-dɔgɔya ye jate ye glazew sumali ye, hakɛ sumanlen tɛ: oxide jɛnilen kelen-kelen bɛɛ girinya % fɛn-sɛmɛntiyalen ni a ka taamasiɲɛ ye, ni Digitalfire ka taamasiɲɛw ye (Glazy bɛ baara kɛ ni minnu ye fana, West ni Gerrow kɔ). A bɛ taa fan jumɛn na ka bɔ glaze kelen na ka taa tɔ kelen na ka sɛmɛntiyalen don ka tɛmɛ hakɛ min na kan."
+    "expansionNote": "Funteni bonya-dɔgɔya ye jate ye glazew sumali ye, hakɛ sumanlen tɛ: oxide jɛnilen kelen-kelen bɛɛ girinya % fɛn-sɛmɛntiyalen ni a ka taamasiɲɛ ye, ni Digitalfire ka taamasiɲɛw ye (Glazy bɛ baara kɛ ni minnu ye fana, West ni Gerrow kɔ). A bɛ taa fan jumɛn na ka bɔ glaze kelen na ka taa tɔ kelen na ka sɛmɛntiyalen don ka tɛmɛ hakɛ min na kan.",
+    "checksHeading": "Fɛn kɔrɔsita"
   },
   "limits": {
     "heading": "Dan hakɛw",
@@ -995,7 +1001,10 @@
     "failed": "Glaze kɛcogo ma se ka dayɛlɛn sisan. A lajɛ kokura.",
     "retry": "A lajɛ kokura",
     "about": "Glazecalc ye glaze jatebɔlan fu ye dagadilaw ye.",
-    "aboutLink": "Glazecalc ko la"
+    "aboutLink": "Glazecalc ko la",
+    "saveCopy": "Kɔpi dɔ mara n ka glaze kɛcogow la",
+    "savedCopy": "A marala i ka glaze kɛcogow la.",
+    "batchPlaceholder": "misali 1000"
   },
   "firing": {
     "heading": "Jɛnili",

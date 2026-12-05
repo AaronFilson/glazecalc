@@ -19,6 +19,7 @@ import { Additive } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { signedInGuard } from '../../core/signed-in.guard';
 import { PAGE_LANGUAGE } from '../../i18n/language';
+import { cleanFamousDescription, cleanFamousTitle } from '../../i18n/titles';
 import { saveRegion } from '../../shared/library-info';
 import { API, httpMock, settle, skippedHeadings, testProviders } from '../../testing/test-providers';
 import { STANDARD_MATERIALS } from '../materials/standard-materials';
@@ -457,28 +458,53 @@ describe("a famous glaze's page", () => {
     expect(local().textContent).toContain('The materials sold there cannot make it.');
   });
 
-  it('leaves the version out while the page is drawn as the build rendered it, then shows the one for the region', async () => {
+  it('shows the deterministic lead-free proposal on first render, then switches to a saved region once hydrated', async () => {
     setUp(iznik);
-    // The browser's first render matches the build's HTML, which has no version: the region is this browser's.
+    saveRegion('UK');
     const firstRender = TestBed.inject(FIRST_RENDER);
     firstRender.set(true);
     const rendered = TestBed.createComponent(FamousGlazePage);
     await settle(rendered);
     const page = rendered.nativeElement as HTMLElement;
     const local = () => page.querySelector('#famous-local')!.closest('section')!;
-    expect(page.querySelector('#famous-local-recipe')).toBeNull();
-    expect(local().textContent).not.toContain('Choose where you buy');
-    expect(local().textContent).not.toContain('The materials sold there cannot make it.');
-    expect(local().textContent).not.toContain('target formula');
-    firstRender.set(false);
-    await settle(rendered);
-    // No region chosen: the proposal's own materials.
+    // During first render (matching prerendered HTML), the deterministic `''` proposal is shown for search engines.
     expect(rowsOf(page, '#famous-local-recipe')).toEqual([
       ['Ferro Frit 3110', '44.9'],
       ['Ferro Frit 3124', '55.1'],
       ['+ Tin oxide', '6']
     ]);
-    expect(local().textContent).toContain('These materials cannot come close to the target formula.');
+    expect(local().textContent).not.toContain('Choose where you buy');
+    firstRender.set(false);
+    await settle(rendered);
+    // Once hydrated, the reader's saved region ('UK') takes over cleanly.
+    expect(rowsOf(page, '#famous-local-recipe')).toEqual([
+      ['Ferro Frit 3110', '51.4'],
+      ['Fusion Frit F-12', '31'],
+      ['Calcined Alumina', '5'],
+      ['Standard Alkaline Frit (Potterycrafts P2961)', '12.7'],
+      ['+ Tin oxide', '6']
+    ]);
+    saveRegion('');
+  });
+
+  it('renders related glazes and extra guide links configured on a famous glaze', async () => {
+    const { page } = await render({
+      ...fixture,
+      guides: ['/guides/glazing-basics', '/guides/teaching-glaze-calculation'],
+      related: [
+        { slug: 'oribe', names: { en: 'Oribe', de: 'Oribe-Glasur' } },
+        { slug: 'shino', names: { en: 'Shino' } }
+      ]
+    });
+    const relatedLinks = [...page.querySelectorAll<HTMLAnchorElement>('#famous-related ~ ul a')].map((a) =>
+      a.getAttribute('href')
+    );
+    expect(relatedLinks).toEqual(['/famous-glazes/oribe', '/famous-glazes/shino']);
+    const guideLinks = [...page.querySelectorAll<HTMLAnchorElement>('#famous-safety ~ ul a')].map((a) =>
+      a.getAttribute('href')
+    );
+    expect(guideLinks).toContain('/guides/glazing-basics');
+    expect(guideLinks).toContain('/guides/teaching-glaze-calculation');
   });
 
   describe('its main button', () => {
@@ -701,5 +727,34 @@ describe('the famous glazes index', () => {
       '/famous-glazes/iznik'
     ]);
     expect(page.textContent).toContain('More glazes are coming');
+  });
+
+  it('deduplicates glaze words in famous glaze titles and caps descriptions at <= 160 chars without native duplication', () => {
+    expect(cleanFamousTitle('{name} glaze - Glazecalc'.replace('{name}', '\uE000'), 'Seger Porcelain Glaze')).toBe(
+      'Seger Porcelain Glaze - Glazecalc'
+    );
+    expect(cleanFamousTitle('{name} glaze - Glazecalc'.replace('{name}', '\uE000'), 'Oribe')).toBe(
+      'Oribe glaze - Glazecalc'
+    );
+    expect(cleanFamousTitle('{name}釉 - Glazecalc'.replace('{name}', '\uE000'), '織部釉')).toBe('織部釉 - Glazecalc');
+    expect(cleanFamousTitle('Esmalte {name} - Glazecalc'.replace('{name}', '\uE000'), 'Esmalte de basalto')).toBe(
+      'Esmalte de basalto - Glazecalc'
+    );
+
+    const desc = cleanFamousDescription(
+      '\uE000 (\uE001) glaze: its traditional recipe or historic analysis, firing, unity formula and sources, and a version from the materials sold where you are.',
+      'Bangladeshi Porcelain Tableware Clear Glaze',
+      'পোর্সেলিন গ্লেজ'
+    );
+    expect(desc.length).toBeLessThanOrEqual(160);
+    expect(desc).not.toContain('Glaze glaze');
+
+    const sameNative = cleanFamousDescription(
+      '\uE000 (\uE001)釉：伝統的な調合または歴史的な分析値、焼成、ゼーゲル式と出典。',
+      '織部釉',
+      '織部釉'
+    );
+    expect(sameNative).not.toContain('織部釉 (織部釉)');
+    expect(sameNative).not.toContain('織部釉釉');
   });
 });

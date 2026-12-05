@@ -60,7 +60,8 @@
     "accountTitle": "Your account and settings",
     "trash": "Trash",
     "signOut": "Sign out",
-    "createAccount": "Create a free account"
+    "createAccount": "Create a free account",
+    "tryCalculator": "Try calculator"
   },
   "trial": {
     "label": "Your trial",
@@ -73,7 +74,9 @@
     "discardFailed": "Could not discard the trial. Please try again."
   },
   "signedOut": {
-    "recipeLost": "You were signed out before your changes to \"{title}\" were saved, so they were lost."
+    "recipeLost": "You were signed out before your changes to \"{title}\" were saved, so they were lost.",
+    "recipeWaiting": "Your session ended before \"{title}\" was saved. Sign back in here to restore it.",
+    "recipeRestored": "Restored your unsaved changes to \"{title}\"."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Your materials on hand could not be fetched. Please try again.",
-    "saveFailed": "Your materials on hand could not be saved. Please try again."
+    "saveFailed": "Your materials on hand could not be saved. Please try again.",
+    "onHand": "On hand",
+    "manageOnHand": "Mark materials on hand",
+    "savePool": "Save as my materials on hand",
+    "saved": "Saved to your materials on hand."
   },
   "notice": {
     "label": "About this translation",
@@ -416,5 +423,8 @@
     "glassFormers": "Glass Formers - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Ratio of Silica to Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Open and adjust in calculator"
   }
 }

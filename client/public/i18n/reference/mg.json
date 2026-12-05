@@ -6,7 +6,9 @@
     "lead": "Ireo akora {count} ao amin’ny tahiry mahazatra an’ny Glazecalc, manomboka amin’ny feldspath sy tanimanga hatramin’ny fritte sy loharanon’ny bôra, samy misy ny famakafakana ôksida sy ny loza ao aminy.",
     "intro": "Azon’ny recette rehetra ao amin’ny Glazecalc ampiasaina ireo akora ireo. Ny pejy tsirairay dia manome ny famakafakana ôksida sy ny anjara biriky amin’ny UMF ikajian’ny Glazecalc, ny loza araka ny voarakitra ao amin’ny tahiry, ary ny loharano niavian’ny isa.",
     "careAbout": "Alohan’ny hikitihana akora émail rehetra dia vakio ny <mixing>Fampifangaroana azo antoka sy fampidirana rivotra</mixing> sy ny <home>Aza manome poizina ny fianakavianao</home>.",
-    "own": "Ny akoranao manokana, voatahiry ao amin’ny kaontinao, dia ao amin’ny <own>pejy Akora</own>. Ny <cones>tabilao kôna</cones> dia mitanisa ny hafanan’ny kôna."
+    "own": "Ny akoranao manokana, voatahiry ao amin’ny kaontinao, dia ao amin’ny <own>pejy Akora</own>. Ny <cones>tabilao kôna</cones> dia mitanisa ny hafanan’ny kôna.",
+    "filterLabel": "Sivano ny akora",
+    "filterPlaceholder": "Anarana, mitovy hevitra na raikipohy"
   },
   "material": {
     "lead": "Akora mahazatra ao amin’ny tahirin’ny Glazecalc: ny famakafakana ôksidany, ny anjara biriky amin’ny UMF ary ny loza.",
@@ -47,7 +49,8 @@
     "useHeading": "Ampiasao amin’ny recette",
     "use": "Ampio ao amin’ny recette ao amin’ny kajy Glazecalc ny {name} mba hahitana izay ataony amin’ny raikipohy UMF an’ny émail.",
     "useLink": "Sokafy ny kajy recette",
-    "allLink": "Akora mahazatra rehetra"
+    "allLink": "Akora mahazatra rehetra",
+    "usedInFamous": "Ampiasaina amin’ny émail malaza"
   },
   "cones": {
     "crumb": "Tabilao kôna",

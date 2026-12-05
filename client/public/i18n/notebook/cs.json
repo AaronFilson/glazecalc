@@ -56,6 +56,14 @@
       "account": {
         "title": "Účet a nastavení",
         "text": "Nastavení, vaše heslo, dvoustupňové přihlášení a stažení všeho, co tu uchováváte."
+      },
+      "solve": {
+        "title": "Vypočítat podle cíle",
+        "text": "Zadejte Segerův vzorec nebo oxidový rozbor a sestavte recept ze surovin, které máte."
+      },
+      "assistants": {
+        "title": "AI asistenti",
+        "text": "Připojte asistenty Claude, Copilot, Cursor nebo Gemini přes MCP a zkontrolujte složení nebo si nechte přečíst zápisník."
       }
     },
     "newHere": "Segerův vzorec<en>unity formula</en> je pro vás novinka? Základy vysvětluje <advice>stránka s radami</advice> a <about>stránka o aplikaci</about> popisuje, jak Glazecalc funguje."

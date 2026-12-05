@@ -34,7 +34,9 @@
     "makingGuide": "Ինչպես պատրաստել ջնարակ",
     "sourcesHeading": "Աղբյուրներ",
     "link": "Բացել",
-    "opened": "կարդացվել է {date}"
+    "opened": "կարդացվել է {date}",
+    "homeSafety": "Մի՛ թունավորեք ձեր ընտանիքին",
+    "relatedHeading": "Առնչվող հայտնի ջնարակներ"
   },
   "local": {
     "heading": "Ձեր տեղական նյութերով",

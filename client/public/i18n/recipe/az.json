@@ -188,7 +188,8 @@
     "blendName": "{title} reseptindən qarışıq yarat",
     "share": "Paylaş",
     "shareName": "{title} reseptini paylaş",
-    "showWorking": "Hesablamasını göstər"
+    "showWorking": "Hesablamasını göstər",
+    "quickStart": "Bir nümunə sınayın:"
   },
   "analysis": {
     "oldCopy": "{name} Glazecalc-ın köhnə versiyası ilə LOI-siz saxlanıldığı üçün kənarda buraxılıb. Onu saymaq üçün reseptə yenidən əlavə edin.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Kiməsə verilən vərəqdə qiymətlərin görünməməsi üçün ilkin olaraq bağlıdır. Hesabınızla saxlanılan qiymətlərdən istifadə edir.",
     "cost": "Qarışığın dəyəri {cost}: rəngləndiricilər və əlavələr daxil olmaqla quru şirin hər {unit, select, lb {funtu} other {kiloqramı}} üçün {perUnit}.",
     "costPartial": "Qiyməti olan xammalların dəyəri {cost}. {list} üçün qiymət yoxdur.",
-    "worked": "Hesablama: vahid formulun miqdarlardan necə alındığı, addım-addım, iş vərəqi kimi"
+    "worked": "Hesablama: vahid formulun miqdarlardan necə alındığı, addım-addım, iş vərəqi kimi",
+    "showQr": "Bu resepti açmaq üçün QR-kodu çap et",
+    "qrAlt": "{title} reseptini açmaq üçün QR-kod",
+    "copyMarkdown": "Markdown kimi kopyala",
+    "markdownCopied": "Markdown kimi kopyalandı."
   },
   "cost": {
     "heading": "Dəyər",
@@ -629,7 +634,8 @@
     "loi": "Közərtmə itkisi",
     "expansion": "İstilik genişlənməsi, hesablanmış",
     "expansionValue": "{value} ×10⁻⁶ / °C",
-    "expansionNote": "Genişlənmə ölçülmüş dəyər deyil, şirləri müqayisə etmək üçün təxmindir: hər bişmiş oksidin çəki faizinin öz əmsalına hasili, Digitalfire əmsalları ilə (Glazy də West və Gerrow-dan sonra bundan istifadə edir). Onun bir şirdən digərinə hansı tərəfə hərəkət etməsi nə qədər dəyişməsindən daha etibarlıdır."
+    "expansionNote": "Genişlənmə ölçülmüş dəyər deyil, şirləri müqayisə etmək üçün təxmindir: hər bişmiş oksidin çəki faizinin öz əmsalına hasili, Digitalfire əmsalları ilə (Glazy də West və Gerrow-dan sonra bundan istifadə edir). Onun bir şirdən digərinə hansı tərəfə hərəkət etməsi nə qədər dəyişməsindən daha etibarlıdır.",
+    "checksHeading": "Nələrə diqqət etməli"
   },
   "limits": {
     "heading": "Hədlər",
@@ -995,7 +1001,10 @@
     "failed": "Resepti indi açmaq mümkün olmadı. Zəhmət olmasa, yenidən cəhd edin.",
     "retry": "Yenidən cəhd et",
     "about": "Glazecalc dulusçular üçün pulsuz şir kalkulyatorudur.",
-    "aboutLink": "Glazecalc haqqında"
+    "aboutLink": "Glazecalc haqqında",
+    "saveCopy": "Reseptlərimdə surət kimi saxla",
+    "savedCopy": "Reseptlərinizdə saxlanıldı.",
+    "batchPlaceholder": "məs. 1000"
   },
   "firing": {
     "heading": "Bişirmə",

@@ -127,7 +127,12 @@ test.describe('structured data', () => {
     const [graph] = await jsonLd(page);
     // The site's own home page names the site too (WebSite), for search results.
     expect(graph['@context']).toBe('https://schema.org');
-    expect(graph['@graph'][0]).toEqual({ '@type': 'WebSite', name: 'Glazecalc', url: 'https://glazecalcapp.com/' });
+    expect(graph['@graph'][0]).toEqual({
+      '@id': 'https://glazecalcapp.com/#website',
+      '@type': 'WebSite',
+      name: 'Glazecalc',
+      url: 'https://glazecalcapp.com/'
+    });
     const data = graph['@graph'][1];
     expect(data).toMatchObject({
       '@type': 'WebApplication',
@@ -143,6 +148,10 @@ test.describe('structured data', () => {
     // Another language's home page is a subdirectory, which Google does not read for the name.
     await page.goto('/de/');
     await expect.poll(async () => (await jsonLd(page)).map((block) => block['@type'])).toEqual(['WebApplication']);
+
+    // Localized /de/materials renders localized material labels ("Quarzmehl (Silica)") in production builds.
+    await page.goto('/de/materials');
+    await expect(page.getByRole('link', { name: 'Quarzmehl (Silica)' })).toBeVisible();
   });
 
   test('a guide says what it is, in its language, and the block is data, not a script', async ({ page }) => {

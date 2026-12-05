@@ -40,7 +40,15 @@
     "umfGroups": "Az olvasztóanyagok megolvasztják a mázat, a timföld sűrűbbé teszi az olvadékot, a szilícium-dioxid pedig üveget képez. E három csoport összehasonlítása megmagyarázza, miért fényes az egyik máz és matt a másik, vagy miért folyik le az egyik, míg a másik a helyén marad, és megmutatja, hogyan pótolható egy már nem kapható nyersanyag.",
     "readAdvice": "További tanácsok mázakhoz",
     "closingHeading": "Kezdheti, amikor csak akarja.",
-    "closingText": "Próbálja ki most a kalkulátort, aztán hozzon létre fiókot, hogy megőrizze, amit készített."
+    "closingText": "Próbálja ki most a kalkulátort, aztán hozzon létre fiókot, hogy megőrizze, amit készített.",
+    "presetLeach": "Leach 4321 (szeladon)",
+    "presetLeachTitle": "Leach 4321 szeladon",
+    "presetCone6": "6-os gúlás színtelen",
+    "presetCone6Title": "6-os gúlás színtelen",
+    "presetCone6Caption": "Bór olvasztóanyagú, 6-os gúlás színtelen kőagyagmáz, tömegrészekben.",
+    "partsOf": "{name} részei",
+    "pasteRecipe": "Recept beillesztése",
+    "resetExample": "Mennyiségek visszaállítása"
   },
   "about": {
     "title": "A Glazecalc alkalmazásról",
@@ -294,7 +302,9 @@
     "contentMissing": "Írja meg a tanácsot.",
     "fetchFailed": "Hiba történt a tanácsok betöltésekor.",
     "saved": "Sikeresen hozzáadva a tanácsokhoz.",
-    "saveFailed": "Hiba történt a tanács elküldésekor."
+    "saveFailed": "Hiba történt a tanács elküldésekor.",
+    "filterLabel": "Tanácsok szűrése",
+    "defectsLink": "Hajszálrepedést, a máz összehúzódását, tűszúrást vagy lepattogzást tapasztal? Lásd a <basics>mázhibákat a Mázazás az alapoktól</basics> és a <making>próbákat a Mázkészítés</making> útmutatóban."
   },
   "assistants": {
     "title": "A Glazecalc használata az MI-asszisztensből",

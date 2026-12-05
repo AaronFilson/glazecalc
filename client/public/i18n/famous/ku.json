@@ -34,7 +34,9 @@
     "makingGuide": "Çawa glazeyek tê çêkirin",
     "sourcesHeading": "Çavkanî",
     "link": "Veke",
-    "opened": "hat xwendin {date}"
+    "opened": "hat xwendin {date}",
+    "homeSafety": "Malbata xwe jehrî nekin",
+    "relatedHeading": "Glazeyên navdar ên têkildar"
   },
   "local": {
     "heading": "Bi madeyên we yên herêmî",

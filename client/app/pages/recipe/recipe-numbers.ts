@@ -4,10 +4,11 @@ import { expansion, formatFormula } from '../../../../lib/chemistry';
 import { molePercent } from '../../../../lib/recipe/analysis';
 import { FiringBand } from '../../../../lib/recipe/limits';
 import { FiringBlock } from '../../../../lib/cones/firing';
-import { RecipeAnalysis } from '../../core/models';
+import { Additive, RecipeAnalysis, RecipeMaterial } from '../../core/models';
 import { FixedPipe } from '../../shared/format-pipes';
 import { HelpTip } from '../../shared/help-tip';
 import { GcIcon } from '../../shared/icon';
+import { pastLimits, sizeNotes } from './checks';
 import { RecipeLimits } from './recipe-limits';
 import { silicaAluminaRatio, unityColumnOf } from './unity-formula';
 
@@ -108,6 +109,16 @@ const guideTitle = (title: string): string =>
           @if (expands() !== null) {
             <p class="numbers-note">{{ t('recipe.numbers.expansionNote') }}</p>
           }
+          @if (diagnostics().length) {
+            <div class="numbers-checks">
+              <h4 class="h6">{{ t('recipe.numbers.checksHeading') }}</h4>
+              <ul class="small mb-0">
+                @for (item of diagnostics(); track item) {
+                  <li>{{ item }}</li>
+                }
+              </ul>
+            </div>
+          }
         </section>
         <gc-recipe-limits
           [unity]="analysis().uList"
@@ -153,6 +164,12 @@ const guideTitle = (title: string): string =>
       font-size: 0.9rem;
       color: var(--gc-muted);
     }
+    .numbers-checks {
+      margin-top: 0.5rem;
+    }
+    .numbers-checks h4 {
+      margin-bottom: 0.25rem;
+    }
     // Each fact under its name on a phone, beside it from 576px.
     .numbers-facts {
       display: grid;
@@ -185,6 +202,9 @@ export class RecipeNumbers {
   readonly firedAt = input<FiringBlock | null>(null);
   /** The recipe's material names, for the limits' cone check. */
   readonly materials = input<string[]>([]);
+  /** Full material and additive lines, for mixing/flaw checks (raw clay %, small amounts, soluble salts, etc.). */
+  readonly lines = input<RecipeMaterial[]>([]);
+  readonly additives = input<Additive[]>([]);
   protected readonly guideTitle = guideTitle;
 
   /** A row per oxide, in the order potters read the unity formula. */
@@ -204,4 +224,19 @@ export class RecipeNumbers {
   protected readonly ratio = computed(() => silicaAluminaRatio(this.analysis()));
   // Worked out from the fired analysis when a saved one has no figure of its own, as in Compare.
   protected readonly expands = computed(() => this.analysis().expansion ?? expansion(this.analysis().analysis));
+  protected readonly diagnostics = computed(() => {
+    const lineInputs = this.lines().map((material) => ({ material, amount: material.amount }));
+    if (!lineInputs.length) return [];
+    const low = this.firing() === 'low';
+    const band = this.firing();
+    return [
+      ...pastLimits({
+        lines: lineInputs,
+        additives: this.additives(),
+        unity: this.analysis().uList,
+        ...(band ? { band } : {})
+      }),
+      ...sizeNotes(lineInputs, low)
+    ];
+  });
 }

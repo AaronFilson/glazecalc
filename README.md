@@ -45,7 +45,7 @@ For anyone reading the code; the [highlights](#highlights) below give the detail
   and images published with an SBOM and signed SLSA build provenance.
 - **AI assistants:** an MCP server in the official MCP Registry, with its own OAuth authorization server: apps reach
   a person's records only with their consent, and, if the person chooses, an app's changes wait for their approval.
-- **Reach on a small budget:** 96 languages, right to left (RTL) included; about 19,400 public pages prerendered (SSG)
+- **Reach on a small budget:** 96 languages, right to left (RTL) included; over 22,400 public pages prerendered (SSG)
   and hydrated; offline once visited (PWA); one $13-a-month Graviton instance, with automatic rollback. A load test
   on a container that size, at full CPU, serves about 250 requests a second, with a 95th percentile of 270 ms; the
   instance runs at full CPU only while its CPU credits last.
@@ -127,7 +127,7 @@ The details, with the decisions behind them:
 - **Works offline once visited, as a PWA:** Angular's service worker keeps the app, and the app keeps the
   reader's language and the guides in Cache Storage ([ADR 28](docs/adr/0028-service-worker.md)).
 - **Public pages prerendered at build (SSG)** in every language and hydrated in place (Angular hydration), with hreflang and
-  a sitemap per language under one index, about 19,400 pages, each reply compressed in Node with a
+  a sitemap per language under one index, over 22,400 pages, each reply compressed in Node with a
   fresh nonce ([ADR 16](docs/adr/0016-prerendered-public-pages.md)).
 - **Trials as real accounts:** a generated name, a placeholder email on the reserved `.invalid`
   domain so every email stays unique, conversion to an account in place (or into an existing

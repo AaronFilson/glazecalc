@@ -60,7 +60,8 @@
     "accountTitle": "I-akhawunti yakho kunye ne-Settings",
     "trash": "Trash",
     "signOut": "Sign out",
-    "createAccount": "Yenza i-akhawunti simahla"
+    "createAccount": "Yenza i-akhawunti simahla",
+    "tryCalculator": "Zama i-calculator"
   },
   "trial": {
     "label": "Your trial",
@@ -73,7 +74,9 @@
     "discardFailed": "Ayikwazanga ukuyilahla i-trial. Nceda uzame kwakhona."
   },
   "signedOut": {
-    "recipeLost": "Uphume kwi-akhawunti ngaphambi kokuba utshintsho lwakho ku-\"{title}\" lugcinwe, ngoko lulahlekile."
+    "recipeLost": "Uphume kwi-akhawunti ngaphambi kokuba utshintsho lwakho ku-\"{title}\" lugcinwe, ngoko lulahlekile.",
+    "recipeWaiting": "Iseshoni yakho iphelile ngaphambi kokuba i-\"{title}\" igcinwe. Ngena kwakhona apha ukuze uyibuyisele.",
+    "recipeRestored": "Utshintsho lwakho olungagcinwanga ku-\"{title}\" lubuyiselwe."
   },
   "footer": {
     "site": "Isayithi",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Materials on hand yakho azikwazanga ukufunyanwa. Nceda uzame kwakhona.",
-    "saveFailed": "Materials on hand yakho azikwazanga ukugcinwa. Nceda uzame kwakhona."
+    "saveFailed": "Materials on hand yakho azikwazanga ukugcinwa. Nceda uzame kwakhona.",
+    "onHand": "Ikhona",
+    "manageOnHand": "Phawula ii-materials ezikhoyo",
+    "savePool": "Gcina njengee-materials zam ezikhoyo",
+    "saved": "Igcinwe kwii-materials zakho ezikhoyo."
   },
   "notice": {
     "label": "About this translation",
@@ -416,5 +423,8 @@
     "glassFormers": "Ii-glass former - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Silica to alumina ratio : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Vula uze ulungise kwi-calculator"
   }
 }

@@ -176,6 +176,31 @@ describe('IndexNow', function () {
     expect(deUrls).not.to.include(SITE + '/de/guides/learn-with-john-britt');
     expect(deUrls.every((u) => u.startsWith(SITE + '/de/'))).to.equal(true);
 
+    // Non-public app scopes and llms.txt do not trigger IndexNow blasts.
+    expect(
+      affectedUrls(SITE, [
+        'client/public/i18n/account/de.json',
+        'client/public/i18n/notebook/de.json',
+        'client/public/i18n/library/de.json',
+        'client/public/i18n/chemistry/de.json',
+        'client/public/i18n/server/de.json',
+        'client/public/llms.txt'
+      ])
+    ).to.deep.equal([]);
+
+    // Localized material names target only non-English material pages.
+    const matNameUrls = affectedUrls(SITE, ['data/material-names.json'])!;
+    expect(matNameUrls).to.include(SITE + '/de/materials');
+    expect(matNameUrls).to.include(SITE + '/de/materials/silica');
+    expect(matNameUrls).not.to.include(SITE + '/materials');
+    expect(matNameUrls).not.to.include(SITE + '/materials/silica');
+
+    // Unpublishing a famous glaze still pings /famous-glazes across live languages without pinging the removed slug.
+    const unpubUrls = affectedUrls(SITE, ['data/famous-glazes/unpublished-example.json'])!;
+    expect(unpubUrls).to.include(SITE + '/famous-glazes');
+    expect(unpubUrls).to.include(SITE + '/de/famous-glazes');
+    expect(unpubUrls).not.to.include(SITE + '/famous-glazes/unpublished-example');
+
     // Advice data sends only /advice across all live languages.
     expect(affectedUrls(SITE, ['data/advice.ndjson'])).to.have.length(languages.LIVE_LANGUAGES.length);
     const advice = fakeFetch(200);

@@ -188,7 +188,8 @@
     "blendName": "{title} irraa makuu hojjedhaa",
     "share": "Qoodaa",
     "shareName": "{title} qoodaa",
-    "showWorking": "Hojii isaa agarsiisaa"
+    "showWorking": "Hojii isaa agarsiisaa",
+    "quickStart": "Fakkeenya tokko yaalaa:"
   },
   "analysis": {
     "oldCopy": "{name} gosa Glazecalc moofaadhaan, LOI isaa malee olkaa’ame, kanaaf keessaa dhiifama. Isa lakkaa’uuf irra deebi’aa gara qophiitti dabalaa.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Durtiidhaan cufaadha, akka tikkeettiin namatti kennamu gatii hin agarsiisneef. Gatiiwwan herrega keessan wajjin eegaman fayyadama.",
     "cost": "Gatii batch {cost}: {perUnit} {unit, select, lb {paawundii} other {kiilogiraama}} glaze gogaa tokkotti, halluu kennitootaa fi dabalattoota dabalatee.",
     "costPartial": "Meeshaaleen gatii qaban {cost} baasu. {list} tiif gatiin hin jiru.",
-    "worked": "Hojii isaa: akkamitti foormulaan unity hammamtaa irraa akka dhufu, tarkaanfii tarkaanfiidhaan, akka waraqaa hojiitti"
+    "worked": "Hojii isaa: akkamitti foormulaan unity hammamtaa irraa akka dhufu, tarkaanfii tarkaanfiidhaan, akka waraqaa hojiitti",
+    "showQr": "Qophii kana banuuf koodii QR maxxansaa",
+    "qrAlt": "Koodii QR {title} banuuf",
+    "copyMarkdown": "Akka Markdown tti garagalchaa",
+    "markdownCopied": "Akka Markdown tti garagalchameera."
   },
   "cost": {
     "heading": "Gatii",
@@ -629,7 +634,8 @@
     "loi": "Hir’ina ulfaatinaa gubinsaan",
     "expansion": "Babal’ina hoo’aa, herregame",
     "expansionValue": "{value} ×10⁻⁶ °C tokkotti",
-    "expansionNote": "Babal’inni hoo’aa glaze walbira qabuuf tilmaama malee gatii safarame miti: dhibbeentaa ulfaatinaa tokkoon tokkoon oksaayidii gubamee baay’isuu koofiishantii isaa, koofiishantoota Digitalfire tiin (kan Glazy illee fayyadamu, West fi Gerrow booda). Glaze tokko irraa gara isa biraatti kallattii kamitti akka socho’u hangam akka ta’e caalaa mirkanaa’aadha."
+    "expansionNote": "Babal’inni hoo’aa glaze walbira qabuuf tilmaama malee gatii safarame miti: dhibbeentaa ulfaatinaa tokkoon tokkoon oksaayidii gubamee baay’isuu koofiishantii isaa, koofiishantoota Digitalfire tiin (kan Glazy illee fayyadamu, West fi Gerrow booda). Glaze tokko irraa gara isa biraatti kallattii kamitti akka socho’u hangam akka ta’e caalaa mirkanaa’aadha.",
+    "checksHeading": "Waan eeggachuu qabdan"
   },
   "limits": {
     "heading": "Daangaawwan",
@@ -995,7 +1001,10 @@
     "failed": "Ammatti qophiin banamuu hin dandeenye. Maaloo irra deebi’aa yaalaa.",
     "retry": "Irra deebi’aa yaalaa",
     "about": "Glazecalc oogeeyyii supheetiif herregaa glaze bilisaadha.",
-    "aboutLink": "Waa’ee Glazecalc"
+    "aboutLink": "Waa’ee Glazecalc",
+    "saveCopy": "Garagalcha gara qophiiwwan kootti olkaa’aa",
+    "savedCopy": "Gara qophiiwwan keessaniitti olkaa’ameera.",
+    "batchPlaceholder": "fkn. 1000"
   },
   "firing": {
     "heading": "Gubinsa",

@@ -188,7 +188,8 @@
     "blendName": "Thondeka mũtukanio kuuma kũrĩ {title}",
     "share": "Gayana",
     "shareName": "Gayana {title}",
-    "showWorking": "Onania ũtari"
+    "showWorking": "Onania ũtari",
+    "quickStart": "Geria ngerekano:"
   },
   "analysis": {
     "oldCopy": "{name} yaigirwo nĩ kĩĩru gĩa tene kĩa Glazecalc, hatarĩ LOI yayo, kwoguo nĩĩtigĩtwo nja. Mĩongerere recipe-inĩ rĩngĩ nĩguo ĩtarwo.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Ĩhingĩtwo o ũguo, nĩguo tikiti ĩnengeretwo mũndũ ndĩkonanie thogora. Ĩhũthagĩra thogora ũrĩa ũigĩtwo hamwe na akaunti yaku.",
     "cost": "Thogora wa gĩthimi {cost}: {perUnit} o {unit, select, lb {paundi} other {kilogramu}} ya glaze njũmũ, indo cia rangi na cia kuongerera irĩ thĩinĩ.",
     "costPartial": "Indo irĩ na thogora irĩhaga {cost}. Gũtirĩ thogora harĩ {list}.",
-    "worked": "Ũtari: ũrĩa fomula ya ũmwe yumaga ithimi-inĩ, ikinya kwa ikinya, ta karatacĩ ka wĩra"
+    "worked": "Ũtari: ũrĩa fomula ya ũmwe yumaga ithimi-inĩ, ikinya kwa ikinya, ta karatacĩ ka wĩra",
+    "showQr": "Caba koodi ya QR ya kũhingũra recipe ĩno",
+    "qrAlt": "Koodi ya QR ya kũhingũra {title}",
+    "copyMarkdown": "Kopi ta Markdown",
+    "markdownCopied": "Nĩyakopio ta Markdown."
   },
   "cost": {
     "heading": "Thogora",
@@ -629,7 +634,8 @@
     "loi": "Kũraũka kwa ũritũ mwaki-inĩ",
     "expansion": "Kũgambũka kwa ũrugarĩ, gũtarĩtwo",
     "expansionValue": "{value} ×10⁻⁶ o °C",
-    "expansionNote": "Kũgambũka nĩ gĩthimi gĩa kũringithania glaze, ti gĩthimi kĩa ma: ũritũ peresendi wa o oxide ĩcinĩtwo ũingĩhĩtio nĩ gĩthimi kĩayo, hamwe na ithimi cia Digitalfire (iria Glazy ĩhũthagĩra o nayo, thutha wa West na Gerrow). Mwena ũrĩa ĩthiaga kuuma glaze ĩmwe nginya ĩngĩ nĩ wa ma makĩria gũkĩra na mũigana ũrĩkũ."
+    "expansionNote": "Kũgambũka nĩ gĩthimi gĩa kũringithania glaze, ti gĩthimi kĩa ma: ũritũ peresendi wa o oxide ĩcinĩtwo ũingĩhĩtio nĩ gĩthimi kĩayo, hamwe na ithimi cia Digitalfire (iria Glazy ĩhũthagĩra o nayo, thutha wa West na Gerrow). Mwena ũrĩa ĩthiaga kuuma glaze ĩmwe nginya ĩngĩ nĩ wa ma makĩria gũkĩra na mũigana ũrĩkũ.",
+    "checksHeading": "Maũndũ ma kwĩmenyerera"
   },
   "limits": {
     "heading": "Mĩhaka",
@@ -995,7 +1001,10 @@
     "failed": "Recipe ndĩahotire kũhingũrwo o rĩu. Ta geria rĩngĩ.",
     "retry": "Geria rĩngĩ",
     "about": "Glazecalc nĩ kĩbatarĩkia gĩa tũhũ kĩa glaze harĩ oombi.",
-    "aboutLink": "Ũhoro wa Glazecalc"
+    "aboutLink": "Ũhoro wa Glazecalc",
+    "saveCopy": "Iga kopi recipe-inĩ ciakwa",
+    "savedCopy": "Yaigirwo recipe-inĩ ciaku.",
+    "batchPlaceholder": "ta 1000"
   },
   "firing": {
     "heading": "Gũcina",

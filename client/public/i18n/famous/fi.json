@@ -34,7 +34,9 @@
     "makingGuide": "Lasitteen valmistaminen",
     "sourcesHeading": "Lähteet",
     "link": "Avaa",
-    "opened": "luettu {date}"
+    "opened": "luettu {date}",
+    "homeSafety": "Älä myrkytä perhettäsi",
+    "relatedHeading": "Aiheeseen liittyvät kuuluisat lasitteet"
   },
   "local": {
     "heading": "Omista paikallisista raaka-aineista",

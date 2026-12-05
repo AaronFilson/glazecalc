@@ -188,7 +188,8 @@
     "blendName": "Mee ngwakọta site na {title}",
     "share": "Kesaa",
     "shareName": "Kesaa {title}",
-    "showWorking": "Gosi ngụkọ ahụ"
+    "showWorking": "Gosi ngụkọ ahụ",
+    "quickStart": "Nwaa otu ọmụmaatụ:"
   },
   "analysis": {
     "oldCopy": "Ụdị Glazecalc ochie chekwara {name}, na-enweghị LOI ya, ya mere a hapụrụ ya. Tinye ya n'usoro ahụ ọzọ ka a gụọ ya.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Ọ gbanyụrụ na mbụ, ka tiketi e nyere mmadụ ghara igosi ọnụahịa. Ọ na-eji ọnụahịa echekwara na akaụntụ gị.",
     "cost": "Ọnụahịa batch {cost}: {perUnit} kwa {unit, select, lb {pound} other {kilogram}} nke glaze kpọrọ nkụ, gụnyere ihe na-enye agba na ihe mgbakwunye.",
     "costPartial": "Ihe nwere ọnụahịa ruru {cost}. Enweghị ọnụahịa maka {list}.",
-    "worked": "Ngụkọ ahụ: otu UMF si apụta site na ọnụọgụ, nzọụkwụ na nzọụkwụ, dịka mpempe akwụkwọ ọrụ"
+    "worked": "Ngụkọ ahụ: otu UMF si apụta site na ọnụọgụ, nzọụkwụ na nzọụkwụ, dịka mpempe akwụkwọ ọrụ",
+    "showQr": "Bipụta koodu QR iji mepee usoro a",
+    "qrAlt": "Koodu QR iji mepee {title}",
+    "copyMarkdown": "Depụta dịka Markdown",
+    "markdownCopied": "E depụtala ya dịka Markdown."
   },
   "cost": {
     "heading": "Ọnụahịa",
@@ -629,7 +634,8 @@
     "loi": "LOI (ihe na-efu n'ọkụ)",
     "expansion": "Mgbasa ọkụ, a gbakọrọ",
     "expansionValue": "{value} ×10⁻⁶ kwa °C",
-    "expansionNote": "Mgbasa ahụ bụ atụmatụ iji tụlee glaze, ọ bụghị ọnụọgụ a tụrụ atụ: weight percent nke oxide ọ bụla a gbara ọkụ mụbaa na coefficient ya, site na coefficient nke Digitalfire (nke Glazy na-ejikwa, sochiri West na Gerrow). Ụzọ ọ na-aga site n'otu glaze gaa na nke ọzọ doro anya karịa ole ọ na-aga."
+    "expansionNote": "Mgbasa ahụ bụ atụmatụ iji tụlee glaze, ọ bụghị ọnụọgụ a tụrụ atụ: weight percent nke oxide ọ bụla a gbara ọkụ mụbaa na coefficient ya, site na coefficient nke Digitalfire (nke Glazy na-ejikwa, sochiri West na Gerrow). Ụzọ ọ na-aga site n'otu glaze gaa na nke ọzọ doro anya karịa ole ọ na-aga.",
+    "checksHeading": "Ihe ị ga-eleba anya"
   },
   "limits": {
     "heading": "Oke",
@@ -995,7 +1001,10 @@
     "failed": "Enweghị ike imepe usoro ahụ ugbu a. Biko nwaa ọzọ.",
     "retry": "Nwaa ọzọ",
     "about": "Glazecalc bụ ihe ngụkọ glaze n'efu maka ndị ọkpụ ite.",
-    "aboutLink": "Maka Glazecalc"
+    "aboutLink": "Maka Glazecalc",
+    "saveCopy": "Chekwaa otu oyiri n’usoro glaze m",
+    "savedCopy": "Echekwara ya n’usoro glaze gị.",
+    "batchPlaceholder": "dịka 1000"
   },
   "firing": {
     "heading": "Ịgba ọkụ",

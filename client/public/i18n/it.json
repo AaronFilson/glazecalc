@@ -60,7 +60,8 @@
     "accountTitle": "Account e impostazioni",
     "trash": "Cestino",
     "signOut": "Esci",
-    "createAccount": "Crea un account gratuito"
+    "createAccount": "Crea un account gratuito",
+    "tryCalculator": "Prova il calcolatore"
   },
   "trial": {
     "label": "La Sua prova",
@@ -73,7 +74,9 @@
     "discardFailed": "Impossibile eliminare la prova. Riprovare."
   },
   "signedOut": {
-    "recipeLost": "La sessione è stata chiusa prima che le modifiche a «{title}» venissero salvate, quindi sono andate perse."
+    "recipeLost": "La sessione è stata chiusa prima che le modifiche a «{title}» venissero salvate, quindi sono andate perse.",
+    "recipeWaiting": "La sessione è terminata prima che «{title}» venisse salvata. Accedere di nuovo qui per ripristinarla.",
+    "recipeRestored": "Le modifiche non salvate a «{title}» sono state ripristinate."
   },
   "footer": {
     "site": "Sito",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Impossibile caricare i materiali disponibili. Riprovare.",
-    "saveFailed": "Impossibile salvare i materiali disponibili. Riprovare."
+    "saveFailed": "Impossibile salvare i materiali disponibili. Riprovare.",
+    "onHand": "Disponibile",
+    "manageOnHand": "Segna i materiali disponibili",
+    "savePool": "Salva come miei materiali disponibili",
+    "saved": "Salvato nei materiali disponibili."
   },
   "notice": {
     "label": "Informazioni sulla traduzione",
@@ -416,5 +423,8 @@
     "glassFormers": "Vetrificanti - RO₂",
     "wildcards": "Altri ossidi",
     "ratio": "Rapporto silice/allumina: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Apri e regola nel calcolatore"
   }
 }

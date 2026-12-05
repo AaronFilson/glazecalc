@@ -188,7 +188,8 @@
     "blendName": "Sudaryti mišinį iš recepto {title}",
     "share": "Bendrinti",
     "shareName": "Bendrinti {title}",
-    "showWorking": "Rodyti skaičiavimą"
+    "showWorking": "Rodyti skaičiavimą",
+    "quickStart": "Išbandykite pavyzdį:"
   },
   "analysis": {
     "oldCopy": "Priedas {name} įrašytas senesne programos Glazecalc versija be degimo nuostolių (LOI) duomenų, todėl neįtrauktas. Pridėkite jį į receptą iš naujo, kad jis būtų įskaičiuotas.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Pagal numatytuosius nustatymus išjungta, todėl kitam perduotame sąraše kainų nėra. Naudojamos su jūsų paskyra saugomos kainos.",
     "cost": "Užmaišo kaina {cost}: {perUnit} už {unit, select, lb {svarą} other {kilogramą}} sausos glazūros, įskaitant dažiklius ir priedus.",
     "costPartial": "Žaliavos su kainomis kainuoja {cost}. {list} kainos nėra.",
-    "worked": "Skaičiavimas: kaip Segerio formulė gaunama iš kiekių, žingsnis po žingsnio, kaip darbo lapas"
+    "worked": "Skaičiavimas: kaip Segerio formulė gaunama iš kiekių, žingsnis po žingsnio, kaip darbo lapas",
+    "showQr": "Spausdinti QR kodą šiam receptui atidaryti",
+    "qrAlt": "QR kodas receptui „{title}“ atidaryti",
+    "copyMarkdown": "Kopijuoti kaip Markdown",
+    "markdownCopied": "Nukopijuota kaip Markdown."
   },
   "cost": {
     "heading": "Kaina",
@@ -629,7 +634,8 @@
     "loi": "Degimo nuostoliai",
     "expansion": "Šiluminis plėtimasis, apskaičiuotas",
     "expansionValue": "{value} ×10⁻⁶ vienam °C",
-    "expansionNote": "Plėtimasis – tai įvertis glazūroms palyginti, o ne išmatuota vertė: kiekvieno deginto oksido masės procentas, padaugintas iš jo koeficiento, naudojant Digitalfire koeficientus (kuriuos taip pat naudoja Glazy, pagal West ir Gerrow). Kryptis, kuria jis keičiasi pereinant nuo vienos glazūros prie kitos, patikimesnė nei tai, kiek."
+    "expansionNote": "Plėtimasis – tai įvertis glazūroms palyginti, o ne išmatuota vertė: kiekvieno deginto oksido masės procentas, padaugintas iš jo koeficiento, naudojant Digitalfire koeficientus (kuriuos taip pat naudoja Glazy, pagal West ir Gerrow). Kryptis, kuria jis keičiasi pereinant nuo vienos glazūros prie kitos, patikimesnė nei tai, kiek.",
+    "checksHeading": "Į ką atkreipti dėmesį"
   },
   "limits": {
     "heading": "Ribos",
@@ -995,7 +1001,10 @@
     "failed": "Recepto dabar atidaryti nepavyko. Bandykite dar kartą.",
     "retry": "Bandyti dar kartą",
     "about": "Glazecalc – nemokama glazūrų skaičiuoklė keramikams.",
-    "aboutLink": "Apie Glazecalc"
+    "aboutLink": "Apie Glazecalc",
+    "saveCopy": "Įrašyti kopiją į mano receptus",
+    "savedCopy": "Įrašyta į jūsų receptus.",
+    "batchPlaceholder": "pvz., 1000"
   },
   "firing": {
     "heading": "Degimas",

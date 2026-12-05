@@ -6,7 +6,9 @@
     "lead": "Les {count} matières de la bibliothèque standard de Glazecalc, des feldspaths et des argiles aux frittes et aux sources de bore, chacune avec son analyse en oxydes et ses dangers.",
     "intro": "Toutes les recettes de Glazecalc peuvent utiliser ces matières. Chaque page donne l’analyse en oxydes et l’apport à la formule de Seger (UMF) dont Glazecalc se sert, les dangers tels que la bibliothèque les enregistre, et la provenance des chiffres.",
     "careAbout": "Avant de manipuler une matière pour émail, lisez <mixing>Préparation en sécurité et ventilation</mixing> et <home>N’empoisonnez pas votre famille</home>.",
-    "own": "Vos propres matières, enregistrées dans votre compte, se trouvent sur la page <own>Mes matières</own>. Le <cones>tableau des cônes</cones> donne les températures des cônes."
+    "own": "Vos propres matières, enregistrées dans votre compte, se trouvent sur la page <own>Mes matières</own>. Le <cones>tableau des cônes</cones> donne les températures des cônes.",
+    "filterLabel": "Filtrer les matières",
+    "filterPlaceholder": "Nom, synonyme ou formule"
   },
   "material": {
     "lead": "Une matière standard de la bibliothèque de Glazecalc : son analyse en oxydes, son apport à la formule de Seger (UMF) et ses dangers.",
@@ -47,7 +49,8 @@
     "useHeading": "L’utiliser dans une recette",
     "use": "Ajoutez la matière {name} à une recette dans le calculateur de Glazecalc pour voir ce qu’elle change à la formule de Seger d’un émail.",
     "useLink": "Ouvrir le calculateur de recettes",
-    "allLink": "Toutes les matières standard"
+    "allLink": "Toutes les matières standard",
+    "usedInFamous": "Utilisé dans des émaux célèbres"
   },
   "cones": {
     "crumb": "Tableau des cônes",

@@ -40,7 +40,15 @@
     "umfGroups": "Flux zituma ikoti ishonga, alumina ikomera ibyashonze, naho silica ikora ikirahuri. Kugereranya ayo matsinda atatu bisobanura impamvu ikoti imwe ibengerana indi ikaba matte, cyangwa impamvu imwe itemba indi igumaho, kandi bigaragaza uko wasimbura material itakigurishwa.",
     "readAdvice": "Soma inama nyinshi ku ikoti",
     "closingHeading": "Witeguye igihe cyose ubishakiye.",
-    "closingText": "Gerageza calculator ubu, hanyuma ufungure konti kugira ngo ubike ibyo wakoze."
+    "closingText": "Gerageza calculator ubu, hanyuma ufungure konti kugira ngo ubike ibyo wakoze.",
+    "presetLeach": "Ikoti ya Leach 4321",
+    "presetLeachTitle": "Celadon ya Leach 4321",
+    "presetCone6": "Cone 6 ibonerana",
+    "presetCone6Title": "Cone 6 ibonerana",
+    "presetCone6Caption": "Ikoti ya stoneware ibonerana ya cone 6 ikoresha boron nka flux, mu bice bipimwa ku biro.",
+    "partsOf": "Ibice bya {name}",
+    "pasteRecipe": "Shyiramo resiperi",
+    "resetExample": "Subizaho ingano"
   },
   "about": {
     "title": "Ibyerekeye Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Andika inama.",
     "fetchFailed": "Habaye ikosa mu gufata amakuru y’inama.",
     "saved": "Inama yongewe ku nyandiko z’inama neza.",
-    "saveFailed": "Habaye ikosa mu kohereza amakuru y’inama."
+    "saveFailed": "Habaye ikosa mu kohereza amakuru y’inama.",
+    "filterLabel": "Shungura inama",
+    "defectsLink": "Urabona crazing, crawling, pinholing cyangwa shivering? Reba <basics>inenge z’ikoti muri Ibanze ry’ikoti y’ibirahure</basics> no <making>kugerageza muri Ubuyobozi bwo gukora ikoti</making>."
   },
   "assistants": {
     "title": "Koresha Glazecalc uhereye ku mufasha wawe wa AI",

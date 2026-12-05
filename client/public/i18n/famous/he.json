@@ -34,7 +34,9 @@
     "makingGuide": "איך להכין גלזורה",
     "sourcesHeading": "מקורות",
     "link": "פתיחה",
-    "opened": "נקרא בתאריך {date}"
+    "opened": "נקרא בתאריך {date}",
+    "homeSafety": "אל תרעילו את המשפחה",
+    "relatedHeading": "גלזורות מפורסמות קשורות"
   },
   "local": {
     "heading": "עם החומרים המקומיים שלכם",

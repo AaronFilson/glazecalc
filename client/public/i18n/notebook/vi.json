@@ -56,6 +56,14 @@
       "account": {
         "title": "Tài khoản và cài đặt",
         "text": "Cài đặt, mật khẩu của bạn, xác minh hai bước, và bản tải xuống mọi thứ bạn lưu ở đây."
+      },
+      "solve": {
+        "title": "Giải theo mục tiêu",
+        "text": "Nhập công thức Seger hoặc phân tích oxit và dựng công thức men từ các nguyên liệu bạn có."
+      },
+      "assistants": {
+        "title": "Trợ lý AI",
+        "text": "Kết nối Claude, Copilot, Cursor hoặc Gemini qua MCP để kiểm tra hóa học hoặc đọc sổ tay của bạn."
       }
     },
     "newHere": "Mới làm quen với công thức Seger? <advice>Trang lời khuyên</advice> giải thích những điều cơ bản, và <about>trang giới thiệu</about> cho biết Glazecalc hoạt động thế nào."

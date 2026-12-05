@@ -19,6 +19,7 @@ import type { AuthenticationResponseJSON, SecondStepResponse } from '../../../..
 import { AuthService, SIGN_IN_PROVIDERS, type ProviderId } from '../../core/auth.service';
 import { errorMessage } from '../../core/error-message';
 import { LocaleService } from '../../core/locale.service';
+import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { sameSitePath } from '../../core/signed-in.guard';
 import { languageOfPath, pathIn } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
@@ -63,7 +64,11 @@ import { SecondStep } from './second-step';
         <h1>{{ heading() }}</h1>
         <p class="muted">{{ lead() }}</p>
         @if (!signup() && auth.lostRecipe(); as title) {
-          <p class="errors-section" role="alert">{{ t('signedOut.recipeLost', { title }) }}</p>
+          @if (pendingRecipe.isRecovery()) {
+            <p class="server-msg" role="status">{{ t('signedOut.recipeWaiting', { title }) }}</p>
+          } @else {
+            <p class="errors-section" role="alert">{{ t('signedOut.recipeLost', { title }) }}</p>
+          }
         }
         @if (secondStep(); as step) {
           <gc-second-step [step]="step" (signedIn)="signedIn()" (startOver)="startOver($event)" />
@@ -221,6 +226,7 @@ import { SecondStep } from './second-step';
 })
 export class AuthPage {
   protected readonly auth = inject(AuthService);
+  protected readonly pendingRecipe = inject(PendingRecipeService);
   private readonly router = inject(Router);
 
   protected readonly signup = toSignal(inject(ActivatedRoute).data.pipe(map((data) => data['mode'] === 'signup')), {

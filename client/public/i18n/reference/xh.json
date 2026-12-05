@@ -6,7 +6,9 @@
     "lead": "Izinto ezi-{count} kwi-library emgangatho ye-Glazecalc, ukusuka kwi-feldspar nodongo ukuya kwii-frit nakwimithombo yebhoron, ngayinye inohlalutyo lwayo lwe-oxide neengozi zayo.",
     "intro": "Yonke iresiphi kwi-Glazecalc ingasebenzisa ezi zinto. Iphepha ngalinye linika uhlalutyo lwe-oxide negalelo kwi-unity formula i-Glazecalc esebenza ngalo, iingozi njengoko i-library izirekhoda, nalapho amanani avela khona.",
     "careAbout": "Ngaphambi kokuba uphathe nayiphi na into ye-glaze, funda <mixing>Safe mixing and ventilation</mixing> kunye ne-<home>Don't poison your family</home>.",
-    "own": "Izinto zakho, ezigcinwe kwi-akhawunti yakho, zikwi-<own>Materials page</own>. I-<cones>cone chart</cones> idwelisa amaqondo obushushu ee-cone."
+    "own": "Izinto zakho, ezigcinwe kwi-akhawunti yakho, zikwi-<own>Materials page</own>. I-<cones>cone chart</cones> idwelisa amaqondo obushushu ee-cone.",
+    "filterLabel": "Sefa ii-materials",
+    "filterPlaceholder": "Igama, elinye igama okanye i-formula"
   },
   "material": {
     "lead": "Into emgangatho kwi-library ye-Glazecalc: uhlalutyo lwayo lwe-oxide, igalelo kwi-unity formula kunye neengozi.",
@@ -47,7 +49,8 @@
     "useHeading": "Yisebenzise kwiresiphi",
     "use": "Yongeza i-{name} kwiresiphi kwi-calculator ye-Glazecalc ukuze ubone ukuba yenzani kwi-unity formula ye-glaze.",
     "useLink": "Vula i-calculator yeresiphi",
-    "allLink": "Zonke ii-standard materials"
+    "allLink": "Zonke ii-standard materials",
+    "usedInFamous": "Isetyenziswa kwii-famous glazes"
   },
   "cones": {
     "crumb": "Cone chart",

@@ -34,7 +34,9 @@
     "makingGuide": "Indlela yokwenza i-glaze",
     "sourcesHeading": "Imithombo",
     "link": "Vula",
-    "opened": "kufundwe ngo-{date}"
+    "opened": "kufundwe ngo-{date}",
+    "homeSafety": "Ungawadliseli ushevu umndeni wakho",
+    "relatedHeading": "Ama-glaze adumile ahlobene"
   },
   "local": {
     "heading": "Ngokokwakha kwendawo yakho",

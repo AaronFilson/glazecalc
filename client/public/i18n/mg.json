@@ -60,7 +60,8 @@
     "accountTitle": "Ny kaontinao sy ny fandrindrana",
     "trash": "Fako",
     "signOut": "Mivoaha",
-    "createAccount": "Mamorona kaonty maimaim-poana"
+    "createAccount": "Mamorona kaonty maimaim-poana",
+    "tryCalculator": "Andramo ny kajy"
   },
   "trial": {
     "label": "Ny fitsapanao",
@@ -73,7 +74,9 @@
     "discardFailed": "Tsy afaka namafa ny fitsapana. Andramo indray azafady."
   },
   "signedOut": {
-    "recipeLost": "Nivoaka ianao talohan’ny nitahirizana ny fanovana nataonao tamin’ny \"{title}\", ka very izy ireo."
+    "recipeLost": "Nivoaka ianao talohan’ny nitahirizana ny fanovana nataonao tamin’ny \"{title}\", ka very izy ireo.",
+    "recipeWaiting": "Tapitra ny fotoam-pivorianao talohan’ny nitahirizana ny \"{title}\". Midira indray eto mba hamerenana azy.",
+    "recipeRestored": "Naverina ny fanovana tsy voatahiry nataonao tamin’ny \"{title}\"."
   },
   "footer": {
     "site": "Tranonkala",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Tsy azo ireo akora anananao. Andramo indray azafady.",
-    "saveFailed": "Tsy voatahiry ireo akora anananao. Andramo indray azafady."
+    "saveFailed": "Tsy voatahiry ireo akora anananao. Andramo indray azafady.",
+    "onHand": "Ananana",
+    "manageOnHand": "Mariho ireo akora ananana",
+    "savePool": "Tehirizo ho akora ananako",
+    "saved": "Voatahiry ao amin’ny akora anananao."
   },
   "notice": {
     "label": "Momba ity fandikan-teny ity",
@@ -416,5 +423,8 @@
     "glassFormers": "Mpamorona fitaratra - RO₂",
     "wildcards": "Hafa (Wildcards)",
     "ratio": "Tahan’ny silice amin’ny alumine : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Sokafy ary ahitsio ao amin’ny kajy"
   }
 }

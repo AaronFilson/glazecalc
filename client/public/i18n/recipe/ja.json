@@ -188,7 +188,8 @@
     "blendName": "{title} からブレンドを作る",
     "share": "共有",
     "shareName": "{title} を共有",
-    "showWorking": "計算の過程を表示"
+    "showWorking": "計算の過程を表示",
+    "quickStart": "例を試す:"
   },
   "analysis": {
     "oldCopy": "{name} は古いバージョンの Glazecalc で Ig.loss なしに保存されたため、計算から外しています。計算に含めるには、もう一度調合に追加してください。",
@@ -340,7 +341,11 @@
     "showCostHelp": "初期設定ではオフです。そのため、人に渡す調合票に価格は表示されません。アカウントに保存した価格を使います。",
     "cost": "仕込みの費用 {cost}: 乾燥した釉薬、着色剤、添加物を含めて、{unit, select, lb {ポンド} other {キログラム}}あたり {perUnit}。",
     "costPartial": "価格のある原料の費用は {cost} です。{list} には価格がありません。",
-    "worked": "計算の過程: ゼーゲル式が量からどのように求められるかを、ワークシートとして順を追って示します"
+    "worked": "計算の過程: ゼーゲル式が量からどのように求められるかを、ワークシートとして順を追って示します",
+    "showQr": "この調合を開く QR コードを印刷",
+    "qrAlt": "「{title}」を開く QR コード",
+    "copyMarkdown": "Markdown としてコピー",
+    "markdownCopied": "Markdown としてコピーしました。"
   },
   "cost": {
     "heading": "費用",
@@ -629,7 +634,8 @@
     "loi": "強熱減量",
     "expansion": "熱膨張係数（計算値）",
     "expansionValue": "{value} ×10⁻⁶/°C",
-    "expansionNote": "熱膨張係数は、釉薬を比べるための推定値で、実測値ではありません。焼成後の各酸化物の重量%に、その係数を掛けたものです。係数は Digitalfire のものを使っています（Glazy も、West と Gerrow にならって同じものを使っています）。ある釉薬から別の釉薬へ、どちらに動くかは、どれだけ動くかよりも確かです。"
+    "expansionNote": "熱膨張係数は、釉薬を比べるための推定値で、実測値ではありません。焼成後の各酸化物の重量%に、その係数を掛けたものです。係数は Digitalfire のものを使っています（Glazy も、West と Gerrow にならって同じものを使っています）。ある釉薬から別の釉薬へ、どちらに動くかは、どれだけ動くかよりも確かです。",
+    "checksHeading": "注意すること"
   },
   "limits": {
     "heading": "限界値",
@@ -995,7 +1001,10 @@
     "failed": "調合を今は開けませんでした。もう一度お試しください。",
     "retry": "もう一度試す",
     "about": "Glazecalc は、陶芸家のための無料の釉薬計算ツールです。",
-    "aboutLink": "Glazecalc について"
+    "aboutLink": "Glazecalc について",
+    "saveCopy": "保存した調合にコピーを保存",
+    "savedCopy": "保存した調合に保存しました。",
+    "batchPlaceholder": "例: 1000"
   },
   "firing": {
     "heading": "焼成",

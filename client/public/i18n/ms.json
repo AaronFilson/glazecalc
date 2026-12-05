@@ -60,7 +60,8 @@
     "accountTitle": "Akaun dan tetapan anda",
     "trash": "Tong sampah",
     "signOut": "Log keluar",
-    "createAccount": "Cipta akaun percuma"
+    "createAccount": "Cipta akaun percuma",
+    "tryCalculator": "Cuba kalkulator"
   },
   "trial": {
     "label": "Cubaan anda",
@@ -73,7 +74,9 @@
     "discardFailed": "Cubaan tidak dapat dibuang. Sila cuba lagi."
   },
   "signedOut": {
-    "recipeLost": "Anda telah dilog keluar sebelum perubahan anda pada \"{title}\" disimpan, jadi perubahan itu hilang."
+    "recipeLost": "Anda telah dilog keluar sebelum perubahan anda pada \"{title}\" disimpan, jadi perubahan itu hilang.",
+    "recipeWaiting": "Sesi anda tamat sebelum \"{title}\" disimpan. Log masuk semula di sini untuk memulihkannya.",
+    "recipeRestored": "Perubahan anda yang belum disimpan pada \"{title}\" telah dipulihkan."
   },
   "footer": {
     "site": "Laman",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Bahan sedia ada anda tidak dapat diambil. Sila cuba lagi.",
-    "saveFailed": "Bahan sedia ada anda tidak dapat disimpan. Sila cuba lagi."
+    "saveFailed": "Bahan sedia ada anda tidak dapat disimpan. Sila cuba lagi.",
+    "onHand": "Sedia ada",
+    "manageOnHand": "Tandakan bahan sedia ada",
+    "savePool": "Simpan dalam bahan sedia ada saya",
+    "saved": "Disimpan ke bahan sedia ada anda."
   },
   "notice": {
     "label": "Mengenai terjemahan ini",
@@ -416,5 +423,8 @@
     "glassFormers": "Pembentuk kaca - RO₂",
     "wildcards": "Oksida lain",
     "ratio": "Nisbah silika kepada alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Buka dan laraskan dalam kalkulator"
   }
 }

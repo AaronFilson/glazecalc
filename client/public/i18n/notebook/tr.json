@@ -56,6 +56,14 @@
       "account": {
         "title": "Hesap ve ayarlar",
         "text": "Ayarlar, parolanız, iki adımlı oturum açma ve burada sakladığınız her şeyin indirilmesi."
+      },
+      "solve": {
+        "title": "Hedefe göre çözüm",
+        "text": "Bir Seger formülü veya oksit analizi yazın ve elinizdeki hammaddelerden bir reçete oluşturun."
+      },
+      "assistants": {
+        "title": "Yapay zekâ asistanları",
+        "text": "Kimyayı kontrol etmek veya atölye defterinizi okumak için MCP aracılığıyla Claude, Copilot, Cursor veya Gemini’yi bağlayın."
       }
     },
     "newHere": "Seger formülleri size yeni mi? <advice>Tavsiyeler sayfası</advice> temel bilgileri açıklar, <about>hakkında sayfası</about> da Glazecalc uygulamasının nasıl çalıştığını anlatır."

@@ -56,6 +56,14 @@
       "account": {
         "title": "Akaun dan tetapan",
         "text": "Tetapan, kata laluan anda, pengesahan dua langkah, dan muat turun bagi semua yang anda simpan di sini."
+      },
+      "solve": {
+        "title": "Kira untuk sasaran",
+        "text": "Taip formula Seger atau analisis oksida dan bina resipi daripada bahan sedia ada anda."
+      },
+      "assistants": {
+        "title": "Pembantu AI",
+        "text": "Sambungkan Claude, Copilot, Cursor atau Gemini melalui MCP untuk menyemak kimia atau membaca buku nota anda."
       }
     },
     "newHere": "Baharu dengan formula Seger? <advice>Halaman nasihat</advice> menerangkan asasnya, dan <about>halaman perihal</about> menjelaskan cara Glazecalc berfungsi."

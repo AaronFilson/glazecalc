@@ -64,7 +64,7 @@ export function affectedUrls(site, files) {
       }
     } else if (
       (m =
-        /^client\/public\/i18n\/(?:guides\/[^/]+|guides|site|reference|records|famous)\/([A-Za-z0-9-]+)\.(?:json|md)$/.exec(
+        /^client\/public\/i18n\/(?:guides\/[^/]+|guides|site|reference|records|famous|safety|regions|recipe)\/([A-Za-z0-9-]+)\.(?:json|md)$/.exec(
           file
         ))
     ) {
@@ -75,14 +75,33 @@ export function affectedUrls(site, files) {
           urls.add(site + languagePrefix(code) + page);
         }
       }
+    } else if (
+      /^client\/public\/i18n\/(?:account|notebook|library|chemistry|server)\/[A-Za-z0-9-]+\.json$/.test(file) ||
+      file === 'client/public/llms.txt'
+    ) {
+      continue;
     } else if ((m = /^data\/famous-glazes\/([^/]+)\.json$/.exec(file))) {
-      const targetPages = ['/famous-glazes', `/famous-glazes/${m[1]}`].filter((p) => PUBLIC_PAGES.includes(p));
-      for (const page of targetPages) addPage(page);
+      addPage('/famous-glazes');
+      const glazePage = `/famous-glazes/${m[1]}`;
+      if (PUBLIC_PAGES.includes(glazePage)) addPage(glazePage);
     } else if (file === 'data/advice.ndjson') {
       addPage('/advice');
+    } else if (file === 'data/material-names.json') {
+      for (const page of PUBLIC_PAGES) {
+        if (page === '/materials' || page.startsWith('/materials/')) {
+          addPage(
+            page,
+            offeredLanguages(page).filter((c) => c !== 'en')
+          );
+        }
+      }
     } else if (file === 'lib/catalog/cones.ts' || file === 'lib/cones/index.js') {
       addPage('/cones');
-    } else if (file === 'lib/catalog/data/materials.ndjson' || file === 'lib/catalog/data/additives.ndjson') {
+    } else if (
+      file === 'lib/catalog/data/materials.ndjson' ||
+      file === 'lib/catalog/data/additives.ndjson' ||
+      /^lib\/regions\/(?:safety|workplace|food|suppliers)\.js$/.test(file)
+    ) {
       for (const page of PUBLIC_PAGES) {
         if (pageSources(page, 'en').includes(file)) addPage(page);
       }

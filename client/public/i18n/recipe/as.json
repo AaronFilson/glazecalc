@@ -188,7 +188,8 @@
     "blendName": "{title} ৰ পৰা blend বনাওক",
     "share": "Share",
     "shareName": "{title} share কৰক",
-    "showWorking": "হিচাপ দেখুৱাওক"
+    "showWorking": "হিচাপ দেখুৱাওক",
+    "quickStart": "এটা উদাহৰণ চেষ্টা কৰক:"
   },
   "analysis": {
     "oldCopy": "{name} Glazecalc ৰ এটা পুৰণি সংস্কৰণে সংৰক্ষণ কৰিছিল, ইয়াৰ LOI অবিহনে, গতিকে ইয়াক বাদ দিয়া হৈছে। গণনা কৰিবলৈ ইয়াক recipe ত আকৌ যোগ কৰক।",
@@ -340,7 +341,11 @@
     "showCostHelp": "সাধাৰণতে বন্ধ, যাতে কাৰোবাক দিয়া ticket ত দাম নেদেখা যায়। আপোনাৰ account ৰ সৈতে ৰখা দাম ব্যৱহাৰ কৰে।",
     "cost": "Batch খৰচ {cost}: শুকান glaze ৰ প্ৰতি {unit, select, lb {pound} other {kilogram}} {perUnit}, colorants and additives সমেত।",
     "costPartial": "দাম দিয়া উপকৰণৰ খৰচ {cost}। {list} ৰ কোনো দাম নাই।",
-    "worked": "হিচাপ: unity formula amount বোৰৰ পৰা কেনেকৈ আহে, পদক্ষেপে পদক্ষেপে, এটা worksheet হিচাপে"
+    "worked": "হিচাপ: unity formula amount বোৰৰ পৰা কেনেকৈ আহে, পদক্ষেপে পদক্ষেপে, এটা worksheet হিচাপে",
+    "showQr": "এই ৰেচিপি খুলিবলৈ QR ক’ড প্ৰিণ্ট কৰক",
+    "qrAlt": "{title} খুলিবলৈ QR ক’ড",
+    "copyMarkdown": "Markdown হিচাপে কপি কৰক",
+    "markdownCopied": "Markdown হিচাপে কপি কৰা হ’ল."
   },
   "cost": {
     "heading": "খৰচ",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Thermal expansion, গণনা কৰা",
     "expansionValue": "{value} ×10⁻⁶ per °C",
-    "expansionNote": "Expansion হ'ল glaze তুলনা কৰাৰ এটা অনুমান, মাপা মান নহয়: প্ৰতিটো fired oxide ৰ weight percent ক ইয়াৰ coefficient ৰে পূৰণ কৰা, Digitalfire ৰ coefficients সহ (Glazy য়েও ব্যৱহাৰ কৰে, West আৰু Gerrow ৰ পিছত)। এটা glaze ৰ পৰা আনটোলৈ কোনফালে সলনি হয় সেয়া কিমানখিনি সলনি হয় তাতকৈ বেছি নিশ্চিত।"
+    "expansionNote": "Expansion হ'ল glaze তুলনা কৰাৰ এটা অনুমান, মাপা মান নহয়: প্ৰতিটো fired oxide ৰ weight percent ক ইয়াৰ coefficient ৰে পূৰণ কৰা, Digitalfire ৰ coefficients সহ (Glazy য়েও ব্যৱহাৰ কৰে, West আৰু Gerrow ৰ পিছত)। এটা glaze ৰ পৰা আনটোলৈ কোনফালে সলনি হয় সেয়া কিমানখিনি সলনি হয় তাতকৈ বেছি নিশ্চিত।",
+    "checksHeading": "কি লক্ষ্য কৰিব"
   },
   "limits": {
     "heading": "Limits",
@@ -995,7 +1001,10 @@
     "failed": "এতিয়া recipe খুলিব নোৱাৰি। অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক।",
     "retry": "আকৌ চেষ্টা কৰক",
     "about": "Glazecalc হ'ল মাটি-শিল্পীসকলৰ বাবে এটা বিনামূলীয়া glaze calculator।",
-    "aboutLink": "Glazecalc ৰ বিষয়ে"
+    "aboutLink": "Glazecalc ৰ বিষয়ে",
+    "saveCopy": "মোৰ ৰেচিপিসমূহত এটা প্ৰতিলিপি সংৰক্ষণ কৰক",
+    "savedCopy": "আপোনাৰ ৰেচিপিসমূহত সংৰক্ষণ কৰা হ’ল.",
+    "batchPlaceholder": "যেনে 1000"
   },
   "firing": {
     "heading": "Firing",

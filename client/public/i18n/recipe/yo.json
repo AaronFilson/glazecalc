@@ -188,7 +188,8 @@
     "blendName": "Ṣe àdàlù láti inú {title}",
     "share": "Pín",
     "shareName": "Pín {title}",
-    "showWorking": "Fi ìṣirò hàn"
+    "showWorking": "Fi ìṣirò hàn",
+    "quickStart": "Ẹ dán àpẹẹrẹ kan wò:"
   },
   "analysis": {
     "oldCopy": "Ẹ̀yà Glazecalc àtijọ́ ló fi {name} pamọ́, láìsí LOI rẹ̀, nítorí náà a fi í sílẹ̀. Ẹ tún fi í kún ìlànà láti kà á.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Ó wà ní pípa ní ìbẹ̀rẹ̀, kí tíkẹ́ẹ̀tì tí a fún ẹnìkan má bàa fi iye owó hàn. Ó ń lo iye owó tí a pa mọ́ pẹ̀lú àkáǹtì yín.",
     "cost": "Iye owó batch {cost}: {perUnit} fún {unit, select, lb {pọ́ùn} other {kìlógíráàmù}} kan ti glaze gbígbẹ, pẹ̀lú ohun àwọ̀ àti àfikún.",
     "costPartial": "Àwọn ohun èlò tí ó ní iye owó jẹ́ {cost}. Kò sí iye owó fún {list}.",
-    "worked": "Ìṣirò náà: bí UMF ṣe ń wá láti inú àwọn ìwọ̀n, ní ìgbésẹ̀ ní ìgbésẹ̀, bí ìwé iṣẹ́"
+    "worked": "Ìṣirò náà: bí UMF ṣe ń wá láti inú àwọn ìwọ̀n, ní ìgbésẹ̀ ní ìgbésẹ̀, bí ìwé iṣẹ́",
+    "showQr": "Tẹ QR code jáde láti ṣí ìlànà yìí",
+    "qrAlt": "QR code láti ṣí {title}",
+    "copyMarkdown": "Dà á kọ bí Markdown",
+    "markdownCopied": "A ti dà á kọ bí Markdown."
   },
   "cost": {
     "heading": "Iye owó",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition (LOI)",
     "expansion": "Thermal expansion, tí a ṣírò",
     "expansionValue": "{value} ×10⁻⁶ fún °C kan",
-    "expansionNote": "Expansion náà jẹ́ ìfojúdíwọ̀n fún fífi glaze wé ara wọn, kì í ṣe iye tí a wọ̀n: weight percent oxide kọ̀ọ̀kan lẹ́yìn ìsun lọ́nà coefficient rẹ̀, pẹ̀lú àwọn coefficient Digitalfire (èyí tí Glazy náà ń lò, lẹ́yìn West àti Gerrow). Ọ̀nà tí ó ń lọ láti glaze kan sí òmíràn dájú ju iye tí ó yí padà lọ."
+    "expansionNote": "Expansion náà jẹ́ ìfojúdíwọ̀n fún fífi glaze wé ara wọn, kì í ṣe iye tí a wọ̀n: weight percent oxide kọ̀ọ̀kan lẹ́yìn ìsun lọ́nà coefficient rẹ̀, pẹ̀lú àwọn coefficient Digitalfire (èyí tí Glazy náà ń lò, lẹ́yìn West àti Gerrow). Ọ̀nà tí ó ń lọ láti glaze kan sí òmíràn dájú ju iye tí ó yí padà lọ.",
+    "checksHeading": "Ohun tí ẹ gbọ́dọ̀ kíyè sí"
   },
   "limits": {
     "heading": "Ààlà",
@@ -995,7 +1001,10 @@
     "failed": "A kò lè ṣí ìlànà náà báyìí. Ẹ jọ̀ọ́, ẹ gbìyànjú lẹ́ẹ̀kan sí i.",
     "retry": "Gbìyànjú lẹ́ẹ̀kan sí i",
     "about": "Glazecalc jẹ́ ẹ̀rọ ìṣirò glaze ọ̀fẹ́ fún amọ̀kòkò.",
-    "aboutLink": "Nípa Glazecalc"
+    "aboutLink": "Nípa Glazecalc",
+    "saveCopy": "Fi ẹ̀dà kan pamọ́ sí àwọn ìlànà mi",
+    "savedCopy": "A ti fi pamọ́ sí àwọn ìlànà yín.",
+    "batchPlaceholder": "b.a. 1000"
   },
   "firing": {
     "heading": "Ìsun",

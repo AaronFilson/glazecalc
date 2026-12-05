@@ -1,8 +1,9 @@
-// Unified corpus reader across Glazecalc's four translated surfaces:
+// Unified corpus reader across Glazecalc's five translated surfaces:
 // 1. i18n-json: client/public/i18n/**/<lang>.json (14 scopes)
 // 2. guide: client/public/i18n/guides/<guide>/<lang>.md (6 translated guides, per segment)
 // 3. famous-glaze: data/famous-glazes/<slug>.json (published glazes, localized fields)
 // 4. mail: server/i18n/mail/<lang>.json (account emails)
+// 5. material-names: data/material-names.json (localized generic standard material names & aliases)
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -39,6 +40,9 @@ export function isSafetyEntry(surface, scopeOrSlug, key, english = '') {
   if (surface === 'guide') return scopeOrSlug === 'home-safety' || scopeOrSlug === 'safe-mixing';
   if (surface === 'mail') return true;
   if (surface === 'famous-glaze') return key === 'safety';
+  if (surface === 'material-names') {
+    return /\b(?:Lead|Litharge|Barium|Bichromate|Cryolite|Silica|Slaked Lime|Borax|Boric|Fluorspar)\b/i.test(key);
+  }
   if (scopeOrSlug === 'safety' || scopeOrSlug === 'regions') return true;
   if (scopeOrSlug === 'account' && key.includes('lead')) return true;
   if (scopeOrSlug === 'recipe' && /^(?:checks\.|lead|replaceLead|limits\.)/.test(key)) return true;
@@ -68,6 +72,7 @@ export function* translatedSurfaces({ root = ROOT, language, surface } = {}) {
   const i18nDir = path.join(root, 'client', 'public', 'i18n');
   const mailDir = path.join(root, 'server', 'i18n', 'mail');
   const famousDir = path.join(root, 'data', 'famous-glazes');
+  const materialNamesFile = path.join(root, 'data', 'material-names.json');
   const want = (kind) => !surface || surface === kind;
 
   if (want('i18n-json')) {
@@ -187,6 +192,47 @@ export function* translatedSurfaces({ root = ROOT, language, surface } = {}) {
           translated,
           isSafety: true
         };
+      }
+    }
+  }
+
+  if (want('material-names') && existsSync(materialNamesFile)) {
+    const byLang = readJson(materialNamesFile);
+    for (const [lang, materials] of Object.entries(byLang)) {
+      if (lang === 'en' || (language && lang !== language)) continue;
+      if (!materials || typeof materials !== 'object') continue;
+      for (const [enName, entry] of Object.entries(materials)) {
+        if (!entry || typeof entry !== 'object') continue;
+        const safety = isSafetyEntry('material-names', 'material-names', enName, enName);
+        if (typeof entry.name === 'string' && entry.name.trim()) {
+          yield {
+            surface: 'material-names',
+            scope: 'material-names',
+            file: 'data/material-names.json',
+            label: `material-names ${lang} ${enName}.name`,
+            key: `${enName}.name`,
+            language: lang,
+            english: enName,
+            translated: entry.name,
+            isSafety: safety
+          };
+        }
+        if (Array.isArray(entry.aliases) && entry.aliases.length > 0) {
+          const joined = entry.aliases.filter((a) => typeof a === 'string' && a.trim()).join('; ');
+          if (joined) {
+            yield {
+              surface: 'material-names',
+              scope: 'material-names',
+              file: 'data/material-names.json',
+              label: `material-names ${lang} ${enName}.aliases`,
+              key: `${enName}.aliases`,
+              language: lang,
+              english: enName,
+              translated: joined,
+              isSafety: safety
+            };
+          }
+        }
       }
     }
   }

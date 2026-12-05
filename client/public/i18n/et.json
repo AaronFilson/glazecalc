@@ -60,7 +60,8 @@
     "accountTitle": "Konto ja sätted",
     "trash": "Prügikast",
     "signOut": "Logi välja",
-    "createAccount": "Loo tasuta konto"
+    "createAccount": "Loo tasuta konto",
+    "tryCalculator": "Proovi kalkulaatorit"
   },
   "trial": {
     "label": "Teie proovikasutus",
@@ -73,7 +74,9 @@
     "discardFailed": "Proovikasutusest ei õnnestunud loobuda. Proovige uuesti."
   },
   "signedOut": {
-    "recipeLost": "Teid logiti välja enne, kui retseptis „{title}“ tehtud muudatused jõuti salvestada, seega läksid need kaotsi."
+    "recipeLost": "Teid logiti välja enne, kui retseptis „{title}“ tehtud muudatused jõuti salvestada, seega läksid need kaotsi.",
+    "recipeWaiting": "Seanss lõppes enne, kui retsept „{title}“ jõuti salvestada. Selle taastamiseks logige siin uuesti sisse.",
+    "recipeRestored": "Retsepti „{title}“ salvestamata muudatused on taastatud."
   },
   "footer": {
     "site": "Sait",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Teie toorainete varu ei saanud laadida. Proovige uuesti.",
-    "saveFailed": "Teie toorainete varu ei saanud salvestada. Proovige uuesti."
+    "saveFailed": "Teie toorainete varu ei saanud salvestada. Proovige uuesti.",
+    "onHand": "Varus",
+    "manageOnHand": "Märgi varus olevad toorained",
+    "savePool": "Salvesta minu toorainete varuks",
+    "saved": "Salvestatud teie toorainete varusse."
   },
   "notice": {
     "label": "Teave tõlke kohta",
@@ -416,5 +423,8 @@
     "glassFormers": "Klaasimoodustajad – RO₂",
     "wildcards": "Muud oksiidid",
     "ratio": "Ränidioksiidi ja alumiiniumoksiidi suhe: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Ava ja kohanda kalkulaatoris"
   }
 }

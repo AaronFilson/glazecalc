@@ -138,6 +138,7 @@ full
 gahnit
 galona
 Gia
+Gibsit
 Giles
 gini
 git
@@ -215,9 +216,12 @@ konfirmojeni
 konservant
 Kontraktuale
 Kopjojeni
+kornish
 korrigjojeni
 Korrigjojini
+Korund
 kraterë
+Kriolit
 kromat
 kromiti
 Kujiri
@@ -227,6 +231,7 @@ Lahores
 Lâm
 lapato
 Lê
+Lepidolit
 lepidoliti
 Library
 lignosulfonat
@@ -259,6 +264,7 @@ May
 Mbafu
 mbishkrihet
 Merkezi
+Metakaolinë
 mijëtat
 mikroklin
 mikroklinë
@@ -266,6 +272,7 @@ miliontat
 Mills
 Minerals
 Ming
+Minium
 Minos
 mitti
 Mongo
@@ -286,6 +293,7 @@ nginx
 ngjeshet
 Ngo
 Nigel
+Nitër
 nitril
 nitrili
 nitrilin
@@ -331,6 +339,7 @@ point
 Porcelanët
 portokallitë
 potase
+Potashë
 Potter’s
 Prince
 prirur
@@ -390,6 +399,7 @@ Song
 spodumen
 spodumenë
 spodumeni
+Steatit
 Suleja
 Sumbi
 Sun
@@ -427,6 +437,7 @@ Vetëmbështetës
 Veterans
 Victoria
 vinil
+Viterit
 volastoniti
 Wadi
 Wako

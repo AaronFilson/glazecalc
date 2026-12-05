@@ -40,7 +40,15 @@
     "umfGroups": "Flussmedlen får glasyren att smälta, aluminiumoxiden gör smältan trögare och kiseldioxiden bildar glaset. En jämförelse av de tre grupperna förklarar varför en glasyr blir blank och en annan matt, eller varför en rinner medan en annan stannar kvar, och den visar hur en råvara som inte längre säljs kan ersättas.",
     "readAdvice": "Läs fler glasyrråd",
     "closingHeading": "Redo när det passar.",
-    "closingText": "Prova kalkylatorn nu och skapa sedan ett konto för att behålla det som har gjorts."
+    "closingText": "Prova kalkylatorn nu och skapa sedan ett konto för att behålla det som har gjorts.",
+    "presetLeach": "Leach 4321 celadon",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Transparent för kägla 6",
+    "presetCone6Title": "Transparent glasyr för kägla 6",
+    "presetCone6Caption": "En borflussad transparent stengodsglasyr för kägla 6, i viktdelar.",
+    "partsOf": "Delar av {name}",
+    "pasteRecipe": "Klistra in ett recept",
+    "resetExample": "Återställ mängder"
   },
   "about": {
     "title": "Om Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Skriv rådet.",
     "fetchFailed": "Ett fel uppstod när råden hämtades.",
     "saved": "Rådet har lagts till.",
-    "saveFailed": "Ett fel uppstod när rådet skickades."
+    "saveFailed": "Ett fel uppstod när rådet skickades.",
+    "filterLabel": "Filtrera råd",
+    "defectsLink": "Syns krackelering, krypning, nålstick eller avskalning? Se <basics>glasyrfel i Glasering från grunden</basics> och <making>testning i Blanda en glasyr</making>."
   },
   "assistants": {
     "title": "Använd Glazecalc från en AI-assistent",

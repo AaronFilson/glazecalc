@@ -60,7 +60,8 @@
     "accountTitle": "Vaš račun in nastavitve",
     "trash": "Koš",
     "signOut": "Odjava",
-    "createAccount": "Ustvari brezplačen račun"
+    "createAccount": "Ustvari brezplačen račun",
+    "tryCalculator": "Preizkusi kalkulator"
   },
   "trial": {
     "label": "Vaš preizkus",
@@ -73,7 +74,9 @@
     "discardFailed": "Preizkusa ni bilo mogoče zavreči. Poskusite znova."
   },
   "signedOut": {
-    "recipeLost": "Odjavljeni ste bili, preden so se shranile spremembe recepta »{title}«, zato so izgubljene."
+    "recipeLost": "Odjavljeni ste bili, preden so se shranile spremembe recepta »{title}«, zato so izgubljene.",
+    "recipeWaiting": "Vaša seja se je končala, preden se je recept »{title}« shranil. Prijavite se znova tukaj, da ga obnovite.",
+    "recipeRestored": "Neshranjene spremembe recepta »{title}« so obnovljene."
   },
   "footer": {
     "site": "Spletno mesto",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Zaloge surovin ni bilo mogoče naložiti. Poskusite znova.",
-    "saveFailed": "Zaloge surovin ni bilo mogoče shraniti. Poskusite znova."
+    "saveFailed": "Zaloge surovin ni bilo mogoče shraniti. Poskusite znova.",
+    "onHand": "Na zalogi",
+    "manageOnHand": "Označi surovine na zalogi",
+    "savePool": "Shrani kot mojo zalogo surovin",
+    "saved": "Shranjeno v vašo zalogo surovin."
   },
   "notice": {
     "label": "O tem prevodu",
@@ -416,5 +423,8 @@
     "glassFormers": "Tvorci stekla – RO₂",
     "wildcards": "Drugi oksidi",
     "ratio": "Razmerje kremenica : glinica: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Odpri in prilagodi v kalkulatorju"
   }
 }

@@ -34,7 +34,9 @@
     "makingGuide": "Come preparare uno smalto",
     "sourcesHeading": "Fonti",
     "link": "Apri",
-    "opened": "letto il {date}"
+    "opened": "letto il {date}",
+    "homeSafety": "Non avvelenare la propria famiglia",
+    "relatedHeading": "Smalti famosi correlati"
   },
   "local": {
     "heading": "Con i materiali locali",

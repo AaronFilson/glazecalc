@@ -40,7 +40,15 @@
     "umfGroups": "Os fundentes fazem o vidrado fundir, a alumina torna o vidrado fundido mais viscoso e a sílica forma o vidro. Comparar estes três grupos explica porque é que um vidrado é brilhante e outro mate, ou porque é que um escorre enquanto outro fica no lugar, e mostra como substituir uma matéria-prima que já não se vende.",
     "readAdvice": "Ler mais conselhos sobre vidrados",
     "closingHeading": "Tudo pronto, quando quiser.",
-    "closingText": "Experimente já a calculadora e depois crie uma conta para guardar o que fez."
+    "closingText": "Experimente já a calculadora e depois crie uma conta para guardar o que fez.",
+    "presetLeach": "Celadon Leach 4321",
+    "presetLeachTitle": "Celadon Leach 4321",
+    "presetCone6": "Transparente cone 6",
+    "presetCone6Title": "Transparente ao cone 6",
+    "presetCone6Caption": "Um vidrado transparente de grés para o cone 6 fundido com boro, em partes em peso.",
+    "partsOf": "Partes de {name}",
+    "pasteRecipe": "Colar uma receita",
+    "resetExample": "Repor quantidades"
   },
   "about": {
     "title": "Sobre o Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Escreva o conselho.",
     "fetchFailed": "Ocorreu um erro ao obter os conselhos.",
     "saved": "O conselho foi adicionado.",
-    "saveFailed": "Ocorreu um erro ao enviar o conselho."
+    "saveFailed": "Ocorreu um erro ao enviar o conselho.",
+    "filterLabel": "Filtrar conselhos",
+    "defectsLink": "Nota fendilhamento, recolhimento, picado ou descasque? Veja <basics>defeitos de vidragem em Vidrados desde os princípios básicos</basics> e <making>testes em Como fazer um vidrado</making>."
   },
   "assistants": {
     "title": "Usar o Glazecalc a partir do seu assistente de IA",

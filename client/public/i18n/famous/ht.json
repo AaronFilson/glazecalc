@@ -34,7 +34,9 @@
     "makingGuide": "Kijan pou fè yon emay",
     "sourcesHeading": "Sous",
     "link": "Ouvri",
-    "opened": "li {date}"
+    "opened": "li {date}",
+    "homeSafety": "Pa anpwazonnen fanmi ou",
+    "relatedHeading": "Emay selèb ki gen rapò"
   },
   "local": {
     "heading": "Ak materyèl lokal ou yo",

@@ -60,7 +60,8 @@
     "accountTitle": "Asusunku da saituna",
     "trash": "Kwandon shara",
     "signOut": "Fita",
-    "createAccount": "Buɗe asusu kyauta"
+    "createAccount": "Buɗe asusu kyauta",
+    "tryCalculator": "Gwada kalkuleta"
   },
   "trial": {
     "label": "Gwajinku",
@@ -73,7 +74,9 @@
     "discardFailed": "Ba a iya watsar da gwajin ba. Don Allah a sake gwadawa."
   },
   "signedOut": {
-    "recipeLost": "An fitar da ku kafin a ajiye canje-canjenku ga \"{title}\", don haka sun ɓace."
+    "recipeLost": "An fitar da ku kafin a ajiye canje-canjenku ga \"{title}\", don haka sun ɓace.",
+    "recipeWaiting": "Zamanku ya ƙare kafin a ajiye \"{title}\". Ku sake shiga a nan don dawo da shi.",
+    "recipeRestored": "An dawo da canje-canjenku da ba a ajiye ba ga \"{title}\"."
   },
   "footer": {
     "site": "Shafi",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Ba a iya samo kayan da kuke da su ba. Don Allah a sake gwadawa.",
-    "saveFailed": "Ba a iya ajiye kayan da kuke da su ba. Don Allah a sake gwadawa."
+    "saveFailed": "Ba a iya ajiye kayan da kuke da su ba. Don Allah a sake gwadawa.",
+    "onHand": "A hannu",
+    "manageOnHand": "Yi alama ga kayan da ke hannu",
+    "savePool": "Ajiye a matsayin kayana da ke hannu",
+    "saved": "An ajiye a kayanku da ke hannu."
   },
   "notice": {
     "label": "Game da wannan fassara",
@@ -416,5 +423,8 @@
     "glassFormers": "Masu yin gilashi - RO₂",
     "wildcards": "Sauran",
     "ratio": "Rabon silica da alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Buɗe kuma a daidaita a kalkuleta"
   }
 }

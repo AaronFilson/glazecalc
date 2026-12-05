@@ -188,7 +188,8 @@
     "blendName": "Fè yon melanj soti nan {title}",
     "share": "Pataje",
     "shareName": "Pataje {title}",
-    "showWorking": "Montre kalkil la"
+    "showWorking": "Montre kalkil la",
+    "quickStart": "Eseye yon egzanp:"
   },
   "analysis": {
     "oldCopy": "{name} te anrejistre pa yon vèsyon Glazecalc ki pi ansyen, san LOI li, kidonk li kite deyò. Ajoute li nan resèt la ankò pou konte li.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Dezaktive pa defo, pou yon fich ki bay yon moun pa montre okenn pri. Itilize pri ki konsève ak kont ou.",
     "cost": "Pri lo {cost}: {perUnit} pa {unit, select, lb {liv} other {kilogram}} emay sèk, koloran ak aditif enkli.",
     "costPartial": "Materyèl ki gen pri koute {cost}. Pa gen pri pou {list}.",
-    "worked": "Kalkil la: kijan fòmil inite a soti nan kantite yo, etap pa etap, kòm yon fèy travay"
+    "worked": "Kalkil la: kijan fòmil inite a soti nan kantite yo, etap pa etap, kòm yon fèy travay",
+    "showQr": "Enprime kòd QR pou ouvri resèt sa a",
+    "qrAlt": "Kòd QR pou ouvri resèt {title}",
+    "copyMarkdown": "Kopye kòm Markdown",
+    "markdownCopied": "Kopye kòm Markdown."
   },
   "cost": {
     "heading": "Pri",
@@ -629,7 +634,8 @@
     "loi": "Pèt nan dife",
     "expansion": "Ekspansyon tèmik, kalkile",
     "expansionValue": "{value} ×10⁻⁶ pa °C",
-    "expansionNote": "Ekspansyon an se yon estimasyon pou konpare emay yo, pa yon valè mezire: pousantaj pwa chak oksid kwit miltipliye pa koyefisyan li, ak koyefisyan Digitalfire yo (ke Glazy itilize tou, dapre West ak Gerrow). Nan ki sans li deplase soti nan yon emay rive nan yon lòt pi sèten pase de konbyen."
+    "expansionNote": "Ekspansyon an se yon estimasyon pou konpare emay yo, pa yon valè mezire: pousantaj pwa chak oksid kwit miltipliye pa koyefisyan li, ak koyefisyan Digitalfire yo (ke Glazy itilize tou, dapre West ak Gerrow). Nan ki sans li deplase soti nan yon emay rive nan yon lòt pi sèten pase de konbyen.",
+    "checksHeading": "Sa pou siveye"
   },
   "limits": {
     "heading": "Limit",
@@ -995,7 +1001,10 @@
     "failed": "Resèt la pa t kapab ouvri kounye a. Tanpri eseye ankò.",
     "retry": "Eseye ankò",
     "about": "Glazecalc se yon kalkilatè emay gratis pou potye.",
-    "aboutLink": "Sou Glazecalc"
+    "aboutLink": "Sou Glazecalc",
+    "saveCopy": "Anrejistre yon kopi nan resèt mwen yo",
+    "savedCopy": "Anrejistre nan resèt ou yo.",
+    "batchPlaceholder": "egz. 1000"
   },
   "firing": {
     "heading": "Kwison",

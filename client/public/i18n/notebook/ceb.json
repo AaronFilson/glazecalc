@@ -56,6 +56,14 @@
       "account": {
         "title": "Account ug mga setting",
         "text": "Mga setting, imong password, two-step sign-in, ug download sa tanan nga imong gitipigan dinhi."
+      },
+      "solve": {
+        "title": "Kalkulaha alang sa target",
+        "text": "Isulat ang unity formula o oxide analysis ug paghimo ug resipe gikan sa mga materyales nga anaa."
+      },
+      "assistants": {
+        "title": "Mga AI assistant",
+        "text": "I-konekta ang Claude, Copilot, Cursor o Gemini pinaagi sa MCP aron susihon ang kemistri o basahon ang notebook."
       }
     },
     "newHere": "Bag-o sa unity formulas? Ang <advice>panid sa tambag</advice> nagpatin-aw sa sukaranan, ug ang <about>panid bahin dinhi</about> nagsulti kung giunsa ang pagtrabaho sa Glazecalc."

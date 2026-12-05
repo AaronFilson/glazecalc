@@ -60,7 +60,8 @@
     "accountTitle": "Compte mpe ba-paramètres na yo",
     "trash": "Corbeille",
     "signOut": "Bima",
-    "createAccount": "Fungola compte ya ofele"
+    "createAccount": "Fungola compte ya ofele",
+    "tryCalculator": "Meka etangeli"
   },
   "trial": {
     "label": "Momekano na yo",
@@ -73,7 +74,9 @@
     "discardFailed": "Ekokaki kobwaka momekano te. Meka lisusu."
   },
   "signedOut": {
-    "recipeLost": "Obimisamaki liboso ete mbongwana na yo na \"{title}\" ebombama, yango wana ebungaki."
+    "recipeLost": "Obimisamaki liboso ete mbongwana na yo na \"{title}\" ebombama, yango wana ebungaki.",
+    "recipeWaiting": "Session na yo esilaki liboso ete \"{title}\" ebombama. Kota lisusu awa mpo na kozongisa yango.",
+    "recipeRestored": "Mbongwana na yo oyo ebombamaki te na \"{title}\" ezongisami."
   },
   "footer": {
     "site": "Site",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Biloko na yo oyo ozali na yango na mabɔkɔ ekokaki kozwama te. Meka lisusu.",
-    "saveFailed": "Biloko na yo oyo ozali na yango na mabɔkɔ ekokaki kobombama te. Meka lisusu."
+    "saveFailed": "Biloko na yo oyo ozali na yango na mabɔkɔ ekokaki kobombama te. Meka lisusu.",
+    "onHand": "Na mabɔkɔ",
+    "manageOnHand": "Tya elembo na biloko na mabɔkɔ",
+    "savePool": "Bomba lokola biloko na ngai na mabɔkɔ",
+    "saved": "Ebombami na biloko na yo na mabɔkɔ."
   },
   "notice": {
     "label": "Etali libongoli oyo",
@@ -416,5 +423,8 @@
     "glassFormers": "Ba-vitrifiants - RO₂",
     "wildcards": "Ba-jokers (Wildcards)",
     "ratio": "Rapport silice/alumine : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Fungola mpe bongisa na etangeli"
   }
 }

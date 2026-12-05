@@ -40,7 +40,15 @@
     "umfGroups": "Chất trợ chảy làm men nóng chảy, alumina làm khối nóng chảy quánh lại, và silica tạo thành thủy tinh. So sánh ba nhóm đó giải thích vì sao một loại men bóng còn loại khác mờ, hoặc vì sao một loại chảy còn loại khác đứng yên, và cho thấy cách thay thế một nguyên liệu không còn được bán.",
     "readAdvice": "Đọc thêm lời khuyên về men",
     "closingHeading": "Sẵn sàng khi bạn sẵn sàng.",
-    "closingText": "Hãy dùng thử công cụ tính men ngay, rồi tạo tài khoản để giữ lại những gì bạn đã làm."
+    "closingText": "Hãy dùng thử công cụ tính men ngay, rồi tạo tài khoản để giữ lại những gì bạn đã làm.",
+    "presetLeach": "Men Leach 4321",
+    "presetLeachTitle": "Men ngọc Leach 4321",
+    "presetCone6": "Men trong côn 6",
+    "presetCone6Title": "Men trong côn 6",
+    "presetCone6Caption": "Một loại men gốm sành trong suốt ở côn 6 dùng chất trợ chảy bo, tính theo phần khối lượng.",
+    "partsOf": "Phần của {name}",
+    "pasteRecipe": "Dán công thức men",
+    "resetExample": "Đặt lại lượng"
   },
   "about": {
     "title": "Giới thiệu Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Hãy viết lời khuyên.",
     "fetchFailed": "Đã xảy ra lỗi khi lấy thông tin lời khuyên.",
     "saved": "Thành công. Đã thêm vào các bản ghi lời khuyên.",
-    "saveFailed": "Đã xảy ra lỗi khi gửi thông tin lời khuyên."
+    "saveFailed": "Đã xảy ra lỗi khi gửi thông tin lời khuyên.",
+    "filterLabel": "Lọc lời khuyên",
+    "defectsLink": "Bạn gặp rạn nứt men, cuốn men, lỗ chân kim hay bong tróc men? Xem <basics>khuyết tật men trong Tráng men từ những nguyên lý đầu tiên</basics> và <making>thử nghiệm trong Cách làm men gốm</making>."
   },
   "assistants": {
     "title": "Dùng Glazecalc từ trợ lý AI của bạn",

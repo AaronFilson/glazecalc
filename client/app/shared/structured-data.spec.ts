@@ -67,7 +67,12 @@ describe('structured data', () => {
     const root = homeData('d', 'en', 'https://glazecalcapp.com/') as { '@context': string; '@graph': object[] };
     expect(root['@context']).toBe('https://schema.org');
     expect(root['@graph']).toEqual([
-      { '@type': 'WebSite', name: 'Glazecalc', url: 'https://glazecalcapp.com/' },
+      {
+        '@type': 'WebSite',
+        '@id': 'https://glazecalcapp.com/#website',
+        name: 'Glazecalc',
+        url: 'https://glazecalcapp.com/'
+      },
       expect.objectContaining({ '@type': 'WebApplication', name: 'Glazecalc', url: 'https://glazecalcapp.com/' })
     ]);
     expect(root['@graph'][1]).not.toHaveProperty('@context');
@@ -94,7 +99,8 @@ describe('structured data', () => {
       author: AUTHOR,
       image: imageAddress('en'),
       inLanguage: 'en',
-      url: 'https://glazecalcapp.com/'
+      url: 'https://glazecalcapp.com/',
+      sameAs: 'https://github.com/AaronFilson/glazecalc'
     });
     expect(article('h', 'd', 'de', address)).not.toHaveProperty('dateModified');
     expect(article('h', 'd', 'de', address, '2026-10-01')).toMatchObject({

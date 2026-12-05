@@ -60,7 +60,8 @@
     "accountTitle": "Tili ja asetukset",
     "trash": "Roskakori",
     "signOut": "Kirjaudu ulos",
-    "createAccount": "Luo ilmainen tili"
+    "createAccount": "Luo ilmainen tili",
+    "tryCalculator": "Kokeile laskinta"
   },
   "trial": {
     "label": "Kokeilu",
@@ -73,7 +74,9 @@
     "discardFailed": "Kokeilun hylkääminen ei onnistunut. Yritä uudelleen."
   },
   "signedOut": {
-    "recipeLost": "Kirjautuminen päättyi ennen kuin reseptiin ”{title}” tehdyt muutokset ehdittiin tallentaa, joten ne menetettiin."
+    "recipeLost": "Kirjautuminen päättyi ennen kuin reseptiin ”{title}” tehdyt muutokset ehdittiin tallentaa, joten ne menetettiin.",
+    "recipeWaiting": "Istunto päättyi ennen kuin ”{title}” tallennettiin. Palauta se kirjautumalla tästä uudelleen sisään.",
+    "recipeRestored": "Reseptin ”{title}” tallentamattomat muutokset palautettiin."
   },
   "footer": {
     "site": "Sivusto",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Varaston raaka-aineita ei voitu hakea. Yritä uudelleen.",
-    "saveFailed": "Varaston raaka-aineita ei voitu tallentaa. Yritä uudelleen."
+    "saveFailed": "Varaston raaka-aineita ei voitu tallentaa. Yritä uudelleen.",
+    "onHand": "Varastossa",
+    "manageOnHand": "Merkitse varastossa olevat raaka-aineet",
+    "savePool": "Tallenna varastossa oleviksi raaka-aineikseni",
+    "saved": "Tallennettu varastossa oleviin raaka-aineisiin."
   },
   "notice": {
     "label": "Tietoja käännöksestä",
@@ -416,5 +423,8 @@
     "glassFormers": "Lasinmuodostajat – RO₂",
     "wildcards": "Muut oksidit",
     "ratio": "Piidioksidin ja alumiinioksidin suhde: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Avaa ja säädä laskimessa"
   }
 }

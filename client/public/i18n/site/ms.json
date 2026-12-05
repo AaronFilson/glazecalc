@@ -40,7 +40,15 @@
     "umfGroups": "Fluks membuatkan sepuh melebur, alumina memekatkan leburan, dan silika membentuk kaca. Membandingkan ketiga-tiga kumpulan ini menjelaskan sebab satu sepuh berkilat manakala yang lain kusam, atau sebab satu sepuh meleleh manakala yang lain kekal di tempatnya, dan menunjukkan cara menggantikan bahan yang tidak lagi dijual.",
     "readAdvice": "Baca lebih banyak nasihat sepuh",
     "closingHeading": "Sedia bila-bila masa anda bersedia.",
-    "closingText": "Cuba kalkulator sekarang, kemudian cipta akaun untuk menyimpan apa yang telah anda buat."
+    "closingText": "Cuba kalkulator sekarang, kemudian cipta akaun untuk menyimpan apa yang telah anda buat.",
+    "presetLeach": "Leach 4321",
+    "presetLeachTitle": "Seladon Leach 4321",
+    "presetCone6": "Jernih Kon 6",
+    "presetCone6Title": "Jernih Kon 6",
+    "presetCone6Caption": "Sepuh tembikar batu jernih kon 6 berfluks boron, dalam bahagian mengikut berat.",
+    "partsOf": "Bahagian bagi {name}",
+    "pasteRecipe": "Tampal resipi",
+    "resetExample": "Tetapkan semula jumlah"
   },
   "about": {
     "title": "Mengenai Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Tulis nasihat anda.",
     "fetchFailed": "Berlaku ralat semasa mendapatkan maklumat nasihat.",
     "saved": "Berjaya menambah ke dalam rekod nasihat.",
-    "saveFailed": "Berlaku ralat semasa menghantar maklumat nasihat."
+    "saveFailed": "Berlaku ralat semasa menghantar maklumat nasihat.",
+    "filterLabel": "Tapis nasihat",
+    "defectsLink": "Nampak retak halus, menguncup, lubang jarum atau mengelupas? Lihat <basics>kecacatan sepuh dalam Asas penyepuhan dari prinsip pertama</basics> dan <making>pengujian dalam Cara membuat sepuh</making>."
   },
   "assistants": {
     "title": "Gunakan Glazecalc daripada pembantu AI anda",

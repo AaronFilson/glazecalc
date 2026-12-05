@@ -34,7 +34,9 @@
     "makingGuide": "ग्लेझ कसा बनवायचा",
     "sourcesHeading": "स्रोत",
     "link": "उघडा",
-    "opened": "{date} रोजी वाचले"
+    "opened": "{date} रोजी वाचले",
+    "homeSafety": "तुमच्या कुटुंबाला विषबाधा होऊ देऊ नका",
+    "relatedHeading": "संबंधित प्रसिद्ध ग्लेझ"
   },
   "local": {
     "heading": "तुमच्या स्थानिक साहित्याने",

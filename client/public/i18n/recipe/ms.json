@@ -188,7 +188,8 @@
     "blendName": "Buat adunan daripada {title}",
     "share": "Kongsi",
     "shareName": "Kongsi {title}",
-    "showWorking": "Tunjukkan jalan kerja"
+    "showWorking": "Tunjukkan jalan kerja",
+    "quickStart": "Cuba satu contoh:"
   },
   "analysis": {
     "oldCopy": "{name} disimpan oleh versi Glazecalc yang lebih lama, tanpa LOI, jadi ia diketepikan. Tambahkannya semula ke dalam resipi untuk mengiranya.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Dimatikan secara lalai supaya tiket yang diserahkan kepada orang lain tidak menunjukkan harga. Menggunakan harga yang disimpan bersama akaun anda.",
     "cost": "Kos kelompok {cost}: {perUnit} setiap {unit, select, lb {paun} other {kilogram}} sepuh kering, termasuk pewarna dan bahan tambah.",
     "costPartial": "Bahan yang berharga berjumlah {cost}. Tiada harga bagi {list}.",
-    "worked": "Jalan kerja: bagaimana formula Seger diperoleh daripada jumlah, langkah demi langkah, sebagai lembaran kerja"
+    "worked": "Jalan kerja: bagaimana formula Seger diperoleh daripada jumlah, langkah demi langkah, sebagai lembaran kerja",
+    "showQr": "Cetak kod QR untuk membuka resipi ini",
+    "qrAlt": "Kod QR untuk membuka {title}",
+    "copyMarkdown": "Salin sebagai Markdown",
+    "markdownCopied": "Disalin sebagai Markdown."
   },
   "cost": {
     "heading": "Kos",
@@ -629,7 +634,8 @@
     "loi": "Susut nyalaan",
     "expansion": "Pengembangan terma, dikira",
     "expansionValue": "{value} ×10⁻⁶ setiap °C",
-    "expansionNote": "Pengembangan ini ialah anggaran untuk membandingkan sepuh, bukan nilai yang diukur: peratus berat setiap oksida selepas dibakar didarab dengan pekalinya menggunakan pekali Digitalfire (yang turut digunakan oleh Glazy, berdasarkan West dan Gerrow). Arah perubahannya antara satu sepuh dengan yang lain lebih pasti berbanding magnitud tepatnya."
+    "expansionNote": "Pengembangan ini ialah anggaran untuk membandingkan sepuh, bukan nilai yang diukur: peratus berat setiap oksida selepas dibakar didarab dengan pekalinya menggunakan pekali Digitalfire (yang turut digunakan oleh Glazy, berdasarkan West dan Gerrow). Arah perubahannya antara satu sepuh dengan yang lain lebih pasti berbanding magnitud tepatnya.",
+    "checksHeading": "Perkara untuk diperhatikan"
   },
   "limits": {
     "heading": "Had",
@@ -995,7 +1001,10 @@
     "failed": "Resipi tidak dapat dibuka buat masa ini. Sila cuba lagi.",
     "retry": "Cuba lagi",
     "about": "Glazecalc ialah kalkulator sepuh percuma untuk pembuat tembikar.",
-    "aboutLink": "Mengenai Glazecalc"
+    "aboutLink": "Mengenai Glazecalc",
+    "saveCopy": "Simpan salinan ke resipi saya",
+    "savedCopy": "Disimpan ke resipi anda.",
+    "batchPlaceholder": "cth. 1000"
   },
   "firing": {
     "heading": "Pembakaran",

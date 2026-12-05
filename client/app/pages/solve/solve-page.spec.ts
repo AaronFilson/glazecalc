@@ -490,5 +490,23 @@ describe('SolvePage', () => {
     await click('#solve-open');
     expect(navigated).toHaveBeenCalledWith('/recipe');
     expect(TestBed.inject(PendingRecipeService).take()?.firing).toBe('low');
+
+    // Save current material pool directly as materials on hand (loading shelf first if null and keeping hidden keys).
+    const { ShelfService } = await import('../../core/shelf.service');
+    const { AuthService } = await import('../../core/auth.service');
+    TestBed.inject(AuthService).sessionVersion.update((v) => v + 1);
+    TestBed.inject(ShelfService).keys.set(null);
+    const saveClick = press(fixture, root, 'Save as my materials on hand');
+    await new Promise((r) => setTimeout(r, 0));
+    httpMock()
+      .expectOne(API + '/shelf')
+      .flush({ shelf: ['hidden-custom-key'] });
+    await new Promise((r) => setTimeout(r, 0));
+    const putReq = httpMock().expectOne({ method: 'PUT', url: API + '/shelf' });
+    expect(putReq.request.body.shelf).toContain('hidden-custom-key');
+    putReq.flush({ shelf: putReq.request.body.shelf });
+    await saveClick;
+    await settle(fixture);
+    expect(text(fixture)).toContain('Saved to your materials on hand.');
   });
 });

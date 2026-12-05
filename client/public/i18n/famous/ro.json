@@ -34,7 +34,9 @@
     "makingGuide": "Cum se prepară o glazură",
     "sourcesHeading": "Surse",
     "link": "Deschideți",
-    "opened": "citită la {date}"
+    "opened": "citită la {date}",
+    "homeSafety": "Nu vă otrăviți familia",
+    "relatedHeading": "Glazuri celebre înrudite"
   },
   "local": {
     "heading": "Cu materiile prime locale",

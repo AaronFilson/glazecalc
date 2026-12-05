@@ -6,7 +6,9 @@
     "lead": "{count} bahan dalam pustaka standard Glazecalc, daripada feldspar dan tanah liat hingga frit dan sumber boron, setiap satunya dengan analisis oksida dan bahayanya.",
     "intro": "Setiap resipi dalam Glazecalc boleh menggunakan bahan-bahan ini. Setiap halaman memberikan analisis oksida dan sumbangan formula Seger yang digunakan oleh Glazecalc, bahaya seperti yang direkodkan dalam pustaka, dan sumber bagi angka-angka tersebut.",
     "careAbout": "Sebelum anda mengendalikan sebarang bahan sepuh, baca <mixing>Bancuhan selamat dan pengudaraan</mixing> dan <home>Jangan meracuni keluarga anda</home>.",
-    "own": "Bahan anda sendiri yang disimpan dalam akaun anda berada di <own>halaman Bahan</own>. <cones>Carta kon</cones> menyenaraikan suhu kon."
+    "own": "Bahan anda sendiri yang disimpan dalam akaun anda berada di <own>halaman Bahan</own>. <cones>Carta kon</cones> menyenaraikan suhu kon.",
+    "filterLabel": "Tapis bahan",
+    "filterPlaceholder": "Nama, sinonim atau formula"
   },
   "material": {
     "lead": "Bahan standard dalam pustaka Glazecalc: analisis oksida, sumbangan formula Seger dan bahayanya.",
@@ -47,7 +49,8 @@
     "useHeading": "Gunakannya dalam resipi",
     "use": "Tambah {name} ke dalam resipi dalam kalkulator Glazecalc untuk melihat kesannya pada formula Seger sepuh.",
     "useLink": "Buka kalkulator resipi",
-    "allLink": "Semua bahan standard"
+    "allLink": "Semua bahan standard",
+    "usedInFamous": "Digunakan dalam sepuh terkenal"
   },
   "cones": {
     "crumb": "Carta kon",

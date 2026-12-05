@@ -142,13 +142,18 @@ describe('the outbox: changes made while offline', () => {
       op: 'put',
       id: 'preferences'
     });
+    expect(outboxCallOf('PUT', '/shelf', collections)).toEqual({
+      area: 'shelf',
+      op: 'put',
+      id: 'shelf'
+    });
     expect(outboxCallOf('PATCH', '/prices', collections)).toEqual({ area: 'prices', op: 'patch', id: 'prices' });
     for (const [method, path] of [
       ['POST', '/recipe/undo/r1'],
       ['POST', '/trash/restore/t1'],
       ['POST', '/tokens'],
       ['POST', '/import'],
-      ['PUT', '/shelf'],
+      ['POST', '/shelf/add'],
       ['POST', '/advice/create'],
       ['PUT', '/recipe/change/r1/extra']
     ])

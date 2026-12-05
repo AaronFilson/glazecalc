@@ -60,7 +60,8 @@
     "accountTitle": "Akaunti yako nezvigadziriso",
     "trash": "Trash",
     "signOut": "Buda",
-    "createAccount": "Gadzira akaunti yemahara"
+    "createAccount": "Gadzira akaunti yemahara",
+    "tryCalculator": "Edza kalkuleta"
   },
   "trial": {
     "label": "Kuedza kwako",
@@ -73,7 +74,9 @@
     "discardFailed": "Hazvina kubudirira kubvisa kuedza. Ndapota edzai zvakare."
   },
   "signedOut": {
-    "recipeLost": "Wakabuda usati wachengeta shanduko dzako kune \"{title}\", saka dzakarasika."
+    "recipeLost": "Wakabuda usati wachengeta shanduko dzako kune \"{title}\", saka dzakarasika.",
+    "recipeWaiting": "Sesheni yako yakapera \"{title}\" isati yachengetwa. Pinda zvakare pano kuti uidzosere.",
+    "recipeRestored": "Shanduko dzako dzisina kuchengetwa pa\"{title}\" dzadzoserwa."
   },
   "footer": {
     "site": "Saiti",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Zvinhu zvawanacho hazvina kuwanikwa. Ndapota edzai zvakare.",
-    "saveFailed": "Zvinhu zvawanacho hazvina kuchengetwa. Ndapota edzai zvakare."
+    "saveFailed": "Zvinhu zvawanacho hazvina kuchengetwa. Ndapota edzai zvakare.",
+    "onHand": "Zviripo",
+    "manageOnHand": "Tara zvinhu zvauri nazvo",
+    "savePool": "Chengeta sezvinhu zvandinazvo",
+    "saved": "Yachengetwa pazvinhu zvauri nazvo."
   },
   "notice": {
     "label": "Nezve shandurudzo ino",
@@ -416,5 +423,8 @@
     "glassFormers": "Glass Formers - RO₂",
     "wildcards": "Wildcards",
     "ratio": "Silica to alumina ratio : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Vhura uye gadzirisa mukalkuleta"
   }
 }

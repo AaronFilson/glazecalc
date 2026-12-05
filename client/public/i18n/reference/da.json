@@ -6,7 +6,9 @@
     "lead": "De {count} råvarer i Glazecalcs standardbibliotek, fra feldspater og ler til fritter og borkilder, hver med sin oxidanalyse og sine farer.",
     "intro": "Alle opskrifter i Glazecalc kan bruge disse råvarer. Hver side angiver den oxidanalyse og det bidrag til Seger-formlen, som Glazecalc regner med, farerne som biblioteket registrerer dem, og hvor tallene stammer fra.",
     "careAbout": "Læs <mixing>Sikker blanding og ventilation</mixing> og <home>Forgift ikke familien</home>, før glasurråvarer håndteres.",
-    "own": "Egne råvarer, gemt i kontoen, findes på siden <own>Råvarer</own>. <cones>Kegleskemaet</cones> viser keglernes temperaturer."
+    "own": "Egne råvarer, gemt i kontoen, findes på siden <own>Råvarer</own>. <cones>Kegleskemaet</cones> viser keglernes temperaturer.",
+    "filterLabel": "Filtrér råvarer",
+    "filterPlaceholder": "Navn, synonym eller formel"
   },
   "material": {
     "lead": "En standardråvare i Glazecalcs bibliotek: oxidanalyse, bidrag til Seger-formlen og farer.",
@@ -47,7 +49,8 @@
     "useHeading": "Brug den i en opskrift",
     "use": "Føj {name} til en opskrift i Glazecalcs beregner for at se, hvad den gør ved glasurens Seger-formel.",
     "useLink": "Åbn opskriftsberegneren",
-    "allLink": "Alle standardråvarer"
+    "allLink": "Alle standardråvarer",
+    "usedInFamous": "Brugt i berømte glasurer"
   },
   "cones": {
     "crumb": "Kegleskema",

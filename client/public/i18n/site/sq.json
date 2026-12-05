@@ -40,7 +40,15 @@
     "umfGroups": "Shkrirësit e bëjnë glazurën të shkrihet, oksidi i aluminit e trash shkrirjen dhe silica formon qelqin. Krahasimi i këtyre tri grupeve shpjegon pse një glazurë është me shkëlqim dhe një tjetër mat, ose pse njëra rrjedh ndërsa tjetra qëndron në vend, dhe tregon si të zëvendësoni një material që nuk shitet më.",
     "readAdvice": "Lexoni më shumë këshilla për glazurat",
     "closingHeading": "Gati kur të jeni ju.",
-    "closingText": "Provojeni llogaritësin tani, pastaj krijoni një llogari për të ruajtur atë që krijuat."
+    "closingText": "Provojeni llogaritësin tani, pastaj krijoni një llogari për të ruajtur atë që krijuat.",
+    "presetLeach": "Leach 4321 seladon",
+    "presetLeachTitle": "Seladon Leach 4321",
+    "presetCone6": "E tejdukshme koni 6",
+    "presetCone6Title": "Glazurë e tejdukshme koni 6",
+    "presetCone6Caption": "Glazurë e tejdukshme gresi për konin 6 me shkrirës bori, në pjesë sipas peshës.",
+    "partsOf": "Pjesë të materialit {name}",
+    "pasteRecipe": "Ngjisni një recetë",
+    "resetExample": "Rivendosni sasitë"
   },
   "about": {
     "title": "Rreth Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Shkruani këshillën.",
     "fetchFailed": "Ndodhi një gabim gjatë marrjes së këshillave.",
     "saved": "Sukses në shtimin te regjistrimet e këshillave.",
-    "saveFailed": "Ndodhi një gabim gjatë dërgimit të këshillës."
+    "saveFailed": "Ndodhi një gabim gjatë dërgimit të këshillës.",
+    "filterLabel": "Filtroni këshillat",
+    "defectsLink": "Shihni krisje, tërheqje në njolla, vrima gjilpëre apo copëzim nga shtypja? Shihni <basics>defektet e glazurës te Glazurimi nga parimet bazë</basics> dhe <making>testimin te Si të përgatisni një glazurë</making>."
   },
   "assistants": {
     "title": "Përdorni Glazecalc nga asistenti juaj i IA-së",

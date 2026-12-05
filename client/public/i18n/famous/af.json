@@ -34,7 +34,9 @@
     "makingGuide": "Hoe om 'n glasuur te maak",
     "sourcesHeading": "Bronne",
     "link": "Maak oop",
-    "opened": "gelees {date}"
+    "opened": "gelees {date}",
+    "homeSafety": "Moenie jou gesin vergiftig nie",
+    "relatedHeading": "Verwante bekende glasure"
   },
   "local": {
     "heading": "Met jou plaaslike grondstowwe",

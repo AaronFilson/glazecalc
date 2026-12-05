@@ -188,7 +188,8 @@
     "blendName": "Kora blend uhereye kuri {title}",
     "share": "Share",
     "shareName": "Share {title}",
-    "showWorking": "Erekana uko byabaruwe"
+    "showWorking": "Erekana uko byabaruwe",
+    "quickStart": "Gerageza urugero:"
   },
   "analysis": {
     "oldCopy": "Ikintu {name} cyabitswe na verisiyo ishaje ya Glazecalc, nta LOI yacyo, ni yo mpamvu cyasigaye hanze. Ongera ukongeze muri resiperi kugira ngo cyibarwe.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Ntiribonerwa ku bushake, kugira ngo ikarita ihabwe umuntu idafite ibiciro. Ikoresha ibiciro bibitswe hamwe na konti yawe.",
     "cost": "Igiciro cya batch {cost}: {perUnit} kuri {unit, select, lb {pound} other {kilogram}} ya dry glaze, colorants and additives zirimo.",
     "costPartial": "Materials zifite igiciro zitwara {cost}. Nta giciro kuri {list}.",
-    "worked": "Uko bikorwa: uko unity formula iva ku mubare wa amounts, intambwe ku yindi, nk’urupapuro rwo kubarirwaho"
+    "worked": "Uko bikorwa: uko unity formula iva ku mubare wa amounts, intambwe ku yindi, nk’urupapuro rwo kubarirwaho",
+    "showQr": "Capa QR code yo gufungura iyi resiperi",
+    "qrAlt": "QR code yo gufungura {title}",
+    "copyMarkdown": "Kopera nka Markdown",
+    "markdownCopied": "Yakoperwe nka Markdown."
   },
   "cost": {
     "heading": "Igiciro",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Thermal expansion, yabazwe",
     "expansionValue": "{value} ×10⁻⁶ kuri °C",
-    "expansionNote": "Expansion ni igereranya ryo kugereranya amakoti, ntabwo ari agaciro gapimwe: weight percent ya buri fired oxide inshuro coefficient yayo, hakoreshejwe coefficients za Digitalfire (na Glazy zikoresha, nyuma ya West na Gerrow). Uko ihinduka uvuye ku ikoti rimwe ujya ku rindi ryizewe kurusha uko ingana."
+    "expansionNote": "Expansion ni igereranya ryo kugereranya amakoti, ntabwo ari agaciro gapimwe: weight percent ya buri fired oxide inshuro coefficient yayo, hakoreshejwe coefficients za Digitalfire (na Glazy zikoresha, nyuma ya West na Gerrow). Uko ihinduka uvuye ku ikoti rimwe ujya ku rindi ryizewe kurusha uko ingana.",
+    "checksHeading": "Ibyo kwitondera"
   },
   "limits": {
     "heading": "Imipaka",
@@ -995,7 +1001,10 @@
     "failed": "Resiperi ntiyashoboye gufungurwa ubu. Ongera ugerageze.",
     "retry": "Ongera ugerageze",
     "about": "Glazecalc ni calculator y’ikoti y’ubuntu ku banyabukorikori.",
-    "aboutLink": "Ibyerekeye Glazecalc"
+    "aboutLink": "Ibyerekeye Glazecalc",
+    "saveCopy": "Bika kopi muri resiperi zanjye",
+    "savedCopy": "Byabitswe muri resiperi zawe.",
+    "batchPlaceholder": "urugero 1000"
   },
   "firing": {
     "heading": "Firing",

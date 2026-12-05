@@ -40,7 +40,15 @@
     "umfGroups": "Los fundentes hacen que el esmalte se funda, la alúmina espesa la masa fundida y la sílice forma el vidrio. Comparar esos tres grupos explica por qué un esmalte es brillante y otro mate, o por qué uno escurre mientras otro se queda en su lugar, y muestra cómo reemplazar un material que ya no se vende.",
     "readAdvice": "Leer más consejos sobre esmaltes",
     "closingHeading": "Listo cuando tú lo estés.",
-    "closingText": "Prueba la calculadora ahora y luego crea una cuenta para conservar lo que hiciste."
+    "closingText": "Prueba la calculadora ahora y luego crea una cuenta para conservar lo que hiciste.",
+    "presetLeach": "Celadón Leach 4321",
+    "presetLeachTitle": "Celadón Leach 4321",
+    "presetCone6": "Transparente cono 6",
+    "presetCone6Title": "Transparente de cono 6",
+    "presetCone6Caption": "Un esmalte transparente de gres para cono 6 con boro como fundente, en partes por peso.",
+    "partsOf": "Partes de {name}",
+    "pasteRecipe": "Pegar una receta",
+    "resetExample": "Restablecer cantidades"
   },
   "about": {
     "title": "Acerca de Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Escribe el consejo.",
     "fetchFailed": "Hubo un error al obtener la información de los consejos.",
     "saved": "El consejo se agregó correctamente a los registros.",
-    "saveFailed": "Hubo un error al enviar la información del consejo."
+    "saveFailed": "Hubo un error al enviar la información del consejo.",
+    "filterLabel": "Filtrar consejos",
+    "defectsLink": "¿Ves cuarteado, recogido, pinchados o desconchado? Consulta <basics>los defectos del esmalte en Los fundamentos del esmaltado</basics> y <making>las pruebas en Cómo preparar un esmalte</making>."
   },
   "assistants": {
     "title": "Usa Glazecalc desde tu asistente de IA",

@@ -40,7 +40,15 @@
     "umfGroups": "Flux itũmaga glaze ĩnũhe, alumina ĩrũgamagia glaze ĩnũhĩte, nayo silica ĩkũmbaga gĩcicio. Kũringithania ikundi icio ithatũ nĩgũtaaragĩria kĩrĩa gĩtũmaga glaze ĩmwe ĩkũmũke na ĩngĩ ĩtuĩke matte, kana kĩrĩa gĩtũmaga ĩmwe ĩtherere rĩrĩa ĩrĩa ĩngĩ ĩikaraga handũ hayo, na nĩkuonanagia ũrĩa ũngĩcokereria kĩndũ kĩrĩa gĩtakĩendagio rĩngĩ.",
     "readAdvice": "Thoma ũtaaro makĩria wa glaze",
     "closingHeading": "Nĩĩhaarĩirie rĩrĩa ũrĩ tayari.",
-    "closingText": "Geria kĩbatarĩkia rĩu, ũcoke ũfungũre akaunti nĩguo wĩge kĩrĩa wathondeka."
+    "closingText": "Geria kĩbatarĩkia rĩu, ũcoke ũfungũre akaunti nĩguo wĩge kĩrĩa wathondeka.",
+    "presetLeach": "Glaze ya Leach 4321",
+    "presetLeachTitle": "Celadon ya Leach 4321",
+    "presetCone6": "Cone 6 therũ",
+    "presetCone6Title": "Cone 6 therũ",
+    "presetCone6Caption": "Glaze therũ ya stoneware ya cone 6 ĩrĩ na flux ya boron, na icunjĩ kũringana na ũritũ.",
+    "partsOf": "Icunjĩ cia {name}",
+    "pasteRecipe": "Bandĩka recipe",
+    "resetExample": "Cokia ithimi"
   },
   "about": {
     "title": "Ũhoro wa Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Andĩka ũtaaro.",
     "fetchFailed": "Kwagĩire na ihĩtia rĩa kũgĩa ũhoro wa ũtaaro.",
     "saved": "Nĩkũhooteka kuongerera rekodi-inĩ cia ũtaaro.",
-    "saveFailed": "Kwagĩire na ihĩtia rĩa gũtũma ũhoro wa ũtaaro."
+    "saveFailed": "Kwagĩire na ihĩtia rĩa gũtũma ũhoro wa ũtaaro.",
+    "filterLabel": "Thũũra ũtaaro",
+    "defectsLink": "Nĩũrona mĩatũka mĩnini (crazing), kũcokanĩrĩra (crawling), marima manini (pinholing) kana gũtemũka mĩthia-inĩ (shivering)? Rora <basics>mathĩna ma glaze thĩinĩ wa Mĩthingi ya glaze</basics> na <making>kũgeria thĩinĩ wa Ũrĩa glaze ĩthondekagwo</making>."
   },
   "assistants": {
     "title": "Hũthĩra Glazecalc kuuma kũrĩ mũteithia waku wa AI",

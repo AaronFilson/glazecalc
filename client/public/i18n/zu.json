@@ -60,7 +60,8 @@
     "accountTitle": "I-akhawunti yakho nezilungiselelo",
     "trash": "Udoti",
     "signOut": "Phuma",
-    "createAccount": "Vula i-akhawunti yamahhala"
+    "createAccount": "Vula i-akhawunti yamahhala",
+    "tryCalculator": "Zama isibali"
   },
   "trial": {
     "label": "Ukuzama kwakho",
@@ -73,7 +74,9 @@
     "discardFailed": "Ukuzama akukwazanga ukulahlwa. Sicela uzame futhi."
   },
   "signedOut": {
-    "recipeLost": "Ukhishwe ngaphambi kokuba izinguquko zakho ku-\"{title}\" zilondolozwe, ngakho zilahlekile."
+    "recipeLost": "Ukhishwe ngaphambi kokuba izinguquko zakho ku-\"{title}\" zilondolozwe, ngakho zilahlekile.",
+    "recipeWaiting": "Isikhathi sakho siphelile ngaphambi kokuba i-\"{title}\" ilondolozwe. Ngena futhi lapha ukuze uyibuyisele.",
+    "recipeRestored": "Izinguquko zakho ezingalondoloziwe ku-\"{title}\" zibuyiselwe."
   },
   "footer": {
     "site": "Isayithi",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Okokwakha onakho akukwazanga ukulandwa. Sicela uzame futhi.",
-    "saveFailed": "Okokwakha onakho akukwazanga ukulondolozwa. Sicela uzame futhi."
+    "saveFailed": "Okokwakha onakho akukwazanga ukulondolozwa. Sicela uzame futhi.",
+    "onHand": "Kukhona",
+    "manageOnHand": "Maka okokwakha okukhona",
+    "savePool": "Londoloza njengokokwakha enginakho",
+    "saved": "Kulondolozwe kokokwakha onakho."
   },
   "notice": {
     "label": "Mayelana nalokhu kuhumusha",
@@ -416,5 +423,8 @@
     "glassFormers": "Okwakha ingilazi - RO₂",
     "wildcards": "Okunye",
     "ratio": "Isilinganiso se-Silica ne-Alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Vula futhi ulungise kusibali"
   }
 }

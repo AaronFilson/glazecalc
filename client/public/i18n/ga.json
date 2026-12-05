@@ -60,7 +60,8 @@
     "accountTitle": "Do chuntas agus do shocruithe",
     "trash": "Bruscar",
     "signOut": "Sínigh amach",
-    "createAccount": "Cruthaigh cuntas saor in aisce"
+    "createAccount": "Cruthaigh cuntas saor in aisce",
+    "tryCalculator": "Bain triail as an áireamhán"
   },
   "trial": {
     "label": "Do thriail",
@@ -73,7 +74,9 @@
     "discardFailed": "Níorbh fhéidir an triail a scriosadh. Bain triail eile as."
   },
   "signedOut": {
-    "recipeLost": "Síníodh amach thú sular sábháladh d’athruithe ar “{title}”, agus mar sin cailleadh iad."
+    "recipeLost": "Síníodh amach thú sular sábháladh d’athruithe ar “{title}”, agus mar sin cailleadh iad.",
+    "recipeWaiting": "Tháinig deireadh le do sheisiún sular sábháladh “{title}”. Sínigh isteach arís anseo chun é a athbhunú.",
+    "recipeRestored": "Athbhunaíodh d’athruithe gan sábháil ar “{title}”."
   },
   "footer": {
     "site": "Suíomh",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Níorbh fhéidir do stoc a fháil. Bain triail eile as.",
-    "saveFailed": "Níorbh fhéidir do stoc a shábháil. Bain triail eile as."
+    "saveFailed": "Níorbh fhéidir do stoc a shábháil. Bain triail eile as.",
+    "onHand": "I stoc",
+    "manageOnHand": "Marcáil na hábhair atá i stoc",
+    "savePool": "Sábháil mar na hábhair atá agam i stoc",
+    "saved": "Sábháilte i do stoc."
   },
   "notice": {
     "label": "Maidir leis an aistriúchán seo",
@@ -416,5 +423,8 @@
     "glassFormers": "Foirmeoirí gloine – RO₂",
     "wildcards": "Ocsaídí eile",
     "ratio": "Cóimheas silice le halúmana: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Oscail agus coigeartaigh san áireamhán"
   }
 }

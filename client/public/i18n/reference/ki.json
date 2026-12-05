@@ -6,7 +6,9 @@
     "lead": "Indo {count} thĩinĩ wa kĩgĩna kĩa gĩthimi kĩa Glazecalc, kuuma feldspar na marĩũmba nginya frit na ihumo cia boron, o kĩndũ kĩrĩ na ũthuthuria wakĩo wa oxide na mogwati makĩo.",
     "intro": "O recipe thĩinĩ wa Glazecalc no ĩhũthĩre indo ici. O karatacĩ gaheanaga ũthuthuria wa oxide na ũrĩa kĩreheaga fomula-inĩ ya ũmwe kuuma harĩa Glazecalc ĩrutaga wĩra, mogwati ta ũrĩa kĩgĩna kĩandĩkĩte, na kũrĩa namba ciumĩte.",
     "careAbout": "Mbere ya kũnyita kĩndũ o gĩothe kĩa glaze, thoma <mixing>Kũtukanĩria na ũgitĩri na rĩera rĩega</mixing> na <home>Ndũkahe famĩrĩ yaku thumu</home>.",
-    "own": "Indo ciaku mwene, iria ciigĩtwo akaunti-inĩ yaku, irĩ thĩinĩ wa <own>Karatacĩ ka Indo</own>. <cones>Karatacĩ ka cone</cones> nĩgandĩkaga ũrugarĩ wa cone."
+    "own": "Indo ciaku mwene, iria ciigĩtwo akaunti-inĩ yaku, irĩ thĩinĩ wa <own>Karatacĩ ka Indo</own>. <cones>Karatacĩ ka cone</cones> nĩgandĩkaga ũrugarĩ wa cone.",
+    "filterLabel": "Thũũra indo cia mũthingi",
+    "filterPlaceholder": "Rĩĩtwa, rĩĩtwa rĩngĩ kana fomula"
   },
   "material": {
     "lead": "Kĩndũ kĩa gĩthimi thĩinĩ wa kĩgĩna kĩa Glazecalc: ũthuthuria wakĩo wa oxide, ũrĩa kĩreheaga fomula-inĩ ya ũmwe na mogwati.",
@@ -47,7 +49,8 @@
     "useHeading": "Kĩhũthĩre recipe-inĩ",
     "use": "Ongerera {name} recipe-inĩ thĩinĩ wa kĩbatarĩkia kĩa Glazecalc nĩguo wone kĩrĩa gĩkaga fomula-inĩ ya ũmwe ya glaze.",
     "useLink": "Hingũra kĩbatarĩkia kĩa recipe",
-    "allLink": "Indo ciothe cia gĩthimi"
+    "allLink": "Indo ciothe cia gĩthimi",
+    "usedInFamous": "Ĩhũthagĩrwo thĩinĩ wa glaze iria ciũĩkaine"
   },
   "cones": {
     "crumb": "Karatacĩ ka cone",

@@ -218,6 +218,18 @@ describe('guides', () => {
     const links = [...(fixture.nativeElement as HTMLElement).querySelectorAll<HTMLAnchorElement>('#see-also ~ ul a')];
     expect(links.map((a) => a.getAttribute('href'))).toEqual(['/cones']);
     expect(links[0]!.textContent).toBe('Cone chart');
+
+    // Glazing basics also renders the inline commonMaterials links inside #see-also.
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({ providers: testProviders() });
+    TestBed.overrideProvider(ActivatedRoute, {
+      useValue: { snapshot: { data: { text: { text: firing, language: null }, related: ['materials', 'cones'] } } }
+    });
+    history.replaceState(null, '', '/guides/glazing-basics');
+    const basicsFixture = TestBed.createComponent(GuidePage);
+    await basicsFixture.whenStable();
+    expect((basicsFixture.nativeElement as HTMLElement).textContent).toContain('Silica');
+    expect((basicsFixture.nativeElement as HTMLElement).textContent).toContain('Ferro Frit 3134');
   });
 
   it("shows the companion to John Britt's course: credited, linked to his videos, never embedding them", async () => {

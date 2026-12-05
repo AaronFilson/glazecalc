@@ -60,7 +60,8 @@
     "accountTitle": "Àkáǹtì àti ètò yín",
     "trash": "Ibi ìdọ̀tí",
     "signOut": "Jáde",
-    "createAccount": "Ṣẹ̀dá àkáǹtì ọ̀fẹ́"
+    "createAccount": "Ṣẹ̀dá àkáǹtì ọ̀fẹ́",
+    "tryCalculator": "Dán ẹ̀rọ ìṣirò wò"
   },
   "trial": {
     "label": "Ìdánwò yín",
@@ -73,7 +74,9 @@
     "discardFailed": "A kò lè pa ìdánwò náà rẹ́. Ẹ jọ̀wọ́, ẹ gbìyànjú lẹ́ẹ̀kan sí i."
   },
   "signedOut": {
-    "recipeLost": "A mú yín jáde kí a tó fi àwọn àyípadà yín sí \"{title}\" pamọ́, nítorí náà wọ́n sọnù."
+    "recipeLost": "A mú yín jáde kí a tó fi àwọn àyípadà yín sí \"{title}\" pamọ́, nítorí náà wọ́n sọnù.",
+    "recipeWaiting": "Session yín parí kí a tó fi \"{title}\" pamọ́. Ẹ tún wọlé níbí láti dá a padà.",
+    "recipeRestored": "A ti dá àwọn àyípadà yín tí kò tíì pamọ́ sí \"{title}\" padà."
   },
   "footer": {
     "site": "Ojú òpó",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "A kò lè mú àwọn ohun èlò tí ẹ ní lọ́wọ́ wá. Ẹ jọ̀wọ́, ẹ gbìyànjú lẹ́ẹ̀kan sí i.",
-    "saveFailed": "A kò lè fi àwọn ohun èlò tí ẹ ní lọ́wọ́ pamọ́. Ẹ jọ̀wọ́, ẹ gbìyànjú lẹ́ẹ̀kan sí i."
+    "saveFailed": "A kò lè fi àwọn ohun èlò tí ẹ ní lọ́wọ́ pamọ́. Ẹ jọ̀wọ́, ẹ gbìyànjú lẹ́ẹ̀kan sí i.",
+    "onHand": "Ó wà lọ́wọ́",
+    "manageOnHand": "Sàmì sí àwọn ohun èlò tí ó wà lọ́wọ́",
+    "savePool": "Fi pamọ́ bí àwọn ohun èlò tí mo ní lọ́wọ́",
+    "saved": "A ti fi pamọ́ sí àwọn ohun èlò tí ẹ ní lọ́wọ́."
   },
   "notice": {
     "label": "Nípa ìtúmọ̀ yìí",
@@ -416,5 +423,8 @@
     "glassFormers": "Ohun tí ń ṣe dígí - RO₂",
     "wildcards": "Àwọn mìíràn",
     "ratio": "Ìwọ̀n silica sí alumina : {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Ṣí i kí o sì ṣàtúnṣe nínú ẹ̀rọ ìṣirò"
   }
 }

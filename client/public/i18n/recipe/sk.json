@@ -188,7 +188,8 @@
     "blendName": "Vytvoriť zmes z: {title}",
     "share": "Zdieľať",
     "shareName": "Zdieľať: {title}",
-    "showWorking": "Zobraziť postup výpočtu"
+    "showWorking": "Zobraziť postup výpočtu",
+    "quickStart": "Vyskúšajte príklad:"
   },
   "analysis": {
     "oldCopy": "Položku {name} uložila staršia verzia aplikácie Glazecalc bez straty žíhaním (SŽ), preto sa vynecháva. Ak ju chcete započítať, pridajte ju do receptu znova.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Predvolene vypnuté, aby zoznam odovzdaný niekomu inému neukazoval ceny. Používa ceny uložené vo vašom účte.",
     "cost": "Cena dávky {cost}: {perUnit} za {unit, select, lb {libru} other {kilogram}} suchej glazúry, vrátane farbív a prísad.",
     "costPartial": "Suroviny s cenou stoja {cost}. Chýba cena: {list}.",
-    "worked": "Postup výpočtu: ako Segerov vzorec vychádza z množstiev, krok za krokom, ako pracovný list"
+    "worked": "Postup výpočtu: ako Segerov vzorec vychádza z množstiev, krok za krokom, ako pracovný list",
+    "showQr": "Vytlačiť QR kód na otvorenie tohto receptu",
+    "qrAlt": "QR kód na otvorenie receptu „{title}“",
+    "copyMarkdown": "Kopírovať ako Markdown",
+    "markdownCopied": "Skopírované ako Markdown."
   },
   "cost": {
     "heading": "Cena",
@@ -629,7 +634,8 @@
     "loi": "Strata žíhaním",
     "expansion": "Tepelná rozťažnosť, vypočítaná",
     "expansionValue": "{value} ×10⁻⁶ na °C",
-    "expansionNote": "Rozťažnosť je odhad na porovnávanie glazúr, nie nameraná hodnota: hmotnostné percento každého vypáleného oxidu krát jeho koeficient, podľa koeficientov Digitalfire (ktoré používa aj Glazy, podľa Westa a Gerrowa). Spoľahlivejšie než to, o koľko sa mení, je to, ktorým smerom sa mení od jednej glazúry k druhej."
+    "expansionNote": "Rozťažnosť je odhad na porovnávanie glazúr, nie nameraná hodnota: hmotnostné percento každého vypáleného oxidu krát jeho koeficient, podľa koeficientov Digitalfire (ktoré používa aj Glazy, podľa Westa a Gerrowa). Spoľahlivejšie než to, o koľko sa mení, je to, ktorým smerom sa mení od jednej glazúry k druhej.",
+    "checksHeading": "Na čo si dať pozor"
   },
   "limits": {
     "heading": "Limity",
@@ -995,7 +1001,10 @@
     "failed": "Recept sa teraz nepodarilo otvoriť. Skúste to, prosím, znova.",
     "retry": "Skúsiť znova",
     "about": "Glazecalc je bezplatná kalkulačka glazúr pre keramikárov.",
-    "aboutLink": "O Glazecalc"
+    "aboutLink": "O Glazecalc",
+    "saveCopy": "Uložiť kópiu do mojich receptov",
+    "savedCopy": "Uložené do vašich receptov.",
+    "batchPlaceholder": "napr. 1000"
   },
   "firing": {
     "heading": "Výpal",

@@ -40,7 +40,15 @@
     "umfGroups": "Flusmidlerne får glasuren til at smelte, aluminiumoxid gør smelten mere sej, og silica danner glasset. Når de tre grupper sammenlignes, kan man se, hvorfor én glasur er blank og en anden mat, eller hvorfor én løber, mens en anden bliver siddende, og det viser, hvordan en råvare, der ikke længere sælges, kan erstattes.",
     "readAdvice": "Læs flere glasurråd",
     "closingHeading": "Klar, når du er.",
-    "closingText": "Prøv beregneren nu, og opret så en konto for at beholde arbejdet."
+    "closingText": "Prøv beregneren nu, og opret så en konto for at beholde arbejdet.",
+    "presetLeach": "Leach 4321 (seladon)",
+    "presetLeachTitle": "Leach 4321-seladon",
+    "presetCone6": "Kegle 6 transparent",
+    "presetCone6Title": "Kegle 6 transparent",
+    "presetCone6Caption": "En borflusset transparent stentøjsglasur til kegle 6, i vægtdele.",
+    "partsOf": "Dele af {name}",
+    "pasteRecipe": "Indsæt en opskrift",
+    "resetExample": "Nulstil mængder"
   },
   "about": {
     "title": "Om Glazecalc",
@@ -294,7 +302,9 @@
     "contentMissing": "Skriv rådet.",
     "fetchFailed": "Der opstod en fejl under hentning af rådene.",
     "saved": "Rådet er tilføjet.",
-    "saveFailed": "Der opstod en fejl under indsendelse af rådet."
+    "saveFailed": "Der opstod en fejl under indsendelse af rådet.",
+    "filterLabel": "Filtrér råd",
+    "defectsLink": "Ser du krakelering, kravling, nålestik eller afskalning? Se <basics>glasurfejl i Glasering fra grunden</basics> og <making>prøver i Sådan laver man en glasur</making>."
   },
   "assistants": {
     "title": "Brug Glazecalc fra en AI-assistent",

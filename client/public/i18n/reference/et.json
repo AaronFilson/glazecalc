@@ -6,7 +6,9 @@
     "lead": "Glazecalci standardteegi toorained (kokku {count}), põldpaodest ja savidest fritideni ja boori allikateni, igaühel oma oksiidanalüüs ja ohud.",
     "intro": "Iga Glazecalci retsept võib neid tooraineid kasutada. Igal lehel on oksiidanalüüs ja panus Segeri valemisse, millest Glazecalc lähtub, ohud sellisena, nagu teek need kirja paneb, ja see, kust arvud pärinevad.",
     "careAbout": "Enne kui käsitsete mis tahes glasuuritoorainet, lugege läbi <mixing>Ohutu segamine ja ventilatsioon</mixing> ja <home>Ärge mürgitage oma peret</home>.",
-    "own": "Teie enda toorained, mis on salvestatud teie kontole, on <own>lehel Toorained</own>. Koonuste temperatuurid on <cones>koonuste tabelis</cones>."
+    "own": "Teie enda toorained, mis on salvestatud teie kontole, on <own>lehel Toorained</own>. Koonuste temperatuurid on <cones>koonuste tabelis</cones>.",
+    "filterLabel": "Filtreeri tooraineid",
+    "filterPlaceholder": "Nimi, sünonüüm või valem"
   },
   "material": {
     "lead": "Glazecalci teegi standardtooraine: selle oksiidanalüüs, panus Segeri valemisse ja ohud.",
@@ -47,7 +49,8 @@
     "useHeading": "Kasutamine retseptis",
     "use": "Lisage {name} Glazecalci kalkulaatoris retseptile ja näete, mida see glasuuri Segeri valemiga teeb.",
     "useLink": "Ava retseptikalkulaator",
-    "allLink": "Kõik standardtoorained"
+    "allLink": "Kõik standardtoorained",
+    "usedInFamous": "Kasutatud kuulsates glasuurides"
   },
   "cones": {
     "crumb": "Koonuste tabel",

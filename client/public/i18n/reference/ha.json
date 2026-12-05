@@ -6,7 +6,9 @@
     "lead": "Kayan aiki {count} da ke cikin laburaren asali na Glazecalc, daga feldspar da yumɓu zuwa frit da tushen boron, kowanne da binciken oxide ɗinsa da haɗarinsa.",
     "intro": "Kowane tsarin glaze a Glazecalc zai iya amfani da waɗannan kayan aiki. Kowane shafi yana ba da binciken oxide da gudummawar UMF da Glazecalc ke aiki da su, haɗarin kamar yadda laburaren ya rubuta su, da kuma inda ƙimomin suka fito.",
     "careAbout": "Kafin ku taɓa kowane kayan glaze, ku karanta <mixing>Haɗawa cikin aminci da iska mai kyau</mixing> da <home>Kada ka sa wa iyalinka guba</home>.",
-    "own": "Kayan aikinku na kanku, waɗanda aka ajiye a asusunku, suna kan <own>shafin Kayana</own>. <cones>Jadawalin cone</cones> yana lissafa zafin cone."
+    "own": "Kayan aikinku na kanku, waɗanda aka ajiye a asusunku, suna kan <own>shafin Kayana</own>. <cones>Jadawalin cone</cones> yana lissafa zafin cone.",
+    "filterLabel": "Tace kayan aiki",
+    "filterPlaceholder": "Suna, suna makamanci ko tsarin sinadarai"
   },
   "material": {
     "lead": "Kayan aiki na asali a laburaren Glazecalc: binciken oxide ɗinsa, gudummawar UMF da haɗarinsa.",
@@ -47,7 +49,8 @@
     "useHeading": "Yi amfani da shi a tsarin glaze",
     "use": "Ƙara {name} cikin tsarin glaze a kalkuletan Glazecalc don ganin abin da yake yi wa UMF na glaze.",
     "useLink": "Buɗe kalkuletan tsarin glaze",
-    "allLink": "Duk kayan aiki na asali"
+    "allLink": "Duk kayan aiki na asali",
+    "usedInFamous": "Ana amfani da shi a shahararrun glaze"
   },
   "cones": {
     "crumb": "Jadawalin cone",

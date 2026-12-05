@@ -56,6 +56,14 @@
       "account": {
         "title": "Compte mpe ba-paramètres",
         "text": "Ba-paramètres, mot de passe na yo, kokɔta ya ba-etapes mibale, mpe kokitisa nyɔnsɔ oyo obombi awa."
+      },
+      "solve": {
+        "title": "Luka formule cible",
+        "text": "Koma formule unitaire to analyse ya ba-oxydes mpe tonga recette uta na biloko oyo ozali na yango."
+      },
+      "assistants": {
+        "title": "Basungi ya AI",
+        "text": "Kangisa Claude, Copilot, Cursor to Gemini na nzela ya MCP mpo na kotala chimie to kotanga kaye na yo."
       }
     },
     "newHere": "Ozali sika na ba-formules unitaires? <advice>Lokasa ya toli</advice> elimbolaka makambo ya ebandeli, mpe <about>lokasa ya etali</about> elobaka ndenge Glazecalc esalaka."

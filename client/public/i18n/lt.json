@@ -60,7 +60,8 @@
     "accountTitle": "Jūsų paskyra ir nustatymai",
     "trash": "Šiukšlinė",
     "signOut": "Atsijungti",
-    "createAccount": "Sukurti nemokamą paskyrą"
+    "createAccount": "Sukurti nemokamą paskyrą",
+    "tryCalculator": "Išbandyti skaičiuoklę"
   },
   "trial": {
     "label": "Jūsų bandomasis laikotarpis",
@@ -73,7 +74,9 @@
     "discardFailed": "Bandomojo laikotarpio atsisakyti nepavyko. Bandykite dar kartą."
   },
   "signedOut": {
-    "recipeLost": "Jūsų prisijungimas baigėsi anksčiau, nei buvo įrašyti recepto „{title}“ pakeitimai, todėl jie prarasti."
+    "recipeLost": "Jūsų prisijungimas baigėsi anksčiau, nei buvo įrašyti recepto „{title}“ pakeitimai, todėl jie prarasti.",
+    "recipeWaiting": "Jūsų seansas baigėsi anksčiau, nei buvo įrašytas receptas „{title}“. Prisijunkite čia iš naujo, kad jį atkurtumėte.",
+    "recipeRestored": "Atkurti neįrašyti recepto „{title}“ pakeitimai."
   },
   "footer": {
     "site": "Svetainė",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Jūsų turimų žaliavų gauti nepavyko. Bandykite dar kartą.",
-    "saveFailed": "Jūsų turimų žaliavų įrašyti nepavyko. Bandykite dar kartą."
+    "saveFailed": "Jūsų turimų žaliavų įrašyti nepavyko. Bandykite dar kartą.",
+    "onHand": "Turima",
+    "manageOnHand": "Pažymėti turimas žaliavas",
+    "savePool": "Įrašyti kaip mano turimas žaliavas",
+    "saved": "Įrašyta į jūsų turimas žaliavas."
   },
   "notice": {
     "label": "Apie šį vertimą",
@@ -416,5 +423,8 @@
     "glassFormers": "Stiklą sudarantys oksidai – RO₂",
     "wildcards": "Kiti oksidai",
     "ratio": "Silicio dioksido ir aliuminio oksido santykis: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Atidaryti ir koreguoti skaičiuoklėje"
   }
 }

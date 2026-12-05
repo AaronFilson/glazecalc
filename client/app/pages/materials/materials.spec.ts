@@ -25,6 +25,8 @@ import { MaterialInfoPage, analysisOf, equivalentKind, hasFlux } from './materia
 import {
   knownMaterial,
   materialDescriptionKey,
+  materialDescriptionSummaryResolver,
+  materialListWords,
   materialOf,
   materialTitleParams,
   materialWords
@@ -33,6 +35,7 @@ import { MaterialsPage } from './materials-page';
 import { REFERENCE_LANGUAGE_LIST } from './reference-text';
 import {
   STANDARD_MATERIALS,
+  localizedMaterialLabel,
   materialBySlug,
   materialDescriptionSummary,
   materialNamed,
@@ -85,6 +88,24 @@ describe('the standard materials', () => {
     expect(hasFlux(named('Whiting'))).toBe(true);
     expect(hasFlux(named('Silica'))).toBe(false);
   });
+
+  it('lead with the localized generic name and keep English in parentheses without touching trade names', () => {
+    expect(localizedMaterialLabel(named('Silica'), 'de', 'Quarzmehl')).toBe('Quarzmehl (Silica)');
+    expect(localizedMaterialLabel(named('Silica'), 'ja', '珪石')).toBe('珪石 (Silica)');
+    expect(localizedMaterialLabel(named('Slaked Lime (Calcium Hydroxide)'), 'de', 'Gelöschter Kalk')).toBe(
+      'Gelöschter Kalk (Slaked Lime)'
+    );
+    expect(localizedMaterialLabel(named('Amakusa Pottery Stone (天草陶石)'), 'ja')).toBe(
+      '天草陶石 (Amakusa Pottery Stone)'
+    );
+    expect(localizedMaterialLabel(named('Colemanite (theoretical)'), 'de', 'Colemanit (theoretisch)')).toBe(
+      'Colemanit — theoretisch (Colemanite)'
+    );
+    expect(localizedMaterialLabel(named('Colemanite (theoretical)'), 'it', 'Colemanite (teorica)')).toBe(
+      'Colemanite (teorica)'
+    );
+    expect(localizedMaterialLabel(named('Ferro Frit 3134'), 'de')).toBe('Ferro Frit 3134');
+  });
 });
 
 describe("a standard material's route", () => {
@@ -136,6 +157,48 @@ describe("a standard material's route", () => {
     expect(materialDescriptionSummary(named('Ferro Frit 3110'))).toBe('SiO₂ 69.8%, Na₂O 15.2%, CaO 6.3%, Al₂O₃ 3.7%');
     expect(materialDescriptionSummary(named('EPK Kaolin'))).toBe('SiO₂ 45.7%, Al₂O₃ 37.4%');
     expect(materialDescriptionSummary(named('Cornwall Stone'))).toBe('SiO₂ 8.1, Al₂O₃ 1.07, K₂O 0.36, Na₂O 0.34');
+    expect((await resolve<{ name: string }>(materialTitleParams, 'nope')).name).toBe('');
+    expect(await resolve(materialDescriptionSummaryResolver, 'silica')).toBe('SiO₂');
+    expect(await resolve(materialDescriptionSummaryResolver, 'nope')).toBe('');
+    expect(await resolve(materialDescriptionKey, 'nope')).toBe('meta.materialInfoLong');
+    expect(
+      await TestBed.runInInjectionContext(() =>
+        (materialListWords as (r: ActivatedRouteSnapshot, s: never) => Promise<boolean>)(route(''), {} as never)
+      )
+    ).toBe(true);
+
+    // With Transloco and HttpClient on a translated language, including offline fallback to /i18n/materials/<lang>.json.
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [...testProviders(), { provide: REFERENCE_LANGUAGE_LIST, useValue: ['en', 'de'] }]
+    });
+    const transloco = TestBed.inject(TranslocoService);
+    expect(
+      await TestBed.runInInjectionContext(() =>
+        (materialListWords as (r: ActivatedRouteSnapshot, s: never) => Promise<boolean>)(route(''), {} as never)
+      )
+    ).toBe(true);
+    transloco.setActiveLang('de');
+    const listDone = TestBed.runInInjectionContext(() =>
+      (materialListWords as (r: ActivatedRouteSnapshot, s: never) => Promise<boolean>)(route(''), {} as never)
+    );
+    await Promise.resolve();
+    httpMock().expectOne('/i18n/materials/names/de.json').error(new ProgressEvent('error'));
+    await Promise.resolve();
+    httpMock().expectOne('/i18n/materials/de.json').flush({ 'name.silica': 'Quarzmehl' });
+    expect(await listDone).toBe(true);
+    expect(transloco.getTranslation('de')['materials.name.silica']).toBe('Quarzmehl');
+
+    const titleDone = resolve<{ name: string }>(materialTitleParams, 'silica');
+    await Promise.resolve();
+    httpMock().expectOne('/i18n/materials/de/silica.json').flush({ 'name.silica': 'Quarzmehl' });
+    expect((await titleDone).name).toBe('Quarzmehl (Silica)');
+
+    const keyDone = resolve<string>(materialDescriptionKey, 'silica');
+    await Promise.resolve();
+    httpMock().expectOne('/i18n/materials/de/silica.json').flush({ 'name.silica': 'Siliciumdioxid-Quarzmehl' });
+    expect(await keyDone).toBe('meta.materialInfo');
+    transloco.setActiveLang('en');
   });
 });
 
@@ -798,5 +861,123 @@ describe('the cone chart', () => {
       url: 'https://glazecalcapp.com/cones',
       mainEntity: { '@type': 'Dataset' }
     });
+  });
+
+  it('leads with localized material names, filters /materials client-side, and deduplicates per-material i18n loads', async () => {
+    expect(localizedMaterialLabel(named('Silica'), 'en', 'Quarzmehl')).toBe('Silica');
+    expect(localizedMaterialLabel(named('Silica'), 'de', 'Quarzmehl')).toBe('Quarzmehl (Silica)');
+    expect(localizedMaterialLabel(named('Ferro Frit 3134'), 'de', undefined)).toBe('Ferro Frit 3134');
+    expect(localizedMaterialLabel(named('Amakusa Pottery Stone (天草陶石)'), 'ja', undefined)).toBe(
+      '天草陶石 (Amakusa Pottery Stone)'
+    );
+    expect(localizedMaterialLabel({ name: 'Rice Hull Ash (Tro trấu)' }, 'vi', undefined)).toBe(
+      'Tro trấu (Rice Hull Ash)'
+    );
+    expect(localizedMaterialLabel({ name: 'Orthoclase (theoretical)' }, 'de', 'Kalifeldspat (theoretisch)')).toBe(
+      'Kalifeldspat — theoretisch (Orthoclase)'
+    );
+
+    // Filter input on MaterialsPage narrows displayed links and shows nothingMatches when empty.
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [...testProviders(), provideRouter([])]
+    });
+    const listFixture = TestBed.createComponent(MaterialsPage);
+    await listFixture.whenStable();
+    const filterInput = listFixture.nativeElement.querySelector('#materials-search') as HTMLInputElement;
+    expect(filterInput).not.toBeNull();
+    filterInput.value = 'wollastonite';
+    filterInput.dispatchEvent(new Event('input'));
+    await settle(listFixture);
+    expect(listFixture.nativeElement.textContent).toContain('Wollastonite');
+
+    filterInput.value = 'zzzz-no-match-material';
+    filterInput.dispatchEvent(new Event('input'));
+    await settle(listFixture);
+    expect(listFixture.nativeElement.textContent).toContain('Nothing matches');
+
+    // Deduplicated per-material i18n fetch between materialWords and materialTitleParams in non-English browser mode.
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [
+        ...testProviders(),
+        provideRouter([]),
+        { provide: PAGE_LANGUAGE, useValue: 'de' },
+        { provide: REFERENCE_LANGUAGE_LIST, useValue: ['en', 'de'] }
+      ]
+    });
+    TestBed.inject(TranslocoService).setActiveLang('de');
+    const route = { paramMap: convertToParamMap({ slug: 'silica' }) } as unknown as ActivatedRouteSnapshot;
+    const [wordsPromise, paramsPromise, descKeyPromise] = TestBed.runInInjectionContext(() => [
+      materialWords(route, {} as never) as Promise<boolean>,
+      materialTitleParams(route, {} as never) as Promise<{ name: string }>,
+      materialDescriptionKey(route, {} as never) as Promise<string>
+    ]);
+    httpMock().expectOne('/i18n/materials/de/silica.json').flush({ 'name.silica': 'Quarzmehl' });
+    const [, params, descKey] = await Promise.all([wordsPromise, paramsPromise, descKeyPromise]);
+    expect(params).toEqual({ name: 'Quarzmehl (Silica)' });
+    expect(descKey).toBe('meta.materialInfoLong');
+    TestBed.inject(TranslocoService).setActiveLang('en');
+
+    // MaterialDescriptionSummaryResolver, materialListWords, offline fallback, and localizedMaterialLabel paren handling.
+    expect(localizedMaterialLabel({ name: 'Colemanite (theoretical)' }, 'de', 'Colemanit (theoretisch)')).toBe(
+      'Colemanit — theoretisch (Colemanite)'
+    );
+    expect(localizedMaterialLabel({ name: 'Colemanite (theoretical)' }, 'it', 'Colemanite (teorica)')).toBe(
+      'Colemanite (teorica)'
+    );
+
+    const { materialDescriptionSummaryResolver, materialListWords } = await import('./material-route');
+    const summary = await TestBed.runInInjectionContext(() => materialDescriptionSummaryResolver(route, {} as never));
+    expect(summary).toContain('SiO₂');
+
+    TestBed.inject(TranslocoService).setActiveLang('de');
+    const listPromise = TestBed.runInInjectionContext(() => materialListWords(route, {} as never) as Promise<boolean>);
+    // Primary names file offline (status 0) falls back to cached /i18n/materials/de.json.
+    httpMock().expectOne('/i18n/materials/names/de.json').flush(null, { status: 0, statusText: 'Offline' });
+    await Promise.resolve();
+    httpMock().expectOne('/i18n/materials/de.json').flush({ 'name.talc': 'Talkum' });
+    expect(await listPromise).toBe(true);
+    expect(TestBed.inject(TranslocoService).getTranslation('de')['materials.name.talc']).toBe('Talkum');
+    TestBed.inject(TranslocoService).setActiveLang('en');
+
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [
+        ...testProviders(),
+        provideRouter([]),
+        { provide: PAGE_LANGUAGE, useValue: 'de' },
+        { provide: REFERENCE_LANGUAGE_LIST, useValue: ['en', 'de'] },
+        { provide: ActivatedRoute, useValue: { data: of({ material: named('Silica') }) } }
+      ]
+    });
+    const transloco = TestBed.inject(TranslocoService);
+    transloco.setTranslation(
+      { 'materials.famous.silica': JSON.stringify([{ slug: 'shino', name: 'Shino-Glasur' }]) },
+      'de'
+    );
+    transloco.setActiveLang('de');
+    vi.spyOn(TestBed.inject(AuthService), 'hasSession').mockReturnValue(true);
+    const infoFixture = TestBed.createComponent(MaterialInfoPage);
+    await infoFixture.whenStable();
+    httpMock()
+      .expectOne(API + '/shelf')
+      .flush({ shelf: ['name:Silica'] });
+    await settle(infoFixture);
+    expect(infoFixture.nativeElement.textContent).toContain('Shino-Glasur');
+
+    const shelfBtn = [...infoFixture.nativeElement.querySelectorAll('button')].find((b: HTMLButtonElement) =>
+      b.textContent?.includes('On hand')
+    ) as HTMLButtonElement;
+    expect(shelfBtn).not.toBeUndefined();
+    // Already on shelf on initial render -> aria-pressed="true", and clicking removes it instead of silently clobbering.
+    expect(shelfBtn.getAttribute('aria-pressed')).toBe('true');
+    shelfBtn.click();
+    httpMock()
+      .expectOne({ method: 'PUT', url: API + '/shelf' })
+      .flush({ shelf: [] });
+    await settle(infoFixture);
+    expect(shelfBtn.getAttribute('aria-pressed')).toBe('false');
+    transloco.setActiveLang('en');
   });
 });

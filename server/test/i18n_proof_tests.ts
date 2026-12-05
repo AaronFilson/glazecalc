@@ -8,6 +8,7 @@ import {
   checkFamousGlazes,
   checkGuideTitles,
   checkMail,
+  checkMaterialNames,
   checkPersoArabic,
   checkScripts
 } from '../../scripts/i18n-check.mjs';
@@ -31,25 +32,47 @@ describe('4-tier translation proofing system', () => {
   afterEach(() => rmSync(tmp, { recursive: true, force: true }));
 
   describe('Tier 0 surfaces and extended checks', () => {
-    it('extracts records across all 4 surfaces and tags safety entries', () => {
+    it('extracts records across all 5 surfaces and tags safety entries', () => {
       const sample = [...translatedSurfaces({ language: 'de' })];
       const surfaces = new Set(sample.map((r) => r.surface));
-      expect([...surfaces].sort()).to.eql(['famous-glaze', 'guide', 'i18n-json', 'mail']);
+      expect([...surfaces].sort()).to.eql(['famous-glaze', 'guide', 'i18n-json', 'mail', 'material-names']);
       expect(isSafetyEntry('guide', 'home-safety', 'intro', '')).to.equal(true);
       expect(isSafetyEntry('guide', 'firing', 'cones', '')).to.equal(false);
       expect(isSafetyEntry('mail', 'mail', 'RESET.text', '')).to.equal(true);
       expect(isSafetyEntry('famous-glaze', 'iznik', 'safety', '')).to.equal(true);
+      expect(isSafetyEntry('material-names', 'material-names', 'Lead, Red', 'Lead, Red')).to.equal(true);
+      expect(isSafetyEntry('material-names', 'material-names', 'Talc', 'Talc')).to.equal(false);
     });
 
-    it('passes checkMail, checkFamousGlazes, checkGuideTitles, checkScripts, and checkPersoArabic on the repo', function () {
+    it('passes checkMail, checkFamousGlazes, checkMaterialNames, checkGuideTitles, checkScripts, and checkPersoArabic on the repo', function () {
       this.timeout(30000);
       expect(checkMail()).to.eql([]);
       expect(checkFamousGlazes()).to.eql([]);
+      expect(checkMaterialNames()).to.eql([]);
       expect(checkGuideTitles()).to.eql([]);
       expect(checkScripts()).to.eql([]);
       expect(checkPersoArabic()).to.eql([]);
       expect(INDIC_SCRIPTS.as).to.equal('Beng');
       expect(NON_LATIN_SCRIPTS).to.include({ ru: 'Cyrl', he: 'Hebr', ka: 'Geor', my: 'Mymr' });
+    });
+
+    it('checkMaterialNames catches missing languages, cedillas in ro, and SCRIPT_PAIRS violations', () => {
+      const matFile = path.join(tmp, 'material-names.json');
+      writeFileSync(
+        matFile,
+        JSON.stringify({
+          ro: { Silica: { name: 'Silice', aliases: ['Cuarţ'] } },
+          'zh-Hans': { Silica: { name: '矽石', aliases: ['石英'] } }
+        })
+      );
+      const problems = checkMaterialNames(matFile, ['en', 'ro', 'zh-Hans', 'de']);
+      expect(problems.some((p) => p.includes('material-names de: missing'))).to.equal(true);
+      expect(problems.some((p) => p.includes('material-names ro Silica.aliases[0]') && p.includes('cedilla'))).to.equal(
+        true
+      );
+      expect(
+        problems.some((p) => p.includes('material-names zh-Hans Silica.name') && p.includes('Simplified Chinese'))
+      ).to.equal(true);
     });
 
     it('checkMail catches unknown keys, missing placeholders, missing signature, and figure diffs', () => {

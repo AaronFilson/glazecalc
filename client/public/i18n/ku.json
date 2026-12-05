@@ -60,7 +60,8 @@
     "accountTitle": "Hesab û mîhengên we",
     "trash": "Çop",
     "signOut": "Derkeve",
-    "createAccount": "Hesabekî belaş çêke"
+    "createAccount": "Hesabekî belaş çêke",
+    "tryCalculator": "Hesabkerê biceribîne"
   },
   "trial": {
     "label": "Ceribandina we",
@@ -73,7 +74,9 @@
     "discardFailed": "Ceribandin nehat jêbirin. Ji kerema xwe dîsa biceribînin."
   },
   "signedOut": {
-    "recipeLost": "Berî ku guhertinên we yên li ser “{title}” werin tomarkirin hûn derketin, ji ber vê yekê ew winda bûn."
+    "recipeLost": "Berî ku guhertinên we yên li ser “{title}” werin tomarkirin hûn derketin, ji ber vê yekê ew winda bûn.",
+    "recipeWaiting": "Berî ku “{title}” were tomarkirin rûniştina we bi dawî bû. Ji bo vegerandina wê li vir dîsa têkevin.",
+    "recipeRestored": "Guhertinên we yên netomarkirî yên li ser “{title}” hatin vegerandin."
   },
   "footer": {
     "site": "Malper",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Madeyên we yên li ber dest nehatin anîn. Ji kerema xwe dîsa biceribînin.",
-    "saveFailed": "Madeyên we yên li ber dest nehatin tomarkirin. Ji kerema xwe dîsa biceribînin."
+    "saveFailed": "Madeyên we yên li ber dest nehatin tomarkirin. Ji kerema xwe dîsa biceribînin.",
+    "onHand": "Li ber dest",
+    "manageOnHand": "Madeyên li ber dest nîşan bike",
+    "savePool": "Wek madeyên li ber destê min tomar bike",
+    "saved": "Li madeyên we yên li ber dest hat tomarkirin."
   },
   "notice": {
     "label": "Derbarê vê wergerê de",
@@ -416,5 +423,8 @@
     "glassFormers": "Çêkerên camê - RO₂",
     "wildcards": "Oksîdên din",
     "ratio": "Rêjeya sîlîka û alûmînayê: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Di hesabkerê de veke û eyar bike"
   }
 }

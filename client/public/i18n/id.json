@@ -60,7 +60,8 @@
     "accountTitle": "Akun dan pengaturan Anda",
     "trash": "Sampah",
     "signOut": "Keluar",
-    "createAccount": "Buat akun gratis"
+    "createAccount": "Buat akun gratis",
+    "tryCalculator": "Coba kalkulator"
   },
   "trial": {
     "label": "Percobaan Anda",
@@ -73,7 +74,9 @@
     "discardFailed": "Percobaan tidak dapat dibuang. Silakan coba lagi."
   },
   "signedOut": {
-    "recipeLost": "Anda keluar sebelum perubahan pada \"{title}\" tersimpan, sehingga perubahan itu hilang."
+    "recipeLost": "Anda keluar sebelum perubahan pada \"{title}\" tersimpan, sehingga perubahan itu hilang.",
+    "recipeWaiting": "Sesi Anda berakhir sebelum \"{title}\" disimpan. Masuk kembali di sini untuk memulihkannya.",
+    "recipeRestored": "Perubahan Anda yang belum disimpan pada \"{title}\" dipulihkan."
   },
   "footer": {
     "site": "Situs",
@@ -394,7 +397,11 @@
   },
   "shelf": {
     "fetchFailed": "Bahan yang Anda punya tidak dapat diambil. Silakan coba lagi.",
-    "saveFailed": "Bahan yang Anda punya tidak dapat disimpan. Silakan coba lagi."
+    "saveFailed": "Bahan yang Anda punya tidak dapat disimpan. Silakan coba lagi.",
+    "onHand": "Yang dipunya",
+    "manageOnHand": "Tandai bahan yang dipunya",
+    "savePool": "Simpan sebagai bahan yang saya punya",
+    "saved": "Disimpan ke daftar bahan yang Anda punya."
   },
   "notice": {
     "label": "Tentang terjemahan ini",
@@ -416,5 +423,8 @@
     "glassFormers": "Pembentuk kaca - RO₂",
     "wildcards": "Oksida lain",
     "ratio": "Rasio silika terhadap alumina: {ratio}"
+  },
+  "actions": {
+    "openAndAdjust": "Buka dan sesuaikan di kalkulator"
   }
 }

@@ -6,7 +6,9 @@
     "lead": "Àwọn ohun èlò {count} tí ó wà nínú ibi ìkówèésí àjùmọ̀lò Glazecalc, láti feldspar àti amọ̀ dé frit àti orísun boron, ọ̀kọ̀ọ̀kan pẹ̀lú ìtúpalẹ̀ oxide rẹ̀ àti àwọn ewu rẹ̀.",
     "intro": "Gbogbo ìlànà nínú Glazecalc lè lo àwọn ohun èlò wọ̀nyí. Ojú-ìwé kọ̀ọ̀kan fún ni ní ìtúpalẹ̀ oxide àti ìpín UMF (unity molecular formula) tí Glazecalc fi ń ṣiṣẹ́, àwọn ewu bí ibi ìkówèésí ṣe kọ wọ́n sílẹ̀, àti ibi tí àwọn ìwọ̀n náà ti wá.",
     "careAbout": "Kí ẹ tó fọwọ́ kan ohun èlò glaze èyíkéyìí, ẹ ka <mixing>Pípò láìléwu àti afẹ́fẹ́ tó mọ́</mixing> àti <home>Ẹ má ṣe fi májèlé pa ìdílé yín</home>.",
-    "own": "Àwọn ohun èlò tiyín, tí ẹ fi pamọ́ sínú àkáǹtì yín, wà lórí <own>ojú-ìwé Ohun èlò</own>. <cones>Àtẹ cone</cones> ń ṣe àtòjọ ìwọ̀n ooru àwọn cone."
+    "own": "Àwọn ohun èlò tiyín, tí ẹ fi pamọ́ sínú àkáǹtì yín, wà lórí <own>ojú-ìwé Ohun èlò</own>. <cones>Àtẹ cone</cones> ń ṣe àtòjọ ìwọ̀n ooru àwọn cone.",
+    "filterLabel": "Ṣẹ́ àwọn ohun èlò",
+    "filterPlaceholder": "Orúkọ, orúkọ mìíràn tàbí fọ́múlà"
   },
   "material": {
     "lead": "Ohun èlò àjùmọ̀lò kan nínú ibi ìkówèésí Glazecalc: ìtúpalẹ̀ oxide rẹ̀, ìpín UMF rẹ̀ àti àwọn ewu rẹ̀.",
@@ -47,7 +49,8 @@
     "useHeading": "Ẹ lò ó nínú ìlànà",
     "use": "Ẹ fi {name} kún ìlànà kan nínú ẹ̀rọ ìṣírò Glazecalc láti rí ohun tí ó ń ṣe sí UMF glaze kan.",
     "useLink": "Ṣí ẹ̀rọ ìṣírò ìlànà",
-    "allLink": "Gbogbo ohun èlò àjùmọ̀lò"
+    "allLink": "Gbogbo ohun èlò àjùmọ̀lò",
+    "usedInFamous": "A lò ó nínú àwọn glaze olókìkí"
   },
   "cones": {
     "crumb": "Àtẹ cone",

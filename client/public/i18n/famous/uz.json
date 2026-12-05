@@ -34,7 +34,9 @@
     "makingGuide": "Sir tayyorlash usuli",
     "sourcesHeading": "Manbalar",
     "link": "Ochish",
-    "opened": "oʻqilgan sana: {date}"
+    "opened": "oʻqilgan sana: {date}",
+    "homeSafety": "Oilangizni zaharlamang",
+    "relatedHeading": "Aloqador mashhur sirlar"
   },
   "local": {
     "heading": "Mahalliy materiallaringiz bilan",

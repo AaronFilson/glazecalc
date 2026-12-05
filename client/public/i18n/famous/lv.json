@@ -34,7 +34,9 @@
     "makingGuide": "Kā sagatavot glazūru",
     "sourcesHeading": "Avoti",
     "link": "Atvērt",
-    "opened": "izlasīts: {date}"
+    "opened": "izlasīts: {date}",
+    "homeSafety": "Nesaindējiet savu ģimeni",
+    "relatedHeading": "Saistītās slavenās glazūras"
   },
   "local": {
     "heading": "No jūsu vietējām izejvielām",

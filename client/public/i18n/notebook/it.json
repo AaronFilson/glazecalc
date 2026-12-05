@@ -56,6 +56,14 @@
       "account": {
         "title": "Account e impostazioni",
         "text": "Impostazioni, la Sua password, l’accesso in due passaggi e un download di tutto ciò che conserva qui."
+      },
+      "solve": {
+        "title": "Risolvi per un obiettivo",
+        "text": "Digitare una formula di Seger o un’analisi degli ossidi e comporre una ricetta con i materiali disponibili."
+      },
+      "assistants": {
+        "title": "Assistenti IA",
+        "text": "Collegare Claude, Copilot, Cursor o Gemini tramite MCP per controllare la chimica o leggere il quaderno."
       }
     },
     "newHere": "La formula di Seger è una novità? La <advice>pagina dei consigli</advice> ne spiega le basi e la <about>pagina Informazioni</about> dice come funziona Glazecalc."

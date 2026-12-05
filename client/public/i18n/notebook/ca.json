@@ -56,6 +56,14 @@
       "account": {
         "title": "Compte i configuració",
         "text": "Configuració, contrasenya, inici de sessió en dos passos i una baixada de tot el que deseu aquí."
+      },
+      "solve": {
+        "title": "Resoldre per a un objectiu",
+        "text": "Introduïu una fórmula de Seger o una anàlisi d’òxids i creeu una recepta amb els materials que teniu."
+      },
+      "assistants": {
+        "title": "Assistents d’IA",
+        "text": "Connecteu Claude, Copilot, Cursor o Gemini mitjançant MCP per comprovar la química o llegir el vostre quadern."
       }
     },
     "newHere": "Sou nou amb les fórmules de Seger? La <advice>pàgina de consells</advice> n’explica els fonaments, i la <about>pàgina Quant a</about> explica com funciona Glazecalc."

@@ -56,6 +56,14 @@
       "account": {
         "title": "Konto i ustawienia",
         "text": "Ustawienia, hasło, logowanie dwuetapowe i pobranie wszystkiego, co jest tu przechowywane."
+      },
+      "solve": {
+        "title": "Dobór do celu",
+        "text": "Można wpisać wzór Segera lub skład tlenkowy i ułożyć recepturę z posiadanych surowców."
+      },
+      "assistants": {
+        "title": "Asystenci AI",
+        "text": "Można połączyć asystenta Claude, Copilot, Cursor lub Gemini przez MCP, aby sprawdzić skład chemiczny lub odczytać notatnik."
       }
     },
     "newHere": "Pierwsze spotkanie ze wzorem Segera? Podstawy wyjaśnia <advice>strona z poradami</advice>, a to, jak działa Glazecalc, opisuje <about>strona o aplikacji</about>."

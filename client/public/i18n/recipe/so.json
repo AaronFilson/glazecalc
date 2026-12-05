@@ -188,7 +188,8 @@
     "blendName": "Isku-dar ka samee {title}",
     "share": "La wadaag",
     "shareName": "La wadaag {title}",
-    "showWorking": "Tus xisaabinta"
+    "showWorking": "Tus xisaabinta",
+    "quickStart": "Tijaabi tusaale:"
   },
   "analysis": {
     "oldCopy": "Walaxda {name} waxaa kaydiyay nooc hore oo Glazecalc ah, LOI-deeda la'aan, sidaas darteed waa laga reebay. Mar kale ku dar habka si loo xisaabiyo.",
@@ -340,7 +341,11 @@
     "showCostHelp": "Caadi ahaan waa xiran yahay, si tigidh qof loo dhiibo uusan u muujin qiimayaal. Wuxuu isticmaalaa qiimayaasha lagu hayo akoonkaaga.",
     "cost": "Qiimaha batch-ka {cost}: {perUnit} {unit, select, lb {rodol} other {kiilogaraam}} kasta oo glaze qalalan ah, midabeeyayaasha iyo walxaha lagu daro ku jiraan.",
     "costPartial": "Walxaha qiimaha leh waxay ku kacaan {cost}. Qiime uma laha {list}.",
-    "worked": "Xisaabinta: sida UMF-tu uga timaado qadarrada, tallaabo tallaabo, warqad shaqo ahaan"
+    "worked": "Xisaabinta: sida UMF-tu uga timaado qadarrada, tallaabo tallaabo, warqad shaqo ahaan",
+    "showQr": "Daabac koodhka QR si aad u furto habkan",
+    "qrAlt": "Koodhka QR ee lagu furo {title}",
+    "copyMarkdown": "U koobiyee sida Markdown",
+    "markdownCopied": "Waxaa loo koobiyeeyay sida Markdown."
   },
   "cost": {
     "heading": "Qiimaha",
@@ -629,7 +634,8 @@
     "loi": "Luminta gubidda (LOI)",
     "expansion": "Ballaarashada kulaylka, la xisaabiyay",
     "expansionValue": "{value} ×10⁻⁶ °C kasta",
-    "expansionNote": "Ballaarashadu waa qiyaas lagu barbardhigo glaze-yada, ma aha qiime la cabbiray: miisaanka boqolkiiba oksaydh walba oo la gubay oo lagu dhuftay isku-xiraha (coefficient), iyadoo la isticmaalayo isku-xirayaasha Digitalfire (oo Glazy sidoo kale isticmaasho, West iyo Gerrow kadib). Jihada ay u dhaqaaqdo hal glaze ilaa mid kale waa ka hubsiimo badan tahay inta ay le'eg tahay."
+    "expansionNote": "Ballaarashadu waa qiyaas lagu barbardhigo glaze-yada, ma aha qiime la cabbiray: miisaanka boqolkiiba oksaydh walba oo la gubay oo lagu dhuftay isku-xiraha (coefficient), iyadoo la isticmaalayo isku-xirayaasha Digitalfire (oo Glazy sidoo kale isticmaasho, West iyo Gerrow kadib). Jihada ay u dhaqaaqdo hal glaze ilaa mid kale waa ka hubsiimo badan tahay inta ay le'eg tahay.",
+    "checksHeading": "Waxa laga digtoonaado"
   },
   "limits": {
     "heading": "Xadadka",
@@ -995,7 +1001,10 @@
     "failed": "Habka hadda lama furi karo. Fadlan isku day mar kale.",
     "retry": "Isku day mar kale",
     "about": "Glazecalc waa xisaabiye glaze oo bilaash ah oo loogu talagalay dhoobo-sameeyayaasha.",
-    "aboutLink": "Ku saabsan Glazecalc"
+    "aboutLink": "Ku saabsan Glazecalc",
+    "saveCopy": "Nuqul ku kaydi hababkayga",
+    "savedCopy": "Waxaa lagu kaydiyay hababkaaga.",
+    "batchPlaceholder": "tusaale 1000"
   },
   "firing": {
     "heading": "Gubidda",

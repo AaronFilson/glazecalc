@@ -34,7 +34,9 @@
     "makingGuide": "గ్లేజ్ తయారు చేయడం ఎలా",
     "sourcesHeading": "ఆధారాలు",
     "link": "తెరవండి",
-    "opened": "చదివినది {date}"
+    "opened": "చదివినది {date}",
+    "homeSafety": "మీ కుటుంబాన్ని విషానికి గురిచేయకండి",
+    "relatedHeading": "సంబంధిత ప్రసిద్ధ గ్లేజులు"
   },
   "local": {
     "heading": "మీ స్థానిక పదార్థాలతో",

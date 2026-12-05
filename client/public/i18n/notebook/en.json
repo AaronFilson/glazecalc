@@ -56,6 +56,14 @@
       "account": {
         "title": "Account and settings",
         "text": "Settings, your password, two-step sign-in, and a download of everything you keep here."
+      },
+      "solve": {
+        "title": "Solve for a target",
+        "text": "Type a unity formula or oxide analysis and build a recipe from the materials you have."
+      },
+      "assistants": {
+        "title": "AI assistants",
+        "text": "Connect Claude, Copilot, Cursor or Gemini through MCP to check chemistry or read your notebook."
       }
     },
     "newHere": "New to unity formulas? The <advice>advice page</advice> explains the basics, and the <about>about page</about> says how Glazecalc works."

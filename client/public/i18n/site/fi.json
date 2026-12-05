@@ -40,7 +40,15 @@
     "umfGroups": "Sulattajat saavat lasitteen sulamaan, alumiinioksidi jäykistää sulaa ja piidioksidi muodostaa lasin. Näiden kolmen ryhmän vertailu selittää, miksi yksi lasite on kiiltävä ja toinen matta tai miksi yksi valuu ja toinen pysyy paikallaan, ja se näyttää, miten raaka-aineen, jota ei enää myydä, voi korvata.",
     "readAdvice": "Lue lisää lasiteneuvoja",
     "closingHeading": "Valmiina milloin vain.",
-    "closingText": "Kokeile laskinta nyt ja luo sitten tili, jotta tehty työ säilyy."
+    "closingText": "Kokeile laskinta nyt ja luo sitten tili, jotta tehty työ säilyy.",
+    "presetLeach": "Leach 4321 -seladon",
+    "presetLeachTitle": "Leach 4321 -seladon",
+    "presetCone6": "Keilan 6 läpinäkyvä",
+    "presetCone6Title": "Keilan 6 läpinäkyvä",
+    "presetCone6Caption": "Boorilla sulatettu keilan 6 läpinäkyvä kivitavaralasite, paino-osina.",
+    "partsOf": "Raaka-aineen {name} osat",
+    "pasteRecipe": "Liitä resepti",
+    "resetExample": "Palauta määrät"
   },
   "about": {
     "title": "Tietoja Glazecalcista",
@@ -294,7 +302,9 @@
     "contentMissing": "Kirjoita neuvo.",
     "fetchFailed": "Neuvojen hakemisessa tapahtui virhe.",
     "saved": "Neuvo lisättiin.",
-    "saveFailed": "Neuvon lähettämisessä tapahtui virhe."
+    "saveFailed": "Neuvon lähettämisessä tapahtui virhe.",
+    "filterLabel": "Suodata neuvoja",
+    "defectsLink": "Näkyykö säröilyä, kuroutumista, neulanreikiä tai hilseilyä? Katso <basics>lasitevirheet oppaasta Lasittamisen perusteet</basics> ja <making>testaus oppaasta Lasitteen valmistaminen</making>."
   },
   "assistants": {
     "title": "Glazecalcin käyttäminen tekoälyavustajasta",

@@ -188,7 +188,8 @@
     "blendName": "Etsa motswako ho tswa ho {title}",
     "share": "Arolelana",
     "shareName": "Arolelana {title}",
-    "showWorking": "Bontsha mosebetsi wa dipalo"
+    "showWorking": "Bontsha mosebetsi wa dipalo",
+    "quickStart": "Leka mohlala:"
   },
   "analysis": {
     "oldCopy": "{name} e bolokilwe ke mofuta wa kgale wa Glazecalc, ntle le LOI ya yona, ka jwalo e siiwa ka ntle. E kenye ho recipe hape ho e bala.",
@@ -340,7 +341,11 @@
     "showCostHelp": "E timilwe ka tlwaelo, hore tekete e fuwang motho e mong e se ke ya bontsha ditheko. E sebedisa ditheko tse bolokilweng le akhaonto ya hao.",
     "cost": "Ditjeo tsa batch {cost}: {perUnit} ka {unit, select, lb {ponto} other {kilogram}} ya glaze e ommeng, mebala le dintho tse eketswang di kenyeleditswe.",
     "costPartial": "Metswako e behetsweng theko e bitsa {cost}. Ha ho theko bakeng sa {list}.",
-    "worked": "Mosebetsi wa dipalo: kamoo unity formula e tswang bongateng kateng, mohato ka mohato, e le leqephe la mosebetsi"
+    "worked": "Mosebetsi wa dipalo: kamoo unity formula e tswang bongateng kateng, mohato ka mohato, e le leqephe la mosebetsi",
+    "showQr": "Printa khoutu ya QR ho bula recipe ena",
+    "qrAlt": "Khoutu ya QR ya ho bula {title}",
+    "copyMarkdown": "Kopitsa e le Markdown",
+    "markdownCopied": "E kopiditswe e le Markdown."
   },
   "cost": {
     "heading": "Ditjeo",
@@ -629,7 +634,8 @@
     "loi": "Loss on ignition",
     "expansion": "Ho hola ha motjhesong, ho badilweng",
     "expansionValue": "{value} ×10⁻⁶ ka °C",
-    "expansionNote": "Ho hola ke tekanyo ya ho bapisa di-glaze, eseng boleng bo lekantsweng: weight percent ya oxide e nngwe le e nngwe e tjhesitsweng e atisitswe ka coefficient ya yona, ka di-coefficient tsa Digitalfire (tseo Glazy e di sebedisang le yona, ka morao ho West le Gerrow). Hore na e ya ka lehlakoreng lefe ho tloha ho glaze e nngwe ho ya ho e nngwe ho netefetse ho feta hore na ka bokae."
+    "expansionNote": "Ho hola ke tekanyo ya ho bapisa di-glaze, eseng boleng bo lekantsweng: weight percent ya oxide e nngwe le e nngwe e tjhesitsweng e atisitswe ka coefficient ya yona, ka di-coefficient tsa Digitalfire (tseo Glazy e di sebedisang le yona, ka morao ho West le Gerrow). Hore na e ya ka lehlakoreng lefe ho tloha ho glaze e nngwe ho ya ho e nngwe ho netefetse ho feta hore na ka bokae.",
+    "checksHeading": "Seo o lokelang ho se ela hloko"
   },
   "limits": {
     "heading": "Meedi",
@@ -995,7 +1001,10 @@
     "failed": "Recipe ha ya ka ya buleha hona jwale. Ka kopo leka hape.",
     "retry": "Leka hape",
     "about": "Glazecalc ke sebadi sa mahala sa glaze bakeng sa babopi ba dipitsa.",
-    "aboutLink": "Ka Glazecalc"
+    "aboutLink": "Ka Glazecalc",
+    "saveCopy": "Boloka khopi ho di-recipe tsa ka",
+    "savedCopy": "E bolokilwe ho di-recipe tsa hao.",
+    "batchPlaceholder": "mohl. 1000"
   },
   "firing": {
     "heading": "Ho tjhesa",
