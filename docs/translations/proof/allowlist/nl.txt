@@ -73,6 +73,7 @@ Crafts
 crawler
 crazing
 Create
+Cryoliet
 Currie
 Dawa
 dekkender
@@ -207,6 +208,7 @@ Medical
 mengkop
 metaaloxide
 metaaloxiden
+Metakaolien
 Mineral
 Minerals
 mitti
@@ -241,6 +243,7 @@ ovenladingen
 ox
 oxideanalyse
 palette
+Parelas
 partijnummers
 passkeys
 Pavia
@@ -292,6 +295,7 @@ sk
 sker
 soak
 specific
+Spodumeen
 staatspolitie
 steengoedglazuren
 stookbereik

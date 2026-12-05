@@ -1,0 +1,554 @@
+[
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "de",
+    "value": "Bleifreie Glasurrezeptur; zinkhaltige Kristall- oder Mattglasuren können bei starken Lebensmittelsäuren Zink abgeben und sollten vor der Verwendung auf Flächen mit Lebensmittelkontakt auf Metallabgabe geprüft werden. Rohe Basalt-, Feldspat-, Quarz- und Kaolinstäube enthalten alveolengängiges kristallines Siliciumdioxid; tragen Sie beim Mischen trockener Bestandteile eine Atemschutzmaske."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "de",
+    "value": "Bleifreie Glasur. Feldspat, Quarz und Rohton enthalten alveolengängiges kristallines Siliciumdioxid; rühren Sie nass an und tragen Sie beim Abwiegen trockener Pulver eine gut sitzende partikelfiltrierende Atemschutzmaske."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "de",
+    "value": "Roher Albany Slip enthält freies kristallines Siliciumdioxid (Quarz). Atmen Sie keinen trockenen Staub ein: Rühren Sie nass an oder tragen Sie beim Abwiegen trockenen Tons eine gut sitzende partikelfiltrierende Atemschutzmaske. Die gebrannte Glasur ist blei- und bariumfrei."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "de",
+    "value": "Exporttaugliche Porzellan-Transparentglasuren wie Digitalfire G2926B sind für Ess- und Trinkgeschirr vollständig blei- und cadmiumfrei. Roher Nephelin-Syenit, Kaolin, Wollastonit und Quarzmehl (325 mesh) enthalten alveolengängigen Quarzstaub; setzen Sie Glasurschlicker nass an und tragen Sie beim Abwiegen trockener Rohstoffe eine partikelfiltrierende Atemschutzmaske."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "de",
+    "value": "Traditionelle Bát-Tràng-Men-rạn- und Men-tro-Glasuren sind bleifreie, hochgebrannte Calciumsilikat-Ascheglasuren. Da men rạn absichtlich über die gesamte Oberfläche mit Haarrissen versehen ist, können unversiegelte Craquelé-Glasuren Speisereste oder Feuchtigkeit aufnehmen und eignen sich besser für Zier- und Ritualgefäße als zur Lagerung saurer Lebensmittel. Trockene Reisschalenasche und gelöschter Kalk sind ätzend und enthalten Siliciumdioxid; tragen Sie beim Umgang mit trockenen Rohstoffen Handschuhe, Augenschutz und eine Atemschutzmaske."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "de",
+    "value": "Ptolemäische und römische kupfertürkise Fayenceglasuren zeigen mitunter geringe Anteile an Bleioxid (0,25 Gew.-% PbO in Probe 1; höher in blauen oder deckend gelben Antimonat-Varianten) und werden hier nur als Geschichte ohne historischen bleihaltigen Versatz zum Anmischen dokumentiert. Verwenden Sie nur geprüfte bleifreie Alkalifritten, und prüfen Sie kupferreiche Alkaliglasuren vor dem Kontakt mit Speisen oder Getränken auf Metallabgabe. Tragen Sie beim Anmischen von trockenem Quarzmehl und Kupferoxid eine Atemschutzmaske."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "de",
+    "value": "Die klare Gschel-Porzellanglasur ist bleifrei. Rohe Quarz-, Feldspat- und Kaolinstäube enthalten alveolengängiges kristallines Siliciumdioxid; Unterglasurfarben mit Kobaltoxid sind beim Einatmen als Staub giftig. Rühren Sie nass an und tragen Sie eine Atemschutzmaske."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "de",
+    "value": "Hochgebrannte Kalk-Alkali-Porzellanglasuren (SiO2/Al2O3 mit CaO, K2O und Na2O als Flussmitteln bei Kegel 9–11) sind bleifrei und für Kaffee- und Teegefäße lebensmittelgeeignet. Rohe Feldspat-, Quarz- und Kaolinstäube enthalten alveolengängiges kristallines Siliciumdioxid; rühren Sie nass an und tragen Sie eine Atemschutzmaske."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "de",
+    "value": "Traditionelle Jaipur-Glasuren vor der Umstellung enthielten giftiges Bleioxid (PbO) und sind für Speisen oder Getränke unsicher; verwenden Sie für Gebrauchsgeschirr nur geprüfte bleifreie Rezepturen, und prüfen Sie mit Kupfer oder Kobalt dekorierte Stücke vor dem Lebensmittelkontakt auf Metallabgabe. Borax, Borsäure und Kaliumnitrat (Salpeter) sind wasserlöslich und werden traditionell vor dem Mahlen zu einer abgeschreckten Glasfritte geschmolzen; tragen Sie gegen Quarz- und Boratstaub Augenschutz, Handschuhe und eine Atemschutzmaske."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "de",
+    "value": "Historische iranische Blei-Alkali-Türkisglasuren auf Quarzfrittekeramik enthalten rund 32 Gew.-% PbO sowie Kupfer- und Zinnoxid und werden strikt nur als Geschichte ohne Bleirezept zum Anmischen dokumentiert. Rohe Bleiverbindungen sind hochgiftig und geben in saure Speisen oder Getränke Blei ab. Verwenden Sie nur geprüfte bleifreie Rezepturen, und prüfen Sie kupferhaltige Glasuren für Ess- und Trinkgeschirr auf Metallabgabe."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "de",
+    "value": "Traditionelles Longquan-Seladon ist eine bleifreie, hochgebrannte Kalk-Alkali-Silikatglasur. Trockener Porzellanstein, Zijin-Ton und Kreide enthalten kristallines Siliciumdioxid oder feinen alkalischen Staub; rühren Sie nass an und tragen Sie beim Umgang mit trockenen Pulvern eine geeignete Staubschutz- oder Atemschutzmaske."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "de",
+    "value": "Historische Kashigari-Töpferfritten aus Multan und Hala sowie grüne und gelbe Mogul-Fliesenglasuren enthielten giftiges Bleioxid (PbO). Glazecalc stellt kein Bleirezept zum Anmischen bereit. Rohe Bleiverbindungen sind beim Verarbeiten, Einatmen und Brennen giftig, und Bleiglasuren können Blei an Speisen oder Getränke abgeben; verwenden Sie nur geprüfte bleifreie Rezepturen, und prüfen Sie kupferhaltige Glasuren vor dem Lebensmittelkontakt auf Metallabgabe."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "de",
+    "value": "Historische portugiesische zinnglasierte Fayence, die nach Ngongo Mbata eingeführt wurde, verwendete bleireiche Silikatglasuren (rund 39,9 Gew.-% PbO in TRL011/09) und wird strikt nur als Geschichte ohne Bleirezept zum Anmischen dokumentiert. Rohe Bleioxide sind beim Verschlucken und Einatmen giftig und geben in saure Lebensmittel leicht Blei ab; verwenden Sie für Ess- und Trinkgeschirr nur geprüfte bleifreie, mit Zinn getrübte Glasuren."
+  },
+  {
+    "slug": "oribe",
+    "field": "safety",
+    "lang": "de",
+    "value": "Kupfer wird aus einer Glasur, die dünnflüssig oder zu schwach gebrannt ist, stärker abgegeben: Prüfen Sie jedes Stück für Speisen oder Getränke auf Metallabgabe, oder halten Sie Oribe von den Flächen fern, die sie berühren. Kupferoxid und die anderen trockenen Rohstoffe sind beim Einatmen gesundheitsschädlich: Rühren Sie nass an, tragen Sie Handschuhe und eine Atemschutzmaske. Ein Reduktionsbrand erzeugt Kohlenmonoxid, entlüften Sie den Ofen daher gut. Nasse Holzasche ist, wenn Sie die Ascheversion ausprobieren, ätzend."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "de",
+    "value": "Bleifreie Vulkanascheglasur für den hohen Brennbereich. Gesiebte und gemahlene Mount-Pinatubo-Vulkanasche enthält feinen alveolengängigen kristallinen und glasigen Siliciumdioxidstaub; tragen Sie beim Sieben oder Anrühren roher Ascheschlicker eine partikelfiltrierende Atemschutzmaske, Augenschutz und Handschuhe."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "de",
+    "value": "Moderne brasilianische Porcelanato-Glasuren wie VMG 205 sind vollständig blei- und cadmiumfrei und erfüllen ISO 10545-13 Klasse GLA–GHA für Säure- und Laugenbeständigkeit. Koloniale Azulejos aus luso-brasilianischen Gebäuden enthielten Blei-Zinn-Glasuren und sind dekorative Architekturkeramik. Tragen Sie beim Abwiegen von rohem Feldspat, Wollastonit, Kaolin und Zinkoxid einen Staubschutz."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "de",
+    "value": "Traditionelles Sawankhalok-Seladon ist eine bleifreie, hochgebrannte Calciumsilikat-Holzascheglasur. Trockene Holzasche ist ätzend und Tone enthalten kristallines Siliciumdioxid; tragen Sie beim Abwiegen trockener Rohstoffe Handschuhe, Augenschutz und eine Atemschutzmaske und rühren Sie nass an."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "de",
+    "value": "Bleifreie Glasur. Feldspat, Quarzmehl und Kaolin enthalten alveolengängiges kristallines Siliciumdioxid; rühren Sie nass an und tragen Sie beim Abwiegen trockener Pulver eine gut sitzende partikelfiltrierende Atemschutzmaske."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Loodvrije glazuurformule; zinkhoudende kristallijne of matte glazuren kunnen onder sterke voedingszuren zink afgeven en zouden vóór gebruik op oppervlakken die met voedsel in aanraking komen op de afgifte van metalen getest moeten worden. Stof van ruw basalt, veldspaat, kwarts en kaolien bevat respirabel kristallijn silica; draag een stofmasker bij het droog mengen."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Loodvrij glazuur. Veldspaat, kwarts en ruwe klei bevatten respirabel kristallijn silica; meng nat en draag een goed passend stofmasker met deeltjesfilter bij het afwegen van droge poeders."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Ruwe Albany Slip bevat vrij kristallijn silica (kwarts). Vermijd het inademen van droog stof: meng nat of draag een goed passend stofmasker met deeltjesfilter bij het afwegen van droge klei. Het gestookte glazuur is loodvrij en bariumvrij."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Exportwaardige transparante porseleinglazuren zoals Digitalfire G2926B zijn volledig lood- en cadmiumvrij voor serviesgoed dat met voedsel in contact komt. Ruwe nepheline syenite, kaolien, wollastoniet en kwarts (325 mesh) bevatten respirabel kristallijn silicastof; maak het glazuur nat aan en draag een stofmasker met deeltjesfilter bij het afwegen van droge grondstoffen."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Ptolemeïsche en Romeinse koperturkooizen faienceglazuren vertonen soms geringe hoeveelheden loodoxide (0,25 gew.% PbO in monster 1; hoger in blauwe of opake gele antimonaatvarianten) en worden hier uitsluitend als geschiedenis gedocumenteerd, zonder historisch loodhoudend recept om te mengen. Gebruik alleen gecertificeerde loodvrije alkalifritten en test koperrijke alkaliglazuren op de afgifte van metalen voordat ze met voedsel of drank in aanraking komen. Draag een stofmasker bij het mengen van droog kwarts en koperoxide."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Het heldere Gzhel-porseleinglazuur is loodvrij. Ruw kwarts-, veldspaat- en kaolienstof bevat respirabel kristallijn silica; onderglazuurpigmenten van kobaltoxide zijn giftig bij inademing als stof. Meng nat en draag adembescherming."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Hooggestookte kalk-alkali-porseleinglazuren (SiO2/Al2O3 gesmolten met CaO, K2O en Na2O op kegel 9–11) zijn loodvrij en voedselveilig voor koffie- en theeservies. Ruw veldspaat-, kwarts- en kaolienstof bevat respirabel kristallijn silica; meng nat en draag adembescherming."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Traditionele Jaipur-glazuren van vóór de hervorming bevatten giftig loodoxide (PbO) en zijn onveilig voor voedsel of drank; gebruik uitsluitend geverifieerde loodvrije samenstellingen voor gebruiksgoed en voer een migratietest uit op met koper of kobalt gedecoreerde stukken vóór contact met voedsel. Borax, boorzuur en kaliumnitraat (salpeter) zijn wateroplosbaar en worden traditioneel vóór het malen voorgesmolten tot een afgeschrikte glasfritte; draag oogbescherming, handschoenen en een stofmasker tegen silica- en boraatstof."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Historische Iraanse lood-alkali-turkooisglazuren op kwartsfritte bevatten circa 32 gew.% PbO naast koper- en tinoxiden en worden strikt als geschiedenis gedocumenteerd zonder loodrecept om te mengen. Ruwe loodverbindingen zijn zeer giftig en geven lood af aan zure spijzen of dranken. Gebruik uitsluitend geverifieerde loodvrije formuleringen en voer een migratietest uit bij koperhoudende glazuren voor serviesgoed."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Traditioneel Longquan-celadon is een loodvrij, hooggestookt kalk-alkali-silicaatglazuur. Droog porseleingesteente, zijin-klei en krijt bevatten kristallijn kwarts of fijn alkalisch stof; meng nat aan en draag een geschikt stofmasker of adembeschermingsmasker bij het hanteren van droge poeders."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Historische kashigari-aardewerkfritten uit Multan en Hala en groene en gele Mogol-tegelglazuren bevatten giftig loodoxide (PbO). Glazecalc biedt geen loodrecept om te mengen. Ruwe loodverbindingen zijn giftig bij aanraking, inademing en stoken, en loodglazuren kunnen lood afgeven aan voedsel of drank; gebruik uitsluitend geverifieerde loodvrije formuleringen en voer een migratietest uit bij koperhoudende glazuren vóór voedselcontact."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Historische Portugese tingeglazuurde faience die naar Ngongo Mbata werd geïmporteerd gebruikte loodrijke silicaatglazuren (ongeveer 39,9 gew.% PbO in TRL011/09) en wordt strikt als geschiedenis gedocumenteerd zonder loodrecept om te mengen. Ruwe loodoxiden zijn giftig bij inslikken en inademen en geven gemakkelijk lood af aan zure voedingsmiddelen; gebruik voor serviesgoed uitsluitend geverifieerde loodvrije, met tin opaak gemaakte glazuren."
+  },
+  {
+    "slug": "oribe",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Koper komt sterker vrij uit een glazuur dat dun vloeibaar of te laag gestookt is: doe een migratietest op elk stuk voor eten of drinken, of houd Oribe weg van de oppervlakken die ermee in aanraking komen. Koperoxide en de andere droge grondstoffen zijn schadelijk om in te ademen: meng nat, draag handschoenen en een adembeschermingsmasker. Reducerend stoken maakt koolmonoxide, dus ontlucht de oven goed. Natte houtas, als u de asversie probeert, is bijtend."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Loodvrij hooggestookt vulkaanasglazuur. Gezeefde en gemalen vulkaanas van Mount Pinatubo bevat fijn respirabel kristallijn en glasachtig silicastof; draag een stofmasker met deeltjesfilter, oogbescherming en handschoenen bij het zeven of mengen van ruwe assuspensies."
+  },
+  {
+    "slug": "porcelanato-matte",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Moderne Braziliaanse porcelanatoglazuren zoals VMG 205 zijn volledig loodvrij en cadmiumvrij en voldoen aan ISO 10545-13 klasse GLA–GHA voor zuur- en alkalibestendigheid. Koloniale erfgoed-azulejos van Luso-Braziliaanse gebouwen bevatten lood-tinglazuren en zijn decoratieve bouwkeramiek. Draag stofbescherming bij het afwegen van ruwe veldspaat, wollastoniet, kaolien en zinkoxide."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Loodvrij glazuur. Veldspaat, kwarts en kaolien bevatten respirabel kristallijn silica; meng nat en draag een goed passend stofmasker met deeltjesfilter bij het afwegen van droge poeders."
+  },
+  {
+    "slug": "shino",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Veldspaat bevat vrij siliciumoxide, en Kamado-veldspaat is rijk aan kwarts: meng het nat en draag een adembeschermingsmasker bij het droge poeder. Sommige moderne carbon-trap-Shinoglazuren bevatten soda of lithium- of bariumgrondstoffen. Soda is bijtend, en een glazuur met barium of lithium heeft een migratietest nodig voordat het met eten of drinken in aanraking komt. Het glazuur van alleen veldspaat hier bevat geen van deze."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "nl",
+    "value": "Historisch Talavera Poblana-glazuur berust op loodoxide (26,0% PbO in de aangehaalde analyse van wit glazuur uit Puebla). Glazecalc toont de analyse alleen als geschiedenis en biedt geen loodgrondstof of mengbaar loodrecept. Loodverbindingen zijn giftig bij aanraking, inademing of stoken, en loodglazuren kunnen lood afgeven aan voedsel en drank."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Blyfri glasyrformel; zinkhaltiga kristallina eller matta glasyrer kan avge zink vid kontakt med starka livsmedelssyror och bör testas för metallavgivning före användning på ytor som kommer i kontakt med livsmedel. Damm från rå basalt, fältspat, kvarts och kaolin innehåller respirabel kristallin kiseldioxid; använd andningsskydd vid blandning av torra råvaror."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Blyfri glasyr. Fältspat, kvarts och rå lera innehåller respirabel kristallin kiseldioxid; blanda vått och bär tättslutande andningsskydd med partikelfilter vid uppvägning av torra pulver."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Rå Albany Slip innehåller fri kristallin kiseldioxid (kvarts). Undvik att andas in torrt damm: blanda vått eller använd tättslutande andningsskydd med partikelfilter vid uppvägning av torr lera. Den brända glasyren är blyfri och bariumfri."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Transparenta porslinsglasyrer för export som representeras av Digitalfire G2926B är helt bly- och kadmiumfria för servis i kontakt med livsmedel. Rå nefelinsyenit, kaolin, wollastonit och kvarts på 325 mesh innehåller respirabelt kristallint kvartsdamm; blanda glasyrslam vått och använd andningsskydd med partikelfilter vid uppvägning av torra råvaror."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Traditionella Bát Tràng men rạn och men tro är blyfria, högbrända kalciumsilikat-askglasyrer. Eftersom men rạn är avsiktligt krackelerad över hela ytan kan oförseglade krackelyrglasyrer samla matrester eller fukt och bör helst användas till prydnads- eller rituella föremål snarare än förvaring av sura livsmedel. Torr risskalsaska och släckt kalk är frätande och innehåller kiseldioxid; använd handskar, ögonskydd och andningsskydd vid hantering av torra råvaror."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Ptolemeiska och romerska kopparturkosa fajansglasyrer uppvisar ibland mindre halter blyoxid (0,25 vikt-% PbO i prov 1; högre i blå eller opaka gula antimonatvarianter) och dokumenteras här enbart som historia utan något historiskt blyhaltigt recept att blanda. Använd endast verifierade blyfria alkalifrittor och testa kopparrika alkaliglasyrer för metallavgivning före kontakt med mat eller dryck. Använd andningsskydd vid blandning av torr kvarts och kopparoxid."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Den klara Gzhel-porslinsglasyren är blyfri. Damm från rå kvarts, fältspat och kaolin innehåller respirabel kristallin kiseldioxid; underglasyrpigment av koboltoxid är giftiga vid inandning som damm. Blanda vått och använd andningsskydd."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Högbrända kalk-alkaliska porslinsglasyrer (SiO2/Al2O3 flussade med CaO, K2O och Na2O vid kägla 9–11) är blyfria och livsmedelssäkra för kaffe- och tekärl. Damm från rå fältspat, kvarts och kaolin innehåller respirabel kristallin kiseldioxid; blanda vått och använd andningsskydd."
+  },
+  {
+    "slug": "iznik",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Den historiska glasyren innehåller 25–50 % blyoxid. Glazecalc visar dess analys endast som historik och erbjuder varken någon blyråvara eller något recept för den. Blyglasyrer kan avge bly till mat och dryck, och ofrittade blyföreningar är giftiga att hantera, andas in eller bränna."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Traditionella Jaipur-glasyrer före reformen innehöll giftig blyoxid (PbO) och är osäkra för mat eller dryck; använd endast verifierade blyfria recept på bruksgods och testa föremål dekorerade med koppar eller kobolt för metallavgivning före kontakt med livsmedel. Borax, borsyra och kaliumnitrat (salpeter) är vattenlösliga och smälts traditionellt i förväg till en vattenkyld glasfritta före malning; använd ögonskydd, handskar och andningsskydd mot kiseldioxid- och boratdamm."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Historiska iranska bly-alkali-turkosglasyrer på kvartsmassa innehåller omkring 32 vikt-% PbO tillsammans med koppar- och tennoxider och dokumenteras strikt som historia utan något blyrecept att blanda. Råa blyföreningar är mycket giftiga och löses ut i sur mat eller dryck. Använd endast verifierade blyfria formuleringar och testa kopparhaltiga glasyrer på bruksgods för metallavgivning."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Historiska kashigari-keramikfrittor från Multan och Hala samt gröna och gula moguliska kakelglasyrer innehöll giftig blyoxid (PbO). Glazecalc tillhandahåller inget blyrecept att blanda. Råa blyföreningar är giftiga att hantera, andas in och bränna, och blyglasyrer kan avge bly till mat eller dryck; använd endast verifierade blyfria formuleringar och testa kopparhaltiga glasyrer för metallavgivning före livsmedelskontakt."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Historisk portugisisk tennglaserad fajans som importerades till Ngongo Mbata använde blyrika silikatglasyrer (omkring 39,9 vikt-% PbO i TRL011/09) och dokumenteras strikt som historia utan något blyrecept att blanda. Råa blyoxider är giftiga vid förtäring och inandning och löses lätt ut i sur mat; använd endast verifierade blyfria tennopaka glasyrer på bruksgods för livsmedel."
+  },
+  {
+    "slug": "oribe",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Koppar löses ut mer ur en glasyr som är lättflytande eller underbränd: testa för metallavgivning på varje föremål avsett för mat eller dryck, eller håll Oribe borta från de ytor som kommer i kontakt med dem. Kopparoxid och de andra torra råvarorna är skadliga att andas in: blanda vått, bär handskar och andningsskydd. Reduktionsbränning ger kolmonoxid, så vädra ugnen väl. Våt träaska, om du provar askversionen, är frätande."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Blyfri högbränd vulkanaskaglasyr. Siktad och mald vulkanaska från Mount Pinatubo innehåller fint respirabelt damm av kristallin och glasaktig kiseldioxid; bär andningsskydd med partikelfilter, ögonskydd och handskar vid siktning eller blandning av rått askslam."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Traditionell Sawankhalok-celadon är en blyfri, högbränd kalciumsilikatglasyr med träaska. Torr träaska är frätande och leror innehåller kristallin kiseldioxid; använd handskar, ögonskydd och andningsskydd vid vägning av torra råvaror och blanda vått."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Blyfri glasyr. Fältspat, kvarts och kaolin innehåller respirabel kristallin kiseldioxid; blanda vått och bär tättslutande partikelfiltrerande andningsskydd vid vägning av torra pulver."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "sv",
+    "value": "Historisk Talavera Poblana-glasyr bygger på blyoxid (26,0 % PbO i den citerade analysen av vit glasyr från Puebla). Glazecalc visar dess analys endast som historia och erbjuder inga blyråvaror eller något blandbart blyrecept. Blyföreningar är giftiga att hantera, andas in eller bränna, och blyglasyrer kan avge bly till mat och dryck."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "da",
+    "value": "Blyfri glasurformel; zinkholdige krystallinske eller matte glasurer kan afgive zink ved kontakt med stærke fødevaresyrer og bør testes for afgivelse af metaller før brug på overflader med fødevarekontakt. Støv fra rå basalt, feldspat, kvarts og kaolin indeholder respirabelt krystallinsk silica; brug åndedrætsværn ved blanding af tørre råvarer."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "da",
+    "value": "Blyfri glasur. Feldspat, kvarts og råt ler indeholder respirabelt krystallinsk silica; bland vådt og bær et tætsluttende partikelfiltrerende åndedrætsværn ved afvejning af tørre pulvere."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "da",
+    "value": "Rå Albany Slip indeholder fri krystallinsk silica (kvarts). Undgå at indånde tørt støv: bland vådt, eller bær et tætsluttende partikelfiltrerende åndedrætsværn ved afvejning af tørt ler. Den brændte glasur er blyfri og bariumfri."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "da",
+    "value": "Eksportegnede klare porcelænsglasurer repræsenteret af Digitalfire G2926B er fuldstændig bly- og cadmiumfri til service med fødevarekontakt. Rå nephelin-syenit, kaolin, wollastonit og 325-mesh kvarts indeholder respirabelt krystallinsk kvartsstøv; bland glasurvællingen vådt og bær partikelfiltrerende åndedrætsværn ved afvejning af tørre råvarer."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "da",
+    "value": "Traditionelle Bát Tràng men rạn og men tro er blyfri, højbrændte calciumsilikat-askeglasurer. Da men rạn er bevidst krakeleret over hele overfladen, kan uforseglede krakeléglasurer optage madrester eller fugt og bør forbeholdes dekorative eller rituelle genstande frem for opbevaring af sure fødevarer. Tør risskalaske og læsket kalk er ætsende og indeholder silica; brug handsker, øjenværn og åndedrætsværn ved håndtering af tørre råvarer."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "da",
+    "value": "Ptolemæiske og romerske kobberturkise fajanceglasurer viser undertiden mindre mængder blyoxid (0,25 vægt-% PbO i prøve 1; højere i blå eller opake gule antimonatvarianter) og dokumenteres her kun som historie uden nogen historisk blyholdig opskrift at blande. Brug kun verificerede blyfri alkalifritter og udfør migrationstest på kobberrige alkaliglasurer før kontakt med mad eller drikke. Bær åndedrætsværn ved blanding af tør kvarts og kobberoxid."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "da",
+    "value": "Den klare Gzhel-porcelænsglasur er blyfri. Støv fra rå kvarts, feldspat og kaolin indeholder respirabelt krystallinsk silica; underglasurpigmenter med koboltoxid er giftige ved indånding som støv. Bland vådt og bær åndedrætsværn."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "da",
+    "value": "Højbrændte kalk-alkali-porcelænsglasurer (SiO2/Al2O3 flusset med CaO, K2O og Na2O ved kegle 9–11) er blyfri og egnede til fødevarekontakt på kaffe- og tekar. Støv fra rå feldspat, kvarts og kaolin indeholder respirabelt krystallinsk silica; bland vådt og bær åndedrætsværn."
+  },
+  {
+    "slug": "iznik",
+    "field": "safety",
+    "lang": "da",
+    "value": "Den historiske glasur indeholder 25–50 % blyoxid. Glazecalc viser dens analyse kun som historie og tilbyder hverken nogen blyråvare eller nogen opskrift til den. Blyglasurer kan afgive bly til mad og drikke, og ufrittede blyforbindelser er giftige at håndtere, indånde eller brænde."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "da",
+    "value": "Traditionelle Jaipur-glasurer fra før reformen indeholdt giftigt blyoxid (PbO) og er usikre til mad eller drikke; brug kun dokumenterede blyfri opskrifter på brugsgenstande, og udfør migrationstest på kobber- eller koboltdekorerede emner før fødevarekontakt. Borax, borsyre og kaliumnitrat (salpeter) er vandopløselige og smeltes traditionelt på forhånd til en bratkølet glasfritte før formaling; brug øjenværn, handsker og åndedrætsværn mod silica- og boratstøv."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "da",
+    "value": "Historiske iranske bly-alkali-turkisglasurer på kvartsmasse indeholder omkring 32 vægt-% PbO sammen med kobber- og tinoxider og dokumenteres strengt som historie uden nogen blyopskrift til blanding. Rå blyforbindelser er stærkt giftige og afgiver bly til sure fødevarer eller drikke. Brug kun verificerede blyfri opskrifter og udfør migrationstest på kobberholdige glasurer til spiseservice."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "da",
+    "value": "Historiske Multan- og Hala-kashigari-keramikfritter samt grønne og gule moguliske fliseglasurer indeholdt giftigt blyoxid (PbO). Glazecalc giver ingen blyopskrift til blanding. Rå blyforbindelser er giftige at håndtere, indånde og brænde, og blyglasurer kan afgive bly til mad eller drikke; brug kun verificerede blyfri opskrifter og udfør migrationstest på kobberholdige glasurer før fødevarekontakt."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "da",
+    "value": "Historisk portugisisk tinglaseret fajance importeret til Ngongo Mbata anvendte blyrige silikatglasurer (omkring 39,9 vægt-% PbO i TRL011/09) og dokumenteres strengt som historie uden nogen blyopskrift til blanding. Rå blyoxider er giftige ved indtagelse og indånding og afgiver let bly til syreholdige fødevarer; brug kun dokumenterede blyfri glasurer gjort dækkende med tin på spiseservice."
+  },
+  {
+    "slug": "oribe",
+    "field": "safety",
+    "lang": "da",
+    "value": "Kobber afgives mere fra en glasur, der er letflydende eller underbrændt: få lavet en laboratorieprøvning af afgivelse af metaller på ethvert emne til mad eller drikke, eller hold Oribe væk fra de flader, der kommer i berøring med dem. Kobberoxid og de andre tørre råvarer er skadelige at indånde: bland vådt, bær handsker og åndedrætsværn. Brænding i reduktion giver kulilte, så sørg for godt aftræk fra ovnen. Våd træaske, hvis askeversionen prøves, er ætsende."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "da",
+    "value": "Blyfri højbrændt vulkansk askeglasur. Sigtet og formalet vulkansk aske fra Mount Pinatubo indeholder fint respirabelt støv af krystallinsk og glasagtig silica; bær partikelfiltrerende åndedrætsværn, øjenværn og handsker ved sigtning eller blanding af rå askevællinger."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "da",
+    "value": "Traditionel Sawankhalok-celadon er en blyfri, højbrændt calciumsilikat-træaskeglasur. Tør træaske er ætsende, og lerarter indeholder krystallinsk silica; brug handsker, øjenværn og åndedrætsværn ved afvejning af tørre råvarer, og bland vådt."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "da",
+    "value": "Blyfri glasur. Feldspat, kvarts og kaolin indeholder respirabelt krystallinsk silica; bland vådt og bær et tætsluttende partikelfiltrerende åndedrætsværn ved afvejning af tørre pulvere."
+  },
+  {
+    "slug": "shino",
+    "field": "safety",
+    "lang": "da",
+    "value": "Feldspat indeholder fri silica, og Kamado-feldspat er rig på kvarts: bland den vådt, og bær åndedrætsværn over for det tørre pulver. Nogle moderne Shino-glasurer med kulfangst (carbon trap) tilsætter soda, lithium- eller bariumråvarer. Soda er ætsende, og en glasur med barium eller lithium skal have en laboratorieprøvning af afgivelse af metaller, før den kommer i berøring med mad eller drikke. Glasuren af feldspat alene her indeholder intet af dette."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "da",
+    "value": "Historisk Talavera Poblana-glasur beror på blyoxid (26,0 % PbO i den citerede analyse af hvid glasur fra Puebla). Glazecalc viser dens analyse kun som historie og tilbyder ingen blyråvare eller blandbar blyopskrift. Blyforbindelser er giftige at håndtere, indånde eller brænde, og blyglasurer kan afgive bly til mad og drikke."
+  },
+  {
+    "slug": "ababi-basalt-glaze",
+    "field": "safety",
+    "lang": "it",
+    "value": "Formula di smalto senza piombo; gli smalti cristallini o opachi contenenti zinco possono cedere zinco a contatto con acidi alimentari forti e dovrebbero essere sottoposti a una prova di cessione prima dell’uso su superfici a contatto con gli alimenti. Le polveri di basalto grezzo, feldspato, silice e caolino contengono silice cristallina respirabile; indossare una maschera filtrante quando si miscelano ingredienti secchi."
+  },
+  {
+    "slug": "abuja-stoneware-celadon",
+    "field": "safety",
+    "lang": "it",
+    "value": "Smalto senza piombo. Il feldspato, la silice e l’argilla grezza contengono silice cristallina respirabile; impastare a umido e indossare una maschera filtrante antipolvere ben aderente durante la pesatura delle polveri secche."
+  },
+  {
+    "slug": "albany-slip",
+    "field": "safety",
+    "lang": "it",
+    "value": "L’Albany Slip grezzo contiene silice cristallina libera (quarzo). Evitare di respirare la polvere secca: impastare a umido o indossare una maschera filtrante antipolvere ben aderente durante la pesatura dell’argilla secca. Lo smalto cotto è privo di piombo e bario."
+  },
+  {
+    "slug": "bangladesh-porcelain-clear",
+    "field": "safety",
+    "lang": "it",
+    "value": "Gli smalti trasparenti per porcellana da esportazione rappresentati da Digitalfire G2926B sono completamente privi di piombo e cadmio per stoviglie a contatto con gli alimenti. La nefelina sienite, il caolino, la wollastonite e la silice a 325 mesh allo stato grezzo contengono polvere respirabile di silice cristallina; preparare le sospensioni a umido e indossare una maschera filtrante antipolvere durante la pesatura dei materiali secchi."
+  },
+  {
+    "slug": "bat-trang-men-ran",
+    "field": "safety",
+    "lang": "it",
+    "value": "I tradizionali smalti Bát Tràng men rạn e men tro sono smalti di cenere silico-calcica cotti ad alta temperatura e privi di piombo. Poiché il men rạn è deliberatamente cavillato su tutta la superficie, gli smalti craquelé non sigillati possono trattenere residui di cibo o umidità e sono più adatti a oggetti decorativi o rituali che alla conservazione di cibi acidi. La cenere secca di lolla di riso e la calce spenta sono caustiche e contengono silice; indossare guanti, protezione per gli occhi e una maschera filtrante quando si maneggiano materiali secchi."
+  },
+  {
+    "slug": "egyptian-faience",
+    "field": "safety",
+    "lang": "it",
+    "value": "Gli smalti turchesi al rame della faïence tolemaica e romana mostrano talvolta lievi tenori di ossido di piombo (0,25% in peso di PbO nel campione 1; maggiori nelle varianti blu o gialle coprenti all’antimoniato) e sono documentati qui esclusivamente a scopo storico, senza alcuna ricetta storica al piombo da preparare. Impiegare soltanto fritte alcaline verificate senza piombo ed eseguire prove di cessione sugli smalti alcalini ricchi di rame prima del contatto con cibi o bevande. Indossare una maschera filtrante durante la miscelazione di silice secca e ossido di rame."
+  },
+  {
+    "slug": "gzhel-porcelain",
+    "field": "safety",
+    "lang": "it",
+    "value": "Lo smalto trasparente per porcellana di Gzhel è privo di piombo. Le polveri grezze di quarzo, feldspato e caolino contengono silice cristallina respirabile; i pigmenti sottosmalto all’ossido di cobalto sono tossici se inalati come polvere. Mescolare a umido e indossare una maschera filtrante."
+  },
+  {
+    "slug": "harlaa-trade-porcelain",
+    "field": "safety",
+    "lang": "it",
+    "value": "Gli smalti per porcellana calce-alcali ad alta temperatura (SiO2/Al2O3 fusi con CaO, K2O e Na2O a cono 9–11) sono privi di piombo e idonei al contatto con gli alimenti su tazze da caffè e da tè. Le polveri grezze di feldspato, quarzo e caolino contengono silice cristallina respirabile; mescolare a umido e indossare una maschera filtrante."
+  },
+  {
+    "slug": "jaipur-blue-pottery",
+    "field": "safety",
+    "lang": "it",
+    "value": "Gli smalti tradizionali di Jaipur precedenti alla riforma contenevano ossido di piombo tossico (PbO) e non sono sicuri per cibi o bevande; utilizzare solo formulazioni verificate senza piombo sul vasellame d’uso e sottoporre a prove di cessione i pezzi decorati con rame o cobalto prima del contatto con gli alimenti. Borace, acido borico e nitrato di potassio (nitro) sono idrosolubili e vengono tradizionalmente prefusi in una fritta vetrosa temprata in acqua prima della macinazione; indossare protezioni per gli occhi, guanti e una maschera filtrante contro le polveri di silice e borati."
+  },
+  {
+    "slug": "kashan-turquoise",
+    "field": "safety",
+    "lang": "it",
+    "value": "Gli smalti turchesi storici iraniani piombo-alcalini contengono circa il 32% in peso di PbO insieme a ossidi di rame e stagno e sono documentati strettamente come storia, senza ricetta al piombo da miscelare. I composti grezzi del piombo sono altamente tossici e cedono piombo a cibi o bevande acidi. Usare solo formulazioni verificate senza piombo ed eseguire prove di cessione sugli smalti al rame per stoviglie."
+  },
+  {
+    "slug": "longquan-celadon",
+    "field": "safety",
+    "lang": "it",
+    "value": "Il celadon tradizionale di Longquan è uno smalto silicatico calce-alcalino senza piombo cotto ad alta temperatura. La pietra da porcellana secca, l’argilla zijin e il carbonato di calcio contengono silice cristallina o polvere alcalina fine; mescolare a umido e indossare una maschera antipolvere o una maschera filtrante adeguata quando si maneggiano polveri secche."
+  },
+  {
+    "slug": "multan-kashi",
+    "field": "safety",
+    "lang": "it",
+    "value": "Le fritte storiche da ceramica kashigari di Multan e Hala e gli smalti moghul verdi e gialli per piastrelle contenevano ossido di piombo tossico (PbO). Glazecalc non fornisce alcuna ricetta al piombo da miscelare. I composti grezzi del piombo sono velenosi da maneggiare, inalare e cuocere, e gli smalti al piombo possono cedere piombo a cibi o bevande; usare solo formulazioni verificate senza piombo ed eseguire prove di cessione sugli smalti al rame prima del contatto alimentare."
+  },
+  {
+    "slug": "ngongo-mbata-faience",
+    "field": "safety",
+    "lang": "it",
+    "value": "La storica maiolica portoghese smaltata allo stagno importata a Ngongo Mbata utilizzava smalti silicatici ad alto contenuto di piombo (circa il 39,9% in peso di PbO in TRL011/09) ed è documentata esclusivamente come storia, senza alcuna ricetta al piombo da preparare. Gli ossidi di piombo grezzi sono tossici per ingestione e inalazione e cedono facilmente piombo agli alimenti acidi; per stoviglie alimentari utilizzare solo smalti verificati senza piombo opacizzati allo stagno."
+  },
+  {
+    "slug": "oribe",
+    "field": "safety",
+    "lang": "it",
+    "value": "Il rame viene ceduto di più da uno smalto fluido o poco cotto: fare una prova di cessione su ogni pezzo destinato a cibi o bevande, oppure tenere l’Oribe lontano dalle superfici che li toccano. L’ossido di rame e gli altri materiali secchi sono nocivi da respirare: mescolare a umido, indossare guanti e una maschera filtrante. Una cottura in riduzione produce monossido di carbonio, quindi aerare bene il forno. La cenere di legna bagnata, se si prova la versione con la cenere, è caustica."
+  },
+  {
+    "slug": "pinatubo-volcanic-ash",
+    "field": "safety",
+    "lang": "it",
+    "value": "Smalto di cenere vulcanica ad alta temperatura senza piombo. La cenere vulcanica del Monte Pinatubo setacciata e macinata contiene polveri fini respirabili di silice cristallina e vetrosa; indossare una maschera filtrante antipolvere, protezione per gli occhi e guanti quando si setacciano o si miscelano sospensioni di cenere grezza."
+  },
+  {
+    "slug": "sawankhalok-celadon",
+    "field": "safety",
+    "lang": "it",
+    "value": "Il celadon tradizionale di Sawankhalok è uno smalto privo di piombo, cotto ad alta temperatura, a base di silicato di calcio e cenere di legna. La cenere di legna secca è caustica e le argille contengono silice cristallina; indossare guanti, protezione per gli occhi e una maschera filtrante durante la pesatura a secco e miscelare a umido."
+  },
+  {
+    "slug": "seger-porcelain",
+    "field": "safety",
+    "lang": "it",
+    "value": "Smalto privo di piombo. Feldspato, silice (quarzo) e caolino contengono silice cristallina respirabile; miscelare a umido e indossare una maschera filtrante antipolvere ben aderente durante la pesatura delle polveri secche."
+  },
+  {
+    "slug": "shino",
+    "field": "safety",
+    "lang": "it",
+    "value": "Il feldspato contiene silice libera, e il feldspato Kamado è ricco di quarzo: mescolarlo a umido e indossare una maschera filtrante per la polvere secca. Alcuni smalti Shino moderni a carbonio intrappolato aggiungono carbonato di sodio o materiali al litio o al bario. Il carbonato di sodio è caustico, e uno smalto con bario o litio richiede una prova di cessione prima di venire a contatto con cibi o bevande. Lo smalto di solo feldspato qui non ne contiene nessuno."
+  },
+  {
+    "slug": "talavera-poblana",
+    "field": "safety",
+    "lang": "it",
+    "value": "Lo smalto storico Talavera Poblana si basa sull’ossido di piombo (26,0% PbO nell’analisi citata dello smalto bianco di Puebla). Glazecalc mostra la sua analisi solo come storia e non offre alcun materiale al piombo né ricette al piombo da miscelare. I composti del piombo sono tossici da maneggiare, respirare o cuocere, e gli smalti al piombo possono cedere piombo a cibi e bevande."
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "language": "sv",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:limits.sets.glazecalc#235",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Glazecalc's own checks",
+      "backTranslation": "Glazecalc's own checks",
+      "translated": "Glazecalcs egna kontroller",
+      "proposedFix": "Egna kontroller i Glazecalc",
+      "rationale": "Uses genitive -s on Glazecalc ('Glazecalcs'), whereas sv.md §3 prefers leaving Glazecalc uninflected; same in limits.ownLimits (#266); clear and zero safety impact."
+    },
+    {
+      "id": "i18n-json:records:historical-biogenic-amorphous-silica-ash-produced-1nm3qs6#446",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying the high-silica backbone of traditional Bát Tràng men tro and men rạn ash glazes.",
+      "backTranslation": "Historical: biogenic ash of amorphous silica produced by burning Vietnamese rice husks, which provides the silica-rich backbone [stommen] in traditional ash glazes from Bát Tràng of the types men tro and men rạn.",
+      "translated": "Historisk: biogen aska av amorf kiseldioxid framställd genom förbränning av vietnamesiska risskal, som ger den kiselrika stommen i traditionella askglasyrer från Bát Tràng av typerna men tro och men rạn.",
+      "proposedFix": "Use 'kiseldioxidrika stommen' instead of 'kiselrika stommen' to distinguish SiO2 (kiseldioxid) from elemental silicon (kisel) per sv.md §1.",
+      "rationale": "Minor chemistry terminology polish in a historical material note; silica is correctly identified as 'amorf kiseldioxid' earlier in the same sentence."
+    },
+    {
+      "id": "i18n-json:records:high-iron-volcanic-basalt-quarry-powder-xtnndc#449",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-iron volcanic basalt quarry powder from Ababi, Karangasem Regency, Bali, Indonesia, used raw as the primary colorant, flux, and silica-alumina source in Indonesian Cone 8–10 basalt stoneware glazes. XRF oxide analysis and ignition loss are from Sundari et al. (2024), Table 3.",
+      "backTranslation": "Rock dust [Stenmjöl] of iron-rich volcanic basalt from Ababi, Karangasem, Bali, Indonesia, used raw as main colorant, flux and silica and alumina source in Indonesian basalt stoneware glazes at cone 8–10. The XRF oxide analysis and loss on ignition [glödgningsförlusten] come from Sundari et al. (2024), table 3.",
+      "translated": "Stenmjöl av järnrik vulkanisk basalt från Ababi, Karangasem, Bali, Indonesien, använt rått som huvudsakligt färgämne, flussmedel samt kiseldioxid- och aluminiumoxidkälla i indonesiska basaltstengodsglasyrer vid kägla 8–10. XRF-oxidanalysen och glödgningsförlusten kommer från Sundari et al. (2024), tabell 3.",
+      "proposedFix": "Prefer 'färgmedel' and 'glödförlusten' for consistency with sv.md §2.1–2.2.",
+      "rationale": "Uses valid synonyms ('färgämne', 'glödgningsförlusten') instead of the glossary's preferred 'färgmedel' and 'glödförlust'; completely intelligible."
+    },
+    {
+      "id": "i18n-json:records:warning-pq-corp-sds-01-2013-1oa3ykg#497",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Warning (PQ Corp SDS 01/2013): H315 causes skin irritation; H319 causes serious eye irritation.",
+      "backTranslation": "Warning [Varning] (PQ Corp SDS 01/2013): H315 irritates the skin; H319 causes serious eye irritation.",
+      "translated": "Varning (PQ Corp SDS 01/2013): H315 irriterar huden; H319 orsakar allvarlig ögonirritation.",
+      "proposedFix": "Varning (PQ Corp säkerhetsdatablad 01/2013): H315 irriterar huden; H319 orsakar allvarlig ögonirritation.",
+      "rationale": "Leaves 'SDS' untranslated here while neighboring records spell out 'säkerhetsdatablad'; hazard codes and meaning are fully accurate."
+    },
+    {
+      "id": "i18n-json:regions:dust-masks-for-work-in-korea-s8e7ic#507",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Dust masks for work in Korea (방진마스크) carry the KOSHA safety certification mark (안전인증).",
+      "backTranslation": "Dust masks [Dammasker] for work in Korea (방진마스크) carry the KOSHA safety certification mark (안전인증).",
+      "translated": "Dammasker för arbete i Korea (방진마스크) bär säkerhetscertifieringsmärket KOSHA (안전인증).",
+      "proposedFix": "Prefer 'Andningsskydd mot damm' to match the Japan entry (#503) and sv.md §2.7.",
+      "rationale": "Uses 'Dammasker' in the Korea/Taiwan/China/India region notes (#507, #509, #513, #520) where EN says 'Dust masks', though the standard codes and filtering percentages clarify they are certified particulate respirators."
+    },
+    {
+      "id": "mail:mail:SECOND_STEP_UNFINISHED.text#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Resetting your password by email shuts that person out: any sign-in they started ends, the password they know stops working, and codes work again.",
+      "backTranslation": "Resetting the password via email ends this: their incomplete sign-ins cease, they no longer have the password and the codes work again.",
+      "translated": "Att återställa lösenordet via e-post avslutar detta: deras ofullbordade inloggningar upphör, de har inte längre lösenordet och koderna fungerar igen.",
+      "proposedFix": "Att återställa lösenordet via e-post stänger ute personen: alla påbörjade inloggningar avbryts, lösenordet de känner till slutar fungera och koderna fungerar igen.",
+      "rationale": "Slightly looser phrasing ('de har inte längre lösenordet' vs 'the password they know stops working'), while the security remediation remains completely clear."
+    },
+    {
+      "id": "i18n-json:recipe:limits.notes.hesselberth-roy#236",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "John Hesselberth and Ron Roy's recommended limits for stable glazes on functional stoneware and porcelain, at cone 6 and cone 10.",
+      "backTranslation": "John Hesselberth's and Ron Roy's recommended limits for stable glazes on functional stoneware [stengods] and porcelain [porslin], at cone 6 and cone 10.",
+      "translated": "John Hesselberths och Ron Roys rekommenderade gränser för stabila glasyrer på funktionellt stengods och porslin, vid kägla 6 och kägla 10.",
+      "proposedFix": "Use 'bruksgods i stengods och porslin' instead of 'funktionellt stengods och porslin' per sv.md §2.3.",
+      "rationale": "Uses 'funktionellt' rather than 'bruksgods'; meaning is completely clear."
+    }
+  ]
+}

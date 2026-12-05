@@ -1,0 +1,38 @@
+[
+  {
+    "lang": "nl",
+    "material": "Cryolite",
+    "name": "Kryoliet",
+    "aliases": ["Cryoliet", "Natriumhexafluoraluminaat"]
+  },
+  {
+    "lang": "nl",
+    "material": "Fluorspar",
+    "name": "Vloeispaat",
+    "aliases": ["Fluoriet", "Calciumfluoride", "Fluorspaat"]
+  },
+  {
+    "lang": "sv",
+    "material": "Lead, Yellow",
+    "name": "Massikot",
+    "aliases": ["Blygult", "Gul blyoxid"]
+  },
+  {
+    "lang": "sv",
+    "material": "Potassium Bichromate",
+    "name": "Kaliumdikromat",
+    "aliases": ["Kaliumbikromat"]
+  },
+  {
+    "lang": "da",
+    "material": "Fluorspar",
+    "name": "Flusspat",
+    "aliases": ["Fluorit", "Calciumfluorid"]
+  },
+  {
+    "lang": "it",
+    "material": "Orthoclase",
+    "name": "Ortoclasio",
+    "aliases": ["Feldspato potassico", "Ortose"]
+  }
+]

@@ -1,0 +1,33 @@
+# Native-Reading Review Packet: Dutch (`nl`)
+
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L2
+- **Style Sheet:** [`docs/translations/nl.md`](../nl.md) (`0` `Native check` hits, `13` `No source` hits)
+- **Mail Coverage:** 59 / 59 strings
+- **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `8` minor; model `gemini-4-neon-xhigh`, audited `2026-12-04`)
+
+---
+
+## Priority 1 — Safety, Negation & Automated Findings
+
+No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
+
+### Tier 3 Semantic Safety Audit (P0)
+
+- **Report:** `docs/translations/proof/reports/nl-p0.json` | **Model:** `gemini-4-neon-xhigh` | **Audited:** `2026-12-04`
+- **Counts:** 0 critical, 0 major, 8 minor (8 total open)
+- **[MINOR]** `i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447` (`terminology`) — EN: "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011)." — Back-translation: "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona district, Bangladesh. The XRF oxide values are reported on a calcined basis without LOI [untranslated abbr.] (Mousharraf et al., 2011)." — Note: English abbreviation LOI is left untranslated here while the nl style sheet and neighboring records use 'gloeiverlies'; no safety impact. — Suggested fix: `Kwartsrijke sedimentaire kaolinitische witte klei uit Bijoypur in het district Netrokona, Bangladesh. De XRF-oxidewaarden zijn opgegeven op gecalcineerde basis zonder gloeiverlies (Mousharraf et al., 2011).`
+- **[MINOR]** `i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450` (`terminology`) — EN: "Quartz-albite-spodumene pegmatite mineral-processing co-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes." — Back-translation: "By-product of the mineral processing of quartz-albite-spodumene pegmatite from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits [tegelfrittes] and matte glazes." — Note: Plural 'tegelfrittes' deviates slightly from the style-sheet plural 'fritten' used throughout the rest of the Dutch UI; clear and unambiguous. — Suggested fix: `Bijproduct van de minerale verwerking van kwarts-albiet-spodumeenpegmatiet uit Minas Gerais, Brazilië, door Coelho et al. (2016) gedocumenteerd als lithiumhoudend veldspaatachtig smeltmiddel in Braziliaanse keramische tegelfritten en matte glazuren.`
+- **[MINOR]** `i18n-json:records:not-classified-no-signal-word-pq-15z5e2g#497` (`terminology`) — EN: "Not classified (no signal word; PQ Corp SDS 01/2013); avoid breathing the dust." — Back-translation: "Not classified (no signal word; PQ Corp SDS [untranslated] 01/2013); avoid inhaling the dust." — Note: Leaves 'SDS' untranslated instead of 'VIB' used across all other records; minor consistency issue only. — Suggested fix: `Niet ingedeeld (geen signaalwoord; VIB van PQ Corp 01/2013); vermijd het inademen van het stof.`
+- **[MINOR]** `guide:safe-mixing:materials#833` (`terminology`) — EN: "Fluorspar, cryolite, lepidolite | Release fluorine gases in firing; fluorspar also irritates skin." — Back-translation: "Fluorspar [fluorspaat], cryolite, lepidolite | Give off fluorine gases during firing; fluorspar also irritates the skin." — Note: Uses 'Fluorspaat' in the materials table while the kiln section immediately above (#832) and nl.md use 'vloeispaat'; both are valid Dutch terms. — Suggested fix: `Vloeispaat, kryoliet, lepidoliet | Geven fluorgassen af tijdens het stoken; vloeispaat irriteert ook de huid.`
+- **[MINOR]** `guide:home-safety:handmade-ware#824` (`terminology`) — EN: "metals dissolving out of the fired glaze into food or drink ... Only a leach test of the fired piece can." — Back-translation: "metals that dissolve out of the fired [gebakken] glaze into food or drink ... Only a migration test of the fired [gebakken] piece can do that." — Note: Mixes 'gebakken' and 'gestookt' within the same section; nl.md accepts 'gebakken' for fired pottery/clay while preferring 'gestookt' for glazes. — Suggested fix: `Prefer 'gestookte glazuur' for fired glazes where consistent with 'gestookt' elsewhere in the same section.`
+- **[MINOR]** `mail:auth-password-change:body#909` (`naturalness`) — EN: "If it wasn't you, someone has access to your account. Changing your password now shuts that person out: they are signed out and the password they know stops working." — Back-translation: "If it was not you [u], someone has access to your [uw] account. Changing your [uw] password now puts an end to this: they are signed out and that person no longer has the password." — Note: Slightly looser phrasing ('heeft het wachtwoord niet meer' vs 'the password they know stops working'), though the security remediation instruction remains completely clear. — Suggested fix: `Was u het niet, dan heeft iemand toegang tot uw account. Nu uw wachtwoord wijzigen sluit die persoon buiten: diegene wordt afgemeld en het wachtwoord dat diegene kent werkt niet meer.`
+- **[MINOR]** `mail:auth-email-change-old:body#899` (`naturalness`) — EN: "Nothing has changed yet: until that link is opened, this address is still on the account." — Back-translation: "Nothing has changed yet: until that link is opened, this address remains linked to the account." — Note: Natural Dutch security phrasing ('aan het account gekoppeld') faithfully preserves the security semantics. — Suggested fix: `Acceptable as written; minor phrasing note only.`
+- **[MINOR]** `i18n-json:records:a-typical-analysis-from-one-supplier-1weoz6p#435` (`naturalness`) — EN: "The supplier''s figures add up to 97.1%, so the 2.9% they leave out is counted here as lost on firing, with its LOI of 1.7%." — Back-translation: "The supplier's figures add up to 97.1%, so the 2.9% that they omit is counted here as loss on ignition, with a loss on ignition of 1.7%." — Note: Repeats 'gloeiverlies' twice for 'lost on firing' and 'LOI'; meaning is faithful and poses no safety risk. — Suggested fix: `De cijfers van de leverancier komen samen op 97,1%, dus de 2,9% die ze weglaten, wordt hier bij het gloeiverlies van 1,7% opgeteld als verlies bij het stoken.`
+
+## Priority 2 — Flagged `Native check` Glossary Rows
+
+No `Native check` glossary table rows found; check prose notes in the style sheet if any.
+
+## Priority 3 — Spellcheck & Fit Warnings
+
+- **Spellcheck (1A):** 0 probable typos, 1544 frequent unknown tokens.

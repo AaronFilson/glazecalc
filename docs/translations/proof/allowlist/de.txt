@@ -43,6 +43,7 @@ Außenseiten
 Authenticator
 Azulejo
 Baral
+Bariumkarbonat
 Bas
 Basalts
 batch
@@ -52,6 +53,7 @@ Bernard
 biscuit
 blasige
 Blauere
+Bleioxide
 Bleitest
 Bluttest
 Boraten
@@ -138,6 +140,7 @@ Feuerwehr
 Filsons
 Fire
 Fluorsid
+Fluorit
 Flussmittels
 flux
 food
@@ -225,6 +228,8 @@ Irdenwaren
 ittel
 Jahan
 Jh
+Kaliumcarbonat
+Kaliumkarbonat
 Kaliums
 kalzinierte
 kalziniertem
@@ -388,6 +393,7 @@ Standardrohstoff
 Standardrohstoffen
 Steinzeugs
 stof
+Strontiumkarbonat
 Tab
 Technology
 Temp

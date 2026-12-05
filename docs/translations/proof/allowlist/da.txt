@@ -31,6 +31,7 @@ Axner
 azulejo
 Azur
 Baral
+Bariumcarbonat
 barnets
 Bartletts
 Bearer
@@ -40,6 +41,7 @@ biscuit
 Blackwattles
 blåere
 blommegrøn
+Blygult
 borrige
 borsilikatfritte
 brændekurven
@@ -178,9 +180,13 @@ Jingdezhens
 json
 Kádar
 kalifeldspats
+Kaliumbichromat
+Kaliumcarbonat
 kaliumkarbonat
+Kaliumnitrat
 Kasama
 Kashi
+Kastorit
 Katō
 kegleholder
 kema
@@ -189,6 +195,7 @@ keramikskoler
 khar
 kighullerne
 kilns
+Kinasten
 klinikker
 knapperne
 kobberfarven
@@ -243,6 +250,7 @@ Mongo
 Multani
 muskovit
 naked
+Natriumnitrat
 Natrun
 nce
 Nephelin
@@ -341,12 +349,14 @@ skills
 soak
 søhandelens
 sprøjtetågen
+Spodumen
 Spruce
 standardråvare
 stavform
 stikket
 stk
 Stricks
+Strontiumcarbonat
 Stulls
 Suleja
 Sumbi

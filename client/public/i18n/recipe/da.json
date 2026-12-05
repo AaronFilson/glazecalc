@@ -483,7 +483,7 @@
     "expansionRises": "Den beregnede udvidelse stiger fra {was} til {now}.",
     "expansionRisesProbably": "Hvis den gamle glasur lige akkurat passede til leret, vil denne sandsynligvis krakelere, sommetider uger senere.",
     "expansionRisesMay": "Hvis den gamle glasur lige akkurat passede til leret, kan denne krakelere, sommetider uger senere.",
-    "expansionRisesFix": "Krakelering svækker kar og frarådes på overflader, der kommer i kontakt med fødevarer. At bytte noget af soda og potaske ud med flusmidler med lavere udvidelse (bor, lithium, magnesium eller calcium) sænker den termiske udvidelse; af og til foreslås det at tilføje silica, men kilderne er uenige.",
+    "expansionRisesFix": "Krakelering svækker kar og frarådes på overflader, der kommer i kontakt med fødevarer. At bytte noget af natrium og kalium ud med flusmidler med lavere udvidelse (bor, lithium, magnesium eller calcium) sænker den termiske udvidelse; af og til foreslås det at tilføje silica, men kilderne er uenige.",
     "expansionFalls": "Den beregnede udvidelse falder fra {was} til {now}. Lidt lavere modstår som regel krakelering bedre.",
     "expansionFallsProbably": "Meget lavere vil sandsynligvis skalle af, med skarpe skår fra rande og kanter.",
     "expansionFallsCan": "Meget lavere kan skalle af, med skarpe skår fra rande og kanter.",
@@ -705,7 +705,7 @@
     "skip": {
       "lead": "Glazecalc kan ikke sammenligne denne glasurs kemi med dens brænding: en stor del af dens smelte kommer fra bly, som de offentliggjorte tal, denne kontrol bruger, ikke dækker.",
       "lithium": "Glazecalc kan ikke sammenligne denne glasurs kemi med dens brænding: en stor del af dens smelte kommer fra lithium, som de offentliggjorte tal, denne kontrol bruger, ikke dækker.",
-      "alkali": "Glazecalc kan ikke sammenligne denne glasurs kemi med dens brænding: en stor del af dens smelte kommer fra soda og potaske, som de offentliggjorte tal, denne kontrol bruger, ikke dækker.",
+      "alkali": "Glazecalc kan ikke sammenligne denne glasurs kemi med dens brænding: en stor del af dens smelte kommer fra natrium og kalium, som de offentliggjorte tal, denne kontrol bruger, ikke dækker.",
       "zinc": "Glazecalc kan ikke sammenligne denne glasurs kemi med dens brænding: den har meget zink, som krystalglasurer har, hvilket de offentliggjorte tal, denne kontrol bruger, ikke dækker.",
       "notGlaze": "Glazecalc kan ikke sammenligne denne glasurs kemi med dens brænding: dens formel er ikke en almindelig glasurs (meget lidt eller meget silica, eller mange farvende oxider), så de offentliggjorte tal, denne kontrol bruger, passer ikke.",
       "process": "Glazecalc kan ikke sammenligne denne glasurs kemi med dens brænding: den er til en {process, select, raku {raku-brænding} salt {saltbrænding} soda {sodabrænding} wood {træbrænding} other {gruebrænding}}, hvor ovnen står for en del af glaseringen, hvilket de offentliggjorte tal, denne kontrol bruger, ikke dækker.",
