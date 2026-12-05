@@ -1,0 +1,62 @@
+{
+  "language": "lt",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "famous-glaze:bat-trang-men-ran:safety#842",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Bát Tràng men rạn and men tro are lead-free, high-fired calcium-silicate ash glazes. Because men rạn is deliberately crazed across its surface, unsealed crackle glazes can harbor food residue or moisture and are best reserved for decorative or ritual wares rather than acidic food storage. Dry rice-husk ash and slaked lime are caustic and contain silica; wear gloves, eye protection, and a respirator when handling dry materials.",
+      "backTranslation": "Traditional Bát Tràng men rạn and men tro are lead-free, high-fired calcium silicate ash glazes. Because men rạn is deliberately crazed across the entire surface, unsealed crackle glazes can trap food residue or moisture, so they are best suited for decorative or ritual vessels rather than holding acidic food. Dry rice husk ash and slaked lime are caustic and contain silicon dioxide; wear gloves, eye protection, and a respirator when handling dry materials.",
+      "translated": "Tradicinės Bát Tràng men rạn ir men tro yra bešvinės, aukštoje temperatūroje degtos kalcio silikato pelenų glazūros. Kadangi men rạn yra sąmoningai suaižėjusi per visą paviršių, neužsandarintos krakliūro glazūros gali kaupti maisto likučius ar drėgmę, todėl geriausiai tinka dekoratyviniams ar ritualiniams indams, o ne rūgščiam maistui laikyti. Sausi ryžių lukštų pelenai ir gesintos kalkės yra ėsdinantys ir turi silicio dioksido; dirbdami su sausomis medžiagomis mūvėkite pirštines, dėvėkite akių apsaugą ir respiratorių.",
+      "proposedFix": "Tradicinės Bát Tràng men rạn ir men tro yra bešvinės, aukštoje temperatūroje degtos kalcio silikato pelenų glazūros. Kadangi men rạn yra sąmoningai suaižėjusi per visą paviršių, neužsandarintos kraklės glazūros gali kaupti maisto likučius ar drėgmę, todėl geriausiai tinka dekoratyviniams ar ritualiniams indams, o ne rūgščiam maistui laikyti. Sausi ryžių lukštų pelenai ir gesintos kalkės yra ėsdinantys ir turi silicio dioksido; dirbdami su sausomis žaliavomis mūvėkite pirštines, dėvėkite akių apsaugą ir respiratorių.",
+      "rationale": "Uses 'krakliūro' and 'medžiagomis' rather than lt.md 2.5/2.2 'kraklės' and 'žaliavomis'; safety meaning on crazing, caustic ash/lime, silica, and PPE is accurate."
+    },
+    {
+      "id": "famous-glaze:jaipur-blue-pottery:safety#847",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Pre-reform traditional Jaipur glazes contained toxic lead oxide (PbO) and are unsafe for food or drink; use only verified lead-free formulations on utilitarian ware, and leach-test copper- or cobalt-decorated pieces before food contact. Borax, boric acid, and potassium nitrate (Niter) are water-soluble and traditionally pre-melted into a quenched glass frit before grinding; wear eye protection, gloves, and a respirator against silica and borate dust.",
+      "backTranslation": "Pre-reform traditional Jaipur glazes contained toxic lead oxide (PbO) and are unsafe for food or drinks; for domestic ware use only tested lead-free formulations, and check copper- or cobalt-decorated pieces with a leaching test before food contact. Borax, boric acid, and potassium nitrate (saltpeter) are water-soluble and are traditionally melted into a water-quenched glass frit before grinding; wear eye protection, gloves, and a respirator against silicon dioxide and borate dust.",
+      "translated": "Iki reformos naudotos tradicinės Džaipuro glazūros turėjo toksiško švino oksido (PbO) ir yra nesaugios maistui ar gėrimams; buitiniams indams naudokite tik patikrintas bešvines formuluotes, o variu ar kobaltu dekoruotus dirbinius prieš sąlytį su maistu patikrinkite išplovimo testu. Boraksas, boro rūgštis ir kalio nitratas (salietra) yra tirpūs vandenyje ir prieš malimą tradiciškai išlydomi į vandenyje grūdintą stiklo fritą; dėvėkite akių apsaugą, pirštines ir respiratorių nuo silicio dioksido ir boratų dulkių.",
+      "proposedFix": "Iki reformos naudotos tradicinės Džaipuro glazūros turėjo toksiško švino oksido (PbO) ir yra nesaugios maistui ar gėrimams; buitiniams indams naudokite tik patikrintas bešvines receptūras, o variu ar kobaltu dekoruotiems dirbiniams prieš sąlytį su maistu atlikite metalų išsiskyrimo tyrimą. Boraksas, boro rūgštis ir kalio nitratas (salietra) yra tirpūs vandenyje ir prieš malimą tradiciškai išlydomi į vandenyje grūdintą stiklo fritą; dėvėkite akių apsaugą, pirštines ir respiratorių nuo silicio dioksido ir boratų dulkių.",
+      "rationale": "Uses 'formuluotes' and 'išplovimo testu' instead of lt.md 2.5 'metalų išsiskyrimo tyrimą'; all lead, borate, and PPE safety guidance is accurate."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historical Iranian lead-alkali turquoise quartz-frit glazes contain about 32 wt % PbO along with copper and tin oxides, so they are presented strictly as history without a lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drinks. For tableware use only tested lead-free formulas and perform a leaching test on copper-containing glazes.",
+      "translated": "Istorinėse Irano švino-šarmų turkio kvarco fritos glazūrose yra apie 32 masės % PbO kartu su vario ir alavo oksidais, todėl jos pateikiamos griežtai tik kaip istorija be švino recepto maišymui. Žaliaviniai švino junginiai yra labai toksiški ir išsiplauna į rūgštų maistą ar gėrimus. Stalo indams naudokite tik patikrintas bešvines formules ir atlikite vario turinčių glazūrų išplovimo testą.",
+      "proposedFix": "Istorinėse Irano švino-šarmų turkio kvarco frito glazūrose yra apie 32 masės % PbO kartu su vario ir alavo oksidais, todėl jos pateikiamos griežtai tik kaip istorija be švino recepto maišymui. Nefrituoti švino junginiai yra labai toksiški ir išsiskiria į rūgštų maistą ar gėrimus. Stalo indams naudokite tik patikrintas bešvines formules ir atlikite vario turinčių glazūrų metalų išsiskyrimo tyrimą.",
+      "rationale": "Uses feminine 'fritos' in 'kvarco fritos' and 'išplovimo testą' rather than masculine 'frito' and 'metalų išsiskyrimo tyrimą'; lead toxicity and food-contact warning are accurate."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:safety#849",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "backTranslation": "Traditional Longquan celadon is a lead-free high-temperature lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silicon dioxide or fine alkaline dust; mix wet and wear an appropriate dust mask [dulkių kaukę] or respirator when working with dry powders.",
+      "translated": "Tradicinis Longčuano seladonas yra bešvinė aukštos temperatūros kalkių-šarmų silikatinė glazūra. Sausas porceliano akmuo, zijin molis ir kreida turi kristalinio silicio dioksido arba smulkių šarminių dulkių; maišykite šlapiai ir dirbdami su sausais milteliais dėvėkite tinkamą dulkių kaukę arba respiratorių.",
+      "proposedFix": "Tradicinis Longciuano seladonas yra bešvinė aukštos temperatūros kalkių-šarmų silikatinė glazūra. Sausas porceliano akmuo, zijin molis ir kreida turi kristalinio silicio dioksido arba smulkių šarminių dulkių; maišykite šlapiai ir dirbdami su sausais milteliais dėvėkite tinkamą dulkių kaukę arba respiratorių.",
+      "rationale": "Uses 'Longčuano' instead of lt.md 2.2 transcription 'Longciuano'; silica dust and PPE advice is accurate."
+    },
+    {
+      "id": "mail:mail:SECOND_STEP_UNFINISHED.text#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone entered the right password for the Glazecalc account {account}, but did not finish the second step of signing in. Your second step kept them out.\n\nIf this was you, there is nothing else to do. If not, someone knows your password: change it right away. You can reset it at {forgot}\n\nAfter 10 wrong codes from an authenticator app, codes are refused for an hour; after 10 more, for a day; and then for a week each time. A passkey or a recovery code still works while codes are refused. Resetting your password by email shuts that person out: any sign-in they started ends, the password they know stops working, and codes work again.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone entered the correct password for Glazecalc account {account}, but did not complete the second sign-in step. Your second step stopped them.\n\nIf this was you, nothing more needs to be done. If not, someone knows your password: change it immediately. You can reset it here: {forgot}\n\nAfter 10 wrong codes from the authenticator app, codes are rejected for an hour; after another 10 – for a day; thereafter for a week each time. While codes are rejected, a passkey or recovery code still works. Resetting the password by email ends this: that person's unfinished sign-ins are terminated, they no longer have the password, and codes work again.\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Kažkas įvedė teisingą Glazecalc paskyros {account} slaptažodį, bet neužbaigė antro prisijungimo žingsnio. Jūsų antras žingsnis jį sustabdė.\n\nJei tai buvote jūs, daugiau nieko daryti nereikia. Jei ne, kažkas žino jūsų slaptažodį: nedelsdami jį pakeiskite. Atkurti jį galite čia: {forgot}\n\nPo 10 neteisingų kodų iš autentifikavimo programos kodai atmetami valandai; po dar 10 – parai; vėliau kaskart savaitei. Kol kodai atmetami, prieigos raktas arba atkūrimo kodas vis dar veikia. Slaptažodžio atkūrimas el. paštu tai nutraukia: to asmens nebaigti prisijungimai nutraukiami, jis nebeturi slaptažodžio, o kodai vėl veikia.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Kažkas įvedė teisingą Glazecalc paskyros {account} slaptažodį, bet neužbaigė antro prisijungimo žingsnio. Jūsų antras žingsnis jį sustabdė.\n\nJei tai buvote jūs, daugiau nieko daryti nereikia. Jei ne, kažkas žino jūsų slaptažodį: nedelsdami jį pakeiskite. Atkurti jį galite čia: {forgot}\n\nPo 10 neteisingų kodų iš autentifikavimo programos kodai atmetami valandai; po dar 10 – parai; vėliau kaskart savaitei. Kol kodai atmetami, prieigos raktas arba atkūrimo kodas vis dar veikia. Slaptažodžio atkūrimas el. paštu užkerta kelią tam asmeniui: jo pradėti prisijungimai nutraukiami, jo žinomas slaptažodis nebeveikia, o kodai vėl veikia.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'jis nebeturi slaptažodžio' loosely paraphrases 'the password they know stops working' as 'they no longer have the password'; security meaning is preserved."
+    }
+  ]
+}

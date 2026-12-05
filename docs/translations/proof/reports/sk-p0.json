@@ -1,0 +1,51 @@
+{
+  "language": "sk",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Sedimentary kaolinitic white clay rich in quartz from Bijoypur in Netrokona district in Bangladesh. XRF oxide values are reported on a calcined basis without LOI (Mousharraf et al., 2011).",
+      "translated": "Sedimentárny kaolinitický biely íl bohatý na kremeň z Bijoypuru v okrese Netrokona v Bangladéši. Hodnoty oxidov z XRF sú uvedené na kalcinovanej báze bez LOI (Mousharraf et al., 2011).",
+      "proposedFix": "Sedimentárny kaolinitický biely íl bohatý na kremeň z Bijoypuru v okrese Netrokona v Bangladéši. Hodnoty oxidov z XRF sú uvedené na kalcinovanej báze bez SŽ (Mousharraf et al., 2011).",
+      "rationale": "Keeps English 'LOI' instead of Slovak 'SŽ' (strata žíhaním) per sk.md 2.1."
+    },
+    {
+      "id": "famous-glaze:bat-trang-men-ran:safety#842",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Bát Tràng men rạn and men tro are lead-free, high-fired calcium-silicate ash glazes. Because men rạn is deliberately crazed across its surface, unsealed crackle glazes can harbor food residue or moisture and are best reserved for decorative or ritual wares rather than acidic food storage. Dry rice-husk ash and slaked lime are caustic and contain silica; wear gloves, eye protection, and a respirator when handling dry materials.",
+      "backTranslation": "Traditional Bát Tràng men rạn and men tro glazes are lead-free, high-fired calcium-silicate ash glazes. Because men rạn is deliberately cracked [crazed] over the entire surface, unsealed crackle glazes can trap food residues or moisture and are better suited for decorative or ritual vessels than for storing acidic foods. Dry rice husk ash and slaked lime are caustic and contain silicon dioxide [silica]; wear gloves, eye protection, and a respirator when handling dry raw materials.",
+      "translated": "Tradičné glazúry Bát Tràng men rạn a men tro sú bezolovnaté, vysoko pálené vápenatokremičitanové popolové glazúry. Keďže je men rạn zámerne popraskaná po celom povrchu, neuzavreté krakelované glazúry môžu zachytávať zvyšky jedla alebo vlhkosť a sú vhodnejšie na dekoratívne či rituálne nádoby než na uchovávanie kyslých potravín. Suchý popol z ryžových pliev a hasené vápno sú žieravé a obsahujú oxid kremičitý; pri manipulácii so suchými surovinami noste rukavice, ochranu očí a respirátor.",
+      "proposedFix": "Tradičné glazúry Bát Tràng men rạn a men tro sú bezolovnaté, vysoko pálené vápenatokremičitanové popolové glazúry. Keďže je men rạn zámerne trhlinkovaná po celom povrchu, neuzavreté glazúry craquelé môžu zachytávať zvyšky jedla alebo vlhkosť a sú vhodnejšie na dekoratívne či rituálne nádoby než na uchovávanie kyslých potravín. Suchý popol z ryžových šupiek a hasené vápno sú žieravé a obsahujú oxid kremičitý; pri manipulácii so suchými surovinami noste rukavice, ochranu očí a respirátor.",
+      "rationale": "Uses 'ryžových pliev' and 'krakelované' rather than 'ryžových šupiek' and 'craquelé'; safety advice on caustic ash/lime, silica, and PPE is accurate."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historical Iranian lead-alkali turquoise frit glazes contain around 32 wt. % PbO along with copper and tin oxides and are documented strictly as history with no leaded recipe for mixing. Raw lead compounds are highly toxic and leach into acidic foods or drinks. For tableware use only verified lead-free formulations and perform a leaching test on glazes containing copper.",
+      "translated": "Historické iránske olovnato-alkalické tyrkysové fritové glazúry obsahujú okolo 32 hm. % PbO spolu s oxidmi medi a cínu a sú dokumentované prísne ako história bez olovnatej receptúry na miešanie. Surové zlúčeniny olova sú vysoko toxické a vylúhujú sa do kyslých jedál alebo nápojov. Na riad používajte len overené bezolovnaté zloženia a pri glazúrach s obsahom medi urobte skúšku vylúhovania.",
+      "proposedFix": "Historické iránske olovnato-alkalické tyrkysové fritové glazúry obsahujú okolo 32 hm. % PbO spolu s oxidmi medi a cínu a sú dokumentované prísne ako história bez olovnatej receptúry na miešanie. Nefritované zlúčeniny olova sú vysoko toxické a vylúhujú sa do kyslých jedál alebo nápojov. Na riad používajte len overené bezolovnaté zloženia a pri glazúrach s obsahom medi urobte skúšku vylúhovania kovov.",
+      "rationale": "Uses 'Surové zlúčeniny olova' rather than sk.md 2.1 'Nefritované zlúčeniny olova'; lead toxicity and leach-testing guidance are accurate."
+    },
+    {
+      "id": "mail:mail:SECOND_STEP_UNFINISHED.text#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone entered the right password for the Glazecalc account {account}, but did not finish the second step of signing in. Your second step kept them out.\n\nIf this was you, there is nothing else to do. If not, someone knows your password: change it right away. You can reset it at {forgot}\n\nAfter 10 wrong codes from an authenticator app, codes are refused for an hour; after 10 more, for a day; and then for a week each time. A passkey or a recovery code still works while codes are refused. Resetting your password by email shuts that person out: any sign-in they started ends, the password they know stops working, and codes work again.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone entered the correct password for Glazecalc account {account}, but did not complete the second sign-in step. Your second step did not let them through.\n\nIf this was you, you do not need to do anything. If not, someone knows your password: change it immediately. You can reset it at {forgot}\n\nAfter 10 wrong codes from the authenticator app, codes are rejected for an hour; after another 10, for one day; and after that for a week each time. A passkey or recovery code still works while codes are being rejected. Resetting the password by email ends this: the person's unfinished sign-ins end, they no longer know the password, and codes work again.\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Niekto zadal správne heslo k účtu Glazecalc {account}, ale nedokončil druhý krok prihlásenia. Váš druhý krok ho nepustil ďalej.\n\nAk ste to boli Vy, nemusíte robiť nič. Ak nie, niekto pozná Vaše heslo: ihneď ho zmeňte. Môžete si ho obnoviť na {forgot}\n\nPo 10 chybných kódoch z overovacej aplikácie sa kódy odmietajú hodinu; po ďalších 10 jeden deň; a potom zakaždým týždeň. Prístupový kľúč alebo kód na obnovenie funguje aj v čase, keď sa kódy odmietajú. Obnovenie hesla e-mailom to ukončí: nedokončené prihlásenia dotyčného skončia, heslo už nepozná a kódy zase fungujú.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Niekto zadal správne heslo k účtu Glazecalc {account}, ale nedokončil druhý krok prihlásenia. Váš druhý krok ho nepustil ďalej.\n\nAk ste to boli Vy, nemusíte robiť nič. Ak nie, niekto pozná Vaše heslo: ihneď ho zmeňte. Môžete si ho obnoviť na {forgot}\n\nPo 10 chybných kódoch z overovacej aplikácie sa kódy odmietajú hodinu; po ďalších 10 jeden deň; a potom zakaždým týždeň. Prístupový kľúč alebo kód na obnovenie funguje aj v čase, keď sa kódy odmietajú. Obnovenie hesla e-mailom dotyčného zablokuje: jeho začaté prihlásenia skončia, heslo, ktoré pozná, prestane fungovať a kódy zase fungujú.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'heslo už nepozná' loosely paraphrases 'the password they know stops working' as 'they no longer know the password'; security meaning is preserved."
+    }
+  ]
+}

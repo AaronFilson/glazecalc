@@ -198,12 +198,12 @@ Za barvanje pripravljene glazure, katere recepta ne poznate, Glazecalc ne more i
 Table: Delovni list 3: barvilo v pripravljeni glazuri
 Label: Delovni list 3
 
-| Ploščica | Barvilo (g na 100 g) | Oksidacija: kako izgleda | Redukcija: kako izgleda |
-| -------- | -------------------- | ------------------------ | ----------------------- |
-| 1        | 0                    |                          |                         |
-| 2        | 1                    |                          |                         |
-| 3        | 2                    |                          |                         |
-| 4        | 3                    |                          |                         |
+| Ploščica | Barvilo (g na 100 g) | Oksidacija: kako je videti | Redukcija: kako je videti |
+| -------- | -------------------- | -------------------------- | ------------------------- |
+| 1        | 0                    |                            |                           |
+| 2        | 1                    |                            |                           |
+| 3        | 2                    |                            |                           |
+| 4        | 3                    |                            |                           |
 
 ### Preverjanje
 

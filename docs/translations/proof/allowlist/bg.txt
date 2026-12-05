@@ -1,27 +1,5 @@
 # Curated ceramic, chemistry, safety, and app domain allowlist for bg.
 # One term per line. Loaded automatically by scripts/proof/spellcheck.mjs.
-Ali
-All
-amount
-Antipoisons
-Best
-Est
-Eti
-gal
-Glazes
-hold
-Ian
-Ing
-kilns
-Maine
-Mainz
-Mills
-nationale
-off
-Pet
-Potter's
-Val
-west
 Аарон
 Абуджа
 албит
@@ -128,6 +106,7 @@ west
 Каролина
 Касама
 Касим
+Касторит
 Катарина
 катира
 кафена
@@ -161,6 +140,7 @@ west
 лисабонска
 лисабонската
 литарж
+Литиева
 литиеви
 литиевия
 Литиево
@@ -204,6 +184,7 @@ west
 нефелин
 Никея
 нулира
+Нулирай
 нулирайте
 нулирана
 нулиране
@@ -318,6 +299,7 @@ west
 Филипините
 Флуорит
 флуоритът
+Флуоров
 Фритата
 фрити
 фритите
@@ -325,6 +307,7 @@ west
 Хансен
 хафт
 хешове
+Хидратна
 ХОББ
 Хопър
 хоризонталата
@@ -341,5 +324,28 @@ west
 шинша
 шкурите
 Шликерът
+шпат
 Юан
 ямс
+Ali
+All
+amount
+Antipoisons
+Best
+Est
+Eti
+gal
+Glazes
+hold
+Ian
+Ing
+kilns
+Maine
+Mainz
+Mills
+nationale
+off
+Pet
+Potter's
+Val
+west

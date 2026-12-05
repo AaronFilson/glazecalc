@@ -224,7 +224,7 @@ Potom:
 
 Príklad: z 1000 g prášku vznikne 1980 g rozmiešanej glazúry ({{SG 1.45}}). Vody je 980 g, rozmiešaná glazúra má 1980 ÷ 1,45 = asi 1366 mL, prášok zaberá 1366 − 980 = 386 mL a hustota suchej glazúry je 1000 ÷ 386 = asi 2,59.
 
-Odvážte celú rozmiešanú glazúru na konci, nie vodu pri nalievaní, aby sa nezapočítala voda, ktorá sa odparí alebo vyšplechne. Malé chyby sa tu zväčšujú: údaj hustoty odchýlený o 0,01 posunie výsledok asi o 2 až 4 %, pri riedšej glazúre viac. Použite dávku 1 kg alebo väčšiu, presnú váhu a na hustotu metódu s pohárom na 500 g opísanú vyššie. Väčšina bežných surovín má asi 2,5 až 2,9, takže hodnota ďaleko mimo tohto rozsahu v glazúre bez väčšieho množstva zirkónu alebo olova pravdepodobne znamená chybu merania. Hodnotu si zapíšte k receptu.
+Odvážte celú rozmiešanú glazúru na konci, nie vodu pri nalievaní, aby sa nezapočítala voda, ktorá sa odparí alebo vyšplechne. Malé chyby sa tu zväčšujú: údaj hustoty odchýlený o 0,01 posunie výsledok asi o 2 až 4 %, pri redšej glazúre viac. Použite dávku 1 kg alebo väčšiu, presnú váhu a na hustotu metódu s pohárom na 500 g opísanú vyššie. Väčšina bežných surovín má asi 2,5 až 2,9, takže hodnota ďaleko mimo tohto rozsahu v glazúre bez väčšieho množstva zirkónu alebo olova pravdepodobne znamená chybu merania. Hodnotu si zapíšte k receptu.
 
 ### Horká soľ, CMC a bentonit
 

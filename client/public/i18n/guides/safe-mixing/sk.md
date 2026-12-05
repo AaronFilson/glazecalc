@@ -67,7 +67,7 @@ Toto poradie je náš návrh, postavený na zásade HSE najprv sa vyhnúť prá�
 
 ## Respirátory {#respirators}
 
-**Respirátor** je maska s certifikáciou, ktorá filtruje jemné častice zo vzduchu, ktorý dýchate. Funguje len vtedy, keď tesne priliehá k tvári, a dopĺňa dobré návyky, nenahrádza ich.
+**Respirátor** je maska s certifikáciou, ktorá filtruje jemné častice zo vzduchu, ktorý dýchate. Funguje len vtedy, keď tesne prilieha k tvári, a dopĺňa dobré návyky, nenahrádza ich.
 
 ### Triedy podľa regiónu
 

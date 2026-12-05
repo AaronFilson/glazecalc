@@ -29,7 +29,7 @@
   "silica-high": "Segerov vzorec (UMF) má {silica} SiO₂, čo je na glazúru nezvyčajne veľa: recept je na veľmi vysoký výpal, má príliš málo taviva, alebo to nie je glazúra.",
   "loi-molecular-weight": "Strata žíhaním suroviny {material} ({loi} %) nezodpovedá jej molekulovej hmotnosti, ktorá dáva {implied} %; použila sa strata žíhaním.",
   "molecular-weight-low": "Molekulová hmotnosť suroviny {material} ({molecularWeight}) je nižšia ako hmotnosť jej vypálených oxidov ({firedWeight}), takže nedáva žiadnu stratu žíhaním: skontrolujte vzorec a molekulovú hmotnosť.",
-  "body-expansion-quartz": "Rozťažnosť ({expansion} × 10⁻⁶/°C) počíta každý oxid ako sklo. Hmota si zachováva časť svojho oxidu kremičitého ako kremeň a môže v nej vznikať cristobalit, ktoré sa rozťahujú oveľa viac, takže jej skutočná rozťažnosť je vyššia: porovnávajte s ňou hmoty, ale zladenie glazúry s črepom vyskúšajte.",
+  "body-expansion-quartz": "Rozťažnosť ({expansion} × 10⁻⁶/°C) počíta každý oxid ako sklo. Hmota si zachováva časť svojho oxidu kremičitého ako kremeň a môže v nej vznikať kristobalit, ktoré sa rozťahujú oveľa viac, takže jej skutočná rozťažnosť je vyššia: porovnávajte s ňou hmoty, ale zladenie glazúry s črepom vyskúšajte.",
   "body-unclassified-materials": "Nezaradené suroviny ({materials}) sa počítajú ako neplastické, kým im nepriradíte triedu suroviny.",
   "body-porcelain-low-silica": "Porcelány s menej ako približne {min} % pridaného oxidu kremičitého ({silica} %) majú sklon spôsobovať trhlinkovanie glazúr; vyskúšajte zladenie glazúry s črepom.",
   "body-drying-shrinkage-high": "Zmrštenie pri schnutí ({shrinkage} %) je nad {max} %, kde rastie riziko praskania a deformácie.",

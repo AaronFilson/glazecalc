@@ -606,14 +606,14 @@
       "fair": "uspokojivě",
       "poor": "slabě"
     },
-    "knao": "KNaO (potaš a soda dohromady)",
+    "knao": "KNaO (draslík a sodík dohromady)",
     "scaledNote": "Taviva cíle dávala dohromady {sum}; byl přepočten na 1.",
     "open": "Otevřít jako nový recept",
     "openNote": "Otevře se na stránce receptu jako nový recept, který zatím není uložen.",
     "newTitle": "Vypočteno podle cíle",
     "newNotes": "Vytvořeno funkcí Vypočítat podle cíle z {kind, select, analysis {oxidového rozboru} other {Segerova vzorce}} {target}. Jak blízko: {verdict}. Odpovídá to jen vypáleným oxidům; nejdřív vyzkoušejte malou dávku.",
     "unknownOxide": "{oxide} není oxid, který Glazecalc zná.",
-    "together": "Zadejte potaš (K₂O) a sodu (Na₂O) zvlášť, ne dohromady jako KNaO.",
+    "together": "Zadejte draslík (K₂O) a sodík (Na₂O) zvlášť, ne dohromady jako KNaO.",
     "badAmount": "Množství {oxide} není číslo 0 nebo větší.",
     "noFlux": "{of, select, offered {Žádná z těchto surovin nemá tavivo, například CaO, K₂O nebo Na₂O, takže z nich nelze vytvořit glazuru.} recipe {Recept nemá žádné tavivo, například CaO, K₂O nebo Na₂O, takže nemá Segerův vzorec, ke kterému by se dalo přiblížit.} other {Cíl potřebuje alespoň jedno tavivo, například CaO, K₂O nebo Na₂O.}}",
     "noMaterials": "Přidejte alespoň jednu surovinu, ze které se recept vytvoří.",
@@ -630,7 +630,7 @@
     "weightPercent": "Hmotnostní % po výpalu",
     "moleNote": "V Segerově vzorci dávají taviva dohromady 1; molární % je podíl každého oxidu na všech molekulách; hmotnostní % je jeho podíl na hmotnosti vypálené glazury.",
     "ratio": "Oxid křemičitý k oxidu hlinitému",
-    "fluxBalance": "Poměr tavidel",
+    "fluxBalance": "Poměr taviv",
     "loi": "Ztráta žíháním",
     "expansion": "Teplotní roztažnost, vypočtená",
     "expansionValue": "{value} ×10⁻⁶ na °C",
@@ -646,7 +646,7 @@
     },
     "notes": {
       "hesselberth-roy": "Doporučené limity Johna Hesselbertha a Rona Roye pro stabilní glazury na užitkové kamenině a porcelánu, pro žároměrku 6 a žároměrku 10. Drží se krátkého seznamu surovin, takže sada nemá rozsah pro baryum ani lithium, ani pro zinek u žároměrky 10.",
-      "glazecalc": "Hodnoty, u kterých aplikace varuje při záměně surovin: bor, oxid hlinitý, soda a potaš a u nízkého výpalu oxid hořečnatý."
+      "glazecalc": "Hodnoty, u kterých aplikace varuje při záměně surovin: bor, oxid hlinitý, sodík a draslík a u nízkého výpalu oxid hořečnatý."
     },
     "firing": "Limity pro",
     "firingUnknown": "Nezvoleno",
