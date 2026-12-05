@@ -80,5 +80,3 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 ## Priority 3 — Spellcheck & Fit Warnings
 
 - **Spellcheck:** not-applicable (run `npm run proof:dicts -- --language my` to populate).
-- **UI Length Warnings (1):**
-  - app my unity.wildcards: UI label length 31 > 2.8x English (9)
