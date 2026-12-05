@@ -37,6 +37,7 @@ bešvinę
 bešvinei
 bešvines
 bešviniu
+bešvinius
 Birdie
 Bonn
 boratai
@@ -109,6 +110,9 @@ fliusai
 fliusinė
 fliuso
 fliusu
+fluoridas
+Fluoritas
+fluoritas
 Food
 Force
 formula
@@ -124,6 +128,7 @@ fritomis
 fritos
 fritose
 fritu
+frituose
 galonai
 galonas
 galonui
@@ -131,6 +136,7 @@ Gia
 Glazes
 glazūrinio
 glėtą
+glėtas
 Gmail
 Good
 Goods

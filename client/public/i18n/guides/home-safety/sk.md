@@ -69,7 +69,7 @@ Toto sú všeobecné pravidlá prevencie otráv, použité na glazúry. Žiadna 
 
 - Suché suroviny majte zamknuté: v skrinke alebo v miestnosti, garáži či kôlni, ktorá sa zamyká. Vysoká polica pomôže, ale deti lezú. Ak môžete spočiatku zamknúť len niekoľko vecí, začnite rozpustnými surovinami a farbivami.
 - Suroviny uchovávajte v pôvodných vreciach alebo nádobách. Ak niektorú presypete do inej nádoby, označte ju názvom presne tak, ako je napísaný na vreci.
-- Nikdy nepoužívajte na suroviny na glazúry nádoby od jedla alebo nápojov (kelímky od jogurtu, poháre, fľaše), ani označené. Dieťa vie, čo býva v kelímku od jogurtu.
+- Nikdy nepoužívajte na suroviny na glazúry nádoby od jedla alebo nápojov (tégliky od jogurtu, poháre, fľaše), ani označené. Dieťa vie, čo býva v tégliku od jogurtu.
 - Náradie z dielne (naberačky, lyžice, metličky, sitá, váhy) nechávajte v dielni. Nikdy nepoužívajte kuchynské náradie na glazúru ani náradie na glazúru na jedlo.
 - Namiešané glazúry uchovávajte v označených vedrách so zatvorenými vekami.
 - Kartu bezpečnostných údajov každej suroviny majte uloženú pri nej, na papieri alebo v telefóne.

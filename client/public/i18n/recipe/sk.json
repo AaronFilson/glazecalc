@@ -483,7 +483,7 @@
     "expansionRises": "Jej vypočítaná tepelná rozťažnosť stúpa: predtým {was}, teraz {now}.",
     "expansionRisesProbably": "Ak bola pôvodná glazúra s vašou hlinou zladená len tesne, táto bude pravdepodobne trhlinkovať, niekedy až po týždňoch.",
     "expansionRisesMay": "Ak bola pôvodná glazúra s vašou hlinou zladená len tesne, táto môže trhlinkovať, niekedy až po týždňoch.",
-    "expansionRisesFix": "Trhlinkovanie oslabuje výrobky a na plochy v styku s potravinami sa neodporúča. Tepelnú rozťažnosť zníži výmena časti sodíka a draslíka za taviva s nižšou rozťažnosťou (bór, lítium, horčík alebo vápnik); pridanie oxidu kremičitého sa niekedy navrhuje, ale zdroje sa nezhodujú.",
+    "expansionRisesFix": "Trhlinkovanie oslabuje výrobky a na plochy v styku s potravinami sa neodporúča. Tepelnú rozťažnosť zníži výmena časti sodíka a draslíka za tavivá s nižšou rozťažnosťou (bór, lítium, horčík alebo vápnik); pridanie oxidu kremičitého sa niekedy navrhuje, ale zdroje sa nezhodujú.",
     "expansionFalls": "Jej vypočítaná tepelná rozťažnosť klesá: predtým {was}, teraz {now}. Trochu nižšia zvyčajne lepšie odoláva trhlinkovaniu.",
     "expansionFallsProbably": "Pri oveľa nižšej sa glazúra pravdepodobne bude odlupovať a z okrajov a hrán budú odskakovať ostré úlomky.",
     "expansionFallsCan": "Pri oveľa nižšej sa glazúra môže odlupovať a z okrajov a hrán môžu odskakovať ostré úlomky.",
@@ -606,14 +606,14 @@
       "fair": "uspokojivo",
       "poor": "slabo"
     },
-    "knao": "KNaO (potaš a sóda spolu)",
+    "knao": "KNaO (draslík a sodík spolu)",
     "scaledNote": "Tavivá cieľa dávali spolu {sum}; bol prepočítaný na 1.",
     "open": "Otvoriť ako nový recept",
     "openNote": "Otvorí sa na stránke receptu ako nový recept, ktorý zatiaľ nie je uložený.",
     "newTitle": "Vypočítané podľa cieľa",
     "newNotes": "Vytvorené funkciou Vypočítať podľa cieľa z {kind, select, analysis {oxidového rozboru} other {Segerovho vzorca}} {target}. Ako blízko: {verdict}. Zodpovedá to len vypáleným oxidom; najprv vyskúšajte malú dávku.",
     "unknownOxide": "{oxide} nie je oxid, ktorý Glazecalc pozná.",
-    "together": "Zadajte potaš (K₂O) a sódu (Na₂O) zvlášť, nie spolu ako KNaO.",
+    "together": "Zadajte draslík (K₂O) a sodík (Na₂O) zvlášť, nie spolu ako KNaO.",
     "badAmount": "Množstvo {oxide} nie je číslo 0 alebo väčšie.",
     "noFlux": "{of, select, offered {Žiadna z týchto surovín neobsahuje tavivo, napríklad CaO, K₂O alebo Na₂O, takže sa z nich nedá vytvoriť glazúra.} recipe {Recept neobsahuje žiadne tavivo, napríklad CaO, K₂O alebo Na₂O, takže nemá Segerov vzorec, ktorému by sa dalo priblížiť.} other {Cieľ potrebuje aspoň jedno tavivo, napríklad CaO, K₂O alebo Na₂O.}}",
     "noMaterials": "Pridajte aspoň jednu surovinu, z ktorej sa recept vytvorí.",
@@ -646,7 +646,7 @@
     },
     "notes": {
       "hesselberth-roy": "Odporúčané limity Johna Hesselbertha a Rona Roya pre stabilné glazúry na úžitkovej kamenine a porceláne, pre kužeľ 6 a kužeľ 10. Držia sa krátkeho zoznamu surovín, takže sada nemá rozsah pre bárium ani lítium, ani pre zinok pri kuželi 10.",
-      "glazecalc": "Hodnoty, pri ktorých aplikácia varuje pri výmene surovín: bór, oxid hlinitý, sóda a potaš a pri nízkom výpale oxid horečnatý."
+      "glazecalc": "Hodnoty, pri ktorých aplikácia varuje pri výmene surovín: bór, oxid hlinitý, sodík a draslík a pri nízkom výpale oxid horečnatý."
     },
     "firing": "Limity pre",
     "firingUnknown": "Nezvolené",
@@ -949,7 +949,7 @@
     "molarMass": "Molárna hmotnosť (g/mol)",
     "moles": "Móly",
     "totalsHeading": "Sčítajte móly každého oxidu",
-    "totalsText": "Sčítajte móly každého oxidu zo všetkých surovín. Tavivá, ktoré tavia sklo, sú oxidy R₂O a RO, napríklad sóda, potaš, vápno a oxid horečnatý.",
+    "totalsText": "Sčítajte móly každého oxidu zo všetkých surovín. Tavivá, ktoré tavia sklo, sú oxidy R₂O a RO, napríklad sodík, draslík, vápnik a oxid horečnatý.",
     "role": "Úloha",
     "flux": "Tavivo",
     "batchMoles": "Móly v dávke",

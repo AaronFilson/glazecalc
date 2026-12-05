@@ -138,7 +138,7 @@ Glazecalc ima svinec izklopljen, razen če ga izberete v [nastavitvah](/account)
 
 ### Kaj je znano
 
-Pet Poison Helpline navaja, da je »svinec strupen za vse vrste, največje tveganje za zastrupitev pa imajo mlade in/ali podhranjene živali«, z znaki, kot so bruhanje, driska, odklanjanje hrane, opotekanje, napadi krčev in slepota. Veterinarsko poročilo o primeru opisuje psa, ki je pojedel bengalske vžigalice z barijevim nitratom (topno barijevo soljo, ne surovino za glazure): pojavile so se nenadna šibkost, slinjenje in neredni srčni utrip, s veterinarskim zdravljenjem pa si je opomogel. Ptice so poseben primer: veterinar z Univerze v Illinoisu pojasnjuje, da »imajo ptice zelo izpopolnjen in izjemno učinkovit dihalni sistem, zato so še posebej ranljive pri vdihavanju hlapov in aerosolov«.
+Pet Poison Helpline navaja, da je »svinec strupen za vse vrste, največje tveganje za zastrupitev pa imajo mlade in/ali podhranjene živali«, z znaki, kot so bruhanje, driska, odklanjanje hrane, opotekanje, napadi krčev in slepota. Veterinarsko poročilo o primeru opisuje psa, ki je pojedel bengalske vžigalice z barijevim nitratom (topno barijevo soljo, ne surovino za glazure): pojavile so se nenadna šibkost, slinjenje in neredni srčni utrip, z veterinarskim zdravljenjem pa si je opomogel. Ptice so poseben primer: veterinar z Univerze v Illinoisu pojasnjuje, da »imajo ptice zelo izpopolnjen in izjemno učinkovit dihalni sistem, zato so še posebej ranljive pri vdihavanju hlapov in aerosolov«.
 
 ### Pravila zdrave pameti
 

@@ -26,6 +26,7 @@ barvítky
 Bayern
 Berlin
 Best
+Bichroman
 Bijoypuru
 bolusovou
 borát
@@ -101,6 +102,7 @@ gahnit
 General
 Gertrudes
 Gia
+Gibbsit
 Giles
 Glazecalcu
 Glazes
@@ -189,6 +191,7 @@ Making
 Makli
 Marjon
 Maroc
+Masikot
 mej
 Milano
 Mills
@@ -231,6 +234,7 @@ Parkinsonově
 Pavia
 Pays
 Pet
+Petalit
 petalitu
 Pfalz
 Philippine
