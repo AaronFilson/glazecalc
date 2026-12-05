@@ -1,0 +1,73 @@
+{
+  "language": "es",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#817",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "- For a mixed glaze, its recipe. Your Glazecalc recipe is the glaze's ingredients list.",
+      "backTranslation": "- If it is a prepared glaze, its recipe. Your [usted] Glazecalc recipe is the glaze's list of ingredients.",
+      "translated": "- Si es un esmalte preparado, su receta. Su receta de Glazecalc es la lista de ingredientes del esmalte.",
+      "proposedFix": "- Si es un esmalte mezclado, su receta. Su receta de Glazecalc es la lista de ingredientes del esmalte.",
+      "rationale": "'esmalte preparado' can also read as a commercial ready-made glaze (es.md §2.9 'esmaltes ya preparados'); 'esmalte mezclado' more clearly refers to a studio-mixed glaze whose ingredients come from the user's Glazecalc recipe."
+    },
+    {
+      "id": "guide:home-safety:most-dangerous#818",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A bucket of mixed glaze holds the same materials as the bags it came from, only wet.",
+      "backTranslation": "A bucket of prepared glaze contains the same materials as the bags it came from, just wet.",
+      "translated": "Un cubo de esmalte preparado contiene los mismos materiales que los sacos de los que salió, solo que mojados.",
+      "proposedFix": "Un cubo de esmalte mezclado contiene los mismos materiales que los sacos de los que salió, solo que mojados.",
+      "rationale": "Same slight ambiguity as if-something-is-swallowed#817: 'esmalte mezclado' avoids overlap with commercial 'esmaltes ya preparados'."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\", and the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection.",
+      "backTranslation": "Infrared light, which cannot be seen, 'starts at 752°F (400°C)', and Ceramic Arts Network says that looking inside a kiln above that temperature should [debería] always be done with eye protection.",
+      "translated": "La luz infrarroja, que no se ve, «empieza a 752°F (400°C)», y Ceramic Arts Network dice que mirar dentro de un horno por encima de esa temperatura debería hacerse siempre con protección ocular.",
+      "proposedFix": "La luz infrarroja, que no se ve, «empieza a 752 °F (400 °C)», y Ceramic Arts Network dice que mirar dentro de un horno por encima de esa temperatura debería hacerse siempre con protección ocular.",
+      "rationale": "Copies the English source's missing space before °F and °C ('752°F (400°C)') instead of es.md §1 spacing ('752 °F (400 °C)')."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historical Iranian lead-alkali turquoise glazes [lit.: vidriados] contain around 32 wt% PbO along with copper and tin oxides, and are documented strictly as history with no lead recipe to mix. Raw lead compounds are very toxic and leach [lit.: se lixivian] into acidic food or drink. Use [usted] only verified lead-free formulations and perform [usted] leaching [lit.: lixiviación] tests on copper glazes [lit.: vidriados] for tableware.",
+      "translated": "Los vidriados turquesa históricos iraníes de plomo y álcalis contienen alrededor de un 32 % en peso de PbO junto con óxidos de cobre y estaño, y se documentan estrictamente como historia sin receta de plomo para mezclar. Los compuestos crudos de plomo son muy tóxicos y se lixivian en alimentos o bebidas ácidas. Use solo formulaciones verificadas sin plomo y realice pruebas de lixiviación en vidriados con cobre para vajilla.",
+      "proposedFix": "Los vidriados turquesa históricos iraníes de plomo y álcalis contienen alrededor de un 32 % en peso de PbO junto con óxidos de cobre y estaño, y se documentan estrictamente como historia sin receta de plomo para mezclar. Los compuestos crudos de plomo son muy tóxicos y ceden plomo a alimentos o bebidas ácidos. Use solo formulaciones verificadas sin plomo y realice ensayos de cesión en vidriados con cobre para vajilla.",
+      "rationale": "Uses technical 'se lixivian / pruebas de lixiviación' where es.md §2.7 and iznik/oribe/shino use 'ceden / ensayos de cesión'."
+    },
+    {
+      "id": "famous-glaze:multan-kashi:safety#850",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Multan and Hala kashigari pottery frits and Mughal green and yellow tile glazes contained toxic lead oxide (PbO). Glazecalc provides no lead recipe to mix. Raw lead compounds are poisonous to handle, breathe, and fire, and lead glazes can leach into food or drink; use only verified lead-free formulations and leach-test copper-bearing glazes before food contact.",
+      "backTranslation": "Historical Multan and Hala kashigari pottery frits and Mughal green and yellow tile glazes [lit.: vidriados] contained toxic lead oxide (PbO). Glazecalc provides no lead recipe to mix. Raw lead compounds are poisonous when handled, inhaled, and fired, and lead glazes [lit.: vidriados] can leach [lit.: lixiviarse] into food or drink; use [usted] only verified lead-free formulations and perform [usted] leaching [lit.: lixiviación] tests on copper glazes [lit.: vidriados] before food contact.",
+      "translated": "Las fritas alfareras históricas kashigari de Multan y Hala y los vidriados mogoles verdes y amarillos para azulejos contenían óxido de plomo tóxico (PbO). Glazecalc no proporciona ninguna receta con plomo para mezclar. Los compuestos crudos de plomo son venenosos al manipularlos, inhalarlos y cocerlos, y los vidriados de plomo pueden lixiviarse en alimentos o bebidas; utilice solo formulaciones verificadas sin plomo y realice pruebas de lixiviación en vidriados con cobre antes del contacto con alimentos.",
+      "proposedFix": "Las fritas alfareras históricas kashigari de Multan y Hala y los vidriados mogoles verdes y amarillos para azulejos contenían óxido de plomo tóxico (PbO). Glazecalc no proporciona ninguna receta con plomo para mezclar. Los compuestos crudos de plomo son venenosos al manipularlos, inhalarlos y cocerlos, y los vidriados de plomo pueden ceder plomo a alimentos o bebidas; utilice solo formulaciones verificadas sin plomo y realice ensayos de cesión en vidriados con cobre antes del contacto con alimentos.",
+      "rationale": "Uses 'lixiviarse / pruebas de lixiviación' where es.md §2.7 prefers 'ceder / ensayos de cesión'."
+    },
+    {
+      "id": "famous-glaze:ngongo-mbata-faience:safety#851",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Portuguese tin-glazed faience imported to Ngongo Mbata used high-lead (around 39.9 wt% PbO in TRL011/09) silicate glazes and is documented strictly as history with no lead recipe to mix. Raw lead oxides are toxic by ingestion and inhalation and leach readily into acidic foods; use only verified lead-free tin-opacified glazes on foodware.",
+      "backTranslation": "Historical Portuguese tin-glazed faience imported to Ngongo Mbata used lead-rich silicate glazes [lit.: vidriados] (around 39.9 wt% PbO in TRL011/09) and is documented strictly as history, with no lead recipe to mix. Raw lead oxides are toxic by ingestion and inhalation and leach [lit.: lixivian] readily into acidic foods; use [usted] only verified lead-free tin-opacified glazes [lit.: vidriados] on food tableware.",
+      "translated": "La fayenza histórica portuguesa vidriada al estaño importada a Ngongo Mbata empleaba vidriados de silicato ricos en plomo (alrededor de 39,9 % en peso de PbO en TRL011/09) y se documenta estrictamente como historia, sin receta con plomo para mezclar. Los óxidos de plomo crudos son tóxicos por ingestión e inhalación y lixivian con facilidad en alimentos ácidos; utilice únicamente vidriados sin plomo opacificados con estaño verificados en vajilla alimentaria.",
+      "proposedFix": "La fayenza histórica portuguesa vidriada al estaño importada a Ngongo Mbata empleaba vidriados de silicato ricos en plomo (alrededor de 39,9 % en peso de PbO en TRL011/09) y se documenta estrictamente como historia, sin receta con plomo para mezclar. Los óxidos de plomo crudos son tóxicos por ingestión e inhalación y ceden plomo con facilidad a los alimentos ácidos; utilice únicamente vidriados sin plomo opacificados con estaño verificados en vajilla alimentaria.",
+      "rationale": "Uses 'lixivian' where es.md §2.7 prefers 'ceden'."
+    }
+  ]
+}

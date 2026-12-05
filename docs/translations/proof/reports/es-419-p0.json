@@ -1,0 +1,51 @@
+{
+  "language": "es-419",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:standard-low-solubility-lead-bisilicate-frit-ei7bg3#425",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Standard low-solubility lead bisilicate frit (about 65% lead oxide) for bright, glossy earthenware glazes at 950-1050°C (Walker; expansion 72 x10^-7). It is sold in Australia as 4064 or 3531 by Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies and Blackwattle Pottery (''Frit 3531 (replaces 4064)'').",
+      "backTranslation": "Standard low-solubility lead bisilicate frit (around 65 % lead oxide) for bright, glossy earthenware glazes at 950-1050°C (Walker; expansion 72 x10^-7). Sold in Australia as 4064 or 3531 by Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies, and Blackwattle Pottery (“Frit 3531 (replaces 4064)”).",
+      "translated": "Frita estándar de bisilicato de plomo de baja solubilidad (alrededor de 65 % de óxido de plomo) para esmaltes de loza vivos y brillantes a 950-1050°C (Walker; dilatación 72 x10^-7). Se vende en Australia como 4064 o 3531 por Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies y Blackwattle Pottery (“Frit 3531 (replaces 4064)”).",
+      "proposedFix": "Frita estándar de bisilicato de plomo de baja solubilidad (alrededor de 65 % de óxido de plomo) para esmaltes de loza vivos y brillantes a 950-1050 °C (Walker; dilatación 72 x10^-7). Se vende en Australia como 4064 o 3531 por Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies y Blackwattle Pottery (“Frit 3531 (replaces 4064)”).",
+      "rationale": "Mirrors the English source's missing space before °C ('950-1050°C') instead of es-419.md §1 spacing ('950-1050 °C')."
+    },
+    {
+      "id": "i18n-json:records:historical-biogenic-amorphous-silica-ash-produced-1nm3qs6#446",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying the high-silica backbone of traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are from XRF analysis of one sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "backTranslation": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying the silica-rich structure of traditional men tro and men rạn ash glazes of Bát Tràng. Natural ash varies from batch to batch; the oxide values come from XRF [untranslated: XRF] analysis of a sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "translated": "Histórico: ceniza de sílice amorfa biogénica producida al quemar cascarilla de arroz vietnamita, que aporta la estructura rica en sílice de los esmaltes de ceniza tradicionales men tro y men rạn de Bát Tràng. La ceniza natural varía de una tanda a otra; los valores de óxidos provienen del análisis por XRF de una muestra de ceniza de cascarilla de arroz vietnamita (Pham et al., 2017).",
+      "proposedFix": "Histórico: ceniza de sílice amorfa biogénica producida al quemar cascarilla de arroz vietnamita, que aporta la estructura rica en sílice de los esmaltes de ceniza tradicionales men tro y men rạn de Bát Tràng. La ceniza natural varía de una tanda a otra; los valores de óxidos provienen del análisis por FRX de una muestra de ceniza de cascarilla de arroz vietnamita (Pham et al., 2017).",
+      "rationale": "Keeps English acronym 'XRF' whereas neighboring records entries use Spanish 'FRX'."
+    },
+    {
+      "id": "i18n-json:regions:a-cup-or-mug-must-meet-13iki3j#527",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A cup or mug must meet both the limit for its rim and the limit for pieces that can be filled.",
+      "backTranslation": "A cup or a mug [untranslated: mug] must meet both the limit for its rim and the limit for fillable pieces.",
+      "translated": "Una taza o un mug debe cumplir tanto el límite de su borde como el de las piezas que se pueden llenar.",
+      "proposedFix": "Una taza o un tarro debe cumplir tanto el límite de su borde como el de las piezas que se pueden llenar.",
+      "rationale": "Uses the loanword 'mug' (allowlisted for es-419) whereas the home-safety guide renders 'cups, mugs and pitchers' as 'tazas, tarros y jarras'."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\", and the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection.",
+      "backTranslation": "Infrared light, which you cannot [tú] see, “starts at 752°F (400°C)”, and Ceramic Arts Network says looking inside a kiln above that temperature should always be done with eye protection.",
+      "translated": "La luz infrarroja, que no puedes ver, “empieza a 752°F (400°C)”, y Ceramic Arts Network dice que mirar dentro de un horno por encima de esa temperatura debería hacerse siempre con protección para los ojos.",
+      "proposedFix": "La luz infrarroja, que no puedes ver, “empieza a 752 °F (400 °C)”, y Ceramic Arts Network dice que mirar dentro de un horno por encima de esa temperatura debería hacerse siempre con protección para los ojos.",
+      "rationale": "Mirrors the English source's missing space before °F and °C ('752°F (400°C)') instead of es-419.md §1 spacing ('752 °F (400 °C)')."
+    }
+  ]
+}

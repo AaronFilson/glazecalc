@@ -74,6 +74,7 @@ contactá
 Context
 Control
 copiá
+Corindo
 Corp
 Corse
 Côte
@@ -247,6 +248,7 @@ opacificados
 opacificantes
 Ordinance
 org
+Ortoclase
 oxid
 oxigénios
 Padilla
@@ -307,6 +309,7 @@ semimáscaras
 Seriya
 Shiga
 shown
+sienite
 sieves
 siliciosas
 Simple
@@ -344,6 +347,7 @@ torneta
 Toxicología
 tratamo
 trempes
+Tri
 tridimite
 un
 us

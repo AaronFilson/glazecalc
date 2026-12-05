@@ -81,7 +81,7 @@
     "stopped": "În cazul în care altcineva avea vechea parolă, resetarea a oprit și acestea:\n\n",
     "tokens": "- Tokenurile de acces și aplicațiile conectate care puteau accesa lucrările dumneavoastră salvate ({count}). Dacă încă aveți nevoie de unul, creați un token nou pe pagina contului, la {page}\n",
     "providers": "- Conectarea cu {providers}, pe care o puteți asocia din nou pe pagina contului, la {page}\n",
-    "shareLinks": "- Linkurile pe care le făcuseți pentru a partaja rețete. Puteți crea altele noi din fiecare rețetă.\n",
+    "shareLinks": "- Linkurile pe care le-ați creat pentru a partaja rețete. Puteți crea altele noi din fiecare rețetă.\n",
     "closing": "\nDacă ați fost dumneavoastră, nu mai aveți nimic de făcut. Dacă nu, resetați imediat parola la {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "SECOND_STEP_UNFINISHED": {

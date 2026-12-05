@@ -1,5 +1,6 @@
 # Curated ceramic, chemistry, safety, and app domain allowlist for ro.
 # One term per line. Loaded automatically by scripts/proof/spellcheck.mjs.
+
 Adom
 Agung
 air
@@ -35,9 +36,10 @@ Bùi
 bușilea
 calcitice
 calco
-Cănile
 Carc
+Castorit
 Catarina
+Cănile
 Centar
 centrs
 Chiang
@@ -124,15 +126,15 @@ Hospital
 Hudson
 Hưng
 ignition
-Île
 Ilocos
 imersie
 imersii
-împământată
 Indexed
 Ing
 inputs
 iPad
+Île
+împământată
 Jahan
 json
 Kani
@@ -145,8 +147,8 @@ kongolez
 kontrolu
 Labor
 laharurilor
-Lâm
 lapato
+Lâm
 Lê
 lea
 Library
@@ -171,6 +173,7 @@ Marjon
 Market
 matte
 mătui
+Metacaolin
 Mills
 min
 Minerals
@@ -212,6 +215,7 @@ opacifianți
 opacifianții
 opacifier
 Oregon
+Ortoclază
 Osaka
 Ōtomi
 oxigeni
