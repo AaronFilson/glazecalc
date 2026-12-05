@@ -857,3 +857,4 @@ Val
 wash
 west
 West
+දැඩිය

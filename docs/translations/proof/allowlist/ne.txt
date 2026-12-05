@@ -943,3 +943,4 @@ Val
 wash
 west
 West
+क्यान्टनको
