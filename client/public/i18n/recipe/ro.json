@@ -483,7 +483,7 @@
     "expansionRises": "Dilatarea ei calculată crește de la {was} la {now}.",
     "expansionRisesProbably": "Dacă glazura veche abia era compatibilă cu argila dumneavoastră, aceasta probabil va fisura, uneori după câteva săptămâni.",
     "expansionRisesMay": "Dacă glazura veche abia era compatibilă cu argila dumneavoastră, aceasta poate fisura, uneori după câteva săptămâni.",
-    "expansionRisesFix": "Fisurarea slăbește piesele și nu este recomandată pe suprafețele în contact cu alimentele. Înlocuirea unei părți din sodă și potasă cu fondanți cu dilatare mai mică (bor, litiu, magneziu sau calciu) scade dilatarea termică; uneori se sugerează adăugarea de silice, dar sursele nu sunt de acord.",
+    "expansionRisesFix": "Fisurarea slăbește piesele și nu este recomandată pe suprafețele în contact cu alimentele. Înlocuirea unei părți din sodiu și potasiu cu fondanți cu dilatare mai mică (bor, litiu, magneziu sau calciu) scade dilatarea termică; uneori se sugerează adăugarea de silice, dar sursele nu sunt de acord.",
     "expansionFalls": "Dilatarea ei calculată scade de la {was} la {now}. Cu o valoare puțin mai mică, glazura rezistă de obicei mai bine la fisurare.",
     "expansionFallsProbably": "Cu o valoare mult mai mică, glazura probabil se va exfolia, cu așchii tăioase desprinse de pe buze și muchii.",
     "expansionFallsCan": "Cu o valoare mult mai mică, glazura se poate exfolia, cu așchii tăioase desprinse de pe buze și muchii.",
@@ -646,7 +646,7 @@
     },
     "notes": {
       "hesselberth-roy": "Limitele recomandate de John Hesselberth și Ron Roy pentru glazuri stabile pe gresie și porțelan funcționale, la conul 6 și conul 10. Se limitează la o listă scurtă de materii prime, așa că setul nu are interval pentru bariu sau litiu, nici pentru zinc la conul 10.",
-      "glazecalc": "Cifrele la care aplicația avertizează când schimbă materii prime: bor, alumină, sodă și potasă, și magnezie la temperatură joasă."
+      "glazecalc": "Cifrele la care aplicația avertizează când schimbă materii prime: bor, alumină, sodiu și potasiu, și magnezie la temperatură joasă."
     },
     "firing": "Limite pentru",
     "firingUnknown": "Nealeasă",

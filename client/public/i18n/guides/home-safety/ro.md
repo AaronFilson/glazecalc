@@ -70,7 +70,7 @@ Acestea sunt reguli generale de prevenire a intoxicațiilor, aplicate glazurilor
 - Țineți materiile prime uscate sub cheie: într-un dulap sau într-o cameră, un garaj ori o magazie care se încuie. Un raft înalt ajută, dar copiii se cațără. Dacă la început puteți încuia doar câteva lucruri, începeți cu materiile prime solubile și cu coloranții.
 - Păstrați materiile prime în sacii sau în cutiile lor originale. Dacă mutați una într-un alt recipient, etichetați-l cu denumirea exact cum este scrisă pe sac.
 - Nu păstrați niciodată materii prime pentru glazuri în recipiente de alimente sau de băuturi (cutii de iaurt, borcane, sticle), nici chiar dacă sunt etichetate. Un copil știe ce conține o cutie de iaurt.
-- Țineți uneltele de atelier (căușe, linguri, tele, site, cântare) în atelier. Nu folosiți niciodată ustensile de bucătărie pentru glazură și nici unelte de glazură pentru mâncare.
+- Țineți uneltele de atelier (căușe, linguri, teluri, site, cântare) în atelier. Nu folosiți niciodată ustensile de bucătărie pentru glazură și nici unelte de glazură pentru mâncare.
 - Păstrați glazurile preparate în găleți etichetate, cu capacul pus.
 - Păstrați fișa cu date de securitate a fiecărei materii prime lângă ea, pe hârtie sau în telefon.
 - Nu țineți nimic din atelier în bucătărie: nici saci, nici găleți, nici unelte, nici plăcuțe de test{{en: test tiles}}.
