@@ -2733,11 +2733,24 @@ describe('round 19 phase 0 regions', () => {
   });
 });
 
-// Round 19 Phase 0 non-live language registrations (docs/round-19-plan.md): Malay, Norwegian Bokmål, Georgian,
-// Belarusian, Bosnian, Macedonian, Turkmen, Mongolian, and Kyrgyz (live: false, reference: false ahead of Waves 19a–19c).
+// Round 19: Malay, live with reference pages (its home region, Malaysia, was already live).
+describe('round 19 malay', () => {
+  it('registers ms as live, with reference pages, the Southeast Asia group and Malaysia as its home region', () => {
+    expect(languages.languageFor('ms')).to.include({ code: 'ms', live: true, dir: 'ltr', reference: true });
+    expect(Boolean(languages.languageFor('ms')?.plainNotice)).to.equal(false);
+    expect(Boolean(languages.languageFor('ms')?.textDigits)).to.equal(false);
+    expect(groups.languageGroup('ms')).to.equal('southeast-asia');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'ms')?.code).to.equal('MY');
+    // Malay and Indonesian stay apart.
+    expect(languages.languageOfTag('ms-MY', ['id', 'ms'])).to.equal('ms');
+    expect(languages.languageOfTag('id-ID', ['id', 'ms'])).to.equal('id');
+  });
+});
+
+// Round 19 Phase 0 non-live language registrations (docs/round-19-plan.md): Norwegian Bokmål, Georgian, Belarusian,
+// Bosnian, Macedonian, Turkmen, Mongolian, and Kyrgyz (live: false, reference: false ahead of Waves 19a–19c).
 describe('round 19 phase 0 languages', () => {
   const EXPECTED: Array<[string, string, string, string, boolean]> = [
-    ['ms', 'Bahasa Melayu', 'Malay', 'southeast-asia', false],
     ['nb', 'Norsk bokmål', 'Norwegian Bokmål', 'europe', false],
     ['ka', 'ქართული', 'Georgian', 'middle-east-north-africa', false],
     ['be', 'Беларуская', 'Belarusian', 'europe', false],
@@ -2748,7 +2761,7 @@ describe('round 19 phase 0 languages', () => {
     ['ky', 'Кыргызча', 'Kyrgyz', 'central-asia', true]
   ];
 
-  it('register all 9 codes as non-live, grouped, with plainNotice on tk and ky only', () => {
+  it('register the 8 codes as non-live, grouped, with plainNotice on tk and ky only', () => {
     for (const [code, name, english, group, plainNotice] of EXPECTED) {
       expect(languages.LANGUAGE_CODES, code).to.include(code);
       expect(languages.LIVE_LANGUAGES, code).not.to.include(code);
