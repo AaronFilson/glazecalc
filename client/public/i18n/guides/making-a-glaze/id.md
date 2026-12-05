@@ -224,7 +224,7 @@ Lalu:
 
 Contohnya: 1000 g bubuk menjadi 1980 g cairan glasir pada {{SG 1.45}}. Airnya 980 g, cairan glasirnya 1980 ÷ 1,45 = sekitar 1366 mL, bubuk menempati 1366 − 980 = 386 mL, dan berat jenis keringnya 1000 ÷ 386 = sekitar 2,59.
 
-Timbang seluruh cairan glasir di akhir, bukan air saat Anda menuangnya, supaya air yang menguap atau terpercik tidak terhitung. Kesalahan kecil membesar di sini: pembacaan berat jenis yang meleset 0,01 menggeser hasilnya sekitar 2 sampai 4%, lebih banyak untuk glasir yang lebih encer. Pakai batch 1 kg atau lebih, timbangan yang akurat, dan cara cangkir 500 g di atas untuk berat jenis. Sebagian besar bahan umum berada di antara sekitar 2,5 dan 2,9, jadi angka yang jauh di luar itu, pada glasir tanpa banyak zirkon atau timbal, kemungkinan berarti kesalahan pengukuran. Tulis angkanya pada resep.
+Timbang seluruh cairan glasir di akhir, bukan air saat Anda menuangnya, supaya air yang menguap atau tepercik tidak terhitung. Kesalahan kecil membesar di sini: pembacaan berat jenis yang meleset 0,01 menggeser hasilnya sekitar 2 sampai 4%, lebih banyak untuk glasir yang lebih encer. Pakai batch 1 kg atau lebih, timbangan yang akurat, dan cara cangkir 500 g di atas untuk berat jenis. Sebagian besar bahan umum berada di antara sekitar 2,5 dan 2,9, jadi angka yang jauh di luar itu, pada glasir tanpa banyak zirkon atau timbal, kemungkinan berarti kesalahan pengukuran. Tulis angkanya pada resep.
 
 ### Garam Epsom, gom CMC, dan bentonit
 

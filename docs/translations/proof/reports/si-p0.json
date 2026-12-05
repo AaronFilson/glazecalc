@@ -1,0 +1,38 @@
+{
+  "language": "si",
+  "tier": 3,
+  "priority": "P0",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "itemsAudited": 887,
+  "counts": {
+    "critical": 0,
+    "major": 0,
+    "minor": 2
+  },
+  "summary": "Two-stage blind back-translation P0 safety audit of 887 Sinhala items across all 5 surfaces. Fixed all critical/major defects before closing: dry wood ash mistranslated as flammable instead of caustic in sawankhalok-celadon:safety (දැවෙනසුළු -> දාහක), surgical face-mask false friend for respirator in ababi-basalt-glaze:safety, abuja-stoneware-celadon:safety, and albany-slip:safety (මුඛ ආවරණයක් -> රෙස්පිරේටරයක් (ශ්වසන ආවරණයක්)), modal inflation in ababi-basalt-glaze:safety (must -> should), forbidden oven terms for kiln across 15 famous-glaze fields and records/si.json (උදුන/උඳුන -> පෝරණුව), dissolve-vs-melt/flux false friends across 6 famous-glaze fields including harlaa-trade-porcelain:safety (කේතු -> කෝන්, දිය කරන ලද -> ෆ්ලක්ස් කළ, දිය වී -> උණු වී), ambiguous weighing phrasing in bangladesh-porcelain-clear:safety (කිරීමේදී -> කිරා මැනීමේදී), kaolin transliteration standardization (කයොලින්/කයෝලින්/කඔලින්/කැඕලින් -> කෙයොලින්), and typos/leaks across i18n-json and guides (එක් එක්කේ -> එක් එක, Cone -> කෝන්, ක්වාට්ස් -> ක්වාර්ට්ස්, නොයෑ -> නොයා, මල්ලවලින් -> මලුවලින්, බැගයක් -> බෑගයක්, අඳිය -> ඇඳිය). Preserved =1 singular ICU plural protection, valid Sinhala ZWJ conjuncts only, NFC, and ASCII 0-9 digits.",
+  "findings": [
+    {
+      "id": "i18n-json:records:lead-frit-about-65-lead-oxide-1r8qgke#426",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "LEAD FRIT: about 65% lead oxide, held in glass. Lead compounds are toxic if swallowed or inhaled, can harm fertility and the unborn child, and damage organs with repeated exposure. Avoid all dust, wear a P2/P3 respirator, wash after use, and keep it away from food areas and children. Glazes made with it must be correctly formulated and fired, and lead release from functional ware should be tested by a laboratory.",
+      "backTranslation": "Be careful: lead frit, about 65% lead oxide, held in glass. Lead compounds are toxic if swallowed or inhaled, can damage fertility and the unborn child, and cause damage to organs through repeated exposure. Avoid all dust, wear a P2/P3 respirator, wash after use, and keep it away from food areas and children. Glazes made with it should be properly formulated and fired, and it is advisable to have lead release from food ware tested by a laboratory.",
+      "translated": "සැලකිලිමත් වන්න: ඊයම් ෆ්‍රිට්, ඊයම් ඔක්සයිඩ් 65% පමණ, වීදුරුවේ රඳවා ඇත. ඊයම් සංයෝග ගිල්ලොත් හෝ ආශ්වාස කළොත් විෂ සහිත වන අතර, සශ්‍රීකත්වයට සහ කුසේ සිටින දරුවාට හානි කළ හැකිය, තවද නැවත නැවත නිරාවරණයෙන් ඉන්ද්‍රියවලට හානි කරයි. සියලු දූවිලිවලින් වළකින්න, P2/P3 රෙස්පිරේටරයක් පළඳින්න, භාවිතයෙන් පසු සෝදන්න, තවද එය ආහාර ඇති ස්ථානවලින් සහ දරුවන්ගෙන් ඈත් කර තබන්න. එයින් සාදන ග්ලේස් නිවැරදිව සකස් කර පිළිස්සිය යුතු අතර, ආහාර සඳහා භාණ්ඩවලින් ඊයම් මුදා හැරීම රසායනාගාරයක් මගින් පරීක්ෂා කිරීම සුදුසුය.",
+      "proposedFix": "",
+      "rationale": "Sinhala යුතු is the standard deontic modal covering both \"must\" and \"should\", paired with සුදුසුය (\"advisable/should\") in the second clause so the relative modal hierarchy (\"must be formulated/fired ... should be lab-tested\") is preserved cleanly."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:safety#849",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "backTranslation": "Traditional Longquan celadon is a lead-free, high-temperature lime-alkali silicate glaze. Dry porcelain stone, Zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear a suitable dust mask or respiratory protector when handling dry powders.",
+      "translated": "සාම්ප්‍රදායික ලොංචුවාන් සෙලඩෝන් යනු ඊයම් රහිත, අධි-උෂ්ණත්ව හුණු-ක්ෂාර සිලිකේට් ග්ලේස් එකකි. වියළි පෝසිලේන් ගල්, සිජින් මැටි සහ වයිටින්වල ස්ඵටික සිලිකා හෝ සියුම් ක්ෂාරීය දූවිලි අඩංගු වේ; තෙත්ව මිශ්‍ර කර වියළි කුඩු හැසිරවීමේදී සුදුසු දූවිලි ආවරණයක් හෝ ශ්වසන ආරක්ෂකයක් පළඳින්න.",
+      "proposedFix": "",
+      "rationale": "Uses ශ්වසන ආරක්ෂකයක් (\"respiratory protector\") alongside දූවිලි ආවරණයක් matching English \"dust mask or respirator\"; safety meaning is clear, optional alignment to රෙස්පිරේටරයක් in a future polish pass."
+    }
+  ]
+}
