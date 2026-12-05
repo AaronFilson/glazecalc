@@ -408,5 +408,8 @@ describe('prerenderRegion', () => {
         prerenderRegion(language)
       )
     ).toEqual(['ZA', 'ER', 'RS', 'RS', 'AL', 'HT', 'SN', 'SN', 'ML', 'GH', 'UG', 'KE']);
+    expect(['ms', 'nb', 'ka', 'be', 'bs', 'mk', 'tk', 'mn', 'ky'].map((language) => prerenderRegion(language))).toEqual(
+      ['MY', 'NO', 'GE', 'BY', 'BA', 'MK', 'TM', 'MN', 'KG']
+    );
   });
 });

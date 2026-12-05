@@ -214,7 +214,8 @@ describe('region facts', () => {
     ...['UA', 'AM', 'IQ', 'SY'],
     ...['RU', 'KZ', 'UZ', 'TJ', 'AF'],
     ...['ET', 'MG', 'CD', 'MM', 'KH', 'AZ'],
-    ...['SN', 'ML', 'GN', 'HT', 'RS', 'AL', 'XK', 'ER', 'LS']
+    ...['SN', 'ML', 'GN', 'HT', 'RS', 'AL', 'XK', 'ER', 'LS'],
+    ...['NO', 'GE', 'BY', 'BA', 'MK', 'TM', 'MN', 'KG']
   ];
   const checkedLately = (fact: { checked: string; source?: string; url?: string }, label: string) => {
     expect(fact.source ?? fact.url, label).to.match(/^https:\/\//);
@@ -800,7 +801,8 @@ describe('Latin America and Africa, as added', () => {
       ...ROUND15B_REGIONS,
       ...ROUND16_REGIONS,
       ...ROUND17_REGIONS,
-      ...ROUND18_REGIONS
+      ...ROUND18_REGIONS,
+      ...ROUND19_REGIONS
     ]).to.eql([...regions.REGION_CODES]);
   });
 });
@@ -834,6 +836,9 @@ const ROUND17_REGIONS = ['ET', 'MG', 'CD', 'MM', 'KH', 'AZ'];
 
 // Round 18 Phase 0's regions (docs/round-18-regions.md).
 const ROUND18_REGIONS = ['SN', 'ML', 'GN', 'HT', 'RS', 'AL', 'XK', 'ER', 'LS'];
+
+// Round 19 Phase 0's regions (docs/round-19-plan.md).
+const ROUND19_REGIONS = ['NO', 'GE', 'BY', 'BA', 'MK', 'TM', 'MN', 'KG'];
 
 // Round 15b's regions (docs/round-15b-regions.md), frozen as added on 2026-11-29.
 const ROUND15B_REGIONS = ['UA', 'IL', 'AM', 'IQ', 'IR', 'SY'];
@@ -2630,6 +2635,100 @@ describe('round 18 wave 18c languages', () => {
       expect(lang, code).to.include({ code, live: true, dir: 'ltr', plainNotice: true, reference: true });
       expect(Boolean(lang?.textDigits), code).to.equal(false);
       expect(groups.languageGroup(code), code).to.equal('africa');
+    }
+  });
+});
+
+// Round 19 Phase 0 regions (docs/round-19-plan.md).
+describe('round 19 phase 0 regions', () => {
+  it('give each region its defaults, languages, library, currency and group', () => {
+    for (const [code, name, languageList, library, currency, group] of [
+      ['NO', 'Norway', ['nb'], 'EU', 'NOK', 'europe'],
+      ['GE', 'Georgia', ['ka'], 'EU', 'GEL', 'asia'],
+      ['BY', 'Belarus', ['be', 'ru'], 'EU', 'BYN', 'europe'],
+      ['BA', 'Bosnia and Herzegovina', ['bs', 'hr', 'sr', 'sr-Latn'], 'EU', 'BAM', 'europe'],
+      ['MK', 'North Macedonia', ['mk', 'sq'], 'EU', 'MKD', 'europe'],
+      ['TM', 'Turkmenistan', ['tk'], 'EU', 'TMT', 'asia'],
+      ['MN', 'Mongolia', ['mn'], 'US', 'MNT', 'asia'],
+      ['KG', 'Kyrgyzstan', ['ky', 'ru'], 'EU', 'KGS', 'asia']
+    ] as Array<[string, string, string[], string, string, string]>) {
+      expect(regions.regionFor(code), code).to.eql({
+        code,
+        name,
+        languages: languageList,
+        eu: false,
+        temperature: 'C',
+        cones: 'temperature',
+        density: 'sg',
+        library,
+        currency
+      });
+      expect(groups.regionGroup(code), code).to.equal(group);
+    }
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'ms')?.code).to.equal('MY');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'nb')?.code).to.equal('NO');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'ka')?.code).to.equal('GE');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'be')?.code).to.equal('BY');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'bs')?.code).to.equal('BA');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'mk')?.code).to.equal('MK');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'tk')?.code).to.equal('TM');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'mn')?.code).to.equal('MN');
+    expect(regions.REGIONS.find((r) => r.languages[0] === 'ky')?.code).to.equal('KG');
+  });
+
+  it('keep FORMAT_LOCALES aligned with Round 19 languages and regions', () => {
+    expect(regions.FORMAT_LOCALES).to.include.members([
+      'ms-MY',
+      'ms-SG',
+      'nb-NO',
+      'ka-GE',
+      'be-BY',
+      'bs-BA',
+      'mk-MK',
+      'tk-TM',
+      'mn-MN',
+      'ky-KG'
+    ]);
+  });
+
+  it('give verified emergency lines, poison lines (NO, BA), ministries, workplace, and EAEU food rules (BY, KG)', () => {
+    const numbers = (code: string) => {
+      const shown = safety.shownFor(code)!;
+      return [shown.emergency.map((l) => l.number), shown.poison.map((l) => l.number)];
+    };
+    expect(numbers('NO')).to.eql([['113', '112', '110'], ['22 59 13 00']]);
+    expect(safety.shownFor('NO')!.advice.map((l) => l.number)).to.eql(['116 117']);
+    expect(numbers('GE')).to.eql([['112'], []]);
+    expect(numbers('BY')).to.eql([['112', '103', '101', '102'], []]);
+    expect(numbers('BA')).to.eql([['124', '122', '123'], ['033 762 606']]);
+    expect(numbers('MK')).to.eql([['112', '194', '192', '193'], []]);
+    expect(numbers('TM')).to.eql([['03', '01', '02'], []]);
+    expect(numbers('MN')).to.eql([['103', '101', '102', '105'], []]);
+    expect(numbers('KG')).to.eql([['112', '103', '101', '102'], []]);
+
+    for (const code of ROUND19_REGIONS) {
+      expect(safety.ministryFor(code), code).to.include({ status: 'verified' });
+      expect(suppliers.SUPPLIERS[code], code).to.eql({ shops: [] });
+    }
+
+    expect(workplace.workplaceFor('NO')!.silica).to.include({ quartz: 0.05, kind: 'binding', status: 'verified' });
+    expect(workplace.workplaceFor('NO')!.agency).to.include({ name: 'Arbeidstilsynet', status: 'verified' });
+    expect(workplace.workplaceFor('NO')!.respirators).to.include({ status: 'verified' });
+    expect(workplace.workplaceFor('NO')!.respirators!.everyday).to.eql(['FFP2']);
+    expect(workplace.workplaceFor('NO')!.respirators!.higher).to.eql(['FFP3']);
+    expect(workplace.workplaceFor('GE')!.agency).to.include({ abbr: 'LIO', status: 'verified' });
+    expect(workplace.workplaceFor('MK')!.agency).to.include({ abbr: 'ДИТ', status: 'verified' });
+    expect(workplace.workplaceFor('MN')!.agency).to.include({ abbr: 'MFLSP', status: 'verified' });
+    expect(workplace.workplaceFor('KG')!.agency).to.include({ abbr: 'MLSP', status: 'verified' });
+    for (const code of ['BY', 'BA', 'TM']) {
+      expect(workplace.workplaceFor(code), code).to.include({ silica: null, agency: null, respirators: null });
+    }
+
+    for (const code of ['BY', 'KG']) {
+      expect(food.foodRulesFor(code)!.rules).to.include({ status: 'secondary', checked: '2026-12-03' });
+    }
+    for (const code of ['NO', 'GE', 'BA', 'MK', 'TM', 'MN']) {
+      expect(food.foodRulesFor(code), code).to.equal(null);
     }
   });
 });

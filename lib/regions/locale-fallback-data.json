@@ -93,7 +93,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         },
         "deva": {
@@ -175,7 +183,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -291,7 +307,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -410,7 +434,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -530,7 +562,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -646,7 +686,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -776,7 +824,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -905,7 +961,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -1035,7 +1099,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -1165,7 +1237,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -1298,7 +1378,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -1431,7 +1519,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -1564,7 +1660,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         },
         "arabext": {
@@ -1647,7 +1751,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -1766,7 +1878,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         },
         "arab": {
@@ -1849,7 +1969,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -1968,7 +2096,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -2101,7 +2237,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -2227,7 +2371,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -2353,7 +2505,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -2484,7 +2644,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -2614,7 +2782,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -2744,7 +2920,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         },
         "arab": {
@@ -2827,7 +3011,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -2956,7 +3148,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         },
         "arabext": {
@@ -3039,7 +3239,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -3155,7 +3363,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -3272,7 +3488,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -3389,7 +3613,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# ЛСЛ"
+            "LSL": "# ЛСЛ",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -3519,7 +3751,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -3649,7 +3889,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -3766,7 +4014,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# ឡូទី"
+            "LSL": "# ឡូទី",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         },
         "khmr": {
@@ -3848,7 +4104,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# ឡូទី"
+            "LSL": "# ឡូទី",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -3967,7 +4231,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -4096,7 +4368,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -4230,7 +4510,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -4357,7 +4645,15 @@
             "RSD": "# RSD",
             "ALL": "# Lekë",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -4490,7 +4786,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -4620,7 +4924,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -4750,7 +5062,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -4876,7 +5196,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -5009,7 +5337,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "Nfk #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -5129,7 +5465,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -5255,7 +5599,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -5381,7 +5733,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "MNT #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -5508,7 +5868,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# ₾",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -5639,7 +6007,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# Br",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -5769,7 +6145,15 @@
             "RSD": "# din.",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# KM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -5899,7 +6283,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# ден.",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -6029,7 +6421,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# KGS"
           }
         }
       },
@@ -6159,7 +6559,15 @@
             "RSD": "RSD #",
             "ALL": "ALL #",
             "ERN": "ERN #",
-            "LSL": "LSL #"
+            "LSL": "LSL #",
+            "NOK": "NOK #",
+            "GEL": "GEL #",
+            "BYN": "BYN #",
+            "BAM": "BAM #",
+            "MKD": "MKD #",
+            "TMT": "TMT #",
+            "MNT": "₮ #",
+            "KGS": "KGS #"
           }
         }
       },
@@ -6314,7 +6722,15 @@
             "RSD": "# RSD",
             "ALL": "# ALL",
             "ERN": "# ERN",
-            "LSL": "# LSL"
+            "LSL": "# LSL",
+            "NOK": "# NOK",
+            "GEL": "# GEL",
+            "BYN": "# BYN",
+            "BAM": "# BAM",
+            "MKD": "# MKD",
+            "TMT": "# TMT",
+            "MNT": "# MNT",
+            "KGS": "# сом"
           }
         }
       },
