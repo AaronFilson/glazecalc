@@ -1,0 +1,205 @@
+{
+  "language": "or",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:records:danger-eu-classification-nexchem-sds-h360fd-sn3020#275",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Danger (EU classification, Nexchem SDS): H360FD may damage fertility or the unborn child; H319 causes serious eye irritation; avoid breathing the dust. (Etimine USA''s US sheet: Warning H303/H319/H361d.)",
+      "backTranslation": "Danger (EU classification, Nexchem SDS): H360FD May damage fertility or the unborn child; H319 Causes serious eye irritation; avoid breathing in dust. (Etimine USA company's US sheet: Warning H303/H319/H361d.)",
+      "translated": "ବିପଦ (EU ଶ୍ରେଣୀକରଣ, Nexchem SDS): H360FD ପ୍ରଜନନ କ୍ଷମତା ବା ଗର୍ଭସ୍ଥ ଶିଶୁର କ୍ଷତି କରିପାରେ; H319 ଆଖିରେ ଗମ୍ଭୀର ଜ୍ୱାଳା ସୃଷ୍ଟି କରେ; ଧୂଳି ଶ୍ୱାସରେ ଭିତରକୁ ନେବାରୁ ଦୂରେଇ ରୁହନ୍ତୁ. (Etimine USA କମ୍ପାନୀର ଆମେରିକୀୟ ସିଟ୍: ସତର୍କତା H303/H319/H361d.)",
+      "proposedFix": "ବିପଦ (ୟୁରୋପୀୟ ସଂଘର ଶ୍ରେଣୀକରଣ, Nexchem SDS): H360FD ପ୍ରଜନନ କ୍ଷମତା ବା ଗର୍ଭସ୍ଥ ଶିଶୁର କ୍ଷତି କରିପାରେ; H319 ଆଖିରେ ଗମ୍ଭୀର ଜ୍ୱାଳା ସୃଷ୍ଟି କରେ; ଧୂଳି ଶ୍ୱାସରେ ଭିତରକୁ ନେବାରୁ ଦୂରେଇ ରୁହନ୍ତୁ. (Etimine USA କମ୍ପାନୀର ଆମେରିକୀୟ ସିଟ୍: ସତର୍କତା H303/H319/H361d.)",
+      "rationale": "Uses bare Latin 'EU' before an Odia noun ('EU ଶ୍ରେଣୀକରଣ'), whereas or.md 2.11 specifies 'ୟୁରୋପୀୟ ସଂଘର' as the adjective in running Odia text (matching 'ୟୁରୋପୀୟ ସଂଘର ସମନ୍ୱିତ ଶ୍ରେଣୀକରଣ' elsewhere in records)."
+    },
+    {
+      "id": "i18n-json:records:danger-eu-classification-nexchem-sds-h360fd-18e43qo#276",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Danger (EU classification, Nexchem SDS): H360FD may damage fertility or the unborn child; avoid breathing the dust. (Etimine USA''s US sheet: Warning H303/H361d.)",
+      "backTranslation": "Danger (EU classification, Nexchem SDS): H360FD May damage fertility or the unborn child; avoid breathing in dust. (Etimine USA company's US sheet: Warning H303/H361d.)",
+      "translated": "ବିପଦ (EU ଶ୍ରେଣୀକରଣ, Nexchem SDS): H360FD ପ୍ରଜନନ କ୍ଷମତା ବା ଗର୍ଭସ୍ଥ ଶିଶୁର କ୍ଷତି କରିପାରେ; ଧୂଳି ଶ୍ୱାସରେ ଭିତରକୁ ନେବାରୁ ଦୂରେଇ ରୁହନ୍ତୁ. (Etimine USA କମ୍ପାନୀର ଆମେରିକୀୟ ସିଟ୍: ସତର୍କତା H303/H361d.)",
+      "proposedFix": "ବିପଦ (ୟୁରୋପୀୟ ସଂଘର ଶ୍ରେଣୀକରଣ, Nexchem SDS): H360FD ପ୍ରଜନନ କ୍ଷମତା ବା ଗର୍ଭସ୍ଥ ଶିଶୁର କ୍ଷତି କରିପାରେ; ଧୂଳି ଶ୍ୱାସରେ ଭିତରକୁ ନେବାରୁ ଦୂରେଇ ରୁହନ୍ତୁ. (Etimine USA କମ୍ପାନୀର ଆମେରିକୀୟ ସିଟ୍: ସତର୍କତା H303/H361d.)",
+      "rationale": "Uses bare Latin 'EU' before an Odia noun ('EU ଶ୍ରେଣୀକରଣ'), whereas or.md 2.11 specifies 'ୟୁରୋପୀୟ ସଂଘର' as the adjective in running Odia text."
+    },
+    {
+      "id": "i18n-json:records:danger-carl-roth-sds-lead-ii-gu86j#313",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Carl Roth SDS, lead(II) oxide): H302+H332 harmful if swallowed or inhaled; H351 suspected of causing cancer; H360Df may damage the unborn child; H362 may harm breast-fed children; H372 damages kidneys, nervous system and blood-forming system; H410 very toxic to aquatic life.",
+      "backTranslation": "Danger (Carl Roth SDS, lead(II) oxide): H302+H332 Harmful if swallowed or inhaled; H351 Suspected of causing cancer; H360Df May damage the unborn child; H362 May cause harm to breast-fed children; H372 Causes damage to kidneys, nervous system and blood-forming system; H410 Very toxic to aquatic life.",
+      "translated": "ବିପଦ (Carl Roth SDS, ଲେଡ୍(II) ଅକ୍ସାଇଡ୍): H302+H332 ଗିଳିଲେ ବା ଶ୍ୱାସରେ ନେଲେ କ୍ଷତିକାରକ; H351 କର୍କଟ ସୃଷ୍ଟି କରିବାର ସନ୍ଦେହ; H360Df ଗର୍ଭସ୍ଥ ଶିଶୁର କ୍ଷତି କରିପାରେ; H362 ସ୍ତନ୍ୟପାନ କରୁଥିବା ଶିଶୁର କ୍ଷତି କରିପାରେ; H372 ବୃକକ, ସ୍ନାୟୁତନ୍ତ୍ର ଓ ରକ୍ତ ତିଆରି କରୁଥିବା ତନ୍ତ୍ରର କ୍ଷତି କରେ; H410 ଜଳଜ ଜୀବଙ୍କ ପାଇଁ ଅତ୍ୟନ୍ତ ବିଷାକ୍ତ.",
+      "proposedFix": "ବିପଦ (Carl Roth SDS, ଲେଡ୍(II) ଅକ୍ସାଇଡ୍): H302+H332 ଗିଳିଲେ ବା ଶ୍ୱାସରେ ନେଲେ କ୍ଷତିକାରକ; H351 କର୍କଟ ସୃଷ୍ଟି କରିବାର ସନ୍ଦେହ; H360Df ଗର୍ଭସ୍ଥ ଶିଶୁର କ୍ଷତି କରିପାରେ; H362 ସ୍ତନ୍ୟପାନ କରୁଥିବା ଶିଶୁର କ୍ଷତି କରିପାରେ; H372 ବୃକ୍କ, ସ୍ନାୟୁତନ୍ତ୍ର ଓ ରକ୍ତ ତିଆରି କରୁଥିବା ତନ୍ତ୍ରର କ୍ଷତି କରେ; H410 ଜଳଜ ଜୀବଙ୍କ ପାଇଁ ଅତ୍ୟନ୍ତ ବିଷାକ୍ତ.",
+      "rationale": "Spelling typo: 'ବୃକକ' omits the virama in standard Odia 'ବୃକ୍କ' (kidneys)."
+    },
+    {
+      "id": "i18n-json:records:potash-feldspar-from-spain-made-by-1192toi#314",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Potash feldspar from Spain, made by flotation from feldspathic sand and imported by Imerys as the replacement for G-200 after the Georgia mine closed. The data sheet gives 70% K-feldspar, 23% Na-feldspar and 7% quartz.",
+      "backTranslation": "Potash feldspar from Spain, made by flotation from feldspathic sand, and imported by Imerys as a replacement for G-200 feldspar after the Georgia mine closed. According to the data sheet, 70% K-feldspar, 23% Na-feldspar and 7% quartz.",
+      "translated": "ସ୍ପେନର ପଟାସ୍ ଫେଲ୍ଡସ୍ପାର୍, ଫେଲ୍ଡସ୍ପାର୍ଯୁକ୍ତ ବାଲିରୁ ଫ୍ଲୋଟେସନ୍ ଦ୍ୱାରା ତିଆରି, ଏବଂ Georgia ଖଣି ବନ୍ଦ ହେବା ପରେ G-200 ଫେଲ୍ଡସ୍ପାରର ବଦଳ ଭାବେ Imerys ଆମଦାନି କରେ. ଡାଟା ସିଟ୍ ଅନୁସାରେ 70% K-ଫେଲ୍ଡସ୍ପାର୍, 23% Na-ଫେଲ୍ଡସ୍ପାର୍ ଓ 7% କ୍ୱାର୍ଟଜ୍.",
+      "proposedFix": "ସ୍ପେନର ପଟାସ୍ ଫେଲ୍ଡସ୍ପାର୍, ଫେଲ୍ଡସ୍ପାରଯୁକ୍ତ ବାଲିରୁ ଫ୍ଲୋଟେସନ୍ ଦ୍ୱାରା ତିଆରି, ଏବଂ Georgia ଖଣି ବନ୍ଦ ହେବା ପରେ G-200 ଫେଲ୍ଡସ୍ପାରର ବଦଳ ଭାବେ Imerys ଆମଦାନି କରେ. ଡାଟା ସିଟ୍ ଅନୁସାରେ 70% K-ଫେଲ୍ଡସ୍ପାର୍, 23% Na-ଫେଲ୍ଡସ୍ପାର୍ ଓ 7% କ୍ୱାର୍ଟଜ୍.",
+      "rationale": "'ଫେଲ୍ଡସ୍ପାର୍ଯୁକ୍ତ' keeps the final virama before suffix '-ଯୁକ୍ତ', producing an unintended reph conjunct ('ର୍ଯ'), violating or.md Script and spelling ('With an ending or a suffix joined, the virama goes')."
+    },
+    {
+      "id": "i18n-json:records:ctm-s-calcium-borate-frit-on-1ttusd1#352",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "CTM''s calcium borate frit, on sale until at least 2019 and ''not available'' by December 2025. The analysis is the one CTM''s price lists printed from 2016 to 2026 (the same as Potterycrafts P2954); CTM''s frits web page gives an older one (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM suggests, for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz, and take out 12 g whiting and 26 g potash feldspar, then test.",
+      "backTranslation": "CTM's calcium borate frit, sold until at least 2019 and “unavailable” as of December 2025. The analysis is the one printed by CTM's price list from 2016 to 2026 (same as Potterycrafts P2954); CTM's frit web page gives an older analysis (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM suggests, for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz, and remove 12 g whiting and 26 g potash feldspar, then test.",
+      "translated": "CTM କମ୍ପାନୀର କ୍ୟାଲସିୟମ୍ ବୋରେଟ୍ ଫ୍ରିଟ୍, ଅନ୍ତତଃ 2019 ପର୍ଯ୍ୟନ୍ତ ବିକ୍ରି ହେଉଥିଲା ଏବଂ ଡିସେମ୍ବର 2025 ସୁଦ୍ଧା “ମିଳୁନାହିଁ”. ବିଶ୍ଳେଷଣଟି CTM କମ୍ପାନୀର ମୂଲ୍ୟ ତାଲିକା 2016ରୁ 2026 ପର୍ଯ୍ୟନ୍ତ ଛାପିଥିବା ବିଶ୍ଳେଷଣ (Potterycrafts P2954 ସହିତ ସମାନ); CTM କମ୍ପାନୀର ଫ୍ରିଟ୍ ୱେବ୍ ପୃଷ୍ଠା ଏକ ପୁରୁଣା ବିଶ୍ଳେଷଣ ଦିଏ (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM ପରାମର୍ଶ ଦିଏ, ରେସିପିରୁ ହଟାଯାଇଥିବା ପ୍ରତି 100 g ପାଇଁ: 167 g Gillespie Borate ଓ 10 g କ୍ୱାର୍ଟଜ୍ ଯୋଗ କରନ୍ତୁ, ଏବଂ 12 g ହ୍ୱାଇଟିଂ ଓ 26 g ପଟାସ୍ ଫେଲ୍ଡସ୍ପାର୍ ବାହାର କରନ୍ତୁ, ତା’ପରେ ପରୀକ୍ଷା କରନ୍ତୁ.",
+      "proposedFix": "CTM କମ୍ପାନୀର କ୍ୟାଲସିୟମ୍ ବୋରେଟ୍ ଫ୍ରିଟ୍, ଅନ୍ତତଃ 2019 ପର୍ଯ୍ୟନ୍ତ ବିକ୍ରି ହେଉଥିଲା ଏବଂ ଡିସେମ୍ବର 2025 ସୁଦ୍ଧା “ମିଳୁନାହିଁ”. ବିଶ୍ଳେଷଣଟି CTM କମ୍ପାନୀର ଦାମ ତାଲିକା 2016ରୁ 2026 ପର୍ଯ୍ୟନ୍ତ ଛାପିଥିବା ବିଶ୍ଳେଷଣ (Potterycrafts P2954 ସହିତ ସମାନ); CTM କମ୍ପାନୀର ଫ୍ରିଟ୍ ୱେବ୍ ପୃଷ୍ଠା ଏକ ପୁରୁଣା ବିଶ୍ଳେଷଣ ଦିଏ (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM ପରାମର୍ଶ ଦିଏ, ରେସିପିରୁ ହଟାଯାଇଥିବା ପ୍ରତି 100 g ପାଇଁ: 167 g Gillespie Borate ଓ 10 g କ୍ୱାର୍ଟଜ୍ ଯୋଗ କରନ୍ତୁ, ଏବଂ 12 g ହ୍ୱାଇଟିଂ ଓ 26 g ପଟାସ୍ ଫେଲ୍ଡସ୍ପାର୍ ବାହାର କରନ୍ତୁ, ତା’ପରେ ପରୀକ୍ଷା କରନ୍ତୁ.",
+      "rationale": "Uses 'ମୂଲ୍ୟ ତାଲିକା' for 'price lists', violating or.md 2.11 ('price, prices | ଦାମ | ମୂଲ୍ୟ is \"value\" ... and never a price'; regions/or.json uses 'ଦାମ ତାଲିକା')."
+    },
+    {
+      "id": "i18n-json:records:a-light-firing-kaolinitic-westerwald-clay-145wnzk#384",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A light-firing, kaolinitic Westerwald clay (46% kaolinite, 18% mica, 25% quartz) from one of the main German clay miners, sold as milled clay powder. Its analysis and fineness are close to an English ball clay such as TWVA (about 28% alumina, 11.6% LOI), so it can stand in for one in glazes and engobes.",
+      "backTranslation": "Light-firing, kaolinitic Westerwald clay (46% kaolinite, 18% mica, 25% quartz) from one of the major German clay mining companies, sold as powdered clay. Its analysis and fineness are close to an English ball clay like TWVA (about 28% alumina, 11.6% LOI), so it can replace it in glazes and engobes.",
+      "translated": "ମୁଖ୍ୟ ଜର୍ମାନ କ୍ଲେ ଖଣି କମ୍ପାନୀମାନଙ୍କ ମଧ୍ୟରୁ ଗୋଟିଏର ହାଲୁକା ରଙ୍ଗରେ ପୋଡ଼ା ହେଉଥିବା, କାଓଲିନାଇଟ୍ଯୁକ୍ତ Westerwald କ୍ଲେ (46% କାଓଲିନାଇଟ୍, 18% ମାଇକା, 25% କ୍ୱାର୍ଟଜ୍), ଗୁଣ୍ଡ କ୍ଲେ ଭାବେ ବିକ୍ରି ହୁଏ. ଏହାର ବିଶ୍ଳେଷଣ ଓ ସରୁତା TWVA ପରି ଇଂରାଜୀ ବଲ୍ କ୍ଲେର ନିକଟତର (ପ୍ରାୟ 28% ଆଲୁମିନା, 11.6% LOI), ତେଣୁ ଗ୍ଲେଜ୍ ଓ ଏଙ୍ଗୋବରେ ଏହା ତାହାର ବଦଳ ହୋଇପାରେ.",
+      "proposedFix": "ମୁଖ୍ୟ ଜର୍ମାନ କ୍ଲେ ଖଣି କମ୍ପାନୀମାନଙ୍କ ମଧ୍ୟରୁ ଗୋଟିଏର ହାଲୁକା ରଙ୍ଗରେ ପୋଡ଼ା ହେଉଥିବା, କାଓଲିନାଇଟଯୁକ୍ତ Westerwald କ୍ଲେ (46% କାଓଲିନାଇଟ୍, 18% ମାଇକା, 25% କ୍ୱାର୍ଟଜ୍), ଗୁଣ୍ଡ କ୍ଲେ ଭାବେ ବିକ୍ରି ହୁଏ. ଏହାର ବିଶ୍ଳେଷଣ ଓ ସରୁତା TWVA ପରି ଇଂରାଜୀ ବଲ୍ କ୍ଲେର ନିକଟତର (ପ୍ରାୟ 28% ଆଲୁମିନା, 11.6% LOI), ତେଣୁ ଗ୍ଲେଜ୍ ଓ ଏଙ୍ଗୋବରେ ଏହା ତାହାର ବଦଳ ହୋଇପାରେ.",
+      "rationale": "'କାଓଲିନାଇଟ୍ଯୁକ୍ତ' keeps the final virama before suffix '-ଯୁକ୍ତ', producing an unintended ya-phala conjunct ('ଟ୍ୟ'), violating or.md Script and spelling ('With an ending or a suffix joined, the virama goes')."
+    },
+    {
+      "id": "i18n-json:records:kaolin-group-clay-with-fine-tubular-1t3740v#408",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Kaolin-group clay with fine tubular particles; the parent rock is quartz and cristobalite and traces may remain (the brochure''s XRD shows both). Avoid breathing the dust.",
+      "backTranslation": "Kaolin-group clay with fine tube-shaped particles; parent rock is quartz and cristobalite and small amounts may remain (the brochure's XRD shows both). Avoid breathing in dust.",
+      "translated": "ସରୁ ନଳୀ ଆକାରର କଣିକା ଥିବା କାଓଲିନ୍ ଗୋଷ୍ଠୀର କ୍ଲେ; ମୂଳ ପଥର କ୍ୱାର୍ଟଜ୍ ଓ କ୍ରିଷ୍ଟୋବାଲାଇଟ୍ ଏବଂ ଅଳ୍ପ ମାତ୍ରା ରହିଯାଇପାରେ (ବ୍ରୋସରର XRD ଦୁଇଟିକୁ ଦେଖାଏ). ଧୂଳି ଶ୍ୱାସରେ ଭିତରକୁ ନେବାରୁ ଦୂରେଇ ରୁହନ୍ତୁ.",
+      "proposedFix": "ସରୁ ନଳୀ ଆକାରର କଣିକା ଥିବା କାଓଲିନ୍ ଗୋଷ୍ଠୀର କ୍ଲେ; ମୂଳ ପଥର କ୍ୱାର୍ଟଜ୍ ଓ କ୍ରିଷ୍ଟୋବାଲାଇଟ୍ ଏବଂ ଚିହ୍ନମାତ୍ର ରହିଯାଇପାରେ (ବ୍ରୋସରର XRD ଦୁଇଟିକୁ ଦେଖାଏ). ଧୂଳି ଶ୍ୱାସରେ ଭିତରକୁ ନେବାରୁ ଦୂରେଇ ରୁହନ୍ତୁ.",
+      "rationale": "Translates 'traces' as 'ଅଳ୍ପ ମାତ୍ରା' ('small amounts'), directly violating or.md 2.11 ('traces | ଚିହ୍ନମାତ୍ର | Never ଅଳ୍ପ or ଟିକିଏ (a little)')."
+    },
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay obtained from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are given on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "translated": "ବାଂଲାଦେଶର ନେତ୍ରୋକୋଣା ଜିଲ୍ଲାର ବିଜୋୟପୁରରୁ ପ୍ରାପ୍ତ କ୍ୱାର୍ଟଜ୍-ସମୃଦ୍ଧ ଅବସାଦୀ କାଓଲିନିଟିକ୍ ଧଳା ମାଟି. XRF ଅକ୍ସାଇଡ୍ ମୂଲ୍ୟଗୁଡ଼ିକ LOI-ମୁକ୍ତ କ୍ୟାଲସିଣ୍ଡ ଆଧାରରେ ପ୍ରଦତ୍ତ (Mousharraf et al., 2011).",
+      "proposedFix": "ବାଂଲାଦେଶର ନେତ୍ରୋକୋଣା ଜିଲ୍ଲାର ବିଜୋୟପୁରରୁ ପ୍ରାପ୍ତ କ୍ୱାର୍ଟଜ୍-ସମୃଦ୍ଧ ଅବସାଦୀ କାଓଲିନିଟିକ୍ ଧଳା ମାଟି. XRF ଅକ୍ସାଇଡ୍ ମୂଲ୍ୟଗୁଡ଼ିକ LOI-ମୁକ୍ତ କ୍ୟାଲସାଇନ୍ଡ ଆଧାରରେ ପ୍ରଦତ୍ତ (Mousharraf et al., 2011).",
+      "rationale": "Misspells 'calcined' as 'କ୍ୟାଲସିଣ୍ଡ' ('cal-sind') instead of or.md 2.2 'କ୍ୟାଲସାଇନ୍ଡ'."
+    },
+    {
+      "id": "i18n-json:records:historical-an-iron-bearing-nigerian-stoneware-vhvdhl#448",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew''s Abuja Pottery Training Centre. Adds alumina, suspension, and natural iron color to high-fire reduction glazes.",
+      "backTranslation": "Historical: iron-bearing Nigerian stoneware clay associated with Michael Cardew's Abuja Pottery Training Centre. Adds alumina, suspension and natural iron color in high-fire reduction glazes.",
+      "translated": "ଐତିହାସିକ: ମାଇକେଲ୍ କାର୍ଡ୍ୟୁଙ୍କ ଆବୁଜା ପଟରି ଟ୍ରେନିଂ ସେଣ୍ଟର୍ (Abuja Pottery Training Centre) ସହିତ ଜଡ଼ିତ ଲୌହଯୁକ୍ତ ନାଇଜେରୀୟ ଷ୍ଟୋନୱେୟାର୍ ମାଟି. ଉଚ୍ଚ-ତାପ ରିଡକ୍ସନ୍ ଗ୍ଲେଜରେ ଆଲୁମିନା, ସସପେନସନ୍ ଏବଂ ପ୍ରାକୃତିକ ଲୌହ ରଙ୍ଗ ଯୋଗ କରେ.",
+      "proposedFix": "ଐତିହାସିକ: ମାଇକେଲ୍ କାର୍ଡ୍ୟୁଙ୍କ ଆବୁଜା ପଟରି ଟ୍ରେନିଂ ସେଣ୍ଟର୍ (Abuja Pottery Training Centre) ସହିତ ଜଡ଼ିତ ଲୌହଯୁକ୍ତ ନାଇଜେରୀୟ ଷ୍ଟୋନୱେୟାର୍ ମାଟି. ହାଇ-ଫାୟାର୍ ରିଡକ୍ସନ୍ ଗ୍ଲେଜରେ ଆଲୁମିନା, ପାଣିରେ ଭାସମାନ ରହିବା ଗୁଣ ଏବଂ ପ୍ରାକୃତିକ ଲୌହ ରଙ୍ଗ ଯୋଗ କରେ.",
+      "rationale": "Uses loanword 'ସସପେନସନ୍' (ambiguous in Odia) instead of or.md 2.6 'ପାଣିରେ ଭାସମାନ ରହିବା', and 'ଉଚ୍ଚ-ତାପ' instead of or.md 2.3 'ହାଇ-ଫାୟାର୍'."
+    },
+    {
+      "id": "i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-albite-spodumene pegmatite mineral-processing co-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "backTranslation": "Co-product of quartz-albite-spodumene pegmatite mineral processing from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "translated": "ବ୍ରାଜିଲର ମିନାସ୍ ଜେରାଇସରୁ ପ୍ରାପ୍ତ କ୍ୱାର୍ଟଜ୍-ଆଲବାଇଟ୍-ସ୍ପୋଡୁମିନ୍ ପେଗମାଟାଇଟ୍ ଖଣିଜ ପ୍ରକ୍ରିୟାକରଣର ସହ-ଉତ୍ପାଦ, ଯାହାକୁ ବ୍ରାଜିଲୀୟ ସିରାମିକ୍ ଟାଇଲ୍ ଫ୍ରିଟ୍ ଏବଂ ମ୍ୟାଟ୍ ଗ୍ଲେଜରେ ଲିଥିୟମ୍-ଯୁକ୍ତ ଫେଲ୍ଡସ୍ପାଥିକ୍ ଫ୍ଲକ୍ସ ଭାବେ Coelho et al. (2016) ନଥିଭୁକ୍ତ କରିଛନ୍ତି.",
+      "proposedFix": "ବ୍ରାଜିଲର ମିନାସ୍ ଜେରାଇସରୁ ପ୍ରାପ୍ତ କ୍ୱାର୍ଟଜ୍-ଆଲବାଇଟ୍-ସ୍ପୋଡୁମିନ୍ ପେଗମାଟାଇଟ୍ ଖଣିଜ ପ୍ରକ୍ରିୟାକରଣର ସହ-ଉତ୍ପାଦ, ଯାହାକୁ ବ୍ରାଜିଲୀୟ ସେରାମିକ୍ ଟାଇଲ୍ ଫ୍ରିଟ୍ ଏବଂ ମ୍ୟାଟ୍ ଗ୍ଲେଜରେ ଲିଥିୟମ୍-ଯୁକ୍ତ ଫେଲ୍ଡସ୍ପାଥିକ୍ ଫ୍ଲକ୍ସ ଭାବେ Coelho et al. (2016) ନଥିଭୁକ୍ତ କରିଛନ୍ତି.",
+      "rationale": "Inconsistent spelling 'ସିରାମିକ୍' instead of or.md's standard 'ସେରାମିକ୍'."
+    },
+    {
+      "id": "i18n-json:records:warning-pq-corp-sds-01-2013-1oa3ykg#497",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Warning (PQ Corp SDS 01/2013): H315 causes skin irritation; H319 causes serious eye irritation.",
+      "backTranslation": "Warning (PQ Corp SDS 01/2013): H315 Causes skin irritation; H319 Causes serious eye irritation.",
+      "translated": "ସତର୍କତା (PQ Corp SDS 01/2013): H315 ଚର୍ମରେ ଜଳାପୋଡ଼ା ସୃଷ୍ଟି କରେ; H319 ଆଖିରେ ଗୁରୁତର ଜଳାପୋଡ଼ା ସୃଷ୍ଟି କରେ.",
+      "proposedFix": "ସତର୍କତା (PQ Corp SDS 01/2013): H315 ଚର୍ମରେ ଜ୍ୱାଳା ସୃଷ୍ଟି କରେ; H319 ଆଖିରେ ଗମ୍ଭୀର ଜ୍ୱାଳା ସୃଷ୍ଟି କରେ.",
+      "rationale": "Diverges from or.md 2.7's settled GHS H-statement wording ('H315 ଚର୍ମରେ ଜ୍ୱାଳା ସୃଷ୍ଟି କରେ; H319 ଆଖିରେ ଗମ୍ଭୀର ଜ୍ୱାଳା ସୃଷ୍ଟି କରେ') used consistently across all other SDS records."
+    },
+    {
+      "id": "i18n-json:regions:harmonized-with-eu-directive-84-500-1d9as69#540",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Harmonized with EU Directive 84/500/EEC; takes effect with the Law of Ukraine on Materials and Articles Intended to Come into Contact with Food.",
+      "backTranslation": "Harmonized with EU Directive 84/500/EEC; implemented alongside the Law of Ukraine on Materials and Articles Intended to Come into Contact with Food.",
+      "translated": "EU ନିର୍ଦ୍ଦେଶ 84/500/EEC ସହିତ ସମନ୍ୱିତ; ଖାଦ୍ୟ ସଂସ୍ପର୍ଶରେ ଆସିବା ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ସାମଗ୍ରୀ ଓ ବସ୍ତୁ ଉପରେ ୟୁକ୍ରେନର ଆଇନ (Law of Ukraine on Materials and Articles Intended to Come into Contact with Food) ସହିତ କାର୍ଯ୍ୟକାରୀ ହୁଏ.",
+      "proposedFix": "ୟୁରୋପୀୟ ସଂଘର (EU) ନିର୍ଦ୍ଦେଶ 84/500/EEC ସହିତ ସମନ୍ୱିତ; ଖାଦ୍ୟ ସଂସ୍ପର୍ଶରେ ଆସିବା ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ସାମଗ୍ରୀ ଓ ବସ୍ତୁ ଉପରେ ୟୁକ୍ରେନର ଆଇନ (Law of Ukraine on Materials and Articles Intended to Come into Contact with Food) ସହିତ କାର୍ଯ୍ୟକାରୀ ହୁଏ.",
+      "rationale": "Uses bare 'EU ନିର୍ଦ୍ଦେଶ 84/500/EEC' instead of or.md 2.9 & 2.11's standard 'ୟୁରୋପୀୟ ସଂଘର (EU) ନିର୍ଦ୍ଦେଶ 84/500/EEC' (used elsewhere in regions/or.json)."
+    },
+    {
+      "id": "i18n-json:safety:8-30-to-1-30-the-17egcv6#722",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "8:30 to 1:30 the next morning, every day",
+      "backTranslation": "8:30 to 1:30 the next morning, every day",
+      "translated": "8:30 ରୁ ପରଦିନ ସକାଳ 1:30 ପର୍ଯ୍ୟନ୍ତ, ପ୍ରତିଦିନ",
+      "proposedFix": "8:30ରୁ ପରଦିନ ସକାଳ 1:30 ପର୍ଯ୍ୟନ୍ତ, ପ୍ରତିଦିନ",
+      "rationale": "Spurious space before case ending '-ରୁ' after a clock time ('8:30 ରୁ'), violating or.md Numbers and units ('Endings after a figure join it ... 9:00ରୁ 17:00 ପର୍ଯ୍ୟନ୍ତ')."
+    },
+    {
+      "id": "i18n-json:safety:uganda-police-force-emergency-number-112-1xait00#727",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Uganda Police Force emergency number; 112 also works.",
+      "backTranslation": "Uganda Police Force (police) emergency number; 112 also works.",
+      "translated": "Uganda Police Force (ପୋଲିସ୍)ର ଜରୁରୀକାଳୀନ ନମ୍ବର; 112 ମଧ୍ୟ କାମ କରେ.",
+      "proposedFix": "Uganda Police Force (ପୋଲିସ୍) ଜରୁରୀକାଳୀନ ନମ୍ବର; 112 ମଧ୍ୟ କାମ କରେ.",
+      "rationale": "Attaches case ending '-ର' directly after a closing parenthesis '(ପୋଲିସ୍)ର', violating or.md 2.11 ('Never an ending after a closing bracket, quote, tag or bold mark')."
+    },
+    {
+      "id": "i18n-json:safety:uganda-police-force-emergency-number-alongside-1bnh6q3#728",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Uganda Police Force emergency number, alongside 999.",
+      "backTranslation": "Uganda Police Force (police) emergency number, alongside 999.",
+      "translated": "Uganda Police Force (ପୋଲିସ୍)ର ଜରୁରୀକାଳୀନ ନମ୍ବର, 999 ସହିତ.",
+      "proposedFix": "Uganda Police Force (ପୋଲିସ୍) ଜରୁରୀକାଳୀନ ନମ୍ବର, 999 ସହିତ.",
+      "rationale": "Attaches case ending '-ର' directly after a closing parenthesis '(ପୋଲିସ୍)ର', violating or.md 2.11 ('Never an ending after a closing bracket, quote, tag or bold mark')."
+    },
+    {
+      "id": "guide:safe-mixing:respirators#829",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "| UK and EU                 | FFP2           | FFP3         | EN 149 on disposable masks; EN 140 half masks with EN 143 P2 or P3 filters |",
+      "backTranslation": "| UK and EU | FFP2 | FFP3 | EN 149 on single-use masks; EN 140 half mask with EN 143 P2 or P3 filters |",
+      "translated": "| ଯୁକ୍ତରାଜ୍ୟ ଓ EU      | FFP2         | FFP3      | ଥରେ ବ୍ୟବହାର ମାସ୍କରେ EN 149; EN 143 P2 ବା P3 ଫିଲ୍ଟର୍ ସହିତ EN 140 ହାଫ୍ ମାସ୍କ |",
+      "proposedFix": "| ଯୁକ୍ତରାଜ୍ୟ ଓ ୟୁରୋପୀୟ ସଂଘ | FFP2         | FFP3      | ଥରେ ବ୍ୟବହାର ମାସ୍କରେ EN 149; EN 143 P2 ବା P3 ଫିଲ୍ଟର୍ ସହିତ EN 140 ହାଫ୍ ମାସ୍କ |",
+      "rationale": "or.md Section 2.11 specifies never writing Latin 'EU' for the place in Odia text; use 'ୟୁରୋପୀୟ ସଂଘ' consistently as in the rest of the guide."
+    },
+    {
+      "id": "famous-glaze:ngongo-mbata-faience:safety#851",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Portuguese tin-glazed faience imported to Ngongo Mbata used high-lead (around 39.9 wt% PbO in TRL011/09) silicate glazes and is documented strictly as history with no lead recipe to mix. Raw lead oxides are toxic by ingestion and inhalation and leach readily into acidic foods; use only verified lead-free tin-opacified glazes on foodware.",
+      "backTranslation": "Historical Portuguese tin-glazed faience imported to Ngongo Mbata used a high-lead (about 39.9 wt% PbO in TRL011/09) silicate glaze and is documented strictly as history only, with no lead recipe for mixing. Raw lead oxide is toxic if eaten or inhaled and mixes/leaches easily into acidic food; use only verified lead-free tin-opaque glazes on food vessels.",
+      "translated": "ଙ୍ଗୋଙ୍ଗୋ ମ୍ବାଟାକୁ ଆମଦାନୀ ହୋଇଥିବା ଐତିହାସିକ ପର୍ତ୍ତୁଗୀଜ୍ ଟିନ୍-ଗ୍ଲେଜ୍-ଯୁକ୍ତ ଫାୟେନ୍ସରେ ଉଚ୍ଚ-ସୀସା (TRL011/09 ରେ ପ୍ରାୟ 39.9 wt% PbO) ସିଲିକେଟ୍ ଗ୍ଲେଜ୍ ବ୍ୟବହୃତ ହେଉଥିଲା ଏବଂ ମିଶାଇବା ପାଇଁ କୌଣସି ସୀସା ରେସିପି ବିନା କଡ଼ାକଡ଼ି ଭାବେ କେବଳ ଇତିହାସ ଭାବେ ନଥିଭୁକ୍ତ ହୋଇଛି. କଞ୍ଚା ସୀସା ଅକ୍ସାଇଡ୍ ଖାଇଲେ ବା ଶ୍ୱାସରେ ନେଲେ ବିଷାକ୍ତ ଏବଂ ଅମ୍ଳୀୟ ଖାଦ୍ୟରେ ସହଜରେ ମିଶିଯାଏ; ଖାଦ୍ୟ ପାତ୍ରରେ କେବଳ ଯାଞ୍ଚ କରାଯାଇଥିବା ସୀସାମୁକ୍ତ ଟିନ୍-ଅସ୍ୱଚ୍ଛ ଗ୍ଲେଜ୍ ବ୍ୟବହାର କରନ୍ତୁ.",
+      "proposedFix": "ଙ୍ଗୋଙ୍ଗୋ ମ୍ବାଟାକୁ ଆମଦାନୀ ହୋଇଥିବା ଐତିହାସିକ ପର୍ତ୍ତୁଗୀଜ୍ ଟିନ୍-ଗ୍ଲେଜ୍ ଲଗା ଫାୟେନ୍ସରେ ଉଚ୍ଚ-ସୀସା (TRL011/09 ନମୁନାରେ ପ୍ରାୟ 39.9 wt% PbO) ସିଲିକେଟ୍ ଗ୍ଲେଜ୍ ବ୍ୟବହୃତ ହେଉଥିଲା ଏବଂ ମିଶାଇବା ପାଇଁ କୌଣସି ସୀସା ରେସିପି ବିନା କଡ଼ାକଡ଼ି ଭାବେ କେବଳ ଇତିହାସ ଭାବେ ନଥିଭୁକ୍ତ ହୋଇଛି. କଞ୍ଚା ସୀସା ଅକ୍ସାଇଡ୍ ଗିଳିଲେ ବା ଶ୍ୱାସରେ ନେଲେ ବିଷାକ୍ତ ଏବଂ ଅମ୍ଳୀୟ ଖାଦ୍ୟରେ ସହଜରେ ଲିଚିଂ ହୋଇ ମିଶିଯାଏ; ଖାଦ୍ୟ ପାତ୍ରରେ କେବଳ ଯାଞ୍ଚିତ ସୀସାମୁକ୍ତ ଟିନ୍-ଅସ୍ୱଚ୍ଛ ଗ୍ଲେଜ୍ ବ୍ୟବହାର କରନ୍ତୁ.",
+      "rationale": "Uses 'ଖାଇଲେ' (if eaten) instead of or.md's 'ଗିଳିଲେ' (ingestion), 'ମିଶିଯାଏ' (mixes) without 'ଲିଚିଂ' for leaching, and attaches a spaced ending 'ରେ' to Latin code 'TRL011/09' (or.md 2.11)."
+    },
+    {
+      "id": "famous-glaze:talavera-poblana:safety#858",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and offers no lead material or mixable lead recipe. Lead compounds are toxic to handle, breathe, or fire, and lead glazes can leach into food and drink.",
+      "backTranslation": "Historical Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and provides no lead materials or mixable lead recipes. Lead compounds are toxic to handle, inhale, or fire, and lead glazes can leach/mix into food and drink.",
+      "translated": "ଐତିହାସିକ ତାଲାଭେରା ପୋବ୍ଲାନା ଗ୍ଲେଜ୍ ସୀସା ଅକ୍ସାଇଡ୍ ଉପରେ ନିର୍ଭର କରେ (ଉଦ୍ଧୃତ ପୁଏବ୍ଲା ଧଳା ଗ୍ଲେଜ୍ ବିଶ୍ଳେଷଣରେ 26.0% PbO). Glazecalc ଏହାର ବିଶ୍ଳେଷଣ କେବଳ ଇତିହାସ ଭାବେ ଦେଖାଏ ଏବଂ କୌଣସି ସୀସା ସାମଗ୍ରୀ ବା ମିଶାଇବା ଯୋଗ୍ୟ ସୀସା ରେସିପି ପ୍ରଦାନ କରେ ନାହିଁ. ସୀସା ଯୌଗିକଗୁଡ଼ିକ ଧରିବା, ନିଶ୍ୱାସରେ ନେବା କିମ୍ବା ପୋଡ଼ିବା ପାଇଁ ବିଷାକ୍ତ, ଏବଂ ସୀସା ଗ୍ଲେଜ୍ ଖାଦ୍ୟ ଓ ପାନୀୟରେ ମିଶିଯାଇପାରେ.",
+      "proposedFix": "ଐତିହାସିକ ତାଲାଭେରା ପୋବ୍ଲାନା ଗ୍ଲେଜ୍ ସୀସା ଅକ୍ସାଇଡ୍ ଉପରେ ନିର୍ଭର କରେ (ଉଦ୍ଧୃତ ପୁଏବ୍ଲା ଧଳା ଗ୍ଲେଜ୍ ବିଶ୍ଳେଷଣରେ 26.0% PbO). Glazecalc ଏହାର ବିଶ୍ଳେଷଣ କେବଳ ଇତିହାସ ଭାବେ ଦେଖାଏ ଏବଂ କୌଣସି ସୀସା ଉପାଦାନ ବା ମିଶାଇବା ଯୋଗ୍ୟ ସୀସା ରେସିପି ପ୍ରଦାନ କରେ ନାହିଁ. ସୀସା ଯୌଗିକଗୁଡ଼ିକ ଧରିବା, ଶ୍ୱାସରେ ନେବା କିମ୍ବା ପୋଡ଼ିବା ବିଷାକ୍ତ, ଏବଂ ସୀସା ଗ୍ଲେଜରୁ ସୀସା ଲିଚିଂ ହୋଇ ଖାଦ୍ୟ ଓ ପାନୀୟରେ ମିଶିପାରେ.",
+      "rationale": "Uses 'ସାମଗ୍ରୀ' instead of 'ଉପାଦାନ' (or.md 2.8), renders 'can leach into' as 'ମିଶିଯାଇପାରେ' (can mix into) without 'ଲିଚିଂ', and uses 'ନିଶ୍ୱାସରେ' instead of 'ଶ୍ୱାସରେ'."
+    }
+  ]
+}

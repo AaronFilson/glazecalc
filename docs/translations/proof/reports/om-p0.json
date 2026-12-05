@@ -1,0 +1,84 @@
+{
+  "language": "om",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:silica.limitIn#35",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Limit in",
+      "backTranslation": "Limit in",
+      "translated": "Daangaa keessa jiru",
+      "proposedFix": "Daangaa naannoo",
+      "rationale": "Literal \"Daangaa keessa jiru\" (\"limit that is inside\") is slightly awkward as a prefix before a region selector, though clear in UI context."
+    },
+    {
+      "id": "i18n-json:recipe:checks.boronLowFireTends#168",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "It tends to melt early and run, so leave a wider foot.",
+      "backTranslation": "It tends [lit. wants] to melt early and run, so leave a wide foot.",
+      "translated": "Dafee baqee yaa’uu barbaada, kanaaf miila (foot) bal’aa dhiisaa.",
+      "proposedFix": "Dafee baqee yaa’uu amala qaba, kanaaf miila (foot) bal’aa dhiisaa.",
+      "rationale": "Uses the idiom \"barbaada\" (lit. \"wants to\") for \"tends to\"; understood in context, though \"amala qaba\" is slightly more natural."
+    },
+    {
+      "id": "i18n-json:recipe:checks.lowExpansionFrit#220",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Low-expansion frits are craze cures, used at about 5-10%. As the main frit the glaze may not melt fully at cone 06-02 and can look dull; where it does melt, it may shiver, throwing sharp flakes off rims.",
+      "backTranslation": "Low-expansion frits are a remedy [lit. medicine] for crazing, used at around 5-10%. As the main frit, the glaze may fail to melt completely at cone 06-02 and look cloudy; where it does melt, it can shiver, throwing sharp flakes off the rim.",
+      "translated": "Frits babal’ina gadi aanaa qoricha crazing ti, gara 5-10% irratti fayyadamamu. Akka frit ijooti glaziin cone 06-02 irratti guutuutti baquu dhiisuu fi duumessa fakkaachuu danda’a; bakka inni itti baqutti immoo shiver gochuu, qarqara irraa qola qara qabu darbachuu danda’a.",
+      "proposedFix": "Frits babal’ina gadi aanaa qoricha crazing ti, gara 5-10% irratti fayyadamamu. Akka frit ijooti glaziin cone 06-02 irratti guutuutti baquu dhiisuu fi hin calaqqisne fakkaachuu danda’a; bakka inni itti baqutti immoo shiver gochuu, qarqara irraa qola qara qabu darbachuu danda’a.",
+      "rationale": "Renders \"can look dull\" as \"duumessa fakkaachuu danda’a\" (\"can look cloudy\"), a minor cosmetic nuance."
+    },
+    {
+      "id": "i18n-json:recipe:checks.alkaliFrit#221",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A high-alkaline frit as the main flux gives bright colour but a soft, fluid glaze that crazes on almost any clay: good for crackle and raku, not for food surfaces.",
+      "backTranslation": "A high-alkali frit as the main flux gives bright color, but gives a soft, runny glaze that crazes on any clay: good for crackle and raku, not for food surfaces.",
+      "translated": "Frit alkali ol’aanaan akka flux ijooti halluu ifaa kenna garuu glaze laafaa fi yaa’u kan suphee kamiyyuu irratti craze godhu kenna: crackle fi raku tiif gaariidha malee fuula nyaataatiif miti.",
+      "proposedFix": "Frit alkali ol’aanaan akka flux ijooti halluu ifaa kenna garuu glaze laafaa fi yaa’u kan suphee kamiyyuu jechuun danda’amu irratti craze godhu kenna: crackle fi raku tiif gaariidha malee fuula nyaataatiif miti.",
+      "rationale": "Renders \"crazes on almost any clay\" as \"suphee kamiyyuu irratti craze godhu\" (\"on any clay\"), slightly omitting \"almost\"."
+    },
+    {
+      "id": "i18n-json:recipe:checks.expansionFallsProbably#227",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Much lower will probably shiver, with sharp flakes off rims and edges.",
+      "backTranslation": "Much lower will probably shiver, with sharp flakes off the rim.",
+      "translated": "Baay’ee gadi aanaan shiver gochuu hin oolu, qarqara irraa qola qara qabu waliin.",
+      "proposedFix": "Baay’ee gadi aanaan shiver gochuu hin oolu, qarqara fi fiixee irraa qola qara qabu waliin.",
+      "rationale": "Concisely renders \"off rims and edges\" as \"qarqara irraa\" (\"off rims\"); preserves shivering hazard."
+    },
+    {
+      "id": "i18n-json:safety:when-it-is-acute-call-112-6qjt2h#652",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "When it is acute, call 112 and ask for Giftinformation; this number is for less urgent questions.",
+      "backTranslation": "When it is urgent, call 112 and ask for Giftinformation; this number is for non-urgent questions.",
+      "translated": "Yeroo ariifachiisaa ta’etti, 112 bilbilaatii Giftinformation gaafadhaa; lakkoofsi kun gaaffii ariifachiisaa hin taaneefi.",
+      "proposedFix": "Yeroo ariifachiisaa ta’etti, 112 bilbilaatii Giftinformation gaafadhaa; lakkoofsi kun gaaffii baay’ee ariifachiisaa hin taaneefi.",
+      "rationale": "Renders \"less urgent questions\" as \"gaaffii ariifachiisaa hin taaneefi\" (\"non-urgent questions\"); safe direction, slight phrasing nuance."
+    },
+    {
+      "id": "mail:mail:RESET_STOPPED.stopped#903",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "In case someone else had the old password, the reset also stopped these:\n\n",
+      "backTranslation": "In case someone else may have had the old password, the reset also stopped these:\n\n",
+      "translated": "Akkaataa namni biraan jecha darbii moofaa qabaachuu malutti, haaromsichi kanneenis dhaabeera:\n\n",
+      "proposedFix": "Yoo namni biraan jecha darbii moofaa qabaatee ture jedhamee, haaromsichi kanneenis dhaabeera:\n\n",
+      "rationale": "Slightly literal \"Akkaataa ... malutti\" phrasing for \"In case someone else had the old password\", preserving exact security meaning."
+    }
+  ]
+}

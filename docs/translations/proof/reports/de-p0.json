@@ -1,0 +1,95 @@
+{
+  "language": "de",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:natural-hydrous-aluminum-silicate-ore-vanderbilt-ccnuwy#443",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, minor kaolin and muscovite). Non-plastic; shows slight permanent expansion during dehydroxylation at 650–870 °C and low reversible thermal expansion below cone 13, reducing firing shrinkage,moisture expansion and thermal shock in tile, stoneware and refractory bodies.",
+      "backTranslation": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60–70 % pyrophyllite, 20–30 % quartz, minor proportions of kaolin and muscovite). Non-plastic; shows a slight permanent expansion during dehydroxylation at 650–870 °C and a low reversible thermal expansion below cone 13, which reduces firing shrinkage, moisture expansion, and thermal shock in tile, stoneware, and refractory bodies.",
+      "translated": "Natürliches wasserhaltiges Aluminiumsilikat-Erz (Vanderbilt PYRAX RG: 60–70 % Pyrophyllit, 20–30 % Quarz, geringe Anteile Kaolin und Muskovit). Unplastisch; zeigt eine leichte bleibende Ausdehnung während der Dehydroxylierung bei 650–870 °C und eine niedrige reversible Wärmeausdehnung unterhalb von Kegel 13, was Brennschwindung, Feuchtigkeitsdehnung und Thermoschock in Fliesen-, Steinzeug- und Feuerfestmassen verringert.",
+      "proposedFix": "Natürliches wasserhaltiges Aluminiumsilikat-Erz (Vanderbilt PYRAX RG: 60–70 % Pyrophyllit, 20–30 % Quarz, geringe Anteile Kaolin und Muskovit). Unplastisch; zeigt eine leichte bleibende Ausdehnung während der Dehydroxylierung bei 650–870 °C und eine niedrige reversible Wärmeausdehnung unterhalb von Kegel 13, was Brennschwindung, Feuchtigkeitsdehnung und Risse durch plötzlichen Temperaturwechsel in Fliesen-, Steinzeug- und Feuerfestmassen verringert.",
+      "rationale": "Uses 'Thermoschock', whereas de.md §2.5 notes 'Thermoschock' was not found in German ceramic sources and prefers 'plötzlicher Temperaturwechsel' / 'Temperaturwechselbeständigkeit'."
+    },
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. The XRF oxide values are given on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "translated": "Quarzreicher sedimentärer kaolinitischer weißer Ton aus Bijoypur im Distrikt Netrokona, Bangladesch. Die XRF-Oxidwerte sind auf LOI-freier kalzinierter Basis angegeben (Mousharraf et al., 2011).",
+      "proposedFix": "Quarzreicher sedimentärer kaolinitischer weißer Ton aus Bijoypur im Distrikt Netrokona, Bangladesch. Die RFA-Oxidwerte sind glühverlustfrei auf kalzinierter Basis angegeben (Mousharraf et al., 2011).",
+      "rationale": "Keeps English abbreviations 'XRF' and 'LOI-freier', whereas neighbouring record #439 uses German 'RFA-Analyse' and de.md §2.1 specifies 'Glühverlust (GV)' for LOI."
+    },
+    {
+      "id": "i18n-json:records:low-hazard-alkaline-polymer-solution-ph-wb3l5n#496",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Low hazard alkaline polymer solution (pH 9.5–11.5); avoid eye contact and protect from freezing.",
+      "backTranslation": "Weakly hazardous alkaline polymer solution (pH 9.5–11.5 [9,5–11,5]); avoid eye contact and protect from frost.",
+      "translated": "Schwach gefährliche alkalische Polymerlösung (pH 9,5–11,5); Augenkontakt vermeiden und vor Frost schützen.",
+      "proposedFix": "Schwach gefährliche alkalische Polymerlösung (pH 9,5–11,5); vermeiden Sie Augenkontakt und schützen Sie sie vor Frost.",
+      "rationale": "Uses infinitive imperatives ('Augenkontakt vermeiden und vor Frost schützen') instead of the formal 'Sie' imperative specified in de.md §1 and used in surrounding hazard notes."
+    },
+    {
+      "id": "i18n-json:safety:monday-to-friday-9-00-to-1kzpu8c#693",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Monday to Friday 9:00 to 17:00, Saturday 9:00 to 13:00, free",
+      "backTranslation": "Monday to Friday 9:00 to 17:00, Saturday 9:00 to 13:00, free of charge",
+      "translated": "Montag bis Freitag 9:00 bis 17:00, Samstag 9:00 bis 13:00, kostenlos",
+      "proposedFix": "Montag bis Freitag 9:00 bis 17:00 Uhr, Samstag 9:00 bis 13:00 Uhr, kostenlos",
+      "rationale": "Omits 'Uhr' after the time ranges, unlike neighbouring poison-centre hours entries (#578, #637, #672, #761)."
+    },
+    {
+      "id": "i18n-json:safety:toll-free-for-the-public-as-j4dcbp#732",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Toll-free; for the public as well as doctors.",
+      "backTranslation": "Toll-free; for the public as well as for doctors.",
+      "translated": "Gebührenfrei; für die Öffentlichkeit wie auch für Ärzte.",
+      "proposedFix": "Gebührenfrei; für die Öffentlichkeit wie auch für Ärztinnen und Ärzte.",
+      "rationale": "Uses generic masculine 'Ärzte' whereas neighbouring safety entries (#691, #723, #821) follow de.md §1 gender-neutral pair form 'Ärztinnen und Ärzte'."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\", and the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection.",
+      "backTranslation": "Infrared light that you cannot see \"begins at 752°F (400°C)\", and Ceramic Arts Network says that looking into the kiln above this temperature should always be done with eye protection.",
+      "translated": "Infrarotlicht, das Sie nicht sehen können, „beginnt bei 752°F (400°C)“, und das Ceramic Arts Network sagt, dass ein Blick in den Ofen oberhalb dieser Temperatur immer mit Augenschutz erfolgen sollte.",
+      "proposedFix": "Infrarotlicht, das Sie nicht sehen können, „beginnt bei 752 °F (400 °C)“, und das Ceramic Arts Network sagt, dass ein Blick in den Ofen oberhalb dieser Temperatur immer mit Augenschutz erfolgen sollte.",
+      "rationale": "Preserves the unspaced '752°F (400°C)' from the English quotation rather than inserting a space before °F/°C per de.md §1."
+    },
+    {
+      "id": "mail:mail:CONFIRM_CHANGE.text#864",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "register",
+      "english": "Someone (hopefully you) asked to use {account} as the email for their Glazecalc account.\n\nTo make the change, open this link within {hours} hours:\n\n{link}\n\nThe link works once, and every device that was signed in will be signed out. If you did not ask for this, ignore this email; nothing will change.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone (hopefully you) requested to use {account} as the email address for their [lit. his, sein] Glazecalc account.\n\nTo make the change, open this link within {hours} hours:\n\n{link}\n\nThe link works only once, and all devices that were signed in will be signed out. If you did not request this, ignore this email; nothing changes.\n\n-- \nGlazecalc, {app}",
+      "translated": "Jemand (hoffentlich Sie) hat angefordert, {account} als E-Mail-Adresse für sein Glazecalc-Konto zu verwenden.\n\nUm die Änderung vorzunehmen, öffnen Sie innerhalb von {hours} Stunden diesen Link:\n\n{link}\n\nDer Link funktioniert nur einmal, und alle Geräte, die angemeldet waren, werden abgemeldet. Wenn Sie das nicht angefordert haben, ignorieren Sie diese E-Mail; es ändert sich nichts.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Jemand (hoffentlich Sie) hat angefordert, {account} als E-Mail-Adresse für ein Glazecalc-Konto zu verwenden.\n\nUm die Änderung vorzunehmen, öffnen Sie innerhalb von {hours} Stunden diesen Link:\n\n{link}\n\nDer Link funktioniert nur einmal, und alle Geräte, die angemeldet waren, werden abgemeldet. Wenn Sie das nicht angefordert haben, ignorieren Sie diese E-Mail; es ändert sich nichts.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "Uses grammatical masculine possessive 'sein Glazecalc-Konto' for 'Jemand'; 'ein Glazecalc-Konto' avoids gender marking cleanly per de.md §1."
+    },
+    {
+      "id": "mail:mail:SECOND_STEP_UNFINISHED.text#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone entered the right password for the Glazecalc account {account}, but did not finish the second step of signing in. Your second step kept them out.\n\nIf this was you, there is nothing else to do. If not, someone knows your password: change it right away. You can reset it at {forgot}\n\nAfter 10 wrong codes from an authenticator app, codes are refused for an hour; after 10 more, for a day; and then for a week each time. A passkey or a recovery code still works while codes are refused. Resetting your password by email shuts that person out: any sign-in they started ends, the password they know stops working, and codes work again.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone entered the right password for the Glazecalc account {account}, but did not complete the second step of sign-in. Your second step locked the person out.\n\nIf that was you, you do not need to do anything further. If not, someone knows your password: change it immediately. You can reset it here: {forgot}\n\nAfter 10 wrong codes from an authenticator app, codes are rejected for one hour, after 10 more for one day, and after that for one week each time. A passkey or a recovery code continues to work while codes are rejected. If you reset your password by email, that ends: the person's incomplete sign-ins end, they no longer have the password, and codes work again.\n\n-- \nGlazecalc, {app}",
+      "translated": "Jemand hat das richtige Passwort für das Glazecalc-Konto {account} eingegeben, aber den zweiten Schritt der Anmeldung nicht abgeschlossen. Ihr zweiter Schritt hat die Person ausgesperrt.\n\nWenn Sie das waren, müssen Sie nichts weiter tun. Wenn nicht, kennt jemand Ihr Passwort: Ändern Sie es sofort. Sie können es hier zurücksetzen: {forgot}\n\nNach 10 falschen Codes aus einer Authenticator-App werden Codes eine Stunde lang abgelehnt, nach 10 weiteren einen Tag lang, danach jedes Mal eine Woche lang. Ein Passkey oder ein Wiederherstellungscode funktioniert weiterhin, während Codes abgelehnt werden. Wenn Sie Ihr Passwort per E-Mail zurücksetzen, endet das: Die nicht abgeschlossenen Anmeldungen der Person enden, sie hat das Passwort nicht mehr, und Codes funktionieren wieder.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Jemand hat das richtige Passwort für das Glazecalc-Konto {account} eingegeben, aber den zweiten Schritt der Anmeldung nicht abgeschlossen. Ihr zweiter Schritt hat die Person ausgesperrt.\n\nWenn Sie das waren, müssen Sie nichts weiter tun. Wenn nicht, kennt jemand Ihr Passwort: Ändern Sie es sofort. Sie können es hier zurücksetzen: {forgot}\n\nNach 10 falschen Codes aus einer Authenticator-App werden Codes eine Stunde lang abgelehnt, nach 10 weiteren einen Tag lang, danach jedes Mal eine Woche lang. Ein Passkey oder ein Wiederherstellungscode funktioniert weiterhin, während Codes abgelehnt werden. Wenn Sie Ihr Passwort per E-Mail zurücksetzen, sperren Sie diese Person aus: Alle von ihr begonnenen Anmeldungen enden, das ihr bekannte Passwort funktioniert nicht mehr, und Codes funktionieren wieder.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'endet das' has a slightly vague antecedent after the passkey sentence, and 'sie hat das Passwort nicht mehr' is less exact than 'das ihr bekannte Passwort funktioniert nicht mehr'; security meaning remains clear."
+    }
+  ]
+}

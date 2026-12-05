@@ -70,7 +70,7 @@
     "password": "Musuq pakasqa simi:",
     "confirmation": "Musuq pakasqa simita takyachiy:",
     "save": "Musuq pakasqa simita waqaychay",
-    "hint": "Pisimanta pisi 8 letra. Cuentaman yaykusqa sapa dispositivom lluqsichisqa kanqa.",
+    "hint": "Pisimanta pisi 8 carácter. Cuentaman yaykusqa sapa dispositivom lluqsichisqa kanqa.",
     "failed": "Pantay: manam pakasqa simita t'ikrayta atikurqanchu. Ama hina kaspa, yapamanta ruray.",
     "secondStep": "Cuentayki iskay patapi yaykuyta llamk'achiptinqa, yaykunaykipaq autenticador aplicacióniykitam, huk passkeyta utaq huk kutichina códigotam necesitallankiraq."
   },
@@ -461,12 +461,12 @@
     "lead": {
       "legend": "Titi (plomo, Pb)",
       "off": {
-        "label": "Wañuchisqa: ama hayk'aqpas titita (Pb) ruranaman yapaychu nitaq niychu",
-        "saved": "Waqaychasqa: titi (Pb) manam hayk'aqpas ruranaman yapakunchu nitaq nikunchu."
+        "label": "Wañuchisqa: ama hayk'aqpas titita (Pb) ruranaman yapaychu nitaq yuyaychaychu",
+        "saved": "Waqaychasqa: titi (Pb) manam hayk'aqpas ruranaman yapakunchu nitaq yuyaychakunchu."
       },
       "on": {
-        "label": "Kanchachisqa: titiyuq (Pb) materialkunaqa yapakunmanmi nikunmanmi",
-        "saved": "Waqaychasqa: titiyuq (Pb) materialkunaqa yapakunmanmi nikunmanmi."
+        "label": "Kanchachisqa: titiyuq (Pb) materialkunaqa yapakunmanmi, yuyaychakunmanpasmi",
+        "saved": "Waqaychasqa: titiyuq (Pb) materialkunaqa yapakunmanmi, yuyaychakunmanpasmi."
       },
       "help": "Titi (plomo, Pb) samaykuspa utaq millp'uspaqa miyum, ukhupitaq huñukun, titi esmaltetaq mikhunaman ukyanaman lluqsichinmanmi; manam ima yupaypas ruphasqa saña chayta ruranchus manachus willayta atinchu. Wañuchisqa kaptin, titiyuqña ruranakunaqa imayna kasqankullapim kichakun.",
       "warning": "Titita (Pb) fritallapi llamk'achiy, ama hayk'aqpas chawa puka, yuraq utaq qillu titi (Pb) nitaq litargirio hinachu. Huq'uyasqata chaqruy, ama hayk'aqpas rociaychu, respiradorta churakuy, huq'u pañowantaq pichay. Titi (Pb) esmalteyuq sañakunata mikhunamanta ukyanamantapas karupi waqaychay, ruphasqa sañamanta laboratoriopi metalkuna lluqsiyninmanta prueba (leach test) allinta lluqsinankama.",

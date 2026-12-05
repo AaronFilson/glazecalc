@@ -126,7 +126,7 @@ Bloedlood word in **µg/dL** gemeet (mikrogram lood per desiliter, 'n tiende van
 ### Wat ons voorstel
 
 - Gebruik loodvrye glasure waar jy kan. In 'n huis met jong kinders stel ons voor dat jy glad nie lood gebruik nie.
-- As jy **loodfritte** gebruik het (lood wat reeds in 'n glas gesmelt en tot poeier gemaal is), of ou glasure waarvan jy nie die samestelling ken nie, vra jou kind se dokter oor 'n bloedloodtoets.
+- As jy **loodfrits** gebruik het (lood wat reeds in 'n glas gesmelt en tot poeier gemaal is), of ou glasure waarvan jy nie die samestelling ken nie, vra jou kind se dokter oor 'n bloedloodtoets.
 - Volg die stofreëls hierbo vir elke glasuur, nie net dié met lood nie.
 
 Glazecalc hou lood af tensy jy dit in [Instellings](/account) kies. Met lood af voeg dit nooit lood by 'n resep nie en stel dit ook nooit voor nie.

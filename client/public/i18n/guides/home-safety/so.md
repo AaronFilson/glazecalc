@@ -67,7 +67,7 @@ Ma jirto hay'ad rasmi ah oo dejisa xeerar kaydinta walxaha glaze-ka guriga, laak
 
 Kuwani waa xeerar guud oo ka hortagga sunta ah oo lagu dabaqay glaze-ka. Ma jiro heer dhoobo-samayn oo dejiya, laakiin dhammaantood waan soo jeedinaynaa:
 
-- Walxaha qalalan ku hay meel la xiray: armaajo, ama qol, garaash ama aqal la xiri karo. Raf sare way caawisaa, laakiin carruurtu way fuulaan. Haddii aad bilowga xiri karto keliya dhowr shay, ka bilow walxaha biyaha ku milma iyo midabeeyayaasha.
+- Walxaha qalalan ku hay meel la qufulay: armaajo, ama qol, garaash ama aqal la qufuli karo. Raf sare way caawisaa, laakiin carruurtu way fuulaan. Haddii aad bilowga qufuli karto keliya dhowr shay, ka bilow walxaha milma iyo midabeeyayaasha.
 - Walxaha ku hay boorsooyinkooda ama weelashooda asalka ah. Haddii aad mid u wareejiso weel kale, ku dheji calaamad magaca sida saxda ah ugu qoran boorsada.
 - Weligaa ha u isticmaalin weelasha cuntada ama cabitaanka (koobabka yogurt-ka, dhalooyinka, quraaradaha) walxaha glaze-ka, xitaa haddii ay calaamad leeyihiin. Ilmuhu wuu og yahay waxa koobka yogurt-ku ku jiro.
 - Qalabka istuudiyaha (macalqadaha wax lagu qaado, macalqado, kuwa wax lagu garaaco, shaandhooyin, miisaanno) ku hay istuudiyaha. Weligaa ha u isticmaalin qalabka jikada glaze-ka, ama qalabka glaze-ka cuntada.
@@ -201,15 +201,15 @@ Waxaan soo jeedinaynaa in calaamadda "ammaan u ah cuntada" ee glaze ganacsi loo 
 
 Shaybaarradu waxay weelasha la gubay ku baaraan qoyn aashito oo caadi ah oo matalaysa xaaladda ugu xun, sida ASTM C738 ee Maraykanka. Baaritaanka EU ee hal shaybaar ayaa u baahan afar weel oo isku mid ah, waxayna qaadataa toddoba maalmood oo shaqo, sidaa darteed samee kuwo dheeraad ah wax kasta oo aad qorshaynayso in la baaro.
 
-Baaritaannada guriga waa lagu murmay. FDA-du waxay leedahay xirmooyinka masaxaadda guriga waxay muujin karaan rasaas soo bixi karta, iyo in weel natiijadiisu togan tahay aan cuntada loo isticmaalin. Ceramics NZ ayaa ka digaysa in qalimaanta baaritaanka rasaasta ee macaamiisha "loogu talagalin isticmaalkan" dhoobada, oo ay bixin karaan natiijooyin togan oo been ah. Digitalfire wuxuu soo jeedinayaa in jeex liin ah habeenkii lagu dul daayo glaze-ka baaritaan qallafsan ahaan. Akhrinta ammaanka ah: baaritaan guri oo togan macnaheedu waa jooji weelka cuntada, mid taban waxba ma caddeeyo. Kaliya shaybaar ayaa kuu sheegi kara in weel ammaan yahay.
+Baaritaannada guriga waa lagu murmay. FDA-du waxay leedahay xirmooyinka masaxaadda guriga waxay muujin karaan rasaas soo bixi karta, iyo in weel natiijadiisu togan tahay aan cuntada loo isticmaalin. Ceramics NZ ayaa ka digaysa in qalimaanta baaritaanka rasaasta ee macaamiisha "aan loogu talagalin isticmaalkan" dhoobada, oo ay bixin karaan natiijooyin togan oo been ah. Digitalfire wuxuu soo jeedinayaa in jeex liin ah habeenkii lagu dul daayo glaze-ka baaritaan qallafsan ahaan. Akhrinta ammaanka ah: baaritaan guri oo togan macnaheedu waa jooji weelka cuntada, mid taban waxba ma caddeeyo. Kaliya shaybaar ayaa kuu sheegi kara in weel ammaan yahay.
 
 ### Weelasha crazing-ka leh
 
-**Crazing** (dillaac yaryar) waa shabakad dillaacyo aad u yaryar oo dusha glaze{{en: glaze}}-ka ah, iluhuna way isku khilaafaan. Tijaabo Ceramics Monthly ayaa ogaatay in tile-yada crazing-ka leh la nadiifin karo, gaar ahaan si fiican mashiinka weelasha lagu dhaqo, inkastoo ay ka soo baxeen kuwo ka nadiifsan yar tile-yada aan crazing lahayn kadib saabuun iyo biyo. Digitalfire wuxuu qabaa in "Weelasha crazing-ka leh aan la aqbali karin" iyo in crazing "si weyn u daciifiyo weelasha". Jidka ammaanka ahi waa fudud yahay: weelasha crazing-ka leh ha u isticmaalin cuntada.
+**Crazing** (dillaac yaryar) waa shabakad dillaacyo aad u yaryar oo dusha glaze{{en: glaze}}-ka ah, iluhuna way isku khilaafaan. Tijaabo Ceramics Monthly ayaa ogaatay in tile-yada crazing-ka leh la nadiifin karo, gaar ahaan si fiican mashiinka weelasha lagu dhaqo, inkastoo ay ka soo baxeen kuwo aan u nadiifsanayn sida tile-yada aan crazing lahayn kadib saabuun iyo biyo. Digitalfire wuxuu qabaa in "Weelasha crazing-ka leh aan la aqbali karin" iyo in crazing "si weyn u daciifiyo weelasha". Jidka ammaanka ahi waa fudud yahay: weelasha crazing-ka leh ha u isticmaalin cuntada.
 
 ### Glaze-yada gudaha
 
-**Glaze gudaha** (liner glaze) waa glaze{{en: glaze}}-ka gudaha koob ama baaquli, halka cuntadu fadhido. Digitalfire wuxuu sharxayaa glaze gudaha oo khatartiisu laga yaabo inay ku filan tahay hoose si loo isticmaalo baaritaan shaybaar la'aan: midabeeye, barium, rasaas ama lithium la'aan; si buuxda u dhalaalay; crazing la'aan; oo si wanaagsan u adkaysta. Xataa markaas, kaliya baaritaanka leaching ee dheryahaaga la gubay ayaa muujinaya inay ammaan u yihiin cuntada. Calaamadaha digniinta ee glaze kasta waa midabeeye badan, kiristaalo dusha ah iyo dhalaalid liidata.
+**Glaze gudaha** (liner glaze) waa glaze{{en: glaze}}-ka gudaha koob ama baaquli, halka cuntadu fadhido. Digitalfire wuxuu sharxayaa glaze gudaha oo khatartiisu laga yaabo inay aad u hoosayso oo loo isticmaali karo baaritaan shaybaar la'aan: midabeeye, barium, rasaas ama lithium la'aan; si buuxda u dhalaalay; crazing la'aan; oo si wanaagsan u adkaysta. Xataa markaas, kaliya baaritaanka leaching ee dheryahaaga la gubay ayaa muujinaya inay ammaan u yihiin cuntada iyo in kale. Calaamadaha digniinta ee glaze kasta waa midabeeye badan, kiristaalo dusha ah iyo dhalaalid liidata.
 
 ### Xeerarka qoyska ee aan soo jeedinayno
 

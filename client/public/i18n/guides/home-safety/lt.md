@@ -57,7 +57,7 @@ Label: Tirpios žaliavos
 
 **Dažikliai** – tai metalų oksidai ir keramikos pigmentai{{en: stains}}, suteikiantys glazūrai spalvą: varis, kobaltas, chromas, manganas, nikelis, kadmio-seleno pigmentai ir kiti. Vieno universiteto keramikos saugos puslapyje švinas, kadmis, kobaltas ir chromas įvardijami tarp ypač pavojingų glazūros sudedamųjų dalių. Neradome patikimų dozių duomenų nė apie vieną dažiklį, todėl skambinkite dėl bet kokio kiekio. Kibire sumaišytoje glazūroje yra tos pačios žaliavos kaip ir maišuose, iš kurių ji pagaminta, tik šlapios.
 
-Pagrindinis švino pavojus kitoks: ne vienas šaukštas, o nedideli dulkių kiekiai, prarijami savaites ar mėnesius, be jokių įspėjamųjų ženklų (žr. skyrių „Švinas ir vaikai“ toliau).
+Pagrindinis švino pavojus kitoks: ne vienas šaukštas, o nedideli dulkių kiekiai, praryjami savaites ar mėnesius, be jokių įspėjamųjų ženklų (žr. skyrių „Švinas ir vaikai“ toliau).
 
 ## Žaliavų laikymas namuose {#storing-materials}
 
@@ -83,7 +83,7 @@ Niekada nepilkite glazūros ar vandens, kuriame skalavote glazūros įrankius, �
 
 Siūlome tą kibirą laikyti uždengtą: nuosėdose yra tie patys metalai kaip ir glazūroje, o gyvūnai geria stovintį vandenį. Atliekų šalinimo taisyklės skiriasi priklausomai nuo vietos, todėl patikrinkite kiekvieno produkto saugos duomenų lapą, o jei abejojate, pasiteiraukite savivaldybėje ar vandens tiekimo įmonėje.
 
-Kai kurios dirbtuvės išdžiovintas nuosėdas prieš išmesdamos išdegia. Jos dedamos į atliekamą dubenį, kurį bus galima paaukoti: po degimo dubens nebebus galima naudoti. Dubenį pripildykite tik iki ketvirčio, nes nuosėdos lydydamosi puta ir burbuliuoja, ir uždenkite jį lėkšte. Pastatykite jį ant apsauga padengtos krosnies plokštės ar atliekamos plokštelės, jei kartais išbėgtų. Degimas nuosėdas paverčia stiklu, kuris metalus sulaiko daug tvirčiau nei birūs milteliai, todėl sąvartyne jis saugesnis. Su sausomis nuosėdomis elkitės kaip su sausa glazūra: dėvėkite respiratorių ir nekelkite dulkių.
+Kai kurios dirbtuvės išdžiovintas nuosėdas prieš išmesdamos išdega. Jos dedamos į atliekamą dubenį, kurį bus galima paaukoti: po degimo dubens nebebus galima naudoti. Dubenį pripildykite tik iki ketvirčio, nes nuosėdos lydydamosi puta ir burbuliuoja, ir uždenkite jį lėkšte. Pastatykite jį ant apsauga padengtos krosnies plokštės ar atliekamos plokštelės, jei kartais išbėgtų. Degimas nuosėdas paverčia stiklu, kuris metalus sulaiko daug tvirčiau nei birūs milteliai, todėl sąvartyne jis saugesnis. Su sausomis nuosėdomis elkitės kaip su sausa glazūra: dėvėkite respiratorių ir nekelkite dulkių.
 
 ## Dulkių sulaikymas dirbtuvėje {#keeping-dust-in-the-studio}
 

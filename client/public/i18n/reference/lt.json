@@ -84,7 +84,7 @@
     "bandMidTitle": "Vidutinis degimas (piroskopai {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Akmens masė ir porcelianas elektrinėms krosnims. Hesselberth ir Roy {cone} piroskopo ribos: {limits}. Derinkite <epk>EPK kaoliną</epk> su vadovu <making>kaip pasigaminti glazūrą</making>.",
     "bandHighTitle": "Aukštas degimas (piroskopai {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Redukcinė akmens masė ir porcelianas. Hesselberth ir Roy {cone} piroskopo ribos: {limits}. Apžiūrėkite <oribe>Oribe</oribe>, <shino>Shino</shino> ir <silica>Siliką</silica>.",
+    "bandHighSummary": "Redukcinė akmens masė ir porcelianas. Hesselberth ir Roy {cone} piroskopo ribos: {limits}. Apžiūrėkite <oribe>Oribe</oribe>, <shino>Shino</shino> ir <silica>Silicio dioksidą</silica>.",
     "bandAction": "Atidaryti {cone} piroskopo receptą",
     "bandRecipeTitle": "{cone} piroskopo glazūra",
     "exploreMore": "Naršykite <materials>visas standartines žaliavas</materials>, <famous>garsias glazūras</famous> ir <basics>glazūravimą nuo pagrindų</basics>.",

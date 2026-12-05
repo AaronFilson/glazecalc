@@ -45,15 +45,15 @@
   },
   "MFA_CLEAR_NOTICE": {
     "subject": "Inloggning i två steg på ditt Glazecalc-konto kommer att stängas av",
-    "text": "Någon har bett om att inloggning i två steg ska stängas av på Glazecalc-kontot {account}, eftersom alla autentiseringsappar, inloggningsnycklar och återställningskoder för det har gått förlorade.\n\nInloggning i två steg stängs av den {date} om du inte skriver till privacy@glazecalcapp.com före dess. Därefter går det att logga in på kontot med enbart lösenordet.\n\nOm det var du finns det inget mer att göra. Annars bör du skriva till privacy@glazecalcapp.com nu och återställa lösenordet direkt på {forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "Någon har bett om att inloggning i två steg ska stängas av på Glazecalc-kontot {account}, eftersom alla autentiseringsappar, lösennycklar och återställningskoder för det har gått förlorade.\n\nInloggning i två steg stängs av den {date} om du inte skriver till privacy@glazecalcapp.com före dess. Därefter går det att logga in på kontot med enbart lösenordet.\n\nOm det var du finns det inget mer att göra. Om inte, skriv till privacy@glazecalcapp.com nu och återställ lösenordet direkt på {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "MFA_OFF": {
     "subject": "Inloggning i två steg har stängts av på ditt Glazecalc-konto",
-    "text": "Inloggning i två steg har just stängts av på Glazecalc-kontot {account}: alla autentiseringsappar, inloggningsnycklar och återställningskoder har tagits bort, och alla enheter som var inloggade har loggats ut. Nu räcker det med lösenordet för att logga in.\n\nDu kan aktivera inloggning i två steg igen på kontosidan. Om du inte har bett om detta, återställ lösenordet direkt på {forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "Inloggning i två steg har just stängts av på Glazecalc-kontot {account}: alla autentiseringsappar, lösennycklar och återställningskoder har tagits bort, och alla enheter som var inloggade har loggats ut. Nu räcker det med lösenordet för att logga in.\n\nDu kan aktivera inloggning i två steg igen på kontosidan. Om du inte har bett om detta, återställ lösenordet direkt på {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "MFA_REMOVED": {
     "subject": "Ett inloggningssteg har tagits bort från ditt Glazecalc-konto",
-    "text": "Detta har just tagits bort från Glazecalc-kontot {account} som ett andra steg vid inloggning: {method}. Om det var det sista räcker det nu med lösenordet för att logga in.\n\nOm det var du finns det inget mer att göra. Annars bör du återställa lösenordet direkt på {forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "Detta har just tagits bort från Glazecalc-kontot {account} som ett andra steg vid inloggning: {method}. Om det var det sista räcker det nu med lösenordet för att logga in.\n\nOm det var du finns det inget mer att göra. Om inte, återställ lösenordet direkt på {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "PROVIDER_LINKED": {
     "subject": "Ett nytt sätt att logga in har lagts till på ditt Glazecalc-konto",
@@ -65,7 +65,7 @@
   },
   "RECOVERY_NEW": {
     "subject": "Nya återställningskoder för ditt Glazecalc-konto",
-    "text": "Nya återställningskoder har just skapats för Glazecalc-kontot {account}. De gamla koderna fungerar inte längre.\n\nOm det var du, förvara de nya koderna på ett säkert ställe. Annars bör du återställa lösenordet direkt på {forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "Nya återställningskoder har just skapats för Glazecalc-kontot {account}. De gamla koderna fungerar inte längre.\n\nOm det var du, förvara de nya koderna på ett säkert ställe. Om inte, återställ lösenordet direkt på {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "RECOVERY_USED": {
     "subject": "En återställningskod har använts på ditt Glazecalc-konto",

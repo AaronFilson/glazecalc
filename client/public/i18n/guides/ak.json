@@ -68,7 +68,7 @@
     "for": "Ma",
     "call": "Frɛ",
     "notes": "Nnɔnhwerewa ne nsɛm",
-    "emergency": "Ntɛmpɛ asɛm: wanware, ɔnnhome, anaa atwiri",
+    "emergency": "Ntɛmpɛ asɛm: wawu piti (unconscious), ɔnnhome, anaa ɔretwiri (seizure)",
     "poisonAdvice": "{who, select, children {Awuduro ho afotusɛm: {name} (mmɔfra nko ara)} other {Awuduro ho afotusɛm: {name}}}",
     "or": "anaa {number}",
     "orCall": "anaa <link>{number}</link>",
@@ -139,7 +139,7 @@
     "value": "{value} mg/m³",
     "kind": {
       "binding": "Mmara anohyeto a ɛkyekyere.",
-      "indicative": "Akwankyerɛ anohyeto: nhwɛso dodow, ɛnyɛ mmara kɔkɔbɔ.",
+      "indicative": "Akwankyerɛ anohyeto: nhwɛso dodow, ɛnyɛ mmara soro anohyeto (legal ceiling).",
       "assessment": "Nhwehwɛmu susudeɛ, ɛnyɛ mmara anohyeto.",
       "control": "Control concentration (管理濃度): susudeɛ a wɔde bu adwuma-bea mframa mu atɛn firi nhwehwɛmu mu, ɛnyɛ anohyeto ma deɛ onipa baako home."
     },

@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Kata laluan Glazecalc anda telah ditukar",
+    "text": "Kata laluan bagi akaun Glazecalc {account} baru sahaja ditukar, dan setiap peranti yang telah log masuk telah dilog keluar.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Jika tidak, tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "E-mel baharu diminta untuk akaun Glazecalc anda",
+    "text": "Permintaan penukaran e-mel baru sahaja dibuat pada akaun Glazecalc {account}. Satu pautan telah dihantar ke alamat baharu itu, dan penukaran hanya berlaku apabila pautan tersebut dibuka.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Jika tidak, seseorang mungkin mengetahui kata laluan anda: tetapkan semula dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Sahkan e-mel baharu anda untuk Glazecalc",
+    "text": "Seseorang (semoga anda) meminta untuk menggunakan {account} sebagai e-mel bagi akaun Glazecalc mereka.\n\nUntuk membuat penukaran itu, buka pautan ini dalam tempoh {hours} jam:\n\n{link}\n\nPautan ini hanya berfungsi sekali, dan setiap peranti yang telah log masuk akan dilog keluar. Jika anda tidak meminta ini, abaikan e-mel ini; tiada apa-apa yang akan berubah.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "tidak sekali-kali bertanya. Perubahan daripada aplikasi dan token akses dibuat serta-merta",
+    "removals": "tanya sebelum pembuangan sahaja: memindahkan rekod ke Tong sampah, atau mengeluarkan bahan daripada bahan sedia ada. Perubahan lain daripada aplikasi dan token akses dibuat serta-merta"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc kini kurang bertanya sebelum aplikasi mengubah rekod anda",
+    "text": "Sahkan sebelum perubahan, pada akaun Glazecalc {account}, baru sahaja ditetapkan kepada: {choice}.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Anda boleh melihat dan mengubahnya di Aplikasi bersambung pada {page}\n\nJika tidak, tetapkan semula di sana, batal akses sebarang aplikasi atau token yang tidak anda kenali, dan tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Satu aplikasi telah disambungkan ke akaun Glazecalc anda",
+    "opening": "Satu aplikasi telah disambungkan ke akaun Glazecalc {account} pada {date} jam {time} (UTC).\n\n",
+    "named": "Aplikasi: \"{name}\"\n",
+    "checked": "Alamatnya, disemak oleh Glazecalc: {host}\n",
+    "selfDescribed": "Aplikasi ini mendaftarkan dirinya sendiri, jadi namanya hanyalah seperti yang dinyatakannya sendiri.\n",
+    "answerAt": "Ia menerima jawapan di: {host}\n",
+    "loopback": "Ia menerima jawapan pada komputer tempat ia disambungkan ({host}).\n",
+    "read": "\nIa boleh membaca resipi, buku nota, bahan, senarai bahan sedia ada dan tetapan yang disimpan dalam akaun. Ia tidak boleh mengubah apa-apa.\n\n",
+    "write": "\nIa boleh membaca resipi, buku nota, bahan, senarai bahan sedia ada dan tetapan yang disimpan dalam akaun, dan selama {days} hari ia juga boleh mengubahnya: mencipta dan mengubah rekod, serta memindahkannya ke Tong sampah. Setiap perubahan menyimpan versi rekod yang terdahulu, jadi anda boleh membuat asal perubahan tersebut di laman web.\n\n",
+    "closing": "Jika ini ialah anda, tiada tindakan lain diperlukan. Anda boleh melihat apa yang dilakukannya dan membatalkan aksesnya di {page}\n\nJika tidak, batal aksesnya di sana dan tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Akaun Glazecalc anda telah dipadam",
+    "text": "Akaun Glazecalc {account} telah dipadam, berserta segala yang disimpan di dalamnya: resipi, bahan, log pembakaran, nota dan tetapan. Tindakan ini tidak boleh dibuat asal.\n\nSalinan dalam sandaran laman web dipadam apabila sandaran tamat tempoh, dalam tempoh {days} hari.\n\nAnda boleh mencipta akaun baharu pada bila-bila masa.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "aplikasi pengesah",
+    "passkey": "kunci laluan \"{name}\""
+  },
+  "MFA_ADDED": {
+    "subject": "Satu langkah log masuk telah ditambah ke akaun Glazecalc anda",
+    "text": "Kaedah ini baru sahaja ditambah ke akaun Glazecalc {account} sebagai langkah kedua untuk log masuk: {method}.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Simpan kod pemulihan anda di tempat yang selamat. Jika tidak, seseorang mungkin mengetahui kata laluan anda: tetapkan semula dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Pengesahan dua langkah pada akaun Glazecalc anda akan dimatikan",
+    "text": "Seseorang meminta agar pengesahan dua langkah dimatikan pada akaun Glazecalc {account}, kerana semua aplikasi pengesah, kunci laluan dan kod pemulihan baginya telah hilang.\n\nPengesahan dua langkah akan dimatikan pada {date} melainkan anda menulis ke privacy@glazecalcapp.com sebelum tarikh tersebut. Selepas itu, akaun boleh dilog masuk menggunakan kata laluannya sahaja.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Jika tidak, tulis ke privacy@glazecalcapp.com sekarang, dan tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Pengesahan dua langkah telah dimatikan pada akaun Glazecalc anda",
+    "text": "Pengesahan dua langkah baru sahaja dimatikan pada akaun Glazecalc {account}: setiap aplikasi pengesah, kunci laluan dan kod pemulihan telah dibuang, dan setiap peranti yang telah log masuk telah dilog keluar. Log masuk kini memerlukan kata laluan sahaja.\n\nAnda boleh menghidupkan pengesahan dua langkah semula pada halaman akaun anda. Jika anda tidak meminta ini, tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Satu langkah log masuk telah dibuang daripada akaun Glazecalc anda",
+    "text": "Kaedah ini baru sahaja dibuang daripada akaun Glazecalc {account} sebagai langkah kedua untuk log masuk: {method}. Jika ia merupakan yang terakhir, log masuk kini memerlukan kata laluan sahaja.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Jika tidak, tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Cara log masuk baharu telah ditambah ke akaun Glazecalc anda",
+    "text": "Anda kini boleh log masuk ke akaun Glazecalc {account} menggunakan {provider}.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Jika tidak, nyahpautkannya di halaman akaun anda pada {page} dan tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Satu cara log masuk telah dibuang daripada akaun Glazecalc anda",
+    "text": "{provider} telah dinyahpautkan daripada akaun Glazecalc {account}, dan tidak lagi boleh digunakan untuk log masuk ke akaun tersebut.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Jika tidak, seseorang mungkin telah log masuk ke akaun anda: tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Kod pemulihan baharu untuk akaun Glazecalc anda",
+    "text": "Kod pemulihan baharu baru sahaja dijana untuk akaun Glazecalc {account}. Kod lama tidak lagi berfungsi.\n\nJika ini ialah anda, simpan kod baharu itu di tempat yang selamat. Jika tidak, tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Satu kod pemulihan telah digunakan pada akaun Glazecalc anda",
+    "text": "Salah satu kod pemulihan bagi akaun Glazecalc {account} baru sahaja digunakan, jadi ia tidak akan berfungsi lagi. Baki kod yang belum digunakan: {left}. Anda boleh menjana kod baharu di halaman akaun anda: {page}\n\nJika ini bukan anda, seseorang mungkin mempunyai kata laluan dan kod anda: tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Tetapkan semula kata laluan Glazecalc anda",
+    "text": "Seseorang (semoga anda) meminta untuk menetapkan semula kata laluan bagi akaun Glazecalc {account}.\n\nUntuk memilih kata laluan baharu, buka pautan ini dalam tempoh {minutes} minit:\n\n{link}\n\nPautan ini hanya berfungsi sekali. Jika anda tidak meminta ini, abaikan e-mel ini; kata laluan anda kekal sama.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Kata laluan Glazecalc anda telah ditukar",
+    "opening": "Kata laluan bagi akaun Glazecalc {account} baru sahaja ditetapkan semula, dan setiap peranti yang telah log masuk telah dilog keluar.\n\n",
+    "stopped": "Sekiranya orang lain mempunyai kata laluan lama itu, penetapan semula ini turut menghentikan perkara berikut:\n\n",
+    "tokens": "- Token akses dan aplikasi bersambung yang boleh mencapai kerja tersimpan anda ({count}). Jika anda masih memerlukannya, jana token baharu di halaman akaun anda pada {page}\n",
+    "providers": "- Log masuk menggunakan {providers}, yang boleh anda pautkan semula di halaman akaun anda pada {page}\n",
+    "shareLinks": "- Pautan yang telah anda buat untuk berkongsi resipi. Anda boleh mencipta pautan baharu daripada setiap resipi.\n",
+    "closing": "\nJika ini ialah anda, tiada tindakan lain diperlukan. Jika tidak, tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Seseorang memasukkan kata laluan Glazecalc anda tetapi tidak menyempurnakan log masuk",
+    "text": "Seseorang telah memasukkan kata laluan yang betul bagi akaun Glazecalc {account}, tetapi tidak menyempurnakan langkah kedua log masuk. Langkah kedua anda telah menyekat mereka.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Jika tidak, seseorang mengetahui kata laluan anda: tukar dengan segera. Anda boleh menetapkannya semula di {forgot}\n\nSelepas 10 kod yang salah daripada aplikasi pengesah, kod akan ditolak selama sejam; selepas 10 lagi, selama sehari; dan seterusnya selama seminggu setiap kali. Kunci laluan atau kod pemulihan masih berfungsi semasa kod ditolak. Menetapkan semula kata laluan anda melalui e-mel menyekat orang tersebut sepenuhnya: sebarang log masuk yang dimulakannya tamat, kata laluan yang diketahuinya berhenti berfungsi, dan kod berfungsi semula.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Token akses bagi akaun Glazecalc anda akan tamat tempoh tidak lama lagi",
+    "text": "Token akses bernama \"{name}\" pada akaun Glazecalc {account} akan berhenti berfungsi pada {date}.\n\nJika anda masih menggunakannya, jana token baharu sebelum tarikh itu di {page} dan berikannya kepada pembantu atau skrip anda bagi menggantikan token lama. Jika anda tidak lagi menggunakannya, tiada tindakan diperlukan.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Token akses baharu untuk akaun Glazecalc anda",
+    "text": "Token akses bernama \"{name}\" baru sahaja dijana untuk akaun Glazecalc {account}. Ia boleh membaca resipi, bahan, nota dan log pembakaran yang disimpan dalam akaun sehingga {date}.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Anda boleh melihat dan membatalkan akses token anda di {page}\n\nJika tidak, batal aksesnya di sana dan tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Token akses baharu yang boleh mengubah rekod Glazecalc anda",
+    "text": "Token akses bernama \"{name}\" baru sahaja dijana untuk akaun Glazecalc {account}. Ia boleh membaca dan mengubah resipi, bahan, nota dan log pembakaran yang disimpan dalam akaun, serta memindahkannya ke Tong sampah, sehingga {date}. Setiap perubahan yang dibuatnya menyimpan rekod terdahulu, jadi anda boleh membuat asal perubahan tersebut di laman web.\n\nJika ini ialah anda, tiada tindakan lain diperlukan. Anda boleh melihat dan membatalkan akses token anda di {page}\n\nJika tidak, batal aksesnya di sana dan tetapkan semula kata laluan anda dengan segera di {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Sahkan e-mel anda untuk Glazecalc",
+    "text": "Seseorang (semoga anda) telah mencipta akaun Glazecalc menggunakan alamat {account}.\n\nUntuk mengesahkan bahawa alamat ini milik anda, buka pautan ini dalam tempoh {hours} jam:\n\n{link}\n\nPautan ini hanya berfungsi sekali. Jika anda tidak mencipta akaun, abaikan e-mel ini; tiada e-mel lain akan dihantar kepada anda melainkan anda memintanya.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

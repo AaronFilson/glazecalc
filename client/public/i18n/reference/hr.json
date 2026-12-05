@@ -84,7 +84,7 @@
     "bandMidTitle": "Srednja temperatura (stošci {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Kamenina i porculan za električne peći. Hesselberth & Roy granice za stožac {cone}: {limits}. Spojite <epk>EPK kaolin</epk> s vodičem <making>kako napraviti glazuru</making>.",
     "bandHighTitle": "Visoka temperatura (stošci {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Redukcijska kamenina i porculan. Hesselberth & Roy granice za stožac {cone}: {limits}. Istražite <oribe>Oribe</oribe>, <shino>Shino</shino> i <silica>Siliku</silica>.",
+    "bandHighSummary": "Redukcijska kamenina i porculan. Hesselberth & Roy granice za stožac {cone}: {limits}. Istražite <oribe>Oribe</oribe>, <shino>Shino</shino> i <silica>Kvarc</silica>.",
     "bandAction": "Otvori recept za stožac {cone}",
     "bandRecipeTitle": "Glazura stošca {cone}",
     "exploreMore": "Istražite <materials>sve standardne sirovine</materials>, <famous>poznate glazure</famous> i <basics>glaziranje od samih osnova</basics>.",

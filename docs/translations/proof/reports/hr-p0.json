@@ -1,0 +1,40 @@
+{
+  "language": "hr",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.aluminaHigh#182",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "There is a lot of alumina for the silica (silica to alumina {ratio}:1).",
+      "backTranslation": "There is a lot of alumina relative to silicon dioxide here (SiO₂ : Al₂O₃ = {ratio} : 1).",
+      "translated": "Ovdje ima mnogo glinice u odnosu na silicijev dioksid (SiO₂ : Al₂O₃ = {ratio} : 1).",
+      "proposedFix": "Ima mnogo glinice u odnosu na silicijev dioksid (SiO₂ : Al₂O₃ = {ratio} : 1).",
+      "rationale": "Leading \"Ovdje\" (\"here\") is slightly redundant in a recipe check note; safety and chemistry meaning are preserved."
+    },
+    {
+      "id": "i18n-json:records:high-silica-devon-ball-clay-with-all38y#343",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-silica Devon ball clay with good plasticity, medium strength and low iron; fires ivory buff. A common ball clay in UK glazes and slips.",
+      "backTranslation": "Devon ball clay with a lot of silicon dioxide, good plasticity, medium strength, and low iron; fires ivory-beige. A common ball clay in British glazes and engobes.",
+      "translated": "Ball clay iz Devona s mnogo silicijeva dioksida, dobre plastičnosti, srednje čvrstoće i s malo željeza; peče se u bež boju bjelokosti. Čest ball clay u britanskim glazurama i engobama.",
+      "proposedFix": "Ball clay iz Devona s mnogo silicijeva dioksida, dobre plastičnosti, srednje čvrstoće i s malo željeza; peče se u bež boju bjelokosti. Čest ball clay u britanskim glazurama i glinenim kašama.",
+      "rationale": "Renders \"slips\" as \"engobama\" (decorative engobes) rather than general \"glinenim kašama\" per hr.md §2.3."
+    },
+    {
+      "id": "material-names:material-names:Silica.aliases#939",
+      "surface": "material-names",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Silica",
+      "backTranslation": "Silicon dioxide; Quartz flour; Flint (Kremen)",
+      "translated": "Silicijev dioksid; Kvarcno brašno; Kremen",
+      "proposedFix": "Silicijev dioksid; Kvarcno brašno",
+      "rationale": "Includes \"Kremen\" as a search alias for Silica (valid Croatian synonym for quartz per HJP and Slovenian bags, though hr.md §2.2 cautions against using kremen for flint in prose); harmless as a silica search alias."
+    }
+  ]
+}

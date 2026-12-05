@@ -3,7 +3,7 @@
     "formulaHelp": "Andika formula ukoresheje imibare isanzwe, nk’uko {typed}: imibare igaragara nk’inyuguti ziri munsi, {shown}. Kugira ngo uhuze ibice bya formula, nk’uko biri muri {joined}, kora kopi y’aka kadomo:",
     "relatedTo": "Bifitanye isano na",
     "notes": "Ibyanditswe",
-    "loi": "Loss on ignition (LOI), %",
+    "loi": "Igabanuka mu itwikwa (LOI), %",
     "molecularWeight": "Molecular weight ya raw formula (ikoreshwa gusa iyo LOI iri ubusa)",
     "formulaHeading": "Formula yatwitswe",
     "oxideSelection": "Okisidi",
@@ -33,7 +33,7 @@
     "standardHeading": "Standard materials",
     "fetchFailed": "Habaye ikosa mu gufata amakuru y’ibikoresho.",
     "standardFetchFailed": "Habaye ikosa mu gufata amakuru y’ibikoresho bisanzwe (standard materials).",
-    "saved": "Byagenze neza. Ikoresho ryongewe muri database."
+    "saved": "Byagenze neza. Igikoresho cyongewe muri database."
   },
   "additive": {
     "title": "Additives na colorants",

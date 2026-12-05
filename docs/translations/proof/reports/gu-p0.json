@@ -1,0 +1,62 @@
+{
+  "language": "gu",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:natural-hydrous-aluminum-silicate-ore-vanderbilt-ccnuwy#443",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, minor kaolin and muscovite). Non-plastic; shows slight permanent expansion during dehydroxylation at 650–870 °C and low reversible thermal expansion below cone 13, reducing firing shrinkage,moisture expansion and thermal shock in tile, stoneware and refractory bodies.",
+      "backTranslation": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, a little kaolin and muscovite). Non-plastic; shows slight permanent expansion during dehydroxylation at 650–870 °C and low reversible thermal expansion below cone 13, reducing firing shrinkage, moisture expansion, and thermal shock in tile, stoneware, and refractory bodies.",
+      "translated": "કુદરતી જલયુક્ત ઍલ્યુમિનિયમ સિલિકેટ અયસ્ક (Vanderbilt PYRAX RG: 60–70% પાયરોફિલાઇટ, 20–30% ક્વાર્ટ્ઝ, થોડું કાઓલિન અને મસ્કોવાઇટ). અ-પ્લાસ્ટિક; 650–870 °C પર ડિહાઇડ્રોક્સિલેશન દરમિયાન થોડું કાયમી પ્રસરણ અને કોન 13 નીચે ઓછું પ્રતિવર્તી ઉષ્મા-પ્રસરણ દર્શાવે છે, જે ટાઇલ, સ્ટોનવેર અને રિફ્રેક્ટરી બૉડીમાં પકવવાનું સંકોચન, ભેજનું પ્રસરણ અને થર્મલ શોક ઘટાડે છે.",
+      "proposedFix": "કુદરતી જલયુક્ત ઍલ્યુમિનિયમ સિલિકેટ અયસ્ક (Vanderbilt PYRAX RG: 60–70% પાયરોફિલાઇટ, 20–30% ક્વાર્ટ્ઝ, થોડું કેઓલિન અને મસ્કોવાઇટ). અ-પ્લાસ્ટિક; 650–870 °C પર ડિહાઇડ્રોક્સિલેશન દરમિયાન થોડું કાયમી પ્રસરણ અને કોન 13 કરતાં ઓછા તાપમાને ઓછું પ્રતિવર્તી ઉષ્મા-પ્રસરણ દર્શાવે છે, જે ટાઇલ, સ્ટોનવેર અને રિફ્રેક્ટરી બૉડીમાં પકવવાનું સંકોચન, ભેજનું પ્રસરણ અને થર્મલ શોક ઘટાડે છે.",
+      "rationale": "Uses \"કોન 13 નીચે\" (spatially \"under cone 13\") and \"કાઓલિન\" rather than \"કોન 13 કરતાં ઓછા તાપમાને\" and glossary spelling \"કેઓલિન\"."
+    },
+    {
+      "id": "i18n-json:records:high-iron-volcanic-basalt-quarry-powder-xtnndc#449",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "High-iron volcanic basalt quarry powder from Ababi, Karangasem Regency, Bali, Indonesia, used raw as the primary colorant, flux, and silica-alumina source in Indonesian Cone 8–10 basalt stoneware glazes. XRF oxide analysis and ignition loss are from Sundari et al. (2024), Table 3.",
+      "backTranslation": "High-iron volcanic basalt quarry powder from Ababi in Karangasem Regency, Bali, Indonesia, used raw as main colorant, flux, and silica-alumina source in Indonesian cone 8–10 basalt stoneware glazes. XRF oxide analysis and ignition loss are from Sundari et al. (2024), Table 3.",
+      "translated": "ઇન્ડોનેશિયાના બાલીના કરાંગાસેમ રીજન્સીના અબાબી (Ababi)માંથી મળતો ઊંચા આયર્નવાળો જ્વાળામુખી બેસાલ્ટ ખાણ પાઉડર, જે ઇન્ડોનેશિયન કોન 8–10 બેસાલ્ટ સ્ટોનવેર ગ્લેઝમાં મુખ્ય રંગક, ફ્લક્સ અને સિલિકા-ઍલ્યુમિના સ્રોત તરીકે કાચો વપરાય છે. XRF ઑક્સાઇડ વિશ્લેષણ અને ઇગ્નિશન લોસ Sundari et al. (2024), કોષ્ટક 3માંથી છે.",
+      "proposedFix": "ઇન્ડોનેશિયાના બાલીના કરાંગાસેમ રીજન્સીના અબાબી (Ababi)માંથી મળતો ઊંચા આયર્નવાળો જ્વાળામુખી બેસાલ્ટ ખાણ પાઉડર, જે ઇન્ડોનેશિયન કોન 8–10 બેસાલ્ટ સ્ટોનવેર ગ્લેઝમાં મુખ્ય રંગક, ફ્લક્સ અને સિલિકા-ઍલ્યુમિના સ્રોત તરીકે કાચો વપરાય છે. XRF ઑક્સાઇડ વિશ્લેષણ અને ઇગ્નિશન લોસ (LOI) Sundari et al. (2024), કોષ્ટક 3માંથી છે.",
+      "rationale": "Transliterates \"ignition loss\" as \"ઇગ્નિશન લોસ\" without \"(LOI)\" or a brief Gujarati gloss; meaning is clear to potters."
+    },
+    {
+      "id": "i18n-json:regions:eurasian-economic-union-eaeu-migration-limits-1hf95zd#541",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Eurasian Economic Union (EAEU) migration limits for ceramic ware tested in 4% acetic acid (GOST 25185-93).",
+      "backTranslation": "Eurasian Economic Union (EAEU) migration limits for ceramic vessels tested in 4% acetic acid (GOST 25185-93).",
+      "translated": "4% ઍસિટિક ઍસિડમાં (GOST 25185-93) તપાસાયેલાં સિરૅમિક વાસણ માટે યુરેશિયન ઇકોનૉમિક યુનિયનની (EAEU) માઇગ્રેશન મર્યાદાઓ.",
+      "proposedFix": "4% ઍસિટિક ઍસિડમાં (GOST 25185-93) તપાસાયેલાં સિરૅમિક વાસણ માટે યુરેશિયન ઇકોનૉમિક યુનિયનની (EAEU) ધાતુ-મુક્તિ (માઇગ્રેશન) મર્યાદાઓ.",
+      "rationale": "Transliterates \"migration limits\" as \"માઇગ્રેશન મર્યાદાઓ\" without a Gujarati gloss; clear in food-safety regulatory context."
+    },
+    {
+      "id": "famous-glaze:albany-slip:safety#840",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Raw Albany Slip contains free crystalline silica (quartz). Avoid breathing dry dust: mix wet or wear a fitted particulate respirator when weighing dry clay. The fired glaze is lead-free and barium-free.",
+      "backTranslation": "Raw Albany Slip contains free crystalline silica (quartz). Avoid breathing dry dust: mix wet or wear a properly fitting particulate respirator when weighing dry clay. The fired glaze is lead-free and barium-free.",
+      "translated": "કાચી Albany Slip માં મુક્ત સ્ફટિકીય સિલિકા (ક્વાર્ટ્ઝ) હોય છે. સૂકી ધૂળ શ્વાસમાં લેવાનું ટાળો: ભીનું ભેળવો અથવા સૂકી માટી તોલતી વખતે બરાબર બંધબેસતો પાર્ટિક્યુલેટ રેસ્પિરેટર પહેરો. પકવેલો ગ્લેઝ સીસા-મુક્ત અને બેરિયમ-મુક્ત છે.",
+      "proposedFix": "કાચી Albany Slip માં મુક્ત સ્ફટિકીય સિલિકા (ક્વાર્ટ્ઝ) હોય છે. સૂકી ધૂળ શ્વાસમાં લેવાનું ટાળો: ભીની રીતે ભેળવો અથવા સૂકી માટી તોલતી વખતે બરાબર બંધબેસતો પાર્ટિક્યુલેટ રેસ્પિરેટર પહેરો. પકવેલો ગ્લેઝ સીસા-મુક્ત અને બેરિયમ-મુક્ત છે.",
+      "rationale": "\"ભીનું ભેળવો\" is understandable shorthand for \"mix wet\"; \"ભીની રીતે ભેળવો\" reads slightly more smoothly."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:safety#849",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "backTranslation": "Traditional Longquan celadon is a lead-free, high-temperature lime-alkali silicate glaze. Dry porcelain stone, Zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "translated": "પરંપરાગત લોંગક્વાન સેલાડોન સીસા-મુક્ત, ઊંચા તાપમાનનું ચૂના-આલ્કલી સિલિકેટ ગ્લેઝ છે. સૂકા પોર્સેલિન પથ્થર, ઝિજિન માટી અને વ્હાઇટિંગમાં સ્ફટિકમય સિલિકા અથવા ઝીણી આલ્કલાઇન ધૂળ હોય છે; ભીનું મિશ્રણ કરો અને સૂકા પાવડર સંભાળતી વખતે યોગ્ય ડસ્ટ માસ્ક અથવા રેસ્પિરેટર પહેરો.",
+      "proposedFix": "પરંપરાગત લોંગક્વાન સેલાડોન સીસા-મુક્ત, ઊંચા તાપમાનનું ચૂના-આલ્કલી સિલિકેટ ગ્લેઝ છે. સૂકા પોર્સેલિન પથ્થર, ઝિજિન માટી અને વ્હાઇટિંગમાં સ્ફટિકમય સિલિકા અથવા ઝીણી આલ્કલાઇન ધૂળ હોય છે; ભીનું મિશ્રણ કરો અને સૂકા પાવડર સંભાળતી વખતે યોગ્ય ધૂળનો માસ્ક અથવા રેસ્પિરેટર પહેરો.",
+      "rationale": "Uses English loanword \"ડસ્ટ માસ્ક\" rather than Gujarati \"ધૂળનો માસ્ક\"; fully clear to Indian studio potters."
+    }
+  ]
+}

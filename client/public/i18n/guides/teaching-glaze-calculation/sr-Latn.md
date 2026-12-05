@@ -16,7 +16,7 @@ Label: Šest časova
 | --- | -------------------------------------------------------- | ----------------------------------- |
 | 1   | Materijali, njihova uloga, triaksijalne pločice          | Materijali, Mešavine (triaksijalna) |
 | 2   | Hemija: elementi, formule, molovi                        | Stranica materijala                 |
-| 3   | Čitanje jedinične formule, dijagram silicijum–aluminijum | Stranica recepta, Stullov dijagram  |
+| 3   | Čitanje jedinične formule, dijagram silicijum–aluminijum | Stranica recepta, Stulov dijagram   |
 | 4   | Od recepta do jedinične formule                          | Kako se računa jedinična formula    |
 | 5   | Od jedinične formule do recepta                          | Reši za ciljnu formulu              |
 | 6   | Glina (masa) i greške glazure                            | Granice, Uporedi                    |
@@ -181,7 +181,7 @@ Label: Jedinična formula
 - Odnos silicijuma i aluminijuma jeste 3,45 ÷ 0,43, oko 8: tipična sjajna glazura.
 - Kalcijum čini većinu topitelja, kao u većini japanskih krečnih glazura (石灰釉).
 
-Dijagram sa silicijumom po horizontali i aluminijumom po vertikali postavlja svaku glazuru kao tačku. Segerovi ogledi i Stullov dijagram iz 1912. ovakve su vrste, a 釉性状図 na isti način ucrtava sopstvene pečene pločice grupe. Stranica recepta u aplikaciji Glazecalc crta Stullov dijagram, i ova glazura leži u njegovom sjajnom području. Stullova područja potiču od njegovih sopstvenih topitelja i pečenja: to je smernica, ne predviđanje. [Mreža pločica](#tile-maps) u nastavku omogućava grupi da nacrta sopstveni dijagram na sopstvenom pečenju.
+Dijagram sa silicijumom po horizontali i aluminijumom po vertikali postavlja svaku glazuru kao tačku. Segerovi ogledi i Stulov dijagram iz 1912. ovakve su vrste, a 釉性状図 na isti način ucrtava sopstvene pečene pločice grupe. Stranica recepta u aplikaciji Glazecalc crta Stulov dijagram, i ova glazura leži u njegovom sjajnom području. Stulova područja potiču od njegovih sopstvenih topitelja i pečenja: to je smernica, ne predviđanje. [Mreža pločica](#tile-maps) u nastavku omogućava grupi da nacrta sopstveni dijagram na sopstvenom pečenju.
 
 ::stull-chart
 
@@ -189,7 +189,7 @@ Da biste obojili gotovu glazuru čiji recept ne znate, Glazecalc ne može izrač
 
 ### U aplikaciji Glazecalc
 
-1. Na [stranici recepta](/recipe) unesite gornji recept i pročitajte njegovu **Jediničnu formulu** i **Stullov dijagram**.
+1. Na [stranici recepta](/recipe) unesite gornji recept i pročitajte njegovu **Jediničnu formulu** i **Stulov dijagram**.
 2. Promenite kvarc sa 25 na 35 i posmatrajte kako se tačka pomera udesno.
 3. Za osnovu čiji recept imate, dodajte boju kao dodatak i upotrebite linijsku probu na stranici [Mešavine](/blends) za postepeno variranje.
 

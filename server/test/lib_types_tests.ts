@@ -18,16 +18,13 @@ const declarations = (dir: string): string[] =>
   readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     const file = path.join(dir, entry.name);
     // The core (lib/core) is TypeScript: its types are its source, which tsc -p lib/core checks.
-    if (entry.isDirectory()) return file === path.join(LIB, 'core') ? [] : declarations(file);
+    if (entry.isDirectory()) {
+      return entry.name === 'node_modules' || file === path.join(LIB, 'core') ? [] : declarations(file);
+    }
     return entry.name.endsWith('.d.ts') || entry.name.endsWith('.d.mts') ? [file] : [];
   });
 
-const extraDeclarations = [
-  ...readdirSync(SCRIPTS)
-    .filter((name) => name.endsWith('.d.mts') || name.endsWith('.d.ts'))
-    .map((name) => path.join(SCRIPTS, name)),
-  path.join(DATA, 'index.d.ts')
-];
+const extraDeclarations = [...declarations(SCRIPTS), path.join(DATA, 'index.d.ts')];
 
 describe('lib types', () => {
   const files = declarations(LIB);

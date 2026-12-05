@@ -13,14 +13,14 @@ Gukora ikoti bisaba gupima **ibikoresho fatizo** (amabuye y’ubutaka yasekuwe, 
 - **Ibikoresho bifite imipfundikizo**: bito ku bikoresho byumye, n’indobo ku ikoti. Derek Au abika amakoti y’ibizamini mu bikoresho bya supu bifite imipfundikizo.
 - **Ikiyiko gisukuye kuri buri kintu**, kugira ngo ifu imwe itajya mu yindi na rimwe.
 - **Igikoresho cyo kuvanga**: umugozi wa drill ufite ikiyiko cyo kuvanga, cyangwa ku bizamini bito blender ibitswe ku ikoti gusa. Whisk irakwiye niba nta kindi ufite.
-- **Sieves** (mu Bwongereza bagurisha nk’uko bita sieves na **lawns**): 80 mesh, hiyongereho 100 cyangwa 120 mesh ku mikoti ifite colorants.
+- **Sieves** (mu Bwongereza bagurisha nk’uko bita sieves na **lawns**): 80 mesh, hiyongereho 100 cyangwa 120 mesh ku makoti afite colorants.
 - **Igikoresho gipima 100 mL (graduated cylinder) cyangwa syringe**, cyo gupima specific gravity.
 - **Ibirango, ikaramu idatoborwa n’amazi n’ikayi**, cyangwa [ibyanditswe](/notes) bya Glazecalc na [Firing logs](/firing).
 - **Test tiles** zikozwe mu bumba uzashyiramo ikoti.
 - **Masike yo guhumeka, uturindantoki twa rabara, isiponji n’umwenda wo guhanagura (mop).**
 
 > [!WARNING]
-> **Ifu y’ikoti yumye ni akaga k’umukungugu.** Crystalline silica ishobora kuba 10 kugeza kuri 60% by’ikoti ryumye, kandi HSE y’Ubwongereza (Health and Safety Executive) iraburira ko umukungugu wayo utaboneka mu mucyo usanzwe. Ucukure buhoro uhereye hasi, ufunge imipfundikizo, uhehe ifu vuba bishoboka, kandi usukure utose, ntuzigere ukoresha umwiko (broom). Wambare masike yo guhumeka ikwiye neza igihe ifu iri yumye (N95 cyangwa P100 muri Amerika, FFP2 cyangwa FFP3 mu Bwongereza no mu Burayi, P2 cyangwa P3 muri Ositaraliya na Nouvelle-Zélande). [Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing) burasobanura umukungugu, masike n’isuku mu buryo bwuzuye.
+> **Ifu y’ikoti yumye ni akaga k’umukungugu.** Crystalline silica ishobora kuba 10 kugeza kuri 60% by’ikoti ryumye, kandi HSE y’Ubwongereza (Health and Safety Executive) iraburira ko umukungugu wayo utaboneka mu mucyo usanzwe. Ucukure buhoro uhereye hasi, ufunge imipfundikizo, uhehe ifu vuba bishoboka, kandi usukure utose, ntuzigere ukoresha umwiko (broom). Wambare masike yo guhumeka ikwiye neza igihe ifu iri yumye (N95 cyangwa P100 muri Amerika, FFP2 cyangwa FFP3 mu Bwongereza no mu Burayi, P2 cyangwa P3 muri Ositaraliya na Nouvelle-Zélande). [Kuvanga mu mutekano no guhinduranya umwuka](/guides/safe-mixing) burasobanura umukungugu, masike n’isuku mu buryo bwuzuye.
 
 ## Kugura ibikoresho {#buying-materials}
 

@@ -80,7 +80,7 @@
     "bandsHeading": "Preizkusite območje žganja v kalkulatorju receptov",
     "bandsIntro": "Preverite Segerjevo formulo (UMF) glazure in razmerje SiO₂ : Al₂O₃ glede na objavljene meje za temperaturo žganja vaše peči:",
     "bandLowTitle": "Nizko žganje (stožci {cones}, pod {belowC} °C / {belowF} °F)",
-    "bandLowSummary": "Lončenina, biskvit in svetle glazure z borovim talilom. Pred mešanjem preverite ravnovesje bora ali raziščite brezosvinčeno glazuro <iznik>Iznik</iznik> (<ferro3134>Ferro Frit 3134</ferro3134>).",
+    "bandLowSummary": "Lončenina, biskvit in svetle glazure z borovim talilom. Pred mešanjem preverite ravnovesje bora ali raziščite glazuro <iznik>Iznik</iznik> brez svinca (<ferro3134>Ferro Frit 3134</ferro3134>).",
     "bandMidTitle": "Srednje žganje (stožci {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Kamenina in porcelan za električne peči. Meje Hesselberth & Roy za stožec {cone}: {limits}. Združite <epk>kaolin EPK</epk> z vodnikom <making>kako pripraviti glazuro</making>.",
     "bandHighTitle": "Visoko žganje (stožci {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",

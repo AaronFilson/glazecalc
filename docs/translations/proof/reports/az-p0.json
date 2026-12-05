@@ -1,0 +1,62 @@
+{
+  "language": "az",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:regions:cooking-ware-means-ceramic-ware-meant-lvdius#533",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "safety_meaning",
+      "english": "Cooking ware means ceramic ware meant to be heated, conventionally or in a microwave.",
+      "backTranslation": "Cooking ware means ceramic ware meant to be heated in an ordinary oven or in a microwave oven.",
+      "translated": "Bişirmə qabları adi sobada və ya mikrodalğalı sobada qızdırılmaq üçün nəzərdə tutulan keramika qabları deməkdir.",
+      "proposedFix": "Bişirmə qabları adi üsulla və ya mikrodalğalı sobada qızdırılmaq üçün nəzərdə tutulan keramika qabları deməkdir.",
+      "rationale": "Narrowing 'conventionally' to 'adi sobada' ('in a regular oven') omits stovetop/direct-flame heating from the regulatory definition of cooking ware."
+    },
+    {
+      "id": "i18n-json:safety:there-is-no-public-poisons-line-11d8qte#566",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "There is no public poisons line in the UK: NHS 111 (NHS 24 in Scotland) gives advice, and 999 is for an emergency.",
+      "backTranslation": "There is no public poisons hotline in the UK: NHS 111 (NHS 24 in Scotland) gives advice, and in emergencies it is for 999.",
+      "translated": "Böyük Britaniyada ictimai zəhərlənmə qaynar xətti yoxdur: NHS 111 (Şotlandiyada NHS 24) məsləhət verir, təcili hallarda isə 999 üçündür.",
+      "proposedFix": "Böyük Britaniyada ictimai zəhərlənmə qaynar xətti yoxdur: NHS 111 (Şotlandiyada NHS 24) məsləhət verir, 999 isə təcili hallar üçündür.",
+      "rationale": "Garbled syntax ('təcili hallarda isə 999 üçündür' = 'and in emergencies it is for 999') on an emergency-number instruction."
+    },
+    {
+      "id": "mail:mail:CONNECTION_MADE.opening#870",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "safety_meaning",
+      "english": "An app was connected to the Glazecalc account {account} on {date} at {time} (UTC).\n\n",
+      "backTranslation": "On {date} around {time} (UTC), an app was connected to the Glazecalc account {account}.\n\n",
+      "translated": "{date} tarixində saat {time} (UTC) radələrində {account} Glazecalc hesabına bir tətbiq qoşuldu.\n\n",
+      "proposedFix": "{date} tarixində saat {time} (UTC) vaxtında {account} Glazecalc hesabına bir tətbiq qoşuldu.\n\n",
+      "rationale": "'radələrində' means 'around / approximately', turning an exact security-audit UTC timestamp ('at {time} (UTC)') into an approximation."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "safety_meaning",
+      "english": "and a fire extinguisher within 25 ft (7.6 m).",
+      "backTranslation": "and a fire extinguisher at a distance of 25 ft (7.6 m).",
+      "translated": "və 25 fut (7,6 m) məsafədə yanğınsöndürən tövsiyə edir.",
+      "proposedFix": "və 25 fut (7,6 m) məsafə daxilində yanğınsöndürən tövsiyə edir.",
+      "rationale": "'25 fut (7,6 m) məsafədə' reads as 'at a distance of 25 ft' rather than the upper distance limit 'within 25 ft' (<= 25 ft)."
+    },
+    {
+      "id": "guide:safe-mixing:official-guidance#836",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Directive (EU) 2017/2398 sets the binding silica limit",
+      "backTranslation": "Directive (Aİ) 2017/2398 sets the binding silica limit",
+      "translated": "Direktiv (Aİ) 2017/2398 məcburi silisium dioksid həddini qoyur",
+      "proposedFix": "(EU) 2017/2398 saylı Direktiv məcburi silisium dioksid həddini qoyur",
+      "rationale": "Translates '(EU)' inside the official EU directive identifier to '(Aİ)', violating az.md lines 82 and 420 ('Keep directive and regulation numbers exact: (EU) 2017/2398 — Never translated')."
+    }
+  ]
+}

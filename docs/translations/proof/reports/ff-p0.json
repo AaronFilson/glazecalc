@@ -1,0 +1,172 @@
+{
+  "language": "ff",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:regions:pieces-first-sold-before-1-december-1wdxuxe#526",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Pieces first sold before 1 December 2026 under the old rules may be sold until stocks run out.",
+      "backTranslation": "Pieces sold before 1 December 2026 under the old rules may be sold until stocks run out.",
+      "translated": "Geɗe yeeyaaɗe ko adii 1 bowte 2026 e les doosɗe ɓooyɗe ɗee ina mbaawi yeeyeede haa nde mooftirɗe ɗee ngasa.",
+      "proposedFix": "Geɗe yeeyaaɗe laawol gadanol ko adii 1 bowte 2026 e les doosɗe ɓooyɗe ɗee ina mbaawi yeeyeede haa nde mooftirɗe ɗee ngasa.",
+      "rationale": "Omits 'first' in 'Pieces first sold before 1 December 2026', slightly broadening the transitional rule wording without altering the date or permissive modal."
+    },
+    {
+      "id": "i18n-json:regions:cooking-ware-means-pieces-made-mainly-1jx4ppq#530",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Cooking ware means pieces made mainly for cooking over a direct flame, in an oven or in a microwave. Pieces warmed in hot water or used at no more than 100 °C, such as sake warmers (tokkuri) and chawanmushi cups, are not cooking ware, nor are pieces only for reheating in a microwave. These limits date from 2008. The standards, kept by the Consumer Affairs Agency since 2024, were revised in 2025 without changing them: the revision applies from 1 June 2025 and its changes to specifications and test methods from 1 June 2026, and ware sold, made or imported before 1 June 2030 may still follow the earlier rules.",
+      "backTranslation": "Cooking ware means pieces made mainly for cooking over direct/strong fire, in an oven/kiln [four] or in a microwave. Pieces heated in hot water or used at no more than [<=] 100 °C, such as sake warmers (tokkuri) and chawanmushi cups, are not cooking ware, nor are pieces for reheating only in a microwave. These limits date from 2008. The rules, held by the Consumer Affairs Agency since 2024, were revised in 2025 without changing them: the revision applies from 1 June 2025 and its changes to specifications and test methods from 1 June 2026, and ware sold, made or imported before 1 June 2030 may still follow the old rules.",
+      "translated": "Kaɓirɗe defde firti ko geɗe baɗaaɗe ko ɓuri heewde ngam defde e yiite tiiɗnde, e four walla e micro-ondes. Geɗe wulnaaɗe e ndiyam wulɗam walla kuutoraaɗe ko ɓuraani 100 °C, hono wulnirɗe sake (tokkuri) e koppiiji chawanmushi, wonaa kaɓirɗe defde, kadi wonaa geɗe ngam wulnude kadi e micro-ondes tan. Ɗee keeri ummii ko e 2008. Sariyaaji ɗii, jogaaɗi e Consumer Affairs Agency gila 2024, njiylitaama e 2025 tawa waylaaka ɗi: njiylitagol ngol ina huutoree gila 1 korse 2025 kadi baylite mum e sarɗiiji e laabi ƴeewndo gila 1 korse 2026, kadi kaɓirɗe yeeyaaɗe, baɗaaɗe walla naatnaaɗe ko adii 1 korse 2030 ina mbaawi rewde e doosɗe ɓooyɗe ɗee haa jooni.",
+      "proposedFix": "Kaɓirɗe defde firti ko geɗe baɗaaɗe ko ɓuri heewde ngam defde e dow demngal yiite (flamme directe), e four defirdu walla e micro-ondes. Geɗe wulnaaɗe e ndiyam wulɗam walla kuutoraaɗe ko ɓuraani 100 °C, hono wulnirɗe sake (tokkuri) e koppiiji chawanmushi, wonaa kaɓirɗe defde, kadi wonaa geɗe ngam wulnude kadi e micro-ondes tan. Ɗee keeri ummii ko e 2008. Sariyaaji ɗii, jogaaɗi e Consumer Affairs Agency gila 2024, njiylitaama e 2025 tawa waylaaka ɗi: njiylitagol ngol ina huutoree gila 1 korse 2025 kadi baylite mum e sarɗiiji e laabi ƴeewndo gila 1 korse 2026, kadi kaɓirɗe yeeyaaɗe, baɗaaɗe walla naatnaaɗe ko adii 1 korse 2030 ina mbaawi rewde e doosɗe ɓooyɗe ɗee haa jooni.",
+      "rationale": "'yiite tiiɗnde' reads as 'strong fire' rather than 'direct flame', and bare 'four' can overlap with ceramic kiln unless qualified as kitchen 'four defirdu'; context makes kitchen cooking clear so impact is minor."
+    },
+    {
+      "id": "i18n-json:regions:cooking-ware-is-tested-hot-two-1q5qa3v#537",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Cooking ware is tested hot, two hours in 4% acetic acid at 98 °C, while other pieces stand 24 hours at 22 °C (pieces for the microwave, 15 minutes at 100 °C), so its limits cannot be compared with the other rows or with other countries'' cooking ware. Read in the standard''s issued text on the site of a Guangdong provincial regulator, as the national database could not be reached.",
+      "backTranslation": "Cooking ware is tested hot, two hours in 4% acetic acid at 98 °C, while other pieces sit 24 hours at 22 °C (microwave pieces, 15 minutes at 100 °C), so its limits cannot be compared with the other rows or with cooking ware in other countries. Read from the law text published on the Guangdong provincial regulator's site, because the national database could not be reached.",
+      "translated": "Kaɓirɗe defde ina ƴeewtee ina nguli, waktuuji ɗiɗi e acide acétique 4% e 98 °C, tawi geɗe goɗɗe ina ndarii waktuuji 24 e 22 °C (geɗe micro-ondes, hojomaaji 15 e 100 °C), ko noon keeri mum en mbaawaa yerondireede e goroliiji goɗɗi ɗii walla e kaɓirɗe defde leyɗe goɗɗe. Janngaama e binndol sariya ngol bayyinaangol e lowre ƴeewtotooɗo diiwaan Guangdong, sabu dokke ngenndiije ɗee mbaawaano yettaade.",
+      "proposedFix": "Kaɓirɗe defde ina ƴeewtee ina nguli, waktuuji ɗiɗi e acide acétique 4% e 98 °C, tawi geɗe goɗɗe ina ndarii waktuuji 24 e 22 °C (geɗe micro-ondes, hojomaaji 15 e 100 °C), ko noon keeri mum en mbaawaa yerondireede e goroliiji goɗɗi ɗii walla e kaɓirɗe defde leyɗe goɗɗe. Janngaama e binndol sariya ngol bayyinaangol e lowre ƴeewtotooɗo diiwaan Guangdong, sabu dokke ngenndiije ɗee mbaawaano yettaneede.",
+      "rationale": "Uses active/middle 'mbaawaano yettaade' ('could not arrive/reach') instead of passive 'mbaawaano yettaneede' ('could not be reached') in the non-safety provenance note."
+    },
+    {
+      "id": "i18n-json:safety:one-number-for-police-fire-and-1qntsc3#686",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "One number for police, fire and ambulance, free, in every state and union territory. The older numbers 100 (police), 101 (fire) and 108 (ambulance) are to be joined to it.",
+      "backTranslation": "One number for police, fire and ambulance, free, in every state and union territory. The old numbers 100 (police), 101 (fire) and 108 (ambulance) must/are supposed to [ina poti] be connected to it.",
+      "translated": "Tonngoode wootere ngam polis, yiite e ambulance, alaa njoɓdi, e kala dowla e diiwaan dental. Tonngooɗe ɓooyɗe 100 (polis), 101 (yiite) e 108 (ambulance) ina poti jokkondireede heen.",
+      "proposedFix": "Tonngoode wootere ngam polis, yiite e ambulance, alaa njoɓdi, e kala dowla e diiwaan dental. Tonngooɗe ɓooyɗe 100 (polis), 101 (yiite) e 108 (ambulance) ina peewnee jokkondireede heen.",
+      "rationale": "'ina poti' leans toward obligation ('must') rather than planned integration ('are to be joined to it' -> 'ina peewnee jokkondireede heen'), though all emergency numbers remain accurate."
+    },
+    {
+      "id": "i18n-json:safety:police-emergency-line-112-is-also-1pg1qum#815",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Police emergency line (112 is also primary).",
+      "backTranslation": "Police emergency line (112 is also a base/reference [tuugnorde]).",
+      "translated": "Tonngoode kisal yaawngal polis (112 ko tuugnorde kadi).",
+      "proposedFix": "Tonngoode kisal yaawngal polis (112 ko tonngoode mawnde kadi).",
+      "rationale": "'tuugnorde' usually means 'reference/foundation' rather than 'primary' emergency number ('tonngoode mawnde' / 'adannde')."
+    },
+    {
+      "id": "i18n-json:records:not-classified-etimine-sds-the-natural-2x4c8l#278",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Not classified (Etimine SDS); the natural ore contains 8–12% calcite and 6–8% clay, and CTM''s SDS notes traces of arsenic sulphides; avoid breathing the dust.",
+      "backTranslation": "Not classified as hazardous (Etimine SDS); the real/natural stone/ore contains 8–12% calcite and 6–8% potter's clay, and the CTM SDS notes traces/effects [lit. batte] of arsenic sulfides; do not breathe the dust.",
+      "translated": "Senndaaka hono bonɗo (FDS Etimine); haayre tigi ndee ina jogii 8–12% calcite e 6–8% loopal, kadi FDS CTM ina winnda batte sulfures d’arsenic; woto foof mbulndi ndii.",
+      "proposedFix": "Senndaaka hono bonɗo (FDS Etimine); haayre tago ndee ina jogii 8–12% calcite e 6–8% loopal, kadi FDS CTM ina winnda keewe pamare sanne (traces) sulfures d’arsenic; woto foof mbulndi ndii.",
+      "rationale": "'batte' can mean 'effects/impacts' as well as 'traces'; glossing '(traces)' makes trace chemical amounts unambiguous."
+    },
+    {
+      "id": "i18n-json:records:respirable-crystalline-silica-including-some-cristobalite-x5qx7w#361",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Respirable crystalline silica, including some cristobalite; use a suitable respirator.",
+      "backTranslation": "Respirable crystalline silica, along with a little cristobalite; use a good/proper respirator [masque respiratoire].",
+      "translated": "Silice cristalline respirable, kam e cristobalite seeɗa; huutoro masque respiratoire moƴƴo.",
+      "proposedFix": "Silice cristalline respirable, kam e cristobalite seeɗa; huutoro masque respiratoire (respirator) fotɗo.",
+      "rationale": "'moƴƴo' means 'good' rather than 'suitable' ('fotɗo'), and adding '(respirator)' improves glossary consistency; 'masque respiratoire' already conveys respirator clearly."
+    },
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang province used in northern Thai stoneware clay bodies and wood-ash celadon glazes. Higher in quartz and potash than washed European china clay.",
+      "translated": "Kaolin Taylande ummoriiɗo e diiwaan Lampang kuutoraaɗo e loopaje grès rewo Taylande e émaux céladon ndoondi leɗɗe. Ina ɓuri heewde quartz e potasse e china clay Orop lootaaɗo.",
+      "proposedFix": "Kaolin Taylande ummoriiɗo e diiwaan Lampang kuutoraaɗo e loopaje grès rewo Taylande e émaux céladon ndoondi leɗɗe. Ina ɓuri heewde quartz libre e potasse e china clay Orop lootaaɗo.",
+      "rationale": "Omits 'free' before 'quartz' in the material description (descriptive note, not a dust-limit warning)."
+    },
+    {
+      "id": "i18n-json:records:high-iron-volcanic-basalt-quarry-powder-xtnndc#449",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-iron volcanic basalt quarry powder from Ababi, Karangasem Regency, Bali, Indonesia, used raw as the primary colorant, flux, and silica-alumina source in Indonesian Cone 8–10 basalt stoneware glazes. XRF oxide analysis and ignition loss are from Sundari et al. (2024), Table 3.",
+      "backTranslation": "High-iron volcanic [lit. fire] basalt stone flour/powder from Ababi, Karangasem regency, Bali, Indonesia, used raw as primary colorant [Pulaar coinage: coloowo], flux, and silica-alumina source in Indonesian basalt stoneware glazes at cone 8–10. XRF oxide analysis and ignition loss come from Sundari et al. (2024), Table 3.",
+      "translated": "Conndi kaaƴe basalte yiite keewɗi njandi ummoriindi Ababi, diiwaan Karangasem, Bali, Indoneesi, kuutoraaɗo ina hecci no coloowo gadano, fondant, e ƴoogirde silice-alumine e émaux grès basalte Indoneesi e cône 8–10. Ƴeewndo oxyde XRF e majjere gulgol ummorii ko e Sundari et al. (2024), Table 3.",
+      "proposedFix": "Mbulndi kaaƴe basalte volcanique keewɗi njandi ummoriindi Ababi, diiwaan Karangasem, Bali, Indoneesi, kuutoraaɗo ina hecci hono colorant gadano, fondant, e ƴoogirde silice-alumine e émaux grès basalte Indoneesi e cône 8–10. Analyse oxyde XRF e perte au feu (LOI) ummorii ko e Sundari et al. (2024), Table 3.",
+      "rationale": "Uses non-glossary terms 'coloowo' ('colorant'), 'conndi' ('mbulndi'), and literal 'majjere gulgol' instead of glossary 'perte au feu (LOI)' in a material provenance description."
+    },
+    {
+      "id": "i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-albite-spodumene pegmatite mineral-processing co-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "backTranslation": "Surplus/by-product [lit. ɓeydaari = addition/surplus] of processing quartz-albite-spodumene pegmatite rock from Minas Gerais, Brazil, certified/documented in Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "translated": "Ɓeydaari peewnugol kaaƴe pegmatite quartz-albite-spodumène ummoriindi Minas Gerais, Beresiil, seedtinaaɗo e Coelho et al. (2016) no fondant feldspathique jogiiɗo lithium e frittes carreaux céramiques e émaux mats Beresiil.",
+      "proposedFix": "Co-produit peewnugol kaaƴe pegmatite quartz-albite-spodumène ummoriindi Minas Gerais, Beresiil, seedtinaaɗo e Coelho et al. (2016) hono fondant feldspathique jogiiɗo lithium e frittes carreaux céramiques e émaux mats Beresiil.",
+      "rationale": "'Ɓeydaari' literally means 'addition/surplus' rather than industrial 'co-product' ('co-produit'); meaning remains clear in context."
+    },
+    {
+      "id": "famous-glaze:shino:safety#857",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Feldspar holds free silica, and Kamado feldspar is rich in quartz: mix it wet and wear a respirator for the dry powder. Some modern carbon-trap Shino glazes add soda ash, lithium or barium materials. Soda ash is caustic, and a glaze with barium or lithium needs a leach test before it touches food or drink. The feldspar-only glaze here has none of these.",
+      "backTranslation": "Feldspar contains free [uncombined] silica, and Kamado feldspar is high in quartz: mix it with water and wear a respirator (masque respiratoire) for the dry dust. Some modern carbon-trap Shino glazes add soda ash (carbonate de soude), lithium or barium materials. Soda ash dissolves/burns skin (caustic), and a glaze containing barium or lithium should [ina haani] be leach-tested before touching food or drink. The feldspar-only glaze here has none of them.",
+      "translated": "Feldspath ina waɗi silice mo hawraani, kadi feldspath Kamado ina heewi quartz: jillu ɗum e ndiyam kadi ɓoorno masque respiratoire (respirator) ngam mbulndi yoorndi ndii. Won e émaux Shino kesi nanngooji carbone (carbon-trap) ina ɓeyda heen carbonate de soude (soda ash), kuutorɗe lithium walla baryum. Carbonate de soude ina ɓoosa nguru (caustique), kadi émail jogiiɗo baryum walla lithium ina haani ƴeewteede lixiviation ko adii nde memata ñaamdu walla njaram. Émail feldspath tan gonɗo ɗoo alaa hay gootal e majji.",
+      "proposedFix": "Feldspath ina waɗi silice libre, kadi feldspath Kamado ina heewi quartz: jillu ɗum e ndiyam kadi ɓoorno masque respiratoire (respirator) ngam mbulndi yoorndi ndii. Won e émaux Shino kesi nanngooji carbone (carbon-trap) ina ɓeyda heen carbonate de soude (soda ash), kuutorɗe lithium walla baryum. Carbonate de soude ina suma nguru (caustique), kadi émail jogiiɗo baryum walla lithium ina sokli ƴeewndo lixiviation ko adii nde memata ñaamdu walla njaram. Émail feldspath tan gonɗo ɗoo alaa hay gootal e majji.",
+      "rationale": "'ina haani ƴeewteede' ('should be tested') slightly softens 'needs a leach test' ('ina sokli ƴeewndo lixiviation'), and 'ina ɓoosa nguru (caustique)' ('dissolves skin') is slightly less idiomatic than 'ina suma nguru (caustique)'; the parenthetical '(caustique)' and overall safety advice remain clear."
+    },
+    {
+      "id": "guide:home-safety:most-dangerous#818",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Nausea, vomiting, diarrhea and stomach pain come first; vomit and stool may be blue-green. Severe cases bring a bright red rash that later peels, seizures, kidney injury and shock.",
+      "backTranslation": "...vomit and stool [Pulaar: kaaɓi, obscure] can be blue-green. Severe cases cause ... kidney [lit. water-lungs (reins)] damage and shock.",
+      "translated": "Nausée (yiɗde tuutde), tuutol, dogdu reedu e muus reedu ngarata ko adii; tuutol e kaaɓi ina mbaawi wonde bulo-huɗo. Geɗe tiiɗɗe ina ngadda éruption cutanée (pelle nguru) boɗeeje jalbooɗe ɓoortotooɗe caggal, convulsions (diwgol ɓanndu), gaañannde buuli-ndiyam (reins) e choc.",
+      "proposedFix": "Replace 'kaaɓi' with 'selles (mbuuɗu reedu)' and 'buuli-ndiyam (reins)' with 'reins (ɓooƴe)' for clearer medical vocabulary across Pulaar dialects.",
+      "rationale": "'kaaɓi' is obscure/dialect-restricted for stool, and 'buuli-ndiyam' literally reads 'water-lungs'; the French gloss '(reins)' prevents misunderstanding."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "and a school kiln guide reports metal bands at up to 460 °F (about 240 °C).",
+      "backTranslation": "and a school kiln guide reports metal strips/lines [diidi njandi] up to 460 °F (about 240 °C).",
+      "translated": "kadi deftere janngirde four duɗal ina humpita diidi njandi haa 460 °F (hedde 240 °C).",
+      "proposedFix": "Replace 'diidi njandi' with 'bandes njandi' ('metal bands').",
+      "rationale": "'diidi njandi' literally means 'metal lines/stripes' rather than structural kiln 'metal bands'; temperature and burn hazard remain clear."
+    },
+    {
+      "id": "guide:safe-mixing:extraction-and-spraying#831",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "HSE warns that spraying \"can create a mist containing RCS\" (respirable crystalline silica), and that \"glaze mist dries quickly and turns to dust\".",
+      "backTranslation": "HSE warns that spraying “can create a mist [cuurki: smoke/fumes] containing RCS” (respirable crystalline silica), and that “glaze mist [cuurki] dries quickly and turns to dust”.",
+      "translated": "HSE ina reentina wonde fiƴƴude “ina waawi waɗde cuurki jogiinki RCS” (silice cristalline respirable), kadi wonde “cuurki émail ina yoora ko yaawi kadi ina wayloo mbulndi”.",
+      "proposedFix": "Replace 'cuurki' in the spraying paragraph with 'brouillard (cuurki toɓɓe)' to distinguish wet spray mist from dry kiln smoke/fumes.",
+      "rationale": "'cuurki' primarily means 'smoke/vapor/fumes' rather than wet liquid spray 'mist'; the surrounding spraying context preserves the silica-dust warning."
+    },
+    {
+      "id": "guide:safe-mixing:gloves-and-eyes#834",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "HSE: \"'Barrier creams' are not 'liquid gloves'\".",
+      "backTranslation": "HSE: “‘Barrier creams’ are not ‘water gloves’ [lit. gants ndiyam = water gloves, calque for 'liquid gloves']”.",
+      "translated": "HSE: “‘Crèmes barrières’ wonaa ‘gants ndiyam’”.",
+      "proposedFix": "Replace '‘gants ndiyam’' with '‘gants liquides’'.",
+      "rationale": "'gants ndiyam' translates literally as 'water gloves' rather than 'liquid gloves'; the warning that barrier creams do not replace gloves remains clear."
+    }
+  ]
+}

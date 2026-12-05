@@ -1,0 +1,84 @@
+{
+  "language": "fr",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:danger-contains-2-8-crystalline-silica-1ujj7v4#442",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger: contains 2–8% crystalline silica (quartz); avoid breathing dust.",
+      "backTranslation": "Danger: contains 2–8% crystalline silica (quartz); avoid breathing dust.",
+      "translated": "Danger : contient 2–8 % de silice cristalline (quartz) ; évitez de respirer la poussière.",
+      "proposedFix": "Danger : contient 2–8 % de silice cristalline (quartz) ; évitez de respirer la poussière.",
+      "rationale": "Uses ordinary ASCII spaces before colon, percent sign, and semicolon instead of U+00A0 before `:`/`%` and U+202F before `;` required by fr.md §1."
+    },
+    {
+      "id": "i18n-json:records:danger-contains-20-30-crystalline-silica-yp6bt1#444",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger: contains 20–30% crystalline silica (quartz); avoid breathing dust.",
+      "backTranslation": "Danger: contains 20–30% crystalline silica (quartz); avoid breathing dust.",
+      "translated": "Danger : contient 20–30 % de silice cristalline (quartz) ; évitez de respirer la poussière.",
+      "proposedFix": "Danger : contient 20–30 % de silice cristalline (quartz) ; évitez de respirer la poussière.",
+      "rationale": "Uses ordinary ASCII spaces before colon, percent sign, and semicolon instead of U+00A0 before `:`/`%` and U+202F before `;` required by fr.md §1."
+    },
+    {
+      "id": "i18n-json:records:warning-pq-corp-sds-01-2013-1oa3ykg#497",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Warning (PQ Corp SDS 01/2013): H315 causes skin irritation; H319 causes serious eye irritation.",
+      "backTranslation": "Warning (PQ Corp SDS 01/2013): H315 causes skin irritation; H319 causes serious eye irritation.",
+      "translated": "Attention (FDS PQ Corp SDS 01/2013) : H315 provoque une irritation cutanée ; H319 provoque une sévère irritation des yeux.",
+      "proposedFix": "Attention (FDS PQ Corp, 01/2013) : H315 provoque une irritation cutanée ; H319 provoque une sévère irritation des yeux.",
+      "rationale": "Duplicates the safety-data-sheet abbreviation in '(FDS PQ Corp SDS 01/2013)' and uses ordinary ASCII spaces before `:` and `;` instead of U+00A0 / U+202F (fr.md §1)."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Children should not look into a kiln at all. A glowing peephole draws them, and they will not reliably keep protective glasses on, so keep them away while the kiln is hot. Adults should look only briefly, through IR-rated welding glasses.",
+      "backTranslation": "Children must not look into a kiln at all. A kiln's glowing peephole attracts them, and they cannot be relied on to keep protective glasses on: so keep them away while the kiln is hot. Adults must look only briefly, through IR-blocking welding glasses.",
+      "translated": "Les enfants ne doivent pas du tout regarder dans un four. Le regard rougeoyant d’un four les attire, et on ne peut pas compter sur eux pour garder des lunettes de protection : tenez-les donc à l’écart tant que le four est chaud. Les adultes ne doivent regarder que brièvement, à travers des lunettes de soudage anti-IR.",
+      "proposedFix": "Les enfants ne devraient pas du tout regarder dans un four. Le regard rougeoyant d’un four les attire, et on ne peut pas compter sur eux pour garder des lunettes de protection : tenez-les donc à l’écart tant que le four est chaud. Les adultes ne devraient regarder que brièvement, à travers des lunettes de soudage anti-IR.",
+      "rationale": "Uses present indicative 'ne doivent pas' / 'ne doivent ... que' ('must') where English uses 'should'; safe strengthening in an eye-safety warning callout, slightly stronger than conditional 'devraient'."
+    },
+    {
+      "id": "famous-glaze:oribe:safety#852",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Copper leaches more from a glaze that is fluid or underfired: leach-test any piece meant for food or drink, or keep Oribe off the surfaces that touch them. Copper oxide and the other dry materials are harmful to breathe: mix wet, wear gloves and a respirator. A reduction firing makes carbon monoxide, so vent the kiln well. Wet wood ash, if you try the ash version, is caustic.",
+      "backTranslation": "Copper leaches more from a fluid or underfired glaze: do a leaching test on any piece intended for food or drinks, or keep Oribe off surfaces that touch them. Copper oxide and other dry materials are harmful to breathe: mix wet, wear gloves and a respiratory protective mask (respirator). A reduction firing produces carbon monoxide: vent the kiln well. Wet wood ash, if you try the ash version, is caustic.",
+      "translated": "Le cuivre se relargue davantage d’un émail fluide ou sous-cuit : faites un test de relargage sur toute pièce destinée aux aliments ou aux boissons, ou gardez l’Oribe hors des surfaces qui les touchent. L’oxyde de cuivre et les autres matières sèches sont nocifs à respirer : mélangez humide, portez des gants et un masque de protection respiratoire. Une cuisson en réduction produit du monoxyde de carbone : ventilez bien le four. La cendre de bois humide, si vous essayez la version à la cendre, est caustique.",
+      "proposedFix": "Le cuivre se relargue davantage d’un émail fluide ou sous-cuit : faites un test de relargage sur toute pièce destinée aux aliments ou aux boissons, ou gardez l’Oribe hors des surfaces qui les touchent. L’oxyde de cuivre et les autres matières sèches sont nocifs à respirer : mélangez par voie humide, portez des gants et un masque de protection respiratoire. Une cuisson en réduction produit du monoxyde de carbone : ventilez bien le four. La cendre de bois humide, si vous essayez la version à la cendre, est caustique.",
+      "rationale": "Uses ordinary ASCII spaces before colons instead of U+00A0 (fr.md §1) and clipped 'mélangez humide' rather than idiomatic 'mélangez par voie humide'."
+    },
+    {
+      "id": "famous-glaze:shino:safety#857",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Feldspar holds free silica, and Kamado feldspar is rich in quartz: mix it wet and wear a respirator for the dry powder. Some modern carbon-trap Shino glazes add soda ash, lithium or barium materials. Soda ash is caustic, and a glaze with barium or lithium needs a leach test before it touches food or drink. The feldspar-only glaze here has none of these.",
+      "backTranslation": "Feldspar contains free silica, and Kamado feldspar is rich in quartz: mix it wet and wear a respiratory protective mask (respirator) for dry powder. Some modern carbon-trap Shino glazes add sodium carbonate, lithium, or barium materials. Sodium carbonate is caustic, and a barium or lithium glaze must pass a leaching test before touching food or drinks. The feldspar-only glaze given here contains none of them.",
+      "translated": "Le feldspath contient de la silice libre, et le feldspath Kamado est riche en quartz : mélangez-le humide et portez un masque de protection respiratoire pour la poudre sèche. Certains émaux Shino modernes à piégeage de carbone ajoutent du carbonate de sodium, des matières au lithium ou au baryum. Le carbonate de sodium est caustique, et un émail au baryum ou au lithium doit passer un test de relargage avant de toucher des aliments ou des boissons. L’émail de feldspath seul donné ici n’en contient aucun.",
+      "proposedFix": "Le feldspath contient de la silice libre, et le feldspath Kamado est riche en quartz : mélangez-le par voie humide et portez un masque de protection respiratoire pour la poudre sèche. Certains émaux Shino modernes à piégeage de carbone ajoutent du carbonate de sodium, des matières au lithium ou au baryum. Le carbonate de sodium est caustique, et un émail au baryum ou au lithium nécessite un test de relargage avant de toucher des aliments ou des boissons. L’émail de feldspath seul donné ici n’en contient aucun.",
+      "rationale": "'doit passer un test de relargage' slightly strengthens 'needs a leach test' ('nécessite un test de relargage') and can be read as 'must pass'; also uses an ordinary ASCII space before the colon (fr.md §1)."
+    },
+    {
+      "id": "mail:mail:SECOND_STEP_UNFINISHED.text#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "safety_meaning",
+      "english": "Someone entered the right password for the Glazecalc account {account}, but did not finish the second step of signing in. Your second step kept them out.\n\nIf this was you, there is nothing else to do. If not, someone knows your password: change it right away. You can reset it at {forgot}\n\nAfter 10 wrong codes from an authenticator app, codes are refused for an hour; after 10 more, for a day; and then for a week each time. A passkey or a recovery code still works while codes are refused. Resetting your password by email shuts that person out: any sign-in they started ends, the password they know stops working, and codes work again.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone entered the correct password for the Glazecalc account {account}, but did not finish the second sign-in step. Your second step kept them out.\n\nIf this was you, there is nothing else to do. Otherwise, someone knows your password: change it right away. You can reset it at {forgot}\n\nAfter 10 wrong codes from an authenticator app, codes are rejected for one hour; after 10 more, for one day; then for one week each time. A passkey [access key] or recovery code still works while codes are rejected. Resetting your password by email puts an end to this: that person's unfinished sign-ins end, they no longer have the password, and codes work again.\n\n-- \nGlazecalc, {app}",
+      "translated": "Quelqu’un a saisi le bon mot de passe du compte Glazecalc {account}, mais n’a pas terminé la deuxième étape de la connexion. Votre deuxième étape l’a empêché d’entrer.\n\nSi c’est vous, il n’y a rien d’autre à faire. Sinon, quelqu’un connaît votre mot de passe : changez-le tout de suite. Vous pouvez le réinitialiser sur {forgot}\n\nAprès 10 codes erronés d’une application d’authentification, les codes sont refusés pendant une heure ; après 10 de plus, pendant un jour ; puis pendant une semaine à chaque fois. Une clé d’accès ou un code de récupération fonctionne toujours tant que les codes sont refusés. Réinitialiser votre mot de passe par e-mail y met fin : les connexions inachevées de cette personne prennent fin, elle n’a plus le mot de passe, et les codes fonctionnent de nouveau.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Quelqu’un a saisi le bon mot de passe du compte Glazecalc {account}, mais n’a pas terminé la deuxième étape de la connexion. Votre deuxième étape l’a empêché d’entrer.\n\nSi c’est vous, il n’y a rien d’autre à faire. Sinon, quelqu’un connaît votre mot de passe : changez-le tout de suite. Vous pouvez le réinitialiser sur {forgot}\n\nAprès 10 codes erronés d’une application d’authentification, les codes sont refusés pendant une heure ; après 10 de plus, pendant un jour ; puis pendant une semaine à chaque fois. Une clé d’accès ou un code de récupération fonctionne toujours tant que les codes sont refusés. Réinitialiser votre mot de passe par e-mail écarte cette personne : toute connexion qu’elle a commencée prend fin, le mot de passe qu’elle connaît cesse de fonctionner, et les codes fonctionnent de nouveau.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'y met fin' ('puts an end to this') has an unclear antecedent after the passkey sentence, and 'elle n’a plus le mot de passe' ('no longer has the password') is less precise than 'le mot de passe qu’elle connaît cesse de fonctionner'."
+    }
+  ]
+}

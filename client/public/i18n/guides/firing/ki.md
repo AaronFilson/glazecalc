@@ -16,8 +16,8 @@ Cones ithimaga **heatwork**, wĩra ũtukanĩtio wa ũrugarĩ na ihinda. Na ciugo
 
 Namba cia cone cithiaga kuuma 022, ĩrĩa ĩrĩ na heho makĩria, nginya 42. Noti ya mbere yonanagia mũtaratara wa heho makĩria na ĩthomagwo ta "oh": cone 06 ("oh-six") ĩrĩ na heho makĩria gũkĩra cone 04, na cone 01 ĩbataraga ũrugarĩ mũnini gũkĩra cone 1. Orton nĩ ĩkaanagia atĩ nĩ bata kwaga gũtukanĩria mĩtaratara ĩyo ĩĩrĩ. Mwanya nĩ mũnene: cone 06 ĩkuunjaga makĩria ma {{400 °F; 220 °C}} heho makĩria gũkĩra cone 6.
 
-Table: Common firing ranges, for self-supporting cones at {{108 °F/h; 60 °C/h}}
-Label: Firing ranges
+Table: Mĩhaka ya kawaida ya gũcina, ya cones self-supporting harĩ {{108 °F/h; 60 °C/h}}
+Label: Mĩhaka ya gũcina
 
 | Mũtaratara | Cones |                        Ũrugarĩ | Ũhũthĩri wa o mũthenya                         |
 | ---------- | ----- | -----------------------------: | ---------------------------------------------- |
@@ -31,8 +31,8 @@ Atũmĩri bũrũri-inĩ wa UK, Rũraya, Australia na New Zealand kaingĩ maheana
 
 **Hold** (o na ĩtagwo **soak**) ĩigaga kiln harĩ ũrugarĩ ũmwe kahinda. Tondũ cones ithimaga heatwork, hold harĩ igũrũ no ĩrũgame handũ ha gĩtĩĩri kĩhiũhĩte makĩria. Orton ĩheanaga ciigananu ici cia gũtuĩria:
 
-Table: What a hold at the peak is worth
-Label: Holds and heatwork
+Table: Kĩrĩa hold ya mũthia wa ũrugarĩ ĩkoragwo nakĩo
+Label: Holds na heatwork
 
 | Hold          | Hakuhĩ heatwork o ta                                |
 | ------------- | --------------------------------------------------- |
@@ -49,8 +49,8 @@ Kwoguo hold ndĩkanakorwo ĩrĩ ya tũhũ: angĩkorwo nĩ wongera ĩmwe, ĩrĩg�
 
 Orton ĩthondekaga mĩthemba ĩna. Ĩĩrĩ ĩrũgamaga kũbũri-inĩ kuonania kĩrĩa nyũngũ ciakinyĩirio; ĩĩrĩ nĩ cia kiln sitter.
 
-Table: Orton's four kinds of cone
-Label: Kinds of cone
+Table: Mĩthemba ĩna ya cone ya Orton
+Label: Mĩthemba ya cone
 
 | Mũthemba        | Ĩhũthagĩrwo kũrĩ        | Ũrĩa ĩrũgamaga                                                                                            |
 | --------------- | ----------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -83,8 +83,8 @@ Kabandi kaheanaga self-supporting cone 6 ta {{2232 °F; 1222 °C}}, no o rĩrĩa
 
 Namba ici ciumĩte kabandi-inĩ ka cone ka Orton (©2001) ka self-supporting cones; cones 11 nginya 14 ciumĩte mabandi-inĩ marĩa Orton ĩcabaga rĩu, marĩa maheanaga namba o icio harĩa macemanagia, na cones 13 na 14 o na °C tu (°F yacio haha nĩ ĩgarũrĩtwo). Thuura mũhari ũrĩa ũigananĩte na ũrĩa kiln yaku yambatire na ihenya igũrũ rĩa {{180 °F; 100 °C}} ya mũico. Watho wa Orton wa mũigĩre nĩ mũhari wa {{270 °F/h; 150 °C/h}} kũrĩ gũcina kwa na ihenya, mũhari wa {{108 °F/h; 60 °C/h}} kũrĩ wa gatagatĩ na mũhari wa {{27 °F/h; 15 °C/h}} kũrĩ wa kahora. Nĩguo ũtare ihenya, gayania ũrugarĩ ũrĩa ũrambatĩtwo na mathaa marĩa woyire: kiln ĩrĩa yambata {{900 °F; 500 °C}} thĩinĩ wa mathaa 3 ĩrahiũha harĩ ta {{300 °F/h; 167 °C/h}}.
 
-Table: Orton self-supporting cones: the temperature at which each bends, by heating rate over the last {{180 °F; 100 °C}}
-Label: Orton cone chart
+Table: Cones self-supporting cia Orton: ũrugarĩ ũrĩa o ĩmwe ĩkũnjaga, kũringana na ihenya rĩa kũhiũha thĩinĩ wa {{180 °F; 100 °C}} cia mũico
+Label: Kabandi ka cone ka Orton
 
 | Cone | Kahora, {{27 °F/h; 15 °C/h}} | Gatagatĩ, {{108 °F/h; 60 °C/h}} | Ihenya, {{270 °F/h; 150 °C/h}} |
 | ---- | ---------------------------: | ------------------------------: | -----------------------------: |
@@ -143,8 +143,8 @@ Kĩrora gĩthomaga rĩera hakuhĩ na rũthingo, no ti nyũngũ-inĩ. Angĩkorwo 
 
 **Gĩtũmba kĩa cones** {{en: cone pack}} nĩ witness cones ithatũ ciigĩtwo hamwe, namba ĩmwe ngũrani:
 
-Table: The three-cone pack
-Label: Three-cone pack
+Table: Gĩkundi kĩa cones ithatũ
+Label: Gĩkundi kĩa cones ithatũ
 
 | Cone               | Namba ĩrĩkũ                                   | Bisque ya cone 04 | Glaze ya cone 6 | Rĩrĩa ĩkuunjaga                 |
 | ------------------ | --------------------------------------------- | ----------------- | --------------- | ------------------------------- |
@@ -202,8 +202,8 @@ Mũtaratara wa Dawson, ũrĩa o na ũrũtaga wĩra ta kĩrora mbere ya o gũcina
 
 Sitters nyingĩ, o hamwe na mĩthemba ya LT ya Dawson, irĩ na **thaa ya mũhaka** {{en: limit timer}}: thaa ĩrĩa ĩhoragia kiln thutha wa ihinda rĩigĩtwo, ta ũteithio wa thibeya "angĩkorwo KILN-SITTER yaremwo". Yagĩrĩirwo kuigwo hĩndĩ yothe ĩrĩ ndaihu gũkĩra ihinda rĩrĩa gũcina gũkwĩrĩgĩrĩrwo kũrĩoya. Mohoro maigaga mwanya ũcio na njĩra itiganĩte:
 
-Table: How long to set the limit timer
-Label: Limit timer settings
+Table: Ihinda rĩa kũiga limit timer
+Label: Mĩbango ya limit timer
 
 | Kĩhumo    | Mũbango                                                                                                                                                      |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -218,8 +218,8 @@ Label: Limit timer settings
 
 Thutha wa o gũcina, thoma cone ya sitter mwena wa cones cia kũbũri.
 
-Table: Reading the sitter after a firing
-Label: Kiln sitter problems
+Table: Gũthoma kiln sitter thutha wa gũcina
+Label: Mathĩna ma kiln sitter
 
 | Kĩrĩa wona                                                    | Gĩtũmi kĩrĩa kĩngĩkorwo                                                                                                 | Kĩrĩa wagĩrĩirwo gwĩka                                                             |
 | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
@@ -257,8 +257,8 @@ Kiln-inĩ ya moko, karima ka kũrora nĩko kĩmenyithia giaku gĩkĩmwe tu kĩa 
 
 Orton ĩthomaga gũkuunja o ta ũthiũ wa thaa. Cone ĩtakuunjĩte yoragia igũrũ, harĩ thaa 12; cone ĩhutĩtie kũbũri ĩrĩ harĩ thaa 6. Harĩa mũico ũrĩ nĩ gũkuunja kwa 90°, nthia ĩigananĩte na gĩtina: handũ harĩa ũrugarĩ wa kabandi ũthimagĩrwo, na Orton ĩtaraga cone o yothe kuuma thaa 5 nginya thaa 6 ta ĩcinĩtwo wega. Gatagatĩ ka thaa 4 na kũhutia kũbũri ngũrani nĩ nini, "kaingĩ digirii 1 kana 2".
 
-Table: Reading a cone pack after the firing (example: cones 5, 6 and 7 for a cone 6 glaze)
-Label: Reading a cone pack
+Table: Gũthoma cone pack thutha wa gũcina (ngerekano: cones 5, 6 na 7 cia glaze ya cone 6)
+Label: Gũthoma cone pack
 
 | Kĩrĩa wona                                                                                                        | Kĩrĩa kiugĩte                                                                     |
 | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
@@ -272,8 +272,8 @@ Label: Reading a cone pack
 
 ### Kũrũnga hĩndĩ ĩrĩa ĩngĩ
 
-Table: What to change next time
-Label: Adjusting the next firing
+Table: Kĩrĩa ũkũgarũra rĩngĩ
+Label: Kũrũnga gũcina gũkũrũmĩrĩra
 
 | Kĩrĩa cones ciugire                            | Kiln sitter                                                                                                                                                  | Controller                                                                                                                     |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -312,8 +312,8 @@ Cones ciendagio na ciigagwo ithatũ: guide cone, firing cone harĩ muoroto, na g
 
 ### Kabandi ka SK
 
-Table: SK large cones (JIS R 8101): the nominal (JIS) temperature of each
-Label: SK chart
+Table: Cones nene cia SK (JIS R 8101): ũrugarĩ wa JIS wa o ĩmwe
+Label: Kabandi ka SK
 
 | Cone    | Ũrugarĩ wa rĩĩtwa (JIS) |
 | ------- | ----------------------: |
@@ -388,8 +388,8 @@ Gũcina kwa **bisque** (biscuit bũrũri-inĩ wa UK) nĩ gũcina kwa mbere kwa t
 
 Maĩ manenehaga makĩria ma maita ngiri rĩrĩa magarũrũkaga magatuĩka ndogo, kwoguo indo njĩgĩ no mũhaka ciũmithio kahora. L&L na Orton nĩ itaaraga atĩ "Ũmenyereri wa mwanya wagĩrĩirwo kuoywo thĩ wa 1500°F (815°C) kũhiũhia mwĩrĩ rũigananĩte", na atĩ carbon no mũhaka ĩcinwo ĩthire mbere ya ta {{1200 °F; 650 °C}}. Igũrũ rĩa {{1500 °F; 816 °C}} kiln no yambate na ihenya makĩria.
 
-Table: What happens as a bisque heats
-Label: What happens in a bisque
+Table: Kĩrĩa gĩkĩkaga rĩrĩa bisque ĩrahiũha
+Label: Kĩrĩa gĩkĩkaga thĩinĩ wa bisque
 
 |                             Ũrugarĩ | Kĩrĩa gĩĩkĩkaga                                                                         |
 | ----------------------------------: | --------------------------------------------------------------------------------------- |
@@ -408,7 +408,7 @@ Label: What happens in a bisque
 
 **Candling** kiugaga kũiga kiln harĩ ũrugarĩ wa thĩ, igunĩko rĩtiirĩirwo kana mũrũtĩre wa rĩera ũkĩrũta wĩra, nginya ũĩku wa mũico woima nyũngũ-inĩ. Mohoro nĩ makararanagia igũrũ rĩa ũrugarĩ:
 
-Table: Candling temperatures
+Table: Ũrugarĩ wa candling
 
 | Kĩhumo           | Candling                                                                               |
 | ---------------- | -------------------------------------------------------------------------------------- |
@@ -425,8 +425,8 @@ Table: Candling temperatures
 
 **Controller** nĩ gĩcunjĩ gĩa thitima kĩrĩa gĩcinaga kiln kũgerera **mũbango** {{en: schedule}}: ndũgũ ya **icunjĩ (segments)**, o kĩmwe gĩkĩrĩ na ihenya rĩa kwambata (**ramp**), ũrugarĩ wa muoroto na hold ya gũthuura. Haha thĩ nĩ mĩbango ĩĩrĩ ĩigĩtwo kuuma controllers cia DynaTrol ya L&L na Bartlett, na mũbango ũcabĩtwo nĩ Digitalfire. "Gĩtĩĩri (peak)" nĩ ũrugarĩ wa controller yo nyene kũrĩ cone ĩrĩa wathuura: kũrĩ cone 04 nĩ {{1926 °F; 1052 °C}}, na kũrĩ cone 06, {{1819 °F; 993 °C}}.
 
-Table: L&L and Bartlett bisque presets
-Label: Bisque presets
+Table: Mĩbango ya bisque ya L&L na Bartlett
+Label: Mĩbango ya bisque
 
 | Gĩcunjĩ                               |                                                       Ambata nginya |               Slow Bisque |            Fast Bisque |
 | ------------------------------------- | ------------------------------------------------------------------: | ------------------------: | ---------------------: |
@@ -439,7 +439,7 @@ Label: Bisque presets
 
 Mahinda ma L&L nĩ "kũrĩ kiln itarĩ kĩndũ cia na ihenya makĩria kũrĩa kũngĩhoteka"; kiln ĩkĩrĩtwo mũcino no yoyere maita mana ma ihinda rĩu, na hold o yothe wongera nĩ heatwork ya kuongerera ĩrĩa mĩbango ĩyo ĩtarekagĩrĩra. L&L ĩtaaraga Slow Bisque, hamwe na kũhiũhia mbere kwa mathaa 2–3 kana makĩria, kũrĩ indo nene kana njĩgĩ, na ĩkaanagia kũrĩ gũcina kwa na ihenya, kũrĩa "kũngĩrehe mathĩna ta tũrima, gũatũka, na kwaga gũcina gũiganu".
 
-Table: Digitalfire BQ1000 bisque, to about cone 06
+Table: Bisque ya Digitalfire BQ1000, nginya hakuhĩ cone 06
 Label: Digitalfire BQ1000
 
 | Ikinya |                 Ihenya |              Muoroto | Hold                                         |
@@ -470,8 +470,8 @@ Gũcina kwa glaze kũhungũkagia glaze ĩgatuĩka gĩcicio igũrũ rĩa bisque. 
 
 ### Mĩbango ya controller
 
-Table: L&L and Bartlett glaze presets
-Label: Glaze presets
+Table: Mĩbango ya glaze ya L&L na Bartlett
+Label: Mĩbango ya glaze
 
 | Gĩcunjĩ                               |                     Ambata nginya |             Slow Glaze |               Fast Glaze |
 | ------------------------------------- | --------------------------------: | ---------------------: | -----------------------: |
@@ -480,8 +480,8 @@ Label: Glaze presets
 | 3                                     |                           Gĩtĩĩri |  {{120 °F/h; 67 °C/h}} |   {{200 °F/h; 111 °C/h}} |
 | Ihinda rĩa kũhiũhia, kiln ĩtarĩ kĩndũ |                                   |        Ta mathaa 6½–7½ |            Ta mathaa 3–4 |
 
-Table: Where segments 2 and 3 end, by cone (L&L and Bartlett)
-Label: Preset targets
+Table: Harĩa icunjĩ cia 2 na 3 ikinyaga, kũringana na cone (L&L na Bartlett)
+Label: Mĩoroto ya mĩbango
 
 | Cone | Gĩcunjĩ gĩa 2 gĩthiraga |              Gĩtĩĩri |
 | ---- | ----------------------: | -------------------: |
@@ -511,8 +511,8 @@ PLC6DS yoyaga ta mathaa 9 ndagĩka 36. Kũrĩ glaze cia gũtherera makĩria, Dig
 
 **Kũhoria kahora** kiugaga controller ĩhoragia kiln harĩ ihenya rĩigĩtwo handũ ha kũreka ĩgwe ĩtarĩ na kĩgirĩrĩria. C6DHSC ya Digitalfire nĩ PLC6DS ĩrũmĩrĩirwo nĩ kũhoria harĩ {{150 °F/h; 83 °C/h}} kuuma {{2100 °F; 1148 °C}} thĩ nginya {{1400 °F; 760 °C}}, ĩcoke ĩhore. "Ĩthondekaga ũkengu na ũũgĩ wa igũrũ" na ĩgateithia bururu cia rutile, no kũhoria kahora "no kuongerere ũhoreru wa matte" (glaze ĩmwe ya matte yathire nyũmũ) na no gũkuhĩhie mĩoyo ya relays cia kiln. L&L ĩtũmaga mũbango wa kũhoria kahora wa cone 6 o na yo:
 
-Table: L&L "User 6": slow cooling for cone 6 glazes
-Label: L and L slow cool
+Table: L&L "User 6": kũhoora kahora kwa glaze cia cone 6
+Label: Kũhoora kahora kwa L na L
 
 | Ikinya |                         Ihenya |              Muoroto |
 | ------ | -----------------------------: | -------------------: |
@@ -536,8 +536,8 @@ Kiln cia tene (L&L yugaga makĩria iria ciathondeketwo mbere ya 1975) irĩ na sw
 
 Mũtaratara ũtaaranĩirio wa L&L kũrĩ kiln ĩrĩ na switch ithatũ, sitter na ĩtarĩ na mũrũtĩre wa rĩera:
 
-Table: L&L's manual firing procedure
-Label: L and L procedure
+Table: Mũtaratara wa gũcina na moko wa L&L
+Label: Mũtaratara wa L na L
 
 | Ikinya                                        | Kĩrĩa wagĩrĩirwo gwĩka                                                                                                                                                                                                                                                               |
 | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -552,8 +552,8 @@ Label: L and L procedure
 
 Bracker's Good Earth Clays, mũtũmĩri wa rĩũmba wa US, acabaga ĩno kũrĩ kiln cia moko itarĩ na mũrũtĩre wa rĩera:
 
-Table: Bracker's manual-kiln schedules
-Label: Bracker's manual schedules
+Table: Mĩtaratara ya kiln ya moko ya Bracker
+Label: Mĩtaratara ya moko ya Bracker
 
 | Ikinya  | Bisque                                                                                                        | Glaze ya low-fire                                                         |
 | ------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
@@ -568,8 +568,8 @@ Bracker's ndĩugaga nĩ cone ĩrĩkũ ya kũbũri ĩigananĩte na cone yayo ya b
 
 ### Rĩrĩa wagĩrĩirwo kũhinga igunĩko na kũhinga tũrima twa kũrora
 
-Table: When to close up: the sources differ
-Label: When to close up
+Table: Rĩrĩa wa kũhinga: imĩra nĩ itiganĩte
+Label: Rĩrĩa wa kũhinga
 
 | Kĩhumo    | Ũtaaro                                                                                                                                                                                        |
 | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -589,8 +589,8 @@ Angĩkorwo itũmba ciaku cia cones cionanagia thĩ ĩgĩcina ĩrĩ na heho makĩ
 
 Angĩkorwo kiln yaku yokire ĩtarĩ na ũtaaro, metha ĩrĩ haha thĩ nĩ kĩambĩrĩria kĩrĩa twekĩrire hamwe kuuma mĩtaratara-inĩ ĩrĩa ĩcabĩtwo haha igũrũ. Ti mũbango ũcabĩtwo. Mĩtuĩrie na witness cones na ũmĩthondeke kuuma mandĩko-inĩ maku; raihia o ikinya kũrĩ mĩcino mĩritũ kana indo nditũ.
 
-Table: Our starting point for a manual kiln (an estimate, not a published schedule)
-Label: Starting point for a manual kiln
+Table: Kĩambĩrĩria gitũ kĩa kiln ya moko (ũthimi, ti mũtaratara mũcabe)
+Label: Kĩambĩrĩria kĩa kiln ya moko
 
 | Ikinya                               | Bisque                                                                                                                                                          | Glaze                                          |
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
@@ -629,8 +629,8 @@ Kũhorera nĩ gĩcunjĩ kĩa gũcina. L&L na Orton itaaraga: "Reke kiln ĩhore n
 
 ### Rĩrĩa wagĩrĩirwo kũhingũra na kũruta mũcino
 
-Table: When to open the kiln: the sources differ
-Label: Opening and unloading
+Table: Rĩrĩa wa kũhingũra kiln: imĩra nĩ itiganĩte
+Label: Kũhingũra na kũruta indo
 
 | Kĩhumo                                            | Ũtaaro                                                                                      |
 | ------------------------------------------------- | ------------------------------------------------------------------------------------------- |

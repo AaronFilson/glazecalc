@@ -247,7 +247,7 @@ Cones zisomwa kabiri: unyuze mu peephole mu gihe itanura ritwika, no mu ntoki za
 
 **Peephole** ni umwobo muto unyura mu rukuta rw’itanura, ufunzwe n’umufuniko ukurwaho. Ntukarebemo utambaye igikoresho cyo kurinda amaso. Orton ivuga ko "Ibirahure by’abasuderi bigomba gukoreshwa kugira ngo wirinde gukomereka amaso. Ibirahure by’izuba ntibisabwa." Ibirahure bya welding by’igicucu 3, bifite rating ya infrared, ni byo akenshi bisabwa; ujye ku gicucu cyijimye kurushaho niba nyuma ubona utuntu.
 
-- **Guide cone** itangiye kunama bisobanura ko iherezo rari hafi: reba neza kuva aho.
+- **Guide cone** itangiye kunama bisobanura ko iherezo riri hafi: reba neza kuva aho.
 - Cone imaze gutangira, ifata iminota 15 kugeza 25 kugira ngo inamye (igitabo gishya cya Orton kivuga 15 kugeza 22), buhoro mbere, hanyuma vuba iyo irenze igice cy’inzira, ku isaha 3.
 - **Firing cone** irarangiye iyo ingingo yayo iringaniye n’umurenge wayo.
 
@@ -308,7 +308,7 @@ Nta mabwiriza y’uwakoze cyangwa uwagurishije ku bijyanye no gushyira SK cones 
 
 ### Guide, firing na guard cones
 
-Cones zigurishwa kandi zishyirwa nk’eshatu: guide cone, firing cone ku ntego, na guard cone. Fata firing cone nk’umubare wa SK resiperi yawe cyangwa ibumba ryawe rivuga, guide cone nk’iyegereye ikonje (umurongo umwe hejuru mu mbonerahamwe) na guard cone nk’iyegereye ishyushye. Guide cone itangiye kunama, iherezo rirehe; guard cone inamye, itwikwa ryarenze.
+Cones zigurishwa kandi zishyirwa nk’eshatu: guide cone, firing cone ku ntego, na guard cone. Fata firing cone nk’umubare wa SK resiperi yawe cyangwa ibumba ryawe rivuga, guide cone nk’iyegereye ikonje (umurongo umwe hejuru mu mbonerahamwe) na guard cone nk’iyegereye ishyushye. Guide cone itangiye kunama, iherezo riregereje; guard cone inamye, itwikwa ryarenze.
 
 ### Imbonerahamwe ya SK
 
@@ -612,7 +612,7 @@ Niba sitter izimye mbere y’uko cones zo ku kibaho zimanuka, jya kuri cone imwe
 
 Mu ntangiriro y’itwikwa, ibumba n’ikoti birekura umwuka w’amazi n’imyuka, harimo carbon monoxide, kandi ikoti zishobora kurekura imyuka y’uburozi no mu gice cyanyuma cy’itwikwa. L&L ivuga ko gusohora iyo myuka ari "ngombwa cyane". Nta sisitemu ya vent, ibyo bisobanura gufungura ifuniko no gufungura peepholes mu byiciro bya mbere, nk’uko biri mu buryo bwavuzwe hejuru; kugenda buhoro mu gushyushya muri icyo gihe nabyo bifasha carbon gushya. Ku itanura ritagira vent, Dawson, wakoze sitter, nayo ivuga ko peephole yo hejuru igomba gusigara ifunguye igihe cyose cyo gutwika: venting "izagabanya kwangirika kw’ibice by’icyuma by’itanura kandi yongere igihe tube assembly imara". **Downdraft vent** (vent ifite moteri ishyirwa ku itanura) ihindura ibi. Ikora akazi ko gusohora imyuka, bityo Orton ivuga ko ifuniko na peepholes bigumaho bifunze igihe cyose cyo gutwika usibye igihe ugenzura cones, na L&L ivuga ko ugomba gusigira vent ikora kandi ugafunga peepholes.
 
-Ku guhumekesha icyumba, no ku matara yo kumenya carbon monoxide, reba [Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing) na [Ntukagirire uburozi umuryango wawe](/guides/home-safety).
+Ku guhumekesha icyumba, no ku matara yo kumenya carbon monoxide, reba [Kuvanga mu mutekano no guhinduranya umwuka](/guides/safe-mixing) na [Ntukagirire uburozi umuryango wawe](/guides/home-safety).
 
 ### Itanura rikiri gutwika
 

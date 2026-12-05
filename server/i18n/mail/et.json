@@ -86,7 +86,7 @@
   },
   "SECOND_STEP_UNFINISHED": {
     "subject": "Keegi sisestas teie Glazecalci parooli, kuid ei lõpetanud sisselogimist",
-    "text": "Keegi sisestas Glazecalci konto {account} õige parooli, kuid ei lõpetanud sisselogimise teist sammu. Teie teine samm hoidis ta väljas.\n\nKui see olite teie, ei pea te midagi muud tegema. Kui mitte, teab keegi teie parooli: muutke see kohe ära. Saate selle lähtestada siin: {forgot}\n\nPärast 10 valet koodi autentimisrakendusest lükatakse koodid tagasi tunniks; pärast veel 10 päevaks; ja seejärel iga kord nädalaks. Pääsuvõti või taastekood töötab ka siis, kui koode tagasi lükatakse. Parooli lähtestamine e-posti teel lõpetab selle: tema pooleli jäänud sisselogimised lõpevad, tal ei ole enam parooli ja koodid töötavad jälle.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Keegi sisestas Glazecalci konto {account} õige parooli, kuid ei lõpetanud sisselogimise teist sammu. Teie teine samm hoidis ta väljas.\n\nKui see olite teie, ei pea te midagi muud tegema. Kui mitte, teab keegi teie parooli: muutke see kohe ära. Saate selle lähtestada siin: {forgot}\n\nPärast 10 valet koodi autentimisrakendusest lükatakse koodid tagasi tunniks; pärast veel 10 valet koodi päevaks; ja seejärel iga kord nädalaks. Pääsuvõti või taastekood töötab ka siis, kui koode tagasi lükatakse. Parooli lähtestamine e-posti teel lõpetab selle: tema pooleli jäänud sisselogimised lõpevad, tema teadaolev parool lakkab töötamast ja koodid töötavad jälle.\n\n-- \nGlazecalc, {app}\n"
   },
   "TOKEN_EXPIRING": {
     "subject": "Teie Glazecalci konto juurdepääsuluba aegub peagi",

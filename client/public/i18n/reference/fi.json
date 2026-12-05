@@ -75,7 +75,7 @@
     "lookupNearest": "Lähimmät Orton-keilat lämpötilalle {temp} keskinopeudella:",
     "lookupJump": "Näytä keila {cone} taulukossa",
     "lookupEmpty": "Mikään taulukon Orton-keila ei vastaa hakua \"{query}\". Kokeile keilaa väliltä {minCone}–{maxCone} tai lämpötilaa väliltä {minC} °C – {maxC} °C ({minF} °F – {maxF} °F).",
-    "zeroNote": "Etunolla ({cool} vs. {hot}): 0:lla alkavat keilanumerot laskevat taaksepäin—mitä enemmän nollia, sitä matalampi lämpötila. Keila {cool} taipuu yli {diffC} °C ({diffF} °F) viileämmässä kuin keila {hot}.",
+    "zeroNote": "Etunolla ({cool} vs. {hot}): 0:lla alkavat keilanumerot laskevat taaksepäin – mitä enemmän nollia, sitä matalampi lämpötila. Keila {cool} taipuu yli {diffC} °C ({diffF} °F) viileämmässä kuin keila {hot}.",
     "holdNote": "Lämmitysnopeus ja haudutus: nopeampi nosto vaatii korkeamman huippulämpötilan saman keilan taivuttamiseen; huipussa pitäminen lisää lämpötyötä (noin {shortMin} minuuttia ≈ +{shortC} °C / +{shortF} °F; {longHours} tuntia ≈ +1 keila). <firing>Valitse ja sijoita tarkkailukeilat</firing>.",
     "bandsHeading": "Kokeile polttoaluetta reseptilaskurissa",
     "bandsIntro": "Tarkista lasitteen yksikkömolekyylikaava (UMF) ja SiO₂ : Al₂O₃ -tasapaino uunisi polttolämpötilaa koskeviin julkaistuihin raja-arvoihin nähden:",

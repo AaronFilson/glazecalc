@@ -287,7 +287,7 @@ Label: Arbejdsark 4
 Målet: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ og 4,0 SiO₂. Tag råvarerne i denne rækkefølge, hver til det oxid, som kun den kan levere:
 
 1. **Feldspaten, til kalium og natrium.** Én enhed 福島長石 (536,8 g, den vægt, der rummer ét mol flusmidler) leverer 0,94 mol K₂O og Na₂O. Målet kræver 0,3, så 0,3 ÷ 0,94 = 0,319 enheder: 171,4 g. Den leverer også 0,015 CaO, 0,328 Al₂O₃ og 1,865 SiO₂.
-2. **Kridt, til resten af calciumet.** 0,7 − 0,015 = 0,685 mol × 100,08 = 68,6 g.
+2. **Kridt, til resten af calciummet.** 0,7 − 0,015 = 0,685 mol × 100,08 = 68,6 g.
 3. **Kaolin, til resten af aluminiumoxiden.** 0,4 − 0,328 = 0,072 mol. EPK-kaolin rummer ét mol Al₂O₃ i 272,6 g, så 19,6 g, som også leverer 0,149 SiO₂.
 4. **Kvarts, til resten.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
 

@@ -39,7 +39,7 @@
       "text": "Nkuzi vidiyo ya n'efu na YouTube, otu nkeji n'otu nkeji, ya na ntuziaka anyị ị ga-agụ na omume ị ga-anwale na Glazecalc. N'asụsụ Bekee."
     },
     "teachingGlazeCalculation": {
-      "title": "Ịkụzi ngụkọ glaze",
+      "title": "Ịkuzi mgbakọ glaze",
       "text": "Nkuzi 6 maka klaasị ma ọ bụ otu ọmụmụ, site na tile triaxial ruo UMF a rụpụtara n'ụzọ abụọ, ya na akwụkwọ ọrụ ị ga-ebipụta."
     }
   },
@@ -74,7 +74,7 @@
     "orCall": "ma ọ bụ <link>{number}</link>",
     "online": "N'ịntanetị: <link>{name}</link>.",
     "poisonAdviceNone": "Ndụmọdụ gbasara nsí",
-    "noLine": "Anyị enweghị ike ikwenye ahịrị ekwentị ọha maka nsí ebe a. Kpọọ dọkịta gị, ma ọ bụ nọmba ihe mberede ma ọ bụrụ na ọ dị ngwa ngwa.",
+    "noLine": "Anyị enweghị ike ịchọpụta n'ezie ahịrị ekwentị ọha maka nsí ebe a. Kpọọ dọkịta gị, ma ọ bụ nọmba ihe mberede ma ọ bụrụ na ọ dị ngwa ngwa.",
     "medicalAdvice": "Ndụmọdụ ahụike: {name}",
     "animals": "Anụmanụ: {name}",
     "animalsNone": "Anụmanụ",
@@ -150,10 +150,10 @@
     "sameAsEu": "Ọ bụ otu ihe ahụ dịka oke iwu EU.",
     "recommendedBy": "{abbr} ({by}) na-atụ aro ọnụọgụ a na <link>{title}</link> ya. Ọ bụghị iwu.",
     "respirators": "A na-ere ihe mkpuchi uzuzu ebe a site na klas: {everyday} maka uzuzu glaze, ma ọ bụ {higher} maka nchekwa karịa (<link>klas ndị gọọmentị</link>).",
-    "unknown": "Anyị enweghị ike ikwenye oke mba na {region}. Oke iwu EU nke {value} mg/m³ na-arụ ọrụ na mba ọ bụla so na ya.",
-    "noData": "Anyị ekwenyebeghị oke na {region}.",
+    "unknown": "Anyị enweghị ike ịchọpụta n'ezie oke mba na {region}. Oke iwu EU nke {value} mg/m³ na-arụ ọrụ na mba ọ bụla so na ya.",
+    "noData": "Anyị achọpụtabeghị n'ezie oke na {region}.",
     "statesLabel": "Oke steeti dị iche iche tọrọ na {region}",
-    "statesCaption": "Oke ụfọdụ steeti tọrọ maka uzuzu nwere quartz, ebe Q bụ quartz dị n'uzuzu ahụ, na %. Anyị gụrụ ha naanị na mbipụta ndị ọzọ bipụtara, ya mere a kwenyebeghị ha (e lere ya {date}).",
+    "statesCaption": "Oke ụfọdụ steeti tọrọ maka uzuzu nwere quartz, ebe Q bụ quartz dị n'uzuzu ahụ, na %. Anyị gụrụ ha naanị na mbipụta ndị ọzọ bipụtara, ya mere a chọpụtabeghị ha n'ezie (e lere ya {date}).",
     "state": "Steeti",
     "respirableDust": "Uzuzu a na-eku ume",
     "totalDust": "Uzuzu niile",
@@ -236,7 +236,7 @@
     "inForce": "Ọ na-arụ ọrụ site na {date}.",
     "atMost": "Ihe gafere ule ma ọ bụrụ na ihe ọ hapụrụ agaghị karịa oke ahụ: iwu kwuru “agaghị karịa”.",
     "ppm": "ppm ebe a bụ milligram kwa lita nke mmiri nnwale (mg/L).",
-    "unknown": "Anyị ekwenyebeghị iwu na {region}.",
+    "unknown": "Anyị achọpụtabeghị n'ezie iwu na {region}.",
     "none": "Ọ dịghị iwu na {region} tọrọ oke maka lead (Pb) na cadmium ihe a gbara ọkụ nwere ike ịhapụ (e lere ya {date}).",
     "noneSource": "Isi mmalite: <link>{law}</link>.",
     "choosePrompt": "Họrọ obodo gị ma ọ bụ mpaghara gị iji hụ iwu ya."

@@ -5,15 +5,15 @@ lead: Indlela yokugcina uthuli lwe-glaze lungangeni emaphashini akho, nentuthu y
 
 ## Ingozi enkulu: uthuli {#the-main-hazard}
 
-Ingozi enkulu yesikhathi eside emsebenzini we-glaze{{en: glaze}} wuthuli, ikakhulukazi **uthuli lwe-silica eyikristalu oluhogelwayo** (respirable crystalline silica): izinhlayiya ze-quartz noma ze-cristobalite (izinhlobo ze-silica eyikristalu) ezincane ngokwanele ukuthi zingene ekujuleni kwamaphaphu. I-silica eyikristalu ingaba cishe u-10 kuya ku-60% wesisindo esomile se-glaze, futhi iningi lobumba (ngaphandle kwe-kaolin) nama-feldspar amaningi nawo aphethe i-quartz ecolekileyo. I-Health and Safety Executive (HSE) yase-UK ithi lolu thuli "lucoleke kakhulu futhi alubonakali ekukhanyeni okujwayelekile", ngakho igumbi elibukeka lihlanzekile aliyona ubufakazi bokuthi umoya uhlanzekile.
+Ingozi enkulu yesikhathi eside emsebenzini we-glaze{{en: glaze}} wuthuli, ikakhulukazi **uthuli lwe-silica eyikristalu oluhogelwayo** (respirable crystalline silica): izinhlayiya ze-quartz noma ze-cristobalite (izinhlobo ze-silica eyikristalu) ezincane ngokwanele ukuthi zingene ekujuleni kwamaphaphu. I-silica eyikristalu ingaba cishe u-10 kuya ku-60% wesisindo esomile se-glaze, futhi iningi lobumba (ngaphandle kwe-kaolin) nama-feldspar amaningi nawo aphethe i-quartz ecolekileyo. I-Health and Safety Executive (HSE) yase-UK ithi lolu thuli "lucoleke kakhulu futhi alubonakali ekukhanyeni okujwayelekile", ngakho igumbi elibukeka lihlanzekile aliwona ubufakazi bokuthi umoya uhlanzekile.
 
-Uma luhogelwa isikhathi eside, lungabangela **i-silicosis**, isifo samaphaphu i-HSE esichaza ngokuthi "sibi futhi asilapheki" futhi singa "bangela ukukhubazeka unomphela nokufa ngaphambi kwesikhathi". Lungabangela futhi **i-COPD** (chronic obstructive pulmonary disease: i-bronchitis yesikhathi eside ne-emphysema), ebhebhetheka ngokubhema. I-IARC, inhlangano yomdlavuza ye-World Health Organization, ibeka i-silica eyikristalu ehogelwayo ku-Group 1, "ibangela umdlavuza ebantwini".
+Uma luhogelwa isikhathi eside, lungabangela **i-silicosis**, isifo samaphaphu i-HSE esichaza ngokuthi "sibi futhi asilapheki" futhi "singabangela ukukhubazeka unomphela nokufa ngaphambi kwesikhathi". Lungabangela futhi **i-COPD** (chronic obstructive pulmonary disease: i-bronchitis yesikhathi eside ne-emphysema), ebhebhetheka ngokubhema. I-IARC, inhlangano yomdlavuza ye-World Health Organization, ibeka i-silica eyikristalu ehogelwayo ku-Group 1, "ibangela umdlavuza ebantwini".
 
 I-silica ayiphenduki intuthu ku-kiln, futhi i-glaze emanzi ayiyona ingozi yokuhogela ngaphandle uma ifuthwa: inkungu yokufutha iphethe i-silica futhi yome ibe uthuli (bheka Ukufutha, ngezansi). Izikhathi zokuqaphela yilapho okokwakha komile: uma uvula izikhwama, ukala, uxuba impuphu emanzini, nalapho uhlanza amaconsi, i-glaze efuthwe yeqa, nodaka sekuphinde komile kwaba uthuli.
 
 ### Imingcele yokuchayeka
 
-Imithetho yasemsebenzini ibeka **umngcele wokuchayeka**: i-silica eningi kakhulu isisebenzi esingayihogela, ilinganiselwe phezu kosuku lwamahora angu-8, ngama-milligram (mg) noma ama-microgram (µg, inkulungwane yengxenye ye-milligram) ngemitha ngayinye eyi-cubic yomoya.
+Imithetho yasemsebenzini ibeka **umngcele wokuchayeka**: i-silica eningi kakhulu isisebenzi esingayihogela, ilinganiselwe phezu kosuku lwamahora angu-8, ngama-milligram (mg) noma ama-microgram (µg, ingxenye eyodwa kweziyinkulungwane ye-milligram) ngemitha ngayinye eyi-cubic yomoya.
 
 Table: Imingcele yasemsebenzini yothuli lwe-silica eyikristalu oluhogelwayo (isilinganiso samahora angu-8)
 Label: Imingcele yokuchayeka ku-silica
@@ -33,7 +33,7 @@ Amazwe amaningana angamalungu e-EU abeka imingcele ephansi kunaleyo ye-EU. Umngc
 ::silica-limit
 
 > [!NOTE]
-> Le yimingcele yasemsebenzini. Ibopha abaqashi, ngakho akekho ohlola umbumbi osebenza yedwa ekhaya, nakuba izitudiyo zomphakathi nezikole ezinabasebenzi zivame ukufakwa (hlola imithetho yendawo yakini). Uthuli luyafana ekhaya, futhi imingcele ikhombisa ubukhulu bengozi: izingxenye ezisuka ku-25 kuya ku-100 ezigidini zegremu kumitha ngayinye eyi-cubic yomoya, kulinganiselwe phezu kosuku.
+> Le yimingcele yasemsebenzini. Ibopha abaqashi, ngakho akekho ohlola umbumbi osebenza yedwa ekhaya, nakuba izitudiyo zomphakathi nezikole ezinabasebenzi zivame ukufakwa (hlola imithetho yendawo yakini). Uthuli luyafana ekhaya, futhi imingcele ikhombisa ubukhulu bengozi: izingxenye ezisuka ku-25 kuya ku-100 esigidini segremu kumitha ngayinye eyi-cubic yomoya, kulinganiselwe phezu kosuku.
 
 Cishe akekho owake walinganisa uthuli ezitudiyo zabazilibazisayo, ngakho siphakamisa ukuthi uthathe wonke umsebenzi wempuphu eyomile njengomsebenzi onothuli.
 
@@ -43,8 +43,8 @@ Ukuvikeleka okuningi kuvela emikhubeni, hhayi ezintweni zokusebenza. Iseluleko s
 
 ### Gwema impuphu lapho ungakwazi
 
-- **Thenga i-glaze{{en: glaze}} esixutshiwe kakade** uma kufanelana nomsebenzi wakho. Isiphakamiso sokuqala se-HSE sithi "Thenga i-glaze esilungele ukusetshenziswa, uma kungenzeka", noma esesimweni sezinhlamvu noma sodaka (slurry).
-- **Khetha amaresiphi aphephile.** I-HSE iphakamisa "ama-glaze anokuncane kwe-silica eyikristalu". I-Digitalfire iphakamisa **i-frit** (ingilazi eyenziwe efektri yagaywa yaba impuphu, encibilika kancane kakhulu kunokokwakha okungaphekiwe) esikhundleni se-barium carbonate engaphekiwe, ne-**stain** (umbala wobumba owenziwe efektri) esikhundleni senani elikhulu le-manganese, i-cobalt noma i-nickel kwemibala emnyama.
+- **Thenga i-glaze{{en: glaze}} esixutshiwe kakade** uma kufanelana nomsebenzi wakho. Isiphakamiso sokuqala se-HSE sithi "Thenga i-glaze esilungele ukusetshenziswa, uma kungenzeka", noma esesimweni sezinhlamvu noma se-slurry.
+- **Khetha amaresiphi aphephile.** I-HSE iphakamisa "ama-glaze anokuncane kwe-silica eyikristalu". I-Digitalfire iphakamisa **i-frit** (ingilazi eyenziwe efektri yagaywa yaba impuphu, encibilika emanzini noma emzimbeni kancane kakhulu kunokokwakha okungaphekiwe) esikhundleni se-barium carbonate engaphekiwe, ne-**stain** (umbala wobumba owenziwe efektri) esikhundleni senani elikhulu le-manganese, i-cobalt noma i-nickel kwemibala emnyama.
 
 ### Uma usebenzisa impuphu
 
@@ -84,10 +84,10 @@ Izinga eliphezulu lihlunga ingxenye enkulu yezinhlayiya ezincane. Imithombo ayiv
 
 ### Ukulingana nokuvala
 
-Imaski evuzayo ingenisa uthuli emaphethelweni ayo, noma ngabe iyiliphi izinga layo. I-HSE iyaxwayisa ukuthi isiqhumane nentshebe "kwenza kungenzeki ukuthola ukuvala okuhle".
+Imaski evuzayo ingenisa uthuli emaphethelweni ayo, noma ngabe iyiliphi izinga layo. I-HSE iyaxwayisa ukuthi izintshebe ezimfishane (stubble) nentshebe "kwenza kungenzeki ukuthola ukuvala okuhle".
 
 - **Shefa ngaphambi nje kokuthi usebenze.** Iziqondiso ziyehluka ngokuthi "ukushefa kahle" kumele kube kwakamuva kangakanani. Umkhiqizi wase-UK, ecaphuna i-HSE, uthi kushefwe phakathi kwamahora angu-8 ngaphambi kokuqala umsebenzi. Izinga lokuhlola ukulingana lase-Australia ne-New Zealand licela ukushefa ngaphambi kokuhlolwa kokulingana, "okungcono phakathi kwamahora angu-12". Ukushefa ngaphambi nje kokusebenza kufeza kokubili.
-- **Uma ugcina intshebe,** **i-respirator enamandla kagesi** exegayo (PAPR: i-hood noma isigqoko esinefeni elethe umoya ohlungiwe) ayidingi ukuvala ebusweni.
+- **Uma ugcina intshebe,** **i-respirator enamandla kagesi** exegayo (PAPR: i-hood noma isigqoko esinefeni eletha umoya ohlungiwe) ayidingi ukuvala ebusweni.
 - **Thola usayizi ofanele.** Ukungalingani kahle kuyimbangela enkulu yokuvuza. Ezindaweni zokusebenza basebenzisa **ukuhlolwa kokulingana** (fit test), ukuhlola ukuthi imaski ethile ivala kahle ebusweni obuthile. Ekhaya, siphakamisa ukuthi ulandele imiyalelo yomkhiqizi yokuhlola ukuvala njalo uma uyigqoka.
 
 > [!NOTE]
@@ -116,7 +116,7 @@ Uthuli oluhlala phansi, emabhentshini nasezingutsheni lubuyela emoyeni njalo uma
 ### Hlanza ngamanzi
 
 - **Mopha futhi usule ngamanzi.** I-University of Utah incoma ukumopha phansi nezindawo zokusebenza ngamanzi nsuku zonke, futhi i-HSE icela izindawo zokusebenza ukuthi zigeze ekupheleni kosuku ngalunye. Ekhaya, siphakamisa ukusula nokumopha ngemva kwesikhathi ngasinye sokuxuba.
-- **Ungalokothi ushanele ngokomile, uxubhe ngokomile noma usebenzise umoya ocindezelwe.** I-OSHA iyakwenqabela lokhu lapho kwandisa ukuchayeka, futhi i-HSE ithi ungalokothi uxubhe noma uphephethe uthuli esikhumbeni noma ezingutsheni.
+- **Ungalokothi ushanele ngokomile, ubhulashe ngokomile noma usebenzise umoya ocindezelwe.** I-OSHA iyakwenqabela lokhu lapho kwandisa ukuchayeka, futhi i-HSE ithi ungalokothi ususe uthuli ngebhulashi noma uluphephethe esikhumbeni noma ezingutsheni.
 - **Sebenzisa i-vacuum kuphela uma kungumshini owakhelwe uthuli olucolekile oluyingozi:** **i-HEPA** e-US (isihlungi esibamba okungenani u-99.97% wezinhlayiya ezingu-0.3 µm ububanzi), noma okungenani **i-dust Class M** e-UK nase-EU. Kwezinye izindawo, bheka izinga elilinganayo. Ama-vacuum ajwayelekile asemsebenzini nasekhaya awalinganiswanga ngale ndlela, futhi thina besingeke siwasebenzise, ngoba uthuli olucolekile lungadlula luphume ngomoya awukhiphayo. Gqoka i-respirator yakho uma uthulula eyodwa.
 
 ### Izingubo, ukudla nezandla
@@ -134,7 +134,7 @@ Ukuze ugcine uthuli nokokwakha kude nezingane nezilwane ezifuywayo, bheka [Ungaw
 **Ukukhipha umoya endaweni** (local exhaust ventilation, LEV) kubamba uthuli lapho lwenziwa khona: i-hood noma indawo evalekile phezu komsebenzi, enefeni edonsa umoya kude nobuso bakho iwukhiphele ngaphandle kwesakhiwo. Ukukala yilapho kwenziwa khona uthuli oluningi, ngakho i-HSE ichaza isiteshi sokukala esivalekile esinengxenye encane evulekile ngaphambili, ne-Digitalfire i-hood enemigodi engenhla kwesikali. Uma unayo, iseluleko se-HSE sasemsebenzini siyasebenza:
 
 - yigcine kude neminyango, amafasitela nezindlela zokuhamba, ngoba umoya ovunguzayo uyayehlula;
-- ngenisa **umoya obuyiselayo** ohlanzekile (umoya omusha othatha indawo yalowo ofeni iwukhiphayo, ngesikhala somnyango, ifasitela noma imbobo yokungenisa);
+- ngenisa **umoya obuyiselayo** ohlanzekile (umoya omusha othatha indawo yalowo ifeni ewukhiphayo, ngesikhala somnyango, ifasitela noma imbobo yokungenisa);
 - thumela umoya okhishwayo ngaphandle, kude neminyango, amafasitela nezimbobo zokungenisa umoya;
 - hlola ukuthi ivuliwe futhi iyasebenza ngaphambi kokuqala.
 
@@ -142,14 +142,14 @@ Awukho umthombo onikeza izibalo zokugeleza komoya kwe-hood yabazilibazisayo. Nga
 
 ### Ukufutha
 
-I-HSE iyaxwayisa ukuthi ukufutha "kungaveza inkungu equkethe i-RCS" (uthuli lwe-silica eyikristalu oluhogelwayo), nokuthi "inkungu ye-glaze{{en: glaze}} yoma ngokushesha iphenduke uthuli". Yonke imithombo esiyitholile ithi fusa kuphela ngaphakathi kwebhokisi lokufutha elinomoya.
+I-HSE iyaxwayisa ukuthi ukufutha "kungaveza inkungu equkethe i-RCS" (uthuli lwe-silica eyikristalu oluhogelwayo), nokuthi "inkungu ye-glaze{{en: glaze}} yoma ngokushesha iphenduke uthuli". Yonke imithombo esiyitholile ithi futha kuphela ngaphakathi kwebhokisi lokufutha elinomoya.
 
 - I-HSE ifuna indawo evalekile ekhipha umoya futhi, "lapho kungenzeka khona, ibhokisi elinamanzi ngemuva", elibamba i-glaze efuthwe yeqa emanzini.
 - Sebenzisa itafula elijikayo ebhokisini, gqoka amagilavu e-nitrile ne-respirator, futhi uhlanze ibhokisi nesihlungi salo ngaphambi kokuba i-glaze efuthwe yeqa yome.
 - Ukususa uthuli ku-bisque ngebhulashi ngaphambi kokufaka i-glaze nakho kwenza uthuli; siphakamisa isipontshi esimanzi esikhundleni salokho.
 
 > [!WARNING]
-> Uma ungenalo ibhokisi lokufutha elikhipha umoya, ungafuthi. Faka ngebhulashi noma ngokucwilisa esikhundleni salokho: i-HSE ibala ukufaka ngebhulashi nokucwilisa njengezindlela zokwenza i-silica encane esemoyeni.
+> Uma ungenalo ibhokisi lokufutha elikhipha umoya, ungafuthi. Faka ngebhulashi noma ngokucwilisa esikhundleni salokho: i-HSE ibala ukufaka ngebhulashi nokucwilisa njengezindlela zokunciphisa i-silica esemoyeni.
 
 ## Ukukhipha umoya ku-kiln {#kiln}
 

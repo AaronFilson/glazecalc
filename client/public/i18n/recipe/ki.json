@@ -56,7 +56,7 @@
     "fritHeading": "Frit ĩtarĩ na lead ya gwakĩra igũrũ rĩayo, ĩrĩa njega makĩria mbere",
     "fritBoron": "({boron}% boron, B₂O₃)",
     "noFrit": "Gũtirĩ frit ĩtarĩ na lead ĩendagio gĩcigo-inĩ gĩaku ĩrĩ kĩgĩna-inĩ.",
-    "leadTriesIntro": "Gũcokereria gũthũũraga nginya indo inya hakuhĩ na frit kuuma iria ciendagio gĩcigo-inĩ gĩaku. Ongerera ingĩ o ciothe ũrĩ nacio kana ũngĩenda irorwo; ĩkĩra rũũri harĩ No mũhaka ĩhũthĩrwo nĩguo wĩge ĩmwe thĩinĩ.",
+    "leadTriesIntro": "Gũcokereria gũthuuraga nginya indo inya hakuhĩ na frit kuuma iria ciendagio gĩcigo-inĩ gĩaku. Ongerera ingĩ o ciothe ũrĩ nacio kana ũngĩenda irorwo; ĩkĩra rũũri harĩ No mũhaka ĩhũthĩrwo nĩguo wĩge ĩmwe thĩinĩ.",
     "replaceAndCompare": "Cokereria lead na ũringithanie",
     "matchShelf": "Ringania na kĩrĩa ndĩ nakĩo",
     "shelfHeading": "Mĩthondeke kuuma kĩrĩa ũrĩ nakĩo",
@@ -169,7 +169,7 @@
     "leadRebuiltCone": "Lead nĩyacokererio harĩ cone {cone} igũrũ rĩa {base}: silica na alumina cia recipe ya tene ciigĩtwo, na boron na flux ingĩ ikĩruta wĩra wa lead.",
     "leadRebuilt": "Lead nĩyacokererio harĩ {firing} igũrũ rĩa {base}: silica na alumina cia recipe ya tene ciigĩtwo, na boron na flux ingĩ ikĩruta wĩra wa lead.",
     "leadColour": "Lead nĩyacokererio: indo cia rangi ikĩtwarwo mũthingi-inĩ ũtarĩ na lead wa {base} na {clay}, 85 harĩ 15.",
-    "leadGloss": "Ndĩkũringana na ũkũmũki, ũtheru kana rangi wa lead biũ: ĩtĩgĩrĩra ũheni mũnini, na kũgĩa rangi wa mũtu igũrũ rĩa rĩũmba rĩtune kana mĩatũka mĩnini. Geria gĩthimi kĩnini rĩũmba-inĩ rĩaku mwene.",
+    "leadGloss": "Ndĩkũringana na ũkũmũki, ũtheru kana rangi wa lead biũ: ĩrĩgĩrĩra ũheni mũnini, na kũgĩa rangi wa mũtu igũrũ rĩa rĩũmba rĩtune kana mĩatũka mĩnini. Geria gĩthimi kĩnini rĩũmba-inĩ rĩaku mwene.",
     "leadSafety": "Kwaga lead gũtitũmaga glaze yo nyene ĩkorwo ĩtarĩ na ũgwati harĩ irio; ũndũ ũcio ũhocerete fomula yothe na gũcina.",
     "leadReplaced": "Lead nĩyacokererio.",
     "shelfSaved": "Yaigirwo hamwe na akaunti yaku.",
@@ -200,7 +200,7 @@
     "which": "{noun, select, additives {Indo irĩkũ cia kuongerera} other {Indo irĩkũ}}",
     "mine": "{noun, select, additives {Indo ciakwa cia kuongerera ({count})} other {Indo ciakwa ({count})}}",
     "standard": "Cia gĩthimi ({count})",
-    "filterLabel": "{tab, select, mine {{noun, select, additives {Thũũra indo ciakwa cia kuongerera} other {Thũũra indo ciakwa}}} other {{noun, select, additives {Thũũra indo cia kuongerera cia gĩthimi} other {Thũũra indo cia gĩthimi}}}}",
+    "filterLabel": "{tab, select, mine {{noun, select, additives {Thuura indo ciakwa cia kuongerera} other {Thuura indo ciakwa}}} other {{noun, select, additives {Thuura indo cia kuongerera cia gĩthimi} other {Thuura indo cia gĩthimi}}}}",
     "soldIn": "{noun, select, additives {Indo cia kuongerera cia gĩthimi ciendagio thĩinĩ wa} other {Indo cia gĩthimi ciendagio thĩinĩ wa}}",
     "addMark": "+ Ongerera",
     "inRecipe": "Recipe-inĩ",
@@ -228,7 +228,7 @@
     },
     "materials": {
       "heading": "Ongerera indo",
-      "text": "Rungu rwa <b>Ongerera indo</b>, thũũra <b>Indo ciakwa</b> (iria waandĩkire <materials>karatacĩ-inĩ ka Indo</materials>, ta ũthuthuria waku mwene wa feldspar) kana <b>Cia gĩthimi</b> (mũtaratara ũrĩa wĩ thĩinĩ). Andĩka gĩcunjĩ kĩa rĩĩtwa gĩthũũri-inĩ nĩguo ũnyihie mũtaratara mũraihu, ũcoke ũhinyĩrĩrie kĩndũ nĩguo ũkĩongerere. Mũrũũri ũthiaga gĩthimi-inĩ kĩakĩo."
+      "text": "Rungu rwa <b>Ongerera indo</b>, thuura <b>Indo ciakwa</b> (iria waandĩkire <materials>karatacĩ-inĩ ka Indo</materials>, ta ũthuthuria waku mwene wa feldspar) kana <b>Cia gĩthimi</b> (mũtaratara ũrĩa wĩ thĩinĩ). Andĩka gĩcunjĩ kĩa rĩĩtwa gĩcungi-inĩ nĩguo ũnyihie mũtaratara mũraihu, ũcoke ũhinyĩrĩrie kĩndũ nĩguo ũkĩongerere. Mũrũũri ũthiaga gĩthimi-inĩ kĩakĩo."
     },
     "amounts": {
       "heading": "Andĩka ithimi",
@@ -245,11 +245,11 @@
     },
     "additives": {
       "heading": "Ongerera indo cia rangi na cia kuongerera",
-      "text": "Ici ithiaga igũrũ rĩa mũthingi. Ciigagwo hamwe na recipe no ti gĩcunjĩ kĩa fomula ya ũmwe. Thũũra kĩrĩa o gĩthimi kĩrĩ thĩinĩ:",
+      "text": "Ici ithiaga igũrũ rĩa mũthingi. Ciigagwo hamwe na recipe no ti gĩcunjĩ kĩa fomula ya ũmwe. Thuura kĩrĩa o gĩthimi kĩrĩ thĩinĩ:",
       "percent": "<b>% ya mũthingi</b>: peresendi ya mũthingi wothe, ta ũrĩa recipe nyingĩ iciheanaga: 2 yugaga 2% red iron oxide.",
       "parts": "<b>icunjĩ</b>: gĩthimi o kĩu kĩa indo cia mũthingi, ta gĩcunjĩ 1 igũrũ rĩa mũthingi wa 3 flint na 2 dolomite.",
       "grams": "<b>gramu</b>: ũritũ, gĩthimi-inĩ o kĩu hamwe na indo cia mũthingi.",
-      "count": "Ibatarĩkia imwe itaraga indo cia rangi fomula-inĩ ya ũmwe na ingĩ ititaraga. Ĩkĩra rũũri harĩ <b>Tara indo cia rangi na cia kuongerera thĩinĩ wayo</b>, rungu rwa kĩongo kĩa Fomula ya ũmwe, nĩguo ũcitare kũringana na ũritũ wacio gĩthimi-inĩ: oxide ciacio cia rangi, ta CoO, CuO na MnO, igĩcoka ikanyitana na flux. Gĩtige gĩtherũ nĩguo ũringithanie na kĩbatarĩkia kĩrĩa gĩtitaraga. Ũthũũri ũcio ũigagwo hamwe na recipe."
+      "count": "Ibatarĩkia imwe itaraga indo cia rangi fomula-inĩ ya ũmwe na ingĩ ititaraga. Ĩkĩra rũũri harĩ <b>Tara indo cia rangi na cia kuongerera thĩinĩ wayo</b>, rungu rwa kĩongo kĩa Fomula ya ũmwe, nĩguo ũcitare kũringana na ũritũ wacio gĩthimi-inĩ: oxide ciacio cia rangi, ta CoO, CuO na MnO, igĩcoka ikanyitana na flux. Gĩtige gĩtherũ nĩguo ũringithanie na kĩbatarĩkia kĩrĩa gĩtitaraga. Ũthuuri ũcio ũigagwo hamwe na recipe."
     },
     "scale": {
       "heading": "Garũra gĩthimi rĩrĩa wabatarania",
@@ -276,13 +276,13 @@
     "numbers": {
       "heading": "Thoma ũthuthuria na mĩhaka",
       "analysis": "<b>Ũthuthuria na mĩhaka</b>, rungu rwa recipe, yonanagia mole cia o oxide, mole % na ũritũ % thutha wa gũcina, kũraũka kwa ũritũ mwaki-inĩ na kũgambũka kwa ũrugarĩ gũtarĩtwo, gĩthimi gĩa kũringithania glaze.",
-      "limits": "<b>Mĩhaka</b> ĩigaga fomula ya ũmwe kũringana na gĩkundi kĩa mĩhaka: mĩhaka ya glaze irũgamĩte ya Hesselberth & Roy tiga wathũũra ya Glazecalc yo nyene (ũthũũri ũcio ũigagwo hamwe na mĩbango yaku). Ĩroraga gĩcunjĩ gĩa gũcina kĩrĩa <b>Gũcina</b> kwa recipe kũheanaga: cone yayo, kana mũhaka wayo. Mũhaka ũrĩa ũhĩtũkaga icunjĩ, ta cone 6 nginya 10, wonanagia ithimi cia icunjĩ cierĩ mwena kwa mwena. Nĩguo ũrore gĩcunjĩ kĩmwe tu, gĩthũũre ithandũkũ-inĩ rĩa <b>Gũcina</b> rĩa mĩhaka yo nyene, rĩrĩa rĩcokereria gũcina kwa recipe na rĩkaigwo hamwe na recipe. Namba cia Hesselberth & Roy nĩ cia cone 6 na cone 10, kwoguo gũcina-inĩ kwa ũrugarĩ mũnini yugaga itirũmĩrĩrwo. Nĩ mĩtaratara ya ũtongoria, ti kũhĩtũka kana kũgwa. Igũrũ, mũhari ũmwe ũringithanagia boron, silica na alumina ya glaze na gũcina kwayo, na watho wa boron wa Katz na namba cia Hesselberth & Roy o gĩkundi kĩa mĩhaka wathũũra: ũheanaga mandĩko o rĩrĩa maitĩkĩra atĩ glaze ĩhaanaga ta ya gũcina kũngĩ, ũkoiga rĩrĩa ũtangĩhota gũtuĩra (lead, lithium, raku na iria ihaana uguo), na nĩ ũtongoria, ti gĩthimi.",
+      "limits": "<b>Mĩhaka</b> ĩigaga fomula ya ũmwe kũringana na gĩkundi kĩa mĩhaka: mĩhaka ya glaze irũgamĩte ya Hesselberth & Roy tiga wathuura ya Glazecalc yo nyene (ũthuuri ũcio ũigagwo hamwe na mĩbango yaku). Ĩroraga gĩcunjĩ gĩa gũcina kĩrĩa <b>Gũcina</b> kwa recipe kũheanaga: cone yayo, kana mũhaka wayo. Mũhaka ũrĩa ũhĩtũkaga icunjĩ, ta cone 6 nginya 10, wonanagia ithimi cia icunjĩ cierĩ mwena kwa mwena. Nĩguo ũrore gĩcunjĩ kĩmwe tu, gĩthuure ithandũkũ-inĩ rĩa <b>Gũcina</b> rĩa mĩhaka yo nyene, rĩrĩa rĩcokereria gũcina kwa recipe na rĩkaigwo hamwe na recipe. Namba cia Hesselberth & Roy nĩ cia cone 6 na cone 10, kwoguo gũcina-inĩ kwa ũrugarĩ mũnini yugaga itirũmĩrĩrwo. Nĩ mĩtaratara ya ũtongoria, ti kũhĩtũka kana kũgwa. Igũrũ, mũhari ũmwe ũringithanagia boron, silica na alumina ya glaze na gũcina kwayo, na watho wa boron wa Katz na namba cia Hesselberth & Roy o gĩkundi kĩa mĩhaka wathuura: ũheanaga mandĩko o rĩrĩa maitĩkĩra atĩ glaze ĩhaanaga ta ya gũcina kũngĩ, ũkoiga rĩrĩa ũtangĩhota gũtuĩra (lead, lithium, raku na iria ihaana uguo), na nĩ ũtongoria, ti gĩthimi.",
       "stull": "<b>Karatacĩ ka Stull</b> gacoraga silica ya glaze kũringana na alumina yayo, hamwe na icigo cia Stull cia matte, semi-matte na cia gũkũmũka na mĩhaka ya gĩkundi kĩa mĩhaka. Nĩ ũtongoria kũrĩ igũrũ rĩa glaze, ti ũrathi.",
       "slurry": "<b>Specific gravity na maaĩ</b> ĩhũthagĩra fomula ya Brongniart: thima ũritũ wa ũingĩ mũthime wa glaze, ũcoke wone glaze njũmũ thĩinĩ wa ndoo, maaĩ marĩa mamĩkinyagia harĩ SG ĩrĩa ũrenda, kana maaĩ ma gĩthimi kĩerũ. Ũritũ ũrũmagĩrĩra mũbango waku wa specific gravity, Baumé kana ũritũ wa pint."
     },
     "print": {
       "heading": "Mĩcabe nĩ ũndũ wa karakana ya glaze",
-      "text": "<b>Caba</b>, hakuhĩ na Iga kana recipe-inĩ ĩigĩtwo, ĩmĩbangaga nĩ ũndũ wa karatacĩ. Caba recipe yothe hamwe na fomula yayo ya ũmwe na ũthuthuria, kana o mũtaratara wa gĩthimi tu: kĩrĩa wagĩrĩire gũthima harĩ gĩthimi kĩa ũnene o wothe, ũtari wa gũthiĩ na mbere wa gũthima ndoo-inĩ ĩmwe, na tũthandũkũ twa gwĩkĩra rũũri. Ũritũ ũrĩ thĩinĩ wa gramu, nginya gĩcunjĩ gĩa ikũmi kana biũ, kana thĩinĩ wa paundi na aunzi: thũũra rungu rwa Mĩbango karatacĩ-inĩ ka akaunti yaku."
+      "text": "<b>Caba</b>, hakuhĩ na Iga kana recipe-inĩ ĩigĩtwo, ĩmĩbangaga nĩ ũndũ wa karatacĩ. Caba recipe yothe hamwe na fomula yayo ya ũmwe na ũthuthuria, kana o mũtaratara wa gĩthimi tu: kĩrĩa wagĩrĩire gũthima harĩ gĩthimi kĩa ũnene o wothe, ũtari wa gũthiĩ na mbere wa gũthima ndoo-inĩ ĩmwe, na tũthandũkũ twa gwĩkĩra rũũri. Ũritũ ũrĩ thĩinĩ wa gramu, nginya gĩcunjĩ gĩa ikũmi kana biũ, kana thĩinĩ wa paundi na aunzi: thuura rungu rwa Mĩbango karatacĩ-inĩ ka akaunti yaku."
     },
     "tips": "<b>Mĩtugo mĩega:</b> kĩndũ kĩrĩa gĩtarĩ mũtaratara-inĩ wa gĩthimi no kĩongererwo <materials>karatacĩ-inĩ ka Indo</materials> kuuma fomula-inĩ yakĩo ya kemikali kana ũthuthuria-inĩ wa mwendia. Na ũgerie mbere ya kwĩhoka: namba cionanagia mĩikarĩre, ti kĩrĩa kiln yaku ĩgeeka."
   },
@@ -378,7 +378,7 @@
     "heading": "Ringithania recipe igĩrĩ",
     "first": "Recipe ya mbere",
     "second": "Recipe ya kerĩ",
-    "choose": "Thũũra recipe",
+    "choose": "Thuura recipe",
     "counting": "Indo cia rangi na cia kuongerera fomula-inĩ cia ũmwe",
     "countEach": "Ta ũrĩa o recipe yugaga",
     "countBoth": "Citare cierĩ-inĩ",
@@ -388,7 +388,7 @@
     "back": "Coka recipe-inĩ",
     "title": "{left} na {right}",
     "pageTitle": "Ringithania {left} na {right} - Glazecalc",
-    "toChoose": "recipe ya gũthũũra",
+    "toChoose": "recipe ya gũthuura",
     "tableLabel": "Fomula cia ũmwe iringithanĩtio",
     "caption": "{counting, select, both {Fomula cia ũmwe, igĩtara indo cia rangi} neither {Fomula cia ũmwe, itarĩ na indo cia rangi} other {Fomula cia ũmwe}}",
     "oxide": "Oxide",
@@ -416,11 +416,11 @@
       "boronFrit": "frit ya calcium borate nĩ ya kuongerera boron hanini, ti mũthingi",
       "zinc": "hinya wa kũnũha wa zinc oxide mbithi ũguaga narua igũrũ rĩa hakuhĩ 5%, na no ĩcokanĩrĩre"
     },
-    "baseDoingLittle": "Kũringania kũhũthagĩra o {percent}% ya {base}: gũcina-inĩ gũkũ indo iria ingĩ nĩcio ciĩkaga wĩra mũingĩ wa kũnũha, kwoguo ũthũũri wa frit ya mũthingi ndũrĩ na bata mũnene haha.",
+    "baseDoingLittle": "Kũringania kũhũthagĩra o {percent}% ya {base}: gũcina-inĩ gũkũ indo iria ingĩ nĩcio ciĩkaga wĩra mũingĩ wa kũnũha, kwoguo ũthuuri wa frit ya mũthingi ndũrĩ na bata mũnene haha.",
     "antimony": "Antimony ĩheanaga rangi wa ngoikoni wa Naples o hamwe na lead tu: hatarĩ yo ngoikoni ĩyo ndĩkũũmbĩka. Hũthĩra stain ya ngoikoni ya ndũka ĩrĩa ĩbangiirwo cone yaku.",
     "chrome": "Ndune, orenji kana ngoikoni kuuma chrome ciumaga kũrĩ lead; hatarĩ yo chrome ĩgarũrũkaga ngĩrĩni. Hũthĩra stain ĩbangiirwo cone yaku harĩ marangi macio.",
     "copper": "Copper ĩgarũrũkaga mburũ makĩria, kũrĩ turquoise, hatarĩ lead.",
-    "manganese": "Manganese ĩgarũrũkaga rangi wa ndamarũ kana violet handũ ha rangi wa kanyũa.",
+    "manganese": "Manganese ĩgarũrũkaga rangi wa ndamarũ kana violet handũ ha rangi wa kahũa.",
     "iron": "Glaze ya ũũkĩ ya iron ndĩrĩ na ũrugarĩ mũingĩ hatarĩ lead, na no ĩgarũrũke rangi wa olive."
   },
   "checks": {
@@ -455,10 +455,10 @@
     "magnesiaProbably": "No kũhoteke ĩtũme glaze ĩrũme makĩria, ĩtuĩke matte makĩria na ĩtahĩtũkagia ũtheri, na no ĩtũme ĩcokanĩrĩre.",
     "magnesiaTends": "Ĩkoragwo na mũtugo wa gũtũma glaze ĩrũme makĩria, ĩtuĩke matte makĩria na ĩtahĩtũkagia ũtheri, na no ĩtũme ĩcokanĩrĩre.",
     "magnesiaNote": "Nĩĩhooreragia rangi wa pinki wa chrome-tin, o na gũtuĩka nĩĩteithagia kũrũa na mĩatũka mĩnini.",
-    "zincChrome": "Zinc ĩgarũraga rangi wa ngĩrĩni wa chrome gũtuĩka wa kanyũa na ĩgathũkia rangi wa pinki wa chrome-tin; Mason yugaga hatirĩ zinc hamwe na stain ici. Tiga zinc nja, kana ũhũthĩre stain ĩthondeketwo harĩ glaze cia zinc.",
-    "zincIron": "Zinc no ĩthũkie marangi ma iron. Nĩ ũndũ wa marangi matheru ma amber na ma kanyũa wa ũũkĩ, geria mũũmbĩre ũtarĩ na zinc.",
+    "zincChrome": "Zinc ĩgarũraga rangi wa ngĩrĩni wa chrome gũtuĩka wa kahũa na ĩgathũkia rangi wa pinki wa chrome-tin; Mason yugaga hatirĩ zinc hamwe na stain ici. Tiga zinc nja, kana ũhũthĩre stain ĩthondeketwo harĩ glaze cia zinc.",
+    "zincIron": "Zinc no ĩthũkie marangi ma iron. Nĩ ũndũ wa marangi matheru ma amber na ma kahũa wa ũũkĩ, geria mũũmbĩre ũtarĩ na zinc.",
     "zincCopper": "Zinc nĩĩgarũraga rangi wa copper, kaingĩ ũgatuĩka mburũ makĩria kana mũkũmũku handũ ha ngĩrĩni. Geria mbere ya kũmĩĩhoka.",
-    "zincLowFire": "Rungu rwa hakuhĩ cone 03, zinc ({zinc}) ĩnũhaga hanini mũno. No ĩcokanĩrĩre kana ĩgĩe marima manini na ĩheane igũrũ rĩa matte kana rĩa tũkristali; calcined zinc ĩcokanagĩrĩra hanini makĩria.",
+    "zincLowFire": "Rungu rwa hakuhĩ cone 03, zinc ({zinc}) ĩnũhaga hanini mũno. No ĩcokanĩrĩre kana ĩgĩe marima manini na ĩheane igũrũ rĩa matte kana rĩa tũkristali; calcined zinc ĩcokanagĩrĩra na gĩkĩro kĩnini makĩria.",
     "barium": "Ĩno ĩrĩ na barium oxide (BaO) {barium} fomula-inĩ ya ũmwe. Barium nĩ thumu, na no ĩrute cuma kuuma nyũngũ-inĩ ĩcinĩtwo ĩkaingĩra irio-inĩ na indo-inĩ cia kũnyua, makĩria kuuma glaze ya matte kana ĩtahĩĩte wega.",
     "bariumLikely": "Digitalfire yugaga atĩ “glaze o yothe ĩrĩ na 0.4 BaO nĩĩkĩrĩtie mũhaka mũno harĩ ũhotekeki wa kũruta cuma”: mĩhũthĩre o harĩa ĩtakanahutie irio kana indo cia kũnyua, tiga gĩthimi kĩa laboratory kĩa kũruta cuma kĩa kĩndũ kĩhĩĩte kĩonanĩtie atĩ ndĩkaga ũguo.",
     "bariumTends": "O gĩthimi kĩa laboratory kĩa kũruta cuma kĩa kĩndũ kĩhĩĩte tu kĩngĩuga kana nĩĩkaga ũguo: gĩkwo mbere ya kũmĩhũthĩra harĩa ĩhutagia irio kana indo cia kũnyua.",
@@ -472,19 +472,19 @@
     "clayNoneWas": "Ĩno ndĩrĩ na rĩũmba rĩbithi; recipe ya tene yarĩ na {was}%.",
     "clayNone": "Ĩno ndĩrĩ na rĩũmba rĩbithi.",
     "clayLowFix": "Hatarĩ rĩũmba glaze ĩikũrũkaga ĩkarũma thĩ wa ndoo na ĩkagũa ta rũkũngũ kuuma nyũngũ-inĩ mbere ya gũcina. Ongerera 1-2% bentonite nĩguo ũmĩige ĩrũgamĩte maaĩ-inĩ, kana wĩge rĩũmba rũmwe na wĩtĩkĩre kũringana gũtigithũkanĩte hanini.",
-    "clayHigh": "Makĩria ma 20% rĩũmba rĩbithi ({clay}%) rĩnyiihaga mũno o ũrĩa glaze ĩrũmaga.",
+    "clayHigh": "Makĩria ma 20% rĩũmba rĩbithi ({clay}%) rĩnyiihaga mũno o ũrĩa glaze ĩũmaga.",
     "clayHighProbably": "No kũhoteke rĩtatũke nyũngũ-inĩ na rĩcokanĩrĩre gũtuĩka handũ hatarĩ glaze thĩinĩ wa kiln.",
     "clayHighTends": "Rĩkoragwo na mũtugo wa gũtatũka nyũngũ-inĩ na gũcokanĩrĩra gũtuĩka handũ hatarĩ glaze thĩinĩ wa kiln.",
     "clayHighFix": "Cokereria gĩcunjĩ kĩayo na calcined kaolin (hakuhĩ 12% nini makĩria kũringana na ũritũ), ũkĩigaga hakuhĩ 15-20% mbithi nĩguo glaze ĩikare ĩrũgamĩte maaĩ-inĩ.",
     "soluble": "{name} nĩĩtwekanagia maaĩ-inĩ, ũndũ ũrĩa ũmĩtuaga kĩndũ kĩũru kĩa glaze: ĩtonyaga nyũngũ-inĩ na ĩkagarũrũka o ũrĩa glaze ĩrũgamĩte. Frit ikuuaga oxide o icio hatarĩ gũtwekanio.",
-    "boronFrit": "Frit ya calcium borate kaingĩ nĩ ya kuongerera boron hanini tu, ti mũthingi (mwendia ũmwe oigaga 10% makĩria). Ta frit ĩrĩa nene, ĩtĩgĩrĩra glaze ĩthereraga ĩrĩa ĩngĩtuĩka ya iria kana mburũ-njerũ na ĩkũrie tũkristali ndoo-inĩ. Hũthĩra frit ya mũthingi ya borosilicate na ũige ĩno ĩrĩ nini.",
-    "lowExpansionFrit": "Frit cia kũgambũka kũnini nĩ cia kũhonia mĩatũka mĩnini, ihũthagĩrwo hakuhĩ 5-10%. Ta frit ĩrĩa nene glaze no ĩkĩre kwaga kũnũha biũ harĩ cone 06-02 na no ĩhoneke ĩtarĩ na rũheni; harĩa ĩnũhaga, no ĩtemũke mĩthia-inĩ, ĩgĩikagia tũcunjĩ tũũgĩ kuuma mĩromo-inĩ.",
+    "boronFrit": "Frit ya calcium borate kaingĩ nĩ ya kuongerera boron hanini tu, ti mũthingi (mwendia ũmwe oigaga gũtakĩrĩtie 10%). Ta frit ĩrĩa nene, ĩrĩgĩrĩra glaze ĩthereraga ĩrĩa ĩngĩtuĩka ya iria kana mburũ-njerũ na ĩkũrie tũkristali ndoo-inĩ. Hũthĩra frit ya mũthingi ya borosilicate na ũige ĩno ĩrĩ nini.",
+    "lowExpansionFrit": "Frit cia kũgambũka kũnini nĩ cia kũhonia mĩatũka mĩnini, ihũthagĩrwo hakuhĩ 5-10%. Ta frit ĩrĩa nene glaze no ĩkĩre kwaga kũnũha biũ harĩ cone 06-02 na no ĩoneke ĩtarĩ na rũheni; harĩa ĩnũhaga, no ĩtemũke mĩthia-inĩ, ĩgĩikagia tũcunjĩ tũũgĩ kuuma mĩromo-inĩ.",
     "alkaliFrit": "Frit ĩrĩ na alkali nyingĩ ta flux ĩrĩa nene ĩheanaga rangi mũkũmũku no glaze hũthũ, ĩtweku ĩrĩa ĩgĩaga mĩatũka mĩnini rĩũmba-inĩ o rũrĩkũ hakuhĩ: njega harĩ crackle na raku, ti harĩ handũ ha irio.",
     "expansionRises": "Kũgambũka kwayo gũtarĩtwo kwambataga kuuma {was} nginya {now}.",
     "expansionRisesProbably": "Angĩkorwo glaze ya tene yaringaine o hanini na rĩũmba rĩaku, ĩno no kũhoteke ĩgĩe mĩatũka mĩnini, rĩmwe ciumia thutha.",
     "expansionRisesMay": "Angĩkorwo glaze ya tene yaringaine o hanini na rĩũmba rĩaku, ĩno no ĩgĩe mĩatũka mĩnini, rĩmwe ciumia thutha.",
     "expansionRisesFix": "Mĩatũka mĩnini nĩĩhogoraga nyũngũ na ndĩtaarĩtwo handũ-inĩ ha irio. Gũcokereria soda na potash imwe na flux cia kũgambũka kũnini (boron, lithium, magnesium kana calcium) kũnyihagia kũgambũka kwa ũrugarĩ; kuongerera silica rĩmwe nĩkũheanagwo ũtaaro, no ihumo itiguanaga.",
-    "expansionFalls": "Kũgambũka kwayo gũtarĩtwo gũkuaga kuuma {was} nginya {now}. Kũnyiiha hanini kaingĩ kũrũaga na mĩatũka mĩnini wega makĩria.",
+    "expansionFalls": "Kũgambũka kwayo gũtarĩtwo kũguaga kuuma {was} nginya {now}. Kũnyiiha hanini kaingĩ kũrũaga na mĩatũka mĩnini wega makĩria.",
     "expansionFallsProbably": "Kũnyiiha mũno makĩria no kũhoteke gũtemũke mĩthia-inĩ, hamwe na tũcunjĩ tũũgĩ kuuma mĩromo-inĩ na mĩthia-inĩ.",
     "expansionFallsCan": "Kũnyiiha mũno makĩria no gũtemũke mĩthia-inĩ, hamwe na tũcunjĩ tũũgĩ kuuma mĩromo-inĩ na mĩthia-inĩ.",
     "expansionFallsTest": "Mĩgerie rĩũmba-inĩ rĩaku mwene.",
@@ -544,7 +544,7 @@
     "changed": "{name} {from} → {to}",
     "added": "{name} {amount}, njerũ",
     "why": {
-      "rawClay": "rĩũmba rĩbithi rĩnyiihaga o ũrĩa glaze ĩrũmaga, na rĩingĩ rĩaguo no rĩtatũke nyũngũ-inĩ na rĩcokanĩrĩre thĩinĩ wa kiln; calcined kaolin no ĩhingie kĩrĩa gĩtigara"
+      "rawClay": "rĩũmba rĩbithi rĩnyiihaga o ũrĩa glaze ĩũmaga, na rĩingĩ rĩaguo no rĩtatũke nyũngũ-inĩ na rĩcokanĩrĩre thĩinĩ wa kiln; calcined kaolin no ĩhingie kĩrĩa gĩtigara"
     }
   },
   "shelf": {
@@ -586,10 +586,10 @@
     "nearHeading": "Ũrĩa ĩkuhĩrĩirie",
     "close": "Kũhĩrĩirie: o oxide ĩrĩ thĩinĩ wa kĩrĩa gĩcarĩria kĩringaga, 0.02 fomula-inĩ ya ũmwe kana 5% ya gĩthimi kĩnene ta silica.",
     "fair": "Kahĩrĩirie hanini: hakuhĩ na mũoroto, no oxide imwe itirĩ ho: {list}.",
-    "poor": "Kũrahu: oxide imwe irĩ kũraya na mũoroto, kwoguo ĩtĩgĩrĩra glaze ngũrani: {list}.",
+    "poor": "Kũrahu: oxide imwe irĩ kũraya na mũoroto, kwoguo ĩrĩgĩrĩra glaze ngũrani: {list}.",
     "cannotBeNearer": "Indo ici itingĩkuhĩrĩria mũno makĩria.",
     "couldBeNearer": "Indo ici no ikuhĩrĩrie makĩria: rora kĩrĩa kĩngĩteithia, haha rungu.",
-    "unreachable": "Gũtirĩ kĩndũ wathũũrire kĩrĩ na {list}. Ongerera kĩndũ kĩrĩ nayo nĩguo ũmĩrehe thĩinĩ.",
+    "unreachable": "Gũtirĩ kĩndũ wathuurire kĩrĩ na {list}. Ongerera kĩndũ kĩrĩ nayo nĩguo ũmĩrehe thĩinĩ.",
     "nearCaption": "Fomula ya ũmwe ya mũoroto na ya recipe, oxide kwa oxide",
     "oxideColumn": "Oxide",
     "targetColumn": "Mũoroto",
@@ -634,7 +634,7 @@
     "loi": "Kũraũka kwa ũritũ mwaki-inĩ",
     "expansion": "Kũgambũka kwa ũrugarĩ, gũtarĩtwo",
     "expansionValue": "{value} ×10⁻⁶ o °C",
-    "expansionNote": "Kũgambũka nĩ gĩthimi gĩa kũringithania glaze, ti gĩthimi kĩa ma: ũritũ peresendi wa o oxide ĩcinĩtwo kũbĩtwo nĩ gĩthimi kĩayo, hamwe na ithimi cia Digitalfire (iria Glazy ĩhũthagĩra o nayo, thutha wa West na Gerrow). Mwena ũrĩa ĩthiaga kuuma glaze ĩmwe nginya ĩngĩ nĩ wa ma makĩria gũkĩra na mũigana ũrĩkũ.",
+    "expansionNote": "Kũgambũka nĩ gĩthimi gĩa kũringithania glaze, ti gĩthimi kĩa ma: ũritũ peresendi wa o oxide ĩcinĩtwo ũingĩhĩtio nĩ gĩthimi kĩayo, hamwe na ithimi cia Digitalfire (iria Glazy ĩhũthagĩra o nayo, thutha wa West na Gerrow). Mwena ũrĩa ĩthiaga kuuma glaze ĩmwe nginya ĩngĩ nĩ wa ma makĩria gũkĩra na mũigana ũrĩkũ.",
     "checksHeading": "Maũndũ ma kwĩmenyerera"
   },
   "limits": {
@@ -649,14 +649,14 @@
       "glazecalc": "Namba iria app ĩkanagia nacio rĩrĩa ĩcokereria indo: boron, alumina, soda na potash, na magnesia gũcina-inĩ kwa ũrugarĩ mũnini."
     },
     "firing": "Mĩhaka harĩ",
-    "firingUnknown": "Hatithũũrĩtwo",
+    "firingUnknown": "Hatithuurĩtwo",
     "bands": {
       "low": "Ũrugarĩ mũnini, cone 06–02",
       "mid": "Ũrugarĩ wa gatagatĩ, cone 4–6",
       "high": "Ũrugarĩ mũnene, cone 9–11",
       "top": "Ũrugarĩ mũnene mũno, cone 12 gũthiĩ igũrũ"
     },
-    "shownFor": "Hatarĩ gũcina gũthũũrĩtwo, namba iria cionanĩtio nĩ cia: {band}. Gũcina kũigagwo hamwe na recipe.",
+    "shownFor": "Hatarĩ gũcina gũthuurĩtwo, namba iria cionanĩtio nĩ cia: {band}. Gũcina kũigagwo hamwe na recipe.",
     "cone": "Ici nĩ namba cia gĩkundi gĩkĩ harĩ cone {cone}.",
     "caption": "Fomula ya ũmwe kũringana na {name}, thĩinĩ wa mole",
     "oxide": "Oxide",
@@ -677,20 +677,20 @@
     "topNote": "Mĩhaka ya glaze ĩrĩa yandĩkĩtwo twoonire ĩrũgamaga harĩ cone 10, na Glazecalc ndĩmĩthomaga makĩria ma cone 11, kwoguo gũcina kuuma cone 12 gũthiĩ igũrũ gũtiroragwo na mĩhaka. Tũgeria twaku twa rĩũmba nĩtuo tũtuaga.",
     "guidance": "Ici nĩ njĩra cia ũtongoria, ti kũhĩtũka kana kũgwa: glaze ĩrĩ nja yacio no ĩkorwo ĩrĩ njega, na ĩmwe ĩrĩ thĩinĩ wacio no ĩgĩe mĩatũka mĩnini, ĩrute cuma kana ĩgwe. Mĩgerie.",
     "source": "Kĩhumo:",
-    "saveFailed": "Ũthũũri waku wa gĩkundi kĩa mĩhaka ndwaigĩkire akaunti-inĩ yaku, kwoguo gĩkundi kĩa mĩhaka kĩa mbere nokĩo kĩrũmĩrĩrwo.",
+    "saveFailed": "Ũthuuri waku wa gĩkundi kĩa mĩhaka ndwaigĩkire akaunti-inĩ yaku, kwoguo gĩkundi kĩa mĩhaka kĩa mbere nokĩo kĩrũmĩrĩrwo.",
     "ownLimits": "Maũtaaro maya mahũthagĩra mĩhaka ya Glazecalc yo nyene, ti {name}.",
     "firingFromBlock": "Kuuma gũcina-inĩ kwa recipe ({bands})",
     "firingFromBlockText": "Kuuma gũcina-inĩ kwa recipe: {bands}",
-    "chooseAnother": "Thũũra ĩngĩ",
+    "chooseAnother": "Thuura ĩngĩ",
     "bothBands": "Gũcina kwa recipe gũkinyaga {bands}, kwoguo o ĩmwe ĩroragwo, mwena kwa mwena: glaze kaingĩ ndĩkaga o ũmwe mĩthia-inĩ yerĩ.",
-    "fromFiring": "Namba nĩ cia gũcina kwa recipe: {band}. Thũũra gũcina igũrũ nĩguo ũrore kũngĩ."
+    "fromFiring": "Namba nĩ cia gũcina kwa recipe: {band}. Thuura gũcina igũrũ nĩguo ũrore kũngĩ."
   },
   "coneFit": {
     "cooler": "Chemistry ya glaze ĩno ĩhaanaga makĩria ta glaze ya {looksLike, select, low {ũrugarĩ mũnini} other {ũrugarĩ wa gatagatĩ}} gũkĩra ĩmwe ya {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}}.",
     "coolerSoft": "Chemistry ya glaze ĩno yerekagĩra gũcina kũrĩ na ũrugarĩ mũnini makĩria gũkĩra {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}}, hakuhĩ na cone 6, o na gũtuĩka chemistry yo nyene ĩtigithũkanagia glaze cia cone 6 na cone 10 o na njĩra nguhĩ tu.",
     "hotter": "Chemistry ya glaze ĩno ĩhaanaga makĩria ta glaze ya {looksLike, select, high {ũrugarĩ mũnene} other {ũrugarĩ wa gatagatĩ}} gũkĩra ĩmwe ya {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}}.",
     "hotterSoft": "Chemistry ya glaze ĩno yerekagĩra gũcina kũrĩ na ũrugarĩ mũnene makĩria gũkĩra {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}}, hakuhĩ na cone 10, o na gũtuĩka chemistry yo nyene ĩtigithũkanagia glaze cia cone 6 na cone 10 o na njĩra nguhĩ tu.",
-    "closer": "Kuuma mũhaka-inĩ ũrĩa yandĩkĩirwo, chemistry ya glaze ĩno ĩhonekaga ĩkuhĩrĩirie mũthia wa {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}}.",
+    "closer": "Kuuma mũhaka-inĩ ũrĩa yandĩkĩirwo, chemistry ya glaze ĩno ĩonekaga ĩkuhĩrĩirie mũthia wa {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}}.",
     "coolerSilica": "Ĩrĩ na boron nyingĩ ({boron}) gũkĩra ũrĩa glaze harĩ {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} kaingĩ ibataraga, na silica nini ({silica}) gũkĩra ũrĩa kaingĩ ikoragwo nayo.",
     "coolerAlumina": "Ĩrĩ na boron nyingĩ ({boron}) gũkĩra ũrĩa glaze harĩ {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} kaingĩ ibataraga, na alumina nini ({alumina}).",
     "coolerBoth": "Ĩrĩ na boron nyingĩ ({boron}) gũkĩra ũrĩa glaze harĩ {scale, select, band {{band, select, low {ũrugarĩ mũnini} mid {ũrugarĩ wa gatagatĩ} other {ũrugarĩ mũnene}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} kaingĩ ibataraga, na silica nini ({silica}) na alumina ({alumina}) gũkĩra ũrĩa kaingĩ ikoragwo nacio.",
@@ -801,12 +801,12 @@
     "gettingLibrary": "Nĩĩragĩa indo…",
     "previewHeading": "Rora kĩrĩa kĩathomirwo",
     "tooLong": "{reason, select, lines {Ũcio nĩ makĩria ma mĩhari {lines, number}.} other {Ũcio nĩ ndemwa {chars, number} kana makĩria.}} Gũtirĩ kĩndũ gĩathomirwo. Bandĩka recipe nini rita rĩmwe.",
-    "ambiguous": "{count, plural, one {Namba ĩmwe} other {Namba imwe}} mũbandĩko-inĩ ũyũ no ĩthomwo na njĩra igĩrĩ, ta “{example}”: {decimal, number} kana {group, number}. Thũũra ũrĩa {count, plural, one {ĩgũthomwo} other {igũthomwo}}; gũthoma rĩngĩ gũcokereria mĩhari ĩrĩa ĩrĩ haha rungu.",
+    "ambiguous": "{count, plural, one {Namba ĩmwe} other {Namba imwe}} mũbandĩko-inĩ ũyũ no ĩthomwo na njĩra igĩrĩ, ta “{example}”: {decimal, number} kana {group, number}. Thuura ũrĩa {count, plural, one {ĩgũthomwo} other {igũthomwo}}; gũthoma rĩngĩ gũcokereria mĩhari ĩrĩa ĩrĩ haha rungu.",
     "readAsDecimal": "Thoma {example} ta {value, number}",
     "readAsGroup": "Thoma {example} ta {value, number}",
-    "spaced": "{count, plural, one {Namba ĩmwe} other {Namba imwe}} mũbandĩko-inĩ ũyũ no ĩthomwo na njĩra igĩrĩ, ta “{example}”: ta {group, number}, na mwanya ũkĩgayania ngiri, kana ta {first} na {last}, ngũrani. Thũũra ũrĩa {count, plural, one {ĩgũthomwo} other {igũthomwo}}; gũthoma rĩngĩ gũcokereria mĩhari ĩrĩa ĩrĩ haha rungu.",
+    "spaced": "{count, plural, one {Namba ĩmwe} other {Namba imwe}} mũbandĩko-inĩ ũyũ no ĩthomwo na njĩra igĩrĩ, ta “{example}”: ta {group, number}, na mwanya ũkĩgayania ngiri, kana ta {first} na {last}, ngũrani. Thuura ũrĩa {count, plural, one {ĩgũthomwo} other {igũthomwo}}; gũthoma rĩngĩ gũcokereria mĩhari ĩrĩa ĩrĩ haha rungu.",
     "readSpacedApart": "Thoma {first} na {last} ngũrani",
-    "joined": "{count, plural, one {Namba ĩmwe} other {Namba imwe}} mũbandĩko-inĩ ũyũ no ĩthomwo na njĩra igĩrĩ, ta “{example}”: ta namba ĩmwe, {value, number}, kana ta mĩhari ĩĩrĩ, {first} na {last}. Thũũra ũrĩa {count, plural, one {ĩgũthomwo} other {igũthomwo}}; gũthoma rĩngĩ gũcokereria mĩhari ĩrĩa ĩrĩ haha rungu.",
+    "joined": "{count, plural, one {Namba ĩmwe} other {Namba imwe}} mũbandĩko-inĩ ũyũ no ĩthomwo na njĩra igĩrĩ, ta “{example}”: ta namba ĩmwe, {value, number}, kana ta mĩhari ĩĩrĩ, {first} na {last}. Thuura ũrĩa {count, plural, one {ĩgũthomwo} other {igũthomwo}}; gũthoma rĩngĩ gũcokereria mĩhari ĩrĩa ĩrĩ haha rungu.",
     "readAsOneNumber": "Thoma {example} ta namba ĩmwe, {value, number}",
     "readAsColumns": "Thoma {first} na {last} ta mĩhari ĩĩrĩ",
     "tooMany": "O recipe {max} cia mbere tu nĩcio cionanĩtio. Bandĩka iria itigara rĩrĩa ici ciaigwo.",
@@ -818,7 +818,7 @@
     "include": "Iga recipe ĩno",
     "pastedLine": "Mũhari {line} ta ũrĩa wabandĩkirwo:",
     "materialFor": "Kĩndũ kĩa “{name}”",
-    "chooseOption": "Thũũra kĩndũ…",
+    "chooseOption": "Thuura kĩndũ…",
     "leaveOut": "Tiga mũhari ũyũ nja",
     "closest": "Ĩkuhĩrĩirie makĩria",
     "yourMaterials": "Indo ciaku",
@@ -828,8 +828,8 @@
     "how": {
       "alias": "Rĩĩtwa rĩngĩ rĩa {name}.",
       "close": "Kũgeria gũkuhĩrĩirie makĩria: {name}. Rora atĩ nĩyo ĩrĩa ĩgwetetwo.",
-      "choose": "Indo cigana ũna irĩ hakuhĩ. Thũũra ĩmwe, kana ũtige mũhari nja.",
-      "none": "Ndĩonekire kĩgĩna-inĩ. Thũũra kĩndũ, kana ũtige mũhari nja."
+      "choose": "Indo cigana ũna irĩ hakuhĩ. Thuura ĩmwe, kana ũtige mũhari nja.",
+      "none": "Ndĩonekire kĩgĩna-inĩ. Thuura kĩndũ, kana ũtige mũhari nja."
     },
     "amountLabel": "Gĩthimi",
     "additionLabel": "Kuongerera",
@@ -840,15 +840,15 @@
     "setAside": "Itathomirwo ta indo: {lines}",
     "problems": {
       "title": "He recipe rĩĩtwa.",
-      "choose": "{count, plural, one {Thũũra kĩndũ harĩ mũhari #, kana ũũtige nja.} other {Thũũra kĩndũ harĩ mĩhari #, kana ũmĩtige nja.}}",
+      "choose": "{count, plural, one {Thuura kĩndũ harĩ mũhari #, kana ũũtige nja.} other {Thuura kĩndũ harĩ mĩhari #, kana ũmĩtige nja.}}",
       "noAmount": "Mũhari {line} ndũrĩ na gĩthimi.",
       "amount": "Mũhari {line}: {problem}",
       "noMaterials": "Iga o na haniini kĩndũ kĩmwe kĩa mũthingi kĩrĩ na gĩthimi.",
       "noUnity": "Fomula yayo ya ũmwe ndĩngĩtarwo: {problem}"
     },
-    "save": "{count, plural, =0 {Iga recipe iria ithũũrĩtwo} one {Iga recipe #} other {Iga recipe #}}",
+    "save": "{count, plural, =0 {Iga recipe iria ithuurĩtwo} one {Iga recipe #} other {Iga recipe #}}",
     "saving": "Nĩĩraiga…",
-    "noneChosen": "Thũũra o na haniini recipe ĩmwe ya kũiga.",
+    "noneChosen": "Thuura o na haniini recipe ĩmwe ya kũiga.",
     "fixFirst": "Gũtirĩ kĩndũ kĩigirwo. Rũnga kĩrĩa kĩandĩkĩtwo rungu rwa o recipe mbere.",
     "saveFailed": "Recipe ndĩahotire kũigwo.",
     "notSaved": "Gũtirĩ kĩndũ kĩigirwo: {problem}",
@@ -886,12 +886,12 @@
       "bottomRight": "thĩ ũrĩo",
       "top": "igũrũ"
     },
-    "chooseRecipe": "Thũũra recipe…",
-    "chooseEach": "Thũũra recipe harĩ o ndemwa.",
+    "chooseRecipe": "Thuura recipe…",
+    "chooseEach": "Thuura recipe harĩ o ndemwa.",
     "noAmounts": "{title} ndĩrĩ na ithimi cia gũtukanĩria.",
     "diagramHeading": "Tũgeria",
     "diagramLabel": "Tũgeria twa rĩũmba, ta ũrĩa tũbangĩtwo",
-    "chooseTile": "Kĩgeria {number}: {shares}. Gĩthũũre nĩguo wĩge.",
+    "chooseTile": "Kĩgeria {number}: {shares}. Gĩthuure nĩguo wĩge.",
     "share": "{share} {letter}",
     "listHeading": "Kĩrĩa gĩa gũthima",
     "batchLabel": "Gĩthimi gĩa kũgeria harĩ o kĩgeria ({unit})",
@@ -916,16 +916,16 @@
       "hotter": "Ĩhaanaga ya ũrugarĩ mũnene makĩria",
       "skipped": "Ndĩtuĩrĩirwo"
     },
-    "chooseAll": "Thũũra o kĩgeria",
-    "chooseNone": "Ndũgathũũre o na kĩmwe",
-    "save": "{count, plural, =0 {Iga tũgeria tũrĩa tũthũũrĩtwo} one {Iga kĩgeria #} other {Iga tũgeria #}}",
+    "chooseAll": "Thuura o kĩgeria",
+    "chooseNone": "Ndũgathuure o na kĩmwe",
+    "save": "{count, plural, =0 {Iga tũgeria tũrĩa tũthuurĩtwo} one {Iga kĩgeria #} other {Iga tũgeria #}}",
     "saving": "Nĩĩraiga…",
-    "noneChosen": "Thũũra o na haniini kĩgeria kĩmwe gĩa kũiga.",
+    "noneChosen": "Thuura o na haniini kĩgeria kĩmwe gĩa kũiga.",
     "nameMissing": "He tũgeria tũrĩa tũigĩtwo rĩĩtwa.",
     "tileTitle": "{name}, kĩgeria {number}",
     "tileNotes": "Kĩgeria kĩa mũtukanio: {shares} ({corners}).",
     "stoppedTiles": "Tũgeria tũigĩtwo: {saved}. Tũtaigĩtwo: {rest}. {problem}",
-    "alreadySaved": "Tũgeria tũrĩa tũthũũrĩtwo nĩtũigĩtwo tene.",
+    "alreadySaved": "Tũgeria tũrĩa tũthuurĩtwo nĩtũigĩtwo tene.",
     "tileSavedMark": "Nĩĩigĩtwo",
     "includeDiffers": "Recipe ici itigithũkanĩte kana fomula ya ũmwe nĩĩtaraga indo cia kuongerera. Tũgeria tũrũmagĩrĩra recipe A, {title}: {counts, select, yes {citarĩtwo} other {ititarĩtwo}}.",
     "notSavedTile": "Kĩgeria {number} gĩtiaigirwo: {problem}",
@@ -975,7 +975,7 @@
     "linkLabel": "Kĩnyitĩrĩri",
     "copy": "Kopi",
     "copied": "Kĩnyitĩrĩri nĩgĩakopio.",
-    "copyByHand": "Kĩnyitĩrĩri gĩtiakopeka nĩ ũndũ waku. Nĩgĩthũũrĩtwo: gĩkopi kuuma ithandũkũ-inĩ.",
+    "copyByHand": "Kĩnyitĩrĩri gĩtiakopeka nĩ ũndũ waku. Nĩgĩthuurĩtwo: gĩkopi kuuma ithandũkũ-inĩ.",
     "once": "Gĩkopi rĩu: Glazecalc ĩigaga o rũũri rwa kĩnyitĩrĩri tu, kwoguo ndĩngĩkĩonania rĩngĩ.",
     "sharedSince": "Ĩgayanĩtio na kĩnyitĩrĩri kuuma {date}.",
     "lost": "Kĩnyitĩrĩri kĩonanagio o rita rĩmwe tu, rĩrĩa kĩathondekwo. Thondeka kĩerũ nĩguo ũgĩe nakĩo rĩngĩ.",
@@ -1061,7 +1061,7 @@
     "helpSummary": "Ũhoro wa gũcina",
     "help": {
       "cone": "Cone ĩrĩa wacinĩire glaze ĩno. Cone ithimaga wĩra wa ũrugarĩ (mahinda na ũrugarĩ), ti ũrugarĩ tu, kwoguo cone 06 ĩrĩ na ũrugarĩ mũnini mũno gũkĩra cone 6.",
-      "range": "Angĩkorwo ĩrutaga wĩra igũrũ rĩa mũhaka, heana cone ĩrĩa nini makĩria na ĩrĩa nene makĩria, na wĩkĩre rũũri cone iria wamĩcinĩire kũna: cone ĩgeretio yonekaga mbere. Glaze no ĩhoneke, na ĩke, ngũrani o mũthia-inĩ.",
+      "range": "Angĩkorwo ĩrutaga wĩra igũrũ rĩa mũhaka, heana cone ĩrĩa nini makĩria na ĩrĩa nene makĩria, na wĩkĩre rũũri cone iria wamĩcinĩire kũna: cone ĩgeretio yonekaga mbere. Glaze no ĩoneke, na ĩke, ngũrani o mũthia-inĩ.",
       "convert": "Cone ĩigagwo o ta ũrĩa wamĩheana. Ũgarũri o wothe kũrĩ gĩthimi kĩngĩ kana kũrĩ ũrugarĩ nĩ wa gũkuhĩrĩria: cone ĩinamaga ũrugarĩ-inĩ ngũrani harĩ ihenya ngũrani rĩa kũhĩhia, na cone cia SK na Orton irĩ na namba o ĩmwe ti imwe.",
       "move": "Gũtwara glaze kũrĩ cone ĩngĩ kaingĩ kuugaga kũmĩthondeka rĩngĩ, ti o kũmĩcina na ũrugarĩ mũnene makĩria kana mũnini makĩria tu. Kũgĩithia kopi harĩ cone ĩngĩ kũigaga mĩũmbĩre yerĩ."
     },
@@ -1102,7 +1102,7 @@
     "duplicate": "Gĩithia kopi harĩ cone ĩngĩ",
     "duplicateName": "Gĩithia kopi ya {title} harĩ cone ĩngĩ",
     "duplicateTitle": "{title} (cone ĩngĩ)",
-    "duplicateNote": "Kopi ya {title}, ĩtarĩ yaigwo: thũũra cone yayo njerũ thĩinĩ wa Gũcina. Gũtwara glaze kũrĩ cone ĩngĩ kaingĩ kuugaga kũmĩthondeka rĩngĩ, ti o kũmĩcina na ũrugarĩ mũnene makĩria kana mũnini makĩria tu, kwoguo rora mĩhaka na ũmĩgerie."
+    "duplicateNote": "Kopi ya {title}, ĩtarĩ yaigwo: thuura cone yayo njerũ thĩinĩ wa Gũcina. Gũtwara glaze kũrĩ cone ĩngĩ kaingĩ kuugaga kũmĩthondeka rĩngĩ, ti o kũmĩcina na ũrugarĩ mũnene makĩria kana mũnini makĩria tu, kwoguo rora mĩhaka na ũmĩgerie."
   },
   "firings": {
     "heading": "Rekodi cia gũcina",
@@ -1125,7 +1125,7 @@
   "coneCards": {
     "heading": "Maumĩrĩra kũringana na cone",
     "unplaced": "Ndĩigĩtwo cone-inĩ",
-    "unplacedNote": "Rekodi ici cia gũcina itirĩ ciigwo cone-inĩ o rĩu: thũũra harĩa o ĩmwe yacinĩirwo.",
+    "unplacedNote": "Rekodi ici cia gũcina itirĩ ciigwo cone-inĩ o rĩu: thuura harĩa o ĩmwe yacinĩirwo.",
     "approx": "≈ {temperature}",
     "cautions": "{count, plural, =0 {gũtirĩ mĩkaana ya mĩhaka} one {mũkaana # wa mũhaka} other {mĩkaana # ya mĩhaka}}",
     "logs": "{count, plural, =0 {gũtirĩ rekodi cia gũcina} one {rekodi # ya gũcina} other {rekodi # cia gũcina}}",

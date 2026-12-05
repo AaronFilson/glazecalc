@@ -1,0 +1,351 @@
+{
+  "_comment": "Curated false-friend, negation-marker, cone-direction, and confusable-pair contamination rules derived from docs/translations/*.md and review lessons.",
+  "englishLeakAllowlist": [
+    "Glazecalc",
+    "Orton",
+    "Seger",
+    "Skutt",
+    "Ferro",
+    "Digitalfire",
+    "Glazy",
+    "Custer Feldspar",
+    "Minspar 200",
+    "Gerstley Borate",
+    "Alberta Slip",
+    "G-200 2R Feldspar",
+    "Passkey",
+    "Google",
+    "Apple",
+    "GitHub",
+    "OSHA",
+    "NIOSH",
+    "HSE",
+    "EPA",
+    "FDA",
+    "ISO",
+    "ASTM",
+    "REACH",
+    "CLP",
+    "Handmade pottery: Updraft Pottery Studio",
+    "Hesselberth & Roy, stable glazes",
+    "Not for Food Use",
+    "Not for Food Use. May Poison Food"
+  ],
+  "englishLeakAllowlistByLanguage": {
+    "xh": [
+      "Glazing from first principles - Glazecalc",
+      "How to make a glaze - Glazecalc",
+      "Safe mixing and ventilation - Glazecalc",
+      "Don't poison your family - Glazecalc",
+      "Firing a basic kiln - Glazecalc",
+      "Learn with John Britt's free glaze course - Glazecalc",
+      "Teaching glaze calculation - Glazecalc",
+      "Blends for test tiles - Glazecalc",
+      "Solve for a target - Glazecalc",
+      "Connected apps - Glazecalc",
+      "Connect an app - Glazecalc",
+      "Shared recipe - Glazecalc",
+      "Cone chart: Orton and SK cone temperatures - Glazecalc",
+      "Standard glaze materials: analysis and hazards - Glazecalc",
+      "Famous glazes - Glazecalc",
+      "Glazing from first principles",
+      "Safe mixing and ventilation",
+      "Don't poison your family",
+      "Learn with John Britt's free glaze course",
+      "Teaching glaze calculation",
+      "Iron oxide (ferric, red)",
+      "material  materials",
+      "additive  additives",
+      "firing log  firing logs",
+      "notebook entry  notebook entries",
+      "Grams on printed batches",
+      "My additives and colorants",
+      "Try modern materials and compare",
+      "Suggest amounts and compare",
+      "Materials to try ( )",
+      "Replace lead and compare",
+      "Save and add next recipe",
+      "(  recipe) (  recipes)",
+      "My additives ( ) My materials ( )",
+      "Your materials on hand ( ) Materials to try ( )",
+      "Colorants and additives:",
+      "Slightly soluble, toxic."
+    ]
+  },
+  "negationMarkers": {
+    "af": ["nie", "nooit", "moenie", "sonder", "geen"],
+    "ar": ["لا", "لن", "لم", "ليس", "عدم", "بدون", "بلا", "إياك", "أبدا", "أبداً", "قط", "غير"],
+    "az": [
+      "yox",
+      "deyil",
+      "heç",
+      "olmaz",
+      "etmə",
+      "mayın",
+      "məyin",
+      "qadağandır",
+      "olmayın",
+      "olmadan",
+      "qətiyyən",
+      "çəkinin",
+      "atmayın",
+      "buraxmayın"
+    ],
+    "bg": ["не", "никога", "без", "недей", "забранено"],
+    "bn": ["না", "নয়", "নেই", "কখনো", "কখনও", "ছাড়া", "ব্যতীত", "নিষেধ"],
+    "ca": ["no", "mai", "sense", "cap", "gens"],
+    "ceb": ["ayaw", "dili", "wala", "walay", "kon dili", "nga walay"],
+    "cs": ["ne", "nikdy", "bez", "nesmí", "nelze", "žádný"],
+    "da": ["ikke", "aldrig", "uden", "ingen", "må ikke"],
+    "de": ["nicht", "nie", "niemals", "kein", "keine", "keinen", "keiner", "keines", "ohne", "darf nicht", "verboten"],
+    "el": ["μην", "μη", "δεν", "ποτέ", "χωρίς", "κανένα", "απαγορεύεται"],
+    "es": ["no", "nunca", "jamás", "sin", "ningún", "ninguna"],
+    "es-419": ["no", "nunca", "jamás", "sin", "ningún", "ninguna"],
+    "et": ["ei", "mitte", "kunagi", "ilma", "ärge", "keelatud"],
+    "fa": [
+      "نه",
+      "نباید",
+      "نمی‌",
+      "غیر",
+      "نکنید",
+      "نریزید",
+      "نکشید",
+      "نخورید",
+      "نشوید",
+      "هرگز",
+      "بدون",
+      "نیست",
+      "ممنوع",
+      "خودداری",
+      "پرهیز",
+      "اجتناب"
+    ],
+    "fa-AF": [
+      "نه",
+      "نباید",
+      "نمی‌",
+      "غیر",
+      "نکنید",
+      "نریزید",
+      "نکشید",
+      "نخورید",
+      "نشوید",
+      "هرگز",
+      "بدون",
+      "نیست",
+      "ممنوع",
+      "خودداری",
+      "پرهیز",
+      "اجتناب"
+    ],
+    "fi": ["ei", "älä", "älkää", "koskaan", "ilman", "ei saa"],
+    "fil": ["huwag", "hindi", "wala", "walang", "kailanman"],
+    "fr": ["ne", "n'", "pas", "jamais", "sans", "aucun", "aucune", "interdit"],
+    "he": ["לא", "אל", "לעולם", "בלי", "ללא", "אין", "אסור", "להימנע", "הימנעו"],
+    "hi": ["नहीं", "न", "मत", "कभी", "बिना", "बगैर", "निषेध"],
+    "hr": ["ne", "nikad", "nikada", "bez", "nemojte", "zabranjeno"],
+    "ht": ["pa", "janm", "san", "okenn"],
+    "hu": ["ne", "nem", "soha", "nélkül", "tilos", "se", "sem"],
+    "id": ["jangan", "tidak", "tak", "bukan", "tanpa", "pernah", "dilarang"],
+    "it": ["non", "mai", "senza", "nessun", "nessuna", "vietato"],
+    "ja": ["ない", "なく", "ず", "禁止", "ません", "決して", "なし", "せずに"],
+    "kk": ["емес", "жоқ", "ешқашан", "болмайды", "ба", "бе", "па", "пе", "ма", "ме", "сыз", "сіз"],
+    "ko": ["않", "말", "마십", "마세", "없", "금지", "절대", "못"],
+    "lt": ["ne", "niekada", "be", "jokio", "draudžiama"],
+    "lv": ["ne", "nekad", "bez", "nedrīkst", "aizliegts"],
+    "mg": ["aza", "tsy", "mbola", "velively", "tsy misy"],
+    "mr": ["नाही", "नका", "नको", "कधीही", "शिवाय", "विना"],
+    "ms": ["jangan", "tidak", "bukan", "tanpa", "dilarang"],
+    "nl": ["niet", "nooit", "geen", "zonder", "verboden"],
+    "pl": ["nie", "nigdy", "bez", "żaden", "żadna", "wolno"],
+    "pt-BR": ["não", "nunca", "jamais", "sem", "nenhum", "nenhuma"],
+    "pt-PT": ["não", "nunca", "jamais", "sem", "nenhum", "nenhuma"],
+    "ro": ["nu", "niciodată", "fără", "niciun", "nicio", "interzis"],
+    "ru": ["не", "ни", "никогда", "без", "нельзя", "запрещено"],
+    "rw": ["nt", "nta", "ntabwo", "nta na", "hata", "itigera", "atari"],
+    "sk": ["ne", "nikdy", "bez", "nesmie", "žiadny"],
+    "sl": ["ne", "nikoli", "brez", "prepovedano"],
+    "sn": ["musa", "usa", "kwete", "pasina", "hazvi", "hapana", "haimbo", "isinga", "haibudi"],
+    "sq": ["mos", "nuk", "asnjëherë", "kurrë", "pa", "ndalohet"],
+    "sr": ["не", "никад", "никада", "без", "немојте", "забрањено"],
+    "sr-Latn": ["ne", "nikad", "nikada", "bez", "nemojte", "zabranjeno"],
+    "sv": ["inte", "aldrig", "utan", "ingen", "får inte"],
+    "sw": ["usi", "msi", "si", "kamwe", "bila", "hakuna"],
+    "ta": ["வேண்டாம்", "இல்லை", "கூடாது", "அல்ல", "இல்லாமல்", "ஒருபோதும்", "ாதீர்கள்", "வதில்லை", "ாமல்", "அற்றது"],
+    "tr": ["değil", "asla", "hiç", "olmadan", "yasak", "mayın", "meyin", "ma", "me"],
+    "uk": ["не", "ні", "ніколи", "без", "неможна", "заборонено"],
+    "ur": ["نہیں", "مت", "نہ", "کبھی", "بغیر", "بنا", "ممنوع"],
+    "uz": ["emas", "yoʻq", "hech", "boʻlmaydi", "mang", "mas", "siz"],
+    "vi": ["không", "đừng", "chớ", "không bao giờ", "cấm"],
+    "zh-Hans": ["不", "切勿", "不要", "勿", "别", "避免", "禁止", "绝不", "没有", "无"],
+    "zh-Hant": ["不", "切勿", "不要", "勿", "別", "避免", "禁止", "絕不", "沒有", "無"]
+  },
+  "falseFriends": [
+    {
+      "language": "de",
+      "englishIncludes": "stoneware",
+      "englishExcludes": "earthenware",
+      "forbiddenPattern": "\\bSteingut\\b",
+      "message": "German false friend: Steingut means earthenware, not stoneware (Steinzeug)"
+    },
+    {
+      "language": "pl",
+      "englishIncludes": "glaze",
+      "englishExcludes": "tile",
+      "forbiddenPattern": "\\bglazur[aeyęą]\\b",
+      "message": "Polish false friend: glazura means wall tile, not glaze (szkliwo)"
+    },
+    {
+      "language": "ceb",
+      "englishIncludes": "sweep",
+      "forbiddenPattern": "\\b(?:pag)?walis\\b",
+      "message": "Cebuano false friend: pagwalis/walis is Tagalog, use panilhig/pagsilhig (silhig)"
+    },
+    {
+      "language": "fr",
+      "englishIncludes": "respirator",
+      "englishExcludes": "fan",
+      "forbiddenPattern": "\\bventilateur\\b",
+      "message": "French false friend: ventilateur is a fan, not a respirator (masque respiratoire)"
+    },
+    {
+      "language": "de",
+      "englishIncludes": "respirator",
+      "englishExcludes": "fan",
+      "forbiddenPattern": "\\bVentilator\\b",
+      "message": "German false friend: Ventilator is a fan, not a respirator (Atemschutzmaske)"
+    },
+    {
+      "language": "ru",
+      "englishIncludes": "kaolin",
+      "englishExcludes": "China",
+      "forbiddenPattern": "\\bКитай\\b",
+      "message": "Russian false friend: Китай means China, not china clay/kaolin (каолин)"
+    },
+    {
+      "language": "uk",
+      "englishIncludes": "kaolin",
+      "englishExcludes": "China",
+      "forbiddenPattern": "\\bКитай\\b",
+      "message": "Ukrainian false friend: Китай means China, not china clay/kaolin (каолін)"
+    },
+    {
+      "language": "ur",
+      "englishIncludes": "glaze",
+      "englishExcludes": "oil",
+      "forbiddenPattern": "(?:روغن|لعاب)",
+      "message": "Urdu false friend: use گلیز (glaze), not روغن (oil/varnish) or لعاب (saliva/slime)"
+    },
+    {
+      "language": "sd",
+      "englishIncludes": "glaze",
+      "englishExcludes": "oil",
+      "forbiddenPattern": "(?:روغن|لعاب)",
+      "message": "Sindhi false friend: use گلیز (glaze), not روغن or لعاب"
+    },
+    {
+      "language": "pa-Arab",
+      "englishIncludes": "glaze",
+      "englishExcludes": "oil",
+      "forbiddenPattern": "(?:روغن|لعاب)",
+      "message": "Shahmukhi Punjabi false friend: use گلیز (glaze), not روغن or لعاب"
+    },
+    {
+      "language": "kk",
+      "englishIncludes": "respirable",
+      "forbiddenPattern": "тыныс\\s+алуға\\s+болатын",
+      "message": "Kazakh safety error: 'тыныс алуға болатын' means permissible/safe to breathe, not respirable (use респирабельді / тыныс жолдарына өтетін)"
+    },
+    {
+      "language": "tg",
+      "englishIncludes": "glaze",
+      "englishExcludes": "secret",
+      "forbiddenPattern": "(?<!\\p{L})(?:сирр(?!о(?!\\p{L}))|сирдон)\\p{L}*",
+      "message": "Tajik false friend: сирр/сирдон means secret/confidant, use сир (glaze)"
+    },
+    {
+      "language": "tg",
+      "englishIncludes": "caustic",
+      "englishExcludes": "flammable",
+      "forbiddenPattern": "(?<!\\p{L})сӯзанда(?!\\p{L})",
+      "message": "Tajik safety false friend: сӯзанда means combustible/burning, use сӯзонанда (caustic)"
+    },
+    {
+      "language": "az",
+      "englishIncludes": "glaze",
+      "englishExcludes": "juice",
+      "forbiddenPattern": "(?<!\\p{L})şirə(?:si|sinin|sini|sindən|sində|lər|ləri)(?!\\p{L})",
+      "message": "Azerbaijani false friend: şirəsi/şirələr is from şirə (juice/syrup), not şir (glaze, 3sg şiri)"
+    },
+    {
+      "language": "km",
+      "englishIncludes": "glaze",
+      "englishExcludes": "paint",
+      "forbiddenPattern": "ថ្នាំលាប",
+      "message": "Khmer false friend: ថ្នាំលាប means paint, not ceramic glaze (ស្រទាប់រលោង)"
+    },
+    {
+      "language": "hy",
+      "englishIncludes": "borax",
+      "englishExcludes": "nitrate",
+      "forbiddenPattern": "(?<!\\p{L})բորակ(?!\\p{L})",
+      "message": "Armenian false friend: բորակ means saltpeter (KNO₃), use բորաքս (borax)"
+    },
+    {
+      "language": "lg",
+      "englishIncludes": "respirator",
+      "forbiddenPattern": "\\bakawero\\b",
+      "message": "Luganda safety error: akawero means cloth/rag, not a particulate respirator"
+    },
+    {
+      "language": "lg",
+      "englishIncludes": "lead",
+      "forbiddenPattern": "\\bplomb\\b",
+      "message": "Luganda contamination: plomb is French for lead; use Luganda term per lg.md"
+    }
+  ],
+  "contamination": [
+    {
+      "language": "ceb",
+      "source": "fil",
+      "pattern": "\\b(?:gumamit|huwag|ngunit|sapagkat|hanggang|pagwalis|palayok na luwad)\\b",
+      "message": "Possible Tagalog/Filipino word leaked into Cebuano"
+    },
+    {
+      "language": "uk",
+      "source": "ru",
+      "pattern": "\\b(?:использование|необходимо|температура|пожалуйста|следующий|только|конечно)\\b",
+      "message": "Possible Russian word leaked into Ukrainian"
+    },
+    {
+      "language": "pt-PT",
+      "source": "pt-BR",
+      "pattern": "\\b(?:você|vocês|esmalte cerâmico|xícara|arquivo|usuário|tela|salvar)\\b",
+      "message": "Possible Brazilian Portuguese term in European Portuguese"
+    },
+    {
+      "language": "pt-BR",
+      "source": "pt-PT",
+      "pattern": "\\b(?:ecrã|ficheiro|utilizador|palavra-passe|chávena|gravar)\\b",
+      "message": "Possible European Portuguese term in Brazilian Portuguese"
+    },
+    {
+      "language": "ms",
+      "source": "id",
+      "pattern": "\\b(?:tungku|belum tentu|perlu diingat|setelan|hapus|simpan sebagai|pengaturan|unduh|unggah|mengunduh|mengunggah)\\b",
+      "message": "Possible Indonesian term in Malay"
+    },
+    {
+      "language": "be",
+      "source": "ru",
+      "pattern": "(?<!\\p{L})(?:\\p{Script=Cyrillic}*[ищъ]\\p{Script=Cyrillic}*|только|конечно|пожалуйста|необходимо|температура|глазурь)(?!\\p{L})",
+      "message": "Possible Russian letter (и/щ/ъ) or Russianism leaked into Belarusian"
+    },
+    {
+      "language": "bs",
+      "source": "hr",
+      "pattern": "(?<!\\p{L})(?:siječanj|siječnj\\p{L}*|veljač\\p{L}*|ožujak|ožujk\\p{L}*|travanj|travnj\\p{L}*|svibanj|svibnj\\p{L}*|lipanj|lipnj\\p{L}*|srpanj|srpnj\\p{L}*|kolovoz\\p{L}*|listopad\\p{L}*|prosinac|prosinc\\p{L}*)(?!\\p{L})",
+      "message": "Possible Croatian-only month name leaked into Bosnian"
+    }
+  ]
+}

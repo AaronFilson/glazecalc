@@ -139,7 +139,7 @@ O seu esmalte provavelmente é diferente. O boro, outros fundentes e cones mais 
 
 A região **gretada** é onde os próprios testes de Stull gretaram, na argila dele. Ela não diz como o seu esmalte se ajusta à sua massa. O gretamento depende da expansão térmica do esmalte e da argila. O valor de expansão do Glazecalc ajuda você a comparar esmaltes, e um teste de verdade decide: o teste da água com gelo em [Acordo massa-esmalte e defeitos](/guides/glazing-basics#fit-and-defects).
 
-As **fórmulas-limite** são outra ferramenta para a mesma pergunta: faixas de sílica, alumina e fundentes para esmaltes estáveis em um cone. [Segurança alimentar](/guides/glazing-basics#food-safety) as explica, e por que elas sozinhas não provam nada.
+As **fórmulas-limite** são outra ferramenta para a mesma pergunta: faixas de sílica, alumina e fundentes para esmaltes estáveis em um cone. [Segurança em contato com alimentos](/guides/glazing-basics#food-safety) as explica, e por que elas sozinhas não provam nada.
 
 ## Fritas e matérias-primas {#materials}
 
@@ -252,13 +252,13 @@ Label: Defeitos comuns de esmalte
 | Escorrimento                            | O esmalte escorre até a placa                             | Pouca alumina; camada grossa demais, como onde os derramamentos se sobrepõem; muito ferro                                                                    | Aplique uma camada mais fina; acrescente alumina; deixe o esmalte bem acima do pé                                   |
 | Trinca de resfriamento{{en: dunting}}   | Rachaduras na peça por resfriamento ou aquecimento        | Resfriamento rápido na inversão do quartzo, {{1063 °F; 573 °C}}, ou na inversão da cristobalita, cerca de {{428 °F; 220 °C}}; paredes desiguais; acordo ruim | Queime devagar nas duas, na subida e na descida; paredes uniformes                                                  |
 
-## Segurança alimentar {#food-safety}
+## Segurança em contato com alimentos {#food-safety}
 
 A **liberação de metais**{{en: leaching}} é o metal se dissolvendo de um esmalte queimado para a comida ou a bebida, e um esmalte pode parecer perfeito e ainda assim liberar metais. Os ensaios legais mergulham a peça queimada em uma solução ácida e medem o chumbo e o cádmio que saem.
 
 ### Sem chumbo não é o mesmo que adequado para contato com alimentos
 
-As normas dos EUA, da UE, do Reino Unido e da Austrália limitam o chumbo e o cádmio que uma peça queimada libera, não o que o esmalte contém. “Sem chumbo” elimina um perigo; não é uma classificação de segurança alimentar. Outros óxidos também liberam metais: o Glazy alerta que esmaltes com muito bário “podem liberar metais e em geral não são adequados para contato com alimentos”{{en: food-safe}}, a Digitalfire diz que o cobre “pode fazer um esmalte liberar metais; teste-o”, e o Glazy já não recomenda esmaltes com chumbo para peças utilitárias.
+As normas dos EUA, da UE, do Reino Unido e da Austrália limitam o chumbo e o cádmio que uma peça queimada libera, não o que o esmalte contém. “Sem chumbo” elimina um perigo; não é uma classificação de segurança para contato com alimentos. Outros óxidos também liberam metais: o Glazy alerta que esmaltes com muito bário “podem liberar metais e em geral não são adequados para contato com alimentos”{{en: food-safe}}, a Digitalfire diz que o cobre “pode fazer um esmalte liberar metais; teste-o”, e o Glazy já não recomenda esmaltes com chumbo para peças utilitárias.
 
 Um **esmalte para o interior**{{en: liner glaze}} é um esmalte estável, em geral transparente ou branco, para as superfícies que tocam alimentos. Na nossa opinião, um esmalte sem corante, bário, chumbo nem lítio, que funde por completo, não greta e resiste bem ao desgaste é a escolha de menor risco. Menor risco não é prova.
 

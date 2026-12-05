@@ -38,7 +38,7 @@ Label: Les sis sessions
 
 ### Objectius
 
-- Anomenar les tres funcions en un esmalt: vitrificant, fundent i estabilitzant.
+- Anomenar les tres funcions en un esmalt: vitrificant, fondent i estabilitzant.
 - Classificar 4 materials habituals segons els òxids que aporten.
 - Muntar una mescla triaxial i interpretar les provetes com un mapa.
 
@@ -57,8 +57,8 @@ Label: Quatre materials
 
 | Material                   | SiO₂ | Al₂O₃ |   K₂O | Na₂O |   CaO |   LOI | La seva funció                               |
 | -------------------------- | ---: | ----: | ----: | ---: | ----: | ----: | -------------------------------------------- |
-| 福島長石 (feldespat)       | 65,4 | 19,53 | 10,76 | 3,77 |  0,49 |  0,18 | Fundent, amb la seva pròpia alúmina i sílice |
-| Carbonat de calci (石灰石) |    – |     – |     – |    – | 56,03 | 43,97 | Fundent (calci)                              |
+| 福島長石 (feldespat)       | 65,4 | 19,53 | 10,76 | 3,77 |  0,49 |  0,18 | Fondent, amb la seva pròpia alúmina i sílice |
+| Carbonat de calci (石灰石) |    – |     – |     – |    – | 56,03 | 43,97 | Fondent (calci)                              |
 | Caolí EPK                  | 45,7 |  37,4 |  0,33 | 0,06 |  0,18 |  13,9 | Estabilitzant: l’alúmina principal           |
 | Sílice (珪石)              |  100 |     – |     – |    – |     – |     – | Vitrificant                                  |
 
@@ -77,7 +77,7 @@ El feldespat sol es fon a SK 8 formant un vidre rígid; el carbonat de calci sol
 Table: Full de treball 1: què aporta cada material
 Label: Full de treball 1
 
-| Material          | Òxids que aporta | Vitrificant, fundent o estabilitzant? | LOI (%) |
+| Material          | Òxids que aporta | Vitrificant, fondent o estabilitzant? | LOI (%) |
 | ----------------- | ---------------- | ------------------------------------- | ------- |
 | 福島長石          |                  |                                       |         |
 | Carbonat de calci |                  |                                       |         |
@@ -155,7 +155,7 @@ Label: Full de treball 2
 
 ### Objectius
 
-- Llegir les tres columnes d’una fórmula unitària (ゼーゲル式, la fórmula de Seger): fundents, estabilitzant i vitrificant.
+- Llegir les tres columnes d’una fórmula unitària (ゼーゲル式, la fórmula de Seger): fondents, estabilitzant i vitrificant.
 - Situar un esmalt en un diagrama sílice-alúmina i saber què us pot dir i què no us pot dir el diagrama.
 - Acolorir un esmalt ja preparat en passos i registrar-ho.
 
@@ -171,17 +171,17 @@ L’esmalt de la sessió 4, 福島長石 45, carbonat de calci 20, caolí 10 i s
 Table: Una fórmula unitària en tres columnes
 Label: Una fórmula unitària
 
-| Fundents (RO, R₂O) | Estabilitzant (R₂O₃) | Vitrificant (RO₂) |
+| Fondents (RO, R₂O) | Estabilitzant (R₂O₃) | Vitrificant (RO₂) |
 | ------------------ | -------------------- | ----------------- |
 | K₂O 0,18           | Al₂O₃ 0,43           | SiO₂ 3,45         |
 | Na₂O 0,10          |                      |                   |
 | CaO 0,72           |                      |                   |
 
-- Els fundents sumen 1: aquesta és la regla de la fórmula. Cada altra xifra són mols per cada mol de fundents.
+- Els fondents sumen 1: aquesta és la regla de la fórmula. Cada altra xifra són mols per cada mol de fondents.
 - La relació sílice-alúmina és 3,45 ÷ 0,43, prop de 8: un esmalt brillant típic.
-- El calci és la major part del fundent, com en la majoria d’esmalts càlcics japonesos (石灰釉).
+- El calci és la major part del fondent, com en la majoria d’esmalts càlcics japonesos (石灰釉).
 
-Un diagrama amb la sílice a l’horitzontal i l’alúmina a la vertical situa cada esmalt com un punt. Les proves de Seger i el diagrama de Stull de 1912 són d’aquest tipus, i una 釉性状図 hi cartografia les provetes cuites d’una mateixa classe. La pàgina de recepta de Glazecalc dibuixa el diagrama de Stull, i aquest esmalt cau a la regió brillant (_bright_). Les regions de Stull provenen dels seus propis fundents i de la seva cocció: una guia, no una predicció. La [graella de provetes](#tile-maps) següent permet que una classe dibuixi el seu propi diagrama amb la seva pròpia cocció.
+Un diagrama amb la sílice a l’horitzontal i l’alúmina a la vertical situa cada esmalt com un punt. Les proves de Seger i el diagrama de Stull de 1912 són d’aquest tipus, i una 釉性状図 hi cartografia les provetes cuites d’una mateixa classe. La pàgina de recepta de Glazecalc dibuixa el diagrama de Stull, i aquest esmalt cau a la regió brillant (_bright_). Les regions de Stull provenen dels seus propis fondents i de la seva cocció: una guia, no una predicció. La [graella de provetes](#tile-maps) següent permet que una classe dibuixi el seu propi diagrama amb la seva pròpia cocció.
 
 ::stull-chart
 
@@ -237,7 +237,7 @@ Label: Mols al lot
 | Sílice            |    25 |      – |      – |      – |      – | 0,4161 |
 | Total             |   100 | 0,0518 | 0,0275 | 0,2041 | 0,1229 | 0,9820 |
 
-Els fundents sumen 0,0518 + 0,0275 + 0,2041 + 0,0014 (magnèsia) = 0,2847 mol. Dividiu tots els totals per aquest valor:
+Els fondents sumen 0,0518 + 0,0275 + 0,2041 + 0,0014 (magnèsia) = 0,2847 mol. Dividiu tots els totals per aquest valor:
 
 - K₂O 0,0518 ÷ 0,2847 = 0,18; Na₂O 0,10; CaO 0,72.
 - Al₂O₃ 0,1229 ÷ 0,2847 = 0,43.
@@ -248,7 +248,7 @@ Aquesta és la fórmula de la sessió 3.
 ### A Glazecalc
 
 1. Introduïu la recepta a la [pàgina de recepta](/recipe).
-2. Obriu **Com es calcula la fórmula unitària**. Mostra aquests passos amb les xifres d’aquesta recepta: els grams, els mols de cada òxid en cada material, els totals i la divisió pels fundents.
+2. Obriu **Com es calcula la fórmula unitària**. Mostra aquests passos amb les xifres d’aquesta recepta: els grams, els mols de cada òxid en cada material, els totals i la divisió pels fondents.
 3. Compareu cada línia amb el vostre full de treball. Després canvieu una quantitat i calculeu només la columna que varia.
 
 ### Full de treball
@@ -263,7 +263,7 @@ Label: Full de treball 4
 |            |       |     |      |     |       |      |
 |            |       |     |      |     |       |      |
 | Total      |       |     |      |     |       |      |
-| ÷ fundents |       |     |      |     |       |      |
+| ÷ fondents |       |     |      |     |       |      |
 
 ### Comprovació
 
@@ -286,7 +286,7 @@ Label: Full de treball 4
 
 L’objectiu: 0,2 K₂O, 0,1 Na₂O, 0,7 CaO, 0,4 Al₂O₃ i 4,0 SiO₂. Agafeu els materials en aquest ordre, cadascun per a l’òxid que només ell pot aportar:
 
-1. **El feldespat, per a la potassa i la sosa.** Una unitat de 福島長石 (536,8 g, el pes que conté un mol de fundents) aporta 0,94 mol de K₂O i Na₂O. L’objectiu en necessita 0,3, així que 0,3 ÷ 0,94 = 0,319 unitats: 171,4 g. També aporta 0,015 CaO, 0,328 Al₂O₃ i 1,865 SiO₂.
+1. **El feldespat, per a la potassa i la sosa.** Una unitat de 福島長石 (536,8 g, el pes que conté un mol de fondents) aporta 0,94 mol de K₂O i Na₂O. L’objectiu en necessita 0,3, així que 0,3 ÷ 0,94 = 0,319 unitats: 171,4 g. També aporta 0,015 CaO, 0,328 Al₂O₃ i 1,865 SiO₂.
 2. **Carbonat de calci, per a la resta del calci.** 0,7 − 0,015 = 0,685 mol × 100,08 = 68,6 g.
 3. **Caolí, per a la resta de l’alúmina.** 0,4 − 0,328 = 0,072 mol. El caolí EPK conté un mol d’Al₂O₃ en 272,6 g, així que 19,6 g, que també aporten 0,149 SiO₂.
 4. **Sílice, per a la resta.** 4,0 − 1,865 − 0,149 = 1,986 mol × 60,083 = 119,3 g.
@@ -410,7 +410,7 @@ Label: Mapa triaxial
 
 ### Graella de Seger: 24 esmalts
 
-Cada proveta té els mateixos fundents, 0,2 KNaO i 0,8 CaO, procedents de 福島長石 i carbonat de calci. L’alúmina puja cap avall a la graella, i la sílice puja d’esquerra a dreta. Les receptes es van calcular pel mètode de la sessió 5; la fórmula unitària de Glazecalc de cadascuna s’acosta a 0,01 de la seva alúmina i a 0,06 de la seva sílice. Marqueu cada proveta en un gràfic de sílice respecte d’alúmina i dibuixeu les vostres pròpies regions: mat, brillant, poc cuit, escorregut.
+Cada proveta té els mateixos fondents, 0,2 KNaO i 0,8 CaO, procedents de 福島長石 i carbonat de calci. L’alúmina puja cap avall a la graella, i la sílice puja d’esquerra a dreta. Les receptes es van calcular pel mètode de la sessió 5; la fórmula unitària de Glazecalc de cadascuna s’acosta a 0,01 de la seva alúmina i a 0,06 de la seva sílice. Marqueu cada proveta en un gràfic de sílice respecte d’alúmina i dibuixeu les vostres pròpies regions: mat, brillant, poc cuit, escorregut.
 
 Table: Graella de Seger: 0,2 KNaO, 0,8 CaO, percentatge en pes
 Label: Graella de Seger

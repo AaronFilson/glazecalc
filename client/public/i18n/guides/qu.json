@@ -39,7 +39,7 @@
       "text": "Paypa mana qullqiyuq video yachachiynin YouTube-pi, unidadmanta unidadkama, ñawinchanapaq yachachiyniykuwan, Glazecalc-pi pruebanapaq ejerciciokunawan. Inglés simipi."
     },
     "teachingGlazeCalculation": {
-      "title": "Esmalte yupay yachachiy",
+      "title": "Esmalte yupayta yachachiy",
       "text": "6 yachachiykuna huk aulapaq utaq yachaq huñupaq, triaxial probetakunamanta UMF-kama iskaynin ñanpi rurasqa, imprimina llamk'ana p'anqakunawan."
     }
   },
@@ -125,16 +125,16 @@
     "formulaLimit": "Samaykuspa ukhuman yaykuq cuarzopaq límite, Q ñut'upi sílice (SiO₂) kaptin, %-pi",
     "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
     "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
-    "quartzAll": "Cuarzo, llapan cuarzo ñut'upaq",
-    "cristobaliteAll": "Cristobalita, llapan cristobalita ñut'upaq",
-    "allFree": "Concentración de control, llapan sílice libre ñut'upaq",
+    "quartzAll": "Cuarzo, cuarzolla kaq ñut'upaq",
+    "cristobaliteAll": "Cristobalita, cristobalitalla kaq ñut'upaq",
+    "allFree": "Concentración de control, sílice librella kaq ñut'upaq",
     "bandFromTo": "Ñut'u {from}%-manta {to}%-kama sílice libreyuq (SiO₂)",
     "bandOverTo": "Ñut'u {from}%-manta aswan, {to}%-kama sílice libreyuq",
     "bandAbove": "Ñut'u {from}%-manta aswan sílice libreyuq",
     "untilDate": "Kaykama: {date}",
     "fromDate": "Kaymanta: {date}",
     "beforeFormula": "Samaykuspa ukhuman yaykuq ñut'upaq límite, Q chaypi sílice cristalina kaptin, %-pi",
-    "beforeAll": "Llapan sílice cristalina ñut'upaq",
+    "beforeAll": "Sílice cristalinalla kaq ñut'upaq",
     "recommended": "{abbr} nisqapa yuyaychasqan",
     "value": "{value} mg/m³",
     "kind": {

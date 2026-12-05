@@ -409,7 +409,7 @@
     },
     "currency": {
       "legend": "Hindade valuuta",
-      "help": "Tooraineste eest antud hinnad ja segu maksumus on selles valuutas. Valuuta muutmine ei teisenda juba antud hindu. Kuni te pole valinud, järgib see teie piirkonda.",
+      "help": "Toorainete eest antud hinnad ja segu maksumus on selles valuutas. Valuuta muutmine ei teisenda juba antud hindu. Kuni te pole valinud, järgib see teie piirkonda.",
       "saved": "Salvestatud: hinnad valuutas {currency}.",
       "notConverted": "Teie salvestatud hindu ei teisendatud: need on endiselt samad arvud, mille andsite."
     },

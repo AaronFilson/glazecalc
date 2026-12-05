@@ -67,7 +67,7 @@ Egyetlen hivatalos szerv sem szabályozza, hogyan kell otthon tárolni a máznye
 
 Ezek általános mérgezésmegelőzési szabályok, a mázra alkalmazva. Egyetlen kerámiai szabvány sem írja elő őket, de mindegyiket javasoljuk:
 
-- A száraz nyersanyagokat tartsa elzárva: egy szekrényben, vagy zárható helyiségben, garázsban vagy fészerben. Egy magas polc segít, de a gyermekek másznak. Ha eleinte csak néhány dolgot tud elzárni, a vízben oldódó nyersanyagokkal és a színezőanyagokkal kezdje.
+- A száraz nyersanyagokat tartsa elzárva: egy szekrényben, vagy zárható helyiségben, garázsban vagy fészerben. Egy magas polc segít, de a gyermekek másznak. Ha eleinte csak néhány dolgot tud elzárni, az oldódó nyersanyagokkal és a színezőanyagokkal kezdje.
 - A nyersanyagokat tartsa az eredeti zsákjukban vagy dobozukban. Ha egyet másik edénybe tesz át, címkézze fel pontosan azzal a névvel, amely a zsákon áll.
 - Soha ne használjon élelmiszeres vagy italos edényt (joghurtos dobozt, befőttesüveget, palackot) máznyersanyaghoz, felcímkézve sem. A gyermek tudja, mi van egy joghurtos dobozban.
 - A műhely eszközeit (merőlapátokat, kanalakat, habverőket, szitákat, mérlegeket) tartsa a műhelyben. Soha ne használjon konyhai eszközt a mázhoz, sem mázas eszközt ételhez.

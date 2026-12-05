@@ -417,8 +417,8 @@
       "zinc": "nguvu ya kuyeyusha ya oksidi ya zinki mbichi hushuka haraka zaidi ya takriban 5%, na inaweza kusababisha kujikunja (crawling)"
     },
     "baseDoingLittle": "Ulinganisho unatumia {percent}% tu ya {base}: katika uchomaji huu malighafi nyingine ndizo hufanya sehemu kubwa ya kuyeyusha, kwa hiyo uchaguzi wa frit ya msingi haujalishi sana hapa.",
-    "antimony": "Antimoni hutoa njano ya Naples pamoja na madini ya risasi (Pb) tu: bila hayo njano haitatokea. Tumia stain ya njano ya kibiashara iliyokadiriwa kwa koni yako.",
-    "chrome": "Rangi nyekundu, ya chungwa au njano kutoka kwa kromu hutokana na madini ya risasi (Pb); bila hayo kromu hugeuka kijani. Tumia stain iliyokadiriwa kwa koni yako kwa rangi hizo.",
+    "antimony": "Antimoni hutoa njano ya Naples pamoja na madini ya risasi (Pb) tu: bila hayo njano haitatokea. Tumia stain ya njano ya kibiashara iliyoidhinishwa kwa koni yako.",
+    "chrome": "Rangi nyekundu, ya chungwa au njano kutoka kwa kromu hutokana na madini ya risasi (Pb); bila hayo kromu hugeuka kijani. Tumia stain iliyoidhinishwa kwa koni yako kwa rangi hizo.",
     "copper": "Shaba huelekea buluu zaidi, kuelekea turquoise, bila madini ya risasi (Pb).",
     "manganese": "Manganisi hugeuka zambarau badala ya kahawia.",
     "iron": "Glaze ya asali ya chuma huwa na joto kidogo la rangi bila madini ya risasi (Pb), na inaweza kugeuka kijani cha mzeituni."
@@ -443,10 +443,10 @@
     "aluminaHigh": "Kuna alumina nyingi kwa kiasi cha silika (silika kwa alumina {ratio}:1).",
     "aluminaHighEffects": "Huenda isiyeyuke kikamilifu na inaweza kutoka kavu au isiyong'aa (matte), na vitundu vidogo au sehemu tupu.",
     "aluminaHighLowFire": "Katika koni 06-02 glaze isiyong'aa kama hii mara nyingi haijayeyuka vya kutosha, kwa hiyo ijaribu kabla ya kuitumia kwa chakula.",
-    "aluminaHighFix": "Flux zaidi au kaolini kidogo hurudisha mng'ao.",
+    "aluminaHighFix": "Kuongeza flux au kupunguza kaolini hurudisha mng'ao.",
     "boronBlue": "Kalsiamu nyingi pamoja na boroni nyingi huelekea kugeuka nyeupe-buluu kama maziwa pale glaze inapokusanyika (\"boron blue\").",
     "boronBlueFixPink": "Kaolini zaidi au kupoa haraka zaidi kwa kawaida huiondoa.",
-    "boronBlueFix": "Kalsiamu kidogo, kaolini zaidi au kupoa haraka zaidi kwa kawaida huiondoa.",
+    "boronBlueFix": "Kupunguza kalsiamu, kuongeza kaolini au kupoa haraka zaidi kwa kawaida huiondoa.",
     "alkali": "Hii ina soda na potashi nyingi ({alkali}). Rangi zitakuwa angavu (shaba hugeuka turquoise).",
     "alkaliProbably": "Lakini huenda itapata nyufa ndogo (crazing), wakati mwingine wiki kadhaa baadaye, na ina uso laini zaidi unaoweza kuvuja madini: inafaa kwa vipande vya mapambo, si kwa nyuso za chakula.",
     "alkaliTends": "Lakini huelekea kupata nyufa ndogo (crazing), wakati mwingine wiki kadhaa baadaye, na ina uso laini zaidi unaoweza kuvuja madini: inafaa kwa vipande vya mapambo, si kwa nyuso za chakula.",
@@ -455,7 +455,7 @@
     "magnesiaProbably": "Huenda itaifanya glaze kuwa ngumu zaidi, isiyong'aa zaidi na isiyopitisha mwanga, na inaweza kuifanya ijikunje (crawling).",
     "magnesiaTends": "Huelekea kuifanya glaze kuwa ngumu zaidi, isiyong'aa zaidi na isiyopitisha mwanga, na inaweza kuifanya ijikunje (crawling).",
     "magnesiaNote": "Hufifisha rangi ya waridi ya kromu-bati, ingawa husaidia dhidi ya nyufa ndogo.",
-    "zincChrome": "Zinki hugeuza kijani cha kromu kuwa kahawia na huharibu waridi ya kromu-bati; Mason husema hakuna zinki pamoja na stain hizi. Acha zinki nje, au tumia stain iliyotengenezwa kwa glaze zenye zinki.",
+    "zincChrome": "Zinki hugeuza kijani cha kromu kuwa kahawia na huharibu waridi ya kromu-bati; Mason husema hakuna zinki pamoja na stain hizi. Usiweke zinki, au tumia stain iliyotengenezwa kwa glaze zenye zinki.",
     "zincIron": "Zinki inaweza kuchafua rangi za chuma. Kwa rangi safi za kaharabu na kahawia ya asali, jaribu toleo lisilo na zinki.",
     "zincCopper": "Zinki hubadilisha rangi ya shaba, mara nyingi kuwa buluu zaidi au angavu zaidi badala ya kijani. Jaribu kabla ya kuitegemea.",
     "zincLowFire": "Chini ya takriban koni 03, zinki ({zinc}) huyeyusha kidogo. Inaweza kujikunja au kupata vitundu vidogo na kutoa uso usiong'aa au wenye fuwele; zinki iliyokalsinishwa hujikunja kidogo.",
@@ -489,7 +489,7 @@
     "expansionFallsCan": "Chini sana inaweza kubanduka (shivering), ikiwa na vipande vikali kutoka kwenye kingo na pembe.",
     "expansionFallsTest": "Ijaribu kwenye udongo wako mwenyewe.",
     "manyMaterials": "Kichocheo hiki kina {count, plural, one {malighafi # ya msingi} other {malighafi # za msingi}}. Glaze nyingi zilizochapishwa zina 4 hadi 6, na chini ya 1 kati ya 25 zina 8 au zaidi; kila moja ni malighafi nyingine ya kununua, kuhifadhi na kupima.",
-    "smallAmount": "{name} ni {percent}% ya kundi, {percent} g katika jaribio la 100 g: ipime kwenye mizani inayosoma {reads} g au bora zaidi, au iache nje."
+    "smallAmount": "{name} ni {percent}% ya kundi, {percent} g katika jaribio la 100 g: ipime kwenye mizani inayosoma {reads} g au bora zaidi, au usiiweke."
   },
   "swapReport": {
     "heading": "Jinsi kichocheo kipya kilivyotengenezwa",

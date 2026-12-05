@@ -123,7 +123,7 @@ Derekas Au sveria į vieną dubenį atskiromis krūvelėmis, kad suklydus žalia
 
 ### Kiek vandens
 
-Šaltiniai nesutaria. Derekas Au pradeda tirštai, nuo 50 mL vandens 100 g miltelių, ir vėliau prideda daugiau. Potterycrafts vienai miltelių glazūrai nurodo 65 mL 100 g. UT Austin naudoja vienodas vandens ir miltelių mases, o kai Digitalfire į 20 kg vandens suberė 20 kg miltelių, išmatavo santykinį tankį{{en: specific gravity}} 1,46.
+Šaltiniai nesutaria. Derekas Au pradeda tirštai, nuo 50 mL vandens 100 g miltelių, ir vėliau prideda daugiau. Potterycrafts vienai miltelių glazūrai nurodo 65 mL 100 g. UT Austin naudoja vienodas vandens ir miltelių mases, o kai Digitalfire į 20 kg vandens subėrė 20 kg miltelių, išmatavo santykinį tankį{{en: specific gravity}} 1,46.
 
 Vandens pridėti greita, o pašalinti lėta, todėl pradėkite nuo mažai. Mūsų įvertis: pradėkite nuo **maždaug 70–80 mL 100 g** (700–800 mL kilogramui, arba apie 11–12 US fl oz svarui). Tokio tirštumo glazūrą išmirkykite, išmaišykite ir persijokite, tada po truputį pilkite vandens, kol santykinis tankis bus tinkamas. 1 mL vandens sveria 1 g, todėl jį galima pasverti. Jei įpylėte per daug, leiskite glazūrai nusistovėti, tada nuo viršaus nusiurbkite kempine ar nupilkite skaidrų vandenį.
 
@@ -189,7 +189,7 @@ Label: Tikslinės santykinio tankio vertės
 | Tepimas teptuku | {{SG 1.25}} (skysta skaidri) iki {{SG 1.55}} (tamsios detalės)                                                                                     | {{SG 1.71–1.81}}                                 | Laikykitės produkto nurodymų; naudokite glazūros klijus CMC arba priemonę glazūravimui teptuku |
 | Purškimas       | Skaičiaus nėra; Hopperis, rašantis Ceramic Arts Network, sako – gerokai skystesnė, su deflokuliantu (priedu, kuris suspensiją praskystina)         | {{SG 1.71}}                                      | Patikimo skaičiaus nėra; purkškite tik purškimo kameroje                                       |
 
-Norėdama merkimo glazūrą patikrinti akimi, AMACO merkia 5 sekundes ir tikisi maždaug JAV dešimties centų monetos storio sluoksnio. Digitalfire tikrindama išdegia 5 sekundes merktus bandinius.
+Norėdama merkimo glazūrą patikrinti akimi, AMACO merkia 5 sekundes ir tikisi maždaug JAV dešimties centų monetos storio sluoksnio. Digitalfire tikrindama išdega 5 sekundes merktus bandinius.
 
 ### Vanduo tikslinei vertei: mūsų įvertis
 
@@ -244,7 +244,7 @@ Derekas Au dirba trimis žingsniais: 50 ar 100 g bandymas, jei pavyksta – 1–
 
 Ant kito molio ar kitoje krosnyje glazūra gali atrodyti visai kitaip: Clay Art Center kiekvieną savo perdarytą glazūrą išbandė ant keturių molio masių, ties piroskopu 6 ir ties piroskopu 10. Potclays pradedančiųjų glazūrų bandymo vadovas siūlo:
 
-- 6–10 **bandinių**{{en: test tiles}} (mažų gabalėlių glazūrai išbandyti) iš to molio, kurį iš tikrųjų naudosite, pažymint, ar jie biskvitiniai, ar visiškai išdžiūvę nedegti
+- 6–10 **bandinių**{{en: test tiles}} (mažų gabalėlių glazūrai išbandyti) iš to molio, kurį iš tikrųjų naudosite, pažymint, ar jie biskvitiniai, ar visiškai išdžiuvę nedegti
 - vieną pakeitimą vienu metu
 - vieną ir du merkimus, kad pamatytumėte ploną ir storą glazūrą
 - visus bandinius tame pačiame krosnies pakrovime

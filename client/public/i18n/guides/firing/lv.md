@@ -6,7 +6,7 @@ lead: Kā apdedzināt elektrisko krāsni ar Kiln-Sitter slēdzi vai manuāliem s
 ## Konusi: ko tie mēra {#cones}
 
 > [!NOTE]
-> Vispirms ievērojiet savas krāsns lietošanas instrukciju. Šajā ceļvedī apkopots tas, ko konusu un krāsnu ražotāji publicē par vienkāršām elektriskajām krāsnīm; tas neaizstāj jūsu modeļa instrukcijas, un, ja ceļvedis un lietošanas instrukcija atšķiras, noteicošā ir instrukcija.
+> Vispirms ievērojiet savas krāsns lietošanas instrukciju. Šajā ceļvedī apkopots tas, ko konusu un krāšņu ražotāji publicē par vienkāršām elektriskajām krāsnīm; tas neaizstāj jūsu modeļa instrukcijas, un, ja ceļvedis un lietošanas instrukcija atšķiras, noteicošā ir instrukcija.
 
 **Temperatūras kontroles konuss**{{en: pyrometric cone}} ir maza, slaida piramīda no standartizēta keramikas pulvera. Kad konuss saņēmis pietiekami daudz siltuma, tas kļūst mīksts un noliecas atkārtojamā veidā. Konusus novietojat krāsnī blakus izstrādājumiem un pēc tam nolasāt, cik tālu tie saliekušies.
 
@@ -63,7 +63,7 @@ Augstums ir svarīgs: ja lielā konusa augstums atšķiras par ¼ collas (6 mm),
 
 ### Ko praksē nozīmē “konuss 6”
 
-Tabulā pašstāvošam konusam 6 norādīts {{2232 °F; 1222 °C}}, bet tikai tad, ja pēdējo {{180 °F; 100 °C}} laikā temperatūra kāpj ar ātrumu {{108 °F/h; 60 °C/h}}. Ja tā kāpj ar ātrumu {{270 °F/h; 150 °C/h}}, tas pats konuss saliecas {{2269 °F; 1243 °C}} temperatūrā. Īstas krāsnis atkal atšķiras: Digitalfire ziņo, ka “Lielākā daļa krāsnu konusu 6 sasniedz 2200°F, nevis 2232°F temperatūrā”. Tātad “konuss 6” nozīmē, ka izstrādājumi saņēmuši tādu siltuma iedarbību, kas saliec konusu 6, lai ko tobrīd rādītu termometrs.
+Tabulā pašstāvošam konusam 6 norādīts {{2232 °F; 1222 °C}}, bet tikai tad, ja pēdējo {{180 °F; 100 °C}} laikā temperatūra kāpj ar ātrumu {{108 °F/h; 60 °C/h}}. Ja tā kāpj ar ātrumu {{270 °F/h; 150 °C/h}}, tas pats konuss saliecas {{2269 °F; 1243 °C}} temperatūrā. Īstas krāsnis atkal atšķiras: Digitalfire ziņo, ka “Lielākā daļa krāšņu konusu 6 sasniedz 2200°F, nevis 2232°F temperatūrā”. Tātad “konuss 6” nozīmē, ka izstrādājumi saņēmuši tādu siltuma iedarbību, kas saliec konusu 6, lai ko tobrīd rādītu termometrs.
 
 :::orton
 
@@ -154,7 +154,7 @@ Label: Trīs konusu komplekts
 
 ### Pašstāvoši konusi vai plāksnīte
 
-ASV krāsnu ražotājs L&L iesaka komplektam pašstāvošus konusus, “jo tos ir visvieglāk lietot un tie dod visvienmērīgākos rezultātus”: to augstums un slīpums ir iebūvēts.
+ASV krāšņu ražotājs L&L iesaka komplektam pašstāvošus konusus, “jo tos ir visvieglāk lietot un tie dod visvienmērīgākos rezultātus”: to augstums un slīpums ir iebūvēts.
 
 Lielajiem konusiem vajag **plāksnīti** (gatavu turētāju) vai mīksta, poraina māla **piku**, kurā ar zīmuli izdurti caurumi. Iespraudiet katru konusu tā, lai būtu redzamas tieši 2 collas (51 mm), ar 8° slīpumu no vertikāles uz tā **liekšanās pusi**. Lai šo pusi atrastu, nostādiet konusu uz pamatnes uz līdzenas virsmas, turiet to aiz smailes un palaidiet vaļā: tas nokritīs uz liekšanās pusi.
 
@@ -173,7 +173,7 @@ Rēķinieties ar atšķirībām. Orton raksta: “Parasti starp krāsns augšu u
 
 ## Kiln-Sitter slēdzis {#kiln-sitter}
 
-**Kiln-Sitter** ir mehānisks slēdzis, kas izslēdz krāsni, kad saliecas mazs konuss; tas atrodas daudzu vienkāršu un vecāku krāsnu ārpusē. Vispazīstamākais ir Dawson ražotais Kiln-Sitter. Tas atvieglo apdedzināšanu, taču tas ir ērtības līdzeklis, nevis drošības ierīce.
+**Kiln-Sitter** ir mehānisks slēdzis, kas izslēdz krāsni, kad saliecas mazs konuss; tas atrodas daudzu vienkāršu un vecāku krāšņu ārpusē. Vispazīstamākais ir Dawson ražotais Kiln-Sitter. Tas atvieglo apdedzināšanu, taču tas ir ērtības līdzeklis, nevis drošības ierīce.
 
 ### Kā tas darbojas
 
@@ -505,7 +505,7 @@ Label: Digitalfire PLC6DS
 | 3     |            {{108 °F/h; 60 °C/h}} | {{2200 °F; 1204 °C}} | 10 minūšu; lielās krāsnīs ilgāk                   |
 | 4     | Dzesēt ar {{900 °F/h; 500 °C/h}} | {{2100 °F; 1148 °C}} | 30 minūšu                                         |
 
-PLC6DS ilgst apmēram 9 stundas 36 minūtes. Šķidrāk plūstošām glazūrām Digitalfire tā vietā atdzesē par apmēram {{200 °F; 111 °C}}; pārāk liela atdzesēšana “rada kristalizācijas risku noturēšanas laikā”. Tās maksimālā temperatūra {{2200 °F; 1204 °C}} ir zemāka par tabulā konusam 6 doto {{2232 °F; 1222 °C}}; Digitalfire norāda, ka lielākā daļa krāsņu sasniedz konusu 6 apmēram {{2200 °F; 1204 °C}} temperatūrā. Pārbaudiet to ar konusu komplektu savā krāsnī.
+PLC6DS ilgst apmēram 9 stundas 36 minūtes. Šķidrāk plūstošām glazūrām Digitalfire tā vietā atdzesē par apmēram {{200 °F; 111 °C}}; pārāk liela atdzesēšana “rada kristalizācijas risku noturēšanas laikā”. Tās maksimālā temperatūra {{2200 °F; 1204 °C}} ir zemāka par tabulā konusam 6 doto {{2232 °F; 1222 °C}}; Digitalfire norāda, ka lielākā daļa krāšņu sasniedz konusu 6 apmēram {{2200 °F; 1204 °C}} temperatūrā. Pārbaudiet to ar konusu komplektu savā krāsnī.
 
 ### Kontrolēta dzesēšana
 

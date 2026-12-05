@@ -253,7 +253,7 @@
     "import": "আমদানি কৰক",
     "cancel": "আন এটা file বাছক",
     "importFailed": "আমদানি কাম কৰা নাই. একো আমদানি কৰা হোৱা নাই. অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক.",
-    "problemRow": "{kind, select, recipes {Recipe} materials {Material} additives {Additive} firing {Firing log} notes {Notebook entry} advice {Advice} other {Record}} {number} {title}: {reason}",
+    "problemRow": "{kind, select, recipes {Recipe} materials {উপকৰণ} additives {Additive} firing {Firing log} notes {Notebook entry} advice {পৰামৰ্শ} other {নথি}} {number} {title}: {reason}",
     "problemNotObject": "এটা record নহয়",
     "problemMissing": "{field} নাই",
     "problemInvalid": "{field} বৈধ নহয়",
@@ -461,15 +461,15 @@
     "lead": {
       "legend": "Lead",
       "off": {
-        "label": "অফ: কেতিয়াও গ্লেজ recipe ত lead যোগ নকৰিব বা পৰামৰ্শ নিদিব",
+        "label": "অফ: recipe ত lead কেতিয়াও যোগ কৰা বা পৰামৰ্শ দিয়া নহয়",
         "saved": "সংৰক্ষণ হৈছে: lead কেতিয়াও recipe ত যোগ কৰা বা পৰামৰ্শ দিয়া নহয়."
       },
       "on": {
         "label": "অন: lead থকা material যোগ কৰিব আৰু পৰামৰ্শ দিব পাৰি",
         "saved": "সংৰক্ষণ হৈছে: lead থকা material যোগ কৰিব আৰু পৰামৰ্শ দিব পাৰি."
       },
-      "help": "Lead ধূলি হিচাপে শ্বাসত বা গিলিলে বিষাক্ত আৰু শৰীৰত জমা হয়, আৰু lead গ্লেজে ইয়াক খাদ্য আৰু পানীয়লৈ মুক্ত কৰিব পাৰে; কোনো গণনাই ক'ব নোৱাৰে যে জ্বলা বস্তু এটাই কৰে নে নকৰে. অফ থাকোঁতে, যিবোৰ recipe ত ইতিমধ্যে lead আছে সেইবোৰ আগৰ দৰেই খোল খায়.",
-      "warning": "Lead কেৱল frit হিচাপে ব্যৱহাৰ কৰক, কেতিয়াও কাঁচা ৰঙা, বগা বা হালধীয়া lead বা litharge হিচাপে নহয়. ইয়াক ভিজাই মিশ্ৰণ কৰক, কেতিয়াও স্প্ৰে নকৰিব, respirator পিন্ধক আৰু ভিজাই পৰিষ্কাৰ কৰক. Lead-গ্লেজৰ পাত্ৰ খাদ্য আৰু পানীয়ৰ পৰা আঁতৰাই ৰাখক, যদিহে জ্বলা বস্তুটোৰ laboratory leach test পাছ নকৰে.",
+      "help": "Lead শ্বাসত ল'লে বা গিলিলে বিষাক্ত আৰু শৰীৰত জমা হয়, আৰু lead গ্লেজে ইয়াক খাদ্য আৰু পানীয়লৈ মুক্ত কৰিব পাৰে; কোনো গণনাই ক'ব নোৱাৰে যে fired piece এটাই ইয়াক মুক্ত কৰে নে নকৰে. অফ থাকোঁতে, যিবোৰ recipe ত ইতিমধ্যে lead আছে সেইবোৰ আগৰ দৰেই খোল খায়.",
+      "warning": "Lead কেৱল frit হিচাপে ব্যৱহাৰ কৰক, কেতিয়াও কেঁচা ৰঙা, বগা বা হালধীয়া lead বা litharge হিচাপে নহয়. ইয়াক ভিজাই মিশ্ৰণ কৰক, কেতিয়াও স্প্ৰে নকৰিব, respirator পিন্ধক আৰু ভিজাই পৰিষ্কাৰ কৰক. যেতিয়ালৈকে fired piece টোৰ laboratory leach test পাছ নহয়, তেতিয়ালৈকে lead-গ্লেজৰ পাত্ৰ খাদ্য আৰু পানীয়ৰ পৰা আঁতৰাই ৰাখক.",
       "turnOn": "Lead অন কৰক",
       "keepOff": "অফ ৰাখক"
     },
@@ -533,7 +533,7 @@
   },
   "apps": {
     "title": "সংযুক্ত apps",
-    "lead": "সহায়ক, script আৰু app সমূহ যিবোৰে আপোনাৰ record লৈ যাব পাৰে. প্ৰতিটোৱে কি কৰিছিল চাওক, Trash ত পঠোৱা বস্তু ঘূৰাই আনক, আৰু যেতিয়াই ইচ্ছা কৰে ইয়াক বন্ধ কৰক.",
+    "lead": "সহায়ক, script আৰু app সমূহ যিবোৰে আপোনাৰ record সমূহত প্ৰৱেশ কৰিব পাৰে. প্ৰতিটোৱে কি কৰিছিল চাওক, ই Trash লৈ পঠোৱা বস্তু ঘূৰাই আনক, আৰু যেতিয়াই ইচ্ছা কৰে ইয়াক বন্ধ কৰক.",
     "listHeading": "আপোনাৰ সংযুক্ত apps আৰু access token",
     "listLabel": "সংযুক্ত apps আৰু access token",
     "makeToken": "এটা access token বনাওক",

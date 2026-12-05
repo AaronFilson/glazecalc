@@ -69,7 +69,7 @@ Toto sú všeobecné pravidlá prevencie otráv, použité na glazúry. Žiadna 
 
 - Suché suroviny majte zamknuté: v skrinke alebo v miestnosti, garáži či kôlni, ktorá sa zamyká. Vysoká polica pomôže, ale deti lezú. Ak môžete spočiatku zamknúť len niekoľko vecí, začnite rozpustnými surovinami a farbivami.
 - Suroviny uchovávajte v pôvodných vreciach alebo nádobách. Ak niektorú presypete do inej nádoby, označte ju názvom presne tak, ako je napísaný na vreci.
-- Nikdy nepoužívajte na suroviny na glazúry nádoby od jedla alebo nápojov (kelímky od jogurtu, poháre, fľaše), ani označené. Dieťa vie, čo býva v kelímku od jogurtu.
+- Nikdy nepoužívajte na suroviny na glazúry nádoby od jedla alebo nápojov (tégliky od jogurtu, poháre, fľaše), ani označené. Dieťa vie, čo býva v tégliku od jogurtu.
 - Náradie z dielne (naberačky, lyžice, metličky, sitá, váhy) nechávajte v dielni. Nikdy nepoužívajte kuchynské náradie na glazúru ani náradie na glazúru na jedlo.
 - Namiešané glazúry uchovávajte v označených vedrách so zatvorenými vekami.
 - Kartu bezpečnostných údajov každej suroviny majte uloženú pri nej, na papieri alebo v telefóne.
@@ -217,7 +217,7 @@ Domáce testy sú sporné. Podľa FDA môžu domáce sady so stieracími tampón
 - Kyslé jedlá ani nápoje (citrusy, paradajky, ocot, ovocné šťavy, víno) neuchovávajte v nádobách s glazúrou, ktorú ste nedali otestovať.
 - Kusy s trhlinkami nepoužívajte na jedlo.
 - Skúšobné doštičky{{en: test tiles}} a pokusy zostávajú v dielni, nikdy nie v kuchyni, v debničke s hračkami ani v miske zvieraťa.
-- Dávajte pozor aj na inú keramiku. FDA radí opatrnosť pri ručne robených alebo primitívne vyzerajúcich kusoch, starožitnostiach, poškodených alebo opotrebovaných kusoch, úlovkoch z bleších trhov a pri jasne oranžovom, červenom alebo žltom dekore.
+- Dávajte pozor aj na inú keramiku. FDA radí opatrnosť pri ručne robených alebo primitívne vyzerajúcich kusoch, starožitnostiach, poškodených alebo opotrebovaných kusoch, úlovkoch z blších trhov a pri jasne oranžovom, červenom alebo žltom dekore.
 - Ak dieťa používalo keramiku, o ktorej teraz pochybujete, FDA radí poradiť sa s lekárom o meraní hladiny olova v krvi.
 
 Viac o tom, ako sa glazúry tavia, prečo sa z niektorých kovy vylúhujú a čo znamenajú limity, nájdete v návode [Glazovanie od základov](/guides/glazing-basics).

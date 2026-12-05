@@ -1,0 +1,249 @@
+{
+  "language": "uz",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.manyMaterials#230",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "safety_meaning",
+      "english": "This recipe has {count, plural, one {# base material} other {# base materials}}. Most published glazes have 4 to 6, and fewer than 1 in 25 have 8 or more; each one is another material to buy, store and weigh.",
+      "backTranslation": "This recipe has {count} base materials. Most published glazes have 4 to 6, and only 1 in 25 has 8 or more; each one is another material to buy, store and weigh.",
+      "translated": "Ushbu retseptda {count, plural, one {# ta asosiy material} other {# ta asosiy material}} bor. Nashr etilgan sirlarning koʻpchiligida 4 dan 6 tagacha boʻladi va 25 tadan 1 tasidagina 8 ta yoki undan koʻp boʻladi; har biri sotib olish, saqlash va tortish kerak boʻlgan yana bir materialdir.",
+      "proposedFix": "Ushbu retseptda {count, plural, one {# ta asosiy material} other {# ta asosiy material}} bor. Nashr etilgan sirlarning koʻpchiligida 4 dan 6 tagacha boʻladi va 25 tadan 1 tasidan ham kamrogʻida 8 ta yoki undan koʻp boʻladi; har biri sotib olish, saqlash va tortish kerak boʻlgan yana bir materialdir.",
+      "rationale": "Strict upper bound 'fewer than 1 in 25' (< 4%) rendered as exact 'only 1 in 25' ('25 tadan 1 tasidagina')."
+    },
+    {
+      "id": "guide:home-safety:most-dangerous#818",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The same sheet warns that it \"May be fatal if inhaled\"",
+      "backTranslation": "The same sheet warns that it \"May be fatal if [they] are inhaled\"",
+      "translated": "Xuddi shu varaqa u «Nafas bilan yutilsalar oʻlimga olib kelishi mumkin»ligi",
+      "proposedFix": "Xuddi shu varaqa u «Nafas bilan yutilsa oʻlimga olib kelishi mumkin»ligi",
+      "rationale": "Ungrammatical 3rd-person plural passive 'yutilsalar' for singular substance potassium dichromate; should be 'yutilsa'."
+    },
+    {
+      "id": "guide:safe-mixing:cleaning#830",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "safety_meaning",
+      "english": "As Digitalfire puts it, \"one should not confuse barium carbonate with table sugar when preparing coffee\".",
+      "backTranslation": "As Digitalfire puts it, \"one should not confuse barium carbonate with table salt/sugar when preparing coffee\".",
+      "translated": "Digitalfire ta’biri bilan aytganda, «kofe tayyorlayotganda bariy karbonatni osh tuzi/shakar bilan adashtirib yubormaslik kerak».",
+      "proposedFix": "Digitalfire ta’biri bilan aytganda, «kofe tayyorlayotganda bariy karbonatni shakar bilan adashtirib yubormaslik kerak».",
+      "rationale": "Spurious translator hedge 'osh tuzi/shakar' ('table salt/sugar') inserted into a direct quote for 'table sugar'."
+    },
+    {
+      "id": "guide:safe-mixing:materials#833",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "\"Highly toxic by inhalation or ingestion\" / may cause cancer if breathed in / vanadium \"highly toxic by inhalation\" / Lithium carbonate: \"Highly toxic by inhalation\"",
+      "backTranslation": "4 occurrences of ungrammatical 3pl passive 'nafas bilan yutilsalar' ('if [they] are inhaled') in the hazard table.",
+      "translated": "4 occurrences of 'yutilsalar' in the Materials that need most care table (Lead, Cobalt, Antimony/Vanadium, Lithium rows).",
+      "proposedFix": "Replace all 4 occurrences of 'yutilsalar' with 'yutilsa' using the 4 exact substring pairs below.",
+      "rationale": "Systematic ungrammatical 3rd-person plural passive 'yutilsalar' instead of standard singular passive 'yutilsa' across 4 GHS inhalation statements."
+    },
+    {
+      "id": "i18n-json:records:lead-free-calcium-borosilicate-frit-ferro-1c8l6rb#420",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Lead-free calcium borosilicate frit, Ferro Australia''s version of US Frit 3124 but with less alumina. It is a common base for earthenware glazes, including clear glazes over underglaze, at 1040-1100°C (Walker; expansion 74 x10^-7). Australian and NZ suppliers now sell US Ferro 3124 as its replacement; 3124 has more alumina, so a recipe written for 4124 may need a little less kaolin.",
+      "backTranslation": "... Australian and New Zealand suppliers now sell US Ferro 3124 as its replacment [typo] ...",
+      "translated": "Qoʻrgʻoshinsiz kalsiy borosilikat frittasi, Ferro Australia ning AQSH Frit 3124 versiyasi, ammo glinozemi kamroq. 1040–1100 °C da sir osti boʻyogʻi ustidagi shaffof sirlarni ham oʻz ichiga olgan sopol sirlari uchun keng tarqalgan asos (Walker; kengayish 74 x10^-7). Avstraliya va Yangi Zelandiya yetkazib beruvchilari endi uning oʻrnbosari sifatida AQSH Ferro 3124 ni sotadilar; 3124 da glinozem koʻproq, shuning uchun 4124 uchun yozilgan retseptga biroz kamroq kaolin kerak boʻlishi mumkin.",
+      "proposedFix": "Qoʻrgʻoshinsiz kalsiy borosilikat frittasi, Ferro Australia ning AQSH Frit 3124 versiyasi, ammo glinozemi kamroq. 1040–1100 °C da sir osti boʻyogʻi ustidagi shaffof sirlarni ham oʻz ichiga olgan sopol sirlari uchun keng tarqalgan asos (Walker; kengayish 74 x10^-7). Avstraliya va Yangi Zelandiya yetkazib beruvchilari endi uning oʻrinbosari sifatida AQSH Ferro 3124 ni sotadilar; 3124 da glinozem koʻproq, shuning uchun 4124 uchun yozilgan retseptga biroz kamroq kaolin kerak boʻlishi mumkin.",
+      "rationale": "Spelling typo 'oʻrnbosari' -> 'oʻrinbosari'."
+    },
+    {
+      "id": "i18n-json:records:historical-biogenic-amorphous-silica-ash-produced-1nm3qs6#446",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying the high-silica backbone of traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are from XRF analysis of one sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "backTranslation": "Semantically accurate; uses U+02BC instead of U+2019 for tutuq belgisi in 'anʼanaviy' and 'taʼminlaydi'.",
+      "translated": "Tarixiy: Vyetnam sholi qobigʻini yoqish orqali olinadigan biogen amorf kremnezem kuli boʻlib, anʼanaviy Bát Tràng men tro va men rạn kul sirlarining yuqori kremnezemli asosini taʼminlaydi. Tabiiy kul partiyadan partiyaga farq qiladi; oksid qiymatlari Vyetnam sholi qobigʻi kulining bitta namunasi XRF tahlilidan olingan (Pham et al., 2017).",
+      "proposedFix": "Tarixiy: Vyetnam sholi qobigʻini yoqish orqali olinadigan biogen amorf kremnezem kuli boʻlib, an’anaviy Bát Tràng men tro va men rạn kul sirlarining yuqori kremnezemli asosini ta’minlaydi. Tabiiy kul partiyadan partiyaga farq qiladi; oksid qiymatlari Vyetnam sholi qobigʻi kulining bitta namunasi XRF tahlilidan olingan (Pham et al., 2017).",
+      "rationale": "Uses U+02BC ('ʼ') instead of uz.md-prescribed U+2019 ('’') for tutuq belgisi in 'an’anaviy' and 'ta’minlaydi'."
+    },
+    {
+      "id": "i18n-json:records:historical-an-iron-bearing-nigerian-stoneware-vhvdhl#448",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew''s Abuja Pottery Training Centre. Adds alumina, suspension, and natural iron color to high-fire reduction glazes.",
+      "backTranslation": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew's Abuja Pottery Training Centre. Adds alumina, suspension stability, and natural iron color to high-fire reduction glazes.",
+      "translated": "Tarixiy: Maykl Kardyuning (Michael Cardew) Abuja kulolchilik oʻquv markazi (Abuja Pottery Training Centre) bilan bogʻliq temirli Nigeriya toshsimon keramika gili. Yuqori haroratli tiklanish (reduction) sirlariga glinozyom, suspenziya barqarorligi va tabiiy temir rangini qoʻshadi.",
+      "proposedFix": "Tarixiy: Maykl Kardyuning (Michael Cardew) Abuja kulolchilik oʻquv markazi (Abuja Pottery Training Centre) bilan bogʻliq temirli Nigeriya toshsimon keramika gili. Yuqori haroratli tiklanish (reduction) sirlariga glinozem, suspenziya barqarorligi va tabiiy temir rangini qoʻshadi.",
+      "rationale": "Russian phonetic spelling 'glinozyom' instead of uz.md glossary 'glinozem'."
+    },
+    {
+      "id": "i18n-json:records:danger-fluorsid-synthetic-cryolite-sds-h332-1ulx028#280",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Fluorsid synthetic cryolite SDS): H332 harmful if inhaled; H362 may harm breast-fed children; H372 damages lungs and bones (skeletal fluorosis) through repeated exposure; H411 toxic to aquatic life; releases fluorine in firing, so ventilate the kiln.",
+      "backTranslation": "... H332 harmful if [they] are inhaled ...",
+      "translated": "Xavf (Fluorsid sintetik krioliti SDS): H332 nafas bilan yutilsalar zararli; H362 emizikli bolalarga zarar yetkazishi mumkin; H372 takroriy ta’sir orqali oʻpka va suyaklarga zarar yetkazadi (skelet flyuorozi); H411 suv organizmlari uchun zaharli; pishirishda ftor chiqaradi, shuning uchun xumdonni shamollating.",
+      "proposedFix": "Xavf (Fluorsid sintetik krioliti SDS): H332 nafas bilan yutilsa zararli; H362 emizikli bolalarga zarar yetkazishi mumkin; H372 takroriy ta’sir orqali oʻpka va suyaklarga zarar yetkazadi (skelet flyuorozi); H411 suv organizmlari uchun zaharli; pishirishda ftor chiqaradi, shuning uchun xumdonni shamollating.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:warning-seaforth-mineral-ore-sds-acid-1e8evv8#290",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Warning (Seaforth Mineral & Ore SDS, acid grade): may be harmful if swallowed or inhaled and may irritate skin, eyes and airways; 0.09–2.8% crystalline silica; releases fluorine in firing.",
+      "backTranslation": "... may be harmful if swallowed or if [they] are inhaled ...",
+      "translated": "Ogohlantirish (Seaforth Mineral & Ore SDS, kislotali navi): yutib yuborilsa yoki nafas bilan yutilsalar zararli boʻlishi hamda teri, koʻz va nafas yoʻllarini ta’sirlantirishi mumkin; 0,09–2,8% kristall kremniy dioksidi; pishirishda ftor chiqaradi.",
+      "proposedFix": "Ogohlantirish (Seaforth Mineral & Ore SDS, kislotali navi): yutib yuborilsa yoki nafas bilan yutilsa zararli boʻlishi hamda teri, koʻz va nafas yoʻllarini ta’sirlantirishi mumkin; 0,09–2,8% kristall kremniy dioksidi; pishirishda ftor chiqaradi.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-fisher-uk-sds-h272-oxidiser-13f3sgy#309",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Fisher UK SDS): H272 oxidiser; H301 toxic if swallowed; H312 harmful in contact with skin; H330 fatal if inhaled; H314 causes severe burns; H317/H334 skin and respiratory sensitiser; H340 may cause genetic defects; H350 may cause cancer; H360FD may damage fertility or the unborn child; H372 causes organ damage; H410 very toxic to aquatic life.",
+      "backTranslation": "... H330 fatal if [they] are inhaled ...",
+      "translated": "Xavf (Fisher UK SDS): H272 oksidlovchi; H301 yutib yuborilsa zaharli; H312 teriga tekkanda zararli; H330 nafas bilan yutilsalar oʻlimga olib keladi; H314 ogʻir kuyishlarga olib keladi; H317/H334 teri va nafas yoʻllari sensibilizatori; H340 irsiy nuqsonlarga olib kelishi mumkin; H350 saratonga olib kelishi mumkin; H360FD nasldorlikka yoki tugʻilmagan bolaga zarar yetkazishi mumkin; H372 a’zolarga zarar yetkazadi; H410 suv organizmlari uchun juda zaharli.",
+      "proposedFix": "Xavf (Fisher UK SDS): H272 oksidlovchi; H301 yutib yuborilsa zaharli; H312 teriga tekkanda zararli; H330 nafas bilan yutilsa oʻlimga olib keladi; H314 ogʻir kuyishlarga olib keladi; H317/H334 teri va nafas yoʻllari sensibilizatori; H340 irsiy nuqsonlarga olib kelishi mumkin; H350 saratonga olib kelishi mumkin; H360FD nasldorlikka yoki tugʻilmagan bolaga zarar yetkazishi mumkin; H372 a’zolarga zarar yetkazadi; H410 suv organizmlari uchun juda zaharli.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-fisher-uk-sds-pb3o4-h302-2544rq#311",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Fisher UK SDS, Pb3O4): H302+H332 harmful if swallowed or inhaled; H351 suspected of causing cancer; H360Df may damage the unborn child; H362 may harm breast-fed children; H372 causes organ damage through repeated exposure; H410 very toxic to aquatic life.",
+      "backTranslation": "... H302+H332 harmful if swallowed or if [they] are inhaled ...",
+      "translated": "Xavf (Fisher UK SDS, Pb3O4): H302+H332 yutib yuborilsa yoki nafas bilan yutilsalar zararli; H351 saratonga olib kelishi gumon qilinadi; H360Df tugʻilmagan bolaga zarar yetkazishi mumkin; H362 emizikli bolalarga zarar yetkazishi mumkin; H372 takroriy ta’sir orqali a’zolarga zarar yetkazadi; H410 suv organizmlari uchun juda zaharli.",
+      "proposedFix": "Xavf (Fisher UK SDS, Pb3O4): H302+H332 yutib yuborilsa yoki nafas bilan yutilsa zararli; H351 saratonga olib kelishi gumon qilinadi; H360Df tugʻilmagan bolaga zarar yetkazishi mumkin; H362 emizikli bolalarga zarar yetkazishi mumkin; H372 takroriy ta’sir orqali a’zolarga zarar yetkazadi; H410 suv organizmlari uchun juda zaharli.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-fisher-uk-sds-basic-lead-io9skd#312",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Fisher UK SDS, basic lead carbonate): H302+H332 harmful if swallowed or inhaled; H360Df may damage the unborn child, suspected of damaging fertility; H373 may cause organ damage through repeated exposure; H410 very toxic to aquatic life.",
+      "backTranslation": "... H302+H332 harmful if swallowed or if [they] are inhaled ...",
+      "translated": "Xavf (Fisher UK SDS, asosiy qoʻrgʻoshin karbonat): H302+H332 yutib yuborilsa yoki nafas bilan yutilsalar zararli; H360Df tugʻilmagan bolaga zarar yetkazishi mumkin, nasldorlikka zarar yetkazishi gumon qilinadi; H373 takroriy ta’sir orqali a’zolarga zarar yetkazishi mumkin; H410 suv organizmlari uchun juda zaharli.",
+      "proposedFix": "Xavf (Fisher UK SDS, asosiy qoʻrgʻoshin karbonat): H302+H332 yutib yuborilsa yoki nafas bilan yutilsa zararli; H360Df tugʻilmagan bolaga zarar yetkazishi mumkin, nasldorlikka zarar yetkazishi gumon qilinadi; H373 takroriy ta’sir orqali a’zolarga zarar yetkazishi mumkin; H410 suv organizmlari uchun juda zaharli.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-carl-roth-sds-lead-ii-gu86j#313",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Carl Roth SDS, lead(II) oxide): H302+H332 harmful if swallowed or inhaled; H351 suspected of causing cancer; H360Df may damage the unborn child; H362 may harm breast-fed children; H372 damages kidneys, nervous system and blood-forming system; H410 very toxic to aquatic life.",
+      "backTranslation": "... H302+H332 harmful if swallowed or if [they] are inhaled ...",
+      "translated": "Xavf (Carl Roth SDS, qoʻrgʻoshin(II) oksidi): H302+H332 yutib yuborilsa yoki nafas bilan yutilsalar zararli; H351 saratonga olib kelishi gumon qilinadi; H360Df tugʻilmagan bolaga zarar yetkazishi mumkin; H362 emizikli bolalarga zarar yetkazishi mumkin; H372 buyraklar, asab tizimi va qon hosil qiluvchi tizimga zarar yetkazadi; H410 suv organizmlari uchun juda zaharli.",
+      "proposedFix": "Xavf (Carl Roth SDS, qoʻrgʻoshin(II) oksidi): H302+H332 yutib yuborilsa yoki nafas bilan yutilsa zararli; H351 saratonga olib kelishi gumon qilinadi; H360Df tugʻilmagan bolaga zarar yetkazishi mumkin; H362 emizikli bolalarga zarar yetkazishi mumkin; H372 buyraklar, asab tizimi va qon hosil qiluvchi tizimga zarar yetkazadi; H410 suv organizmlari uchun juda zaharli.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:contains-lead-pbo-about-65-cock-7wgj88#403",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "CONTAINS LEAD (PbO about 65%). Cock Keramiek marks it ''Gevaarlijke stof''. Lead frits are classified in the EU as Repr. 1A and STOT RE 1. Reimbold & Strick''s SDS for its lead frit A 1316 P lists: H302+H332 (harmful if swallowed or inhaled), H351 (suspected of causing cancer), H360Df (may damage the unborn child; suspected of damaging fertility), H372 (damages organs through prolonged exposure) and H410 (very toxic to aquatic life). Use it only with dust control, gloves and good hygiene, and keep it away from children and food areas. Lab-test any glaze made with it for lead release before it is used on food or drink surfaces.",
+      "backTranslation": "... H302+H332 (harmful if swallowed or if [they] are inhaled) ...",
+      "translated": "TARKIBIDA QOʻRGʻOSHIN BOR (PbO taxminan 65%). Cock Keramiek uni «Gevaarlijke stof» deb belgilaydi. Qoʻrgʻoshin frittalari YeIda Repr. 1A va STOT RE 1 sifatida tasniflanadi. Reimbold & Strick ning A 1316 P qoʻrgʻoshin frittasi uchun SDS varaqasida quyidagilar keltirilgan: H302+H332 (yutib yuborilsa yoki nafas bilan yutilsalar zararli), H351 (saratonga olib kelishi gumon qilinadi), H360Df (tugʻilmagan bolaga zarar yetkazishi mumkin; nasldorlikka zarar yetkazishi gumon qilinadi), H372 (uzoq muddatli ta’sir orqali a’zolarga zarar yetkazadi) va H410 (suv organizmlari uchun juda zaharli). Undan faqat chang nazorati, qoʻlqoplar va yaxshi gigiyena bilan foydalaning hamda bolalar va oziq-ovqat joylaridan uzoq tuting. Oziq-ovqat yoki ichimlik yuzalarida ishlatishdan oldin u bilan tayyorlangan har qanday sirni qoʻrgʻoshin chiqishiga laboratoriyada sinab koʻring.",
+      "proposedFix": "TARKIBIDA QOʻRGʻOSHIN BOR (PbO taxminan 65%). Cock Keramiek uni «Gevaarlijke stof» deb belgilaydi. Qoʻrgʻoshin frittalari YeIda Repr. 1A va STOT RE 1 sifatida tasniflanadi. Reimbold & Strick ning A 1316 P qoʻrgʻoshin frittasi uchun SDS varaqasida quyidagilar keltirilgan: H302+H332 (yutib yuborilsa yoki nafas bilan yutilsa zararli), H351 (saratonga olib kelishi gumon qilinadi), H360Df (tugʻilmagan bolaga zarar yetkazishi mumkin; nasldorlikka zarar yetkazishi gumon qilinadi), H372 (uzoq muddatli ta’sir orqali a’zolarga zarar yetkazadi) va H410 (suv organizmlari uchun juda zaharli). Undan faqat chang nazorati, qoʻlqoplar va yaxshi gigiyena bilan foydalaning hamda bolalar va oziq-ovqat joylaridan uzoq tuting. Oziq-ovqat yoki ichimlik yuzalarida ishlatishdan oldin u bilan tayyorlangan har qanday sirni qoʻrgʻoshin chiqishiga laboratoriyada sinab koʻring.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:contains-lead-pbo-about-79-reimbold-t25l8v#405",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "CONTAINS LEAD (PbO about 79%). Reimbold & Strick''s SDS for A 1316 P (rev. 1.07, 2019) classifies it as Repr. 1A and STOT RE 1: H302+H332 (harmful if swallowed or inhaled), H351 (suspected of causing cancer), H360Df (may damage the unborn child; suspected of damaging fertility), H372 (damages organs through prolonged exposure) and H410 (very toxic to aquatic life). Use it only with dust control, gloves and good hygiene. Lab-test any glaze made with it for lead release before it is used on food or drink surfaces.",
+      "backTranslation": "... H302+H332 (harmful if swallowed or if [they] are inhaled) ...",
+      "translated": "TARKIBIDA QOʻRGʻOSHIN BOR (PbO taxminan 79%). Reimbold & Strick ning A 1316 P uchun SDS varaqasi (rev. 1.07, 2019) uni Repr. 1A va STOT RE 1 sifatida tasniflaydi: H302+H332 (yutib yuborilsa yoki nafas bilan yutilsalar zararli), H351 (saratonga olib kelishi gumon qilinadi), H360Df (tugʻilmagan bolaga zarar yetkazishi mumkin; nasldorlikka zarar yetkazishi gumon qilinadi), H372 (uzoq muddatli ta’sir orqali a’zolarga zarar yetkazadi) va H410 (suv organizmlari uchun juda zaharli). Undan faqat chang nazorati, qoʻlqoplar va yaxshi gigiyena bilan foydalaning. Oziq-ovqat yoki ichimlik yuzalarida ishlatishdan oldin u bilan tayyorlangan har qanday sirni qoʻrgʻoshin chiqishiga laboratoriyada sinab koʻring.",
+      "proposedFix": "TARKIBIDA QOʻRGʻOSHIN BOR (PbO taxminan 79%). Reimbold & Strick ning A 1316 P uchun SDS varaqasi (rev. 1.07, 2019) uni Repr. 1A va STOT RE 1 sifatida tasniflaydi: H302+H332 (yutib yuborilsa yoki nafas bilan yutilsa zararli), H351 (saratonga olib kelishi gumon qilinadi), H360Df (tugʻilmagan bolaga zarar yetkazishi mumkin; nasldorlikka zarar yetkazishi gumon qilinadi), H372 (uzoq muddatli ta’sir orqali a’zolarga zarar yetkazadi) va H410 (suv organizmlari uchun juda zaharli). Undan faqat chang nazorati, qoʻlqoplar va yaxshi gigiyena bilan foydalaning. Oziq-ovqat yoki ichimlik yuzalarida ishlatishdan oldin u bilan tayyorlangan har qanday sirni qoʻrgʻoshin chiqishiga laboratoriyada sinab koʻring.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:lead-frit-about-65-lead-oxide-1r8qgke#426",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "LEAD FRIT: about 65% lead oxide, held in glass. Lead compounds are toxic if swallowed or inhaled, can harm fertility and the unborn child, and damage organs with repeated exposure. Avoid all dust, wear a P2/P3 respirator, wash after use, and keep it away from food areas and children. Glazes made with it must be correctly formulated and fired, and lead release from functional ware should be tested by a laboratory.",
+      "backTranslation": "... Lead compounds are toxic if swallowed or if [they] are inhaled ...",
+      "translated": "QOʻRGʻOSHIN FRITTASI: taxminan 65% qoʻrgʻoshin oksidi, shishada ushlab turilgan. Qoʻrgʻoshin birikmalari yutib yuborilsa yoki nafas bilan yutilsalar zaharli, nasldorlikka va tugʻilmagan bolaga zarar yetkazishi hamda takroriy ta’sir bilan a’zolarga shikast yetkazishi mumkin. Har qanday changdan saqlaning, P2/P3 respirator taqing, ishlatgandan keyin yuving hamda oziq-ovqat joylari va bolalardan uzoq tuting. U bilan tayyorlangan sirlar toʻgʻri tuzilishi va pishirilishi shart hamda roʻzgʻor idishlaridan qoʻrgʻoshin chiqishi laboratoriya tomonidan sinovdan oʻtkazilishi lozim.",
+      "proposedFix": "QOʻRGʻOSHIN FRITTASI: taxminan 65% qoʻrgʻoshin oksidi, shishada ushlab turilgan. Qoʻrgʻoshin birikmalari yutib yuborilsa yoki nafas bilan yutilsa zaharli, nasldorlikka va tugʻilmagan bolaga zarar yetkazishi hamda takroriy ta’sir bilan a’zolarga shikast yetkazishi mumkin. Har qanday changdan saqlaning, P2/P3 respirator taqing, ishlatgandan keyin yuving hamda oziq-ovqat joylari va bolalardan uzoq tuting. U bilan tayyorlangan sirlar toʻgʻri tuzilishi va pishirilishi shart hamda roʻzgʻor idishlaridan qoʻrgʻoshin chiqishi laboratoriya tomonidan sinovdan oʻtkazilishi lozim.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' (asymmetrical with 'yutib yuborilsa') -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-potterycrafts-sds-h334-may-cause-1cd2pmc#452",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Potterycrafts SDS): H334 may cause allergy or asthma symptoms if inhaled; H412 harmful to aquatic life. Laguna''s US SDS adds H302 harmful if swallowed, H317 skin sensitizer and H351 suspected of causing cancer; some EU SDSs list H350i (may cause cancer by inhalation). Avoid breathing the dust.",
+      "backTranslation": "... H334 may cause allergy or asthma symptoms if [they] are inhaled ...",
+      "translated": "Xavf (Potterycrafts SDS): H334 nafas bilan yutilsalar allergiya yoki astma alomatlarini keltirib chiqarishi mumkin; H412 suv organizmlari uchun zararli. Laguna ning AQSH SDS varaqasi H302 yutib yuborilsa zararli, H317 teri sensibilizatori va H351 saratonga olib kelishi gumon qilinadi deb qoʻshadi; ayrim YeI SDS varaqalari H350i (nafas olish orqali saratonga olib kelishi mumkin) ni koʻrsatadi. Changini nafas olishdan saqlaning.",
+      "proposedFix": "Xavf (Potterycrafts SDS): H334 nafas bilan yutilsa allergiya yoki astma alomatlarini keltirib chiqarishi mumkin; H412 suv organizmlari uchun zararli. Laguna ning AQSH SDS varaqasi H302 yutib yuborilsa zararli, H317 teri sensibilizatori va H351 saratonga olib kelishi gumon qilinadi deb qoʻshadi; ayrim YeI SDS varaqalari H350i (nafas olish orqali saratonga olib kelishi mumkin) ni koʻrsatadi. Changini nafas olishdan saqlaning.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-potterycrafts-sds-matching-the-eu-m8ctuc#453",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Potterycrafts SDS, matching the EU harmonised classification): H302 harmful if swallowed; H332 harmful if inhaled; H317 may cause an allergic skin reaction; H334 may cause allergy or asthma symptoms if inhaled; H341 suspected of causing genetic defects; H350i may cause cancer by inhalation; H360F may damage fertility; H400/H410 very toxic to aquatic life.",
+      "backTranslation": "... H332 harmful if [they] are inhaled ... H334 may cause allergy or asthma symptoms if [they] are inhaled ...",
+      "translated": "Xavf (Potterycrafts SDS, YeI uygʻunlashtirilgan tasnifiga mos): H302 yutib yuborilsa zararli; H332 nafas bilan yutilsalar zararli; H317 allergik teri reaksiyasiga olib kelishi mumkin; H334 nafas bilan yutilsalar allergiya yoki astma alomatlarini keltirib chiqarishi mumkin; H341 irsiy nuqsonlarga olib kelishi gumon qilinadi; H350i nafas olish orqali saratonga olib kelishi mumkin; H360F nasldorlikka zarar yetkazishi mumkin; H400/H410 suv organizmlari uchun juda zaharli.",
+      "proposedFix": "Xavf (Potterycrafts SDS, YeI uygʻunlashtirilgan tasnifiga mos): H302 yutib yuborilsa zararli; H332 nafas bilan yutilsa zararli; H317 allergik teri reaksiyasiga olib kelishi mumkin; H334 nafas bilan yutilsa allergiya yoki astma alomatlarini keltirib chiqarishi mumkin; H341 irsiy nuqsonlarga olib kelishi gumon qilinadi; H350i nafas olish orqali saratonga olib kelishi mumkin; H360F nasldorlikka zarar yetkazishi mumkin; H400/H410 suv organizmlari uchun juda zaharli.",
+      "rationale": "2 occurrences of ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:warning-potterycrafts-sds-also-laguna-prince-wthn48#462",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Warning (Potterycrafts SDS; also Laguna/Prince BrickOx SDS; EU harmonised): H302 harmful if swallowed; H332 harmful if inhaled. Ore grades may also contain crystalline silica. Manganese fumes at high temperatures, so vent the kiln.",
+      "backTranslation": "... H332 harmful if [they] are inhaled ...",
+      "translated": "Ogohlantirish (Potterycrafts SDS; shuningdek Laguna/Prince BrickOx SDS; YeI uygʻunlashtirilgan): H302 yutib yuborilsa zararli; H332 nafas bilan yutilsalar zararli. Ruda navlarida kristall kremniy dioksidi ham boʻlishi mumkin. Marganets yuqori haroratlarda bugʻlanadi, shuning uchun xumdonni shamollating.",
+      "proposedFix": "Ogohlantirish (Potterycrafts SDS; shuningdek Laguna/Prince BrickOx SDS; YeI uygʻunlashtirilgan): H302 yutib yuborilsa zararli; H332 nafas bilan yutilsa zararli. Ruda navlarida kristall kremniy dioksidi ham boʻlishi mumkin. Marganets yuqori haroratlarda bugʻlanadi, shuning uchun xumdonni shamollating.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-laguna-nickel-oxide-sds-ghs-1vgqp67#463",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Laguna nickel oxide SDS, GHS version 06/15): H317 may cause an allergic skin reaction; H334 may cause allergy or asthma symptoms if inhaled; H350 may cause cancer (EU: H350i, by inhalation); H372 causes lung damage through prolonged or repeated inhalation; H413 may cause long-lasting harm to aquatic life.",
+      "backTranslation": "... H334 may cause allergy or asthma symptoms if [they] are inhaled ...",
+      "translated": "Xavf (Laguna nikel oksidi SDS, GHS 06/15-versiyasi): H317 allergik teri reaksiyasiga olib kelishi mumkin; H334 nafas bilan yutilsalar allergiya yoki astma alomatlarini keltirib chiqarishi mumkin; H350 saratonga olib kelishi mumkin (YeI: H350i, nafas olish orqali); H372 uzoq muddatli yoki takroriy nafas olish orqali oʻpkaga zarar yetkazadi; H413 suv organizmlariga uzoq muddatli zarar yetkazishi mumkin.",
+      "proposedFix": "Xavf (Laguna nikel oksidi SDS, GHS 06/15-versiyasi): H317 allergik teri reaksiyasiga olib kelishi mumkin; H334 nafas bilan yutilsa allergiya yoki astma alomatlarini keltirib chiqarishi mumkin; H350 saratonga olib kelishi mumkin (YeI: H350i, nafas olish orqali); H372 uzoq muddatli yoki takroriy nafas olish orqali oʻpkaga zarar yetkazadi; H413 suv organizmlariga uzoq muddatli zarar yetkazishi mumkin.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-laguna-nickel-oxide-sds-ghs-wakl3h#464",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Laguna nickel oxide SDS, GHS version 06/15, which names calcined black nickel oxide grades A and F): H317 may cause an allergic skin reaction; H334 may cause allergy or asthma symptoms if inhaled; H350 may cause cancer (EU: H350i, by inhalation); H372 causes lung damage through prolonged or repeated inhalation; H413 may cause long-lasting harm to aquatic life.",
+      "backTranslation": "... H334 may cause allergy or asthma symptoms if [they] are inhaled ...",
+      "translated": "Xavf (A va F navli kalsinatsiyalangan qora nikel oksidini koʻrsatuvchi Laguna nikel oksidi SDS, GHS 06/15-versiyasi): H317 allergik teri reaksiyasiga olib kelishi mumkin; H334 nafas bilan yutilsalar allergiya yoki astma alomatlarini keltirib chiqarishi mumkin; H350 saratonga olib kelishi mumkin (YeI: H350i, nafas olish orqali); H372 uzoq muddatli yoki takroriy nafas olish orqali oʻpkaga zarar yetkazadi; H413 suv organizmlari uzoq muddatli zarar yetkazishi mumkin.",
+      "proposedFix": "Xavf (A va F navli kalsinatsiyalangan qora nikel oksidini koʻrsatuvchi Laguna nikel oksidi SDS, GHS 06/15-versiyasi): H317 allergik teri reaksiyasiga olib kelishi mumkin; H334 nafas bilan yutilsa allergiya yoki astma alomatlarini keltirib chiqarishi mumkin; H350 saratonga olib kelishi mumkin (YeI: H350i, nafas olish orqali); H372 uzoq muddatli yoki takroriy nafas olish orqali oʻpkaga zarar yetkazadi; H413 suv organizmlariga uzoq muddatli zarar yetkazishi mumkin.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    },
+    {
+      "id": "i18n-json:records:danger-h302-h332-harmful-if-swallowed-1e6l2ig#481",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger: H302+H332 harmful if swallowed or inhaled; H315; H317 skin sensitiser; H334 respiratory sensitiser; H341; H350i may cause cancer by inhalation; H360 may damage fertility or the unborn child; H372. The EU harmonised classification gives H360D (may damage the unborn child) and adds H400/H410 (aquatic). Avoid all dust.",
+      "backTranslation": "... H302+H332 harmful if swallowed or if [they] are inhaled ...",
+      "translated": "Xavf: H302+H332 yutib yuborilsa yoki nafas bilan yutilsalar zararli; H315; H317 teri sensibilizatori; H334 nafas yoʻllari sensibilizatori; H341; H350i nafas olish orqali saratonga olib kelishi mumkin; H360 nasldorlikka yoki tugʻilmagan bolaga zarar yetkazishi mumkin; H372. YeI uygʻunlashtirilgan tasnifi H360D (tugʻilmagan bolaga zarar yetkazishi mumkin) ni beradi va H400/H410 (suv organizmlari) ni qoʻshadi. Har qanday changdan saqlaning.",
+      "proposedFix": "Xavf: H302+H332 yutib yuborilsa yoki nafas bilan yutilsa zararli; H315; H317 teri sensibilizatori; H334 nafas yoʻllari sensibilizatori; H341; H350i nafas olish orqali saratonga olib kelishi mumkin; H360 nasldorlikka yoki tugʻilmagan bolaga zarar yetkazishi mumkin; H372. YeI uygʻunlashtirilgan tasnifi H360D (tugʻilmagan bolaga zarar yetkazishi mumkin) ni beradi va H400/H410 (suv organizmlari) ni qoʻshadi. Har qanday changdan saqlaning.",
+      "rationale": "Ungrammatical plural passive 'yutilsalar' -> 'yutilsa'."
+    }
+  ]
+}

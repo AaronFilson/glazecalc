@@ -1,0 +1,95 @@
+{
+  "language": "sr",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "guide:safe-mixing:the-main-hazard#827",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "register",
+      "english": "It can also cause **COPD** (chronic obstructive pulmonary disease: long-term bronchitis and emphysema), which smoking makes worse.",
+      "backTranslation": "It can also cause **COPD** [HOBP] (chronic obstructive pulmonary disease: long-term bronchitis and emphysema), which smoking makes worse.",
+      "translated": "Такође може изазвати **HOBP** (хроничну опструктивну болест плућа: дуготрајни бронхитис и емфизем), коју пушење погоршава.",
+      "proposedFix": "Такође може изазвати **ХОБП** (хроничну опструктивну болест плућа: дуготрајни бронхитис и емфизем), коју пушење погоршава.",
+      "rationale": "Uses Latin acronym HOBP inside Cyrillic prose (consistent with sr.md convention alongside VMA/SDS, but a native Serbian potter may prefer Cyrillic ХОБП in running Cyrillic text)."
+    },
+    {
+      "id": "i18n-json:records:high-alkali-almost-calcium-free-alkali-33s4ub#ext97",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "High-alkali, almost calcium-free alkali borosilicate frit with a little zinc and fluorine; high expansion, used for crackle and alkaline-color glazes. Fusion 1400 F, flow 1500 F, CTE 9.98 (Ferro 2008).",
+      "backTranslation": "High-alkali borosilicate frit with almost no calcium, a little zinc and fluorine; high expansion, used for crackle and alkaline-colored glazes. Melting point 1400 °F, flow temperature 1500 °F, COE [КТШ] 9.98 (Ferro 2008).",
+      "translated": "Високоалкална боросиликатна фрита готово без калцијума, са мало цинка и флуора; високо ширење, користи се за кракле и алкално обојене глазуре. Тачка топљења 1400 °F, температура течења 1500 °F, КТШ 9,98 (Ferro 2008).",
+      "proposedFix": "Високоалкална боросиликатна фрита готово без калцијума, са мало цинка и флуора; високо ширење, користи се за кракле и глазуре за алкалне боје. Тачка топљења 1400 °F, температура течења 1500 °F, КТШ 9,98 (Ferro 2008).",
+      "rationale": "Renders \"alkaline-color glazes\" as \"алкално обојене глазуре\" (\"alkaline-colored glazes\"); \"глазуре за алкалне боје\" more clearly expresses glazes formulated to bring out alkaline copper/cobalt colors."
+    },
+    {
+      "id": "famous-glaze:seger-porcelain:summary#fg118",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The classical German hard-paste porcelain glaze formulated by chemist Hermann August Seger at the Royal Porcelain Manufactory in Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Balancing potash feldspar, chalk, kaolin, and quartz, it became the foundational reference glaze for the Seger Unity Molecular Formula and European cone 9–10 porcelain.",
+      "backTranslation": "Classic German hard-paste porcelain glaze formulated by chemist Hermann August Seger at the Royal Porcelain Manufactory in Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Balancing potash feldspar, whiting [chalk], kaolin, and quartz, it became the baseline reference glaze for the Seger unity molecular formula and European cone 9–10 porcelain.",
+      "translated": "Класична немачка глазура за тврди порцелан коју је формулисао хемичар Херман Аугуст Зегер у Краљевској мануфактури порцелана у Берлину (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Уравнотежујући калијумски фелдспат, креду, каолин и кварц, постала је основна референтна глазура за Зегерову јединичну молекуларну формулу и европски порцелан купе 9–10.",
+      "proposedFix": "Класична немачка глазура за тврди порцелан коју је формулисао хемичар Херман Аугуст Зегер у Краљевској мануфактури порцелана у Берлину (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Уравнотежујући калијумски фелдспат, креду, каолин и кварц, постала је основна референтна глазура за Зегерову јединичну молекулску формулу и европски порцелан купе 9–10.",
+      "rationale": "Uses \"молекуларну\" instead of sr.md §1/§2.1 standard Serbian chemistry adjective \"молекулску\" (\"јединичну молекулску формулу\")."
+    },
+    {
+      "id": "famous-glaze:egyptian-faience:summary#fg34",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Ancient Egypt's signature copper-colored soda-lime-silica glaze over a sintered ground-quartz body (Egyptian faience, known in antiquity as tjehnet, meaning gleaming or dazzling). Using Wadi Natrun natron or coastal plant ash as alkali flux around 850–950 °C via application, efflorescence, or cementation, Egyptian workshops created vivid turquoise glazes long before clay-body stoneware. Because Ptolemaic/Roman copper glazes occasionally contain minor lead oxide (0.25 wt% PbO in Sample 1 of Ali et al., 2022), the historical analysis is presented as history only alongside a modern lead-free alkaline frit turquoise version.",
+      "backTranslation": "Characteristic copper-colored sodium-calcium-silicate glaze of ancient Egypt over a sintered body [lit. \"тела\"] of ground quartz (Egyptian faience, known in antiquity as tjehnet, meaning gleaming or dazzling). Using natron from Wadi El Natrun or coastal plant ash as an alkaline flux around 850–950 °C by application, efflorescence, or cementation, Egyptian workshops created vivid turquoise glazes long before clay stoneware. Because Ptolemaic and Roman copper glazes occasionally contain minor amounts of lead oxide (0.25 wt% PbO in sample 1 in Ali et al., 2022), the historical analysis is displayed only as history alongside a modern lead-free alkaline-frit turquoise version.",
+      "translated": "Карактеристична бакарно обојена натријум-калцијум-силикатна глазура старог Египта преко синтерованог тела од млевеног кварца (египатски фајанс, у антици познат као tjehnet, што значи блистав или заслепљујући). Користећи натрон из Вади Натруна или пепео приобалног биља као алкални топитељ око 850–950 °C наношењем, цветањем (ефлоресценцијом) или цементацијом, египатске радионице су стварале живе тиркизне глазуре много пре глиненог каменог посуђа. Пошто птолемејске и римске бакарне глазуре повремено садрже мање количине олово-оксида (0,25 мас. % PbO у узорку 1 код Ali et al., 2022), историјска анализа је приказана само као историја уз савремену безоловну тиркизну верзију са алкалном фритом.",
+      "proposedFix": "Карактеристична бакарно обојена натријум-калцијум-силикатна глазура старог Египта преко синтероване масе од млевеног кварца (египатски фајанс, у антици познат као tjehnet, што значи блистав или заслепљујући). Користећи натрон из Вади Натруна или пепео приобалног биља као алкални топитељ око 850–950 °C наношењем, цветањем (ефлоресценцијом) или цементацијом, египатске радионице су стварале живе тиркизне глазуре много пре каменине. Пошто птолемејске и римске бакарне глазуре повремено садрже мање количине олово-оксида (0,25 мас. % PbO у узорку 1 код Ali et al., 2022), историјска анализа је приказана само као историја уз савремену безоловну тиркизну верзију са алкалном фритом.",
+      "rationale": "Uses \"тела\" (\"body\") and \"глиненог каменог посуђа\" (\"clay-body stoneware\") where sr.md §2.3 prefers \"маса\" and \"каменина\"."
+    },
+    {
+      "id": "famous-glaze:gzhel-porcelain:summary#fg41",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A clear, high-temperature feldspathic aluminosilicate glaze applied over underglaze cobalt blue painting on hard-paste Gzhel porcelain. Fluxed by lime, magnesia, potash, and soda without lead, it matures with the porcelain body into a durable glassy surface.",
+      "backTranslation": "Clear high-temperature feldspathic aluminosilicate glaze applied over underglaze cobalt-blue painting on hard-paste Gzhel porcelain. Fluxed with lime, magnesia, potash, and soda without lead, it matures together with the porcelain body [lit. \"телом\"] into a durable glassy surface.",
+      "translated": "Прозирна високотемпературна фелдспатска алумосиликатна глазура која се наноси преко подглазурног кобалтно плавог сликарства на тврдом гжељском порцелану. Топљена кречом, магнезијом, поташом и содом без олова, сазрева заједно са порцеланским телом у издржљиву стакласту површину.",
+      "proposedFix": "Прозирна високотемпературна фелдспатска алумосиликатна глазура која се наноси преко подглазурног кобалтно плавог сликарства на тврдом гжељском порцелану. Топљена кречом, магнезијом, поташом и содом без олова, сазрева заједно са порцеланском масом у издржљиву стакласту површину.",
+      "rationale": "Uses \"порцеланским телом\" for \"porcelain body\" where sr.md §2.3 standardizes on \"порцеланском масом\"."
+    },
+    {
+      "id": "famous-glaze:multan-kashi:summary#fg80",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The bright cobalt-blue, turquoise, green, and yellow glazed architectural tilework and pottery of Multan, Lahore, and Sindh (kashigari). While many Mughal blue and turquoise tiles used soda-rich plant-ash (khar/sajji) silica glazes over stonepaste or clay bodies, green and yellow architectural glazes (such as Shahdara sample S45G) and traditional Multan and Hala pottery frits incorporated lead oxide (PbO). Because lead-bearing glazes occur across this tradition, it is documented here as history only, alongside a calculated lead-free soda-boron version.",
+      "backTranslation": "Bright cobalt-blue, turquoise, green, and yellow glazed architectural tiles and pottery from Multan, Lahore, and Sindh (kashigari). While many blue and turquoise Mughal tiles used silicate glazes from soda-rich plant ash (khar/sajji) over quartz or clay bodies [lit. \"тела\"], green and yellow architectural glazes (such as sample S45G from Shahdara) and traditional pottery frits from Multan and Hala contained lead oxide (PbO). Because lead glazes appear throughout this tradition, it is documented here only as history alongside a calculated lead-free soda-boron version.",
+      "translated": "Светле кобалтноплаве, тиркизне, зелене и жуте глазиране архитектонске плочице и грнчарија из Мултана, Лахора и Синда (kashigari). Док су многе плаве и тиркизне могулске плочице користиле силикатне глазуре од биљног пепела богатог содом (khar/sajji) преко кварцних или глинених тела, зелене и жуте архитектонске глазуре (као што је узорак S45G из Шахдаре) и традиционалне грнчарске фрите из Мултана и Хале садржале су олово-оксид (PbO). Пошто се оловне глазуре јављају широм ове традиције, овде је документована само као историја уз израчунату безоловну сода-бор верзију.",
+      "proposedFix": "Светле кобалтноплаве, тиркизне, зелене и жуте глазиране архитектонске плочице и грнчарија из Мултана, Лахора и Синда (kashigari). Док су многе плаве и тиркизне могулске плочице користиле силикатне глазуре од биљног пепела богатог содом (khar/sajji) преко кварцних или глинених маса, зелене и жуте архитектонске глазуре (као што је узорак S45G из Шахдаре) и традиционалне грнчарске фрите из Мултана и Хале садржале су олово-оксид (PbO). Пошто се оловне глазуре јављају широм ове традиције, овде је документована само као историја уз израчунату безоловну сода-бор верзију.",
+      "rationale": "Uses \"кварцних или глинених тела\" where sr.md §2.3 prefers \"маса\" for ceramic bodies."
+    },
+    {
+      "id": "famous-glaze:talavera-poblana:summary#fg130",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The opaque milky-white tin-lead maiolica glaze of Talavera de Puebla, developed in New Spain from Spanish Talavera de la Reina and Sevillian traditions. Applied over a calcareous earthenware body and painted with cobalt blue and mineral pigments, it relies on a lead-alkali silicate glass opacified by dispersed cassiterite (SnO2) crystals. Shown as history only, alongside a calculated lead-free version.",
+      "backTranslation": "Opaque milky-white tin-lead majolica glaze from Talavera de Puebla, developed in New Spain from the Spanish traditions of Talavera de la Reina and Seville. Applied to a calcareous pottery body [lit. \"тело\"] and painted with cobalt blue and mineral pigments, it is based on a lead-alkali silicate glass opacified by dispersed cassiterite (SnO2) crystals. Displayed only as history, alongside a calculated lead-free version.",
+      "translated": "Непрозирна млечнобела калајно-оловна мајолика глазура из Талавере де Пуебла, развијена у Новој Шпанији из шпанских традиција Талавере де ла Реине и Севиље. Нанета на кречњачко тело грнчарије и осликана кобалт плавом и минералним пигментима, заснива се на оловно-алкалном силикатном стаклу замућеном распршеним кристалима каситерита (SnO2). Приказана само као историја, уз израчунату безоловну верзију.",
+      "proposedFix": "Непрозирна млечнобела калајно-оловна мајолика глазура из Талавере де Пуебла, развијена у Новој Шпанији из шпанских традиција Талавере де ла Реине и Севиље. Нанета на кречњачку керамичку масу и осликана кобалт плавом и минералним пигментима, заснива се на оловно-алкалном силикатном стаклу замућеном распршеним кристалима каситерита (SnO2). Приказана само као историја, уз израчунату безоловну верзију.",
+      "rationale": "Uses \"кречњачко тело грнчарије\" where sr.md §2.3 prefers \"кречњачку керамичку масу\"."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:analysis.note#fg76",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Comparative Southern Song lime-alkali celadon oxide analysis (wt%, total 99.48%) for Hangzhou Guan Glaze 1 from Nigel Wood, Chinese Glazes (1999), Table 29 (p. 82) / Glazy #3825; Dayao Longquan celadons share this lime-alkali silicate system with slightly higher iron (1.0–2.5 wt% Fe2O3).",
+      "backTranslation": "Comparative oxide analysis of Southern Song limestone-alkali celadon (wt%, total 99.48%) for Hangzhou Guan Glaze 1 from Nigel Wood, Chinese Glazes (1999), Table 29 (p. 82) / Glazy #3825; Dayao Longquan celadons share this limestone-alkali silicate system with slightly higher iron (1.0–2.5 wt% Fe2O3).",
+      "translated": "Упоредна оксидна анализа кречњачко-алкалног селадона Јужног Сунга (мас.%, укупно 99,48%) за Hangzhou Guan Glaze 1 из Nigel Wood, Chinese Glazes (1999), табела 29 (стр. 82) / Glazy #3825; селадони Дајао Лунгћуана деле овај кречњачко-алкални силикатни систем са нешто вишим гвожђем (1,0–2,5 мас.% Fe2O3).",
+      "proposedFix": "Упоредна оксидна анализа кречњачко-алкалног селадона Јужног Сунга (мас.%, укупно 99,48%) за Hangzhou Guan Glaze 1 из Nigel Wood, Chinese Glazes (1999), табела 29 (стр. 82) / Glazy #3825; селадони Дајао Лунгћуана деле овај кречњачко-алкални силикатни систем са нешто вишим уделом гвожђа (1,0–2,5 мас.% Fe2O3).",
+      "rationale": "Literal calque \"нешто вишим гвожђем\" (\"slightly higher iron\") reads more naturally in Serbian as \"нешто вишим уделом гвожђа\"."
+    }
+  ]
+}

@@ -16,7 +16,7 @@
     "removals": "ũria mbere ya kweheria tu: gũtwara rekodi Gĩtara-inĩ kĩa gĩko, kana kũruta kĩndũ kuuma indo-inĩ iria ũrĩ nacio. Mogarũrũku mangĩ kuuma kũrĩ app na token cia gũtonya mekagwo o rĩmwe"
   },
   "CONFIRM_LOOSENED": {
-    "subject": "Glazecalc rĩu ĩũragia hanini makĩria mbere ya app kũgarũra rekodi ciaku",
+    "subject": "Glazecalc rĩu ĩũragia maita manini makĩria mbere ya app kũgarũra rekodi ciaku",
     "text": "Ĩtĩkĩria mbere ya mogarũrũku, akaunti-inĩ ya Glazecalc {account}, nĩyabangirwo o rĩu harĩ: {choice}.\n\nAngĩkorwo ũyũ warĩ we, gũtirĩ kĩndũ kĩngĩ gĩa gwĩka. No wone na ũgarũre ũndũ ũyũ thĩinĩ wa App iria ciunganĩtio harĩ {page}\n\nAngĩkorwo tiguo, gĩcokie kuo, tigithia app kana token o yothe ũtoĩ, na ũcokie kiugo gĩaku gĩa thiri o rĩmwe thĩinĩ wa {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "CONNECTION_MADE": {
@@ -73,7 +73,7 @@
   },
   "RESET": {
     "subject": "Cokia kiugo gĩaku gĩa thiri kĩa Glazecalc",
-    "text": "Mũndũ (twĩhokete nĩ we) nĩahoyire gũcokia kiugo gĩa thiri kĩa akaunti ya Glazecalc {account}.\n\nNĩguo ũthũũre kiugo kĩerũ gĩa thiri, hingũra kĩnyitĩrĩri gĩkĩ thĩinĩ wa ndagĩka {minutes}:\n\n{link}\n\nKĩnyitĩrĩri kĩrutaga wĩra rita rĩmwe. Angĩkorwo ndwahoyire ũndũ ũyũ, tiga email ĩno; kiugo gĩaku gĩa thiri gĩikaraga o ũrĩa kĩrĩ.\n\n-- \nGlazecalc, {app}\n"
+    "text": "Mũndũ (twĩhokete nĩ we) nĩahoyire gũcokia kiugo gĩa thiri kĩa akaunti ya Glazecalc {account}.\n\nNĩguo ũthuure kiugo kĩerũ gĩa thiri, hingũra kĩnyitĩrĩri gĩkĩ thĩinĩ wa ndagĩka {minutes}:\n\n{link}\n\nKĩnyitĩrĩri kĩrutaga wĩra rita rĩmwe. Angĩkorwo ndwahoyire ũndũ ũyũ, tiga email ĩno; kiugo gĩaku gĩa thiri gĩikaraga o ũrĩa kĩrĩ.\n\n-- \nGlazecalc, {app}\n"
   },
   "RESET_STOPPED": {
     "subject": "Kiugo gĩaku gĩa thiri kĩa Glazecalc nĩkĩagarũrwo",

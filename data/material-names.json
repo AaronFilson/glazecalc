@@ -114,7 +114,7 @@
     },
     "Silica": {
       "name": "Silika",
-      "aliases": ["Kwarts", "Silikondioksied", "Kwartssand"]
+      "aliases": ["Kwarts", "Silisiumdioksied", "Kwartssand"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Gebluste kalk",
@@ -1050,7 +1050,7 @@
     },
     "Sodium Nitrate": {
       "name": "Натриев нитрат",
-      "aliases": ["Чилска селитра", "Натриева селитра"]
+      "aliases": ["Чилийска селитра", "Натриева селитра"]
     },
     "Spodumene (theoretical)": {
       "name": "Сподумен (теоретичен)",
@@ -1886,7 +1886,7 @@
     },
     "Cornwall Stone": {
       "name": "Cornish stone",
-      "aliases": ["Kornwallský kámen", "Čínský kámen"]
+      "aliases": ["Cornwallský kámen", "Čínský kámen"]
     },
     "Cryolite": {
       "name": "Kryolit",
@@ -1938,7 +1938,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nefelinický syenit (typický)",
-      "aliases": ["Nefelinický syenit", "Nefelín syenit"]
+      "aliases": ["Nefelinický syenit", "Nefelin syenit"]
     },
     "Niter": {
       "name": "Ledek",
@@ -2055,8 +2055,8 @@
       "aliases": ["Kalcineret flint", "Flintesten"]
     },
     "Fluorspar": {
-      "name": "Fluorspat",
-      "aliases": ["Fluorit", "Calciumfluorid", "Flusspat"]
+      "name": "Flusspat",
+      "aliases": ["Fluorit", "Calciumfluorid"]
     },
     "Lead, Red": {
       "name": "Mønje",
@@ -4698,7 +4698,7 @@
     },
     "Litharge": {
       "name": "Litargit",
-      "aliases": ["Olovna gleđa", "Olovni monoksid"]
+      "aliases": ["Olovna gleđ", "Olovni monoksid"]
     },
     "Lithium Carbonate": {
       "name": "Litijev karbonat",
@@ -5642,7 +5642,7 @@
     },
     "Orthoclase": {
       "name": "Ortoclasio",
-      "aliases": ["Feldspato potassico", "Ortosa"]
+      "aliases": ["Feldspato potassico", "Ortose"]
     },
     "Pearl Ash": {
       "name": "Potassa",
@@ -7853,6 +7853,160 @@
       "aliases": ["जस्त ऑक्साइड", "झिंक व्हाइट"]
     }
   },
+  "ms": {
+    "Alumina Hydrate": {
+      "name": "Alumina hidrat",
+      "aliases": ["Aluminium hidroksida", "Alumina terhidrat", "Gibsit"]
+    },
+    "Barium Carbonate": {
+      "name": "Barium karbonat",
+      "aliases": ["Witerit"]
+    },
+    "Bone Ash": {
+      "name": "Abu tulang",
+      "aliases": ["Trikalsium fosfat", "Kalsium fosfat"]
+    },
+    "Borax": {
+      "name": "Boraks",
+      "aliases": ["Natrium borat", "Natrium tetraborat", "Tinkal"]
+    },
+    "Boric Acid": {
+      "name": "Asid borik",
+      "aliases": ["Asid ortoborik", "Hidrogen borat"]
+    },
+    "Calcined Alumina": {
+      "name": "Alumina terkalsin",
+      "aliases": ["Alumina", "Aluminium oksida", "Aluminium oksida terkalsin", "Korundum"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "Kaolin terkalsin (teori)",
+      "aliases": ["Kaolin terkalsin", "Metakaolin"]
+    },
+    "China Clay": {
+      "name": "Kaolin",
+      "aliases": ["Tanah liat porselin", "Tanah liat cina", "Kaolin teori"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "Kolemanit (teori)",
+      "aliases": ["Kolemanit", "Mineral kalsium borat"]
+    },
+    "Cornwall Stone": {
+      "name": "Batu Cornwall",
+      "aliases": ["Batu Cornish", "Batu porselin", "Batu China"]
+    },
+    "Cryolite": {
+      "name": "Kriolit",
+      "aliases": ["Natrium heksafluoroaluminat", "Natrium aluminium fluorida"]
+    },
+    "Dolomite": {
+      "name": "Dolomit",
+      "aliases": ["Kalsium magnesium karbonat"]
+    },
+    "Flint": {
+      "name": "Flin",
+      "aliases": ["Batu api", "Flin terkalsin", "Kuarza", "Silika kisar"]
+    },
+    "Fluorspar": {
+      "name": "Fluorspar",
+      "aliases": ["Fluorit", "Kalsium fluorida"]
+    },
+    "Lead, Red": {
+      "name": "Plumbum merah",
+      "aliases": ["Minium", "Plumbum tetroksida", "Plumbum(II,IV) oksida"]
+    },
+    "Lead, White": {
+      "name": "Plumbum putih",
+      "aliases": ["Plumbum karbonat bes", "Serusit"]
+    },
+    "Lead, Yellow": {
+      "name": "Plumbum kuning",
+      "aliases": ["Masikot", "Plumbum monoksida"]
+    },
+    "Lepidolite": {
+      "name": "Lepidolit",
+      "aliases": ["Mika litium"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "Magnesium karbonat ringan",
+      "aliases": ["Hidromagnesit", "Magnesium karbonat bes"]
+    },
+    "Litharge": {
+      "name": "Litargir",
+      "aliases": ["Plumbum monoksida", "Plumbum(II) oksida"]
+    },
+    "Lithium Carbonate": {
+      "name": "Litium karbonat",
+      "aliases": ["Karbonat litium"]
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "Magnesium karbonat (magnesit)",
+      "aliases": ["Magnesium karbonat", "Magnesit"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "Nefelin sienit (tipikal)",
+      "aliases": ["Nefelin sienit"]
+    },
+    "Niter": {
+      "name": "Kalium nitrat",
+      "aliases": ["Sendawa", "Saltpeter", "Niter"]
+    },
+    "Orthoclase": {
+      "name": "Ortoklas",
+      "aliases": ["Feldspar kalium", "Feldspar potasy"]
+    },
+    "Pearl Ash": {
+      "name": "Kalium karbonat",
+      "aliases": ["Abu mutiara", "Potasy"]
+    },
+    "Petalite": {
+      "name": "Petalit",
+      "aliases": ["Feldspar litium", "Kastorit"]
+    },
+    "Potassium Bichromate": {
+      "name": "Kalium dikromat",
+      "aliases": ["Kalium bikromat"]
+    },
+    "Silica": {
+      "name": "Silika",
+      "aliases": ["Kuarza", "Silikon dioksida", "Pasir silika"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "Kapur mati (kalsium hidroksida)",
+      "aliases": ["Kalsium hidroksida", "Kapur terhidrat", "Kapur mati"]
+    },
+    "Soda Ash": {
+      "name": "Abu soda",
+      "aliases": ["Natrium karbonat", "Soda basuh"]
+    },
+    "Sodium Nitrate": {
+      "name": "Natrium nitrat",
+      "aliases": ["Sendawa Chile"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "Spodumen (teori)",
+      "aliases": ["Spodumen", "Litium aluminosilikat"]
+    },
+    "Strontium Carbonate": {
+      "name": "Strontium karbonat",
+      "aliases": ["Strontianit"]
+    },
+    "Talc": {
+      "name": "Talkum",
+      "aliases": ["Batu sabun", "Steatit", "Magnesium silikat"]
+    },
+    "Titanium Oxide": {
+      "name": "Titanium oksida",
+      "aliases": ["Titanium dioksida", "Titania"]
+    },
+    "Whiting": {
+      "name": "Kalsium karbonat (whiting)",
+      "aliases": ["Kalsium karbonat", "Kapur tulis", "Whiting"]
+    },
+    "Zinc Oxide": {
+      "name": "Zink oksida",
+      "aliases": ["Putih zink"]
+    }
+  },
   "mt": {
     "Alumina Hydrate": {
       "name": "Alumina idratata",
@@ -8357,8 +8511,8 @@
       "aliases": ["Pegmatiet"]
     },
     "Cryolite": {
-      "name": "Cryoliet",
-      "aliases": ["Kryoliet", "Natriumhexafluoraluminaat"]
+      "name": "Kryoliet",
+      "aliases": ["Cryoliet", "Natriumhexafluoraluminaat"]
     },
     "Dolomite": {
       "name": "Dolomiet",
@@ -8369,8 +8523,8 @@
       "aliases": ["Vuursteen", "Gecalcineerde flint"]
     },
     "Fluorspar": {
-      "name": "Fluorspaat",
-      "aliases": ["Fluoriet", "Calciumfluoride", "Vloeispaat"]
+      "name": "Vloeispaat",
+      "aliases": ["Fluoriet", "Calciumfluoride", "Fluorspaat"]
     },
     "Lead, Red": {
       "name": "Menie",
@@ -9492,7 +9646,7 @@
     },
     "Orthoclase": {
       "name": "Ortoclásio",
-      "aliases": ["Feldspato potássico", "Ortoclase"]
+      "aliases": ["Feldspato potássico", "Ortóclase"]
     },
     "Pearl Ash": {
       "name": "Potassa",
@@ -10760,7 +10914,7 @@
     },
     "Strontium Carbonate": {
       "name": "Uhličitan strontnatý",
-      "aliases": ["Strontianit"]
+      "aliases": ["Stroncianit"]
     },
     "Talc": {
       "name": "Mastenec",
@@ -11924,7 +12078,7 @@
     },
     "Lead, Yellow": {
       "name": "Massikot",
-      "aliases": ["Blygult", "Gult blyoxid"]
+      "aliases": ["Blygult", "Gul blyoxid"]
     },
     "Lepidolite": {
       "name": "Lepidolit",
@@ -11967,8 +12121,8 @@
       "aliases": ["Kastorit"]
     },
     "Potassium Bichromate": {
-      "name": "Kaliumbikromat",
-      "aliases": ["Kaliumdikromat"]
+      "name": "Kaliumdikromat",
+      "aliases": ["Kaliumbikromat"]
     },
     "Silica": {
       "name": "Kvarts",
@@ -13082,7 +13236,7 @@
     },
     "Whiting": {
       "name": "Kalsit",
-      "aliases": ["Kalsiyum karbonat", "Tebeşir", "Öğütülmüş kireçtaşı", "Üstübü"]
+      "aliases": ["Kalsiyum karbonat", "Tebeşir", "Öğütülmüş kireçtaşı"]
     },
     "Zinc Oxide": {
       "name": "Çinko oksit",

@@ -32,7 +32,7 @@ En opskrift opregner råvarer, fx feldspat, kridt og kaolin. I ovnen forsvinder 
 
 ### Belægninger og tørring
 
-**Begitning**{{en: slip}} er ler opslemmet i vand, til støbning, samling eller dekoration. En **engobe** er en begitningslignende belægning, ofte farvet, med flere råvarer, der ikke er ler. En **underglasurfarve**{{en: underglaze}} er farvet begitning eller oxiddekoration, som regel dækket af en transparent glasur.
+**Begitning**{{en: slip}} er ler opslæmmet i vand, til støbning, samling eller dekoration. En **engobe** er en begitningslignende belægning, ofte farvet, med flere råvarer, der ikke er ler. En **underglasurfarve**{{en: underglaze}} er farvet begitning eller oxiddekoration, som regel dækket af en transparent glasur.
 
 Ubrændt gods er **råemner**{{en: greenware}} (kilderne er uenige om, hvorvidt ordet dækker alt ubrændt gods eller kun tørt gods). Når det tørrer, bliver det **læderhårdt**, stift men let fugtigt, det trin, hvor der afdrejes og sættes hanke på; derefter **knastørt**, uden fri vand tilbage, meget skrøbeligt og klar til brænding.
 

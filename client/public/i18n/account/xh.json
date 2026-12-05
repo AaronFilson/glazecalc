@@ -253,7 +253,7 @@
     "import": "Import",
     "cancel": "Choose another file",
     "importFailed": "Ukungenisa akusebenzanga. Akukho nto engeniswayo. Nceda uzame kwakhona.",
-    "problemRow": "{kind, select, recipes {Recipe} materials {Material} additives {Additive} firing {Firing log} notes {Notebook entry} advice {Advice} other {Record}} {number} {title}: {reason}",
+    "problemRow": "{kind, select, recipes {Recipe} materials {Material} additives {Additive} firing {Firing log} notes {Notebook entry} advice {Iseluleko} other {Irekhodi}} {number} {title}: {reason}",
     "problemNotObject": "ayisiyo irekhodi",
     "problemMissing": "{field} ayikho",
     "problemInvalid": "{field} ayisebenzi",
@@ -461,14 +461,14 @@
     "lead": {
       "legend": "Lead",
       "off": {
-        "label": "Vala: akusoze ungongezi lead (Pb) kwiresiphi okanye ucebise",
+        "label": "Vala: lead (Pb) ayisoze yongezwe kwiresiphi okanye icetyiswe",
         "saved": "Igciniwe: lead (Pb) akusoze iongezwe kwiresiphi okanye icetyiswe."
       },
       "on": {
         "label": "Vula: izinto ezinelead (Pb) zingongezwa kwaye zicetyiswe",
         "saved": "Igciniwe: izinto ezinelead (Pb) zingongezwa kwaye zicetyiswe."
       },
-      "help": "Lead (Pb) iyinsumbu ukuba iphefumlelwe okanye iginywe, kwaye iqokelela emzimbeni, kwaye i-lead glaze ingakhupha into kwiyokutya nesiselo; akukho calculation enokuthi ngayo ukuba isiqwenga esitshisiweyo sitsala na. Xa kuvaliwe (Off), iiresiphi ezisele zineelead zisavulwa njengoko zazinjalo.",
+      "help": "Lead (Pb) inetyhefu ukuyiphefumla okanye ukuyiginya, kwaye iqokelelana emzimbeni, kwaye i-lead glaze inokuyikhuphela ekutyeni nakwisiselo; akukho calculation enokuxela ukuba isiqwenga esitshisiweyo siyayikhupha na. Xa kuvaliwe (Off), iiresiphi ezisele zine-lead (Pb) zisavulwa njengoko zazinjalo.",
       "warning": "Sebenzisa lead (Pb) kuphela njenge-frit, akusoze njenge-raw red, white okanye yellow lead, okanye njenge-litharge. Yixube imanzi, akusoze uyifefe, yambathe i-respirator, uze ucoce ngomanzi. Gcina i-lead-glazed ware kude nokutya nesiselo ngaphandle kokuba i-laboratory leach test yesiqwenga esitshisiweyo iphumelele.",
       "turnOn": "Turn lead on",
       "keepOff": "Keep it off"
@@ -526,14 +526,14 @@
     "unlink": "Unlink {provider}",
     "linkFailed": "Ayikwazanga ukudityaniswa. Nceda uzame kwakhona.",
     "reauthIntro": "Le akhawunti ayinayo iphasiwedi, ngoko qinisekisa ukuba ungulo ngokungena kwakhona. Emva koko wenze utshintsho kwimizuzu emi-5.",
-    "reauthButton": "Sign in again with {provider}",
+    "reauthButton": "Ngena kwakhona usebenzisa {provider}",
     "reauthHeld": "Ungene kwakhona usebenzisa {provider}. Unokwenza utshintsho olunye ngaphandle kwephasiwedi kwimizuzu emi-5 elandelayo.",
     "reauthFirst": "Nceda ungene kwakhona kuqala, ngenye yeqhosha ngasentla.",
     "reauthFailed": "Ukungena kwakhona akuqalanga. Nceda uzame kwakhona."
   },
   "apps": {
     "title": "Connected apps",
-    "lead": "Abancedisi, ii-scripts kunye ne-apps ezinokufikelela kumarekhodi akho. Bona nganye yenze ntoni, ibuyisele oko ithuthele kwi-Trash, kwaye uyeke xa ufuna.",
+    "lead": "Abancedisi, ii-scripts kunye nee-apps ezinokufikelela kumarekhodi akho. Bona ukuba nganye yenze ntoni, buyisela oko ikuthuthele kwi-Trash, uze uyimise nanini na xa ufuna.",
     "listHeading": "Connected apps zakho kunye ne-access tokens",
     "listLabel": "Connected apps kunye ne-access tokens",
     "makeToken": "Make an access token",
@@ -640,7 +640,7 @@
     "revokedOn": "yarhoxiswa {date}",
     "revoke": "Revoke",
     "revokeNamed": "Revoke {name}",
-    "revokeAll": "Revoke all access tokens",
+    "revokeAll": "Rhoxisa zonke ii-access tokens",
     "revokeFailed": "Impazamo: ithokheni ayikwazanga ukurhoxiswa. Nceda uzame kwakhona.",
     "loadFailed": "Ii-access tokens zakho azikwazanga ukulayishwa. Nceda uphinde ulayishe leli phepha uzame kwakhona.",
     "createHeading": "Yenza ithokheni",

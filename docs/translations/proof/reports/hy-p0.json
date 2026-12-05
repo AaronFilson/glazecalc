@@ -1,0 +1,73 @@
+{
+  "language": "hy",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:limits.bands.top#243",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Very high fire, cone 12 and up",
+      "backTranslation": "Very high firing, cone 12 and higher",
+      "translated": "Շատ բարձր թրծում, կոնուս 12 և բարձր",
+      "proposedFix": "Շատ բարձր թրծում, կոնուս 12 և ավելի տաք",
+      "rationale": "Inclusive boundary (>= 12) is preserved, but hy.md specifies 'ավելի տաք' rather than 'բարձր' for cone direction."
+    },
+    {
+      "id": "i18n-json:records:natural-hydrous-aluminum-silicate-ore-vanderbilt-ccnuwy#443",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, minor kaolin and muscovite). Non-plastic; shows slight permanent expansion during dehydroxylation at 650–870 °C and low reversible thermal expansion below cone 13, reducing firing shrinkage,moisture expansion and thermal shock in tile, stoneware and refractory bodies.",
+      "backTranslation": "...and below the 13th cone, low reversible thermal expansion...",
+      "translated": "Ալյումինի հիդրատացված սիլիկատի բնական հանքաքար (Vanderbilt PYRAX RG․ 60–70 % պիրոֆիլիտ, 20–30 % քվարց, քիչ քանակությամբ կաոլին և մուսկովիտ)։ Ոչ պլաստիկ է․ 650–870 °C-ում դեհիդրօքսիլացման ժամանակ ցուցաբերում է թեթև մշտական ընդարձակում և 13-րդ կոնուսից ցածր՝ ցածր դարձելի ջերմային ընդարձակում, ինչը նվազեցնում է թրծման կծկումը, խոնավությունից ընդարձակումը և ջերմային հարվածը սալիկների, քարախեցու և հրակայուն զանգվածներում։",
+      "proposedFix": "Ալյումինի հիդրատացված սիլիկատի բնական հանքաքար (Vanderbilt PYRAX RG․ 60–70 % պիրոֆիլիտ, 20–30 % քվարց, քիչ քանակությամբ կաոլին և մուսկովիտ)։ Ոչ պլաստիկ է․ 650–870 °C-ում դեհիդրօքսիլացման ժամանակ ցուցաբերում է թեթև մշտական ընդարձակում և կոնուս 13-ից սառը՝ ցածր դարձելի ջերմային ընդարձակում, ինչը նվազեցնում է թրծման կծկումը, խոնավությունից ընդարձակումը և ջերմային հարվածը սալիկների, քարախեցու և հրակայուն զանգվածներում։",
+      "rationale": "hy.md cone style requires cardinal 'կոնուս 13' (not ordinal '13-րդ կոնուս') and 'ավելի սառը'/'սառը' rather than 'ցածր'."
+    },
+    {
+      "id": "i18n-json:records:high-iron-volcanic-basalt-quarry-powder-xtnndc#449",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-iron volcanic basalt quarry powder from Ababi, Karangasem Regency, Bali, Indonesia, used raw as the primary colorant, flux, and silica-alumina source in Indonesian Cone 8–10 basalt stoneware glazes. XRF oxide analysis and ignition loss are from Sundari et al. (2024), Table 3.",
+      "backTranslation": "...in Indonesian Cone 8–10 [untranslated English 'Cone'] basalt stoneware glazes...",
+      "translated": "Երկաթով հարուստ հրաբխային բազալտի քարհանքի փոշի Ինդոնեզիայի Բալի կղզու Կարանգասեմ շրջանի Աբաբիից, որն օգտագործվում է հում վիճակում՝ որպես հիմնական գունանյութ, հալանյութ և սիլիկահող-ալյումինի օքսիդի աղբյուր ինդոնեզական Cone 8–10 բազալտային քարախեցի ջնարակներում։ XRF օքսիդային վերլուծությունը և շիկացման կորուստը Sundari et al. (2024)-ի Աղյուսակ 3-ից են։",
+      "proposedFix": "Երկաթով հարուստ հրաբխային բազալտի քարհանքի փոշի Ինդոնեզիայի Բալի կղզու Կարանգասեմ շրջանի Աբաբիից, որն օգտագործվում է հում վիճակում՝ որպես հիմնական գունանյութ, հալանյութ և սիլիկահող-ալյումինի օքսիդի աղբյուր ինդոնեզական կոնուս 8–10 բազալտային քարախեցի ջնարակներում։ XRF օքսիդային վերլուծությունը և շիկացման կորուստը Sundari et al. (2024)-ի Աղյուսակ 3-ից են։",
+      "rationale": "Untranslated English 'Cone 8–10' instead of glossary 'կոնուս 8–10'."
+    },
+    {
+      "id": "guide:home-safety:handmade-ware#824",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Regulators such as the US FDA and the EU limit how much lead and cadmium a finished piece releases in a standard acid test, not what the glaze contains.",
+      "backTranslation": "...not not what the glaze contains.",
+      "translated": "...այլ ոչ թե թե ինչ է պարունակում ջնարակը։",
+      "proposedFix": "Replace 'այլ ոչ թե թե ինչ է պարունակում ջնարակը։' with 'այլ ոչ թե ինչ է պարունակում ջնարակը։'.",
+      "rationale": "Accidental duplicated word 'թե թե'."
+    },
+    {
+      "id": "mail:mail:CONFIRM_LOOSENED.text#868",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Confirm before changes, on the Glazecalc account {account}, was just set to: {choice}.\n\nIf this was you, there is nothing else to do. You can see and change it on Connected apps at {page}\n\nIf not, set it back there, revoke any app or token you do not know, and reset your password right away at {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "...was just set to: {choice}. ... If not, return it on the spot [idiom mismatch for 'set it back there'], revoke any app or token you do not know, and reset your password right away at {forgot}",
+      "translated": "Glazecalc հաշվում ({account}) «Հաստատել փոփոխություններից առաջ» կարգավորումը հենց նոր սահմանվեց: {choice}։\n\nԵթե դա դուք էիք, այլևս ոչինչ անել պետք չէ։ Կարող եք տեսնել և փոխել այն «Միացված հավելվածներ» էջում՝ {page}\n\nԵթե ոչ, վերադարձրեք այն տեղում, չեղարկեք ձեզ անծանոթ ցանկացած հավելված կամ թոքեն և անմիջապես վերականգնեք ձեր գաղտնաբառը այստեղ՝ {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Glazecalc հաշվում ({account}) «Հաստատել փոփոխություններից առաջ» կարգավորումը հենց նոր սահմանվեց՝ {choice}։\n\nԵթե դա դուք էիք, այլևս ոչինչ անել պետք չէ։ Կարող եք տեսնել և փոխել այն «Միացված հավելվածներ» էջում՝ {page}\n\nԵթե ոչ, այնտեղ վերադարձրեք այն նախկին վիճակին, չեղարկեք ձեզ անծանոթ ցանկացած հավելված կամ թոքեն և անմիջապես վերականգնեք ձեր գաղտնաբառը այստեղ՝ {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'վերադարձրեք այն տեղում' ('return it on the spot') is an unnatural calque for 'set it back there' (referring to {page}); also uses ASCII ':' instead of Armenian '՝' before '{choice}'."
+    },
+    {
+      "id": "mail:mail:SECOND_STEP_UNFINISHED.text#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone entered the right password for the Glazecalc account {account}, but did not finish the second step of signing in. Your second step kept them out.\n\nIf this was you, there is nothing else to do. If not, someone knows your password: change it right away. You can reset it at {forgot}\n\nAfter 10 wrong codes from an authenticator app, codes are refused for an hour; after 10 more, for a day; and then for a week each time. A passkey or a recovery code still works while codes are refused. Resetting your password by email shuts that person out: any sign-in they started ends, the password they know stops working, and codes work again.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "...Resetting your password by email shuts that person out: any sign-in they started finishes/ends [ambiguous with 'finish signing in'], the password they know stops working, and codes work again.",
+      "translated": "Ինչ-որ մեկը մուտքագրել է Glazecalc հաշվի ({account}) ճիշտ գաղտնաբառը, բայց չի ավարտել մուտքի երկրորդ փուլը։ Ձեր երկրորդ փուլը թույլ չի տվել նրան մուտք գործել։\n\nԵթե դա դուք էիք, այլևս ոչինչ անել պետք չէ։ Եթե ոչ, ինչ-որ մեկը գիտի ձեր գաղտնաբառը․ անմիջապես փոխեք այն։ Կարող եք վերականգնել այն այստեղ՝ {forgot}\n\nՆույնականացման հավելվածից 10 սխալ կոդ մուտքագրելուց հետո կոդերը մերժվում են մեկ ժամով․ ևս 10 սխալից հետո՝ մեկ օրով․ իսկ հետո՝ ամեն անգամ մեկ շաբաթով։ Մուտքի բանալին (passkey) կամ վերականգնման կոդը շարունակում են գործել, մինչ կոդերը մերժվում են։ Էլփոստով գաղտնաբառը վերականգնելը փակում է այդ անձի մուտքը․ նրա սկսած ցանկացած մուտք ավարտվում է, նրա իմացած գաղտնաբառը դադարում է գործել, և կոդերը կրկին գործում են։\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Ինչ-որ մեկը մուտքագրել է Glazecalc հաշվի ({account}) ճիշտ գաղտնաբառը, բայց չի ավարտել մուտքի երկրորդ փուլը։ Ձեր երկրորդ փուլը թույլ չի տվել նրան մուտք գործել։\n\nԵթե դա դուք էիք, այլևս ոչինչ անել պետք չէ։ Եթե ոչ, ինչ-որ մեկը գիտի ձեր գաղտնաբառը․ անմիջապես փոխեք այն։ Կարող եք վերականգնել այն այստեղ՝ {forgot}\n\nՆույնականացման հավելվածից 10 սխալ կոդ մուտքագրելուց հետո կոդերը մերժվում են մեկ ժամով․ ևս 10 սխալից հետո՝ մեկ օրով․ իսկ հետո՝ ամեն անգամ մեկ շաբաթով։ Մուտքի բանալին (passkey) կամ վերականգնման կոդը շարունակում են գործել, մինչ կոդերը մերժվում են։ Էլփոստով գաղտնաբառը վերականգնելը փակում է այդ անձի մուտքը․ նրա սկսած ցանկացած մուտք դադարեցվում է, նրա իմացած գաղտնաբառը դադարում է գործել, և կոդերը կրկին գործում են։\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'նրա սկսած ցանկացած մուտք ավարտվում է' reuses 'ավարտել' ('finish/complete', used earlier in the same email for 'finish the second step of signing in'); 'դադարեցվում է' ('is terminated') removes any ambiguity."
+    }
+  ]
+}

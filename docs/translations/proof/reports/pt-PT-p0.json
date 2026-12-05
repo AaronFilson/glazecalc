@@ -1,0 +1,51 @@
+{
+  "language": "pt-PT",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:guides:food.category.thCooking#128",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Cooking ware, made to stand the heat of cooking",
+      "backTranslation": "Kitchen ware [louça de cozinha; note spelling louça vs loiça elsewhere], made to withstand the heat of cooking food",
+      "translated": "Louça de cozinha, feita para suportar o calor da cozedura de alimentos",
+      "proposedFix": "Loiça de cozinha, feita para suportar o calor da cozedura de alimentos",
+      "rationale": "Both 'louça' and 'loiça' are valid in pt-PT, though neighboring guides/pt-PT.json entries consistently use 'loiça'."
+    },
+    {
+      "id": "i18n-json:records:historical-potters-made-their-own-by-1uwnwyu#436",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "Historical: potters made their own by burning rice straw, and it is not sold as a standard material.",
+      "backTranslation": "Historical: ceramicists made it themselves by burning rice straw, and it is not sold as a standard raw material.",
+      "translated": "Histórica: os ceramistas faziam-na eles próprios queimando palha de arroz, e não se vende como matéria-prima padrão.",
+      "proposedFix": "Histórica: os ceramistas faziam-na eles próprios ao queimar palha de arroz, e não se vende como matéria-prima padrão.",
+      "rationale": "Adverbial gerund 'queimando' is grammatical in pt-PT, though 'ao queimar' is slightly more idiomatic in European Portuguese."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\", and the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection.",
+      "backTranslation": "Infrared light, which cannot be seen, «starts at 752°F (400°C)», and Ceramic Arts Network says that above that, looking inside a kiln should [deve] always be done with eye protection.",
+      "translated": "A luz infravermelha, que não se vê, «começa aos 752°F (400°C)», e a Ceramic Arts Network diz que, acima disso, olhar para dentro de um forno deve ser sempre feito com proteção ocular.",
+      "proposedFix": "A luz infravermelha, que não se vê, «começa aos 752 °F (400 °C)», e a Ceramic Arts Network diz que, acima disso, olhar para dentro de um forno deve ser sempre feito com proteção ocular.",
+      "rationale": "Mirrors the English source's missing space before °F and °C ('752°F (400°C)') instead of pt-PT.md §1 spacing ('752 °F (400 °C)')."
+    },
+    {
+      "id": "guide:safe-mixing:sources#837",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "- [PubChem: Cobalt carbonate, GHS classification, including its EU harmonised one](https://pubchem.ncbi.nlm.nih.gov/compound/10565#section=GHS-Classification)",
+      "backTranslation": "- [PubChem: cobalt carbonate, GHS [SGH] classification, including its EU harmonized classification](https://pubchem.ncbi.nlm.nih.gov/compound/10565#section=GHS-Classification)",
+      "translated": "- [PubChem: carbonato de cobalto, classificação SGH, incluindo a sua classificação harmonizada da UE](https://pubchem.ncbi.nlm.nih.gov/compound/10565#section=GHS-Classification)",
+      "proposedFix": "- [PubChem: carbonato de cobalto, classificação GHS, incluindo a sua classificação harmonizada da UE](https://pubchem.ncbi.nlm.nih.gov/compound/10565#section=GHS-Classification)",
+      "rationale": "Uses 'SGH' in one reference link label whereas pt-PT.md §2.7 and the rest of the guide use 'GHS'."
+    }
+  ]
+}

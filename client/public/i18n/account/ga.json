@@ -466,7 +466,7 @@
       },
       "on": {
         "label": "Ar siúl: is féidir ábhair ina bhfuil luaidhe a chur leis agus a mholadh",
-        "saved": "Sábháilte: is féidir ábhair ina bhfuil luaidhe a chur leis agus a mholadh."
+        "saved": "Sábháladh an socrú: is féidir ábhair ina bhfuil luaidhe a chur leis agus a mholadh."
       },
       "help": "Tá an luaidhe nimhiúil má análaítear isteach í nó má shlogtar í, carnann sí sa chorp, agus is féidir le glónra luaidhe í a scaoileadh isteach i mbia agus i ndeoch; ní féidir le haon ríomh a rá an ndéanann píosa bácáilte é sin. Nuair atá an socrú as, osclaítear fós, mar a bhí siad, oidis a bhfuil luaidhe iontu cheana.",
       "warning": "Ná húsáid luaidhe ach mar fhriot, agus ná húsáid riamh í mar luaidhe dhearg, bhán nó bhuí nach ndearnadh friot di, ná mar liotáirse. Measc fliuch í, ná spraeáil riamh í, caith masc análaitheora agus déan glanadh fliuch. Coinnigh earraí a bhfuil glónra luaidhe orthu amach ó bhia agus ó dheoch mura bhfuil pas faighte ag an bpíosa bácáilte i dtástáil saotharlainne láistithe miotal.",

@@ -113,7 +113,7 @@ Label: Orton-kegeltabel
 | 13    |         {{2390 °F; 1310 °C}} |             {{2428 °F; 1331 °C}} |           {{2458 °F; 1348 °C}} |
 | 14    |         {{2464 °F; 1351 °C}} |             {{2489 °F; 1365 °C}} |           {{2523 °F; 1384 °C}} |
 
-'n Streepie dui 'n syfer aan wat nie hier gekopieer is nie; sien Orton se volledige tabel daarvoor.
+'n Strepie dui 'n syfer aan wat nie hier gekopieer is nie; sien Orton se volledige tabel daarvoor.
 
 Orton maak kegels tot 42 vir hoëtemperatuurwerk, maar publiseer net temperature tot kegel 14; vir warmer kegels is sy tabelle “beskikbaar (op aanvraag)”. 'n Ouer Orton-tabel, soos oondvervaardigers dit herdruk, gee 'n groot kegel 15 as {{2608 °F; 1431 °C}} teen {{270 °F/h; 150 °C/h}}, en ons het geen gepubliseerde syfer vir kegel 16 of hoër gevind nie. Verby kegel 14, sit getuiekegels in en gaan daarvolgens, en maak seker jou oond is vir daardie hitte gegradeer.
 

@@ -1,0 +1,95 @@
+{
+  "language": "nl",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona district, Bangladesh. The XRF oxide values are reported on a calcined basis without LOI [untranslated abbr.] (Mousharraf et al., 2011).",
+      "translated": "Kwartsrijke sedimentaire kaolinitische witte klei uit Bijoypur in het district Netrokona, Bangladesh. De XRF-oxidewaarden zijn opgegeven op gecalcineerde basis zonder LOI (Mousharraf et al., 2011).",
+      "proposedFix": "Kwartsrijke sedimentaire kaolinitische witte klei uit Bijoypur in het district Netrokona, Bangladesh. De XRF-oxidewaarden zijn opgegeven op gecalcineerde basis zonder gloeiverlies (Mousharraf et al., 2011).",
+      "rationale": "English abbreviation LOI is left untranslated here while the nl style sheet and neighboring records use 'gloeiverlies'; no safety impact."
+    },
+    {
+      "id": "i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-albite-spodumene pegmatite mineral-processing co-product from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "backTranslation": "By-product of the mineral processing of quartz-albite-spodumene pegmatite from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits [tegelfrittes] and matte glazes.",
+      "translated": "Bijproduct van de minerale verwerking van kwarts-albiet-spodumeenpegmatiet uit Minas Gerais, Brazilië, door Coelho et al. (2016) gedocumenteerd als lithiumhoudend veldspaatachtig smeltmiddel in Braziliaanse keramische tegelfrittes en matte glazuren.",
+      "proposedFix": "Bijproduct van de minerale verwerking van kwarts-albiet-spodumeenpegmatiet uit Minas Gerais, Brazilië, door Coelho et al. (2016) gedocumenteerd als lithiumhoudend veldspaatachtig smeltmiddel in Braziliaanse keramische tegelfritten en matte glazuren.",
+      "rationale": "Plural 'tegelfrittes' deviates slightly from the style-sheet plural 'fritten' used throughout the rest of the Dutch UI; clear and unambiguous."
+    },
+    {
+      "id": "i18n-json:records:not-classified-no-signal-word-pq-15z5e2g#497",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Not classified (no signal word; PQ Corp SDS 01/2013); avoid breathing the dust.",
+      "backTranslation": "Not classified (no signal word; PQ Corp SDS [untranslated] 01/2013); avoid inhaling the dust.",
+      "translated": "Niet ingedeeld (geen signaalwoord; PQ Corp SDS 01/2013); vermijd het inademen van het stof.",
+      "proposedFix": "Niet ingedeeld (geen signaalwoord; VIB van PQ Corp 01/2013); vermijd het inademen van het stof.",
+      "rationale": "Leaves 'SDS' untranslated instead of 'VIB' used across all other records; minor consistency issue only."
+    },
+    {
+      "id": "guide:safe-mixing:materials#833",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Fluorspar, cryolite, lepidolite | Release fluorine gases in firing; fluorspar also irritates skin.",
+      "backTranslation": "Fluorspar [fluorspaat], cryolite, lepidolite | Give off fluorine gases during firing; fluorspar also irritates the skin.",
+      "translated": "Fluorspaat, kryoliet, lepidoliet | Geven fluorgassen af tijdens het stoken; fluorspaat irriteert ook de huid.",
+      "proposedFix": "Vloeispaat, kryoliet, lepidoliet | Geven fluorgassen af tijdens het stoken; vloeispaat irriteert ook de huid.",
+      "rationale": "Uses 'Fluorspaat' in the materials table while the kiln section immediately above (#832) and nl.md use 'vloeispaat'; both are valid Dutch terms."
+    },
+    {
+      "id": "guide:home-safety:handmade-ware#824",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "metals dissolving out of the fired glaze into food or drink ... Only a leach test of the fired piece can.",
+      "backTranslation": "metals that dissolve out of the fired [gebakken] glaze into food or drink ... Only a migration test of the fired [gebakken] piece can do that.",
+      "translated": "metalen die uit het gebakken glazuur{{en: glaze}} oplossen in eten of drinken ... Dat kan alleen een migratietest van het gebakken stuk.",
+      "proposedFix": "Prefer 'gestookte glazuur' for fired glazes where consistent with 'gestookt' elsewhere in the same section.",
+      "rationale": "Mixes 'gebakken' and 'gestookt' within the same section; nl.md accepts 'gebakken' for fired pottery/clay while preferring 'gestookt' for glazes."
+    },
+    {
+      "id": "mail:auth-password-change:body#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "If it wasn't you, someone has access to your account. Changing your password now shuts that person out: they are signed out and the password they know stops working.",
+      "backTranslation": "If it was not you [u], someone has access to your [uw] account. Changing your [uw] password now puts an end to this: they are signed out and that person no longer has the password.",
+      "translated": "Was u het niet, dan heeft iemand toegang tot uw account. Nu uw wachtwoord wijzigen maakt hier een einde aan: diegene wordt afgemeld en die persoon heeft het wachtwoord niet meer.",
+      "proposedFix": "Was u het niet, dan heeft iemand toegang tot uw account. Nu uw wachtwoord wijzigen sluit die persoon buiten: diegene wordt afgemeld en het wachtwoord dat diegene kent werkt niet meer.",
+      "rationale": "Slightly looser phrasing ('heeft het wachtwoord niet meer' vs 'the password they know stops working'), though the security remediation instruction remains completely clear."
+    },
+    {
+      "id": "mail:auth-email-change-old:body#899",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Nothing has changed yet: until that link is opened, this address is still on the account.",
+      "backTranslation": "Nothing has changed yet: until that link is opened, this address remains linked to the account.",
+      "translated": "Er is nog niets gewijzigd: totdat die link wordt geopend, blijft dit adres aan het account gekoppeld.",
+      "proposedFix": "Acceptable as written; minor phrasing note only.",
+      "rationale": "Natural Dutch security phrasing ('aan het account gekoppeld') faithfully preserves the security semantics."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1weoz6p#435",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "The supplier''s figures add up to 97.1%, so the 2.9% they leave out is counted here as lost on firing, with its LOI of 1.7%.",
+      "backTranslation": "The supplier's figures add up to 97.1%, so the 2.9% that they omit is counted here as loss on ignition, with a loss on ignition of 1.7%.",
+      "translated": "De cijfers van de leverancier komen samen op 97,1%, dus de 2,9% die ze weglaten, wordt hier als gloeiverlies geteld, met een gloeiverlies van 1,7%.",
+      "proposedFix": "De cijfers van de leverancier komen samen op 97,1%, dus de 2,9% die ze weglaten, wordt hier bij het gloeiverlies van 1,7% opgeteld als verlies bij het stoken.",
+      "rationale": "Repeats 'gloeiverlies' twice for 'lost on firing' and 'LOI'; meaning is faithful and poses no safety risk."
+    }
+  ]
+}

@@ -44,7 +44,7 @@ const THIRD_PARTY = new RegExp(
 /** Every file under a path, as paths from the root. */
 function filesIn(root: string, entry: string): string[] {
   const full = path.join(root, entry);
-  if (LEFT_OUT.includes(entry)) return [];
+  if (LEFT_OUT.includes(entry) || path.basename(entry) === 'node_modules') return [];
   try {
     return readdirSync(full).flatMap((name) => filesIn(root, path.join(entry, name)));
   } catch {

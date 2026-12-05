@@ -171,7 +171,7 @@ Label: Raw materials zisanzwe z’ikoti
 | Bentonite                                         | Suspension                     | Ibumba ryoroshye cyane, akenshi 1–2%, kugira ngo ritagumira hasi. Hejuru ya 3% rishobora gucamo ikoti igihe yumye                                                            |
 
 > [!WARNING]
-> Raw materials z’ikoti ni ifu nziza. Ifu ya silica yangiza ibihaha nta bimenyetso mu ntangiriro, kandi zimwe muri materials, nka barium carbonate na lithium carbonate, ni uburozi iyo zimizwe. Fata ifu witonze, usukure ukoresheje amazi, kandi wambare masike ifashwe neza igihe ukora yumye. [Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing) na [Ntukagirire uburozi umuryango wawe](/guides/home-safety) bisobanura uko.
+> Raw materials z’ikoti ni ifu nziza. Ifu ya silica yangiza ibihaha nta bimenyetso mu ntangiriro, kandi zimwe muri materials, nka barium carbonate na lithium carbonate, ni uburozi iyo zimizwe. Fata ifu witonze, usukure ukoresheje amazi, kandi wambare masike ifashwe neza igihe ukora yumye. [Kuvanga mu mutekano no guhinduranya umwuka](/guides/safe-mixing) na [Ntukagirire uburozi umuryango wawe](/guides/home-safety) bisobanura uko.
 
 ### Amazina y’akarere
 
@@ -289,7 +289,7 @@ Intego zitandukanye bitewe n’inkomoko. Digitalfire ishyira ikoti zo gushiramo 
 
 ### Gushyira ikoti ku nkono
 
-Banza usukure ivumbi n’amavuta ku bisque ukoresheje isponge itose gato aho kuyoza, kuko yakuruka amazi. Ntukuremo ivumbi ukoresheje umwuka wahunitswe cyangwa ngo ukarishyire ukoresheje brush yumye: ibyo bishyira ivumbi rya silica mu kirere ([Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing#cleaning)).
+Banza usukure ivumbi n’amavuta ku bisque ukoresheje isponge itose gato aho kuyoza, kuko yakuruka amazi. Ntukuremo ivumbi ukoresheje umwuka wahunitswe cyangwa ngo ukarishyire ukoresheje brush yumye: ibyo bishyira ivumbi rya silica mu kirere ([Kuvanga mu mutekano no guhinduranya umwuka](/guides/safe-mixing#cleaning)).
 
 - **Dipping** "muri rusange itanga umubyimba ungana" (Robin Hopper). Igihe cyo gushiramo ni cyo gishyiraho ubunini: Digitalfire ivuga ko amakoti yo gushiramo yo mu nganda akorwa ku hafi 1,4 ku gushiramo amasegonda 5 na 1,5 ku gushiramo isegonda 1.
 - **Pouring** ikoti igomba kuba "yoroshye gato kurusha iyo gushiramo"; aho amatemba ahurira, ikoti yikuba kabiri kandi ishobora gutemba.
@@ -297,7 +297,7 @@ Banza usukure ivumbi n’amavuta ku bisque ukoresheje isponge itose gato aho kuy
 - **Spraying** ikoresha ikoti yoroheje cyane, ishyirwa mu "byiciro byinshi byoroheje, byongerwa buhoro buhoro kugeza bigeze ku bunini bukenewe".
 
 > [!WARNING]
-> Tera gusa mu cyumba cy’umwuka mwiza cyo gutera, wambaye masike ifashe neza. Reba [Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing).
+> Tera gusa mu cyumba cy’umwuka mwiza cyo gutera, wambaye masike ifashe neza. Reba [Kuvanga mu mutekano no guhinduranya umwuka](/guides/safe-mixing).
 
 Ikoti ikomeye cyane ishobora kwikuruza (crawling), kubyimba cyangwa gutemba. Amategeko y’igereranyo abacuruzi batanga ava ku bunini bw’ikarita ya banki kugeza ku bunini bwa dime ya Amerika; dukurikije igereranyo cyacu, hafi 1 mm y’ikoti yumye; test tiles zishyizwemo ubunini butandukanye ni yo genzura yizewe. **Wax resist** ku kirenge yirinda ikoti, bityo inkono ntifatire ku kibaho, na **kiln wash**, ikoti irwanya ubushyuhe akenshi igizwe na kaolin na silica, irinda ibibaho amatemba.
 
@@ -310,7 +310,7 @@ Umwuka uri mu itanura, **atmosphere**, uhindura uko ikoti isohoka. **Oxidation**
 > [!NOTE]
 > Itegure ko resiperi yanditswe ku itanura rya gaz rya reduction izasohoka itandukanye mu itanura ry’amashanyarazi: celadon cyangwa copper red ishingiye kuri reduction ntizasa na yo muri oxidation. Reba atmosphere resiperi yakorewe, kandi wandike iyawe, hamwe na cone, mu nyandiko za resiperi muri Glazecalc.
 
-Itanura ryose, harimo n’amashanyarazi, rirekura imyuka, bityo rigomba guhumekerwa. [Kuvanga mu mutekano n’uguhumeka](/guides/safe-mixing) isobanura uko.
+Itanura ryose, harimo n’amashanyarazi, rirekura imyuka, bityo rigomba guhumekerwa. [Kuvanga mu mutekano no guhinduranya umwuka](/guides/safe-mixing) isobanura uko.
 
 ## Amagambo {#glossary}
 
@@ -444,7 +444,7 @@ Silica (SiO₂)
 : Glass former; ikitwa kandi flint cyangwa quartz.
 
 Silica to alumina ratio
-: Silica igabanijwe kuri alumina muri unity formula: iyo iri hejuru bishoboka ko igloss, iyo iri hasi bikagenda bikaba matte.
+: Silica igabanijwe kuri alumina muri unity formula: iyo iri hejuru bishoboka ko iba gloss, iyo iri hasi bikagenda bikaba matte.
 
 Slip na engobe
 : Ibumba riri mu mazi; engobe ni agakoti gasa na slip gafite ibindi bitari ibumba byinshi.

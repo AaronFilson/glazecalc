@@ -1,0 +1,95 @@
+{
+  "language": "vi",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:guides:food.category.thInfant#127",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Containers for the food of babies up to 12 months old",
+      "backTranslation": "Food containers for young children up to 12 months old",
+      "translated": "Đồ đựng thức ăn cho trẻ nhỏ đến 12 tháng tuổi",
+      "proposedFix": "Đồ đựng thức ăn cho trẻ sơ sinh đến 12 tháng tuổi",
+      "rationale": "Uses 'trẻ nhỏ' ('young children') rather than 'trẻ sơ sinh' ('babies/infants', matching home-safety) for 'babies up to 12 months old'; age threshold '12 tháng tuổi' is preserved."
+    },
+    {
+      "id": "i18n-json:recipe:checks.boronFrit#219",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A calcium borate frit is normally a small boron top-up, not a base (one seller says 10% at most). As the main frit, expect a runny glaze that may turn milky or blue-white and grow crystals in the bucket. Use a borosilicate base frit and keep this one small.",
+      "backTranslation": "A calcium borate frit is usually a small boron supplement, not a base glaze (one seller says at most 10%). As the main frit, expect a runny glaze that can turn milky or bluish-white and grow crystals in the bucket. Use a borosilicate base frit and keep this frit low.",
+      "translated": "Một frit canxi borat thường là chất bổ sung bo nhỏ, không phải men nền (một người bán nói tối đa 10%). Khi là frit chính, hãy dự kiến một loại men chảy loãng có thể chuyển sang đục như sữa hoặc trắng xanh và mọc tinh thể trong xô. Hãy dùng một frit nền borosilicat và giữ frit này ít.",
+      "proposedFix": "Một frit canxi borat thường là chất bổ sung bo nhỏ, không phải frit nền (một người bán nói tối đa 10%). Khi là frit chính, hãy dự kiến một loại men chảy loãng có thể chuyển sang đục như sữa hoặc trắng xanh và mọc tinh thể trong xô. Hãy dùng một frit nền borosilicat và giữ frit này ít.",
+      "rationale": "Translates 'not a base' [frit] as 'không phải men nền' ('base glaze') instead of 'không phải frit nền' ('base frit'), inconsistent with 'frit nền borosilicat' in the closing sentence."
+    },
+    {
+      "id": "i18n-json:records:not-classified-under-eu-rules-kronos-6o0ak7#304",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Not classified under EU rules (KRONOS SDS, non-pigmentary grade; CTM SDS 26 agrees); avoid breathing the dust.",
+      "backTranslation": "Not classified under EU rules (KRONOS SDS, non-pigment grade; CTM SDS 26 agrees); avoid breathing dust.",
+      "translated": "Không được phân loại theo quy tắc của EU (KRONOS SDS, loại không dùng làm bột màu; CTM SDS 26 đồng ý); tránh hít bụi.",
+      "proposedFix": "Không được phân loại theo quy tắc của EU (KRONOS SDS, loại không dùng làm bột màu; CTM SDS 26 cũng ghi nhận tương tự); tránh hít bụi.",
+      "rationale": "'CTM SDS 26 đồng ý' is a literal calque of English 'agrees' ('consents/agrees'); 'cũng ghi nhận tương tự' is natural Vietnamese for two SDSs sharing the same classification."
+    },
+    {
+      "id": "i18n-json:records:toxic-chromium-is-counted-as-cr2o3-1v1l4fw#308",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Toxic. Chromium is counted as Cr₂O₃; the LOI is the oxygen released as it decomposes.",
+      "backTranslation": "Toxic. Chrome is calculated as Cr₂O₃; LOI is the amount of oxygen released when it decomposes.",
+      "translated": "Độc. Crom được tính là Cr₂O₃; LOI là lượng oxy được giải phóng khi nó phân hủy.",
+      "proposedFix": "Độc. Crom được tính là Cr₂O₃; lượng mất khi nung (LOI) là lượng oxy được giải phóng khi nó phân hủy.",
+      "rationale": "Uses bare English 'LOI' without the Vietnamese glossary term 'lượng mất khi nung (LOI)' specified in vi.md §2.1."
+    },
+    {
+      "id": "i18n-json:records:danger-eu-gb-harmonised-classification-h301-mlzfem#469",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Danger. EU/GB harmonised classification: H301 toxic if swallowed, H330 fatal if inhaled, H335 respiratory irritation, H341 suspected of causing genetic defects, H350 may cause cancer, H361fd suspected of damaging fertility or the unborn child, H362 harm to breast-fed children, H372 lung damage from repeated exposure, H411 toxic to aquatic life. US SDSs give a slightly milder but still serious set (H302+H332, H319, H335, H341, H351, H361, H372, H411).",
+      "backTranslation": "Danger. EU/GB harmonized classification: H301 toxic if swallowed, H330 fatal if inhaled, H335 respiratory irritation, H341 suspected of causing genetic defects, H350 may cause cancer, H361fd suspected of harming fertility or the unborn child, H362 causes harm to breast-fed children [omits 'may'], H372 lung damage through repeated exposure, H411 toxic to aquatic life. US SDSs list a slightly lighter but still serious set (H302+H332, H319, H335, H341, H351, H361, H372, H411).",
+      "translated": "Nguy hiểm. Phân loại hài hòa của EU/GB: H301 độc nếu nuốt phải, H330 gây tử vong nếu hít phải, H335 kích ứng đường hô hấp, H341 nghi ngờ gây khuyết tật di truyền, H350 có thể gây ung thư, H361fd nghi ngờ gây hại cho khả năng sinh sản hoặc thai nhi, H362 gây hại cho trẻ bú mẹ, H372 tổn thương phổi do phơi nhiễm lặp lại, H411 độc hại với sinh vật dưới nước. Các SDS của Mỹ nêu một bộ nhẹ hơn một chút nhưng vẫn nghiêm trọng (H302+H332, H319, H335, H341, H351, H361, H372, H411).",
+      "proposedFix": "Nguy hiểm. Phân loại hài hòa của EU/GB: H301 độc nếu nuốt phải, H330 gây tử vong nếu hít phải, H335 kích ứng đường hô hấp, H341 nghi ngờ gây khuyết tật di truyền, H350 có thể gây ung thư, H361fd nghi ngờ gây hại cho khả năng sinh sản hoặc thai nhi, H362 có thể gây hại cho trẻ bú mẹ, H372 tổn thương phổi do phơi nhiễm lặp lại, H411 độc hại với sinh vật dưới nước. Các SDS của Mỹ nêu một bộ nhẹ hơn một chút nhưng vẫn nghiêm trọng (H302+H332, H319, H335, H341, H351, H361, H372, H411).",
+      "rationale": "Renders 'H362 harm to breast-fed children' literally as 'H362 gây hại cho trẻ bú mẹ', omitting 'có thể' ('may') used in official GHS H362 wording across neighboring lead records; slightly stronger, safe."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historical Iranian lead-alkali turquoise glaze on quartz body contains about 32 wt% PbO along with copper oxide and tin oxide, and is documented purely as history, with no lead formula/recipe [công thức] to mix. Raw lead compounds are very toxic and can leach into acidic foods or drinks. Only use verified lead-free formulas/recipes [công thức] and leach-test copper-containing glazes on dinnerware.",
+      "translated": "Men ngọc lam chì-kiềm trên xương thạch anh lịch sử của Iran chứa khoảng 32 wt% PbO cùng oxit đồng và oxit thiếc, và được ghi nhận hoàn toàn như lịch sử, không có công thức chì để pha trộn. Hợp chất chì thô rất độc và có thể thôi nhiễm vào thực phẩm hoặc đồ uống có tính axit. Chỉ sử dụng công thức không chì đã kiểm chứng và thử nghiệm thôi nhiễm với các loại men chứa đồng trên đồ dùng ăn uống.",
+      "proposedFix": "Men ngọc lam chì-kiềm trên xương thạch anh lịch sử của Iran chứa khoảng 32% khối lượng PbO cùng oxit đồng và oxit thiếc, và được ghi nhận hoàn toàn như lịch sử, không có công thức chì để pha trộn. Hợp chất chì thô rất độc và có thể thôi nhiễm vào thực phẩm hoặc đồ uống có tính axit. Chỉ sử dụng công thức không chì đã kiểm chứng và thử nghiệm thôi nhiễm với các loại men chứa đồng trên đồ dùng ăn uống.",
+      "rationale": "Retains English unit '32 wt% PbO' instead of Vietnamese '32% khối lượng PbO' used in updated famous-glaze safety texts (e.g. egyptian-faience)."
+    },
+    {
+      "id": "famous-glaze:oribe:safety#852",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Copper leaches more from a glaze that is fluid or underfired: leach-test any piece meant for food or drink, or keep Oribe off the surfaces that touch them. Copper oxide and the other dry materials are harmful to breathe: mix wet, wear gloves and a respirator. A reduction firing makes carbon monoxide, so vent the kiln well. Wet wood ash, if you try the ash version, is caustic.",
+      "backTranslation": "Copper leaches more from runny or underfired glazes: leach-test any piece used for food or drinks, or do not use Oribe on surfaces that contact them. Copper oxide and other dry materials are harmful if inhaled: mix wet, wear gloves and a certified dust-filtering mask (respiratory mask) [khẩu trang lọc bụi đạt chuẩn (mặt nạ hô hấp)]. Reduction firing produces carbon monoxide, so ventilate the kiln [lò] very well. Wet wood ash, if you try the ash version, is caustic.",
+      "translated": "Đồng thôi ra nhiều hơn từ men chảy lỏng hoặc nung chưa tới: hãy thử nghiệm thôi nhiễm mọi món đồ dùng cho thức ăn hoặc đồ uống, hoặc không dùng Oribe trên các bề mặt tiếp xúc với chúng. Oxit đồng và các vật liệu khô khác có hại khi hít phải: hãy pha ướt, đeo găng tay và khẩu trang lọc bụi đạt chuẩn (mặt nạ hô hấp). Nung khử tạo ra carbon monoxide, vì vậy hãy thông gió thật tốt cho lò. Tro gỗ ướt, nếu bạn thử phiên bản tro, có tính ăn da.",
+      "proposedFix": "Đồng thôi ra nhiều hơn từ men chảy lỏng hoặc nung non lửa: hãy thử nghiệm thôi nhiễm mọi món đồ dùng cho thức ăn hoặc đồ uống, hoặc không dùng Oribe trên các bề mặt tiếp xúc với chúng. Oxit đồng và các nguyên liệu khô khác có hại khi hít phải: hãy pha ướt, đeo găng tay và khẩu trang lọc bụi đạt chuẩn. Nung khử tạo ra cacbon monoxit, vì vậy hãy thông gió thật tốt cho lò. Tro gỗ ướt, nếu bạn thử phiên bản tro, có tính ăn da.",
+      "rationale": "Uses 'nung chưa tới' instead of vi.md §2.4 glossary 'nung non lửa' ('underfired'), 'vật liệu khô' instead of 'nguyên liệu khô', and adds redundant '(mặt nạ hô hấp)' after 'khẩu trang lọc bụi đạt chuẩn'."
+    },
+    {
+      "id": "mail:mail:CONFIRM_CHOICES.off#865",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "never ask. Changes from apps and access tokens are made at once",
+      "backTranslation": "never: changes from apps and access tokens happen immediately",
+      "translated": "không bao giờ: các thay đổi từ ứng dụng và mã thông báo truy cập được thực hiện ngay",
+      "proposedFix": "không bao giờ hỏi. Các thay đổi từ ứng dụng và mã thông báo truy cập được thực hiện ngay",
+      "rationale": "Omits the verb 'hỏi' ('ask') and uses a colon ('không bao giờ: ...') rather than 'không bao giờ hỏi. ...', which reads slightly clipped when interpolated into confirmation-loosening notifications."
+    }
+  ]
+}

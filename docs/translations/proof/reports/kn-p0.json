@@ -1,0 +1,62 @@
+{
+  "language": "kn",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang province used in northern Thailand stoneware bodies and wood-ash celadon glazes. Free quartz and potash are higher in it than in washed European china clay.",
+      "translated": "ಉತ್ತರ ಥಾಯ್ಲೆಂಡಿನ ಸ್ಟೋನ್ವೇರ್ ಬಾಡಿಗಳು ಮತ್ತು ಮರದ ಬೂದಿ ಸೆಲಡಾನ್ ಗ್ಲೇಜುಗಳಲ್ಲಿ ಬಳಸುವ ಲ್ಯಾಂಪಾಂಗ್ ಪ್ರಾಂತ್ಯದ ಥಾಯ್ ಕಯೋಲಿನ್. ತೊಳೆದ ಯುರೋಪಿಯನ್ ಚೈನಾ ಕ್ಲೇಗಿಂತ ಮುಕ್ತ ಕ್ವಾರ್ಟ್ಜ್ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಇದರಲ್ಲಿ ಹೆಚ್ಚಾಗಿದೆ.",
+      "proposedFix": "ಉತ್ತರ ಥಾಯ್ಲೆಂಡಿನ ಸ್ಟೋನ್ವೇರ್ ಬಾಡಿಗಳು ಮತ್ತು ಮರದ ಬೂದಿ ಸೆಲಾಡಾನ್ ಗ್ಲೇಜುಗಳಲ್ಲಿ ಬಳಸುವ ಲ್ಯಾಂಪಾಂಗ್ ಪ್ರಾಂತ್ಯದ ಥಾಯ್ ಕಾಯೋಲಿನ್. ತೊಳೆದ ಯುರೋಪಿಯನ್ ಚೈನಾ ಕ್ಲೇಗಿಂತ ಮುಕ್ತ ಕ್ವಾರ್ಟ್ಜ್ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಇದರಲ್ಲಿ ಹೆಚ್ಚಾಗಿದೆ.",
+      "rationale": "Spells kaolin as \"ಕಯೋಲಿನ್\" and celadon as \"ಸೆಲಡಾನ್\" instead of the standard \"ಕಾಯೋಲಿನ್\" and \"ಸೆಲಾಡಾನ್\" used in the glossary."
+    },
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona district, Bangladesh. XRF oxide values are given on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "translated": "ಬಾಂಗ್ಲಾದೇಶದ ನೇತ್ರೋಕೋನಾ ಜಿಲ್ಲೆಯ ಬಿಜೋಯ್ಪುರ್ನಿಂದ ಬರುವ ಕ್ವಾರ್ಟ್ಜ್-ಸಮೃದ್ಧ ಸಂಚಿತ ಕಯೋಲಿನಿಟಿಕ್ ಬಿಳಿ ಮಣ್ಣು. XRF ಆಕ್ಸೈಡ್ ಮೌಲ್ಯಗಳನ್ನು LOI-ರಹಿತ ಕ್ಯಾಲ್ಸಿನ್ಡ್ ಆಧಾರದ ಮೇಲೆ ನೀಡಲಾಗಿದೆ (Mousharraf et al., 2011).",
+      "proposedFix": "ಬಾಂಗ್ಲಾದೇಶದ ನೇತ್ರೋಕೋನಾ ಜಿಲ್ಲೆಯ ಬಿಜೋಯ್ಪುರ್ನಿಂದ ಬರುವ ಕ್ವಾರ್ಟ್ಜ್-ಸಮೃದ್ಧ ಸಂಚಿತ ಕಾಯೋಲಿನಿಟಿಕ್ ಬಿಳಿ ಮಣ್ಣು. XRF ಆಕ್ಸೈಡ್ ಮೌಲ್ಯಗಳನ್ನು LOI-ರಹಿತ ಕ್ಯಾಲ್ಸಿನ್ಡ್ ಆಧಾರದ ಮೇಲೆ ನೀಡಲಾಗಿದೆ (Mousharraf et al., 2011).",
+      "rationale": "Short-vowel spelling \"ಕಯೋಲಿನಿಟಿಕ್\" vs \"ಕಾಯೋಲಿನಿಟಿಕ್\"; completely intelligible minor orthographic variance."
+    },
+    {
+      "id": "famous-glaze:porcelanato-matte:safety#854",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos from Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural wares. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "backTranslation": "Modern Brazilian porcelanato glazes like VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos of Luso-Brazilian buildings had lead-tin glazes and are decorative architectural pieces. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "translated": "VMG 205 ನಂತಹ ಆಧುನಿಕ ಬ್ರೆಜಿಲಿಯನ್ ಪೋರ್ಸೆಲಾನಾಟೊ ಗ್ಲೇಜುಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಸೀಸರಹಿತ ಮತ್ತು ಕ್ಯಾಡ್ಮಿಯಂ-ರಹಿತವಾಗಿದ್ದು, ಆಮ್ಲ ಮತ್ತು ಕ್ಷಾರ ನಿರೋಧಕತೆಗಾಗಿ ISO 10545-13 ವರ್ಗ GLA–GHA ಶ್ರೇಣಿಯನ್ನು ಹೊಂದಿವೆ. ಲುಸೋ-ಬ್ರೆಜಿಲಿಯನ್ ಕಟ್ಟಡಗಳ ವಸಾಹತುಶಾಹಿ ಪರಂಪರೆಯ ಅಜುಲೆಜೊಗಳಲ್ಲಿ ಸೀಸ-ಟಿನ್ ಗ್ಲೇಜುಗಳಿದ್ದವು ಮತ್ತು ಅವು ಅಲಂಕಾರಿಕ ವಾಸ್ತುಶಿಲ್ಪ ವಸ್ತುಗಳಾಗಿವೆ. ಕಚ್ಚಾ ಫೆಲ್ಡ್-ಸ್ಪಾರ್, ವೊಲ್ಲಾಸ್ಟೊನೈಟ್, ಕಯೋಲಿನ್ ಮತ್ತು ಜಿಂಕ್ ಆಕ್ಸೈಡ್ ತೂಕ ಮಾಡುವಾಗ ಧೂಳಿನ ರಕ್ಷಣೆ ಧರಿಸಿ.",
+      "proposedFix": "VMG 205 ನಂತಹ ಆಧುನಿಕ ಬ್ರೆಜಿಲಿಯನ್ ಪೋರ್ಸೆಲಾನಾಟೊ ಗ್ಲೇಜುಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಸೀಸರಹಿತ ಮತ್ತು ಕ್ಯಾಡ್ಮಿಯಂ-ರಹಿತವಾಗಿದ್ದು, ಆಮ್ಲ ಮತ್ತು ಕ್ಷಾರ ನಿರೋಧಕತೆಗಾಗಿ ISO 10545-13 ವರ್ಗ GLA–GHA ಶ್ರೇಣಿಯನ್ನು ಹೊಂದಿವೆ. ಲುಸೋ-ಬ್ರೆಜಿಲಿಯನ್ ಕಟ್ಟಡಗಳ ವಸಾಹತುಶಾಹಿ ಪರಂಪರೆಯ ಅಜುಲೆಜೊಗಳಲ್ಲಿ ಸೀಸ-ಟಿನ್ ಗ್ಲೇಜುಗಳಿದ್ದವು ಮತ್ತು ಅವು ಅಲಂಕಾರಿಕ ವಾಸ್ತುಶಿಲ್ಪ ವಸ್ತುಗಳಾಗಿವೆ. ಕಚ್ಚಾ ಫೆಲ್ಡ್ಸ್ಪಾರ್, ವೊಲ್ಲಾಸ್ಟೊನೈಟ್, ಕಾಯೋಲಿನ್ ಮತ್ತು ಜಿಂಕ್ ಆಕ್ಸೈಡ್ ತೂಕ ಮಾಡುವಾಗ ಧೂಳಿನ ರಕ್ಷಣೆ ಧರಿಸಿ.",
+      "rationale": "Hyphenates \"ಫೆಲ್ಡ್-ಸ್ಪಾರ್\" and spells \"ಕಯೋಲಿನ್\" rather than standard closed \"ಫೆಲ್ಡ್ಸ್ಪಾರ್\" and \"ಕಾಯೋಲಿನ್\"."
+    },
+    {
+      "id": "famous-glaze:gzhel-porcelain:summary",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A clear, high-temperature feldspathic aluminosilicate glaze applied over underglaze cobalt blue painting on hard-paste Gzhel porcelain. Fluxed by lime, magnesia, potash, and soda without lead, it matures with the porcelain body into a durable glassy surface.",
+      "backTranslation": "Clear, high-temperature feldspar aluminosilicate glaze applied over underglaze cobalt blue painting on hard-paste Gzhel porcelain. Fluxed without lead by lime, magnesia, potash, and soda, it fuses with the porcelain body to mature into a durable glassy surface.",
+      "translated": "ಗಟ್ಟಿ-ಪೇಸ್ಟ್ ಗ್ಝೆಲ್ ಪಿಂಗಾಣಿಯ ಮೇಲಿನ ಅಂಡರ್ಗ್ಲೇಜ್ ಕೋಬಾಲ್ಟ್ ನೀಲಿ ಚಿತ್ರಕಲೆಯ ಮೇಲೆ ಹಚ್ಚುವ ಪಾರದರ್ಶಕ, ಅಧಿಕ-ತಾಪಮಾನದ ಫೆಲ್ಡ್ಸ್ಪಾರ್ ಅಲ್ಯುಮಿನೋಸಿಲಿಕೇಟ್ ಗ್ಲೇಜ್. ಸೀಸವಿಲ್ಲದೆ ಸುಣ್ಣ, ಮ್ಯಾಗ್ನೀಷಿಯಾ, ಪೊಟ್ಯಾಶ್ ಮತ್ತು ಸೋಡಾದಿಂದ ದ್ರವೀಕರಿಸಲ್ಪಟ್ಟ ಇದು, ಪಿಂಗಾಣಿ ಕಾಯದೊಂದಿಗೆ ಬೆರೆತು ಬಾಳಿಕೆ ಬರುವ ಗಾಜಿನಂತಹ ಮೇಲ್ಮೈಯಾಗಿ ಪಕ್ವವಾಗುತ್ತದೆ.",
+      "proposedFix": "ಗಟ್ಟಿ-ಪೇಸ್ಟ್ ಗ್ಝೆಲ್ ಪೋರ್ಸಿಲೇನ್ (ಪಿಂಗಾಣಿ) ಮೇಲಿನ ಅಂಡರ್ಗ್ಲೇಜ್ ಕೋಬಾಲ್ಟ್ ನೀಲಿ ಚಿತ್ರಕಲೆಯ ಮೇಲೆ ಹಚ್ಚುವ ಪಾರದರ್ಶಕ, ಅಧಿಕ-ತಾಪಮಾನದ ಫೆಲ್ಡ್ಸ್ಪಾರ್ ಅಲ್ಯುಮಿನೋಸಿಲಿಕೇಟ್ ಗ್ಲೇಜ್. ಸೀಸವಿಲ್ಲದೆ ಸುಣ್ಣ, ಮ್ಯಾಗ್ನೀಷಿಯಾ, ಪೊಟ್ಯಾಶ್ ಮತ್ತು ಸೋಡಾದಿಂದ ಫ್ಲಕ್ಸ್ ಮಾಡಲ್ಪಟ್ಟ ಇದು, ಪೋರ್ಸಿಲೇನ್ ಬಾಡಿಯೊಂದಿಗೆ ಬೆರೆತು ಬಾಳಿಕೆ ಬರುವ ಗಾಜಿನಂತಹ ಮೇಲ್ಮೈಯಾಗಿ ಪಕ್ವವಾಗುತ್ತದೆ.",
+      "rationale": "Uses formal \"ದ್ರವೀಕರಿಸಲ್ಪಟ್ಟ\" and \"ಕಾಯದೊಂದಿಗೆ\" rather than studio loanwords \"ಫ್ಲಕ್ಸ್ ಮಾಡಲ್ಪಟ್ಟ\" and \"ಬಾಡಿಯೊಂದಿಗೆ\"; technically accurate."
+    },
+    {
+      "id": "famous-glaze:sawankhalok-celadon:summary",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The high-fired, pooled sea-green to olive-green celadon glaze of Thai Sawankhalok (Si Satchanalai) stoneware, traditionally compounded from local wood ash and iron-bearing regional clays and fired in reduction in cross-draft bank kilns. This recipe follows the contemporary Thai wood-ash celadon formula CG25-20 published in Chiang Mai Journal of Science (2025) using Lampang kaolin and wood ash with a 1% iron addition.",
+      "backTranslation": "High-fired celadon glaze of Thailand's Sawankhalok (Si Satchanalai) stoneware, pooling sea-green to olive-green in recesses; traditionally made from local wood ash and iron-bearing regional clays and fired in reduction in sloped cross-draft kilns. This recipe follows the modern Thai wood-ash celadon formula CG25-20 published in Chiang Mai Journal of Science (2025), combining Lampang kaolin and wood ash with 1% iron.",
+      "translated": "ಥೈಲ್ಯಾಂಡ್ನ ಸವಾಂಖಲೋಕ್ (ಸಿ ಸಚ್ಚನಲೈ) ಸ್ಟೋನ್ವೇರ್ನ ಅಧಿಕ ಉಷ್ಣತೆಯಲ್ಲಿ ಸುಡಲಾದ, ತಗ್ಗುಗಳಲ್ಲಿ ಸಮುದ್ರ-ಹಸಿರು ಬಣ್ಣದಿಂದ ಆಲಿವ್-ಹಸಿರು ಬಣ್ಣಕ್ಕೆ ಸೇರುವ ಸೆಲಾಡಾನ್ ಗ್ಲೇಜ್; ಇದನ್ನು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಸ್ಥಳೀಯ ಮರದ ಬೂದಿ ಮತ್ತು ಕಬ್ಬಿಣಾಂಶವಿರುವ ಪ್ರಾದೇಶಿಕ ಮಣ್ಣುಗಳಿಂದ ತಯಾರಿಸಿ ಇಳಿಜಾರಿನ ಕ್ರಾಸ್-ಡ್ರಾಫ್ಟ್ ಕುಲುಮೆಗಳಲ್ಲಿ ರಿಡಕ್ಷನ್ ವಾತಾವರಣದಲ್ಲಿ ಸುಡಲಾಗುತ್ತಿತ್ತು. ಈ ರೆಸಿಪಿಯು Chiang Mai Journal of Science (2025) ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಆಧುನಿಕ ಥಾಯ್ ಮರದ ಬೂದಿ ಸೆಲಾಡಾನ್ ಸೂತ್ರ CG25-20 ಅನ್ನು ಅನುಸರಿಸಿ ಲಾಂಪಾಂಗ್ ಕಯೋಲಿನ್ ಮತ್ತು ಮರದ ಬೂದಿಯೊಂದಿಗೆ 1% ಕಬ್ಬಿಣವನ್ನು ಸೇರಿಸುತ್ತದೆ.",
+      "proposedFix": "ಥೈಲ್ಯಾಂಡ್ನ ಸವಾಂಖಲೋಕ್ (ಸಿ ಸಚ್ಚನಲೈ) ಸ್ಟೋನ್ವೇರ್ನ ಅಧಿಕ ಉಷ್ಣತೆಯಲ್ಲಿ ಸುಡಲಾದ, ತಗ್ಗುಗಳಲ್ಲಿ ಸಮುದ್ರ-ಹಸಿರು ಬಣ್ಣದಿಂದ ಆಲಿವ್-ಹಸಿರು ಬಣ್ಣಕ್ಕೆ ಸೇರುವ ಸೆಲಾಡಾನ್ ಗ್ಲೇಜ್; ಇದನ್ನು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಸ್ಥಳೀಯ ಮರದ ಬೂದಿ ಮತ್ತು ಕಬ್ಬಿಣಾಂಶವಿರುವ ಪ್ರಾದೇಶಿಕ ಮಣ್ಣುಗಳಿಂದ ತಯಾರಿಸಿ ಇಳಿಜಾರಿನ ಕ್ರಾಸ್-ಡ್ರಾಫ್ಟ್ ಕಿಲ್ನುಗಳಲ್ಲಿ ರಿಡಕ್ಷನ್ ವಾತಾವರಣದಲ್ಲಿ ಸುಡಲಾಗುತ್ತಿತ್ತು. ಈ ರೆಸಿಪಿಯು Chiang Mai Journal of Science (2025) ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಆಧುನಿಕ ಥಾಯ್ ಮರದ ಬೂದಿ ಸೆಲಾಡಾನ್ ಸೂತ್ರ CG25-20 ಅನ್ನು ಅನುಸರಿಸಿ ಲಾಂಪಾಂಗ್ ಕಾಯೋಲಿನ್ ಮತ್ತು ಮರದ ಬೂದಿಯೊಂದಿಗೆ 1% ಕಬ್ಬಿಣವನ್ನು ಸೇರಿಸುತ್ತದೆ.",
+      "rationale": "Uses \"ಕುಲುಮೆಗಳಲ್ಲಿ\" (\"furnaces/kilns\") and \"ಕಯೋಲಿನ್\" where most Kannada entries use \"ಕಿಲ್ನುಗಳಲ್ಲಿ\" and \"ಕಾಯೋಲಿನ್\"."
+    }
+  ]
+}

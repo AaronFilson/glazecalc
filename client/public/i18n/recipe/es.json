@@ -646,7 +646,7 @@
     },
     "notes": {
       "hesselberth-roy": "Los límites que John Hesselberth y Ron Roy recomiendan para esmaltes estables en gres y porcelana funcionales, a cono 6 y cono 10. Se limitan a una lista corta de materiales, así que el conjunto no tiene intervalo para el bario ni el litio, ni para el zinc a cono 10.",
-      "glazecalc": "Las cifras a las que la aplicación avisa cuando cambia materiales: boro, alúmina, sosa y potasa, y magnesia a baja temperatura."
+      "glazecalc": "Las cifras a las que la aplicación avisa cuando cambia materiales: boro, alúmina, sodio y potasio, y magnesia a baja temperatura."
     },
     "firing": "Límites para",
     "firingUnknown": "Sin elegir",
@@ -1152,7 +1152,7 @@
     "stepRecipe": "Receta",
     "stepAmounts": "Cantidades",
     "stepCheck": "Comprobar",
-    "amountsHint": "Escribe cada cantidad. Enter pasa a la siguiente cantidad.",
+    "amountsHint": "Escriba cada cantidad. Enter pasa a la siguiente cantidad.",
     "back": "Atrás",
     "next": "Siguiente"
   }

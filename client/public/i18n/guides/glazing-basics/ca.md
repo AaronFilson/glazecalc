@@ -10,13 +10,13 @@ Un **esmalt** ({{en: glaze}}) és una capa fina de vidre fosa sobre una peça ce
 Una recepta enumera matèries primeres, com feldespat, carbonat de calci i caolí. Al forn, una part de cadascuna marxa en forma de gas (aigua o diòxid de carboni) i la resta es converteix en **òxids**: compostos d’un element amb oxigen, com la sílice (SiO₂) o l’òxid de calci (CaO). El vidre cuit està fet d’òxids, així que els ceramistes descriuen un esmalt a partir d’aquests. Cada òxid fa una de tres funcions.
 
 - La **sílice** (SiO₂) és el **vitrificant** ({{en: glass former}}): forma el vidre. La sílice pura es fon per sobre de {{3100 °F; 1700 °C}}, molt més calent que un forn de ceràmica, i un esmalt ric en sílice sol ser més durador.
-- Els **fundents** ({{en: fluxes}}) abaixen el punt de fusió fins a una temperatura que un forn pot assolir. Els **àlcalis**, escrits **R₂O**, són els òxids de sodi, potassi i liti (Na₂O, K₂O, Li₂O); treballen des del con 06 fins a mitjana i alta temperatura. Els **alcalinoterris**, escrits **RO**, són els òxids de calci, magnesi, bari i estronci (CaO, MgO, BaO, SrO), agrupats juntament amb l’òxid de zinc (ZnO); funcionen millor del con 5 al con 10. La R representa qualsevol metall de la família.
+- Els **fondents** ({{en: fluxes}}) abaixen el punt de fusió fins a una temperatura que un forn pot assolir. Els **àlcalis**, escrits **R₂O**, són els òxids de sodi, potassi i liti (Na₂O, K₂O, Li₂O); treballen des del con 06 fins a mitjana i alta temperatura. Els **alcalinoterris**, escrits **RO**, són els òxids de calci, magnesi, bari i estronci (CaO, MgO, BaO, SrO), agrupats juntament amb l’òxid de zinc (ZnO); funcionen millor del con 5 al con 10. La R representa qualsevol metall de la família.
 - L’**alúmina** (Al₂O₃) és l’**estabilitzant** ({{en: stabilizer}}). Espesseix el fos perquè es mantingui a les parets verticals i aporta duresa i durabilitat. L’advertiment de Glazy: amb massa poca alúmina «l’esmalt pot escórrer; massa pot endurir el fos fins a tornar-lo mat». L’alúmina prové sobretot de l’argila i del feldespat.
 
-El **bor** (B₂O₃) difumina la frontera. Els químics el classifiquen com a vitrificant, però a les temperatures de taller actua com a fundent i els ceramistes el tracten com a tal. És un fundent principal en baixa i mitjana temperatura: com més freda és la cocció, més bor necessita un esmalt. Al con 10 normalment no cal. (Els cons, la manera com els ceramistes anomenen una cocció, s’expliquen més avall.)
+El **bor** (B₂O₃) difumina la frontera. Els químics el classifiquen com a vitrificant, però a les temperatures de taller actua com a fondent i els ceramistes el tracten com a tal. És un fondent principal en baixa i mitjana temperatura: com més freda és la cocció, més bor necessita un esmalt. Al con 10 normalment no cal. (Els cons, la manera com els ceramistes anomenen una cocció, s’expliquen més avall.)
 
 > [!NOTE]
-> Una manera de recordar-ho: la sílice és el vidre, els fundents fan que es fongui a una temperatura que el forn pugui assolir, i l’alúmina l’espesseix perquè es quedi allà on l’heu posat.
+> Una manera de recordar-ho: la sílice és el vidre, els fondents fan que es fongui a una temperatura que el forn pugui assolir, i l’alúmina l’espesseix perquè es quedi allà on l’heu posat.
 
 ## Fang, revestiments i les dues coccions {#clay-and-firings}
 
@@ -89,9 +89,9 @@ Label: De la recepta a la fórmula unitària
 | 1. Recepta de lot  | Matèries primeres en pes, escalades a 100                                                                                         | Feldespat 40 %, entre d’altres                                                                                                                     |
 | 2. Anàlisi d’òxids | Com una etiqueta nutricional: els òxids de cada material se sumen com a percentatge en pes i es descarten els gasos               | El feldespat té un 64,8 % de sílice, així que el seu 40 % aporta 25,9 % de SiO₂. L’esmalt cuit és 67,4 % SiO₂, 12,6 % Al₂O₃, 7,5 % K₂O, 12,5 % CaO |
 | 3. Mols            | Els pesos passen a **mols**, recomptes de molècules, perquè «els grams poden enganyar perquè alguns òxids pesen més que d’altres» | 60,1 g de SiO₂ són un mol, de manera que 67,4 g són uns 1,12 mols                                                                                  |
-| 4. Unitat          | Tot es divideix pel total dels fundents, de manera que els fundents sumin 1                                                       | Els fundents sumen 0,303; dividint s’obté K₂O 0,26, CaO 0,74, Al₂O₃ 0,41, SiO₂ 3,70                                                                |
+| 4. Unitat          | Tot es divideix pel total dels fondents, de manera que els fondents sumin 1                                                       | Els fondents sumen 0,303; dividint s’obté K₂O 0,26, CaO 0,74, Al₂O₃ 0,41, SiO₂ 3,70                                                                |
 
-La [pàgina de recepta](/recipe) de Glazecalc fa els quatre passos mentre escriviu i mostra el resultat en tres columnes: fundents (R₂O i RO) que sumen 1; estabilitzants (R₂O₃: alúmina, amb el bor col·locat sovint aquí); i vitrificants (RO₂: sílice). «La unificació és només una eina d’escala», diu Glazy: dues receptes fetes amb materials diferents però amb la mateixa fórmula unitària «es comporten gairebé idènticament un cop cuites». Així doncs, l’1 és un patró de comparació comú, no una quantitat que peseu. Digitalfire afegeix que el mètode «no funciona tan bé a temperatures més baixes», on el bor no és un fundent simple, i que les fórmules unitàries són «comparatives i s’interpreten millor en context». **Comparar** alinea les fórmules de dues receptes òxid per òxid.
+La [pàgina de recepta](/recipe) de Glazecalc fa els quatre passos mentre escriviu i mostra el resultat en tres columnes: fondents (R₂O i RO) que sumen 1; estabilitzants (R₂O₃: alúmina, amb el bor col·locat sovint aquí); i vitrificants (RO₂: sílice). «La unificació és només una eina d’escala», diu Glazy: dues receptes fetes amb materials diferents però amb la mateixa fórmula unitària «es comporten gairebé idènticament un cop cuites». Així doncs, l’1 és un patró de comparació comú, no una quantitat que peseu. Digitalfire afegeix que el mètode «no funciona tan bé a temperatures més baixes», on el bor no és un fondent simple, i que les fórmules unitàries són «comparatives i s’interpreten millor en context». **Comparar** alinea les fórmules de dues receptes òxid per òxid.
 
 ### La relació sílice-alúmina
 
@@ -106,7 +106,7 @@ Label: Relació sílice-alúmina
 |       5–7 | Típica de molts esmalts de gres estables     |
 |       3–5 | Pot quedar mat o poc cuit                    |
 
-Glazy no indica per a quin con són aquestes xifres. Llegiu-les com una guia aproximada per a esmalts de gres, cap al con 6–10. Digitalfire diu que una relació per sobre d’uns 8 probablement serà brillant, però un esmalt amb bor pot ser brillant a 8 o menys, i un de baixa temperatura fins i tot a 6. Una relació de 5–7 no prediu per si sola ni brillantor ni mat: els fundents, el bor i el con desplacen tots plegats la frontera. Glazy dona un equilibri típic de fundents per a esmalts estables de 0,2 R₂O amb 0,8 RO, fins a 0,3 R₂O amb 0,7 RO. Més àlcali fa el fos més fluid i n’augmenta l’expansió tèrmica, i per tant el risc de clivellament.
+Glazy no indica per a quin con són aquestes xifres. Llegiu-les com una guia aproximada per a esmalts de gres, cap al con 6–10. Digitalfire diu que una relació per sobre d’uns 8 probablement serà brillant, però un esmalt amb bor pot ser brillant a 8 o menys, i un de baixa temperatura fins i tot a 6. Una relació de 5–7 no prediu per si sola ni brillantor ni mat: els fondents, el bor i el con desplacen tots plegats la frontera. Glazy dona un equilibri típic de fondents per a esmalts estables de 0,2 R₂O amb 0,8 RO, fins a 0,3 R₂O amb 0,7 RO. Més àlcali fa el fos més fluid i n’augmenta l’expansió tèrmica, i per tant el risc de clivellament.
 
 ### Pèrdua per calcinació
 
@@ -133,19 +133,19 @@ Un **diagrama de Stull** ({{en: Stull chart}}) és un mapa d’esmalts. Té dos 
 
 ::stull-chart
 
-R. T. Stull va elaborar el diagrama a partir de proves publicades el 1912. Les va coure al voltant del con 11, i cada prova tenia els mateixos fundents: 0,3 de potassa (K₂O) i 0,7 d’òxid de calci (CaO). Només canviaven la sílice i l’alúmina. Així doncs, el diagrama és cert per a aquells esmalts a aquella temperatura.
+R. T. Stull va elaborar el diagrama a partir de proves publicades el 1912. Les va coure al voltant del con 11, i cada prova tenia els mateixos fondents: 0,3 de potassa (K₂O) i 0,7 d’òxid de calci (CaO). Només canviaven la sílice i l’alúmina. Així doncs, el diagrama és cert per a aquells esmalts a aquella temperatura.
 
-El vostre esmalt probablement és diferent. El bor, altres fundents i cons més baixos desplacen totes les regions. El 2025 un article de _Ceramics Monthly_ va assajar un esmalt de con 6 fondut amb borats i amb molt de ferro. El diagrama el situava com a clivellat, mat i poc cuit. De fet estava totalment fos, setinat i sense clivellament. Els autors diuen que els esmalts amb borats no es representen bé al diagrama. Feu servir les regions com a orientació, no com una predicció.
+El vostre esmalt probablement és diferent. El bor, altres fondents i cons més baixos desplacen totes les regions. El 2025 un article de _Ceramics Monthly_ va assajar un esmalt de con 6 fos amb borats i amb molt de ferro. El diagrama el situava com a clivellat, mat i poc cuit. De fet estava totalment fos, setinat i sense clivellament. Els autors diuen que els esmalts amb borats no es representen bé al diagrama. Feu servir les regions com a orientació, no com una predicció.
 
 La regió **clivellada** és on les proves pròpies de Stull es van clivellar, sobre el seu fang. No us diu com s’adapta el vostre esmalt a la vostra pasta ceràmica. El clivellament depèn de l’expansió tèrmica tant de l’esmalt com del fang. La xifra d’expansió de Glazecalc us ajuda a comparar esmalts, i una prova real decideix: la prova d’aigua gelada a [Acoblament i defectes de l’esmalt](/guides/glazing-basics#fit-and-defects).
 
-Les **fórmules límit** ({{en: limit formulas}}) són una altra eina per a la mateixa qüestió: intervals de sílice, alúmina i fundents per a esmalts estables a un con. [Seguretat alimentària](/guides/glazing-basics#food-safety) les explica, i per què no demostren res per si soles.
+Les **fórmules límit** ({{en: limit formulas}}) són una altra eina per a la mateixa qüestió: intervals de sílice, alúmina i fondents per a esmalts estables a un con. [Seguretat alimentària](/guides/glazing-basics#food-safety) les explica, i per què no demostren res per si soles.
 
 ## Frites i matèries primeres {#materials}
 
 ### Frites
 
-Una **frita** ({{en: frit}}) és vidre fabricat industrialment: minerals fosos, refredats bruscament en aigua i mòlts. La fritatge torna insolubles materials solubles com el bòrax, tanca òxids tòxics com el plom i el bari dins d’un vidre estable, proporciona un material més regular que els minerals crus i expulsa gasos, de manera que els esmalts fritats tenen «molts menys defectes» (Digitalfire). Les frites també fonen abans: una frita sòdica és activa al con 06, mentre que el feldespat «tot just comença a estovar-se al con 6». Costen més, necessiten argila per mantenir-se en suspensió (l’exemple de Digitalfire és 85 % frita amb 15 % argila) i són «teòricament insolubles, però a la pràctica no ho són».
+Una **frita** ({{en: frit}}) és vidre fabricat industrialment: minerals fosos, refredats bruscament en aigua i mòlts. El fritatge torna insolubles materials solubles com el bòrax, tanca òxids tòxics com el plom i el bari dins d’un vidre estable, proporciona un material més regular que els minerals crus i expulsa gasos, de manera que els esmalts fritats tenen «molts menys defectes» (Digitalfire). Les frites també fonen abans: una frita sòdica és activa al con 06, mentre que el feldespat «tot just comença a estovar-se al con 6». Costen més, necessiten argila per mantenir-se en suspensió (l’exemple de Digitalfire és 85 % frita amb 15 % argila) i són «teòricament insolubles, però a la pràctica no ho són».
 
 Les frites nord-americanes es designen per fabricant i número: Ferro Frit 3134 (Ferro ara és Vibrantz) és una de les més utilitzades a Amèrica del Nord. Les receptes del Regne Unit anomenen més sovint frites genèriques, com la frita estàndard de bòrax.
 
@@ -158,14 +158,14 @@ Label: Materials d’esmalt habituals
 | --------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Sílice (sílex, quars)                         | SiO₂                   | Feu servir malla 325, una molta molt fina, en els esmalts                                                                                                     |
 | Caolí (Regne Unit: _china clay_)              | Al₂O₃, SiO₂            | La font principal d’alúmina; també ajuda a evitar que l’esmalt decanti                                                                                        |
-| Argila de bola (_ball clay_)                  | Al₂O₃, SiO₂            | Més plàstica que el caolí, amb més ferro i matèria orgànica                                                                                                   |
-| Feldespat potàssic, sòdic, sienita nefelínica | K₂O, Na₂O, Al₂O₃, SiO₂ | Fundents amb la seva pròpia alúmina i sílice. La sienita nefelínica és un fundent fort de baixa i mitjana temperatura. Un «feldespat» antic pot ser qualsevol |
-| Carbonat de calci (blanc d’Espanya, creta)    | CaO                    | El fundent càlcic principal; desprèn diòxid de carboni                                                                                                        |
+| Argila _ball clay_                            | Al₂O₃, SiO₂            | Més plàstica que el caolí, amb més ferro i matèria orgànica                                                                                                   |
+| Feldespat potàssic, sòdic, sienita nefelínica | K₂O, Na₂O, Al₂O₃, SiO₂ | Fondents amb la seva pròpia alúmina i sílice. La sienita nefelínica és un fondent fort de baixa i mitjana temperatura. Un «feldespat» antic pot ser qualsevol |
+| Carbonat de calci (blanc d’Espanya, creta)    | CaO                    | El fondent càlcic principal; desprèn diòxid de carboni                                                                                                        |
 | Wol·lastonita                                 | CaO, SiO₂              | Calci sense diòxid de carboni                                                                                                                                 |
 | Dolomita, talc                                | MgO, amb CaO o SiO₂    | Superfícies setinades mates; menor expansió                                                                                                                   |
 | Òxid de zinc                                  | ZnO                    | Brillantor i cristalls; massa quantitat pot causar clapes                                                                                                     |
 | Frites de bor, Gerstley Borate, colemanita    | B₂O₃                   | Essencials del con 06 al con 6; les frites són «més regulars i menys solubles que els borats crus»                                                            |
-| Carbonat de liti                              | Li₂O                   | Fundent de baixa expansió; car, així que s’usa en poca quantitat                                                                                              |
+| Carbonat de liti                              | Li₂O                   | Fondent de baixa expansió; car, així que s’usa en poca quantitat                                                                                              |
 | Carbonat d’estronci                           | SrO                    | El substitut menys tòxic del bari                                                                                                                             |
 | Carbonat de bari                              | BaO                    | Tòxic en forma crua; els esmalts alts en bari poden lixiviar                                                                                                  |
 | Bentonita                                     | Suspensió              | Una argila molt fina, normalment 1–2 %, per evitar que decanti. Més del 3 % pot esquerdar l’esmalt en assecar-se                                              |
@@ -195,7 +195,7 @@ Label: Colorants habituals
 | Colorant            | Quantitat inicial habitual         | Colors i notes                                                                                                                  |
 | ------------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | Cobalt              | 0,1–2 % (les fonts discrepen)      | Blau, i molt intens; tendeix cap al porpra quan la base té magnesi                                                              |
-| Ferro               | 0,5–10 %                           | Marrons, torrats i vermells en oxidació; en reducció, ½–2 % dona celadó i 5–10 % tenmoku. És fundent, així que molt fa escórrer |
+| Ferro               | 0,5–10 %                           | Marrons, torrats i vermells en oxidació; en reducció, ½–2 % dona celadó i 5–10 % tenmoku. És fondent, així que molt fa escórrer |
 | Coure               | 1–3 %                              | Verd o turquesa en oxidació, vermell en reducció. Pot fer que un esmalt lixiviï                                                 |
 | Crom                | Menys del 0,5 % al 2 % (discrepen) | Verd; marró si la base té zinc, rosa amb estany                                                                                 |
 | Manganès            | 2–10 %                             | Marrons i porpres                                                                                                               |
@@ -226,7 +226,7 @@ Tant el fang com l’esmalt es dilaten quan s’escalfen i es contreuen quan es 
 
 El **clivellament** ({{en: crazing}}) és una xarxa d’esquerdes fines. L’expansió de l’esmalt és més alta que la de la pasta, de manera que en refredar-se es contreu més, queda estirat i s’esquerda, normalment per excés de sodi i potassi (Na₂O, K₂O). També pot aparèixer més tard, en l’ús, després de refredaments sobtats repetits com el contacte amb líquids freds. Quan és cercat, com en el raku, s’anomena **craquelat** ({{en: crackle}}). Digitalfire afirma que «el 95 % de les vegades la solució és ajustar l’expansió tèrmica de l’esmalt»; refredar lentament només endarrereix el clivellament. La seva prova: escalfeu la peça fins a uns {{300 °F; 149 °C}}, submergiu-la en aigua amb gel i passeu-hi un retolador per revelar les esquerdes.
 
-Les fonts discrepen sobre la primera correcció. Glazy suggereix afegir sílice o alúmina; Digitalfire respon que la sílice extra «només dilueix el KNaO» (el sodi i el potassi); Linda Bloomfield afegeix bor o redueix feldespat, un material cada vegada. El nostre consell: a la [calculadora de receptes](/recipe), substituïu part del sodi i del potassi per fundents de menor expansió (bor, liti, magnesi, calci), comproveu el canvi amb **Comparar** i confirmeu-ho amb la prova de l’aigua gelada.
+Les fonts discrepen sobre la primera correcció. Glazy suggereix afegir sílice o alúmina; Digitalfire respon que la sílice extra «només dilueix el KNaO» (el sodi i el potassi); Linda Bloomfield afegeix bor o redueix feldespat, un material cada vegada. El nostre consell: a la [calculadora de receptes](/recipe), substituïu part del sodi i del potassi per fondents de menor expansió (bor, liti, magnesi, calci), comproveu el canvi amb **Comparar** i confirmeu-ho amb la prova de l’aigua gelada.
 
 L’**escrostonament** ({{en: shivering}}) és el cas contrari: l’expansió de l’esmalt és molt inferior a la de la pasta, de manera que queda sobrecomprimit i salta en làmines per vores i arestes. Digitalfire adverteix que les làmines poden ser tallants com navalles i es podrien empassar, i Glazy qualifica l’escrostonament d’«encara més perillós que el clivellament en vaixella funcional». La solució és un esmalt de més expansió o una pasta de menor expansió.
 
@@ -235,7 +235,7 @@ L’**escrostonament** ({{en: shivering}}) és el cas contrari: l’expansió de
 
 ### Brillant i mat
 
-Una superfície **brillant** ({{en: gloss}}) és reflectant i llisa, una de **setinada** té una lluïssor suau i una de **mat** és apagada. La brillantor necessita un vidre completament fos. El mat pot venir de molta alúmina (una relació sílice-alúmina baixa), de fundents com calci, magnesi, bari o estronci que formen petits cristalls en refredar-se l’esmalt, o d’una cocció curta.
+Una superfície **brillant** ({{en: gloss}}) és reflectant i llisa, una de **setinada** té una lluïssor suau i una de **mat** és apagada. La brillantor necessita un vidre completament fos. El mat pot venir de molta alúmina (una relació sílice-alúmina baixa), de fondents com calci, magnesi, bari o estronci que formen petits cristalls en refredar-se l’esmalt, o d’una cocció curta.
 
 ### Defectes habituals
 
@@ -248,7 +248,7 @@ Label: Defectes habituals d’esmalt
 | ------------------------ | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | Arrugat / clapes         | L’esmalt es recull en gotes i deixa fang nu       | Bescuit polsós o gras; capa gruixuda i rica en argila que s’esquerda en assecar-se; zinc, zircó o estany                                                  | Netegeu el bescuit; capa més prima; calcineu part de l’argila; afegiu un aglutinant com CMC |
 | Porus (_pinholes_)       | Foradets o picadures                              | Gas de la pasta o de l’esmalt que no s’ha tancat; esmalt poc cuit o massa rígid                                                                           | Manteniu a temperatura màxima prop de mitja hora; capa més prima; menys zinc o rútil        |
-| Butllofes                | Cràters de vores tallants                         | Normalment excés de cocció; capes molt gruixudes; fundents volàtils per sobre d’uns {{2192 °F; 1200 °C}}                                                  | Coeu més baix; capa més prima. Les vores tallants fan insegura la vaixella funcional        |
+| Butllofes                | Cràters de vores tallants                         | Normalment excés de cocció; capes molt gruixudes; fondents volàtils per sobre d’uns {{2192 °F; 1200 °C}}                                                  | Coeu més baix; capa més prima. Les vores tallants fan insegura la vaixella funcional        |
 | Escorriment              | L’esmalt flueix fins a la placa del forn          | Massa poca alúmina; massa gruixut, com allà on se solapen vessaments; molt de ferro                                                                       | Capa més prima; afegiu alúmina; manteniu l’esmalt ben amunt del peu                         |
 | Esquerdes de refredament | Esquerdes a la peça per refredament o escalfament | Refredament ràpid a través de la inversió del quars, {{1063 °F; 573 °C}}, o de la cristobalita, uns {{428 °F; 220 °C}}; parets irregulars; mal acoblament | Coeu lentament en totes dues zones, pujant i baixant; parets uniformes                      |
 
@@ -305,7 +305,7 @@ Una capa massa gruixuda pot fer clapes, butllofes o escórrer. Les regles orient
 
 Els gasos de dins del forn, la seva **atmosfera**, canvien l’aspecte final dels esmalts. **Oxidació** ({{en: oxidation}}) vol dir oxigen abundant. «Els forns elèctrics són sinònim de cocció en oxidació», diu Digitalfire, i els esmalts en oxidació solen ser més vius que els de reducció, especialment a temperatures més baixes. En oxidació, el coure dona verds i turqueses, i el ferro marrons, torrats i vermells. Un forn elèctric mal ventilat ple de peces que desprenen gasos pot treballar més neutre del que es pretenia; un extractor connectat directament al forn ajuda.
 
-La **reducció** ({{en: reduction}}) restringeix deliberadament l’oxigen, normalment en un forn de gas, llenya o especialitzat. El coure es torna vermell, i el ferro esdevé un fundent més fort i dona **celadó** (verd blavós a verd grisenc, a partir d’aproximadament ½–2 % de ferro) i **tenmoku** (_temmoku_: marró negrós, uns 5–10 % de ferro). Glazy afirma que els celadons i els vermells de coure «depenen de la reducció». El fang també canvia: en una comparació de Digitalfire, una pasta de gres va coure grisa en reducció i groguenca en oxidació. El carbur de silici en un esmalt pot crear petites zones de reducció fins i tot en un forn elèctric. Per a reducció del con 010 al con 3, Orton recomana els seus cons sense ferro.
+La **reducció** ({{en: reduction}}) restringeix deliberadament l’oxigen, normalment en un forn de gas, llenya o especialitzat. El coure es torna vermell, i el ferro esdevé un fondent més fort i dona **celadó** (verd blavós a verd grisenc, a partir d’aproximadament ½–2 % de ferro) i **tenmoku** (_temmoku_: marró negrós, uns 5–10 % de ferro). Glazy afirma que els celadons i els vermells de coure «depenen de la reducció». El fang també canvia: en una comparació de Digitalfire, una pasta de gres va coure grisa en reducció i groguenca en oxidació. El carbur de silici en un esmalt pot crear petites zones de reducció fins i tot en un forn elèctric. Per a reducció del con 010 al con 3, Orton recomana els seus cons sense ferro.
 
 > [!NOTE]
 > Espereu que una recepta escrita per a un forn de gas en reducció surti diferent en un forn elèctric: un celadó o un vermell de coure que depèn de la reducció no tindrà el mateix aspecte en oxidació. Comproveu per a quina atmosfera es va fer una recepta i anoteu la vostra, juntament amb el con, a les notes de la recepta dins Glazecalc.
@@ -320,7 +320,7 @@ Additiu
 Alúmina (Al₂O₃)
 : L’estabilitzant principal: frena l’escorriment i aporta duresa. Prové d’argiles i feldespats.
 
-Argila de bola (_ball clay_)
+Argila _ball clay_
 : Argila plàstica amb més ferro i matèria orgànica que el caolí.
 
 Recepta de lot (_batch recipe_)
@@ -333,7 +333,7 @@ Bescuit (_bisque_ / Regne Unit: _biscuit_)
 : La primera cocció, més baixa, habitualment con 08–04 (molt sovint 06–04), que deixa la peça resistent però porosa.
 
 Bor (B₂O₃)
-: Formalment un vitrificant, però usat com a fundent; essencial del con 06 al con 6.
+: Formalment un vitrificant, però usat com a fondent; essencial del con 06 al con 6.
 
 Goma CMC
 : Goma de cel·lulosa que ajuda a aplicar l’esmalt amb pinzell i a fixar-lo; desapareix en cremar-se.
@@ -360,12 +360,12 @@ Terrissa (_earthenware_)
 : Pasta de baixa temperatura (cap al con 06–02), porosa als cons baixos i més densa quan es cou més fort.
 
 Feldespat
-: Mineral que aporta fundent alcalí amb alúmina i sílice: potàssic, sòdic o sienita nefelínica.
+: Mineral que aporta fondent alcalí amb alúmina i sílice: potàssic, sòdic o sienita nefelínica.
 
 Floculant i defloculant
 : Additius que gelifiquen una suspensió (sals d’Epsom, vinagre) o l’aclareixen (silicat sòdic, Darvan).
 
-Fundent (_flux_)
+Fondent (_flux_)
 : Òxid que abaixa la temperatura de fusió de la sílice.
 
 Apte per a ús alimentari (_food safe_)
@@ -435,7 +435,7 @@ Porcellana
 : Pasta blanca, rica en caolí, d’alta temperatura i sovint translúcida.
 
 R₂O i RO
-: Els fundents alcalins (Na₂O, K₂O, Li₂O) i els fundents alcalinoterris (CaO, MgO, BaO, SrO, amb ZnO).
+: Els fondents alcalins (Na₂O, K₂O, Li₂O) i els fondents alcalinoterris (CaO, MgO, BaO, SrO, amb ZnO).
 
 Escrostonament (_shivering_)
 : L’esmalt que salta en làmines per les vores perquè està sobrecomprimit; un perill en vaixella funcional.
@@ -465,7 +465,7 @@ Sota coberta (_underglaze_)
 : Decoració de barbotina acolorida o òxid, habitualment sota un esmalt transparent.
 
 Fórmula molecular unitària (UMF, fórmula de Seger)
-: Els òxids d’un esmalt expressats en recomptes de molècules, escalats perquè els fundents sumin 1.
+: Els òxids d’un esmalt expressats en recomptes de molècules, escalats perquè els fondents sumin 1.
 
 Vitrificació
 : Procés pel qual una pasta es torna vítria i no porosa durant la cocció.
@@ -474,7 +474,7 @@ Cera reservant (_wax resist_)
 : Cera pintada allà on no ha d’anar esmalt, habitualment al peu.
 
 Carbonat de calci (_whiting_)
-: Carbonat de calci, el principal fundent càlcic; perd prop del 44 % del seu pes en la cocció, com a diòxid de carboni.
+: Carbonat de calci, el principal fondent càlcic; perd prop del 44 % del seu pes en la cocció, com a diòxid de carboni.
 
 ## Fonts {#sources}
 

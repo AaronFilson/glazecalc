@@ -84,7 +84,7 @@
     "bandMidTitle": "Средње температуре (купе {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Каменина и порцелан за електричне пећи. Границе по Хеселберту и Роју за купу {cone}: {limits}. Упарите <epk>EPK каолин</epk> са водичем <making>како направити глазуру</making>.",
     "bandHighTitle": "Високе температуре (купе {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Каменина и порцелан за редукцијско печење. Границе по Хеселберту и Роју за купу {cone}: {limits}. Истражите глазуре <oribe>Орибе</oribe>, <shino>Шино</shino> и сировину <silica>кварц</silica>.",
+    "bandHighSummary": "Каменина и порцелан за редукционо печење. Границе по Хеселберту и Роју за купу {cone}: {limits}. Истражите глазуре <oribe>Орибе</oribe>, <shino>Шино</shino> и сировину <silica>кварц</silica>.",
     "bandAction": "Отвори рецепт за купу {cone}",
     "bandRecipeTitle": "Глазура за купу {cone}",
     "exploreMore": "Истражите <materials>све стандардне сировине</materials>, <famous>познате глазуре</famous> и <basics>глазирање од самих основа</basics>.",

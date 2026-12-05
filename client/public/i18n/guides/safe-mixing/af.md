@@ -22,7 +22,7 @@ Label: Silika-blootstellingsgrense
 | ------------------- | --------------------: | ------------------------------------------------------------------------------------------------ |
 | Verenigde State     | 0,05 mg/m³ (50 µg/m³) | OSHA se grens. Werkgewers moet by 25 µg/m³, die "aksievlak", begin om stappe te doen.            |
 | Verenigde Koninkryk |             0,1 mg/m³ | Blootstelling moet ook "so laag as wat redelikerwys prakties is" gehou word.                     |
-| Europese Unie       |             0,1 mg/m³ | Bindende grens (Richtlyn 2017/2398). Sommige lidstate stel laer grense.                          |
+| Europese Unie       |             0,1 mg/m³ | Bindende grens (Riglyn 2017/2398). Sommige lidstate stel laer grense.                            |
 | Australië           |            0,05 mg/m³ | Sedert Julie 2020. In Junie 2026 het die meeste ministers nie 'n verlaging na 0,025 gesteun nie. |
 | Nieu-Seeland        |           0,025 mg/m³ | Sedert 2023. WorkSafe se standaarde is riglyne, nie wetlike grense nie.                          |
 
@@ -43,7 +43,7 @@ Die meeste beskerming kom van gewoontes, nie toerusting nie. HSE se raad vir pot
 
 ### Vermy die poeier waar jy kan
 
-- **Koop klaargemengde glasuur**{{en: glaze}} wanneer dit by jou werk pas. HSE se eerste voorstel is "Koop glasuur in wat gereed is vir gebruik, waar moontlik", of in 'n korrel- of flodderform.
+- **Koop klaargemengde glasuur**{{en: glaze}} wanneer dit by jou werk pas. HSE se eerste voorstel is "Koop glasuur in wat gereed is vir gebruik, waar moontlik", of in 'n korrel- of floddervorm.
 - **Kies veiliger resepte.** HSE stel "glasure wat minder kristallyne silika bevat" voor. Digitalfire stel 'n **frit** voor (fabrieksgemaakte glas wat tot poeier gemaal is, wat baie minder oplos as rou grondstowwe) in plaas van rou bariumkarbonaat, en 'n **stain** ('n vervaardigde keramiekkleur) in plaas van groot hoeveelhede mangaan, kobalt of nikkel vir swart.
 
 ### Wanneer jy wel poeier gebruik
@@ -228,7 +228,7 @@ Boraks, boorsuur, natriumkarbonaat en kaliumkarbonaat los in water op, so ons be
 
 ## Om 'n veiligheidsdatablad te lees {#safety-data-sheets}
 
-'n **Veiligheidsdatablad** (SDS; ouers sê MSDS) is die verskaffer se dokument oor 'n produk se inhoud, gevare en hantering. Elke grondstof en kommersiële glasuur{{en: glaze}} behoort een te hê; kyk op die produkbladsy of vra die verskaffer. Dit het 16 afdelings, en twee maak die meeste saak:
+'n **Veiligheidsdatablad** (SDS; ouer weergawes sê MSDS) is die verskaffer se dokument oor 'n produk se inhoud, gevare en hantering. Elke grondstof en kommersiële glasuur{{en: glaze}} behoort een te hê; kyk op die produkbladsy of vra die verskaffer. Dit het 16 afdelings, en twee maak die meeste saak:
 
 - **Afdeling 2, Identifikasie van gevare:** die klassifikasie, 'n **seinwoord** soos "Gevaar", **piktogramme** (klein waarskuwingsimbole) en gevaarverklarings.
 - **Afdeling 8, Blootstellingsbeheer en persoonlike beskerming:** blootstellingsgrense, die **ingenieursbeheermaatreëls** wat nodig is (ventilasie en afsuiging) en die beskermende toerusting om te dra.
@@ -247,7 +247,7 @@ Hierdie is die primêre bronne wat die meeste die moeite werd is om te lees. Die
 
 - **Verenigde State:** OSHA se [silikastandaard](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053) (29 CFR 1910.1053) en sy [raad vir mense wat kies om 'n respirator te dra](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppD); NIOSH se [silikose-waarskuwing](https://www.cdc.gov/niosh/docs/92-107).
 - **Verenigde Koninkryk:** HSE se COSHH essentials-blaaie vir keramiek (COSHH is die Control of Substances Hazardous to Health-regulasies), veral [CR1 oor die voorbereiding van glasure en kleure](https://www.hse.gov.uk/PUBNS/guidance/cr1.pdf) en [CR5 oor die spuit daarvan](https://www.hse.gov.uk/PUBNS/guidance/cr5.pdf), en HSE se [basiese beginsels van pastoetse](https://www.hse.gov.uk/respiratory-protective-equipment/fit-testing-basics.htm).
-- **Europese Unie:** Richtlyn (EU) 2017/2398 stel die bindende silikagrens; elke lidstaat se eie grens, en sy nasionale liggaam vir veiligheid by die werk, is onder Blootstellingsgrense, hierbo. ECHA, die Europese Agentskap vir Chemiese Stowwe, publiseer klassifikasies soos dié vir borate.
+- **Europese Unie:** Riglyn (EU) 2017/2398 stel die bindende silikagrens; elke lidstaat se eie grens, en sy nasionale liggaam vir veiligheid by die werk, is onder Blootstellingsgrense, hierbo. ECHA, die Europese Agentskap vir Chemiese Stowwe, publiseer klassifikasies soos dié vir borate.
 - **Australië:** Safe Work Australia se [bladsye oor kristallyne silika en silikose](https://www.safeworkaustralia.gov.au/safety-topic/hazards/crystalline-silica-and-silicosis/research-lower-workplace-exposure-standard-respirable-crystalline-silica-0).
 - **Nieu-Seeland:** WorkSafe New Zealand stel die werkplekblootstellingstandaarde; MBIE se [geskiedenis van die silikastandaard](https://mbie.govt.nz/building-and-energy/building/building-and-construction-consultations/work-with-engineered-stone-and-materials-containing-crystalline-silica/annex-iii) gee die datums.
 - **Oonde:** Skutt se [gids vir 'n oondkamer](https://cdn.shopify.com/s/files/1/0889/3726/7497/files/Designing-A-Kiln-Room-1.pdf), die [Orton- en CCSA-blad oor oonddampe](https://assets.noviams.com/novi-file-uploads/ccsa/Product_Safety/Fumes.pdf), en bowenal jou eie oond se handleiding.

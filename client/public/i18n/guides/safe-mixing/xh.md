@@ -5,11 +5,11 @@ lead: Indlela yokugcina uthuli lwe-glaze kude neephaphu zakho nomsi we-kiln kude
 
 ## Ingozi enkulu: uthuli {#the-main-hazard}
 
-Ingozi enkulu yexesha elide kumsebenzi we-glaze luthuli, ngakumbi i-**respirable crystalline silica**: amasuntswana equartz okanye e-cristobalite (iifom zekristale ze-silica) amancinci ngokwaneleyo ukuba angene ngaphakathi kweephaphu. I-crystalline silica inokwenza malunga ne-10 ukuya kwi-60% yobunzima obomileyo be-glaze, kwaye uninzi lodongo (ngaphandle kwe-kaolin) kunye neefeldspar ezininzi nazo zinequartz ecolekileyo. I-Health and Safety Executive (HSE) yase-UK ithi olu luthuli "lucolekile kakhulu kwaye aluboni phantsi kokukhanya okuqhelekileyo", ngoko indawo ebonakala icocekile ayisiyo ubungqina bokuba umoya ucocekile.
+Ingozi enkulu yexesha elide kumsebenzi we-glaze luthuli, ngakumbi i-**respirable crystalline silica**: amasuntswana equartz okanye e-cristobalite (iifom zekristale ze-silica) amancinci ngokwaneleyo ukuba angene ngaphakathi kweephaphu. I-crystalline silica inokwenza malunga ne-10 ukuya kwi-60% yobunzima obomileyo be-glaze, kwaye uninzi lodongo (ngaphandle kwe-kaolin) kunye neefeldspar ezininzi nazo zinequartz ecolekileyo. I-Health and Safety Executive (HSE) yase-UK ithi olu thuli "lucolekile kakhulu kwaye alubonakali phantsi kokukhanya okuqhelekileyo", ngoko indawo ebonakala icocekile ayisiyo ubungqina bokuba umoya ucocekile.
 
-Xa uliphefumla ixesha elide, lunokubangela i-**silicosis**, isifo samaphaphu ekuthiwa yi-HSE sisifo "esinzulu nesingasenyangekiyo" nesinokubangela "ukukhubazeka okungapheliyo nokufa kwangethuba". Lunokubangela nesifo se-**COPD** (chronic obstructive pulmonary disease: ukuqhuba kwe-bronchitis kunye ne-emphysema ixesha elide), esiyandiswa ngumsi wokubhema. I-IARC, ilungu le-World Health Organization elijongene nomdlavuza, ibeka i-crystalline silica ephefumlelwayo kwi-Group 1, "ibangela umdlavuza kubantu".
+Xa uliphefumla ixesha elide, lunokubangela i-**silicosis**, isifo samaphaphu ekuthiwa yi-HSE sisifo "esinzulu nesingasenyangekiyo" nesinokubangela "ukukhubazeka okungapheliyo nokufa kwangethuba". Lunokubangela nesifo se-**COPD** (chronic obstructive pulmonary disease: ukuqhuba kwe-bronchitis kunye ne-emphysema ixesha elide), esiyandiswa ngumsi wokubhema. I-IARC, ilungu le-World Health Organization elijongene nomhlaza, ibeka i-crystalline silica ephefumlelwayo kwi-Group 1, "ibangela umhlaza kubantu".
 
-I-silica ayiguquki ibe ngumsi kwi-kiln, kwaye i-glaze emanzini ayisiyo ingozi yokuphefumla, ngaphandle kokuba ifafazwe: umphunga ofafazwayo uthwala i-silica kwaye uyomisa ube luthuli (bona Spraying, ngezantsi). Amaxesha okufanele uqaphele ngawo yeyokuba izinto zomile: xa uvula iisaka, xa ulinganisa, xa uxuba impuphu emanzini, kunye xa uhlamba iitrepho, i-overspray kunye nento eyoliweyo xa seziye zomile zaba luthuli kwakhona.
+I-silica ayiguquki ibe ngumsi kwi-kiln, kwaye i-glaze emanzini ayisiyo ingozi yokuphefumla, ngaphandle kokuba ifafazwe: umphunga ofafazwayo uthwala i-silica kwaye uyomisa ube luthuli (bona Spraying, ngezantsi). Amaxesha okufanele uqaphele ngawo ngaxa izinto zomile: xa uvula iisaka, xa ulinganisa, xa uxuba impuphu emanzini, naxa ucoca amathontsi, i-overspray kunye ne-slop xa seziyomile zaba luthuli kwakhona.
 
 ### Exposure limits
 
@@ -22,7 +22,7 @@ Label: Imida yokuvezwa kwe-silica
 | ---------------- | --------------------: | ------------------------------------------------------------------------------------------------------------------ |
 | i-United States  | 0.05 mg/m³ (50 µg/m³) | Umda we-OSHA. Abaqeshi kufuneka baqale ukuthatha inyathelo xa kufikelelwa kwi-25 µg/m³, i-"action level".          |
 | i-United Kingdom |             0.1 mg/m³ | Ukuvezwa kufuneka kugcinwe "kuphantsi njengoko kunokwenzeka ngokufanelekileyo" (as low as reasonably practicable). |
-| i-European Union |             0.1 mg/m³ | Umda onyanzelisayo (Directive 2017/2398). Ezinye iizwe zoMbutho zibeka imida ephantsi.                             |
+| i-European Union |             0.1 mg/m³ | Umda onyanzelisayo (Directive 2017/2398). Amanye amazwe amalungu abeka imida ephantsi.                             |
 | i-Australia      |            0.05 mg/m³ | Ukususela ngoJulayi 2020. NgoJuni 2026, uninzi lwamaminista aluxhasanga ukuncitshiswa kwe-0.025.                   |
 | i-New Zealand    |           0.025 mg/m³ | Ukususela ngo-2023. Imigangatho ye-WorkSafe ingumhlahlandlela, hayi imida esemthethweni.                           |
 
@@ -33,13 +33,13 @@ Izizwe ezininzi zoMbutho waseYurophu zibeka imida ephantsi kunaleyo yoMbutho. Um
 ::silica-limit
 
 > [!NOTE]
-> Ezi zimida zendawo yokusebenza. Zibopha abaqeshi, ngoko akukho mntu ohlolayo umbumbi osebenza yedwa ekhaya, nangona ii-studio zasemphakathini kunye nezikolo ezinabasebenzi zihlala zigqunywe (jonga imithetho yasekhaya). Uthuli ekhaya lufana, kwaye ezi zimida zibonisa ubukhulu bengozi: i-25 ukuya kwi-100 millionths zegram nganye kwimitha ye-cubic yomoya, ilinganiswe phezu kosuku.
+> Ezi zimida zendawo yokusebenza. Zibopha abaqeshi, ngoko akukho mntu uhlola umbumbi osebenza yedwa ekhaya, nangona ii-studio zoluntu kunye nezikolo ezinabasebenzi zihlala ziqukiwe (jonga imithetho yakho yasekuhlaleni). Uthuli ekhaya lufana, kwaye ezi zimida zibonisa ubukhulu bengozi: i-25 ukuya kwi-100 millionths zegram nganye kwimitha ye-cubic yomoya, ilinganiswe phezu kosuku.
 
 Phantse akukho mntu ohlole uthuli kwii-studio zabantu abazonwabisayo, ngoko sicebisa ukuphatha yonke imisebenzi yempuphu eyomileyo njengemisebenzi enothuli.
 
 ## Izinto ezibaluleke ngakumbi ozenzayo rhoqo {#habits}
 
-Uninzi lokhuseleko luvela kwizinto ozenzayo rhoqo, hayi kwizixhobo. Icebiso le-Health and Safety Executive (HSE) yase-UK ngeendawo zokwenza ubumba liqala ngokuphepha impuphu kwaye lehle ngasezantsi ukusuka apho.
+Uninzi lokhuseleko luvela kwizinto ozenzayo rhoqo, hayi kwizixhobo. Icebiso le-Health and Safety Executive (HSE) yase-UK ngeendawo zokwenza iimbiza zodongo liqala ngokuphepha impuphu kwaye lehle ukusuka apho.
 
 ### Phepha impuphu apho unokwenza khona
 
@@ -53,7 +53,7 @@ Uninzi lokhuseleko luvela kwizinto ozenzayo rhoqo, hayi kwizixhobo. Icebiso le-H
 - **Sebenza kude nemimoya.** Linganisa kude neminyango, iifestile neendlela zokuhamba, kwaye ugcine abanye abantu ngaphandle kwegumbi.
 - **Yongeza impuphu emanzini.** Sicebisa ukuba ubeke amanzi kwibhakethi kuqala, uze ungeze impuphu ngobunono, endaweni yokuthela amanzi phezu kwesiqulu esiyomileyo. Yeyona ndlela iqhelekileyo, hayi umgaqo ovela kwimithombo.
 - **Xuba ngesixhobo sokuxuba,** hayi ngezandla, kwaye yambatha iiglavu.
-- **Gcina into imanzi.** Hlamba iziphunzi ezimanzi "ukuze zingomi", kwaye ugcine iintsalela ezimanzi kwiziqukathi ezingangeni moya.
+- **Gcina into imanzi.** Coca okuchithekileyo okumanzi "ukuze kungomi", kwaye ugcine iintsalela ezimanzi kwiziqukathi ezivaleke ngqi.
 - **Qaphela iisaka.** Iisaka zithwala uthuli phezulu. Iisaka ezingenanto zigoqe ngobunono, uze uzifake esikhwameni ngaphambi kokuba uzilahle.
 - **Gcina impuphu** igutyungelwe, ingaphezu komhlaba, kwaye kude nendawo abantu abahamba kuyo.
 
@@ -82,24 +82,24 @@ Label: Iindidi ze-respirator
 
 Udidi oluphezulu lusefa inxalenye enkulu yamasuntswana amancinci. Imithombo ayivumelani ukuba yeyiphi inxalenye ifilta ye-P3 yase-Australia isefa (ubuncinane ye-99%, okanye ubuncinane ye-99.95%), ngoko thenga udidi olufakelwe isatifikethi olusenziwa kwingingqi yakho. I-**half mask** esetyenziswa kwakhona (egquma impumlo nomlomo, kunye neefilter ezitshintshekayo) enee-filter ze-P100 (i-P3 ngaphandle kwe-US) yinto eqhelekileyo kwii-studio.
 
-### Ukwaneliseka nokuvala
+### Ukulingana kakuhle nokuvala
 
 Imaski evuzayo ivumela uthuli ukuba lungene ezingqengqeni zayo, nokuba udidi lwayo yeyiphi na. I-Health and Safety Executive (HSE) yase-UK ilumkisa ukuba iinwele ezimfutshane nezindevu "zenza kungabikho ndlela yokuvala kakuhle".
 
-- **Qhuba ukucheba ngoko nje ngaphambi komsebenzi.** Izikhokelo ziyahluka ngokuba "ucheba ngokucocekileyo" kufuneka kube kutsha kangakanani. Umenzi wase-UK, ecaphula i-HSE, uthi ucheba kwiiyure ezi-8 ngaphambi kokuqala umsebenzi. Umgangatho wovavanyo lokwanelisa we-Australia nase-New Zealand ufuna ukucheba ngaphambi kovavanyo lokwanelisa, "ngokukhethekileyo phakathi kweeyure ezi-12". Ukucheba ngoko nje ngaphambi komsebenzi kuhlangabezana nazo zombini.
+- **Qhuba ukucheba ngoko nje ngaphambi komsebenzi.** Izikhokelo ziyahluka ngokuba "ucheba ngokucocekileyo" kufuneka kube kutsha kangakanani. Umenzi wase-UK, ecaphula i-HSE, uthi ucheba kwiiyure ezi-8 ngaphambi kokuqala umsebenzi. Umgangatho we-fit test wase-Australia nase-New Zealand ufuna ukucheba ngaphambi kwe-fit test, "ngokukhethekileyo phakathi kweeyure ezi-12". Ukucheba ngoko nje ngaphambi komsebenzi kuhlangabezana nazo zombini.
 - **Ukuba ugcina indevu,** i-**powered respirator** (PAPR: i-hood okanye ihelmet enefeni ebonelela ngomoya ococekileyo owenziwe filter) ekhululekileyo ayifuni kuvalwa ngobuso.
 - **Khetha ubungakanani obulungileyo.** Ukungalingani kakuhle yinto ebangela ukuvuza. Indawo zokusebenza zisebenzisa i-**fit test**, uvavanyo lokuqinisekisa ukuba imaski ethile ivala ubuso obuthile. Ekhaya, sicebisa ukulandela imiyalelo yomenzi yokujonga ukuvalwa njalo xa uyambathayo.
 
 > [!NOTE]
-> Ngokokuqonda kwethu, ukwanelisa kubalulekile ngaphezu kodidi: i-N95, i-FFP2 okanye i-P2 elungele kakuhle ihlala isebenza ngcono kune-P100 engalungelanga kakuhle.
+> Ngokoluvo lwethu, ukulingana kakuhle kubaluleke ngaphezu kodidi: i-N95, i-FFP2 okanye i-P2 elingana kakuhle ihlala isebenza ngcono kune-P100 exegayo.
 
 ### Nini ukuyambatha
 
-I-HSE ithi i-respirator "ngokuqhelekileyo ayifuneki" apho ukulinganisa nokuxuba kwenzeka khona kwindawo enemoya ehamba kakuhle, kodwa "inokufuneka ekulondolozeni nasekuhlanzeni". Uninzi lwee-studio zasekhaya alunayo indawo evaliweyo, ngoko sicebisa ukuyambatha enye (i-N95, i-FFP2 okanye i-P2 ubuncinane; i-P100, i-FFP3 okanye i-P3 ilungile ngakumbi) xa wenza ezi zinto:
+I-HSE ithi i-respirator "ngokuqhelekileyo ayifuneki" apho ukulinganisa nokuxuba kwenzeka khona kwindawo evaliweyo enomoya okhutshwayo, kodwa "inokufuneka ekulondolozeni nasekuhlanzeni". Uninzi lwee-studio zasekhaya alunayo indawo evaliweyo, ngoko sicebisa ukuyambatha enye (i-N95, i-FFP2 okanye i-P2 ubuncinane; i-P100, i-FFP3 okanye i-P3 ilungile ngakumbi) xa wenza ezi zinto:
 
 - uvula iisaka okanye uthele impuphu;
 - ulinganise iimpuphu kwaye uzixube emanzini;
-- ukhuhle (scrape), ugcobe okanye ugaye i-glaze eyomileyo okanye i-bisque;
+- uphale (scrape), ukhuhle nge-sandpaper okanye ugaye i-glaze eyomileyo okanye i-bisque;
 - wenze nawuphi na umsebenzi wokucoca owomileyo, okanye ukhuphe i-vacuum;
 - fafaza i-glaze (kwi-booth: jonga ngezantsi).
 
@@ -117,13 +117,13 @@ Uthuli oluhlala phezu kwemigangatho, kwiibhenshi nakwiimpahla luphinda lubuyele 
 
 - **Sebenzisa i-mop kwaye usule ngamanzi.** I-University of Utah icebisa ukuba imigangatho nezindawo zokusebenza zicocwe ngamanzi ngemihla yonke, kwaye i-Health and Safety Executive (HSE) yase-UK icela iindawo zokusebenza ukuba zihlanjwe ekupheleni kwemini nganye. Ekhaya, sicebisa ukusula nokucoca nge-mop emva komsebenzi wokuxuba nganye.
 - **Ungalokothi utshayele womile, ungasebenzisi brashi eyomileyo okanye umoya ocinezelweyo.** I-OSHA iyazithintela ezi ndlela apho zongeza ekuvezweni, kwaye i-HSE ithi ungalokothi usule okanye uwuvuthele ngomoya uthuli esikhumbeni okanye kwiimpahla.
-- **Sebenzisa i-vacuum kuphela enoyilo oluyilelwe uthuli oluncinci olunobungozi:** i-**HEPA** e-US (ifilta ebamba ubuncinane i-99.97% wamasuntswana aneyunithi ye-0.3 µm ububanzi), okanye ubuncinane i-**dust Class M** e-UK nase-EU. Kwezinye iindawo, khangela isilinganiso esilinganayo. Ii-vacuum eziqhelekileyo zevenkile okanye zasekhaya azinakulinganiswa ngolo hlobo, ngoko asizisebenzisi, kuba uthuli oluncinci lunokudlula lukhuphe ngaphandle kwe-exhaust. Yambathe i-respirator xa ukhupha uthuli kuyo.
+- **Sebenzisa i-vacuum kuphela enoyilo oluyilelwe uthuli oluncinci olunobungozi:** i-**HEPA** e-US (ifilta ebamba ubuncinane i-99.97% wamasuntswana aneyunithi ye-0.3 µm ububanzi), okanye ubuncinane i-**dust Class M** e-UK nase-EU. Kwezinye iindawo, khangela isilinganiso esilinganayo. Ii-vacuum eziqhelekileyo zeworkshop okanye zasekhaya azihlelwanga ngolo hlobo, ngoko asiyi kuzisebenzisa, kuba uthuli oluncinci lunokudlula luphume ngaphandle kwe-exhaust. Yambathe i-respirator xa ukhupha uthuli kuyo.
 
 ### Iimpahla, ukutya nezandla
 
-- **Yambatha iimpahla zestudio kuphela** ezenziwe ngelaphu elirhangqiweyo kakuhle elingabambi uthuli, kwaye uzihlambe rhoqo (i-Utah icebisa kanye ngeveki), zodwa ngokwahlukileyo kwezinye iimpahla. I-HSE iphawula ukuba iimpahla ezinothuli ziqhubeka zikuvezela emva komsebenzi, ngoko sicebisa ukuba utshintshe phambi kokuba ungene kwenye indawo yendlu.
+- **Yambatha iimpahla ze-studio kuphela** ezenziwe ngelaphu elilukwe ngokuqinileyo elingabambi uthuli, kwaye uzihlambe rhoqo (i-Utah icebisa kanye ngeveki), ngokwahlukileyo kwezinye iimpahla. I-HSE iphawula ukuba iimpahla ezinothuli ziqhubeka zikuvezela emva komsebenzi, ngoko sicebisa ukuba utshintshe phambi kokuba ungene kwenye indawo yendlu.
 - **Akukho kutya, kusela okanye kubhema kwi-studio.** Njengoko i-Digitalfire ikubeka, "akufanele umntu adideke phakathi kwe-barium carbonate noshukela wetafile xa elungiselela ikofu". Faka ilebheli kuzo zonke iziqukathi.
-- **Hlamba izandla zakho** ngaphambi kokutya, kusela, kubhema okanye usebenzisa ithoyilethi, kwaye uhlambe phantsi kwezipikili zakho. Sebenzisa amanzi afudumeleyo nesepha ethambileyo endaweni yesicoci esihlikihlayo.
+- **Hlamba izandla zakho** ngaphambi kokutya, ukusela, ukubhema okanye ukusebenzisa ithoyilethi, kwaye ucoce phantsi kweenzipho zakho. Sebenzisa amanzi afudumeleyo nesepha ethambileyo endaweni yesicoci esihlikihlayo.
 
 Ukugcina uthuli nezinto kude nabantwana nezilwanyana zasekhaya, bona [Don't poison your family](/guides/home-safety).
 
@@ -149,15 +149,15 @@ I-HSE ilumkisa ukuba ukufafaza "kunokuvelisa umphunga oqulathe i-RCS" (respirabl
 - Ukusula i-bisque ngebrashi ngaphambi kokuglaza nakho kwenza uthuli; sicebisa isponji emanzini endaweni yoko.
 
 > [!WARNING]
-> Ukuba awunayo i-booth enomoya okhutshwayo, ungafafazi. Yenza ngebrashi okanye ufake emanzini endaweni yoko: i-HSE ichaza ukubrasha nokufaka emanzini njengeendlela zokwenza ukuba kube ne-silica encinci esemoyeni.
+> Ukuba awunayo i-booth enomoya okhutshwayo, ungafafazi. Yenza ngebrashi okanye untywile kwi-glaze (dip) endaweni yoko: i-HSE ichaza ukubrasha nokuntywila (dipping) njengeendlela zokwenza ukuba kube ne-silica encinci esemoyeni.
 
-## Ukukhupha i-kiln {#kiln}
+## Ukukhupha imisi ye-kiln {#kiln}
 
 ### Into ephuma kutshiso
 
-Yonke ukutshiswa kukhupha i-fumes, nokuba udongo lulula. Amanzi ne-**carbon dioxide** ayaphuma, kunye "nomsi omncinci we-carbon monoxide" ovela ekutshisweni kwezinto eziphilayo, kwaye uDave Finkelnburg, ebhala kwi-Ceramics Monthly, ubiza ukhetho lwe-carbon monoxide ngokuthi "yeyona ngozi ikhawulezayo". **Carbon monoxide** (CO) yigesi eyomfisa umzimba ioksijini, ibangele ukukhathala, intloko ebuhlungu nokuzungeza kwentloko. I-sulfur kudongo lwe-ball nolwe-stoneware inika ukutshiswa kwe-bisque iphunga lamaqanda abolileyo, kwaye i-sulfur fumes itshisa amehlo, impumlo nephaphu.
+Yonke ukutshiswa kukhupha i-fumes, nokuba udongo lulula. Amanzi ne-**carbon dioxide** ayaphuma, kunye "nomsi omncinci we-carbon monoxide" ovela ekutshisweni kwezinto ze-organic, kwaye uDave Finkelnburg, ebhala kwi-Ceramics Monthly, ubiza amathuba okubakho kwe-carbon monoxide ngokuthi "yeyona ngozi ikhawulezayo". **Carbon monoxide** (CO) yigesi evimba umzimba i-oksijini, ibangele ukukhathala, intloko ebuhlungu nokuzungeza kwentloko. I-sulfur kudongo lwe-ball nolwe-stoneware inika ukutshiswa kwe-bisque ivumba lamaqanda abolileyo, kwaye i-sulfur fumes itshisa amehlo, impumlo namaphaphu.
 
-Izinto zeglaze zongeza ezinye. Ezinye ii-metal oxides zenza ii-fumes, "ngakumbi i-copper, i-zinc, i-manganese", ezinokubangela **metal fume fever**, isifo esinokubanda nomkhuhlane. I-lead "ingozi ngakumbi", itsho i-University of Utah, kuba "iyaphuma ibe ngumphunga kwiqondo lobushushu elisezantsi ngokwentelekiso": xa ishiswa ukuya kumaqondo e-stoneware, "i-lead iya kuphuma ibe ngumphunga". Ii-fluorspar, ii-cryolite kunye ne-lepidolite zikhupha iikhompawundi ze-fluorine. Akukho mntu upapashe iimilinganiso ezivela kwii-kiln zokuzonwabisa, ngoko sicebisa ukukhupha umsi kwawo wonke ukutshiswa.
+Izinto zeglaze zongeza ezinye. Ezinye ii-metal oxides zenza ii-fumes, "ngakumbi i-copper, i-zinc, i-manganese", ezinokubangela **metal fume fever**, isifo esinokubanda nomkhuhlane. I-lead (Pb) "iyingozi ngakumbi", itsho i-University of Utah, kuba "iyaphuma ibe ngumphunga kwiqondo lobushushu elisezantsi ngokwentelekiso": xa itshiswa ukuya kumaqondo e-stoneware, "i-lead iya kuphuma ibe ngumphunga". Ii-fluorspar, ii-cryolite kunye ne-lepidolite zikhupha iikhompawundi ze-fluorine. Akukho mntu upapashe iimilinganiso ezivela kwii-kiln zokuzonwabisa, ngoko sicebisa ukukhupha umsi kwawo wonke ukutshiswa.
 
 ### Ii-downdraft vent
 
@@ -168,16 +168,16 @@ I-**downdraft vent** sisixhobo esincinci sefeni esifakwe kwi-kiln. Sikhupha umoy
 - **Yikhuphele ngaphandle ngomsele,** kude neefestile, neminyango kunye neendawo zokungena komoya. U-Finkelnburg ucebisa ifeni ye-squirrel-cage (centrifugal), hayi ifeni yepropela.
 - Ezinye iikhowudi zasekhaya ziyayifuna i-kiln vent, ngoko jonga eyakho.
 
-I-**hood vent** (isigqubuthelo phezu kwe-kiln) yeyona ndlela ekhoyo. Ikhupha ii-fumes eziphuma kunye nomoya omninzi wegumbi, kodwa ayikhuphi nto ngaphakathi kwe-kiln, kwaye nayo ifuna make-up air.
+I-**hood vent** (isigqubuthelo phezu kwe-kiln) yenye indlela ekhoyo. Ikhupha ii-fumes eziphuma kunye nomoya omninzi wegumbi, kodwa ayikhuphi nto ngaphakathi kwe-kiln, kwaye nayo ifuna make-up air.
 
 ### Indawo yokubeka i-kiln
 
 - Sicebisa igaraji, ishedi okanye igumbi elibekelwe i-kiln kunokuba kube yindawo yokuhlala, nendawo onokuyivala ukusuka kubantwana nezilwanyana zasekhaya, njengoko uSkutt ecebisa.
-- **Clearances.** Imithombo iyahluka: uSkutt ucacisa ubuncinane i-18 in (46 cm) ukusuka kuwuphi na umda okanye kwinto **combustible** (nantoni na enokutsha), ngelixa i-CIRMA, inshurensi yaseConnecticut, icebisa i-3 ft (0.9 m) ukusuka kuyo nayiphi na into enokutsha. Landela incwadi yomyalelo we-kiln yakho; ukuba awunawo, gcina i-18 in ukusuka kwiindonga kunye ne-3 ft ukusuka kuyo nayiphi na into enokutsha.
-- **Ifloor.** Sebenzisa ifloor engatshiyo njenge-concrete okanye i-tile yodongo, ungalokothi usebenzise umthi, ikhaphethi okanye i-vinyl. Gcina imithi ecutshiweyo, iphepha kunye neesolvents kude ne-kiln.
+- **Clearances.** Imithombo iyahluka: uSkutt ucacisa ubuncinane i-18 in (46 cm) ukusuka kuyo nayiphi na indonga okanye kwinto **combustible** (nantoni na enokutsha), ngelixa i-CIRMA, inshurensi yaseConnecticut, icebisa i-3 ft (0.9 m) ukusuka kuyo nayiphi na into enokutsha. Landela incwadi yomyalelo we-kiln yakho; ukuba awunawo, gcina i-18 in ukusuka kwiindonga kunye ne-3 ft ukusuka kuyo nayiphi na into enokutsha.
+- **Ifloor.** Sebenzisa ifloor engatshiyo njenge-concrete okanye i-tile yodongo, ungalokothi usebenzise umthi, ikhaphethi okanye i-vinyl. Gcina amaplanga, iphepha kunye nee-solvent kude ne-kiln.
 - **Ii-electrics.** I-CIRMA icebisa isekethe ezinikezelweyo, akukho ntambo zolwandiso okanye izikhuseli ze-surge, kunye nokukhupha i-plug phakathi kwezitshiso, kunye nesicimi-mlilo ngaphakathi kwe-25 ft (7.6 m).
 - **Ubushushu begumbi.** U-Skutt uthi gcina igumbi lingaphantsi kwe-{{38 °C; 100 °F}}, okanye i-controller inokuvala i-kiln. Njengoko ifeni ingasusi bushushu, igumbi elincinci linokufuna nefeni eyongezelelweyo. Gcina iintloko zesprinkler kunye nezixhobo zokuva ubushushu zingahleli ngqo phezu kwe-kiln.
-- **Ialamu ye-carbon monoxide.** Asifumananga mthetho ufuna enye yekiln yombane, kodwa ukutshiswa kwezinto eziphilayo kwenza i-CO, ngoko ialamu egumbini le-kiln nakumagumbi asecaleni kwalo yinyathelo elihlakaniphileyo nelilula ngexabiso (bona [Don't poison your family](/guides/home-safety)).
+- **Ialamu ye-carbon monoxide.** Asifumananga mthetho ufuna enye yekiln yombane, kodwa ukutshiswa kwezinto ze-organic kwenza i-CO, ngoko ialamu egumbini le-kiln nakumagumbi asecaleni kwalo yinyathelo elilumkileyo nelingabizi kakhulu (bona [Don't poison your family](/guides/home-safety)).
 
 I-Raku ivelisa umsi omninzi kunye ne-CO; i-Utah icebisa ukuyenza ngaphandle, kude nendawo zokungena komoya neefestile. Ngokuphathelele ukutshisa ngokwaso, bona [Firing a basic kiln](/guides/firing).
 
@@ -185,27 +185,27 @@ I-Raku ivelisa umsi omninzi kunye ne-CO; i-Utah icebisa ukuyenza ngaphandle, kud
 
 Uninzi lwezinto zeglaze, kuquka i-silica, udongo, i-feldspar kunye ne-frit, zingozi yothuli ikakhulu, elawulwa ziinkqubo ezikwindlela ephezulu. Uluhlu olumfutshane lunobungozi ngokwalo, ngokuphefumla, ngokuginya okanye ngokudibana nesikhumba. I-Digitalfire yongeza ukuba ii-stain zikhuseleke ngakumbi kunee-raw oxides, nokuba "ii-glaze ezingalinganiyo ezikhupha iinsimbi ezinetyhefu zinokwenziwa nakwizinto zonke": ukhuseleko lokutya luxhomekeke kwiresiphi iphela, hayi kwento enye.
 
-I-**IARC group** sisigatyana somdlavuza: i-Group 1 ithetha "ibangela umdlavuza kubantu", i-Group 2A "mhlawumbi ibangela umdlavuza kubantu", i-Group 2B "inokuba ibangela umdlavuza kubantu", kwaye i-Group 3 "ayinakuhlelwa ngokwentsebenzo yayo yomdlavuza kubantu", oko kuthetha ukuba ubungqina bunqabileyo kakhulu ukugweba ngalo nasiphi na isigqibo.
+I-**IARC group** luhlelo lomhlaza: i-Group 1 ithetha "ibangela umhlaza kubantu", i-Group 2A "ngokunokwenzeka kakhulu ibangela umhlaza kubantu", i-Group 2B "inokuba ibangela umhlaza kubantu", kwaye i-Group 3 "ayinakuhlelwa ngokwentsebenzo yayo yomhlaza kubantu", oko kuthetha ukuba ubungqina bunqabile kakhulu ukugweba ngalo nasiphi na isigqibo.
 
 Table: Izinto zeglaze ezifuna ukhathalelo olongezelelweyo
 Label: Izinto ezifuna ukhathalelo oluninzi
 
-| Into                                   | Ingozi                                                                                                                                                                                                                                                                    | Ukuqaphela                                                                                                                                         |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Lead compounds and lead frits          | "Inetyhefu eninzi ngokuphefumla okanye ngokuginya"; xa ishiswa ukuya kumaqondo e-stoneware, i-lead iyaphuma ibe ngumphunga.                                                                                                                                               | Yiphephe; i-Digitalfire ithi ngabachwephesha kuphela. Cinga ukuba nayiphi na i-glaze engabhalwanga ngokuthi "lead-free" okanye "leadless" inelead. |
-| Barium carbonate                       | Ayinyibiliki emanzini kodwa iyanyibilika kwi-asidi yesisu; ichaphazela intliziyo nemisipha (ukuntliziyo engalinganiyo, i-potassium ephantsi).                                                                                                                             | I-barium frit okanye i-strontium apho iresiphi ivumela; i-respirator; isikhongozeli esinelebheli.                                                  |
-| Manganese dioxide                      | Uthuli okanye umsi kunokubangela **manganism**, isifo senkqubo yemizwa efana ne-Parkinson’s disease, ngokuqhelekileyo emva kweminyaka eyi-1 ukuya kwe-3 yokuvezwa. Umsi unokubangela metal fume fever.                                                                    | Ii-stain ezimnyama ngamaxabiso asezantsi endaweni yoko; khupha i-kiln.                                                                             |
-| Potassium dichromate and chrome oxide  | I-Chromium(VI), njenge-dichromate, yi-IARC Group 1. Olo luhlu alubandakanyi i-chromium(III), njenge-chrome oxide.                                                                                                                                                         | Phephe i-dichromate. Siyiphatha i-chrome oxide njengeyingozi encinci ngakumbi, kodwa gcina uthuli lwayo luphantsi.                                 |
-| Cobalt                                 | Iityuwa ze-cobalt(II) ezinyibilikayo ze-IARC 2A; i-cobalt(II) oxide 2B; i-Co₃O₄ emnyama Group 3. I-cobalt carbonate ihlelwe e-EU njengento "ingabangela umdlavuza xa iphefumlelwa, ingonakalisa ukuzala kwaye ikrokrelwa ukubangela izigaba zofuzo" (H350i, H360F, H341). | Gcina uthuli luphantsi; ii-stain zemibala emnyama.                                                                                                 |
-| Nickel compounds                       | Phakathi kwezinto ezaziwayo okanye ezinokuba zizinto ezibangela umdlavuza kubantu ezichazwe yi-University of Utah.                                                                                                                                                        | Ii-stain endaweni yamaxabiso aphezulu.                                                                                                             |
-| Cadmium and selenium, raw or in stains | Iikhompawundi ze-cadmium zisemgangathweni wezinto ezaziwayo okanye ezinokuba zibangela umdlavuza kubantu ezichazwe yi-Utah.                                                                                                                                               | "Ngabachwephesha kuphela" (Digitalfire); funda i-SDS yayo nayiphi na i-stain.                                                                      |
-| Antimony and vanadium                  | I-antimony etriveleni (njengakwi-antimony trioxide) IARC 2A; i-vanadium "inetyhefu eninzi ngokuphefumla".                                                                                                                                                                 | I-vanadium ngabachwephesha kuphela; gcina uthuli lwe-antimony luphantsi.                                                                           |
-| Copper and zinc                        | Umsi we-kiln unokubangela metal fume fever; i-zinc oxide ekrwada "ngokubanzi ayithathwa njengeyingozi".                                                                                                                                                                   | Khupha i-kiln.                                                                                                                                     |
-| Lithium carbonate                      | "Inetyhefu eninzi ngokuphefumla". Ikomiti yabachwephesha be-EU igqibe ukuba inokonakalisa ukuzala, umntwana okwisisu nabantwana abancelwa ibele; ukwamkelwa ngokusemthethweni akuzange kuqinisekiswe xa sasijonga.                                                        | Iiglavu kunye ne-respirator; gcina kude nabantwana. Sicebisa ukhathalelo olongezelelweyo ngexesha lokukhulelwa nangexesha lokuncancisa.            |
-| Borax and boric acid                   | Ihlelwe e-EU njengento "ingonakalisa ukuzala; ingonakalisa umntwana okwisisu".                                                                                                                                                                                            | Iiglavu; i-boron ukusuka kwi-frit apho unokwenza khona.                                                                                            |
-| Soda ash, potash, alkaline feldspars   | Izinto ezicaphukisa isikhumba.                                                                                                                                                                                                                                            | Iiglavu.                                                                                                                                           |
-| Fluorspar, cryolite, lepidolite        | Zikhupha iigesi ze-fluorine xa zitshiswa; i-fluorspar ikwacaphukisa isikhumba.                                                                                                                                                                                            | Khupha i-kiln ngaphandle; iiglavu.                                                                                                                 |
-| Talc                                   | IARC 2A ukususela ngoJulayi 2024; i-talc enxibelelene ne-asbestos ibalwa njenge-asbestos, Group 1.                                                                                                                                                                        | I-talc eyiplatyi, engenayo i-asbestos (hayi ene-fibre); jonga i-SDS yayo.                                                                          |
+| Into                                   | Ingozi                                                                                                                                                                                                                                                                     | Ukuqaphela                                                                                                                                         |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Lead compounds and lead frits          | "Inetyhefu eninzi ngokuphefumla okanye ngokuginya"; xa itshiswa ukuya kumaqondo e-stoneware, i-lead (Pb) iyaphuma ibe ngumphunga.                                                                                                                                          | Yiphephe; i-Digitalfire ithi ngabachwephesha kuphela. Cinga ukuba nayiphi na i-glaze engabhalwanga ngokuthi "lead-free" okanye "leadless" inelead. |
+| Barium carbonate                       | Ayinyibiliki emanzini kodwa iyanyibilika kwi-asidi yesisu; ichaphazela intliziyo nemisipha (ukubetha kwentliziyo okungaqhelekanga, i-potassium ephantsi).                                                                                                                  | I-barium frit okanye i-strontium apho iresiphi ivumela; i-respirator; isikhongozeli esinelebheli.                                                  |
+| Manganese dioxide                      | Uthuli okanye umsi kunokubangela **manganism**, isifo senkqubo yemizwa efana ne-Parkinson’s disease, ngokuqhelekileyo emva kweminyaka eyi-1 ukuya kwe-3 yokuvezwa. Umsi unokubangela metal fume fever.                                                                     | Ii-stain ezimnyama ngeepesenti ezisezantsi endaweni yoko; khupha imisi ye-kiln.                                                                    |
+| Potassium dichromate and chrome oxide  | I-Chromium(VI), njenge-dichromate, yi-IARC Group 1. Olo luhlu alubandakanyi i-chromium(III), njenge-chrome oxide.                                                                                                                                                          | Phephe i-dichromate. Siyiphatha i-chrome oxide njengeyingozi encinci ngakumbi, kodwa gcina uthuli lwayo luphantsi.                                 |
+| Cobalt                                 | Iityuwa ze-cobalt(II) ezinyibilikayo ze-IARC 2A; i-cobalt(II) oxide 2B; i-Co₃O₄ emnyama Group 3. I-cobalt carbonate ihlelwe e-EU njengento "enokubangela umhlaza xa iphefumlelwa, enokonakalisa ukuzala kwaye ekrokrelwa ukubangela iziphene zofuzo" (H350i, H360F, H341). | Gcina uthuli luphantsi; ii-stain zemibala emnyama.                                                                                                 |
+| Nickel compounds                       | Phakathi kwezinto ezaziwayo okanye ezinokwenzeka kakhulu ukuba zibangele umhlaza kubantu ezichazwe yi-University of Utah.                                                                                                                                                  | Ii-stain endaweni yamaxabiso aphezulu.                                                                                                             |
+| Cadmium and selenium, raw or in stains | Iikhompawundi ze-cadmium ziphakathi kwezinto ezaziwayo okanye ezinokwenzeka kakhulu ukuba zibangele umhlaza kubantu ezichazwe yi-Utah.                                                                                                                                     | "Ngabachwephesha kuphela" (Digitalfire); funda i-SDS yayo nayiphi na i-stain.                                                                      |
+| Antimony and vanadium                  | I-antimony etriveleni (njengakwi-antimony trioxide) IARC 2A; i-vanadium "inetyhefu eninzi ngokuphefumla".                                                                                                                                                                  | I-vanadium ngabachwephesha kuphela; gcina uthuli lwe-antimony luphantsi.                                                                           |
+| Copper and zinc                        | Umsi we-kiln unokubangela metal fume fever; i-zinc oxide ekrwada "ngokubanzi ayithathwa njengeyingozi".                                                                                                                                                                    | Khupha imisi ye-kiln.                                                                                                                              |
+| Lithium carbonate                      | "Inetyhefu eninzi ngokuphefumla". Ikomiti yabachwephesha be-EU igqibe ukuba inokonakalisa ukuzala, umntwana ongekazalwa nabantwana abancanca ibele; ukwamkelwa ngokusemthethweni akuzange kuqinisekiswe xa sasijonga.                                                      | Iiglavu kunye ne-respirator; gcina kude nabantwana. Sicebisa ukhathalelo olongezelelweyo ngexesha lokukhulelwa nangexesha lokuncancisa.            |
+| Borax and boric acid                   | Ihlelwe e-EU njengento "ingonakalisa ukuzala; ingonakalisa umntwana okwisisu".                                                                                                                                                                                             | Iiglavu; i-boron ukusuka kwi-frit apho unokwenza khona.                                                                                            |
+| Soda ash, potash, alkaline feldspars   | Izinto ezicaphukisa isikhumba.                                                                                                                                                                                                                                             | Iiglavu.                                                                                                                                           |
+| Fluorspar, cryolite, lepidolite        | Zikhupha iigesi ze-fluorine xa zitshiswa; i-fluorspar ikwacaphukisa isikhumba.                                                                                                                                                                                             | Khuphela imisi ye-kiln ngaphandle; iiglavu.                                                                                                        |
+| Talc                                   | IARC 2A ukususela ngoJulayi 2024; i-talc engcoliswe yi-asbestos ibalwa njenge-asbestos, Group 1.                                                                                                                                                                           | I-talc eyiplatyi, engenayo i-asbestos (hayi ene-fibre); jonga i-SDS yayo.                                                                          |
 
 I-borax, i-boric acid, i-soda ash kunye ne-potash ziyanyibilika emanzini, ngoko siziphatha njengezona zinokufunxwa ngokulula ngesikhumba esiqhekekileyo okanye ziginywe ezandleni ezingahlanjwanga.
 
@@ -223,12 +223,12 @@ I-borax, i-boric acid, i-soda ash kunye ne-potash ziyanyibilika emanzini, ngoko 
 
 ### Amehlo
 
-- Yambatha izibonakude zokhuseleko xa ugaya iziqwenga ezigalaziweyo. Sicebisa nazo xa uthela impuphu.
-- **Ukujonga kwi-kiln eshushu.** Ii-kiln zikhupha imitha ye-**infrared** (ubushushu ongabonwayo) "enokubangela i-cataract". Iishedi ezicetyiswayo zeeglasi ezi-IR-rated ziyahluka: 1.7 ukuya kwi-3.0 (i-University of Utah) kunye ne-2.0 ukuya kwi-5.0 (i-University of Calgary). I-shade 3 ingaphakathi kwazo zombini; khetha ishedi emnyama ngakumbi ukuba zibonakala iindawo emehlweni akho.
+- Yambatha iiglasi zokhuseleko xa ugaya iziqwenga ezine-glaze. Sicebisa nazo xa uthela impuphu.
+- **Ukujonga kwi-kiln eshushu.** Ii-kiln zikhupha imitha ye-**infrared** (ubushushu ongabonwayo) "enokubangela i-cataract". Iishedi ezicetyiswayo zeeglasi ezi-IR-rated ziyahluka: 1.7 ukuya kwi-3.0 (i-University of Utah) kunye ne-2.0 ukuya kwi-5.0 (i-University of Calgary). I-shade 3 ingaphakathi kwazo zombini; khetha i-shade emnyama ngakumbi ukuba ubona amachaphaza ekuboneni kwakho.
 
 ## Ukufunda i-safety data sheet {#safety-data-sheets}
 
-I-**safety data sheet** (SDS; ezidala zithi MSDS) yidokhumenti yomthengisi malunga nomxholo wemveliso, iingozi kunye nendlela yokuyisebenzisa. Yonke into eluhlaza kunye ne-glaze yorhwebo kufanele ibe nayo; khangela kwiphepha lemveliso okanye ubuze kumthengisi. Inamacandelo ayi-16, mabini abaluleke ngakumbi:
+I-**safety data sheet** (SDS; ezidala zithi MSDS) yidokhumenti yomthengisi malunga nomxholo wemveliso, iingozi kunye nendlela yokuyisebenzisa. Yonke i-raw material kunye ne-glaze yorhwebo kufanele ibe nayo; khangela kwiphepha lemveliso okanye ubuze kumthengisi. Inamacandelo ayi-16, mabini abaluleke ngakumbi:
 
 - **Icandelo 2, Ukuchongwa kweengozi:** uhlelo, **igama lesilumkiso** elinje nge "Danger", **ii-pictogram** (iimpawu ezincinci zesilumkiso) kunye neentetho zengozi.
 - **Icandelo 8, Ulawulo lokuvezwa nokhuseleko lomntu:** exposure limits, **ulawulo lobunjineli** olufunekayo (ukungena komoya nokukhupha umoya) kunye nezixhobo zokukhusela okufanele uzambathe.
@@ -239,7 +239,7 @@ Ii-pictogram kunye neentetho zengozi zivela kwi-**GHS** (Globally Harmonized Sys
 - **"Not classified" akuthethi "akunabungozi".** I-glaze egqityiweyo engenamapictogram ngaloo ndlela isenza uthuli lwe-silica xa yomile.
 
 > [!NOTE]
-> Esi sikhokelo siqokelela icebiso elipapashiweyo, kodwa asiyo indawo yokuthatha iphepha lokhuseleko lemveliso, incwadi yomyalelo we-kiln yakho okanye imithetho yasekhaya. Xa zahlukile kwoko ufunda apha, zilandele ezo.
+> Esi sikhokelo siqokelela icebiso elipapashiweyo, kodwa asithathi indawo ye-safety data sheet yemveliso, incwadi yomyalelo we-kiln yakho okanye imithetho yakho yasekuhlaleni. Xa zahlukile kwoko ukufunda apha, zilandele ezo.
 
 ## Isikhokelo esisemthethweni ngommandla {#official-guidance}
 

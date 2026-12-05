@@ -129,7 +129,7 @@
   "firing-links-full": "Bir reçeteye en fazla {most} pişirim kaydı bağlanabilir. Başkasını bağlamak için birinin bağlantısını kaldırın.",
   "account-limit": "Bir hesapta toplam en fazla {limit} kayıt saklanabilir: reçeteler, hammaddeler, notlar, pişirim kayıtları ve geri kalanı birlikte. Daha fazlasını kaydetmek için lütfen bazılarını kaldırın.",
   "import-not-export": "Bu bir Glazecalc veri dosyası değil. Lütfen Verilerimi indir ile alınan JSON dosyasını seçin.",
-  "import-newer": "Bu dosya Glazecalc'ın daha yeni bir sürümüyle oluşturulmuş. Lütfen sayfayı yenileyip tekrar deneyin.",
+  "import-newer": "Bu dosya Glazecalc’ın daha yeni bir sürümüyle oluşturulmuş. Lütfen sayfayı yenileyip tekrar deneyin.",
   "import-too-many": "Bu dosyada {count} kayıt var. Bir içe aktarma en fazla {most} kayıt alabilir. Hiçbir şey içe aktarılmadı.",
   "import-invalid": "{count, plural, one {Bu dosyadaki # kayıt okunamıyor.} other {Bu dosyadaki # kayıt okunamıyor.}} Hiçbir şey içe aktarılmadı.",
   "import-over-limit": "Bu içe aktarma {count} kayıt ekler, ama hesabınızda yalnızca {room} kayıtlık yer kaldı. Hiçbir şey içe aktarılmadı.",

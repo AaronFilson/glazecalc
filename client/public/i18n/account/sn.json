@@ -221,7 +221,7 @@
     "kinds": {
       "recipes": "{count, plural, one {# recipe} other {# mareko}}",
       "materials": "{count, plural, one {# chinhu} other {# zvinhu}}",
-      "additives": "{count, plural, one {# additive} other {# additives}}",
+      "additives": "{count, plural, one {# additive inowedzerwa} other {# ma-additive anowedzerwa}}",
       "firing": "{count, plural, one {# bhuku rekupisa} other {# mabhuku ekupisa}}",
       "notes": "{count, plural, one {# chinyorwa chenotebhuku} other {# zvinyorwa zvenotebhuku}}",
       "advice": "{count, plural, one {# zano} other {# mazano}}"
@@ -461,7 +461,7 @@
     "lead": {
       "legend": "Lead",
       "off": {
-        "label": "Off: hapana lead inowedzerwa mureciipe kana kuratidzwa",
+        "label": "Off: lead haimbowedzerwi murecipe kana kukurudzirwa",
         "saved": "Yachengetwa: lead haimbowedzerwi murecipe kana kurayirwa."
       },
       "on": {
@@ -469,7 +469,7 @@
         "saved": "Yachengetwa: zvinhu zvine lead zvinogona kuwedzerwa uye kuratidzwa."
       },
       "help": "Lead ine chepfu kana ichifemerwa kana kumezwa uye inowungana mumuviri, uye glaze ine lead inogona kuibudisa mukudya nezvinwiwa; hakuna calculation inogona kuudza kana chinhu chakapiswa chichiita izvozvo. Off, mareko ane lead akatovapo anoramba achivhurika sezvaiva.",
-      "warning": "Shandisai lead chete sefrit, musamboshandisa lead tsvuku (red lead), chena kana yero isina kugadziriswa (raw) kana litharge. Isanganisai yakanyorova, musaifafaira, pfekai mask yekuzvidzivirira guruva uye chenesai nemvura. Chengetai midziyo yeglaze ine lead kure nechikafu nezvinwiwa kunze kwekunge leach test yelabhoratari yechinhu chakapiswa yapfuura.",
+      "warning": "Shandisai lead chete sefrit, musamboshandisa lead tsvuku (red lead), chena kana yero isina kugadziriswa (raw) kana litharge. Isanganisai yakanyorova, musamboipfapfaidza, pfekai mask yekuzvidzivirira guruva uye chenesai nemvura. Chengetai midziyo yeglaze ine lead kure nechikafu nezvinwiwa kunze kwekunge leach test yelabhoratari yechinhu chakapiswa yapasa.",
       "turnOn": "Vhura lead",
       "keepOff": "Ramba yakavharwa"
     },

@@ -248,7 +248,7 @@ See on õppetunni 3 valem.
 ### Glazecalcis
 
 1. Sisestage retsept [retsepti lehel](/recipe).
-2. Avage **Kuidas Segeri valem arvutatakse**. See näitab neid samme selle retsepti arvudega: grammid, iga oksiidi moolid igas toorainees, kogusummad ja jagamine sulandajatega.
+2. Avage **Kuidas Segeri valem arvutatakse**. See näitab neid samme selle retsepti arvudega: grammid, iga oksiidi moolid igas tooraines, kogusummad ja jagamine sulandajatega.
 3. Võrrelge iga rida oma töölehega. Seejärel muutke ühte kogust ja arvutage välja ainult see veerg, mida see muudab.
 
 ### Tööleht

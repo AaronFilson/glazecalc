@@ -9,7 +9,7 @@ Pagrindinis ilgalaikis pavojus dirbant su glazūromis{{en: glaze}} yra dulkės, 
 
 Ilgą laiką įkvepiamos, jos gali sukelti **silikozę** – plaučių ligą, kurią HSE apibūdina kaip „sunkią ir negrįžtamą“, galinčią „sukelti nuolatinę negalią ir ankstyvą mirtį“. Jos taip pat gali sukelti **LOPL** (lėtinę obstrukcinę plaučių ligą: lėtinį bronchitą ir plaučių emfizemą), kurią rūkymas pasunkina. IARC, Pasaulio sveikatos organizacijos vėžio tyrimų agentūra, įkvepiamą kristalinį silicio dioksidą priskiria 1 grupei („kancerogeninis žmonėms“).
 
-Krosnyje silicio dioksidas nevirsta dūmais ar garais, o šlapia glazūra nekelia pavojaus ją įkvėpti, nebent ji purškiama: purškimo rūkas neša silicio dioksidą ir išdžiūsta į dulkes (žr. toliau „Purškimas“). Saugotis reikia tada, kai žaliavos sausos: atidarant maišus, sveriant, įmaišant miltelius į vandenį ir valant lašus, purškalo perteklių ir glazūros likučius, kai šie vėl išdžiūvo ir virto dulkėmis.
+Krosnyje silicio dioksidas nevirsta dūmais ar garais, o šlapia glazūra nekelia pavojaus ją įkvėpti, nebent ji purškiama: purškimo rūkas neša silicio dioksidą ir išdžiūsta į dulkes (žr. toliau „Purškimas“). Saugotis reikia tada, kai žaliavos sausos: atidarant maišus, sveriant, įmaišant miltelius į vandenį ir valant lašus, purškalo perteklių ir glazūros likučius, kai šie vėl išdžiuvo ir virto dulkėmis.
 
 ### Poveikio ribiniai dydžiai
 
@@ -99,7 +99,7 @@ HSE teigia, kad respiratoriaus „paprastai nereikia“, jei sveriama ir maišom
 
 - atidarote maišus ar išpilate miltelius;
 - sveriate miltelius ir įmaišote juos į vandenį;
-- grandote, švitruojate ar šlifuojate išdžiūvusią glazūrą{{en: glaze}} arba biskvitą{{en: bisque}};
+- grandote, švitruojate ar šlifuojate išdžiuvusią glazūrą{{en: glaze}} arba biskvitą{{en: bisque}};
 - atliekate bet kokį sausą valymą ar ištuštinate dulkių siurblį;
 - purškiate glazūrą (purškimo kameroje: žr. toliau).
 
@@ -145,7 +145,7 @@ Nė vienas šaltinis nenurodo, kokio oro srauto reikia mėgėjo gaubtui. Neturė
 HSE įspėja, kad purškiant „gali susidaryti rūkas, kuriame yra RCS“ (įkvepiamojo kristalinio silicio dioksido dulkių, alveolinės frakcijos){{en: respirable crystalline silica}}, ir kad „glazūros{{en: glaze}} rūkas greitai išdžiūsta ir virsta dulkėmis“. Visi mūsų rasti šaltiniai nurodo purkšti tik purškimo kameroje su ištraukiamąja ventiliacija.
 
 - HSE nurodo įrengti uždarą vietą su ištraukiamąja ventiliacija ir, „kur įmanoma, purškimo kamerą su vandens užuolaida“, kuri purškalo perteklių sulaiko vandenyje.
-- Kameroje naudokite sukamąjį stalelį, mūvėkite nitrilo pirštines, dėvėkite respiratorių ir išvalykite kamerą bei jos filtrą, kol purškalo perteklius dar neišdžiūvo.
+- Kameroje naudokite sukamąjį stalelį, mūvėkite nitrilo pirštines, dėvėkite respiratorių ir išvalykite kamerą bei jos filtrą, kol purškalo perteklius dar neišdžiuvo.
 - Nuvalant biskvitą{{en: bisque}} šepečiu prieš glazūravimą irgi susidaro dulkių; siūlome vietoj to naudoti drėgną kempinę.
 
 > [!WARNING]
@@ -236,7 +236,7 @@ Boraksas, boro rūgštis, kalcinuotoji soda ir potašas tirpsta vandenyje, todė
 Piktogramos ir pavojingumo frazės paimtos iš **GHS** (Visuotinai suderintos sistemos) – tarptautinės cheminių medžiagų ženklinimo sistemos. Pavyzdžiui, boraksas ženklinamas pavojaus sveikatai piktograma GHS08, signaliniu žodžiu „Pavojinga“ ir pavojingumo fraze H360FD „gali pakenkti vaisingumui; gali pakenkti negimusiam kūdikiui“. Kiek žinome, Jungtinės Karalystės, ES, Australijos ir Naujosios Zelandijos saugos duomenų lapai sudaryti iš tų pačių 16 skirsnių.
 
 - **Patikrinkite, kokia silicio dioksido{{en: silica}} forma.** HSE įspėja, kad kristalinis silicio dioksidas „gali būti klaidingai pažymėtas kaip ‚amorfinis silicio dioksidas‘“.
-- **„Neklasifikuojama“ nereiškia „nekenksminga“.** Paruošta glazūra be piktogramų išdžiūvusi vis tiek sudaro silicio dioksido dulkių.
+- **„Neklasifikuojama“ nereiškia „nekenksminga“.** Paruošta glazūra be piktogramų išdžiuvusi vis tiek sudaro silicio dioksido dulkių.
 
 > [!NOTE]
 > Šiame vadove surinkti paskelbti patarimai, tačiau jis nepakeičia žaliavos saugos duomenų lapo, krosnies naudojimo instrukcijos ar vietos taisyklių. Jei juose nurodyta kitaip nei čia, laikykitės jų.

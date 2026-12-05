@@ -47,7 +47,7 @@
     "hasLead": "Bu hammadde kurşun oksit (PbO) içerir.",
     "care": "Glazecalc, tehlike ifadesini kütüphanenin bu hammaddeye ait kaydında yazdığı şekliyle gösterir. Bu tam bir risk değerlendirmesi değildir; bu yüzden tedarikçinizden aldığınız güvenlik bilgi formunu okuyun. Herhangi bir sır hammaddesini kullanmadan önce <mixing>Güvenli karıştırma ve havalandırma</mixing> ve <home>Ailenizi zehirlemeyin</home> rehberlerini okuyun.",
     "useHeading": "Reçetede kullanın",
-    "use": "Bir sırın Seger formülünü nasıl etkilediğini görmek için {name} adlı hammaddeyi Glazecalc hesaplayıcısındaki bir reçeteye ekleyin.",
+    "use": "Bir sırrın Seger formülünü nasıl etkilediğini görmek için {name} adlı hammaddeyi Glazecalc hesaplayıcısındaki bir reçeteye ekleyin.",
     "useLink": "Reçete hesaplayıcısını aç",
     "allLink": "Tüm standart hammaddeler",
     "usedInFamous": "Ünlü sırlarda kullanılır"
@@ -57,7 +57,7 @@
     "heading": "Piramit tablosu: Orton ve SK piramitleri",
     "lead": "Glazecalc’ın Orton ve SK pirometrik piramitleri için kullandığı sıcaklıklar, °C ve °F olarak; hangi ısıtma hızı için oldukları ve her rakamın nereden geldiği ile birlikte.",
     "intro": "Piramitler ısı işini ölçer; ısı işi, sıcaklık ve sürenin birlikte etkisidir, yalnızca sıcaklık değildir. Bir piramidin sıcaklığı, fırının sona doğru ne kadar hızlı ısındığına bağlıdır; bu yüzden aşağıdaki her tablo kendi hızını belirtir. Tablo ne derse desin, fırına bir gözlem piramidi koyun ve onu okuyun. <firing>Piramitlerin seçilmesi, yerleştirilmesi ve okunması</firing> pişirim rehberinde anlatılır.",
-    "commonHeading": "Seramik fırınlarında yaygın koniler",
+    "commonHeading": "Seramik fırınlarında yaygın piramitler",
     "commonIntro": "Orton’un saatte {mediumRate} °C / {mediumRateF} °F kendiliğinden ayaklı rakamlarını aşağıdaki saatte {rate} °C / {rateF} °F büyük piramit tablosuyla karşılaştıran hızlı başvuru:",
     "commonMedium": "Orta ({rate} / {rateF})",
     "commonFast": "Hızlı ({rate} / {rateF})",

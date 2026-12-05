@@ -38,6 +38,7 @@ export default tseslint.config(
       'numbers/',
       '.angular/',
       'db/',
+      '.cache/',
       '.claude/',
       'scratch/',
       'reports/',

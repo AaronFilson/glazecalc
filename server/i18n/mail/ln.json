@@ -79,7 +79,7 @@
     "subject": "Mot de passe na yo ya Glazecalc ebongwanaki",
     "opening": "Mot de passe ya compte Glazecalc {account} ezongisamaki ya sika sikoyo, mpe aparɛyi nyɔnsɔ oyo ekɔtaki ebimisami.\n\n",
     "stopped": "Soki ntango mosusu moto mosusu azalaki na mot de passe ya kala, bozongisi yango ekangaki mpe oyo:\n\n",
-    "tokens": "- Ba-jetons d’accès mpe ba-apps oyo ekangisami oyo ekokaki kokóma na mosala na yo ebombami ({count}). Soki ozali naino na mposa ya mɔkɔ, sala jeton ya sika na lokasa ya compte na yo na {page}\n",
+    "tokens": "- Ba-jetons d’accès mpe ba-apps oyo ekangisami oyo ekokaki kokóma na mosala na yo oyo obombaki ({count}). Soki ozali naino na mposa ya mɔkɔ, sala jeton ya sika na lokasa ya compte na yo na {page}\n",
     "providers": "- Kokɔta na {providers}, oyo okoki kokangisa lisusu na lokasa ya compte na yo na {page}\n",
     "shareLinks": "- Ba-liens oyo osalaki mpo na kokabola ba-recettes. Okoki kosala ya sika uta na recette mɔkɔ na mɔkɔ.\n",
     "closing": "\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n"

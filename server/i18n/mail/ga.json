@@ -12,12 +12,12 @@
     "text": "D’iarr duine éigin (tusa, tá súil againn) go n-úsáidfí an seoladh {account} mar ríomhphost cuntais Glazecalc.\n\nChun an t-athrú a dhéanamh, oscail an nasc seo laistigh de {hours} uair an chloig:\n\n{link}\n\nNí oibríonn an nasc ach uair amháin, agus síneofar amach gach gléas a bhí sínithe isteach. Mura tusa a d’iarr é seo, déan neamhaird den ríomhphost seo; ní athrófar aon rud.\n\n-- \nGlazecalc, {app}\n"
   },
   "CONFIRM_CHOICES": {
-    "off": "riamh: déantar athruithe ó aipeanna agus ó chomharthaí rochtana láithreach",
-    "removals": "roimh bhaint amháin: taifead a bhogadh go dtí an bruscar, nó ábhar a bhaint den stoc. Déantar athruithe eile ó aipeanna agus ó chomharthaí rochtana láithreach"
+    "off": "ná fiafraigh riamh. Déantar athruithe ó aipeanna agus ó chomharthaí rochtana láithreach",
+    "removals": "fiafraigh roimh bhaint amháin: taifead a bhogadh go dtí an bruscar, nó ábhar a bhaint den stoc. Déantar athruithe eile ó aipeanna agus ó chomharthaí rochtana láithreach"
   },
   "CONFIRM_LOOSENED": {
     "subject": "Fiafraíonn Glazecalc níos lú anois sula n-athraíonn aipeanna do thaifid",
-    "text": "Socraíodh an cuntas Glazecalc {account} anois díreach chun faomhadh a iarraidh mar seo: {choice}.\n\nMás tusa a rinne é, níl aon rud eile le déanamh. Is féidir leat é a fheiceáil agus a athrú ar ‘Aipeanna ceangailte’ ag {page}\n\nMura tusa, athraigh ar ais ansin é, cúlghair aon aip nó comhartha nach n-aithníonn tú, agus athshocraigh do phasfhocal láithreach ag {forgot}\n\n-- \nGlazecalc, {app}\n"
+    "text": "Socraíodh ‘Deimhniú roimh athruithe’ ar an gcuntas Glazecalc {account} anois díreach mar seo: {choice}.\n\nMás tusa a rinne é, níl aon rud eile le déanamh. Is féidir leat é a fheiceáil agus a athrú ar ‘Aipeanna ceangailte’ ag {page}\n\nMura tusa, athraigh ar ais ansin é, cúlghair aon aip nó comhartha nach n-aithníonn tú, agus athshocraigh do phasfhocal láithreach ag {forgot}\n\n-- \nGlazecalc, {app}\n"
   },
   "CONNECTION_MADE": {
     "subject": "Ceanglaíodh aip le do chuntas Glazecalc",

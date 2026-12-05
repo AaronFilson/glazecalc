@@ -82,7 +82,7 @@
     "bandLowTitle": "లో ఫైర్ (కోనులు {cones}, {belowC} °C / {belowF} °F కంటే తక్కువ)",
     "bandLowSummary": "ఎర్తెన్వేర్, బిస్క్ మరియు బోరాన్-ఫ్లక్స్ మెరిసే గ్లేజ్లు. కలపడానికి ముందు బోరాన్ సమతుల్యతను తనిఖీ చేయండి, లేదా సీసం లేని <iznik>ఇజ్నిక్</iznik> (<ferro3134>Ferro Frit 3134</ferro3134>) చూడండి.",
     "bandMidTitle": "మిడ్ ఫైర్ (కోనులు {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandMidSummary": "ఎలక్ట్రిక్ కిల్న్ల కోసం స్టోన్వేర్ మరియు పోర్సిలైన్. కోన్ {cone} కోసం Hesselberth & Roy పరిమితులు: {limits}. <epk>EPK కయోలిన్</epk> ను <making>గ్లేజ్ తయారు చేయడం ఎలా</making> తో జత చేయండి.",
+    "bandMidSummary": "ఎలక్ట్రిక్ కిల్నుల కోసం స్టోన్వేర్ మరియు పోర్సిలెయిన్. కోన్ {cone} కోసం Hesselberth & Roy పరిమితులు: {limits}. <epk>EPK కయోలిన్</epk> ను <making>గ్లేజ్ తయారు చేయడం ఎలా</making> తో జత చేయండి.",
     "bandHighTitle": "హై ఫైర్ (కోనులు {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandHighSummary": "రిడక్షన్ స్టోన్వేర్ మరియు పోర్సిలైన్. కోన్ {cone} కోసం Hesselberth & Roy పరిమితులు: {limits}. <oribe>ఒరిబే</oribe>, <shino>షినో</shino> మరియు <silica>సిలికా</silica> చూడండి.",
     "bandAction": "కోన్ {cone} రెసిపీ తెరవండి",

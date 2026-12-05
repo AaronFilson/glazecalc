@@ -5,7 +5,7 @@ lead: Imaynatam esmalte ñut'u allpata surq'anniykimanta karunchanki, hornopa q'
 
 ## Hatun manchakuy: ñut'u allpa {#the-main-hazard}
 
-Esmalte llamk'aypi unay pachapaq hatun manchakuyqa ñut'u allpam (polvo), aswantaqa **samaykuspa ukhuman yaykuq sílice ñut'u** (sílice cristalina respirable): cuarzo utaq cristobalita (sílicepa cristal rikch'aynin) ñut'ukuna, surq'anpa ukhunkama chayanankupaq hina huch'uylla. Sílice cristalinaqa yaqa 10-manta 60%-kama esmaltepa ch'aki llasaynin kanman, aswan achka mitukunapas (caolín mana) achka feldespatokunapas ñut'u cuarzoyuqmi. Reino Unidopa Health and Safety Executive (HSE) nin kay ñut'u allpa "ancha ñut'um, sapa p'unchaw k'anchaypi mana rikukuqmi", chaymi ch'uya rikch'akuq cuartoqa mana rikuchinchu wayrapas ch'uya kasqanta.
+Esmalte llamk'aypi unay pachapaq hatun manchakuyqa ñut'u allpam (polvo), aswantaqa **samaykuspa ukhuman yaykuq sílice ñut'u** (sílice cristalina respirable): cuarzo utaq cristobalita (sílicepa cristal rikch'aynin) ñut'ukuna, surq'anpa ukhunkama chayanankupaq hina huch'uylla. Sílice cristalinaqa yaqa 10-manta 60%-kama esmaltepa ch'aki llasaynin kanman, aswan achka mitukunapas (caolín mana yupaspa) achka feldespatokunapas ñut'u cuarzoyuqmi. Reino Unidopa Health and Safety Executive (HSE) nin kay ñut'u allpa "ancha ñut'um, sapa p'unchaw k'anchaypi mana rikukuqmi", chaymi ch'uya rikch'akuq cuartoqa mana rikuchinchu wayrapas ch'uya kasqanta.
 
 Unay pacha samaykusqaqa **silicosis** (surq'an unquy) unquyta apamunmanmi, HSE "sinchi, mana kutichiy atina" nisqan surq'an unquy, "wiñaypaq mana atiyta, ñawpaqlla wañuyta ima apamunman" nisqan. **EPOC**-tapas (enfermedad pulmonar obstructiva crónica: unay bronquitis, enfisema ima) apamunmanmi, chaytaqa sayri pitayqa aswan millayman tukuchin. IARC, Organización Mundial de la Saludpa cáncer kamachiqnin, samaykusqa sílice cristalinata Grupo 1-pi churan, "runakunapaq carcinógeno".
 
@@ -99,7 +99,7 @@ HSE nin respiradorqa "sapa kutilla mana necesitakunchu" wayra hurquq wisq'asqa u
 
 - bolsakunata kichaspa utaq ñut'uta hich'aspa;
 - ñut'ukunata llasachispa unuman chaqruspa ima;
-- ch'akisqa esmalteta utaq bizcochota (ñawpaq ruphachiy) qaspaspa, lijaspa utaq kutaspa;
+- ch'akisqa esmalteta utaq bizcochota (ñawpaq ruphachiy) k'isuspa (raspaspa), lijaspa utaq kutaspa;
 - ima ch'aki pichaytapas ruraspa, utaq aspiradorata ch'usaqyachispa;
 - esmalteta pulverizaspa (cabinapi: uraypi qhaway).
 
@@ -121,7 +121,7 @@ Pampakunapi, mesakunapi, p'achakunapi tiyakuq ñut'u allpaqa sapa kuti kuyuchisq
 
 ### P'achakuna, mikhuy, makikuna
 
-- **Llamk'ana wasipaqlla p'achakunata churakuy**, sinchi awasqa telamanta, ñut'u allpata mana hap'iqta, sapa kutitaq t'aqsay (Utah sapa semana yuyaychan), huk p'achakunamanta t'aqasqa. HSE willan ñut'u allpayuq p'achaqa llamk'ay tukukuptinpas exposicionniykita qatinmi, chaymi wasiykipa huk cuartonkunaman manaraq yaykuspa p'achaykita tikranaykita yuyaychayku.
+- **Llamk'ana wasipaqlla p'achakunata churakuy**, sinchi awasqa telamanta, ñut'u allpata mana hap'iqta, sapa kutitaq t'aqsay (Utah sapa semana yuyaychan), huk p'achakunamanta t'aqasqa. HSE willan ñut'u allpayuq p'achaqa llamk'ay tukukuptinpas exposicionniykita qatinmi, chaymi wasiykipa huk cuartonkunaman manaraq yaykuspa p'achaykita hurquspa hukta churakunaykita yuyaychayku.
 - **Llamk'ana wasipi ama mikhuychu, ama ukyaychu, ama sayri pitaychu.** Digitalfire nisqanman hina, "cafeta wakichispaqa ama carbonato de bariota mesa azúcarwan pantachinkichu". Sapa mankata sutinwan qillqay.
 - **Makiykita mayllakuy** manaraq mikhuspa, ukyaspa, sayri pitaspa utaq bañoman rispa, silluykipa uranpipas pichay. Q'uñi unuta llamp'u jabóntawan llamk'achiy, mana raspaq pichanawanchu.
 
@@ -226,9 +226,9 @@ Bórax, ácido bórico, carbonato de sodio, potasa ima unupi chulluchikunku, cha
 - Esmaltasqa sañakunata kutaspaqa mana manchakuna anteojokunata churakuy. Ñut'ukunata hich'aspapas yuyaychaykum.
 - **Q'uñi horno ukhuman qhawaspa.** Hornokunaqa **infrarrojo** radiaciónta (mana rikuy atina ruphay) qunku, chaytaq "cataratakunata apamunman". IR-paq calificasqa anteojokunapa yanayaynin yuyaychasqaqa mana kaqllachu: 1.7-manta 3.0-kama (Universidad de Utah), 2.0-manta 5.0-kama (Universidad de Calgary). Yanayay 3 iskayninpa ukhunpim; qhawayniykipi ch'iqchikuna (manchas) rikhuriptinqa aswan yanata akllay.
 
-## Mana manchakunapaq willakuy hojata ñawiriy {#safety-data-sheets}
+## Seguridad datos p'anqata ñawiriy {#safety-data-sheets}
 
-**Mana manchakunapaq willakuy hojaqa** (SDS; mawk'akunaqa MSDS ninku) qhatuqpa qillqanmi, rantikunapa ima kasqanmanta, manchakuyninkunamanta, llamk'achiyninmanta ima. Sapa chawa materialpas, sapa rantikuna esmaltepas hukniyuq kananmi; rantikunapa p'anqanpi maskay utaq qhatuqta tapuy. 16 t'aqayuqmi, iskaytaq aswan chaniyuq:
+**Seguridad datos p'anqaqa** (SDS; mawk'akunaqa MSDS ninku) qhatuqpa qillqanmi, rantikunapa ima kasqanmanta, manchakuyninkunamanta, llamk'achiyninmanta ima. Sapa chawa materialpas, sapa rantikuna esmaltepas hukniyuq kananmi; rantikunapa p'anqanpi maskay utaq qhatuqta tapuy. 16 t'aqayuqmi, iskaytaq aswan chaniyuq:
 
 - **2 t'aqa, Manchakuy riqsichiy:** t'aqay, **willakuy simi**, "Peligro" hina, **pictogramakuna** (huch'uy willakuy siqikuna), manchakuy niykunapas.
 - **8 t'aqa, Exposición kamachiy, sapa runapa harkakuynin:** exposición límitekuna, necesitakuq **ingeniería kamachiykuna** (wayra puriy, wayra hurquy) churakunapaq harkakuy llamk'anakunapas.
@@ -239,7 +239,7 @@ Pictogramakuna manchakuy niykunapas **GHS**-manta (Sistema Globalmente Armonizad
 - **"Mana t'aqasqa" niyqa mana "mana manchakuq" niychu.** Pictogramayuq mana kaq tukusqa esmalteqa ch'akiptin sílice ñut'u allpatam ruranpuni.
 
 > [!NOTE]
-> Kay yachachiyqa willakusqa yuyaychaykunatam huñun, ichaqa mana materialpa mana manchakunapaq willakuy hojanpa, hornoykipa manualninpa, llaqtaykipa kamachiyninkunapa rantinchu. Kaypi ñawirisqaykimanta mana kaqlla kaptinkuqa, paykunata qatiy.
+> Kay yachachiyqa willakusqa yuyaychaykunatam huñun, ichaqa mana materialpa seguridad datos p'anqanpa, hornoykipa manualninpa, llaqtaykipa kamachiyninkunapa rantinchu. Kaypi ñawirisqaykimanta mana kaqlla kaptinkuqa, paykunata qatiy.
 
 ## Suyukunaman hina kamachisqa yuyaychaykuna {#official-guidance}
 

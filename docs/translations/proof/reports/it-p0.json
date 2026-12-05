@@ -1,0 +1,84 @@
+{
+  "language": "it",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona district, Bangladesh. XRF oxide values are expressed on an LOI-free calcined basis [base calcinata priva di LOI] (Mousharraf et al., 2011).",
+      "translated": "Argilla bianca caolinitica sedimentaria ricca di quarzo proveniente da Bijoypur nel distretto di Netrokona, Bangladesh. I valori degli ossidi XRF sono espressi su base calcinata priva di LOI (Mousharraf et al., 2011).",
+      "proposedFix": "Replace 'LOI' with 'perdita al fuoco (P.F.)' or 'P.F.' per it.md §2.1.",
+      "rationale": "Uses untranslated 'LOI' here while neighboring records write 'P.F.' or 'perdita al fuoco'; completely intelligible to ceramicists."
+    },
+    {
+      "id": "i18n-json:records:toxic-will-volatilize-at-1742-f-1ger4wq#306",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Toxic. Will volatilize at 1742 F (950 C) in reduction.",
+      "backTranslation": "Toxic. Volatilizes at 1742 F (950 C) [no degree symbols] in reduction.",
+      "translated": "Tossico. Volatilizza a 1742 F (950 C) in riduzione.",
+      "proposedFix": "Tossico. Volatilizza a 1742 °F (950 °C) in riduzione.",
+      "rationale": "Mirrors EN's missing degree symbols in #306, #333, #461, and #468; adding ° symbols would match it.md §1 formatting rules."
+    },
+    {
+      "id": "i18n-json:regions:this-limit-is-for-the-free-9amjv4#515",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The free silica in all the dust breathed in is limited to 0.3 mg/m³.",
+      "backTranslation": "Free silica in all inspired/inhaled dust [polvere inspirata] is limited to 0.3 [0,3] mg/m³.",
+      "translated": "La silice libera in tutta la polvere inspirata è limitata a 0,3 mg/m³.",
+      "proposedFix": "Prefer 'polvere inalata' or 'polvere respirata' to match it.md §2.7.",
+      "rationale": "Uses 'inspirata' instead of 'inalata'/'respirata'; meaning is accurate and clearly distinguished from the respirable fraction in the preceding sentence."
+    },
+    {
+      "id": "i18n-json:safety:the-national-emergency-service-the-call-som5kv#700",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "It reaches the police, the fire service and an ambulance, as the government''s entry in an ITU list describes it.",
+      "backTranslation": "Reaches police, fire brigade, and an ambulance, as described by the government's entry in an ITU [UIT] list.",
+      "translated": "Raggiunge la polizia, i vigili del fuoco e un’ambulanza, come lo descrive la voce del governo in un elenco dell’UIT.",
+      "proposedFix": "Standardize on 'ITU' (used in #710 and #711) or 'UIT' across all three entries.",
+      "rationale": "Uses Italian acronym 'UIT' here while #710 and #711 use 'ITU'; both refer unambiguously to the International Telecommunication Union."
+    },
+    {
+      "id": "mail:mail:SECOND_STEP_UNFINISHED.text#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Resetting your password by email shuts that person out: any sign-in they started ends, the password they know stops working, and codes work again.",
+      "backTranslation": "Resetting the password via email puts an end to all this: that person's incomplete sign-ins end, that person no longer has the password, and codes start working again.",
+      "translated": "Reimpostare la password via email mette fine a tutto questo: gli accessi non completati di quella persona terminano, quella persona non ha più la password e i codici tornano a funzionare.",
+      "proposedFix": "... la password che conosce smette di funzionare e i codici tornano a funzionare.",
+      "rationale": "Slightly looser phrasing ('quella persona non ha più la password' vs 'the password they know stops working'), while the security remediation remains clear."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Follow your kiln's manual and local fire code; if you are unsure, allow 18 inches from any wall and 3 feet from anything that can burn.",
+      "backTranslation": "[infinitive] Follow the kiln manual and local fire codes; if in doubt, leave 18 inches [18 pollici] from any wall and 3 feet [3 piedi] from anything that can burn.",
+      "translated": "Seguire il manuale del forno e le norme antincendio locali; in caso di dubbio, lasciare 18 pollici da qualsiasi parete e 3 piedi da tutto ciò che può bruciare.",
+      "proposedFix": "Optionally repeat '(46 cm)' and '(0,9 m)' in the summary sentence (also in safe-mixing #832) for Italian readers scanning only the takeaway.",
+      "rationale": "Metric equivalents appear in the immediately preceding sentence, mirroring EN structure; repeating them would aid quick scanning."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823-ir-spacing",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\"",
+      "backTranslation": "Infrared light, which cannot be seen, \"starts at 752°F (400°C)\" [«inizia a 752°F (400°C)»]",
+      "translated": "La luce infrarossa, che non si vede, «inizia a 752°F (400°C)»",
+      "proposedFix": "«inizia a 752 °F (400 °C)»",
+      "rationale": "Mirrors EN's missing space before ° inside the direct quote; it.md §1 specifies a space before °C and °F."
+    }
+  ]
+}

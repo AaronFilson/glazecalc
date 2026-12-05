@@ -7,7 +7,7 @@ lead: 6 sessies vir 'n klas of studiegroep, van grondstowwe en triaksiale teëls
 
 Hierdie pakket is vir enigiemand wat glasuurberekening onderrig: 'n skool, 'n ateljeeklas, 'n studiegroep van werkende pottebakkers, of 'n pottebakker wat alleen leer. Dit het ses sessies, en elkeen het sy doelwitte, wat om voor te berei, 'n uitgewerkte voorbeeld met regte grondstowwe, hoe om dit in Glazecalc te doen, 'n werkblad en vrae om te toets.
 
-Die volgorde van die sessies volg 'n gepubliseerde studiegroep: die 陶磁器釉薬技術研究会 (keramiekglasuur-studiegroep) van die Ibaraki Prefectural Industrial Technology Center in Japan, wat in 2015 ses sessies vir 12 jong pottebakkers aangebied en in sy navorsingsverslag daaroor verslag gedoen het. Sy opvolgkursus by die Kasama-kollege vir keramiekkuns het drie teëlopdragte van 42, 90 en 78 glasuurs gestel, elk gebak in oksidasie en in reduksie. **Glazecalc is nie met die sentrum of die kollege verbonde nie.** Ons volg die volgorde van hul gepubliseerde uiteensetting, en voer dit hieronder aan; die teks, voorbeelde en werkblaaie hier is ons eie. Kursusse in ander lande leer dieselfde stappe in byna dieselfde volgorde: Bilecik Şeyh Edebali University se SCT305 in Turkye, Glendale Community College se ART 195 in die VSA, die Rynland-Palts-leerplan vir keramiekskole in Duitsland, en 李堅萍 se 2006-artikel vir onderwysers in Taiwan.
+Die volgorde van die sessies volg 'n gepubliseerde studiegroep: die 陶磁器釉薬技術研究会 (keramiekglasuur-studiegroep) van die Ibaraki Prefectural Industrial Technology Center in Japan, wat in 2015 ses sessies vir 12 jong pottebakkers aangebied en in sy navorsingsverslag daaroor verslag gedoen het. Sy opvolgkursus by die Kasama-kollege vir keramiekkuns het drie teëlopdragte van 42, 90 en 78 glasure gestel, elk gebak in oksidasie en in reduksie. **Glazecalc is nie met die sentrum of die kollege verbonde nie.** Ons volg die volgorde van hul gepubliseerde uiteensetting, en voer dit hieronder aan; die teks, voorbeelde en werkblaaie hier is ons eie. Kursusse in ander lande leer dieselfde stappe in byna dieselfde volgorde: Bilecik Şeyh Edebali University se SCT305 in Turkye, Glendale Community College se ART 195 in die VSA, die Rynland-Palts-leerplan vir keramiekskole in Duitsland, en 李堅萍 se 2006-artikel vir onderwysers in Taiwan.
 
 Table: Die ses sessies
 Label: Die ses sessies
@@ -29,7 +29,7 @@ Label: Die ses sessies
 - Om 'n werkblad of 'n teëlkaart te druk, druk hierdie bladsy vanuit die blaaier. Om resepte, mengings en notas te stoor, is 'n gratis rekening nodig.
 
 > [!WARNING]
-> Sessies 1, 3 en 6 is laboratoriumwerk: droë grondstowwe weeg en bak. Lees [Gewoontes wat die meeste saak maak](/guides/safe-mixing#habits) voordat iemand 'n grondstof weeg. Droë glasuurstof is die grootste gevaar.
+> Sessies 1, 3 en 6 is laboratoriumwerk: droë grondstowwe weeg en bak. Lees [Gewoontes wat die meeste saak maak](/guides/safe-mixing#habits) voordat iemand 'n grondstof weeg. Droë glasuretof is die grootste gevaar.
 
 ## Sessie 1: Grondstowwe en triaksiale teëls {#materials}
 
@@ -179,7 +179,7 @@ Label: 'n Seger-formule
 
 - Die vloeimiddels tel op tot 1: dit is die reël van die formule. Elke ander getal is mol vir elke mol vloeimiddels.
 - Silika tot alumina is 3,45 ÷ 0,43, ongeveer 8: 'n tipiese blink glasuur.
-- Kalsium is die meeste van die vloeimiddel, soos in die meeste Japannese kalkglasuurs (石灰釉).
+- Kalsium is die meeste van die vloeimiddel, soos in die meeste Japannese kalkglasure (石灰釉).
 
 'n Grafiek met silika dwarsoor en alumina op plaas elke glasuur as 'n punt. Seger se toetse en Stull se grafiek van 1912 is van hierdie soort, en 'n 釉性状図 kaart 'n klas se eie gebakte teëls daarop. Glazecalc se resepbladsy teken die Stull-grafiek, en hierdie glasuur sit in sy helder gebied. Stull se gebiede kom van sy eie vloeimiddels en bak: 'n riglyn, nie 'n voorspelling nie. Die [teëlrooster](#tile-maps) hieronder laat 'n klas sy eie grafiek teken by sy eie bak.
 
@@ -321,7 +321,7 @@ Label: Werkblad 5
 ## Sessie 6: Die kleiliggaam en glasuurfoute {#body-and-defects}
 
 > [!WARNING]
-> 'n Gebakte glasuur kan metale in kos en drank vrystel, en dit kan perfek lyk terwyl dit dit doen. Glasuurs met baie barium of met koper, en enige glasuur met lood, kan uitloog. Net 'n laboratorium-uitlogingstoets van die gebakte pot wys wat dit vrystel; geen berekening kan dit nie. Lees [Voedselveiligheid](/guides/glazing-basics#food-safety) en [Grondstowwe wat die meeste sorg verg](/guides/safe-mixing#materials).
+> 'n Gebakte glasuur kan metale in kos en drank vrystel, en dit kan perfek lyk terwyl dit dit doen. Glasure met baie barium of met koper, en enige glasuur met lood, kan uitloog. Net 'n laboratorium-uitlogingstoets van die gebakte pot wys wat dit vrystel; geen berekening kan dit nie. Lees [Voedselveiligheid](/guides/glazing-basics#food-safety) en [Grondstowwe wat die meeste sorg verg](/guides/safe-mixing#materials).
 
 ### Doelwitte
 
@@ -356,7 +356,7 @@ Label: Foute
 
 ### In Glazecalc
 
-1. Lees op die [resepbladsy](/recipe) die **Perke**-paneel vir een van jou glasuurs, en sy berekende uitsetting.
+1. Lees op die [resepbladsy](/recipe) die **Perke**-paneel vir een van jou glasure, en sy berekende uitsetting.
 2. Kopieer die resep, ruil 'n deel van die veldspaat vir kalksteen, en vergelyk die twee: watter kant toe het die uitsetting beweeg?
 
 ### Werkblad
@@ -377,7 +377,7 @@ Label: Werkblad 6
 
 ## Teëlkaarte om te druk {#tile-maps}
 
-### Triaksiale kaart: 42 glasuurs
+### Triaksiale kaart: 42 glasure
 
 Twee driehoeke van 21 teëls, uit Mengings se uitleg met 6 rye: teël 1 bo-aan (veldspaat), die onderste ry van kalksteen (links) tot silika (regs). Driehoek II is driehoek I met 1 g rooi ysteroksied bo-op elke 100 g, wat in reduksie na seladon (青磁) neig. Gebak in oksidasie en reduksie is dit 84 teëls. Hoeveelhede is gram per 100 g.
 
@@ -408,7 +408,7 @@ Label: Triaksiale kaart
 | 20       | 41        |        0 |        18 |     72 |      10 |       |       |        |        |
 | 21       | 42        |        0 |         0 |     90 |      10 |       |       |        |        |
 
-### Seger-rooster: 24 glasuurs
+### Seger-rooster: 24 glasure
 
 Elke teël het dieselfde vloeimiddels, 0,2 KNaO en 0,8 CaO, van 福島長石 en kalksteen. Alumina neem toe teen die rye van die rooster af, en silika neem toe dwarsoor die kolomme. Die resepte is uitgewerk volgens die metode van sessie 5; Glazecalc se Seger-formule van elkeen kom binne 0,01 van sy alumina en 0,06 van sy silika. Merk elke teël op 'n grafiek van silika teen alumina, en teken jou eie gebiede: mat, blink, onderbak, loop.
 
@@ -448,7 +448,7 @@ Glazecalc se Mengings maak driehoeke en vierkante van 3 tot 66 teëls, nie hierd
 
 - 吉田博和, 吉田彩美, 寺門秀人, [陶磁器釉薬技術研究会](https://www.itic.pref.ibaraki.jp/publication/doc/research/h27/vol44_26.pdf), 茨城県工業技術センター研究報告 第44号 (2015): die ses sessies.
 - 茨城県工業技術センター, [陶磁器釉薬技術研究会](https://www.itic.pref.ibaraki.jp/publication/doc/result/h27/H27_3-21.pdf), 平成27年 成果集: die sessies se datums en onderwerpe.
-- 茨城県産業技術イノベーションセンター, [陶磁器用釉薬に関する研修](https://www.itic.pref.ibaraki.jp/publication/doc/result/r1/R1_4-05.pdf), 令和元年 成果集: die opvolgkursus se opdragte van 42, 90 en 78 glasuurs in oksidasie en reduksie.
+- 茨城県産業技術イノベーションセンター, [陶磁器用釉薬に関する研修](https://www.itic.pref.ibaraki.jp/publication/doc/result/r1/R1_4-05.pdf), 令和元年 成果集: die opvolgkursus se opdragte van 42, 90 en 78 glasure in oksidasie en reduksie.
 - 岡部弘文, [釉薬計算プログラムの開発](https://www.itic.pref.ibaraki.jp/publication/doc/research/h16/vol33-20.pdf), 茨城県工業技術センター研究報告 vol33 (2005): die sentrum se eie berekeningsprogram.
 - Bilecik Şeyh Edebali University, [SCT305 course information](https://ebs.bilecik.edu.tr/pdf/dersbilgigetir/333775): die Seger-formule in weke 5, 6 en 8.
 - 李堅萍, [國立臺北教育大學學報 19(2), 2006, pp. 51–68](https://jepr.ntue.edu.tw/var/file/63/1063/img/1141/19-2-18.pdf): glasuurberekening vir skoolonderwysers in Taiwan.

@@ -34,7 +34,7 @@ Recepte išvardytos žaliavos, pavyzdžiui, lauko špatas{{en: feldspar}}, kreid
 
 **Šlikeris**{{en: slip}} – tai vandenyje išmaišytas molis, naudojamas liejimui, jungimui ar dekoravimui. **Angobas**{{en: engobe}} – į šlikerį panaši, dažnai spalvota danga, kurioje daugiau ne molio žaliavų. **Poglazūriniai dažai**{{en: underglaze}} – tai spalvotas šlikeris ar oksidų dekoras, paprastai padengiamas skaidria glazūra.
 
-Nedegti dirbiniai yra **nedegti dirbiniai**{{en: greenware}} (šaltiniai nesutaria, ar šis žodis apima visus nedegtus dirbinius, ar tik sausus). Džiūdami jie tampa **odos kietumo**{{en: leather-hard}}: sustingę, bet dar šiek tiek drėgni – metas apdailinti ir lipdyti ąsas; tada **visiškai išdžiūvę**{{en: bone dry}}: be laisvo vandens, labai trapūs ir paruošti degti.
+Nedegti dirbiniai yra **nedegti dirbiniai**{{en: greenware}} (šaltiniai nesutaria, ar šis žodis apima visus nedegtus dirbinius, ar tik sausus). Džiūdami jie tampa **odos kietumo**{{en: leather-hard}}: sustingę, bet dar šiek tiek drėgni – metas apdailinti ir lipdyti ąsas; tada **visiškai išdžiuvę**{{en: bone dry}}: be laisvo vandens, labai trapūs ir paruošti degti.
 
 ### Du degimai
 
@@ -46,7 +46,7 @@ Label: Kaip biskvitas keičia glazūravimą
 | Biskvitas                                          | Kas vyksta                                                           |
 | -------------------------------------------------- | -------------------------------------------------------------------- |
 | Nepakankamai išdegtas, labai sugeriantis           | Glazūra užnešama per storai, paskui suskilinėja ir susitraukia       |
-| Perdegtas, tankus                                  | Merkimas ir džiūvimas trunka ilgiau                                  |
+| Perdegtas, tankus                                  | Merkimas ir džiuvimas trunka ilgiau                                  |
 | Išdegtas karščiau arba ilgiau išlaikytas viršūnėje | Dabar išdega daugiau dujų, todėl vėliau pro glazūrą jų išeina mažiau |
 
 Potclays, Jungtinės Karalystės tiekėjas, aprašo biskvitinį degimą iki maždaug {{1000 °C; 1832 °F}}, apie piroskopą 06. Remdamiesi šiais šaltiniais kartu, pirmam biskvitiniam degimui siūlome piroskopus 06–04: {{1828–1945 °F; 998–1063 °C}} Ortono vidutine sparta.
@@ -390,7 +390,7 @@ Blizgi, šilko blizgesio ir matinė
 : Atspindinti šviesą ir lygi; prislopinto žvilgesio; blanki.
 
 Nedegti dirbiniai
-: Neišdegti dirbiniai: odos kietumo, kai sustingę, bet drėgni, visiškai išdžiūvę, kai nebelieka laisvo vandens.
+: Neišdegti dirbiniai: odos kietumo, kai sustingę, bet drėgni, visiškai išdžiuvę, kai nebelieka laisvo vandens.
 
 Šilumos poveikis
 : Bendras temperatūros ir laiko poveikis krosnyje; tai, ką matuoja piroskopai.

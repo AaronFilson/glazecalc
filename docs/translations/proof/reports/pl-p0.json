@@ -1,0 +1,73 @@
+{
+  "language": "pl",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:raw-virginia-kyanite-concentrate-92-98-1btk0qv#441",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its bladed crystals interlock to boost green strength and irreversibly expand on converting to mullite around 1200–1450 °C, offsetting body shrinkage and improving thermal-shock resistance in sculpture, raku, flameware and kiln-wash recipes.",
+      "backTranslation": "Raw kyanite concentrate from Virginia (92–98 % Al2O3·SiO2 with 2–8 % quartz). Its bladed/platy crystals interlock, increasing unfired strength, and irreversibly expand during conversion to mullite around 1200–1450 °C, offsetting body [masa] shrinkage and improving thermal shock resistance in sculpture, raku, flameware/refractory vessels, and kiln-shelf washes [masy ochronne na półki].",
+      "translated": "Surowy koncentrat cyjanitu z Wirginii (92–98 % Al2O3·SiO2 z 2–8 % kwarcu). Jego płytkowate kryształy zazębiają się, zwiększając wytrzymałość w stanie niewypalonym, i nieodwracalnie rozszerzają podczas przemiany w mulit około 1200–1450 °C, równoważąc skurcz masy i poprawiając odporność na szok termiczny w rzeźbie, raku, naczyniach ogniotrwałych i masach ochronnych na półki.",
+      "proposedFix": "Surowy koncentrat cyjanitu z Wirginii (92–98 % Al2O3·SiO2 z 2–8 % kwarcu). Jego płytkowate kryształy zazębiają się, zwiększając wytrzymałość w stanie niewypalonym, i nieodwracalnie rozszerzają podczas przemiany w mulit około 1200–1450 °C, równoważąc skurcz masy i poprawiając odporność na szok termiczny w rzeźbie, raku, naczyniach ogniotrwałych i recepturach pobiałek na płyty piecowe.",
+      "rationale": "Uses 'masach ochronnych na półki' where pl.md §2.4 prefers 'pobiałka' for kiln wash and 'płyta piecowa' for kiln shelf."
+    },
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang province used in northern Thai stoneware bodies [masy] and wood-ash celadon glazes. Contains more free quartz and potassium oxide than washed European porcelain clay [glinka porcelanowa].",
+      "translated": "Tajski kaolin z prowincji Lampang stosowany w północnotajskich masach kamionkowych i szkliwach celadonowych na popiele drzewnym. Zawiera więcej wolnego kwarcu i tlenku potasu niż płukana europejska glinka porcelanowa.",
+      "proposedFix": "Tajski kaolin z prowincji Lampang stosowany w północnotajskich masach kamionkowych i szkliwach celadonowych na popiele drzewnym. Zawiera więcej wolnego kwarcu i tlenku potasu niż szlamowany europejski kaolin.",
+      "rationale": "Uses 'płukana europejska glinka porcelanowa' where pl.md §2.2 prefers 'kaolin szlamowany' for washed china clay."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\", and the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection.",
+      "backTranslation": "Infrared radiation, which cannot be seen, 'begins at 752°F (400°C)', and according to Ceramic Arts Network, [impersonal: należy] always look into a kiln heated above that temperature with eye protection.",
+      "translated": "Podczerwień, której nie widać, „zaczyna się od 752°F (400°C)”, a według Ceramic Arts Network do pieca rozgrzanego powyżej tej temperatury należy zaglądać zawsze z ochroną oczu.",
+      "proposedFix": "Podczerwień, której nie widać, „zaczyna się od 752 °F (400 °C)”, a według Ceramic Arts Network do pieca rozgrzanego powyżej tej temperatury należy zaglądać zawsze z ochroną oczu.",
+      "rationale": "Copies the English source's missing space before °F and °C ('752°F (400°C)') instead of pl.md §1 no-break space rule."
+    },
+    {
+      "id": "guide:safe-mixing:materials#833",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Group 2B \"possibly carcinogenic to humans\"",
+      "backTranslation": "Group 2B 'possibly carcinogenic to humans'",
+      "translated": "grupa 2B „możliwie rakotwórczy dla ludzi”",
+      "proposedFix": "grupa 2B „przypuszczalnie rakotwórczy dla ludzi”",
+      "rationale": "Uses 'możliwie rakotwórczy' where pl.md §2.7 cites CIOP wording 'przypuszczalnie rakotwórczy' for IARC Group 2B."
+    },
+    {
+      "id": "famous-glaze:ababi-basalt-glaze:safety#838",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Lead-free glaze formula; zinc-bearing crystalline/matte glazes can release zinc under strong food acids and should be leach-tested before use on food-contact surfaces. Raw basalt, feldspar, silica, and kaolin dusts contain respirable crystalline silica; wear a respirator when mixing dry ingredients.",
+      "backTranslation": "Lead-free recipe [receptura]; zinc-containing crystalline and matte glazes can/may release zinc under strong food acids and should be tested for leaching [wymywanie] before use on food-contact surfaces. Dusts of raw basalt, feldspar, silica, and kaolin contain respirable crystalline silica; when mixing dry ingredients [impersonal: należy] wear a respiratory half-mask [półmaska oddechowa].",
+      "translated": "Receptura bezołowiowa; szkliwa krystaliczne i matowe zawierające cynk mogą uwalniać cynk pod wpływem silnych kwasów spożywczych i powinny być badane pod kątem wymywania przed użyciem na powierzchniach mających kontakt z żywnością. Pyły surowego bazaltu, skalenia, krzemionki i kaolinu zawierają respirabilną krzemionkę krystaliczną; podczas mieszania suchych składników należy nosić półmaskę oddechową.",
+      "proposedFix": "Receptura bezołowiowa; szkliwa krystaliczne i matowe zawierające cynk mogą uwalniać cynk pod wpływem silnych kwasów spożywczych i powinny być badane pod kątem uwalniania metali przed użyciem na powierzchniach mających kontakt z żywnością. Pyły surowego bazaltu, skalenia, krzemionki i kaolinu zawierają respirabilną krzemionkę krystaliczną; podczas mieszania suchych składników należy nosić półmaskę filtrującą.",
+      "rationale": "Uses 'półmaskę oddechową' and 'wymywania' where pl.md §2.7 prefers 'półmaskę filtrującą' and 'uwalniania metali'."
+    },
+    {
+      "id": "famous-glaze:talavera-poblana:safety#858",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historic Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and offers no lead material or mixable lead recipe. Lead compounds are toxic to handle, breathe, or fire, and lead glazes can leach into food and drink.",
+      "backTranslation": "Historical Talavera Poblana glaze is based on lead oxide (26.0% PbO in the cited analysis of white glaze from Puebla). Glazecalc presents its analysis exclusively as history and offers no lead raw materials or lead recipe [receptura] to mix. Lead compounds are toxic by contact, inhalation, and firing, and lead glazes can/may release lead into food and drinks.",
+      "translated": "Historyczne szkliwo Talavera Poblana opiera się na tlenku ołowiu (26,0% PbO w cytowanej analizie białego szkliwa z Puebli). Glazecalc przedstawia jego analizę wyłącznie jako historię i nie oferuje surowców ołowiowych ani receptury ołowiowej do rozrobienia. Związki ołowiu są toksyczne przy kontakcie, wdychaniu i wypalaniu, a szkliwa ołowiowe mogą uwalniać ołów do żywności i napojów.",
+      "proposedFix": "Historyczne szkliwo Talavera Poblana opiera się na tlenku ołowiu (26,0 % PbO w cytowanej analizie białego szkliwa z Puebli). Glazecalc przedstawia jego analizę wyłącznie jako historię i nie oferuje surowców ołowiowych ani receptury ołowiowej do rozrobienia. Związki ołowiu są toksyczne przy kontakcie, wdychaniu i wypalaniu, a szkliwa ołowiowe mogą uwalniać ołów do żywności i napojów.",
+      "rationale": "Missing space before '%' ('26,0% PbO') relative to pl.md §1 GUM spacing rule ('26,0 %')."
+    }
+  ]
+}

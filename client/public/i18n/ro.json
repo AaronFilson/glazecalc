@@ -64,7 +64,7 @@
     "tryCalculator": "Încercați calculatorul"
   },
   "trial": {
-    "label": "Perioada dumneavoastră de probă",
+    "label": "Perioada dvs. de probă",
     "trying": "Încercați Glazecalc sub numele <strong>{name}</strong>. Lucrările dumneavoastră se păstrează până la {date}.",
     "keep": "Creați un cont pentru a le păstra",
     "discard": "Renunțați la perioada de probă",

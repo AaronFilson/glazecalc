@@ -423,10 +423,10 @@ Table: Temperaturat e tharjes paraprake (candling)
 
 ### Grafikët e kontrolluesit
 
-Një **kontrollues** {{en: controller}} është një njësi elektronike që e pjek furrën përmes një **grafiku** {{en: schedule}}: një listë **segmentesh**, secili një shpejtësi ngjitjeje (**rampa**), një temperaturë objektiv dhe një mbajtje opsionale. Më poshtë janë dy paracillësime nga kontrolluesit DynaTrol të L&L dhe Bartlett, dhe një grafik i publikuar nga Digitalfire. «Piku» është temperatura e vetë kontrolluesit për konin që zgjidhni: për konin 04 është {{1926 °F; 1052 °C}}, dhe për konin 06, {{1819 °F; 993 °C}}.
+Një **kontrollues** {{en: controller}} është një njësi elektronike që e pjek furrën përmes një **grafiku** {{en: schedule}}: një listë **segmentesh**, secili një shpejtësi ngjitjeje (**rampa**), një temperaturë objektiv dhe një mbajtje opsionale. Më poshtë janë dy paracilësime nga kontrolluesit DynaTrol të L&L dhe Bartlett, dhe një grafik i publikuar nga Digitalfire. «Piku» është temperatura e vetë kontrolluesit për konin që zgjidhni: për konin 04 është {{1926 °F; 1052 °C}}, dhe për konin 06, {{1819 °F; 993 °C}}.
 
-Table: Paracillësimet e biskuitit të L&L dhe Bartlett
-Label: Paracillësimet e biskuitit
+Table: Paracilësimet e biskuitit të L&L dhe Bartlett
+Label: Paracilësimet e biskuitit
 
 | Segmenti                    |                                                   Ngjitje deri |               Slow Bisque |            Fast Bisque |
 | --------------------------- | -------------------------------------------------------------: | ------------------------: | ---------------------: |
@@ -437,7 +437,7 @@ Label: Paracillësimet e biskuitit
 | 5                           |                                                           Piku |      {{80 °F/h; 44 °C/h}} |  {{108 °F/h; 60 °C/h}} |
 | Koha e ngrohjes, furrë bosh |                                                                | Rreth 13 orë ose më shumë |       Rreth 10–11½ orë |
 
-Kohët e L&L janë «për furrat bosh më të shpejta të mundshme»; një furrë e ngarkuar mund të zgjasë deri katër herë më shumë, dhe çdo mbajtje që shtoni është punë termike shtesë që paracillësimet nuk e llogaritin. L&L këshillon Slow Bisque, me parangrohje prej 2–3 orësh ose më gjatë, për enë të mëdha ose të lagështa, dhe paralajmëron kundër pjekjes së shpejtë, e cila «mund të shkaktojë defekte si vrima gjilpëre, çarje dhe djegie të pamjaftueshme».
+Kohët e L&L janë «për furrat bosh më të shpejta të mundshme»; një furrë e ngarkuar mund të zgjasë deri katër herë më shumë, dhe çdo mbajtje që shtoni është punë termike shtesë që paracilësimet nuk e llogaritin. L&L këshillon Slow Bisque, me parangrohje prej 2–3 orësh ose më gjatë, për enë të mëdha ose të lagështa, dhe paralajmëron kundër pjekjes së shpejtë, e cila «mund të shkaktojë defekte si vrima gjilpëre, çarje dhe djegie të pamjaftueshme».
 
 Table: Biskuiti BQ1000 i Digitalfire, rreth konit 06
 Label: Digitalfire BQ1000
@@ -470,8 +470,8 @@ Pjekja e glazurës e shkrin glazurën në qelq mbi biskuitin. Shumica e glazurav
 
 ### Grafikët e kontrolluesit
 
-Table: Paracillësimet e glazurës të L&L dhe Bartlett
-Label: Paracillësimet e glazurës
+Table: Paracilësimet e glazurës të L&L dhe Bartlett
+Label: Paracilësimet e glazurës
 
 | Segmenti                    |               Ngjitje deri |             Slow Glaze |             Fast Glaze |
 | --------------------------- | -------------------------: | ---------------------: | ---------------------: |
@@ -481,7 +481,7 @@ Label: Paracillësimet e glazurës
 | Koha e ngrohjes, furrë bosh |                            |        Rreth 6½–7½ orë |          Rreth 3–4 orë |
 
 Table: Ku mbarojnë segmentet 2 dhe 3, sipas konit (L&L dhe Bartlett)
-Label: Objektivat e paracillësimeve
+Label: Objektivat e paracilësimeve
 
 | Koni |    Segmenti 2 mbaron |                 Piku |
 | ---- | -------------------: | -------------------: |

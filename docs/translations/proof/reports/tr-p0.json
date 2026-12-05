@@ -1,0 +1,260 @@
+{
+  "language": "tr",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:silica.statesLabel#74",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Limits set by states in {region}",
+      "backTranslation": "Limits set by states in the {region} region",
+      "translated": "{region} bölgesinde eyaletlerin koyduğu sınırlar",
+      "proposedFix": "Eyaletlerin koyduğu sınırlar: {region}",
+      "rationale": "Calling a federal country '{region} bölgesinde' ('in the {region} region') reads awkwardly and breaks the colon-label pattern mandated by tr.md L151–153 and used across all other {region} labels in guides/tr.json."
+    },
+    {
+      "id": "i18n-json:guides:food.category.krMedium#111",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Other pieces that can be filled, from 1.1 L to under 3 L",
+      "backTranslation": "Other fillable vessels, between 1.1 L and under 3 L",
+      "translated": "Doldurulabilen diğer kaplar, 1,1 L ile 3 L’nin altı arasında",
+      "proposedFix": "Doldurulabilen diğer kaplar, 1,1 L veya daha fazla, 3 L’den az",
+      "rationale": "'1,1 L ile 3 L’nin altı arasında' is awkward and less explicit about the inclusive lower boundary than the clear phrasing used in food.category.jpLarge ('1,1 L veya daha fazla, 3 L’den az')."
+    },
+    {
+      "id": "i18n-json:guides:food.category.vnMedium#131",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Deep pieces for holding food, from 1100 mL to under 3000 mL",
+      "backTranslation": "Deep pieces for holding food, between 1100 mL and less than 3000 mL",
+      "translated": "Yiyecek tutmak için derin parçalar, 1100 mL ile 3000 mL’den az arası",
+      "proposedFix": "Yiyecek tutmak için derin parçalar, 1100 mL veya daha fazla, 3000 mL’den az",
+      "rationale": "'1100 mL ile 3000 mL’den az arası' is ungrammatical Turkish ('ile ...-den az arası'); aligning with food.category.jpLarge makes both boundaries grammatical and explicit."
+    },
+    {
+      "id": "i18n-json:recipe:limits.notes.glazecalc#237",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The figures the app warns at when it swaps materials: boron, alumina, soda and potash, and magnesia at low fire.",
+      "backTranslation": "Values the app warns about when swapping raw materials: boron, alumina, sodium and potassium, magnesia at low fire.",
+      "translated": "Uygulamanın hammaddeleri değiştirirken uyardığı değerler: bor, alümina, sodyum ve potasyum, düşük ısıda magnezya.",
+      "proposedFix": "Uygulamanın hammaddeleri değiştirirken uyardığı değerler: bor, alümina, sodyum ve potasyum, düşük ısıda magnezyum.",
+      "rationale": "Uses 'magnezya' instead of glossary term 'magnezyum' (tr.md L428: magnesium, magnesia (MgO) → magnezyum; compare checks.magnesia)."
+    },
+    {
+      "id": "i18n-json:records:an-old-us-potash-feldspar-that-1xt7e2g#286",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "An old US potash feldspar that has been unavailable since at least the 1990s. NM Clay names G-200 EU as a substitute for Oxford; a current potash feldspar plus a little silica comes closest, since Oxford is lower in alkali and higher in silica.",
+      "backTranslation": "An old US potassium feldspar unavailable since at latest the 1990s. NM Clay recommends G-200 EU in place of Oxford; since Oxford had lower alkali and higher silica, a current potassium feldspar with a bit of silica gives the closest result.",
+      "translated": "En geç 1990’lardan beri bulunmayan eski bir ABD potasyum feldspatı. NM Clay, Oxford yerine G-200 EU’yu öneriyor; Oxford’un alkalisi daha düşük ve silisi daha yüksek olduğundan, en yakın sonucu güncel bir potasyum feldspat ile biraz silis verir.",
+      "proposedFix": "En azından 1990’lardan beri bulunmayan eski bir ABD potasyum feldspatı. NM Clay, Oxford yerine G-200 EU’yu öneriyor; Oxford’un alkalisi daha düşük ve silisi daha yüksek olduğundan, en yakın sonucu güncel bir potasyum feldspat ile biraz silis verir.",
+      "rationale": "'En geç 1990’lardan beri' is unidiomatic ('en geç' does not collocate naturally with 'beri') for 'since at least the 1990s'; 'En azından 1990’lardan beri' is natural and unambiguous."
+    },
+    {
+      "id": "i18n-json:records:contains-crystalline-silica-and-unwashed-ash-75yj9q#437",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Contains crystalline silica, and unwashed ash is caustic when wet; wear gloves and avoid breathing the dust.",
+      "backTranslation": "Contains crystalline silica, and unwashed ash is caustic when wet; wear gloves and avoid breathing its dust.",
+      "translated": "Kristal silis içerir ve yıkanmamış kül ıslakken yakıcıdır; eldiven takın ve tozunu solumaktan kaçının.",
+      "proposedFix": "Kristal silika içerir ve yıkanmamış kül ıslakken yakıcıdır; eldiven takın ve tozunu solumaktan kaçının.",
+      "rationale": "Uses 'Kristal silis' instead of glossary term 'Kristal silika' (tr.md L325, L629) used consistently in all other material hazard records."
+    },
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Contains higher free quartz and potassium oxide compared to washed European china clay.",
+      "translated": "Lampang Eyaleti’nden gelen, kuzey Tayland stoneware bünyelerinde ve odun külü seladon sırlarında kullanılan Tayland kaoleni. Yıkanmış Avrupa porselen kiline kıyasla daha yüksek serbest kuvars ve potasyum oksit içerir.",
+      "proposedFix": "Lampang Eyaleti’nden gelen, kuzey Tayland stoneware bünyelerinde ve odun külü seladon sırlarında kullanılan Tayland kaoleni. Yıkanmış Avrupa kaolenine kıyasla daha yüksek serbest kuvars ve potasyum içerir.",
+      "rationale": "Translates 'china clay' as 'porselen kili' instead of glossary-mandated 'kaolen' (tr.md L440: 'china clay' → 'kaolen')."
+    },
+    {
+      "id": "i18n-json:records:historical-biogenic-amorphous-silica-ash-produced-1nm3qs6#446",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying the high-silica backbone of traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are from XRF analysis of one sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "backTranslation": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks; forms the high-silica backbone of traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are taken from XRF analysis of a single Vietnamese rice husk ash sample (Pham et al., 2017).",
+      "translated": "Tarihî: Vietnam pirinç kavuzlarının yakılmasıyla üretilen biyojenik amorf silika külü; geleneksel Bát Tràng men tro ve men rạn kül sırlarının yüksek silikalı omurgasını oluşturur. Doğal kül partiden partiye değişir; oksit değerleri tek bir Vietnam pirinç kavuzu külü örneğinin XRF analizinden alınmıştır (Pham et al., 2017).",
+      "proposedFix": "Tarihî: Vietnam pirinç kavuzlarının yakılmasıyla üretilen biyojenik amorf silika külü; geleneksel Bát Tràng men tro ve men rạn kül sırlarının yüksek silisli omurgasını oluşturur. Doğal kül partiden partiye değişir; oksit değerleri tek bir Vietnam pirinç kavuzu külü örneğinin XRF analizinden alınmıştır (Pham et al., 2017).",
+      "rationale": "Uses 'yüksek silikalı' for the glaze oxide 'high-silica' instead of glossary term 'silis' ('yüksek silisli', tr.md L421); 'amorf silika' in the same sentence is correct per tr.md L629."
+    },
+    {
+      "id": "i18n-json:records:high-iron-volcanic-basalt-quarry-powder-xtnndc#449",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-iron volcanic basalt quarry powder from Ababi, Karangasem Regency, Bali, Indonesia, used raw as the primary colorant, flux, and silica-alumina source in Indonesian Cone 8–10 basalt stoneware glazes. XRF oxide analysis and ignition loss are from Sundari et al. (2024), Table 3.",
+      "backTranslation": "High-iron volcanic basalt quarry dust from Ababi, Karangasem Regency, on Indonesia's island of Bali; used raw in Indonesian cone 8–10 basalt stoneware glazes as the primary colorant, flux, and silica-alumina source. XRF oxide analysis and loss on ignition are taken from Sundari et al. (2024), Table 3.",
+      "translated": "Endonezya’nın Bali adasındaki Karangasem Bölgesi, Ababi’den gelen yüksek demirli volkanik bazalt ocağı tozu; Endonezya 8–10 numaralı piramit bazalt stoneware sırlarında başlıca renklendirici, ergitici ve silika-alümina kaynağı olarak ham hâlde kullanılır. XRF oksit analizi ve kızdırma kaybı Sundari et al. (2024), Tablo 3’ten alınmıştır.",
+      "proposedFix": "Endonezya’nın Bali adasındaki Karangasem Bölgesi, Ababi’den gelen yüksek demirli volkanik bazalt ocağı tozu; Endonezya 8–10 numaralı piramit bazalt stoneware sırlarında başlıca renklendirici, ergitici ve silis-alümina kaynağı olarak ham hâlde kullanılır. XRF oksit analizi ve kızdırma kaybı Sundari et al. (2024), Tablo 3’ten alınmıştır.",
+      "rationale": "Uses 'silika-alümina kaynağı' for glaze oxide 'silica-alumina source' instead of glossary term 'silis' ('silis-alümina kaynağı', tr.md L421)."
+    },
+    {
+      "id": "i18n-json:regions:ready-made-glazes-and-clay-no-v849gz#550",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Ready-made glazes and clay; no raw materials seen.",
+      "backTranslation": "Ready-made glazes and clay; no raw materials seen.",
+      "translated": "Hazır sırlar ve kil; ham madde görülmedi.",
+      "proposedFix": "Hazır sırlar ve kil; hammadde görülmedi.",
+      "rationale": "Writes 'ham madde' as two words instead of 'hammadde' (one word) required by tr.md L435 and used everywhere else in the app."
+    },
+    {
+      "id": "guide:safe-mixing:the-main-hazard#827",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Several EU member states set lower limits than the EU's.",
+      "backTranslation": "Many EU member states set limit values lower than the EU's.",
+      "translated": "Birçok AB üye devleti, AB’ninkinden daha düşük sınır değerler belirler.",
+      "proposedFix": "Birkaç AB üye devleti, AB’ninkinden daha düşük sınır değerler belirler.",
+      "rationale": "Strengthens 'Several' ('Birkaç') to 'Birçok' ('Many'), slightly overstating how many EU states set stricter silica limits than the EU binding value."
+    },
+    {
+      "id": "famous-glaze:abuja-stoneware-celadon:safety#839",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Lead-free glaze. Feldspar, silica, and raw clay contain respirable crystalline silica; mix wet and wear a fitted particulate respirator when weighing dry powders.",
+      "backTranslation": "It is a lead-free glaze. Feldspar, silica, and raw clay contain respirable crystalline silica; mix wet and wear a tight-fitting particulate respirator mask when weighing dry powders.",
+      "translated": "Kurşunsuz sırdır. Feldspat, silika ve ham kil solunabilir kristal silika içerir; ıslak karıştırın ve kuru tozları tartarken yüze tam oturan partikül solunum maskesi takın.",
+      "proposedFix": "Kurşunsuz sırdır. Feldspat, silis ve ham kil solunabilir kristal silika içerir; ıslak karıştırın ve kuru tozları tartarken yüze tam oturan parçacık filtreli solunum koruyucu maske takın.",
+      "rationale": "Uses 'partikül solunum maskesi' instead of required glossary term 'solunum koruyucu maske' (tr.md L357, L632) and 'silika' for the raw oxide/material 'silis'."
+    },
+    {
+      "id": "famous-glaze:bangladesh-porcelain-clear:safety#841",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Export porcelain clear glazes represented by Digitalfire G2926B are completely lead-free and cadmium-free for food-contact tableware. Raw nepheline syenite, kaolin, wollastonite, and 325-mesh silica contain respirable crystalline silica dust; mix slurries wet and wear a particulate respirator when weighing dry materials.",
+      "backTranslation": "Export-grade porcelain clear glazes represented by Digitalfire G2926B are completely lead-free and cadmium-free for tableware in contact with food. Raw nepheline syenite, kaolin, wollastonite, and 325-mesh silica contain respirable crystalline silica dust; prepare the glaze slurry wet and wear a particulate-filtered respirator mask when weighing dry raw materials.",
+      "translated": "Digitalfire G2926B ile temsil edilen ihracatlık porselen şeffaf sırları, gıdayla temas eden sofra takımları için tamamen kurşunsuz ve kadmiyumsuzdur. Ham nefelin siyenit, kaolin, volastonit ve 325 mesh silika solunabilir kristal silika tozu içerir; sır bulamacını ıslak hazırlayın ve kuru hammaddeleri tartarken partikül filtreli solunum maskesi takın.",
+      "proposedFix": "Digitalfire G2926B ile temsil edilen ihracatlık porselen şeffaf sırları, gıdayla temas eden sofra takımları için tamamen kurşunsuz ve kadmiyumsuzdur. Ham nefelin siyenit, kaolen, volastonit ve 325 mesh silis solunabilir kristal silika tozu içerir; sulu sırrı ıslak hazırlayın ve kuru hammaddeleri tartarken parçacık filtreli solunum koruyucu maske takın.",
+      "rationale": "Glossary alignment: 'partikül filtreli solunum maskesi' → 'parçacık filtreli solunum koruyucu maske' (tr.md L357, L632), 'sır bulamacını' → 'sulu sırrı' (tr.md L593), and 'kaolin' → 'kaolen' (tr.md L440)."
+    },
+    {
+      "id": "famous-glaze:bat-trang-men-ran:safety#842",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Bát Tràng men rạn and men tro are lead-free, high-fired calcium-silicate ash glazes. Because men rạn is deliberately crazed across its surface, unsealed crackle glazes can harbor food residue or moisture and are best reserved for decorative or ritual wares rather than acidic food storage. Dry rice-husk ash and slaked lime are caustic and contain silica; wear gloves, eye protection, and a respirator when handling dry materials.",
+      "backTranslation": "Traditional Bát Tràng men rạn and men tro glazes are lead-free, high-fired calcium-silicate ash glazes. Because men rạn is deliberately crackled across its surface, unsealed crackle glazes can trap food residue or moisture and are more suitable for decorative or ceremonial vessels rather than acidic food storage. Dry rice husk ash and slaked lime are caustic and contain silica; wear gloves, eye protection, and a respirator mask when working with dry materials.",
+      "translated": "Geleneksel Bát Tràng men rạn ve men tro sırları kurşunsuz, yüksek derecede pişirilmiş kalsiyum-silikat kül sırlarıdır. Men rạn yüzeyi boyunca kasıtlı olarak çatlatıldığı için mühürlenmemiş çatlaklı sırlar gıda kalıntısı veya nem tutabilir ve asidik gıda saklama yerine dekoratif veya törensel kaplar için daha uygundur. Kuru pirinç kabuğu külü ve sönmüş kireç yakıcıdır ve silika içerir; kuru malzemelerle çalışırken eldiven, göz koruması ve solunum maskesi takın.",
+      "proposedFix": "Geleneksel Bát Tràng men rạn ve men tro sırları kurşunsuz, yüksek ısıda pişirilmiş kalsiyum-silikat kül sırlarıdır. Men rạn yüzeyi boyunca kasıtlı olarak çatlatıldığı için mühürlenmemiş krakle sırlar gıda kalıntısı veya nem tutabilir ve asidik gıda saklama yerine dekoratif veya törensel kaplar için daha uygundur. Kuru pirinç kabuğu külü ve sönmüş kireç yakıcıdır ve silis içerir; kuru hammaddelerle çalışırken eldiven, göz koruması ve solunum koruyucu maske takın.",
+      "rationale": "Glossary alignment: 'solunum maskesi' → 'solunum koruyucu maske' (tr.md L357, L632), 'çatlaklı sırlar' → 'krakle sırlar' (tr.md L567), and 'malzemelerle' → 'hammaddelerle' (tr.md L435)."
+    },
+    {
+      "id": "famous-glaze:egyptian-faience:safety#843",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Ptolemaic and Roman copper-turquoise faience glazes sometimes show minor lead oxide (0.25 wt% PbO in Sample 1; higher in blue or opaque yellow/antimonate variants) and are documented here as history only, with no historical lead-bearing batch to mix. Use only verified lead-free alkaline frits and leach-test copper-rich alkaline glazes before food or drink contact. Wear a respirator when mixing dry silica and copper oxide.",
+      "backTranslation": "Ptolemaic and Roman-period copper-turquoise faience glazes sometimes show low levels of lead oxide (0.25% PbO by mass in Sample 1; higher in blue or opaque yellow/antimonate varieties) and are documented here strictly as historical record without a historical leaded recipe to mix. For food or drink contact, use only verified lead-free alkali frits and apply a leach test to copper-rich alkali glazes. Wear a respirator mask when mixing dry silica and copper oxide.",
+      "translated": "Ptolemaios ve Roma dönemine ait bakır-turkuaz fayans sırları bazen düşük düzeyde kurşun oksit gösterir (Örnek 1’de kütlece %0,25 PbO; mavi veya opak sarı/antimonat çeşitlerinde daha yüksek) ve burada karıştırılacak tarihsel kurşunlu bir reçete olmaksızın yalnızca tarihsel kayıt olarak belgelenmiştir. Gıda veya içecekle temas için yalnızca doğrulanmış kurşunsuz alkali fritler kullanın ve bakır açısından zengin alkali sırlara salım testi uygulayın. Kuru silika ve bakır oksit karıştırırken solunum maskesi takın.",
+      "proposedFix": "Ptolemaios ve Roma dönemine ait bakır-turkuaz fayans sırları bazen düşük düzeyde kurşun oksit gösterir (Örnek 1’de kütlece %0,25 PbO; mavi veya opak sarı/antimonat çeşitlerinde daha yüksek) ve burada karıştırılacak tarihî kurşunlu bir reçete olmaksızın yalnızca tarihsel kayıt olarak belgelenmiştir. Yalnızca doğrulanmış kurşunsuz alkali fritler kullanın ve bakır açısından zengin alkali sırlara gıda veya içecekle temas etmeden önce salım testi uygulayın. Kuru silis ve bakır oksit karıştırırken solunum koruyucu maske takın.",
+      "rationale": "Aligns 'solunum maskesi' to 'solunum koruyucu maske' (tr.md L357, L632) and restores temporal precondition 'before food or drink contact' ('gıda veya içecekle temas etmeden önce') rather than 'için' ('for')."
+    },
+    {
+      "id": "famous-glaze:gzhel-porcelain:safety#844",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The clear Gzhel porcelain glaze is lead-free. Raw quartz, feldspar, and kaolin dusts contain respirable crystalline silica; cobalt oxide underglaze pigments are toxic if inhaled as dust. Mix wet and wear respiratory protection.",
+      "backTranslation": "Clear Gzhel porcelain glaze is lead-free. Raw quartz, feldspar, and kaolin powders contain respirable crystalline silica; cobalt oxide underglaze pigments are toxic when inhaled in powder form. Mix wet and wear a respiratory protector.",
+      "translated": "Şeffaf Gzhel porselen sırrı kurşunsuzdur. Ham kuvars, feldspat ve kaolin tozları solunabilir kristal silika içerir; kobalt oksit sır altı pigmentleri toz halinde solunduğunda zehirlidir. Islak karıştırın ve solunum koruyucu takın.",
+      "proposedFix": "Şeffaf Gzhel porselen sırrı kurşunsuzdur. Ham kuvars, feldspat ve kaolen tozları solunabilir kristal silika içerir; kobalt oksit sır altı pigmentleri toz hâlinde solunduğunda zehirlidir. Islak karıştırın ve solunum koruyucu maske takın.",
+      "rationale": "Glossary alignment: 'kaolin' → 'kaolen' (tr.md L440) and clipped 'solunum koruyucu takın' → 'solunum koruyucu maske takın'."
+    },
+    {
+      "id": "famous-glaze:harlaa-trade-porcelain:safety#845",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-fired lime-alkali porcelain glazes (SiO2/Al2O3 fluxed by CaO, K2O, and Na2O at Cone 9–11) are lead-free and food-safe for coffee and tea vessels. Raw feldspar, quartz, and kaolin dusts contain respirable crystalline silica; mix wet and wear respiratory protection.",
+      "backTranslation": "High-temperature lime-alkali porcelain glazes (SiO2/Al2O3 fluxed with CaO, K2O, and Na2O at pyramids [cones] 9–11) are lead-free and food-safe for coffee and tea vessels. Raw feldspar, quartz, and kaolin powders contain respirable crystalline silica; mix wet and wear a respiratory protector.",
+      "translated": "Yüksek sıcaklıklı kireç-alkali porselen sırları (9–11 numaralı piramitlerde CaO, K2O ve Na2O ile eritilmiş SiO2/Al2O3) kurşunsuzdur ve kahve ile çay kapları için gıdaya uygundur. Ham feldspat, kuvars ve kaolin tozları solunabilir kristal silika içerir; ıslak karıştırın ve solunum koruyucu takın.",
+      "proposedFix": "Yüksek sıcaklıklı kireç-alkali porselen sırları (9–11 numaralı piramitlerde CaO, K2O ve Na2O ile eritilmiş SiO2/Al2O3) kurşunsuzdur ve kahve ile çay kapları için gıdaya uygundur. Ham feldspat, kuvars ve kaolen tozları solunabilir kristal silika içerir; ıslak karıştırın ve solunum koruyucu maske takın.",
+      "rationale": "Glossary alignment: 'kaolin' → 'kaolen' (tr.md L440) and clipped 'solunum koruyucu takın' → 'solunum koruyucu maske takın'."
+    },
+    {
+      "id": "famous-glaze:jaipur-blue-pottery:safety#847",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Pre-reform traditional Jaipur glazes contained toxic lead oxide (PbO) and are unsafe for food or drink; use only verified lead-free formulations on utilitarian ware, and leach-test copper- or cobalt-decorated pieces before food contact. Borax, boric acid, and potassium nitrate (Niter) are water-soluble and traditionally pre-melted into a quenched glass frit before grinding; wear eye protection, gloves, and a respirator against silica and borate dust.",
+      "backTranslation": "Pre-reform traditional Jaipur glazes contained toxic lead oxide (PbO) and are unsafe for food or drink; use only verified lead-free formulations on utilitarian ware and subject pieces decorated with copper or cobalt to a leach test before food contact. Borax, boric acid, and potassium nitrate (saltpeter) are water-soluble and are traditionally melted into a water-quenched glass frit before grinding; use eye protection, gloves, and a respirator mask against silica and borate dust.",
+      "translated": "Reform öncesi geleneksel Jaipur sırları zehirli kurşun oksit (PbO) içeriyordu ve yiyecek veya içecek için güvensizdir; kullanım eşyalarında yalnızca doğrulanmış kurşunsuz formülasyonlar kullanın ve gıdayla temas etmeden önce bakır veya kobaltla dekore edilmiş parçaları salım testine tabi tutun. Boraks, borik asit ve potasyum nitrat (güherçile) suda çözünür ve geleneksel olarak öğütmeden önce su verilmiş bir cam frite eritilir; silika ve borat tozuna karşı göz koruması, eldiven ve solunum maskesi kullanın.",
+      "proposedFix": "Reform öncesi geleneksel Jaipur sırları zehirli kurşun oksit (PbO) içeriyordu ve yiyecek veya içecek için güvensizdir; kullanım eşyalarında yalnızca doğrulanmış kurşunsuz formülasyonlar kullanın ve gıdayla temas etmeden önce bakır veya kobaltla dekore edilmiş parçaları salım testine tabi tutun. Boraks, borik asit ve potasyum nitrat (güherçile) suda çözünür ve geleneksel olarak öğütmeden önce eritilip şoklanarak cam frite dönüştürülür; silika ve borat tozuna karşı göz koruması, eldiven ve solunum koruyucu maske takın.",
+      "rationale": "Aligns 'solunum maskesi' to 'solunum koruyucu maske' (tr.md L357, L632) and replaces steel-tempering idiom 'su verilmiş' with ceramics frit-quenching term 'şoklanarak' (tr.md L56, L339)."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historical Iranian lead-alkali turquoise frit glazes contain about 32% PbO by weight together with copper and tin oxides and are documented strictly as history only, without a lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic foods or drinks. Use only verified lead-free formulations on tableware and perform a leach test on copper-containing glazes.",
+      "translated": "Tarihi İran kurşun-alkali turkuaz frit sırları bakır ve kalay oksitlerle birlikte ağırlıkça yaklaşık %32 PbO içerir ve karıştırılacak bir kurşun reçetesi olmaksızın kesinlikle yalnızca tarih olarak belgelenir. Ham kurşun bileşikleri son derece zehirlidir ve asitli yiyecek veya içeceklere sızar. Sofra takımlarında yalnızca doğrulanmış kurşunsuz formülasyonlar kullanın ve bakır içeren sırlara salım testi yapın.",
+      "proposedFix": "Tarihî İran kurşun-alkali turkuaz fritli seramik sırları bakır ve kalay oksitlerle birlikte ağırlıkça yaklaşık %32 PbO içerir ve karıştırılacak bir kurşunlu reçete olmaksızın kesinlikle yalnızca tarih olarak belgelenir. Ham kurşun bileşikleri son derece zehirlidir ve çözünüp asitli yiyecek veya içeceklere geçer. Sofra takımlarında yalnızca doğrulanmış kurşunsuz formülasyonlar kullanın ve bakır içeren sırlara salım testi yaptırın.",
+      "rationale": "'stonepaste glazes' rendered as 'frit sırları' (frit glazes) conflates fritware body with frit glaze; 'fritli seramik sırları' keeps them distinct. Also aligns 'sızar' to glossary 'çözünüp ... geçer' (tr.md L575)."
+    },
+    {
+      "id": "famous-glaze:multan-kashi:safety#850",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Historic Multan and Hala kashigari pottery frits and Mughal green and yellow tile glazes contained toxic lead oxide (PbO). Glazecalc provides no lead recipe to mix. Raw lead compounds are poisonous to handle, breathe, and fire, and lead glazes can leach into food or drink; use only verified lead-free formulations and leach-test copper-bearing glazes before food contact.",
+      "backTranslation": "Historical Multan and Hala kashigari pottery frits and Mughal green and yellow tile glazes contained toxic lead oxide (PbO). Glazecalc offers no lead recipe to mix. Raw lead compounds are toxic to handle, inhale, and fire, and leaded glazes can leach into food or drink; use only verified lead-free formulations and perform a leach test on copper-containing glazes before food contact.",
+      "translated": "Tarihi Multan ve Hala kaşigari çömlek fritleri ile Babür yeşil ve sarı çini sırları zehirli kurşun oksit (PbO) içermekteydi. Glazecalc karıştırılacak hiçbir kurşun reçetesi sunmaz. Ham kurşun bileşiklerini elleçlemek, solumak ve pişirmek zehirlidir ve kurşunlu sırlar yiyecek veya içeceklere sızabilir; yalnızca doğrulanmış kurşunsuz formülasyonlar kullanın ve bakır içeren sırlara gıda temasından önce salım testi yapın.",
+      "proposedFix": "Tarihî Multan ve Hala kaşigari çömlek fritleri ile Babür yeşil ve sarı çini sırları zehirli kurşun oksit (PbO) içermekteydi. Glazecalc karıştırılacak hiçbir kurşunlu reçete sunmaz. Ham kurşun bileşikleri elle tutulduğunda, solunduğunda ve pişirildiğinde zehirlidir ve kurşunlu sırlar yiyecek veya içeceklere kurşun salabilir; yalnızca doğrulanmış kurşunsuz formülasyonlar kullanın ve bakır içeren sırlara gıdayla temas etmeden önce salım testi yaptırın.",
+      "rationale": "'elleçlemek' is logistics/freight-handling jargon unsuitable for studio safety text; aligns to 'elle tutulduğunda' (as in iznik) and glossary 'salabilir' instead of 'sızabilir' (tr.md L575)."
+    },
+    {
+      "id": "famous-glaze:ngongo-mbata-faience:safety#851",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Historic Portuguese tin-glazed faience imported to Ngongo Mbata used high-lead (around 39.9 wt% PbO in TRL011/09) silicate glazes and is documented strictly as history with no lead recipe to mix. Raw lead oxides are toxic by ingestion and inhalation and leach readily into acidic foods; use only verified lead-free tin-opacified glazes on foodware.",
+      "backTranslation": "Historical Portuguese tin-glazed faience exported to Ngongo Mbata used high-lead (about 39.9% PbO by weight in TRL011/09) silicate glazes and is documented strictly as history only, without a recipe to mix. Raw lead oxides are toxic when swallowed and inhaled and leach easily into acidic foods; use only verified lead-free tin-opaque glazes on food vessels.",
+      "translated": "Ngongo Mbata’ya ihraç edilen tarihî Portekiz kalay sırlı fayansları yüksek kurşunlu (TRL011/09’da ağırlıkça yaklaşık %39,9 PbO) silikat sırlar kullanıyordu ve karıştırılacak bir reçete olmaksızın kesinlikle yalnızca tarih olarak belgelenmiştir. Ham kurşun oksitler yutulduğunda ve solunduğunda zehirlidir ve asidik gıdalara kolayca sızar; gıda kaplarında yalnızca doğrulanmış kurşunsuz kalay-opak sırlar kullanın.",
+      "proposedFix": "Ngongo Mbata’ya ithal edilen tarihî Portekiz kalay sırlı fayansları yüksek kurşunlu (TRL011/09’da ağırlıkça yaklaşık %39,9 PbO) silikat sırlar kullanıyordu ve karıştırılacak kurşunlu bir reçete olmaksızın kesinlikle yalnızca tarih olarak belgelenmiştir. Ham kurşun oksitler yutulduğunda ve solunduğunda zehirlidir ve çözünüp asidik gıdalara kolayca geçer; gıda kaplarında yalnızca doğrulanmış kurşunsuz kalay-opak sırlar kullanın.",
+      "rationale": "Omits 'lead' in 'with no lead recipe to mix' ('karıştırılacak bir reçete olmaksızın', even though a lead-free version is included), renders 'imported' as 'ihraç edilen' ('exported'), and uses 'sızar' instead of glossary 'çözünüp ... geçer'."
+    },
+    {
+      "id": "famous-glaze:porcelanato-matte:safety#854",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos from Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural wares. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "backTranslation": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free; rated class ISO 10545-13 GLA–GHA for acid and alkali resistance. Colonial-era heritage azulejos in Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural products. Use dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "translated": "VMG 205 gibi modern Brezilya porcelanato sırları tamamen kurşunsuz ve kadmiyumsuzdur; asit ve alkali direnci açısından ISO 10545-13 GLA–GHA sınıfı derecelendirilmiştir. Luso-Brezilya yapılarındaki sömürge dönemi miras azulejoları kurşun-kalay sırlar içeriyordu ve dekoratif mimari ürünlerdir. Ham feldspat, volastonit, kaolin ve çinko oksit tartarken toz koruması kullanın.",
+      "proposedFix": "VMG 205 gibi modern Brezilya porcelanato sırları tamamen kurşunsuz ve kadmiyumsuzdur; asit ve alkali direnci açısından ISO 10545-13 GLA–GHA sınıfı derecelendirilmiştir. Luso-Brezilya yapılarındaki sömürge dönemi miras azulejoları kurşun-kalay sırlar içeriyordu ve dekoratif mimari ürünlerdir. Ham feldspat, volastonit, kaolen ve çinko oksit tartarken toz koruması kullanın.",
+      "rationale": "Uses 'kaolin' instead of glossary 'kaolen' (tr.md L440: 'Not \"kaolin\"')."
+    },
+    {
+      "id": "mail:mail:TOKEN_MADE_WRITE.text#915",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "An access token named \"{name}\" was just made for the Glazecalc account {account}. It can read and change the recipes, materials, notes and firing logs saved in the account, and move them to the Trash, until {date}. Every change it makes keeps the record as it was, so you can undo it on the website.\n\nIf this was you, there is nothing else to do. You can see and revoke your tokens at {page}\n\nIf not, revoke it there and reset your password right away at {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "An access token named “{name}” was just created for Glazecalc account {account}. Until {date}, it can read and modify recipes, raw materials, notes, and firing logs saved in the account, and also move them to the trash. Every change it makes saves the record in its old state; so you can undo it on the website.\n\nIf this was you, you do not need to do anything else. You can view and revoke your tokens at: {page}\n\nIf not, revoke it there and reset your password immediately at: {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Glazecalc hesabı {account} için az önce “{name}” adlı bir erişim belirteci oluşturuldu. {date} tarihine kadar hesapta kayıtlı reçeteleri, hammaddeleri, notları ve pişirim kayıtlarını okuyabilir ve değiştirebilir, ayrıca bunları çöp kutusuna taşıyabilir. Yaptığı her değişiklik kaydı eski haliyle saklar; böylece web sitesinde geri alabilirsiniz.\n\nBu sizseniz başka bir şey yapmanız gerekmez. Belirteçlerinizi şu adreste görebilir ve iptal edebilirsiniz: {page}\n\nDeğilseniz onu orada iptal edin ve parolanızı hemen şu adresten sıfırlayın: {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Glazecalc hesabı {account} için az önce “{name}” adlı bir erişim belirteci oluşturuldu. {date} tarihine kadar hesapta kayıtlı reçeteleri, hammaddeleri, notları ve pişirim kayıtlarını okuyabilir ve değiştirebilir, ayrıca bunları Çöp kutusuna taşıyabilir. Yaptığı her değişiklik kaydı eski hâliyle saklar; böylece web sitesinde geri alabilirsiniz.\n\nBu sizseniz başka bir şey yapmanız gerekmez. Belirteçlerinizi şu adreste görebilir ve iptal edebilirsiniz: {page}\n\nDeğilseniz onu orada iptal edin ve parolanızı hemen şu adresten sıfırlayın: {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "Capitalisation consistency: 'çöp kutusuna' should be 'Çöp kutusuna' as an app UI name (tr.md L279, L735, consistent with CONFIRM_CHOICES.removals and CONNECTION_MADE.write), and 'haliyle' → 'hâliyle' (TDK spelling, matching CONNECTION_MADE.write)."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "language": "pt-BR",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:account:secondStep.leadPasskey#1",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Use your passkey to finish signing in.",
+      "backTranslation": "Use your passkey [untranslated English] to finish signing in.",
+      "translated": "Use sua passkey para terminar de entrar.",
+      "proposedFix": "Use sua chave de acesso para terminar de entrar.",
+      "rationale": "Leaves English 'passkey' untranslated instead of Brazilian Portuguese 'chave de acesso' used by Google and Apple pt-BR interfaces."
+    },
+    {
+      "id": "i18n-json:recipe:checks.bariumLikely#202",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Digitalfire says “any glaze that has 0.4 BaO would be off-the-scale for potential to leach”: use it only where it never touches food or drink, unless a laboratory leach test of the fired piece shows it does not.",
+      "backTranslation": "Digitalfire says that “any glaze that has 0,4 BaO would be off the scale in release potential”: use it only where it never touches food or drinks, unless a laboratory test of the fired piece shows it does not release.",
+      "translated": "A Digitalfire diz que “qualquer esmalte que tenha 0,4 BaO estaria fora da escala quanto ao potencial de liberação”: use-o somente onde ele nunca toque em alimentos ou bebidas, a menos que um ensaio de laboratório da peça queimada mostre que não libera.",
+      "proposedFix": "A Digitalfire diz que “qualquer esmalte que tenha 0,4 BaO estaria fora da escala quanto ao potencial de liberação”: use-o somente onde ele nunca toque em alimentos ou bebidas, a menos que um ensaio de liberação de metais em laboratório da peça queimada mostre que não libera.",
+      "rationale": "Shortens 'laboratory leach test' to 'ensaio de laboratório' without explicitly naming 'de liberação de metais', unlike adjacent checks.bariumTends."
+    },
+    {
+      "id": "i18n-json:records:walker-msds-2019-soda-feldspar-98-1phdzla#414",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Walker MSDS (2019): soda feldspar >98%, with quartz listed as a hazardous component. Avoid breathing the dust.",
+      "backTranslation": "Walker MSDS (2019): sodium feldspar >98%, with quartz listed as a hazardous component. Avoid breathing the dust.",
+      "translated": "MSDS da Walker (2019): feldspato sódico >98%, com o quartzo listado como componente perigoso. Evite respirar a poeira.",
+      "proposedFix": "FDS da Walker (2019): feldspato sódico >98%, com o quartzo listado como componente perigoso. Evite respirar a poeira.",
+      "rationale": "Retains legacy English 'MSDS' instead of Brazilian ABNT NBR 14725 term 'FDS' (pt-BR.md L104) used across other material records."
+    },
+    {
+      "id": "i18n-json:records:warning-pq-corp-sds-01-2013-1oa3ykg#497",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Warning (PQ Corp SDS 01/2013): H315 causes skin irritation; H319 causes serious eye irritation.",
+      "backTranslation": "Warning (PQ Corp SDS [untranslated] 01/2013): H315 causes skin irritation; H319 causes serious eye irritation.",
+      "translated": "Atenção (PQ Corp SDS 01/2013): H315 provoca irritação à pele; H319 provoca irritação ocular grave.",
+      "proposedFix": "Atenção (FDS PQ Corp 01/2013): H315 provoca irritação à pele; H319 provoca irritação ocular grave.",
+      "rationale": "Leaves English 'SDS' untranslated instead of 'FDS' (pt-BR.md L104), inconsistent with the other hazard records in records/pt-BR.json."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Children should not look into a kiln at all. A glowing peephole draws them, and they will not reliably keep protective glasses on, so keep them away while the kiln is hot. Adults should look only briefly, through IR-rated welding glasses.",
+      "backTranslation": "Children must not look inside a kiln [forno] at all. A glowing peephole attracts them, and you cannot trust them to keep safety glasses on their face, so keep them away while the kiln is hot. Adults should/must [devem] look only for an instant, through welding glasses with IR protection.",
+      "translated": "Crianças não devem olhar dentro de um forno de jeito nenhum. Um visor brilhando as atrai, e não dá para confiar que elas vão manter os óculos de proteção no rosto, então mantenha-as longe enquanto o forno estiver quente. Adultos devem olhar só por um instante, através de óculos de solda com proteção IV.",
+      "proposedFix": "Crianças não deveriam olhar dentro de um forno de jeito nenhum. Um visor brilhando as atrai, e não dá para confiar que elas vão manter os óculos de proteção no rosto, então mantenha-as longe enquanto o forno estiver quente. Adultos deveriam olhar só por um instante, através de óculos de solda com proteção IV.",
+      "rationale": "Uses present indicative 'devem' ('should/must') where English uses 'should'; idiomatic and safe in a warning box, slightly stronger than conditional 'deveriam'."
+    },
+    {
+      "id": "famous-glaze:iznik:safety#846",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "register",
+      "english": "The historic glaze holds 25–50% lead oxide. Glazecalc shows its analysis as history only and offers no lead material or recipe for it. Lead glazes can leach lead into food and drink, and raw lead compounds are poisonous to handle, breathe or fire.",
+      "backTranslation": "The historical glaze contains 25–50% lead oxide. Glazecalc shows its analysis only as history and offers no lead raw material or recipe for it. Glazes with lead can release lead into food and drink, and raw lead compounds are poisonous to handle, breathe, or fire.",
+      "translated": "O esmalte histórico contém 25–50% de óxido de chumbo. O Glazecalc mostra sua análise só como história e não oferece nenhuma matéria-prima de chumbo nem receita para ele. Esmaltes com chumbo podem liberar chumbo na comida e na bebida, e os compostos de chumbo crus são venenosos ao manusear, respirar ou queimar.",
+      "proposedFix": "O esmalte histórico contém 25–50% de óxido de chumbo. O Glazecalc mostra sua análise apenas como história e não oferece nenhuma matéria-prima de chumbo nem receita para ele. Esmaltes com chumbo podem liberar chumbo na comida e na bebida, e os compostos de chumbo crus são venenosos ao manusear, respirar ou queimar.",
+      "rationale": "Uses slightly informal 'só como história' whereas the other historical famous-glaze safety notices consistently use 'apenas como história'."
+    },
+    {
+      "id": "famous-glaze:oribe:safety#852",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Copper leaches more from a glaze that is fluid or underfired: leach-test any piece meant for food or drink, or keep Oribe off the surfaces that touch them. Copper oxide and the other dry materials are harmful to breathe: mix wet, wear gloves and a respirator. A reduction firing makes carbon monoxide, so vent the kiln well. Wet wood ash, if you try the ash version, is caustic.",
+      "backTranslation": "Copper releases more from a fluid or poorly fired glaze: do a metal-release test on any piece for food or drink, or keep Oribe off surfaces that touch them. Copper oxide and the other dry materials are harmful to breathe: mix wet, wear gloves and a respiratory protection mask [máscara de proteção respiratória]. A reduction firing produces carbon monoxide, so ventilate the kiln [forno] well. Wet wood ash, if you try the ash version, is caustic.",
+      "translated": "O cobre se libera mais de um esmalte fluido ou mal queimado: faça um ensaio de liberação de metais em qualquer peça para comida ou bebida, ou mantenha o Oribe fora das superfícies que as tocam. O óxido de cobre e os outros materiais secos são nocivos ao respirar: misture úmido, use luvas e uma máscara de proteção respiratória. Uma queima em redução produz monóxido de carbono, então ventile bem o forno. A cinza de madeira úmida, se você experimentar a versão com cinza, é cáustica.",
+      "proposedFix": "O cobre se libera mais de um esmalte fluido ou subqueimado: faça um ensaio de liberação de metais em qualquer peça para comida ou bebida, ou mantenha o Oribe fora das superfícies que as tocam. O óxido de cobre e os outros materiais secos são nocivos ao respirar: misture a úmido, use luvas e uma máscara de proteção respiratória. Uma queima em redução produz monóxido de carbono, então ventile bem o forno. A cinza de madeira úmida, se você experimentar a versão com cinza, é cáustica.",
+      "rationale": "Uses 'mal queimado' ('poorly fired') instead of pt-BR glossary 'subqueimado' ('underfired', matching checks.barium and checks.boronShortEffects) and 'misture úmido' instead of 'misture a úmido'."
+    }
+  ]
+}

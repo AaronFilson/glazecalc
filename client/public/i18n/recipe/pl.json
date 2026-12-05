@@ -483,7 +483,7 @@
     "expansionRises": "Obliczona rozszerzalność cieplna rośnie z {was} do {now}.",
     "expansionRisesProbably": "Jeśli dawne szkliwo ledwo pasowało do masy, to nowe prawdopodobnie będzie mieć pęknięcia włoskowate, czasem po kilku tygodniach.",
     "expansionRisesMay": "Jeśli dawne szkliwo ledwo pasowało do masy, to nowe może mieć pęknięcia włoskowate, czasem po kilku tygodniach.",
-    "expansionRisesFix": "Pęknięcia włoskowate osłabiają naczynia i nie zaleca się ich na powierzchniach mających kontakt z żywnością. Zastąpienie części sody i potażu topnikami o mniejszej rozszerzalności (borem, litem, magnezem lub wapniem) zmniejsza rozszerzalność cieplną; czasem proponuje się dodanie krzemionki, ale źródła nie są w tym zgodne.",
+    "expansionRisesFix": "Pęknięcia włoskowate osłabiają naczynia i nie zaleca się ich na powierzchniach mających kontakt z żywnością. Zastąpienie części sodu i potasu topnikami o mniejszej rozszerzalności (borem, litem, magnezem lub wapniem) zmniejsza rozszerzalność cieplną; czasem proponuje się dodanie krzemionki, ale źródła nie są w tym zgodne.",
     "expansionFalls": "Obliczona rozszerzalność cieplna spada z {was} do {now}. Nieco niższa zwykle lepiej zapobiega pęknięciom włoskowatym.",
     "expansionFallsProbably": "Znacznie niższa prawdopodobnie spowoduje odpryskiwanie szkliwa: ostre płatki odpadną z obrzeży i krawędzi.",
     "expansionFallsCan": "Znacznie niższa może powodować odpryskiwanie szkliwa: ostre płatki odpadają z obrzeży i krawędzi.",

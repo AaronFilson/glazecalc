@@ -345,7 +345,7 @@
     "dictationDownload": "Stiahnuť zručnosť (ZIP)",
     "dictationClaude": "<b>Claude</b> (web a desktop): v nastaveniach zapnite spúšťanie kódu, potom v Customize, Skills zvoľte +, Create skill, Upload a skill a vyberte súbor ZIP. Pridajte aj Glazecalc ako konektor.",
     "dictationClaudeCode": "<b>Claude Code</b>: rozbaľte ho do ~/.claude/skills/ a pridajte Glazecalc, ako je ukázané vyššie.",
-    "dictationChatGpt": "<b>ChatGPT</b>, kde váš tarif ponúka zručnosti (skills): nahrajte ZIP ako zručnosť a pridajte Glazecalc ako aplikáciu.",
+    "dictationChatGpt": "<b>ChatGPT</b>, kde vaša tarifa ponúka zručnosti (skills): nahrajte ZIP ako zručnosť a pridajte Glazecalc ako aplikáciu.",
     "dictationPrompt": "V iných asistentoch zvoľte prompt Glazecalc „Dictate studio notes“: obsahuje rovnaké pokyny.",
     "stopHeading": "Ukončenie prístupu",
     "stop": "Token môžete kedykoľvek zneplatniť na <account>stránke svojho účtu</account>. Každý token prestane fungovať v deň, ktorý ste zvolili, a všetky prestanú fungovať naraz, keď obnovíte heslo alebo sa odhlásite všade.",

@@ -1,0 +1,84 @@
+{
+  "language": "zh-Hant",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:synthetic-grade-not-classified-as-hazardous-1rn9n05#475",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Synthetic grade: not classified as hazardous (Potterycrafts SDS P3441, rev 2025-10). Natural ore grades are labelled Warning, H373 (lung damage from prolonged inhalation) because they contain respirable quartz.",
+      "backTranslation": "Synthetic grade: not classified as hazardous (Potterycrafts SDS P3441, revised October 2025). Natural ore grades are labelled Warning, H373 (may cause lung damage through prolonged inhalation) because they contain respirable quartz.",
+      "translated": "合成等級：未分類為有害（Potterycrafts SDS P3441，2025年10月修訂）。天然礦石等級標示為警告，H373（長期吸入可能造成肺損傷），因為含有可呼吸性石英。",
+      "proposedFix": "合成等級：未分類（不屬任何危害分類）（Potterycrafts SDS P3441，2025年10月修訂）。天然礦石等級標示為警告，H373（長期吸入可能造成肺損傷），因為含有可呼吸性石英。",
+      "rationale": "Writes '未分類為有害' instead of zh-Hant.md 2.7's standard SDS wording '未分類（不屬任何危害分類）'."
+    },
+    {
+      "id": "i18n-json:records:tam-ceramics-sds-2018-warning-eye-1yrsyy#467",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "TAM Ceramics SDS (2018): Warning, eye and skin irritant (Category 2; H319, H315); dust may irritate the airways. Potterycrafts SDS: not classified. The EU''s Carc. 2 listing for inhaled TiO2 powder was annulled (2022, upheld 2025).",
+      "backTranslation": "TAM Ceramics SDS (2018): Warning, eye and skin irritant (Category 2; H319, H315); dust may irritate the respiratory tract. Potterycrafts SDS: not classified. The EU's Carc. 2 classification for inhaled TiO2 powder has been revoked (2022, upheld in 2025).",
+      "translated": "TAM Ceramics SDS（2018年）：警告，眼睛與皮膚刺激物（第 2 類；H319、H315）；粉塵可能刺激呼吸道。Potterycrafts SDS：未分類。歐盟對吸入型 TiO2 粉末的 Carc. 2 分類已被撤銷（2022年，2025年確認維持）。",
+      "proposedFix": "TAM Ceramics SDS（2018年）：警告，眼睛與皮膚刺激物（第 2 類；H319、H315）；粉塵可能刺激呼吸道。Potterycrafts SDS：未分類。歐盟對可吸入性 TiO2 粉末的 Carc. 2 分類已被撤銷（2022年，2025年確認維持）。",
+      "rationale": "'吸入型 TiO2 粉末' is slightly non-idiomatic for 'inhaled TiO2 powder'; '可吸入性 TiO2 粉末' aligns better with Taiwanese occupational-hygiene terminology."
+    },
+    {
+      "id": "famous-glaze:ababi-basalt-glaze:safety#838",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Lead-free glaze formula; zinc-bearing crystalline/matte glazes can release zinc under strong food acids and should be leach-tested before use on food-contact surfaces. Raw basalt, feldspar, silica, and kaolin dusts contain respirable crystalline silica; wear a respirator when mixing dry ingredients.",
+      "backTranslation": "Lead-free glaze formula; zinc-bearing crystalline or matte glazes may release zinc under strong food acids and should undergo leach testing before use on food-contact surfaces. Raw basalt, feldspar, quartz, and kaolin dust contain respirable crystalline silica; wear a respirator when mixing dry materials.",
+      "translated": "無鉛釉配方；含鋅結晶釉或霧面釉在強食品酸作用下可能釋出鋅，用於食品接觸表面前應先進行溶出試驗。生玄武岩、長石、石英與高嶺土粉塵含有可呼吸性結晶型二氧化矽；混合乾料時請配戴呼吸防護具。",
+      "proposedFix": "無鉛釉配方；含鋅結晶釉或霧面釉在強食品酸作用下可能釋出鋅，用於食品接觸表面前應先進行溶出試驗。生玄武岩、長石、石英與高嶺土粉塵含有可呼吸性結晶型游離二氧化矽；混合乾料時請配戴呼吸防護具。",
+      "rationale": "Renders 'respirable crystalline silica' as '可呼吸性結晶型二氧化矽' (mirroring EN without 'free'), whereas zh-Hant.md 2.7's statutory OSHA Taiwan phrase includes '游離' ('可呼吸性結晶型游離二氧化矽'); noted for native review."
+    },
+    {
+      "id": "famous-glaze:bangladesh-porcelain-clear:safety#841",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Export porcelain clear glazes represented by Digitalfire G2926B are completely lead-free and cadmium-free for food-contact tableware. Raw nepheline syenite, kaolin, wollastonite, and 325-mesh silica contain respirable crystalline silica dust; mix slurries wet and wear a particulate respirator when weighing dry materials.",
+      "backTranslation": "Export-grade porcelain clear glazes represented by Digitalfire G2926B are completely free of lead and cadmium and suitable for food-contact tableware. Raw nepheline syenite, kaolin, wollastonite, and 325-mesh silica contain respirable crystalline silica dust; mix glaze slurries wet and wear a particulate respirator when weighing dry materials.",
+      "translated": "以 Digitalfire G2926B 為代表的出口級瓷器透明釉完全不含鉛與鎘，適用於接觸食物的餐具。生霞石正長岩、高嶺土、矽灰石與325目二氧化矽含有可呼吸性結晶型二氧化矽粉塵；請採濕式調配釉漿，並於秤量乾料時配戴防微粒呼吸防護具。",
+      "proposedFix": "以 Digitalfire G2926B 為代表的出口級瓷器透明釉完全不含鉛與鎘，適用於接觸食物的餐具。生霞石正長岩、高嶺土、矽灰石與 325 目二氧化矽含有可呼吸性結晶型游離二氧化矽粉塵；請採濕式調配釉漿，並於秤量乾料時配戴防微粒呼吸防護具。",
+      "rationale": "Writes '325目' without half-width spaces around the numeral/unit, deviating from zh-Hant.md 1 Spaces ('325 目')."
+    },
+    {
+      "id": "famous-glaze:egyptian-faience:safety#843",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Ptolemaic and Roman copper-turquoise faience glazes sometimes show minor lead oxide (0.25 wt% PbO in Sample 1; higher in blue or opaque yellow/antimonate variants) and are documented here as history only, with no historical lead-bearing batch to mix. Use only verified lead-free alkaline frits and leach-test copper-rich alkaline glazes before food or drink contact. Wear a respirator when mixing dry silica and copper oxide.",
+      "backTranslation": "Ptolemaic and Roman copper-turquoise Egyptian faience glazes sometimes show minor lead oxide (0.25 wt% PbO in sample 1; higher in blue or opaque antimonate-yellow variants), documented here as history only with no historical lead-bearing ingredients provided to mix. Use only verified lead-free alkaline frits and perform leach testing on high-copper alkaline glazes before food or drink contact. Wear a respirator when mixing dry silica and copper oxide.",
+      "translated": "托勒密與羅馬時期的銅綠松石埃及彩陶釉有時會檢出少量氧化鉛（樣本 1 中為 0.25 wt% PbO；藍色或不透明銻酸鹽黃色變體中含量更高），此處僅作歷史記錄，不提供任何含鉛歷史配料以供調配。請僅使用經確認無鉛的鹼性熔塊，並在接觸食物或飲品前對高銅鹼性釉進行溶出試驗。混合乾燥二氧化矽與氧化銅時請配戴呼吸防護具。",
+      "proposedFix": "托勒密與羅馬時期的銅綠松石埃及彩陶釉有時會檢出少量氧化鉛（樣本 1 中為 0.25 wt% PbO；藍色或不透明銻酸鹽黃色變體中含量更高），此處僅作歷史紀錄，不提供任何含鉛歷史配料以供調配。請僅使用經確認無鉛的鹼性熔塊，並在接觸食物或飲品前對高銅鹼性釉進行溶出試驗。混合乾燥二氧化矽與氧化銅時請配戴呼吸防護具。",
+      "rationale": "Uses verb form '記錄' in the noun phrase '歷史記錄'; zh-Hant.md 1 (紀錄 and 記錄) specifies '紀錄' for nouns per Taiwan's Ministry of Education."
+    },
+    {
+      "id": "famous-glaze:harlaa-trade-porcelain:safety#845",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-fired lime-alkali porcelain glazes (SiO2/Al2O3 fluxed by CaO, K2O, and Na2O at Cone 9–11) are lead-free and food-safe for coffee and tea vessels. Raw feldspar, quartz, and kaolin dusts contain respirable crystalline silica; mix wet and wear respiratory protection.",
+      "backTranslation": "High-fired lime-alkali porcelain glazes (SiO2/Al2O3 fluxed by CaO, K2O, and Na2O at cone 9–11 temperatures) are lead-free and meet food safety for coffee and tea vessels. Raw feldspar, quartz, and kaolin dust contain respirable crystalline silica; mix wet and wear a respirator.",
+      "translated": "高溫燒成的鈣鹼瓷釉（在 9–11 號測溫錐溫度下由 CaO、K2O 與 Na2O 助熔的 SiO2/Al2O3）不含鉛，用於咖啡與茶具符合食品安全。生長石、石英與高嶺土粉塵含有可呼吸性結晶型二氧化矽；請採濕式調配並配戴呼吸防護具。",
+      "proposedFix": "高溫燒成的鈣鹼瓷釉（在 9–11 號測溫錐溫度下由 CaO、K2O 與 Na2O 助熔的 SiO2/Al2O3）不含鉛，用於咖啡與茶具可安全盛裝食物。生長石、石英與高嶺土粉塵含有可呼吸性結晶型游離二氧化矽；請採濕式調配並配戴呼吸防護具。",
+      "rationale": "Renders 'food-safe' as '符合食品安全' instead of zh-Hant.md 2.7's glossary term '可安全盛裝食物（符合溶出標準）'."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historic Iranian lead-alkali peacock-blue frit glazes contain about 32 wt% PbO alongside copper oxide and tin oxide, documented here strictly as historical data with no lead-containing recipe provided to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free recipes for tableware and perform leach testing on copper-bearing glazes.",
+      "translated": "歷史上的伊朗鉛鹼孔雀藍熔塊釉除氧化銅與氧化錫外還含約 32 wt% PbO，此處嚴格作為歷史資料記錄，不提供可供調配的含鉛配方。生鉛化合物劇毒，且會溶出於酸性食物或飲品中。餐具請僅使用經驗證的無鉛配方，並對含銅釉進行溶出試驗。",
+      "proposedFix": "歷史上的伊朗鉛鹼孔雀藍熔塊釉除氧化銅與氧化錫外還含約 32 wt% PbO，此處嚴格作為歷史資料紀錄，不提供可供調配的含鉛配方。未熔塊化的鉛化合物劇毒，且會溶出於酸性食物或飲品中。餐具請僅使用經驗證的無鉛配方，並對含銅釉進行溶出試驗。",
+      "rationale": "'生鉛化合物' is a literal calque of 'raw lead compounds'; '未熔塊化的鉛化合物' is clearer for ceramic studio readers, and '資料紀錄' follows zh-Hant.md 1 noun usage."
+    }
+  ]
+}

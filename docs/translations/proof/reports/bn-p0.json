@@ -1,0 +1,62 @@
+{
+  "language": "bn",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.boronLowFireTends#168",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "It tends to melt early and run, so leave a wider foot.",
+      "backTranslation": "It usually melts early and runs down, so leave more space unglazed near the bottom of the vessel.",
+      "translated": "এটি সাধারণত আগেভাগে গলে গড়িয়ে পড়ে, তাই পাত্রের তলার কাছে বেশি জায়গা গ্লেজহীন রাখুন।",
+      "proposedFix": "এটি সাধারণত আগেভাগে গলে গড়িয়ে পড়ে, তাই তলার দিকে বেশি জায়গা গ্লেজহীন রাখুন।",
+      "rationale": "Accurate explanatory paraphrase of \"leave a wider foot\", slightly longer than needed for a compact recipe check."
+    },
+    {
+      "id": "i18n-json:regions:read-in-a-copy-of-the-7aidmq#518",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Read in a copy of the state''s gazette on a law firm''s site (Lakshmikumaran & Sridharan), not on the state''s own. Cristobalite and tridymite: half these values.",
+      "backTranslation": "Read from a copy of the state gazette on a law firm's site (Lakshmikumaran & Sridharan), not on the state's own site. Cristobalite and tridymite: half these values.",
+      "translated": "রাজ্যের গেজেটের একটি কপি থেকে পড়া, একটি আইনি প্রতিষ্ঠানের সাইটে (Lakshmikumaran & Sridharan), রাজ্যের নিজের সাইটে নয়। ক্রিস্টোবালাইট ও ট্রিডিমাইট: এই মানগুলোর অর্ধেক।",
+      "proposedFix": "রাজ্যের নিজস্ব সাইটে নয়, বরং একটি আইনি প্রতিষ্ঠানের সাইটে (Lakshmikumaran & Sridharan) থাকা রাজ্যের গেজেটের কপি থেকে পড়া। ক্রিস্টোবালাইট ও ট্রিডিমাইট: এই মানগুলোর অর্ধেক।",
+      "rationale": "Follows English clause order with trailing \"নয়\"; reordering the contrast front-first reads more idiomatically in Bengali."
+    },
+    {
+      "id": "i18n-json:regions:read-in-a-copy-of-the-3d46x0#519",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Read in a copy of the state''s gazette on a consultancy''s site (sgcms.com), not on the state''s own. The limit for respirable dust is cut off at the edge of the page in that copy, so it is not given here. Cristobalite and tridymite: half these values.",
+      "backTranslation": "Read from a copy of the state gazette on a consulting firm's site (sgcms.com), not on the state's own site. In that copy the respirable dust limit was cut off at the page margin, so it is not given here. Cristobalite and tridymite: half these values.",
+      "translated": "রাজ্যের গেজেটের একটি কপি থেকে পড়া, একটি পরামর্শক প্রতিষ্ঠানের সাইটে (sgcms.com), রাজ্যের নিজের সাইটে নয়। ওই কপিতে শ্বাসের সঙ্গে প্রবেশযোগ্য ধুলার সীমা পাতার কিনারায় কাটা পড়েছে, তাই এখানে দেওয়া হয়নি। ক্রিস্টোবালাইট ও ট্রিডিমাইট: এই মানগুলোর অর্ধেক।",
+      "proposedFix": "রাজ্যের নিজস্ব সাইটে নয়, বরং একটি পরামর্শক প্রতিষ্ঠানের সাইটে (sgcms.com) থাকা রাজ্যের গেজেটের কপি থেকে পড়া। ওই কপিতে শ্বাসের সঙ্গে প্রবেশযোগ্য ধুলার সীমা পাতার কিনারায় কাটা পড়েছে, তাই এখানে দেওয়া হয়নি। ক্রিস্টোবালাইট ও ট্রিডিমাইট: এই মানগুলোর অর্ধেক।",
+      "rationale": "Mirrors English appositive order in the first sentence; meaning is exact and safety nuance is intact."
+    },
+    {
+      "id": "guide:safe-mixing:intro#826",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "---\ntitle: Safe mixing and ventilation\nlead: How to keep glaze dust out of your lungs and kiln fumes out of your home: the habits, equipment and materials that matter most.\n---\n",
+      "backTranslation": "---\ntitle: Safe mixing and ventilation\nlead: How to keep glaze dust out of your lungs and kiln fumes out of your room: the habits, equipment, and materials that matter most.\n---",
+      "translated": "---\ntitle: নিরাপদে মেশানো ও বায়ুচলাচল\nlead: গ্লেজের ধুলা কীভাবে আপনার ফুসফুস থেকে আর চুল্লির (কিলন) ধোঁয়া কীভাবে আপনার ঘর থেকে দূরে রাখবেন: যে অভ্যাস, সরঞ্জাম ও উপাদান সবচেয়ে গুরুত্বপূর্ণ।\n---\n",
+      "proposedFix": "---\ntitle: নিরাপদে মেশানো ও বায়ুচলাচল\nlead: গ্লেজের ধুলা কীভাবে আপনার ফুসফুস থেকে আর চুল্লির (কিলন) ধোঁয়া কীভাবে আপনার বাড়ি থেকে দূরে রাখবেন: যে অভ্যাস, সরঞ্জাম ও উপাদান সবচেয়ে গুরুত্বপূর্ণ।\n---\n",
+      "rationale": "\"ঘর\" can read as \"room\" or \"home\"; \"বাড়ি\" unambiguously renders \"home\" in contrast to a workshop room."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:origin",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Longquan (Dayao, Jincun, and Xiaomei kilns), Zhejiang Province, China",
+      "backTranslation": "Longquan (Dayao, Jincun, and Xiaomei kilns), Zhejiang Province, China",
+      "translated": "লংচুয়ান (দায়াও, জিনকুন ও শিয়াওমেই ভাটি), চচিয়াং প্রদেশ, চীন",
+      "proposedFix": "লংচুয়ান (দায়াও, জিনকুন ও শিয়াওমেই চুল্লি), চচিয়াং প্রদেশ, চীন",
+      "rationale": "Uses \"ভাটি\" for \"kilns\" rather than the style sheet's preferred \"চুল্লি\"; understood accurately in context."
+    }
+  ]
+}

@@ -9,7 +9,7 @@ Principalul pericol pe termen lung în lucrul cu glazurile{{en: glaze}} este pra
 
 Inspirat timp îndelungat, acest praf poate provoca **silicoză**, o boală pulmonară pe care HSE o descrie ca „gravă și ireversibilă” și care poate „provoca invaliditate permanentă și deces prematur”. Poate provoca și **BPOC** (bronhopneumopatia obstructivă cronică: bronșită de lungă durată și emfizem), pe care fumatul o agravează. IARC, agenția pentru cancer a Organizației Mondiale a Sănătății, încadrează silicea cristalină inhalată în grupa 1, „cancerigen pentru om”.
 
-Silicea nu se transformă în vapori în cuptor, iar o glazură umedă nu prezintă un pericol la inhalare decât dacă este pulverizată: ceața de pulverizare conține silice și se usucă în praf (vezi Pulverizarea, mai jos). Trebuie să aveți grijă atunci când materialul este uscat: când deschideți sacii, când cântăriți, când amestecați pulberea în apă și când curățați picăturile, ceața de pulverizare depusă (overspray) și resturile de glazură după ce s-au uscat și au redevenit praf.
+Silicea nu se transformă în vapori în cuptor, iar o glazură umedă nu prezintă un pericol la inhalare decât dacă este pulverizată: ceața de pulverizare conține silice și se usucă în praf (vedeți Pulverizarea, mai jos). Trebuie să aveți grijă atunci când materialul este uscat: când deschideți sacii, când cântăriți, când amestecați pulberea în apă și când curățați picăturile, ceața de pulverizare depusă (overspray) și resturile de glazură după ce s-au uscat și au redevenit praf.
 
 ### Valori-limită de expunere
 

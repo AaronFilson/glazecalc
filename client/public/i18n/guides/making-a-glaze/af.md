@@ -250,7 +250,7 @@ Derek Au werk in drie stappe op: 'n toets van 50 of 100 g, 'n proef van 1 tot 2 
 - elke teël in dieselfde oondlading
 - 'n merk op elke teël voor die bak, met 'n stempel, kerf of onderglasuurpotlood. Gebakte teëls lyk eenders, en 'n merk wat voor die bak gemaak is, hou deur die oond, sodat jy altyd kan sê watter resep elke teël is.
 
-Ons stel teëls voor wat regop staan, aangesien 'n plat teël wegsteek hoe ver 'n glasuur loop, met 'n getekstureerde band om te wys hoe die glasuur oor rande breek, en 'n kaal voet. Sit elkeen op 'n klein bakkie of 'n stukkie biskwiet, of op 'n rak met rakdeklaag, om drupe op te vang. Sit 'n **getuiekegel**, 'n klein keramiekkegel wat buig wanneer dit genoeg hitte gehad het, naby die teëls om te wys wat hulle ontvang het; die [bakgids](/guides/firing) verduidelik kegels. Gee elke teël 'n kort kode, en skryf dit teenoor die resep in jou rekords. Willers, wat vir Ceramic Arts Network skryf, gebruik getalle en letters, en skryf die stelsel self voor in die notaboek.
+Ons stel teëls voor wat regop staan, aangesien 'n plat teël wegsteek hoe ver 'n glasuur loop, met 'n getekstureerde band om te wys hoe die glasuur oor rande breek, en 'n kaal voet. Sit elkeen op 'n klein bakkie of 'n stukkie biskwiet, of op 'n rak met rakdeklaag, om druppe op te vang. Sit 'n **getuiekegel**, 'n klein keramiekkegel wat buig wanneer dit genoeg hitte gehad het, naby die teëls om te wys wat hulle ontvang het; die [bakgids](/guides/firing) verduidelik kegels. Gee elke teël 'n kort kode, en skryf dit teenoor die resep in jou rekords. Willers, wat vir Ceramic Arts Network skryf, gebruik getalle en letters, en skryf die stelsel self voor in die notaboek.
 
 ### Lynmengsels
 

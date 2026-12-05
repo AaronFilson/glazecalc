@@ -1,0 +1,62 @@
+{
+  "language": "mr",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:account:settings.lead.warning#9",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Use lead only as a frit, never as raw red, white or yellow lead or litharge. Mix it wet, never spray it, wear a respirator and clean up wet. Keep lead-glazed ware away from food and drink unless a laboratory leach test of the fired piece has passed.",
+      "backTranslation": "Use lead only as a frit, never as raw red, white, or yellow lead or litharge. Mix it wet, never spray, wear a respirator mask, and clean wet. Keep vessels coated with a glaze containing lead away from food and drinks, unless the fired vessel has passed a laboratory leaching test.",
+      "translated": "फक्त फ्रिट म्हणून शिसे वापरा, कच्चे लाल, पांढरे किंवा पिवळे शिसे किंवा लिथार्ज म्हणून कधीही नाही. ते ओले मिसळा, कधीही स्प्रे करू नका, रेस्पिरेटर मास्क घाला आणि ओल्या पद्धतीने साफ करा. शिसे असलेला ग्लेझ लावलेली भांडी अन्न आणि पेयांपासून दूर ठेवा, भाजलेल्या भांड्याची प्रयोगशाळेतील लीचिंग चाचणी उत्तीर्ण झाल्याशिवाय.",
+      "proposedFix": "फक्त फ्रिट म्हणून शिसे वापरा, कच्चे लाल, पांढरे किंवा पिवळे शिसे किंवा लिथार्ज म्हणून कधीही नाही. ते ओले मिसळा, कधीही स्प्रे करू नका, रेस्पिरेटर मास्क घाला आणि ओल्या पद्धतीने साफ करा. भाजलेल्या भांड्याची प्रयोगशाळेतील लीचिंग चाचणी उत्तीर्ण झाल्याशिवाय शिसे असलेला ग्लेझ लावलेली भांडी अन्न आणि पेयांपासून दूर ठेवा.",
+      "rationale": "Trailing \"उत्तीर्ण झाल्याशिवाय\" follows English end-placed \"unless...\"; fronting the condition reads more naturally in Marathi while keeping identical safety meaning."
+    },
+    {
+      "id": "i18n-json:records:thai-kaolin-from-lampang-province-used-ed6bx5#445",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Thai kaolin from Lampang Province used in northern Thai stoneware bodies and wood-ash celadon glazes. Higher in free quartz and potash than washed European china clay.",
+      "backTranslation": "Thai kaolin from Lampang province used in stoneware bodies and wood-ash celadon glazes in northern Thailand. Compared to washed European china clay, it contains more free quartz and potash.",
+      "translated": "उत्तर थायलंडमधील स्टोनवेअर बॉडी आणि लाकडाच्या राखेच्या सेलाडॉन ग्लेझमध्ये वापरले जाणारे लांपांग प्रांतातील थाई केओलिन. धुतलेल्या युरोपियन चायना क्लेपेक्षा यात मुक्त क्वार्ट्झ आणि पोटॅश अधिक असते.",
+      "proposedFix": "उत्तर थायलंडमधील स्टोनवेअर बॉडी आणि लाकडाच्या राखेच्या सेलाडॉन ग्लेझमध्ये वापरले जाणारे लांपांग प्रांतातील थाई काओलिन. धुतलेल्या युरोपियन चायना क्लेपेक्षा यात मुक्त क्वार्ट्झ आणि पोटॅश अधिक असते.",
+      "rationale": "Uses \"केओलिन\" whereas nearby Marathi records spell kaolin as \"काओलिन\"; minor orthographic inconsistency."
+    },
+    {
+      "id": "i18n-json:regions:eurasian-economic-union-eaeu-migration-limits-1hf95zd#541",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Eurasian Economic Union (EAEU) migration limits for ceramic ware tested in 4% acetic acid (GOST 25185-93).",
+      "backTranslation": "Eurasian Economic Union (EAEU) migration limits for ceramic vessels tested in 4% acetic acid (GOST 25185-93).",
+      "translated": "4% ॲसेटिक आम्लात (GOST 25185-93) चाचणी केलेल्या सिरॅमिक भांड्यांसाठी युरेशियन इकॉनॉमिक युनियनच्या (EAEU) मायग्रेशन मर्यादा.",
+      "proposedFix": "4% ॲसेटिक आम्लात (GOST 25185-93) चाचणी केलेल्या सिरॅमिक भांड्यांसाठी युरेशियन इकॉनॉमिक युनियनच्या (EAEU) धातू-झिरप (मायग्रेशन) मर्यादा.",
+      "rationale": "Transliterates \"migration limits\" as \"मायग्रेशन मर्यादा\" without a Marathi gloss; clear in regulatory context."
+    },
+    {
+      "id": "famous-glaze:longquan-celadon:safety#849",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Traditional Longquan celadon is a lead-free, high-fired lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and wear an appropriate dust mask or respirator when handling dry powders.",
+      "backTranslation": "Traditional Longquan celadon is a lead-free, high-temperature lime-alkali silicate glaze. Dry porcelain stone, zijin clay, and whiting contain crystalline silica or fine alkaline dust; mix wet and use an appropriate dust mask or respirator when handling dry powders.",
+      "translated": "पारंपरिक लाँगक्वान सेलाडॉन ही शिसेविरहित, उच्च-तापमान चुना-अल्कली सिलिकेट ग्लेझ आहे. कोरड्या पोर्सिलेन दगडात, झिजिन मातीत आणि व्हाइटिंगमध्ये स्फटिकी सिलिका किंवा सूक्ष्म अल्कधर्मी धूळ असते; ओलसर मिसळा आणि कोरड्या पावडर हाताळताना योग्य डस्ट मास्क किंवा रेस्पिरेटर वापरा.",
+      "proposedFix": "पारंपरिक लाँगक्वान सेलाडॉन हा शिसे-मुक्त, उच्च-तापमान चुना-अल्कली सिलिकेट ग्लेझ आहे. कोरड्या पोर्सिलेन दगडात, झिजिन मातीत आणि व्हाइटिंगमध्ये स्फटिकी सिलिका किंवा सूक्ष्म अल्कलीयुक्त धूळ असते; ओलसर मिसळा आणि कोरड्या पावडर हाताळताना योग्य धुळीचा मास्क किंवा रेस्पिरेटर वापरा.",
+      "rationale": "Uses feminine agreement (\"ही ... ग्लेझ\") and loanword \"डस्ट मास्क\" where most Marathi entries use masculine \"हा ग्लेझ\" and \"धुळीचा मास्क\"."
+    },
+    {
+      "id": "famous-glaze:gzhel-porcelain:firing.note",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-temperature porcelain glost firing in reduction (about 1250–1380 °C); Neklyudova (2017) notes that reducing kiln conditions and trace Fe2O3 shift glaze tint toward greenish (-a*).",
+      "backTranslation": "High-temperature porcelain glaze firing in a reduction atmosphere (about 1250–1380 °C); Neklyudova (2017) notes that kiln reduction conditions and trace Fe2O3 tilt the glaze hue slightly toward green (-a*).",
+      "translated": "क्षपण वातावरणात उच्च तापमानावर पोर्सिलीन ग्लेझ भाजणी (सुमारे 1250–1380 °C); नेकल्युडोवा (2017) नमूद करतात की भट्टीतील क्षपण परिस्थिती आणि सूक्ष्म Fe2O3 मुळे ग्लेझची छटा हिरवट (-a*) दिशेने झुकते.",
+      "proposedFix": "रिडक्शन वातावरणात उच्च तापमानावर पोर्सिलीन ग्लेझ भाजणी (सुमारे 1250–1380 °C); नेकल्युडोवा (2017) नमूद करतात की भट्टीतील रिडक्शन परिस्थिती आणि सूक्ष्म Fe2O3 मुळे ग्लेझची छटा हिरवट (-a*) दिशेने झुकते.",
+      "rationale": "Uses textbook Sanskritic \"क्षपण\" for \"reduction\" instead of studio loanword \"रिडक्शन\" favored elsewhere; chemically accurate."
+    }
+  ]
+}

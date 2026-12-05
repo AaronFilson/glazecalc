@@ -1,0 +1,128 @@
+{
+  "language": "ku",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:account:secondStep.leadRecovery#2",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Enter one of the recovery codes you saved when you turned on two-step sign-in. Each code works once.",
+      "backTranslation": "Enter one of the recovery codes that by-you were-saved (passive participle mismatch) when you opened two-step sign-in.",
+      "translated": "Yek ji kodên vegerandinê yên ku we dema têketina du-gavî vekir tomarkirî bûn binivîsin. Her kod tenê carekê dixebite.",
+      "proposedFix": "Yek ji kodên vegerandinê yên ku we dema têketina du-gavî vekir tomar kiribûn binivîsin. Her kod tenê carekê dixebite.",
+      "rationale": "Ergative agent 'we' pairs with past-perfect active tomar kiribûn, not stative adjective tomarkirî bûn."
+    },
+    {
+      "id": "i18n-json:guides:silica.lowerThanEu#68",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Lower than the EU's binding limit of {value} mg/m³.",
+      "backTranslation": "Lower than the EU's binding limit [fem. ezafe ya] {value} mg/m³.",
+      "translated": "Ji sînorê mecbûrî yê YE ya {value} mg/m³ kêmtir e.",
+      "proposedFix": "Ji sînorê mecbûrî yê YE yê {value} mg/m³ kêmtir e.",
+      "rationale": "Ezafe gender mismatch: sînor ('limit') is masculine, so the second ezafe linking '{value} mg/m³' to sînor takes yê, not feminine ya."
+    },
+    {
+      "id": "i18n-json:guides:silica.unknown#72",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "We could not confirm the national limit in {region}. The EU's binding limit of {value} mg/m³ applies in every member state.",
+      "backTranslation": "We could not confirm the national limit in {region}. The EU's binding limit [fem. ezafe ya] {value} mg/m³ applies in every member state.",
+      "translated": "Me nikarî sînorê neteweyî li herêma {region} piştrast bikin. Sînorê mecbûrî yê YE ya {value} mg/m³ li her dewleta endam derbasdar e.",
+      "proposedFix": "Me nikarî sînorê neteweyî li herêma {region} piştrast bikin. Sînorê mecbûrî yê YE yê {value} mg/m³ li her dewleta endam derbasdar e.",
+      "rationale": "Same masculine ezafe mismatch (ya -> yê) as #68."
+    },
+    {
+      "id": "i18n-json:guides:food.category.auSmall#100",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Cups, mugs, jugs, bowls, teapots and other tableware under 1100 mL",
+      "backTranslation": "Cups, mugs, WATERCRESS/CRESS (tûzik), bowls, teapots and other tableware under 1100 mL",
+      "translated": "Fîncan, kûp, tûzik, kase, çaydank û firaxên din ên sifreya xwarinê yên ji 1100 mL kêmtir",
+      "proposedFix": "Fîncan, kûp, kûzik, kase, çaydank û firaxên din ên sifreya xwarinê yên ji 1100 mL kêmtir",
+      "rationale": "Single-letter typo tûzik ('watercress/cress' plant) instead of kûzik ('jug/pitcher', cf. kûze in ku.md)."
+    },
+    {
+      "id": "i18n-json:records:high-iron-volcanic-basalt-quarry-powder-xtnndc#449",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-iron volcanic basalt quarry powder from Ababi, Karangasem Regency, Bali, Indonesia, used raw as the primary colorant, flux, and silica-alumina source in Indonesian Cone 8–10 basalt stoneware glazes. XRF oxide analysis and ignition loss are from Sundari et al. (2024), Table 3.",
+      "backTranslation": "... in Indonesian Cone 8–10 [untranslated English 'Cone'] basalt stoneware glazes...",
+      "translated": "Toza kanza bazalta volkanîk a hesin-bilind ji Ababi, Herêma Karangasem, Balî, Endonezya, ku bi xavî wekî rengdêra sereke, helîner û çavkaniya sîlîka-alûmînayê di glazeyên stoneware yên bazaltî yên Cone 8–10 yên Endonezyayê de tê bikaranîn. Analîza oksîdên XRF û windabûna şewitandinê (LOI) ji Sundari et al. (2024), Tablo 3 ne.",
+      "proposedFix": "Toza kanza bazalta volkanîk a hesin-bilind ji Ababi, Herêma Karangasem, Balî, Endonezya, ku bi xavî wekî rengdêra sereke, helîner û çavkaniya sîlîka-alûmînayê di glazeyên stoneware yên bazaltî yên konî 8–10 yên Endonezyayê de tê bikaranîn. Analîza oksîdên XRF û windabûna şewitandinê (LOI) ji Sundari et al. (2024), Tablo 3 ne.",
+      "rationale": "Untranslated English 'Cone 8–10' instead of ku.md glossary konî 8–10."
+    },
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#817",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "register",
+      "english": "With a pet, do nothing until the vet or animal poison line tells you what to do.",
+      "backTranslation": "With a pet, do nothing (2sg) until the vet or animal poison line tells you (2pl) what to do (2pl).",
+      "translated": "Bi ajaleke malê re, tu tiştî neke heta ku beytar an xeta jehrê ya ajalan ji we re nebêje çi bikin.",
+      "proposedFix": "Keep register consistent within the same clause (nekin ... we ... bikin).",
+      "rationale": "Mid-sentence switch from 2sg imperative neke to 2pl we/bikin."
+    },
+    {
+      "id": "guide:home-safety:keeping-dust-in-the-studio#820",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A university ceramics safety page says to avoid dry sweeping",
+      "backTranslation": "A university ceramics safety page [typo Rêpeleke] says to avoid dry sweeping",
+      "translated": "Rêpeleke ewlehiya seramîkê ya zanîngehekê dibêje ji maltina hişk dûr bikevin",
+      "proposedFix": "Fix typo Rêpeleke -> Rûpeleke.",
+      "rationale": "Spelling typo Rêpeleke instead of Rûpeleke ('a page', cf. #818 Rûpeleke ewlehiya seramîkê)."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A university kiln safety sheet requires CO alarms with gas kilns.",
+      "backTranslation": "A university kiln safety sheet [typo Rêpeleke] requires CO alarms with gas kilns.",
+      "translated": "Rêpeleke ewlehiya firinê ya zanîngehekê bi firinên gazê re alarmên COyê ferz dike.",
+      "proposedFix": "Fix typo Rêpeleke -> Rûpeleke (or Peleke).",
+      "rationale": "Same spelling typo Rêpeleke -> Rûpeleke as #820."
+    },
+    {
+      "id": "guide:safe-mixing:cleaning#830",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Ordinary shop and household vacuums are not rated this way",
+      "backTranslation": "Ordinary shop [typo dikkan] and household vacuums are not rated this way",
+      "translated": "Gêzikên asayî yên dikkan û malê bi vî awayî nehatine nirxandin",
+      "proposedFix": "Fix Turkish-influenced double-k typo dikkan -> dikan (or atolye).",
+      "rationale": "Standard Hawar Kurmanji spelling is dikan (single k), not Turkish-influenced dikkan."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "Use a non-combustible floor such as concrete or ceramic tile, never wood, carpet or vinyl.",
+      "backTranslation": "Use a non-combustible floor such as concrete or ceramic-of-ceramic (qeramîka seramîkê), never wood, carpet or vinyl.",
+      "translated": "Erdekî neşewatbar wekî beton an qeramîka seramîkê bi kar bîne, tu carî dar, xalîçe an vînîl neke.",
+      "proposedFix": "Replace redundant Arabic-loan qeramîka seramîkê with kaşiya seramîkê.",
+      "rationale": "qeramîka seramîkê is an unidiomatic pleonasm ('ceramic of ceramic') using Arabic-derived qeramîk for 'tile'."
+    },
+    {
+      "id": "mail:mail:RESET_STOPPED.stopped#903",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "In case someone else had the old password, the reset also stopped these:\n\n",
+      "backTranslation": "If someone else had had (irrealis conditional) the old password, the reset also stopped these:\n\n",
+      "translated": "Heke kesekî din xwediyê şîfreya kevn bûya, ji nû ve sazkirinê ev jî rawestandin:\n\n",
+      "proposedFix": "Ji bo egera ku kesekî din xwediyê şîfreya kevn be, ji nû ve sazkirinê ev jî rawestandin:\n\n",
+      "rationale": "Uses counterfactual conditional Heke ... bûya ('If someone else had had...') rather than precautionary 'In case...' (Ji bo egera ku...), slightly obscuring that these items were stopped unconditionally as a precaution."
+    }
+  ]
+}

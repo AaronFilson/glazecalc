@@ -1,0 +1,95 @@
+{
+  "language": "fa-AF",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:poison.label#16",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Who to call in {region}",
+      "backTranslation": "Emergency contact in region {region}",
+      "translated": "تماس عاجل در منطقه {region}",
+      "proposedFix": "نمبرهای تماس در منطقه {region}",
+      "rationale": "Renders \"Who to call in {region}\" as \"تماس عاجل\" (\"Emergency contact\"), slightly narrowing a table that also lists non-emergency poison/medical advice and veterinary numbers (compare poison.caption#17)."
+    },
+    {
+      "id": "i18n-json:regions:cooking-ware-is-tested-hot-two-1q5qa3v#537",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "Cooking ware is tested hot, two hours in 4% acetic acid at 98 °C, while other pieces stand 24 hours at 22 °C (pieces for the microwave, 15 minutes at 100 °C), so its limits cannot be compared with the other rows or with other countries'' cooking ware. Read in the standard''s issued text on the site of a Guangdong provincial regulator, as the national database could not be reached.",
+      "backTranslation": "Cooking ware is tested hot, two hours in 4% acetic acid at 98 °C, whereas other pieces stay 24 hours at 22 °C (microwave ware, 15 minutes at 100 °C), so its limits cannot be compared with other rows or with cooking ware of other countries. This text was read in a published copy of the standard on a Guangdong provincial regulatory agency website, because accessing the national database was not possible.",
+      "translated": "ظروف پخت‌وپز به‌صورت داغ آزمایش می‌شوند، دو ساعت در اسید استیک 4% در دمای 98 °C، در حالی که قطعات دیگر 24 ساعت در دمای 22 °C می‌مانند (قطعات مخصوص مایکروویو، 15 دقیقه در 100 °C)، بنابراین حدود آن را نمی‌توان با ردیف‌های دیگر یا با ظروف پخت‌وپز کشورهای دیگر مقایسه کرد. این متن در نسخه منتشرشده استاندارد در ویب‌سایت یک نهاد نظارتی استان گوانگ‌دونگ خوانده شده است، زیرا دسترسی به پایگاه داده ملی ممکن نبود.",
+      "proposedFix": "...در ویب‌سایت یک نهاد نظارتی ولایت گوانگ‌دونگ خوانده شده است...",
+      "rationale": "Uses Iranian \"استان\" instead of Afghan Dari \"ولایت\" (used elsewhere in fa-AF, e.g. safety#660 and records#445); meaning and all test temperatures/durations are preserved."
+    },
+    {
+      "id": "i18n-json:safety:police-nationale-short-code-toll-free-rm2j4j#794",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Police Nationale short code (toll-free 80 00 11 15; legacy 17 also appears in directories).",
+      "backTranslation": "Police Nationale short code (free 80 00 11 15; former number 17 is also seen in guidelines).",
+      "translated": "کود کوتاه Police Nationale (رایگان 80 00 11 15؛ شماره سابقه 17 نیز در رهنمودها دیده می‌شود).",
+      "proposedFix": "کود کوتاه Police Nationale (رایگان 80 00 11 15؛ شماره سابقه 17 نیز در فهرست‌های تماس دیده می‌شود).",
+      "rationale": "Renders \"directories\" as \"رهنمودها\" (\"guidelines\"); same wording in safety#795. Emergency numbers and free-call status remain exact."
+    },
+    {
+      "id": "i18n-json:safety:protection-civile-fire-and-rescue-short-1w1yob5#795",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Protection Civile fire and rescue short code (toll-free 80 00 12 01; legacy 18 for fire and 15 for medical assistance also appear in directories).",
+      "backTranslation": "Protection Civile fire and rescue short code (free 80 00 12 01; former numbers 18 for fire and 15 for health assistance are also seen in guidelines).",
+      "translated": "کود کوتاه اطفائیه و نجات Protection Civile (رایگان 80 00 12 01؛ شماره‌های سابقه 18 برای اطفائیه و 15 برای کمک صحی نیز در رهنمودها دیده می‌شوند).",
+      "proposedFix": "کود کوتاه اطفائیه و نجات Protection Civile (رایگان 80 00 12 01؛ شماره‌های سابقه 18 برای اطفائیه و 15 برای کمک صحی نیز در فهرست‌های تماس دیده می‌شوند).",
+      "rationale": "Renders \"directories\" as \"رهنمودها\" (\"guidelines\"); emergency numbers remain exact."
+    },
+    {
+      "id": "i18n-json:safety:police-nationale-d-hai-ti-emergency-1getl54#800",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Police Nationale d’Haïti emergency line (122 also connects to Police; local line reliability is limited).",
+      "backTranslation": "Police Nationale d'Haïti emergency line (number 122 also connects to police; local line reliability [اعتبار خط] is limited).",
+      "translated": "خط عاجل Police Nationale d’Haïti (شماره 122 نیز به پولیس وصل می‌شود؛ اعتبار خط محلی محدود است).",
+      "proposedFix": "خط عاجل Police Nationale d’Haïti (شماره 122 نیز به پولیس وصل می‌شود؛ قابلیت اطمینان خط محلی محدود است).",
+      "rationale": "Uses \"اعتبار خط محلی\" (more commonly \"credit/validity\" in Dari) instead of \"قابلیت اطمینان\" for \"reliability\"; same wording in safety#801."
+    },
+    {
+      "id": "i18n-json:safety:fire-service-emergency-line-local-coverage-dzi9sa#801",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Fire service emergency line (local coverage and reliability are limited).",
+      "backTranslation": "Fire service emergency line (local coverage and reliability [اعتبار] are limited).",
+      "translated": "خط عاجل خدمات اطفائیه (پوشش و اعتبار محلی محدود است).",
+      "proposedFix": "خط عاجل خدمات اطفائیه (پوشش و قابلیت اطمینان محلی محدود است).",
+      "rationale": "Uses \"اعتبار محلی\" instead of \"قابلیت اطمینان محلی\" for \"local reliability\"; meaning remains clear in context."
+    },
+    {
+      "id": "guide:home-safety:most-dangerous#818",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "A university ceramics safety page names lead, cadmium, cobalt and chromium among the especially hazardous glaze ingredients.",
+      "backTranslation": "A university [دانشگاهی: Iranianism] ceramics safety page names lead, cadmium, cobalt, and chrome as especially hazardous glaze materials.",
+      "translated": "یک صفحه ایمنی سرامیک دانشگاهی از سرب، کادمیوم، کبالت و کروم به‌عنوان مواد به‌ویژه خطرناک لعاب نام می‌برد.",
+      "proposedFix": "یک صفحه ایمنی سرامیک پوهنتونی از سرب، کادمیوم، کبالت و کروم به‌عنوان مواد به‌ویژه خطرناک لعاب نام می‌برد.",
+      "rationale": "Uses Iranian \"دانشگاهی\" instead of Afghan Dari \"پوهنتونی\" (same in home-safety#820, #822, #823 and safe-mixing#830, #832, #833, #834); widely understood by Dari readers and preserves exact safety meaning."
+    },
+    {
+      "id": "guide:safe-mixing:materials#833",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Group 2B \"possibly carcinogenic to humans\"",
+      "backTranslation": "Group 2B \"possibly carcinogenic to humans\"",
+      "translated": "گروه 2B «امکاناً سرطان‌زا برای انسان»",
+      "proposedFix": "گروه 2B «ممکن است برای انسان سرطان‌زا باشد»",
+      "rationale": "Uses somewhat bookish \"امکاناً سرطان‌زا برای انسان\" for IARC Group 2B \"possibly carcinogenic to humans\" (and Iranian \"دانشگاه یوتا\" instead of \"پوهنتون یوتا\"); distinction between Group 1, 2A, 2B, and 3 remains clear."
+    }
+  ]
+}

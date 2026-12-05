@@ -75,7 +75,7 @@
     "lookupNearest": "Chawpi velocidadpi {temp} temperaturaman aswan qaylla Orton conokuna:",
     "lookupJump": "Tablapi cono {cone} qhaway",
     "lookupEmpty": "Tablapi manam mayqin Orton conopas “{query}” nisqawan tupanchu. {minCone}-manta {maxCone}-kama conota utaq {minC} °C-manta {maxC} °C-kama ({minF} °F-manta {maxF} °F-kama) temperaturata pruway.",
-    "zeroNote": "Ñawpaq cero ({cool} vs {hot}): 0-wan qallariq cono yupaykunaqa qhipamanmi yupakun — aswan askha cero kaptinqa aswan chiri. Cono {cool}qa cono {hot}manta {diffC} °C ({diffF} °F) aswan chiripim k’umuykun.",
+    "zeroNote": "Ñawpaq cero ({cool} vs {hot}): 0-wan qallariq cono yupaykunaqa qhipamanmi yupakun — aswan achka cero kaptinqa aswan chiri. Cono {cool}-qa cono {hot}-manta {diffC} °C ({diffF} °F) nisqamanta aswanwanmi aswan chiripi k''umuykun.",
     "holdNote": "Q’uñichiy velocidadwan hap’iywan: utqay wichariykunaqa kikin conota k’umuykuchinapaq aswan hatun puntapi temperaturatam munanku; puntapi hap’iyqa ruphaypa llamk’ayninta (heatwork) yapan (yaqa {shortMin} minuto ≈ +{shortC} °C / +{shortF} °F; {longHours} hora ≈ +1 cono). <firing>Cono testigokunata akllay hinaspa churay</firing>.",
     "bandsHeading": "Receta calculadorapi huk ruphachiy rakita pruway",
     "bandsIntro": "Esmaltepa fórmula unitarianta (UMF) hinaspa SiO₂ : Al₂O₃ tupuyninta hornoykipa ruphachiy temperaturanpaq lluqsisqa limitekunawan tupachispa qhaway:",

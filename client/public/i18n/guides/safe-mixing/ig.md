@@ -7,9 +7,9 @@ lead: Otu esi egbochi uzuzu glaze ịbanye na ngụgụ gị, na anwụrụ kiln
 
 Ihe ize ndụ kacha ukwuu n'ogologo oge n'ọrụ glaze bụ uzuzu, karịsịa **uzuzu crystalline silica a na-eku ume** (respirable crystalline silica): irighiri quartz ma ọ bụ cristobalite (ụdị kristal nke silica) dị obere nke na ha nwere ike iru n'ime ime ngụgụ. Silica kristal nwere ike ịbụ ihe dị ka 10 ruo 60% nke ịdị arọ glaze mgbe ọ kpọrọ nkụ, na ọtụtụ ụrọ (ma e wezụga kaolin) na ọtụtụ feldspar na-ebukwa quartz dị nro. Health and Safety Executive (HSE) nke UK kwuru na uzuzu a "dị nro nke ukwuu, a naghịkwa ahụ ya n'ìhè nkịtị", ya mere ụlọ na-ele anya ka ọ dị ọcha egosighị na ikuku ya dị ọcha.
 
-Ọ bụrụ na e kuru ya ume ruo ogologo oge, ọ nwere ike ịkpata **silicosis**, ọrịa ngụgụ nke HSE kọwara dị ka "ihe dị njọ, nke a na-apụghị ịgbanwe" nke nwere ike "ịkpata nkwarụ na-adịgide adịgide na ọnwụ n'oge". O nwekwara ike ịkpata **COPD** (chronic obstructive pulmonary disease: bronchitis na emphysema na-adịte aka), nke ịṅụ sịga na-eme ka ọ ka njọ. IARC, ụlọ ọrụ World Health Organization na-ahụ maka ọrịa kansa, tinyere silica kristal a na-eku ume na Group 1, "na-akpata kansa n'ime mmadụ".
+Ọ bụrụ na e kuru ya ume ruo ogologo oge, ọ nwere ike ịkpata **silicosis**, ọrịa ngụgụ nke HSE kọwara dị ka "ihe dị njọ, nke a na-apụghị ịgbanwe" nke nwere ike "ịkpata nkwarụ na-adịgide adịgide na ọnwụ tupu oge eruo". O nwekwara ike ịkpata **COPD** (chronic obstructive pulmonary disease: bronchitis na emphysema na-adịte aka), nke ịṅụ sịga na-eme ka ọ ka njọ. IARC, ụlọ ọrụ World Health Organization na-ahụ maka ọrịa kansa, tinyere silica kristal a na-eku ume na Group 1, "na-akpata kansa n'ime mmadụ".
 
-Silica anaghị aghọ anwụrụ n'ime kiln, glaze mmiri anaghịkwa abụ ihe ize ndụ a na-eku ume ma ọ bụrụ na a gbaghị ya dị ka spray: alụlụ spray na-ebu silica ma kpọọ nkụ ghọọ uzuzu (lee Ịgba spray, n'okpuru). Oge ị ga-akpachara anya bụ mgbe ihe kpọrọ nkụ: imeghe akpa, ịtụ ihe n'ihe ọtụtụ, ịgwakọta ntụ n'ime mmiri, na ihicha ihe kwụsịrị, spray fere efe na apịtị glaze mgbe ha kpọrọ nkụ ghọọ uzuzu ọzọ.
+Silica anaghị aghọ anwụrụ n'ime kiln, glaze mmiri anaghịkwa abụ ihe ize ndụ a na-eku ume ma ọ bụrụ na a gbaghị ya dị ka spray: alụlụ spray na-ebu silica ma kpọọ nkụ ghọọ uzuzu (lee Ịgba spray, n'okpuru). Oge ị ga-akpachara anya bụ mgbe ihe kpọrọ nkụ: imeghe akpa, ịtụ ihe n'ihe ọtụtụ, ịgwakọta ntụ n'ime mmiri, na ihicha ihe tasịrị (drips), spray fere efe na apịtị glaze mgbe ha kpọrọ nkụ ghọọ uzuzu ọzọ.
 
 ### Oke ikuku uzuzu
 
@@ -18,17 +18,17 @@ Iwu ebe ọrụ na-esetịpụ **oke ikuku uzuzu** (exposure limit): silica kach
 Table: Oke ebe ọrụ maka uzuzu crystalline silica a na-eku ume (ọnụ ọgụgụ etiti awa 8)
 Label: Oke silica
 
-| Mpaghara       |                   Oke | Ihe edeturu                                                                                   |
-| -------------- | --------------------: | --------------------------------------------------------------------------------------------- |
-| United States  | 0.05 mg/m³ (50 µg/m³) | Oke OSHA. Ndị were mmadụ n'ọrụ ga-amalite ime ihe na 25 µg/m³, "ọkwa ime ihe" (action level). |
-| United Kingdom |             0.1 mg/m³ | A ga-edokwa ikuku uzuzu "dị ala dị ka o kwere omume n'ụzọ ezi uche".                          |
-| European Union |             0.1 mg/m³ | Oke na-ejide n'iwu (Directive 2017/2398). Mba ụfọdụ nọ na ya setịpụrụ oke dị ala karịa.       |
-| Australia      |            0.05 mg/m³ | Kemgbe July 2020. Na June 2026, ọtụtụ ndị minista akwadoghị ibelata ya ruo 0.025.             |
-| New Zealand    |           0.025 mg/m³ | Kemgbe 2023. Ụkpụrụ WorkSafe bụ ndụmọdụ, ọ bụghị oke iwu.                                     |
+| Mpaghara       |                   Oke | Ihe edeturu                                                                                       |
+| -------------- | --------------------: | ------------------------------------------------------------------------------------------------- |
+| United States  | 0.05 mg/m³ (50 µg/m³) | Oke OSHA. Ndị were mmadụ n'ọrụ ga-amaliterịrị ime ihe na 25 µg/m³, "ọkwa ime ihe" (action level). |
+| United Kingdom |             0.1 mg/m³ | A ga-edokwarịrị ikuku uzuzu "dị ala dị ka o kwere omume n'ụzọ ezi uche".                          |
+| European Union |             0.1 mg/m³ | Oke na-ejide n'iwu (Directive 2017/2398). Mba ụfọdụ nọ na ya setịpụrụ oke dị ala karịa.           |
+| Australia      |            0.05 mg/m³ | Kemgbe July 2020. Na June 2026, ọtụtụ ndị minista akwadoghị ibelata ya ruo 0.025.                 |
+| New Zealand    |           0.025 mg/m³ | Kemgbe 2023. Ụkpụrụ WorkSafe bụ ndụmọdụ, ọ bụghị oke iwu.                                         |
 
 Ibe ụfọdụ na-ekwu 0.025 mg/m³ maka Australia, mana oke gọọmentị ka bụ 0.05. N'ụzọ ọ bụla, ndụmọdụ ahụ bụ otu: mee ka uzuzu dị ala dị ka i nwere ike.
 
-Ọtụtụ mba nọ na EU setịpụrụ oke dị ala karịa nke EU. Oke ebe ị bi, iwu na-esetịpụ ya na òtù mba na-ahụ maka nchekwa n'ebe ọrụ:
+Mba EU ole na ole setịpụrụ oke dị ala karịa nke EU. Oke ebe ị bi, iwu na-esetịpụ ya na òtù mba na-ahụ maka nchekwa n'ebe ọrụ:
 
 ::silica-limit
 
@@ -116,13 +116,13 @@ Uzuzu dakwasịrị n'ala, n'elu tebụl ọrụ na n'uwe na-alaghachi n'ikuku o
 ### Hichaa na mmiri
 
 - **Jiri mmiri hichaa ala na elu ihe.** University of Utah na-atụ aro ihicha ala na elu ebe ọrụ na mmiri kwa ụbọchị, HSE na-arịọkwa ebe ọrụ ka ha saa ebe ahụ na njedebe ụbọchị ọ bụla. N'ụlọ, anyị na-atụ aro ihicha ala na elu ihe mgbe ọ bụla ịgwakọta gachara.
-- **Ekwela ka ị zachaa nkụ, hiri nkụ ma ọ bụ jiri ikuku a pịkọrọ apịkọ.** OSHA machibidoro ihe ndị a ebe ha na-agbakwunye na ikuku uzuzu, HSE kwukwara na ekwesighi iji brush ma ọ bụ ikuku wepụ uzuzu n'akpụkpọ ahụ ma ọ bụ n'uwe.
+- **Azachala nkụ, ejila brush hichaa nkụ ma ọ bụ ejila ikuku a pịkọrọ apịkọ ma ọlị.** OSHA machibidoro ihe ndị a ebe ha na-agbakwunye na ikuku uzuzu, HSE kwukwara ka a ghara iji brush ma ọ bụ ikuku wepụ uzuzu n'akpụkpọ ahụ ma ọ bụ n'uwe ma ọlị.
 - **Jiri naanị igwe e mere maka uzuzu dị nro nwere ihe ize ndụ wee vacuum:** **HEPA** na US (filter na-ejide opekata mpe 99.97% nke irighiri ihe dị 0.3 µm n'obosara), ma ọ bụ opekata mpe **dust Class M** na UK na EU. N'ebe ndị ọzọ, chọọ ọkwa yiri ya. A naghị enye vacuum nkịtị nke ụlọ ọrụ na nke ụlọ ọkwa dị otú a, anyị agaghịkwa eji ha, n'ihi na uzuzu dị nro nwere ike ịgafe ha ma si n'ebe ikuku na-apụ pụta. Yiri respirator gị mgbe ị na-atọgbọ ya chakoo.
 
 ### Uwe, nri na aka
 
 - **Yiri uwe naanị maka ụlọ ọrụ ite** nke akwa a kpara nke ọma nke na-adịghị ejide uzuzu, ma saa ha ọtụtụ mgbe (Utah na-atụ aro kwa izu), iche na uwe ndị ọzọ. HSE kwuru na uwe nwere uzuzu na-aga n'ihu ime ka i kuru uzuzu mgbe ọrụ gachara, ya mere anyị na-atụ aro ka i gbanwee uwe tupu ị banye n'akụkụ ndị ọzọ nke ụlọ.
-- **Erila nri, aṅụla ihe ọṅụṅụ, aṅụla sịga n'ụlọ ọrụ ite.** Dị ka Digitalfire si kwuo ya, "mmadụ ekwesighi ighọta barium carbonate n'ụzọ ezighị ezi dị ka shuga tebụl mgbe ọ na-eme kọfị". Dee aha n'elu igbe ọ bụla.
+- **Erila nri, aṅụla ihe ọṅụṅụ, aṅụla sịga n'ụlọ ọrụ ite.** Dị ka Digitalfire si kwuo ya, "mmadụ ekwesịghị ịghọta barium carbonate n'ụzọ ezighị ezi dị ka shuga tebụl mgbe ọ na-eme kọfị". Dee aha n'elu igbe ọ bụla.
 - **Saa aka gị** tupu i rie nri, ṅụọ ihe, ṅụọ sịga ma ọ bụ jiri ụlọ mposi, ma hichaa n'okpuru mbọ gị. Jiri mmiri ọkụ na ncha dị nro kama ihe nhicha na-akọ akọ.
 
 Maka idebe uzuzu na ihe eji arụ ọrụ n'ebe dị anya site n'ụmụaka na anụ ụlọ, lee [Enyela ezinụlọ gị nsí](/guides/home-safety).
@@ -155,7 +155,7 @@ HSE dọrọ aka na ntị na ịgba spray "nwere ike imepụta alụlụ nwere R
 
 ### Ihe ịgba ọkụ na-ewepụta
 
-Ịgba ọkụ ọ bụla na-ewepụta anwụrụ, ọbụna na ụrọ nkịtị. Mmiri na carbon dioxide na-apụta, ya na "obere carbon monoxide" site n'ihe ndụ na-ere ọkụ, Dave Finkelnburg, na-ede na Ceramics Monthly, kpọkwara ike carbon monoxide nwere "ihe ize ndụ kacha nso". **Carbon monoxide** (CO) bụ gas na-anapụ ahụ oxygen, na-akpata ike ọgwụgwụ, isi ọwụwa na isi ntụgharị. Sulfur dị n'ụrọ ball na stoneware na-enye ịgba ọkụ bisque isi akwa rere ure, anwụrụ sulfur na-ere anya, imi na ngụgụ.
+Ịgba ọkụ ọ bụla na-ewepụta anwụrụ, ọbụna na ụrọ nkịtị. Mmiri na carbon dioxide na-apụta, ya na "obere carbon monoxide" site n'ihe organic (organic matter) na-ere ọkụ, Dave Finkelnburg, na-ede na Ceramics Monthly, kpọkwara ike carbon monoxide nwere "ihe ize ndụ kacha nso". **Carbon monoxide** (CO) bụ gas na-anapụ ahụ oxygen, na-akpata ike ọgwụgwụ, isi ọwụwa na isi ntụgharị. Sulfur dị n'ụrọ ball na stoneware na-enye ịgba ọkụ bisque isi akwa rere ure, anwụrụ sulfur na-ere anya, imi na ngụgụ.
 
 Ihe glaze na-agbakwunye ndị ọzọ. Oxide metal ụfọdụ na-emepụta anwụrụ, "karịsịa copper, zinc, manganese", nke nwere ike ịkpata **metal fume fever**, ọrịa nwere ịma jijiji na ahụ ọkụ. Lead (Pb) bụ "ihe ize ndụ karịsịa", University of Utah kwuru, n'ihi na ọ "na-aghọ vapor na okpomọkụ dị ala n'ụzọ ntụnyere": ọ bụrụ na a gbaa ya ọkụ ruo okpomọkụ stoneware, "lead ahụ ga-aghọ vapor". Fluorspar, cryolite na lepidolite na-ewepụta ngwakọta fluorine. Ọ dịghị onye bipụtarala ihe a tụrụ site na kiln ntụrụndụ, ya mere anyị na-atụ aro ịzipụ anwụrụ nke ịgba ọkụ ọ bụla.
 
@@ -177,7 +177,7 @@ Ihe glaze na-agbakwunye ndị ọzọ. Oxide metal ụfọdụ na-emepụta anw�
 - **Ala.** Jiri ala na-adịghị ere ọkụ dị ka concrete ma ọ bụ tile ceramic, ọ dịghị mgbe osisi, kapet ma ọ bụ vinyl. Debe osisi, akwụkwọ na ihe mgbaze n'ebe dị anya site na kiln.
 - **Ọkụ eletrik.** CIRMA na-atụ aro circuit nke ya naanị, ọ dịghị extension cord ma ọ bụ surge protector, iwepụ plọg n'etiti ịgba ọkụ, na ihe mgbanyụ ọkụ n'ime 25 ft (7.6 m).
 - **Okpomọkụ ụlọ.** Skutt kwuru ka i debe ụlọ ahụ n'okpuru {{38 °C; 100 °F}}, ma ọ bụghị ya, controller nwere ike ịgbanyụ kiln. Ebe ọ bụ na vent anaghị ewepụ okpomọkụ, obere ụlọ nwere ike ịchọkwa fan. Ekwela ka isi sprinkler na ihe na-achọpụta okpomọkụ nọ ozugbo n'elu kiln.
-- **Alarm carbon monoxide.** Anyị ahụghị iwu chọrọ otu maka kiln eletrik, mana ihe ndụ na-ere ọkụ na-emepụta CO, ya mere alarm n'ime ụlọ kiln na n'ime ụlọ ndị dị ya nso bụ nzọụkwụ nwere ezi uche, dị ọnụ ala (lee [Enyela ezinụlọ gị nsí](/guides/home-safety)).
+- **Alarm carbon monoxide.** Anyị ahụghị iwu chọrọ otu maka kiln eletrik, mana ihe organic na-ere ọkụ na-emepụta CO, ya mere alarm n'ime ụlọ kiln na n'ime ụlọ ndị dị ya nso bụ nzọụkwụ nwere ezi uche, dị ọnụ ala (lee [Enyela ezinụlọ gị nsí](/guides/home-safety)).
 
 Raku na-emepụta anwụrụ ọkụ na CO dị ukwuu; Utah na-adụ ọdụ ime ya n'èzí, n'ebe dị anya site n'ebe ikuku na-abata na windo. Maka ịgba ọkụ n'onwe ya, lee [Ịgba ọkụ na kiln dị mfe](/guides/firing).
 
@@ -223,8 +223,8 @@ Borax, boric acid, soda ash na potash na-agbaze na mmiri, ya mere anyị na-ewer
 
 ### Anya
 
-- Yiri iko nchekwa anya mgbe ị na-egwe ihe e tinyere glaze. Anyị na-atụkwa aro ha mgbe ị na-awụpụ ntụ.
-- **Ilele n'ime kiln dị ọkụ.** Kiln na-ewepụta radieshọn **infrared** (okpomọkụ ị na-adịghị ahụ anya) nke "nwere ike ịkpata cataract". Ọchịchịrị a na-atụ aro maka iko nwere ọkwa IR dị iche: 1.7 ruo 3.0 (University of Utah) na 2.0 ruo 5.0 (University of Calgary). Shade 3 dị n'ime ha abụọ; họrọ nke gbara ọchịchịrị karịa ma ọ bụrụ na ntụpọ apụta n'ihe ị na-ahụ.
+- Yiri ugogbe anya nchekwa mgbe ị na-egwe ihe e tinyere glaze. Anyị na-atụkwa aro ha mgbe ị na-awụpụ ntụ.
+- **Ilele n'ime kiln dị ọkụ.** Kiln na-ewepụta radieshọn **infrared** (okpomọkụ ị na-adịghị ahụ anya) nke "nwere ike ịkpata cataract". Ọchịchịrị (shade) a na-atụ aro maka ugogbe anya nwere ọkwa IR dị iche: 1.7 ruo 3.0 (University of Utah) na 2.0 ruo 5.0 (University of Calgary). Shade 3 dị n'ime ha abụọ; họrọ nke gbara ọchịchịrị karịa ma ọ bụrụ na ntụpọ apụta n'ihe ị na-ahụ.
 
 ## Ịgụ mpempe data nchekwa {#safety-data-sheets}
 

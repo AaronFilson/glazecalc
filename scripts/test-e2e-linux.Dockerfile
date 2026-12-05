@@ -24,7 +24,7 @@ RUN ln -sf ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
 # sans (IPAGothic) and a Thai sans (Loma). Likewise Noto Naskh Arabic, Noto Sans
 # Arabic, and Noto Sans for each of India's scripts and Sinhala (Devanagari, Bengali,
 # Tamil, Kannada, Telugu, Gujarati, Malayalam, Gurmukhi, Oriya, Sinhala), and Noto
-# Serif and Sans for Hebrew and Armenian, for the pseudo-locales ar-XD, hi-XE,
+# Serif and Sans for Hebrew, Armenian and Georgian, for the pseudo-locales ar-XD, hi-XE,
 # ta-XF, kn-XG and ml-XH and the languages to come: only
 # Noto Sans Ethiopic covers Amharic; Noto Sans/Serif Myanmar and Khmer cover Burmese and Khmer. Only those of
 # fonts-noto-core's hundreds of fonts are kept, since with all of them Chromium looks through every one for
@@ -33,6 +33,6 @@ RUN ln -sf ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
 RUN apt-get update \
   && apt-get install -y --no-install-recommends fonts-noto-cjk fonts-tlwg-laksaman-otf fonts-noto-core \
   && dpkg -L fonts-noto-core | grep -E '\.(ttf|otf)$' \
-    | grep -vE '/Noto(NaskhArabic|SansArabic|SansDevanagari|SansBengali|SansTamil|SansKannada|SansTelugu|SansGujarati|SansMalayalam|SansGurmukhi|SansOriya|SansSinhala|SerifHebrew|SansHebrew|SerifArmenian|SansArmenian|SerifMyanmar|SansMyanmar|SerifKhmer|SansKhmer)[-[]' | xargs rm -f \
+    | grep -vE '/Noto(NaskhArabic|SansArabic|SansDevanagari|SansBengali|SansTamil|SansKannada|SansTelugu|SansGujarati|SansMalayalam|SansGurmukhi|SansOriya|SansSinhala|SerifHebrew|SansHebrew|SerifArmenian|SansArmenian|SerifGeorgian|SansGeorgian|SerifMyanmar|SansMyanmar|SerifKhmer|SansKhmer)[-[]' | xargs rm -f \
   && fc-cache -f \
   && rm -rf /var/lib/apt/lists/*

@@ -5,7 +5,7 @@ lead: Akkaataa awwaara glaze somba keessan keessaa fi aara kiln mana keessan kee
 
 ## Balaa guddaa: awwaara {#the-main-hazard}
 
-Balaan yeroo dheeraa hojii {{en: glaze}} keessa jiru inni guddaan awwaara, hunda caalaa ammoo **{{en: respirable crystalline silica}}** (siiliikaa kiristaalaa hafuuraan fudhatamuu danda’u): suudoowwan {{en: quartz}} ykn {{en: cristobalite}} (bifa kiristaalaa silica) hamma gara gadi fageenya sombaatti seenuu danda’an xixiqqoo ta’anidha. Crystalline silica’n ulfaatina gogaa glaze keessaa tilmaamaan 10 hanga 60% ta’uu danda’a; supheen irra caalaan ({{en: kaolin}} irraa kan hafe) fi {{en: feldspar}} hedduunis quartz qallaa ni baatu. Waajjirri Health and Safety Executive (HSE) UK awwaarri kun "baay’ee qallaa fi ifa idilee jalatti kan hin mul’anne" jedha, kanaaf kutaan qulqulluu fakkaatu qilleensi qulqulluu ta’uu isaatiif ragaa miti.
+Balaan yeroo dheeraa hojii {{en: glaze}} keessa jiru inni guddaan awwaara, hunda caalaa ammoo **{{en: respirable crystalline silica}}** (silica kiristaalaa hafuuraan seenu): suudoowwan {{en: quartz}} ykn {{en: cristobalite}} (bifa kiristaalaa silica) hamma gara gadi fageenya sombaatti seenuu danda’an xixiqqoo ta’anidha. Crystalline silica’n ulfaatina gogaa glaze keessaa tilmaamaan 10 hanga 60% ta’uu danda’a; supheen irra caalaan ({{en: kaolin}} irraa kan hafe) fi {{en: feldspar}} hedduunis quartz qallaa ni baatu. Waajjirri Health and Safety Executive (HSE) UK awwaarri kun "baay’ee qallaa fi ifa idilee jalatti kan hin mul’anne" jedha, kanaaf kutaan qulqulluu fakkaatu qilleensi qulqulluu ta’uu isaatiif ragaa miti.
 
 Yeroo dheeraaf hafuuraan yoo fudhatame, **silicosis** fiduu danda’a; dhukkubni sombaa kun akka HSE’n ibsutti "cimaa fi deebi’ee kan hin fayyine" yoo ta’u, "miidhaa qaamaa dhaabbataa fi du’a yeroon duraa fiduu danda’a." Akkasumas **COPD** (dhukkuba sombaa yeroo dheeraa cufu: bronchitis fi emphysema yeroo dheeraa) fiduu danda’a, kan tamboo xuuxuun hammeessu. IARC’n, dhaabbanni qorannoo kaansarii Dhaabbata Fayyaa Addunyaa (WHO), crystalline silica hafuuraan fudhatame Gareen 1 (Group 1) keessa kaa’a: "namaaf kaansarii fida."
 
@@ -20,8 +20,8 @@ Label: Daangaa saaxilamummaa silica
 
 | Naannoo        |               Daangaa | Yaadannoo                                                                                                                        |
 | -------------- | --------------------: | -------------------------------------------------------------------------------------------------------------------------------- |
-| United States  | 0.05 mg/m³ (50 µg/m³) | Daangaa OSHA. Hojjechiistonni 25 µg/m³ irratti tarkaanfii fudhachuu jalqabuu qabu, kunis "action level" dha.                     |
-| United Kingdom |             0.1 mg/m³ | Saaxilamummaan "hamma danda’ametti gadi aanaa" ta’ee eegamuu qaba.                                                               |
+| United States  | 0.05 mg/m³ (50 µg/m³) | Daangaa OSHA. Hojjechiistonni dirqama 25 µg/m³ irratti tarkaanfii fudhachuu jalqabuu qabu, kunis "action level" dha.             |
+| United Kingdom |             0.1 mg/m³ | Saaxilamummaan dirqama "hamma danda’ametti gadi aanaa" ta’ee eegamuu qaba.                                                       |
 | European Union |             0.1 mg/m³ | Daangaa dirqisiisaa (Directive 2017/2398). Biyyoonni miseensaa tokko tokko isa gadi kaa’u.                                       |
 | Australia      |            0.05 mg/m³ | Adoolessa (July) 2020 irraa eegalee. Waxabajjii (June) 2026tti, ministeeronni irra caalaan gara 0.025 gadi buusuu hin deeggarre. |
 | New Zealand    |           0.025 mg/m³ | 2023 irraa eegalee. Istaandardiin WorkSafe qajeelfama malee daangaa seeraa miti.                                                 |
@@ -43,12 +43,12 @@ Eegumsi irra caalaan amala irraa dhufa malee meeshaa irraa miti. Gorsi HSE oomis
 
 ### Bakka dandeessanitti daakuu irraa fagaadhaa
 
-- **Glaze dursamee makame bitadhaa** yeroo hojii keessaniif mijatutti. Yaadni jalqabaa HSE "Yeroo danda’ametti, glaze itti fayyadamuuf qophaa’e bitadhaa", ykn bifa dhangaggoo xixiqqoo ykn {{en: slurry}} ta’een.
+- **Glaze dursamee makame bitadhaa** yeroo hojii keessaniif mijatutti. Yaadni jalqabaa HSE "Yeroo danda’ametti, glaze itti fayyadamuuf qophaa’e bitadhaa", ykn bifa firii xixiqqoo (granular) ykn {{en: slurry}} ta’een.
 - **Qophiiwwan nageenya caalu qaban filadhaa.** HSE "glazewwan crystalline silica xiqqaa qaban" gorsa. Digitalfire immoo bakka barium carbonate dheedhii **{{en: frit}}** (fuullee warshaa keessatti hojjetamee daakamee daakuu ta’e, kan meeshaalee dheedhii caalaa baay’ee xiqqaatee bulbulamu), akkasumas bifa gurraachaaf hamma guddaa manganese, cobalt ykn nickel bakka **{{en: stain}}** (halluu seraamiksii warshaa keessatti oomishame) gorsa.
 
 ### Yeroo daakuu fayyadamtan
 
-- **Suuta budduqaa.** HSE "Korojoo irraa suuta garaa galchaa/budduqaa" akkasumas meeshaalee gurguddoo fi gad-fagoo irraa fagaadhaa jedha, akka awwaarri fageenya gadi bu’u xiqqaa qabaatu.
+- **Suuta budduqaa.** HSE "Korojoo irraa suuta garagalchaa/budduqaa" akkasumas meeshaalee gurguddoo fi gad-fagoo irraa fagaadhaa jedha, akka awwaarri fageenya gadi bu’u xiqqaa qabaatu.
 - **Qadaada irra kaa’aa** yeroo meeshaan itti hin fayyadamamne hundatti, madaallii fi baaldii gidduuttis dabalatee.
 - **Bubbee qilleensaa irraa fagaattanii hojjedhaa.** Balbala, foddaa fi daandii irraa fagaattanii madaalaa, namoota biroos kutaa keessaa baasaa.
 - **Daakuu bishaanitti dabalaa.** Bishaan dura baaldii keessa naqanii daakuu suuta itti dabaluu malee, tuullaa gogaarratti bishaan naquu irraa fagaachuu ni gorsina. Kun muuxannoo baramaadha malee seera maddoota irraa dhufe miti.
@@ -59,7 +59,7 @@ Eegumsi irra caalaan amala irraa dhufa malee meeshaa irraa miti. Gorsi HSE oomis
 
 ### Tartiiba filannoo qajeelaa
 
-1. Glaze jiidhaa dursamee makame bitadhaa, daakuu irraa hafa.
+1. Glaze jiidhaa dursamee makame bitadhaa, daakuu dhiisaa.
 2. Daakuu irraa kan makamu hoodii qilleensa naannessu jalatti, ykn ala qilleensa tasgabbaa’aa keessatti namoota biroo irraa fagaattanii makaa; haala lamaan keessattuu haguuggii fuulaa hafuuraa (respirator) kaawwadhaa.
 3. Mana keessatti hoodii malee: haguuggii fuulaa hafuuraa, suuta budduquu, qadaada irra kaa’uu, fi yeruma sana jiidhaan qulqulleessuu.
 
@@ -97,7 +97,7 @@ Haguuggiin fuulaa qaawwa qabu qarqara isaatiin awwaara galcha, sadarkaan isaa ma
 
 HSE’n bakka madaaluu fi makuun saanduqa qilleensa naannessu keessatti gaggeeffamutti respirator’n "idileen hin barbaachisu", garuu "suphaa fi qulqullinaaf barbaachisuu danda’a" jedha. Istuudiyoonni manaa irra caalaan saanduqa akkasii hin qaban, kanaaf yeroo armaan gadii hundatti tokko (yoo xiqqaate N95, FFP2 ykn P2; P100, FFP3 ykn P3 wayya) akka kaawwattan gorsina:
 
-- korojoo banattan ykn daakuu garaa galchitan;
+- korojoo banattan ykn daakuu garagalchitan;
 - daakuu madaaltan fi bishaanitti maktan;
 - glaze goge ykn {{en: bisque}} (gubinsa jalqabaa) haqxan, rigdan ykn daaktan;
 - qulqullina gogaa kamiyyuu hojjettan, ykn vaakiwuumii duwwaa gootan;
@@ -123,7 +123,7 @@ Awwaarri lafa, minjaalaa fi uffata irratti gadi ciisu yeroo tuqamu hunda gara qi
 
 - **Uffata istuudiyoo qofaa uffadhaa** kan huccuu jabaatee dhoofamee fi awwaara hin qabanne irraa hojjetame, yeroo baay’ees miiccaa (Utah torbanitti gorsa), miiccaa biroo irraa addatti. HSE’n uffanni awwaara qabu hojiin erga xumuramee boodas saaxiluu itti fufa jedha, kanaaf gara mana kaanitti osoo hin seenin jijjiirrachuu gorsina.
 - **Istuudiyoo keessatti nyaachuu, dhuguu ykn tamboo xuuxuun hin jiru.** Akkuma Digitalfire jedhutti, "namni tokko yeroo buna qopheessu barium carbonate shukkaara minjaalaa waliin waljalaa dhahuu hin qabu". Meeshaa hundarra maqaa barreessaa.
-- **Harka keessan dhiqadhaa** osoo hin nyaatin, hin dhugin, tamboo hin xuuxin ykn mana fincaanii hin fayyadamin, qeensa keessan jalas qulqulleessaa. Qulqulleessituu rukuu caalaa bishaan hoo’aa fi saamunaa laafaa fayyadamaa.
+- **Harka keessan dhiqadhaa** osoo hin nyaatin, hin dhugin, tamboo hin xuuxin ykn mana fincaanii hin fayyadamin, qeensa keessan jalas qulqulleessaa. Qulqulleessituu karraawwaa (abrasive) osoo hin taane bishaan hoo’aa fi saamunaa laafaa fayyadamaa.
 
 Awwaara fi meeshaalee daa’immanii fi bineensota manaa irraa fageessuuf, [Maatii keessan hin summessinaa](/guides/home-safety) ilaalaa.
 
@@ -175,7 +175,7 @@ Meeshaaleen glaze caalaatti dabalu. Oksiidonni sibiilaa tokko tokko aara uumu, "
 - Bakka jireenyaa osoo hin taane gaaraajii, manaa xiqqaa ykn kutaa kiln’f adda baafame gorsina, akkasumas kan daa’immanii fi bineensota manaa irraa cufuu dandeessan, akkuma Skutt gorsutti.
 - **Fageenya.** Maddoonni garaagarummaa qabu: Skutt keenyan kamiyyuu ykn wanta **gubachuu danda’u** ({{en: combustible}}) irraa yoo xiqqaate in 18 (46 cm) murteessa, CIRMA’n, dhaabbanni inshuuraansii Connecticut ammoo wanta gubachuu danda’u kamiyyuu irraa ft 3 (0.9 m) gorsa. Qajeelfama kiln keessanii hordofaa; osoo hin qabaatin, keenyan irraa in 18 fi wanta gubachuu danda’u kamiyyuu irraa ft 3 eegaa.
 - **Lafa.** Lafa hin gubanne kan akka konkiriitii ykn xaayilii seraamiksii fayyadamaa, matumaa muka, kaarpeetii ykn viinayilii hin fayyadaminaa. Muka ijaarsaa, waraqaa fi bulbulsitoota kiln irraa fageessaa.
-- **Elektirikii.** CIRMA’n sarara addaa, koodii dheeressaa ykn ittistuu dhiibbaa (surge protectors) dhabuu, gubinsa gidduutti buqqisuu, fi ft 25 (7.6 m) keessatti ibidda dhaamsituu qabaachuu gorsa.
+- **Elektirikii.** CIRMA’n sarara addaa, shiboo dheeressaa ykn ittistuu dhiibbaa (surge protectors) fayyadamuu dhiisuu, gubinsa gidduutti buqqisuu, fi ft 25 (7.6 m) keessatti ibidda dhaamsituu qabaachuu gorsa.
 - **Hoo’a kutaa.** Skutt kutaa {{38 °C; 100 °F}} gadi eegaa jedha, yoo ta’uu baate too’ataan kiln cufuu danda’a. Ventiin hoo’a waan hin baasneef, kutaan xiqqaatu fanaas barbaaduu danda’a. Mataa biiftuu bishaan ibiddaa fi meeshaaleen miira hoo’aa kallattiin kiln gubbaa akka hin teenye godhaa.
 - **Alaarmii kaarboon monooksaayidii.** Kiln elektirikiitiif seera dirqisiisu hin arganne, garuu wantoota orgaanikii gubuun CO waan uumuuf, kutaa kiln fi kutaawwan itti aanan keessatti alaarmiin tarkaanfii qajeelaa fi rakasaadha ([Maatii keessan hin summessinaa](/guides/home-safety) ilaalaa).
 
@@ -185,7 +185,7 @@ Raku’n aaraa fi CO baay’ee uuma; Utah alaatti, seensa qilleensaa fi foddaa i
 
 Meeshaaleen glaze irra caalaan, silica, suphee, feldspars fi frits dabalatee, irra caalaan balaa awwaaraati, kan amala armaan olii to’atu. Tarreen gabaabaan garuu ofii isaatiin hafuuraan fudhachuun, liqimsuun ykn tuquu gogaatiin summaa’aadha. Digitalfire itti dabalee stain’n oksiidota dheedhii caalaa waliigalaan baay’ee nageenya qabu, akkasumas "glazewwan walmadaalinsa hin qabne kan sibiilota summaa’oo gadhiisan meeshaalee kamiyyuu irraa hojjetamuu danda’u" jedha: nageenyi nyaataa guutummaa qophii irratti hundaa’a malee wanta tokko irratti miti.
 
-**Gareen IARC** ({{en: IARC group}}) ramaddii kaansariiti: Group 1 jechuun "namaaf kaansarii fida", Group 2A "tarii namaaf kaansarii fida", Group 2B "akka namaaf kaansarii fidu shakkama", fi Group 3 "namaaf kaansarii fiduu isaa irratti hin ramadamu", jechuun karaa kamiinuu murteessuuf ragaan gahaa miti.
+**Gareen IARC** ({{en: IARC group}}) ramaddii kaansariiti: Group 1 jechuun "namaaf kaansarii fida", Group 2A "namaaf kaansarii fiduu hin oolu", Group 2B "tarii namaaf kaansarii fiduu danda’a", fi Group 3 "namaaf kaansarii fiduu isaa irratti hin ramadamu", jechuun karaa kamiinuu murteessuuf ragaan gahaa miti.
 
 Table: Meeshaalee glaze of eeggannoo dabalataa barbaadan
 Label: Meeshaalee of eeggannoo guddaa barbaadan
@@ -197,13 +197,13 @@ Label: Meeshaalee of eeggannoo guddaa barbaadan
 | Manganese dioxide                               | Awwaarri ykn aarri **manganism**, dhukkuba sirna narvii akka dhukkuba Parkinson fiduu danda’a, yeroo baay’ee waggaa 1 hanga 3 saaxilamuu booda. Aarri dhukkuba aara sibiilaa fiduu danda’a.                                                                                 | Bakka isaa dhibbeentaa xiqqaadhaan black stains; kiln qilleensa baasaa.                                                                |
 | Potassium dichromate fi chrome oxide            | Chromium(VI), akka dichromate keessa jirutti, IARC Group 1 dha. Tarreen sun chromium(III), akka chrome oxide keessa jirutti hin hammatu.                                                                                                                                    | Dichromate irraa fagaadhaa. Chrome oxide akka baay’ee balaa xiqqaa qabuutti ilaalla, garuu awwaara isaa gadi qabaa.                    |
 | Cobalt                                          | Ashaboowwan cobalt(II) bulbulamoo IARC 2A; cobalt(II) oxide 2B; Co₃O₄ gurraacha Group 3. Cobalt carbonate EU keessatti yoo hafuuraan fudhatame kaansarii fiduu danda’a, hormaata miidhuu danda’a fi mudaa jeneetikii fiduu shakkama (H350i, H360F, H341) jedhamee ramadama. | Awwaara gadi qabaa; gurraachaaf stains.                                                                                                |
-| Kompaawundoota nickel                           | Wantoota kaansarii namaa fidan kan beekaman ykn shakkaman kan Yuunivarsiitii Utah keessaa tokko.                                                                                                                                                                            | Dhibbeentaa ol’aanaa caalaa stains.                                                                                                    |
-| Cadmium fi selenium, dheedhii ykn stains keessa | Kompaawundoonni cadmium wantoota kaansarii namaa fidan kan beekaman ykn shakkaman kan Utah keessaa tokkodha.                                                                                                                                                                | "Ogeeyyii qofaan" (Digitalfire); SDS stain kamiyyuu dubbisaa.                                                                          |
+| Kompaawundoota nickel                           | Wantoota kaansarii namaa fidan kan beekaman ykn carraa ol’aanaadhaan ta’an kan Yuunivarsiitii Utah keessaa tokko.                                                                                                                                                           | Dhibbeentaa ol’aanaa caalaa stains.                                                                                                    |
+| Cadmium fi selenium, dheedhii ykn stains keessa | Kompaawundoonni cadmium wantoota kaansarii namaa fidan kan beekaman ykn carraa ol’aanaadhaan ta’an kan Utah keessaa tokkodha.                                                                                                                                               | "Ogeeyyii qofaan" (Digitalfire); SDS stain kamiyyuu dubbisaa.                                                                          |
 | Antimony fi vanadium                            | Antimony sadi-gatiin (akka antimony trioxide keessatti) IARC 2A; vanadium "hafuuraan fudhachuun baay’ee summaa’aadha".                                                                                                                                                      | Vanadium ogeeyyii qofaaf; awwaara antimony gadi qabaa.                                                                                 |
 | Copper fi zinc                                  | Aarri kiln dhukkuba aara sibiilaa fiduu danda’a; zinc oxide dheedhiin "waliigalaan balaa qaba jedhamee hin ilaalamu".                                                                                                                                                       | Kiln qilleensa baasaa.                                                                                                                 |
 | Lithium carbonate                               | "Hafuuraan fudhachuun baay’ee summaa’aadha". Koreen ogeeyyii EU hormaata, daa’ima hin dhalatin fi daa’imman harma hodhan miidhuu danda’a jedhee xumure; yeroo nuti mirkaneeffannetti raggaasisuun seeraa hin mirkanoofne.                                                   | Guwantii fi respirator; daa’imman irraa fageessaa. Yeroo ulfaa fi harma hoosisuu of eeggannoo dabalataa ni gorsina.                    |
 | Borax fi boric acid                             | EU keessatti "hormaata miidhuu danda’a; daa’ima hin dhalatin miidhuu danda’a" jedhamee ramadama.                                                                                                                                                                            | Guwantii; bakka dandeessanitti boron frit irraa.                                                                                       |
-| Soda ash, potash, alkaline feldspars            | Gogaa quuqani.                                                                                                                                                                                                                                                              | Guwantii.                                                                                                                              |
+| Soda ash, potash, alkaline feldspars            | Gogaa ni quuqu.                                                                                                                                                                                                                                                             | Guwantii.                                                                                                                              |
 | Fluorspar, cryolite, lepidolite                 | Gubinsa keessatti gaazota filuoriinii gadhiisu; fluorspar gogaas ni quuqa.                                                                                                                                                                                                  | Kiln gara alaatti qilleensa baasaa; guwantii.                                                                                          |
 | Talc                                            | Adoolessa (July) 2024 irraa eegalee IARC 2A; talc asbestoosiin faalame akka asbestoosii, Group 1tti lakkaa’ama.                                                                                                                                                             | Talc diriiroo (fiibara kan hin taane), asbestoosii irraa bilisa; SDS isaa ilaalaa.                                                     |
 
@@ -216,14 +216,14 @@ Borax, boric acid, soda ash fi potash bishaan keessatti waan bulbulamaniif, kara
 
 ### Gogaa
 
-- **Guwantii kaawwadhaa** glaze jiidhaa ykn gogaaf; Utah "kaawwatamuu qaba" jedha. HSE biifuuf nitrile maqaa dhaha. Maddi tokkolleen meeshaalee guwantii walbira hin qabne, kanaaf hojii glaze hundumaaf nitrile gorsina.
+- **Guwantii kaawwadhaa** glaze jiidhaa ykn gogaaf; Utah "dirqama kaawwatamuu qaba" jedha. HSE biifuuf nitrile maqaa dhaha. Maddi tokkolleen meeshaalee guwantii walbira hin qabne, kanaaf hojii glaze hundumaaf nitrile gorsina.
 - **Kireemiin ittisa gogaa guwantii miti.** HSE: "'Kireemiin ittisa gogaa' 'guwantii dhangala’aa' miti."
 - Awwaarri silica fi hojiin jiidhaan lamaanuu **contact dermatitis** (gogaa diimate, dhukkubu, dhodhooqaa) fidu, gogaan dhodhooqaanis meeshaalee ol galcha. Bishaan hoo’aa fi saamunaa laafaadhaan dhiqadhaa, hojii boodas kireemii fayyadamaa.
 - **Madaa haguugaa.** Kompaawundoonni barium, fakkeenyaaf, gogaa fayyaa keessa darbu jedhamee hin yaadamu, garuu gogaa cabe keessa darbuu danda’u.
 
 ### Ija
 
-- Mi’a glaze dibame yeroo daaktan fuullee nageenyaa kaawwadhaa. Yeroo daakuu garaa galchitanis isaan ni gorsina.
+- Mi’a glaze dibame yeroo daaktan fuullee nageenyaa kaawwadhaa. Yeroo daakuu garagalchitanis isaan ni gorsina.
 - **Kiln hoo’aa keessa ilaaluu.** Kiln’n xiyya **infraareedii** ({{en: infrared}}: hoo’a arguu hin dandeenye) kan "kaataraaktii fiduu danda’u" baasa. Gaaddisni gorfamu fuullee IR’f mirkanaa’ee garaagara: 1.7 hanga 3.0 (Yuunivarsiitii Utah) fi 2.0 hanga 5.0 (Yuunivarsiitii Calgary). Gaaddisni 3 lamaan keessattuu gala; yoo mul’ata keessan keessatti tuqaan mul’ate isa caalaa dukkanaa’aa filadhaa.
 
 ## Waraqaa odeeffannoo nageenyaa dubbisuu {#safety-data-sheets}

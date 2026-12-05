@@ -49,7 +49,7 @@ A védelem nagy része a szokásokból fakad, nem az eszközökből. A HSE kerá
 ### Ha mégis porral dolgozik
 
 - **Óvatosan merítsen.** A HSE azt írja: „Óvatosan öntse/merje ki a zsákokból”, és kerülje a nagy, mély edényeket, hogy a pornak kisebb magasságból kelljen leesnie.
-- **Tartsa lefedve** az edényeket, amikor éppen nem használja őket, a mérlegelés és a vödörbe öntés között is.
+- **Tartsa lefedve** az edényeket, amikor éppen nem használja őket, a bemérés és a vödörbe öntés között is.
 - **Huzattól védett helyen dolgozzon.** Ajtóktól, ablakoktól és közlekedési útvonalaktól távol mérjen be, és ne engedjen be másokat a helyiségbe.
 - **A port adja a vízhez.** Azt javasoljuk, hogy először a vizet tegye a vödörbe, és óvatosan adagolja hozzá a port, ahelyett hogy a száraz kupacra öntené a vizet. Ez bevett gyakorlat, nem a forrásokból származó szabály.
 - **Keverőeszközzel keverjen,** ne a kezével, és viseljen kesztyűt.

@@ -67,7 +67,7 @@ Toto poradie je náš návrh, postavený na zásade HSE najprv sa vyhnúť prá�
 
 ## Respirátory {#respirators}
 
-**Respirátor** je maska s certifikáciou, ktorá filtruje jemné častice zo vzduchu, ktorý dýchate. Funguje len vtedy, keď tesne priliehá k tvári, a dopĺňa dobré návyky, nenahrádza ich.
+**Respirátor** je maska s certifikáciou, ktorá filtruje jemné častice zo vzduchu, ktorý dýchate. Funguje len vtedy, keď tesne prilieha k tvári, a dopĺňa dobré návyky, nenahrádza ich.
 
 ### Triedy podľa regiónu
 
@@ -86,7 +86,7 @@ Vyššia trieda zachytí väčší podiel jemných častíc. Zdroje sa rozchádz
 
 Maska, ktorá netesní, prepúšťa prach okolo okrajov, nech je jej trieda akákoľvek. HSE varuje, že strnisko a brada „znemožňujú dosiahnutie dobrého utesnenia“.
 
-- **Oholte sa krátko pred prácou.** Odporúčania sa líšia v tom, ako čerstvé musí oholenie byť. Britský výrobca s odvolaním sa na HSE uvádza oholenie do 8 hodín pred začatím práce. Austrálsko-novozélandská norma pre skúšku tesnosti (fit test) žiada oholenie pred skúškou, „najlepšie do 12 hodín“. Oholenie krátko pred prácou spĺňa oboje.
+- **Ohoľte sa krátko pred prácou.** Odporúčania sa líšia v tom, ako čerstvé musí oholenie byť. Britský výrobca s odvolaním sa na HSE uvádza oholenie do 8 hodín pred začatím práce. Austrálsko-novozélandská norma pre skúšku tesnosti (fit test) žiada oholenie pred skúškou, „najlepšie do 12 hodín“. Oholenie krátko pred prácou spĺňa oboje.
 - **Ak si bradu ponecháte,** voľne sediaci **filtračný prostriedok s pomocnou ventiláciou** (PAPR: kukla alebo prilba s ventilátorom, ktorý privádza filtrovaný vzduch) nepotrebuje tesné priliehanie k tvári.
 - **Zvoľte správnu veľkosť.** Zlé priliehanie je častou príčinou netesností. Na pracoviskách sa používa **skúška tesnosti**, overenie, že konkrétna maska tesní na konkrétnej tvári. Doma navrhujeme riadiť sa pokynmi výrobcu na kontrolu tesnosti pri každom nasadení.
 
@@ -99,7 +99,7 @@ HSE uvádza, že respirátor „zvyčajne nie je potrebný“ tam, kde sa váže
 
 - otvárate vrecia alebo vysypávate prášok;
 - navažujete prášky a vmiešavate ich do vody;
-- škrabete, brúsite alebo melete vysušenú glazúru či prežahnutý črep{{en: bisque}};
+- škrabete, brúsite alebo meliete vysušenú glazúru či prežahnutý črep{{en: bisque}};
 - robíte akékoľvek upratovanie nasucho alebo vyprázdňujete vysávač;
 - striekate glazúru (v kabíne: pozrite nižšie).
 

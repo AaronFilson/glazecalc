@@ -55,8 +55,9 @@ import numbers from '../lib/recipe/numbers.js';
 import languageData from '../lib/regions/languages.js';
 import { ENGLISH_ONLY_GUIDES, guideSegments, updateTranslations } from './i18n-fingerprints.mjs';
 import { sources } from './i18n-sources.mjs';
+import { FAMOUS_NOTE_PATHS, FAMOUS_PROSE_FIELDS } from './proof/surfaces.mjs';
 
-const { REFERENCE_LANGUAGES } = languageData;
+const { LIVE_LANGUAGES, REFERENCE_LANGUAGES } = languageData;
 const ROOT = path.resolve(import.meta.dirname, '..');
 const APP = path.join(ROOT, 'client', 'app');
 const I18N = path.join(ROOT, 'client', 'public', 'i18n');
@@ -165,9 +166,17 @@ const DEGREES_AFTER = new RegExp(`^°?[ \\u00a0\\u202f]?°?([CF])(?![${WORD_GOES
 const plainForms = (text) =>
   text.replace(/[\u2103\u2109\u3380-\u33ff\uff01-\uff0b\uff0d-\uff5e]+/gu, (run) => run.normalize('NFKC'));
 
+const percentFirstCache = new Map();
 /** Whether a language writes the percent sign before its number, as Turkish does: %5. */
-const percentFirst = (language) =>
-  new Intl.NumberFormat(language, { style: 'percent' }).formatToParts(0.05)[0].type === 'percentSign';
+const percentFirst = (language) => {
+  if (!percentFirstCache.has(language)) {
+    percentFirstCache.set(
+      language,
+      new Intl.NumberFormat(language, { style: 'percent' }).formatToParts(0.05)[0].type === 'percentSign'
+    );
+  }
+  return percentFirstCache.get(language);
+};
 
 /**
  * A clock time written with a 12-hour marker: 午後8時 (Japanese), 晚上8点 and
@@ -239,11 +248,19 @@ const UNIT_WORDS = {
   lt: [[/°([CF])\/val\.?(?![\p{L}\d])/gu, '°$1/h']]
 };
 
+const decimalPointCache = new Map();
 /** Whether a language writes 1.5 with a point, as English does (or Arabic's ١٫٥), rather than a comma. */
-const decimalPoint = (language) =>
-  ['.', '٫'].includes(
-    new Intl.NumberFormat(language).formatToParts(1.5).find((part) => part.type === 'decimal')?.value
-  );
+const decimalPoint = (language) => {
+  if (!decimalPointCache.has(language)) {
+    decimalPointCache.set(
+      language,
+      ['.', '٫'].includes(
+        new Intl.NumberFormat(language).formatToParts(1.5).find((part) => part.type === 'decimal')?.value
+      )
+    );
+  }
+  return decimalPointCache.get(language);
+};
 
 /**
  * A text's numbers written with 0–9 and the marks of the language's own
@@ -868,15 +885,23 @@ export function checkUrdu(dir = I18N) {
   const ARABIC_LETTERS = /[كهىي]/gu;
   const URDU = /[؀-ۿ]/u;
   const problems = [];
-  for (const [label, text] of textsOf(dir, 'ur')) {
-    const stops = latinStops(text, URDU);
-    if (stops.length)
-      problems.push(`${label}: an Urdu sentence ends with ۔, not "." (${stops.slice(0, 2).join(' | ')})`);
+  const check = (label, text, checkStops) => {
+    if (checkStops) {
+      const stops = latinStops(text, URDU);
+      if (stops.length)
+        problems.push(`${label}: an Urdu sentence ends with ۔, not "." (${stops.slice(0, 2).join(' | ')})`);
+    }
     const arabic = [...new Set(text.match(ARABIC_LETTERS) ?? [])];
     if (arabic.length) problems.push(`${label}: Urdu takes ی ک ہ, not the Arabic ${arabic.join(' ')}`);
     if (text.includes('ـ')) problems.push(`${label}: no tatweel (ـ) in Urdu`);
     if (DIRECTION_CONTROLS.test(text)) problems.push(`${label}: no direction marks; the app sets the direction`);
     if (text.normalize('NFC') !== text) problems.push(`${label}: not in Unicode's composed form (NFC)`);
+  };
+  for (const [label, text] of textsOf(dir, 'ur')) check(label, text, true);
+  if (dir === I18N) {
+    for (const { label, language, text } of extraSurfaceTexts(null, null, MATERIAL_NAMES_FILE)) {
+      if (language === 'ur') check(label, text, false);
+    }
   }
   return problems;
 }
@@ -939,7 +964,11 @@ export function checkFingerprints(options) {
  * term's hanja may be given after it. Each run of hanja must be in the
  * glossary as it is written.
  */
-export function checkHanja({ dir = I18N, glossary = path.join(ROOT, 'docs', 'translations', 'ko.md') } = {}) {
+export function checkHanja({
+  dir = I18N,
+  glossary = path.join(ROOT, 'docs', 'translations', 'ko.md'),
+  materialNamesFile = dir === I18N ? MATERIAL_NAMES_FILE : null
+} = {}) {
   const HANJA = /\p{Script=Han}+/gu;
   const glossaried = existsSync(glossary) ? readFileSync(glossary, 'utf8') : '';
   const problems = [];
@@ -964,6 +993,17 @@ export function checkHanja({ dir = I18N, glossary = path.join(ROOT, 'docs', 'tra
       // A section still in English ({#id lang=en}) is the English's, which may quote Japanese.
       const korean = guideSegments(readFileSync(file, 'utf8')).filter((segment) => !segment.english);
       check(`guides/${guide.name}/ko.md`, korean.map((segment) => segment.text).join('\n'));
+    }
+  }
+  if (materialNamesFile && existsSync(materialNamesFile)) {
+    const koNames = readJson(materialNamesFile).ko;
+    if (koNames && typeof koNames === 'object') {
+      for (const [enName, entry] of Object.entries(koNames)) {
+        if (typeof entry?.name === 'string') check(`material-names ko ${enName}.name`, entry.name);
+        if (Array.isArray(entry?.aliases)) {
+          check(`material-names ko ${enName}.aliases`, entry.aliases.join('; '));
+        }
+      }
     }
   }
   return problems;
@@ -1015,6 +1055,7 @@ export const INDIC_SCRIPTS = {
   mr: 'Deva',
   ne: 'Deva',
   bn: 'Beng',
+  as: 'Beng',
   ta: 'Taml',
   te: 'Telu',
   kn: 'Knda',
@@ -1026,15 +1067,115 @@ export const INDIC_SCRIPTS = {
 };
 
 /**
- * Problems with the script an Indian language is written in: its letters and marks are its own script's, Latin
+ * Non-Latin scripts outside India's waves, checked with the same rule as INDIC_SCRIPTS:
+ * letters of the language's own script and Latin only, unless quoted from the English or listed in its glossary.
+ */
+export const NON_LATIN_SCRIPTS = {
+  bg: 'Cyrl',
+  ru: 'Cyrl',
+  uk: 'Cyrl',
+  sr: 'Cyrl',
+  kk: 'Cyrl',
+  tg: 'Cyrl',
+  el: 'Grek',
+  he: 'Hebr',
+  hy: 'Armn',
+  ar: 'Arab',
+  fa: 'Arab',
+  'fa-AF': 'Arab',
+  ps: 'Arab',
+  sd: 'Arab',
+  ckb: 'Arab',
+  'pa-Arab': 'Arab',
+  ur: 'Arab',
+  th: 'Thai',
+  my: 'Mymr',
+  km: 'Khmr',
+  am: 'Ethi',
+  ti: 'Ethi',
+  ka: 'Geor'
+};
+
+const SCRIPT_OF = { ...INDIC_SCRIPTS, ...NON_LATIN_SCRIPTS };
+
+const MAIL_DIR = path.join(ROOT, 'server', 'i18n', 'mail');
+const FAMOUS_DIR = path.join(ROOT, 'data', 'famous-glazes');
+const MATERIAL_NAMES_FILE = path.join(ROOT, 'data', 'material-names.json');
+const OTHER_DIGITS = /(?![0-9])\p{Nd}/gu;
+
+/**
+ * All localized text entries from mail, published famous glazes, and localized material names,
+ * used by script, joiner, and Perso-Arabic checks when checking the live repository (dir === I18N).
+ */
+function* extraSurfaceTexts(mailDir = MAIL_DIR, famousDir = FAMOUS_DIR, materialNamesFile = MATERIAL_NAMES_FILE) {
+  if (mailDir && existsSync(mailDir) && existsSync(path.join(mailDir, 'en.json'))) {
+    const enMail = flatten(readJson(path.join(mailDir, 'en.json')));
+    for (const file of readdirSync(mailDir).filter((n) => n.endsWith('.json') && n !== 'en.json')) {
+      const language = path.basename(file, '.json');
+      for (const [key, text] of Object.entries(flatten(readJson(path.join(mailDir, file))))) {
+        if (typeof text === 'string') {
+          yield { label: `mail ${language} ${key}`, language, text, english: enMail[key] ?? '' };
+        }
+      }
+    }
+  }
+  if (famousDir && existsSync(famousDir)) {
+    for (const file of readdirSync(famousDir).filter((n) => n.endsWith('.json'))) {
+      const glaze = readJson(path.join(famousDir, file));
+      if (glaze.published !== true) continue;
+      const slug = glaze.slug ?? path.basename(file, '.json');
+      const maps = [
+        ...FAMOUS_PROSE_FIELDS.map((field) => [field, glaze[field]]),
+        ...FAMOUS_NOTE_PATHS.map(([parent, child]) => [`${parent}.${child}`, glaze[parent]?.[child]])
+      ];
+      for (const [field, map] of maps) {
+        if (!map || typeof map !== 'object') continue;
+        const english = typeof map.en === 'string' ? map.en : '';
+        for (const [language, text] of Object.entries(map)) {
+          if (language !== 'en' && typeof text === 'string') {
+            yield { label: `famous-glazes/${slug} ${language} ${field}`, language, text, english };
+          }
+        }
+      }
+    }
+  }
+  if (materialNamesFile && existsSync(materialNamesFile)) {
+    const byLang = readJson(materialNamesFile);
+    for (const [language, materials] of Object.entries(byLang)) {
+      if (language === 'en' || !materials || typeof materials !== 'object') continue;
+      for (const [enName, entry] of Object.entries(materials)) {
+        if (!entry || typeof entry !== 'object') continue;
+        if (typeof entry.name === 'string') {
+          yield { label: `material-names ${language} ${enName}.name`, language, text: entry.name, english: enName };
+        }
+        if (Array.isArray(entry.aliases) && entry.aliases.length) {
+          yield {
+            label: `material-names ${language} ${enName}.aliases`,
+            language,
+            text: entry.aliases.filter((a) => typeof a === 'string').join('; '),
+            english: enName
+          };
+        }
+      }
+    }
+  }
+}
+
+/**
+ * Problems with the script a non-Latin language is written in: its letters and marks are its own script's, Latin
  * (units, formulas, names, addresses) or common (digits, punctuation, spaces). That catches Bengali letters in
- * Odia, Devanagari in Gurmukhi, Hindi pasted into Tamil, and the garbage a legacy-font copy leaves. A run of
+ * Odia, Devanagari in Gurmukhi, Hindi pasted into Tamil, and stray tokens from another script. A run of
  * foreign letters that the English gives as a name (a foreign poison centre's, in its own script), or its
  * glossary (docs/translations/<language>.md) gives, as a word it contrasts, is let through, as checkHanja
- * lets through a hanja. Hindi, Marathi and Nepali share Devanagari, so a Hindi word in Marathi is
- * for the style sheet and the reviewers.
+ * lets through a hanja.
  */
-export function checkScripts({ dir = I18N, glossaries = path.join(ROOT, 'docs', 'translations') } = {}) {
+export function checkScripts({
+  dir = I18N,
+  glossaries = path.join(ROOT, 'docs', 'translations'),
+  mailDir = dir === I18N ? MAIL_DIR : null,
+  famousDir = dir === I18N ? FAMOUS_DIR : null,
+  materialNamesFile = dir === I18N ? MATERIAL_NAMES_FILE : null
+} = {}) {
   const problems = [];
   const glossary = new Map();
   const glossaryOf = (language) => {
@@ -1054,8 +1195,9 @@ export function checkScripts({ dir = I18N, glossaries = path.join(ROOT, 'docs', 
     }
     return foreign.get(script);
   };
-  for (const { label, language, text, english } of translatedTexts(dir)) {
-    const script = INDIC_SCRIPTS[language];
+  const entries = [...translatedTexts(dir), ...extraSurfaceTexts(mailDir, famousDir, materialNamesFile)];
+  for (const { label, language, text, english } of entries) {
+    const script = SCRIPT_OF[language];
     if (!script) continue;
     // A name the English itself gives in another script (a poison centre's, in Korean or Greek) stays as it is.
     const runs = [...new Set(text.match(foreignPattern(script)) ?? [])].filter(
@@ -1124,7 +1266,11 @@ const JOINERS = {
 /** Problems with stray joiners in the Indian languages' translations. */
 export function checkJoiners(dir = I18N) {
   const problems = [];
-  for (const { label, language, text } of translatedTexts(dir)) {
+  const entries = [
+    ...translatedTexts(dir),
+    ...(dir === I18N ? [...extraSurfaceTexts(null, null, MATERIAL_NAMES_FILE)] : [])
+  ];
+  for (const { label, language, text } of entries) {
     if (!INDIC_SCRIPTS[language]) continue;
     const rule = JOINERS[language] ?? { allowed: () => false, takes: 'none' };
     const found = [...text.matchAll(/[‌‍]/g)].filter(
@@ -1133,6 +1279,261 @@ export function checkJoiners(dir = I18N) {
     if (found.length) {
       const names = [...new Set(found.map((match) => (match[0] === '‍' ? 'ZWJ (U+200D)' : 'ZWNJ (U+200C)')))];
       problems.push(`${label}: a stray ${names.join(' and ')} (${found.length}); ${language} takes ${rule.takes}`);
+    }
+  }
+  return problems;
+}
+
+/**
+ * Perso-Arabic script checks beyond Urdu:
+ * - fa, fa-AF, ckb, pa-Arab: use Persian/Shahmukhi ی (U+06CC) and ک (U+06A9), never Arabic ي (U+064A) or ك (U+0643);
+ * - ps: reject Arabic ك (U+0643) (Pashto legitimately uses ی/ي in standard orthography);
+ * - sd: reject tatweel and direction controls (Sindhi legitimately uses ك/ي);
+ * - all six require Unicode NFC and forbid tatweel (ـ) and bidi direction marks.
+ */
+export function checkPersoArabic(dir = I18N) {
+  const problems = [];
+  const rules = {
+    fa: { bad: /[كي]/gu, msg: 'fa takes ی ک, not Arabic ك ي', tatweel: /ـ/u },
+    'fa-AF': { bad: /[كي]/gu, msg: 'fa-AF takes ی ک, not Arabic ك ي', tatweel: /ـ/u },
+    ckb: { bad: /[كي]/gu, msg: 'ckb takes ی ک, not Arabic ك ي', tatweel: /(?<![A-Za-z0-9])ـ/u },
+    'pa-Arab': { bad: /[كي]/gu, msg: 'pa-Arab takes ی ک, not Arabic ك ي', tatweel: /ـ/u },
+    ps: { bad: /ك/gu, msg: 'ps takes ک, not Arabic ك', tatweel: /ـ/u },
+    sd: { bad: null, msg: '', tatweel: /ـ/u }
+  };
+  const entries = [...translatedTexts(dir), ...(dir === I18N ? [...extraSurfaceTexts()] : [])];
+  for (const { label, language, text } of entries) {
+    const rule = rules[language];
+    if (!rule) continue;
+    if (rule.bad) {
+      const hits = [...new Set(text.match(rule.bad) ?? [])];
+      if (hits.length) problems.push(`${label}: ${rule.msg} (${hits.join(' ')})`);
+    }
+    if (rule.tatweel.test(text)) problems.push(`${label}: no tatweel (ـ)`);
+    if (DIRECTION_CONTROLS.test(text)) problems.push(`${label}: no direction marks; the app sets the direction`);
+    if (text.normalize('NFC') !== text) problems.push(`${label}: not in Unicode's composed form (NFC)`);
+  }
+  return problems;
+}
+
+const MAIL_SIGNATURE = '\n-- \nGlazecalc, {app}\n';
+const placeholdersOf = (text) => [...new Set(text.match(/\{[a-zA-Z0-9_]+\}/g) ?? [])].sort();
+
+/** Coverage counts per language for server/i18n/mail. */
+export function mailCoverage(dir = MAIL_DIR) {
+  const coverage = {};
+  if (!existsSync(dir) || !existsSync(path.join(dir, 'en.json'))) return coverage;
+  const english = flatten(readJson(path.join(dir, 'en.json')));
+  const total = Object.keys(english).length;
+  for (const file of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== 'en.json')) {
+    const language = path.basename(file, '.json');
+    const translated = flatten(readJson(path.join(dir, file)));
+    const present = Object.keys(translated).filter((key) => key in english).length;
+    coverage[language] = { translated: present, total, missing: total - present };
+  }
+  return coverage;
+}
+
+/**
+ * Checks account email templates (server/i18n/mail/*.json) against en.json.
+ * Missing optional kinds are allowed (account_mail falls back to English), so only present keys are validated.
+ */
+export function checkMail(dir = MAIL_DIR) {
+  const problems = [];
+  if (!existsSync(dir) || !existsSync(path.join(dir, 'en.json'))) return problems;
+  const english = flatten(readJson(path.join(dir, 'en.json')));
+  for (const file of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== 'en.json')) {
+    const language = path.basename(file, '.json');
+    const translated = flatten(readJson(path.join(dir, file)));
+    for (const [key, text] of Object.entries(translated)) {
+      const label = `mail ${language} ${key}`;
+      if (!(key in english)) {
+        problems.push(`${label}: no such key in mail/en.json`);
+        continue;
+      }
+      const enText = english[key];
+      const ours = placeholdersOf(enText);
+      const theirs = placeholdersOf(text);
+      if (ours.join() !== theirs.join()) {
+        problems.push(
+          `${label}: placeholders ${theirs.join(', ') || 'none'}, but English has ${ours.join(', ') || 'none'}`
+        );
+      }
+      if (enText.includes(MAIL_SIGNATURE) && !text.includes(MAIL_SIGNATURE)) {
+        problems.push(`${label}: missing standard signature "${MAIL_SIGNATURE.trim()}"`);
+      }
+      problems.push(...compareFigures(label, language, enText, text));
+      const digits = [...new Set(text.match(OTHER_DIGITS) ?? [])];
+      if (digits.length) problems.push(`${label}: writes digits as 0–9, not ${digits.join(' ')}`);
+      if (text.normalize('NFC') !== text) problems.push(`${label}: not in Unicode's composed form (NFC)`);
+    }
+  }
+  return problems;
+}
+
+/** Normalize "20.07 percent" or "0.25 wt%" -> "20.07 %" / "0.25 %" for figure comparison in famous glazes. */
+const normalizePercentWords = (text) =>
+  text.replace(/(\d)\s*(?:wt|vol|mol)?\s*(?:percent|%)\b/gi, '$1 %').replace(/(\d)\s*(?:wt|vol|mol)%/gi, '$1 %');
+
+/**
+ * Checks published famous glazes (data/famous-glazes/*.json):
+ * - all live languages are present across every localized field,
+ * - NFC, ASCII digits 0–9, and link parity across all fields,
+ * - figure parity on `safety` (normalizing "percent" and "wt%").
+ */
+export function checkFamousGlazes(dir = FAMOUS_DIR, shown = LIVE_LANGUAGES) {
+  const problems = [];
+  if (!existsSync(dir)) return problems;
+  const required = shown.filter((code) => code !== 'en');
+  for (const file of readdirSync(dir)
+    .filter((n) => n.endsWith('.json'))
+    .sort()) {
+    const glaze = readJson(path.join(dir, file));
+    if (glaze.published !== true) continue;
+    const slug = glaze.slug ?? path.basename(file, '.json');
+    const maps = [
+      ...FAMOUS_PROSE_FIELDS.map((field) => [field, glaze[field]]),
+      ...FAMOUS_NOTE_PATHS.map(([parent, child]) => [`${parent}.${child}`, glaze[parent]?.[child]])
+    ];
+    for (const [field, map] of maps) {
+      if (!map || typeof map !== 'object') continue;
+      const enText = typeof map.en === 'string' ? map.en : '';
+      for (const language of required) {
+        const text = map[language];
+        const label = `famous-glazes/${slug} ${language} ${field}`;
+        if (typeof text !== 'string' || !text.trim()) {
+          problems.push(`${label}: missing translation`);
+          continue;
+        }
+        const digits = [...new Set(text.match(OTHER_DIGITS) ?? [])];
+        if (digits.length) problems.push(`${label}: writes digits as 0–9, not ${digits.join(' ')}`);
+        if (text.normalize('NFC') !== text) problems.push(`${label}: not in Unicode's composed form (NFC)`);
+        if (field !== 'names') {
+          const [ourLinks, theirLinks] = [linksIn(enText), linksIn(text)];
+          if (ourLinks.join('|') !== theirLinks.join('|')) {
+            problems.push(`${label}: its links differ from the English: ${theirLinks.join(', ') || 'none'}`);
+          }
+        }
+        if (field === 'safety') {
+          const stripPct = (s) => s.replace(/\s*%$/, '');
+          const ours = numbersIn(normalizePercentWords(enText), 'en').map(stripPct);
+          const theirs = numbersIn(normalizePercentWords(text), language).map(stripPct);
+          if (ours.join('|') !== theirs.join('|')) {
+            const missing = ours.filter((n) => !theirs.includes(n));
+            const extra = theirs.filter((n) => !ours.includes(n));
+            problems.push(
+              `${label}: its numbers differ from the English` +
+                (missing.length ? `; missing ${missing.join(', ')}` : '') +
+                (extra.length ? `; not in the English ${extra.join(', ')}` : '')
+            );
+          }
+        }
+      }
+    }
+  }
+  return problems;
+}
+
+/**
+ * Checks localized generic standard material names (`data/material-names.json`):
+ * - all live non-English languages are present with identical canonical material keys,
+ * - every language present (including non-live Round 19 languages such as `ms`) has non-empty `name`
+ *   and non-empty string `aliases[]`, NFC, ASCII digits 0–9, zero bidi controls, Romanian comma-below
+ *   (`ș`/`ț`), and Chinese/Japanese `SCRIPT_PAIRS`.
+ */
+export function checkMaterialNames(file = MATERIAL_NAMES_FILE, shown = LIVE_LANGUAGES) {
+  const problems = [];
+  if (!existsSync(file)) return problems;
+  const byLang = readJson(file);
+  const required = shown.filter((code) => code !== 'en');
+  const firstLang = required.find((code) => byLang[code] && typeof byLang[code] === 'object') ?? Object.keys(byLang)[0];
+  const canonicalKeys = firstLang ? Object.keys(byLang[firstLang]).sort() : [];
+  const canonicalSet = new Set(canonicalKeys);
+
+  for (const language of required) {
+    if (!byLang[language] || typeof byLang[language] !== 'object') {
+      problems.push(`material-names ${language}: missing language block in data/material-names.json`);
+    }
+  }
+
+  for (const [language, materials] of Object.entries(byLang)) {
+    if (language === 'en' || !materials || typeof materials !== 'object') continue;
+    const keys = Object.keys(materials);
+    for (const key of canonicalKeys) {
+      if (!(key in materials)) problems.push(`material-names ${language} ${key}: missing material entry`);
+    }
+    for (const key of keys) {
+      if (!canonicalSet.has(key)) problems.push(`material-names ${language} ${key}: unexpected material key`);
+      const entry = materials[key];
+      const checkText = (label, text) => {
+        if (typeof text !== 'string' || !text.trim()) {
+          problems.push(`${label}: missing or empty text`);
+          return;
+        }
+        const digits = [...new Set(text.match(OTHER_DIGITS) ?? [])];
+        if (digits.length) problems.push(`${label}: writes digits as 0–9, not ${digits.join(' ')}`);
+        if (DIRECTION_CONTROLS.test(text)) problems.push(`${label}: no direction marks; the app sets the direction`);
+        if (text.normalize('NFC') !== text) problems.push(`${label}: not in Unicode's composed form (NFC)`);
+        if (language === 'ro' && /[şţŞŢ]/u.test(text)) {
+          problems.push(`${label}: Romanian takes ș and ț (comma below), not ş and ţ (cedilla)`);
+        }
+        problems.push(...scriptProblems(label, language, text));
+      };
+      if (!entry || typeof entry !== 'object') {
+        problems.push(`material-names ${language} ${key}: entry must be an object`);
+        continue;
+      }
+      checkText(`material-names ${language} ${key}.name`, entry.name);
+      if (!Array.isArray(entry.aliases)) {
+        problems.push(`material-names ${language} ${key}.aliases: must be an array`);
+      } else {
+        entry.aliases.forEach((alias, idx) => checkText(`material-names ${language} ${key}.aliases[${idx}]`, alias));
+      }
+    }
+  }
+  return problems;
+}
+
+export const GUIDE_TITLE_KEYS = [
+  ['glazing-basics', 'glazingBasics'],
+  ['making-a-glaze', 'makingAGlaze'],
+  ['safe-mixing', 'safeMixing'],
+  ['home-safety', 'homeSafety'],
+  ['firing', 'firing'],
+  ['teaching-glaze-calculation', 'teachingGlazeCalculation']
+];
+
+/** Verifies every translated guide's front-matter title matches guides/<lang>.json and <lang>.json titles. */
+export function checkGuideTitles(dir = I18N) {
+  const problems = [];
+  const guidesDir = path.join(dir, 'guides');
+  if (!existsSync(guidesDir)) return problems;
+  for (const [slug, key] of GUIDE_TITLE_KEYS) {
+    const folder = path.join(guidesDir, slug);
+    if (!existsSync(folder)) continue;
+    for (const file of readdirSync(folder).filter((n) => n.endsWith('.md'))) {
+      const language = path.basename(file, '.md');
+      const md = readFileSync(path.join(folder, file), 'utf8');
+      const match = /^---\n[\s\S]*?^title:\s*(.+)$/m.exec(md);
+      const fmTitle = match ? match[1].trim().replace(/^["']|["']$/g, '') : '';
+      const guidesFile = path.join(guidesDir, `${language}.json`);
+      const rootFile = path.join(dir, `${language}.json`);
+      if (existsSync(guidesFile)) {
+        const listTitle = readJson(guidesFile).list?.[key]?.title;
+        if (listTitle !== fmTitle) {
+          problems.push(
+            `guides/${slug}/${file} ${language}: guides/${language}.json list.${key}.title ("${listTitle}") differs from front matter ("${fmTitle}")`
+          );
+        }
+      }
+      if (existsSync(rootFile)) {
+        const pageTitle = readJson(rootFile).titles?.[key] ?? '';
+        if (!/ [-–] Glazecalc$/.test(pageTitle) || pageTitle.replace(/ [-–] Glazecalc$/, '') !== fmTitle) {
+          problems.push(
+            `guides/${slug}/${file} ${language}: ${language}.json titles.${key} ("${pageTitle}") differs from front matter ("${fmTitle}")`
+          );
+        }
+      }
     }
   }
   return problems;
@@ -1151,12 +1552,17 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     ? [
         ...checkTranslations(),
         ...checkGuides(),
+        ...checkGuideTitles(),
+        ...checkFamousGlazes(),
+        ...checkMaterialNames(),
+        ...checkMail(),
         ...checkHanja(),
         ...checkDigits(),
         ...checkScripts(),
         ...checkNormalization(),
         ...checkJoiners(),
         ...checkUrdu(),
+        ...checkPersoArabic(),
         ...checkBengali()
       ].filter((problem) => aboutLanguage(problem, only))
     : [
@@ -1165,12 +1571,17 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
         ...(await checkSources()),
         ...checkReferenceLanguages(),
         ...checkGuides(),
+        ...checkGuideTitles(),
+        ...checkFamousGlazes(),
+        ...checkMaterialNames(),
+        ...checkMail(),
         ...checkHanja(),
         ...checkDigits(),
         ...checkScripts(),
         ...checkNormalization(),
         ...checkJoiners(),
         ...checkUrdu(),
+        ...checkPersoArabic(),
         ...checkBengali(),
         ...fingerprints.problems
       ];

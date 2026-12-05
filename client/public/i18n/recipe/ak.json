@@ -420,8 +420,8 @@
     "antimony": "Antimony ma Naples akokɔsradeɛ wɔ sumbui (Pb) ho nko ara: sɛ enni mu a akokɔsradeɛ no renyɛ. Fa adwumakuw stain akokɔsradeɛ a wɔahyɛ ama wo cone di dwuma.",
     "chrome": "Kɔkɔɔ, akutu anaa akokɔsradeɛ firi chrome mu ba firi sumbui (Pb) mu; sɛ enni mu a chrome dan ahabammono. Fa stain a wɔahyɛ ama wo cone di dwuma ma saa ahosuo no.",
     "copper": "Kɔbere (copper) dan bruu paa, kɔ turquoise, bere a sumbui (Pb) nni mu.",
-    "manganese": "Manganese dan plum anaa violet mmom kyɛn dodow.",
-    "iron": "Dadeɛ (iron) wo glaze nnyɛ hyew pii bere a sumbui (Pb) nni mu, na ɛbɛtumi adan olive."
+    "manganese": "Manganese dan plum anaa violet mmom kyɛn brown.",
+    "iron": "Dadeɛ (iron) ɛwoɔ (honey) glaze nnyɛ hyew pii bere a sumbui (Pb) nni mu, na ɛbɛtumi adan olive."
   },
   "checks": {
     "boronLowFire": "Yei wɔ boron ({boron}) pii kyɛn cone 06-04 glaze ahodoɔ dodoɔ no ara.",
@@ -431,7 +431,7 @@
     "boronMidFire": "Yei yɛ boron pii ma cone 6 ({boron}; adwumayɛfoɔ kan {high} sɛ ɛkɔ soro).",
     "boronMidFireSet": "Yei yɛ boron pii ma cone 6 ({boron}; anohyeto kuw yi kan {high} sɛ ɛkɔ soro).",
     "boronHighFire": "Yei yɛ boron pii ma cone 10 ({boron}; anohyeto kuw yi kan {high} sɛ ɛkɔ soro).",
-    "boronMidFireProbably": "Glaze a ɛte sɛ yei bɛtumi asene, ayɛ nufusuo anaa nsensaneeɛ, na ɛbɛtumi apaepae (craze) anaa anyɛ den yie.",
+    "boronMidFireProbably": "Ɛbɛyɛ sɛ glaze a ɛte sɛ yei bɛsene, ayɛ nufusuo anaa nsensaneeɛ, na ɛbɛtumi apaepae (craze) anaa anyɛ den yie.",
     "boronMidFireTends": "Glaze a ɛte sɛ yei taa sene, yɛ nufusuo anaa nsensaneeɛ, na ɛbɛtumi apaepae (craze) anaa anyɛ den yie.",
     "boronMidFireFix": "Fa boron kakraa bi a ɛbɛma no anane nko ara di dwuma; kaolin ne silica ma no gyina pintinn.",
     "boronShort": "Yei wɔ boron ({boron}) kakraa bi kyɛn deɛ glaze ahodoɔ taa hia wɔ ogya-hye yi mu (bɛyɛ {needed}).",
@@ -455,8 +455,8 @@
     "magnesiaProbably": "Ebia ɛbɛma glaze no ayɛ den, ayɛ matte paa ne opaque, na ɛbɛtumi ama no atwetwe (crawl).",
     "magnesiaTends": "Ɛtaa ma glaze no yɛ den, yɛ matte paa ne opaque, na ɛbɛtumi ama no atwetwe (crawl).",
     "magnesiaNote": "Ɛdum chrome-tin pinks, ɛwom sɛ ɛboa tia crazing.",
-    "zincChrome": "Zinc dan chrome ahabammono kɔ dodow na ɛsɛe chrome-tin pinks; Mason ka sɛ mma zinc nka stains yi ho. Gya zinc no firi mu, anaa fa stain a wɔyɛ maa zinc glaze di dwuma.",
-    "zincIron": "Zinc bɛtumi ama dadeɛ (iron) ahosuo ayɛ tan. Ma amber ne wo-dodow a emu tew no, sɔ deɛ zinc nni mu hwɛ.",
+    "zincChrome": "Zinc dan chrome ahabammono kɔ brown na ɛsɛe chrome-tin pinks; Mason ka sɛ mma zinc nka stains yi ho. Gya zinc no firi mu, anaa fa stain a wɔyɛ maa zinc glaze di dwuma.",
+    "zincIron": "Zinc bɛtumi ama dadeɛ (iron) ahosuo ayɛ tan. Ma amber ne ɛwoɔ-brown (honey brown) a emu tew no, sɔ deɛ zinc nni mu hwɛ.",
     "zincCopper": "Zinc sesa kɔbere (copper) ahosuo, taa ma ɛyɛ bruu anaa ɛhyerɛn kyɛn ahabammono. Sɔ hwɛ ansa na woagye adi.",
     "zincLowFire": "Wɔ bɛyɛ cone 03 ase no, zinc ({zinc}) nnane pii. Ɛbɛtumi atwetwe (crawl) anaa ayɛ pinhole na ama matte anaa crystal ani; calcined zinc ntwetwe pii.",
     "barium": "Yei wɔ barium oxide (BaO) {barium} wɔ unity formula mu. Barium yɛ awuduro, na ɛbɛtumi afiri kukuo a wɔahye mu akɔ aduane ne nnommeɛ mu, ne titire wɔ matte anaa glaze a wɔnhyee no nnuruu mu.",
@@ -477,16 +477,16 @@
     "clayHighTends": "Ɛtaa pae wɔ kukuo no so na ɛtwetwe (crawl) kɔ mmeaemmeae a ɛda hɔ wɔ kiln no mu.",
     "clayHighFix": "Sesa ne fã ma calcined kaolin (bɛyɛ 12% sua wɔ mu duru mu), a wokura bɛyɛ 15-20% mono sɛnea glaze no bɛtena nsuo no mu.",
     "soluble": "{name} nane wɔ nsuo mu, a ɛma ɛnyɛ glaze adeɛ pa: ɛtwe kɔ kukuo no mu na ɛsesa bere a glaze no gyina hɔ. Frits kura oxides koro no ara a ɛnnane wɔ nsuo mu.",
-    "boronFrit": "Calcium borate frit taa yɛ boron nka-ho ketewa bi, ɛnyɛ base (ɔtɔnfoɔ baako ka sɛ 10% pɛ). Sɛ base frit titire no, hwɛ glaze a ɛsene a ɛbɛtumi adan nufusuo anaa bruu-fitaa na anya crystals wɔ bokiti no mu. Fa borosilicate base frit di dwuma na ma yei nyɛ ketewa.",
-    "lowExpansionFrit": "Low-expansion frits yɛ craze ayaresa, a wɔde di dwuma bɛyɛ 5-10%. Sɛ base frit titire no, ebia glaze no rennane nwie wɔ cone 06-02 mu na ɛbɛtumi ayɛ kusuu; faako a ɛnane no, ɛbɛtumi apepa (shiver), atow asinasini nnwɛnnwɛn afiri ano.",
+    "boronFrit": "Calcium borate frit taa yɛ boron nka-ho ketewa bi, ɛnyɛ base (ɔtɔnfoɔ baako ka sɛ ɛmmoro 10% so). Sɛ base frit titire no, hwɛ glaze a ɛsene a ɛbɛtumi adan nufusuo anaa bruu-fitaa na anya crystals wɔ bokiti no mu. Fa borosilicate base frit di dwuma na ma yei nyɛ ketewa.",
+    "lowExpansionFrit": "Low-expansion frits yɛ craze ayaresa, a wɔde di dwuma bɛyɛ 5-10%. Sɛ base frit titire no, ebia glaze no rennane nwie wɔ cone 06-02 mu na ɛbɛtumi ayɛ kusuu; faako a ɛnane no, ɛbɛtumi apepa (shiver), atow asinasini a ɛyɛ nnam afiri ano.",
     "alkaliFrit": "High-alkaline frit sɛ flux titire ma ahosuo a ɛhyerɛn nanso glaze mmerɛ a ɛsene a ɛpaepae (craze) wɔ dɔteɛ biara so: ɛyɛ ma crackle ne raku, ɛnyɛ ma aduane ho mmeaemmeae.",
     "expansionRises": "Ne thermal expansion a wɔabu no kɔ soro firi {was} kɔ {now}.",
-    "expansionRisesProbably": "Sɛ glaze dedeɛ no hyiaa wo dɔteɛ kakraa bi pɛ a, yei bɛtumi apaepae (craze), ɛtɔ da bi a nnawɔtwe akyi.",
+    "expansionRisesProbably": "Sɛ glaze dedeɛ no hyiaa wo dɔteɛ kakraa bi pɛ a, ɛbɛyɛ sɛ yei bɛpaepae (craze), ɛtɔ da bi a nnawɔtwe akyi.",
     "expansionRisesMay": "Sɛ glaze dedeɛ no hyiaa wo dɔteɛ kakraa bi pɛ a, yei bɛtumi apaepae (craze), ɛtɔ da bi a nnawɔtwe akyi.",
     "expansionRisesFix": "Crazing brɛ nkukuo ase na wɔnkamfo no wɔ aduane ho mmeaemmeae. Soda ne potash bi nsesaeɛ ma fluxes a trɛw sua (boron, lithium, magnesium anaa calcium) tew thermal expansion so; ɛtɔ da bi a wɔkyerɛ silica nka-ho, nanso nhwehwɛmu nkrataa nnyɛ adwene baako.",
     "expansionFalls": "Ne thermal expansion a wɔabu no ba fam firi {was} kɔ {now}. Sɛ ɛwɔ fam kakra a ɛtaa ko tia crazing yie.",
-    "expansionFallsProbably": "Sɛ ɛba fam pii a ebia ɛbɛpepa (shiver), a asinasini nnwɛnnwɛn firi ano ne nkyɛn.",
-    "expansionFallsCan": "Sɛ ɛba fam pii a ɛbɛtumi apepa (shiver), a asinasini nnwɛnnwɛn firi ano ne nkyɛn.",
+    "expansionFallsProbably": "Sɛ ɛba fam pii a ɛbɛyɛ sɛ ɛbɛpepa (shiver), a asinasini a ɛyɛ nnam firi ano ne nkyɛn.",
+    "expansionFallsCan": "Sɛ ɛba fam pii a ɛbɛtumi apepa (shiver), a asinasini a ɛyɛ nnam firi ano ne nkyɛn.",
     "expansionFallsTest": "Sɔ hwɛ wɔ w’ankasa dɔteɛ so.",
     "manyMaterials": "Recipe yi wɔ {count, plural, one {base adeɛ #} other {base nneɛma #}}. Glaze ahodoɔ a wɔatintim dodoɔ no ara wɔ 4 kɔsi 6, na deɛ ɛsua kyɛn 1 wɔ 25 mu wɔ 8 anaa deɛ ɛboro so; biara yɛ adeɛ foforɔ a wobɛtɔ, akora na woakari.",
     "smallAmount": "{name} yɛ batch no {percent}%, {percent} g wɔ 100 g sɔhwɛ mu: kari no wɔ nsania a ɛkenkan {reads} g anaa deɛ ɛyɛ kyɛn so so, anaa gya no firi mu."
@@ -645,7 +645,7 @@
       "glazecalc": "Glazecalc ankasa nhwehwɛmu"
     },
     "notes": {
-      "hesselberth-roy": "John Hesselberth ne Ron Roy anohyeto a wɔakamfo ama glaze a ɛgyina pintinn wɔ adidie stoneware ne porcelain so, wɔ cone 6 ne cone 10. Wɔkura nneɛma din tiawa mu, enti kuw no nni ntam mma barium anaa lithium, ne zinc wɔ cone 10.",
+      "hesselberth-roy": "John Hesselberth ne Ron Roy anohyeto a wɔakamfo ama glaze a ɛgyina pintinn wɔ adidie stoneware ne porcelain so, wɔ cone 6 ne cone 10. Wɔkura nneɛma din tiawa mu, enti kuw no nni ntam mma barium anaa lithium, anaa mma zinc wɔ cone 10.",
       "glazecalc": "Nkontabuo a app no bɔ kɔkɔ wɔ ho bere a ɛsesa nneɛma: boron, alumina, soda ne potash, ne magnesia wɔ ogya ketewa mu."
     },
     "firing": "Anohyeto ma",

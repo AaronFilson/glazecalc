@@ -1,0 +1,183 @@
+{
+  "language": "bm",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:guides:silica.recommendedBy#70",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "{abbr} ({by}) recommends this value in its <link>{title}</link>. It is not law.",
+      "backTranslation": "{abbr} ({by}) recommends this level [awkward contraction 'k’a ka'] in its <link>{title}</link>. It is not law.",
+      "translated": "{abbr} ({by}) bɛ nin hakɛ laadili k’a ka <link>{title}</link> kɔnɔ. Sariya tɛ.",
+      "proposedFix": "{abbr} ({by}) bɛ nin hakɛ laadili kɛ a ka <link>{title}</link> kɔnɔ. Sariya tɛ.",
+      "rationale": "Writing 'laadili kɛ a ka' unelided avoids visual confusion between elided verb 'kɛ a' and infinitive 'ka a'."
+    },
+    {
+      "id": "i18n-json:recipe:checks.bariumLikely#202",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Digitalfire says “any glaze that has 0.4 BaO would be off-the-scale for potential to leach”: use it only where it never touches food or drink, unless a laboratory leach test of the fired piece shows it does not.",
+      "backTranslation": "Digitalfire says “any glaze with 0.4 BaO is on the verge/border of leaching”: use it only where it will never touch food or drink, unless a laboratory metal-release-in-water (leach test) test on the fired vessel has shown that it does not do so.",
+      "translated": "Digitalfire b’a fɔ ko “glaze o glaze 0.4 BaO bɛ min na, o bɛ dan kan ka bɔli kɛ”: a kɛ dɔrɔn yɔrɔ min na a tɛ maga dumuni walima minni na abada, fo ni laboratuwari nɛgɛ bɔli ji la (leach test) kɔrɔbɔli minɛn jɛnilen kan y’a jira ko a t’a kɛ.",
+      "proposedFix": "Digitalfire b’a fɔ ko “glaze o glaze 0.4 BaO bɛ min na, o bɛ tɛmɛ dan bɛɛ kan nɛgɛ bɔli ji la (leach) farati la”: a kɛ dɔrɔn yɔrɔ min na a tɛ maga dumuni walima minni na abada, fo ni laboratuwari nɛgɛ bɔli ji la (leach test) kɔrɔbɔli minɛn jɛnilen kan y’a jira ko a t’a kɛ.",
+      "rationale": "Quoted idiom 'off-the-scale for potential to leach' is slightly softened to 'on the limit of leaching', though the actionable safety directive ('never touches food or drink, unless...') is fully preserved."
+    },
+    {
+      "id": "i18n-json:recipe:checks.lowExpansionFrit#220",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Low-expansion frits are craze cures, used at about 5-10%. As the main frit the glaze may not melt fully at cone 06-02 and can look dull; where it does melt, it may shiver, throwing sharp flakes off rims.",
+      "backTranslation": "Low-expansion frits are crazing remedies, used at about 5-10%. As the main frit the glaze may fail to melt completely at cone 06-02 and look cool/cold [sumalen]; where it melts, it can shiver, throwing sharp metallic-like [nɛgɛmanw] flakes off the rim.",
+      "translated": "Frit bonya-dɔgɔmanw ye crazing furakɛlanw ye, minnu bɛ kɛ 5-10% ɲɔgɔn na. I n’a fɔ frit jɔyɔrɔba glaze bɛ se ka ban yelenli dafalen na cone 06-02 la ani ka ye sumalen; yɔrɔ min na a bɛ yelen, a bɛ se ka shivering kɛ, ka fara daman nɛgɛmanw fili da la.",
+      "proposedFix": "Frit bonya-dɔgɔmanw ye crazing furakɛlanw ye, minnu bɛ kɛ 5-10% ɲɔgɔn na. I n’a fɔ frit jɔyɔrɔba glaze bɛ se ka ban yelenli dafalen na cone 06-02 la ani ka ye finɛlen; yɔrɔ min na a bɛ yelen, a bɛ se ka shivering kɛ, ka fara damanw fili da la.",
+      "rationale": "'sumalen' ('cool/slow') is awkward for visual 'dull', and 'nɛgɛmanw' ('metallic') adds an unintended nuance to 'sharp flakes' ('fara damanw')."
+    },
+    {
+      "id": "i18n-json:recipe:limits.notes.hesselberth-roy#236",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "John Hesselberth and Ron Roy's recommended limits for stable glazes on functional stoneware and porcelain, at cone 6 and cone 10. They keep to a short list of materials, so the set has no range for barium or lithium, nor for zinc at cone 10.",
+      "backTranslation": "John Hesselberth and Ron Roy's recommended [typo: laadiliilenw] limits for durable glazes on functional stoneware and porcelain ware, at cone 6 and cone 10. They stick to a short list of materials, so the set has no range for barium or lithium, nor for zinc at cone 10 either.",
+      "translated": "John Hesselberth ni Ron Roy ka dan hakɛ laadiliilenw glaze sabatilenw ye stoneware ni porcelain baara minɛnw kan, cone 6 ni cone 10 la. U bɛ to baarakɛminɛn lisiti surun kan, o la jɛrɛ tɛ jɛkulu la barium walima lithium ye, ani zinc ye cone 10 la fana.",
+      "proposedFix": "John Hesselberth ni Ron Roy ka dan hakɛ laadililenw glaze sabatilenw ye stoneware ni porcelain baara minɛnw kan, cone 6 ni cone 10 la. U bɛ to baarakɛminɛn lisiti surun kan, o la jɛrɛ tɛ jɛkulu la barium walima lithium ye, ani zinc ye cone 10 la fana.",
+      "rationale": "Doubled vowel typo 'laadiliilenw' instead of 'laadililenw'."
+    },
+    {
+      "id": "i18n-json:records:natural-sodium-calcium-borate-ore-colemanite-d02m4b#335",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Natural sodium-calcium borate ore (colemanite and ulexite with a hectorite-like clay), long the main low- and mid-fire boron flux in US recipes. The mine closed in 2000; remaining stock is limited and costly, and Gillespie Borate is the recommended pound-for-pound replacement.",
+      "backTranslation": "...Gillespie Borate is the recommended [typo 'laadiliilen'] pound-for-pound substitute.",
+      "translated": "Sodium-calcium borate kabakurun kɛnɛ (colemanite ni ulexite ni bɔgɔ i n’a fɔ hectorite ye), a mɛɛnna ka kɛ jɛnili dɔgɔman ni cɛmancɛ boron flux jɔyɔrɔba ye US glaze kɛcogow kɔnɔ. Dingɛ datugura 2000 la; fɛn maralen tɔ ka dɔgɔ ani a sɔngɔ ka gɛlɛn, ani Gillespie Borate ye nɔnabila laadiliilen ye pound ni pound ye.",
+      "proposedFix": "Sodium-calcium borate kabakurun kɛnɛ (colemanite ni ulexite ni bɔgɔ i n’a fɔ hectorite ye), a mɛɛnna ka kɛ jɛnili dɔgɔman ni cɛmancɛ boron flux jɔyɔrɔba ye US glaze kɛcogow kɔnɔ. Dingɛ datugura 2000 la; fɛn maralen tɔ ka dɔgɔ ani a sɔngɔ ka gɛlɛn, ani Gillespie Borate ye nɔnabila laadililen ye pound ni pound ye.",
+      "rationale": "Doubled vowel typo 'laadiliilen' instead of 'laadililen'."
+    },
+    {
+      "id": "i18n-json:records:lead-frit-about-65-lead-oxide-1r8qgke#426",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "LEAD FRIT: about 65% lead oxide, held in glass. Lead compounds are toxic if swallowed or inhaled, can harm fertility and the unborn child, and damage organs with repeated exposure. Avoid all dust, wear a P2/P3 respirator, wash after use, and keep it away from food areas and children. Glazes made with it must be correctly formulated and fired, and lead release from functional ware should be tested by a laboratory.",
+      "backTranslation": "...and lead (Pb) release on functional ware must be tested by a laboratory.",
+      "translated": "LEAD (Pb) FRIT: 65% lead oxide ɲɔgɔn, maralen verre kɔnɔ. Lead (Pb) fɛnw ye bagama (tokisiki) ye ni u kununna walima ni u ninakilila, u bɛ se ka den-wuli fanga ni den min ma bɔ kɔnɔ tiɲɛ, ani ka farikolo yɔrɔw tiɲɛ kunbɛn seginkannen fɛ. Buguri bɛɛ bali, P2/P3 ninakilimasiki sɛbɛ don, ko baara kɔ, ani k’a mara kɛnɛma dumuni yɔrɔw ni denmisɛnw la. Glaze minnu dilanna n’a ye ka kan ka fɔrimili sigi ka ɲɛ ani ka jɛni ka bɛn, ani lead (Pb) bɔli baara minɛnw na ka kan ka kɔrɔbɔ laboratuwari fɛ.",
+      "proposedFix": "LEAD (Pb) FRIT: 65% lead oxide ɲɔgɔn, maralen verre kɔnɔ. Lead (Pb) fɛnw ye bagama (tokisiki) ye ni u kununna walima ni u ninakilila, u bɛ se ka den-wuli fanga ni den min ma bɔ kɔnɔ tiɲɛ, ani ka farikolo yɔrɔw tiɲɛ kunbɛn seginkannen fɛ. Buguri bɛɛ bali, P2/P3 ninakilimasiki sɛbɛ don, ko baara kɔ, ani k’a mara kɛnɛma dumuni yɔrɔw ni denmisɛnw la. Glaze minnu dilanna n’a ye ka kan ka fɔrimili sigi ka ɲɛ ani ka jɛni ka bɛn, ani a ka fisa lead (Pb) bɔli baara minɛnw na ka kɔrɔbɔ laboratuwari fɛ.",
+      "rationale": "Slightly strengthens 'should be tested' to 'ka kan ka kɔrɔbɔ' ('must be tested') in the safe direction."
+    },
+    {
+      "id": "i18n-json:records:natural-hydrous-aluminum-silicate-ore-vanderbilt-ccnuwy#443",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, minor kaolin and muscovite). Non-plastic; shows slight permanent expansion during dehydroxylation at 650–870 °C and low reversible thermal expansion below cone 13, reducing firing shrinkage,moisture expansion and thermal shock in tile, stoneware and refractory bodies.",
+      "backTranslation": "...reducing firing shrinkage, moisture expansion [lit. 'sumaya-bonya', cold/damp-expansion] and thermal shock in tile, stoneware and refractory clay bodies.",
+      "translated": "Aluminum silicate kabakurun ji-tigi kɛnɛ (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, kaolin ni muscovite misɛnniw). Maganbali; a bɛ bonya sɛbɛ dɔɔnin jira ji-bɔli waati la 650–870 °C la ani funteni bonya-dɔgɔya kɔsegi-ta dɔgɔman cone 13 kɔrɔ, ka jɛnili dɔgɔya, sumaya-bonya ani funteni-kɔrɔtɔ dɔgɔya karo, stoneware ani tasuma-muɲubaga bɔgɔ sɛbɛw kɔnɔ.",
+      "proposedFix": "Aluminum silicate kabakurun ji-tigi kɛnɛ (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, kaolin ni muscovite misɛnniw). Maganbali; a bɛ bonya sɛbɛ dɔɔnin jira ji-bɔli waati la 650–870 °C la ani funteni bonya-dɔgɔya kɔsegi-ta dɔgɔman cone 13 kɔrɔ, ka jɛnili dɔgɔya, ɲigin-bonya ani funteni-kɔrɔtɔ dɔgɔya karo, stoneware ani tasuma-muɲubaga bɔgɔ sɛbɛw kɔnɔ.",
+      "rationale": "'sumaya-bonya' is ambiguous between 'cold-expansion' and 'moisture-expansion'; 'ɲigin-bonya' is clearer."
+    },
+    {
+      "id": "i18n-json:records:magnetite-fe3o4-also-sold-as-magnetic-1jab0ef#457",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Magnetite, Fe₃O₄, also sold as magnetic iron oxide; some grades are ground natural ore containing quartz. Older potters’ books list black iron as FeO, but ferrous oxide is not sold as a potter’s material. Gram for gram it gives about as much iron as red iron oxide. A strong flux in reduction. Often coarser than red iron oxide; sieve or ball-mill it to avoid specks.",
+      "backTranslation": "...Gram for gram it gives much iron like [lit. 'a bɛ iron caman di i n'a fɔ'] red iron oxide...",
+      "translated": "Magnetite, Fe₃O₄, min bɛ feere fana i n’a fɔ magnetic iron oxide; sugu dɔw ye kabakurun kɛnɛ mugulen ye ni quartz b’a kɔnɔ. Dagadilaw gafe kɔrɔw bɛ iron finman sɛbɛn i n’a fɔ FeO, nka ferrous oxide tɛ feere i n’a fɔ dagadila baarakɛminɛn. Garamu ni garamu a bɛ iron caman di i n’a fɔ red iron oxide. Flux barikama reduction kɔnɔ. Mugu-bonba tuma caman ni red iron oxide ye; a sɛnsɛn walima k’a mugu ball-mill kɔnɔ walasa ka pɛɛn-pɛɛnw bali.",
+      "proposedFix": "Magnetite, Fe₃O₄, min bɛ feere fana i n’a fɔ magnetic iron oxide; sugu dɔw ye kabakurun kɛnɛ mugulen ye ni quartz b’a kɔnɔ. Dagadilaw gafe kɔrɔw bɛ iron finman sɛbɛn i n’a fɔ FeO, nka ferrous oxide tɛ feere i n’a fɔ dagadila baarakɛminɛn. Garamu ni garamu a bɛ iron hakɛ kelen ɲɔgɔn di i n’a fɔ red iron oxide. Flux barikama reduction kɔnɔ. Mugu-bonba tuma caman ni red iron oxide ye; a sɛnsɛn walima k’a mugu ball-mill kɔnɔ walasa ka pɛɛn-pɛɛnw bali.",
+      "rationale": "'iron caman di i n’a fɔ' reads 'gives much iron like' rather than 'about as much iron as' ('iron hakɛ kelen ɲɔgɔn di i n’a fɔ')."
+    },
+    {
+      "id": "i18n-json:records:tam-ceramics-sds-2018-warning-eye-1yrsyy#467",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "TAM Ceramics SDS (2018): Warning, eye and skin irritant (Category 2; H319, H315); dust may irritate the airways. Potterycrafts SDS: not classified. The EU''s Carc. 2 listing for inhaled TiO2 powder was annulled (2022, upheld 2025).",
+      "backTranslation": "...The EU's Carc. 2 listing for inhaled TiO2 powder was annulled [lit. made-lost, 'tununna-kɛra'] (2022, upheld 2025).",
+      "translated": "TAM Ceramics SDS (2018): Kɔlɔsili, ɲɛ ni wolo dimibaga (Sugu 2; H319, H315); buguri bɛ se ka ninakili-siraw dimi. Potterycrafts SDS: a ma jate farati la. EU ka Carc. 2 sɛbɛnni TiO2 mugu ninakililen ye tununna-kɛra (2022, a marala 2025).",
+      "proposedFix": "TAM Ceramics SDS (2018): Kɔlɔsili, ɲɛ ni wolo dimibaga (Sugu 2; H319, H315); buguri bɛ se ka ninakili-siraw dimi. Potterycrafts SDS: a ma jate farati la. EU ka Carc. 2 sɛbɛnni TiO2 mugu ninakililen ye dabilala (2022, a marala 2025).",
+      "rationale": "Awkward compound 'tununna-kɛra' ('was made-lost') for 'was annulled'; 'dabilala' or 'bɔra a la' is more natural."
+    },
+    {
+      "id": "i18n-json:records:never-sweep-the-studio-or-glaze-eti5ut#499",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Never sweep the studio or glaze room. The best way to clean the floor is with a wet mop. A contractor sponge will work well for a spot with a tough layer. Dust is the inevitable result of working with clay and glaze materials, and sweeping stirs it up.",
+      "backTranslation": "...A worker/working sponge [lit. 'baara kɛla epɔnzi'] works well on an area that has a heavy/hard layer/crust...",
+      "translated": "Kana baarakɛyɔrɔ walima glaze-so furan abada. Sira fisa duguma saniyali ye ye ji-mɔpu ye. Baara kɛla epɔnzi bɛ baara kɛ ka ɲɛ yɔrɔ dɔ la ni kɔsi gɛlɛn b’a la. Buguri ye baara kɛli kɔlɔlɔ tɛmɛbali ye ni bɔgɔ ni glaze baarakɛminɛnw ye, ani furanni b’a wuli san fɛ.",
+      "proposedFix": "Kana baarakɛyɔrɔ walima glaze-so furan abada. Sira fisa duguma saniyali ye ye ji-mɔpu ye. Epɔnzi bonba gɛlɛnman (contractor sponge) bɛ baara kɛ ka ɲɛ yɔrɔ dɔ la ni kɔsi gɛlɛn b’a la. Buguri ye baara kɛli kɔlɔlɔ tɛmɛbali ye ni bɔgɔ ni glaze baarakɛminɛnw ye, ani furanni b’a wuli san fɛ.",
+      "rationale": "'Baara kɛla epɔnzi' is a literal calque ('worker sponge') for 'contractor sponge'."
+    },
+    {
+      "id": "i18n-json:safety:from-abroad-372-794-3794-1cmcomo#585",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "From abroad: +372 794 3794.",
+      "backTranslation": "From abroad [lit. outside the inside of the country]: +372 794 3794.",
+      "translated": "Ka bɔ jamana kɔnɔna kɔ: +372 794 3794.",
+      "proposedFix": "Ka bɔ jamana kɛnɛma: +372 794 3794.",
+      "rationale": "Wordy phrasing 'jamana kɔnɔna kɔ' ('outside the inside of the country') instead of standard 'jamana kɛnɛma'."
+    },
+    {
+      "id": "famous-glaze:oribe:safety#852",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Copper leaches more from a glaze that is fluid or underfired: leach-test any piece meant for food or drink, or keep Oribe off the surfaces that touch them. Copper oxide and the other dry materials are harmful to breathe: mix wet, wear gloves and a respirator. A reduction firing makes carbon monoxide, so vent the kiln well. Wet wood ash, if you try the ash version, is caustic.",
+      "backTranslation": "...Copper oxide and other dry [spelling variant 'jalan'] materials are harmful if inhaled...",
+      "translated": "Copper bɛ bɔ ji la (leaching) ka tɛmɛ ni glaze bɛ woyo walima a ma jɛni ka ɲɛ: minɛn o minɛn labɛnnen bɛ dumuni walima minfɛn kama, a kɔrɔbɔ nɛgɛ bɔli ji la (leaching) ko la, walima kana Oribe kɛ yɔrɔ la minnu bɛ maga u la. Copper oxide ni baarakɛminɛn jalan tɔw bɛ tɔɔrɔ lase ni u bɛ sama ninakili fɛ: u ɲagami ni ji ye, ganiw don ani ninakilimasiki sɛbɛ (respirator) don. Reduction jɛnili bɛ carbon monoxide bɔ, o la fiɲɛ dila kiln la ka ɲɛ. Yiribuguri ɲiginnen, ni i bɛ buguri sugu kɔrɔbɔ, ye wolo jɛnibaga (caustic) ye.",
+      "proposedFix": "Copper bɛ bɔ ji la (leaching) ka tɛmɛ ni glaze bɛ woyo walima a ma jɛni ka ɲɛ: minɛn o minɛn labɛnnen bɛ dumuni walima minfɛn kama, a kɔrɔbɔ nɛgɛ bɔli ji la (leaching) ko la, walima kana Oribe kɛ yɔrɔ la minnu bɛ maga u la. Copper oxide ni baarakɛminɛn jalen tɔw bɛ tɔɔrɔ lase ni u bɛ sama ninakili fɛ: u ɲagami ni ji ye, ganiw don ani ninakilimasiki sɛbɛ (respirator) don. Reduction jɛnili bɛ carbon monoxide bɔ, o la fiɲɛ dila kiln la ka ɲɛ. Yiribuguri ɲiginnen, ni i bɛ buguri sugu kɔrɔbɔ, ye wolo jɛnibaga (caustic) ye.",
+      "rationale": "Spelling variant 'jalan' for 'jalen' ('dry', used consistently elsewhere in the corpus)."
+    },
+    {
+      "id": "famous-glaze:porcelanato-matte:safety#854",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos from Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural wares. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "backTranslation": "...Wear dust-protection when measuring/weighing ['suman'] raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "translated": "Bi Brazil porcelanato glazew i n’a fɔ VMG 205 tɛ ni lead (Pb) ani cadmium ye hali dɔɔnin, u sɛgɛsɛgɛra ni ISO 10545-13 kalasi GLA–GHA ye asidi ni alkali kɛlɛli kama. Kɔlɔni tariku azulejow minnu bɔra Luso-Brazil sow la, olu tun bɛ ni lead-tin glaze ye wa u ye so-masiri minɛnw ye. Buguri-lakanali don ni i bɛ feldspar kɛnɛ, wollastonite, kaolin, ani zinc oxide suman.",
+      "proposedFix": "Bi Brazil porcelanato glazew i n’a fɔ VMG 205 tɛ ni lead (Pb) ani cadmium ye hali dɔɔnin, u sɛgɛsɛgɛra ni ISO 10545-13 kalasi GLA–GHA ye asidi ni alkali kɛlɛli kama. Kɔlɔni tariku azulejow minnu bɔra Luso-Brazil sow la, olu tun bɛ ni lead-tin glaze ye wa u ye so-masiri minɛnw ye. Buguri-lakanali don ni i bɛ feldspar kɛnɛ, wollastonite, kaolin, ani zinc oxide pɛsɛ.",
+      "rationale": "Uses general 'suman' ('measure') instead of glossary verb 'pɛsɛ' ('weigh')."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#823",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection. ... Children should not look into a kiln at all. ... Adults should look only briefly, through IR-rated welding glasses.",
+      "backTranslation": "...Ceramic Arts Network says looking into a kiln above this must always be done with eye protection. ... Children must never look into a kiln. ... Adults must look only briefly, through IR-rated welding glasses.",
+      "translated": "ani Ceramic Arts Network b’a fɔ filɛli kiln kɔnɔ nin san fɛ ka kan ka kɛ tuma bɛɛ ni ɲɛ lakana ye. ... Denmisɛnw man kan ka filɛ kiln kɔnɔ abada. ... Mɔgɔkɔrɔbaw ka kan ka filɛ waati surun dɔrɔn kɔnɔ, IR-sɛmɛntiyalen suduri linɛtiw fɛ.",
+      "proposedFix": "Optionally soften 'ka kan ka'/'man kan ka' ('must'/'must not') to 'ka fisa ka'/'a man ɲi ... ka' ('should'/'should not') if strict modal parity is preferred.",
+      "rationale": "Slightly strengthens 'should' to 'must' (safe direction) in the Peepholes and eyes warning."
+    },
+    {
+      "id": "guide:safe-mixing:gloves-and-eyes#834",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Recommended shades of IR-rated glasses differ: 1.7 to 3.0 (University of Utah) and 2.0 to 5.0 (University of Calgary).",
+      "backTranslation": "Recommended [typo 'laadiliilenw'] shades for IR-rated glasses vary: 1.7 to 3.0 (University of Utah) and 2.0 to 5.0 (University of Calgary).",
+      "translated": "IR-sɛmɛntiyalen linɛtiw shade laadiliilenw bɛ danfara: 1.7 fo 3.0 (University of Utah) ani 2.0 fo 5.0 (University of Calgary).",
+      "proposedFix": "IR-sɛmɛntiyalen linɛtiw shade laadililenw bɛ danfara: 1.7 fo 3.0 (University of Utah) ani 2.0 fo 5.0 (University of Calgary).",
+      "rationale": "Doubled vowel typo 'laadiliilenw' instead of 'laadililenw'."
+    },
+    {
+      "id": "guide:safe-mixing:safety-data-sheets#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "Every raw material and commercial glaze should have one; look on the product page or ask the supplier.",
+      "backTranslation": "Every raw material and commercial glaze must have one; check the product page or ask the supplier.",
+      "translated": "Baarakɛminɛn kɛnɛ bɛɛ ni feere-yɔrɔ glaze bɛɛ ka kan ka kɛ ni kelen ye; fɛn ɲɛ lajɛ walima feerekɛla ɲininka.",
+      "proposedFix": "Baarakɛminɛn kɛnɛ bɛɛ ni feere-yɔrɔ glaze bɛɛ ka fisa ka kɛ ni kelen ye; fɛn ɲɛ lajɛ walima feerekɛla ɲininka.",
+      "rationale": "Slightly strengthens 'should have one' to 'ka kan ka kɛ ni kelen ye' ('must have one') in the safe direction."
+    }
+  ]
+}

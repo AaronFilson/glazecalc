@@ -3,7 +3,7 @@
   "materials": {
     "crumb": "Råvaror",
     "heading": "Standardråvaror",
-    "lead": "De {count} råvarorna i Glazecalcs standardbibliotek, från fältspater och leror till fritter och borkällor, var och en med sin oxidanalys och sina faror.",
+    "lead": "De {count} råvarorna i Glazecalcs standardbibliotek, från fältspater och leror till frittor och borkällor, var och en med sin oxidanalys och sina faror.",
     "intro": "Varje recept i Glazecalc kan använda de här råvarorna. Varje sida visar den oxidanalys och det bidrag till Segerformeln som Glazecalc räknar med, farorna så som biblioteket anger dem, och var siffrorna kommer ifrån.",
     "careAbout": "Läs <mixing>Säker blandning och ventilation</mixing> och <home>Förgifta inte familjen</home> före all hantering av glasyrråvaror.",
     "own": "Egna råvaror, sparade i kontot, finns på sidan <own>Råvaror</own>. <cones>Kägeltabellen</cones> visar temperaturerna för käglorna.",

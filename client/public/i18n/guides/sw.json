@@ -39,7 +39,7 @@
       "text": "Kozi yake ya bure ya video kwenye YouTube, sehemu kwa sehemu, pamoja na miongozo yetu ya kusoma na mazoezi ya kujaribu kwenye Glazecalc. Kwa Kiingereza."
     },
     "teachingGlazeCalculation": {
-      "title": "Kufundisha hesabu za glaze",
+      "title": "Kufundisha ukokotoaji wa glaze",
       "text": "Vipindi 6 kwa darasa au kikundi cha kujifunza, kutoka vigae vya triaxial hadi fomula ya Seger (UMF) ikifanyiwa kazi pande zote mbili, pamoja na karatasi za kazi za kuchapisha."
     }
   },
@@ -120,14 +120,14 @@
     "quartz": "Kwatzi",
     "cristobalite": "Cristobalite",
     "actionLevel": "Kiwango cha kuchukua hatua",
-    "formula": "Mkusanyiko wa udhibiti, ambapo Q ni silika huru kwenye vumbi, kwa %",
+    "formula": "Ukolezi wa udhibiti, ambapo Q ni silika huru kwenye vumbi, kwa %",
     "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
     "formulaLimit": "Kikomo cha kwatzi inayovutwa kwenye mapafu, ambapo Q ni silika (SiO₂) kwenye vumbi, kwa %",
     "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
     "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
     "quartzAll": "Kwatzi, kwa vumbi ambalo lote ni kwatzi",
     "cristobaliteAll": "Cristobalite, kwa vumbi ambalo lote ni cristobalite",
-    "allFree": "Mkusanyiko wa udhibiti kwa vumbi ambalo lote ni silika huru",
+    "allFree": "Ukolezi wa udhibiti kwa vumbi ambalo lote ni silika huru",
     "bandFromTo": "Vumbi lenye silika huru (SiO₂) kuanzia {from}% hadi {to}%",
     "bandOverTo": "Vumbi lenye silika huru zaidi ya {from}% na hadi {to}%",
     "bandAbove": "Vumbi lenye silika huru zaidi ya {from}%",
@@ -141,7 +141,7 @@
       "binding": "Kikomo kinachofunga kisheria.",
       "indicative": "Kikomo cha kielelezo: thamani ya mwongozo, si kikomo cha juu cha kisheria.",
       "assessment": "Kigezo cha tathmini, si kikomo kinachofunga kisheria.",
-      "control": "Mkusanyiko wa udhibiti (管理濃度): kipimo cha kuhukumu hewa ya eneo la kazi kutokana na vipimo vilivyochukuliwa humo, si kikomo cha anachovuta mtu mmoja."
+      "control": "Ukolezi wa udhibiti (管理濃度): kipimo cha kuhukumu hewa ya eneo la kazi kutokana na vipimo vilivyochukuliwa humo, si kikomo cha anachovuta mtu mmoja."
     },
     "setBy": "Kimewekwa na <link>{law}</link>.",
     "from": "Kinatumika kuanzia {date}.",

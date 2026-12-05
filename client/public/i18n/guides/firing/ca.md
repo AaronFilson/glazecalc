@@ -619,7 +619,7 @@ Per ventilar l’estança i per als detectors de monòxid de carboni, vegeu [Bar
 - Mireu per una mirilla només amb ulleres de soldador de grau 3 homologades per a infrarojos; les ulleres de sol no són suficients. Skutt recomana girar els taps en posar-los perquè no caiguin.
 - Quedeu-vos a prop i vigileu el forn mentre cou, sobretot prop de l’hora prevista d’acabament; un tallador no és un dispositiu a prova de fallades. Coeu només quan hi hagi un adult a casa i despert durant tota la cocció.
 - No coeu mai sobre ni prop de res que cremi, com un terra de fusta o una moqueta.
-- Respecteu les distàncies de seguretat del vostre manual. Les xifres publicades van de 12 in (30 cm) a 3 ft (91 cm); quan el manual no digui res, 18 in (46 cm) respecte a les parets i 3 ft (91 cm) respecte a qualsevol cosa que cremi és l’opció més segura.
+- Respecteu les distàncies de seguretat del vostre manual. Les xifres publicades van de 12 polzades (30 cm) a 3 peus (91 cm); quan el manual no digui res, 18 polzades (46 cm) respecte a les parets i 3 peus (91 cm) respecte a qualsevol cosa que cremi és l’opció més segura.
 - Manteniu lliure l’espai al voltant del contrapès del tallador perquè pugui caure.
 - Quan acabi la cocció, apagueu els interruptors i desconnecteu també l’interruptor general.
 
@@ -640,7 +640,7 @@ Label: Obertura i descàrrega
 | Glazy                                     | No obriu fins per sota d’uns {{392 °F; 200 °C}}                                   |
 
 > [!NOTE]
-> La nostra proposta: obriu la tapa només per sota d’uns {{200 °F; 93 °C}}, i descarregueu per sota d’uns {{125 °F; 52 °C}}, o quan pugueu agafar les peces còmodament amb les mans nues. Les fornades d’esmalt, denses i vítrees, demanen més paciència que el bescuit. Sense piròmetre, espereu que el forn s’hagi refredat del tot.
+> La nostra proposta: obriu la tapa només per sota d’uns {{200 °F; 93 °C}}, i descarregueu per sota d’uns {{125 °F; 52 °C}}, o quan pugueu agafar les peces còmodament amb les mans nues. Les fornades d’esmalt, denses i vítries, demanen més paciència que el bescuit. Sense piròmetre, espereu que el forn s’hagi refredat del tot.
 
 Llegiu els cons testimoni tan bon punt obriu el forn, abans de moure res, i anoteu què veieu mentre ho teniu fresc.
 

@@ -1,0 +1,84 @@
+{
+  "language": "da",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-04",
+  "findings": [
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on a calcined basis without LOI (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on a calcined basis without LOI (Mousharraf et al., 2011).",
+      "translated": "Kvartsrigt sedimentært kaolinitisk hvidt ler fra Bijoypur i Netrokona-distriktet, Bangladesh. XRF-oxidværdierne er angivet på kalcineret basis uden LOI (Mousharraf et al., 2011).",
+      "proposedFix": "Replace 'LOI' with 'glødetab (LOI)' or 'glødetab' per da.md §2.1.",
+      "rationale": "Uses untranslated 'LOI' in #447 and #449 whereas da.md §2.1 prefers writing 'glødetab' in full; completely clear to ceramicists."
+    },
+    {
+      "id": "i18n-json:records:quartz-albite-spodumene-pegmatite-mineral-processing-nefw9u#450",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-albite-spodumene pegmatite mineral processing byproduct from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-bearing feldspathic flux in Brazilian ceramic tile frits and matte glazes.",
+      "backTranslation": "Byproduct from mineral processing of quartz-albite-spodumene pegmatite from Minas Gerais, Brazil, documented by Coelho et al. (2016) as a lithium-containing feldspathic flux in Brazilian frits for ceramic tiles and matte glazes.",
+      "translated": "Biprodukt fra mineralforarbejdning af kvarts-albit-spodumen-pegmatit fra Minas Gerais, Brasilien, dokumenteret af Coelho et al. (2016) som et litiumholdigt feldspatisk flusmiddel i brasilianske fritter til keramiske fliser og matte glasurer.",
+      "proposedFix": "Use 'lithiumholdigt' to match the 'lithium' spelling used across da.md §2.2 and neighboring entries.",
+      "rationale": "Uses valid Danish 'litium-' spelling while the rest of the corpus uses 'lithium-'; minor spelling consistency note."
+    },
+    {
+      "id": "i18n-json:recipe:limits.topNote#262",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "The published glaze limits we found stop at cone 10, and Glazecalc reads them no further than cone 11, so a firing from cone 12 up is not checked against limits. Your test tiles decide.",
+      "backTranslation": "The published glaze limits we have found stop at cone 10, and Glazecalc does not read them further than cone 11, so a firing from cone 12 and up is not checked against limits. The test tiles decide it.",
+      "translated": "De offentliggjorte glasurgrænser, vi har fundet, stopper ved kegle 10, og Glazecalc læser dem ikke videre end til kegle 11, så en brænding fra kegle 12 og op kontrolleres ikke mod grænser. Prøvefliserne afgør det.",
+      "proposedFix": "Prefer 'Prøvebrikkerne' to match da.md §2.6 and home-safety/da.md ('prøvebrikker').",
+      "rationale": "Uses 'Prøvefliserne' here while guides use 'prøvebrikker'; both are clear Danish terms for test tiles."
+    },
+    {
+      "id": "i18n-json:recipe:limits.notes.hesselberth-roy#236",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "John Hesselberth and Ron Roy's recommended limits for stable glazes on functional stoneware and porcelain, at cone 6 and cone 10.",
+      "backTranslation": "John Hesselberth's and Ron Roy's recommended limits for stable glazes on functional stoneware and porcelain, at cone 6 and cone 10.",
+      "translated": "John Hesselberths og Ron Roys anbefalede grænser for stabile glasurer på funktionelt stentøj og porcelæn, ved kegle 6 og kegle 10.",
+      "proposedFix": "Prefer 'brugskeramik i stentøj og porcelæn' per da.md §2.3 ('functional ware -> brugskeramik').",
+      "rationale": "Uses 'funktionelt stentøj og porcelæn' instead of 'brugskeramik'; meaning is unambiguous."
+    },
+    {
+      "id": "i18n-json:regions:dust-masks-in-japan-pass-a-1yvkm6r#503",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Dust masks in Japan pass a national test (国家検定). DS masks are disposable and RS masks take replaceable filters; class 2 filters at least 95.0% of the test particles, class 3 at least 99.9%.",
+      "backTranslation": "Dust masks [Støvmasker] in Japan pass a national test (国家検定). DS masks are disposable masks, and RS masks have replaceable filters; class 2 filters at least 95.0 % of the test particles, class 3 at least 99.9 %.",
+      "translated": "Støvmasker i Japan består en national prøvning (国家検定). DS-masker er engangsmasker, og RS-masker har udskiftelige filtre; klasse 2 filtrerer mindst 95,0 % af testpartiklerne, klasse 3 mindst 99,9 %.",
+      "proposedFix": "Prefer 'Partikelfiltrerende åndedrætsværn' where referring to certified occupational masks in #503, #507, #509, #513, #520.",
+      "rationale": "Mirrors EN 'Dust masks' literally as 'Støvmasker', though the national certification standards and filtration percentages make clear these are certified respirators."
+    },
+    {
+      "id": "mail:mail:SECOND_STEP_UNFINISHED.text#909",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Resetting your password by email shuts that person out: any sign-in they started ends, the password they know stops working, and codes work again.",
+      "backTranslation": "Resetting the password via email locks the person out: any sign-in they have started ends, that person no longer has the password, and codes work again.",
+      "translated": "Nulstilling af adgangskoden via e-mail låser personen ude: enhver indlogning, vedkommende har startet, afsluttes, vedkommende har ikke længere adgangskoden, og koder virker igen.",
+      "proposedFix": "... den adgangskode, vedkommende kender, holder op med at virke, og koder virker igen.",
+      "rationale": "Slightly looser phrasing ('vedkommende har ikke længere adgangskoden' vs 'the password they know stops working'), while the security outcome is clearly communicated."
+    },
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#817",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "register",
+      "english": "If a child or pet may have swallowed, breathed in or spilled a glaze material, call the poison line for your region now, even if they seem fine.",
+      "backTranslation": "If a child or a pet may have swallowed, inhaled, or spilled a glaze raw material, then call the poison line for your [din, du] region immediately, even if the child or animal seems unaffected.",
+      "translated": "Hvis et barn eller et kæledyr kan have slugt, indåndet eller spildt en glasurråvare{{en: glaze material}}, så ring straks til giftlinjen for din region, også selv om barnet eller dyret virker upåvirket.",
+      "proposedFix": "Keep as-is or consider 'regionen' if minimizing direct 'du/din'; direct 'du' is completely natural in urgent emergency instructions.",
+      "rationale": "Guides mostly use impersonal Danish per da.md §1, with occasional natural 'du/din' in urgent emergency/personal lines (also #820, #829); reads smoothly and warmly."
+    }
+  ]
+}

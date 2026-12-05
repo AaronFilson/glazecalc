@@ -1,0 +1,4230 @@
+{
+  "generatedAt": "2026-12-05T05:28:44.925Z",
+  "commit": "5478f0f7",
+  "languages": {
+    "bg": {
+      "code": "bg",
+      "english": "Bulgarian",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1048,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 5
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "cs": {
+      "code": "cs",
+      "english": "Czech",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 513,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 22
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "da": {
+      "code": "da",
+      "english": "Danish",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1551,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 9
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "de": {
+      "code": "de",
+      "english": "German",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 2102,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 9
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "el": {
+      "code": "el",
+      "english": "Greek",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 983,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 13
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 9,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "es": {
+      "code": "es",
+      "english": "Spanish",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 636,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 0
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 6,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "et": {
+      "code": "et",
+      "english": "Estonian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 2770,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 38
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 17,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "fi": {
+      "code": "fi",
+      "english": "Finnish",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 7
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "fr": {
+      "code": "fr",
+      "english": "French",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 378,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ga": {
+      "code": "ga",
+      "english": "Irish",
+      "plainNotice": true,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 794,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 92
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 49,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "hr": {
+      "code": "hr",
+      "english": "Croatian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 731,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 13
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 3,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "hu": {
+      "code": "hu",
+      "english": "Hungarian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1877,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 26
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 24,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "it": {
+      "code": "it",
+      "english": "Italian",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 517,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 2
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "lt": {
+      "code": "lt",
+      "english": "Lithuanian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 819,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 71
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "lv": {
+      "code": "lv",
+      "english": "Latvian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 823,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 22
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 37,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "mt": {
+      "code": "mt",
+      "english": "Maltese",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 102
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 58,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "nl": {
+      "code": "nl",
+      "english": "Dutch",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1544,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 13
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "pl": {
+      "code": "pl",
+      "english": "Polish",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 449,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 0
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 6,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "pt-PT": {
+      "code": "pt-PT",
+      "english": "Portuguese (Portugal)",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 616,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 0
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 4,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ro": {
+      "code": "ro",
+      "english": "Romanian",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 466,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 25
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 6,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "sk": {
+      "code": "sk",
+      "english": "Slovak",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 749,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 17
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 4,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "sl": {
+      "code": "sl",
+      "english": "Slovenian",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 712,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 19
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "sv": {
+      "code": "sv",
+      "english": "Swedish",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1591,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 13
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ja": {
+      "code": "ja",
+      "english": "Japanese",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 17,
+        "noSourceOpen": 31
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "tr": {
+      "code": "tr",
+      "english": "Turkish",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 932,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 16,
+        "noSourceOpen": 36
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 23,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "zh-Hant": {
+      "code": "zh-Hant",
+      "english": "Traditional Chinese",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 30,
+        "noSourceOpen": 51
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ko": {
+      "code": "ko",
+      "english": "Korean",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1911,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 23,
+        "noSourceOpen": 44
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "zh-Hans": {
+      "code": "zh-Hans",
+      "english": "Simplified Chinese",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 15,
+        "noSourceOpen": 26
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "id": {
+      "code": "id",
+      "english": "Indonesian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1166,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 19,
+        "noSourceOpen": 39
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "vi": {
+      "code": "vi",
+      "english": "Vietnamese",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 773,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 33,
+        "noSourceOpen": 45
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "th": {
+      "code": "th",
+      "english": "Thai",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 30,
+        "noSourceOpen": 46
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 24,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "fil": {
+      "code": "fil",
+      "english": "Filipino",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 12,
+        "noSourceOpen": 252
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 53,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ar": {
+      "code": "ar",
+      "english": "Arabic",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 3179,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 33,
+        "noSourceOpen": 43
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 6,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "hi": {
+      "code": "hi",
+      "english": "Hindi",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1032,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 50,
+        "noSourceOpen": 125
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ur": {
+      "code": "ur",
+      "english": "Urdu",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 36,
+        "noSourceOpen": 77
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 20,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "bn": {
+      "code": "bn",
+      "english": "Bengali",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 2094,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 26,
+        "noSourceOpen": 52
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ta": {
+      "code": "ta",
+      "english": "Tamil",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 68,
+        "noSourceOpen": 100
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 21,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "mr": {
+      "code": "mr",
+      "english": "Marathi",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 3863,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 63,
+        "noSourceOpen": 177
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "kn": {
+      "code": "kn",
+      "english": "Kannada",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 9205,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 62,
+        "noSourceOpen": 120
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "te": {
+      "code": "te",
+      "english": "Telugu",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 6109,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 71,
+        "noSourceOpen": 119
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "gu": {
+      "code": "gu",
+      "english": "Gujarati",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 3308,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 60,
+        "noSourceOpen": 126
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ml": {
+      "code": "ml",
+      "english": "Malayalam",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 71,
+        "noSourceOpen": 147
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 17,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "pa": {
+      "code": "pa",
+      "english": "Punjabi",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 83,
+        "noSourceOpen": 185
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 34,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "or": {
+      "code": "or",
+      "english": "Odia",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 61,
+        "noSourceOpen": 120
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 18,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ne": {
+      "code": "ne",
+      "english": "Nepali",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 2452,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 67,
+        "noSourceOpen": 170
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "si": {
+      "code": "si",
+      "english": "Sinhala",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 2058,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 53,
+        "noSourceOpen": 137
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "as": {
+      "code": "as",
+      "english": "Assamese",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 3,
+        "noSourceOpen": 17
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 146,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "pa-Arab": {
+      "code": "pa-Arab",
+      "english": "Punjabi (Shahmukhi)",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 224,
+        "noSourceOpen": 210
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 6,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "sd": {
+      "code": "sd",
+      "english": "Sindhi",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 296,
+        "noSourceOpen": 237
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 10,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ceb": {
+      "code": "ceb",
+      "english": "Cebuano",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 91,
+        "noSourceOpen": 217
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 129,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "rw": {
+      "code": "rw",
+      "english": "Kinyarwanda",
+      "plainNotice": true,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 7979,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 2,
+        "noSourceOpen": 275
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 107,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "sn": {
+      "code": "sn",
+      "english": "Shona",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 101,
+        "noSourceOpen": 211
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 114,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "pt-BR": {
+      "code": "pt-BR",
+      "english": "Portuguese (Brazil)",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 459,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 51,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "es-419": {
+      "code": "es-419",
+      "english": "Spanish (Latin America)",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 638,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 36,
+        "noSourceOpen": 0
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 4,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "sw": {
+      "code": "sw",
+      "english": "Swahili",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 43,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 70,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "am": {
+      "code": "am",
+      "english": "Amharic",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 10,
+        "noSourceOpen": 0
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 47,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "af": {
+      "code": "af",
+      "english": "Afrikaans",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 2121,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 33,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ha": {
+      "code": "ha",
+      "english": "Hausa",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 40,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 54,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "yo": {
+      "code": "yo",
+      "english": "Yoruba",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 35,
+        "noSourceOpen": 0
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 62,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "zu": {
+      "code": "zu",
+      "english": "Zulu",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 32,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 66,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ig": {
+      "code": "ig",
+      "english": "Igbo",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 41,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 63,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "so": {
+      "code": "so",
+      "english": "Somali",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 34,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 43,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "qu": {
+      "code": "qu",
+      "english": "Quechua",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 4,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 25,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 88,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "xh": {
+      "code": "xh",
+      "english": "Xhosa",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 20,
+        "noSourceOpen": 1
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 102,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "uk": {
+      "code": "uk",
+      "english": "Ukrainian",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 285,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 108,
+        "noSourceOpen": 98
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "he": {
+      "code": "he",
+      "english": "Hebrew",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 781,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 104,
+        "noSourceOpen": 92
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 27,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "hy": {
+      "code": "hy",
+      "english": "Armenian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1589,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 133,
+        "noSourceOpen": 113
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 6,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ku": {
+      "code": "ku",
+      "english": "Kurmanji Kurdish",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 209,
+        "noSourceOpen": 200
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 11,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ckb": {
+      "code": "ckb",
+      "english": "Sorani Kurdish",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 222,
+        "noSourceOpen": 195
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 9,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ca": {
+      "code": "ca",
+      "english": "Catalan",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 387,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 29,
+        "noSourceOpen": 23
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "ru": {
+      "code": "ru",
+      "english": "Russian",
+      "plainNotice": false,
+      "spellcheckTier": "1A",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 954,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 93,
+        "noSourceOpen": 91
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "fa": {
+      "code": "fa",
+      "english": "Persian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1094,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 13,
+        "noSourceOpen": 2
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 13,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "fa-AF": {
+      "code": "fa-AF",
+      "english": "Dari",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 21,
+        "noSourceOpen": 4
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ps": {
+      "code": "ps",
+      "english": "Pashto",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 41,
+        "noSourceOpen": 41
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "tg": {
+      "code": "tg",
+      "english": "Tajik",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 116,
+        "noSourceOpen": 119
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "uz": {
+      "code": "uz",
+      "english": "Uzbek",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 134,
+        "noSourceOpen": 119
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 22,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "kk": {
+      "code": "kk",
+      "english": "Kazakh",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 120,
+        "noSourceOpen": 109
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "az": {
+      "code": "az",
+      "english": "Azerbaijani",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 0
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 5,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "my": {
+      "code": "my",
+      "english": "Burmese",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 60,
+        "noSourceOpen": 52
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "km": {
+      "code": "km",
+      "english": "Khmer",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 63,
+        "noSourceOpen": 45
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "om": {
+      "code": "om",
+      "english": "Oromo",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 66,
+        "noSourceOpen": 66
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 7,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ln": {
+      "code": "ln",
+      "english": "Lingala",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 95,
+        "noSourceOpen": 3
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 14,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "mg": {
+      "code": "mg",
+      "english": "Malagasy",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 74,
+        "noSourceOpen": 27
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 12,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "sr": {
+      "code": "sr",
+      "english": "Serbian",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 1158,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 0,
+        "noSourceOpen": 0
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "sr-Latn": {
+      "code": "sr-Latn",
+      "english": "Serbian (Latin)",
+      "plainNotice": false,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 930,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 1,
+        "noSourceOpen": 2
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 8,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-04"
+      },
+      "maturity": "L3"
+    },
+    "sq": {
+      "code": "sq",
+      "english": "Albanian",
+      "plainNotice": true,
+      "spellcheckTier": "1B",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "clean",
+        "dictionaryCached": true,
+        "probableTypos": 0,
+        "unknownFrequent": 827,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 42,
+        "noSourceOpen": 51
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 9,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ht": {
+      "code": "ht",
+      "english": "Haitian Creole",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 91,
+        "noSourceOpen": 53
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 11,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ff": {
+      "code": "ff",
+      "english": "Fula",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 95,
+        "noSourceOpen": 3
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 15,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "wo": {
+      "code": "wo",
+      "english": "Wolof",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 91,
+        "noSourceOpen": 52
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 21,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "bm": {
+      "code": "bm",
+      "english": "Bambara",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 67,
+        "noSourceOpen": 68
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 16,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ak": {
+      "code": "ak",
+      "english": "Akan",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 93,
+        "noSourceOpen": 3
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 12,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ti": {
+      "code": "ti",
+      "english": "Tigrinya",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 64,
+        "noSourceOpen": 40
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 18,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "lg": {
+      "code": "lg",
+      "english": "Luganda",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 119,
+        "noSourceOpen": 59
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 20,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "st": {
+      "code": "st",
+      "english": "Southern Sotho",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 91,
+        "noSourceOpen": 57
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 10,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ki": {
+      "code": "ki",
+      "english": "Kikuyu",
+      "plainNotice": true,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:24:47.249Z"
+      },
+      "tier4": {
+        "nativeCheckOpen": 73,
+        "noSourceOpen": 60
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 17,
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "maturity": "L3"
+    },
+    "ms": {
+      "code": "ms",
+      "english": "Malay",
+      "plainNotice": false,
+      "spellcheckTier": "1C",
+      "tier0": {
+        "status": "pass",
+        "problems": 0,
+        "mailTranslated": 59,
+        "mailTotal": 59,
+        "lastCommit": "5478f0f7",
+        "lastRun": "2026-12-05T05:28:44.925Z"
+      },
+      "tier1": {
+        "status": "not-applicable",
+        "dictionaryCached": false,
+        "probableTypos": 0,
+        "unknownFrequent": 0,
+        "lastRun": "2026-12-05T05:28:44.925Z"
+      },
+      "tier2": {
+        "status": "clean",
+        "englishLeaks": 0,
+        "falseFriends": 0,
+        "negationWarnings": 0,
+        "contamination": 0,
+        "lengthWarnings": 0,
+        "famousFigureWarnings": 0,
+        "lastRun": "2026-12-05T05:28:44.925Z"
+      },
+      "tier3": {
+        "status": "audited",
+        "critical": 0,
+        "major": 0,
+        "minor": 43,
+        "model": "stage-a:gemini-flash / stage-b:gemini-pro",
+        "lastAuditedAt": "2026-12-03"
+      },
+      "tier4": {
+        "nativeCheckOpen": 84,
+        "noSourceOpen": 49
+      },
+      "maturity": "L3"
+    }
+  }
+}

@@ -41,7 +41,7 @@ Label: Zadržavanja i toplotni rad
 | Oko 2 sata    | Vršna temperatura toplija za {{54 °F; 30 °C}} |
 | 4–6 sati      | Dovoljno da savije kupu za dva broja topliju  |
 
-Orton dodaje da zadržavanje od 1–2 sata „može biti dovoljno da deformiše sledeći viši broj kupe“.
+Orton dodaje da zadržavanje od 1–2 sata „može biti dovoljno da deformiše sledeći, topliji broj kupe“.
 
 Zato zadržavanje nikada nije „besplatno“: ako ga dodate, očekujte da će se kupe više saviti, pa shodno tome spustite vršnu temperaturu.
 
@@ -115,7 +115,7 @@ Label: Ortonova tabela kupa
 
 Crta označava podatak koji Orton ne navodi: njegova tabela nema vrednost pri toj brzini za najhladnije kupe.
 
-Orton proizvodi kupe sve do 42 za visokotemperaturni rad, ali objavljuje temperature samo do kupe 14; za toplije kupe njegove su tabele „dostupne (na zahtev)“. Starija Ortonova tabela, kako je proizvođači peći preštampavaju, daje veliku kupu 15 kao {{2608 °F; 1431 °C}} pri {{270 °F/h; 150 °C/h}}, a nismo pronašli objavljenu vrednost za kupu 16 ili višu. Posle kupe 14 postavite kontrolne kupe i vodite se njima, i proverite da li je vaša peć predviđena za tu toplotu.
+Orton proizvodi kupe sve do 42 za visokotemperaturni rad, ali objavljuje temperature samo do kupe 14; za toplije kupe njegove su tabele „dostupne (na zahtev)“. Starija Ortonova tabela, kako je proizvođači peći preštampavaju, daje veliku kupu 15 kao {{2608 °F; 1431 °C}} pri {{270 °F/h; 150 °C/h}}, a nismo pronašli objavljenu vrednost za kupu 16 ili topliju. Posle kupe 14 postavite kontrolne kupe i vodite se njima, i proverite da li je vaša peć predviđena za tu toplotu.
 
 Velike kupe očitavaju se unutar nekoliko stepeni od ovih vrednosti: velika kupa 6 pri {{108 °F/h; 60 °C/h}} je {{2228 °F; 1220 °C}}. Male kupe, vrsta koja se koristi u isključivaču peći, navedene su samo pri {{540 °F/h; 300 °C/h}}, pa tabela daje malu kupu 6 kao {{2291 °F; 1255 °C}}. To nije temperatura na kojoj isključivač gasi peć. Zadatak kupe u isključivaču jeste da se uskladi sa kupom na polici, a kupa na polici ima poslednju reč.
 
@@ -465,7 +465,7 @@ Glazurno pečenje topi glazuru u staklo na biskvitu. Većina glazura za nisko pe
 ### Slaganje za glazurno pečenje
 
 - Glazirani komadi ne smeju dodirivati jedni druge ni zidove: ostavite oko ½ in (13 mm).
-- Držite glazuru dalje od dna/stope posude (**suva stopa**), ili postavite komade za nisko pečenje na **tronoge** (_stilts_), male nosače sa šiljcima. Kamenina i porcelan ne smeju stajati na tronogima, koji se na tim temperaturama utisnu u glinu; umesto toga koristite visokotemperaturni zaštitni premaz za police ili kvarcni pesak.
+- Držite glazuru dalje od dna/stope posude (**suva stopa**), ili postavite komade za nisko pečenje na **tronoge** (_stilts_), male nosače sa šiljcima. Kamenina i porcelan ne bi trebalo da stoje na tronogima, koji se na tim temperaturama utisnu u glinu; umesto toga koristite visokotemperaturni zaštitni premaz za police ili kvarcni pesak.
 - Ostavite najmanje 1 in (25 mm) između ivica polica i zida ili isključivača.
 
 ### Krive kontrolera

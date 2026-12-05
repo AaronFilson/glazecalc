@@ -67,7 +67,7 @@ Hakuna chombo rasmi kinachoweka sheria za kuhifadhi malighafi za glaze nyumbani,
 
 Hizi ni sheria za jumla za kuzuia sumu zilizotumika kwa glaze. Hakuna kiwango cha ufinyanzi kinachoziweka, lakini tunapendekeza zote:
 
-- Funga malighafi kavu mahali pa kufungwa: kabati, au chumba, gereji au banda linalofungwa. Rafu ya juu husaidia, lakini watoto hupanda. Ukiweza kufungia vitu vichache tu mwanzoni, anza na malighafi zinazoyeyuka majini na vitia rangi.
+- Hifadhi malighafi kavu zikiwa zimefungwa kwa kufuli: kabati, au chumba, gereji au banda linalofungwa kwa kufuli. Rafu ya juu husaidia, lakini watoto hupanda. Ukiweza kufungia kwa kufuli vitu vichache tu mwanzoni, anza na malighafi zinazoyeyuka na vitia rangi.
 - Weka malighafi katika mifuko au vyombo vyake vya asili. Ukihamisha moja kwenye chombo kingine, kiwekee lebo yenye jina kama lilivyoandikwa kwenye mfuko.
 - Usitumie kamwe vyombo vya chakula au vinywaji (vikombe vya mtindi, mitungi, chupa) kwa malighafi za glaze, hata vikiwa na lebo. Mtoto anajua kikombe cha mtindi huwa na nini.
 - Weka vifaa vya karakana (vijiko vya kuchotea, vijiko, vichanganyio, vichujio, mizani) ndani ya karakana. Usitumie kamwe vifaa vya jikoni kwa glaze, wala vifaa vya glaze kwa chakula.
@@ -118,7 +118,7 @@ Watoto huingiza vumbi la nyumbani zaidi kuliko watu wazima. Wanavuta hewa zaidi 
 
 ### Kipimo cha damu na namba 3.5
 
-Madini ya risasi katika damu hupimwa kwa **µg/dL** (mikrogramu za madini ya risasi kwa kila desilita, yaani sehemu ya kumi ya lita, ya damu). **Thamani ya marejeo ya madini ya risasi katika damu** ya CDC ni 3.5 µg/dL, iliyoshushwa kutoka 5 µg/dL mwaka 2021. Ni kiwango ambacho 97.5% ya watoto wa Marekani wenye umri wa miaka 1 hadi 5 wako chini yake, kwa hiyo mtoto aliye katika kiwango hicho au juu yake ana madini ya risasi zaidi katika damu kuliko karibu watoto wote wa umri wake. CDC inasema thamani hiyo “haitegemei afya na si kiwango cha kisheria”, na ilipoishusha ilisema “Kuathiriwa na madini ya risasi kwa kiwango chochote kunawadhuru watoto.”
+Madini ya risasi katika damu hupimwa kwa **µg/dL** (mikrogramu za madini ya risasi kwa kila desilita, yaani sehemu ya kumi ya lita, ya damu). **Thamani ya marejeo ya madini ya risasi katika damu** ya CDC ni 3.5 µg/dL, iliyoshushwa kutoka 5 µg/dL mwaka 2021. Ni kiwango ambacho 97.5% ya watoto wa Marekani wenye umri wa miaka 1 hadi 5 wako chini yake, kwa hiyo mtoto aliye katika kiwango hicho au juu yake ana madini ya risasi zaidi katika damu kuliko karibu watoto wote wa umri wake. CDC inasema thamani hiyo “haikujengwa juu ya vigezo vya kiafya na si kiwango cha kisheria”, na ilipoishusha ilisema “Kuathiriwa na madini ya risasi kwa kiwango chochote kunawadhuru watoto.”
 
 > [!NOTE]
 > Kwa hiyo 3.5 µg/dL ni ishara ya kufuatilia, si kikomo salama. Matokeo chini yake hayamaanishi kwamba madini ya risasi hayakuleta madhara. Matokeo katika kiwango hicho au juu yake yanamaanisha kutafuta madini ya risasi yanatoka wapi; mwongozo wa CDC ni kuthibitisha matokeo ya damu ya kidole kwa sampuli kutoka mshipa. Madaktari nje ya Marekani hutumia miongozo yao wenyewe, na daktari wako atakueleza maana ya matokeo.

@@ -461,12 +461,12 @@
     "lead": {
       "legend": "Lead (Pb)",
       "off": {
-        "label": "Cufaa: gonkumaa lead (Pb) qophiitti hin dabalin ykn hin yaadin",
-        "saved": "Olkaa’ameera: lead (Pb) gonkumaa qophiitti hin dabalamu ykn hin yaadamu."
+        "label": "Cufaa: gonkumaa lead (Pb) qophiitti hin dabalu ykn hin gorsu",
+        "saved": "Olkaa’ameera: lead (Pb) gonkumaa qophiitti hin dabalamu ykn hin gorfamu."
       },
       "on": {
-        "label": "Banaa: meeshaaleen lead (Pb) qaban dabalamuu fi yaadamuu danda’u",
-        "saved": "Olkaa’ameera: meeshaaleen lead (Pb) qaban dabalamuu fi yaadamuu danda’u."
+        "label": "Banaa: meeshaaleen lead (Pb) qaban dabalamuu fi gorfamuu danda’u",
+        "saved": "Olkaa’ameera: meeshaaleen lead (Pb) qaban dabalamuu fi gorfamuu danda’u."
       },
       "help": "Lead (Pb) hafuuraan fudhachuun ykn liqimsuun summaa’aadha qaama keessattis walitti kuufama, akkasumas glaze lead (Pb) qabu gara nyaataa fi dhugaatiitti isa gadi lakkisuu danda’a; herregni tokko illee mi’i gubame tokko kana gochuu fi dhiisuu isaa himuu hin danda’u. Yeroo cufamu, qophiiwwan duraanuu lead (Pb) qaban akkuma turanitti banamu.",
       "warning": "Lead (Pb) akka frit qofaatti fayyadamaa malee gonkumaa akka lead diimaa, adii ykn keelloo dheedhii ykn litharge tti miti. Jiidhaan makaa, gonkumaa hin biifinaa, haguuggii fuulaa hafuuraa (respirator) uffadhaatii jiidhaan qulqulleessaa. Mi’a glaze lead (Pb) qabu nyaataa fi dhugaatii irraa fageessaa yoo qorannoon ba’uu albuudotaa (leach test) laaboraatoorii kan mi’a gubame sanaa darbe malee.",

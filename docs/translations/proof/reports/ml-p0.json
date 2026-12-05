@@ -1,0 +1,194 @@
+{
+  "language": "ml",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-03",
+  "findings": [
+    {
+      "id": "i18n-json:records:danger-fluorsid-synthetic-cryolite-sds-h332-1ulx028#280",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Fluorsid synthetic cryolite SDS): H332 harmful if inhaled; H362 may harm breast-fed children; H372 damages lungs and bones (skeletal fluorosis) through repeated exposure; H411 toxic to aquatic life; releases fluorine in firing, so ventilate the kiln.",
+      "backTranslation": "Danger (Fluorsid synthetic cryolite SDS): H332 Harmful if inhaled; H362 May harm breast-fed babies; H372 Causes damage to lungs and bones through repeated exposure (skeletal fluorosis); H411 Toxic to aquatic life; releases fluorine on firing, so vent fumes from the kiln.",
+      "translated": "അപകടം (Fluorsid സിന്തറ്റിക് ക്രയോലൈറ്റ് SDS): H332 ശ്വസിച്ചാൽ ഹാനികരം; H362 മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം ചെയ്തേക്കാം; H372 ആവർത്തിച്ചുള്ള സമ്പർക്കത്തിലൂടെ ശ്വാസകോശങ്ങൾക്കും അസ്ഥികൾക്കും കേടുവരുത്തുന്നു (സ്കെലിറ്റൽ ഫ്ലൂറോസിസ്); H411 ജലജീവികൾക്ക് വിഷമുള്ളത്; ഫയറിങ്ങിൽ ഫ്ലൂറിൻ പുറത്തുവിടുന്നു, അതിനാൽ കിൽനിൽ നിന്നുള്ള പുക പുറത്തുകളയുക.",
+      "proposedFix": "അപകടം (Fluorsid സിന്തറ്റിക് ക്രയോലൈറ്റ് SDS): H332 ശ്വസിച്ചാൽ ഹാനികരം; H362 മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം ചെയ്തേക്കാം; H372 ആവർത്തിച്ചുള്ള സമ്പർക്കത്തിലൂടെ ശ്വാസകോശങ്ങൾക്കും അസ്ഥികൾക്കും കേടുവരുത്തുന്നു (സ്കെലിറ്റൽ ഫ്ലൂറോസിസ്); H411 ജലജീവികൾക്ക് വിഷമുള്ളത്; ഫയറിങ്ങിൽ ഫ്ലൂറിൻ പുറത്തുവിടുന്നു, അതിനാൽ കിൽനിൽ നിന്നുള്ള പുക പുറത്തുകളയുക.",
+      "rationale": "മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് uses the active causative participle മുലയൂട്ടുന്ന ('breastfeeding [someone]', normally modifying mothers) on കുഞ്ഞുങ്ങൾ ('babies'); natural, grammatical Malayalam for H362 'breast-fed children' is മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക്."
+    },
+    {
+      "id": "i18n-json:records:danger-fisher-uk-sds-pb3o4-h302-2544rq#311",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Fisher UK SDS, Pb3O4): H302+H332 harmful if swallowed or inhaled; H351 suspected of causing cancer; H360Df may damage the unborn child; H362 may harm breast-fed children; H372 causes organ damage through repeated exposure; H410 very toxic to aquatic life.",
+      "backTranslation": "Danger (Fisher UK SDS, Pb3O4): H302+H332 Harmful if swallowed or inhaled; H351 Suspected of causing cancer; H360Df May harm the unborn child; H362 May harm breast-fed babies; H372 Causes damage to organs through repeated exposure; H410 Very toxic to aquatic life.",
+      "translated": "അപകടം (Fisher UK SDS, Pb3O4): H302+H332 വിഴുങ്ങുകയോ ശ്വസിക്കുകയോ ചെയ്താൽ ഹാനികരം; H351 കാൻസറിന് കാരണമാകുന്നതായി സംശയിക്കുന്നു; H360Df ഗർഭസ്ഥ ശിശുവിന് ദോഷം ചെയ്തേക്കാം; H362 മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം ചെയ്തേക്കാം; H372 ആവർത്തിച്ചുള്ള സമ്പർക്കത്തിലൂടെ അവയവങ്ങൾക്ക് കേടുവരുത്തുന്നു; H410 ജലജീവികൾക്ക് വളരെ വിഷമുള്ളത്.",
+      "proposedFix": "അപകടം (Fisher UK SDS, Pb3O4): H302+H332 വിഴുങ്ങുകയോ ശ്വസിക്കുകയോ ചെയ്താൽ ഹാനികരം; H351 കാൻസറിന് കാരണമാകുന്നതായി സംശയിക്കുന്നു; H360Df ഗർഭസ്ഥ ശിശുവിന് ദോഷം ചെയ്തേക്കാം; H362 മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം ചെയ്തേക്കാം; H372 ആവർത്തിച്ചുള്ള സമ്പർക്കത്തിലൂടെ അവയവങ്ങൾക്ക് കേടുവരുത്തുന്നു; H410 ജലജീവികൾക്ക് വളരെ വിഷമുള്ളത്.",
+      "rationale": "മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് uses the active causative participle ('breastfeeding') on babies; idiomatic, grammatical Malayalam for H362 'breast-fed children' is മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക്."
+    },
+    {
+      "id": "i18n-json:records:danger-carl-roth-sds-lead-ii-gu86j#313",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Carl Roth SDS, lead(II) oxide): H302+H332 harmful if swallowed or inhaled; H351 suspected of causing cancer; H360Df may damage the unborn child; H362 may harm breast-fed children; H372 damages kidneys, nervous system and blood-forming system; H410 very toxic to aquatic life.",
+      "backTranslation": "Danger (Carl Roth SDS, lead(II) oxide): H302+H332 Harmful if swallowed or inhaled; H351 Suspected of causing cancer; H360Df May harm the unborn child; H362 May harm breast-fed babies; H372 Causes damage to kidneys, nervous system, and blood-forming system; H410 Very toxic to aquatic life.",
+      "translated": "അപകടം (Carl Roth SDS, ലെഡ്(II) ഓക്സൈഡ്): H302+H332 വിഴുങ്ങുകയോ ശ്വസിക്കുകയോ ചെയ്താൽ ഹാനികരം; H351 കാൻസറിന് കാരണമാകുന്നതായി സംശയിക്കുന്നു; H360Df ഗർഭസ്ഥ ശിശുവിന് ദോഷം ചെയ്തേക്കാം; H362 മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം ചെയ്തേക്കാം; H372 വൃക്കകൾക്കും നാഡീവ്യവസ്ഥയ്ക്കും രക്തം ഉൽപ്പാദിപ്പിക്കുന്ന വ്യവസ്ഥയ്ക്കും കേടുവരുത്തുന്നു; H410 ജലജീവികൾക്ക് വളരെ വിഷമുള്ളത്.",
+      "proposedFix": "അപകടം (Carl Roth SDS, ലെഡ്(II) ഓക്സൈഡ്): H302+H332 വിഴുങ്ങുകയോ ശ്വസിക്കുകയോ ചെയ്താൽ ഹാനികരം; H351 കാൻസറിന് കാരണമാകുന്നതായി സംശയിക്കുന്നു; H360Df ഗർഭസ്ഥ ശിശുവിന് ദോഷം ചെയ്തേക്കാം; H362 മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം ചെയ്തേക്കാം; H372 വൃക്കകൾക്കും നാഡീവ്യവസ്ഥയ്ക്കും രക്തം ഉൽപ്പാദിപ്പിക്കുന്ന വ്യവസ്ഥയ്ക്കും കേടുവരുത്തുന്നു; H410 ജലജീവികൾക്ക് വളരെ വിഷമുള്ളത്.",
+      "rationale": "മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് uses the active causative participle ('breastfeeding') on babies; idiomatic Malayalam for H362 'breast-fed children' is മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക്."
+    },
+    {
+      "id": "i18n-json:records:contains-lead-pbo-about-11-and-1wywyyz#395",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "CONTAINS LEAD (PbO about 11%) and barium (BaO about 38%). Keramik-Kraft lists H351 (suspected of causing cancer), H360FD (may damage fertility or the unborn child), H362 (may harm breast-fed children), H372 (damages organs through prolonged exposure) and H410 (very toxic to aquatic life). It is not suitable for schools or hobby use without proper controls. Lab-test any glaze made with it for lead and barium release before it is used on food or drink surfaces.",
+      "backTranslation": "Note: contains lead (PbO about 11%) and barium (BaO about 38%). Keramik-Kraft notes: H351 (suspected of causing cancer), H360FD (may harm fertility or the unborn child), H362 (may harm breast-fed babies), H372 (causes damage to organs through prolonged exposure), H410 (very toxic to aquatic life). It is not suitable for schools or hobby use without proper controls. Have any glaze made with it lab-tested for release of lead and barium before using on surfaces that touch food or drink.",
+      "translated": "ശ്രദ്ധിക്കുക: ലെഡ് (PbO ഏകദേശം 11%), ബേരിയം (BaO ഏകദേശം 38%) എന്നിവ അടങ്ങിയിരിക്കുന്നു. Keramik-Kraft രേഖപ്പെടുത്തുന്നത്: H351 (കാൻസറിന് കാരണമാകുന്നതായി സംശയിക്കുന്നു), H360FD (പ്രത്യുൽപ്പാദനശേഷിക്കോ ഗർഭസ്ഥ ശിശുവിനോ ദോഷം ചെയ്തേക്കാം), H362 (മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം ചെയ്തേക്കാം), H372 (ദീർഘകാല സമ്പർക്കത്തിലൂടെ അവയവങ്ങൾക്ക് കേടുവരുത്തുന്നു), H410 (ജലജീവികൾക്ക് വളരെ വിഷമുള്ളത്). ശരിയായ നിയന്ത്രണങ്ങളില്ലാതെ സ്കൂളുകൾക്കോ ഹോബി ഉപയോഗത്തിനോ ഇത് യോജിച്ചതല്ല. ഇത് ചേർത്ത് ഉണ്ടാക്കുന്ന ഏതൊരു ഗ്ലേസും ഭക്ഷണമോ പാനീയമോ തൊടുന്ന പ്രതലങ്ങളിൽ ഉപയോഗിക്കുന്നതിന് മുമ്പ്, ലെഡും ബേരിയവും പുറത്തുവിടുന്നുണ്ടോ എന്ന് ലാബിൽ പരിശോധിപ്പിക്കുക.",
+      "proposedFix": "ശ്രദ്ധിക്കുക: ലെഡ് (PbO ഏകദേശം 11%), ബേരിയം (BaO ഏകദേശം 38%) എന്നിവ അടങ്ങിയിരിക്കുന്നു. Keramik-Kraft രേഖപ്പെടുത്തുന്നത്: H351 (കാൻസറിന് കാരണമാകുന്നതായി സംശയിക്കുന്നു), H360FD (പ്രത്യുൽപ്പാദനശേഷിക്കോ ഗർഭസ്ഥ ശിശുവിനോ ദോഷം ചെയ്തേക്കാം), H362 (മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം ചെയ്തേക്കാം), H372 (ദീർഘകാല സമ്പർക്കത്തിലൂടെ അവയവങ്ങൾക്ക് കേടുവരുത്തുന്നു), H410 (ജലജീവികൾക്ക് വളരെ വിഷമുള്ളത്). ശരിയായ നിയന്ത്രണങ്ങളില്ലാതെ സ്കൂളുകൾക്കോ ഹോബി ഉപയോഗത്തിനോ ഇത് യോജിച്ചതല്ല. ഇത് ചേർത്ത് ഉണ്ടാക്കുന്ന ഏതൊരു ഗ്ലേസും ഭക്ഷണമോ പാനീയമോ തൊടുന്ന പ്രതലങ്ങളിൽ ഉപയോഗിക്കുന്നതിന് മുമ്പ്, ലെഡും ബേരിയവും പുറത്തുവിടുന്നുണ്ടോ എന്ന് ലാബിൽ പരിശോധിപ്പിക്കുക.",
+      "rationale": "മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് uses the active causative participle ('breastfeeding') on babies; idiomatic Malayalam for H362 'breast-fed children' is മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക്."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1nqm0fu#440",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "register",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. A soda feldspar with much free quartz, about 79% SiO₂ and almost no potash, not a pure feldspar. Do not swap it for a soda or potash feldspar weight for weight.",
+      "backTranslation": "Typical analysis from an Arita supplier: check against your own supplier's. A soda feldspar with a lot of free quartz, about 79% SiO₂, almost no potash, not a pure feldspar. Do not substitute it weight for weight for a soda or potash feldspar.",
+      "translated": "Arita-യിലെ ഒരു വിതരണക്കാരന്റെ സാധാരണ വിശകലനം: നിങ്ങളുടെ സ്വന്തം വിതരണക്കാരന്റേതുമായി ഒത്തുനോക്കുക. ധാരാളം ഫ്രീ ക്വാർട്ട്സ് ഉള്ള ഒരു സോഡാ ഫെൽസ്പാർ, ഏകദേശം 79% SiO₂, ഏതാണ്ട് പൊട്ടാഷ് ഇല്ല, ശുദ്ധമായ ഫെൽസ്പാർ അല്ല. ഭാരത്തിന് ഭാരം ഇതിനെ ഒരു സോഡാ അല്ലെങ്കിൽ പൊട്ടാഷ് ഫെൽസ്പാറിന് പകരം വയ്ക്കരുത്.",
+      "proposedFix": "Arita-യിലെ ഒരു വിതരണക്കാരുടെ സാധാരണ വിശകലനം: നിങ്ങളുടെ സ്വന്തം വിതരണക്കാരുടേതുമായി ഒത്തുനോക്കുക. ധാരാളം ഫ്രീ ക്വാർട്ട്സ് ഉള്ള ഒരു സോഡാ ഫെൽസ്പാർ, ഏകദേശം 79% SiO₂, ഏതാണ്ട് പൊട്ടാഷ് ഇല്ല, ശുദ്ധമായ ഫെൽസ്പാർ അല്ല. ഒരു സോഡാ അല്ലെങ്കിൽ പൊട്ടാഷ് ഫെൽസ്പാറിന് പകരം അതേ ഭാരത്തിൽ ഇത് ഉപയോഗിക്കരുത്.",
+      "rationale": "Uses gendered masculine singular വിതരണക്കാരന്റെ/വിതരണക്കാരന്റേതുമായി instead of gender-neutral വിതരണക്കാരുടെ/വിതരണക്കാരുടേതുമായി (per ml.md Gender-neutral wording & 2.11, and sibling Arita entries); also replaces literal calque ഭാരത്തിന് ഭാരം with natural അതേ ഭാരത്തിൽ."
+    },
+    {
+      "id": "i18n-json:records:historical-biogenic-amorphous-silica-ash-produced-1nm3qs6#446",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying the high-silica backbone of traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are from XRF analysis of one sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "backTranslation": "Historical: biogenic amorphous silica ash made by burning Vietnamese rice husks; provides a high-silica base for traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are from XRF analysis of one sample of Vietnamese rice-husk ash (Pham et al., 2017).",
+      "translated": "ചരിത്രപരം: വിയറ്റ്നാമീസ് നെല്ലിന്റെ ഉമി കത്തിച്ച് ഉണ്ടാക്കുന്ന ജൈവജന്യ അമോർഫസ് സിലിക്ക ചാരം; പരമ്പരാഗത Bát Tràng men tro, men rạn ചാര-ഗ്ലേസുകൾക്ക് ഉയർന്ന സിലിക്ക അടങ്ങിയ അടിത്തറ ഇത് നൽകുന്നു. സ്വാഭാവിക ചാരം ഓരോ ബാച്ചിനും വ്യത്യസ്തമായിരിക്കും; ഓക്സൈഡ് മൂല്യങ്ങൾ വിയറ്റ്നാമീസ് ഉമിച്ചാരത്തിന്റെ ഒരു സാമ്പിളിന്റെ XRF വിശകലനത്തിൽ നിന്നുള്ളതാണ് (Pham et al., 2017).",
+      "proposedFix": "ചരിത്രപരം: വിയറ്റ്നാമീസ് നെല്ലിന്റെ ഉമി കത്തിച്ച് ഉണ്ടാക്കുന്ന ജൈവജന്യ അമോർഫസ് സിലിക്ക ചാരം; പരമ്പരാഗത Bát Tràng men tro, men rạn ചാര ഗ്ലേസുകൾക്ക് ഉയർന്ന സിലിക്ക അടങ്ങിയ അടിത്തറ ഇത് നൽകുന്നു. സ്വാഭാവിക ചാരം ഓരോ ബാച്ചിനും വ്യത്യസ്തമായിരിക്കും; ഓക്സൈഡ് മൂല്യങ്ങൾ വിയറ്റ്നാമീസ് ഉമിച്ചാരത്തിന്റെ ഒരു സാമ്പിളിന്റെ XRF വിശകലനത്തിൽ നിന്നുള്ളതാണ് (Pham et al., 2017).",
+      "rationale": "Uses a hyphen in ചാര-ഗ്ലേസുകൾക്ക്, violating ml.md Script and spelling ('Never a hyphen inside a Malayalam compound'; cf. മരച്ചാര ഗ്ലേസുകൾ in 2.2)."
+    },
+    {
+      "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona District, Bangladesh. XRF oxide values are reported on an LOI-free calcined basis (Mousharraf et al., 2011).",
+      "backTranslation": "Quartz-rich sedimentary kaolinitic white clay from Bijoypur in Netrokona district, Bangladesh. XRF oxide values are reported on a calcined basis without LOI (Mousharraf et al., 2011).",
+      "translated": "ബംഗ്ലാദേശിലെ നെട്രോകോണ ജില്ലയിലെ ബിജോയ്പൂരിൽ നിന്നുള്ള ക്വാർട്ട്സ് സമ്പുഷ്ടമായ അവസാദ കയോലിനിറ്റിക് വെളുത്ത കളിമണ്ണ്. XRF ഓക്സൈഡ് മൂല്യങ്ങൾ LOI ഇല്ലാത്ത കാൽസിൻഡ് അടിസ്ഥാനത്തിൽ റിപ്പോർട്ട് ചെയ്തിരിക്കുന്നു (Mousharraf et al., 2011).",
+      "proposedFix": "ബംഗ്ലാദേശിലെ നെട്രോകോണ ജില്ലയിലെ ബിജോയ്പൂരിൽ നിന്നുള്ള ക്വാർട്ട്സ് സമ്പുഷ്ടമായ അവസാദ കയോലിനിറ്റിക് വെളുത്ത കളിമണ്ണ്. XRF ഓക്സൈഡ് മൂല്യങ്ങൾ LOI ഇല്ലാത്ത കാൽസിൻ ചെയ്ത അടിസ്ഥാനത്തിൽ റിപ്പോർട്ട് ചെയ്തിരിക്കുന്നു (Mousharraf et al., 2011).",
+      "rationale": "Uses കാൽസിൻഡ് instead of ml.md 2.2's standardized term കാൽസിൻ ചെയ്ത for 'calcined'."
+    },
+    {
+      "id": "i18n-json:records:historical-an-iron-bearing-nigerian-stoneware-vhvdhl#448",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew''s Abuja Pottery Training Centre. Adds alumina, suspension, and natural iron color to high-fire reduction glazes.",
+      "backTranslation": "Historical: iron-bearing Nigerian stoneware clay associated with Michael Cardew's Abuja Pottery Training Centre. Provides alumina, suspension, and natural iron color to high-temperature reduction glazes.",
+      "translated": "ചരിത്രപരം: മൈക്കൽ കാർഡ്യൂവിന്റെ അബുജ പോട്ടറി പരിശീലന കേന്ദ്രവുമായി (Abuja Pottery Training Centre) ബന്ധപ്പെട്ട അയൺ അടങ്ങിയ നൈജീരിയൻ സ്റ്റോൺവെയർ കളിമണ്ണ്. ഉയർന്ന താപനിലയിലുള്ള റിഡക്ഷൻ ഗ്ലേസുകൾക്ക് അലുമിനയും സസ്പെൻഷനും സ്വാഭാവിക അയൺ നിറവും നൽകുന്നു.",
+      "proposedFix": "ചരിത്രപരം: Michael Cardew-ന്റെ അബുജ പോട്ടറി പരിശീലന കേന്ദ്രവുമായി (Abuja Pottery Training Centre) ബന്ധപ്പെട്ട അയൺ അടങ്ങിയ നൈജീരിയൻ സ്റ്റോൺവെയർ കളിമണ്ണ്. ഹൈ ഫയർ റിഡക്ഷൻ ഗ്ലേസുകൾക്ക് അലുമിനയും സസ്പെൻഷനും സ്വാഭാവിക അയൺ നിറവും നൽകുന്നു.",
+      "rationale": "Translates 'high-fire' as ഉയർന്ന താപനിലയിലുള്ള instead of ml.md 2.3's ഹൈ ഫയർ, and transliterates person name Michael Cardew instead of keeping Latin script with hyphenated ending (Michael Cardew-ന്റെ) as in ml.md."
+    },
+    {
+      "id": "i18n-json:records:magnetite-fe3o4-also-sold-as-magnetic-1jab0ef#457",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Magnetite, Fe₃O₄, also sold as magnetic iron oxide; some grades are ground natural ore containing quartz. Older potters’ books list black iron as FeO, but ferrous oxide is not sold as a potter’s material. Gram for gram it gives about as much iron as red iron oxide. A strong flux in reduction. Often coarser than red iron oxide; sieve or ball-mill it to avoid specks.",
+      "backTranslation": "Magnetite, Fe₃O₄, also sold as magnetic iron oxide; some grades are ground natural ore containing quartz. Older pottery books record black iron as FeO, but ferrous oxide is not sold as a pottery material. Gram for gram it gives just as much iron as red iron oxide. Strong flux in reduction. Often coarser than red iron oxide; sieve or ball-mill it to avoid speckles.",
+      "translated": "മാഗ്നറ്റൈറ്റ്, Fe₃O₄, മാഗ്നറ്റിക് അയൺ ഓക്സൈഡ് എന്ന പേരിലും വിൽക്കുന്നു; ചില ഗ്രേഡുകൾ ക്വാർട്ട്സ് അടങ്ങിയ, പൊടിച്ച സ്വാഭാവിക അയിരാണ്. പഴയ പോട്ടറി പുസ്തകങ്ങൾ ബ്ലാക്ക് അയണിനെ FeO ആയി രേഖപ്പെടുത്തുന്നു, പക്ഷേ ഫെറസ് ഓക്സൈഡ് പോട്ടറി മെറ്റീരിയലായി വിൽക്കുന്നില്ല. ഗ്രാമിന് ഗ്രാം നോക്കിയാൽ റെഡ് അയൺ ഓക്സൈഡിനോളം തന്നെ അയൺ ഇത് നൽകുന്നു. റിഡക്ഷനിൽ ശക്തമായ ഫ്ലക്സ്. പലപ്പോഴും റെഡ് അയൺ ഓക്സൈഡിനെക്കാൾ തരിയുള്ളതാണ്; പുള്ളികൾ ഒഴിവാക്കാൻ ഇത് അരിക്കുകയോ ബോൾ മില്ലിൽ പൊടിക്കുകയോ ചെയ്യുക.",
+      "proposedFix": "മാഗ്നറ്റൈറ്റ്, Fe₃O₄, മാഗ്നറ്റിക് അയൺ ഓക്സൈഡ് എന്ന പേരിലും വിൽക്കുന്നു; ചില ഗ്രേഡുകൾ ക്വാർട്ട്സ് അടങ്ങിയ, പൊടിച്ച സ്വാഭാവിക അയിരാണ്. പഴയ പോട്ടറി പുസ്തകങ്ങൾ ബ്ലാക്ക് അയണിനെ FeO ആയി രേഖപ്പെടുത്തുന്നു, പക്ഷേ ഫെറസ് ഓക്സൈഡ് പോട്ടറി മെറ്റീരിയലായി വിൽക്കുന്നില്ല. ഗ്രാമിന് ഗ്രാം നോക്കിയാൽ ഏകദേശം റെഡ് അയൺ ഓക്സൈഡിനോളം അയൺ ഇത് നൽകുന്നു. റിഡക്ഷനിൽ ശക്തമായ ഫ്ലക്സ്. പലപ്പോഴും റെഡ് അയൺ ഓക്സൈഡിനെക്കാൾ തരിയുള്ളതാണ്; പുള്ളികൾ ഒഴിവാക്കാൻ ഇത് അരിക്കുകയോ ബോൾ മില്ലിൽ പൊടിക്കുകയോ ചെയ്യുക.",
+      "rationale": "Drops the hedge 'about' in 'gives about as much iron as red iron oxide' and adds emphatic തന്നെ ('just as much'); ml.md Register requires '\"about\" → ഏകദേശം, never dropped'."
+    },
+    {
+      "id": "i18n-json:records:danger-eu-gb-harmonised-classification-h301-mlzfem#469",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger. EU/GB harmonised classification: H301 toxic if swallowed, H330 fatal if inhaled, H335 respiratory irritation, H341 suspected of causing genetic defects, H350 may cause cancer, H361fd suspected of damaging fertility or the unborn child, H362 harm to breast-fed children, H372 lung damage from repeated exposure, H411 toxic to aquatic life. US SDSs give a slightly milder but still serious set (H302+H332, H319, H335, H341, H351, H361, H372, H411).",
+      "backTranslation": "Danger. EU/GB harmonized classification: H301 Toxic if swallowed, H330 Fatal if inhaled, H335 Respiratory irritation, H341 Suspected of causing genetic defects, H350 May cause cancer, H361fd Suspected of harming fertility or the unborn child, H362 Harm to breast-fed babies, H372 Lung damage through repeated exposure, H411 Toxic to aquatic life. American SDSs give a slightly lower but still serious set (H302+H332, H319, H335, H341, H351, H361, H372, H411).",
+      "translated": "അപകടം. EU/GB ഏകീകൃത തരംതിരിവ്: H301 വിഴുങ്ങിയാൽ വിഷമുള്ളത്, H330 ശ്വസിച്ചാൽ മാരകം, H335 ശ്വാസനാളത്തിൽ അസ്വസ്ഥത, H341 ജനിതക വൈകല്യങ്ങൾക്ക് കാരണമാകുന്നതായി സംശയിക്കുന്നു, H350 കാൻസറിന് കാരണമായേക്കാം, H361fd പ്രത്യുൽപ്പാദനശേഷിക്കോ ഗർഭസ്ഥ ശിശുവിനോ ദോഷം ചെയ്യുന്നതായി സംശയിക്കുന്നു, H362 മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം, H372 ആവർത്തിച്ചുള്ള സമ്പർക്കത്തിലൂടെ ശ്വാസകോശത്തിന് കേടുപാട്, H411 ജലജീവികൾക്ക് വിഷമുള്ളത്. അമേരിക്കൻ SDS-കൾ അല്പം കുറഞ്ഞതെങ്കിലും ഇപ്പോഴും ഗുരുതരമായ ഒരു കൂട്ടം നൽകുന്നു (H302+H332, H319, H335, H341, H351, H361, H372, H411).",
+      "proposedFix": "അപകടം. EU/GB ഏകീകൃത തരംതിരിവ്: H301 വിഴുങ്ങിയാൽ വിഷമുള്ളത്, H330 ശ്വസിച്ചാൽ മാരകം, H335 ശ്വാസനാളത്തിൽ അസ്വസ്ഥത, H341 ജനിതക വൈകല്യങ്ങൾക്ക് കാരണമാകുന്നതായി സംശയിക്കുന്നു, H350 കാൻസറിന് കാരണമായേക്കാം, H361fd പ്രത്യുൽപ്പാദനശേഷിക്കോ ഗർഭസ്ഥ ശിശുവിനോ ദോഷം ചെയ്യുന്നതായി സംശയിക്കുന്നു, H362 മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക് ദോഷം, H372 ആവർത്തിച്ചുള്ള സമ്പർക്കത്തിലൂടെ ശ്വാസകോശത്തിന് കേടുപാട്, H411 ജലജീവികൾക്ക് വിഷമുള്ളത്. അമേരിക്കൻ SDS-കൾ അല്പം കുറഞ്ഞതെങ്കിലും ഇപ്പോഴും ഗുരുതരമായ ഒരു കൂട്ടം നൽകുന്നു (H302+H332, H319, H335, H341, H351, H361, H372, H411).",
+      "rationale": "മുലയൂട്ടുന്ന കുഞ്ഞുങ്ങൾക്ക് uses the active causative participle ('breastfeeding') on babies; idiomatic Malayalam for H362 'breast-fed children' is മുലപ്പാൽ കുടിക്കുന്ന കുഞ്ഞുങ്ങൾക്ക്."
+    },
+    {
+      "id": "i18n-json:safety:ambulance-number-listed-on-the-government-1m4vfmb#741",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Ambulance number listed on the Government of Rwanda portal and by the Ministry of Health.",
+      "backTranslation": "Ambulance number listed on the Rwanda government portal and by the Ministry of Health.",
+      "translated": "റുവാണ്ട സർക്കാർ പോർട്ടലിലും ആരോഗ്യ മന്ത്രാലയവും പട്ടികപ്പെടുത്തിയ ആംബുലൻസ് നമ്പർ.",
+      "proposedFix": "റുവാണ്ട സർക്കാർ പോർട്ടലിൽ പട്ടികപ്പെടുത്തിയതും ആരോഗ്യ മന്ത്രാലയം നൽകിയതുമായ ആംബുലൻസ് നമ്പർ.",
+      "rationale": "Ungrammatical mixed-case coordination combining locative പോർട്ടലിലും ('on the portal') with nominative agent ആരോഗ്യ മന്ത്രാലയവും ('Ministry of Health') before a single participle പട്ടികപ്പെടുത്തിയ."
+    },
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#817",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "We suggest saving your region's numbers in your phone today, and on a card inside the studio door.",
+      "backTranslation": "We suggest saving the numbers for your area in your phone today, and writing them on a card inside the studio door.",
+      "translated": "നിങ്ങളുടെ പ്രദേശത്തെ നമ്പറുകൾ ഇന്നുതന്നെ നിങ്ങളുടെ ഫോണിൽ സേവ് ചെയ്യാനും, സ്റ്റുഡിയോ വാതിലിന്റെ ഉള്ളിൽ ഒരു കാർഡിൽ എഴുതി വയ്ക്കാനും ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു.",
+      "proposedFix": "നിങ്ങളുടെ പ്രദേശത്തെ നമ്പറുകൾ ഇന്നുതന്നെ നിങ്ങളുടെ ഫോണിൽ സംരക്ഷിക്കാനും, സ്റ്റുഡിയോ വാതിലിന്റെ ഉള്ളിൽ ഒരു കാർഡിൽ എഴുതി വയ്ക്കാനും ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു.",
+      "rationale": "Uses loanword സേവ് ചെയ്യാനും instead of ml.md 2.11's settled verb സംരക്ഷിക്കുക ('Save (the button and verb) | സംരക്ഷിക്കുക')."
+    },
+    {
+      "id": "famous-glaze:abuja-stoneware-celadon:safety#839",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Lead-free glaze. Feldspar, silica, and raw clay contain respirable crystalline silica; mix wet and wear a fitted particulate respirator when weighing dry powders.",
+      "backTranslation": "Lead-free glaze. Feldspar, silica, and raw clay contain respirable crystalline silica; mix wet and wear a properly fitting particulate respirator when weighing dry powders.",
+      "translated": "ലെഡ്-രഹിത ഗ്ലേസ്. ഫെൽഡ്സ്പാർ, സിലിക്ക, അസംസ്കൃത കളിമണ്ണ് എന്നിവയിൽ ശ്വസിക്കാൻ കഴിയുന്ന ക്രിസ്റ്റലിൻ സിലിക്ക അടങ്ങിയിരിക്കുന്നു; നനച്ച് കലർത്തുകയും ഉണങ്ങിയ പൊടികൾ തൂക്കുമ്പോൾ കൃത്യമായി ഘടിപ്പിക്കുന്ന പാർട്ടിക്കുലേറ്റ് റെസ്പിറേറ്റർ ധരിക്കുകയും ചെയ്യുക.",
+      "proposedFix": "ലെഡ് രഹിത ഗ്ലേസ്. ഫെൽസ്പാർ, സിലിക്ക, അസംസ്കൃത കളിമണ്ണ് എന്നിവയിൽ ശ്വസിക്കാവുന്ന ക്രിസ്റ്റലിൻ സിലിക്ക അടങ്ങിയിരിക്കുന്നു; നനച്ച് കലർത്തുകയും ഉണങ്ങിയ പൊടികൾ തൂക്കുമ്പോൾ മുഖത്ത് നന്നായി ഫിറ്റ് ചെയ്യുന്ന കണികാ റെസ്പിറേറ്റർ ധരിക്കുകയും ചെയ്യുക.",
+      "rationale": "'കൃത്യമായി ഘടിപ്പിക്കുന്ന' ('accurately mounted/attached') is awkward for a face-fitted respirator ('മുഖത്ത് നന്നായി ഫിറ്റ് ചെയ്യുന്ന'). Also aligns ലെഡ് രഹിത, ഫെൽസ്പാർ, ശ്വസിക്കാവുന്ന, കണികാ റെസ്പിറേറ്റർ per ml.md."
+    },
+    {
+      "id": "famous-glaze:albany-slip:safety#840",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Raw Albany Slip contains free crystalline silica (quartz). Avoid breathing dry dust: mix wet or wear a fitted particulate respirator when weighing dry clay. The fired glaze is lead-free and barium-free.",
+      "backTranslation": "Raw Albany Slip contains free crystalline silica (quartz). Avoid breathing dry dust: mix wet or wear a properly fitting particulate respirator when weighing dry clay. The fired glaze is lead-free and barium-free.",
+      "translated": "അസംസ്കൃത Albany Slip-ൽ സ്വതന്ത്ര ക്രിസ്റ്റലിൻ സിലിക്ക (ക്വാർട്സ്) അടങ്ങിയിരിക്കുന്നു. ഉണങ്ങിയ പൊടി ശ്വസിക്കുന്നത് ഒഴിവാക്കുക: നനച്ച് കലർത്തുക അല്ലെങ്കിൽ ഉണങ്ങിയ കളിമണ്ണ് തൂക്കുമ്പോൾ കൃത്യമായി ഘടിപ്പിക്കുന്ന പാർട്ടിക്കുലേറ്റ് റെസ്പിറേറ്റർ ധരിക്കുക. ചുട്ടെടുത്ത ഗ്ലേസ് ലെഡ്-രഹിതവും ബേരിയം-രഹിതവുമാണ്.",
+      "proposedFix": "അസംസ്കൃത Albany Slip-ൽ ഫ്രീ ക്രിസ്റ്റലിൻ സിലിക്ക (ക്വാർട്ട്സ്) അടങ്ങിയിരിക്കുന്നു. ഉണങ്ങിയ പൊടി ശ്വസിക്കുന്നത് ഒഴിവാക്കുക: നനച്ച് കലർത്തുക അല്ലെങ്കിൽ ഉണങ്ങിയ കളിമണ്ണ് തൂക്കുമ്പോൾ മുഖത്ത് നന്നായി ഫിറ്റ് ചെയ്യുന്ന കണികാ റെസ്പിറേറ്റർ ധരിക്കുക. ചുട്ടെടുത്ത ഗ്ലേസ് ലെഡ് രഹിതവും ബേരിയം രഹിതവുമാണ്.",
+      "rationale": "'കൃത്യമായി ഘടിപ്പിക്കുന്ന' ('accurately mounted/attached') is awkward for a fitted respirator ('മുഖത്ത് നന്നായി ഫിറ്റ് ചെയ്യുന്ന'). Also removes hyphens in 'ലെഡ് രഹിതവും ബേരിയം രഹിതവുമാണ്' and aligns ക്വാർട്ട്സ്."
+    },
+    {
+      "id": "famous-glaze:kashan-turquoise:safety#848",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Iranian lead-alkali turquoise stonepaste glazes contain around 32 wt% PbO alongside copper and tin oxides and are documented strictly as history with no lead recipe to mix. Raw lead compounds are highly toxic and leach into acidic food or drink. Use only verified lead-free formulations and leach-test copper-bearing glazes on tableware.",
+      "backTranslation": "Historical Iranian lead-alkali turquoise stonepaste glazes contain about 32 wt% PbO along with copper and tin oxides; they are documented strictly as history only, with no lead recipe to mix. Raw lead compounds are highly toxic and dissolve/leach into acidic food or drink. Use only tested lead-free formulations on food ware and perform a leach test on copper-containing glazes.",
+      "translated": "ചരിത്രപരമായ ഇറാനിയൻ ലെഡ്-ആൽക്കലി ടർക്കോയ്സ് സ്റ്റോൺപേസ്റ്റ് ഗ്ലേസുകളിൽ ചെമ്പ്, ടിൻ ഓക്സൈഡുകൾക്കൊപ്പം ഏകദേശം 32 wt% PbO അടങ്ങിയിട്ടുണ്ട്; കലർത്താനുള്ള ലെഡ് റെസിപ്പിയില്ലാതെ ഇവ കർശനമായി ചരിത്രമായി മാത്രം രേഖപ്പെടുത്തുന്നു. അസംസ്കൃത ലെഡ് സംയുക്തങ്ങൾ അതീവ വിഷാംശമുള്ളതും അമ്ലത്വമുള്ള ഭക്ഷണത്തിലോ പാനീയത്തിലോ അലിഞ്ഞുചേരുന്നതുമാണ്. ഭക്ഷണപാത്രങ്ങളിൽ പരിശോധിച്ച ലെഡ്-രഹിത ഫോർമുലേഷനുകൾ മാത്രം ഉപയോഗിക്കുകയും ചെമ്പ് അടങ്ങിയ ഗ്ലേസുകളിൽ ലീച്ച് ടെസ്റ്റ് നടത്തുകയും ചെയ്യുക.",
+      "proposedFix": "ചരിത്രപരമായ ഇറാനിയൻ ലെഡ്-ആൽക്കലി ടർക്കോയ്സ് സ്റ്റോൺപേസ്റ്റ് ഗ്ലേസുകളിൽ കോപ്പർ, ടിൻ ഓക്സൈഡുകൾക്കൊപ്പം ഏകദേശം 32 wt% PbO അടങ്ങിയിട്ടുണ്ട്; കലർത്താനുള്ള ലെഡ് റെസിപ്പിയില്ലാതെ ഇവ കർശനമായി ചരിത്രമായി മാത്രം രേഖപ്പെടുത്തുന്നു. അസംസ്കൃത ലെഡ് സംയുക്തങ്ങൾ അതീവ വിഷാംശമുള്ളതും അമ്ലത്വമുള്ള ഭക്ഷണത്തിലോ പാനീയത്തിലോ ലീച്ച് ചെയ്യുന്നതുമാണ്. ഭക്ഷണപാത്രങ്ങളിൽ സാക്ഷ്യപ്പെടുത്തിയ ലെഡ് രഹിത സൂത്രങ്ങൾ മാത്രം ഉപയോഗിക്കുകയും കോപ്പർ അടങ്ങിയ ഗ്ലേസുകളിൽ ലീച്ച് ടെസ്റ്റ് നടത്തുകയും ചെയ്യുക.",
+      "rationale": "Uses 'ചെമ്പ്' (metallic copper) instead of 'കോപ്പർ' for the oxide/colorant (ml.md 2.2), 'പരിശോധിച്ച' ('tested') instead of 'സാക്ഷ്യപ്പെടുത്തിയ' ('verified'), hyphenated 'ലെഡ്-രഹിത', and 'അലിഞ്ഞുചേരുന്നതുമാണ്' instead of 'ലീച്ച് ചെയ്യുന്നതുമാണ്'."
+    },
+    {
+      "id": "famous-glaze:porcelanato-matte:safety#854",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos from Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural wares. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "backTranslation": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 Class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos in Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural products. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "translated": "VMG 205 പോലുള്ള ആധുനിക ബ്രസീലിയൻ പോർസലനാറ്റോ ഗ്ലേസുകൾ പൂർണ്ണമായും ലെഡ്-രഹിതവും കാഡ്മിയം-രഹിതവുമാണ്, ആസിഡ്, ആൽക്കലി പ്രതിരോധത്തിനായി ISO 10545-13 ക്ലാസ് GLA–GHA റേറ്റിംഗ് ഉള്ളവയാണ്. ലൂസോ-ബ്രസീലിയൻ കെട്ടിടങ്ങളിലെ കൊളോണിയൽ പൈതൃക അസുലേജോകളിൽ ലെഡ്-ടിൻ ഗ്ലേസുകൾ അടങ്ങിയിരുന്നു, അവ അലങ്കാര വാസ്തുവിദ്യാ ഉൽപ്പന്നങ്ങളാണ്. അസംസ്കൃത ഫെൽഡ്സ്പാർ, വൊല്ലാസ്റ്റോണൈറ്റ്, കയോലിൻ, സിങ്ക് ഓക്സൈഡ് എന്നിവ തൂക്കുമ്പോൾ പൊടി സംരക്ഷണം ധരിക്കുക.",
+      "proposedFix": "VMG 205 പോലുള്ള ആധുനിക ബ്രസീലിയൻ പോർസലനാറ്റോ ഗ്ലേസുകൾ പൂർണ്ണമായും ലെഡ് രഹിതവും കാഡ്മിയം രഹിതവുമാണ്, ആസിഡ്, ആൽക്കലി പ്രതിരോധത്തിനായി ISO 10545-13 ക്ലാസ് GLA–GHA റേറ്റിങ് ഉള്ളവയാണ്. ലൂസോ-ബ്രസീലിയൻ കെട്ടിടങ്ങളിലെ കൊളോണിയൽ പൈതൃക അസുലേജോകളിൽ ലെഡ്-ടിൻ ഗ്ലേസുകൾ അടങ്ങിയിരുന്നു, അവ അലങ്കാര വാസ്തുവിദ്യാ ഉൽപ്പന്നങ്ങളാണ്. അസംസ്കൃത ഫെൽസ്പാർ, വൊളാസ്റ്റനൈറ്റ്, കയോലിൻ, സിങ്ക് ഓക്സൈഡ് എന്നിവ തൂക്കുമ്പോൾ പൊടി സംരക്ഷണം ധരിക്കുക.",
+      "rationale": "Minor ml.md spelling/consistency fixes in safety text: 'ഫെൽഡ്സ്പാർ' -> 'ഫെൽസ്പാർ', 'വൊല്ലാസ്റ്റോണൈറ്റ്' -> 'വൊളാസ്റ്റനൈറ്റ്', 'റേറ്റിംഗ്' -> 'റേറ്റിങ്' (-ിങ് rule), and removing hyphens in 'ലെഡ് രഹിതവും കാഡ്മിയം രഹിതവുമാണ്'."
+    },
+    {
+      "id": "famous-glaze:talavera-poblana:safety#858",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historic Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only and offers no lead material or mixable lead recipe. Lead compounds are toxic to handle, breathe, or fire, and lead glazes can leach into food and drink.",
+      "backTranslation": "Historical Talavera Poblana glaze relies on lead oxide (26.0% PbO in the cited Puebla white glaze analysis). Glazecalc shows its analysis as history only, and provides no lead materials or mixable lead recipe. Lead compounds are toxic to handle, breathe, or fire, and lead glazes may dissolve/leach into food and drink.",
+      "translated": "ചരിത്രപരമായ തലവേര പൊബ്ലാന ഗ്ലേസ് ലെഡ് ഓക്സൈഡിനെ ആശ്രയിക്കുന്നു (ഉദ്ധരിച്ച പ്യൂബ്ല വെള്ള ഗ്ലേസ് വിശകലനത്തിൽ 26.0% PbO). Glazecalc അതിന്റെ വിശകലനം ചരിത്രമായി മാത്രം കാണിക്കുന്നു, കൂടാതെ ലെഡ് വസ്തുക്കളോ കലർത്താവുന്ന ലെഡ് റെസിപ്പിയോ നൽകുന്നില്ല. ലെഡ് സംയുക്തങ്ങൾ കൈകാര്യം ചെയ്യാനോ ശ്വസിക്കാനോ ചുടാനോ വിഷാംശമുള്ളവയാണ്, കൂടാതെ ലെഡ് ഗ്ലേസുകൾ ഭക്ഷണത്തിലേക്കും പാനീയങ്ങളിലേക്കും ലയിച്ചുചേർന്നേക്കാം.",
+      "proposedFix": "ചരിത്രപരമായ തലവേര പൊബ്ലാന ഗ്ലേസ് ലെഡ് ഓക്സൈഡിനെ ആശ്രയിക്കുന്നു (ഉദ്ധരിച്ച പ്യൂബ്ല വെള്ള ഗ്ലേസ് വിശകലനത്തിൽ 26.0% PbO). Glazecalc അതിന്റെ വിശകലനം ചരിത്രമായി മാത്രം കാണിക്കുന്നു, കൂടാതെ ലെഡ് മെറ്റീരിയലുകളോ കലർത്താവുന്ന ലെഡ് റെസിപ്പിയോ നൽകുന്നില്ല. ലെഡ് സംയുക്തങ്ങൾ കൈകാര്യം ചെയ്യാനോ ശ്വസിക്കാനോ ചുടാനോ വിഷാംശമുള്ളവയാണ്, കൂടാതെ ലെഡ് ഗ്ലേസുകൾ ഭക്ഷണത്തിലേക്കും പാനീയങ്ങളിലേക്കും ലീച്ച് ചെയ്തേക്കാം.",
+      "rationale": "Uses 'ലെഡ് വസ്തുക്കളോ' instead of ml.md's 'ലെഡ് മെറ്റീരിയലുകളോ' (ml.md Choices: avoid bare 'വസ്തു' for material) and 'ലയിച്ചുചേർന്നേക്കാം' instead of 'ലീച്ച് ചെയ്തേക്കാം'."
+    }
+  ]
+}
