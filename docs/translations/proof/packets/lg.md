@@ -93,5 +93,3 @@ No automated Tier 2 safety, false-friend, leak, or contamination issues flagged.
 ## Priority 3 — Spellcheck & Fit Warnings
 
 - **Spellcheck:** not-applicable (run `npm run proof:dicts -- --language lg` to populate).
-- **UI Length Warnings (1):**
-  - site lg privacy.title: UI label length 33 > 2.8x English (7)
