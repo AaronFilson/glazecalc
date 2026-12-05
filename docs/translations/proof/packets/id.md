@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Indonesian (`id`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L0
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/id.md`](../id.md) (`19` `Native check` hits, `39` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `2` minor; model `gemini-4-neon-xhigh`, audited `2026-12-04`)

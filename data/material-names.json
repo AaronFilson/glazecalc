@@ -114,7 +114,7 @@
     },
     "Silica": {
       "name": "Silika",
-      "aliases": ["Kwarts", "Silikondioksied", "Kwartssand"]
+      "aliases": ["Kwarts", "Silisiumdioksied", "Kwartssand"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Gebluste kalk",
@@ -1050,7 +1050,7 @@
     },
     "Sodium Nitrate": {
       "name": "Натриев нитрат",
-      "aliases": ["Чилска селитра", "Натриева селитра"]
+      "aliases": ["Чилийска селитра", "Натриева селитра"]
     },
     "Spodumene (theoretical)": {
       "name": "Сподумен (теоретичен)",
@@ -1886,7 +1886,7 @@
     },
     "Cornwall Stone": {
       "name": "Cornish stone",
-      "aliases": ["Kornwallský kámen", "Čínský kámen"]
+      "aliases": ["Cornwallský kámen", "Čínský kámen"]
     },
     "Cryolite": {
       "name": "Kryolit",
@@ -1938,7 +1938,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nefelinický syenit (typický)",
-      "aliases": ["Nefelinický syenit", "Nefelín syenit"]
+      "aliases": ["Nefelinický syenit", "Nefelin syenit"]
     },
     "Niter": {
       "name": "Ledek",
@@ -2055,8 +2055,8 @@
       "aliases": ["Kalcineret flint", "Flintesten"]
     },
     "Fluorspar": {
-      "name": "Fluorspat",
-      "aliases": ["Fluorit", "Calciumfluorid", "Flusspat"]
+      "name": "Flusspat",
+      "aliases": ["Fluorit", "Calciumfluorid"]
     },
     "Lead, Red": {
       "name": "Mønje",
@@ -4698,7 +4698,7 @@
     },
     "Litharge": {
       "name": "Litargit",
-      "aliases": ["Olovna gleđa", "Olovni monoksid"]
+      "aliases": ["Olovna gleđ", "Olovni monoksid"]
     },
     "Lithium Carbonate": {
       "name": "Litijev karbonat",
@@ -5642,7 +5642,7 @@
     },
     "Orthoclase": {
       "name": "Ortoclasio",
-      "aliases": ["Feldspato potassico", "Ortosa"]
+      "aliases": ["Feldspato potassico", "Ortose"]
     },
     "Pearl Ash": {
       "name": "Potassa",
@@ -8511,8 +8511,8 @@
       "aliases": ["Pegmatiet"]
     },
     "Cryolite": {
-      "name": "Cryoliet",
-      "aliases": ["Kryoliet", "Natriumhexafluoraluminaat"]
+      "name": "Kryoliet",
+      "aliases": ["Cryoliet", "Natriumhexafluoraluminaat"]
     },
     "Dolomite": {
       "name": "Dolomiet",
@@ -8523,8 +8523,8 @@
       "aliases": ["Vuursteen", "Gecalcineerde flint"]
     },
     "Fluorspar": {
-      "name": "Fluorspaat",
-      "aliases": ["Fluoriet", "Calciumfluoride", "Vloeispaat"]
+      "name": "Vloeispaat",
+      "aliases": ["Fluoriet", "Calciumfluoride", "Fluorspaat"]
     },
     "Lead, Red": {
       "name": "Menie",
@@ -10914,7 +10914,7 @@
     },
     "Strontium Carbonate": {
       "name": "Uhličitan strontnatý",
-      "aliases": ["Strontianit"]
+      "aliases": ["Stroncianit"]
     },
     "Talc": {
       "name": "Mastenec",
@@ -12078,7 +12078,7 @@
     },
     "Lead, Yellow": {
       "name": "Massikot",
-      "aliases": ["Blygult", "Gult blyoxid"]
+      "aliases": ["Blygult", "Gul blyoxid"]
     },
     "Lepidolite": {
       "name": "Lepidolit",
@@ -12121,8 +12121,8 @@
       "aliases": ["Kastorit"]
     },
     "Potassium Bichromate": {
-      "name": "Kaliumbikromat",
-      "aliases": ["Kaliumdikromat"]
+      "name": "Kaliumdikromat",
+      "aliases": ["Kaliumbikromat"]
     },
     "Silica": {
       "name": "Kvarts",

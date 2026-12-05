@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Slovak (`sk`)
 
-- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L0
+- **Script / Direction:** `ltr` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/sk.md`](../sk.md) (`0` `Native check` hits, `17` `No source` hits)
 - **Mail Coverage:** 59 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `4` minor; model `gemini-4-neon-xhigh`, audited `2026-12-04`)

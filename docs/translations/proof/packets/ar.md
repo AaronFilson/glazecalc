@@ -1,6 +1,6 @@
 # Native-Reading Review Packet: Arabic (`ar`)
 
-- **Script / Direction:** `rtl` | **Notice:** Standard | **Maturity Grade:** L0
+- **Script / Direction:** `rtl` | **Notice:** Standard | **Maturity Grade:** L3
 - **Style Sheet:** [`docs/translations/ar.md`](../ar.md) (`33` `Native check` hits, `43` `No source` hits)
 - **Mail Coverage:** 4 / 59 strings
 - **Tier 3 P0 Safety Audit:** audited (`0` critical, `0` major, `6` minor; model `gemini-4-neon-xhigh`, audited `2026-12-04`)
