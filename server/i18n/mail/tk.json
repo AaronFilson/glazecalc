@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Glazecalc açar sözüňiz üýtgedildi",
+    "text": "Glazecalc programmasyndaky {account} hasabynyň açar sözi şu wagt üýtgedildi we hasaba girilen ähli enjamlar hasapdan çykaryldy.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Eger siz etmedik bolsaňyz, açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Glazecalc hasabyňyz üçin täze e-poçta soraldy",
+    "text": "Glazecalc programmasyndaky {account} hasabynda e-poçtany üýtgetmek şu wagt soraldy. Täze salga salgylanma iberildi, üýtgetme diňe şol salgylanma açylanda bolýar.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Eger siz etmedik bolsaňyz, kimdir biri açar sözüňizi bilýän bolup biler, şonuň üçin ony derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Glazecalc üçin täze e-poçtaňyzy tassyklaň",
+    "text": "Kimdir biri (umyt edýäris, siz) {account} salgysyny öz Glazecalc hasabynyň e-poçtasy hökmünde ulanmagy sorady.\n\nÜýtgetmäni etmek üçin bu salgylanmany {hours} sagadyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär we hasaba girilen ähli enjamlar hasapdan çykarylar. Eger muny siz soramadyk bolsaňyz, bu haty äsgermezlik ediň; hiç zat üýtgemez.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "hiç haçan sorama. Programmalaryň we giriş tokenleriniň üýtgetmeleri derrew edilýär",
+    "removals": "diňe aýyrmazdan öň sora: ýazgyny Sebede geçirmekden ýa-da materialy elimdäki materiallardan aýyrmakdan öň. Programmalaryň we giriş tokenleriniň beýleki üýtgetmeleri derrew edilýär"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc indi programmalar ýazgylaryňyzy üýtgetmezden öň azrak soraýar",
+    "text": "Glazecalc programmasyndaky {account} hasabynda Üýtgetmelerden öň tassyklamak sazlamasy şu wagt şeýle edildi: {choice}.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Ony Birikdirilen programmalar sahypasynda görüp we üýtgedip bilersiňiz: {page}\n\nEger siz etmedik bolsaňyz, ony şol ýerde yzyna gaýtaryň, özüňiz tanamaýan islendik programmany ýa-da tokeni ýatyryň we açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "Glazecalc hasabyňyza programma birikdirildi",
+    "opening": "Glazecalc programmasyndaky {account} hasabyna {date} senesinde, sagat {time} (UTC) wagtynda programma birikdirildi.\n\n",
+    "named": "Programma: «{name}»\n",
+    "checked": "Onuň Glazecalc tarapyndan barlanan salgysy: {host}\n",
+    "selfDescribed": "Ol özüni özi hasaba aldy, şonuň üçin onuň ady diňe onuň özi barada aýdýan zadydyr.\n",
+    "answerAt": "Ol jogaby şu salgyda alýar: {host}\n",
+    "loopback": "Ol jogaby özüniň birikdirilen kompýuterinde alýar ({host}).\n",
+    "read": "\nOl hasapda ýatda saklanan reseptleri, depderi, materiallary, elimdäki materiallary we sazlamalary okap biler. Ol hiç zady üýtgedip bilmez.\n\n",
+    "write": "\nOl hasapda ýatda saklanan reseptleri, depderi, materiallary, elimdäki materiallary we sazlamalary okap biler, {days} günüň dowamynda bolsa olary üýtgedip hem biler: ýazgylary döredip we üýtgedip, olary Sebede geçirip biler. Her üýtgetme ýazgynyň öňki wersiýasyny saklaýar, şonuň üçin ony web sahypasynda yzyna alyp bilersiňiz.\n\n",
+    "closing": "Muny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Onuň näme edýändigini görüp we ony ýatyryp bilersiňiz: {page}\n\nEger siz etmedik bolsaňyz, ony şol ýerde ýatyryň we açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Glazecalc hasabyňyz pozuldy",
+    "text": "Glazecalc programmasyndaky {account} hasaby onda ýatda saklanan ähli zat bilen bilelikde pozuldy: reseptler, materiallar, bişirişler, bellikler we sazlamalar. Muny yzyna gaýtaryp bolmaz.\n\nSaýtyň ätiýaçlyk nusgalaryndaky nusgalar ätiýaçlyk nusgalarynyň möhleti gutardygyça, {days} günüň dowamynda pozulýar.\n\nIslendik wagt täze hasap döredip bilersiňiz.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "tassyklaýjy programma",
+    "passkey": "«{name}» giriş açary"
+  },
+  "MFA_ADDED": {
+    "subject": "Glazecalc hasabyňyza hasaba girmegiň täze tapgyry goşuldy",
+    "text": "Glazecalc programmasyndaky {account} hasabyna hasaba girmegiň ikinji tapgyry hökmünde şu wagt şu goşuldy: {method}.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Dikeldiş kodlaryňyzy howpsuz ýerde saklaň. Eger siz etmedik bolsaňyz, kimdir biri açar sözüňizi bilýän bolup biler, şonuň üçin ony derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Glazecalc hasabyňyzda iki tapgyrly hasaba giriş öçüriler",
+    "text": "Kimdir biri Glazecalc programmasyndaky {account} hasabynda iki tapgyrly hasaba girişi öçürmegi sorady, sebäbi onuň ähli tassyklaýjy programmalary, giriş açarlary we dikeldiş kodlary ýitirildi.\n\nŞoňa çenli privacy@glazecalcapp.com salgysyna ýazmasaňyz, iki tapgyrly hasaba giriş {date} senesinde öçüriler. Şondan soň hasaba diňe açar sözi bilen girip bolar.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Eger siz etmedik bolsaňyz, privacy@glazecalcapp.com salgysyna häzir ýazyň we açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Glazecalc hasabyňyzda iki tapgyrly hasaba giriş öçürildi",
+    "text": "Glazecalc programmasyndaky {account} hasabynda iki tapgyrly hasaba giriş şu wagt öçürildi: ähli tassyklaýjy programmalar, giriş açarlary we dikeldiş kodlary aýryldy, hasaba girilen ähli enjamlar hasapdan çykaryldy. Indi hasaba girmek üçin diňe açar sözi gerek.\n\nIki tapgyrly hasaba girişi hasap sahypaňyzda gaýtadan açyp bilersiňiz. Eger muny siz soramadyk bolsaňyz, açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Glazecalc hasabyňyzdan hasaba girmegiň bir tapgyry aýryldy",
+    "text": "Glazecalc programmasyndaky {account} hasabyndan hasaba girmegiň ikinji tapgyry hökmünde şu wagt şu aýryldy: {method}. Eger ol iň soňkusy bolsa, indi hasaba girmek üçin diňe açar sözi gerek.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Eger siz etmedik bolsaňyz, açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "Glazecalc hasabyňyza hasaba girmegiň täze usuly goşuldy",
+    "text": "Indi Glazecalc programmasyndaky {account} hasabyna şu hyzmat bilen girip bilersiňiz: {provider}.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Eger siz etmedik bolsaňyz, ony {page} salgysyndaky hasap sahypaňyzda aýyryň we açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "Glazecalc hasabyňyzdan hasaba girmegiň bir usuly aýryldy",
+    "text": "{provider} hyzmaty Glazecalc programmasyndaky {account} hasabyndan aýryldy we indi bu hasaba girmek üçin ulanylyp bilinmez.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Eger siz etmedik bolsaňyz, kimdir biri hasabyňyza giren bolup biler, şonuň üçin açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Glazecalc hasabyňyz üçin täze dikeldiş kodlary",
+    "text": "Glazecalc programmasyndaky {account} hasaby üçin şu wagt täze dikeldiş kodlary döredildi. Köne kodlar indi işlemeýär.\n\nMuny siz eden bolsaňyz, täze kodlary howpsuz ýerde saklaň. Eger siz etmedik bolsaňyz, açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "Glazecalc hasabyňyzda dikeldiş kody ulanyldy",
+    "text": "Glazecalc programmasyndaky {account} hasabynyň dikeldiş kodlarynyň biri şu wagt ulanyldy, şonuň üçin ol gaýtadan işlemez. Ulanylmadyk galan kodlar: {left}. Täze kodlary hasap sahypaňyzda döredip bilersiňiz: {page}\n\nEger muny siz etmedik bolsaňyz, kimdir biriniň elinde açar sözüňiz we kodlaryňyz bolup biler, şonuň üçin açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Glazecalc açar sözüňizi täzeden düzüň",
+    "text": "Kimdir biri (umyt edýäris, siz) Glazecalc programmasyndaky {account} hasabynyň açar sözüni täzeden düzmegi sorady.\n\nTäze açar sözüni saýlamak üçin bu salgylanmany {minutes} minudyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär. Eger muny siz soramadyk bolsaňyz, bu haty äsgermezlik ediň; açar sözüňiz üýtgemeýär.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Glazecalc açar sözüňiz üýtgedildi",
+    "opening": "Glazecalc programmasyndaky {account} hasabynyň açar sözi şu wagt täzeden düzüldi we hasaba girilen ähli enjamlar hasapdan çykaryldy.\n\n",
+    "stopped": "Köne açar sözi başga biriniň elinde bolan ýagdaýynda, täzeden düzmek şulary hem togtatdy:\n\n",
+    "tokens": "- Ýatda saklan işleriňize girip bilýän giriş tokenleri we birikdirilen programmalar ({count}). Olaryň haýsydyr biri size henizem gerek bolsa, {page} salgysyndaky hasap sahypaňyzda täze token dörediň\n",
+    "providers": "- {providers} bilen hasaba girmek; olary {page} salgysyndaky hasap sahypaňyzda gaýtadan baglap bilersiňiz\n",
+    "shareLinks": "- Reseptleri paýlaşmak üçin döreden salgylaryňyz. Her reseptden täzelerini döredip bilersiňiz.\n",
+    "closing": "\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Eger siz etmedik bolsaňyz, açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Kimdir biri Glazecalc açar sözüňizi girizdi, ýöne hasaba girişi tamamlamady",
+    "text": "Kimdir biri Glazecalc programmasyndaky {account} hasabynyň dogry açar sözüni girizdi, ýöne hasaba girmegiň ikinji tapgyryny tamamlamady. Ikinji tapgyryňyz ony hasabyňyza goýbermedi.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Eger siz etmedik bolsaňyz, kimdir biri açar sözüňizi bilýär: ony derrew üýtgediň. Ony şu salgyda täzeden düzüp bilersiňiz: {forgot}\n\nTassyklaýjy programmadan 10 nädogry koddan soň kodlar bir sagatlap kabul edilmeýär; ýene 10 nädogry koddan soň bir günläp; soňra her gezek bir hepdeläp. Kodlar kabul edilmeýän wagty hem giriş açary ýa-da dikeldiş kody işleýär. Açar sözüňizi e-poçta arkaly täzeden düzmek ol adamy hasapdan daşlaşdyrýar: onuň başlan islendik hasaba girişi bes edilýär, onuň bilýän açar sözi işlemesini bes edýär we kodlar ýene işleýär.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Glazecalc hasabyňyzyň bir giriş tokeniniň möhleti ýakynda gutarýar",
+    "text": "Glazecalc programmasyndaky {account} hasabyndaky «{name}» atly giriş tokeni {date} senesinde işlemesini bes edýär.\n\nEger ony henizem ulanýan bolsaňyz, şoňa çenli {page} sahypasynda täze token dörediň we ony köne tokeniň ýerine kömekçiňize ýa-da skriptiňize beriň. Eger ony indi ulanmaýan bolsaňyz, hiç zat etmek gerek däl.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Glazecalc hasabyňyz üçin täze giriş tokeni",
+    "text": "Glazecalc programmasyndaky {account} hasaby üçin «{name}» atly giriş tokeni şu wagt döredildi. Ol hasapda ýatda saklanan reseptleri, materiallary, bellikleri we bişiriş ýazgylaryny {date} senesine çenli okap biler.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Tokenleriňizi şu ýerde görüp we ýatyryp bilersiňiz: {page}\n\nEger siz etmedik bolsaňyz, ony şol ýerde ýatyryň we açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Glazecalc ýazgylaryňyzy üýtgedip bilýän täze giriş tokeni",
+    "text": "Glazecalc programmasyndaky {account} hasaby üçin «{name}» atly giriş tokeni şu wagt döredildi. Ol {date} senesine çenli hasapda ýatda saklanan reseptleri, materiallary, bellikleri we bişiriş ýazgylaryny okap we üýtgedip, olary Sebede geçirip biler. Onuň eden her üýtgetmesi ýazgyny öňki ýagdaýynda saklaýar, şonuň üçin ony web sahypasynda yzyna alyp bilersiňiz.\n\nMuny siz eden bolsaňyz, başga hiç zat etmek gerek däl. Tokenleriňizi şu ýerde görüp we ýatyryp bilersiňiz: {page}\n\nEger siz etmedik bolsaňyz, ony şol ýerde ýatyryň we açar sözüňizi derrew şu salgyda täzeden düzüň: {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Glazecalc üçin e-poçtaňyzy tassyklaň",
+    "text": "Kimdir biri (umyt edýäris, siz) {account} salgysy bilen Glazecalc hasabyny döretdi.\n\nBu salgynyň siziňkidigini tassyklamak üçin bu salgylanmany {hours} sagadyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär. Eger hasap döretmedik bolsaňyz, bu haty äsgermezlik ediň; özüňiz soramasaňyz, size başga hiç zat iberilmez.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

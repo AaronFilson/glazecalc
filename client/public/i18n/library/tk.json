@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Formulany ýönekeý sanlar bilen ýazyň, meselem {typed}: sanlar aşaky indeks bolup görkezilýär, {shown}. Formulanyň böleklerini {joined} ýaly birleşdirmek üçin şu nokady göçüriň:",
+    "relatedTo": "Baglanyşykly",
+    "notes": "Bellikler",
+    "loi": "Gyzdyrylanda ýitgi (LOI), %",
+    "molecularWeight": "Çig formulanyň molekulýar agramy (diňe LOI boş bolsa ulanylýar)",
+    "formulaHeading": "Formula, bişirilenden soň",
+    "oxideSelection": "Oksid",
+    "noOxide": "ýok",
+    "addOxide": "Oksidi sanawa goş",
+    "formulaIn": "Bu formula şu görnüşde",
+    "percent": "Göterim",
+    "molecular": "Molekulýar (birlige getirilen)",
+    "amount": "mukdar",
+    "removeOxide": "Aýyr",
+    "removeOxideName": "{oxide} oksidini formuladan aýyr",
+    "save": "Ýatda sakla",
+    "elements": "Elementler",
+    "removeNote": "Ýatda saklanan reseptler öz nusgasyny saklaýar, şonuň üçin olar üýtgemez.",
+    "saveFailed": "Ýalňyşlyk: serwere iberilen haýyş şowsuz boldy."
+  },
+  "material": {
+    "title": "Materiallar",
+    "lead": "Himiki formula ýa-da oksid analizi hökmünde girizilen öz çig mallaryňyz.",
+    "newHeading": "Material goş",
+    "name": "Ady",
+    "rawFormula": "Çig formula",
+    "weightsNote": "Ekwiwalent agram we bişirilenden soňky agram ýatda saklanyňyzda formuladan we LOI-den hasaplanýar.",
+    "mineHeading": "Meniň materiallarym",
+    "none": "Entek ýok. Aşakda goşan materiallaryňyzy standart materiallaryň ýanynda reseptleriňizde ulanyp bilersiňiz.",
+    "rawFormulaColumn": "Çig formula",
+    "standardHeading": "Standart materiallar",
+    "fetchFailed": "Materiallar barada maglumat alnanda ýalňyşlyk ýüze çykdy.",
+    "standardFetchFailed": "Standart materiallar barada maglumat alnanda ýalňyşlyk ýüze çykdy.",
+    "saved": "Şowly. Material maglumat bazasyna goşuldy."
+  },
+  "additive": {
+    "title": "Goşantlar we reňkleýjiler",
+    "lead": "Esasy reseptiň üstüne goşmaça ölçenýän reňkleýjiler we öçürijiler, meselem kobalt ýa-da galaýy oksidi. Resept olary Zeger formulasyndan aýryp ýa-da formulada hasaba alyp biler.",
+    "newHeading": "Goşant ýa-da reňkleýji goş",
+    "name": "Ady",
+    "formulaAsSold": "Formula, satylyşyndaky",
+    "noChemistry": "Onuň oksid analizi ýok, meselem söwda üçin taýýar keramiki pigment: ony Zeger formulasyndan aýyr",
+    "firedNote": "Bişirilenden soň onuň syrça näme berýändigini giriziň: gara kobalt oksidi, {asSold}, {loi} % LOI bilen {fired} bolýar. Şondan soň resept ony Zeger formulasynda hasaba alyp biler.",
+    "mineHeading": "Meniň goşantlarym we reňkleýjilerim",
+    "none": "Entek ýok. Aşakda goşan goşantlaryňyzy standart goşantlaryň ýanynda reseptleriňizde ulanyp bilersiňiz.",
+    "standardHeading": "Standart goşantlar",
+    "fetchFailed": "Goşantlar barada maglumat alnanda ýalňyşlyk ýüze çykdy.",
+    "standardFetchFailed": "Standart goşantlar barada maglumat alnanda ýalňyşlyk ýüze çykdy.",
+    "saved": "Şowly. Goşant maglumat bazasyna goşuldy."
+  }
+}

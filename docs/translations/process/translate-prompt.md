@@ -31,6 +31,8 @@ What the reviews of the languages done before yours found, to get right the firs
 - GHS signal words "Danger" and "Warning" are the official words of your country's CLP/GHS labelling law, the same in records, the guides and everywhere (Wave 19a found three different Georgian words for "Danger").
 - "avoid" (avoid ingestion, avoid making dust) is "avoid", neither the stronger "do not" nor the weaker "try not to"; "unsafe" is "not safe", not "dangerous"; "the most a worker may breathe" is what is allowed, not what is possible.
 - An "oven" for cooking is a kitchen oven, never the word for a kiln; "a guide value" or "a guide, not a test" is an indication, never the word for the app's guides; `gramPrecision` "full" means full precision (5 decimal places), not whole grams.
+- A negation must cover exactly what the English covers: "a dedicated circuit, no extension cords or surge protectors" became "not using" all three in Wave 19c, and "Never pour glaze, or water you have rinsed glaze tools in, down the sink" lost the ban on the glaze itself in two languages. Never add "only", "therefore" or "exactly" the English lacks.
+- An "infinite switch" is not a "stepped switch" (two Wave 19c glossaries had that); a model number such as "EnviroVent 2" must not merge into a time phrase ("every 2 minutes"); a heating "element" is not a chemical element, and a "Hazards" heading must not reuse the GHS signal word for "Danger".
 - The app's guides and a kiln's own manual must not be the same bare word. Where another translator of your language has already written a guide (client/public/i18n/guides/*/{CODE}.md), use its front-matter title, the same in every link, page title and list.{NOTES}
 
 Your files:
