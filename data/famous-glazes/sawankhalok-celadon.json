@@ -98,7 +98,9 @@
     "lg": "Seladoni ya Sawankhalok",
     "st": "Seladone ya Sawankhalok",
     "ki": "Seladoni ya Sawankhalok",
-    "ms": "Seladon Sawankhalok"
+    "ms": "Seladon Sawankhalok",
+    "nb": "Sawankhalok-celadon",
+    "ka": "სავანხალოკის სელადონი"
   },
   "native": {
     "name": "สังคโลก",
@@ -201,7 +203,9 @@
     "lg": "Ebibinja by’ebikoomi bya Si Satchanalai (Sawankhalok) ne Sukhothai, Essaza lya Sukhothai, Thailand",
     "st": "Metsi ya dipontsho ya Si Satchanalai (Sawankhalok) le Sukhothai, Porofense ya Sukhothai, Thailand",
     "ki": "Kũndũ kwa mariko ma Si Satchanalai (Sawankhalok) na Sukhothai, Gĩcigo kĩa Sukhothai, Thailand",
-    "ms": "Kompleks tanur Si Satchanalai (Sawankhalok) dan Sukhothai, Wilayah Sukhothai, Thailand"
+    "ms": "Kompleks tanur Si Satchanalai (Sawankhalok) dan Sukhothai, Wilayah Sukhothai, Thailand",
+    "nb": "Ovnskompleksene i Si Satchanalai (Sawankhalok) og Sukhothai, Sukhothai-provinsen, Thailand",
+    "ka": "სი-სატჩანალაის (სავანხალოკის) და სუკოთაის ღუმელების კომპლექსები, სუკოთაის პროვინცია, ტაილანდი"
   },
   "period": {
     "en": "Sukhothai to early Ayutthaya period, about 14th–16th centuries",
@@ -300,7 +304,9 @@
     "lg": "Okuva ku mulembe gwa Sukhothai okutuuka ku ntandikwa y’omulembe gwa Ayutthaya, nga mu kyasa kya 14–16",
     "st": "Ho tloha nakong ya Sukhothai ho ya qalehong ya nako ya Ayutthaya, hoo e ka bang lekgolong la bo-14–16",
     "ki": "Kuma ihinda rĩa Sukhothai nginya kĩambĩrĩria kĩa ihinda rĩa Ayutthaya, ta karine ya 14–16",
-    "ms": "Zaman Sukhothai hingga awal Ayutthaya, kira-kira abad ke-14 hingga ke-16"
+    "ms": "Zaman Sukhothai hingga awal Ayutthaya, kira-kira abad ke-14 hingga ke-16",
+    "nb": "Sukhothai- til tidlig Ayutthaya-tid, omtrent 1300–1500-tallet",
+    "ka": "სუკოთაის პერიოდიდან ადრეულ აიუთაიამდე, დაახლოებით XIV–XVI საუკუნეები"
   },
   "summary": {
     "en": "The high-fired, pooled sea-green to olive-green celadon glaze of Thai Sawankhalok (Si Satchanalai) stoneware, traditionally compounded from local wood ash and iron-bearing regional clays and fired in reduction in cross-draft bank kilns. This recipe follows the contemporary Thai wood-ash celadon formula CG25-20 published in Chiang Mai Journal of Science (2025) using Lampang kaolin and wood ash with a 1% iron addition.",
@@ -399,7 +405,9 @@
     "lg": "Girazi ya seladoni efumbibwa ku bugumu obwa waggulu, ekung’aanira mu biwonvu mu langi ya kiragala wa nnyanja okutuuka ku kiragala w’omuzeyituuni ku bibya by’amayinja bya Sawankhalok (Si Satchanalai) ebya Thailand, mu nnono eyakolebwanga okuva mu vvu ly’emiti ery’omu kitundu n’ebbumba ly’omu kitundu eririmu ekyuma era n’efumbibwa mu kukendeeza omukka gw’okussa mu bikoomi by’oku lusozi ebiyitamu empewo ebukika. Ekipimo kino kigoberera enfomula y’omu Thailand ey’omulembe guno eya seladoni y’evvu ly’emiti CG25-20 eyafulumizibwa mu Chiang Mai Journal of Science (2025) ng’ekozesa kaolini ya Lampang n’evvu ly’emiti nga bagasseeko 1% ey’ekyuma.",
     "st": "Gelaze ya seladone e beswang ka mocheso o phahameng, e bokellanang dikotlong ka mmala o motala wa lewatle ho ya ho o motala wa mohlowa wa dibjana tsa majwe tsa Sawankhalok (Si Satchanalai) tsa Thailand, ka moetlo e neng e kopantswe ho tswa moloreng wa patsi wa sebakeng seo le letsopa la lebatowa le nang le tshepe mme e beswa ka phokotso ya moya ka hara dionto tsa maralla tse nang le moya o tshekalletseng. Resepe ena e latela fomula ya mehleng ena ya Thailand ya seladone ya molora wa patsi CG25-20 e phatlaladitsweng ho Chiang Mai Journal of Science (2025) e sebedisang kaolin ya Lampang le molora wa patsi ka tlatsetso ya 1% ya tshepe.",
     "ki": "Girezi ya seladoni ĩrĩa ĩhĩagio na ũrugarĩ mũnene, ĩkonganĩra marima-inĩ na rangi wa ngirini ya iria nginya ngirini ya mũzeituni wa indo cia mahiga cia Sawankhalok (Si Satchanalai) cia Thailand, ĩrĩa kĩndũire yathondekagwo kuuma mũhu wa mĩtĩ wa kũu na rĩũmba rĩa gĩcigo rĩrĩ na cuma na ĩkahĩhio na kũnyihia rĩera mariko-inĩ ma mĩtĩrĩro marĩ na rĩera rĩkĩranagĩra. Mũtaratara ũyũ ũrũmagĩrĩra fomula ya mahinda maya ya Thailand ya seladoni ya mũhu wa mĩtĩ CG25-20 ĩrĩa yacabirio thĩinĩ wa Chiang Mai Journal of Science (2025) ĩkĩhũthĩra kaolin ya Lampang na mũhu wa mĩtĩ hamwe na wongereri wa 1% wa cuma.",
-    "ms": "Sepuh seladon suhu tinggi berwarna hijau laut hingga hijau zaitun yang bertakung daripada tembikar batu Sawankhalok (Si Satchanalai) Thailand, secara tradisinya dirumus daripada abu kayu tempatan dan tanah liat serantau yang mengandungi besi serta dibakar dalam penurunan di dalam tanur tebing aliran melintang. Resipi ini mengikut formula seladon abu kayu kontemporari Thailand CG25-20 yang diterbitkan dalam Chiang Mai Journal of Science (2025) menggunakan kaolin Lampang dan abu kayu dengan tambahan 1% besi."
+    "ms": "Sepuh seladon suhu tinggi berwarna hijau laut hingga hijau zaitun yang bertakung daripada tembikar batu Sawankhalok (Si Satchanalai) Thailand, secara tradisinya dirumus daripada abu kayu tempatan dan tanah liat serantau yang mengandungi besi serta dibakar dalam penurunan di dalam tanur tebing aliran melintang. Resipi ini mengikut formula seladon abu kayu kontemporari Thailand CG25-20 yang diterbitkan dalam Chiang Mai Journal of Science (2025) menggunakan kaolin Lampang dan abu kayu dengan tambahan 1% besi.",
+    "nb": "Den høybrente celadonglasuren fra Sawankhalok (Si Satchanalai) i Thailand, sjøgrønn til olivengrønn der den samler seg, på steingods. Den ble tradisjonelt satt sammen av lokal treaske og jernholdig leire fra regionen og brent i reduksjon i skråningsovner med tverrtrekk. Denne oppskriften følger den moderne thailandske treaske-celadonformelen CG25-20, publisert i Chiang Mai Journal of Science (2025), med Lampang-kaolin og treaske og et tillegg på 1 % jern.",
+    "ka": "ტაილანდური სავანხალოკის (სი-სატჩანალაის) ქვის კერამიკის მაღალტემპერატურული სელადონის ჭიქური, რომელიც ჩაღრმავებებში გროვდება და ზღვისფერ-მწვანიდან ზეთისხილისფერ-მწვანემდე ფერს იძლევა. ტრადიციულად მას ადგილობრივი ხის ნაცრისა და რეგიონის რკინის შემცველი თიხებისგან ადგენდნენ და აღმდგენ ატმოსფეროში, განივი წევის ფერდობის ღუმელებში წვავდნენ. ეს რეცეპტი მისდევს თანამედროვე ტაილანდურ ხის ნაცრის სელადონის ფორმულას CG25-20, გამოქვეყნებულს ჟურნალში Chiang Mai Journal of Science (2025), ლამპანგის კაოლინითა და ხის ნაცრით, 1% რკინის დანამატით."
   },
   "safety": {
     "en": "Traditional Sawankhalok celadon is a lead-free, high-fired calcium-silicate wood-ash glaze. Dry wood ash is caustic and clays contain crystalline silica; wear gloves, eye protection, and a respirator when weighing dry materials, and mix wet.",
@@ -498,7 +506,9 @@
     "lg": "Celadon y’ennono eya Sawankhalok ye glaze y’evvu ly’enku eya calcium-silicate etaliimu lead (Pb), eyokeddwa ku bbugumu erya waggulu. Evvu ly’enku ekkalu lyokya olususu (caustic) era amabumba galimu crystalline silica; yambala giraavu, ebikuuma amaaso ne respirator (akakookolo akasengejja enfuufu) ng’opima ebikozesebwa ebikalu, era otabule nga birimu amazzi.",
     "st": "Celadon ya setso ya Sawankhalok ke glaze ya molora wa patsi ya calcium-silicate e se nang loto (Pb), e tjhesitsweng motjhesong o phahameng. Molora o omileng wa patsi o tjhesa letlalo (caustic) mme matsopa a na le crystalline silica; rwala diatlana, tshireletso ya mahlo le respirator ha o lekanya metswako e omileng, mme o tswake ka metsi.",
     "ki": "Celadon ya kĩndũire ya Sawankhalok nĩ glaze ya mũhu wa ngũ ya calcium-silicate ĩtarĩ na lead (Pb) ĩcinagwo na ũrugarĩ mũnene. Mũhu mũũmũ wa ngũ nĩũhĩagia rũũa (caustic) na marĩũmba marĩ na silica ya kristali; wĩkĩre glavu, kĩgitĩri kĩa maitho na mask ya kũhũhia (respirator) rĩrĩa ũrathima indo nyũmũ, na ũtukanĩrie na maaĩ.",
-    "ms": "Seladon Sawankhalok tradisional ialah sepuh abu kayu kalsium silikat suhu tinggi yang bebas plumbum. Abu kayu kering bersifat kaustik dan tanah liat mengandungi silika kristalin; pakai sarung tangan, pelindung mata dan respirator semasa menimbang bahan kering, serta bancuh secara basah."
+    "ms": "Seladon Sawankhalok tradisional ialah sepuh abu kayu kalsium silikat suhu tinggi yang bebas plumbum. Abu kayu kering bersifat kaustik dan tanah liat mengandungi silika kristalin; pakai sarung tangan, pelindung mata dan respirator semasa menimbang bahan kering, serta bancuh secara basah.",
+    "nb": "Tradisjonell Sawankhalok-celadon er en blyfri, høybrent treaskeglasur av kalsiumsilikat. Tørr treaske er etsende, og leire inneholder krystallinsk silika. Bruk hansker, øyevern og åndedrettsvern når du veier tørre råvarer, og bland vått.",
+    "ka": "სავანხალოკის ტრადიციული სელადონი უტყვიო, მაღალტემპერატურული კალციუმ-სილიკატური ხის ნაცრის ჭიქურია. მშრალი ხის ნაცარი მწვავე ტუტეა, ხოლო თიხები შეიცავს კრისტალურ სილიციუმის დიოქსიდს; მშრალი მასალების აწონვისას ატარეთ ხელთათმანები, თვალის დაცვა და რესპირატორი, და შეურიეთ სველად."
   },
   "firing": {
     "cone": "8–10",
@@ -601,7 +611,9 @@
       "lg": "Ebikoomi by’ebyafaayo ebya Si Satchanalai byafumbanga seladoni za Sawankhalok mu kukendeeza omukka nga ku 1200–1280 °C; Dechboon ne banne (2025) baafumba enfomula CG25-20 ku 1250 °C mu kukendeeza omukka.",
       "st": "Dionto tsa histori tsa Si Satchanalai di ne di besa diseladone tsa Sawankhalok phokotsong ya moya hoo e ka bang 1200–1280 °C; Dechboon le basebetsimmoho le yena (2025) ba besitse fomula CG25-20 ho 1250 °C phokotsong ya moya.",
       "ki": "Mariko ma tene ma Si Satchanalai maahĩagia seladoni cia Sawankhalok na kũnyihia rĩera ta 1200–1280 °C; Dechboon na arutani hamwe nake (2025) maahĩhire fomula CG25-20 kĩrĩ 1250 °C na kũnyihia rĩera.",
-      "ms": "Tanur bersejarah Si Satchanalai membakar seladon Sawankhalok dalam penurunan sekitar 1200–1280 °C; Dechboon et al. (2025) membakar formula CG25-20 pada 1250 °C dalam penurunan."
+      "ms": "Tanur bersejarah Si Satchanalai membakar seladon Sawankhalok dalam penurunan sekitar 1200–1280 °C; Dechboon et al. (2025) membakar formula CG25-20 pada 1250 °C dalam penurunan.",
+      "nb": "De historiske ovnene i Si Satchanalai brente Sawankhalok-celadon i reduksjon ved rundt 1200–1280 °C. Dechboon mfl. (2025) brente formel CG25-20 ved 1250 °C i reduksjon.",
+      "ka": "სი-სატჩანალაის ისტორიული ღუმელები სავანხალოკის სელადონებს აღმდგენ ატმოსფეროში, დაახლოებით 1200–1280 °C-ზე წვავდნენ; დეჩბუნმა და სხვ. (2025) ფორმულა CG25-20 1250 °C-ზე, აღმდგენ ატმოსფეროში გამოწვეს."
     },
     "sources": ["D1", "K1"]
   },
@@ -720,7 +732,9 @@
       "lg": "Kyakyusibwa okuva ku Dechboon ne banne (2025), enfomula CG25-20: 50 wt% evvu ly’omuti gwa longan, 30 wt% kaolini ya Lampang ne 20 wt% ebisigalira bya kaolini ya Lampang, wamu ne 1 wt% ebbumba emmyufu eya San Kamphaeng ng’erangi y’ekyuma (1250 °C, kukendeeza omukka). Ekozesa Lampang Kaolin ku kitundu kya 50 wt% ekya kaolini wamu ne Wood Ash (average of six) ey’omu tterekero ne 1% red iron oxide okukiikirira evvu ly’emiti ery’omu kitundu n’ebbumba emmyufu nga bwe balindirira emmeeza za XRF eziggule ez’ebintu ebyo ebibiri. Kyabalibwa bubalibwa, tekinnagezesebwa mu muliro; fumba obubaawo obw’okugezesa nga tonnakozesa.",
       "st": "E fetotswe ho tswa ho Dechboon le basebetsimmoho le yena (2025), fomula CG25-20: 50 wt% molora wa patsi wa longan, 30 wt% kaolin ya Lampang le 20 wt% matlakala a kaolin ya Lampang, hammoho le 1 wt% letsopa le lefubedu la San Kamphaeng jwalo ka mmala wa tshepe (1250 °C, phokotso). E sebedisa Lampang Kaolin bakeng sa karolo ya 50 wt% ya kaolin hammoho le Wood Ash (average of six) ya laeborari le 1% red iron oxide ho emela molora wa patsi wa sebakeng seo le letsopa le lefubedu ha ho sa emetswe ditafole tsa XRF tse bulehileng bakeng sa disebediswa tseo tse pedi. E badilwe, ha e eso leke ho beswa; besa dithaele tsa teko pele o e sebedisa.",
       "ki": "Ĩrutĩtwo kuuma kũrĩ Dechboon na arutani hamwe nake (2025), fomula CG25-20: 50 wt% mũhu wa mũtĩ wa longan, 30 wt% kaolin ya Lampang na 20 wt% matigari ma kaolin ya Lampang, hamwe na 1 wt% rĩũmba rũtune rwa San Kamphaeng ta rangi wa cuma (1250 °C, kũnyihia rĩera). Ĩhũthagĩra Lampang Kaolin harĩ gĩcunjĩ kĩa 50 wt% kĩa kaolin hamwe na Wood Ash (average of six) ya thĩinĩ wa mũthithũ na 1% red iron oxide kũrũgamĩrĩra mũhu wa mĩtĩ wa kũu na rĩũmba rũtune rĩrĩa kũrĩ na wetereri wa mabuku ma XRF marĩ hingũre ma indo icio igĩrĩ. Nĩ ĩtarĩtwo, ndĩanahĩhio kũgerio; hĩhia mataira ma kũgeria mbere ya kũhũthĩra.",
-      "ms": "Diadaptasi daripada Dechboon et al. (2025), formula CG25-20: 50% berat abu kayu longan, 30% berat kaolin Lampang dan 20% berat sisa kaolin Lampang, ditambah 1% berat tanah liat merah San Kamphaeng sebagai pewarna besi (1250 °C, penurunan). Menggunakan kaolin Lampang bagi pecahan 50% berat kaolin bersama bahan pustaka Wood Ash (purata enam jenis) dan 1% oksida besi merah untuk mewakili abu kayu dan tanah liat merah tempatan sementara menunggu jadual XRF akses terbuka bagi kedua-dua bahan tersebut. Dikira sahaja, belum diuji bakar lagi; bakar jubin ujian sebelum digunakan."
+      "ms": "Diadaptasi daripada Dechboon et al. (2025), formula CG25-20: 50% berat abu kayu longan, 30% berat kaolin Lampang dan 20% berat sisa kaolin Lampang, ditambah 1% berat tanah liat merah San Kamphaeng sebagai pewarna besi (1250 °C, penurunan). Menggunakan kaolin Lampang bagi pecahan 50% berat kaolin bersama bahan pustaka Wood Ash (purata enam jenis) dan 1% oksida besi merah untuk mewakili abu kayu dan tanah liat merah tempatan sementara menunggu jadual XRF akses terbuka bagi kedua-dua bahan tersebut. Dikira sahaja, belum diuji bakar lagi; bakar jubin ujian sebelum digunakan.",
+      "nb": "Tilpasset fra Dechboon mfl. (2025), formel CG25-20: 50 vekt-% aske av longanved, 30 vekt-% Lampang-kaolin og 20 vekt-% kaolinavfall fra Lampang, pluss 1 vekt-% rød leire fra San Kamphaeng som jernfargestoff (1250 °C, reduksjon). Bruker Lampang Kaolin for kaolinandelen på 50 vekt-%, sammen med bibliotekets Wood Ash (gjennomsnitt av seks) og 1 % rødt jernoksid i stedet for den lokale treasken og den røde leiren, til åpent tilgjengelige XRF-tabeller for disse to råvarene foreligger. Beregnet, ennå ikke prøvebrent: brenn prøvefliser før bruk.",
+      "ka": "ადაპტირებულია დეჩბუნისა და სხვ. (2025) ფორმულიდან CG25-20: 50% (წონით) ლონგანის ხის ნაცარი, 30% (წონით) ლამპანგის კაოლინი და 20% (წონით) ლამპანგის კაოლინის ნარჩენი, პლუს 1% (წონით) სან-კამფენგის წითელი თიხა რკინის საღებარად (1250 °C, აღმდგენი ატმოსფერო). კაოლინის 50%-იანი (წონით) წილისთვის გამოყენებულია Lampang Kaolin, ბიბლიოთეკის Wood Ash-თან (ექვსის საშუალო) და 1% რკინის წითელ ოქსიდთან ერთად, ადგილობრივი ხის ნაცრისა და წითელი თიხის ნაცვლად, სანამ ამ ორი მასალის XRF ცხრილები ღია წვდომაში გამოჩნდება. გამოთვლილია, ჯერ არ არის საცდელად გამომწვარი: გამოყენებამდე გამოწვით საცდელი ფილები."
     },
     "sources": ["D1", "DF1"]
   },

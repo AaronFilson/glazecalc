@@ -98,7 +98,9 @@
     "lg": "Eddaala ly'ebbumba lya porselini ya Gzhel",
     "st": "Glaze ya Porcelain ya Gzhel",
     "ki": "Kĩgarĩrĩrio kĩa Posilini ya Gzhel",
-    "ms": "Sepuh Porselin Gzhel"
+    "ms": "Sepuh Porselin Gzhel",
+    "nb": "Gzhel-porselensglasur",
+    "ka": "გჟელის ფაიფურის ჭიქური"
   },
   "native": {
     "name": "Гжельская глазурь (МР)",
@@ -201,7 +203,9 @@
     "lg": "Ekitundu ky'ebbumba ekya Gzhel, Disitulikiti ya Ramensky, Moscow Oblast, Russia",
     "st": "Lebatowa la letsopa la Gzhel, Setereke sa Ramensky, Moscow Oblast, Russia",
     "ki": "Gĩcigo kĩa rĩũmba rĩa Gzhel, Gĩcigo kĩa Ramensky, Moscow Oblast, Russia",
-    "ms": "Kawasan seramik Gzhel, Daerah Ramensky, Wilayah Moscow, Rusia"
+    "ms": "Kawasan seramik Gzhel, Daerah Ramensky, Wilayah Moscow, Rusia",
+    "nb": "Keramikkregionen Gzhel, Ramenskij distrikt, Moskva oblast, Russland",
+    "ka": "გჟელის კერამიკული რეგიონი, რამენსკის რაიონი, მოსკოვის ოლქი, რუსეთი"
   },
   "period": {
     "en": "19th century to present (hard-paste blue-and-white Gzhel porcelain)",
@@ -300,7 +304,9 @@
     "lg": "Ekyasa kya 19 okutuusa kati (porselini enkalubo eya bbululu n'enjeru eya Gzhel)",
     "st": "Lekgolong la bo-19 la dilemo ho fihlela kajeno (poselene e thata e putswa le e tshweu ya Gzhel)",
     "ki": "Karine ya 19 nginya ũmũthĩ (posilini nyũmu ya bururu na njerũ ya Gzhel)",
-    "ms": "Abad ke-19 hingga kini (porselin pes keras biru dan putih Gzhel)"
+    "ms": "Abad ke-19 hingga kini (porselin pes keras biru dan putih Gzhel)",
+    "nb": "1800-tallet til i dag (hardt porselen i blått og hvitt fra Gzhel)",
+    "ka": "XIX საუკუნიდან დღემდე (გჟელის ლურჯ-თეთრი მყარი ფაიფური)"
   },
   "summary": {
     "en": "A clear, high-temperature feldspathic aluminosilicate glaze applied over underglaze cobalt blue painting on hard-paste Gzhel porcelain. Fluxed by lime, magnesia, potash, and soda without lead, it matures with the porcelain body into a durable glassy surface.",
@@ -399,7 +405,9 @@
     "lg": "Eddaala erimulisa erya feldspar aluminosilicate eriyokebwa mu bbugumu ery'amaanyi erisiigibwa waggulu w'obufaananyi bwa bbululu wa cobalt obuli wansi w'eddaala ku porselini enkalubo eya Gzhel. Nga lisunguliddwa n'enoni, magnesia, potash, ne soda awatali ssasi, libya wamu n'omubiri gwa porselini ne likola kungulu okw'ekirawuli okugumira.",
     "st": "Glaze e hlakileng ya feldspar aluminosilicate ya motjheso o phahameng, e tlotshwang hodima setshwantsho sa boputswa ba cobalt sa underglaze hodima porcelain e thata ya Gzhel. E qhibidihiswa ka kalaka, magnesia, potash le soda ntle le loto (Pb), mme e butswa mmoho le letsopa la porcelain hore e be bokahodimo ba galase bo tshwarellang.",
     "ki": "Kĩgarĩrĩrio gĩtheru kĩa feldspar aluminosilicate gĩcinagwo na ũrugarĩ mũnene, kĩrĩa kĩhakagwo igũrũ rĩa mũcoro wa bururu ya cobalt rungu rwa kĩgarĩrĩrio harĩ posilini nyũmu ya Gzhel. Gĩtweketio na thimiti ya ihiga (lime), magnesia, potash, na soda hatarĩ rũtũ (lead), gĩkũraga hamwe na mwĩrĩ wa posilini gĩgatuĩka igũrũ rĩrĩ na ũhoro wa gĩcicio rũmũ.",
-    "ms": "Sepuh aluminosilikat feldspar jernih bersuhu tinggi yang disapu di atas lukisan biru kobalt bawah sepuh pada porselin pes keras Gzhel. Diflukskan oleh kapur, magnesia, kalium dan natrium tanpa plumbum, ia matang bersama jasad porselin membentuk permukaan berkaca yang tahan lasak."
+    "ms": "Sepuh aluminosilikat feldspar jernih bersuhu tinggi yang disapu di atas lukisan biru kobalt bawah sepuh pada porselin pes keras Gzhel. Diflukskan oleh kapur, magnesia, kalium dan natrium tanpa plumbum, ia matang bersama jasad porselin membentuk permukaan berkaca yang tahan lasak.",
+    "nb": "En klar, høytemperatur feltspatholdig aluminiumsilikatglasur som legges over koboltblå underglasurmaling på hardt Gzhel-porselen. Den har kalk, magnesium, kalium og natrium som flussmidler, uten bly, og modnes sammen med porselensmassen til en slitesterk, glassaktig overflate.",
+    "ka": "გამჭვირვალე, მაღალტემპერატურული, მინდვრის შპატიანი ალუმოსილიკატური ჭიქური, რომელიც გჟელის მყარ ფაიფურზე კობალტის ლურჯი ქვეჭიქურის მოხატულობის თავზე ედება. მისი ფლუსებია კირი, მაგნიუმი, კალიუმი და ნატრიუმი, ტყვიის გარეშე, და ის ფაიფურის მასასთან ერთად მწიფდება გამძლე, მინისებრ ზედაპირად."
   },
   "safety": {
     "en": "The clear Gzhel porcelain glaze is lead-free. Raw quartz, feldspar, and kaolin dusts contain respirable crystalline silica; cobalt oxide underglaze pigments are toxic if inhaled as dust. Mix wet and wear respiratory protection.",
@@ -498,7 +506,9 @@
     "lg": "Glaze entangaavu eya porcelain ya Gzhel teriimu lead (Pb). Enfuufu ya quartz embisi, feldspar, ne kaolin erimu respirable crystalline silica; langi za cobalt oxide eziteekebwa wansi wa glaze za butwa singa zissibwa ng’enfuufu. Tabula nga birimu amazzi era oyambale eby’okwekuuma mu kussa.",
     "st": "Glaze e hlakileng ya porcelain ya Gzhel ha e na loto (Pb). Lerole la quartz e tala, feldspar le kaolin le na le respirable crystalline silica; mebala ya underglaze ya cobalt oxide e na le tjhefo ha e ka hemuwa e le lerole. Tswaka ka metsi mme o rwale tshireletso ya ho hema (respirator).",
     "ki": "Glaze therũ ya porcelain ya Gzhel ndĩrĩ na lead (Pb). Rũkũngũ rwa quartz mbithi, feldspar, na kaolin rũrĩ na silica ya kristali ĩtonyaga mahũri-inĩ; marangi ma cobalt oxide ma underglaze nĩ thumu mangĩhũhio ta rũkũngũ. Tukanĩria na maaĩ na wĩkĩre ũgitĩri wa kũhũhia (mask ya kũhũhia / respirator).",
-    "ms": "Sepuh porselin jernih Gzhel adalah bebas plumbum. Habuk kuarza mentah, feldspar dan kaolin mengandungi silika kristalin respirabel; pigmen bawah sepuh kobalt oksida bersifat toksik jika tersedut sebagai habuk. Bancuh secara basah dan pakai perlindungan pernafasan."
+    "ms": "Sepuh porselin jernih Gzhel adalah bebas plumbum. Habuk kuarza mentah, feldspar dan kaolin mengandungi silika kristalin respirabel; pigmen bawah sepuh kobalt oksida bersifat toksik jika tersedut sebagai habuk. Bancuh secara basah dan pakai perlindungan pernafasan.",
+    "nb": "Klarglasuren på Gzhel-porselen er blyfri. Støv fra rå kvarts, feltspat og kaolin inneholder respirabelt krystallinsk silika. Underglasurpigmenter med koboltoksid er giftige ved innånding av støv. Bland vått, og bruk åndedrettsvern.",
+    "ka": "გჟელის ფაიფურის გამჭვირვალე ჭიქური უტყვიოა. ნედლი კვარცის, მინდვრის შპატისა და კაოლინის მტვერი შეიცავს შესუნთქვად კრისტალურ სილიციუმის დიოქსიდს; კობალტის ოქსიდის ქვეჭიქურის პიგმენტები ტოქსიკურია მტვრის სახით შესუნთქვისას. შეურიეთ სველად და ატარეთ სასუნთქი გზების დამცავი საშუალება."
   },
   "firing": {
     "celsius": [1250, 1380],
@@ -600,7 +610,9 @@
       "lg": "Okwokya eddaala lya porselini ku bbugumu ery'amaanyi mu reduction (nga 1250–1380 °C); Neklyudova (2017) alaga nti embeera ya reduction mu kyoto n'akatundu ka Fe2O3 bisindika langi y'eddaala okudda ku kiragala (-a*).",
       "st": "Ho tjheswa ha glaze ya porcelain motjhesong o phahameng ka reduction (hoo e ka bang 1250–1380 °C); Neklyudova (2017) o bolela hore maemo a reduction ka hara kiln le mesaletsa ya Fe2O3 di suthisetsa mmala wa glaze ho ya ho o motala (-a*).",
       "ki": "Kũhĩa gwa kĩgarĩrĩrio kĩa posilini na ũrugarĩ mũnene thĩinĩ wa kũnyihia rĩera (ta 1250–1380 °C); Neklyudova (2017) nĩ augaga atĩ mũtaratara wa kũnyihia rĩera riiko-inĩ na tũmũigana tũnini twa Fe2O3 nĩ tũgarũraga rangi wa kĩgarĩrĩrio gũthiĩ na kĩrĩrĩ (-a*).",
-      "ms": "Pembakaran sepuh porselin suhu tinggi dalam penurunan (kira-kira 1250–1380 °C); Neklyudova (2017) menyatakan bahawa keadaan tanur penurunan dan surih Fe2O3 menganjakkan tona sepuh ke arah kehijauan (-a*)."
+      "ms": "Pembakaran sepuh porselin suhu tinggi dalam penurunan (kira-kira 1250–1380 °C); Neklyudova (2017) menyatakan bahawa keadaan tanur penurunan dan surih Fe2O3 menganjakkan tona sepuh ke arah kehijauan (-a*).",
+      "nb": "Glasurbrenning av porselen ved høy temperatur i reduksjon (omtrent 1250–1380 °C). Neklyudova (2017) skriver at reduserende ovnsatmosfære og spor av Fe2O3 trekker glasurens fargetone mot grønnlig (-a*).",
+      "ka": "ფაიფურის მაღალტემპერატურული ჭიქურის გამოწვა აღმდგენ ატმოსფეროში (დაახლოებით 1250–1380 °C). ნეკლიუდოვა (2017) აღნიშნავს, რომ ღუმელის აღმდგენი პირობები და Fe2O3-ის კვალი ჭიქურის ელფერს მომწვანოსკენ ცვლის (-a*)."
     },
     "sources": ["N1", "N2"]
   },
@@ -712,7 +724,9 @@
       "lg": "Obuzito bw'ebirungo bya oxide ebikalu (wt%) eby'eddaala lya porselini ey'ekikolero kya Gzhel MP (ZAO Obyedinenie Gzhel) ebyaloopebwa T. L. Neklyudova (2017), Vestnik GGU Ennamba 6.",
       "st": "Motswako o omileng wa di-oxide (wt%) wa glaze ya tlhahiso ya porcelain ya Gzhel MP (ZAO Obyedinenie Gzhel) o tlalehilweng ke T. L. Neklyudova (2017), Vestnik GGU Nomoro ya 6.",
       "ki": "Mũtambo mũũmũ wa oxide (wt%) wa kĩgarĩrĩrio kĩa posilini gĩa Gzhel MP (ZAO Obyedinenie Gzhel) kĩrĩa kĩarĩrĩirio nĩ T. L. Neklyudova (2017), Vestnik GGU Namba 6.",
-      "ms": "Komposisi oksida kering (% berat) bagi sepuh porselin pengeluaran Gzhel MP (ZAO Obyedinenie Gzhel) yang dilaporkan oleh T. L. Neklyudova (2017), Vestnik GGU No. 6."
+      "ms": "Komposisi oksida kering (% berat) bagi sepuh porselin pengeluaran Gzhel MP (ZAO Obyedinenie Gzhel) yang dilaporkan oleh T. L. Neklyudova (2017), Vestnik GGU No. 6.",
+      "nb": "Tørr oksidsammensetning (vekt-%) av produksjonsporselensglasuren MP (ZAO Obyedinenie Gzhel), oppgitt av T. L. Neklyudova (2017), Vestnik GGU nr. 6.",
+      "ka": "გჟელის საწარმოო ფაიფურის ჭიქურის MP (ZAO Obyedinenie Gzhel) მშრალი ოქსიდური შედგენილობა (წონითი %), მოცემული ტ. ლ. ნეკლიუდოვას მიერ (2017), Vestnik GGU № 6."
     },
     "sources": ["N1"]
   },

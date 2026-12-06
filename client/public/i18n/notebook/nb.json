@@ -1,0 +1,160 @@
+{
+  "home": {
+    "title": "Verkstednotatboken din",
+    "signedInAs": "Logget inn som {email}.",
+    "trying": "Du prøver Glazecalc som {name}. Begynn med en oppskrift.",
+    "welcomeBack": "Fortsett der du slapp.",
+    "welcome": {
+      "heading": "Velkommen til Glazecalc",
+      "text": "Notatboken din er klar. Et godt første steg: skriv inn en glasur du allerede blander, med råvarer og mengder, og se Segerformelen.",
+      "firstRecipe": "Begynn på din første oppskrift",
+      "confirmHeading": "Bekreft e-postadressen din",
+      "confirm": "Bekreft e-postadressen din: vi sendte en lenke til {email}. Tofaktorautentisering trenger den. <account>Kontosiden</account> din kan sende den på nytt.",
+      "confirmText": "Vi sendte en lenke til {email}. Åpne den for å bekrefte at adressen er din: tofaktorautentisering trenger den. <account>Kontosiden</account> din kan sende den på nytt."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Oppskrifter",
+        "text": "Bygg en glasur av råvarer og mengder, se Segerformelen og lagre den."
+      },
+      "import": {
+        "title": "Lim inn oppskrifter",
+        "text": "Lim inn oppskrifter fra et nettsted, et regneark eller notater, kontroller hva som ble lest, og lagre dem."
+      },
+      "blends": {
+        "title": "Blandinger til prøvefliser",
+        "text": "Bland to, tre eller fire av oppskriftene dine til nummererte prøvefliser, med hva du skal veie til hver."
+      },
+      "material": {
+        "title": "Råvarer",
+        "text": "Legg til egne råvarer, fra en kjemisk formel eller en leverandørs analyse."
+      },
+      "additive": {
+        "title": "Tilsetninger og fargestoffer",
+        "text": "Ta vare på fargestoffene og blakningsmidlene du tilsetter i tillegg til en grunnglasur."
+      },
+      "firing": {
+        "title": "Brennlogger",
+        "text": "Noter tider, temperaturer og kjegler for hver brenning."
+      },
+      "notes": {
+        "title": "Notater",
+        "text": "Ta vare på testresultater og alt annet som er verdt å huske."
+      },
+      "advice": {
+        "title": "Glasurråd",
+        "text": "Tips om blanding, glasering og brenning, og dine egne råd."
+      },
+      "guides": {
+        "title": "Veiledninger",
+        "text": "Fra hva en glasur er til hvordan du brenner den, og hvordan alle holdes trygge underveis."
+      },
+      "trash": {
+        "title": "Papirkurv",
+        "text": "Legg tilbake det du har fjernet de siste 30 dagene."
+      },
+      "account": {
+        "title": "Konto og innstillinger",
+        "text": "Innstillinger, passordet ditt, tofaktorautentisering og en nedlasting av alt du har her."
+      },
+      "solve": {
+        "title": "Beregn mot mål",
+        "text": "Skriv inn en Segerformel eller en oksidanalyse og bygg en oppskrift av råvarene du har."
+      },
+      "assistants": {
+        "title": "KI-assistenter",
+        "text": "Koble til Claude, Copilot, Cursor eller Gemini via MCP for å kontrollere kjemi eller lese notatboken din."
+      }
+    },
+    "newHere": "Er Segerformler nytt for deg? <advice>Rådsiden</advice> forklarer det grunnleggende, og <about>Om-siden</about> forteller hvordan Glazecalc virker."
+  },
+  "firing": {
+    "title": "Brennlogger",
+    "lead": "Noter hver brenning: tider, temperaturer, kjegler og notater om ovnen.",
+    "newHeading": "En ny brenning",
+    "titleLabel": "Tittel",
+    "kiln": "Ovn",
+    "date": "Dato",
+    "notes": "Notater",
+    "fieldSelect": "Felt å notere",
+    "addField": "Legg til feltet",
+    "included": "Felt i denne posten",
+    "moveLeft": "Flytt feltet til venstre",
+    "moveRight": "Flytt feltet til høyre",
+    "removeField": "Fjern feltet",
+    "addRow": "Legg til en rad i brenningstabellen",
+    "addRowWhy": "Legg til et felt først.",
+    "recordHeading": "Noter brenningen",
+    "rowActions": "Handlinger for raden",
+    "cell": "{field} rad {row}",
+    "removeRow": "Fjern raden",
+    "save": "Lagre",
+    "storedHeading": "Mine lagrede brenninger",
+    "noneSaved": "Ingen ennå. Lagrede brenninger vises her.",
+    "storedIn": "Brent i {kiln} {date}.",
+    "storedOn": "Brent {date}.",
+    "storedNotes": "Notater: {notes}",
+    "titleMissing": "Gi brenningen en tittel.",
+    "fieldsMissing": "Legg til minst ett felt å notere, for eksempel {example}.",
+    "chooseField": "Velg et felt å legge til, og deretter Legg til feltet.",
+    "fetchFailed": "Det oppstod en feil da informasjonen om brennloggene skulle hentes.",
+    "saved": "Brennloggen ble lagt til på serveren.",
+    "saveFailed": "Feil: forespørselen til serveren mislyktes.",
+    "recipesHeading": "Oppskrifter brent i den",
+    "noRecipes": "Ingen oppskrifter koblet til ennå.",
+    "recipesFailed": "Oppskriftene dine kunne ikke hentes, så ingen kan kobles til nå.",
+    "pickRecipe": "En oppskrift brent i den",
+    "linkRecipe": "Koble til oppskriften",
+    "unlink": "Koble fra",
+    "unlinkRecipe": "Koble fra {title}",
+    "linkFailed": "Koblingen kunne ikke lagres."
+  },
+  "notes": {
+    "title": "Notater",
+    "lead": "Alt annet som er verdt å huske om glasurene dine.",
+    "newHeading": "Et nytt notat",
+    "titleLabel": "Tittel",
+    "content": "Notat",
+    "save": "Lagre",
+    "mineHeading": "Mine lagrede notater",
+    "noneSaved": "Ingen ennå. Lagrede notater vises her.",
+    "titleMissing": "Gi notatet en tittel.",
+    "contentMissing": "Skriv notatet.",
+    "untitled": "Notat uten tittel",
+    "fetchFailed": "Det oppstod en feil da informasjonen om notatene skulle hentes.",
+    "saved": "Notatet ble lagt til på serveren.",
+    "saveFailed": "Feil: forespørselen til serveren mislyktes."
+  },
+  "trash": {
+    "title": "Papirkurv",
+    "lead": "Det du fjerner (oppskrifter, råvarer, tilsetninger, notater, brennlogger og råd), venter her i 30 dager. Legg det tilbake, eller slett det for godt.",
+    "listHeading": "I papirkurven",
+    "none": "Papirkurven er tom.",
+    "untitled": "Uten tittel",
+    "kinds": {
+      "recipes": "Oppskrift",
+      "materials": "Råvare",
+      "additives": "Tilsetning",
+      "notes": "Notat",
+      "firing": "Brennlogg",
+      "advice": "Råd",
+      "other": "Post"
+    },
+    "removedOn": "Fjernet {date}",
+    "goesOn": "Slettes for godt {date}",
+    "byApp": "Fjernet av en tilkoblet app",
+    "putBack": "Legg tilbake",
+    "putBackName": "Legg tilbake {name}",
+    "restored": "La «{name}» tilbake der den var.",
+    "restoredAlready": "«{name}» er allerede lagt tilbake.",
+    "restoreFailed": "«{name}» kunne ikke legges tilbake. Prøv igjen.",
+    "deleted": "Slettet «{name}» for godt.",
+    "empty": "Tøm papirkurven",
+    "emptyQuestion": "Vil du slette {count, plural, one {den # posten} other {alle # postene}} i papirkurven for godt? Dette kan ikke angres.",
+    "emptyYes": "Ja, tøm den",
+    "emptying": "Tømmer …",
+    "emptied": "Papirkurven er tom.",
+    "emptyFailed": "Papirkurven kunne ikke tømmes. Prøv igjen.",
+    "fetchFailed": "Papirkurven kunne ikke lastes inn. Prøv igjen."
+  }
+}

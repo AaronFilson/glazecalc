@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Denne veiledningen vises for brenning til kjegler, slik det er valgt under Innstillinger.",
+    "temperature": "Denne veiledningen vises for brenning etter temperatur, slik det er valgt under Innstillinger.",
+    "showTemperature": "Vis den for brenning etter temperatur",
+    "showCones": "Vis den for brenning til kjegler",
+    "sk": "Denne veiledningen vises for brenning til SK-kjegler (JIS R 8101), slik det er valgt under Innstillinger.",
+    "showSk": "Vis den for brenning til SK-kjegler (JIS R 8101)",
+    "showOrton": "Vis den for brenning til Orton-kjegler"
+  },
+  "notTranslated": "Denne veiledningen er ikke oversatt ennå, så den vises på engelsk.",
+  "sectionInEnglish": "Denne delen er endret siden den ble oversatt, så den vises på engelsk til oversettelsen er oppdatert.",
+  "list": {
+    "title": "Veiledninger",
+    "lead": "Veiledninger på klart språk for nye keramikere: fra hva en glasur er til hvordan du brenner den, og hvordan alle holdes trygge underveis.",
+    "note": "Disse veiledningene samler det produsenter, sikkerhetsmyndigheter og erfarne keramikere publiserer, med kildene på slutten av hver. De er et utgangspunkt, ikke en erstatning for sikkerhetsdatabladene til råvarene dine, bruksanvisningen til ovnen din eller lokale regler.",
+    "glazingBasics": {
+      "title": "Glasering fra grunnen av",
+      "text": "Hva en glasur er, hvordan den smelter, og alle ordene du møter i en oppskrift eller på en sekk, forklart."
+    },
+    "makingAGlaze": {
+      "title": "Slik lager du en glasur",
+      "text": "Kjøpe, oppbevare, veie, blande og sikte en glasur, og deretter teste den og føre notater."
+    },
+    "safeMixing": {
+      "title": "Trygg blanding og ventilasjon",
+      "text": "Støv, åndedrettsvern, rengjøring, råvarene som krever mest forsiktighet, og avtrekk fra ovnen."
+    },
+    "homeSafety": {
+      "title": "Ikke forgift familien din",
+      "text": "Keramikk hjemme med barn og kjæledyr: oppbevaring, støv, ovnen, og hva du gjør hvis noe blir svelget."
+    },
+    "firing": {
+      "title": "Brenne en enkel keramikkovn",
+      "text": "Kjegler, Kiln-Sitter og manuelle brytere, med brennkurver for råbrenning og glasurbrenning."
+    },
+    "learnWithJohnBritt": {
+      "title": "Lær med John Britts gratis glasurkurs",
+      "text": "Hans gratis videokurs på YouTube, enhet for enhet, med veiledningene våre å lese og øvelser å prøve i Glazecalc. På engelsk."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Undervise i glasurberegning",
+      "text": "6 økter for en klasse eller studiegruppe, fra trekomponentfliser til Segerformelen regnet begge veier, med arbeidsark til utskrift."
+    }
+  },
+  "more": "Flere veiledninger",
+  "related": {
+    "heading": "Oppslagssider",
+    "cones": {
+      "title": "Kjegletabell",
+      "text": "Orton- og SK-kjegler med temperaturene i °C og °F, og hvor hvert tall kommer fra."
+    },
+    "materials": {
+      "title": "Standardråvarer",
+      "text": "Hver råvare i biblioteket med oksidanalyse, bidrag til Segerformelen og farer."
+    },
+    "famous": {
+      "title": "Kjente glasurer",
+      "text": "Glasurer som er kjent over hele verden, hver laget av sine tradisjonelle lokale råvarer, med Segerformel og en versjon laget av råvarene som selges der du er."
+    }
+  },
+  "contents": "På denne siden",
+  "poison": {
+    "numbersFor": "Numre for",
+    "choose": "Velg land eller region",
+    "label": "Hvem du ringer i {region}",
+    "caption": "Hvem du ringer i {region} (numrene kontrollert {date})",
+    "for": "Gjelder",
+    "call": "Ring",
+    "notes": "Åpningstider og merknader",
+    "emergency": "En nødsituasjon: bevisstløs, puster ikke, krampeanfall",
+    "poisonAdvice": "{who, select, children {Giftinformasjon: {name} (bare for barn)} other {Giftinformasjon: {name}}}",
+    "or": "eller {number}",
+    "orCall": "eller <link>{number}</link>",
+    "online": "På nett: <link>{name}</link>.",
+    "poisonAdviceNone": "Giftinformasjon",
+    "noLine": "Vi kunne ikke bekrefte en offentlig giftinformasjon her. Ring legen din, eller nødnummeret hvis det haster.",
+    "medicalAdvice": "Medisinske råd: {name}",
+    "animals": "Dyr: {name}",
+    "animalsNone": "Dyr",
+    "vet": "Ring veterinæren din.",
+    "checkedOn": "Kontrollert:",
+    "choosePrompt": "Velg land eller region for å se hvem du ringer der.",
+    "ministry": "Helsedepartementets side: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "egenvekt {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz per britisk pint ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Butikker i",
+    "label": "Butikker i {region}",
+    "caption": "Noen butikker som selger glasurråvarer i {region} (kontrollert {date})",
+    "nearbyCaption": "Butikker andre steder som sier at de leverer til {region} (kontrollert {date})",
+    "shop": "Butikk",
+    "sells": "Selger",
+    "packs": "Pakninger vi så",
+    "seen": "Råvarer vi så, med butikkens navn",
+    "what": {
+      "materials": "glasurråvarer",
+      "frits": "fritter",
+      "oxides": "oksider",
+      "stains": "fargelegemer",
+      "clays": "leire",
+      "glazes": "ferdige glasurer",
+      "kilns": "keramikkovner"
+    },
+    "none": "Vi fant ingen butikk som selger glasurråvarer i {region}.",
+    "unknown": "Vi har ikke sett etter butikker i {region} ennå.",
+    "choosePrompt": "Velg land eller region for å se butikker der."
+  },
+  "silica": {
+    "limitIn": "Grenseverdi i",
+    "label": "Grenseverdien for silika i {region}",
+    "caption": "Grenseverdien på arbeidsplassen for respirabelt krystallinsk silika i {region}, et 8-timers gjennomsnitt (kontrollert {date})",
+    "captionControl": "Målestokken for respirabelt krystallinsk silika i luften i et arbeidsområde i {region} (kontrollert {date})",
+    "both": "Kvarts og kristobalitt",
+    "freeSilica": "Fri silika",
+    "quartz": "Kvarts",
+    "cristobalite": "Kristobalitt",
+    "actionLevel": "Tiltaksverdi",
+    "formula": "Kontrollkonsentrasjon, der Q er den frie silikaen i støvet, i %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Grenseverdi for respirabel kvarts, der Q er silikaen (SiO₂) i støvet, i %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kvarts, for støv som bare er kvarts",
+    "cristobaliteAll": "Kristobalitt, for støv som bare er kristobalitt",
+    "allFree": "Kontrollkonsentrasjon for støv som bare er fri silika",
+    "bandFromTo": "Støv med {from} % til {to} % fri silika (SiO₂)",
+    "bandOverTo": "Støv med mer enn {from} % og opptil {to} % fri silika",
+    "bandAbove": "Støv med mer enn {from} % fri silika",
+    "untilDate": "Til {date}",
+    "fromDate": "Fra {date}",
+    "beforeFormula": "Grenseverdi for respirabelt støv, der Q er den krystallinske silikaen i det, i %",
+    "beforeAll": "For støv som bare er krystallinsk silika",
+    "recommended": "Anbefalt av {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "En bindende grenseverdi.",
+      "indicative": "En veiledende grenseverdi: en retningsverdi, ikke et lovfestet tak.",
+      "assessment": "Et vurderingskriterium, ikke en bindende grenseverdi.",
+      "control": "En kontrollkonsentrasjon (管理濃度): målestokken for å vurdere luften i et arbeidsområde ut fra målinger der, ikke en grense for hva én person puster inn."
+    },
+    "setBy": "Fastsatt i <link>{law}</link>.",
+    "from": "Den gjelder fra {date}.",
+    "beforeSetBy": "Inntil da er grenseverdien fastsatt i <link>{law}</link>.",
+    "lowerThanEu": "Lavere enn EUs bindende grenseverdi på {value} mg/m³.",
+    "sameAsEu": "Den samme som EUs bindende grenseverdi.",
+    "recommendedBy": "{abbr} ({by}) anbefaler denne verdien i sin <link>{title}</link>. Den er ikke lov.",
+    "respirators": "Støvmasker selges her etter klasse: {everyday} for glasurstøv, eller {higher} for bedre beskyttelse (<link>de offisielle klassene</link>).",
+    "unknown": "Vi kunne ikke bekrefte den nasjonale grenseverdien i {region}. EUs bindende grenseverdi på {value} mg/m³ gjelder i alle medlemsland.",
+    "noData": "Vi har ikke bekreftet grenseverdien i {region} ennå.",
+    "statesLabel": "Grenseverdier fastsatt av delstater i {region}",
+    "statesCaption": "Grenseverdier noen delstater har fastsatt for støv som inneholder kvarts, der Q er kvartsen i støvet, i %. Vi har bare lest dem i kopier publisert av andre, så de er ikke bekreftet (kontrollert {date}).",
+    "state": "Delstat",
+    "respirableDust": "Respirabelt støv",
+    "totalDust": "Totalstøv",
+    "cutOff": "Kuttet bort i kopien vi leste",
+    "stateSetBy": "{area}: fastsatt i <link>{law}</link>.",
+    "agency": "Den nasjonale myndigheten for arbeidsmiljø: <link>{name}</link>.",
+    "agencySilica": "Myndighetens <link>side om silika</link>.",
+    "choosePrompt": "Velg land eller region for å se grenseverdien der."
+  },
+  "food": {
+    "rulesIn": "Regler i",
+    "label": "Grenser for keramikk i {region}",
+    "caption": "Hva en brent gjenstand kan avgi i den lovpålagte testen, i {region} (kontrollert {date})",
+    "article": "Type gjenstand",
+    "lead": "Bly",
+    "cadmium": "Kadmium",
+    "category": {
+      "flat": "Gjenstander som ikke kan fylles, eller som ikke er dypere enn 25 mm",
+      "fillable": "Andre gjenstander som kan fylles",
+      "cooking": "Kokekar av alle størrelser; emballasje og lagringsbeholdere over 3 L",
+      "rimBand": "Kanten på en gjenstand å drikke av: et bånd på 2 cm, innvendig og utvendig",
+      "rimArticle": "Kanten på en gjenstand å drikke av: et bånd på 20 mm på utsiden fra øvre kant, per gjenstand",
+      "flatware": "Flatgods, ikke dypere enn 25 mm",
+      "smallHollow": "Lite hulgods, under 1,1 L, unntatt kopper og krus",
+      "cups": "Kopper og krus",
+      "largeHollow": "Stort hulgods, 1,1 L eller mer, unntatt mugger",
+      "pitchers": "Mugger",
+      "auSmall": "Kopper, krus, kanner, boller, tekanner og annet servise under 1100 mL",
+      "auLarge": "Det samme, 1100 mL eller mer",
+      "auPlates": "Tallerkener, tefat og lignende servise",
+      "auCooking": "Kokekar",
+      "jpFlat": "Gjenstander som ikke kan fylles, eller som er mindre enn 2,5 cm dype",
+      "jpSmall": "Andre gjenstander under 1,1 L, ikke til matlaging",
+      "jpLarge": "Andre gjenstander fra 1,1 L til under 3 L, ikke til matlaging",
+      "jpStorage": "Andre gjenstander på 3 L eller mer, ikke til matlaging",
+      "jpCooking": "Kokekar, 2,5 cm dype eller mer",
+      "krFlat": "Gjenstander som ikke kan fylles, eller som er mindre enn 2,5 cm dype",
+      "krSmall": "Andre gjenstander som kan fylles, under 1,1 L",
+      "krMedium": "Andre gjenstander som kan fylles, fra 1,1 L til under 3 L",
+      "krStorage": "Andre gjenstander som kan fylles, 3 L eller mer",
+      "krCooking": "Kokekar, til oppvarming av mat",
+      "twFlat": "Gjenstander som ikke kan fylles, eller som ikke er mer enn 2,5 cm dype",
+      "twSmall": "Gjenstander mer enn 2,5 cm dype, opptil 1,1 L",
+      "twLarge": "Gjenstander mer enn 2,5 cm dype, over 1,1 L",
+      "myFlat": "Flatgods",
+      "mySmall": "Lite hulgods",
+      "myLarge": "Stort hulgods",
+      "myCooking": "Kokekar",
+      "idFlat": "Gjenstander som ikke er mer enn 25 mm dype innvendig",
+      "idSmall": "Gjenstander mer enn 25 mm dype innvendig, under 1100 mL",
+      "idLarge": "Gjenstander mer enn 25 mm dype innvendig, 1100 mL eller mer",
+      "thFlat": "Gjenstander som ikke er mer enn 25 mm dype",
+      "thSmall": "Gjenstander mer enn 25 mm dype, under 1,1 L",
+      "thLarge": "Gjenstander mer enn 25 mm dype, 1,1 L eller mer",
+      "thInfant": "Beholdere til mat for spedbarn opptil 12 måneder",
+      "thCooking": "Kokekar, laget for å tåle varmen ved matlaging",
+      "vnFlat": "Grunne gjenstander, til å holde eller lage mat i",
+      "vnSmall": "Dype gjenstander til å holde mat, under 1100 mL",
+      "vnMedium": "Dype gjenstander til å holde mat, fra 1100 mL til under 3000 mL",
+      "vnStorage": "Dype gjenstander til å holde mat, 3000 mL eller mer",
+      "vnCooking": "Dype gjenstander til matlaging",
+      "vnCups": "Kopper og små boller",
+      "cnFlat": "Flatgods, 25 mm dypt eller mindre",
+      "cnSmall": "Lite hulgods, under 1,1 L, unntatt kopper",
+      "cnLarge": "Stort hulgods, fra 1,1 L til under 3 L",
+      "cnStorage": "Oppbevaringskrukker, 3 L eller mer",
+      "cnCups": "Kopper, til vann eller drikke",
+      "cnCooking": "Kokekar, til oppvarming av mat",
+      "eaeuLarge": "Stort hulgods, 1,1 L eller mer",
+      "eaeuStorage": "Dype oppbevaringskar"
+    },
+    "judged": {
+      "average": "gjennomsnitt av 6 gjenstander",
+      "each": "hvilken som helst av 6",
+      "averageOf": "gjennomsnitt av {count} gjenstander",
+      "eachOf": "hvilken som helst av {count}"
+    },
+    "euRules": "EUs regler gjelder her.",
+    "law": "Fastsatt i <link>{law}</link>.",
+    "inForce": "I kraft fra {date}.",
+    "atMost": "En gjenstand består hvis den ikke avgir mer enn grensen: loven sier «høyst».",
+    "ppm": "ppm betyr her milligram per liter testløsning (mg/L).",
+    "unknown": "Vi har ikke bekreftet reglene i {region} ennå.",
+    "none": "Det finnes ingen lov i {region} som setter grenser for hvor mye bly og kadmium en brent gjenstand kan avgi (kontrollert {date}).",
+    "noneSource": "Kilde: <link>{law}</link>.",
+    "choosePrompt": "Velg land eller region for å se reglene der."
+  },
+  "equivalents": {
+    "buyingIn": "Kjøper i",
+    "label": "{library, select, US {Tilsvarende råvarer som selges i USA} UK {Tilsvarende råvarer som selges i Storbritannia} EU {Tilsvarende råvarer som selges i EU} JP {Tilsvarende råvarer som selges i Japan} other {Tilsvarende råvarer som selges i Australia og New Zealand}}",
+    "caption": "{library, select, US {Råvarer som ikke selges i USA, hver med den nærmeste som selges der} UK {Råvarer som ikke selges i Storbritannia, hver med den nærmeste som selges der} EU {Råvarer som ikke selges i EU, hver med den nærmeste som selges der} JP {Råvarer som ikke selges i Japan, hver med den nærmeste som selges der} other {Råvarer som ikke selges i Australia og New Zealand, hver med den nærmeste som selges der}}",
+    "material": "I en oppskrift",
+    "soldIn": "Selges i",
+    "closest": "{library, select, US {Nærmeste som selges i USA} UK {Nærmeste som selges i Storbritannia} EU {Nærmeste som selges i EU} JP {Nærmeste som selges i Japan} other {Nærmeste som selges i Australia og New Zealand}}",
+    "apart": "avviker med {grams} g per 100 g",
+    "noneClose": "Ingenting innenfor 15 g per 100 g: sammenlign etter kjemi.",
+    "loading": "Laster inn biblioteket …",
+    "failed": "Biblioteket kunne ikke lastes inn. Prøv igjen senere.",
+    "choosePrompt": "Velg land eller region for å se hva som selges der."
+  },
+  "stull": {
+    "title": "Stull-diagram: silisiumdioksid mot aluminiumoksid i Segerformelen",
+    "regions": {
+      "unfused": "usmeltet",
+      "matte": "matt",
+      "semi-matte": "halvmatt",
+      "bright": "blank",
+      "underfired": "underbrent",
+      "crazed": "krakelert"
+    },
+    "keyBright": "Prikket linje: der Stulls glasurer var blankest.",
+    "keyCrazed": "Skravering: der de krakelerte.",
+    "note": "En veiledning, ikke en forutsigelse. R. T. Stull (Transactions of the American Ceramic Society, 1912) brente til omtrent kjegle 11 med flussmidlene låst til 0,3 K₂O og 0,7 CaO; andre flussmidler og brenninger flytter områdene, og en glasur som bare er matt fordi den ble underbrent, kan likevel havne i det blanke området. Områdene er tegnet slik Glazy tegner dem.",
+    "inGuide": "Silisiumdioksid (SiO₂) bortover, fra omtrent 1 til 7, og aluminiumoksid (Al₂O₃) oppover, fra 0 til 1, begge fra Segerformelen. Kiler vifter ut fra venstre: usmeltet øverst til venstre, så matt, så halvmatt. Delen uten skyggelegging til høyre for dem er blank, og den prikkede linjen der er hvor Stulls glasurer var blankest. Underbrent er nederst til høyre, med lite aluminiumoksid og mye silisiumdioksid. Skraveringen, lavt i diagrammet og langs venstre side, er der testene hans krakelerte."
+  }
+}
