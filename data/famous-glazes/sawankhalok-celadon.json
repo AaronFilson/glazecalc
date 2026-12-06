@@ -100,7 +100,10 @@
     "ki": "Seladoni ya Sawankhalok",
     "ms": "Seladon Sawankhalok",
     "nb": "Sawankhalok-celadon",
-    "ka": "სავანხალოკის სელადონი"
+    "ka": "სავანხალოკის სელადონი",
+    "be": "Саванкхалокскі селадон",
+    "bs": "Seladon iz Sawankhaloka",
+    "mk": "Селадон од Саванкалок"
   },
   "native": {
     "name": "สังคโลก",
@@ -205,7 +208,10 @@
     "ki": "Kũndũ kwa mariko ma Si Satchanalai (Sawankhalok) na Sukhothai, Gĩcigo kĩa Sukhothai, Thailand",
     "ms": "Kompleks tanur Si Satchanalai (Sawankhalok) dan Sukhothai, Wilayah Sukhothai, Thailand",
     "nb": "Ovnskompleksene i Si Satchanalai (Sawankhalok) og Sukhothai, Sukhothai-provinsen, Thailand",
-    "ka": "სი-სატჩანალაის (სავანხალოკის) და სუკოთაის ღუმელების კომპლექსები, სუკოთაის პროვინცია, ტაილანდი"
+    "ka": "სი-სატჩანალაის (სავანხალოკის) და სუკოთაის ღუმელების კომპლექსები, სუკოთაის პროვინცია, ტაილანდი",
+    "be": "Печныя комплексы Сі-Сатчаналаі (Саванкхалок) і Сукхатай, правінцыя Сукхатай, Тайланд",
+    "bs": "Kompleksi peći Si Satchanalai (Sawankhalok) i Sukhothai, pokrajina Sukhothai, Tajland",
+    "mk": "Комплексите на печки Си Сатчаналаи (Саванкалок) и Сукотаи, провинција Сукотаи, Тајланд"
   },
   "period": {
     "en": "Sukhothai to early Ayutthaya period, about 14th–16th centuries",
@@ -306,7 +312,10 @@
     "ki": "Kuma ihinda rĩa Sukhothai nginya kĩambĩrĩria kĩa ihinda rĩa Ayutthaya, ta karine ya 14–16",
     "ms": "Zaman Sukhothai hingga awal Ayutthaya, kira-kira abad ke-14 hingga ke-16",
     "nb": "Sukhothai- til tidlig Ayutthaya-tid, omtrent 1300–1500-tallet",
-    "ka": "სუკოთაის პერიოდიდან ადრეულ აიუთაიამდე, დაახლოებით XIV–XVI საუკუნეები"
+    "ka": "სუკოთაის პერიოდიდან ადრეულ აიუთაიამდე, დაახლოებით XIV–XVI საუკუნეები",
+    "be": "Ад перыяду Сукхатай да ранняга перыяду Аютая, каля XIV–XVI ст.",
+    "bs": "Od doba Sukhothai do ranog doba Ayutthaya, oko 14. – 16. stoljeća",
+    "mk": "Од периодот Сукотаи до раниот период Ајутаја, околу 14 – 16 век"
   },
   "summary": {
     "en": "The high-fired, pooled sea-green to olive-green celadon glaze of Thai Sawankhalok (Si Satchanalai) stoneware, traditionally compounded from local wood ash and iron-bearing regional clays and fired in reduction in cross-draft bank kilns. This recipe follows the contemporary Thai wood-ash celadon formula CG25-20 published in Chiang Mai Journal of Science (2025) using Lampang kaolin and wood ash with a 1% iron addition.",
@@ -407,7 +416,10 @@
     "ki": "Girezi ya seladoni ĩrĩa ĩhĩagio na ũrugarĩ mũnene, ĩkonganĩra marima-inĩ na rangi wa ngirini ya iria nginya ngirini ya mũzeituni wa indo cia mahiga cia Sawankhalok (Si Satchanalai) cia Thailand, ĩrĩa kĩndũire yathondekagwo kuuma mũhu wa mĩtĩ wa kũu na rĩũmba rĩa gĩcigo rĩrĩ na cuma na ĩkahĩhio na kũnyihia rĩera mariko-inĩ ma mĩtĩrĩro marĩ na rĩera rĩkĩranagĩra. Mũtaratara ũyũ ũrũmagĩrĩra fomula ya mahinda maya ya Thailand ya seladoni ya mũhu wa mĩtĩ CG25-20 ĩrĩa yacabirio thĩinĩ wa Chiang Mai Journal of Science (2025) ĩkĩhũthĩra kaolin ya Lampang na mũhu wa mĩtĩ hamwe na wongereri wa 1% wa cuma.",
     "ms": "Sepuh seladon suhu tinggi berwarna hijau laut hingga hijau zaitun yang bertakung daripada tembikar batu Sawankhalok (Si Satchanalai) Thailand, secara tradisinya dirumus daripada abu kayu tempatan dan tanah liat serantau yang mengandungi besi serta dibakar dalam penurunan di dalam tanur tebing aliran melintang. Resipi ini mengikut formula seladon abu kayu kontemporari Thailand CG25-20 yang diterbitkan dalam Chiang Mai Journal of Science (2025) menggunakan kaolin Lampang dan abu kayu dengan tambahan 1% besi.",
     "nb": "Den høybrente celadonglasuren fra Sawankhalok (Si Satchanalai) i Thailand, sjøgrønn til olivengrønn der den samler seg, på steingods. Den ble tradisjonelt satt sammen av lokal treaske og jernholdig leire fra regionen og brent i reduksjon i skråningsovner med tverrtrekk. Denne oppskriften følger den moderne thailandske treaske-celadonformelen CG25-20, publisert i Chiang Mai Journal of Science (2025), med Lampang-kaolin og treaske og et tillegg på 1 % jern.",
-    "ka": "ტაილანდური სავანხალოკის (სი-სატჩანალაის) ქვის კერამიკის მაღალტემპერატურული სელადონის ჭიქური, რომელიც ჩაღრმავებებში გროვდება და ზღვისფერ-მწვანიდან ზეთისხილისფერ-მწვანემდე ფერს იძლევა. ტრადიციულად მას ადგილობრივი ხის ნაცრისა და რეგიონის რკინის შემცველი თიხებისგან ადგენდნენ და აღმდგენ ატმოსფეროში, განივი წევის ფერდობის ღუმელებში წვავდნენ. ეს რეცეპტი მისდევს თანამედროვე ტაილანდურ ხის ნაცრის სელადონის ფორმულას CG25-20, გამოქვეყნებულს ჟურნალში Chiang Mai Journal of Science (2025), ლამპანგის კაოლინითა და ხის ნაცრით, 1% რკინის დანამატით."
+    "ka": "ტაილანდური სავანხალოკის (სი-სატჩანალაის) ქვის კერამიკის მაღალტემპერატურული სელადონის ჭიქური, რომელიც ჩაღრმავებებში გროვდება და ზღვისფერ-მწვანიდან ზეთისხილისფერ-მწვანემდე ფერს იძლევა. ტრადიციულად მას ადგილობრივი ხის ნაცრისა და რეგიონის რკინის შემცველი თიხებისგან ადგენდნენ და აღმდგენ ატმოსფეროში, განივი წევის ფერდობის ღუმელებში წვავდნენ. ეს რეცეპტი მისდევს თანამედროვე ტაილანდურ ხის ნაცრის სელადონის ფორმულას CG25-20, გამოქვეყნებულს ჟურნალში Chiang Mai Journal of Science (2025), ლამპანგის კაოლინითა და ხის ნაცრით, 1% რკინის დანამატით.",
+    "be": "Высокатэмпературная селадонавая паліва ад марска-зялёнага да аліўкава-зялёнага колеру, якая збіраецца ў паглыбленнях, на тайскай каменнай кераміцы Саванкхалока (Сі-Сатчаналаі); традыцыйна яе складалі з мясцовага драўнянага попелу і рэгіянальных глін з жалезам і абпальвалі ў аднаўленчай атмасферы ў печах з папярочнай цягай, убудаваных у схіл. Гэты рэцэпт ідзе за сучаснай тайскай формулай селадону на драўняным попеле CG25-20, апублікаванай у Chiang Mai Journal of Science (2025), з каалінам з Лампанга і драўняным попелам з дадаткам 1 % жалеза.",
+    "bs": "Seladonska glazura pečena na visokoj temperaturi, morskozelena do maslinasto zelena, koja se skuplja u udubljenjima, na tajlandskoj kamenini iz Sawankhaloka (Si Satchanalai), tradicionalno sastavljena od lokalnog drvenog pepela i regionalnih glina koje sadrže željezo i pečena u redukciji u pećima s poprečnim plamenom, ukopanim u obalu. Ovaj recept slijedi savremenu tajlandsku formulu seladona od drvenog pepela CG25-20, objavljenu u časopisu Chiang Mai Journal of Science (2025), s kaolinom iz Lampanga i drvenim pepelom, uz dodatak 1% željeza.",
+    "mk": "Високо печената селадон глазура, од морско зелена до маслинесто зелена, собрана во вдлабнатините, на тајландската каменина од Саванкалок (Си Сатчаналаи), традиционално составена од локална дрвена пепел и регионални глини што содржат железо и печена во редукција во печки со попречна промаја, вкопани во брегот. Овој рецепт ја следи современата тајландска формула за селадон од дрвена пепел CG25-20, објавена во Chiang Mai Journal of Science (2025), со каолин од Лампанг и дрвена пепел и со додаток од 1 % железо."
   },
   "safety": {
     "en": "Traditional Sawankhalok celadon is a lead-free, high-fired calcium-silicate wood-ash glaze. Dry wood ash is caustic and clays contain crystalline silica; wear gloves, eye protection, and a respirator when weighing dry materials, and mix wet.",
@@ -508,7 +520,10 @@
     "ki": "Celadon ya kĩndũire ya Sawankhalok nĩ glaze ya mũhu wa ngũ ya calcium-silicate ĩtarĩ na lead (Pb) ĩcinagwo na ũrugarĩ mũnene. Mũhu mũũmũ wa ngũ nĩũhĩagia rũũa (caustic) na marĩũmba marĩ na silica ya kristali; wĩkĩre glavu, kĩgitĩri kĩa maitho na mask ya kũhũhia (respirator) rĩrĩa ũrathima indo nyũmũ, na ũtukanĩrie na maaĩ.",
     "ms": "Seladon Sawankhalok tradisional ialah sepuh abu kayu kalsium silikat suhu tinggi yang bebas plumbum. Abu kayu kering bersifat kaustik dan tanah liat mengandungi silika kristalin; pakai sarung tangan, pelindung mata dan respirator semasa menimbang bahan kering, serta bancuh secara basah.",
     "nb": "Tradisjonell Sawankhalok-celadon er en blyfri, høybrent treaskeglasur av kalsiumsilikat. Tørr treaske er etsende, og leire inneholder krystallinsk silika. Bruk hansker, øyevern og åndedrettsvern når du veier tørre råvarer, og bland vått.",
-    "ka": "სავანხალოკის ტრადიციული სელადონი უტყვიო, მაღალტემპერატურული კალციუმ-სილიკატური ხის ნაცრის ჭიქურია. მშრალი ხის ნაცარი მწვავე ტუტეა, ხოლო თიხები შეიცავს კრისტალურ სილიციუმის დიოქსიდს; მშრალი მასალების აწონვისას ატარეთ ხელთათმანები, თვალის დაცვა და რესპირატორი, და შეურიეთ სველად."
+    "ka": "სავანხალოკის ტრადიციული სელადონი უტყვიო, მაღალტემპერატურული კალციუმ-სილიკატური ხის ნაცრის ჭიქურია. მშრალი ხის ნაცარი მწვავე ტუტეა, ხოლო თიხები შეიცავს კრისტალურ სილიციუმის დიოქსიდს; მშრალი მასალების აწონვისას ატარეთ ხელთათმანები, თვალის დაცვა და რესპირატორი, და შეურიეთ სველად.",
+    "be": "Традыцыйны саванкхалокскі селадон — бяссвінцовая высокатэмпературная кальцыева-сілікатная паліва на драўняным попеле. Сухі драўняны попел едкі, а гліны ўтрымліваюць крышталічны крэменязём; насіце пальчаткі, сродкі аховы вачэй і рэспіратар, калі ўзважваеце сухія матэрыялы, і змешвайце мокрым спосабам.",
+    "bs": "Tradicionalni seladon iz Sawankhaloka je bezolovna kalcij-silikatna glazura od drvenog pepela, pečena na visokoj temperaturi. Suhi drveni pepeo je nagrizajući, a gline sadrže kristalni silicij-dioksid; nosite rukavice, zaštitu za oči i zaštitnu masku kada vagate suhe sirovine i miješajte mokro.",
+    "mk": "Традиционалниот селадон од Саванкалок е безоловна, високо печена калциумово-силикатна глазура од дрвена пепел. Сувата дрвена пепел е каустична, а глините содржат кристален силициум диоксид; носете ракавици, заштита за очите и заштитна маска кога мерите суви суровини, и мешајте на влажно."
   },
   "firing": {
     "cone": "8–10",
@@ -613,7 +628,10 @@
       "ki": "Mariko ma tene ma Si Satchanalai maahĩagia seladoni cia Sawankhalok na kũnyihia rĩera ta 1200–1280 °C; Dechboon na arutani hamwe nake (2025) maahĩhire fomula CG25-20 kĩrĩ 1250 °C na kũnyihia rĩera.",
       "ms": "Tanur bersejarah Si Satchanalai membakar seladon Sawankhalok dalam penurunan sekitar 1200–1280 °C; Dechboon et al. (2025) membakar formula CG25-20 pada 1250 °C dalam penurunan.",
       "nb": "De historiske ovnene i Si Satchanalai brente Sawankhalok-celadon i reduksjon ved rundt 1200–1280 °C. Dechboon mfl. (2025) brente formel CG25-20 ved 1250 °C i reduksjon.",
-      "ka": "სი-სატჩანალაის ისტორიული ღუმელები სავანხალოკის სელადონებს აღმდგენ ატმოსფეროში, დაახლოებით 1200–1280 °C-ზე წვავდნენ; დეჩბუნმა და სხვ. (2025) ფორმულა CG25-20 1250 °C-ზე, აღმდგენ ატმოსფეროში გამოწვეს."
+      "ka": "სი-სატჩანალაის ისტორიული ღუმელები სავანხალოკის სელადონებს აღმდგენ ატმოსფეროში, დაახლოებით 1200–1280 °C-ზე წვავდნენ; დეჩბუნმა და სხვ. (2025) ფორმულა CG25-20 1250 °C-ზე, აღმდგენ ატმოსფეროში გამოწვეს.",
+      "be": "Гістарычныя печы Сі-Сатчаналаі абпальвалі саванкхалокскія селадоны ў аднаўленчай атмасферы пры каля 1200–1280 °C; Dechboon et al. (2025) абпальвалі формулу CG25-20 пры 1250 °C у аднаўленчай атмасферы.",
+      "bs": "Historijske peći u Si Satchanalaiju pekle su seladone iz Sawankhaloka u redukciji na oko 1200 – 1280 °C; Dechboon i sar. (2025) pekli su formulu CG25-20 na 1250 °C u redukciji.",
+      "mk": "Историските печки во Си Сатчаналаи ги печеле селадоните од Саванкалок во редукција на околу 1200 – 1280 °C; Dechboon et al. (2025) ја печеле формулата CG25-20 на 1250 °C во редукција."
     },
     "sources": ["D1", "K1"]
   },
@@ -734,7 +752,10 @@
       "ki": "Ĩrutĩtwo kuuma kũrĩ Dechboon na arutani hamwe nake (2025), fomula CG25-20: 50 wt% mũhu wa mũtĩ wa longan, 30 wt% kaolin ya Lampang na 20 wt% matigari ma kaolin ya Lampang, hamwe na 1 wt% rĩũmba rũtune rwa San Kamphaeng ta rangi wa cuma (1250 °C, kũnyihia rĩera). Ĩhũthagĩra Lampang Kaolin harĩ gĩcunjĩ kĩa 50 wt% kĩa kaolin hamwe na Wood Ash (average of six) ya thĩinĩ wa mũthithũ na 1% red iron oxide kũrũgamĩrĩra mũhu wa mĩtĩ wa kũu na rĩũmba rũtune rĩrĩa kũrĩ na wetereri wa mabuku ma XRF marĩ hingũre ma indo icio igĩrĩ. Nĩ ĩtarĩtwo, ndĩanahĩhio kũgerio; hĩhia mataira ma kũgeria mbere ya kũhũthĩra.",
       "ms": "Diadaptasi daripada Dechboon et al. (2025), formula CG25-20: 50% berat abu kayu longan, 30% berat kaolin Lampang dan 20% berat sisa kaolin Lampang, ditambah 1% berat tanah liat merah San Kamphaeng sebagai pewarna besi (1250 °C, penurunan). Menggunakan kaolin Lampang bagi pecahan 50% berat kaolin bersama bahan pustaka Wood Ash (purata enam jenis) dan 1% oksida besi merah untuk mewakili abu kayu dan tanah liat merah tempatan sementara menunggu jadual XRF akses terbuka bagi kedua-dua bahan tersebut. Dikira sahaja, belum diuji bakar lagi; bakar jubin ujian sebelum digunakan.",
       "nb": "Tilpasset fra Dechboon mfl. (2025), formel CG25-20: 50 vekt-% aske av longanved, 30 vekt-% Lampang-kaolin og 20 vekt-% kaolinavfall fra Lampang, pluss 1 vekt-% rød leire fra San Kamphaeng som jernfargestoff (1250 °C, reduksjon). Bruker Lampang Kaolin for kaolinandelen på 50 vekt-%, sammen med bibliotekets Wood Ash (gjennomsnitt av seks) og 1 % rødt jernoksid i stedet for den lokale treasken og den røde leiren, til åpent tilgjengelige XRF-tabeller for disse to råvarene foreligger. Beregnet, ennå ikke prøvebrent: brenn prøvefliser før bruk.",
-      "ka": "ადაპტირებულია დეჩბუნისა და სხვ. (2025) ფორმულიდან CG25-20: 50% (წონით) ლონგანის ხის ნაცარი, 30% (წონით) ლამპანგის კაოლინი და 20% (წონით) ლამპანგის კაოლინის ნარჩენი, პლუს 1% (წონით) სან-კამფენგის წითელი თიხა რკინის საღებარად (1250 °C, აღმდგენი ატმოსფერო). კაოლინის 50%-იანი (წონით) წილისთვის გამოყენებულია Lampang Kaolin, ბიბლიოთეკის Wood Ash-თან (ექვსის საშუალო) და 1% რკინის წითელ ოქსიდთან ერთად, ადგილობრივი ხის ნაცრისა და წითელი თიხის ნაცვლად, სანამ ამ ორი მასალის XRF ცხრილები ღია წვდომაში გამოჩნდება. გამოთვლილია, ჯერ არ არის საცდელად გამომწვარი: გამოყენებამდე გამოწვით საცდელი ფილები."
+      "ka": "ადაპტირებულია დეჩბუნისა და სხვ. (2025) ფორმულიდან CG25-20: 50% (წონით) ლონგანის ხის ნაცარი, 30% (წონით) ლამპანგის კაოლინი და 20% (წონით) ლამპანგის კაოლინის ნარჩენი, პლუს 1% (წონით) სან-კამფენგის წითელი თიხა რკინის საღებარად (1250 °C, აღმდგენი ატმოსფერო). კაოლინის 50%-იანი (წონით) წილისთვის გამოყენებულია Lampang Kaolin, ბიბლიოთეკის Wood Ash-თან (ექვსის საშუალო) და 1% რკინის წითელ ოქსიდთან ერთად, ადგილობრივი ხის ნაცრისა და წითელი თიხის ნაცვლად, სანამ ამ ორი მასალის XRF ცხრილები ღია წვდომაში გამოჩნდება. გამოთვლილია, ჯერ არ არის საცდელად გამომწვარი: გამოყენებამდე გამოწვით საცდელი ფილები.",
+      "be": "Адаптавана паводле Dechboon et al. (2025), формула CG25-20: 50 мас. % попелу дрэва лонган, 30 мас. % кааліну з Лампанга і 20 мас. % адходаў кааліну з Лампанга, а таксама 1 мас. % чырвонай гліны з Сан-Кампхэнга як фарбавальніка з жалезам (1250 °C, аднаўленне). Для 50 мас. % кааліну выкарыстаны Lampang Kaolin, а мясцовы драўняны попел і чырвоную гліну прадстаўляюць драўняны попел з бібліятэкі (сярэдняе па шасці) і 1 % чырвонага аксіду жалеза, пакуль няма адкрытых табліц XRF для гэтых двух матэрыялаў. Вылічана, яшчэ не абпалена на пробу; перад выкарыстаннем абпаліце пробныя пліткі.",
+      "bs": "Prilagođeno prema Dechboon i sar. (2025), formula CG25-20: 50% (mas.) pepela drveta longan, 30% (mas.) kaolina iz Lampanga i 20% (mas.) otpadnog kaolina iz Lampanga, plus 1% (mas.) crvene gline iz San Kamphaenga kao bojila sa željezom (1250 °C, redukcija). Za udio kaolina od 50% (mas.) koristi kaolin iz Lampanga, uz drveni pepeo iz biblioteke (prosjek od šest) i 1% crvenog željeznog oksida umjesto lokalnog drvenog pepela i crvene gline, dok ne budu javno dostupne XRF tabele za te dvije sirovine. Izračunato, još nije probno pečeno; prije upotrebe ispecite probne pločice.",
+      "mk": "Прилагодено од Dechboon et al. (2025), формула CG25-20: 50 мас. % пепел од дрвото лонган, 30 мас. % каолин од Лампанг и 20 мас. % отпад од каолин од Лампанг, плус 1 мас. % црвена глина од Сан Кампенг како железно боило (1250 °C, редукција). За делот од 50 мас. % каолин се користи каолин од Лампанг, а дрвената пепел од библиотеката (просек од шест) и 1 % црвен железен оксид ги претставуваат локалната дрвена пепел и црвената глина додека не се достапни отворени XRF табели за тие две суровини. Пресметано, сѐ уште не е пробно печено; испечете пробни плочки пред употреба."
     },
     "sources": ["D1", "DF1"]
   },

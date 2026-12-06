@@ -100,7 +100,10 @@
     "ki": "Kĩgarĩrĩrio kĩa Posilini ya Gzhel",
     "ms": "Sepuh Porselin Gzhel",
     "nb": "Gzhel-porselensglasur",
-    "ka": "გჟელის ფაიფურის ჭიქური"
+    "ka": "გჟელის ფაიფურის ჭიქური",
+    "be": "Гжэльская фарфоравая паліва",
+    "bs": "Porcelanska glazura iz Gželja",
+    "mk": "Гжелска порцеланска глазура"
   },
   "native": {
     "name": "Гжельская глазурь (МР)",
@@ -205,7 +208,10 @@
     "ki": "Gĩcigo kĩa rĩũmba rĩa Gzhel, Gĩcigo kĩa Ramensky, Moscow Oblast, Russia",
     "ms": "Kawasan seramik Gzhel, Daerah Ramensky, Wilayah Moscow, Rusia",
     "nb": "Keramikkregionen Gzhel, Ramenskij distrikt, Moskva oblast, Russland",
-    "ka": "გჟელის კერამიკული რეგიონი, რამენსკის რაიონი, მოსკოვის ოლქი, რუსეთი"
+    "ka": "გჟელის კერამიკული რეგიონი, რამენსკის რაიონი, მოსკოვის ოლქი, რუსეთი",
+    "be": "Керамічны край Гжэль, Раменскі раён, Маскоўская вобласць, Расія",
+    "bs": "Keramička regija Gželj, Ramenski rejon, Moskovska oblast, Rusija",
+    "mk": "Гжелскиот керамички регион, Раменски округ, Московска област, Русија"
   },
   "period": {
     "en": "19th century to present (hard-paste blue-and-white Gzhel porcelain)",
@@ -306,7 +312,10 @@
     "ki": "Karine ya 19 nginya ũmũthĩ (posilini nyũmu ya bururu na njerũ ya Gzhel)",
     "ms": "Abad ke-19 hingga kini (porselin pes keras biru dan putih Gzhel)",
     "nb": "1800-tallet til i dag (hardt porselen i blått og hvitt fra Gzhel)",
-    "ka": "XIX საუკუნიდან დღემდე (გჟელის ლურჯ-თეთრი მყარი ფაიფური)"
+    "ka": "XIX საუკუნიდან დღემდე (გჟელის ლურჯ-თეთრი მყარი ფაიფური)",
+    "be": "З XIX ст. да нашых дзён (сіне-белы гжэльскі цвёрды фарфор)",
+    "bs": "Od 19. stoljeća do danas (plavo-bijeli tvrdi porcelan iz Gželja)",
+    "mk": "Од 19 век до денес (сино-бел тврд порцелан од Гжел)"
   },
   "summary": {
     "en": "A clear, high-temperature feldspathic aluminosilicate glaze applied over underglaze cobalt blue painting on hard-paste Gzhel porcelain. Fluxed by lime, magnesia, potash, and soda without lead, it matures with the porcelain body into a durable glassy surface.",
@@ -407,7 +416,10 @@
     "ki": "Kĩgarĩrĩrio gĩtheru kĩa feldspar aluminosilicate gĩcinagwo na ũrugarĩ mũnene, kĩrĩa kĩhakagwo igũrũ rĩa mũcoro wa bururu ya cobalt rungu rwa kĩgarĩrĩrio harĩ posilini nyũmu ya Gzhel. Gĩtweketio na thimiti ya ihiga (lime), magnesia, potash, na soda hatarĩ rũtũ (lead), gĩkũraga hamwe na mwĩrĩ wa posilini gĩgatuĩka igũrũ rĩrĩ na ũhoro wa gĩcicio rũmũ.",
     "ms": "Sepuh aluminosilikat feldspar jernih bersuhu tinggi yang disapu di atas lukisan biru kobalt bawah sepuh pada porselin pes keras Gzhel. Diflukskan oleh kapur, magnesia, kalium dan natrium tanpa plumbum, ia matang bersama jasad porselin membentuk permukaan berkaca yang tahan lasak.",
     "nb": "En klar, høytemperatur feltspatholdig aluminiumsilikatglasur som legges over koboltblå underglasurmaling på hardt Gzhel-porselen. Den har kalk, magnesium, kalium og natrium som flussmidler, uten bly, og modnes sammen med porselensmassen til en slitesterk, glassaktig overflate.",
-    "ka": "გამჭვირვალე, მაღალტემპერატურული, მინდვრის შპატიანი ალუმოსილიკატური ჭიქური, რომელიც გჟელის მყარ ფაიფურზე კობალტის ლურჯი ქვეჭიქურის მოხატულობის თავზე ედება. მისი ფლუსებია კირი, მაგნიუმი, კალიუმი და ნატრიუმი, ტყვიის გარეშე, და ის ფაიფურის მასასთან ერთად მწიფდება გამძლე, მინისებრ ზედაპირად."
+    "ka": "გამჭვირვალე, მაღალტემპერატურული, მინდვრის შპატიანი ალუმოსილიკატური ჭიქური, რომელიც გჟელის მყარ ფაიფურზე კობალტის ლურჯი ქვეჭიქურის მოხატულობის თავზე ედება. მისი ფლუსებია კირი, მაგნიუმი, კალიუმი და ნატრიუმი, ტყვიის გარეშე, და ის ფაიფურის მასასთან ერთად მწიფდება გამძლე, მინისებრ ზედაპირად.",
+    "be": "Празрыстая высокатэмпературная палявашпатавая алюмасілікатная паліва, якую наносяць па падпаліўным роспісе кабальтавым сінім на гжэльскі цвёрды фарфор. Яна без свінцу, з плаўнямі — вапнай, магнэзіяй, каліем і натрыем — і выспявае разам з фарфоравай масай у трывалую шклопадобную паверхню.",
+    "bs": "Prozirna feldspatna aluminosilikatna glazura za visoke temperature, nanesena preko podglazurnog oslikavanja kobaltno plavom na tvrdom porcelanu iz Gželja. S krečom, magnezijem, kalijem i natrijem kao topiteljima, bez olova, potpuno se istopi zajedno s porcelanskom masom u otpornu staklastu površinu.",
+    "mk": "Проѕирна високотемпературна фелдспатска алуминосиликатна глазура, нанесена над подглазурно сликање со кобалтно сина на тврдиот порцелан од Гжел. Со калциум, магнезиум, калиум и натриум како топители, без олово, целосно се растопува заедно со порцеланската маса во издржлива стаклеста површина."
   },
   "safety": {
     "en": "The clear Gzhel porcelain glaze is lead-free. Raw quartz, feldspar, and kaolin dusts contain respirable crystalline silica; cobalt oxide underglaze pigments are toxic if inhaled as dust. Mix wet and wear respiratory protection.",
@@ -508,7 +520,10 @@
     "ki": "Glaze therũ ya porcelain ya Gzhel ndĩrĩ na lead (Pb). Rũkũngũ rwa quartz mbithi, feldspar, na kaolin rũrĩ na silica ya kristali ĩtonyaga mahũri-inĩ; marangi ma cobalt oxide ma underglaze nĩ thumu mangĩhũhio ta rũkũngũ. Tukanĩria na maaĩ na wĩkĩre ũgitĩri wa kũhũhia (mask ya kũhũhia / respirator).",
     "ms": "Sepuh porselin jernih Gzhel adalah bebas plumbum. Habuk kuarza mentah, feldspar dan kaolin mengandungi silika kristalin respirabel; pigmen bawah sepuh kobalt oksida bersifat toksik jika tersedut sebagai habuk. Bancuh secara basah dan pakai perlindungan pernafasan.",
     "nb": "Klarglasuren på Gzhel-porselen er blyfri. Støv fra rå kvarts, feltspat og kaolin inneholder respirabelt krystallinsk silika. Underglasurpigmenter med koboltoksid er giftige ved innånding av støv. Bland vått, og bruk åndedrettsvern.",
-    "ka": "გჟელის ფაიფურის გამჭვირვალე ჭიქური უტყვიოა. ნედლი კვარცის, მინდვრის შპატისა და კაოლინის მტვერი შეიცავს შესუნთქვად კრისტალურ სილიციუმის დიოქსიდს; კობალტის ოქსიდის ქვეჭიქურის პიგმენტები ტოქსიკურია მტვრის სახით შესუნთქვისას. შეურიეთ სველად და ატარეთ სასუნთქი გზების დამცავი საშუალება."
+    "ka": "გჟელის ფაიფურის გამჭვირვალე ჭიქური უტყვიოა. ნედლი კვარცის, მინდვრის შპატისა და კაოლინის მტვერი შეიცავს შესუნთქვად კრისტალურ სილიციუმის დიოქსიდს; კობალტის ოქსიდის ქვეჭიქურის პიგმენტები ტოქსიკურია მტვრის სახით შესუნთქვისას. შეურიეთ სველად და ატარეთ სასუნთქი გზების დამცავი საშუალება.",
+    "be": "Празрыстая гжэльская фарфоравая паліва бяссвінцовая. Пыл сырога кварцу, палявога шпату і кааліну ўтрымлівае рэспірабельны крышталічны крэменязём; падпаліўныя пігменты з аксідам кобальту таксічныя пры ўдыханні ў выглядзе пылу. Змешвайце мокрым спосабам і карыстайцеся сродкамі аховы органаў дыхання.",
+    "bs": "Prozirna porcelanska glazura iz Gželja je bezolovna. Prašina sirovog kvarca, feldspata i kaolina sadrži respirabilni kristalni silicij-dioksid; podglazurni pigmenti s kobalt-oksidom su otrovni ako se udišu kao prašina. Miješajte mokro i nosite zaštitu disajnih organa.",
+    "mk": "Проѕирната гжелска порцеланска глазура е безоловна. Прашината од суров кварц, фелдспат и каолин содржи респирабилен кристален силициум диоксид; подглазурните пигменти од кобалт оксид се токсични ако се вдишат како прашина. Мешајте на влажно и носете заштита за дишењето."
   },
   "firing": {
     "celsius": [1250, 1380],
@@ -612,7 +627,10 @@
       "ki": "Kũhĩa gwa kĩgarĩrĩrio kĩa posilini na ũrugarĩ mũnene thĩinĩ wa kũnyihia rĩera (ta 1250–1380 °C); Neklyudova (2017) nĩ augaga atĩ mũtaratara wa kũnyihia rĩera riiko-inĩ na tũmũigana tũnini twa Fe2O3 nĩ tũgarũraga rangi wa kĩgarĩrĩrio gũthiĩ na kĩrĩrĩ (-a*).",
       "ms": "Pembakaran sepuh porselin suhu tinggi dalam penurunan (kira-kira 1250–1380 °C); Neklyudova (2017) menyatakan bahawa keadaan tanur penurunan dan surih Fe2O3 menganjakkan tona sepuh ke arah kehijauan (-a*).",
       "nb": "Glasurbrenning av porselen ved høy temperatur i reduksjon (omtrent 1250–1380 °C). Neklyudova (2017) skriver at reduserende ovnsatmosfære og spor av Fe2O3 trekker glasurens fargetone mot grønnlig (-a*).",
-      "ka": "ფაიფურის მაღალტემპერატურული ჭიქურის გამოწვა აღმდგენ ატმოსფეროში (დაახლოებით 1250–1380 °C). ნეკლიუდოვა (2017) აღნიშნავს, რომ ღუმელის აღმდგენი პირობები და Fe2O3-ის კვალი ჭიქურის ელფერს მომწვანოსკენ ცვლის (-a*)."
+      "ka": "ფაიფურის მაღალტემპერატურული ჭიქურის გამოწვა აღმდგენ ატმოსფეროში (დაახლოებით 1250–1380 °C). ნეკლიუდოვა (2017) აღნიშნავს, რომ ღუმელის აღმდგენი პირობები და Fe2O3-ის კვალი ჭიქურის ელფერს მომწვანოსკენ ცვლის (-a*).",
+      "be": "Высокатэмпературны паліваны абпал фарфору ў аднаўленчай атмасферы (каля 1250–1380 °C); Няклюдава (2017) адзначае, што аднаўленчыя ўмовы ў печы і сляды Fe2O3 зрушваюць адценне палівы ў зеленаватае (-a*).",
+      "bs": "Glazurno pečenje porcelana na visokoj temperaturi u redukciji (oko 1250 – 1380 °C); Nekljudova (2017) navodi da redukcijski uslovi u peći i tragovi Fe2O3 pomjeraju ton glazure prema zelenkastom (-a*).",
+      "mk": "Високотемпературно глазурно печење на порцелан во редукција (околу 1250 – 1380 °C); Неклјудова (2017) забележува дека редукционите услови во печката и трагите од Fe2O3 ја поместуваат нијансата на глазурата кон зеленикава (-a*)."
     },
     "sources": ["N1", "N2"]
   },
@@ -726,7 +744,10 @@
       "ki": "Mũtambo mũũmũ wa oxide (wt%) wa kĩgarĩrĩrio kĩa posilini gĩa Gzhel MP (ZAO Obyedinenie Gzhel) kĩrĩa kĩarĩrĩirio nĩ T. L. Neklyudova (2017), Vestnik GGU Namba 6.",
       "ms": "Komposisi oksida kering (% berat) bagi sepuh porselin pengeluaran Gzhel MP (ZAO Obyedinenie Gzhel) yang dilaporkan oleh T. L. Neklyudova (2017), Vestnik GGU No. 6.",
       "nb": "Tørr oksidsammensetning (vekt-%) av produksjonsporselensglasuren MP (ZAO Obyedinenie Gzhel), oppgitt av T. L. Neklyudova (2017), Vestnik GGU nr. 6.",
-      "ka": "გჟელის საწარმოო ფაიფურის ჭიქურის MP (ZAO Obyedinenie Gzhel) მშრალი ოქსიდური შედგენილობა (წონითი %), მოცემული ტ. ლ. ნეკლიუდოვას მიერ (2017), Vestnik GGU № 6."
+      "ka": "გჟელის საწარმოო ფაიფურის ჭიქურის MP (ZAO Obyedinenie Gzhel) მშრალი ოქსიდური შედგენილობა (წონითი %), მოცემული ტ. ლ. ნეკლიუდოვას მიერ (2017), Vestnik GGU № 6.",
+      "be": "Склад сухой палівы па аксідах (мас. %) вытворчай фарфоравай палівы MP (ZAO Obyedinenie Gzhel) паводле Т. Л. Няклюдавай (2017), Vestnik GGU, № 6.",
+      "bs": "Suhi oksidni sastav (maseni %) proizvodne porcelanske glazure MP (ZAO Obyedinenie Gzhel) prema T. L. Nekljudovoj (2017), Vestnik GGU br. 6.",
+      "mk": "Сув оксиден состав (мас. %) на производната порцеланска глазура MP (ZAO Obyedinenie Gzhel), објавен од Т. Л. Неклјудова (2017), Vestnik GGU бр. 6."
     },
     "sources": ["N1"]
   },
