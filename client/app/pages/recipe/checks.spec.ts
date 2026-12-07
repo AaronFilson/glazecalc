@@ -79,7 +79,7 @@ describe('saying what is past a limit', () => {
     const chrome = pastLimits({ lines: BASE, unity, celsius: 1186, additives: [additive('Chromium Oxide', 'Cr2O3')] });
     expect(chrome.some((w) => w.startsWith('Zinc turns chrome greens brown'))).toBe(true);
     const low = pastLimits({ lines: BASE, unity, celsius: 1060 });
-    expect(low.some((w) => w.startsWith('Below about cone 03, zinc'))).toBe(true);
+    expect(low.some((w) => w.startsWith('Cooler than about cone 03, zinc'))).toBe(true);
   });
 
   it('warns of soluble and fluorine materials, a frit doing the wrong job, and clay out of range', () => {
