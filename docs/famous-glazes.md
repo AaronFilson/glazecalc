@@ -110,8 +110,8 @@ per language. A page is offered to search engines in a language (`famousTranslat
 only when that language has the whole scope translated **and** the glaze's prose. Otherwise the language's copy is
 still prerendered for readers, shows a notice, names the English as canonical and is noindex. Translations follow
 docs/translations/process: commit them before running `npm run i18n:sources`. The `famous` scope
-(`client/public/i18n/famous/<code>.json`) and all three published glazes (`iznik`, `oribe`, `shino`) are translated in
-all 95 other live languages (96 total), so their pages are indexed in every live language.
+(`client/public/i18n/famous/<code>.json`) and all 21 published glazes are translated in
+all 96 other live languages (97 total), so their pages are indexed in every live language.
 
 ## Tests
 

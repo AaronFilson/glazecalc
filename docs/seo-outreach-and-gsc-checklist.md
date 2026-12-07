@@ -133,7 +133,7 @@ Also verify `https://glazecalcapp.com/materials` (and localized views such as `/
 > - Direct links to the [196-material catalog](https://glazecalcapp.com/materials), the [Orton & SK cone chart](https://glazecalcapp.com/cones), and our [safety guides](https://glazecalcapp.com/guides/safe-mixing)
 > - Full primary citations with dates read
 >
-> Everything is available in 96 languages and opens straight into the calculator without requiring an account. If anyone spots a regional material analysis we should refine or tests any of the calculated local versions, I'd really appreciate the feedback.
+> Everything is available in 97 languages and opens straight into the calculator without requiring an account. If anyone spots a regional material analysis we should refine or tests any of the calculated local versions, I'd really appreciate the feedback.
 
 ---
 
@@ -151,7 +151,7 @@ Also verify `https://glazecalcapp.com/materials` (and localized views such as `/
 >
 > - Lead glazes never get a mixable recipe — only their historical oxide analysis plus a boron/alkali lead-free solver target labelled as calculated until test-fired.
 > - Every historical glaze includes solved regional equivalents for US, UK, EU, AU, and JP raw materials, and opens directly in the UMF editor.
-> - All guides, materials, cone tables, and glaze pages are translated across **96 languages** for studios and students outside English-speaking markets, and we also expose an HTTP MCP endpoint ([glazecalcapp.com/assistants](https://glazecalcapp.com/assistants)).
+> - All guides, materials, cone tables, and glaze pages are translated across **97 languages** for studios and students outside English-speaking markets, and we also expose an HTTP MCP endpoint ([glazecalcapp.com/assistants](https://glazecalcapp.com/assistants)).
 >
 > Source code and material NDJSON files are MIT-licensed on GitHub (`AaronFilson/glazecalc`). Always happy to take corrections on oxide analyses or citations.
 
@@ -173,7 +173,7 @@ Also verify `https://glazecalcapp.com/materials` (and localized views such as `/
 >
 > For each glaze, you can pick where you buy materials (US, UK, EU, AU, or JP) to see a version solved from local standard materials, then click **Open** to tweak the unity formula, silica:alumina ratio, or line blends yourself.
 >
-> If you're newer to glaze chemistry or teaching a class, there are also plain-language guides on [glazing from first principles](https://glazecalcapp.com/guides/glazing-basics), [safe mixing & silica dust](https://glazecalcapp.com/guides/safe-mixing), [firing a kiln](https://glazecalcapp.com/guides/firing), and a [6-session teaching guide](https://glazecalcapp.com/guides/teaching-glaze-calculation) — all translated into 96 languages.
+> If you're newer to glaze chemistry or teaching a class, there are also plain-language guides on [glazing from first principles](https://glazecalcapp.com/guides/glazing-basics), [safe mixing & silica dust](https://glazecalcapp.com/guides/safe-mixing), [firing a kiln](https://glazecalcapp.com/guides/firing), and a [6-session teaching guide](https://glazecalcapp.com/guides/teaching-glaze-calculation) — all translated into 97 languages.
 >
 > Would love to hear what regional materials or historical glazes you'd like to see added next!
 

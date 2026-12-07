@@ -237,7 +237,7 @@ jobs:
   # In Playwright's image for its version, with its own MongoDB, exactly as
   # npm run test:e2e:linux runs them on a developer's machine: broken into
   # parallel units so every job finishes under 5 minutes. Units that do not
-  # test prerendered HTML skip prerendering (full 96-language prerendering is
+  # test prerendered HTML skip prerendering (full 97-language prerendering is
   # verified on every run by the server and docker jobs).
   e2e:
     name: Browser tests (${{ matrix.name }})
