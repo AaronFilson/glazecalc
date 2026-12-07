@@ -1,0 +1,107 @@
+{
+  "CHANGED": {
+    "subject": "Passordet ditt i Glazecalc er endret",
+    "text": "Passordet til Glazecalc-kontoen {account} ble nettopp endret, og alle enheter som var logget inn, er logget ut.\n\nHvis det var du, trenger du ikke gjøre noe mer. Hvis ikke, tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CHANGE_NOTICE": {
+    "subject": "Det er bedt om en ny e-postadresse for Glazecalc-kontoen din",
+    "text": "Noen ba nettopp om å endre e-postadressen til Glazecalc-kontoen {account}. En lenke ble sendt til den nye adressen, og endringen skjer først når den lenken åpnes.\n\nHvis det var du, trenger du ikke gjøre noe mer. Hvis ikke, kan noen kjenne passordet ditt: tilbakestill det med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHANGE": {
+    "subject": "Bekreft den nye e-postadressen din for Glazecalc",
+    "text": "Noen (forhåpentligvis du) ba om å bruke {account} som e-postadresse for Glazecalc-kontoen sin.\n\nFor å gjøre endringen, åpne denne lenken innen {hours} timer:\n\n{link}\n\nLenken virker én gang, og alle enheter som var logget inn, blir logget ut. Hvis du ikke ba om dette, kan du se bort fra denne e-posten; ingenting blir endret.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONFIRM_CHOICES": {
+    "off": "spør aldri. Endringer fra apper og tilgangstokener gjøres med en gang",
+    "removals": "spør bare før noe fjernes: når en post flyttes til papirkurven, eller en råvare tas ut av råvarene på lager. Andre endringer fra apper og tilgangstokener gjøres med en gang"
+  },
+  "CONFIRM_LOOSENED": {
+    "subject": "Glazecalc spør nå mindre før apper endrer postene dine",
+    "text": "Bekreft før endringer ble nettopp satt til følgende på Glazecalc-kontoen {account}: {choice}.\n\nHvis det var du, trenger du ikke gjøre noe mer. Du kan se og endre det under Tilkoblede apper på {page}\n\nHvis ikke, sett det tilbake der, tilbakekall alle apper og tokener du ikke kjenner, og tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "CONNECTION_MADE": {
+    "subject": "En app ble koblet til Glazecalc-kontoen din",
+    "opening": "En app ble koblet til Glazecalc-kontoen {account} den {date} kl. {time} (UTC).\n\n",
+    "named": "Appen: «{name}»\n",
+    "checked": "Adressen, kontrollert av Glazecalc: {host}\n",
+    "selfDescribed": "Den registrerte seg selv, så navnet er bare det den sier om seg selv.\n",
+    "answerAt": "Den mottar svaret på: {host}\n",
+    "loopback": "Den mottar svaret på datamaskinen den ble koblet til fra ({host}).\n",
+    "read": "\nDen kan lese oppskriftene, notatboken, råvarene, hyllen og innstillingene som er lagret i kontoen. Den kan ikke endre noe.\n\n",
+    "write": "\nDen kan lese oppskriftene, notatboken, råvarene, hyllen og innstillingene som er lagret i kontoen, og i {days} dager kan den også endre dem: lage og endre poster og flytte dem til papirkurven. Hver endring beholder en versjon av posten slik den var, så du kan angre den på nettstedet.\n\n",
+    "closing": "Hvis det var du, trenger du ikke gjøre noe mer. Du kan se hva den gjør, og tilbakekalle den på {page}\n\nHvis ikke, tilbakekall den der og tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "DELETED": {
+    "subject": "Glazecalc-kontoen din er slettet",
+    "text": "Glazecalc-kontoen {account} er slettet, med alt som var lagret i den: oppskrifter, råvarer, brenninger, notater og innstillinger. Dette kan ikke angres.\n\nKopier i nettstedets sikkerhetskopier slettes etter hvert som sikkerhetskopiene utløper, innen {days} dager.\n\nDu kan når som helst lage en ny konto.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "METHODS": {
+    "totp": "en autentiseringsapp",
+    "passkey": "passnøkkelen «{name}»"
+  },
+  "MFA_ADDED": {
+    "subject": "Et innloggingstrinn ble lagt til på Glazecalc-kontoen din",
+    "text": "Dette ble nettopp lagt til på Glazecalc-kontoen {account} som andre trinn ved innlogging: {method}.\n\nHvis det var du, trenger du ikke gjøre noe mer. Oppbevar gjenopprettingskodene dine på et trygt sted. Hvis ikke, kan noen kjenne passordet ditt: tilbakestill det med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_CLEAR_NOTICE": {
+    "subject": "Tofaktorautentisering på Glazecalc-kontoen din blir slått av",
+    "text": "Noen ba om at tofaktorautentisering slås av på Glazecalc-kontoen {account}, fordi alle autentiseringsapper, passnøkler og gjenopprettingskoder for den var mistet.\n\nTofaktorautentisering blir slått av {date} med mindre du skriver til privacy@glazecalcapp.com før det. Etter det holder passordet alene for å logge inn på kontoen.\n\nHvis det var du, trenger du ikke gjøre noe mer. Hvis ikke, skriv til privacy@glazecalcapp.com nå, og tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_OFF": {
+    "subject": "Tofaktorautentisering ble slått av på Glazecalc-kontoen din",
+    "text": "Tofaktorautentisering ble nettopp slått av på Glazecalc-kontoen {account}: alle autentiseringsapper, passnøkler og gjenopprettingskoder ble fjernet, og alle enheter som var logget inn, er logget ut. Nå trengs bare passordet for å logge inn.\n\nDu kan slå på tofaktorautentisering igjen på kontosiden din. Hvis du ikke ba om dette, tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "MFA_REMOVED": {
+    "subject": "Et innloggingstrinn ble fjernet fra Glazecalc-kontoen din",
+    "text": "Dette ble nettopp fjernet fra Glazecalc-kontoen {account} som andre trinn ved innlogging: {method}. Hvis det var det siste, trengs nå bare passordet for å logge inn.\n\nHvis det var du, trenger du ikke gjøre noe mer. Hvis ikke, tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_LINKED": {
+    "subject": "En ny måte å logge inn på ble lagt til på Glazecalc-kontoen din",
+    "text": "Du kan nå logge inn på Glazecalc-kontoen {account} med {provider}.\n\nHvis det var du, trenger du ikke gjøre noe mer. Hvis ikke, fjern koblingen på kontosiden din på {page} og tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "PROVIDER_UNLINKED": {
+    "subject": "En måte å logge inn på ble fjernet fra Glazecalc-kontoen din",
+    "text": "{provider} ble koblet fra Glazecalc-kontoen {account} og kan ikke lenger brukes til å logge inn på den.\n\nHvis det var du, trenger du ikke gjøre noe mer. Hvis ikke, kan noen være logget inn på kontoen din: tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_NEW": {
+    "subject": "Nye gjenopprettingskoder for Glazecalc-kontoen din",
+    "text": "Det ble nettopp laget nye gjenopprettingskoder for Glazecalc-kontoen {account}. De gamle kodene virker ikke lenger.\n\nHvis det var du, oppbevar de nye kodene på et trygt sted. Hvis ikke, tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RECOVERY_USED": {
+    "subject": "En gjenopprettingskode ble brukt på Glazecalc-kontoen din",
+    "text": "En av gjenopprettingskodene for Glazecalc-kontoen {account} ble nettopp brukt, så den virker ikke igjen. Ubrukte koder igjen: {left}. Du kan lage nye koder på kontosiden din: {page}\n\nHvis det ikke var du, kan noen ha passordet ditt og kodene dine: tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET": {
+    "subject": "Tilbakestill passordet ditt i Glazecalc",
+    "text": "Noen (forhåpentligvis du) ba om å tilbakestille passordet til Glazecalc-kontoen {account}.\n\nFor å velge et nytt passord, åpne denne lenken innen {minutes} minutter:\n\n{link}\n\nLenken virker én gang. Hvis du ikke ba om dette, kan du se bort fra denne e-posten; passordet ditt forblir det samme.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "RESET_STOPPED": {
+    "subject": "Passordet ditt i Glazecalc er endret",
+    "opening": "Passordet til Glazecalc-kontoen {account} ble nettopp tilbakestilt, og alle enheter som var logget inn, er logget ut.\n\n",
+    "stopped": "I tilfelle noen andre hadde det gamle passordet, stoppet tilbakestillingen også dette:\n\n",
+    "tokens": "- Tilgangstokenene og de tilkoblede appene som kunne nå det lagrede arbeidet ditt ({count}). Hvis du fortsatt trenger et av dem, lag et nytt token på kontosiden din på {page}\n",
+    "providers": "- Innlogging med {providers}, som du kan koble til igjen på kontosiden din på {page}\n",
+    "shareLinks": "- Lenkene du hadde laget for å dele oppskrifter. Du kan lage nye fra hver oppskrift.\n",
+    "closing": "\nHvis det var du, trenger du ikke gjøre noe mer. Hvis ikke, tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "SECOND_STEP_UNFINISHED": {
+    "subject": "Noen skrev inn passordet ditt i Glazecalc, men fullførte ikke innloggingen",
+    "text": "Noen skrev inn riktig passord for Glazecalc-kontoen {account}, men fullførte ikke det andre trinnet i innloggingen. Det andre trinnet ditt holdt dem ute.\n\nHvis det var du, trenger du ikke gjøre noe mer. Hvis ikke, kjenner noen passordet ditt: endre det med en gang. Du kan tilbakestille det på {forgot}\n\nEtter 10 feil koder fra en autentiseringsapp avvises koder i en time; etter 10 til, i et døgn; og deretter i en uke hver gang. En passnøkkel eller en gjenopprettingskode virker fortsatt mens koder avvises. Hvis du tilbakestiller passordet ditt via e-post, stenges den personen ute: alle innlogginger de har startet, avsluttes, passordet de kjenner, slutter å virke, og koder virker igjen.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_EXPIRING": {
+    "subject": "Et tilgangstoken for Glazecalc-kontoen din utløper snart",
+    "text": "Tilgangstokenet med navnet «{name}» på Glazecalc-kontoen {account} slutter å virke {date}.\n\nHvis du fortsatt bruker det, lag et nytt token før den tid på {page} og gi det til assistenten eller skriptet ditt i stedet for det gamle. Hvis du ikke lenger bruker det, trenger du ikke gjøre noe.\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE": {
+    "subject": "Et nytt tilgangstoken for Glazecalc-kontoen din",
+    "text": "Et tilgangstoken med navnet «{name}» ble nettopp laget for Glazecalc-kontoen {account}. Det kan lese oppskriftene, råvarene, notatene og brennloggene som er lagret i kontoen, til {date}.\n\nHvis det var du, trenger du ikke gjøre noe mer. Du kan se og tilbakekalle tokenene dine på {page}\n\nHvis ikke, tilbakekall det der og tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "TOKEN_MADE_WRITE": {
+    "subject": "Et nytt tilgangstoken som kan endre postene dine i Glazecalc",
+    "text": "Et tilgangstoken med navnet «{name}» ble nettopp laget for Glazecalc-kontoen {account}. Det kan lese og endre oppskriftene, råvarene, notatene og brennloggene som er lagret i kontoen, og flytte dem til papirkurven, til {date}. Hver endring det gjør, beholder posten slik den var, så du kan angre den på nettstedet.\n\nHvis det var du, trenger du ikke gjøre noe mer. Du kan se og tilbakekalle tokenene dine på {page}\n\nHvis ikke, tilbakekall det der og tilbakestill passordet ditt med en gang på {forgot}\n\n-- \nGlazecalc, {app}\n"
+  },
+  "VERIFY": {
+    "subject": "Bekreft e-postadressen din for Glazecalc",
+    "text": "Noen (forhåpentligvis du) laget en Glazecalc-konto med adressen {account}.\n\nFor å bekrefte at denne adressen er din, åpne denne lenken innen {hours} timer:\n\n{link}\n\nLenken virker én gang. Hvis du ikke laget en konto, kan du se bort fra denne e-posten; ingenting mer blir sendt til deg med mindre du ber om det.\n\n-- \nGlazecalc, {app}\n"
+  }
+}

@@ -98,7 +98,15 @@
     "lg": "Seladoni ya Stoneware y'e Abuja (A.4)",
     "st": "Celadon ya Stoneware ya Abuja (A.4)",
     "ki": "Celadon ya Stoneware ya Abuja (A.4)",
-    "ms": "Seladon Tembikar Batu Abuja (A.4)"
+    "ms": "Seladon Tembikar Batu Abuja (A.4)",
+    "nb": "Abuja-steingodsceladon (A.4)",
+    "ka": "აბუჯის ქვის კერამიკის სელადონი (A.4)",
+    "be": "Селадон для каменнай керамікі з Абуджы (A.4)",
+    "bs": "Seladon za kameninu iz Abuje (A.4)",
+    "mk": "Селадон за каменина од Абуџа (A.4)",
+    "tk": "Abuja daş keramika seladony (A.4)",
+    "mn": "Абуджагийн чулуун эдлэлийн селадон (A.4)",
+    "ky": "Абуджа таш керамика селадону (A.4)"
   },
   "native": {
     "name": "Abuja Pottery A.4",
@@ -201,7 +209,15 @@
     "lg": "Ekifo ky'Okutendeka mu Bubumbi e Abuja (kati Suleja), Essaza lya Niger, Nigeria",
     "st": "Setsi sa Koetliso ya Bobopi ba Letsopa sa Abuja (hona jwale Suleja), Profense ya Niger, Nigeria",
     "ki": "Kĩvandĩro kĩa Wĩruti wa Ũũmbi wa Abuja (rĩu Suleja), Gĩcigo kĩa Niger, Nigeria",
-    "ms": "Pusat Latihan Tembikar Abuja (kini Suleja), Negeri Niger, Nigeria"
+    "ms": "Pusat Latihan Tembikar Abuja (kini Suleja), Negeri Niger, Nigeria",
+    "nb": "Pottery Training Centre i Abuja (nå Suleja), delstaten Niger, Nigeria",
+    "ka": "აბუჯის (ახლანდელი სულეჯა) მეთუნეობის სასწავლო ცენტრი, ნიგერის შტატი, ნიგერია",
+    "be": "Ганчарны навучальны цэнтр у Абуджы (цяпер Суледжа), штат Нігер, Нігерыя",
+    "bs": "Centar za obuku grnčara u Abuji (danas Suleja), država Niger, Nigerija",
+    "mk": "Центарот за обука во грнчарство Абуџа (денес Сулеја), држава Нигер, Нигерија",
+    "tk": "Abuja (häzirki Suleja) küýzegärçilik okuw merkezi, Niger ştaty, Nigeriýa",
+    "mn": "Абуджагийн (одоогийн Сулежа) ваарны сургалтын төв, Нигер муж, Нигери",
+    "ky": "Абуджадагы (азыркы Сулежа) карапачылык окуу борбору, Нигер штаты, Нигерия"
   },
   "period": {
     "en": "Mid-20th century (founded 1951; Michael Cardew, Ladi Kwali, and Abuja potters)",
@@ -300,7 +316,15 @@
     "lg": "Wakati mu kyasa eky'amakumi 20 (kyatandikibwa 1951; Michael Cardew, Ladi Kwali, n'ababumbi b'e Abuja)",
     "st": "Bohareng ba lekgolo la bo-20 la dilemo (e thehilwe 1951; Michael Cardew, Ladi Kwali, le babopi ba Abuja)",
     "ki": "Gatagatĩ ka karine ya 20 (yambĩrĩirio 1951; Michael Cardew, Ladi Kwali, na oombi a Abuja)",
-    "ms": "Pertengahan abad ke-20 (ditubuhkan pada 1951; Michael Cardew, Ladi Kwali dan pembuat tembikar Abuja)"
+    "ms": "Pertengahan abad ke-20 (ditubuhkan pada 1951; Michael Cardew, Ladi Kwali dan pembuat tembikar Abuja)",
+    "nb": "Midten av 1900-tallet (grunnlagt 1951; Michael Cardew, Ladi Kwali og pottemakerne i Abuja)",
+    "ka": "XX საუკუნის შუა წლები (დაარსდა 1951 წელს; მაიკლ კარდიუ, ლადი კვალი და აბუჯელი მეთუნეები)",
+    "be": "Сярэдзіна XX ст. (заснаваны ў 1951 г.; Майкл Кард’ю, Ладзі Квалі і ганчары Абуджы)",
+    "bs": "Sredina 20. stoljeća (osnovan 1951.; Michael Cardew, Ladi Kwali i grnčari iz Abuje)",
+    "mk": "Средина на 20 век (основан 1951; Мајкл Кардју, Лади Квали и грнчарите од Абуџа)",
+    "tk": "20-nji asyryň ortalary (1951-nji ýylda esaslandyryldy; Michael Cardew, Ladi Kwali we Abujanyň küýzegärleri)",
+    "mn": "20-р зууны дунд үе (1951 онд байгуулагдсан; Майкл Кардью (Michael Cardew), Лади Квали (Ladi Kwali) ба Абуджагийн ваарчид)",
+    "ky": "20-кылымдын ортосу (1951-жылы негизделген; Майкл Кардью, Лади Квали жана Абуджанын карапачылары)"
   },
   "summary": {
     "en": "High-fire reduction stoneware glaze developed by Michael Cardew at the Abuja Pottery Training Centre (founded 1951, celebrated for the coiled and slip-inlaid stoneware of Ladi Kwali). Traditional Gwari pottery was unglazed low-fired earthenware; at Abuja, Cardew formulated glaze A.4 from local Nigerian feldspar, vein quartz, lime, and iron-bearing Abuja clay to produce natural olive-celadon and warm stoneware surfaces.",
@@ -399,7 +423,15 @@
     "lg": "Glaze ya stoneware ey'omuliro omungi mu reduction eyatandikibwa Michael Cardew mu Kifo ky'Okutendeka mu Bubumbi e Abuja (ekyatandikibwa 1951, ekimanyiddwa olw'ebibumbe bya stoneware ebya Ladi Kwali ebizimbiddwa mu miringo ne biteekebwamu slip). Obubumbi obw'ennono obwa Gwari bwali butaliiko glaze era nga bwokebwa ku muliro mutono; e Abuja, Cardew yakola glaze A.4 okuva mu feldspar y'omu Nigeria, vein quartz, lime, n'ebbumba ly'e Abuja eririmu ekyuma okukola langi ez'obutonde eza olive-celadon n'enkula za stoneware ezibuguma.",
     "st": "Glaze ya stoneware e cheswang mollong o phahameng wa reduction e ntlafaditsweng ke Michael Cardew Setsing sa Koetliso ya Bobopi ba Letsopa sa Abuja (e thehilweng 1951, e tummeng ka stoneware e lohilweng ya Ladi Kwali e kgabisitsweng ka slip). Bobopi ba setso ba Gwari e ne e le letsopa le sa kenywang glaze le cheswang mollong o tlase; ho Abuja, Cardew o ile a etsa glaze A.4 ho tswa ho feldspar ya Nigeria, vein quartz, lime le letsopa la Abuja le nang le tshepe ho hlahisa bokahodimo ba tlhaho ba olive-celadon le ba stoneware bo futhumetseng.",
     "ki": "Glaze ya stoneware ya mwaki mũnene wa reduction ĩrĩa yathondekirwo nĩ Michael Cardew Kĩvandĩro-inĩ kĩa Wĩruti wa Ũũmbi wa Abuja (yambĩrĩirio 1951, ĩrĩa ĩĩkaine nĩ ũndũ wa stoneware ya Ladi Kwali ya kũrũma na gũgemio na slip). Ũũmbi wa kĩndũire wa Gwari warĩ nyũngũ itarĩ na glaze cia mwaki mũnini; thĩinĩ wa Abuja, Cardew nĩathondekire glaze A.4 kuuma kũrĩ feldspar ya Nigeria, vein quartz, lime, na rĩũmba rĩa Abuja rĩrĩ na kĩgera nĩguo arute rangi wa ndũire wa olive-celadon na igũrũ rĩrĩ na ũrugarĩ rĩa stoneware.",
-    "ms": "Sepuh tembikar batu penurunan suhu tinggi yang dibangunkan oleh Michael Cardew di Pusat Latihan Tembikar Abuja (ditubuhkan pada 1951, terkenal dengan tembikar batu teknik lingkaran dan bertatah slip oleh Ladi Kwali). Tembikar tradisional Gwari ialah tembikar tanah suhu rendah tanpa sepuh; di Abuja, Cardew merumus sepuh A.4 daripada feldspar tempatan Nigeria, kuarza urat, kapur dan tanah liat Abuja yang mengandungi besi untuk menghasilkan permukaan seladon zaitun semula jadi dan tembikar batu berona hangat."
+    "ms": "Sepuh tembikar batu penurunan suhu tinggi yang dibangunkan oleh Michael Cardew di Pusat Latihan Tembikar Abuja (ditubuhkan pada 1951, terkenal dengan tembikar batu teknik lingkaran dan bertatah slip oleh Ladi Kwali). Tembikar tradisional Gwari ialah tembikar tanah suhu rendah tanpa sepuh; di Abuja, Cardew merumus sepuh A.4 daripada feldspar tempatan Nigeria, kuarza urat, kapur dan tanah liat Abuja yang mengandungi besi untuk menghasilkan permukaan seladon zaitun semula jadi dan tembikar batu berona hangat.",
+    "nb": "Steingodsglasur for høybrenning i reduksjon, utviklet av Michael Cardew ved Abuja Pottery Training Centre (grunnlagt 1951, kjent for Ladi Kwalis pølseoppbygde steingods med innlagt begitning). Tradisjonell Gwari-keramikk var uglasert, lavbrent leirgods. I Abuja utviklet Cardew glasur A.4 av lokal nigeriansk feltspat, gangkvarts, kalk og jernholdig Abuja-leire for å få naturlige olivenceladon-farger og varme steingodsoverflater.",
+    "ka": "მაღალტემპერატურული, აღმდგენ ატმოსფეროში გამოსაწვავი ქვის კერამიკის ჭიქური, რომელიც მაიკლ კარდიუმ შეიმუშავა აბუჯის მეთუნეობის სასწავლო ცენტრში (დაარსდა 1951 წელს; ცნობილია ლადი კვალის ლენტური ძერწვით შექმნილი, შლიკერით ინკრუსტირებული ქვის კერამიკით). გვარის ტრადიციული კერამიკა მოუჭიქავი, დაბალ ტემპერატურაზე გამომწვარი თიხის ჭურჭელი იყო. აბუჯაში კარდიუმ ჭიქური A.4 ადგილობრივი ნიგერიული მინდვრის შპატის, ძარღვული კვარცის, კირისა და რკინის შემცველი აბუჯის თიხისგან შეადგინა, რათა მიეღო ბუნებრივი ზეთისხილისფერი სელადონი და თბილი ტონის ქვის კერამიკის ზედაპირები.",
+    "be": "Высокатэмпературная паліва для каменнай керамікі ў аднаўленчым абпале, распрацаваная Майклам Кард’ю ў Ганчарным навучальным цэнтры ў Абуджы (заснаваны ў 1951 г., славіцца джгутавай каменнай керамікай Ладзі Квалі з інкрустацыяй шлікерам). Традыцыйная кераміка народа гвары была непаліванай нізкатэмпературнай керамікай; у Абуджы Кард’ю склаў паліву A.4 з мясцовага нігерыйскага палявога шпату, жыльнага кварцу, вапны і гліны Абуджы з жалезам, каб атрымаць натуральныя аліўкава-селадонавыя і цёплыя паверхні каменнай керамікі.",
+    "bs": "Redukcijska glazura za kameninu za visoke temperature koju je razvio Michael Cardew u Centru za obuku grnčara u Abuji (osnovan 1951., poznat po kamenini Ladi Kwali, građenoj od valjaka gline i ukrašenoj umetnutom engobom). Tradicionalna grnčarija naroda Gwari bila je neglazirana zemljana keramika pečena na niskoj temperaturi; u Abuji je Cardew sastavio glazuru A.4 od lokalnog nigerijskog feldspata, žilnog kvarca, kreča i gline iz Abuje koja sadrži željezo, kako bi dobio prirodne maslinasto-seladonske i tople površine kamenine.",
+    "mk": "Високотемпературна редукциона глазура за каменина, развиена од Мајкл Кардју во Центарот за обука во грнчарство Абуџа (основан 1951, познат по каменината на Лади Квали, градена од ленти и украсена со инкрустации од течна глина). Традиционалната грнчарија на народот Гвари била неглазирана, ниско печена земјена керамика; во Абуџа Кардју ја составил глазурата A.4 од локален нигериски фелдспат, жичен кварц, вар и глина од Абуџа што содржи железо, за да добие природни маслинесто-селадонски и топли површини на каменината.",
+    "tk": "Ýokary temperaturaly dikeldiji bişiriş üçin daş keramika syrçasy. Ony Michael Cardew Abujadaky küýzegärçilik okuw merkezinde (1951-nji ýylda esaslandyryldy, Ladi Kwaliniň toýun çybyklaryndan halkalap ýasalan, oýma nagyşlary suwuk toýun bilen doldurylan daş keramikasy bilen meşhur) işläp düzüpdir. Däp bolan gwari küýzegärçiliginiň önümleri syrçasyz, pes temperaturada bişirilen keramikady; Abujada Cardew A.4 syrçasyny ýerli Nigeriýa dala şpatyndan, damar kwarsyndan, hekden we demir saklaýan Abuja toýnundan düzüp, tebigy zeýtun-seladon we ýyly reňkli daş keramika üstlerini alypdyr.",
+    "mn": "Абуджагийн ваарны сургалтын төвд (1951 онд байгуулагдсан, Лади Квалигийн ороож урласан, шингэн шавраар шигтгэсэн чулуун эдлэлээр алдаршсан) Майкл Кардьюгийн боловсруулсан, өндөр температурт ангижруулах шатаалтаар шатаадаг чулуун эдлэлийн паалан. Гварийн уламжлалт ваар пааландаагүй, бага температурт шатаасан шавар эдлэл байв; Абуджад Кардью Нигерийн нутгийн хээрийн жонш, судлын кварц, шохой, төмөр агуулсан Абуджагийн шавраас A.4 пааланг найруулж, байгалийн чидун-селадон ба дулаан өнгийн чулуун эдлэлийн гадаргуу гаргасан.",
+    "ky": "Майкл Кардью (Michael Cardew) Абуджадагы карапачылык окуу борборунда иштеп чыккан, жогорку температурада калыбына келтирүүчү бышыруу үчүн таш керамика глазуру (борбор 1951-жылы негизделген жана Лади Квали (Ladi Kwali) жасаган, чопо жиптерден куралган жана ылай менен инкрустацияланган таш керамика буюмдары менен белгилүү). Салттуу гвари карапачылыгы глазурсуз, төмөнкү температурада бышырылган карапа болгон; Абуджада Кардью табигый зайтун-селадон түстөгү жана жылуу өңдүү таш керамика беттерин алуу үчүн A.4 глазурун жергиликтүү нигериялык талаа шпатынан, тамыр кварцынан, акиташтан жана курамында темир бар Абуджа чопосунан түзгөн."
   },
   "safety": {
     "en": "Lead-free glaze. Feldspar, silica, and raw clay contain respirable crystalline silica; mix wet and wear a fitted particulate respirator when weighing dry powders.",
@@ -498,7 +530,15 @@
     "lg": "Glaze etaliimu lead (Pb). Feldspar, silica, n’ebbumba ebbisi birimu respirable crystalline silica; tabula nga mulimu amazzi era yambala respirator (akakookolo akasengejja enfuufu) ekwatagana obulungi ku maaso ng’opima obuwunga obukalu.",
     "st": "Glaze e se nang loto (Pb). Feldspar, silica le letsopa le letala di na le respirable crystalline silica; tswaka ka metsi mme o rwale particulate respirator e lekaneng hantle ha o lekanya diphofo tse omileng.",
     "ki": "Glaze ĩtarĩ na lead (Pb). Feldspar, silica, na rĩũmba rĩbithi irĩ na silica ya kristali ĩtonyaga mahũri-inĩ; tukanĩria na maaĩ na wĩkĩre mask ya kũhũhia (particulate respirator) ĩiganĩte wega ũthiũ-inĩ rĩrĩa ũrathima mĩtũ mĩũmũ.",
-    "ms": "Sepuh bebas plumbum. Feldspar, silika dan tanah liat mentah mengandungi silika kristalin respirabel; bancuh secara basah dan pakai respirator zarah yang padan dan kedap semasa menimbang serbuk kering."
+    "ms": "Sepuh bebas plumbum. Feldspar, silika dan tanah liat mentah mengandungi silika kristalin respirabel; bancuh secara basah dan pakai respirator zarah yang padan dan kedap semasa menimbang serbuk kering.",
+    "nb": "Blyfri glasur. Feltspat, kvarts og rå leire inneholder respirabelt krystallinsk silika. Bland vått, og bruk tilpasset åndedrettsvern mot partikler når du veier tørre pulvere.",
+    "ka": "უტყვიო ჭიქური. მინდვრის შპატი, სილიციუმის დიოქსიდი და ნედლი თიხა შეიცავს შესუნთქვად კრისტალურ სილიციუმის დიოქსიდს. შეურიეთ სველად და მშრალი ფხვნილების აწონვისას ატარეთ მორგებული ნაწილაკების საწინააღმდეგო რესპირატორი.",
+    "be": "Бяссвінцовая паліва. Палявы шпат, кварц і сырая гліна ўтрымліваюць рэспірабельны крышталічны крэменязём; змешвайце мокрым спосабам і насіце шчыльна падагнаны процівапылавы рэспіратар, калі ўзважваеце сухія парашкі.",
+    "bs": "Bezolovna glazura. Feldspat, kvarc i sirova glina sadrže respirabilni kristalni silicij-dioksid; miješajte mokro i nosite zaštitnu masku protiv čestica koja dobro prianja kada vagate suhe praškove.",
+    "mk": "Безоловна глазура. Фелдспатот, кварцот и суровата глина содржат респирабилен кристален силициум диоксид; мешајте на влажно и носете добро прилегната заштитна маска за честички кога мерите суви материјали во прав.",
+    "tk": "Gurşunsyz syrça. Dala şpatynda, kwarsda we çig toýunda öýkene ýetýän kristal kremniý dioksidi bar; çygly garyşdyryň we gury poroşoklary çekeniňizde ýüze dykyz oturýan bölejik süzýän respirator dakyň.",
+    "mn": "Хар тугалгагүй паалан. Хээрийн жонш, кварц, түүхий шавар цулцанд нэвтэрдэг талст цахиур агуулдаг; нойтноор хольж, хуурай нунтаг жинлэхдээ нүүрэнд тааруулсан тоосонцрын шүүлтүүртэй амьсгал хамгаалах хэрэгсэл зүүнэ үү.",
+    "ky": "Коргошунсуз глазурь. Талаа шпатында, кварцта жана чийки чоподо дем менен кирүүчү кристаллдык кремний диоксиди бар; нымдуу абалда аралаштырыңыз жана кургак порошокторду таразалаганда бетке тыгыз жабышкан, бөлүкчөлөрдү кармоочу респиратор кийиңиз."
   },
   "firing": {
     "cone": "10–11",
@@ -601,7 +641,15 @@
       "lg": "Yookebwa mu mafumbiro ga reduction agakozesa enku n'amafuta e Abuja okutuuka ku cone 10–11 (nga 1280–1300 °C), nga kikendeeza 0.78% iron oxide okuva mu bbumba ly'e Abuja okuleeta langi okuva ku kiragala kya celadon okutuuka ku olive.",
       "st": "E chesitsoe ka hara dionto tsa reduction tse sebedisang patsi le oli ho Abuja ho fihla ho cone 10–11 (hoo e ka bang 1280–1300 °C), e fokotsa 0.78% ya iron oxide ho tswa letsopeng la Abuja ho hlahisa mmala o motala wa celadon ho ya ho olive.",
       "ki": "Ĩhĩtĩtio thĩinĩ wa mariiko ma reduction ma ngũ na maguta thĩinĩ wa Abuja nginya cone 10–11 (ta 1280–1300 °C), ĩkĩnyihia 0.78% ya iron oxide kuuma rĩũmba-inĩ rĩa Abuja nĩguo ĩrute rangi wa nyeni cia celadon nginya olive.",
-      "ms": "Dibakar dalam tanur penurunan berbahan api kayu dan minyak di Abuja hingga kon 10–11 (kira-kira 1280–1300 °C), yang menurunkan 0.78% besi oksida daripada tanah liat Abuja untuk menghasilkan tona hijau seladon hingga zaitun."
+      "ms": "Dibakar dalam tanur penurunan berbahan api kayu dan minyak di Abuja hingga kon 10–11 (kira-kira 1280–1300 °C), yang menurunkan 0.78% besi oksida daripada tanah liat Abuja untuk menghasilkan tona hijau seladon hingga zaitun.",
+      "nb": "Brent i ved- og oljefyrte reduksjonsovner i Abuja til kjegle 10–11 (omtrent 1280–1300 °C). Reduksjonen av de 0,78 % jernoksid fra Abuja-leiren gir farger fra celadongrønn til oliven.",
+      "ka": "გამოწვა აბუჯაში, შეშითა და ნავთობით მომუშავე ღუმელებში, აღმდგენ ატმოსფეროში, კონუსი 10–11-მდე (დაახლოებით 1280–1300 °C). აბუჯის თიხაში არსებული 0,78% რკინის ოქსიდის აღდგენა იძლევა სელადონისფერ-მწვანიდან ზეთისხილისფრამდე ტონებს.",
+      "be": "У Абуджы абпальвалася ў печах на дровах і нафце з аднаўленчай атмасферай да конуса 10–11 (каля 1280–1300 °C); аднаўленне 0,78 % аксіду жалеза з гліны Абуджы дае адценні ад селадонава-зялёнага да аліўкавага.",
+      "bs": "Pečeno u Abuji u redukcijskim pećima na drva i na lož-ulje do kupe 10 – 11 (oko 1280 – 1300 °C), pri čemu se 0,78% željeznog oksida iz gline iz Abuje reducira i daje tonove od seladonski zelene do maslinaste.",
+      "mk": "Печено во редукциони печки на дрво и на нафта во Абуџа до конус 10 – 11 (околу 1280 – 1300 °C), при што 0,78 % железен оксид од глината од Абуџа се редуцира и дава тонови од селадонско зелена до маслинеста.",
+      "tk": "Abujada odun we nebit ýakylýan dikeldiji peçlerde konus 10–11 derejesine çenli (takmynan 1280–1300 °C) bişirilýär; Abuja toýnundaky 0,78 % demir oksidi dikeldilip, seladon-ýaşyldan zeýtun reňkine çenli öwüşginler berýär.",
+      "mn": "Абуджад мод ба газрын тосны түлштэй, ангижруулах шатаалтын зууханд конус 10–11 хүртэл (ойролцоогоор 1280–1300 °C) шатааж, Абуджагийн шаврын 0.78% төмрийн ислийг ангижруулан селадон ногооноос чидун хүртэлх өнгө гаргадаг байв.",
+      "ky": "Абуджада жыгач жана мунай отун менен иштеген калыбына келтирүүчү мештерде конус 10–11 (болжол менен 1280–1300 °C) температурасына чейин бышырылган; Абуджа чопосундагы 0,78% темир оксиди калыбына келтирилип, селадон-жашылдан зайтун түскө чейинки өңдөрдү берет."
     },
     "sources": ["C1", "P1", "A2"]
   },
@@ -723,7 +771,15 @@
       "lg": "Enkola ya Abuja A.4 eya Michael Cardew nga bwe yawandiikibwa Nirmala Patwardhan (37.5% feldspar ya Nigeria, 31.25% quartz, 21.25% whiting, 10% ebbumba emmyufu ey'e Abuja/NGO). Ebiwandiiko bya Matari feldspar n'ebbumba ly'e Abuja biwa obumanyi bw'ebyobugagga eby'omu ttaka bya Nigeria obukakasiddwa; enkola z'ebitundu zikyusa ne zikozesa ebintu bya leero.",
       "st": "Motsoako wa Abuja A.4 wa Michael Cardew jwalo ka ha o ngotswe ke Nirmala Patwardhan (37.5% feldspar ya Nigeria, 31.25% quartz, 21.25% whiting, 10% letsopa le lefubedu la sebaka sa Abuja/NGO). Direkoto tsa Matari feldspar le letsopa la Abuja di fana ka khemistri ya diminerale ya Nigeria e netefaditsweng; mefuta ya dibaka e sebedisa thepa ya hona jwale.",
       "ki": "Mũtaratara wa Abuja A.4 wa Michael Cardew o ta ũrĩa wandĩkirwo nĩ Nirmala Patwardhan (37.5% feldspar ya Nigeria, 31.25% quartz, 21.25% whiting, 10% rĩũmba rũtune rwa Abuja/NGO). Rekondi cia Matari feldspar na rĩũmba rĩa Abuja iheanaga ũmenyi wa kemia wa mahiga ma Nigeria ũrĩa mũthuthurie; mĩthemba ya icigo ĩgarũraga na indo cia mahinda maya.",
-      "ms": "Resipi Abuja A.4 oleh Michael Cardew seperti yang direkodkan oleh Nirmala Patwardhan (37.5% feldspar Nigeria, 31.25% kuarza, 21.25% kalsium karbonat, 10% tanah liat merah tempatan Abuja/NGO). Rekod feldspar Matari dan tanah liat Abuja membekalkan kimia mineral Nigeria yang disahkan; versi serantau menggantikannya dengan bahan semasa."
+      "ms": "Resipi Abuja A.4 oleh Michael Cardew seperti yang direkodkan oleh Nirmala Patwardhan (37.5% feldspar Nigeria, 31.25% kuarza, 21.25% kalsium karbonat, 10% tanah liat merah tempatan Abuja/NGO). Rekod feldspar Matari dan tanah liat Abuja membekalkan kimia mineral Nigeria yang disahkan; versi serantau menggantikannya dengan bahan semasa.",
+      "nb": "Michael Cardews Abuja A.4-oppskrift slik Nirmala Patwardhan nedtegnet den (37,5 % nigeriansk feltspat, 31,25 % kvarts, 21,25 % kritt, 10 % lokal rød leire fra Abuja/NGO). Oppføringene for Matari-feltspat og Abuja-leire gir verifisert nigeriansk mineralkjemi. De regionale versjonene bruker råvarer som selges i dag.",
+      "ka": "მაიკლ კარდიუს აბუჯის A.4 რეცეპტი, როგორც ის ნირმალა პატვარდჰანმა ჩაიწერა (37,5% ნიგერიული მინდვრის შპატი, 31,25% კვარცი, 21,25% ცარცი, 10% ადგილობრივი აბუჯის/NGO წითელი თიხა). მასალები Matari-ს მინდვრის შპატი და აბუჯის თიხა გადმოსცემს ნიგერიული მინერალების დადასტურებულ ქიმიურ შემადგენლობას; რეგიონული ვერსიები მათ დღეს ხელმისაწვდომი მასალებით ცვლის.",
+      "be": "Рэцэпт A.4 Майкла Кард’ю з Абуджы ў запісе Нірмалы Патвардхан (37,5 % нігерыйскага палявога шпату, 31,25 % кварцу, 21,25 % крэйды, 10 % мясцовай чырвонай гліны Абуджы/NGO). Карткі палявога шпату Matari і гліны Абуджы даюць правераны хімічны склад нігерыйскай сыравіны; рэгіянальныя версіі замяняюць іх сучаснымі матэрыяламі.",
+      "bs": "Recept A.4 Michaela Cardewa iz Abuje kako ga je zabilježila Nirmala Patwardhan (37,5% nigerijskog feldspata, 31,25% kvarca, 21,25% krede, 10% lokalne crvene gline iz Abuje/NGO). Zapisi za feldspat Matari i glinu iz Abuje daju provjerenu hemiju nigerijskih minerala; regionalne verzije zamjenjuju ih današnjim sirovinama.",
+      "mk": "Рецептот A.4 на Мајкл Кардју од Абуџа, како што го запишала Нирмала Патвардхан (37,5 % нигериски фелдспат, 31,25 % кварц, 21,25 % креда, 10 % локална црвена глина од Абуџа/NGO). Записите за фелдспатот Matari и глината од Абуџа даваат проверена хемија на нигериските минерали; регионалните верзии ги заменуваат со денешни суровини.",
+      "tk": "Nirmala Patwardhanyň ýazyp galdyran Michael Cardewiň Abuja A.4 resepti (37,5 % Nigeriýa dala şpaty, 31,25 % kwars, 21,25 % mel, 10 % ýerli Abuja/NGO gyzyl toýny). Matari dala şpatynyň we Abuja toýnunyň ýazgylary barlanan Nigeriýa mineral himiýasyny berýär; sebit wersiýalarynda olaryň ýerine häzirki materiallar ulanylýar.",
+      "mn": "Нирмала Патвардханы (Nirmala Patwardhan) тэмдэглэсэн Майкл Кардьюгийн (Michael Cardew) Абуджа A.4 жор (37.5% Нигерийн хээрийн жонш, 31.25% кварц, 21.25% кальцийн карбонат, 10% нутгийн Абуджа/NGO улаан шавар). Матари хээрийн жонш ба Абуджагийн шаврын бичилтүүд Нигерийн ашигт малтмалын баталгаажсан химийн найрлагыг өгдөг; бүс нутгийн хувилбарууд одоо худалдаалагдаж буй материалаар орлуулдаг.",
+      "ky": "Нирмала Патвардхан (Nirmala Patwardhan) жазып алган Майкл Кардьюнун Абуджа A.4 рецепти (37,5% нигериялык талаа шпаты, 31,25% кварц, 21,25% кальций карбонаты (бор), 10% жергиликтүү Абуджа/NGO кызыл чопосу). Матари талаа шпатынын жана Абуджа чопосунун жазуулары Нигериянын минералдарынын текшерилген химиялык курамын берет; аймактык варианттарда учурда сатылган материалдар колдонулат."
     },
     "sources": ["C1", "P1", "A1", "D1"]
   },

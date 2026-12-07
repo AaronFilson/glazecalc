@@ -98,7 +98,15 @@
     "lg": "Girazi ya Porcelaine ya Seger",
     "st": "Gelaze ya Porcelain ya Seger",
     "ki": "Girezi ya Porcelain ya Seger",
-    "ms": "Sepuh Porselin Seger"
+    "ms": "Sepuh Porselin Seger",
+    "nb": "Segers porselensglasur",
+    "ka": "ზეგერის ფაიფურის ჭიქური",
+    "be": "Фарфоравая паліва Зегера",
+    "bs": "Segerova porcelanska glazura",
+    "mk": "Зегерова порцеланска глазура",
+    "tk": "Seger farfor syrçasy",
+    "mn": "Зегерийн шаазангийн паалан",
+    "ky": "Зегердин фарфор глазуру"
   },
   "native": {
     "name": "Seger-Porzellanglasur",
@@ -201,7 +209,15 @@
     "lg": "Ekolero ly’Obwakabaka erya Porcelaine (KPM), Berlin, Girimani",
     "st": "Feme ya Borena ya Porcelain (KPM), Berlin, Jeremane",
     "ki": "Kĩganda kĩa Ũthamaki kĩa Porcelain (KPM), Berlin, Njĩrĩmani",
-    "ms": "Kilang Porselin Diraja (KPM), Berlin, Jerman"
+    "ms": "Kilang Porselin Diraja (KPM), Berlin, Jerman",
+    "nb": "Den kongelige porselensmanufakturen (KPM), Berlin, Tyskland",
+    "ka": "სამეფო ფაიფურის მანუფაქტურა (KPM), ბერლინი, გერმანია",
+    "be": "Каралеўская фарфоравая мануфактура (KPM), Берлін, Германія",
+    "bs": "Kraljevska manufaktura porcelana (KPM), Berlin, Njemačka",
+    "mk": "Кралската порцеланска мануфактура (KPM), Берлин, Германија",
+    "tk": "Korol farfor manufakturasy (KPM), Berlin, Germaniýa",
+    "mn": "Хааны шаазангийн үйлдвэр (KPM), Берлин, Герман",
+    "ky": "Королдук фарфор мануфактурасы (KPM), Берлин, Германия"
   },
   "period": {
     "en": "Late 19th century (Hermann August Seger, 1878–1893)",
@@ -300,7 +316,15 @@
     "lg": "Ku nkomerero y’ekyasa kya 19 (Hermann August Seger, 1878–1893)",
     "st": "Qetellong ya lekgolo la bo-19 la dilemo (Hermann August Seger, 1878–1893)",
     "ki": "Mũthia wa karine ya 19 (Hermann August Seger, 1878–1893)",
-    "ms": "Akhir abad ke-19 (Hermann August Seger, 1878–1893)"
+    "ms": "Akhir abad ke-19 (Hermann August Seger, 1878–1893)",
+    "nb": "Slutten av 1800-tallet (Hermann August Seger, 1878–1893)",
+    "ka": "XIX საუკუნის ბოლო (ჰერმან აუგუსტ ზეგერი, 1878–1893)",
+    "be": "Канец XIX ст. (Герман Аўгуст Зегер, 1878–1893)",
+    "bs": "Kraj 19. stoljeća (Hermann August Seger, 1878 – 1893)",
+    "mk": "Крајот на 19 век (Херман Аугуст Зегер, 1878 – 1893)",
+    "tk": "19-njy asyryň ahyry (Hermann August Seger, 1878–1893)",
+    "mn": "19-р зууны сүүл үе (Херманн Август Зегер (Hermann August Seger), 1878–1893)",
+    "ky": "19-кылымдын аягы (Герман Август Зегер, 1878–1893)"
   },
   "summary": {
     "en": "The classical German hard-paste porcelain glaze formulated by chemist Hermann August Seger at the Royal Porcelain Manufactory in Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Balancing potash feldspar, chalk, kaolin, and quartz, it became the foundational reference glaze for the Seger Unity Molecular Formula and European cone 9–10 porcelain.",
@@ -399,7 +423,15 @@
     "lg": "Girazi y’Abagirimaani ey’ennono eya porcelaine engumu eyakolebwa omukugu w’ebyobufuzi bw’ebirungo Hermann August Seger mu Ekolero ly’Obwakabaka erya Porcelaine e Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Nga yenkanyankanya potash feldspar, ekikaayo, kaolini ne kwatizi, yafuuka girazi enkulu ey’ekyokulabirako ku Seger Unity Molecular Formula ne porcelaine y’omu Bulaaya eya koni 9–10.",
     "st": "Gelaze ya setso ya Jeremane ya porcelain e thata e qapilweng ke setsebi sa khemistri Hermann August Seger Femeng ya Borena ya Porcelain Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Ka ho leka-lekanya potash feldspar, tjhoko, kaolin le quartz, e ile ya e-ba gelaze ya motheo ya tshupiso bakeng sa Seger Unity Molecular Formula le porcelain ya Yuropa ya cone 9–10.",
     "ki": "Girezi ya kĩndũire ya Njĩrĩmani ya porcelain nyũmũ ĩrĩa yathondekirwo nĩ mũthomi wa khemistiri Hermann August Seger Kĩganda-inĩ kĩa Ũthamaki kĩa Porcelain kũu Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Na njĩra ya kũiganania potash feldspar, coko, kaolin, na quartz, nĩ yatuĩkire girezi ya mũthingi wa rũgano rwa Seger Unity Molecular Formula na porcelain ya Rũraya ya cone 9–10.",
-    "ms": "Sepuh porselin pes keras klasik Jerman yang dirumus oleh ahli kimia Hermann August Seger di Kilang Porselin Diraja di Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Dengan mengimbangi feldspar kalium, kapur, kaolin dan kuarza, ia menjadi sepuh rujukan asas bagi Formula Molekul Uniti Seger (formula Seger) dan porselin kon 9–10 Eropah."
+    "ms": "Sepuh porselin pes keras klasik Jerman yang dirumus oleh ahli kimia Hermann August Seger di Kilang Porselin Diraja di Berlin (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Dengan mengimbangi feldspar kalium, kapur, kaolin dan kuarza, ia menjadi sepuh rujukan asas bagi Formula Molekul Uniti Seger (formula Seger) dan porselin kon 9–10 Eropah.",
+    "nb": "Den klassiske tyske glasuren for hardt porselen, utviklet av kjemikeren Hermann August Seger ved Den kongelige porselensmanufakturen i Berlin (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Den balanserer kalifeltspat, kritt, kaolin og kvarts og ble selve referanseglasuren for Segerformelen (UMF) og for europeisk porselen på kjegle 9–10.",
+    "ka": "კლასიკური გერმანული მყარი ფაიფურის ჭიქური, რომელიც ქიმიკოსმა ჰერმან აუგუსტ ზეგერმა შეადგინა ბერლინის სამეფო ფაიფურის მანუფაქტურაში (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). კალიუმიანი მინდვრის შპატის, ცარცის, კაოლინისა და კვარცის ბალანსით ის იქცა ზეგერის ფორმულისა (UMF) და ევროპული ფაიფურის კონუსი 9–10-ზე საბაზისო საცნობარო ჭიქურად.",
+    "be": "Класічная нямецкая паліва для цвёрдага фарфору, складзеная хімікам Германам Аўгустам Зегерам на Каралеўскай фарфоравай мануфактуры ў Берліне (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Збалансаваная з каліевага палявога шпату, крэйды, кааліну і кварцу, яна стала асноўнай эталоннай палівай для формулы Зегера (UMF) і еўрапейскага фарфору для конусаў 9–10.",
+    "bs": "Klasična njemačka glazura za tvrdi porcelan koju je sastavio hemičar Hermann August Seger u Kraljevskoj manufakturi porcelana u Berlinu (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Uravnotežujući kalijski feldspat, kredu, kaolin i kvarc, postala je temeljna referentna glazura za Segerovu formulu (UMF) i evropski porcelan za kupu 9 – 10.",
+    "mk": "Класичната германска глазура за тврд порцелан, составена од хемичарот Херман Аугуст Зегер во Кралската порцеланска мануфактура во Берлин (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Со рамнотежа на калиумов фелдспат, креда, каолин и кварц, станала основна референтна глазура за Зегеровата формула (UMF) и за европскиот порцелан за конус 9 – 10.",
+    "tk": "Himik Hermann August Segeriň Berlindäki Korol farfor manufakturasynda düzen klassyky nemes gaty massaly farfor syrçasy (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Kaliý dala şpatyny, mel, kaolini we kwarsy deňagramlaşdyrýan bu syrça Zeger formulasy (UMF) we Ýewropanyň konus 9–10 farforlary üçin esasy salgylanma syrçasyna öwrüldi.",
+    "mn": "Берлиний Хааны шаазангийн үйлдвэрт химич Херманн Август Зегерийн найруулсан Германы хатуу зуурмагтай шаазангийн сонгодог паалан (0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2). Калийн хээрийн жонш, шохой, каолин, кварцыг тэнцвэржүүлсэн энэ паалан Зегерийн томьёо (UMF) ба Европын конус 9–10-ийн шаазангийн үндсэн жишиг паалан болсон.",
+    "ky": "Химик Герман Август Зегер (Hermann August Seger) Берлиндеги Королдук фарфор мануфактурасында түзгөн классикалык немис катуу фарфор глазуру (0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2). Калий талаа шпатын, кальций карбонатын (бор), каолинди жана кварцты тең салмакта бириктирген бул глазурь Зегер формуласы (UMF) жана Европадагы конус 9–10 фарфору үчүн негизги эталон глазурь болуп калган."
   },
   "safety": {
     "en": "Lead-free glaze. Feldspar, quartz silica, and kaolin contain respirable crystalline silica; mix wet and wear a fitted particulate respirator when weighing dry powders.",
@@ -498,7 +530,15 @@
     "lg": "Glaze etaliimu lead (Pb). Feldspar, quartz silica, ne kaolin birimu respirable crystalline silica; tabula nga birimu amazzi era yambala respirator (akakookolo akasengejja enfuufu) ekwatagana obulungi ku maaso ng’opima obuwunga obukalu.",
     "st": "Glaze e se nang loto (Pb). Feldspar, quartz silica le kaolin di na le respirable crystalline silica; tswaka ka metsi mme o rwale particulate respirator e lekaneng hantle ha o lekanya diphofo tse omileng.",
     "ki": "Glaze ĩtarĩ na lead (Pb). Feldspar, quartz silica, na kaolin irĩ na silica ya kristali ĩtonyaga mahũri-inĩ; tukanĩria na maaĩ na wĩkĩre mask ya kũhũhia (particulate respirator) ĩiganĩte wega ũthiũ-inĩ rĩrĩa ũrathima mĩtũ mĩũmũ.",
-    "ms": "Sepuh bebas plumbum. Feldspar, silika kuarza dan kaolin mengandungi silika kristalin respirabel; bancuh secara basah dan pakai respirator zarah yang padan dan kedap semasa menimbang serbuk kering."
+    "ms": "Sepuh bebas plumbum. Feldspar, silika kuarza dan kaolin mengandungi silika kristalin respirabel; bancuh secara basah dan pakai respirator zarah yang padan dan kedap semasa menimbang serbuk kering.",
+    "nb": "Blyfri glasur. Feltspat, kvarts og kaolin inneholder respirabelt krystallinsk silika. Bland vått, og bruk tilpasset åndedrettsvern mot partikler når du veier tørre pulvere.",
+    "ka": "უტყვიო ჭიქური. მინდვრის შპატი, კვარცი და კაოლინი შეიცავს შესუნთქვად კრისტალურ სილიციუმის დიოქსიდს; შეურიეთ სველად და მშრალი ფხვნილების აწონვისას ატარეთ მორგებული ნაწილაკების საწინააღმდეგო რესპირატორი.",
+    "be": "Бяссвінцовая паліва. Палявы шпат, кварц і каалін утрымліваюць рэспірабельны крышталічны крэменязём; змешвайце мокрым спосабам і насіце шчыльна падагнаны процівапылавы рэспіратар, калі ўзважваеце сухія парашкі.",
+    "bs": "Bezolovna glazura. Feldspat, kvarc i kaolin sadrže respirabilni kristalni silicij-dioksid; miješajte mokro i nosite zaštitnu masku protiv čestica koja dobro prianja kada vagate suhe praškove.",
+    "mk": "Безоловна глазура. Фелдспатот, кварцот и каолинот содржат респирабилен кристален силициум диоксид; мешајте на влажно и носете добро прилегната заштитна маска за честички кога мерите суви материјали во прав.",
+    "tk": "Gurşunsyz syrça. Dala şpatynda, kwarsda we kaolinde öýkene ýetýän kristal kremniý dioksidi bar; çygly garyşdyryň we gury poroşoklary çekeniňizde ýüze dykyz oturýan bölejik süzýän respirator dakyň.",
+    "mn": "Хар тугалгагүй паалан. Хээрийн жонш, кварц, каолин цулцанд нэвтэрдэг талст цахиур агуулдаг; нойтноор хольж, хуурай нунтаг жинлэхдээ нүүрэнд тааруулсан тоосонцрын шүүлтүүртэй амьсгал хамгаалах хэрэгсэл зүүнэ үү.",
+    "ky": "Коргошунсуз глазурь. Талаа шпатында, кварцта жана каолинде дем менен кирүүчү кристаллдык кремний диоксиди бар; нымдуу абалда аралаштырыңыз жана кургак порошокторду таразалаганда бетке тыгыз жабышкан, бөлүкчөлөрдү кармоочу респиратор кийиңиз."
   },
   "firing": {
     "cone": "9–10",
@@ -601,7 +641,15 @@
       "lg": "Efumbibwa okutuuka ku koni ya Seger 9–10 (nga 1280–1300 °C) mu kukendeeza omukka oba okwongera omukka okusobola okuggya ng’efuuse girazi ya porcelaine etangaala, engumu era eziiyiza eddagala; obugumu obw’okufumba obw’awaggulu bwongera obungi bwa silica ne alumina.",
       "st": "E beswa ho fihla ho Seger cone 9–10 (hoo e ka bang 1280–1300 °C) phokotsong ya moya kapa oxidation hore e butswe e be gelaze ya porcelain e hlakileng, e thata, e hananang le dikhemikhale; mocheso o phahameng wa ho besa o eketsa dikarolo tsa silica le alumina.",
       "ki": "Ĩhĩhagio nginya Seger cone 9–10 (ta 1280–1300 °C) na kũnyihia rĩera kana oxidation nĩguo ĩkũre ĩtuĩke girezi ya porcelain theru, nyũmũ, na ĩrĩa ĩtathũkagio nĩ ndawa; ũrugarĩ mũnene wa kũhĩhia nĩ wongagĩrĩra ithimi cia silica na alumina.",
-      "ms": "Dibakar hingga kon Seger 9–10 (kira-kira 1280–1300 °C) dalam penurunan atau pengoksidaan untuk matang menjadi sepuh porselin yang jernih, keras dan tahan bahan kimia; suhu pembakaran yang lebih tinggi meningkatkan nisbah silika dan alumina."
+      "ms": "Dibakar hingga kon Seger 9–10 (kira-kira 1280–1300 °C) dalam penurunan atau pengoksidaan untuk matang menjadi sepuh porselin yang jernih, keras dan tahan bahan kimia; suhu pembakaran yang lebih tinggi meningkatkan nisbah silika dan alumina.",
+      "nb": "Brent til Seger-kjegle 9–10 (omtrent 1280–1300 °C) i reduksjon eller oksidasjon for å modnes til en klar, hard, kjemisk bestandig porselensglasur. Høyere brenntemperatur øker andelen silisiumdioksid og aluminiumoksid.",
+      "ka": "გამოწვა ზეგერის კონუსი 9–10-მდე (დაახლოებით 1280–1300 °C) აღმდგენ ან მჟანგავ ატმოსფეროში, რათა მომწიფდეს გამჭვირვალე, მაგარ, ქიმიურად მდგრად ფაიფურის ჭიქურად; გამოწვის უფრო მაღალი ტემპერატურა ზრდის სილიციუმის დიოქსიდისა და ალუმინის ოქსიდის წილს.",
+      "be": "Абпальваецца да конусаў Зегера 9–10 (каля 1280–1300 °C) у аднаўленчай або акісляльнай атмасферы, каб выспець у празрыстую, цвёрдую, хімічна ўстойлівую фарфоравую паліву; больш высокія тэмпературы абпалу павялічваюць долі крэменязёму і гліназёму.",
+      "bs": "Peče se do Segerove kupe 9 – 10 (oko 1280 – 1300 °C) u redukciji ili oksidaciji, da se potpuno istopi u prozirnu, tvrdu, hemijski otpornu porcelansku glazuru; više temperature pečenja povećavaju omjere silicij-dioksida i glinice.",
+      "mk": "Печено до Зегеров конус 9 – 10 (околу 1280 – 1300 °C) во редукција или оксидација, за целосно да се растопи во проѕирна, тврда, хемиски отпорна порцеланска глазура; повисоките температури на печење ги зголемуваат односите на силициум диоксид и алуминиум оксид.",
+      "tk": "Dury, gaty, himiki taýdan durnukly farfor syrçasy bolup doly bişer ýaly, dikeldiji ýa-da okislendiriji bişirişde Zeger konusy 9–10 derejesine çenli (takmynan 1280–1300 °C) bişirilýär; has ýokary bişiriş temperaturasy kremniý dioksidiniň we alýuminiý oksidiniň gatnaşyklaryny artdyrýar.",
+      "mn": "Тунгалаг, хатуу, химийн тэсвэртэй шаазан паалан болж бүрэн хайлахын тулд Зегерийн конус 9–10 хүртэл (ойролцоогоор 1280–1300 °C) ангижруулах эсвэл исэлдүүлэх орчинд шатаана; шатаалтын температур өндөр байх тусам цахиурын давхар исэл ба хөнгөн цагааны ислийн харьцаа нэмэгддэг.",
+      "ky": "Калыбына келтирүүчү же кычкылдандыруучу бышыруу менен Зегер конусу 9–10 (болжол менен 1280–1300 °C) температурасына чейин бышырылып, тунук, катуу, химиялык жактан туруктуу фарфор глазуруна айланат; бышыруу температурасы канчалык жогору болсо, кремний диоксиди менен алюминий оксидинин үлүшү ошончолук көп болот."
     },
     "sources": ["S1", "D1", "D2"]
   },
@@ -723,7 +771,15 @@
       "lg": "Omugatte gwa sitoyikiyometiri ogwava mu nfomula ya porcelaine ya Seger 0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2 (42.1% potash feldspar, 27.2% quartz silica, 17.7% whiting, 13.0% Zettlitz kaolin).",
       "st": "Motswako wa stoichiometric o tswang fomuleng ya porcelain ya Seger 0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2 (42.1% potash feldspar, 27.2% quartz silica, 17.7% whiting, 13.0% Zettlitz kaolin).",
       "ki": "Mũtukanio wa stoichiometric ũrĩa uumĩte harĩ fomula ya porcelain ya Seger 0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2 (42.1% potash feldspar, 27.2% quartz silica, 17.7% whiting, 13.0% Zettlitz kaolin).",
-      "ms": "Kelompok stoikiometri yang diterbitkan daripada formula porselin Seger 0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2 (42.1% feldspar kalium, 27.2% silika kuarza, 17.7% kalsium karbonat, 13.0% kaolin Zettlitz)."
+      "ms": "Kelompok stoikiometri yang diterbitkan daripada formula porselin Seger 0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2 (42.1% feldspar kalium, 27.2% silika kuarza, 17.7% kalsium karbonat, 13.0% kaolin Zettlitz).",
+      "nb": "Støkiometrisk sats utledet fra Segers porselensformel 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1 % kalifeltspat, 27,2 % kvarts, 17,7 % kritt, 13,0 % Zettlitz-kaolin).",
+      "ka": "სტექიომეტრიული პარტია, გამოყვანილი ზეგერის ფაიფურის ფორმულიდან 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1% კალიუმიანი მინდვრის შპატი, 27,2% კვარცი, 17,7% ცარცი, 13,0% ცეტლიცის კაოლინი).",
+      "be": "Стэхіяметрычны замес, выведзены з фарфоравай формулы Зегера 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1 % каліевага палявога шпату, 27,2 % кварцу, 17,7 % крэйды, 13,0 % кааліну Zettlitz).",
+      "bs": "Stehiometrijska smjesa izvedena iz Segerove porcelanske formule 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1% kalijskog feldspata, 27,2% kvarca, 17,7% krede, 13,0% kaolina Zettlitz).",
+      "mk": "Стехиометриска смеса изведена од Зегеровата порцеланска формула 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 (42,1 % калиумов фелдспат, 27,2 % кварц, 17,7 % креда, 13,0 % каолин Zettlitz).",
+      "tk": "Segeriň 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 farfor formulasyndan alnan stehiometrik garyndy (42,1 % kaliý dala şpaty, 27,2 % kwars, 17,7 % mel, 13,0 % Zettlitz kaolini).",
+      "mn": "Зегерийн 0.3 K2O, 0.7 CaO : 0.5 Al2O3 : 4.0 SiO2 шаазангийн томьёоноос стехиометрээр гаргасан жор (42.1% калийн хээрийн жонш, 27.2% кварц, 17.7% кальцийн карбонат, 13.0% Цеттлицийн каолин).",
+      "ky": "Зегердин 0,3 K2O, 0,7 CaO : 0,5 Al2O3 : 4,0 SiO2 фарфор формуласынан стехиометриялык жол менен алынган рецепт (42,1% калий талаа шпаты, 27,2% кварц, 17,7% кальций карбонаты (бор), 13,0% Цеттлиц каолини)."
     },
     "sources": ["S1", "D1", "D2"]
   },

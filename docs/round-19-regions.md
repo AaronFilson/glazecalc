@@ -1,6 +1,6 @@
 # Round 19 Regions Research Dossier (`NO`, `GE`, `BY`, `BA`, `MK`, `TM`, `MN`, `KG`, plus `MY`/`SG` Status Check)
 
-Researched on **2026-12-03** for Round 19 Phase 0 on branch `swarm/part3-r19-phase0`. **Nothing has been written to `lib/regions/{index,safety,workplace,food,suppliers}.js` or `REGION_GROUP_OF` yet** — open regulatory, default-library, language-list, and scope choices are listed in the final section for owner sign-off before wiring region data and running the `safety/en.json` + `regions/en.json` sweep.
+Researched on **2026-12-03** for Round 19 Phase 0 on branch `swarm/part3-r19-phase0`. **Wired 2026-12-05** in `lib/regions/{index,groups,safety,workplace,food,suppliers}.js` (commit `afd760f8`, PR #230); the owner decisions in section 10 are recorded as wired in section 11. The 12 new `safety/en.json` + `regions/en.json` strings are translated into all 96 non-English languages (batch 1 `afd760f8`, batches 2–3 on `round19-phase0-batch2-3`).
 
 Status tags follow `docs/round-15b-regions.md` – `docs/round-18-regions.md`:
 
@@ -197,3 +197,22 @@ Both home regions for Malay (`ms`) are already wired in `lib/regions/{index,grou
    - **`NO` `116 117` (_Legevakt_):** Confirm whether to include `116 117` in `advice` (matching `JP` `#8000` / `GB` `111`).
 6. **`plainNotice` Confirmation (`tk`, `ky`, `ka`, `mn`):**
    - Phase 0 currently registers `plainNotice: true` for **`tk`** and **`ky`**, and standard notice (`plainNotice: false`) for **`ms`, `nb`, `ka`, `be`, `bs`, `mk`, `mn`** (matching `docs/round-19-plan.md`). Confirm whether `ka` and `mn` stay on standard notice after Wave 19a/19c blind back-translation checks.
+
+---
+
+## 11. Decisions as Wired (Phase 0, 2026-12-05)
+
+| #   | Question                          | Wired                                                                                                                                                                                                                                                                              |
+| :-- | :-------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Default library                   | `EU` for `NO`, `GE`, `BY`, `BA`, `MK`, `TM`, `KG`; **`US` for `MN`**.                                                                                                                                                                                                              |
+| 2   | `GE` group; co-official languages | `GE` → `'asia'` (beside `AM`, `AZ`). `BY` `['be', 'ru']`, `BA` `['bs', 'hr', 'sr', 'sr-Latn']`, `MK` `['mk', 'sq']`, `KG` `['ky', 'ru']`.                                                                                                                                          |
+| 3   | `NO` food, silica, shops          | Food **omitted** (no `NO` entry in `food.js`) until Matkontaktforskriften Vedlegg III is read verbatim. Silica `0.05 mg/m³` (`quartz`, note covers cristobalite and tridymite) + EN 149 respirators, `verified`. `shops: []`.                                                      |
+| 4   | Shipping tier                     | EAEU food `secondary` for `BY` and `KG` (mirroring `RU`/`KZ`). `GE` and `BA` food **omitted** pending verbatim annex reads. `BY` and `MN` silica **omitted** (agency only for `MN`; `BY` workplace `{}`).                                                                          |
+| 5   | Emergency & poison edge cases     | `TM`: `03`/`01`/`02` with `also: '003'`/`'001'`/`'002'`, no `112`. `BY`, `MN` (and `GE`, `MK`, `TM`, `KG`): `poison: []`. Shipped hotlines: `NO` Giftinformasjonen `22 59 13 00`, `BA` CKT `033 762 606`. `NO` Legevakt `116 117` in `advice`. `MN` NEMA line wired with its note. |
+| 6   | `plainNotice`                     | `true` for `tk`, `ky`; standard for `ms`, `nb`, `ka`, `be`, `bs`, `mk`, `mn` — revisit `ka` and `mn` after Wave 19a/19c Tier 3 back-translation.                                                                                                                                   |
+
+Other Phase 0 checks (2026-12-05):
+
+- **Format locales:** `ms-MY`, `ms-SG` and the 8 new locales are in `FORMAT_LOCALES`; `ka`, `be`, `bs`, `mk`, `tk`, `mn`, `ky` have `FALLBACK_LOCALES` entries and `node scripts/locale-fallback.mjs --check` passes.
+- **Fonts:** `ka` is in `$gc-script-fonts` and `NotoSerifGeorgian|NotoSansGeorgian` are kept in `scripts/test-e2e-linux.Dockerfile`. Lora's `.woff2` cmaps (read with fontTools) cover every special letter of `tk`, `mn`, `ky`, `be`, `bs`, `mk`, `nb` in upright and italic, and its `@font-face` ranges load them (`latin-ext` U+20AD–20C0 includes `₮`; `cyrillic-ext` U+0460–052F includes `ң ө ү`). No `Noto Serif Fill` additions needed; Linux `og-images` still to confirm in CI.
+- **Dictionaries:** `npm run proof:dicts` cached `nb`, `ka`, `be`, `bs`, `mk`, `tk`, `mn`. `ms` and `ky` are registered as Tier 1C (`hunspell: null`) in `scripts/proof/dictionaries.json`, so Tier 1 is not applicable to them — they lean on Tier 2 contamination checks (`ms`↔`id`) and Tier 3.

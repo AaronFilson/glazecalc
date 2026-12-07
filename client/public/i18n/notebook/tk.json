@@ -1,0 +1,160 @@
+{
+  "home": {
+    "title": "Ussahana depderiňiz",
+    "signedInAs": "Hasaba giren salgy: {email}.",
+    "trying": "Glazecalc programmasyny {name} ady bilen synap görýärsiňiz. Bir reseptden başlaň.",
+    "welcomeBack": "Galan ýeriňizden dowam ediň.",
+    "welcome": {
+      "heading": "Glazecalc programmasyna hoş geldiňiz",
+      "text": "Depderiňiz taýýar. Gowy ilkinji ädim: eýýäm garyşdyrýan syrçaňyzy, onuň materiallaryny we mukdarlaryny giriziň we onuň Zeger formulasyny görüň.",
+      "firstRecipe": "Ilkinji resepte başla",
+      "confirmHeading": "E-poçtaňyzy tassyklaň",
+      "confirm": "E-poçtaňyzy tassyklaň: {email} salgysyna salgylanma iberdik. Iki tapgyrly hasaba giriş üçin ol gerek. <account>Hasap sahypaňyzdan</account> ony täzeden iberip bilersiňiz.",
+      "confirmText": "{email} salgysyna salgylanma iberdik. Salgynyň siziňkidigini tassyklamak üçin ony açyň: iki tapgyrly hasaba giriş üçin ol gerek. <account>Hasap sahypaňyzdan</account> ony täzeden iberip bilersiňiz."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Reseptler",
+        "text": "Materiallardan we mukdarlardan syrça düzüň, onuň Zeger formulasyny görüň we ýatda saklaň."
+      },
+      "import": {
+        "title": "Reseptleri goý",
+        "text": "Reseptleri web sahypadan, elektron tablisadan ýa-da belliklerden goýuň, nämäniň okalandygyny barlaň we ýatda saklaň."
+      },
+      "blends": {
+        "title": "Synag plitajyklary üçin garyndylar",
+        "text": "Reseptleriňiziň ikisini, üçüsini ýa-da dördüsini belgilenen synag plitajyklaryna garyşdyryň, her biri üçin nämäni çekmelidigi bilen."
+      },
+      "material": {
+        "title": "Materiallar",
+        "text": "Himiki formuladan ýa-da üpjün edijiniň analizinden öz çig mallaryňyzy goşuň."
+      },
+      "additive": {
+        "title": "Goşantlar we reňkleýjiler",
+        "text": "Esasy syrçanyň üstüne goşýan reňkleýjileriňizi we öçürijileriňizi saklaň."
+      },
+      "firing": {
+        "title": "Bişiriş ýazgylary",
+        "text": "Her bişiriş üçin wagtlary, temperaturalary we konuslary ýazyň."
+      },
+      "notes": {
+        "title": "Bellikler",
+        "text": "Synag netijelerini we ýatda saklamaga degişli başga zatlary saklaň."
+      },
+      "advice": {
+        "title": "Syrça boýunça maslahatlar",
+        "text": "Garyşdyrmak, syrçalamak we bişirmek boýunça maslahatlar, şeýle hem öz maslahatlaryňyz."
+      },
+      "guides": {
+        "title": "Gollanmalar",
+        "text": "Syrçanyň näme bolýandygyndan başlap ony bişirmäge çenli, ýol boýy hemmäni howpsuz saklamak bilen."
+      },
+      "trash": {
+        "title": "Sebet",
+        "text": "Soňky 30 günde aýran zatlaryňyzy yzyna gaýtaryň."
+      },
+      "account": {
+        "title": "Hasap we sazlamalar",
+        "text": "Sazlamalar, açar sözüňiz, iki tapgyrly hasaba giriş we şu ýerde saklaýan ähli zatlaryňyzy göçürip almak."
+      },
+      "solve": {
+        "title": "Maksada görä hasapla",
+        "text": "Zeger formulasyny ýa-da oksid analizini ýazyň we eliňizdäki materiallardan resept düzüň."
+      },
+      "assistants": {
+        "title": "Emeli aň kömekçileri",
+        "text": "Himiýany barlamak ýa-da depderiňizi okamak üçin Claude, Copilot, Cursor ýa-da Gemini kömekçisini MCP arkaly birikdiriň."
+      }
+    },
+    "newHere": "Zeger formulasy size täzemi? <advice>Maslahatlar sahypasy</advice> esaslary düşündirýär, <about>programma barada sahypa</about> bolsa Glazecalc programmasynyň nähili işleýändigini aýdýar."
+  },
+  "firing": {
+    "title": "Bişiriş ýazgylary",
+    "lead": "Her bişirişi ýazyň: wagtlar, temperaturalar, konuslar we peç barada bellikler.",
+    "newHeading": "Täze bişiriş",
+    "titleLabel": "Ady",
+    "kiln": "Peç",
+    "date": "Sene",
+    "notes": "Bellikler",
+    "fieldSelect": "Ýazmaly sütünler",
+    "addField": "Sütüni goş",
+    "included": "Şu ýazgydaky sütünler",
+    "moveLeft": "Sütüni çepe süýşür",
+    "moveRight": "Sütüni saga süýşür",
+    "removeField": "Sütüni aýyr",
+    "addRow": "Bişiriş tablisasyna setir goş",
+    "addRowWhy": "Ilki bir sütün goşuň.",
+    "recordHeading": "Bişirişi ýaz",
+    "rowActions": "Setir bilen hereketler",
+    "cell": "{field}, setir {row}",
+    "removeRow": "Setiri aýyr",
+    "save": "Ýatda sakla",
+    "storedHeading": "Ýatda saklanan bişirişlerim",
+    "noneSaved": "Entek ýok. Ýatda saklanan bişirişler şu ýerde görünýär.",
+    "storedIn": "Bişirilen peç: {kiln}. Senesi: {date}.",
+    "storedOn": "Bişirilen senesi: {date}.",
+    "storedNotes": "Bellikler: {notes}",
+    "titleMissing": "Bişirişe at beriň.",
+    "fieldsMissing": "Ýazmak üçin azyndan bir sütün goşuň, meselem {example}.",
+    "chooseField": "Goşmak üçin sütün saýlaň, soňra Sütüni goş düwmesine basyň.",
+    "fetchFailed": "Bişiriş ýazgylary barada maglumat alnanda ýalňyşlyk ýüze çykdy.",
+    "saved": "Bişiriş ýazgysy serwere şowly goşuldy.",
+    "saveFailed": "Ýalňyşlyk: serwere iberilen haýyş şowsuz boldy.",
+    "recipesHeading": "Şunda bişirilen reseptler",
+    "noRecipes": "Entek hiç bir resept baglanmady.",
+    "recipesFailed": "Reseptleriňizi alyp bolmady, şonuň üçin häzir hiç birini baglap bolmaýar.",
+    "pickRecipe": "Şunda bişirilen resept",
+    "linkRecipe": "Resepti bagla",
+    "unlink": "Baglanyşygy aýyr",
+    "unlinkRecipe": "{title} reseptiniň baglanyşygyny aýyr",
+    "linkFailed": "Baglanyşygy ýatda saklap bolmady."
+  },
+  "notes": {
+    "title": "Bellikler",
+    "lead": "Syrçalaryňyz barada ýatda saklamaga degişli başga zatlar.",
+    "newHeading": "Täze bellik",
+    "titleLabel": "Ady",
+    "content": "Bellik",
+    "save": "Ýatda sakla",
+    "mineHeading": "Ýatda saklanan belliklerim",
+    "noneSaved": "Entek ýok. Ýatda saklanan bellikler şu ýerde görünýär.",
+    "titleMissing": "Bellige at beriň.",
+    "contentMissing": "Belligi ýazyň.",
+    "untitled": "Atsyz bellik",
+    "fetchFailed": "Bellikler barada maglumat alnanda ýalňyşlyk ýüze çykdy.",
+    "saved": "Bellik serwere şowly goşuldy.",
+    "saveFailed": "Ýalňyşlyk: serwere iberilen haýyş şowsuz boldy."
+  },
+  "trash": {
+    "title": "Sebet",
+    "lead": "Aýran zatlaryňyz (reseptler, materiallar, goşantlar, bellikler, bişiriş ýazgylary we maslahatlar) şu ýerde 30 gün garaşýar. Olary yzyna gaýtaryň ýa-da düýbünden pozuň.",
+    "listHeading": "Sebetde",
+    "none": "Sebet boş.",
+    "untitled": "Atsyz",
+    "kinds": {
+      "recipes": "Resept",
+      "materials": "Material",
+      "additives": "Goşant",
+      "notes": "Bellik",
+      "firing": "Bişiriş ýazgysy",
+      "advice": "Maslahat",
+      "other": "Ýazgy"
+    },
+    "removedOn": "Aýrylan senesi: {date}",
+    "goesOn": "Düýbünden pozuljak senesi: {date}",
+    "byApp": "Birikdirilen programma tarapyndan aýryldy",
+    "putBack": "Yzyna gaýtar",
+    "putBackName": "{name} ýazgysyny yzyna gaýtar",
+    "restored": "«{name}» öňki ýerine gaýtaryldy.",
+    "restoredAlready": "«{name}» eýýäm yzyna gaýtarylypdy.",
+    "restoreFailed": "«{name}» ýazgysyny yzyna gaýtaryp bolmady. Gaýtadan synanyşyň.",
+    "deleted": "«{name}» düýbünden pozuldy.",
+    "empty": "Sebedi boşat",
+    "emptyQuestion": "Sebetdäki {count, plural, one {# ýazgy} other {ähli # ýazgy}} düýbünden pozulsynmy? Muny yzyna gaýtaryp bolmaz.",
+    "emptyYes": "Hawa, boşat",
+    "emptying": "Boşadylýar...",
+    "emptied": "Sebet boş.",
+    "emptyFailed": "Sebedi boşadyp bolmady. Gaýtadan synanyşyň.",
+    "fetchFailed": "Sebedi ýükläp bolmady. Gaýtadan synanyşyň."
+  }
+}

@@ -81,7 +81,7 @@ describe('the languages in groups', () => {
       'te',
       'ur'
     ]);
-    expect(sections[8]!.codes).toEqual(['my', 'ceb', 'fil', 'id', 'km', 'th', 'vi']);
+    expect(sections[8]!.codes).toEqual(['my', 'ceb', 'fil', 'id', 'km', 'ms', 'th', 'vi']);
   });
 
   it('lists every language offered once, and a group only where there is a language in it', () => {
@@ -119,8 +119,11 @@ describe('the languages in groups', () => {
     expect(found('spanish')).toEqual(['es', 'es-419']);
     expect(found('latinoam')).toEqual(['es-419']);
     expect(found('turkce')).toEqual(['tr']);
-    expect(found('bahasa')).toEqual(['id']);
+    expect(found('bahasa')).toEqual(['id', 'ms']);
     expect(found('indonesian')).toEqual(['id']);
+    expect(found('melayu')).toEqual(['ms']);
+    // The start of Malayalam's English name too.
+    expect(found('malay')).toEqual(['ml', 'ms']);
     expect(found('日本')).toEqual(['ja']);
     expect(found('chinese')).toEqual(['zh-Hans', 'zh-Hant']);
     expect(found('portugal')).toEqual(['pt-PT']);

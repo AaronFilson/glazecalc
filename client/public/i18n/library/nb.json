@@ -1,0 +1,53 @@
+{
+  "common": {
+    "formulaHelp": "Skriv en formel med vanlige tall, for eksempel {typed}: antallene vises senket, {shown}. For å binde sammen delene av en formel, som i {joined}, kopierer du dette punktet:",
+    "relatedTo": "Beslektet med",
+    "notes": "Notater",
+    "loi": "Glødetap (LOI), %",
+    "molecularWeight": "Molekylvekt for råformelen (brukes bare hvis glødetap står tomt)",
+    "formulaHeading": "Formelen, brent",
+    "oxideSelection": "Oksid",
+    "noOxide": "ingen",
+    "addOxide": "Legg oksidet til i listen",
+    "formulaIn": "Denne formelen er i",
+    "percent": "Prosent",
+    "molecular": "Molar (Segerformel)",
+    "amount": "mengde",
+    "removeOxide": "Fjern",
+    "removeOxideName": "Fjern {oxide} fra formelen",
+    "save": "Lagre",
+    "elements": "Grunnstoffer",
+    "removeNote": "Lagrede oppskrifter har sin egen kopi, så de endres ikke.",
+    "saveFailed": "Feil: forespørselen til serveren mislyktes."
+  },
+  "material": {
+    "title": "Råvarer",
+    "lead": "Dine egne råvarer, lagt inn som en kjemisk formel eller en oksidanalyse.",
+    "newHeading": "Legg til en råvare",
+    "name": "Navn",
+    "rawFormula": "Råformel",
+    "weightsNote": "Ekvivalentvekten og brent vekt beregnes fra formelen og glødetapet når du lagrer.",
+    "mineHeading": "Egne råvarer",
+    "none": "Ingen ennå. Råvarer du legger til nedenfor, kan brukes i oppskriftene dine, ved siden av standardråvarene.",
+    "rawFormulaColumn": "Råformel",
+    "standardHeading": "Standardråvarer",
+    "fetchFailed": "Det oppstod en feil da informasjonen om råvarene skulle hentes.",
+    "standardFetchFailed": "Det oppstod en feil da informasjonen om standardråvarene skulle hentes.",
+    "saved": "Fullført. Råvaren ble lagt til i databasen."
+  },
+  "additive": {
+    "title": "Tilsetninger og fargestoffer",
+    "lead": "Fargestoffer og blakningsmidler som måles i tillegg til grunnoppskriften, som kobolt- eller tinnoksid. En oppskrift kan holde dem utenfor Segerformelen eller regne dem med i den.",
+    "newHeading": "Legg til en tilsetning eller et fargestoff",
+    "name": "Navn",
+    "formulaAsSold": "Formel, slik den selges",
+    "noChemistry": "Den har ingen oksidanalyse, som et kommersielt fargelegeme: hold den utenfor Segerformelen",
+    "firedNote": "Skriv inn det den gir glasuren etter brenning: svart koboltoksid, {asSold}, er {fired} med {loi} % glødetap. Da kan en oppskrift regne den med i Segerformelen.",
+    "mineHeading": "Egne tilsetninger og fargestoffer",
+    "none": "Ingen ennå. Tilsetninger du legger til nedenfor, kan brukes i oppskriftene dine, ved siden av standardtilsetningene.",
+    "standardHeading": "Standardtilsetninger",
+    "fetchFailed": "Det oppstod en feil da informasjonen om tilsetningene skulle hentes.",
+    "standardFetchFailed": "Det oppstod en feil da informasjonen om standardtilsetningene skulle hentes.",
+    "saved": "Fullført. Tilsetningen ble lagt til i databasen."
+  }
+}

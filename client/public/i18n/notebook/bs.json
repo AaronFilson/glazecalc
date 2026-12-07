@@ -1,0 +1,160 @@
+{
+  "home": {
+    "title": "Vaša radionička bilježnica",
+    "signedInAs": "Prijavljeni ste kao {email}.",
+    "trying": "Isprobavate aplikaciju Glazecalc kao {name}. Počnite s receptom.",
+    "welcomeBack": "Nastavite tamo gdje ste stali.",
+    "welcome": {
+      "heading": "Dobro došli u aplikaciju Glazecalc",
+      "text": "Vaša bilježnica je spremna. Dobar prvi korak: upišite glazuru koju već miješate, njene sirovine i količine, i pogledajte njenu Segerovu formulu.",
+      "firstRecipe": "Započnite svoj prvi recept",
+      "confirmHeading": "Potvrdite svoju e-mail adresu",
+      "confirm": "Potvrdite svoju e-mail adresu: poslali smo link na {email}. Potrebna je za prijavu u dva koraka. Link možete ponovo poslati sa <account>stranice računa</account>.",
+      "confirmText": "Poslali smo link na {email}. Otvorite ga da potvrdite da je adresa vaša: potrebna je za prijavu u dva koraka. Link možete ponovo poslati sa <account>stranice računa</account>."
+    },
+    "sections": {
+      "recipe": {
+        "title": "Recepti",
+        "text": "Sastavite glazuru od sirovina i količina, pogledajte njenu Segerovu formulu (UMF) i sačuvajte je."
+      },
+      "import": {
+        "title": "Lijepljenje recepata",
+        "text": "Zalijepite recepte s web stranice, iz tabele ili bilješki, provjerite šta je pročitano i sačuvajte ih."
+      },
+      "blends": {
+        "title": "Mješavine za probne pločice",
+        "text": "Pomiješajte dva, tri ili četiri svoja recepta u numerisane probne pločice, uz ono što treba izvagati za svaku."
+      },
+      "material": {
+        "title": "Sirovine",
+        "text": "Dodajte vlastite sirovine, iz hemijske formule ili analize dobavljača."
+      },
+      "additive": {
+        "title": "Dodaci i bojila",
+        "text": "Čuvajte bojila i zamućivače koje dodajete povrh osnovne glazure."
+      },
+      "firing": {
+        "title": "Zapisnici pečenja",
+        "text": "Bilježite vremena, temperature i kupe za svako pečenje."
+      },
+      "notes": {
+        "title": "Bilješke",
+        "text": "Čuvajte rezultate proba i sve ostalo što vrijedi zapamtiti."
+      },
+      "advice": {
+        "title": "Savjeti o glazurama",
+        "text": "Savjeti o miješanju, glaziranju i pečenju, i vaši vlastiti savjeti."
+      },
+      "guides": {
+        "title": "Vodiči",
+        "text": "Od toga šta je glazura do njenog pečenja, uz brigu da svi usput budu sigurni."
+      },
+      "trash": {
+        "title": "Korpa za otpatke",
+        "text": "Vratite ono što ste uklonili u posljednjih 30 dana."
+      },
+      "account": {
+        "title": "Račun i postavke",
+        "text": "Postavke, vaša lozinka, prijava u dva koraka i preuzimanje svega što ovdje čuvate."
+      },
+      "solve": {
+        "title": "Izračunaj prema cilju",
+        "text": "Upišite Segerovu formulu ili oksidnu analizu i sastavite recept od sirovina koje imate."
+      },
+      "assistants": {
+        "title": "AI asistenti",
+        "text": "Povežite Claude, Copilot, Cursor ili Gemini preko MCP-a da provjeravaju hemiju ili čitaju vašu bilježnicu."
+      }
+    },
+    "newHere": "Segerova formula vam je nova? <advice>Stranica sa savjetima</advice> objašnjava osnove, a <about>stranica o aplikaciji</about> kaže kako Glazecalc radi."
+  },
+  "firing": {
+    "title": "Zapisnici pečenja",
+    "lead": "Zabilježite svako pečenje: vremena, temperature, kupe i napomene o peći.",
+    "newHeading": "Novo pečenje",
+    "titleLabel": "Naziv",
+    "kiln": "Peć",
+    "date": "Datum",
+    "notes": "Napomene",
+    "fieldSelect": "Polja za bilježenje",
+    "addField": "Dodaj polje",
+    "included": "Polja u ovom zapisniku",
+    "moveLeft": "Pomjeri polje ulijevo",
+    "moveRight": "Pomjeri polje udesno",
+    "removeField": "Ukloni polje",
+    "addRow": "Dodaj red u tabelu pečenja",
+    "addRowWhy": "Prvo dodajte polje.",
+    "recordHeading": "Zabilježi pečenje",
+    "rowActions": "Radnje s redom",
+    "cell": "{field}, red {row}",
+    "removeRow": "Ukloni red",
+    "save": "Sačuvaj",
+    "storedHeading": "Moja sačuvana pečenja",
+    "noneSaved": "Još nema nijednog. Sačuvana pečenja prikazuju se ovdje.",
+    "storedIn": "Peć: {kiln}. Datum pečenja: {date}",
+    "storedOn": "Datum pečenja: {date}",
+    "storedNotes": "Napomene: {notes}",
+    "titleMissing": "Dajte pečenju naziv.",
+    "fieldsMissing": "Dodajte najmanje jedno polje za bilježenje, na primjer {example}.",
+    "chooseField": "Odaberite polje koje želite dodati, pa kliknite dugme Dodaj polje.",
+    "fetchFailed": "Došlo je do greške pri preuzimanju podataka o zapisnicima pečenja.",
+    "saved": "Zapisnik pečenja je uspješno dodan na server.",
+    "saveFailed": "Greška: zahtjev serveru nije uspio.",
+    "recipesHeading": "Recepti pečeni u njemu",
+    "noRecipes": "Još nema povezanih recepata.",
+    "recipesFailed": "Nije moguće preuzeti vaše recepte, pa sada ne možete povezati nijedan.",
+    "pickRecipe": "Recept pečen u njemu",
+    "linkRecipe": "Poveži recept",
+    "unlink": "Ukloni vezu",
+    "unlinkRecipe": "Ukloni vezu s receptom {title}",
+    "linkFailed": "Nije moguće sačuvati vezu."
+  },
+  "notes": {
+    "title": "Bilješke",
+    "lead": "Sve ostalo što vrijedi zapamtiti o vašim glazurama.",
+    "newHeading": "Nova bilješka",
+    "titleLabel": "Naslov",
+    "content": "Bilješka",
+    "save": "Sačuvaj",
+    "mineHeading": "Moje sačuvane bilješke",
+    "noneSaved": "Još nema nijedne. Sačuvane bilješke prikazuju se ovdje.",
+    "titleMissing": "Dajte bilješci naslov.",
+    "contentMissing": "Napišite bilješku.",
+    "untitled": "Bilješka bez naslova",
+    "fetchFailed": "Došlo je do greške pri preuzimanju bilješki.",
+    "saved": "Bilješka je uspješno dodana na server.",
+    "saveFailed": "Greška: zahtjev serveru nije uspio."
+  },
+  "trash": {
+    "title": "Korpa za otpatke",
+    "lead": "Ono što uklonite (recepti, sirovine, dodaci, bilješke, zapisnici pečenja i savjeti) čeka ovdje 30 dana. Vratite ga ili ga trajno izbrišite.",
+    "listHeading": "U korpi za otpatke",
+    "none": "Korpa za otpatke je prazna.",
+    "untitled": "Bez naziva",
+    "kinds": {
+      "recipes": "Recept",
+      "materials": "Sirovina",
+      "additives": "Dodatak",
+      "notes": "Bilješka",
+      "firing": "Zapisnik pečenja",
+      "advice": "Savjet",
+      "other": "Zapis"
+    },
+    "removedOn": "Uklonjeno {date}",
+    "goesOn": "Trajno se briše {date}",
+    "byApp": "Uklonila povezana aplikacija",
+    "putBack": "Vrati",
+    "putBackName": "Vrati stavku {name}",
+    "restored": "Stavka „{name}” vraćena je tamo gdje je bila.",
+    "restoredAlready": "Stavka „{name}” je već vraćena.",
+    "restoreFailed": "Stavku „{name}” nije moguće vratiti. Pokušajte ponovo.",
+    "deleted": "Stavka „{name}” je trajno izbrisana.",
+    "empty": "Isprazni korpu za otpatke",
+    "emptyQuestion": "Trajno izbrisati {count, plural, one {# zapis} few {sva # zapisa} other {svih # zapisa}} iz korpe za otpatke? Ovo se ne može poništiti.",
+    "emptyYes": "Da, isprazni",
+    "emptying": "Pražnjenje...",
+    "emptied": "Korpa za otpatke je prazna.",
+    "emptyFailed": "Nije moguće isprazniti korpu za otpatke. Pokušajte ponovo.",
+    "fetchFailed": "Nije moguće učitati korpu za otpatke. Pokušajte ponovo."
+  }
+}

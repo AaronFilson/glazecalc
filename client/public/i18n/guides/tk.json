@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Bu gollanma sazlamalarda saýlanyşy ýaly, konuslar boýunça bişiriş üçin görkezilýär.",
+    "temperature": "Bu gollanma sazlamalarda saýlanyşy ýaly, temperatura boýunça bişiriş üçin görkezilýär.",
+    "showTemperature": "Temperatura boýunça bişiriş üçin görkez",
+    "showCones": "Konuslar boýunça bişiriş üçin görkez",
+    "sk": "Bu gollanma sazlamalarda saýlanyşy ýaly, SK konuslary (JIS R 8101) boýunça bişiriş üçin görkezilýär.",
+    "showSk": "SK konuslary (JIS R 8101) boýunça bişiriş üçin görkez",
+    "showOrton": "Orton konuslary boýunça bişiriş üçin görkez"
+  },
+  "notTranslated": "Bu gollanma entek terjime edilmedi, şonuň üçin iňlis dilinde görkezilýär.",
+  "sectionInEnglish": "Bu bölüm terjime edileli bäri üýtgedi, şonuň üçin onuň terjimesi täzelenýänçä iňlis dilinde görkezilýär.",
+  "list": {
+    "title": "Gollanmalar",
+    "lead": "Täze küýzegärler üçin ýönekeý dilde gollanmalar: syrçanyň näme bolýandygyndan başlap ony bişirmäge çenli, ýol boýy hemmäni howpsuz saklamak bilen.",
+    "note": "Bu gollanmalar öndürijileriň, howpsuzlyk edaralarynyň we tejribeli küýzegärleriň çap edýän maglumatlaryny jemleýär, çeşmeler her gollanmanyň ahyrynda berilýär. Olar başlangyç nokatdyr, materiallaryňyzyň howpsuzlyk maglumat sahypalarynyň, pejiňiziň ulanyş görkezmesiniň ýa-da ýerli düzgünleriň ornuny tutmaýar.",
+    "glazingBasics": {
+      "title": "Syrçalamak: esaslardan başlap",
+      "text": "Syrçanyň näme bolýandygy, onuň nädip ereýändigi we reseptde ýa-da halta üstünde duşjak ähli sözleriňiz düşündirilýär."
+    },
+    "makingAGlaze": {
+      "title": "Syrça nädip taýýarlanýar",
+      "text": "Syrçany satyn almak, saklamak, çekmek, garyşdyrmak we elekden geçirmek, soňra ony synamak we ýazgy ýöretmek."
+    },
+    "safeMixing": {
+      "title": "Howpsuz garyşdyrmak we wentilýasiýa",
+      "text": "Tozan, respiratorlar, arassalamak, has köp seresaplyk talap edýän materiallar we peji howalandyrmak."
+    },
+    "homeSafety": {
+      "title": "Maşgalaňyzy zäherlemäň",
+      "text": "Çagalar we öý haýwanlary bilen öýde küýzegärçilik: saklamak, tozan, peç we bir zat ýuwudylsa näme etmeli."
+    },
+    "firing": {
+      "title": "Ýönekeý peji bişirmek",
+      "text": "Konuslar, Kiln-Sitter enjamlary we el bilen öwrülýän sazlaýjylar, ilkinji bişiriş we syrça bişirişi üçin tertipler bilen."
+    },
+    "learnWithJohnBritt": {
+      "title": "John Brittiň mugt syrça kursy bilen öwreniň",
+      "text": "Onuň YouTube-daky mugt wideo kursy, bölüm-bölüm, okamak üçin gollanmalarymyz we Glazecalc programmasynda synap görmek üçin gönükmeler bilen. Iňlis dilinde."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Syrça hasaplamasyny öwretmek",
+      "text": "Synp ýa-da okuw topary üçin 6 sapak, üç komponentli plitajyklardan başlap iki ugurda işlenen Zeger formulasyna çenli, çap etmek üçin iş kagyzlary bilen."
+    }
+  },
+  "more": "Başga gollanmalar",
+  "related": {
+    "heading": "Maglumat sahypalary",
+    "cones": {
+      "title": "Konus tablisasy",
+      "text": "Orton we SK konuslary °C we °F boýunça temperaturalary bilen we her sanyň nireden alnandygy."
+    },
+    "materials": {
+      "title": "Standart materiallar",
+      "text": "Material toplumyndaky her material oksid analizi, Zeger formulasyna goşandy we howplary bilen."
+    },
+    "famous": {
+      "title": "Meşhur syrçalar",
+      "text": "Dünýä belli syrçalar, her biri öz däp bolan ýerli materiallaryndan, Zeger formulasy we siziň ýaşaýan ýeriňizde satylýan materiallardan düzülen görnüşi bilen."
+    }
+  },
+  "contents": "Şu sahypada",
+  "poison": {
+    "numbersFor": "Nomerler:",
+    "choose": "Ýurduňyzy ýa-da sebitiňizi saýlaň",
+    "label": "Kime jaň etmeli: {region}",
+    "caption": "Kime jaň etmeli: {region} (nomerler barlanan senesi: {date})",
+    "for": "Näme üçin",
+    "call": "Jaň ediň",
+    "notes": "Iş wagty we bellikler",
+    "emergency": "Gyssagly ýagdaý: huşsuz, dem almaýar, gyzma tutmasy",
+    "poisonAdvice": "{who, select, children {Zäherlenme boýunça maslahat: {name} (diňe çagalar üçin)} other {Zäherlenme boýunça maslahat: {name}}}",
+    "or": "ýa-da {number}",
+    "orCall": "ýa-da <link>{number}</link>",
+    "online": "Onlaýn: <link>{name}</link>.",
+    "poisonAdviceNone": "Zäherlenme boýunça maslahat",
+    "noLine": "Bu ýerde zäherlenme boýunça köpçülige açyk telefon liniýasyny tassyklap bilmedik. Lukmanyňyza jaň ediň, gyssagly bolsa, gyssagly kömek nomerine jaň ediň.",
+    "medicalAdvice": "Lukmançylyk maslahaty: {name}",
+    "animals": "Haýwanlar: {name}",
+    "animalsNone": "Haýwanlar",
+    "vet": "Weterinar lukmanyňyza jaň ediň.",
+    "checkedOn": "Barlanan senesi:",
+    "choosePrompt": "Ol ýerde kime jaň etmelidigini görmek üçin ýurduňyzy ýa-da sebitiňizi saýlaň.",
+    "ministry": "Saglygy goraýyş ministrliginiň sahypasy: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "udel agram {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz imperial pintde ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Dükanlar:",
+    "label": "Dükanlar: {region}",
+    "caption": "{region} sebitinde syrça üçin çig mallary satýan käbir dükanlar (barlanan senesi: {date})",
+    "nearbyCaption": "{region} sebitine eltip berýändiklerini aýdýan başga ýerlerdäki dükanlar (barlanan senesi: {date})",
+    "shop": "Dükan",
+    "sells": "Satýar",
+    "packs": "Görlen gaplamalar",
+    "seen": "Görlen materiallar, dükanyň atlary bilen",
+    "what": {
+      "materials": "syrça üçin çig mallar",
+      "frits": "frittalar",
+      "oxides": "oksidler",
+      "stains": "taýýar keramiki pigmentler",
+      "clays": "toýun",
+      "glazes": "taýýar syrçalar",
+      "kilns": "keramika peçleri"
+    },
+    "none": "{region} sebitinde syrça üçin çig mallary satýan dükan tapmadyk.",
+    "unknown": "{region} sebitinde dükanlary entek gözlemedik.",
+    "choosePrompt": "Ol ýerdäki dükanlary görmek üçin ýurduňyzy ýa-da sebitiňizi saýlaň."
+  },
+  "silica": {
+    "limitIn": "Çäk:",
+    "label": "Kremniý dioksidiniň çägi: {region}",
+    "caption": "{region} sebitinde öýkene ýetýän kristal kremniý dioksidi üçin iş ýerindäki çäk, 8 sagadyň ortaçasy (barlanan senesi: {date})",
+    "captionControl": "{region} sebitinde iş zolagynyň howasyndaky öýkene ýetýän kristal kremniý dioksidi üçin ölçeg (barlanan senesi: {date})",
+    "both": "Kwars we kristobalit",
+    "freeSilica": "Erkin kremniý dioksidi",
+    "quartz": "Kwars",
+    "cristobalite": "Kristobalit",
+    "actionLevel": "Çäre görülmeli dereje",
+    "formula": "Gözegçilik toplanmasy, bu ýerde Q — tozandaky erkin kremniý dioksidi, % bilen",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Öýkene ýetýän kwars üçin çäk, bu ýerde Q — tozandaky kremniý dioksidi (SiO₂), % bilen",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kwars, tutuşlygyna kwarsdan ybarat tozan üçin",
+    "cristobaliteAll": "Kristobalit, tutuşlygyna kristobalitden ybarat tozan üçin",
+    "allFree": "Tutuşlygyna erkin kremniý dioksidinden ybarat tozan üçin gözegçilik toplanmasy",
+    "bandFromTo": "{from} %-den {to} %-e çenli erkin kremniý dioksidi (SiO₂) bolan tozan",
+    "bandOverTo": "{from} %-den köp we {to} %-e çenli erkin kremniý dioksidi bolan tozan",
+    "bandAbove": "{from} %-den köp erkin kremniý dioksidi bolan tozan",
+    "untilDate": "Şu senä çenli: {date}",
+    "fromDate": "Şu seneden başlap: {date}",
+    "beforeFormula": "Öýkene ýetýän tozan üçin çäk, bu ýerde Q — onuň içindäki kristal kremniý dioksidi, % bilen",
+    "beforeAll": "Tutuşlygyna kristal kremniý dioksidinden ybarat tozan üçin",
+    "recommended": "Maslahat berýän: {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Hökmany çäk.",
+      "indicative": "Maslahat berilýän çäk: ugur görkezýän san, kanuny aňryçäk däl.",
+      "assessment": "Baha bermegiň ölçegi, hökmany çäk däl.",
+      "control": "Gözegçilik toplanmasy (管理濃度): iş zolagynyň howasyna şol ýerdäki ölçeglere görä baha bermek üçin ölçeg, bir adamyň dem bilen içine çekýän mukdarynyň çägi däl."
+    },
+    "setBy": "Kesgitleýän resminama: <link>{law}</link>.",
+    "from": "Güýje giriş senesi: {date}.",
+    "beforeSetBy": "Oňa çenli çägi <link>{law}</link> kesgitleýär.",
+    "lowerThanEu": "ÝB-niň {value} mg/m³ hökmany çäginden pes.",
+    "sameAsEu": "ÝB-niň hökmany çägi bilen deň.",
+    "recommendedBy": "{abbr} ({by}) bu bahany özüniň <link>{title}</link> resminamasynda maslahat berýär. Bu kanun däl.",
+    "respirators": "Bu ýerde tozan maskalary klas boýunça satylýar: syrça tozany üçin {everyday}, has güýçli gorag üçin {higher} (<link>resmi klaslar</link>).",
+    "unknown": "{region} sebitinde milli çägi tassyklap bilmedik. ÝB-niň {value} mg/m³ hökmany çägi her agza döwletde ulanylýar.",
+    "noData": "{region} sebitinde çägi entek tassyklamadyk.",
+    "statesLabel": "Ştatlaryň kesgitlän çäkleri: {region}",
+    "statesCaption": "Käbir ştatlaryň kwars saklaýjy tozan üçin kesgitlän çäkleri, bu ýerde Q — tozandaky kwars, % bilen. Olary diňe başgalaryň çap eden nusgalarynda okadyk, şonuň üçin olar tassyklanmadyk (barlanan senesi: {date}).",
+    "state": "Ştat",
+    "respirableDust": "Öýkene ýetýän tozan",
+    "totalDust": "Jemi tozan",
+    "cutOff": "Okan nusgamyzda kesilip galypdyr",
+    "stateSetBy": "{area}: kesgitleýän resminama <link>{law}</link>.",
+    "agency": "Zähmet howpsuzlygy boýunça döwlet edarasy: <link>{name}</link>.",
+    "agencySilica": "Onuň <link>kremniý dioksidi baradaky sahypasy</link>.",
+    "choosePrompt": "Onuň çägini görmek üçin ýurduňyzy ýa-da sebitiňizi saýlaň."
+  },
+  "food": {
+    "rulesIn": "Düzgünler:",
+    "label": "Keramiki önümler üçin çäkler: {region}",
+    "caption": "{region} sebitinde kanuny barlagda bişirilen önümiň syzdyryp çykarmagyna rugsat berilýän mukdar (barlanan senesi: {date})",
+    "article": "Önümiň görnüşi",
+    "lead": "Gurşun",
+    "cadmium": "Kadmiý",
+    "category": {
+      "flat": "Içine zat guýup bolmaýan ýa-da çuňlugy 25 mm-den köp bolmadyk önümler",
+      "fillable": "Içine zat guýup bolýan beýleki önümler",
+      "cooking": "Islendik ululykdaky nahar bişirmek üçin gaplar; 3 L-den uly gaplama we saklamak üçin gaplar",
+      "rimBand": "Içmek üçin gabyň gyrasy: içinden we daşyndan 2 cm giňlikdäki zolak",
+      "rimArticle": "Içmek üçin gabyň gyrasy: ýokarky gyrasyndan aşakda daşyndaky 20 mm giňlikdäki zolak, bir önüm üçin",
+      "flatware": "Ýasy gaplar, çuňlugy 25 mm-den köp däl",
+      "smallHollow": "Kiçi çuň gaplar, 1,1 L-den az, käselerden we bulgurlardan başga",
+      "cups": "Käseler we bulgurlar",
+      "largeHollow": "Uly çuň gaplar, 1,1 L we ondan köp, küýzelerden başga",
+      "pitchers": "Küýzeler",
+      "auSmall": "Käseler, bulgurlar, küýzejikler, okaralar, çäýnekler we 1100 mL-den az beýleki saçak gaplary",
+      "auLarge": "Şolar, 1100 mL we ondan köp",
+      "auPlates": "Tabaklar, käse tabaklary we şuňa meňzeş saçak gaplary",
+      "auCooking": "Nahar bişirmek üçin gaplar",
+      "jpFlat": "Içine zat guýup bolmaýan ýa-da çuňlugy 2,5 cm-den az önümler",
+      "jpSmall": "1,1 L-den az beýleki önümler, nahar bişirmek üçin däl",
+      "jpLarge": "1,1 L we ondan köp, ýöne 3 L-den az beýleki önümler, nahar bişirmek üçin däl",
+      "jpStorage": "3 L we ondan köp beýleki önümler, nahar bişirmek üçin däl",
+      "jpCooking": "Nahar bişirmek üçin gaplar, çuňlugy 2,5 cm we ondan köp",
+      "krFlat": "Içine zat guýup bolmaýan ýa-da çuňlugy 2,5 cm-den az önümler",
+      "krSmall": "Içine zat guýup bolýan beýleki önümler, 1,1 L-den az",
+      "krMedium": "Içine zat guýup bolýan beýleki önümler, 1,1 L we ondan köp, ýöne 3 L-den az",
+      "krStorage": "Içine zat guýup bolýan beýleki önümler, 3 L we ondan köp",
+      "krCooking": "Nahar bişirmek üçin gaplar, iýmit gyzdyrmak üçin",
+      "twFlat": "Içine zat guýup bolmaýan ýa-da çuňlugy 2,5 cm-den köp bolmadyk önümler",
+      "twSmall": "Çuňlugy 2,5 cm-den köp, 1,1 L-e çenli önümler",
+      "twLarge": "Çuňlugy 2,5 cm-den köp, 1,1 L-den uly önümler",
+      "myFlat": "Ýasy gaplar",
+      "mySmall": "Kiçi çuň gaplar",
+      "myLarge": "Uly çuň gaplar",
+      "myCooking": "Nahar bişirmek üçin gaplar",
+      "idFlat": "Içki çuňlugy 25 mm-den köp bolmadyk önümler",
+      "idSmall": "Içki çuňlugy 25 mm-den köp, 1100 mL-den az önümler",
+      "idLarge": "Içki çuňlugy 25 mm-den köp, 1100 mL we ondan köp önümler",
+      "thFlat": "Çuňlugy 25 mm-den köp bolmadyk önümler",
+      "thSmall": "Çuňlugy 25 mm-den köp, 1,1 L-den az önümler",
+      "thLarge": "Çuňlugy 25 mm-den köp, 1,1 L we ondan köp önümler",
+      "thInfant": "12 aýa çenli bäbekleriň iýmiti üçin gaplar",
+      "thCooking": "Nahar bişirmek üçin gaplar, nahar bişirilendäki yssa çydar ýaly ýasalan",
+      "vnFlat": "Iýmit saklamak ýa-da bişirmek üçin ýalpak önümler",
+      "vnSmall": "Iýmit saklamak üçin çuň önümler, 1100 mL-den az",
+      "vnMedium": "Iýmit saklamak üçin çuň önümler, 1100 mL we ondan köp, ýöne 3000 mL-den az",
+      "vnStorage": "Iýmit saklamak üçin çuň önümler, 3000 mL we ondan köp",
+      "vnCooking": "Nahar bişirmek üçin çuň önümler",
+      "vnCups": "Käseler we kiçi okaralar",
+      "cnFlat": "Ýasy gaplar, çuňlugy 25 mm ýa-da ondan az",
+      "cnSmall": "Kiçi çuň gaplar, 1,1 L-den az, käselerden başga",
+      "cnLarge": "Uly çuň gaplar, 1,1 L we ondan köp, ýöne 3 L-den az",
+      "cnStorage": "Saklamak üçin bankalar, 3 L we ondan köp",
+      "cnCups": "Suw ýa-da içgi üçin käseler",
+      "cnCooking": "Nahar bişirmek üçin gaplar, iýmit gyzdyrmak üçin",
+      "eaeuLarge": "Uly çuň gaplar, 1,1 L we ondan köp",
+      "eaeuStorage": "Saklamak üçin çuň gaplar"
+    },
+    "judged": {
+      "average": "6 önümiň ortaçasy",
+      "each": "6 önümiň islendik biri",
+      "averageOf": "{count} önümiň ortaçasy",
+      "eachOf": "{count} önümiň islendik biri"
+    },
+    "euRules": "Bu ýerde ÝB-niň düzgünleri ulanylýar.",
+    "law": "Kesgitleýän resminama: <link>{law}</link>.",
+    "inForce": "Güýje giren senesi: {date}.",
+    "atMost": "Önüm çäkden köp syzdyryp çykarmasa, barlagdan geçýär: kanunda «iň köp» diýlip ýazylýar.",
+    "ppm": "Bu ýerde ppm synag ergininiň bir litrindäki milligram (mg/L) diýmekdir.",
+    "unknown": "{region} sebitindäki düzgünleri entek tassyklamadyk.",
+    "none": "{region} sebitinde bişirilen önümiň syzdyryp çykaryp biljek gurşuny we kadmiýi üçin çäk kesgitleýän kanun ýok (barlanan senesi: {date}).",
+    "noneSource": "Çeşme: <link>{law}</link>.",
+    "choosePrompt": "Onuň düzgünlerini görmek üçin ýurduňyzy ýa-da sebitiňizi saýlaň."
+  },
+  "equivalents": {
+    "buyingIn": "Satyn almak:",
+    "label": "{library, select, US {ABŞ-da satylýan ornuny tutujylar} UK {Birleşen Patyşalykda satylýan ornuny tutujylar} EU {ÝB-de satylýan ornuny tutujylar} JP {Ýaponiýada satylýan ornuny tutujylar} other {Awstraliýada we Täze Zelandiýada satylýan ornuny tutujylar}}",
+    "caption": "{library, select, US {ABŞ-da satylmaýan materiallar, her biri şol ýerde satylýan iň ýakyny bilen} UK {Birleşen Patyşalykda satylmaýan materiallar, her biri şol ýerde satylýan iň ýakyny bilen} EU {ÝB-de satylmaýan materiallar, her biri şol ýerde satylýan iň ýakyny bilen} JP {Ýaponiýada satylmaýan materiallar, her biri şol ýerde satylýan iň ýakyny bilen} other {Awstraliýada we Täze Zelandiýada satylmaýan materiallar, her biri şol ýerde satylýan iň ýakyny bilen}}",
+    "material": "Reseptde",
+    "soldIn": "Satylýan ýeri",
+    "closest": "{library, select, US {ABŞ-da satylýan iň ýakyny} UK {Birleşen Patyşalykda satylýan iň ýakyny} EU {ÝB-de satylýan iň ýakyny} JP {Ýaponiýada satylýan iň ýakyny} other {Awstraliýada we Täze Zelandiýada satylýan iň ýakyny}}",
+    "apart": "tapawudy {grams} g/100 g",
+    "noneClose": "15 g/100 g aralygynda hiç zat ýok: himiýasy boýunça deňeşdiriň.",
+    "loading": "Material toplumy ýüklenýär…",
+    "failed": "Material toplumyny ýükläp bolmady. Soňra gaýtadan synanyşyň.",
+    "choosePrompt": "Ol ýerde nämäniň satylýandygyny görmek üçin ýurduňyzy ýa-da sebitiňizi saýlaň."
+  },
+  "stull": {
+    "title": "Stull diagrammasy: Zeger formulasynda kremniý dioksidi we alýuminiý oksidi",
+    "regions": {
+      "unfused": "eremedik",
+      "matte": "ýalpyldysyz",
+      "semi-matte": "ýarym ýalpyldysyz",
+      "bright": "ýalpyldawuk",
+      "underfired": "ýeterlik bişmedik",
+      "crazed": "jaýryk atan"
+    },
+    "keyBright": "Nokatly çyzyk: Stullyň syrçalarynyň iň ýalpyldawuk bolan ýeri.",
+    "keyCrazed": "Ştrihlenen meýdan: olaryň jaýryk atan ýeri.",
+    "note": "Ugur görkeziji, çaklama däl. R. T. Stull (Transactions of the American Ceramic Society, 1912) takmynan konus 11-de, eredijileri 0,3 K₂O we 0,7 CaO derejesinde berkidip bişiripdir; beýleki eredijiler we bişirişler meýdanlary süýşürýär, diňe ýeterlik bişmändigi sebäpli ýalpyldysyz bolan syrça diagrammada şonda-da ýalpyldawuk meýdana düşüp biler. Meýdanlar Glazy olary nähili çekýän bolsa, şeýle görkezilýär.",
+    "inGuide": "Kremniý dioksidi (SiO₂) keseligine, takmynan 1-den 7-ä çenli, alýuminiý oksidi (Al₂O₃) dikligine, 0-dan 1-e çenli, ikisi hem Zeger formulasyndan. Çepden ýelpewaç ýaly pazlar açylýar: çep ýokarda eremedik, soňra ýalpyldysyz, soňra ýarym ýalpyldysyz. Olaryň sagyndaky reňklenmedik bölek ýalpyldawuk, onuň içindäki nokatly çyzyk Stullyň syrçalarynyň iň ýalpyldawuk bolan ýeri. Ýeterlik bişmedik meýdan sag aşakda, alýuminiý oksidi az, kremniý dioksidi köp. Diagrammanyň aşak böleginde we çep tarapyndaky ştrihlenen meýdan onuň synaglarynyň jaýryk atan ýeri."
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Hasaba gir",
+    "keepHeading": "Işiňizi saklaň",
+    "signUpHeading": "Hasabyňyzy dörediň",
+    "signInLead": "Syrça depderiňize ýene hoş geldiňiz.",
+    "keepLead": "{name} ady bilen döreden ähli zadyňyzy saklaň: e-poçtaňyzy we açar sözüni goşuň. Ol mugt bolmagynda galýar.",
+    "signUpLead": "Mugt. Reseptleriňiz, materiallaryňyz we bellikleriňiz diňe hasabyňyzda gizlin saklanýar.",
+    "trialNote": "Eýýäm hasabyňyz barmy? Hasaba girseňiz, {name} ady bilen döreden zatlaryňyz şol hasaba geçýär. Täze gelen bolsaňyz, ony saklamak üçin munuň ýerine <signup>hasap dörediň</signup>.",
+    "email": "E-poçta",
+    "password": "Açar sözi",
+    "passwordHint": "Azyndan 8 nyşan.",
+    "confirmation": "Açar sözüni tassyklaň",
+    "keepSignedIn": "Meni şu enjamda hasapda sakla",
+    "passwordMissing": "Açar sözüňizi giriziň.",
+    "createAccount": "Hasap döret",
+    "signIn": "Hasaba gir",
+    "haveAccount": "Eýýäm hasabyňyz barmy? <signin>Hasaba giriň</signin>",
+    "privacy": "E-poçtaňyz we ýatda saklaýan zatlaryňyz diňe hasabyňyzy işletmek üçin ulanylýar we ABŞ-da Amazon Web Services hyzmatynda saklanýar. <privacy>Glazecalc maglumatlaryňyzy nädip işleýär</privacy>",
+    "terms": "Hasap döretmek bilen siz <terms>Ulanyş şertlerini</terms> kabul edýärsiňiz.",
+    "dataNotice": "Glazecalc mugt, açyk çeşmeli taslama, hasaplar bolsa Amerikanyň Birleşen Ştatlaryndaky serwerlerde saklanýar. Gollanmalary okap we kalkulýatory hasapsyz synap görüp ýa-da öz nusgaňyzy işledip bilersiňiz. Bu ýerde hasap döretmek-döretmezlik siziň öz kararyňyz, taslama bolsa munuň üçin hiç hili jogapkärçilik çekmeýär. <where>Hasabyňyz nirede saklanýar we siziň saýlawyňyz</where>",
+    "forgot": "Açar sözüňizi unutdyňyzmy? Ony täzeden düzüň",
+    "newHere": "Täze geldiňizmi? <signup>Mugt hasap dörediň</signup>",
+    "signUpFailed": "Ýalňyşlyk: hasaby döredip bolmady.",
+    "signInFailed": "Ýalňyşlyk: hasaba girip bolmady.",
+    "or": "ýa-da",
+    "passkeySignIn": "Giriş açary bilen hasaba gir",
+    "passkeyHint": "Giriş açary açar sözüniň ýerine barmak yzyňyzy, ýüzüňizi ýa-da ekran gulpuny ulanýar. Ony hasap sahypaňyzda goşuň."
+  },
+  "secondStep": {
+    "heading": "Iki tapgyrly hasaba giriş",
+    "signingInAs": "Açar sözüňiz dogry. {email} hökmünde hasaba girmek üçin ýene bir tapgyr galdy.",
+    "leadCode": "Tassyklaýjy programmaňyzy açyň we onuň Glazecalc üçin görkezýän koduny giriziň.",
+    "leadPasskey": "Hasaba girmegi tamamlamak üçin giriş açaryňyzy ulanyň.",
+    "leadRecovery": "Iki tapgyrly hasaba girişi açanyňyzda ýatda saklan dikeldiş kodlaryňyzyň birini giriziň. Her kod bir gezek işleýär.",
+    "code": "Tassyklaýjy programmaňyzdaky kod",
+    "codeHint": "{digits} san. Her 30 sekuntdan täze kod görkezilýär.",
+    "codeFormat": "Tassyklaýjy programmaňyzdaky {digits} sanly kody giriziň.",
+    "recoveryCode": "Dikeldiş kody",
+    "recoveryHint": "Ol abcde-12345 ýaly görünýär.",
+    "recoveryMissing": "Dikeldiş kodlaryňyzyň birini giriziň.",
+    "finish": "Hasaba girmegi tamamla",
+    "usePasskey": "Giriş açaryny ulan",
+    "noPasskeysHere": "Bu brauzer giriş açarlaryny ulanyp bilmeýär. Aşakdaky başga usuly ulanyň ýa-da muny edip bilýän enjamda hasaba giriň.",
+    "useRecovery": "Onuň ýerine dikeldiş koduny ulan",
+    "useApp": "Onuň ýerine tassyklaýjy programmaňyzy ulan",
+    "startOver": "Başdan başla",
+    "reloadNote": "Bu tapgyr {minutes} minut garaşýar. Bu sahypadan çyksaňyz ýa-da ony täzeden ýükleseňiz, açar sözüňizi gaýtadan girizmeli bolarsyňyz.",
+    "expired": "Hasaba girmek gaty köp wagt aldy. Açar sözüňizi gaýtadan giriziň."
+  },
+  "passkey": {
+    "cancelled": "Giriş açary ulanylmady: haýyş ýatyryldy ýa-da wagty geçdi, ýa-da bu enjamda Glazecalc üçin giriş açary ýok. Gaýtadan synanyşyň ýa-da başga usuly ulanyň.",
+    "registered": "Bu giriş açary eýýäm hasabyňyzda bar.",
+    "browserFailed": "Bu brauzer giriş açaryny ulanyp bilmedi. Gaýtadan synanyşyň ýa-da başga usuly ulanyň."
+  },
+  "forgot": {
+    "heading": "Açar sözüňizi täzeden düzüň",
+    "checkInbox": "Gelen hatlaryňyzy we spam bukjasyny barlaň. Hiç zat gelmese, salgyny barlaň we gaýtadan haýyş ediň.",
+    "intro": "Hasabyňyzyň e-poçtasyny giriziň, biz size täze açar sözüni saýlamak üçin salgylanma ibereris.",
+    "email": "E-poçta:",
+    "send": "Täzeden düzmek üçin salgylanma iber",
+    "back": "Hasaba girmäge dolan",
+    "failed": "Ýalňyşlyk: açar sözüni täzeden düzmek üçin haty iberip bolmady. Gaýtadan synanyşyň."
+  },
+  "reset": {
+    "heading": "Täze açar sözüni saýlaň",
+    "signIn": "Hasaba gir",
+    "incomplete": "Bu sahypa açar sözüni täzeden düzmek baradaky hatdaky salgylanmany talap edýär, bu salgylanma bolsa doly däl.",
+    "askAgain": "Täze salgylanma soraň",
+    "password": "Täze açar sözi:",
+    "confirmation": "Täze açar sözüni tassyklaň:",
+    "save": "Täze açar sözüni ýatda sakla",
+    "hint": "Azyndan 8 nyşan. Hasaba girilen ähli enjamlar hasapdan çykarylar.",
+    "failed": "Ýalňyşlyk: açar sözüni üýtgedip bolmady. Gaýtadan synanyşyň.",
+    "secondStep": "Hasabyňyz iki tapgyrly hasaba girişi ulanýan bolsa, hasaba girmek üçin size ýene-de tassyklaýjy programmaňyz, giriş açary ýa-da dikeldiş kody gerek bolar."
+  },
+  "account": {
+    "trialTitle": "Synag döwrüňiz",
+    "trialLead": "Siz Glazecalc programmasyny {name} ady bilen synap görýärsiňiz.",
+    "keepHeading": "Işiňizi saklaň",
+    "keepText": "Bu synag döwri we ondaky ähli zat {date} senesinde aýrylýar. Olary saklamak üçin mugt hasap dörediň: reseptleriňiz, materiallaryňyz we bellikleriňiz edil şeýle galýar, {name} bolsa görkezilýän adyňyz bolup galýar.",
+    "createAccount": "Hasap döret",
+    "title": "Hasabyňyz",
+    "signedInAs": "{email} hökmünde hasaba girdiňiz.",
+    "contents": "Bu sahypada",
+    "changeHeading": "Açar sözüňizi üýtgediň",
+    "current": "Häzirki açar sözi",
+    "currentMissing": "Häzirki açar sözüňizi giriziň.",
+    "password": "Täze açar sözi",
+    "passwordHint": "Azyndan 8 nyşan. Bu hasaba girilen beýleki enjamlar hasapdan çykarylar.",
+    "confirmation": "Täze açar sözüni tassyklaň",
+    "change": "Açar sözüni üýtget",
+    "changeFailed": "Ýalňyşlyk: açar sözüni üýtgedip bolmady. Gaýtadan synanyşyň.",
+    "deleteHeading": "Hasabyňyzy pozuň",
+    "deleteText": "Bu hasabyňyzy we ýatda saklan ähli zadyňyzy aýyrýar: reseptleri, materiallary, goşantlary, bellikleri, bişiriş ýazgylaryny we maslahatlary. Muny yzyna gaýtaryp bolmaz.",
+    "deletePassword": "Tassyklamak üçin açar sözüňiz",
+    "deletePasswordMissing": "Tassyklamak üçin açar sözüňizi giriziň.",
+    "delete": "Hasabymy poz",
+    "deleteFailed": "Ýalňyşlyk: hasaby pozup bolmady. Gaýtadan synanyşyň.",
+    "unverifiedHeading": "E-poçtaňyzy tassyklaň",
+    "unverifiedText": "Siz bu hasaby döredeniňizde biz {email} salgysyna salgylanma iberdik. Salgynyň siziňkidigini tassyklamak üçin ony açyň. Oňa çenli biz oňa diňe siz haýyş edeniňizde hat iberýäris, meselem, açar sözüni täzeden düzmek üçin.",
+    "resend": "Salgylanmany gaýtadan iber",
+    "resendFailed": "Ýalňyşlyk: salgylanmany iberip bolmady. Gaýtadan synanyşyň.",
+    "emailHeading": "E-poçtaňyzy üýtgediň",
+    "emailText": "Biz täze salga salgylanma iberýäris, siz ony açanyňyzda e-poçtaňyz üýtgeýär. Häzirki salgyňyza hem habar berýäris. Bu hasaba girilen ähli enjamlar hasapdan çykarylar.",
+    "newEmail": "Täze e-poçta",
+    "emailPassword": "Tassyklamak üçin açar sözüňiz",
+    "emailSend": "Salgylanmany iber",
+    "emailFailed": "Ýalňyşlyk: salgylanmany iberip bolmady. Gaýtadan synanyşyň.",
+    "signOutHeading": "Ähli ýerde hasapdan çykmak",
+    "signOutText": "Sizi ähli enjamlarda, şol sanda şu enjamda hasapdan çykarýar, giriş tokenleriňizi we paýlaşmak üçin salgylaryňyzy hem togtadýar. Enjamyňyzy ýitiren bolsaňyz ýa-da başga biriniň hasaba girmek üçin maglumatlaryňyzy bilýändigini çaklaýan bolsaňyz, muny ulanyň.",
+    "signOutButton": "Ähli ýerde hasapdan çyk",
+    "signOutFailed": "Ýalňyşlyk: hasapdan çykyp bolmady. Gaýtadan synanyşyň.",
+    "confirmStep": "Iki tapgyrly hasaba giriş açyk, şonuň üçin munuň sizdigiňizi tassyklaň: açar sözüňiz we ikinji tapgyr."
+  },
+  "mfa": {
+    "heading": "Iki tapgyrly hasaba giriş",
+    "intro": "Hasaba gireniňizde açar sözüňizden başga ikinji tapgyry soraň: tassyklaýjy programmadaky kody ýa-da giriş açaryny. Şonda açar sözüňizi öwrenen adam hem hasaba girip bilmez.",
+    "loadFailed": "Iki tapgyrly hasaba girişiňizi ýükläp bolmady. Sahypany täzeden ýükläň.",
+    "on": "Iki tapgyrly hasaba giriş açyk.",
+    "onText": "Siz açar sözüňiz we ikinji tapgyr bilen ýa-da diňe giriş açary bilen hasaba girýärsiňiz.",
+    "off": "Iki tapgyrly hasaba giriş öçük.",
+    "badgeOn": "Açyk",
+    "badgeOff": "Öçük",
+    "offText": "Ony açmak üçin tassyklaýjy programmany sazlaň ýa-da giriş açaryny goşuň.",
+    "confirmEmailFirst": "Ilki ýokarda e-poçtaňyzy tassyklaň. Biz ony hasaba giriş usulyňyzdaky üýtgetmeler barada size habar bermek we ikinji tapgyryňyzy ýitirseňiz kömek etmek üçin ulanýarys.",
+    "appHeading": "Tassyklaýjy programma",
+    "appText": "Telefonyňyzdaky ýa-da açar sözi dolandyryjyňyzdaky programma hasaba gireniňizde girizmek üçin her 30 sekuntdan täze kod görkezýär.",
+    "addApp": "Tassyklaýjy programmany sazla",
+    "removeApp": "Tassyklaýjy programmany aýyr",
+    "added": "{date} senesinde goşuldy.",
+    "lastUsed": "Iň soňky gezek {date} senesinde ulanyldy.",
+    "notUsed": "Entek ulanylmady.",
+    "passkeysHeading": "Giriş açarlary",
+    "passkeysText": "Giriş açary sizi şu enjamda ýa-da telefonyňyzda barmak yzyňyz, ýüzüňiz ýa-da ekran gulpy bilen hasaba girizýär. Ol siziň ikinji tapgyryňyz bolup biler ýa-da sizi açar sözüňizsiz, özbaşdak hasaba girizip biler.",
+    "noPasskeysHere": "Bu brauzer giriş açarlaryny döredip ýa-da ulanyp bilmeýär. Başga brauzeri ýa-da enjamy synap görüň.",
+    "addPasskey": "Giriş açaryny goş",
+    "removePasskey": "Giriş açaryny aýyr",
+    "rename": "Adyny üýtget",
+    "remove": "Aýyr",
+    "renameLabel": "«{name}» üçin täze at",
+    "saveName": "Ady ýatda sakla",
+    "name": "Giriş açarynyň ady",
+    "nameHint": "Giriş açarlaryňyzy biri-birinden tapawutlandyrmak üçin, meselem, «Noutbuk» ýa-da «Telefon».",
+    "nameCheck": "Giriş açaryna 1-den {most} nyşana çenli at beriň.",
+    "passkeyLimit": "Sizde {most} giriş açary bar, bu bir hasapda bolup biljek iň köp san. Başgasyny goşmak üçin birini aýyryň.",
+    "codesTitle": "Dikeldiş kodlary",
+    "codesLeft": "{count, plural, one {{total} dikeldiş kodundan # sanysy galdy.} other {{total} dikeldiş kodundan # sanysy galdy.}} Programmaňyzy ýa-da giriş açaryny ulanyp bilmeseňiz, sizi onuň ýerine kod hasaba girizýär. Her kod bir gezek işleýär.",
+    "codesLow": "Tiz wagtdan täze kodlar dörediň. Olar gutarsa we siz programmaňyzy hem giriş açarlaryňyzy ýitirseňiz, hasaba girip bilmersiňiz.",
+    "newCodes": "Täze dikeldiş kodlaryny döret",
+    "offHeading": "Ony öçürmek",
+    "offWhat": "Sizde tassyklaýjy programma ýa-da giriş açary bar wagty iki tapgyrly hasaba giriş açyk galýar. Olaryň iň soňkusyny aýyrmak ony öçürýär, şonda:",
+    "offPassword": "Hasaba girmek üçin diňe açar sözüňiz gerek bolýar, şonuň üçin ony öwrenen islendik adam hasaba girip biler.",
+    "offCodes": "Dikeldiş kodlaryňyz işlemesini bes edýär.",
+    "offSignOut": "Hasabyňyza girilen beýleki ähli enjamlar hasapdan çykarylýar. Şu enjam hasapda galýar.",
+    "offEmail": "Onuň öçürilendigi barada size e-poçta arkaly habar berýäris.",
+    "offRemoveApp": "Iki tapgyrly hasaba girişi öçür (programmany aýyrýar)",
+    "offRemoveAppFirst": "Ony öçürip başlamak üçin programmany aýyr",
+    "offPasskeys": "{count, plural, one {Ony öçürmek üçin ýokardaky Giriş açarlary bölüminde giriş açaryňyzy aýyryň.} other {Ony öçürmek üçin ýokardaky Giriş açarlary bölüminde # giriş açaryňyzy aýyryň.}}",
+    "offPasskeysToo": "{count, plural, one {Sizde giriş açary hem bar: programmadan başga, ony hem ýokardaky Giriş açarlary bölüminde aýyryň.} other {Sizde # giriş açary hem bar: programmadan başga, olary hem ýokardaky Giriş açarlary bölüminde aýyryň.}}",
+    "addAppText": "Tassyklaýjy programmany sazlamak üçin ilki munuň sizdigiňizi tassyklaň.",
+    "removeAppText": "Tassyklaýjy programmany aýyrmak üçin munuň sizdigiňizi tassyklaň.",
+    "addPasskeyText": "Giriş açaryna at beriň we munuň sizdigiňizi tassyklaň. Soňra brauzeriňiz sizden giriş açaryny döretmegi soraýar.",
+    "removePasskeyText": "«{name}» giriş açaryny aýyrmak üçin munuň sizdigiňizi tassyklaň.",
+    "newCodesText": "Täze kodlar köne kodlaryňyzyň ýerine geçýär, köneleri işlemesini bes edýär. Munuň sizdigiňizi tassyklaň.",
+    "lastFactor": "Bu siziň iň soňky ikinji tapgyryňyz, şonuň üçin iki tapgyrly hasaba giriş öçýär we dikeldiş kodlaryňyz işlemesini bes edýär.",
+    "continue": "Dowam et",
+    "cancel": "Ýatyr",
+    "password": "Açar sözüňiz",
+    "factorLegend": "We ikinji tapgyryňyz",
+    "passkeyNext": "Dowam edeniňizde brauzeriňiz giriş açaryňyzy soraýar.",
+    "passkeyReadyText": "Sag boluň. Indi «{name}» giriş açaryny dörediň: düwmä basanyňyzda brauzeriňiz barmak yzyňyzy, ýüzüňizi ýa-da ekran gulpuny, ýa-da telefonyňyzy soraýar. Işlemese, {minutes} minutuň dowamynda gaýtadan tassyklamazdan täzeden synanyşyp bilersiňiz.",
+    "passkeyCreate": "Indi giriş açaryny goş",
+    "useApp": "Onuň ýerine tassyklaýjy programmaňyzy ulan",
+    "usePasskey": "Onuň ýerine giriş açaryny ulan",
+    "useRecovery": "Onuň ýerine dikeldiş koduny ulan",
+    "failed": "Ýalňyşlyk: üýtgetmäni edip bolmady. Gaýtadan synanyşyň.",
+    "setupHeading": "Tassyklaýjy programmaňyzy sazlaň",
+    "setupOpen": "Tassyklaýjy programmaňyzy açyň we hasap goşmagy saýlaň.",
+    "setupScan": "Bu QR koduny programma bilen skanirläň ýa-da açary ýazyp giriziň.",
+    "setupTap": "Glazecalc programmasyny şu telefondaky tassyklaýjy programma ýa-da açar sözi dolandyryjysyna goşmak üçin düwmä basyň.",
+    "showQr": "Başga enjamda sazlamak üçin QR koduny görkez",
+    "setupScanOther": "Ony beýleki enjamdaky tassyklaýjy programma bilen skanirläň.",
+    "qrAlt": "Glazecalc programmasyny tassyklaýjy programma goşmak üçin QR kody",
+    "key": "Açar",
+    "copyKey": "Açary göçür",
+    "openInApp": "Şu enjamdaky tassyklaýjy programma goş",
+    "clipboardNote": "Göçürilen tekst alyş-çalyş buferiniň taryhynda galyp we beýleki enjamlaryňyza baryp biler. Ony gönüden-göni açar sözi dolandyryjyňyza goýuň, soňra alyş-çalyş buferiniň taryhyny arassalaň.",
+    "setupCode": "Programmanyň häzir Glazecalc üçin görkezýän {digits} sanly koduny giriziň",
+    "setupFinish": "Sazlamagy tamamla",
+    "codesHeading": "Dikeldiş kodlaryňyz",
+    "codesText": "Olary ygtybarly ýerde saklaň, meselem, açar sözi dolandyryjyňyzda, ýa-da çap ediň we resminamalaryňyz bilen saklaň. Programmaňyzy ýa-da giriş açaryny ulanyp bilmeseňiz, sizi onuň ýerine kod hasaba girizýär. Her kod bir gezek işleýär. Olar diňe häzir görkezilýär.",
+    "print": "Kodlary çap et",
+    "printNote": "Her kod bir gezek işleýär. Bu sahypany ygtybarly ýerde saklaň.",
+    "download": "Tekst faýly hökmünde göçürip al",
+    "copy": "Kodlary göçür",
+    "copied": "Göçürildi.",
+    "copyFailed": "Göçürip bolmady. Teksti saýlaň we ony göçüriň.",
+    "saved": "Men olary sakladym",
+    "fileTitle": "{email} üçin Glazecalc dikeldiş kodlary",
+    "fileNote": "Her kod bir gezek işleýär. Bu faýly ygtybarly ýerde saklaň."
+  },
+  "export": {
+    "heading": "Maglumatlarymy göçürip al",
+    "text": "Hasabyňyzdaky ähli zadyň nusgasyny bir faýl hökmünde ýatda saklaň: maglumatlaryňyz, sazlamalaryňyz, eliňizdäki materiallar, reseptler, materiallar, goşantlar, bellikler, bişiriş ýazgylary, maslahatlar we sebet. Oňa açar sözüňiz girmeýär. Faýly gizlin ýerde saklaň, sebäbi onda ýatda saklan ähli zadyňyz bar.",
+    "json": "Hemme zady göçürip al (JSON)",
+    "csvText": "Ýa-da Excel, Numbers ýa-da Sheets programmasynda açmak üçin diňe reseptleriňiziň ýa-da diňe öz materiallaryňyzyň tablisasyny ýatda saklaň.",
+    "recipes": "Reseptler (CSV)",
+    "materials": "Materiallar (CSV)"
+  },
+  "import": {
+    "heading": "Maglumatlarymy import et",
+    "text": "Glazecalc maglumat faýlyndaky (Maglumatlarymy göçürip al bilen alnan JSON faýly) ýazgylary şu hasaba geçiriň: başga hasapdan ýa-da ýatda saklan nusgaňyzdan. Bir zat goşulmanka, onda nämäniň bardygyny görýärsiňiz.",
+    "never": "Diňe ýazgylar, isleseňiz sazlamalar, bahalar we eliňizdäki materiallar hem import edilýär. Hasap, onuň e-poçtasy, hasaba giriş usullary, giriş tokenleri, paýlaşmak üçin salgylar, taryhy ýa-da sebedi hiç haçan import edilmeýär.",
+    "choose": "Glazecalc maglumat faýlyny saýlaň (.json)",
+    "tooBig": "Bu faýl 20 MB-dan uly, bu bir importyň kabul edip biljek iň köp möçberi.",
+    "notJson": "Bu faýly okap bolanok. Maglumatlarymy göçürip al bilen alnan JSON faýlyny saýlaň.",
+    "previewFailed": "Bu faýly okap bolmady. Gaýtadan synanyşyň.",
+    "previewHeading": "Bu faýlda näme bar",
+    "row": "{what}: goşulmaly {new}, eýýäm bar {identical} (geçilýär), siziňkiler bilen bir atly {similar}",
+    "kinds": {
+      "recipes": "{count, plural, one {# resept} other {# resept}}",
+      "materials": "{count, plural, one {# material} other {# material}}",
+      "additives": "{count, plural, one {# goşant} other {# goşant}}",
+      "firing": "{count, plural, one {# bişiriş ýazgysy} other {# bişiriş ýazgysy}}",
+      "notes": "{count, plural, one {# depder ýazgysy} other {# depder ýazgysy}}",
+      "advice": "{count, plural, one {# maslahat} other {# maslahat}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# düzüm bölegi faýlda ýok materialy görkezýär. Onuň analizi saklanýar, ýöne ol indi material bilen baglanyşykly däl.} other {# düzüm bölegi faýlda ýok materiallary görkezýär. Olaryň analizi saklanýar, ýöne olar indi material bilen baglanyşykly däl.}}",
+      "firingLinkDropped": "{count, plural, one {Faýlda ýok bişiriş ýazgysyna # salgylanma goşulmaýar.} other {Faýlda ýok bişiriş ýazgylaryna # salgylanma goşulmaýar.}}",
+      "noteUnlinked": "{count, plural, one {# depder ýazgysy faýlda ýok ýazgy barada. Ol umumy ýazgy hökmünde saklanýar.} other {# depder ýazgysy faýlda ýok ýazgylar barada. Olar umumy ýazgylar hökmünde saklanýar.}}",
+      "keyDropped": "{count, plural, one {# baha ýa-da elimdäki material faýlda ýok materialy görkezýär we goşulmady.} other {# baha ýa-da elimdäki material faýlda ýok materiallary görkezýär we goşulmady.}}"
+    },
+    "similarHeading": "Ady birmeňzeş, mazmuny başga",
+    "similarText": "Bularyň ady siziň eýýäm bar ýazgyňyzyň ady bilen birmeňzeş, ýöne mazmuny başga. Olaryň her biri bilen näme etmelidigini saýlaň.",
+    "replaceNote": "Çalyş faýldaky wersiýany siziňkiniň ýerine goýýar. Siziň wersiýaňyz ýazgynyň taryhynda galýar, şonuň üçin oňa gaýdyp bilersiňiz.",
+    "allBoth": "Hemmesi üçin ikisini hem sakla",
+    "allSkip": "Hemmesini geç",
+    "allReplace": "Hemmesini çalyş",
+    "choiceBoth": "Ikisini hem sakla",
+    "choiceSkip": "Geç",
+    "choiceReplace": "Meňkini çalyş",
+    "yours": "Siziňki: {title}",
+    "untitled": "Atsyz",
+    "chooseEach": "Siziňkiler bilen bir atly her ýazgy bilen näme etmelidigini saýlaň.",
+    "optionsHeading": "Faýldan şulary hem al",
+    "optPreferences": "{count, plural, one {# sazlama, meňkiniň ýerine} other {# sazlama, meňkileriň ýerine}}",
+    "optPrices": "{count, plural, one {# material bahasy; men hem baha goýan material üçin faýldaky baha esas bolýar} other {# material bahasy; men hem baha goýan material üçin faýldaky baha esas bolýar}}",
+    "optShelf": "{count, plural, one {# elimdäki material, meňkilere goşulýar} other {# elimdäki material, meňkilere goşulýar}}",
+    "overLimit": "Bu {count} ýazgy goşardy, ýöne hasabyňyzda ýene {room} ýazgy üçin ýer bar. Käbir ýazgylary aýyryň ýa-da bularyň käbirini geçiň.",
+    "nothingNew": "Bu faýldaky ähli zat eýýäm şu ýerde bar.",
+    "import": "Import et",
+    "cancel": "Başga faýl saýla",
+    "importFailed": "Import işlemedi. Hiç zat import edilmedi. Gaýtadan synanyşyň.",
+    "problemRow": "{kind, select, recipes {Resept} materials {Material} additives {Goşant} firing {Bişiriş ýazgysy} notes {Depder ýazgysy} advice {Maslahat} other {Ýazgy}} {number} {title}: {reason}",
+    "problemNotObject": "ýazgy däl",
+    "problemMissing": "{field} ýok",
+    "problemInvalid": "{field} nädogry",
+    "doneHeading": "Import tamamlandy",
+    "doneRow": "{what}: {added} goşuldy, {replaced} çalşyldy, {skipped} geçildi",
+    "undoText": "Bu importy {date} senesine çenli yzyna alyp bilersiňiz. Yzyna almak onuň goşan ähli zadyny, şondan bäri şol ýazgylara edilen üýtgetmeler bilen bilelikde aýyrýar we onuň çalşan zatlaryny yzyna gaýtarýar.",
+    "undo": "Bu importy yzyna al",
+    "undone": "Import yzyna alyndy.",
+    "undoFailed": "Importy yzyna alyp bolmady. Gaýtadan synanyşyň.",
+    "again": "Başga faýly import et"
+  },
+  "trash": {
+    "heading": "Sebet",
+    "text": "Depderiňizden aýyran zatlaryňyz 30 günüň dowamynda Sebetde garaşýar. Olary şol ýerden yzyna gaýtaryň ýa-da düýbünden pozuň.",
+    "open": "Sebedi aç"
+  },
+  "shared": {
+    "heading": "Paýlaşylan reseptler",
+    "text": "Salgy arkaly paýlaşýan reseptleriňiz, olary salgysy bolan islendik adam hasapsyz okap bilýär. Salgy diňe bir gezek, döredilende görkezilýär, şonuň üçin ony bu ýerde görkezip bolmaýar. Resepti gaýtadan paýlaşmak üçin reseptiň Goşmaça menýusynda täze salgy dörediň.",
+    "since": "{date} senesinden bäri paýlaşylýar",
+    "notesShown": "Bellikler görkezilýär",
+    "notesHidden": "Bellikler görkezilmeýär",
+    "untitled": "Atsyz resept",
+    "stop": "Paýlaşmagy bes et",
+    "stopName": "{name} reseptini paýlaşmagy bes et",
+    "stopped": "{name} resepti indi paýlaşylmaýar. Onuň salgysy indi işlemeýär.",
+    "stopFailed": "Bu işlemedi. Gaýtadan synanyşyň.",
+    "fetchFailed": "Paýlaşylan reseptleriňizi ýükläp bolmady. Gaýtadan synanyşyň.",
+    "none": "Siz hiç bir resepti paýlaşmaýarsyňyz."
+  },
+  "settings": {
+    "heading": "Sazlamalar",
+    "intro": "Hasabyňyz bilen ýatda saklanýar, şonuň üçin her enjamda güýje girýär.",
+    "saveFailed": "Sazlamany ýatda saklap bolmady. Gaýtadan synanyşyň.",
+    "language": {
+      "legend": "Dil",
+      "help": "Programmanyň, gollanmalaryň we size gelýän hatlaryň dili. Ony üýtgetseňiz, bu sahypa şol dilde açylýar.",
+      "saved": "Ýatda saklandy: {language}."
+    },
+    "region": {
+      "legend": "Işleýän ýeriňiz",
+      "none": {
+        "label": "Saýlanmadyk",
+        "saved": "Ýatda saklandy: sebit saýlanmady; adaty bahalar brauzeriňize görä bolýar."
+      },
+      "saved": "Ýatda saklandy: {region}.",
+      "help": "Şol ýerde satylýan materiallar we aşakdaky sanlar, seneler, temperaturalar we konuslar üçin adaty bahalar. Siz saýlaýançaňyz, olar brauzeriňiziň diline görä bolýar."
+    },
+    "format": {
+      "legend": "Sanlar we seneler",
+      "auto": {
+        "label": "Dilime we sebitime görä",
+        "saved": "Ýatda saklandy: sanlar we seneler diliňiziň we sebitiňiziň ýazyşy ýaly."
+      },
+      "saved": "Ýatda saklandy: sanlar we seneler şu dildäki ýaly: {language}.",
+      "help": "Sanlaryň we senäniň nähili ýazylýandygy: 12,345.6 ýa-da 12.345,6, we günüň hem aýyň tertibi."
+    },
+    "calendar": {
+      "legend": "Senenama",
+      "help": "Seneleriň görkezilýän senenamasy. Özüňiz ýazýan seneler grigorian senenamasynda galýar.",
+      "gregory": {
+        "label": "Grigorian",
+        "saved": "Ýatda saklandy: seneler grigorian senenamasynda görkezilýär."
+      },
+      "buddhist": {
+        "label": "Taý buddist eýýamy",
+        "saved": "Ýatda saklandy: seneler taý buddist eýýamynda görkezilýär."
+      },
+      "japanese": {
+        "label": "Ýapon eýýamy",
+        "saved": "Ýatda saklandy: seneler ýapon eýýamlarynda görkezilýär."
+      }
+    },
+    "digits": {
+      "legend": "Sifrler",
+      "help": "Sanlaryň görkezilýän sifrleri. Käbir dilleriň, meselem, arap, bengal we hindi dilleriniň öz sifrleri bar, haýsylarynyň adatydygyny bolsa ýaşaýan ýeriňiz kesgitleýär. Sanlary islendigi bilen ýazyp bilersiňiz.",
+      "auto": {
+        "label": "Ýaşaýan ýerimdäki adaty ýaly",
+        "saved": "Ýatda saklandy: sifrler ýaşaýan ýeriňizdäki adaty ýaly."
+      },
+      "western": {
+        "label": "Günbatar sifrleri, 0–9",
+        "saved": "Ýatda saklandy: sanlar 0–9 sifrleri bilen görkezilýär."
+      },
+      "native": {
+        "label": "Diliň öz sifrleri, bar bolan ýerinde",
+        "saved": "Ýatda saklandy: sanlar diliň öz sifrlerinde görkezilýär, bar bolan ýerinde."
+      }
+    },
+    "decimalMark": {
+      "legend": "Mukdarlary ýazmak",
+      "either": {
+        "label": "Onluk bölek üçin otur ýa-da nokat",
+        "example": "12,5 ýa-da 12.5",
+        "saved": "Ýatda saklandy: mukdarlary otur ýa-da nokat bilen ýazyp bolýar."
+      },
+      "comma": {
+        "label": "Onluk bölek üçin otur",
+        "saved": "Ýatda saklandy: mukdarlar onluk bölek üçin otur bilen ýazylýar."
+      },
+      "point": {
+        "label": "Onluk bölek üçin nokat",
+        "saved": "Ýatda saklandy: mukdarlar onluk bölek üçin nokat bilen ýazylýar."
+      },
+      "help": "Islendiginde-de 1.250 ýaly mukdar sanlaryňyzyň ýokarda ýazylyşy ýaly okalýar."
+    },
+    "temperature": {
+      "legend": "Temperaturalar",
+      "celsius": {
+        "label": "Selsiý",
+        "saved": "Ýatda saklandy: temperaturalar °C-da."
+      },
+      "fahrenheit": {
+        "label": "Farengeýt",
+        "saved": "Ýatda saklandy: temperaturalar °F-da."
+      },
+      "help": "Siz saýlaýançaňyz, bu sebitiňize görä bolýar: Amerikanyň Birleşen Ştatlarynda °F, beýleki ýerlerde °C."
+    },
+    "cones": {
+      "legend": "Bişiriş",
+      "orton": {
+        "label": "Orton konuslary",
+        "example": "konus 04, konus 6",
+        "saved": "Ýatda saklandy: Orton konuslary boýunça bişiriş."
+      },
+      "sk": {
+        "label": "SK konuslary, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Ýatda saklandy: SK konuslary boýunça bişiriş."
+      },
+      "temperature": {
+        "label": "Temperatura boýunça, peç dolandyryjysynyň programmasy ýaly",
+        "saved": "Ýatda saklandy: temperatura boýunça bişiriş."
+      },
+      "help": "Siz saýlaýançaňyz, bu sebitiňize görä bolýar: ABŞ-da, Birleşen Patyşalykda, Irlandiýada, Awstraliýada we Täze Zelandiýada Orton konuslary, Ýaponiýada SK konuslary, Ýewropanyň galan ýerlerinde temperatura."
+    },
+    "density": {
+      "legend": "Syrçanyň dykyzlygy",
+      "sg": {
+        "label": "Udel agram",
+        "saved": "Ýatda saklandy: syrçanyň dykyzlygy udel agram hökmünde.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Bome gradusy, areometr bilen",
+        "saved": "Ýatda saklandy: syrçanyň dykyzlygy Bome gradusynda."
+      },
+      "pint": {
+        "label": "Pint agramy, imperial pintdäki unsiýa",
+        "saved": "Ýatda saklandy: syrçanyň dykyzlygy pint agramy hökmünde."
+      },
+      "help": "Gollanmalaryň syrçanyň galyňlygyny nähili berýändigi. Siz saýlaýançaňyz, bu sebitiňize görä bolýar: Italiýada we Ýaponiýada Bome gradusy, beýleki ýerlerde udel agram."
+    },
+    "currency": {
+      "legend": "Bahalar üçin pul birligi",
+      "help": "Materiallar üçin berýän bahalaryňyz we garyndynyň bahasy şu pul birliginde. Ony üýtgetmek eýýäm beren bahalaryňyzy öwürmeýär. Siz saýlaýançaňyz, bu sebitiňize görä bolýar.",
+      "saved": "Ýatda saklandy: bahalar {currency} pul birliginde.",
+      "notConverted": "Saklanan bahalaryňyz öwrülmedi: olar henizem siziň beren sanlaryňyz."
+    },
+    "theme": {
+      "legend": "Açyk ýa-da garaňky",
+      "system": {
+        "label": "Bu enjamyň sazlanyşy ýaly",
+        "saved": "Ýatda saklandy: açyk ýa-da garaňky, her enjamyň sazlanyşy ýaly."
+      },
+      "light": {
+        "label": "Açyk",
+        "saved": "Ýatda saklandy: hemişe açyk."
+      },
+      "dark": {
+        "label": "Garaňky",
+        "saved": "Ýatda saklandy: hemişe garaňky."
+      },
+      "help": "Çap edilen reseptler hemişe ak ýüzünde gara."
+    },
+    "palette": {
+      "legend": "Reňkler",
+      "saved": "Ýatda saklandy: {palette} reňkli düwmeler we salgylanmalar.",
+      "help": "Düwmeler, salgylanmalar we bölümler üçin, syrçalaryň adyny göterýär. Olaryň her biri açykda-da, garaňkyda-da aňsat okalýar."
+    },
+    "weightUnit": {
+      "legend": "Garyndy agramlary",
+      "grams": {
+        "label": "Gram",
+        "saved": "Ýatda saklandy: garyndy agramlary gramda."
+      },
+      "pounds": {
+        "label": "Funt we unsiýa",
+        "saved": "Ýatda saklandy: garyndy agramlary funtda we unsiýada."
+      },
+      "help": "Çap edilen garyndylar üçin."
+    },
+    "gramPrecision": {
+      "legend": "Çap edilen garyndylarda gram",
+      "single": {
+        "label": "Gramyň ondan birine çenli",
+        "saved": "Ýatda saklandy: gramlar ondan bir takyklykda görkezilýär."
+      },
+      "full": {
+        "label": "Doly takyklyk",
+        "saved": "Ýatda saklandy: gramlar doly, 5 onluk belgä çenli görkezilýär."
+      },
+      "help": "Ondan bir takyklykda hem 10 g-dan az mukdarlar ýüzden bir takyklykda görkezilýär (2,35 g), kiçi synag garyndylaryndaky reňkleýjiler üçin."
+    },
+    "lead": {
+      "legend": "Gurşun",
+      "off": {
+        "label": "Öçük: resepte gurşuny hiç haçan goşma we teklip etme",
+        "saved": "Ýatda saklandy: gurşun resepte hiç haçan goşulmaýar we teklip edilmeýär."
+      },
+      "on": {
+        "label": "Açyk: gurşunly materiallary goşup we teklip edip bolýar",
+        "saved": "Ýatda saklandy: gurşunly materiallary goşup we teklip edip bolýar."
+      },
+      "help": "Gurşuny dem bilen içine çekmek ýa-da ýuwutmak zäherli we ol bedende toplanýar, gurşunly syrça bolsa ony iýmite we içgä goýberip biler; bişirilen önümiň muny edýändigini ýa-da etmeýändigini hiç bir hasaplama anyklap bilmez. Öçük bolanda, düzüminde eýýäm gurşun bolan reseptler öňküsi ýaly açylýar.",
+      "warning": "Gurşuny diňe fritta görnüşinde ulanyň, hiç haçan çig gyzyl, ak ýa-da sary gurşun ýa-da glet görnüşinde ulanmaň. Ony çygly ýagdaýda garyşdyryň, hiç haçan pürkmäň, respirator dakyň we çygly usulda arassalaň. Bişirilen önümiň metallaryň syzyp çykyşynyň laboratoriýa barlagyndan geçmedik bolsa, gurşunly syrçaly önümleri iýmitden we içgiden daşda saklaň.",
+      "turnOn": "Gurşuny aç",
+      "keepOff": "Öçük galdyr"
+    },
+    "englishTerms": {
+      "legend": "Iňlis terminleri",
+      "off": {
+        "label": "Öçük",
+        "saved": "Ýatda saklandy: iňlis terminleri ýok."
+      },
+      "on": {
+        "label": "Esasy terminlerden soň iňlisçesini görkez",
+        "saved": "Ýatda saklandy: esasy terminlerden soň iňlisçesi görkezilýär."
+      },
+      "help": "Digitalfire ýaly iňlis dilindäki çeşmeleri munuň bilen ýanaşyk okamak üçin: esasy terminleriň ýanynda ýaýyň içinde olaryň iňlisçesi görkezilýär."
+    },
+    "notice": {
+      "legend": "Terjime barada bellik",
+      "shown": {
+        "label": "Görkezilýär",
+        "saved": "Ýatda saklandy: bellik görkezilýär."
+      },
+      "hidden": {
+        "label": "Gizlenen",
+        "saved": "Ýatda saklandy: bellik gizlendi. Onuň bir setiri howpsuzlyk gollanmalarynda galýar.",
+        "savedPlain": "Ýatda saklandy: bellik gizlendi. Onuň bir setiri her sahypanyň ýokarsynda galýar."
+      },
+      "help": "Her sahypanyň ýokarsynda onuň emeli aň tarapyndan terjime edilendigini aýdýan we düzediş teklip etmegiň ýoluny görkezýän bellik."
+    }
+  },
+  "confirmEmail": {
+    "heading": "E-poçtaňyzy tassyklaň",
+    "intro": "Bu salgyny tassyklamak üçin düwmä basyň.",
+    "confirm": "Tassykla",
+    "incomplete": "Bu sahypa tassyklaýyş hatyndaky salgylanmany talap edýär, bu salgylanma bolsa doly däl.",
+    "account": "Hasabyňyz",
+    "signIn": "Hasaba gir",
+    "failed": "Ýalňyşlyk: salgyny tassyklap bolmady. Gaýtadan synanyşyň."
+  },
+  "providers": {
+    "continueGoogle": "Google bilen dowam et",
+    "continueGithub": "GitHub bilen dowam et",
+    "continueMicrosoft": "Microsoft bilen hasaba gir",
+    "failed": "Hasaba girmek başartmady. Gaýtadan synanyşyň.",
+    "heading": "Google, GitHub we Microsoft",
+    "intro": "Google, GitHub ýa-da Microsoft hasabyny onuň bilen hasaba girmek üçin baglaň. Glazecalc ondan diňe hasabyň identifikatoryny saklaýar, hiç haçan onuň adyny, suratyny ýa-da başga zadyny saklamaýar, iki tapgyrly hasaba giriş bolsa ikinji tapgyry ýene-de soraýar.",
+    "passwordless": "Bu hasabyň açar sözi ýok. E-poçtaňyzy, iki tapgyrly hasaba girişi ýa-da hasaba giriş usullaryňyzy üýtgetmek ýa-da hasabyňyzy pozmak üçin siz baglan hyzmatyňyz bilen — Google, GitHub ýa-da Microsoft — gaýtadan hasaba girip, munuň sizdigiňizi tassyklaýarsyňyz. Açar sözüni hem goýup bilersiňiz.",
+    "setPassword": "Açar sözüni goýmak üçin maňa salgylanma iber",
+    "setPasswordUnlinks": "Hatda iberilen salgylanma bilen açar sözüni goýmak Google, GitHub we Microsoft hasaplaryny hem aýyrýar. Soňra olary gaýtadan baglap bilersiňiz.",
+    "setPasswordFailed": "Salgylanmany iberip bolmady. Gaýtadan synanyşyň.",
+    "confirmFirst": "Google, GitHub ýa-da Microsoft hasabyny baglamak üçin ilki size iberen salgylanmamyz bilen e-poçtaňyzy tassyklaň.",
+    "linkedOn": "{date} senesinde baglandy",
+    "notLinked": "Baglanmadyk",
+    "link": "Bagla: {provider}",
+    "unlink": "Aýyr: {provider}",
+    "linkFailed": "Ony baglap bolmady. Gaýtadan synanyşyň.",
+    "reauthIntro": "Bu hasabyň açar sözi ýok, şonuň üçin gaýtadan hasaba girip, munuň sizdigiňizi tassyklaň. Soňra üýtgetmäni 5 minudyň dowamynda ediň.",
+    "reauthButton": "{provider} bilen gaýtadan hasaba gir",
+    "reauthHeld": "Siz {provider} bilen gaýtadan hasaba girdiňiz. Indiki 5 minudyň dowamynda açar sözsüz bir üýtgetme edip bilersiňiz.",
+    "reauthFirst": "Ilki ýokardaky düwmeleriň biri bilen gaýtadan hasaba giriň.",
+    "reauthFailed": "Gaýtadan hasaba girmegi başlap bolmady. Gaýtadan synanyşyň."
+  },
+  "apps": {
+    "title": "Birikdirilen programmalar",
+    "lead": "Ýazgylaryňyza ýetip bilýän kömekçiler, skriptler we programmalar. Olaryň her biriniň näme edendigini görüň, onuň Sebede geçiren zatlaryny yzyna gaýtaryň we isleýän wagtyňyz ony togtadyň.",
+    "listHeading": "Birikdirilen programmalaryňyz we giriş tokenleriňiz",
+    "listLabel": "Birikdirilen programmalar we giriş tokenleri",
+    "makeToken": "Giriş tokenini döret",
+    "none": "Hasabyňyza hiç zat birikdirilmedik.",
+    "loadFailed": "Birikdirilen programmalaryňyzy ýükläp bolmady. Gaýtadan synanyşmak üçin sahypany täzeden ýükläň.",
+    "kindToken": "Giriş tokeni",
+    "kindOauth": "Birikdirilen programma",
+    "clientHost": "Programmanyň salgysy: {host}",
+    "redirectHost": "Sizi yzyna iberýän salgy: {host}",
+    "last90": "Soňky 90 günde:",
+    "nothingDone": "Ol soňky 90 günde hiç zady üýtgetmedi.",
+    "count": {
+      "create": "{count, plural, one {# ýazgy döredildi} other {# ýazgy döredildi}}",
+      "change": "{count, plural, one {# ýazgy üýtgedildi} other {# ýazgy üýtgedildi}}",
+      "trash": "{count, plural, one {# ýazgy Sebede geçirildi} other {# ýazgy Sebede geçirildi}}",
+      "restore": "{count, plural, one {# ýazgy yzyna gaýtaryldy} other {# ýazgy yzyna gaýtaryldy}}",
+      "undo": "{count, plural, one {# üýtgetme yzyna alyndy} other {# üýtgetme yzyna alyndy}}"
+    },
+    "action": {
+      "create": "Döredildi",
+      "change": "Üýtgedildi",
+      "trash": "Sebede geçirildi:",
+      "restore": "Yzyna gaýtaryldy:",
+      "undo": "Üýtgetmesi yzyna alyndy:"
+    },
+    "show": "Jikme-jiklikleri görkez",
+    "hide": "Jikme-jiklikleri gizle",
+    "showNamed": "Jikme-jiklikleri görkez: {name}",
+    "hideNamed": "Jikme-jiklikleri gizle: {name}",
+    "loading": "Ýüklenýär...",
+    "detailFailed": "Jikme-jiklikleri ýükläp bolmady. Gaýtadan synanyşyň.",
+    "movedHeading": "Sebede geçirilenler",
+    "movedNone": "Onuň geçiren zatlarynyň hiç biri Sebetde galmady.",
+    "putAllBack": "Hemmesini yzyna gaýtar",
+    "activityHeading": "Onuň eden zatlary",
+    "activityNone": "Soňky 90 günde hiç zat ýok.",
+    "older": "Köneleri görkez",
+    "revokeQuestion": "{name} ýatyrylsynmy? Ol derrew işlemesini bes edýär.",
+    "revokeYes": "Hawa, rugsady ýatyr",
+    "revokeAll": "Hemmesiniň rugsadyny ýatyr",
+    "revokeAllQuestion": "{count, plural, one {Henizem işleýän # birikme ýatyrylsynmy?} other {Henizem işleýän ähli # birikme ýatyrylsynmy?}} Olar derrew işlemesini bes edýär.",
+    "revokeFailed": "Ýalňyşlyk: ýatyryp bolmady. Gaýtadan synanyşyň.",
+    "restoreFailed": "Ýalňyşlyk: ýazgylary yzyna gaýtaryp bolmady. Gaýtadan synanyşyň.",
+    "selfDescribed": "öz-özüni beýan eden",
+    "selfDescribedNote": "Ol özüni özi hasaba aldy, şonuň üçin onuň ady diňe onuň özi barada aýdýan zadydyr.",
+    "confirm": {
+      "heading": "Üýtgetmelerden öň tassyklamak",
+      "intro": "Kömekçiden, programmadan ýa-da giriş tokeninden gelen üýtgetmäniň siz ony şu ýerde, hasaba girip tassyklaýançaňyz garaşmalydygyny ýa-da garaşmaly däldigini saýlaň. Siz tassyklaýançaňyz, onuň soran hiç zady üýtgedilmeýär.",
+      "off": "Hiç haçan sorama",
+      "offHint": "Üýtgetmeler derrew edilýär. Her biri ýazgyny öňki ýagdaýynda saklaýar, şonuň üçin ony yzyna alyp bilersiňiz, her programmanyň näme edendigi bolsa aşakda görkezilýär.",
+      "removals": "Aýyrmazdan öň sora",
+      "removalsHintSite": "Ýazgyny Sebede geçirmek, materialy eliňizdäki materiallardan aýyrmak ýa-da bişiriş ýazgysyny reseptden aýyrmak şu web sahypasynda siziň tassyklamaňyza garaşýar.",
+      "all": "Her üýtgetmeden öň sora",
+      "allHint": "Her täze ýazgy, üýtgetme, yzyna alyş we aýyryş şu web sahypasynda siziň tassyklamaňyza garaşýar.",
+      "how": "Garaşýan üýtgetmäniň öz sahypasy bar, kömekçi ýa-da skript size onuň salgylanmasyny berýär. Ol 30 minut garaşýar, soňra hiç zat üýtgedilmeýär. «Bu tokenden gelýän üýtgetmeler tassyklamany talap etmeýär» bilen döredilen giriş tokeninden hiç haçan soralmaýar.",
+      "exempt": "Onuň üýtgetmeleri tassyklamany talap etmeýär.",
+      "saveFailed": "Ýalňyşlyk: saýlawyňyzy ýatda saklap bolmady. Gaýtadan synanyşyň."
+    }
+  },
+  "connect": {
+    "title": "Hasabyňyza programma birikdiriň",
+    "loading": "Ýüklenýär...",
+    "loadFailed": "Programmany birikdirmek baradaky bu haýyşy ýükläp bolmady. Sahypany täzeden ýükläň ýa-da programmada täzeden başlaň.",
+    "answerFailed": "Ýalňyşlyk: jogabyňyzy iberip bolmady. Gaýtadan synanyşyň.",
+    "toAccount": "Hasabyňyza geçiň",
+    "asking": "Bu programma Glazecalc hasabyňyza birikmegi soraýar:",
+    "noName": "Ady ýok programma",
+    "selfDescribed": "öz-özüni beýan eden",
+    "selfDescribedNote": "Ol özüni özi hasaba aldy, şonuň üçin bu at diňe onuň özi barada aýdýan zadydyr. Glazecalc ony barlamady.",
+    "account": "{email} hökmünde hasaba girdiňiz",
+    "appAddress": "Programmanyň salgysy",
+    "checked": "(Glazecalc tarapyndan barlandy)",
+    "answerTo": "Jogabyňyz nirä barýar",
+    "ownComputer": "Öz kompýuteriňiz",
+    "appOnDevice": "Enjamyňyzdaky {scheme} salgylanmalaryny açýan programma",
+    "loopbackWarning": "Bu programma jogaby öz kompýuteriňizde alýar. Muny diňe şu kompýuterde, edil häzir özüňiz başlan bolsaňyz rugsat beriň.",
+    "loopbackWriteWarning": "Ol ýazgylaryňyzy üýtgetmegi hem soraýar: şonda bu kompýuterdäki jogaby alan islendik programma olary üýtgedip biler.",
+    "appSchemeWarning": "Jogap enjamyňyzdaky {scheme} salgylanmalaryny açýan haýsy programma bolsa, şoňa barýar. Şol salgynyň galan bölegi barlanmaýar, şonuň üçin ol islendik web sahypasy ýaly görünip biler. Muny diňe ynanýan programmaňyzdan edil häzir özüňiz başlan bolsaňyz rugsat beriň.",
+    "elsewhereWarning": "Bu programmanyň salgysy {app}, ýöne jogabyňyz şu salga barýar: {answer}. Muňa diňe garaşan bolsaňyz rugsat beriň.",
+    "canHeading": "Onuň edip biljek zatlary",
+    "canRead": "Reseptleriňizi, depderiňizi, materiallaryňyzy, eliňizdäki materiallary we sazlamalaryňyzy okamak.",
+    "readOnly": "Ol hiç zady üýtgedip bilmeýär.",
+    "alsoWrite": "Oňa ýazgylarymy üýtgetmäge hem rugsat ber",
+    "writeWarning": "Şonda ol ýazgylaryňyzy döredip we üýtgedip, olary Sebede geçirip biler. Her üýtgetme ýazgynyň öňki wersiýasyny saklaýar, şonuň üçin ony yzyna alyp bilersiňiz. Ony islendik wagt Birikdirilen programmalar sahypasynda ýatyryp bilersiňiz.",
+    "privacy": "Glazecalc programmasynyň birikdirilen programmalar barada näme saklaýandygy <privacy>gizlinlik beýannamasynda</privacy> görkezilýär. Programmalaryňyzy <apps>Birikdirilen programmalar</apps> sahypasynda görüp we ýatyryp bilersiňiz.",
+    "allow": "Rugsat ber",
+    "deny": "Rugsat berme",
+    "sending": "Jogabyňyz programma iberilýär..."
+  },
+  "tokens": {
+    "heading": "Giriş tokenleri",
+    "intro": "Giriş tokeni öz emeli aň kömekçiňize ýa-da skriptiňize hasabyňyzdaky reseptleri, materiallary, bellikleri we bişiriş ýazgylaryny okamaga, isleseňiz, olary üýtgetmäge hem rugsat berýär. Her token siziň saýlan günüňizde ýa-da siz ony ýatyran badyňyza işlemesini bes edýär.",
+    "howTo": "Emeli aň kömekçisini nädip birikdirmeli",
+    "seeThem": "Tokenleriňiz we birikdirilen programmalaryňyz, olaryň her biriniň näme edendigi we Rugsady ýatyr düwmesi Birikdirilen programmalar sahypasynda.",
+    "seeThemLink": "Birikdirilen programmalary aç",
+    "hint": "soňy: {hint}",
+    "readOnly": "Diňe okamak",
+    "readWrite": "Oka we üýtget",
+    "created": "döredildi: {date}",
+    "lastUsed": "iň soňky gezek ulanyldy: {date}",
+    "neverUsed": "hiç haçan ulanylmady",
+    "expires": "möhleti gutarýar: {date}",
+    "expiredOn": "möhleti gutardy: {date}",
+    "revokedOn": "ýatyryldy: {date}",
+    "revoke": "Rugsady ýatyr",
+    "revokeNamed": "Rugsady ýatyr: {name}",
+    "revokeAll": "Ähli giriş tokenlerini ýatyr",
+    "revokeFailed": "Ýalňyşlyk: tokeni ýatyryp bolmady. Gaýtadan synanyşyň.",
+    "loadFailed": "Giriş tokenleriňizi ýükläp bolmady. Gaýtadan synanyşmak üçin sahypany täzeden ýükläň.",
+    "createHeading": "Token döretmek",
+    "name": "Ady",
+    "nameHint": "Ony tapawutlandyrmak üçin bir zat, meselem, onuň niýetlenen kömekçisi ýa-da kompýuteri.",
+    "nameCheck": "Tokene 1-den {most} nyşana çenli at beriň.",
+    "expiry": "Şu wagtdan soň işlemesini bes edýär",
+    "days": "{count, plural, one {# gün} other {# gün}}",
+    "expiryHint": "Token işlemesini bes etmezden 7 gün öň size e-poçta arkaly habar berýäris.",
+    "expiryWriteHint": "{count, plural, one {Ýazgylaryňyzy üýtgedip bilýän token iň köp # günden soň işlemesini bes edýär.} other {Ýazgylaryňyzy üýtgedip bilýän token iň köp # günden soň işlemesini bes edýär.}}",
+    "confirmEmailFirst": "Token döretmezden öň e-poçtaňyzy tassyklaň: {email} salgysyna iberen salgylanmamyzy açyň. Token döredilende we token işlemesini bes etmezden öň size şol salga arkaly habar berýäris.",
+    "resend": "Tassyklaýyş salgylanmasyny gaýtadan iber",
+    "scopeNote": "Token ýazgylaryňyzy okap biler, ýöne olary üýtgedip bilmez.",
+    "scope": "Onuň edip biljek zatlary",
+    "scopeWriteNote": "Token täze ýazgylary ýatda saklap, olary üýtgedip we Sebede geçirip hem biler. Her üýtgetme ýazgyny öňki ýagdaýynda saklaýar, şonuň üçin ony yzyna alyp bilersiňiz, tokeniň näme edendigi bolsa Birikdirilen programmalar sahypasynda we Maglumatlarymy göçürip al faýlynda görkezilýär. Muny diňe ýazgylaryňyzy üýtgetmekde ynanýan kömekçiňiz ýa-da skriptiňiz üçin saýlaň.",
+    "confirmStep": "Tokeni döretmek üçin munuň sizdigiňizi tassyklaň.",
+    "create": "Tokeni döret",
+    "failed": "Ýalňyşlyk: tokeni döredip bolmady. Gaýtadan synanyşyň.",
+    "limit": "Sizde {most} işleýän giriş tokeni bar, bu bir hasapda bolup biljek iň köp san. Başgasyny döretmek üçin birini ýatyryň.",
+    "newHeading": "Täze tokeniňizi häzir göçüriň",
+    "newText": "Ol diňe şu gezek görkezilýär. Ony bilýän islendik adam token işlemesini bes edýänçä ýazgylaryňyzy okap biler, şonuň üçin ony açar sözi ýaly saklaň we diňe öz kömekçiňize ýa-da skriptiňize beriň.",
+    "newTextWrite": "Ol diňe şu gezek görkezilýär. Ony bilýän islendik adam token işlemesini bes edýänçä ýazgylaryňyzy okap we üýtgedip biler, şonuň üçin ony açar sözi ýaly saklaň we diňe öz kömekçiňize ýa-da skriptiňize beriň.",
+    "newLabel": "Täze giriş tokeniňiz",
+    "copy": "Tokeni göçür",
+    "copied": "Göçürildi.",
+    "copyFailed": "Göçürip bolmady. Tokeni saýlaň we ony özüňiz göçüriň.",
+    "done": "Men ony göçürdim",
+    "keptHeading": "Giriş tokenleriňiz henizem işleýär",
+    "keptText": "{count, plural, one {Açar sözüňizi üýtgetmek giriş tokeniňizi togtatmady. Ony başga biriniň bilip biljekdigi sebäpli üýtgeden bolsaňyz, tokeni hem ýatyryň.} other {Açar sözüňizi üýtgetmek # giriş tokeniňizi togtatmady. Ony başga biriniň bilip biljekdigi sebäpli üýtgeden bolsaňyz, olary hem ýatyryň.}}",
+    "keep": "Olary sakla",
+    "signOutNote": "{count, plural, one {Ol giriş tokeniňizi hem hemişelik togtadýar.} other {Ol # giriş tokeniňizi hem hemişelik togtadýar.}}",
+    "noConfirm": "Bu tokenden gelýän üýtgetmeler tassyklamany talap etmeýär",
+    "noConfirmHint": "Özüňiz işledýän skript üçin. Birikdirilen programmalar sahypasynda üýtgetmeleri tassyklamagy saýlasaňyz hem, bu tokenden hiç haçan soralmaýar. Muny diňe häzir, token döredilýän wagty saýlap bilersiňiz."
+  },
+  "confirm": {
+    "title": "Üýtgetmäni tassyklaň",
+    "lead": "Hasabyňyza birikdirilen programma şu üýtgetmäni etmegi soraýar. Siz ony tassyklaýançaňyz hiç zat üýtgedilmeýär.",
+    "from": "Soran: {name}",
+    "fromToken": "giriş tokeni",
+    "fromConnectedApp": "birikdirilen programma",
+    "selfDescribed": "öz-özüni beýan eden",
+    "selfDescribedNote": "Ol özüni özi hasaba aldy, şonuň üçin onuň ady diňe onuň özi barada aýdýan zadydyr. Glazecalc ony barlamady.",
+    "asked": "Soralan wagty: {date}. Ol şu wagta çenli garaşýar: {time}, soňra hiç zat üýtgedilmeýär.",
+    "removal": "Bu bir zady aýyrýar: ýazgy Sebede geçýär, ony şol ýerden 30 günüň dowamynda yzyna gaýtaryp bilersiňiz, ýa-da material eliňizdäki materiallardan aýrylýar.",
+    "check": "Muny diňe şu üýtgetmäni özüňiz soran bolsaňyz tassyklaň. Soramadyk bolsaňyz, ony ret ediň we programmany Birikdirilen programmalar sahypasynda ýatyryň.",
+    "approve": "Üýtgetmäni tassykla",
+    "decline": "Ret et",
+    "titleBefore": "Bu programma ony üýtgetmezden öň onuň ady «{title}» bolupdy.",
+    "untitled": "(ady ýok)",
+    "changedAgo": "{minutes, plural, =0 {Bu programma ony bir minutdan az wagt öň üýtgetdi.} one {Bu programma ony # minut öň üýtgetdi.} other {Bu programma ony # minut öň üýtgetdi.}}",
+    "now": "Häzir:",
+    "after": "Üýtgetmeden soň:",
+    "showAll": "Hemmesini görkez",
+    "showLess": "Azrak görkez",
+    "othersHeading": "{count, plural, one {{name} tarapyndan ýene # üýtgetme garaşýar} other {{name} tarapyndan ýene # üýtgetme garaşýar}}",
+    "approveAllShown": "{count, plural, one {{name} tarapyndan gelen # üýtgetmäni tassykla} other {{name} tarapyndan gelen ähli # üýtgetmäni tassykla}}",
+    "declineAll": "{count, plural, one {{name} tarapyndan gelen # üýtgetmäni ret et} other {{name} tarapyndan gelen ähli # üýtgetmäni ret et}}",
+    "decided": "Bu üýtgetme barada eýýäm karar berildi.",
+    "notFound": "Bu salgyda garaşýan üýtgetme ýok. Ol eýýäm tassyklanan ýa-da ret edilen, ýa-da 30 minutdan köp garaşan bolmagy, ýa-da başga hasap üçin bolmagy mümkin.",
+    "signIn": "Üýtgetmäniň degişli hasaby bilen Glazecalc programmasyna giriň, soňra bu salgylanmany gaýtadan açyň.",
+    "signInLink": "Hasaba gir",
+    "loadFailed": "Üýtgetmäni ýükläp bolmady. Gaýtadan synanyşmak üçin sahypany täzeden ýükläň.",
+    "failed": "Ýalňyşlyk: jogabyňyzy iberip bolmady. Gaýtadan synanyşyň.",
+    "apps": "Birikdirilen programmalaryňyzy görüň"
+  }
+}

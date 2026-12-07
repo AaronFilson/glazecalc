@@ -1,0 +1,709 @@
+{
+  "auth": {
+    "signInHeading": "Logg inn",
+    "keepHeading": "Behold arbeidet ditt",
+    "signUpHeading": "Opprett kontoen din",
+    "signInLead": "Velkommen tilbake til glasurnotatboken din.",
+    "keepLead": "Behold alt du har laget som {name}: legg til e-postadressen din og et passord. Det er fortsatt gratis.",
+    "signUpLead": "Gratis. Oppskriftene, råvarene og notatene dine holdes private for kontoen din.",
+    "trialNote": "Har du allerede en konto? Når du logger inn, flyttes det du har laget som {name}, inn i den. Ny her? <signup>Opprett en konto</signup> for å beholde det i stedet.",
+    "email": "E-post",
+    "password": "Passord",
+    "passwordHint": "Minst 8 tegn.",
+    "confirmation": "Bekreft passordet",
+    "keepSignedIn": "Hold meg innlogget på denne enheten",
+    "passwordMissing": "Skriv inn passordet ditt.",
+    "createAccount": "Opprett konto",
+    "signIn": "Logg inn",
+    "haveAccount": "Har du allerede en konto? <signin>Logg inn</signin>",
+    "privacy": "E-postadressen din og det du lagrer, brukes bare til å drive kontoen din, og lagres hos Amazon Web Services i USA. <privacy>Slik behandler Glazecalc dataene dine</privacy>",
+    "terms": "Ved å opprette en konto godtar du <terms>vilkårene for bruk</terms>.",
+    "dataNotice": "Glazecalc er et gratis prosjekt med åpen kildekode, og kontoer lagres på servere i USA. Du kan lese veiledningene og prøve kalkulatoren uten konto, eller kjøre din egen kopi. Om du vil opprette en konto her, er din egen avgjørelse, og prosjektet tar ikke noe ansvar for den. <where>Hvor kontoen din lagres, og ditt valg</where>",
+    "forgot": "Glemt passordet? Tilbakestill det",
+    "newHere": "Ny her? <signup>Opprett en gratis konto</signup>",
+    "signUpFailed": "Feil: kunne ikke opprette kontoen.",
+    "signInFailed": "Feil: kunne ikke logge inn.",
+    "or": "eller",
+    "passkeySignIn": "Logg inn med en passnøkkel",
+    "passkeyHint": "En passnøkkel bruker fingeravtrykket, ansiktet eller skjermlåsen din i stedet for et passord. Legg til en på kontosiden."
+  },
+  "secondStep": {
+    "heading": "Tofaktorautentisering",
+    "signingInAs": "Passordet er riktig. Ett trinn til for å logge inn som {email}.",
+    "leadCode": "Åpne autentiseringsappen din og skriv inn koden den viser for Glazecalc.",
+    "leadPasskey": "Bruk passnøkkelen din for å fullføre innloggingen.",
+    "leadRecovery": "Skriv inn en av gjenopprettingskodene du lagret da du slo på tofaktorautentisering. Hver kode virker én gang.",
+    "code": "Kode fra autentiseringsappen",
+    "codeHint": "{digits} sifre. En ny kode vises hvert 30. sekund.",
+    "codeFormat": "Skriv inn koden på {digits} sifre fra autentiseringsappen din.",
+    "recoveryCode": "Gjenopprettingskode",
+    "recoveryHint": "Den ser ut som abcde-12345.",
+    "recoveryMissing": "Skriv inn en av gjenopprettingskodene dine.",
+    "finish": "Fullfør innloggingen",
+    "usePasskey": "Bruk en passnøkkel",
+    "noPasskeysHere": "Denne nettleseren kan ikke bruke passnøkler. Bruk en annen måte nedenfor, eller logg inn på en enhet som kan.",
+    "useRecovery": "Bruk en gjenopprettingskode i stedet",
+    "useApp": "Bruk autentiseringsappen i stedet",
+    "startOver": "Begynn på nytt",
+    "reloadNote": "Dette trinnet venter i {minutes} minutter. Hvis du forlater eller laster inn denne siden på nytt, må du skrive inn passordet igjen.",
+    "expired": "Innloggingen tok for lang tid. Skriv inn passordet igjen."
+  },
+  "passkey": {
+    "cancelled": "Passnøkkelen ble ikke brukt: forespørselen ble avbrutt eller tidsavbrutt, eller denne enheten har ingen passnøkkel for Glazecalc. Prøv igjen, eller bruk en annen måte.",
+    "registered": "Denne passnøkkelen er allerede på kontoen din.",
+    "browserFailed": "Denne nettleseren kunne ikke bruke passnøkkelen. Prøv igjen, eller bruk en annen måte."
+  },
+  "forgot": {
+    "heading": "Tilbakestill passordet",
+    "checkInbox": "Sjekk innboksen og søppelpostmappen. Hvis ingenting kommer, sjekk adressen og spør igjen.",
+    "intro": "Skriv inn e-postadressen til kontoen din, så sender vi deg en lenke for å velge et nytt passord.",
+    "email": "E-post:",
+    "send": "Send lenke for tilbakestilling",
+    "back": "Tilbake til innlogging",
+    "failed": "Feil: kunne ikke sende e-posten for tilbakestilling. Prøv igjen."
+  },
+  "reset": {
+    "heading": "Velg et nytt passord",
+    "signIn": "Logg inn",
+    "incomplete": "Denne siden trenger lenken fra en e-post om tilbakestilling av passord, og denne lenken er ufullstendig.",
+    "askAgain": "Be om en ny lenke",
+    "password": "Nytt passord:",
+    "confirmation": "Bekreft det nye passordet:",
+    "save": "Lagre nytt passord",
+    "hint": "Minst 8 tegn. Alle enheter som er logget inn på kontoen, blir logget ut.",
+    "failed": "Feil: kunne ikke endre passordet. Prøv igjen.",
+    "secondStep": "Hvis kontoen din bruker tofaktorautentisering, trenger du fortsatt autentiseringsappen, en passnøkkel eller en gjenopprettingskode for å logge inn."
+  },
+  "account": {
+    "trialTitle": "Prøveperioden din",
+    "trialLead": "Du prøver Glazecalc som {name}.",
+    "keepHeading": "Behold arbeidet ditt",
+    "keepText": "Denne prøveperioden og alt i den fjernes {date}. Opprett en gratis konto for å beholde dem: oppskriftene, råvarene og notatene dine blir akkurat som de er, og {name} forblir visningsnavnet ditt.",
+    "createAccount": "Opprett en konto",
+    "title": "Kontoen din",
+    "signedInAs": "Logget inn som {email}.",
+    "contents": "På denne siden",
+    "changeHeading": "Endre passordet",
+    "current": "Nåværende passord",
+    "currentMissing": "Skriv inn det nåværende passordet ditt.",
+    "password": "Nytt passord",
+    "passwordHint": "Minst 8 tegn. Andre enheter som er logget inn på denne kontoen, blir logget ut.",
+    "confirmation": "Bekreft det nye passordet",
+    "change": "Endre passordet",
+    "changeFailed": "Feil: kunne ikke endre passordet. Prøv igjen.",
+    "deleteHeading": "Slett kontoen din",
+    "deleteText": "Dette fjerner kontoen din og alt du har lagret: oppskrifter, råvarer, tilsetninger, notater, brennlogger og råd. Det kan ikke angres.",
+    "deletePassword": "Passordet ditt, for å bekrefte",
+    "deletePasswordMissing": "Skriv inn passordet ditt for å bekrefte.",
+    "delete": "Slett kontoen min",
+    "deleteFailed": "Feil: kunne ikke slette kontoen. Prøv igjen.",
+    "unverifiedHeading": "Bekreft e-postadressen din",
+    "unverifiedText": "Vi sendte en lenke til {email} da du opprettet denne kontoen. Åpne den for å bekrefte at adressen er din. Inntil da sender vi e-post til den bare når du ber om det, for eksempel ved tilbakestilling av passord.",
+    "resend": "Send lenken på nytt",
+    "resendFailed": "Feil: kunne ikke sende lenken. Prøv igjen.",
+    "emailHeading": "Endre e-postadressen",
+    "emailText": "Vi sender en lenke til den nye adressen, og e-postadressen din endres når du åpner den. Vi gir også beskjed til den nåværende adressen din. Alle enheter som er logget inn på denne kontoen, blir logget ut.",
+    "newEmail": "Ny e-postadresse",
+    "emailPassword": "Passordet ditt, for å bekrefte",
+    "emailSend": "Send lenken",
+    "emailFailed": "Feil: kunne ikke sende lenken. Prøv igjen.",
+    "signOutHeading": "Logg ut overalt",
+    "signOutText": "Logger deg ut på alle enheter, også denne, og stopper tilgangstokenene og delingslenkene dine. Bruk det hvis du har mistet en enhet eller tror at noen andre har innloggingen din.",
+    "signOutButton": "Logg ut overalt",
+    "signOutFailed": "Feil: kunne ikke logge ut. Prøv igjen.",
+    "confirmStep": "Tofaktorautentisering er på, så bekreft at det er deg: passordet ditt og et andre trinn."
+  },
+  "mfa": {
+    "heading": "Tofaktorautentisering",
+    "intro": "Be om et andre trinn når du logger inn, i tillegg til passordet: en kode fra en autentiseringsapp, eller en passnøkkel. Da kommer ikke noen som får vite passordet ditt, inn likevel.",
+    "loadFailed": "Kunne ikke laste inn tofaktorautentiseringen din. Last inn siden på nytt.",
+    "on": "Tofaktorautentisering er på.",
+    "onText": "Du logger inn med passordet og et andre trinn, eller med en passnøkkel alene.",
+    "off": "Tofaktorautentisering er av.",
+    "badgeOn": "På",
+    "badgeOff": "Av",
+    "offText": "For å slå den på kan du sette opp en autentiseringsapp eller legge til en passnøkkel.",
+    "confirmEmailFirst": "Bekreft e-postadressen din først, ovenfor. Vi bruker den til å gi deg beskjed om endringer i hvordan du logger inn, og til å hjelpe hvis du mister det andre trinnet.",
+    "appHeading": "Autentiseringsapp",
+    "appText": "En app på telefonen eller i passordbehandleren din viser en ny kode hvert 30. sekund, som du skriver inn når du logger inn.",
+    "addApp": "Sett opp en autentiseringsapp",
+    "removeApp": "Fjern autentiseringsappen",
+    "added": "Lagt til {date}.",
+    "lastUsed": "Sist brukt {date}.",
+    "notUsed": "Ikke brukt ennå.",
+    "passkeysHeading": "Passnøkler",
+    "passkeysText": "En passnøkkel logger deg inn med fingeravtrykket, ansiktet eller skjermlåsen din, på denne enheten eller telefonen. Den kan være det andre trinnet, eller logge deg inn alene, uten passordet.",
+    "noPasskeysHere": "Denne nettleseren kan ikke lage eller bruke passnøkler. Prøv en annen nettleser eller enhet.",
+    "addPasskey": "Legg til en passnøkkel",
+    "removePasskey": "Fjern passnøkkelen",
+    "rename": "Gi nytt navn",
+    "remove": "Fjern",
+    "renameLabel": "Nytt navn for «{name}»",
+    "saveName": "Lagre navnet",
+    "name": "Navn på passnøkkelen",
+    "nameHint": "Så du kan skille passnøklene dine fra hverandre, for eksempel «Bærbar» eller «Telefon».",
+    "nameCheck": "Gi passnøkkelen et navn på 1 til {most} tegn.",
+    "passkeyLimit": "Du har {most} passnøkler, det høyeste antallet en konto kan ha. Fjern én for å legge til en ny.",
+    "codesTitle": "Gjenopprettingskoder",
+    "codesLeft": "{count, plural, one {# av {total} gjenopprettingskoder igjen.} other {# av {total} gjenopprettingskoder igjen.}} Hvis du ikke kan bruke appen eller en passnøkkel, logger en kode deg inn i stedet. Hver kode virker én gang.",
+    "codesLow": "Lag nye koder snart. Hvis de går tom og du mister appen og passnøklene, kan du ikke logge inn.",
+    "newCodes": "Lag nye gjenopprettingskoder",
+    "offHeading": "Slå den av",
+    "offWhat": "Tofaktorautentisering er på så lenge du har en autentiseringsapp eller en passnøkkel. Hvis du fjerner den siste av dem, slås den av, og da:",
+    "offPassword": "Innlogging krever bare passordet, så alle som får vite det, kan logge inn.",
+    "offCodes": "Gjenopprettingskodene dine slutter å virke.",
+    "offSignOut": "Alle andre enheter som er logget inn på kontoen din, blir logget ut. Denne forblir innlogget.",
+    "offEmail": "Vi sender deg en e-post om at den ble slått av.",
+    "offRemoveApp": "Slå av tofaktorautentisering (fjerner appen)",
+    "offRemoveAppFirst": "Fjern appen for å begynne å slå den av",
+    "offPasskeys": "{count, plural, one {For å slå den av fjerner du passnøkkelen din under Passnøkler, ovenfor.} other {For å slå den av fjerner du de # passnøklene dine under Passnøkler, ovenfor.}}",
+    "offPasskeysToo": "{count, plural, one {Du har også en passnøkkel: fjern den under Passnøkler, ovenfor, i tillegg til appen.} other {Du har også # passnøkler: fjern dem under Passnøkler, ovenfor, i tillegg til appen.}}",
+    "addAppText": "For å sette opp en autentiseringsapp må du først bekrefte at det er deg.",
+    "removeAppText": "For å fjerne autentiseringsappen må du bekrefte at det er deg.",
+    "addPasskeyText": "Gi passnøkkelen et navn og bekreft at det er deg. Deretter ber nettleseren deg om å lage passnøkkelen.",
+    "removePasskeyText": "For å fjerne passnøkkelen «{name}» må du bekrefte at det er deg.",
+    "newCodesText": "Nye koder erstatter de gamle, som slutter å virke. Bekreft at det er deg.",
+    "lastFactor": "Dette er ditt siste andre trinn, så tofaktorautentisering slås av og gjenopprettingskodene dine slutter å virke.",
+    "continue": "Fortsett",
+    "cancel": "Avbryt",
+    "password": "Passordet ditt",
+    "factorLegend": "Og det andre trinnet ditt",
+    "passkeyNext": "Nettleseren ber om passnøkkelen din når du fortsetter.",
+    "passkeyReadyText": "Takk. Lag nå passnøkkelen «{name}»: når du trykker på knappen, ber nettleseren om fingeravtrykket, ansiktet eller skjermlåsen din, eller om telefonen din. Hvis det ikke virker, kan du prøve igjen i {minutes} minutter uten å bekrefte på nytt.",
+    "passkeyCreate": "Legg til passnøkkelen nå",
+    "useApp": "Bruk autentiseringsappen i stedet",
+    "usePasskey": "Bruk en passnøkkel i stedet",
+    "useRecovery": "Bruk en gjenopprettingskode i stedet",
+    "failed": "Feil: kunne ikke gjøre endringen. Prøv igjen.",
+    "setupHeading": "Sett opp autentiseringsappen",
+    "setupOpen": "Åpne autentiseringsappen og velg å legge til en konto.",
+    "setupScan": "Skann denne QR-koden med appen, eller skriv inn nøkkelen.",
+    "setupTap": "Trykk på knappen for å legge Glazecalc til i en autentiseringsapp eller passordbehandler på denne telefonen.",
+    "showQr": "Vis QR-koden, for å sette det opp på en annen enhet",
+    "setupScanOther": "Skann den med autentiseringsappen på den andre enheten.",
+    "qrAlt": "QR-kode for å legge Glazecalc til i en autentiseringsapp",
+    "key": "Nøkkel",
+    "copyKey": "Kopier nøkkelen",
+    "openInApp": "Legg til i en autentiseringsapp på denne enheten",
+    "clipboardNote": "Kopiert tekst kan bli liggende i utklippstavlens logg og nå de andre enhetene dine. Lim den rett inn i passordbehandleren, og tøm deretter utklippsloggen.",
+    "setupCode": "Skriv inn koden på {digits} sifre som appen nå viser for Glazecalc",
+    "setupFinish": "Fullfør oppsettet",
+    "codesHeading": "Gjenopprettingskodene dine",
+    "codesText": "Oppbevar disse et trygt sted, for eksempel i passordbehandleren, eller skriv dem ut og legg dem sammen med papirene dine. Hvis du ikke kan bruke appen eller en passnøkkel, logger en kode deg inn i stedet. Hver kode virker én gang. De vises bare nå.",
+    "print": "Skriv ut kodene",
+    "printNote": "Hver kode virker én gang. Oppbevar denne siden et trygt sted.",
+    "download": "Last ned som tekstfil",
+    "copy": "Kopier kodene",
+    "copied": "Kopiert.",
+    "copyFailed": "Kunne ikke kopiere. Merk teksten og kopier den.",
+    "saved": "Jeg har lagret dem",
+    "fileTitle": "Glazecalc-gjenopprettingskoder for {email}",
+    "fileNote": "Hver kode virker én gang. Oppbevar denne filen et trygt sted."
+  },
+  "export": {
+    "heading": "Last ned dataene mine",
+    "text": "Lagre en kopi av alt kontoen din inneholder, som én fil: opplysningene dine, innstillinger, råvarer på lager, oppskrifter, råvarer, tilsetninger, notater, brennlogger, råd og papirkurv. Passordet ditt er ikke med. Oppbevar filen et privat sted, fordi den inneholder alt du har lagret.",
+    "json": "Last ned alt (JSON)",
+    "csvText": "Eller lagre et regneark med bare oppskriftene eller bare egne råvarer, for å åpne i Excel, Numbers eller Sheets.",
+    "recipes": "Oppskrifter (CSV)",
+    "materials": "Råvarer (CSV)"
+  },
+  "import": {
+    "heading": "Importer dataene mine",
+    "text": "Hent poster fra en Glazecalc-datafil (JSON-filen fra Last ned dataene mine) inn i denne kontoen: fra en annen konto, eller en kopi du har lagret. Du ser hva den inneholder, før noe legges til.",
+    "never": "Bare poster importeres, og hvis du velger det, innstillinger, priser og råvarer på lager. Aldri kontoen, e-postadressen, innloggingsmåtene, tilgangstokener, delingslenker, historikk eller papirkurv.",
+    "choose": "Velg en Glazecalc-datafil (.json)",
+    "tooBig": "Denne filen er større enn 20 MB, som er grensen for én import.",
+    "notJson": "Denne filen kan ikke leses. Velg JSON-filen fra Last ned dataene mine.",
+    "previewFailed": "Kunne ikke lese denne filen. Prøv igjen.",
+    "previewHeading": "Hva denne filen inneholder",
+    "row": "{what}: {new} å legge til, {identical} finnes allerede her (hoppes over), {similar} med samme navn som en av dine",
+    "kinds": {
+      "recipes": "{count, plural, one {# oppskrift} other {# oppskrifter}}",
+      "materials": "{count, plural, one {# råvare} other {# råvarer}}",
+      "additives": "{count, plural, one {# tilsetning} other {# tilsetninger}}",
+      "firing": "{count, plural, one {# brennlogg} other {# brennlogger}}",
+      "notes": "{count, plural, one {# notat i notatboken} other {# notater i notatboken}}",
+      "advice": "{count, plural, one {# råd} other {# råd}}"
+    },
+    "warnings": {
+      "lineUnlinked": "{count, plural, one {# ingrediens nevner en råvare som ikke er i filen. Den beholder analysen sin, men er ikke lenger koblet til en råvare.} other {# ingredienser nevner råvarer som ikke er i filen. De beholder analysen sin, men er ikke lenger koblet til en råvare.}}",
+      "firingLinkDropped": "{count, plural, one {# lenke til en brennlogg som ikke er i filen, er utelatt.} other {# lenker til brennlogger som ikke er i filen, er utelatt.}}",
+      "noteUnlinked": "{count, plural, one {# notat i notatboken gjelder en post som ikke er i filen. Det beholdes som et generelt notat.} other {# notater i notatboken gjelder poster som ikke er i filen. De beholdes som generelle notater.}}",
+      "keyDropped": "{count, plural, one {# pris eller råvare på lager nevner en råvare som ikke er i filen, og ble utelatt.} other {# priser eller råvarer på lager nevner råvarer som ikke er i filen, og ble utelatt.}}"
+    },
+    "similarHeading": "Samme navn, annet innhold",
+    "similarText": "Disse har samme navn som en post du allerede har, men ikke samme innhold. Velg hva som skal gjøres med hver av dem.",
+    "replaceNote": "Erstatt setter filens versjon i stedet for din. Din versjon blir i postens historikk, så du kan gå tilbake til den.",
+    "allBoth": "Behold begge for alle",
+    "allSkip": "Hopp over alle",
+    "allReplace": "Erstatt alle",
+    "choiceBoth": "Behold begge",
+    "choiceSkip": "Hopp over",
+    "choiceReplace": "Erstatt min",
+    "yours": "Din: {title}",
+    "untitled": "Uten tittel",
+    "chooseEach": "Velg hva som skal gjøres med hver post som har samme navn som en av dine.",
+    "optionsHeading": "Ta også med fra filen",
+    "optPreferences": "{count, plural, one {# innstilling, i stedet for min} other {# innstillinger, i stedet for mine}}",
+    "optPrices": "{count, plural, one {# råvarepris; filens pris gjelder for en råvare jeg også har satt pris på} other {# råvarepriser; filens pris gjelder for en råvare jeg også har satt pris på}}",
+    "optShelf": "{count, plural, one {# råvare på lager, lagt til mine} other {# råvarer på lager, lagt til mine}}",
+    "overLimit": "Dette ville legge til {count} poster, men kontoen din har plass til {room} til. Fjern noen poster, eller hopp over noen av disse.",
+    "nothingNew": "Alt i denne filen finnes allerede her.",
+    "import": "Importer",
+    "cancel": "Velg en annen fil",
+    "importFailed": "Importen virket ikke. Ingenting ble importert. Prøv igjen.",
+    "problemRow": "{kind, select, recipes {Oppskrift} materials {Råvare} additives {Tilsetning} firing {Brennlogg} notes {Notat i notatboken} advice {Råd} other {Post}} {number} {title}: {reason}",
+    "problemNotObject": "ikke en post",
+    "problemMissing": "{field} mangler",
+    "problemInvalid": "{field} er ikke gyldig",
+    "doneHeading": "Importen er fullført",
+    "doneRow": "{what}: {added} lagt til, {replaced} erstattet, {skipped} hoppet over",
+    "undoText": "Du kan angre denne importen til {date}. Angre fjerner alt den la til, med eventuelle endringer som er gjort i disse postene siden, og legger tilbake det den erstattet.",
+    "undo": "Angre denne importen",
+    "undone": "Importen ble tatt tilbake.",
+    "undoFailed": "Kunne ikke angre importen. Prøv igjen.",
+    "again": "Importer en annen fil"
+  },
+  "trash": {
+    "heading": "Papirkurv",
+    "text": "Det du fjerner fra notatboken, venter i papirkurven i 30 dager. Legg det tilbake derfra, eller slett det for godt.",
+    "open": "Åpne papirkurven"
+  },
+  "shared": {
+    "heading": "Delte oppskrifter",
+    "text": "Oppskriftene du deler via lenke, som alle som har lenken, kan lese uten konto. En lenke vises bare én gang, når den lages, så den kan ikke vises her. For å dele en oppskrift igjen lager du en ny lenke under oppskriftens Mer.",
+    "since": "Delt siden {date}",
+    "notesShown": "Notater vises",
+    "notesHidden": "Notater vises ikke",
+    "untitled": "Oppskrift uten tittel",
+    "stop": "Slutt å dele",
+    "stopName": "Slutt å dele {name}",
+    "stopped": "{name} deles ikke lenger. Lenken virker ikke lenger.",
+    "stopFailed": "Det virket ikke. Prøv igjen.",
+    "fetchFailed": "De delte oppskriftene dine kunne ikke lastes inn. Prøv igjen.",
+    "none": "Du deler ingen oppskrifter."
+  },
+  "settings": {
+    "heading": "Innstillinger",
+    "intro": "Lagret på kontoen din, så de gjelder på alle enheter.",
+    "saveFailed": "Innstillingen kunne ikke lagres. Prøv igjen.",
+    "language": {
+      "legend": "Språk",
+      "help": "Språket i appen, veiledningene og e-postene dine. Når du endrer det, åpnes denne siden på det språket.",
+      "saved": "Lagret: {language}."
+    },
+    "region": {
+      "legend": "Der du arbeider",
+      "none": {
+        "label": "Ikke valgt",
+        "saved": "Lagret: ingen region valgt; standardvalgene følger nettleseren din."
+      },
+      "saved": "Lagret: {region}.",
+      "help": "Råvarene som selges der, og standardvalgene for tall, datoer, temperaturer og kjegler nedenfor. Til du velger, følger de nettleserens språk."
+    },
+    "format": {
+      "legend": "Tall og datoer",
+      "auto": {
+        "label": "Som språket og regionen min",
+        "saved": "Lagret: tall og datoer slik språket og regionen din skriver dem."
+      },
+      "saved": "Lagret: tall og datoer som på {language}.",
+      "help": "Hvordan tall og datoer skrives: 12,345.6 eller 12.345,6, og rekkefølgen på dag og måned."
+    },
+    "calendar": {
+      "legend": "Kalender",
+      "help": "Kalenderen datoer vises i. Datoer du skriver inn, forblir i den gregorianske kalenderen.",
+      "gregory": {
+        "label": "Gregoriansk",
+        "saved": "Lagret: datoer vises i den gregorianske kalenderen."
+      },
+      "buddhist": {
+        "label": "Thailandsk buddhistisk tidsregning",
+        "saved": "Lagret: datoer vises i thailandsk buddhistisk tidsregning."
+      },
+      "japanese": {
+        "label": "Japansk æra",
+        "saved": "Lagret: datoer vises i japanske æraer."
+      }
+    },
+    "digits": {
+      "legend": "Sifre",
+      "help": "Sifrene tall vises med. Noen språk har sine egne, som arabisk, bengali og hindi, og hvor du er, avgjør hvilke som er vanlige. Du kan skrive tall med begge.",
+      "auto": {
+        "label": "Som vanlig der du er",
+        "saved": "Lagret: sifre som vanlig der du er."
+      },
+      "western": {
+        "label": "Vestlige sifre, 0–9",
+        "saved": "Lagret: tall vises med sifrene 0–9."
+      },
+      "native": {
+        "label": "Språkets egne sifre, der det har dem",
+        "saved": "Lagret: tall vises med språkets egne sifre, der det har dem."
+      }
+    },
+    "decimalMark": {
+      "legend": "Skrive inn mengder",
+      "either": {
+        "label": "Komma eller punktum for desimaler",
+        "example": "12,5 eller 12.5",
+        "saved": "Lagret: mengder kan skrives med komma eller punktum."
+      },
+      "comma": {
+        "label": "Komma for desimaler",
+        "saved": "Lagret: mengder skrives med komma for desimaler."
+      },
+      "point": {
+        "label": "Punktum for desimaler",
+        "saved": "Lagret: mengder skrives med punktum for desimaler."
+      },
+      "help": "Med «Komma eller punktum for desimaler» leses en mengde som 1.250 slik tallene dine skrives ifølge innstillingen ovenfor."
+    },
+    "temperature": {
+      "legend": "Temperaturer",
+      "celsius": {
+        "label": "Celsius",
+        "saved": "Lagret: temperaturer i °C."
+      },
+      "fahrenheit": {
+        "label": "Fahrenheit",
+        "saved": "Lagret: temperaturer i °F."
+      },
+      "help": "Til du velger, følger dette regionen din: °F i USA, °C andre steder."
+    },
+    "cones": {
+      "legend": "Brenning",
+      "orton": {
+        "label": "Orton-kjegler",
+        "example": "kjegle 04, kjegle 6",
+        "saved": "Lagret: brenning til Orton-kjegler."
+      },
+      "sk": {
+        "label": "SK-kjegler, JIS R 8101",
+        "example": "SK 4a, SK 8",
+        "saved": "Lagret: brenning til SK-kjegler."
+      },
+      "temperature": {
+        "label": "Etter temperatur, som ovnsprogram",
+        "saved": "Lagret: brenning etter temperatur."
+      },
+      "help": "Til du velger, følger dette regionen din: Orton-kjegler i USA, Storbritannia, Irland, Australia og New Zealand, SK-kjegler i Japan, temperatur i resten av Europa."
+    },
+    "density": {
+      "legend": "Glasurtetthet",
+      "sg": {
+        "label": "Egenvekt",
+        "saved": "Lagret: glasurtetthet som egenvekt.",
+        "example": "SG 1.45"
+      },
+      "baume": {
+        "label": "Grader Baumé, fra et hydrometer",
+        "saved": "Lagret: glasurtetthet i grader Baumé."
+      },
+      "pint": {
+        "label": "Pintvekt, unsene i en britisk pint",
+        "saved": "Lagret: glasurtetthet som pintvekt."
+      },
+      "help": "Hvordan veiledningene oppgir tykkelsen på en glasur. Til du velger, følger dette regionen din: grader Baumé i Italia og Japan, egenvekt andre steder."
+    },
+    "currency": {
+      "legend": "Valuta for priser",
+      "help": "Prisene du oppgir for råvarer, og hva en sats koster, er i denne valutaen. Å endre den regner ikke om priser du allerede har oppgitt. Til du velger, følger dette regionen din.",
+      "saved": "Lagret: priser i {currency}.",
+      "notConverted": "De lagrede prisene dine ble ikke regnet om: de er fortsatt tallene du oppga."
+    },
+    "theme": {
+      "legend": "Lys eller mørk",
+      "system": {
+        "label": "Slik denne enheten er innstilt",
+        "saved": "Lagret: lys eller mørk slik hver enhet er innstilt."
+      },
+      "light": {
+        "label": "Lys",
+        "saved": "Lagret: alltid lys."
+      },
+      "dark": {
+        "label": "Mørk",
+        "saved": "Lagret: alltid mørk."
+      },
+      "help": "Utskrevne oppskrifter er alltid svart på hvitt."
+    },
+    "palette": {
+      "legend": "Farger",
+      "saved": "Lagret: knapper og lenker i {palette}.",
+      "help": "For knapper, lenker og faner, oppkalt etter glasurer. Hver av dem er lett å lese i lys og i mørk modus."
+    },
+    "weightUnit": {
+      "legend": "Satsvekter",
+      "grams": {
+        "label": "Gram",
+        "saved": "Lagret: satsvekter er i gram."
+      },
+      "pounds": {
+        "label": "Pund og unser",
+        "saved": "Lagret: satsvekter er i pund og unser."
+      },
+      "help": "For utskrevne satser."
+    },
+    "gramPrecision": {
+      "legend": "Gram på utskrevne satser",
+      "single": {
+        "label": "Til nærmeste tidels gram",
+        "saved": "Lagret: gram vises med én desimal."
+      },
+      "full": {
+        "label": "Full presisjon",
+        "saved": "Lagret: gram vises i sin helhet, med 5 desimaler."
+      },
+      "help": "Med én desimal vises mengder under 10 g fortsatt med hundredeler (2,35 g), for fargestoffer i små prøvesatser."
+    },
+    "lead": {
+      "legend": "Bly",
+      "off": {
+        "label": "Av: legg aldri bly til i en oppskrift, og foreslå det aldri",
+        "saved": "Lagret: bly blir aldri lagt til i en oppskrift eller foreslått."
+      },
+      "on": {
+        "label": "På: råvarer med bly kan legges til og foreslås",
+        "saved": "Lagret: råvarer med bly kan legges til og foreslås."
+      },
+      "help": "Bly er giftig å puste inn eller svelge og hoper seg opp i kroppen, og en blyglasur kan avgi bly til mat og drikke; ingen beregning kan si om en brent gjenstand gjør det. Med Av åpnes oppskrifter som allerede har bly, fortsatt som de var.",
+      "warning": "Bruk bly bare som fritte, aldri som rå mønje, blyhvitt, gult blyoksid eller blyglete. Bland det vått, sprøyt det aldri, bruk åndedrettsvern og rengjør vått. Hold blyglasert gods borte fra mat og drikke med mindre den brente gjenstanden har bestått en utlekkingstest i laboratorium.",
+      "turnOn": "Slå på bly",
+      "keepOff": "Hold det av"
+    },
+    "englishTerms": {
+      "legend": "Engelske fagord",
+      "off": {
+        "label": "Av",
+        "saved": "Lagret: ingen engelske fagord."
+      },
+      "on": {
+        "label": "Vis engelsk etter nøkkelbegreper",
+        "saved": "Lagret: engelsk vises etter nøkkelbegreper."
+      },
+      "help": "For å lese engelske kilder, som Digitalfire, ved siden av denne: nøkkelbegreper får engelsk i parentes."
+    },
+    "notice": {
+      "legend": "Om denne oversettelsen",
+      "shown": {
+        "label": "Vises",
+        "saved": "Lagret: merknaden vises."
+      },
+      "hidden": {
+        "label": "Skjult",
+        "saved": "Lagret: merknaden er skjult. En linje av den blir stående i sikkerhetsveiledningene.",
+        "savedPlain": "Lagret: merknaden er skjult. En linje av den blir stående øverst på hver side."
+      },
+      "help": "Merknaden øverst på hver side som sier at den er oversatt med KI, med en måte å foreslå en rettelse på."
+    }
+  },
+  "confirmEmail": {
+    "heading": "Bekreft e-postadressen din",
+    "intro": "Trykk på knappen for å bekrefte denne adressen.",
+    "confirm": "Bekreft",
+    "incomplete": "Denne siden trenger lenken fra en bekreftelses-e-post, og denne lenken er ufullstendig.",
+    "account": "Kontoen din",
+    "signIn": "Logg inn",
+    "failed": "Feil: kunne ikke bekrefte adressen. Prøv igjen."
+  },
+  "providers": {
+    "continueGoogle": "Fortsett med Google",
+    "continueGithub": "Fortsett med GitHub",
+    "continueMicrosoft": "Logg inn med Microsoft",
+    "failed": "Innloggingen virket ikke. Prøv igjen.",
+    "heading": "Google, GitHub og Microsoft",
+    "intro": "Koble til en Google-, GitHub- eller Microsoft-konto for å logge inn med den. Glazecalc tar bare vare på kontoens ID derfra, aldri navnet, bildet eller noe annet, og tofaktorautentisering ber fortsatt om det andre trinnet.",
+    "passwordless": "Denne kontoen har ikke noe passord. For å endre e-postadressen, tofaktorautentiseringen eller måtene du logger inn på, eller for å slette kontoen, bekrefter du at det er deg ved å logge inn igjen med Google, GitHub eller Microsoft, den du har koblet til. Du kan også angi et passord.",
+    "setPassword": "Send meg en lenke for å angi et passord",
+    "setPasswordUnlinks": "Når du angir et passord med lenken i e-posten, kobles også Google, GitHub og Microsoft fra. Du kan koble dem til igjen etterpå.",
+    "setPasswordFailed": "Kunne ikke sende lenken. Prøv igjen.",
+    "confirmFirst": "Bekreft e-postadressen din først, med lenken vi sendte deg, for å koble til Google, GitHub eller Microsoft.",
+    "linkedOn": "Koblet til {date}",
+    "notLinked": "Ikke koblet til",
+    "link": "Koble til {provider}",
+    "unlink": "Koble fra {provider}",
+    "linkFailed": "Kunne ikke koble den til. Prøv igjen.",
+    "reauthIntro": "Denne kontoen har ikke noe passord, så bekreft at det er deg ved å logge inn igjen. Gjør deretter endringen innen 5 minutter.",
+    "reauthButton": "Logg inn igjen med {provider}",
+    "reauthHeld": "Du logget inn igjen med {provider}. Du kan gjøre én endring uten passord i løpet av de neste 5 minuttene.",
+    "reauthFirst": "Logg inn igjen først, med en av knappene ovenfor.",
+    "reauthFailed": "Kunne ikke starte ny innlogging. Prøv igjen."
+  },
+  "apps": {
+    "title": "Tilkoblede apper",
+    "lead": "Assistentene, skriptene og appene som kan nå dataene dine. Se hva hver av dem gjorde, legg tilbake det de flyttet til papirkurven, og stopp dem når du vil.",
+    "listHeading": "Tilkoblede apper og tilgangstokener",
+    "listLabel": "Tilkoblede apper og tilgangstokener",
+    "makeToken": "Lag et tilgangstoken",
+    "none": "Ingenting er koblet til kontoen din.",
+    "loadFailed": "De tilkoblede appene dine kunne ikke lastes inn. Last inn siden på nytt for å prøve igjen.",
+    "kindToken": "Tilgangstoken",
+    "kindOauth": "Tilkoblet app",
+    "clientHost": "Appens adresse: {host}",
+    "redirectHost": "Sender deg tilbake til: {host}",
+    "last90": "De siste 90 dagene:",
+    "nothingDone": "Den har ikke endret noe de siste 90 dagene.",
+    "count": {
+      "create": "{count, plural, one {# post opprettet} other {# poster opprettet}}",
+      "change": "{count, plural, one {# post endret} other {# poster endret}}",
+      "trash": "{count, plural, one {# post flyttet til papirkurven} other {# poster flyttet til papirkurven}}",
+      "restore": "{count, plural, one {# post lagt tilbake} other {# poster lagt tilbake}}",
+      "undo": "{count, plural, one {# endring angret} other {# endringer angret}}"
+    },
+    "action": {
+      "create": "Opprettet",
+      "change": "Endret",
+      "trash": "Flyttet til papirkurven:",
+      "restore": "La tilbake:",
+      "undo": "Angret en endring i"
+    },
+    "show": "Vis detaljer",
+    "hide": "Skjul detaljer",
+    "showNamed": "Vis detaljer for {name}",
+    "hideNamed": "Skjul detaljer for {name}",
+    "loading": "Laster ...",
+    "detailFailed": "Kunne ikke laste inn detaljene. Prøv igjen.",
+    "movedHeading": "Flyttet til papirkurven",
+    "movedNone": "Ingenting den flyttet, ligger fortsatt i papirkurven.",
+    "putAllBack": "Legg alt tilbake",
+    "activityHeading": "Hva den gjorde",
+    "activityNone": "Ingenting de siste 90 dagene.",
+    "older": "Vis eldre",
+    "revokeQuestion": "Vil du tilbakekalle {name}? Den slutter å virke med en gang.",
+    "revokeYes": "Ja, tilbakekall",
+    "revokeAll": "Tilbakekall alle",
+    "revokeAllQuestion": "{count, plural, one {Vil du tilbakekalle den # tilkoblingen som fortsatt virker?} other {Vil du tilbakekalle alle # tilkoblinger som fortsatt virker?}} De slutter å virke med en gang.",
+    "revokeFailed": "Feil: kunne ikke tilbakekalle. Prøv igjen.",
+    "restoreFailed": "Feil: kunne ikke legge tilbake postene. Prøv igjen.",
+    "selfDescribed": "selvbeskrevet",
+    "selfDescribedNote": "Den registrerte seg selv, så navnet er bare det den sier om seg selv.",
+    "confirm": {
+      "heading": "Bekreft før endringer",
+      "intro": "Velg om en endring fra en assistent, en app eller et tilgangstoken skal vente til du godkjenner den her, innlogget. Ingenting den ber om, endres før du gjør det.",
+      "off": "Spør aldri",
+      "offHint": "Endringer gjøres med en gang. Hver av dem tar vare på posten slik den var, så du kan angre den, og hva hver app gjorde, vises nedenfor.",
+      "removals": "Spør før fjerning",
+      "removalsHintSite": "Å flytte en post til papirkurven, ta en råvare ut av råvarene du har på lager, eller ta en brennlogg ut av en oppskrift venter på godkjenningen din på dette nettstedet.",
+      "all": "Spør før hver endring",
+      "allHint": "Hver ny post, endring, angring og fjerning venter på godkjenningen din på dette nettstedet.",
+      "how": "En endring som venter, har sin egen side, som assistenten eller skriptet gir deg en lenke til. Den venter i 30 minutter, så endres ingenting. Et tilgangstoken som er laget med «Endringer fra dette tokenet trenger ingen bekreftelse», blir aldri spurt.",
+      "exempt": "Endringene trenger ingen bekreftelse.",
+      "saveFailed": "Feil: kunne ikke lagre valget ditt. Prøv igjen."
+    }
+  },
+  "connect": {
+    "title": "Koble en app til kontoen din",
+    "loading": "Laster ...",
+    "loadFailed": "Denne forespørselen om å koble til en app kunne ikke lastes inn. Last inn siden på nytt, eller start på nytt i appen.",
+    "answerFailed": "Feil: svaret ditt kunne ikke sendes. Prøv igjen.",
+    "toAccount": "Gå til kontoen din",
+    "asking": "Denne appen ber om å koble seg til Glazecalc-kontoen din:",
+    "noName": "En app uten navn",
+    "selfDescribed": "selvbeskrevet",
+    "selfDescribedNote": "Den registrerte seg selv, så dette navnet er bare det den sier om seg selv. Glazecalc har ikke kontrollert det.",
+    "account": "Logget inn som {email}",
+    "appAddress": "Appens adresse",
+    "checked": "(kontrollert av Glazecalc)",
+    "answerTo": "Hvor svaret ditt går",
+    "ownComputer": "Din egen datamaskin",
+    "appOnDevice": "En app på enheten din som åpner {scheme}-lenker",
+    "loopbackWarning": "Denne appen mottar svaret på din egen datamaskin. Tillat det bare hvis du startet dette selv, på denne datamaskinen, akkurat nå.",
+    "loopbackWriteWarning": "Den ber også om å endre dataene dine: ethvert program på denne datamaskinen som fanger opp svaret, kan da endre dem.",
+    "appSchemeWarning": "Svaret går til den appen på enheten din som åpner {scheme}-lenker. Resten av adressen kontrolleres ikke, så den kan se ut som et hvilket som helst nettsted. Tillat det bare hvis du startet dette fra en app du stoler på, akkurat nå.",
+    "elsewhereWarning": "Denne appens adresse er {app}, men svaret ditt går til {answer}. Tillat det bare hvis du ventet det.",
+    "canHeading": "Hva den kan gjøre",
+    "canRead": "Lese oppskriftene, notatboken, råvarene, lageret og innstillingene dine.",
+    "readOnly": "Den kan ikke endre noe.",
+    "alsoWrite": "La den også endre dataene mine",
+    "writeWarning": "Den kan da opprette og endre postene dine og flytte dem til papirkurven. Hver endring tar vare på en versjon av posten slik den var, så du kan angre den. Du kan tilbakekalle den når som helst på Tilkoblede apper.",
+    "privacy": "Hva Glazecalc lagrer om tilkoblede apper, står i <privacy>personvernerklæringen</privacy>. Du kan se og tilbakekalle appene dine på <apps>Tilkoblede apper</apps>.",
+    "allow": "Tillat",
+    "deny": "Ikke tillat",
+    "sending": "Sender svaret ditt til appen ..."
+  },
+  "tokens": {
+    "heading": "Tilgangstokener",
+    "intro": "Et tilgangstoken lar din egen KI-assistent eller ditt eget skript lese oppskriftene, råvarene, notatene og brennloggene på kontoen din, og, hvis du velger det, endre dem. Hvert token slutter å virke den dagen du velger, eller så snart du tilbakekaller det.",
+    "howTo": "Slik kobler du til en KI-assistent",
+    "seeThem": "Tokenene og de tilkoblede appene dine, hva hver av dem gjorde, og Tilbakekall finner du på siden Tilkoblede apper.",
+    "seeThemLink": "Åpne Tilkoblede apper",
+    "hint": "slutter på {hint}",
+    "readOnly": "Bare lese",
+    "readWrite": "Les og endre",
+    "created": "laget {date}",
+    "lastUsed": "sist brukt {date}",
+    "neverUsed": "aldri brukt",
+    "expires": "utløper {date}",
+    "expiredOn": "utløp {date}",
+    "revokedOn": "tilbakekalt {date}",
+    "revoke": "Tilbakekall",
+    "revokeNamed": "Tilbakekall {name}",
+    "revokeAll": "Tilbakekall alle tilgangstokener",
+    "revokeFailed": "Feil: kunne ikke tilbakekalle tokenet. Prøv igjen.",
+    "loadFailed": "Tilgangstokenene dine kunne ikke lastes inn. Last inn siden på nytt for å prøve igjen.",
+    "createHeading": "Lag et token",
+    "name": "Navn",
+    "nameHint": "Noe å skille det fra andre på, for eksempel assistenten eller datamaskinen det er til.",
+    "nameCheck": "Gi tokenet et navn på 1 til {most} tegn.",
+    "expiry": "Slutter å virke etter",
+    "days": "{count, plural, one {# dag} other {# dager}}",
+    "expiryHint": "Vi sender deg e-post 7 dager før et token slutter å virke.",
+    "expiryWriteHint": "{count, plural, one {Et token som kan endre dataene dine, slutter å virke etter høyst # dag.} other {Et token som kan endre dataene dine, slutter å virke etter høyst # dager.}}",
+    "confirmEmailFirst": "Før du kan lage et token, må du bekrefte e-postadressen din: åpne lenken vi sendte til {email}. Vi gir deg beskjed på den adressen når et token lages, og før et slutter å virke.",
+    "resend": "Send bekreftelseslenken på nytt",
+    "scopeNote": "Tokenet kan lese dataene dine, men ikke endre dem.",
+    "scope": "Hva det kan gjøre",
+    "scopeWriteNote": "Tokenet kan også lagre nye poster, endre dem og flytte dem til papirkurven. Hver endring tar vare på posten slik den var, så du kan angre den, og hva tokenet gjorde, står på Tilkoblede apper og i Last ned dataene mine. Velg dette bare for en assistent eller et skript du stoler på til å endre dataene dine.",
+    "confirmStep": "For å lage tokenet må du bekrefte at det er deg.",
+    "create": "Lag tokenet",
+    "failed": "Feil: kunne ikke lage tokenet. Prøv igjen.",
+    "limit": "Du har {most} tilgangstokener som virker, det høyeste antallet en konto kan ha. Tilbakekall ett for å lage et nytt.",
+    "newHeading": "Kopier det nye tokenet ditt nå",
+    "newText": "Dette er den eneste gangen det vises. Alle som har det, kan lese dataene dine til det slutter å virke, så ta vare på det som et passord, og gi det bare til din egen assistent eller ditt eget skript.",
+    "newTextWrite": "Dette er den eneste gangen det vises. Alle som har det, kan lese og endre dataene dine til det slutter å virke, så ta vare på det som et passord, og gi det bare til din egen assistent eller ditt eget skript.",
+    "newLabel": "Det nye tilgangstokenet ditt",
+    "copy": "Kopier tokenet",
+    "copied": "Kopiert.",
+    "copyFailed": "Kunne ikke kopiere. Merk tokenet og kopier det selv.",
+    "done": "Jeg har kopiert det",
+    "keptHeading": "Tilgangstokenene dine virker fortsatt",
+    "keptText": "{count, plural, one {Endringen av passordet stoppet ikke tilgangstokenet ditt. Hvis du endret det fordi noen andre kanskje kjenner det, tilbakekaller du tokenet også.} other {Endringen av passordet stoppet ikke de # tilgangstokenene dine. Hvis du endret det fordi noen andre kanskje kjenner det, tilbakekaller du dem også.}}",
+    "keep": "Behold dem",
+    "signOutNote": "{count, plural, one {Det stopper også tilgangstokenet ditt, for godt.} other {Det stopper også de # tilgangstokenene dine, for godt.}}",
+    "noConfirm": "Endringer fra dette tokenet trenger ingen bekreftelse",
+    "noConfirmHint": "For et skript du kjører selv. Hvis du velger å bekrefte endringer på Tilkoblede apper, blir dette tokenet likevel aldri spurt. Du kan bare velge dette nå, når tokenet lages."
+  },
+  "confirm": {
+    "title": "Godkjenn en endring",
+    "lead": "En app som er koblet til kontoen din, ber om å gjøre denne endringen. Ingenting endres før du godkjenner den.",
+    "from": "Forespurt av {name}",
+    "fromToken": "et tilgangstoken",
+    "fromConnectedApp": "en tilkoblet app",
+    "selfDescribed": "selvbeskrevet",
+    "selfDescribedNote": "Den registrerte seg selv, så navnet er bare det den sier om seg selv. Glazecalc har ikke kontrollert det.",
+    "asked": "Forespurt {date}. Den venter til {time}, så endres ingenting.",
+    "removal": "Dette fjerner noe: en post går til papirkurven, der du kan legge den tilbake i 30 dager, eller en råvare tas ut av råvarene du har på lager.",
+    "check": "Godkjenn den bare hvis du har bedt om denne endringen. Hvis du ikke har det, avslå den, og tilbakekall appen på Tilkoblede apper.",
+    "approve": "Godkjenn endringen",
+    "decline": "Avslå",
+    "titleBefore": "Før denne appen endret den, het den «{title}».",
+    "untitled": "(uten tittel)",
+    "changedAgo": "{minutes, plural, =0 {Denne appen endret den for mindre enn ett minutt siden.} one {Denne appen endret den for # minutt siden.} other {Denne appen endret den for # minutter siden.}}",
+    "now": "Nå:",
+    "after": "Etter endringen:",
+    "showAll": "Vis alt",
+    "showLess": "Vis mindre",
+    "othersHeading": "{count, plural, one {# endring til venter fra {name}} other {# endringer til venter fra {name}}}",
+    "approveAllShown": "{count, plural, one {Godkjenn alle # endringer fra {name}} other {Godkjenn alle # endringer fra {name}}}",
+    "declineAll": "{count, plural, one {Avslå alle # endringer fra {name}} other {Avslå alle # endringer fra {name}}}",
+    "decided": "Denne endringen er allerede avgjort.",
+    "notFound": "Det venter ingen endring på denne adressen. Den kan allerede være godkjent eller avslått, ha ventet i mer enn 30 minutter, eller den gjelder en annen konto.",
+    "signIn": "Logg inn i Glazecalc med kontoen endringen gjelder, og åpne deretter denne lenken igjen.",
+    "signInLink": "Logg inn",
+    "loadFailed": "Endringen kunne ikke lastes inn. Last inn siden på nytt for å prøve igjen.",
+    "failed": "Feil: kunne ikke sende svaret ditt. Prøv igjen.",
+    "apps": "Se de tilkoblede appene dine"
+  }
+}

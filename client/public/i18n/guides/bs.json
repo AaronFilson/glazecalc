@@ -1,0 +1,272 @@
+{
+  "version": {
+    "cones": "Ovaj vodič je prikazan za pečenje do kupa, kako je postavljeno u postavkama.",
+    "temperature": "Ovaj vodič je prikazan za pečenje po temperaturi, kako je postavljeno u postavkama.",
+    "showTemperature": "Prikaži za pečenje po temperaturi",
+    "showCones": "Prikaži za pečenje do kupa",
+    "sk": "Ovaj vodič je prikazan za pečenje do kupa SK (JIS R 8101), kako je postavljeno u postavkama.",
+    "showSk": "Prikaži za pečenje do kupa SK (JIS R 8101)",
+    "showOrton": "Prikaži za pečenje do Ortonovih kupa"
+  },
+  "notTranslated": "Ovaj vodič još nije preveden, pa je prikazan na engleskom.",
+  "sectionInEnglish": "Ovaj odjeljak je promijenjen nakon što je preveden, pa je prikazan na engleskom dok se njegov prijevod ne ažurira.",
+  "list": {
+    "title": "Vodiči",
+    "lead": "Vodiči jednostavnim jezikom za početnike u grnčarstvu: od toga šta je glazura do njenog pečenja, uz brigu da svi usput budu sigurni.",
+    "note": "Ovi vodiči sakupljaju ono što objavljuju proizvođači, agencije za sigurnost i iskusni grnčari, a izvori su navedeni na kraju svakog vodiča. Oni su polazna tačka, a ne zamjena za sigurnosno-tehničke listove (STL) vaših sirovina, uputstvo za upotrebu vaše peći ili lokalne propise.",
+    "glazingBasics": {
+      "title": "Glaziranje od samih osnova",
+      "text": "Šta je glazura, kako se topi, i objašnjenje svake riječi na koju ćete naići u receptu ili na vreći."
+    },
+    "makingAGlaze": {
+      "title": "Kako napraviti glazuru",
+      "text": "Kupovina, čuvanje, vaganje, miješanje i prosijavanje glazure, a zatim njeno isprobavanje i vođenje zapisa."
+    },
+    "safeMixing": {
+      "title": "Sigurno miješanje i ventilacija",
+      "text": "Prašina, zaštitne maske, čišćenje, sirovine koje traže najviše pažnje i provjetravanje peći."
+    },
+    "homeSafety": {
+      "title": "Ne otrujte svoju porodicu",
+      "text": "Grnčarija kod kuće s djecom i kućnim ljubimcima: čuvanje, prašina, peć i šta učiniti ako se nešto proguta."
+    },
+    "firing": {
+      "title": "Pečenje u jednostavnoj peći",
+      "text": "Kupe, prekidači Kiln-Sitter i ručni prekidači, s programima za biskvitno i glazurno pečenje."
+    },
+    "learnWithJohnBritt": {
+      "title": "Učite uz besplatni kurs o glazurama Johna Britta",
+      "text": "Njegov besplatni video-kurs na YouTubeu, lekciju po lekciju, s našim vodičima za čitanje i vježbama koje možete isprobati u aplikaciji Glazecalc. Na engleskom."
+    },
+    "teachingGlazeCalculation": {
+      "title": "Podučavanje proračuna glazura",
+      "text": "6 časova za razred ili grupu za učenje, od pločica trouglastog niza proba do Segerove formule izračunate u oba smjera, s radnim listovima za štampanje."
+    }
+  },
+  "more": "Više vodiča",
+  "related": {
+    "heading": "Referentne stranice",
+    "cones": {
+      "title": "Tabela kupa",
+      "text": "Ortonove kupe i kupe SK s temperaturama u °C i °F, i izvor svakog podatka."
+    },
+    "materials": {
+      "title": "Standardne sirovine",
+      "text": "Svaka sirovina u biblioteci s oksidnom analizom, doprinosom Segerovoj formuli i opasnostima."
+    },
+    "famous": {
+      "title": "Poznate glazure",
+      "text": "Glazure poznate širom svijeta, svaka od svojih tradicionalnih lokalnih sirovina, sa Segerovom formulom i verzijom od sirovina koje se prodaju tamo gdje ste vi."
+    }
+  },
+  "contents": "Na ovoj stranici",
+  "poison": {
+    "numbersFor": "Brojevi za",
+    "choose": "Odaberite svoju državu ili regiju",
+    "label": "Koga pozvati u regiji {region}",
+    "caption": "Koga pozvati u regiji {region} (brojevi provjereni {date})",
+    "for": "Za",
+    "call": "Pozovite",
+    "notes": "Radno vrijeme i napomene",
+    "emergency": "Hitan slučaj: osoba je bez svijesti, ne diše, ima napad grčeva",
+    "poisonAdvice": "{who, select, children {Savjeti pri trovanju: {name} (samo za djecu)} other {Savjeti pri trovanju: {name}}}",
+    "or": "ili {number}",
+    "orCall": "ili <link>{number}</link>",
+    "online": "Na internetu: <link>{name}</link>.",
+    "poisonAdviceNone": "Savjeti pri trovanju",
+    "noLine": "Ovdje nismo mogli potvrditi javnu liniju za trovanja. Pozovite svog ljekara ili, ako je hitno, broj za hitne slučajeve.",
+    "medicalAdvice": "Medicinski savjet: {name}",
+    "animals": "Životinje: {name}",
+    "animalsNone": "Životinje",
+    "vet": "Pozovite svog veterinara.",
+    "checkedOn": "Provjereno:",
+    "choosePrompt": "Odaberite svoju državu ili regiju da vidite koga tamo pozvati.",
+    "ministry": "Stranica ministarstva zdravstva: <link>{name}</link>."
+  },
+  "density": {
+    "sg": "RG {value}",
+    "baume": "{value} °Bé ({sg})",
+    "pint": "{value} oz po britanskoj pinti ({sg})"
+  },
+  "shops": {
+    "shopsIn": "Trgovine u",
+    "label": "Trgovine u regiji {region}",
+    "caption": "Neke trgovine koje prodaju sirovine za glazure u regiji {region} (provjereno {date})",
+    "nearbyCaption": "Trgovine na drugim mjestima koje navode da dostavljaju u regiju {region} (provjereno {date})",
+    "shop": "Trgovina",
+    "sells": "Ponuda",
+    "packs": "Viđena pakovanja",
+    "seen": "Viđene sirovine, pod nazivima koje koristi trgovina",
+    "what": {
+      "materials": "sirovine za glazure",
+      "frits": "frite",
+      "oxides": "oksidi",
+      "stains": "keramički pigmenti",
+      "clays": "glina",
+      "glazes": "gotove glazure",
+      "kilns": "peći za keramiku"
+    },
+    "none": "Nismo pronašli nijednu trgovinu koja prodaje sirovine za glazure u regiji {region}.",
+    "unknown": "Još nismo tražili trgovine u regiji {region}.",
+    "choosePrompt": "Odaberite svoju državu ili regiju da vidite tamošnje trgovine."
+  },
+  "silica": {
+    "limitIn": "Granična vrijednost u",
+    "label": "Granična vrijednost za silicij-dioksid u regiji {region}",
+    "caption": "Granična vrijednost izloženosti na radnom mjestu za respirabilni kristalni silicij-dioksid u regiji {region}, prosjek za 8 sati (provjereno {date})",
+    "captionControl": "Mjerilo za respirabilni kristalni silicij-dioksid u zraku radnog prostora u regiji {region} (provjereno {date})",
+    "both": "Kvarc i kristobalit",
+    "freeSilica": "Slobodni silicij-dioksid",
+    "quartz": "Kvarc",
+    "cristobalite": "Kristobalit",
+    "actionLevel": "Akcijski nivo",
+    "formula": "Kontrolna koncentracija, gdje je Q udio slobodnog silicij-dioksida u prašini, u %",
+    "formulaValue": "{numerator} / ({factor}Q + 1) mg/m³",
+    "formulaLimit": "Granična vrijednost za respirabilni kvarc, gdje je Q udio silicij-dioksida (SiO₂) u prašini, u %",
+    "formulaQ": "{numerator} / (Q + {offset}) mg/m³",
+    "formulaFull": "{numerator} / ({factor}Q + {offset}) mg/m³",
+    "quartzAll": "Kvarc, za prašinu koja je u potpunosti kvarc",
+    "cristobaliteAll": "Kristobalit, za prašinu koja je u potpunosti kristobalit",
+    "allFree": "Kontrolna koncentracija za prašinu koja je u potpunosti slobodni silicij-dioksid",
+    "bandFromTo": "Prašina s udjelom slobodnog silicij-dioksida (SiO₂) od {from}% do {to}%",
+    "bandOverTo": "Prašina s udjelom slobodnog silicij-dioksida većim od {from}%, a najviše {to}%",
+    "bandAbove": "Prašina s udjelom slobodnog silicij-dioksida većim od {from}%",
+    "untilDate": "Do {date}",
+    "fromDate": "Od {date}",
+    "beforeFormula": "Granična vrijednost za respirabilnu prašinu, gdje je Q udio kristalnog silicij-dioksida u njoj, u %",
+    "beforeAll": "Za prašinu koja je u potpunosti kristalni silicij-dioksid",
+    "recommended": "Preporučuje {abbr}",
+    "value": "{value} mg/m³",
+    "kind": {
+      "binding": "Obavezujuća granična vrijednost.",
+      "indicative": "Indikativna granična vrijednost: orijentaciona vrijednost, a ne zakonska gornja granica.",
+      "assessment": "Kriterij za procjenu, a ne obavezujuća granična vrijednost.",
+      "control": "Kontrolna koncentracija (管理濃度): mjerilo za procjenu zraka u radnom prostoru na osnovu mjerenja na tom mjestu, a ne granična vrijednost za ono što udiše jedna osoba."
+    },
+    "setBy": "Propisano dokumentom <link>{law}</link>.",
+    "from": "Primjenjuje se od {date}",
+    "beforeSetBy": "Do tada graničnu vrijednost propisuje <link>{law}</link>.",
+    "lowerThanEu": "Niža od obavezujuće granične vrijednosti EU od {value} mg/m³.",
+    "sameAsEu": "Ista kao obavezujuća granična vrijednost EU.",
+    "recommendedBy": "{abbr} ({by}) preporučuje ovu vrijednost u dokumentu <link>{title}</link>. To nije zakon.",
+    "respirators": "Zaštitne maske protiv prašine ovdje se prodaju po klasama: {everyday} za prašinu glazura ili {higher} za veću zaštitu (<link>službene klase</link>).",
+    "unknown": "Nismo mogli potvrditi nacionalnu graničnu vrijednost u regiji {region}. Obavezujuća granična vrijednost EU od {value} mg/m³ primjenjuje se u svakoj državi članici.",
+    "noData": "Još nismo potvrdili graničnu vrijednost u regiji {region}.",
+    "statesLabel": "Granične vrijednosti koje su propisale savezne države u regiji {region}",
+    "statesCaption": "Granične vrijednosti koje su neke savezne države propisale za prašinu koja sadrži kvarc, gdje je Q udio kvarca u prašini, u %. Pročitali smo ih samo u kopijama koje su objavili drugi, pa nisu potvrđene (provjereno {date}).",
+    "state": "Savezna država",
+    "respirableDust": "Respirabilna prašina",
+    "totalDust": "Ukupna prašina",
+    "cutOff": "Odsječeno u kopiji koju smo pročitali",
+    "stateSetBy": "{area}: propisano dokumentom <link>{law}</link>.",
+    "agency": "Državni organ za zaštitu na radu: <link>{name}</link>.",
+    "agencySilica": "Njegova <link>stranica o silicij-dioksidu</link>.",
+    "choosePrompt": "Odaberite svoju državu ili regiju da vidite tamošnju graničnu vrijednost."
+  },
+  "food": {
+    "rulesIn": "Propisi u",
+    "label": "Granične vrijednosti za keramičke predmete u regiji {region}",
+    "caption": "Šta pečeni predmet smije otpustiti u zakonom propisanom testu, u regiji {region} (provjereno {date})",
+    "article": "Vrsta predmeta",
+    "lead": "Olovo",
+    "cadmium": "Kadmij",
+    "category": {
+      "flat": "Predmeti koje nije moguće napuniti ili čija unutrašnja dubina ne prelazi 25 mm",
+      "fillable": "Svi ostali predmeti koje je moguće napuniti",
+      "cooking": "Posuđe za kuhanje bilo koje veličine; posude za pakovanje i čuvanje čiji je kapacitet veći od 3 L",
+      "rimBand": "Rub posude za piće: pojas širine 2 cm, iznutra i izvana",
+      "rimArticle": "Rub posude za piće: pojas širine 20 mm s vanjske strane gornjeg ruba, po komadu",
+      "flatware": "Plitko posuđe, dubine najviše 25 mm",
+      "smallHollow": "Malo duboko posuđe, manje od 1,1 L, osim šoljica i šolja",
+      "cups": "Šoljice i šolje",
+      "largeHollow": "Veliko duboko posuđe, 1,1 L ili više, osim bokala",
+      "pitchers": "Bokali",
+      "auSmall": "Šoljice, šolje, bokali, zdjele, čajnici i drugo stono posuđe manje od 1100 mL",
+      "auLarge": "Isto, 1100 mL ili više",
+      "auPlates": "Tanjiri, tanjirići i slično stono posuđe",
+      "auCooking": "Posuđe za kuhanje",
+      "jpFlat": "Predmeti koje nije moguće napuniti ili čija je dubina manja od 2,5 cm",
+      "jpSmall": "Ostali predmeti manji od 1,1 L, koji nisu za kuhanje",
+      "jpLarge": "Ostali predmeti od 1,1 L do manje od 3 L, koji nisu za kuhanje",
+      "jpStorage": "Ostali predmeti od 3 L ili više, koji nisu za kuhanje",
+      "jpCooking": "Posuđe za kuhanje, dubine 2,5 cm ili više",
+      "krFlat": "Predmeti koje nije moguće napuniti ili čija je dubina manja od 2,5 cm",
+      "krSmall": "Ostali predmeti koje je moguće napuniti, manji od 1,1 L",
+      "krMedium": "Ostali predmeti koje je moguće napuniti, od 1,1 L do manje od 3 L",
+      "krStorage": "Ostali predmeti koje je moguće napuniti, 3 L ili više",
+      "krCooking": "Posuđe za kuhanje, za zagrijavanje hrane",
+      "twFlat": "Predmeti koje nije moguće napuniti ili čija dubina nije veća od 2,5 cm",
+      "twSmall": "Predmeti dubine veće od 2,5 cm, do 1,1 L",
+      "twLarge": "Predmeti dubine veće od 2,5 cm, veći od 1,1 L",
+      "myFlat": "Plitko posuđe",
+      "mySmall": "Malo duboko posuđe",
+      "myLarge": "Veliko duboko posuđe",
+      "myCooking": "Posuđe za kuhanje",
+      "idFlat": "Predmeti unutrašnje dubine najviše 25 mm",
+      "idSmall": "Predmeti unutrašnje dubine veće od 25 mm, manji od 1100 mL",
+      "idLarge": "Predmeti unutrašnje dubine veće od 25 mm, 1100 mL ili više",
+      "thFlat": "Predmeti dubine najviše 25 mm",
+      "thSmall": "Predmeti dubine veće od 25 mm, manji od 1,1 L",
+      "thLarge": "Predmeti dubine veće od 25 mm, 1,1 L ili više",
+      "thInfant": "Posude za hranu za bebe do 12 mjeseci",
+      "thCooking": "Posuđe za kuhanje, napravljeno da podnese toplotu kuhanja",
+      "vnFlat": "Plitki predmeti, za držanje ili kuhanje hrane",
+      "vnSmall": "Duboki predmeti za držanje hrane, manji od 1100 mL",
+      "vnMedium": "Duboki predmeti za držanje hrane, od 1100 mL do manje od 3000 mL",
+      "vnStorage": "Duboki predmeti za držanje hrane, 3000 mL ili više",
+      "vnCooking": "Duboki predmeti za kuhanje",
+      "vnCups": "Šoljice i male zdjele",
+      "cnFlat": "Plitko posuđe, dubine 25 mm ili manje",
+      "cnSmall": "Malo duboko posuđe, manje od 1,1 L, osim šoljica",
+      "cnLarge": "Veliko duboko posuđe, od 1,1 L do manje od 3 L",
+      "cnStorage": "Posude za čuvanje, 3 L ili više",
+      "cnCups": "Šoljice, za vodu ili pića",
+      "cnCooking": "Posuđe za kuhanje, za zagrijavanje hrane",
+      "eaeuLarge": "Veliko duboko posuđe, 1,1 L ili više",
+      "eaeuStorage": "Duboke posude za čuvanje"
+    },
+    "judged": {
+      "average": "prosjek 6 komada",
+      "each": "svaki od 6 komada",
+      "averageOf": "prosjek (broj komada: {count})",
+      "eachOf": "svaki pojedinačni komad (broj komada: {count})"
+    },
+    "euRules": "Ovdje se primjenjuju propisi EU.",
+    "law": "Propisano dokumentom <link>{law}</link>.",
+    "inForce": "Na snazi od {date}",
+    "atMost": "Predmet zadovoljava ako ne otpušta više od granične vrijednosti: propis kaže „najviše”.",
+    "ppm": "ppm je ovdje broj miligrama po litru ispitnog rastvora (mg/L).",
+    "unknown": "Još nismo potvrdili propise u regiji {region}.",
+    "none": "U regiji {region} nema zakona koji propisuje granične vrijednosti za olovo i kadmij koje pečeni predmet smije otpustiti (provjereno {date}).",
+    "noneSource": "Izvor: <link>{law}</link>.",
+    "choosePrompt": "Odaberite svoju državu ili regiju da vidite tamošnje propise."
+  },
+  "equivalents": {
+    "buyingIn": "Kupovina u",
+    "label": "{library, select, US {Zamjene koje se prodaju u SAD-u} UK {Zamjene koje se prodaju u Ujedinjenom Kraljevstvu} EU {Zamjene koje se prodaju u EU} JP {Zamjene koje se prodaju u Japanu} other {Zamjene koje se prodaju u Australiji i Novom Zelandu}}",
+    "caption": "{library, select, US {Sirovine koje se ne prodaju u SAD-u, svaka s najbližom koja se tamo prodaje} UK {Sirovine koje se ne prodaju u Ujedinjenom Kraljevstvu, svaka s najbližom koja se tamo prodaje} EU {Sirovine koje se ne prodaju u EU, svaka s najbližom koja se tamo prodaje} JP {Sirovine koje se ne prodaju u Japanu, svaka s najbližom koja se tamo prodaje} other {Sirovine koje se ne prodaju u Australiji i Novom Zelandu, svaka s najbližom koja se tamo prodaje}}",
+    "material": "U receptu",
+    "soldIn": "Prodaje se u",
+    "closest": "{library, select, US {Najbliža koja se prodaje u SAD-u} UK {Najbliža koja se prodaje u Ujedinjenom Kraljevstvu} EU {Najbliža koja se prodaje u EU} JP {Najbliža koja se prodaje u Japanu} other {Najbliža koja se prodaje u Australiji i Novom Zelandu}}",
+    "apart": "razlikuje se za {grams} g na 100 g",
+    "noneClose": "Ništa unutar 15 g na 100 g: uporedite po hemijskom sastavu.",
+    "loading": "Učitavanje biblioteke…",
+    "failed": "Nije moguće učitati biblioteku. Pokušajte ponovo kasnije.",
+    "choosePrompt": "Odaberite svoju državu ili regiju da vidite šta se tamo prodaje."
+  },
+  "stull": {
+    "title": "Stullov dijagram: silicij-dioksid naspram glinice u Segerovoj formuli",
+    "regions": {
+      "unfused": "neistopljeno",
+      "matte": "mat",
+      "semi-matte": "polumat",
+      "bright": "sjajno",
+      "underfired": "nedovoljno pečeno",
+      "crazed": "ispucalo"
+    },
+    "keyBright": "Tačkasta linija: gdje su Stullove glazure bile najsjajnije.",
+    "keyCrazed": "Šrafura: gdje su pucale.",
+    "note": "Orijentacija, a ne predviđanje. R. T. Stull (Transactions of the American Ceramic Society, 1912) pekao je do otprilike kupe 11, s topiteljima fiksiranim na 0,3 K₂O i 0,7 CaO; drugi topitelji i drugačija pečenja pomjeraju područja, a glazura koja je mat samo zato što je nedovoljno pečena i dalje može pasti u sjajno područje. Područja su ucrtana kako ih crta Glazy.",
+    "inGuide": "Silicij-dioksid (SiO₂) vodoravno, od otprilike 1 do 7, a glinica (Al₂O₃) uspravno, od 0 do 1, oboje iz Segerove formule. Klinovi se lepezasto šire slijeva: gore lijevo neistopljeno, zatim mat, zatim polumat. Neosjenčeni dio desno od njih je sjajno područje, a tačkasta linija u njemu pokazuje gdje su Stullove glazure bile najsjajnije. Nedovoljno pečeno je dolje desno, s malo glinice i mnogo silicij-dioksida. Šrafura, nisko na dijagramu i uz njegovu lijevu stranu, pokazuje gdje su njegove probe pucale."
+  }
+}

@@ -923,6 +923,160 @@
       "aliases": ["Sink ağlığı"]
     }
   },
+  "be": {
+    "Alumina Hydrate": {
+      "name": "Гідраксід алюмінію",
+      "aliases": ["Гідрат гліназёму", "Гібсіт"]
+    },
+    "Barium Carbonate": {
+      "name": "Карбанат барыю",
+      "aliases": ["Вітэрыт", "Вуглякіслы барый"]
+    },
+    "Bone Ash": {
+      "name": "Касцяны попел",
+      "aliases": ["Фасфат кальцыю"]
+    },
+    "Borax": {
+      "name": "Буракс",
+      "aliases": ["Тэтрабарат натрыю", "Барат натрыю"]
+    },
+    "Boric Acid": {
+      "name": "Борная кіслата",
+      "aliases": ["Артаборная кіслата"]
+    },
+    "Calcined Alumina": {
+      "name": "Кальцыніраваны гліназём",
+      "aliases": ["Гліназём", "Аксід алюмінію", "Карунд"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "Кальцыніраваны каалін (тэарэтычны)",
+      "aliases": ["Кальцыніраваны каалін", "Метакаалін", "Абпалены каалін"]
+    },
+    "China Clay": {
+      "name": "Каалін",
+      "aliases": ["Белая гліна", "Фарфоравая гліна", "Каалініт"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "Калеманіт (тэарэтычны)",
+      "aliases": ["Калеманіт", "Барат кальцыю"]
+    },
+    "Cornwall Stone": {
+      "name": "Карнуольскі камень",
+      "aliases": ["Фарфоравы камень"]
+    },
+    "Cryolite": {
+      "name": "Крыяліт",
+      "aliases": ["Гексафтараалюмінат натрыю"]
+    },
+    "Dolomite": {
+      "name": "Даламіт",
+      "aliases": ["Карбанат кальцыю і магнію"]
+    },
+    "Flint": {
+      "name": "Крэмень",
+      "aliases": ["Кальцыніраваны крэмень"]
+    },
+    "Fluorspar": {
+      "name": "Плавікавы шпат",
+      "aliases": ["Флюарыт", "Фтарыд кальцыю"]
+    },
+    "Lead, Red": {
+      "name": "Свінцовы сурык",
+      "aliases": ["Сурык"]
+    },
+    "Lead, White": {
+      "name": "Свінцовыя бялілы",
+      "aliases": ["Асноўны карбанат свінцу", "Цэрусіт"]
+    },
+    "Lead, Yellow": {
+      "name": "Масікот",
+      "aliases": ["Жоўты аксід свінцу"]
+    },
+    "Lepidolite": {
+      "name": "Лепідаліт",
+      "aliases": ["Літыевая слюда"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "Лёгкі карбанат магнію",
+      "aliases": ["Гідрамагнезіт", "Асноўны карбанат магнію"]
+    },
+    "Litharge": {
+      "name": "Свінцовы глёт",
+      "aliases": ["Глёт", "Аксід свінцу", "Монааксід свінцу"]
+    },
+    "Lithium Carbonate": {
+      "name": "Карбанат літыю",
+      "aliases": ["Вуглякіслы літый"]
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "Карбанат магнію (магнезіт)",
+      "aliases": ["Магнезіт", "Карбанат магнію"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "Нефелінавы сіеніт (тыповы)",
+      "aliases": ["Нефелінавы сіеніт"]
+    },
+    "Niter": {
+      "name": "Калійная салетра",
+      "aliases": ["Нітрат калію", "Салетра"]
+    },
+    "Orthoclase": {
+      "name": "Артаклаз",
+      "aliases": ["Каліевы палявы шпат"]
+    },
+    "Pearl Ash": {
+      "name": "Паташ",
+      "aliases": ["Карбанат калію", "Вуглякіслы калій"]
+    },
+    "Petalite": {
+      "name": "Петаліт",
+      "aliases": ["Алюмасілікат літыю"]
+    },
+    "Potassium Bichromate": {
+      "name": "Дыхрамат калію",
+      "aliases": ["Біхрамат калію"]
+    },
+    "Silica": {
+      "name": "Кварц",
+      "aliases": ["Крэменязём", "Дыяксід крэмнію", "Молаты кварц"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "Гашаная вапна",
+      "aliases": ["Гідраксід кальцыю"]
+    },
+    "Soda Ash": {
+      "name": "Кальцыніраваная сода",
+      "aliases": ["Карбанат натрыю", "Сода"]
+    },
+    "Sodium Nitrate": {
+      "name": "Нітрат натрыю",
+      "aliases": ["Натрыевая салетра", "Чылійская салетра"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "Спадумен (тэарэтычны)",
+      "aliases": ["Спадумен"]
+    },
+    "Strontium Carbonate": {
+      "name": "Карбанат стронцыю",
+      "aliases": ["Стронцыяніт"]
+    },
+    "Talc": {
+      "name": "Тальк",
+      "aliases": ["Стэатыт"]
+    },
+    "Titanium Oxide": {
+      "name": "Дыяксід тытану",
+      "aliases": ["Аксід тытану", "Тытанавыя бялілы"]
+    },
+    "Whiting": {
+      "name": "Крэйда",
+      "aliases": ["Карбанат кальцыю", "Кальцыт", "Молаты вапняк"]
+    },
+    "Zinc Oxide": {
+      "name": "Аксід цынку",
+      "aliases": ["Цынкавыя бялілы"]
+    }
+  },
   "bg": {
     "Alumina Hydrate": {
       "name": "Алуминиев хидроксид",
@@ -1383,6 +1537,160 @@
     "Zinc Oxide": {
       "name": "জিঙ্ক অক্সাইড",
       "aliases": ["দস্তা অক্সাইড", "জিঙ্ক হোয়াইট"]
+    }
+  },
+  "bs": {
+    "Alumina Hydrate": {
+      "name": "Aluminij-hidroksid",
+      "aliases": ["Hidratisana glinica", "Gibsit"]
+    },
+    "Barium Carbonate": {
+      "name": "Barij-karbonat",
+      "aliases": ["Viterit"]
+    },
+    "Bone Ash": {
+      "name": "Koštani pepeo",
+      "aliases": ["Trikalcij-fosfat", "Kalcij-fosfat"]
+    },
+    "Borax": {
+      "name": "Boraks",
+      "aliases": ["Natrij-tetraborat", "Natrij-borat", "Tinkal"]
+    },
+    "Boric Acid": {
+      "name": "Borna kiselina",
+      "aliases": ["Ortoborna kiselina"]
+    },
+    "Calcined Alumina": {
+      "name": "Kalcinirana glinica",
+      "aliases": ["Glinica", "Aluminij-oksid", "Korund"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "Kalcinirani kaolin (teorijski)",
+      "aliases": ["Kalcinirani kaolin", "Metakaolin"]
+    },
+    "China Clay": {
+      "name": "Kaolin",
+      "aliases": ["Kaolinit"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "Kolemanit (teorijski)",
+      "aliases": ["Kolemanit", "Kalcij-borat"]
+    },
+    "Cornwall Stone": {
+      "name": "Cornish stone",
+      "aliases": ["Kamen iz Cornwalla"]
+    },
+    "Cryolite": {
+      "name": "Kriolit",
+      "aliases": ["Natrij-heksafluoroaluminat"]
+    },
+    "Dolomite": {
+      "name": "Dolomit",
+      "aliases": ["Kalcij-magnezij-karbonat"]
+    },
+    "Flint": {
+      "name": "Flint",
+      "aliases": ["Kalcinirani flint"]
+    },
+    "Fluorspar": {
+      "name": "Fluorit",
+      "aliases": ["Kalcij-fluorid"]
+    },
+    "Lead, Red": {
+      "name": "Minij",
+      "aliases": ["Crveno olovo", "Olovo-tetroksid"]
+    },
+    "Lead, White": {
+      "name": "Olovno bjelilo",
+      "aliases": ["Bazni olovo-karbonat", "Bijelo olovo", "Ceruzit"]
+    },
+    "Lead, Yellow": {
+      "name": "Žuti olovo-oksid",
+      "aliases": ["Masikot", "Žuto olovo"]
+    },
+    "Lepidolite": {
+      "name": "Lepidolit",
+      "aliases": ["Litijski liskun"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "Laki magnezij-karbonat",
+      "aliases": ["Hidromagnezit", "Bazni magnezij-karbonat"]
+    },
+    "Litharge": {
+      "name": "Litargit",
+      "aliases": ["Olovna gleđ", "Olovo-monoksid", "Olovo-oksid"]
+    },
+    "Lithium Carbonate": {
+      "name": "Litij-karbonat",
+      "aliases": []
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "Magnezij-karbonat (magnezit)",
+      "aliases": ["Magnezit", "Magnezij-karbonat"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "Nefelinski sijenit (tipični)",
+      "aliases": ["Nefelinski sijenit"]
+    },
+    "Niter": {
+      "name": "Kalij-nitrat",
+      "aliases": ["Šalitra", "Kalijeva šalitra"]
+    },
+    "Orthoclase": {
+      "name": "Ortoklas",
+      "aliases": ["Kalijski feldspat"]
+    },
+    "Pearl Ash": {
+      "name": "Potaša",
+      "aliases": ["Kalij-karbonat"]
+    },
+    "Petalite": {
+      "name": "Petalit",
+      "aliases": ["Kastorit"]
+    },
+    "Potassium Bichromate": {
+      "name": "Kalij-dihromat",
+      "aliases": ["Kalij-bihromat"]
+    },
+    "Silica": {
+      "name": "Kvarc",
+      "aliases": ["Silicij-dioksid", "Kvarcno brašno"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "Gašeni kreč (kalcij-hidroksid)",
+      "aliases": ["Kalcij-hidroksid", "Gašeni kreč", "Hidratisani kreč"]
+    },
+    "Soda Ash": {
+      "name": "Soda",
+      "aliases": ["Natrij-karbonat", "Kalcinirana soda"]
+    },
+    "Sodium Nitrate": {
+      "name": "Natrij-nitrat",
+      "aliases": ["Čileanska šalitra", "Natrijeva šalitra"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "Spodumen (teorijski)",
+      "aliases": ["Spodumen"]
+    },
+    "Strontium Carbonate": {
+      "name": "Stroncij-karbonat",
+      "aliases": ["Stroncijanit"]
+    },
+    "Talc": {
+      "name": "Talk",
+      "aliases": ["Steatit", "Milovka", "Magnezij-silikat"]
+    },
+    "Titanium Oxide": {
+      "name": "Titanij-dioksid",
+      "aliases": ["Titanij-oksid"]
+    },
+    "Whiting": {
+      "name": "Kreda",
+      "aliases": ["Kalcij-karbonat", "Mljeveni krečnjak", "Kalcit"]
+    },
+    "Zinc Oxide": {
+      "name": "Cink-oksid",
+      "aliases": ["Cinkovo bjelilo"]
     }
   },
   "ca": {
@@ -5851,6 +6159,160 @@
       "aliases": ["亜鉛華", "ジンクホワイト"]
     }
   },
+  "ka": {
+    "Alumina Hydrate": {
+      "name": "ალუმინის ჰიდროქსიდი",
+      "aliases": ["თიხამიწის ჰიდრატი", "გიბსიტი"]
+    },
+    "Barium Carbonate": {
+      "name": "ბარიუმის კარბონატი",
+      "aliases": ["ვიტერიტი"]
+    },
+    "Bone Ash": {
+      "name": "ძვლის ნაცარი",
+      "aliases": ["ტრიკალციუმის ფოსფატი", "კალციუმის ფოსფატი"]
+    },
+    "Borax": {
+      "name": "ბორაქსი",
+      "aliases": ["ნატრიუმის ტეტრაბორატი", "ნატრიუმის ბორატი"]
+    },
+    "Boric Acid": {
+      "name": "ბორის მჟავა",
+      "aliases": ["ბორმჟავა", "ორთობორის მჟავა"]
+    },
+    "Calcined Alumina": {
+      "name": "კალცინირებული ალუმინის ოქსიდი",
+      "aliases": ["ალუმინის ოქსიდი", "თიხამიწა", "კორუნდი"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "კალცინირებული კაოლინი (თეორიული)",
+      "aliases": ["კალცინირებული კაოლინი", "გამომწვარი კაოლინი", "მეტაკაოლინი"]
+    },
+    "China Clay": {
+      "name": "კაოლინი",
+      "aliases": ["ფაიფურის თიხა", "კაოლინიტი"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "კოლემანიტი (თეორიული)",
+      "aliases": ["კოლემანიტი"]
+    },
+    "Cornwall Stone": {
+      "name": "კორნუოლის ქვა",
+      "aliases": []
+    },
+    "Cryolite": {
+      "name": "კრიოლიტი",
+      "aliases": ["ნატრიუმის ჰექსაფთოროალუმინატი"]
+    },
+    "Dolomite": {
+      "name": "დოლომიტი",
+      "aliases": ["კალციუმ-მაგნიუმის კარბონატი"]
+    },
+    "Flint": {
+      "name": "კაჟი",
+      "aliases": ["კალცინირებული კაჟი"]
+    },
+    "Fluorspar": {
+      "name": "ფლუორიტი",
+      "aliases": ["კალციუმის ფთორიდი"]
+    },
+    "Lead, Red": {
+      "name": "სურინჯი",
+      "aliases": ["მინიუმი", "ტყვიის (II,IV) ოქსიდი"]
+    },
+    "Lead, White": {
+      "name": "ტყვიის თეთრა",
+      "aliases": ["ტყვიის ფუძე კარბონატი", "ცერუსიტი"]
+    },
+    "Lead, Yellow": {
+      "name": "მასიკოტი",
+      "aliases": ["ტყვიის მონოქსიდი"]
+    },
+    "Lepidolite": {
+      "name": "ლეპიდოლიტი",
+      "aliases": ["ლითიუმის ქარსი"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "მსუბუქი მაგნიუმის კარბონატი",
+      "aliases": ["ჰიდრომაგნეზიტი", "მაგნიუმის ფუძე კარბონატი"]
+    },
+    "Litharge": {
+      "name": "ტყვიის გლეტი",
+      "aliases": ["ლითარგი", "ტყვიის მონოქსიდი", "ტყვიის ოქსიდი"]
+    },
+    "Lithium Carbonate": {
+      "name": "ლითიუმის კარბონატი",
+      "aliases": []
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "მაგნიუმის კარბონატი (მაგნეზიტი)",
+      "aliases": ["მაგნეზიტი", "მაგნიუმის კარბონატი"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "ნეფელინის სიენიტი (ტიპური)",
+      "aliases": ["ნეფელინის სიენიტი"]
+    },
+    "Niter": {
+      "name": "კალიუმის ნიტრატი",
+      "aliases": ["კალიუმის გვარჯილა", "გვარჯილა"]
+    },
+    "Orthoclase": {
+      "name": "ორთოკლაზი",
+      "aliases": ["კალიუმიანი მინდვრის შპატი"]
+    },
+    "Pearl Ash": {
+      "name": "პოტაში",
+      "aliases": ["კალიუმის კარბონატი"]
+    },
+    "Petalite": {
+      "name": "პეტალიტი",
+      "aliases": []
+    },
+    "Potassium Bichromate": {
+      "name": "კალიუმის დიქრომატი",
+      "aliases": ["კალიუმის ბიქრომატი"]
+    },
+    "Silica": {
+      "name": "სილიციუმის დიოქსიდი",
+      "aliases": ["კვარცი", "კაჟმიწა"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "ჩამქრალი კირი (კალციუმის ჰიდროქსიდი)",
+      "aliases": ["ჩამქრალი კირი", "კალციუმის ჰიდროქსიდი"]
+    },
+    "Soda Ash": {
+      "name": "კალცინირებული სოდა",
+      "aliases": ["ნატრიუმის კარბონატი", "სოდა"]
+    },
+    "Sodium Nitrate": {
+      "name": "ნატრიუმის ნიტრატი",
+      "aliases": ["ნატრიუმის გვარჯილა"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "სპოდუმენი (თეორიული)",
+      "aliases": ["სპოდუმენი"]
+    },
+    "Strontium Carbonate": {
+      "name": "სტრონციუმის კარბონატი",
+      "aliases": ["სტრონციანიტი"]
+    },
+    "Talc": {
+      "name": "ტალკი",
+      "aliases": ["სტეატიტი"]
+    },
+    "Titanium Oxide": {
+      "name": "ტიტანის ოქსიდი",
+      "aliases": ["ტიტანის დიოქსიდი", "ტიტანის თეთრა"]
+    },
+    "Whiting": {
+      "name": "ცარცი",
+      "aliases": ["კალციუმის კარბონატი", "კალციტი"]
+    },
+    "Zinc Oxide": {
+      "name": "თუთიის ოქსიდი",
+      "aliases": ["თუთიის თეთრა"]
+    }
+  },
   "ki": {
     "Alumina Hydrate": {
       "name": "Alumina Hydrate",
@@ -6775,6 +7237,160 @@
       "aliases": ["Spîya çînkoyê"]
     }
   },
+  "ky": {
+    "Alumina Hydrate": {
+      "name": "Алюминий гидроксиди",
+      "aliases": ["Гиббсит"]
+    },
+    "Barium Carbonate": {
+      "name": "Барий карбонаты",
+      "aliases": ["Витерит"]
+    },
+    "Bone Ash": {
+      "name": "Сөөк күлү",
+      "aliases": ["Трикальций фосфаты", "Кальций фосфаты"]
+    },
+    "Borax": {
+      "name": "Бура",
+      "aliases": ["Натрий тетрабораты", "Боракс"]
+    },
+    "Boric Acid": {
+      "name": "Бор кислотасы",
+      "aliases": ["Ортобор кислотасы"]
+    },
+    "Calcined Alumina": {
+      "name": "Кальцийленген алюминий оксиди",
+      "aliases": ["Алюминий оксиди", "Глинозём", "Корунд"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "Кальцийленген каолин (теориялык)",
+      "aliases": ["Кальцийленген каолин", "Метакаолин"]
+    },
+    "China Clay": {
+      "name": "Каолин",
+      "aliases": ["Каолинит"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "Колеманит (теориялык)",
+      "aliases": ["Колеманит"]
+    },
+    "Cornwall Stone": {
+      "name": "Корнуолл ташы",
+      "aliases": []
+    },
+    "Cryolite": {
+      "name": "Криолит",
+      "aliases": ["Натрий гексафтороалюминаты"]
+    },
+    "Dolomite": {
+      "name": "Доломит",
+      "aliases": []
+    },
+    "Flint": {
+      "name": "Флинт",
+      "aliases": ["Кремень"]
+    },
+    "Fluorspar": {
+      "name": "Флюорит",
+      "aliases": ["Плавик шпаты", "Кальций фториди"]
+    },
+    "Lead, Red": {
+      "name": "Коргошун сурики",
+      "aliases": ["Сурик"]
+    },
+    "Lead, White": {
+      "name": "Коргошун карбонаты",
+      "aliases": ["Церуссит"]
+    },
+    "Lead, Yellow": {
+      "name": "Массикот",
+      "aliases": ["Коргошун оксиди"]
+    },
+    "Lepidolite": {
+      "name": "Лепидолит",
+      "aliases": ["Литий слюдасы"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "Жеңил магний карбонаты",
+      "aliases": ["Гидромагнезит"]
+    },
+    "Litharge": {
+      "name": "Глёт",
+      "aliases": ["Коргошун глёту", "Коргошун оксиди"]
+    },
+    "Lithium Carbonate": {
+      "name": "Литий карбонаты",
+      "aliases": []
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "Магний карбонаты (магнезит)",
+      "aliases": ["Магнезит", "Магний карбонаты"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "Нефелин сиенити (типтүү)",
+      "aliases": ["Нефелин сиенити"]
+    },
+    "Niter": {
+      "name": "Калий нитраты",
+      "aliases": ["Калий селитрасы"]
+    },
+    "Orthoclase": {
+      "name": "Ортоклаз",
+      "aliases": ["Калий талаа шпаты"]
+    },
+    "Pearl Ash": {
+      "name": "Калий карбонаты",
+      "aliases": ["Поташ"]
+    },
+    "Petalite": {
+      "name": "Петалит",
+      "aliases": ["Касторит"]
+    },
+    "Potassium Bichromate": {
+      "name": "Калий бихроматы",
+      "aliases": ["Калий дихроматы"]
+    },
+    "Silica": {
+      "name": "Кварц",
+      "aliases": ["Кремний диоксиди", "Кремнезём"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "Өчүрүлгөн акиташ (кальций гидроксиди)",
+      "aliases": ["Кальций гидроксиди", "Өчүрүлгөн акиташ"]
+    },
+    "Soda Ash": {
+      "name": "Кальцийленген сода",
+      "aliases": ["Натрий карбонаты"]
+    },
+    "Sodium Nitrate": {
+      "name": "Натрий нитраты",
+      "aliases": ["Натрий селитрасы", "Чили селитрасы"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "Сподумен (теориялык)",
+      "aliases": ["Сподумен"]
+    },
+    "Strontium Carbonate": {
+      "name": "Стронций карбонаты",
+      "aliases": ["Стронцианит"]
+    },
+    "Talc": {
+      "name": "Тальк",
+      "aliases": ["Стеатит"]
+    },
+    "Titanium Oxide": {
+      "name": "Титан диоксиди",
+      "aliases": ["Титан оксиди"]
+    },
+    "Whiting": {
+      "name": "Кальций карбонаты (бор)",
+      "aliases": ["Кальций карбонаты"]
+    },
+    "Zinc Oxide": {
+      "name": "Цинк оксиди",
+      "aliases": []
+    }
+  },
   "lg": {
     "Alumina Hydrate": {
       "name": "Alumina Hydrate",
@@ -7545,6 +8161,160 @@
       "aliases": ["Ôksidan’ny fanitso", "Oxyde de zinc", "Fotsy fanitso"]
     }
   },
+  "mk": {
+    "Alumina Hydrate": {
+      "name": "Алуминиум хидроксид",
+      "aliases": ["Хидратизиран алуминиум оксид", "Гибсит"]
+    },
+    "Barium Carbonate": {
+      "name": "Бариум карбонат",
+      "aliases": ["Витерит"]
+    },
+    "Bone Ash": {
+      "name": "Коскена пепел",
+      "aliases": ["Калциум фосфат", "Трикалциум фосфат"]
+    },
+    "Borax": {
+      "name": "Боракс",
+      "aliases": ["Натриум тетраборат", "Натриум борат"]
+    },
+    "Boric Acid": {
+      "name": "Борна киселина",
+      "aliases": ["Ортоборна киселина"]
+    },
+    "Calcined Alumina": {
+      "name": "Калциниран алуминиум оксид",
+      "aliases": ["Алуминиум оксид", "Корунд"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "Калциниран каолин (теоретски)",
+      "aliases": ["Калциниран каолин", "Метакаолин"]
+    },
+    "China Clay": {
+      "name": "Каолин",
+      "aliases": ["Порцеланска глина", "Каолинит"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "Колеманит (теоретски)",
+      "aliases": ["Колеманит", "Калциум борат"]
+    },
+    "Cornwall Stone": {
+      "name": "Корнски камен",
+      "aliases": ["Порцелански камен"]
+    },
+    "Cryolite": {
+      "name": "Криолит",
+      "aliases": ["Натриум хексафлуороалуминат"]
+    },
+    "Dolomite": {
+      "name": "Доломит",
+      "aliases": ["Калциум магнезиум карбонат"]
+    },
+    "Flint": {
+      "name": "Флинт",
+      "aliases": ["Калциниран флинт", "Кремен"]
+    },
+    "Fluorspar": {
+      "name": "Флуорит",
+      "aliases": ["Калциум флуорид"]
+    },
+    "Lead, Red": {
+      "name": "Миниум",
+      "aliases": ["Црвено олово"]
+    },
+    "Lead, White": {
+      "name": "Оловно белило",
+      "aliases": ["Базен оловен карбонат", "Церусит"]
+    },
+    "Lead, Yellow": {
+      "name": "Масикот",
+      "aliases": ["Жолт оловен оксид"]
+    },
+    "Lepidolite": {
+      "name": "Лепидолит",
+      "aliases": ["Литиумов лискун"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "Лесен магнезиум карбонат",
+      "aliases": ["Хидромагнезит", "Базен магнезиум карбонат"]
+    },
+    "Litharge": {
+      "name": "Литарж",
+      "aliases": ["Оловен оксид"]
+    },
+    "Lithium Carbonate": {
+      "name": "Литиум карбонат",
+      "aliases": []
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "Магнезиум карбонат (магнезит)",
+      "aliases": ["Магнезит", "Магнезиум карбонат"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "Нефелин сиенит (типичен)",
+      "aliases": ["Нефелин сиенит"]
+    },
+    "Niter": {
+      "name": "Шалитра",
+      "aliases": ["Калиум нитрат", "Калиумова шалитра"]
+    },
+    "Orthoclase": {
+      "name": "Ортоклас",
+      "aliases": ["Калиумов фелдспат"]
+    },
+    "Pearl Ash": {
+      "name": "Поташа",
+      "aliases": ["Калиум карбонат"]
+    },
+    "Petalite": {
+      "name": "Петалит",
+      "aliases": []
+    },
+    "Potassium Bichromate": {
+      "name": "Калиум дихромат",
+      "aliases": ["Калиум бихромат"]
+    },
+    "Silica": {
+      "name": "Кварц",
+      "aliases": ["Силициум диоксид", "Кварцно брашно"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "Гасена вар",
+      "aliases": ["Калциум хидроксид"]
+    },
+    "Soda Ash": {
+      "name": "Калцинирана сода",
+      "aliases": ["Натриум карбонат", "Сода"]
+    },
+    "Sodium Nitrate": {
+      "name": "Натриум нитрат",
+      "aliases": ["Чилеанска шалитра", "Натриумова шалитра"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "Сподумен (теоретски)",
+      "aliases": ["Сподумен"]
+    },
+    "Strontium Carbonate": {
+      "name": "Стронциум карбонат",
+      "aliases": ["Стронцијанит"]
+    },
+    "Talc": {
+      "name": "Талк",
+      "aliases": ["Стеатит"]
+    },
+    "Titanium Oxide": {
+      "name": "Титан диоксид",
+      "aliases": ["Титан оксид", "Титаново белило"]
+    },
+    "Whiting": {
+      "name": "Креда",
+      "aliases": ["Калциум карбонат", "Калцит", "Мелен варовник"]
+    },
+    "Zinc Oxide": {
+      "name": "Цинк оксид",
+      "aliases": ["Цинково белило"]
+    }
+  },
   "ml": {
     "Alumina Hydrate": {
       "name": "അലുമിന ഹൈഡ്രേറ്റ്",
@@ -7697,6 +8467,160 @@
     "Zinc Oxide": {
       "name": "സിങ്ക് ഓക്സൈഡ്",
       "aliases": ["നാഗഭസ്മം", "സിങ്ക് വൈറ്റ്"]
+    }
+  },
+  "mn": {
+    "Alumina Hydrate": {
+      "name": "Хөнгөн цагааны гидроксид",
+      "aliases": ["Гиббсит"]
+    },
+    "Barium Carbonate": {
+      "name": "Барийн карбонат",
+      "aliases": ["Витерит"]
+    },
+    "Bone Ash": {
+      "name": "Ясны үнс",
+      "aliases": ["Трикальцийн фосфат", "Кальцийн фосфат"]
+    },
+    "Borax": {
+      "name": "Боракс",
+      "aliases": ["Натрийн тетраборат", "Натрийн борат", "Тинкал"]
+    },
+    "Boric Acid": {
+      "name": "Борын хүчил",
+      "aliases": ["Ортоборын хүчил"]
+    },
+    "Calcined Alumina": {
+      "name": "Урьдчилан шатаасан хөнгөн цагааны исэл",
+      "aliases": ["Хөнгөн цагааны исэл", "Корунд"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "Урьдчилан шатаасан каолин (онолын)",
+      "aliases": ["Урьдчилан шатаасан каолин", "Метакаолин"]
+    },
+    "China Clay": {
+      "name": "Каолин",
+      "aliases": ["Цагаан шавар", "Каолинит"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "Колеманит (онолын)",
+      "aliases": ["Колеманит"]
+    },
+    "Cornwall Stone": {
+      "name": "Корнуоллын чулуу",
+      "aliases": []
+    },
+    "Cryolite": {
+      "name": "Криолит",
+      "aliases": ["Натрийн гексафторалюминат"]
+    },
+    "Dolomite": {
+      "name": "Доломит",
+      "aliases": []
+    },
+    "Flint": {
+      "name": "Цахиур чулуу",
+      "aliases": []
+    },
+    "Fluorspar": {
+      "name": "Хайлуур жонш",
+      "aliases": ["Флюорит", "Кальцийн фторид"]
+    },
+    "Lead, Red": {
+      "name": "Хар тугалганы сурик",
+      "aliases": ["Сурик"]
+    },
+    "Lead, White": {
+      "name": "Хар тугалганы карбонат",
+      "aliases": ["Церуссит"]
+    },
+    "Lead, Yellow": {
+      "name": "Массикот",
+      "aliases": ["Хар тугалганы исэл"]
+    },
+    "Lepidolite": {
+      "name": "Лепидолит",
+      "aliases": ["Литийн гялтгануур"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "Хөнгөн магнийн карбонат",
+      "aliases": ["Гидромагнезит"]
+    },
+    "Litharge": {
+      "name": "Хар тугалганы глёт",
+      "aliases": ["Глёт", "Хар тугалганы исэл"]
+    },
+    "Lithium Carbonate": {
+      "name": "Литийн карбонат",
+      "aliases": []
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "Магнийн карбонат (магнезит)",
+      "aliases": ["Магнезит", "Магнийн карбонат"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "Нефелин сиенит (ердийн)",
+      "aliases": ["Нефелин сиенит"]
+    },
+    "Niter": {
+      "name": "Калийн нитрат",
+      "aliases": ["Калийн селитр"]
+    },
+    "Orthoclase": {
+      "name": "Ортоклаз",
+      "aliases": ["Калийн хээрийн жонш"]
+    },
+    "Pearl Ash": {
+      "name": "Калийн карбонат",
+      "aliases": ["Поташ"]
+    },
+    "Petalite": {
+      "name": "Петалит",
+      "aliases": ["Касторит"]
+    },
+    "Potassium Bichromate": {
+      "name": "Калийн бихромат",
+      "aliases": ["Калийн дихромат"]
+    },
+    "Silica": {
+      "name": "Кварц",
+      "aliases": ["Цахиурын давхар исэл"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "Унтраасан шохой (кальцийн гидроксид)",
+      "aliases": ["Кальцийн гидроксид", "Унтраасан шохой"]
+    },
+    "Soda Ash": {
+      "name": "Кальцинжсан сод",
+      "aliases": ["Натрийн карбонат"]
+    },
+    "Sodium Nitrate": {
+      "name": "Натрийн нитрат",
+      "aliases": ["Натрийн селитр", "Чилийн селитр"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "Сподумен (онолын)",
+      "aliases": ["Сподумен"]
+    },
+    "Strontium Carbonate": {
+      "name": "Стронцийн карбонат",
+      "aliases": ["Стронцианит"]
+    },
+    "Talc": {
+      "name": "Тальк",
+      "aliases": ["Стеатит"]
+    },
+    "Titanium Oxide": {
+      "name": "Титаны давхар исэл",
+      "aliases": ["Титаны исэл"]
+    },
+    "Whiting": {
+      "name": "Кальцийн карбонат (шохойн чулууны нунтаг)",
+      "aliases": ["Кальцийн карбонат", "Шохойн чулуу"]
+    },
+    "Zinc Oxide": {
+      "name": "Цайрын исэл",
+      "aliases": []
     }
   },
   "mr": {
@@ -8313,6 +9237,160 @@
     "Zinc Oxide": {
       "name": "ဇင့် အောက်ဆိုဒ်",
       "aliases": ["သွပ်အောက်ဆိုဒ်", "သွပ်ဖြူ"]
+    }
+  },
+  "nb": {
+    "Alumina Hydrate": {
+      "name": "Aluminiumhydroksid",
+      "aliases": ["Aluminiumoksidhydrat", "Gibbsitt"]
+    },
+    "Barium Carbonate": {
+      "name": "Bariumkarbonat",
+      "aliases": ["Witheritt"]
+    },
+    "Bone Ash": {
+      "name": "Beinaske",
+      "aliases": ["Trikalsiumfosfat", "Kalsiumfosfat"]
+    },
+    "Borax": {
+      "name": "Boraks",
+      "aliases": ["Natriumtetraborat", "Natriumborat", "Tinkal"]
+    },
+    "Boric Acid": {
+      "name": "Borsyre",
+      "aliases": ["Ortoborsyre"]
+    },
+    "Calcined Alumina": {
+      "name": "Kalsinert aluminiumoksid",
+      "aliases": ["Aluminiumoksid", "Korund"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "Kalsinert kaolin (teoretisk)",
+      "aliases": ["Kalsinert kaolin", "Metakaolin", "Brent kaolin"]
+    },
+    "China Clay": {
+      "name": "Kaolin",
+      "aliases": ["Porselensjord", "Kaolinitt"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "Kolemanitt (teoretisk)",
+      "aliases": ["Kolemanitt", "Kalsiumborat"]
+    },
+    "Cornwall Stone": {
+      "name": "Cornish stone",
+      "aliases": ["Cornwall-stein"]
+    },
+    "Cryolite": {
+      "name": "Kryolitt",
+      "aliases": ["Natriumheksafluoroaluminat"]
+    },
+    "Dolomite": {
+      "name": "Dolomitt",
+      "aliases": ["Kalsiummagnesiumkarbonat"]
+    },
+    "Flint": {
+      "name": "Flint",
+      "aliases": ["Flintstein", "Kalsinert flint"]
+    },
+    "Fluorspar": {
+      "name": "Flusspat",
+      "aliases": ["Fluoritt", "Kalsiumfluorid"]
+    },
+    "Lead, Red": {
+      "name": "Mønje",
+      "aliases": ["Blymønje", "Rødt bly", "Blytetroksid"]
+    },
+    "Lead, White": {
+      "name": "Blyhvitt",
+      "aliases": ["Basisk blykarbonat", "Hvitt bly"]
+    },
+    "Lead, Yellow": {
+      "name": "Gult blyoksid",
+      "aliases": ["Massikott", "Blymonoksid"]
+    },
+    "Lepidolite": {
+      "name": "Lepidolitt",
+      "aliases": ["Litiumglimmer"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "Lett magnesiumkarbonat",
+      "aliases": ["Hydromagnesitt", "Basisk magnesiumkarbonat"]
+    },
+    "Litharge": {
+      "name": "Blyglete",
+      "aliases": ["Blymonoksid", "Blyoksid"]
+    },
+    "Lithium Carbonate": {
+      "name": "Litiumkarbonat",
+      "aliases": []
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "Magnesiumkarbonat (magnesitt)",
+      "aliases": ["Magnesitt", "Magnesiumkarbonat"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "Nefelinsyenitt (typisk)",
+      "aliases": ["Nefelinsyenitt"]
+    },
+    "Niter": {
+      "name": "Salpeter",
+      "aliases": ["Kaliumnitrat", "Kalisalpeter"]
+    },
+    "Orthoclase": {
+      "name": "Ortoklas",
+      "aliases": ["Kalifeltspat"]
+    },
+    "Pearl Ash": {
+      "name": "Pottaske",
+      "aliases": ["Kaliumkarbonat"]
+    },
+    "Petalite": {
+      "name": "Petalitt",
+      "aliases": ["Kastoritt", "Litiumaluminiumsilikat"]
+    },
+    "Potassium Bichromate": {
+      "name": "Kaliumdikromat",
+      "aliases": ["Kaliumbikromat"]
+    },
+    "Silica": {
+      "name": "Kvarts",
+      "aliases": ["Kvartsmel", "Silisiumdioksid", "Silika"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "Lesket kalk (kalsiumhydroksid)",
+      "aliases": ["Kalsiumhydroksid", "Lesket kalk", "Kalkhydrat"]
+    },
+    "Soda Ash": {
+      "name": "Kalsinert soda",
+      "aliases": ["Natriumkarbonat", "Soda"]
+    },
+    "Sodium Nitrate": {
+      "name": "Natriumnitrat",
+      "aliases": ["Chilesalpeter", "Natronsalpeter"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "Spodumen (teoretisk)",
+      "aliases": ["Spodumen"]
+    },
+    "Strontium Carbonate": {
+      "name": "Strontiumkarbonat",
+      "aliases": ["Strontianitt"]
+    },
+    "Talc": {
+      "name": "Talk",
+      "aliases": ["Talkum", "Steatitt", "Magnesiumsilikat"]
+    },
+    "Titanium Oxide": {
+      "name": "Titandioksid",
+      "aliases": ["Titanoksid", "Titanhvitt"]
+    },
+    "Whiting": {
+      "name": "Kritt",
+      "aliases": ["Kalsiumkarbonat", "Kalkspat", "Malt kalkstein"]
+    },
+    "Zinc Oxide": {
+      "name": "Sinkoksid",
+      "aliases": ["Sinkhvitt"]
     }
   },
   "ne": {
@@ -13087,6 +14165,160 @@
     "Zinc Oxide": {
       "name": "ዚንክ ኦክሳይድ",
       "aliases": ["ኦክሳይድ ዚንክ", "ጻዕዳ ዚንክ"]
+    }
+  },
+  "tk": {
+    "Alumina Hydrate": {
+      "name": "Alýuminiý gidroksidi",
+      "aliases": ["Gibbsit"]
+    },
+    "Barium Carbonate": {
+      "name": "Bariý karbonaty",
+      "aliases": ["Witerit"]
+    },
+    "Bone Ash": {
+      "name": "Süňk küli",
+      "aliases": ["Trikalsiý fosfaty", "Kalsiý fosfaty"]
+    },
+    "Borax": {
+      "name": "Bura",
+      "aliases": ["Natriý tetraboraty"]
+    },
+    "Boric Acid": {
+      "name": "Bor kislotasy",
+      "aliases": ["Ortobor kislotasy"]
+    },
+    "Calcined Alumina": {
+      "name": "Köýdürilen alýuminiý oksidi",
+      "aliases": ["Alýuminiý oksidi", "Korund"]
+    },
+    "Calcined Kaolin (theoretical)": {
+      "name": "Köýdürilen kaolin (teoretik)",
+      "aliases": ["Köýdürilen kaolin", "Metakaolin"]
+    },
+    "China Clay": {
+      "name": "Kaolin",
+      "aliases": ["Farfor toýny", "Kaolinit"]
+    },
+    "Colemanite (theoretical)": {
+      "name": "Kolemanit (teoretik)",
+      "aliases": ["Kolemanit"]
+    },
+    "Cornwall Stone": {
+      "name": "Korn daşy",
+      "aliases": ["Farfor daşy"]
+    },
+    "Cryolite": {
+      "name": "Kriolit",
+      "aliases": ["Natriý geksaftoroalýuminaty"]
+    },
+    "Dolomite": {
+      "name": "Dolomit",
+      "aliases": ["Kalsiý-magniý karbonaty"]
+    },
+    "Flint": {
+      "name": "Çakmak daşy",
+      "aliases": ["Köýdürilen çakmak daşy"]
+    },
+    "Fluorspar": {
+      "name": "Flýuorit",
+      "aliases": ["Kalsiý ftoridi"]
+    },
+    "Lead, Red": {
+      "name": "Gurşun surigi",
+      "aliases": ["Surik", "Minium"]
+    },
+    "Lead, White": {
+      "name": "Gurşun agy",
+      "aliases": ["Serussit"]
+    },
+    "Lead, Yellow": {
+      "name": "Massikot",
+      "aliases": ["Gurşun monooksidi"]
+    },
+    "Lepidolite": {
+      "name": "Lepidolit",
+      "aliases": ["Litiý slýudasy"]
+    },
+    "Light Magnesium Carbonate": {
+      "name": "Ýeňil magniý karbonaty",
+      "aliases": ["Gidromagnezit"]
+    },
+    "Litharge": {
+      "name": "Gurşun gleti",
+      "aliases": ["Glet", "Gurşun monooksidi", "Gurşun oksidi"]
+    },
+    "Lithium Carbonate": {
+      "name": "Litiý karbonaty",
+      "aliases": []
+    },
+    "Magnesium Carbonate (magnesite)": {
+      "name": "Magniý karbonaty (magnezit)",
+      "aliases": ["Magnezit", "Magniý karbonaty"]
+    },
+    "Nepheline Syenite (typical)": {
+      "name": "Nefelin siýenit (tipiki)",
+      "aliases": ["Nefelin siýenit"]
+    },
+    "Niter": {
+      "name": "Kaliý selitrasy",
+      "aliases": ["Kaliý nitraty"]
+    },
+    "Orthoclase": {
+      "name": "Ortoklaz",
+      "aliases": ["Kaliý dala şpaty"]
+    },
+    "Pearl Ash": {
+      "name": "Potaş",
+      "aliases": ["Kaliý karbonaty"]
+    },
+    "Petalite": {
+      "name": "Petalit",
+      "aliases": []
+    },
+    "Potassium Bichromate": {
+      "name": "Kaliý bihromaty",
+      "aliases": ["Kaliý dihromaty"]
+    },
+    "Silica": {
+      "name": "Kwars",
+      "aliases": ["Kremniý dioksidi", "Kwars uny"]
+    },
+    "Slaked Lime (Calcium Hydroxide)": {
+      "name": "Söndürilen hek (kalsiý gidroksidi)",
+      "aliases": ["Söndürilen hek", "Kalsiý gidroksidi"]
+    },
+    "Soda Ash": {
+      "name": "Soda",
+      "aliases": ["Natriý karbonaty"]
+    },
+    "Sodium Nitrate": {
+      "name": "Natriý nitraty",
+      "aliases": ["Natriý selitrasy", "Çili selitrasy"]
+    },
+    "Spodumene (theoretical)": {
+      "name": "Spodumen (teoretik)",
+      "aliases": ["Spodumen"]
+    },
+    "Strontium Carbonate": {
+      "name": "Stronsiý karbonaty",
+      "aliases": ["Stronsianit"]
+    },
+    "Talc": {
+      "name": "Talk",
+      "aliases": ["Steatit"]
+    },
+    "Titanium Oxide": {
+      "name": "Titan oksidi",
+      "aliases": ["Titan dioksidi"]
+    },
+    "Whiting": {
+      "name": "Mel",
+      "aliases": ["Kalsiý karbonaty", "Kalsit"]
+    },
+    "Zinc Oxide": {
+      "name": "Sink oksidi",
+      "aliases": []
     }
   },
   "tr": {
