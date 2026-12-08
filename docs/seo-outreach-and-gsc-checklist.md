@@ -212,7 +212,7 @@ Use this localized template when emailing national ceramics guilds, university c
 | ---------------------- | --------------------- | ------------------------------- | ----------------------- | ------------------------------------------------------------------ |
 | Germany / DACH         | `de`                  | Seger-Porzellanglasur           | `seger-porcelain`       | `https://glazecalcapp.com/de/famous-glazes/seger-porcelain`        |
 | Japan                  | `ja`                  | 志野釉・織部釉                  | `shino`, `oribe`        | `https://glazecalcapp.com/ja/famous-glazes/shino`                  |
-| China / Taiwan         | `zh-Hans` / `zh-Hant` | 龙泉青瓷 / 龍泉青瓷             | `longquan-celadon`      | `https://glazecalcapp.com/zh-Hans/famous-glazes/longquan-celadon`  |
+| China / Taiwan         | `zh-Hans` / `zh-Hant` | 龙泉青瓷釉 / 龍泉青瓷釉         | `longquan-celadon`      | `https://glazecalcapp.com/zh-Hans/famous-glazes/longquan-celadon`  |
 | Korea                  | `ko`                  | 한국어 가이드 & 청자/시노       | `longquan-celadon`      | `https://glazecalcapp.com/ko/guides/teaching-glaze-calculation`    |
 | Latin America / Mexico | `es-419`              | Talavera Poblana                | `talavera-poblana`      | `https://glazecalcapp.com/es-419/famous-glazes/talavera-poblana`   |
 | Spain                  | `es`                  | Talavera Poblana                | `talavera-poblana`      | `https://glazecalcapp.com/es/famous-glazes/talavera-poblana`       |
@@ -326,3 +326,18 @@ During the December 2026 live Search Console audit (`node scripts/gsc-market-aud
 - [ ] `https://glazecalcapp.com/de/famous-glazes/seger-porcelain` (`Seger-Porzellanglasur` — previously `Discovered - currently not indexed`)
 - [ ] `https://glazecalcapp.com/pt-BR/materials/minas-gerais-spodumene-albite-pegmatite` (Brazil local pegmatite flagship)
 - [ ] `https://glazecalcapp.com/ko/guides/teaching-glaze-calculation` (Korea teaching & self-study guide)
+
+---
+
+### 7. Wave 2 GSC Indexing Targets (`es`, `fr`, `it`, `tr`, `zh-Hans`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), these Wave 2 flagship pages were unindexed (`URL is unknown to Google`, `Discovered - currently not indexed`, or last crawled pre-launch under `noindex`). After deploying Wave 2, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/es/famous-glazes/talavera-poblana` (`Talavera poblana` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/es/materials/feldespato-potasico-m-prodesco` (Spain Prodesco feldspar flagship)
+- [ ] `https://glazecalcapp.com/fr/famous-glazes/seger-porcelain` (`Émail de porcelaine de Seger` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fr/materials/feldspath-potassique-fp325-ceradel` (`URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/it/famous-glazes/talavera-poblana` (`Talavera poblana` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/it/materials/feldspato-potassico-sila-argille` (`Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/tr/materials/ulexite-etimine` (last crawled `2026-10-21` pre-launch under `Excluded by 'noindex' tag`; ready for live recrawl)
+- [ ] `https://glazecalcapp.com/zh-Hans/famous-glazes/longquan-celadon` (`龙泉青瓷釉` — `URL is unknown to Google`)

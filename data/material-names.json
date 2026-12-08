@@ -2802,7 +2802,7 @@
     },
     "China Clay": {
       "name": "Caolín",
-      "aliases": ["Arcilla de porcelana", "Caolinita"]
+      "aliases": ["Arcilla de porcelana", "Caolinita", "Caolín lavado", "Caolín China Clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Colemanita (teórica)",
@@ -2886,7 +2886,7 @@
     },
     "Silica": {
       "name": "Sílice",
-      "aliases": ["Cuarzo", "Harina de cuarzo", "Dióxido de silicio"]
+      "aliases": ["Cuarzo", "Harina de cuarzo", "Dióxido de silicio", "Cuarzo molido"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Cal apagada",
@@ -2918,7 +2918,7 @@
     },
     "Whiting": {
       "name": "Carbonato cálcico",
-      "aliases": ["Carbonato de calcio", "Creta", "Blanco de España"]
+      "aliases": ["Carbonato de calcio", "Creta", "Blanco de España", "Carbonato de cal"]
     },
     "Zinc Oxide": {
       "name": "Óxido de zinc",
@@ -4034,7 +4034,7 @@
     },
     "China Clay": {
       "name": "Kaolin",
-      "aliases": ["Terre à porcelaine", "Argile à porcelaine"]
+      "aliases": ["Terre à porcelaine", "Argile à porcelaine", "Kaolin pulvérisé"]
     },
     "Colemanite (theoretical)": {
       "name": "Colémanite (théorique)",
@@ -4118,7 +4118,7 @@
     },
     "Silica": {
       "name": "Silice",
-      "aliases": ["Quartz", "Quartz broyé", "Dioxyde de silicium"]
+      "aliases": ["Quartz", "Quartz broyé", "Dioxyde de silicium", "Silice 400", "Silice broyée"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Chaux éteinte",
@@ -4150,7 +4150,7 @@
     },
     "Whiting": {
       "name": "Carbonate de calcium",
-      "aliases": ["Blanc de Meudon", "Blanc d’Espagne", "Craie"]
+      "aliases": ["Blanc de Meudon", "Blanc d’Espagne", "Craie", "Carbonate de chaux"]
     },
     "Zinc Oxide": {
       "name": "Oxyde de zinc",
@@ -5882,7 +5882,7 @@
     },
     "China Clay": {
       "name": "Caolino",
-      "aliases": ["Terra da porcellana", "Caolinite"]
+      "aliases": ["Terra da porcellana", "Caolinite", "Caolino ventilato", "China Clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Colemanite (teorica)",
@@ -5966,7 +5966,7 @@
     },
     "Silica": {
       "name": "Silice",
-      "aliases": ["Quarzo", "Biossido di silicio", "Diossido di silicio"]
+      "aliases": ["Quarzo", "Biossido di silicio", "Diossido di silicio", "Quarzo ventilato", "Quarzo macinato"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Calce spenta",
@@ -5998,7 +5998,7 @@
     },
     "Whiting": {
       "name": "Carbonato di calcio",
-      "aliases": ["Bianco di Spagna", "Creta"]
+      "aliases": ["Bianco di Spagna", "Creta", "Calcite", "Carbonato di calcio ventilato"]
     },
     "Zinc Oxide": {
       "name": "Ossido di zinco",
@@ -14356,7 +14356,7 @@
     },
     "Colemanite (theoretical)": {
       "name": "Kolemanit",
-      "aliases": ["Teorik kolemanit"]
+      "aliases": ["Teorik kolemanit", "Borokalsit"]
     },
     "Cornwall Stone": {
       "name": "Cornwall taşı",
@@ -14412,7 +14412,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nefelin siyenit",
-      "aliases": ["Tipik nefelin siyenit"]
+      "aliases": ["Tipik nefelin siyenit", "Nefelin"]
     },
     "Niter": {
       "name": "Güherçile",
@@ -14436,7 +14436,7 @@
     },
     "Silica": {
       "name": "Kuvars",
-      "aliases": ["Silis", "Silisyum dioksit", "Kuvars unu", "Silika"]
+      "aliases": ["Silis", "Silisyum dioksit", "Kuvars unu", "Silika", "Öğütülmüş kuvars"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Sönmüş kireç",
@@ -15584,7 +15584,7 @@
     },
     "China Clay": {
       "name": "高岭土",
-      "aliases": ["瓷土", "白泥", "高岭石"]
+      "aliases": ["瓷土", "白泥", "高岭石", "水洗高岭土", "高岭土粉"]
     },
     "Colemanite (theoretical)": {
       "name": "硬硼钙石",
@@ -15600,7 +15600,7 @@
     },
     "Dolomite": {
       "name": "白云石",
-      "aliases": ["碳酸钙镁"]
+      "aliases": ["碳酸钙镁", "白云石粉"]
     },
     "Flint": {
       "name": "燧石",
@@ -15644,7 +15644,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "霞石正长岩",
-      "aliases": ["霞石正长石"]
+      "aliases": ["霞石正长石", "霞石正长岩粉"]
     },
     "Niter": {
       "name": "硝石",
@@ -15700,7 +15700,7 @@
     },
     "Whiting": {
       "name": "白垩",
-      "aliases": ["碳酸钙", "方解石", "石灰石粉", "双飞粉"]
+      "aliases": ["碳酸钙", "方解石", "石灰石粉", "双飞粉", "轻质碳酸钙", "重质碳酸钙", "方解石粉"]
     },
     "Zinc Oxide": {
       "name": "氧化锌",

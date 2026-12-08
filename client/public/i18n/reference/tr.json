@@ -84,7 +84,7 @@
     "bandMidTitle": "Orta ısı (piramit {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Elektrikli fırınlar için stoneware ve porselen. {cone} numaralı piramit için Hesselberth & Roy sınırları: {limits}. <epk>EPK kaoleni</epk> ile <making>sır nasıl hazırlanır</making> rehberini birlikte kullanın.",
     "bandHighTitle": "Yüksek ısı (piramit {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Redüksiyonlu stoneware ve porselen. {cone} numaralı piramit için Hesselberth & Roy sınırları: {limits}. <oribe>Oribe</oribe>, <shino>Shino</shino> ve <silica>silis</silica> sayfalarını inceleyin.",
+    "bandHighSummary": "Redüksiyonlu stoneware ve porselen. {cone} numaralı piramit için Hesselberth & Roy sınırları: {limits}. <oribe>Oribe</oribe>, <shino>Shino</shino> ve <silica>Kuvars</silica> sayfalarını inceleyin.",
     "bandAction": "{cone} numaralı piramit reçetesini aç",
     "bandRecipeTitle": "{cone} numaralı piramit sırrı",
     "exploreMore": "<materials>Tüm standart hammaddeleri</materials>, <famous>ünlü sırları</famous> ve <basics>sırlamanın temel ilkelerini</basics> keşfedin.",

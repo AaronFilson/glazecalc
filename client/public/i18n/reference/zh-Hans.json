@@ -84,7 +84,7 @@
     "bandMidTitle": "中温烧成（测温锥 {cones}，{minC}–{maxC} °C / {minF}–{maxF} °F）",
     "bandMidSummary": "适合电窑烧成的炻器与瓷器。Hesselberth 与 Roy 测温锥 {cone} 号限值：{limits}。将 <epk>EPK 高岭土</epk> 与<making>如何调配釉料</making>结合使用。",
     "bandHighTitle": "高温烧成（测温锥 {cones}，{minC}–{maxC} °C / {minF}–{maxF} °F）",
-    "bandHighSummary": "还原焰炻器与瓷器。Hesselberth 与 Roy 测温锥 {cone} 号限值：{limits}。探索<oribe>织部</oribe>、<shino>志野</shino>和<silica>二氧化硅</silica>。",
+    "bandHighSummary": "还原焰炻器与瓷器。Hesselberth 与 Roy 测温锥 {cone} 号限值：{limits}。探索<oribe>织部釉</oribe>、<shino>志野釉</shino>和<silica>石英</silica>。",
     "bandAction": "打开测温锥 {cone} 号配方",
     "bandRecipeTitle": "测温锥 {cone} 号釉",
     "exploreMore": "探索<materials>全部标准原料</materials>、<famous>名釉</famous>以及<basics>从基本原理学施釉</basics>。",

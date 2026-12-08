@@ -68,7 +68,7 @@ Le feldspath seul fond à SK 8 en un verre visqueux ; le carbonate de calcium
 
 ### Dans Glazecalc
 
-1. Ouvrez chaque matière sur la [page Matières](/material), ou sa page publique, comme [Fukushima Feldspar](/materials/fukushima-feldspar). Notez les oxydes qu’elle apporte.
+1. Ouvrez chaque matière sur la [page Matières](/material), ou sa page publique, comme [feldspath de Fukushima](/materials/fukushima-feldspar). Notez les oxydes qu’elle apporte.
 2. Faites trois recettes : 福島長石 90 avec kaolin 10, carbonate de calcium 90 avec kaolin 10, et silice 90 avec kaolin 10. Sur [Mélanges pour tessons d’essai](/blends), choisissez **Essai triaxial (3 recettes)** et 6 rangées : 21 tessons, comme sur le plan ci-dessous.
 3. Choisissez la préparation de chaque tesson, puis **Imprimer** ce qu’il faut peser. Après la cuisson, enregistrez comme recettes les tessons qui vous plaisent, depuis le dessin des tessons.
 

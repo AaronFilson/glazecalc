@@ -68,7 +68,7 @@ Solo con feldespato, a SK 8 se funde y forma un vidrio viscoso; el carbonato cá
 
 ### En Glazecalc
 
-1. Abra cada material en la [página Materiales](/material), o su página pública, como [Fukushima Feldspar](/materials/fukushima-feldspar). Anote qué óxidos aporta.
+1. Abra cada material en la [página Materiales](/material), o su página pública, como [feldespato de Fukushima](/materials/fukushima-feldspar). Anote qué óxidos aporta.
 2. Haga tres recetas: 福島長石 90 con caolín 10, carbonato cálcico 90 con caolín 10 y sílice 90 con caolín 10. En [Mezclas para probetas](/blends), elija **Triaxial (3 recetas)** y 6 filas: 21 probetas, igual que en el mapa de más abajo.
 3. Elija la tanda para cada probeta e **Imprimir** lo que hay que pesar. Después de la cocción, guarde como recetas las probetas que le gusten desde el dibujo de las probetas.
 
@@ -127,7 +127,7 @@ Un **mol** es una cantidad de unidades, como una docena: el mismo número de mol
 
 ### En Glazecalc
 
-1. Abra [Whiting](/materials/whiting) y [Silica](/materials/silica): cada página da la fórmula y sus pesos.
+1. Abra [Carbonato cálcico](/materials/whiting) y [Sílice](/materials/silica): cada página da la fórmula y sus pesos.
 2. Compruebe a mano una masa molar con la de la página.
 
 ### Hoja de trabajo
