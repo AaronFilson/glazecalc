@@ -8,7 +8,7 @@ test.describe.configure({ mode: 'parallel' });
 
 const FIRING_DESCRIPTION =
   'How to fire an electric kiln: choose, place and read cones, and follow published schedules for bisque and glaze firings, with a cone chart.';
-const SITE_DESCRIPTION = /^Enter a glaze recipe and see its unity formula/;
+const SITE_DESCRIPTION = /^Enter a ceramic glaze recipe to see its UMF \(Seger formula\)/;
 const PUBLIC_PAGES = [
   '/guides',
   '/guides/glazing-basics',

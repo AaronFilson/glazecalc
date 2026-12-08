@@ -55,7 +55,7 @@ export function shortTitleName(name: string, maxChars = 40): string {
  * "Esmalte", "Émail", "ग्लेज़") so `titles.famousGlaze` / `meta.famousGlaze` never stutters "Glaze glaze" or "釉釉".
  */
 const KNOWN_GLAZE_TERMS =
-  /(?:glaze|glasur|glasyr|glazuur|glazur|glazūr|glazură|глазур|полив|szkliw|llustër|lluster|\b(?:émail|émaux|glaçure|esmalte|vidriado|vidrado|vernís|smalto|sır|sırı)\b|זיגוג|طلاء\s+زجاجي|لعاب|گلیز|釉|유약)/iu;
+  /(?:glaze|glasur|glasyr|glazuur|glazur|glazúr|glazūr|glazură|lasite|lasitteen|lasitteet|máz(?:a|at|ak|as)?(?=$|[^\p{L}\p{N}])|глазур|полив|szkliw|llustër|lluster|(?:^|[^\p{L}\p{N}])(?:émail|émaux|glaçure|esmalte|esmaltes|vidriado|vidrado|vernís|smalto|smalti|cristallina|vetrina|sır|sırı|sırrı|sırlar|sırları|glasir|sepuh|gerlis|men|(?:ال)?(?:طلاء(?:\s+(?:ال)?زجاج[يی])?|تزج[يی]ج))(?=$|[^\p{L}\p{N}])|זיגוג|لعاب|گلیز|釉|유약|เคลือบ|ग्लेज़|গ্লেজ)/iu;
 
 function hasGlazeWord(name: string, affix: string): boolean {
   const rawName = name.replace(BIDI_MARKS, '');

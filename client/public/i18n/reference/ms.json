@@ -82,7 +82,7 @@
     "bandLowTitle": "Suhu rendah (kon {cones}, di bawah {belowC} °C / {belowF} °F)",
     "bandLowSummary": "Tembikar tanah, biskut dan sepuh cerah berfluks boron. Semak imbangan boron sebelum membancuh, atau terokai <iznik>Iznik</iznik> bebas plumbum (<ferro3134>Ferro Frit 3134</ferro3134>).",
     "bandMidTitle": "Suhu sederhana (kon {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandMidSummary": "Tembikar batu dan porselin untuk tanur elektrik. Had kon {cone} Hesselberth & Roy: {limits}. Padankan <epk>EPK Kaolin</epk> dengan <making>cara membuat sepuh</making>.",
+    "bandMidSummary": "Tembikar batu dan porselin untuk tanur elektrik. Had kon {cone} Hesselberth & Roy: {limits}. Padankan <epk>Kaolin EPK</epk> dengan <making>cara membuat sepuh</making>.",
     "bandHighTitle": "Suhu tinggi (kon {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandHighSummary": "Tembikar batu dan porselin penurunan. Had kon {cone} Hesselberth & Roy: {limits}. Terokai <oribe>Oribe</oribe>, <shino>Shino</shino> dan <silica>Silika</silica>.",
     "bandAction": "Buka resipi kon {cone}",

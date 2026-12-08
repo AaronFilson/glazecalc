@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Calculadora de vidrados e caderno do atelier",
     "heading": "Química de vidrados gratuita para ceramistas.",
-    "lead": "Compreenda os seus vidrados, em vez de apenas os misturar. Introduza uma receita e veja de imediato a sua fórmula de Seger (UMF), a relação sílica/alumina e o equilíbrio dos fundentes. Guarde as suas receitas, matérias-primas, corantes, notas e registos de cozedura juntos, num só caderno privado.",
+    "lead": "Compreenda e formule os seus vidrados, em vez de apenas os misturar. Introduza uma receita e veja de imediato a sua fórmula de Seger (UMF), a relação sílica/alumina e o equilíbrio dos fundentes, ou calcule uma receita a partir de uma fórmula de Seger alvo. Guarde as suas receitas, matérias-primas, corantes, notas e registos de cozedura juntos, num só caderno de atelier privado.",
     "trialEnded": "O seu período de experiência terminou. Comece um novo ou crie uma conta gratuita para guardar o seu trabalho.",
     "tryIt": "Experimentar agora",
     "createAccount": "Criar uma conta gratuita",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Fórmula de Seger instantânea",
-        "text": "Veja os fundentes, a alumina e a sílica normalizados à unidade, tal como os químicos de vidrados comparam receitas, assim que introduz uma receita."
+        "text": "Veja os fundentes, a alumina e a sílica normalizados à unidade assim que introduz uma receita, ou resolva o cálculo inverso a partir de uma fórmula alvo, tal como os químicos cerâmicos comparam receitas."
       },
       "substitute": {
         "title": "Corrigir e substituir",
-        "text": "Uma matéria-prima foi descontinuada? Compare fórmulas para encontrar um substituto que funda da mesma maneira."
+        "text": "Uma matéria-prima foi descontinuada? Compare a fórmula de Seger e a análise química para encontrar um substituto que funda da mesma maneira."
       },
       "notebook": {
         "title": "O seu caderno do atelier",
@@ -54,7 +54,7 @@
     "title": "Sobre o Glazecalc",
     "lead": "Uma calculadora e um caderno de química de vidrados, gratuitos e de código aberto, para oleiros, ceramistas e estudantes.",
     "whatHeading": "O que faz",
-    "what": "O Glazecalc transforma uma receita de vidrado, ou seja, as matérias-primas e a quantidade que pesa de cada uma, na sua fórmula de Seger (UMF): os óxidos de que o vidrado é feito depois de cozido, numa escala em que os fundentes somam um. Isso torna as receitas comparáveis, ajuda a explicar o comportamento de um vidrado e ajuda quando é preciso substituir uma matéria-prima.",
+    "what": "O Glazecalc transforma uma receita de vidrado, ou seja, as matérias-primas e a quantidade que pesa de cada uma, na sua fórmula de Seger (UMF): os óxidos de que o vidrado é feito depois de cozido, numa escala em que os fundentes somam um, e permite também calcular uma receita a partir de uma fórmula alvo. Isso torna as receitas comparáveis, ajuda a explicar o comportamento de um vidrado e ajuda quando é preciso substituir uma matéria-prima.",
     "alongside": "Além da calculadora, guarda as suas receitas, as suas próprias matérias-primas, corantes e outros aditivos, notas e registos de cozedura, uma página de <advice>conselhos práticos sobre vidrados</advice> e <guides>guias</guides> para quem começa, desde o que é um vidrado até à sua cozedura em segurança.",
     "numbersHeading": "Como os números são calculados",
     "numbers": "Cada matéria-prima é descrita pela sua fórmula química ou por uma análise de óxidos, mais a sua perda ao fogo: a parte que se perde no forno, como o dióxido de carbono do carbonato de cálcio ou a água do caulino. O Glazecalc converte cada quantidade em moles de cada óxido com as massas molares padrão, soma-as em toda a receita e divide pelo total de moles de fundente. Os corantes e outros aditivos aparecem com a receita, mas ficam fora da fórmula de Seger, como é habitual.",

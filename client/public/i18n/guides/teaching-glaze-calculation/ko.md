@@ -68,7 +68,7 @@ Label: 네 가지 원료
 
 ### Glazecalc에서
 
-1. [원료 페이지](/material)에서 각 원료를 열거나, [Fukushima Feldspar](/materials/fukushima-feldspar)처럼 공개 페이지를 여세요. 공급하는 산화물을 적어 두세요.
+1. [원료 페이지](/material)에서 각 원료를 열거나, [후쿠시마 장석](/materials/fukushima-feldspar)처럼 공개 페이지를 여세요. 공급하는 산화물을 적어 두세요.
 2. 레시피 3개를 만드세요. 후쿠시마 장석 90과 고령토 10, 석회석 90과 고령토 10, 실리카 90과 고령토 10입니다. [블렌드](/blends)에서 **삼각(레시피 3개)** 종류와 6줄을 선택하세요. 21장이 되며, 아래 배치도와 같습니다.
 3. 각 시편의 배합량을 정하고 **인쇄**로 달아야 할 양을 인쇄하세요. 소성한 뒤 마음에 드는 시편은 시편 그림에서 레시피로 저장하세요.
 
@@ -127,7 +127,7 @@ Label: 원자량
 
 ### Glazecalc에서
 
-1. [Whiting](/materials/whiting)과 [Silica](/materials/silica)를 여세요. 각 페이지에 화학식과 무게가 나옵니다.
+1. [석회석](/materials/whiting)과 [규석](/materials/silica)을 여세요. 각 페이지에 화학식과 무게가 나옵니다.
 2. 몰 질량 하나를 손으로 계산해 페이지의 값과 비교하세요.
 
 ### 워크시트

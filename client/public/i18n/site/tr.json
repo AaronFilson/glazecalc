@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Sır hesaplayıcısı ve atölye defteri",
     "heading": "Seramikçiler için ücretsiz sır kimyası.",
-    "lead": "Sırlarınızı yalnızca karıştırmayın, anlayın. Bir reçete girin; Seger formülünü (UMF), silis/alümina oranını ve ergiticilerin dengesini hemen görün. Reçetelerinizi, hammaddelerinizi, renklendiricilerinizi, notlarınızı ve pişirim kayıtlarınızı size özel tek bir defterde bir arada tutun.",
+    "lead": "Sırlarınızı yalnızca karıştırmayın, anlayın. Bir sır reçetesi girin; Seger formülünü (UMF), silis/alümina oranını ve ergiticilerin dengesini hemen görün ya da hedef Seger formülünden reçete hesaplayın. Reçetelerinizi, hammaddelerinizi, renklendiricilerinizi, notlarınızı ve pişirim kayıtlarınızı size özel tek bir atölye defterinde bir arada tutun.",
     "trialEnded": "Denemeniz sona erdi. Yeni bir deneme başlatın ya da çalışmalarınızı saklamak için ücretsiz bir hesap oluşturun.",
     "tryIt": "Şimdi deneyin",
     "createAccount": "Ücretsiz hesap oluştur",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Anında Seger formülü",
-        "text": "Bir reçete girer girmez ergiticileri, alüminayı ve silisi Seger formülünde, sır kimyacılarının reçeteleri karşılaştırdığı biçimde görün."
+        "text": "Bir reçete girer girmez ergiticileri, alüminayı ve silisi Seger formülünde görün ya da hedef formülden reçete çözün; sır kimyacıları reçeteleri böyle karşılaştırır."
       },
       "substitute": {
         "title": "Düzeltme ve ikame",
-        "text": "Bir hammaddenin üretimi mi durduruldu? Aynı şekilde eriyen bir yedek bulmak için formülleri karşılaştırın."
+        "text": "Bir hammaddenin üretimi mi durduruldu? Aynı şekilde eriyen bir yedek bulmak için Seger formüllerini ve kimyasal analizleri karşılaştırın."
       },
       "notebook": {
         "title": "Atölye defteriniz",
@@ -54,7 +54,7 @@
     "title": "Glazecalc hakkında",
     "lead": "Seramikçiler, seramik sanatçıları ve öğrenciler için ücretsiz, açık kaynaklı bir sır kimyası hesaplayıcısı ve defteri.",
     "whatHeading": "Ne yapar",
-    "what": "Glazecalc bir sır reçetesini, yani hammaddeleri ve her birinden ne kadar tarttığınızı, Seger formülüne (UMF) çevirir: sırrın pişince oluştuğu oksitler, ergiticilerin toplamı bir olacak biçimde ölçeklenmiş olarak. Bu, reçeteleri karşılaştırılabilir kılar, bir sırrın nasıl davrandığını açıklamaya yardım eder ve bir hammaddenin değiştirilmesi gerektiğinde işe yarar.",
+    "what": "Glazecalc bir sır reçetesini, yani hammaddeleri ve her birinden ne kadar tarttığınızı, Seger formülüne (UMF) çevirir: sırrın pişince oluştuğu oksitler, ergiticilerin toplamı bir olacak biçimde ölçeklenmiş olarak; ayrıca hedef Seger formülünden reçete de çözer. Bu, reçeteleri karşılaştırılabilir kılar, bir sırrın nasıl davrandığını açıklamaya yardım eder ve bir hammaddenin değiştirilmesi gerektiğinde işe yarar.",
     "alongside": "Hesaplayıcının yanı sıra reçetelerinizi, kendi hammaddelerinizi, renklendiricileri ve diğer katkıları, notlarınızı ve pişirim kayıtlarınızı saklar; ayrıca pratik <advice>sır tavsiyeleri</advice> içeren bir sayfa ve sırrın ne olduğundan güvenle pişirilmesine kadar yeni başlayan seramikçiler için <guides>rehberler</guides> sunar.",
     "numbersHeading": "Sayılar nasıl hesaplanır",
     "numbers": "Her hammadde, kimyasal formülüyle ya da oksit analiziyle ve kızdırma kaybıyla tanımlanır: kızdırma kaybı, fırında yanıp giden kısımdır; örneğin kalsitteki karbondioksit ya da kaolendeki su. Glazecalc her miktarı standart molar kütlelerle her oksidin molüne çevirir, reçete boyunca toplar ve ergiticilerin toplam molüne böler. Renklendiriciler ve diğer katkılar reçeteyle birlikte listelenir ama alışıldığı gibi Seger formülüne katılmaz.",

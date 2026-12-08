@@ -68,7 +68,7 @@ Pelkkä maasälpä{{en: feldspar}} sulaa SK 8 -poltossa jäykäksi lasiksi; pelk
 
 ### Glazecalcissa
 
-1. Avaa jokainen raaka-aine [Raaka-aineet-sivulla](/material) tai sen julkisella sivulla, esimerkiksi [Fukushima Feldspar](/materials/fukushima-feldspar). Merkitse muistiin, mitä oksideja se tuo.
+1. Avaa jokainen raaka-aine [Raaka-aineet-sivulla](/material) tai sen julkisella sivulla, esimerkiksi [Fukushiman maasälpä](/materials/fukushima-feldspar). Merkitse muistiin, mitä oksideja se tuo.
 2. Tee kolme reseptiä: 福島長石 90 ja kaoliini 10, liitu 90 ja kaoliini 10 sekä kvartsi 90 ja kaoliini 10. Valitse [Seokset koepaloille](/blends) -sivulla **Kolmiokoe (3 reseptiä)** ja 6 riviä: 21 koepalaa, sama kuin alla olevassa kartassa.
 3. Valitse kunkin koepalan erä ja **Tulosta** punnittavat määrät. Polton jälkeen mieluisat koepalat voi tallentaa resepteiksi koepalojen kuvasta.
 
@@ -127,7 +127,7 @@ Kaava laskee atomit. SiO₂ on yksi pii ja kaksi happea, joten yksi mooli sitä 
 
 ### Glazecalcissa
 
-1. Avaa [Whiting](/materials/whiting) ja [Silica](/materials/silica): kummankin sivulla on kaava ja painot.
+1. Avaa [Liitu](/materials/whiting) ja [Kvartsi](/materials/silica): kummankin sivulla on kaava ja painot.
 2. Tarkista yksi moolimassa käsin sivun arvoa vasten.
 
 ### Tehtävämoniste

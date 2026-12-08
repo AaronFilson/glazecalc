@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Calculator ng glaze at studio notebook",
     "heading": "Libreng kimika ng glaze para sa mga magpapalayok.",
-    "lead": "Unawain ang glaze, hindi lang basta ihalo. Maglagay ng recipe at makita agad ang unity molecular formula (UMF), silica to alumina ratio at balanse ng flux nito. Itago ang mga recipe, material, colorant, tala at firing log sa iisang pribadong notebook.",
+    "lead": "Unawain ang glaze, hindi lang basta ihalo. Maglagay ng recipe para makita agad ang unity molecular formula (UMF, o pormula ng Seger), silica-to-alumina ratio, balanse ng flux at Stull chart, o bumuo ng recipe mula sa target na formula. Itago ang mga recipe, material, colorant, tala at firing log sa iisang pribadong studio notebook.",
     "trialEnded": "Natapos na ang trial. Magsimula ng bago, o gumawa ng libreng account para itago ang gawa.",
     "tryIt": "Subukan ngayon",
     "createAccount": "Gumawa ng libreng account",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Agad na unity formula",
-        "text": "Makita ang flux, alumina at silica sa unity, sa paraang ginagamit ng mga chemist ng glaze sa paghahambing ng mga recipe, pagkapasok pa lang ng recipe."
+        "text": "Makita ang flux, alumina at silica sa unity formula (UMF, pormula ng Seger) at sa Stull chart pagkapasok ng recipe, o hanapin ang recipe mula sa target na UMF."
       },
       "substitute": {
         "title": "Ayusin at palitan",
-        "text": "Itinigil na ang material? Ikumpara ang mga formula para makahanap ng kapalit na natutunaw sa parehong paraan."
+        "text": "Itinigil na ang feldspar, frit o luwad? Magbalanse muli o kalkulahin mula sa mga materyal na hawak para maitugma ang komposisyon ng oxide matapos ipaputok."
       },
       "notebook": {
         "title": "Ang studio notebook",
@@ -54,7 +54,7 @@
     "title": "Tungkol sa Glazecalc",
     "lead": "Isang libre at open-source na calculator ng kimika ng glaze at notebook para sa mga magpapalayok, ceramicist at estudyante.",
     "whatHeading": "Ano ang ginagawa nito",
-    "what": "Ginagawang unity molecular formula ng Glazecalc ang recipe ng glaze, ang mga material at kung gaano karami ang timbangin ng bawat isa: ang mga oxide na bumubuo sa glaze pagkatapos mapaputok, na nakaskala para maging isa ang kabuuan ng mga flux. Dahil dito, maihahambing ang mga recipe, naipapaliwanag kung paano kumikilos ang isang glaze, at nakatutulong kapag kailangang palitan ang isang material.",
+    "what": "Ginagawang unity molecular formula (UMF, o pormula ng Seger) ng Glazecalc ang recipe ng glaze, ang mga material at timbang ng bawat isa: ang mga oxide na bumubuo sa glaze matapos ipaputok, na nakaskala para maging isa ang kabuuan ng mga flux at nakamapa sa Stull chart. Maaari ding magkalkula pabalik mula sa target na formula tungo sa recipe, magkumpara ng mga glaze nang magkatabi, at magtimpla muli kapag kailangang palitan ang isang material.",
     "alongside": "Kasama ng calculator, itinatago nito ang mga recipe, sariling material, colorant at iba pang additive, mga tala at firing log, isang pahina ng praktikal na <advice>payo sa glaze</advice>, at mga <guides>gabay</guides> para sa mga bagong magpapalayok, mula kung ano ang glaze hanggang sa ligtas na pagpapaputok nito.",
     "numbersHeading": "Paano kinukuwenta ang mga numero",
     "numbers": "Inilalarawan ang bawat material sa pamamagitan ng chemical formula nito o oxide analysis, kasama ang loss on ignition nito: ang bahaging nasusunog sa kiln, gaya ng carbon dioxide sa whiting o tubig sa kaolin. Kinokonberte ng Glazecalc ang bawat halaga sa moles ng bawat oxide gamit ang karaniwang molar mass, dinaragdag ang mga ito sa buong recipe, at hinahati sa kabuuang moles ng flux. Nakalista kasama ng recipe ang mga colorant at iba pang additive, pero hindi kasama sa unity formula, gaya ng karaniwan.",

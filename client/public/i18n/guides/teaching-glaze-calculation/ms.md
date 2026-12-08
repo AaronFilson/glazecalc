@@ -24,7 +24,7 @@ Label: Enam sesi
 ### Cara menggunakannya
 
 - Setiap sesi mengambil masa kira-kira 2 jam. Sesi 4 dan 5 memerlukan kalkulator, serta komputer atau telefon dengan Glazecalc bagi setiap pasangan.
-- Contoh terkerja menggunakan bahan yang dijual di Jepun dan angka dalam pustaka standard Glazecalc: 福島長石 (feldspar{{en: feldspar}} Fukushima), kalsium karbonat{{en: whiting}} (石灰石), kaolin{{en: kaolin}} dan silika{{en: silica}} (珪石). Gunakan analisis pembekal anda sendiri jika ada: tambahkannya di [halaman Bahan](/material), dan angkanya akan berubah, tetapi bukan kaedahnya.
+- Contoh terkerja menggunakan bahan yang dijual di Jepun dan angka dalam pustaka standard Glazecalc: 福島長石 (feldspar Fukushima){{en: feldspar}}, kalsium karbonat (石灰石){{en: whiting}}, kaolin{{en: kaolin}} dan silika (珪石){{en: silica}}. Gunakan analisis pembekal anda sendiri jika ada: tambahkannya di [halaman Bahan](/material), dan angkanya akan berubah, tetapi bukan kaedahnya.
 - Pembakarannya ialah kon SK 8, suhu nominal {{2282 °F; 1250 °C}}. Gunakan kon{{en: cone}} yang dibakar oleh kelas anda; [Membakar mengikut kon SK](/guides/firing#sk-cones) menerangkan nombor SK.
 - Untuk mencetak lembaran kerja atau peta jubin, cetak halaman ini melalui pelayar web. Menyimpan resipi, adunan dan nota memerlukan akaun percuma.
 
@@ -55,12 +55,12 @@ Analisis setiap bahan daripada pustaka Glazecalc memberikan oksida yang tinggal 
 Table: Empat bahan dan apa yang dibawanya (peratus mengikut berat, daripada pustaka)
 Label: Empat bahan
 
-| Bahan                               | SiO₂ | Al₂O₃ |   K₂O | Na₂O |   CaO |   LOI | Peranannya                                   |
-| ----------------------------------- | ---: | ----: | ----: | ---: | ----: | ----: | -------------------------------------------- |
-| 福島長石 (feldspar{{en: feldspar}}) | 65.4 | 19.53 | 10.76 | 3.77 |  0.49 |  0.18 | Fluks, bersama alumina dan silikanya sendiri |
-| Kalsium karbonat (石灰石)           |    – |     – |     – |    – | 56.03 | 43.97 | Fluks (kalsium)                              |
-| EPK Kaolin                          | 45.7 |  37.4 |  0.33 | 0.06 |  0.18 |  13.9 | Penstabil: sumber utama alumina              |
-| Silika (珪石)                       |  100 |     – |     – |    – |     – |     – | Pembentuk kaca                               |
+| Bahan                     | SiO₂ | Al₂O₃ |   K₂O | Na₂O |   CaO |   LOI | Peranannya                                   |
+| ------------------------- | ---: | ----: | ----: | ---: | ----: | ----: | -------------------------------------------- |
+| 福島長石 (feldspar)       | 65.4 | 19.53 | 10.76 | 3.77 |  0.49 |  0.18 | Fluks, bersama alumina dan silikanya sendiri |
+| Kalsium karbonat (石灰石) |    – |     – |     – |    – | 56.03 | 43.97 | Fluks (kalsium)                              |
+| EPK Kaolin                | 45.7 |  37.4 |  0.33 | 0.06 |  0.18 |  13.9 | Penstabil: sumber utama alumina              |
+| Silika (珪石)             |  100 |     – |     – |    – |     – |     – | Pembentuk kaca                               |
 
 Feldspar sahaja melebur pada SK 8 menjadi kaca yang pekat; kalsium karbonat sahaja tidak melebur; silika sahaja tidak melebur. Apabila dicampurkan, semuanya melebur jauh lebih baik daripada mana-mana satu bahan secara bersendirian. Adunan triaksial menunjukkan bahagian mana yang melebur: peta jubin di bawah melangkah ketiga-tiga bahan dalam langkah ~20% (18 daripada 90), dengan 10% kaolin dalam setiap jubin.
 
@@ -68,7 +68,7 @@ Feldspar sahaja melebur pada SK 8 menjadi kaca yang pekat; kalsium karbonat saha
 
 ### Dalam Glazecalc
 
-1. Buka setiap bahan di [halaman Bahan](/material), atau halaman awamnya, seperti [Fukushima Feldspar](/materials/fukushima-feldspar). Catat oksida yang dibawanya.
+1. Buka setiap bahan di [halaman Bahan](/material), atau halaman awamnya, seperti [feldspar Fukushima](/materials/fukushima-feldspar). Catat oksida yang dibawanya.
 2. Buat tiga resipi: 福島長石 90 dengan kaolin 10, kalsium karbonat 90 dengan kaolin 10, dan silika 90 dengan kaolin 10. Di [Adunan](/blends), pilih **Triaksial (3 resipi)** dan 6 baris: 21 jubin, sama seperti peta di bawah.
 3. Pilih saiz kelompok bagi setiap jubin dan **Cetak** senarai yang perlu ditimbang. Selepas pembakaran, simpan jubin yang anda sukai sebagai resipi daripada lukisan jubin tersebut.
 
@@ -155,7 +155,7 @@ Label: Lembaran kerja 2
 
 ### Matlamat
 
-- Membaca tiga lajur formula Seger (UMF){{en: unity formula}} (ゼーゲル式): fluks{{en: fluxes}}, penstabil{{en: stabilizer}} dan pembentuk kaca{{en: glass former}}.
+- Membaca tiga lajur formula Seger (UMF, ゼーゲル式){{en: unity formula}}: fluks{{en: fluxes}}, penstabil{{en: stabilizer}} dan pembentuk kaca{{en: glass former}}.
 - Mencari kedudukan sesuatu sepuh pada carta silika{{en: silica}}–alumina, dan mengetahui perkara yang dapat dan tidak dapat ditunjukkan oleh carta itu.
 - Mewarnakan sepuh siap bancuh secara berperingkat, dan merekodkannya.
 
@@ -379,7 +379,7 @@ Label: Lembaran kerja 6
 
 ### Peta triaksial: 42 sepuh
 
-Dua segi tiga yang terdiri daripada 21 jubin, daripada susun atur Adunan dengan 6 baris: jubin 1 di puncak (feldspar{{en: feldspar}}), baris bawah dari kalsium karbonat{{en: whiting}} (kiri) ke silika{{en: silica}} (kanan). Segi tiga II ialah segi tiga I dengan tambahan 1 g oksida besi merah di atas setiap 100 g, yang bertukar ke arah seladon (青磁) dalam penurunan{{en: reduction}}. Apabila dibakar dalam pengoksidaan{{en: oxidation}} dan penurunan, jumlahnya ialah 84 jubin. Semua jumlah ialah gram bagi setiap 100 g.
+Dua segi tiga yang terdiri daripada 21 jubin, daripada susun atur Adunan dengan 6 baris: jubin 1 di puncak (feldspar){{en: feldspar}}, baris bawah dari kalsium karbonat (kiri){{en: whiting}} ke silika (kanan){{en: silica}}. Segi tiga II ialah segi tiga I dengan tambahan 1 g oksida besi merah di atas setiap 100 g, yang bertukar ke arah seladon (青磁) dalam penurunan{{en: reduction}}. Apabila dibakar dalam pengoksidaan{{en: oxidation}} dan penurunan, jumlahnya ialah 84 jubin. Semua jumlah ialah gram bagi setiap 100 g.
 
 Table: Peta triaksial: 福島長石, kalsium karbonat dan silika, dengan 10 kaolin{{en: kaolin}} dalam setiap jubin
 Label: Peta triaksial

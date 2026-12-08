@@ -18,7 +18,7 @@ Label: Ang anim na sesyon
 | 2      | Ang kimika: mga elemento, formula, moles           | Pahina ng isang material            |
 | 3      | Pagbasa ng unity formula, ang silica–alumina chart | Ang recipe page, ang Stull chart    |
 | 4      | Mula recipe tungo sa unity formula                 | Paano kinakalkula ang unity formula |
-| 5      | Mula unity formula tungo sa recipe                 | Solve for a target                  |
+| 5      | Mula unity formula tungo sa recipe                 | Hanapin ang target                  |
 | 6      | Ang clay body at mga glaze defect                  | Limits, Compare                     |
 
 ### Paano ito gamitin
@@ -68,7 +68,7 @@ Ang feldspar lamang ay natutunaw sa SK 8 tungo sa matigas na salamin; ang whitin
 
 ### Sa Glazecalc
 
-1. Buksan ang bawat material sa [Materials page](/material), o sa pampublikong pahina nito, gaya ng [Fukushima Feldspar](/materials/fukushima-feldspar). Tandaan kung aling mga oxide ang dala nito.
+1. Buksan ang bawat material sa [pahina ng Materials](/material), o sa pampublikong pahina nito, gaya ng [Peldspato ng Fukushima](/materials/fukushima-feldspar). Tandaan kung aling mga oxide ang dala nito.
 2. Gumawa ng tatlong recipe: 福島長石 90 na may kaolin 10, whiting 90 na may kaolin 10, at silica 90 na may kaolin 10. Sa [Blends](/blends), piliin ang **Triaxial (3 recipe)** at 6 na hanay: 21 tiles, kapareho ng mapa sa ibaba.
 3. Piliin ang batch para sa bawat tile at i-**Print** kung ano ang ititimbang. Pagkatapos ng pagpapaputok, i-save ang mga tile na nagustuhan bilang mga recipe mula sa guhit ng mga tile.
 
@@ -127,7 +127,7 @@ Ang **mole** ay isang bilang, gaya ng isang dosena: parehong bilang ng mga molek
 
 ### Sa Glazecalc
 
-1. Buksan ang [Whiting](/materials/whiting) at [Silica](/materials/silica): ibinibigay ng bawat pahina ang formula at mga timbang nito.
+1. Buksan ang [Karbonato ng kalsiyo (Whiting)](/materials/whiting) at [Silika (Silica)](/materials/silica): ibinibigay ng bawat pahina ang formula at mga timbang nito.
 2. Suriin nang mano-mano ang isang molar mass laban sa pahina.
 
 ### Worksheet
@@ -155,7 +155,7 @@ Label: Worksheet 2
 
 ### Mga layunin
 
-- Basahin ang tatlong column ng isang unity formula (ゼーゲル式, ang Seger formula): fluxes, stabilizer, glass former.
+- Basahin ang tatlong column ng isang unity formula (ゼーゲル式, ang pormula ng Seger / Seger formula): fluxes, stabilizer, glass former.
 - Hanapin ang isang glaze sa silica–alumina chart, at alamin kung ano ang masasabi at hindi masasabi ng chart.
 - Kulayan ang isang ready-made na glaze nang paunti-unti, at itala ito.
 
@@ -295,7 +295,7 @@ Ang batch ay 378.9 g. Bilang percent: 福島長石 45.2, whiting 18.1, kaolin 5.
 
 ### Sa Glazecalc
 
-1. Buksan ang [Solve for a target](/solve), piliin ang **Isang unity formula**, at i-type ang target.
+1. Buksan ang [Hanapin ang target](/solve), piliin ang **Isang unity formula**, at i-type ang target.
 2. Sa ilalim ng **Ang materials**, ibigay rito ang 福島長石, whiting, EPK kaolin at silica, at piliin ang **Solve**.
 3. Ibinibigay nito ang 福島長石 44.9, whiting 18.2, kaolin 5.6 at silica 31.3, at isang talaan kung gaano kalapit ang bawat oxide. Ikumpara ito sa mano-manong pagkalkula mo: binibilang ng solver ang bawat trace, at hinahanap ang pinakamahusay na pagkakaangkop na pinapayagan ng apat na material.
 4. **Buksan bilang bagong recipe**, at suriin ito sa recipe page.

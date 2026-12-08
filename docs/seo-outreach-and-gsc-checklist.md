@@ -212,7 +212,7 @@ Use this localized template when emailing national ceramics guilds, university c
 | ---------------------- | --------------------- | ------------------------------- | ----------------------- | ------------------------------------------------------------------ |
 | Germany / DACH         | `de`                  | Seger-Porzellanglasur           | `seger-porcelain`       | `https://glazecalcapp.com/de/famous-glazes/seger-porcelain`        |
 | Japan                  | `ja`                  | 志野釉・織部釉                  | `shino`, `oribe`        | `https://glazecalcapp.com/ja/famous-glazes/shino`                  |
-| China / Taiwan         | `zh-Hans` / `zh-Hant` | 龙泉青瓷 / 龍泉青瓷             | `longquan-celadon`      | `https://glazecalcapp.com/zh-Hans/famous-glazes/longquan-celadon`  |
+| China / Taiwan         | `zh-Hans` / `zh-Hant` | 龙泉青瓷釉 / 龍泉青瓷釉         | `longquan-celadon`      | `https://glazecalcapp.com/zh-Hans/famous-glazes/longquan-celadon`  |
 | Korea                  | `ko`                  | 한국어 가이드 & 청자/시노       | `longquan-celadon`      | `https://glazecalcapp.com/ko/guides/teaching-glaze-calculation`    |
 | Latin America / Mexico | `es-419`              | Talavera Poblana                | `talavera-poblana`      | `https://glazecalcapp.com/es-419/famous-glazes/talavera-poblana`   |
 | Spain                  | `es`                  | Talavera Poblana                | `talavera-poblana`      | `https://glazecalcapp.com/es/famous-glazes/talavera-poblana`       |
@@ -233,12 +233,12 @@ Use this localized template when emailing national ceramics guilds, university c
 
 #### 5.0 Immediate GSC "Request Indexing" Targets (from December 2026 GSC Audit)
 
-During the December 2026 live Search Console audit (`sc-domain:glazecalcapp.com`), 9 of 13 inspected `/ja/` pages were `Submitted and indexed`, while 4 high-value Japanese flagship pages were still `Discovered - currently not indexed` in the 21,903-URL pre-Round-19 sitemap crawl queue (~24,466 URLs across 105 languages in Round 19). After deploying, run **URL Inspection → Request Indexing** on:
+During the December 2026 live Search Console audit (`sc-domain:glazecalcapp.com`), 9 of 13 inspected `/ja/` pages were `Submitted and indexed`, while 4 high-value Japanese flagship pages were still `Discovered - currently not indexed` in the 21,903-URL pre-Round-19 sitemap crawl queue (~24,466 URLs across 105 languages in Round 19). After deploying Round 19 + Japan SEO (PR #238) and running **URL Inspection → Request Indexing**, all 4 were verified **`Submitted and indexed`** on `2026-12-08`:
 
-- [ ] `https://glazecalcapp.com/ja/materials/fukushima-feldspar` (`福島長石`)
-- [ ] `https://glazecalcapp.com/ja/materials/amakusa-pottery-stone` (`天草陶石`)
-- [ ] `https://glazecalcapp.com/ja/materials/kamado-feldspar` (`釜戸長石`)
-- [ ] `https://glazecalcapp.com/ja/famous-glazes/oribe` (`織部釉`)
+- [x] `https://glazecalcapp.com/ja/materials/fukushima-feldspar` (`福島長石`)
+- [x] `https://glazecalcapp.com/ja/materials/amakusa-pottery-stone` (`天草陶石`)
+- [x] `https://glazecalcapp.com/ja/materials/kamado-feldspar` (`釜戸長石`)
+- [x] `https://glazecalcapp.com/ja/famous-glazes/oribe` (`織部釉`)
 
 #### 5a. Japanese Ceramic Raw-Material Suppliers & Online Shops (陶芸原料販売店・陶料店向け)
 
@@ -314,3 +314,86 @@ During the December 2026 live Search Console audit (`sc-domain:glazecalcapp.com`
 3. 福島長石・釜戸長石・天草陶石を使った志野釉／織部釉の実例（`https://glazecalcapp.com/ja/famous-glazes/shino`、`https://glazecalcapp.com/ja/famous-glazes/oribe`）
 4. 教室・独学向けの全6回ガイドと印刷ワークシート（`https://glazecalcapp.com/ja/guides/teaching-glaze-calculation`）
 5. （Zenn / Qiita 向け補足）オープンソース（MIT）の構成と、Claude / Gemini 等から釉薬計算を呼び出せる MCP エンドポイント（`https://glazecalcapp.com/ja/assistants`）
+
+---
+
+### 6. Wave 1 GSC Indexing Targets (`pt-BR`, `es-419`, `ko`, `zh-Hant`, `de`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), several high-value Wave 1 flagship pages were still `URL is unknown to Google` or `Discovered - currently not indexed`. After deploying Wave 1, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/zh-Hant/famous-glazes/longquan-celadon` (`龍泉青瓷釉` — previously `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/es-419/famous-glazes/talavera-poblana` (`Talavera poblana` — previously `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/de/famous-glazes/seger-porcelain` (`Seger-Porzellanglasur` — previously `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/pt-BR/materials/minas-gerais-spodumene-albite-pegmatite` (Brazil local pegmatite flagship)
+- [ ] `https://glazecalcapp.com/ko/guides/teaching-glaze-calculation` (Korea teaching & self-study guide)
+
+---
+
+### 7. Wave 2 GSC Indexing Targets (`es`, `fr`, `it`, `tr`, `zh-Hans`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), these Wave 2 flagship pages were unindexed (`URL is unknown to Google`, `Discovered - currently not indexed`, or last crawled pre-launch under `noindex`). After deploying Wave 2, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/es/famous-glazes/talavera-poblana` (`Talavera poblana` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/es/materials/feldespato-potasico-m-prodesco` (Spain Prodesco feldspar flagship)
+- [ ] `https://glazecalcapp.com/fr/famous-glazes/seger-porcelain` (`Émail de porcelaine de Seger` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fr/materials/feldspath-potassique-fp325-ceradel` (`URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/it/famous-glazes/talavera-poblana` (`Talavera poblana` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/it/materials/feldspato-potassico-sila-argille` (`Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/tr/materials/ulexite-etimine` (last crawled `2026-10-21` pre-launch under `Excluded by 'noindex' tag`; ready for live recrawl)
+- [ ] `https://glazecalcapp.com/zh-Hans/famous-glazes/longquan-celadon` (`龙泉青瓷釉` — `URL is unknown to Google`)
+
+---
+
+### 8. Wave 2b GSC Indexing Targets (`sv`, `da`, `fi`, `nb`, `nl`, `pt-PT`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), all 6 inspected Wave 2b flagship pages were `Discovered - currently not indexed` (including `/nb/` with `0` impressions since Round 19 launch). After deploying Wave 2b, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/sv/famous-glazes/seger-porcelain` (`Segers porslinsglasyr` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/sv/materials/forshammar-feldspar-sibelco-sweden` (Swedish Forshammar feldspar flagship)
+- [ ] `https://glazecalcapp.com/da/famous-glazes/seger-porcelain` (`Segers porcelænsglasur` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fi/famous-glazes/seger-porcelain` (`Segerin posliinilasite` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fi/materials/fff-feldspar-sibelco-fff-k7-60` (Finnish FFF feldspar flagship)
+- [ ] `https://glazecalcapp.com/nb/` (Norwegian Bokmål landing page — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/nl/famous-glazes/seger-porcelain` (`Seger-porseleinglazuur` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/pt-PT/famous-glazes/porcelanato-matte` (`Vidrado acetinado-mate brasileiro para grés porcelânico` — `Discovered - currently not indexed`)
+
+---
+
+### 9. Wave 3 GSC Indexing Targets (`en`, `hi`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), these flagship English and Hindi pages were still `URL is unknown to Google` or `Discovered - currently not indexed`. After deploying Wave 3, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/famous-glazes/albany-slip` (`Albany Slip` — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/famous-glazes/seger-porcelain` (`Seger Porcelain Glaze` — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/famous-glazes/jaipur-blue-pottery` (`Jaipur Blue Pottery` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/materials/new-zealand-halloysite` (NZ Halloysite flagship — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/hi/famous-glazes/jaipur-blue-pottery` (`जयपुर ब्लू पॉटरी` — `Discovered - currently not indexed`)
+
+---
+
+### 10. Wave 4a GSC Indexing Targets (`cs`, `sk`, `pl`, `hu`, `ru`, `uk`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), these Central & Eastern European flagship pages were `URL is unknown to Google` or `Discovered - currently not indexed` (including both `/ru/` and `/uk/` landing pages). After deploying Wave 4a, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/cs/famous-glazes/seger-porcelain` (`Segerova porcelánová glazura` — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/cs/materials/zettlitz-kaolin` (Zettlitz / Sedlec kaolin flagship — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/pl/famous-glazes/seger-porcelain` (`Szkliwo porcelanowe Segera` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/ru/` (Russian landing page — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/ru/famous-glazes/gzhel-porcelain` (`Гжельская фарфоровая глазурь` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/uk/` (Ukrainian landing page — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/uk/famous-glazes/gzhel-porcelain` (`Гжельська порцелянова глазур` — `Discovered - currently not indexed`)
+
+---
+
+### 11. Wave 4b GSC Indexing Targets (`ms`, `id`, `vi`, `th`, `fil`, `ar`, `fa`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), these Southeast Asian and MENA flagship pages were `URL is unknown to Google` or `Discovered - currently not indexed` (including both `/ms/` and `/fa/` landing pages). After deploying Wave 4b, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/ms/` (Malay landing page — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/id/famous-glazes/ababi-basalt-glaze` (`Glasir Basalt Ababi` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/vi/famous-glazes/bat-trang-men-ran` (`Men rạn Bát Tràng` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/th/famous-glazes/sawankhalok-celadon` (`เคลือบสังคโลก` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fil/famous-glazes/pinatubo-volcanic-ash` (`Glaze mula sa Abong Bulkan ng Bundok Pinatubo` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/ar/famous-glazes/egyptian-faience` (`طلاء الفاينس المصري الفيروزي الزجاجي` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fa/` (Persian landing page — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/fa/famous-glazes/kashan-turquoise` (`لعاب فیروزه‌ای سنگ‌خمیر ایرانی` — `URL is unknown to Google`)

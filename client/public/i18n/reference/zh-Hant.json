@@ -84,7 +84,7 @@
     "bandMidTitle": "中溫燒成（測溫錐 {cones}，{minC}–{maxC} °C / {minF}–{maxF} °F）",
     "bandMidSummary": "電窯燒成的炻器與瓷器。Hesselberth 與 Roy 測溫錐 {cone} 號限值：{limits}。將 <epk>EPK 高嶺土</epk> 與<making>如何調配釉藥</making>搭配使用。",
     "bandHighTitle": "高溫燒成（測溫錐 {cones}，{minC}–{maxC} °C / {minF}–{maxF} °F）",
-    "bandHighSummary": "還原燒成的炻器與瓷器。Hesselberth 與 Roy 測溫錐 {cone} 號限值：{limits}。探索<oribe>織部</oribe>、<shino>志野</shino>與<silica>二氧化矽</silica>。",
+    "bandHighSummary": "還原燒成的炻器與瓷器。Hesselberth 與 Roy 測溫錐 {cone} 號限值：{limits}。探索<oribe>織部釉</oribe>、<shino>志野釉</shino>與<silica>石英</silica>。",
     "bandAction": "開啟測溫錐 {cone} 號釉方",
     "bandRecipeTitle": "測溫錐 {cone} 號釉藥",
     "exploreMore": "探索<materials>全部標準原料</materials>、<famous>名釉</famous>與<basics>從基本原理認識釉藥</basics>。",

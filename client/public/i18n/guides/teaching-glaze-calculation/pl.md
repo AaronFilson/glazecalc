@@ -68,7 +68,7 @@ Sam skaleń topi się w SK 8 w lepkie szkło; sama kreda się nie topi; sama krz
 
 ### W aplikacji Glazecalc
 
-1. Otworzyć każdy surowiec na [stronie Surowce](/material) lub jego stronę publiczną, na przykład [Fukushima Feldspar](/materials/fukushima-feldspar). Zapisać, jakie tlenki wnosi.
+1. Otworzyć każdy surowiec na [stronie Surowce](/material) lub jego stronę publiczną, na przykład [skaleń z Fukushimy](/materials/fukushima-feldspar). Zapisać, jakie tlenki wnosi.
 2. Utworzyć trzy receptury: 福島長石 90 z kaolinem 10, kreda 90 z kaolinem 10 oraz krzemionka 90 z kaolinem 10. Na stronie [Mieszanki do płytek testowych](/blends) wybrać **Trójskładnikowa (3 receptury)** i 6 rzędów: wyjdzie 21 płytek, tak jak na mapie poniżej.
 3. Wybrać porcję dla każdej płytki i przyciskiem **Drukuj** wydrukować, co trzeba odważyć. Po wypale zapisać wybrane płytki jako receptury z rysunku płytek.
 
@@ -127,7 +127,7 @@ Wzór zlicza atomy. SiO₂ to jeden atom krzemu i dwa atomy tlenu, więc jeden m
 
 ### W aplikacji Glazecalc
 
-1. Otworzyć [Whiting](/materials/whiting) i [Silica](/materials/silica): każda strona podaje wzór i jego masy.
+1. Otworzyć [kredę](/materials/whiting) i [krzemionkę](/materials/silica): każda strona podaje wzór i jego masy.
 2. Sprawdzić ręcznie jedną masę molową i porównać ją z wartością na stronie.
 
 ### Arkusz

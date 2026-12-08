@@ -127,7 +127,7 @@ Een **mol** is een aantal, zoals een dozijn: evenveel moleculen, welke het ook z
 
 ### In Glazecalc
 
-1. Open [Whiting](/materials/whiting) en [Silica](/materials/silica): elke pagina geeft de formule en de gewichten.
+1. Open [Krijt](/materials/whiting) en [Kwarts](/materials/silica): elke pagina geeft de formule en de gewichten.
 2. Reken één molmassa met de hand na en vergelijk die met de pagina.
 
 ### Werkblad

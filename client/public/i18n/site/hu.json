@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Mázkalkulátor és műhelyfüzet",
     "heading": "Ingyenes mázkémia fazekasoknak.",
-    "lead": "Értse meg a mázait, ne csak keverje őket. Írjon be egy receptet, és azonnal látja a Seger-képletét (UMF), a szilícium-dioxid és a timföld arányát, valamint az olvasztóanyagok arányát. Receptjeit, nyersanyagait, színezőanyagait, jegyzeteit és égetési naplóit együtt tarthatja, egyetlen privát műhelyfüzetben.",
+    "lead": "Értse meg a kerámia mázait, ne csak keverje őket. Írjon be egy mázreceptet, és azonnal látja a Seger-képletét (UMF), a szilícium-dioxid és a timföld arányát, az olvasztóanyagok arányát és a Stull-diagramot – vagy számítson receptet egy célképletből. Receptjeit, nyersanyagait, színezőanyagait, jegyzeteit és égetési naplóit együtt tarthatja egyetlen privát műhelyfüzetben.",
     "trialEnded": "A próbahasználata véget ért. Kezdjen újat, vagy hozzon létre ingyenes fiókot, hogy megőrizze a munkáját.",
     "tryIt": "Kipróbálás most",
     "createAccount": "Ingyenes fiók létrehozása",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Azonnali Seger-képlet",
-        "text": "Amint beír egy receptet, látja az olvasztóanyagokat, a timföldet és a szilícium-dioxidot a Seger-képletben, úgy, ahogyan a mázkémikusok a recepteket összehasonlítják."
+        "text": "Amint beír egy receptet, látja az olvasztóanyagokat, a timföldet és a szilícium-dioxidot a Seger-képletben (UMF) és a Stull-diagramon, vagy receptet számíthat célképletből."
       },
       "substitute": {
         "title": "Javítás és helyettesítés",
-        "text": "Megszűnt egy nyersanyag? Hasonlítsa össze a képleteket, és keressen helyette olyat, amely ugyanúgy olvad."
+        "text": "Megszűnt egy földpát, fritt vagy agyag? Hasonlítsa össze a képleteket, vagy számítsa újra a receptet a készleten lévő nyersanyagokból."
       },
       "notebook": {
         "title": "Az Ön műhelyfüzete",
@@ -54,7 +54,7 @@
     "title": "A Glazecalc alkalmazásról",
     "lead": "Ingyenes, nyílt forráskódú mázkémiai kalkulátor és műhelyfüzet fazekasoknak, keramikusoknak és diákoknak.",
     "whatHeading": "Mire való",
-    "what": "A Glazecalc a mázreceptből – a nyersanyagokból és abból, hogy mennyit mér le mindegyikből – kiszámítja a Seger-képletet (UMF): azokat az oxidokat, amelyekből a máz égetés után áll, úgy átszámítva, hogy az olvasztóanyagok összege egy legyen. Ez összehasonlíthatóvá teszi a recepteket, segít megérteni, hogyan viselkedik egy máz, és segít akkor is, ha egy nyersanyagot pótolni kell.",
+    "what": "A Glazecalc a kerámia mázreceptből – a nyersanyagokból és abból, hogy mennyit mér le mindegyikből – kiszámítja a Seger-képletet (UMF): azokat az oxidokat, amelyekből a máz égetés után áll, úgy átszámítva, hogy az olvasztóanyagok összege egy legyen, és ábrázolja a Stull-diagramon. Visszafelé is számíthat receptet célképletből, összehasonlíthatja a mázakat, és pótolhatja a megszűnt nyersanyagokat.",
     "alongside": "A kalkulátor mellett tárolja a receptjeit, saját nyersanyagait, színezőanyagait és más adalékait, jegyzeteit és égetési naplóit; van benne egy oldalnyi gyakorlati <advice>tanács mázakhoz</advice>, valamint <guides>útmutatók</guides> kezdő fazekasoknak, attól kezdve, mi a máz, egészen a biztonságos égetéséig.",
     "numbersHeading": "Hogyan számol a Glazecalc",
     "numbers": "Minden nyersanyagot a kémiai képlete vagy az oxidos összetétele ír le, valamint az izzítási vesztesége (LOI): az a rész, amely a kemencében eltávozik, például a szén-dioxid a mészkőlisztből vagy a víz a kaolinból. A Glazecalc minden mennyiséget az egyes oxidok móljaira számít át szabványos moláris tömegekkel, ezeket összeadja a teljes receptre, majd elosztja az olvasztóanyagok összes móljával. A színezőanyagok és más adalékok a recepttel együtt szerepelnek, de – ahogy szokás – kimaradnak a Seger-képletből.",

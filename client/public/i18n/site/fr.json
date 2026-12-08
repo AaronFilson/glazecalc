@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Calculateur d’émaux et carnet d’atelier",
     "heading": "La chimie des émaux, gratuite, pour les céramistes.",
-    "lead": "Comprenez vos émaux au lieu de seulement les préparer. Saisissez une recette et voyez aussitôt sa formule de Seger (UMF), son rapport silice/alumine et l’équilibre de ses fondants. Gardez vos recettes, matières, colorants, notes et relevés de cuisson ensemble, dans un carnet privé.",
+    "lead": "Comprenez vos émaux (glaçures) au lieu de seulement les préparer. Saisissez une recette et voyez aussitôt sa formule de Seger (formule molaire, UMF), son rapport silice/alumine et l’équilibre de ses fondants, ou calculez une recette à partir d’une formule cible. Gardez vos recettes, matières premières, colorants, notes et relevés de cuisson ensemble, dans un carnet d’atelier privé.",
     "trialEnded": "Votre période d’essai est terminée. Commencez-en une nouvelle, ou créez un compte gratuit pour conserver votre travail.",
     "tryIt": "Essayer maintenant",
     "createAccount": "Créer un compte gratuit",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "La formule de Seger, instantanément",
-        "text": "Voyez les fondants, l’alumine et la silice en formule de Seger, comme les chimistes des émaux comparent les recettes, dès que vous saisissez une recette."
+        "text": "Voyez les fondants, l’alumine et la silice en formule de Seger dès que vous saisissez une recette, ou résolvez une recette depuis une formule cible, comme en chimie des émaux."
       },
       "substitute": {
         "title": "Corriger et remplacer",
-        "text": "Une matière n’est plus fabriquée ? Comparez les formules pour trouver un substitut qui fond de la même façon."
+        "text": "Une matière première n’est plus fabriquée ? Comparez les formules de Seger et l’analyse en oxydes pour trouver un substitut qui fond de la même façon."
       },
       "notebook": {
         "title": "Votre carnet d’atelier",
@@ -54,7 +54,7 @@
     "title": "À propos de Glazecalc",
     "lead": "Un calculateur de chimie des émaux et un carnet, gratuits et open source, pour les potiers, les céramistes et les étudiants.",
     "whatHeading": "Ce qu’il fait",
-    "what": "Glazecalc transforme une recette d’émail, c’est-à-dire les matières et la quantité de chacune que vous pesez, en sa formule de Seger (UMF) : les oxydes qui composent l’émail une fois cuit, ramenés à une échelle où la somme des fondants vaut un. Les recettes deviennent ainsi comparables ; cela aide à comprendre le comportement d’un émail, et à remplacer une matière quand il le faut.",
+    "what": "Glazecalc transforme une recette d’émail, c’est-à-dire les matières premières et la quantité de chacune que vous pesez, en sa formule de Seger (formule molaire, UMF) : les oxydes qui composent l’émail une fois cuit, ramenés à une échelle où la somme des fondants vaut un, et permet aussi de calculer une recette à partir d’une formule cible. Les recettes deviennent ainsi comparables ; cela aide à comprendre le comportement d’un émail et à remplacer une matière quand il le faut.",
     "alongside": "À côté du calculateur, il conserve vos recettes, vos propres matières, vos colorants et autres additifs, vos notes et vos relevés de cuisson, une page de <advice>conseils pratiques sur les émaux</advice> et des <guides>guides</guides> pour les céramistes débutants, de ce qu’est un émail jusqu’à sa cuisson en toute sécurité.",
     "numbersHeading": "Comment les chiffres sont calculés",
     "numbers": "Chaque matière est décrite par sa formule chimique ou par une analyse en oxydes, plus sa perte au feu (PAF) : la part qui disparaît dans le four, comme le dioxyde de carbone du carbonate de calcium ou l’eau du kaolin. Glazecalc convertit chaque quantité en moles de chaque oxyde à l’aide des masses molaires standard, les additionne sur toute la recette, puis divise par le nombre total de moles de fondants. Les colorants et autres additifs figurent dans la recette mais sont exclus de la formule de Seger, comme c’est l’usage.",

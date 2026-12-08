@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Calculadora de esmaltes y cuaderno de taller",
     "heading": "Química de esmaltes gratuita para ceramistas.",
-    "lead": "Entiende tus esmaltes, no solo los mezcles. Escribe una receta y mira a la vez su fórmula unitaria (fórmula Seger, UMF), su relación sílice a alúmina y su balance de fundentes. Guarda tus recetas, materiales, colorantes, notas y registros de cocción juntos en un cuaderno privado.",
+    "lead": "Entiende tus esmaltes, no solo los mezcles. Escribe una receta y mira al instante su fórmula unitaria (fórmula Seger, UMF), su relación sílice a alúmina y su balance de fundentes, o haz el cálculo inverso desde una fórmula objetivo. Guarda tus recetas, análisis de materiales, colorantes, notas y registros de cocción juntos en un cuaderno privado.",
     "trialEnded": "Tu prueba terminó. Empieza una nueva, o crea una cuenta gratuita para conservar tu trabajo.",
     "tryIt": "Pruébalo ahora",
     "createAccount": "Crear una cuenta gratuita",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Fórmula unitaria al instante",
-        "text": "Mira los fundentes, la alúmina y la sílice en unidad, como comparan las recetas los químicos de esmaltes, en cuanto escribes una receta."
+        "text": "Mira los fundentes, la alúmina y la sílice en la fórmula Seger (UMF) en cuanto escribes una receta, o resuelve una receta desde una fórmula objetivo."
       },
       "substitute": {
         "title": "Corrige y sustituye",
-        "text": "¿Se descontinuó un material? Compara fórmulas para encontrar un reemplazo que se funda igual."
+        "text": "¿Se descontinuó un material? Compara análisis de óxidos y fórmulas Seger para sustituirlo con los materiales de tu taller."
       },
       "notebook": {
         "title": "Tu cuaderno de taller",
@@ -54,7 +54,7 @@
     "title": "Acerca de Glazecalc",
     "lead": "Una calculadora y cuaderno de química de esmaltes, gratuito y de código abierto, para ceramistas, alfareros y estudiantes.",
     "whatHeading": "Qué hace",
-    "what": "Glazecalc convierte una receta de esmalte, los materiales y cuánto pesas de cada uno, en su fórmula unitaria: los óxidos de los que está hecho el esmalte una vez cocido, escalados para que los fundentes sumen uno. Eso hace comparables las recetas, ayuda a explicar cómo se comporta un esmalte y ayuda cuando hay que reemplazar un material.",
+    "what": "Glazecalc convierte una receta de esmalte, los materiales y cuánto pesas de cada uno, en su fórmula unitaria (fórmula Seger, UMF), y también realiza el cálculo inverso desde una fórmula objetivo hacia una receta. La fórmula Seger expresa los óxidos del esmalte cocido escalados para que los fundentes sumen uno: así puedes comparar recetas, explicar cómo se comporta un esmalte y reemplazar materiales.",
     "alongside": "Además de la calculadora, guarda tus recetas, tus propios materiales, colorantes y otros aditivos, notas y registros de cocción, una página de <advice>consejos prácticos sobre esmaltes</advice> y <guides>guías</guides> para ceramistas principiantes, desde qué es un esmalte hasta cómo cocerlo con seguridad.",
     "numbersHeading": "Cómo se calculan los números",
     "numbers": "Cada material se describe con su fórmula química o con un análisis de óxidos, más su pérdida al fuego: la parte que se quema en el horno, como el dióxido de carbono del carbonato de calcio o el agua del caolín. Glazecalc convierte cada cantidad en moles de cada óxido con masas molares estándar, los suma en toda la receta y divide entre el total de moles de fundente. Los colorantes y otros aditivos se listan con la receta, pero quedan fuera de la fórmula unitaria, como es habitual.",

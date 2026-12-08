@@ -68,7 +68,7 @@ Tek başına feldspat SK 8’de erir ve viskoz bir cam olur; kalsit tek başına
 
 ### Glazecalc’te
 
-1. Her hammaddeyi [Hammaddeler](/material) sayfasında ya da [Fukushima Feldspar](/materials/fukushima-feldspar) gibi herkese açık sayfasında açın. Hangi oksitleri getirdiğini not edin.
+1. Her hammaddeyi [Hammaddeler](/material) sayfasında ya da [Fukushima feldspatı](/materials/fukushima-feldspar) gibi herkese açık sayfasında açın. Hangi oksitleri getirdiğini not edin.
 2. Üç reçete hazırlayın: 福島長石 90 ile kaolen 10, kalsit 90 ile kaolen 10 ve silis 90 ile kaolen 10. [Test karoları için karışımlar](/blends) sayfasında **Üçgen (3 reçete)** ve 6 sıra seçin: 21 karo, aşağıdaki haritayla aynı.
 3. Her karo için tartım miktarını seçin ve tartılacakları **Yazdır** ile yazdırın. Pişirimden sonra beğendiğiniz karoları karoların çiziminden reçete olarak kaydedin.
 
@@ -127,7 +127,7 @@ Bir formül atomları sayar. SiO₂ bir silisyum ve iki oksijendir, bu yüzden b
 
 ### Glazecalc’te
 
-1. [Whiting](/materials/whiting) ve [Silica](/materials/silica) sayfalarını açın: her sayfa formülü ve ağırlıklarını verir.
+1. [Kalsit](/materials/whiting) ve [Kuvars](/materials/silica) sayfalarını açın: her sayfa formülü ve ağırlıklarını verir.
 2. Bir mol kütlesini elle hesaplayıp sayfadakiyle karşılaştırın.
 
 ### Çalışma kâğıdı

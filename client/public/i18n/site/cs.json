@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Kalkulačka glazur a dílenský zápisník",
     "heading": "Chemie glazur pro keramiky, zdarma.",
-    "lead": "Glazurám rozumějte, nejen je míchejte. Zadejte recept a hned uvidíte jeho Segerův vzorec (UMF), poměr oxidu křemičitého k oxidu hlinitému a poměr taviv. Mějte recepty, suroviny, barviva, poznámky a záznamy výpalů pohromadě v jednom soukromém zápisníku.",
+    "lead": "Glazurám rozumějte, nejen je míchejte. Zadejte recept a hned uvidíte jeho Segerův vzorec (UMF), poměr oxidu křemičitého k oxidu hlinitému, poměr taviv i Stullův diagram – nebo vypočítejte recept podle cílového vzorce. Mějte recepty, suroviny, barviva, poznámky a záznamy výpalů pohromadě v jednom soukromém zápisníku.",
     "trialEnded": "Váš zkušební přístup skončil. Začněte nový, nebo si vytvořte účet zdarma a uchovejte si svou práci.",
     "tryIt": "Vyzkoušet hned",
     "createAccount": "Vytvořit účet zdarma",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Segerův vzorec okamžitě",
-        "text": "Hned po zadání receptu uvidíte taviva, oxid hlinitý a oxid křemičitý v Segerově vzorci, tedy tak, jak recepty porovnávají odborníci na chemii glazur."
+        "text": "Hned po zadání receptu uvidíte taviva, oxid hlinitý a oxid křemičitý v Segerově vzorci (UMF) i na Stullově diagramu, nebo vypočítáte recept podle cílového vzorce."
       },
       "substitute": {
         "title": "Opravy a náhrady",
-        "text": "Surovina se přestala vyrábět? Porovnejte vzorce a najděte náhradu, která se taví stejně."
+        "text": "Přestal se vyrábět živec, frita nebo jíl? Porovnejte vzorce nebo přepočítejte recept ze surovin ve své zásobě tak, aby se glazura tavila stejně."
       },
       "notebook": {
         "title": "Váš dílenský zápisník",
@@ -54,7 +54,7 @@
     "title": "O aplikaci Glazecalc",
     "lead": "Bezplatná open source kalkulačka chemie glazur a zápisník pro keramiky, keramické výtvarníky a studenty.",
     "whatHeading": "Co aplikace dělá",
-    "what": "Glazecalc převádí recept na glazuru, tedy suroviny a kolik které navážíte, na její Segerův vzorec (UMF): oxidy, z nichž se glazura po výpalu skládá, přepočtené tak, aby taviva dávala dohromady jedna. Díky tomu lze recepty porovnávat, lépe se vysvětlí, jak se glazura chová, a snáz se najde náhrada, když je třeba některou surovinu nahradit.",
+    "what": "Glazecalc převádí recept na keramickou glazuru, tedy suroviny a kolik které navážíte, na její Segerův vzorec (UMF): oxidy, z nichž se glazura po výpalu skládá, přepočtené tak, aby taviva dávala dohromady jedna, a zobrazené na Stullově diagramu. Umožňuje také zpětný výpočet receptu podle cílového vzorce, porovnání glazur a náhradu nedostupných surovin.",
     "alongside": "Vedle kalkulačky uchovává vaše recepty, vlastní suroviny, barviva a další přísady, poznámky a záznamy výpalů a nabízí stránku praktických <advice>rad ke glazurám</advice> a <guides>návody</guides> pro začínající keramiky: od toho, co je glazura, až po její bezpečný výpal.",
     "numbersHeading": "Jak se čísla počítají",
     "numbers": "Každá surovina je popsaná chemickým vzorcem nebo oxidovým rozborem a k tomu ztrátou žíháním: částí, která v peci odejde, například oxidem uhličitým v křídě nebo vodou v kaolinu. Glazecalc převede každé množství na moly jednotlivých oxidů podle standardních molárních hmotností, sečte je za celý recept a vydělí celkovým počtem molů taviv. Barviva a další přísady se u receptu uvádějí, ale do Segerova vzorce se, jak je obvyklé, nezapočítávají.",

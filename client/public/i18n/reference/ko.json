@@ -84,7 +84,7 @@
     "bandMidTitle": "중화도(콘 {cones}, {minC}~{maxC} °C / {minF}~{maxF} °F)",
     "bandMidSummary": "전기가마용 석기와 자기입니다. Hesselberth & Roy 콘 {cone} 한계 범위: {limits}. <epk>EPK 카오린</epk>과 <making>유약 만드는 법</making>을 함께 살펴보세요.",
     "bandHighTitle": "고화도(콘 {cones}, {minC}~{maxC} °C / {minF}~{maxF} °F)",
-    "bandHighSummary": "환원 소성 석기와 자기입니다. Hesselberth & Roy 콘 {cone} 한계 범위: {limits}. <oribe>오리베</oribe>, <shino>시노</shino>, <silica>실리카</silica>를 살펴보세요.",
+    "bandHighSummary": "환원 소성 석기와 자기입니다. Hesselberth & Roy 콘 {cone} 한계 범위: {limits}. <oribe>오리베유</oribe>, <shino>시노유</shino>, <silica>규석</silica>을 살펴보세요.",
     "bandAction": "콘 {cone} 레시피 열기",
     "bandRecipeTitle": "콘 {cone} 유약",
     "exploreMore": "<materials>표준 원료 전체</materials>, <famous>유명한 유약</famous>, <basics>기초부터 배우는 유약</basics>을 살펴보세요.",

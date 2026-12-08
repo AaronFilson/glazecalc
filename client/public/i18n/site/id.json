@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Kalkulator glasir dan buku catatan studio",
     "heading": "Kimia glasir gratis untuk pembuat keramik.",
-    "lead": "Pahami glasir Anda, bukan sekadar mencampurnya. Masukkan resep dan lihat formula Seger (UMF), rasio silika terhadap alumina, dan keseimbangan pelebur sekaligus. Simpan resep, bahan, pewarna, catatan, dan catatan pembakaran Anda bersama di satu buku catatan pribadi.",
+    "lead": "Pahami glasir Anda, bukan sekadar mencampurnya. Masukkan resep untuk melihat formula Seger (UMF), rasio silika terhadap alumina, keseimbangan pelebur dan bagan Stull sekaligus, atau cari resep dari formula target. Simpan resep, bahan, pewarna, catatan dan catatan pembakaran Anda bersama di satu buku catatan studio pribadi.",
     "trialEnded": "Percobaan Anda telah berakhir. Mulai yang baru, atau buat akun gratis untuk menyimpan pekerjaan Anda.",
     "tryIt": "Coba sekarang",
     "createAccount": "Buat akun gratis",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Formula Seger instan",
-        "text": "Lihat pelebur, alumina, dan silika dalam kesatuan, cara ahli kimia glasir membandingkan resep, begitu Anda memasukkan resep."
+        "text": "Lihat pelebur, alumina dan silika dalam formula Seger (UMF) serta pada bagan Stull begitu Anda memasukkan resep, atau cari resep dari UMF target."
       },
       "substitute": {
         "title": "Perbaiki dan ganti",
-        "text": "Bahan dihentikan produksinya? Bandingkan rumus untuk menemukan pengganti yang meleleh dengan cara yang sama."
+        "text": "Feldspar, frit atau tanah liat dihentikan produksinya? Seimbangkan ulang atau hitung dari bahan yang Anda miliki agar cocok dengan kimia oksida bakar."
       },
       "notebook": {
         "title": "Buku catatan studio Anda",
@@ -54,7 +54,7 @@
     "title": "Tentang Glazecalc",
     "lead": "Kalkulator dan buku catatan kimia glasir yang gratis dan bersumber terbuka untuk pembuat keramik, keramikus, dan pelajar.",
     "whatHeading": "Apa yang dilakukannya",
-    "what": "Glazecalc mengubah resep glasir, yaitu bahan dan berapa banyak masing-masing yang Anda timbang, menjadi formula Seger: oksida penyusun glasir setelah dibakar, diskalakan agar pelebur berjumlah satu. Itu membuat resep dapat dibandingkan, membantu menjelaskan perilaku glasir, dan membantu saat bahan harus diganti.",
+    "what": "Glazecalc mengubah resep glasir, yaitu bahan dan berapa banyak masing-masing yang Anda timbang, menjadi formula Seger (UMF): oksida penyusun glasir setelah dibakar, diskalakan agar pelebur berjumlah satu, lalu digambarkan pada bagan Stull. Anda juga dapat mencari resep dari formula target, membandingkan glasir berdampingan dan merumuskan ulang saat bahan harus diganti.",
     "alongside": "Di samping kalkulator, aplikasi ini menyimpan resep, bahan Anda sendiri, pewarna dan aditif lain, catatan, dan catatan pembakaran Anda, halaman <advice>saran glasir</advice> praktis, dan <guides>panduan</guides> untuk pembuat keramik pemula, dari apa itu glasir sampai membakarnya dengan aman.",
     "numbersHeading": "Cara angka dihitung",
     "numbers": "Setiap bahan dijelaskan dengan rumus kimia atau analisis oksidanya, ditambah susut pijar (LOI)-nya: bagian yang terbakar habis di tungku, seperti karbon dioksida pada whiting atau air pada kaolin. Glazecalc mengubah setiap jumlah menjadi mol setiap oksida memakai massa molar standar, menjumlahkannya di seluruh resep, dan membaginya dengan total mol pelebur. Pewarna dan aditif lain dicantumkan bersama resep tetapi tidak dimasukkan ke formula Seger, seperti lazimnya.",

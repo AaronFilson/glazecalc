@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Glasyrkalkylator och anteckningsbok för verkstaden",
     "heading": "Gratis glasyrkemi för keramiker.",
-    "lead": "Förstå glasyrerna, inte bara blanda dem. Skriv in ett recept och se direkt dess Segerformel (UMF), förhållandet kiseldioxid–aluminiumoxid och balansen mellan flussmedlen. Samla recept, råvaror, färgmedel, anteckningar och brännloggar i en enda privat anteckningsbok.",
+    "lead": "Förstå glasyrerna, inte bara blanda dem. Skriv in ett glasyrrecept och se direkt dess Segerformel (UMF), förhållandet kiseldioxid–aluminiumoxid och balansen mellan flussmedlen, eller räkna fram ett recept från en målformel. Samla recept, råvaror, färgmedel, anteckningar och brännloggar i en enda privat anteckningsbok.",
     "trialEnded": "Provperioden är slut. Starta en ny eller skapa ett gratis konto för att behålla arbetet.",
     "tryIt": "Prova nu",
     "createAccount": "Skapa ett gratis konto",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Segerformeln direkt",
-        "text": "Se flussmedel, aluminiumoxid och kiseldioxid i Segerformeln, på samma sätt som glasyrkemister jämför recept, direkt när ett recept skrivs in."
+        "text": "Se flussmedel, aluminiumoxid och kiseldioxid i Segerformeln direkt när ett recept skrivs in, eller lös ett recept baklänges från en målformel, så som glasyrkemister jämför glasyrer."
       },
       "substitute": {
         "title": "Rätta till och byt ut",
-        "text": "Har en råvara slutat tillverkas? Jämför formler för att hitta en ersättare som smälter på samma sätt."
+        "text": "Har en råvara slutat tillverkas? Jämför Segerformler och kemiska analyser för att hitta en ersättare som smälter på samma sätt."
       },
       "notebook": {
         "title": "Verkstadens anteckningsbok",
@@ -54,7 +54,7 @@
     "title": "Om Glazecalc",
     "lead": "En kalkylator för glasyrkemi och en anteckningsbok, gratis och med öppen källkod, för krukmakare, keramiker och studenter.",
     "whatHeading": "Vad Glazecalc gör",
-    "what": "Glazecalc räknar om ett glasyrrecept, alltså råvarorna och hur mycket av varje som vägs upp, till dess Segerformel (UMF): de oxider som glasyren består av efter bränning, omräknade så att flussmedlen summeras till ett. Det gör recept jämförbara, hjälper till att förklara hur en glasyr beter sig och underlättar när en råvara måste ersättas.",
+    "what": "Glazecalc räknar om ett glasyrrecept, alltså råvarorna och hur mycket av varje som vägs upp, till dess Segerformel (UMF): de oxider som glasyren består av efter bränning, omräknade så att flussmedlen summeras till ett, och kan även lösa ett recept från en målformel. Det gör recept jämförbara, hjälper till att förklara hur en glasyr beter sig och underlättar när en råvara måste ersättas.",
     "alongside": "Utöver kalkylatorn sparar Glazecalc recept, egna råvaror, färgmedel och andra tillsatser, anteckningar och brännloggar. Där finns också en sida med praktiska <advice>glasyrråd</advice> och <guides>guider</guides> för nya keramiker, från vad en glasyr är till hur den bränns säkert.",
     "numbersHeading": "Så räknas siffrorna ut",
     "numbers": "Varje råvara beskrivs med sin kemiska formel eller med en oxidanalys, plus sin glödförlust (LOI): den del som brinner bort i ugnen, till exempel koldioxiden i krita eller vattnet i kaolin. Glazecalc räknar om varje mängd till mol av varje oxid med vedertagna molmassor, summerar dem för hela receptet och delar med det totala antalet mol flussmedel. Färgmedel och andra tillsatser visas med receptet men räknas inte med i Segerformeln, som brukligt är.",

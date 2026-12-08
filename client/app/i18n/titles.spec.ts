@@ -184,6 +184,34 @@ describe('TranslatedTitles', () => {
     );
     expect(cleanFamousTitle('\uE000 ग्लेज़ विधि - Glazecalc', 'अबाबी ग्लेज़')).toBe('अबाबी ग्लेज़ - Glazecalc');
     expect(cleanFamousTitle('\uE000 ग्लेज़ - Glazecalc', 'शिनो')).toBe('शिनो ग्लेज़ - Glazecalc');
+    expect(cleanFamousTitle('เคลือบ\uE000 - Glazecalc', 'เคลือบสังคโลก')).toBe('เคลือบสังคโลก - Glazecalc');
+    expect(cleanFamousTitle('Men \uE000 - Glazecalc', 'Men rạn Bát Tràng')).toBe('Men rạn Bát Tràng - Glazecalc');
+    expect(cleanFamousTitle('Glasir \uE000 - Glazecalc', 'Glasir Basalt Ababi')).toBe(
+      'Glasir Basalt Ababi - Glazecalc'
+    );
+    expect(cleanFamousTitle('\uE000 গ্লেজ - Glazecalc', 'পোরসেলিন গ্লেজ')).toBe('পোরসেলিন গ্লেজ - Glazecalc');
+    expect(cleanFamousTitle('\uE000釉 - Glazecalc', '龍泉青瓷釉')).toBe('龍泉青瓷釉 - Glazecalc');
+    expect(cleanFamousTitle('Émail \uE000 - Glazecalc', 'Émaux céladons de Longquan')).toBe(
+      'Émaux céladons de Longquan - Glazecalc'
+    );
+    expect(cleanFamousTitle('\uE000 sırrı - Glazecalc', 'Ababi Bazalt Sırrı')).toBe('Ababi Bazalt Sırrı - Glazecalc');
+    expect(cleanFamousTitle('\uE000 sırrı - Glazecalc', 'İznik çini sırrı')).toBe('İznik çini sırrı - Glazecalc');
+    expect(cleanFamousTitle('Lasite \uE000 – Glazecalc', 'Segerin posliinilasite')).toBe(
+      'Segerin posliinilasite – Glazecalc'
+    );
+    expect(cleanFamousTitle('Glazúra \uE000 - Glazecalc', 'Segerova porcelánová glazúra')).toBe(
+      'Segerova porcelánová glazúra - Glazecalc'
+    );
+    expect(cleanFamousTitle('\uE000 máz - Glazecalc', 'Seger-porcelánmáz')).toBe('Seger-porcelánmáz - Glazecalc');
+    expect(cleanFamousTitle('Sepuh \uE000 - Glazecalc', 'Sepuh Porselin Seger')).toBe(
+      'Sepuh Porselin Seger - Glazecalc'
+    );
+    expect(cleanFamousTitle('الطلاء الزجاجي «\uE000» - Glazecalc', 'طلاء الفاينس المصري الفيروزي الزجاجي')).toBe(
+      'طلاء الفاينس المصري الفيروزي الزجاجي - Glazecalc'
+    );
+    expect(cleanFamousTitle('الطلاء الزجاجي «\uE000» - Glazecalc', 'طلاء زجاجي شفاف لأواني البورسلين')).toBe(
+      'طلاء زجاجي شفاف لأواني البورسلين - Glazecalc'
+    );
     expect(cleanFamousTitle('\uE000 - Glazecalc', 'Shino')).toBe('Shino - Glazecalc');
 
     const desc = cleanFamousDescription(

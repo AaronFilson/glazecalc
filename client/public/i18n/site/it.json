@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Calcolatore di smalti e quaderno di laboratorio",
     "heading": "La chimica degli smalti, gratuita, per chi fa ceramica.",
-    "lead": "Capire i propri smalti, non solo prepararli. Si inserisce una ricetta e si vedono subito la formula di Seger (UMF), il rapporto silice/allumina e l’equilibrio dei fondenti. Ricette, materiali, coloranti, note e registri di cottura stanno insieme in un unico quaderno privato.",
+    "lead": "Capire gli smalti ceramici e le cristalline, non solo prepararli. Si inserisce una ricetta e si vedono subito la formula di Seger (UMF), il rapporto silice/allumina e l’equilibrio dei fondenti, oppure si calcola una ricetta a partire da una formula obiettivo. Ricette, materie prime, coloranti, note e registri di cottura restano insieme in un unico quaderno di laboratorio privato.",
     "trialEnded": "La Sua prova è terminata. Ne inizi una nuova o crei un account gratuito per conservare il Suo lavoro.",
     "tryIt": "Prova ora",
     "createAccount": "Crea un account gratuito",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Formula di Seger immediata",
-        "text": "Appena si inserisce una ricetta, si vedono fondenti, allumina e silice nella formula di Seger: è così che i chimici degli smalti confrontano le ricette."
+        "text": "Appena si inserisce una ricetta, si vedono fondenti, allumina e silice nella formula di Seger, oppure si risolve il calcolo inverso da una formula obiettivo: è così che si confrontano e formulano gli smalti."
       },
       "substitute": {
         "title": "Correggere e sostituire",
-        "text": "Un materiale fuori produzione? Confrontare le formule per trovare un sostituto che fonda allo stesso modo."
+        "text": "Una materia prima fuori produzione? Confrontare la formula di Seger e l’analisi chimica per trovare un sostituto che fonda allo stesso modo."
       },
       "notebook": {
         "title": "Il quaderno di laboratorio",
@@ -54,7 +54,7 @@
     "title": "Informazioni su Glazecalc",
     "lead": "Un calcolatore di chimica degli smalti e un quaderno, gratuiti e open source, per ceramisti, artisti della ceramica e studenti.",
     "whatHeading": "Cosa fa",
-    "what": "Glazecalc trasforma la ricetta di uno smalto, cioè i materiali e quanto se ne pesa di ognuno, nella sua formula di Seger (UMF): gli ossidi di cui è fatto lo smalto dopo cottura, riportati all’unità in modo che la somma dei fondenti sia uno. Così le ricette diventano confrontabili, si capisce meglio come si comporta uno smalto ed è più facile sostituire un materiale quando serve.",
+    "what": "Glazecalc trasforma la ricetta di uno smalto, cioè le materie prime e quanto se ne pesa di ognuna, nella sua formula di Seger (UMF): gli ossidi di cui è fatto lo smalto dopo cottura, riportati all’unità in modo che la somma dei fondenti sia uno, e permette anche il calcolo inverso da una formula obiettivo alla ricetta. Così le ricette diventano confrontabili, si capisce meglio come si comporta uno smalto ed è più facile sostituire un materiale quando serve.",
     "alongside": "Accanto al calcolatore conserva le ricette, i materiali propri, i coloranti e gli altri additivi, le note e i registri di cottura, una pagina pratica di <advice>consigli sugli smalti</advice> e <guides>guide</guides> per chi inizia, da cos’è uno smalto a come cuocerlo in sicurezza.",
     "numbersHeading": "Come si calcolano i numeri",
     "numbers": "Ogni materiale è descritto dalla sua formula chimica o da un’analisi degli ossidi, più la perdita al fuoco: la parte che si perde nel forno, come l’anidride carbonica del carbonato di calcio o l’acqua del caolino. Glazecalc converte ogni quantità in moli di ciascun ossido con le masse molari standard, le somma su tutta la ricetta e divide per le moli totali di fondente. Coloranti e altri additivi compaiono con la ricetta ma, come d’uso, restano fuori dalla formula di Seger.",

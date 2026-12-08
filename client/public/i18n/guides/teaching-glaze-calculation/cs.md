@@ -24,7 +24,7 @@ Label: 6 lekcí
 ### Jak sadu používat
 
 - Každá lekce trvá asi 2 hodiny. Lekce 4 a 5 vyžadují kalkulačky a pro každou dvojici počítač nebo telefon s aplikací Glazecalc.
-- Vyřešené příklady používají suroviny prodávané v Japonsku a čísla ze standardní knihovny aplikace Glazecalc: 福島長石 (živec Fukushima), křídu{{en: whiting}} (石灰石, uhličitan vápenatý), kaolin a křemen (珪石). Máte-li rozbor od svého dodavatele, použijte ho: přidejte ho na stránce [Suroviny](/material) a čísla se změní, metoda ale ne.
+- Vyřešené příklady používají suroviny prodávané v Japonsku a čísla ze standardní knihovny aplikace Glazecalc: 福島長石 (živec Fukushima), křídu (石灰石, uhličitan vápenatý){{en: whiting}}, kaolin a křemen (珪石). Máte-li rozbor od svého dodavatele, použijte ho: přidejte ho na stránce [Suroviny](/material) a čísla se změní, metoda ale ne.
 - Výpal je na žároměrku SK 8, nominálně {{2282 °F; 1250 °C}}. Použijte žároměrku, na kterou vaše třída vypaluje; čísla SK vysvětluje návod [Výpal na žároměrky SK](/guides/firing#sk-cones).
 - Pracovní list nebo mapu střípků vytisknete tak, že tuto stránku vytisknete z prohlížeče. Uložení receptů, směsí a poznámek vyžaduje bezplatný účet.
 
@@ -68,7 +68,7 @@ Samotný živec se při žároměrce SK 8 roztaví na viskózní sklo; samotná 
 
 ### V aplikaci Glazecalc
 
-1. Otevřete každou surovinu na stránce [Suroviny](/material) nebo její veřejnou stránku, například [Fukushima Feldspar](/materials/fukushima-feldspar). Poznamenejte si, které oxidy přináší.
+1. Otevřete každou surovinu na stránce [Suroviny](/material) nebo její veřejnou stránku, například [živec Fukushima](/materials/fukushima-feldspar). Poznamenejte si, které oxidy přináší.
 2. Vytvořte tři recepty: 福島長石 90 s kaolinem 10, křída 90 s kaolinem 10 a křemen 90 s kaolinem 10. Na stránce [Směsi pro zkušební střípky](/blends) zvolte **Trojúhelník (3 recepty)** a 6 řad: vyjde 21 střípků, stejně jako na mapě níže.
 3. Zvolte dávku pro každý střípek a tlačítkem **Tisk** vytiskněte, co navážit. Po výpalu uložte střípky, které se vám líbí, jako recepty z obrázku střípků.
 
@@ -127,7 +127,7 @@ Vzorec počítá atomy. SiO₂ je jeden atom křemíku a dva atomy kyslíku, tak
 
 ### V aplikaci Glazecalc
 
-1. Otevřete [Whiting](/materials/whiting) a [Silica](/materials/silica): každá stránka uvádí vzorec a jeho hmotnosti.
+1. Otevřete [křídu](/materials/whiting) a [křemen](/materials/silica): každá stránka uvádí vzorec a jeho hmotnosti.
 2. Jednu molární hmotnost vypočítejte ručně a porovnejte ji se stránkou.
 
 ### Pracovní list
@@ -155,14 +155,14 @@ Label: Pracovní list 2
 
 ### Cíle
 
-- Přečtěte tři sloupce Segerova vzorce{{en: unity formula}} (japonsky ゼーゲル式): taviva, stabilizátor, sklotvorný oxid.
+- Přečtěte tři sloupce Segerova vzorce (japonsky ゼーゲル式){{en: unity formula}}: taviva, stabilizátor, sklotvorný oxid.
 - Najděte glazuru v diagramu oxidu křemičitého a hlinitého a vězte, co diagram říct může a co ne.
 - Obarvěte hotovou glazuru po krocích a zapište výsledek.
 
 ### Příprava
 
 - Segerův vzorec uvedený níže, napsaný velkými písmeny na tabuli.
-- Hotová transparentní glazura a barvivo, například červený oxid železitý{{en: red iron oxide}} (弁柄).
+- Hotová transparentní glazura a barvivo, například červený oxid železitý (弁柄){{en: red iron oxide}}.
 
 ### Vyřešený příklad
 

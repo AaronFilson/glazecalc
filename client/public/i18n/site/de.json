@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Glasurrechner und Werkstatt-Notizbuch",
     "heading": "Kostenlose Glasurchemie für alle, die töpfern.",
-    "lead": "Verstehen Sie Ihre Glasuren, statt sie nur anzurühren. Geben Sie ein Rezept ein und sehen Sie sofort seine Segerformel (UMF), sein Kieselsäure-Tonerde-Verhältnis und das Verhältnis seiner Flussmittel. Bewahren Sie Ihre Rezepte, Rohstoffe, Färbemittel, Notizen und Brennprotokolle zusammen in einem privaten Notizbuch auf.",
+    "lead": "Verstehen Sie Ihre Glasuren, statt sie nur anzurühren. Geben Sie ein Rezept ein und sehen Sie sofort seine Segerformel (UMF), das Kieselsäure-Tonerde-Verhältnis und das Flussmittelverhältnis – oder berechnen Sie aus einer Ziel-Segerformel das passende Rezept. Bewahren Sie Rezepte, Rohstoffanalysen, Färbemittel, Notizen und Brennprotokolle zusammen in einem privaten Notizbuch auf.",
     "trialEnded": "Ihr Testzugang ist abgelaufen. Starten Sie einen neuen oder erstellen Sie ein kostenloses Konto, um Ihre Arbeit zu behalten.",
     "tryIt": "Jetzt ausprobieren",
     "createAccount": "Kostenloses Konto erstellen",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Sofort die Segerformel",
-        "text": "Sobald Sie ein Rezept eingeben, sehen Sie Flussmittel, Tonerde und Kieselsäure in der Segerformel, so wie in der Glasurchemie Rezepte verglichen werden."
+        "text": "Sobald Sie ein Rezept eingeben, sehen Sie Flussmittel, Tonerde und Kieselsäure in der Segerformel – oder rechnen umgekehrt eine Zielformel in ein Rezept um."
       },
       "substitute": {
         "title": "Korrigieren und ersetzen",
-        "text": "Ein Rohstoff wird nicht mehr hergestellt? Vergleichen Sie Formeln, um einen Ersatz zu finden, der genauso schmilzt."
+        "text": "Ein Rohstoff wird nicht mehr hergestellt? Vergleichen Sie chemische Analysen und Segerformeln, um aus Ihrem Vorrat einen gleich schmelzenden Ersatz zu finden."
       },
       "notebook": {
         "title": "Ihr Werkstatt-Notizbuch",
@@ -54,7 +54,7 @@
     "title": "Über Glazecalc",
     "lead": "Ein kostenloser Open-Source-Rechner für Glasurchemie mit Notizbuch, für alle, die töpfern, keramisch arbeiten oder Keramik studieren.",
     "whatHeading": "Was Glazecalc kann",
-    "what": "Glazecalc wandelt ein Glasurrezept, also die Rohstoffe und wie viel Sie von jedem abwiegen, in seine Segerformel (UMF) um: die Oxide, aus denen die Glasur nach dem Brand besteht, so umgerechnet, dass die Flussmittel zusammen eins ergeben. Das macht Rezepte vergleichbar, hilft zu erklären, wie sich eine Glasur verhält, und hilft, wenn ein Rohstoff ersetzt werden muss.",
+    "what": "Glazecalc wandelt ein Glasurrezept – die Rohstoffe und ihre Einwaagen – in seine Segerformel (UMF) um und löst umgekehrt auch eine Ziel-Segerformel in ein Rezept auf. Die Segerformel normiert die Oxide der gebrannten Glasur so, dass die Flussmittel zusammen eins ergeben: Das macht Rezepte vergleichbar, erklärt das Verhalten der Glasur und hilft beim Ersetzen von Rohstoffen.",
     "alongside": "Neben dem Rechner bewahrt Glazecalc Ihre Rezepte, Ihre eigenen Rohstoffe, Färbemittel und andere Zusätze, Notizen und Brennprotokolle auf und bietet eine Seite mit praktischen <advice>Glasurtipps</advice> sowie <guides>Anleitungen</guides> für den Einstieg in die Töpferei, von der Frage, was eine Glasur ist, bis zum sicheren Brennen.",
     "numbersHeading": "Wie die Zahlen berechnet werden",
     "numbers": "Jeder Rohstoff wird durch seine chemische Formel oder eine Oxidanalyse beschrieben, dazu sein Glühverlust: der Anteil, der im Ofen ausbrennt, etwa das Kohlendioxid in der Kreide oder das Wasser im Kaolin. Glazecalc rechnet jede Menge mit den üblichen Molmassen in Mol der einzelnen Oxide um, addiert sie über das ganze Rezept und teilt durch die gesamte Molzahl der Flussmittel. Färbemittel und andere Zusätze werden beim Rezept aufgeführt, aber wie üblich nicht in die Segerformel eingerechnet.",

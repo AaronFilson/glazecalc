@@ -68,7 +68,7 @@ Il feldspato da solo fonde a SK 8 in un vetro viscoso; il carbonato di calcio da
 
 ### In Glazecalc
 
-1. Aprire ogni materiale nella [pagina Materiali](/material), oppure la sua pagina pubblica, come [Fukushima Feldspar](/materials/fukushima-feldspar). Annotare quali ossidi apporta.
+1. Aprire ogni materiale nella [pagina Materiali](/material), oppure la sua pagina pubblica, come [feldspato di Fukushima](/materials/fukushima-feldspar). Annotare quali ossidi apporta.
 2. Fare tre ricette: 福島長石 90 con caolino 10, carbonato di calcio 90 con caolino 10 e silice 90 con caolino 10. In [Miscele per provini](/blends) scegliere **Prova triassiale (3 ricette)** e 6 file: 21 provini, come nella mappa qui sotto.
 3. Scegliere la pesata per ogni provino e **Stampa** cosa pesare. Dopo la cottura, salvare come ricette i provini che piacciono, dal disegno dei provini.
 
@@ -127,7 +127,7 @@ Una **mole** è un conteggio, come una dozzina: lo stesso numero di molecole, qu
 
 ### In Glazecalc
 
-1. Aprire [Whiting](/materials/whiting) e [Silica](/materials/silica): ogni pagina dà la formula e i suoi pesi.
+1. Aprire [Carbonato di calcio](/materials/whiting) e [Silice](/materials/silica): ogni pagina dà la formula e i suoi pesi.
 2. Verificare a mano una massa molare confrontandola con la pagina.
 
 ### Scheda di lavoro

@@ -84,7 +84,7 @@
     "bandMidTitle": "Mittelbrand (Kegel {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Steinzeug und Porzellan für Elektroöfen. Grenzwerte nach Hesselberth & Roy für Kegel {cone}: {limits}. Kombinieren Sie <epk>EPK Kaolin</epk> mit <making>eine Glasur ansetzen</making>.",
     "bandHighTitle": "Hochbrand (Kegel {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Reduktions-Steinzeug und Porzellan. Grenzwerte nach Hesselberth & Roy für Kegel {cone}: {limits}. Entdecken Sie <oribe>Oribe</oribe>, <shino>Shino</shino> und <silica>Silica</silica>.",
+    "bandHighSummary": "Reduktions-Steinzeug und Porzellan. Grenzwerte nach Hesselberth & Roy für Kegel {cone}: {limits}. Entdecken Sie <oribe>Oribe</oribe>, <shino>Shino</shino> und <silica>Quarzmehl</silica>.",
     "bandAction": "Rezept für Kegel {cone} öffnen",
     "bandRecipeTitle": "Kegel-{cone}-Glasur",
     "exploreMore": "Entdecken Sie <materials>alle Standardrohstoffe</materials>, <famous>berühmte Glasuren</famous> und <basics>Glasieren von Grund auf</basics>.",

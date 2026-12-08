@@ -68,7 +68,7 @@ Feltspat alene smelter ved SK 8 til et tregtflytende glass; kritt alene smelter 
 
 ### I Glazecalc
 
-1. Åpne hver råvare på [siden Råvarer](/material), eller den offentlige siden, for eksempel [Fukushima Feldspar](/materials/fukushima-feldspar). Noter hvilke oksider den tilfører.
+1. Åpne hver råvare på [siden Råvarer](/material), eller den offentlige siden, for eksempel [Fukushima-feltspat](/materials/fukushima-feldspar). Noter hvilke oksider den tilfører.
 2. Lag tre oppskrifter: 福島長石 90 med kaolin 10, kritt 90 med kaolin 10, og kvarts 90 med kaolin 10. Under [Blandinger](/blends), velg **Trekomponent (3 oppskrifter)** og 6 rader: 21 fliser, det samme som kartet nedenfor.
 3. Velg satsen for hver flis, og **Skriv ut** det som skal veies. Etter brenningen lagrer du flisene du liker, som oppskrifter fra tegningen av flisene.
 
@@ -127,7 +127,7 @@ Et **mol** er et antall, som et dusin: like mange molekyler uansett hva de er. M
 
 ### I Glazecalc
 
-1. Åpne [Whiting](/materials/whiting) og [Silica](/materials/silica): hver side gir formelen og vektene.
+1. Åpne [Kritt](/materials/whiting) og [Kvarts](/materials/silica): hver side gir formelen og vektene.
 2. Kontroller én molar masse for hånd mot siden.
 
 ### Arbeidsark

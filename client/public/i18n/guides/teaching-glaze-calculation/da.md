@@ -68,7 +68,7 @@ Feldspat alene smelter ved SK 8 til et sejt glas; kridt alene smelter ikke; kvar
 
 ### I Glazecalc
 
-1. Åbn hver råvare på [siden Råvarer](/material) eller dens offentlige side, for eksempel [Fukushima Feldspar](/materials/fukushima-feldspar). Notér, hvilke oxider den leverer.
+1. Åbn hver råvare på [siden Råvarer](/material) eller dens offentlige side, for eksempel [Fukushima-feldspat](/materials/fukushima-feldspar). Notér, hvilke oxider den leverer.
 2. Lav tre opskrifter: 福島長石 90 med kaolin 10, kridt 90 med kaolin 10 og kvarts 90 med kaolin 10. Vælg **Triaksial (3 opskrifter)** og 6 rækker på [Blandinger til prøvebrikker](/blends): 21 brikker, det samme som kortet nedenfor.
 3. Vælg portionen til hver brik, og **Udskriv** det, der skal afvejes. Efter brændingen gemmes de brikker, der blev gode, som opskrifter ud fra tegningen af brikkerne.
 
