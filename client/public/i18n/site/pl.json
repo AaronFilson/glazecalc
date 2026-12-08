@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Kalkulator szkliw i notatnik pracowni",
     "heading": "Bezpłatna chemia szkliw dla ceramików.",
-    "lead": "Rozumieć szkliwa, a nie tylko je mieszać. Po wpisaniu receptury od razu widać jej wzór Segera (UMF), stosunek krzemionki do tlenku glinu i proporcję topników. Receptury, surowce, barwniki, notatki i dzienniki wypałów można trzymać razem, w jednym prywatnym notatniku.",
+    "lead": "Rozumieć szkliwa ceramiczne, a nie tylko je mieszać. Po wpisaniu receptury od razu widać jej wzór Segera (UMF), stosunek krzemionki do tlenku glinu, proporcję topników i wykres Stulla – można też dobrać recepturę do wzoru docelowego. Receptury, surowce, barwniki, notatki i dzienniki wypałów można trzymać razem w jednym prywatnym notatniku.",
     "trialEnded": "Okres próbny dobiegł końca. Można rozpocząć nowy albo założyć bezpłatne konto, aby zachować pracę.",
     "tryIt": "Wypróbuj teraz",
     "createAccount": "Załóż bezpłatne konto",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Wzór Segera od razu",
-        "text": "Po wpisaniu receptury od razu widać topniki, tlenek glinu i krzemionkę we wzorze Segera, czyli tak, jak porównują receptury chemicy zajmujący się szkliwami."
+        "text": "Po wpisaniu receptury od razu widać topniki, tlenek glinu i krzemionkę we wzorze Segera (UMF) oraz na wykresie Stulla; można też wyliczyć recepturę ze wzoru docelowego."
       },
       "substitute": {
         "title": "Poprawki i zamienniki",
-        "text": "Surowiec wycofany z produkcji? Porównanie wzorów pomaga znaleźć zamiennik, który topi się tak samo."
+        "text": "Skaleń, fryta lub glina wycofane z produkcji? Porównanie wzorów i przeliczenie z posiadanych surowców pomaga dobrać zamiennik o takim samym topieniu."
       },
       "notebook": {
         "title": "Notatnik pracowni",
@@ -54,7 +54,7 @@
     "title": "O aplikacji Glazecalc",
     "lead": "Bezpłatny kalkulator chemii szkliw i notatnik o otwartym kodzie źródłowym dla garncarzy, ceramików i studentów.",
     "whatHeading": "Do czego służy",
-    "what": "Glazecalc zamienia recepturę szkliwa, czyli surowce i odważane ilości każdego z nich, na jej wzór Segera (UMF): tlenki, z których składa się szkliwo po wypale, przeliczone tak, by topniki sumowały się do jedności. Dzięki temu receptury można porównywać, łatwiej zrozumieć zachowanie szkliwa i łatwiej zastąpić surowiec, gdy trzeba.",
+    "what": "Glazecalc zamienia recepturę szkliwa ceramicznego, czyli surowce i odważane ilości każdego z nich, na jej wzór Segera (UMF): tlenki, z których składa się szkliwo po wypale, przeliczone tak, by topniki sumowały się do jedności, i pokazane na wykresie Stulla. Pozwala też wyliczyć recepturę ze wzoru docelowego, porównywać szkliwa i zastępować niedostępne surowce.",
     "alongside": "Oprócz kalkulatora aplikacja przechowuje receptury, własne surowce, barwniki i inne dodatki, notatki i dzienniki wypałów, a także stronę praktycznych <advice>porad o szkliwach</advice> oraz <guides>poradniki</guides> dla początkujących ceramików, od tego, czym jest szkliwo, po jego bezpieczny wypał.",
     "numbersHeading": "Jak są obliczane wyniki",
     "numbers": "Każdy surowiec jest opisany wzorem chemicznym lub składem tlenkowym oraz stratą prażenia: częścią, która ulatnia się w piecu, jak dwutlenek węgla z kredy lub woda z kaolinu. Glazecalc przelicza każdą ilość na mole poszczególnych tlenków na podstawie standardowych mas molowych, sumuje je dla całej receptury i dzieli przez łączną liczbę moli topników. Barwniki i inne dodatki są wymienione przy recepturze, ale, jak się zwykle przyjmuje, pominięte we wzorze Segera.",

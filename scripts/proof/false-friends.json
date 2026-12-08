@@ -251,14 +251,14 @@
       "language": "ru",
       "englishIncludes": "kaolin",
       "englishExcludes": "China",
-      "forbiddenPattern": "\\bКитай\\b",
+      "forbiddenPattern": "(?<!\\p{L})Китай(?!\\p{L})",
       "message": "Russian false friend: Китай means China, not china clay/kaolin (каолин)"
     },
     {
       "language": "uk",
       "englishIncludes": "kaolin",
       "englishExcludes": "China",
-      "forbiddenPattern": "\\bКитай\\b",
+      "forbiddenPattern": "(?<!\\p{L})Китай(?!\\p{L})",
       "message": "Ukrainian false friend: Китай means China, not china clay/kaolin (каолін)"
     },
     {
@@ -359,7 +359,7 @@
     {
       "language": "uk",
       "source": "ru",
-      "pattern": "\\b(?:использование|необходимо|температура|пожалуйста|следующий|только|конечно)\\b",
+      "pattern": "(?<!\\p{L})(?:\\p{Script=Cyrillic}*[ыэъё]\\p{Script=Cyrillic}*|использование|необходимо|пожалуйста|следующий|только|конечно|глазурь|обжиг\\p{L}*|фритт\\p{L}*)(?!\\p{L})",
       "message": "Possible Russian word leaked into Ukrainian"
     },
     {

@@ -68,7 +68,7 @@ A földpát egyedül SK 8-on megolvad merev üveggé; a mészkőliszt egyedül n
 
 ### A Glazecalc használata
 
-1. Nyissa meg az egyes nyersanyagokat a [Nyersanyagok oldalon](/material), vagy a nyilvános oldalukat, például a [Fukushima Feldspar](/materials/fukushima-feldspar) oldalt. Jegyezze fel, milyen oxidokat visznek be.
+1. Nyissa meg az egyes nyersanyagokat a [Nyersanyagok oldalon](/material), vagy a nyilvános oldalukat, például a [Fukushima-földpát](/materials/fukushima-feldspar) oldalt. Jegyezze fel, milyen oxidokat visznek be.
 2. Készítsen három receptet: 福島長石 90 és kaolin 10, mészkőliszt 90 és kaolin 10, valamint kvarcliszt 90 és kaolin 10. A [Keverékek](/blends) oldalon válassza a **Háromszög-próba (3 recept)** lehetőséget és 6 sort: ez 21 próbalap, ugyanannyi, mint az alábbi térképen.
 3. Válassza ki az adagot az egyes próbalapokhoz, és a **Nyomtatás** gombbal nyomtassa ki, mit kell bemérni. Az égetés után a tetsző próbalapokat mentse receptként a próbalapok rajzából.
 
@@ -127,7 +127,7 @@ A **mól** számosság, mint a tucat: ugyanannyi molekula, bármilyenek is. A m�
 
 ### A Glazecalc használata
 
-1. Nyissa meg a [Whiting](/materials/whiting) és a [Silica](/materials/silica) oldalt: mindegyik megadja a képletet és a tömegeket.
+1. Nyissa meg a [mészkőliszt](/materials/whiting) és a [kvarc](/materials/silica) oldalt: mindegyik megadja a képletet és a tömegeket.
 2. Számítson ki kézzel egy moláris tömeget, és vesse össze az oldalon szereplővel.
 
 ### Munkalap

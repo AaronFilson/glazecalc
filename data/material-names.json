@@ -2186,7 +2186,7 @@
     },
     "China Clay": {
       "name": "Kaolin",
-      "aliases": ["Plavený kaolin", "Porcelánová hlína"]
+      "aliases": ["Plavený kaolin", "Porcelánová hlína", "Kaolín mletý", "Sedlecký kaolín", "China Clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Kolemanit (teoretický)",
@@ -2246,7 +2246,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nefelinický syenit (typický)",
-      "aliases": ["Nefelinický syenit", "Nefelin syenit"]
+      "aliases": ["Nefelinický syenit", "Nefelin syenit", "Nephelinsyenit"]
     },
     "Niter": {
       "name": "Ledek",
@@ -2254,7 +2254,7 @@
     },
     "Orthoclase": {
       "name": "Ortoklas",
-      "aliases": ["Draselný živec", "Živec draselný"]
+      "aliases": ["Draselný živec", "Živec draselný", "Živec 75 K13"]
     },
     "Pearl Ash": {
       "name": "Potaš",
@@ -2270,7 +2270,14 @@
     },
     "Silica": {
       "name": "Oxid křemičitý",
-      "aliases": ["Křemen", "Mletý křemen", "Křemenná moučka"]
+      "aliases": [
+        "Křemen",
+        "Mletý křemen",
+        "Křemenná moučka",
+        "Křemen jemně mletý",
+        "Křemen jemný ST6",
+        "Oxid křemičitý W10"
+      ]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Hašené vápno",
@@ -2302,7 +2309,7 @@
     },
     "Whiting": {
       "name": "Křída",
-      "aliases": ["Uhličitan vápenatý", "Plavená křída", "Vápenec"]
+      "aliases": ["Uhličitan vápenatý", "Plavená křída", "Vápenec", "Mletý vápenec", "Kalcit"]
     },
     "Zinc Oxide": {
       "name": "Oxid zinečnatý",
@@ -5266,7 +5273,7 @@
     },
     "China Clay": {
       "name": "Kaolin",
-      "aliases": ["Porcelánföld", "Kaolinit"]
+      "aliases": ["Porcelánföld", "Kaolinit", "China clay", "China clay (BSZ 4006)", "MEKA kaolin"]
     },
     "Colemanite (theoretical)": {
       "name": "Kolemanit (elméleti)",
@@ -5326,7 +5333,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nefelinszienit (jellemző)",
-      "aliases": ["Nefelinszienit"]
+      "aliases": ["Nefelinszienit", "Nepheline", "Nefelin-szienit"]
     },
     "Niter": {
       "name": "Salétrom",
@@ -5334,7 +5341,7 @@
     },
     "Orthoclase": {
       "name": "Ortoklász",
-      "aliases": ["Káliföldpát"]
+      "aliases": ["Káliföldpát", "Kálium-földpát"]
     },
     "Pearl Ash": {
       "name": "Hamuzsír",
@@ -5350,7 +5357,7 @@
     },
     "Silica": {
       "name": "Kvarc",
-      "aliases": ["Kvarcliszt", "Szilícium-dioxid"]
+      "aliases": ["Kvarcliszt", "Szilícium-dioxid", "Kvarcőrlemény"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Oltott mész",
@@ -5374,7 +5381,7 @@
     },
     "Talc": {
       "name": "Talkum",
-      "aliases": ["Talk", "Magnézium-szilikát"]
+      "aliases": ["Talk", "Magnézium-szilikát", "Talkum ST-30"]
     },
     "Titanium Oxide": {
       "name": "Titán-dioxid",
@@ -5382,7 +5389,7 @@
     },
     "Whiting": {
       "name": "Mészkőliszt",
-      "aliases": ["Kalcium-karbonát", "Kréta"]
+      "aliases": ["Kalcium-karbonát", "Kréta", "Kalcit", "Mészkőőrlemény"]
     },
     "Zinc Oxide": {
       "name": "Cink-oxid",
@@ -10348,7 +10355,7 @@
     },
     "China Clay": {
       "name": "Kaolin",
-      "aliases": ["Glinka porcelanowa", "Kaolinit"]
+      "aliases": ["Glinka porcelanowa", "Kaolinit", "China Clay", "Kaolin szlamowany", "Angielski kaolin"]
     },
     "Colemanite (theoretical)": {
       "name": "Kolemanit (teoretyczny)",
@@ -10408,7 +10415,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Syenit nefelinowy (typowy)",
-      "aliases": ["Syenit nefelinowy", "Sjenit nefelinowy"]
+      "aliases": ["Syenit nefelinowy", "Sjenit nefelinowy", "Nepheline Syenite"]
     },
     "Niter": {
       "name": "Saletra potasowa",
@@ -10416,7 +10423,7 @@
     },
     "Orthoclase": {
       "name": "Ortoklaz",
-      "aliases": ["Skaleń potasowy"]
+      "aliases": ["Skaleń potasowy", "Orthoklas", "Skaleń potasowy (Orthoklas)"]
     },
     "Pearl Ash": {
       "name": "Potaż",
@@ -10432,7 +10439,7 @@
     },
     "Silica": {
       "name": "Krzemionka",
-      "aliases": ["Kwarc", "Mączka kwarcowa", "Dwutlenek krzemu"]
+      "aliases": ["Kwarc", "Mączka kwarcowa", "Dwutlenek krzemu", "Kwarc W10", "Mączka kwarcowa W 10"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Wapno gaszone",
@@ -10464,7 +10471,7 @@
     },
     "Whiting": {
       "name": "Kreda",
-      "aliases": ["Węglan wapnia", "Kreda pławiona"]
+      "aliases": ["Węglan wapnia", "Kreda pławiona", "Kalcyt", "Mączka wapienna"]
     },
     "Zinc Oxide": {
       "name": "Tlenek cynku",
@@ -11256,7 +11263,7 @@
     },
     "Borax": {
       "name": "Бура",
-      "aliases": ["Тетраборат натрия", "Борат натрия", "Тинкал"]
+      "aliases": ["Тетраборат натрия", "Борат натрия", "Тинкал", "Бура десятиводная", "Натрий тетраборнокислый"]
     },
     "Boric Acid": {
       "name": "Борная кислота",
@@ -11272,7 +11279,7 @@
     },
     "China Clay": {
       "name": "Каолин",
-      "aliases": ["Фарфоровая глина", "Белая глина", "Каолинит"]
+      "aliases": ["Фарфоровая глина", "Белая глина", "Каолинит", "Каолин обогащённый"]
     },
     "Colemanite (theoretical)": {
       "name": "Колеманит",
@@ -11332,7 +11339,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Нефелиновый сиенит",
-      "aliases": ["Нефелин-сиенит"]
+      "aliases": ["Нефелин-сиенит", "Нефелиновый концентрат", "Нефелин"]
     },
     "Niter": {
       "name": "Калиевая селитра",
@@ -11340,7 +11347,7 @@
     },
     "Orthoclase": {
       "name": "Ортоклаз",
-      "aliases": ["Калиевый полевой шпат"]
+      "aliases": ["Калиевый полевой шпат", "Полевой шпат калиевый", "Микроклин"]
     },
     "Pearl Ash": {
       "name": "Поташ",
@@ -11356,7 +11363,7 @@
     },
     "Silica": {
       "name": "Кварц",
-      "aliases": ["Кремнезём", "Диоксид кремния", "Кварцевая мука"]
+      "aliases": ["Кремнезём", "Диоксид кремния", "Кварцевая мука", "Молотый кварц", "Маршалит"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Гашёная известь",
@@ -11388,7 +11395,14 @@
     },
     "Whiting": {
       "name": "Мел",
-      "aliases": ["Карбонат кальция", "Молотый известняк", "Кальцит", "Углекислый кальций"]
+      "aliases": [
+        "Карбонат кальция",
+        "Молотый известняк",
+        "Кальцит",
+        "Углекислый кальций",
+        "Мел молотый",
+        "Мраморная мука"
+      ]
     },
     "Zinc Oxide": {
       "name": "Оксид цинка",
@@ -11888,7 +11902,7 @@
     },
     "China Clay": {
       "name": "Kaolín",
-      "aliases": ["Plavený kaolín", "Porcelánová hlina"]
+      "aliases": ["Plavený kaolín", "Porcelánová hlina", "Kaolín mletý", "Sedlecký kaolín", "China clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Kolemanit (teoretický)",
@@ -11948,7 +11962,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nefelinický syenit (typický)",
-      "aliases": ["Nefelinický syenit"]
+      "aliases": ["Nefelinický syenit", "Nefelín syenit", "Nephelinsyenit"]
     },
     "Niter": {
       "name": "Liadok",
@@ -11972,7 +11986,7 @@
     },
     "Silica": {
       "name": "Oxid kremičitý",
-      "aliases": ["Kremeň", "Mletý kremeň", "Kremenná múčka"]
+      "aliases": ["Kremeň", "Mletý kremeň", "Kremenná múčka", "Jemne mletý kremeň", "Kremičitý piesok"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Hasené vápno",
@@ -12004,7 +12018,7 @@
     },
     "Whiting": {
       "name": "Krieda",
-      "aliases": ["Uhličitan vápenatý", "Plavená krieda", "Vápenec"]
+      "aliases": ["Uhličitan vápenatý", "Plavená krieda", "Vápenec", "Mletý vápenec", "Kalcit"]
     },
     "Zinc Oxide": {
       "name": "Oxid zinočnatý",
@@ -14490,7 +14504,7 @@
     },
     "Borax": {
       "name": "Бура",
-      "aliases": ["Тетраборат натрію", "Борат натрію", "Тинкал"]
+      "aliases": ["Тетраборат натрію", "Борат натрію", "Тинкал", "Бура десятиводна", "Натрій тетраборнокислий"]
     },
     "Boric Acid": {
       "name": "Борна кислота",
@@ -14506,7 +14520,7 @@
     },
     "China Clay": {
       "name": "Каолін",
-      "aliases": ["Порцелянова глина", "Біла глина", "Каолініт"]
+      "aliases": ["Порцелянова глина", "Біла глина", "Каолініт", "Каолін збагачений", "Білий каолін"]
     },
     "Colemanite (theoretical)": {
       "name": "Колеманіт",
@@ -14566,7 +14580,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Нефеліновий сієніт",
-      "aliases": ["Нефелін-сієніт"]
+      "aliases": ["Нефелін-сієніт", "Нефеліновий концентрат", "Нефелін"]
     },
     "Niter": {
       "name": "Калієва селітра",
@@ -14574,7 +14588,7 @@
     },
     "Orthoclase": {
       "name": "Ортоклаз",
-      "aliases": ["Калієвий польовий шпат"]
+      "aliases": ["Калієвий польовий шпат", "Польовий шпат калієвий", "Мікроклін"]
     },
     "Pearl Ash": {
       "name": "Поташ",
@@ -14590,7 +14604,7 @@
     },
     "Silica": {
       "name": "Кварц",
-      "aliases": ["Кремнезем", "Діоксид кремнію", "Кварцове борошно"]
+      "aliases": ["Кремнезем", "Діоксид кремнію", "Кварцове борошно", "Мелений кварц"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Гашене вапно",
@@ -14614,7 +14628,7 @@
     },
     "Talc": {
       "name": "Тальк",
-      "aliases": ["Стеатит", "Жировик"]
+      "aliases": ["Стеатит", "Жировик", "Мильний камінь", "Тальк мелений"]
     },
     "Titanium Oxide": {
       "name": "Оксид титану",
@@ -14622,7 +14636,7 @@
     },
     "Whiting": {
       "name": "Крейда",
-      "aliases": ["Карбонат кальцію", "Мелений вапняк", "Кальцит"]
+      "aliases": ["Карбонат кальцію", "Мелений вапняк", "Кальцит", "Крейда мелена", "Мармурове борошно"]
     },
     "Zinc Oxide": {
       "name": "Оксид цинку",

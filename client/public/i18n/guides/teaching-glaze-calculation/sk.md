@@ -68,7 +68,7 @@ Samotný živec sa pri kuželi SK 8 pretaví na viskózne sklo; samotná krieda 
 
 ### V aplikácii Glazecalc
 
-1. Otvorte každú surovinu na [stránke Suroviny](/material) alebo jej verejnú stránku, napríklad [Fukushima Feldspar](/materials/fukushima-feldspar). Poznačte si, aké oxidy prináša.
+1. Otvorte každú surovinu na [stránke Suroviny](/material) alebo jej verejnú stránku, napríklad [fukušimský živec](/materials/fukushima-feldspar). Poznačte si, aké oxidy prináša.
 2. Vytvorte tri recepty: 福島長石 90 s kaolínom 10, krieda 90 s kaolínom 10 a kremeň 90 s kaolínom 10. V časti [Zmesi na skúšobné doštičky](/blends) vyberte **Trojuholník (3 recepty)** a 6 riadkov: 21 doštičiek, rovnako ako v pláne nižšie.
 3. Vyberte dávku pre každú doštičku a pomocou **Tlačiť** vytlačte, čo sa má navážiť. Po výpale uložte doštičky, ktoré sa vám páčia, ako recepty z obrázka doštičiek.
 
@@ -155,7 +155,7 @@ Label: Pracovný list 2
 
 ### Ciele
 
-- Prečítajte tri stĺpce Segerovho vzorca (UMF){{en: unity formula}} (ゼーゲル式): tavivá, stabilizátor, sklotvorný oxid.
+- Prečítajte tri stĺpce Segerovho vzorca (UMF, ゼーゲル式){{en: unity formula}}: tavivá, stabilizátor, sklotvorný oxid.
 - Nájdite glazúru na diagrame oxid kremičitý – oxid hlinitý a vedzte, čo vám diagram môže a čo nemôže povedať.
 - Zafarbte hotovú glazúru po krokoch a zaznamenajte to.
 

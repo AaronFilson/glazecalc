@@ -368,3 +368,17 @@ During the December 2026 live Search Console audit (`node scripts/gsc-market-aud
 - [ ] `https://glazecalcapp.com/famous-glazes/jaipur-blue-pottery` (`Jaipur Blue Pottery` — `Discovered - currently not indexed`)
 - [ ] `https://glazecalcapp.com/materials/new-zealand-halloysite` (NZ Halloysite flagship — `URL is unknown to Google`)
 - [ ] `https://glazecalcapp.com/hi/famous-glazes/jaipur-blue-pottery` (`जयपुर ब्लू पॉटरी` — `Discovered - currently not indexed`)
+
+---
+
+### 10. Wave 4a GSC Indexing Targets (`cs`, `sk`, `pl`, `hu`, `ru`, `uk`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), these Central & Eastern European flagship pages were `URL is unknown to Google` or `Discovered - currently not indexed` (including both `/ru/` and `/uk/` landing pages). After deploying Wave 4a, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/cs/famous-glazes/seger-porcelain` (`Segerova porcelánová glazura` — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/cs/materials/zettlitz-kaolin` (Zettlitz / Sedlec kaolin flagship — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/pl/famous-glazes/seger-porcelain` (`Szkliwo porcelanowe Segera` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/ru/` (Russian landing page — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/ru/famous-glazes/gzhel-porcelain` (`Гжельская фарфоровая глазурь` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/uk/` (Ukrainian landing page — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/uk/famous-glazes/gzhel-porcelain` (`Гжельська порцелянова глазур` — `Discovered - currently not indexed`)

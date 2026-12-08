@@ -89,10 +89,10 @@ Execute markets in waves of 4–5 languages per PR:
 
 ## 5. 4-Wave Rollout Schedule
 
-| Wave        | Markets & Locales                                                       | Status  | Rationale                                                                                                                         |
-| ----------- | ----------------------------------------------------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| **Wave 1**  | `pt-BR`, `es-419`, `ko`, `zh-Hant`, `de` (`2,082+` live 90d impr)       | Done    | Highest non-English impression volume; fixes missing `Seger` in `es-419` and unindexed flagship glazes; zero EN fingerprint churn |
-| **Wave 2**  | `es`, `fr`, `it`, `tr`, `zh-Hans` (`656+` live 90d impr)                | Done    | Major European & East Asian studio markets; pairs `塞格式` in `zh-Hans`, fixes `it` register & `tr`/`fr` title boundaries         |
-| **Wave 2b** | `sv`, `da`, `fi`, `nb`, `nl`, `pt-PT` (`1,012+` live 90d impr)          | Done    | High-intent Nordic, Benelux & Portuguese Seger-tradition studio markets with verified suppliers in `lib/regions/suppliers.js`     |
-| **Wave 3**  | Dedicated `en` (`US`/`CA`, `UK`/`IE`, `AU`/`NZ`) + `hi` (`1,883+` impr) | Done    | Isolates English source edits (`en.json` / `site/en.json`) into one controlled fingerprint-sync wave                              |
-| **Wave 4**  | `cs`,`sk`,`pl`,`hu`, `ms`, `id`,`vi`,`th`,`fil`, `ar`,`fa`, `ru`,`uk`   | Planned | Captures Central Europe, `vi` (`công thức Seger`), SE Asia, MENA RTL, and CIS/Yandex                                              |
+| Wave        | Markets & Locales                                                       | Status      | Rationale                                                                                                                         |
+| ----------- | ----------------------------------------------------------------------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| **Wave 1**  | `pt-BR`, `es-419`, `ko`, `zh-Hant`, `de` (`2,082+` live 90d impr)       | Done        | Highest non-English impression volume; fixes missing `Seger` in `es-419` and unindexed flagship glazes; zero EN fingerprint churn |
+| **Wave 2**  | `es`, `fr`, `it`, `tr`, `zh-Hans` (`656+` live 90d impr)                | Done        | Major European & East Asian studio markets; pairs `塞格式` in `zh-Hans`, fixes `it` register & `tr`/`fr` title boundaries         |
+| **Wave 2b** | `sv`, `da`, `fi`, `nb`, `nl`, `pt-PT` (`1,012+` live 90d impr)          | Done        | High-intent Nordic, Benelux & Portuguese Seger-tradition studio markets with verified suppliers in `lib/regions/suppliers.js`     |
+| **Wave 3**  | Dedicated `en` (`US`/`CA`, `UK`/`IE`, `AU`/`NZ`) + `hi` (`1,883+` impr) | Done        | Isolates English source edits (`en.json` / `site/en.json`) into one controlled fingerprint-sync wave                              |
+| **Wave 4**  | `cs`,`sk`,`pl`,`hu`, `ms`, `id`,`vi`,`th`,`fil`, `ar`,`fa`, `ru`,`uk`   | In progress | Captures Central Europe, `vi` (`công thức Seger`), SE Asia, MENA RTL, and CIS/Yandex                                              |
