@@ -2494,7 +2494,7 @@
     },
     "China Clay": {
       "name": "Kaolin",
-      "aliases": ["Porzellanerde", "Kaolinit"]
+      "aliases": ["Porzellanerde", "Kaolinit", "China-Clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Colemanit (theoretisch)",
@@ -2578,7 +2578,7 @@
     },
     "Silica": {
       "name": "Quarzmehl",
-      "aliases": ["Siliciumdioxid", "Quarz", "Kieselsäure"]
+      "aliases": ["Siliciumdioxid", "Quarz", "Kieselsäure", "Quarzpulver"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Gelöschter Kalk",
@@ -2610,7 +2610,7 @@
     },
     "Whiting": {
       "name": "Schlämmkreide",
-      "aliases": ["Kreide", "Calciumcarbonat", "Kalkspat"]
+      "aliases": ["Kreide", "Calciumcarbonat", "Kalkspat", "Marmormehl"]
     },
     "Zinc Oxide": {
       "name": "Zinkoxid",
@@ -2956,7 +2956,7 @@
     },
     "China Clay": {
       "name": "Caolín",
-      "aliases": ["Arcilla de porcelana", "Caolinita"]
+      "aliases": ["Arcilla de porcelana", "Caolinita", "Caolín lavado"]
     },
     "Colemanite (theoretical)": {
       "name": "Colemanita (teórica)",
@@ -3040,7 +3040,7 @@
     },
     "Silica": {
       "name": "Sílice",
-      "aliases": ["Cuarzo", "Cuarzo molido", "Dióxido de silicio"]
+      "aliases": ["Cuarzo", "Cuarzo molido", "Dióxido de silicio", "Polvo de cuarzo"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Cal apagada",
@@ -3072,7 +3072,7 @@
     },
     "Whiting": {
       "name": "Carbonato de calcio",
-      "aliases": ["Blanco de España", "Creta", "Carbonato cálcico"]
+      "aliases": ["Blanco de España", "Creta", "Carbonato cálcico", "Calcita"]
     },
     "Zinc Oxide": {
       "name": "Óxido de zinc",
@@ -6960,7 +6960,7 @@
     },
     "China Clay": {
       "name": "카올린",
-      "aliases": ["고령토", "백토", "차이나클레이", "자토"]
+      "aliases": ["고령토", "백토", "차이나클레이", "자토", "카오린"]
     },
     "Colemanite (theoretical)": {
       "name": "콜레마나이트",
@@ -7020,7 +7020,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "네펠린 시에나이트",
-      "aliases": ["하석섬장암", "네펠린 사이어니트"]
+      "aliases": ["하석섬장암", "네펠린 사이어니트", "네플린 사이나이트", "네플린사이나이트", "하석섬장석"]
     },
     "Niter": {
       "name": "초석",
@@ -7076,7 +7076,7 @@
     },
     "Whiting": {
       "name": "석회석",
-      "aliases": ["탄산칼슘", "백악", "방해석", "화이팅"]
+      "aliases": ["탄산칼슘", "백악", "방해석", "화이팅", "호분"]
     },
     "Zinc Oxide": {
       "name": "산화아연",
@@ -10656,7 +10656,7 @@
     },
     "China Clay": {
       "name": "Caulim",
-      "aliases": ["Argila da China", "Caulinita"]
+      "aliases": ["Argila da China", "Caulinita", "Caulim lavado"]
     },
     "Colemanite (theoretical)": {
       "name": "Colemanita (teórica)",
@@ -10740,7 +10740,7 @@
     },
     "Silica": {
       "name": "Sílica",
-      "aliases": ["Quartzo", "Quartzo moído", "Dióxido de silício"]
+      "aliases": ["Quartzo", "Quartzo moído", "Dióxido de silício", "Pó de quartzo"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Cal hidratada",
@@ -10772,7 +10772,7 @@
     },
     "Whiting": {
       "name": "Carbonato de cálcio",
-      "aliases": ["Calcita", "Cré", "Branco de Espanha"]
+      "aliases": ["Calcita", "Cré", "Branco de Espanha", "Calcário"]
     },
     "Zinc Oxide": {
       "name": "Óxido de zinco",
@@ -15738,7 +15738,7 @@
     },
     "China Clay": {
       "name": "高嶺土",
-      "aliases": ["瓷土", "白土", "高嶺石"]
+      "aliases": ["瓷土", "白土", "高嶺石", "高嶺土粉", "美國高嶺土"]
     },
     "Colemanite (theoretical)": {
       "name": "硬硼酸鈣",
@@ -15754,7 +15754,7 @@
     },
     "Dolomite": {
       "name": "白雲石",
-      "aliases": ["碳酸鈣鎂"]
+      "aliases": ["碳酸鈣鎂", "白雲石粉"]
     },
     "Flint": {
       "name": "燧石",
@@ -15798,7 +15798,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "霞石正長岩",
-      "aliases": ["霞石正長石"]
+      "aliases": ["霞石正長石", "霞正長石粉"]
     },
     "Niter": {
       "name": "硝石",
@@ -15854,7 +15854,7 @@
     },
     "Whiting": {
       "name": "白堊",
-      "aliases": ["碳酸鈣", "方解石", "石灰石粉", "石粉"]
+      "aliases": ["碳酸鈣", "方解石", "石灰石粉", "石粉", "輕質碳酸鈣", "重質碳酸鈣"]
     },
     "Zinc Oxide": {
       "name": "氧化鋅",

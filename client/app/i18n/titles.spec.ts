@@ -184,6 +184,13 @@ describe('TranslatedTitles', () => {
     );
     expect(cleanFamousTitle('\uE000 ग्लेज़ विधि - Glazecalc', 'अबाबी ग्लेज़')).toBe('अबाबी ग्लेज़ - Glazecalc');
     expect(cleanFamousTitle('\uE000 ग्लेज़ - Glazecalc', 'शिनो')).toBe('शिनो ग्लेज़ - Glazecalc');
+    expect(cleanFamousTitle('เคลือบ\uE000 - Glazecalc', 'เคลือบสังคโลก')).toBe('เคลือบสังคโลก - Glazecalc');
+    expect(cleanFamousTitle('Men \uE000 - Glazecalc', 'Men rạn Bát Tràng')).toBe('Men rạn Bát Tràng - Glazecalc');
+    expect(cleanFamousTitle('Glasir \uE000 - Glazecalc', 'Glasir Basalt Ababi')).toBe(
+      'Glasir Basalt Ababi - Glazecalc'
+    );
+    expect(cleanFamousTitle('\uE000 গ্লেজ - Glazecalc', 'পোরসেলিন গ্লেজ')).toBe('পোরসেলিন গ্লেজ - Glazecalc');
+    expect(cleanFamousTitle('\uE000釉 - Glazecalc', '龍泉青瓷釉')).toBe('龍泉青瓷釉 - Glazecalc');
     expect(cleanFamousTitle('\uE000 - Glazecalc', 'Shino')).toBe('Shino - Glazecalc');
 
     const desc = cleanFamousDescription(

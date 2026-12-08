@@ -314,3 +314,15 @@ During the December 2026 live Search Console audit (`sc-domain:glazecalcapp.com`
 3. 福島長石・釜戸長石・天草陶石を使った志野釉／織部釉の実例（`https://glazecalcapp.com/ja/famous-glazes/shino`、`https://glazecalcapp.com/ja/famous-glazes/oribe`）
 4. 教室・独学向けの全6回ガイドと印刷ワークシート（`https://glazecalcapp.com/ja/guides/teaching-glaze-calculation`）
 5. （Zenn / Qiita 向け補足）オープンソース（MIT）の構成と、Claude / Gemini 等から釉薬計算を呼び出せる MCP エンドポイント（`https://glazecalcapp.com/ja/assistants`）
+
+---
+
+### 6. Wave 1 GSC Indexing Targets (`pt-BR`, `es-419`, `ko`, `zh-Hant`, `de`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), several high-value Wave 1 flagship pages were still `URL is unknown to Google` or `Discovered - currently not indexed`. After deploying Wave 1, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/zh-Hant/famous-glazes/longquan-celadon` (`龍泉青瓷釉` — previously `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/es-419/famous-glazes/talavera-poblana` (`Talavera poblana` — previously `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/de/famous-glazes/seger-porcelain` (`Seger-Porzellanglasur` — previously `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/pt-BR/materials/minas-gerais-spodumene-albite-pegmatite` (Brazil local pegmatite flagship)
+- [ ] `https://glazecalcapp.com/ko/guides/teaching-glaze-calculation` (Korea teaching & self-study guide)

@@ -68,7 +68,7 @@ Label: 四種原料
 
 ### 在 Glazecalc 中
 
-1. 在[原料頁面](/material)開啟每種原料，或開啟它的公開頁面，例如 [Fukushima Feldspar](/materials/fukushima-feldspar)。記下它帶入哪些氧化物。
+1. 在[原料頁面](/material)開啟每種原料，或開啟它的公開頁面，例如[福島長石](/materials/fukushima-feldspar)。記下它帶入哪些氧化物。
 2. 做三個釉方：福島長石 90 加高嶺土 10、碳酸鈣 90 加高嶺土 10，以及二氧化矽 90 加高嶺土 10。在[試片混調](/blends)選擇**三軸（3 個釉方）**，列數設為 6：共 21 片試片，與下方的配置圖相同。
 3. 決定每片試片的試驗調配量，按**列印**印出要秤的原料清單。燒成後，從試片的圖中把您喜歡的試片儲存為釉方。
 
@@ -127,7 +127,7 @@ Label: 原子量
 
 ### 在 Glazecalc 中
 
-1. 開啟[Whiting](/materials/whiting)和[Silica](/materials/silica)：每個頁面都列出化學式和重量。
+1. 開啟[白堊（碳酸鈣）](/materials/whiting)和[石英](/materials/silica)：每個頁面都列出化學式和重量。
 2. 手算一個莫耳質量，與頁面上的數值核對。
 
 ### 學習單

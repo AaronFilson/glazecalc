@@ -84,7 +84,7 @@
     "bandMidTitle": "Temperatura media (conos {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Gres y porcelana para hornos eléctricos. Límites de Hesselberth & Roy para el cono {cone}: {limits}. Combina <epk>EPK Kaolin</epk> con <making>cómo preparar un esmalte</making>.",
     "bandHighTitle": "Alta temperatura (conos {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Gres y porcelana en reducción. Límites de Hesselberth & Roy para el cono {cone}: {limits}. Explora <oribe>Oribe</oribe>, <shino>Shino</shino> y <silica>Silica</silica>.",
+    "bandHighSummary": "Gres y porcelana en reducción. Límites de Hesselberth & Roy para el cono {cone}: {limits}. Explora <oribe>Oribe</oribe>, <shino>Shino</shino> y <silica>Sílice</silica>.",
     "bandAction": "Abrir receta de cono {cone}",
     "bandRecipeTitle": "Esmalte de cono {cone}",
     "exploreMore": "Explora <materials>todos los materiales estándar</materials>, <famous>esmaltes famosos</famous> y <basics>los fundamentos del esmaltado</basics>.",
