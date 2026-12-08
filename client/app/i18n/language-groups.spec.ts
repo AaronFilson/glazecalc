@@ -53,16 +53,16 @@ describe('the languages in groups', () => {
       'zu'
     ]);
     // Central Asia, sorted by their English names.
-    expect(sections[2]!.codes).toEqual(['az', 'fa-AF', 'kk', 'ps', 'tg', 'uz']);
-    // Korean, Japanese and the Chinese: by their English names, not by script or code.
-    expect(sections[3]!.codes).toEqual(['ja', 'ko', 'zh-Hans', 'zh-Hant']);
-    expect(sections[4]!.codes.slice(0, 4)).toEqual(['sq', 'bg', 'ca', 'hr']);
+    expect(sections[2]!.codes).toEqual(['az', 'fa-AF', 'kk', 'ky', 'ps', 'tg', 'tk', 'uz']);
+    // Korean, Japanese, Mongolian and the Chinese: by their English names, not by script or code.
+    expect(sections[3]!.codes).toEqual(['ja', 'ko', 'mn', 'zh-Hans', 'zh-Hant']);
+    expect(sections[4]!.codes.slice(0, 4)).toEqual(['sq', 'be', 'bs', 'bg']);
     // Haitian Creole, Brazilian Portuguese, Quechua and Latin American Spanish; Portugal's and Spain's stay in
     // Europe's group.
     expect(sections[5]!.codes).toEqual(['ht', 'pt-BR', 'qu', 'es-419']);
     expect(sections[4]!.codes).toContain('es');
     expect(sections[4]!.codes).toContain('pt-PT');
-    expect(sections[6]!.codes).toEqual(['ar', 'hy', 'he', 'ku', 'fa', 'ckb', 'tr']);
+    expect(sections[6]!.codes).toEqual(['ar', 'hy', 'ka', 'he', 'ku', 'fa', 'ckb', 'tr']);
     expect(sections[7]!.codes).toEqual([
       'as',
       'bn',
@@ -155,6 +155,9 @@ describe('the languages in groups', () => {
     expect(found('somali')).toEqual(['so']);
     expect(found('runasimi')).toEqual(['qu']);
     expect(found('quechua')).toEqual(['qu']);
+    expect(found('norsk')).toEqual(['nb']);
+    expect(found('ქართული')).toEqual(['ka']);
+    expect(found('монгол')).toEqual(['mn']);
   });
 });
 

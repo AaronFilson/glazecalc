@@ -1,7 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { expect } from 'chai';
 import recipe from '../../lib/recipe/index.js';
 import type { PastedRecipe } from '../../lib/recipe/index.js';
 import { GENERIC_NAMES } from '../../lib/catalog/index.ts';
+import languages from '../../lib/regions/languages.js';
 import standardData from '../../data/index.js';
 
 // Paste-in import (lib/recipe/paste.js): recipes pasted as text or CSV, read
@@ -868,6 +871,41 @@ describe('Paste-in import: titles, notes, totals and additions', () => {
     ];
     for (const heading of headings) {
       expect(one('Custer 50\nSilica 50\n' + heading + '\nRutile 4').lines[2].addition, heading).to.equal(true);
+    }
+  });
+
+  it('knows the addition headings of the Round 19 languages', () => {
+    const headings = [
+      'დანამატები',
+      'Дадаткі:',
+      'Додатоци',
+      'Goşundylar',
+      'Нэмэлт (%)',
+      'Кошумчалар',
+      'Tilsetninger',
+      'Dodaci'
+    ];
+    for (const heading of headings) {
+      expect(one('Custer 50\nSilica 50\n' + heading + '\nRutile 4').lines[2].addition, heading).to.equal(true);
+    }
+  });
+
+  it('reads the example additions heading every live language shows in pasteHelp', () => {
+    const quotePattern =
+      /(?:“([^”]+)”|„([^”„“]+)[”„“]|”([^”]+)”|«([^»]+)»|»([^«]+)«|「([^」]+)」|『([^』]+)』|"([^"]+)")/g;
+    const recipeDir = path.join(import.meta.dirname, '..', '..', 'client', 'public', 'i18n', 'recipe');
+    for (const code of languages.LIVE_LANGUAGES) {
+      const data = JSON.parse(fs.readFileSync(path.join(recipeDir, `${code}.json`), 'utf8')) as {
+        import: { pasteHelp: string };
+      };
+      const quotes = [...data.import.pasteHelp.matchAll(quotePattern)]
+        .map((m) => (m[1] ?? m[2] ?? m[3] ?? m[4] ?? m[5] ?? m[6] ?? m[7] ?? m[8] ?? '').trim())
+        .filter((q) => q && q !== '+' && !/\d/.test(q) && !q.includes('Custer') && !q.includes('EPK'));
+      const heading = quotes.at(-1);
+      expect(heading, `${code} pasteHelp heading`).to.be.a('string').and.not.equal('');
+      expect(one('Custer 50\nSilica 50\n' + heading + '\nRutile 4').lines[2].addition, `${code}: ${heading}`).to.equal(
+        true
+      );
     }
   });
 

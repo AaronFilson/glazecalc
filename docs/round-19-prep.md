@@ -1,6 +1,6 @@
 # Round 19 Prep: CLDR Rules, Fonts, Dictionaries, and Initial Glossary Notes
 
-Scoping notes verified against **Node `v24.22.0` (`Intl` / CLDR 48)** and `@fontsource-variable/lora` CSS `unicode-range` descriptors for all **9 Round 19 Option 1 languages** (`ms`, `nb`, `ka`, `be`, `bs`, `mk`, `tk`, `mn`, `ky`). None of the 9 languages are registered in `lib/regions/languages.js` yet (`MY` and `SG` already list `ms` in `lib/regions/index.js`; the remaining 8 home regions `TM`, `MN`, `KG`, `NO`, `GE`, `BY`, `BA`, `MK` wait for Phase 0).
+Scoping notes verified against **Node `v24.22.0` (`Intl` / CLDR 48)** and `@fontsource-variable/lora` CSS `unicode-range` descriptors for all **9 Round 19 languages** (`ms`, `nb`, `ka`, `be`, `bs`, `mk`, `tk`, `mn`, `ky`). All 9 languages and their 8 new home regions (`TM`, `MN`, `KG`, `NO`, `GE`, `BY`, `BA`, `MK`, beside `MY` and `SG`) are wired in `lib/regions/` and live.
 
 ---
 
@@ -39,14 +39,14 @@ Every translation file MUST write **ASCII digits `0–9` only** (`checkDigits` r
 
 All 9 languages are registered in [`scripts/proof/dictionaries.json`](../scripts/proof/dictionaries.json) and can be fetched ahead of translation via `npm run proof:dicts -- --language ms,tk,mn,ky,nb,ka,be,bs,mk`:
 
-| Code | Hunspell Source                   | LanguageTool | Primary Reference / Ceramics Sources to Open in Phase 0                                                                      |
-| :--- | :-------------------------------- | :----------- | :--------------------------------------------------------------------------------------------------------------------------- |
-| `ms` | `wooorm/dictionaries` (`ms`)      | —            | Dewan Bahasa dan Pustaka (PRPM `prpm.dbp.gov.my`), Malaysia DOSH USECHH & Food Regulations, MY pottery studios.              |
-| `nb` | `wooorm/dictionaries` (`nb`)      | —            | Språkrådet / Bokmålsordboka, Norwegian ceramics suppliers (e.g., Keramikkverksted / Clay), Arbeidstilsynet & Mattilsynet.    |
-| `ka` | `wooorm/dictionaries` (`ka`)      | —            | Georgian National Academy explanatory & technical dictionaries, Georgian Arts & Culture Center / ceramics texts.             |
-| `be` | `wooorm/dictionaries` (`be`)      | `be-BY`      | National Academy of Sciences of Belarus (`slounik.org` / `skarnik.by`), Belarusian chemistry/materials terminology.          |
-| `bs` | `wooorm/dictionaries` (`bs`)      | —            | Institut za jezik UNSA / Bosnian technical standards, BH ceramics/chemistry sources (separated from `hr.md` / `sr-Latn.md`). |
-| `mk` | `wooorm/dictionaries` (`mk`)      | —            | Digital Dictionary of the Macedonian Language (`drmj.eu`), Macedonian occupational safety & food-contact regulations.        |
-| `tk` | `wooorm/dictionaries` (`tk`)      | —            | Turkmen Academy dictionaries, Turkmen ceramic/chemistry terminology (verify Latin 1999 orthography `ä ç ň ö ş ü ý ž`).       |
-| `mn` | `wooorm/dictionaries` (`mn`)      | —            | Mongolian Academy of Sciences dictionary (`toli.query.mn`), Mongolian chemistry/geology & ceramics terms.                    |
-| `ky` | `LibreOffice/dictionaries` (`ky`) | —            | Kyrgyz-Russian/English scientific & technical dictionaries (`el-sozduk.kg`), Kyrgyz chemistry/ceramics terminology.          |
+| Code | Hunspell Source              | LanguageTool | Primary Reference / Ceramics Sources to Open in Phase 0                                                                      |
+| :--- | :--------------------------- | :----------- | :--------------------------------------------------------------------------------------------------------------------------- |
+| `ms` | — (Tier 1C)                  | —            | Dewan Bahasa dan Pustaka (PRPM `prpm.dbp.gov.my`), Malaysia DOSH USECHH & Food Regulations, MY pottery studios.              |
+| `nb` | `wooorm/dictionaries` (`nb`) | —            | Språkrådet / Bokmålsordboka, Norwegian ceramics suppliers (e.g., Keramikkverksted / Clay), Arbeidstilsynet & Mattilsynet.    |
+| `ka` | `wooorm/dictionaries` (`ka`) | —            | Georgian National Academy explanatory & technical dictionaries, Georgian Arts & Culture Center / ceramics texts.             |
+| `be` | `wooorm/dictionaries` (`be`) | `be-BY`      | National Academy of Sciences of Belarus (`slounik.org` / `skarnik.by`), Belarusian chemistry/materials terminology.          |
+| `bs` | `wooorm/dictionaries` (`bs`) | —            | Institut za jezik UNSA / Bosnian technical standards, BH ceramics/chemistry sources (separated from `hr.md` / `sr-Latn.md`). |
+| `mk` | `wooorm/dictionaries` (`mk`) | —            | Digital Dictionary of the Macedonian Language (`drmj.eu`), Macedonian occupational safety & food-contact regulations.        |
+| `tk` | `wooorm/dictionaries` (`tk`) | —            | Turkmen Academy dictionaries, Turkmen ceramic/chemistry terminology (verify Latin 1999 orthography `ä ç ň ö ş ü ý ž`).       |
+| `mn` | `wooorm/dictionaries` (`mn`) | —            | Mongolian Academy of Sciences dictionary (`toli.query.mn`), Mongolian chemistry/geology & ceramics terms.                    |
+| `ky` | — (Tier 1C)                  | —            | Kyrgyz-Russian/English scientific & technical dictionaries (`el-sozduk.kg`), Kyrgyz chemistry/ceramics terminology.          |

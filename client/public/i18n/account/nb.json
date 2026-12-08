@@ -395,7 +395,7 @@
       "sg": {
         "label": "Egenvekt",
         "saved": "Lagret: glasurtetthet som egenvekt.",
-        "example": "SG 1.45"
+        "example": "1,45"
       },
       "baume": {
         "label": "Grader Baumé, fra et hydrometer",

@@ -258,6 +258,11 @@ describe('translations', () => {
       // Nothing that fits, and no pseudo-locale, ever.
       expect(['ja-JP', 'not a tag', ''].map((tag) => languageOfTag(tag, offered))).toEqual([null, null, null]);
       expect(languageOfTag('en-US', ['en-XA'])).toBeNull();
+      // Norwegian macrolanguage tags (no, no-NO) resolve to Norwegian Bokmål (nb), never Nynorsk (nn-NO).
+      expect(languageOfTag('no', ['en', 'nb'])).toBe('nb');
+      expect(languageOfTag('no-NO', ['en', 'nb'])).toBe('nb');
+      expect(languageOfTag('nb-NO', ['en', 'nb'])).toBe('nb');
+      expect(languageOfTag('nn-NO', ['en', 'nb'])).toBeNull();
     });
 
     it('finds pt-BR and es-419 once they are offered, and the older fallbacks until then', () => {

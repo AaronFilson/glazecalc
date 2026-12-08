@@ -2747,9 +2747,9 @@ describe('round 19 malay', () => {
   });
 });
 
-// Round 19 Phase 0 non-live language registrations (docs/round-19-plan.md): Norwegian Bokmål, Georgian, Belarusian,
-// Bosnian, Macedonian, Turkmen, Mongolian, and Kyrgyz (live: false, reference: false ahead of Waves 19a–19c).
-describe('round 19 phase 0 languages', () => {
+// Round 19 languages (docs/round-19-plan.md): Norwegian Bokmål, Georgian, Belarusian, Bosnian, Macedonian,
+// Turkmen, Mongolian, and Kyrgyz, all live with reference pages.
+describe('round 19 languages', () => {
   const EXPECTED: Array<[string, string, string, string, boolean]> = [
     ['nb', 'Norsk bokmål', 'Norwegian Bokmål', 'europe', false],
     ['ka', 'ქართული', 'Georgian', 'middle-east-north-africa', false],
@@ -2761,20 +2761,24 @@ describe('round 19 phase 0 languages', () => {
     ['ky', 'Кыргызча', 'Kyrgyz', 'central-asia', true]
   ];
 
-  it('register the 8 codes as non-live, grouped, with plainNotice on tk and ky only', () => {
+  it('register the 8 codes as live with reference pages, grouped, with plainNotice on tk and ky only', () => {
     for (const [code, name, english, group, plainNotice] of EXPECTED) {
       expect(languages.LANGUAGE_CODES, code).to.include(code);
-      expect(languages.LIVE_LANGUAGES, code).not.to.include(code);
-      expect(languages.REFERENCE_LANGUAGES, code).not.to.include(code);
+      expect(languages.LIVE_LANGUAGES, code).to.include(code);
+      expect(languages.REFERENCE_LANGUAGES, code).to.include(code);
       const lang = languages.languageFor(code)!;
-      expect(lang, code).to.include({ code, name, english, dir: 'ltr', live: false });
+      expect(lang, code).to.include({ code, name, english, dir: 'ltr', live: true, reference: true });
       expect(lang.name, code).to.equal(lang.name.normalize('NFC'));
-      expect(Boolean(lang.reference), code).to.equal(false);
       expect(Boolean(lang.plainNotice), code).to.equal(plainNotice);
       expect(Boolean(lang.textDigits), code).to.equal(false);
       expect(groups.LANGUAGE_GROUP_OF[code], code).to.equal(group);
       expect(groups.languageGroup(code), code).to.equal(group);
     }
+    // Norwegian macrolanguage tags resolve to Norwegian Bokmål (nb), never Nynorsk.
+    expect(languages.languageOfTag('no', ['en', 'nb'])).to.equal('nb');
+    expect(languages.languageOfTag('no-NO', ['en', 'nb'])).to.equal('nb');
+    expect(languages.languageOfTag('nb-NO', ['en', 'nb'])).to.equal('nb');
+    expect(languages.languageOfTag('nn-NO', ['en', 'nb'])).to.equal(null);
   });
 });
 
