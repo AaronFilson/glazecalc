@@ -6,7 +6,7 @@
   "invalid-loi": "«{material}» материалын LOI тоо байх ёстой",
   "invalid-molecular-weight": "«{material}» материалын молекул жин тоо байх ёстой",
   "no-oxides": "«{material}» материалд исэл алга",
-  "unknown-percentmole": "«{material}» материал ислээ хувиар эсвэл мольоор өгөх ёстой",
+  "unknown-percentmole": "«{material}» материал ислээ хувиар эсвэл молиор өгөх ёстой",
   "no-name": "Материал нэртэй байх ёстой",
   "no-analysis": "«{material}» материалд томьёо эсвэл шинжилгээ хэрэгтэй",
   "recipe-shape": "Жор нь '{ material, amount }' бүхий массив эсвэл хэмжээний map (зураглал) байх ёстой",

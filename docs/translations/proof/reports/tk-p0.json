@@ -1,0 +1,271 @@
+{
+  "language": "tk",
+  "model": "gemini-4",
+  "auditedAt": "2026-12-07",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.boronMidFireFix#175",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "omission",
+      "english": "Use just enough boron to melt; kaolin and silica steady it.",
+      "backTranslation": "Use enough boron to melt; kaolin and silica stabilize it.",
+      "translated": "Eretmek üçin ýeterlik bor ulanyň; kaolin we kremniý dioksidi ony durnuklaşdyrýar.",
+      "proposedFix": "Eretmek üçin diňe ýeterlik mukdarda bor ulanyň; kaolin we kremniý dioksidi ony durnuklaşdyrýar.",
+      "rationale": "In a high-boron warning, 'ýeterlik bor ulanyň' ('use enough boron') omits the restrictive 'just' ('only enough'). Adding 'diňe' preserves the intended warning not to add excess boron."
+    },
+    {
+      "id": "i18n-json:recipe:checks.zincChrome#197",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Zinc turns chrome greens brown and spoils chrome-tin pinks; Mason says no zinc with these stains. Leave the zinc out, or use a stain made for zinc glazes.",
+      "backTranslation": "Zinc turns chrome greens brown and ruins chrome-tin pinks; Mason says not to use zinc with these ceramic stains. Remove zinc or use a ceramic stain rated for zinc glazes.",
+      "translated": "Sink hromuň ýaşyl reňklerini goňur edýär we hrom-galaýy gülgüne reňklerini bozýar; Mason bu pigmentler bilen sink ulanmazlygy aýdýar. Sinki aýryň ýa-da sinkli syrçalar üçin niýetlenen taýýar keramiki pigmenti ulanyň.",
+      "proposedFix": "Sink hromuň ýaşyl reňklerini goňur edýär we hrom-galaýy gülgüne reňklerini bozýar; Mason bu taýýar keramiki pigmentler bilen sink ulanmazlygy aýdýar. Sinki aýryň ýa-da sinkli syrçalar üçin niýetlenen taýýar keramiki pigmenti ulanyň.",
+      "rationale": "docs/translations/tk.md §2.2 and §2.12 specify 'taýýar keramiki pigment' for 'stain' and restrict bare 'pigment' to English 'pigment'. The first mention ('bu pigmentler') should use 'bu taýýar keramiki pigmentler'."
+    },
+    {
+      "id": "i18n-json:records:low-hazard-nuisance-dust-avoid-breathing-kaq1hg#341",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "Low hazard nuisance dust; avoid breathing it.",
+      "backTranslation": "Low hazard, nuisance dust; avoid breathing it.",
+      "translated": "Howpy pes, rahatsyzlyk döredýän tozan; ony dem bilen içinize çekmekden saklanyň.",
+      "proposedFix": "Howpy pes, oňaýsyzlyk döredýän tozan; ony dem bilen içinize çekmekden saklanyň.",
+      "rationale": "'rahatsyzlyk' is a Turkishism (Turkish 'rahatsızlık'); natural Turkmen uses 'oňaýsyzlyk'."
+    },
+    {
+      "id": "i18n-json:records:a-calcium-borate-frit-with-one-awae2q#398",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A calcium borate frit with one CaO to one B2O3 and no silica or alumina; Dutch recipes call it ''calciumboraatfritte 3221''. It is a concentrated boron source, chemically like colemanite without the water. Sold by Keramikos, Cock Keramiek, Ve-Ka and De Beeldhouwwinkel.",
+      "backTranslation": "Silica-free and alumina-free calcium borate frit with a 1:1 ratio of CaO to B2O3; in Dutch recipes it is called «calciumboraatfritte 3221». It is a concentrated boron source [lit. boron concentrated source], chemically like anhydrous colemanite. Sold by Keramikos, Cock Keramiek, Ve-Ka, and De Beeldhouwwinkel.",
+      "translated": "Bir CaO-a bir B2O3 gatnaşykly, kremniý dioksidsiz we alýuminiý oksidsiz kalsiý borat frittasy; Niderlandlaryň reseptlerinde ol «calciumboraatfritte 3221» diýlip atlandyrylýar. Ol bor konsentrirlenen çeşmesi, himiki taýdan suwsuz kolemanit ýalydyr. Keramikos, Cock Keramiek, Ve-Ka we De Beeldhouwwinkel satýar.",
+      "proposedFix": "Bir CaO-a bir B2O3 gatnaşykly, kremniý dioksidsiz we alýuminiý oksidsiz kalsiý borat frittasy; Niderlandlaryň reseptlerinde ol «calciumboraatfritte 3221» diýlip atlandyrylýar. Ol boryň konsentrirlenen çeşmesi, himiki taýdan suwsuz kolemanit ýalydyr. Keramikos, Cock Keramiek, Ve-Ka we De Beeldhouwwinkel satýar.",
+      "rationale": "Missing genitive suffix in 'Ol bor konsentrirlenen çeşmesi'; because 'konsentrirlenen' intervenes before the possessed noun 'çeşmesi', Turkmen requires genitive 'boryň konsentrirlenen çeşmesi'."
+    },
+    {
+      "id": "i18n-json:records:lead-free-high-soda-high-expansion-4gjtqv#418",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Lead-free, high-soda, high-expansion frit with a little boron. It was Ferro Australia''s counterpart of US Frit 3110 and is named in many Australian recipes for copper turquoise, manganese purple and crackle glazes (Walker gives 980-1080°C, expansion 96 x10^-7). Walker Ceramics now supplies imported US Ferro 3110 in its place, and some shops still sell under the 4110 name, so check which frit you have.",
+      "backTranslation": "High-sodium, high-expansion lead-free frit with a little boron. It was Ferro Australia's equivalent to US Frit 3110 and appears in many Australian recipes for copper turquoise, manganese purple, and crackle glazes (Walker lists 980–1080 °C, expansion 96 x10^-7). Walker Ceramics now supplies US-imported Ferro 3110 in its place, while some shops still sell it under the name 4110, so check which frit you have.",
+      "translated": "Biraz borly, natriýe baý, giňelmesi ýokary gurşunsyz fritta. Ol Ferro Australia kompaniýasynyň ABŞ-nyň Frit 3110 frittasyna deňi bolupdyr we mis firuza, marganes benewşe we krakle syrçalary üçin köp awstraliýa reseptlerinde görkezilýär (Walker 980–1080 °C, giňelme 96 x10^-7 diýip görkezýär). Walker Ceramics häzir onuň ornuna ABŞ-dan getirilýän Ferro 3110 frittasyny berýär, käbir dükanlar bolsa henizem 4110 ady bilen satýar, şonuň üçin eliňizdäki frittanyň haýsydygyny barlaň.",
+      "proposedFix": "Biraz borly, natriýe baý, giňelmesi ýokary gurşunsyz fritta. Ol Ferro Australia kompaniýasynyň ABŞ-nyň Frit 3110 frittasyna deňi bolupdyr we mis piruza, marganes benewşe we krakle syrçalary üçin köp awstraliýa reseptlerinde görkezilýär (Walker 980–1080 °C, giňelme 96 x10^-7 diýip görkezýär). Walker Ceramics häzir onuň ornuna ABŞ-dan getirilýän Ferro 3110 frittasyny berýär, käbir dükanlar bolsa henizem 4110 ady bilen satýar, şonuň üçin eliňizdäki frittanyň haýsydygyny barlaň.",
+      "rationale": "'firuza' is inconsistent with the Turkmen spelling 'piruza' used elsewhere for turquoise (e.g. recipe:lead.copper and recipe:checks.alkali)."
+    },
+    {
+      "id": "i18n-json:records:raw-virginia-kyanite-concentrate-92-98-1btk0qv#441",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its bladed crystals interlock to boost green strength and irreversibly expand on converting to mullite around 1200–1450 °C, offsetting body shrinkage and improving thermal-shock resistance in sculpture, raku, flameware and kiln-wash recipes.",
+      "backTranslation": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2, with 2–8% quartz). Its blade-shaped crystals interlock to increase green strength and expand irreversibly when converting to mullite around 1200–1450 °C; this offsets body shrinkage and improves thermal shock resistance in sculpture, raku, ovenware, and kiln wash recipes.",
+      "translated": "Çig Wirjiniýa kianit konsentraty (92–98 % Al2O3·SiO2, 2–8 % kwars bilen). Onuň pyçak şekilli kristallary biri-birine girişip, çig önümiň berkligini artdyrýar we takmynan 1200–1450 °C temperaturada mullite öwrülende yzyna gaýtmaýan görnüşde giňelýär; bu heýkeltaraşlyk, raku, oda çydamly gap-gaç we tekje örtügi reseptlerinde massanyň kiçelmesini öwezini dolýar we termiki zarba durnuklylygy gowulandyrýar.",
+      "proposedFix": "Çig Wirjiniýa kianit konsentraty (92–98 % Al2O3·SiO2, 2–8 % kwars bilen). Onuň pyçak şekilli kristallary biri-birine girişip, çig önümiň berkligini artdyrýar we takmynan 1200–1450 °C temperaturada mullite öwrülende yzyna gaýtmaýan görnüşde giňelýär; bu heýkeltaraşlyk, raku, oda çydamly gap-gaç we tekje örtügi reseptlerinde massanyň kiçelmesiniň öwezini dolýar we termiki zarba durnuklylygy gowulandyrýar.",
+      "rationale": "Case agreement error in 'massanyň kiçelmesini öwezini dolýar': 'öwezini dolmak' governs the genitive ('kiçelmesiniň öwezini dolýar'), not the accusative ('kiçelmesini')."
+    },
+    {
+      "id": "i18n-json:records:potters-manganese-dioxide-is-ground-ore-72r27b#461",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Potters’ manganese dioxide is ground ore, typically about 75% MnO₂ with iron oxide, silica and alumina, so it gives only about 61% MnO. Loses oxygen in stages as it heats, to Mn₂O₃ at about 450–600 C and Mn₃O₄ at about 750–1100 C; the gas can cause bubbles. Browns, and purples in alkaline glazes; a flux once dissolved in the melt. Manganese fumes at high temperatures, so vent the kiln.",
+      "backTranslation": "Potters' manganese dioxide is ground ore, usually about 75% MnO₂ with iron oxide, silica, and alumina, so it yields only about 61% MnO. Loses oxygen in stages when heated: converts to Mn₂O₃ around 450–600 °C and to Mn₃O₄ around 750–1100 °C; this gas can cause blisters/bubbles. Gives browns, and purples in alkaline glazes; acts as a flux once dissolved in molten glaze. At high temperatures manganese volatilizes, so ventilate the kiln.",
+      "translated": "Küýzegärleriň marganes dioksidi üwelen magdan, adatça demir oksidi, kremniý dioksidi we alýuminiý oksidi bilen takmynan 75 % MnO₂, şonuň üçin ol diňe takmynan 61 % MnO berýär. Gyzdyrylanda tapgyrlaýyn kislorod ýitirýär: takmynan 450–600 °C temperaturada Mn₂O₃-e, takmynan 750–1100 °C temperaturada Mn₃O₄-e öwrülýär; bu gaz köpürjiklere sebäp bolup biler. Goňur reňkler, aşgarly syrçalarda benewşe reňkler berýär; eremiş syrçada ereýänden soň erediji. Ýokary temperaturalarda marganes buga öwrülýär, şonuň üçin peji howalandyryň.",
+      "proposedFix": "Küýzegärleriň marganes dioksidi üwelen magdan, adatça demir oksidi, kremniý dioksidi we alýuminiý oksidi bilen takmynan 75 % MnO₂, şonuň üçin ol diňe takmynan 61 % MnO berýär. Gyzdyrylanda tapgyrlaýyn kislorod ýitirýär: takmynan 450–600 °C temperaturada Mn₂O₃-e, takmynan 750–1100 °C temperaturada Mn₃O₄-e öwrülýär; bu gaz köpürjiklere sebäp bolup biler. Goňur reňkler, aşgarly syrçalarda benewşe reňkler berýär; eremiş syrçada eränden soň erediji. Ýokary temperaturalarda marganes buga öwrülýär, şonuň üçin peji howalandyryň.",
+      "rationale": "Ungrammatical verb form 'ereýänden soň' (present participle '-ýän' + '-den soň'); Turkmen 'once dissolved / after dissolving' requires the past participle 'eränden soň'."
+    },
+    {
+      "id": "i18n-json:records:not-classified-as-hazardous-lanxess-bayferrox-1qg631v#489",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "Not classified as hazardous (Lanxess Bayferrox 180 M data; red iron oxide pigment). Nuisance dust; older Laguna SDS notes about 4% amorphous silica.",
+      "backTranslation": "Not classified as hazardous (Lanxess Bayferrox 180 M data; red iron oxide pigment). Nuisance dust; an older Laguna safety data sheet notes about 4% amorphous silica.",
+      "translated": "Howply diýip klassifikasiýa edilmedik (Lanxess Bayferrox 180 M maglumatlary; gyzyl demir oksidi pigmenti). Rahatsyzlyk döredýän tozan; Laguna kompaniýasynyň köne howpsuzlyk maglumat sahypasynda takmynan 4 % amorf kremniý dioksidi bellenýär.",
+      "proposedFix": "Howply diýip klassifikasiýa edilmedik (Lanxess Bayferrox 180 M maglumatlary; gyzyl demir oksidi pigmenti). Oňaýsyzlyk döredýän tozan; Laguna kompaniýasynyň köne howpsuzlyk maglumat sahypasynda takmynan 4 % amorf kremniý dioksidi bellenýär.",
+      "rationale": "'Rahatsyzlyk' is a Turkishism (Turkish 'rahatsızlık'); natural Turkmen uses 'Oňaýsyzlyk'."
+    },
+    {
+      "id": "i18n-json:regions:tridymite-has-the-same-limit-as-1shcxmu#514",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Tridymite has the same limit as cristobalite: half the value for quartz. The Standards count a working week of 48 hours. Read in the Internet Archive''s copy of the Department of Labor and Employment''s own file, as its site could not be read.",
+      "backTranslation": "The tridymite limit is the same as cristobalite's: half the value for quartz. The standards assume a 48-hour workweek. Read from the Internet Archive copy of the Department of Labor and Employment's own file, because its website could not be read.",
+      "translated": "Tridimitiň çägi kristobalitiňki bilen deň: kwars üçin bahanyň ýarysy. Standartlar iş hepdesini 48 sagat hasaplaýar. Zähmet we iş bilen üpjünçilik departamentiniň öz faýlynyň Internet Archive-däki nusgasyndan okaldy, sebäbi onuň saýtyny okap bolmady.",
+      "proposedFix": "Tridimitiň çägi kristobalitiňki bilen deň: kwars üçin bahanyň ýarysy. Standartlar iş hepdesini 48 sagat hasaplaýar. Zähmet we iş bilen üpjünçilik departamentiniň öz faýlynyň Internet Archive saýtyndaky nusgasyndan okaldy, sebäbi onuň saýtyny okap bolmady.",
+      "rationale": "'Internet Archive-däki' attaches a Turkmen case suffix directly to an English proper name rather than inflecting a following generic noun ('Internet Archive saýtyndaky'), contrary to docs/translations/tk.md §1."
+    },
+    {
+      "id": "guide:home-safety:if-something-is-swallowed#829",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "> If a child or pet may have swallowed, breathed in or spilled a glaze material, call the poison line for your region now, even if they seem fine. Do not wait for symptoms. If someone is unconscious, not breathing, struggling to breathe or having a seizure, call the emergency number first.",
+      "backTranslation": "> If a child or pet may have swallowed, inhaled, or had a glaze material spilled on them, call your region's poison advice centre now, even if they appear fine. Do not wait for symptoms to appear. If someone is unconscious, not breathing, having difficulty breathing, or having a seizure, call the emergency number first.",
+      "translated": "> Çaga ýa-da öý haýwany syrça materialyny ýuwudan, dem bilen içine çeken ýa-da üstüne dökülen bolmagy mümkin bolsa, olaryň ýagdaýy gowy ýaly görünse-de, sebitiňiziň zäherlenme boýunça maslahat merkezine häzir jaň ediň. Alamatlaryň peýda bolmagyna garaşmaň. Eger kimdir biri huşsuz bolsa, dem almaýan bolsa, kynlyk bilen dem alýan bolsa ýa-da talwasa tutýan bolsa, ilki gyssagly kömek belgisine jaň ediň.",
+      "proposedFix": "> Çaga ýa-da öý haýwany syrça materialyny ýuwudan, dem bilen içine çeken ýa-da üstüne döken bolmagy mümkin bolsa, olaryň ýagdaýy gowy ýaly görünse-de, sebitiňiziň zäherlenme boýunça maslahat merkezine häzir jaň ediň. Alamatlaryň peýda bolmagyna garaşmaň. Eger kimdir biri huşsuz bolsa, dem almaýan bolsa, kynlyk bilen dem alýan bolsa ýa-da talwasa tutýan bolsa, ilki gyssagly kömek belgisine jaň ediň.",
+      "rationale": "The accusative object 'syrça materialyny' cannot be governed by the passive participle 'dökülen'; changing to active 'döken' fixes the syntax and matches 'spilled a glaze material'."
+    },
+    {
+      "id": "guide:home-safety:pets#834",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "- Birds and small mammals (rabbits, guinea pigs, hamsters) share the household air. Keep them in a far room with the door shut while you handle dry materials and while the kiln fires.",
+      "backTranslation": "- Birds and small mammals (rabbits, guinea pigs, hamsters) share the home's air. Keep them in a distant room with the door closed while you work with dry materials and while the kiln is firing.",
+      "translated": "- Guşlar we kiçi süýdemdirijiler (towşanlar, deňiz doňuzjyklary, hamýaklar) öýüň howasyny bile dem alýar. Gury materiallar bilen işleýän wagtyňyz we peç bişirýärkä olary gapysy ýapyk, uzakdaky otagda saklaň.",
+      "proposedFix": "- Guşlar we kiçi süýdemdirijiler (towşanlar, deňiz doňuzjyklary, homýaklar) öýüň howasyny bile dem alýar. Gury materiallar bilen işleýän wagtyňyz we peç bişirýärkä olary gapysy ýapyk, uzakdaky otagda saklaň.",
+      "rationale": "Orthographic spelling of the loanword in Turkmen preserves 'o' ('homýaklar', not phonetic 'hamýaklar')."
+    },
+    {
+      "id": "guide:home-safety:handmade-ware#836",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "## Handmade ware on the family table {#handmade-ware}",
+      "backTranslation": "## Homemade ware on the family table {#handmade-ware}",
+      "translated": "## Öýde ýasalan gaplar maşgala saçagynda {#handmade-ware}",
+      "proposedFix": "## El bilen ýasalan gaplar maşgala saçagynda {#handmade-ware}",
+      "rationale": "'Öýde ýasalan' means 'homemade' rather than 'handmade' ('El bilen ýasalan', as used later in the same section); the section covers handmade pottery from any source, not only home-made ware."
+    },
+    {
+      "id": "guide:safe-mixing:respirators#841",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A **respirator** is a mask certified to filter fine particles from the air you breathe. It works only when it seals to your face, and it backs up good habits rather than replacing them.",
+      "backTranslation": "A **respirator** is a mask certified to filter fine particles from the air you breathe. It only works when it fits tightly to your face, and rather than replacing good habits, it protects in addition to them.",
+      "translated": "**Respirator** — dem alýan howaňyzdan inçe bölejikleri süzmek üçin sertifikatlaşdyrylan maska. Ol diňe ýüzüňize dykyz oturanda işleýär we gowy endikleriň ornuny tutman, olary goşmaça goraýar.",
+      "proposedFix": "**Respirator** — dem alýan howaňyzdan inçe bölejikleri süzmek üçin sertifikatlaşdyrylan maska. Ol diňe ýüzüňize dykyz oturanda işleýär we gowy endikleriň ornuny tutman, olaryň üstüni ýetirýär.",
+      "rationale": "'olary goşmaça goraýar' literally reads as 'protects the good habits' rather than 'backs them up / supplements them' ('olaryň üstüni ýetirýär')."
+    },
+    {
+      "id": "guide:safe-mixing:respirators#841",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "- A dust respirator \"will not protect you against gases, vapors\" (OSHA), so it does nothing for kiln fumes.",
+      "backTranslation": "- A dust respirator \"does not protect against gases, vapours\" (OSHA), so it provides no protection at all against gases and fumes coming from a kiln.",
+      "translated": "- Tozan respiratory «gazlardan, buglardan goramaýar» (OSHA), şonuň üçin ol peçden çykýan gazlardan we buglardan hiç zat goramaýar.",
+      "proposedFix": "- Tozan respiratory «gazlardan, buglardan goramaýar» (OSHA), şonuň üçin ol peçden çykýan gazlardan we buglardan asla goramaýar.",
+      "rationale": "'hiç zat goramaýar' is ungrammatical with ablative 'gazlardan we buglardan'; 'asla goramaýar' ('does not protect at all') is idiomatic Turkmen."
+    },
+    {
+      "id": "guide:safe-mixing:cleaning#842",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "- **No eating, drinking or smoking in the studio.** As Digitalfire puts it, \"one should not confuse barium carbonate with table sugar when preparing coffee\". Label every container.",
+      "backTranslation": "- **Do not eat, drink, or smoke in the studio.** As the Digitalfire site says, \"you must not confuse barium carbonate with table sugar when making coffee.\" Stick a label on every container.",
+      "translated": "- **Ussahanada iýmäň, içmäň we çilim çekmäň.** Digitalfire saýtynyň aýdyşy ýaly, «kofe taýýarlanyňyzda bariý karbonatyny stol şekeri bilen bulaşdyrmaly däl». Her gaba ýarlyk ýapyşdyryň.",
+      "proposedFix": "- **Ussahanada iýmäň, içmäň we çilim çekmäň.** Digitalfire saýtynyň aýdyşy ýaly, «kofe taýýarlanyňyzda bariý karbonatyny stol şekeri bilen bulaşdyrmazlyk maslahat berilýär». Her gaba ýarlyk ýapyşdyryň.",
+      "rationale": "Uses bare '-maly däl' ('bulaşdyrmaly däl') for 'should not', contrary to docs/translations/tk.md §1 ('-maly/-meli' is never used bare for should/must; 'should not' → '-mazlyk maslahat berilýär'). Minor because the quote is an obvious safety warning and strengthening it does not weaken safety."
+    },
+    {
+      "id": "guide:safe-mixing:extraction-and-spraying#843",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "- Use a turntable in the booth, wear nitrile gloves and a respirator, and clean the booth and its filter before overspray dries.",
+      "backTranslation": "- Use a turntable in the booth, wear nitrile gloves and a respirator, and clean the booth and its filter before overspray dries.",
+      "translated": "- Kamerada aýlanýan stol ulanyň, nitril ellik we respirator dakyň, kamerany we onuň süzgüjini gapdala sepilen syrça guramanka arassalaň.",
+      "proposedFix": "- Kamerada aýlanýan stol ulanyň, nitril ellik geýiň we respirator dakyň, kamerany we onuň süzgüjini gapdala sepilen syrça guramanka arassalaň.",
+      "rationale": "In Turkmen, gloves collocate with 'geýmek' ('ellik geýiň') while respirators take 'dakmak' ('respirator dakyň'), matching docs/translations/tk.md §1 and the other guides."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#844",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Lead is \"especially hazardous\", the University of Utah says, because it \"vaporizes at a relatively low temperature\": fired to stoneware temperatures, \"the lead will vaporize\".",
+      "backTranslation": "According to the University of Utah, lead is \"particularly hazardous\" because it \"turns into vapour at relatively low temperatures\": when fired to stoneware temperatures, \"lead turns into vapour.\"",
+      "translated": "Ýuta uniwersitetiniň aýtmagyna görä, gurşun «aýratyn howplydyr», sebäbi ol «deňeşdirme pes temperaturada buga öwrülýär»: daş keramikanyň temperaturasyna çenli bişirilende «gurşun buga öwrülýär».",
+      "proposedFix": "Ýuta uniwersitetiniň aýtmagyna görä, gurşun «aýratyn howplydyr», sebäbi ol «deňeşdirilende pes temperaturada buga öwrülýär»: daş keramikanyň temperaturasyna çenli bişirilende «gurşun buga öwrülýär».",
+      "rationale": "'deňeşdirme' is a noun ('comparison') used ungrammatically as an adverb; 'deňeşdirilende pes temperaturada' ('at a comparatively/relatively low temperature') is grammatical Turkmen."
+    },
+    {
+      "id": "guide:safe-mixing:gloves-and-eyes#846",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Shade 3 falls within both; go darker if spots appear in your vision.",
+      "backTranslation": "Shade 3 falls within both; if spots appear in your eyes, choose a darker one.",
+      "translated": "3 garaňkylyk derejesi ikisiniň hem içine düşýär; gözüňizde tegmiller peýda bolsa, has garaňkysyny saýlaň.",
+      "proposedFix": "Garaňkylyk derejesi 3 ikisiniň hem içine düşýär; gözüňizde tegmiller peýda bolsa, has garaňkysyny saýlaň.",
+      "rationale": "docs/translations/tk.md §2.7 standardizes 'shade 3' as 'garaňkylyk derejesi 3' (as used in home-safety), rather than '3 garaňkylyk derejesi'."
+    },
+    {
+      "id": "famous-glaze:albany-slip:safety#852",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Raw Albany Slip contains free crystalline silica (quartz). Avoid breathing dry dust: mix wet or wear a fitted particulate respirator when weighing dry clay. The fired glaze is lead-free and barium-free.",
+      "backTranslation": "Raw Albany Slip material contains free crystalline silica (quartz). Avoid inhaling dry dust: mix wet or wear a tight-fitting particulate-filtering respirator when weighing dry clay. The fired glaze is lead-free and barium-free.",
+      "translated": "Çig Albany Slip materialynda erkin kristal kremniý dioksidi (kwars) bar. Gury tozany dem bilen içinize çekmekden gaça duruň: çygly garyşdyryň ýa-da gury toýny çekeniňizde ýüze dykyz oturýan bölejik süzýän respirator dakyň. Bişirilen syrça gurşunsyz we bariýsyz.",
+      "proposedFix": "Çig Albany Slip materialynda erkin kristal kremniý dioksidi (kwars) bar. Gury tozany dem bilen içinize çekmekden gaça duruň: çygly garyşdyryň ýa-da gury toýny çekeniňizde ýüze dykyz oturýan bölejik süzýän respirator dakyň. Bişirilen syrça gurşunsyz we bariýsiz.",
+      "rationale": "Turkmen front-vowel harmony after 'bariý' takes '-siz' ('bariýsiz', as in home-safety), not '-syz'."
+    },
+    {
+      "id": "famous-glaze:bangladesh-porcelain-clear:safety#853",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Export porcelain clear glazes represented by Digitalfire G2926B are completely lead-free and cadmium-free for food-contact tableware. Raw nepheline syenite, kaolin, wollastonite, and 325-mesh silica contain respirable crystalline silica dust; mix slurries wet and wear a particulate respirator when weighing dry materials.",
+      "backTranslation": "Clear export porcelain glazes represented by Digitalfire G2926B glaze are completely lead-free and cadmium-free for food-contact dinnerware. Raw nepheline syenite, kaolin, wollastonite, and 325 mesh quartz contain respirable crystalline silica dust; mix liquid glazes wet and wear a particulate-filtering respirator when weighing dry materials.",
+      "translated": "Digitalfire G2926B syrçasy bilen görkezilen eksport farforynyň dury syrçalary iýmit degýän nahar gaplary üçin doly gurşunsyz we kadmiýsyz. Çig nefelin siýenitde, kaolinde, wollastonitde we 325 mesh kwarsda öýkene ýetýän kristal kremniý dioksidi tozany bar; suwuk syrçalary çygly garyşdyryň we gury materiallary çekeniňizde bölejik süzýän respirator dakyň.",
+      "proposedFix": "Digitalfire G2926B syrçasy bilen görkezilen eksport farforynyň dury syrçalary iýmit degýän nahar gaplary üçin doly gurşunsyz we kadmiýsiz. Çig nefelin siýenitde, kaolinde, wollastonitde we 325 mesh kwarsda öýkene ýetýän kristal kremniý dioksidi tozany bar; suwuk syrçalary çygly garyşdyryň we gury materiallary çekeniňizde bölejik süzýän respirator dakyň.",
+      "rationale": "Turkmen front-vowel harmony after 'kadmiý' takes '-siz' ('kadmiýsiz'), not '-syz'."
+    },
+    {
+      "id": "famous-glaze:porcelanato-matte:safety#866",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, rated ISO 10545-13 class GLA–GHA for acid and alkali resistance. Colonial heritage azulejos from Luso-Brazilian buildings contained lead-tin glazes and are decorative architectural wares. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "backTranslation": "Modern Brazilian porcelanato glazes such as VMG 205 are completely lead-free and cadmium-free, belonging to class GLA–GHA of the ISO 10545-13 standard for acid and alkali resistance. Colonial heritage azulejos on Luso-Brazilian buildings had lead-tin glazes and are decorative architectural pieces. Wear dust protection when weighing raw feldspar, wollastonite, kaolin, and zinc oxide.",
+      "translated": "VMG 205 ýaly häzirki zaman Braziliýa porcelanato syrçalary doly gurşunsyz we kadmiýsyz, kislota we aşgar çydamlylygy boýunça ISO 10545-13 standartynyň GLA–GHA klasyna degişli. Luzo-braziliýa binalaryndaky kolonial döwrüň miras azulejolarynda gurşun-galaýyly syrçalar bolupdyr we olar bezeg üçin binagärlik önümleridir. Çig dala şpatyny, wollastoniti, kaolini we sink oksidini çekeniňizde tozandan goraýan serişde dakyň.",
+      "proposedFix": "VMG 205 ýaly häzirki zaman Braziliýa porcelanato syrçalary doly gurşunsyz we kadmiýsiz, kislota we aşgar çydamlylygy boýunça ISO 10545-13 standartynyň GLA–GHA klasyna degişli. Luzo-braziliýa binalaryndaky kolonial döwrüň miras azulejolarynda gurşun-galaýyly syrçalar bolupdyr we olar bezeg üçin binagärlik önümleridir. Çig dala şpatyny, wollastoniti, kaolini we sink oksidini çekeniňizde tozandan goraýan serişde dakyň.",
+      "rationale": "Turkmen front-vowel harmony after 'kadmiý' takes '-siz' ('kadmiýsiz'), not '-syz'."
+    },
+    {
+      "id": "mail:mail:CONFIRM_CHANGE.text#876",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone (hopefully you) asked to use {account} as the email for their Glazecalc account.\n\nTo make the change, open this link within {hours} hours:\n\n{link}\n\nThe link works once, and every device that was signed in will be signed out. If you did not ask for this, ignore this email; nothing will change.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone (hopefully you) requested to use {account} as the email for their Glazecalc account.\n\nOpen this link within {hours} hours to make the change:\n\n{link}\n\nThe link works once and all signed-in devices will be signed out. If you did not request this, ignore this message; nothing will change.\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Kimdir biri (umyt edýäris, siz) {account} salgysyny öz Glazecalc hasabynyň e-poçtasy hökmünde ulanmagy sorady.\n\nÜýtgetmäni etmek üçin bu salgylanmany {hours} sagadyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär we hasaba girilen ähli enjamlar hasapdan çykarylar. Eger muny siz soramadyk bolsaňyz, bu haty äsgermezlik ediň; hiç zat üýtgemez.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Kimdir biri (umyt edýäris, siz) {account} salgysyny öz Glazecalc hasabynyň e-poçtasy hökmünde ulanmagy sorady.\n\nÜýtgetmäni etmek üçin bu salgylanmany {hours} sagadyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär we hasaba girilen ähli enjamlar hasapdan çykarylar. Eger muny siz soramadyk bolsaňyz, bu hata üns bermäň; hiç zat üýtgemez.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'äsgermezlik etmek' means 'to disrespect/scorn' rather than 'to disregard an email'; idiomatic Turkmen for 'ignore this email' is 'bu hata üns bermäň'."
+    },
+    {
+      "id": "mail:mail:RESET.text#912",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone (hopefully you) asked to reset the password for the Glazecalc account {account}.\n\nTo choose a new password, open this link within {minutes} minutes:\n\n{link}\n\nThe link works once. If you did not ask for this, ignore this email; your password stays the same.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone (hopefully you) requested to reset the password for the {account} account on Glazecalc.\n\nOpen this link within {minutes} minutes to choose a new password:\n\n{link}\n\nThe link works once. If you did not request this, ignore this message; your password does not change.\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Kimdir biri (umyt edýäris, siz) Glazecalc programmasyndaky {account} hasabynyň açar sözüni täzeden düzmegi sorady.\n\nTäze açar sözüni saýlamak üçin bu salgylanmany {minutes} minudyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär. Eger muny siz soramadyk bolsaňyz, bu haty äsgermezlik ediň; açar sözüňiz üýtgemeýär.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Kimdir biri (umyt edýäris, siz) Glazecalc programmasyndaky {account} hasabynyň açar sözüni täzeden düzmegi sorady.\n\nTäze açar sözüni saýlamak üçin bu salgylanmany {minutes} minudyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär. Eger muny siz soramadyk bolsaňyz, bu hata üns bermäň; açar sözüňiz üýtgemeýär.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'äsgermezlik etmek' means 'to disrespect/scorn' rather than 'to disregard an email'; idiomatic Turkmen for 'ignore this email' is 'bu hata üns bermäň'."
+    },
+    {
+      "id": "mail:mail:VERIFY.text#929",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Someone (hopefully you) made a Glazecalc account with the address {account}.\n\nTo confirm that this address is yours, open this link within {hours} hours:\n\n{link}\n\nThe link works once. If you did not make an account, ignore this email; nothing else will be sent to you unless you ask for it.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone (hopefully you) created a Glazecalc account with {account}.\n\nOpen this link within {hours} hours to confirm this address is yours:\n\n{link}\n\nThe link works once. If you did not create an account, ignore this message; nothing else will be sent to you unless you ask.\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Kimdir biri (umyt edýäris, siz) {account} salgysy bilen Glazecalc hasabyny döretdi.\n\nBu salgynyň siziňkidigini tassyklamak üçin bu salgylanmany {hours} sagadyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär. Eger hasap döretmedik bolsaňyz, bu haty äsgermezlik ediň; özüňiz soramasaňyz, size başga hiç zat iberilmez.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Kimdir biri (umyt edýäris, siz) {account} salgysy bilen Glazecalc hasabyny döretdi.\n\nBu salgynyň siziňkidigini tassyklamak üçin bu salgylanmany {hours} sagadyň dowamynda açyň:\n\n{link}\n\nSalgylanma bir gezek işleýär. Eger hasap döretmedik bolsaňyz, bu hata üns bermäň; özüňiz soramasaňyz, size başga hiç zat iberilmez.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "'äsgermezlik etmek' means 'to disrespect/scorn' rather than 'to disregard an email'; idiomatic Turkmen for 'ignore this email' is 'bu hata üns bermäň'."
+    }
+  ]
+}

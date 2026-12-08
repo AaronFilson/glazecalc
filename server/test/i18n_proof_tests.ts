@@ -348,6 +348,65 @@ describe('4-tier translation proofing system', () => {
       expect(auditLanguage('hy', { root: tmp }).falseFriends).to.have.length(1);
       expect(auditLanguage('lg', { root: tmp }).falseFriends).to.have.length(2);
     });
+
+    it('checks Round 19 contamination (nb/tk/ky/mk) and negation markers across all 8 languages', () => {
+      mkdirSync(path.join(tmp, 'client', 'public', 'i18n', 'safety'), { recursive: true });
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'en.json'),
+        JSON.stringify({
+          nbContam: 'Bisque firing at cone 04.',
+          tkContam: 'Glaze dust is harmful.',
+          tkSeizure: 'Call emergency services if they have a seizure.',
+          kyContam: 'Wear a respirator when mixing dry glaze.',
+          mkContam: 'Fire the glaze in a kiln at 5 percent.'
+        })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'nb.json'),
+        JSON.stringify({ nbContam: 'Forglødning ved kjegle 04.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'tk.json'),
+        JSON.stringify({
+          tkContam: 'Sırça tozanı zyýanly.',
+          tkSeizure: 'Gyzma tutmasy bolsa tiz kömege jaň ediň.'
+        })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'ky.json'),
+        JSON.stringify({ kyContam: 'Құрғақ глазурь араластырганда респиратор тагыңыз.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'mk.json'),
+        JSON.stringify({ mkContam: 'Печете ја глазурата во рерна на 5 проценат.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'safety', 'en.json'),
+        JSON.stringify({ 'never-dry-sweep-r19': 'Never sweep dry dust.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'safety', 'nb.json'),
+        JSON.stringify({ 'never-dry-sweep-r19': 'Fei tørt støv.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'safety', 'ka.json'),
+        JSON.stringify({ 'never-dry-sweep-r19': 'არასოდეს დაგავოთ მშრალი მტვერი.' })
+      );
+      writeFileSync(
+        path.join(tmp, 'client', 'public', 'i18n', 'safety', 'mn.json'),
+        JSON.stringify({ 'never-dry-sweep-r19': 'Хуурай тоосыг хэзээ ч шүүрдэж болохгүй.' })
+      );
+
+      expect(auditLanguage('nb', { root: tmp }).contamination).to.have.length(1);
+      expect(auditLanguage('tk', { root: tmp }).contamination).to.have.length(1);
+      expect(auditLanguage('tk', { root: tmp }).falseFriends).to.have.length(1);
+      expect(auditLanguage('ky', { root: tmp }).contamination).to.have.length(1);
+      expect(auditLanguage('mk', { root: tmp }).contamination).to.have.length(1);
+      expect(auditLanguage('mk', { root: tmp }).falseFriends).to.have.length(1);
+      expect(auditLanguage('nb', { root: tmp }).negationWarnings).to.have.length(1);
+      expect(auditLanguage('ka', { root: tmp }).negationWarnings).to.eql([]);
+      expect(auditLanguage('mn', { root: tmp }).negationWarnings).to.eql([]);
+    });
   });
 
   describe('Tier 3 semantic bundles and Tier 4 ledger/review packets', () => {

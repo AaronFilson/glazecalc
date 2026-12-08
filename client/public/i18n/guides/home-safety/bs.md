@@ -138,7 +138,7 @@ Glazecalc drži olovo isključenim, osim ako ga sami ne odaberete u [postavkama]
 
 ### Šta se zna
 
-Pet Poison Helpline kaže: „Olovo je otrovno za sve vrste, ali mlade i/ili pothranjene životinje su pod najvećim rizikom od trovanja”, sa znakovima kao što su povraćanje, proliv, odbijanje hrane, teturanje, napadi grčeva i sljepoća. Jedan veterinarski prikaz slučaja opisuje psa koji je pojeo prskalice s barij-nitratom (rastvorljivom soli barija, koja nije sirovina za glazure): pojavili su se iznenadna slabost, slinjenje i nepravilan rad srca, a pas se oporavio uz veterinarsko liječenje. Ptice su poseban slučaj: veterinar s Univerziteta Illinois objašnjava da „Ptice imaju vrlo složen i izuzetno efikasan dišni sistem, zbog čega su posebno osjetljive na udisanje isparenja i aerosola.”
+Pet Poison Helpline kaže: „Olovo je otrovno za sve vrste, ali mlade i/ili pothranjene životinje su pod najvećim rizikom od trovanja”, sa znakovima kao što su povraćanje, proliv, odbijanje hrane, teturanje, napadi grčeva i sljepoća. Jedan veterinarski prikaz slučaja opisuje psa koji je pojeo prskalice s barij-nitratom (rastvorljivom soli barija, koja nije sirovina za glazure): pojavili su se iznenadna slabost, slinjenje i nepravilan rad srca, a pas se oporavio uz veterinarsko liječenje. Ptice su poseban slučaj: veterinar s Univerziteta Illinois objašnjava da „Ptice imaju vrlo složen i izuzetno efikasan disajni sistem, zbog čega su posebno osjetljive na udisanje isparenja i aerosola.”
 
 ### Pravila zdravog razuma
 
@@ -155,7 +155,7 @@ Ako je ljubimac možda pojeo ili popio nešto iz radionice ili pokazuje znakove 
 
 ### Spolja se zagrije dovoljno da opeče
 
-Jedna britanska školska procjena rizika kaže da se vanjska strana peći „može zagrijati do 160 °C, a možda i više” (oko 320 °F), a jedan školski vodič za peći navodi metalne obruče zagrijane do 460 °F (oko 240 °C). Skutt, proizvođač peći, preporučuje prostoriju za peć koja se može zaključati pred djecom i ljubimcima. Gdje se prostorija ne može zaključati, školski vodič predlaže pregradu, na primjer zaštitni paravan za peć.
+Jedna britanska školska procjena rizika kaže da se vanjska strana peći „može zagrijati do 160 °C, a možda i više” (oko 320 °F), a jedna školska brošura za peći navodi metalne obruče zagrijane do 460 °F (oko 240 °C). Skutt, proizvođač peći, preporučuje prostoriju za peć koja se može zaključati pred djecom i ljubimcima. Gdje se prostorija ne može zaključati, školska brošura predlaže pregradu, na primjer zaštitni paravan za peć.
 
 Mala djeca i ljubimci ne mogu razumjeti znak upozorenja. Predlažemo da ih dok peć peče i dok se hladi držite iza zaključanih vrata ili pregrade, a za sve ostale postavite znak upozorenja.
 

@@ -1,0 +1,95 @@
+{
+  "language": "nb",
+  "model": "gemini-4",
+  "auditedAt": "2026-12-07",
+  "findings": [
+    {
+      "id": "i18n-json:records:historical-a-local-ash-chestnut-prunings-w3prns#439",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Historical, a local ash: chestnut prunings burnt in Kasama, Ibaraki, then washed by soaking in water and changing the water each time it settled. This is one of six samples (sample E, a semi-quantitative XRF analysis). Across the six, CaO ran from 38.6% to 47.1% and SiO₂ from 3.4% to 9.9%, the extra silica from soil picked up with the ash. It is not sold.",
+      "backTranslation": "Historical, a local ash: pruning twigs from chestnut trees burned in Kasama, Ibaraki, and then washed by soaking in water, where the water was changed each time the ash had settled. This is one of six samples (sample E, a semi-quantitative XRF analysis). In the six samples CaO varied from 38.6% to 47.1% and SiO₂ from 3.4% to 9.9%, where the extra silica comes from soil that came along with the ash. It is not sold.",
+      "translated": "Historisk, en lokal aske: beskjæringskvist fra kastanjetrær brent i Kasama, Ibaraki, og deretter vasket ved bløtlegging i vann, der vannet ble skiftet hver gang asken hadde bunnfelt seg. Dette er én av seks prøver (prøve E, en semikvantitativ XRF-analyse). I de seks prøvene varierte CaO fra 38,6 % til 47,1 % og SiO₂ fra 3,4 % til 9,9 %, der den ekstra silisiumdioksiden kommer fra jord som fulgte med asken. Den selges ikke.",
+      "proposedFix": "Historisk, en lokal aske: beskjæringskvist fra kastanjetrær brent i Kasama, Ibaraki, og deretter vasket ved bløtlegging i vann, der vannet ble skiftet hver gang asken hadde bunnfelt seg. Dette er én av seks prøver (prøve E, en semikvantitativ XRF-analyse). I de seks prøvene varierte CaO fra 38,6 % til 47,1 % og SiO₂ fra 3,4 % til 9,9 %, der det ekstra silisiumdioksidet kommer fra jord som fulgte med asken. Den selges ikke.",
+      "rationale": "'silisiumdioksid' is strictly neuter (et) in Norwegian Bokmål and docs/translations/nb.md §2.1–2.2 ('det ekstra silisiumdioksidet', not 'den ekstra silisiumdioksiden')."
+    },
+    {
+      "id": "i18n-json:records:fine-silicon-carbide-about-600-mesh-vaazcr#486",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Fine silicon carbide (about 600 mesh, FFF) gives local reduction in oxidation firings, for example copper reds; larger amounts or coarser grits make bubbly, cratered surfaces. It is left out of the chemistry, though fully burnt it would turn into about 1.5 times its weight of silica.",
+      "backTranslation": "Fine silicon carbide (about 600 mesh, FFF) gives local reduction in oxidizing firing, for example for copper red; larger amounts or coarser grains give bubbly, crater-filled surfaces. It is kept out of the chemistry, even though when completely burned it would turn into about 1.5 times its own weight in silica.",
+      "translated": "Fin silisiumkarbid (omtrent 600 mesh, FFF) gir lokal reduksjon ved oksiderende brenning, for eksempel for kobberrødt; større mengder eller grovere korn gir boblete, kraterfylte overflater. Det holdes utenfor kjemien, selv om det fullstendig forbrent ville blitt til omtrent 1,5 ganger sin egen vekt i silisiumdioksid.",
+      "proposedFix": "Fint silisiumkarbid (omtrent 600 mesh, FFF) gir lokal reduksjon ved oksiderende brenning, for eksempel for kobberrødt; større mengder eller grovere korn gir boblete, kraterfylte overflater. Det holdes utenfor kjemien, selv om det fullstendig forbrent ville blitt til omtrent 1,5 ganger sin egen vekt i silisiumdioksid.",
+      "rationale": "Gender disagreement across sentences: 'Fin silisiumkarbid' (masculine) is followed by neuter 'Det' / 'det'; using 'Fint silisiumkarbid' restores agreement."
+    },
+    {
+      "id": "i18n-json:regions:disposable-dust-masks-in-taiwan-are-13vqure#509",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Disposable dust masks in Taiwan are graded under the national standard CNS 14755 (拋棄式防塵口罩).",
+      "backTranslation": "Disposable dust masks in Taiwan are classified under the national standard CNS 14755 (拋棄式防塵口罩).",
+      "translated": "Engangs støvmasker i Taiwan klassifiseres etter den nasjonale standarden CNS 14755 (拋棄式防塵口罩).",
+      "proposedFix": "Engangsstøvmasker i Taiwan klassifiseres etter den nasjonale standarden CNS 14755 (拋棄式防塵口罩).",
+      "rationale": "Split compound (særskriving) 'Engangs støvmasker'; Norwegian Bokmål and docs/translations/nb.md §1 write compounds solid ('Engangsstøvmasker', cf. 'engangsmasker' elsewhere in regions/nb.json)."
+    },
+    {
+      "id": "i18n-json:safety:8-30-to-1-30-the-17egcv6#724",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "8:30 to 1:30 the next morning, every day",
+      "backTranslation": "8:30 to 1:30 the next night [lit. neste natt], all days",
+      "translated": "8:30 til 1:30 neste natt, alle dager",
+      "proposedFix": "08:30 til 01:30 natten etter, alle dager",
+      "rationale": "'neste natt' is slightly awkward/ambiguous for 'the next morning' (01:30 past midnight), and docs/translations/nb.md §1 specifies leading-zero 24-hour clock format (08:30, 01:30)."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\", and the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection. Infrared can damage the lens of the eye and lead to cataracts, and long gazing can injure the retina. Sunglasses and didymium glasses do not block it.",
+      "backTranslation": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\", and Ceramic Arts Network says you should always wear eye protection when looking into a kiln above this temperature. Infrared light can damage the lens of the eye and lead to cataracts, and prolonged staring can damage the retina. Sunglasses and didymium glasses do not block it.",
+      "translated": "Infrarødt lys, som du ikke kan se, «starter ved 752°F (400°C)», og Ceramic Arts Network sier at du alltid bør bruke øyevern når du ser inn i en ovn over denne temperaturen. Infrarødt lys kan skade øyelinsen og føre til grå stær, og lang stirring kan skade netthinnen. Solbriller og didymiumbriller blokkerer det ikke.",
+      "proposedFix": "Infrarødt lys, som du ikke kan se, «starter ved 752 °F (400 °C)», og Ceramic Arts Network sier at du alltid bør bruke øyevern når du ser inn i en ovn over denne temperaturen. Infrarødt lys kan skade øyelinsen og føre til grå stær, og lang stirring kan skade netthinnen. Solbriller og didymiumbriller blokkerer det ikke.",
+      "rationale": "docs/translations/nb.md §1 requires a space before every unit («Space before % and every unit: 5 %, 1222 °C»); all other temperatures in this section use a space («160 °C», «320 °F»)."
+    },
+    {
+      "id": "guide:safe-mixing:habits#840",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "- **Choose safer recipes.** HSE suggests \"glazes that contain less crystalline silica\". Digitalfire suggests a **frit** (factory-made glass ground to powder, which dissolves far less than raw materials) in place of raw barium carbonate, and a **stain** (a manufactured ceramic color) in place of large amounts of manganese, cobalt or nickel for blacks.",
+      "backTranslation": "- **Choose safer recipes.** HSE suggests \"glazes that contain less crystalline silica\". Digitalfire suggests a **frit**{{en: frit}} (factory-made glass ground to powder, which dissolves far less than raw materials) instead of raw barium carbonate, and a **stain**{{en: stain}} (a factory-produced ceramic color) instead of large amounts of manganese, cobalt, or nickel for black glazes.",
+      "translated": "- **Velg tryggere oppskrifter.** HSE foreslår «glasurer som inneholder mindre krystallinsk silika». Digitalfire foreslår en **fritte**{{en: frit}} (fabrikklaget glass malt til pulver, som løses opp langt mindre enn rå råvarer) i stedet for rått bariumkarbonat, og et **fargelegeme**{{en: stain}} (en fabrikkprodusert keramisk farge) i stedet for store mengder mangan, kobolt eller nikkel til svarte glasurer.",
+      "proposedFix": "- **Velg tryggere oppskrifter.** HSE foreslår «glasurer som inneholder mindre krystallinsk silika». Digitalfire foreslår en **fritte**{{en: frit}} (fabrikklaget glass malt til pulver, som løses opp langt mindre enn ubehandlede råvarer) i stedet for rått bariumkarbonat, og et **fargelegeme**{{en: stain}} (en fabrikkprodusert keramisk farge) i stedet for store mengder mangan, kobolt eller nikkel til svarte glasurer.",
+      "rationale": "«rå råvarer» is tautological («raw raw materials»); «ubehandlede råvarer» cleanly contrasts raw materials with factory-melted glass frit."
+    },
+    {
+      "id": "famous-glaze:jaipur-blue-pottery:safety#859",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Pre-reform traditional Jaipur glazes contained toxic lead oxide (PbO) and are unsafe for food or drink; use only verified lead-free formulations on utilitarian ware, and leach-test copper- or cobalt-decorated pieces before food contact. Borax, boric acid, and potassium nitrate (Niter) are water-soluble and traditionally pre-melted into a quenched glass frit before grinding; wear eye protection, gloves, and a respirator against silica and borate dust.",
+      "backTranslation": "Traditional pre-reform Jaipur glazes contained toxic lead oxide (PbO) and are not safe for food or drink. Use only verified lead-free formulations on functional ware, and test pieces decorated with copper or cobalt for leaching before they come into contact with food. Borax, boric acid, and potassium nitrate (saltpeter) are water-soluble and are traditionally melted first into a quenched glass frit before grinding [lit. maling, which can also mean painting]. Wear eye protection, gloves, and a respirator against silica and borate dust.",
+      "translated": "Tradisjonelle Jaipur-glasurer fra før reformen inneholdt giftig blyoksid (PbO) og er ikke trygge for mat eller drikke. Bruk bare verifiserte blyfrie sammensetninger på bruksgods, og test gjenstander dekorert med kobber eller kobolt for utlekking før de kommer i kontakt med mat. Boraks, borsyre og kaliumnitrat (salpeter) er vannløselige og smeltes tradisjonelt først til en bråkjølt glassfritte før maling. Bruk øyevern, hansker og åndedrettsvern mot silika- og boratstøv.",
+      "proposedFix": "Tradisjonelle Jaipur-glasurer fra før reformen inneholdt giftig blyoksid (PbO) og er ikke trygge for mat eller drikke. Bruk bare verifiserte blyfrie sammensetninger på bruksgods, og test gjenstander dekorert med kobber eller kobolt for utlekking før de kommer i kontakt med mat. Boraks, borsyre og kaliumnitrat (salpeter) er vannløselige og smeltes tradisjonelt først til en bråkjølt glassfritte før den males til pulver. Bruk øyevern, hansker og åndedrettsvern mot silika- og boratstøv.",
+      "rationale": "In Norwegian ceramics context, «før maling» easily reads as «before painting» (homonym of «grinding»); «før den males til pulver» removes the ambiguity."
+    },
+    {
+      "id": "famous-glaze:pinatubo-volcanic-ash:safety#865",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Lead-free high-fire volcanic ash glaze. Sieved and ground Mount Pinatubo volcanic ash contains fine respirable crystalline and vitreous silica dust; wear a particulate respirator, eye protection, and gloves when sieving or mixing raw ash slurries.",
+      "backTranslation": "Lead-free volcanic ash glaze for high firing. Sieved and ground volcanic ash from Mount Pinatubo contains fine dust of respirable crystalline and vitreous silica. Wear a particulate respirator, eye protection, and gloves when sieving or mixing slurry of raw ash.",
+      "translated": "Blyfri vulkanaskeglasur for høybrenning. Siktet og malt vulkanaske fra Mount Pinatubo inneholder fint støv av respirabel krystallinsk og glassaktig silika. Bruk åndedrettsvern mot partikler, øyevern og hansker når du sikter eller blander slam av rå aske.",
+      "proposedFix": "Blyfri vulkanaskeglasur for høybrenning. Siktet og malt vulkanaske fra Mount Pinatubo inneholder fint støv av respirabelt krystallinsk og glassaktig silika. Bruk åndedrettsvern mot partikler, øyevern og hansker når du sikter eller blander slam av rå aske.",
+      "rationale": "Use neuter «respirabelt krystallinsk og glassaktig silika» for consistency with docs/translations/nb.md §2.7 («respirabelt krystallinsk silika») and all other safety entries."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "language": "ky",
+  "model": "gemini-4",
+  "auditedAt": "2026-12-07",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:lead.why.zinc#159",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "raw zinc oxide's melting power drops quickly above about 5%, and it can crawl",
+      "backTranslation": "the melting power of raw zinc oxide drops quickly above about 5%, and it can cause the glaze to crawl [shrink]",
+      "translated": "чийки цинк оксидинин эритүү күчү болжол менен 5% ашканда тез төмөндөйт, жана ал глазурдун жыйрылып калышына алып келиши мүмкүн",
+      "proposedFix": "чийки цинк оксидинин эритүү күчү болжол менен 5% өлчөмүнөн ашканда тез төмөндөйт, жана ал глазурдун жыйрылып калышына алып келиши мүмкүн",
+      "rationale": "The verb аш- ('exceed') governs the ablative case; per ky.md §1, insert a noun after % to carry the ablative suffix (5% өлчөмүнөн ашканда)."
+    },
+    {
+      "id": "i18n-json:records:lead-frit-toxic-if-the-dust-1fnhzt2#357",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Lead frit: toxic if the dust is breathed in or swallowed. Fired glazes can release lead into food and drink; UK suppliers say low-solubility glazes are not food safe by default and ware must be metal-release tested.",
+      "backTranslation": "Lead frit: toxic if its dust is inhaled or swallowed. Fired glazes can leach lead into food and drink; UK suppliers say that low-solubility glazes are not food-safe by themselves and that pieces must be tested for metal leaching.",
+      "translated": "Коргошун фриттасы: чаңы дем менен жутулса же жутулса, уулуу. Бышырылган глазурлар тамак-ашка жана суусундукка коргошун бөлүп чыгарышы мүмкүн; Улуу Британиянын жеткирүүчүлөрү эрүүчүлүгү төмөн глазурлар өзүнөн өзү тамак-аш үчүн коопсуз эмес экенин жана буюмдар сөзсүз металлдардын бөлүнүп чыгышына текшерилиши керек экенин айтышат.",
+      "proposedFix": "Коргошун фриттасы: чаңы дем менен ичке тартылса же жутулса, уулуу. Бышырылган глазурлар тамак-ашка жана суусундукка коргошун бөлүп чыгарышы мүмкүн; Улуу Британиянын жеткирүүчүлөрү эрүүчүлүгү төмөн глазурлар өзүнөн өзү тамак-аш үчүн коопсуз эмес экенин жана буюмдар сөзсүз металлдардын бөлүнүп чыгышына текшерилиши керек экенин айтышат.",
+      "rationale": "Avoids awkward verbal repetition 'дем менен жутулса же жутулса' by using 'дем менен ичке тартылса же жутулса' (consistent with ky.md §2.7 and settings.lead.help)."
+    },
+    {
+      "id": "i18n-json:records:lead-frit-toxic-if-the-dust-foqu21#359",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Lead frit: toxic if the dust is breathed in or swallowed. Fired glazes can release lead into food and drink; UK suppliers say low-solubility glazes are not food safe by default and ware must be metal-release tested. Sold explicitly as not for food-contact ware.",
+      "backTranslation": "Lead frit: toxic if its dust is inhaled or swallowed. Fired glazes can leach lead into food and drink; UK suppliers say that low-solubility glazes are not food-safe by themselves and that pieces must be tested for metal leaching. Explicitly sold as not for food-contact tableware.",
+      "translated": "Коргошун фриттасы: чаңы дем менен жутулса же жутулса, уулуу. Бышырылган глазурлар тамак-ашка жана суусундукка коргошун бөлүп чыгарышы мүмкүн; Улуу Британиянын жеткирүүчүлөрү эрүүчүлүгү төмөн глазурлар өзүнөн өзү тамак-аш үчүн коопсуз эмес экенин жана буюмдар сөзсүз металлдардын бөлүнүп чыгышына текшерилиши керек экенин айтышат. Тамак-аш тийүүчү идиштер үчүн эмес деп ачык көрсөтүлүп сатылат.",
+      "proposedFix": "Коргошун фриттасы: чаңы дем менен ичке тартылса же жутулса, уулуу. Бышырылган глазурлар тамак-ашка жана суусундукка коргошун бөлүп чыгарышы мүмкүн; Улуу Британиянын жеткирүүчүлөрү эрүүчүлүгү төмөн глазурлар өзүнөн өзү тамак-аш үчүн коопсуз эмес экенин жана буюмдар сөзсүз металлдардын бөлүнүп чыгышына текшерилиши керек экенин айтышат. Тамак-аш тийүүчү идиштер үчүн эмес деп ачык көрсөтүлүп сатылат.",
+      "rationale": "Avoids awkward verbal repetition 'дем менен жутулса же жутулса' by using 'дем менен ичке тартылса же жутулса' (consistent with ky.md §2.7 and settings.lead.help)."
+    },
+    {
+      "id": "i18n-json:regions:respirable-crystalline-silica-8-hour-twa-1w7zmjt#522",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Respirable crystalline silica 8-hour TWA cited in Iranian medical university occupational health publications (aligned with ACGIH TLV).",
+      "backTranslation": "8-hour time-weighted average (TWA) for respirable crystalline silica, cited in occupational hygiene publications of Iranian medical universities (matching ACGIH TLV).",
+      "translated": "Дем менен кирүүчү кристаллдык кремний диоксиди үчүн 8 сааттык орточо мааниси (TWA), Ирандын медициналык университеттеринин эмгек гигиенасы боюнча басылмаларында келтирилген (ACGIH TLV менен шайкеш).",
+      "proposedFix": "Дем менен кирүүчү кристаллдык кремний диоксиди үчүн 8 сааттык орточо маани (TWA), Ирандын медициналык университеттеринин эмгек гигиенасы боюнча басылмаларында келтирилген (ACGIH TLV менен шайкеш).",
+      "rationale": "Dangling 3rd-person possessive suffix on 'мааниси' with postposition 'үчүн' instead of a genitive possessor; 'маани' is grammatical."
+    },
+    {
+      "id": "i18n-json:regions:austria-also-limits-zinc-antimony-and-gofnhd#530",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Austria also limits zinc, antimony and barium.",
+      "backTranslation": "Austria also limits zinc, antimony, and barium.",
+      "translated": "Австрия цинкти, сурманы жана барийди да чектейт.",
+      "proposedFix": "Австрия цинкти, сурьманы жана барийди да чектейт.",
+      "rationale": "The chemical element antimony is spelled 'сурьма' (сурьманы, matching recipe:lead.antimony), whereas 'сурма' refers to eyebrow kohl."
+    },
+    {
+      "id": "i18n-json:safety:from-75-aud-ilsc7j#572",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "From $75 AUD.",
+      "backTranslation": "From $75 AUD.",
+      "translated": "$75 AUD баштап.",
+      "proposedFix": "$75 AUD суммасынан баштап.",
+      "rationale": "The postposition 'баштап' governs the ablative case (-дан); per ky.md §1, insert a noun after the amount/currency to carry the ablative suffix."
+    },
+    {
+      "id": "guide:home-safety:intro#828",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "lead: What to do if a child or pet swallows a glaze material, and how to keep materials, dust and the kiln away from them so it does not happen.",
+      "backTranslation": "lead: What to do if a child or pet swallows glaze material, and how to keep materials, dust, and the kiln away from them so this does not happen.",
+      "translated": "lead: Бала же үй жаныбары глазурь материалын жутуп алса эмне кылуу керек жана мындай болбошу үчүн материалдарды, чаңды жана мешти алардан кантип алыс кармоо керек.",
+      "proposedFix": "lead: Бала же үй жаныбары глазурь материалын жутуп алса эмне кылуу керек жана мындай болбошу үчүн материалдарды, чаңды жана карапа бышыруучу мешти алардан кантип алыс кармоо керек.",
+      "rationale": "docs/translations/ky.md Pitfalls advises using the full form «карапа бышыруучу меш» in home-context text where bare «меш» could be read as a domestic heating stove."
+    },
+    {
+      "id": "guide:home-safety:most-dangerous#830",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "safety_meaning",
+      "english": "A WHO review estimates the lethal dose of barium absorbed from the gut at 3 to 4 g in untreated cases, with toxic effects from 0.2 to 0.5 g, and lists a lowest reported lethal dose of barium chloride, a soluble barium salt, of 11.4 mg per kg of body weight.",
+      "backTranslation": "One WHO review estimates the lethal dose of barium absorbed from the gut in untreated cases as 3–4 g, says toxic effects are seen at 0.2–0.5 g, and reports the lowest recorded lethal dose of barium chloride, a soluble barium salt, as 11.4 mg per kg of body weight.",
+      "translated": "ДССУнун (WHO) бир сереби дарыланбаган учурларда ичегиден сиңген барийдин өлүмгө алып келүүчү дозасын 3–4 g деп баалайт, уулуу таасирлер 0,2–0,5 g өлчөмүндө байкалат дейт жана эрүүчү барий тузу болгон барий хлоридинин катталган эң аз өлүмгө алып келген дозасын ар бир kg дене салмагына 11,4 mg деп көрсөтөт.",
+      "proposedFix": "ДССУнун (WHO) бир сереби дарыланбаган учурларда ичегиден сиңген барийдин өлүмгө алып келүүчү дозасын 3–4 g деп баалайт, уулуу таасирлер 0,2–0,5 g өлчөмүнөн баштап байкалат дейт жана эрүүчү барий тузу болгон барий хлоридинин катталган эң аз өлүмгө алып келген дозасын ар бир kg дене салмагына 11,4 mg деп көрсөтөт.",
+      "rationale": "English «from 0.2 to 0.5 g» gives the threshold where toxic effects begin; «0,2–0,5 g өлчөмүнөн баштап» preserves the lower-bound meaning more accurately than «өлчөмүндө» («at»)."
+    },
+    {
+      "id": "guide:safe-mixing:respirators#841",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "- Look after yours: OSHA notes that a dirty or misused respirator \"can become a hazard\". Store it clean, away from dusty work clothes.",
+      "backTranslation": "- Take care of your respirator: OSHA notes that a dirty or improperly used respirator \"can become a hazard\". Keep it clean and store it away from dusty work clothes.",
+      "translated": "- Респираторуңузду кароодо кармаңыз: OSHA кир же туура эмес колдонулган респиратор «коркунучка айланышы мүмкүн» экенин белгилейт. Аны таза абалда, чаң баскан жумуш кийимдеринен алыс сактаңыз.",
+      "proposedFix": "- Респираторуңузга кам көрүңүз: OSHA кир же туура эмес колдонулган респиратор «коркунучка айланышы мүмкүн» экенин белгилейт. Аны таза абалда, чаң баскан жумуш кийимдеринен алыс сактаңыз.",
+      "rationale": "«кароодо кармаңыз» is an awkward calque; «Респираторуңузга кам көрүңүз» is natural Kyrgyz for «Look after yours»."
+    },
+    {
+      "id": "mail:mail:CONNECTION_MADE.loopback#887",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "It receives the answer on the computer it was connected from ({host}).\n",
+      "backTranslation": "It receives the response on the computer it is connected to ({host}).\n",
+      "translated": "Ал жоопту өзү туташтырылган компьютерде алат ({host}).\n",
+      "proposedFix": "Ал жоопту туташтыруу жүргүзүлгөн компьютерде алат ({host}).\n",
+      "rationale": "«өзү туташтырылган компьютерде» can read as «the computer it was connected to» rather than «the computer it was connected from»; «туташтыруу жүргүзүлгөн компьютерде» makes clear it is the local computer from which the connection was initiated."
+    }
+  ]
+}

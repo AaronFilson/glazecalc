@@ -91,8 +91,10 @@
       "atmayın",
       "buraxmayın"
     ],
+    "be": ["не", "ні", "ніколі", "без", "нельга", "забаронена", "пазбягайце"],
     "bg": ["не", "никога", "без", "недей", "забранено"],
     "bn": ["না", "নয়", "নেই", "কখনো", "কখনও", "ছাড়া", "ব্যতীত", "নিষেধ"],
+    "bs": ["ne", "nikad", "nikada", "bez", "nemojte", "zabranjeno", "izbjegavajte", "ni"],
     "ca": ["no", "mai", "sense", "cap", "gens"],
     "ceb": ["ayaw", "dili", "wala", "walay", "kon dili", "nga walay"],
     "cs": ["ne", "nikdy", "bez", "nesmí", "nelze", "žádný"],
@@ -149,13 +151,42 @@
     "id": ["jangan", "tidak", "tak", "bukan", "tanpa", "pernah", "dilarang"],
     "it": ["non", "mai", "senza", "nessun", "nessuna", "vietato"],
     "ja": ["ない", "なく", "ず", "禁止", "ません", "決して", "なし", "せずに"],
+    "ka": ["არ", "არასოდეს", "არასდროს", "გარეშე", "აკრძალულია", "მოერიდეთ", "არავითარ"],
     "kk": ["емес", "жоқ", "ешқашан", "болмайды", "ба", "бе", "па", "пе", "ма", "ме", "сыз", "сіз"],
     "ko": ["않", "말", "마십", "마세", "없", "금지", "절대", "못"],
+    "ky": [
+      "эмес",
+      "жок",
+      "эч",
+      "болбойт",
+      "тыюу",
+      "ба",
+      "бе",
+      "бо",
+      "бө",
+      "па",
+      "пе",
+      "по",
+      "пө",
+      "ма",
+      "ме",
+      "мо",
+      "мө",
+      "сыз",
+      "сиз",
+      "суз",
+      "сүз",
+      "оолак",
+      "алыс"
+    ],
     "lt": ["ne", "niekada", "be", "jokio", "draudžiama"],
     "lv": ["ne", "nekad", "bez", "nedrīkst", "aizliegts"],
     "mg": ["aza", "tsy", "mbola", "velively", "tsy misy"],
+    "mk": ["не", "никогаш", "без", "немојте", "забрането", "избегнувајте", "ниту"],
+    "mn": ["гүй", "биш", "бус", "болохгүй", "ёсгүй", "хориотой", "бүү", "зайлсхий"],
     "mr": ["नाही", "नका", "नको", "कधीही", "शिवाय", "विना"],
     "ms": ["jangan", "tidak", "bukan", "tanpa", "dilarang"],
+    "nb": ["ikke", "aldri", "uten", "ingen", "ingenting", "unngå", "forbudt", "frarådes"],
     "nl": ["niet", "nooit", "geen", "zonder", "verboden"],
     "pl": ["nie", "nigdy", "bez", "żaden", "żadna", "wolno"],
     "pt-BR": ["não", "nunca", "jamais", "sem", "nenhum", "nenhuma"],
@@ -172,6 +203,7 @@
     "sv": ["inte", "aldrig", "utan", "ingen", "får inte"],
     "sw": ["usi", "msi", "si", "kamwe", "bila", "hakuna"],
     "ta": ["வேண்டாம்", "இல்லை", "கூடாது", "அல்ல", "இல்லாமல்", "ஒருபோதும்", "ாதீர்கள்", "வதில்லை", "ாமல்", "அற்றது"],
+    "tk": ["däl", "ýok", "hiç", "bolmaz", "gadagan", "gaça", "ma", "me", "mä", "syz", "siz"],
     "tr": ["değil", "asla", "hiç", "olmadan", "yasak", "mayın", "meyin", "ma", "me"],
     "uk": ["не", "ні", "ніколи", "без", "неможна", "заборонено"],
     "ur": ["نہیں", "مت", "نہ", "کبھی", "بغیر", "بنا", "ممنوع"],
@@ -302,6 +334,19 @@
       "englishIncludes": "lead",
       "forbiddenPattern": "\\bplomb\\b",
       "message": "Luganda contamination: plomb is French for lead; use Luganda term per lg.md"
+    },
+    {
+      "language": "mk",
+      "englishIncludes": "kiln",
+      "englishExcludes": "oven",
+      "forbiddenPattern": "(?<!\\p{L})рерна\\p{L}*",
+      "message": "Macedonian false friend: рерна means kitchen oven, not kiln (печка)"
+    },
+    {
+      "language": "tk",
+      "englishIncludes": "seizure",
+      "forbiddenPattern": "gyzma\\s+tutmas",
+      "message": "Turkmen safety error: gyzma tutmasy means fever fit, not seizure (tutgaý)"
     }
   ],
   "contamination": [
@@ -338,7 +383,7 @@
     {
       "language": "be",
       "source": "ru",
-      "pattern": "(?<!\\p{L})(?:\\p{Script=Cyrillic}*[ищъ]\\p{Script=Cyrillic}*|только|конечно|пожалуйста|необходимо|температура|глазурь)(?!\\p{L})",
+      "pattern": "(?<!\\p{L})(?:\\p{Script=Cyrillic}*[ищъ]\\p{Script=Cyrillic}*|только|конечно|пожалуйста|необходимо|температура|глазурь|процівапылавы\\p{L}*|эмфізэма|ўлятучваецца)(?!\\p{L})",
       "message": "Possible Russian letter (и/щ/ъ) or Russianism leaked into Belarusian"
     },
     {
@@ -346,6 +391,30 @@
       "source": "hr",
       "pattern": "(?<!\\p{L})(?:siječanj|siječnj\\p{L}*|veljač\\p{L}*|ožujak|ožujk\\p{L}*|travanj|travnj\\p{L}*|svibanj|svibnj\\p{L}*|lipanj|lipnj\\p{L}*|srpanj|srpnj\\p{L}*|kolovoz\\p{L}*|listopad\\p{L}*|prosinac|prosinc\\p{L}*)(?!\\p{L})",
       "message": "Possible Croatian-only month name leaked into Bosnian"
+    },
+    {
+      "language": "nb",
+      "source": "da/sv",
+      "pattern": "(?<!\\p{L})(?:aldrig|inte|forglødning|skröj)(?!\\p{L})",
+      "message": "Possible Danish/Swedish term leaked into Norwegian Bokmål"
+    },
+    {
+      "language": "tk",
+      "source": "tr",
+      "pattern": "[ğĞıİ]",
+      "message": "Possible Turkish letter (ğ/ı/İ) leaked into Turkmen"
+    },
+    {
+      "language": "ky",
+      "source": "kk",
+      "pattern": "[әғқұһіӘҒҚҰҺІ]",
+      "message": "Possible Kazakh letter leaked into Kyrgyz"
+    },
+    {
+      "language": "mk",
+      "source": "sr",
+      "pattern": "(?<!\\p{L})(?:проценат|посто)(?!\\p{L})",
+      "message": "Possible Serbianism leaked into Macedonian"
     }
   ]
 }
