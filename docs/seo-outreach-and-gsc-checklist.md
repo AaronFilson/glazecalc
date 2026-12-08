@@ -1,6 +1,6 @@
 # SEO Verification & Community Outreach Checklist
 
-Post-deploy verification targets and owner-ready outreach drafts for the Top-20 Famous Glazes & SEO expansion (`234` public pages across `96` live languages, `196` standard materials in `lib/catalog/data/materials.ndjson`, and `21` published famous glazes in `data/famous-glazes/`).
+Post-deploy verification targets and owner-ready outreach drafts for the Top-20 Famous Glazes & SEO expansion (`234` public pages across `105` live languages, `196` standard materials in `lib/catalog/data/materials.ndjson`, and `21` published famous glazes in `data/famous-glazes/`).
 
 Production origin: `https://glazecalcapp.com` (English has no prefix; every other live language uses `/<code>/...`, e.g. `/de/famous-glazes/seger-porcelain`).
 
@@ -11,7 +11,7 @@ Production origin: `https://glazecalcapp.com` (English has no prefix; every othe
 ### 1. Sitemaps & `robots.txt`
 
 - [ ] Confirm `https://glazecalcapp.com/robots.txt` returns `200`, allows crawling of public pages, disallows `/api/` and `/mcp`, and declares `Sitemap: https://glazecalcapp.com/sitemap.xml`.
-- [ ] Submit `https://glazecalcapp.com/sitemap.xml` in Search Console → **Sitemaps** and verify it resolves as a valid `<sitemapindex>` listing all `96` live-language sitemaps (`/sitemaps/<code>.xml`).
+- [ ] Submit `https://glazecalcapp.com/sitemap.xml` in Search Console → **Sitemaps** and verify it resolves as a valid `<sitemapindex>` listing all `105` live-language sitemaps (`/sitemaps/<code>.xml`).
 - [ ] Spot-check individual sitemaps for status `200`, `<lastmod>` dates, and `<xhtml:link rel="alternate" ...>` with `x-default`:
   - `https://glazecalcapp.com/sitemaps/en.xml` (`234` URLs, including `/guides/learn-with-john-britt`)
   - `https://glazecalcapp.com/sitemaps/de.xml` (`233` URLs)
@@ -211,7 +211,7 @@ Use this localized template when emailing national ceramics guilds, university c
 | Market / Guild Focus   | `<LANG>`              | `<LOCAL_GLAZE_NAME>`            | `<LOCAL_GLAZE_SLUG>`    | Direct URL                                                         |
 | ---------------------- | --------------------- | ------------------------------- | ----------------------- | ------------------------------------------------------------------ |
 | Germany / DACH         | `de`                  | Seger-Porzellanglasur           | `seger-porcelain`       | `https://glazecalcapp.com/de/famous-glazes/seger-porcelain`        |
-| Japan                  | `ja`                  | 志野・織部                      | `shino`, `oribe`        | `https://glazecalcapp.com/ja/famous-glazes/shino`                  |
+| Japan                  | `ja`                  | 志野釉・織部釉                  | `shino`, `oribe`        | `https://glazecalcapp.com/ja/famous-glazes/shino`                  |
 | China / Taiwan         | `zh-Hans` / `zh-Hant` | 龙泉青瓷 / 龍泉青瓷             | `longquan-celadon`      | `https://glazecalcapp.com/zh-Hans/famous-glazes/longquan-celadon`  |
 | Korea                  | `ko`                  | 한국어 가이드 & 청자/시노       | `longquan-celadon`      | `https://glazecalcapp.com/ko/guides/teaching-glaze-calculation`    |
 | Latin America / Mexico | `es-419`              | Talavera Poblana                | `talavera-poblana`      | `https://glazecalcapp.com/es-419/famous-glazes/talavera-poblana`   |
@@ -224,3 +224,93 @@ Use this localized template when emailing national ceramics guilds, university c
 | Indonesia              | `id`                  | Glasir Basalt Ababi             | `ababi-basalt-glaze`    | `https://glazecalcapp.com/id/famous-glazes/ababi-basalt-glaze`     |
 | India                  | `hi`                  | जयपुर की नीली पॉटरी              | `jaipur-blue-pottery`   | `https://glazecalcapp.com/hi/famous-glazes/jaipur-blue-pottery`    |
 | Philippines            | `fil`                 | Mount Pinatubo Volcanic Ash     | `pinatubo-volcanic-ash` | `https://glazecalcapp.com/fil/famous-glazes/pinatubo-volcanic-ash` |
+
+---
+
+### 5. Japan Outreach Playbook (日本の陶芸コミュニティ・原料販売店・教育機関向け案内文)
+
+> **Status:** Ready-to-post Japanese (`敬語`) drafts — **not yet posted**. Review links, tone, and contact names before sending.
+
+#### 5.0 Immediate GSC "Request Indexing" Targets (from December 2026 GSC Audit)
+
+During the December 2026 live Search Console audit (`sc-domain:glazecalcapp.com`), 9 of 13 inspected `/ja/` pages were `Submitted and indexed`, while 4 high-value Japanese flagship pages were still `Discovered - currently not indexed` in the 21,903-URL pre-Round-19 sitemap crawl queue (~24,466 URLs across 105 languages in Round 19). After deploying, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/ja/materials/fukushima-feldspar` (`福島長石`)
+- [ ] `https://glazecalcapp.com/ja/materials/amakusa-pottery-stone` (`天草陶石`)
+- [ ] `https://glazecalcapp.com/ja/materials/kamado-feldspar` (`釜戸長石`)
+- [ ] `https://glazecalcapp.com/ja/famous-glazes/oribe` (`織部釉`)
+
+#### 5a. Japanese Ceramic Raw-Material Suppliers & Online Shops (陶芸原料販売店・陶料店向け)
+
+**Target examples (already cited in Glazecalc's JP material records and `lib/regions/suppliers.js`):** 佐賀県陶磁器原料、陶芸百貨店、ヤマニファーストセラミック、丸二陶料など。
+
+**件名案:** `無料の日本語ゼーゲル式計算ツール「Glazecalc」のご紹介と化学分析値掲載のお礼`
+
+> `<販売店・ご担当者様名>` 様
+>
+> はじめまして。陶芸家・学習者向けの無料オープンソース釉薬計算ツール **Glazecalc**（`https://glazecalcapp.com/ja/`）を開発・運営している Aaron Filson と申します。広告やアクセス解析を一切置かず、登録不要・ブラウザ上でそのまま使えるツールとして公開しています。
+>
+> 日本の陶芸家の皆さまが普段お使いの原料でそのままゼーゲル式の計算・逆算ができるよう、標準ライブラリ（`https://glazecalcapp.com/ja/materials`）に福島長石・釜戸長石・天草陶石・韓国カオリン・合成灰などの国内原料を収録し、出典を明記しております。日頃より化学分析値を公開してくださっていることに心より御礼申し上げます。
+>
+> もしお客さまからゼーゲル式計算や原料の置き換え、SK コーン（JIS R 8101）・オルトンコーンの温度表についてお問い合わせがありましたら、参考リンクとしてご活用いただけますと幸いです。
+>
+> - 日本語トップ・ゼーゲル式計算ツール: `https://glazecalcapp.com/ja/`
+> - 標準原料の化学分析値一覧: `https://glazecalcapp.com/ja/materials`
+> - オルトンコーン・SK コーン温度表（標準溶倒温度を含む）: `https://glazecalcapp.com/ja/cones`
+> - 志野釉・織部釉のリファレンス: `https://glazecalcapp.com/ja/famous-glazes/shino` / `https://glazecalcapp.com/ja/famous-glazes/oribe`
+>
+> 掲載している化学分析値の訂正や、新たに追加を希望される定番原料などがございましたら、どうぞお気軽にご連絡ください。
+>
+> 何卒よろしくお願い申し上げます。
+>
+> Aaron Filson（`https://glazecalcapp.com/ja/about`）
+
+#### 5b. Ceramic Schools, University Departments, Study Groups & 陶芸教室 (陶芸大学校・美大・公設試験場勉強会・陶芸教室向け)
+
+**件名案:** `無料・印刷用ワークシート付き「釉薬計算の教え方（全6回）」日本語教材のご案内`
+
+> `<学校・教室・研究会名>` ご担当者様
+>
+> はじめまして。無料のオープンソース釉薬化学計算ツール **Glazecalc**（`https://glazecalcapp.com/ja/`）を運営している Aaron Filson と申します。
+>
+> 陶芸を学ぶ学生の方や若手陶芸家の勉強会向けに、三角座標のテストピースから、調合からゼーゲル式への計算（順算）、目標のゼーゲル式からの逆算、釉薬の欠陥までを全6回で学べる無料ガイドを公開いたしました。国内の定番原料（福島長石・石灰石・カオリン・珪石）を用いた計算例と、そのまま印刷できるワークシートを備えています（なお、Glazecalc はいずれの公設試験場・教育機関とも提携関係のない独立したオープンソースプロジェクトです）。
+>
+> 授業や勉強会、生徒さまの自習用資料としてお役立ていただけましたら幸いです。
+>
+> - 釉薬計算の教え方（全6回・ワークシート付き）: `https://glazecalcapp.com/ja/guides/teaching-glaze-calculation`
+> - 基礎から学ぶ釉薬（ゼーゲル式・スタルチャート・食品衛生法の溶出限度値）: `https://glazecalcapp.com/ja/guides/glazing-basics`
+> - 安全な調合と換気（日本の作業環境評価基準・管理濃度を含む）: `https://glazecalcapp.com/ja/guides/safe-mixing`
+> - コーンの温度表（SK コーン JIS R 8101・オルトンコーン）: `https://glazecalcapp.com/ja/cones`
+>
+> ご意見や授業で扱いやすい機能のご要望などがございましたら、ぜひお知らせください。
+>
+> よろしくお願い申し上げます。
+>
+> Aaron Filson（`https://glazecalcapp.com/ja/about`）
+
+#### 5c. Japanese Potter & Developer Community Posts (`note.com`, X / Instagram, Zenn / Qiita)
+
+**Recommended tags:** `#陶芸` `#釉薬` `#ゼーゲル式` `#釉薬調合` `#陶芸教室` `#オープンソース`
+
+**Short post draft (X / Instagram / community threads):**
+
+> 登録不要・無料でブラウザからすぐ使える釉薬のゼーゲル式（UMF）計算ツール **Glazecalc** の日本語版を公開しています。
+>
+> - 調合からゼーゲル式（順算）＆目標の式から調合を求める逆算に対応
+> - 福島長石・釜戸長石・天草陶石・韓国カオリンなど国内原料の化学分析値を収録
+> - SK コーン（JIS R 8101）溶倒温度表・スタルチャート・志野釉／織部釉のリファレンス付き
+> - 広告なし・トラッキングなし・MIT オープンソース（AI アシスタント連携 MCP 対応）
+>
+> トップページ: `https://glazecalcapp.com/ja/`
+> 全6回の釉薬計算ガイド（ワークシート付き）: `https://glazecalcapp.com/ja/guides/teaching-glaze-calculation`
+> AI アシスタント連携（MCP）: `https://glazecalcapp.com/ja/assistants`
+>
+> 「この国内原料の分析値も入れてほしい」などのご要望があれば、ぜひ教えてください！
+
+**Long-form article outline for `note.com` / Zenn:**
+
+1. 日本の陶芸でゼーゲル式を計算するときに困りがちな点（Excel シートや OS 依存ソフト、手持ちの国内原料での置き換え・逆算の手間）
+2. Glazecalc（`https://glazecalcapp.com/ja/`）でできること：順算・逆算、手持ち原料での代替計算、スタルチャート、SK コーン温度表
+3. 福島長石・釜戸長石・天草陶石を使った志野釉／織部釉の実例（`https://glazecalcapp.com/ja/famous-glazes/shino`、`https://glazecalcapp.com/ja/famous-glazes/oribe`）
+4. 教室・独学向けの全6回ガイドと印刷ワークシート（`https://glazecalcapp.com/ja/guides/teaching-glaze-calculation`）
+5. （Zenn / Qiita 向け補足）オープンソース（MIT）の構成と、Claude / Gemini 等から釉薬計算を呼び出せる MCP エンドポイント（`https://glazecalcapp.com/ja/assistants`）

@@ -62,6 +62,8 @@ export interface FamousGlaze {
   sources: Array<{ id: string; citation: string; url?: string; isbn?: string; opened?: string }>;
   guides?: string[];
   related?: Array<{ slug: string; names: Prose }>;
+  /** Localized generic material names (`{ "Silica": "珪石", "Whiting": "石灰石" }`) for the materials in this glaze. */
+  materialNames?: Record<string, string>;
   /**
    * The glaze made from the materials sold in each region of the library (US, UK, EU, AU, JP), and from a
    * lead-free version's own ('', its proposal), each line [the material's name, its percent], as the build

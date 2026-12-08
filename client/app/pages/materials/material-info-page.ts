@@ -25,6 +25,7 @@ import { REFERENCE_LANGUAGE_LIST, referenceText } from './reference-text';
 import {
   FAMOUS_BY_MATERIAL,
   localizedMaterialLabel,
+  localizedMaterialShortName,
   materialDescriptionSummary,
   materialNamed,
   materialPath,
@@ -225,23 +226,23 @@ const NO_FLUX_NOTES = {
         <p>
           {{
             t(inPercent() ? 'reference.material.analysisPercent' : 'reference.material.analysisMolecular', {
-              name: material().name
+              name: proseName()
             })
           }}
         </p>
         @if (!flux()) {
-          <p>{{ t(noFluxNote(), { name: material().name }) }}</p>
+          <p>{{ t(noFluxNote(), { name: proseName() }) }}</p>
         }
         <div
           class="guide-table-scroll"
           tabindex="0"
           role="region"
-          [attr.aria-label]="t('reference.material.tableCaption', { name: material().name })"
+          [attr.aria-label]="t('reference.material.tableCaption', { name: displayName() })"
         >
           <table class="guide-table">
             <caption>
               {{
-                t('reference.material.tableCaption', { name: material().name })
+                t('reference.material.tableCaption', { name: displayName() })
               }}
             </caption>
             <thead>
@@ -272,7 +273,7 @@ const NO_FLUX_NOTES = {
           <dt>{{ t('reference.material.loi') }}</dt>
           <dd>{{ t('reference.material.loiValue', { value: upTo(analysis().weights!.loi, 2) }) }}</dd>
         </dl>
-        <p class="muted">{{ t(weightsNote(), { name: material().name }) }}</p>
+        <p class="muted">{{ t(weightsNote(), { name: proseName() }) }}</p>
       } @else {
         <p>{{ t('reference.material.noAnalysis') }}</p>
       }
@@ -298,7 +299,7 @@ const NO_FLUX_NOTES = {
 
     <section class="panel" aria-labelledby="use">
       <h2 id="use">{{ t('reference.material.useHeading') }}</h2>
-      <p>{{ t('reference.material.use', { name: material().name }) }}</p>
+      <p>{{ t('reference.material.use', { name: proseName() }) }}</p>
       <p>
         <a
           id="material-try"
@@ -393,6 +394,9 @@ export class MaterialInfoPage {
   });
   protected readonly displayName = computed(() =>
     localizedMaterialLabel(this.material(), this.translated() ? this.language : 'en', this.localizedName())
+  );
+  protected readonly proseName = computed(() =>
+    localizedMaterialShortName(this.material(), this.translated() ? this.language : 'en', this.localizedName())
   );
   protected readonly analysis = computed(() => analysisOf(this.material()));
   protected readonly flux = computed(() => hasFlux(this.material()));

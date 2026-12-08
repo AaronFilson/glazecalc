@@ -417,6 +417,26 @@ describe("a famous glaze's page", () => {
     expect((await render(fixture, 'fr')).page.querySelector('.guide-note')).not.toBeNull();
   });
 
+  it('localizes generic and embedded Japanese material names and uses the Japanese glaze title on ja pages', async () => {
+    const oribeJa = {
+      ...oribeWith(oribeFile.recipe.lines),
+      materialNames: { Whiting: '石灰石', Silica: '珪石', Talc: 'タルク' }
+    };
+    const { page } = await render(oribeJa, 'ja');
+    expect(page.querySelector('h1')?.textContent?.trim()).toBe('織部釉');
+    const recipeTable = page.querySelector('#famous-recipe')?.closest('section')?.querySelector('table');
+    const links = [...(recipeTable?.querySelectorAll<HTMLAnchorElement>('tbody a') ?? [])];
+    expect(links.map((a) => a.textContent?.trim())).toEqual([
+      '釜戸長石 (Kamado Feldspar)',
+      '石灰石 (Whiting)',
+      '韓国カオリン (Korean Kaolin)',
+      '珪石 (Silica)',
+      'タルク (Talc)'
+    ]);
+    expect(links[0]?.getAttribute('href')).toBe('/materials/kamado-feldspar');
+    expect(links[2]?.getAttribute('href')).toBe('/materials/korean-kaolin');
+  });
+
   it('marks a recipe not yet test-fired, gives its own note, and makes it from the materials sold where the reader buys', async () => {
     const { fixture: rendered, page } = await render(oribeWith(oribeFile.recipe.lines));
     const local = () => page.querySelector('#famous-local')!.closest('section')!;
