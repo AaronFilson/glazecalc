@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Kalkulator sepuh seramik dan buku nota studio",
     "heading": "Kalkulator kimia sepuh percuma untuk pembuat tembikar.",
-    "lead": "Fahami sepuh anda, bukan sekadar membancuhnya. Masukkan resipi dan lihat formula Seger (UMF), nisbah silika kepada alumina serta imbangan fluksnya dengan serta-merta. Simpan resipi, bahan, pewarna, nota dan log pembakaran anda bersama-sama dalam satu buku nota peribadi.",
+    "lead": "Fahami sepuh anda, bukan sekadar membancuhnya. Masukkan resipi untuk melihat formula Seger (UMF), nisbah silika kepada alumina, imbangan fluks dan carta Stull dengan serta-merta—atau kira resipi daripada formula sasaran. Simpan resipi, bahan, pewarna, nota dan log pembakaran anda bersama-sama dalam satu buku nota studio peribadi.",
     "trialEnded": "Cubaan anda telah tamat. Mulakan cubaan baharu, atau cipta akaun percuma untuk menyimpan hasil kerja anda.",
     "tryIt": "Cuba sekarang",
     "createAccount": "Cipta akaun percuma",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Formula Seger serta-merta",
-        "text": "Lihat fluks, alumina dan silika dalam uniti, sebagaimana ahli kimia sepuh membandingkan resipi, sebaik sahaja anda memasukkan resipi."
+        "text": "Lihat fluks, alumina dan silika dalam formula Seger (UMF) serta pada carta Stull sebaik sahaja anda memasukkan resipi, atau kira resipi daripada UMF sasaran."
       },
       "substitute": {
         "title": "Baiki dan gantikan bahan",
-        "text": "Ada bahan yang dihentikan? Bandingkan formula untuk mencari bahan pengganti yang melebur dengan cara yang sama."
+        "text": "Feldspar, frit atau tanah liat dihentikan? Imbangkan semula atau kira daripada bahan yang ada di tangan untuk memadankan kimia oksida selepas dibakar."
       },
       "notebook": {
         "title": "Buku nota studio anda",
@@ -54,7 +54,7 @@
     "title": "Mengenai Glazecalc",
     "lead": "Kalkulator kimia sepuh seramik dan buku nota percuma serta sumber terbuka untuk pembuat tembikar, ahli seramik dan pelajar.",
     "whatHeading": "Fungsinya",
-    "what": "Glazecalc menukarkan resipi sepuh, iaitu bahan dan jumlah setiap satunya yang anda timbang, kepada formula Seger (UMF): oksida yang membentuk sepuh selepas dibakar, diskalakan supaya jumlah fluks menyamai satu. Ini membolehkan resipi dibandingkan, membantu menjelaskan kelakuan sesuatu sepuh, dan membantu apabila sesuatu bahan perlu digantikan.",
+    "what": "Glazecalc menukarkan resipi sepuh, iaitu bahan dan jumlah setiap satunya yang anda timbang, kepada formula Seger (UMF): oksida yang membentuk sepuh selepas dibakar, diskalakan supaya jumlah fluks menyamai satu dan diplot pada carta Stull. Anda juga boleh mengira resipi daripada formula sasaran, membandingkan sepuh bersebelahan dan merumus semula apabila sesuatu bahan perlu digantikan.",
     "alongside": "Di samping kalkulator, ia menyimpan resipi anda, bahan anda sendiri, pewarna dan bahan tambah lain, nota dan log pembakaran, halaman <advice>nasihat sepuh</advice> yang praktikal serta <guides>panduan</guides> untuk pembuat tembikar baharu, daripada maksud sepuh hingga cara membakarnya dengan selamat.",
     "numbersHeading": "Cara pengiraan dijalankan",
     "numbers": "Setiap bahan diperihalkan melalui formula kimianya atau analisis oksida, berserta susut nyalaannya: bahagian yang terbakar hilang di dalam tanur, seperti karbon dioksida dalam kalsium karbonat (whiting) atau air dalam kaolin. Glazecalc menukarkan setiap jumlah kepada mol bagi setiap oksida menggunakan jisim molar piawai, menjumlahkannya bagi seluruh resipi, dan membahagikannya dengan jumlah mol fluks. Pewarna dan bahan tambah lain disenaraikan bersama resipi tetapi dikecualikan daripada formula Seger, seperti amalan biasa.",

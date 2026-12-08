@@ -24,7 +24,7 @@ Label: Sáu buổi học
 ### Cách sử dụng
 
 - Mỗi buổi kéo dài khoảng 2 giờ. Các buổi 4 và 5 cần máy tính cầm tay, và mỗi cặp cần một máy tính hoặc điện thoại có Glazecalc.
-- Các ví dụ dùng nguyên liệu bán ở Nhật Bản và các số liệu trong thư viện có sẵn của Glazecalc: 福島長石 (trường thạch Fukushima), canxi cacbonat {{en: whiting}} (石灰石), một loại cao lanh và silica (珪石). Hãy dùng phân tích của nhà cung cấp của bạn nếu bạn có: thêm nó ở [trang Nguyên liệu](/material), các con số sẽ thay đổi nhưng phương pháp thì không.
+- Các ví dụ dùng nguyên liệu bán ở Nhật Bản và các số liệu trong thư viện có sẵn của Glazecalc: 福島長石 (trường thạch Fukushima), canxi cacbonat (石灰石){{en: whiting}}, một loại cao lanh và silica (珪石). Hãy dùng phân tích của nhà cung cấp của bạn nếu bạn có: thêm nó ở [trang Nguyên liệu](/material), các con số sẽ thay đổi nhưng phương pháp thì không.
 - Nung ở SK 8, danh định {{2282 °F; 1250 °C}}. Hãy dùng côn mà lớp của bạn nung tới; [Nung theo côn SK](/guides/firing#sk-cones) giải thích các số SK.
 - Để in một phiếu bài tập hoặc một bản đồ mẫu thử, hãy in trang này từ trình duyệt. Lưu công thức men, các phép pha trộn và ghi chú cần một tài khoản miễn phí.
 
@@ -59,7 +59,7 @@ Label: Bốn nguyên liệu
 | -------------------------------- | ---: | ----: | ----: | ---: | ----: | ----: | ------------------------------------------------ |
 | 福島長石 (trường thạch)          | 65,4 | 19,53 | 10,76 | 3,77 |  0,49 |  0,18 | Chất trợ chảy, cùng với alumina và silica của nó |
 | Canxi cacbonat (whiting; 石灰石) |    – |     – |     – |    – | 56,03 | 43,97 | Chất trợ chảy (canxi)                            |
-| EPK Kaolin                       | 45,7 |  37,4 |  0,33 | 0,06 |  0,18 |  13,9 | Chất ổn định: nguồn alumina chính                |
+| Cao lanh EPK                     | 45,7 |  37,4 |  0,33 | 0,06 |  0,18 |  13,9 | Chất ổn định: nguồn alumina chính                |
 | Silica (珪石)                    |  100 |     – |     – |    – |     – |     – | Chất tạo thủy tinh                               |
 
 Trường thạch đứng một mình nóng chảy ở SK 8 thành một loại thủy tinh quánh; canxi cacbonat đứng một mình thì không nóng chảy; silica đứng một mình cũng không nóng chảy. Trộn lại, chúng nóng chảy tốt hơn nhiều so với bất kỳ thứ nào trong số đó. Một phép pha trộn tam giác cho thấy chỗ nào: bản đồ mẫu thử bên dưới chia ba thứ theo các bước ~20% (18 trên 90), với 10% cao lanh trong mọi viên.
@@ -68,7 +68,7 @@ Trường thạch đứng một mình nóng chảy ở SK 8 thành một loại 
 
 ### Trong Glazecalc
 
-1. Mở từng nguyên liệu ở [trang Nguyên liệu](/material), hoặc trang công khai của nó, chẳng hạn [Fukushima Feldspar](/materials/fukushima-feldspar). Ghi lại nó đưa vào những oxit nào.
+1. Mở từng nguyên liệu ở [trang Nguyên liệu](/material), hoặc trang công khai của nó, chẳng hạn [Trường thạch Fukushima](/materials/fukushima-feldspar). Ghi lại nó đưa vào những oxit nào.
 2. Tạo ba công thức men: 福島長石 90 với cao lanh 10, canxi cacbonat 90 với cao lanh 10 và silica 90 với cao lanh 10. Ở [Pha trộn cho mẫu thử men](/blends), chọn **Tam giác (3 công thức men)** và 6 hàng: 21 viên, giống bản đồ bên dưới.
 3. Chọn cỡ mẻ cho từng viên và **In** những gì cần cân. Sau lần nung, lưu các viên bạn thích thành công thức men từ hình vẽ các viên mẫu thử.
 
@@ -127,7 +127,7 @@ Một **mol** là một con số đếm, như một tá: cùng một số phân 
 
 ### Trong Glazecalc
 
-1. Mở [Canxi cacbonat](/materials/whiting) và [Silica](/materials/silica): mỗi trang cho biết công thức hóa học và các khối lượng của nó.
+1. Mở [Canxi cacbonat](/materials/whiting) và [Thạch anh (Silica)](/materials/silica): mỗi trang cho biết công thức hóa học và các khối lượng của nó.
 2. Tự tính một khối lượng mol bằng tay và đối chiếu với trang.
 
 ### Phiếu bài tập

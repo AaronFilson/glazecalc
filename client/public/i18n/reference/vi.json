@@ -84,7 +84,7 @@
     "bandMidTitle": "Nhiệt độ trung bình (côn {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Gốm sành và sứ cho lò nung điện. Giới hạn của Hesselberth & Roy cho côn {cone}: {limits}. Kết hợp <epk>cao lanh EPK</epk> với <making>cách làm men gốm</making>.",
     "bandHighTitle": "Nhiệt độ cao (côn {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Gốm sành và sứ nung khử. Giới hạn của Hesselberth & Roy cho côn {cone}: {limits}. Khám phá <oribe>Oribe</oribe>, <shino>Shino</shino> và <silica>Silica</silica>.",
+    "bandHighSummary": "Gốm sành và sứ nung khử. Giới hạn của Hesselberth & Roy cho côn {cone}: {limits}. Khám phá <oribe>Oribe</oribe>, <shino>Shino</shino> và <silica>thạch anh (silica)</silica>.",
     "bandAction": "Mở công thức côn {cone}",
     "bandRecipeTitle": "Men côn {cone}",
     "exploreMore": "Khám phá <materials>tất cả nguyên liệu có sẵn</materials>, <famous>các loại men nổi tiếng</famous> và <basics>tráng men từ những nguyên lý đầu tiên</basics>.",

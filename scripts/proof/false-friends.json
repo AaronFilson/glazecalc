@@ -203,6 +203,7 @@
     "sv": ["inte", "aldrig", "utan", "ingen", "får inte"],
     "sw": ["usi", "msi", "si", "kamwe", "bila", "hakuna"],
     "ta": ["வேண்டாம்", "இல்லை", "கூடாது", "அல்ல", "இல்லாமல்", "ஒருபோதும்", "ாதீர்கள்", "வதில்லை", "ாமல்", "அற்றது"],
+    "th": ["ไม่", "ห้าม", "อย่า", "ไร้", "ปราศจาก", "ไม่มี"],
     "tk": ["däl", "ýok", "hiç", "bolmaz", "gadagan", "gaça", "ma", "me", "mä", "syz", "siz"],
     "tr": ["değil", "asla", "hiç", "olmadan", "yasak", "mayın", "meyin", "ma", "me"],
     "uk": ["не", "ні", "ніколи", "без", "неможна", "заборонено"],
@@ -347,6 +348,46 @@
       "englishIncludes": "seizure",
       "forbiddenPattern": "gyzma\\s+tutmas",
       "message": "Turkmen safety error: gyzma tutmasy means fever fit, not seizure (tutgaý)"
+    },
+    {
+      "language": "th",
+      "englishIncludes": "whiting",
+      "forbiddenPattern": "ดินสอพอง",
+      "message": "Thai false friend: ดินสอพอง is cosmetic/ceremonial marl chalk, not whiting (แคลเซียมคาร์บอเนต)"
+    },
+    {
+      "language": "ar",
+      "englishIncludes": "glaze",
+      "englishExcludes": "enamel",
+      "forbiddenPattern": "(?<!\\p{L})(?:ال)?(?:مينا|ميناء|ورنيش)(?!\\p{L})",
+      "message": "Arabic false friend: المينا (enamel) and الورنيش (varnish) are not ceramic glaze (الطلاء الزجاجي)"
+    },
+    {
+      "language": "ar",
+      "englishIncludes": "whiting",
+      "englishExcludes": "chalk",
+      "forbiddenPattern": "(?<!\\p{L})(?:ال)?طباشير(?!\\p{L})",
+      "message": "Arabic false friend: whiting is كربونات الكالسيوم, never الطباشير (chalk)"
+    },
+    {
+      "language": "ar",
+      "englishIncludes": "respirator",
+      "englishExcludes": "ventilator",
+      "forbiddenPattern": "التنفس\\s+الصناعي",
+      "message": "Arabic safety false friend: جهاز التنفس الصناعي is a medical ventilator, not a respirator (كمامة تنفسية)"
+    },
+    {
+      "language": "fa",
+      "englishIncludes": "whiting",
+      "forbiddenPattern": "گل\\s+سفید",
+      "message": "Persian false friend: whiting is کربنات کلسیم (وایتینگ), not گل سفید (chalk/whitewash)"
+    },
+    {
+      "language": "fa",
+      "englishIncludes": "respirator",
+      "englishExcludes": "ventilator",
+      "forbiddenPattern": "(?:تنفس\\s+مصنوعی|ونتیلاتور)",
+      "message": "Persian safety false friend: دستگاه تنفس مصنوعی / ونتیلاتور is a medical ventilator, not a respirator (ماسک تنفسی استاندارد)"
     }
   ],
   "contamination": [
@@ -377,7 +418,7 @@
     {
       "language": "ms",
       "source": "id",
-      "pattern": "\\b(?:tungku|belum tentu|perlu diingat|setelan|hapus|simpan sebagai|pengaturan|unduh|unggah|mengunduh|mengunggah)\\b",
+      "pattern": "\\b(?:tungku|glasir|kerucut|resep|timbal|biskuit|kuarsa|talek|susut pijar|pelebur|gerabah|porselen|pelindian|berat jenis|belum tentu|perlu diingat|setelan|hapus|simpan sebagai|pengaturan|unduh|unggah|mengunduh|mengunggah)\\b",
       "message": "Possible Indonesian term in Malay"
     },
     {

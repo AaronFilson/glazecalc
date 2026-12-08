@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Công cụ tính men và sổ tay xưởng gốm",
     "heading": "Hóa học men miễn phí cho thợ gốm.",
-    "lead": "Hiểu men của bạn, không chỉ pha chúng. Nhập một công thức men và xem cùng lúc công thức phân tử chuẩn hóa về một (UMF) của nó, tỷ lệ silica trên alumina và cân bằng các chất trợ chảy của nó. Giữ công thức men, nguyên liệu, chất tạo màu, ghi chú và nhật ký nung của bạn cùng nhau trong một cuốn sổ tay riêng tư.",
+    "lead": "Hiểu men gốm của bạn, không chỉ pha chúng. Nhập một công thức men để xem cùng lúc công thức Seger (UMF, công thức phân tử chuẩn hóa về một), tỷ lệ silica trên alumina, cân bằng chất trợ chảy và biểu đồ Stull, hoặc giải công thức men từ công thức mục tiêu. Giữ công thức men, nguyên liệu, chất tạo màu, ghi chú và nhật ký nung của bạn cùng nhau trong một cuốn sổ tay xưởng riêng tư.",
     "trialEnded": "Bản dùng thử của bạn đã kết thúc. Hãy bắt đầu một bản mới, hoặc tạo tài khoản miễn phí để giữ lại công việc của bạn.",
     "tryIt": "Dùng thử ngay",
     "createAccount": "Tạo tài khoản miễn phí",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Công thức Seger tức thì",
-        "text": "Xem chất trợ chảy, alumina và silica theo công thức chuẩn hóa về một, cách các nhà hóa học men so sánh công thức men, ngay khi bạn nhập một công thức men."
+        "text": "Xem chất trợ chảy, alumina và silica trong công thức Seger (UMF) và trên biểu đồ Stull ngay khi bạn nhập công thức men, hoặc giải công thức men từ UMF mục tiêu."
       },
       "substitute": {
         "title": "Sửa và thay thế",
-        "text": "Một nguyên liệu bị ngừng sản xuất? Hãy so sánh các công thức hóa học để tìm vật liệu thay thế nóng chảy giống như vậy."
+        "text": "Trường thạch, frit hoặc đất sét ngừng bán? Cân bằng lại hoặc giải từ nguyên liệu sẵn có trong xưởng để khớp thành phần oxit sau nung."
       },
       "notebook": {
         "title": "Sổ tay xưởng gốm của bạn",
@@ -54,7 +54,7 @@
     "title": "Giới thiệu Glazecalc",
     "lead": "Một công cụ tính men và sổ tay hóa học men miễn phí, mã nguồn mở, cho thợ gốm, nghệ nhân gốm sứ và sinh viên.",
     "whatHeading": "Nó làm được gì",
-    "what": "Glazecalc biến một công thức men, tức các nguyên liệu và lượng cân của từng loại, thành công thức phân tử chuẩn hóa về một của nó: các oxit mà men được tạo thành sau khi nung, được quy đổi sao cho các chất trợ chảy cộng lại bằng một. Nhờ đó các công thức men có thể so sánh được, giúp giải thích một loại men hoạt động ra sao, và giúp khi phải thay một nguyên liệu.",
+    "what": "Glazecalc biến một công thức men, tức các nguyên liệu và lượng cân của từng loại, thành công thức Seger (UMF, công thức phân tử chuẩn hóa về một): các oxit tạo nên lớp men sau khi nung, quy đổi sao cho các chất trợ chảy cộng lại bằng một và biểu diễn trên biểu đồ Stull. Bạn cũng có thể tính ngược từ công thức mục tiêu ra công thức men, so sánh các loại men cạnh nhau và phối lại khi phải thay nguyên liệu.",
     "alongside": "Bên cạnh công cụ tính men, nó lưu công thức men của bạn, nguyên liệu riêng, chất tạo màu và các phụ gia khác, ghi chú và nhật ký nung, một trang <advice>lời khuyên về men</advice> thực tế, và các <guides>cẩm nang</guides> cho thợ gốm mới, từ men là gì đến cách nung men an toàn.",
     "numbersHeading": "Các con số được tính thế nào",
     "numbers": "Mỗi nguyên liệu được mô tả bằng công thức hóa học hoặc bằng phân tích oxit, cộng với lượng mất khi nung của nó: phần cháy hết trong lò nung, như cacbon đioxit trong canxi cacbonat hay nước trong cao lanh. Glazecalc quy đổi mỗi lượng thành mol của từng oxit bằng khối lượng mol tiêu chuẩn, cộng chúng lại trên cả công thức men, và chia cho tổng số mol chất trợ chảy. Chất tạo màu và các phụ gia khác được liệt kê cùng công thức men nhưng không tính vào công thức Seger, như thông lệ.",

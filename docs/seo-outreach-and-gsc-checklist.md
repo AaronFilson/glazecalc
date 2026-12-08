@@ -382,3 +382,18 @@ During the December 2026 live Search Console audit (`node scripts/gsc-market-aud
 - [ ] `https://glazecalcapp.com/ru/famous-glazes/gzhel-porcelain` (`Гжельская фарфоровая глазурь` — `Discovered - currently not indexed`)
 - [ ] `https://glazecalcapp.com/uk/` (Ukrainian landing page — `URL is unknown to Google`)
 - [ ] `https://glazecalcapp.com/uk/famous-glazes/gzhel-porcelain` (`Гжельська порцелянова глазур` — `Discovered - currently not indexed`)
+
+---
+
+### 11. Wave 4b GSC Indexing Targets (`ms`, `id`, `vi`, `th`, `fil`, `ar`, `fa`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), these Southeast Asian and MENA flagship pages were `URL is unknown to Google` or `Discovered - currently not indexed` (including both `/ms/` and `/fa/` landing pages). After deploying Wave 4b, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/ms/` (Malay landing page — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/id/famous-glazes/ababi-basalt-glaze` (`Glasir Basalt Ababi` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/vi/famous-glazes/bat-trang-men-ran` (`Men rạn Bát Tràng` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/th/famous-glazes/sawankhalok-celadon` (`เคลือบสังคโลก` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fil/famous-glazes/pinatubo-volcanic-ash` (`Glaze mula sa Abong Bulkan ng Bundok Pinatubo` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/ar/famous-glazes/egyptian-faience` (`طلاء الفاينس المصري الفيروزي الزجاجي` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fa/` (Persian landing page — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/fa/famous-glazes/kashan-turquoise` (`لعاب فیروزه‌ای سنگ‌خمیر ایرانی` — `URL is unknown to Google`)

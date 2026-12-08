@@ -38,7 +38,7 @@ Label: Enam sesi
 
 ### Tujuan
 
-- Sebutkan tiga fungsi dalam glasir: pembentuk kaca {{en: glass former}}, pelebur {{en: flux}}, dan penstabil {{en: stabilizer}}.
+- Sebutkan tiga fungsi dalam glasir: pembentuk kaca{{en: glass former}}, pelebur{{en: flux}}, dan penstabil{{en: stabilizer}}.
 - Kelompokkan 4 bahan umum menurut oksida yang dibawanya.
 - Siapkan campuran triaksial, dan baca ubinnya sebagai peta.
 
@@ -68,7 +68,7 @@ Feldspar sendirian meleleh pada SK 8 menjadi kaca yang kental; whiting sendirian
 
 ### Di Glazecalc
 
-1. Buka setiap bahan di [halaman Bahan](/material), atau halaman publiknya, misalnya [Fukushima Feldspar](/materials/fukushima-feldspar). Catat oksida apa yang dibawanya.
+1. Buka setiap bahan di [halaman Bahan](/material), atau halaman publiknya, misalnya [feldspar Fukushima](/materials/fukushima-feldspar). Catat oksida apa yang dibawanya.
 2. Buat tiga resep: 福島長石 90 dengan kaolin 10, whiting 90 dengan kaolin 10, dan silika 90 dengan kaolin 10. Di [Campuran](/blends), pilih **Triaksial (3 resep)** dan 6 baris: 21 ubin, sama seperti peta di bawah.
 3. Pilih batch untuk setiap ubin dan **Cetak** daftar yang akan ditimbang. Setelah pembakaran, simpan ubin yang Anda sukai sebagai resep dari gambar ubin.
 
@@ -127,7 +127,7 @@ Satu **mol** adalah hitungan, seperti selusin: jumlah molekul yang sama, apa pun
 
 ### Di Glazecalc
 
-1. Buka [Whiting](/materials/whiting) dan [Silika](/materials/silica): setiap halaman memberi rumus dan bobotnya.
+1. Buka [Kalsium karbonat (Whiting)](/materials/whiting) dan [Silika](/materials/silica): setiap halaman memberi rumus dan bobotnya.
 2. Periksa satu massa molar dengan menghitung sendiri, lalu cocokkan dengan halaman itu.
 
 ### Lembar kerja

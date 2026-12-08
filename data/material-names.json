@@ -492,7 +492,7 @@
     },
     "China Clay": {
       "name": "كاولين",
-      "aliases": ["الكاولين", "الطين الصيني", "صلصال صيني", "كاولينيت"]
+      "aliases": ["الكاولين", "الطين الصيني", "صلصال صيني", "كاولينيت", "كاولين بريميوم", "طين صيني"]
     },
     "Colemanite (theoretical)": {
       "name": "كوليمانيت",
@@ -551,8 +551,8 @@
       "aliases": ["المغنيسيت", "كربونات المغنيسيوم", "كربونات المغنيسيوم الثقيلة"]
     },
     "Nepheline Syenite (typical)": {
-      "name": "سيينت النيفيلين",
-      "aliases": ["نيفيلين سيينيت", "النيفيلين سيينيت"]
+      "name": "النيفلين سيانيت",
+      "aliases": ["نيفلين سيانيت", "نيفيلين سيينيت", "النيفيلين سيينيت", "سيانيت النيفلين"]
     },
     "Niter": {
       "name": "ملح البارود",
@@ -560,7 +560,7 @@
     },
     "Orthoclase": {
       "name": "أورثوكليز",
-      "aliases": ["الأورثوكليز", "فلسبار البوتاسيوم", "فلسبار بوتاسي"]
+      "aliases": ["الأورثوكليز", "فلسبار البوتاسيوم", "فلسبار بوتاسي", "فلسبار بوتاس"]
     },
     "Pearl Ash": {
       "name": "بوتاس",
@@ -576,7 +576,7 @@
     },
     "Silica": {
       "name": "سيليكا",
-      "aliases": ["السيليكا", "كوارتز", "الكوارتز", "ثاني أكسيد السيليكون"]
+      "aliases": ["السيليكا", "كوارتز", "الكوارتز", "ثاني أكسيد السيليكون", "رمل السيليكا", "كوارتز مطحون"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "جير مطفأ",
@@ -600,7 +600,7 @@
     },
     "Talc": {
       "name": "تالك",
-      "aliases": ["التالك", "طلق", "الطلق", "حجر صابوني", "ستياتيت"]
+      "aliases": ["التالك", "تلك", "التلك", "طلق", "الطلق", "حجر صابوني", "ستياتيت"]
     },
     "Titanium Oxide": {
       "name": "أكسيد التيتانيوم",
@@ -608,7 +608,7 @@
     },
     "Whiting": {
       "name": "كربونات الكالسيوم",
-      "aliases": ["وايتينغ", "طباشير", "الطباشير", "سبيداج", "حجر جيري مطحون", "كالسيت"]
+      "aliases": ["وايتينغ", "كربونات كالسيوم", "سبيداج", "حجر جيري مطحون", "كالسيت"]
     },
     "Zinc Oxide": {
       "name": "أكسيد الزنك",
@@ -3271,7 +3271,7 @@
     },
     "China Clay": {
       "name": "کائولن",
-      "aliases": ["خاک چینی", "رس چینی", "کائولینیت"]
+      "aliases": ["خاک چینی", "رس چینی", "کائولینیت", "کائولن مرند", "پودر کائولن"]
     },
     "Colemanite (theoretical)": {
       "name": "کلمنیت",
@@ -3331,7 +3331,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "نفلین سینیت",
-      "aliases": ["سینیت نفلینی"]
+      "aliases": ["سینیت نفلینی", "پودر نفلین سینیت"]
     },
     "Niter": {
       "name": "شوره",
@@ -3339,7 +3339,7 @@
     },
     "Orthoclase": {
       "name": "ارتوکلاز",
-      "aliases": ["فلدسپار پتاسیک", "فلدسپات پتاسیم"]
+      "aliases": ["فلدسپار پتاسیک", "فلدسپات پتاسیم", "فلدسپات پتاسیک", "فلدسپار پتاس", "پودر فلدسپار"]
     },
     "Pearl Ash": {
       "name": "پتاس",
@@ -3355,7 +3355,7 @@
     },
     "Silica": {
       "name": "سیلیس",
-      "aliases": ["کوارتز", "دی‌اکسید سیلیسیم", "پودر کوارتز", "سیلیکا"]
+      "aliases": ["کوارتز", "دی‌اکسید سیلیسیم", "پودر کوارتز", "سیلیکا", "پودر سیلیس", "سیلیس مش 320"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "آهک شکفته",
@@ -3379,7 +3379,7 @@
     },
     "Talc": {
       "name": "تالک",
-      "aliases": ["استئاتیت", "سنگ صابون"]
+      "aliases": ["استئاتیت", "سنگ صابون", "پودر تالک", "تالک سوپر وایت"]
     },
     "Titanium Oxide": {
       "name": "اکسید تیتانیم",
@@ -3387,7 +3387,7 @@
     },
     "Whiting": {
       "name": "کربنات کلسیم",
-      "aliases": ["وایتینگ", "پودر سنگ آهک", "گچ فرنگی", "کلسیت"]
+      "aliases": ["وایتینگ", "پودر سنگ آهک", "گچ فرنگی", "کلسیت", "پودر کربنات کلسیم"]
     },
     "Zinc Oxide": {
       "name": "اکسید روی",
@@ -3887,7 +3887,7 @@
     },
     "China Clay": {
       "name": "Kaolin",
-      "aliases": ["Puting luwad", "Luwad porselana", "Kaolina"]
+      "aliases": ["Puting luwad", "Luwad na porselana", "Kaolina", "China clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Kolemanita",
@@ -3947,7 +3947,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Siyenitang nepelina",
-      "aliases": ["Nepelina siyenita"]
+      "aliases": ["Nepelina siyenita", "Nepheline syenite"]
     },
     "Niter": {
       "name": "Salitre",
@@ -3955,7 +3955,7 @@
     },
     "Orthoclase": {
       "name": "Ortoklasa",
-      "aliases": ["Peldspatong potasyo", "Potasyo peldspato"]
+      "aliases": ["Peldspatong potasyo", "Potasyo peldspato", "Potash feldspar", "Potassium feldspar"]
     },
     "Pearl Ash": {
       "name": "Abo ng perlas",
@@ -3971,7 +3971,7 @@
     },
     "Silica": {
       "name": "Silika",
-      "aliases": ["Kuwarso", "Dioksido ng silisyo", "Pulbos ng kuwarso"]
+      "aliases": ["Kuwarso", "Dioksido ng silisyo", "Pulbos ng kuwarso", "Silica", "Quartz"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Pinatay na apog",
@@ -3995,7 +3995,7 @@
     },
     "Talc": {
       "name": "Talko",
-      "aliases": ["Batong sabon", "Esteatita"]
+      "aliases": ["Batong sabon", "Esteatita", "Talc"]
     },
     "Titanium Oxide": {
       "name": "Oksido ng titanyo",
@@ -4003,7 +4003,7 @@
     },
     "Whiting": {
       "name": "Karbonato ng kalsiyo",
-      "aliases": ["Dinurog na tisa", "Dinurog na batong-apog", "Tisa", "Kalsita"]
+      "aliases": ["Dinurog na tisa", "Dinurog na batong-apog", "Tisa", "Kalsita", "Whiting", "Calcium carbonate"]
     },
     "Zinc Oxide": {
       "name": "Oksido ng sink",
@@ -5581,7 +5581,7 @@
     },
     "China Clay": {
       "name": "Kaolin",
-      "aliases": ["Tanah liat porselen", "Lempung Cina", "Kaolinit"]
+      "aliases": ["Tanah liat porselen", "Lempung Cina", "Kaolinit", "China Clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Kolemanit",
@@ -5641,7 +5641,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nefelin sienit",
-      "aliases": ["Sienit nefelin"]
+      "aliases": ["Sienit nefelin", "Nepheline Syenite"]
     },
     "Niter": {
       "name": "Sendawa",
@@ -5649,7 +5649,7 @@
     },
     "Orthoclase": {
       "name": "Ortoklas",
-      "aliases": ["Feldspar kalium", "Kalium feldspar"]
+      "aliases": ["Feldspar kalium", "Kalium feldspar", "Potassium Feldspar", "Felspar kalium"]
     },
     "Pearl Ash": {
       "name": "Abu mutiara",
@@ -5665,7 +5665,7 @@
     },
     "Silica": {
       "name": "Silika",
-      "aliases": ["Kuarsa", "Silikon dioksida", "Tepung kuarsa"]
+      "aliases": ["Kuarsa", "Silikon dioksida", "Tepung kuarsa", "Pasir silika", "Kuarsa giling"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Kapur padam",
@@ -5689,7 +5689,7 @@
     },
     "Talc": {
       "name": "Talek",
-      "aliases": ["Steatit", "Batu sabun"]
+      "aliases": ["Steatit", "Batu sabun", "Talk"]
     },
     "Titanium Oxide": {
       "name": "Titanium oksida",
@@ -5697,7 +5697,7 @@
     },
     "Whiting": {
       "name": "Kalsium karbonat",
-      "aliases": ["Kapur tulis", "Batu kapur giling", "Kalsit"]
+      "aliases": ["Whiting", "Tepung kalsium karbonat", "Batu kapur giling", "Kalsit"]
     },
     "Zinc Oxide": {
       "name": "Seng oksida",
@@ -8815,7 +8815,7 @@
     },
     "China Clay": {
       "name": "Kaolin",
-      "aliases": ["Tanah liat porselin", "Tanah liat cina", "Kaolin teori"]
+      "aliases": ["Tanah liat porselin", "Tanah liat cina", "Kaolin teori", "Kaolinit", "China Clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Kolemanit (teori)",
@@ -8875,7 +8875,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nefelin sienit (tipikal)",
-      "aliases": ["Nefelin sienit"]
+      "aliases": ["Nefelin sienit", "Sienit nefelin", "Nepheline Syenite"]
     },
     "Niter": {
       "name": "Kalium nitrat",
@@ -8883,7 +8883,7 @@
     },
     "Orthoclase": {
       "name": "Ortoklas",
-      "aliases": ["Feldspar kalium", "Feldspar potasy"]
+      "aliases": ["Feldspar kalium", "Feldspar potasy", "Kalium feldspar", "Potash Feldspar"]
     },
     "Pearl Ash": {
       "name": "Kalium karbonat",
@@ -8899,7 +8899,7 @@
     },
     "Silica": {
       "name": "Silika",
-      "aliases": ["Kuarza", "Silikon dioksida", "Pasir silika"]
+      "aliases": ["Kuarza", "Silikon dioksida", "Pasir silika", "Serbuk kuarza", "Kuarza kisar"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Kapur mati (kalsium hidroksida)",
@@ -8923,7 +8923,7 @@
     },
     "Talc": {
       "name": "Talkum",
-      "aliases": ["Batu sabun", "Steatit", "Magnesium silikat"]
+      "aliases": ["Batu sabun", "Steatit", "Magnesium silikat", "Serbuk talkum", "Talc"]
     },
     "Titanium Oxide": {
       "name": "Titanium oksida",
@@ -8931,7 +8931,7 @@
     },
     "Whiting": {
       "name": "Kalsium karbonat (whiting)",
-      "aliases": ["Kalsium karbonat", "Kapur tulis", "Whiting"]
+      "aliases": ["Kalsium karbonat", "Serbuk batu kapur", "Kalsit", "Whiting"]
     },
     "Zinc Oxide": {
       "name": "Zink oksida",
@@ -13904,7 +13904,7 @@
     },
     "China Clay": {
       "name": "ดินขาว",
-      "aliases": ["เคโอลิน", "คาโอลิน", "ดินพอร์ซเลน", "ไชนาเคลย์"]
+      "aliases": ["เคโอลิน", "คาโอลิน", "ดินพอร์ซเลน", "ไชนาเคลย์", "China Clay"]
     },
     "Colemanite (theoretical)": {
       "name": "โคลมาไนต์",
@@ -13972,7 +13972,7 @@
     },
     "Orthoclase": {
       "name": "ออร์โทเคลส",
-      "aliases": ["หินฟันม้าโพแทช", "เฟลด์สปาร์โพแทช", "โพแทสเซียมเฟลด์สปาร์"]
+      "aliases": ["หินฟันม้าโพแทช", "เฟลด์สปาร์โพแทช", "โพแทสเซียมเฟลด์สปาร์", "โปแทสเซียมเฟลสปาร์", "หินฟันม้า", "Potash feldspar"]
     },
     "Pearl Ash": {
       "name": "เพิร์ลแอช",
@@ -13988,7 +13988,7 @@
     },
     "Silica": {
       "name": "ซิลิกา",
-      "aliases": ["ควอตซ์", "ซิลิคอนไดออกไซด์", "หินเขี้ยวหนุมานบด", "ทรายแก้ว"]
+      "aliases": ["ควอตซ์", "ซิลิคอนไดออกไซด์", "หินเขี้ยวหนุมานบด", "ทรายแก้ว", "ทรายแก้ว 325 mesh", "ควอตซ์บด"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "ปูนขาวสุก",
@@ -14012,7 +14012,7 @@
     },
     "Talc": {
       "name": "ทัลค์",
-      "aliases": ["หินสบู่", "สเตียไทต์", "ทัลคัม"]
+      "aliases": ["หินสบู่", "สเตียไทต์", "ทัลคัม", "แป้งทัลค์"]
     },
     "Titanium Oxide": {
       "name": "ไทเทเนียมออกไซด์",
@@ -14020,7 +14020,7 @@
     },
     "Whiting": {
       "name": "แคลเซียมคาร์บอเนต",
-      "aliases": ["ไวทิง", "หินปูนบด", "ดินสอพอง", "ชอล์ก", "แคลไซต์"]
+      "aliases": ["ไวทิง", "หินปูนบด", "ชอล์ก", "แคลไซต์"]
     },
     "Zinc Oxide": {
       "name": "สังกะสีออกไซด์",
@@ -14982,7 +14982,7 @@
     },
     "China Clay": {
       "name": "Cao lanh",
-      "aliases": ["Đất sét trắng", "Đất sét sứ", "Kaolinit"]
+      "aliases": ["Đất sét trắng", "Đất sét sứ", "Kaolinit", "Kaolin", "China clay"]
     },
     "Colemanite (theoretical)": {
       "name": "Colemanit",
@@ -15042,7 +15042,7 @@
     },
     "Nepheline Syenite (typical)": {
       "name": "Nephelin xienit",
-      "aliases": ["Xienit nephelin"]
+      "aliases": ["Xienit nephelin", "Nepheline syenite"]
     },
     "Niter": {
       "name": "Diêm tiêu",
@@ -15050,7 +15050,7 @@
     },
     "Orthoclase": {
       "name": "Octocla",
-      "aliases": ["Trường thạch kali", "Orthoclas"]
+      "aliases": ["Trường thạch kali", "Orthoclas", "Fenspat kali", "Potash feldspar"]
     },
     "Pearl Ash": {
       "name": "Bồ tạt",
@@ -15066,7 +15066,7 @@
     },
     "Silica": {
       "name": "Thạch anh",
-      "aliases": ["Silica", "Silic đioxit", "Bột thạch anh"]
+      "aliases": ["Silica", "Silic đioxit", "Bột thạch anh", "Cát thạch anh", "Cát silica"]
     },
     "Slaked Lime (Calcium Hydroxide)": {
       "name": "Vôi tôi",
@@ -15090,7 +15090,7 @@
     },
     "Talc": {
       "name": "Bột talc",
-      "aliases": ["Steatit", "Hoạt thạch"]
+      "aliases": ["Steatit", "Hoạt thạch", "Talc"]
     },
     "Titanium Oxide": {
       "name": "Titan oxit",
@@ -15098,7 +15098,7 @@
     },
     "Whiting": {
       "name": "Canxi cacbonat",
-      "aliases": ["Bột đá vôi", "Đá phấn nghiền", "Canxit"]
+      "aliases": ["Bột đá vôi", "Đá phấn nghiền", "Canxit", "Bột đá", "Whiting", "Đá vôi nghiền"]
     },
     "Zinc Oxide": {
       "name": "Kẽm oxit",
