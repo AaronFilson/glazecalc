@@ -188,12 +188,14 @@ describe('IndexNow', function () {
       ])
     ).to.deep.equal([]);
 
-    // Localized material names target only non-English material pages.
+    // Localized material names target non-English material and famous-glaze detail pages.
     const matNameUrls = affectedUrls(SITE, ['data/material-names.json'])!;
     expect(matNameUrls).to.include(SITE + '/de/materials');
     expect(matNameUrls).to.include(SITE + '/de/materials/silica');
+    expect(matNameUrls).to.include(SITE + '/de/famous-glazes/oribe');
     expect(matNameUrls).not.to.include(SITE + '/materials');
     expect(matNameUrls).not.to.include(SITE + '/materials/silica');
+    expect(matNameUrls).not.to.include(SITE + '/famous-glazes/oribe');
 
     // Unpublishing a famous glaze still pings /famous-glazes across live languages without pinging the removed slug.
     const unpubUrls = affectedUrls(SITE, ['data/famous-glazes/unpublished-example.json'])!;

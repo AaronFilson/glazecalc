@@ -232,6 +232,7 @@ describe('famous glazes: the data', function () {
     expect(germanIndex).not.to.have.property('leadFree');
     expect(germanIndex).not.to.have.property('sources');
     expect(germanIndex).not.to.have.property('versions');
+    expect(germanIndex).not.to.have.property('materialNames');
 
     const german = JSON.parse(files['de/iznik.json']!);
     expect(german.slug).to.equal('iznik');
@@ -239,11 +240,23 @@ describe('famous glazes: the data', function () {
     expect(german.summary.de).to.equal(iznikFile.summary!['de']);
     expect(german.leadFree.note.en).to.equal(iznikFile.leadFree!.note.en);
     expect(german.leadFree.prefer[0].fields.length).to.be.above(0);
+    expect(JSON.parse(files['de/oribe.json']!).materialNames).to.include({
+      Silica: 'Quarzmehl',
+      Whiting: 'Schlämmkreide',
+      Talc: 'Talkum'
+    });
+    expect(JSON.parse(files['ja/oribe.json']!).materialNames).to.include({
+      Silica: '珪石',
+      Whiting: '石灰石',
+      Talc: 'タルク'
+    });
     // A language a field is not translated into: its English alone, which the page marks.
     const bare = famous.glazeIn(famous.resolveGlaze(fixture), 'fr');
     expect(bare.origin).to.eql({ en: fixture.origin!.en });
     const english = JSON.parse(files['en/iznik.json']!);
     expect(Object.keys(english.summary)).to.eql(['en']);
+    expect(english).not.to.have.property('materialNames');
+    expect(JSON.parse(files['en/oribe.json']!)).not.to.have.property('materialNames');
     // Small enough for every prerendered page to carry (scripts/prerender.mjs MAX_GZIPPED).
     for (const name of ['de.json', 'ta.json', 'de/iznik.json', 'ta/iznik.json'])
       expect(files[name]!.length, name).to.be.below(40_000);

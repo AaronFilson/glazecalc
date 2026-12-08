@@ -18,6 +18,7 @@ import { cleanFamousDescription, cleanFamousTitle, isNativeRedundant } from '../
 import { fixed, formatPlain } from '../../shared/format';
 import { REGIONS, chosenRegion } from '../../shared/library-info';
 import { Breadcrumb } from '../../shared/breadcrumb';
+import { localizedMaterialLabel } from '../../shared/material-label';
 import { PageHeader } from '../../shared/page-header';
 import {
   PAGE_MODIFIED,
@@ -150,7 +151,7 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
               <tr>
                 <th scope="row">
                   <bdi
-                    ><a [routerLink]="materialHref(line.record.name)">{{ line.record.name }}</a></bdi
+                    ><a [routerLink]="materialHref(line.record.name)">{{ materialLabel(line.record.name) }}</a></bdi
                   >
                 </th>
                 <td class="num">{{ formatPlain(line.amount) }}</td>
@@ -252,7 +253,7 @@ const unityRows = (unity: Record<string, number>): Array<{ oxide: string; amount
               <tr>
                 <th scope="row">
                   <bdi
-                    ><a [routerLink]="materialHref(line.name)">{{ line.name }}</a></bdi
+                    ><a [routerLink]="materialHref(line.name)">{{ materialLabel(line.name) }}</a></bdi
                   >
                 </th>
                 <td class="num">{{ formatPlain(line.amount) }}</td>
@@ -415,6 +416,8 @@ export class FamousGlazePage {
   protected readonly formatPlain = formatPlain;
   protected readonly fixed = fixed;
   protected readonly materialHref = (name: string): string => '/materials/' + materialSlug(name);
+  protected readonly materialLabel = (name: string): string =>
+    localizedMaterialLabel({ name }, this.language, this.glaze().materialNames?.[name]);
   protected readonly unityRows = unityRows;
   protected readonly regions = REGIONS;
   protected readonly verdictKeys = VERDICT_KEYS;

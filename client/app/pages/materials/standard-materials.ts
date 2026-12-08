@@ -2,6 +2,7 @@ import { formatFormula, oxidesGivenIn } from '../../../../lib/chemistry';
 import text from '../../../../lib/catalog/data/materials.ndjson';
 import { materialSlug } from '../../../../lib/material-slug';
 import { Material } from '../../core/models';
+import { localizedMaterialLabel, localizedMaterialShortName } from '../../shared/material-label';
 
 /**
  * The standard materials, from the file the database is seeded from
@@ -33,46 +34,7 @@ export const materialPath = (material: Pick<Material, 'name'>): string => '/mate
 /** The page of a material by its name or one of its other names, if the library has one; otherwise undefined. */
 export const materialNamed = (name: string): Material | undefined => BY_SLUG.get(materialSlug(name));
 
-const PAREN_RE = /^(.+?) \(([^)]+)\)$/;
-const JA_SCRIPT_RE = /[\u3040-\u30ff\u4e00-\u9fff]/;
-
-/**
- * Formats a standard material's display label in `language`:
- * leads with the localized generic name + English name in parentheses (`Quarzmehl (Silica)`, `珪石 (Silica)`),
- * flips embedded Japanese/Vietnamese native parentheticals (`天草陶石 (Amakusa Pottery Stone)`),
- * and leaves supplier/trade names (`Ferro Frit 3134`, `EPK Kaolin`) untouched.
- */
-export function localizedMaterialLabel(
-  material: Pick<Material, 'name'>,
-  language: string,
-  localizedName?: string
-): string {
-  const english = material.name;
-  if (!language || language === 'en') return english;
-  const loc = localizedName?.trim();
-  if (loc && loc.toLowerCase() !== english.toLowerCase()) {
-    const baseEnglish = english.replace(/ \([^)]+\)$/, '');
-    if (loc.toLowerCase() === baseEnglish.toLowerCase()) return loc;
-    const locParen = PAREN_RE.exec(loc);
-    if (locParen) {
-      const [, locOuter, locInner] = locParen;
-      if (locOuter!.trim().toLowerCase() === baseEnglish.toLowerCase()) return loc;
-      return `${locOuter!.trim()} — ${locInner!.trim()} (${baseEnglish})`;
-    }
-    return `${loc} (${baseEnglish})`;
-  }
-  const paren = PAREN_RE.exec(english);
-  if (paren) {
-    const [, outer, inner] = paren;
-    if (language === 'ja' && JA_SCRIPT_RE.test(inner!)) {
-      return `${inner} (${outer})`;
-    }
-    if (language === 'vi' && (inner === 'Tro trấu' || inner === 'Đất sét trắng Trúc Thôn')) {
-      return `${inner} (${outer})`;
-    }
-  }
-  return english;
-}
+export { localizedMaterialLabel, localizedMaterialShortName };
 
 /** Published famous glazes that use each standard material (English titles; localized titles come from `materials.famous.<slug>`). */
 export const FAMOUS_BY_MATERIAL: Readonly<Record<string, ReadonlyArray<{ slug: string; name: string }>>> = {

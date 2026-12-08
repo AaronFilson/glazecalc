@@ -210,7 +210,8 @@ describe('the page of a standard material', () => {
     name: string | Material,
     language = 'en',
     translated: readonly string[] = ['en'],
-    routes: Routes = []
+    routes: Routes = [],
+    extraMessages?: Record<string, string>
   ) => {
     TestBed.resetTestingModule();
     TestBed.configureTestingModule({
@@ -222,6 +223,7 @@ describe('the page of a standard material', () => {
         { provide: ActivatedRoute, useValue: { data: of({ material: typeof name === 'string' ? named(name) : name }) } }
       ]
     });
+    if (extraMessages) TestBed.inject(TranslocoService).setTranslation(extraMessages, language, { merge: true });
     const fixture = TestBed.createComponent(MaterialInfoPage);
     await fixture.whenStable();
     return { fixture, page: fixture.nativeElement as HTMLElement };
@@ -583,6 +585,27 @@ describe('the page of a standard material', () => {
       'Materials',
       'Ferro Frit 3134'
     ]);
+  });
+
+  it('uses the full bilingual display name in headings and captions, and the concise localized name in prose', async () => {
+    const { page } = await render('Amakusa Pottery Stone (天草陶石)', 'ja', ['en', 'ja']);
+    expect(page.querySelector('h1')?.textContent?.trim()).toBe('天草陶石 (Amakusa Pottery Stone)');
+    expect(page.querySelector('.guide-table caption')?.textContent?.trim()).toBe(
+      'Oxides in 天草陶石 (Amakusa Pottery Stone)'
+    );
+    const analysisProse = page.querySelector('#analysis')?.closest('section')?.querySelector('p')?.textContent ?? '';
+    expect(analysisProse).toContain('analysis of 天草陶石 as');
+    expect(analysisProse).not.toContain('(Amakusa Pottery Stone)');
+    expect(page.querySelector('#use')?.closest('section')?.textContent).toContain('Add 天草陶石 to a recipe');
+
+    const { page: silicaPage } = await render('Silica', 'ja', ['en', 'ja'], [], { 'materials.name.silica': '珪石' });
+    expect(silicaPage.querySelector('h1')?.textContent?.trim()).toBe('珪石 (Silica)');
+    expect(silicaPage.querySelector('.guide-table caption')?.textContent?.trim()).toBe('Oxides in 珪石 (Silica)');
+    const silicaProse =
+      silicaPage.querySelector('#analysis')?.closest('section')?.querySelector('p')?.textContent ?? '';
+    expect(silicaProse).toContain('analysis of 珪石 as');
+    expect(silicaProse).not.toContain('(Silica)');
+    expect(silicaPage.querySelector('#use')?.closest('section')?.textContent).toContain('Add 珪石 to a recipe');
   });
 });
 

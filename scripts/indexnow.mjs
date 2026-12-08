@@ -88,7 +88,7 @@ export function affectedUrls(site, files) {
       addPage('/advice');
     } else if (file === 'data/material-names.json') {
       for (const page of PUBLIC_PAGES) {
-        if (page === '/materials' || page.startsWith('/materials/')) {
+        if (page === '/materials' || page.startsWith('/materials/') || page.startsWith('/famous-glazes/')) {
           addPage(
             page,
             offeredLanguages(page).filter((c) => c !== 'en')
