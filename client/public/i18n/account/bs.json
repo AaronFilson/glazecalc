@@ -395,7 +395,7 @@
       "sg": {
         "label": "Relativna gustoća",
         "saved": "Sačuvano: gustoća glazure kao relativna gustoća.",
-        "example": "SG 1.45"
+        "example": "RG 1,45"
       },
       "baume": {
         "label": "Stepeni Baumé, s areometra",

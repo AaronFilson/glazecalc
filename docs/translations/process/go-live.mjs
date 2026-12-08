@@ -33,19 +33,23 @@ for (const code of codes) {
 const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const write = (file, text) => (dry ? console.log('would write', file) : writeFileSync(file, text));
 
-// 1. live
+// 1. live (with reference pages)
 const languagesFile = ROOT + 'lib/regions/languages.js';
 let languages = readFileSync(languagesFile, 'utf8');
 for (const code of codes) {
   const name = escapeRegExp(code);
   const line = new RegExp(`^(  language\\('${name}', '[^']+', '[^']+')\\),$`, 'm');
-  // A language with options of its own (Irish, Maltese: { plainNotice: true }) gets live first among them.
+  // A language with options of its own (Irish, Maltese, Turkmen, Kyrgyz: { plainNotice: true }) gets live first and reference last.
   const withOptions = new RegExp(
-    `^(  language\\('${name}', '[^']+', '[^']+', \\{ )(?!live: true)([^}\\n]*\\}\\)),$`,
+    `^(  language\\('${name}', '[^']+', '[^']+', \\{ )(?!live: true)([^}\\n]*)( \\}\\)),$`,
     'm'
   );
-  if (line.test(languages)) languages = languages.replace(line, '$1, { live: true }),');
-  else if (withOptions.test(languages)) languages = languages.replace(withOptions, '$1live: true, $2,');
+  if (line.test(languages)) languages = languages.replace(line, '$1, { live: true, reference: true }),');
+  else if (withOptions.test(languages))
+    languages = languages.replace(withOptions, (_, head, opts, tail) => {
+      const ref = /\breference:\s*true\b/.test(opts) ? '' : ', reference: true';
+      return `${head}live: true, ${opts}${ref}${tail},`;
+    });
   else if (!new RegExp(`^  language\\('${name}', [^\\n]*live: true`, 'm').test(languages))
     throw new Error(code + ': not in languages.js');
 }

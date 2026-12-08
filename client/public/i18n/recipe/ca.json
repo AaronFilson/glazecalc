@@ -796,7 +796,7 @@
     "backToRecipes": "Tornar a les receptes",
     "pasteHeading": "Enganxar",
     "pasteLabel": "Receptes per llegir",
-    "pasteHelp": "Un material per línia, amb la quantitat davant o darrere, com ara «Custer Feldspar 25» o «EPK 20,5 %», o columnes copiades d’un full de càlcul. Marqueu els colorants amb «+» o poseu-los sota una capçalera com «Addicions». Comenceu cada recepta amb el seu nom en una línia pròpia.",
+    "pasteHelp": "Un material per línia, amb la quantitat davant o darrere, com ara «Custer Feldspar 25» o «EPK 20,5 %», o columnes copiades d’un full de càlcul. Marqueu els colorants amb «+» o poseu-los sota una capçalera com «Additions». Comenceu cada recepta amb el seu nom en una línia pròpia.",
     "read": "Llegir les receptes",
     "gettingLibrary": "S’estan carregant els materials…",
     "previewHeading": "Comprovar què s’ha llegit",

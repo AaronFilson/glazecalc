@@ -1,6 +1,6 @@
 # Glazecalc
 
-> Glazecalc (https://glazecalcapp.com) is a free, open-source ceramic glaze chemistry calculator, reference library, and studio notebook for potters, ceramicists, teachers, and students, available in 97 languages.
+> Glazecalc (https://glazecalcapp.com) is a free, open-source ceramic glaze chemistry calculator, reference library, and studio notebook for potters, ceramicists, teachers, and students, available in 105 languages.
 
 Glazecalc computes a glaze recipe's unity molecular formula (UMF / Seger formula), oxide weight-percent analysis, silica-to-alumina ratio, flux balance, loss on ignition, thermal expansion, Stull chart position, cone-fit verdict, and published firing-range and glaze-flaw cautions. Visitors can adjust an example glaze right on the home page or try the full calculator immediately without an account, and can create a free account (no ads, no analytics, no tracking) to keep recipes, a studio material shelf ("Match with what I have"), custom materials, colorants, line/triaxial blends, target-to-recipe solves, notes, and firing logs, offline or online. Made by Aaron Filson under the MIT License (https://github.com/AaronFilson/glazecalc).
 
@@ -32,7 +32,7 @@ Glazecalc computes a glaze recipe's unity molecular formula (UMF / Seger formula
 
 ## Project & Policies
 
-- [About Glazecalc](https://glazecalcapp.com/about): How the glaze chemistry calculations work, technical stack, credits, and all 96 offered languages.
+- [About Glazecalc](https://glazecalcapp.com/about): How the glaze chemistry calculations work, technical stack, credits, and all 105 offered languages.
 - [Privacy](https://glazecalcapp.com/privacy): Data handling, zero-tracking policy, and user rights.
 - [Terms of use](https://glazecalcapp.com/terms): Terms for using glazecalcapp.com.
-- [XML Sitemap Index](https://glazecalcapp.com/sitemap.xml): Per-language sitemaps across all 96 live languages.
+- [XML Sitemap Index](https://glazecalcapp.com/sitemap.xml): Per-language sitemaps across all 105 live languages.

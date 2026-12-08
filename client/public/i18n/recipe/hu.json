@@ -796,7 +796,7 @@
     "backToRecipes": "Vissza a receptjeihez",
     "pasteHeading": "Beillesztés",
     "pasteLabel": "Beolvasandó receptek",
-    "pasteHelp": "Soronként egy nyersanyag, előtte vagy utána a mennyiségével, például „Custer Feldspar 25” vagy „EPK 20,5 %”, vagy egy táblázatból átmásolt oszlopok. A színezőket jelölje „+” jellel, vagy tegye őket egy „Hozzáadott anyagok” nevű cím alá. Minden receptet a nevével kezdjen, külön sorban.",
+    "pasteHelp": "Soronként egy nyersanyag, előtte vagy utána a mennyiségével, például „Custer Feldspar 25” vagy „EPK 20,5 %”, vagy egy táblázatból átmásolt oszlopok. A színezőket jelölje „+” jellel, vagy tegye őket egy „Adalékok” nevű cím alá. Minden receptet a nevével kezdjen, külön sorban.",
     "read": "Receptek beolvasása",
     "gettingLibrary": "Nyersanyagok betöltése…",
     "previewHeading": "A beolvasottak ellenőrzése",

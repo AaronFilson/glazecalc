@@ -260,9 +260,9 @@ no language is switched on. For each language the waves add:
   set a witness cone, so they get the blind back-translation, in Opus, with the other safety text) and the label
   "Theoretical formula". A material's notes and hazards are already there (369 of 369 keys in all 45 languages).
   Commit translations before running `npm run i18n:sources`, as always.
-- **`go-live.mjs`** does not yet add the language to `REFERENCE_LANGUAGES`; add `reference: true` to its line in
-  lib/regions/languages.js by hand. `npm run check:i18n` then wants `reference/` and `records/` complete for it
-  (`checkReferenceLanguages`), and the build prerenders `/<code>/cones` and `/<code>/materials`.
+- **`go-live.mjs`** sets both `live: true` and `reference: true` on the language's line in `lib/regions/languages.js`.
+  `npm run check:i18n` then wants `reference/` and `records/` complete for it (`checkReferenceLanguages`), and the
+  build prerenders `/<code>/cones` and `/<code>/materials`.
 
 ## Indian regional languages, wave I4: Nepali and Sinhala (live)
 
