@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Glaze calculator and studio notebook",
     "heading": "Free glaze chemistry calculator for potters.",
-    "lead": "Understand your glazes, not just mix them. Enter a recipe and see its unity molecular formula (UMF), its silica to alumina ratio and its balance of fluxes at once. Keep your recipes, materials, colorants, notes and firing logs together in one private notebook.",
+    "lead": "Understand your glazes, not just mix them. Enter a recipe to see its unity molecular formula (UMF, or Seger formula), silica-to-alumina ratio, flux balance and Stull chart at once—or solve a recipe from a target formula. Keep your recipes, materials, colorants, notes and firing logs together in one private studio notebook.",
     "trialEnded": "Your trial has ended. Start a new one, or create a free account to keep your work.",
     "tryIt": "Try it now",
     "createAccount": "Create a free account",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Instant unity formula",
-        "text": "See fluxes, alumina and silica in unity, the way glaze chemists compare recipes, as soon as you enter a recipe."
+        "text": "See fluxes, alumina and silica in the unity (Seger) formula and on the Stull chart as soon as you enter a recipe, or solve a recipe from a target UMF."
       },
       "substitute": {
         "title": "Fix and substitute",
-        "text": "A material discontinued? Compare formulas to find a replacement that melts the same way."
+        "text": "A feldspar, frit or clay discontinued? Rebalance or solve from your materials on hand to match the fired oxide chemistry."
       },
       "notebook": {
         "title": "Your studio notebook",
@@ -54,7 +54,7 @@
     "title": "About Glazecalc",
     "lead": "A free, open-source glaze chemistry calculator and notebook for potters, ceramicists and students.",
     "whatHeading": "What it does",
-    "what": "Glazecalc turns a glaze recipe, the materials and how much of each you weigh out, into its unity molecular formula: the oxides the glaze is made of once fired, scaled so the fluxes add up to one. That makes recipes comparable, helps explain how a glaze behaves, and helps when a material has to be replaced.",
+    "what": "Glazecalc turns a glaze recipe, the materials and how much of each you weigh out, into its unity molecular formula (UMF, or Seger formula): the oxides the glaze is made of once fired, scaled so the fluxes add up to one, plotted on the Stull chart. You can also work backwards from a target formula to a recipe, compare glazes side by side, and reformulate when a material has to be replaced.",
     "alongside": "Alongside the calculator it keeps your recipes, your own materials, colorants and other additives, notes and firing logs, a page of practical <advice>glaze advice</advice>, and <guides>guides</guides> for new potters, from what a glaze is to firing it safely.",
     "numbersHeading": "How the numbers are worked out",
     "numbers": "Each material is described by its chemical formula or by an oxide analysis, plus its loss on ignition: the part that burns off in the kiln, such as the carbon dioxide in whiting or the water in kaolin. Glazecalc converts each amount to moles of each oxide using standard molar masses, adds them up across the recipe, and divides by the total moles of flux. Colorants and other additives are listed with a recipe but left out of the unity formula, as is usual.",

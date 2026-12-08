@@ -356,3 +356,15 @@ During the December 2026 live Search Console audit (`node scripts/gsc-market-aud
 - [ ] `https://glazecalcapp.com/nb/` (Norwegian Bokmål landing page — `Discovered - currently not indexed`)
 - [ ] `https://glazecalcapp.com/nl/famous-glazes/seger-porcelain` (`Seger-porseleinglazuur` — `Discovered - currently not indexed`)
 - [ ] `https://glazecalcapp.com/pt-PT/famous-glazes/porcelanato-matte` (`Vidrado acetinado-mate brasileiro para grés porcelânico` — `Discovered - currently not indexed`)
+
+---
+
+### 9. Wave 3 GSC Indexing Targets (`en`, `hi`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), these flagship English and Hindi pages were still `URL is unknown to Google` or `Discovered - currently not indexed`. After deploying Wave 3, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/famous-glazes/albany-slip` (`Albany Slip` — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/famous-glazes/seger-porcelain` (`Seger Porcelain Glaze` — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/famous-glazes/jaipur-blue-pottery` (`Jaipur Blue Pottery` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/materials/new-zealand-halloysite` (NZ Halloysite flagship — `URL is unknown to Google`)
+- [ ] `https://glazecalcapp.com/hi/famous-glazes/jaipur-blue-pottery` (`जयपुर ब्लू पॉटरी` — `Discovered - currently not indexed`)
