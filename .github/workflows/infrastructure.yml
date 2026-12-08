@@ -55,13 +55,13 @@ jobs:
       - name: Install
         run: npm ci --ignore-scripts --no-audit --no-fund
 
-      # High and critical fail the run. One moderate advisory has no fix to take:
-      # minimatch before 11.0.1 (GHSA-g3hv-75wg-m249, slow matching of crafted
-      # patterns) is bundled inside aws-cdk-lib (2.275.0 here; the newest release,
-      # 2.276.0, still bundles ^10.2.6), and an override cannot reach a bundled
-      # package. The only pattern it matches here is the mail forwarder asset's own
-      # exclude: ['test'] (lib/inbound-stack.ts). It goes when aws-cdk-lib bundles
-      # 11.0.1 or later.
+      # High and critical fail the run. One low advisory has no fix to take yet:
+      # minimatch 11.0.6 through 11.0.9 (GHSA-3924-r96c-gp9w, __proto__ poisoning of
+      # the shared matcher cache when options come from untrusted JSON) is bundled
+      # inside aws-cdk-lib (2.278.0 here, currently the newest release), and an
+      # override cannot reach a bundled package. The only pattern it matches here is
+      # the mail forwarder asset's own exclude: ['test'] (lib/inbound-stack.ts), with
+      # CDK's own options. It goes when aws-cdk-lib bundles 11.0.10 or later.
       - name: Check for known vulnerabilities
         run: npm audit --audit-level=high
 

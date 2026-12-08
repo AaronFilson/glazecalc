@@ -8,6 +8,8 @@
   },
   "overrides": {
     "basic-ftp": "6.2.4",
+    "glob": "14.0.7",
+    "minimatch": "11.0.10",
     "ws": "8.23.1"
   }
 }

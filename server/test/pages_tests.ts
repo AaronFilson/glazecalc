@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
+import { isLocalUrl } from '../app.ts';
 import {
   APP_PAGES,
   ENGLISH_ONLY_PAGES,
@@ -1148,6 +1149,19 @@ describe('pages in each language', () => {
       const res = await redirectOf(from!);
       expect(res.status, from).to.equal(301);
       expect(res.location, from).to.equal(to);
+    }
+    for (const path of ['/', '/guides/firing?x=1', '/?url=https://evil.example', '/evil.example']) {
+      expect(isLocalUrl(path), path).to.equal(true);
+    }
+    for (const bad of [
+      '//evil.example',
+      '/\\evil.example',
+      'https://evil.example',
+      'http://evil.example',
+      'javascript:alert(1)',
+      'http://['
+    ]) {
+      expect(isLocalUrl(bad), bad).to.equal(false);
     }
   });
 

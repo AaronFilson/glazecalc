@@ -208,8 +208,20 @@ const CLIENT = path.join(import.meta.dirname, '..', 'dist', 'glazecalc', 'browse
 const PRERENDERED = path.join(import.meta.dirname, '..', 'dist', 'glazecalc', 'prerendered');
 const missing = new Set<string>();
 
+/** Whether a redirect address stays on this site (CWE-601): same origin against a fixed host. */
+export function isLocalUrl(location: string): boolean {
+  try {
+    return new URL(location, 'https://glazecalc.invalid').origin === 'https://glazecalc.invalid';
+  } catch {
+    return false;
+  }
+}
+
 /** The request's query string, with its ?, or ''. */
-const queryOf = (req: Request): string => (req.url.includes('?') ? req.url.slice(req.url.indexOf('?')) : '');
+const queryOf = (req: Request): string => {
+  const at = req.url.indexOf('?');
+  return at === -1 ? '' : '?' + req.url.slice(at + 1);
+};
 
 // English pages are at the plain paths (/guides), so /en/guides (and
 // /EN/guides) goes there. Always to a path on this site: /en//other.example
@@ -221,7 +233,9 @@ app.use((req, res, next) => {
   const english = /^\/en(\/.*)?$/i.exec(req.path);
   if (english) {
     const target = '/' + (english[1] ?? '').replace(/^[/\\]+/, '');
-    return res.redirect(301, (withoutSlash(target) ?? target) + queryOf(req));
+    const location = (withoutSlash(target) ?? target) + queryOf(req);
+    if (isLocalUrl(location)) return res.redirect(301, location);
+    return res.redirect(301, '/');
   }
   // index.html is the home page under another name, which express.static
   // would send as it is (no canonical address, no nonce): send it home.
