@@ -237,9 +237,9 @@ $gc-tall-scripts: (
   'my': 1.7 1.45,
   'km': 1.75 1.5
 );
-// Tamil, Malayalam, Telugu, Kannada, Odia, Sinhala, Burmese and Khmer write long words or unspaced clauses:
-// a word or phrase wider than a phone breaks cleanly instead of making the page scroll sideways.
-:root:is(:lang(ta), :lang(ml), :lang(te), :lang(kn), :lang(or), :lang(si), :lang(my), :lang(km)) {
+// Tamil, Malayalam, Telugu, Kannada, Odia, Sinhala, Burmese, Khmer and Georgian write long words or unspaced
+// clauses: a word or phrase wider than a phone breaks cleanly instead of making the page scroll sideways.
+:root:is(:lang(ta), :lang(ml), :lang(te), :lang(kn), :lang(or), :lang(si), :lang(my), :lang(km), :lang(ka)) {
   overflow-wrap: anywhere;
 }
 @each $lang, $heights in $gc-tall-scripts {
