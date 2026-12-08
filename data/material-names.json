@@ -6202,7 +6202,7 @@
     },
     "Cryolite": {
       "name": "კრიოლიტი",
-      "aliases": ["ნატრიუმის ჰექსაფთოროალუმინატი"]
+      "aliases": ["ნატრიუმის ჰექსაფტოროალუმინატი"]
     },
     "Dolomite": {
       "name": "დოლომიტი",
@@ -6214,10 +6214,10 @@
     },
     "Fluorspar": {
       "name": "ფლუორიტი",
-      "aliases": ["კალციუმის ფთორიდი"]
+      "aliases": ["კალციუმის ფტორიდი"]
     },
     "Lead, Red": {
-      "name": "სურინჯი",
+      "name": "ტყვიის სურინჯი",
       "aliases": ["მინიუმი", "ტყვიის (II,IV) ოქსიდი"]
     },
     "Lead, White": {
@@ -6225,7 +6225,7 @@
       "aliases": ["ტყვიის ფუძე კარბონატი", "ცერუსიტი"]
     },
     "Lead, Yellow": {
-      "name": "მასიკოტი",
+      "name": "ტყვიის ყვითელი ოქსიდი (მასიკოტი)",
       "aliases": ["ტყვიის მონოქსიდი"]
     },
     "Lepidolite": {
@@ -8535,7 +8535,7 @@
       "aliases": ["Церуссит"]
     },
     "Lead, Yellow": {
-      "name": "Массикот",
+      "name": "Хар тугалганы шар исэл (массикот)",
       "aliases": ["Хар тугалганы исэл"]
     },
     "Lepidolite": {
@@ -14193,7 +14193,7 @@
       "aliases": ["Alýuminiý oksidi", "Korund"]
     },
     "Calcined Kaolin (theoretical)": {
-      "name": "Köýdürilen kaolin (teoretik)",
+      "name": "Köýdürilen kaolin (teoretiki)",
       "aliases": ["Köýdürilen kaolin", "Metakaolin"]
     },
     "China Clay": {
@@ -14201,7 +14201,7 @@
       "aliases": ["Farfor toýny", "Kaolinit"]
     },
     "Colemanite (theoretical)": {
-      "name": "Kolemanit (teoretik)",
+      "name": "Kolemanit (teoretiki)",
       "aliases": ["Kolemanit"]
     },
     "Cornwall Stone": {
@@ -14233,7 +14233,7 @@
       "aliases": ["Serussit"]
     },
     "Lead, Yellow": {
-      "name": "Massikot",
+      "name": "Sary gurşun (massikot)",
       "aliases": ["Gurşun monooksidi"]
     },
     "Lepidolite": {
@@ -14297,7 +14297,7 @@
       "aliases": ["Natriý selitrasy", "Çili selitrasy"]
     },
     "Spodumene (theoretical)": {
-      "name": "Spodumen (teoretik)",
+      "name": "Spodumen (teoretiki)",
       "aliases": ["Spodumen"]
     },
     "Strontium Carbonate": {

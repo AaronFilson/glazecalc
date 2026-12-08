@@ -68,7 +68,7 @@
     "for": "Näme üçin",
     "call": "Jaň ediň",
     "notes": "Iş wagty we bellikler",
-    "emergency": "Gyssagly ýagdaý: huşsuz, dem almaýar, gyzma tutmasy",
+    "emergency": "Gyssagly ýagdaý: huşsuz, dem almaýar, tutgaý",
     "poisonAdvice": "{who, select, children {Zäherlenme boýunça maslahat: {name} (diňe çagalar üçin)} other {Zäherlenme boýunça maslahat: {name}}}",
     "or": "ýa-da {number}",
     "orCall": "ýa-da <link>{number}</link>",

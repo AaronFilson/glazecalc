@@ -1,0 +1,172 @@
+{
+  "language": "bs",
+  "model": "gemini-4",
+  "auditedAt": "2026-12-07",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.lowExpansionFrit#220",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Low-expansion frits are craze cures, used at about 5-10%. As the main frit the glaze may not melt fully at cone 06-02 and can look dull; where it does melt, it may shiver, throwing sharp flakes off rims.",
+      "backTranslation": "Low thermal expansion frits serve against crazing and are used in an amount of about 5 – 10%. As the main frit, the glaze might not melt completely at cone 06 – 02 and may look cloudy; where it melts, shivering [lit. flaking/peeling] can occur, with sharp flakes falling off the edges.",
+      "translated": "Frite niskog toplotnog širenja služe protiv pucanja glazure i koriste se u količini od oko 5 – 10%. Kao glavna frita, glazura se na kupi 06 – 02 možda neće potpuno istopiti i može izgledati mutno; gdje se istopi, može doći do ljuštenja, uz oštre ljuspice koje otpadaju s rubova.",
+      "proposedFix": "Frite niskog toplotnog širenja služe protiv pucanja glazure i koriste se u količini od oko 5 do 10%. Kao glavna frita, glazura se na kupi 06 – 02 možda neće potpuno istopiti i može izgledati bez sjaja; gdje se istopi, može doći do ljuštenja, uz oštre ljuspice koje otpadaju s rubova.",
+      "rationale": "Two minor issues: (1) 'od oko 5 – 10%' mixes 'od' with an en dash, which docs/translations/bs.md §1 Punctuation explicitly forbids ('never mix („od 1222 – 1240 °C”)'); (2) 'can look dull' means lacking gloss ('bez sjaja'), whereas 'mutno' means cloudy/turbid."
+    },
+    {
+      "id": "i18n-json:records:an-air-floated-georgia-kaolin-and-1f3wllh#328",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "An air-floated Georgia kaolin and the most plastic kaolin commonly sold in North America. It helps suspend glazes but is not thixotropic like EPK, and its TiO2 (1.4%) makes it fire less white than EPK.",
+      "backTranslation": "Air-floated kaolin from Georgia and the most plastic kaolin commonly sold in North America. Helps keep glaze in suspension, but is not thixotropic like EPK, and because of TiO2 (1.4%) fires less white than EPK.",
+      "translated": "Zračno separirani kaolin iz Georgije i najplastičniji kaolin koji se uobičajeno prodaje u Sjevernoj Americi. Pomaže da glazura ostane u suspenziji, ali nije tiksotropan kao EPK, a zbog TiO2 (1,4%) peče se manje bijelo od EPK.",
+      "proposedFix": "Zračno separirani kaolin iz Georgije i najplastičniji kaolin koji se uobičajeno prodaje u Sjevernoj Americi. Pomaže da glazura ostane u suspenziji, ali nije tiksotropan kao EPK, a zbog TiO2 (1,4%) peče se manje bijelo od kaolina EPK.",
+      "rationale": "The preposition 'od' requires genitive; leaving the trade name 'EPK' bare ('od EPK') is ungrammatical. Adding the common noun 'kaolina' ('od kaolina EPK') satisfies Bosnian grammar and docs/translations/bs.md §1 rule for undeclinable trade names."
+    },
+    {
+      "id": "i18n-json:records:a-fine-plastic-kentucky-ball-clay-1l3mfwi#329",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A fine, plastic Kentucky ball clay, the usual US ''ball clay'' in glaze and body recipes. In glazes it adds alumina and silica and helps keep the slurry suspended; it fires off-white to buff because of its iron and titanium.",
+      "backTranslation": "Fine, plastic ball clay from Kentucky, the usual American \"ball clay\" in glaze and clay body recipes. In glazes it provides alumina and silicon dioxide and helps keep glaze slurry from settling; because of iron and titanium it fires off-white to light beige.",
+      "translated": "Fina, plastična ball clay iz Kentuckyja, uobičajena američka „ball clay” u receptima za glazure i mase. U glazurama daje glinicu i silicij-dioksid i pomaže da glazurna suspenzija ne taloži; zbog željeza i titanija peče se od prljavobijele do svijetle bež boje.",
+      "proposedFix": "Fina, plastična ball clay iz Kentuckyja, uobičajena američka „ball clay” u receptima za glazure i mase. U glazurama daje glinicu i silicij-dioksid i pomaže da se glazurna suspenzija ne taloži; zbog željeza i titanija peče se od prljavobijele do svijetle bež boje.",
+      "rationale": "Missing reflexive pronoun 'se' with 'taložiti se' (docs/translations/bs.md §2.6 'settle → taložiti se'); should be 'da se glazurna suspenzija ne taloži'."
+    },
+    {
+      "id": "i18n-json:records:standard-low-solubility-lead-bisilicate-frit-ei7bg3#425",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Standard low-solubility lead bisilicate frit (about 65% lead oxide) for bright, glossy earthenware glazes at 950-1050°C (Walker; expansion 72 x10^-7). It is sold in Australia as 4064 or 3531 by Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies and Blackwattle Pottery (''Frit 3531 (replaces 4064)'').",
+      "backTranslation": "Standard low-solubility lead bisilicate frit (about 65% lead oxide) for bright, glossy earthenware glazes at 950 – 1050 °C (Walker; expansion 72 x10^-7). Sold in Australia as 4064 or 3531 at Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies, and Blackwattle Pottery (\"Frit 3531 (replaces 4064)\").",
+      "translated": "Standardna slabo rastvorljiva frita olovnog bisilikata (oko 65% olovo-oksida) za svijetle, sjajne glazure za zemljanu keramiku na 950 – 1050 °C (Walker; širenje 72 x10^-7). U Australiji se prodaje kao 4064 ili 3531 kod Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies i Blackwattle Pottery („Frit 3531 (replaces 4064)”).",
+      "proposedFix": "Standardna slabo rastvorljiva frita olovnog bisilikata (oko 65% olovo-oksida) za blistave, sjajne glazure za zemljanu keramiku na 950 – 1050 °C (Walker; širenje 72 x10^-7). U Australiji se prodaje kao 4064 ili 3531 kod Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies i Blackwattle Pottery („Frit 3531 (replaces 4064)”).",
+      "rationale": "'bright, glossy' in lead earthenware glazes refers to lustre/brilliance ('blistave, sjajne'), whereas 'svijetle' reads as light-coloured."
+    },
+    {
+      "id": "i18n-json:records:natural-hydrous-aluminum-silicate-ore-vanderbilt-ccnuwy#443",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, minor kaolin and muscovite). Non-plastic; shows slight permanent expansion during dehydroxylation at 650–870 °C and low reversible thermal expansion below cone 13, reducing firing shrinkage,moisture expansion and thermal shock in tile, stoneware and refractory bodies.",
+      "backTranslation": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60 – 70% pyrophyllite, 20 – 30% quartz, a little kaolin and muscovite). It is not plastic; on dehydroxylation at 650 – 870 °C it shows slight permanent expansion, and below cone 13 low reversible thermal expansion, reducing firing shrinkage, moisture expansion, and thermal shock in tile and stoneware bodies and in refractory bodies.",
+      "translated": "Prirodna ruda hidratisanog aluminij-silikata (Vanderbilt PYRAX RG: 60 – 70% pirofilita, 20 – 30% kvarca, malo kaolina i muskovita). Nije plastična; pri dehidroksilaciji na 650 – 870 °C pokazuje malo trajno širenje, a ispod kupe 13 malo povratno toplotno širenje, čime smanjuje skupljanje pri pečenju, širenje od vlage i toplotni šok u masama za pločice i kameninu i u vatrostalnim masama.",
+      "proposedFix": "Prirodna ruda hidratisanog aluminij-silikata (Vanderbilt PYRAX RG: 60 – 70% pirofilita, 20 – 30% kvarca, malo kaolina i muskovita). Nije plastična; pri dehidroksilaciji na 650 – 870 °C pokazuje malo trajno širenje, a hladnije od kupe 13 malo povratno toplotno širenje, čime smanjuje skupljanje pri pečenju, širenje od vlage i toplotni šok u masama za pločice i kameninu i u vatrostalnim masama.",
+      "rationale": "docs/translations/bs.md §1 Cones specifies 'hladnije od kupe X' for 'below cone X' rather than vertical 'ispod kupe X'."
+    },
+    {
+      "id": "i18n-json:records:tam-ceramics-sds-2018-warning-eye-1yrsyy#467",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "TAM Ceramics SDS (2018): Warning, eye and skin irritant (Category 2; H319, H315); dust may irritate the airways. Potterycrafts SDS: not classified. The EU''s Carc. 2 listing for inhaled TiO2 powder was annulled (2022, upheld 2025).",
+      "backTranslation": "TAM Ceramics SDS (2018): Warning, irritates eyes and skin (category 2; H319, H315); dust may irritate respiratory passages. Potterycrafts SDS: not classified. The EU listing of inhaled TiO2 powder as Carc. 2 was annulled (2022, upheld 2025).",
+      "translated": "STL firme TAM Ceramics (2018): Upozorenje, nadražuje oči i kožu (kategorija 2; H319, H315); prašina može nadražiti disajne puteve. STL Potterycrafts: nije klasifikovano. Uvrštavanje udisanog praha TiO2 u EU kao Carc. 2 poništeno je (2022, potvrđeno 2025.).",
+      "proposedFix": "STL firme TAM Ceramics (2018): Upozorenje, nadražuje oči i kožu (kategorija 2; H319, H315); prašina može nadražiti disajne puteve. STL Potterycrafts: nije klasifikovano. Uvrštavanje udisanog praha TiO2 u EU kao Carc. 2 poništeno je (2022., potvrđeno 2025.).",
+      "rationale": "Inconsistent year punctuation in '(2022, potvrđeno 2025.)': Bosnian ordinal year '2022.' is missing its full stop before the comma."
+    },
+    {
+      "id": "i18n-json:records:bentonite-sold-by-carl-ja-ger-lwhw4v#491",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Bentonite sold by Carl Jäger (Germany) and Bodmer Ton (Switzerland), and with the same analysis by Silica Nordic (Denmark): a swelling montmorillonite clay used at 0.5-2% (up to 3%) to keep glazes in suspension and to harden the raw glaze coat. It is much richer in lime (6% CaO) and lower in silica than American sodium bentonite (Volclay), so use this record when a European recipe calls for ''Bentonit''.",
+      "backTranslation": "Bentonite sold by Carl Jäger (Germany) and Bodmer Ton (Switzerland), and with the same analysis by Silica Nordic (Denmark): swelling montmorillonite clay, used at 0.5 – 2% (up to 3%) to keep glaze in suspension and make the raw glaze layer harder. Has much more lime (6% CaO) and less silicon dioxide than American sodium bentonite (Volclay), so use this entry when a European recipe calls for \"Bentonit\".",
+      "translated": "Bentonit koji prodaju Carl Jäger (Njemačka) i Bodmer Ton (Švicarska), a s istom analizom i Silica Nordic (Danska): montmorilonitna glina koja bubri, koristi se u količini od 0,5 – 2% (do 3%) da glazura ostane u suspenziji i da sirovi sloj glazure bude tvrđi. Ima mnogo više kreča (6% CaO) i manje silicij-dioksida od američkog natrijskog bentonita (Volclay), pa koristite ovaj zapis kad evropski recept traži „Bentonit”.",
+      "proposedFix": "Bentonit koji prodaju Carl Jäger (Njemačka) i Bodmer Ton (Švicarska), a s istom analizom i Silica Nordic (Danska): montmorilonitna glina koja bubri, koristi se u količini od 0,5 do 2% (do 3%) da glazura ostane u suspenziji i da sirovi sloj glazure bude tvrđi. Ima mnogo više kreča (6% CaO) i manje silicij-dioksida od američkog natrijskog bentonita (Volclay), pa koristite ovaj zapis kad evropski recept traži „Bentonit”.",
+      "rationale": "'od 0,5 – 2%' mixes 'od' with an en dash, explicitly prohibited by docs/translations/bs.md §1 Punctuation ('never mix („od 1222 – 1240 °C”)')."
+    },
+    {
+      "id": "i18n-json:safety:national-poison-management-and-control-center-kqdew9#686",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "National Poison Management and Control Center (UP-PGH)",
+      "backTranslation": "National Poison Management and Control Center (UP-PGH)",
+      "translated": "Nacionalni centar za zbrinjavanje i kontrolu trovanja (UP-PGH)",
+      "proposedFix": "National Poison Management and Control Center (UP-PGH)",
+      "rationale": "docs/translations/bs.md §2.7 and §3 state that published names of poison services in safety/en.json stay untranslated; English is the published name of this Philippine service (cf. Indian entries #692, #694, #698 kept verbatim)."
+    },
+    {
+      "id": "i18n-json:safety:national-poisons-information-centre-npic-aiims-1ca48kt#689",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "National Poisons Information Centre (NPIC), AIIMS New Delhi",
+      "backTranslation": "National Poisons Information Centre (NPIC), AIIMS New Delhi",
+      "translated": "Nacionalni centar za informacije o otrovima (NPIC), AIIMS New Delhi",
+      "proposedFix": "National Poisons Information Centre (NPIC), AIIMS New Delhi",
+      "rationale": "docs/translations/bs.md §2.7 and §3 state that published names of poison services in safety/en.json stay untranslated; English is the published name of NPIC, AIIMS New Delhi (inconsistent with other Indian services #692, #694, #698 kept verbatim)."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "### The outside gets hot enough to burn",
+      "backTranslation": "### The outside gets hot enough to burn",
+      "translated": "### Spolja se zagrije dovoljno da opeče",
+      "proposedFix": "### Izvana se zagrije dovoljno da opeče",
+      "rationale": "„spolja” leans Serbian; standard Bosnian (and docs/translations/bs.md §2.9 „iznutra i izvana”) uses „izvana”."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "contamination",
+      "english": "Infrared can damage the lens of the eye and lead to cataracts, and long gazing can injure the retina.",
+      "backTranslation": "Infrared radiation can damage the eye lens and lead to cataracts, and prolonged viewing can injure the retina.",
+      "translated": "Infracrveno zračenje može oštetiti očno sočivo i dovesti do katarakte, a dugo gledanje može ozlijediti mrežnicu.",
+      "proposedFix": "Infracrveno zračenje može oštetiti očno sočivo i dovesti do katarakte, a dugo gledanje može ozlijediti mrežnjaču.",
+      "rationale": "„mrežnica” is Croatian; standard Bosnian medical terminology uses „mrežnjača” (consistent with Bosnian „očno sočivo” in the same sentence)."
+    },
+    {
+      "id": "guide:safe-mixing:the-main-hazard#839",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Several EU member states set lower limits than the EU's. The limit where you live, the law that sets it and the national body for safety at work:",
+      "backTranslation": "Several EU member states set lower limit values than the EU one. The limit value in the country where you live, the regulation that sets it, and the state occupational safety authority:",
+      "translated": "Nekoliko država članica EU-a propisuje niže granične vrijednosti od one u EU. Granična vrijednost u zemlji u kojoj živite, propis koji je određuje i državni organ za zaštitu na radu:",
+      "proposedFix": "Nekoliko država članica EU-a propisuje niže granične vrijednosti od one u EU. Granična vrijednost tamo gdje živite, propis koji je određuje i državni organ za zaštitu na radu:",
+      "rationale": "English says \"where you live\" rather than \"in the country where you live\"; docs/translations/bs.md (§1 Placeholders) notes not to call a user's region a country (e.g., Hong Kong is a region)."
+    },
+    {
+      "id": "guide:safe-mixing:respirators#841",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A mask that leaks lets dust in around its edges, whatever its class. HSE warns that stubble and beards \"make it impossible to get a good seal\".",
+      "backTranslation": "A leaking mask lets dust inside around its edges, regardless of class. The HSE warns that stubble and beards \"prevent a good seal\".",
+      "translated": "Maska koja propušta pušta prašinu unutra oko svojih rubova, bez obzira na klasu. HSE upozorava da strnjika i brada „onemogućavaju dobro zaptivanje”.",
+      "proposedFix": "Maska koja propušta pušta prašinu unutra oko svojih rubova, bez obzira na klasu. HSE upozorava da kratke dlačice na licu i brada „onemogućavaju dobro zaptivanje”.",
+      "rationale": "„strnjika” is a literal dictionary transfer for agricultural crop stubble; for facial stubble, „kratke dlačice na licu” is natural and unambiguous in Bosnian."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#844",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Glaze materials add more. Some metal oxides form fumes, \"notably copper, zinc, manganese\", which can cause **metal fume fever**, an illness with chills and fever.",
+      "backTranslation": "Glaze raw materials add more. Some metal oxides create fumes, \"especially copper, zinc, manganese\", which can cause **metal fume fever**, an illness with chills and elevated temperature.",
+      "translated": "Sirovine za glazure dodaju još. Neki metalni oksidi stvaraju isparenja, „naročito bakar, cink, mangan”, koje mogu izazvati **groznicu od metalnih para**, bolest s drhtavicom i povišenom temperaturom.",
+      "proposedFix": "Sirovine za glazure dodaju još. Neki metalni oksidi stvaraju isparenja, „naročito bakar, cink, mangan”, koja mogu izazvati **groznicu od metalnih para**, bolest s drhtavicom i povišenom temperaturom.",
+      "rationale": "Gender agreement error: „isparenja” is neuter plural (and „oksidi” is masculine plural), so the relative pronoun must be neuter plural „koja”, not feminine plural „koje”."
+    },
+    {
+      "id": "mail:mail:CONFIRM_CHANGE.text#876",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Someone (hopefully you) asked to use {account} as the email for their Glazecalc account.\n\nTo make the change, open this link within {hours} hours:\n\n{link}\n\nThe link works once, and every device that was signed in will be signed out. If you did not ask for this, ignore this email; nothing will change.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Someone (hopefully you) requested that {account} be used as the email address for their [lit. his] Glazecalc account.\n\nTo make the change, open this link within {hours} h:\n\n{link}\n\nThe link works once and all devices that were signed in will be signed out. If you did not request this, ignore this email; nothing will change.\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Neko (nadamo se vi) zatražio je da se {account} koristi kao e-mail adresa za njegov Glazecalc račun.\n\nDa izvršite promjenu, otvorite ovaj link u roku od {hours} h:\n\n{link}\n\nLink radi jednom i svi uređaji koji su bili prijavljeni bit će odjavljeni. Ako ovo niste zatražili, zanemarite ovaj e-mail; ništa se neće promijeniti.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Neko (nadamo se vi) zatražio je da za svoj Glazecalc račun koristi e-mail adresu {account}.\n\nDa izvršite promjenu, otvorite ovaj link u roku od {hours} h:\n\n{link}\n\nLink radi jednom i svi uređaji koji su bili prijavljeni bit će odjavljeni. Ako ovo niste zatražili, zanemarite ovaj e-mail; ništa se neće promijeniti.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "„za njegov Glazecalc račun” is masculine-gendered (\"his\") and non-reflexive (pointing to a third party rather than the requester); rephrasing with reflexive „svoj” is grammatically accurate and gender-neutral per docs/translations/bs.md."
+    }
+  ]
+}

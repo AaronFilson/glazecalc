@@ -1,0 +1,128 @@
+{
+  "language": "mn",
+  "model": "gemini-4",
+  "auditedAt": "2026-12-07",
+  "findings": [
+    {
+      "id": "i18n-json:recipe:checks.aluminaLowProbably#179",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "It will probably be a glossy glaze that runs, may grow crystals or cloud as it cools, and is softer and less durable.",
+      "backTranslation": "Likely to be a runny glossy glaze; may grow crystals or turn hazy while cooling, and will be softer and less durable.",
+      "translated": "Урсдаг гялгар паалан болох магадлалтай; хөрөх явцдаа талст ургуулах эсвэл бүрхэгших болзошгүй бөгөөд илүү зөөлөн, эдэлгээ муутай байна.",
+      "proposedFix": "Урсдаг гялгар паалан болох магадлалтай; хөрөх явцдаа талст ургуулж эсвэл бүрхэгшиж болзошгүй бөгөөд илүү зөөлөн, эдэлгээ муутай байна.",
+      "rationale": "«болзошгүй» takes the «-ж/-ч» converb («ургуулж эсвэл бүрхэгшиж болзошгүй»), not the «-х» participle directly («ургуулах эсвэл бүрхэгших болзошгүй»)."
+    },
+    {
+      "id": "i18n-json:recipe:checks.aluminaLowTends#180",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "It tends to be a glossy glaze that runs, may grow crystals or cloud as it cools, and is softer and less durable.",
+      "backTranslation": "Tends to be a runny glossy glaze; may grow crystals or turn hazy while cooling, and is softer and less durable.",
+      "translated": "Урсдаг гялгар паалан болох хандлагатай; хөрөх явцдаа талст ургуулах эсвэл бүрхэгших болзошгүй бөгөөд илүү зөөлөн, эдэлгээ муутай байдаг.",
+      "proposedFix": "Урсдаг гялгар паалан болох хандлагатай; хөрөх явцдаа талст ургуулж эсвэл бүрхэгшиж болзошгүй бөгөөд илүү зөөлөн, эдэлгээ муутай байдаг.",
+      "rationale": "«болзошгүй» takes the «-ж/-ч» converb («ургуулж эсвэл бүрхэгшиж болзошгүй»), not the «-х» participle directly."
+    },
+    {
+      "id": "i18n-json:records:danger-fluorsid-synthetic-cryolite-sds-h332-1ulx028#280",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Danger (Fluorsid synthetic cryolite SDS): H332 harmful if inhaled; H362 may harm breast-fed children; H372 damages lungs and bones (skeletal fluorosis) through repeated exposure; H411 toxic to aquatic life; releases fluorine in firing, so ventilate the kiln.",
+      "backTranslation": "Danger (Fluorsid synthetic cryolite SDS): H332 harmful if inhaled; H362 may cause harm to breast-fed children; H372 damages lungs and bones through repeated exposure (skeletal fluorosis); H411 toxic to aquatic life; releases fluorine during firing, so ventilate the kiln.",
+      "translated": "Аюул (Fluorsid компанийн нийлэг криолитын SDS): H332 амьсгалвал хор хөнөөлтэй; H362 хөхөөр хооллож буй хүүхдэд хор хүргэж болзошгүй; H372 давтан өртөхөд уушиг ба ясыг гэмтээнэ (ясны флюороз); H411 усны амьд организмд хортой; шатаалтын үед фтор ялгаруулдаг тул зуухыг агааржуулна уу.",
+      "proposedFix": "Аюул (Fluorsid компанийн нийлэг криолитын SDS): H332 амьсгалвал хор хөнөөлтэй; H362 хөхөөр хооллож буй хүүхдэд хор хүргэж болзошгүй; H372 давтан өртөхөд уушги ба ясыг гэмтээнэ (ясны флюороз); H411 усны амьд организмд хортой; шатаалтын үед фтор ялгаруулдаг тул зуухыг агааржуулна уу.",
+      "rationale": "Standard Mongolian orthography (and mn.md / the rest of the files) spells «уушги», not «уушиг»."
+    },
+    {
+      "id": "i18n-json:records:needle-shaped-acicular-mineral-dust-avoid-1yan496#322",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Needle-shaped (acicular) mineral dust; avoid breathing it.",
+      "backTranslation": "Needle-shaped (acicular) mineral dust; avoid breathing.",
+      "translated": "Зүү хэлбэрийн (акикуляр) эрдсийн тоос; амьсгалахаас зайлсхийнэ үү.",
+      "proposedFix": "Зүү хэлбэрийн (acicular) эрдсийн тоос; амьсгалахаас зайлсхийнэ үү.",
+      "rationale": "«акикуляр» mis-transliterates English «acicular» (c before i is /s/ or /ts/, not /k/). Keep Latin «acicular» in brackets."
+    },
+    {
+      "id": "i18n-json:records:ctm-s-calcium-borate-frit-on-1ttusd1#352",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "CTM''s calcium borate frit, on sale until at least 2019 and ''not available'' by December 2025. The analysis is the one CTM''s price lists printed from 2016 to 2026 (the same as Potterycrafts P2954); CTM''s frits web page gives an older one (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM suggests, for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz, and take out 12 g whiting and 26 g potash feldspar, then test.",
+      "backTranslation": "CTM's calcium borate frit; available until at least 2019 and «unavailable» by December 2025. The analysis is the one CTM printed in its price list from 2016 to 2026 (same as Potterycrafts P2954 frit); CTM's frit web page gives an older analysis (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). For each 100 g removed from a recipe, CTM recommends adding 167 g Gillespie Borate and 10 g quartz, subtracting 12 g calcium carbonate and 26 g potash feldspar, and then testing.",
+      "translated": "CTM компанийн кальцийн боратын фритт; наад зах нь 2019 он хүртэл худалдаанд байсан бөгөөд 2025 оны арван хоёрдугаар сар гэхэд «байхгүй» болсон. Шинжилгээ нь CTM компанийн 2016-аас 2026 он хүртэл үнийн жагсаалтдаа хэвлэж байсан шинжилгээ (Potterycrafts P2954 фритттэй ижил); CTM компанийн фриттийн вэб хуудас хуучин шинжилгээг өгдөг (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM компани жороос хассан 100 g тутамд: 167 g Gillespie Borate ба 10 g кварц нэмж, 12 g кальцийн карбонат ба 26 g калийн хээрийн жонш хасаад, дараа нь туршиж үзэхийг зөвлөдөг.",
+      "proposedFix": "CTM компанийн кальци-боратын фритт; наад зах нь 2019 он хүртэл худалдаанд байсан бөгөөд 2025 оны арванхоёрдугаар сар гэхэд «байхгүй» болсон. Шинжилгээ нь CTM компанийн 2016-гаас 2026 он хүртэл үнийн жагсаалтдаа хэвлэж байсан шинжилгээ (Potterycrafts P2954 фриттийнхтэй ижил); CTM компанийн фриттийн вэб хуудас хуучин шинжилгээг өгдөг (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM компани жороос хассан 100 g тутамд: 167 g Gillespie Borate ба 10 g кварц нэмж, 12 g кальцийн карбонат ба 26 g калийн хээрийн жонш хасаад, дараа нь туршиж үзэхийг зөвлөдөг.",
+      "rationale": "Triple consonant «фритттэй» is invalid in Mongolian Cyrillic («фриттийнхтэй» also compares the analyses properly); «2016-аас» should be «2016-гаас» per mn.md §1 (6 зургаа → «6-гаас»); «арванхоёрдугаар» is one word (CLDR mn); and mn.md §2.2 uses «кальци-боратын фритт»."
+    },
+    {
+      "id": "i18n-json:records:milled-quartz-flour-about-90-finer-lnsq15#416",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Milled quartz flour (about 90% finer than 45 microns) from Sibelco''s Lang Lang operation; the ''Silica 200#'' sold by Walker (BA770), Keane, Northcote and Blackwattle. Walker''s SDS names the Sibelco WQ series.",
+      "backTranslation": "Ground silica [quartz] flour from Sibelco's Lang Lang plant (about 90% finer than 45 microns); «Silica 200#» sold by Walker (BA770), Keane, Northcote, and Blackwattle. Walker's SDS names the Sibelco WQ series.",
+      "translated": "Sibelco компанийн Lang Lang дахь үйлдвэрийн нунтагласан кварцын гурил (ойролцоогоор 90% нь 45 микроноос нарийн); Walker (BA770), Keane, Northcote ба Blackwattle компаниудын зардаг «Silica 200#». Walker компанийн SDS-д Sibelco WQ цувралыг нэрлэсэн.",
+      "proposedFix": "Sibelco компанийн Lang Lang дахь үйлдвэрийн нарийн нунтагласан кварц (ойролцоогоор 90% нь 45 микроноос нарийн); Walker (BA770), Keane, Northcote ба Blackwattle компаниудын зардаг «Silica 200#». Walker компанийн SDS-д Sibelco WQ цувралыг нэрлэсэн.",
+      "rationale": "«кварцын гурил» is a literal calque of «quartz flour» using the food-flour word «гурил»; «нарийн нунтагласан кварц» (cf. «нунтаг кварц» in idx 298) is standard ceramics phrasing."
+    },
+    {
+      "id": "i18n-json:safety:medical-advice-about-a-child-by-11tryts#662",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Medical advice about a child, by phone, from nurses or doctors. Hours vary by prefecture; in every prefecture it runs after midnight. The prefectures'' pages we read say the advice is free and the caller pays for the call.",
+      "backTranslation": "A nurse or doctor gives medical advice about children by phone. Hours vary by prefecture; all prefectures operate after midnight [lit. past/after midnight]. On the prefectural pages we read, the advice is free and the caller pays the call charge.",
+      "translated": "Сувилагч эсвэл эмч хүүхдийн талаар утсаар эмнэлгийн зөвлөгөө өгнө. Ажиллах цаг префектурээс хамаарч өөр; бүх префектурт шөнө дундаас хойш ажилладаг. Бидний уншсан префектуруудын хуудсанд зөвлөгөө үнэгүй, дуудлагын төлбөрийг залгагч төлнө гэж бичсэн.",
+      "proposedFix": "Сувилагч эсвэл эмч хүүхдийн талаар утсаар эмнэлгийн зөвлөгөө өгнө. Ажиллах цаг префектурээс хамаарч өөр; бүх префектурт шөнө дундаас хойш ч ажилладаг. Бидний уншсан префектуруудын хуудсанд зөвлөгөө үнэгүй, дуудлагын төлбөрийг залгагч төлнө гэж бичсэн.",
+      "rationale": "«шөнө дундаас хойш ажилладаг» can read as opening only after midnight; adding «ч» («шөнө дундаас хойш ч ажилладаг») clarifies that the evening service stays open past midnight."
+    },
+    {
+      "id": "guide:home-safety:keeping-dust-in-the-studio#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Pennsylvania's health department puts the problem plainly: \"Lead-contaminated dust from your hobby can attach to your clothes, shoes, hair, skin, and personal items, and readily transfer into your vehicle and onto surfaces in your home.\" The CDC adds that adults \"may bring lead home with them and expose their families to lead without knowing.\" The Pennsylvania guidance gives the remedy:",
+      "backTranslation": "The Pennsylvania Department of Health puts the problem directly: \"Lead-contaminated dust from a hobby clings to your clothes, shoes, hair, skin, and personal items and easily transfers to surfaces in your car and home.\" The CDC adds that adults \"can bring lead home and expose their family to lead without realizing it.\" Pennsylvania's guidance gives the solution:",
+      "translated": "Пенсильвани мужийн эрүүл мэндийн газар асуудлыг шууд хэлдэг: «Хоббиноос үүссэн, хар тугалгаар бохирдсон тоос таны хувцас, гутал, үс, арьс, хувийн эд зүйлст наалдаж, машин болон гэрийн тань гадаргууд амархан шилждэг.» CDC насанд хүрэгчид «хар тугалгыг гэртээ авчирч, өөрөө мэдэлгүйгээр гэр бүлээ хар тугалганд өртүүлж болзошгүй» гэж нэмж хэлдэг. Пенсильванийн зөвлөмж шийдлийг нь өгдөг:",
+      "proposedFix": "Пенсильвани мужийн эрүүл мэндийн газар асуудлыг шууд хэлдэг: «Хоббиноос үүссэн, хар тугалгаар бохирдсон тоос таны хувцас, гутал, үс, арьс, хувийн эд зүйлст наалдаж, машин болон гэрийн тань гадаргууд амархан шилждэг». CDC насанд хүрэгчид «хар тугалгыг гэртээ авчирч, өөрөө мэдэлгүйгээр гэр бүлээ хар тугалганд өртүүлж болзошгүй» гэж нэмж хэлдэг. Пенсильванийн зөвлөмж шийдлийг нь өгдөг:",
+      "rationale": "docs/translations/mn.md §1 (Punctuation) specifies that the full stop goes outside the closing chevron («…»., not «….»)."
+    },
+    {
+      "id": "guide:home-safety:lead-and-children#833",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Lead is the quiet risk. The CDC lists \"Mixing or applying glaze or pigments containing lead\" among the hobbies that can expose people to lead, and warns that \"Most children and adults who are exposed to lead have no symptoms.\" In its words, \"The only way to tell if you or your child has been exposed is with a blood lead test.\"",
+      "backTranslation": "Lead is a silent risk. The CDC includes \"mixing or applying glazes{{en: glaze}} or pigments containing lead\" among hobbies that can expose people to lead, and warns that \"Most children and adults exposed to lead show no symptoms.\" It says: \"The only way to know if you or your child has been exposed is a blood lead test.\"",
+      "translated": "Хар тугалга бол чимээгүй эрсдэл. CDC «Хар тугалга агуулсан паалан{{en: glaze}} эсвэл пигмент холих, түрхэх» ажлыг хүмүүсийг хар тугалганд өртүүлж болзошгүй хоббигийн тоонд оруулж, «Хар тугалганд өртсөн ихэнх хүүхэд, насанд хүрэгчдэд ямар ч шинж тэмдэг илэрдэггүй» гэж анхааруулдаг. Түүний хэлснээр «Та эсвэл таны хүүхэд өртсөн эсэхийг мэдэх цорын ганц арга бол цусан дахь хар тугалганы шинжилгээ юм.»",
+      "proposedFix": "Хар тугалга бол чимээгүй эрсдэл. CDC «Хар тугалга агуулсан паалан{{en: glaze}} эсвэл пигмент холих, түрхэх» ажлыг хүмүүсийг хар тугалганд өртүүлж болзошгүй хоббигийн тоонд оруулж, «Хар тугалганд өртсөн ихэнх хүүхэд, насанд хүрэгчдэд ямар ч шинж тэмдэг илэрдэггүй» гэж анхааруулдаг. Түүний хэлснээр «Та эсвэл таны хүүхэд өртсөн эсэхийг мэдэх цорын ганц арга бол цусан дахь хар тугалганы шинжилгээ юм».",
+      "rationale": "docs/translations/mn.md §1 (Punctuation) specifies that the full stop goes outside the closing chevron («…»., not «….»)."
+    },
+    {
+      "id": "guide:home-safety:pets#834",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "> [!NOTE]\n> We found no veterinary study or guidance written for pets in potters' homes. The advice in this section is common sense, built on general facts about lead, barium and birds. It does not come from a veterinary source.",
+      "backTranslation": "> [!NOTE]\n> We did not find veterinary studies or recommendations for pets in potters' homes. The advice in this section is common sense based on general facts about lead, barium, and birds. It is not taken from a veterinary source.",
+      "translated": "> [!NOTE]\n> Ваарчдын гэрт байгаа тэжээвэр амьтдад зориулсан амьтны эмнэлгийн судалгаа, зөвлөмж бид олсонгүй. Энэ хэсгийн зөвлөгөө нь хар тугалга, бари, шувуудын тухай ерөнхий баримтад тулгуурласан энгийн ухаан юм. Энэ нь амьтны эмнэлгийн эх сурвалжаас аваагүй.",
+      "proposedFix": "> [!NOTE]\n> Ваарчдын гэрт байгаа тэжээвэр амьтдад зориулсан амьтны эмнэлгийн судалгаа, зөвлөмж бид олсонгүй. Энэ хэсгийн зөвлөгөө нь хар тугалга, бари, шувуудын тухай ерөнхий баримтад тулгуурласан энгийн ухаан юм. Үүнийг амьтны эмнэлгийн эх сурвалжаас аваагүй.",
+      "rationale": "Grammatical case mismatch: «Энэ нь» (nominative subject) paired with transitive active verb «аваагүй» ('did not take'); should be accusative «Үүнийг»."
+    },
+    {
+      "id": "mail:mail:TOKEN_EXPIRING.text#923",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The access token named \"{name}\" on the Glazecalc account {account} stops working on {date}.\n\nIf you still use it, make a new token before then at {page} and give it to your assistant or script in place of the old one. If you no longer use it, there is nothing to do.\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "The access token named \"{name}\" for Glazecalc account {account} will stop working starting {date}.\n\nIf you are still using it, create a new token at {page} before that day and give it to your assistant or script in place of the old token. If you have stopped using it, you do not need to do anything.\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Glazecalc программын {account} бүртгэлийн «{name}» нэртэй хандалтын токен {date} өдрөөс эхлэн ажиллахаа болино.\n\nХэрэв та үүнийг ашигласаар байгаа бол тэр өдрөөс өмнө {page} хаягаар шинэ токен үүсгэж, туслах эсвэл скриптдээ хуучин токены оронд өгнө үү. Хэрэв та үүнийг ашиглахаа больсон бол юу ч хийх шаардлагагүй.\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Glazecalc программын {account} бүртгэлийн «{name}» нэртэй хандалтын токен {date} өдрөөс эхлэн ажиллахаа болино.\n\nХэрэв та үүнийг ашигласаар байгаа бол тэр өдрөөс өмнө {page} хаягаар шинэ токен үүсгэж, туслах эсвэл скриптэдээ хуучин токены оронд өгнө үү. Хэрэв та үүнийг ашиглахаа больсон бол юу ч хийх шаардлагагүй.\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "Minor orthography: «скрипт» + dative «-д» + reflexive «-ээ» requires epenthetic «э» between the two заримдаг consonants т and д → «скриптэдээ»."
+    }
+  ]
+}

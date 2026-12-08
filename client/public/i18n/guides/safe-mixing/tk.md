@@ -71,7 +71,7 @@ Bu tertip HSE-niň ilki poroşokdan gaça durmak ýörelgesine esaslanan biziň 
 
 ### Sebitler boýunça klaslar
 
-Table: Sebitler boýunça bölejiklerden goraýan respiratorlaryň klaslary (syrça tozany üçin takmyny deňgüýçliler)
+Table: Sebitler boýunça bölejiklerden goraýan respiratorlaryň klaslary (syrça tozany üçin takmynan deňgüýçliler)
 Label: Respirator klaslary
 
 | Sebit                        | Gündelik klas | Ýokary klas | Nämä seretmeli                                                                    |
@@ -91,7 +91,7 @@ Gyralaryndan howa geçirýän maska, klasy nähili bolsa-da, tozany gyralaryndan
 - **Ölçegini dogry saýlaň.** Ýüze erbet oturmak howa geçmeginiň esasy sebäpleriniň biridir. Iş ýerlerinde **maskanyň ýüze dykyz oturyşyny barlamak** ulanylýar: belli bir maskanyň belli bir ýüze dykyz oturýandygyny barlamak. Öýde maskany her geýeniňizde dykyzlygy barlamak üçin öndürijiniň görkezmelerine eýermegi teklip edýäris.
 
 > [!NOTE]
-> Biziň pikirimizçe, ýüze oturyşy klasdan has möhümdir: ýüze gowy oturýan N95, FFP2 ýa-da P2, adatça, boş oturýan P100-den has gowy goraýar.
+> Biziň pikirimizçe, ýüze oturyşy klasdan has möhümdir: ýüze dykyz oturýan N95, FFP2 ýa-da P2, adatça, boş oturýan P100-den has gowy goraýar.
 
 ### Haçan dakmaly
 

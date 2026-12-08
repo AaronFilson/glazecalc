@@ -1,0 +1,117 @@
+{
+  "language": "ka",
+  "model": "gemini-4",
+  "auditedAt": "2026-12-07",
+  "findings": [
+    {
+      "id": "i18n-json:guides:food.category.vnFlat#129",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Shallow pieces, for holding or cooking food",
+      "backTranslation": "Shallow pieces, for storing or cooking food",
+      "translated": "არაღრმა ნაკეთობები, საკვების შესანახად ან მოსამზადებლად",
+      "proposedFix": "არაღრმა ნაკეთობები, საკვების მოსათავსებლად ან მოსამზადებლად",
+      "rationale": "საკვების შესანახად ('for storing food') narrows 'for holding food', which covers serving plates and dishes as well as storage containers; საკვების მოსათავსებლად accurately renders 'holding food'."
+    },
+    {
+      "id": "i18n-json:guides:food.category.vnSmall#130",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Deep pieces for holding food, under 1100 mL",
+      "backTranslation": "Deep pieces for storing food, less than 1100 mL",
+      "translated": "ღრმა ნაკეთობები საკვების შესანახად, 1100 mL-ზე ნაკლები",
+      "proposedFix": "ღრმა ნაკეთობები საკვების მოსათავსებლად, 1100 mL-ზე ნაკლები",
+      "rationale": "საკვების შესანახად ('for storing food') narrows 'for holding food' (which covers bowls and serving dishes under 1100 mL); საკვების მოსათავსებლად matches the English scope."
+    },
+    {
+      "id": "i18n-json:guides:food.category.vnMedium#131",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Deep pieces for holding food, from 1100 mL to under 3000 mL",
+      "backTranslation": "Deep pieces for storing food, from 1100 mL to less than 3000 mL",
+      "translated": "ღრმა ნაკეთობები საკვების შესანახად, 1100 mL-დან 3000 mL-ზე ნაკლებამდე",
+      "proposedFix": "ღრმა ნაკეთობები საკვების მოსათავსებლად, 1100 mL-დან 3000 mL-ზე ნაკლებამდე",
+      "rationale": "საკვების შესანახად ('for storing food') narrows 'for holding food'; საკვების მოსათავსებლად matches the broader English scope."
+    },
+    {
+      "id": "i18n-json:guides:food.category.vnStorage#132",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Deep pieces for holding food, 3000 mL or more",
+      "backTranslation": "Deep pieces for storing food, 3000 mL or more",
+      "translated": "ღრმა ნაკეთობები საკვების შესანახად, 3000 mL ან მეტი",
+      "proposedFix": "ღრმა ნაკეთობები საკვების მოსათავსებლად, 3000 mL ან მეტი",
+      "rationale": "Use საკვების მოსათავსებლად ('for holding food') for consistency with the other Vietnam categories and exact match with English."
+    },
+    {
+      "id": "i18n-json:guides:food.none#153",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "modal_strength",
+      "english": "There is no law in {region} that sets limits for the lead and cadmium a fired piece may release (checked {date}).",
+      "backTranslation": "{region}: there is no law that sets limits on lead and cadmium that a fired piece can release (checked {date}).",
+      "translated": "{region}: არ არსებობს კანონი, რომელიც ადგენს ზღვრებს ტყვიასა და კადმიუმზე, რომელთა გამოყოფაც გამომწვარ ნაკეთობას შეუძლია (შემოწმებულია {date}).",
+      "proposedFix": "{region}: არ არსებობს კანონი, რომელიც ადგენს ზღვრებს ტყვიასა და კადმიუმზე, რომელთა გამოყოფაც გამომწვარი ნაკეთობიდან დასაშვებია (შემოწმებულია {date}).",
+      "rationale": "Aligns legal-permission 'may release' with დასაშვებია per docs/translations/ka.md §1 and food.caption."
+    },
+    {
+      "id": "i18n-json:records:synthetic-grade-not-classified-as-hazardous-1rn9n05#475",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Synthetic grade: not classified as hazardous (Potterycrafts SDS P3441, rev 2025-10). Natural ore grades are labelled Warning, H373 (lung damage from prolonged inhalation) because they contain respirable quartz.",
+      "backTranslation": "Synthetic grade: not classified as hazardous (Potterycrafts SDS P3441, rev 2025-10). Natural ore grades are marked with the signal word “Warning”, H373 (lung damage through prolonged inhalation), because they contain respirable quartz.",
+      "translated": "სინთეზური ხარისხი: საშიშად არ არის კლასიფიცირებული (Potterycrafts-ის SDS P3441, rev 2025-10). ბუნებრივი მადნის ხარისხები აღნიშნულია, სასიგნალო სიტყვით „გაფრთხილება“, H373 (ფილტვების დაზიანება ხანგრძლივი შესუნთქვისას), რადგან შეიცავს შესუნთქვად კვარცს.",
+      "proposedFix": "სინთეზური ხარისხი: საშიშად არ არის კლასიფიცირებული (Potterycrafts-ის SDS P3441, rev 2025-10). ბუნებრივი მადნის ხარისხები აღნიშნულია სასიგნალო სიტყვით „გაფრთხილება“, H373 (ფილტვების დაზიანება ხანგრძლივი შესუნთქვისას), რადგან შეიცავს შესუნთქვად კვარცს.",
+      "rationale": "Remove stray comma between the verb აღნიშნულია and its instrumental modifier სასიგნალო სიტყვით."
+    },
+    {
+      "id": "i18n-json:safety:karnataka-5esnsz#697",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Karnataka",
+      "backTranslation": "Karnataka",
+      "translated": "Karnataka",
+      "proposedFix": "კარნატაკა",
+      "rationale": "Indian state name left in Latin script, inconsistent with adjacent Georgian transliteration გუჯარათი (charotar-region-gujarat-1e1j6vd)."
+    },
+    {
+      "id": "guide:home-safety:keeping-dust-in-the-studio#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "- Clean the studio wet. A university ceramics safety page says to avoid dry sweeping, vacuum only with a HEPA filter and wet-mop daily. Wet-wipe surfaces after each session too.",
+      "backTranslation": "- Clean the studio wet. One university ceramics safety page says you should avoid dry sweeping, use a vacuum only with a HEPA filter, and wet-mop every day. Wipe down surfaces with a damp cloth after every session as well.",
+      "translated": "- სახელოსნო სველი წესით დაალაგეთ. უნივერსიტეტის კერამიკის უსაფრთხოების ერთ-ერთი გვერდი ამბობს, რომ თავი უნდა აარიდოთ მშრალ დაგვას, მტვერსასრუტი მხოლოდ HEPA ფილტრით გამოიყენოთ და ყოველდღე სველი ჩვარით მოწმინდოთ. ყოველი სამუშაოს შემდეგ ზედაპირებიც სველი ტილოთი გაწმინდეთ.",
+      "proposedFix": "- სახელოსნო სველი წესით დაალაგეთ. უნივერსიტეტის კერამიკის უსაფრთხოების ერთ-ერთი გვერდი ამბობს, რომ თავი უნდა აარიდოთ მშრალ დაგვას, მტვერსასრუტი მხოლოდ HEPA ფილტრით გამოიყენოთ და ყოველდღე სველი ჩვრით მოწმინდოთ. ყოველი სამუშაოს შემდეგ ზედაპირებიც სველი ტილოთი გაწმინდეთ.",
+      "rationale": "Syncope error in Georgian declension: `ჩვარი` syncopates in the instrumental case to `ჩვრით` (as already written in `safe-mixing/ka.md`), not `ჩვარით`."
+    },
+    {
+      "id": "guide:safe-mixing:habits#840",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "- **Buy ready-mixed glaze** when it suits your work. HSE's first suggestion is \"Buy in glaze ready for use, when possible\", or a granular or slurry form.",
+      "backTranslation": "- **Buy ready-mixed wet glaze**{{en: glaze}} when it suits your work. HSE's first piece of advice is: \"buy ready-to-use glaze where possible\", or in granular or slurry [lit. suspension] form.",
+      "translated": "- **იყიდეთ მზა, უკვე შერეული სველი ჭიქური**{{en: glaze}}, როცა ეს თქვენს სამუშაოს შეესაბამება. HSE-ის პირველი რჩევაა: „შეძლებისდაგვარად შეიძინეთ გამოსაყენებლად მზა ჭიქური“, ან გრანულირებული ან სუსპენზიის სახით.",
+      "proposedFix": "- **იყიდეთ მზა, უკვე შერეული ჭიქური**{{en: glaze}}, როცა ეს თქვენს სამუშაოს შეესაბამება. HSE-ის პირველი რჩევაა: „შეძლებისდაგვარად შეიძინეთ გამოსაყენებლად მზა ჭიქური“, ან გრანულირებული ან სუსპენზიის სახით.",
+      "rationale": "Adding `სველი` (wet) to `ready-mixed glaze` slightly narrows the bold lead-in before the next sentence mentions granular or slurry forms."
+    },
+    {
+      "id": "mail:mail:MFA_REMOVED.text#902",
+      "surface": "mail",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "This was just removed from the Glazecalc account {account} as a second step for signing in: {method}. If it was the last one, signing in now needs only the password.\n\nIf this was you, there is nothing else to do. If not, reset your password right away at {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "backTranslation": "Removed from Glazecalc account {account} as a second sign-in step [lit. in adverbial case 'as a second sign-in step']: {method}. If this was the last one, now only a password is needed to sign in.\n\nIf you did this, nothing else needs to be done. If not, reset your password immediately here: {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "translated": "Glazecalc-ის ანგარიშიდან {account} შესვლის მეორე ნაბიჯად ახლახან წაიშალა: {method}. თუ ეს უკანასკნელი იყო, ახლა შესვლისთვის მხოლოდ პაროლია საჭირო.\n\nთუ ეს თქვენ გააკეთეთ, მეტი არაფერია გასაკეთებელი. თუ არა, დაუყოვნებლივ აღადგინეთ პაროლი აქ: {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "proposedFix": "Glazecalc-ის ანგარიშიდან {account} ახლახან წაიშალა შესვლის მეორე ნაბიჯი: {method}. თუ ეს უკანასკნელი იყო, ახლა შესვლისთვის მხოლოდ პაროლია საჭირო.\n\nთუ ეს თქვენ გააკეთეთ, მეტი არაფერია გასაკეთებელი. თუ არა, დაუყოვნებლივ აღადგინეთ პაროლი აქ: {forgot}\n\n-- \nGlazecalc, {app}\n",
+      "rationale": "The adverbial `ნაბიჯად` ('as a step') fits `დაემატა` ('was added') in `MFA_ADDED.text`, but reads awkwardly with `წაიშალა` ('was removed'); nominative `შესვლის მეორე ნაბიჯი` is natural Georgian while preserving exact meaning and placeholders."
+    }
+  ]
+}

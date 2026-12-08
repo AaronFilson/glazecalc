@@ -1,0 +1,139 @@
+{
+  "language": "be",
+  "model": "gemini-4",
+  "auditedAt": "2026-12-07",
+  "findings": [
+    {
+      "id": "i18n-json:guides:silica.bandFromTo#52",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Dust with {from}% to {to}% free silica (SiO₂)",
+      "backTranslation": "Dust with {from} % to {to} % free silica (SiO₂)",
+      "translated": "Пыл з {from} % да {to} % вольнага крэменязёму (SiO₂)",
+      "proposedFix": "Пыл з утрыманнем ад {from} % да {to} % вольнага крэменязёму (SiO₂)",
+      "rationale": "«Пыл з {from} % да {to} %» conflates prepositions 'with' (з) and 'from' (ад); «з утрыманнем ад … да …» is natural, unambiguous Belarusian."
+    },
+    {
+      "id": "i18n-json:recipe:checks.boronBlue#186",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Lots of calcium with lots of boron tends to go milky blue-white where the glaze pools (\"boron blue\").",
+      "backTranslation": "A lot of calcium together with a large amount of boron tends to give a milky blue-white color where the glaze pools (\"boron blue\").",
+      "translated": "Шмат кальцыю разам з вялікай колькасцю бору схільны даваць малочна-блакітна-белы колер там, дзе паліва збіраецца лужынамі («борны блакіт»).",
+      "proposedFix": "Вялікая колькасць кальцыю разам з вялікай колькасцю бору схільная даваць малочна-блакітна-белы колер там, дзе паліва збіраецца лужынамі («борны блакіт»).",
+      "rationale": "Masculine «схільны» does not agree grammatically with the adverbial quantifier subject «Шмат кальцыю»; recasting with feminine «Вялікая колькасць … схільная» fixes agreement."
+    },
+    {
+      "id": "i18n-json:records:not-classified-equivalent-potterycrafts-p2954-sds-i596li#351",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Not classified (equivalent Potterycrafts P2954 SDS; Bath Potters'' calcium borate frit sheet says no labelling is needed); avoid breathing the dust.",
+      "backTranslation": "Not classified (equivalent Potterycrafts P2954 SDS; Bath Potters sheet for calcium borate frit says no labeling is required); avoid breathing dust.",
+      "translated": "Не класіфікуецца (адпаведны пашпарт бяспекі Potterycrafts P2954; ліст Bath Potters для кальцыева-боратнай фрыты кажа, што маркіроўка не патрэбна); пазбягайце ўдыхання пылу.",
+      "proposedFix": "Не класіфікуецца (адпаведны пашпарт бяспекі Potterycrafts P2954; ліст Bath Potters для кальцыева-борнай фрыты кажа, што маркіроўка не патрэбна); пазбягайце ўдыхання пылу.",
+      "rationale": "docs/translations/be.md §2.2 specifies «кальцыева-борная фрыта» (used in recipe/be.json) rather than «кальцыева-боратная фрыта»."
+    },
+    {
+      "id": "i18n-json:records:ctm-s-calcium-borate-frit-on-1ttusd1#352",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "CTM''s calcium borate frit, on sale until at least 2019 and ''not available'' by December 2025. The analysis is the one CTM''s price lists printed from 2016 to 2026 (the same as Potterycrafts P2954); CTM''s frits web page gives an older one (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM suggests, for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz, and take out 12 g whiting and 26 g potash feldspar, then test.",
+      "backTranslation": "CTM calcium-borate frit that was sold at least through 2019 and in December 2025 was \"unavailable\". The analysis is the one printed in CTM price lists from 2016 to 2026 (same as Potterycrafts P2954); CTM's frits webpage gives an older one (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM advises for every 100 g removed from a recipe: add 167 g Gillespie Borate and 10 g quartz and remove 12 g whiting and 26 g potash feldspar, then test.",
+      "translated": "Кальцыева-боратная фрыта CTM, якая прадавалася прынамсі да 2019 г., а ў снежні 2025 г. была «недаступная». Аналіз — той, што друкавалі прайс-лісты CTM з 2016 па 2026 г. (такі ж, як у Potterycrafts P2954); вэб-старонка фрыт CTM дае старэйшы (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM раіць на кожныя 100 g, выдаленыя з рэцэпта: дадаць 167 g Gillespie Borate і 10 g кварцу і прыбраць 12 g крэйды і 26 g каліевага палявога шпату, а потым зрабіць пробу.",
+      "proposedFix": "Кальцыева-борная фрыта CTM, якая прадавалася прынамсі да 2019 г., а ў снежні 2025 г. была «недаступная». Аналіз — той, што друкавалі прайс-лісты CTM з 2016 па 2026 г. (такі ж, як у Potterycrafts P2954); вэб-старонка фрыт CTM дае старэйшы (SiO₂ 24, Al₂O₃ 8, B₂O₃ 41, CaO 22). CTM раіць на кожныя 100 g, выдаленыя з рэцэпта: дадаць 167 g Gillespie Borate і 10 g кварцу і прыбраць 12 g крэйды і 26 g каліевага палявога шпату, а потым зрабіць пробу.",
+      "rationale": "docs/translations/be.md §2.2 specifies «кальцыева-борная фрыта» rather than «кальцыева-боратная фрыта»."
+    },
+    {
+      "id": "i18n-json:records:a-calcium-borate-frit-with-very-cmvn8f#393",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A calcium borate frit with very little silica, used as a concentrated source of boron and calcium. German suppliers sell it as a replacement for colemanite and Portabor that avoids their thickening of the slurry and their spitting in the kiln. Expansion is 76.2 x 10^-7/K, with softening at 670 °C. Sold by keramikbedarf-online.de and Rantzauer Töpferbedarf.",
+      "backTranslation": "Calcium-borate frit with very little silica, a concentrated source of boron and calcium. German suppliers sell it as a replacement for colemanite and Portabor, without their slurry thickening and their popping [lit. shooting] in the kiln. Expansion 76.2 x 10^-7/K, softening at 670 °C. Sold by keramikbedarf-online.de and Rantzauer Töpferbedarf.",
+      "translated": "Кальцыева-боратная фрыта з вельмі малой колькасцю крэменязёму, канцэнтраваная крыніца бору і кальцыю. Нямецкія пастаўшчыкі прадаюць яе як замену калеманіту і Portabor, без іх згушчэння суспензіі і іх страляння ў печы. Пашырэнне 76,2 x 10^-7/K, размякчэнне пры 670 °C. Прадаюць keramikbedarf-online.de і Rantzauer Töpferbedarf.",
+      "proposedFix": "Кальцыева-борная фрыта з вельмі малой колькасцю крэменязёму, канцэнтраваная крыніца бору і кальцыю. Нямецкія пастаўшчыкі прадаюць яе як замену калеманіту і Portabor, без іх згушчэння суспензіі і іх страляння ў печы. Пашырэнне 76,2 x 10^-7/K, размякчэнне пры 670 °C. Прадаюць keramikbedarf-online.de і Rantzauer Töpferbedarf.",
+      "rationale": "docs/translations/be.md §2.2 specifies «кальцыева-борная фрыта» rather than «кальцыева-боратная фрыта»."
+    },
+    {
+      "id": "i18n-json:records:a-low-expansion-calcium-borosilicate-frit-6iucv9#396",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A low-expansion calcium borosilicate frit: expansion 42 x 10^-7/K, transformation 650 °C, softening 710 °C. Keramik-Kraft sells it as ''Calziumborat Fritte'' and as a replacement for colemanite. It has far less boron and far more silica than a true calcium borate frit.",
+      "backTranslation": "Low-expansion calcium-borosilicate frit: expansion 42 x 10^-7/K, transformation at 650 °C, softening at 710 °C. Keramik-Kraft sells it as \"Calziumborat Fritte\" and as a colemanite replacement. It has much less boron and much more silica than a true calcium-borate frit.",
+      "translated": "Кальцыева-борасілікатная фрыта з нізкім пашырэннем: пашырэнне 42 x 10^-7/K, трансфармацыя пры 650 °C, размякчэнне пры 710 °C. Keramik-Kraft прадае яе як «Calziumborat Fritte» і як замену калеманіту. У ёй значна менш бору і значна больш крэменязёму, чым у сапраўднай кальцыева-боратнай фрыце.",
+      "proposedFix": "Кальцыева-борасілікатная фрыта з нізкім пашырэннем: пашырэнне 42 x 10^-7/K, трансфармацыя пры 650 °C, размякчэнне пры 710 °C. Keramik-Kraft прадае яе як «Calziumborat Fritte» і як замену калеманіту. У ёй значна менш бору і значна больш крэменязёму, чым у сапраўднай кальцыева-борнай фрыце.",
+      "rationale": "docs/translations/be.md §2.2 specifies «кальцыева-борная фрыта» rather than «кальцыева-боратная фрыта»."
+    },
+    {
+      "id": "i18n-json:records:a-calcium-borate-frit-with-one-awae2q#398",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "A calcium borate frit with one CaO to one B2O3 and no silica or alumina; Dutch recipes call it ''calciumboraatfritte 3221''. It is a concentrated boron source, chemically like colemanite without the water. Sold by Keramikos, Cock Keramiek, Ve-Ka and De Beeldhouwwinkel.",
+      "backTranslation": "Calcium-borate frit with one CaO per one B2O3, without silica or alumina; Dutch recipes call it \"calciumboraatfritte 3221\". Concentrated source of boron, chemically like colemanite without water. Sold by Keramikos, Cock Keramiek, Ve-Ka, and De Beeldhouwwinkel.",
+      "translated": "Кальцыева-боратная фрыта з адным CaO на адзін B2O3, без крэменязёму і гліназёму; галандскія рэцэпты называюць яе «calciumboraatfritte 3221». Канцэнтраваная крыніца бору, па хіміі як калеманіт без вады. Прадаюць Keramikos, Cock Keramiek, Ve-Ka і De Beeldhouwwinkel.",
+      "proposedFix": "Кальцыева-борная фрыта з адным CaO на адзін B2O3, без крэменязёму і гліназёму; галандскія рэцэпты называюць яе «calciumboraatfritte 3221». Канцэнтраваная крыніца бору, па хіміі як калеманіт без вады. Прадаюць Keramikos, Cock Keramiek, Ve-Ka і De Beeldhouwwinkel.",
+      "rationale": "docs/translations/be.md §2.2 specifies «кальцыева-борная фрыта» rather than «кальцыева-боратная фрыта»."
+    },
+    {
+      "id": "i18n-json:records:historical-biogenic-amorphous-silica-ash-produced-1nm3qs6#446",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Historical: biogenic amorphous silica ash produced by burning Vietnamese rice husks, supplying the high-silica backbone of traditional Bát Tràng men tro and men rạn ash glazes. Natural ash varies from batch to batch; oxide values are from XRF analysis of one sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "backTranslation": "Historical: biogenic amorphous silica-rich ash obtained by burning Vietnamese rice husks, which provides a high-silica base for traditional Bat Trang ash glazes men tro and men rạn. Natural ash varies from batch to batch; oxide values are taken from XRF analysis of one sample of Vietnamese rice husk ash (Pham et al., 2017).",
+      "translated": "Гістарычны: біягенны аморфны крэменязёмісты попел, атрыманы спальваннем в’етнамскага рысавага лушпіння, які дае аснову з высокім утрыманнем крэменязёму традыцыйным попельным палівам Бат Чанг men tro і men rạn. Прыродны попел адрозніваецца ад замесу да замесу; значэнні аксідаў узяты з рэнтгенафлуарэсцэнтнага аналізу аднаго ўзору в’етнамскага попелу рысавага лушпіння (Pham et al., 2017).",
+      "proposedFix": "Гістарычны: біягенны аморфны крэменязёмісты попел, атрыманы спальваннем в’етнамскага рысавага лушпіння, які дае аснову з высокім утрыманнем крэменязёму традыцыйным попельным палівам Бат Чанг men tro і men rạn. Прыродны попел адрозніваецца ад партыі да партыі; значэнні аксідаў узяты з рэнтгенафлуарэсцэнтнага аналізу аднаго ўзору в’етнамскага попелу рысавага лушпіння (Pham et al., 2017).",
+      "rationale": "docs/translations/be.md §2.6 distinguishes glaze mixing «замес» from raw-material lots/runs «партыя»; natural ash varies «ад партыі да партыі»."
+    },
+    {
+      "id": "guide:home-safety:keeping-dust-in-the-studio#832",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "- Wash studio clothes separately from the family's laundry.",
+      "backTranslation": "- Wash [lit. myjtse, usually for hands/surfaces rather than laundry] studio clothes separately from family laundry.",
+      "translated": "- Мыйце адзенне для майстэрні асобна ад рэчаў сям’і.",
+      "proposedFix": "- Пярыце адзенне для майстэрні асобна ад рэчаў сям’і.",
+      "rationale": "In Belarusian, washing/laundering clothes takes «праць» (imperative «пярыце»), not «мыць» («мыйце», which is used for hands, floors, and surfaces)."
+    },
+    {
+      "id": "guide:safe-mixing:cleaning#842",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "- **Wear studio-only clothes** of a closely woven fabric that does not trap dust, and wash them often (Utah suggests weekly), apart from other laundry. HSE notes that dusty clothing keeps exposing you after the work is done, so we suggest changing before you go into the rest of the house.",
+      "backTranslation": "- **Wear studio-only clothing** made of tightly woven fabric that does not trap dust, and wash [lit. myjtse] it frequently (Utah advises weekly), separately from other laundry. HSE notes that dusty clothing continues to expose you after work ends, so we advise changing clothes before going into the rest of the house.",
+      "translated": "- **Насіце вопратку толькі для майстэрні** са шчыльна вытканай тканіны, якая не затрымлівае пыл, і часта яе мыйце (Юта раіць штотыдзень), асобна ад іншай бялізны. HSE адзначае, што запыленая вопратка працягвае ўздзейнічаць на вас і пасля заканчэння работы, таму мы раім пераапранацца, перш чым ісці ў астатнюю частку дома.",
+      "proposedFix": "- **Насіце вопратку толькі для майстэрні** са шчыльна вытканай тканіны, якая не затрымлівае пыл, і часта яе пярыце (Юта раіць штотыдзень), асобна ад іншай бялізны. HSE адзначае, што запыленая вопратка працягвае ўздзейнічаць на вас і пасля заканчэння работы, таму мы раім пераапранацца, перш чым ісці ў астатнюю частку дома.",
+      "rationale": "In Belarusian, washing/laundering clothes takes «праць» (imperative «пярыце»), not «мыць» («мыйце», which is used for hands and surfaces)."
+    },
+    {
+      "id": "famous-glaze:egyptian-faience:safety#855",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Ptolemaic and Roman copper-turquoise faience glazes sometimes show minor lead oxide (0.25 wt% PbO in Sample 1; higher in blue or opaque yellow/antimonate variants) and are documented here as history only, with no historical lead-bearing batch to mix. Use only verified lead-free alkaline frits and leach-test copper-rich alkaline glazes before food or drink contact. Wear a respirator when mixing dry silica and copper oxide.",
+      "backTranslation": "Ptolemaic and Roman copper-turquoise faience glazes sometimes contain a small amount of lead oxide (0.25 wt% PbO in sample 1; more in blue or opaque yellow, antimonate, variants), and are described here only as history, without a historical leaded batch for mixing. Use only tested lead-free alkaline frits and conduct laboratory metal-migration testing for copper-rich alkaline glazes before they come into contact with food or drinks. Wear a respirator when mixing dry quartz and copper oxide.",
+      "translated": "У пталамееўскіх і рымскіх медна-бірузовых фаянсавых палівах часам ёсць невялікая колькасць аксіду свінцу (0,25 мас. % PbO у пробе 1; больш у сініх або непразрыстых жоўтых, антыманатных, варыянтах), і яны апісаны тут толькі як гісторыя, без гістарычнага свінцовага замесу для змешвання. Выкарыстоўвайце толькі правераныя бяссвінцовыя шчолачныя фрыты і праводзьце лабараторнае выпрабаванне на міграцыю металаў для багатых меддзю шчолачных паліў, перш чым яны будуць датыкацца да ежы або напояў. Насіце рэспіратар, калі змешваеце сухі кварц і аксід медзі.",
+      "proposedFix": "У пталамееўскіх і рымскіх медна-бірузовых фаянсавых палівах часам ёсць невялікая колькасць аксіду свінцу (0,25 мас. % PbO у пробе 1; больш у сініх або непразрыстых жоўтых, антыманатных, варыянтах), і яны апісаны тут толькі як гісторыя, без гістарычнага свінцовага замесу для змешвання. Выкарыстоўвайце толькі правераныя бяссвінцовыя шчолачныя фрыты і праводзьце лабараторнае выпрабаванне на міграцыю металаў для багатых на медзь шчолачных паліў, перш чым яны будуць датыкацца да ежы або напояў. Насіце рэспіратар, калі змешваеце сухі кварц і аксід медзі.",
+      "rationale": "Russian syntactic government («багатых меддзю» ← Russian «богатых медью»); normative Belarusian uses «багаты на што» («багатых на медзь»)."
+    },
+    {
+      "id": "famous-glaze:shino:safety#869",
+      "surface": "famous-glaze",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Feldspar holds free silica, and Kamado feldspar is rich in quartz: mix it wet and wear a respirator for the dry powder. Some modern carbon-trap Shino glazes add soda ash, lithium or barium materials. Soda ash is caustic, and a glaze with barium or lithium needs a leach test before it touches food or drink. The feldspar-only glaze here has none of these.",
+      "backTranslation": "Feldspar contains free silica, and Kamado feldspar is rich in quartz: mix it wet and wear a respirator when working with dry powder. Some modern carbon-trap Shino glazes add soda ash or materials containing lithium or barium. Soda ash is caustic, and a glaze with barium or lithium must be checked with a laboratory metal-migration test before it comes into contact with food or drinks. The single-feldspar glaze here has none of those.",
+      "translated": "Палявы шпат утрымлівае вольны крэменязём, а палявы шпат Kamado багаты кварцам: змешвайце яго мокрым спосабам і насіце рэспіратар пры працы з сухім парашком. У некаторыя сучасныя палівы Сіно тыпу carbon trap (з вугальнай пасткай) дадаюць кальцыніраваную соду або матэрыялы з літыем ці барыем. Кальцыніраваная сода едкая, а паліву з барыем або літыем неабходна праверыць лабараторным выпрабаваннем на міграцыю металаў, перш чым яна будзе датыкацца да ежы або напояў. Паліва з аднаго палявога шпату тут не мае нічога з гэтага.",
+      "proposedFix": "Палявы шпат утрымлівае вольны крэменязём, а палявы шпат Kamado багаты на кварц: змешвайце яго мокрым спосабам і насіце рэспіратар пры працы з сухім парашком. У некаторыя сучасныя палівы Сіно тыпу carbon trap (з вугальнай пасткай) дадаюць кальцыніраваную соду або матэрыялы з літыем ці барыем. Кальцыніраваная сода едкая, а паліву з барыем або літыем неабходна праверыць лабараторным выпрабаваннем на міграцыю металаў, перш чым яна будзе датыкацца да ежы або напояў. Паліва з аднаго палявога шпату тут не мае нічога з гэтага.",
+      "rationale": "Russian syntactic government («багаты кварцам» ← Russian «богатый кварцем»); normative Belarusian uses «багаты на што» («багаты на кварц»)."
+    }
+  ]
+}

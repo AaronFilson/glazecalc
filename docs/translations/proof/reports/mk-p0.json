@@ -1,0 +1,183 @@
+{
+  "language": "mk",
+  "model": "gemini-4",
+  "auditedAt": "2026-12-07",
+  "findings": [
+    {
+      "id": "i18n-json:account:settings.lead.off.label#4",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Off: never add lead to a recipe or suggest it",
+      "backTranslation": "Off: never add lead to a recipe and do not suggest it",
+      "translated": "Исклучено: никогаш не додавај олово во рецепт и не предлагај го",
+      "proposedFix": "Исклучено: никогаш не додавај олово во рецепт и не го предлагај",
+      "rationale": "In standard literary Macedonian, clitic pronouns precede a negated imperative (не го предлагај, matching никогаш не го прскајте and Не го трујте семејството); post-verbal clitic placement after не reflects Serbian word order."
+    },
+    {
+      "id": "i18n-json:recipe:checks.alkali#189",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "This has a lot of soda and potash ({alkali}). Colours will be bright (copper turns turquoise).",
+      "backTranslation": "This has a lot of sodium and potassium ({alkali}). Colors will be bright (copper turns turquoise).",
+      "translated": "Ова има многу натриум и калиум ({alkali}). Боите ќе бидат светли (бакарот станува тиркизен).",
+      "proposedFix": "Ова има многу натриум и калиум ({alkali}). Боите ќе бидат живи (бакарот станува тиркизен).",
+      "rationale": "In Macedonian, светли бои primarily means light/pale colours rather than vivid/bright colours; живи бои accurately conveys the intense, vivid colours produced by high-alkali glazes."
+    },
+    {
+      "id": "i18n-json:recipe:checks.alkaliFrit#221",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "A high-alkaline frit as the main flux gives bright colour but a soft, fluid glaze that crazes on almost any clay: good for crackle and raku, not for food surfaces.",
+      "backTranslation": "A high-alkali frit as the main flux gives bright color, but a soft, runny glaze that crazes on almost any clay: good for crackle and raku, not for food surfaces.",
+      "translated": "Високоалкалната фрита како главен топител дава светла боја, но мека, течна глазура што добива мрежести пукнатини речиси на секоја глина: добро за кракле и раку, не за површини за храна.",
+      "proposedFix": "Високоалкалната фрита како главен топител дава жива боја, но мека, течна глазура што добива мрежести пукнатини речиси на секоја глина: добро за кракле и раку, не за површини за храна.",
+      "rationale": "светла боја reads as 'light/pale colour' in Macedonian; жива боја accurately renders 'bright colour' (vivid/intense)."
+    },
+    {
+      "id": "i18n-json:records:warning-ctm-sds-27-h400-h410-1ie0hx7#307",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Warning (CTM SDS 27): H400/H410 very toxic to aquatic life with long-lasting effects; do not wash into drains.",
+      "backTranslation": "Warning (CTM SDS, 27): H400/H410 very toxic to aquatic life with long-lasting effects; do not wash it down drains.",
+      "translated": "Внимание (безбедносна листа на CTM, 27): H400/H410 многу токсично за водниот свет со долготрајни последици; не мијте го во одводите.",
+      "proposedFix": "Внимание (безбедносна листа на CTM, 27): H400/H410 многу токсично за водниот свет со долготрајни последици; не го измивајте во одводите.",
+      "rationale": "Standard Macedonian places the clitic before a negated imperative (не го ...), and измивајте more idiomatically renders 'wash into [drains]' than bare мијте."
+    },
+    {
+      "id": "i18n-json:records:contains-crystalline-silica-quartz-do-not-1h7pt9w#327",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Contains crystalline silica (quartz); do not breathe the dust.",
+      "backTranslation": "Contains crystalline silica (quartz); do not inhale the dust.",
+      "translated": "Содржи кристален силициум диоксид (кварц); не вдишувајте ја прашината.",
+      "proposedFix": "Содржи кристален силициум диоксид (кварц); не ја вдишувајте прашината.",
+      "rationale": "Standard literary Macedonian places the clitic pronoun before a negated imperative: не ја вдишувајте прашината."
+    },
+    {
+      "id": "i18n-json:records:contains-crystalline-silica-quartz-do-not-1td5id6#331",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Contains crystalline silica (quartz); do not breathe the dust. Contains some sulfur.",
+      "backTranslation": "Contains crystalline silica (quartz); do not inhale the dust. Contains some amount of sulfur.",
+      "translated": "Содржи кристален силициум диоксид (кварц); не вдишувајте ја прашината. Содржи извесна количина сулфур.",
+      "proposedFix": "Содржи кристален силициум диоксид (кварц); не ја вдишувајте прашината. Содржи извесна количина сулфур.",
+      "rationale": "Standard literary Macedonian places the clitic pronoun before a negated imperative: не ја вдишувајте прашината."
+    },
+    {
+      "id": "i18n-json:records:high-silica-devon-ball-clay-with-all38y#343",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "High-silica Devon ball clay with good plasticity, medium strength and low iron; fires ivory buff. A common ball clay in UK glazes and slips.",
+      "backTranslation": "Ball clay from Devon with high silica, good plasticity, medium strength, and low iron; fires ivory light-brown. Common ball clay in British glazes and slips.",
+      "translated": "Ball clay од Девон со многу силициум диоксид, добра пластичност, средна цврстина и малку железо; пече слонокоскено светлокафеаво. Честа ball clay во британските глазури и ангоби.",
+      "proposedFix": "Ball clay од Девон со многу силициум диоксид, добра пластичност, средна цврстина и малку железо; пече слонокоскено светлокафеаво. Честа ball clay во британските глазури и течна глина.",
+      "rationale": "docs/translations/mk.md §2.3 maps 'slip' to течна глина and reserves ангоба for 'engobe'; using ангоби for 'slips' conflates the two glossary terms."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-g2r0r6#432",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. Amakusa stone is graded by its iron, from 特等 (the least) to 四等, and the low-iron grades are now scarce, so grades differ. It is a rock of quartz and sericite with about 3% alkali, not a feldspar and not Cornwall stone: do not swap it for either.",
+      "backTranslation": "Typical analysis from one supplier in Arita: compare it with your supplier's analysis. Amakusa stone is graded by iron, from 特等 (least) to 四等, and low-iron grades are now scarce, so grades vary. It is a quartz-and-sericite rock with around 3 % alkalis, not a feldspar and not Cornish stone: do not substitute it with either.",
+      "translated": "Типична анализа од еден добавувач во Арита: споредете ја со анализата на вашиот добавувач. Каменот Amakusa се класира според железото, од 特等 (најмалку) до 四等, а квалитетите со малку железо сега се ретки, па квалитетите се разликуваат. Тоа е карпа од кварц и серицит со околу 3 % алкалии, не е фелдспат и не е корнски камен: не заменувајте го со ниеден од нив.",
+      "proposedFix": "Типична анализа од еден добавувач во Арита: споредете ја со анализата на вашиот добавувач. Каменот Amakusa се класира според железото, од 特等 (најмалку) до 四等, а квалитетите со малку железо сега се ретки, па квалитетите се разликуваат. Тоа е карпа од кварц и серицит со околу 3 % алкалии, не е фелдспат и не е корнски камен: не го заменувајте со ниеден од нив.",
+      "rationale": "Standard literary Macedonian places the clitic pronoun before a negated imperative: не го заменувајте."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1v4i4xl#433",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. An aplite: feldspar with much free quartz, about 76% SiO₂ against about 65% in Fukushima feldspar, not a pure feldspar. Do not swap it for a potash or soda feldspar weight for weight.",
+      "backTranslation": "Typical analysis from one supplier in Arita: compare it with your supplier's analysis. Aplite: feldspar with a lot of free quartz, around 76 % SiO₂ versus around 65 % in Fukushima feldspar, not pure feldspar. Do not substitute it weight-for-weight with potash or soda feldspar.",
+      "translated": "Типична анализа од еден добавувач во Арита: споредете ја со анализата на вашиот добавувач. Аплит: фелдспат со многу слободен кварц, околу 76 % SiO₂ наспроти околу 65 % во фелдспатот од Фукушима, не чист фелдспат. Не заменувајте го со калиумов или натриумов фелдспат маса за маса.",
+      "proposedFix": "Типична анализа од еден добавувач во Арита: споредете ја со анализата на вашиот добавувач. Аплит: фелдспат со многу слободен кварц, околу 76 % SiO₂ наспроти околу 65 % во фелдспатот од Фукушима, не чист фелдспат. Не го заменувајте со калиумов или натриумов фелдспат маса за маса.",
+      "rationale": "Standard literary Macedonian places the clitic pronoun before a negated imperative: Не го заменувајте."
+    },
+    {
+      "id": "i18n-json:records:a-typical-analysis-from-one-supplier-1nqm0fu#440",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "A typical analysis from one supplier in Arita: check it against your own supplier''s. A soda feldspar with much free quartz, about 79% SiO₂ and almost no potash, not a pure feldspar. Do not swap it for a soda or potash feldspar weight for weight.",
+      "backTranslation": "Typical analysis from one supplier in Arita: compare it with your supplier's analysis. Soda feldspar with a lot of free quartz, around 79 % SiO₂ and almost no potassium, not pure feldspar. Do not substitute it weight-for-weight with soda or potash feldspar.",
+      "translated": "Типична анализа од еден добавувач во Арита: споредете ја со анализата на вашиот добавувач. Натриумов фелдспат со многу слободен кварц, околу 79 % SiO₂ и речиси без калиум, не чист фелдспат. Не заменувајте го со натриумов или калиумов фелдспат маса за маса.",
+      "proposedFix": "Типична анализа од еден добавувач во Арита: споредете ја со анализата на вашиот добавувач. Натриумов фелдспат со многу слободен кварц, околу 79 % SiO₂ и речиси без калиум, не чист фелдспат. Не го заменувајте со натриумов или калиумов фелдспат маса за маса.",
+      "rationale": "Standard literary Macedonian places the clitic pronoun before a negated imperative: Не го заменувајте."
+    },
+    {
+      "id": "i18n-json:records:natural-hydrous-aluminum-silicate-ore-vanderbilt-ccnuwy#443",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Natural hydrous aluminum silicate ore (Vanderbilt PYRAX RG: 60–70% pyrophyllite, 20–30% quartz, minor kaolin and muscovite). Non-plastic; shows slight permanent expansion during dehydroxylation at 650–870 °C and low reversible thermal expansion below cone 13, reducing firing shrinkage,moisture expansion and thermal shock in tile, stoneware and refractory bodies.",
+      "backTranslation": "Natural hydrated aluminum silicate ore (Vanderbilt PYRAX RG: 60 – 70 % pyrophyllite, 20 – 30 % quartz, some kaolin and muscovite). Non-plastic; shows slight permanent expansion during dehydroxylation at 650 – 870 °C and low reversible thermal expansion below cone 13, reducing firing shrinkage, moisture expansion, and thermal shock in tiles, stoneware, and refractory bodies.",
+      "translated": "Природна руда од хидратизиран алуминиум силикат (Vanderbilt PYRAX RG: 60 – 70 % пирофилит, 20 – 30 % кварц, малку каолин и мусковит). Непластична; покажува мало трајно ширење при дехидроксилацијата на 650 – 870 °C и мало повратно термичко ширење под конус 13, со што ги намалува собирањето при печењето, ширењето од влага и термичкиот шок кај плочки, каменина и огноотпорни маси.",
+      "proposedFix": "Природна руда од хидратизиран алуминиум силикат (Vanderbilt PYRAX RG: 60 – 70 % пирофилит, 20 – 30 % кварц, малку каолин и мусковит). Непластична; покажува мало трајно ширење при дехидроксилацијата на 650 – 870 °C и мало повратно термичко ширење поладно од конус 13, со што ги намалува собирањето при печењето, ширењето од влага и термичкиот шок кај плочки, каменина и огноотпорни маси.",
+      "rationale": "docs/translations/mk.md §1 Cones requires thermal wording (поладно од конус ...) rather than spatial/vertical wording (под конус ...) for cone ranges."
+    },
+    {
+      "id": "i18n-json:records:natural-rutile-milled-for-ceramics-about-pf9xcr#466",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Natural rutile milled for ceramics: about 95% TiO2 with small amounts of silica, zircon, vanadium, iron and chromium. Current US and UK grades have under 1% iron oxide, not the 9–10% often assumed. Used for tan to brown variegation, opacity and crystal growth, and with cobalt, copper or iron for broken colours.",
+      "backTranslation": "Natural rutile milled for ceramics: around 95 % TiO2 with small amounts of silica, zircon, vanadium, iron, and chromium. Today's US and UK grades have under 1 % iron oxide, not 9 – 10 % as often assumed. Used for tan to brown mottling/speckling, opacification, and crystal growth, and with cobalt, copper, or iron for variegated [lit. broken] colors.",
+      "translated": "Природен рутил мелен за керамика: околу 95 % TiO2 со мали количини силициум диоксид, циркон, ванадиум, железо и хром. Денешните американски и британски квалитети имаат под 1 % железен оксид, а не 9 – 10 % како што често се претпоставува. Се користи за жолтеникаво-кафеаво до кафеаво шарење, заматување и раст на кристали, а со кобалт, бакар или железо за прекршени бои.",
+      "proposedFix": "Природен рутил мелен за керамика: околу 95 % TiO2 со мали количини силициум диоксид, циркон, ванадиум, железо и хром. Денешните американски и британски квалитети имаат под 1 % железен оксид, а не 9 – 10 % како што често се претпоставува. Се користи за жолтеникаво-кафеаво до кафеаво шаренило, заматување и раст на кристали, а со кобалт, бакар или железо за бои со премини.",
+      "rationale": "шарење is Serbian-influenced (standard Macedonian шаренило), and прекршени бои is a literal calque of 'broken colours' (which reads as refracted/violated colours rather than variegated/mottled colour transitions)."
+    },
+    {
+      "id": "guide:home-safety:storing-materials#831",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Some studios fire the dried sludge before they throw it away. They put it in a spare bowl that will be used up: after the firing the bowl cannot be used again. Fill the bowl only a quarter full, because the sludge foams and bubbles as it melts, and cover it with a plate. Set it on a kiln-washed shelf or a spare slab, in case it runs over. The firing turns the sludge into glass, which holds the metals much more tightly than loose powder, so it is safer in a landfill. Handle the dry sludge as you would dry glaze, with a respirator and without making dust.",
+      "backTranslation": "Some studios fire the dried sediment before throwing it away. They put it in an unneeded vessel to be sacrificed: after firing, the vessel cannot be used again. Fill the vessel only to a quarter, because the sediment foams and bubbles while melting, and cover it with a plate. Put it on a kiln shelf coated with a protective coating [lit. protective wash/coating] or on an unneeded shelf, in case it runs out. Firing turns the sediment into glass, which holds the metals much more tightly than loose powder, so it is safer in a landfill. Handle dry sediment like dry glaze, with a protective mask and without creating dust.",
+      "translated": "Некои работилници го печат исушениот талог пред да го фрлат. Го ставаат во непотребен сад што ќе се жртвува: по печењето садот не може повторно да се користи. Наполнете го садот само до една четвртина, бидејќи талогот се пени и меурчи додека се топи, и покријте го со чинија. Ставете го на плоча за печка премачкана со заштитен премаз или на непотребна плоча, во случај да истече. Печењето го претвора талогот во стакло, кое ги задржува металите многу поцврсто од растресит прав, па е побезбеден на депонија. Ракувајте со сувиот талог како со сува глазура, со заштитна маска и без да создавате прашина.",
+      "proposedFix": "Некои работилници го печат исушениот талог пред да го фрлат. Го ставаат во непотребен сад што ќе се жртвува: по печењето садот не може повторно да се користи. Наполнете го садот само до една четвртина, бидејќи талогот се пени и создава меурчиња додека се топи, и покријте го со чинија. Ставете го на плоча за печка премачкана со заштитен премаз или на непотребна плоча, во случај да истече. Печењето го претвора талогот во стакло, кое ги задржува металите многу поцврсто од растресит прав, па е побезбеден на депонија. Ракувајте со сувиот талог како со сува глазура, со заштитна маска и без да создавате прашина.",
+      "rationale": "„меурчи“ is not a standard Macedonian verb; „создава меурчиња“ is idiomatic Macedonian for „bubbles“."
+    },
+    {
+      "id": "guide:home-safety:the-kiln#835",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Infrared light, which you cannot see, \"starts at 752°F (400°C)\", and the Ceramic Arts Network says looking into a kiln above this should always be done with eye protection. Infrared can damage the lens of the eye and lead to cataracts, and long gazing can injure the retina. Sunglasses and didymium glasses do not block it.",
+      "backTranslation": "Infrared light, which cannot be seen, \"starts at 752°F (400°C)\", and Ceramic Arts Network says that looking into a kiln above this temperature should always be done with eye protection. Infrared radiation can damage the lens of the eye and lead to cataracts, and prolonged looking can injure the retina. Sunglasses and didymium glasses do not block it.",
+      "translated": "Инфрацрвената светлина, која не може да се види, „почнува на 752°F (400°C)“, а Ceramic Arts Network вели дека гледањето во печка над оваа температура секогаш треба да се прави со заштита за очите. Инфрацрвеното зрачење може да ја оштети леќата на окото и да доведе до катаракта, а долгото гледање може да ја повреди мрежницата. Очилата за сонце и дидимиумските очила не го блокираат.",
+      "proposedFix": "Инфрацрвената светлина, која не може да се види, „почнува на 752 °F (400 °C)“, а Ceramic Arts Network вели дека гледањето во печка над оваа температура секогаш треба да се прави со заштита за очите. Инфрацрвеното зрачење може да ја оштети леќата на окото и да доведе до катаракта, а долгото гледање може да ја повреди мрежницата. Очилата за сонце и дидимиумските очила не го блокираат.",
+      "rationale": "Missing space before °F and °C in „752°F (400°C)“; mk.md §1 Numbers and units requires a space before every unit („1222 °C“, not „1050°C“)."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#844",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "- **It removes \"hazardous fumes only, not heat\"** (Skutt), and should run independently of the building's heating and cooling.",
+      "backTranslation": "- **It removes \"only hazardous gases, not heat\"** (Skutt) and should operate independently of the building's heating and cooling.",
+      "translated": "- **Отстранува „само опасни гасови, не топлина“** (Skutt) и треба да работи независно од греењето и ладењето на зградата.",
+      "proposedFix": "- **Отстранува „само опасни гасови и пареи, не топлина“** (Skutt) и треба да работи независно од греењето и ладењето на зградата.",
+      "rationale": "mk.md §2.7 requires translating „fumes“ as the pair „гасови и пареи“ consistently; „само опасни гасови“ omits „и пареи“."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#844",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "- **Floor.** Use a non-combustible floor such as concrete or ceramic tile, never wood, carpet or vinyl. Keep lumber, paper and solvents away from the kiln.",
+      "backTranslation": "- **Floor.** Use a non-combustible floor, such as concrete or ceramic tile, never wood, carpet, or vinyl. Keep lumber, paper, and solvents away from the kiln.",
+      "translated": "- **Под.** Користете незапалив под, како бетон или керамички плочки, никогаш дрво, теписон или винил. Држете ги граѓата, хартијата и растворувачите подалеку од печката.",
+      "proposedFix": "- **Под.** Користете незапалив под, како бетон или керамички плочки, никогаш дрво, теписон или винил. Држете ги дрвената граѓа, хартијата и растворувачите подалеку од печката.",
+      "rationale": "Bare „граѓата“ is ambiguous in Macedonian (often archival material or bodily build, while bare „грађа“ for lumber is Serbian); „дрвената граѓа“ unambiguously means lumber."
+    }
+  ]
+}

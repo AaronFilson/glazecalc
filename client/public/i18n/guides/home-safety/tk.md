@@ -138,7 +138,7 @@ Glazecalc [Sazlamalarda](/account) özüňiz saýlamasaňyz, gurşuny öçük sa
 
 ### Näme belli
 
-Pet Poison Helpline şeýle diýýär: «Gurşun ähli jandarlar üçin zäherlidir, ýöne ýaş we/ýa-da ýeterlik iýmitlenmeýän haýwanlar zäherlenmäniň iň ýokary howpy astyndadyr», alamatlary bolsa gusmak, içgeçme, iýmezlik, büdremek, talwasa we körlük ýalylardyr. Bir weterinar ýagdaý hasabaty bariý nitratyny (syrça materialy däl, ereýän bariý duzy) saklaýan bengal otlaryny iýen iti suratlandyrýar: onda birden ejizlik, agzyndan suw akmagy we ýüregiň endigan urmazlygy peýda bolupdyr we ol weterinar bejergisi bilen sagalypdyr. Guşlar aýratyn ýagdaýdyr: Illinoýs uniwersitetiniň bir weterinary «guşlaryň örän çylşyrymly we aşa netijeli dem alyş ulgamynyň bardygyny, bu bolsa olary tüssäni we aerozollary dem bilen içine çekmäge aýratyn duýgur edýändigini» düşündirýär.
+Pet Poison Helpline şeýle diýýär: «Gurşun ähli jandarlar üçin zäherlidir, ýöne ýaş we/ýa-da ýeterlik iýmitlenmeýän haýwanlar zäherlenmäniň iň ýokary howpy astyndadyr», alamatlary bolsa gusmak, içgeçme, iýmezlik, büdremek, talwasa we körlük ýalylardyr. Bir weterinar ýagdaý hasabaty bariý nitratyny (syrça materialy däl, ereýän bariý duzy) saklaýan bengal otlaryny iýen iti suratlandyrýar: onda birden ejizlik, agzyndan suw akmagy we ýüregiň endigan urmazlygy peýda bolupdyr we ol weterinar bejergisi bilen sagalypdyr. Guşlar aýratyn ýagdaýdyr: Illinoýs uniwersitetiniň bir weterinary «guşlaryň örän çylşyrymly we aşa netijeli dem alyş ulgamynyň bardygyny, bu bolsa olary gazlary, buglary we aerozollary dem bilen içine çekmäge aýratyn duýgur edýändigini» düşündirýär.
 
 ### Sagdyn düşünjä esaslanýan düzgünler
 

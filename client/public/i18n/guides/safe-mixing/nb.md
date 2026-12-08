@@ -71,7 +71,7 @@ Et **åndedrettsvern**{{en: respirator}} er en maske som er sertifisert for å f
 
 ### Klasser etter region
 
-Table: Klasser for partikkelfiltrerende åndedrettsvern etter region (omtrentlige tilsvarigheter for glasurstøv)
+Table: Klasser for partikkelfiltrerende åndedrettsvern etter region (omtrentlige ekvivalenter for glasurstøv)
 Label: Klasser for åndedrettsvern
 
 | Region                   | Vanlig klasse | Høyere klasse | Se etter                                                                           |
