@@ -233,12 +233,12 @@ Use this localized template when emailing national ceramics guilds, university c
 
 #### 5.0 Immediate GSC "Request Indexing" Targets (from December 2026 GSC Audit)
 
-During the December 2026 live Search Console audit (`sc-domain:glazecalcapp.com`), 9 of 13 inspected `/ja/` pages were `Submitted and indexed`, while 4 high-value Japanese flagship pages were still `Discovered - currently not indexed` in the 21,903-URL pre-Round-19 sitemap crawl queue (~24,466 URLs across 105 languages in Round 19). After deploying, run **URL Inspection → Request Indexing** on:
+During the December 2026 live Search Console audit (`sc-domain:glazecalcapp.com`), 9 of 13 inspected `/ja/` pages were `Submitted and indexed`, while 4 high-value Japanese flagship pages were still `Discovered - currently not indexed` in the 21,903-URL pre-Round-19 sitemap crawl queue (~24,466 URLs across 105 languages in Round 19). After deploying Round 19 + Japan SEO (PR #238) and running **URL Inspection → Request Indexing**, all 4 were verified **`Submitted and indexed`** on `2026-12-08`:
 
-- [ ] `https://glazecalcapp.com/ja/materials/fukushima-feldspar` (`福島長石`)
-- [ ] `https://glazecalcapp.com/ja/materials/amakusa-pottery-stone` (`天草陶石`)
-- [ ] `https://glazecalcapp.com/ja/materials/kamado-feldspar` (`釜戸長石`)
-- [ ] `https://glazecalcapp.com/ja/famous-glazes/oribe` (`織部釉`)
+- [x] `https://glazecalcapp.com/ja/materials/fukushima-feldspar` (`福島長石`)
+- [x] `https://glazecalcapp.com/ja/materials/amakusa-pottery-stone` (`天草陶石`)
+- [x] `https://glazecalcapp.com/ja/materials/kamado-feldspar` (`釜戸長石`)
+- [x] `https://glazecalcapp.com/ja/famous-glazes/oribe` (`織部釉`)
 
 #### 5a. Japanese Ceramic Raw-Material Suppliers & Online Shops (陶芸原料販売店・陶料店向け)
 
