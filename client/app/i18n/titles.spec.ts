@@ -196,6 +196,9 @@ describe('TranslatedTitles', () => {
     );
     expect(cleanFamousTitle('\uE000 sırrı - Glazecalc', 'Ababi Bazalt Sırrı')).toBe('Ababi Bazalt Sırrı - Glazecalc');
     expect(cleanFamousTitle('\uE000 sırrı - Glazecalc', 'İznik çini sırrı')).toBe('İznik çini sırrı - Glazecalc');
+    expect(cleanFamousTitle('Lasite \uE000 – Glazecalc', 'Segerin posliinilasite')).toBe(
+      'Segerin posliinilasite – Glazecalc'
+    );
     expect(cleanFamousTitle('\uE000 - Glazecalc', 'Shino')).toBe('Shino - Glazecalc');
 
     const desc = cleanFamousDescription(

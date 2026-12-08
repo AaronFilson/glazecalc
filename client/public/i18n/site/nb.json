@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Glasurkalkulator og verkstednotatbok",
     "heading": "Gratis kalkulator for glasurkjemi for keramikere.",
-    "lead": "Forstå glasurene dine, ikke bare bland dem. Skriv inn en oppskrift og se med en gang Segerformelen (UMF), forholdet silisiumdioksid til aluminiumoksid og balansen mellom flussmidlene. Samle oppskrifter, råvarer, fargestoffer, notater og brennlogger i én privat notatbok.",
+    "lead": "Forstå glasurene dine, ikke bare bland dem. Skriv inn en glasuroppskrift og se med en gang Segerformelen (UMF), forholdet silisiumdioksid til aluminiumoksid og balansen mellom flussmidlene, eller løs en oppskrift fra en målformel. Samle oppskrifter, råvarer, fargestoffer, notater og brennlogger i én privat notatbok.",
     "trialEnded": "Prøveperioden din er over. Start en ny, eller opprett en gratis konto for å beholde arbeidet ditt.",
     "tryIt": "Prøv nå",
     "createAccount": "Opprett en gratis konto",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Segerformel med en gang",
-        "text": "Se flussmidler, aluminiumoksid og silisiumdioksid i Segerformelen, slik glasurkjemikere sammenligner oppskrifter, så snart du skriver inn en oppskrift."
+        "text": "Se flussmidler, aluminiumoksid og silisiumdioksid i Segerformelen så snart du skriver inn en oppskrift, eller regn ut en oppskrift fra en målformel, slik glasurkjemikere sammenligner glasurer."
       },
       "substitute": {
         "title": "Rett opp og erstatt",
-        "text": "Har en råvare gått ut av produksjon? Sammenlign formler for å finne en erstatning som smelter på samme måte."
+        "text": "Har en råvare gått ut av produksjon? Sammenlign Segerformler og kjemiske analyser for å finne en erstatning som smelter på samme måte."
       },
       "notebook": {
         "title": "Verkstednotatboken din",
@@ -54,7 +54,7 @@
     "title": "Om Glazecalc",
     "lead": "En gratis kalkulator og notatbok for glasurkjemi med åpen kildekode, for pottemakere, keramikere og studenter.",
     "whatHeading": "Hva den gjør",
-    "what": "Glazecalc gjør en glasuroppskrift, råvarene og hvor mye du veier av hver, om til Segerformelen: oksidene glasuren består av etter brenning, skalert slik at flussmidlene summeres til én. Det gjør oppskrifter sammenlignbare, hjelper med å forklare hvordan en glasur oppfører seg, og hjelper når en råvare må erstattes.",
+    "what": "Glazecalc gjør en glasuroppskrift, råvarene og hvor mye du veier av hver, om til Segerformelen (UMF): oksidene glasuren består av etter brenning, skalert slik at flussmidlene summeres til én, og kan også løse en oppskrift fra en målformel. Det gjør oppskrifter sammenlignbare, hjelper med å forklare hvordan en glasur oppfører seg, og hjelper når en råvare må erstattes.",
     "alongside": "Ved siden av kalkulatoren tar den vare på oppskriftene dine, egne råvarer, fargestoffer og andre tilsetninger, notater og brennlogger, en side med praktiske <advice>glasurråd</advice> og <guides>veiledninger</guides> for nye keramikere, fra hva en glasur er til hvordan du brenner den trygt.",
     "numbersHeading": "Hvordan tallene regnes ut",
     "numbers": "Hver råvare beskrives med sin kjemiske formel eller en oksidanalyse, pluss glødetapet: den delen som brenner bort i ovnen, som karbondioksidet i kritt eller vannet i kaolin. Glazecalc regner om hver mengde til mol av hvert oksid med standard molare masser, summerer dem for hele oppskriften og deler på det samlede antallet mol flussmiddel. Fargestoffer og andre tilsetninger står i oppskriften, men holdes utenfor Segerformelen, slik det er vanlig.",

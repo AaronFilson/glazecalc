@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Glasurberegner og værkstedsnotesbog",
     "heading": "Gratis glasurkemi til keramikere.",
-    "lead": "Bland ikke bare glasurerne – forstå dem. Indtast en opskrift, og se med det samme dens Seger-formel (UMF), forholdet mellem silica og aluminiumoxid og fordelingen af flusmidler. Hav opskrifter, råvarer, farvestoffer, noter og brændingsjournaler samlet i én privat notesbog.",
+    "lead": "Bland ikke bare keramiske glasurer – forstå dem. Indtast en glasuropskrift, og se med det samme dens Seger-formel (UMF), forholdet mellem silica og aluminiumoxid og fordelingen af flusmidler, eller beregn en opskrift ud fra en målformel. Hav opskrifter, råvarer, farvestoffer, noter og brændingsjournaler samlet i én privat notesbog.",
     "trialEnded": "Prøveperioden er slut. Start en ny, eller opret en gratis konto for at beholde arbejdet.",
     "tryIt": "Prøv nu",
     "createAccount": "Opret en gratis konto",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Seger-formlen med det samme",
-        "text": "Se flusmidler, aluminiumoxid og silica i Seger-formlen, sådan som glasurkemikere sammenligner opskrifter, så snart en opskrift er indtastet."
+        "text": "Se flusmidler, aluminiumoxid og silica i Seger-formlen, så snart en opskrift er indtastet, eller løs en opskrift fra en målformel, sådan som glasurkemikere arbejder."
       },
       "substitute": {
         "title": "Ret og erstat",
-        "text": "Er en råvare udgået? Sammenlign formler for at finde en erstatning, der smelter på samme måde."
+        "text": "Er en råvare udgået? Sammenlign Seger-formler og kemiske analyser for at finde en erstatning, der smelter på samme måde."
       },
       "notebook": {
         "title": "Notesbog til værkstedet",
@@ -54,7 +54,7 @@
     "title": "Om Glazecalc",
     "lead": "En gratis open source-beregner til glasurkemi og en notesbog for pottemagere, keramikere og studerende.",
     "whatHeading": "Hvad den gør",
-    "what": "Glazecalc omregner en glasuropskrift – råvarerne, og hvor meget der afvejes af hver – til dens Seger-formel (UMF): de oxider, glasuren består af efter brændingen, normeret, så flusmidlerne tilsammen giver én. Det gør opskrifter sammenlignelige, hjælper med at forklare, hvordan en glasur opfører sig, og hjælper, når en råvare skal erstattes.",
+    "what": "Glazecalc omregner en glasuropskrift – råvarerne, og hvor meget der afvejes af hver – til dens Seger-formel (UMF): de oxider, glasuren består af efter brændingen, normeret, så flusmidlerne tilsammen giver én, og kan også beregne en opskrift ud fra en målformel. Det gør opskrifter sammenlignelige, hjælper med at forklare, hvordan en keramisk glasur opfører sig, og hjælper, når en råvare skal erstattes.",
     "alongside": "Ud over beregneren gemmer den opskrifter, egne råvarer, farvestoffer og andre tilsætninger, noter og brændingsjournaler, og den har en side med praktiske <advice>glasurråd</advice> og <guides>vejledninger</guides> til nye keramikere, fra hvad en glasur er, til hvordan den brændes sikkert.",
     "numbersHeading": "Sådan beregnes tallene",
     "numbers": "Hver råvare beskrives ved sin kemiske formel eller en oxidanalyse plus sit glødetab: den del, der brænder bort i ovnen, fx kuldioxiden i kridt eller vandet i kaolin. Glazecalc omregner hver mængde til mol af hvert oxid med standardværdier for molmasserne, lægger dem sammen for hele opskriften og dividerer med det samlede antal mol flusmiddel. Farvestoffer og andre tilsætninger står sammen med opskriften, men er ikke med i Seger-formlen, som det er almindeligt.",

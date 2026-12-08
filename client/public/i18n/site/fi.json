@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Lasitelaskin ja pajan muistikirja",
     "heading": "Ilmaista lasitekemiaa keraamikoille.",
-    "lead": "Ymmärrä lasitteita, älä vain sekoita niitä. Kirjoita resepti ja näe heti sen Segerin kaava (UMF), piidioksidin ja alumiinioksidin suhde ja sulattajien suhde. Pidä reseptit, raaka-aineet, väriaineet, muistiinpanot ja polttopäiväkirjat tallessa samassa yksityisessä muistikirjassa.",
+    "lead": "Ymmärrä keramiikan lasitteita, älä vain sekoita niitä. Kirjoita lasiteresepti ja näe heti sen Segerin kaava (UMF), piidioksidin ja alumiinioksidin suhde ja sulattajien suhde, tai ratkaise resepti tavoitekaavasta. Pidä reseptit, raaka-aineet, väriaineet, muistiinpanot ja polttopäiväkirjat tallessa samassa yksityisessä muistikirjassa.",
     "trialEnded": "Kokeilu on päättynyt. Aloita uusi tai luo ilmainen tili, jotta työ säilyy.",
     "tryIt": "Kokeile nyt",
     "createAccount": "Luo ilmainen tili",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Segerin kaava heti",
-        "text": "Näe sulattajat, alumiinioksidi ja piidioksidi Segerin kaavassa, niin kuin lasitekemistit vertaavat reseptejä, heti kun resepti on kirjoitettu."
+        "text": "Näe sulattajat, alumiinioksidi ja piidioksidi Segerin kaavassa heti, kun lasiteresepti on kirjoitettu, tai laske resepti tavoitekaavasta."
       },
       "substitute": {
         "title": "Korjaa ja korvaa",
-        "text": "Raaka-aine lopetettu? Vertaa kaavoja ja löydä korvaava raaka-aine, joka sulaa samalla tavalla."
+        "text": "Onko raaka-aineen valmistus lopetettu? Vertaa Segerin kaavoja ja kemiallisia analyysejä ja löydä korvaava raaka-aine, joka sulaa samalla tavalla."
       },
       "notebook": {
         "title": "Pajan muistikirja",
@@ -54,7 +54,7 @@
     "title": "Tietoja Glazecalcista",
     "lead": "Ilmainen avoimen lähdekoodin lasitekemian laskin ja muistikirja savenvalajille, keraamikoille ja opiskelijoille.",
     "whatHeading": "Mitä se tekee",
-    "what": "Glazecalc muuntaa lasitteen reseptin eli raaka-aineet ja kunkin punnittavan määrän Segerin kaavaksi (UMF): oksideiksi, joista lasite poltettuna koostuu, skaalattuna niin, että sulattajien summa on yksi. Näin reseptejä voi verrata keskenään, lasitteen käyttäytymistä on helpompi ymmärtää ja raaka-aineen korvaaminen helpottuu.",
+    "what": "Glazecalc muuntaa keramiikan lasitereseptin eli raaka-aineet ja kunkin punnittavan määrän Segerin kaavaksi (UMF): oksideiksi, joista lasite poltettuna koostuu, skaalattuna niin, että sulattajien summa on yksi, ja ratkaisee myös reseptin tavoitekaavasta. Näin reseptejä voi verrata keskenään, lasitteen käyttäytymistä on helpompi ymmärtää ja raaka-aineen korvaaminen helpottuu.",
     "alongside": "Laskimen lisäksi Glazecalcissa voi säilyttää reseptit, omat raaka-aineet, väriaineet ja muut lisäaineet, muistiinpanot ja polttopäiväkirjat, ja siinä on sivu käytännön <advice>lasiteneuvoja</advice> sekä <guides>oppaita</guides> aloitteleville keraamikoille aina siitä, mitä lasite on, sen turvalliseen polttamiseen asti.",
     "numbersHeading": "Miten luvut lasketaan",
     "numbers": "Kukin raaka-aine kuvataan kemiallisella kaavalla tai oksidianalyysillä sekä polttohäviöllä: osalla, joka poistuu uunissa, kuten liidun hiilidioksidi tai kaoliinin vesi. Glazecalc muuntaa kunkin määrän kunkin oksidin mooleiksi vakiintuneilla moolimassoilla, laskee ne yhteen koko reseptistä ja jakaa sulattajien moolien kokonaismäärällä. Väriaineet ja muut lisäaineet näytetään reseptin yhteydessä, mutta tavan mukaan ne jätetään Segerin kaavan ulkopuolelle.",

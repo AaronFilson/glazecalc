@@ -341,3 +341,18 @@ During the December 2026 live Search Console audit (`node scripts/gsc-market-aud
 - [ ] `https://glazecalcapp.com/it/materials/feldspato-potassico-sila-argille` (`Discovered - currently not indexed`)
 - [ ] `https://glazecalcapp.com/tr/materials/ulexite-etimine` (last crawled `2026-10-21` pre-launch under `Excluded by 'noindex' tag`; ready for live recrawl)
 - [ ] `https://glazecalcapp.com/zh-Hans/famous-glazes/longquan-celadon` (`龙泉青瓷釉` — `URL is unknown to Google`)
+
+---
+
+### 8. Wave 2b GSC Indexing Targets (`sv`, `da`, `fi`, `nb`, `nl`, `pt-PT`)
+
+During the December 2026 live Search Console audit (`node scripts/gsc-market-audit.mjs`), all 6 inspected Wave 2b flagship pages were `Discovered - currently not indexed` (including `/nb/` with `0` impressions since Round 19 launch). After deploying Wave 2b, run **URL Inspection → Request Indexing** on:
+
+- [ ] `https://glazecalcapp.com/sv/famous-glazes/seger-porcelain` (`Segers porslinsglasyr` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/sv/materials/forshammar-feldspar-sibelco-sweden` (Swedish Forshammar feldspar flagship)
+- [ ] `https://glazecalcapp.com/da/famous-glazes/seger-porcelain` (`Segers porcelænsglasur` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fi/famous-glazes/seger-porcelain` (`Segerin posliinilasite` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/fi/materials/fff-feldspar-sibelco-fff-k7-60` (Finnish FFF feldspar flagship)
+- [ ] `https://glazecalcapp.com/nb/` (Norwegian Bokmål landing page — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/nl/famous-glazes/seger-porcelain` (`Seger-porseleinglazuur` — `Discovered - currently not indexed`)
+- [ ] `https://glazecalcapp.com/pt-PT/famous-glazes/porcelanato-matte` (`Vidrado acetinado-mate brasileiro para grés porcelânico` — `Discovered - currently not indexed`)

@@ -2,7 +2,7 @@
   "landing": {
     "eyebrow": "Glazuurcalculator en atelierlogboek",
     "heading": "Gratis glazuurchemie voor pottenbakkers.",
-    "lead": "Begrijp uw glazuren, in plaats van ze alleen te mengen. Voer een recept in en zie meteen de Segerformule (UMF), de verhouding siliciumoxide tot aluminiumoxide en de verhouding van de smeltmiddelen. Bewaar uw recepten, grondstoffen, kleurstoffen, notities en stookverslagen bij elkaar in één privélogboek.",
+    "lead": "Begrijp uw glazuren, in plaats van ze alleen te mengen. Voer een glazuurrecept in en zie meteen de Segerformule (UMF), de verhouding siliciumoxide tot aluminiumoxide en de verhouding van de smeltmiddelen, of bereken een recept vanuit een streefformule. Bewaar uw recepten, grondstoffen, kleurstoffen, notities en stookverslagen bij elkaar in één privé-atelierlogboek.",
     "trialEnded": "Uw proefperiode is afgelopen. Begin een nieuwe, of maak een gratis account aan om uw werk te bewaren.",
     "tryIt": "Nu proberen",
     "createAccount": "Gratis account aanmaken",
@@ -20,11 +20,11 @@
     "features": {
       "unity": {
         "title": "Meteen de Segerformule",
-        "text": "Zie smeltmiddelen, aluminiumoxide en siliciumoxide in de Segerformule, zoals glazuurchemici recepten vergelijken, zodra u een recept invoert."
+        "text": "Zie smeltmiddelen, aluminiumoxide en siliciumoxide in de Segerformule zodra u een recept invoert, of reken terug vanuit een streefformule naar een recept, zoals in de glazuurberekening."
       },
       "substitute": {
         "title": "Herstellen en vervangen",
-        "text": "Is een grondstof niet meer leverbaar? Vergelijk formules om een vervanger te vinden die op dezelfde manier smelt."
+        "text": "Is een grondstof niet meer leverbaar? Vergelijk de Segerformule en chemische analyse om een vervanger te vinden die op dezelfde manier uitsmelt."
       },
       "notebook": {
         "title": "Uw atelierlogboek",
@@ -54,7 +54,7 @@
     "title": "Over Glazecalc",
     "lead": "Een gratis, open source calculator voor glazuurchemie en een logboek voor pottenbakkers, keramisten en studenten.",
     "whatHeading": "Wat het doet",
-    "what": "Glazecalc zet een glazuurrecept, de grondstoffen en hoeveel u van elk afweegt, om in de Segerformule (UMF): de oxiden waaruit het glazuur na het stoken bestaat, zo omgerekend dat de smeltmiddelen samen één zijn. Zo worden recepten vergelijkbaar, wordt duidelijker hoe een glazuur zich gedraagt, en hebt u houvast wanneer een grondstof vervangen moet worden.",
+    "what": "Glazecalc zet een glazuurrecept, de grondstoffen en hoeveel u van elk afweegt, om in de Segerformule (UMF): de oxiden waaruit het glazuur na het stoken bestaat, zo omgerekend dat de smeltmiddelen samen één zijn, en berekent ook een recept vanuit een streefformule. Zo worden recepten vergelijkbaar, wordt duidelijker hoe een glazuur zich gedraagt, en hebt u houvast wanneer een grondstof vervangen moet worden.",
     "alongside": "Naast de calculator bewaart Glazecalc uw recepten, uw eigen grondstoffen, kleurstoffen en andere toevoegingen, notities en stookverslagen, met een pagina praktisch <advice>glazuuradvies</advice> en <guides>gidsen</guides> voor beginnende pottenbakkers, van wat een glazuur is tot hoe u het veilig stookt.",
     "numbersHeading": "Hoe de getallen worden berekend",
     "numbers": "Elke grondstof wordt beschreven met een chemische formule of een oxideanalyse, plus het gloeiverlies: het deel dat in de oven wegbrandt, zoals het koolstofdioxide in krijt of het water in kaolien. Glazecalc rekent elke hoeveelheid met standaard molmassa’s om naar mol van elk oxide, telt die op over het hele recept en deelt door het totale aantal mol smeltmiddel. Kleurstoffen en andere toevoegingen staan bij een recept, maar tellen, zoals gebruikelijk, niet mee in de Segerformule.",

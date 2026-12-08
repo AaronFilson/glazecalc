@@ -68,7 +68,7 @@ Fältspat ensam smälter vid SK 8 till ett trögt glas; krita ensam smälter int
 
 ### I Glazecalc
 
-1. Öppna varje råvara på [sidan Råvaror](/material), eller dess publika sida, till exempel [Fukushima Feldspar](/materials/fukushima-feldspar). Anteckna vilka oxider den tillför.
+1. Öppna varje råvara på [sidan Råvaror](/material), eller dess publika sida, till exempel [Fukushima-fältspat](/materials/fukushima-feldspar). Anteckna vilka oxider den tillför.
 2. Gör tre recept: 福島長石 90 med kaolin 10, krita 90 med kaolin 10 och kvarts 90 med kaolin 10. Välj **Triaxial (3 recept)** och 6 rader på [Blandningar](/blends): 21 provbitar, lika många som på kartan nedan.
 3. Välj satsen för varje provbit och **Skriv ut** vad som ska vägas. Spara efter bränningen de provbitar som blev bra som recept, från bilden av provbitarna.
 
@@ -127,7 +127,7 @@ En **mol** är ett antal, som ett dussin: lika många molekyler oavsett vilka de
 
 ### I Glazecalc
 
-1. Öppna [Whiting](/materials/whiting) och [Silica](/materials/silica): varje sida anger formeln och dess vikter.
+1. Öppna [Krita](/materials/whiting) och [Kvarts](/materials/silica): varje sida anger formeln och dess vikter.
 2. Kontrollera en molmassa för hand mot sidan.
 
 ### Arbetsblad
