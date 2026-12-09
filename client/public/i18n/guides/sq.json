@@ -34,6 +34,14 @@
       "title": "Pjekja në një furrë bazë qeramike",
       "text": "Konet, ndërprerësit mekanikë me kon dhe çelësat manualë, me programe për pjekjen e parë dhe të glazurës."
     },
+    "clayAndGlazeFit": {
+      "title": "Masat argjilore, qelqëzimi dhe përshtatshmëria e glazurës",
+      "text": "Tkurrja dhe përmasat e kapakut, thithja e ujit dhe filxhanët që kullojnë, inversi i kuarcit dhe argjilat e errëta me hekur."
+    },
+    "advice": {
+      "title": "Këshilla për glazurat",
+      "text": "Shënime praktike studioje për problemet e zakonshme të glazurave, plus hapësirë për të ruajtur këshillat tuaja kur jeni të identifikuar."
+    },
     "learnWithJohnBritt": {
       "title": "Mësoni me kursin falas të glazurave të John Britt",
       "text": "Kursi i tij falas me video në YouTube, njësi pas njësie, me udhëzuesit tanë për t’i lexuar dhe ushtrimet për t’i provuar në Glazecalc. Në anglisht."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Materialet standarde",
       "text": "Secili material në bibliotekë me analizën e oksideve, kontributin në formulën unitare dhe rreziqet e tij."
+    },
+    "clays": {
+      "title": "Argjila standarde",
+      "text": "Masa argjilore komerciale dhe referuese me tkurrjen, thithjen e ujit dhe diapazonet e pjekjes të publikuara."
     },
     "famous": {
       "title": "Glazura të njohura",

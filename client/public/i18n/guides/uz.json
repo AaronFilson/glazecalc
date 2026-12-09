@@ -34,6 +34,14 @@
       "title": "Oddiy xumdonni pishirish",
       "text": "Konuslar, mexanik oʻchirgichlar va qoʻlda boshqariladigan kalitlar, biskvit va sirli pishirish jadvallari bilan."
     },
+    "clayAndGlazeFit": {
+      "title": "Loy massalari, shishalanish va sir mosligi",
+      "text": "Qisqarish va qopqoq oʻlchami, suv shimishi va namlanuvchi krujkalar, kvars inversiyasi hamda toʻq temirli loylar."
+    },
+    "advice": {
+      "title": "Sir boʻyicha maslahatlar",
+      "text": "Keng tarqalgan sir muammolari boʻyicha amaliy ustaxona qaydlari hamda hisobga kirganingizda oʻz tavsiyalaringizni saqlash joyi."
+    },
     "learnWithJohnBritt": {
       "title": "John Brittning bepul sir kursi bilan oʻrganish",
       "text": "Uning YouTube dagi bepul video kursi, boʻlimma-boʻlim, oʻqish uchun qoʻllanmalarimiz va Glazecalc da sinash uchun mashqlar bilan. Ingliz tilida."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standart materiallar",
       "text": "Kutubxonadagi har bir material oʻz oksid tahlili, Seger formulasidagi ulushi va xavflari bilan."
+    },
+    "clays": {
+      "title": "Standart loylar",
+      "text": "E’lon qilingan qisqarish, suv shimishi va pishirish oraliqlariga ega tijorat va tayanch loy massalari."
     },
     "famous": {
       "title": "Mashhur sirlar",

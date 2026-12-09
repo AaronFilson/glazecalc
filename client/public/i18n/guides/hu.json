@@ -34,6 +34,14 @@
       "title": "Égetés egyszerű kemencében",
       "text": "Gúlák, gúlás lekapcsolók (Kiln-Sitter) és kézi kapcsolók, égetési programokkal a zsengéléshez és a mázas égetéshez."
     },
+    "clayAndGlazeFit": {
+      "title": "Agyagmasszák, tömörödés és mázilleszkedés",
+      "text": "Zsugorodás és fedőméretezés, vízfelvétel és átázó bögrék, kvarcátalakulás és sötét vasas agyagok."
+    },
+    "advice": {
+      "title": "Máztanácsok",
+      "text": "Gyakorlati műhelyjegyzetek a gyakori mázhibákról, valamint hely a saját tippjei mentéséhez bejelentkezve."
+    },
     "learnWithJohnBritt": {
       "title": "Tanuljon John Britt ingyenes mázkurzusával",
       "text": "Ingyenes videókurzusa a YouTube-on, egységenként, útmutatóinkkal olvasnivalónak és a Glazecalcban kipróbálható feladatokkal. Angol nyelven."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Beépített nyersanyagok",
       "text": "A könyvtár minden nyersanyaga oxidos összetételével, a Seger-képlethez való hozzájárulásával és veszélyeivel."
+    },
+    "clays": {
+      "title": "Beépített agyagok",
+      "text": "Kereskedelmi és referencia-agyagmasszák közzétett zsugorodási, vízfelvételi és égetési tartományokkal."
     },
     "famous": {
       "title": "Híres mázak",

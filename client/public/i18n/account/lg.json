@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {enkola ya glaze #} other {enkola za glaze #}}",
       "materials": "{count, plural, one {ekikozesebwa #} other {ebikozesebwa #}}",
       "additives": "{count, plural, one {ekyongerwamu #} other {ebyongerwamu #}}",
+      "clays": "{count, plural, one {ebbumba #} other {amabumba #}}",
       "firing": "{count, plural, one {ekiwandiiko ky’okwokya #} other {ebiwandiiko by’okwokya #}}",
       "notes": "{count, plural, one {ekiwandiiko mu kitabo #} other {ebiwandiiko mu kitabo #}}",
       "advice": "{count, plural, one {amagezi #} other {amagezi #}}"

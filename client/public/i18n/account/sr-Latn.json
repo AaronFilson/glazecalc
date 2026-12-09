@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# recept} few {# recepta} other {# recepata}}",
       "materials": "{count, plural, one {# sirovina} few {# sirovine} other {# sirovina}}",
       "additives": "{count, plural, one {# dodatak} few {# dodatka} other {# dodataka}}",
+      "clays": "{count, plural, one {# glina} few {# gline} other {# glina}}",
       "firing": "{count, plural, one {# zapisnik pečenja} few {# zapisnika pečenja} other {# zapisnika pečenja}}",
       "notes": "{count, plural, one {# zapis u svesci} few {# zapisa u svesci} other {# zapisa u svesci}}",
       "advice": "{count, plural, one {# savet} few {# saveta} other {# saveta}}"

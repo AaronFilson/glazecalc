@@ -271,7 +271,7 @@ export function copyBody(entry: Pick<OutboxEntry, 'area' | 'base' | 'body' | 'op
   const record: Body = { ...(isBody(entry.base) ? entry.base : {}), ...fieldsOf(entry) };
   for (const key of RECORD_META) delete record[key];
   if (entry.area === 'recipe') delete record['firings'];
-  const key = entry.area === 'materials' || entry.area === 'additives' ? 'name' : 'title';
+  const key = entry.area === 'materials' || entry.area === 'additives' || entry.area === 'clays' ? 'name' : 'title';
   if (suffix && typeof record[key] === 'string') record[key] = `${record[key]} ${suffix}`;
   return record;
 }

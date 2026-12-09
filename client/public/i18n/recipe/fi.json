@@ -767,6 +767,7 @@
     "drySgEmpty": "Sitä tarvitaan vain kuivien painojen laskemiseen; lisättävä vesi ei sitä tarvitse. Kirjoita se, jos tiedät sen.",
     "drySgNeeded": "Kirjoita kuivien raaka-aineiden ominaispaino, niin näet kuivan lasitteen määrän sangossa ja uuden erän vesimäärän.",
     "estimate": {
+      "sheet": "Arvio, {sg}, kunkin raaka-aineen teknisestä tiedotteesta. Muuta sitä, jos tiedät paremmin.",
       "mineral": "Arvio, {sg}, sen mukaan, mistä kukin raaka-aine koostuu: sen mineraalin mitattu tiheys. Muuta sitä, jos tiedät paremmin.",
       "kind": "Arvio, {sg}: maasälvät ja savet ovat noin 2,6. Muuta sitä, jos tiedät paremmin.",
       "glass": "Arvio, {sg}, laskettu frittien oksideista (ne ovat lasia). Muuta sitä, jos tiedät paremmin.",

@@ -39,7 +39,14 @@
     "materials": "Indo cia glaze cia gĩthimi: ũthuthuria na mogwati - Glazecalc",
     "materialInfo": "{name}: ũthuthuria wa oxide na mogwati - Glazecalc",
     "famousGlazes": "Glaze iria ciũĩkaine - Glazecalc",
-    "famousGlaze": "Glaze ya {name} - Glazecalc"
+    "famousGlaze": "Glaze ya {name} - Glazecalc",
+    "clays": "Marĩũmba ma gĩthimi: kũnyiiha, kũnyua maaĩ na ũrugarĩ wa gũcina - Glazecalc",
+    "clayInfo": "{name}: kũnyiiha kwa rĩũmba, kũnyua maaĩ na TDS - Glazecalc",
+    "clay": "Marĩũmba na marĩũmba ma nyũngũ - Glazecalc",
+    "shrinkage": "Kĩbatarĩkia gĩa kũnyiiha kwa rĩũmba na ũnene wa ikunĩko - Glazecalc",
+    "vitrification": "Kĩbatarĩkia kĩa vitrification ya rĩũmba, kũnyua maaĩ ma gũtherũkia na slip SG - Glazecalc",
+    "materialsCompare": "Ringithania indo cia mũthingi cia ũũmbi na marĩũmba mĩena yerĩ - Glazecalc",
+    "clayAndGlazeFit": "Marĩũmba ma nyũngũ, vitrification na kũringana kwa glaze - Glazecalc"
   },
   "nav": {
     "skip": "Rũga nginya ũhoro-inĩ",
@@ -54,6 +61,7 @@
     "notes": "Mandĩko",
     "advice": "Ũtaaro",
     "guides": "Ũtongoria",
+    "clays": "Marĩũmba",
     "about": "Ũhoro",
     "account": "Akaunti",
     "trialAccount": "Akaunti ya kũgeria",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} thĩinĩ wa kĩgĩna kĩa gĩthimi kĩa Glazecalc kĩa indo cia glaze: ũthuthuria wakĩo wa oxide, ũrĩa kĩreheaga fomula-inĩ ya ũmwe, kũraũka kwa ũritũ mwaki-inĩ na mogwati.",
     "famousGlazes": "Glaze ciũĩkaine thĩ yothe: recipe ya kĩndũire kana ũthuthuria wa tene, fomula ya ũmwe na njĩra ya kũmĩthondeka na indo cia kũrĩa ũrĩ.",
     "famousGlaze": "Glaze ya {name} ({native}): recipe yayo ya kĩndũire kana ũthuthuria wa tene, gũcina, fomula ya ũmwe na ihumo, na njĩra ya kũmĩthondeka na indo iria ciendagio kũrĩa ũrĩ.",
+    "clays": "Marĩũmba ma biacara na slip kuuma kũrĩ athondeki thĩ yothe: kũnyiiha, kũnyua maaĩ, ũrugarĩ wa gũcina, WAK na ũhoro wa TDS.",
+    "clayInfo": "{name}: kũnyiiha kwa TDS, kũnyua maaĩ, ũrugarĩ wa gũcina na mandĩko ma rĩũmba thĩinĩ wa kĩgĩna kĩa rĩũmba kĩa Glazecalc.",
+    "shrinkage": "Kĩbatarĩkia gĩa tũhũ gĩa kũnyiiha kwa rĩũmba: garũra ithimi njĩgũ nginya njĩnu, thima ũnene wa kũũmba na ikunĩko.",
+    "vitrification": "Rora vitrification ya rĩũmba na ikombe iratũũra maaĩ: tara kũnyua maaĩ ma gũtherũkia, SHAB, ASTM C373 porosity, bulk density na slip SG.",
+    "materialsCompare": "Ringithania indo cia mũthingi cia rĩũmba na marĩũmba mĩena yerĩ: kũnyiiha, kũnyua maaĩ, plasticity, ũritũ, oxide na LOI.",
+    "clayAndGlazeFit": "Ũtongoria mũhũthũ wa kũnyiiha kwa rĩũmba, vitrification, ikombe iratũũra maaĩ, mageria ma BWIW/IWCT na gũcina rĩũmba irũ.",
     "imageAlt": "Rũũri rwa Glazecalc na kĩongo kĩayo, chemistry ya glaze ya tũhũ harĩ oombi, hakuhĩ na mbica ya ikundi cia cone iria cinĩtwo."
   },
   "notices": {

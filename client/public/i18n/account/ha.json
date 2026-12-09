@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {girke-girke #} other {girke-girke #}}",
       "materials": "{count, plural, one {kaya #} other {kaya #}}",
       "additives": "{count, plural, one {kayan ƙari #} other {kayan ƙari #}}",
+      "clays": "{count, plural, one {yumɓu #} other {yumɓu #}}",
       "firing": "{count, plural, one {bayanin gasa #} other {bayanan gasa #}}",
       "notes": "{count, plural, one {rubutu # a littafin aiki} other {rubuce-rubuce # a littafin aiki}}",
       "advice": "{count, plural, one {shawara #} other {shawarwari #}}"

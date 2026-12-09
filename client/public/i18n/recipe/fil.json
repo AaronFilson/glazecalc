@@ -767,6 +767,7 @@
     "drySgEmpty": "Tanging ang mga tuyong timbang ang nangangailangan nito; hindi kailangan ng tubig na idadagdag. Ilagay ito kung alam mo.",
     "drySgNeeded": "Ilagay ang SG ng tuyong materials para makita ang tuyong glaze sa balde at ang tubig para sa bagong batch.",
     "estimate": {
+      "sheet": "Tantiya na {sg}, mula sa data sheet ng bawat materyal. Baguhin ito kung mas alam mo.",
       "mineral": "Tantiya na {sg}, mula sa kung ano ang gawa ng bawat material: ang sinukat na densidad ng mineral nito. Baguhin ito kung mas alam mo.",
       "kind": "Tantiya na {sg}: tumitimbang ng humigit-kumulang 2.6 ang mga feldspar at clay. Baguhin ito kung mas alam mo.",
       "glass": "Tantiya na {sg}, kinalkula mula sa mga oxide ng frits (salamin ang mga ito). Baguhin ito kung mas alam mo.",

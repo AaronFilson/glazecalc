@@ -39,7 +39,14 @@
     "materials": "標準の釉薬原料: 化学分析値と危険性 - Glazecalc",
     "materialInfo": "{name}: 化学分析値と危険性 - Glazecalc",
     "famousGlazes": "有名な釉薬 - Glazecalc",
-    "famousGlaze": "{name}の釉薬 - Glazecalc"
+    "famousGlaze": "{name}の釉薬 - Glazecalc",
+    "clays": "標準粘土・素地: 収縮率、吸水率、焼成範囲 - Glazecalc",
+    "clayInfo": "{name}: 素地の収縮率、吸水率、技術資料 - Glazecalc",
+    "clay": "粘土と素地 - Glazecalc",
+    "shrinkage": "粘土の収縮率・ふた寸法計算ツール - Glazecalc",
+    "vitrification": "焼き締まり・煮沸吸水率・泥漿比重計算ツール - Glazecalc",
+    "materialsCompare": "陶芸原料と粘土の比較 - Glazecalc",
+    "clayAndGlazeFit": "素地、焼き締まり、釉と素地の適合 - Glazecalc"
   },
   "nav": {
     "skip": "本文へスキップ",
@@ -54,6 +61,7 @@
     "notes": "メモ",
     "advice": "アドバイス",
     "guides": "ガイド",
+    "clays": "粘土",
     "about": "このサイトについて",
     "account": "アカウント",
     "trialAccount": "お試し利用",
@@ -214,6 +222,12 @@
     "materialInfoLong": "Glazecalc の釉薬原料の標準ライブラリにある {name}: 化学分析値（化学組成）、ゼーゲル式への寄与、強熱減量、危険性。",
     "famousGlazes": "志野釉・織部釉・青磁など世界の有名な釉薬。伝統的な調合や歴史的な化学分析値、ゼーゲル式、お住まいの地域で買える原料で再現した調合を紹介します。",
     "famousGlaze": "{name}（{native}）の釉薬。伝統的な調合または歴史的な化学分析値、焼成温度、ゼーゲル式と出典、お住まいの地域の原料でつくる調合。",
+    "clays": "世界中のメーカーによる市販の粘土・素地と泥漿: 収縮率、吸水率、焼成範囲、熱膨張、一次技術資料（TDS）データ。",
+    "clayInfo": "{name}: Glazecalc の標準粘土ライブラリにある一次技術資料（TDS）の収縮率、吸水率、焼成範囲、素地メモ。",
+    "shrinkage": "陶芸家向けの無料粘土収縮率計算ツール: 焼成前後の寸法換算、挽き上げ寸法やふたの受け口クリアランスを簡単に計算できます。",
+    "vitrification": "粘土の焼き締まりと水漏れを確認: 煮沸吸水率、SHAB 収縮率、ASTM C373 気孔率、かさ密度、鋳込み泥漿の比重を計算します。",
+    "materialsCompare": "陶芸原料と粘土を並べて比較: 技術資料の収縮率、吸水率、可塑性、粒度、密度、酸化物、焼成前の強熱減量（LOI）。",
+    "clayAndGlazeFit": "粘土の収縮、焼き締まり、水漏れするマグカップ、熱湯・氷水貫入テスト（BWIW・IWCT）、鉄やマンガンを含む黒土の焼成をわかりやすく解説するガイド。",
     "imageAlt": "Glazecalc のロゴと見出し「陶芸家のための無料の釉薬化学」、その横に焼成済みの三本組のコーンの写真。"
   },
   "notices": {

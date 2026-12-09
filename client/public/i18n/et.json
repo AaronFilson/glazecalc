@@ -39,7 +39,14 @@
     "materials": "Standardsed glasuuritoorained: analüüs ja ohud – Glazecalc",
     "materialInfo": "{name}: oksiidanalüüs ja ohud – Glazecalc",
     "famousGlazes": "Kuulsad glasuurid – Glazecalc",
-    "famousGlaze": "Glasuur {name} – Glazecalc"
+    "famousGlaze": "Glasuur {name} – Glazecalc",
+    "clays": "Standardsed savimassid: kokkutõmme, veeimavus ja põletusvahemikud – Glazecalc",
+    "clayInfo": "{name}: savimassi kokkutõmme, veeimavus ja tehniline andmeleht – Glazecalc",
+    "clay": "Savid ja savimassid – Glazecalc",
+    "shrinkage": "Savi kokkutõmbe ja kaante mõõtude kalkulaator – Glazecalc",
+    "vitrification": "Savi paakumise, keetmiskatse ja valumassi suhtelise tiheduse kalkulaator – Glazecalc",
+    "materialsCompare": "Keraamika toorainete ja savide võrdlemine kõrvuti – Glazecalc",
+    "clayAndGlazeFit": "Savimassid, paakumine ja glasuuri sobivus – Glazecalc"
   },
   "nav": {
     "skip": "Liigu sisu juurde",
@@ -54,6 +61,7 @@
     "notes": "Märkmed",
     "advice": "Nõuanded",
     "guides": "Juhendid",
+    "clays": "Savid",
     "about": "Teave",
     "account": "Konto",
     "trialAccount": "Proovikasutus",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} Glazecalci glasuuritoorainete standardteegis: oksiidanalüüs, panus Segeri valemisse, hõõgumiskadu ja ohud.",
     "famousGlazes": "Kuulsad glasuurid üle maailma: iga glasuuri traditsiooniline retsept või ajalooline analüüs, Segeri valem (UMF) ja versioon kohalikest toorainetest.",
     "famousGlaze": "Glasuur {name} ({native}): selle traditsiooniline retsept või ajalooline analüüs, põletus, Segeri valem (UMF) ja allikad ning versioon toorainetest, mida teie piirkonnas müüakse.",
+    "clays": "Kaubanduslikud savimassid ja valumassid tootjatelt üle maailma: kokkutõmme, veeimavus, põletusvahemikud, soojuspaisumine ja tehnilised andmelehed.",
+    "clayInfo": "{name}: tootja tehnilise andmelehe kokkutõmme, veeimavus, põletusvahemik ja savimassi märkused Glazecalci standardsete savide teegis.",
+    "shrinkage": "Tasuta savi kokkutõmbe kalkulaator keraamikutele: teisendage märjad mõõdud põletatud mõõtudeks ning arvutage treimismõõdud ja kaante lõtk lihtsalt.",
+    "vitrification": "Kontrollige savi paakumist ja immitsevaid tasse: keetmiskatse veeimavus, SHAB-kokkutõmme, ASTM C373 poorsus, mahutihedus ja valumassi tihedus.",
+    "materialsCompare": "Võrrelge keraamika tooraineid ja savisid kõrvuti: andmelehe kokkutõmme, veeimavus, plastilisus, terasuurus, tihedus, oksiidid ja kuumutuskadu.",
+    "clayAndGlazeFit": "Selge juhend savi kokkutõmbest, paakumisest, immitsevatest tassidest, juuspragunemiskatsetest (BWIW ja IWCT) ning tumedate savide põletamisest.",
     "imageAlt": "Glazecalci logo ja pealkiri „tasuta glasuurikeemia keraamikutele”, kõrval foto põletatud koonustest."
   },
   "notices": {

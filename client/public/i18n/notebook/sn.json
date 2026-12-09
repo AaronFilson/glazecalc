@@ -29,6 +29,10 @@
         "title": "Zvinhu",
         "text": "Wedzerai zvinhu zvenyu zvekugadzira, zvichibva pafomula yemakemikari kana pakuongorora kwemutengesi."
       },
+      "clay": {
+        "title": "Madongo nemhando dzedongo",
+        "text": "Tarisai madongo emabhegi restudio, kudzikira, miedzo yekubikisa, mabhari evitrification, mareko edongo neslips dzekudira."
+      },
       "additive": {
         "title": "Additives and colorants",
         "text": "Chengetai colorants ne opacifiers zvamunowedzera pamusoro pe base glaze."
@@ -135,6 +139,7 @@
       "recipes": "Recipe",
       "materials": "Chinhu",
       "additives": "Additive",
+      "clays": "Dongo",
       "notes": "Chinyorwa",
       "firing": "Bhuku rekupisa",
       "advice": "Zano",

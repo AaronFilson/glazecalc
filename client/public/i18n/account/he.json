@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {מתכון #} two {# מתכונים} other {# מתכונים}}",
       "materials": "{count, plural, one {חומר גלם #} two {# חומרי גלם} other {# חומרי גלם}}",
       "additives": "{count, plural, one {תוסף #} two {# תוספים} other {# תוספים}}",
+      "clays": "{count, plural, one {חימר #} two {# חימרים} other {# חימרים}}",
       "firing": "{count, plural, one {יומן שריפה #} two {# יומני שריפה} other {# יומני שריפה}}",
       "notes": "{count, plural, one {רשומת מחברת #} two {# רשומות מחברת} other {# רשומות מחברת}}",
       "advice": "{count, plural, one {עצה #} two {# עצות} other {# עצות}}"

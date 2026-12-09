@@ -29,6 +29,10 @@
         "title": "Akora",
         "text": "Manampia akora fototra avy aminao manokana, avy amin’ny raikipohy simika na famakafakana avy amin’ny mpamatsy."
       },
+      "clay": {
+        "title": "Tanimanga sy fangaron-tanimanga",
+        "text": "Araho ny tanimanga atrikasa anaty kitapo, fihenana, fitsapana fampangotrahana, bara vitrification, recette fangaron-tanimanga ary barbotine fandrarahana."
+      },
       "additive": {
         "title": "Fanampiny sy mpandoko",
         "text": "Tehirizo ireo mpandoko sy mpanamaizina ampianao ambonin’ny émail fototra."
@@ -135,6 +139,7 @@
       "recipes": "Recette",
       "materials": "Akora",
       "additives": "Fanampiny",
+      "clays": "Tanimanga",
       "notes": "Naoty",
       "firing": "Firaketana fandoroana",
       "advice": "Torohevitra",

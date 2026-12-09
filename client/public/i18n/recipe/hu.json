@@ -767,6 +767,7 @@
     "drySgEmpty": "Csak a száraz tömegekhez kell; a hozzáadandó vízhez nem. Írja be, ha ismeri.",
     "drySgNeeded": "Írja be a száraz nyersanyagok fajsúlyát, és megmutatjuk a vödörben lévő száraz mázat és egy új adag vizét.",
     "estimate": {
+      "sheet": "Becslés: {sg}, az egyes nyersanyagok műszaki adatlapjából. Írja át, ha pontosabbat tud.",
       "mineral": "Becslés: {sg}, abból, hogy miből áll az egyes nyersanyag: az ásványa mért sűrűségéből. Írja át, ha pontosabbat tud.",
       "kind": "Becslés: {sg}; a földpátok és az agyagok fajsúlya körülbelül 2,6. Írja át, ha pontosabbat tud.",
       "glass": "Becslés: {sg}, a frittek oxidjaiból számolva (a frittek üvegek). Írja át, ha pontosabbat tud.",

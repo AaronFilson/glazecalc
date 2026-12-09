@@ -16,6 +16,11 @@ const SECTIONS: { path: string; fragment?: string; title: string; text: string }
     text: marker('notebook.home.sections.recipe.text')
   },
   {
+    path: '/clay',
+    title: marker('notebook.home.sections.clay.title'),
+    text: marker('notebook.home.sections.clay.text')
+  },
+  {
     path: '/import',
     title: marker('notebook.home.sections.import.title'),
     text: marker('notebook.home.sections.import.text')

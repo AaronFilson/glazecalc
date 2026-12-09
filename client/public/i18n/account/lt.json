@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# receptas} few {# receptai} many {# recepto} other {# receptų}}",
       "materials": "{count, plural, one {# žaliava} few {# žaliavos} many {# žaliavos} other {# žaliavų}}",
       "additives": "{count, plural, one {# priedas} few {# priedai} many {# priedo} other {# priedų}}",
+      "clays": "{count, plural, one {# molis} few {# moliai} many {# molio} other {# molių}}",
       "firing": "{count, plural, one {# degimo žurnalas} few {# degimo žurnalai} many {# degimo žurnalo} other {# degimo žurnalų}}",
       "notes": "{count, plural, one {# užrašas} few {# užrašai} many {# užrašo} other {# užrašų}}",
       "advice": "{count, plural, one {# patarimas} few {# patarimai} many {# patarimo} other {# patarimų}}"

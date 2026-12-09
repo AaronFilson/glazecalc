@@ -29,6 +29,10 @@
         "title": "Grondstoffen",
         "text": "Voeg uw eigen grondstoffen toe, op basis van een chemische formule of de analyse van een leverancier."
       },
+      "clay": {
+        "title": "Kleien en kleimassa’s",
+        "text": "Houd verpakte atelierkleien, krimp, kooktests, sinterproefstaafjes, kleimassarecepten en gietkleien bij."
+      },
       "additive": {
         "title": "Toevoegingen en kleurstoffen",
         "text": "Bewaar de kleurstoffen en opaakmakers die u bovenop een basisglazuur toevoegt."
@@ -135,6 +139,7 @@
       "recipes": "Recept",
       "materials": "Grondstof",
       "additives": "Toevoeging",
+      "clays": "Klei",
       "notes": "Notitie",
       "firing": "Stookverslag",
       "advice": "Advies",

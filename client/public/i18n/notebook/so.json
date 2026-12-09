@@ -29,6 +29,10 @@
         "title": "Walxo",
         "text": "Ku dar walxo ceeriin oo adiga kuu gaar ah, laga keenay formula kiimiko ama falanqaynta iibiyaha."
       },
+      "clay": {
+        "title": "Dhoobooyin iyo noocyada dhoobada",
+        "text": "La soco dhoobooyinka joonyadaha ee istuudiyaha, yaraanta, tijaabooyinka karkarinta, biraha vitrification, hababka dhoobada iyo casting slip-yada."
+      },
       "additive": {
         "title": "Walxo lagu daro iyo midabeeyeyaal",
         "text": "Hay midabeeyeyaasha iyo walxaha iftiinka ka celiya inuu dhex maro (opacifier) ee aad ku darto glaze aasaasi ah dushiisa."
@@ -135,6 +139,7 @@
       "recipes": "Hab",
       "materials": "Walax",
       "additives": "Walax lagu daro",
+      "clays": "Dhoobo",
       "notes": "Qoraal",
       "firing": "Diiwaanka gubidda",
       "advice": "Talo",

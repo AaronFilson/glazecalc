@@ -34,6 +34,14 @@
       "title": "Brænding i en enkel ovn",
       "text": "Kegler, Kiln-Sitter og manuelle kontakter, med brændekurver til forglødning og glasurbrænding."
     },
+    "clayAndGlazeFit": {
+      "title": "Lermasser, sintring og glasurtilpasning",
+      "text": "Svind og lågmål, vandoptagelse og svedende krus, kvartsspring og mørkt jernholdigt ler."
+    },
+    "advice": {
+      "title": "Glasurråd",
+      "text": "Praktiske værkstedsnoter om almindelige glasurproblemer samt plads til at gemme egne tips, når man er logget ind."
+    },
     "learnWithJohnBritt": {
       "title": "Lær med John Britts gratis glasurkursus",
       "text": "Hans gratis videokursus på YouTube, enhed for enhed, med vores vejledninger at læse og øvelser at prøve i Glazecalc. På engelsk."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standardråvarer",
       "text": "Hver råvare i biblioteket med oxidanalyse, bidrag til Seger-formlen og farer."
+    },
+    "clays": {
+      "title": "Standardler",
+      "text": "Kommercielle og reference-lermasser med offentliggjort svind, vandoptagelse og brændingsområder."
     },
     "famous": {
       "title": "Berømte glasurer",

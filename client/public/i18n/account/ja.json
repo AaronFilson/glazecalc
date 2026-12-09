@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {調合 #件}}",
       "materials": "{count, plural, other {原料 #件}}",
       "additives": "{count, plural, other {添加物 #件}}",
+      "clays": "{count, plural, other {粘土 #件}}",
       "firing": "{count, plural, other {焼成記録 #件}}",
       "notes": "{count, plural, other {メモ #件}}",
       "advice": "{count, plural, other {アドバイス #件}}"

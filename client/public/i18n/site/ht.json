@@ -1,8 +1,8 @@
 {
   "landing": {
-    "eyebrow": "Kalkilatè emay ak kaye atelye",
+    "eyebrow": "Chimi emay, adaptasyon ajil ak kaye atelye",
     "heading": "Chimi emay gratis pou potye.",
-    "lead": "Konprann emay ou yo, pa sèlman melanje yo. Antre yon resèt epi wè fòmil molekilè inite (UMF) li, rapò silis sou alimin li ak ekilib fondan li tousuit. Kenbe resèt ou yo, materyèl, koloran, nòt ak rejis kwison ansanm nan yon sèl kaye prive.",
+    "lead": "Konprann emay ak kò ajil ou yo, pa sèlman melanje yo. Antre yon resèt pou wè fòmil molekilè inite li (UMF, oswa fòmil Seger), rapò silis sou alimin, ekilib fondan ak grafik Stull li tousuit — oswa rezoud yon resèt apati yon fòmil sib. Kenbe resèt ou yo, ajil, materyèl, koloran, nòt ak rejis kwison ansanm nan yon sèl kaye atelye prive.",
     "trialEnded": "Esè ou a fini. Kòmanse yon nouvo, oswa kreye yon kont gratis pou kenbe travay ou.",
     "tryIt": "Eseye li kounye a",
     "createAccount": "Kreye yon kont gratis",
@@ -87,7 +87,7 @@
     "storedPrices": "<b>Pri, si ou bay nenpòt:</b> sa ou peye pou chak materyèl, pa kilogram, ak lajan yo ye a, pou pri yon lo. Yo se done biznis, konsève ak kont ou epi prive pou li: yo pa janm fè pati yon resèt, kidonk anyen ou pataje pa montre yo. Telechaje done mwen yo genyen yo ladan l, epi efase kont lan efase yo. Pri yon esè deplase nan kont ou ak dosye li yo, pou materyèl ou pa t bay pri, lè tou de nan menm lajan an.",
     "storedEmailChange": "<b>Chanje imèl ou:</b> dat adrès ou te chanje dènye fwa a, pou yon demann pou dezaktive koneksyon an de etap pa janm aksepte soti nan yon nouvo adrès nan 30 jou ki vin apre yo.",
     "storedSignIn": "<b>Koneksyon an de etap, si ou aktive li:</b> si li aktive; kle aplikasyon otantifikasyon ou pataje ak Glazecalc la, chifre; pou chak kle aksè, kle piblik li (ki pa ka konekte poukont li) ak idantifyan ak detay aparèy ou ba li, non ou te ba li, ak kilè li te ajoute ak dènye itilize; kòd rekiperasyon ou yo, sèlman kòm yon hachaj ak kle nan yon sèl sans, pou pèsonn pa ka li yo tounen; epi, si yon moun antre modpas ou men li pa fini dezyèm etap la, kilè Glazecalc te voye imèl ba ou dènye fwa sou sa (nan maksimòm yon fwa pa jou). Pandan ou ap konekte, ant modpas ou ak dezyèm etap la, sèvè a kenbe yon nòt koneksyon an pandan 5 minit, epi paj la kenbe yon ti jeton nan memwa li sèlman: pa gen nouvo kouki, anyen nan depo navigatè ou.",
-    "storedSaved": "<b>Sa ou anrejistre:</b> resèt ou yo, materyèl, aditif, nòt, rejis kwison ak konsèy, jan ou te ekri yo. Se ou menm sèl ki ka wè yo, sof si ou pataje yon resèt pa lyen.",
+    "storedSaved": "<b>Sa ou anrejistre:</b> resèt ou yo, ajil ak kò ajil, materyèl, aditif, nòt, rejis kwison ak konsèy, jan ou te ekri yo. Se ou menm sèl ki ka wè yo, sof si ou pataje yon resèt oswa yon ajil pa lyen.",
     "storedTrash": "<b>Kòbèy la ak vèsyon anvan yo:</b> sa ou retire nan yon lis ap tann nan Kòbèy la, antye, pou ou ka mete li tounen; epi chak chanjman ou anrejistre nan yon dosye kenbe dosye a jan li te ye jis anvan an, pou ou ka defèt chanjman an.",
     "storedShares": "<b>Resèt ou pataje pa lyen, si ou pataje nenpòt:</b> ki resèt, kilè lyen li te fèt ak si li montre nòt resèt la, ak yon hachaj nan yon sèl sans lyen an (jamè lyen an li menm). Nenpòt moun ki gen lyen an ka wè resèt la jan li ye kounye a, ak fòmil inite li, ak nòt li yo si ou te chwazi montre yo; jamè imèl ou, kont ou oswa okenn pri. Resèt pataje yo rete deyò nan motè rechèch yo, epi lyen an pa janm rive nan jounal sèvè a. Pou kanpe abi, resèt pataje ki ouvri soti nan chak adrès IP konte, nan memwa, pandan 15 minit. Yon esè pa ka pataje.",
     "storedTokens": "<b>Jeton aksè ak aplikasyon ki konekte, si ou fè oswa apwouve nenpòt:</b> pou chak, non li, sa li ka fè, ak kilè li te fèt, dènye itilize, ekspire ak te revoke; pou yon jeton aksè, yon hachaj nan yon sèl sans jeton an tou (jamè jeton an li menm) ak 4 dènye karaktè li yo. Sa ki konsève pou yon aplikasyon ki konekte eksplike anba \"Konekte yon aplikasyon IA\", anba a.",
@@ -159,7 +159,7 @@
     "storageNote": "Ou ka efase nenpòt nan sa yo nan paramèt navigatè ou nenpòt ki lè. Efase kont ou retire nòt koneksyon an, chak paramèt ki konsève isit la ak kopi dosye ou yo.",
     "keys": {
       "offlineRecords": {
-        "purpose": "Sèlman si ou aktive \"Kenbe dosye mwen yo sou aparèy sa a\" sou paj kont ou a: yon kopi resèt ou yo, materyèl, aditif, kwison, nòt, paramèt ak pri, ak chanjman ou fè pandan ou san entènèt jiskaske yo voye, pou yo ouvri epi ka edite san entènèt. <code>offlineRecords</code> note ke ou te aktive li. Kopi a rete nan navigatè sa a sou aparèy sa a epi li pa janm voye okenn kote. Glazecalc pa chifre li; li pwoteje sèlman pa navigatè ou, ki kenbe depo chak sit apa, ak pa pwòp chifman aparèy ou a, si li genyen li.",
+        "purpose": "Sèlman si ou aktive \"Kenbe dosye mwen yo sou aparèy sa a\" sou paj kont ou a: yon kopi resèt ou yo, ajil, materyèl, aditif, kwison, nòt, paramèt ak pri, ak chanjman ou fè pandan ou san entènèt jiskaske yo voye, pou yo ka ouvri ak edite san entènèt. <code>offlineRecords</code> note ke ou te aktive li. Kopi a rete nan navigatè sa a sou aparèy sa a epi li pa janm voye okenn kote. Glazecalc pa chifre li; li pwoteje sèlman pa navigatè ou, ki kenbe depo chak sit separe, ak pa chifreman pwòp aparèy ou a, si li genyen.",
         "lasts": "Jiskaske ou efase li, navigatè ou retire li, oswa tan ou te chwazi a pase. Li rete sou aparèy sa a lè ou fèmen navigatè a, rekòmanse aparèy la, dekonekte (si ou chwazi Kenbe sou aparèy sa a) oswa koneksyon ou ekspire. Ou efase li nan chwazi Efase sou aparèy sa a lè ou dekonekte, nan dezaktive \"Kenbe dosye mwen yo sou aparèy sa a\", oswa ak Efase done san entènèt sou paj kont ou a. Si ou chwazi yon tan anba \"Retire done san entènèt si Glazecalc pa ouvri pandan\", li efase lè ou ouvri Glazecalc ankò sou aparèy sa a apre tan sa a; anyen pa efase pandan Glazecalc fèmen. Si yon lòt moun konekte sou navigatè sa a, li pa ka wè li. Navigatè ou ka retire li poukont li, pa egzanp Safari apre 7 jou san itilizasyon. Efase kont ou isit la efase li tou. Si ou efase kont ou yon lòt kote, aparèy sa a mande ou ekspòte kopi a oswa efase li pwochen fwa li rive nan Glazecalc; li pa efase jiskaske ou chwazi."
       },
       "offlineOutbox": {
@@ -249,7 +249,7 @@
     "codeHeading": "Kòd la ak sit la",
     "code": "<source>Kòd sous</source> Glazecalc la gratis anba Lisans MIT, ki kite nenpòt moun itilize, kopye, chanje ak pataje li, epi fè pwòp kopi pa li fonksyone. Lisans sa a se pou kòd la. Kondisyon sa yo se pou sit sa a: sèvè li, ak kont ou fè sou li.",
     "useHeading": "Itilize Glazecalc",
-    "useOwn": "Sèvi ak li pou kalkile emay, kenbe dosye ou yo ak aprann, kòm yon lwazi, pou anseye oswa nan yon biznis.",
+    "useOwn": "Sèvi ak li pou kalkile emay ak kò ajil, kenbe dosye ou yo ak aprann, kòm yon lwazi, pou anseye oswa nan yon biznis.",
     "useAccount": "Yon sèl moun pou yon kont, ak yon adrès imèl pa ou. Kenbe modpas ou, fason ou konekte yo ak jeton aksè ou yo pou ou menm: ou responsab pou sa ki fèt avèk yo.",
     "useApps": "Konekte yon aplikasyon IA oswa yon lòt aplikasyon ak kont ou se chwa ou. Yon aplikasyon ou pèmèt aji pou ou: ou responsab pou sa li fè nan kont ou, menm jan pou jeton aksè ou yo. Ou ka fini aksè li nenpòt ki lè sou paj kont ou a.",
     "useContent": "Anrejistre ak pataje sèlman sa ou gen dwa pou sa. Yon resèt ou pataje pa lyen ka li pa nenpòt moun ki gen lyen an.",

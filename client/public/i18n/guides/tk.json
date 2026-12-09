@@ -34,6 +34,14 @@
       "title": "Ýönekeý peji bişirmek",
       "text": "Konuslar, Kiln-Sitter enjamlary we el bilen öwrülýän sazlaýjylar, ilkinji bişiriş we syrça bişirişi üçin tertipler bilen."
     },
+    "clayAndGlazeFit": {
+      "title": "Keramiki massalar, aýnalaşma we syrçanyň gabat gelşi",
+      "text": "Kiçelme we gapak ölçegleri, suw siňdiriş we suw syzdyrýan käseler, kwars öwrülişigi we garaňky demirli toýunlar."
+    },
+    "advice": {
+      "title": "Syrça boýunça maslahatlar",
+      "text": "Ýygy duş gelýän syrça meseleleri boýunça amaly ussahana bellikleri, hasaba gireniňizde bolsa öz maslahatlaryňyzy saklamak üçin ýer."
+    },
     "learnWithJohnBritt": {
       "title": "John Brittiň mugt syrça kursy bilen öwreniň",
       "text": "Onuň YouTube-daky mugt wideo kursy, bölüm-bölüm, okamak üçin gollanmalarymyz we Glazecalc programmasynda synap görmek üçin gönükmeler bilen. Iňlis dilinde."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standart materiallar",
       "text": "Material toplumyndaky her material oksid analizi, Zeger formulasyna goşandy we howplary bilen."
+    },
+    "clays": {
+      "title": "Standart toýunlar",
+      "text": "Çap edilen kiçelmesi, suw siňdirişi we bişiriş aralyklary bilen söwda we salgylanma keramiki massalary."
     },
     "famous": {
       "title": "Meşhur syrçalar",

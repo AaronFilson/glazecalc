@@ -29,6 +29,10 @@
         "title": "Meeshaalee",
         "text": "Foormulaa keemikaalaa ykn qorannoo dhiyeessaa irraa meeshaalee dheedhii keessan ofii dabalaa."
       },
+      "clay": {
+        "title": "Supheewwanii fi qaamolee suphee",
+        "text": "Supheewwan istuudiyoo kiishaa, shuntuura, qorannoo danfisuu, barsiisota vitrification, qophiiwwan qaama suphee fi casting slips hordofaa."
+      },
       "additive": {
         "title": "Dabalattootaa fi halluu kennitoota",
         "text": "Halluu kennitootaa fi opacifier glaze bu’uuraa irratti dabaltan olkaa’aa."
@@ -135,6 +139,7 @@
       "recipes": "Qophii",
       "materials": "Meeshaa",
       "additives": "Dabalataa",
+      "clays": "Suphee",
       "notes": "Yaadannoo",
       "firing": "Galmee gubinsaa",
       "advice": "Gorsa",

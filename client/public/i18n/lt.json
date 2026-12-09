@@ -39,7 +39,14 @@
     "materials": "Standartinės glazūros žaliavos: analizė ir pavojai – Glazecalc",
     "materialInfo": "{name}: oksidų analizė ir pavojai – Glazecalc",
     "famousGlazes": "Garsios glazūros – Glazecalc",
-    "famousGlaze": "Glazūra {name} – Glazecalc"
+    "famousGlaze": "Glazūra {name} – Glazecalc",
+    "clays": "Standartinės molio masės: susitraukimas, įgeriamumas ir degimo ribos – Glazecalc",
+    "clayInfo": "{name}: molio masės susitraukimas, įgeriamumas ir techninių duomenų lapas – Glazecalc",
+    "clay": "Moliai ir molio masės – Glazecalc",
+    "shrinkage": "Molio susitraukimo ir dangtelių dydžių skaičiuoklė – Glazecalc",
+    "vitrification": "Molio sukepimo, virinimo įgeriamumo ir liejimo masės santykinio tankio skaičiuoklė – Glazecalc",
+    "materialsCompare": "Keramikos žaliavų ir molių palyginimas greta – Glazecalc",
+    "clayAndGlazeFit": "Molio masės, sukepimas ir glazūros suderinamumas – Glazecalc"
   },
   "nav": {
     "skip": "Pereiti prie turinio",
@@ -54,6 +61,7 @@
     "notes": "Užrašai",
     "advice": "Patarimai",
     "guides": "Vadovai",
+    "clays": "Moliai",
     "about": "Apie",
     "account": "Paskyra",
     "trialAccount": "Bandomasis laikotarpis",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} Glazecalc standartinėje glazūros žaliavų bibliotekoje: oksidų analizė, indėlis į Segerio formulę, degimo nuostoliai ir pavojai.",
     "famousGlazes": "Garsios glazūros iš viso pasaulio: kiekvienos tradicinis receptas ar istorinė analizė, Segerio formulė ir variantas iš jūsų regione parduodamų žaliavų.",
     "famousGlaze": "Glazūra {name} ({native}): jos tradicinis receptas ar istorinė analizė, degimas, Segerio formulė ir šaltiniai, taip pat versija iš žaliavų, parduodamų ten, kur esate.",
+    "clays": "Komercinės molio ir liejimo masės iš viso pasaulio: susitraukimas, vandens įgeriamumas, degimo ribos, šiluminis plėtimasis ir duomenų lapai.",
+    "clayInfo": "{name}: pirminio techninių duomenų lapo susitraukimas, vandens įgeriamumas, degimo ribos ir molio masės pastabos Glazecalc standartinių molių bibliotekoje.",
+    "shrinkage": "Nemokama molio susitraukimo skaičiuoklė keramikams: perskaičiuokite drėgnus ir išdegtus matmenis, žiedimo matmenis ir dangtelių tarpus.",
+    "vitrification": "Patikrinkite molio sukepimą ir pralaidžius puodelius: virinimo įgeriamumą, SHAB susitraukimą, ASTM C373 akytumą, tūrinį ir liejimo masės tankį.",
+    "materialsCompare": "Palyginkite keramikos žaliavas ir molius greta: susitraukimą, įgeriamumą, plastiškumą, dalelių dydį, tankį, oksidus ir degimo nuostolius.",
+    "clayAndGlazeFit": "Aiškus vadovas apie molio susitraukimą, sukepimą, pralaidžius puodelius, trūkinėjimo bandymus (BWIW ir IWCT) bei tamsaus molio degimą.",
     "imageAlt": "Glazecalc logotipas ir antraštė „nemokama glazūrų chemija keramikams“ šalia išdegtų kūgių nuotraukos."
   },
   "notices": {

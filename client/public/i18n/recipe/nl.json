@@ -767,6 +767,7 @@
     "drySgEmpty": "Alleen de droge gewichten hebben het nodig; het water om toe te voegen niet. Vul het in als u het weet.",
     "drySgNeeded": "Vul het SG van de droge grondstoffen in om het droge glazuur in de emmer en het water voor een nieuw mengsel te zien.",
     "estimate": {
+      "sheet": "Een schatting, {sg}, uit het gegevensblad van elke grondstof. Pas het aan als u het beter weet.",
       "mineral": "Een schatting, {sg}, op grond van waaruit elke grondstof bestaat: de gemeten dichtheid van haar mineraal. Pas het aan als u het beter weet.",
       "kind": "Een schatting, {sg}: veldspaten en kleien wegen ongeveer 2,6. Pas het aan als u het beter weet.",
       "glass": "Een schatting, {sg}, berekend uit de oxiden van de fritten (die glas zijn). Pas het aan als u het beter weet.",

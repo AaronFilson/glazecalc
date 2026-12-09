@@ -767,6 +767,7 @@
     "drySgEmpty": "Miisaanka qalalan keliya ayaa u baahan; biyaha la darayo uma baahna. Qor haddii aad taqaan.",
     "drySgNeeded": "Qor SG-ga walxaha qalalan si aad u aragto glaze-ka qalalan ee baaldiga ku jira iyo biyaha batch cusub.",
     "estimate": {
+      "sheet": "Qiyaas, {sg}, oo ka timid xaashida xogta walax kasta. Beddel haddii aad si fiican u taqaan.",
       "mineral": "Qiyaas, {sg}, oo ka timid waxa walax kasta laga sameeyey: cufnaanta la cabbiray ee macdantiisa. Beddel haddii aad si fiican u taqaan.",
       "kind": "Qiyaas, {sg}: feldspar iyo dhoobada waxay miisaamaan qiyaastii 2.6. Beddel haddii aad si fiican u taqaan.",
       "glass": "Qiyaas, {sg}, oo laga xisaabiyey oksaydhyada frit-yada (waa muraayad). Beddel haddii aad si fiican u taqaan.",

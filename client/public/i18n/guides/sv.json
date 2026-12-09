@@ -34,6 +34,14 @@
       "title": "Bränna i en enkel keramikugn",
       "text": "Käglor, Kiln-Sitter och manuella vred, med brännprogram för skröjbränning och glasyrbränning."
     },
+    "clayAndGlazeFit": {
+      "title": "Lermassor, sintring och glasyrpassning",
+      "text": "Krympning och lockmått, vattenupptagning och läckande muggar, kvartsomvandling samt mörka järnleror."
+    },
+    "advice": {
+      "title": "Glasyrråd",
+      "text": "Praktiska verkstadsanteckningar om vanliga glasyrproblem samt utrymme att spara egna tips vid inloggning."
+    },
     "learnWithJohnBritt": {
       "title": "Lär dig med John Britts kostnadsfria glasyrkurs",
       "text": "Hans kostnadsfria videokurs på YouTube, del för del, med våra guider att läsa och övningar att prova i Glazecalc. På engelska."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standardråvaror",
       "text": "Varje råvara i biblioteket med oxidanalys, bidrag till Segerformeln och faror."
+    },
+    "clays": {
+      "title": "Standardleror",
+      "text": "Kommersiella och referensleror med publicerad krympning, vattenupptagning och bränningsintervall."
     },
     "famous": {
       "title": "Berömda glasyrer",

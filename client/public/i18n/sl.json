@@ -39,7 +39,14 @@
     "materials": "Standardne glazurne surovine: analiza in nevarnosti – Glazecalc",
     "materialInfo": "{name}: oksidna analiza in nevarnosti – Glazecalc",
     "famousGlazes": "Znane glazure - Glazecalc",
-    "famousGlaze": "Glazura {name} - Glazecalc"
+    "famousGlaze": "Glazura {name} - Glazecalc",
+    "clays": "Standardne glinene mase: skrček, vpojnost in območja žganja – Glazecalc",
+    "clayInfo": "{name}: skrček, vpojnost in tehnični list glinene mase – Glazecalc",
+    "clay": "Gline in mase – Glazecalc",
+    "shrinkage": "Kalkulator skrčka gline in mer pokrovov – Glazecalc",
+    "vitrification": "Kalkulator vitrifikacije gline, vpojnosti s kuhanjem in rel. gostote livne mase – Glazecalc",
+    "materialsCompare": "Primerjava keramičnih surovin in glin – Glazecalc",
+    "clayAndGlazeFit": "Glinene mase, vitrifikacija in ujemanje glazure – Glazecalc"
   },
   "nav": {
     "skip": "Preskoči na vsebino",
@@ -54,6 +61,7 @@
     "notes": "Zapiski",
     "advice": "Nasveti",
     "guides": "Vodniki",
+    "clays": "Gline",
     "about": "O aplikaciji",
     "account": "Račun",
     "trialAccount": "Preizkus",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} v standardni knjižnici glazurnih surovin Glazecalc: oksidna analiza, prispevek k Segerjevi formuli, izguba pri žarenju in nevarnosti.",
     "famousGlazes": "Znane glazure z vsega sveta: tradicionalni recept ali zgodovinska analiza vsake glazure, Segerjeva formula in različica iz lokalno dostopnih surovin.",
     "famousGlaze": "Glazura {name} ({native}): tradicionalni recept ali zgodovinska analiza, žganje, Segerjeva formula in viri ter različica iz surovin, ki se prodajajo tam, kjer ste.",
+    "clays": "Komercialne glinene in livne mase z vsega sveta: skrček, vpojnost vode, območja žganja, toplotno raztezanje in izvorni podatki tehničnih listov.",
+    "clayInfo": "{name}: izvorni podatki iz tehničnega lista za skrček, vpojnost vode, območje žganja in opombe glinene mase v knjižnici standardnih glin Glazecalc.",
+    "shrinkage": "Brezplačen kalkulator skrčka gline za lončarje: pretvorite mokre mere v žgane, določite mere pri drejanju in zračnost pokrovov v ležišču.",
+    "vitrification": "Vitrifikacija gline in puščanje skodelic: vpojnost vode s kuhanjem, skrček SHAB, poroznost po ASTM C373, prostorninska gostota in SG livne mase.",
+    "materialsCompare": "Primerjajte keramične surovine in gline: skrček TDS, vpojnost, plastičnost, velikost delcev, gostoto, okside in surovo izgubo pri žarenju (LOI).",
+    "clayAndGlazeFit": "Preprost vodnik o skrčku gline, vitrifikaciji, puščanju skodelic, preskusih razpok (BWIW in IWCT) ter žganju temnih glin z železom ali manganom.",
     "imageAlt": "Logotip Glazecalc in njegov naslov, brezplačna kemija glazur za lončarje, ob fotografiji žganih stožcev."
   },
   "notices": {

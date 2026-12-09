@@ -29,6 +29,10 @@
         "title": "Rohstoffe",
         "text": "Fügen Sie eigene Rohstoffe hinzu, aus einer chemischen Formel oder der Analyse eines Lieferanten."
       },
+      "clay": {
+        "title": "Tone und Tonmassen",
+        "text": "Verwalten Sie Sackware aus der Werkstatt, Schwindung, Kochproben, Sinterungsstäbe, Masserezepte und Gießschlicker."
+      },
       "additive": {
         "title": "Zusätze und Färbemittel",
         "text": "Speichern Sie die Färbe- und Trübungsmittel, die Sie einer Grundglasur zusätzlich zugeben."
@@ -135,6 +139,7 @@
       "recipes": "Rezept",
       "materials": "Rohstoff",
       "additives": "Zusatz",
+      "clays": "Ton",
       "notes": "Notiz",
       "firing": "Brennprotokoll",
       "advice": "Tipp",

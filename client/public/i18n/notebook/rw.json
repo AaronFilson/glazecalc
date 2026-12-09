@@ -29,6 +29,10 @@
         "title": "Materials",
         "text": "Ongeramo ibikoresho fatizo byawe, uhereye ku formula y’imiti cyangwa ku isesengura ry’umucuruzi."
       },
+      "clay": {
+        "title": "Amabumba n’amoko y’ibumba",
+        "text": "Kurikirana amabumba yo mu mifuka, kwiyegeranya, amagerageza yo gutogosa, udukoni twa vitrification, resiperi z’ibumba na casting slips."
+      },
       "additive": {
         "title": "Additives na colorants",
         "text": "Bika colorants na opacifiers ushyiramo hejuru y’ikoti shingiro."
@@ -135,6 +139,7 @@
       "recipes": "Resiperi",
       "materials": "Material",
       "additives": "Additive",
+      "clays": "Ibumba",
       "notes": "Icyanditswe",
       "firing": "Inyandiko y’itwikwa",
       "advice": "Inama",

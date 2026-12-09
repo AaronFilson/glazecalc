@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {#টি রেসিপি} other {#টি রেসিপি}}",
       "materials": "{count, plural, one {#টি উপাদান} other {#টি উপাদান}}",
       "additives": "{count, plural, one {#টি সংযোজন} other {#টি সংযোজন}}",
+      "clays": "{count, plural, one {#টি কাদামাটি} other {#টি কাদামাটি}}",
       "firing": "{count, plural, one {#টি পোড়ানোর রেকর্ড} other {#টি পোড়ানোর রেকর্ড}}",
       "notes": "{count, plural, one {#টি নোটবুকের এন্ট্রি} other {#টি নোটবুকের এন্ট্রি}}",
       "advice": "{count, plural, one {#টি পরামর্শ} other {#টি পরামর্শ}}"

@@ -29,6 +29,10 @@
         "title": "Toorained",
         "text": "Lisage oma tooraineid keemilise valemi või tarnija analüüsi põhjal."
       },
+      "clay": {
+        "title": "Savid ja savimassid",
+        "text": "Jälgige ostetud savimasse, kokkutõmmet, keetmiskatseid, paakumise proovipulki, savimassi retsepte ja valumasse."
+      },
       "additive": {
         "title": "Lisaained ja värvained",
         "text": "Hoidke siin värvaineid ja hägustajaid, mida kasutate põhiglasuurile lisaks."
@@ -135,6 +139,7 @@
       "recipes": "Retsept",
       "materials": "Tooraine",
       "additives": "Lisaaine",
+      "clays": "Savi",
       "notes": "Märge",
       "firing": "Põletuspäevik",
       "advice": "Nõuanne",

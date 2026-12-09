@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# recipe} other {# mareko}}",
       "materials": "{count, plural, one {# chinhu} other {# zvinhu}}",
       "additives": "{count, plural, one {# additive inowedzerwa} other {# ma-additive anowedzerwa}}",
+      "clays": "{count, plural, one {# dongo} other {# madongo}}",
       "firing": "{count, plural, one {# bhuku rekupisa} other {# mabhuku ekupisa}}",
       "notes": "{count, plural, one {# chinyorwa chenotebhuku} other {# zvinyorwa zvenotebhuku}}",
       "advice": "{count, plural, one {# zano} other {# mazano}}"

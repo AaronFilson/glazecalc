@@ -29,6 +29,10 @@
         "title": "Matérias-primas",
         "text": "Adicione as suas próprias matérias-primas, a partir de uma fórmula química ou da análise de um fornecedor."
       },
+      "clay": {
+        "title": "Argilas e pastas cerâmicas",
+        "text": "Registe argilas de atelier em saco, retração, testes de fervura, barras de vitrificação, receitas de pastas cerâmicas e barbotinas de enchimento."
+      },
       "additive": {
         "title": "Aditivos e corantes",
         "text": "Guarde os corantes e opacificantes que acrescenta a um vidrado base."
@@ -135,6 +139,7 @@
       "recipes": "Receita",
       "materials": "Matéria-prima",
       "additives": "Aditivo",
+      "clays": "Argila",
       "notes": "Nota",
       "firing": "Registo de cozedura",
       "advice": "Conselho",

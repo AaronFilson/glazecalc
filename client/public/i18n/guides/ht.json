@@ -34,6 +34,14 @@
       "title": "Kwit yon fou seramik debaz",
       "text": "Kòn, aparèy kontwòl mekanik fou ak bouton manyèl, ak pwogram pou kwison biskwit ak emay."
     },
+    "clayAndGlazeFit": {
+      "title": "Kò ajil, vitrifikasyon ak adaptasyon emay",
+      "text": "Retresisman ak dimansyon kouvèti, absòpsyon dlo ak tas ki swinte, envèsyon kwatz ak ajil fonse ki gen fè."
+    },
+    "advice": {
+      "title": "Konsèy sou emay",
+      "text": "Nòt pratik atelye sou pwoblèm emay komen, plis espas pou anrejistre pwòp konsèy ou lè ou konekte."
+    },
     "learnWithJohnBritt": {
       "title": "Aprann ak kou emay gratis John Britt la",
       "text": "Kou videyo gratis li sou YouTube, inite pa inite, ak gid nou yo pou li ak egzèsis pou eseye nan Glazecalc. An Anglè."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Materyèl estanda",
       "text": "Chak materyèl nan bibliyotèk la ak analiz oksid li, kontribisyon fòmil inite li ak danje li yo."
+    },
+    "clays": {
+      "title": "Ajil estanda",
+      "text": "Kò ajil komèsyal ak referans ak retresisman, absòpsyon dlo ak entèval kwison ki pibliye."
     },
     "famous": {
       "title": "Emay selèb",

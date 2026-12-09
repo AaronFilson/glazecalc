@@ -767,6 +767,7 @@
     "drySgEmpty": "Diisaay yu wow yi rekk ñoo ko soxla; ndox mi ñuy yokk soxlawul ko. Bind ko soo ko xamee.",
     "drySgNeeded": "Bindal SG bu jumtukaay yu wow yi ngir gis emay bu wow bi ci biir siyo bi ak ndox mi ngir lo bu bees.",
     "estimate": {
+      "sheet": "Ab nattu, {sg}, jóge ci kayitu xibaar bu jumtukaay bu nekk. Soppi ko soo xamee lu gën.",
       "mineral": "Ab nattu, {sg}, jóge ci li jumtukaay bu nekk defareekoo: diisaay bu ñu natt bu minerelam. Soppi ko soo xamee lu gën.",
       "kind": "Ab nattu, {sg}: feldspar yi ak ban yi dañuy diise lu jege 2,6. Soppi ko soo xamee lu gën.",
       "glass": "Ab nattu, {sg}, xayma jóge ci oksidi frit yi (weer lañu). Soppi ko soo xamee lu gën.",

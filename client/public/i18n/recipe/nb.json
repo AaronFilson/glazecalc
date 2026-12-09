@@ -767,6 +767,7 @@
     "drySgEmpty": "Bare de tørre vektene trenger den; vannet som skal tilsettes, gjør det ikke. Skriv den inn hvis du vet den.",
     "drySgNeeded": "Skriv inn egenvekten til de tørre råvarene for å se den tørre glasuren i bøtta og vannet til en ny sats.",
     "estimate": {
+      "sheet": "Et anslag, {sg}, fra hver råvares tekniske datablad. Endre det hvis du vet bedre.",
       "mineral": "Et anslag, {sg}, ut fra hva hver råvare består av: den målte tettheten til mineralet. Endre det hvis du vet bedre.",
       "kind": "Et anslag, {sg}: feltspater og leirer veier omtrent 2,6. Endre det hvis du vet bedre.",
       "glass": "Et anslag, {sg}, beregnet ut fra oksidene i frittene (de er glass). Endre det hvis du vet bedre.",

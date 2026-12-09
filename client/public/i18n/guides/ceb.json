@@ -34,6 +34,14 @@
       "title": "Pagpaputok sa yano nga kiln",
       "text": "Mga cone, kiln sitter ug manual nga switch, uban ang mga iskedyul para sa bisque ug glaze nga pagpaputok."
     },
+    "clayAndGlazeFit": {
+      "title": "Mga luwad, vitrification ug glaze fit",
+      "text": "Pagkuyos ug gidak-on sa taklob, pagsuyop sa tubig ug nagtulo nga mga tasa, quartz inversion ug itom nga mga luwad nga adunay iron."
+    },
+    "advice": {
+      "title": "Tambag sa glaze",
+      "text": "Praktikal nga mga nota sa studio bahin sa kasagarang mga problema sa glaze, uban ang dapit nga matipigan ang kaugalingong mga tip kung naka-sign in."
+    },
     "learnWithJohnBritt": {
       "title": "Pagkat-on uban sa libre nga glaze course ni John Britt",
       "text": "Iyang libre nga video course sa YouTube, unit matag unit, uban ang among mga giya nga basahon ug mga ehersisyo nga sulayan sa Glazecalc. Sa English."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standard nga materyales",
       "text": "Ang matag materyales sa library uban ang oxide analysis niini, kontribusyon sa unity formula ug mga peligro."
+    },
+    "clays": {
+      "title": "Mga standard nga luwad",
+      "text": "Mga komersyal ug reperensya nga luwad nga adunay gipatik nga pagkuyos, pagsuyop sa tubig ug sakup sa pagpaputok."
     },
     "famous": {
       "title": "Famous glazes",

@@ -29,6 +29,10 @@
         "title": "Materyèl",
         "text": "Ajoute pwòp matyè premyè pa ou, soti nan yon fòmil chimik oswa analiz yon founisè."
       },
+      "clay": {
+        "title": "Ajil ak kò ajil",
+        "text": "Swiv ajil an sak atelye yo, retresisman, tès bouyi, ba vitrifikasyon, resèt kò ajil ak ajil likid pou koule."
+      },
       "additive": {
         "title": "Aditif ak koloran",
         "text": "Kenbe koloran ak opasifyan ou ajoute anplis yon emay baz."
@@ -135,6 +139,7 @@
       "recipes": "Resèt",
       "materials": "Materyèl",
       "additives": "Aditif",
+      "clays": "Ajil",
       "notes": "Nòt",
       "firing": "Rejis kwison",
       "advice": "Konsèy",

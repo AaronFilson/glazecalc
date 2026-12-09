@@ -767,6 +767,7 @@
     "drySgEmpty": "Izisindo ezomile kuphela ezidinga lokhu; amanzi okufaka awakudingi. Kuthayiphe uma ukwazi.",
     "drySgNeeded": "Thayipha i-SG yokokwakha okomile ukuze ubone i-glaze eyomile esebhakedeni namanzi e-batch entsha.",
     "estimate": {
+      "sheet": "Isilinganiso, {sg}, esivela kushidi ledatha lokokwakha ngakunye. Kuguqule uma wazi kangcono.",
       "mineral": "Isilinganiso, {sg}, ngokwalokho okwenza okokwakha ngakunye: ukuminyana okukaliwe kwe-mineral yakho. Kuguqule uma wazi kangcono.",
       "kind": "Isilinganiso, {sg}: ama-feldspar nobumba kunesisindo esicishe sibe ngu-2.6. Kuguqule uma wazi kangcono.",
       "glass": "Isilinganiso, {sg}, esibalwe kuma-oxide ama-frit (ayingilazi). Kuguqule uma wazi kangcono.",

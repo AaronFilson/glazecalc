@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {recipe #} other {recipe #}}",
       "materials": "{count, plural, one {kĩndũ #} other {indo #}}",
       "additives": "{count, plural, one {kĩndũ # gĩa kuongerera} other {indo # cia kuongerera}}",
+      "clays": "{count, plural, one {rĩũmba #} other {marĩũmba #}}",
       "firing": "{count, plural, one {rekodi # ya gũcina} other {rekodi # cia gũcina}}",
       "notes": "{count, plural, one {mandĩko #} other {mandĩko #}}",
       "advice": "{count, plural, one {ũtaaro #} other {ũtaaro #}}"

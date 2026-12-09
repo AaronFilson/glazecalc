@@ -767,6 +767,7 @@
     "drySgEmpty": "Ch'aki llasaykunallam chayta munan; yapana unuqa manam munanchu. Yachaspaqa qillqay.",
     "drySgNeeded": "Baldepi ch'aki esmaltetawan musuq lotepaq unutawan rikunaykipaq ch'aki materialkunap SG-nta qillqay.",
     "estimate": {
+      "sheet": "Yaqa yupay, {sg}, sapa materialpa ficha técnicanmanta. Aswan allinta yachaspaqa tikray.",
       "mineral": "Yaqa yupay, {sg}, sapa material imamanta rurasqa kasqanmanta: mineralninpa tupusqa sinchi kaynin. Aswan allinta yachaspaqa tikray.",
       "kind": "Yaqa yupay, {sg}: feldespatokuna mitukunapas yaqa 2.6 llasanku. Aswan allinta yachaspaqa tikray.",
       "glass": "Yaqa yupay, {sg}, fritakunap óxidonkunamanta yupasqa (vidriom kanku). Aswan allinta yachaspaqa tikray.",

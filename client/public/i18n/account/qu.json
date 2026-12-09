@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# esmalte rurana} other {# esmalte rurana}}",
       "materials": "{count, plural, one {# material} other {# material}}",
       "additives": "{count, plural, one {# aditivo} other {# aditivo}}",
+      "clays": "{count, plural, one {# mitu} other {# mitu}}",
       "firing": "{count, plural, one {# ruphachiy qillqa} other {# ruphachiy qillqa}}",
       "notes": "{count, plural, one {# apunte} other {# apunte}}",
       "advice": "{count, plural, one {# yuyaychay} other {# yuyaychay}}"

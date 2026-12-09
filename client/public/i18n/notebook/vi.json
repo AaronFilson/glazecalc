@@ -29,6 +29,10 @@
         "title": "Nguyên liệu",
         "text": "Thêm nguyên liệu thô của riêng bạn, từ công thức hóa học hoặc phân tích của nhà cung cấp."
       },
+      "clay": {
+        "title": "Đất sét và xương gốm",
+        "text": "Theo dõi đất sét đóng bao tại xưởng, độ co, thử nghiệm đun sôi, thanh thử thiêu kết, công thức xương gốm và hồ đất rót khuôn."
+      },
       "additive": {
         "title": "Phụ gia và chất tạo màu",
         "text": "Lưu các chất tạo màu và chất làm đục bạn thêm lên trên men nền."
@@ -135,6 +139,7 @@
       "recipes": "Công thức men",
       "materials": "Nguyên liệu",
       "additives": "Phụ gia",
+      "clays": "Đất sét",
       "notes": "Ghi chú",
       "firing": "Nhật ký nung",
       "advice": "Lời khuyên",

@@ -767,6 +767,7 @@
     "drySgEmpty": "Potřebují ji jen suché hmotnosti, voda k přidání ne. Zadejte ji, pokud ji znáte.",
     "drySgNeeded": "Zadejte měrnou hmotnost suchých surovin a uvidíte suchou glazuru v kbelíku a vodu pro novou dávku.",
     "estimate": {
+      "sheet": "Odhad, {sg}, z technického listu každé suroviny. Pokud znáte přesnější hodnotu, změňte ji.",
       "mineral": "Odhad, {sg}, podle toho, z čeho se každá surovina skládá: podle naměřené hustoty jejího minerálu. Pokud znáte přesnější hodnotu, změňte ji.",
       "kind": "Odhad, {sg}: živce a jíly mají asi 2,6. Pokud znáte přesnější hodnotu, změňte ji.",
       "glass": "Odhad, {sg}, vypočtený z oxidů frit (frity jsou sklo). Pokud znáte přesnější hodnotu, změňte ji.",

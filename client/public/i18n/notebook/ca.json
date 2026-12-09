@@ -29,6 +29,10 @@
         "title": "Materials",
         "text": "Afegiu matèries primeres pròpies, a partir d’una fórmula química o de l’anàlisi d’un proveïdor."
       },
+      "clay": {
+        "title": "Argiles i pastes ceràmiques",
+        "text": "Feu seguiment d’argiles comercials, contracció, proves d’ebullició, barres de vitrificació, receptes de pastes ceràmiques i barbotines de colada."
+      },
       "additive": {
         "title": "Additius i colorants",
         "text": "Deseu els colorants i opacificants que afegiu sobre un esmalt base."
@@ -135,6 +139,7 @@
       "recipes": "Recepta",
       "materials": "Material",
       "additives": "Additiu",
+      "clays": "Argila",
       "notes": "Nota",
       "firing": "Registre de cocció",
       "advice": "Consell",

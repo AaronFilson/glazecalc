@@ -29,6 +29,10 @@
         "title": "Sirovine",
         "text": "Dodajte sopstvene sirovine, iz hemijske formule ili analize dobavljača."
       },
+      "clay": {
+        "title": "Gline i keramičke mase",
+        "text": "Pratite pakovane radioničke gline, skupljanje, testove kuvanjem, pločice sinterovanja, recepte masa i šlikere za livenje."
+      },
       "additive": {
         "title": "Dodaci i bojila",
         "text": "Čuvajte bojila i sredstva za zamućenje koja dodajete povrh osnovne glazure."
@@ -135,6 +139,7 @@
       "recipes": "Recept",
       "materials": "Sirovina",
       "additives": "Dodatak",
+      "clays": "Glina",
       "notes": "Beleška",
       "firing": "Zapisnik pečenja",
       "advice": "Savet",

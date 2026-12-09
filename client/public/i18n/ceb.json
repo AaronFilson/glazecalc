@@ -39,7 +39,14 @@
     "materials": "Standard nga materyales sa glaze: analysis ug mga peligro - Glazecalc",
     "materialInfo": "{name}: oxide analysis ug mga peligro - Glazecalc",
     "famousGlazes": "Bantog nga mga glaze - Glazecalc",
-    "famousGlaze": "Glaze nga {name} - Glazecalc"
+    "famousGlaze": "Glaze nga {name} - Glazecalc",
+    "clays": "Mga standard nga luwad: pagkuyos, pagsuyop ug sakup sa pagpaputok - Glazecalc",
+    "clayInfo": "{name}: pagkuyos sa luwad, pagsuyop ug TDS - Glazecalc",
+    "clay": "Mga luwad ug clay body - Glazecalc",
+    "shrinkage": "Calculator sa pagkuyos sa luwad ug gidak-on sa taklob - Glazecalc",
+    "vitrification": "Calculator sa vitrification sa luwad, pagsuyop sa pagpabukal ug slip SG - Glazecalc",
+    "materialsCompare": "Itandi ang mga materyales sa seramika ug mga luwad - Glazecalc",
+    "clayAndGlazeFit": "Mga luwad, vitrification ug glaze fit - Glazecalc"
   },
   "nav": {
     "skip": "Lukso ngadto sa sulod",
@@ -54,6 +61,7 @@
     "notes": "Mga nota",
     "advice": "Tambag",
     "guides": "Mga giya",
+    "clays": "Mga luwad",
     "about": "Bahin",
     "account": "Account",
     "trialAccount": "Account sa trial",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} sa standard library sa Glazecalc sa mga materyales sa glaze: ang oxide analysis niini, ang kontribusyon sa unity formula, loss on ignition ug mga peligro.",
     "famousGlazes": "Mga iladong glaze sa tibuok kalibutan: tradisyonal nga resipe o historikal nga analysis, unity formula ug bersyon gikan sa mga materyales duol nimo.",
     "famousGlaze": "Glaze nga {name} ({native}): ang tradisyonal nga resipe o historikal nga analysis, pagpaputok, unity formula ug tinubdan, ug bersyon gikan sa mga materyales nga gibaligya sa imong lugar.",
+    "clays": "Mga komersyal nga luwad ug slip sa tibuok kalibutan: pagkuyos, pagsuyop sa tubig, sakup sa pagpaputok, thermal expansion ug pangunang datos sa TDS.",
+    "clayInfo": "{name}: pangunang TDS nga pagkuyos, pagsuyop sa tubig, sakup sa pagpaputok ug mga nota sa luwad sa standard nga library sa luwad sa Glazecalc.",
+    "shrinkage": "Libreng calculator sa pagkuyos sa luwad para sa magbalobalay: usba ang basa ngadto sa napaputok nga sukod, paghulma ug taklob nga may clearance.",
+    "vitrification": "Vitrification sa luwad ug nagtulo nga mga tasa: pagsuyop sa pagpabukal, SHAB nga pagkuyos, ASTM C373 porosity, bulk density ug casting slip SG.",
+    "materialsCompare": "Itandi ang materyales sa seramika ug luwad: pagkuyos sa TDS, pagsuyop, plasticity, gidak-on sa partikulo, densidad, mga oksido ug hilaw nga LOI.",
+    "clayAndGlazeFit": "Yanong giya sa pagkuyos sa luwad, vitrification, nagtulo nga tasa, crazing (BWIW, IWCT) ug pagpaputok sa itom nga luwad nga may iron o manganese.",
     "imageAlt": "Ang logo sa Glazecalc ug ang heading niini, libre nga kemistri sa glaze para sa mga magbalobalay, katupad sa litrato sa gipaputok nga cone pack."
   },
   "notices": {

@@ -11,6 +11,8 @@ const shareLinkSchema = new mongoose.Schema(
   {
     ownedBy: { type: String, required: true, index: true },
     recipeId: { type: mongoose.Schema.Types.ObjectId, required: true },
+    /** Whether the shared record is a glaze recipe ('recipe', default) or a clay body ('clay'). */
+    recordKind: { type: String, enum: ['recipe', 'clay'], default: 'recipe' },
     /** The SHA-256 of the link's random part, in hex. */
     hash: { type: String, required: true },
     /** Whether the shared page shows the recipe's own notes; off unless the owner turns it on. */

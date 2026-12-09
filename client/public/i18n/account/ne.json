@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# रेसिपी} other {# रेसिपी}}",
       "materials": "{count, plural, one {# सामग्री} other {# सामग्री}}",
       "additives": "{count, plural, one {# एडिटिभ} other {# एडिटिभ}}",
+      "clays": "{count, plural, one {# माटो} other {# माटो}}",
       "firing": "{count, plural, one {# फायरिङ लग} other {# फायरिङ लग}}",
       "notes": "{count, plural, one {# टिपोट} other {# टिपोट}}",
       "advice": "{count, plural, one {# सल्लाह} other {# सल्लाह}}"

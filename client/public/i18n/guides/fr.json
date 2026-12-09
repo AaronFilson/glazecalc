@@ -34,6 +34,14 @@
       "title": "Cuire dans un four simple",
       "text": "Cônes, Kiln-Sitter et commandes manuelles, avec des courbes pour la cuisson de biscuit et la cuisson d’émail."
     },
+    "clayAndGlazeFit": {
+      "title": "Terres, vitrification et accord terre-émail",
+      "text": "Retrait et dimensionnement des couvercles, absorption d’eau et tasses qui suintent, point de quartz et terres sombres riches en fer."
+    },
+    "advice": {
+      "title": "Conseils d’émaillage",
+      "text": "Notes pratiques d’atelier sur les défauts d’émail courants, avec un espace pour enregistrer vos propres astuces une fois connecté."
+    },
     "learnWithJohnBritt": {
       "title": "Apprendre avec le cours d’émaux gratuit de John Britt",
       "text": "Son cours vidéo gratuit sur YouTube, unité par unité, avec nos guides à lire et des exercices à faire dans Glazecalc. En anglais."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Matières standard",
       "text": "Chaque matière de la bibliothèque avec son analyse en oxydes, son apport à la formule de Seger et ses dangers."
+    },
+    "clays": {
+      "title": "Terres standard",
+      "text": "Terres commerciales et de référence avec retrait, absorption d’eau et plages de cuisson publiés."
     },
     "famous": {
       "title": "Émaux célèbres",

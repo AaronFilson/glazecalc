@@ -767,6 +767,7 @@
     "drySgEmpty": "Kun de tørre vægte har brug for den; vandet, der skal tilsættes, har ikke. Skriv den, hvis den kendes.",
     "drySgNeeded": "Skriv de tørre råvarers massefylde for at se den tørre glasur i spanden og vandet til en ny portion.",
     "estimate": {
+      "sheet": "Et skøn, {sg}, ud fra hver råvares tekniske datablad. Ret det, hvis et bedre tal kendes.",
       "mineral": "Et skøn, {sg}, ud fra hvad hver råvare består af: den målte massefylde af dens mineral. Ret det, hvis et bedre tal kendes.",
       "kind": "Et skøn, {sg}: Feldspater og ler vejer ca. 2,6. Ret det, hvis et bedre tal kendes.",
       "glass": "Et skøn, {sg}, beregnet ud fra fritternes oxider (de er glas). Ret det, hvis et bedre tal kendes.",

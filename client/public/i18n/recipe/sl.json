@@ -767,6 +767,7 @@
     "drySgEmpty": "Potrebujejo jo le suhe mase; voda, ki jo dodate, je ne. Vnesite jo, če jo poznate.",
     "drySgNeeded": "Vnesite relativno gostoto suhih surovin, da vidite suho glazuro v vedru in vodo za novo mešanico.",
     "estimate": {
+      "sheet": "Ocena, {sg}, iz tehničnega lista posamezne surovine. Spremenite jo, če veste bolje.",
       "mineral": "Ocena, {sg}, iz tega, iz česa je vsaka surovina: izmerjene gostote njenega minerala. Spremenite jo, če veste bolje.",
       "kind": "Ocena, {sg}: glinenci in gline imajo približno 2,6. Spremenite jo, če veste bolje.",
       "glass": "Ocena, {sg}, izračunana iz oksidov frit (frite so steklo). Spremenite jo, če veste bolje.",

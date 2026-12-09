@@ -34,6 +34,14 @@
       "title": "Kiln bu’uuraa gubuu",
       "text": "Cones, kiln sitter fi iswiichii harkaa, sagantaawwan gubinsa bisque fi glaze waliin."
     },
+    "clayAndGlazeFit": {
+      "title": "Qaamolee suphee, vitrification fi walsimannaa glaze",
+      "text": "Shuntuuraa fi safara qadaadaa, xuuxinsa bishaanii fi kubbaayyaawwan bishaan cobsu, jijjiirama quartz fi supheewwan gurraacha iron."
+    },
+    "advice": {
+      "title": "Gorsa glaze",
+      "text": "Yaadannoo istuudiyoo qabatamaa rakkoolee glaze baratamoo irratti, dabalataan yeroo seentan gorsa keessan ofii olkaa’uuf bakka."
+    },
     "learnWithJohnBritt": {
       "title": "Koorsii glaze bilisaa John Britt waliin baradhaa",
       "text": "Koorsii viidiyoo bilisaa isaa YouTube irratti, kutaa kutaan, qajeelfamoota keenya dubbifamanii fi shaakala Glazecalc keessatti yaalaman waliin. Ingiliffaan."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Meeshaalee idilee",
       "text": "Meeshaa tokkoon tokkoon isaa kuusaa keessaa qorannoo oksaayidii, gumaacha foormulaa unity fi balaawwan isaa waliin."
+    },
+    "clays": {
+      "title": "Supheewwan idilee",
+      "text": "Qaamolee suphee daldalaa fi wabii shuntuura, xuuxinsa bishaanii fi daangaa gubinsaa maxxanfame waliin."
     },
     "famous": {
       "title": "Glaze beekamoo",

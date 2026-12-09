@@ -39,7 +39,14 @@
     "materials": "Okokwakha okujwayelekile kwe-glaze: ukuhlaziywa nezingozi - Glazecalc",
     "materialInfo": "Okokwakha {name}: ukuhlaziywa kwama-oxide nezingozi - Glazecalc",
     "famousGlazes": "Ama-glaze adumile - Glazecalc",
-    "famousGlaze": "I-glaze ye-{name} - Glazecalc"
+    "famousGlaze": "I-glaze ye-{name} - Glazecalc",
+    "clays": "Izinhlobo zobumba ezijwayelekile: ukuncipha, ukumunca amanzi nokushisa - Glazecalc",
+    "clayInfo": "{name}: ukuncipha kobumba, ukumunca amanzi ne-TDS - Glazecalc",
+    "clay": "Ubumba nezinhlobo zobumba - Glazecalc",
+    "shrinkage": "Isibali sokuncipha kobumba nobukhulu besivalo - Glazecalc",
+    "vitrification": "Isibali se-vitrification yobumba, ukubilisa ne-SG ye-slip - Glazecalc",
+    "materialsCompare": "Qhathanisa okokwakha kwe-ceramic nobumba ndawonye - Glazecalc",
+    "clayAndGlazeFit": "Izinhlobo zobumba, i-vitrification nokulingana kwe-glaze - Glazecalc"
   },
   "nav": {
     "skip": "Yeqela kokuqukethwe",
@@ -54,6 +61,7 @@
     "notes": "Amanothi",
     "advice": "Iseluleko",
     "guides": "Imihlahlandlela",
+    "clays": "Ubumba",
     "about": "Mayelana",
     "account": "I-akhawunti",
     "trialAccount": "I-akhawunti yokuzama",
@@ -214,6 +222,12 @@
     "materialInfoLong": "Okokwakha {name} emtatsheni ojwayelekile we-Glazecalc wokokwakha kwe-glaze: ukuhlaziywa kwama-oxide, isabelo sayo ku-UMF, i-LOI (loss on ignition) nezingozi.",
     "famousGlazes": "Ama-glaze adumile emhlabeni: iresiphi yendabuko noma ukuhlaziywa komlando, i-UMF yawo, nohlobo olwenziwe ngokokwakha okutholakala eduze nawe.",
     "famousGlaze": "I-glaze ye-{name} ({native}): iresiphi yayo yendabuko noma ukuhlaziywa komlando, ukushisa, i-UMF nemithombo, nohlobo olwenziwe ngokokwakha okuthengiswa lapho ukhona.",
+    "clays": "Izinhlobo zobumba ezithengiswayo nama-slip emhlabeni wonke: ukuncipha, ukumunca amanzi, ibanga lokushisa, ukunwebeka ngokushisa nedatha ye-TDS.",
+    "clayInfo": "{name}: ukuncipha kwe-TDS, ukumunca amanzi, ibanga lokushisa namanothi obumba emtatsheni ojwayelekile wobumba we-Glazecalc.",
+    "shrinkage": "Isibali samahhala sokuncipha kobumba sababumbi: guqula ubukhulu obumanzi bube obushisiwe, ubale izilinganiso zokubumba nezivalo kalula.",
+    "vitrification": "Hlola i-vitrification yobumba nezinkomishi ezivuzayo: bala ukumunca amanzi, ukuncipha kwe-SHAB, izimbobo ze-ASTM C373 ne-SG ye-casting slip.",
+    "materialsCompare": "Qhathanisa okokwakha kwe-ceramic nobumba ndawonye: ukuncipha kweshidi ledatha, ukumunca amanzi, ukuthamba, ubukhulu, ukuminyana, ama-oxide ne-LOI.",
+    "clayAndGlazeFit": "Umhlahlandlela olula wokuncipha kobumba, i-vitrification, izinkomishi ezivuzayo, ukuhlolwa kwe-BWIW ne-IWCT nokushisa ubumba olumnyama.",
     "imageAlt": "Uphawu lwe-Glazecalc nesihloko salo, ikhemistri ye-glaze yamahhala yababumbi, eduze kwesithombe samaqoqo ama-cone ashisiwe."
   },
   "notices": {

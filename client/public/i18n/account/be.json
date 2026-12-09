@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# рэцэпт} few {# рэцэпты} many {# рэцэптаў} other {# рэцэпта}}",
       "materials": "{count, plural, one {# матэрыял} few {# матэрыялы} many {# матэрыялаў} other {# матэрыялу}}",
       "additives": "{count, plural, one {# дадатак} few {# дадаткі} many {# дадаткаў} other {# дадатку}}",
+      "clays": "{count, plural, one {# гліна} few {# гліны} many {# глін} other {# гліны}}",
       "firing": "{count, plural, one {# журнал абпалу} few {# журналы абпалу} many {# журналаў абпалу} other {# журнала абпалу}}",
       "notes": "{count, plural, one {# запіс у нататніку} few {# запісы ў нататніку} many {# запісаў у нататніку} other {# запісу ў нататніку}}",
       "advice": "{count, plural, one {# парада} few {# парады} many {# парад} other {# парады}}"

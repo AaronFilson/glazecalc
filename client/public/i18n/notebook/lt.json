@@ -29,6 +29,10 @@
         "title": "Žaliavos",
         "text": "Pridėkite savo žaliavų pagal cheminę formulę arba tiekėjo pateiktą analizę."
       },
+      "clay": {
+        "title": "Moliai ir molio masės",
+        "text": "Sekite pakuotus dirbtuvių molius, susitraukimą, virinimo bandymus, sukepimo juosteles, molio masių receptus ir liejimo mases."
+      },
       "additive": {
         "title": "Priedai ir dažikliai",
         "text": "Laikykite čia dažiklius ir drumstiklius, kuriuos dedate papildomai prie bazinės glazūros."
@@ -135,6 +139,7 @@
       "recipes": "Receptas",
       "materials": "Žaliava",
       "additives": "Priedas",
+      "clays": "Molis",
       "notes": "Užrašas",
       "firing": "Degimo žurnalas",
       "advice": "Patarimas",

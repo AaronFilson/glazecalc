@@ -34,6 +34,14 @@
       "title": "Sísun nínú kiln tí kò díjú",
       "text": "Cone, kiln sitter àti àwọn ìyípadà ọwọ́, pẹ̀lú ètò ìsun fún bisque àti fún glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Àwọn irú amọ̀, vitrification àti ìbámu glaze",
+      "text": "Ìdínkù ìwọ̀n àti ìwọ̀n ìdérí, fífà omi mu àti ife tí ń jò omi, ìyípadà quartz àti amọ̀ dúdú onírin."
+    },
+    "advice": {
+      "title": "Ìmọ̀ràn glaze",
+      "text": "Àkọsílẹ̀ ibi iṣẹ́ tó wúlò lórí àwọn ìṣòro glaze tó wọ́pọ̀, pẹ̀lú ààyè láti fi ìmọ̀ràn tiyín pamọ́ nígbà tí ẹ bá wọlé."
+    },
     "learnWithJohnBritt": {
       "title": "Ẹ kọ́ pẹ̀lú ẹ̀kọ́ glaze ọ̀fẹ́ ti John Britt",
       "text": "Ẹ̀kọ́ fídíò ọ̀fẹ́ rẹ̀ lórí YouTube, ẹ̀ka sí ẹ̀ka, pẹ̀lú àwọn ìtọ́sọ́nà wa láti kà àti àwọn iṣẹ́ àṣedánrawò láti gbìyànjú nínú Glazecalc. Ní èdè Gẹ̀ẹ́sì."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Àwọn ohun èlò àṣà",
       "text": "Ohun èlò kọ̀ọ̀kan nínú ibi ìkówèésí pẹ̀lú ìtúpalẹ̀ oxide rẹ̀, ìpín rẹ̀ nínú unity formula àti ewu rẹ̀."
+    },
+    "clays": {
+      "title": "Àwọn amọ̀ àjùmọ̀lò",
+      "text": "Àwọn àdàpọ̀ amọ̀ ìṣòwò àti ìtọ́kasí pẹ̀lú ìdínkù ìwọ̀n, fífà omi mu àti ààlà ìsun tí a tẹ̀ jáde."
     },
     "famous": {
       "title": "Àwọn glaze olókìkí",

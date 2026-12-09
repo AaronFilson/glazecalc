@@ -39,7 +39,14 @@
     "materials": "Nguyên liệu men có sẵn: phân tích và mối nguy - Glazecalc",
     "materialInfo": "{name}: phân tích oxit và mối nguy - Glazecalc",
     "famousGlazes": "Các loại men nổi tiếng - Glazecalc",
-    "famousGlaze": "Men {name} - Glazecalc"
+    "famousGlaze": "Men {name} - Glazecalc",
+    "clays": "Xương gốm tiêu chuẩn: độ co, độ hút nước và khoảng nung - Glazecalc",
+    "clayInfo": "{name}: độ co xương gốm, độ hút nước và TDS - Glazecalc",
+    "clay": "Đất sét và xương gốm - Glazecalc",
+    "shrinkage": "Công cụ tính độ co đất sét và kích thước nắp - Glazecalc",
+    "vitrification": "Công cụ tính thiêu kết đất sét, độ hút nước khi đun sôi và tỷ trọng hồ rót - Glazecalc",
+    "materialsCompare": "So sánh nguyên liệu gốm và đất sét song song - Glazecalc",
+    "clayAndGlazeFit": "Xương gốm, sự thiêu kết và độ khớp men - Glazecalc"
   },
   "nav": {
     "skip": "Chuyển đến nội dung",
@@ -54,6 +61,7 @@
     "notes": "Ghi chú",
     "advice": "Lời khuyên",
     "guides": "Cẩm nang",
+    "clays": "Đất sét",
     "about": "Giới thiệu",
     "account": "Tài khoản",
     "trialAccount": "Tài khoản dùng thử",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} trong thư viện nguyên liệu men có sẵn của Glazecalc: phân tích oxit, đóng góp vào công thức Seger, lượng mất khi nung và mối nguy.",
     "famousGlazes": "Các loại men gốm nổi tiếng thế giới: công thức truyền thống và phân tích oxit lịch sử, công thức Seger (UMF) cùng bản từ nguyên liệu bán gần nơi bạn ở.",
     "famousGlaze": "Men {name} ({native}): công thức truyền thống hoặc phân tích lịch sử, cách nung, công thức Seger, nguồn, và bản làm từ nguyên liệu bán nơi bạn sống.",
+    "clays": "Xương gốm và hồ đất thương mại từ các nhà sản xuất toàn cầu: độ co, độ hút nước, khoảng nung, giãn nở nhiệt và dữ liệu TDS gốc.",
+    "clayInfo": "{name}: độ co từ TDS gốc, độ hút nước, khoảng nung và ghi chú xương gốm trong thư viện đất sét tiêu chuẩn của Glazecalc.",
+    "shrinkage": "Công cụ tính độ co đất sét miễn phí cho thợ gốm: đổi kích thước ướt sang kích thước sau nung, tính kích thước vuốt và khe hở nắp gờ dễ dàng.",
+    "vitrification": "Kiểm tra sự thiêu kết đất sét và cốc rỉ nước: tính độ hút nước khi đun sôi, độ co SHAB, độ xốp ASTM C373, khối lượng thể tích và tỷ trọng hồ rót.",
+    "materialsCompare": "So sánh nguyên liệu gốm thô và đất sét song song: độ co trên phiếu dữ liệu, độ hút nước, độ dẻo, cỡ hạt, tỷ trọng, oxit và MKN thô.",
+    "clayAndGlazeFit": "Cẩm nang dễ hiểu về độ co đất sét, sự thiêu kết, cốc rỉ nước, thử nghiệm sốc nhiệt sôi–đá (BWIW và IWCT) và cách nung đất sét sẫm giàu sắt hoặc mangan.",
     "imageAlt": "Logo Glazecalc và tiêu đề, hóa học men miễn phí cho thợ gốm, bên cạnh ảnh các bộ côn đã nung."
   },
   "notices": {

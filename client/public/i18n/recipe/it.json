@@ -767,6 +767,7 @@
     "drySgEmpty": "Serve solo per i pesi a secco; l’acqua da aggiungere no. Inserirlo se lo si conosce.",
     "drySgNeeded": "Inserire il peso specifico dei materiali secchi per vedere lo smalto secco nel secchio e l’acqua per una nuova pesata.",
     "estimate": {
+      "sheet": "Una stima, {sg}, dalla scheda tecnica di ogni materiale. Modificarla se si conosce un valore migliore.",
       "mineral": "Una stima, {sg}, in base a ciò di cui è fatto ogni materiale: la densità misurata del suo minerale. Modificarla se si conosce un valore migliore.",
       "kind": "Una stima, {sg}: feldspati e argille hanno un peso specifico di circa 2,6. Modificarla se si conosce un valore migliore.",
       "glass": "Una stima, {sg}, calcolata dagli ossidi delle fritte (sono vetro). Modificarla se si conosce un valore migliore.",

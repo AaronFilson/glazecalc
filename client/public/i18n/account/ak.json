@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {recipe #} other {recipe ahodoɔ #}}",
       "materials": "{count, plural, one {adeɛ #} other {nneɛma #}}",
       "additives": "{count, plural, one {adeɛ nka-ho #} other {nneɛma nka-ho #}}",
+      "clays": "{count, plural, one {dɔteɛ #} other {dɔteɛ ahodoɔ #}}",
       "firing": "{count, plural, one {ogya-hye krataa #} other {ogya-hye nkrataa #}}",
       "notes": "{count, plural, one {adwuma nwoma nsɛm #} other {adwuma nwoma nsɛm #}}",
       "advice": "{count, plural, one {afotusɛm #} other {afotusɛm #}}"

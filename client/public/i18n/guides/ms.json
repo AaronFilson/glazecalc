@@ -34,6 +34,14 @@
       "title": "Membakar tanur asas",
       "text": "Kon, suis Kiln-Sitter dan suis manual, berserta jadual untuk pembakaran biskut dan pembakaran sepuh."
     },
+    "clayAndGlazeFit": {
+      "title": "Jasad tanah liat, vitrifikasi dan keserasian sepuh",
+      "text": "Pengecutan dan saiz penutup, penyerapan air dan cawan meresap air, penyongsangan kuarza serta tanah liat besi gelap."
+    },
+    "advice": {
+      "title": "Nasihat sepuh",
+      "text": "Nota studio praktikal tentang masalah sepuh yang lazim, berserta ruang untuk menyimpan petua anda sendiri apabila log masuk."
+    },
     "learnWithJohnBritt": {
       "title": "Belajar dengan kursus sepuh percuma John Britt",
       "text": "Kursus video percumanya di YouTube, unit demi unit, bersama panduan kami untuk dibaca dan latihan untuk dicuba dalam Glazecalc. Dalam bahasa Inggeris."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Bahan standard",
       "text": "Setiap bahan dalam pustaka dengan analisis oksida, sumbangan formula Seger dan bahayanya."
+    },
+    "clays": {
+      "title": "Tanah liat standard",
+      "text": "Jasad tanah liat komersial dan rujukan dengan pengecutan terbitan, penyerapan air dan julat pembakaran."
     },
     "famous": {
       "title": "Sepuh terkenal",

@@ -34,6 +34,14 @@
       "title": "Ịgba ọkụ na kiln dị mfe",
       "text": "Cone, kiln sitter na switch aka, ya na usoro oge maka ịgba ọkụ bisque na glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Ụrọ, vitrification, na nkwekọ glaze",
+      "text": "Mbelata nha na nha okpu, mmịnye mmiri na iko na-agba mmiri, mgbanwe quartz, na ụrọ iron gbara ọchịchịrị."
+    },
+    "advice": {
+      "title": "Ndụmọdụ glaze",
+      "text": "Ndetu ụlọ ọrụ bara uru maka nsogbu glaze a na-ahụkarị, tinyere ohere ichekwa ndụmọdụ nke gị mgbe ị banyere."
+    },
     "learnWithJohnBritt": {
       "title": "Mụta na nkuzi glaze n'efu nke John Britt",
       "text": "Nkuzi vidiyo ya n'efu na YouTube, otu nkeji n'otu nkeji, ya na ntuziaka anyị ị ga-agụ na omume ị ga-anwale na Glazecalc. N'asụsụ Bekee."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Ihe eji arụ ọrụ a na-ejikarị",
       "text": "Ihe ọ bụla dị n'ọbá akwụkwọ ya na nyocha oxide ya, ihe o nyere usoro unity, na ihe ize ndụ ya."
+    },
+    "clays": {
+      "title": "Ụrọ ọkọlọtọ",
+      "text": "Ụrọ azụmahịa na ntụaka nwere mbelata nha, mmịnye mmiri na oke ịgba ọkụ e bipụtara."
     },
     "famous": {
       "title": "Glaze ndị a ma ama",

@@ -767,6 +767,7 @@
     "drySgEmpty": "Għandhom bżonnha biss il-piżijiet niexfin; l-ilma li żżid le. Iktibha jekk tafha.",
     "drySgNeeded": "Ikteb il-gravità speċifika tal-materjali niexfin biex tara l-glejż niexef fil-barmil u l-ilma għal taħlita ġdida.",
     "estimate": {
+      "sheet": "Stima, {sg}, mill-iskeda teknika ta’ kull materjal. Ibdilha jekk taf aħjar.",
       "mineral": "Stima, {sg}, minn dak li minnu huwa magħmul kull materjal: id-densità mkejla tal-mineral tiegħu. Ibdilha jekk taf aħjar.",
       "kind": "Stima, {sg}: il-feldspars u t-tafal jiżnu madwar 2.6. Ibdilha jekk taf aħjar.",
       "glass": "Stima, {sg}, maħduma mill-ossidi tal-fritti (huma ħġieġ). Ibdilha jekk taf aħjar.",

@@ -3,6 +3,7 @@ import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
+import { bodyMakeup, calculateBody } from '../../../../lib/body';
 import { formatFormula } from '../../../../lib/chemistry';
 import { firingBands, isStated } from '../../../../lib/cones/firing';
 import type { FiringBlock } from '../../../../lib/cones/firing';
@@ -13,8 +14,9 @@ import { coneFit } from '../../../../lib/recipe/cone-fit';
 import { LIMIT_SETS, limitRows } from '../../../../lib/recipe/limits';
 import { silicaAluminaRatio } from '../../../../lib/recipe/compare';
 import { ApiResourceFactory } from '../../core/api-resource.service';
+import { ClayService } from '../../core/clay.service';
 import { errorMessage } from '../../core/error-message';
-import { Additive, Recipe, RecipeMaterial } from '../../core/models';
+import { Additive, Clay, Recipe, RecipeMaterial } from '../../core/models';
 import { PreferencesService } from '../../core/preferences.service';
 import { Busy } from '../../shared/busy';
 import { localDate } from '../../shared/dates';
@@ -106,17 +108,48 @@ interface TileRecipe {
   template: `<ng-container *transloco="let t">
     <gc-page-header [title]="t('recipe.blends.title')" [lead]="t('recipe.blends.lead')" />
     <p class="no-print">
-      <a routerLink="/recipe">{{ t('recipe.import.backToRecipes') }}</a>
+      <a [routerLink]="targetKind() === 'clay' ? '/clay' : '/recipe'">
+        {{ t(targetKind() === 'clay' ? 'clay.blends.backToClays' : 'recipe.import.backToRecipes') }}
+      </a>
     </p>
+    <div class="btn-group mb-3 no-print" role="group" [attr.aria-label]="t('clay.blends.modeLabel')">
+      <button
+        id="blend-mode-glaze"
+        type="button"
+        class="btn btn-light border btn-sm"
+        [class.active]="targetKind() === 'glaze'"
+        [attr.aria-pressed]="targetKind() === 'glaze'"
+        (click)="setTargetKind('glaze')"
+      >
+        {{ t('clay.blends.modeGlazes') }}
+      </button>
+      <button
+        id="blend-mode-clay"
+        type="button"
+        class="btn btn-light border btn-sm"
+        [class.active]="targetKind() === 'clay'"
+        [attr.aria-pressed]="targetKind() === 'clay'"
+        (click)="setTargetKind('clay')"
+      >
+        {{ t('clay.blends.modeClays') }}
+      </button>
+    </div>
     <gc-notices [notices]="notices" />
 
-    @if (loaded() && myRecipes().length < 2) {
-      <!-- Nothing to blend yet: the ways to make recipes, in place of a form that cannot be used. -->
+    @if (loaded() && activeSources().length < 2) {
+      <!-- Nothing to blend yet: the ways to make recipes or clays, in place of a form that cannot be used. -->
       <section class="panel no-print blend-need-two">
-        <p>{{ t('recipe.blends.needTwo') }}</p>
+        <p>{{ t(targetKind() === 'clay' ? 'clay.blends.needTwoClays' : 'recipe.blends.needTwo') }}</p>
         <p class="blend-need-two-links">
-          <a routerLink="/recipe" class="btn btn-primary">{{ t('recipe.blends.startRecipe') }}</a>
-          <a routerLink="/import" class="btn btn-light border">{{ t('recipe.blends.pasteIn') }}</a>
+          @if (targetKind() === 'clay') {
+            <a routerLink="/clay" class="btn btn-primary">{{ t('clay.blends.openClays') }}</a>
+            <a routerLink="/import" [queryParams]="{ kind: 'clay' }" class="btn btn-light border">{{
+              t('recipe.blends.pasteIn')
+            }}</a>
+          } @else {
+            <a routerLink="/recipe" class="btn btn-primary">{{ t('recipe.blends.startRecipe') }}</a>
+            <a routerLink="/import" class="btn btn-light border">{{ t('recipe.blends.pasteIn') }}</a>
+          }
         </p>
       </section>
     } @else {
@@ -163,8 +196,10 @@ interface TileRecipe {
                 [ngModel]="cornerIds()[c] ?? ''"
                 (ngModelChange)="setCorner(c, $event)"
               >
-                <option value="">{{ t('recipe.blends.chooseRecipe') }}</option>
-                @for (rec of myRecipes(); track rec._id) {
+                <option value="">
+                  {{ t(targetKind() === 'clay' ? 'clay.blends.chooseClay' : 'recipe.blends.chooseRecipe') }}
+                </option>
+                @for (rec of activeSources(); track rec._id) {
                   <option [value]="rec._id">{{ rec.title | gcIsolated }}</option>
                 }
               </select>
@@ -230,6 +265,34 @@ interface TileRecipe {
             }
           </div>
         </section>
+
+        @if (targetKind() === 'clay' && clayTileSummaries().length) {
+          <section class="panel" aria-labelledby="clay-blend-summary-heading">
+            <h2 class="h4" id="clay-blend-summary-heading">{{ t('clay.blends.chemistryHeading') }}</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">#</th>
+                    <th scope="col" class="num">SiO₂:Al₂O₃</th>
+                    <th scope="col" class="num">LOI</th>
+                    <th scope="col" class="num">{{ t('clay.blends.plasticCol') }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (row of clayTileSummaries(); track row.number) {
+                    <tr>
+                      <th scope="row">{{ row.number }}</th>
+                      <td class="num">{{ row.siAl }}</td>
+                      <td class="num">{{ row.loi }}</td>
+                      <td class="num">{{ row.plastic }}</td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+          </section>
+        }
 
         <section class="panel blend-list-panel" aria-labelledby="blend-list-heading">
           <h2 class="h4" id="blend-list-heading">{{ t('recipe.blends.listHeading') }}</h2>
@@ -531,6 +594,7 @@ export class BlendsPage implements OnInit {
   private readonly route = inject(ActivatedRoute);
   private readonly preferences = inject(PreferencesService);
   private readonly recipes = this.resources.for<Recipe>('recipe');
+  private readonly claysApi = inject(ClayService);
 
   protected readonly notices = new Notices();
   protected readonly saving = new Busy();
@@ -540,7 +604,44 @@ export class BlendsPage implements OnInit {
   protected readonly sideAsSeen = sideAsSeen;
   protected readonly empty: ReadonlySet<number> = new Set();
 
+  protected readonly targetKind = signal<'glaze' | 'clay'>('glaze');
   protected readonly myRecipes = signal<Recipe[]>([]);
+  protected readonly myClays = signal<Clay[]>([]);
+  protected readonly activeSources = computed<Recipe[]>(() => {
+    if (this.targetKind() === 'glaze') return this.myRecipes();
+    return this.myClays()
+      .filter((c) => (c.materials?.length ?? 0) > 0)
+      .map((c) => ({
+        _id: c._id,
+        title: c.name,
+        materials: c.materials ?? [],
+        additives: c.additives ?? [],
+        includeAdditives: false,
+        firedAt: c.firedAt
+      }));
+  });
+  protected readonly clayTileSummaries = computed(() => {
+    if (this.targetKind() !== 'clay') return [];
+    const tiles = this.tileRecipes();
+    if (!tiles) return [];
+    return tiles.map((entry) => {
+      const mats = entry.materials.map(({ line, amount }) => ({ ...line, amount: plainAmount(amount) }));
+      const chem = (() => {
+        try {
+          return calculateBody(mats.map((m) => ({ material: m, amount: Number(m.amount) || 0 })));
+        } catch {
+          return null;
+        }
+      })();
+      const mk = bodyMakeup(mats.map((m) => ({ material: m, amount: m.amount })));
+      return {
+        number: entry.tile.number,
+        siAl: chem?.siAlRatio !== null && chem?.siAlRatio !== undefined ? fixed(chem.siAlRatio, 2) : '–',
+        loi: chem ? fixed(chem.loi, 1) + '%' : '–',
+        plastic: mk ? fixed(mk.plastic, 0) + '%' : '–'
+      };
+    });
+  });
   protected readonly loaded = signal(false);
   protected readonly kind = signal<BlendKind>('line');
   protected readonly steps = signal(KINDS[0].start);
@@ -579,7 +680,7 @@ export class BlendsPage implements OnInit {
   /** The corner recipes chosen, in order, as many as the kind takes. */
   protected readonly corners = computed(() =>
     Array.from({ length: this.kindInfo().corners.length }, (_, c) =>
-      this.myRecipes().find((r) => r._id === this.cornerIds()[c])
+      this.activeSources().find((r) => r._id === this.cornerIds()[c])
     )
   );
 
@@ -688,8 +789,24 @@ export class BlendsPage implements OnInit {
       .join(' · ')
   );
 
+  private claysLoaded = false;
+
+  private ensureClaysLoaded(): void {
+    if (this.claysLoaded) return;
+    this.claysLoaded = true;
+    void this.claysApi.getAll().then(
+      (clays) => this.myClays.set(clays),
+      () => this.myClays.set([])
+    );
+  }
+
   ngOnInit(): void {
-    const first = this.route.snapshot.queryParamMap.get('recipe');
+    const queryKind = this.route.snapshot.queryParamMap.get('kind');
+    if (queryKind === 'clay') {
+      this.targetKind.set('clay');
+      this.ensureClaysLoaded();
+    }
+    const first = this.route.snapshot.queryParamMap.get('recipe') ?? this.route.snapshot.queryParamMap.get('clay');
     if (first) this.cornerIds.set([first]);
     void this.recipes.getAll().then(
       (recipes) => {
@@ -702,6 +819,18 @@ export class BlendsPage implements OnInit {
         this.notices.error(translate('recipe.page.fetchRecipes'));
       }
     );
+  }
+
+  protected setTargetKind(mode: 'glaze' | 'clay'): void {
+    if (this.targetKind() === mode) return;
+    this.targetKind.set(mode);
+    if (mode === 'clay') this.ensureClaysLoaded();
+    this.cornerIds.set([]);
+    this.choseCorner.set(false);
+    this.chosen.set(new Set());
+    this.savedTiles.set(new Set());
+    this.nameTyped = false;
+    this.name.set('');
   }
 
   protected setSteps(steps: number): void {
@@ -822,6 +951,33 @@ export class BlendsPage implements OnInit {
       const key = this.cornerKey();
       let saved = 0;
       for (const entry of tiles) {
+        if (this.targetKind() === 'clay') {
+          const clay: Clay = {
+            name: translate('recipe.blends.tileTitle', { name, number: entry.tile.number }),
+            kind: 'clay body',
+            date: localDate(),
+            notes: translate('recipe.blends.tileNotes', { shares: this.sharesLong(entry.tile), corners: key }),
+            materials: entry.materials.map(({ line, amount }) => ({
+              ...structuredClone(line),
+              amount: formatScaled(amount)
+            })),
+            additives: entry.additives.map(({ line, amount }) => ({
+              ...structuredClone(line),
+              amount: formatScaled(amount),
+              unit: 'percent' as const
+            }))
+          };
+          try {
+            const created = await this.claysApi.create(clay);
+            this.myClays.update((list) => [...list, created]);
+          } catch (err) {
+            stoppedAt(saved, errorMessage(err, translate('recipe.import.saveFailed')));
+            return;
+          }
+          saved++;
+          this.savedTiles.update((set) => new Set(set).add(entry.tile.number));
+          continue;
+        }
         const recipe: Recipe = {
           title: translate('recipe.blends.tileTitle', { name, number: entry.tile.number }),
           date: localDate(),

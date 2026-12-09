@@ -34,6 +34,14 @@
       "title": "Výpal v jednoduchej peci",
       "text": "Kužele, vypínače Kiln-Sitter a ručné prepínače, s krivkami výpalu na prežah a ostrý výpal."
     },
+    "clayAndGlazeFit": {
+      "title": "Keramické hmoty, spekanie a zladenie glazúry",
+      "text": "Zmrštenie a rozmery viečok, nasiakavosť a presakujúce hrnčeky, modifikačná premena kremeňa a tmavé železité hliny."
+    },
+    "advice": {
+      "title": "Rady ku glazúram",
+      "text": "Praktické dielenské poznámky k častým problémom glazúr a po prihlásení aj priestor na ukladanie vlastných tipov."
+    },
     "learnWithJohnBritt": {
       "title": "Učte sa s bezplatným kurzom glazúr Johna Britta",
       "text": "Jeho bezplatný videokurz na YouTube, lekciu po lekcii, s našimi návodmi na čítanie a cvičeniami v Glazecalc. V angličtine."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Štandardné suroviny",
       "text": "Každá surovina v knižnici s oxidovým rozborom, príspevkom k Segerovmu vzorcu a rizikami."
+    },
+    "clays": {
+      "title": "Štandardné hliny",
+      "text": "Komerčné a referenčné keramické hmoty so zverejneným zmrštením, nasiakavosťou a rozsahmi výpalu."
     },
     "famous": {
       "title": "Slávne glazúry",

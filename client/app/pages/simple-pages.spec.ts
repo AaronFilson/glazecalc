@@ -50,6 +50,7 @@ describe('static pages', () => {
     );
     expect(links).toEqual([
       '/recipe#saved-recipes',
+      '/clay',
       '/import',
       '/blends',
       '/solve',
@@ -436,15 +437,7 @@ describe('App', () => {
       .expectOne(API + '/verify')
       .flush({ msg: 'User verified', id: 'u1', email: 'a@b.com' });
     await settle(fixture);
-    expect(navLinks(fixture)).toEqual([
-      'Recipes',
-      'Materials',
-      'Additives',
-      'Firing logs',
-      'Notes',
-      'Advice',
-      'Guides'
-    ]);
+    expect(navLinks(fixture)).toEqual(['Recipes', 'Materials', 'Additives', 'Firing logs', 'Notes', 'Guides', 'Clays']);
     // "Account", with the email in small text and its first letter in a circle.
     expect(text(fixture, '.account-link .account-label')).toBe('Account');
     expect(text(fixture, '.account-email')).toBe('a@b.com');
@@ -467,7 +460,7 @@ describe('App', () => {
       .flush({ msg: 'Signed out' });
     await fixture.whenStable();
     expect(TestBed.inject(AuthService).hasSession()).toBe(false);
-    expect(navLinks(fixture)).toEqual(['Materials', 'Famous glazes', 'Cone chart', 'Guides', 'Advice', 'About']);
+    expect(navLinks(fixture)).toEqual(['Materials', 'Famous glazes', 'Cone chart', 'Guides', 'About', 'Clays']);
     expect(navigate).toHaveBeenCalledWith('/signin', { onSameUrlNavigation: 'reload' });
     expect(fixture.nativeElement.querySelector('.nav-account a[href="/signin"]')).not.toBeNull();
 

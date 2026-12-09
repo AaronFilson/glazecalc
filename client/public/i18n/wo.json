@@ -39,7 +39,14 @@
     "materials": "Jumtukaayi emay yu ñu xam: xooltu ak njàqare yi - Glazecalc",
     "materialInfo": "{name}: xooltu oksid ak njàqare yi - Glazecalc",
     "famousGlazes": "Emay yu siiw - Glazecalc",
-    "famousGlaze": "Emay {name} - Glazecalc"
+    "famousGlaze": "Emay {name} - Glazecalc",
+    "clays": "Yaramu ban yu ñu xam: wàññeeku, nàmp ndox ak diiwaan lakk - Glazecalc",
+    "clayInfo": "{name}: wàññeeku, nàmp ndox ak TDS yaramu ban - Glazecalc",
+    "clay": "Ban yi ak yaramu ban yi - Glazecalc",
+    "shrinkage": "Xaymaatu wàññeeku ban ak nattu ubukaay - Glazecalc",
+    "vitrification": "Xaymaatu witrifikasiyoŋ, nàmp ndox ci baxal ak SG slip - Glazecalc",
+    "materialsCompare": "Méngale jumtukaayi seramik ak ban yi ci wetu kenn ka - Glazecalc",
+    "clayAndGlazeFit": "Yaramu ban yi, witrifikasiyoŋ ak méngoo emay - Glazecalc"
   },
   "nav": {
     "skip": "Jàll ci biir xët wi",
@@ -54,6 +61,7 @@
     "notes": "Karmat yi",
     "advice": "Ndigal",
     "guides": "Tërëliin yi",
+    "clays": "Ban yi",
     "about": "Ci mbirum",
     "account": "Kont",
     "trialAccount": "Kontu nattu",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} ci dencukaayu jumtukaayi emay yi ñu xam ci Glazecalc: xooltu oksidam, ndimbalu formil bu bennam, ñàkk ci lakk gi ak njàqareem yi.",
     "famousGlazes": "Emay yu siiw ci àdduna bi: rësetu cosaan walla xooltu bu njëkk bu emay bu nekk, formil bu bennam, ak ab sumb bu ñu defaree jumtukaay yi ñuy jaay ci sa bérab.",
     "famousGlaze": "Emay {name} ({native}): rësetu cosaanam walla xooltu bu njëkk bi, lakk gi, formil bu benn ak fu mu jóge, ak ab sumb bu ñu defaree jumtukaay yi ñuy jaay ci sa bérab.",
+    "clays": "Yaramu ban yu ñuy jaay ak slip yi jóge ci àdduna bi: wàññeeku, nàmp ndox, diiwaan lakk, yaatuwaay ci tàngoor ak kayiti TDS.",
+    "clayInfo": "{name}: xibaari TDS ci wàññeeku, nàmp ndox, diiwaan lakk ak karmati yaramu ban ci dencukaayu ban yu ñu xam ci Glazecalc.",
+    "shrinkage": "Xaymaatu wàññeeku ban bu amul fay ngir liggéeykatu ban: soppi natt yu tooy ci yu lakk, natt tabax ak ubukaayu ndaa.",
+    "vitrification": "Seetal witrifikasiyoŋ ban ak kaas yuy sotti ndox: xayma nàmp ndox ci baxal, wàññeeku SHAB, ASTM C373, diisaay ak SG slip.",
+    "materialsCompare": "Méngaleel jumtukaayi seramik ak ban yi ci wetu kenn ka: wàññeeku, nàmp ndox, plastik, rëyaayu pepp, diisaay, oksid ak LOI.",
+    "clayAndGlazeFit": "Tërëliin wu leer ci wàññeeku ban, witrifikasiyoŋ, kaas yuy sotti ndox, nattu BWIW ak IWCT ak lakk ban bu ñuul bu am weñ.",
     "imageAlt": "Logoo Glazecalc ak boppu mbindam, simi emay bu amul fay ngir liggéeykatu ban yi, ci wetu foto mbooloo cone yu ñu lakk."
   },
   "notices": {

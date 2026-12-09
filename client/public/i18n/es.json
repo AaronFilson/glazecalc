@@ -39,7 +39,14 @@
     "materials": "Materiales estándar para esmaltes: análisis y peligros - Glazecalc",
     "materialInfo": "{name}: análisis de óxidos y peligros - Glazecalc",
     "famousGlazes": "Esmaltes famosos - Glazecalc",
-    "famousGlaze": "Esmalte {name} - Glazecalc"
+    "famousGlaze": "Esmalte {name} - Glazecalc",
+    "clays": "Pastas cerámicas estándar: contracción, absorción y rangos de cocción - Glazecalc",
+    "clayInfo": "{name}: contracción, absorción y ficha técnica de la pasta - Glazecalc",
+    "clay": "Arcillas y pastas cerámicas - Glazecalc",
+    "shrinkage": "Calculadora de contracción de arcilla y tamaño de tapas - Glazecalc",
+    "vitrification": "Calculadora de vitrificación, absorción por hervido y densidad de barbotina - Glazecalc",
+    "materialsCompare": "Comparar materiales cerámicos y arcillas lado a lado - Glazecalc",
+    "clayAndGlazeFit": "Pastas cerámicas, vitrificación y acoplamiento del esmalte - Glazecalc"
   },
   "nav": {
     "skip": "Ir al contenido",
@@ -54,6 +61,7 @@
     "notes": "Notas",
     "advice": "Consejos",
     "guides": "Guías",
+    "clays": "Arcillas",
     "about": "Acerca de",
     "account": "Cuenta",
     "trialAccount": "Periodo de prueba",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} en la biblioteca estándar de materiales para esmaltes de Glazecalc: su análisis de óxidos, su aportación a la fórmula Seger, su pérdida al fuego y sus peligros.",
     "famousGlazes": "Esmaltes cerámicos famosos (Talavera, İznik, Shino, Oribe): receta o análisis histórico, fórmula Seger (UMF) y versión con materias primas de su zona.",
     "famousGlaze": "Esmalte {name} ({native}): su receta tradicional o su análisis histórico, la cocción, la fórmula Seger y las fuentes, y una versión con los materiales que se venden donde usted compra.",
+    "clays": "Pastas cerámicas y barbotinas comerciales de todo el mundo: contracción, absorción de agua, rangos de cocción, dilatación térmica y fichas técnicas.",
+    "clayInfo": "{name}: contracción, absorción de agua, rango de cocción y notas de la ficha técnica original en la biblioteca de arcillas estándar de Glazecalc.",
+    "shrinkage": "Calculadora gratuita de contracción de arcilla para ceramistas: convierta medidas de crudo a cocido, dimensiones de torno y tapas con holgura.",
+    "vitrification": "Compruebe vitrificación y tazas que rezuman: absorción por hervido, contracción SHAB, porosidad y densidad ASTM C373 y densidad de barbotina.",
+    "materialsCompare": "Compare materias primas cerámicas y arcillas lado a lado: contracción, absorción, plasticidad, granulometría, densidad, óxidos y pérdida al fuego.",
+    "clayAndGlazeFit": "Guía clara sobre contracción de arcilla, vitrificación, tazas que rezuman, pruebas de cuarteado (BWIW e IWCT) y cocción de pastas oscuras.",
     "imageAlt": "El logotipo de Glazecalc y su título, química de esmaltes gratuita para ceramistas, junto a una foto de tríos de conos tras la cocción."
   },
   "notices": {

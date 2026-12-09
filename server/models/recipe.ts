@@ -28,7 +28,13 @@ const firingLinkSchema = new mongoose.Schema(
       type: String,
       validate: { validator: (cone: string) => results.isAnyCone(cone), message: 'not a cone' }
     },
-    atmosphere: { type: String, enum: firing.ATMOSPHERES }
+    atmosphere: { type: String, enum: firing.ATMOSPHERES },
+    clayId: {
+      type: String,
+      validate: { validator: (id: string) => !id || mongoose.isValidObjectId(id), message: 'not an id' }
+    },
+    clayUuid: { type: String, maxlength: 64 },
+    clayName: { type: String, maxlength: 200 }
   },
   { _id: false }
 );

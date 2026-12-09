@@ -29,6 +29,10 @@
         "title": "Materiali",
         "text": "Aggiungere materie prime proprie, da una formula chimica o dall’analisi di un fornitore."
       },
+      "clay": {
+        "title": "Argille e impasti",
+        "text": "Tenere traccia di argille commerciali di laboratorio, ritiro, prove di bollitura, barrette di vetrificazione, ricette d’impasto e barbottine da colaggio."
+      },
       "additive": {
         "title": "Additivi e coloranti",
         "text": "Conservare i coloranti e gli opacizzanti che si mettono in aggiunta a uno smalto base."
@@ -135,6 +139,7 @@
       "recipes": "Ricetta",
       "materials": "Materiale",
       "additives": "Additivo",
+      "clays": "Argilla",
       "notes": "Nota",
       "firing": "Registro di cottura",
       "advice": "Consiglio",

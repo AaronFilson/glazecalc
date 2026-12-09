@@ -173,6 +173,7 @@ describe('lists written a record at a time', () => {
     expect(Object.keys(data.records)).to.eql([
       'additives',
       'advice',
+      'clays',
       'firing',
       'materials',
       'notes',

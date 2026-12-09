@@ -34,6 +34,14 @@
       "title": "Ho tjhesa kiln ya motheo",
       "text": "Di-cone, di-kiln sitter le diswitjhi tsa matsoho, ka mananeo bakeng sa ho tjhesa ha bisque le glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Matsopa, vitrification le ho tshwanelana ha glaze",
+      "text": "Ho honyela le boholo ba dikwahelo, ho monya metsi le dikopi tse dutlang, quartz inversion le matsopa a matsho a tshepe."
+    },
+    "advice": {
+      "title": "Dikeletso tsa glaze",
+      "text": "Dintlha tse sebetsang tsa studio ka mathata a tlwaelehileng a glaze, mmoho le sebaka sa ho boloka malebela a hao ha o kene."
+    },
     "learnWithJohnBritt": {
       "title": "Ithute ka thuto ya mahala ya glaze ya John Britt",
       "text": "Thuto ya hae ya mahala ya video ho YouTube, yuniti ka yuniti, le ditataiso tsa rona tseo o di balang le boikwetliso boo o bo lekang ho Glazecalc. Ka Senyesemane."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Metswako e tlwaelehileng",
       "text": "Motswako o mong le o mong laeboraring ka oxide analysis ya wona, karolo ya unity formula le dikotsi."
+    },
+    "clays": {
+      "title": "Matsopa a tlwaelehileng",
+      "text": "Matsopa a kgwebo le a tshupiso a nang le ho honyela ho phatlaladitsweng, ho monya metsi le motjheso wa ho tjhesa."
     },
     "famous": {
       "title": "Di-glaze tse tummeng",

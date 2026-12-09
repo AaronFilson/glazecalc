@@ -29,6 +29,10 @@
         "title": "Kaya",
         "text": "Ƙara kayan aiki na kanku, daga formula na sinadarai ko nazarin mai sayarwa."
       },
+      "clay": {
+        "title": "Yumɓu da nauʼikan yumɓu",
+        "text": "Bi diddigin yumɓun jakunkuna na ɗakin aiki, raguwar girma, gwajin tafasa, sandunan vitrification, girke-girken yumɓu da casting slip."
+      },
       "additive": {
         "title": "Ƙarin kaya da masu launi",
         "text": "Riƙe masu launi da masu hana haske ratsawa da kuke ƙarawa a kan glaze na tushe."
@@ -135,6 +139,7 @@
       "recipes": "Girke-girke",
       "materials": "Kaya",
       "additives": "Ƙarin kaya",
+      "clays": "Yumɓu",
       "notes": "Bayani",
       "firing": "Bayanin gasa",
       "advice": "Shawara",

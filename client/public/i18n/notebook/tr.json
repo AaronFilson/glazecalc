@@ -29,6 +29,10 @@
         "title": "Hammaddeler",
         "text": "Kimyasal bir formülden veya tedarikçinin analizinden kendi hammaddelerinizi ekleyin."
       },
+      "clay": {
+        "title": "Çamurlar ve bünyeler",
+        "text": "Paketli atölye çamurlarını, küçülmeyi, kaynatma testlerini, camlaşma çubuklarını, bünye reçetelerini ve döküm çamurlarını takip edin."
+      },
       "additive": {
         "title": "Katkılar ve renklendiriciler",
         "text": "Temel sırrın üzerine eklediğiniz renklendiricileri ve opaklaştırıcıları saklayın."
@@ -135,6 +139,7 @@
       "recipes": "Reçete",
       "materials": "Hammadde",
       "additives": "Katkı",
+      "clays": "Çamur",
       "notes": "Not",
       "firing": "Pişirim kaydı",
       "advice": "Tavsiye",

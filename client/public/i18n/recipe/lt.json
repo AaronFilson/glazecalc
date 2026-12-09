@@ -767,6 +767,7 @@
     "drySgEmpty": "Jo reikia tik sausoms masėms; pilamam vandeniui – ne. Įveskite, jei žinote.",
     "drySgNeeded": "Įveskite sausųjų žaliavų santykinį tankį, kad pamatytumėte sausą glazūrą kibire ir vandenį naujam užmaišui.",
     "estimate": {
+      "sheet": "Įvertis {sg}, pagal kiekvienos žaliavos techninių duomenų lapą. Pakeiskite, jei žinote tiksliau.",
       "mineral": "Įvertis {sg}, pagal tai, iš ko sudaryta kiekviena žaliava: išmatuotą jos mineralo tankį. Pakeiskite, jei žinote tiksliau.",
       "kind": "Įvertis {sg}: lauko špatų ir molių santykinis tankis yra apie 2,6. Pakeiskite, jei žinote tiksliau.",
       "glass": "Įvertis {sg}, apskaičiuotas iš fritų oksidų (fritai yra stiklas). Pakeiskite, jei žinote tiksliau.",

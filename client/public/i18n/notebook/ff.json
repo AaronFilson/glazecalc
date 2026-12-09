@@ -29,6 +29,10 @@
         "title": "Kuutorɗe",
         "text": "Ɓeydu kuutorɗe keccuɗe maa, gila e formule chimique walla analyse yeeyoowo."
       },
+      "clay": {
+        "title": "Loope e pâtes loopal",
+        "text": "Rew loope saaku atelie, retrait, ƴeewndorɗe ɓuuɓol, barres vitrification, resooji pâtes e barbotines coulage."
+      },
       "additive": {
         "title": "Ɓeyditte e colorants",
         "text": "Mooftu colorants e opacifiants ɗe ɓeydataa dow émail tuugnorde."
@@ -135,6 +139,7 @@
       "recipes": "Resoo",
       "materials": "Kuutorgal",
       "additives": "Ɓeydittaare",
+      "clays": "Loopal",
       "notes": "Binndol",
       "firing": "Binndol wulde",
       "advice": "Wasiya",

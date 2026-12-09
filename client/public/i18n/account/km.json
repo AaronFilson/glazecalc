@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {រូបមន្ត #}}",
       "materials": "{count, plural, other {វត្ថុធាតុដើម # មុខ}}",
       "additives": "{count, plural, other {សារធាតុបន្ថែម # មុខ}}",
+      "clays": "{count, plural, other {ដីឥដ្ឋ #}}",
       "firing": "{count, plural, other {កំណត់ត្រាការដុតឡ #}}",
       "notes": "{count, plural, other {កំណត់ចំណាំ #}}",
       "advice": "{count, plural, other {ដំបូន្មាន #}}"

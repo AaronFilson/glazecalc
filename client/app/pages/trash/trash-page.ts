@@ -30,6 +30,7 @@ const KINDS: Record<string, string> = {
   recipes: marker('notebook.trash.kinds.recipes'),
   materials: marker('notebook.trash.kinds.materials'),
   additives: marker('notebook.trash.kinds.additives'),
+  clays: marker('notebook.trash.kinds.clays'),
   notes: marker('notebook.trash.kinds.notes'),
   firing: marker('notebook.trash.kinds.firing'),
   advice: marker('notebook.trash.kinds.advice')

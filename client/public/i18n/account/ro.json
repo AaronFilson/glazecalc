@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# rețetă} few {# rețete} other {# de rețete}}",
       "materials": "{count, plural, one {# materie primă} few {# materii prime} other {# de materii prime}}",
       "additives": "{count, plural, one {# aditiv} few {# aditivi} other {# de aditivi}}",
+      "clays": "{count, plural, one {# argilă} few {# argile} other {# de argile}}",
       "firing": "{count, plural, one {# jurnal de ardere} few {# jurnale de ardere} other {# de jurnale de ardere}}",
       "notes": "{count, plural, one {# notiță din caiet} few {# notițe din caiet} other {# de notițe din caiet}}",
       "advice": "{count, plural, one {# sfat} few {# sfaturi} other {# de sfaturi}}"

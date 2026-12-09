@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {amaresiphi angu-#} other {amaresiphi angu-#}}",
       "materials": "{count, plural, one {okokwakha okungu-#} other {okokwakha okungu-#}}",
       "additives": "{count, plural, one {izithasiselo ezingu-#} other {izithasiselo ezingu-#}}",
+      "clays": "{count, plural, one {ubumba olungu-#} other {ubumba olungu-#}}",
       "firing": "{count, plural, one {amarekhodi okushisa angu-#} other {amarekhodi okushisa angu-#}}",
       "notes": "{count, plural, one {okubhaliwe encwadini okungu-#} other {okubhaliwe encwadini okungu-#}}",
       "advice": "{count, plural, one {iseluleko esingu-#} other {izeluleko ezingu-#}}"

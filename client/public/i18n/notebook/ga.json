@@ -29,6 +29,10 @@
         "title": "Ábhair",
         "text": "Cuir do chuid amhábhar féin leis, ó fhoirmle cheimiceach nó ó anailís soláthraí."
       },
+      "clay": {
+        "title": "Créanna agus cré-ábhair",
+        "text": "Rianaigh créanna stiúideo i málaí, crapadh, tástálacha fiuchta, barraí gloinithe, oidis chré-ábhar agus sliopaí teilgin."
+      },
       "additive": {
         "title": "Breiseáin agus ábhair datha",
         "text": "Coinnigh na hábhair datha agus na teimhneoirí a chuireann tú anuas ar bhunghlónra."
@@ -135,6 +139,7 @@
       "recipes": "Oideas",
       "materials": "Ábhar",
       "additives": "Breiseán",
+      "clays": "Cré",
       "notes": "Nóta",
       "firing": "Taifead bácála",
       "advice": "Comhairle",

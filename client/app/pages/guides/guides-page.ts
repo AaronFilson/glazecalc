@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { PAGE_LANGUAGE } from '../../i18n/language';
+import { isClayScopeTranslated } from '../../i18n/clay-i18n';
 import { REFERENCE_LANGUAGE_LIST } from '../materials/reference-text';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
@@ -37,6 +38,11 @@ export const GUIDES = [
     text: marker('guides.list.firing.text')
   },
   {
+    path: '/guides/clay-and-glaze-fit',
+    title: marker('guides.list.clayAndGlazeFit.title'),
+    text: marker('guides.list.clayAndGlazeFit.text')
+  },
+  {
     path: '/guides/learn-with-john-britt',
     title: marker('guides.list.learnWithJohnBritt.title'),
     text: marker('guides.list.learnWithJohnBritt.text')
@@ -64,6 +70,11 @@ export const REFERENCE_PAGES = {
     title: marker('guides.related.materials.title'),
     text: marker('guides.related.materials.text')
   },
+  clays: {
+    path: '/clays',
+    title: marker('guides.related.clays.title'),
+    text: marker('guides.related.clays.text')
+  },
   famous: {
     path: '/famous-glazes',
     title: marker('guides.related.famous.title'),
@@ -90,6 +101,12 @@ export type ReferencePage = keyof typeof REFERENCE_PAGES;
           </a>
         </li>
       }
+      <li>
+        <a routerLink="/advice" class="panel guide-card">
+          <h2>{{ t('guides.list.advice.title') }}</h2>
+          <p>{{ t('guides.list.advice.text') }}</p>
+        </a>
+      </li>
     </ul>
     <p class="guide-note">{{ t('guides.list.note') }}</p>
     <h2 id="reference">{{ t('guides.related.heading') }}</h2>
@@ -169,7 +186,11 @@ export class GuidesPage {
    * The reference pages, each in the languages it is translated into: the cone chart and the standard
    * materials in REFERENCE_LANGUAGES (English is the first), the famous glazes in every language.
    */
-  protected readonly reference = inject(REFERENCE_LANGUAGE_LIST).includes(this.language)
-    ? Object.values(REFERENCE_PAGES)
-    : [REFERENCE_PAGES.famous];
+  protected readonly reference = [
+    ...(inject(REFERENCE_LANGUAGE_LIST).includes(this.language)
+      ? [REFERENCE_PAGES.cones, REFERENCE_PAGES.materials]
+      : []),
+    ...(isClayScopeTranslated(this.language) ? [REFERENCE_PAGES.clays] : []),
+    REFERENCE_PAGES.famous
+  ];
 }

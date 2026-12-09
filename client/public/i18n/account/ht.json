@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# resèt} other {# resèt}}",
       "materials": "{count, plural, one {# materyèl} other {# materyèl}}",
       "additives": "{count, plural, one {# aditif} other {# aditif}}",
+      "clays": "{count, plural, one {# ajil} other {# ajil}}",
       "firing": "{count, plural, one {# rejis kwison} other {# rejis kwison}}",
       "notes": "{count, plural, one {# antre kaye} other {# antre kaye}}",
       "advice": "{count, plural, one {# konsèy} other {# konsèy}}"

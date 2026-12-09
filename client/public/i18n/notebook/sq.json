@@ -29,6 +29,10 @@
         "title": "Materiale",
         "text": "Shtoni lëndët tuaja të para, nga një formulë kimike ose analiza e një furnizuesi."
       },
+      "clay": {
+        "title": "Argjilat dhe masat argjilore",
+        "text": "Ndiqni argjilat në thes të studios, tkurrjen, testet me zierje, shufrat e qelqëzimit, recetat e masave dhe argjilat e lëngshme për derdhje."
+      },
       "additive": {
         "title": "Shtesa dhe ngjyrues",
         "text": "Ruani ngjyruesit dhe opakuarësit që shtoni mbi një glazurë bazë."
@@ -135,6 +139,7 @@
       "recipes": "Recetë",
       "materials": "Material",
       "additives": "Shtesë",
+      "clays": "Argjilë",
       "notes": "Shënim",
       "firing": "Regjistër pjekjeje",
       "advice": "Këshillë",

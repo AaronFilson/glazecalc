@@ -29,6 +29,10 @@
         "title": "Materials",
         "text": "Add raw materials of your own, from a chemical formula or a supplier’s analysis."
       },
+      "clay": {
+        "title": "Clays and bodies",
+        "text": "Track bagged studio clays, shrinkage, boil tests, vitrification bars, clay body recipes and casting slips."
+      },
       "additive": {
         "title": "Additives and colorants",
         "text": "Keep the colorants and opacifiers you add on top of a base glaze."
@@ -135,6 +139,7 @@
       "recipes": "Recipe",
       "materials": "Material",
       "additives": "Additive",
+      "clays": "Clay",
       "notes": "Note",
       "firing": "Firing log",
       "advice": "Advice",

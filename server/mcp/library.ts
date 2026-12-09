@@ -2,6 +2,7 @@
 // additives every installation ships with, found by name or alias the way the
 // app finds them. Loaded once, on first use, and never changed.
 import standardData from '../../data/index.js';
+import body from '../../lib/body/index.js';
 import recipe from '../../lib/recipe/index.js';
 import type { AdditiveRecord, MaterialRecord } from '../../lib/recipe/index.js';
 
@@ -15,13 +16,41 @@ export interface LibraryRecord extends MaterialRecord {
   manufacturer?: string;
   replaces?: string[];
   noChemistry?: boolean;
+  traits?: { materialClass?: string };
+  sheet?: Record<string, unknown>;
+}
+
+/** A standard clay record from data/clays.ndjson as MCP tools read it. */
+export interface StandardClayRecord {
+  name: string;
+  slug?: string;
+  lang?: string;
+  uuid?: string;
+  manufacturer?: string;
+  aliases?: string[];
+  region?: string[];
+  kind?: string;
+  bodyClass?: string;
+  forming?: string;
+  firedAt?: { scale?: string; low?: string; high?: string; atmospheres?: string[] };
+  color?: string;
+  grog?: string;
+  highIronOrMn?: boolean;
+  wak?: { value: number; range?: string };
+  analysis?: Record<string, number>;
+  sheet?: Record<string, unknown>;
+  notes?: string | string[];
+  source?: { name?: string; url?: string; accessed?: string };
 }
 
 interface Library {
   materials: LibraryRecord[];
   additives: LibraryRecord[];
+  clays: StandardClayRecord[];
   byName: Map<string, LibraryRecord>;
   additiveByName: Map<string, LibraryRecord>;
+  clayBySlug: Map<string, StandardClayRecord>;
+  clayByName: Map<string, StandardClayRecord>;
   /** By the database id the app's shelf keeps for a standard record (client: libraryKey). */
   byId: Map<string, LibraryRecord>;
   /** And the other way: a standard record's database id. */
@@ -67,9 +96,48 @@ const library = (): Library => {
     };
     const materials = standardData.load<Record<string, unknown>>('materials').map(strip);
     const additives = standardData.load<Record<string, unknown>>('additives').map(strip);
-    loaded = { materials, additives, byName: index(materials), additiveByName: index(additives), byId, idOf };
+    const clays = standardData
+      .load<Record<string, unknown>>('clays')
+      .map(({ _id: _i, __v: _v, ownedBy: _o, ...rest }) => {
+        const rec = rest as unknown as StandardClayRecord;
+        return { ...rec, slug: body.slugOfClay(rec) };
+      });
+    const clayBySlug = new Map<string, StandardClayRecord>();
+    const clayByName = new Map<string, StandardClayRecord>();
+    for (const c of clays) {
+      if (c.slug) clayBySlug.set(c.slug.toLowerCase(), c);
+      clayByName.set(nameKey(c.name), c);
+    }
+    for (const c of clays) {
+      for (const alias of c.aliases ?? []) {
+        const k = nameKey(alias);
+        if (!clayByName.has(k)) clayByName.set(k, c);
+      }
+    }
+    loaded = {
+      materials,
+      additives,
+      clays,
+      byName: index(materials),
+      additiveByName: index(additives),
+      clayBySlug,
+      clayByName,
+      byId,
+      idOf
+    };
   }
   return loaded;
+};
+
+/** Every standard clay body in data/clays.ndjson. */
+export const standardClays = (): StandardClayRecord[] => library().clays;
+
+/** Finds a standard clay by slug, name, or alias. */
+export const findClay = (query: string): StandardClayRecord | undefined => {
+  const lib = library();
+  const slugHit = lib.clayBySlug.get(query.trim().toLowerCase());
+  if (slugHit) return slugHit;
+  return lib.clayByName.get(nameKey(query));
 };
 
 /** Every standard material. */

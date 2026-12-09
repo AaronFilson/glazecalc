@@ -39,7 +39,14 @@
     "materials": "Standart sır hammaddeleri: analiz ve tehlikeler - Glazecalc",
     "materialInfo": "{name}: oksit analizi ve tehlikeler - Glazecalc",
     "famousGlazes": "Ünlü sırlar - Glazecalc",
-    "famousGlaze": "{name} sırrı - Glazecalc"
+    "famousGlaze": "{name} sırrı - Glazecalc",
+    "clays": "Standart çamurlar: küçülme, su emme ve pişirim aralıkları - Glazecalc",
+    "clayInfo": "{name}: çamur küçülmesi, su emme ve teknik veri formu - Glazecalc",
+    "clay": "Çamurlar ve bünyeler - Glazecalc",
+    "shrinkage": "Çamur küçülmesi ve kapak ölçüsü hesaplayıcısı - Glazecalc",
+    "vitrification": "Çamur camlaşma, kaynatma su emme ve döküm çamuru özgül ağırlık hesaplayıcısı - Glazecalc",
+    "materialsCompare": "Seramik hammaddelerini ve killeri yan yana karşılaştırın - Glazecalc",
+    "clayAndGlazeFit": "Çamur bünyeleri, camlaşma ve sır-bünye uyumu - Glazecalc"
   },
   "nav": {
     "skip": "İçeriğe geç",
@@ -54,6 +61,7 @@
     "notes": "Notlar",
     "advice": "Tavsiyeler",
     "guides": "Rehberler",
+    "clays": "Çamurlar",
     "about": "Hakkında",
     "account": "Hesap",
     "trialAccount": "Deneme",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name}, Glazecalc’in standart sır hammaddeleri kütüphanesinde: oksit analizi, Seger formülüne katkısı, kızdırma kaybı ve tehlikeler.",
     "famousGlazes": "İznik çini sırrı, seladon, Shino ve Oribe gibi ünlü seramik sırları: geleneksel reçete veya analiz, Seger formülü (UMF) ve yerel hammaddelerle sürümü.",
     "famousGlaze": "{name} ({native}) sırrı: geleneksel reçetesi ya da tarihî analizi, pişirimi, Seger formülü ve kaynakları, ve bulunduğunuz yerde satılan hammaddelerle bir sürümü.",
+    "clays": "Dünya genelinden ticari seramik ve döküm çamurları: küçülme, su emme, pişirim aralıkları, ısıl genleşme ve birincil teknik veri formu verileri.",
+    "clayInfo": "{name}: Glazecalc standart çamur kütüphanesinde birincil teknik veri formu küçülme, su emme, pişirim aralığı ve bünye notları.",
+    "shrinkage": "Seramikçiler için ücretsiz çamur küçülme hesaplayıcısı: yaş ve pişmiş ölçüleri dönüştürün, torna ölçülerini ve kapak yuva boşluklarını hesaplayın.",
+    "vitrification": "Çamur camlaşması ve su sızdıran kupalar: kaynatma su emmesi, SHAB küçülmesi, ASTM C373 gözenekliliği, hacim yoğunluğu ve döküm çamuru SG hesabı.",
+    "materialsCompare": "Seramik hammaddelerini ve killeri karşılaştırın: TDS küçülmesi, su emme, plastisite, tane boyutu, yoğunluk, oksitler ve ham kızdırma kaybı (K.K.).",
+    "clayAndGlazeFit": "Çamur küçülmesi, camlaşma, su sızdıran kupalar, sır çatlağı testleri (BWIW ve IWCT) ve koyu demirli veya manganlı çamur pişirimi için sade rehber.",
     "imageAlt": "Glazecalc logosu ve başlığı, çömlekçiler için ücretsiz sır kimyası, pişmiş piramit gruplarının fotoğrafının yanında."
   },
   "notices": {

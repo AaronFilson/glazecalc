@@ -4,11 +4,14 @@ import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
+import { barResults } from '../../../../lib/body';
 import { ApiResourceFactory } from '../../core/api-resource.service';
+import { ClayService } from '../../core/clay.service';
 import { errorMessage } from '../../core/error-message';
 import { FiringLinksService } from '../../core/firing-links.service';
 import { LocaleService } from '../../core/locale.service';
-import { Firing, Recipe } from '../../core/models';
+import { Clay, ClayBar, Firing, Recipe } from '../../core/models';
+import { fixed } from '../../shared/format';
 import { sideAsSeen } from '../../shared/bidi';
 import { Busy } from '../../shared/busy';
 import { FORM_GRID_STYLES } from '../../shared/chemistry-form';
@@ -174,8 +177,12 @@ export class FiringPage implements OnInit {
   // The recipes fired in each log (docs/adr/0021-recipe-firing.md): the links are kept on the recipes,
   // which list the logs they went through; here a log can pick them too.
   private readonly recipes = inject(ApiResourceFactory).for<Recipe>('recipe');
+  private readonly claysApi = inject(ClayService);
   private readonly links = inject(FiringLinksService);
   protected readonly myRecipes = signal<Recipe[]>([]);
+  protected readonly myClays = signal<Clay[]>([]);
+  protected readonly fixed = fixed;
+  protected readonly barResults = barResults;
   /** The recipes could not be fetched: a log offers none to pick, and says so. */
   protected readonly recipesFailed = signal(false);
   /** The log whose recipe link is being saved. */
@@ -184,6 +191,18 @@ export class FiringPage implements OnInit {
   /** The recipes linked to a log. */
   protected firedIn(firing: Firing): Recipe[] {
     return this.myRecipes().filter((recipe) => recipe.firings?.some((link) => link.firing === firing._id));
+  }
+
+  /** Clays and test bars linked to this firing via ClayBar.firingId. */
+  protected clayBarsIn(firing: Firing): Array<{ clay: Clay; bar: ClayBar }> {
+    if (!firing._id) return [];
+    const hits: Array<{ clay: Clay; bar: ClayBar }> = [];
+    for (const clay of this.myClays()) {
+      for (const bar of clay.bars ?? []) {
+        if (bar.firingId === firing._id) hits.push({ clay, bar });
+      }
+    }
+    return hits;
   }
 
   /** The recipes that could be linked to a log: the rest, newest first. */
@@ -217,6 +236,10 @@ export class FiringPage implements OnInit {
     void this.recipes.getAll().then(
       (list) => this.myRecipes.set(list),
       () => this.recipesFailed.set(true)
+    );
+    void this.claysApi.getAll().then(
+      (list) => this.myClays.set(list),
+      () => this.myClays.set([])
     );
     try {
       this.myFirings.set(await this.firings.getAll());

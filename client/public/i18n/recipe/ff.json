@@ -767,6 +767,7 @@
     "drySgEmpty": "Ko teddeendeeji yoorɗi ɗii tan cokli ɗum; ndiyam ɓeydeteeɗam soklaani ɗum. Winndu ɗum so aɗa anndi ɗum.",
     "drySgNeeded": "Winndu SG kuutorɗe yoorɗe ɗee ngam yiyde émail yoorɗo wonɗo e siwo oo e ndiyam ngam lot keso.",
     "estimate": {
+      "sheet": "Miijo ɓadiingo, {sg}, gila e fiche technique kala kuutorgal. Waylu ɗum so aɗa anndi ko ɓuri moƴƴude.",
       "mineral": "Miijo ɓadiingo, {sg}, gila e ko kala kuutorgal waɗiraa: densité ɓetaaɗo mineral mum. Waylu ɗum so aɗa anndi ko ɓuri moƴƴude.",
       "kind": "Miijo ɓadiingo, {sg}: feldspaths e loopal ina peesa hedde 2,6. Waylu ɗum so aɗa anndi ko ɓuri moƴƴude.",
       "glass": "Miijo ɓadiingo, {sg}, hiisaaɗo gila e oxydes frittes ɗee (ko wer). Waylu ɗum so aɗa anndi ko ɓuri moƴƴude.",

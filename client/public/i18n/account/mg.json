@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {recette #} other {recette #}}",
       "materials": "{count, plural, one {akora #} other {akora #}}",
       "additives": "{count, plural, one {fanampiny #} other {fanampiny #}}",
+      "clays": "{count, plural, one {tanimanga #} other {tanimanga #}}",
       "firing": "{count, plural, one {firaketana fandoroana #} other {firaketana fandoroana #}}",
       "notes": "{count, plural, one {naoty #} other {naoty #}}",
       "advice": "{count, plural, one {torohevitra #} other {torohevitra #}}"

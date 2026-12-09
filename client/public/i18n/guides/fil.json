@@ -34,6 +34,14 @@
       "title": "Pagpapaputok sa pangunahing hurno",
       "text": "Mga cone, kiln sitter at manual switch, kasama ang mga schedule para sa bisque at glaze firing."
     },
+    "clayAndGlazeFit": {
+      "title": "Mga katawan ng luwad, bitripikasyon, at pagkakatugma ng glaze",
+      "text": "Pagliit at sukat ng takip, pagsipsip ng tubig at mga tasang nagpapawis, pagbabago ng quartz, at maitim na luwad na may bakal."
+    },
+    "advice": {
+      "title": "Payo sa glaze",
+      "text": "Mga praktikal na tala sa studio tungkol sa mga karaniwang problema sa glaze, at puwang upang mag-save ng sariling payo kapag naka-sign in."
+    },
     "learnWithJohnBritt": {
       "title": "Matuto sa libreng glaze course ni John Britt",
       "text": "Ang libreng video course niya sa YouTube, unit by unit, kasama ang aming mga gabay na babasahin at mga ehersisyong subukan sa Glazecalc. Sa Ingles."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standard materials",
       "text": "Bawat material sa library kasama ang oxide analysis nito, ambag sa unity formula, at mga panganib."
+    },
+    "clays": {
+      "title": "Mga karaniwang luwad",
+      "text": "Mga komersyal at sangguniang katawan ng luwad na may inilathalang pagliit, pagsipsip ng tubig, at saklaw ng pagpapaputok."
     },
     "famous": {
       "title": "Mga kilalang glaze",

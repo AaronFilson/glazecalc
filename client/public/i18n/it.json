@@ -39,7 +39,14 @@
     "materials": "Materiali standard per smalti: analisi e pericoli - Glazecalc",
     "materialInfo": "{name}: analisi degli ossidi e pericoli - Glazecalc",
     "famousGlazes": "Smalti famosi - Glazecalc",
-    "famousGlaze": "Smalto {name} - Glazecalc"
+    "famousGlaze": "Smalto {name} - Glazecalc",
+    "clays": "Impasti standard: ritiro, assorbimento e intervalli di cottura - Glazecalc",
+    "clayInfo": "{name}: ritiro, assorbimento e scheda tecnica dell’impasto - Glazecalc",
+    "clay": "Argille e impasti - Glazecalc",
+    "shrinkage": "Calcolatore di ritiro dell’argilla e dimensioni coperchi - Glazecalc",
+    "vitrification": "Calcolatore di vetrificazione, assorbimento per bollitura e peso specifico barbottina - Glazecalc",
+    "materialsCompare": "Confrontare materiali ceramici e argille fianco a fianco - Glazecalc",
+    "clayAndGlazeFit": "Impasti, vetrificazione e accordo smalto-impasto - Glazecalc"
   },
   "nav": {
     "skip": "Vai al contenuto",
@@ -54,6 +61,7 @@
     "notes": "Note",
     "advice": "Consigli",
     "guides": "Guide",
+    "clays": "Argille",
     "about": "Informazioni",
     "account": "Account",
     "trialAccount": "Prova",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} nell’elenco standard di materiali per smalti di Glazecalc: analisi degli ossidi, contributo alla formula di Seger, perdita al fuoco e pericoli.",
     "famousGlazes": "Smalti ceramici famosi nel mondo: ricetta tradizionale o analisi storica, formula di Seger (UMF) e una versione con le materie prime della propria area.",
     "famousGlaze": "Smalto {name} ({native}): la ricetta tradizionale o l’analisi storica, la cottura, la formula di Seger e le fonti, e una versione con i materiali in vendita dove si trova.",
+    "clays": "Impasti commerciali e barbottine da tutto il mondo: ritiro, assorbimento d’acqua, intervalli di cottura, dilatazione termica e schede tecniche.",
+    "clayInfo": "{name}: ritiro, assorbimento d’acqua, intervallo di cottura e note di scheda tecnica nell’elenco standard delle argille di Glazecalc.",
+    "shrinkage": "Calcolatore gratuito di ritiro dell’argilla per ceramisti: convertire misure da crudo a cotto, calcolare dimensioni al tornio e coperchi con gioco.",
+    "vitrification": "Verificare vetrificazione e tazze che trasudano: assorbimento per bollitura, ritiro SHAB, porosità ASTM C373, densità apparente e SG barbottina.",
+    "materialsCompare": "Confrontare materie prime ceramiche e argille fianco a fianco: ritiro, assorbimento, plasticità, granulometria, densità, ossidi e perdita al fuoco.",
+    "clayAndGlazeFit": "Guida chiara su ritiro dell’argilla, vetrificazione, tazze che trasudano, prove di cavillatura (BWIW e IWCT) e cottura di argille scure.",
     "imageAlt": "Il logo di Glazecalc e il suo titolo, chimica degli smalti gratuita per ceramisti, accanto alla foto di coni pirometrici cotti."
   },
   "notices": {

@@ -39,7 +39,14 @@
     "materials": "Štandardné suroviny na glazúry: rozbor a riziká – Glazecalc",
     "materialInfo": "{name}: oxidový rozbor a riziká – Glazecalc",
     "famousGlazes": "Slávne glazúry - Glazecalc",
-    "famousGlaze": "Glazúra {name} - Glazecalc"
+    "famousGlaze": "Glazúra {name} - Glazecalc",
+    "clays": "Štandardné keramické hmoty: zmrštenie, nasiakavosť a rozsahy výpalu – Glazecalc",
+    "clayInfo": "{name}: zmrštenie keramickej hmoty, nasiakavosť a technický list – Glazecalc",
+    "clay": "Hliny a keramické hmoty – Glazecalc",
+    "shrinkage": "Kalkulačka zmrštenia hliny a rozmerov viečok – Glazecalc",
+    "vitrification": "Kalkulačka spekania hliny, nasiakavosti varom a SG liacej hmoty – Glazecalc",
+    "materialsCompare": "Porovnanie keramických surovín a hlín vedľa seba – Glazecalc",
+    "clayAndGlazeFit": "Keramické hmoty, spekanie a zladenie glazúry – Glazecalc"
   },
   "nav": {
     "skip": "Preskočiť na obsah",
@@ -54,6 +61,7 @@
     "notes": "Poznámky",
     "advice": "Rady",
     "guides": "Návody",
+    "clays": "Hliny",
     "about": "O aplikácii",
     "account": "Účet",
     "trialAccount": "Skúšobný prístup",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} v štandardnej knižnici surovín na glazúry Glazecalc: oxidový rozbor, príspevok k Segerovmu vzorcu, strata žíhaním a riziká.",
     "famousGlazes": "Slávne keramické glazúry sveta: tradičné recepty a historické rozbory, Segerov vzorec (UMF) a verzie zo surovín predávaných vo vašom regióne.",
     "famousGlaze": "Glazúra {name} ({native}): tradičný recept alebo historická analýza, výpal, Segerov vzorec a zdroje a verzia zo surovín, ktoré sa predávajú tam, kde ste.",
+    "clays": "Komerčné keramické a liace hmoty z celého sveta: zmrštenie, nasiakavosť, rozsahy výpalu, tepelná rozťažnosť a údaje z technických listov (TDS).",
+    "clayInfo": "{name}: zmrštenie, nasiakavosť, rozsah výpalu a poznámky k hmote z pôvodného technického listu v knižnici štandardných hlín Glazecalc.",
+    "shrinkage": "Bezplatná kalkulačka zmrštenia hliny pre keramikárov: prepočítajte mokré rozmery na vypálené, určte rozmery na kruh aj vôľu pre viečka.",
+    "vitrification": "Overte spekanie hliny a presakujúce hrnčeky: nasiakavosť po varení, zmrštenie SHAB, pórovitosť ASTM C373, objemová hmotnosť a SG liacej hmoty.",
+    "materialsCompare": "Porovnajte keramické suroviny a hliny vedľa seba: zmrštenie z TDS, nasiakavosť, plastickosť, veľkosť častíc, hustotu, oxidy a stratu žíhaním (SŽ).",
+    "clayAndGlazeFit": "Jasný návod: zmrštenie hliny, spekanie, presakujúce hrnčeky, skúšky trhlinkovania (BWIW a IWCT) a výpal tmavých železitých alebo mangánových hlín.",
     "imageAlt": "Logo Glazecalc a jeho nadpis, bezplatná chémia glazúr pre hrnčiarov a keramikárov, vedľa fotografie vypálených kužeľov."
   },
   "notices": {

@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {qophii #} other {qophiiwwan #}}",
       "materials": "{count, plural, one {meeshaa #} other {meeshaalee #}}",
       "additives": "{count, plural, one {dabalataa #} other {dabalattoota #}}",
+      "clays": "{count, plural, one {suphee #} other {supheewwan #}}",
       "firing": "{count, plural, one {galmee gubinsaa #} other {galmeewwan gubinsaa #}}",
       "notes": "{count, plural, one {yaadannoo #} other {yaadannoowwan #}}",
       "advice": "{count, plural, one {gorsa #} other {gorsaawwan #}}"

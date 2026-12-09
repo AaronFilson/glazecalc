@@ -767,6 +767,7 @@
     "drySgEmpty": "Mauremu akaoma chete ndiwo anoda; mvura inowedzerwa haidi. Nyora kana uchiziva.",
     "drySgNeeded": "Nyora SG yezvinhu zvakaoma kuti uone glaze yakaoma mubhakiti nemvura yebatch nyowani.",
     "estimate": {
+      "sheet": "Fungidziro, {sg}, kubva papepa reruzivo rechinhu chega chega. Chinja kana uchiziva zvakanyanya.",
       "mineral": "Fungidziro, {sg}, kubva pazvinhu zvakaumbwa: density yakayerwa yeminerals dzazvo. Chinja kana uchiziva zvakanyanya.",
       "kind": "Fungidziro, {sg}: feldspars nedongo zvinorema anenge 2.6. Chinja kana uchiziva zvakanyanya.",
       "glass": "Fungidziro, {sg}, yakaverengwa kubva kumaoxide efrit (ndigirazi). Chinja kana uchiziva zvakanyanya.",

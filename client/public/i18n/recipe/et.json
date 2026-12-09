@@ -767,6 +767,7 @@
     "drySgEmpty": "Seda on vaja ainult kuivade masside jaoks, lisatava vee jaoks mitte. Sisestage see, kui teate.",
     "drySgNeeded": "Sisestage kuivade toorainete suhteline tihedus, et näha kuiva glasuuri hulka ämbris ja vett uue segu jaoks.",
     "estimate": {
+      "sheet": "Hinnang, {sg}, iga tooraine tehnilise andmelehe põhjal. Muutke seda, kui teate paremini.",
       "mineral": "Hinnang, {sg}, selle põhjal, millest iga tooraine koosneb: selle mineraali mõõdetud tihedus. Muutke seda, kui teate paremini.",
       "kind": "Hinnang, {sg}: põldpagude ja savide suhteline tihedus on umbes 2,6. Muutke seda, kui teate paremini.",
       "glass": "Hinnang, {sg}, arvutatud frittide oksiidide põhjal (fritid on klaas). Muutke seda, kui teate paremini.",

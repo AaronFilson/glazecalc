@@ -34,6 +34,14 @@
       "title": "Pečenje u jednostavnoj peći",
       "text": "Kupe, Kiln-Sitter i ručni prekidači, sa programima za biskvitno i glazurno pečenje."
     },
+    "clayAndGlazeFit": {
+      "title": "Keramičke mase, sinterovanje i usklađenost glazure",
+      "text": "Skupljanje i dimenzije poklopca, upijanje vode i šolje koje propuštaju, kvarcni prelaz i tamne gline sa gvožđem."
+    },
+    "advice": {
+      "title": "Saveti za glazure",
+      "text": "Praktične radioničke beleške o čestim problemima sa glazurama, plus prostor da sačuvate sopstvene savete kada ste prijavljeni."
+    },
     "learnWithJohnBritt": {
       "title": "Učite uz besplatni kurs glazura Džona Brita",
       "text": "Njegov besplatni video-kurs na YouTube-u, lekciju po lekciju, sa našim vodičima za čitanje i vežbama za isprobavanje u aplikaciji Glazecalc. Na engleskom."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standardne sirovine",
       "text": "Svaka sirovina u biblioteci sa svojom oksidnom analizom, doprinosom Segerovoj formuli i opasnostima."
+    },
+    "clays": {
+      "title": "Standardne gline",
+      "text": "Komercijalne i referentne keramičke mase sa objavljenim skupljanjem, upijanjem vode i rasponima pečenja."
     },
     "famous": {
       "title": "Čuvene glazure",

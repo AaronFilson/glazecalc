@@ -767,6 +767,7 @@
     "drySgEmpty": "Só os pesos secos precisam dela; a água a juntar não. Escreva-a se a souber.",
     "drySgNeeded": "Escreva a densidade das matérias-primas secas para ver o vidrado seco no balde e a água para um novo lote.",
     "estimate": {
+      "sheet": "Uma estimativa, {sg}, a partir da ficha técnica de cada matéria-prima. Altere-a se souber melhor.",
       "mineral": "Uma estimativa, {sg}, a partir daquilo de que cada matéria-prima é feita: a densidade medida do seu mineral. Altere-a se souber melhor.",
       "kind": "Uma estimativa, {sg}: os feldspatos e as argilas têm cerca de 2,6. Altere-a se souber melhor.",
       "glass": "Uma estimativa, {sg}, calculada a partir dos óxidos das fritas (que são vidro). Altere-a se souber melhor.",

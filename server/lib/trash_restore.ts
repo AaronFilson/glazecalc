@@ -14,6 +14,7 @@ import type { UserDocument } from '../models/user.ts';
 export const LABELS: Record<string, string> = {
   additives: 'additive',
   advice: 'advice',
+  clays: 'clay',
   firing: 'firing',
   materials: 'material',
   notes: 'note',
@@ -56,7 +57,9 @@ export const putBackEntry = async (user: UserDocument, entryId: string): Promise
       try {
         // A recipe never comes back shared, whether or not its link was stopped when it went (or one was made
         // since); taken away before it is back, so there is no moment it is both.
-        if (entry.fromCollection === 'recipes') await stopSharing(taken.recordId, ownedBy);
+        if (entry.fromCollection === 'recipes' || entry.fromCollection === 'clays') {
+          await stopSharing(taken.recordId, ownedBy);
+        }
         await Model.collection.insertOne(record);
       } catch (err) {
         // It goes back in the Trash as it was, whatever went wrong, so it is never lost.

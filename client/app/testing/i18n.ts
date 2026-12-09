@@ -23,6 +23,7 @@ import regions from '../../public/i18n/regions/en.json';
 import records from '../../public/i18n/records/en.json';
 import reference from '../../public/i18n/reference/en.json';
 import famous from '../../public/i18n/famous/en.json';
+import clay from '../../public/i18n/clay/en.json';
 
 /** The English files the app loads (client/public/i18n), by the path Transloco asks for. */
 export const ENGLISH: Record<string, Translation> = {
@@ -37,7 +38,8 @@ export const ENGLISH: Record<string, Translation> = {
   'regions/en': regions,
   'records/en': records,
   'reference/en': reference,
-  'famous/en': famous
+  'famous/en': famous,
+  'clay/en': clay
 };
 
 @Injectable()

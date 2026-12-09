@@ -39,7 +39,14 @@
     "materials": "Ábhair chaighdeánacha glónra: anailís agus guaiseacha - Glazecalc",
     "materialInfo": "{name}: anailís ocsaíde agus guaiseacha - Glazecalc",
     "famousGlazes": "Glónraí cáiliúla - Glazecalc",
-    "famousGlaze": "Glónra {name} - Glazecalc"
+    "famousGlaze": "Glónra {name} - Glazecalc",
+    "clays": "Cré-ábhair chaighdeánacha: crapadh, ionsú uisce agus raonta bácála - Glazecalc",
+    "clayInfo": "{name}: crapadh, ionsú uisce agus bileog sonraí teicniúla an chré-ábhair - Glazecalc",
+    "clay": "Créanna agus cré-ábhair - Glazecalc",
+    "shrinkage": "Áireamhán craptha cré agus méideanna clúdaigh - Glazecalc",
+    "vitrification": "Áireamhán gloinithe cré, ionsúcháin trí fhiuchadh agus sainmheáchain sliopa - Glazecalc",
+    "materialsCompare": "Ábhair cheirmeacha agus créanna a chur i gcomparáid taobh le taobh - Glazecalc",
+    "clayAndGlazeFit": "Cré-ábhair, gloiniú agus oiriúint ghlónra - Glazecalc"
   },
   "nav": {
     "skip": "Léim go dtí an phríomhchuid",
@@ -54,6 +61,7 @@
     "notes": "Nótaí",
     "advice": "Comhairle",
     "guides": "Treoirleabhair",
+    "clays": "Créanna",
     "about": "Faoin aip",
     "account": "Cuntas",
     "trialAccount": "Triail",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} i leabharlann chaighdeánach Glazecalc d’ábhair ghlónra: a anailís ocsaíde, a rannchuidiú le foirmle Seger, cailliúint ar adhaint agus guaiseacha.",
     "famousGlazes": "Glónraí cáiliúla ó gach cearn den domhan: oideas traidisiúnta nó anailís stairiúil gach glónra, a fhoirmle Seger, agus leagan as ábhair áitiúla.",
     "famousGlaze": "Glónra {name} ({native}): a oideas traidisiúnta nó a anailís stairiúil, a bhácáil, a fhoirmle Seger agus a fhoinsí, agus leagan as na hábhair a dhíoltar san áit a bhfuil tú.",
+    "clays": "Cré-ábhair agus sliopaí tráchtála ó dhéantóirí ar fud an domhain: crapadh, ionsú uisce, raonta bácála, forbairt theirmeach agus sonraí bunúsacha TDS.",
+    "clayInfo": "{name}: crapadh, ionsú uisce, raon bácála agus nótaí cré-ábhair ó bhileog sonraí teicniúla i leabharlann créanna caighdeánacha Glazecalc.",
+    "shrinkage": "Áireamhán craptha cré saor in aisce do photadóirí: tiontaigh toisí fliucha go toisí bácáilte, ríomh méideanna caite ar roth agus clúdaigh le bearna.",
+    "vitrification": "Seiceáil gloiniú cré agus mugaí a shileann: ionsú uisce trí fhiuchadh, crapadh SHAB, póiriúlacht ASTM C373, toirtdlús agus sainmheáchan sliopa.",
+    "materialsCompare": "Cuir amhábhair cheirmeacha agus créanna i gcomparáid: crapadh, ionsú, plaisteacht, méid cáithníní, dlús, ocsaídí agus caillteanas ar adhaint.",
+    "clayAndGlazeFit": "Treoirleabhar soiléir ar chrapadh cré, gloiniú, mugaí a shileann, tástálacha snáithlíonraithe (BWIW agus IWCT) agus bácáil cré dorcha.",
     "imageAlt": "Lógó Glazecalc agus a cheannteideal, ceimic ghlónra saor in aisce do photadóirí, taobh le grianghraf de phacaí cón bácáilte."
   },
   "notices": {

@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# resoo} other {# resooji}}",
       "materials": "{count, plural, one {# kuutorgal} other {# kuutorɗe}}",
       "additives": "{count, plural, one {# ɓeydittaare} other {# ɓeyditte}}",
+      "clays": "{count, plural, one {# loopal} other {# loope}}",
       "firing": "{count, plural, one {# binndol wulde} other {# binndi wulde}}",
       "notes": "{count, plural, one {# binndol kaye} other {# binndi kaye}}",
       "advice": "{count, plural, one {# wasiya} other {# wasiyaaji}}"

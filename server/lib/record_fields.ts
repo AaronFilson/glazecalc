@@ -60,9 +60,41 @@ export const RECORD_FIELDS = {
       'loi',
       'molecularweight',
       'equivalent',
-      'formulaweight'
+      'formulaweight',
+      'traits',
+      'sheet'
     ],
     required: ['name', 'fields', 'formulaweight', 'loi', 'molecularweight', 'percentmole', 'equivalent']
+  },
+  clays: {
+    fields: [
+      'name',
+      'date',
+      'notes',
+      'kind',
+      'bodyClass',
+      'forming',
+      'standardUuid',
+      'firedAt',
+      'color',
+      'grog',
+      'highIronOrMn',
+      'sheet',
+      'wak',
+      'analysis',
+      'targets',
+      'bars',
+      'materials',
+      'additives',
+      'water',
+      'sgTarget',
+      'slipSteps',
+      'baseClay',
+      'manufacturer',
+      'region',
+      'aliases'
+    ],
+    required: ['name']
   },
   notes: {
     fields: ['title', 'content', 'relatedCollection', 'relatedId'],

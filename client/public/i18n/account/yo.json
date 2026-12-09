@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {ìlànà #}}",
       "materials": "{count, plural, other {ohun èlò #}}",
       "additives": "{count, plural, other {ohun àfikún #}}",
+      "clays": "{count, plural, other {amọ̀ #}}",
       "firing": "{count, plural, other {àkọsílẹ̀ ìsun #}}",
       "notes": "{count, plural, other {àkọsílẹ̀ ìwé #}}",
       "advice": "{count, plural, other {ìmọ̀ràn #}}"

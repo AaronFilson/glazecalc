@@ -767,6 +767,7 @@
     "drySgEmpty": "Obuzito obukalu bwokka bwe bugyetaaga; amazzi ag’okugattako tegagyetaaga. Gikube bw’oba ogimanyi.",
     "drySgNeeded": "Kuba SG y’ebikozesebwa ebikalu olabe glaze enkalu eri mu ndobo n’amazzi ku lw’ekitabule ekipya.",
     "estimate": {
+      "sheet": "Ekiteeberezo, {sg}, okuva ku lupapula lw’ebipimo olwa buli kikozesebwa. Kikyuse bw’oba omanyi obulungi.",
       "mineral": "Ekiteeberezo, {sg}, okuva ku buli kikozesebwa kye kikolebwamu: obukwafu bw’ejjinja lyakyo obupimiddwa. Kikyuse bw’oba omanyi obulungi.",
       "kind": "Ekiteeberezo, {sg}: feldspars n’amabumba bipima kumpi 2.6. Kikyuse bw’oba omanyi obulungi.",
       "glass": "Ekiteeberezo, {sg}, ekibaliddwa okuva mu okisayidi za frits (ziri ndabirwamu). Kikyuse bw’oba omanyi obulungi.",

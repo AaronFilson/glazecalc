@@ -767,6 +767,7 @@
     "drySgEmpty": "Ny lanja maina ihany no mila azy; ny rano ampiana tsy mila. Soraty izy raha fantatrao.",
     "drySgNeeded": "Soraty ny SG an’ny akora maina mba hahitana ny émail maina ao anaty siny sy ny rano ho an’ny andiany vaovao.",
     "estimate": {
+      "sheet": "Tombana, {sg}, avy amin’ny taratasy angonan’ny akora tsirairay. Ovay izy raha fantatrao tsara kokoa.",
       "mineral": "Tombana, {sg}, avy amin’izay mahaforona ny akora tsirairay: ny hakitroky ny mineraly ao aminy voarefy. Ovay izy raha fantatrao tsara kokoa.",
       "kind": "Tombana, {sg}: milanja eo amin’ny 2.6 eo ny feldspath sy tanimanga. Ovay izy raha fantatrao tsara kokoa.",
       "glass": "Tombana, {sg}, nokajiana avy amin’ny ôksidan’ny fritte (fitaratra izy ireo). Ovay izy raha fantatrao tsara kokoa.",

@@ -39,7 +39,14 @@
     "materials": "Materyèl emay estanda: analiz ak danje - Glazecalc",
     "materialInfo": "{name}: analiz oksid ak danje - Glazecalc",
     "famousGlazes": "Emay selèb - Glazecalc",
-    "famousGlaze": "Emay {name} - Glazecalc"
+    "famousGlaze": "Emay {name} - Glazecalc",
+    "clays": "Kò ajil estanda: retresisman, absòpsyon ak entèval kwison - Glazecalc",
+    "clayInfo": "{name}: retresisman, absòpsyon ak TDS kò ajil - Glazecalc",
+    "clay": "Ajil ak kò ajil - Glazecalc",
+    "shrinkage": "Kalkilatè retresisman ajil ak dimansyon kouvèti - Glazecalc",
+    "vitrification": "Kalkilatè vitrifikasyon ajil, absòpsyon bouyi ak SG slip - Glazecalc",
+    "materialsCompare": "Konpare materyèl seramik ak ajil kòt a kòt - Glazecalc",
+    "clayAndGlazeFit": "Kò ajil, vitrifikasyon ak adaptasyon emay - Glazecalc"
   },
   "nav": {
     "skip": "Ale dirèkteman nan kontni an",
@@ -54,6 +61,7 @@
     "notes": "Nòt",
     "advice": "Konsèy",
     "guides": "Gid",
+    "clays": "Ajil",
     "about": "Sou",
     "account": "Kont",
     "trialAccount": "Kont esè",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} nan bibliyotèk estanda materyèl emay Glazecalc la: analiz oksid li, kontribisyon fòmil inite li, pèt nan dife ak danje li yo.",
     "famousGlazes": "Emay selèb toupatou nan mond lan: resèt tradisyonèl oswa analiz istorik chak emay, fòmil inite li, ak yon vèsyon ak materyèl ki vann kote ou ye a.",
     "famousGlaze": "Emay {name} ({native}): resèt tradisyonèl oswa analiz istorik li, kwison, fòmil inite ak sous yo, ak yon vèsyon ak materyèl ki vann kote ou ye a.",
+    "clays": "Kò ajil komèsyal ak ajil likid soti nan fabrikan toupatou: retresisman, absòpsyon dlo, entèval kwison, ekspansyon tèmik ak done TDS.",
+    "clayInfo": "{name}: done TDS prensipal pou retresisman, absòpsyon dlo, entèval kwison ak nòt kò ajil nan bibliyotèk ajil estanda Glazecalc la.",
+    "shrinkage": "Kalkilatè retresisman ajil gratis pou potye: konvèti mezi mouye an kwit, kalkile dimansyon tou ak kouvèti ak espas lib.",
+    "vitrification": "Verifye vitrifikasyon ajil ak tas ki swinte: kalkile absòpsyon bouyi, retresisman SHAB, powozite ASTM C373, dansite ak SG ajil likid.",
+    "materialsCompare": "Konpare matyè premyè seramik ak ajil kòt a kòt: retresisman, absòpsyon, plastisite, gwosè grenn, dansite, oksid ak pèt nan dife (LOI).",
+    "clayAndGlazeFit": "Gid senp sou retresisman ajil, vitrifikasyon, tas ki swinte, tès chòk tèmik (BWIW ak IWCT) ak kwit ajil fonse ki gen fè oswa manganèz.",
     "imageAlt": "Logo Glazecalc la ak tit li, chimi emay gratis pou potye, bò kote yon foto gwoup kòn ki kwit."
   },
   "notices": {

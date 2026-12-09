@@ -34,6 +34,14 @@
       "title": "Apdedzināšana vienkāršā krāsnī",
       "text": "Konusi, Kiln-Sitter un manuālie slēdži, kā arī biskvīta un glazūras apdedzināšanas programmas."
     },
+    "clayAndGlazeFit": {
+      "title": "Māla masas, saķepšana un glazūras saderība",
+      "text": "Rukums un vāku izmēri, ūdens uzsūktspēja un sūcošas krūzes, kvarca pārvērtība un tumšie dzelzs māli."
+    },
+    "advice": {
+      "title": "Glazūru padomi",
+      "text": "Praktiskas darbnīcas piezīmes par biežākajām glazūru problēmām, kā arī vieta savu padomu saglabāšanai pēc pierakstīšanās."
+    },
     "learnWithJohnBritt": {
       "title": "Mācieties ar Džona Brita (John Britt) bezmaksas glazūru kursu",
       "text": "Viņa bezmaksas video kurss pakalpojumā YouTube pa nodaļām ar mūsu ceļvežiem lasīšanai un vingrinājumiem, ko izmēģināt Glazecalc. Angļu valodā."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standarta izejvielas",
       "text": "Katra bibliotēkas izejviela ar oksīdu analīzi, devumu Zēgera formulā un apdraudējumiem."
+    },
+    "clays": {
+      "title": "Standarta māli",
+      "text": "Komerciālas un etalona keramikas masas ar publicētu rukumu, ūdens uzsūktspēju un apdedzināšanas diapazoniem."
     },
     "famous": {
       "title": "Slavenas glazūras",

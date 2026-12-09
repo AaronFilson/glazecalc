@@ -34,6 +34,14 @@
       "title": "Wypał w prostym piecu",
       "text": "Stożki, wyłączniki stożkowe Kiln-Sitter i ręczne regulatory mocy, z programami wypału biskwitowego i wypału szkliwa."
     },
+    "clayAndGlazeFit": {
+      "title": "Masy ceramiczne, spiekanie i dopasowanie szkliwa",
+      "text": "Skurcz i dobór wymiarów pokrywek, nasiąkliwość i przeciekające kubki, inwersja kwarcu oraz ciemne gliny żelazowe."
+    },
+    "advice": {
+      "title": "Porady o szkliwach",
+      "text": "Praktyczne uwagi pracowniane o częstych wadach szkliw oraz miejsce na zapisywanie własnych wskazówek po zalogowaniu."
+    },
     "learnWithJohnBritt": {
       "title": "Nauka z bezpłatnym kursem szkliw Johna Britta",
       "text": "Jego bezpłatny kurs wideo na YouTube, lekcja po lekcji, z naszymi poradnikami do przeczytania i ćwiczeniami do wypróbowania w Glazecalc. Po angielsku."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Surowce standardowe",
       "text": "Każdy surowiec z biblioteki wraz ze składem tlenkowym, udziałem we wzorze Segera i zagrożeniami."
+    },
+    "clays": {
+      "title": "Gliny standardowe",
+      "text": "Handlowe i referencyjne masy ceramiczne z podanym skurczem, nasiąkliwością i zakresami wypału."
     },
     "famous": {
       "title": "Słynne szkliwa",

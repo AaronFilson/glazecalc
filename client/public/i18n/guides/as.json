@@ -34,6 +34,14 @@
       "title": "এটা সাধাৰণ kiln ত firing",
       "text": "cones, kiln sitters আৰু manual switches, bisque আৰু glaze firings ৰ schedules সহ।"
     },
+    "clayAndGlazeFit": {
+      "title": "মাটিৰ বডি, ভিট্ৰিফিকেচন আৰু গ্লেজৰ খাপ খোৱা",
+      "text": "সংকোচন আৰু ঢাকনিৰ জোখ নিৰ্ধাৰণ, পানী শোষণ আৰু পানী নিগৰা মগ, কোৱাৰ্টজ ইনভাৰ্চন, আৰু ডাঠ লোহাযুক্ত মাটি।"
+    },
+    "advice": {
+      "title": "গ্লেজৰ পৰামৰ্শ",
+      "text": "সাধাৰণ গ্লেজ সমস্যাৰ ওপৰত ব্যৱহাৰিক ষ্টুডিঅ’ টোকা, লগতে ছাইন ইন কৰি থাকোঁতে আপোনাৰ নিজৰ টিপছ সংৰক্ষণ কৰাৰ ঠাই।"
+    },
     "learnWithJohnBritt": {
       "title": "John Britt ৰ বিনামূলীয়া glaze course ৰ সৈতে শিকক",
       "text": "YouTube ত তেওঁৰ বিনামূলীয়া ভিডিও course, এটা এটা unit কৈ, আমাৰ গাইড পঢ়াৰ আৰু Glazecalc ত চেষ্টা কৰিবলগীয়া অনুশীলনসহ। ইংৰাজীত।"
@@ -53,6 +61,10 @@
     "materials": {
       "title": "standard materials",
       "text": "library ৰ প্ৰতিটো material, ইয়াৰ oxide analysis, unity formula ত অৱদান আৰু বিপদ সহ।"
+    },
+    "clays": {
+      "title": "মানক মাটি",
+      "text": "প্ৰকাশিত সংকোচন, পানী শোষণ আৰু পোৰাৰ পৰিসৰসহ বাণিজ্যিক আৰু উল্লেখ্য মাটিৰ বডিসমূহ।"
     },
     "famous": {
       "title": "বিখ্যাত glazes",

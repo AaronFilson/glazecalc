@@ -34,6 +34,14 @@
       "title": "Polttaminen yksinkertaisessa keramiikkauunissa",
       "text": "Keilat, Kiln-Sitter-keilakatkaisimet ja käsisäätöiset kytkimet sekä polttokäyrät raakapolttoon ja lasituspolttoon."
     },
+    "clayAndGlazeFit": {
+      "title": "Savimassat, sintraantuminen sekä lasitteen ja massan yhteensopivuus",
+      "text": "Kutistuma ja kansien mitoitus, vedenimukyky ja vuotavat mukit, kvartsin muutos sekä tummat rautasavet."
+    },
+    "advice": {
+      "title": "Lasiteneuvot",
+      "text": "Käytännön pajamuistiinpanoja tavallisista lasitevirheistä sekä tilaa omien vinkkien tallentamiseen kirjautuneena."
+    },
     "learnWithJohnBritt": {
       "title": "Opi John Brittin ilmaisella lasitekurssilla",
       "text": "Hänen ilmainen videokurssinsa YouTubessa jakso jaksolta, Glazecalcin oppaat luettaviksi ja harjoitukset kokeiltaviksi Glazecalcissa. Englanniksi."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Vakioraaka-aineet",
       "text": "Jokainen kirjaston raaka-aine oksidianalyyseineen, osuuksineen Segerin kaavassa ja vaaroineen."
+    },
+    "clays": {
+      "title": "Vakiosavet",
+      "text": "Kaupalliset ja vertailusavimassat julkaistuine kutistuma-, vedenimukyky- ja polttoaluetietoineen."
     },
     "famous": {
       "title": "Kuuluisat lasitteet",

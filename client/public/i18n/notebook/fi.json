@@ -29,6 +29,10 @@
         "title": "Raaka-aineet",
         "text": "Lisää omia raaka-aineita kemiallisesta kaavasta tai toimittajan analyysistä."
       },
+      "clay": {
+        "title": "Savet ja massat",
+        "text": "Seuraa pussitettuja pajasavia, kutistumaa, keittokokeita, sintraantumistankoja, savimassareseptejä ja valusavia."
+      },
       "additive": {
         "title": "Lisäaineet ja väriaineet",
         "text": "Pidä tallessa väriaineet ja opalisoivat aineet, jotka lisätään pohjalasitteeseen."
@@ -135,6 +139,7 @@
       "recipes": "Resepti",
       "materials": "Raaka-aine",
       "additives": "Lisäaine",
+      "clays": "Savi",
       "notes": "Muistiinpano",
       "firing": "Polttopäiväkirja",
       "advice": "Neuvo",

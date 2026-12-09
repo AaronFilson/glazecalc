@@ -34,6 +34,14 @@
       "title": "Kiln mu hye a ɛnyɛ den",
       "text": "Cones, kiln sitters ne nsa-no-ano switches, ne nhyehyɛeɛ ma bisque ne glaze hye."
     },
+    "clayAndGlazeFit": {
+      "title": "Dɔteɛ ahodoɔ, vitrification ne glaze fit",
+      "text": "Ntwetweɛ ne mmuasoɔ kɛseɛ, nsuo-twe ne kɔɔpo a ɛtu nsuo, quartz inversion ne dadeɛ dɔteɛ tuntum."
+    },
+    "advice": {
+      "title": "Glaze ho afotusɛm",
+      "text": "Adwumayɛ-bea nsɛm pa wɔ glaze ɔhaw a ɛtaa ba ho, ne baabi a wobɛsie w’ankasa afotusɛm bere a wokɔ mu."
+    },
     "learnWithJohnBritt": {
       "title": "Sua adeɛ wɔ John Britt glaze adesua a ɛyɛ kwa mu",
       "text": "Ne video adesua a ɛyɛ kwa wɔ YouTube, asɛmpɔw biara, ne yɛn akwankyerɛ a wobɛkenkan ne nsɔhwɛ a wobɛyɛ wɔ Glazecalc mu. Wɔ Borɔfo mu."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standard nneɛma",
       "text": "Adeɛ biara a ɛwɔ nneɛma kora-bea no mu ne n’oxide nhwehwɛmu, unity formula mmoa ne asiane ahodoɔ."
+    },
+    "clays": {
+      "title": "Standard dɔteɛ ahodoɔ",
+      "text": "Aguadie ne nhwɛsoɔ dɔteɛ ahodoɔ a wɔatintim ntwetweɛ, nsuo-twe ne ogya-hye ntam."
     },
     "famous": {
       "title": "Glaze ahodoɔ a agye din",

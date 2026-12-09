@@ -9,6 +9,8 @@
 // JSON text. Nothing a caller sends is stored.
 import * as z from 'zod';
 import type { McpServer } from '@modelcontextprotocol/server';
+import body from '../../../lib/body/index.js';
+import type { BodyClass, DataSheet, FormingMethod } from '../../../lib/body/index.js';
 import chemistry from '../../../lib/chemistry/index.js';
 import cones from '../../../lib/cones/index.js';
 import firingLib from '../../../lib/cones/firing.js';
@@ -37,11 +39,15 @@ import {
 } from '../common.ts';
 import {
   findAdditive,
+  findClay,
   findMaterial,
+  nameKey,
   oxidesOf,
   searchLibrary,
+  standardClays,
   standardMaterials,
-  type LibraryRecord
+  type LibraryRecord,
+  type StandardClayRecord
 } from '../library.ts';
 import { chemistryText, recipeText } from '../words.ts';
 import { allows } from '../../lib/scopes.ts';
@@ -88,6 +94,8 @@ export const materialOut = (record: LibraryRecord) => ({
   ...(record.manufacturer && { manufacturer: record.manufacturer }),
   ...(record.soluble && { soluble: true }),
   ...(record.hazards && { hazards: record.hazards }),
+  ...(record.traits?.materialClass && { materialClass: record.traits.materialClass }),
+  ...(record.sheet && { sheet: record.sheet }),
   ...(record.notes?.length && { notes: record.notes }),
   ...(record.source && { source: record.source })
 });
@@ -824,6 +832,240 @@ export const registerPublicTools = (server: McpServer, caller: Caller): void => 
         return ok(solvedOut(solved, lang, at.band === 'top'));
       }, lang);
     }
+  );
+
+  server.registerTool(
+    'search_clays',
+    {
+      title: 'Search standard clay bodies',
+      description:
+        'Searches Glazecalc’s standard catalog of commercial and reference clay bodies (from manufacturer technical data sheets) by name, brand, code, body class, firing band, or region.',
+      inputSchema: z.object({
+        query: z.string().max(100).optional().describe('Words to match in clay name, brand, aliases, color, or grog.'),
+        bodyClass: z
+          .enum(body.BODY_CLASSES.map((c) => c.value) as [BodyClass, ...BodyClass[]])
+          .optional()
+          .describe('Filter by body class (e.g. stoneware, porcelain, terra cotta).'),
+        region: z.string().max(16).optional().describe('Region code such as US, CA, UK, DE, FR, JP, AU, KR, BR, TR.'),
+        limit: z.number().int().min(1).max(50).optional().describe('How many matches to return (default 20).')
+      }),
+      annotations: READ_ONLY
+    },
+    async ({ query, bodyClass, region, limit }) =>
+      guarded(async () => {
+        const words = query ? nameKey(query).split(' ').filter(Boolean) : [];
+        const regionUpper = region?.trim().toUpperCase();
+        const matches = standardClays().filter((c: StandardClayRecord) => {
+          if (bodyClass && c.bodyClass !== bodyClass) return false;
+          if (regionUpper && !(c.region ?? []).some((r) => r.toUpperCase() === regionUpper)) return false;
+          if (!words.length) return true;
+          const hay = nameKey(
+            [c.name, c.slug, c.manufacturer, ...(c.aliases ?? []), c.color, c.grog, ...(c.region ?? [])]
+              .filter(Boolean)
+              .join(' ')
+          );
+          return words.every((w) => hay.includes(w));
+        });
+        const cap = limit ?? 20;
+        return ok({
+          total: matches.length,
+          clays: matches.slice(0, cap).map((c) => ({
+            name: c.name,
+            slug: c.slug,
+            lang: c.lang ?? 'en',
+            ...(c.manufacturer && { manufacturer: c.manufacturer }),
+            ...(c.bodyClass && { bodyClass: c.bodyClass }),
+            ...(c.region?.length && { regions: c.region }),
+            ...(c.firedAt && { firedAt: c.firedAt }),
+            ...(c.sheet && { sheet: c.sheet })
+          }))
+        });
+      })
+  );
+
+  server.registerTool(
+    'get_clay',
+    {
+      title: 'Get a standard clay body',
+      description:
+        'Returns full published technical data for a standard commercial or reference clay body by slug, name, or alias, including multi-cone shrinkage/absorption readings, WAK, oxide analysis if published, and TDS citation.',
+      inputSchema: z.object({
+        clay: z.string().min(1).max(120).describe('Slug, name, or alias from search_clays.')
+      }),
+      annotations: READ_ONLY
+    },
+    async ({ clay }) =>
+      guarded(async () => {
+        const found = findClay(clay);
+        if (!found) {
+          throw new ToolProblem(`No standard clay matching "${clay}". Use search_clays to find one.`);
+        }
+        return ok({
+          ...found,
+          disclaimer:
+            'Published manufacturer values are typical test figures and vary from batch to batch. Confirm shrinkage and water absorption with your own studio test bars.'
+        });
+      })
+  );
+
+  server.registerTool(
+    'analyze_body',
+    {
+      title: 'Analyze a clay body or slip recipe',
+      description:
+        'Calculates fired oxide percentages, alumina-unity formula, SiO2:Al2O3 ratio, LOI, plastic vs. non-plastic vs. silica makeup, and body-formulation checks for a clay body or slip recipe.',
+      inputSchema: z.object({
+        lines: linesArg,
+        bodyClass: z.enum(body.BODY_CLASSES.map((c) => c.value) as [BodyClass, ...BodyClass[]]).optional(),
+        forming: z.enum(body.FORMING_METHODS.map((f) => f.value) as [FormingMethod, ...FormingMethod[]]).optional(),
+        isCastingSlip: z.boolean().optional(),
+        dryingShrinkage: z.number().min(0).max(30).optional(),
+        language: languageArg
+      }),
+      annotations: READ_ONLY
+    },
+    async ({ lines, bodyClass, forming, isCastingSlip, dryingShrinkage, language }) => {
+      const lang = languageOf(language);
+      return guarded(async () => {
+        const resolved = resolveLines(lines);
+        const calc = body.calculateBody(resolved.map((line) => ({ material: line, amount: Number(line.amount) || 0 })));
+        const makeup = body.bodyMakeup(
+          resolved.map((line) => ({ material: line as unknown as Record<string, unknown>, amount: line.amount }))
+        );
+        const checks = body.bodyChecks({
+          bodyClass,
+          forming,
+          isCastingSlip,
+          expansion: calc.expansion,
+          makeup,
+          dryingShrinkage: dryingShrinkage ?? null
+        });
+        return ok({
+          firedAnalysis: roundAll(calc.analysis, 2),
+          silicaToAlumina: calc.siAlRatio === null ? null : rounded(calc.siAlRatio, 2),
+          loi: rounded(calc.loi, 2),
+          ironTitania: rounded(calc.ironTitania, 2),
+          expansion: calc.expansion === null ? null : rounded(calc.expansion, 2),
+          makeup,
+          checks: checks.map((c) => ({ code: c.code, text: chemistryText(c, lang) })),
+          warnings: calc.warningCodes.map((w) => ({ code: w.code, text: chemistryText(w, lang) }))
+        });
+      }, lang);
+    }
+  );
+
+  server.registerTool(
+    'compare_materials',
+    {
+      title: 'Compare raw ceramic materials side by side',
+      description:
+        'Compares 2 to 4 standard raw ceramic materials side by side across published physical data sheet fields (shrinkage, absorption, water of plasticity, particle size) and oxide analysis.',
+      inputSchema: z.object({
+        materials: z.array(z.string().min(1).max(120)).min(2).max(4).describe('2 to 4 material names or aliases.')
+      }),
+      annotations: READ_ONLY
+    },
+    async ({ materials }) =>
+      guarded(async () => {
+        const found: LibraryRecord[] = [];
+        const missing: string[] = [];
+        for (const name of materials) {
+          const hit = findMaterial(name);
+          if (hit) found.push(hit);
+          else missing.push(name);
+        }
+        if (missing.length) {
+          throw new ToolProblem(`Not in the standard material library: ${missing.join(', ')}.`);
+        }
+        const sheetRecords = found.map((m) => ({ sheet: m.sheet as DataSheet | undefined }));
+        return ok({
+          materials: found.map((m) => ({
+            name: m.name,
+            ...(m.traits?.materialClass && { materialClass: m.traits.materialClass })
+          })),
+          cones: body.sheetCones(sheetRecords),
+          sheetComparison: body.compareSheets(sheetRecords),
+          oxideComparison: body.compareAnalyses(found)
+        });
+      })
+  );
+
+  server.registerTool(
+    'calculate_test_bar',
+    {
+      title: 'Calculate SHAB test bar, sizing, and casting slip SG',
+      description:
+        'Computes drying/firing/total shrinkage, water absorption, apparent porosity, bulk density, and warpage from SHAB/ASTM C373 test bar measurements, plus optional wet/fired throwing & lid sizes and casting slip water/SG.',
+      inputSchema: z.object({
+        mark: z.number().positive().optional().describe('Stamped wet mark length (mm).'),
+        dry: z.number().positive().optional().describe('Dry mark length (mm).'),
+        fired: z.number().positive().optional().describe('Fired mark length (mm).'),
+        firedWeight: z.number().positive().optional().describe('Fired dry weight (g).'),
+        soakedWeight: z.number().positive().optional().describe('Boiled/soaked weight (g).'),
+        suspendedWeight: z.number().nonnegative().optional().describe('Weight suspended in water (g).'),
+        span: z.number().positive().optional(),
+        bow: z.number().optional(),
+        sag: z.number().optional(),
+        targetFiredSize: z.number().positive().optional().describe('Desired fired dimension to convert to wet size.'),
+        lidClearance: z.number().nonnegative().optional().describe('Optional lid fired clearance gap.'),
+        targetSlipSg: z.number().min(1.05).max(2.1).optional().describe('Target casting slip specific gravity.'),
+        solidsSg: z.number().min(2.0).max(3.5).optional().describe('Dry clay solids SG (default 2.6).')
+      }),
+      annotations: READ_ONLY
+    },
+    async ({
+      mark,
+      dry,
+      fired,
+      firedWeight,
+      soakedWeight,
+      suspendedWeight,
+      span,
+      bow,
+      sag,
+      targetFiredSize,
+      lidClearance,
+      targetSlipSg,
+      solidsSg
+    }) =>
+      guarded(async () => {
+        const bar = body.barResults({
+          mark,
+          dry,
+          fired,
+          firedWeight,
+          soakedWeight,
+          suspendedWeight,
+          span,
+          bow,
+          sag
+        });
+        const shrink = bar.totalShrinkage;
+        const sizing =
+          targetFiredSize !== undefined && shrink !== undefined
+            ? {
+                wetSize: body.wetFromFired(targetFiredSize, shrink),
+                ...(lidClearance !== undefined && {
+                  lid: body.lidWetSizes({
+                    targetFired: targetFiredSize,
+                    clearance: lidClearance,
+                    totalShrinkagePct: shrink
+                  })
+                })
+              }
+            : undefined;
+        const slip =
+          targetSlipSg !== undefined
+            ? {
+                waterPer100gDry: body.waterPer100(targetSlipSg, solidsSg ?? 2.6)
+              }
+            : undefined;
+        return ok({
+          bar,
+          ...(sizing && { sizing }),
+          ...(slip && { slip })
+        });
+      })
   );
 };
 

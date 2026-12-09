@@ -767,6 +767,7 @@
     "drySgEmpty": "Yalnız quru çəkilər ona ehtiyac duyur; əlavə olunacaq su yox. Bilirsinizsə yazın.",
     "drySgNeeded": "Vedrədəki quru şiri və yeni qarışıq üçün suyu görmək üçün quru xammalların SG-sini yazın.",
     "estimate": {
+      "sheet": "Hər xammalın texniki məlumat vərəqindən təxmin, {sg}. Daha dəqiq bilirsinizsə dəyişin.",
       "mineral": "Hər xammalın nədən ibarət olduğundan təxmin, {sg}: onun mineralının ölçülmüş sıxlığı. Daha dəqiq bilirsinizsə dəyişin.",
       "kind": "Təxmin, {sg}: çöl şpatları və gillərin çəkisi təxminən 2,6-dır. Daha dəqiq bilirsinizsə dəyişin.",
       "glass": "Frittaların oksidlərindən hesablanmış təxmin, {sg} (onlar şüşədir). Daha dəqiq bilirsinizsə dəyişin.",

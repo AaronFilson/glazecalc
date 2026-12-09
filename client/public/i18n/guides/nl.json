@@ -34,6 +34,14 @@
       "title": "Een eenvoudige oven stoken",
       "text": "Kegels, kiln sitters en handbediende schakelaars, met stookschema’s voor de biscuitstook en de glazuurstook."
     },
+    "clayAndGlazeFit": {
+      "title": "Kleimassa’s, dichtsinteren en glazuurpassing",
+      "text": "Krimp en dekselmaten, waterabsorptie en zwetende mokken, kwartssprong en donkere ijzerkleien."
+    },
+    "advice": {
+      "title": "Glazuuradvies",
+      "text": "Praktische ateliernotities over veelvoorkomende glazuurproblemen, plus ruimte om uw eigen tips op te slaan wanneer u bent ingelogd."
+    },
     "learnWithJohnBritt": {
       "title": "Leren met de gratis glazuurcursus van John Britt",
       "text": "Zijn gratis videocursus op YouTube, les voor les, met onze gidsen om te lezen en oefeningen om in Glazecalc te doen. In het Engels."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standaardgrondstoffen",
       "text": "Elke grondstof in de bibliotheek met oxideanalyse, bijdrage aan de Segerformule en gevaren."
+    },
+    "clays": {
+      "title": "Standaardkleien",
+      "text": "Commerciële en referentiekleimassa’s met gepubliceerde krimp, waterabsorptie en stookbereiken."
     },
     "famous": {
       "title": "Beroemde glazuren",

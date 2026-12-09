@@ -29,6 +29,10 @@
         "title": "Madeyên xav",
         "text": "Madeyên xav ên xwe lê zêde bikin, ji formûleke kîmyewî an analîza dabînkerekî."
       },
+      "clay": {
+        "title": "Herî û laşên heriyê",
+        "text": "Heriyên atolyeyê yên di kîsan de, biçûkbûn, ceribandinên kelandinê, şivikên camîbûnê, reçeteyên laşê heriyê û heriyên avî yên qalibê bişopînin."
+      },
       "additive": {
         "title": "Lêzêde û rengdêr",
         "text": "Rengdêr û neşefafkerên ku hûn li ser glazeyeke bingehîn zêde dikin biparêzin."
@@ -135,6 +139,7 @@
       "recipes": "Reçete",
       "materials": "Made",
       "additives": "Lêzêde",
+      "clays": "Herî",
       "notes": "Têbînî",
       "firing": "Tomara pêjandinê",
       "advice": "Şîret",

@@ -5,12 +5,14 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, TranslocoService, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { map } from 'rxjs';
+import { MATERIAL_CLASSES, SHEET_FIELDS, optionLabel } from '../../../../lib/body';
 import { OXIDE_GROUPS, formatFormula, materialWeights, oxidesGivenIn } from '../../../../lib/chemistry';
 import type { MaterialWeights } from '../../../../lib/chemistry';
 import { AuthService } from '../../core/auth.service';
 import { Material } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { ShelfService } from '../../core/shelf.service';
+import { isClayScopeTranslated } from '../../i18n/clay-i18n';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
 import { fixed, listOf, upTo } from '../../shared/format';
@@ -123,6 +125,10 @@ const NO_FLUX_NOTES = {
       <dl class="facts">
         <dt>{{ t('reference.material.kind') }}</dt>
         <dd>{{ kind() }}</dd>
+        @if (showClaySheet() && materialClassLabel(); as clsLabel) {
+          <dt>{{ t('clay.materialSheet.classLabel') }}</dt>
+          <dd>{{ clsLabel }}</dd>
+        }
         @if (status()) {
           <dt>{{ t('reference.material.status') }}</dt>
           <dd>{{ status() }}</dd>
@@ -279,6 +285,44 @@ const NO_FLUX_NOTES = {
       }
     </section>
 
+    @if (showClaySheet() && (sheetRows().length || firedRows().length)) {
+      <section class="panel" aria-labelledby="physical-sheet">
+        <h2 id="physical-sheet">{{ t('clay.materialSheet.heading') }}</h2>
+        @if (sheetRows().length) {
+          <dl class="facts">
+            @for (row of sheetRows(); track row.field) {
+              <dt>{{ row.label }}</dt>
+              <dd>{{ row.value }}</dd>
+            }
+          </dl>
+        }
+        @if (firedRows().length) {
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">{{ t('clay.sheet.cone') }}</th>
+                  <th scope="col" class="num">{{ t('clay.sheet.firingShrinkage') }}</th>
+                  <th scope="col" class="num">{{ t('clay.sheet.totalShrinkage') }}</th>
+                  <th scope="col" class="num">{{ t('clay.sheet.absorption') }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                @for (row of firedRows(); track row.label) {
+                  <tr>
+                    <th scope="row">{{ row.label }}</th>
+                    <td class="num">{{ row.firingShrinkage }}</td>
+                    <td class="num">{{ row.totalShrinkage }}</td>
+                    <td class="num">{{ row.absorption }}</td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        }
+      </section>
+    }
+
     <section class="panel" aria-labelledby="hazards">
       <h2 id="hazards">{{ t('reference.material.hazardsHeading') }}</h2>
       @if (lead()) {
@@ -310,6 +354,11 @@ const NO_FLUX_NOTES = {
           >{{ t('reference.material.useLink') }}</a
         >
         <a class="btn btn-light border all-link" routerLink="/materials">{{ t('reference.material.allLink') }}</a>
+        @if (showClaySheet()) {
+          <a class="btn btn-light border all-link" routerLink="/materials/compare" [queryParams]="{ m: slug() }">{{
+            t('clay.materialSheet.compareLink')
+          }}</a>
+        }
         @if (auth.shownSession()) {
           <button
             id="material-on-shelf"
@@ -450,6 +499,37 @@ export class MaterialInfoPage {
     return FAMOUS_BY_MATERIAL[this.slug()] ?? [];
   });
   protected readonly regions = computed(() => listOf(this.material().region ?? [], 'unit'));
+  protected readonly showClaySheet = computed(() => isClayScopeTranslated(this.language));
+  protected readonly materialClassLabel = computed(() => {
+    const cls = this.material().traits?.materialClass;
+    return cls ? optionLabel(MATERIAL_CLASSES, cls) : '';
+  });
+  protected readonly sheetRows = computed(() => {
+    const sheet = this.material().sheet;
+    if (!sheet) return [];
+    const out: Array<{ field: string; label: string; value: string }> = [];
+    for (const meta of SHEET_FIELDS) {
+      if (meta.field === 'fired') continue;
+      const raw = sheet[meta.field];
+      if (raw === undefined || raw === null || raw === '') continue;
+      const value = meta.unit ? `${raw} ${meta.unit}` : String(raw);
+      out.push({ field: String(meta.field), label: meta.label, value });
+    }
+    return out;
+  });
+  protected readonly firedRows = computed(() => {
+    const fired = this.material().sheet?.fired ?? [];
+    return fired.map((r) => ({
+      label: r.cone
+        ? `Cone ${r.cone}${r.celsius ? ` (${r.celsius} °C)` : ''}`
+        : r.celsius !== undefined
+          ? `${r.celsius} °C`
+          : '—',
+      firingShrinkage: r.firingShrinkage !== undefined ? `${r.firingShrinkage}%` : '—',
+      totalShrinkage: r.totalShrinkage !== undefined ? `${r.totalShrinkage}%` : '—',
+      absorption: r.absorption !== undefined ? `${r.absorption}%` : '—'
+    }));
+  });
   private readonly textOf = (text: string) => referenceText(text, 'materials', this.language, this.referenceLanguages);
   protected readonly notes = computed(() => {
     const notes = this.material().notes;

@@ -39,7 +39,14 @@
     "materials": "Standard glaze nneɛma: nhwehwɛmu ne asiane ahodoɔ - Glazecalc",
     "materialInfo": "{name}: oxide nhwehwɛmu ne asiane ahodoɔ - Glazecalc",
     "famousGlazes": "Glaze ahodoɔ a agye din - Glazecalc",
-    "famousGlaze": "{name} glaze - Glazecalc"
+    "famousGlaze": "{name} glaze - Glazecalc",
+    "clays": "Standard dɔteɛ ahodoɔ: ntwetweɛ, nsuo-twe ne ogya-hye ntam - Glazecalc",
+    "clayInfo": "{name}: dɔteɛ ntwetweɛ, nsuo-twe ne TDS - Glazecalc",
+    "clay": "Dɔteɛ ne dɔteɛ ahodoɔ - Glazecalc",
+    "shrinkage": "Dɔteɛ ntwetweɛ ne mmuasoɔ kɛseɛ nkontabuo afidie - Glazecalc",
+    "vitrification": "Dɔteɛ vitrification, nsuo-noa nsuo-twe ne slip SG nkontabuo afidie - Glazecalc",
+    "materialsCompare": "Toto ceramic nneɛma ne dɔteɛ ho wɔ nkyɛnkyɛn - Glazecalc",
+    "clayAndGlazeFit": "Dɔteɛ ahodoɔ, vitrification ne glaze fit - Glazecalc"
   },
   "nav": {
     "skip": "Kɔ nsɛm no mu tẽẽ",
@@ -54,6 +61,7 @@
     "notes": "Nsɛm a woatwerɛ",
     "advice": "Afotusɛm",
     "guides": "Akwankyerɛ",
+    "clays": "Dɔteɛ ahodoɔ",
     "about": "Yɛn ho nsɛm",
     "account": "Akawnt",
     "trialAccount": "Nsɔhwɛ akawnt",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} wɔ Glazecalc standard library ma glaze nneɛma mu: n’oxide nhwehwɛmu, unity formula mmoa, loss on ignition ne asiane ahodoɔ.",
     "famousGlazes": "Glaze ahodoɔ a agye din wɔ wiase nyinaa: biara tete recipe anaa abakɔsɛm nhwehwɛmu, ne unity formula, ne deɛ wɔde nneɛma a wɔtɔn wɔ wo mantam mu yɛ.",
     "famousGlaze": "{name} ({native}) glaze: ne tete recipe anaa abakɔsɛm nhwehwɛmu, ogya-hye, unity formula ne nhyɛaseɛ, ne deɛ wɔde nneɛma a wɔtɔn wɔ wo mantam mu yɛ.",
+    "clays": "Aguadie dɔteɛ ahodoɔ ne slips firi ayɛfoɔ hɔ wɔ wiase nyinaa: ntwetweɛ, nsuo-twe, ogya-hye ntam, thermal expansion ne TDS.",
+    "clayInfo": "{name}: TDS ntwetweɛ, nsuo-twe, ogya-hye ntam ne dɔteɛ nsɛm wɔ Glazecalc standard dɔteɛ kora-bea mu.",
+    "shrinkage": "Dɔteɛ ntwetweɛ nkontabuo afidie a ɛyɛ kwa ma anwemfo: dan mono kɔ ogya-hye akyi kɛseɛ, susu nwene ne mmuasoɔ kwan ntɛm.",
+    "vitrification": "Hwɛ dɔteɛ vitrification ne kɔɔpo a ɛtu nsuo: bu nsuo-noa nsuo-twe, SHAB ntwetweɛ, ASTM C373 porosity, bulk density ne slip SG.",
+    "materialsCompare": "Toto ceramic nneɛma mono ne dɔteɛ ho wɔ nkyɛnkyɛn: ntwetweɛ, nsuo-twe, mmerɛyɛ, particle size, density, oxides ne LOI.",
+    "clayAndGlazeFit": "Akwankyerɛ a ɛmu da hɔ wɔ dɔteɛ ntwetweɛ, vitrification, kɔɔpo a ɛtu nsuo, BWIW/IWCT crazing sɔhwɛ ne dɔteɛ tuntum ogya-hye ho.",
     "imageAlt": "Glazecalc agyiraehyɛdeɛ ne ne ti asɛm, glaze chemistry a ɛyɛ kwa ma anwemfo, wɔ cone packs a wɔahye mfonini nkyɛn."
   },
   "notices": {

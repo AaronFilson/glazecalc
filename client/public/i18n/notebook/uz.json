@@ -29,6 +29,10 @@
         "title": "Materiallar",
         "text": "Kimyoviy formula yoki yetkazib beruvchining tahlili asosida oʻz xomashyo materiallaringizni qoʻshing."
       },
+      "clay": {
+        "title": "Loylar va loy massalari",
+        "text": "Qoplangan ustaxona loylari, qisqarish, qaynatish sinovlari, shishalanish sterjenlari, loy massasi retseptlari va quyma shlikerlarni kuzatib boring."
+      },
       "additive": {
         "title": "Qoʻshimchalar va boʻyovchi moddalar",
         "text": "Asosiy sir ustiga qoʻshiladigan boʻyovchi moddalar va xiralashtiruvchilarni saqlab boring."
@@ -135,6 +139,7 @@
       "recipes": "Retsept",
       "materials": "Material",
       "additives": "Qoʻshimcha",
+      "clays": "Loy",
       "notes": "Qayd",
       "firing": "Pishirish jurnali",
       "advice": "Maslahat",

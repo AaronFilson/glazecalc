@@ -767,6 +767,7 @@
     "drySgEmpty": "Este necesară doar pentru masele uscate; apa de adăugat nu depinde de ea. Introduceți-o dacă o cunoașteți.",
     "drySgNeeded": "Introduceți greutatea specifică a materiilor prime uscate ca să vedeți glazura uscată din găleată și apa pentru un amestec nou.",
     "estimate": {
+      "sheet": "O estimare, {sg}, din fișa tehnică a fiecărei materii prime. Modificați-o dacă știți mai bine.",
       "mineral": "O estimare, {sg}, după ce conține fiecare materie primă: densitatea măsurată a mineralului ei. Modificați-o dacă știți mai bine.",
       "kind": "O estimare, {sg}: feldspații și argilele au aproximativ 2,6. Modificați-o dacă știți mai bine.",
       "glass": "O estimare, {sg}, calculată din oxizii fritelor (fritele sunt sticlă). Modificați-o dacă știți mai bine.",

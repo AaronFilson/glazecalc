@@ -32,6 +32,7 @@ describe('FiringPage', () => {
     const fixture = TestBed.createComponent(FiringPage);
     await fixture.whenStable();
     answer('/recipe/getAll', recipes);
+    answer('/clays/getAll', []);
     answer('/firing/getAll', stored);
     await settle(fixture);
     const page = fixture.componentInstance as unknown as Record<string, any>;
@@ -337,6 +338,7 @@ describe('FiringPage', () => {
     httpMock()
       .expectOne(API + '/recipe/getAll')
       .flush(null, { status: 500, statusText: 'Server Error' });
+    answer('/clays/getAll', []);
     answer('/firing/getAll', [{ _id: 'f1', title: 'Glaze 14', fieldsIncluded: ['Cone'], rows: [['6']] }]);
     await settle(fixture);
     expect(text(fixture, '.fired-recipes')).toContain('Your recipes could not be fetched, so none can be linked now.');
@@ -346,6 +348,7 @@ describe('FiringPage', () => {
     const again = TestBed.createComponent(FiringPage);
     await again.whenStable();
     answer('/recipe/getAll', []);
+    answer('/clays/getAll', []);
     httpMock()
       .expectOne(API + '/firing/getAll')
       .flush(null, { status: 500, statusText: 'Server Error' });

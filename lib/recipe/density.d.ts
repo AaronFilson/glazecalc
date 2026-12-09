@@ -1,7 +1,7 @@
 // Types for lib/recipe/density.js (see index.d.ts): dry specific gravity, g/cm³.
 
 /** How an estimate was got: a mineral's measured density, a kind's (feldspars, clays), a glass's oxides, or none. */
-export type SgBasis = 'mineral' | 'kind' | 'glass' | 'none';
+export type SgBasis = 'mineral' | 'kind' | 'glass' | 'sheet' | 'none';
 
 export interface MaterialSg {
   sg: number | null;
@@ -29,6 +29,7 @@ export const MINERALS: Readonly<Record<string, number>>;
 export const KINDS: Readonly<Record<string, number>>;
 export const GLASS_VOLUMES: Readonly<Record<string, number>>;
 export const MOST_UNKNOWN_SHARE: number;
+export const DEFAULT_SOLIDS_SG: number;
 export function glassDensity(perGram: Record<string, number>): { sg: number | null; outside: string[] };
 /** A material as the library or a recipe line keeps it: its name, kind and chemistry (fields). */
 export interface SgMaterial {
@@ -38,6 +39,13 @@ export interface SgMaterial {
   /** 'Standard' for a library record: only those are known by name. */
   ownedBy?: string;
   fields?: ReadonlyArray<{ name: string; amount?: string | number }>;
+  sheet?: { readonly density?: number | string };
+  traits?: Record<string, unknown>;
 }
 export function materialSg(material: SgMaterial): MaterialSg;
 export function recipeDrySg(lines: ReadonlyArray<SgMaterial & { amount?: string }>): RecipeSg;
+export function lineSolidsSg(material: SgMaterial | null | undefined, defaultSg?: number): number;
+export function bodySolidsSg(
+  lines: ReadonlyArray<SgMaterial & { amount?: string | number }>,
+  defaultSg?: number
+): { sg: number; worked: boolean };

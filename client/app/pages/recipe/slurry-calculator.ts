@@ -53,6 +53,7 @@ const TARGET: Record<Density, string> = {
 };
 /** How the dry SG was estimated, by its basis. */
 const ESTIMATE: Record<Exclude<RecipeSg['basis'], 'none'>, string> = {
+  sheet: marker('recipe.slurry.estimate.sheet'),
   mineral: marker('recipe.slurry.estimate.mineral'),
   kind: marker('recipe.slurry.estimate.kind'),
   glass: marker('recipe.slurry.estimate.glass'),

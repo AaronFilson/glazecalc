@@ -39,7 +39,14 @@
     "materials": "Standard glaze materials: isesengura n’akaga - Glazecalc",
     "materialInfo": "{name}: isesengura rya oxide n’akaga - Glazecalc",
     "famousGlazes": "Ikoti zizwi ku isi - Glazecalc",
-    "famousGlaze": "Ikoti {name} - Glazecalc"
+    "famousGlaze": "Ikoti {name} - Glazecalc",
+    "clays": "Amabumba asanzwe: kwiyegeranya, kunywa amazi n’interuro z’itwikwa - Glazecalc",
+    "clayInfo": "{name}: kwiyegeranya kw’ibumba, kunywa amazi na TDS - Glazecalc",
+    "clay": "Amabumba n’amoko y’ibumba - Glazecalc",
+    "shrinkage": "Mubazi yo kwiyegeranya kw’ibumba n’ingano y’umupfundikizo - Glazecalc",
+    "vitrification": "Mubazi ya vitrification y’ibumba, kunywa amazi mu gutogosa na slip SG - Glazecalc",
+    "materialsCompare": "Gereranya ibikoresho fatizo by’ububumbyi n’amabumba - Glazecalc",
+    "clayAndGlazeFit": "Amabumba, vitrification n’ihuzwa ry’ikoti n’ibumba - Glazecalc"
   },
   "nav": {
     "skip": "Simbukira ku birimo",
@@ -54,6 +61,7 @@
     "notes": "Inyandiko",
     "advice": "Inama",
     "guides": "Ubuyobozi",
+    "clays": "Amabumba",
     "about": "Ibyerekeye",
     "account": "Konti",
     "trialAccount": "Konti ya trial",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} mu isomero risanzwe rya Glazecalc ry’ibikoresho by’ikoti y’ibirahure: isesengura rya oxide, uruhare rwayo muri unity formula, loss on ignition n’akaga.",
     "famousGlazes": "Ikoti zizwi ku isi yose: resiperi gakondo cyangwa isesengura ry’amateka y’ikoti yose, unity formula yayo, n’verisiyo ikozwe mu materials zigurishwa aho uri.",
     "famousGlaze": "Ikoti {name} ({native}): resiperi gakondo cyangwa isesengura ry’amateka, itanura, unity formula n’aho amakuru atangirwa, n’verisiyo ikozwe mu materials zigurishwa aho uri.",
+    "clays": "Amabumba acuruzwa na slips biva ku nganda zo ku isi: kwiyegeranya, kunywa amazi, interuro z’itwikwa, thermal expansion n’amakuru y’ibanze ya TDS.",
+    "clayInfo": "{name}: kwiyegeranya kw’ibanze kwa TDS, kunywa amazi, interuro y’itwikwa n’inyandiko z’ibumba mu isomero ry’amabumba asanzwe rya Glazecalc.",
+    "shrinkage": "Mubazi y’ubuntu yo kwiyegeranya kw’ibumba: hindura ibipimo bitose mu byatwitswe, upime ibyo ubumbiraho n’umwanya w’umupfundikizo bitakugoye.",
+    "vitrification": "Suzuma vitrification y’ibumba n’ibikombe biva amazi: bara kunywa amazi, kwiyegeranya kwa SHAB, ASTM C373 porosity, bulk density na slip SG.",
+    "materialsCompare": "Gereranya ibikoresho fatizo by’ububumbyi n’amabumba: kwiyegeranya, kunywa amazi, koroha, ingano y’uduce, ubucucike, okisidi na LOI mbisi.",
+    "clayAndGlazeFit": "Ubuyobozi ku kwiyegeranya kw’ibumba, vitrification, ibikombe biva amazi, BWIW na IWCT no gutwika ibumba ryirabura ririmo ubutare/manganese.",
     "imageAlt": "Ikirango cya Glazecalc n’umutwe wacyo, calculator y’ikoti y’ibirahure yubusa ku babumbyi, iruhande rw’ifoto ya cone packs zatwitswe."
   },
   "notices": {

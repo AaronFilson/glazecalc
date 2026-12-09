@@ -767,6 +767,7 @@
     "drySgEmpty": "Ubunzima obomileyo kuphela ludinga oku; amanzi okongeza awadingi. Bhala oko ukuba uyazi.",
     "drySgNeeded": "Bhala i-SG ye-dry materials ukubona i-dry glaze kwi-bucket namanzi ebatch entsha.",
     "estimate": {
+      "sheet": "Luqikelelo, {sg}, olusuka kwishiti ledatha yento nganye. Tshintsha ukuba uyazi ngcono.",
       "mineral": "Luqikelelo, {sg}, ngokusekelwe kwento nganye material eyenziwe ngayo: i-density elinganisiweyo yeminerali yayo. Tshintsha ukuba uyazi ngcono.",
       "kind": "Luqikelelo, {sg}: ii-feldspar namadongo zilinganisa malunga ne-2.6. Tshintsha ukuba uyazi ngcono.",
       "glass": "Luqikelelo, {sg}, lubalwe ngokusuka kwii-oxides ze-frit (ziiglasi). Tshintsha ukuba uyazi ngcono.",

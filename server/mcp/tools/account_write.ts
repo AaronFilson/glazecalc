@@ -50,6 +50,8 @@ import {
   type McpServer,
   type ServerContext
 } from '@modelcontextprotocol/server';
+import body from '../../../lib/body/index.js';
+import type { MaterialClass } from '../../../lib/body/index.js';
 import chemistry from '../../../lib/chemistry/index.js';
 import recipe from '../../../lib/recipe/index.js';
 import type { FiringBand, MaterialRecord } from '../../../lib/recipe/index.js';
@@ -86,6 +88,7 @@ import { revFilter, revOf, withBump } from '../../lib/record_rev.ts';
 import { allows, type Area, type Permission } from '../../lib/scopes.ts';
 import { stopSharing } from '../../lib/share_links.ts';
 import Additive from '../../models/additive.ts';
+import Clay from '../../models/clay.ts';
 import Firing from '../../models/firing.ts';
 import Material from '../../models/material.ts';
 import Note from '../../models/note.ts';
@@ -112,6 +115,7 @@ import { findAdditive, findMaterial, libraryIdOf, nameKey } from '../library.ts'
 import { conflictText, staleProblem } from '../stale.ts';
 import { isConfirmState, requestStateCodec, type ConfirmState } from '../request_state.ts';
 import { chemistryText } from '../words.ts';
+import { CLAY_WRITE_TOOLS, clayWriteWork, describeClayWrite, registerClayWriteTools } from './clays.ts';
 import { DICTATION_TOOLS, describeDictation, dictationWork, registerDictationTools } from './dictation_write.ts';
 import { analysisOf } from './public.ts';
 
@@ -231,10 +235,28 @@ const notebookInput = z.object({
     .optional()
     .describe('The saved record the entry is about, when it is about one: list_notes with its id finds it again.')
 });
+const MATERIAL_CLASS_VALUES = body.MATERIAL_CLASSES.map((c) => c.value) as [MaterialClass, ...MaterialClass[]];
+const materialSheetArg = z
+  .object({
+    cone: z.string().max(16).optional(),
+    dryingShrinkage: z.union([z.number(), z.string().max(20)]).optional(),
+    firingShrinkage: z.union([z.number(), z.string().max(20)]).optional(),
+    totalShrinkage: z.union([z.number(), z.string().max(20)]).optional(),
+    absorption: z.union([z.number(), z.string().max(20)]).optional(),
+    waterOfPlasticity: z.union([z.number(), z.string().max(20)]).optional(),
+    density: z.union([z.number(), z.string().max(20)]).optional()
+  })
+  .optional();
+
 const addMaterialInput = z.object({
   name: z.string().trim().min(1).max(100),
   analysis: analysisArg,
   loi: z.number().min(0).max(99.9).optional().describe('Its loss on ignition in percent.'),
+  materialClass: z
+    .enum(MATERIAL_CLASS_VALUES)
+    .optional()
+    .describe('Optional clay/mineral class (e.g. ball clay, kaolin, feldspar).'),
+  sheet: materialSheetArg.describe('Optional physical data sheet figures (shrinkage, absorption, density).'),
   notes: z.string().max(2000).optional(),
   language: languageArg
 });
@@ -244,14 +266,16 @@ const updateMaterialInput = z.object({
   name: z.string().trim().min(1).max(100).optional(),
   analysis: analysisArg.optional(),
   loi: z.number().min(0).max(99.9).optional(),
+  materialClass: z.enum(MATERIAL_CLASS_VALUES).optional(),
+  sheet: materialSheetArg,
   notes: z.string().max(2000).optional(),
   language: languageArg
 });
 const shelfInput = z.object({ materials: namesArg.describe('The materials, by name.') });
 const undoShelfInput = z.object({});
 const trashInput = z.object({
-  kind: z.enum(['recipe', 'material', 'note', 'firing']).describe('What it is: a note is a notebook entry.'),
-  id: idArg.describe('Its id, from list_recipes, list_my_materials, list_notes or list_firings.'),
+  kind: z.enum(['recipe', 'clay', 'material', 'note', 'firing']).describe('What it is: a note is a notebook entry.'),
+  id: idArg.describe('Its id, from list_recipes, list_clays, list_my_materials, list_notes or list_firings.'),
   rev: revArg
 });
 
@@ -266,6 +290,7 @@ type TrashArgs = z.infer<typeof trashInput>;
 /** The kinds of record move_to_trash takes, by the name a tool gives them. */
 const TRASHABLE: Record<string, { Model: RecordModel; area: Exclude<Area, 'trash' | 'shelf' | 'preferences'> }> = {
   recipe: { Model: Recipe, area: 'recipes' },
+  clay: { Model: Clay as unknown as RecordModel, area: 'clays' },
   material: { Model: Material, area: 'materials' },
   note: { Model: Note, area: 'notes' },
   firing: { Model: Firing, area: 'firing' }
@@ -518,7 +543,7 @@ const makeWork = ({ userId, tokenId, scopes, actor }: Who) => {
       return ok({ id: String(saved._id), ...(saved.title && { title: saved.title }), saved: true });
     },
 
-    add_my_material: async ({ name, analysis, loi, notes, language }: AddMaterialArgs) => {
+    add_my_material: async ({ name, analysis, loi, materialClass, sheet, notes, language }: AddMaterialArgs) => {
       const lang = languageOf(language);
       await mayChange('materials:write');
       if (!Object.keys(analysis).length) throw new ToolProblem(`The analysis of ${name} has no oxides.`);
@@ -532,6 +557,8 @@ const makeWork = ({ userId, tokenId, scopes, actor }: Who) => {
       const saved = await Material.create({
         name,
         ...worked,
+        ...(materialClass && { traits: { materialClass } }),
+        ...(sheet && { sheet }),
         ...(notes && { notes: [notes] }),
         ownedBy: userId,
         rev: 0,
@@ -546,10 +573,27 @@ const makeWork = ({ userId, tokenId, scopes, actor }: Who) => {
       });
     },
 
-    update_my_material: async ({ id, rev, name, analysis, loi, notes, language }: UpdateMaterialArgs) => {
+    update_my_material: async ({
+      id,
+      rev,
+      name,
+      analysis,
+      loi,
+      materialClass,
+      sheet,
+      notes,
+      language
+    }: UpdateMaterialArgs) => {
       const lang = languageOf(language);
       await mayChange('materials:write');
-      if (name === undefined && analysis === undefined && loi === undefined && notes === undefined) {
+      if (
+        name === undefined &&
+        analysis === undefined &&
+        loi === undefined &&
+        materialClass === undefined &&
+        sheet === undefined &&
+        notes === undefined
+      ) {
         throw new ToolProblem('Give at least one thing to change.');
       }
       const mine = mongoose.isObjectIdOrHexString(id) ? { _id: id, ownedBy: userId } : null;
@@ -559,6 +603,10 @@ const makeWork = ({ userId, tokenId, scopes, actor }: Who) => {
       if (name !== undefined) await nameFree(name, id);
       const changes: Record<string, unknown> = {
         ...(name !== undefined && { name }),
+        ...(materialClass !== undefined && {
+          traits: { ...((found as { traits?: Record<string, unknown> }).traits ?? {}), materialClass }
+        }),
+        ...(sheet !== undefined && { sheet }),
         ...(notes !== undefined && { notes: [notes] })
       };
       let warnings: Array<ReturnType<typeof warningOut>> = [];
@@ -667,7 +715,7 @@ const makeWork = ({ userId, tokenId, scopes, actor }: Who) => {
       }
       if ('conflict' in trashed) throw new ToolProblem(conflictText(kind, trashed.conflict));
       // Its share link stops working, and stays stopped if it is put back (as record_routes' onTrash).
-      if (kind === 'recipe') await stopSharing(id, userId);
+      if (kind === 'recipe' || kind === 'clay') await stopSharing(id, userId);
       await logActivityBy(actor, userId, 'trash', area, trashed.record);
       const until = new Date(Date.now() + TRASH_DAYS * 24 * 60 * 60 * 1000);
       return ok({
@@ -679,7 +727,8 @@ const makeWork = ({ userId, tokenId, scopes, actor }: Who) => {
       });
     },
 
-    ...dictationWork({ userId, tokenId, scopes, actor, mayChange, needRoom })
+    ...dictationWork({ userId, tokenId, scopes, actor, mayChange, needRoom }),
+    ...clayWriteWork({ userId, tokenId, actor, mayChange, needRoom })
   };
 };
 
@@ -696,13 +745,19 @@ export const WRITE_TOOLS: ReadonlySet<string> = new Set<WriteTool>([
   'remove_from_shelf',
   'undo_shelf_change',
   'move_to_trash',
-  ...DICTATION_TOOLS
+  ...DICTATION_TOOLS,
+  ...CLAY_WRITE_TOOLS
 ]);
 /**
  * The tools that remove something: what the setting 'removals' asks about. Undoing the shelf's last change
  * takes off what that change put on, so it is one too.
  */
-export const REMOVAL_TOOLS: readonly WriteTool[] = ['move_to_trash', 'remove_from_shelf', 'undo_shelf_change'];
+export const REMOVAL_TOOLS: readonly WriteTool[] = [
+  'move_to_trash',
+  'trash_clay',
+  'remove_from_shelf',
+  'undo_shelf_change'
+];
 
 // What a waiting change sets, field by field, for its page (server/lib/pending_changes.ts detailsOf):
 // the record's fields as they are now and as the tool would set them.
@@ -861,6 +916,10 @@ const describe = async (
     case 'add_firing_rows':
     case 'link_firing':
       return describeDictation(tool, args, userId);
+    case 'create_clay':
+    case 'update_clay':
+    case 'trash_clay':
+      return describeClayWrite(tool, args, userId);
   }
 };
 
@@ -1126,4 +1185,5 @@ export const registerWriteTools = (server: McpServer, caller: Caller): void => {
   );
 
   registerDictationTools(server, gated);
+  registerClayWriteTools(server, gated);
 };

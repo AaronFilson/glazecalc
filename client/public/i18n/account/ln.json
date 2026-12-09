@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {recette #} other {ba-recettes #}}",
       "materials": "{count, plural, one {eloko #} other {biloko #}}",
       "additives": "{count, plural, one {mobakisi #} other {babakisi #}}",
+      "clays": "{count, plural, one {mabele ya lima #} other {ba-mabele ya lima #}}",
       "firing": "{count, plural, one {mokanda ya kotumba #} other {mikanda ya kotumba #}}",
       "notes": "{count, plural, one {likomi ya kaye #} other {makomi ya kaye #}}",
       "advice": "{count, plural, one {toli #} other {ba-toli #}}"

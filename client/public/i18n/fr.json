@@ -39,7 +39,14 @@
     "materials": "Matières standard pour émaux : analyse et dangers - Glazecalc",
     "materialInfo": "{name} : analyse en oxydes et dangers - Glazecalc",
     "famousGlazes": "Émaux célèbres - Glazecalc",
-    "famousGlaze": "Émail {name} - Glazecalc"
+    "famousGlaze": "Émail {name} - Glazecalc",
+    "clays": "Terres standard : retrait, absorption et plages de cuisson - Glazecalc",
+    "clayInfo": "{name} : retrait, absorption et fiche technique de la terre - Glazecalc",
+    "clay": "Terres et pâtes - Glazecalc",
+    "shrinkage": "Calculateur de retrait de terre et de couvercles - Glazecalc",
+    "vitrification": "Calculateur de vitrification, d’absorption par ébullition et de densité de barbotine - Glazecalc",
+    "materialsCompare": "Comparer des matières premières céramiques et des terres côte à côte - Glazecalc",
+    "clayAndGlazeFit": "Terres, vitrification et accord terre-émail - Glazecalc"
   },
   "nav": {
     "skip": "Aller au contenu",
@@ -54,6 +61,7 @@
     "notes": "Notes",
     "advice": "Conseils",
     "guides": "Guides",
+    "clays": "Terres",
     "about": "À propos",
     "account": "Compte",
     "trialAccount": "Période d’essai",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} dans la bibliothèque standard de matières pour émaux de Glazecalc : analyse en oxydes, apport à la formule de Seger, perte au feu et dangers.",
     "famousGlazes": "Émaux célèbres (porcelaine de Seger, céladon, Shino, Oribe) : recette ou analyse historique, formule de Seger (UMF) et version avec vos matières locales.",
     "famousGlaze": "L’émail {name} ({native}) : sa recette traditionnelle ou son analyse historique, sa cuisson, sa formule de Seger (UMF) et ses sources, et une version faite avec les matières vendues là où vous êtes.",
+    "clays": "Terres commerciales et barbotines du monde entier : retrait, absorption d’eau, plages de cuisson, dilatation thermique et fiches techniques.",
+    "clayInfo": "{name} : retrait, absorption d’eau, plage de cuisson et notes de fiche technique dans la bibliothèque de terres standard de Glazecalc.",
+    "shrinkage": "Calculateur gratuit de retrait d’argile pour céramistes : convertissez les cotes crues et cuites, calculez le tournage et les couvercles avec jeu.",
+    "vitrification": "Vitrification et tasses qui suintent : absorption par ébullition, retrait SHAB, porosité ASTM C373, masse volumique et densité de barbotine.",
+    "materialsCompare": "Comparez matières premières céramiques et terres côte à côte : retrait, absorption, plasticité, granulométrie, densité, oxydes et perte au feu.",
+    "clayAndGlazeFit": "Guide clair sur le retrait d’argile, la vitrification, les tasses qui suintent, le tressaillage (BWIW et IWCT) et la cuisson des terres sombres.",
     "imageAlt": "Le logo de Glazecalc et son titre, la chimie des émaux, gratuite, pour les céramistes, à côté d’une photo de jeux de cônes après cuisson."
   },
   "notices": {

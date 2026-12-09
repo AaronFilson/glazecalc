@@ -235,6 +235,34 @@
                 </div>
               }
             </section>
+            @if (clayBarsIn(fr); as clayBars) {
+              @if (clayBars.length) {
+                <section class="fired-recipes" [attr.aria-labelledby]="'fired-clays-heading-' + fr._id">
+                  <h4 class="h6" [id]="'fired-clays-heading-' + fr._id">{{ t('clay.firing.claysHeading') }}</h4>
+                  <ul class="fired-list">
+                    @for (entry of clayBars; track $index) {
+                      @let res = barResults(entry.bar);
+                      <li>
+                        <a routerLink="/clay" [queryParams]="{ id: entry.clay._id }">
+                          <bdi>{{ entry.clay.name }}</bdi>
+                        </a>
+                        <span class="small muted">
+                          @if (entry.bar.cone) {
+                            Cone {{ entry.bar.cone }}
+                          }
+                          @if (res.totalShrinkage !== undefined) {
+                            · {{ fixed(res.totalShrinkage, 2) }}% {{ t('clay.sheet.totalShrinkage') }}
+                          }
+                          @if (res.absorption !== undefined) {
+                            · {{ fixed(res.absorption, 2) }}% {{ t('clay.sheet.absorption') }}
+                          }
+                        </span>
+                      </li>
+                    }
+                  </ul>
+                </section>
+              }
+            }
             <div class="stored-firing-remove">
               <gc-remove-button
                 [name]="removal.nameOf(fr)"

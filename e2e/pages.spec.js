@@ -22,8 +22,8 @@ test.describe('home and navigation', () => {
     ['Additives', 'additive', 'Additives and colorants'],
     ['Firing logs', 'firing', 'Firing logs'],
     ['Notes', 'notes', 'Notes'],
-    ['Advice', 'advice', 'Glaze advice'],
-    ['Guides', 'guides', 'Guides']
+    ['Guides', 'guides', 'Guides'],
+    ['Clays', 'clay', 'Clays and clay bodies']
   ];
 
   test('the menu reaches every page, and the brand goes home', async ({ page }) => {
@@ -314,9 +314,9 @@ test('a tab opened before a new version loads the page afresh when its old code 
   await expect(page.locator('h1')).toHaveText('Your studio notebook');
   // After a deploy, the code file this tab would ask for next no longer exists.
   await page.route(/\/chunk-[^/]+\.js$/, (route) => route.fulfill({ status: 404, body: 'Not found' }), { times: 1 });
-  await page.locator('.nav-links').getByRole('link', { name: 'Advice' }).click();
-  await expect(page).toHaveURL(/\/advice$/);
-  await expect(page.locator('h1')).toHaveText('Glaze advice');
+  await page.locator('.nav-links').getByRole('link', { name: 'Notes' }).click();
+  await expect(page).toHaveURL(/\/notes$/);
+  await expect(page.locator('h1')).toHaveText('Notes');
 });
 
 test('"Skip to content" moves to the page without reloading it', async ({ page }) => {

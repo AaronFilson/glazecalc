@@ -29,6 +29,10 @@
         "title": "Malighafi",
         "text": "Ongeza malighafi zako mwenyewe, kutoka kwenye fomula ya kemikali au uchambuzi wa muuzaji."
       },
+      "clay": {
+        "title": "Udongo na michanganyiko ya udongo",
+        "text": "Fuatilia udongo wa karakana wa mifukoni, kusinyaa, vipimo vya kuchemsha, pau za vitrification, vichocheo vya udongo na slip za kumimina."
+      },
       "additive": {
         "title": "Viongezi na vitia rangi",
         "text": "Hifadhi vitia rangi na opacifier unavyoongeza juu ya glaze ya msingi."
@@ -135,6 +139,7 @@
       "recipes": "Kichocheo",
       "materials": "Malighafi",
       "additives": "Kiongezi",
+      "clays": "Udongo",
       "notes": "Maelezo",
       "firing": "Kumbukumbu ya kuchoma",
       "advice": "Ushauri",

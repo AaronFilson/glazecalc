@@ -29,6 +29,10 @@
         "title": "Råvarer",
         "text": "Tilføj egne råvarer ud fra en kemisk formel eller en leverandørs analyse."
       },
+      "clay": {
+        "title": "Ler og lermasser",
+        "text": "Hold styr på indkøbte lermasser, svind, kogetests, sintringsstave, opskrifter på lermasser og støbeler."
+      },
       "additive": {
         "title": "Tilsætninger og farvestoffer",
         "text": "Hold styr på de farvestoffer og opakgørende midler, der tilsættes ud over en grundglasur."
@@ -135,6 +139,7 @@
       "recipes": "Opskrift",
       "materials": "Råvare",
       "additives": "Tilsætning",
+      "clays": "Lermasse",
       "notes": "Note",
       "firing": "Brændingsjournal",
       "advice": "Råd",

@@ -180,10 +180,18 @@ Every feature, as a potter meets it.
   apps** shows what each one did, puts back what it moved to the Trash and revokes it; the
   Assistants page says how to connect one.
 - **Guides for new potters,** sourced: glazing from first principles with a glossary, how to make
-  a glaze, safe mixing and ventilation, pottery at home with children and pets, and firing a
-  basic kiln with cones, kiln sitters and manual switches; and, in English, a companion to John
+  a glaze, safe mixing and ventilation, pottery at home with children and pets, firing a
+  basic kiln with cones, kiln sitters and manual switches, and clay bodies, vitrification and glaze fit
+  (plus glaze advice inside Guides); and, in English, a companion to John
   Britt's free online Glaze Course that links his videos unit by unit with exercises to try; and,
   in every language, a six-session pack for teaching glaze calculation.
+- **Clay bodies, shrinkage, vitrification and glaze fit:** browse 168 commercial and reference clay bodies
+  from primary manufacturer technical data sheets (in each clay's native market language), use standalone
+  shrinkage/lid sizing (`/shrinkage`), vitrification/boil-check/SHAB/casting-slip SG (`/vitrification`),
+  and raw-material side-by-side comparison (`/materials/compare`) calculators, or save studio and reclaim
+  clays in your notebook (`/clay`)—with or without a raw-material recipe—link tested glazes for empirical
+  glaze-fit benchmarking, blend clays/slips (`/blends?kind=clay`), paste body recipes (`/import?kind=clay`),
+  share clays by read-only link (`/shared?kind=clay#<secret>`), and inspect clays through MCP tools.
 - **Famous glazes,** each a public page with its traditional recipe or historic analysis and a
   version from the materials sold where you live (İznik first, as history, with a lead-free
   version not yet test-fired).

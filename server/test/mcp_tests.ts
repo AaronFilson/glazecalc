@@ -153,15 +153,20 @@ const toolNames = async (headers: Record<string, string> = {}): Promise<string[]
 const bearer = (token: string) => ({ authorization: 'Bearer ' + token });
 
 const PUBLIC_TOOLS = [
+  'analyze_body',
   'analyze_recipe',
   'blend_recipes',
+  'calculate_test_bar',
   'check_limits',
+  'compare_materials',
   'compare_recipes',
   'convert_cone_temperature',
+  'get_clay',
   'get_famous_glaze',
   'get_material',
   'list_famous_glazes',
   'match_from_materials',
+  'search_clays',
   'search_guides',
   'search_materials',
   'solve_target',
@@ -171,9 +176,11 @@ const PUBLIC_TOOLS = [
 ];
 const ACCOUNT_TOOLS = [
   'get_firing',
+  'get_my_clay',
   'get_my_settings',
   'get_recipe',
   'get_shelf',
+  'list_clays',
   'list_firings',
   'list_my_materials',
   'list_notes',
@@ -185,12 +192,15 @@ const WRITE_TOOLS = [
   'add_my_material',
   'add_notebook_entry',
   'add_to_shelf',
+  'create_clay',
   'create_firing_log',
   'create_recipe',
   'link_firing',
   'move_to_trash',
   'remove_from_shelf',
+  'trash_clay',
   'undo_shelf_change',
+  'update_clay',
   'update_my_material',
   'update_recipe'
 ];
@@ -1489,6 +1499,7 @@ describe('MCP: the guides, resources and prompts', () => {
     const { resources } = await result('resources/list');
     expect(resources.map((r: Json) => r.uri).sort()).to.eql([
       'glazecalc://cones',
+      'glazecalc://guides/en/clay-and-glaze-fit',
       'glazecalc://guides/en/firing',
       'glazecalc://guides/en/glazing-basics',
       'glazecalc://guides/en/home-safety',
@@ -2920,5 +2931,91 @@ describe('MCP: limits', () => {
     expect(over.content[0]!.text).to.include('Too many');
     // The other tools still answer.
     expect((await call('analyze_recipe', { lines: LINES }, headers)).isError).to.not.equal(true);
+  });
+
+  describe('clay & clay body MCP tools', () => {
+    it('searches standard clays, gets details, analyzes bodies, compares materials, and computes test bars publicly', async () => {
+      const found = await data('search_clays', { query: 'B-Mix', region: 'US' });
+      expect(found.total).to.be.above(0);
+      expect(found.clays.some((c: { slug: string }) => c.slug.includes('b-mix'))).to.equal(true);
+
+      const firstSlug = found.clays[0]!.slug as string;
+      const detail = await data('get_clay', { clay: firstSlug });
+      expect(detail.slug).to.equal(firstSlug);
+      expect(detail.disclaimer).to.include('batch to batch');
+
+      const bodyRes = await data('analyze_body', {
+        lines: [
+          { material: 'EPK', amount: 50 },
+          { material: 'Silica', amount: 25 },
+          { material: 'Custer Spar', amount: 25 }
+        ],
+        bodyClass: 'porcelain',
+        forming: 'throwing'
+      });
+      expect(bodyRes.firedAnalysis.SiO2).to.be.above(50);
+      expect(bodyRes.silicaToAlumina).to.be.above(1);
+
+      const compared = await data('compare_materials', { materials: ['EPK', 'OM-4 Ball Clay'] });
+      expect(compared.materials).to.have.length(2);
+      expect(compared.oxideComparison.length).to.be.above(0);
+
+      const bar = await data('calculate_test_bar', {
+        mark: 100,
+        dry: 94,
+        fired: 88,
+        firedWeight: 50,
+        soakedWeight: 50.6,
+        targetFiredSize: 10,
+        lidClearance: 0.25,
+        targetSlipSg: 1.78
+      });
+      expect(bar.bar.totalShrinkage).to.be.closeTo(12, 0.01);
+      expect(bar.bar.absorption).to.be.closeTo(1.2, 0.01);
+      expect(bar.sizing.wetSize).to.be.closeTo(11.3636, 0.01);
+      expect(bar.slip.waterPer100gDry).to.be.above(30);
+    });
+
+    it('lists, gets, creates, updates (with appendBar), and trashes user clays with scope checks', async () => {
+      const { user } = await makeUser();
+      const readHeaders = bearer(await makeToken(user, { scopes: ['data:read'] }));
+      const writeHeaders = bearer(await makeToken(user, { scopes: ['data:read', 'data:write'] }));
+
+      // Read-only token cannot create a clay.
+      const refused = await call('create_clay', { name: 'Studio Reclaim' }, readHeaders);
+      expect(refused.isError).to.equal(true);
+      expect(refused.content[0]!.text).to.include(READ_ONLY_TOKEN);
+
+      // Name-only clay creation works (no recipe required).
+      const created = await data('create_clay', { name: 'Studio Reclaim', bodyClass: 'stoneware' }, writeHeaders);
+      expect(created.saved).to.equal(true);
+      expect(created.id).to.be.a('string');
+
+      const listed = await data('list_clays', { search: 'Reclaim' }, readHeaders);
+      expect(listed.total).to.equal(1);
+      expect(listed.clays[0]!.name).to.equal('Studio Reclaim');
+
+      const updated = await data(
+        'update_clay',
+        {
+          id: created.id,
+          rev: 0,
+          appendBar: { cone: '6', mark: 100, fired: 88, firedWeight: 50, soakedWeight: 50.7 }
+        },
+        writeHeaders
+      );
+      expect(updated.rev).to.equal(1);
+
+      const fetched = await data('get_my_clay', { id: created.id }, readHeaders);
+      expect(fetched.bars).to.have.length(1);
+      expect(fetched.bars[0]!.cone).to.equal('6');
+
+      const trashed = await data('trash_clay', { id: created.id, rev: 1 }, writeHeaders);
+      expect(trashed.kind).to.equal('clay');
+      expect(trashed.inTrashUntil).to.be.a('string');
+
+      const afterTrash = await data('list_clays', {}, readHeaders);
+      expect(afterTrash.total).to.equal(0);
+    });
   });
 });

@@ -34,6 +34,14 @@
       "title": "Gũcina kiln ya mũthingi",
       "text": "Cone, kiln sitter na thwitĩ cia moko, hamwe na mĩtaratara ya gũcina bisque na glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Marĩũmba ma nyũngũ, vitrification na kũringana kwa glaze",
+      "text": "Kũnyiiha na ũnene wa ikunĩko, kũnyua maaĩ na ikombe iratũũra maaĩ, kũgarũrũka kwa quartz na marĩũmba marũ ma kĩgera."
+    },
+    "advice": {
+      "title": "Ũtaaro wa glaze",
+      "text": "Mandĩko ma kũhũthĩra ma karakana igũrũ rĩa mathĩna ma kawaida ma glaze, hamwe na handũ ha kũiga mĩtugo yaku mwene rĩrĩa ũtonyete."
+    },
     "learnWithJohnBritt": {
       "title": "Wĩrute na kozi ya tũhũ ya glaze ya John Britt",
       "text": "Kozi yake ya video ya tũhũ thĩinĩ wa YouTube, gĩcunjĩ gwa gĩcunjĩ, hamwe na ũtongoria witũ wa gũthoma na maũndũ ma kũgeria thĩinĩ wa Glazecalc. Na Kĩngeretha."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Indo cia gĩthimi",
       "text": "O kĩndũ thĩinĩ wa kĩgĩna hamwe na ũthuthuria wakĩo wa oxide, ũrĩa kĩreheaga fomula-inĩ ya ũmwe na mogwati."
+    },
+    "clays": {
+      "title": "Marĩũmba ma gĩthimi",
+      "text": "Marĩũmba ma biacara na ma kũroria marĩ na kũnyiiha kũrĩa kwandĩkĩtwo, kũnyua maaĩ na ũrugarĩ wa gũcina."
     },
     "famous": {
       "title": "Glaze iria ciũĩkaine",

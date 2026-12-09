@@ -34,6 +34,14 @@
       "title": "Pêjandina firineke bingehîn",
       "text": "Konî, guhêzerê mekanîkî Kiln-Sitter û guhêzerên destî, bi bernameyên ji bo pêjandina bîskwîtê û glazeyê."
     },
+    "clayAndGlazeFit": {
+      "title": "Laşên heriyê, camîbûn û lihevkirina glazeyê",
+      "text": "Biçûkbûn û mezinahiya qepaxan, mijandina avê û kûpên dilopker, veguherîna kwartzê û heriyên tarî yên hesinî."
+    },
+    "advice": {
+      "title": "Şîretên glazeyê",
+      "text": "Têbînîyên pratîkî yên atolyeyê li ser pirsgirêkên belav ên glazeyê, û cihê tomarkirina şîretên we bi xwe dema ku hûn têketî bin."
+    },
     "learnWithJohnBritt": {
       "title": "Bi qursa belaş a glazeyê ya John Britt fêr bibin",
       "text": "Qursa wî ya vîdyoyî ya belaş li ser YouTube, beş bi beş, bi rêberên me ji bo xwendinê û rahênanên ku di Glazecalc de werin ceribandin. Bi inglîzî."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Madeyên standard",
       "text": "Her madeya di arşîvê de bi analîza xwe ya oksîdan, para formula yekîtiyê û xeterên xwe."
+    },
+    "clays": {
+      "title": "Heriyên standard",
+      "text": "Laşên heriyê yên bazirganî û referansê bi biçûkbûn, mijandina avê û navberên pêjandinê yên weşandî."
     },
     "famous": {
       "title": "Glazeyên navdar",

@@ -39,7 +39,14 @@
     "materials": "Akora fototra mahazatra ho an’ny émail: famakafakana sy loza - Glazecalc",
     "materialInfo": "{name}: famakafakana ôksida sy loza - Glazecalc",
     "famousGlazes": "Émail malaza - Glazecalc",
-    "famousGlaze": "Émail {name} - Glazecalc"
+    "famousGlaze": "Émail {name} - Glazecalc",
+    "clays": "Fangaron-tanimanga mahazatra: fihenana, fitrohana sy elanelan’ny fandoroana - Glazecalc",
+    "clayInfo": "{name}: fihenana, fitrohana sy TDS fangaron-tanimanga - Glazecalc",
+    "clay": "Tanimanga sy fangaron-tanimanga - Glazecalc",
+    "shrinkage": "Kajy fihenan’ny tanimanga sy haben’ny sarony - Glazecalc",
+    "vitrification": "Kajy vitrification, fitrohana rano sy SG barbotine - Glazecalc",
+    "materialsCompare": "Ampitahao mifanila ny akora seramika sy tanimanga - Glazecalc",
+    "clayAndGlazeFit": "Fangaron-tanimanga, vitrification ary fifanarahana émail - Glazecalc"
   },
   "nav": {
     "skip": "Mankany amin’ny votoatiny",
@@ -54,6 +61,7 @@
     "notes": "Naoty",
     "advice": "Torohevitra",
     "guides": "Torolalana",
+    "clays": "Tanimanga",
     "about": "Momba",
     "account": "Kaonty",
     "trialAccount": "Kaonty fitsapana",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} ao amin’ny tahiry akora émail Glazecalc: famakafakana ôksida, anjara biriky amin’ny UMF, fahaverezana amin’ny fandoroana sy loza.",
     "famousGlazes": "Émail malaza maneran-tany: recette nentim-paharazana na famakafakana ara-tantara, raikipohy UMF ary akora amidy eo an-toerana.",
     "famousGlaze": "Émail {name} ({native}): recette nentim-paharazana na famakafakana ara-tantara, fandoroana, UMF sy loharano, ary kinova amin’ny akora eo amin’ny faritrao.",
+    "clays": "Fangaron-tanimanga ara-barotra sy barbotine avy eran-tany: fihenana, fitrohana rano, elanelan’ny fandoroana, fitomboana ara-kafanana ary TDS.",
+    "clayInfo": "{name}: fihenana TDS, fitrohana rano, elanelan’ny fandoroana sy naoty fangaron-tanimanga ao amin’ny tahiry tanimanga mahazatra Glazecalc.",
+    "shrinkage": "Kajy fihenan’ny tanimanga maimaim-poana ho an’ny mpanefy tanimanga: avadio ny refy mando ho voadoro, kajio ny sarony sy ny elanelana mora foana.",
+    "vitrification": "Hamarino ny vitrification sy kaopy mivoaka rano: kajio ny fitrohana rano, fihenana SHAB, porosité ASTM C373, hakitroka ary SG barbotine.",
+    "materialsCompare": "Ampitahao mifanila ny akora seramika sy tanimanga: fihenana, fitrohana rano, halefahana, haben’ny poti, hakitroka, ôksida ary LOI.",
+    "clayAndGlazeFit": "Torolalana tsotra momba ny fihenan’ny tanimanga, vitrification, kaopy mivoaka rano, fitsapana BWIW sy IWCT ary fandoroana tanimanga maizina.",
     "imageAlt": "Ny mariky ny Glazecalc sy ny lohateniny, simian’ny émail maimaim-poana ho an’ny mpanefy tanimanga, eo anilan’ny sarin’ny andiana kôna voadoro."
   },
   "notices": {

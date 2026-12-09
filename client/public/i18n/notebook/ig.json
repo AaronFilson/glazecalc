@@ -29,6 +29,10 @@
         "title": "Ihe eji arụ ọrụ",
         "text": "Tinye ihe eji arụ ọrụ nke gị, site na formula kemịkalụ ma ọ bụ nyocha onye na-ere ya."
       },
+      "clay": {
+        "title": "Ụrọ na ngwakọta ụrọ",
+        "text": "Soro ụrọ ụlọ ọrụ n'akpa, mbelata nha, nnwale ịsị ọkụ, ogwe vitrification, usoro ụrọ na casting slip."
+      },
       "additive": {
         "title": "Ihe mgbakwunye na ihe na-enye agba",
         "text": "Debe ihe na-enye agba na opacifier ị na-etinye n'elu glaze isi."
@@ -135,6 +139,7 @@
       "recipes": "Usoro glaze",
       "materials": "Ihe eji arụ ọrụ",
       "additives": "Ihe mgbakwunye",
+      "clays": "Ụrọ",
       "notes": "Ndetu",
       "firing": "Ndekọ ọkụ",
       "advice": "Ndụmọdụ",

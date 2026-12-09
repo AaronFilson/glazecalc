@@ -5,6 +5,7 @@ const RECORDS: Record<string, string> = {
   recipe: 'recipes',
   materials: 'materials',
   additives: 'additives',
+  clays: 'clays',
   firing: 'firing',
   notes: 'notes'
 };

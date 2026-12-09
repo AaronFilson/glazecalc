@@ -34,6 +34,14 @@
       "title": "Põletamine lihtsas keraamikaahjus",
       "text": "Koonused, Kiln-Sitterid ja käsilülitid ning põletusprogrammid eel- ja glasuuripõletuseks."
     },
+    "clayAndGlazeFit": {
+      "title": "Savimassid, paakumine ja glasuuri sobivus",
+      "text": "Kokkutõmme ja kaante mõõdud, veeimavus ja immitsevad tassid, kvartsi üleminek ning tumedad rauasavid."
+    },
+    "advice": {
+      "title": "Glasuurinõuanded",
+      "text": "Praktilised töökojamärkmed levinud glasuuriprobleemide kohta ning sisselogituna ruum oma näpunäidete salvestamiseks."
+    },
     "learnWithJohnBritt": {
       "title": "Õppige John Britti tasuta glasuurikursusega",
       "text": "Tema tasuta videokursus YouTube’is osade kaupa, koos Glazecalci juhenditega lugemiseks ja harjutustega Glazecalcis proovimiseks. Inglise keeles."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standardsed toorained",
       "text": "Iga teegi tooraine koos oksiidanalüüsi, Segeri valemi panuse ja ohtudega."
+    },
+    "clays": {
+      "title": "Standardsed savid",
+      "text": "Kaubanduslikud ja võrdlussavimassid avaldatud kokkutõmbe, veeimavuse ja põletusvahemikega."
     },
     "famous": {
       "title": "Kuulsad glasuurid",

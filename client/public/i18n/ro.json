@@ -39,7 +39,14 @@
     "materials": "Materii prime standard pentru glazuri: analiză și pericole - Glazecalc",
     "materialInfo": "{name}: analiza oxizilor și pericole - Glazecalc",
     "famousGlazes": "Glazuri celebre - Glazecalc",
-    "famousGlaze": "Glazura {name} - Glazecalc"
+    "famousGlaze": "Glazura {name} - Glazecalc",
+    "clays": "Paste ceramice standard: contracție, absorbție și intervale de ardere – Glazecalc",
+    "clayInfo": "{name}: contracția pastei ceramice, absorbția și fișa tehnică – Glazecalc",
+    "clay": "Argile și paste ceramice – Glazecalc",
+    "shrinkage": "Calculator pentru contracția argilei și dimensiunea capacelor – Glazecalc",
+    "vitrification": "Calculator pentru vitrificare, absorbția prin fierbere și SG barbotină – Glazecalc",
+    "materialsCompare": "Comparați materii prime ceramice și argile față în față – Glazecalc",
+    "clayAndGlazeFit": "Paste ceramice, vitrificare și compatibilitatea glazurii – Glazecalc"
   },
   "nav": {
     "skip": "Treceți la conținut",
@@ -54,6 +61,7 @@
     "notes": "Notițe",
     "advice": "Sfaturi",
     "guides": "Ghiduri",
+    "clays": "Argile",
     "about": "Despre",
     "account": "Cont",
     "trialAccount": "Perioada de probă",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} în biblioteca standard Glazecalc de materii prime pentru glazuri: analiza oxizilor, contribuția la formula Seger, pierderea la calcinare și pericole.",
     "famousGlazes": "Glazuri celebre din toată lumea: rețeta tradițională sau analiza istorică a fiecăreia, formula Seger și o variantă din materii prime vândute local.",
     "famousGlaze": "Glazura {name} ({native}): rețeta tradițională sau analiza istorică, arderea, formula Seger și sursele, și o variantă din materiile prime care se vând acolo unde vă aflați.",
+    "clays": "Paste ceramice comerciale și barbotine din toată lumea: contracție, absorbție de apă, intervale de ardere, dilatare termică și date primare TDS.",
+    "clayInfo": "{name}: contracția, absorbția de apă, intervalul de ardere și notele pastei din fișa tehnică primară în biblioteca standard de argile Glazecalc.",
+    "shrinkage": "Calculator gratuit pentru contracția argilei: convertiți dimensiunile umede în arse și calculați ușor dimensiunile la roată și jocul capacelor.",
+    "vitrification": "Vitrificarea argilei și cănile care transpiră: absorbție la fierbere, contracție SHAB, porozitate ASTM C373, densitate aparentă și SG barbotină.",
+    "materialsCompare": "Comparați materii prime ceramice și argile: contracție TDS, absorbție, plasticitate, granulometrie, densitate, oxizi și pierdere la calcinare (PC).",
+    "clayAndGlazeFit": "Ghid simplu: contracția argilei, vitrificare, căni care transpiră, teste de fisurare (BWIW, IWCT) și arderea argilelor închise cu fier sau mangan.",
     "imageAlt": "Sigla Glazecalc și titlul ei, chimia glazurilor gratuită pentru ceramiști, lângă o fotografie cu seturi de conuri arse."
   },
   "notices": {

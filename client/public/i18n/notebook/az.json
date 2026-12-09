@@ -29,6 +29,10 @@
         "title": "Xammallar",
         "text": "Kimyəvi formuldan və ya təchizatçının analizindən öz xammallarınızı əlavə edin."
       },
+      "clay": {
+        "title": "Gillər və gil kütlələri",
+        "text": "Kisəli emalatxana gillərini, yığılmanı, qaynatma yoxlamalarını, şüşələşmə çubuqlarını, gil kütləsi reseptlərini və tökmə şlikerlərini izləyin."
+      },
       "additive": {
         "title": "Əlavələr və rəngləndiricilər",
         "text": "Əsas şirin üzərinə əlavə etdiyiniz rəngləndiriciləri və tutqunlaşdırıcıları saxlayın."
@@ -135,6 +139,7 @@
       "recipes": "Resept",
       "materials": "Xammal",
       "additives": "Əlavə",
+      "clays": "Gil",
       "notes": "Qeyd",
       "firing": "Bişirmə jurnalı",
       "advice": "Məsləhət",

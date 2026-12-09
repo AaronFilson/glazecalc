@@ -183,6 +183,7 @@ export class AdvicePage implements OnInit {
   private readonly language = inject(PAGE_LANGUAGE);
   protected readonly crumbs = computed<Crumb[]>(() => [
     { name: 'Glazecalc', path: '/' },
+    { name: translate('nav.guides'), path: '/guides' },
     { name: translate('nav.advice'), path: '/advice' }
   ]);
   protected readonly filterQuery = signal('');

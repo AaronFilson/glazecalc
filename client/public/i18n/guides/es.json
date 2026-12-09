@@ -34,6 +34,14 @@
       "title": "La cocción en un horno sencillo",
       "text": "Conos, kiln sitters (interruptores de cono) y reguladores manuales, con curvas para la cocción de bizcocho y la de esmalte."
     },
+    "clayAndGlazeFit": {
+      "title": "Pastas cerámicas, vitrificación y acoplamiento del esmalte",
+      "text": "Contracción y tamaño de tapas, absorción de agua y tazas que rezuman, inversión del cuarzo y pastas oscuras con hierro."
+    },
+    "advice": {
+      "title": "Consejos sobre esmaltes",
+      "text": "Notas prácticas de taller sobre problemas habituales de los esmaltes, además de espacio para guardar sus propios consejos cuando inicie sesión."
+    },
     "learnWithJohnBritt": {
       "title": "Aprenda con el curso gratuito de esmaltes de John Britt",
       "text": "Su curso gratuito en vídeo en YouTube, unidad a unidad, con nuestras guías para leer y ejercicios para probar en Glazecalc. En inglés."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Materiales estándar",
       "text": "Cada material de la biblioteca con su análisis de óxidos, su aportación a la fórmula Seger y sus peligros."
+    },
+    "clays": {
+      "title": "Arcillas estándar",
+      "text": "Pastas cerámicas comerciales y de referencia con contracción, absorción de agua y rangos de cocción publicados."
     },
     "famous": {
       "title": "Esmaltes famosos",

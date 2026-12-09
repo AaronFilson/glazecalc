@@ -767,6 +767,7 @@
     "drySgEmpty": "Ang mga uga nga bug-at lamang ang nanginahanglan niini; dili ang tubig nga idugang. Isulat kini kung nahibaw-an nimo.",
     "drySgNeeded": "Isulat ang SG sa mga uga nga materyales aron makita ang uga nga glaze sa bucket ug ang tubig para sa bag-ong batch.",
     "estimate": {
+      "sheet": "Usa ka banabana, {sg}, gikan sa data sheet sa matag materyales. Usba kini kung mas nahibaw-an.",
       "mineral": "Estimate, {sg}, gikan sa kung unsa ang gihimo sa matag materyales: ang nasukod nga densidad sa iyang mineral. Usba kini kung mas nahibaw-an nimo.",
       "kind": "Estimate, {sg}: ang feldspars ug clays mga 2.6 ang bug-at. Usba kini kung mas nahibaw-an nimo.",
       "glass": "Estimate, {sg}, gikalkula gikan sa mga oxide sa frits (glass sila). Usba kini kung mas nahibaw-an nimo.",

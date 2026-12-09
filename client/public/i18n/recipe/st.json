@@ -767,6 +767,7 @@
     "drySgEmpty": "Ke boima bo ommeng feela bo e hlokang; metsi a eketswang ha a e hloke. E tlanye haeba o e tseba.",
     "drySgNeeded": "Tlanya SG ya metswako e ommeng ho bona glaze e ommeng ka hara bakete le metsi bakeng sa batch e ntjha.",
     "estimate": {
+      "sheet": "Tekanyo, {sg}, ho tswa leqepheng la dintlha la motswako o mong le o mong. E fetole haeba o tseba betere.",
       "mineral": "Tekanyo, {sg}, ho tswa ho seo motswako o mong le o mong o entsweng ka sona: density e lekantsweng ya menerale wa wona. E fetole haeba o tseba betere.",
       "kind": "Tekanyo, {sg}: di-feldspar le matsopa di na le boima bo ka bang 2.6. E fetole haeba o tseba betere.",
       "glass": "Tekanyo, {sg}, e badilweng ho tswa ho di-oxide tsa di-frit (ke galase). E fetole haeba o tseba betere.",

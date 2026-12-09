@@ -34,6 +34,14 @@
       "title": "Bácáil in áith shimplí",
       "text": "Cóin, an Kiln-Sitter agus lasca láimhe, le cláir bhácála don bhrioscbhácáil agus don bhácáil glónra."
     },
+    "clayAndGlazeFit": {
+      "title": "Cré-ábhair, gloiniú agus oiriúint ghlónra",
+      "text": "Crapadh agus méideanna clúdaigh, ionsú uisce agus mugaí a shileann, aisiompú grianchloiche agus créanna dorcha iarainn."
+    },
+    "advice": {
+      "title": "Comhairle ghlónra",
+      "text": "Nótaí praiticiúla stiúideo ar mháchaillí coitianta glónra, mar aon le spás chun do chuid leideanna féin a shábháil agus tú sínithe isteach."
+    },
     "learnWithJohnBritt": {
       "title": "Foghlaim le cúrsa glónra saor in aisce John Britt",
       "text": "A chúrsa físeán saor in aisce ar YouTube, aonad ar aonad, lenár dtreoirleabhair le léamh agus cleachtaí le triail in Glazecalc. As Béarla."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Ábhair chaighdeánacha",
       "text": "Gach ábhar sa leabharlann lena anailís ocsaíde, a rannchuidiú le foirmle Seger agus a ghuaiseacha."
+    },
+    "clays": {
+      "title": "Créanna caighdeánacha",
+      "text": "Cré-ábhair thráchtála agus thagartha le crapadh, ionsú uisce agus raonta bácála foilsithe."
     },
     "famous": {
       "title": "Glónraí cáiliúla",

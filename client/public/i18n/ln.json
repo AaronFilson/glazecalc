@@ -39,7 +39,14 @@
     "materials": "Biloko ya standard ya émail: analyse mpe makama - Glazecalc",
     "materialInfo": "{name}: analyse ya ba-oxydes mpe makama - Glazecalc",
     "famousGlazes": "Ba-émaux eyebani mingi - Glazecalc",
-    "famousGlaze": "Émail {name} - Glazecalc"
+    "famousGlaze": "Émail {name} - Glazecalc",
+    "clays": "Ba-pâtes ya mabele ya standard: bokɛmi, bomeli ya mai mpe bandelo ya kotumba - Glazecalc",
+    "clayInfo": "{name}: bokɛmi, bomeli ya mai mpe TDS ya pâte ya mabele - Glazecalc",
+    "clay": "Mabele ya lima mpe ba-pâtes - Glazecalc",
+    "shrinkage": "Etangeli ya bokɛmi ya mabele mpe bonene ya ezipeli - Glazecalc",
+    "vitrification": "Etangeli ya vitrification, bomeli ya mai mpe SG ya barbotine - Glazecalc",
+    "materialsCompare": "Kokanisa biloko ya céramique mpe mabele pembeni na pembeni - Glazecalc",
+    "clayAndGlazeFit": "Mabele ya lima, vitrification mpe bokokani ya émail - Glazecalc"
   },
   "nav": {
     "skip": "Pumbwa tee na makambo",
@@ -54,6 +61,7 @@
     "notes": "Ba-notes",
     "advice": "Toli",
     "guides": "Babuku",
+    "clays": "Mabele ya lima",
     "about": "Etali",
     "account": "Compte",
     "trialAccount": "Compte ya momekano",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} na kati ya bibliotɛkɛ ya standard ya biloko ya émail ya Glazecalc: analyse ya ba-oxydes, lisungi na formule unitaire, perte au feu mpe makama na yango.",
     "famousGlazes": "Ba-émaux eyebani na mokili: recette ya kala to analyse, formule UMF, mpe lolenge na biloko etɛkamaka esika ozali.",
     "famousGlaze": "Émail {name} ({native}): recette ya kala to analyse, kotumba, UMF mpe bisika euti, mpe lolenge na biloko oyo etɛkamaka esika ozali.",
+    "clays": "Ba-pâtes ya mabele mpe ba-barbotines ya mombongo uta na mokili mobimba: bokɛmi, bomeli ya mai, ndelo ya kotumba, dilatation mpe ba-données TDS.",
+    "clayInfo": "{name}: bokɛmi ya TDS, bomeli ya mai, ndelo ya kotumba mpe ba-notes ya pâte ya mabele na bibliotɛkɛ ya mabele ya standard ya Glazecalc.",
+    "shrinkage": "Etangeli ya ofele ya bokɛmi ya mabele mpo na basali-mbɛki: bongola bonene ya mai na oyo etumbami mpe tanga bonene ya bazipeli na pɛtɛɛ nyɔnsɔ.",
+    "vitrification": "Tala vitrification ya mabele mpe ba-kɔpɔ ebimisaka mai: tanga bomeli ya mai, bokɛmi SHAB, porosité ASTM C373, densité mpe SG ya barbotine.",
+    "materialsCompare": "Kokanisa biloko ya ebandeli ya céramique mpe mabele pembeni na pembeni: bokɛmi, bomeli ya mai, plasticité, densité, ba-oxydes mpe LOI.",
+    "clayAndGlazeFit": "Buku ya pɛtɛɛ mpo na bokɛmi ya mabele, vitrification, ba-kɔpɔ ebimisaka mai, bamekano BWIW mpe IWCT mpe kotumba mabele ya moindo ya ebende.",
     "imageAlt": "Elembo ya Glazecalc mpe moto ya likambo na yango, chimie ya émail ya ofele mpo na basali-mbɛki, pembeni ya fɔtɔ ya ba-packs ya ba-cônes oyo etumbami."
   },
   "notices": {

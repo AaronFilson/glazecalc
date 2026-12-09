@@ -767,6 +767,7 @@
     "drySgEmpty": "Girinya jalenw dɔrɔn mako b’a la; ji min bɛ fara a kan tɛ. A sɛbɛn ni i b’a dɔn.",
     "drySgNeeded": "Baarakɛminɛn jalenw SG sɛbɛn walasa ka glaze jalen fiyɛn kɔnɔ ani ji batch kura ye sɔrɔ.",
     "estimate": {
+      "sheet": "Jate surunya, {sg}, ka bɔ baarakɛminɛn kelen-kelen bɛɛ kunnafonisɛbɛn na. A falen ni i bɛ fisa dɔn.",
       "mineral": "Jate surunya, {sg}, ka bɔ baarakɛminɛn kelen-kelen bɛɛ dilannen bɛ min na: a kabakurun tɛliya sumanlen. A falen ni i bɛ fisa dɔn.",
       "kind": "Jate surunya, {sg}: feldsparuw ni bɔgɔw girinya ye 2.6 ɲɔgɔn ye. A falen ni i bɛ fisa dɔn.",
       "glass": "Jate surunya, {sg}, jatebɔlen ka bɔ fritiw oxidew la (u ye verre ye). A falen ni i bɛ fisa dɔn.",

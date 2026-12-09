@@ -39,7 +39,14 @@
     "materials": "Àwọn ohun èlò glaze àjùmọ̀lò: oxide wọn àti ewu wọn - Glazecalc",
     "materialInfo": "{name}: oxide àti ewu - Glazecalc",
     "famousGlazes": "Àwọn glaze olókìkí - Glazecalc",
-    "famousGlaze": "Glaze {name} - Glazecalc"
+    "famousGlaze": "Glaze {name} - Glazecalc",
+    "clays": "Àwọn amọ̀ àjùmọ̀lò: ìdínkù, fífà omi mu àti ààlà ìsun - Glazecalc",
+    "clayInfo": "{name}: ìdínkù amọ̀, fífà omi mu àti TDS - Glazecalc",
+    "clay": "Àwọn amọ̀ àti àdàpọ̀ amọ̀ - Glazecalc",
+    "shrinkage": "Ẹ̀rọ ìṣirò ìdínkù amọ̀ àti ìwọ̀n ìdérí - Glazecalc",
+    "vitrification": "Ẹ̀rọ ìṣirò vitrification amọ̀, sísè àti SG slip - Glazecalc",
+    "materialsCompare": "Fi ohun èlò seramiki àti amọ̀ wé ara wọn lẹ́gbẹ̀ẹ́ ara - Glazecalc",
+    "clayAndGlazeFit": "Àwọn irú amọ̀, vitrification àti ìbámu glaze - Glazecalc"
   },
   "nav": {
     "skip": "Lọ sí ohun tó wà nínú ojú-ìwé",
@@ -54,6 +61,7 @@
     "notes": "Àwọn àkíyèsí",
     "advice": "Ìmọ̀ràn",
     "guides": "Àwọn ìtọ́sọ́nà",
+    "clays": "Àwọn amọ̀",
     "about": "Nípa wa",
     "account": "Àkáǹtì",
     "trialAccount": "Àkáǹtì ìdánwò",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} nínú ibi ìkówèésí àjùmọ̀lò Glazecalc: oxide rẹ̀, ìpín rẹ̀ nínú UMF, LOI rẹ̀ àti ewu rẹ̀.",
     "famousGlazes": "Àwọn glaze olókìkí láti gbogbo àgbáyé: ìlànà ìbílẹ̀ tàbí ìtúpalẹ̀ ìtàn glaze kọ̀ọ̀kan, UMF rẹ̀, àti ẹ̀yà tí a fi ohun èlò tí wọ́n ń tà níbi tí ẹ wà ṣe.",
     "famousGlaze": "Glaze {name} ({native}): ìlànà ìbílẹ̀ rẹ̀ tàbí ìtúpalẹ̀ ìtàn, ìsun, UMF àti orísun, àti ẹ̀yà tí a fi ohun èlò tí wọ́n ń tà níbi tí ẹ wà ṣe.",
+    "clays": "Àwọn amọ̀ ìṣòwò àti slip kárí ayé: ìdínkù ìwọ̀n, fífà omi mu, ààlà ìsun, ìfẹ̀sí ooru àti dátà TDS.",
+    "clayInfo": "{name}: ìdínkù TDS, fífà omi mu, ààlà ìsun àti àkọsílẹ̀ amọ̀ nínú ibi ìkówèésí amọ̀ Glazecalc.",
+    "shrinkage": "Ẹ̀rọ ìṣirò ìdínkù amọ̀ ọ̀fẹ́: yí ìwọ̀n tútù sí sísun, ṣírò ìwọ̀n mímọ àti ìdérí pẹ̀lú ààyè lọ́nà rírọrùn.",
+    "vitrification": "Ṣàyẹ̀wò vitrification amọ̀ àti ife tí ń jò: ṣírò sísè omi, SHAB, ihò ASTM C373, ìkìmọ́lẹ̀ àti SG slip.",
+    "materialsCompare": "Fi ohun èlò seramiki àti amọ̀ wé ara wọn: ìdínkù, fífà omi, ìrọ̀rùn, ìkìmọ́lẹ̀, oxide àti LOI.",
+    "clayAndGlazeFit": "Ìtọ́sọ́nà rírọrùn lórí ìdínkù amọ̀, vitrification, ife tí ń jò, ìdánwò BWIW/IWCT àti ìsun amọ̀ dúdú.",
     "imageAlt": "Àmì Glazecalc àti àkọlé rẹ̀, kẹ́mísírì glaze ọ̀fẹ́ fún amọ̀kòkò, lẹ́gbẹ̀ẹ́ fọ́tò àwọn àkójọ cone tí a ti sun."
   },
   "notices": {

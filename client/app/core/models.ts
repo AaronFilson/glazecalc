@@ -1,4 +1,5 @@
 import type { MaterialField, UmfResult } from '../../../lib/chemistry';
+import type { BodyClass, DataSheet, FormingMethod, MaterialClass, RecipeKind, WaterBasis } from '../../../lib/body';
 import type { FiringBand } from '../../../lib/recipe/limits';
 import type { Atmosphere, FiringBlock } from '../../../lib/cones/firing';
 import type { ConeResult } from '../../../lib/cones/results';
@@ -37,7 +38,9 @@ export interface LibraryInfo {
   hazards?: string;
   source?: { name: string; url?: string; date?: string; kind?: string };
   /** Physical data-sheet figures from the record's primary source. */
-  sheet?: Record<string, unknown>;
+  sheet?: DataSheet;
+  /** Material classification and traits (e.g. materialClass, calcined). */
+  traits?: { materialClass?: MaterialClass; calcined?: boolean; [key: string]: unknown };
   /** Adds nothing to the unity formula: stains, gums, silicon carbide. */
   noChemistry?: boolean;
   /** Uses another record's chemistry, named here, for one with no analysis of its own. */
@@ -131,6 +134,83 @@ export interface FiringLink {
   /** The cone it was fired to there, as the firing block writes it, and the atmosphere: for the result cards. */
   cone?: string;
   atmosphere?: Atmosphere;
+  /** Optional clay body tested in this firing. */
+  clayId?: string;
+  clayUuid?: string;
+  clayName?: string;
+}
+
+/** A clay body, casting slip, slip, engobe, or terra sigillata (server/models/clay.ts). */
+export interface ClayBar {
+  date?: string;
+  cone?: string;
+  atmosphere?: Atmosphere;
+  firingId?: string;
+  label?: string;
+  notes?: string;
+  mark?: number | string;
+  dry?: number | string;
+  fired?: number | string;
+  firedWeight?: number | string;
+  soakedWeight?: number | string;
+  suspendedWeight?: number | string;
+  span?: number | string;
+  bow?: number | string;
+  sag?: number | string;
+}
+
+export interface SlipStep {
+  date?: string;
+  water?: number | string;
+  deflocculant?: number | string;
+  sg?: number | string;
+  viscosity?: string;
+  notes?: string;
+}
+
+export interface BaseClayLink {
+  clayId?: string;
+  clayUuid?: string;
+  name: string;
+}
+
+export interface ClayTargets {
+  absorption?: { min?: number; max?: number };
+  shrinkage?: { min?: number; max?: number };
+}
+
+export interface ClayWak {
+  value: number;
+  range?: string;
+}
+
+export interface Clay extends Owned, LibraryInfo {
+  name: string;
+  slug?: string;
+  lang?: string;
+  uuid?: string;
+  rev?: number;
+  date?: string;
+  notes?: string[] | string;
+  kind?: Exclude<RecipeKind, 'glaze'>;
+  bodyClass?: BodyClass | '';
+  forming?: FormingMethod | '';
+  standardUuid?: string;
+  firedAt?: FiringBlock | null;
+  color?: string;
+  grog?: string;
+  highIronOrMn?: boolean;
+  wak?: ClayWak;
+  analysis?: Record<string, number>;
+  targets?: ClayTargets;
+  bars?: ClayBar[];
+  materials?: RecipeMaterial[];
+  additives?: Additive[];
+  water?: { amount?: number | string; basis?: WaterBasis } | null;
+  sgTarget?: number | null;
+  slipSteps?: SlipStep[];
+  baseClay?: BaseClayLink | null;
+  updatedAt?: string;
 }
 
 export interface Advice extends Owned {

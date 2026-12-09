@@ -1504,6 +1504,7 @@ export const GUIDE_TITLE_KEYS = [
   ['safe-mixing', 'safeMixing'],
   ['home-safety', 'homeSafety'],
   ['firing', 'firing'],
+  ['clay-and-glaze-fit', 'clayAndGlazeFit'],
   ['teaching-glaze-calculation', 'teachingGlazeCalculation']
 ];
 

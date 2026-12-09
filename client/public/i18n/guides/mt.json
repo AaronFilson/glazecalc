@@ -34,6 +34,14 @@
       "title": "Il-ħami f’forn sempliċi",
       "text": "Il-koni, is-sitters u s-swiċċijiet li tħaddem bl-idejn, bi programmi għall-ħamjiet tal-bisque u tal-glejż."
     },
+    "clayAndGlazeFit": {
+      "title": "It-tafal, il-vitrifikazzjoni u l-qbil tal-glejż",
+      "text": "Tiċkin u daqs tal-għotjien, assorbiment tal-ilma u tazzi li jqattgħu, inverżjoni tal-kwarz u tafal skur bil-ħadid."
+    },
+    "advice": {
+      "title": "Pariri dwar il-glejż",
+      "text": "Noti prattiċi tal-istudjo dwar problemi komuni tal-glejż, flimkien ma’ spazju biex tissejvja l-pariri tiegħek meta tidħol fil-kont."
+    },
     "learnWithJohnBritt": {
       "title": "Tgħallem mal-kors b’xejn tal-glejż ta’ John Britt",
       "text": "Il-kors bil-vidjows b’xejn tiegħu fuq YouTube, unità b’unità, bil-gwidi tagħna x’taqra u eżerċizzji x’tipprova f’Glazecalc. Bl-Ingliż."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Materjali standard",
       "text": "Kull materjal tal-librerija bl-analiżi tal-ossidi, il-kontribut fil-formula ta’ Seger u l-perikli tiegħu."
+    },
+    "clays": {
+      "title": "Tafal standard",
+      "text": "Taħlitiet kummerċjali u ta’ referenza tat-tafal bit-tiċkin, l-assorbiment tal-ilma u l-meded tal-ħami ppubblikati."
     },
     "famous": {
       "title": "Glejżijiet famużi",

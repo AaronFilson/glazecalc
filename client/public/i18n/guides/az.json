@@ -34,6 +34,14 @@
       "title": "Sadə kürədə bişirmə",
       "text": "Konuslar, Kiln-Sitter və əl açarları, biskvit və şirli bişirmə qrafikləri ilə."
     },
+    "clayAndGlazeFit": {
+      "title": "Gil kütlələri, şüşələşmə və şir uyğunluğu",
+      "text": "Yığılma və qapaq ölçüsü, su udma və sızdıran fincanlar, kvars inversiyası və tünd dəmirli gillər."
+    },
+    "advice": {
+      "title": "Şir məsləhətləri",
+      "text": "Geniş yayılmış şir problemləri üzrə praktiki emalatxana qeydləri, üstəgəl daxil olduqda öz məsləhətlərinizi saxlamaq üçün yer."
+    },
     "learnWithJohnBritt": {
       "title": "Con Brittin pulsuz şir kursu ilə öyrənin",
       "text": "Onun YouTube-dakı pulsuz video kursu, bölmə-bölmə, oxumaq üçün bələdçilərimiz və Glazecalc-da sınamaq üçün tapşırıqlarla. İngilis dilində."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standart xammallar",
       "text": "Kitabxanadakı hər xammal — oksid analizi, vahid formula töhfəsi və təhlükələri ilə."
+    },
+    "clays": {
+      "title": "Standart gillər",
+      "text": "Dərc olunmuş yığılma, su udma və bişirmə aralıqları ilə kommersiya və istinad gil kütlələri."
     },
     "famous": {
       "title": "Məşhur şirlər",

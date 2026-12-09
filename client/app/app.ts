@@ -39,6 +39,7 @@ import { sameSitePath } from './core/signed-in.guard';
 import { formatDate } from './shared/format';
 import { errorMessage } from './core/error-message';
 import { RichText } from './i18n/rich-text';
+import { isClayScopeTranslated } from './i18n/clay-i18n';
 import { OFFERED_LANGUAGES, OPEN_PAGE, PAGE_LANGUAGE, languageName, pagePath, pathIn } from './i18n/language';
 import { LanguageLinks } from './i18n/language-links';
 import { ownLanguagePage } from './i18n/own-language';
@@ -55,8 +56,8 @@ const APP_PAGES = [
   { path: '/additive', label: marker('nav.additives') },
   { path: '/firing', label: marker('nav.firingLogs') },
   { path: '/notes', label: marker('nav.notes') },
-  { path: '/advice', label: marker('nav.advice') },
-  { path: '/guides', label: marker('nav.guides') }
+  { path: '/guides', label: marker('nav.guides') },
+  { path: '/clay', label: marker('nav.clays') }
 ];
 
 @Component({
@@ -170,10 +171,10 @@ const APP_PAGES = [
                 <a routerLink="/guides" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t('nav.guides') }}</a>
               </li>
               <li>
-                <a routerLink="/advice" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t('nav.advice') }}</a>
+                <a routerLink="/about" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t('nav.about') }}</a>
               </li>
               <li>
-                <a routerLink="/about" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t('nav.about') }}</a>
+                <a routerLink="/clays" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t('nav.clays') }}</a>
               </li>
             </ul>
             <!-- Not while a sign-in waits for its second step: they would start it again. -->
@@ -362,6 +363,11 @@ const APP_PAGES = [
           <a routerLink="/guides">{{ t('footer.guides') }}</a>
           <a routerLink="/cones">{{ conesLabel(t('titles.cones')) }}</a>
           <a routerLink="/materials">{{ t('nav.materials') }}</a>
+          @if (clayToolsTranslated) {
+            <a routerLink="/clays">{{ t('nav.clays') }}</a>
+            <a routerLink="/shrinkage">{{ withoutBrand(t('titles.shrinkage')) }}</a>
+            <a routerLink="/vitrification">{{ withoutBrand(t('titles.vitrification')) }}</a>
+          }
           <a routerLink="/famous-glazes">{{ withoutBrand(t('titles.famousGlazes')) }}</a>
           <a routerLink="/advice">{{ t('footer.advice') }}</a>
           <a routerLink="/privacy">{{ t('footer.privacy') }}</a>
@@ -407,6 +413,7 @@ export class App implements OnInit {
   private readonly main = viewChild.required<ElementRef<HTMLElement>>('main');
 
   protected readonly pages = APP_PAGES;
+  protected readonly clayToolsTranslated = isClayScopeTranslated(inject(PAGE_LANGUAGE));
   /** The first letter of the account's email, for its round initial; none for a trial. */
   protected readonly initialLetter = computed(() =>
     this.auth.shownTrial() ? null : (this.auth.shownName()?.charAt(0).toLocaleUpperCase() ?? null)

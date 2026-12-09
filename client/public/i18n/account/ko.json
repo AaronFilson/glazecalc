@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {레시피 #건}}",
       "materials": "{count, plural, other {원료 #건}}",
       "additives": "{count, plural, other {첨가제 #건}}",
+      "clays": "{count, plural, other {점토 #건}}",
       "firing": "{count, plural, other {소성 기록 #건}}",
       "notes": "{count, plural, other {메모 #건}}",
       "advice": "{count, plural, other {조언 #건}}"

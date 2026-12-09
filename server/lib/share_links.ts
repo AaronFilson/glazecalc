@@ -20,6 +20,7 @@ import firing from '../../lib/cones/firing.js';
 import type { FiringBlock } from '../../lib/cones/firing.js';
 import results from '../../lib/cones/results.js';
 import Additive from '../models/additive.ts';
+import Clay from '../models/clay.ts';
 import Material from '../models/material.ts';
 import Recipe from '../models/recipe.ts';
 import ShareLink from '../models/share_link.ts';
@@ -50,16 +51,25 @@ export const linkOf = async (recipeId: string, ownedBy: string) =>
  * A link whose recipe is gone is left out.
  */
 export async function sharedBy(ownedBy: string) {
-  const links = await ShareLink.find({ ownedBy }, { _id: 0, recipeId: 1, createdAt: 1, includeNotes: 1 })
+  const links = await ShareLink.find({ ownedBy }, { _id: 0, recipeId: 1, recordKind: 1, createdAt: 1, includeNotes: 1 })
     .sort({ createdAt: -1 })
     .lean();
   if (!links.length) return [];
-  const recipes = await Recipe.find({ _id: { $in: links.map((link) => link.recipeId) }, ownedBy }, { title: 1 }).lean();
-  const titles = new Map(recipes.map((recipe) => [String(recipe._id), recipe.title ?? '']));
+  const recipeIds = links.filter((l) => l.recordKind !== 'clay').map((l) => l.recipeId);
+  const clayIds = links.filter((l) => l.recordKind === 'clay').map((l) => l.recipeId);
+  const [recipes, clays] = await Promise.all([
+    recipeIds.length ? Recipe.find({ _id: { $in: recipeIds }, ownedBy }, { title: 1 }).lean() : [],
+    clayIds.length ? Clay.find({ _id: { $in: clayIds }, ownedBy }, { name: 1 }).lean() : []
+  ]);
+  const titles = new Map<string, string>([
+    ...recipes.map((recipe): [string, string] => [String(recipe._id), recipe.title ?? '']),
+    ...clays.map((clay): [string, string] => [String(clay._id), clay.name ?? ''])
+  ]);
   return links
     .filter((link) => titles.has(String(link.recipeId)))
     .map((link) => ({
       recipeId: String(link.recipeId),
+      ...(link.recordKind === 'clay' && { recordKind: 'clay' as const }),
       title: titles.get(String(link.recipeId)) as string,
       createdAt: link.createdAt,
       includeNotes: link.includeNotes === true
@@ -286,9 +296,53 @@ export async function sharedRecipe(recipe: Row, includeNotes: boolean, ownedBy: 
   };
 }
 
+/** What the shared page is sent for a clay body or slip record: safe public fields only. */
+export async function sharedClay(clay: Row, includeNotes: boolean, ownedBy: string): Promise<Row> {
+  const { hazards } = await standardRecords();
+  const lines = (list: unknown) =>
+    Array.isArray(list) ? list.map((line) => sentLine(line, hazards)).filter((line) => line !== null) : [];
+  const materials = lines(clay.materials);
+  const additives = lines(clay.additives);
+  const notes = includeNotes ? [clay.notes].flat().filter(isText) : [];
+  const stated = firing.cleanFiring(clay.firedAt as FiringBlock | undefined);
+  const firedAt = includeNotes || !stated ? stated : firing.cleanFiring({ ...stated, schedule: undefined });
+  const bars =
+    includeNotes && Array.isArray(clay.bars)
+      ? clay.bars
+          .filter((bar): bar is Row => Boolean(bar) && typeof bar === 'object')
+          .map(({ firingId: _ignored, ...rest }) => rest)
+      : [];
+  const slipSteps = includeNotes && Array.isArray(clay.slipSteps) ? clay.slipSteps : [];
+  return {
+    recordKind: 'clay',
+    name: isText(clay.name) ? clay.name : '',
+    title: isText(clay.name) ? clay.name : '',
+    ...(isText(clay.date) && { date: clay.date }),
+    ...(isText(clay.kind) && { kind: clay.kind }),
+    ...(isText(clay.bodyClass) && { bodyClass: clay.bodyClass }),
+    ...(isText(clay.forming) && { forming: clay.forming }),
+    ...(isText(clay.color) && { color: clay.color }),
+    ...(isText(clay.grog) && { grog: clay.grog }),
+    ...(clay.highIronOrMn === true && { highIronOrMn: true }),
+    ...(firedAt ? { firedAt } : {}),
+    ...(clay.sheet && typeof clay.sheet === 'object' ? { sheet: clay.sheet } : {}),
+    ...(clay.wak && typeof clay.wak === 'object' ? { wak: clay.wak } : {}),
+    ...(clay.analysis && typeof clay.analysis === 'object' ? { analysis: clay.analysis } : {}),
+    ...(clay.targets && typeof clay.targets === 'object' ? { targets: clay.targets } : {}),
+    ...(clay.water && typeof clay.water === 'object' ? { water: clay.water } : {}),
+    ...(typeof clay.sgTarget === 'number' && { sgTarget: clay.sgTarget }),
+    materials,
+    additives,
+    ...(notes.length && { notes }),
+    ...(bars.length && { bars }),
+    ...(slipSteps.length && { slipSteps }),
+    borrowed: await borrowedFor(additives as Row[], ownedBy)
+  };
+}
+
 /**
- * The recipe a secret opens, as the shared page is sent it, or null: no such
- * link (never made, replaced or stopped), or the recipe is gone (in the
+ * The recipe or clay a secret opens, as the shared page is sent it, or null: no such
+ * link (never made, replaced or stopped), or the record is gone (in the
  * Trash, deleted, or its account deleted). Each is the same null, so the page
  * cannot tell them apart, nor tell anyone whether a link once worked.
  */
@@ -296,6 +350,11 @@ export async function openShared(secret: string): Promise<Row | null> {
   if (!looksLikeSecret(secret)) return null;
   const link = await ShareLink.findOne({ hash: hashOf(secret) }).lean();
   if (!link) return null;
+  if (link.recordKind === 'clay') {
+    const clay = await Clay.findOne({ _id: link.recipeId, ownedBy: link.ownedBy }).lean();
+    if (!clay) return null;
+    return sharedClay(clay as Row, link.includeNotes === true, link.ownedBy);
+  }
   const recipe = await Recipe.findOne({ _id: link.recipeId, ownedBy: link.ownedBy }).lean();
   if (!recipe) return null;
   return sharedRecipe(recipe as Row, link.includeNotes === true, link.ownedBy);

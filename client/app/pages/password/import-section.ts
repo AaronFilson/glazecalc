@@ -9,7 +9,7 @@ import { errorMessage } from '../../core/error-message';
 import { DatePipe } from '../../shared/format-pipes';
 
 /** The kinds of record an import carries, in the order the page lists them (server/lib/import_data.ts). */
-export const IMPORT_KINDS = ['recipes', 'materials', 'additives', 'firing', 'notes', 'advice'] as const;
+export const IMPORT_KINDS = ['recipes', 'materials', 'additives', 'clays', 'firing', 'notes', 'advice'] as const;
 export type ImportKind = (typeof IMPORT_KINDS)[number];
 export type Choice = 'both' | 'skip' | 'replace';
 
@@ -63,6 +63,7 @@ const KIND_NAMES: Record<ImportKind, string> = {
   recipes: marker('account.import.kinds.recipes'),
   materials: marker('account.import.kinds.materials'),
   additives: marker('account.import.kinds.additives'),
+  clays: marker('account.import.kinds.clays'),
   firing: marker('account.import.kinds.firing'),
   notes: marker('account.import.kinds.notes'),
   advice: marker('account.import.kinds.advice')

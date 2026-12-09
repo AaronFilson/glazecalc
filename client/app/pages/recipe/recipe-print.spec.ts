@@ -574,8 +574,10 @@ describe('RecipePrint', () => {
     expect(qrToggle).not.toBeNull();
     qrToggle.click();
     await settle(fixture);
-    await new Promise((r) => setTimeout(r, 25));
-    await settle(fixture);
+    await vi.waitFor(async () => {
+      await settle(fixture);
+      expect(root.querySelector('img.print-qr')).not.toBeNull();
+    });
     const qrImg = root.querySelector('img.print-qr') as HTMLImageElement;
     expect(qrImg).not.toBeNull();
     expect(qrImg.getAttribute('src')).toMatch(/^data:image\/svg\+xml;base64,/);

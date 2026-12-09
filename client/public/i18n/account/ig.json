@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {usoro glaze #}}",
       "materials": "{count, plural, other {ihe #}}",
       "additives": "{count, plural, other {ihe mgbakwunye #}}",
+      "clays": "{count, plural, other {ụrọ #}}",
       "firing": "{count, plural, other {ndekọ ọkụ #}}",
       "notes": "{count, plural, other {ndetu # n'akwụkwọ ndetu}}",
       "advice": "{count, plural, other {ndụmọdụ #}}"

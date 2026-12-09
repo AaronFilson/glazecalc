@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# recipe} other {# recipe}}",
       "materials": "{count, plural, one {# material} other {# material}}",
       "additives": "{count, plural, one {# additive} other {# additive}}",
+      "clays": "{count, plural, one {# luwad} other {# luwad}}",
       "firing": "{count, plural, one {# firing log} other {# firing log}}",
       "notes": "{count, plural, one {# entry sa notebook} other {# entry sa notebook}}",
       "advice": "{count, plural, one {# payo} other {# payo}}"

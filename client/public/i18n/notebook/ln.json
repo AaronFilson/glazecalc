@@ -29,6 +29,10 @@
         "title": "Biloko ya émail",
         "text": "Bakisa biloko na yo moko ya ebandeli, uta na formule chimique to analyse ya motɛki."
       },
+      "clay": {
+        "title": "Mabele ya lima mpe ba-pâtes",
+        "text": "Landa mabele ya lima ya ba-saki ya atelie, bokɛmi, bamekano ya kotɔkisa, ba-barres ya vitrification, ba-recettes ya pâte mpe ba-barbotines ya kosopa."
+      },
       "additive": {
         "title": "Babakisi mpe ba-colorants",
         "text": "Bomba ba-colorants mpe ba-opacifiants oyo obakisaka likolo ya émail ya base."
@@ -135,6 +139,7 @@
       "recipes": "Recette",
       "materials": "Eloko",
       "additives": "Mobakisi",
+      "clays": "Mabele ya lima",
       "notes": "Note",
       "firing": "Mokanda ya kotumba",
       "advice": "Toli",

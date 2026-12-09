@@ -39,7 +39,14 @@
     "materials": "Standart syrça materiallary: analiz we howplar - Glazecalc",
     "materialInfo": "{name}: oksid analizi we howplar - Glazecalc",
     "famousGlazes": "Meşhur syrçalar - Glazecalc",
-    "famousGlaze": "{name} syrçasy - Glazecalc"
+    "famousGlaze": "{name} syrçasy - Glazecalc",
+    "clays": "Standart keramiki massalar: kiçelme, suw siňdiriş we bişiriş aralyklary - Glazecalc",
+    "clayInfo": "{name}: keramiki massa kiçelmesi, suw siňdirişi we TDS - Glazecalc",
+    "clay": "Toýunlar we keramiki massalar - Glazecalc",
+    "shrinkage": "Toýun kiçelme we gapak ölçegi kalkulýatory - Glazecalc",
+    "vitrification": "Aýnalaşma, gaýnatma suw siňdirişi we suwuk toýun udel agramy kalkulýatory - Glazecalc",
+    "materialsCompare": "Keramiki materiallary we toýunlary ýanaşyk deňeşdir - Glazecalc",
+    "clayAndGlazeFit": "Keramiki massalar, aýnalaşma we syrçanyň gabat gelşi - Glazecalc"
   },
   "nav": {
     "skip": "Esasy mazmuna geç",
@@ -54,6 +61,7 @@
     "notes": "Bellikler",
     "advice": "Maslahatlar",
     "guides": "Gollanmalar",
+    "clays": "Toýunlar",
     "about": "Programma barada",
     "account": "Hasap",
     "trialAccount": "Synag hasaby",
@@ -214,6 +222,12 @@
     "materialInfoLong": "Glazecalc programmasynyň syrça materiallarynyň standart toplumynda {name}: onuň oksid analizi, Zeger formulasyna goşandy, gyzdyrylanda ýitgisi we howplary.",
     "famousGlazes": "Dünýäniň meşhur syrçalary: däp bolan reseptler ýa-da taryhy analizler, Zeger formulalary we ýakynyňyzda satylýan materiallardan düzülen görnüşler.",
     "famousGlaze": "{name} ({native}) syrçasy: onuň däp bolan resepti ýa-da taryhy analizi, bişirişi, Zeger formulasy we çeşmeleri, şeýle hem siziň ýaşaýan ýeriňizde satylýan materiallardan düzülen görnüşi.",
+    "clays": "Dünýä öndürijileriniň söwda keramiki massalary we suwuk toýunlary: kiçelme, suw siňdiriş, bişiriş aralyklary, termiki giňelme we TDS maglumatlary.",
+    "clayInfo": "{name}: Glazecalc standart toýun toplumynda esasy TDS kiçelmesi, suw siňdirişi, bişiriş aralygy we keramiki massa bellikleri.",
+    "shrinkage": "Küýzegärler üçin mugt toýun kiçelme kalkulýatory: çyg ölçegleri bişen ölçeglere öwrüň, gapak we oturtma aralygyny aňsat hasaplaň.",
+    "vitrification": "Toýnuň aýnalaşmasyny barlaň: gaýnatma suw siňdirişini, SHAB kiçelmesini, ASTM C373 öýjükliligini, dykyzlygy we suwuk toýun udel agramyny hasaplaň.",
+    "materialsCompare": "Keramiki çig mallary we toýunlary ýanaşyk deňeşdiriň: kiçelme, suw siňdiriş, maýyşgaklyk, dykyzlyk, oksidler we gyzdyrylanda ýitgi (LOI).",
+    "clayAndGlazeFit": "Toýun kiçelmesi, aýnalaşma, suw syzdyrýan käseler, gaýnag-buz jaýryk synaglary (BWIW, IWCT) we gara demirli toýunlary bişirmek boýunça gollanma.",
     "imageAlt": "Glazecalc nyşany we onuň sözbaşysy — küýzegärler üçin mugt syrça himiýasy — bişirilen konus toplumlarynyň suratynyň ýanynda."
   },
   "notices": {

@@ -29,6 +29,10 @@
         "title": "Metswako",
         "text": "Kenya metswako ya hao ka bowena, ho tswa ho chemical formula kapa tshekatsheko ya morekisi."
       },
+      "clay": {
+        "title": "Matsopa le dibopeho tsa letsopa",
+        "text": "Latedisa matsopa a mekotla a studio, ho honyela, diteko tsa ho bedisa, dibara tsa vitrification, di-recipe tsa letsopa le di-casting slip."
+      },
       "additive": {
         "title": "Dintho tse eketswang le mebala",
         "text": "Boloka mebala le di-opacifier tseo o di eketsang hodima base glaze."
@@ -135,6 +139,7 @@
       "recipes": "Recipe",
       "materials": "Motswako",
       "additives": "Ntho e eketswang",
+      "clays": "Letsopa",
       "notes": "Ntlha",
       "firing": "Rekoto ya ho tjhesa",
       "advice": "Keletso",

@@ -39,7 +39,14 @@
     "materials": "Materjali standard tal-glejż: analiżi u perikli - Glazecalc",
     "materialInfo": "{name}: analiżi tal-ossidi u perikli - Glazecalc",
     "famousGlazes": "Glejżijiet famużi - Glazecalc",
-    "famousGlaze": "Glejż {name} - Glazecalc"
+    "famousGlaze": "Glejż {name} - Glazecalc",
+    "clays": "Tafal standard: tiċkin, assorbiment u meded tal-ħami - Glazecalc",
+    "clayInfo": "{name}: tiċkin, assorbiment u skeda teknika tat-tafal - Glazecalc",
+    "clay": "Tafal u taħlitiet tat-tafal - Glazecalc",
+    "shrinkage": "Kalkulatur tat-tiċkin tat-tafal u d-daqs tal-għotjien - Glazecalc",
+    "vitrification": "Kalkulatur tal-vitrifikazzjoni, l-assorbiment bit-tgħolija u l-SG tas-slip - Glazecalc",
+    "materialsCompare": "Qabbel materjali taċ-ċeramika u tafal ħdejn xulxin - Glazecalc",
+    "clayAndGlazeFit": "It-tafal, il-vitrifikazzjoni u l-qbil tal-glejż - Glazecalc"
   },
   "nav": {
     "skip": "Aqbeż għall-kontenut",
@@ -54,6 +61,7 @@
     "notes": "Noti",
     "advice": "Pariri",
     "guides": "Gwidi",
+    "clays": "Tafal",
     "about": "Dwar",
     "account": "Kont",
     "trialAccount": "Prova",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} fil-librerija standard ta’ Glazecalc tal-materjali tal-glejż: l-analiżi tal-ossidi, il-kontribut fil-formula ta’ Seger, it-telf mit-tqabbid bin-nar u l-perikli.",
     "famousGlazes": "Glejżijiet famużi madwar id-dinja: ir-riċetta tradizzjonali jew l-analiżi storika ta’ kull glejż, il-formula ta’ Seger u verżjoni b’materjali lokali.",
     "famousGlaze": "Il-glejż {name} ({native}): ir-riċetta tradizzjonali jew l-analiżi storika tiegħu, il-ħami, il-formula ta’ Seger u s-sorsi, u verżjoni bil-materjali li jinbiegħu fejn tinsab int.",
+    "clays": "Taħlitiet kummerċjali tat-tafal u slip madwar id-dinja: tiċkin, assorbiment tal-ilma, meded tal-ħami, espansjoni termika u skedi tekniċi.",
+    "clayInfo": "{name}: tiċkin mill-iskeda teknika primarja, assorbiment tal-ilma, medda tal-ħami u noti dwar it-tafal fil-librerija tat-tafal standard ta’ Glazecalc.",
+    "shrinkage": "Kalkulatur b’xejn tat-tiċkin tat-tafal għall-fuħħarin: aqleb id-daqs imxarrab għal moħmi, ikkalkula qisien fuq it-torn u l-ispazju għall-għotjien.",
+    "vitrification": "Iċċekkja l-vitrifikazzjoni u t-tazzi li jqattgħu: l-assorbiment bit-tgħolija, it-tiċkin SHAB, il-porożità ASTM C373, id-densità u l-SG tas-slip.",
+    "materialsCompare": "Qabbel materji primi taċ-ċeramika u tafal ħdejn xulxin: tiċkin, assorbiment, plastiċità, daqs tal-partikoli, densità, ossidi u telf mat-tisħin.",
+    "clayAndGlazeFit": "Gwida ċara dwar it-tiċkin tat-tafal, il-vitrifikazzjoni, it-tazzi li jqattgħu, it-testijiet tax-xegħir (BWIW u IWCT) u l-ħami ta’ tafal skur.",
     "imageAlt": "Il-logo ta’ Glazecalc u l-intestatura tiegħu, kimika tal-glazes b’xejn għall-fuħħara, ħdejn ritratt ta’ pakketti ta’ koni maħmija."
   },
   "notices": {

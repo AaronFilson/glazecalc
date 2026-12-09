@@ -29,6 +29,10 @@
         "title": "Izejvielas",
         "text": "Pievienojiet savas izejvielas no ķīmiskās formulas vai piegādātāja analīzes."
       },
+      "clay": {
+        "title": "Māli un keramikas masas",
+        "text": "Sekojiet līdzi pirktajiem darbnīcas māliem, rukumam, vārīšanas pārbaudēm, saķepšanas provēm, keramikas masu receptēm un liešanas šlikeriem."
+      },
       "additive": {
         "title": "Piedevas un krāsvielas",
         "text": "Glabājiet krāsvielas un blāvotājus, ko pievienojat papildus pamatglazūrai."
@@ -135,6 +139,7 @@
       "recipes": "Recepte",
       "materials": "Izejviela",
       "additives": "Piedeva",
+      "clays": "Māls",
       "notes": "Piezīme",
       "firing": "Apdedzināšanas žurnāls",
       "advice": "Padoms",

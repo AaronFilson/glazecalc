@@ -39,7 +39,14 @@
     "materials": "Standardne sirovine za glazure: analiza i opasnosti - Glazecalc",
     "materialInfo": "{name}: oksidna analiza i opasnosti - Glazecalc",
     "famousGlazes": "Čuvene glazure - Glazecalc",
-    "famousGlaze": "Glazura {name} - Glazecalc"
+    "famousGlaze": "Glazura {name} - Glazecalc",
+    "clays": "Standardne keramičke mase: skupljanje, upijanje i rasponi pečenja - Glazecalc",
+    "clayInfo": "{name}: skupljanje, upijanje i tehnički list keramičke mase - Glazecalc",
+    "clay": "Gline i keramičke mase - Glazecalc",
+    "shrinkage": "Kalkulator skupljanja gline i dimenzija poklopca - Glazecalc",
+    "vitrification": "Kalkulator sinterovanja, upijanja kuvanjem i rel. gustoće šlikera - Glazecalc",
+    "materialsCompare": "Uporedite keramičke sirovine i gline jedno pored drugog - Glazecalc",
+    "clayAndGlazeFit": "Keramičke mase, sinterovanje i usklađenost glazure - Glazecalc"
   },
   "nav": {
     "skip": "Preskoči na sadržaj",
@@ -54,6 +61,7 @@
     "notes": "Beleške",
     "advice": "Saveti",
     "guides": "Vodiči",
+    "clays": "Gline",
     "about": "O aplikaciji",
     "account": "Nalog",
     "trialAccount": "Probni nalog",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} u standardnoj biblioteci sirovina za glazure aplikacije Glazecalc: njena oksidna analiza, doprinos Segerovoj formuli, gubitak žarenjem i opasnosti.",
     "famousGlazes": "Čuvene glazure iz celog sveta: tradicionalni recept ili istorijska analiza, Segerova formula i verzija od sirovina iz vaše okoline.",
     "famousGlaze": "Glazura {name} ({native}): njen tradicionalni recept ili istorijska analiza, pečenje, Segerova formula i izvori, i verzija od sirovina koje se prodaju tamo gde se nalazite.",
+    "clays": "Komercijalne keramičke mase i šlikeri širom sveta: skupljanje, upijanje vode, rasponi pečenja, toplotno širenje i podaci iz tehničkih listova.",
+    "clayInfo": "{name}: tehnički podaci o skupljanju, upijanju vode, rasponu pečenja i napomene u standardnoj biblioteci glina aplikacije Glazecalc.",
+    "shrinkage": "Besplatni kalkulator skupljanja gline: preračunajte mokre i pečene mere, dimenzije za izvlačenje na točku i zazore poklopaca sa žlebom.",
+    "vitrification": "Proverite sinterovanje gline i propuštanje šolja: izračunajte upijanje vode kuvanjem, SHAB skupljanje, poroznost po ASTM C373, gustinu i SG šlikera.",
+    "materialsCompare": "Uporedite keramičke sirovine i gline jednu pored druge: skupljanje, upijanje, plastičnost, veličinu zrna, gustinu, okside i gubitak žarenjem.",
+    "clayAndGlazeFit": "Vodič na jednostavnom jeziku o skupljanju gline, sinterovanju, šoljama koje propuštaju, testovima BWIW i IWCT i pečenju tamnih glina sa gvožđem.",
     "imageAlt": "Logotip aplikacije Glazecalc i njen naslov, besplatna hemija glazura za keramičare, pored fotografije pečenih skupova kontrolnih kupa."
   },
   "notices": {

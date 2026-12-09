@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {စဉ့်ဖော်စပ်နည်း # ခု}}",
       "materials": "{count, plural, other {ကုန်ကြမ်းပစ္စည်း # ခု}}",
       "additives": "{count, plural, other {ဖြည့်စွက်ပစ္စည်း # ခု}}",
+      "clays": "{count, plural, other {ရွှံ့စေး # ခု}}",
       "firing": "{count, plural, other {မီးဖုတ်မှတ်တမ်း # ခု}}",
       "notes": "{count, plural, other {မှတ်စုစာအုပ် မှတ်တမ်း # ခု}}",
       "advice": "{count, plural, other {အကြံပြုချက် # ခု}}"

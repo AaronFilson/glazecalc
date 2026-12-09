@@ -767,6 +767,7 @@
     "drySgEmpty": "Hanya berat kering memerlukannya; air untuk ditambah tidak memerlukannya. Taipnya jika anda tahu.",
     "drySgNeeded": "Taip graviti tentu bahan kering untuk melihat berat sepuh kering di dalam baldi dan air untuk kelompok baharu.",
     "estimate": {
+      "sheet": "Anggaran, {sg}, daripada helaian data setiap bahan. Tukarnya jika anda mempunyai angka yang lebih tepat.",
       "mineral": "Anggaran, {sg}, daripada komposisi setiap bahan: ketumpatan mineralnya yang diukur. Tukarnya jika anda mempunyai angka yang lebih tepat.",
       "kind": "Anggaran, {sg}: feldspar dan tanah liat mempunyai nilai kira-kira 2.6. Tukarnya jika anda mempunyai angka yang lebih tepat.",
       "glass": "Anggaran, {sg}, dikira daripada oksida frit (ia merupakan kaca). Tukarnya jika anda mempunyai angka yang lebih tepat.",

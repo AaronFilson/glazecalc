@@ -34,6 +34,14 @@
       "title": "Coure en un forn bàsic",
       "text": "Cons, interruptors de con i reguladors manuals, amb programes per a coccions de bescuit i d’esmalt."
     },
+    "clayAndGlazeFit": {
+      "title": "Pastes ceràmiques, vitrificació i acoblament de l’esmalt",
+      "text": "Contracció i mida de tapes, absorció d’aigua i tasses que traspuen, inversió del quars i argiles fosques de ferro."
+    },
+    "advice": {
+      "title": "Consells sobre esmalts",
+      "text": "Notes pràctiques de taller sobre problemes habituals d’esmalts, a més d’espai per desar els vostres propis consells quan inicieu sessió."
+    },
     "learnWithJohnBritt": {
       "title": "Apreneu amb el curs gratuït d’esmalts de John Britt",
       "text": "El seu curs gratuït en vídeo a YouTube, unitat per unitat, amb les nostres guies per llegir i exercicis per provar a Glazecalc. En anglès."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Materials estàndard",
       "text": "Cada material de la biblioteca amb la seva anàlisi d’òxids, aportació a la fórmula de Seger i perills."
+    },
+    "clays": {
+      "title": "Argiles estàndard",
+      "text": "Pastes ceràmiques comercials i de referència amb contracció, absorció d’aigua i rangs de cocció publicats."
     },
     "famous": {
       "title": "Esmalts famosos",

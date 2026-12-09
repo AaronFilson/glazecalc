@@ -39,7 +39,14 @@
     "materials": "Lasiteiden vakioraaka-aineet: analyysi ja vaarat – Glazecalc",
     "materialInfo": "{name}: oksidianalyysi ja vaarat – Glazecalc",
     "famousGlazes": "Kuuluisat lasitteet – Glazecalc",
-    "famousGlaze": "Lasite {name} – Glazecalc"
+    "famousGlaze": "Lasite {name} – Glazecalc",
+    "clays": "Vakiosavimassat: kutistuma, vedenimukyky ja polttoalueet – Glazecalc",
+    "clayInfo": "{name}: savimassan kutistuma, vedenimukyky ja tekninen tiedote – Glazecalc",
+    "clay": "Savet ja massat – Glazecalc",
+    "shrinkage": "Saven kutistuma- ja kannen mitoituslaskin – Glazecalc",
+    "vitrification": "Saven sintraantumis-, keittokoe- ja valusaven ominaispainolaskin – Glazecalc",
+    "materialsCompare": "Vertaa keramiikan raaka-aineita ja savia rinnakkain – Glazecalc",
+    "clayAndGlazeFit": "Savimassat, sintraantuminen sekä lasitteen ja massan yhteensopivuus – Glazecalc"
   },
   "nav": {
     "skip": "Siirry sisältöön",
@@ -54,6 +61,7 @@
     "notes": "Muistiinpanot",
     "advice": "Neuvot",
     "guides": "Oppaat",
+    "clays": "Savet",
     "about": "Tietoja",
     "account": "Tili",
     "trialAccount": "Kokeilu",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} Glazecalcin lasiteraaka-aineiden vakiokirjastossa: oksidianalyysi, osuus Segerin kaavassa, polttohäviö ja vaarat.",
     "famousGlazes": "Kuuluisat keramiikan lasitteet (Segerin posliinilasite, seladon, Shino, Oribe): resepti tai analyysi, Segerin kaava (UMF) ja versio lähialueen aineista.",
     "famousGlaze": "{name} ({native}): perinteinen resepti tai historiallinen analyysi, poltto, Segerin kaava, lähteet ja paikallisista raaka-aineista laskettu versio.",
+    "clays": "Kaupalliset savimassat ja valusavet valmistajilta ympäri maailmaa: kutistuma, vedenimukyky, polttoalueet, lämpölaajeneminen ja tekniset tiedotteet.",
+    "clayInfo": "{name}: teknisen tiedotteen mukainen kutistuma, vedenimukyky, polttoalue ja savimassan huomiot Glazecalcin vakiosavikirjastossa.",
+    "shrinkage": "Ilmainen saven kutistumalaskin keraamikoille: muunna märkä- ja polttomitat, laske dreijausmitat ja kansien välykset helposti.",
+    "vitrification": "Tarkista sintraantuminen ja vuotavat mukit: keittokokeen vedenimukyky, SHAB-kutistuma, ASTM C373 -huokoisuus, tilavuuspaino ja valusaven tiheys.",
+    "materialsCompare": "Vertaa keramiikan raaka-aineita ja savia rinnakkain: teknisen tiedotteen kutistuma, vedenimukyky, plastisuus, raekoko, tiheys, oksidit ja polttohäviö.",
+    "clayAndGlazeFit": "Selkeä opas saven kutistumaan, sintraantumiseen, vuotaviin mukeihin, säröilykokeisiin (BWIW ja IWCT) ja tummien rauta- ja mangaanisavien polttoon.",
     "imageAlt": "Glazecalcin logo ja otsikko, ilmaista lasitekemiaa keraamikoille, vieressä valokuva poltetuista keiloista."
   },
   "notices": {

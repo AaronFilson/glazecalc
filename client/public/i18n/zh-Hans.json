@@ -39,7 +39,14 @@
     "materials": "标准釉料原料：成分分析与危害 - Glazecalc",
     "materialInfo": "{name}：氧化物分析与危害 - Glazecalc",
     "famousGlazes": "名釉 - Glazecalc",
-    "famousGlaze": "{name}釉 - Glazecalc"
+    "famousGlaze": "{name}釉 - Glazecalc",
+    "clays": "标准坯土：收缩率、吸水率与烧成范围 - Glazecalc",
+    "clayInfo": "{name}：坯土收缩率、吸水率与技术数据表 - Glazecalc",
+    "clay": "黏土与坯体 - Glazecalc",
+    "shrinkage": "黏土收缩率与盖口尺寸计算器 - Glazecalc",
+    "vitrification": "坯体玻化、煮沸吸水率与泥浆比重计算器 - Glazecalc",
+    "materialsCompare": "并排比较陶瓷原料与黏土 - Glazecalc",
+    "clayAndGlazeFit": "坯体、玻化与坯釉适应性 - Glazecalc"
   },
   "nav": {
     "skip": "跳到正文",
@@ -54,6 +61,7 @@
     "notes": "笔记",
     "advice": "建议",
     "guides": "指南",
+    "clays": "黏土",
     "about": "关于",
     "account": "账户",
     "trialAccount": "试用账户",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name}在 Glazecalc 釉料原料标准库中的资料：氧化物分析、对釉式的贡献量、烧失量和危害。",
     "famousGlazes": "龙泉青瓷釉、志野釉、织部釉、伊兹尼克等世界名釉：传统配方或历史化学分析、釉式（塞格式，UMF），以及用所在地原料配出的版本。",
     "famousGlaze": "{name}（{native}）釉：传统配方或历史分析、烧成、釉式和资料来源，以及用您所在地出售的原料做出的版本。",
+    "clays": "来自全球制造商的市售坯体与泥浆：收缩率、吸水率、烧成范围、热膨胀及一手技术数据表（TDS）数据。",
+    "clayInfo": "{name}：Glazecalc 标准黏土库中的一手技术数据表收缩率、吸水率、烧成范围及坯体备注。",
+    "shrinkage": "免费的陶艺黏土收缩率计算器：轻松换算湿坯与烧后尺寸，计算拉坯尺寸与盖口间隙。",
+    "vitrification": "检查坯体玻化程度与马克杯渗水：计算煮沸吸水率、SHAB 收缩率、ASTM C373 气孔率、体积密度与注浆泥浆比重。",
+    "materialsCompare": "并排比较陶瓷原料与黏土：技术数据表收缩率、吸水率、可塑性、粒度、密度、氧化物与烧前烧失量（LOI）。",
+    "clayAndGlazeFit": "通俗易懂的黏土收缩、玻化、渗水马克杯、沸水冰水釉裂测试（BWIW 与 IWCT）以及深色含铁或含锰黏土烧成指南。",
     "imageAlt": "Glazecalc 的标志和标题“面向陶艺人的免费釉料化学工具”，旁边是一张烧过的测温锥组的照片。"
   },
   "notices": {

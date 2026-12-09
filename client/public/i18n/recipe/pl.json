@@ -767,6 +767,7 @@
     "drySgEmpty": "Potrzebne jest tylko do mas suchych; do ilości wody do dodania nie. Można je wpisać, jeśli jest znane.",
     "drySgNeeded": "Należy wpisać SG suchych surowców, aby zobaczyć ilość suchego szkliwa w wiadrze i wodę na nową porcję.",
     "estimate": {
+      "sheet": "Szacunek, {sg}, na podstawie karty technicznej każdego surowca. Można go zmienić, jeśli zna się dokładniejszą wartość.",
       "mineral": "Szacunek, {sg}, na podstawie tego, z czego składa się każdy surowiec: zmierzonej gęstości jego minerału. Można go zmienić, jeśli zna się dokładniejszą wartość.",
       "kind": "Szacunek, {sg}: skalenie i gliny mają około 2,6. Można go zmienić, jeśli zna się dokładniejszą wartość.",
       "glass": "Szacunek, {sg}, obliczony z tlenków fryt (fryty są szkłem). Można go zmienić, jeśli zna się dokładniejszą wartość.",

@@ -39,7 +39,14 @@
     "materials": "Standardråvarer til glasur: analyse og farer - Glazecalc",
     "materialInfo": "{name}: oxidanalyse og farer - Glazecalc",
     "famousGlazes": "Berømte glasurer - Glazecalc",
-    "famousGlaze": "Glasuren {name} - Glazecalc"
+    "famousGlaze": "Glasuren {name} - Glazecalc",
+    "clays": "Standardlermasser: svind, vandoptagelse og brændingsområder - Glazecalc",
+    "clayInfo": "{name}: svind, vandoptagelse og teknisk datablad for lermasse - Glazecalc",
+    "clay": "Ler og lermasser - Glazecalc",
+    "shrinkage": "Beregner til lersvind og lågmål - Glazecalc",
+    "vitrification": "Beregner til sintring, kogetest og støbelers massefylde - Glazecalc",
+    "materialsCompare": "Sammenlign keramiske råvarer og ler side om side - Glazecalc",
+    "clayAndGlazeFit": "Lermasser, sintring og glasurtilpasning - Glazecalc"
   },
   "nav": {
     "skip": "Spring til indholdet",
@@ -54,6 +61,7 @@
     "notes": "Noter",
     "advice": "Råd",
     "guides": "Vejledninger",
+    "clays": "Ler",
     "about": "Om Glazecalc",
     "account": "Konto",
     "trialAccount": "Prøveperiode",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} i Glazecalcs standardbibliotek over glasurråvarer: oxidanalyse, bidrag til Seger-formlen, glødetab og farer.",
     "famousGlazes": "Berømte keramiske glasurer (Segers porcelænsglasur, seladon, Shino, Oribe): opskrift eller analyse, Seger-formel (UMF) og udgave med lokale råvarer.",
     "famousGlaze": "Glasuren {name} ({native}): dens traditionelle opskrift eller historiske analyse, brænding, Seger-formel og kilder og en udgave lavet af de råvarer, der sælges der, hvor værkstedet ligger.",
+    "clays": "Kommercielle lermasser og støbeler fra producenter i hele verden: svind, vandoptagelse, brændingsområder, termisk udvidelse og primære databladstal.",
+    "clayInfo": "{name}: svind, vandoptagelse, brændingsområde og noter fra producentens datablad i Glazecalcs bibliotek over standardler.",
+    "shrinkage": "Gratis beregner til lersvind for keramikere: omregn våde til brændte mål, beregn drejemål og låg med spillerum på falsen.",
+    "vitrification": "Tjek sintring af ler og krus, der sveder: beregn vandoptagelse ved kogning, SHAB-svind, ASTM C373-porøsitet, rumvægt og støbelers massefylde.",
+    "materialsCompare": "Sammenlign keramiske råvarer og ler side om side: databladssvind, vandoptagelse, plasticitet, kornstørrelse, massefylde, oxider og glødetab.",
+    "clayAndGlazeFit": "Vejledning i klart sprog om lersvind, sintring, svedende krus, krakeleringstests (BWIW og IWCT) og brænding af mørkt jern- eller manganler.",
     "imageAlt": "Glazecalcs logo og overskrift, gratis glasurkemi for keramikere, ved siden af et foto af brændte keglesæt."
   },
   "notices": {
