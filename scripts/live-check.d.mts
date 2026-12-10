@@ -1,4 +1,6 @@
-/** The pages to check: each live language's home, and every English public page. */
+/** The prerendered address of a public page: English, or a standard clay's native market language. */
+export function canonicalPagePath(page: string): string;
+/** The pages to check: each live language's home, and every public page at its prerendered canonical address. */
 export function pagesToCheck(): string[];
 /** What is wrong with the home page's headers, for production or staging (by its host name). */
 export function headerProblems(headers: Headers | Record<string, string>, url: string): string[];
@@ -13,7 +15,7 @@ export function seoPageProblems(
   html: string,
   pagePath: string,
   base: string,
-  options?: { englishOnly?: boolean; structured?: boolean }
+  options?: { englishOnly?: boolean; singleLanguage?: boolean; structured?: boolean }
 ): string[];
 export const SEO_SAMPLE_PAGES: ReadonlySet<string>;
 /** The videos a guide links (YouTube watch addresses): each title and address, in order, once. */
