@@ -607,6 +607,112 @@ describe('the page of a standard material', () => {
     expect(silicaProse).not.toContain('(Silica)');
     expect(silicaPage.querySelector('#use')?.closest('section')?.textContent).toContain('Add 珪石 to a recipe');
   });
+
+  it('renders physical data sheet, multi-cone fired table, materialClass fact, and Compare side by side link, and hides them when clay scope is untranslated', async () => {
+    const clayMat: Material = {
+      ...named('EPK Kaolin'),
+      traits: { materialClass: 'ball clay' },
+      relatedTo: 'Edgar Plastic Kaolin, Silica',
+      sheet: {
+        cone: '6',
+        dryingShrinkage: 5.4,
+        waterOfPlasticity: 31,
+        mesh: '',
+        fired: [
+          { cone: '6', celsius: 1222, firingShrinkage: 6.2, totalShrinkage: 11.6, absorption: 3.1 },
+          { cone: '10' },
+          { celsius: 1100, absorption: 8.5 },
+          {}
+        ]
+      }
+    };
+
+    const { page } = await render(clayMat, 'de', ['en', 'de'], [], {
+      'materials.alias.epk-kaolin': 'EPK Ton\tEdgar Kaolin'
+    });
+
+    // Material class row in About facts + localizedAliases and string relatedTo
+    const aboutText = (page.querySelector('[aria-labelledby="about"]')?.textContent ?? '').replace(/\s+/g, ' ').trim();
+    expect(aboutText).toContain('Material class');
+    expect(aboutText).toContain('Ball clay');
+    expect(aboutText).toContain('EPK Ton');
+    expect(aboutText).toContain('Edgar Kaolin');
+    expect(aboutText).toContain('Edgar Plastic Kaolin');
+
+    // Physical properties panel with top-level sheet facts and multi-cone fired table
+    const sheetSection = page.querySelector('[aria-labelledby="physical-sheet"]') as HTMLElement;
+    expect(sheetSection).not.toBeNull();
+    const sheetText = (sheetSection.textContent ?? '').replace(/\s+/g, ' ').trim();
+    expect(sheetText).toContain('Physical properties');
+    expect(sheetText).toContain('5.4 %');
+    expect(sheetText).toContain('31 %');
+    expect(sheetText).toContain('Cone 6 (1222 °C)');
+    expect(sheetText).toContain('6.2%');
+    expect(sheetText).toContain('11.6%');
+    expect(sheetText).toContain('3.1%');
+    expect(sheetText).toContain('Cone 10');
+    expect(sheetText).toContain('1100 °C');
+    expect(sheetText).toContain('8.5%');
+    expect(sheetText).toContain('—');
+
+    // "Compare side by side" link with ?m=epk-kaolin
+    const compareLink = page.querySelector('a[href="/materials/compare?m=epk-kaolin"]');
+    expect(compareLink).not.toBeNull();
+    expect(compareLink?.textContent?.trim()).toBe('Compare side by side');
+
+    // Fired-only sheet (no top-level sheet fields) renders the fired table without an empty facts list
+    const { page: firedOnlyPage } = await render({
+      ...named('EPK Kaolin'),
+      sheet: { fired: [{ cone: '8', totalShrinkage: 12.0, absorption: 1.8 }] }
+    });
+    const firedOnlySection = firedOnlyPage.querySelector('[aria-labelledby="physical-sheet"]') as HTMLElement;
+    expect(firedOnlySection).not.toBeNull();
+    expect(firedOnlySection.querySelector('dl.facts')).toBeNull();
+    expect(firedOnlySection.querySelector('table')?.textContent).toContain('Cone 8');
+
+    // When language is not in CLAY_SCOPE_LANGUAGES ('zz'), materialClass, physical sheet, and compare link are hidden
+    const { page: untranslatedPage } = await render(clayMat, 'zz', ['en']);
+    expect(untranslatedPage.querySelector('[aria-labelledby="physical-sheet"]')).toBeNull();
+    expect(untranslatedPage.querySelector('a[href*="/materials/compare"]')).toBeNull();
+    expect(untranslatedPage.querySelector('[aria-labelledby="about"]')?.textContent).not.toContain('Material class');
+  });
+
+  it('displays shelf problem alert and guards toggleShelf when shelf load fails', async () => {
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [
+        ...testProviders(),
+        provideRouter([]),
+        { provide: PAGE_LANGUAGE, useValue: 'en' },
+        { provide: REFERENCE_LANGUAGE_LIST, useValue: ['en'] },
+        { provide: ActivatedRoute, useValue: { data: of({ material: named('Silica') }) } }
+      ]
+    });
+    vi.spyOn(TestBed.inject(AuthService), 'hasSession').mockReturnValue(true);
+    const fixture = TestBed.createComponent(MaterialInfoPage);
+    await fixture.whenStable();
+
+    // Initial GET /shelf fails -> keys() remains null and shelf.problem() alert renders
+    httpMock()
+      .expectOne(API + '/shelf')
+      .flush({ msg: 'Shelf unavailable' }, { status: 500, statusText: 'Server Error' });
+    await settle(fixture);
+
+    const page = fixture.nativeElement as HTMLElement;
+    expect(page.querySelector('[role="alert"]')?.textContent).toContain('Shelf unavailable');
+
+    // Clicking On hand when keys() is null retries shelf.load(); failing again hits current === null guard
+    const shelfBtn = page.querySelector('#material-on-shelf') as HTMLButtonElement;
+    expect(shelfBtn).not.toBeNull();
+    shelfBtn.click();
+    await Promise.resolve();
+    httpMock()
+      .expectOne(API + '/shelf')
+      .flush({ msg: 'Still unavailable' }, { status: 500, statusText: 'Server Error' });
+    await settle(fixture);
+    expect(page.querySelector('[role="alert"]')?.textContent).toContain('Still unavailable');
+    httpMock().verify();
+  });
 });
 
 describe('the list of standard materials', () => {

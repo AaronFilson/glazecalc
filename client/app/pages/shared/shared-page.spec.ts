@@ -1,12 +1,15 @@
 import { TestBed } from '@angular/core/testing';
 import { TestRequest } from '@angular/common/http/testing';
+import { ActivatedRoute, Router, convertToParamMap } from '@angular/router';
 import { TranslocoService } from '@jsverse/transloco';
 import { textKey } from '../../../../lib/regions/languages';
 import { useCodedMessages } from '../../i18n/coded';
+import { AuthService } from '../../core/auth.service';
 import { Material } from '../../core/models';
+import { PendingClayService } from '../../core/pending-clay.service';
 import { API, httpMock, settle, testProviders, text } from '../../testing/test-providers';
 import { evaluate } from '../recipe/recipe-analysis';
-import { SharedPage, SharedRecipe, secretIn } from './shared-page';
+import { SharedClay, SharedPage, SharedRecipe, secretIn } from './shared-page';
 
 const SECRET = 'c'.repeat(43);
 const WHITING: Material = {
@@ -375,5 +378,264 @@ describe('SharedPage', () => {
     createReq.flush({ _id: 'saved-1', title: 'Class clear', materials: [] });
     await settle(fixture);
     expect(text(fixture, '.server-msg')).toContain('Saved to your recipes.');
+  });
+});
+
+const KAOLIN: Material = {
+  _id: 'epk',
+  name: 'EPK Kaolin',
+  category: 'Clay',
+  traits: { materialClass: 'kaolin' },
+  percentmole: 'percent',
+  loi: 13.8,
+  fields: [
+    { name: 'SiO2', amount: 45.7 },
+    { name: 'Al2O3', amount: 37.4 },
+    { name: 'K2O', amount: 0.4 }
+  ]
+};
+
+const FELDSPAR: Material = {
+  _id: 'custer',
+  name: 'Custer Feldspar',
+  category: 'Feldspar',
+  traits: { materialClass: 'feldspar' },
+  percentmole: 'percent',
+  loi: 0.3,
+  fields: [
+    { name: 'SiO2', amount: 68.5 },
+    { name: 'Al2O3', amount: 17.0 },
+    { name: 'K2O', amount: 10.0 },
+    { name: 'Na2O', amount: 3.0 }
+  ]
+};
+
+const SHARED_CLAY: SharedClay = {
+  recordKind: 'clay',
+  name: 'Studio Cone 6 Porcelain',
+  title: 'Studio Cone 6 Porcelain',
+  date: '2026-10-08',
+  bodyClass: 'porcelain',
+  forming: 'throwing',
+  firedAt: { scale: 'orton', low: '5', high: '6' },
+  color: 'Translucent warm white',
+  grog: 'Smooth (no grog)',
+  sheet: {
+    cone: '6',
+    dryingShrinkage: 5.2,
+    firingShrinkage: 7.3,
+    totalShrinkage: 12.5,
+    absorption: 0.4,
+    mesh: '',
+    fired: [{ cone: '6', totalShrinkage: 12.5, absorption: 0.4 }]
+  },
+  bars: [
+    {
+      cone: '6',
+      mark: 100,
+      dry: 94.8,
+      fired: 87.5,
+      firedWeight: 50,
+      soakedWeight: 50.2,
+      notes: 'Clean vitrified bar'
+    },
+    {}
+  ],
+  materials: [
+    { ...KAOLIN, amount: '50' },
+    { ...FELDSPAR, amount: '25' },
+    { ...SILICA, traits: { materialClass: 'silica' }, amount: '25' }
+  ],
+  additives: [{ name: 'Macaloid', amount: '2', unit: 'percent', fields: [] }],
+  notes: ['Throw slightly stiff.', 'Bisque to Cone 06.'],
+  borrowed: []
+};
+
+describe('SharedPage (?kind=clay)', () => {
+  beforeEach(() => {
+    localStorage.clear();
+    sessionStorage.clear();
+    TestBed.configureTestingModule({
+      providers: [
+        ...testProviders(),
+        {
+          provide: ActivatedRoute,
+          useValue: { snapshot: { queryParamMap: convertToParamMap({ kind: 'clay' }) } }
+        }
+      ]
+    });
+  });
+  afterEach(() => {
+    httpMock().verify();
+    sessionStorage.clear();
+    history.replaceState(null, '', location.pathname);
+  });
+
+  const openClay = async (hash: string, reply?: (req: TestRequest) => void) => {
+    history.replaceState(null, '', location.pathname + '?kind=clay' + hash);
+    const fixture = TestBed.createComponent(SharedPage);
+    await fixture.whenStable();
+    if (reply) reply(httpMock().expectOne(API + '/shared/clay'));
+    await settle(fixture);
+    return { fixture, root: fixture.nativeElement as HTMLElement };
+  };
+
+  it('loads /shared/clay with X-Share-Secret and renders clay metadata, TDS sheet, SHAB bars, formulated batch, and body chemistry', async () => {
+    let header: string | null = null;
+    const { fixture, root } = await openClay('#' + SECRET, (req) => {
+      header = req.request.headers.get('X-Share-Secret');
+      expect(req.request.urlWithParams).not.toContain(SECRET);
+      req.flush(SHARED_CLAY);
+    });
+
+    expect(header).toBe(SECRET);
+    expect(text(fixture, 'h1')).toBe('Studio Cone 6 Porcelain');
+    expect(text(fixture, '.shared-kicker')).toBe('Shared clay body');
+
+    // Metadata facts & TDS sheet rows (with and without units; empty/fired fields skipped)
+    const facts = text(fixture, '.shared-facts');
+    expect(facts).toContain('Porcelain');
+    expect(facts).toContain('Throwing');
+    expect(facts).toContain('Cone 5–6');
+    expect(facts).toContain('Translucent warm white');
+    expect(facts).toContain('Smooth (no grog)');
+    expect(facts).toContain('12.5 %');
+    expect(facts).toContain('0.4 %');
+
+    // SHAB test bars table (both full bar and sparse bar fallback dashes)
+    const tables = root.querySelectorAll('.shared-table');
+    expect(tables.length).toBe(2);
+    const barTableText = (tables[0]!.textContent ?? '').replace(/\s+/g, ' ').trim();
+    expect(barTableText).toContain('12.50%');
+    expect(barTableText).toContain('0.40%');
+    expect(barTableText).toContain('Clean vitrified bar');
+    expect(barTableText).toContain('—');
+
+    // Formulated batch materials, body oxide chemistry, plastic/non-plastic makeup, and notes
+    const matTableText = (tables[1]!.textContent ?? '').replace(/\s+/g, ' ').trim();
+    expect(matTableText).toContain('EPK Kaolin');
+    expect(matTableText).toContain('Custer Feldspar');
+    expect(matTableText).toContain('Silica');
+    expect(text(fixture, '.shared-sheet')).toContain('SiO₂');
+    expect(text(fixture, '.shared-sheet')).toContain('Al₂O₃');
+    expect(text(fixture, '.shared-sheet')).toContain('Makeup: 50% plastic · 50% non-plastic · 25% free silica');
+    expect(text(fixture, '.shared-notes')).toContain('Throw slightly stiff.');
+    expect(text(fixture, '.shared-notes')).toContain('Bisque to Cone 06.');
+
+    // Visitor does not see "Save a copy to my clays" until a session exists; Print works
+    expect(root.querySelector('#shared-save-clay-copy')).toBeNull();
+    const printSpy = vi.spyOn(window, 'print').mockImplementation(() => undefined);
+    (root.querySelector('.shared-controls button') as HTMLButtonElement).click();
+    expect(printSpy).toHaveBeenCalledTimes(1);
+    printSpy.mockRestore();
+  });
+
+  it('renders minimal clay without optional metadata, sheet, bars, materials, or notes', async () => {
+    const minimal: SharedClay = {
+      recordKind: 'clay',
+      name: ''
+    };
+    const { fixture, root } = await openClay('#' + SECRET, (req) => req.flush(minimal));
+    expect(root.querySelector('.shared-meta')).toBeNull();
+    expect(root.querySelectorAll('.shared-table').length).toBe(0);
+    expect(root.querySelector('.shared-notes')).toBeNull();
+    expect(text(fixture, '.shared-kicker')).toBe('Shared clay body');
+  });
+
+  it('opens shared clay in workspace (starting trial or surviving trial failure) and saves a copy when signed in', async () => {
+    const navigate = vi.spyOn(TestBed.inject(Router), 'navigateByUrl').mockResolvedValue(true);
+    const auth = TestBed.inject(AuthService);
+    const pendingClay = TestBed.inject(PendingClayService);
+
+    // 1. Visitor clicks "Open in my clays" when /guest fails -> still queues draft clay and navigates to /clay
+    const first = await openClay('#' + SECRET, (req) =>
+      req.flush({
+        recordKind: 'clay',
+        name: 'Minimal Reclaim'
+      })
+    );
+    (first.root.querySelector('#shared-open-clay') as HTMLButtonElement).click();
+    await new Promise((r) => setTimeout(r, 0));
+    httpMock()
+      .expectOne({ method: 'POST', url: API + '/guest' })
+      .flush({ msg: 'Offline' }, { status: 503, statusText: 'Service Unavailable' });
+    await settle(first.fixture);
+    const draft1 = pendingClay.take();
+    expect(draft1?.name).toBe('Minimal Reclaim');
+    expect(draft1?.notes).toBeUndefined();
+    expect(navigate).toHaveBeenCalledWith('/clay');
+    first.fixture.destroy();
+
+    // 2. Visitor clicks "Open in my clays" when /guest succeeds -> starts trial, joins notes, then saves a copy (error & success)
+    const { fixture, root } = await openClay('#' + SECRET, (req) => req.flush(SHARED_CLAY));
+    (root.querySelector('#shared-open-clay') as HTMLButtonElement).click();
+    await new Promise((r) => setTimeout(r, 0));
+    httpMock()
+      .expectOne({ method: 'POST', url: API + '/guest' })
+      .flush({ guest: true, name: 'warm bowls', expiresAt: '2099-01-01T00:00:00.000Z' });
+    await settle(fixture);
+
+    const draft2 = pendingClay.take();
+    expect(draft2?.name).toBe('Studio Cone 6 Porcelain');
+    expect(draft2?.notes).toBe('Throw slightly stiff.\nBisque to Cone 06.');
+    expect((draft2 as Record<string, unknown>)['recordKind']).toBeUndefined();
+    expect(auth.hasSession()).toBe(true);
+
+    // Already signed-in click on "Open in my clays" skips /guest
+    (root.querySelector('#shared-open-clay') as HTMLButtonElement).click();
+    await settle(fixture);
+    expect(pendingClay.take()?.name).toBe('Studio Cone 6 Porcelain');
+
+    // "Save a copy to my clays" is now visible: test server failure first, then success
+    const saveCopyBtn = () => root.querySelector('#shared-save-clay-copy') as HTMLButtonElement;
+    expect(saveCopyBtn()).not.toBeNull();
+    saveCopyBtn().click();
+    await new Promise((r) => setTimeout(r, 0));
+    httpMock()
+      .expectOne({ method: 'POST', url: API + '/clays/create' })
+      .flush({ msg: 'Could not save clay copy' }, { status: 500, statusText: 'Server Error' });
+    await settle(fixture);
+    expect(text(fixture, '.shared-problem')).toContain('Could not save clay copy');
+    expect(saveCopyBtn().disabled).toBe(false);
+
+    saveCopyBtn().click();
+    await new Promise((r) => setTimeout(r, 0));
+    const saveReq = httpMock().expectOne({ method: 'POST', url: API + '/clays/create' });
+    expect(saveReq.request.body.name).toBe('Studio Cone 6 Porcelain');
+    expect(saveReq.request.body.materials.length).toBe(3);
+    expect(saveReq.request.body.additives.length).toBe(1);
+    saveReq.flush({ _id: 'clay-saved-99', name: 'Studio Cone 6 Porcelain' });
+    await settle(fixture);
+
+    expect(text(fixture, '[role="status"]')).toContain('Saved a copy to your clays.');
+    expect(saveCopyBtn().disabled).toBe(true);
+  });
+
+  it('handles missing secret, 404 not-shared, and retryable server error for shared clay links', async () => {
+    // Missing secret -> gone state immediately with no HTTP request
+    const empty = await openClay('');
+    expect(text(empty.fixture, 'h1')).toBe('This recipe is not shared');
+    empty.fixture.destroy();
+
+    // 404 from /shared/clay -> gone state
+    const notFound = await openClay('#' + SECRET, (req) =>
+      req.flush({ code: 'not-shared', msg: 'Not shared' }, { status: 404, statusText: 'Not Found' })
+    );
+    expect(text(notFound.fixture, 'h1')).toBe('This recipe is not shared');
+    notFound.fixture.destroy();
+
+    // 500 from /shared/clay -> failed state with Try again button that reloads /shared/clay
+    const { fixture, root } = await openClay('#' + SECRET, (req) =>
+      req.flush({ msg: 'Temporary failure' }, { status: 500, statusText: 'Server Error' })
+    );
+    expect(text(fixture, '.shared-problem')).toBe('Temporary failure');
+    const retryBtn = [...root.querySelectorAll('button')].find((b) => b.textContent?.trim() === 'Try again')!;
+    retryBtn.click();
+    await settle(fixture);
+    httpMock()
+      .expectOne(API + '/shared/clay')
+      .flush(SHARED_CLAY);
+    await settle(fixture);
+    expect(text(fixture, 'h1')).toBe('Studio Cone 6 Porcelain');
   });
 });

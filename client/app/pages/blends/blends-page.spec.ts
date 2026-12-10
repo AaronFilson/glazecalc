@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { ActivatedRoute, convertToParamMap } from '@angular/router';
-import { Material, Recipe } from '../../core/models';
+import { Clay, Material, Recipe } from '../../core/models';
 import { API, answer, httpMock, settle, skippedHeadings, testProviders, text } from '../../testing/test-providers';
 import { BlendsPage } from './blends-page';
 
@@ -493,5 +493,210 @@ describe('BlendsPage', () => {
       .flush(null, { status: 500, statusText: 'Server Error' });
     await settle(fixture);
     expect(text(fixture, '.errors-section')).toContain('There was an error in getting your recipes.');
+  });
+
+  describe('clays and slips mode (?kind=clay)', () => {
+    const KAOLIN: Material = {
+      _id: 'epk',
+      name: 'EPK Kaolin',
+      category: 'Clay',
+      traits: { materialClass: 'kaolin' },
+      percentmole: 'percent',
+      loi: 13.8,
+      fields: [
+        { name: 'SiO2', amount: 45.7 },
+        { name: 'Al2O3', amount: 37.4 }
+      ]
+    };
+
+    const BALL_CLAY: Material = {
+      _id: 'om4',
+      name: 'OM4 Ball Clay',
+      category: 'Clay',
+      traits: { materialClass: 'ball clay' },
+      percentmole: 'percent',
+      loi: 11.2,
+      fields: [
+        { name: 'SiO2', amount: 52.4 },
+        { name: 'Al2O3', amount: 31.2 },
+        { name: 'K2O', amount: 1.1 }
+      ]
+    };
+
+    const PORCELAIN_CLAY: Clay = {
+      _id: 'clay-porc',
+      name: 'Cone 6 Porcelain',
+      kind: 'clay body',
+      firedAt: { scale: 'orton', low: '6' },
+      materials: [
+        { ...KAOLIN, amount: '50' },
+        { ...SPAR, traits: { materialClass: 'feldspar' }, amount: '25' },
+        { ...SILICA, traits: { materialClass: 'silica' }, amount: '25' }
+      ],
+      additives: [{ _id: 'mac', name: 'Macaloid', fields: [], amount: '2', unit: 'percent' }]
+    };
+
+    const STONEWARE_CLAY: Clay = {
+      _id: 'clay-stnw',
+      name: 'Buff Stoneware',
+      kind: 'clay body',
+      materials: [
+        { ...BALL_CLAY, amount: '60' },
+        { ...SPAR, traits: { materialClass: 'feldspar' }, amount: '20' },
+        { ...SILICA, traits: { materialClass: 'silica' }, amount: '20' }
+      ]
+    };
+
+    const SILICA_SLIP: Clay = {
+      _id: 'clay-sil',
+      name: 'Flint Engobe',
+      kind: 'engobe',
+      materials: [{ ...SILICA, traits: { materialClass: 'silica' }, amount: '100' }]
+    };
+
+    const UNFORMULATED_CLAY: Clay = {
+      _id: 'clay-bagged',
+      name: 'Commercial Bagged Clay'
+    };
+
+    const createClayBlends = async (
+      clays: Clay[] = [PORCELAIN_CLAY, STONEWARE_CLAY, SILICA_SLIP, UNFORMULATED_CLAY],
+      query: Record<string, string> = { kind: 'clay' }
+    ) => {
+      setup(query);
+      const fixture = TestBed.createComponent(BlendsPage);
+      await fixture.whenStable();
+      answer('/recipe/getAll', [CELADON, MATTE]);
+      if (query['kind'] === 'clay') {
+        answer('/clays/getAll', clays);
+      }
+      await settle(fixture);
+      const root: HTMLElement = fixture.nativeElement;
+      const pick = async (id: string, value: string) => {
+        const select = root.querySelector('#' + id) as HTMLSelectElement;
+        select.value = [...select.options].find((o) => o.textContent?.trim() === value || o.value === value)!.value;
+        select.dispatchEvent(new Event('change'));
+        await settle(fixture);
+      };
+      return { fixture, root, pick };
+    };
+
+    it('shows the < 2 formulated clays empty prompt when fewer than two clays have material recipes', async () => {
+      const { fixture, root } = await createClayBlends([PORCELAIN_CLAY, UNFORMULATED_CLAY]);
+      expect(text(fixture, '.blend-need-two')).toContain('Save at least two clays or slips with material recipes');
+      const links = [...root.querySelectorAll('.blend-need-two a')].map((a) => [
+        a.textContent?.trim(),
+        a.getAttribute('href')
+      ]);
+      expect(links).toEqual([
+        ['Go to my clays', '/clay'],
+        ['Paste in recipes', '/import?kind=clay']
+      ]);
+    });
+
+    it('handles /clays/getAll error gracefully and supports toggling Glazes | Clays & slips modes', async () => {
+      setup({ kind: 'clay' });
+      const fixture = TestBed.createComponent(BlendsPage);
+      await fixture.whenStable();
+      answer('/recipe/getAll', [CELADON, MATTE]);
+      httpMock()
+        .expectOne(API + '/clays/getAll')
+        .flush(null, { status: 500, statusText: 'Server Error' });
+      await settle(fixture);
+
+      const root: HTMLElement = fixture.nativeElement;
+      expect(text(fixture, '.blend-need-two')).toContain('Save at least two clays');
+      expect(root.querySelector('a[href="/clay"]')?.textContent?.trim()).toBe('Back to clays');
+
+      // Clicking Clays & slips while already in clay mode is a no-op
+      (root.querySelector('#blend-mode-clay') as HTMLButtonElement).click();
+      await settle(fixture);
+      expect(root.querySelector('#blend-mode-clay')?.getAttribute('aria-pressed')).toBe('true');
+
+      // Toggle to Glazes mode -> loads glaze form without re-fetching clays
+      (root.querySelector('#blend-mode-glaze') as HTMLButtonElement).click();
+      await settle(fixture);
+      expect(root.querySelector('#blend-mode-glaze')?.getAttribute('aria-pressed')).toBe('true');
+      expect(root.querySelector('a[href="/recipe"]')?.textContent?.trim()).toBe('Back to your recipes');
+
+      // Toggle back to Clays & slips mode -> does not re-fetch /clays/getAll once already loaded
+      (root.querySelector('#blend-mode-clay') as HTMLButtonElement).click();
+      await settle(fixture);
+      expect(root.querySelector('#blend-mode-clay')?.getAttribute('aria-pressed')).toBe('true');
+    });
+
+    it('lazily loads clays when toggling from Glazes to Clays & slips on /blends', async () => {
+      const { fixture, root } = await create([CELADON, MATTE]);
+      (root.querySelector('#blend-mode-clay') as HTMLButtonElement).click();
+      answer('/clays/getAll', [PORCELAIN_CLAY, STONEWARE_CLAY]);
+      await settle(fixture);
+
+      const corner0 = root.querySelector('#blend-corner-0') as HTMLSelectElement;
+      expect(corner0.options[0]?.textContent?.trim()).toBe('Choose a clay or slip');
+      expect([...corner0.options].map((o) => o.textContent?.trim())).toContain('Cone 6 Porcelain');
+    });
+
+    it('computes line and triaxial clay blends with body chemistry (SiO2:Al2O3, LOI, plastic %) and saves blended tiles to /clays/create', async () => {
+      const { fixture, root, pick } = await createClayBlends(undefined, { kind: 'clay', clay: 'clay-porc' });
+
+      // Preselected clay A from ?clay=clay-porc; pick clay B for a 3-step line blend
+      expect((root.querySelector('#blend-corner-0') as HTMLSelectElement).value).toBe('clay-porc');
+      await pick('blend-corner-1', 'Buff Stoneware');
+      await pick('blend-steps', '3');
+
+      const summarySection = root.querySelector('[aria-labelledby="clay-blend-summary-heading"]') as HTMLElement;
+      expect(summarySection).not.toBeNull();
+      expect(summarySection.querySelector('h2')?.textContent?.trim()).toBe('Body chemistry per tile');
+
+      const summaryRows = [...summarySection.querySelectorAll('tbody tr')].map((tr) =>
+        [...tr.querySelectorAll('th, td')].map((cell) => cell.textContent?.trim())
+      );
+      expect(summaryRows.length).toBe(3);
+      // Tile 1 (100% Porcelain: 50% plastic), Tile 2 (50/50: 55% plastic), Tile 3 (100% Stoneware: 60% plastic)
+      expect(summaryRows[0]![0]).toBe('1');
+      expect(summaryRows[0]![1]).toMatch(/^\d+\.\d\d$/);
+      expect(summaryRows[0]![2]).toMatch(/^\d+\.\d%$/);
+      expect(summaryRows[0]![3]).toBe('50%');
+      expect(summaryRows[1]![3]).toBe('55%');
+      expect(summaryRows[2]![3]).toBe('60%');
+
+      // Save middle blended tile to /clays/create (first simulate server error, then succeed)
+      (root.querySelectorAll('.blend-tile input')[1] as HTMLInputElement).click();
+      await settle(fixture);
+      (root.querySelector('.blend-save button') as HTMLButtonElement).click();
+      await settle(fixture);
+      httpMock()
+        .expectOne({ method: 'POST', url: API + '/clays/create' })
+        .flush({ msg: 'Clay save error' }, { status: 500, statusText: 'Server Error' });
+      await settle(fixture);
+      expect(text(fixture, '.blend-save .blend-problem')).toContain('Clay save error');
+
+      (root.querySelector('.blend-save button') as HTMLButtonElement).click();
+      await settle(fixture);
+      const createReq = httpMock().expectOne({ method: 'POST', url: API + '/clays/create' });
+      const body = createReq.request.body as Clay;
+      expect(body.kind).toBe('clay body');
+      expect(body.name).toBe('Cone 6 Porcelain / Buff Stoneware blend, tile 2');
+      expect(body.materials?.length).toBe(4);
+      expect(body.additives?.length).toBe(1);
+      createReq.flush({ ...body, _id: 'clay-blend-2' });
+      await settle(fixture);
+      expect(text(fixture, '.server-msg')).toContain('Saved 1 tile');
+
+      // Switch to triaxial blend with 3rd corner having zero alumina (Flint Engobe -> SiO2:Al2O3 is '–')
+      const triaxialRadio = root.querySelector('#blend-kind-triaxial') as HTMLInputElement;
+      triaxialRadio.click();
+      triaxialRadio.dispatchEvent(new Event('change'));
+      await settle(fixture);
+      await pick('blend-steps', '3');
+      await pick('blend-corner-2', 'Flint Engobe');
+
+      const triRows = [...root.querySelectorAll('[aria-labelledby="clay-blend-summary-heading"] tbody tr')].map((tr) =>
+        [...tr.querySelectorAll('th, td')].map((cell) => cell.textContent?.trim())
+      );
+      expect(triRows.length).toBe(6);
+      // Pure Flint Engobe corner has no Al2O3, so siAlRatio renders '–' and plastic renders '0%'
+      expect(triRows.some((r) => r[1] === '–' && r[3] === '0%')).toBe(true);
+    });
   });
 });

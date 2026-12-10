@@ -10,7 +10,7 @@ export interface Trashed {
 }
 
 /** The collections the build writes a copy of (LIBRARY in scripts/service-worker.mjs). */
-const BUILT_IN_COPIES = ['materials', 'additives', 'clays'];
+const BUILT_IN_COPIES = ['materials', 'additives'];
 
 /** Calls for one collection on the API, such as /materials. */
 export class ApiResource<T extends Owned> {

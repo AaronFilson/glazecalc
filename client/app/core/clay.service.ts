@@ -46,10 +46,6 @@ export class ClayService {
     return this.resource.getAll();
   }
 
-  getStandard(): Promise<Clay[]> {
-    return this.resource.getStandard();
-  }
-
   create(clay: Clay): Promise<Clay> {
     return this.resource.create(cleanClayForSave(clay));
   }

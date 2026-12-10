@@ -1,5 +1,8 @@
 import { TestBed } from '@angular/core/testing';
-import { Additive, Material, Recipe } from '../../core/models';
+import { ActivatedRoute, Router, convertToParamMap } from '@angular/router';
+import { Additive, Clay, Material, Recipe } from '../../core/models';
+import { PendingClayService } from '../../core/pending-clay.service';
+import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { API, answer, httpMock, settle, skippedHeadings, testProviders, text } from '../../testing/test-providers';
 import { formatLocale } from '../../shared/format';
 import { ImportPage } from './import-page';
@@ -605,5 +608,116 @@ describe('ImportPage', () => {
       'No materials were found in the text. Put each material on a line of its own, with its amount.'
     );
     expect(fixture.nativeElement.querySelector('.import-recipe')).toBeNull();
+  });
+
+  describe('clay and slip paste import (?kind=clay)', () => {
+    beforeEach(() => sessionStorage.clear());
+    afterEach(() => sessionStorage.clear());
+
+    const createWithKind = async (kind?: string) => {
+      TestBed.resetTestingModule();
+      TestBed.configureTestingModule({
+        providers: [
+          ...testProviders(),
+          ...(kind
+            ? [{ provide: ActivatedRoute, useValue: { snapshot: { queryParamMap: convertToParamMap({ kind }) } } }]
+            : [])
+        ]
+      });
+      return create();
+    };
+
+    it('preselects Clay body / slip when opened with ?kind=clay, toggles modes, and saves clay recipes via ClayService', async () => {
+      const { fixture, root, paste, save } = await createWithKind('clay');
+
+      const clayBtn = root.querySelector('#import-save-clay') as HTMLButtonElement;
+      const glazeBtn = root.querySelector('#import-save-glaze') as HTMLButtonElement;
+      expect(clayBtn.getAttribute('aria-pressed')).toBe('true');
+      expect(root.querySelector('a[href="/clay"]')?.textContent?.trim()).toBe('Back to clays');
+
+      // Toggle to Glaze recipe and back to Clay body / slip via mode buttons
+      glazeBtn.click();
+      await settle(fixture);
+      expect(glazeBtn.getAttribute('aria-pressed')).toBe('true');
+      expect(root.querySelector('a[href="/recipe"]')?.textContent?.trim()).toBe('Back to your recipes');
+
+      clayBtn.click();
+      await settle(fixture);
+      expect(clayBtn.getAttribute('aria-pressed')).toBe('true');
+
+      // Paste two clay recipes: one with Cone 6 firing & flux, and one zero-flux kaolin/silica body (which only saves in clay mode)
+      await paste(
+        'Cone 6 Porcelain\nCone 6\nEPK 50\nCuster 25\nSilica 25\n+ Red iron oxide 1\n\nZero Flux Engobe\nEPK 60\nSilica 40'
+      );
+
+      await save();
+      const firstReq = httpMock().expectOne({ method: 'POST', url: API + '/clays/create' });
+      const firstClay = firstReq.request.body as Clay;
+      expect(firstClay.name).toBe('Cone 6 Porcelain');
+      expect(firstClay.kind).toBe('clay body');
+      expect(firstClay.firedAt?.low).toBe('6');
+      expect(firstClay.materials?.map((m) => [m.name, m.amount])).toEqual([
+        ['EPK Kaolin', '50'],
+        ['Custer Spar', '25'],
+        ['Silica', '25']
+      ]);
+      expect(firstClay.additives?.map((a) => [a.name, a.amount])).toEqual([['Red iron oxide', '1']]);
+      firstReq.flush({ ...firstClay, _id: 'clay-1' });
+      await settle(fixture);
+
+      const secondReq = httpMock().expectOne({ method: 'POST', url: API + '/clays/create' });
+      const secondClay = secondReq.request.body as Clay;
+      expect(secondClay.name).toBe('Zero Flux Engobe');
+      expect(secondClay.kind).toBe('clay body');
+      expect(secondClay.firedAt).toBeUndefined();
+      secondReq.flush({ ...secondClay, _id: 'clay-2' });
+      await settle(fixture);
+
+      expect(text(fixture, '.server-msg')).toContain('Saved 2 recipes.');
+    });
+
+    it('opens a pasted draft in /clay or /recipe workspace via Open and adjust', async () => {
+      const { fixture, root, paste } = await createWithKind('clay');
+      const navigate = vi.spyOn(TestBed.inject(Router), 'navigateByUrl').mockResolvedValue(true);
+      const pendingClay = TestBed.inject(PendingClayService);
+      const pendingRecipe = TestBed.inject(PendingRecipeService);
+
+      // 1. Clay mode with title and firedAt
+      await paste('Throwing Body\nCone 6\nEPK 50\nCuster 25\nSilica 25');
+      const openBtn = () => [...root.querySelectorAll<HTMLButtonElement>('.import-recipe .import-actions button')][0]!;
+      openBtn().click();
+      await settle(fixture);
+      const clayDraft1 = pendingClay.take();
+      expect(clayDraft1?.name).toBe('Throwing Body');
+      expect(clayDraft1?.kind).toBe('clay body');
+      expect(clayDraft1?.firedAt?.low).toBe('6');
+      expect(navigate).toHaveBeenLastCalledWith('/clay');
+
+      // 2. Clay mode with cleared title and no firedAt -> defaults name to 'Untitled recipe'
+      await paste('EPK 60\nSilica 40');
+      const titleInput = root.querySelector('#import-title-0') as HTMLInputElement;
+      titleInput.value = '';
+      titleInput.dispatchEvent(new Event('input'));
+      await settle(fixture);
+      openBtn().click();
+      await settle(fixture);
+      const clayDraft2 = pendingClay.take();
+      expect(clayDraft2?.name).toBe('Untitled recipe');
+      expect(clayDraft2?.firedAt).toBeUndefined();
+
+      // 3. Glaze mode with cleared title -> defaults title to 'Untitled recipe' and navigates to /recipe
+      (root.querySelector('#import-save-glaze') as HTMLButtonElement).click();
+      await settle(fixture);
+      await paste('Custer 40\nWhiting 20\nSilica 40');
+      const glazeTitleInput = root.querySelector('#import-title-0') as HTMLInputElement;
+      glazeTitleInput.value = '';
+      glazeTitleInput.dispatchEvent(new Event('input'));
+      await settle(fixture);
+      openBtn().click();
+      await settle(fixture);
+      const recipeDraft = pendingRecipe.take();
+      expect(recipeDraft?.title).toBe('Untitled recipe');
+      expect(navigate).toHaveBeenLastCalledWith('/recipe');
+    });
   });
 });
