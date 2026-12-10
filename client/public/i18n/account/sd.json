@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# نسخو} other {# نسخا}}",
       "materials": "{count, plural, one {# مواد} other {# مواد}}",
       "additives": "{count, plural, one {# اضافي مواد} other {# اضافي مواد}}",
+      "clays": "{count, plural, one {# مٽي} other {# مٽيون}}",
       "firing": "{count, plural, one {# پچاءُ جو رڪارڊ} other {# پچاءُ جا رڪارڊ}}",
       "notes": "{count, plural, one {# نوٽ بڪ جو اندراج} other {# نوٽ بڪ جا اندراج}}",
       "advice": "{count, plural, one {# صلاح} other {# صلاحون}}"

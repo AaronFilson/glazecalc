@@ -767,6 +767,7 @@
     "drySgEmpty": "Vetëm peshat e thata kanë nevojë për të; uji për t’u shtuar jo. Shkruajeni nëse e dini.",
     "drySgNeeded": "Shkruani SG-në e materialeve të thata për të parë glazurën e thatë në kovë dhe ujin për një përzierje të re.",
     "estimate": {
+      "sheet": "Një vlerësim, {sg}, nga fleta teknike e secilit material. Ndryshojeni nëse e dini më mirë.",
       "mineral": "Një vlerësim, {sg}, nga ajo prej së cilës përbëhet secili material: dendësia e matur e mineralit të tij. Ndryshojeni nëse e dini më mirë.",
       "kind": "Një vlerësim, {sg}: feldspatet dhe argjilat peshojnë rreth 2,6. Ndryshojeni nëse e dini më mirë.",
       "glass": "Një vlerësim, {sg}, i llogaritur nga oksidet e fritave (ato janë qelq). Ndryshojeni nëse e dini më mirë.",

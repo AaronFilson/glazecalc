@@ -131,7 +131,7 @@ describe('the records kept on this device', () => {
     expect(copyOf('/tokens')).toBeNull();
     expect(copyOf('/trash')).toBeNull();
     expect(changedBy('/recipe/change/r1')).toEqual(['recipe']);
-    expect(changedBy('/trash/restore/t1')).toEqual(['recipe', 'materials', 'additives', 'firing', 'notes']);
+    expect(changedBy('/trash/restore/t1')).toEqual(['recipe', 'materials', 'additives', 'clays', 'firing', 'notes']);
     expect(changedBy('/prices')).toEqual(['prices']);
     expect(changedBy('/signout')).toEqual([]);
   });

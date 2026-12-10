@@ -767,6 +767,7 @@
     "drySgEmpty": "Tas vajadzīgs tikai sausajiem daudzumiem, pievienojamajam ūdenim ne. Ievadiet to, ja to zināt.",
     "drySgNeeded": "Ievadiet sauso izejvielu rel. blīvumu, lai redzētu sauso glazūru spainī un ūdeni jaunai porcijai.",
     "estimate": {
+      "sheet": "Aplēse, {sg}, pēc katras izejvielas tehnisko datu lapas. Mainiet to, ja zināt precīzāk.",
       "mineral": "Aplēse, {sg}, pēc tā, no kā sastāv katra izejviela: tās minerāla izmērītā blīvuma. Mainiet to, ja zināt precīzāk.",
       "kind": "Aplēse, {sg}: laukšpatu un mālu rel. blīvums ir apmēram 2,6. Mainiet to, ja zināt precīzāk.",
       "glass": "Aplēse, {sg}, aprēķināta no frišu oksīdiem (frites ir stikls). Mainiet to, ja zināt precīzāk.",

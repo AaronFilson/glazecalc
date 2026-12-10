@@ -767,6 +767,7 @@
     "drySgEmpty": "Chỉ khối lượng khô cần nó; lượng nước cần thêm thì không. Hãy nhập nếu bạn biết.",
     "drySgNeeded": "Hãy nhập tỷ trọng của nguyên liệu khô để xem men khô trong xô và lượng nước cho một mẻ mới.",
     "estimate": {
+      "sheet": "Một ước tính, {sg}, từ phiếu dữ liệu của từng nguyên liệu. Hãy thay đổi nếu bạn biết số tốt hơn.",
       "mineral": "Một ước tính, {sg}, từ thành phần của từng nguyên liệu: khối lượng riêng đo được của khoáng vật của nó. Hãy thay đổi nếu bạn biết số tốt hơn.",
       "kind": "Một ước tính, {sg}: trường thạch và đất sét nặng khoảng 2,6. Hãy thay đổi nếu bạn biết số tốt hơn.",
       "glass": "Một ước tính, {sg}, tính từ các oxit của frit (frit là thủy tinh). Hãy thay đổi nếu bạn biết số tốt hơn.",

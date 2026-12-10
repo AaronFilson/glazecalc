@@ -9,7 +9,7 @@ const path = require('path');
 const { ObjectId } = require('mongoose').mongo.BSON;
 const { STANDARD_COLLECTIONS, standardFile, readRecords } = require('../lib/catalog/standard/index.ts');
 
-exports.COLLECTIONS = [...STANDARD_COLLECTIONS, 'advice'];
+exports.COLLECTIONS = [...STANDARD_COLLECTIONS, 'advice', 'clays'];
 
 /** Where one collection's standard records are. */
 exports.fileOf = (collection) =>

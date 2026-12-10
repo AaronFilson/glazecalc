@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# రెసిపీ} other {# రెసిపీలు}}",
       "materials": "{count, plural, one {# పదార్థం} other {# పదార్థాలు}}",
       "additives": "{count, plural, one {# అడిటివ్} other {# అడిటివులు}}",
+      "clays": "{count, plural, one {# క్లే} other {# క్లేలు}}",
       "firing": "{count, plural, one {# ఫైరింగ్ లాగ్} other {# ఫైరింగ్ లాగులు}}",
       "notes": "{count, plural, one {# నోట్బుక్ ఎంట్రీ} other {# నోట్బుక్ ఎంట్రీలు}}",
       "advice": "{count, plural, one {# సలహా} other {# సలహాలు}}"

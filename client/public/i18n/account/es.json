@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# receta} many {# recetas} other {# recetas}}",
       "materials": "{count, plural, one {# material} many {# materiales} other {# materiales}}",
       "additives": "{count, plural, one {# aditivo} many {# aditivos} other {# aditivos}}",
+      "clays": "{count, plural, one {# arcilla} many {# arcillas} other {# arcillas}}",
       "firing": "{count, plural, one {# registro de cocción} many {# registros de cocción} other {# registros de cocción}}",
       "notes": "{count, plural, one {# entrada del cuaderno} many {# entradas del cuaderno} other {# entradas del cuaderno}}",
       "advice": "{count, plural, one {# consejo} many {# consejos} other {# consejos}}"

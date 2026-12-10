@@ -29,6 +29,10 @@
         "title": "Ebikozesebwa",
         "text": "Ggattako ebikozesebwa byo ebibisi, okuva mu fomula y’obukemiko oba okwekenneenya kw’omutunzi."
       },
+      "clay": {
+        "title": "Amabumba n’amabumba g’ebibumbe",
+        "text": "Londoola amabumba g’omu nsawo ag’omu kkolero, okufunyira, okugezesa mu kufumba, obubaawo bw’okufuuka endabirwamu, enkola z’amabumba ne casting slips."
+      },
       "additive": {
         "title": "Ebyongerwamu n’ebiteeka langi",
         "text": "Kuuma ebiteeka langi n’ebizibikira okulabika by’ogatta waggulu wa glaze enkulu."
@@ -135,6 +139,7 @@
       "recipes": "Enkola ya glaze",
       "materials": "Ekikozesebwa",
       "additives": "Ekyongerwamu",
+      "clays": "Ebbumba",
       "notes": "Ekiwandiiko",
       "firing": "Ekiwandiiko ky’okwokya",
       "advice": "Amagezi",

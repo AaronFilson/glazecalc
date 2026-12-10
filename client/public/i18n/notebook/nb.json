@@ -29,6 +29,10 @@
         "title": "Råvarer",
         "text": "Legg til egne råvarer, fra en kjemisk formel eller en leverandørs analyse."
       },
+      "clay": {
+        "title": "Leirer og leirmasser",
+        "text": "Følg kommersielle verkstedleirer, svinn, koketester, sintringsstaver, leirmasseoppskrifter og støpemasser."
+      },
       "additive": {
         "title": "Tilsetninger og fargestoffer",
         "text": "Ta vare på fargestoffene og blakningsmidlene du tilsetter i tillegg til en grunnglasur."
@@ -135,6 +139,7 @@
       "recipes": "Oppskrift",
       "materials": "Råvare",
       "additives": "Tilsetning",
+      "clays": "Leire",
       "notes": "Notat",
       "firing": "Brennlogg",
       "advice": "Råd",

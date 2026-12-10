@@ -29,6 +29,10 @@
         "title": "Materiales",
         "text": "Agrega tus propias materias primas, a partir de una fórmula química o del análisis de un proveedor."
       },
+      "clay": {
+        "title": "Arcillas y pastas cerámicas",
+        "text": "Lleva registro de arcillas comerciales de taller, contracción, pruebas de ebullición, barras de vitrificación, recetas de pastas y barbotinas de colada."
+      },
       "additive": {
         "title": "Aditivos y colorantes",
         "text": "Guarda los colorantes y opacificantes que agregas sobre un esmalte base."
@@ -135,6 +139,7 @@
       "recipes": "Receta",
       "materials": "Material",
       "additives": "Aditivo",
+      "clays": "Arcilla",
       "notes": "Nota",
       "firing": "Registro de cocción",
       "advice": "Consejo",

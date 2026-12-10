@@ -34,6 +34,14 @@
       "title": "Ukushisa ku-kiln elula",
       "text": "Ama-cone, ama-kiln sitter nezishintshi zesandla, namashejuli okushisa i-bisque ne-glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Izinhlobo zobumba, i-vitrification nokulingana kwe-glaze",
+      "text": "Ukuncipha nobukhulu besivalo, ukumunca amanzi nezinkomishi ezivuzayo, ukuguquka kwe-quartz nobumba olumnyama olune-iron."
+    },
+    "advice": {
+      "title": "Iseluleko nge-glaze",
+      "text": "Amanothi awusizo esitudiyo ngezinkinga ezijwayelekile ze-glaze, kanye nesikhala sokulondoloza amathiphu akho uma ungenile."
+    },
     "learnWithJohnBritt": {
       "title": "Funda ngesifundo samahhala se-glaze sikaJohn Britt",
       "text": "Isifundo sakhe samahhala samavidiyo ku-YouTube, iyunithi ngeyunithi, nemihlahlandlela yethu okufanele uyifunde nezivivinyo okufanele uzizame ku-Glazecalc. NgesiNgisi."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Okokwakha okujwayelekile",
       "text": "Okokwakha ngakunye kumtapo nokuhlaziywa kwakho kwama-oxide, umthelela wakho ku-unity formula nezingozi zakho."
+    },
+    "clays": {
+      "title": "Ubumba olujwayelekile",
+      "text": "Izinhlobo zobumba ezithengiswayo nezesethenjwa ezinokuncipha, ukumunca amanzi namabanga okushisa ashicilelwe."
     },
     "famous": {
       "title": "Ama-glaze adumile",

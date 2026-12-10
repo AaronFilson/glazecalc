@@ -29,6 +29,10 @@
         "title": "Materialkuna",
         "text": "Kikiykipa materialniykikunata yapay, fórmula químicamanta utaq proveedorpa análisisninmanta."
       },
+      "clay": {
+        "title": "Mitukuna, mitu pastakunapas",
+        "text": "Taller bolsayuq mitukunata, ch'intiyta, t'impuchiy pruebakunata, vitrificación barrakunata, mitu pasta ruranakunata, barbotinakunatapas qatiy."
+      },
       "additive": {
         "title": "Aditivokuna, llimp'iqkunapas",
         "text": "Base esmalte hawanpi yapasqayki llimp'iqkunata opacificantekunata ima waqaychay."
@@ -135,6 +139,7 @@
       "recipes": "Esmalte rurana",
       "materials": "Material",
       "additives": "Aditivo",
+      "clays": "Mitu",
       "notes": "Apunte",
       "firing": "Ruphachiy qillqa",
       "advice": "Yuyaychay",

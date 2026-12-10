@@ -1,6 +1,8 @@
 import { Component, OnInit, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
+import { MATERIAL_CLASSES } from '../../../../lib/body';
+import type { DataSheet, MaterialClass } from '../../../../lib/body';
 import { formatFormula } from '../../../../lib/chemistry';
 import { ApiResourceFactory } from '../../core/api-resource.service';
 import { errorMessage } from '../../core/error-message';
@@ -41,6 +43,7 @@ export class MaterialPage implements OnInit {
   private readonly language = inject(PAGE_LANGUAGE);
 
   protected readonly oxides = FIRED_OXIDES;
+  protected readonly materialClasses = MATERIAL_CLASSES;
   protected readonly firstOf = firstOf;
   protected readonly fieldsText = fieldsText;
   protected readonly formatFormula = formatFormula;
@@ -48,6 +51,14 @@ export class MaterialPage implements OnInit {
   protected readonly saving = new Busy();
 
   protected readonly form = new ChemistryForm(this.notices);
+  protected readonly materialClass = signal<MaterialClass | ''>('');
+  protected readonly sheetCone = signal('');
+  protected readonly sheetDrying = signal('');
+  protected readonly sheetFiring = signal('');
+  protected readonly sheetTotal = signal('');
+  protected readonly sheetAbsorption = signal('');
+  protected readonly sheetPlasticity = signal('');
+  protected readonly sheetDensity = signal('');
 
   protected readonly myMaterials = signal<Material[]>([]);
   protected readonly standardMaterials = signal<Material[]>([]);
@@ -86,11 +97,41 @@ export class MaterialPage implements OnInit {
   private async saveNow(): Promise<void> {
     const material = this.form.build();
     if (!material) return;
+    const payload: Material = { ...material };
+    const cls = this.materialClass();
+    if (cls) payload.traits = { materialClass: cls };
+    const sheet: Record<string, string | number> = {};
+    const addField = (k: keyof DataSheet, raw: string) => {
+      const s = raw.trim();
+      if (!s) return;
+      if (k === 'cone') {
+        sheet[k] = s;
+        return;
+      }
+      const n = Number(s.replace(',', '.'));
+      sheet[k] = Number.isFinite(n) ? n : s;
+    };
+    addField('cone', this.sheetCone());
+    addField('dryingShrinkage', this.sheetDrying());
+    addField('firingShrinkage', this.sheetFiring());
+    addField('totalShrinkage', this.sheetTotal());
+    addField('absorption', this.sheetAbsorption());
+    addField('waterOfPlasticity', this.sheetPlasticity());
+    addField('density', this.sheetDensity());
+    if (Object.keys(sheet).length) payload.sheet = sheet as DataSheet;
     try {
-      const saved = await this.materials.create(material);
+      const saved = await this.materials.create(payload);
       this.myMaterials.update((list) => [...list, saved]);
       this.notices.success(translate('library.material.saved'));
       this.form.reset();
+      this.materialClass.set('');
+      this.sheetCone.set('');
+      this.sheetDrying.set('');
+      this.sheetFiring.set('');
+      this.sheetTotal.set('');
+      this.sheetAbsorption.set('');
+      this.sheetPlasticity.set('');
+      this.sheetDensity.set('');
     } catch (err) {
       this.notices.error(errorMessage(err, translate('library.common.saveFailed')));
     }

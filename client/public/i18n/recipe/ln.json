@@ -767,6 +767,7 @@
     "drySgEmpty": "Kaka kilo ya kokauka nde esɛngaka yango; mai ya kobakisa esɛngaka yango te. Koma yango soki oyebi yango.",
     "drySgNeeded": "Koma SG ya biloko ya kokauka mpo na komona émail ya kokauka na kati ya katini mpe mai mpo na batch ya sika.",
     "estimate": {
+      "sheet": "Motuya ya koluka, {sg}, uta na fiche technique ya eloko mɔkɔ na mɔkɔ. Bongola yango soki oyebi malamu koleka.",
       "mineral": "Motuya ya koluka, {sg}, uta na oyo eloko mɔkɔ na mɔkɔ esalami na yango: densité oyo emekami ya minéral na yango. Bongola yango soki oyebi malamu koleka.",
       "kind": "Motuya ya koluka, {sg}: ba-feldspaths mpe mabele ya lima ezalaka na kilo pene na 2,6. Bongola yango soki oyebi malamu koleka.",
       "glass": "Motuya ya koluka, {sg}, etangami uta na ba-oxydes ya ba-frittes (ezali verre). Bongola yango soki oyebi malamu koleka.",

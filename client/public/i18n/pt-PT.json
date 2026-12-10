@@ -39,7 +39,14 @@
     "materials": "Matérias-primas padrão para vidrados: análise e perigos - Glazecalc",
     "materialInfo": "{name}: análise de óxidos e perigos - Glazecalc",
     "famousGlazes": "Vidrados famosos - Glazecalc",
-    "famousGlaze": "Vidrado {name} - Glazecalc"
+    "famousGlaze": "Vidrado {name} - Glazecalc",
+    "clays": "Pastas cerâmicas padrão: retração, absorção e gamas de cozedura - Glazecalc",
+    "clayInfo": "{name}: retração, absorção e ficha técnica da pasta cerâmica - Glazecalc",
+    "clay": "Argilas e pastas cerâmicas - Glazecalc",
+    "shrinkage": "Calculadora de retração de argila e dimensões de tampas - Glazecalc",
+    "vitrification": "Calculadora de vitrificação, absorção por fervura e SG de barbotina - Glazecalc",
+    "materialsCompare": "Comparar matérias-primas cerâmicas e argilas lado a lado - Glazecalc",
+    "clayAndGlazeFit": "Pastas cerâmicas, vitrificação e acordo pasta-vidrado - Glazecalc"
   },
   "nav": {
     "skip": "Saltar para o conteúdo",
@@ -54,6 +61,7 @@
     "notes": "Notas",
     "advice": "Conselhos",
     "guides": "Guias",
+    "clays": "Argilas",
     "about": "Sobre",
     "account": "Conta",
     "trialAccount": "Período de experiência",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} na biblioteca padrão de matérias-primas para vidrados do Glazecalc: análise de óxidos, contribuição para a fórmula de Seger, perda ao fogo e perigos.",
     "famousGlazes": "Vidrados cerâmicos famosos (porcelana de Seger, celadon, Shino, Oribe): receita ou análise, fórmula de Seger (UMF) e versão com matérias-primas locais.",
     "famousGlaze": "Vidrado {name} ({native}): a receita tradicional ou a análise histórica, a cozedura, a fórmula de Seger e as fontes, e uma versão com as matérias-primas vendidas onde está.",
+    "clays": "Pastas cerâmicas comerciais e barbotinas mundiais: retração, absorção de água, gamas de cozedura, dilatação térmica e dados de fichas técnicas.",
+    "clayInfo": "{name}: retração, absorção de água, gama de cozedura e notas da pasta a partir da ficha técnica primária na biblioteca de argilas padrão do Glazecalc.",
+    "shrinkage": "Calculadora gratuita de retração de argila para ceramistas: converta dimensões em cru para cozido, medidas de torneamento e folgas de tampas.",
+    "vitrification": "Vitrificação da argila e canecas que vertem: absorção por fervura, retração SHAB, porosidade ASTM C373, densidade aparente e SG da barbotina.",
+    "materialsCompare": "Compare matérias-primas cerâmicas e argilas: retração TDS, absorção, plasticidade, granulometria, densidade, óxidos e perda ao fogo (PF).",
+    "clayAndGlazeFit": "Guia claro de retração da argila, vitrificação, canecas que vertem, fendilhamento (BWIW, IWCT) e cozedura de argila escura com ferro ou manganês.",
     "imageAlt": "O logótipo do Glazecalc e o seu título, química de vidrados gratuita para ceramistas, ao lado de uma fotografia de conjuntos de cones depois da cozedura."
   },
   "notices": {

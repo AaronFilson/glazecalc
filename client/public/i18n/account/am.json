@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# የግላዝ አዘገጃጀት} other {# የግላዝ አዘገጃጀቶች}}",
       "materials": "{count, plural, one {# ጥሬ ዕቃ} other {# ጥሬ ዕቃዎች}}",
       "additives": "{count, plural, one {# ተጨማሪ} other {# ተጨማሪዎች}}",
+      "clays": "{count, plural, one {# ሸክላ} other {# ሸክላዎች}}",
       "firing": "{count, plural, one {# የማቃጠል መዝገብ} other {# የማቃጠል መዝገቦች}}",
       "notes": "{count, plural, one {# የማስታወሻ ደብተር ግቤት} other {# የማስታወሻ ደብተር ግቤቶች}}",
       "advice": "{count, plural, one {# ምክር} other {# ምክሮች}}"

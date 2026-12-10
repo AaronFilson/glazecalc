@@ -767,6 +767,7 @@
     "drySgEmpty": "Treba samo za suhe mase; za vodu koju treba dodati ne treba. Upišite je ako je znate.",
     "drySgNeeded": "Upišite relativnu gustoću suhih sirovina da biste vidjeli suhu glazuru u kanti i vodu za novu smjesu.",
     "estimate": {
+      "sheet": "Procjena, {sg}, iz tehničkog lista svake sirovine. Promijenite je ako znate bolje.",
       "mineral": "Procjena, {sg}, prema onome od čega je svaka sirovina: izmjerenoj gustoći njezina minerala. Promijenite je ako znate bolje.",
       "kind": "Procjena, {sg}: feldspati i gline imaju oko 2,6. Promijenite je ako znate bolje.",
       "glass": "Procjena, {sg}, izračunana iz oksida frita (one su staklo). Promijenite je ako znate bolje.",

@@ -767,6 +767,7 @@
     "drySgEmpty": "Només els pesos en sec la necessiten; l’aigua per afegir, no. Escriviu-la si la sabeu.",
     "drySgNeeded": "Escriviu la SG dels materials secs per veure l’esmalt sec a la galleda i l’aigua per a una tanda nova.",
     "estimate": {
+      "sheet": "Una estimació, {sg}, a partir de la fitxa tècnica de cada material. Canvieu-la si en sabeu una de millor.",
       "mineral": "Una estimació, {sg}, a partir de què està fet cada material: la densitat mesurada del seu mineral. Canvieu-la si en sabeu una de millor.",
       "kind": "Una estimació, {sg}: els feldespats i les argiles pesen al voltant de 2,6. Canvieu-la si en sabeu una de millor.",
       "glass": "Una estimació, {sg}, calculada a partir dels òxids de les frites (són vidre). Canvieu-la si en sabeu una de millor.",

@@ -29,6 +29,10 @@
         "title": "Grondstowwe",
         "text": "Voeg jou eie grondstowwe by, uit 'n chemiese formule of 'n verskaffer se ontleding."
       },
+      "clay": {
+        "title": "Kleie en kleiliggame",
+        "text": "Volg verpakte ateljeekleie, krimping, kooktoetse, vitrifikasiestawe, kleiliggaamresepte en gietkleie."
+      },
       "additive": {
         "title": "Bymiddels en kleurstowwe",
         "text": "Hou die kleurstowwe en vertroebelaars by wat jy bo-op 'n basisglasuur voeg."
@@ -135,6 +139,7 @@
       "recipes": "Resep",
       "materials": "Grondstof",
       "additives": "Bymiddel",
+      "clays": "Klei",
       "notes": "Nota",
       "firing": "Bakrekord",
       "advice": "Advies",

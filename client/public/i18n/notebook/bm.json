@@ -29,6 +29,10 @@
         "title": "Baarakɛminɛnw",
         "text": "I yɛrɛ ka baarakɛminɛn kɛnɛw fara a kan, ka bɔ simi fɔrimili walima feerekɛla ka sɛgɛsɛgɛli la."
       },
+      "clay": {
+        "title": "Bɔgɔw ni bɔgɔ sɛbɛw",
+        "text": "Baarakɛyɔrɔ bɔgɔ bɔrɔw, dɔgɔyali, wuli kɔrɔbɔliw, vitrification baraw, bɔgɔ sɛbɛ kɛcogow ani casting slipw tugu."
+      },
       "additive": {
         "title": "Fɛn faralenw ni kulɛridilaw",
         "text": "Kulɛridilaw ni opacifierw mara i bɛ minnu fara glaze ju san fɛ."
@@ -135,6 +139,7 @@
       "recipes": "Glaze kɛcogo",
       "materials": "Baarakɛminɛn",
       "additives": "Fɛn faralen",
+      "clays": "Bɔgɔ",
       "notes": "Kɔrɔsili sɛbɛn",
       "firing": "Jɛnili sɛbɛn",
       "advice": "Laadilikan",

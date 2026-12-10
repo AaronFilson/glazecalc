@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# opskrift} other {# opskrifter}}",
       "materials": "{count, plural, one {# råvare} other {# råvarer}}",
       "additives": "{count, plural, one {# tilsætning} other {# tilsætninger}}",
+      "clays": "{count, plural, one {# lermasse} other {# lermasser}}",
       "firing": "{count, plural, one {# brændingsjournal} other {# brændingsjournaler}}",
       "notes": "{count, plural, one {# note i notesbogen} other {# noter i notesbogen}}",
       "advice": "{count, plural, one {# råd} other {# råd}}"

@@ -403,4 +403,63 @@ describe('MaterialPage', () => {
     expect(page['myMaterials']()).toEqual([]);
     expect(page['notices'].messages()).toEqual(['Moved "' + mine.name + '" to the Trash.']);
   });
+
+  it('saves traits.materialClass and physical data sheet fields (numeric, comma-decimal, and range strings) and resets them after save', async () => {
+    const { fixture, page } = await create();
+    const root = fixture.nativeElement as HTMLElement;
+
+    const setInput = async (id: string, value: string) => {
+      const el = root.querySelector('#' + id) as HTMLInputElement;
+      el.value = value;
+      el.dispatchEvent(new Event('input'));
+      await settle(fixture);
+    };
+
+    enterTalc(page);
+    page['form'].name.set('Custom Ball Clay');
+
+    const classSelect = root.querySelector('#material-class') as HTMLSelectElement;
+    classSelect.value = 'ball clay';
+    classSelect.dispatchEvent(new Event('change'));
+    await settle(fixture);
+
+    await setInput('sheet-cone', '6');
+    await setInput('sheet-dry', '5,5');
+    await setInput('sheet-fire', '7.2');
+    await setInput('sheet-total', '12-13');
+    await setInput('sheet-abs', '<1.5');
+    await setInput('sheet-plast', '32');
+    await setInput('sheet-dens', '2.61');
+
+    const saving = page['save']();
+    const req = httpMock().expectOne(API + '/materials/create');
+    const body = req.request.body as Material;
+    expect(body.name).toBe('Custom Ball Clay');
+    expect(body.traits).toEqual({ materialClass: 'ball clay' });
+    expect(body.sheet).toEqual({
+      cone: '6',
+      dryingShrinkage: 5.5,
+      firingShrinkage: 7.2,
+      totalShrinkage: '12-13',
+      absorption: '<1.5',
+      waterOfPlasticity: 32,
+      density: 2.61
+    });
+
+    req.flush({ ...body, _id: 'm-clay-1' });
+    await saving;
+    await settle(fixture);
+
+    // Form resets materialClass and all physical sheet signals after a successful save
+    expect(page['materialClass']()).toBe('');
+    expect(page['sheetCone']()).toBe('');
+    expect(page['sheetDrying']()).toBe('');
+    expect(page['sheetFiring']()).toBe('');
+    expect(page['sheetTotal']()).toBe('');
+    expect(page['sheetAbsorption']()).toBe('');
+    expect(page['sheetPlasticity']()).toBe('');
+    expect(page['sheetDensity']()).toBe('');
+    expect(page['myMaterials']()[0]?.traits?.materialClass).toBe('ball clay');
+    expect(page['myMaterials']()[0]?.sheet?.dryingShrinkage).toBe(5.5);
+  });
 });

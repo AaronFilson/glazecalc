@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# recipe} other {# recipes}}",
       "materials": "{count, plural, one {# material} other {# materials}}",
       "additives": "{count, plural, one {# additive} other {# additives}}",
+      "clays": "{count, plural, one {# udongo} other {# iindidi zodongo}}",
       "firing": "{count, plural, one {# firing log} other {# firing logs}}",
       "notes": "{count, plural, one {# notebook entry} other {# notebook entries}}",
       "advice": "{count, plural, one {# iseluleko} other {# iziseluleko}}"

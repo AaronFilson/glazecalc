@@ -39,7 +39,14 @@
     "materials": "Standard glaze materials: analysis and hazards - Glazecalc",
     "materialInfo": "{name}: oxide analysis and hazards - Glazecalc",
     "famousGlazes": "Famous glazes - Glazecalc",
-    "famousGlaze": "{name} glaze - Glazecalc"
+    "famousGlaze": "{name} glaze - Glazecalc",
+    "clays": "Standard clay bodies: shrinkage, absorption and firing ranges - Glazecalc",
+    "clayInfo": "{name}: clay body shrinkage, absorption and TDS - Glazecalc",
+    "clay": "Clays and bodies - Glazecalc",
+    "shrinkage": "Clay shrinkage and lid sizing calculator - Glazecalc",
+    "vitrification": "Clay vitrification, boil absorption and slip SG calculator - Glazecalc",
+    "materialsCompare": "Compare ceramic materials and clays side by side - Glazecalc",
+    "clayAndGlazeFit": "Clay bodies, vitrification, and glaze fit - Glazecalc"
   },
   "nav": {
     "skip": "Skip to content",
@@ -54,6 +61,7 @@
     "notes": "Notes",
     "advice": "Advice",
     "guides": "Guides",
+    "clays": "Clays",
     "about": "About",
     "account": "Account",
     "trialAccount": "Trial account",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} in Glazecalc's standard library of glaze materials: its oxide analysis, unity formula contribution, loss on ignition and hazards.",
     "famousGlazes": "Famous ceramic glazes worldwide: traditional recipes and historic oxide analyses, UMF (Seger formulas), and versions from materials sold near you.",
     "famousGlaze": "{name} ({native}) glaze: its traditional recipe or historic analysis, firing, unity formula and sources, and a version from the materials sold where you are.",
+    "clays": "Commercial clay bodies and slips from makers worldwide: shrinkage, water absorption, firing ranges, thermal expansion and primary TDS data.",
+    "clayInfo": "{name}: primary TDS shrinkage, water absorption, firing range and clay body notes in Glazecalc's standard clay library.",
+    "shrinkage": "Free clay shrinkage calculator for potters: convert wet to fired dimensions, size throwing measurements and lids with gallery clearance easily.",
+    "vitrification": "Check clay vitrification and weeping mugs: calculate boil water absorption, SHAB shrinkage, ASTM C373 porosity, bulk density and casting slip SG.",
+    "materialsCompare": "Compare ceramic raw materials and clays side by side: data-sheet shrinkage, absorption, plasticity, particle size, density, oxides and raw LOI.",
+    "clayAndGlazeFit": "Plain-language guide to clay shrinkage, vitrification, weeping mugs, boil-ice crazing tests (BWIW and IWCT) and firing dark iron or manganese clay.",
     "imageAlt": "The Glazecalc logo and its heading, free glaze chemistry for potters, beside a photo of fired cone packs."
   },
   "notices": {

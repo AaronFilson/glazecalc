@@ -39,7 +39,14 @@
     "materials": "Matérias-primas padrão para esmaltes: análise e riscos - Glazecalc",
     "materialInfo": "{name}: análise de óxidos e riscos - Glazecalc",
     "famousGlazes": "Esmaltes famosos - Glazecalc",
-    "famousGlaze": "Esmalte {name} - Glazecalc"
+    "famousGlaze": "Esmalte {name} - Glazecalc",
+    "clays": "Massas cerâmicas padrão: retração, absorção e faixas de queima - Glazecalc",
+    "clayInfo": "{name}: retração, absorção e TDS da massa cerâmica - Glazecalc",
+    "clay": "Argilas e massas cerâmicas - Glazecalc",
+    "shrinkage": "Calculadora de retração de argila e dimensionamento de tampas - Glazecalc",
+    "vitrification": "Calculadora de vitrificação, absorção por fervura e SG de barbotina - Glazecalc",
+    "materialsCompare": "Comparar matérias-primas cerâmicas e argilas lado a lado - Glazecalc",
+    "clayAndGlazeFit": "Massas cerâmicas, vitrificação e ajuste do esmalte - Glazecalc"
   },
   "nav": {
     "skip": "Ir para o conteúdo",
@@ -54,6 +61,7 @@
     "notes": "Anotações",
     "advice": "Dicas",
     "guides": "Guias",
+    "clays": "Argilas",
     "about": "Sobre",
     "account": "Conta",
     "trialAccount": "Conta de teste",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} na biblioteca padrão de matérias-primas para esmaltes do Glazecalc: análise de óxidos, contribuição para a fórmula de Seger, perda ao fogo e riscos.",
     "famousGlazes": "Esmaltes cerâmicos famosos (grês porcelanato, Shino, Oribe): receita ou análise química, fórmula de Seger (UMF) e versão com matérias-primas da região.",
     "famousGlaze": "Esmalte {name} ({native}): sua receita tradicional ou análise histórica, a queima, a fórmula de Seger e as fontes, e uma versão com as matérias-primas vendidas onde você está.",
+    "clays": "Massas cerâmicas e barbotinas comerciais do mundo todo: retração, absorção de água, faixas de queima, expansão térmica e dados de TDS.",
+    "clayInfo": "{name}: retração de TDS primária, absorção de água, faixa de queima e notas da massa na biblioteca padrão de argilas do Glazecalc.",
+    "shrinkage": "Calculadora gratuita de retração de argila para ceramistas: converta medidas úmidas em queimadas e calcule medidas de torno e tampas com folga facilmente.",
+    "vitrification": "Verifique a vitrificação da argila e canecas que transpiram: absorção por fervura, retração SHAB, porosidade ASTM C373, densidade aparente e SG.",
+    "materialsCompare": "Compare matérias-primas cerâmicas e argilas lado a lado: retração, absorção, plasticidade, granulometria, densidade, óxidos e perda ao fogo.",
+    "clayAndGlazeFit": "Guia simples sobre retração de argila, vitrificação, canecas que transpiram, testes de gretamento (BWIW, IWCT) e argilas escuras de ferro ou manganês.",
     "imageAlt": "O logotipo do Glazecalc e seu título, química de esmaltes gratuita para ceramistas, ao lado de uma foto de conjuntos de cones queimados."
   },
   "notices": {

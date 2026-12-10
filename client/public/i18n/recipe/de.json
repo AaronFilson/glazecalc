@@ -767,6 +767,7 @@
     "drySgEmpty": "Nur die Trockengewichte brauchen es, das zuzugebende Wasser nicht. Geben Sie es ein, wenn Sie es kennen.",
     "drySgNeeded": "Geben Sie das spezifische Gewicht der trockenen Rohstoffe ein, um die trockene Glasur im Eimer und das Wasser für einen neuen Ansatz zu sehen.",
     "estimate": {
+      "sheet": "Eine Schätzung, {sg}, aus dem Datenblatt jedes Rohstoffs. Ändern Sie sie, wenn Sie es besser wissen.",
       "mineral": "Eine Schätzung, {sg}, aus dem, woraus jeder Rohstoff besteht: der gemessenen Dichte seines Minerals. Ändern Sie sie, wenn Sie es besser wissen.",
       "kind": "Eine Schätzung, {sg}: Feldspäte und Tone wiegen etwa 2,6. Ändern Sie sie, wenn Sie es besser wissen.",
       "glass": "Eine Schätzung, {sg}, aus den Oxiden der Fritten berechnet (sie sind Glas). Ändern Sie sie, wenn Sie es besser wissen.",

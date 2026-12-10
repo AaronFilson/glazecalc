@@ -34,6 +34,14 @@
       "title": "Firing a basic kiln",
       "text": "Cones, kiln sitters and manual switches, with schedules for bisque and glaze firings."
     },
+    "clayAndGlazeFit": {
+      "title": "Clay bodies, vitrification, and glaze fit",
+      "text": "Shrinkage and lid sizing, water absorption and weeping mugs, quartz inversion, and dark iron clays."
+    },
+    "advice": {
+      "title": "Glaze advice",
+      "text": "Practical studio notes on common glaze problems, plus space to save your own tips when signed in."
+    },
     "learnWithJohnBritt": {
       "title": "Learn with John Britt's free glaze course",
       "text": "His free video course on YouTube, unit by unit, with our guides to read and exercises to try in Glazecalc. In English."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standard materials",
       "text": "Each material in the library with its oxide analysis, unity formula contribution and hazards."
+    },
+    "clays": {
+      "title": "Standard clays",
+      "text": "Commercial and reference clay bodies with published shrinkage, water absorption, and firing ranges."
     },
     "famous": {
       "title": "Famous glazes",

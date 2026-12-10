@@ -20,9 +20,10 @@ import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { map } from 'rxjs';
 import { ApiResourceFactory } from '../../core/api-resource.service';
 import { AuthService } from '../../core/auth.service';
+import { ClayService } from '../../core/clay.service';
 import { errorMessage } from '../../core/error-message';
 import { AsksBeforeLeaving } from '../../core/leave.guard';
-import { Additive, Firing, FiringLink, Recipe, RecipeMaterial } from '../../core/models';
+import { Additive, Clay, Firing, FiringLink, Recipe, RecipeMaterial } from '../../core/models';
 import { PreferencesService } from '../../core/preferences.service';
 import { LocaleService } from '../../core/locale.service';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
@@ -66,6 +67,7 @@ import { ConeScale, FiringBlock, isCone } from '../../../../lib/cones/firing';
 import type { ConeResult } from '../../../../lib/cones/results';
 import { RecipeFiring } from './recipe-firing';
 import { RecipeFirings } from './recipe-firings';
+import { RecipeClayFit } from './recipe-clay-fit';
 import { RecipeConeCards, type ConePlace } from './recipe-cone-cards';
 import { recipeText } from './recipe-messages';
 import { coneFit } from '../../../../lib/recipe/cone-fit';
@@ -157,6 +159,7 @@ const narrowScreen = (): boolean => typeof matchMedia === 'function' && matchMed
     UnityFormula,
     RecipeNumbers,
     SlurryCalculator,
+    RecipeClayFit,
     RecipeFiring,
     RecipeFirings,
     RecipeConeCards
@@ -256,6 +259,19 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
   protected readonly firingsShown = computed(() => this.firingsAsked() || this.firings().length > 0);
   /** The account's firing logs that are there, once the firing logs part has fetched them, for the result cards. */
   protected readonly firingLogs = signal<Firing[]>([]);
+  /** The account's saved clays, loaded lazily when the clay picker opens or a recipe has clayFits. */
+  private readonly claysApi = inject(ClayService);
+  private claysFetched = false;
+  protected readonly myClays = signal<Clay[]>([]);
+
+  protected ensureClaysLoaded(): void {
+    if (this.claysFetched) return;
+    this.claysFetched = true;
+    void this.claysApi.getAll().then(
+      (list) => this.myClays.set(list),
+      () => this.myClays.set([])
+    );
+  }
   /** What it came out like at each cone and atmosphere; saved with the recipe as coneResults. */
   protected readonly coneResults = signal<ConeResult[]>([]);
   /** The result cards show once there is a cone, a result or a link to place. */
@@ -458,6 +474,9 @@ export class RecipePage implements OnInit, AsksBeforeLeaving {
     effect(() => {
       const email = this.auth.email();
       if (email) this.lastSignedInEmail = email;
+    });
+    effect(() => {
+      if (this.coneResults().some((r) => (r.clayFits?.length ?? 0) > 0)) this.ensureClaysLoaded();
     });
     inject(DestroyRef).onDestroy(() => updates.holdWhile(false));
   }

@@ -34,6 +34,14 @@
       "title": "Nung một lò gốm cơ bản",
       "text": "Côn, Kiln-Sitter và công tắc thủ công, kèm các đường cong nung cho nung mộc và nung men."
     },
+    "clayAndGlazeFit": {
+      "title": "Xương gốm, sự thiêu kết và độ khớp men",
+      "text": "Độ co và kích thước nắp, độ hút nước và cốc rỉ nước, chuyển pha thạch anh và đất sét sẫm giàu sắt."
+    },
+    "advice": {
+      "title": "Lời khuyên về men gốm",
+      "text": "Ghi chú xưởng gốm thực tế về các lỗi men phổ biến, kèm chỗ lưu mẹo riêng của bạn khi đã đăng nhập."
+    },
     "learnWithJohnBritt": {
       "title": "Học với khóa học men miễn phí của John Britt",
       "text": "Khóa học video miễn phí của ông trên YouTube, theo từng bài, kèm cẩm nang của chúng tôi để đọc và bài tập để thử trong Glazecalc. Bằng tiếng Anh."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Nguyên liệu có sẵn",
       "text": "Mỗi nguyên liệu trong thư viện kèm phân tích oxit, đóng góp vào công thức Seger và mối nguy."
+    },
+    "clays": {
+      "title": "Đất sét tiêu chuẩn",
+      "text": "Các loại xương gốm thương mại và tham chiếu có công bố độ co, độ hút nước và khoảng nung."
     },
     "famous": {
       "title": "Các loại men nổi tiếng",

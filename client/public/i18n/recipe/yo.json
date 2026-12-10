@@ -767,6 +767,7 @@
     "drySgEmpty": "Ìwúwo gbígbẹ nìkan ló nílò rẹ̀; omi tí a ó fi kún un kò nílò rẹ̀. Ẹ tẹ̀ ẹ́ bí ẹ bá mọ̀ ọ́n.",
     "drySgNeeded": "Ẹ tẹ SG ohun èlò gbígbẹ kí ẹ lè rí glaze gbígbẹ inú garawa àti omi fún batch tuntun.",
     "estimate": {
+      "sheet": "Ìfojúdíwọ̀n kan, {sg}, láti inú ìwé dátà ohun èlò kọ̀ọ̀kan. Ẹ yí i padà bí ẹ bá mọ̀ dáadáa.",
       "mineral": "Ìfojúdíwọ̀n kan, {sg}, láti inú ohun tí a fi ṣe ohun èlò kọ̀ọ̀kan: ìwọ̀n ìkìmọ́lẹ̀ tí a wọ̀n fún òkúta rẹ̀. Ẹ yí i padà bí ẹ bá mọ̀ dáadáa.",
       "kind": "Ìfojúdíwọ̀n kan, {sg}: feldspar àti amọ̀ wúwo tó nǹkan bí 2.6. Ẹ yí i padà bí ẹ bá mọ̀ dáadáa.",
       "glass": "Ìfojúdíwọ̀n kan, {sg}, tí a ṣírò láti inú oxide àwọn frit (gíláàsì ni wọ́n). Ẹ yí i padà bí ẹ bá mọ̀ dáadáa.",

@@ -29,6 +29,10 @@
         "title": "Materials",
         "text": "Yongeza izinto zakho ezikrwada, ngefomula yekhemikhali okanye ngohlalutyo lomthengisi."
       },
+      "clay": {
+        "title": "Udongo neendidi zodongo",
+        "text": "Landelela udongo lwe-studio olusezingxoweni, ukucutheka, iimvavanyo zokubilisa, iibha ze-vitrification, iiresiphi zodongo nee-casting slip."
+      },
       "additive": {
         "title": "Additives and colorants",
         "text": "Gcina ii-colorants kunye ne-opacifiers oziyongezayo phezu kweglaze esisiseko."
@@ -135,6 +139,7 @@
       "recipes": "Recipe",
       "materials": "Material",
       "additives": "Additive",
+      "clays": "Udongo",
       "notes": "Note",
       "firing": "Firing log",
       "advice": "Advice",

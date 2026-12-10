@@ -29,6 +29,10 @@
         "title": "Àwọn ohun èlò",
         "text": "Ẹ ṣàfikún àwọn ohun èlò tiyín, láti inú formula kẹ́míkà tàbí ìtúpalẹ̀ olùpèsè."
       },
+      "clay": {
+        "title": "Àwọn amọ̀ àti àdàpọ̀ amọ̀",
+        "text": "Ẹ tọpa amọ̀ inú àpò ibi iṣẹ́, ìdínkù ìwọ̀n, ìdánwò sísè, ọ̀pá vitrification, ìlànà amọ̀ àti casting slip."
+      },
       "additive": {
         "title": "Àwọn ohun àfikún àti ohun àwọ̀",
         "text": "Ẹ tọ́jú àwọn ohun àwọ̀ àti opacifier tí ẹ ń fi kún glaze ìpìlẹ̀."
@@ -135,6 +139,7 @@
       "recipes": "Ìlànà",
       "materials": "Ohun èlò",
       "additives": "Ohun àfikún",
+      "clays": "Amọ̀",
       "notes": "Àkọsílẹ̀",
       "firing": "Àkọsílẹ̀ ìsun",
       "advice": "Ìmọ̀ràn",

@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# ریسیپی} other {# ریسیپیاں}}",
       "materials": "{count, plural, one {# مواد} other {# مواد}}",
       "additives": "{count, plural, one {# اضافی مادہ} other {# اضافی مادے}}",
+      "clays": "{count, plural, one {# چکنی مٹی} other {# چکنی مٹیاں}}",
       "firing": "{count, plural, one {# پکائی کا ریکارڈ} other {# پکائی کے ریکارڈ}}",
       "notes": "{count, plural, one {نوٹ بک کا # اندراج} other {نوٹ بک کے # اندراجات}}",
       "advice": "{count, plural, one {# مشورہ} other {# مشورے}}"

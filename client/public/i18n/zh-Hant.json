@@ -39,7 +39,14 @@
     "materials": "標準釉藥原料：分析值與危害 - Glazecalc",
     "materialInfo": "{name}：氧化物分析值與危害 - Glazecalc",
     "famousGlazes": "名釉 - Glazecalc",
-    "famousGlaze": "{name}釉 - Glazecalc"
+    "famousGlaze": "{name}釉 - Glazecalc",
+    "clays": "標準坯土：收縮率、吸水率與燒成範圍 - Glazecalc",
+    "clayInfo": "{name}：坯土收縮率、吸水率與技術資料表 - Glazecalc",
+    "clay": "黏土與坯土 - Glazecalc",
+    "shrinkage": "黏土收縮率與蓋口尺寸計算工具 - Glazecalc",
+    "vitrification": "坯土玻化、煮沸吸水率與泥漿比重計算工具 - Glazecalc",
+    "materialsCompare": "並排比較陶瓷原料與黏土 - Glazecalc",
+    "clayAndGlazeFit": "坯體、玻化與坯釉適配 - Glazecalc"
   },
   "nav": {
     "skip": "跳到主要內容",
@@ -54,6 +61,7 @@
     "notes": "筆記",
     "advice": "建議",
     "guides": "指南",
+    "clays": "黏土",
     "about": "關於",
     "account": "帳戶",
     "trialAccount": "試用帳戶",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name}在 Glazecalc 釉藥原料標準庫中的資料：氧化物分析值、對塞格式的貢獻值、燒失量和危害資訊。",
     "famousGlazes": "龍泉青瓷釉、志野釉、織部釉等世界名釉：每種釉藥的傳統釉方或歷史分析值、塞格式（UMF），以及用您所在地販售的原料調配出的版本。",
     "famousGlaze": "{name}（{native}）釉：傳統釉方或歷史分析、燒成、塞格式與資料來源，以及用您所在地販售的原料調出的版本。",
+    "clays": "來自全球製造商的市售坯土與泥漿：收縮率、吸水率、燒成範圍、熱膨脹與第一手技術資料表（TDS）數據。",
+    "clayInfo": "{name}：Glazecalc 標準黏土庫中的第一手技術資料表收縮率、吸水率、燒成範圍與坯體備註。",
+    "shrinkage": "免費的陶藝黏土收縮率計算工具：輕鬆換算濕坯與燒後尺寸、計算拉坯尺寸與蓋口間隙。",
+    "vitrification": "檢查坯土玻化程度與馬克杯滲水問題：計算煮沸吸水率、SHAB 收縮率、ASTM C373 氣孔率、體積密度與注漿泥漿比重。",
+    "materialsCompare": "並排比較陶瓷原料與黏土：技術資料表收縮率、吸水率、可塑性、粒徑、密度、氧化物與燒前燒失量（LOI）。",
+    "clayAndGlazeFit": "淺顯易懂的黏土收縮、玻化、馬克杯滲水、沸水冰水開片試驗（BWIW 與 IWCT）及深色含鐵或含錳坯土燒窯指南。",
     "imageAlt": "Glazecalc 的標誌和標題「給陶藝家的免費釉藥化學工具」，旁邊是一張燒過的測溫錐組的照片。"
   },
   "notices": {

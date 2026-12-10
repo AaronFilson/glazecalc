@@ -172,12 +172,15 @@ export function withSummary(
   const key = resultKey(place.cone, place.atmosphere);
   const onCard = (r: ConeResult) => resultKey(r.cone, atmosphereAt(stated, r.atmosphere, false)) === key;
   const others = results.filter((r) => !onCard(r));
-  if (!text) return others;
   const at = results.findIndex(onCard);
+  const existing = at >= 0 ? results[at] : undefined;
+  const clayFits = existing?.clayFits?.length ? existing.clayFits : undefined;
+  if (!text && !clayFits) return others;
   const result: ConeResult = {
     cone: place.cone,
     ...(place.atmosphere && { atmosphere: place.atmosphere }),
-    summary: text
+    summary: text,
+    ...(clayFits && { clayFits })
   };
   if (at < 0) return [...others, result];
   return [...others.slice(0, at), result, ...others.slice(at)];

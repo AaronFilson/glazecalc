@@ -1,6 +1,6 @@
 import { Component, Injector, OnInit, afterNextRender, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Router, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { amountOf, isAmount, totalOf } from '../../../../lib/recipe/amounts';
@@ -17,8 +17,10 @@ import {
 } from '../../../../lib/recipe/paste';
 import type { MatchHow, NameMatcher, PastedRecipe } from '../../../../lib/recipe/paste';
 import { ApiResourceFactory } from '../../core/api-resource.service';
+import { ClayService } from '../../core/clay.service';
 import { errorMessage } from '../../core/error-message';
-import { Additive, AdditiveUnit, Material, Recipe } from '../../core/models';
+import { Additive, AdditiveUnit, Clay, Material, Recipe } from '../../core/models';
+import { PendingClayService } from '../../core/pending-clay.service';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { Busy } from '../../shared/busy';
 import { localDate } from '../../shared/dates';
@@ -98,8 +100,32 @@ const HOW_NOTES: Partial<Record<MatchHow, string>> = {
   template: `<ng-container *transloco="let t">
     <gc-page-header [title]="t('recipe.import.title')" [lead]="t('recipe.import.lead')" />
     <p class="no-print">
-      <a routerLink="/recipe">{{ t('recipe.import.backToRecipes') }}</a>
+      <a [routerLink]="saveAs() === 'clay' ? '/clay' : '/recipe'">
+        {{ t(saveAs() === 'clay' ? 'clay.blends.backToClays' : 'recipe.import.backToRecipes') }}
+      </a>
     </p>
+    <div class="btn-group mb-3 no-print" role="group" [attr.aria-label]="t('clay.import.saveAsLabel')">
+      <button
+        id="import-save-glaze"
+        type="button"
+        class="btn btn-light border btn-sm"
+        [class.active]="saveAs() === 'glaze'"
+        [attr.aria-pressed]="saveAs() === 'glaze'"
+        (click)="saveAs.set('glaze')"
+      >
+        {{ t('clay.import.saveAsGlaze') }}
+      </button>
+      <button
+        id="import-save-clay"
+        type="button"
+        class="btn btn-light border btn-sm"
+        [class.active]="saveAs() === 'clay'"
+        [attr.aria-pressed]="saveAs() === 'clay'"
+        (click)="saveAs.set('clay')"
+      >
+        {{ t('clay.import.saveAsClay') }}
+      </button>
+    </div>
     <gc-notices [notices]="notices" />
 
     <section class="panel" aria-labelledby="paste-heading">
@@ -635,7 +661,13 @@ export class ImportPage implements OnInit {
     this.triedSave() ? this.drafts().map((draft) => (draft.saved || !draft.include ? [] : this.problemsOf(draft))) : []
   );
 
+  private readonly route = inject(ActivatedRoute);
+  private readonly claysApi = inject(ClayService);
+  private readonly pendingClay = inject(PendingClayService);
+  protected readonly saveAs = signal<'glaze' | 'clay'>('glaze');
+
   ngOnInit(): void {
+    if (this.route.snapshot.queryParamMap.get('kind') === 'clay') this.saveAs.set('clay');
     void this.load(this.materials.getAll(), this.myMaterials, marker('recipe.page.fetchMaterials'));
     void this.load(this.materials.getStandard(), this.standardMaterials, marker('recipe.page.fetchStandardMaterials'));
     void this.load(this.additives.getAll(), this.myAdditives, marker('recipe.page.fetchAdditives'));
@@ -936,6 +968,20 @@ export class ImportPage implements OnInit {
 
   protected openInCalculator(draft: Draft): void {
     const recipe = this.recipeOf(draft);
+    if (this.saveAs() === 'clay') {
+      const clay: Partial<Clay> = {
+        name: recipe.title || translate('recipe.page.untitled'),
+        kind: 'clay body',
+        date: recipe.date,
+        notes: recipe.notes,
+        materials: recipe.materials,
+        additives: recipe.additives,
+        ...(recipe.firedAt ? { firedAt: recipe.firedAt } : {})
+      };
+      this.pendingClay.put(clay);
+      void this.router.navigateByUrl('/clay');
+      return;
+    }
     if (!recipe.title) recipe.title = translate('recipe.page.untitled');
     this.pendingRecipe.put(recipe);
     void this.router.navigateByUrl('/recipe');
@@ -956,6 +1002,7 @@ export class ImportPage implements OnInit {
       problems.push(translate('recipe.import.problems.noMaterials'));
       return problems;
     }
+    if (this.saveAs() === 'clay') return problems;
     const { analysis, problem } = evaluate(recipe.materials, recipe.additives ?? []);
     if (!analysis) {
       problems.push(
@@ -990,9 +1037,22 @@ export class ImportPage implements OnInit {
       let saved = 0;
       for (const { draft, index } of chosen) {
         const recipe = this.recipeOf(draft);
-        recipe.computed = evaluate(recipe.materials, recipe.additives ?? []).analysis!;
         try {
-          await this.recipes.create(recipe);
+          if (this.saveAs() === 'clay') {
+            const clay: Clay = {
+              name: recipe.title,
+              kind: 'clay body',
+              date: recipe.date,
+              notes: recipe.notes,
+              materials: recipe.materials,
+              additives: recipe.additives,
+              ...(recipe.firedAt ? { firedAt: recipe.firedAt } : {})
+            };
+            await this.claysApi.create(clay);
+          } else {
+            recipe.computed = evaluate(recipe.materials, recipe.additives ?? []).analysis!;
+            await this.recipes.create(recipe);
+          }
         } catch (err) {
           const problem = errorMessage(err, translate('recipe.import.saveFailed'));
           this.saveProblem.set(

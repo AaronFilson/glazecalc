@@ -34,6 +34,14 @@
       "title": "Cozer num forno simples",
       "text": "Cones, kiln sitters e reguladores manuais, com curvas de cozedura para chacota e para vidrado."
     },
+    "clayAndGlazeFit": {
+      "title": "Pastas cerâmicas, vitrificação e acordo pasta-vidrado",
+      "text": "Retração e dimensões de tampas, absorção de água e canecas que vertem, inversão do quartzo e argilas escuras com ferro."
+    },
+    "advice": {
+      "title": "Conselhos sobre vidrados",
+      "text": "Notas práticas de atelier sobre problemas comuns de vidrados, além de espaço para guardar as suas próprias dicas com sessão iniciada."
+    },
     "learnWithJohnBritt": {
       "title": "Aprender com o curso gratuito de vidrados de John Britt",
       "text": "O curso gratuito em vídeo dele no YouTube, unidade a unidade, com os nossos guias para ler e exercícios para fazer no Glazecalc. Em inglês."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Matérias-primas padrão",
       "text": "Cada matéria-prima da biblioteca com a análise de óxidos, a contribuição para a fórmula de Seger e os perigos."
+    },
+    "clays": {
+      "title": "Argilas padrão",
+      "text": "Pastas cerâmicas comerciais e de referência com retração, absorção de água e gamas de cozedura publicadas."
     },
     "famous": {
       "title": "Vidrados famosos",

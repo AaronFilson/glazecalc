@@ -39,7 +39,14 @@
     "materials": "Bahan glasir standar: analisis dan bahaya - Glazecalc",
     "materialInfo": "{name}: analisis oksida dan bahaya - Glazecalc",
     "famousGlazes": "Glasir terkenal - Glazecalc",
-    "famousGlaze": "Glasir {name} - Glazecalc"
+    "famousGlaze": "Glasir {name} - Glazecalc",
+    "clays": "Bodi tanah liat standar: penyusutan, daya serap air dan rentang pembakaran - Glazecalc",
+    "clayInfo": "{name}: penyusutan bodi tanah liat, daya serap air dan TDS - Glazecalc",
+    "clay": "Tanah liat dan bodi - Glazecalc",
+    "shrinkage": "Kalkulator penyusutan tanah liat dan ukuran tutup - Glazecalc",
+    "vitrification": "Kalkulator vitrifikasi tanah liat, daya serap air rebus dan berat jenis slip - Glazecalc",
+    "materialsCompare": "Bandingkan bahan keramik dan tanah liat berdampingan - Glazecalc",
+    "clayAndGlazeFit": "Bodi tanah liat, vitrifikasi, dan kecocokan glasir - Glazecalc"
   },
   "nav": {
     "skip": "Langsung ke konten",
@@ -54,6 +61,7 @@
     "notes": "Catatan",
     "advice": "Saran",
     "guides": "Panduan",
+    "clays": "Tanah liat",
     "about": "Tentang",
     "account": "Akun",
     "trialAccount": "Akun percobaan",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} dalam pustaka standar bahan glasir Glazecalc: analisis oksida, kontribusi terhadap formula Seger, susut pijar, dan bahayanya.",
     "famousGlazes": "Glasir keramik terkenal di dunia: resep tradisional dan analisis oksida historis, formula Seger (UMF), serta versi dari bahan yang dijual di dekat Anda.",
     "famousGlaze": "Glasir {name} ({native}): resep tradisional atau analisis historis, pembakaran, formula Seger, sumber, dan versi dari bahan yang dijual di tempat Anda.",
+    "clays": "Bodi tanah liat dan slip komersial di seluruh dunia: penyusutan, daya serap air, rentang pembakaran, pemuaian termal dan data TDS primer.",
+    "clayInfo": "{name}: penyusutan dari TDS primer, daya serap air, rentang pembakaran dan catatan bodi tanah liat di pustaka tanah liat standar Glazecalc.",
+    "shrinkage": "Kalkulator penyusutan tanah liat gratis untuk pembuat keramik: ubah ukuran basah ke ukuran bakar, hitung ukuran lempar dan celah tutup dengan mudah.",
+    "vitrification": "Periksa vitrifikasi tanah liat dan cangkir rembes: daya serap air rebus, penyusutan SHAB, porositas ASTM C373, massa jenis curah dan SG slip tuang.",
+    "materialsCompare": "Bandingkan bahan baku keramik dan tanah liat: penyusutan TDS, daya serap air, plastisitas, ukuran partikel, berat jenis, oksida dan LOI mentah.",
+    "clayAndGlazeFit": "Panduan sederhana: penyusutan tanah liat, vitrifikasi, cangkir rembes, uji retak (BWIW, IWCT) dan membakar tanah liat gelap berbesi atau bermangan.",
     "imageAlt": "Logo Glazecalc dan judulnya, kimia glasir gratis untuk pembuat keramik, di samping foto set kerucut yang sudah dibakar."
   },
   "notices": {

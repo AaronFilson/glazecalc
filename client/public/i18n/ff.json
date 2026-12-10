@@ -39,7 +39,14 @@
     "materials": "Kuutorɗe standard émail: analyse e caɗeele - Glazecalc",
     "materialInfo": "{name}: analyse oxydes e caɗeele - Glazecalc",
     "famousGlazes": "Émaux lolluɗi - Glazecalc",
-    "famousGlaze": "Émail {name} - Glazecalc"
+    "famousGlaze": "Émail {name} - Glazecalc",
+    "clays": "Loope standard: retrait, absorption e keeri wulde - Glazecalc",
+    "clayInfo": "{name}: retrait, absorption e TDS pâte loopal - Glazecalc",
+    "clay": "Loope e pâtes loopal - Glazecalc",
+    "shrinkage": "Kuutorɗo hiisa retrait loopal e ɓetirɗe kuben - Glazecalc",
+    "vitrification": "Kuutorɗo hiisa vitrification, absorption ɓuuɓol e SG barbotine - Glazecalc",
+    "materialsCompare": "Yerondir kuutorɗe céramique e loope sara-sara - Glazecalc",
+    "clayAndGlazeFit": "Loope (pâtes), vitrification e fotondiral émail - Glazecalc"
   },
   "nav": {
     "skip": "Diw haa e loowdi",
@@ -54,6 +61,7 @@
     "notes": "Binndi",
     "advice": "Wasiyaaji",
     "guides": "Defte janngirɗe",
+    "clays": "Loope",
     "about": "Baɗte",
     "account": "Konte",
     "trialAccount": "Konte ƴeewndo",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} e nder bibliyoteek standard kuutorɗe émail Glazecalc: analyse oxydes mum, ballal mum e formule unitaire, perte au feu mum e caɗeele mum.",
     "famousGlazes": "Émaux lolluɗi e winndere ndee kala: resoo aada walla analyse daartol, formule unitaire e mbaadi e kuutorɗe jeeyaaɗe ɗo ngonɗaa.",
     "famousGlaze": "Émail {name} ({native}): resoo mum aada walla analyse daartol, wulde mum, formule unitaire e iwdiiji mum, e mbaadi ummoriindi e kuutorɗe jeeyaaɗe ɗo ngonɗaa.",
+    "clays": "Loope (pâtes) e barbotines yeeyeteeɗe e winndere ndee: retrait, absorption ndiyam, cônes wulde, dilatation thermique e ɗereeji TDS.",
+    "clayInfo": "{name}: retrait, absorption ndiyam, cônes wulde e binndi pâte e nder bibliyoteek loope standard Glazecalc.",
+    "shrinkage": "Kuutorɗo hiisa retrait loopal mo alaa njoɓdi: waylu ɓetirɗe ɓuuɓɗe e wulaaɗe, ɓetirɗe tournage e ñiiɓirde kuben (couvercles).",
+    "vitrification": "Ƴeewto vitrification loopal e koppuuji ilooji: hiiso absorption e ɓuuɓol, retrait SHAB, porosité ASTM C373, densité e SG barbotine.",
+    "materialsCompare": "Yerondir kuutorɗe céramique e loope sara-sara: retrait, absorption, plasticité, mawnugol gabbe, densité, oxydes e perte au feu (LOI).",
+    "clayAndGlazeFit": "Deftere laaɓtunde dow retrait loopal, vitrification, koppuuji ilooji, ƴeewndorɗe BWIW e IWCT e wulde loope ɓaleeje jogiiɗe njandi.",
     "imageAlt": "Maande Glazecalc e tiitoonde mum, chimie émail mo alaa njoɓdi ngam mahooɓe potti, sara foto trios de cônes wulaaɗi."
   },
   "notices": {

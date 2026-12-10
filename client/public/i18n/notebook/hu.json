@@ -29,6 +29,10 @@
         "title": "Nyersanyagok",
         "text": "Adjon hozzá saját nyersanyagokat kémiai képlet vagy a forgalmazó által közölt összetétel alapján."
       },
+      "clay": {
+        "title": "Agyagok és masszák",
+        "text": "Kövesse nyomon a csomagolt műhelyagyagokat, a zsugorodást, a forralásos próbákat, a tömörödési próbarudakat, a masszarecepteket és az öntőiszapokat."
+      },
       "additive": {
         "title": "Adalékok és színezők",
         "text": "Itt tarthatja nyilván az alapmázon felül adagolt színezőket és zavarosítókat."
@@ -135,6 +139,7 @@
       "recipes": "Recept",
       "materials": "Nyersanyag",
       "additives": "Adalék",
+      "clays": "Agyag",
       "notes": "Jegyzet",
       "firing": "Égetési napló",
       "advice": "Tanács",

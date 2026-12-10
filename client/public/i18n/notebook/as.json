@@ -29,6 +29,10 @@
         "title": "Materials",
         "text": "নিজৰ কাঁচা materials যোগ কৰক, chemical formula বা supplier’s analysis ৰ পৰা।"
       },
+      "clay": {
+        "title": "মাটি আৰু মাটিৰ বডি",
+        "text": "বস্তাৰ ষ্টুডিঅ’ মাটি, সংকোচন, উতলোৱা পৰীক্ষা, ভিট্ৰিফিকেচন দণ্ড, মাটিৰ বডি ৰেচিপি আৰু কাষ্টিং স্লিপ লিপিবদ্ধ কৰক।"
+      },
       "additive": {
         "title": "additives আৰু colorants",
         "text": "base glaze ৰ ওপৰত আপুনি যোগ কৰা colorants আৰু opacifiers ৰাখক।"
@@ -135,6 +139,7 @@
       "recipes": "recipe",
       "materials": "material",
       "additives": "additive",
+      "clays": "মাটি",
       "notes": "টোকা",
       "firing": "firing log",
       "advice": "পৰামৰ্শ",

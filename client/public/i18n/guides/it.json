@@ -34,6 +34,14 @@
       "title": "Cuocere in un forno semplice",
       "text": "Coni, kiln sitter e commutatori manuali, con le curve di cottura per la biscottatura e la cottura dello smalto."
     },
+    "clayAndGlazeFit": {
+      "title": "Impasti, vetrificazione e accordo smalto-impasto",
+      "text": "Ritiro e dimensioni dei coperchi, assorbimento d’acqua e tazze che trasudano, inversione del quarzo e argille scure ricche di ferro."
+    },
+    "advice": {
+      "title": "Consigli sugli smalti",
+      "text": "Appunti pratici di laboratorio sui difetti di smaltatura più comuni, con spazio per salvare i propri appunti dopo l’accesso."
+    },
     "learnWithJohnBritt": {
       "title": "Imparare con il corso gratuito sugli smalti di John Britt",
       "text": "Il suo corso gratuito in video su YouTube, unità per unità, con le nostre guide da leggere ed esercizi da provare in Glazecalc. In inglese."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Materiali standard",
       "text": "Ogni materiale dell’elenco con l’analisi degli ossidi, il contributo alla formula di Seger e i pericoli."
+    },
+    "clays": {
+      "title": "Argille standard",
+      "text": "Impasti commerciali e di riferimento con ritiro, assorbimento d’acqua e intervalli di cottura pubblicati."
     },
     "famous": {
       "title": "Smalti famosi",

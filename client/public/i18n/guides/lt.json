@@ -34,6 +34,14 @@
       "title": "Degimas paprastoje krosnyje",
       "text": "Piroskopai, Kiln-Sitter išjungikliai ir rankiniai galios reguliatoriai, su biskvitinio ir glazūros degimo programomis."
     },
+    "clayAndGlazeFit": {
+      "title": "Molio masės, sukepimas ir glazūros suderinamumas",
+      "text": "Susitraukimas ir dangtelių dydžiai, vandens įgeriamumas ir pralaidūs puodeliai, kvarco inversija ir tamsūs geležingi moliai."
+    },
+    "advice": {
+      "title": "Glazūrų patarimai",
+      "text": "Praktiniai dirbtuvių užrašai apie dažniausius glazūros defektus bei vieta prisijungus įrašyti savo patarimus."
+    },
     "learnWithJohnBritt": {
       "title": "Mokykitės su nemokamu Johno Britto glazūrų kursu",
       "text": "Jo nemokamas vaizdo kursas „YouTube“ skyrius po skyriaus, su mūsų vadovais skaitymui ir pratimais, kuriuos galima išbandyti Glazecalc. Anglų kalba."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standartinės žaliavos",
       "text": "Kiekviena bibliotekos žaliava su oksidų analize, indėliu į Segerio formulę ir pavojais."
+    },
+    "clays": {
+      "title": "Standartiniai moliai",
+      "text": "Komercinės ir etaloninės molio masės su paskelbtais susitraukimo, vandens įgeriamumo ir degimo ribų duomenimis."
     },
     "famous": {
       "title": "Garsios glazūros",

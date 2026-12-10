@@ -767,6 +767,7 @@
     "drySgEmpty": "Bara de torra vikterna behöver den; vattnet som ska tillsättas gör det inte. Skriv in den om den är känd.",
     "drySgNeeded": "Skriv in de torra råvarornas SG för att se den torra glasyren i hinken och vattnet för en ny sats.",
     "estimate": {
+      "sheet": "En uppskattning, {sg}, från varje råvaras datablad. Ändra den om ett bättre värde är känt.",
       "mineral": "En uppskattning, {sg}, utifrån vad varje råvara består av: den uppmätta densiteten för dess mineral. Ändra den om ett bättre värde är känt.",
       "kind": "En uppskattning, {sg}: fältspater och leror väger ungefär 2,6. Ändra den om ett bättre värde är känt.",
       "glass": "En uppskattning, {sg}, uträknad från frittornas oxider (de är glas). Ändra den om ett bättre värde är känt.",

@@ -34,6 +34,14 @@
       "title": "Basit bir fırında pişirim",
       "text": "Piramitler, kiln sitter düzenekleri ve elle kumanda anahtarları; bisküvi ve sırlı pişirim programlarıyla birlikte."
     },
+    "clayAndGlazeFit": {
+      "title": "Çamur bünyeleri, camlaşma ve sır-bünye uyumu",
+      "text": "Küçülme ve kapak ölçülendirme, su emme ve su sızdıran kupalar, kuvars dönüşümü ve koyu demirli çamurlar."
+    },
+    "advice": {
+      "title": "Sır tavsiyeleri",
+      "text": "Yaygın sır sorunlarına dair pratik atölye notları ve oturum açtığınızda kendi ipuçlarınızı kaydedebileceğiniz alan."
+    },
     "learnWithJohnBritt": {
       "title": "John Britt’in ücretsiz sır kursuyla öğrenin",
       "text": "YouTube’daki ücretsiz video kursu, ünite ünite; okunacak rehberlerimiz ve Glazecalc’te denenecek alıştırmalarla. İngilizce."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standart hammaddeler",
       "text": "Kütüphanedeki her hammadde; oksit analizi, Seger formülüne katkısı ve tehlikeleriyle."
+    },
+    "clays": {
+      "title": "Standart çamurlar",
+      "text": "Küçülme, su emme ve pişirim aralıkları yayımlanmış ticari ve referans çamur bünyeleri."
     },
     "famous": {
       "title": "Ünlü sırlar",

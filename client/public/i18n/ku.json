@@ -39,7 +39,14 @@
     "materials": "Madeyên standard ên glazeyê: analîz û xeter - Glazecalc",
     "materialInfo": "{name}: analîza oksîdan û xeter - Glazecalc",
     "famousGlazes": "Glazeyên navdar - Glazecalc",
-    "famousGlaze": "Glazeya {name} - Glazecalc"
+    "famousGlaze": "Glazeya {name} - Glazecalc",
+    "clays": "Laşên heriyê yên standard: biçûkbûn, mijandin û navberên pêjandinê - Glazecalc",
+    "clayInfo": "{name}: biçûkbûn, mijandin û TDS ya laşê heriyê - Glazecalc",
+    "clay": "Herî û laşên heriyê - Glazecalc",
+    "shrinkage": "Hesabkerê biçûkbûna heriyê û mezinahiya qepaxan - Glazecalc",
+    "vitrification": "Hesabkerê camîbûna heriyê, mijandina kelandinê û SG ya heriya avî - Glazecalc",
+    "materialsCompare": "Madeyên seramîkê û heriyan li kêleka hev bide ber hev - Glazecalc",
+    "clayAndGlazeFit": "Laşên heriyê, camîbûn û lihevkirina glazeyê - Glazecalc"
   },
   "nav": {
     "skip": "Derbasî naverokê bibe",
@@ -54,6 +61,7 @@
     "notes": "Têbînî",
     "advice": "Şîret",
     "guides": "Rêber",
+    "clays": "Herî",
     "about": "Derbarê",
     "account": "Hesab",
     "trialAccount": "Hesabê ceribandinê",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} di arşîva standard a madeyên glazeyê ya Glazecalc de: analîza oksîdan, para formula yekîtiyê, windabûna di şewitandinê de û xeter.",
     "famousGlazes": "Glazeyên navdar ji cîhanê: reçeteyên kevneşopî an analîzên dîrokî, formula yekîtiyê û guhertoyên ji madeyên herêma we.",
     "famousGlaze": "Glazeya {name} ({native}): reçeteya kevneşopî an analîza dîrokî, pêjandin, formula yekîtiyê û çavkanî, û guhertoyek ji madeyên ku li cihê we tên firotin.",
+    "clays": "Laşên heriyê û heriyên avî yên bazirganî ji hilberînerên cîhanê: biçûkbûn, mijandina avê, navberên pêjandinê, firehbûna termal û daneyên TDS.",
+    "clayInfo": "{name}: biçûkbûna TDS, mijandina avê, navbera pêjandinê û têbînîyên laşê heriyê di arşîva standard a heriyan a Glazecalc de.",
+    "shrinkage": "Hesabkerê belaş ê biçûkbûna heriyê ji bo kûzekaran: pîvanên şil û pêjandî, mezinahiyên çêkirinê û valahiya qepaxan bi hêsanî hesab bikin.",
+    "vitrification": "Camîbûna heriyê û kûpên dilopker kontrol bikin: mijandina avê ya kelandinê, biçûkbûna SHAB, kunikdariya ASTM C373, tîrbûn û SG ya heriya avî.",
+    "materialsCompare": "Madeyên xav ên seramîkê û heriyan li kêleka hev bidin ber hev: biçûkbûn, mijandina avê, şiklgirî, tîrbûn, oksîd û LOI.",
+    "clayAndGlazeFit": "Rêbereke bi zimanê sade li ser biçûkbûna heriyê, camîbûn, kûpên dilopker, ceribandinên BWIW û IWCT û pêjandina heriya hesinî an manganezî.",
     "imageAlt": "Logoya Glazecalc û sernavê wê, kîmyaya belaş a glazeyê ji bo kûzekaran, li kêleka wêneyê komên konîyên pêjandî."
   },
   "notices": {

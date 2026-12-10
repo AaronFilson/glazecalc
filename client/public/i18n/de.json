@@ -39,7 +39,14 @@
     "materials": "Standard-Glasurrohstoffe: Analyse und Gefahren - Glazecalc",
     "materialInfo": "{name}: Oxidanalyse und Gefahren - Glazecalc",
     "famousGlazes": "Berühmte Glasuren - Glazecalc",
-    "famousGlaze": "Glasur {name} - Glazecalc"
+    "famousGlaze": "Glasur {name} - Glazecalc",
+    "clays": "Standard-Tonmassen: Schwindung, Wasseraufnahme und Brennbereiche - Glazecalc",
+    "clayInfo": "{name}: Schwindung, Wasseraufnahme und Datenblatt der Tonmasse - Glazecalc",
+    "clay": "Tone und Tonmassen - Glazecalc",
+    "shrinkage": "Rechner für Tonschwindung und Deckelmaße - Glazecalc",
+    "vitrification": "Rechner für Sinterung, Kochprobe und Gießschlicker-Dichte - Glazecalc",
+    "materialsCompare": "Keramische Rohstoffe und Tone nebeneinander vergleichen - Glazecalc",
+    "clayAndGlazeFit": "Tonmassen, Sinterung und Glasursitz - Glazecalc"
   },
   "nav": {
     "skip": "Zum Inhalt springen",
@@ -54,6 +61,7 @@
     "notes": "Notizen",
     "advice": "Tipps",
     "guides": "Anleitungen",
+    "clays": "Tone",
     "about": "Über Glazecalc",
     "account": "Konto",
     "trialAccount": "Testzugang",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} in der Standardbibliothek der Glasurrohstoffe von Glazecalc: Oxidanalyse, Beitrag zur Segerformel, Glühverlust und Gefahren.",
     "famousGlazes": "Berühmte Keramikglasuren (Seger-Porzellanglasur, Shino, Oribe): traditionelle Rezepte oder Analysen, Segerformel (UMF) und Rezepte aus lokalen Rohstoffen.",
     "famousGlaze": "Glasur {name} ({native}): ihr traditionelles Rezept oder ihre historische Analyse, Brand, Segerformel und Quellen und eine Fassung aus den Rohstoffen, die es dort gibt, wo Sie einkaufen.",
+    "clays": "Handelsübliche Tonmassen und Gießschlicker von Herstellern weltweit: Schwindung, Wasseraufnahme, Brennbereiche, Wärmeausdehnung und Datenblätter.",
+    "clayInfo": "{name}: Schwindung, Wasseraufnahme, Brennbereich und Hinweise aus dem Herstellerdatenblatt in Glazecalcs Standard-Tonbibliothek.",
+    "shrinkage": "Kostenloser Schwindungsrechner für Töpferinnen und Töpfer: Nass- in gebrannte Maße umrechnen, Dreh- und Deckelmaße mit Spiel einfach bestimmen.",
+    "vitrification": "Sinterung und schwitzende Becher prüfen: Koch-Wasseraufnahme, SHAB-Schwindung, Porosität und Rohdichte nach ASTM C373 sowie Gießschlicker-SG.",
+    "materialsCompare": "Keramische Rohstoffe und Tone nebeneinander vergleichen: Datenblatt-Schwindung, Wasseraufnahme, Plastizität, Korngröße, Dichte, Oxide und Glühverlust.",
+    "clayAndGlazeFit": "Klare Anleitung zu Tonschwindung, Sinterung, schwitzenden Bechern, Haarrisstests (BWIW und IWCT) und dem Brennen dunkler Eisen- oder Mangantone.",
     "imageAlt": "Das Glazecalc-Logo und seine Überschrift, kostenlose Glasurchemie für die Töpferei, neben einem Foto gebrannter Kegelsätze."
   },
   "notices": {

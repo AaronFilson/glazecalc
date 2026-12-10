@@ -91,7 +91,16 @@ describe('export API', () => {
     expect(body.shelfPrevious).to.eql(['name:Silica']);
     expect(body.prices).to.eql([{ key: 'name:Whiting', perKg: 0.75 }]);
     expect(body.preferences).to.include({ currency: 'EUR' });
-    expect(body.records).to.have.all.keys('additives', 'advice', 'firing', 'materials', 'notes', 'recipes', 'trash');
+    expect(body.records).to.have.all.keys(
+      'additives',
+      'advice',
+      'clays',
+      'firing',
+      'materials',
+      'notes',
+      'recipes',
+      'trash'
+    );
     expect(body.records.recipes).to.have.length(1);
     expect(body.records.recipes[0]).to.include({ title: 'Clear, "gloss"', sgTarget: 1.45 });
     expect(body.records.materials[0]).to.include({ name: '=cmd()' });

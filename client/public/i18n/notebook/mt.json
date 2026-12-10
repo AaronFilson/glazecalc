@@ -29,6 +29,10 @@
         "title": "Materjali",
         "text": "Żid il-materji primi tiegħek, minn formula kimika jew mill-analiżi tal-fornitur."
       },
+      "clay": {
+        "title": "Tafal u taħlitiet tat-tafal",
+        "text": "Żomm kont tat-tafal tal-istudjo fil-boroż, tat-tiċkin, tat-testijiet tat-tgħolija, tal-vireg tal-vitrifikazzjoni, tar-riċetti tat-tafal u tas-slip għall-forom."
+      },
       "additive": {
         "title": "Addittivi u kuluranti",
         "text": "Żomm hawn il-kuluranti u l-opaċifikaturi li żżid fuq glejż bażi."
@@ -135,6 +139,7 @@
       "recipes": "Riċetta",
       "materials": "Materjal",
       "additives": "Addittiv",
+      "clays": "Tafal",
       "notes": "Nota",
       "firing": "Reġistru tal-ħami",
       "advice": "Parir",

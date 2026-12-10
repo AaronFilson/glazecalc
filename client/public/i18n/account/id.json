@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {# resep}}",
       "materials": "{count, plural, other {# bahan}}",
       "additives": "{count, plural, other {# aditif}}",
+      "clays": "{count, plural, other {# tanah liat}}",
       "firing": "{count, plural, other {# catatan pembakaran}}",
       "notes": "{count, plural, other {# entri buku catatan}}",
       "advice": "{count, plural, other {# saran}}"

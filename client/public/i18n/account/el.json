@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# συνταγή} other {# συνταγές}}",
       "materials": "{count, plural, one {# υλικό} other {# υλικά}}",
       "additives": "{count, plural, one {# πρόσθετο} other {# πρόσθετα}}",
+      "clays": "{count, plural, one {# πηλός} other {# πηλοί}}",
       "firing": "{count, plural, one {# ημερολόγιο ψησίματος} other {# ημερολόγια ψησίματος}}",
       "notes": "{count, plural, one {# σημείωση} other {# σημειώσεις}}",
       "advice": "{count, plural, one {# συμβουλή} other {# συμβουλές}}"

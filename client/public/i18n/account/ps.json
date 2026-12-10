@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# نسخه} other {# نسخې}}",
       "materials": "{count, plural, one {# ماده} other {# خام مواد}}",
       "additives": "{count, plural, one {# اضافی ماده} other {# اضافی مواد}}",
+      "clays": "{count, plural, one {# خټه} other {# خټې}}",
       "firing": "{count, plural, one {# د پخونې ثبت} other {# د پخونې ثبتونه}}",
       "notes": "{count, plural, one {# د یادداشت کتابچې ثبت} other {# د یادداشت کتابچې ثبتونه}}",
       "advice": "{count, plural, one {# مشوره} other {# مشورې}}"

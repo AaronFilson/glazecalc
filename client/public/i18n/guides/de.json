@@ -34,6 +34,14 @@
       "title": "Brennen mit einem einfachen Ofen",
       "text": "Kegel, Kiln-Sitter und Handschaltung, mit Brennkurven für den Schrühbrand und den Glasurbrand."
     },
+    "clayAndGlazeFit": {
+      "title": "Tonmassen, Sinterung und Glasursitz",
+      "text": "Schwindung und Deckelmaße, Wasseraufnahme und schwitzende Becher, Quarzsprung sowie dunkle Eisentone."
+    },
+    "advice": {
+      "title": "Glasurtipps",
+      "text": "Praktische Werkstattnotizen zu häufigen Glasurproblemen sowie Platz für eigene Tipps, wenn Sie angemeldet sind."
+    },
     "learnWithJohnBritt": {
       "title": "Lernen mit John Britts kostenlosem Glasurkurs",
       "text": "Sein kostenloser Videokurs auf YouTube, Einheit für Einheit, mit unseren Anleitungen zum Lesen und Übungen zum Ausprobieren in Glazecalc. Auf Englisch."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standardrohstoffe",
       "text": "Jeder Rohstoff der Bibliothek mit Oxidanalyse, Beitrag zur Segerformel und Gefahren."
+    },
+    "clays": {
+      "title": "Standardtone",
+      "text": "Handelsübliche und Referenz-Tonmassen mit veröffentlichter Schwindung, Wasseraufnahme und Brennbereichen."
     },
     "famous": {
       "title": "Berühmte Glasuren",

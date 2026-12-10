@@ -39,7 +39,14 @@
     "materials": "Standart sir materiallari: tahlil va xavflar - Glazecalc",
     "materialInfo": "{name}: oksid tahlili va xavflar - Glazecalc",
     "famousGlazes": "Mashhur sirlar - Glazecalc",
-    "famousGlaze": "{name} siri - Glazecalc"
+    "famousGlaze": "{name} siri - Glazecalc",
+    "clays": "Standart loy massalari: qisqarish, suv shimishi va pishirish - Glazecalc",
+    "clayInfo": "{name}: loy massasi qisqarishi, suv shimishi va TDS - Glazecalc",
+    "clay": "Loylar va loy massalari - Glazecalc",
+    "shrinkage": "Loy qisqarishi va qopqoq oʻlchami kalkulyatori - Glazecalc",
+    "vitrification": "Loy shishalanishi, suv shimishi va shliker SG kalkulyatori - Glazecalc",
+    "materialsCompare": "Keramika materiallari va loylarni yonma-yon taqqoslash - Glazecalc",
+    "clayAndGlazeFit": "Loy massalari, shishalanish va sir mosligi - Glazecalc"
   },
   "nav": {
     "skip": "Asosiy qismga oʻtish",
@@ -54,6 +61,7 @@
     "notes": "Qaydlar",
     "advice": "Maslahatlar",
     "guides": "Qoʻllanmalar",
+    "clays": "Loylar",
     "about": "Haqida",
     "account": "Hisob",
     "trialAccount": "Sinov hisobi",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} Glazecalc standart sir materiallari kutubxonasida: uning oksid tahlili, Seger formulasidagi ulushi, qizdirishdagi yoʻqotishi va xavflari.",
     "famousGlazes": "Dunyoga mashhur sirlar: an’anaviy retsept yoki tarixiy tahlil, Seger formulasi va hududingizda sotiladigan materiallardan tuzilgan variant.",
     "famousGlaze": "{name} ({native}) siri: uning an’anaviy retsepti yoki tarixiy tahlili, pishirilishi, Seger formulasi va manbalari hamda sizning hududingizda sotiladigan materiallardan tayyorlangan varianti.",
+    "clays": "Dunyo ishlab chiqaruvchilarining tijorat loy massalari va shlikerlari: qisqarish, suv shimishi, pishirish oraligʻi, kengayish va TDS.",
+    "clayInfo": "{name}: Glazecalc standart loy kutubxonasidagi TDS qisqarishi, suv shimishi, pishirish oraligʻi va loy massasi qaydlari.",
+    "shrinkage": "Kulollar uchun bepul loy qisqarishi kalkulyatori: nam va pishgan oʻlchamlarni hisoblang, qopqoq va oʻtirgich boʻshligʻini toping.",
+    "vitrification": "Loy shishalanishi va namlanuvchi krujkalarni tekshiring: qaynatib suv shimishi, SHAB qisqarishi, ASTM C373 boʻyicha gʻovaklik va shliker SG.",
+    "materialsCompare": "Keramika xomashyosi va loylarni yonma-yon taqqoslang: qisqarish, suv shimishi, plastiklik, zichlik, oksidlar va xom LOI.",
+    "clayAndGlazeFit": "Loy qisqarishi, shishalanish, namlanuvchi krujkalar, BWIW va IWCT termik zarba sinovlari hamda toʻq temirli loylarni pishirish qoʻllanmasi.",
     "imageAlt": "Glazecalc logotipi va kulollar uchun bepul sir kimyosi sarlavhasi, pishirilgan konuslar toʻplami fotosurati yonida."
   },
   "notices": {

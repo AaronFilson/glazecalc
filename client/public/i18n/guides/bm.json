@@ -34,6 +34,14 @@
       "title": "Kiln jɛnili baara fɔlɔ",
       "text": "Conew, kiln sitterw ani bolona-butɔnw, ni jɛnili labɛnw ye bisque ni glaze jɛniliw ye."
     },
+    "clayAndGlazeFit": {
+      "title": "Bɔgɔ sɛbɛw, vitrification ani glaze ni bɔgɔ bɛnkan",
+      "text": "Dɔgɔyali ni datugulan sumali, ji minni ani minɛn ji-bɔlaw, quartz yɛlɛma ani bɔgɔ fin ironmaw."
+    },
+    "advice": {
+      "title": "Glaze laadilikan",
+      "text": "Baarakɛyɔrɔ kɔrɔsili baarataw glaze gɛlɛya gansanw kan, ka fara yɔrɔ kan k’i yɛrɛ ka laadilikanw mara ni i donnen bɛ."
+    },
     "learnWithJohnBritt": {
       "title": "Kalan kɛ ni John Britt ka glaze kalan fu ye",
       "text": "A ka wideyo kalan fu YouTube kan, yɔrɔ-yɔrɔ, ni an ka ɲɛminɛsɛbɛnw kalanni ni baaraw ye ka kɔrɔbɔ Glazecalc kɔnɔ. Angilɛkan na."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Baarakɛminɛn gansanw",
       "text": "Baarakɛminɛn kelen-kelen bɛɛ marayɔrɔ kɔnɔ n’a ka oxide sɛgɛsɛgɛli, unity fɔrimili dɛmɛ n’a ka faratiw."
+    },
+    "clays": {
+      "title": "Bɔgɔ gansanw",
+      "text": "Jago ani sɛgɛsɛgɛli bɔgɔ sɛbɛw minnu dɔgɔyali, ji minni ani jɛnili danw bɔra kɛnɛ kan."
     },
     "famous": {
       "title": "Glaze tɔgɔbɔlenw",

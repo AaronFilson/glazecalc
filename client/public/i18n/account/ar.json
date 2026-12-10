@@ -222,6 +222,7 @@
       "recipes": "{count, plural, zero {# خلطة} one {خلطة واحدة} two {خلطتان} few {# خلطات} many {# خلطة} other {# خلطة}}",
       "materials": "{count, plural, zero {# مادة} one {مادة واحدة} two {مادتان} few {# مواد} many {# مادة} other {# مادة}}",
       "additives": "{count, plural, zero {# إضافة} one {إضافة واحدة} two {إضافتان} few {# إضافات} many {# إضافة} other {# إضافة}}",
+      "clays": "{count, plural, zero {# طينة} one {طينة واحدة} two {طينتان} few {# طينات} many {# طينة} other {# طينة}}",
       "firing": "{count, plural, zero {# سجل حرق} one {سجل حرق واحد} two {سجلا حرق} few {# سجلات حرق} many {# سجل حرق} other {# سجل حرق}}",
       "notes": "{count, plural, zero {# ملاحظة في الدفتر} one {ملاحظة واحدة في الدفتر} two {ملاحظتان في الدفتر} few {# ملاحظات في الدفتر} many {# ملاحظة في الدفتر} other {# ملاحظة في الدفتر}}",
       "advice": "{count, plural, zero {# نصيحة} one {نصيحة واحدة} two {نصيحتان} few {# نصائح} many {# نصيحة} other {# نصيحة}}"

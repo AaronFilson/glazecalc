@@ -39,7 +39,14 @@
     "materials": "Materials estàndard per a esmalts: anàlisi i perills - Glazecalc",
     "materialInfo": "{name}: anàlisi d’òxids i perills - Glazecalc",
     "famousGlazes": "Esmalts famosos - Glazecalc",
-    "famousGlaze": "Esmalt {name} - Glazecalc"
+    "famousGlaze": "Esmalt {name} - Glazecalc",
+    "clays": "Pastes ceràmiques estàndard: contracció, absorció i rangs de cocció - Glazecalc",
+    "clayInfo": "{name}: contracció, absorció i fitxa tècnica - Glazecalc",
+    "clay": "Argiles i pastes ceràmiques - Glazecalc",
+    "shrinkage": "Calculadora de contracció d’argila i mida de tapes - Glazecalc",
+    "vitrification": "Calculadora de vitrificació, absorció per ebullició i SG de barbotina - Glazecalc",
+    "materialsCompare": "Comparar materials ceràmics i argiles cara a cara - Glazecalc",
+    "clayAndGlazeFit": "Pastes ceràmiques, vitrificació i acoblament de l’esmalt - Glazecalc"
   },
   "nav": {
     "skip": "Vés al contingut",
@@ -54,6 +61,7 @@
     "notes": "Notes",
     "advice": "Consells",
     "guides": "Guies",
+    "clays": "Argiles",
     "about": "Quant a",
     "account": "Compte",
     "trialAccount": "Compte de prova",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} a la biblioteca estàndard de materials d’esmalt de Glazecalc: anàlisi d’òxids, aportació a la fórmula de Seger, pèrdua al foc i perills.",
     "famousGlazes": "Esmalts famosos del món: recepta tradicional o anàlisi històrica de cada esmalt, fórmula de Seger i versió amb materials de prop vostre.",
     "famousGlaze": "Esmalt {name} ({native}): recepta tradicional o anàlisi històrica, cocció, fórmula de Seger i fonts, i una versió amb els materials venuts on treballeu.",
+    "clays": "Pastes ceràmiques i barbotines comercials d’arreu del món: contracció, absorció d’aigua, rangs de cocció, dilatació tèrmica i fitxes tècniques.",
+    "clayInfo": "{name}: contracció, absorció d’aigua, rang de cocció i notes de fitxa tècnica a la biblioteca d’argiles estàndard de Glazecalc.",
+    "shrinkage": "Calculadora gratuïta de contracció per a ceramistes: convertiu mides en humit i cuites, calculeu el torneig i la folgança de tapes.",
+    "vitrification": "Comproveu la vitrificació i les tasses que traspuen: absorció per ebullició, contracció SHAB, porositat ASTM C373, densitat i SG de barbotina.",
+    "materialsCompare": "Compareu matèries primeres ceràmiques i argiles cara a cara: contracció, absorció, plasticitat, densitat, òxids i pèrdua al foc.",
+    "clayAndGlazeFit": "Guia planera sobre contracció, vitrificació, tasses que traspuen, proves BWIW i IWCT i cocció d’argiles fosques de ferro o manganès.",
     "imageAlt": "El logotip de Glazecalc i el seu titular, química d’esmalts gratuïta per a ceramistes, al costat d’una fotografia de trios de cons cuits."
   },
   "notices": {

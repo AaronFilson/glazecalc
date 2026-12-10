@@ -31,3 +31,9 @@ export function baumeFromSg(sg: number): number;
 /** SG from the ounces an imperial pint weighs. */
 export function sgFromPint(ounces: number): number;
 export function pintFromSg(sg: number): number;
+/** Grams of water per 100 g dry solids for a slurry of specific gravity `sg` and solids density `dry` (default 2.6). */
+export function waterPer100(sg: number, dry?: number): number | null;
+/** Specific gravity of a slurry with `water` g per 100 g dry solids of density `dry` (default 2.6). */
+export function sgFromWaterPer100(water: number, dry?: number): number | null;
+/** Converts clay-body water between g per 100 g dry (`from: 'dry'`) and % of wet clay (`from: 'wet'`). */
+export function convertWaterBasis(water: number, from: 'dry' | 'wet'): number | null;

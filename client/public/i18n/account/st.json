@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {recipe e #} other {di-recipe tse #}}",
       "materials": "{count, plural, one {motswako o #} other {metswako e #}}",
       "additives": "{count, plural, one {ntho e eketswang e #} other {dintho tse eketswang tse #}}",
+      "clays": "{count, plural, one {letsopa le #} other {matsopa a #}}",
       "firing": "{count, plural, one {rekoto ya ho tjhesa e #} other {direkoto tsa ho tjhesa tse #}}",
       "notes": "{count, plural, one {ntlha ya buka e #} other {dintlha tsa buka tse #}}",
       "advice": "{count, plural, one {keletso e #} other {dikeletso tse #}}"

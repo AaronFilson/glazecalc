@@ -29,6 +29,10 @@
         "title": "Matières",
         "text": "Ajoutez vos propres matières premières, à partir d’une formule chimique ou de l’analyse d’un fournisseur."
       },
+      "clay": {
+        "title": "Terres et pâtes",
+        "text": "Suivez vos terres d’atelier en pain, le retrait, les tests d’ébullition, les barrettes de vitrification, les recettes de pâtes et les barbotines de coulage."
+      },
       "additive": {
         "title": "Additifs et colorants",
         "text": "Conservez les colorants et opacifiants que vous ajoutez à un émail de base."
@@ -135,6 +139,7 @@
       "recipes": "Recette",
       "materials": "Matière",
       "additives": "Additif",
+      "clays": "Terre",
       "notes": "Note",
       "firing": "Relevé de cuisson",
       "advice": "Conseil",

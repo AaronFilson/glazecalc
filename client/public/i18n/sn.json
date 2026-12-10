@@ -39,7 +39,14 @@
     "materials": "Zvinhu zveglaze zvakajairwa: kuongorora nengozi - Glazecalc",
     "materialInfo": "{name}: kuongorora kwe oxide nengozi - Glazecalc",
     "famousGlazes": "Glaze dzakakurumbira - Glazecalc",
-    "famousGlaze": "Glaze {name} - Glazecalc"
+    "famousGlaze": "Glaze {name} - Glazecalc",
+    "clays": "Mhando dzedongo dzakajairwa: kudzikira, kunwa mvura nehuwandu hwekupisa - Glazecalc",
+    "clayInfo": "{name}: kudzikira kwedongo, kunwa mvura neTDS - Glazecalc",
+    "clay": "Madongo nemhando dzedongo - Glazecalc",
+    "shrinkage": "Kalkuleta yekudzikira kwedongo nekuyera chivharo - Glazecalc",
+    "vitrification": "Kalkuleta yevitrification yedongo, kunwa mvura nekubikisa neSG yeslip - Glazecalc",
+    "materialsCompare": "Enzanisa zvinhu zveceramics nemadongo padivi nepadivi - Glazecalc",
+    "clayAndGlazeFit": "Mhando dzedongo, vitrification nekuenderana kweglaze - Glazecalc"
   },
   "nav": {
     "skip": "Enda kuzviri mukati",
@@ -54,6 +61,7 @@
     "notes": "Manotsi",
     "advice": "Zano",
     "guides": "Nhungamiro",
+    "clays": "Madongo",
     "about": "Nezve",
     "account": "Akaunti",
     "trialAccount": "Akaunti yekuedza",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} mumuraibhurari yeGlazecalc yezvinhu zveglaze zvakajairwa: kuongorora kwayo kwe oxide, mugove wayo weunity formula, loss on ignition nengozi.",
     "famousGlazes": "Glaze dzakakurumbira dzenyika dzese: mareko ega ega ekare kana kuongorora kwakare, unity formula yadzo, uye vhezheni yezvinhu zvinotengeswa pamunogara.",
     "famousGlaze": "Glaze {name} ({native}): mareko ayo ekare kana kuongorora kwakare, kupisa, unity formula nezvakabva, uye vhezheni yezvinhu zvinotengeswa pamunogara.",
+    "clays": "Mhando dzedongo neslips dzekutengesa kubva kuvagadziri pasi rose: kudzikira, kunwa mvura, huwandu hwekupisa, thermal expansion neruzivo rweTDS.",
+    "clayInfo": "{name}: kudzikira kweTDS, kunwa mvura, huwandu hwekupisa nemanotsi edongo muraibhurari yemadongo akajairwa yeGlazecalc.",
+    "shrinkage": "Kalkuleta yemahara yekudzikira kwedongo: shandura zviyero zvinyoro kuva zvakapiswa, uyere saizi dzekuumba nezvivharo zvine nzvimbo yakasara.",
+    "vitrification": "Ongorora vitrification yedongo nemakapu anobuda mvura: kunwa mvura nekubikisa, kudzikira kweSHAB, porosity yeASTM C373, bulk density neSG yeslip.",
+    "materialsCompare": "Enzanisa zvinhu zveceramics nemadongo padivi nepadivi: kudzikira, kunwa mvura, plasticity, saizi yezvidimbu, density, oxides neLOI.",
+    "clayAndGlazeFit": "Nhungamiro yekudzikira kwedongo, vitrification, makapu anobuda mvura, miedzo yecrazing (BWIW, IWCT) nekupisa dongo dema rine iron kana manganese.",
     "imageAlt": "Logo yeGlazecalc nemusoro wayo, kemistry yeglaze yemahara kuvapfuri, pedyo nemufananidzo wema cone packs akapiswa."
   },
   "notices": {

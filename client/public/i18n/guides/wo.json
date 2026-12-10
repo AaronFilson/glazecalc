@@ -34,6 +34,14 @@
       "title": "Lakk ci ab fuur bu njëkk",
       "text": "Cone yi, kiln sitter yi ak butoŋi loxo yi, ak tërëliini lakk ngir biskwi ak lakk emay."
     },
+    "clayAndGlazeFit": {
+      "title": "Yaramu ban yi, witrifikasiyoŋ ak méngoo emay",
+      "text": "Wàññeeku ak nattu ubukaay, nàmp ndox ak kaas yuy sotti ndox, soppiku kwarts ak ban yu ñuul yu am weñ."
+    },
+    "advice": {
+      "title": "Ndigalu emay",
+      "text": "Karmati istuudiyoo yu am solo ci jafe-jafe emay yu tam, yokk bérab ngir denc sa xalaatu bopp soo duggee."
+    },
     "learnWithJohnBritt": {
       "title": "Jàng ak njàngalem emay mu amul fay mu John Britt",
       "text": "Njàngalem wideo bu amul fay ci YouTube, xaaj ci xaaj, ak sunu tërëliin yi ngir jàng ak nattu yi ci Glazecalc. Ci Angale."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Jumtukaay yu ñu xam",
       "text": "Jumtukaay bu nekk ci dencukaay bi ak xooltu oksidam, ndimbalu formil bu bennam ak njàqareem yi."
+    },
+    "clays": {
+      "title": "Ban yu ñu xam",
+      "text": "Yaramu ban yu ñuy jaay ak yu ñu xam yu am wàññeeku, nàmp ndox ak diiwaan lakk yu ñu siiwal."
     },
     "famous": {
       "title": "Emay yu siiw",

@@ -46,6 +46,7 @@ import {
 import { readPrerendered } from './lib/prerendered.ts';
 import { chooseEncoding, prepareCompressed, sendCompressed, sendPrepared, type PreparedBody } from './lib/compress.ts';
 import languages from '../lib/regions/languages.js';
+import bodyLib from '../lib/body/index.js';
 import materialSlugs from '../lib/material-slug.js';
 
 const app = express();
@@ -134,6 +135,7 @@ api.use(limits.apiRequests);
 // each router to the limits above it.
 api.use('/additives', records.additives);
 api.use('/advice', records.advice);
+api.use('/clays', records.clays);
 api.use('/firing', records.firing);
 api.use('/materials', records.materials);
 api.use('/notes', records.notes);
@@ -259,7 +261,10 @@ app.use((req, res, next) => {
   const prefix = languages.languagePrefix(code);
   const material = /^\/materials\/([a-z0-9-]+)\/?$/.exec(req.path.slice(prefix.length));
   const now = material && req.path.startsWith(prefix) ? materialSlugs.currentSlug(material[1]) : null;
-  return now ? res.redirect(301, prefix + '/materials/' + now + queryOf(req)) : next();
+  if (now) return res.redirect(301, prefix + '/materials/' + now + queryOf(req));
+  const clay = /^\/clays\/([a-z0-9-]+)\/?$/.exec(req.path.slice(prefix.length));
+  const nowClay = clay && req.path.startsWith(prefix) ? bodyLib.currentClaySlug(clay[1]) : null;
+  return nowClay ? res.redirect(301, prefix + '/clays/' + nowClay + queryOf(req)) : next();
 });
 
 // A copy that is not to be indexed (NOINDEX) serves no sitemap, and its

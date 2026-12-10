@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# hab} other {# habab}}",
       "materials": "{count, plural, one {# walax} other {# walxo}}",
       "additives": "{count, plural, one {# walax lagu daro} other {# walxo lagu daro}}",
+      "clays": "{count, plural, one {# dhoobo} other {# dhoobooyin}}",
       "firing": "{count, plural, one {# diiwaan gubid} other {# diiwaanno gubid}}",
       "notes": "{count, plural, one {# qoraal buugga} other {# qoraallo buugga}}",
       "advice": "{count, plural, one {# talo} other {# talooyin}}"

@@ -39,7 +39,14 @@
     "materials": "Standardråvaror för glasyr: analys och faror - Glazecalc",
     "materialInfo": "{name}: oxidanalys och faror - Glazecalc",
     "famousGlazes": "Berömda glasyrer - Glazecalc",
-    "famousGlaze": "Glasyren {name} - Glazecalc"
+    "famousGlaze": "Glasyren {name} - Glazecalc",
+    "clays": "Standardleror: krympning, vattenupptagning och bränningsintervall - Glazecalc",
+    "clayInfo": "{name}: krympning, vattenupptagning och datablad - Glazecalc",
+    "clay": "Leror och massor - Glazecalc",
+    "shrinkage": "Kalkylator för lerkrympning och lockmått - Glazecalc",
+    "vitrification": "Kalkylator för sintring, kokprov och gjutlerans SG - Glazecalc",
+    "materialsCompare": "Jämför keramiska råvaror och leror sida vid sida - Glazecalc",
+    "clayAndGlazeFit": "Lermassor, sintring och glasyrpassning - Glazecalc"
   },
   "nav": {
     "skip": "Hoppa till innehållet",
@@ -54,6 +61,7 @@
     "notes": "Anteckningar",
     "advice": "Råd",
     "guides": "Guider",
+    "clays": "Leror",
     "about": "Om",
     "account": "Konto",
     "trialAccount": "Provperiod",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} i Glazecalcs standardbibliotek över glasyrråvaror: oxidanalys, bidrag till Segerformeln, glödförlust och faror.",
     "famousGlazes": "Berömda keramikglasyrer (Segers porslinsglasyr, celadon, Shino, Oribe): recept eller analys, Segerformel (UMF) och version med lokalt sålda råvaror.",
     "famousGlaze": "Glasyren {name} ({native}): dess traditionella recept eller historiska analys, bränning, Segerformel och källor, och en version av de råvaror som säljs i den egna regionen.",
+    "clays": "Kommersiella lermassor och gjutleror världen över: krympning, vattenupptagning, bränningsintervall, värmeutvidgning och primära datablad (TDS).",
+    "clayInfo": "{name}: primära databladsvärden för krympning, vattenupptagning, bränningsintervall och anteckningar om lermassan i Glazecalcs bibliotek över standardleror.",
+    "shrinkage": "Gratis kalkylator för lerkrympning för keramiker: räkna om våta och brända mått samt beräkna drejmått och lockspel med lockfals.",
+    "vitrification": "Lerans sintring och läckande muggar: vattenupptagning med kokprov, SHAB-krympning, porositet enligt ASTM C373, skrymdensitet och gjutlerans SG.",
+    "materialsCompare": "Jämför keramiska råvaror och leror: krympning från datablad, vattenupptagning, plasticitet, kornstorlek, densitet, oxider och glödförlust (LOI).",
+    "clayAndGlazeFit": "Lättläst guide om lerkrympning, sintring, läckande muggar, krackeleringstester (BWIW och IWCT) samt bränning av mörk järn- eller manganlera.",
     "imageAlt": "Glazecalcs logotyp och rubrik, gratis glasyrkemi för keramiker, bredvid ett foto av brända kägelsatser."
   },
   "notices": {

@@ -39,7 +39,14 @@
     "materials": "Standard glaze materials: analysis and hazards - Glazecalc",
     "materialInfo": "{name}: oxide analysis kunye neengozi - Glazecalc",
     "famousGlazes": "Famous glazes - Glazecalc",
-    "famousGlaze": "{name} glaze - Glazecalc"
+    "famousGlaze": "{name} glaze - Glazecalc",
+    "clays": "Udongo olusemgangathweni: ukucutheka, ukufunxa amanzi noluhlu lokutshisa - Glazecalc",
+    "clayInfo": "{name}: ukucutheka kodongo, ukufunxa amanzi ne-TDS - Glazecalc",
+    "clay": "Udongo neendidi zodongo - Glazecalc",
+    "shrinkage": "Isibali sokucutheka kodongo nokulinganisa iziciko - Glazecalc",
+    "vitrification": "Isibali se-vitrification, ukufunxa amanzi okubiliswayo ne-slip SG - Glazecalc",
+    "materialsCompare": "Thelekisa izinto zeceramics nodongo ecaleni komnye - Glazecalc",
+    "clayAndGlazeFit": "Udongo, i-vitrification, nokungqinelana kwe-glaze - Glazecalc"
   },
   "nav": {
     "skip": "Yiya kumxholo",
@@ -54,6 +61,7 @@
     "notes": "Amanqaku",
     "advice": "Iseluleko",
     "guides": "Izikhokelo",
+    "clays": "Udongo",
     "about": "Malunga",
     "account": "I-akhawunti",
     "trialAccount": "I-akhawunti ye-trial",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} kwi-library emgangatho ye-Glazecalc yezinto ze-glaze: uhlalutyo lwayo lwe-oxide, igalelo kwi-unity formula, loss on ignition kunye neengozi.",
     "famousGlazes": "Ii-glaze ezidumileyo ehlabathini: iresiphi yendabuko okanye uhlalutyo lwembali, i-unity formula, neenguqulelo ngezinto ezithengiswa kufuphi.",
     "famousGlaze": "I-glaze {name} ({native}): iresiphi yayo yendabuko okanye uhlalutyo lwembali, ukutshisa kwayo, i-unity formula kunye nemithombo, kunye nenguqulelo ngezinto ezithengiswa apho ukhoyo khona.",
+    "clays": "Udongo lwentengiso ne-slip evela kubavelisi behlabathi: ukucutheka, ukufunxa amanzi, uluhlu lokutshisa, ukunaba kobushushu nedatha ye-TDS.",
+    "clayInfo": "{name}: ukucutheka kwe-TDS, ukufunxa amanzi, uluhlu lokutshisa namanqaku odongo kwi-library yodongo emgangatho ye-Glazecalc.",
+    "shrinkage": "Isibali sokucutheka kodongo simahla: guqula imilinganiselo emanzi ibe yeyokutshiswa, ulinganise iimbiza nezikhewu zesiciko ngokulula.",
+    "vitrification": "Hlola i-vitrification yodongo neemagi ezivuzayo: bala ukufunxa amanzi okubiliswayo, ukucutheka kwe-SHAB, i-porosity ye-ASTM C373 ne-slip SG.",
+    "materialsCompare": "Thelekisa izinto ezikrwada nodongo ecaleni komnye: ukucutheka, ukufunxa, i-plasticity, ubungakanani, i-density, ii-oxide ne-LOI.",
+    "clayAndGlazeFit": "Isikhokelo esicacileyo sokucutheka kodongo, i-vitrification, iimagi ezivuzayo, iimvavanyo ze-crazing (BWIW ne-IWCT) nodongo olumnyama.",
     "imageAlt": "Ilogo ye-Glazecalc kunye nesihloko sayo, i-glaze chemistry yasimahla kwabenzi beemimbiza, ecaleni kwesithombe samaqela amakhoni atshisiweyo."
   },
   "notices": {

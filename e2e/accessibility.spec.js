@@ -42,7 +42,8 @@ const GUIDES = [
   '/guides/making-a-glaze',
   '/guides/safe-mixing',
   '/guides/home-safety',
-  '/guides/firing'
+  '/guides/firing',
+  '/guides/clay-and-glaze-fit'
 ];
 const PUBLIC_PAGES = [
   '/',
@@ -51,7 +52,12 @@ const PUBLIC_PAGES = [
   ...GUIDES,
   // The reference pages: the cone chart, the list of materials, and two materials (one with lead).
   '/cones',
+  '/shrinkage',
+  '/vitrification',
+  '/clays',
+  '/clays/reference-porcelain-cone-10',
   '/materials',
+  '/materials/compare',
   '/materials/ferro-frit-3134',
   '/materials/litharge',
   '/privacy',
@@ -64,6 +70,7 @@ const PUBLIC_PAGES = [
 ];
 const APP_PAGES = [
   '/home',
+  '/clay',
   '/material',
   '/additive',
   '/firing',

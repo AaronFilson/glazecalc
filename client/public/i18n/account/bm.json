@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {glaze kɛcogo #}}",
       "materials": "{count, plural, other {baarakɛminɛn #}}",
       "additives": "{count, plural, other {fɛn faralen #}}",
+      "clays": "{count, plural, other {bɔgɔ #}}",
       "firing": "{count, plural, other {jɛnili sɛbɛn #}}",
       "notes": "{count, plural, other {sɛbɛnmaralan sɛbɛn #}}",
       "advice": "{count, plural, other {laadilikan #}}"

@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# resepti} other {# reseptiä}}",
       "materials": "{count, plural, one {# raaka-aine} other {# raaka-ainetta}}",
       "additives": "{count, plural, one {# lisäaine} other {# lisäainetta}}",
+      "clays": "{count, plural, one {# savi} other {# savea}}",
       "firing": "{count, plural, one {# polttopäiväkirja} other {# polttopäiväkirjaa}}",
       "notes": "{count, plural, one {# muistikirjan merkintä} other {# muistikirjan merkintää}}",
       "advice": "{count, plural, one {# neuvo} other {# neuvoa}}"

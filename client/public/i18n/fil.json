@@ -39,7 +39,14 @@
     "materials": "Mga standard na material ng glaze: analysis at panganib - Glazecalc",
     "materialInfo": "{name}: oxide analysis at panganib - Glazecalc",
     "famousGlazes": "Mga kilalang glaze - Glazecalc",
-    "famousGlaze": "Glaze na {name} - Glazecalc"
+    "famousGlaze": "Glaze na {name} - Glazecalc",
+    "clays": "Mga karaniwang luwad: pagliit, pagsipsip ng tubig at saklaw ng pagpapaputok - Glazecalc",
+    "clayInfo": "{name}: pagliit ng luwad, pagsipsip ng tubig at TDS - Glazecalc",
+    "clay": "Mga luwad at katawan ng luwad - Glazecalc",
+    "shrinkage": "Kalkulador ng pagliit ng luwad at sukat ng takip - Glazecalc",
+    "vitrification": "Kalkulador ng bitripikasyon ng luwad, pagsipsip sa pagpapakulo at SG ng slip - Glazecalc",
+    "materialsCompare": "Ihambing nang magkatabi ang mga materyales sa seramika at luwad - Glazecalc",
+    "clayAndGlazeFit": "Mga katawan ng luwad, bitripikasyon, at pagkakatugma ng glaze - Glazecalc"
   },
   "nav": {
     "skip": "Lumaktaw sa nilalaman",
@@ -54,6 +61,7 @@
     "notes": "Mga tala",
     "advice": "Payo",
     "guides": "Mga gabay",
+    "clays": "Mga luwad",
     "about": "Tungkol",
     "account": "Account",
     "trialAccount": "Trial na account",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} sa standard na library ng Glazecalc ng mga material ng glaze: ang oxide analysis nito, ambag sa unity formula, loss on ignition at panganib.",
     "famousGlazes": "Mga sikat na ceramic glaze sa mundo: tradisyonal na recipe at makasaysayang oxide analysis, UMF (pormula ng Seger) at bersyon mula sa lokal na materyal.",
     "famousGlaze": "Glaze na {name} ({native}): tradisyonal na recipe o makasaysayang analysis, pagpapaputok, UMF (pormula ng Seger), mga sanggunian at bersyon mula sa lokal na materyal.",
+    "clays": "Mga komersyal na luwad at slip sa buong mundo: pagliit, pagsipsip ng tubig, saklaw ng pagpapaputok, paglawak sa init at pangunahing datos ng TDS.",
+    "clayInfo": "{name}: pagliit mula sa pangunahing TDS, pagsipsip ng tubig, saklaw ng pagpapaputok at mga tala sa luwad sa aklatan ng karaniwang luwad ng Glazecalc.",
+    "shrinkage": "Libreng kalkulador ng pagliit ng luwad para sa magpapalayok: kalkulahin ang basa hanggang pinaputok na sukat, sukat sa paghubog at puwang ng takip.",
+    "vitrification": "Bitripikasyon ng luwad at mga tasang nagpapawis: pagsipsip sa pagpapakulo, pagliit na SHAB, pagkabutas na ASTM C373, bulk density at SG ng slip.",
+    "materialsCompare": "Ihambing ang hilaw na materyales sa seramika at luwad: pagliit sa TDS, pagsipsip, plastisidad, laki ng butil, densidad, mga oxide at hilaw na LOI.",
+    "clayAndGlazeFit": "Gabay sa pagliit ng luwad, bitripikasyon, tasang nagpapawis, bitak (BWIW at IWCT) at pagpapaputok ng maitim na luwad na may bakal o manganese.",
     "imageAlt": "Ang logo ng Glazecalc at ang heading nito, libreng kimika ng glaze para sa mga magpapalayok, katabi ng larawan ng mga nasunog na cone pack."
   },
   "notices": {

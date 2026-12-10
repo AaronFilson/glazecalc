@@ -9,6 +9,7 @@ import recordRoutes from '../lib/record_routes.ts';
 import { stopSharing } from '../lib/share_links.ts';
 import Additive from '../models/additive.ts';
 import Advice from '../models/advice.ts';
+import Clay from '../models/clay.ts';
 import Firing from '../models/firing.ts';
 import Material from '../models/material.ts';
 import Note from '../models/note.ts';
@@ -40,6 +41,13 @@ const records = {
     area: 'advice',
     ...RECORD_FIELDS.advice,
     standard: true
+  }),
+  clays: recordRoutes(Clay, {
+    label: 'clay',
+    area: 'clays',
+    ...RECORD_FIELDS.clays,
+    standard: true,
+    onTrash: stopSharing
   }),
   firing: recordRoutes(Firing, {
     label: 'firing',

@@ -39,7 +39,14 @@
     "materials": "Esmaltepaq materialkuna: análisis, peligrokuna - Glazecalc",
     "materialInfo": "{name}: óxido análisis, peligrokuna - Glazecalc",
     "famousGlazes": "Riqsisqa esmaltekuna - Glazecalc",
-    "famousGlaze": "Esmalte {name} - Glazecalc"
+    "famousGlaze": "Esmalte {name} - Glazecalc",
+    "clays": "Estándar mitu pastakuna: ch'intiy, unu ch'unqay, ruphachiy rangokuna - Glazecalc",
+    "clayInfo": "{name}: mitu pasta ch'intiy, unu ch'unqay, TDS - Glazecalc",
+    "clay": "Mitukuna, mitu pastakunapas - Glazecalc",
+    "shrinkage": "Mitu ch'intiy, tapa tupuy calculadora - Glazecalc",
+    "vitrification": "Mitu vitrificación, t'impuchiy unu ch'unqay, barbotina SG calculadora - Glazecalc",
+    "materialsCompare": "Cerámica materialkunata mitukunatapas kinranpi tupachiy - Glazecalc",
+    "clayAndGlazeFit": "Mitu pastakuna, vitrificación, esmalte tupaqninpas - Glazecalc"
   },
   "nav": {
     "skip": "Willakuyman riy",
@@ -54,6 +61,7 @@
     "notes": "Apuntekuna",
     "advice": "Yuyaychaykuna",
     "guides": "Yachachiykuna",
+    "clays": "Mitukuna",
     "about": "Imamanta",
     "account": "Cuenta",
     "trialAccount": "Prueba cuenta",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name}, Glazecalcpa esmalte materialkuna estándar qillqa wasinpi: óxido análisisnin, fórmula unitariaman yapasqan, ruphaypi chinkaq (LOI), peligronkuna.",
     "famousGlazes": "Tukuy pachamanta riqsisqa esmaltekuna: ñawpa rurana utaq ñawpa análisis, UMF-nin, maypichus kanki chaypi rantikuq materialkunawan rurasqa rikch'ay.",
     "famousGlaze": "Esmalte {name} ({native}): ñawpa runakunap ruranan utaq ñawpa análisisnin, ruphachiynin, UMF-nin, maymanta yachasqanpas, maypichus kanki chaypi rantikuq materialkunawan rurasqa hukniraq esmaltepas.",
+    "clays": "Tukuy pachamanta qhatuna mitu pastakuna, barbotinakunapas: ch'intiy, unu ch'unqay, ruphachiy rango, térmica expansión, ñawpaq TDS willakuykuna.",
+    "clayInfo": "{name}: ñawpaq TDS ch'intiy, unu ch'unqay, ruphachiy rango, mitu apuntekunapas, Glazecalcpa estándar mitu qillqa wasinpi.",
+    "shrinkage": "Saña ruraqkunapaq mana qullqiyuq mitu ch'intiy calculadora: huq'u tupuymanta ruphasqaman t'ikray, tapakuna kitiwan tupuy.",
+    "vitrification": "Mitu vitrificaciónta, unu lluqsiq tazakunata qhaway: t'impuchiy unu ch'unqay, SHAB ch'intiy, ASTM C373 porosidad, densidad, barbotina SG.",
+    "materialsCompare": "Cerámica materialkunata mitukunatapas kinranpi tupachiy: ficha ch'intiy, unu ch'unqay, plasticidad, densidad, óxidokuna, LOI.",
+    "clayAndGlazeFit": "Sut'i yachachiy: mitu ch'intiy, vitrificación, unu lluqsiq tazakuna, cuarteado pruebakuna (BWIW, IWCT), yana hierro mitu ruphachiy.",
     "imageAlt": "Glazecalcpa logonwan títulonwan, saña ruraqkunapaq mana qullqiyuq esmalte química, ruphasqa cono huñukunapa fotonpa kinranpi."
   },
   "notices": {

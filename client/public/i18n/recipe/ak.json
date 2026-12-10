@@ -767,6 +767,7 @@
     "drySgEmpty": "Mmu duru wesee no nko ara na ɛhia no; nsuo a wode bɛka ho no nhia. Twerɛ no sɛ wonim a.",
     "drySgNeeded": "Twerɛ nneɛma wesee SG na wohwɛ glaze wesee a ɛwɔ bokiti no mu ne nsuo ma batch foforɔ.",
     "estimate": {
+      "sheet": "Nhwɛso, {sg}, firi adeɛ biara data sheet mu. Sesa no sɛ wonim deɛ ɛyɛ kyɛn so a.",
       "mineral": "Nhwɛso, {sg}, firi deɛ wɔde yɛɛ adeɛ biara mu: ne mineral mu duru a wɔasusu. Sesa no sɛ wonim deɛ ɛyɛ kyɛn so a.",
       "kind": "Nhwɛso, {sg}: feldspars ne dɔteɛ kari bɛyɛ 2.6. Sesa no sɛ wonim deɛ ɛyɛ kyɛn so a.",
       "glass": "Nhwɛso, {sg}, a wɔbuu firi frits no oxides mu (wɔyɛ ahwehwɛ). Sesa no sɛ wonim deɛ ɛyɛ kyɛn so a.",

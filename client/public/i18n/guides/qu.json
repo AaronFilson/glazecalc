@@ -34,6 +34,14 @@
       "title": "Huch'uy hornopi ruphachiy",
       "text": "Conokuna, kiln sitterkuna, makiwan interruptorkuna, bizcocho ruphachiypaq esmalte ruphachiypaq horariokunawan."
     },
+    "clayAndGlazeFit": {
+      "title": "Mitu pastakuna, vitrificación, esmalte tupaqninpas",
+      "text": "Ch'intiy, tapa tupuy, unu ch'unqay, unu lluqsiq tazakuna, cuarzo t'ikrakuy, yana hierro mitukunapas."
+    },
+    "advice": {
+      "title": "Esmalte yuyaychaykuna",
+      "text": "Sapsilla esmalte sasachakuykunamanta taller apuntekuna, yaykusqa kachkaspa kikiykipa yuyaychayniykikunata waqaychanapaq kitiwan."
+    },
     "learnWithJohnBritt": {
       "title": "John Brittpa mana qullqiyuq esmalte yachachiyninwan yachay",
       "text": "Paypa mana qullqiyuq video yachachiynin YouTube-pi, unidadmanta unidadkama, ñawinchanapaq yachachiyniykuwan, Glazecalc-pi pruebanapaq ejerciciokunawan. Inglés simipi."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Estándar materialkuna",
       "text": "Qillqa wasipi sapa material óxido análisisninwan, fórmula unitariaman quyninwan, peligronkunawan."
+    },
+    "clays": {
+      "title": "Estándar mitukuna",
+      "text": "Qhatuna, qhawarina mitu pastakuna qillqasqa ch'intiywan, unu ch'unqaywan, ruphachiy rangokunawanpas."
     },
     "famous": {
       "title": "Riqsisqa esmaltekuna",

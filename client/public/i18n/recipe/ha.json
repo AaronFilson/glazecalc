@@ -767,6 +767,7 @@
     "drySgEmpty": "Nauyin busassun kaya ne kawai ke buƙatar sa; ruwan da za a ƙara ba ya buƙata. Rubuta shi idan kun san shi.",
     "drySgNeeded": "Rubuta SG na busassun kaya don ganin busasshen glaze da ke cikin bokiti da ruwan sabon batch.",
     "estimate": {
+      "sheet": "Ƙiyasi, {sg}, daga takardar bayanan kowane kaya. Canza shi idan kun fi sani.",
       "mineral": "Ƙiyasi, {sg}, daga abin da aka yi kowane kaya da shi: auna yawan ma'adininsa. Canza shi idan kun fi sani.",
       "kind": "Ƙiyasi, {sg}: feldspar da yumɓu suna da nauyin kusan 2.6. Canza shi idan kun fi sani.",
       "glass": "Ƙiyasi, {sg}, da aka lissafa daga oxide na frit (gilashi ne). Canza shi idan kun fi sani.",

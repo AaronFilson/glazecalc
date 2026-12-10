@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# რეცეპტი} other {# რეცეპტი}}",
       "materials": "{count, plural, one {# მასალა} other {# მასალა}}",
       "additives": "{count, plural, one {# დანამატი} other {# დანამატი}}",
+      "clays": "{count, plural, one {# თიხა} other {# თიხა}}",
       "firing": "{count, plural, one {# გამოწვის ჟურნალი} other {# გამოწვის ჟურნალი}}",
       "notes": "{count, plural, one {რვეულის # ჩანაწერი} other {რვეულის # ჩანაწერი}}",
       "advice": "{count, plural, one {# რჩევა} other {# რჩევა}}"

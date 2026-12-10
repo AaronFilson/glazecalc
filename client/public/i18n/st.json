@@ -39,7 +39,14 @@
     "materials": "Metswako e tlwaelehileng ya glaze: tshekatsheko le dikotsi - Glazecalc",
     "materialInfo": "{name}: oxide analysis le dikotsi - Glazecalc",
     "famousGlazes": "Di-glaze tse tummeng - Glazecalc",
-    "famousGlaze": "Glaze ya {name} - Glazecalc"
+    "famousGlaze": "Glaze ya {name} - Glazecalc",
+    "clays": "Matsopa a tlwaelehileng: ho honyela, ho monya metsi le motjheso wa ho tjhesa - Glazecalc",
+    "clayInfo": "{name}: ho honyela ha letsopa, ho monya metsi le TDS - Glazecalc",
+    "clay": "Matsopa le dibopeho tsa letsopa - Glazecalc",
+    "shrinkage": "Sebadi sa ho honyela ha letsopa le boholo ba dikwahelo - Glazecalc",
+    "vitrification": "Sebadi sa vitrification ya letsopa, ho monya metsi ka ho bedisa le slip SG - Glazecalc",
+    "materialsCompare": "Bapisa metswako ya seramiki le matsopa ka lehlakoreng - Glazecalc",
+    "clayAndGlazeFit": "Matsopa, vitrification le ho tshwanelana ha glaze - Glazecalc"
   },
   "nav": {
     "skip": "Tlolela dikahareng",
@@ -54,6 +61,7 @@
     "notes": "Dintlha",
     "advice": "Dikeletso",
     "guides": "Ditataiso",
+    "clays": "Matsopa",
     "about": "Ka ha rona",
     "account": "Akhaonto",
     "trialAccount": "Akhaonto ya teko",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} ka hara laeborari e tlwaelehileng ya Glazecalc ya metswako ya glaze: oxide analysis ya wona, karolo ya unity formula, loss on ignition le dikotsi.",
     "famousGlazes": "Di-glaze tse tummeng lefatsheng ka bophara: recipe ya setso kapa tshekatsheko ya nalane, UMF le mofuta wa metswako e rekiswang moo o leng teng.",
     "famousGlaze": "Glaze ya {name} ({native}): recipe ya yona ya setso kapa tshekatsheko ya nalane, ho tjhesa, unity formula le mehlodi, le mofuta o tswang metswakong e rekiswang moo o leng teng.",
+    "clays": "Matsopa a kgwebo le di-slip ho tswa ho baetsi lefatsheng ka bophara: ho honyela, ho monya metsi, di-cone, WAK le dintlha tsa TDS.",
+    "clayInfo": "{name}: ho honyela ha TDS, ho monya metsi, motjheso wa ho tjhesa le dintlha tsa letsopa laeboraring ya Glazecalc.",
+    "shrinkage": "Sebadi sa mahala sa ho honyela ha letsopa: fetola boholo bo metsi ho ya ho bo tjhesitsweng, lekanya ho bopa le dikwahelo.",
+    "vitrification": "Lekola vitrification ya letsopa le dikopi tse dutlang: bala ho monya metsi ka ho bedisa, SHAB, ASTM C373 porosity, bulk density le slip SG.",
+    "materialsCompare": "Bapisa metswako ya seramiki le matsopa ka lehlakoreng: ho honyela, ho monya metsi, plasticity, boholo ba dikarolwana, di-oxide le LOI.",
+    "clayAndGlazeFit": "Tataiso e bonolo ya ho honyela ha letsopa, vitrification, dikopi tse dutlang, diteko tsa BWIW/IWCT le ho tjhesa letsopa le letsho.",
     "imageAlt": "Letshwao la Glazecalc le sehlooho sa lona, khemistri ya mahala ya glaze bakeng sa babopi, pela foto ya di-cone pack tse tjhesitsweng."
   },
   "notices": {

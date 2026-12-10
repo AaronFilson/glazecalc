@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# recept} few {# recepty} many {# receptu} other {# receptů}}",
       "materials": "{count, plural, one {# surovina} few {# suroviny} many {# suroviny} other {# surovin}}",
       "additives": "{count, plural, one {# přísada} few {# přísady} many {# přísady} other {# přísad}}",
+      "clays": "{count, plural, one {# hlína} few {# hlíny} many {# hlíny} other {# hlin}}",
       "firing": "{count, plural, one {# záznam výpalu} few {# záznamy výpalů} many {# záznamu výpalů} other {# záznamů výpalů}}",
       "notes": "{count, plural, one {# poznámka} few {# poznámky} many {# poznámky} other {# poznámek}}",
       "advice": "{count, plural, one {# rada} few {# rady} many {# rady} other {# rad}}"

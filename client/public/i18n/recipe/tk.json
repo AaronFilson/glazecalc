@@ -767,6 +767,7 @@
     "drySgEmpty": "Ol diňe gury agramlar üçin gerek; goşmaly suw üçin gerek däl. Bilýän bolsaňyz ýazyň.",
     "drySgNeeded": "Bedredäki gury syrçany we täze garyndy üçin suwy görmek üçin gury materiallaryň udel agramyny ýazyň.",
     "estimate": {
+      "sheet": "Çak edilen baha, {sg}, her materialyň maglumat sahypasyndan. Has gowy bilýän bolsaňyz üýtgediň.",
       "mineral": "Çak edilen baha, {sg}, her materialyň nämeden ybaratdygyna görä: onuň mineralynyň ölçenen dykyzlygy. Has gowy bilýän bolsaňyz üýtgediň.",
       "kind": "Çak edilen baha, {sg}: dala şpatlary we toýunlar takmynan 2,6. Has gowy bilýän bolsaňyz üýtgediň.",
       "glass": "Çak edilen baha, {sg}, frittalaryň oksidlerinden hasaplanan (olar aýna). Has gowy bilýän bolsaňyz üýtgediň.",

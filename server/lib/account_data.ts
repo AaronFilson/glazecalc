@@ -9,6 +9,7 @@ import Activity from '../models/activity.ts';
 import Additive from '../models/additive.ts';
 import Advice from '../models/advice.ts';
 import AuthChallenge from '../models/auth_challenge.ts';
+import Clay from '../models/clay.ts';
 import Deletion from '../models/deletion.ts';
 import Firing from '../models/firing.ts';
 import ImportRun from '../models/import_run.ts';
@@ -44,6 +45,7 @@ export interface DeletedAccount {
 export const OWNED_KINDS: Record<string, RecordModel> = {
   additives: Additive,
   advice: Advice,
+  clays: Clay,
   firing: Firing,
   materials: Material,
   notes: Note,

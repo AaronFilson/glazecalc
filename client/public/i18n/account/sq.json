@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# recetë} other {# receta}}",
       "materials": "{count, plural, one {# material} other {# materiale}}",
       "additives": "{count, plural, one {# shtesë} other {# shtesa}}",
+      "clays": "{count, plural, one {# argjilë} other {# argjila}}",
       "firing": "{count, plural, one {# regjistër pjekjeje} other {# regjistra pjekjeje}}",
       "notes": "{count, plural, one {# shënim fletoreje} other {# shënime fletoreje}}",
       "advice": "{count, plural, one {# këshillë} other {# këshilla}}"

@@ -29,6 +29,10 @@
         "title": "Materials",
         "text": "Magdagdag ng sariling raw materials, mula sa chemical formula o sa analysis ng supplier."
       },
+      "clay": {
+        "title": "Mga luwad at katawan ng luwad",
+        "text": "Subaybayan ang mga nakasakong luwad sa studio, pagliit, pagsubok sa pagpapakulo, mga baras ng bitripikasyon, mga resipe ng katawan ng luwad at casting slip."
+      },
       "additive": {
         "title": "Additives at colorants",
         "text": "Itago ang mga colorant at opacifier na idinadagdag sa ibabaw ng base glaze."
@@ -135,6 +139,7 @@
       "recipes": "Recipe",
       "materials": "Material",
       "additives": "Additive",
+      "clays": "Luwad",
       "notes": "Note",
       "firing": "Firing log",
       "advice": "Payo",

@@ -29,6 +29,10 @@
         "title": "Materii prime",
         "text": "Adăugați materii prime proprii, după o formulă chimică sau după analiza unui furnizor."
       },
+      "clay": {
+        "title": "Argile și paste ceramice",
+        "text": "Țineți evidența argilelor de atelier la sac, a contracției, a testelor de fierbere, a barelor de vitrificare, a rețetelor de paste ceramice și a barbotinelor de turnare."
+      },
       "additive": {
         "title": "Aditivi și coloranți",
         "text": "Păstrați coloranții și opacifianții pe care îi adăugați peste o glazură de bază."
@@ -135,6 +139,7 @@
       "recipes": "Rețetă",
       "materials": "Materie primă",
       "additives": "Aditiv",
+      "clays": "Argilă",
       "notes": "Notiță",
       "firing": "Jurnal de ardere",
       "advice": "Sfat",

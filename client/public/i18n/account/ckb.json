@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# ڕێچەتە} other {# ڕێچەتە}}",
       "materials": "{count, plural, one {# ماددە} other {# ماددە}}",
       "additives": "{count, plural, one {# زیادکراو} other {# زیادکراو}}",
+      "clays": "{count, plural, one {# گڵ} other {# گڵ}}",
       "firing": "{count, plural, one {# تۆماری سووتاندن} other {# تۆماری سووتاندن}}",
       "notes": "{count, plural, one {# تێبینیی دەفتەر} other {# تێبینیی دەفتەر}}",
       "advice": "{count, plural, one {# ڕێنمایی} other {# ڕێنمایی}}"

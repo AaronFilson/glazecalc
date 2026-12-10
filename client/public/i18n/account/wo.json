@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {# rëset}}",
       "materials": "{count, plural, other {# jumtukaay}}",
       "additives": "{count, plural, other {# yokk}}",
+      "clays": "{count, plural, other {# ban}}",
       "firing": "{count, plural, other {# karmatu lakk}}",
       "notes": "{count, plural, other {# karmat}}",
       "advice": "{count, plural, other {# ndigal}}"

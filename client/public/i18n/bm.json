@@ -39,7 +39,14 @@
     "materials": "Glaze baarakɛminɛn gansanw: sɛgɛsɛgɛli ni faratiw - Glazecalc",
     "materialInfo": "{name}: oxide sɛgɛsɛgɛli ni faratiw - Glazecalc",
     "famousGlazes": "Glaze tɔgɔbɔlenw - Glazecalc",
-    "famousGlaze": "{name} glaze - Glazecalc"
+    "famousGlaze": "{name} glaze - Glazecalc",
+    "clays": "Bɔgɔ sɛbɛ gansanw: dɔgɔyali, ji minni ani jɛnili danw - Glazecalc",
+    "clayInfo": "{name}: bɔgɔ sɛbɛ dɔgɔyali, ji minni ani TDS - Glazecalc",
+    "clay": "Bɔgɔw ni bɔgɔ sɛbɛw - Glazecalc",
+    "shrinkage": "Bɔgɔ dɔgɔyali ni datugulan suma jatebɔlan - Glazecalc",
+    "vitrification": "Bɔgɔ vitrification, wuli ji minni ani slip SG jatebɔlan - Glazecalc",
+    "materialsCompare": "Bɔgɔ ni baarakɛminɛnw suma ɲɔgɔn kɛrɛ fɛ - Glazecalc",
+    "clayAndGlazeFit": "Bɔgɔ sɛbɛw, vitrification ani glaze ni bɔgɔ bɛnkan - Glazecalc"
   },
   "nav": {
     "skip": "Tɛmɛ kɔnɔna kan",
@@ -54,6 +61,7 @@
     "notes": "Kɔrɔsili sɛbɛnw",
     "advice": "Laadilikan",
     "guides": "Ɲɛminɛsɛbɛnw",
+    "clays": "Bɔgɔw",
     "about": "A ko la",
     "account": "Kɔnti",
     "trialAccount": "Kɔrɔbɔli kɔnti",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} Glazecalc ka glaze baarakɛminɛnw marayɔrɔ gansan kɔnɔ: a ka oxide sɛgɛsɛgɛli, unity fɔrimili dɛmɛ, girinya bɔlen jɛnili la ani faratiw.",
     "famousGlazes": "Glaze tɔgɔbɔlenw diɲɛ fan bɛɛ: kɛcogo kɔrɔ walima tariku sɛgɛsɛgɛli, unity fɔrimili ani minɛnw bɛ feere i ka yɔrɔ la.",
     "famousGlaze": "{name} ({native}) glaze: a kɛcogo kɔrɔ walima tariku sɛgɛsɛgɛli, jɛnili, unity fɔrimili ni sɛbɛn bolow, ani sigicogo dɔ ka bɔ baarakɛminɛnw na minnu bɛ feere i ka yɔrɔ la.",
+    "clays": "Jago bɔgɔ sɛbɛw ni bɔgɔjiw ka bɔ diɲɛ fan bɛɛ: dɔgɔyali, ji minni, jɛnili danw, funteni bonya-dɔgɔya ani TDS kunnafoniw.",
+    "clayInfo": "{name}: TDS dɔgɔyali, ji minni, jɛnili dan ani bɔgɔ sɛbɛ kɔrɔsiliw Glazecalc ka bɔgɔ marayɔrɔ gansan kɔnɔ.",
+    "shrinkage": "Bɔgɔ dɔgɔyali jatebɔlan fu dagadilaw ye: bɔgɔ-kɛnɛ suma yɛlɛma jɛnilen na, daga-dilan suma ani datugulan yɔrɔ jatebɔ.",
+    "vitrification": "Bɔgɔ vitrification ni minɛn ji-bɔlaw sɛgɛsɛgɛ: ji minni wuli la, SHAB dɔgɔyali, ASTM C373 wo-hakɛ, tɛliya ani slip SG.",
+    "materialsCompare": "Bɔgɔ ni baarakɛminɛn kɛnɛw suma ɲɔgɔn kɛrɛ fɛ: dɔgɔyali, ji minni, nɔgɔya, kisɛ-bonya, tɛliya, oxidew ani LOI.",
+    "clayAndGlazeFit": "Ɲɛminɛsɛbɛn gansan bɔgɔ dɔgɔyali, vitrification, minɛn ji-bɔlaw, BWIW ni IWCT kɔrɔbɔliw ani bɔgɔ fin nɛgɛmaw jɛnili kan.",
     "imageAlt": "Glazecalc taamasiɲɛ n’a tɔgɔbolon, glaze simi fu dagadilaw ye, cone pack jɛnilenw foto kɛrɛ fɛ."
   },
   "notices": {

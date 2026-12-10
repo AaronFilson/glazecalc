@@ -34,6 +34,14 @@
       "title": "Gubidda kiln fudud",
       "text": "Cone-yo, kiln sitter-yo iyo furayaasha gacanta, oo leh jadwallo gubidda bisque iyo glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Dhoobooyinka, vitrification, iyo ku-habboonaanta glaze-ka",
+      "text": "Yaraanta iyo cabbirka daboolka, nuugista biyaha iyo koobabka qoyaya, rogidda quartz, iyo dhoobooyinka madow ee iron."
+    },
+    "advice": {
+      "title": "Talooyin glaze",
+      "text": "Qoraallo istuudiyo oo wax ku ool ah oo ku saabsan dhibaatooyinka glaze ee caadiga ah, iyo meel aad ku kaydiso talooyinkaaga markaad gasho."
+    },
     "learnWithJohnBritt": {
       "title": "Ku baro koorsada glaze ee bilaashka ah ee John Britt",
       "text": "Koorsadiisa muuqaalka ah ee bilaashka ah ee YouTube, cutub cutub, oo leh hagayaashayada la akhriyo iyo layliyo lagu tijaabiyo Glazecalc. Ingiriisi ku qoran."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Walxaha caadiga ah",
       "text": "Walax kasta oo maktabadda ku jirta oo leh falanqaynteeda oksaydh, waxa ay ku darsato unity formula-da iyo khatarteeda."
+    },
+    "clays": {
+      "title": "Dhoobooyinka caadiga ah",
+      "text": "Dhoobooyin ganacsi iyo tixraac oo leh yaraan, nuugista biyaha, iyo xadad gubid oo la daabacay."
     },
     "famous": {
       "title": "Glaze caan ah",

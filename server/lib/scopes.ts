@@ -16,6 +16,7 @@ export type Scope = (typeof SCOPES)[number];
 /** The parts of an account a permission is about. */
 export const AREAS = [
   'recipes',
+  'clays',
   'materials',
   'additives',
   'notes',
@@ -36,6 +37,7 @@ const READ: readonly Permission[] = AREAS.map((area): Permission => `${area}:rea
  */
 const WRITE: readonly Permission[] = [
   'recipes:write',
+  'clays:write',
   'materials:write',
   'additives:write',
   'notes:write',

@@ -767,6 +767,7 @@
     "drySgEmpty": "Tenê giraniyên hişk hewceyî wê ne; ava ku were zêdekirin ne hewce ye. Heke hûn dizanin binivîsin.",
     "drySgNeeded": "Ji bo dîtina glazeya hişk a di satilê de û ava ji bo komeke nû SG ya madeyên hişk binivîsin.",
     "estimate": {
+      "sheet": "Texmînek, {sg}, ji pelê daneyan ê her madeyê. Heke hûn baştir dizanin biguherînin.",
       "mineral": "Texmînek, {sg}, ji tiştê ku her made jê pêk tê: tîrbûna pîvandî ya mînerala wê. Heke hûn baştir dizanin biguherînin.",
       "kind": "Texmînek, {sg}: feldspar û herî qasî 2,6 giran in. Heke hûn baştir dizanin biguherînin.",
       "glass": "Texmînek, {sg}, ji oksîdên frîtan hatiye hesabkirin (ew cam in). Heke hûn baştir dizanin biguherînin.",

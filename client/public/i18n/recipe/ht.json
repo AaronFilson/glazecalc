@@ -767,6 +767,7 @@
     "drySgEmpty": "Se sèlman pwa sèk yo ki bezwen li; dlo pou ajoute a pa bezwen li. Tape li si ou konnen li.",
     "drySgNeeded": "Tape SG materyèl sèk yo pou wè emay sèk ki nan bokit la ak dlo pou yon nouvo lo.",
     "estimate": {
+      "sheet": "Yon estimasyon, {sg}, ki soti nan fich teknik chak materyèl. Chanje li si ou konnen pi byen.",
       "mineral": "Yon estimasyon, {sg}, soti nan sa chak materyèl fèt: dansite mezire mineral li. Chanje li si ou konnen pi byen.",
       "kind": "Yon estimasyon, {sg}: feldspat ak ajil peze anviwon 2.6. Chanje li si ou konnen pi byen.",
       "glass": "Yon estimasyon, {sg}, kalkile soti nan oksid frit yo (yo se vè). Chanje li si ou konnen pi byen.",

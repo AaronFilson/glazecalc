@@ -34,6 +34,14 @@
       "title": "Wulde e four mo alaa caɗeele",
       "text": "Cônes, kiln sitters e butoŋaaji junngo, e porogaraamuuji ngam wulde biscuit e émail."
     },
+    "clayAndGlazeFit": {
+      "title": "Loope (pâtes), vitrification e fotondiral émail",
+      "text": "Retrait e ɓetirɗe kuben, absorption ndiyam e koppuuji ilooji, inversion du quartz e loope ɓaleeje jogiiɗe njandi."
+    },
+    "advice": {
+      "title": "Wasiyaaji émail",
+      "text": "Binndi atelie gollorɗi dow caɗeele émail heewɗe, kam e nokku mooftude wasiyaaji maa so a naatii."
+    },
     "learnWithJohnBritt": {
       "title": "Janngu e ekkol émail mo alaa njoɓdi mo John Britt",
       "text": "Ekkol makko wideyoo mo alaa njoɓdi e YouTube, feccere e feccere, e defte men janngirɗe ngam janngude e golle ƴeewndo e Glazecalc. E Engele."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Kuutorɗe standard",
       "text": "Kala kuutorgal e bibliyoteek oo e analyse oxydes mum, ballal mum e formule unitaire e caɗeele mum."
+    },
+    "clays": {
+      "title": "Loope standard",
+      "text": "Pâtes loopal yeeyeteeɗe e tuugnorde jogiiɗe retrait, absorption ndiyam e keeri wulde bayyinaaɗi."
     },
     "famous": {
       "title": "Émaux lolluɗi",

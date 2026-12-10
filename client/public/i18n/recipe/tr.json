@@ -767,6 +767,7 @@
     "drySgEmpty": "Yalnızca kuru ağırlıklar için gerekir; eklenecek su için gerekmez. Biliyorsanız yazın.",
     "drySgNeeded": "Kovadaki kuru sırrı ve yeni bir karışım için gereken suyu görmek için kuru hammaddelerin özgül ağırlığını yazın.",
     "estimate": {
+      "sheet": "Bir tahmin, {sg}: her hammaddenin teknik veri formundan. Daha iyisini biliyorsanız değiştirin.",
       "mineral": "Bir tahmin, {sg}: her hammaddenin neyden yapıldığına, yani mineralinin ölçülmüş yoğunluğuna göre. Daha iyisini biliyorsanız değiştirin.",
       "kind": "Bir tahmin, {sg}: feldspatlar ve killer yaklaşık 2,6 gelir. Daha iyisini biliyorsanız değiştirin.",
       "glass": "Bir tahmin, {sg}: fritlerin oksitlerinden hesaplandı (fritler camdır). Daha iyisini biliyorsanız değiştirin.",

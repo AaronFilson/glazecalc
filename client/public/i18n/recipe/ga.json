@@ -767,6 +767,7 @@
     "drySgEmpty": "Ní theastaíonn sé ach do na meáchain thirime; ní theastaíonn sé don uisce le cur leis. Clóscríobh é más eol duit é.",
     "drySgNeeded": "Clóscríobh sainmheáchan na n-ábhar tirim chun an glónra tirim sa bhuicéad agus an t-uisce do bhaisc nua a fheiceáil.",
     "estimate": {
+      "sheet": "Meastachán, {sg}, ó bhileog sonraí gach ábhair. Athraigh é más fearr is eol duit.",
       "mineral": "Meastachán, {sg}, ón rud as a ndéantar gach ábhar: dlús tomhaiste a mhianra. Athraigh é más fearr is eol duit.",
       "kind": "Meastachán, {sg}: meánn iathchlocha agus créanna thart ar 2.6. Athraigh é más fearr is eol duit.",
       "glass": "Meastachán, {sg}, oibrithe amach ó ocsaídí na bhfriotanna (is gloine iad). Athraigh é más fearr is eol duit.",

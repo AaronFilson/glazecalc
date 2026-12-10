@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# oideas} two {# oideas} few {# oideas} many {# n-oideas} other {# oideas}}",
       "materials": "{count, plural, one {# ábhar} two {# ábhar} few {# ábhar} many {# n-ábhar} other {# ábhar}}",
       "additives": "{count, plural, one {# bhreiseán} two {# bhreiseán} few {# bhreiseán} many {# mbreiseán} other {# breiseán}}",
+      "clays": "{count, plural, one {# chré} two {# chré} few {# chré} many {# gcré} other {# cré}}",
       "firing": "{count, plural, one {# thaifead bácála} two {# thaifead bácála} few {# thaifead bácála} many {# dtaifead bácála} other {# taifead bácála}}",
       "notes": "{count, plural, one {# iontráil leabhair nótaí} two {# iontráil leabhair nótaí} few {# iontráil leabhair nótaí} many {# n-iontráil leabhair nótaí} other {# iontráil leabhair nótaí}}",
       "advice": "{count, plural, one {# phíosa comhairle} two {# phíosa comhairle} few {# phíosa comhairle} many {# bpíosa comhairle} other {# píosa comhairle}}"

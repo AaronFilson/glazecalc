@@ -34,6 +34,14 @@
       "title": "Kuchoma katika tanuru rahisi",
       "text": "Koni, kiln sitter na swichi za mkono, pamoja na ratiba za kuchoma bisque na glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Udongo wa mfinyanzi, ugeukaji kioo (vitrification) na ulinganifu wa glaze",
+      "text": "Kusinyaa na ukubwa wa mfuniko, ufyonzaji wa maji na vikombe vinavyovuja unyevu, mabadiliko ya kwatzi na udongo mweusi wa chuma."
+    },
+    "advice": {
+      "title": "Ushauri wa glaze",
+      "text": "Maelezo ya vitendo ya karakana kuhusu matatizo ya kawaida ya glaze, pamoja na nafasi ya kuhifadhi vidokezo vyako mwenyewe unapokuwa umeingia."
+    },
     "learnWithJohnBritt": {
       "title": "Jifunze na kozi ya bure ya glaze ya John Britt",
       "text": "Kozi yake ya bure ya video kwenye YouTube, sehemu kwa sehemu, pamoja na miongozo yetu ya kusoma na mazoezi ya kujaribu kwenye Glazecalc. Kwa Kiingereza."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Malighafi za kawaida",
       "text": "Kila malighafi katika maktaba pamoja na uchambuzi wake wa oksidi, mchango wake kwenye fomula ya Seger na hatari zake."
+    },
+    "clays": {
+      "title": "Udongo wa kawaida",
+      "text": "Michanganyiko ya udongo ya kibiashara na ya marejeo yenye takwimu zilizochapishwa za kusinyaa, ufyonzaji wa maji na masafa ya kuchoma."
     },
     "famous": {
       "title": "Glaze maarufu",

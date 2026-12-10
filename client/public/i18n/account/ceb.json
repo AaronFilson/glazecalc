@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# resipe} other {# resipe}}",
       "materials": "{count, plural, one {# materyales} other {# materyales}}",
       "additives": "{count, plural, one {# additive} other {# additive}}",
+      "clays": "{count, plural, one {# luwad} other {# luwad}}",
       "firing": "{count, plural, one {# log sa pagpaputok} other {# log sa pagpaputok}}",
       "notes": "{count, plural, one {# entry sa notebook} other {# entry sa notebook}}",
       "advice": "{count, plural, one {# tambag} other {# tambag}}"

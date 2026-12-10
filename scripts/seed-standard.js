@@ -16,9 +16,11 @@ const uri = process.env.MONGODB_URI || 'mongodb://127.0.0.1/glazecalc_app_dev';
   for (const name of standardData.COLLECTIONS) {
     const docs = standardData.load(name);
     const collection = mongoose.connection.collection(name);
-    const result = await collection.bulkWrite(
-      docs.map((doc) => ({ replaceOne: { filter: { _id: doc._id }, replacement: doc, upsert: true } }))
-    );
+    const result = docs.length
+      ? await collection.bulkWrite(
+          docs.map((doc) => ({ replaceOne: { filter: { _id: doc._id }, replacement: doc, upsert: true } }))
+        )
+      : { upsertedCount: 0, modifiedCount: 0 };
     const retired = await collection.deleteMany({ ownedBy: 'Standard', _id: { $nin: docs.map((doc) => doc._id) } });
     console.log(
       `${name}: ${docs.length} standard records (${result.upsertedCount} added, ${result.modifiedCount} updated, ` +

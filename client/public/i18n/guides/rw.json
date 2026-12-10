@@ -34,6 +34,14 @@
       "title": "Gutwika itanura risanzwe",
       "text": "Cones, kiln sitters n’switch z’intoki, hamwe na gahunda z’itwikwa rya bisque n’iry’ikoti (glaze firing)."
     },
+    "clayAndGlazeFit": {
+      "title": "Amabumba, vitrification n’ihuzwa ry’ikoti n’ibumba",
+      "text": "Kwiyegeranya n’ingano y’umupfundikizo, kunywa amazi n’ibikombe biva amazi, quartz inversion, n’amabumba yirabura arimo ubutare."
+    },
+    "advice": {
+      "title": "Inama ku ikoti",
+      "text": "Inyandiko z’ingiro ku bibazo bisanzwe by’ikoti, hamwe n’umwanya wo kubika inama bwite igihe winjiye."
+    },
     "learnWithJohnBritt": {
       "title": "Iga n’amasomo ya John Britt y’ikoti ku buntu",
       "text": "Amasomo ye y’ubuntu ya video kuri YouTube, igice ku gice, hamwe n’ubuyobozi bwacu bwo gusoma n’imyitozo yo kugerageza muri Glazecalc. Mu Cyongereza."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standard materials",
       "text": "Buri gikoresho cyo mu isomero hamwe n’isesengura ry’okisidi cyacyo, uruhare rwacyo mu unity formula n’ibyago byacyo."
+    },
+    "clays": {
+      "title": "Amabumba asanzwe",
+      "text": "Amabumba acuruzwa n’ayo kwifashisha afite kwiyegeranya, kunywa amazi n’interuro z’itwikwa byatangajwe."
     },
     "famous": {
       "title": "Amakoti azwi",

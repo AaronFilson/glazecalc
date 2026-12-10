@@ -10,6 +10,11 @@ import { AdvicePage } from './pages/advice/advice-page';
 import { AssistantsPage } from './pages/assistants/assistants-page';
 import { AuthPage } from './pages/auth/auth-page';
 import { BlendsPage } from './pages/blends/blends-page';
+import { ClayPage } from './pages/clay/clay-page';
+import { ClayInfoPage } from './pages/clays/clay-info-page';
+import { ClaysPage } from './pages/clays/clays-page';
+import { ShrinkagePage } from './pages/clays/shrinkage-page';
+import { VitrificationPage } from './pages/clays/vitrification-page';
 import { ConfirmPage } from './pages/confirm/confirm-page';
 import { ConnectPage } from './pages/connect/connect-page';
 import { ConnectionsPage } from './pages/connections/connections-page';
@@ -23,6 +28,7 @@ import { ImportPage } from './pages/import/import-page';
 import { LandingPage } from './pages/landing/landing-page';
 import { MaterialPage } from './pages/material/material-page';
 import { ConesPage } from './pages/materials/cones-page';
+import { MaterialComparePage } from './pages/materials/material-compare-page';
 import { MaterialInfoPage } from './pages/materials/material-info-page';
 import { MaterialsPage } from './pages/materials/materials-page';
 import { NotFoundPage } from './pages/not-found/not-found-page';
@@ -50,10 +56,16 @@ const PAGES: ReadonlyArray<[path: string, page: Type<unknown>]> = [
   ['guides/safe-mixing', GuidePage],
   ['guides/home-safety', GuidePage],
   ['guides/firing', GuidePage],
+  ['guides/clay-and-glaze-fit', GuidePage],
   ['guides/learn-with-john-britt', GuidePage],
   ['guides/teaching-glaze-calculation', GuidePage],
   ['cones', ConesPage],
+  ['shrinkage', ShrinkagePage],
+  ['vitrification', VitrificationPage],
+  ['clays', ClaysPage],
+  ['clays/:slug', ClayInfoPage],
   ['materials', MaterialsPage],
+  ['materials/compare', MaterialComparePage],
   ['materials/:slug', MaterialInfoPage],
   ['famous-glazes', FamousGlazesPage],
   ['famous-glazes/:slug', FamousGlazePage],
@@ -68,6 +80,7 @@ const PAGES: ReadonlyArray<[path: string, page: Type<unknown>]> = [
   ['confirm-email', ConfirmEmailPage],
   ['shared', SharedPage],
   ['home', HomePage],
+  ['clay', ClayPage],
   ['recipe', RecipePage],
   ['import', ImportPage],
   ['blends', BlendsPage],
@@ -107,6 +120,7 @@ describe('the routes', () => {
       routes.filter((one) => one.canActivate?.includes(guard)).map((one) => one.path);
     expect(guarded(signedInGuard)).toEqual([
       'home',
+      'clay',
       'recipe',
       'import',
       'blends',
@@ -121,8 +135,9 @@ describe('the routes', () => {
     ]);
     expect(guarded(signInThenBackGuard)).toEqual(['connect/:uid', 'confirm/:id']);
     expect(guarded(visitorsOnlyGuard)).toEqual(['']);
-    // Only the recipe page has changes to lose.
+    // Recipe and clay pages have changes to lose.
     expect(routes.filter((one) => one.canDeactivate?.includes(askBeforeLeaving)).map((one) => one.path)).toEqual([
+      'clay',
       'recipe'
     ]);
   });

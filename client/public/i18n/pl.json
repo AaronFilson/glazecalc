@@ -39,7 +39,14 @@
     "materials": "Standardowe surowce do szkliw: skład i zagrożenia - Glazecalc",
     "materialInfo": "{name}: skład tlenkowy i zagrożenia - Glazecalc",
     "famousGlazes": "Słynne szkliwa - Glazecalc",
-    "famousGlaze": "Szkliwo {name} - Glazecalc"
+    "famousGlaze": "Szkliwo {name} - Glazecalc",
+    "clays": "Standardowe masy ceramiczne: skurcz, nasiąkliwość i zakresy wypału - Glazecalc",
+    "clayInfo": "{name}: skurcz masy ceramicznej, nasiąkliwość i karta techniczna - Glazecalc",
+    "clay": "Gliny i masy ceramiczne - Glazecalc",
+    "shrinkage": "Kalkulator skurczu gliny i dopasowania pokrywek - Glazecalc",
+    "vitrification": "Kalkulator spiekania gliny, nasiąkliwości po gotowaniu i SG masy lejnej - Glazecalc",
+    "materialsCompare": "Porównanie surowców ceramicznych i glin obok siebie - Glazecalc",
+    "clayAndGlazeFit": "Masy ceramiczne, spiekanie i dopasowanie szkliwa - Glazecalc"
   },
   "nav": {
     "skip": "Przejdź do treści",
@@ -54,6 +61,7 @@
     "notes": "Notatki",
     "advice": "Porady",
     "guides": "Poradniki",
+    "clays": "Gliny",
     "about": "O aplikacji",
     "account": "Konto",
     "trialAccount": "Okres próbny",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} w standardowej bibliotece surowców do szkliw Glazecalc: skład tlenkowy, udział we wzorze Segera, strata prażenia i zagrożenia.",
     "famousGlazes": "Słynne szkliwa ceramiczne świata: tradycyjne receptury i analizy tlenkowe, wzór Segera (UMF) oraz wersje z surowców dostępnych w danym regionie.",
     "famousGlaze": "Szkliwo {name} ({native}): tradycyjna receptura lub historyczny skład chemiczny, wypał, wzór Segera i źródła oraz wersja z surowców dostępnych w miejscu zakupu.",
+    "clays": "Handlowe masy ceramiczne i lejne ze świata: skurcz, nasiąkliwość, zakresy wypału, rozszerzalność cieplna i dane z kart technicznych (TDS).",
+    "clayInfo": "{name}: skurcz, nasiąkliwość, zakres wypału i uwagi o masie z oryginalnej karty technicznej w bibliotece standardowych glin Glazecalc.",
+    "shrinkage": "Bezpłatny kalkulator skurczu gliny dla ceramików: przeliczanie wymiarów mokrych na wypalone, wyznaczanie wymiarów do toczenia oraz luzu pokrywek.",
+    "vitrification": "Spiekanie gliny i przeciekające kubki: nasiąkliwość po gotowaniu, skurcz SHAB, porowatość ASTM C373, gęstość objętościowa i SG masy lejnej.",
+    "materialsCompare": "Porównanie surowców ceramicznych i glin: skurcz z kart TDS, nasiąkliwość, plastyczność, uziarnienie, gęstość, tlenki i strata prażenia (LOI).",
+    "clayAndGlazeFit": "Prosty poradnik o skurczu gliny, spiekaniu, przeciekających kubkach, próbach szoku (BWIW, IWCT) i wypale ciemnych glin żelazowych i manganowych.",
     "imageAlt": "Logo Glazecalc i jego nagłówek: darmowa chemia szkliw dla ceramików, obok zdjęcia wypalonych zestawów stożków."
   },
   "notices": {

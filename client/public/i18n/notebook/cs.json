@@ -29,6 +29,10 @@
         "title": "Suroviny",
         "text": "Přidejte vlastní suroviny podle chemického vzorce nebo podle rozboru od dodavatele."
       },
+      "clay": {
+        "title": "Hlíny a keramické hmoty",
+        "text": "Sledujte balené dílenské hlíny, smrštění, zkoušky varem, slinovací tyčinky, receptury keramických hmot a licí hmoty."
+      },
       "additive": {
         "title": "Přísady a barviva",
         "text": "Uchovávejte si barviva a kaliva, která přidáváte navíc k základní glazuře."
@@ -135,6 +139,7 @@
       "recipes": "Recept",
       "materials": "Surovina",
       "additives": "Přísada",
+      "clays": "Hlína",
       "notes": "Poznámka",
       "firing": "Záznam výpalu",
       "advice": "Rada",

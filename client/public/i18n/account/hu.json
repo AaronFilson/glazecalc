@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# recept} other {# recept}}",
       "materials": "{count, plural, one {# nyersanyag} other {# nyersanyag}}",
       "additives": "{count, plural, one {# adalék} other {# adalék}}",
+      "clays": "{count, plural, one {# agyag} other {# agyag}}",
       "firing": "{count, plural, one {# égetési napló} other {# égetési napló}}",
       "notes": "{count, plural, one {# műhelyfüzet-bejegyzés} other {# műhelyfüzet-bejegyzés}}",
       "advice": "{count, plural, one {# tanács} other {# tanács}}"

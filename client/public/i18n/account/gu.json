@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# રેસિપી} other {# રેસિપી}}",
       "materials": "{count, plural, one {# સામગ્રી} other {# સામગ્રી}}",
       "additives": "{count, plural, one {# ઍડિટિવ} other {# ઍડિટિવ}}",
+      "clays": "{count, plural, one {# ક્લે} other {# ક્લે}}",
       "firing": "{count, plural, one {# ફાયરિંગ લૉગ} other {# ફાયરિંગ લૉગ}}",
       "notes": "{count, plural, one {# નોટબુક નોંધ} other {# નોટબુક નોંધો}}",
       "advice": "{count, plural, one {# સલાહ} other {# સલાહ}}"

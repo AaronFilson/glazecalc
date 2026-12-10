@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {Resiperi #} other {Resiperi #}}",
       "materials": "{count, plural, one {Material #} other {Materials #}}",
       "additives": "{count, plural, one {Additive #} other {Additives #}}",
+      "clays": "{count, plural, one {Ibumba #} other {Amabumba #}}",
       "firing": "{count, plural, one {Firing log #} other {Firing logs #}}",
       "notes": "{count, plural, one {Inyandiko # yo mu gitabo} other {Inyandiko # zo mu gitabo}}",
       "advice": "{count, plural, one {Inama #} other {Inama #}}"

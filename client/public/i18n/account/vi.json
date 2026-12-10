@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {# công thức men}}",
       "materials": "{count, plural, other {# nguyên liệu}}",
       "additives": "{count, plural, other {# phụ gia}}",
+      "clays": "{count, plural, other {# đất sét}}",
       "firing": "{count, plural, other {# nhật ký nung}}",
       "notes": "{count, plural, other {# mục sổ tay}}",
       "advice": "{count, plural, other {# lời khuyên}}"

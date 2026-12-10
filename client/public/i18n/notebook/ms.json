@@ -29,6 +29,10 @@
         "title": "Bahan",
         "text": "Tambah bahan mentah anda sendiri, daripada formula kimia atau analisis pembekal."
       },
+      "clay": {
+        "title": "Tanah liat dan jasad tanah liat",
+        "text": "Jejaki tanah liat bungkusan studio, pengecutan, ujian rebusan, bar vitrifikasi, resipi jasad tanah liat dan slip tuangan."
+      },
       "additive": {
         "title": "Bahan tambah dan pewarna",
         "text": "Simpan pewarna dan pemlegap yang anda tambah di atas sepuh asas."
@@ -135,6 +139,7 @@
       "recipes": "Resipi",
       "materials": "Bahan",
       "additives": "Bahan tambah",
+      "clays": "Tanah liat",
       "notes": "Nota",
       "firing": "Log pembakaran",
       "advice": "Nasihat",

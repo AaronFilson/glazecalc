@@ -39,7 +39,14 @@
     "materials": "Walxaha caadiga ah ee glaze-ka: falanqayn iyo khataro - Glazecalc",
     "materialInfo": "{name}: falanqaynta oksaydhka iyo khataraha - Glazecalc",
     "famousGlazes": "Glaze caan ah - Glazecalc",
-    "famousGlaze": "Glaze-ka {name} - Glazecalc"
+    "famousGlaze": "Glaze-ka {name} - Glazecalc",
+    "clays": "Dhoobooyinka caadiga ah: yaraanta, nuugista iyo xadka gubidda - Glazecalc",
+    "clayInfo": "{name}: yaraanta dhoobada, nuugista iyo TDS - Glazecalc",
+    "clay": "Dhoobooyin iyo noocyada dhoobada - Glazecalc",
+    "shrinkage": "Xisaabiyaha yaraanta dhoobada iyo cabbirka daboolka - Glazecalc",
+    "vitrification": "Xisaabiyaha vitrification, nuugista karkarinta iyo slip SG - Glazecalc",
+    "materialsCompare": "Isbarbardhig walxaha dhoobada iyo dhoobooyinka dhinac dhinac - Glazecalc",
+    "clayAndGlazeFit": "Dhoobooyinka, vitrification, iyo ku-habboonaanta glaze-ka - Glazecalc"
   },
   "nav": {
     "skip": "U gudub waxa ku jira",
@@ -54,6 +61,7 @@
     "notes": "Qoraallo",
     "advice": "Talooyin",
     "guides": "Hagayaal",
+    "clays": "Dhoobooyin",
     "about": "Ku saabsan",
     "account": "Akoon",
     "trialAccount": "Akoon tijaabo",
@@ -214,6 +222,12 @@
     "materialInfoLong": "Walaxda {name} ee maktabadda caadiga ah ee Glazecalc: falanqaynta oksaydhka, qaybta ay ku leedahay UMF-ta, LOI iyo khataraha.",
     "famousGlazes": "Glaze caan ah oo adduunka ka yimid: habka dhaqameed ama falanqaynta taariikhiga ah, UMF-tiisa, iyo nooc laga sameeyey walxaha laga helo agtaada.",
     "famousGlaze": "Glaze-ka {name} ({native}): habkiisa dhaqameed ama falanqaynta taariikhiga ah, gubidda, UMF-ta iyo ilaha, iyo nooc laga sameeyey walxaha laga iibiyo meesha aad joogto.",
+    "clays": "Dhoobooyin ganacsi iyo slip-yo ka yimid shirkadaha adduunka: yaraanta, nuugista biyaha, xadka gubidda, balaadhinta kulaylka iyo xogta TDS.",
+    "clayInfo": "{name}: yaraanta TDS, nuugista biyaha, xadka gubidda iyo qoraallada dhoobada ee maktabadda dhoobada caadiga ah ee Glazecalc.",
+    "shrinkage": "Xisaabiye bilaash ah oo yaraanta dhoobada: u beddel cabbirka qoyan kan la gubay, cabbirka samaynta iyo furka weelka si fudud.",
+    "vitrification": "Hubi vitrification-ka dhoobada iyo koobabka qoyaya: xisaabi nuugista karkarinta, yaraanta SHAB, porosity ASTM C373, bulk density iyo slip SG.",
+    "materialsCompare": "Isbarbardhig walxaha ceeriin iyo dhoobooyinka: yaraanta xaashida, nuugista, plasticity, cabbirka qaybaha, cufnaanta, oksaydhyada iyo LOI.",
+    "clayAndGlazeFit": "Hage fudud oo ku saabsan yaraanta dhoobada, vitrification, koobabka qoyaya, tijaabooyinka crazing (BWIW iyo IWCT) iyo gubidda dhoobo madow.",
     "imageAlt": "Astaanta Glazecalc iyo cinwaankeeda, kimistariga glaze oo bilaash ah oo loogu talagalay dhoobo-sameeyayaasha, ag sawir xirmooyin cone ah oo la gubay."
   },
   "notices": {

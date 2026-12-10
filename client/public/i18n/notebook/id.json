@@ -29,6 +29,10 @@
         "title": "Bahan",
         "text": "Tambahkan bahan baku Anda sendiri, dari rumus kimia atau analisis dari pemasok."
       },
+      "clay": {
+        "title": "Tanah liat dan bodi",
+        "text": "Catat tanah liat kemasan studio, penyusutan, uji rebus, batang uji vitrifikasi, resep bodi tanah liat dan slip tuang."
+      },
       "additive": {
         "title": "Aditif dan pewarna",
         "text": "Simpan pewarna dan pengopak yang Anda tambahkan di atas glasir dasar."
@@ -135,6 +139,7 @@
       "recipes": "Resep",
       "materials": "Bahan",
       "additives": "Aditif",
+      "clays": "Tanah liat",
       "notes": "Catatan",
       "firing": "Catatan pembakaran",
       "advice": "Saran",

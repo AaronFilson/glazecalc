@@ -29,6 +29,10 @@
         "title": "Okokwakha",
         "text": "Engeza okokwakha okuluhlaza kwakho, ku-formula yamakhemikhali noma ekuhlaziyweni komphakeli."
       },
+      "clay": {
+        "title": "Ubumba nezinhlobo zobumba",
+        "text": "Landelela ubumba lwamasaka lwesitudiyo, ukuncipha, ukuhlola ngokubilisa, amabha e-vitrification, amaresiphi obumba nama-casting slip."
+      },
       "additive": {
         "title": "Izithasiselo nokokufaka umbala",
         "text": "Gcina okokufaka umbala nokwenza i-glaze ingabonisi okwengeza ngaphezu kwe-glaze eyisisekelo."
@@ -135,6 +139,7 @@
       "recipes": "Iresiphi",
       "materials": "Okokwakha",
       "additives": "Isithasiselo",
+      "clays": "Ubumba",
       "notes": "Inothi",
       "firing": "Irekhodi lokushisa",
       "advice": "Iseluleko",

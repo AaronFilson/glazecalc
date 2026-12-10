@@ -34,6 +34,14 @@
       "title": "Kotumba na four ya pɛtɛɛ",
       "text": "Ba-cônes, ba-kiln sitters mpe ba-interrupteurs ya mabɔkɔ, elongo na manaka mpo na kotumba biscuit mpe émail."
     },
+    "clayAndGlazeFit": {
+      "title": "Mabele ya lima, vitrification mpe bokokani ya émail",
+      "text": "Bokɛmi mpe bonene ya ezipeli, bomeli ya mai mpe ba-kɔpɔ oyo ebimisaka mai, inversion du quartz mpe mabele ya moindo ya ebende."
+    },
+    "advice": {
+      "title": "Toli mpo na émail",
+      "text": "Ba-notes ya atelie ya kosalela mpo na mikakatano ya momeseno ya émail, elongo na esika ya kobomba toli na yo moko ntango okɔti na compte."
+    },
     "learnWithJohnBritt": {
       "title": "Yekola na mateya ya ofele ya émail ya John Britt",
       "text": "Mateya na ye ya video ya ofele na YouTube, eteni na eteni, elongo na babuku na biso ya kotanga mpe misala ya komeka na Glazecalc. Na Angelezɛ."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Biloko ya standard",
       "text": "Eloko mɔkɔ na mɔkɔ na kati ya bibliotɛkɛ elongo na analyse ya ba-oxydes, lisungi na formule unitaire mpe makama na yango."
+    },
+    "clays": {
+      "title": "Mabele ya lima ya standard",
+      "text": "Ba-pâtes ya mabele ya mombongo mpe ya bokokanisi elongo na bokɛmi, bomeli ya mai mpe bandelo ya kotumba oyo ebimisami."
     },
     "famous": {
       "title": "Ba-émaux eyebani mingi",

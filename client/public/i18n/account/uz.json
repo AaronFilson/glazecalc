@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# ta retsept} other {# ta retsept}}",
       "materials": "{count, plural, one {# ta material} other {# ta material}}",
       "additives": "{count, plural, one {# ta qoʻshimcha} other {# ta qoʻshimcha}}",
+      "clays": "{count, plural, one {# ta loy} other {# ta loy}}",
       "firing": "{count, plural, one {# ta pishirish jurnali} other {# ta pishirish jurnali}}",
       "notes": "{count, plural, one {# ta daftar qaydi} other {# ta daftar qaydi}}",
       "advice": "{count, plural, one {# ta maslahat} other {# ta maslahat}}"

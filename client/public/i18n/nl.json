@@ -39,7 +39,14 @@
     "materials": "Standaardgrondstoffen voor glazuur: analyse en gevaren - Glazecalc",
     "materialInfo": "{name}: oxideanalyse en gevaren - Glazecalc",
     "famousGlazes": "Beroemde glazuren - Glazecalc",
-    "famousGlaze": "Glazuur {name} - Glazecalc"
+    "famousGlaze": "Glazuur {name} - Glazecalc",
+    "clays": "Standaardkleimassa’s: krimp, waterabsorptie en stookbereiken - Glazecalc",
+    "clayInfo": "{name}: krimp, waterabsorptie en technische gegevens van kleimassa - Glazecalc",
+    "clay": "Kleien en kleimassa’s - Glazecalc",
+    "shrinkage": "Calculator voor kleikrimp en dekselmaten - Glazecalc",
+    "vitrification": "Calculator voor dichtsinteren, kookabsorptie en SG van gietklei - Glazecalc",
+    "materialsCompare": "Keramische grondstoffen en kleien naast elkaar vergelijken - Glazecalc",
+    "clayAndGlazeFit": "Kleimassa’s, dichtsinteren en glazuurpassing - Glazecalc"
   },
   "nav": {
     "skip": "Naar de inhoud",
@@ -54,6 +61,7 @@
     "notes": "Notities",
     "advice": "Advies",
     "guides": "Gidsen",
+    "clays": "Kleien",
     "about": "Over",
     "account": "Account",
     "trialAccount": "Proefperiode",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} in de standaardbibliotheek van glazuurgrondstoffen van Glazecalc: oxideanalyse, bijdrage aan de Segerformule, gloeiverlies en gevaren.",
     "famousGlazes": "Beroemde keramiekglazuren (Seger-porseleinglazuur, celadon, Shino, Oribe): recept of analyse, Segerformule (UMF) en versie met uw lokale grondstoffen.",
     "famousGlaze": "Glazuur {name} ({native}): het traditionele recept of de historische analyse, de stook, de Segerformule en de bronnen, en een versie met de grondstoffen die verkocht worden waar u bent.",
+    "clays": "Commerciële kleimassa’s en gietkleien wereldwijd: krimp, waterabsorptie, stookbereiken, thermische uitzetting en primaire TDS-gegevens.",
+    "clayInfo": "{name}: krimp, waterabsorptie, stookbereik en kleimassanotities uit de primaire TDS in de standaardkleibibliotheek van Glazecalc.",
+    "shrinkage": "Gratis kleikrimpcalculator voor keramisten: reken natte naar gebakken maten om en bereken draaimaten en deksels met speling.",
+    "vitrification": "Controleer het dichtsinteren van klei en zwetende mokken: bereken kookabsorptie, SHAB-krimp, ASTM C373-porositeit, bulkdichtheid en SG van gietklei.",
+    "materialsCompare": "Vergelijk keramische grondstoffen en kleien: TDS-krimp, absorptie, plasticiteit, deeltjesgrootte, dichtheid, oxiden en gloeiverlies (LOI).",
+    "clayAndGlazeFit": "Heldere gids over kleikrimp, dichtsinteren, zwetende mokken, kook-ijs-haarscheurtests (BWIW en IWCT) en het stoken van donkere ijzer- of mangaanklei.",
     "imageAlt": "Het Glazecalc-logo en de kop, gratis glazuurchemie voor pottenbakkers, naast een foto van gestookte kegelrijen."
   },
   "notices": {

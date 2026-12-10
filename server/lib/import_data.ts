@@ -31,6 +31,7 @@ import mongoose, { type Types } from 'mongoose';
 import { isPrice } from '../../lib/recipe/cost.js';
 import Additive from '../models/additive.ts';
 import Advice from '../models/advice.ts';
+import Clay from '../models/clay.ts';
 import Firing from '../models/firing.ts';
 import ImportRun, { IMPORT_UNDO_HOURS } from '../models/import_run.ts';
 import Material from '../models/material.ts';
@@ -86,17 +87,18 @@ const PROBLEMS_LISTED = 50;
  * The kinds imported, in the order their ids are settled: those a recipe or a
  * note links to first.
  */
-export const IMPORT_KINDS: RecordKind[] = ['materials', 'additives', 'firing', 'advice', 'recipes', 'notes'];
+export const IMPORT_KINDS: RecordKind[] = ['materials', 'additives', 'firing', 'clays', 'advice', 'recipes', 'notes'];
 const MODELS: Record<RecordKind, RecordModel> = {
   additives: Additive,
   advice: Advice,
+  clays: Clay,
   firing: Firing,
   materials: Material,
   notes: Note,
   recipes: Recipe
 };
 /** The kinds a note can be about (its relatedCollection), whose relatedId is an id to rewrite. */
-const NOTE_TARGETS: RecordKind[] = ['recipes', 'materials', 'additives', 'firing'];
+const NOTE_TARGETS: RecordKind[] = ['recipes', 'clays', 'materials', 'additives', 'firing'];
 
 export type Choice = 'both' | 'skip' | 'replace';
 export const CHOICES: readonly Choice[] = ['both', 'skip', 'replace'];
@@ -209,7 +211,25 @@ const fingerprint = (kind: RecordKind, record: Row): string => {
     ...RECORD_FIELDS[kind].fields
   ]);
   if (kind === 'recipes' && Array.isArray(doc.firings)) {
-    doc.firings = (doc.firings as Row[]).map((link) => (isObject(link) ? { ...link, firing: undefined } : link));
+    doc.firings = (doc.firings as Row[]).map((link) =>
+      isObject(link) ? { ...link, firing: undefined, clayId: undefined } : link
+    );
+  }
+  if (kind === 'recipes' && Array.isArray(doc.coneResults)) {
+    doc.coneResults = (doc.coneResults as Row[]).map((entry) =>
+      isObject(entry) && Array.isArray(entry.clayFits)
+        ? {
+            ...entry,
+            clayFits: (entry.clayFits as Row[]).map((fit) => (isObject(fit) ? { ...fit, clayId: undefined } : fit))
+          }
+        : entry
+    );
+  }
+  if (kind === 'clays' && Array.isArray(doc.bars)) {
+    doc.bars = (doc.bars as Row[]).map((bar) => (isObject(bar) ? { ...bar, firingId: undefined } : bar));
+  }
+  if (kind === 'clays' && isObject(doc.baseClay)) {
+    doc.baseClay = { ...doc.baseClay, clayId: undefined };
   }
   if (kind === 'notes' && NOTE_TARGETS.includes(doc.relatedCollection as RecordKind)) doc.relatedId = undefined;
   return crypto
@@ -251,9 +271,9 @@ const readFile = (file: unknown): { file: Row; version: number } | Reply => {
   return { file: upgraded, version };
 };
 
-/** The ids of the Standard materials and additives: keys and links that stay as they are. */
+/** The ids of the Standard materials, additives and clays: keys and links that stay as they are. */
 const standardIds = async (): Promise<Set<string>> => {
-  const sets = await Promise.all([standardSet(Material), standardSet(Additive)]);
+  const sets = await Promise.all([standardSet(Material), standardSet(Additive), standardSet(Clay)]);
   return new Set(sets.flatMap((set) => set.rows.map((row) => String(row._id))));
 };
 
@@ -383,8 +403,30 @@ const planOf = (analysis: Analysis, choices: Record<string, Choice>, standard: S
     warn('line-unlinked');
     return without(own, ['_id']);
   };
+  const relinkClayId = (id: unknown): string | undefined => {
+    if (typeof id !== 'string' || !id) return undefined;
+    const mapped = idMap.clays.get(id);
+    if (mapped) return mapped;
+    return standard.has(id) ? id : undefined;
+  };
   const writes = analysis.prepared.map((record, i) => {
     const doc: Row = { ...record.doc };
+    if (record.kind === 'clays') {
+      for (const lines of ['materials', 'additives']) {
+        if (Array.isArray(doc[lines])) doc[lines] = (doc[lines] as unknown[]).map(lineId);
+      }
+      if (Array.isArray(doc.bars)) {
+        doc.bars = (doc.bars as Row[]).map((bar) => {
+          if (!isObject(bar) || !bar.firingId) return bar;
+          const mapped = idMap.firing.get(String(bar.firingId));
+          return mapped ? { ...bar, firingId: mapped } : without(bar, ['firingId']);
+        });
+      }
+      if (isObject(doc.baseClay) && doc.baseClay.clayId) {
+        const mapped = relinkClayId(doc.baseClay.clayId);
+        doc.baseClay = mapped ? { ...doc.baseClay, clayId: mapped } : without(doc.baseClay, ['clayId']);
+      }
+    }
     if (record.kind === 'recipes') {
       for (const lines of ['materials', 'additives']) {
         if (Array.isArray(doc[lines])) doc[lines] = (doc[lines] as unknown[]).map(lineId);
@@ -392,9 +434,25 @@ const planOf = (analysis: Analysis, choices: Record<string, Choice>, standard: S
       if (Array.isArray(doc.firings)) {
         doc.firings = (doc.firings as Row[]).flatMap((link) => {
           const mapped = isObject(link) ? idMap.firing.get(String(link.firing)) : undefined;
-          if (mapped) return [{ ...link, firing: mapped }];
-          warn('firing-link-dropped');
-          return [];
+          if (!mapped) {
+            warn('firing-link-dropped');
+            return [];
+          }
+          const clayId = relinkClayId(link.clayId);
+          return [clayId ? { ...link, firing: mapped, clayId } : { ...without(link, ['clayId']), firing: mapped }];
+        });
+      }
+      if (Array.isArray(doc.coneResults)) {
+        doc.coneResults = (doc.coneResults as Row[]).map((entry) => {
+          if (!isObject(entry) || !Array.isArray(entry.clayFits)) return entry;
+          return {
+            ...entry,
+            clayFits: (entry.clayFits as Row[]).map((fit) => {
+              if (!isObject(fit) || !fit.clayId) return fit;
+              const clayId = relinkClayId(fit.clayId);
+              return clayId ? { ...fit, clayId } : without(fit, ['clayId']);
+            })
+          };
         });
       }
     }

@@ -39,7 +39,14 @@
     "materials": "Materialet standarde të glazurave: analiza dhe rreziqet - Glazecalc",
     "materialInfo": "{name}: analiza e oksideve dhe rreziqet - Glazecalc",
     "famousGlazes": "Glazura të njohura - Glazecalc",
-    "famousGlaze": "Glazura {name} - Glazecalc"
+    "famousGlaze": "Glazura {name} - Glazecalc",
+    "clays": "Masat argjilore standarde: tkurrja, thithja dhe diapazonet e pjekjes - Glazecalc",
+    "clayInfo": "{name}: tkurrja, thithja dhe fleta teknike e masës argjilore - Glazecalc",
+    "clay": "Argjilat dhe masat argjilore - Glazecalc",
+    "shrinkage": "Llogaritësi i tkurrjes së argjilës dhe përmasave të kapakut - Glazecalc",
+    "vitrification": "Llogaritësi i qelqëzimit, thithjes me zierje dhe SG së slip-it - Glazecalc",
+    "materialsCompare": "Krahasoni materialet qeramike dhe argjilat krah për krah - Glazecalc",
+    "clayAndGlazeFit": "Masat argjilore, qelqëzimi dhe përshtatshmëria e glazurës - Glazecalc"
   },
   "nav": {
     "skip": "Kaloni te përmbajtja",
@@ -54,6 +61,7 @@
     "notes": "Shënime",
     "advice": "Këshilla",
     "guides": "Udhëzues",
+    "clays": "Argjila",
     "about": "Rreth aplikacionit",
     "account": "Llogaria",
     "trialAccount": "Llogari prove",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} në bibliotekën standarde të materialeve të glazurës në Glazecalc: analiza e oksideve, kontributi në formulën unitare, humbja në pjekje dhe rreziqet.",
     "famousGlazes": "Glazura të njohura botërore: receta tradicionale ose analiza historike, formula unitare dhe versione me materiale që shiten pranë jush.",
     "famousGlaze": "Glazura {name} ({native}): receta tradicionale ose analiza historike, pjekja, formula unitare, burimet dhe një version me materiale pranë jush.",
+    "clays": "Masa argjilore komerciale dhe argjila të lëngshme nga prodhues botërorë: tkurrja, thithja e ujit, diapazonet e pjekjes, zgjerimi termik dhe TDS.",
+    "clayInfo": "{name}: të dhëna TDS për tkurrjen, thithjen e ujit, diapazonin e pjekjes dhe shënime në bibliotekën standarde të argjilave të Glazecalc.",
+    "shrinkage": "Llogaritës falas i tkurrjes së argjilës: ktheni përmasat e njoma në të pjekura, llogaritni formësimin në rrotë dhe hapësirën për kapakë.",
+    "vitrification": "Kontrolloni qelqëzimin e argjilës dhe filxhanët që kullojnë: llogaritni thithjen me zierje, tkurrjen SHAB, porozitetin ASTM C373 dhe SG.",
+    "materialsCompare": "Krahasoni lëndët e para qeramike dhe argjilat krah për krah: tkurrja, thithja, plasticiteti, madhësia e kokrrizave, dendësia, oksidet dhe LOI.",
+    "clayAndGlazeFit": "Udhëzues i thjeshtë për tkurrjen e argjilës, qelqëzimin, filxhanët që kullojnë, testet BWIW dhe IWCT dhe pjekjen e argjilave të errëta me hekur.",
     "imageAlt": "Logoja e Glazecalc dhe titulli i tij, kimi falas e glazurave për qeramistët, pranë një fotografie me grupe konesh të pjekura."
   },
   "notices": {

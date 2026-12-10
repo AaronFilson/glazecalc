@@ -47,7 +47,10 @@ describe('adding records to the standard library', () => {
       'lib/catalog/data/materials.ndjson',
       'lib/catalog/data/additives.ndjson'
     ]) {
-      fs.cpSync(part, path.join(dir, part), { recursive: true });
+      fs.cpSync(part, path.join(dir, part), {
+        recursive: true,
+        filter: (src) => path.basename(src) !== 'node_modules' && path.basename(src) !== '.git'
+      });
     }
   });
   afterEach(() => fs.rmSync(dir, { recursive: true, force: true }));

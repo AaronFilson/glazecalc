@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { Firing, Recipe } from '../../core/models';
+import { Clay, Firing, Recipe } from '../../core/models';
 import {
   answer,
   API,
@@ -32,6 +32,7 @@ describe('FiringPage', () => {
     const fixture = TestBed.createComponent(FiringPage);
     await fixture.whenStable();
     answer('/recipe/getAll', recipes);
+    answer('/clays/getAll', []);
     answer('/firing/getAll', stored);
     await settle(fixture);
     const page = fixture.componentInstance as unknown as Record<string, any>;
@@ -337,6 +338,7 @@ describe('FiringPage', () => {
     httpMock()
       .expectOne(API + '/recipe/getAll')
       .flush(null, { status: 500, statusText: 'Server Error' });
+    answer('/clays/getAll', []);
     answer('/firing/getAll', [{ _id: 'f1', title: 'Glaze 14', fieldsIncluded: ['Cone'], rows: [['6']] }]);
     await settle(fixture);
     expect(text(fixture, '.fired-recipes')).toContain('Your recipes could not be fetched, so none can be linked now.');
@@ -346,6 +348,7 @@ describe('FiringPage', () => {
     const again = TestBed.createComponent(FiringPage);
     await again.whenStable();
     answer('/recipe/getAll', []);
+    answer('/clays/getAll', []);
     httpMock()
       .expectOne(API + '/firing/getAll')
       .flush(null, { status: 500, statusText: 'Server Error' });
@@ -397,5 +400,82 @@ describe('FiringPage', () => {
     await settle(fixture);
     expect(fixture.nativeElement.querySelector('.fired-list')).toBeNull();
     expect(skippedHeadings(fixture)).toEqual([]);
+  });
+
+  it('renders linked clays and SHAB test bars matching firing._id on firing cards and survives /clays/getAll failures', async () => {
+    const stored: Firing[] = [
+      { _id: 'f1', title: 'Cone 6 Reduction #12', fieldsIncluded: ['Cone'], rows: [['6']] },
+      { title: 'Idless Firing', fieldsIncluded: ['Cone'], rows: [['04']] }
+    ];
+    const clays: Clay[] = [
+      {
+        _id: 'clay-1',
+        name: 'Studio Porcelain #3',
+        bars: [
+          {
+            firingId: 'f1',
+            cone: '6',
+            mark: 100,
+            dry: 95,
+            fired: 88,
+            firedWeight: 50,
+            soakedWeight: 50.8
+          },
+          {
+            firingId: 'f1'
+          },
+          {
+            firingId: 'other-firing',
+            cone: '10'
+          }
+        ]
+      },
+      {
+        _id: 'clay-no-bars',
+        name: 'Bagged Stoneware'
+      }
+    ];
+
+    const fixture = TestBed.createComponent(FiringPage);
+    await fixture.whenStable();
+    answer('/recipe/getAll', []);
+    answer('/clays/getAll', clays);
+    answer('/firing/getAll', stored);
+    await settle(fixture);
+
+    const root = fixture.nativeElement as HTMLElement;
+    const claySection = root.querySelector('[aria-labelledby="fired-clays-heading-f1"]') as HTMLElement;
+    expect(claySection).not.toBeNull();
+    expect(claySection.querySelector('h4')?.textContent?.trim()).toBe('Clays & test bars in this firing');
+
+    const items = claySection.querySelectorAll('li');
+    expect(items.length).toBe(2);
+    expect(items[0]!.querySelector('a')?.getAttribute('href')).toBe('/clay?id=clay-1');
+    const firstBarText = (items[0]!.textContent ?? '').replace(/\s+/g, ' ').trim();
+    expect(firstBarText).toContain('Studio Porcelain #3');
+    expect(firstBarText).toContain('Cone 6');
+    expect(firstBarText).toContain('12.00% Total shrinkage');
+    expect(firstBarText).toContain('1.60% Water absorption');
+
+    // Sparse bar without cone or measurements still links the clay without numeric metrics
+    const secondBarText = (items[1]!.textContent ?? '').replace(/\s+/g, ' ').trim();
+    expect(secondBarText).toBe('Studio Porcelain #3');
+
+    // Guard in setFiredIn when recipeId is missing or firing._id is absent
+    const page = fixture.componentInstance as unknown as Record<string, any>;
+    await page['setFiredIn'](stored[0], 'non-existent-recipe', true);
+    httpMock().expectNone(API + '/recipe/firings/non-existent-recipe');
+    fixture.destroy();
+
+    // Graceful fallback when /clays/getAll fails
+    const failedFixture = TestBed.createComponent(FiringPage);
+    await failedFixture.whenStable();
+    answer('/recipe/getAll', []);
+    httpMock()
+      .expectOne(API + '/clays/getAll')
+      .flush(null, { status: 500, statusText: 'Server Error' });
+    answer('/firing/getAll', [stored[0]!]);
+    await settle(failedFixture);
+    expect(failedFixture.nativeElement.querySelector('[aria-labelledby="fired-clays-heading-f1"]')).toBeNull();
   });
 });

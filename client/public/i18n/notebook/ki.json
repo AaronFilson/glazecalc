@@ -29,6 +29,10 @@
         "title": "Indo cia mũthingi",
         "text": "Ongerera indo ciaku mwene cia mũthingi, kuuma fomula-inĩ ya kemikali kana ũthuthuria wa mwendia."
       },
+      "clay": {
+        "title": "Marĩũmba na marĩũmba ma nyũngũ",
+        "text": "Rũmĩrĩra marĩũmba ma makũnia ma karakana, kũnyiiha, mageria ma gũtherũkia, tũgeria twa vitrification, recipe cia rĩũmba na casting slips."
+      },
       "additive": {
         "title": "Indo cia kuongerera na cia rangi",
         "text": "Iga indo cia rangi na ihingĩri ũtheri iria wongagĩrĩra igũrũ rĩa glaze ya mũthingi."
@@ -135,6 +139,7 @@
       "recipes": "Recipe",
       "materials": "Kĩndũ",
       "additives": "Kĩndũ gĩa kuongerera",
+      "clays": "Rĩũmba",
       "notes": "Mandĩko",
       "firing": "Rekodi ya gũcina",
       "advice": "Ũtaaro",

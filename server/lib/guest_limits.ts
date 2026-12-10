@@ -8,6 +8,7 @@ import express, { type NextFunction, type Request, type Response } from 'express
 import type { Model, Types } from 'mongoose';
 import Additive from '../models/additive.ts';
 import Advice from '../models/advice.ts';
+import Clay from '../models/clay.ts';
 import Firing from '../models/firing.ts';
 import Material from '../models/material.ts';
 import Note from '../models/note.ts';
@@ -26,7 +27,7 @@ export type RecordModel = Model<any>;
  */
 export const ACCOUNT_RECORDS_MOST = 100_000;
 /** The kinds of record counted together for it; the Trash has a limit of its own (models/trash.ts). */
-const COUNTED: RecordModel[] = [Additive, Advice, Firing, Material, Note, Recipe];
+const COUNTED: RecordModel[] = [Additive, Advice, Clay, Firing, Material, Note, Recipe];
 
 const maxRecords = (): number => Number(process.env.GUEST_MAX_RECORDS) || 25;
 const maxAccountRecords = (): number => Number(process.env.ACCOUNT_MAX_RECORDS) || ACCOUNT_RECORDS_MOST;

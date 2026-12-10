@@ -767,6 +767,7 @@
     "drySgEmpty": "Ibiro byumutse gusa ni byo bikeneye iyi; amazi yo kongeramo ntabikeneye. Yandike niba uzi.",
     "drySgNeeded": "Andika SG y’ibikoresho byumutse kugira ngo urebe ikoti rumutse mu ndobo n’amazi ya batch nshya.",
     "estimate": {
+      "sheet": "Igereranya, {sg}, rishingiye ku rupapuro rw’amakuru rwa buri gikoresho. Rihindure niba uzi neza.",
       "mineral": "Igereranya, {sg}, rishingiye ku bigize buri material: density yapimwe y’amabuye yayo. Uyihindure niba uzi neza.",
       "kind": "Igereranya, {sg}: feldspar n’ibumba biremera hafi 2,6. Uyihindure niba uzi neza.",
       "glass": "Igereranya, {sg}, ryabazwe uhereye ku oxides za frit (ni ibirahure). Uyihindure niba uzi neza.",

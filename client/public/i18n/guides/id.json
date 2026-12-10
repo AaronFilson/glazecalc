@@ -34,6 +34,14 @@
       "title": "Membakar di tungku sederhana",
       "text": "Kerucut, Kiln-Sitter, dan sakelar manual, dengan jadwal untuk pembakaran biskuit dan pembakaran glasir."
     },
+    "clayAndGlazeFit": {
+      "title": "Bodi tanah liat, vitrifikasi, dan kecocokan glasir",
+      "text": "Penyusutan dan ukuran tutup, daya serap air dan cangkir rembes, inversi kuarsa, serta tanah liat gelap berbesi."
+    },
+    "advice": {
+      "title": "Saran glasir",
+      "text": "Catatan studio praktis untuk masalah glasir yang umum, ditambah ruang menyimpan kiat Anda sendiri saat masuk."
+    },
     "learnWithJohnBritt": {
       "title": "Belajar dengan kursus glasir gratis John Britt",
       "text": "Kursus videonya yang gratis di YouTube, unit demi unit, dengan panduan kami untuk dibaca dan latihan untuk dicoba di Glazecalc. Dalam bahasa Inggris."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Bahan standar",
       "text": "Setiap bahan di pustaka dengan analisis oksida, kontribusi terhadap formula Seger, dan bahayanya."
+    },
+    "clays": {
+      "title": "Tanah liat standar",
+      "text": "Bodi tanah liat komersial dan referensi dengan penyusutan, daya serap air, dan rentang pembakaran terpublikasi."
     },
     "famous": {
       "title": "Glasir terkenal",

@@ -29,6 +29,10 @@
         "title": "Råvaror",
         "text": "Lägg till egna råvaror, från en kemisk formel eller en leverantörs analys."
       },
+      "clay": {
+        "title": "Leror och massor",
+        "text": "Håll reda på inköpta verkstadsleror, krympning, kokprov, sintringsstavar, recept på lermassor och gjutleror."
+      },
       "additive": {
         "title": "Tillsatser och färgmedel",
         "text": "Spara de färgmedel och täckmedel som läggs till utöver en basglasyr."
@@ -135,6 +139,7 @@
       "recipes": "Recept",
       "materials": "Råvara",
       "additives": "Tillsats",
+      "clays": "Lera",
       "notes": "Anteckning",
       "firing": "Brännlogg",
       "advice": "Råd",

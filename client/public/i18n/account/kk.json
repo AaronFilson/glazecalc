@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# рецепт} other {# рецепт}}",
       "materials": "{count, plural, one {# материал} other {# материал}}",
       "additives": "{count, plural, one {# қоспа} other {# қоспа}}",
+      "clays": "{count, plural, one {# саз} other {# саз}}",
       "firing": "{count, plural, one {# күйдіру журналы} other {# күйдіру журналы}}",
       "notes": "{count, plural, one {# дәптер жазбасы} other {# дәптер жазбасы}}",
       "advice": "{count, plural, one {# кеңес} other {# кеңес}}"

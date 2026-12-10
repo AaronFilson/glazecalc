@@ -12,6 +12,7 @@ import { GuideText, guideText } from './guide-text';
 import { GUIDES, GuidesPage } from './guides-page';
 import en from '../../../public/i18n/en.json';
 import guideList from '../../../public/i18n/guides/en.json';
+import clayAndGlazeFit from '../../../public/i18n/guides/clay-and-glaze-fit/en.md';
 import firing from '../../../public/i18n/guides/firing/en.md';
 import glazingBasics from '../../../public/i18n/guides/glazing-basics/en.md';
 import homeSafety from '../../../public/i18n/guides/home-safety/en.md';
@@ -26,7 +27,8 @@ const PAGES: Array<[string, string]> = [
   ['How to make a glaze', makingAGlaze],
   ['Safe mixing and ventilation', safeMixing],
   ["Don't poison your family", homeSafety],
-  ['Firing a basic kiln', firing]
+  ['Firing a basic kiln', firing],
+  ['Clay bodies, vitrification, and glaze fit', clayAndGlazeFit]
 ];
 
 /** The companion to John Britt's course, in English only. */
@@ -63,12 +65,13 @@ describe('guides', () => {
     await fixture.whenStable();
     const page = fixture.nativeElement as HTMLElement;
     const cards = [...page.querySelector('.guide-cards')!.querySelectorAll('.guide-card')];
-    expect(cards.map((a) => a.getAttribute('href'))).toEqual(GUIDES.map((guide) => guide.path));
-    // Each card has its guide's own title.
+    expect(cards.map((a) => a.getAttribute('href'))).toEqual([...GUIDES.map((guide) => guide.path), '/advice']);
+    // Each card has its guide's own title, followed by Glaze advice inside Guides.
     expect(cards.map((a) => a.querySelector('h2')?.textContent?.trim())).toEqual([
       ...PAGES.map(([title]) => title),
       COURSE_TITLE,
-      TEACHING_TITLE
+      TEACHING_TITLE,
+      'Glaze advice'
     ]);
   });
 
@@ -177,14 +180,15 @@ describe('guides', () => {
     const heading = page.querySelector('#reference');
     expect(heading?.textContent?.trim()).toBe('Reference pages');
     const reference = [...page.querySelectorAll<HTMLAnchorElement>('.guide-cards:last-of-type .guide-card')];
-    expect(reference.map((a) => a.getAttribute('href'))).toEqual(['/cones', '/materials', '/famous-glazes']);
+    expect(reference.map((a) => a.getAttribute('href'))).toEqual(['/cones', '/materials', '/clays', '/famous-glazes']);
     expect(reference.map((a) => a.querySelector('h3')?.textContent?.trim())).toEqual([
       'Cone chart',
       'Standard materials',
+      'Standard clays',
       'Famous glazes'
     ]);
 
-    // A language the cone chart and materials are not translated into offers only the famous glazes.
+    // A language the cone chart and materials are not translated into still offers clays and famous glazes.
     TestBed.resetTestingModule();
     TestBed.configureTestingModule({
       providers: [
@@ -201,7 +205,7 @@ describe('guides', () => {
       [...germanPage.querySelectorAll<HTMLAnchorElement>('.guide-cards:last-of-type .guide-card')].map((a) =>
         a.getAttribute('href')
       )
-    ).toEqual(['/famous-glazes']);
+    ).toEqual(['/clays', '/famous-glazes']);
   });
 
   it('points the firing guide to the cone chart and the safety guides to the materials, in English', async () => {

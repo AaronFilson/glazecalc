@@ -18,6 +18,7 @@ import type { MaterialRecord, TryMaterial } from '../../../lib/recipe/index.js';
 import { liveLinks, type Link } from '../../lib/firing_links.ts';
 import { revOf } from '../../lib/record_rev.ts';
 import { allows, type Permission } from '../../lib/scopes.ts';
+import Clay from '../../models/clay.ts';
 import Firing from '../../models/firing.ts';
 import Material from '../../models/material.ts';
 import Note from '../../models/note.ts';
@@ -49,6 +50,8 @@ const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: 
 export const ACCOUNT_TOOLS: ReadonlySet<string> = new Set([
   'list_recipes',
   'get_recipe',
+  'list_clays',
+  'get_my_clay',
   'list_my_materials',
   'get_shelf',
   'match_with_what_i_have',
@@ -498,6 +501,97 @@ export const registerAccountTools = (server: McpServer, caller: Caller): void =>
               content: n.content,
               about: { kind: n.relatedCollection, id: n.relatedId }
             }))
+          });
+        })
+    );
+  }
+
+  if (may('clays:read')) {
+    server.registerTool(
+      'list_clays',
+      {
+        title: 'List my clays and clay bodies',
+        description:
+          'Lists the clay bodies, studio reclaim mixes, slips, and engobes saved in your Glazecalc account, newest first.',
+        inputSchema: z.object({
+          search: z.string().max(100).optional(),
+          ...pageArgs
+        }),
+        annotations: READ_ONLY
+      },
+      async ({ search, limit, offset }) =>
+        guarded(async () => {
+          const filter: Record<string, unknown> = { ownedBy: userId };
+          if (search) {
+            filter.$or = [
+              { name: containing(search) },
+              { manufacturer: containing(search) },
+              { bodyClass: containing(search) }
+            ];
+          }
+          const total = await Clay.countDocuments(filter);
+          const found = await Clay.find(filter)
+            .sort({ _id: -1 })
+            .skip(offset ?? 0)
+            .limit(limit ?? 25)
+            .lean();
+          return ok({
+            total,
+            clays: found.map((c) => ({
+              id: String(c._id),
+              rev: revOf(c),
+              name: c.name,
+              ...(c.kind && { kind: c.kind }),
+              ...(c.bodyClass && { bodyClass: c.bodyClass }),
+              ...(c.manufacturer && { manufacturer: c.manufacturer }),
+              ...(c.firedAt && { firedAt: firingOut(c.firedAt) }),
+              ...(c.sheet && { sheet: c.sheet }),
+              barsCount: Array.isArray(c.bars) ? c.bars.length : 0,
+              hasRecipe: Array.isArray(c.materials) && c.materials.length > 0
+            }))
+          });
+        })
+    );
+
+    server.registerTool(
+      'get_my_clay',
+      {
+        title: 'Get one of my clays',
+        description:
+          'Returns one of your saved clay bodies, slips, or engobes in full: physical sheet, SHAB test bars, targets, optional raw-material recipe, water/SG settings, and notes.',
+        inputSchema: z.object({ id: idArg }),
+        annotations: READ_ONLY
+      },
+      async ({ id }) =>
+        guarded(async () => {
+          const doc = await ownRecord(Clay, id, userId, 'clay');
+          const c = doc.toObject();
+          return ok({
+            id: String(c._id),
+            rev: revOf(c),
+            name: c.name,
+            ...(c.kind && { kind: c.kind }),
+            ...(c.bodyClass && { bodyClass: c.bodyClass }),
+            ...(c.forming && { forming: c.forming }),
+            ...(c.manufacturer && { manufacturer: c.manufacturer }),
+            ...(c.color && { color: c.color }),
+            ...(c.grog && { grog: c.grog }),
+            ...(c.highIronOrMn && { highIronOrMn: true }),
+            ...(c.firedAt && { firedAt: firingOut(c.firedAt) }),
+            ...(c.sheet && { sheet: c.sheet }),
+            ...(c.targets && { targets: c.targets }),
+            ...(Array.isArray(c.bars) && c.bars.length && { bars: c.bars }),
+            ...(Array.isArray(c.materials) &&
+              c.materials.length && {
+                materials: c.materials.map((m: { name?: string; amount?: string }) => ({
+                  name: m.name,
+                  amount: m.amount
+                }))
+              }),
+            ...(c.water && { water: c.water }),
+            ...(c.sgTarget !== undefined && { sgTarget: c.sgTarget }),
+            ...(Array.isArray(c.slipSteps) && c.slipSteps.length && { slipSteps: c.slipSteps }),
+            ...(textOf(c.notes) && { notes: textOf(c.notes) })
           });
         })
     );

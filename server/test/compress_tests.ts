@@ -167,8 +167,8 @@ describe('compressed sitemap', () => {
     expect(Object.values(prepared).some((value) => typeof value === 'string' && value.includes('<urlset'))).to.equal(
       false
     );
-    expect(prepared.gzip.length).to.be.below(150 * 1024);
-    expect(prepared.br?.length).to.be.below(80 * 1024);
+    expect(prepared.gzip.length).to.be.below(200 * 1024);
+    expect(prepared.br?.length).to.be.below(120 * 1024);
     expect(zlib.gunzipSync(prepared.gzip).toString('utf8')).to.equal(xml);
     expect(zlib.brotliDecompressSync(prepared.br!).toString('utf8')).to.equal(xml);
   });

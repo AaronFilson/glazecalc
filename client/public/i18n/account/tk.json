@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# resept} other {# resept}}",
       "materials": "{count, plural, one {# material} other {# material}}",
       "additives": "{count, plural, one {# goşant} other {# goşant}}",
+      "clays": "{count, plural, one {# toýun} other {# toýun}}",
       "firing": "{count, plural, one {# bişiriş ýazgysy} other {# bişiriş ýazgysy}}",
       "notes": "{count, plural, one {# depder ýazgysy} other {# depder ýazgysy}}",
       "advice": "{count, plural, one {# maslahat} other {# maslahat}}"

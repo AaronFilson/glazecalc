@@ -2,17 +2,30 @@ import { isPlatformBrowser } from '@angular/common';
 import { HttpClient, HttpErrorResponse } from '@angular/common/http';
 import { Component, OnInit, PLATFORM_ID, computed, inject, signal } from '@angular/core';
 import { Title } from '@angular/platform-browser';
-import { Router, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { firstValueFrom } from 'rxjs';
+import {
+  BODY_CLASSES,
+  FORMING_METHODS,
+  SHEET_FIELDS,
+  barResults,
+  bodyMakeup,
+  calculateBody,
+  optionLabel
+} from '../../../../lib/body';
+import { formatFormula } from '../../../../lib/chemistry';
 import { MaterialInput } from '../../../../lib/chemistry';
 import type { FiringBand } from '../../../../lib/recipe/limits';
 import { API_BASE } from '../../core/api-base';
 import { ApiResourceFactory } from '../../core/api-resource.service';
 import { AuthService } from '../../core/auth.service';
+import { ClayService } from '../../core/clay.service';
 import { errorMessage } from '../../core/error-message';
-import { Additive, Recipe } from '../../core/models';
+import { Additive, Clay, Recipe } from '../../core/models';
+import { PendingClayService } from '../../core/pending-clay.service';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
+import { clayFiringLabel } from '../clays/standard-clays';
 import { Busy } from '../../shared/busy';
 import { localDate } from '../../shared/dates';
 import { fixed } from '../../shared/format';
@@ -39,6 +52,14 @@ export interface SharedRecipe extends Pick<
   Recipe,
   'title' | 'date' | 'materials' | 'additives' | 'includeAdditives' | 'firedAt' | 'foodSurface' | 'coneResults'
 > {
+  recordKind?: 'recipe';
+  notes?: string[];
+  borrowed?: Array<Additive & { aliases?: string[] }>;
+}
+
+export interface SharedClay extends Omit<Clay, 'notes'> {
+  recordKind: 'clay';
+  title?: string;
   notes?: string[];
   borrowed?: Array<Additive & { aliases?: string[] }>;
 }
@@ -368,6 +389,171 @@ type View = 'recipe' | 'worked';
       <p class="shared-about no-print">
         {{ t('recipe.shared.about') }} <a routerLink="/">{{ t('recipe.shared.aboutLink') }}</a>
       </p>
+    } @else if (clay(); as sharedClay) {
+      <header class="page-header">
+        <p class="shared-kicker">{{ t('clay.shared.kicker') }}</p>
+        <h1 id="shared-title" tabindex="-1">
+          <bdi>{{ sharedClay.name }}</bdi>
+        </h1>
+        @if (sharedClay.date) {
+          <p class="shared-meta">{{ sharedClay.date | gcDate }}</p>
+        }
+        <p class="lead-text">{{ t('clay.shared.lead') }}</p>
+      </header>
+
+      <div class="shared-controls no-print">
+        <button type="button" class="btn btn-light border" (click)="print()">{{ t('recipe.print.print') }}</button>
+        <button
+          id="shared-open-clay"
+          type="button"
+          class="btn btn-primary"
+          [disabled]="opening.active()"
+          (click)="openClayInWorkspace()"
+        >
+          {{ t('clay.shared.openInMyClays') }}
+        </button>
+        @if (auth.shownSession()) {
+          <button
+            id="shared-save-clay-copy"
+            type="button"
+            class="btn btn-success"
+            [disabled]="savingCopy.active() || !!savedClayCopyId()"
+            (click)="saveClayCopy()"
+          >
+            {{ t('clay.shared.saveCopy') }}
+          </button>
+        }
+      </div>
+      @if (savedClayCopyId(); as copyId) {
+        <p class="small" role="status">
+          {{ t('clay.shared.savedCopy') }}
+          <a routerLink="/clay" [queryParams]="{ id: copyId }">{{ t('clay.shared.openSavedCopy') }}</a>
+        </p>
+      }
+      @if (actionProblem()) {
+        <p class="shared-problem" role="alert">{{ actionProblem() }}</p>
+      }
+
+      <article class="shared-sheet">
+        <dl class="shared-facts">
+          @if (sharedClay.bodyClass) {
+            <dt>{{ t('clay.fields.bodyClass') }}</dt>
+            <dd>{{ clayClassLabel(sharedClay) }}</dd>
+          }
+          @if (sharedClay.forming) {
+            <dt>{{ t('clay.fields.forming') }}</dt>
+            <dd>{{ clayFormingLabel(sharedClay) }}</dd>
+          }
+          @if (clayFiring(sharedClay); as cf) {
+            <dt>{{ t('clay.fields.firing') }}</dt>
+            <dd>{{ cf }}</dd>
+          }
+          @if (sharedClay.color) {
+            <dt>{{ t('clay.fields.color') }}</dt>
+            <dd>{{ sharedClay.color }}</dd>
+          }
+          @if (sharedClay.grog) {
+            <dt>{{ t('clay.fields.grog') }}</dt>
+            <dd>{{ sharedClay.grog }}</dd>
+          }
+          @for (row of sharedClaySheetRows(); track row.field) {
+            <dt>{{ row.label }}</dt>
+            <dd>{{ row.value }}</dd>
+          }
+        </dl>
+
+        @if ((sharedClay.bars || []).length) {
+          <section>
+            <h2 class="h5">{{ t('clay.shared.barsHeading') }}</h2>
+            <div class="shared-scroll">
+              <table class="shared-table">
+                <thead>
+                  <tr>
+                    <th scope="col">{{ t('clay.sheet.cone') }}</th>
+                    <th scope="col" class="num">{{ t('clay.sheet.totalShrinkage') }}</th>
+                    <th scope="col" class="num">{{ t('clay.sheet.absorption') }}</th>
+                    <th scope="col">{{ t('clay.fields.notes') }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (bar of sharedClay.bars || []; track $index) {
+                    @let res = clayBarResults(bar);
+                    <tr>
+                      <td>{{ bar.cone || '—' }}</td>
+                      <td class="num">
+                        {{ res.totalShrinkage !== undefined ? fixed(res.totalShrinkage, 2) + '%' : '—' }}
+                      </td>
+                      <td class="num">
+                        {{ res.absorption !== undefined ? fixed(res.absorption, 2) + '%' : '—' }}
+                      </td>
+                      <td>{{ bar.notes || '—' }}</td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+          </section>
+        }
+
+        @if ((sharedClay.materials || []).length) {
+          <section>
+            <h2 class="h5">{{ t('clay.workspace.materialsHeading') }}</h2>
+            <div class="shared-scroll">
+              <table class="shared-table">
+                <thead>
+                  <tr>
+                    <th scope="col">{{ t('clay.workspace.materialCol') }}</th>
+                    <th scope="col" class="num">{{ t('clay.workspace.partsCol') }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (line of sharedClay.materials || []; track $index) {
+                    <tr>
+                      <th scope="row">
+                        <bdi>{{ line.name }}</bdi>
+                      </th>
+                      <td class="num">{{ line.amount }}</td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+            @if (sharedClayChem(); as chem) {
+              <p class="small">
+                @for (row of chem.percent; track row[0]; let last = $last) {
+                  <span translate="no">{{ formatFormula(row[0]) }} {{ fixed(row[1], 1) }}%</span>
+                  @if (!last) {
+                    <span> · </span>
+                  }
+                }
+              </p>
+            }
+            @if (sharedClayMakeup(); as mk) {
+              <p class="small muted">
+                {{
+                  t('clay.workspace.makeupLine', {
+                    plastic: fixed(mk.plastic, 0),
+                    nonPlastic: fixed(mk.nonPlastic, 0),
+                    silica: fixed(mk.silica, 0)
+                  })
+                }}
+              </p>
+            }
+          </section>
+        }
+
+        @if ((sharedClay.notes || []).length) {
+          <section class="shared-notes">
+            <h2 class="h5">{{ t('clay.fields.notes') }}</h2>
+            @for (note of sharedClay.notes || []; track $index) {
+              <p>{{ note }}</p>
+            }
+          </section>
+        }
+      </article>
+      <p class="shared-about no-print">
+        {{ t('recipe.shared.about') }} <a routerLink="/">{{ t('recipe.shared.aboutLink') }}</a>
+      </p>
     } @else if (state() === 'gone') {
       <header class="page-header">
         <h1 id="shared-title" tabindex="-1">{{ t('recipe.shared.goneTitle') }}</h1>
@@ -584,12 +770,20 @@ export class SharedPage implements OnInit {
   private readonly apiBase = inject(API_BASE);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
   protected readonly auth = inject(AuthService);
+  private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly titleService = inject(Title);
   private readonly pendingRecipe = inject(PendingRecipeService);
+  private readonly pendingClay = inject(PendingClayService);
   private readonly recipesApi = inject(ApiResourceFactory).for<Recipe>('recipe');
+  private readonly claysApi = inject(ClayService);
 
   protected readonly recipe = signal<SharedRecipe | null>(null);
+  protected readonly clay = signal<SharedClay | null>(null);
+  protected readonly savedClayCopyId = signal<string | null>(null);
+  protected readonly formatFormula = formatFormula;
+  protected readonly clayBarResults = barResults;
+  protected readonly clayFiring = clayFiringLabel;
   protected readonly state = signal<'loading' | 'gone' | 'failed'>('loading');
   protected readonly problem = signal('');
   protected readonly view = signal<View>('recipe');
@@ -670,12 +864,19 @@ export class SharedPage implements OnInit {
       return;
     }
     this.state.set('loading');
+    const isClayKind = this.route.snapshot.queryParamMap.get('kind') === 'clay';
+    const endpoint = isClayKind ? '/shared/clay' : '/shared/recipe';
     try {
-      const recipe = await firstValueFrom(
-        this.http.get<SharedRecipe>(this.apiBase + '/shared/recipe', { headers: { 'X-Share-Secret': secret } })
+      const payload = await firstValueFrom(
+        this.http.get<SharedRecipe | SharedClay>(this.apiBase + endpoint, { headers: { 'X-Share-Secret': secret } })
       );
-      this.recipe.set({ ...recipe, materials: recipe.materials ?? [], additives: recipe.additives ?? [] });
-      this.titleService.setTitle(`${this.title()} - Glazecalc`);
+      if (payload.recordKind === 'clay') {
+        this.clay.set({ ...payload, materials: payload.materials ?? [], additives: payload.additives ?? [] });
+        this.titleService.setTitle(`${payload.name || translate('clay.shared.kicker')} - Glazecalc`);
+      } else {
+        this.recipe.set({ ...payload, materials: payload.materials ?? [], additives: payload.additives ?? [] });
+        this.titleService.setTitle(`${this.title()} - Glazecalc`);
+      }
     } catch (err) {
       if (err instanceof HttpErrorResponse && err.status === 404) {
         this.state.set('gone');
@@ -735,6 +936,91 @@ export class SharedPage implements OnInit {
         this.savedCopyId.set(created._id ?? null);
       } catch (err) {
         this.actionProblem.set(errorMessage(err, translate('recipe.page.saveFailed')));
+      }
+    });
+  }
+
+  protected readonly sharedClaySheetRows = computed(() => {
+    const sheet = this.clay()?.sheet;
+    if (!sheet) return [];
+    const out: Array<{ field: string; label: string; value: string }> = [];
+    for (const meta of SHEET_FIELDS) {
+      if (meta.field === 'fired') continue;
+      const raw = sheet[meta.field];
+      if (raw === undefined || raw === null || raw === '') continue;
+      out.push({
+        field: String(meta.field),
+        label: meta.label,
+        value: meta.unit ? `${raw} ${meta.unit}` : String(raw)
+      });
+    }
+    return out;
+  });
+
+  protected readonly sharedClayChem = computed(() => {
+    const mats = this.clay()?.materials ?? [];
+    if (!mats.length) return null;
+    try {
+      return calculateBody(mats.map((m) => ({ material: m, amount: Number(m.amount) || 0 })));
+    } catch {
+      return null;
+    }
+  });
+
+  protected readonly sharedClayMakeup = computed(() => {
+    const mats = this.clay()?.materials ?? [];
+    return mats.length ? bodyMakeup(mats.map((m) => ({ material: m, amount: m.amount }))) : null;
+  });
+
+  protected clayClassLabel(c: SharedClay): string {
+    return c.bodyClass ? optionLabel(BODY_CLASSES, c.bodyClass) : '';
+  }
+
+  protected clayFormingLabel(c: SharedClay): string {
+    return c.forming ? optionLabel(FORMING_METHODS, c.forming) : '';
+  }
+
+  private toDraftClay(): Clay | null {
+    const c = this.clay();
+    if (!c) return null;
+    const copy: Partial<SharedClay> = { ...c };
+    delete copy.recordKind;
+    delete copy.title;
+    delete copy.borrowed;
+    const { notes, ...rest } = copy;
+    return {
+      ...(rest as Clay),
+      date: localDate(),
+      ...(notes?.length ? { notes: notes.join('\n') } : {})
+    };
+  }
+
+  protected openClayInWorkspace(): Promise<void> {
+    return this.opening.run(async () => {
+      const draft = this.toDraftClay();
+      if (!draft) return;
+      this.actionProblem.set('');
+      try {
+        await this.auth.whenChecked();
+        if (!this.auth.hasSession()) await this.auth.startTrial();
+      } catch {
+        // Signed-in guard redirects to sign in if trial creation fails.
+      }
+      this.pendingClay.put(draft);
+      await this.router.navigateByUrl('/clay');
+    });
+  }
+
+  protected saveClayCopy(): Promise<void> {
+    return this.savingCopy.run(async () => {
+      const draft = this.toDraftClay();
+      if (!draft) return;
+      this.actionProblem.set('');
+      try {
+        const created = await this.claysApi.create(draft);
+        this.savedClayCopyId.set(created._id ?? null);
+      } catch (err) {
+        this.actionProblem.set(errorMessage(err, translate('clay.workspace.saveFailed')));
       }
     });
   }

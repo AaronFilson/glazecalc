@@ -402,6 +402,16 @@
         </p>
       }
     </details>
+    <gc-recipe-clay-fit
+      [firedAt]="firedAt()"
+      [foodSurface]="foodSurface()"
+      [(results)]="coneResults"
+      [myClays]="myClays()"
+      [allRecipes]="myRecipes()"
+      [currentRecipeId]="savedId()"
+      [analysis]="evaluation().analysis"
+      (pickerOpened)="ensureClaysLoaded()"
+    />
     @if (coneCardsShown()) {
       <gc-recipe-cone-cards
         [block]="firedAt()"

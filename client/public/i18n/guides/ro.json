@@ -34,6 +34,14 @@
       "title": "Arderea într-un cuptor simplu",
       "text": "Conurile, dispozitivele Kiln-Sitter și comutatoarele manuale, cu programe de ardere pentru biscuit și pentru glazură."
     },
+    "clayAndGlazeFit": {
+      "title": "Paste ceramice, vitrificare și compatibilitatea glazurii",
+      "text": "Contracția și dimensiunea capacelor, absorbția de apă și cănile care transpiră, transformarea cuarțului și argilele închise cu fier."
+    },
+    "advice": {
+      "title": "Sfaturi despre glazuri",
+      "text": "Note practice de atelier despre problemele frecvente ale glazurilor, plus spațiu pentru a salva propriile sfaturi când sunteți conectat."
+    },
     "learnWithJohnBritt": {
       "title": "Învățați cu cursul gratuit de glazuri al lui John Britt",
       "text": "Cursul lui video gratuit de pe YouTube, lecție cu lecție, cu ghidurile noastre de citit și exerciții de încercat în Glazecalc. În limba engleză."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Materii prime standard",
       "text": "Fiecare materie primă din bibliotecă cu analiza oxizilor, contribuția la formula Seger și pericolele ei."
+    },
+    "clays": {
+      "title": "Argile standard",
+      "text": "Paste ceramice comerciale și de referință cu contracția, absorbția de apă și intervalele de ardere publicate."
     },
     "famous": {
       "title": "Glazuri celebre",

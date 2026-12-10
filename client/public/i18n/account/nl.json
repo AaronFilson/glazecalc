@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# recept} other {# recepten}}",
       "materials": "{count, plural, one {# grondstof} other {# grondstoffen}}",
       "additives": "{count, plural, one {# toevoeging} other {# toevoegingen}}",
+      "clays": "{count, plural, one {# klei} other {# kleien}}",
       "firing": "{count, plural, one {# stookverslag} other {# stookverslagen}}",
       "notes": "{count, plural, one {# notitie} other {# notities}}",
       "advice": "{count, plural, one {# advies} other {# adviezen}}"

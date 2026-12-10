@@ -29,6 +29,10 @@
         "title": "Mga materyales",
         "text": "Idugang ang imong kaugalingong raw materials, gikan sa chemical formula o analysis sa supplier."
       },
+      "clay": {
+        "title": "Mga luwad ug clay body",
+        "text": "Subaya ang sinako nga mga luwad sa studio, pagkuyos, pagsulay sa pagpabukal, mga bara sa vitrification, mga resipe sa luwad ug mga casting slip."
+      },
       "additive": {
         "title": "Mga additive ug colorant",
         "text": "Tipigi ang mga colorant ug opacifier nga imong idugang sa ibabaw sa base glaze."
@@ -135,6 +139,7 @@
       "recipes": "Resipe",
       "materials": "Materyales",
       "additives": "Additive",
+      "clays": "Luwad",
       "notes": "Nota",
       "firing": "Log sa pagpaputok",
       "advice": "Tambag",

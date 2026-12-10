@@ -34,6 +34,14 @@
       "title": "Okwokya ekyoto eky’omu musingi",
       "text": "Cones, kiln sitters n’ebisumuluzo eby’emikono, n’enteekateeka z’okwokya bisque ne glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Amabumba g’ebibumbe, okufuuka endabirwamu n’okukwatagana kwa glaze",
+      "text": "Okufunyira n’obunene bw’ebisaanikira, okuyingiza amazzi n’ebikopo ebitonnya, okukyuka kwa quartz n’amabumba amaddugavu ag’ekyuma."
+    },
+    "advice": {
+      "title": "Amagezi ga glaze",
+      "text": "Ebiwandiiko by’omu kkolero ebikola ku bizibu bya glaze ebya bulijjo, wamu n’ekifo ky’okutereka amagezi go ng’oyingidde."
+    },
     "learnWithJohnBritt": {
       "title": "Yiga n’essomo lya glaze ery’obwereere erya John Britt",
       "text": "Essomo lye erya vidiyo ery’obwereere ku YouTube, ekitundu ku kitundu, wamu n’ebiragirira byaffe eby’okusoma n’okugezesa mu Glazecalc. Mu Lungereza."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Ebikozesebwa ebya bulijjo",
       "text": "Buli kikozesebwa mu tterekero n’okwekenneenya kwakyo okwa okisayidi, omugabo gw’enfomula y’obumu n’obulabe bwakyo."
+    },
+    "clays": {
+      "title": "Amabumba ag’omutindo",
+      "text": "Amabumba g’ebibumbe ag’amagoba n’ag’okujulizaako agalina okufunyira okwafulumizibwa, okuyingiza amazzi n’emitendera gy’okwokya."
     },
     "famous": {
       "title": "Glaze ezimanyiddwa ennyo",

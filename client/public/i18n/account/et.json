@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# retsept} other {# retsepti}}",
       "materials": "{count, plural, one {# tooraine} other {# toorainet}}",
       "additives": "{count, plural, one {# lisaaine} other {# lisaainet}}",
+      "clays": "{count, plural, one {# savi} other {# savi}}",
       "firing": "{count, plural, one {# põletuspäevik} other {# põletuspäevikut}}",
       "notes": "{count, plural, one {# märkmiku kirje} other {# märkmiku kirjet}}",
       "advice": "{count, plural, one {# nõuanne} other {# nõuannet}}"

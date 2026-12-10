@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# բաղադրատոմս} other {# բաղադրատոմս}}",
       "materials": "{count, plural, one {# նյութ} other {# նյութ}}",
       "additives": "{count, plural, one {# հավելանյութ} other {# հավելանյութ}}",
+      "clays": "{count, plural, one {# կավ} other {# կավ}}",
       "firing": "{count, plural, one {# թրծման մատյան} other {# թրծման մատյան}}",
       "notes": "{count, plural, one {# տետրի գրառում} other {# տետրի գրառում}}",
       "advice": "{count, plural, one {# խորհուրդ} other {# խորհուրդ}}"

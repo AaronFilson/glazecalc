@@ -29,6 +29,10 @@
         "title": "Materiallar",
         "text": "Himiki formuladan ýa-da üpjün edijiniň analizinden öz çig mallaryňyzy goşuň."
       },
+      "clay": {
+        "title": "Toýunlar we keramiki massalar",
+        "text": "Haltaly ussahana toýunlaryny, kiçelmäni, gaýnatma synaglaryny, aýnalaşma çybyklaryny, keramiki massa reseptlerini we guýma suwuk toýunlaryny yzarlaň."
+      },
       "additive": {
         "title": "Goşantlar we reňkleýjiler",
         "text": "Esasy syrçanyň üstüne goşýan reňkleýjileriňizi we öçürijileriňizi saklaň."
@@ -135,6 +139,7 @@
       "recipes": "Resept",
       "materials": "Material",
       "additives": "Goşant",
+      "clays": "Toýun",
       "notes": "Bellik",
       "firing": "Bişiriş ýazgysy",
       "advice": "Maslahat",

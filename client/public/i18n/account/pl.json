@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# receptura} few {# receptury} many {# receptur} other {# receptury}}",
       "materials": "{count, plural, one {# surowiec} few {# surowce} many {# surowców} other {# surowca}}",
       "additives": "{count, plural, one {# dodatek} few {# dodatki} many {# dodatków} other {# dodatku}}",
+      "clays": "{count, plural, one {# glina} few {# gliny} many {# glin} other {# gliny}}",
       "firing": "{count, plural, one {# dziennik wypału} few {# dzienniki wypałów} many {# dzienników wypałów} other {# dziennika wypałów}}",
       "notes": "{count, plural, one {# notatka w notatniku} few {# notatki w notatniku} many {# notatek w notatniku} other {# notatki w notatniku}}",
       "advice": "{count, plural, one {# porada} few {# porady} many {# porad} other {# porady}}"

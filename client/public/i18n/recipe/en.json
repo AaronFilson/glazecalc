@@ -767,6 +767,7 @@
     "drySgEmpty": "Only the dry weights need it; the water to add does not. Type it if you know it.",
     "drySgNeeded": "Type the SG of the dry materials to see the dry glaze in the bucket and the water for a new batch.",
     "estimate": {
+      "sheet": "An estimate, {sg}, from each material's data sheet. Change it if you know better.",
       "mineral": "An estimate, {sg}, from what each material is made of: the measured density of its mineral. Change it if you know better.",
       "kind": "An estimate, {sg}: feldspars and clays weigh about 2.6. Change it if you know better.",
       "glass": "An estimate, {sg}, worked out from the frits' oxides (they are glass). Change it if you know better.",

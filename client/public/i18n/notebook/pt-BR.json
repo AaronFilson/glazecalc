@@ -29,6 +29,10 @@
         "title": "Matérias-primas",
         "text": "Adicione matérias-primas suas, a partir de uma fórmula química ou da análise de um fornecedor."
       },
+      "clay": {
+        "title": "Argilas e massas cerâmicas",
+        "text": "Acompanhe argilas comerciais do ateliê, retração, testes de fervura, corpos de prova de vitrificação, receitas de massas e barbotinas de fundição."
+      },
       "additive": {
         "title": "Aditivos e corantes",
         "text": "Guarde os corantes e opacificantes que você adiciona sobre um esmalte-base."
@@ -135,6 +139,7 @@
       "recipes": "Receita",
       "materials": "Matéria-prima",
       "additives": "Aditivo",
+      "clays": "Argila",
       "notes": "Anotação",
       "firing": "Registro de queima",
       "advice": "Dica",

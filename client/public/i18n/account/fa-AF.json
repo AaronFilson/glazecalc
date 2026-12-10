@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# دستور} other {# دستور}}",
       "materials": "{count, plural, one {# ماده} other {# ماده}}",
       "additives": "{count, plural, one {# افزودنی} other {# افزودنی}}",
+      "clays": "{count, plural, one {# رس} other {# رس}}",
       "firing": "{count, plural, one {# گزارش پخت} other {# گزارش پخت}}",
       "notes": "{count, plural, one {# یادداشت} other {# یادداشت}}",
       "advice": "{count, plural, one {# توصیه} other {# توصیه}}"

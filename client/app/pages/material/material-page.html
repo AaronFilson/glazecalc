@@ -79,6 +79,21 @@
           <label for="related-to" class="form-label">{{ t('library.common.relatedTo') }}</label>
           <input id="related-to" type="text" name="relatedTo" class="form-control" [(ngModel)]="form.relatedTo" />
         </div>
+        <div>
+          <label for="material-class" class="form-label">{{ t('clay.materialSheet.classLabel') }}</label>
+          <select
+            id="material-class"
+            name="materialClass"
+            class="form-select"
+            [ngModel]="materialClass()"
+            (ngModelChange)="materialClass.set($event)"
+          >
+            <option value="">{{ t('clay.materialSheet.classNone') }}</option>
+            @for (mc of materialClasses; track mc.value) {
+              <option [value]="mc.value">{{ mc.label }}</option>
+            }
+          </select>
+        </div>
       </div>
       <div class="mb-3">
         <label for="notes" class="form-label">{{ t('library.common.notes') }}</label>
@@ -189,6 +204,94 @@
           </li>
         }
       </ul>
+      <details class="mb-3">
+        <summary>{{ t('clay.materialSheet.optionalSummary') }}</summary>
+        <div class="form-grid">
+          <div>
+            <label for="sheet-cone" class="form-label">{{ t('clay.materialSheet.cone') }}</label>
+            <input
+              id="sheet-cone"
+              type="text"
+              name="sheetCone"
+              class="form-control"
+              [ngModel]="sheetCone()"
+              (ngModelChange)="sheetCone.set($event)"
+            />
+          </div>
+          <div>
+            <label for="sheet-dry" class="form-label">{{ t('clay.materialSheet.dryingShrinkage') }}</label>
+            <input
+              id="sheet-dry"
+              type="text"
+              inputmode="decimal"
+              name="sheetDrying"
+              class="form-control"
+              [ngModel]="sheetDrying()"
+              (ngModelChange)="sheetDrying.set($event)"
+            />
+          </div>
+          <div>
+            <label for="sheet-fire" class="form-label">{{ t('clay.materialSheet.firingShrinkage') }}</label>
+            <input
+              id="sheet-fire"
+              type="text"
+              inputmode="decimal"
+              name="sheetFiring"
+              class="form-control"
+              [ngModel]="sheetFiring()"
+              (ngModelChange)="sheetFiring.set($event)"
+            />
+          </div>
+          <div>
+            <label for="sheet-total" class="form-label">{{ t('clay.materialSheet.totalShrinkage') }}</label>
+            <input
+              id="sheet-total"
+              type="text"
+              inputmode="decimal"
+              name="sheetTotal"
+              class="form-control"
+              [ngModel]="sheetTotal()"
+              (ngModelChange)="sheetTotal.set($event)"
+            />
+          </div>
+          <div>
+            <label for="sheet-abs" class="form-label">{{ t('clay.materialSheet.absorption') }}</label>
+            <input
+              id="sheet-abs"
+              type="text"
+              inputmode="decimal"
+              name="sheetAbsorption"
+              class="form-control"
+              [ngModel]="sheetAbsorption()"
+              (ngModelChange)="sheetAbsorption.set($event)"
+            />
+          </div>
+          <div>
+            <label for="sheet-plast" class="form-label">{{ t('clay.materialSheet.waterOfPlasticity') }}</label>
+            <input
+              id="sheet-plast"
+              type="text"
+              inputmode="decimal"
+              name="sheetPlasticity"
+              class="form-control"
+              [ngModel]="sheetPlasticity()"
+              (ngModelChange)="sheetPlasticity.set($event)"
+            />
+          </div>
+          <div>
+            <label for="sheet-dens" class="form-label">{{ t('clay.materialSheet.density') }}</label>
+            <input
+              id="sheet-dens"
+              type="text"
+              inputmode="decimal"
+              name="sheetDensity"
+              class="form-control"
+              [ngModel]="sheetDensity()"
+              (ngModelChange)="sheetDensity.set($event)"
+            />
+          </div>
+        </div>
+      </details>
       <button type="submit" class="btn btn-primary" [disabled]="saving.active()">
         {{ t('library.common.save') }}
       </button>

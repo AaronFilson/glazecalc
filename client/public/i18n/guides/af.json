@@ -34,6 +34,14 @@
       "title": "'n Eenvoudige oond bak",
       "text": "Kegels, kegelwagters en handskakelaars, met skedules vir biskwiet- en glasuurbakke."
     },
+    "clayAndGlazeFit": {
+      "title": "Kleiliggame, vitrifikasie en glasuurpassing",
+      "text": "Krimping en dekselgrootte, waterabsorpsie en bekers wat sweet, kwartsinversie en donker ysterkleie."
+    },
+    "advice": {
+      "title": "Glasuuradvies",
+      "text": "Praktiese ateljeenotas oor algemene glasuurprobleme, plus plek om jou eie wenke te stoor wanneer jy aangemeld is."
+    },
     "learnWithJohnBritt": {
       "title": "Leer met John Britt se gratis glasuurkursus",
       "text": "Sy gratis videokursus op YouTube, eenheid vir eenheid, met ons gidse om te lees en oefeninge om in Glazecalc te probeer. In Engels."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standaardgrondstowwe",
       "text": "Elke grondstof in die biblioteek met sy oksiedontleding, bydrae tot die Seger-formule en gevare."
+    },
+    "clays": {
+      "title": "Standaardkleie",
+      "text": "Kommersiële en verwysingskleiliggame met gepubliseerde krimping, waterabsorpsie en bakreekse."
     },
     "famous": {
       "title": "Bekende glasure",

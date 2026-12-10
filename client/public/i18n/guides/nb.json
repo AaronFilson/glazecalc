@@ -34,6 +34,14 @@
       "title": "Brenne en enkel keramikkovn",
       "text": "Kjegler, Kiln-Sitter og manuelle brytere, med brennkurver for råbrenning og glasurbrenning."
     },
+    "clayAndGlazeFit": {
+      "title": "Leirmasser, sintring og glasurtilpasning",
+      "text": "Svinn og lokkmål, vannabsorpsjon og lekkende krus, kvartssprang og mørke jernleirer."
+    },
+    "advice": {
+      "title": "Glasurråd",
+      "text": "Praktiske verkstednotater om vanlige glasurproblemer, pluss plass til å lagre dine egne tips når du er innlogget."
+    },
     "learnWithJohnBritt": {
       "title": "Lær med John Britts gratis glasurkurs",
       "text": "Hans gratis videokurs på YouTube, enhet for enhet, med veiledningene våre å lese og øvelser å prøve i Glazecalc. På engelsk."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standardråvarer",
       "text": "Hver råvare i biblioteket med oksidanalyse, bidrag til Segerformelen og farer."
+    },
+    "clays": {
+      "title": "Standardleirer",
+      "text": "Kommersielle leirmasser og referanseleirer med publisert svinn, vannabsorpsjon og brennspenn."
     },
     "famous": {
       "title": "Kjente glasurer",

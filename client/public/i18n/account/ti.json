@@ -222,6 +222,7 @@
       "recipes": "{count, plural, =1 {# ኣዘገጃጀት} one {# ኣዘገጃጀታት} other {# ኣዘገጃጀታት}}",
       "materials": "{count, plural, =1 {# ጥረ ነገር} one {# ጥረ ነገራት} other {# ጥረ ነገራት}}",
       "additives": "{count, plural, =1 {# ተወሳኺ ነገር} one {# ተወሰኽቲ ነገራት} other {# ተወሰኽቲ ነገራት}}",
+      "clays": "{count, plural, =1 {# ካይላ} one {# ካይላታት} other {# ካይላታት}}",
       "firing": "{count, plural, =1 {# ናይ ምቅጻል መዝገብ} one {# ናይ ምቅጻል መዛግብቲ} other {# ናይ ምቅጻል መዛግብቲ}}",
       "notes": "{count, plural, =1 {# መዘኻኸሪ ደብተር} one {# መዘኻኸሪታት ደብተር} other {# መዘኻኸሪታት ደብተር}}",
       "advice": "{count, plural, =1 {# ምኽሪ} one {# ምኽርታት} other {# ምኽርታት}}"

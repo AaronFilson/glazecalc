@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {kichocheo #} other {vichocheo #}}",
       "materials": "{count, plural, one {malighafi #} other {malighafi #}}",
       "additives": "{count, plural, one {kiongezi #} other {viongezi #}}",
+      "clays": "{count, plural, one {udongo #} other {udongo #}}",
       "firing": "{count, plural, one {kumbukumbu # ya kuchoma} other {kumbukumbu # za kuchoma}}",
       "notes": "{count, plural, one {maelezo # ya daftari} other {maelezo # ya daftari}}",
       "advice": "{count, plural, one {ushauri #} other {ushauri #}}"

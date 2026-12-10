@@ -767,6 +767,7 @@
     "drySgEmpty": "Seuls les poids secs en ont besoin, pas l’eau à ajouter. Saisissez-la si vous la connaissez.",
     "drySgNeeded": "Saisissez la densité des matières sèches pour voir l’émail sec contenu dans le seau et l’eau pour une nouvelle préparation.",
     "estimate": {
+      "sheet": "Une estimation, {sg}, tirée de la fiche technique de chaque matière. Modifiez-la si vous savez mieux.",
       "mineral": "Une estimation, {sg}, tirée de la composition de chaque matière : la densité mesurée de son minéral. Modifiez-la si vous savez mieux.",
       "kind": "Une estimation, {sg} : les feldspaths et les argiles ont une densité d’environ 2,6. Modifiez-la si vous savez mieux.",
       "glass": "Une estimation, {sg}, calculée à partir des oxydes des frittes (ce sont des verres). Modifiez-la si vous savez mieux.",

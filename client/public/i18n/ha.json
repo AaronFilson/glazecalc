@@ -39,7 +39,14 @@
     "materials": "Kayan glaze na yau da kullum: sinadarai da haɗari - Glazecalc",
     "materialInfo": "{name}: sinadaran oxide da haɗari - Glazecalc",
     "famousGlazes": "Shahararrun glaze - Glazecalc",
-    "famousGlaze": "Glaze ɗin {name} - Glazecalc"
+    "famousGlaze": "Glaze ɗin {name} - Glazecalc",
+    "clays": "Yumɓu na yau da kullum: raguwar girma, shanye ruwa da kewayon gasa - Glazecalc",
+    "clayInfo": "{name}: raguwar girma, shanye ruwa da TDS na yumɓu - Glazecalc",
+    "clay": "Yumɓu da nauʼikan yumɓu - Glazecalc",
+    "shrinkage": "Kalkuletar raguwar girman yumɓu da girman murfi - Glazecalc",
+    "vitrification": "Kalkuletar vitrification, shanye ruwa da SG na slip - Glazecalc",
+    "materialsCompare": "Kwatanta kayan aikin tukwane da yumɓu gefe da gefe - Glazecalc",
+    "clayAndGlazeFit": "Nauʼikan yumɓu, vitrification da dacewar glaze - Glazecalc"
   },
   "nav": {
     "skip": "Tsallaka zuwa abin da ke ciki",
@@ -54,6 +61,7 @@
     "notes": "Rubuce-rubuce",
     "advice": "Shawarwari",
     "guides": "Jagorori",
+    "clays": "Yumɓu",
     "about": "Game da mu",
     "account": "Asusu",
     "trialAccount": "Asusun gwaji",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} a cikin laburaren kayan glaze na Glazecalc: sinadaran oxide ɗinsa, gudummawarsa ga UMF, LOI da haɗari.",
     "famousGlazes": "Shahararrun glaze daga ko'ina a duniya: tsarin gargajiya ko nazarin tarihi na kowane glaze, UMF ɗinsa, da sigar da aka yi da kayan da ake sayarwa inda kuke.",
     "famousGlaze": "Glaze ɗin {name} ({native}): tsarinsa na gargajiya ko nazarin tarihi, gasa, UMF da majiyoyi, da sigar da aka yi da kayan da ake sayarwa inda kuke.",
+    "clays": "Yumɓun kasuwa da slip daga masanaʼantu a duniya: raguwar girma, shanye ruwa, kewayon gasa, faɗaɗawa saboda zafi da bayanan TDS.",
+    "clayInfo": "{name}: raguwar girma ta TDS, shanye ruwa, kewayon gasa da bayanan yumɓu a laburaren yumɓu na yau da kullum na Glazecalc.",
+    "shrinkage": "Kalkuletar raguwar girman yumɓu kyauta ga magina: canza girman ɗanye zuwa gasasshe, lissafa girman ginawa da murfi da tazara cikin sauƙi.",
+    "vitrification": "Duba vitrification na yumɓu da kofuna masu yoyo: lissafa shanye ruwan tafasa, raguwar SHAB, yawan ramukan ASTM C373 da SG na casting slip.",
+    "materialsCompare": "Kwatanta kayan aikin tukwane da yumɓu gefe da gefe: raguwar girma, shanye ruwa, taushi, girman ƙwaya, yawa, oxide da LOI daga takardun bayani.",
+    "clayAndGlazeFit": "Jagora cikin sauƙi kan raguwar yumɓu, vitrification, kofuna masu yoyo, gwajin BWIW da IWCT, da gasa yumɓu mai duhu mai ƙarfe ko manganese.",
     "imageAlt": "Tambarin Glazecalc da takensa, sinadaran glaze kyauta don maginan tukwane, kusa da hoton cone da aka gasa."
   },
   "notices": {

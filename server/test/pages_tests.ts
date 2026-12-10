@@ -23,8 +23,12 @@ import {
   withNonce
 } from '../lib/pages.ts';
 import {
+  CLAY_PAGES,
+  CLAY_TOOL_PAGES,
   FAMOUS_GLAZE_PAGES,
   PARTLY_TRANSLATED_PAGES,
+  clayLanguageOf,
+  clayScopeTranslated,
   englishOnlyIn,
   famousTranslatedIn,
   materialTranslatedIn
@@ -535,15 +539,21 @@ describe('pages in each language', () => {
     // A page with an id in its address (/connect/:uid) is one of ID_PAGES; the one route of the standard
     // materials' pages (/materials/:slug) stands for MATERIAL_PAGES, a page for each material in the data.
     const ofMaterials = '/materials/:slug';
+    const ofClays = '/clays/:slug';
     // Likewise /famous-glazes/:slug for FAMOUS_GLAZE_PAGES; the index is a page only once a glaze is published.
     const ofGlazes = '/famous-glazes/:slug';
     expect(pages).to.include(ofMaterials);
+    expect(pages).to.include(ofClays);
     expect(pages).to.include(ofGlazes);
     expect(
-      [...APP_PAGES].filter((page) => !MATERIAL_PAGES.includes(page) && !FAMOUS_GLAZE_PAGES.includes(page)).sort()
+      [...APP_PAGES]
+        .filter(
+          (page) => !MATERIAL_PAGES.includes(page) && !CLAY_PAGES.includes(page) && !FAMOUS_GLAZE_PAGES.includes(page)
+        )
+        .sort()
     ).to.eql(pages.filter((page) => !page.includes(':') && page !== '/famous-glazes').sort());
     expect(Object.keys(ID_PAGES).sort()).to.eql(
-      pages.filter((page) => page.includes(':') && page !== ofMaterials && page !== ofGlazes).sort()
+      pages.filter((page) => page.includes(':') && page !== ofMaterials && page !== ofClays && page !== ofGlazes).sort()
     );
   });
 
@@ -590,14 +600,42 @@ describe('pages in each language', () => {
     expect(two).to.include(
       '<url><loc>https://glazecalcapp.com/de/guides</loc><xhtml:link rel="alternate" hreflang="en" href="https://glazecalcapp.com/guides"/><xhtml:link rel="alternate" hreflang="de" href="https://glazecalcapp.com/de/guides"/><xhtml:link rel="alternate" hreflang="x-default" href="https://glazecalcapp.com/guides"/></url>'
     );
-    // Each public page once in each of the two languages, and a page in English only once, as a
-    // reference page is while German is not among the languages it is translated into.
-    // A guide translated into some languages only, none of them German, is listed in English alone too;
-    // so is a famous glaze's page in a language its text is not translated into (German's is).
+    // Each public page once in each of the two languages, except:
+    // - English-only, reference, material, partly-translated, untranslated famous, and untranslated clay tool pages (1×).
+    // - Native-language standard clay pages (/clays/:slug): 1× when their clay.lang is 'en' or 'de', 0× otherwise.
     const partly = Object.values(PARTLY_TRANSLATED_PAGES).filter((codes) => !codes.includes('de')).length;
     const famousOnce = FAMOUS_GLAZE_PAGES.filter((page) => !famousTranslatedIn(page, 'de')).length;
-    const once = ENGLISH_ONLY_PAGES.length + REFERENCE_PAGES.length + MATERIAL_PAGES.length + partly + famousOnce;
-    expect(two.match(/<url>/g)).to.have.length((PUBLIC_PAGES.length - once) * 2 + once);
+    const clayToolsOnce = clayScopeTranslated('de') ? 0 : CLAY_TOOL_PAGES.length;
+    const clayPagesIncluded = CLAY_PAGES.filter((page) => {
+      const lang = clayLanguageOf(page);
+      return lang === 'en' || lang === 'de';
+    }).length;
+    const nonClayPages = PUBLIC_PAGES.length - CLAY_PAGES.length;
+    const once =
+      ENGLISH_ONLY_PAGES.length + REFERENCE_PAGES.length + MATERIAL_PAGES.length + partly + famousOnce + clayToolsOnce;
+    expect(two.match(/<url>/g)).to.have.length((nonClayPages - once) * 2 + once + clayPagesIncluded);
+  });
+
+  it('indexes each standard clay page only in its native market language', () => {
+    const enClay = CLAY_PAGES.find((page) => clayLanguageOf(page) === 'en')!;
+    const deClay = CLAY_PAGES.find((page) => clayLanguageOf(page) === 'de')!;
+    expect(enClay).to.be.a('string');
+    expect(deClay).to.be.a('string');
+    expect(prerenderLanguages(enClay, ['en', 'de', 'ja'])).to.deep.equal(['en']);
+    expect(prerenderLanguages(deClay, ['en', 'de', 'ja'])).to.deep.equal(['de']);
+    expect(englishOnlyIn(deClay, 'de')).to.equal(false);
+    expect(englishOnlyIn(deClay, 'en')).to.equal(true);
+    const htmlOnWrongLang = pageHtml(
+      '<head><title>x</title></head><body></body>',
+      deClay,
+      SITE,
+      { title: 'Clay', description: 'Desc' },
+      ['en', 'de']
+    );
+    expect(htmlOnWrongLang).to.include(`rel="canonical" href="${SITE}/de${deClay}"`);
+    expect(htmlOnWrongLang).to.include('noindex');
+    expect(pageSources('/clays', 'en')).to.include('data/clays.ndjson');
+    expect(pageSources(deClay, 'de')).to.include('data/clays.ndjson');
   });
 
   it("gives each page the day what it says last changed, in its own language, and no date it doesn't have", () => {
@@ -1036,7 +1074,8 @@ describe('pages in each language', () => {
         );
         expect(map).not.to.include('/ja/cones');
         expect(map).to.include('<url><loc>https://glazecalcapp.com/de/materials/silica</loc>');
-        expect(map).not.to.include('/ja/materials/');
+        expect(map).not.to.include('/ja/materials</loc>');
+        for (const page of MATERIAL_PAGES) expect(map).not.to.include(`/ja${page}</loc>`);
         expect(map).to.include('<url><loc>https://glazecalcapp.com/ja/guides</loc>');
       });
     });
@@ -1266,7 +1305,7 @@ describe('search result descriptions', () => {
   // Search results cut a description at about 155-160 characters; every offered language's
   // non-parameterized meta.* descriptions stay within 160 codepoints.
   it('keeps meta descriptions to 160 characters across all languages and cone labels concise', () => {
-    const skip = new Set(['materialInfo', 'materialInfoLong', 'famousGlaze', 'imageAlt']);
+    const skip = new Set(['materialInfo', 'materialInfoLong', 'famousGlaze', 'clayInfo', 'imageAlt']);
     for (const { code } of languages.LANGUAGES) {
       const file = path.join(import.meta.dirname, '..', '..', 'client', 'public', 'i18n', code + '.json');
       if (!fs.existsSync(file)) continue;

@@ -29,6 +29,10 @@
         "title": "Surovine",
         "text": "Dodajte lastne surovine iz kemijske formule ali analize dobavitelja."
       },
+      "clay": {
+        "title": "Gline in mase",
+        "text": "Spremljajte kupljene delavniške gline, skrček, preskuse s kuhanjem, ploščice vitrifikacije, recepte za glinene mase in livne mase."
+      },
       "additive": {
         "title": "Dodatki in barvila",
         "text": "Hranite barvila in sredstva za motnost, ki jih dodajate k osnovni glazuri."
@@ -135,6 +139,7 @@
       "recipes": "Recept",
       "materials": "Surovina",
       "additives": "Dodatek",
+      "clays": "Glina",
       "notes": "Zapisek",
       "firing": "Dnevnik žganja",
       "advice": "Nasvet",

@@ -39,7 +39,14 @@
     "materials": "Standaard-glasuurgrondstowwe: ontleding en gevare - Glazecalc",
     "materialInfo": "{name}: oksiedontleding en gevare - Glazecalc",
     "famousGlazes": "Bekende glasure - Glazecalc",
-    "famousGlaze": "{name}-glasuur - Glazecalc"
+    "famousGlaze": "{name}-glasuur - Glazecalc",
+    "clays": "Standaardkleiliggame: krimping, absorpsie en bakreekse - Glazecalc",
+    "clayInfo": "{name}: kleiliggaamkrimping, absorpsie en TDS - Glazecalc",
+    "clay": "Kleie en kleiliggame - Glazecalc",
+    "shrinkage": "Kleikrimping- en dekselgrootte-sakrekenaar - Glazecalc",
+    "vitrification": "Kleivitrifikasie-, kookabsorpsie- en gietklei-SG-sakrekenaar - Glazecalc",
+    "materialsCompare": "Vergelyk keramiekgrondstowwe en kleie langs mekaar - Glazecalc",
+    "clayAndGlazeFit": "Kleiliggame, vitrifikasie en glasuurpassing - Glazecalc"
   },
   "nav": {
     "skip": "Spring na die inhoud",
@@ -54,6 +61,7 @@
     "notes": "Notas",
     "advice": "Advies",
     "guides": "Gidse",
+    "clays": "Kleie",
     "about": "Oor",
     "account": "Rekening",
     "trialAccount": "Proefrekening",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} in Glazecalc se standaardbiblioteek van glasuurgrondstowwe: sy oksiedontleding, bydrae tot die Seger-formule, gloeiverlies en gevare.",
     "famousGlazes": "Bekende glasure wêreldwyd: elke glasuur se tradisionele resep of historiese analise, Seger-formule (UMF) en 'n weergawe uit grondstowwe naby jou.",
     "famousGlaze": "{name}-glasuur ({native}): sy tradisionele resep of historiese analise, bak, Seger-formule (UMF) en bronne, en 'n weergawe uit die grondstowwe wat waar jy is verkoop word.",
+    "clays": "Kommersiële kleiliggame en glipkleie van vervaardigers wêreldwyd: krimping, waterabsorpsie, bakreekse, termiese uitsetting en primêre TDS-data.",
+    "clayInfo": "{name}: primêre TDS-krimping, waterabsorpsie, bakreeks en kleiliggaamnotas in Glazecalc se standaardkleibiblioteek.",
+    "shrinkage": "Gratis kleikrimping-sakrekenaar vir pottebakkers: skakel nat na gebakte mates om, bereken draaimates en deksels met randspeling maklik.",
+    "vitrification": "Kyk kleivitrifikasie en bekers wat sweet: bereken kookwaterabsorpsie, SHAB-krimping, ASTM C373-poreusheid, massadigtheid en gietklei-SG.",
+    "materialsCompare": "Vergelyk keramiekgrondstowwe en kleie langs mekaar: databladkrimping, absorpsie, plastisiteit, deeltjiegrootte, digtheid, oksiede en LOI.",
+    "clayAndGlazeFit": "Gids in gewone taal oor kleikrimping, vitrifikasie, bekers wat sweet, kook-ys-barstoetse (BWIW en IWCT) en die bak van donker ysterklei.",
     "imageAlt": "Die Glazecalc-logo en sy opskrif, gratis glasuurchemie vir pottebakkers, langs 'n foto van gebakte kegelpakkies."
   },
   "notices": {

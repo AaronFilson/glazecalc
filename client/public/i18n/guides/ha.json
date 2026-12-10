@@ -34,6 +34,14 @@
       "title": "Gasa a cikin kiln mai sauƙi",
       "text": "Cone, kiln sitter da maɓallan hannu, tare da jadawalin gasa bisque da gasa glaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Nauʼikan yumɓu, vitrification da dacewar glaze",
+      "text": "Raguwar girma da girman murfi, shanye ruwa da kofuna masu yoyo, sauyawar quartz da yumɓu mai duhu mai ƙarfe."
+    },
+    "advice": {
+      "title": "Shawarwarin glaze",
+      "text": "Bayanai masu amfani na ɗakin aiki kan matsalolin glaze na yau da kullum, tare da wurin ajiye shawarwarinku idan kun shiga."
+    },
     "learnWithJohnBritt": {
       "title": "Koyi da kwas ɗin glaze na kyauta na John Britt",
       "text": "Kwas ɗinsa na bidiyo kyauta a YouTube, darasi bayan darasi, tare da jagororinmu don karantawa da atisaye don gwadawa a Glazecalc. Da Turanci."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Kaya na yau da kullum",
       "text": "Kowane kaya a laburare tare da nazarin oxide ɗinsa, gudummawarsa ga unity formula da haɗarinsa."
+    },
+    "clays": {
+      "title": "Yumɓu na yau da kullum",
+      "text": "Nauʼikan yumɓu na kasuwa da na maʼauni masu raguwar girma, shanye ruwa da kewayon gasa da aka wallafa."
     },
     "famous": {
       "title": "Shahararrun glaze",

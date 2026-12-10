@@ -767,6 +767,7 @@
     "drySgEmpty": "Solo la necesitan los pesos en seco; el agua que hay que añadir, no. Escríbala si la conoce.",
     "drySgNeeded": "Escriba la densidad de los materiales secos para ver el esmalte seco que hay en el cubo y el agua para una tanda nueva.",
     "estimate": {
+      "sheet": "Una estimación, {sg}, a partir de la ficha técnica de cada material. Cámbiela si conoce un valor mejor.",
       "mineral": "Una estimación, {sg}, a partir de lo que compone cada material: la densidad medida de su mineral. Cámbiela si conoce un valor mejor.",
       "kind": "Una estimación, {sg}: los feldespatos y las arcillas tienen una densidad de unos 2,6. Cámbiela si conoce un valor mejor.",
       "glass": "Una estimación, {sg}, calculada a partir de los óxidos de las fritas (son vidrio). Cámbiela si conoce un valor mejor.",

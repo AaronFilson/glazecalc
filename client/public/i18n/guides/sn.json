@@ -34,6 +34,14 @@
       "title": "Kupisa kiln yakareruka",
       "text": "Cone, kiln sitter nemaswitch emaoko, nezvirongwa zvekupisa bisque neglaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Mhando dzedongo, vitrification nekuenderana kweglaze",
+      "text": "Kudzikira nekuyera chivharo, kunwa mvura nemakapu anobuda mvura, quartz inversion nemadongo madema ane iron."
+    },
+    "advice": {
+      "title": "Zano yeglaze",
+      "text": "Manotsi ekushandisa mustudio pamatambudziko akajairika eglaze, pamwe nenzvimbo yekuchengeta mazano ako paunenge wakapinda."
+    },
     "learnWithJohnBritt": {
       "title": "Dzidza nekosi yemahara ye glaze yaJohn Britt",
       "text": "Kosi yake yemahara yemavhidhiyo paYouTube, yunit neyunit, nenhungamiro dzedu dzekuverenga nemabasa ekuedza muGlazecalc. Iri muChirungu."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standard materials",
       "text": "Chinhu chimwe nechimwe muraibhurari, nekuongorora kwayo kwe oxide, mugove wacho mu unity formula, nengozi dzacho."
+    },
+    "clays": {
+      "title": "Madongo akajairwa",
+      "text": "Mhando dzedongo dzekutengesa nedzereference dzine kudzikira kwakabudiswa, kunwa mvura nehuwandu hwekupisa."
     },
     "famous": {
       "title": "Famous glazes",

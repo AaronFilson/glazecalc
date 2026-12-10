@@ -767,6 +767,7 @@
     "drySgEmpty": "Faqat quruq ogʻirliklar uchun kerak; qoʻshiladigan suv uchun emas. Agar bilsangiz, kiriting.",
     "drySgNeeded": "Chelakdagi quruq sirni va yangi qorishma uchun suvni koʻrish uchun quruq materiallarning SG sini kiriting.",
     "estimate": {
+      "sheet": "Har bir materialning texnik pasportidan olingan taxminiy baho, {sg}. Agar aniqrogʻini bilsangiz, oʻzgartiring.",
       "mineral": "Har bir material nimadan tuzilganiga koʻra taxminiy baho, {sg}: uning mineralining oʻlchangan zichligi. Agar aniqrogʻini bilsangiz, oʻzgartiring.",
       "kind": "Taxminiy baho, {sg}: dala shpatlari va gillarning ogʻirligi taxminan 2,6 atrofida. Agar aniqrogʻini bilsangiz, oʻzgartiring.",
       "glass": "Frittalarning oksidlaridan hisoblab chiqilgan taxminiy baho, {sg} (ular shisha). Agar aniqrogʻini bilsangiz, oʻzgartiring.",

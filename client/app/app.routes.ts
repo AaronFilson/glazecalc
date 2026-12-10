@@ -4,6 +4,7 @@ import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { askBeforeLeaving } from './core/leave.guard';
 import { signInThenBackGuard, signedInGuard, visitorsOnlyGuard } from './core/signed-in.guard';
 import { scopeTranslations } from './i18n/provide-i18n';
+import { clayDescriptionSummaryResolver, clayList, clayOf, clayTitleParams, knownClay } from './pages/clays/clay-route';
 import {
   anyFamousGlaze,
   famousGlazeList,
@@ -104,6 +105,18 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/guides/guide-page').then((m) => m.GuidePage)
   },
   {
+    path: 'guides/clay-and-glaze-fit',
+    title: marker('titles.clayAndGlazeFit'),
+    providers: [provideTranslocoScope('guides')],
+    data: {
+      description: marker('meta.clayAndGlazeFit'),
+      guide: 'clay-and-glaze-fit',
+      related: ['clays', 'cones', 'materials']
+    },
+    resolve: { messages: scopeTranslations, text: guideText },
+    loadComponent: () => import('./pages/guides/guide-page').then((m) => m.GuidePage)
+  },
+  {
     // In English only (lib/pages.js, ENGLISH_ONLY_PAGES): every language shows the English.
     path: 'guides/learn-with-john-britt',
     title: marker('titles.learnWithJohnBritt'),
@@ -144,6 +157,45 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/materials/cones-page').then((m) => m.ConesPage)
   },
   {
+    path: 'shrinkage',
+    title: marker('titles.shrinkage'),
+    data: { description: marker('meta.shrinkage') },
+    providers: [provideTranslocoScope('clay')],
+    resolve: { messages: scopeTranslations },
+    loadComponent: () => import('./pages/clays/shrinkage-page').then((m) => m.ShrinkagePage)
+  },
+  {
+    path: 'vitrification',
+    title: marker('titles.vitrification'),
+    data: { description: marker('meta.vitrification') },
+    providers: [provideTranslocoScope('clay')],
+    resolve: { messages: scopeTranslations },
+    loadComponent: () => import('./pages/clays/vitrification-page').then((m) => m.VitrificationPage)
+  },
+  {
+    path: 'clays',
+    pathMatch: 'full',
+    title: marker('titles.clays'),
+    data: { description: marker('meta.clays') },
+    providers: [provideTranslocoScope('clay')],
+    resolve: { messages: scopeTranslations, clays: clayList },
+    loadComponent: () => import('./pages/clays/clays-page').then((m) => m.ClaysPage)
+  },
+  {
+    path: 'clays/:slug',
+    title: marker('titles.clayInfo'),
+    canMatch: [knownClay],
+    data: { description: marker('meta.clayInfo') },
+    providers: [provideTranslocoScope('clay')],
+    resolve: {
+      messages: scopeTranslations,
+      clay: clayOf,
+      titleParams: clayTitleParams,
+      descriptionSummary: clayDescriptionSummaryResolver
+    },
+    loadComponent: () => import('./pages/clays/clay-info-page').then((m) => m.ClayInfoPage)
+  },
+  {
     path: 'materials',
     pathMatch: 'full',
     title: marker('titles.materials'),
@@ -153,12 +205,22 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/materials/materials-page').then((m) => m.MaterialsPage)
   },
   {
+    // Must appear before materials/:slug so "compare" is not matched as a material slug.
+    path: 'materials/compare',
+    pathMatch: 'full',
+    title: marker('titles.materialsCompare'),
+    data: { description: marker('meta.materialsCompare') },
+    providers: [provideTranslocoScope('clay', 'reference')],
+    resolve: { messages: scopeTranslations },
+    loadComponent: () => import('./pages/materials/material-compare-page').then((m) => m.MaterialComparePage)
+  },
+  {
     // An address that is no standard material's falls through to the not-found page (canMatch).
     path: 'materials/:slug',
     title: marker('titles.materialInfo'),
     canMatch: [knownMaterial],
     data: { descriptionFallback: marker('meta.materialInfo') },
-    providers: [provideTranslocoScope('reference')],
+    providers: [provideTranslocoScope('reference', 'clay')],
     resolve: {
       messages: scopeTranslations,
       words: materialWords,
@@ -265,7 +327,7 @@ export const routes: Routes = [
   {
     path: 'shared',
     title: marker('titles.shared'),
-    providers: [provideTranslocoScope('recipe', 'records')],
+    providers: [provideTranslocoScope('recipe', 'records', 'clay')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/shared/shared-page').then((m) => m.SharedPage)
   },
@@ -280,12 +342,21 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/home/home-page').then((m) => m.HomePage)
   },
   {
+    path: 'clay',
+    title: marker('titles.clay'),
+    canActivate: [signedInGuard],
+    canDeactivate: [askBeforeLeaving],
+    providers: [provideTranslocoScope('clay', 'recipe', 'records', 'notebook')],
+    resolve: { messages: scopeTranslations },
+    loadComponent: () => import('./pages/clay/clay-page').then((m) => m.ClayPage)
+  },
+  {
     path: 'recipe',
     title: marker('titles.recipe'),
     canActivate: [signedInGuard],
     // Changes not saved are asked about first.
     canDeactivate: [askBeforeLeaving],
-    providers: [provideTranslocoScope('recipe', 'records', 'site')],
+    providers: [provideTranslocoScope('recipe', 'records', 'site', 'clay')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/recipe/recipe-page').then((m) => m.RecipePage)
   },
@@ -293,7 +364,7 @@ export const routes: Routes = [
     path: 'import',
     title: marker('titles.import'),
     canActivate: [signedInGuard],
-    providers: [provideTranslocoScope('recipe', 'records')],
+    providers: [provideTranslocoScope('recipe', 'records', 'clay')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/import/import-page').then((m) => m.ImportPage)
   },
@@ -301,7 +372,7 @@ export const routes: Routes = [
     path: 'blends',
     title: marker('titles.blends'),
     canActivate: [signedInGuard],
-    providers: [provideTranslocoScope('recipe', 'records')],
+    providers: [provideTranslocoScope('recipe', 'records', 'clay')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/blends/blends-page').then((m) => m.BlendsPage)
   },
@@ -318,7 +389,7 @@ export const routes: Routes = [
     path: 'material',
     title: marker('titles.material'),
     canActivate: [signedInGuard],
-    providers: [provideTranslocoScope('library', 'records')],
+    providers: [provideTranslocoScope('library', 'records', 'clay')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/material/material-page').then((m) => m.MaterialPage)
   },
@@ -334,7 +405,7 @@ export const routes: Routes = [
     path: 'firing',
     title: marker('titles.firingLogs'),
     canActivate: [signedInGuard],
-    providers: [provideTranslocoScope('notebook')],
+    providers: [provideTranslocoScope('notebook', 'clay')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/firing/firing-page').then((m) => m.FiringPage)
   },

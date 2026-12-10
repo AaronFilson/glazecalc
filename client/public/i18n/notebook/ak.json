@@ -29,6 +29,10 @@
         "title": "Nneɛma",
         "text": "Fa w’ankasa nneɛma mono ka ho, firi chemical formula anaa ɔtɔnfoɔ nhwehwɛmu mu."
       },
+      "clay": {
+        "title": "Dɔteɛ ne dɔteɛ ahodoɔ",
+        "text": "Di adwumayɛ-bea kotokuo dɔteɛ, ntwetweɛ, nsuo-noa sɔhwɛ, vitrification bars, dɔteɛ recipes ne casting slips akyi."
+      },
       "additive": {
         "title": "Nneɛma nka-ho ne ahosuo",
         "text": "Kora colorants ne opacifiers a wode ka base glaze atifi."
@@ -135,6 +139,7 @@
       "recipes": "Recipe",
       "materials": "Adeɛ",
       "additives": "Adeɛ nka-ho",
+      "clays": "Dɔteɛ",
       "notes": "Nsɛm",
       "firing": "Ogya-hye krataa",
       "advice": "Afotusɛm",

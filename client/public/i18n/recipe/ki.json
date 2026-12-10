@@ -767,6 +767,7 @@
     "drySgEmpty": "O ũritũ mũũmũ tu ũmĩbataraga; maaĩ ma kuongerera matibataraga. Mĩandĩke angĩkorwo nĩũmĩũĩ.",
     "drySgNeeded": "Andĩka SG ya indo njũmũ nĩguo wone glaze njũmũ thĩinĩ wa ndoo na maaĩ ma gĩthimi kĩerũ.",
     "estimate": {
+      "sheet": "Gĩthimi gĩa gwĩciria, {sg}, kuuma karatacĩ-inĩ ka ũhoro wa o kĩndũ. Kĩgarũre angĩkorwo nĩũũĩ wega makĩria.",
       "mineral": "Gĩthimi gĩa gwĩciria, {sg}, kuuma kĩrĩa o kĩndũ gĩthondeketwo nakĩo: ũritũ mũthime wa mahiga makĩo. Kĩgarũre angĩkorwo nĩũũĩ wega makĩria.",
       "kind": "Gĩthimi gĩa gwĩciria, {sg}: feldspar na marĩũmba irituhaga hakuhĩ 2.6. Kĩgarũre angĩkorwo nĩũũĩ wega makĩria.",
       "glass": "Gĩthimi gĩa gwĩciria, {sg}, gĩtarĩtwo kuuma oxide cia frit (nĩ gĩcicio). Kĩgarũre angĩkorwo nĩũũĩ wega makĩria.",

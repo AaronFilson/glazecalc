@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# riċetta} two {# riċetti} few {# riċetti} many {#-il riċetta} other {# riċetta}}",
       "materials": "{count, plural, one {# materjal} two {# materjali} few {# materjali} many {#-il materjal} other {# materjal}}",
       "additives": "{count, plural, one {# addittiv} two {# addittivi} few {# addittivi} many {#-il addittiv} other {# addittiv}}",
+      "clays": "{count, plural, one {# tip ta’ tafal} two {# tipi ta’ tafal} few {# tipi ta’ tafal} many {#-il tip ta’ tafal} other {# tip ta’ tafal}}",
       "firing": "{count, plural, one {# reġistru tal-ħami} two {# reġistri tal-ħami} few {# reġistri tal-ħami} many {#-il reġistru tal-ħami} other {# reġistru tal-ħami}}",
       "notes": "{count, plural, one {# nota} two {# noti} few {# noti} many {#-il nota} other {# nota}}",
       "advice": "{count, plural, one {# parir} two {# pariri} few {# pariri} many {#-il parir} other {# parir}}"

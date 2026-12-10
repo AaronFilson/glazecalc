@@ -34,6 +34,14 @@
       "title": "Fandoroana lafaoro tsotra",
       "text": "Kôna, kiln sitter ary bokotra tanana, miaraka amin’ny fandaharam-potoana fandoroana voalohany sy fandoroana émail."
     },
+    "clayAndGlazeFit": {
+      "title": "Fangaron-tanimanga, vitrification ary fifanarahana émail",
+      "text": "Fihenana sy haben’ny sarony, fitrohana rano sy kaopy mivoaka rano, fiovan’ny quartz ary tanimanga maizina misy vy."
+    },
+    "advice": {
+      "title": "Torohevitra momba ny émail",
+      "text": "Naotin’ny atrikasa azo ampiharina momba ny olan’ny émail mahazatra, miampy toerana hitahirizana ny torohevitrao manokana rehefa miditra ianao."
+    },
     "learnWithJohnBritt": {
       "title": "Mianara amin’ny fiofanana émail maimaim-poana nataon’i John Britt",
       "text": "Ny fiofanany maimaim-poana amin’ny lahatsary ao amin’ny YouTube, isaky ny toko, miaraka amin’ny torolalanay vakiana sy fampiharana andramana ao amin’ny Glazecalc. Amin’ny teny anglisy."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Akora mahazatra",
       "text": "Ny akora tsirairay ao amin’ny tahiry miaraka amin’ny famakafakana ôksida, ny anjara biriky amin’ny raikipohy UMF ary ny loza."
+    },
+    "clays": {
+      "title": "Tanimanga mahazatra",
+      "text": "Fangaron-tanimanga ara-barotra sy fanondroana miaraka amin’ny fihenana, fitrohana rano ary elanelan’ny fandoroana navoaka."
     },
     "famous": {
       "title": "Émail malaza",

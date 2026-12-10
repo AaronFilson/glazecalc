@@ -15,14 +15,14 @@ const WAIT = 'Please wait a few minutes and try again.';
 
 /** A kind of record, by the label its routes send (server/routes/records.ts): one, and several. */
 const ONE =
-  'additive {additive} advice {advice} firing {firing} material {material} note {note} recipe {recipe} trash {trash} other {record}';
+  'additive {additive} advice {advice} clay {clay} firing {firing} material {material} note {note} recipe {recipe} trash {trash} other {record}';
 /** A sign-in provider (server/lib/oauth.ts), by its id: brand names, kept as they are. */
 const PROVIDER = '{provider, select, google {Google} github {GitHub} microsoft {Microsoft} other {the provider}}';
 /** A kind of record in a change waiting for approval, by its label. */
 const KIND =
-  '{kind, select, additive {additive} advice {piece of advice} firing {firing log} material {material} note {notebook entry} recipe {recipe} other {record}}';
+  '{kind, select, additive {additive} advice {piece of advice} clay {clay} firing {firing log} material {material} note {notebook entry} recipe {recipe} other {record}}';
 const MANY =
-  'additive {additives} advice {pieces of advice} firing {firing logs} material {materials} note {notes} recipe {recipes} trash {items in the trash} other {records}';
+  'additive {additives} advice {pieces of advice} clay {clays} firing {firing logs} material {materials} note {notes} recipe {recipes} trash {items in the trash} other {records}';
 
 export const MESSAGES = {
   // Accounts and signing in.

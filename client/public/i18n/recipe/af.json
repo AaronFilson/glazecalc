@@ -767,6 +767,7 @@
     "drySgEmpty": "Net die droë gewigte het dit nodig; die water om by te voeg nie. Tik dit in as jy dit weet.",
     "drySgNeeded": "Tik die SG van die droë grondstowwe in om die droë glasuur in die emmer en die water vir 'n nuwe mengsel te sien.",
     "estimate": {
+      "sheet": "'n Skatting, {sg}, uit elke grondstof se datablad. Verander dit as jy beter weet.",
       "mineral": "'n Skatting, {sg}, uit waarvan elke grondstof gemaak is: die gemete digtheid van sy mineraal. Verander dit as jy beter weet.",
       "kind": "'n Skatting, {sg}: veldspate en klei weeg ongeveer 2,6. Verander dit as jy beter weet.",
       "glass": "'n Skatting, {sg}, uitgewerk uit die frits se oksiede (hulle is glas). Verander dit as jy beter weet.",

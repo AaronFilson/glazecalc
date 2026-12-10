@@ -39,7 +39,14 @@
     "materials": "표준 유약 원료: 분석값과 위험성 - Glazecalc",
     "materialInfo": "{name}: 산화물 분석과 위험성 - Glazecalc",
     "famousGlazes": "유명한 유약 - Glazecalc",
-    "famousGlaze": "{name} 유약 - Glazecalc"
+    "famousGlaze": "{name} 유약 - Glazecalc",
+    "clays": "표준 점토 소지: 수축률, 흡수율 및 소성 범위 - Glazecalc",
+    "clayInfo": "{name}: 점토 소지 수축률, 흡수율 및 기술 자료 - Glazecalc",
+    "clay": "점토와 소지 - Glazecalc",
+    "shrinkage": "점토 수축률 및 뚜껑 치수 계산기 - Glazecalc",
+    "vitrification": "점토 소결, 끓임 흡수율 및 슬립 비중 계산기 - Glazecalc",
+    "materialsCompare": "도자기 원료와 점토 나란히 비교 - Glazecalc",
+    "clayAndGlazeFit": "점토 소지, 유리화(소결), 유약과 소지의 적합 - Glazecalc"
   },
   "nav": {
     "skip": "본문으로 건너뛰기",
@@ -54,6 +61,7 @@
     "notes": "메모",
     "advice": "조언",
     "guides": "가이드",
+    "clays": "점토",
     "about": "소개",
     "account": "계정",
     "trialAccount": "체험 계정",
@@ -214,6 +222,12 @@
     "materialInfoLong": "Glazecalc 유약 원료 표준 라이브러리의 {name}: 산화물 분석, 제게르식 기여값, 강열감량, 위험성.",
     "famousGlazes": "청자유·시노유·오리베유 등 세계의 유명한 도자기 유약입니다. 전통 배합비와 역사적 화학 분석값, 제게르식(UMF), 지역 원료로 재현한 레시피를 소개합니다.",
     "famousGlaze": "{name}({native}) 유약: 전통 레시피나 역사적 분석값, 소성, 제게르식과 출처, 그리고 사는 곳에서 파는 원료로 만든 버전.",
+    "clays": "전 세계 제조사의 시판 점토 소지와 슬립: 수축률, 흡수율, 소성 범위, 열팽창 및 원문 기술 자료(TDS) 데이터.",
+    "clayInfo": "{name}: Glazecalc 표준 점토 라이브러리의 원문 기술 자료 수축률, 흡수율, 소성 범위 및 소지 메모.",
+    "shrinkage": "도예가를 위한 무료 점토 수축률 계산기: 성형 치수와 소성 후 치수를 변환하고 물레 성형 치수와 뚜껑 턱 여유를 쉽게 계산합니다.",
+    "vitrification": "점토 소결과 머그잔 물 스밈을 확인하세요: 끓임 흡수율, SHAB 수축률, ASTM C373 기공률, 부피 밀도 및 주입용 슬립 비중을 계산합니다.",
+    "materialsCompare": "도자기 원료와 점토를 나란히 비교하세요: 기술 자료 수축률, 흡수율, 가소성, 입도, 밀도, 산화물 및 소성 전 강열감량(LOI).",
+    "clayAndGlazeFit": "점토 수축, 유리화(소결), 물이 스미는 머그잔, 끓는 물·얼음물 빙렬 시험(BWIW와 IWCT), 철과 망간이 많은 흑토 소성을 알기 쉽게 정리한 가이드.",
     "imageAlt": "Glazecalc 로고와 제목 '도예가를 위한 무료 유약 화학', 그 옆에 소성한 콘 팩 사진."
   },
   "notices": {

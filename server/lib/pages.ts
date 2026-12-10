@@ -16,10 +16,12 @@
 import languages from '../../lib/regions/languages.js';
 import type { Language } from '../../lib/regions/languages.js';
 import {
+  CLAY_PAGES,
   ENGLISH_ONLY_PAGES,
   MATERIAL_PAGES,
   PUBLIC_PAGES,
   REFERENCE_PAGES,
+  clayLanguageOf,
   englishOnlyIn,
   prerenderLanguages,
   prerenderedFile
@@ -28,7 +30,7 @@ import { ogImageFile } from '../../lib/og-images.js';
 import { dateKey, pageDates } from '../../lib/page-dates.js';
 import { labelShown } from './site.ts';
 
-export { ENGLISH_ONLY_PAGES, MATERIAL_PAGES, PUBLIC_PAGES, REFERENCE_PAGES, prerenderLanguages };
+export { CLAY_PAGES, ENGLISH_ONLY_PAGES, MATERIAL_PAGES, PUBLIC_PAGES, REFERENCE_PAGES, prerenderLanguages };
 
 /**
  * Pages that anyone can open but no search engine may index, nor any Referer
@@ -94,6 +96,7 @@ export const APP_PAGES = [
   '/confirm-email',
   '/home',
   '/recipe',
+  '/clay',
   '/import',
   '/blends',
   '/solve',
@@ -277,12 +280,14 @@ export function pageHtml(
     head.push('<meta name="referrer" content="no-referrer" />');
   }
   const englishOnly = listed && isEnglishOnlyPage(pathname, reference);
+  const canonicalLang = clayLanguageOf(page) ?? 'en';
   // The languages this page is offered in: the live ones, or for a reference page those translated.
   const offered = offeredIn(page, live, reference);
   if (englishOnly) {
-    // One page, in English, at one address: each language's copy points to it and stays out of the index.
-    head.push(`<link rel="canonical" href="${attribute(addressIn(site, 'en', page))}" />`);
-    if (code !== 'en' || !live.includes(code)) head.push('<meta name="robots" content="noindex" />');
+    // One page, in its canonical language (English, or a standard clay's native market language):
+    // every other language's copy points to it and stays out of the index.
+    head.push(`<link rel="canonical" href="${attribute(addressIn(site, canonicalLang, page))}" />`);
+    if (code !== canonicalLang || !live.includes(code)) head.push('<meta name="robots" content="noindex" />');
   } else if (listed) {
     head.push(`<link rel="canonical" href="${attribute(here)}" />`);
     if (!live.includes(code)) {
@@ -295,7 +300,7 @@ export function pageHtml(
     }
   }
   // Link previews read these; og:locale:alternate lists the other languages offered.
-  if (englishOnly && code === 'en' && live.includes(code)) {
+  if (englishOnly && code === canonicalLang && live.includes(code)) {
     head.push(`<meta property="og:locale" content="${ogLocale(code)}" />`);
   } else if (listed && !englishOnly && live.includes(code)) {
     const locale = ogLocale(code);
@@ -321,14 +326,16 @@ export function pageHtml(
     out = put(out, /(<meta\s+name="description"\s+content=")[^"]*(")/, text.description);
     out = put(out, /(<meta\s+property="og:description"\s+content=")[^"]*(")/, text.description);
   }
-  // The preview image in the page's language (scripts/og-images.mjs): the English for a language not offered
-  // yet, and for a page in English only, whose one address for search engines is the English.
-  const useEnglishImage = !live.includes(code) || englishOnly;
-  const image = site + '/' + ogImageFile(useEnglishImage ? 'en' : code);
+  // The preview image in the page's language (scripts/og-images.mjs): the canonical language's for a
+  // language not offered yet, or for a single-language page viewed in another language.
+  const useCanonicalImage = !live.includes(code) || englishOnly;
+  const image = site + '/' + ogImageFile(useCanonicalImage ? canonicalLang : code);
   out = put(out, /(<meta\s+property="og:image"\s+content=")[^"]*(")/, image);
   out = put(out, /(<meta\s+name="twitter:image"\s+content=")[^"]*(")/, image);
-  const altText = useEnglishImage
-    ? (text.englishImageAlt ?? (code === 'en' ? text.imageAlt : undefined))
+  const altText = useCanonicalImage
+    ? canonicalLang === 'en'
+      ? (text.englishImageAlt ?? (code === 'en' ? text.imageAlt : undefined))
+      : text.imageAlt
     : text.imageAlt;
   if (altText) {
     out = put(out, /(<meta\s+property="og:image:alt"\s+content=")[^"]*(")/, altText);

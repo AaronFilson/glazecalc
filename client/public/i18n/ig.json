@@ -39,7 +39,14 @@
     "materials": "Ihe glaze a na-ejikarị: nyocha na ihe ize ndụ - Glazecalc",
     "materialInfo": "{name}: nyocha oxide na ihe ize ndụ - Glazecalc",
     "famousGlazes": "Glaze ndị a ma ama - Glazecalc",
-    "famousGlaze": "Glaze {name} - Glazecalc"
+    "famousGlaze": "Glaze {name} - Glazecalc",
+    "clays": "Ụrọ ọkọlọtọ: mbelata nha, mmịnye mmiri na oke ịgba ọkụ - Glazecalc",
+    "clayInfo": "{name}: mbelata nha ụrọ, mmịnye mmiri na TDS - Glazecalc",
+    "clay": "Ụrọ na ngwakọta ụrọ - Glazecalc",
+    "shrinkage": "Ihe ngụkọ mbelata nha ụrọ na nha okpu - Glazecalc",
+    "vitrification": "Ihe ngụkọ vitrification, mmịnye mmiri na slip SG - Glazecalc",
+    "materialsCompare": "Tụlee ihe seramiki na ụrọ n'akụkụ ibe ha - Glazecalc",
+    "clayAndGlazeFit": "Ụrọ, vitrification, na nkwekọ glaze - Glazecalc"
   },
   "nav": {
     "skip": "Gaa n'ọdịnaya",
@@ -54,6 +61,7 @@
     "notes": "Ndetu",
     "advice": "Ndụmọdụ",
     "guides": "Ntuziaka",
+    "clays": "Ụrọ",
     "about": "Banyere anyị",
     "account": "Akaụntụ",
     "trialAccount": "Akaụntụ nnwale",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} n'ọbá akwụkwọ ihe glaze nke Glazecalc: nyocha oxide ya, ihe o nyere na usoro unity, LOI na ihe ize ndụ.",
     "famousGlazes": "Glaze ndị a ma ama site n'ụwa niile: usoro ọdịnala ma ọ bụ nyocha akụkọ ihe mere eme nke glaze ọ bụla, UMF ya, na ụdị e ji ihe a na-ere ebe ị nọ mee.",
     "famousGlaze": "Glaze {name} ({native}): usoro ọdịnala ya ma ọ bụ nyocha akụkọ ihe mere eme, ịgba ọkụ, UMF na isi mmalite, na ụdị e ji ihe a na-ere ebe ị nọ mee.",
+    "clays": "Ụrọ azụmahịa na slip sitere n'aka ndị na-emepụta n'ụwa niile: mbelata nha, mmịnye mmiri, oke ịgba ọkụ, mgbasa ọkụ na data TDS mbụ.",
+    "clayInfo": "{name}: mbelata nha TDS mbụ, mmịnye mmiri, oke ịgba ọkụ na ndetu ụrọ n'ọbá akwụkwọ ụrọ ọkọlọtọ nke Glazecalc.",
+    "shrinkage": "Ihe ngụkọ mbelata nha ụrọ n'efu maka ndị ọkpụ ite: tụgharịa nha mmiri ka ọ bụrụ nha a gbara ọkụ ma hazie nha okpu na ohere ya n'ụzọ dị mfe.",
+    "vitrification": "Lelee vitrification ụrọ na iko na-agba mmiri: gbakọọ mmịnye mmiri ịsị ọkụ, mbelata SHAB, porosity ASTM C373, bulk density na slip SG.",
+    "materialsCompare": "Tụlee ihe seramiki na ụrọ n'akụkụ ibe ha: mbelata nha, mmịnye mmiri, plasticity, nha akụkụ, density, oxide na LOI dị na data sheet.",
+    "clayAndGlazeFit": "Ntuziaka dị mfe maka mbelata nha ụrọ, vitrification, iko na-agba mmiri, nnwale crazing (BWIW na IWCT) na ịgba ọkụ ụrọ iron ma ọ bụ manganese.",
     "imageAlt": "Akara Glazecalc na isiokwu ya, kemistri glaze n'efu maka ndị ọkpụ ite, n'akụkụ foto ngwugwu cone a gbara ọkụ."
   },
   "notices": {

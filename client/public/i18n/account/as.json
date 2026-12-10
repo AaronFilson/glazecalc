@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# টা recipe} other {# টা recipe}}",
       "materials": "{count, plural, one {# টা material} other {# টা material}}",
       "additives": "{count, plural, one {# টা additive} other {# টা additive}}",
+      "clays": "{count, plural, one {# টা মাটি} other {# টা মাটি}}",
       "firing": "{count, plural, one {# টা firing log} other {# টা firing log}}",
       "notes": "{count, plural, one {# টা notebook entry} other {# টা notebook entry}}",
       "advice": "{count, plural, one {# টা পৰামৰ্শ} other {# টা পৰামৰ্শ}}"

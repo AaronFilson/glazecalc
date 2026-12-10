@@ -767,6 +767,7 @@
     "drySgEmpty": "Só os pesos secos precisam dela; a água a acrescentar, não. Digite-a se você souber.",
     "drySgNeeded": "Digite a densidade das matérias-primas secas para ver o esmalte seco no balde e a água para um novo lote.",
     "estimate": {
+      "sheet": "Uma estimativa, {sg}, a partir da ficha técnica de cada matéria-prima. Mude se você souber um valor melhor.",
       "mineral": "Uma estimativa, {sg}, a partir do que cada matéria-prima é feita: a densidade medida do seu mineral. Mude se você souber um valor melhor.",
       "kind": "Uma estimativa, {sg}: feldspatos e argilas pesam cerca de 2,6. Mude se você souber um valor melhor.",
       "glass": "Uma estimativa, {sg}, calculada a partir dos óxidos das fritas (elas são vidro). Mude se você souber um valor melhor.",

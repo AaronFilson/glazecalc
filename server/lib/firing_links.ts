@@ -57,6 +57,9 @@ export interface Link {
   /** The cone it was fired to, as the firing block writes it, and the atmosphere: the result cards'. */
   cone?: string;
   atmosphere?: Atmosphere;
+  clayId?: string;
+  clayUuid?: string;
+  clayName?: string;
 }
 
 /** The ids of the firing logs an account has now (not those in the Trash or gone). */
@@ -87,11 +90,14 @@ export async function pullFiringLinks(ownedBy: string, firingIds: string[]): Pro
 }
 
 /** A link as it is answered and logged: only the fields it has. */
-export const linkOut = ({ firing, result, cone, atmosphere }: Link): Link => ({
+export const linkOut = ({ firing, result, cone, atmosphere, clayId, clayUuid, clayName }: Link): Link => ({
   firing,
   ...(result && { result }),
   ...(cone && { cone }),
-  ...(atmosphere && { atmosphere })
+  ...(atmosphere && { atmosphere }),
+  ...(clayId && { clayId }),
+  ...(clayUuid && { clayUuid }),
+  ...(clayName && { clayName })
 });
 
 const linksOf = async (id: string, ownedBy: string): Promise<Link[] | null> => {
@@ -136,7 +142,10 @@ const givenPlace = (body: Record<string, unknown>) => {
     // A result given as null clears it, as '' does.
     result: Object.hasOwn(body, 'result') ? (body.result === null ? '' : resultOf(body.result)) : undefined,
     cone: placeOf(body.cone, results.isAnyCone),
-    atmosphere: placeOf(body.atmosphere, isAtmosphere)
+    atmosphere: placeOf(body.atmosphere, isAtmosphere),
+    clayId: placeOf(body.clayId, (id) => mongoose.isValidObjectId(id)),
+    clayUuid: placeOf(body.clayUuid, (u) => u.trim().length > 0 && u.trim().length <= 64),
+    clayName: placeOf(body.clayName, (n) => n.trim().length > 0 && n.trim().length <= 200)
   };
   return Object.values(given).includes(null) ? null : given;
 };

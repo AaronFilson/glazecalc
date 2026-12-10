@@ -222,6 +222,7 @@
       "recipes": "{count, plural, one {# reçete} other {# reçete}}",
       "materials": "{count, plural, one {# hammadde} other {# hammadde}}",
       "additives": "{count, plural, one {# katkı} other {# katkı}}",
+      "clays": "{count, plural, one {# çamur} other {# çamur}}",
       "firing": "{count, plural, one {# pişirim kaydı} other {# pişirim kaydı}}",
       "notes": "{count, plural, one {# defter notu} other {# defter notu}}",
       "advice": "{count, plural, one {# tavsiye} other {# tavsiye}}"

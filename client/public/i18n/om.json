@@ -39,7 +39,14 @@
     "materials": "Meeshaalee glaze idilee: qorannoo fi balaawwan - Glazecalc",
     "materialInfo": "{name}: qorannoo oksaayidii fi balaawwan - Glazecalc",
     "famousGlazes": "Glaze beekamoo - Glazecalc",
-    "famousGlaze": "Glaze {name} - Glazecalc"
+    "famousGlaze": "Glaze {name} - Glazecalc",
+    "clays": "Qaamolee suphee idilee: shuntuura, xuuxinsa fi daangaa gubinsaa - Glazecalc",
+    "clayInfo": "{name}: shuntuura, xuuxinsa fi TDS qaama suphee - Glazecalc",
+    "clay": "Supheewwanii fi qaamolee suphee - Glazecalc",
+    "shrinkage": "Herregaa shuntuura suphee fi safara qadaadaa - Glazecalc",
+    "vitrification": "Herregaa vitrification suphee, xuuxinsa danfisuu fi SG slip - Glazecalc",
+    "materialsCompare": "Meeshaalee seraamikii fi supheewwan cinaa cinaatti walbira qabaa - Glazecalc",
+    "clayAndGlazeFit": "Qaamolee suphee, vitrification fi walsimannaa glaze - Glazecalc"
   },
   "nav": {
     "skip": "Gara qabiyyeetti darbaa",
@@ -54,6 +61,7 @@
     "notes": "Yaadannoo",
     "advice": "Gorsa",
     "guides": "Qajeelfamoota",
+    "clays": "Supheewwan",
     "about": "Waa’ee",
     "account": "Herrega",
     "trialAccount": "Herrega yaalii",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} kuusaa idilee meeshaalee glaze Glazecalc keessatti: qorannoo oksaayidii isaa, gumaacha foormulaa unity, hir’ina ulfaatinaa gubinsaan fi balaawwan.",
     "famousGlazes": "Glaze beekamoo addunyaa: qophii aadaa ykn qorannoo seenaa, foormulaa UMF, fi meeshaalee naannoo keessanitti argaman irraa.",
     "famousGlaze": "Glaze {name} ({native}): qophii aadaa ykn qorannoo seenaa, gubinsa, UMF, maddoota fi gosa meeshaalee naannoo keessanitti gurguraman irraa hojjetame.",
+    "clays": "Qaamolee suphee daldalaa fi slips oomishtoota addunyaa irraa: shuntuura, xuuxinsa bishaanii, daangaa gubinsaa, babal’ina hoo’aa fi daataa TDS.",
+    "clayInfo": "{name}: shuntuura TDS jalqabaa, xuuxinsa bishaanii, daangaa gubinsaa fi yaadannoo qaama suphee kuusaa suphee idilee Glazecalc keessatti.",
+    "shrinkage": "Herregaa shuntuura suphee bilisaa oogeeyyii supheetiif: safara jiidhaa gara gubameetti jijjiiraa, safara dhaanuu fi qadaadaa salphaatti shallagaa.",
+    "vitrification": "Vitrification suphee fi kubbaayyaa cobsu mirkaneessaa: xuuxinsa bishaanii danfisuu, shuntuura SHAB, qaawwa ASTM C373, rukkoo fi SG slip shallagaa.",
+    "materialsCompare": "Meeshaalee dheedhii seraamikii fi supheewwan cinaa cinaatti walbira qabaa: shuntuura, xuuxinsa, laafina, guddina suudoo, rukkoo, oksaayidii fi LOI.",
+    "clayAndGlazeFit": "Qajeelfama salphaa shuntuura suphee, vitrification, kubbaayyaa cobsuu, qorannoo BWIW fi IWCT fi gubinsa suphee gurraacha iron ykn manganese.",
     "imageAlt": "Asxaa Glazecalc fi mata duree isaa, herrega keemistirii glaze bilisaa oogeeyyii supheetiif, suuraa cone pack gubamanii biratti."
   },
   "notices": {

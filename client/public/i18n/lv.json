@@ -39,7 +39,14 @@
     "materials": "Standarta glazūras izejvielas: analīze un apdraudējumi – Glazecalc",
     "materialInfo": "{name}: oksīdu analīze un apdraudējumi – Glazecalc",
     "famousGlazes": "Slavenas glazūras – Glazecalc",
-    "famousGlaze": "Glazūra {name} – Glazecalc"
+    "famousGlaze": "Glazūra {name} – Glazecalc",
+    "clays": "Standarta keramikas masas: rukums, uzsūktspēja un apdedzināšanas diapazoni – Glazecalc",
+    "clayInfo": "{name}: keramikas masas rukums, uzsūktspēja un tehniskie dati – Glazecalc",
+    "clay": "Māli un keramikas masas – Glazecalc",
+    "shrinkage": "Māla rukuma un vāku izmēru kalkulators – Glazecalc",
+    "vitrification": "Māla saķepšanas, vārīšanas uzsūktspējas un liešanas šlikera blīvuma kalkulators – Glazecalc",
+    "materialsCompare": "Keramikas izejvielu un mālu salīdzināšana līdzās – Glazecalc",
+    "clayAndGlazeFit": "Māla masas, saķepšana un glazūras saderība – Glazecalc"
   },
   "nav": {
     "skip": "Pāriet uz saturu",
@@ -54,6 +61,7 @@
     "notes": "Piezīmes",
     "advice": "Padomi",
     "guides": "Ceļveži",
+    "clays": "Māli",
     "about": "Par lietotni",
     "account": "Konts",
     "trialAccount": "Izmēģinājums",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} Glazecalc glazūras izejvielu standarta bibliotēkā: oksīdu analīze, devums Zēgera formulā, karsēšanas zudumi un apdraudējumi.",
     "famousGlazes": "Slavenas glazūras no visas pasaules: tradicionālās receptes vai vēsturiskās analīzes, Zēgera formulas un varianti no jūsu reģionā pārdotām izejvielām.",
     "famousGlaze": "Glazūra {name} ({native}): tās tradicionālā recepte vai vēsturiskā analīze, apdedzināšana, Zēgera formula un avoti, kā arī variants no izejvielām, ko pārdod jūsu reģionā.",
+    "clays": "Komerciālas keramikas masas un šlikeri no visas pasaules: rukums, ūdens uzsūktspēja, apdedzināšanas diapazoni, termiskā izplešanās un datu lapas.",
+    "clayInfo": "{name}: primārās tehnisko datu lapas rukums, ūdens uzsūktspēja, apdedzināšanas diapazons un keramikas masas piezīmes lietotnes Glazecalc standarta mālu bibliotēkā.",
+    "shrinkage": "Bezmaksas māla rukuma kalkulators keramiķiem: aprēķiniet mitros un apdedzinātos izmērus, virpošanas izmērus un vāku atstarpes.",
+    "vitrification": "Pārbaudiet māla saķepšanu un sūcošas krūzes: vārīšanas uzsūktspēju, SHAB rukumu, ASTM C373 porainību, tilpummasu un liešanas šlikera blīvumu.",
+    "materialsCompare": "Salīdziniet keramikas izejvielas un mālus līdzās: datu lapu rukums, uzsūktspēja, plastiskums, daļiņu izmērs, blīvums, oksīdi un karsēšanas zudums.",
+    "clayAndGlazeFit": "Saprotams ceļvedis par māla rukumu, saķepšanu, sūcošām krūzēm, matplaisu pārbaudēm (BWIW un IWCT) un tumšo dzelzs vai mangāna mālu apdedzināšanu.",
     "imageAlt": "Glazecalc logotips un virsraksts “bezmaksas glazūru ķīmija keramiķiem” blakus apdedzinātu konusu fotoattēlam."
   },
   "notices": {

@@ -25,6 +25,7 @@ describe('MCP: the guides, read', () => {
       'safe-mixing',
       'home-safety',
       'firing',
+      'clay-and-glaze-fit',
       'learn-with-john-britt',
       'teaching-glaze-calculation'
     ]);

@@ -767,6 +767,7 @@
     "drySgEmpty": "Ni uzito mkavu tu unaouhitaji; maji ya kuongeza hayauhitaji. Uandike ukiujua.",
     "drySgNeeded": "Andika SG ya malighafi kavu ili uone glaze kavu iliyo ndani ya ndoo na maji ya kundi jipya.",
     "estimate": {
+      "sheet": "Makadirio, {sg}, kutokana na karatasi ya data ya kila malighafi. Ibadilishe ukijua vizuri zaidi.",
       "mineral": "Makadirio, {sg}, kutokana na kile kila malighafi imetengenezwa nacho: msongamano uliopimwa wa madini yake. Ibadilishe ukijua vizuri zaidi.",
       "kind": "Makadirio, {sg}: feldspar na udongo wa mfinyanzi huwa na takriban 2.6. Ibadilishe ukijua vizuri zaidi.",
       "glass": "Makadirio, {sg}, yaliyokokotolewa kutoka kwa oksidi za frit (ni kioo). Ibadilishe ukijua vizuri zaidi.",

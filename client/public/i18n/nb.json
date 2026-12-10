@@ -39,7 +39,14 @@
     "materials": "Standardråvarer for glasur: analyse og farer - Glazecalc",
     "materialInfo": "{name}: oksidanalyse og farer - Glazecalc",
     "famousGlazes": "Kjente glasurer - Glazecalc",
-    "famousGlaze": "Glasuren {name} - Glazecalc"
+    "famousGlaze": "Glasuren {name} - Glazecalc",
+    "clays": "Standardleirer: svinn, vannabsorpsjon og brennspenn - Glazecalc",
+    "clayInfo": "{name}: svinn, vannabsorpsjon og teknisk datablad - Glazecalc",
+    "clay": "Leirer og leirmasser - Glazecalc",
+    "shrinkage": "Kalkulator for leirsvinn og lokkmål - Glazecalc",
+    "vitrification": "Kalkulator for sintring, koketest og støpemasse-SG - Glazecalc",
+    "materialsCompare": "Sammenlign keramiske råvarer og leirer side om side - Glazecalc",
+    "clayAndGlazeFit": "Leirmasser, sintring og glasurtilpasning - Glazecalc"
   },
   "nav": {
     "skip": "Gå til innholdet",
@@ -54,6 +61,7 @@
     "notes": "Notater",
     "advice": "Råd",
     "guides": "Veiledninger",
+    "clays": "Leirer",
     "about": "Om",
     "account": "Konto",
     "trialAccount": "Prøvekonto",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} i Glazecalcs standardbibliotek av glasurråvarer: oksidanalysen, bidraget til Segerformelen, glødetap og farer.",
     "famousGlazes": "Kjente keramiske glasurer (Segers porselensglasur, celadon, Shino, Oribe): tradisjonell oppskrift eller analyse, Segerformel (UMF) og lokale råvarer.",
     "famousGlaze": "Glasuren {name} ({native}): tradisjonell oppskrift eller historisk analyse, brenning, Segerformel og kilder, og en versjon av råvarer som selges der du er.",
+    "clays": "Kommersielle leirmasser og støpemasser fra produsenter verden over: svinn, vannabsorpsjon, brennspenn, varmeutvidelse og tekniske datablader.",
+    "clayInfo": "{name}: svinn, vannabsorpsjon, brennspenn og notater fra teknisk datablad i Glazecalcs bibliotek over standardleirer.",
+    "shrinkage": "Gratis svinnkalkulator for keramikere: regn ut våtmål fra brent mål, brent mål fra våtmål og lokklaring for krukker.",
+    "vitrification": "Sjekk sintring og lekkende krus: regn ut kokeabsorpsjon, SHAB-svinn, ASTM C373-porøsitet, romvekt og egenvekt for støpemasse.",
+    "materialsCompare": "Sammenlign råvarer og leirer side om side: svinn, vannabsorpsjon, plastisitet, kornstørrelse, tetthet, oksider og glødetap.",
+    "clayAndGlazeFit": "Enkel veiledning om leirsvinn, sintring, lekkende krus, koke-is-tester (BWIW og IWCT) og brenning av mørk jern- eller manganleire.",
     "imageAlt": "Glazecalc-logoen og overskriften, gratis glasurkjemi for keramikere, ved siden av et bilde av brente kjeglepakker."
   },
   "notices": {

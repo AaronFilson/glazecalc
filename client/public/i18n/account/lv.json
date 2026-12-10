@@ -222,6 +222,7 @@
       "recipes": "{count, plural, zero {# recepšu} one {# recepte} other {# receptes}}",
       "materials": "{count, plural, zero {# izejvielu} one {# izejviela} other {# izejvielas}}",
       "additives": "{count, plural, zero {# piedevu} one {# piedeva} other {# piedevas}}",
+      "clays": "{count, plural, zero {# mālu} one {# māls} other {# māli}}",
       "firing": "{count, plural, zero {# apdedzināšanas žurnālu} one {# apdedzināšanas žurnāls} other {# apdedzināšanas žurnāli}}",
       "notes": "{count, plural, zero {# piezīmju} one {# piezīme} other {# piezīmes}}",
       "advice": "{count, plural, zero {# padomu} one {# padoms} other {# padomi}}"

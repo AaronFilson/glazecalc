@@ -8,6 +8,16 @@ export const PARTLY_TRANSLATED_PAGES: Readonly<Record<string, ReadonlyArray<stri
 export const REFERENCE_PAGES: ReadonlyArray<string>;
 /** A public page for each standard material, /materials/<slug> (lib/pages.js). */
 export const MATERIAL_PAGES: ReadonlyArray<string>;
+/** A public page for each standard clay, /clays/<slug> (lib/pages.js). */
+export const CLAY_PAGES: ReadonlyArray<string>;
+/** Public clay tool and directory pages translated in the clay scope. */
+export const CLAY_TOOL_PAGES: ReadonlyArray<string>;
+/** Native market language of a /clays/:slug page, or null for any other page. */
+export function clayLanguageOf(page: string): string | null;
+/** Whether the clay Transloco scope is fully translated in a language. */
+export function clayScopeTranslated(code: string): boolean;
+/** Whether a clay tool/directory page is translated for search in a language. */
+export function clayTranslatedIn(page: string, code: string): boolean;
 /** The famous glazes' pages: the index and one per published glaze, or none while none is published. */
 export const FAMOUS_GLAZE_PAGES: ReadonlyArray<string>;
 /** Whether a famous glaze's page (or the index) has its scope and the glaze's own words in a language. */

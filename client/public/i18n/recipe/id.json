@@ -767,6 +767,7 @@
     "drySgEmpty": "Hanya berat kering yang memerlukannya; air yang perlu ditambahkan tidak. Ketikkan jika Anda mengetahuinya.",
     "drySgNeeded": "Ketikkan berat jenis bahan kering untuk melihat glasir kering di dalam ember dan air untuk batch baru.",
     "estimate": {
+      "sheet": "Perkiraan, {sg}, dari lembar data tiap bahan. Ubah jika Anda tahu angka yang lebih tepat.",
       "mineral": "Perkiraan, {sg}, dari bahan penyusun setiap bahan: massa jenis mineralnya yang terukur. Ubah jika Anda tahu angka yang lebih tepat.",
       "kind": "Perkiraan, {sg}: feldspar dan tanah liat sekitar 2,6. Ubah jika Anda tahu angka yang lebih tepat.",
       "glass": "Perkiraan, {sg}, dihitung dari oksida frit (frit adalah kaca). Ubah jika Anda tahu angka yang lebih tepat.",

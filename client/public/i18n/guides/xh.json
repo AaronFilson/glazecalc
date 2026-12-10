@@ -34,6 +34,14 @@
       "title": "Firing a basic kiln",
       "text": "Ii-cone, ii-kiln sitter neeswitshi zomanyuwali, neeshedyuli zokutshisa kwe-bisque neglaze."
     },
+    "clayAndGlazeFit": {
+      "title": "Udongo, i-vitrification, nokungqinelana kwe-glaze",
+      "text": "Ukucutheka nokulinganisa iziciko, ukufunxa amanzi neemagi ezivuzayo, i-quartz inversion nodongo olumnyama lwe-iron."
+    },
+    "advice": {
+      "title": "Iseluleko se-glaze",
+      "text": "Amanqaku asebenzayo e-studio ngeengxaki ze-glaze eziqhelekileyo, kunye nendawo yokugcina iingcebiso zakho xa ungene ngemvume."
+    },
     "learnWithJohnBritt": {
       "title": "Learn with John Britt's free glaze course",
       "text": "Ikhosi yakhe yevidiyo yasimahla kwi-YouTube, iyunithi nayunithi, kunye nezikhokelo zethu okufuneka uzifunde kunye nemithambo yokuzama kwi-Glazecalc. NgesiNgesi."
@@ -53,6 +61,10 @@
     "materials": {
       "title": "Standard materials",
       "text": "Yonke into kwilayibhrari ngohlalutyo lwayo lwe-oxide, igalelo kwi-unity formula kunye neengozi zayo."
+    },
+    "clays": {
+      "title": "Udongo olusemgangathweni",
+      "text": "Udongo lwentengiso nolwesalathiso olunokucutheka, ukufunxa amanzi noluhlu lokutshisa olupapashiweyo."
     },
     "famous": {
       "title": "Famous glazes",

@@ -39,7 +39,14 @@
     "materials": "Beépített mázanyagok: összetétel és veszélyek - Glazecalc",
     "materialInfo": "{name}: oxidos összetétel és veszélyek - Glazecalc",
     "famousGlazes": "Híres mázak - Glazecalc",
-    "famousGlaze": "{name} máz - Glazecalc"
+    "famousGlaze": "{name} máz - Glazecalc",
+    "clays": "Beépített agyagmasszák: zsugorodás, vízfelvétel és égetési tartományok - Glazecalc",
+    "clayInfo": "{name}: agyagmassza zsugorodása, vízfelvétele és műszaki adatlapja - Glazecalc",
+    "clay": "Agyagok és masszák - Glazecalc",
+    "shrinkage": "Agyagzsugorodás- és fedőméretező kalkulátor - Glazecalc",
+    "vitrification": "Agyagtömörödési, forralásos vízfelvételi és öntőiszap-fajsúly kalkulátor - Glazecalc",
+    "materialsCompare": "Kerámia nyersanyagok és agyagok összehasonlítása egymás mellett - Glazecalc",
+    "clayAndGlazeFit": "Agyagmasszák, tömörödés és mázilleszkedés - Glazecalc"
   },
   "nav": {
     "skip": "Ugrás a tartalomhoz",
@@ -54,6 +61,7 @@
     "notes": "Jegyzetek",
     "advice": "Tanácsok",
     "guides": "Útmutatók",
+    "clays": "Agyagok",
     "about": "Névjegy",
     "account": "Fiók",
     "trialAccount": "Próbahasználat",
@@ -214,6 +222,12 @@
     "materialInfoLong": "{name} a Glazecalc beépített mázanyag-könyvtárában: oxidos összetétele, hozzájárulása a Seger-képlethez, izzítási vesztesége és veszélyei.",
     "famousGlazes": "Híres kerámia mázak világszerte: hagyományos receptek és történeti elemzések, Seger-képlet (UMF) és helyben kapható nyersanyagokra épülő változatok.",
     "famousGlaze": "{name} ({native}) máz: hagyományos receptje vagy történeti összetétele, égetése, Seger-képlete és forrásai, valamint egy változata azokból a nyersanyagokból, amelyeket ott forgalmaznak, ahol Ön él.",
+    "clays": "Kereskedelmi agyagmasszák és öntőiszapok a világ gyártóitól: zsugorodás, vízfelvétel, égetési tartományok, hőtágulás és elsődleges műszaki adatlapok.",
+    "clayInfo": "{name}: elsődleges műszaki adatlap szerinti zsugorodás, vízfelvétel, égetési tartomány és agyagmassza-jegyzetek a Glazecalc beépített agyagkönyvtárában.",
+    "shrinkage": "Ingyenes agyagzsugorodás-kalkulátor keramikusoknak: nyers és égetett méretek átszámítása, korongozási méretek és fedők méretezése hézaggal.",
+    "vitrification": "Agyagtömörödés és átázó bögrék ellenőrzése: forralásos vízfelvétel, SHAB zsugorodás, ASTM C373 porozitás, térfogatsűrűség és öntőiszap-fajsúly.",
+    "materialsCompare": "Hasonlítson össze kerámia nyersanyagokat és agyagokat: zsugorodás, vízfelvétel, képlékenység, szemcseméret, sűrűség, oxidok és izzítási veszteség.",
+    "clayAndGlazeFit": "Közérthető útmutató az agyag zsugorodásáról, tömörödéséről, átázó bögrékről, hajszálrepedés-próbákról (BWIW és IWCT) és sötét agyagok égetéséről.",
     "imageAlt": "A Glazecalc logója és címsora, ingyenes mázkémia fazekasoknak, mellette egy fotó kiégetett gúlákról."
   },
   "notices": {

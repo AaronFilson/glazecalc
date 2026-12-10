@@ -767,6 +767,7 @@
     "drySgEmpty": "Ulfaatina gogaa qofatu isa barbaada; bishaan dabalamu hin barbaadu. Yoo beektan barreessaa.",
     "drySgNeeded": "Glaze gogaa baaldii keessa jiruu fi bishaan batch haaraaf ta’u ilaaluuf SG meeshaalee gogaa barreessaa.",
     "estimate": {
+      "sheet": "Tilmaama, {sg}, waraqaa odeeffannoo meeshaa tokkoon tokkoon isaa irraa. Yoo caalaatti beektan jijjiiraa.",
       "mineral": "Tilmaama, {sg}, waan tokkoon tokkoon meeshaa irraa hojjetame irraa: rukkoo safarame albuuda isaa. Yoo caalaatti beektan jijjiiraa.",
       "kind": "Tilmaama, {sg}: feldspars fi supheewwan gara 2.6 ulfaatu. Yoo caalaatti beektan jijjiiraa.",
       "glass": "Tilmaama, {sg}, oksaayidoota frits irraa hojjetame (isaan fuulleedha). Yoo caalaatti beektan jijjiiraa.",

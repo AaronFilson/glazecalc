@@ -29,6 +29,10 @@
         "title": "Surowce",
         "text": "Można dodać własne surowce, ze wzoru chemicznego lub ze składu podanego przez dostawcę."
       },
+      "clay": {
+        "title": "Gliny i masy ceramiczne",
+        "text": "Ewidencja gotowych glin pracownianych, skurczu, prób gotowania, płytek spiekania, receptur mas ceramicznych i mas lejnych."
+      },
       "additive": {
         "title": "Dodatki i barwniki",
         "text": "Można tu przechowywać barwniki i zmętniacze dodawane ponad szkliwo bazowe."
@@ -135,6 +139,7 @@
       "recipes": "Receptura",
       "materials": "Surowiec",
       "additives": "Dodatek",
+      "clays": "Glina",
       "notes": "Notatka",
       "firing": "Dziennik wypałów",
       "advice": "Porada",

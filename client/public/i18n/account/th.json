@@ -222,6 +222,7 @@
       "recipes": "{count, plural, other {สูตรเคลือบ # สูตร}}",
       "materials": "{count, plural, other {วัตถุดิบ # รายการ}}",
       "additives": "{count, plural, other {สารเติมแต่ง # รายการ}}",
+      "clays": "{count, plural, other {ดิน # รายการ}}",
       "firing": "{count, plural, other {บันทึกการเผา # รายการ}}",
       "notes": "{count, plural, other {บันทึกในสมุด # รายการ}}",
       "advice": "{count, plural, other {เคล็ดลับ # ข้อ}}"

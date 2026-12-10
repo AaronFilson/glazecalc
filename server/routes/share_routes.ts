@@ -30,6 +30,7 @@ import { say } from '../lib/messages.ts';
 import { isDuplicateKey } from '../lib/mongo_errors.ts';
 import * as limits from '../lib/rate_limit.ts';
 import { hashOf, linkOf, newSecret, openShared, sharedBy, stopSharing } from '../lib/share_links.ts';
+import Clay from '../models/clay.ts';
 import Recipe from '../models/recipe.ts';
 import ShareLink from '../models/share_link.ts';
 
@@ -55,6 +56,20 @@ const ownRecipe = async (req: Request, res: Response, next: NextFunction): Promi
   const found = await Recipe.exists({ _id: req.params.id, ownedBy: userOf(req).id });
   if (!found) {
     res.status(404).json(say('record-not-found', { label: 'recipe' }));
+    return;
+  }
+  next();
+};
+
+/** The clay in the address, if it is the signed-in account's; otherwise answers 400 or 404. */
+const ownClay = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
+  if (!mongoose.isValidObjectId(req.params.id)) {
+    res.status(400).json(say('invalid-id'));
+    return;
+  }
+  const found = await Clay.exists({ _id: req.params.id, ownedBy: userOf(req).id });
+  if (!found) {
+    res.status(404).json(say('record-not-found', { label: 'clay' }));
     return;
   }
   next();
@@ -121,6 +136,54 @@ shareRouter.delete('/recipe/:id', ownRecipe, async (req, res) => {
   res.status(200).json(say('share-stopped'));
 });
 
+shareRouter.get('/clay/:id', ownClay, async (req, res) => {
+  const link = await linkOf(req.params.id as string, userOf(req).id);
+  res.status(200).json(link ? { shared: true, ...link } : { shared: false });
+});
+
+shareRouter.post('/clay/:id', jsonParser, ownClay, async (req, res) => {
+  const ownedBy = userOf(req).id as string;
+  const secret = newSecret();
+  const createdAt = new Date();
+  const includeNotes = includeNotesIn(req);
+  const replace = () =>
+    ShareLink.updateOne(
+      { recipeId: req.params.id, ownedBy },
+      { $set: { recordKind: 'clay', hash: hashOf(secret), createdAt, includeNotes } },
+      { upsert: true }
+    );
+  try {
+    await replace();
+  } catch (err) {
+    if (!isDuplicateKey(err)) throw err;
+    await replace();
+  }
+  if (!(await Clay.exists({ _id: req.params.id, ownedBy }))) {
+    await stopSharing(req.params.id as string, ownedBy);
+    res.status(404).json(say('record-not-found', { label: 'clay' }));
+    return;
+  }
+  res.status(200).json({ secret, createdAt, includeNotes });
+});
+
+shareRouter.put('/clay/:id', jsonParser, ownClay, async (req, res) => {
+  const includeNotes = includeNotesIn(req);
+  const changed = await ShareLink.updateOne(
+    { recipeId: req.params.id, ownedBy: userOf(req).id },
+    { $set: { includeNotes } }
+  );
+  if (!changed.matchedCount) {
+    res.status(404).json(say('not-shared'));
+    return;
+  }
+  res.status(200).json({ includeNotes });
+});
+
+shareRouter.delete('/clay/:id', ownClay, async (req, res) => {
+  await stopSharing(req.params.id as string, userOf(req).id as string);
+  res.status(200).json(say('share-stopped'));
+});
+
 export const sharedRouter = express.Router();
 
 // Before the limiters, so a 429 is not indexed or cached either.
@@ -136,4 +199,13 @@ sharedRouter.get('/recipe', limits.sharedViews, limits.sharedMisses, async (req,
     return;
   }
   res.status(200).json(recipe);
+});
+
+sharedRouter.get('/clay', limits.sharedViews, limits.sharedMisses, async (req, res) => {
+  const shared = await openShared(String(req.get(SECRET_HEADER) ?? ''));
+  if (!shared || shared.recordKind !== 'clay') {
+    res.status(404).json(say('not-shared'));
+    return;
+  }
+  res.status(200).json(shared);
 });
