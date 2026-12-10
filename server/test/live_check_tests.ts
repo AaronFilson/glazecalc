@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
+  SEO_SAMPLE_PAGES,
   headerProblems,
   oembedFor,
   pagesToCheck,
@@ -10,7 +11,7 @@ import {
   sitemapProblems,
   videosIn
 } from '../../scripts/live-check.mjs';
-import { pageHtml, sitemap, sitemapIndex } from '../lib/pages.ts';
+import { pageHtml, prerenderedKey, sitemap, sitemapIndex } from '../lib/pages.ts';
 import { expect } from './support/app.ts';
 
 // The checks of a deployed site (scripts/live-check.mjs): the headers it asks
@@ -59,11 +60,29 @@ describe('the live checks', () => {
     expect(headerProblems(both, 'https://glazecalcapp.com')).to.deep.equal([]);
   });
 
-  it('checks each live language’s home and the English public pages, once each', () => {
+  it('checks each live language’s home and every public page at its prerendered canonical address, once each', () => {
     const list = pagesToCheck();
-    expect(list).to.include.members(['/', '/de/', '/guides/firing', '/cones']);
+    expect(list).to.include.members([
+      '/',
+      '/de/',
+      '/guides/firing',
+      '/cones',
+      '/clays',
+      '/shrinkage',
+      '/vitrification',
+      '/materials/compare',
+      '/clays/reference-stoneware-cone-6',
+      '/de/clays/witgert-nr-10'
+    ]);
+    expect(list).not.to.include('/clays/witgert-nr-10');
     expect(list).not.to.include('/signup');
     expect(new Set(list).size).to.equal(list.length);
+    for (const sample of SEO_SAMPLE_PAGES) {
+      expect(list, sample).to.include(sample);
+    }
+    for (const address of list) {
+      expect(prerenderedKey(address), address).to.be.a('string');
+    }
   });
 
   it('checks robots.txt, the sitemap index, per-language sitemaps and page head metadata on production and staging', () => {
@@ -99,6 +118,11 @@ describe('the live checks', () => {
     expect(seoPageProblems(fallback, '/de/guides/learn-with-john-britt', prod, { englishOnly: true })).to.eql([]);
     expect(seoPageProblems(fallback, '/de/guides/learn-with-john-britt', prod)).to.include(
       'carries meta noindex on an indexed page'
+    );
+    const nativeClay = pageHtml(shell, '/de/clays/witgert-nr-10', prod);
+    expect(seoPageProblems(nativeClay, '/de/clays/witgert-nr-10', prod, { singleLanguage: true })).to.eql([]);
+    expect(seoPageProblems(indexed, '/de/guides/firing', prod, { singleLanguage: true })).to.include(
+      'has 106 hreflang links on a single-language page'
     );
   });
 

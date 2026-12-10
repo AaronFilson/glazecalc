@@ -6,8 +6,8 @@
 // 2. The home page carries the headers nginx adds (deploy/nginx): the
 //    Content-Security-Policy, HSTS and the rest; staging's carries noindex,
 //    and production's must not, so a staging file installed on production fails.
-// 3. Every live language's home page and every English public page
-//    (lib/pages.js) answers 200 with a page that has a heading.
+// 3. Every live language's home page and every public page at its prerendered
+//    canonical address (lib/pages.js) answers 200 with a page that has a heading.
 // 4. The IndexNow key file answers with the key as text/plain, and the English
 //    and German preview images are there.
 // Read-only: plain GETs, a few at a time. e2e/live loads the same pages in a browser.
@@ -30,9 +30,15 @@ import pages from '../lib/pages.js';
 /** Requests in flight at once: gentle on a 1 GB instance. */
 const AT_ONCE = 4;
 
-/** The pages to check: each live language's home, and every English public page. */
+/** The prerendered address of a public page: English, or a standard clay's native market language. */
+export const canonicalPagePath = (page) => languages.languagePrefix(pages.clayLanguageOf(page) ?? 'en') + page;
+
+/** The pages to check: each live language's home, and every public page at its prerendered canonical address. */
 export const pagesToCheck = () => [
-  ...new Set([...languages.LIVE_LANGUAGES.map((code) => languages.languagePrefix(code) + '/'), ...pages.PUBLIC_PAGES])
+  ...new Set([
+    ...languages.LIVE_LANGUAGES.map((code) => languages.languagePrefix(code) + '/'),
+    ...pages.PUBLIC_PAGES.map(canonicalPagePath)
+  ])
 ];
 
 /**
@@ -137,10 +143,15 @@ export function sitemapProblems(status, xml, base, code) {
  * @param {string} html
  * @param {string} pagePath
  * @param {string} base
- * @param {{ englishOnly?: boolean, structured?: boolean }} [options]
+ * @param {{ englishOnly?: boolean, singleLanguage?: boolean, structured?: boolean }} [options]
  * @returns {string[]}
  */
-export function seoPageProblems(html, pagePath, base, { englishOnly = false, structured = true } = {}) {
+export function seoPageProblems(
+  html,
+  pagePath,
+  base,
+  { englishOnly = false, singleLanguage = false, structured = true } = {}
+) {
   const problems = [];
   const canonical = /<link\s+rel="canonical"\s+href="([^"]*)"/.exec(html)?.[1];
   const wantedCanonical = base + (englishOnly ? languages.pagePath(pagePath) : pagePath);
@@ -151,6 +162,9 @@ export function seoPageProblems(html, pagePath, base, { englishOnly = false, str
   if (englishOnly) {
     if (!hasNoindex) problems.push('lacks meta noindex on an English-only copy');
     if (hreflangs.length) problems.push(`has ${hreflangs.length} hreflang links on an English-only copy`);
+  } else if (singleLanguage) {
+    if (hasNoindex) problems.push('carries meta noindex on an indexed page');
+    if (hreflangs.length) problems.push(`has ${hreflangs.length} hreflang links on a single-language page`);
   } else {
     if (hasNoindex) problems.push('carries meta noindex on an indexed page');
     const wantedCount = languages.LIVE_LANGUAGES.length + 1;
@@ -185,7 +199,13 @@ export const SEO_SAMPLE_PAGES = new Set([
   '/guides',
   '/guides/firing',
   '/cones',
+  '/clays',
+  '/clays/reference-stoneware-cone-6',
+  '/de/clays/witgert-nr-10',
+  '/shrinkage',
+  '/vitrification',
   '/materials',
+  '/materials/compare',
   '/materials/silica',
   '/famous-glazes/shino',
   '/about',
@@ -324,7 +344,9 @@ async function main() {
         else if (!/text\/html/.test(reply.headers.get('content-type') ?? '')) failures.push(`${page} is not HTML`);
         else if (!/<h1[\s>]/.test(body)) failures.push(`${page} has no heading`);
         else if (SEO_SAMPLE_PAGES.has(page)) {
-          for (const p of seoPageProblems(body, page, base)) failures.push(`${page}: ${p}`);
+          const bare = languages.pagePath(page);
+          const singleLanguage = pages.ENGLISH_ONLY_PAGES.includes(bare) || Boolean(pages.clayLanguageOf(bare));
+          for (const p of seoPageProblems(body, page, base, { singleLanguage })) failures.push(`${page}: ${p}`);
         }
       } catch (err) {
         failures.push(`${page} failed: ${err instanceof Error ? err.message : String(err)}`);

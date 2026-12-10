@@ -1,5 +1,5 @@
 const { test, expect } = require('@playwright/test');
-const { MATERIAL_PAGES, PUBLIC_PAGES } = require('../../lib/pages');
+const { CLAY_PAGES, MATERIAL_PAGES, PUBLIC_PAGES, clayLanguageOf } = require('../../lib/pages');
 const { LIVE_LANGUAGES, languagePrefix } = require('../../lib/regions/languages');
 
 // The deployed site, after each deploy (.github/workflows/live-checks.yml;
@@ -13,11 +13,24 @@ const { LIVE_LANGUAGES, languagePrefix } = require('../../lib/regions/languages'
 const SAMPLE = ['de', 'el', 'ja', 'ko', 'zh-Hans', 'zh-Hant', 'th', 'vi'].filter((code) =>
   LIVE_LANGUAGES.includes(code)
 );
-// The page of each standard material is the same page with other data, so a browser loads a sample of them:
-// the first, the middle one and the last. scripts/live-check.mjs asks for every one.
-const SAMPLED = [MATERIAL_PAGES[0], MATERIAL_PAGES[Math.floor(MATERIAL_PAGES.length / 2)], MATERIAL_PAGES.at(-1)];
+// The page of each standard material or standard clay is the same page with other data, so a browser loads a sample
+// of each (first, middle, last, plus a non-English regional clay); scripts/live-check.mjs asks for every one.
+const SAMPLED_MATERIALS = new Set([
+  MATERIAL_PAGES[0],
+  MATERIAL_PAGES[Math.floor(MATERIAL_PAGES.length / 2)],
+  MATERIAL_PAGES.at(-1)
+]);
+const nonEnglishClay = CLAY_PAGES.find((page) => (clayLanguageOf(page) ?? 'en') !== 'en');
+const SAMPLED_CLAYS = new Set(
+  [CLAY_PAGES[0], CLAY_PAGES[Math.floor(CLAY_PAGES.length / 2)], CLAY_PAGES.at(-1), nonEnglishClay].filter(Boolean)
+);
+const canonicalAddress = (page) => languagePrefix(clayLanguageOf(page) ?? 'en') + page;
 const PAGES = [
-  ...PUBLIC_PAGES.filter((page) => !MATERIAL_PAGES.includes(page) || SAMPLED.includes(page)),
+  ...PUBLIC_PAGES.filter(
+    (page) =>
+      (!MATERIAL_PAGES.includes(page) || SAMPLED_MATERIALS.has(page)) &&
+      (!CLAY_PAGES.includes(page) || SAMPLED_CLAYS.has(page))
+  ).map(canonicalAddress),
   ...SAMPLE.map((code) => languagePrefix(code) + '/'),
   ...SAMPLE.map((code) => languagePrefix(code) + '/guides/safe-mixing'),
   '/signin'
