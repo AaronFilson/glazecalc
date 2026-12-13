@@ -112,7 +112,7 @@
     "@formatjs/icu-messageformat-parser": "3.5.23",
     "@jsverse/transloco": "8.4.0",
     "@jsverse/transloco-keys-manager": "8.1.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@simplewebauthn/browser": "14.0.0",
     "@types/bcrypt": "6.0.0",
     "@types/chai": "5.2.3",
