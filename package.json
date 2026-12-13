@@ -88,7 +88,7 @@
     "jsonwebtoken": "9.0.3",
     "mongoose": "9.13.1",
     "nodemailer": "10.6.1",
-    "oidc-provider": "9.15.1",
+    "oidc-provider": "9.16.0",
     "qrcode-generator": "2.0.4",
     "zod": "4.6.7"
   },
@@ -121,7 +121,7 @@
     "@types/mocha": "10.0.10",
     "@types/node": "24.19.4",
     "@types/nodemailer": "8.0.2",
-    "@types/oidc-provider": "9.15.0",
+    "@types/oidc-provider": "9.16.0",
     "@vitest/coverage-v8": "5.1.2",
     "angular-eslint": "22.8.0",
     "bootstrap": "5.3.9",
