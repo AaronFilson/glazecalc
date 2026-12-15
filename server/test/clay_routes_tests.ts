@@ -403,6 +403,15 @@ describe('clays routes, MCP tools, share links, and import lifecycle', () => {
     expect(brRows.every((c) => c.bodyClass === 'porcelain')).to.equal(true);
     expect(brRows.some((c) => c.lang === 'pt-BR')).to.equal(true);
 
+    // Regions by lib/regions' codes: Britain is GB (UK is read as GB), and an EU member finds clays sold across the EU.
+    const names = (found: Row) => (found.clays as Array<{ name: string }>).map((c) => c.name);
+    const gb = await data('search_clays', { region: 'GB', query: 'Valentine', limit: 50 });
+    expect(gb.total).to.be.greaterThan(0);
+    expect(await data('search_clays', { region: 'uk', query: 'Valentine', limit: 50 })).to.deep.equal(gb);
+    const fr = await data('search_clays', { region: 'FR', query: 'Witgert', limit: 50 });
+    expect(names(fr)).to.include('Witgert Nr. 11');
+    expect((await data('search_clays', { region: 'US', query: 'Witgert' })).total).to.equal(0);
+
     const flameware = await data('search_clays', { query: 'spodumene', bodyClass: 'flameware' });
     expect(flameware.total).to.be.greaterThan(0);
 

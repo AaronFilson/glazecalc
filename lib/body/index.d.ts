@@ -319,5 +319,6 @@ export function optionNamed<Value extends string>(
 ): Value | undefined;
 
 export * from './clay-slug';
+export * from './clay-regions';
 export * from './sizing';
 export * from './fit';

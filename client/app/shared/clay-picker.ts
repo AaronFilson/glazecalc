@@ -2,7 +2,7 @@ import { Component, computed, inject, input, output, signal } from '@angular/cor
 import { FormsModule } from '@angular/forms';
 import { TranslocoDirective } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
-import { BODY_CLASSES } from '../../../lib/body';
+import { BODY_CLASSES, claySoldIn } from '../../../lib/body';
 import type { BodyClass } from '../../../lib/body';
 import { LocaleService } from '../core/locale.service';
 import type { Clay } from '../core/models';
@@ -325,7 +325,7 @@ export class GcClayPicker {
     const band = this.bandFilter();
     if (band && clayConeBand(clay) !== band) return false;
     const reg = this.regionFilter();
-    if (reg && !(clay.region ?? []).includes(reg)) return false;
+    if (reg && !claySoldIn(clay, reg)) return false;
     const q = this.query().trim().toLowerCase();
     if (q) {
       const hay = searchHaystack(clay);
@@ -343,7 +343,7 @@ export class GcClayPicker {
     const inRegion: Clay[] = [];
     const other: Clay[] = [];
     for (const c of standard) {
-      if (pref && (c.region ?? []).includes(pref)) inRegion.push(c);
+      if (pref && claySoldIn(c, pref)) inRegion.push(c);
       else other.push(c);
     }
     const groups: ClayGroup[] = [];
